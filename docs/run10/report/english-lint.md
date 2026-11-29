@@ -1,9 +1,9 @@
 # English lint: all
 
-- 日付: 2026-11-28
+- 日付: 2026-11-29
 - はんい: レッスン 1〜1200 ＋ としょかん ＋ 力だめし ＋ アプリの 文字（src・worksheets。フレーズブックだけ）（`npm run english:lint -- --all --strict --out C:\Users\EMICLE\eigo-quest-night\docs\run10\report\english-lint.md`）
-- しらべた 文字列: 161841（1635 ユニット）
-- 結果: **error 0 / warn 462 / info 274**
+- しらべた 文字列: 161857（1635 ユニット）
+- 結果: **error 0 / warn 424 / info 270**
 
 ルールの いみは docs/english-style-guide.md §11。
 
@@ -13,13 +13,13 @@
 | contraction | 0 | 0 | 85 |
 | grammar-habit | 0 | 4 | 0 |
 | inconsistent-form | 0 | 15 | 0 |
-| lets-overuse | 0 | 0 | 38 |
+| lets-overuse | 0 | 0 | 37 |
 | near-duplicate | 0 | 0 | 3 |
 | please-command | 0 | 0 | 17 |
 | punctuation | 0 | 293 | 0 |
 | sentence-length | 0 | 35 | 0 |
 | stiff-phrase | 0 | 13 | 109 |
-| uk-word | 0 | 97 | 22 |
+| uk-word | 0 | 59 | 19 |
 | wasei-eigo | 0 | 2 | 0 |
 
 ## ユニットごと
@@ -1146,95 +1146,6 @@
   > Could You Recommend…?
 - **warn** punctuation `teacher.segments[0].slide.items[0]` — "…" → "..."  
   > Could You Recommend…?
-
-### L1011 — Exploring the City
-- **warn** uk-word `phonics.words[2]` — "queue" → line  
-  > queue
-- **warn** uk-word `phonics.words[3]` — "timetable" → schedule  
-  > timetable
-- **warn** uk-word `teacherScript` — "Queue" → line  
-  > Hello, everyone! Last time, we said, Thank you for your help. That's very kind of you. Today, it's time to explore Brightwater! The sun is …
-- **warn** uk-word `teacherScript` — "Timetable" → schedule  
-  > Hello, everyone! Last time, we said, Thank you for your help. That's very kind of you. Today, it's time to explore Brightwater! The sun is …
-- **warn** uk-word `teacherScript` — "pavement" → sidewalk  
-  > Hello, everyone! Last time, we said, Thank you for your help. That's very kind of you. Today, it's time to explore Brightwater! The sun is …
-- **warn** uk-word `teacher.segments[8].say` — "pavement" → sidewalk  
-  > Sound time! Some words are different in the UK and the US. Underground. In the US, people say subway. Sidewalk. In the UK, people say pavem…
-- **warn** uk-word `teacher.segments[8].subtitleEn` — "pavement" → sidewalk  
-  > Sound time! Some words are different in the UK and the US. Underground. In the US, people say subway. Sidewalk. In the UK, people say pavem…
-- **warn** uk-word `teacher.segments[9].say` — "Queue" → line  
-  > Queue. Q, u, e, u, e. It sounds just like the letter Q! In the US, people say line. Timetable. In the US, schedule. Both are correct Englis…
-- **warn** uk-word `teacher.segments[9].say` — "Timetable" → schedule  
-  > Queue. Q, u, e, u, e. It sounds just like the letter Q! In the US, people say line. Timetable. In the US, schedule. Both are correct Englis…
-- **warn** uk-word `teacher.segments[9].subtitleEn` — "Queue" → line  
-  > Queue. Q, u, e, u, e. It sounds just like the letter Q! In the US, people say line. Timetable. In the US, schedule. Both are correct Englis…
-- **warn** uk-word `teacher.segments[9].subtitleEn` — "Timetable" → schedule  
-  > Queue. Q, u, e, u, e. It sounds just like the letter Q! In the US, people say line. Timetable. In the US, schedule. Both are correct Englis…
-- **warn** uk-word `teacher.segments[9].slide.items[2]` — "queue" → line  
-  > queue
-- **warn** uk-word `teacher.segments[9].slide.items[3]` — "timetable" → schedule  
-  > timetable
-- **warn** uk-word `teacher.segments[17].say` — "queue" → line  
-  > Quiz time! In the UK, people say queue. What do people in the US say? A, line. B, bridge. Think!
-- **warn** uk-word `teacher.segments[17].subtitleEn` — "queue" → line  
-  > Quiz time! In the UK, people say queue. What do people in the US say? A, line. B, bridge. Think!
-- **warn** uk-word `teacher.segments[17].slide.items[0]` — "queue" → line  
-  > queue
-- **warn** uk-word `teacher.segments[18].say` — "queue" → line  
-  > It's A, line! A queue is a line of people waiting. Fantastic!
-- **warn** uk-word `teacher.segments[18].subtitleEn` — "queue" → line  
-  > It's A, line! A queue is a line of people waiting. Fantastic!
-- **warn** uk-word `teacher.segments[18].slide.items[0]` — "queue" → line  
-  > queue
-- **warn** uk-word `teacher.segments[19].slide.items[3]` — "queue" → line  
-  > queue
-
-### L1012 — At the Restaurant
-- **warn** uk-word `phonics.words[1]` — "biscuit" → cookie(s)  
-  > biscuit
-- **warn** uk-word `teacherScript` — "Biscuit" → cookie(s)  
-  > Hello, everyone! Last time, we said, Excuse me. Could you take our picture? Today, we're hungry after our long walk. We go to the fish rest…
-- **warn** uk-word `teacherScript` — "rubbish" → trash  
-  > Hello, everyone! Last time, we said, Excuse me. Could you take our picture? Today, we're hungry after our long walk. We go to the fish rest…
-- **warn** uk-word `teacher.segments[9].say` — "Biscuit" → cookie(s)  
-  > Sound time! More UK and US words. Bill. In the US, people say check. Biscuit. Bis, kit. Don't say the u! In the US, it's a cookie.
-- **warn** uk-word `teacher.segments[9].subtitleEn` — "Biscuit" → cookie(s)  
-  > Sound time! More UK and US words. Bill. In the US, people say check. Biscuit. Bis, kit. Don't say the u! In the US, it's a cookie.
-- **warn** uk-word `teacher.segments[9].slide.items[1]` — "biscuit" → cookie(s)  
-  > biscuit
-- **warn** uk-word `teacher.segments[10].say` — "Biscuit" → cookie(s)  
-  > Candy. In the UK, people say sweets. Trash. In the UK, it's rubbish. Both are correct English! Your turn. Bill. Biscuit. Candy. Trash.
-- **warn** uk-word `teacher.segments[10].say` — "rubbish" → trash  
-  > Candy. In the UK, people say sweets. Trash. In the UK, it's rubbish. Both are correct English! Your turn. Bill. Biscuit. Candy. Trash.
-- **warn** uk-word `teacher.segments[10].subtitleEn` — "Biscuit" → cookie(s)  
-  > Candy. In the UK, people say sweets. Trash. In the UK, it's rubbish. Both are correct English! Your turn. Bill. Biscuit. Candy. Trash.
-- **warn** uk-word `teacher.segments[10].subtitleEn` — "rubbish" → trash  
-  > Candy. In the UK, people say sweets. Trash. In the UK, it's rubbish. Both are correct English! Your turn. Bill. Biscuit. Candy. Trash.
-- **warn** uk-word `teacher.segments[10].slide.items[1]` — "biscuit" → cookie(s)  
-  > biscuit
-- **info** uk-word `teacherScript` — "sweets" → candy (sweets is OK for 'sweet things')  
-  > Hello, everyone! Last time, we said, Excuse me. Could you take our picture? Today, we're hungry after our long walk. We go to the fish rest…
-- **info** uk-word `teacher.segments[10].say` — "sweets" → candy (sweets is OK for 'sweet things')  
-  > Candy. In the UK, people say sweets. Trash. In the UK, it's rubbish. Both are correct English! Your turn. Bill. Biscuit. Candy. Trash.
-- **info** uk-word `teacher.segments[10].subtitleEn` — "sweets" → candy (sweets is OK for 'sweet things')  
-  > Candy. In the UK, people say sweets. Trash. In the UK, it's rubbish. Both are correct English! Your turn. Bill. Biscuit. Candy. Trash.
-
-### L1013 — Lift or Elevator?
-- **warn** uk-word `teacherScript` — "biscuits" → cookie(s)  
-  > Hello, everyone! Last time, we said, Could we have the menu, please? After lunch, we stop by the Seagull Hotel. Two friendly travelers are …
-- **warn** uk-word `teacherScript` — "on holiday" → on vacation  
-  > Hello, everyone! Last time, we said, Could we have the menu, please? After lunch, we stop by the Seagull Hotel. Two friendly travelers are …
-- **warn** uk-word `conversation.lines[4].en` — "on holiday" → on vacation  
-  > I'm playing Mrs. Brown! I'm on holiday. Let's take the lift!
-- **warn** uk-word `conversation.aiTask.starterEn` — "on holiday" → on vacation  
-  > Let's pretend I'm Mrs. Brown from the UK. Hello, dears! I'm on holiday here. Shall we take the lift together? Oh, what do you call it in th…
-- **warn** uk-word `teacher.segments[7].say` — "on holiday" → on vacation  
-  > Kiko asks, What do people say in the US? Riko says, They say elevator. Mr. Green told me! Then Birimo says, I'm on holiday. Haru says, I'm …
-- **warn** uk-word `teacher.segments[7].subtitleEn` — "on holiday" → on vacation  
-  > Kiko asks, What do people say in the US? Riko says, They say elevator. Mr. Green told me! Then Birimo says, I'm on holiday. Haru says, I'm …
-- **warn** uk-word `teacher.segments[7].slide.items[2]` — "on holiday" → on vacation  
-  > I'm playing Mrs. Brown! I'm on holiday. Let's take the lift!
-- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L1032 — We Are Responsible For…
 - **warn** punctuation `title` — "…" → "..."  

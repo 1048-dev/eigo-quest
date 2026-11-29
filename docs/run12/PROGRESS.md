@@ -65,3 +65,24 @@
 | check:data | レッスン 1,200・問題 455,781・**問題の ある データ 0** |
 
 - 教材の 絵が かわったので、ワークブック PDF を つくりなおす ときは `npm run worksheets` → `npm run worksheets:upload`。
+
+## さいごの 確認: npm run check:all（ぜんぶ・E2E こみ）（2026-11-29）
+
+- コミット 53f04ca（決定 1〜2 の あと）で `npm run check:all` を 1 回 通した。けっか: **11 PASS / 0 FAIL / 0 SKIP**・ぜんぶで **46 分 11 秒**・終了コード 0。
+- 失敗が なかったので **コードの 変更は なし**（回帰テストの 追加も なし）。かわったのは check:all が 上書きする `docs/run10/report/` の レポートだけ。
+
+| # | 確認 | けっか |
+|---|---|---|
+| 1 | english:lint（ぜんぶ） | 161,857 文字列 / 1,635 単位・error 0・warn 424・info 270 |
+| 2 | tsc | error 0 |
+| 3 | vitest | 2,750 / 2,750 passed（91 ファイル） |
+| 4 | next build | 81 ルート |
+| 5 | データの 確認（Phase 2） | レッスン 1,200・テスト 2,719・問題 455,781・おはなし 100・力だめし 5・問題の ある データ 0 |
+| 6 | 画面の 描画（Phase 3） | 描画 333,550・問題 0 |
+| 7 | DB 停止の スモーク | 125 OK / 0 NG |
+| 8 | E2E（本物の DB・ポート 5544） | worlds 40/40・checks 341 OK / 0 NG |
+| 9 | アクセシビリティ（axe） | 26 ページ・critical/serious 0・moderate/minor 0 |
+| 10 | 内部リンク | 4,125 URL（画面 27）・リンク切れ 0・crawl error 0 |
+| 11 | JS の 大きさ | /map 195 kB・/lesson 200 kB（予算 230 kB） |
+
+- check:all の なかで tsc・vitest・next build も 通って いる（コードは 53f04ca から かわって いない）。レポートは `docs/run10/report/latest.md`。
