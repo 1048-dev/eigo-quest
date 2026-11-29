@@ -42,6 +42,21 @@ describe("教材の 絵に バツ印を つかわない", () => {
     expect(xs.filter((e) => e.emoji !== "🙅").map((e) => `${e.at} ${e.en} ${e.emoji}`)).toEqual([]);
   });
 
+  it("run12 決定 2: L743 の 単語 can't be（🚫）と TPR の Shake your head（🙅）は ちがう 絵", () => {
+    const w25 = JSON.parse(readFileSync(path.join(WORLDS_DIR, "world-25.json"), "utf8"));
+    const lessons = (Array.isArray(w25) ? w25 : w25.lessons) as {
+      lessonNo: number;
+      vocab: { en: string; emoji: string }[];
+      tpr: { en: string; emoji: string }[];
+    }[];
+    const l743 = lessons.find((l) => l.lessonNo === 743)!;
+    const word = l743.vocab.find((v) => v.en === "can't be")!;
+    const shake = l743.tpr.find((t) => t.en.startsWith("Shake your head"))!;
+    expect(word.emoji).toBe("🚫");
+    expect(shake.emoji).toBe("🙅");
+    expect(l743.vocab.map((v) => v.emoji)).not.toContain(shake.emoji);
+  });
+
   it("単語 mistake は 🤦（もとから 😅 の 1 こも よい）", () => {
     const ms = all.filter((e) => e.en?.toLowerCase() === "mistake");
     expect(ms.length).toBeGreaterThan(3);

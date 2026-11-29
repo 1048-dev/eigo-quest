@@ -46,3 +46,22 @@
 - W24 L713「Underground Station」（Take the underground line …「ちかてつ」の 説明。Some people call it the subway.）・W05 の「イギリスの トースト」「London」（国・まちの なまえ）は イギリス英語を おしえて いないので そのまま。
 - `exports/teacher/summary.csv` は もともと 古く（run9〜11 の 変更も 入って いない）、作りなおすと 関係ない 800 行が かわるので そのまま（L1013 の 行は まだ「Lift or Elevator?」）。業者に わたす まえに `npm run teacher:export -- --summary-only` で 作りなおして ください。
 - 教材が かわったので **ワークブック PDF の 作りなおしが 必要**: `npm run worksheets` → `npm run worksheets:upload`。
+
+## 決定 2: W25 L22（L743「It Can't Be Haru」）の 絵文字
+
+- W25 の 22 ばんめ（0 から かぞえた ばんごう。1 から かぞえると 23 ばんめ）は L743「It Can't Be Haru」。単語「can't be」と TPR「Shake your head. No, no, no!」が どちらも 🙅 だった。
+- 「Shake your head」は 教材 ぜんたいで 23 か所 🙅 に そろって いるので **TPR は 🙅 の まま**。単語「can't be」（〜の はずが ない）を **🚫**（ありえない・ぜったい ちがう）に かえた。
+- おなじ レッスンの Words スライド（can't be）と Welcome スライド（タイトル「It Can't Be Haru」）も 🙅 → 🚫 に して、can't be の 絵を そろえた。TPR スライド（Let's move!）は 🙅 の まま。
+- 🚫 は バツ印の きまり（run11 決定 2: ❌ などは アプリの「まちがい」表示 専用）の リストに 入って いない ことを 確認。world-25 の なかで ほかに 🚫 は つかって いない。
+- 単語と TPR が おなじ 絵の レッスンは ほかにも たくさん ある（pencil と「Pick up the pencil」など、わざと そろえた もの）ので、ぜんたいの きまりには せず、`tests/emoji-marks.test.ts` に L743 だけを まもる テストを 1 つ 追加した（can't be は 🚫・Shake your head は 🙅・単語の 絵に 🙅 が ない）。
+- 学習項目 ID は かわらない（絵文字だけの 変更）。`docs/run10/report/data.md` は check:data で 作りなおされた もの。
+
+### 確認
+| 確認 | けっか |
+|---|---|
+| tsc | error 0 |
+| vitest | **2,750 / 2,750 passed**（91 ファイル。2,749 → 2,750） |
+| next build | OK |
+| check:data | レッスン 1,200・問題 455,781・**問題の ある データ 0** |
+
+- 教材の 絵が かわったので、ワークブック PDF を つくりなおす ときは `npm run worksheets` → `npm run worksheets:upload`。
