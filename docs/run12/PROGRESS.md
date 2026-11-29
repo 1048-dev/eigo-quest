@@ -86,3 +86,14 @@
 | 11 | JS の 大きさ | /map 195 kB・/lesson 200 kB（予算 230 kB） |
 
 - check:all の なかで tsc・vitest・next build も 通って いる（コードは 53f04ca から かわって いない）。レポートは `docs/run10/report/latest.md`。
+
+## 朝の まとめ（2026-11-29）
+
+- `docs/run12/MORNING.md` を 追加した（オーナー向け・みじかく）。中身: かわった こと（L1011〜1018 の 8 レッスンの タイトルと かえた ところ・タイトルが かわったのは L1013「Which Floor?」だけ・W25 L22 の 🚫）、さいごの check:all の 表（11 PASS / 0 FAIL / 0 SKIP・46 分 11 秒）、のこって いる こと（ワークブック PDF・teacher summary.csv の 作りなおし など）。
+- コードの 変更は なし。
+
+| 確認 | けっか |
+|---|---|
+| tsc | error 0 |
+| vitest | 2,750 / 2,750 passed（91 ファイル） |
+| next build | OK |
