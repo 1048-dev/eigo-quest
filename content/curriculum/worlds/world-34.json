@@ -9916,7 +9916,7 @@
         ],
         "testPoints": [
           "Excuse me. Could you take our picture? で、エマ先生が そばに いる ときに 写真を ていねいに たのめる",
-          "イギリスと アメリカで ちがう ことば（underground ⇔ subway・pavement ⇔ sidewalk・queue ⇔ line・timetable ⇔ schedule）"
+          "アメリカ英語の やわらかい t（city・water・photo・beautiful。母音に はさまれた t が d に ちかい 音に なる）"
         ]
       },
       "tpr": [
@@ -9946,26 +9946,26 @@
         }
       ],
       "phonics": {
-        "rule": "uk-us",
+        "rule": "flap-t",
         "focus": [
-          "underground",
-          "sidewalk",
-          "queue",
-          "timetable"
+          "city",
+          "water",
+          "photo",
+          "beautiful"
         ],
         "sounds": [
-          "/ˈʌndərɡraʊnd/",
-          "/ˈsaɪdwɔːk/",
-          "/kjuː/",
-          "/ˈtaɪmteɪbəl/"
+          "/ˈsɪɾi/",
+          "/ˈwɑːɾər/",
+          "/ˈfoʊɾoʊ/",
+          "/ˈbjuːɾəfəl/"
         ],
         "words": [
-          "underground",
-          "sidewalk",
-          "queue",
-          "timetable"
+          "city",
+          "water",
+          "photo",
+          "beautiful"
         ],
-        "tipJa": "イギリスと アメリカで ちがう ことばが あるよ。underground（イギリス）＝ subway（アメリカ）ちかてつ。sidewalk（アメリカ）＝ pavement（イギリス）ほどう。queue（イギリス）＝ line（アメリカ）れつ。q-u-e-u-e と 書いて「キュー」と よむよ。timetable（イギリス）＝ schedule（アメリカ）じこくひょう。どちらも ただしい 英語！"
+        "tipJa": "アメリカ英語では、母音に はさまれた t が やわらかく なって d に ちかい 音に なるよ。city（シディ）、water（ワーダー）、photo（フォウドウ）、beautiful（ビューディフル）。したを 上の はぐきに かるく 1かい あてるだけ！"
       },
       "vocab": [
         {
@@ -9990,7 +9990,7 @@
           "emoji": "🌉"
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, Thank you for your help. That's very kind of you. Today, it's time to explore Brightwater! The sun is shining after yesterday's rain. We walk along the river, and Skye flies above us in her blue scarf. She calls down, Every trip is a story! Soon we reach Clock Tower Square. The tall Clock Tower stands in the middle, next to a fountain and a statue of a seagull. We want a picture of all of us together. I smile at a kind woman with a map and say, Excuse me. Could you take our picture? The woman says, Of course! Say it with me. Excuse me. Could you take our picture? Great! Remember, always ask with a grown-up right next to you. Let's read the sign in the square. \"Welcome to Clock Tower Square. The Clock Tower was built more than two hundred years ago. Its bell rings every hour, from eight in the morning to eight at night. Please stay on the sidewalk and do not climb into the fountain. The subway station is across the bridge. Please wait in line at the ticket machines and check the schedule on the wall.\" When does the bell ring? Every hour, from eight in the morning to eight at night. Where is the subway station? Across the bridge. Just then, the bell rings. Bong, bong, bong! Click! The woman takes our picture at the perfect moment. Now, phonics. Today, we learn British and American words. Underground. In the UK, people say underground. In the US, people say subway. Sidewalk. In the US, people say sidewalk. In the UK, people say pavement. Queue. Q, u, e, u, e. It sounds just like the letter Q! In the US, people say line. Timetable. In the US, people say schedule. Both are correct English. Next time, we will go to the fish restaurant by the river and order lunch!",
+      "teacherScript": "Hello, everyone! Last time, we said, Thank you for your help. That's very kind of you. Today, it's time to explore Brightwater! The sun is shining after yesterday's rain. We walk along the river, and Skye flies above us in her blue scarf. She calls down, Every trip is a story! Soon we reach Clock Tower Square. The tall Clock Tower stands in the middle, next to a fountain and a statue of a seagull. We want a picture of all of us together. I smile at a kind woman with a map and say, Excuse me. Could you take our picture? The woman says, Of course! Say it with me. Excuse me. Could you take our picture? Great! Remember, always ask with a grown-up right next to you. Let's read the sign in the square. \"Welcome to Clock Tower Square. The Clock Tower was built more than two hundred years ago. Its bell rings every hour, from eight in the morning to eight at night. Please stay on the sidewalk and do not climb into the fountain. The subway station is across the bridge. Please wait in line at the ticket machines and check the schedule on the wall.\" When does the bell ring? Every hour, from eight in the morning to eight at night. Where is the subway station? Across the bridge. Just then, the bell rings. Bong, bong, bong! Click! The woman takes our picture at the perfect moment. Now, phonics. Today, we listen to the soft t in American English. When a t comes between vowel sounds, it often sounds like a quick, soft d. City. We're exploring the city. Water. The fountain water sparkles. Photo. Our group photo. Beautiful. What a beautiful day! Just tap your tongue behind your top teeth, very quickly. Next time, we will go to the fish restaurant by the river and order lunch!",
       "conversation": {
         "scene": "Taking a group photo in Clock Tower Square",
         "sceneJa": "時計台の ひろばで みんなの 写真を とって もらう",
@@ -10045,7 +10045,7 @@
         "highlightsJa": [
           "Excuse me. Could you take our picture?",
           "Sure. Which button do I press? ― Just press this button, please. / Thank you so much! Could you take one more, please?",
-          "underground・sidewalk・queue・timetable"
+          "city・water・photo・beautiful"
         ]
       },
       "teacher": {
@@ -10182,36 +10182,36 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Sound time! Some words are different in the UK and the US. Underground. In the US, people say subway. Sidewalk. In the UK, people say pavement.",
-            "subtitleJa": "おとの じかん！ イギリスと アメリカで ちがう ことばが あるよ。underground。アメリカでは subway と いう。sidewalk。イギリスでは pavement と いうよ。",
-            "subtitleEn": "Sound time! Some words are different in the UK and the US. Underground. In the US, people say subway. Sidewalk. In the UK, people say pavement.",
+            "say": "Sound time! In American English, a t between vowels can sound soft, like a quick d. City. Water. Listen again. City. Water.",
+            "subtitleJa": "おとの じかん！ アメリカ英語では、母音に はさまれた t が、すばやい d の ような やわらかい 音に なるよ。city（シディ）。water（ワーダー）。もう いちど。city。water。",
+            "subtitleEn": "Sound time! In American English, a t between vowels can sound soft, like a quick d. City. Water. Listen again. City. Water.",
             "gesture": "point",
             "slide": {
               "title": "Sounds",
               "items": [
-                "underground",
-                "sidewalk"
+                "city",
+                "water"
               ],
-              "emoji": "🚇"
+              "emoji": "🏙️"
             },
             "pauseMs": 2500
           },
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Queue. Q, u, e, u, e. It sounds just like the letter Q! In the US, people say line. Timetable. In the US, schedule. Both are correct English! Your turn. Underground. Sidewalk. Queue. Timetable.",
-            "subtitleJa": "queue。q・u・e・u・e。アルファベットの Q と おなじ「キュー」と よむよ！ アメリカでは line。timetable。アメリカでは schedule。どちらも ただしい 英語！ あなたの ばん。underground。sidewalk。queue。timetable。",
-            "subtitleEn": "Queue. Q, u, e, u, e. It sounds just like the letter Q! In the US, people say line. Timetable. In the US, schedule. Both are correct English! Your turn. Underground. Sidewalk. Queue. Timetable.",
+            "say": "Photo. Beautiful. Tap your tongue once, very fast. Your turn. City. Water. Photo. Beautiful.",
+            "subtitleJa": "photo（フォウドウ）。beautiful（ビューディフル）。したを 1かい、すばやく あてるよ。あなたの ばん。city。water。photo。beautiful。",
+            "subtitleEn": "Photo. Beautiful. Tap your tongue once, very fast. Your turn. City. Water. Photo. Beautiful.",
             "gesture": "mime",
             "slide": {
               "title": "Sounds",
               "items": [
-                "underground",
-                "sidewalk",
-                "queue",
-                "timetable"
+                "city",
+                "water",
+                "photo",
+                "beautiful"
               ],
-              "emoji": "🚏"
+              "emoji": "📸"
             },
             "pauseMs": 4000
           },
@@ -10335,14 +10335,14 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "Quiz time! In the UK, people say queue. What do people in the US say? A, line. B, bridge. Think!",
-            "subtitleJa": "クイズ！ イギリスでは queue と いうね。アメリカでは なんて いう？ A、line。B、bridge。かんがえて！",
-            "subtitleEn": "Quiz time! In the UK, people say queue. What do people in the US say? A, line. B, bridge. Think!",
+            "say": "Quiz time! Listen. Water. Is the t hard or soft? A, soft, like a quick d. B, hard, like the t in ten. Think!",
+            "subtitleJa": "クイズ！ きいて。water。t は かたい？ やわらかい？ A、やわらかい（すばやい d の よう）。B、かたい（ten の t の よう）。かんがえて！",
+            "subtitleEn": "Quiz time! Listen. Water. Is the t hard or soft? A, soft, like a quick d. B, hard, like the t in ten. Think!",
             "gesture": "think",
             "slide": {
               "title": "Quiz",
               "items": [
-                "queue"
+                "water"
               ],
               "emoji": "❓"
             },
@@ -10351,14 +10351,14 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A, line! A queue is a line of people waiting. Fantastic!",
-            "subtitleJa": "こたえは A、line！ queue は まって いる 人の れつ だよ。すばらしい！",
-            "subtitleEn": "It's A, line! A queue is a line of people waiting. Fantastic!",
+            "say": "It's A! In water, the t is soft. Water. Fantastic!",
+            "subtitleJa": "こたえは A！ water の t は やわらかいよ。ワーダー。すばらしい！",
+            "subtitleEn": "It's A! In water, the t is soft. Water. Fantastic!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
-                "queue"
+                "water"
               ],
               "emoji": "🎉"
             }
@@ -10366,17 +10366,17 @@
           {
             "kind": "wrap",
             "lang": "en",
-            "say": "Wonderful, explorers! You can ask for a picture politely, say thank you, and use UK and US words. Next, go and talk with Kiko! See you!",
-            "subtitleJa": "すばらしい、たんけんたい！ ていねいに しゃしんを たのんで、おれいが いえるし、イギリスと アメリカの ことばも つかえるね。このあと キコちゃんと おはなし してね！ またね！",
-            "subtitleEn": "Wonderful, explorers! You can ask for a picture politely, say thank you, and use UK and US words. Next, go and talk with Kiko! See you!",
+            "say": "Wonderful, explorers! You can ask for a picture politely, say thank you, and say city and water with a soft t. Next, go and talk with Kiko! See you!",
+            "subtitleJa": "すばらしい、たんけんたい！ ていねいに しゃしんを たのんで、おれいが いえるし、city や water を やわらかい t で いえるね。このあと キコちゃんと おはなし してね！ またね！",
+            "subtitleEn": "Wonderful, explorers! You can ask for a picture politely, say thank you, and say city and water with a soft t. Next, go and talk with Kiko! See you!",
             "gesture": "clap",
             "slide": {
               "title": "Today's wrap-up",
               "items": [
                 "Excuse me. Could you take our picture?",
                 "Thank you so much! Could you take one more, please?",
-                "underground",
-                "queue"
+                "city",
+                "water"
               ],
               "emoji": "🌟"
             }
@@ -10411,7 +10411,7 @@
         ],
         "testPoints": [
           "Could we have the menu, please? で、レストランで ていねいに たのめる（ちゅうもん・おかんじょうも）",
-          "イギリスと アメリカで ちがう ことば（bill ⇔ check・biscuit ⇔ cookie・sweets ⇔ candy・rubbish ⇔ trash）"
+          "アメリカ英語の やわらかい t（butter・tomato・potato・bottle）"
         ]
       },
       "tpr": [
@@ -10441,26 +10441,26 @@
         }
       ],
       "phonics": {
-        "rule": "uk-us",
+        "rule": "flap-t",
         "focus": [
-          "bill",
-          "biscuit",
-          "candy",
-          "trash"
+          "butter",
+          "tomato",
+          "potato",
+          "bottle"
         ],
         "sounds": [
-          "/bɪl/",
-          "/ˈbɪskɪt/",
-          "/ˈkændi/",
-          "/træʃ/"
+          "/ˈbʌɾər/",
+          "/təˈmeɪɾoʊ/",
+          "/pəˈteɪɾoʊ/",
+          "/ˈbɑːɾəl/"
         ],
         "words": [
-          "bill",
-          "biscuit",
-          "candy",
-          "trash"
+          "butter",
+          "tomato",
+          "potato",
+          "bottle"
         ],
-        "tipJa": "イギリスと アメリカで ちがう ことば。bill（イギリス）＝ check（アメリカ）おかんじょう。biscuit（イギリス）＝ cookie（アメリカ）クッキー。biscuit の u は よまないよ（ビスキット）。candy（アメリカ）＝ sweets（イギリス）あめ・おかし。trash（アメリカ）＝ rubbish（イギリス）ごみ。"
+        "tipJa": "母音に はさまれた t は やわらかい d に ちかい 音。butter（バダー）、tomato（トメイドウ）、potato（ポテイドウ）、bottle（バードゥル）。tomato と potato は まんなかの MA・TA を つよく よむよ。"
       },
       "vocab": [
         {
@@ -10485,7 +10485,7 @@
           "emoji": "🍲"
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, Excuse me. Could you take our picture? Today, we're hungry after our long walk. We go to the fish restaurant by the river. Mr. Lee recommended it, remember? We sit at a table by the window, and we can see boats on the water. A friendly waiter comes over with glasses of water and says, Good afternoon! Riko smiles and asks, Could we have the menu, please? Say it with me. Could we have the menu, please? Great! We say we, because we are a group. Let's read the menu. \"River Fish Restaurant. Today's Lunch. Fish and chips with peas, ten dollars. Grilled salmon with rice and salad, twelve dollars. Fish soup with warm bread, eight dollars. Children's plate, small fish and chips with apple juice, six dollars. Desserts. Chocolate cake, four dollars. Ice cream, three dollars. Every children's plate comes with a free cookie. Please tell our staff if you have any allergies.\" How much is the fish soup? Eight dollars. What comes with every children's plate? A free cookie. The waiter asks, What would you like? Haru says, I'd like the fish and chips, please. Birimo tries to order three ice creams, and I laugh. One is enough, Birimo! After lunch, I ask, Could we have the check, please? Now, phonics. Today, let's learn more British and American words. Bill. In the UK, people say bill. In the US, people say check. Biscuit. In the UK, a biscuit is a sweet, flat snack. In the US, people call it a cookie. Candy. In the US, people say candy. In the UK, people say sweets. Trash. In the US, people say trash. In the UK, people say rubbish. Both are correct English. Next time, we will meet two friendly travelers at the hotel, one from the UK and one from the US!",
+      "teacherScript": "Hello, everyone! Last time, we said, Excuse me. Could you take our picture? Today, we're hungry after our long walk. We go to the fish restaurant by the river. Mr. Lee recommended it, remember? We sit at a table by the window, and we can see boats on the water. A friendly waiter comes over with glasses of water and says, Good afternoon! Riko smiles and asks, Could we have the menu, please? Say it with me. Could we have the menu, please? Great! We say we, because we are a group. Let's read the menu. \"River Fish Restaurant. Today's Lunch. Fish and chips with peas, ten dollars. Grilled salmon with rice and salad, twelve dollars. Fish soup with warm bread, eight dollars. Children's plate, small fish and chips with apple juice, six dollars. Desserts. Chocolate cake, four dollars. Ice cream, three dollars. Every children's plate comes with a free cookie. Please tell our staff if you have any allergies.\" How much is the fish soup? Eight dollars. What comes with every children's plate? A free cookie. The waiter asks, What would you like? Haru says, I'd like the fish and chips, please. Birimo tries to order three ice creams, and I laugh. One is enough, Birimo! After lunch, I ask, Could we have the check, please? Now, phonics. Today, let's hear more soft t sounds. Butter. Warm bread and butter. Tomato. Tomato soup. Potato. A baked potato. Bottle. A bottle of water. In all of these words, the t is soft and quick, like a d. Next time, we will meet two friendly travelers in the hotel elevator!",
       "conversation": {
         "scene": "Lunch at the fish restaurant by the river",
         "sceneJa": "川ぞいの おさかな レストランで お昼ごはん",
@@ -10540,7 +10540,7 @@
         "highlightsJa": [
           "Could we have the menu, please?",
           "What would you like? ― I'd like the fish and chips, please. / Could we have the check, please?",
-          "bill・biscuit・candy・trash"
+          "butter・tomato・potato・bottle"
         ]
       },
       "teacher": {
@@ -10691,36 +10691,36 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Sound time! More UK and US words. Bill. In the US, people say check. Biscuit. Bis, kit. Don't say the u! In the US, it's a cookie.",
-            "subtitleJa": "おとの じかん！ イギリスと アメリカの ことばを もっと。bill。アメリカでは check と いうよ。biscuit。ビス・キット。u は よまないよ！ アメリカでは cookie。",
-            "subtitleEn": "Sound time! More UK and US words. Bill. In the US, people say check. Biscuit. Bis, kit. Don't say the u! In the US, it's a cookie.",
+            "say": "Sound time! More soft t sounds. Butter. Tomato. The t is quick and soft. Butter. Tomato.",
+            "subtitleJa": "おとの じかん！ やわらかい t を もっと。butter（バダー）。tomato（トメイドウ）。t は すばやく やわらかく。butter。tomato。",
+            "subtitleEn": "Sound time! More soft t sounds. Butter. Tomato. The t is quick and soft. Butter. Tomato.",
             "gesture": "point",
             "slide": {
               "title": "Sounds",
               "items": [
-                "bill",
-                "biscuit"
+                "butter",
+                "tomato"
               ],
-              "emoji": "🍪"
+              "emoji": "🍅"
             },
             "pauseMs": 2500
           },
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Candy. In the UK, people say sweets. Trash. In the UK, it's rubbish. Both are correct English! Your turn. Bill. Biscuit. Candy. Trash.",
-            "subtitleJa": "candy。イギリスでは sweets と いうよ。trash。イギリスでは rubbish。どちらも ただしい 英語！ あなたの ばん。bill。biscuit。candy。trash。",
-            "subtitleEn": "Candy. In the UK, people say sweets. Trash. In the UK, it's rubbish. Both are correct English! Your turn. Bill. Biscuit. Candy. Trash.",
+            "say": "Potato. Bottle. Your turn. Butter. Tomato. Potato. Bottle.",
+            "subtitleJa": "potato（ポテイドウ）。bottle（バードゥル）。あなたの ばん。butter。tomato。potato。bottle。",
+            "subtitleEn": "Potato. Bottle. Your turn. Butter. Tomato. Potato. Bottle.",
             "gesture": "mime",
             "slide": {
               "title": "Sounds",
               "items": [
-                "bill",
-                "biscuit",
-                "candy",
-                "trash"
+                "butter",
+                "tomato",
+                "potato",
+                "bottle"
               ],
-              "emoji": "🍬"
+              "emoji": "🥔"
             },
             "pauseMs": 4000
           },
@@ -10861,9 +10861,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A! The check comes at the end. In the UK, it's the bill. Super job!",
-            "subtitleJa": "こたえは A！ おかんじょうは さいごに たのむよ。イギリスでは bill だね。よく できました！",
-            "subtitleEn": "It's A! The check comes at the end. In the UK, it's the bill. Super job!",
+            "say": "It's A! The check comes at the end of the meal. Super job!",
+            "subtitleJa": "こたえは A！ おかんじょうは しょくじの さいごに たのむよ。よく できました！",
+            "subtitleEn": "It's A! The check comes at the end of the meal. Super job!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -10897,30 +10897,30 @@
       "lessonNo": 1013,
       "world": 34,
       "reviewed": "run9",
-      "title": "Lift or Elevator?",
-      "titleJa": "リフト？ エレベーター？",
+      "title": "Which Floor?",
+      "titleJa": "なんがい ですか？",
       "school": {
         "grade": "高校初級",
-        "topic": "In the UK, people say lift.：シーガル・ホテルで イギリスから きた ブラウンさんと アメリカから きた グリーンさんに あい、ちがう 英語を くらべる",
-        "grammar": "In the UK, people say ～. / What do people say in the US? ― They say ～. / Both are correct English.",
+        "topic": "Which floor are you going to?：シーガル・ホテルの エレベーターで りょこうしゃの ブラウンさんと グリーンさんに あい、なんがいに いくかを たずねて ボタンを おして あげる",
+        "grammar": "Which floor are you going to? ― The fifth floor, please. / I'll press it for you. / Could you hold the door, please? ― Of course. After you.",
         "expressions": [
           {
-            "en": "In the UK, people say lift.",
-            "ja": "イギリスでは lift って いうよ。",
+            "en": "Which floor are you going to?",
+            "ja": "なんがいに いきますか？",
             "core": true
           },
           {
-            "en": "What do people say in the US? ― They say elevator.",
-            "ja": "アメリカでは なんて いうの？ ― elevator って いうよ。"
+            "en": "The fifth floor, please. ― Sure. I'll press it for you.",
+            "ja": "5かいを おねがいします。― はい。おして おきますね。"
           },
           {
-            "en": "Both are correct English.",
-            "ja": "どちらも ただしい 英語だよ。"
+            "en": "Could you hold the door, please? ― Of course. After you.",
+            "ja": "ドアを おさえて いただけますか？ ― もちろん。おさきに どうぞ。"
           }
         ],
         "testPoints": [
-          "In the UK, people say lift. で イギリスと アメリカの ことばの ちがいを せつめい できる",
-          "lift ⇔ elevator・holiday ⇔ vacation の くらべかたと つよく よむ ところ（EL-e-va-tor・va-CA-tion）"
+          "Which floor are you going to? で、エレベーターで いっしょに なった 人に なんがいに いくかを ていねいに たずねられる（I'll press it for you. / After you. も）",
+          "アメリカ英語の やわらかい t（elevator・waiting・getting・better）"
         ]
       },
       "tpr": [
@@ -10950,26 +10950,26 @@
         }
       ],
       "phonics": {
-        "rule": "uk-us",
+        "rule": "flap-t",
         "focus": [
-          "lift",
           "elevator",
-          "holiday",
-          "vacation"
+          "waiting",
+          "getting",
+          "better"
         ],
         "sounds": [
-          "/lɪft/",
-          "/ˈelɪveɪtər/",
-          "/ˈhɒlədeɪ/",
-          "/veɪˈkeɪʃən/"
+          "/ˈeləveɪɾər/",
+          "/ˈweɪɾɪŋ/",
+          "/ˈɡeɾɪŋ/",
+          "/ˈbeɾər/"
         ],
         "words": [
-          "lift",
           "elevator",
-          "holiday",
-          "vacation"
+          "waiting",
+          "getting",
+          "better"
         ],
-        "tipJa": "おなじ もの でも ことばが ちがうよ。lift（イギリス）と elevator（アメリカ）は どちらも エレベーター。holiday（イギリス）と vacation（アメリカ）は どちらも ながい やすみ・りょこう。elevator は さいしょの EL を、vacation は まんなかの CA を つよく よもう。"
+        "tipJa": "母音に はさまれた t は やわらかい d に ちかい 音。elevator（エレヴェイダー。さいしょの EL を つよく）、waiting（ウェイディング）、getting（ゲディング）、better（ベダー）。"
       },
       "vocab": [
         {
@@ -10979,14 +10979,14 @@
           "core": true
         },
         {
-          "en": "accent",
-          "ja": "なまり・はなしかたの くせ",
-          "emoji": "🗣️"
+          "en": "lobby",
+          "ja": "ロビー（ホテルの いりぐちの ひろい へや）",
+          "emoji": "🛋️"
         },
         {
-          "en": "dictionary",
-          "ja": "じしょ",
-          "emoji": "📖"
+          "en": "stairs",
+          "ja": "かいだん",
+          "emoji": "🪜"
         },
         {
           "en": "teapot",
@@ -10994,62 +10994,62 @@
           "emoji": "🫖"
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, Could we have the menu, please? After lunch, we stop by the Seagull Hotel. Two friendly travelers are drinking tea in the lobby. Mrs. Brown is from the UK, and Mr. Green is from the US. They are on a trip, too! Mrs. Brown says, I'm on holiday with my sister. Mr. Green laughs and says, And I'm on vacation with my son. When it's time to go upstairs, Mrs. Brown says, Let's take the lift. Mr. Green says, You mean the elevator! Everyone laughs. I explain, English is spoken in many countries, and some words are different. In the UK, people say lift. Say it with me. In the UK, people say lift. Great! In the US, people say elevator. Both are correct English. Mrs. Brown shows us a little card she made for her grandson. Let's read the card. \"Words from Two Countries. In the UK, we take the lift up to our room. In the US, people take the elevator. In the UK, we go on holiday in the summer. In the US, people go on vacation. We often eat biscuits with our tea, and in the US, people often eat cookies with milk. We use different words, but we can always understand each other with a smile.\" What do people in the US often eat with milk? Cookies. How can we always understand each other? With a smile. Birimo says, In Birimo Land, people say up box! Mr. Green laughs so hard that he almost drops his cup. Now, phonics. Today, let's compare four words. Lift and elevator. In the UK, people say lift. In the US, people say elevator. Elevator has a strong first part. EL, e, va, tor. Holiday and vacation. In the UK, people say holiday. In the US, people say vacation. Vacation has a strong middle part. Va, CA, tion. Next time, we will go to the City Museum and buy tickets for everyone!",
+      "teacherScript": "Hello, everyone! Last time, we said, Could we have the menu, please? After lunch, we go back to the Seagull Hotel. Our rooms are on the fifth floor, so we wait for the elevator in the lobby. Two friendly travelers are waiting, too. Mrs. Brown is holding a little teapot from the market, and Mr. Green is carrying a big map. Ding! The doors open, and we all get in. Mr. Green is next to the buttons. He smiles and asks, Which floor are you going to? Say it with me. Which floor are you going to? Great! It's a kind question in an elevator. Haru answers, The fifth floor, please. Mr. Green says, Sure. I'll press it for you. Just then, Mrs. Brown stops to tie her shoe. Kiko asks, Could you hold the door, please? Riko holds the door, and Haru says, Of course. After you, Mrs. Brown! There is a small sign next to the buttons. Let's read the sign. \"Welcome to the Seagull Hotel. Floor 1: Lobby and Front Desk. Floor 2: Restaurant, open from seven to ten in the evening. Floor 3: Pool and Gym. Floors 4 to 6: Guest Rooms. Floor 7: Roof Garden, open until eight at night. In case of fire, do not use the elevator. Please use the stairs.\" Which floor is the pool on? The third floor. What should we use in case of fire? The stairs. Then Birimo presses the button for floor seven. Up, up, up! We arrive at the roof garden. Wrong floor, Birimo! Everyone laughs, and Mrs. Brown says the view is beautiful anyway. Now, phonics. Today, let's hear the soft t in four more words. Elevator. The first part is strong, and the t is soft. Waiting. We were waiting in the lobby. Getting. We're getting off on the fifth floor. Better. The view is even better up here! Next time, we will go to the City Museum and buy tickets for everyone!",
       "conversation": {
-        "scene": "Meeting Mrs. Brown and Mr. Green at the hotel",
-        "sceneJa": "ホテルで ブラウンさんと グリーンさんに あう",
+        "scene": "Taking the elevator with two travelers at the hotel",
+        "sceneJa": "ホテルの エレベーターで ふたりの りょこうしゃと いっしょに なる",
         "lines": [
           {
             "speaker": "Haru",
-            "en": "Mrs. Brown said, Let's take the lift. What's a lift?",
-            "ja": "ブラウンさんが「リフトに のりましょう」って 言ったよ。リフトって なに？"
+            "en": "Ding! The elevator is here. Let's get in.",
+            "ja": "チーン！ エレベーターが きたよ。のろう。"
           },
           {
             "speaker": "Ms. Emma",
-            "en": "It's an elevator. In the UK, people say lift.",
-            "ja": "エレベーターの ことよ。イギリスでは lift って いうの。"
-          },
-          {
-            "speaker": "Kiko",
-            "en": "What do people say in the US?",
-            "ja": "アメリカでは なんて いうの？"
-          },
-          {
-            "speaker": "Riko",
-            "en": "They say elevator. Mr. Green told me!",
-            "ja": "elevator って いうんだって。グリーンさんが おしえて くれたよ！"
+            "en": "Let's stand at the back, everyone. Mr. Green is next to the buttons.",
+            "ja": "みんな、おくに たちましょう。グリーンさんが ボタンの まえに いるわ。"
           },
           {
             "speaker": "Birimo",
-            "en": "I'm playing Mrs. Brown! I'm on holiday. Let's take the lift!",
-            "ja": "ぼく、ブラウンさんの やく！ ホリデーで きて いるの。リフトに のりましょう！"
+            "en": "I'm playing Mr. Green! Which floor are you going to?",
+            "ja": "ぼく、グリーンさんの やく！ なんがいに いきますか？"
+          },
+          {
+            "speaker": "Kiko",
+            "en": "The fifth floor, please.",
+            "ja": "5かいを おねがいします。"
+          },
+          {
+            "speaker": "Birimo",
+            "en": "Sure. I'll press it for you. Beep!",
+            "ja": "はい。おして おきますね。ピッ！"
+          },
+          {
+            "speaker": "Riko",
+            "en": "Oh, Mrs. Brown is coming! Could you hold the door, please?",
+            "ja": "あ、ブラウンさんが くる！ ドアを おさえて いただけますか？"
           },
           {
             "speaker": "Haru",
-            "en": "And I'm Mr. Green! I'm on vacation. Let's take the elevator!",
-            "ja": "じゃあ ぼくは グリーンさん！ バケーションで きて いるんだ。エレベーターに のろう！"
-          },
-          {
-            "speaker": "Ms. Emma",
-            "en": "Perfect! Both are correct English.",
-            "ja": "かんぺき！ どちらも ただしい 英語よ。"
+            "en": "Of course. After you, Mrs. Brown!",
+            "ja": "もちろん。おさきに どうぞ、ブラウンさん！"
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ブラウンさん（イギリスから きた 旅行者）と はなそう。In the UK, people say lift. の ように、イギリスと アメリカの ことばの ちがいを 1つ いじょう せつめい しよう",
-          "starterEn": "Let's pretend I'm Mrs. Brown from the UK. Hello, dears! I'm on holiday here. Shall we take the lift together? Oh, what do you call it in the US?",
+          "goalJa": "AI の グリーンさん（ホテルに とまって いる りょこうしゃ）と エレベーターに のろう。Which floor are you going to? と きかれたら The fifth floor, please. で こたえて、こんどは じぶんから Which floor are you going to? と たずねて みよう",
+          "starterEn": "Let's pretend I'm Mr. Green, a traveler at the Seagull Hotel. Ding! Here's the elevator. Hello there! Which floor are you going to?",
           "targetExpressions": [
-            "In the UK, people say lift.",
-            "What do people say in the US? ― They say elevator.",
-            "Both are correct English."
+            "Which floor are you going to?",
+            "The fifth floor, please. ― Sure. I'll press it for you.",
+            "Could you hold the door, please? ― Of course. After you."
           ]
         }
       },
       "recap": {
         "highlightsJa": [
-          "In the UK, people say lift.",
-          "What do people say in the US? ― They say elevator. / Both are correct English.",
-          "lift・elevator・holiday・vacation"
+          "Which floor are you going to?",
+          "The fifth floor, please. ― Sure. I'll press it for you. / Could you hold the door, please? ― Of course. After you.",
+          "elevator・waiting・getting・better"
         ]
       },
       "teacher": {
@@ -11058,14 +11058,14 @@
           {
             "kind": "greet",
             "lang": "en",
-            "say": "Hello, everyone! Last time, we asked, Could we have the menu, please? This afternoon, two friendly travelers are drinking tea in our hotel lobby.",
-            "subtitleJa": "こんにちは、みんな！ まえの かいは「メニューを いただけますか？」って たのんだね。きょうの ごごは ホテルの ロビーで、やさしい りょこうしゃが ふたり、おちゃを のんで いるよ。",
-            "subtitleEn": "Hello, everyone! Last time, we asked, Could we have the menu, please? This afternoon, two friendly travelers are drinking tea in our hotel lobby.",
+            "say": "Hello, everyone! Last time, we asked, Could we have the menu, please? This afternoon, we're back at our hotel, waiting for the elevator in the lobby.",
+            "subtitleJa": "こんにちは、みんな！ まえの かいは「メニューを いただけますか？」って たのんだね。きょうの ごごは ホテルに もどって、ロビーで エレベーターを まって いるよ。",
+            "subtitleEn": "Hello, everyone! Last time, we asked, Could we have the menu, please? This afternoon, we're back at our hotel, waiting for the elevator in the lobby.",
             "gesture": "wave",
             "slide": {
               "title": "Welcome!",
               "items": [
-                "Lift or Elevator?"
+                "Which Floor?"
               ],
               "emoji": "🏨"
             }
@@ -11073,15 +11073,15 @@
           {
             "kind": "goal",
             "lang": "en",
-            "say": "Today's goal. Explain words that are different in the UK and the US. In the UK, people say lift. Both are correct English.",
-            "subtitleJa": "きょうの ゴール。イギリスと アメリカで ちがう ことばを せつめい しよう。「イギリスでは lift って いうよ。」 どちらも ただしい 英語だよ。",
-            "subtitleEn": "Today's goal. Explain words that are different in the UK and the US. In the UK, people say lift. Both are correct English.",
+            "say": "Today's goal. Be kind in the elevator. Ask, Which floor are you going to? Then help with the buttons.",
+            "subtitleJa": "きょうの ゴール。エレベーターで やさしく しよう。「なんがいに いきますか？」と たずねて、ボタンを おして あげよう。",
+            "subtitleEn": "Today's goal. Be kind in the elevator. Ask, Which floor are you going to? Then help with the buttons.",
             "gesture": "point",
             "slide": {
               "title": "Goal",
               "items": [
-                "In the UK, people say lift.",
-                "Both are correct English."
+                "Which floor are you going to?",
+                "The fifth floor, please. ― Sure. I'll press it for you."
               ],
               "emoji": "🎯"
             }
@@ -11105,32 +11105,32 @@
           {
             "kind": "words",
             "lang": "en",
-            "say": "Accent. The way your English sounds. Every accent is beautiful. Accent!",
-            "subtitleJa": "accent。英語の きこえかた、はなしかたの くせ。どの なまりも すてきだよ。アクセント！",
-            "subtitleEn": "Accent. The way your English sounds. Every accent is beautiful. Accent!",
+            "say": "Lobby. The big room near the front door of a hotel. We wait here. Lobby!",
+            "subtitleJa": "lobby。ホテルの いりぐちの ちかくに ある ひろい へや。ここで まつよ。ロビー！",
+            "subtitleEn": "Lobby. The big room near the front door of a hotel. We wait here. Lobby!",
             "gesture": "point",
             "slide": {
               "title": "Words",
               "items": [
-                "accent"
+                "lobby"
               ],
-              "emoji": "🗣️"
+              "emoji": "🛋️"
             },
             "pauseMs": 2000
           },
           {
             "kind": "words",
             "lang": "en",
-            "say": "Dictionary. A big book of words and their meanings. Dictionary!",
-            "subtitleJa": "dictionary。ことばと その いみが のって いる 大きな 本。じしょ！",
-            "subtitleEn": "Dictionary. A big book of words and their meanings. Dictionary!",
+            "say": "Stairs. Step, step, step! We walk up or down. Stairs!",
+            "subtitleJa": "stairs。トン、トン、トン！ あるいて のぼったり おりたり するよ。かいだん！",
+            "subtitleEn": "Stairs. Step, step, step! We walk up or down. Stairs!",
             "gesture": "mime",
             "slide": {
               "title": "Words",
               "items": [
-                "dictionary"
+                "stairs"
               ],
-              "emoji": "📖"
+              "emoji": "🪜"
             },
             "pauseMs": 2000
           },
@@ -11153,15 +11153,16 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Mrs. Brown is from the UK. She says, Let's take the lift. Haru whispers, What's a lift? I tell him, It's an elevator. In the UK, people say lift.",
-            "subtitleJa": "ブラウンさんは イギリスから きたよ。「リフトに のりましょう。」 ハルくんが ひそひそ。「リフトって なに？」 わたしが おしえるよ。「エレベーターの ことよ。イギリスでは lift って いうの。」",
-            "subtitleEn": "Mrs. Brown is from the UK. She says, Let's take the lift. Haru whispers, What's a lift? I tell him, It's an elevator. In the UK, people say lift.",
+            "say": "Ding! The elevator is here. We stand at the back. Mr. Green is next to the buttons. He asks, Which floor are you going to? Kiko says, The fifth floor, please.",
+            "subtitleJa": "チーン！ エレベーターが きたよ。わたしたちは おくに たつ。グリーンさんが ボタンの まえで「なんがいに いきますか？」 キコちゃん「5かいを おねがいします。」",
+            "subtitleEn": "Ding! The elevator is here. We stand at the back. Mr. Green is next to the buttons. He asks, Which floor are you going to? Kiko says, The fifth floor, please.",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
               "items": [
-                "Mrs. Brown said, Let's take the lift. What's a lift?",
-                "It's an elevator. In the UK, people say lift."
+                "Ding! The elevator is here. Let's get in.",
+                "I'm playing Mr. Green! Which floor are you going to?",
+                "The fifth floor, please."
               ],
               "emoji": "🛗"
             }
@@ -11169,32 +11170,32 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Kiko asks, What do people say in the US? Riko says, They say elevator. Mr. Green told me! Then Birimo says, I'm on holiday. Haru says, I'm on vacation!",
-            "subtitleJa": "キコちゃん「アメリカでは なんて いうの？」 リコちゃん「elevator って いうんだって。グリーンさんが おしえて くれたよ！」 それから ビリモ「ホリデーで きて いるの。」 ハルくん「ぼくは バケーション！」",
-            "subtitleEn": "Kiko asks, What do people say in the US? Riko says, They say elevator. Mr. Green told me! Then Birimo says, I'm on holiday. Haru says, I'm on vacation!",
+            "say": "Mr. Green says, Sure. I'll press it for you. Then Riko sees Mrs. Brown. Could you hold the door, please? Haru says, Of course. After you, Mrs. Brown!",
+            "subtitleJa": "グリーンさん「はい。おして おきますね。」 そこへ リコちゃんが ブラウンさんに 気づいたよ。「ドアを おさえて いただけますか？」 ハルくん「もちろん。おさきに どうぞ、ブラウンさん！」",
+            "subtitleEn": "Mr. Green says, Sure. I'll press it for you. Then Riko sees Mrs. Brown. Could you hold the door, please? Haru says, Of course. After you, Mrs. Brown!",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
               "items": [
-                "What do people say in the US?",
-                "They say elevator. Mr. Green told me!",
-                "I'm playing Mrs. Brown! I'm on holiday. Let's take the lift!",
-                "And I'm Mr. Green! I'm on vacation. Let's take the elevator!"
+                "Sure. I'll press it for you. Beep!",
+                "Oh, Mrs. Brown is coming! Could you hold the door, please?",
+                "Of course. After you, Mrs. Brown!"
               ],
-              "emoji": "😄"
+              "emoji": "🚪"
             }
           },
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Here's the point. Different words, same thing. Neither one is better. Both are correct English!",
-            "subtitleJa": "ポイント。ことばは ちがっても、おなじ もの。どちらが いい わけでも ないよ。どちらも ただしい 英語！",
-            "subtitleEn": "Here's the point. Different words, same thing. Neither one is better. Both are correct English!",
+            "say": "Here's the point. Which floor asks about the number. After you means, please go first. Small words, big kindness!",
+            "subtitleJa": "ポイント。Which floor は なんがいかを きく ことば。After you は「おさきに どうぞ」。みじかい ことばで、大きな やさしさ！",
+            "subtitleEn": "Here's the point. Which floor asks about the number. After you means, please go first. Small words, big kindness!",
             "gesture": "nod",
             "slide": {
               "title": "Point",
               "items": [
-                "Both are correct English."
+                "Which floor are you going to?",
+                "Could you hold the door, please? ― Of course. After you."
               ],
               "emoji": "💡"
             }
@@ -11202,15 +11203,15 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Sound time! Lift is short. Lift! Elevator is long. EL-e-va-tor. The first part is strong. Clap on the first part! Elevator.",
-            "subtitleJa": "おとの じかん！ lift は みじかい。lift！ elevator は ながい。EL・e・va・tor。さいしょが つよいよ。さいしょで てを たたいて！ elevator。",
-            "subtitleEn": "Sound time! Lift is short. Lift! Elevator is long. EL-e-va-tor. The first part is strong. Clap on the first part! Elevator.",
+            "say": "Sound time! The soft t again. Elevator. The first part is strong, and the t is soft. Elevator. Waiting.",
+            "subtitleJa": "おとの じかん！ また やわらかい t。elevator（エレヴェイダー）。さいしょが つよくて、t は やわらかい。elevator。waiting（ウェイディング）。",
+            "subtitleEn": "Sound time! The soft t again. Elevator. The first part is strong, and the t is soft. Elevator. Waiting.",
             "gesture": "point",
             "slide": {
               "title": "Sounds",
               "items": [
-                "lift",
-                "elevator"
+                "elevator",
+                "waiting"
               ],
               "emoji": "🛗"
             },
@@ -11219,19 +11220,19 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Holiday is the UK word. Vacation is the US word. Va-CA-tion. The middle is strong. Your turn! Lift. Elevator. Holiday. Vacation.",
-            "subtitleJa": "holiday は イギリス、vacation は アメリカの ことば。va・CA・tion。まんなかが つよいよ。あなたの ばん！ lift。elevator。holiday。vacation。",
-            "subtitleEn": "Holiday is the UK word. Vacation is the US word. Va-CA-tion. The middle is strong. Your turn! Lift. Elevator. Holiday. Vacation.",
+            "say": "Getting. Better. Your turn! Elevator. Waiting. Getting. Better.",
+            "subtitleJa": "getting（ゲディング）。better（ベダー）。あなたの ばん！ elevator。waiting。getting。better。",
+            "subtitleEn": "Getting. Better. Your turn! Elevator. Waiting. Getting. Better.",
             "gesture": "mime",
             "slide": {
               "title": "Sounds",
               "items": [
-                "lift",
                 "elevator",
-                "holiday",
-                "vacation"
+                "waiting",
+                "getting",
+                "better"
               ],
-              "emoji": "🏖️"
+              "emoji": "🏢"
             },
             "pauseMs": 4000
           },
@@ -11291,14 +11292,14 @@
           {
             "kind": "repeat",
             "lang": "en",
-            "say": "Repeat after me. In the UK, people say lift.",
-            "subtitleJa": "まねして いってね。「イギリスでは lift って いうよ。」",
-            "subtitleEn": "Repeat after me. In the UK, people say lift.",
+            "say": "Repeat after me. Which floor are you going to?",
+            "subtitleJa": "まねして いってね。「なんがいに いきますか？」",
+            "subtitleEn": "Repeat after me. Which floor are you going to?",
             "gesture": "nod",
             "slide": {
               "title": "Say it!",
               "items": [
-                "In the UK, people say lift."
+                "Which floor are you going to?"
               ],
               "emoji": "🎤"
             },
@@ -11307,14 +11308,14 @@
           {
             "kind": "repeat",
             "lang": "en",
-            "say": "What do people say in the US? They say elevator.",
-            "subtitleJa": "「アメリカでは なんて いうの？ ― elevator って いうよ。」",
-            "subtitleEn": "What do people say in the US? They say elevator.",
+            "say": "The fifth floor, please. Sure. I'll press it for you.",
+            "subtitleJa": "「5かいを おねがいします。 ― はい。おして おきますね。」",
+            "subtitleEn": "The fifth floor, please. Sure. I'll press it for you.",
             "gesture": "nod",
             "slide": {
               "title": "Say it!",
               "items": [
-                "What do people say in the US? ― They say elevator."
+                "The fifth floor, please. ― Sure. I'll press it for you."
               ],
               "emoji": "🎤"
             },
@@ -11323,31 +11324,30 @@
           {
             "kind": "repeat",
             "lang": "en",
-            "say": "Both are correct English.",
-            "subtitleJa": "「どちらも ただしい 英語だよ。」",
-            "subtitleEn": "Both are correct English.",
+            "say": "Could you hold the door, please? Of course. After you.",
+            "subtitleJa": "「ドアを おさえて いただけますか？ ― もちろん。おさきに どうぞ。」",
+            "subtitleEn": "Could you hold the door, please? Of course. After you.",
             "gesture": "nod",
             "slide": {
               "title": "Say it!",
               "items": [
-                "Both are correct English."
+                "Could you hold the door, please? ― Of course. After you."
               ],
               "emoji": "🎤"
             },
-            "pauseMs": 2500
+            "pauseMs": 3500
           },
           {
             "kind": "repeat",
             "lang": "en",
-            "say": "Your turn! Try another pair. In the UK, people say holiday. Now you explain it!",
-            "subtitleJa": "あなたの ばん！ べつの ペアで やって みよう。「イギリスでは holiday って いうよ。」 こんどは あなたが せつめい して！",
-            "subtitleEn": "Your turn! Try another pair. In the UK, people say holiday. Now you explain it!",
+            "say": "Your turn! You're next to the buttons. A traveler gets in. Ask kindly, with a smile!",
+            "subtitleJa": "あなたの ばん！ あなたは ボタンの まえに いるよ。りょこうしゃが のって きた。にっこり やさしく たずねて みて！",
+            "subtitleEn": "Your turn! You're next to the buttons. A traveler gets in. Ask kindly, with a smile!",
             "gesture": "open_hands",
             "slide": {
               "title": "Say it!",
               "items": [
-                "holiday",
-                "vacation"
+                "Which floor are you going to?"
               ],
               "emoji": "🎤"
             },
@@ -11356,15 +11356,14 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "Quiz time! Mr. Green is from the US. Which word does he use? A, elevator. B, lift. Think!",
-            "subtitleJa": "クイズ！ グリーンさんは アメリカから きたよ。どっちの ことばを つかう？ A、elevator。B、lift。かんがえて！",
-            "subtitleEn": "Quiz time! Mr. Green is from the US. Which word does he use? A, elevator. B, lift. Think!",
+            "say": "Quiz time! Listen. Better. Ten. Which word has a soft t? A, better. B, ten. Think!",
+            "subtitleJa": "クイズ！ きいて。better。ten。やわらかい t は どっち？ A、better。B、ten。かんがえて！",
+            "subtitleEn": "Quiz time! Listen. Better. Ten. Which word has a soft t? A, better. B, ten. Think!",
             "gesture": "think",
             "slide": {
               "title": "Quiz",
               "items": [
-                "lift",
-                "elevator"
+                "better"
               ],
               "emoji": "❓"
             },
@@ -11373,14 +11372,14 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A, elevator! Mrs. Brown says lift. Both are correct English. Great job!",
-            "subtitleJa": "こたえは A、elevator！ ブラウンさんは lift と いうね。どちらも ただしい 英語。おみごと！",
-            "subtitleEn": "It's A, elevator! Mrs. Brown says lift. Both are correct English. Great job!",
+            "say": "It's A, better! The t is between two vowels, so it's soft. Great job!",
+            "subtitleJa": "こたえは A、better！ t が 母音に はさまれて いるから、やわらかく なるよ。おみごと！",
+            "subtitleEn": "It's A, better! The t is between two vowels, so it's soft. Great job!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
-                "Both are correct English."
+                "better"
               ],
               "emoji": "🎉"
             }
@@ -11388,16 +11387,16 @@
           {
             "kind": "wrap",
             "lang": "en",
-            "say": "Well done! You can explain UK and US words, ask about them, and say, Both are correct English. Next, go and talk with Haru! See you!",
-            "subtitleJa": "よく できました！ イギリスと アメリカの ことばを せつめい したり、たずねたり できるし、「どちらも ただしい 英語」と いえるね。このあと ハルくんと おはなし してね！ またね！",
-            "subtitleEn": "Well done! You can explain UK and US words, ask about them, and say, Both are correct English. Next, go and talk with Haru! See you!",
+            "say": "Well done! You can ask, Which floor are you going to? You can help with the buttons and say, After you. Next, go and talk with Haru! See you!",
+            "subtitleJa": "よく できました！「なんがいに いきますか？」と たずねて、ボタンを おして あげて、「おさきに どうぞ」も いえるね。このあと ハルくんと おはなし してね！ またね！",
+            "subtitleEn": "Well done! You can ask, Which floor are you going to? You can help with the buttons and say, After you. Next, go and talk with Haru! See you!",
             "gesture": "clap",
             "slide": {
               "title": "Today's wrap-up",
               "items": [
-                "In the UK, people say lift.",
-                "What do people say in the US? ― They say elevator.",
-                "Both are correct English."
+                "Which floor are you going to?",
+                "The fifth floor, please. ― Sure. I'll press it for you.",
+                "Could you hold the door, please? ― Of course. After you."
               ],
               "emoji": "🌟"
             }
@@ -11432,7 +11431,7 @@
         ],
         "testPoints": [
           "One adult and four children, please. Is there a family discount? で チケットの まいすうを つたえ、わりびきを たずねられる",
-          "イギリスと アメリカの つづりの ちがい（colour ⇔ color・centre ⇔ center・theatre ⇔ theater・favourite ⇔ favorite）"
+          "アメリカ英語の やわらかい t（theater・thirty・little・pretty）"
         ]
       },
       "tpr": [
@@ -11462,26 +11461,26 @@
         }
       ],
       "phonics": {
-        "rule": "uk-us",
+        "rule": "flap-t",
         "focus": [
-          "colour",
-          "centre",
-          "theatre",
-          "favourite"
+          "theater",
+          "thirty",
+          "little",
+          "pretty"
         ],
         "sounds": [
-          "/ˈkʌlə/",
-          "/ˈsentə/",
-          "/ˈθɪətə/",
-          "/ˈfeɪvərɪt/"
+          "/ˈθiːəɾər/",
+          "/ˈθɜːrɾi/",
+          "/ˈlɪɾəl/",
+          "/ˈprɪɾi/"
         ],
         "words": [
-          "colour",
-          "centre",
-          "theatre",
-          "favourite"
+          "theater",
+          "thirty",
+          "little",
+          "pretty"
         ],
-        "tipJa": "イギリスと アメリカで つづりが ちがう ことばが あるよ。colour・favourite（イギリスは u が ある）→ color・favorite（アメリカ）。centre・theatre（イギリスは re で おわる）→ center・theater（アメリカは er で おわる）。よみかたは ほとんど おなじ！"
+        "tipJa": "母音や r の あとの t は やわらかい d に ちかい 音に なる ことが あるよ。theater（シアダー）、thirty（サーディ）、little（リドゥル）、pretty（プリディ）。thirteen は おわりを つよく よむので t は はっきり。thirty と まちがえないでね。"
       },
       "vocab": [
         {
@@ -11506,7 +11505,7 @@
           "emoji": "🖼️"
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, In the UK, people say lift. Today, we visit the City Museum. It's a big stone building near the castle hill, and there's a dinosaur skeleton in the front window! First, we go to the ticket office. I look at the price list and count. We are one adult and four children: Haru, Riko, Kiko, and Birimo. I say to the staff member, One adult and four children, please. Is there a family discount? Say it with me. One adult and four children, please. Is there a family discount? Great! A discount makes the price lower. Let's read the price list. \"City Museum Tickets. Adults, twelve dollars. Children aged six to twelve, six dollars. Children under six, free. Family ticket, for up to two adults and four children visiting together, thirty dollars. Open every day from nine thirty to five. Don't miss the Color Room and the Science Center on the second floor! The Little Theater shows a puppet play at two o'clock.\" How much is a family ticket? Thirty dollars. What time is the puppet play? At two o'clock. Birimo whispers, Do creatures need tickets, too? The staff member smiles and says, Friends of all kinds are welcome, and you count as a child! So the family ticket is perfect for us, and it's cheaper, too. Now, phonics. Today, let's look at spelling. Colour. In the UK, colour has a u. In the US, it's c, o, l, o, r. Centre. In the UK, centre ends with r, e. In the US, center ends with e, r. Theatre. It's the same pattern! In the UK, it ends with r, e. In the US, it ends with e, r. Favourite. In the UK, favourite has a u, too. The sounds are almost the same. Next time, we will tell Skye all about our wonderful day in the city!",
+      "teacherScript": "Hello, everyone! Last time, we said, Which floor are you going to? Today, we visit the City Museum. It's a big stone building near the castle hill, and there's a dinosaur skeleton in the front window! First, we go to the ticket office. I look at the price list and count. We are one adult and four children: Haru, Riko, Kiko, and Birimo. I say to the staff member, One adult and four children, please. Is there a family discount? Say it with me. One adult and four children, please. Is there a family discount? Great! A discount makes the price lower. Let's read the price list. \"City Museum Tickets. Adults, twelve dollars. Children aged six to twelve, six dollars. Children under six, free. Family ticket, for up to two adults and four children visiting together, thirty dollars. Open every day from nine thirty to five. Don't miss the Color Room and the Science Center on the second floor! The Little Theater shows a puppet play at two o'clock.\" How much is a family ticket? Thirty dollars. What time is the puppet play? At two o'clock. Birimo whispers, Do creatures need tickets, too? The staff member smiles and says, Friends of all kinds are welcome, and you count as a child! So the family ticket is perfect for us, and it's cheaper, too. Now, phonics. Today, let's listen to the soft t at the museum. Theater. The Little Theater. Thirty. A family ticket is thirty dollars. Little. A little puppet. Pretty. What a pretty puppet! In all four words, the t is soft and quick. Next time, we will tell Skye all about our wonderful day in the city!",
       "conversation": {
         "scene": "At the ticket office of the City Museum",
         "sceneJa": "シティ・ミュージアムの チケット うりば",
@@ -11561,7 +11560,7 @@
         "highlightsJa": [
           "One adult and four children, please. Is there a family discount?",
           "Yes, there is. A family ticket is thirty dollars. / Where can we see the dinosaur? ― It's in the Science Center, on the second floor.",
-          "colour・centre・theatre・favourite"
+          "theater・thirty・little・pretty"
         ]
       },
       "teacher": {
@@ -11570,9 +11569,9 @@
           {
             "kind": "greet",
             "lang": "en",
-            "say": "Hi, everyone! Last time, we said, In the UK, people say lift. Today, we're at the City Museum. Look in the window. A giant dinosaur!",
-            "subtitleJa": "やあ、みんな！ まえの かいは「イギリスでは lift って いうよ。」と いったね。きょうは シティ・ミュージアムに きたよ。まどを 見て。おおきな きょうりゅう！",
-            "subtitleEn": "Hi, everyone! Last time, we said, In the UK, people say lift. Today, we're at the City Museum. Look in the window. A giant dinosaur!",
+            "say": "Hi, everyone! Last time, we said, Which floor are you going to? Today, we're at the City Museum. Look in the window. A giant dinosaur!",
+            "subtitleJa": "やあ、みんな！ まえの かいは「なんがいに いきますか？」と いったね。きょうは シティ・ミュージアムに きたよ。まどを 見て。おおきな きょうりゅう！",
+            "subtitleEn": "Hi, everyone! Last time, we said, Which floor are you going to? Today, we're at the City Museum. Look in the window. A giant dinosaur!",
             "gesture": "wave",
             "slide": {
               "title": "Welcome!",
@@ -11698,36 +11697,36 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Sound time! Today, look at the spelling. In the UK, colour has a u. In the US, color has no u. Favourite has a u in the UK, too. The sound is the same!",
-            "subtitleJa": "おとの じかん！ きょうは つづりを 見てね。イギリスの colour には u が ある。アメリカの color には u が ない。favourite も イギリスでは u が あるよ。おとは おなじ！",
-            "subtitleEn": "Sound time! Today, look at the spelling. In the UK, colour has a u. In the US, color has no u. Favourite has a u in the UK, too. The sound is the same!",
+            "say": "Sound time! Listen for the soft t. Theater. Thirty. Count to thirty! The t sounds like a quick d.",
+            "subtitleJa": "おとの じかん！ やわらかい t を きこう。theater（シアダー）。thirty（サーディ）。30 まで かぞえよう！ t は すばやい d の ように きこえるよ。",
+            "subtitleEn": "Sound time! Listen for the soft t. Theater. Thirty. Count to thirty! The t sounds like a quick d.",
             "gesture": "point",
             "slide": {
               "title": "Sounds",
               "items": [
-                "colour",
-                "favourite"
+                "theater",
+                "thirty"
               ],
-              "emoji": "🎨"
+              "emoji": "🎭"
             },
             "pauseMs": 2500
           },
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Centre and theatre end with r, e in the UK. In the US, they end with e, r. Both are correct! Your turn. Colour. Centre. Theatre. Favourite.",
-            "subtitleJa": "centre と theatre は、イギリスでは r・e で おわる。アメリカでは e・r で おわるよ。どちらも ただしい！ あなたの ばん。colour。centre。theatre。favourite。",
-            "subtitleEn": "Centre and theatre end with r, e in the UK. In the US, they end with e, r. Both are correct! Your turn. Colour. Centre. Theatre. Favourite.",
+            "say": "Little. Pretty. Your turn. Theater. Thirty. Little. Pretty.",
+            "subtitleJa": "little（リドゥル）。pretty（プリディ）。あなたの ばん。theater。thirty。little。pretty。",
+            "subtitleEn": "Little. Pretty. Your turn. Theater. Thirty. Little. Pretty.",
             "gesture": "mime",
             "slide": {
               "title": "Sounds",
               "items": [
-                "colour",
-                "centre",
-                "theatre",
-                "favourite"
+                "theater",
+                "thirty",
+                "little",
+                "pretty"
               ],
-              "emoji": "🎭"
+              "emoji": "🎟️"
             },
             "pauseMs": 4000
           },
@@ -11851,14 +11850,14 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "Quiz time! Which spelling is from the UK? A, colour with a u. B, color with no u. Think!",
-            "subtitleJa": "クイズ！ イギリスの つづりは どっち？ A、u が ある colour。B、u が ない color。かんがえて！",
-            "subtitleEn": "Quiz time! Which spelling is from the UK? A, colour with a u. B, color with no u. Think!",
+            "say": "Quiz time! Listen. Thirty. Thirteen. Which one has a soft t? A, thirty. B, thirteen. Think!",
+            "subtitleJa": "クイズ！ きいて。thirty。thirteen。やわらかい t は どっち？ A、thirty。B、thirteen。かんがえて！",
+            "subtitleEn": "Quiz time! Listen. Thirty. Thirteen. Which one has a soft t? A, thirty. B, thirteen. Think!",
             "gesture": "think",
             "slide": {
               "title": "Quiz",
               "items": [
-                "colour"
+                "thirty"
               ],
               "emoji": "❓"
             },
@@ -11867,14 +11866,14 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A! In the UK, colour has a u. Both are correct English. Excellent!",
-            "subtitleJa": "こたえは A！ イギリスの colour には u が あるよ。どちらも ただしい 英語。すばらしい！",
-            "subtitleEn": "It's A! In the UK, colour has a u. Both are correct English. Excellent!",
+            "say": "It's A, thirty! In thirteen, the end is strong, so the t is clear. Excellent!",
+            "subtitleJa": "こたえは A、thirty！ thirteen は おわりを つよく よむので、t は はっきり きこえるよ。すばらしい！",
+            "subtitleEn": "It's A, thirty! In thirteen, the end is strong, so the t is clear. Excellent!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
               "items": [
-                "colour"
+                "thirty"
               ],
               "emoji": "🎉"
             }
@@ -11891,7 +11890,7 @@
               "items": [
                 "One adult and four children, please. Is there a family discount?",
                 "Where can we see the dinosaur? ― It's in the Science Center, on the second floor.",
-                "colour"
+                "theater"
               ],
               "emoji": "🌟"
             }
@@ -11926,7 +11925,7 @@
         ],
         "testPoints": [
           "We visited the Clock Tower. Then, we took a boat on the river. で 1日の ことを じゅんばんに 話せる（First / Then / After that / Finally）",
-          "まとめ（lift・colour の イギリス英語、memorize の -ize、necessary の ss、Flight 760 の 読みかた）"
+          "まとめ（water・little の やわらかい t、memorize の -ize、necessary の ss、Flight 760 の 読みかた）"
         ]
       },
       "tpr": [
@@ -11958,27 +11957,27 @@
       "phonics": {
         "rule": "review",
         "focus": [
-          "lift",
-          "colour",
+          "water",
+          "little",
           "-ize",
           "ss",
           "Flight 760"
         ],
         "sounds": [
-          "/lɪft/",
-          "/ˈkʌlə/",
+          "/ˈwɑːɾər/",
+          "/ˈlɪɾəl/",
           "/aɪz/",
           "/s/",
           "/flaɪt ˈsevən ˈsɪksti/"
         ],
         "words": [
-          "lift",
-          "colour",
+          "water",
+          "little",
           "memorize",
           "necessary",
           "Flight 760"
         ],
-        "tipJa": "まとめ。lift（イギリスの エレベーター。アメリカは elevator）、colour（イギリスは u が ある。アメリカは color）、memorize（memory の y を とって ＋ ize → おぼえる）、necessary（c は 1つ、s は 2つ）、Flight 760（seven sixty。2けたずつ よむ）。"
+        "tipJa": "まとめ。water（t が やわらかい。ワーダー）、little（t が やわらかい。リドゥル）、memorize（memory の y を とって ＋ ize → おぼえる）、necessary（c は 1つ、s は 2つ）、Flight 760（seven sixty。2けたずつ よむ）。"
       },
       "vocab": [
         {
@@ -12003,7 +12002,7 @@
           "emoji": "🌇"
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, One adult and four children, please. Is there a family discount? Tonight, Skye flies down to the hotel garden. She wants to hear all about our day in Brightwater. I say, Let's tell the story in order. First, then, after that, and finally. Haru starts. We visited the Clock Tower. Then, we took a boat on the river. Say it with me. We visited the Clock Tower. Then, we took a boat on the river. Great! Visited and took tell Skye that it happened in the past. Skye wrote about her day in her notebook, too. Let's read Skye's notebook. \"My Day in Brightwater. This morning, I flew over the Clock Tower and said hello to the seagulls. Then, I rested on top of the old castle. After that, I watched my friends on a river boat. They waved at me, and I waved my wing back! In the afternoon, I followed them to the City Museum. Finally, I watched a beautiful sunset over the harbor. Every trip is a story!\" Where did Skye rest? On top of the old castle. Where did she watch the sunset? Over the harbor. Then Skye opens the Wing Stamp Book and says, You told your story so well! Here is your fifth stamp. Stamp! It shows a little clock tower. Only one page is empty now. Now, phonics. Let's review. Lift. In the UK, people say lift. In the US, people say elevator. Colour. In the UK, colour has a u. Memorize. Memory, drop the y, and add i, z, e. Necessary. One c and two s's. Flight 760. Read it in two parts. Flight seven sixty. Mrs. Brown is flying home on Flight 760 tomorrow, so we memorize the number and wish her a good trip. Next time, we will write an email to the hotel front desk to ask about the airport bus.",
+      "teacherScript": "Hello, everyone! Last time, we said, One adult and four children, please. Is there a family discount? Tonight, Skye flies down to the hotel garden. She wants to hear all about our day in Brightwater. I say, Let's tell the story in order. First, then, after that, and finally. Haru starts. We visited the Clock Tower. Then, we took a boat on the river. Say it with me. We visited the Clock Tower. Then, we took a boat on the river. Great! Visited and took tell Skye that it happened in the past. Skye wrote about her day in her notebook, too. Let's read Skye's notebook. \"My Day in Brightwater. This morning, I flew over the Clock Tower and said hello to the seagulls. Then, I rested on top of the old castle. After that, I watched my friends on a river boat. They waved at me, and I waved my wing back! In the afternoon, I followed them to the City Museum. Finally, I watched a beautiful sunset over the harbor. Every trip is a story!\" Where did Skye rest? On top of the old castle. Where did she watch the sunset? Over the harbor. Then Skye opens the Wing Stamp Book and says, You told your story so well! Here is your fifth stamp. Stamp! It shows a little clock tower. Only one page is empty now. Now, phonics. Let's review. Water. The t is soft. Little. The t is soft, too. Memorize. Memory, drop the y, and add i, z, e. Necessary. One c and two s's. Flight 760. Read it in two parts. Flight seven sixty. Mrs. Brown is flying home on Flight 760 tomorrow, so we memorize the number and wish her a good trip. Next time, we will write an email to the hotel front desk to ask about the airport bus.",
       "conversation": {
         "scene": "Telling Skye about our day in the hotel garden",
         "sceneJa": "ホテルの にわで スカイに 1日の ことを 話す",
@@ -12058,7 +12057,7 @@
         "highlightsJa": [
           "We visited the Clock Tower. Then, we took a boat on the river.",
           "What did you do after that? ― After that, we had lunch by the river. / Finally, we went to the City Museum. It was a wonderful day!",
-          "lift・colour・memorize・necessary・Flight 760"
+          "water・little・memorize・necessary・Flight 760"
         ]
       },
       "teacher": {
@@ -12211,15 +12210,15 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Sound time! Let's review. Lift. In the US, elevator. Colour. In the UK, it has a u. Memorize. Memory, drop the y, and add i, z, e.",
-            "subtitleJa": "おとの じかん！ ふくしゅう しよう。lift。アメリカでは elevator。colour。イギリスでは u が あるよ。memorize。memory の y を とって、i・z・e を つける。",
-            "subtitleEn": "Sound time! Let's review. Lift. In the US, elevator. Colour. In the UK, it has a u. Memorize. Memory, drop the y, and add i, z, e.",
+            "say": "Sound time! Let's review. Water. The t is soft. Little. The t is soft, too. Memorize. Memory, drop the y, and add i, z, e.",
+            "subtitleJa": "おとの じかん！ ふくしゅう しよう。water。t が やわらかい（ワーダー）。little。t も やわらかい（リドゥル）。memorize。memory の y を とって、i・z・e を つける。",
+            "subtitleEn": "Sound time! Let's review. Water. The t is soft. Little. The t is soft, too. Memorize. Memory, drop the y, and add i, z, e.",
             "gesture": "point",
             "slide": {
               "title": "Sounds",
               "items": [
-                "lift",
-                "colour",
+                "water",
+                "little",
                 "memorize"
               ],
               "emoji": "🧠"
@@ -12229,15 +12228,15 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Necessary. One c and two s's. Flight seven sixty. Read it in two parts. Your turn! Lift. Colour. Memorize. Necessary. Flight seven sixty.",
-            "subtitleJa": "necessary。c は 1つ、s は 2つ。Flight 760。2つに わけて よもう。セブン シックスティ。あなたの ばん！ lift。colour。memorize。necessary。Flight 760。",
-            "subtitleEn": "Necessary. One c and two s's. Flight seven sixty. Read it in two parts. Your turn! Lift. Colour. Memorize. Necessary. Flight seven sixty.",
+            "say": "Necessary. One c and two s's. Flight seven sixty. Read it in two parts. Your turn! Water. Little. Memorize. Necessary. Flight seven sixty.",
+            "subtitleJa": "necessary。c は 1つ、s は 2つ。Flight 760。2つに わけて よもう。セブン シックスティ。あなたの ばん！ water。little。memorize。necessary。Flight 760。",
+            "subtitleEn": "Necessary. One c and two s's. Flight seven sixty. Read it in two parts. Your turn! Water. Little. Memorize. Necessary. Flight seven sixty.",
             "gesture": "mime",
             "slide": {
               "title": "Sounds",
               "items": [
-                "lift",
-                "colour",
+                "water",
+                "little",
                 "memorize",
                 "necessary",
                 "Flight 760"
@@ -12422,7 +12421,7 @@
         ],
         "testPoints": [
           "I'm writing to ask about the airport bus. で、メールの はじめに 書く りゆうを つたえられる（Dear ～, / Best wishes, の かたちも）",
-          "まとめ（Seat 32F の 読みかた、supervise の vis、address の dd と ss、finalize の -ize、holiday の イギリス英語）"
+          "まとめ（Seat 32F の 読みかた、supervise の vis、address の dd と ss、finalize の -ize、computer の やわらかい t）"
         ]
       },
       "tpr": [
@@ -12458,23 +12457,23 @@
           "vis",
           "dd",
           "-ize",
-          "holiday"
+          "computer"
         ],
         "sounds": [
           "/siːt ˈθɜːrti tuː ef/",
           "/vɪz/",
           "/d/",
           "/aɪz/",
-          "/ˈhɒlədeɪ/"
+          "/kəmˈpjuːɾər/"
         ],
         "words": [
           "Seat 32F",
           "supervise",
           "address",
           "finalize",
-          "holiday"
+          "computer"
         ],
-        "tipJa": "まとめ。Seat 32F（thirty-two F。32 は 1つの 数として よむ）、supervise（super ＝ うえから ＋ vis ＝ 見る → 見まもる）、address（d が 2つ、s も 2つ）、finalize（final ＋ ize → さいごまで きめる）、holiday（イギリスの ながい やすみ。アメリカは vacation）。"
+        "tipJa": "まとめ。Seat 32F（thirty-two F。32 は 1つの 数として よむ）、supervise（super ＝ うえから ＋ vis ＝ 見る → 見まもる）、address（d が 2つ、s も 2つ）、finalize（final ＋ ize → さいごまで きめる）、computer（t が やわらかい。コンピューダー）。"
       },
       "vocab": [
         {
@@ -12499,7 +12498,7 @@
           "emoji": "🚏"
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, We visited the Clock Tower. Then, we took a boat on the river. Our trip is almost over. On our last day, we need to get to Brightwater Airport. Is there an airport bus? I say, Let's write an email to the front desk together. I'll send it from the hotel computer in the lobby. An email to a hotel starts with Dear, and then we say why we are writing. I'm writing to ask about the airport bus. Say it with me. I'm writing to ask about the airport bus. Great! Let's read our email. \"Dear Front Desk, I'm writing to ask about the airport bus. Our group of five is leaving on Saturday morning, and our flight leaves at ten thirty. Could you tell me what time the bus leaves the hotel? Is it necessary to book seats? We also have five suitcases. Thank you for a wonderful stay at the Seagull Hotel. We look forward to hearing from you. Best wishes, Ms. Emma and friends, Room 507\" What day is our group leaving? Saturday morning. How many suitcases do we have? Five. Kiko asks, Should we write our home address, too? I say, No, we don't need to. Our room number is enough. An hour later, Mr. Lee replies. The airport bus leaves from the front door at seven fifteen, and seats are free for hotel guests. Birimo says, Mr. Lee writes emails with a smile, too! Now, phonics. Let's review. Seat 32F. Read it seat thirty-two F. Supervise. Super means over, and vis means see. When you supervise, you watch people and make sure they are safe. Address. Two d's and two s's. A, d, d, r, e, s, s. Finalize. Final plus ize. We finalize our plans for the last day. Holiday. In the UK, people say holiday. In the US, people say vacation. Next time, we will read a travel brochure and choose a tour for our last afternoon!",
+      "teacherScript": "Hello, everyone! Last time, we said, We visited the Clock Tower. Then, we took a boat on the river. Our trip is almost over. On our last day, we need to get to Brightwater Airport. Is there an airport bus? I say, Let's write an email to the front desk together. I'll send it from the hotel computer in the lobby. An email to a hotel starts with Dear, and then we say why we are writing. I'm writing to ask about the airport bus. Say it with me. I'm writing to ask about the airport bus. Great! Let's read our email. \"Dear Front Desk, I'm writing to ask about the airport bus. Our group of five is leaving on Saturday morning, and our flight leaves at ten thirty. Could you tell me what time the bus leaves the hotel? Is it necessary to book seats? We also have five suitcases. Thank you for a wonderful stay at the Seagull Hotel. We look forward to hearing from you. Best wishes, Ms. Emma and friends, Room 507\" What day is our group leaving? Saturday morning. How many suitcases do we have? Five. Kiko asks, Should we write our home address, too? I say, No, we don't need to. Our room number is enough. An hour later, Mr. Lee replies. The airport bus leaves from the front door at seven fifteen, and seats are free for hotel guests. Birimo says, Mr. Lee writes emails with a smile, too! Now, phonics. Let's review. Seat 32F. Read it seat thirty-two F. Supervise. Super means over, and vis means see. When you supervise, you watch people and make sure they are safe. Address. Two d's and two s's. A, d, d, r, e, s, s. Finalize. Final plus ize. We finalize our plans for the last day. Computer. The t is soft. We wrote our email on the hotel computer. Next time, we will read a travel brochure and choose a tour for our last afternoon!",
       "conversation": {
         "scene": "Writing an email to the hotel front desk",
         "sceneJa": "ホテルの フロントへ メールを 書く",
@@ -12554,7 +12553,7 @@
         "highlightsJa": [
           "I'm writing to ask about the airport bus.",
           "Could you tell me what time the bus leaves? / We look forward to hearing from you.",
-          "Seat 32F・supervise・address・finalize・holiday"
+          "Seat 32F・supervise・address・finalize・computer"
         ]
       },
       "teacher": {
@@ -12724,9 +12723,9 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Address. Two d's and two s's. Finalize. Final plus i, z, e. Holiday. In the US, vacation. Your turn! Seat thirty-two F. Supervise. Address. Finalize. Holiday.",
-            "subtitleJa": "address。d が 2つ、s も 2つ。finalize。final に ize を つける。holiday。アメリカでは vacation。あなたの ばん！ Seat 32F。supervise。address。finalize。holiday。",
-            "subtitleEn": "Address. Two d's and two s's. Finalize. Final plus i, z, e. Holiday. In the US, vacation. Your turn! Seat thirty-two F. Supervise. Address. Finalize. Holiday.",
+            "say": "Address. Two d's and two s's. Finalize. Final plus i, z, e. Computer. The t is soft. Your turn! Seat thirty-two F. Supervise. Address. Finalize. Computer.",
+            "subtitleJa": "address。d が 2つ、s も 2つ。finalize。final に ize を つける。computer。t が やわらかい（コンピューダー）。あなたの ばん！ Seat 32F。supervise。address。finalize。computer。",
+            "subtitleEn": "Address. Two d's and two s's. Finalize. Final plus i, z, e. Computer. The t is soft. Your turn! Seat thirty-two F. Supervise. Address. Finalize. Computer.",
             "gesture": "mime",
             "slide": {
               "title": "Sounds",
@@ -12735,7 +12734,7 @@
                 "supervise",
                 "address",
                 "finalize",
-                "holiday"
+                "computer"
               ],
               "emoji": "✍️"
             },
@@ -12936,7 +12935,7 @@
         ],
         "testPoints": [
           "Read the brochure. Which tour would you choose? と きかれて、I'd choose ～ because ～. で えらんだ りゆうを 言える",
-          "まとめ（Gate 102 の 読みかた、visitor の vis、excellent の ll、modernize の -ize、theatre の イギリスの つづり）"
+          "まとめ（Gate 102 の 読みかた、visitor の vis、excellent の ll、modernize の -ize、theater の やわらかい t）"
         ]
       },
       "tpr": [
@@ -12972,23 +12971,23 @@
           "vis",
           "ll",
           "-ize",
-          "theatre"
+          "theater"
         ],
         "sounds": [
           "/ɡeɪt wʌn oʊ tuː/",
           "/vɪz/",
           "/l/",
           "/aɪz/",
-          "/ˈθɪətə/"
+          "/ˈθiːəɾər/"
         ],
         "words": [
           "Gate 102",
           "visitor",
           "excellent",
           "modernize",
-          "theatre"
+          "theater"
         ],
-        "tipJa": "まとめ。Gate 102（one oh two。0 は oh と よむ）、visitor（visit ＝ たずねる ＋ or ＝ 人 → かんこうきゃく）、excellent（l が 2つ、おわりは ent）、modernize（modern ＋ ize → あたらしく する）、theatre（イギリスの つづり。アメリカは theater）。"
+        "tipJa": "まとめ。Gate 102（one oh two。0 は oh と よむ）、visitor（visit ＝ たずねる ＋ or ＝ 人 → かんこうきゃく）、excellent（l が 2つ、おわりは ent）、modernize（modern ＋ ize → あたらしく する）、theater（t が やわらかい。シアダー）。"
       },
       "vocab": [
         {
@@ -13013,7 +13012,7 @@
           "emoji": "⛰️"
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, I'm writing to ask about the airport bus. Today is our last full day in Brightwater, and we have one free afternoon. Mr. Lee gives us a bright brochure from the front desk. It shows three tours for visitors. I say, We can only choose one, so let's read carefully. Read the brochure. Which tour would you choose? Say it with me. Read the brochure. Which tour would you choose? Great! Let's read the brochure together. \"Brightwater Afternoon Tours. River Boat Tour. Ride a boat under five old bridges and see the city from the water. One hour. Castle Walk. Walk up the hill with a tour guide and enjoy the best viewpoint in town. About two hours. Wear good shoes! Market Food Tour. Taste fresh fruit, warm bread, and fish soup at the River Market food stalls. Ninety minutes. All tours start at one o'clock in front of the Old Theater. Children must come with an adult.\" Which tour is the longest? The Castle Walk. Where do all the tours start? In front of the Old Theater. Kiko says, I'd choose the River Boat Tour because I love boats. Haru wants the Castle Walk because he loves castles. Birimo wants the Market Food Tour, of course! We already took a boat yesterday, so we vote. The Castle Walk wins, and I promise Birimo a snack at the top. Now, phonics. Let's review. Gate 102. Read it gate one oh two. Zero is oh. Visitor. Visit means go and see, and or means a person. Excellent. Two l's, and it ends with e, n, t. Modernize. Modern plus ize. The Old Theater was modernized last year, so it looks new inside. Theatre. In the UK, theatre ends with r, e. In the US, people write theater. Next time, we will write our own travel journals about this trip!",
+      "teacherScript": "Hello, everyone! Last time, we said, I'm writing to ask about the airport bus. Today is our last full day in Brightwater, and we have one free afternoon. Mr. Lee gives us a bright brochure from the front desk. It shows three tours for visitors. I say, We can only choose one, so let's read carefully. Read the brochure. Which tour would you choose? Say it with me. Read the brochure. Which tour would you choose? Great! Let's read the brochure together. \"Brightwater Afternoon Tours. River Boat Tour. Ride a boat under five old bridges and see the city from the water. One hour. Castle Walk. Walk up the hill with a tour guide and enjoy the best viewpoint in town. About two hours. Wear good shoes! Market Food Tour. Taste fresh fruit, warm bread, and fish soup at the River Market food stalls. Ninety minutes. All tours start at one o'clock in front of the Old Theater. Children must come with an adult.\" Which tour is the longest? The Castle Walk. Where do all the tours start? In front of the Old Theater. Kiko says, I'd choose the River Boat Tour because I love boats. Haru wants the Castle Walk because he loves castles. Birimo wants the Market Food Tour, of course! We already took a boat yesterday, so we vote. The Castle Walk wins, and I promise Birimo a snack at the top. Now, phonics. Let's review. Gate 102. Read it gate one oh two. Zero is oh. Visitor. Visit means go and see, and or means a person. Excellent. Two l's, and it ends with e, n, t. Modernize. Modern plus ize. The Old Theater was modernized last year, so it looks new inside. Theater. The t is soft. All the tours start at the Old Theater. Next time, we will write our own travel journals about this trip!",
       "conversation": {
         "scene": "Choosing a tour from the brochure",
         "sceneJa": "パンフレットを 見て ツアーを えらぶ",
@@ -13068,7 +13067,7 @@
         "highlightsJa": [
           "Read the brochure. Which tour would you choose?",
           "I'd choose the River Boat Tour because I love boats. / How long is the Castle Walk? ― It takes about two hours.",
-          "Gate 102・visitor・excellent・modernize・theatre"
+          "Gate 102・visitor・excellent・modernize・theater"
         ]
       },
       "teacher": {
@@ -13240,9 +13239,9 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Modernize. Modern plus i, z, e. Make it new! Theatre. In the US, theater. Your turn! Gate one oh two. Visitor. Excellent. Modernize. Theatre.",
-            "subtitleJa": "modernize。modern に ize を つけて、あたらしく する。theatre。アメリカでは theater。あなたの ばん！ Gate 102。visitor。excellent。modernize。theatre。",
-            "subtitleEn": "Modernize. Modern plus i, z, e. Make it new! Theatre. In the US, theater. Your turn! Gate one oh two. Visitor. Excellent. Modernize. Theatre.",
+            "say": "Modernize. Modern plus i, z, e. Make it new! Theater. The t is soft. Your turn! Gate one oh two. Visitor. Excellent. Modernize. Theater.",
+            "subtitleJa": "modernize。modern に ize を つけて、あたらしく する。theater。t が やわらかい（シアダー）。あなたの ばん！ Gate 102。visitor。excellent。modernize。theater。",
+            "subtitleEn": "Modernize. Modern plus i, z, e. Make it new! Theater. The t is soft. Your turn! Gate one oh two. Visitor. Excellent. Modernize. Theater.",
             "gesture": "mime",
             "slide": {
               "title": "Sounds",
@@ -13251,7 +13250,7 @@
                 "visitor",
                 "excellent",
                 "modernize",
-                "theatre"
+                "theater"
               ],
               "emoji": "🎭"
             },
@@ -13452,7 +13451,7 @@
         ],
         "testPoints": [
           "On the first day, we visited the market. The best part was the boat ride. で たびの にっきを 書ける",
-          "まとめ（7:15 の 読みかた、visit の vis、tomorrow の rr、realize の -ize、favourite の イギリスの つづり）"
+          "まとめ（7:15 の 読みかた、visit の vis、tomorrow の rr、realize の -ize、beautiful の やわらかい t）"
         ]
       },
       "tpr": [
@@ -13488,23 +13487,23 @@
           "vis",
           "rr",
           "-ize",
-          "favourite"
+          "beautiful"
         ],
         "sounds": [
           "/ˈsevən fɪfˈtiːn/",
           "/vɪz/",
           "/r/",
           "/aɪz/",
-          "/ˈfeɪvərɪt/"
+          "/ˈbjuːɾəfəl/"
         ],
         "words": [
           "7:15",
           "visit",
           "tomorrow",
           "realize",
-          "favourite"
+          "beautiful"
         ],
-        "tipJa": "まとめ。7:15（seven fifteen。fifteen は おわりを つよく。fifty と まちがえないで）、visit（vis ＝ 見る → 見に いく）、tomorrow（m は 1つ、r は 2つ）、realize（real ＋ ize → 気づく）、favourite（イギリスは u が ある。アメリカは favorite）。"
+        "tipJa": "まとめ。7:15（seven fifteen。fifteen は おわりを つよく。fifty と まちがえないで）、visit（vis ＝ 見る → 見に いく）、tomorrow（m は 1つ、r は 2つ）、realize（real ＋ ize → 気づく）、beautiful（t が やわらかい。ビューディフル）。"
       },
       "vocab": [
         {
@@ -13529,7 +13528,7 @@
           "emoji": "🧴"
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, Read the brochure. Which tour would you choose? Tonight is our last night in Brightwater. I give each of you a small notebook. I say, A travel journal helps you remember your trip forever. Write what you did, and then write your favorite part. Riko writes first. On the first day, we visited the market. The best part was the boat ride. Say it with me. On the first day, we visited the market. The best part was the boat ride. Great! Kiko glues her museum ticket on her page, and Haru draws the Clock Tower. Let's read Riko's journal. \"My Travel Journal. On the first day, we visited the River Market. I tried a sweet orange from a food stall. On the second day, we went to the City Museum. I was surprised by the giant dinosaur. The best part was the boat ride on the river, because Skye flew right next to our boat. Tomorrow, the airport bus leaves at seven fifteen in the morning. Now I realize that polite words really open doors!\" What surprised Riko at the museum? The giant dinosaur. Why was the boat ride the best part? Because Skye flew next to the boat. Birimo writes only one line. The best part was all the food. Everyone laughs. Now, phonics. Let's review. Seven fifteen. Fifteen has a strong end. Fifteen, not fifty. Visit. Vis means see. When you visit, you go and see a place or a person. Tomorrow. One m and two r's. T, o, m, o, r, r, o, w. Realize. Real plus ize. It means to suddenly understand something. Favourite. In the UK, favourite has a u. In the US, people write favorite. Next time, we will go back to the airport and use all our polite requests one more time!",
+      "teacherScript": "Hello, everyone! Last time, we said, Read the brochure. Which tour would you choose? Tonight is our last night in Brightwater. I give each of you a small notebook. I say, A travel journal helps you remember your trip forever. Write what you did, and then write your favorite part. Riko writes first. On the first day, we visited the market. The best part was the boat ride. Say it with me. On the first day, we visited the market. The best part was the boat ride. Great! Kiko glues her museum ticket on her page, and Haru draws the Clock Tower. Let's read Riko's journal. \"My Travel Journal. On the first day, we visited the River Market. I tried a sweet orange from a food stall. On the second day, we went to the City Museum. I was surprised by the giant dinosaur. The best part was the boat ride on the river, because Skye flew right next to our boat. Tomorrow, the airport bus leaves at seven fifteen in the morning. Now I realize that polite words really open doors!\" What surprised Riko at the museum? The giant dinosaur. Why was the boat ride the best part? Because Skye flew next to the boat. Birimo writes only one line. The best part was all the food. Everyone laughs. Now, phonics. Let's review. Seven fifteen. Fifteen has a strong end. Fifteen, not fifty. Visit. Vis means see. When you visit, you go and see a place or a person. Tomorrow. One m and two r's. T, o, m, o, r, r, o, w. Realize. Real plus ize. It means to suddenly understand something. Beautiful. The t is soft. What a beautiful trip! Next time, we will go back to the airport and use all our polite requests one more time!",
       "conversation": {
         "scene": "Writing travel journals on the last night",
         "sceneJa": "さいごの よるに りょこうきを 書く",
@@ -13584,7 +13583,7 @@
         "highlightsJa": [
           "On the first day, we visited the market. The best part was the boat ride.",
           "On the second day, we went to the museum. I was surprised by the dinosaur. / Next time, I want to visit the castle again.",
-          "7:15・visit・tomorrow・realize・favourite"
+          "7:15・visit・tomorrow・realize・beautiful"
         ]
       },
       "teacher": {
@@ -13752,9 +13751,9 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Tomorrow. One m, two r's. Realize. Real plus i, z, e. Favourite. In the US, favorite. Your turn! Seven fifteen. Visit. Tomorrow. Realize. Favourite.",
-            "subtitleJa": "tomorrow。m は 1つ、r は 2つ。realize。real に ize を つける。favourite。アメリカでは favorite。あなたの ばん！ 7:15。visit。tomorrow。realize。favourite。",
-            "subtitleEn": "Tomorrow. One m, two r's. Realize. Real plus i, z, e. Favourite. In the US, favorite. Your turn! Seven fifteen. Visit. Tomorrow. Realize. Favourite.",
+            "say": "Tomorrow. One m, two r's. Realize. Real plus i, z, e. Beautiful. The t is soft. Your turn! Seven fifteen. Visit. Tomorrow. Realize. Beautiful.",
+            "subtitleJa": "tomorrow。m は 1つ、r は 2つ。realize。real に ize を つける。beautiful。t が やわらかい（ビューディフル）。あなたの ばん！ 7:15。visit。tomorrow。realize。beautiful。",
+            "subtitleEn": "Tomorrow. One m, two r's. Realize. Real plus i, z, e. Beautiful. The t is soft. Your turn! Seven fifteen. Visit. Tomorrow. Realize. Beautiful.",
             "gesture": "mime",
             "slide": {
               "title": "Sounds",
@@ -13763,7 +13762,7 @@
                 "visit",
                 "tomorrow",
                 "realize",
-                "favourite"
+                "beautiful"
               ],
               "emoji": "💡"
             },
@@ -13964,7 +13963,7 @@
         ],
         "testPoints": [
           "Would you mind helping us? Do you know where the check-in counter is? で、たびで ならった ていねいな たのみかたを つかえる",
-          "まとめ（Flight 318 の 読みかた、visa の vis、luggage の gg、apologize の -ize、elevator の アメリカ英語）"
+          "まとめ（Flight 318 の 読みかた、visa の vis、luggage の gg、apologize の -ize、elevator の やわらかい t）"
         ]
       },
       "tpr": [
@@ -14007,7 +14006,7 @@
           "/vɪz/",
           "/ɡ/",
           "/aɪz/",
-          "/ˈelɪveɪtər/"
+          "/ˈeləveɪɾər/"
         ],
         "words": [
           "Flight 318",
@@ -14016,7 +14015,7 @@
           "apologize",
           "elevator"
         ],
-        "tipJa": "まとめ。Flight 318（three eighteen。eighteen は おわりを つよく）、visa（vis ＝ 見る → 国に 入る きょかの しるし）、luggage（g が 2つ、おわりは age）、apologize（apology の y を とって ＋ ize → あやまる）、elevator（アメリカの ことば。イギリスは lift）。"
+        "tipJa": "まとめ。Flight 318（three eighteen。eighteen は おわりを つよく）、visa（vis ＝ 見る → 国に 入る きょかの しるし）、luggage（g が 2つ、おわりは age）、apologize（apology の y を とって ＋ ize → あやまる）、elevator（t が やわらかい。エレヴェイダー。さいしょの EL を つよく）。"
       },
       "vocab": [
         {
@@ -14041,7 +14040,7 @@
           "emoji": "🔑"
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, On the first day, we visited the market. The best part was the boat ride. This morning, we take the airport bus at seven fifteen and say goodbye to Mr. Lee. He waves from the front door with a big smile. Now we are back at Brightwater Airport. It's very busy, and we can't see the check-in counters. I keep everyone close and stop a friendly staff member. I say, Excuse me. Would you mind helping us? Do you know where the check-in counter is? Say it with me. Would you mind helping us? Do you know where the check-in counter is? Great! That's two polite requests in a row. The staff member says, Not at all. It's next to the gift shop. Let's read the departures board. \"Brightwater Airport Departures. Flight 318 to Skyport, ten thirty, gate 6, on time. Flight 452 to Seashell Bay, ten fifty, gate 9, delayed. Flight 117 to Coral Island, eleven twenty, gate 3, on time. Please check in at least two hours before your flight. Have your passport and boarding pass ready. Thank you for visiting Brightwater. Please come back soon!\" What time does Flight 318 leave? At ten thirty. Which flight is delayed? Flight 452. At the counter, Kiko asks, Could I have a window seat, please? The clerk says, Certainly. Then we buy souvenirs at the gift shop. Haru chooses a Clock Tower keychain, and Riko buys a postcard for Skye. Now, phonics. Let's review. Flight 318. Read it flight three eighteen. Visa. Vis means see. A visa is a paper that lets you enter a country. Luggage. Two g's, and it ends with a, g, e. Apologize. Apology, drop the y, and add i, z, e. Elevator. In the US, people say elevator. In the UK, people say lift. Next time, we will fly home to the Airport of Wings for our big Travel Talk Show!",
+      "teacherScript": "Hello, everyone! Last time, we said, On the first day, we visited the market. The best part was the boat ride. This morning, we take the airport bus at seven fifteen and say goodbye to Mr. Lee. He waves from the front door with a big smile. Now we are back at Brightwater Airport. It's very busy, and we can't see the check-in counters. I keep everyone close and stop a friendly staff member. I say, Excuse me. Would you mind helping us? Do you know where the check-in counter is? Say it with me. Would you mind helping us? Do you know where the check-in counter is? Great! That's two polite requests in a row. The staff member says, Not at all. It's next to the gift shop. Let's read the departures board. \"Brightwater Airport Departures. Flight 318 to Skyport, ten thirty, gate 6, on time. Flight 452 to Seashell Bay, ten fifty, gate 9, delayed. Flight 117 to Coral Island, eleven twenty, gate 3, on time. Please check in at least two hours before your flight. Have your passport and boarding pass ready. Thank you for visiting Brightwater. Please come back soon!\" What time does Flight 318 leave? At ten thirty. Which flight is delayed? Flight 452. At the counter, Kiko asks, Could I have a window seat, please? The clerk says, Certainly. Then we buy souvenirs at the gift shop. Haru chooses a Clock Tower keychain, and Riko buys a postcard for Skye. Now, phonics. Let's review. Flight 318. Read it flight three eighteen. Visa. Vis means see. A visa is a paper that lets you enter a country. Luggage. Two g's, and it ends with a, g, e. Apologize. Apology, drop the y, and add i, z, e. Elevator. The first part is strong, and the t is soft. Next time, we will fly home to the Airport of Wings for our big Travel Talk Show!",
       "conversation": {
         "scene": "Going home from Brightwater Airport",
         "sceneJa": "ブライトウォーター空港から かえる",
@@ -14267,9 +14266,9 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Apologize. Apology, drop the y, and add i, z, e. Elevator. In the UK, lift. Your turn! Flight three eighteen. Visa. Luggage. Apologize. Elevator.",
-            "subtitleJa": "apologize。apology の y を とって、i・z・e を つける。elevator。イギリスでは lift。あなたの ばん！ Flight 318。visa。luggage。apologize。elevator。",
-            "subtitleEn": "Apologize. Apology, drop the y, and add i, z, e. Elevator. In the UK, lift. Your turn! Flight three eighteen. Visa. Luggage. Apologize. Elevator.",
+            "say": "Apologize. Apology, drop the y, and add i, z, e. Elevator. The t is soft. Your turn! Flight three eighteen. Visa. Luggage. Apologize. Elevator.",
+            "subtitleJa": "apologize。apology の y を とって、i・z・e を つける。elevator。t が やわらかい（エレヴェイダー）。あなたの ばん！ Flight 318。visa。luggage。apologize。elevator。",
+            "subtitleEn": "Apologize. Apology, drop the y, and add i, z, e. Elevator. The t is soft. Your turn! Flight three eighteen. Visa. Luggage. Apologize. Elevator.",
             "gesture": "mime",
             "slide": {
               "title": "Sounds",
@@ -14479,7 +14478,7 @@
         ],
         "testPoints": [
           "Traveling is the best way to learn! で ワールド34 の まとめの ことばを 言い、Could you ～? / Would you mind ～ing? / I'm afraid ～. / Thank you for ～. を つかって たびの ことを 話せる",
-          "ワールド34 の まとめ（Flight 205 の 読みかた、visibility の vis、recommend の mm、memorize の -ize、vacation の アメリカ英語）"
+          "ワールド34 の まとめ（Flight 205 の 読みかた、visibility の vis、recommend の mm、memorize の -ize、city の やわらかい t）"
         ]
       },
       "tpr": [
@@ -14515,23 +14514,23 @@
           "vis",
           "mm",
           "-ize",
-          "vacation"
+          "city"
         ],
         "sounds": [
           "/flaɪt tuː oʊ faɪv/",
           "/vɪz/",
           "/m/",
           "/aɪz/",
-          "/veɪˈkeɪʃən/"
+          "/ˈsɪɾi/"
         ],
         "words": [
           "Flight 205",
           "visibility",
           "recommend",
           "memorize",
-          "vacation"
+          "city"
         ],
-        "tipJa": "ワールド34 の まとめ。Flight 205（two oh five。0 は oh と よむ）、visibility（visible ＝ 見える ＋ ity → 見とおし）、recommend（c は 1つ、m は 2つ）、memorize（memory の y を とって ＋ ize → おぼえる）、vacation（アメリカの ことば。CA を つよく。イギリスは holiday）。"
+        "tipJa": "ワールド34 の まとめ。Flight 205（two oh five。0 は oh と よむ）、visibility（visible ＝ 見える ＋ ity → 見とおし）、recommend（c は 1つ、m は 2つ）、memorize（memory の y を とって ＋ ize → おぼえる）、city（t が やわらかい。シディ）。"
       },
       "vocab": [
         {
@@ -14556,7 +14555,7 @@
           "emoji": "✉️"
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, Would you mind helping us? Do you know where the check-in counter is? We're back! Our plane landed at the Airport of Wings, and today we're on the observation deck. Visibility is perfect, so we can see the white wing roof and the blue sea. It's time for the World 34 Travel Talk Show! Haru holds the microphone and tells the story of Flight 205. Riko talks about the City Museum, and Kiko shows her travel journal. Birimo shows everyone his Clock Tower keychain. Then I say, We learned so many polite words on this trip. Traveling is the best way to learn! Say it with me. Traveling is the best way to learn! Wonderful! Suddenly, Skye lands on the railing with a letter in her beak. Let's read the letter. \"Dear friends of the Airport of Wings, Congratulations on finishing your trip! You asked politely, solved problems calmly, and thanked everyone you met. Now, children from many places are going to meet at the Hall of Wisdom. They will share ideas and talk together about our world. We would love you to join us. Please come with your teacher. Your new friends are waiting!\" Where will the children meet? At the Hall of Wisdom. Who should come with the friends? Their teacher. Skye smiles and says, Congratulations! Here is your sixth stamp! Stamp! Then something amazing happens. The six stamps make a picture of a big building with a round roof. That's the Hall of Wisdom! Now, phonics. Let's review. Flight 205. Read it flight two oh five. Visibility. Visible means you can see it, so visibility means how far you can see. Recommend. One c and two m's. Memorize. Memory, drop the y, and add i, z, e. Vacation. In the US, people say vacation. In the UK, people say holiday. Goodbye, Skye! Thank you, Airport of Wings! See you at the Hall of Wisdom!",
+      "teacherScript": "Hello, everyone! Last time, we said, Would you mind helping us? Do you know where the check-in counter is? We're back! Our plane landed at the Airport of Wings, and today we're on the observation deck. Visibility is perfect, so we can see the white wing roof and the blue sea. It's time for the World 34 Travel Talk Show! Haru holds the microphone and tells the story of Flight 205. Riko talks about the City Museum, and Kiko shows her travel journal. Birimo shows everyone his Clock Tower keychain. Then I say, We learned so many polite words on this trip. Traveling is the best way to learn! Say it with me. Traveling is the best way to learn! Wonderful! Suddenly, Skye lands on the railing with a letter in her beak. Let's read the letter. \"Dear friends of the Airport of Wings, Congratulations on finishing your trip! You asked politely, solved problems calmly, and thanked everyone you met. Now, children from many places are going to meet at the Hall of Wisdom. They will share ideas and talk together about our world. We would love you to join us. Please come with your teacher. Your new friends are waiting!\" Where will the children meet? At the Hall of Wisdom. Who should come with the friends? Their teacher. Skye smiles and says, Congratulations! Here is your sixth stamp! Stamp! Then something amazing happens. The six stamps make a picture of a big building with a round roof. That's the Hall of Wisdom! Now, phonics. Let's review. Flight 205. Read it flight two oh five. Visibility. Visible means you can see it, so visibility means how far you can see. Recommend. One c and two m's. Memorize. Memory, drop the y, and add i, z, e. City. The t is soft. We loved the city of Brightwater! Goodbye, Skye! Thank you, Airport of Wings! See you at the Hall of Wisdom!",
       "conversation": {
         "scene": "The World 34 Travel Talk Show on the observation deck",
         "sceneJa": "てんぼう デッキで ワールド34 たびの トークショー",
@@ -14616,7 +14615,7 @@
         "highlightsJa": [
           "Traveling is the best way to learn!",
           "Congratulations! Here is your sixth stamp! / Look! The stamps make a picture of a big building! ― It has a round roof!",
-          "Flight 205・visibility・recommend・memorize・vacation"
+          "Flight 205・visibility・recommend・memorize・city"
         ]
       },
       "teacher": {
@@ -14787,9 +14786,9 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Memorize. Memory, drop the y, and add i, z, e. Vacation. Va-CA-tion. Your turn! Flight two oh five. Visibility. Recommend. Memorize. Vacation.",
-            "subtitleJa": "memorize。memory の y を とって、i・z・e を つける。vacation。va・CA・tion。あなたの ばん！ Flight 205。visibility。recommend。memorize。vacation。",
-            "subtitleEn": "Memorize. Memory, drop the y, and add i, z, e. Vacation. Va-CA-tion. Your turn! Flight two oh five. Visibility. Recommend. Memorize. Vacation.",
+            "say": "Memorize. Memory, drop the y, and add i, z, e. City. The t is soft. Your turn! Flight two oh five. Visibility. Recommend. Memorize. City.",
+            "subtitleJa": "memorize。memory の y を とって、i・z・e を つける。city。t が やわらかい（シディ）。あなたの ばん！ Flight 205。visibility。recommend。memorize。city。",
+            "subtitleEn": "Memorize. Memory, drop the y, and add i, z, e. City. The t is soft. Your turn! Flight two oh five. Visibility. Recommend. Memorize. City.",
             "gesture": "mime",
             "slide": {
               "title": "Sounds",
@@ -14798,9 +14797,9 @@
                 "visibility",
                 "recommend",
                 "memorize",
-                "vacation"
+                "city"
               ],
-              "emoji": "🏖️"
+              "emoji": "🏙️"
             },
             "pauseMs": 4500
           },

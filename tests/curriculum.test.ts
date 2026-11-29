@@ -39,7 +39,7 @@ import { abbrOf, autoOf, casualOf, icOf, transOf, w30FocusOf } from "@/lib/curri
 import { familyOf as familyOf31, personOf as personOf31, portOf, structOf, w31FocusOf, yearOf } from "@/lib/curriculum/w31Phonics";
 import { alOf, dataOf, directionOf, geoOf, numberOf, w32FocusOf } from "@/lib/curriculum/w32Phonics";
 import { jectOf, listOf, nounEndOf, proofOf, ruptOf, w33FocusOf } from "@/lib/curriculum/w33Phonics";
-import { doubleOf, izeOf, travelNumberOf, ukUsOf, visOf, w34FocusOf } from "@/lib/curriculum/w34Phonics";
+import { doubleOf, flapTOf, izeOf, travelNumberOf, visOf, w34FocusOf } from "@/lib/curriculum/w34Phonics";
 import { contrastOf, formalOf, interCoOf, ityOf, rootOf, w35FocusOf } from "@/lib/curriculum/w35Phonics";
 import { academicOf, bioOf, ologyOf, pauseOf, unitOf, w36FocusOf } from "@/lib/curriculum/w36Phonics";
 import { adverbOf, simileOf, soundWordOf, storyVerbOf, suspenseOf, w37FocusOf } from "@/lib/curriculum/w37Phonics";
@@ -3726,7 +3726,7 @@ describe("カリキュラム: ワールド34 の決まりごと（つばさの�
   const allEn = (l: (typeof LESSONS)[number]) => [l.teacherScript, ...l.school.expressions.map((e) => e.en), ...l.tpr.map((t) => t.en), ...l.conversation!.lines.map((x) => x.en), l.conversation!.aiTask.starterEn].join(" ");
   const said = (n: number) => at(n)!.conversation!.lines.map((x) => x.en).join(" ");
   const core = (n: number) => at(n)!.school.expressions.find((e) => e.core)!.en;
-  const kind = (w: string) => (travelNumberOf(w) ? "number" : visOf(w) ? "vis" : doubleOf(w) ? "double" : izeOf(w) ? "ize" : ukUsOf(w) ? "ukus" : "?");
+  const kind = (w: string) => (travelNumberOf(w) ? "number" : visOf(w) ? "vis" : doubleOf(w) ? "double" : izeOf(w) ? "ize" : flapTOf(w) ? "flap" : "?");
 
   it("ワールド34 は 991〜1020 の 30 レッスン、ステージ4・B1、学年の めやすは 高校初級", () => {
     if (w34.length === 0) return; // 未作成ならスキップ
@@ -3744,18 +3744,18 @@ describe("カリキュラム: ワールド34 の決まりごと（つばさの�
     if (w34.length === 0) return;
     const titles = ["The Airport of Wings", "Checking In", "Window or Aisle?", "Gate 23B", "At the Airport", "On the Plane", "The Purpose of Your Visit", "Transfer to Another Flight", "Changing Money", "Lesson 1000 Welcome!",
       "I Have a Reservation", "Would You Mind…?", "Do You Know Where…?", "Could You Recommend…?", "Hotel Role-Play", "My Suitcase Didn't Arrive", "I'm Afraid It's Broken", "Could You Change It Instead?", "I Lost My Passport", "Problem Solved!",
-      "Exploring the City", "At the Restaurant", "Lift or Elevator?", "Museum Tickets", "A Day in the City", "An Email to the Hotel", "Travel Brochure", "My Travel Journal", "Airport of Wings Review", "World 34 Grand Review"];
+      "Exploring the City", "At the Restaurant", "Which Floor?", "Museum Tickets", "A Day in the City", "An Email to the Hotel", "Travel Brochure", "My Travel Journal", "Airport of Wings Review", "World 34 Grand Review"];
     expect(w34.map((l) => l.title)).toEqual(titles);
   });
 
-  it("フォニックス: 空港の 数字 → vis → 2つ ならぶ 文字 → -ize → イギリスと アメリカ（各ブロックの 5回目と L1016〜1020 は ふりかえり）", () => {
+  it("フォニックス: 空港の 数字 → vis → 2つ ならぶ 文字 → -ize → アメリカ英語の やわらかい t（各ブロックの 5回目と L1016〜1020 は ふりかえり）", () => {
     if (w34.length === 0) return;
     const rule = (a: number, b: number, r: string) => range(a, b).forEach((l) => expect(l.phonics.rule, `L${l.lessonNo}`).toBe(r));
     rule(991, 994, "travel-number");
     rule(996, 999, "root-vis");
     rule(1001, 1004, "double-letters");
     rule(1006, 1009, "suffix-ize");
-    rule(1011, 1014, "uk-us");
+    rule(1011, 1014, "flap-t");
     for (const n of [995, 1000, 1005, 1010, 1015, 1016, 1017, 1018, 1019, 1020]) expect(at(n)!.phonics.rule, `L${n}`).toBe("review");
     // どの ことばも ワールド34 の 表に あり、その focus が レッスンの focus に ある（focus には かならず ことばが ある）
     for (const l of w34) {
@@ -3767,17 +3767,22 @@ describe("カリキュラム: ワールド34 の決まりごと（つばさの�
       expect(l.phonics.sounds.length, `L${l.lessonNo}`).toBe(l.phonics.focus.length);
       for (const f of l.phonics.focus) expect(l.phonics.words.some((w) => w34FocusOf(w) === f), `L${l.lessonNo} ${f}`).toBe(true);
     }
-    // 計画の ことば（便名・ゲート・イギリスと アメリカ）
+    // 計画の ことば（便名・ゲート・やわらかい t）
     const all = w34.flatMap((l) => l.phonics.words);
-    expect(all).toEqual(expect.arrayContaining(["Flight 205", "Gate 23B", "visit", "visa", "recommend", "apologize", "lift", "elevator", "holiday", "vacation", "colour"]));
+    expect(all).toEqual(expect.arrayContaining(["Flight 205", "Gate 23B", "visit", "visa", "recommend", "apologize", "water", "city", "butter", "elevator", "theater"]));
     // 数字は 便名・時刻・座席・ゲートが そろう
     expect(new Set(range(991, 994).flatMap((l) => l.phonics.words).map((w) => travelNumberOf(w)!.kind))).toEqual(new Set(["flight", "time", "seat", "gate"]));
-    // イギリスと アメリカは 両がわと つづりが そろう
-    const uk = range(1011, 1014).flatMap((l) => l.phonics.words).map((w) => ukUsOf(w)!);
-    expect(new Set(uk.map((u) => u.side))).toEqual(new Set(["UK", "US"]));
-    expect(uk.some((u) => u.kind === "spelling")).toBe(true);
+    // やわらかい t は 1回 4語・ぜんぶ ちがう ことば。どの ことばにも t が あり、音（IPA）は ɾ（やわらかい t）
+    const flap = range(1011, 1014).flatMap((l) => l.phonics.words.map((w, i) => [w, l.phonics.sounds[i]] as const));
+    expect(flap).toHaveLength(16);
+    expect(new Set(flap.map(([w]) => w)).size).toBe(16);
+    for (const [w, ipa] of flap) {
+      expect(flapTOf(w), w).not.toBeNull();
+      expect(w, w).toContain("t");
+      expect(ipa, w).toContain("ɾ");
+    }
     // ふりかえり L1016〜1020 は 5つの きまりを ぜんぶ ふくむ
-    for (const l of range(1016, 1020)) expect(new Set(l.phonics.words.map(kind)), `L${l.lessonNo}`).toEqual(new Set(["number", "vis", "double", "ize", "ukus"]));
+    for (const l of range(1016, 1020)) expect(new Set(l.phonics.words.map(kind)), `L${l.lessonNo}`).toEqual(new Set(["number", "vis", "double", "ize", "flap"]));
   });
 
   it("文法・会話スキルの 型が 計画どおり入っている（core の 表現）", () => {
@@ -3795,7 +3800,7 @@ describe("カリキュラム: ワールド34 の決まりごと（つばさの�
     expect(core(998)).toMatch(/transfer/);
     expect(core(1001)).toMatch(/^I have a reservation under the name /);
     expect(core(1005)).toMatch(/^I'd like to .*\. Could you /);
-    expect(core(1013)).toMatch(/^In the UK, people say lift\.$/);
+    expect(core(1013)).toBe("Which floor are you going to?");
     expect(core(1014)).toMatch(/discount\?$/);
     expect(core(1015)).toMatch(/^We visited .*\. Then, we /);
     expect(core(1016)).toMatch(/^I'm writing to ask about /);

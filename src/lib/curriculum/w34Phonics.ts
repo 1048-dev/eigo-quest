@@ -6,14 +6,14 @@
  * - 語根 vis: 「vis（見る）の ことば。英語の せつめいに あう ことばは どれ？」（a paper or stamp that lets you enter a country → visa / vision / visit）
  * - 2つ ならぶ 文字: 「ただしい つづりは どれ？（2つ ならぶ 文字に 気を つけよう）」（Could you ＿＿ a good restaurant? → recommend / reccomend / recomend）
  * - -ize の 動詞: 「-ize を つけて 動詞に すると？ ただしい つづりは どれ？」（apology（あやまる こと）→ ＿＿（あやまる）→ apologize / apologyize / appologize）
- * - イギリス英語と アメリカ英語: 「イギリス英語では なんと いう？」（アメリカ: elevator → イギリス: ＿＿ → lift / flat / queue）・
- *   「イギリスの つづりは どれ？」（アメリカ: color → イギリス: ＿＿ → colour / colur / coulor）
+ * - アメリカ英語の やわらかい t: 「アメリカ英語の やわらかい t。きこえる 音に ちかいのは どれ？」（water（みず）→ ワーダー / ウォーター / ワッター）。音は その ことば
+ *   （run12 決定 1: L1011〜1014 は アメリカ英語だけの 内容に かえた）
  *
  * focus の かきかた:
  * - 数字は その ことば そのもの（"Flight 205" "10:45" "Seat 14A" "Gate 23B"）。vis は "vis"。2つ ならぶ 文字は その 文字（"mm" "cc" "dd" …）。
- * - -ize は "-ize"。イギリス英語と アメリカ英語は その ことば そのもの（"lift" "elevator" "colour"）。
- * まちがいの 選択肢は 表に 手で 書く（数字は ほかの 数の 読みかた、vis・イギリスと アメリカの ことばは 表に ある ことば、
- * 2つ ならぶ 文字・-ize・イギリスの つづりは ない ことば だけ）。
+ * - -ize は "-ize"。やわらかい t は その ことば そのもの（"water" "city" "elevator"）。
+ * まちがいの 選択肢は 表に 手で 書く（数字は ほかの 数の 読みかた、vis は 表に ある ことば、
+ * 2つ ならぶ 文字・-ize は ない ことば だけ、やわらかい t は カタカナの ちがう 音）。
  */
 
 /** ワールド34 が はじまる レッスン（それより前の 回では ワールド34 の 問題に しない） */
@@ -220,70 +220,58 @@ export function izeDisplay(q: IzeQuestion): string {
 }
 
 export function izeWhy(q: IzeQuestion): string {
-  return `${q.answer}（${q.how}）。-ize を つけると「〜に する・〜する」と いう 動詞に なる。y で おわる ことば（apology・memory）は y を とって ize。イギリスでは apologise の ように -ise と かく ことも あるよ。`;
+  return `${q.answer}（${q.how}）。-ize を つけると「〜に する・〜する」と いう 動詞に なる。y で おわる ことば（apology・memory）は y を とって ize。`;
 }
 
 // ---------------------------------------------------------------------------
-// イギリス英語と アメリカ英語（ことば・つづり）
+// アメリカ英語の やわらかい t（water・city・butter … 母音に はさまれた t が すばやい d の ような 音に なる）
 // ---------------------------------------------------------------------------
 
-export type UkUsSide = "UK" | "US";
-
-/** ことば → イギリスか アメリカか・もう かたほうの ことば・いみ・ことばか つづりか・まちがい 2つ */
-const UKUS: Record<string, { side: UkUsSide; other: string; ja: string; kind: "word" | "spelling"; wrong: [string, string] }> = {
-  lift: { side: "UK", other: "elevator", ja: "エレベーター", kind: "word", wrong: ["flat", "queue"] },
-  elevator: { side: "US", other: "lift", ja: "エレベーター", kind: "word", wrong: ["apartment", "sidewalk"] },
-  holiday: { side: "UK", other: "vacation", ja: "（ながい）やすみ・りょこう", kind: "word", wrong: ["biscuit", "timetable"] },
-  vacation: { side: "US", other: "holiday", ja: "（ながい）やすみ・りょこう", kind: "word", wrong: ["candy", "subway"] },
-  underground: { side: "UK", other: "subway", ja: "ちかてつ", kind: "word", wrong: ["pavement", "lift"] },
-  sidewalk: { side: "US", other: "pavement", ja: "ほどう", kind: "word", wrong: ["subway", "trash"] },
-  queue: { side: "UK", other: "line", ja: "（じゅんばんを まつ）れつ", kind: "word", wrong: ["bill", "underground"] },
-  timetable: { side: "UK", other: "schedule", ja: "じこくひょう", kind: "word", wrong: ["queue", "holiday"] },
-  bill: { side: "UK", other: "check", ja: "（レストランの）おかんじょう", kind: "word", wrong: ["biscuit", "rubbish"] },
-  biscuit: { side: "UK", other: "cookie", ja: "クッキー", kind: "word", wrong: ["sweets", "bill"] },
-  candy: { side: "US", other: "sweets", ja: "あめ・おかし", kind: "word", wrong: ["cookie", "check"] },
-  trash: { side: "US", other: "rubbish", ja: "ごみ", kind: "word", wrong: ["candy", "elevator"] },
-  colour: { side: "UK", other: "color", ja: "いろ", kind: "spelling", wrong: ["colur", "coulor"] },
-  centre: { side: "UK", other: "center", ja: "まんなか・センター", kind: "spelling", wrong: ["centr", "centere"] },
-  theatre: { side: "UK", other: "theater", ja: "げきじょう", kind: "spelling", wrong: ["theatr", "theetre"] },
-  favourite: { side: "UK", other: "favorite", ja: "いちばん すきな", kind: "spelling", wrong: ["favourit", "favoruite"] },
+/** ことば → いみ・きこえる 音（カタカナ）・まちがいの 音 2つ（カタカナ英語の 音・ちがう 音）・t の ばしょ */
+const FLAP_T: Record<string, { ja: string; answer: string; wrong: [string, string]; where: string }> = {
+  city: { ja: "まち", answer: "シディ", wrong: ["シティー", "スィッティ"], where: "ci・t・y" },
+  water: { ja: "みず", answer: "ワーダー", wrong: ["ウォーター", "ワッター"], where: "wa・t・er" },
+  photo: { ja: "しゃしん", answer: "フォウドウ", wrong: ["フォト", "フォットー"], where: "pho・t・o" },
+  beautiful: { ja: "うつくしい", answer: "ビューディフル", wrong: ["ビューティフル", "ビュッティフル"], where: "beau・t・iful" },
+  butter: { ja: "バター", answer: "バダー", wrong: ["バター", "ブッター"], where: "bu・tt・er" },
+  tomato: { ja: "トマト", answer: "トメイドウ", wrong: ["トマト", "トメイトー"], where: "toma・t・o" },
+  potato: { ja: "じゃがいも", answer: "ポテイドウ", wrong: ["ポテト", "ポタトー"], where: "pota・t・o" },
+  bottle: { ja: "びん・ボトル", answer: "バードゥル", wrong: ["ボトル", "ボッテル"], where: "bo・tt・le" },
+  elevator: { ja: "エレベーター", answer: "エレヴェイダー", wrong: ["エレベーター", "エレヴァトル"], where: "eleva・t・or" },
+  waiting: { ja: "まって いる", answer: "ウェイディング", wrong: ["ウエイティング", "ワイティング"], where: "wai・t・ing" },
+  getting: { ja: "〜に なる・（のりものから）おりる", answer: "ゲディング", wrong: ["ゲッティング", "ゲーティング"], where: "ge・tt・ing" },
+  better: { ja: "もっと よい", answer: "ベダー", wrong: ["ベター", "ベッテル"], where: "be・tt・er" },
+  theater: { ja: "げきじょう", answer: "シアダー", wrong: ["シアター", "テアトル"], where: "thea・t・er" },
+  thirty: { ja: "30", answer: "サーディ", wrong: ["サーティーン", "スリーティ"], where: "thir・t・y" },
+  little: { ja: "小さい", answer: "リドゥル", wrong: ["リトル", "ライトル"], where: "li・tt・le" },
+  pretty: { ja: "かわいい・きれいな", answer: "プリディ", wrong: ["プリティー", "プレッティ"], where: "pre・tt・y" },
+  computer: { ja: "コンピューター", answer: "コンピューダー", wrong: ["コンピューター", "コンプター"], where: "compu・t・er" },
 };
 
-export interface UkUsQuestion {
+export interface FlapTQuestion {
   word: string;
-  side: UkUsSide;
-  other: string;
   ja: string;
-  kind: "word" | "spelling";
+  where: string;
   answer: string;
   wrong: [string, string];
+  /** 読み上げる ことば（Water.） */
+  say: string;
 }
 
-/** 表に ある イギリス英語・アメリカ英語の 問題。表に なければ null */
-export function ukUsOf(word: string): UkUsQuestion | null {
+/** 表に ある やわらかい t の ことばの 問題（ことば → きこえる 音）。表に なければ null */
+export function flapTOf(word: string): FlapTQuestion | null {
   const w = word.toLowerCase().trim();
-  const x = own(UKUS, w);
+  const x = own(FLAP_T, w);
   if (!x) return null;
-  return { word: w, side: x.side, other: x.other, ja: x.ja, kind: x.kind, answer: w, wrong: x.wrong };
+  return { word: w, ja: x.ja, where: x.where, answer: x.answer, wrong: x.wrong, say: `${w[0].toUpperCase()}${w.slice(1)}.` };
 }
 
-const SIDE_JA: Record<UkUsSide, string> = { UK: "イギリス", US: "アメリカ" };
-
-export function ukUsPrompt(q: UkUsQuestion): string {
-  if (q.kind === "spelling") return `${SIDE_JA[q.side]}の つづりは どれ？`;
-  return `${SIDE_JA[q.side]}英語では なんと いう？`;
+export function flapTDisplay(q: FlapTQuestion): string {
+  return `${q.word}（${q.ja}）`;
 }
 
-export function ukUsDisplay(q: UkUsQuestion): string {
-  const otherSide: UkUsSide = q.side === "UK" ? "US" : "UK";
-  return `${SIDE_JA[otherSide]}: ${q.other}（${q.ja}）→ ${SIDE_JA[q.side]}: ＿＿`;
-}
-
-export function ukUsWhy(q: UkUsQuestion): string {
-  const uk = q.side === "UK" ? q.answer : q.other;
-  const us = q.side === "US" ? q.answer : q.other;
-  if (q.kind === "spelling") return `イギリスでは ${uk}、アメリカでは ${us}（${q.ja}）。イギリスの つづりは colour の -our や centre の -re の ように、アメリカより 1文字 おおかったり ならびが ちがったり するよ。どちらも ただしい 英語。`;
-  return `イギリスでは ${uk}、アメリカでは ${us}（${q.ja}）。おなじ 英語でも 国に よって つかう ことばが ちがう ことが ある。どちらも ただしいので、あいての ことばを きいて あわせられると かっこいいよ。`;
+export function flapTWhy(q: FlapTQuestion): string {
+  return `${q.word} は アメリカ英語で「${q.answer}」に ちかく きこえる（${q.where} の t）。母音に はさまれた t は、したを 上の はぐきに かるく 1かい あてる やわらかい 音に なって、すばやい d の ように きこえるよ。`;
 }
 
 // ---------------------------------------------------------------------------
@@ -298,8 +286,8 @@ export function w34FocusOf(word: string): string | null {
   const d = doubleOf(word);
   if (d) return d.focus;
   if (izeOf(word)) return "-ize";
-  const u = ukUsOf(word);
-  if (u) return u.word;
+  const f = flapTOf(word);
+  if (f) return f.word;
   return null;
 }
 

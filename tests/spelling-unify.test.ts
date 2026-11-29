@@ -3,13 +3,14 @@
  *   me too（Me, too ではなく）・seat belt・tug-of-war・lunchtime
  * 教材・としょかん・力だめし に もとの 形が もどらない こと、学習項目 ID が あたらしい つづりに なって いる こと、
  * フレーズブックの lint / fix が つかまえる こと を しらべる。
- * run11 決定 4: L1011〜1018 の「イギリス英語 と アメリカ英語」レッスンは そのまま（UK の つづりも のこす）。
+ * （run11 決定 4 の「L1011〜1018 の UK と US の レッスンを 守る」テストは run12 決定 1 で けした。
+ *  かわりに tests/american-only.test.ts が イギリスの つづり・ことばが 教材に ない ことを しらべる）
  */
 import { readFileSync, readdirSync } from "node:fs";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { applyPhrasebook, phrasebookHits } from "../scripts/lib/phrasebook";
-import { ALL_ITEMS, LESSONS } from "../src/lib/curriculum";
+import { ALL_ITEMS } from "../src/lib/curriculum";
 
 const ROOT = path.join(__dirname, "..", "content");
 const jsonFiles = (dir: string): string[] =>
@@ -70,14 +71,5 @@ describe("run11 決定 3: つづりの ゆれ", () => {
     for (const t of ["Fasten your seat belt!", "We played tug-of-war.", "It's lunchtime.", "Me too!", "It's bath time.", "Can I come, too?"]) {
       expect(phrasebookHits(t, 3).filter((h) => h.fn === "spelling" || h.fn === "agree"), t).toEqual([]);
     }
-  });
-});
-
-describe("run11 決定 4: L1011〜1018 の UK と US の くらべっこ は そのまま", () => {
-  it("UK の つづり（colour・centre・theatre・favourite）が のこって いる", () => {
-    const lessons = LESSONS.filter((l) => l.lessonNo >= 1011 && l.lessonNo <= 1018);
-    expect(lessons).toHaveLength(8);
-    const text = JSON.stringify(lessons);
-    for (const w of ["colour", "centre", "theatre", "favourite"]) expect(text, w).toContain(w);
   });
 });

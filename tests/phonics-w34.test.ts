@@ -1,10 +1,10 @@
 /**
- * ワールド34の フォニックス（空港の 数字の 読みかた・語根 vis・2つ ならぶ 文字・-ize の 動詞・イギリス英語と アメリカ英語）の 問題と 表（src/lib/curriculum/w34Phonics.ts）。
+ * ワールド34の フォニックス（空港の 数字の 読みかた・語根 vis・2つ ならぶ 文字・-ize の 動詞・アメリカ英語の やわらかい t）の 問題と 表（src/lib/curriculum/w34Phonics.ts）。
  * - 数字は「空港の 数字。英語で なんと よむ？」（Flight 205 → two oh five / twenty-five / two fifty）。音は 読みかたの 文
  * - vis は「vis（見る）の ことば。英語の せつめいに あう ことばは どれ？」（英語の せつめい → visa / vision / visit）
  * - 2つ ならぶ 文字は「ただしい つづりは どれ？（2つ ならぶ 文字に 気を つけよう）」（recommend / reccomend / recomend）
  * - -ize は「-ize を つけて 動詞に すると？ ただしい つづりは どれ？」（apology → apologize / apologyize / appologize）
- * - イギリスと アメリカは「イギリス英語では なんと いう？」（アメリカ: elevator → lift / flat / queue）・「イギリスの つづりは どれ？」
+ * - やわらかい t は「アメリカ英語の やわらかい t。きこえる 音に ちかいのは どれ？」（water → ワーダー / ウォーター / ワッター）。音は その ことば
  * - ワールド33 までの 回では ワールド34 の 問題に ならない・まえの ワールドの 読み上げを かえない
  */
 import { describe, expect, it } from "vitest";
@@ -13,7 +13,7 @@ import { focusExampleWord } from "@/lib/curriculum/phonicsButtons";
 import { makeQuestion, seededRng } from "@/lib/curriculum/questions";
 import { w34Question } from "@/lib/curriculum/phonicsQ/w34";
 import { focusSay } from "@/lib/curriculum/vowelTeams";
-import { doubleOf, izeOf, travelNumberOf, ukUsOf, visOf, w34Example, w34FocusOf, w34Say } from "@/lib/curriculum/w34Phonics";
+import { doubleOf, flapTOf, izeOf, travelNumberOf, visOf, w34Example, w34FocusOf, w34Say } from "@/lib/curriculum/w34Phonics";
 import type { LearningItemDef } from "@/lib/domain/types";
 
 const phonicsItems = (n: number) => itemsOfLesson(getLesson(n)!).filter((i) => i.kind === "PHONICS");
@@ -81,25 +81,20 @@ describe("ワールド34の つづりの表", () => {
     }
   });
 
-  it("イギリスと アメリカ: ことばの まちがいは おなじ がわの ことば、つづりの まちがいは ない ことば。ペアは もう かたほうと ぎゃくに なる", () => {
-    expect(ukUsOf("lift")).toMatchObject({ side: "UK", other: "elevator", kind: "word" });
-    expect(ukUsOf("elevator")).toMatchObject({ side: "US", other: "lift" });
-    expect(ukUsOf("colour")).toMatchObject({ side: "UK", other: "color", kind: "spelling", wrong: ["colur", "coulor"] });
-    expect(ukUsOf("color")).toBeNull();
+  it("やわらかい t: ことばに t が ある。答えと まちがいは カタカナで 3つ ちがう。答えは ダ行の 音、音は その ことば", () => {
+    expect(flapTOf("water")).toMatchObject({ answer: "ワーダー", wrong: ["ウォーター", "ワッター"], say: "Water." });
+    expect(flapTOf("Elevator")).toMatchObject({ word: "elevator", answer: "エレヴェイダー" });
+    expect(flapTOf("t")).toBeNull();
+    expect(flapTOf("toString")).toBeNull();
     for (const w of w34Words()) {
-      const u = ukUsOf(w);
-      if (!u) continue;
-      expect(new Set([u.answer, u.other, ...u.wrong]).size, w).toBe(4);
-      const o = ukUsOf(u.other);
-      if (o) expect(o, w).toMatchObject({ other: w, side: u.side === "UK" ? "US" : "UK" });
-      for (const x of u.wrong) {
-        if (u.kind === "spelling") expect(w34FocusOf(x), `${w} ${x}`).toBeNull();
-        else {
-          // 表に ある ことばなら おなじ がわ（表に ない ことばは ペアの もう かたほう）
-          const xo = ukUsOf(x);
-          if (xo) expect(xo.side, `${w} ${x}`).toBe(u.side);
-        }
-      }
+      const f = flapTOf(w);
+      if (!f) continue;
+      expect(w, w).toContain("t");
+      expect(f.where.replace(/・/g, ""), w).toBe(w);
+      expect(new Set([f.answer, ...f.wrong]).size, w).toBe(3);
+      for (const x of [f.answer, ...f.wrong]) expect(x, w).toMatch(/^[ァ-ヶー]+$/);
+      expect(f.answer, w).toMatch(/ダ|ディ|ドゥ|デ|ド/);
+      for (const x of f.wrong) expect(x, w).not.toMatch(/ダ|ディ|ドゥ|デ|ド/);
     }
   });
 
@@ -109,7 +104,7 @@ describe("ワールド34の つづりの表", () => {
     expect(focusExampleWord("mm", ["recommend", "excellent", "suggest"])).toBe("recommend");
     expect(focusExampleWord("-ize", ["apologize", "realize", "luggage", "vision", "12:30"])).toBe("apologize");
     expect(focusExampleWord("vis", ["apologize", "realize", "luggage", "vision", "12:30"])).toBe("vision");
-    expect(focusExampleWord("lift", ["lift", "elevator", "holiday", "vacation"])).toBe("lift");
+    expect(focusExampleWord("better", ["elevator", "waiting", "getting", "better"])).toBe("better");
     expect(w34FocusOf("visualize")).toBe("vis"); // -ize が あっても vis の 表
     expect(w34FocusOf("luggage")).toBe("gg");
     for (const l of LESSONS.filter((x) => x.world === 34)) {
@@ -161,18 +156,19 @@ describe("ワールド34の フォニックス問題", () => {
     expect(q(1010, "luggage").answer).toBe("luggage");
   });
 
-  it.skipIf(!hasW34)("イギリスと アメリカ: もう かたほうの ことばから えらぶ（vacation を -tion で 問わない）", () => {
-    const a = q(1013, "lift");
-    expect(a.promptJa).toBe("イギリス英語では なんと いう？");
-    expect(a.display).toBe("アメリカ: elevator（エレベーター）→ イギリス: ＿＿");
-    expect(ids(a).sort()).toEqual(["flat", "lift", "queue"]);
-    const b = q(1013, "vacation");
-    expect(b.promptJa).toBe("アメリカ英語では なんと いう？");
-    expect(b.answer).toBe("vacation");
-    const c = q(1014, "colour");
-    expect(c.promptJa).toBe("イギリスの つづりは どれ？");
-    expect(c.display).toBe("アメリカ: color（いろ）→ イギリス: ＿＿");
-    expect(ids(c).sort()).toEqual(["colour", "colur", "coulor"]);
+  it.skipIf(!hasW34)("やわらかい t: きこえる 音を カタカナから えらぶ。音は その ことば（water を まえの ワールドの er で 問わない）", () => {
+    const a = q(1011, "water");
+    expect(a.promptJa).toBe("アメリカ英語の やわらかい t。きこえる 音に ちかいのは どれ？");
+    expect(a.display).toBe("water（みず）");
+    expect(ids(a).sort()).toEqual(["ウォーター", "ワッター", "ワーダー"].sort());
+    expect(a.answer).toBe("ワーダー");
+    expect(a.audioText).toBe("Water.");
+    expect(a.explanationJa).toContain("母音に はさまれた t");
+    expect(q(1012, "butter").answer).toBe("バダー");
+    expect(q(1013, "elevator").answer).toBe("エレヴェイダー");
+    expect(q(1014, "theater").answer).toBe("シアダー");
+    expect(q(1016, "computer").answer).toBe("コンピューダー");
+    expect(q(1020, "city").answer).toBe("シディ");
   });
 
   it.skipIf(!hasW34)("ワールド34 の フォニックスの ことばは ぜんぶ ワールド34 の 問題（3つ 以上の 選択肢・答えが 入る・せつめい あり）に なる", () => {

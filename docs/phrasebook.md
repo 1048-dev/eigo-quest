@@ -254,7 +254,7 @@ id: `praise`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| Good job! / Nice! / Awesome! / Perfect! / Excellent! / Wonderful! / Fantastic! / Super! / Cool! | 1+ | L1 | 939 / 647 / 568 / 560 / 323 |  |  |
+| Good job! / Nice! / Awesome! / Perfect! / Excellent! / Wonderful! / Fantastic! / Super! / Cool! | 1+ | L1 | 939 / 647 / 568 / 559 / 323 |  |  |
 | You got it! / That's right! / Well done! / Way to go! / Nice work! / Very good! | 1+ | L6 | 157 / 98 / 95 / 130 / 52 |  |  |
 | You said "～" so clearly! | 1+ | - | 0 / 0 / 0 / 0 / 0 |  | Praise the specific thing. |
 
@@ -382,7 +382,7 @@ id: `turns`
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
 | It's your turn. / Who's next? / You go first. | 1+ | L304 | 4 / 28 / 20 / 2 / 3 |  |  |
-| After you. | 2+ | L374 | 0 / 4 / 1 / 3 / 3 | ✓ | Polite, letting someone go first. |
+| After you. | 2+ | L374 | 0 / 4 / 1 / 21 / 3 | ✓ | Polite, letting someone go first. |
 
 **Avoid**
 
@@ -436,7 +436,7 @@ id: `asking`
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
 | I'd like ～. | 1+ | L216 | 99 / 19 / 8 / 192 / 149 |  | Ordering (school textbook: What would you like? ― I'd like ～.). |
-| Could you ～? | 1+ | L328 | 12 / 0 / 125 / 215 / 24 |  | Polite request (L328 Could you speak more slowly?). |
+| Could you ～? | 1+ | L328 | 12 / 0 / 125 / 228 / 24 |  | Polite request (L328 Could you speak more slowly?). |
 | May I ～? | 2+ | L554 | 0 / 42 / 63 / 20 / 0 | ✓ | Asking permission (school textbook). |
 | Could I have ～? | 4+ | L996 | 0 / 0 / 0 / 65 / 7 | ✓ |  |
 | Would you mind ～ing? ― Not at all. | 4+ | L1002 | 0 / 0 / 0 / 101 / 0 | ✓ | L1002. |
@@ -482,7 +482,7 @@ id: `inviting`
 |---|---|---|---|---|---|
 | Do you want to ～? | 2+ | L364 | 0 / 38 / 20 / 25 / 33 | ✓ |  |
 | Why don't we ～? | 2+ | L507 | 0 / 80 / 29 / 60 / 0 | ✓ |  |
-| Shall we ～? | 2+ | L466 | 0 / 47 / 0 / 1 / 0 | ✓ | School textbook form (L574). Sounds a little formal; prefer Let's ～ in casual talk. |
+| Shall we ～? | 2+ | L466 | 0 / 47 / 0 / 0 / 0 | ✓ | School textbook form (L574). Sounds a little formal; prefer Let's ～ in casual talk. |
 | Would you like to ～? | 2+ | L426 | 0 / 60 / 1 / 3 / 12 |  | See Offering. |
 
 **Avoid**

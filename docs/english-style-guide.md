@@ -152,6 +152,8 @@ In English, `Please + verb` is polite to adults, but from a teacher to a child i
 | at the weekend | on the weekend |
 | Year 3 | third grade |
 
+**No UK-vs-US lessons (run12).** The materials teach American English only. Do not write lessons, quizzes or teacher lines that compare UK and US words or spellings ("In the UK, people say lift."). `tests/american-only.test.ts` fails if UK spellings, UK words or UK/US comparisons appear anywhere in `content/` (the dog's name **Biscuit** is OK).
+
 ## 6. Grammar habits Japanese writers fall into
 
 - **Articles**: singular countable nouns need `a/an/the/my` (`I have a dog.` not `I have dog.`). Use `a/an` by **sound**: `an apple, an hour, a uniform, a unicorn, a one-way street`.

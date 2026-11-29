@@ -1101,7 +1101,7 @@
 ### ワールド34 つばさの空港（Airport of Wings）L991〜1020 — B1 ／ 学校の目安: 高校初級〜中級
 - テーマ: 海外旅行。空港・入国・ホテル・まちでのやりとり、丁寧なお願い、トラブル解決。
 - 文法・表現: Could you ～? / Would you mind ～ing? / Do you know where ～ is?（間接疑問）・I'm afraid ～.・Could you ～ instead?・I'd like to ～. / I have a reservation.・What's the purpose of your visit? ― Sightseeing.
-- フォニックス・つづり: B1 trans-（transfer, translate）／ B2 丁寧なお願いのイントネーション／ B3 旅行の -tion（destination, reservation, information）／ B4 便名・ゲート・時刻の読み方（flight 205, gate 23B）／ B5 イギリス英語とアメリカ英語（lift / elevator, holiday / vacation）／ B6 ふりかえり
+- フォニックス・つづり: B1 trans-（transfer, translate）／ B2 丁寧なお願いのイントネーション／ B3 旅行の -tion（destination, reservation, information）／ B4 便名・ゲート・時刻の読み方（flight 205, gate 23B）／ B5 アメリカ英語の やわらかい t（water, city, elevator, theater。run12 で アメリカ英語だけに した）／ B6 ふりかえり
 - 会話スキル: 丁寧にお願いする・問題を説明して解決を求める・代わりの案を出す・ことわる・お礼を言う
 - 読む・書く: 空港の案内・ホテルのメール・観光パンフレットを読む／ ホテルへの問い合わせメール・旅行記を書く
 
@@ -1129,7 +1129,7 @@
 | 1010 | Problem Solved! | Thank you for your help. That's very kind of you. | トラブル解決ロールプレイ（まとめ） |
 | 1011 | Exploring the City | Excuse me. Could you take our picture? | 外国のまちを歩く |
 | 1012 | At the Restaurant | Could we have the menu, please? | 外国のレストランで |
-| 1013 | Lift or Elevator? | In the UK, people say "lift." | ちがう英語をくらべる |
+| 1013 | Which Floor? | Which floor are you going to? | ホテルのエレベーターで（run12 で かえた） |
 | 1014 | Museum Tickets | Two child tickets, please. Is there a student discount? | 美術館で |
 | 1015 | A Day in the City | We visited ～. Then, we ～. | 外国のまちでの1日を話す（まとめ） |
 | 1016 | An Email to the Hotel | I'm writing to ask about ～. | ホテルへの問い合わせメールを書く |
