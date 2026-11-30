@@ -1,13 +1,13 @@
 # check:all レポート（さいごの 実行）
 
-- 日時: 2026-11-30T18:25:11.271Z
-- コミット: 142acc6 run15: instructions（コミット前の 変更あり）
+- 日時: 2026-11-30T18:59:19.813Z
+- コミット: db56b13 run15 A: きいてから まねする 授業（listen-first）。あたらしい ことば・TPR・表現は 英語で 2 回 → まねする → （コミット前の 変更あり）
 - コマンド: `npm run check:all -- --only e2e`
-- けっか: **FAIL**（0 PASS / 1 FAIL / 0 SKIP）・ぜんぶで 33m28s
+- けっか: **FAIL**（0 PASS / 1 FAIL / 0 SKIP）・ぜんぶで 6m04s
 
 | # | name | result | count | time | note |
 |---|---|---|---|---|---|
-| 1 | E2E（本物の DB・Phase 4） | ❌ FAIL | worlds 39/40・checks 339 OK / 2 NG・1825s | 33m27s | 終了コード 1: レポート: docs\run10\report\e2e.md・失敗の スクリーンショット 2 まい（docs\run10\report\e2e-failures） |
+| 1 | E2E（本物の DB・Phase 4） | ❌ FAIL | 2 OK / 2 NG | 6m03s | 終了コード 1: ✖ E2E の ビルドに 失敗 |
 
 ## JS の 大きさ（First Load JS）
 
