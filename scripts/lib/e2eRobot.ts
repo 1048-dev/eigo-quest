@@ -81,6 +81,19 @@ export async function answerQuestion(page: Page, opts: { wrong?: boolean } = {})
   return res;
 }
 
+/**
+ * run13 P5: ふつうの（本番の）ビルドには 正解の しかけ（data-e2e-*）が ない。そのとき playLesson に わたす「答えを 知っている 係」。
+ * カリキュラムの データ（buildLessonFlow は いつも おなじ 問題・おなじ じゅんばん）から 答える（scripts/lib/prodRobot.ts）。
+ */
+export interface LessonOracle {
+  /** いま 出ている 問題の カード（QuestionView）の セレクター */
+  questionSelector: string;
+  /** いま 出ている 問題に 1 問 こたえる（answerQuestion と おなじ 形を かえす） */
+  answer: (page: Page) => Promise<{ type: string; answer: string; late: boolean; ms: number }>;
+  /** 書きとり: 日本語（「…」の 中）→ 英語の 正解 */
+  writeAnswer: (ja: string) => string;
+}
+
 export interface StepLog { kind: string; detail: string; ms: number }
 export interface LessonPlay { steps: StepLog[]; resultTitle: string; coinsText: string; quizFlashes: { ok: number; ng: number; late: number; wrong: string[] }; conversationTurns: number; teacherSegments: number; notes: string[] }
 
@@ -94,12 +107,12 @@ const waitText = (page: Page, text: string | RegExp, timeout = T) => page.getByT
 const btn = (scope: Page | Locator, name: string | RegExp, exact = false) => scope.getByRole("button", { name, exact });
 
 /** クイズ・スピードリスニングの 1 ラウンド: title が 見えて いる あいだ こたえつづける */
-async function answerWhile(page: Page, title: RegExp, flashes: { ok: number; ng: number; late: number; wrong: string[] }, max = 60): Promise<number> {
+async function answerWhile(page: Page, title: RegExp, flashes: { ok: number; ng: number; late: number; wrong: string[] }, oracle?: LessonOracle, max = 60): Promise<number> {
   let n = 0;
   await waitText(page, title);
   for (; n < max; n++) {
     const still = await page.getByText(title).first().isVisible().catch(() => false);
-    const q = page.locator("[data-e2e-type]").first();
+    const q = page.locator(oracle?.questionSelector ?? "[data-e2e-type]").first();
     if (!still || !(await q.isVisible().catch(() => false))) {
       // つぎの 問題が 出る まえの 一瞬かも しれないので すこし まつ
       const again = await q.waitFor({ timeout: 1500 }).then(() => true).catch(() => false);
@@ -109,7 +122,7 @@ async function answerWhile(page: Page, title: RegExp, flashes: { ok: number; ng:
     const ok = page.locator("p.card.mt-3", { hasText: /^⭕ せいかい！/ }).first();
     const ng = page.locator("p.card.mt-3", { hasText: /^❌ / }).first();
     const flash = ok.or(ng).first().waitFor({ timeout: 10_000 }).then(async () => ((await ok.isVisible().catch(() => false)) ? "ok" : `ng ${(await ng.textContent().catch(() => "")) ?? ""}`)).catch(() => "none");
-    const r = await answerQuestion(page);
+    const r = oracle ? await oracle.answer(page) : await answerQuestion(page);
     const f = await flash;
     if (r.late) { flashes.late++; flashes.wrong.push(`ロボットが おそかった ${r.type}=${r.answer}（${r.ms}ms）${f.slice(3, 60)}`); }
     else if (f === "ok") flashes.ok++;
@@ -122,7 +135,7 @@ async function answerWhile(page: Page, title: RegExp, flashes: { ok: number; ng:
  * レッスンを 1 つ クリックで さいごまで。kinds は ステップの じゅんばん（buildLessonFlow と おなじ）。
  * /lesson/<n> を ひらいた あとに よぶ。
  */
-export async function playLesson(page: Page, lessonNo: number, kinds: string[]): Promise<LessonPlay> {
+export async function playLesson(page: Page, lessonNo: number, kinds: string[], oracle?: LessonOracle): Promise<LessonPlay> {
   const out: LessonPlay = { steps: [], resultTitle: "", coinsText: "", quizFlashes: { ok: 0, ng: 0, late: 0, wrong: [] }, conversationTurns: 0, teacherSegments: 0, notes: [] };
   await page.getByRole("list", { name: "レッスンの進み具合" }).waitFor({ timeout: 45_000 });
   for (const kind of kinds) {
@@ -188,9 +201,10 @@ export async function playLesson(page: Page, lessonNo: number, kinds: string[]):
       await waitText(page, "がっこうの テストに でる ポイント");
       let n = 0;
       for (; n < 20; n++) {
-        const input = page.locator("input[data-e2e-answer]");
+        const input = page.locator(oracle ? 'input[aria-label$="を えいごで かく"]' : "input[data-e2e-answer]");
         if (!(await input.isVisible().catch(() => false))) break;
-        await input.fill((await input.getAttribute("data-e2e-answer")) ?? "");
+        const ja = /^「(.*)」を えいごで かく$/.exec((await input.getAttribute("aria-label")) ?? "")?.[1] ?? "";
+        await input.fill((oracle ? oracle.writeAnswer(ja) : await input.getAttribute("data-e2e-answer")) ?? "");
         await btn(page, "さいてん").click();
         await page.getByText(/^(⭕ ごうかく|🟡 さいちょうせん|❌ ざんねん)/).first().waitFor({ timeout: T });
         if (!(await page.getByText(/^⭕ ごうかく/).first().isVisible())) throw new Error(`書きとりが 合格に ならない: ${await page.getByText(/^(🟡|❌)/).first().textContent()}`);
@@ -202,9 +216,10 @@ export async function playLesson(page: Page, lessonNo: number, kinds: string[]):
       await btn(page, "つぎの ことば ▶").or(page.getByText("🎤✨")).first().waitFor({ timeout: T });
       let n = 0;
       for (; n < 30; n++) {
-        const say = page.locator("[data-e2e-say]").first();
+        // ふつうの ビルド（oracle）: 画面の 大きな 字（Pronunciation の p.text-4xl）が いう ことば
+        const say = page.locator(oracle ? "div.flex-col.items-center.gap-3:has(button:has-text('いってみる'))" : "[data-e2e-say]").first();
         if (!(await say.isVisible().catch(() => false))) break;
-        await setSay(page, (await say.getAttribute("data-e2e-say")) ?? "");
+        await setSay(page, (oracle ? await page.locator("div.card.p-6.text-center > p.text-4xl").first().textContent() : await say.getAttribute("data-e2e-say")) ?? "");
         await btn(say, /いってみる/).click();
         await say.getByText("⭐⭐⭐").waitFor({ timeout: T });
         await btn(page, "つぎの ことば ▶").click();
@@ -213,11 +228,11 @@ export async function playLesson(page: Page, lessonNo: number, kinds: string[]):
       await btn(page, "つぎへ ▶").click();
       detail = `ことば ${n}（⭐⭐⭐）`;
     } else if (kind === "quiz") {
-      const n = await answerWhile(page, /✅ かくにんクイズ/, out.quizFlashes);
+      const n = await answerWhile(page, /✅ かくにんクイズ/, out.quizFlashes, oracle);
       detail = `${n} 問`;
     } else if (kind === "speed_listening") {
       let n = 0;
-      for (let r = 1; r <= 3; r++) n += await answerWhile(page, new RegExp(`スピードリスニング ラウンド${r}：`), out.quizFlashes);
+      for (let r = 1; r <= 3; r++) n += await answerWhile(page, new RegExp(`スピードリスニング ラウンド${r}：`), out.quizFlashes, oracle);
       detail = `${n} 問（3 ラウンド）`;
     } else if (kind === "conversation") {
       await waitText(page, /と おはなし しよう！/);

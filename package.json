@@ -45,6 +45,7 @@
     "check:links": "tsx scripts/link-check.ts",
     "check:bundle": "tsx scripts/bundle-budget.ts",
     "check:e2e": "tsx scripts/e2e-check.ts",
+    "verify:prod": "tsx scripts/prod-verify.ts",
     "phrasebook:doc": "tsx scripts/phrasebook-doc.ts",
     "phrasebook:fix": "tsx scripts/phrasebook-fix.ts"
   },

@@ -145,5 +145,8 @@ export const GATE_PAGE_HEADERS = {
   "content-type": "text/html; charset=utf-8",
   "cache-control": "no-store",
   "x-robots-tag": "noindex, nofollow",
-  "referrer-policy": "no-referrer",
+  // run13 P5: no-referrer だと ブラウザは この ページの フォームの POST に「Origin: null」を つける
+  // → middleware の CSRF の 確認（src/lib/auth/origin.ts）が 403 BAD_ORIGIN に して 入れなかった（curl では 起きない）。
+  // same-origin なら 同じ サイトへは ほんとうの Origin、ほかの サイトへは Referer を 送らない。
+  "referrer-policy": "same-origin",
 } as const;

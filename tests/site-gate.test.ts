@@ -95,6 +95,17 @@ describe("ゲートあり", () => {
     expect(html).not.toContain(PASSWORD);
   });
 
+  it("合い言葉の ページは Referrer-Policy: same-origin（no-referrer だと フォームの POST が Origin: null に なり 403 だった）", async () => {
+    const res = await middleware(req("/welcome"));
+    expect(res.headers.get("referrer-policy")).toBe("same-origin");
+    // ブラウザが 同じ サイトの フォームから 送る ときの Origin なら middleware は 通す（cookie が なくても /api/site-gate は 止めない）
+    const post = await middleware(req("/api/site-gate", { method: "POST", headers: { origin: BASE, "sec-fetch-site": "same-origin" } }));
+    expect(post.headers.get("x-middleware-next")).toBe("1");
+    const wrong = await gateRoute.POST(postGate({ password: "wrong", next: "/map" }, "203.0.113.77"));
+    expect(wrong.status).toBe(401);
+    expect(wrong.headers.get("referrer-policy")).toBe("same-origin");
+  });
+
   it("JS などの ファイルも 守る", async () => {
     expect((await middleware(req("/_next/static/chunks/app.js"))).status).toBe(401);
   });
