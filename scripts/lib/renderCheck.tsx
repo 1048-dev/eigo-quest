@@ -322,7 +322,7 @@ function teacherCases(L: string, data: LoadedLesson, partner: string | undefined
     { where: `${L} 先生 字幕 にほんご`, el: <VirtualClassroom {...base} initial={{ phase: "speaking", index: 0, sub: "ja" }} />, expect: [s0.subtitleJa, "にほんご"] },
     { where: `${L} 先生 字幕 えいご`, el: <VirtualClassroom {...base} initial={{ phase: "speaking", index: 0, sub: "en" }} />, expect: [s0.subtitleEn, "えいご"] },
     { where: `${L} 先生 字幕 なし`, el: <VirtualClassroom {...base} initial={{ phase: "speaking", index: 0, sub: "off" }} />, expect: ["じまく なし"] },
-    { where: `${L} 先生 ていし・ゆっくり・おと なし`, el: <VirtualClassroom {...base} initial={{ phase: "speaking", index: 0, paused: true, rate: 0.8, muted: true }} />, expect: ["さいかい", "ゆっくり", "おと なし"] },
+    { where: `${L} 先生 ていし・ゆっくり・おと なし`, el: <VirtualClassroom {...base} initial={{ phase: "speaking", index: 0, paused: true, rate: 0.85, muted: true }} />, expect: ["さいかい", "はやさ", "ゆっくり", "ふつう", "はやい", "おと なし"] },
     { where: `${L} 先生 声が ない`, el: <VirtualClassroom {...base} initial={{ phase: "speaking", index: 0, silentMode: true }} />, expect: ["こえが でない ときは じまくで すすむよ"] },
   );
   if (videoUrl) out.push({ where: `${L} 先生の 動画`, el: <TeacherVideoPlayer videoUrl={videoUrl} teacherName={name} onDone={noop} />, expect: [name] });

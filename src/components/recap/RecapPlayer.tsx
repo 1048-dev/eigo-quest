@@ -1,7 +1,8 @@
 "use client";
 /**
  * 「きょうのまとめ」プレイヤー。動画ファイルは使わず、台本（buildRecapScript）を順番に再生する。
- *  - 英語は speechSynthesis（en-US・実効 rate 0.9）で読み上げ →「いってみよう！」で約2.5秒まつ → つぎへ
+ *  - 英語は speechSynthesis（en-US・この 端末で えらんだ 速さ。ふつう 1.0）で読み上げ →「いってみよう！」で約2.5秒まつ → つぎへ
+ *  - run15 C: 行と 行の 間（gap）は 台本の 見つもりの はんぶん
  *  - 音が出ない環境（speechSynthesis なし・おとなしモード）でも、見積もり時間で文字だけ進む
  *  - 一時停止 / さいせい / さいしょから。最後まで見たら POST /api/recap/:n/watched（1日1回 5コイン）
  */
@@ -14,7 +15,7 @@ import type { CharacterId } from "@/lib/game/characters";
 import { apiPost } from "@/lib/api/client";
 import { RecapWatchedResponseSchema, type RecapWatchedResponse } from "@/lib/api/contracts";
 import { focusLabel } from "@/lib/curriculum/phonicsButtons";
-import { recapProgress, RECAP_TIMING, type RecapScript, type RecapSegment } from "@/lib/recap/script";
+import { recapProgress, type RecapScript, type RecapSegment } from "@/lib/recap/script";
 import { speak, speakItem } from "@/lib/speech/tts";
 
 export type RecapPhase = "speak" | "repeat" | "gap";
@@ -98,8 +99,8 @@ export function RecapPlayer({ script, offline = false, initial }: { script: Reca
 
       const useVoice = !!s.en && soundRef.current && !mutedRef.current;
       if (useVoice) {
-        // tts.ts の speak は rate×0.9 → 実効 0.9（RECAP_TIMING.speechRate）
-        await withTimeout(speak(s.en!, RECAP_TIMING.speechRate / 0.9, "en-US"), Math.max(4000, s.speakMs * 2.5));
+        // run15 C: この 端末で えらんだ 速さ（ふつう 1.0）
+        await withTimeout(speak(s.en!, undefined, "en-US"), Math.max(4000, s.speakMs * 2.5));
         if (!alive()) return;
         // トークつきの行は、日本語を読む時間を少しだけ確保
         if (!s.repeat) await sleep(s.speakMs - (performance.now() - segStartRef.current));
@@ -111,7 +112,7 @@ export function RecapPlayer({ script, offline = false, initial }: { script: Reca
       phaseStartRef.current = performance.now();
       setPhaseElapsed(0);
       setPhase(s.repeat ? "repeat" : "gap");
-      await sleep(s.pauseMs);
+      await sleep(s.repeat ? s.pauseMs : Math.round(s.pauseMs / 2));
     }
     if (!alive()) return;
     setPlaying(false);
@@ -128,7 +129,7 @@ export function RecapPlayer({ script, offline = false, initial }: { script: Reca
   /** run15: ことばを タップして もういちど きく（再生中なら とめてから。つづきは ▶ さいせい） */
   const sayAgain = (text: string) => {
     if (playing) pause();
-    void speakItem(text, RECAP_TIMING.speechRate / 0.9);
+    void speakItem(text);
   };
   const replay = () => {
     runRef.current++;

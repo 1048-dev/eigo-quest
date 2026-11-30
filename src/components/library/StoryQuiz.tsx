@@ -20,7 +20,7 @@ export function StoryQuiz({ questions, onDone, initial }: { questions: StoryQues
     const next = [...answers];
     next[idx] = i;
     setAnswers(next);
-    void speak(q.choices[i], 0.95);
+    void speak(q.choices[i]);
   };
 
   const next = () => {
@@ -31,7 +31,7 @@ export function StoryQuiz({ questions, onDone, initial }: { questions: StoryQues
   return (
     <div className="card p-5">
       <p className="text-sm font-bold text-[var(--ink-2)]">クイズ {idx + 1} / {questions.length}</p>
-      <button className="mt-2 block w-full rounded-xl bg-[var(--surface)] p-3 text-left" onClick={() => void speak(q.q, 0.9)} aria-label={`${q.q}（もういちど きく）`}>
+      <button className="mt-2 block w-full rounded-xl bg-[var(--surface)] p-3 text-left" onClick={() => void speak(q.q)} aria-label={`${q.q}（もういちど きく）`}>
         <span lang="en" className="block text-xl font-black">{q.q} <span aria-hidden className="text-base">🔊</span></span>
         <span className="block text-sm text-[var(--ink-2)]">{q.qJa}</span>
       </button>

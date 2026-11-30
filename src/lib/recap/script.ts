@@ -26,7 +26,7 @@ export const RECAP_SECTION_LABEL: Record<RecapSection, string> = {
 };
 
 export const RECAP_TIMING = {
-  /** 読み上げ速度（en-US）。tts.ts の speak() は rate×0.9 するので、プレイヤーは speak(en, 1) を呼ぶ */
+  /** 見つもりの 読み上げ速度（ゆっくりめ）。run15 C から プレイヤーは この 端末で えらんだ 速さ（ふつう 1.0）で 読むので、ほんとうは もっと みじかい */
   speechRate: 0.9,
   /** 「いってみよう！」のまち時間 */
   repeatPauseMs: 2500,

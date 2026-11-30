@@ -1,24 +1,39 @@
 "use client";
 /**
- * 音声再生。骨組みではブラウザの speechSynthesis（en-US 女性声を優先）を使う。
+ * 音声再生。ブラウザの speechSynthesis（いちばん しぜんな 声・run15 C）を使う。
  * 本番はネイティブ収録音声 or 事前生成TTS（/media/audio/{itemId}.mp3）を <audio playbackRate> で再生し、
  * 0.8 / 1.0 / 1.2 倍速のスピードリスニングでもピッチが変わらないようにする（preservesPitch）。
  */
 import { estimateWordDurations, wordIndexAt, wordRanges } from "@/lib/library/words";
 import { itemSpeech } from "@/lib/teacher/listenFirst";
+import { cleanForSpeech, loadSpeechRate, pickNaturalVoice, speechLangOf, speechSentences } from "./voice";
 
-export function speak(text: string, rate = 1.0, lang: "en-US" | "ja-JP" = "en-US"): Promise<void> {
+/**
+ * 読み上げる（run15 C）。
+ *  - rate を わたさない ときは この 端末で えらんだ 速さ（ゆっくり 0.85 / ふつう 1.0 / はやい 1.15）
+ *  - いちばん しぜんな 声（Natural / Neural / Online / Enhanced / Premium / Siri / Google）
+ *  - 記号・絵文字は 読まない。文ごとに わけて キューに 入れる（speechSynthesis.cancel() で ぜんぶ とまる）
+ */
+export function speak(text: string, rate: number = loadSpeechRate(), lang: "en-US" | "ja-JP" = "en-US"): Promise<void> {
   return new Promise((resolve) => {
     if (typeof window === "undefined" || !("speechSynthesis" in window)) return resolve();
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = lang;
-    u.rate = rate * 0.9; // 子ども向けに基準速度を少し落とす
-    const voices = window.speechSynthesis.getVoices();
-    const prefix = lang.slice(0, 2);
-    u.voice = voices.find((v) => v.lang.startsWith(prefix) && /female|samantha|jenny|aria|zira|kyoko|nanami/i.test(v.name)) ?? voices.find((v) => v.lang.startsWith(prefix)) ?? null;
-    u.onend = () => resolve();
-    u.onerror = () => resolve();
-    window.speechSynthesis.speak(u);
+    const synth = window.speechSynthesis;
+    const l = lang === "en-US" ? "en" : "ja";
+    const parts = speechSentences(cleanForSpeech(text, l), l);
+    if (parts.length === 0) return resolve();
+    const voice = pickNaturalVoice(synth.getVoices(), l);
+    let settled = false;
+    const done = () => { if (!settled) { settled = true; resolve(); } };
+    parts.forEach((p, i) => {
+      const u = new SpeechSynthesisUtterance(p);
+      u.lang = lang;
+      u.rate = rate;
+      u.voice = voice;
+      // とちゅうで とめられた（cancel）ときも おわり
+      u.onerror = done;
+      if (i === parts.length - 1) u.onend = done;
+      synth.speak(u);
+    });
   });
 }
 
@@ -26,7 +41,7 @@ export function speak(text: string, rate = 1.0, lang: "en-US" | "ja-JP" = "en-US
  * run15: 黒板・カード・まとめの ことばを タップして もういちど きく。
  * /s/ の スラッシュ・～・絵文字は よまない。いま 話している 声は とめてから 話す。
  */
-export function speakItem(text: string, rate = 1.0): Promise<void> {
+export function speakItem(text: string, rate: number = loadSpeechRate()): Promise<void> {
   const t = itemSpeech(text);
   if (!t || typeof window === "undefined" || !("speechSynthesis" in window)) return Promise.resolve();
   window.speechSynthesis.cancel();
@@ -46,7 +61,7 @@ export interface TrackedSpeech {
  */
 export function speakTracked(text: string, rate: number, onWord: (index: number) => void): TrackedSpeech {
   const ranges = wordRanges(text);
-  const durations = estimateWordDurations(text, rate * 0.9);
+  const durations = estimateWordDurations(text, rate);
   let timer: ReturnType<typeof setTimeout> | undefined;
   let gotBoundary = false;
   let finished = false;
@@ -73,11 +88,11 @@ export function speakTracked(text: string, rate: number, onWord: (index: number)
     if (ranges.length === 0) finish();
     return { done, cancel: finish };
   }
-  const u = new SpeechSynthesisUtterance(text);
+  // 記号・絵文字は 読まない（文字の 位置が かわらない よう 同じ 長さの 空白に する）
+  const u = new SpeechSynthesisUtterance(text.replace(/[\p{Extended_Pictographic}\/*#_|~～〜]/gu, (m) => " ".repeat(m.length)));
   u.lang = "en-US";
-  u.rate = rate * 0.9;
-  const voices = synth.getVoices();
-  u.voice = voices.find((v) => v.lang.startsWith("en") && /female|samantha|jenny|aria|zira/i.test(v.name)) ?? voices.find((v) => v.lang.startsWith("en")) ?? null;
+  u.rate = rate;
+  u.voice = pickNaturalVoice(synth.getVoices(), "en");
   u.onstart = () => step(0, false);
   u.onboundary = (e) => {
     if (e.name && e.name !== "word") return;
@@ -121,8 +136,7 @@ export async function speakMixed(script: string, onSentence?: (s: string) => voi
     const t = s.trim();
     if (!t) continue;
     onSentence?.(t);
-    const ascii = t.replace(/[^\x00-\x7F]/g, "").length / t.length;
-    await speak(t, 1, ascii > 0.6 ? "en-US" : "ja-JP");
+    await speak(t, undefined, speechLangOf(t) === "en" ? "en-US" : "ja-JP");
   }
   onSentence?.("");
 }

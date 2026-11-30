@@ -11,6 +11,7 @@
  */
 import type { TeacherGesture, TeacherScript, TeacherSegment, TeacherSegmentKind } from "@/lib/domain/types";
 import { MS_PER_EN_WORD, MS_PER_JA_CHAR, MS_SEGMENT_GAP, countEnWords, countJaChars, immersionFor } from "./timing";
+import { stripSymbols } from "@/lib/speech/voice";
 import { applyListenFirst, itemEmoji, lessonItemMap, speakTargetOf, type ListenFocus, type ListenItem, type ListenSegment } from "./listenFirst";
 
 /** タイムラインに 必要な レッスンの 項目だけ（API の 応答の 型でも LessonDef でも わたせる） */
@@ -102,7 +103,8 @@ const LATIN = /[A-Za-z]/;
 
 /** 読み上げ用に ～ ― などを 間（ま）に かえる */
 export function speakable(text: string, lang: SpeechLang): string {
-  let t = text.replace(/[～〜]/g, lang === "en" ? " ... " : "、").replace(/\s*[―—]\s*/g, lang === "en" ? ", " : "、");
+  // run15 C: 絵文字・記号は 読まない
+  let t = stripSymbols(text).replace(/[～〜]/g, lang === "en" ? " ... " : "、").replace(/\s*[―—]\s*/g, lang === "en" ? ", " : "、");
   t = t.replace(/＿＿+|__+/g, lang === "en" ? " blank " : "、");
   return t.replace(/\s+/g, " ").trim();
 }

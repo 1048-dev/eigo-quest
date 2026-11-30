@@ -123,7 +123,7 @@ export function SpeakCheck({ target, model, onFinish, autoStart = false, muted =
     if (s.phase !== "praise") return;
     let cancelled = false;
     void (async () => {
-      if (!muted) await speak(PRAISE_EN[(s.tries + target.length) % PRAISE_EN.length], 1).catch(() => undefined);
+      if (!muted) await speak(PRAISE_EN[(s.tries + target.length) % PRAISE_EN.length]).catch(() => undefined);
       if (!cancelled && alive.current) dispatch({ type: "praised" });
     })();
     return () => { cancelled = true; };

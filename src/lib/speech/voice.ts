@@ -1,0 +1,148 @@
+/**
+ * run15 C: しぜんな 速さと 声。
+ *  - 速さは 3 つ: ゆっくり 0.85 / ふつう 1.0 / はやい 1.15。えらんだ 速さは この 端末に おぼえる（localStorage）
+ *  - ブラウザの 読み上げは いちばん しぜんな 声を えらぶ（Natural / Neural / Online / Enhanced / Premium / Siri / Google）
+ *  - 記号・絵文字は 読まない。文ごとに わけて 読む
+ *
+ * ブラウザに 依存しない 純粋な 関数（localStorage だけ ある ときに つかう）。tests/speech-voice.test.ts
+ */
+
+export const SPEECH_RATES = [0.85, 1, 1.15] as const;
+export type SpeechRate = (typeof SPEECH_RATES)[number];
+export const DEFAULT_SPEECH_RATE: SpeechRate = 1;
+
+export const RATE_LABEL_JA: Record<string, string> = { "0.85": "ゆっくり", "1": "ふつう", "1.15": "はやい" };
+export const rateLabelJa = (r: number): string => RATE_LABEL_JA[String(r)] ?? "ふつう";
+
+/** ゆっくり → ふつう → はやい → ゆっくり */
+export function nextSpeechRate(r: number): SpeechRate {
+  const i = SPEECH_RATES.indexOf(normalizeSpeechRate(r));
+  return SPEECH_RATES[(i + 1) % SPEECH_RATES.length];
+}
+
+/** いちばん 近い 速さに そろえる（むかしの 0.8 は ゆっくり） */
+export function normalizeSpeechRate(x: unknown): SpeechRate {
+  const n = typeof x === "number" ? x : typeof x === "string" ? Number(x) : NaN;
+  if (!Number.isFinite(n) || n <= 0) return DEFAULT_SPEECH_RATE;
+  let best: SpeechRate = DEFAULT_SPEECH_RATE;
+  for (const r of SPEECH_RATES) if (Math.abs(r - n) < Math.abs(best - n)) best = r;
+  return best;
+}
+
+export const SPEECH_RATE_KEY = "eq.speechRate";
+
+function storage(): Storage | null {
+  try {
+    return typeof window !== "undefined" && window.localStorage ? window.localStorage : null;
+  } catch {
+    return null;
+  }
+}
+
+/** この 端末で えらんだ 速さ（なければ ふつう） */
+export function loadSpeechRate(): SpeechRate {
+  const s = storage();
+  if (!s) return DEFAULT_SPEECH_RATE;
+  try {
+    const v = s.getItem(SPEECH_RATE_KEY);
+    return v == null ? DEFAULT_SPEECH_RATE : normalizeSpeechRate(v);
+  } catch {
+    return DEFAULT_SPEECH_RATE;
+  }
+}
+
+export function saveSpeechRate(r: number): SpeechRate {
+  const v = normalizeSpeechRate(r);
+  try { storage()?.setItem(SPEECH_RATE_KEY, String(v)); } catch { /* プライベートモード など */ }
+  return v;
+}
+
+// ---------------------------------------------------------------------------
+// 声を えらぶ
+// ---------------------------------------------------------------------------
+
+type VoiceLike = Pick<SpeechSynthesisVoice, "name" | "lang"> & Partial<Pick<SpeechSynthesisVoice, "localService" | "default">>;
+
+const NATURAL = /natural|neural/i;
+const ONLINE = /online|enhanced|premium|wavenet|studio/i;
+const BRAND = /siri|google/i;
+const FEMALE = /female|woman|samantha|jenny|aria|ava|emma|michelle|allison|susan|karen|moira|tessa|fiona|victoria|zira|joanna|salli|kendra|kimberly|ivy|serena|nicky|kyoko|nanami|haruka|ayumi|mizuki|o-ren|shiori|aoi|google us english|google 日本語/i;
+const MALE = /\bmale\b|guy|daniel|alex|fred|ichiro|keita|otoya|hattori|david|mark|eric|roger|christopher|steffan|brian|matthew|joey|justin|takumi|naoki|daichi/i;
+/** ロボットっぽい ことで 知られる 声（えらばない ように さげる） */
+const ROBOTIC = /espeak|zarvox|trinoids|whisper|bad news|bells|boing|bubbles|cellos|hysterical|organ|superstar|albert|jester|wobble|good news|junior|ralph|kathy|princess|deranged/i;
+
+/** 声の しぜんさの 点数（大きい ほど よい） */
+export function voiceScore(v: VoiceLike, lang: "en" | "ja"): number {
+  const want = lang === "en" ? "en-us" : "ja-jp";
+  const vl = v.lang.replace("_", "-").toLowerCase();
+  if (!vl.startsWith(lang)) return -Infinity;
+  let s = vl === want ? 40 : 20;
+  if (NATURAL.test(v.name)) s += 35;
+  else if (ONLINE.test(v.name)) s += 30;
+  else if (BRAND.test(v.name)) s += 25;
+  const male = MALE.test(v.name);
+  if (FEMALE.test(v.name) && !male) s += 12;
+  else if (male) s -= 15;
+  if (ROBOTIC.test(v.name)) s -= 60;
+  return s;
+}
+
+/** いちばん しぜんな 声（その 言語の 声が なければ null） */
+export function pickNaturalVoice<V extends VoiceLike>(voices: readonly V[], lang: "en" | "ja"): V | null {
+  let best: V | null = null;
+  let bestScore = -Infinity;
+  for (const v of voices) {
+    const s = voiceScore(v, lang);
+    if (s > bestScore) { best = v; bestScore = s; }
+  }
+  return best;
+}
+
+// ---------------------------------------------------------------------------
+// 読む 文字
+// ---------------------------------------------------------------------------
+
+const EMOJI = /[\p{Extended_Pictographic}\p{Regional_Indicator}\u{1F3FB}-\u{1F3FF}\u{FE0E}\u{FE0F}\u{200D}\u{20E3}]/gu;
+
+/** 絵文字と 読みあげて しまう 記号（/ * # | ★ ♪ など）を 空白に する。ほかは かえない */
+export function stripSymbols(text: string): string {
+  return text.replace(EMOJI, " ").replace(/[/\\*#|<>[\]{}^`@=+※→←↑↓⇒★☆♪♫●○◎◆◇■□▲△▼▽♡♥✓✔]/g, " ");
+}
+
+/**
+ * 読み上げる 前に 記号・絵文字を とる（声で「スラッシュ」「アスタリスク」などと 読まない）。
+ * ～ ― は 間（ま）に する。文の 区切り（. ! ? 。！？、,）は のこす。
+ */
+export function cleanForSpeech(text: string, lang: "en" | "ja" = "en"): string {
+  const pause = lang === "en" ? ", " : "、";
+  return stripSymbols(text)
+    .replace(/[～〜]+/g, pause)
+    .replace(/\s*[―—–]+\s*/g, pause)
+    .replace(/＿＿+|__+/g, lang === "en" ? " blank " : "、")
+    .replace(/_/g, " ")
+    .replace(/[「」『』【】（）()]/g, lang === "en" ? " " : "")
+    .replace(/(^|\s)[-:;]+(?=\s|$)/g, " ")
+    .replace(/\s+([.,!?、。！？])/g, "$1")
+    .replace(/([,、])(?:\s*[,、])+/g, "$1")
+    .replace(/[,、]+(?=[.!?。！？])/g, "")
+    .replace(/([.!?。！？])[,、]/g, "$1")
+    .replace(/^[\s,、.。]+/, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+/** 文ごとに わける（ながい 読み上げは とちゅうで 止まる ブラウザが ある ため。区切りの 記号は のこす） */
+export function speechSentences(text: string, lang: "en" | "ja" = "en"): string[] {
+  const re = lang === "en" ? /[^.!?]+(?:[.!?]+["'”’)]*|$)/g : /[^。！？!?]+(?:[。！？!?]+」?|$)/g;
+  // Ms. Emma の「.」では わけない
+  const guarded = text.replace(/\b(Mr|Ms|Mrs|Dr|St)\./g, "$1\u0001");
+  return (guarded.match(re) ?? [guarded]).map((s) => s.replace(/\u0001/g, ".").trim()).filter((s) => /[\p{L}\p{N}]/u.test(s));
+}
+
+/** 読み上げの 言語（英字が 6 わり より 多ければ 英語） */
+export function speechLangOf(text: string): "en" | "ja" {
+  const t = text.replace(/\s/g, "");
+  if (!t) return "en";
+  const ascii = t.replace(/[^\x00-\x7F]/g, "").length / t.length;
+  return ascii > 0.6 ? "en" : "ja";
+}

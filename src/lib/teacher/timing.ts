@@ -10,6 +10,17 @@ export const MS_PER_EN_WORD = 460;
 export const MS_PER_JA_CHAR = 145;
 /** セグメントの きりかえ（スライドの 動き・ひと呼吸） */
 export const MS_SEGMENT_GAP = 500;
+/**
+ * run15 C: プレイヤーで ほんとうに まつ 時間。台本・タイムラインの 見つもり（上の 500ms・まち時間）は かえず、
+ * 再生の ときだけ みじかく する（「おそすぎる」の 声への 対応）。
+ *  - セグメントの きりかえ: 500ms → 250ms（はんぶん）
+ *  - カウントダウン（TPR で うごく・クイズで かんがえる）: 見つもりの 65%（さいていでも 1.5 秒）
+ *  - 子どもが いう ところは 時間では なく「いってみよう」の 門で まつ（run15 B）
+ */
+export const PLAYER_SEGMENT_GAP_MS = 250;
+export function playerPauseMs(pauseMs: number): number {
+  return pauseMs > 0 ? Math.max(1500, Math.round(pauseMs * 0.65)) : 0;
+}
 /** 台本の 長さの はんい（ミリ秒）。3〜4 分 */
 export const TEACHER_MIN_MS = 180_000;
 export const TEACHER_MAX_MS = 240_000;

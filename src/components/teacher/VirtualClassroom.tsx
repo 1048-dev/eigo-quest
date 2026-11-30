@@ -5,6 +5,7 @@
  * 音が 出なくても（声が ない・ミュート）字幕と 時間で すすむ。DB が なくても うごく（レッスンの データだけ つかう）。
  * videoUrl が ある レッスンは 本物の 動画を 再生する（となりに .vtt が あれば 字幕つき）。
  */
+import { SPEECH_RATES, rateLabelJa } from "@/lib/speech/voice";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { buildTeacherTimeline, KIND_LABEL_JA, pausePrompt, segmentDurationMs, type TeacherTimeline, type TimelineLesson, type TimelineSegment } from "@/lib/teacher/timeline";
 import { vttUrlFor } from "@/lib/teacher/media";
@@ -62,7 +63,8 @@ function WordButton({ text, emoji, size, on, onSay, testId }: { text: string; em
 function ListenPanel({ seg, state, speak, compact }: { seg: TimelineSegment; state: PlayerState; speak: SpeakApi; compact?: boolean }) {
   if (!seg.speakTarget) return null;
   const box = compact
-    ? "ring-pop absolute inset-x-2 bottom-2 rounded-xl bg-[#0f2a20]/90 px-3 py-2 backdrop-blur-[2px]"
+    // run15 C: スマホでも 大きな 絵が かくれない よう、絵の 下に ならべる（上に かさねない）
+    ? "ring-pop mt-2 rounded-xl bg-[#0f2a20]/90 px-3 py-2 backdrop-blur-[2px]"
     : "ring-pop absolute inset-0 flex flex-col items-center justify-center rounded-xl bg-[#0f2a20]/85 p-3 backdrop-blur-[2px]";
   return (
     <div className={box} data-testid="teacher-listen">
@@ -109,7 +111,7 @@ function Board({ seg, state, onStart, total, mic, onSay, speak }: { seg?: Timeli
           <p className="font-chalk truncate text-base font-black text-[#fff6c8] sm:text-lg">👂 よく きいてね</p>
           <span className="shrink-0 rounded-full px-2 py-0.5 text-[10px] font-black text-[#14231c]" style={{ background: KIND_COLOR[seg.kind] }}>{KIND_LABEL_JA[seg.kind]}</span>
         </div>
-        <div className="flex flex-1 flex-col items-center justify-center gap-1 pb-14 text-center">
+        <div className={`flex flex-1 flex-col items-center justify-center gap-1 text-center ${state.phase === "pausing" ? "pb-14" : ""}`}>
           {hidden ? (
             <>
               {focus.emoji && <p aria-hidden className="text-7xl sm:text-8xl">{focus.emoji}</p>}
@@ -230,6 +232,23 @@ function MicBar({ level }: { level: number }) {
 // ---------------------------------------------------------------------------
 // 本体
 // ---------------------------------------------------------------------------
+const SPEED_ICON: Record<string, string> = { "0.85": "🐢", "1": "🚶", "1.15": "🐇" };
+
+/** run15 C: 話す 速さ（ゆっくり 0.85 / ふつう 1.0 / はやい 1.15）。えらんだ 速さは この 端末に おぼえる */
+function SpeedPicker({ rate, onPick }: { rate: number; onPick: (r: number) => void }) {
+  return (
+    <div className="grid grid-cols-[auto_repeat(3,minmax(0,1fr))] items-center gap-1.5" role="radiogroup" aria-label="はなす はやさ" data-testid="teacher-speed">
+      <span className="whitespace-nowrap text-[11px] font-black text-[var(--ink-2)]">はやさ</span>
+      {SPEECH_RATES.map((r) => (
+        <button key={r} type="button" role="radio" aria-checked={rate === r} onClick={() => onPick(r)} data-testid={`teacher-speed-${r}`}
+          className={`flex min-h-11 items-center justify-center gap-1 whitespace-nowrap rounded-full border-2 px-1.5 text-xs font-black transition ${rate === r ? "border-[#7a4e0c] bg-[radial-gradient(120%_90%_at_50%_0%,#fff8cf,#f2c14e_45%,#b07a1c)] text-[#2a1a03]" : "border-[#7a4e0c]/40 bg-[var(--surface)] text-[var(--ink)]"}`}>
+          <span aria-hidden>{SPEED_ICON[String(r)]}</span>{rateLabelJa(r)}
+        </button>
+      ))}
+    </div>
+  );
+}
+
 function CtrlBtn({ onClick, label, icon, active, disabled, testId }: { onClick: () => void; label: string; icon: string; active?: boolean; disabled?: boolean; testId?: string }) {
   return (
     <button type="button" onClick={onClick} disabled={disabled} data-testid={testId} aria-label={label}
@@ -329,18 +348,18 @@ export function VirtualClassroom({ lesson, partner, teacherName, onDone, items, 
 
       <div className="space-y-3 p-3">
         <Timeline tl={timeline} state={state} rate={rate} onJump={controls.jump} />
-        <div className="grid grid-cols-4 gap-1.5 sm:grid-cols-8">
+        <div className="grid grid-cols-4 gap-1.5 sm:grid-cols-7">
           <CtrlBtn icon="⏮" label="もどる" onClick={controls.back} disabled={!started} />
           {state.paused
             ? <CtrlBtn icon="▶" label="さいかい" onClick={controls.togglePause} active testId="teacher-pause" />
             : <CtrlBtn icon="⏸" label="ていし" onClick={controls.togglePause} disabled={!started || state.phase === "done"} testId="teacher-pause" />}
           <CtrlBtn icon="↺" label="もういちど" onClick={state.phase === "done" ? controls.start : controls.replay} disabled={!started} testId="teacher-replay" />
           <CtrlBtn icon="⏭" label="とばす" onClick={controls.skip} disabled={!started || state.phase === "done"} testId="teacher-skip" />
-          <CtrlBtn icon="🐢" label={rate === 0.8 ? "ゆっくり" : "ふつう"} onClick={() => controls.setRate(rate === 1 ? 0.8 : 1)} active={rate === 0.8} />
           <CtrlBtn icon={state.muted ? "🔇" : "🔊"} label={state.muted ? "おと なし" : "おと あり"} onClick={controls.toggleMute} active={state.muted} />
           <CtrlBtn icon="💬" label={SUB_LABEL[sub]} onClick={() => setSub(SUB_NEXT[sub])} />
           <CtrlBtn icon="🎤" label={mic.on ? "マイク ON" : "マイク"} onClick={mic.toggle} active={mic.on} />
         </div>
+        <SpeedPicker rate={rate} onPick={controls.setRate} />
         {mic.error && <p className="text-center text-xs font-bold text-[var(--ink-2)]">{mic.error}</p>}
         {started && state.silentMode && !state.muted && <p className="text-center text-xs text-[var(--ink-2)]">🔇 こえが でない ときは じまくで すすむよ</p>}
         <p className="text-center text-xs font-bold text-[var(--ink-2)]">{started && seg ? `${state.index + 1} / ${timeline.segments.length}　${KIND_LABEL_JA[seg.kind]}` : `${timeline.segments.length} パート`}</p>

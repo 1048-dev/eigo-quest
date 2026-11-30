@@ -3,11 +3,13 @@
  * バーチャル先生の 再生エンジン（run8 P8）。
  *  - セグメントを じゅんばんに: 話す（言語ごとに en-US / ja-JP の 声）→ まち時間（カウントダウン）→ きりかえ
  *  - 音なし・声が ない ブラウザ・ミュートでも、timeline の 見つもり時間で 字幕と 口が すすむ
- *  - 一時停止 / もういちど（セグメント）/ とばす / 0.8・1.0 倍 / セグメントへ ジャンプ
+ *  - 一時停止 / もういちど（セグメント）/ とばす / ゆっくり 0.85・ふつう 1.0・はやい 1.15（端末に おぼえる）/ セグメントへ ジャンプ
+ *  - run15 C: 声は いちばん しぜんな もの（voice.ts）。きりかえ・まち時間は 見つもりより みじかく（timing.ts）
  *  - 口の 形は speechSynthesis の boundary（ことばの 位置）で あわせる。来ない ときは 時間で ループ
  */
 import { useCallback, useEffect, useRef, useState } from "react";
-import { MS_SEGMENT_GAP } from "@/lib/teacher/timing";
+import { PLAYER_SEGMENT_GAP_MS, playerPauseMs } from "@/lib/teacher/timing";
+import { loadSpeechRate, pickNaturalVoice, saveSpeechRate, type SpeechRate } from "@/lib/speech/voice";
 import { visemeAt, type SpeechUnit, type TeacherTimeline, type Viseme } from "@/lib/teacher/timeline";
 import { waitForGate } from "@/lib/teacher/speakGate";
 
@@ -19,7 +21,7 @@ export interface PlayerState {
   unit: number;
   phase: PlayerPhase;
   paused: boolean;
-  rate: 0.8 | 1;
+  rate: SpeechRate;
   muted: boolean;
   /** 声が つかえない（speechSynthesis が ない / 声が 見つからない）→ 時間で すすむ */
   silentMode: boolean;
@@ -50,21 +52,9 @@ interface MouthClock {
 const now = () => (typeof performance !== "undefined" ? performance.now() : Date.now());
 const synthOf = () => (typeof window !== "undefined" && "speechSynthesis" in window ? window.speechSynthesis : null);
 
-const FEMALE = /female|woman|samantha|jenny|aria|zira|ava|allison|susan|karen|moira|tessa|fiona|victoria|kyoko|nanami|haruka|ayumi|mizuki|o-ren|google us english|google 日本語/i;
-const MALE = /\bmale\b|daniel|alex|fred|ichiro|keita|otoya|hattori|david|mark|guy/i;
-
+/** その 言語で いちばん しぜんな 声（Natural / Neural / Online … ・女性を 優先）。run15 C */
 export function pickVoice(voices: SpeechSynthesisVoice[], lang: "en" | "ja"): SpeechSynthesisVoice | null {
-  const want = lang === "en" ? "en-US" : "ja-JP";
-  const norm = (v: SpeechSynthesisVoice) => v.lang.replace("_", "-");
-  const exact = voices.filter((v) => norm(v).toLowerCase() === want.toLowerCase());
-  const loose = voices.filter((v) => norm(v).toLowerCase().startsWith(lang));
-  for (const pool of [exact, loose]) {
-    const female = pool.find((v) => FEMALE.test(v.name) && !MALE.test(v.name));
-    if (female) return female;
-    const notMale = pool.find((v) => !MALE.test(v.name));
-    if (notMale) return notMale;
-  }
-  return exact[0] ?? loose[0] ?? null;
+  return pickNaturalVoice(voices, lang);
 }
 
 /** initial: はじめの 状態（npm run check:render が とちゅうの 画面を サーバーで 描くため。ふだんは わたさない） */
@@ -79,13 +69,22 @@ export function useTeacherPlayer(timeline: TeacherTimeline, initial?: Partial<Pl
 
   const runRef = useRef<Run | null>(null);
   const pausedRef = useRef(false);
-  const rateRef = useRef<0.8 | 1>(1);
+  const rateRef = useRef<SpeechRate>(initial?.rate ?? 1);
   const mutedRef = useRef(false);
   const voicesRef = useRef<SpeechSynthesisVoice[]>([]);
   const mouth = useRef<MouthClock>({ text: "", msPerChar: 80, baseAt: 0, baseChar: 0, limitChar: 0, active: false, boundary: false });
   const segStart = useRef(0);
   /** run15 B: 「いってみよう」の 門が あいた セグメント（-1 = まだ） */
   const gateRef = useRef(-1);
+
+  // run15 C: この 端末で えらんだ 速さ（サーバーの 描画と ずれない よう マウントの あとで よむ）
+  useEffect(() => {
+    if (initial?.rate) return;
+    const r = loadSpeechRate();
+    rateRef.current = r;
+    patch({ rate: r });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [patch]);
 
   // 声の 一覧は あとから とどく ブラウザが ある
   useEffect(() => {
@@ -142,8 +141,7 @@ export function useTeacherPlayer(timeline: TeacherTimeline, initial?: Partial<Pl
           const ut = new SpeechSynthesisUtterance(u.speak);
           ut.lang = u.lang === "en" ? "en-US" : "ja-JP";
           ut.voice = voice;
-          ut.rate = rate * (u.lang === "en" ? 0.9 : 1);
-          ut.pitch = 1.05;
+          ut.rate = rate;
           ut.onstart = () => { m.baseAt = now(); m.baseChar = 0; };
           ut.onboundary = (e) => {
             if (e.name && e.name !== "word") return;
@@ -191,11 +189,12 @@ export function useTeacherPlayer(timeline: TeacherTimeline, initial?: Partial<Pl
         patch({ phase: "listening", pauseLeft: 0, pauseTotal: 0 });
         if (!(await waitForGate(() => gateRef.current === i, () => run.cancelled))) return;
       } else if (seg.pauseMs > 0) {
-        patch({ phase: "pausing", pauseLeft: seg.pauseMs, pauseTotal: seg.pauseMs });
-        if (!(await wait(seg.pauseMs, run, (left) => patch({ pauseLeft: left })))) return;
+        const p = playerPauseMs(seg.pauseMs);
+        patch({ phase: "pausing", pauseLeft: p, pauseTotal: p });
+        if (!(await wait(p, run, (left) => patch({ pauseLeft: left })))) return;
       }
       patch({ phase: "gap", pauseLeft: 0 });
-      if (!(await wait(MS_SEGMENT_GAP, run))) return;
+      if (!(await wait(PLAYER_SEGMENT_GAP_MS, run))) return;
     }
     if (!run.cancelled) patch({ phase: "done" });
   }, [timeline, patch, speakUnit, wait]);
@@ -228,7 +227,7 @@ export function useTeacherPlayer(timeline: TeacherTimeline, initial?: Partial<Pl
     },
     back: () => { pausedRef.current = false; patch({ paused: false }); void runFrom(Math.max(0, st.current.index - 1)); },
     jump: (i: number) => { pausedRef.current = false; patch({ paused: false }); void runFrom(Math.min(Math.max(0, i), timeline.segments.length - 1)); },
-    setRate: (r: 0.8 | 1) => { rateRef.current = r; patch({ rate: r }); },
+    setRate: (r: number) => { const v = saveSpeechRate(r); rateRef.current = v; patch({ rate: v }); },
     toggleMute: () => {
       mutedRef.current = !mutedRef.current;
       patch({ muted: mutedRef.current });

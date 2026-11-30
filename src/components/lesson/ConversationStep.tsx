@@ -102,7 +102,7 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
 
   const say = async (en: string) => {
     setTalking(true);
-    await speak(en, 0.95);
+    await speak(en);
     setTalking(false);
   };
 
@@ -175,7 +175,7 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
     setHeardNothing(true);
     if (tryNo < MAX_SPEAK_TRIES && opts[0]) {
       setTalking(true);
-      await speak(opts[0], 0.95);
+      await speak(opts[0]);
       if (!alive.current) return;
       setTalking(false);
       void mic(tryNo + 1);
