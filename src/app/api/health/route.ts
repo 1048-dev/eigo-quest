@@ -3,7 +3,7 @@ import { cronSecret } from "@/lib/cron";
 import { isDbUp } from "@/lib/db";
 import { canPush, lineMessagingConfig } from "@/lib/line/messaging";
 import { mailConfig } from "@/lib/mail";
-import { createStorage, isEphemeralLocal, storageConfig } from "@/lib/storage";
+import { createStorage, isEphemeralLocal, storageConfig, type StorageDriver } from "@/lib/storage";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -14,7 +14,7 @@ export interface HealthReport {
   ok: boolean;
   time: string;
   db: { configured: boolean; reachable: boolean };
-  storage: { driver: "local" | "s3"; configured: boolean; reachable: boolean; persistent: boolean };
+  storage: { driver: StorageDriver; configured: boolean; reachable: boolean; persistent: boolean };
   line: { login: boolean; messaging: boolean; webhook: boolean };
   mail: { provider: string; deliverable: boolean };
   cron: { configured: boolean };

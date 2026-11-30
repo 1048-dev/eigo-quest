@@ -11,8 +11,11 @@
  *   npm run worksheets:upload -- --dry-run          # 何をするかだけ表示
  *   npm run worksheets:upload -- --dir path/to/pdfs # 読むフォルダ（既定 worksheets/out/monthly）
  *   npm run worksheets:upload -- --timeout 600      # 何秒で やめるか（既定 600秒）
+ *   npm run worksheets:upload -- --env-file .env.production.local   # .env の かわりに 読むファイル（本番の ひみつ）
  *
- * 本番の置き場所に上げるときは、本番と同じ STORAGE_DRIVER / S3_* を .env か 環境変数に入れて実行する。
+ * 本番の置き場所に上げるときは、本番と同じ STORAGE_DRIVER / S3_* / BLOB_READ_WRITE_TOKEN を .env か 環境変数か --env-file に入れて実行する。
+ *   npm run worksheets:upload -- --driver vercel-blob   # STORAGE_DRIVER の かわり（local / s3 / vercel-blob）
+ * 例（run13・Vercel Blob）: npm run worksheets:upload -- --driver vercel-blob --env-file .env.production.local
  */
 import { existsSync } from "node:fs";
 import { readFile, stat } from "node:fs/promises";
@@ -26,11 +29,25 @@ const arg = (name: string) => {
 };
 
 if (has("help") || has("h")) {
-  console.log("使い方: npm run worksheets:upload [-- --pack N | --world N] [-- --force] [-- --dry-run] [-- --dir <フォルダ>] [-- --timeout 600]");
+  console.log("使い方: npm run worksheets:upload [-- --pack N | --world N] [-- --force] [-- --dry-run] [-- --dir <フォルダ>] [-- --timeout 600] [-- --driver <local|s3|vercel-blob>] [-- --env-file <ファイル>]");
   process.exit(0);
 }
 
-const envFile = path.join(process.cwd(), ".env");
+const driverArg = arg("driver");
+if (driverArg !== undefined) {
+  if (!["local", "s3", "vercel-blob"].includes(driverArg)) {
+    console.error(`--driver は local / s3 / vercel-blob の どれかで 指定してください: ${driverArg}`);
+    process.exit(2);
+  }
+  process.env.STORAGE_DRIVER = driverArg; // .env より 先に きめる
+}
+const envFileArg = arg("env-file");
+if (envFileArg !== undefined && !existsSync(envFileArg)) {
+  console.error(`--env-file の ファイルが ありません: ${envFileArg}`);
+  process.exit(2);
+}
+// すでに ある 環境変数は 上書きしない（process.loadEnvFile の 動き）
+const envFile = path.resolve(envFileArg ?? path.join(process.cwd(), ".env"));
 if (existsSync(envFile)) {
   try {
     process.loadEnvFile(envFile);

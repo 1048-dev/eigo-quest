@@ -122,6 +122,23 @@ S3_SECRET_ACCESS_KEY="..."
 # S3_ENDPOINT は空のまま
 ```
 
+### D. Vercel Blob（S3 の キーが 用意できないとき・run13）
+Vercel の CLI だけで 作れます。ストアは かならず **private** で 作ります（Tokyo = `hnd1`）。
+
+```bash
+npx --yes vercel@latest blob create-store eigo-quest-files --access private --region hnd1 --yes --environment production
+npx --yes vercel@latest env add STORAGE_DRIVER production --value vercel-blob --yes
+```
+
+プロジェクトに つなぐと `BLOB_READ_WRITE_TOKEN` は Vercel が 入れます。手元から アップロードするときは
+`npx --yes vercel@latest env pull .env.production.local --environment production` で とって（`BLOB_READ_WRITE_TOKEN` の 行だけ のこす）、
+
+```bash
+npm run worksheets:upload -- --driver vercel-blob --env-file .env.production.local
+```
+
+（`BLOB_READ_WRITE_TOKEN` が あるだけでは vercel-blob に なりません。`STORAGE_DRIVER=vercel-blob` が いります）
+
 ---
 
 ## 3. ワークブック（12ワールド分）を作って アップロード（手元のパソコンで1回だけ）
@@ -297,7 +314,7 @@ Vercel 以外で動かすときは、cron-job.org や GitHub Actions などか�
 ```
 
 - `ok: false`（503）→ `db.reachable` か `storage.reachable` が `false`。接続文字列・鍵を見直します。
-- `storage.persistent: false` → `STORAGE_DRIVER=s3` になっていません（PDF が消えてしまいます）。
+- `storage.persistent: false` → `STORAGE_DRIVER=s3`（または `vercel-blob`）になっていません（PDF が消えてしまいます）。
 - 秘密の値・バケット名・ホスト名は ここには出ません（設定されているか・つながるか だけ）。
 
 ### アプリ

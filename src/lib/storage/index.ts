@@ -2,7 +2,9 @@
  * ファイルの置き場所（run5 Phase 3）。STORAGE_DRIVER で えらぶ:
  *  - local: REPORT_STORAGE_DIR（空なら <プロジェクト>/.data/reports）のフォルダ。開発・自分のサーバー用
  *  - s3   : S3 互換（AWS S3・Cloudflare R2・Supabase Storage の S3 API・MinIO など）。Vercel などのサーバーレスでは こちら
+ *  - vercel-blob: Vercel Blob（private ストア。BLOB_READ_WRITE_TOKEN）。Vercel で S3 のキーが 用意できないとき（run13）
  * STORAGE_DRIVER が空なら、S3_BUCKET があれば s3、なければ local。
+ * vercel-blob は 自動では えらばない（BLOB_READ_WRITE_TOKEN が .env.production.local に あっても、手元の確認が 本番の置き場所を さわらない ように）。
  *
  * 置くもの（キー）:
  *  reports/<保護者ID>/<YYYY-MM>/<ランダム>.pdf   … お子さまごとの学習レポート（その家だけのもの）
@@ -11,17 +13,19 @@
 import path from "node:path";
 import { LocalStorage } from "./local";
 import { S3Storage, type FetchLike, type S3Config } from "./s3";
-import type { ObjectStorage } from "./types";
+import type { ObjectStorage, StorageDriver } from "./types";
+import { VercelBlobStorage, type BlobApi, type VercelBlobConfig } from "./vercelBlob";
 
-export type { ObjectStorage, StoredObject } from "./types";
+export type { ObjectStorage, StoredObject, StorageDriver } from "./types";
 export { isValidKey, StorageError } from "./types";
 
 type Env = Record<string, string | undefined>;
 
 export interface StorageConfig {
-  driver: "local" | "s3";
+  driver: StorageDriver;
   localRoot: string;
   s3: S3Config | null;
+  blob: VercelBlobConfig | null;
   /** 足りない設定（変数の名前だけ。値は入れない） */
   missing: string[];
 }
@@ -47,9 +51,14 @@ export function isAllowedEndpoint(endpoint: string): boolean {
 
 export function storageConfig(env: Env = process.env): StorageConfig {
   const want = env.STORAGE_DRIVER?.trim().toLowerCase();
-  const driver: "local" | "s3" = want === "s3" || want === "local" ? want : env.S3_BUCKET?.trim() ? "s3" : "local";
+  const driver: StorageDriver =
+    want === "s3" || want === "local" || want === "vercel-blob" ? want : env.S3_BUCKET?.trim() ? "s3" : "local";
   const localRoot = path.resolve(env.REPORT_STORAGE_DIR?.trim() || path.join(process.cwd(), ".data", "reports"));
-  if (driver === "local") return { driver, localRoot, s3: null, missing: [] };
+  if (driver === "local") return { driver, localRoot, s3: null, blob: null, missing: [] };
+  if (driver === "vercel-blob") {
+    const token = env.BLOB_READ_WRITE_TOKEN?.trim() ?? "";
+    return { driver, localRoot, s3: null, blob: { token, prefix: normalizePrefix(env.BLOB_PREFIX) }, missing: token ? [] : ["BLOB_READ_WRITE_TOKEN"] };
+  }
   const endpoint = env.S3_ENDPOINT?.trim() || null;
   const values = {
     S3_BUCKET: env.S3_BUCKET?.trim() ?? "",
@@ -58,8 +67,7 @@ export function storageConfig(env: Env = process.env): StorageConfig {
   };
   const missing = Object.entries(values).filter(([, v]) => !v).map(([k]) => k);
   if (endpoint && !isAllowedEndpoint(endpoint)) missing.push("S3_ENDPOINT");
-  let prefix = (env.S3_PREFIX?.trim() ?? "").replace(/^\/+/, "");
-  if (prefix && !prefix.endsWith("/")) prefix += "/";
+  const prefix = normalizePrefix(env.S3_PREFIX);
   const s3: S3Config = {
     bucket: values.S3_BUCKET,
     region: env.S3_REGION?.trim() || (endpoint ? "auto" : "us-east-1"),
@@ -70,10 +78,20 @@ export function storageConfig(env: Env = process.env): StorageConfig {
     forcePathStyle: truthy(env.S3_FORCE_PATH_STYLE) ? true : falsy(env.S3_FORCE_PATH_STYLE) ? false : !!endpoint,
     prefix,
   };
-  return { driver, localRoot, s3, missing };
+  return { driver, localRoot, s3, blob: null, missing };
 }
 
-export function createStorage(cfg: StorageConfig, opts: { fetchImpl?: FetchLike } = {}): ObjectStorage {
+/** "/eq" → "eq/"（空なら ""） */
+function normalizePrefix(v: string | undefined): string {
+  const p = (v?.trim() ?? "").replace(/^\/+/, "");
+  return p && !p.endsWith("/") ? `${p}/` : p;
+}
+
+export function createStorage(cfg: StorageConfig, opts: { fetchImpl?: FetchLike; blobApi?: BlobApi } = {}): ObjectStorage {
+  if (cfg.driver === "vercel-blob") {
+    if (!cfg.blob || cfg.missing.length) throw new Error(`STORAGE_DRIVER=vercel-blob の設定が足りません: ${cfg.missing.join(", ")}`);
+    return new VercelBlobStorage(cfg.blob, { api: opts.blobApi });
+  }
   if (cfg.driver === "s3") {
     if (!cfg.s3 || cfg.missing.length) throw new Error(`STORAGE_DRIVER=s3 の設定が足りません: ${cfg.missing.join(", ")}`);
     return new S3Storage(cfg.s3, opts);
