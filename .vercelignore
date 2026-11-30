@@ -1,0 +1,24 @@
+# run13 P4: vercel deploy（CLI）で アップロードしない もの。
+# 手元の .env*（ローカル DB・ひみつの 値）は ぜったいに 送らない（本番の 値は Vercel の 環境変数）。
+.env
+.env.*
+!.env.example
+.vercel
+supabase/.temp/
+node_modules
+.next
+.next-e2e
+.data/
+.tmp/
+.tmp-run3/
+.run[0-9]*-*/
+night-logs/
+tmp-teacher/
+worksheets/out
+__pycache__
+*.tsbuildinfo
+exports/teacher/*
+!exports/teacher/summary.csv
+docs/run7/screens/smoke-final/
+docs/run8/screens/smoke/
+docs/run9/screens/
