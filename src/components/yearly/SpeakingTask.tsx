@@ -6,7 +6,7 @@
 import { useEffect, useRef, useState } from "react";
 import { StandingFigure } from "@/components/characters/StandingArt";
 import { isSpeechRecognitionSupported, listenOnce, type Listening } from "@/lib/speech/recognition";
-import { speak } from "@/lib/speech/tts";
+import { speak, stopSpeech } from "@/lib/speech/tts";
 import type { SpeakingPrompt, YearlyTest } from "@/lib/yearly/types";
 
 export function SpeakingTask({ prompt, character, stage, value, onChange }: {
@@ -24,12 +24,12 @@ export function SpeakingTask({ prompt, character, stage, value, onChange }: {
   useEffect(() => {
     setSupported(isSpeechRecognitionSupported());
     void speak(prompt.askEn, stage <= 2 ? 0.85 : 0.95);
-    return () => { rec.current?.stop(); window.speechSynthesis?.cancel(); };
+    return () => { rec.current?.stop(); stopSpeech(); };
   }, [prompt.id, prompt.askEn, stage]);
 
   const talk = async () => {
     if (listening) { rec.current?.stop(); return; }
-    window.speechSynthesis?.cancel();
+    stopSpeech();
     setListening(true);
     const long = prompt.kind === "readAloud" || prompt.minWords >= 15;
     rec.current = listenOnce(long ? 30_000 : 15_000);

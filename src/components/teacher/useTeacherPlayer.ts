@@ -10,8 +10,22 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { PLAYER_SEGMENT_GAP_MS, playerPauseMs } from "@/lib/teacher/timing";
 import { loadSpeechRate, pickNaturalVoice, saveSpeechRate, type SpeechRate } from "@/lib/speech/voice";
-import { visemeAt, type SpeechUnit, type TeacherTimeline, type Viseme } from "@/lib/teacher/timeline";
+import { visemeAt, type SpeechUnit, type TeacherTimeline, type TimelineSegment, type Viseme } from "@/lib/teacher/timeline";
 import { waitForGate } from "@/lib/teacher/speakGate";
+import { loadTtsManifest, playTtsUrl, prefetchTts, stopTtsAudio, ttsUrlFor, ttsUrlNow, unlockTtsAudio } from "@/lib/speech/ttsAudio";
+import { segmentTtsText } from "@/lib/speech/ttsKey";
+
+/** run15 D: その セグメントの 音声（ElevenLabs）の じゅんばん。声の 単位の 見つもりの わりあいで 字幕と 口を すすめる */
+export function unitAtFraction(units: Pick<SpeechUnit, "ms">[], frac: number): { index: number; start: number; share: number } {
+  const total = units.reduce((a, u) => a + u.ms, 0) || 1;
+  let acc = 0;
+  for (let k = 0; k < units.length; k++) {
+    const share = units[k].ms / total;
+    if (frac < acc + share || k === units.length - 1) return { index: k, start: acc, share };
+    acc += share;
+  }
+  return { index: 0, start: 0, share: 1 };
+}
 
 /** listening = run15 B: 子どもが いうのを まって いる（いえる / いえたよ！ / つぎへ まで すすまない） */
 export type PlayerPhase = "ready" | "speaking" | "pausing" | "listening" | "gap" | "done";
@@ -96,6 +110,9 @@ export function useTeacherPlayer(timeline: TeacherTimeline, initial?: Partial<Pl
     return () => { synth.removeEventListener?.("voiceschanged", load); synth.cancel(); };
   }, [patch]);
 
+  // run15 D: エマ先生の 声（前もって つくった 音声）の 一覧を さきに よむ
+  useEffect(() => { void loadTtsManifest(); }, []);
+
   /** ms だけ まつ（一時停止中は 時計を とめる）。onTick で のこりを しらせる */
   const wait = useCallback(async (ms: number, run: Run, onTick?: (left: number) => void) => {
     let left = ms;
@@ -170,18 +187,80 @@ export function useTeacherPlayer(timeline: TeacherTimeline, initial?: Partial<Pl
     }
   }, [patch, wait, waitWhilePaused]);
 
+  /**
+   * run15 D: セグメントを まるごと 1 つの 音声（エマ先生の 声）で ならす。
+   * 一時停止で とめて、再開で つづきから。字幕と 口は 音声の 位置から。ならせない → "fail"（ブラウザの 読み上げに もどる）
+   */
+  const playSegmentAudio = useCallback(async (seg: TimelineSegment, url: string, run: Run): Promise<"ok" | "fail" | "cancel"> => {
+    for (;;) {
+      const r = await playSegmentOnce(seg, url, run);
+      // 一時停止中に ほかの 声（黒板の ことばを タップ）に とめられた → 再開したら この セグメントを もういちど
+      if (r === "interrupted") continue;
+      return r;
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  const playSegmentOnce = async (seg: TimelineSegment, url: string, run: Run): Promise<"ok" | "fail" | "cancel" | "interrupted"> => {
+    if (!(await waitWhilePaused(run))) return "cancel";
+    const rate = rateRef.current;
+    const m = mouth.current;
+    const pb = playTtsUrl(url, rate);
+    let cur = -1;
+    let held = false;
+    const result = await new Promise<"ok" | "fail" | "cancel" | "interrupted">((resolve) => {
+      let settled = false;
+      const fin = (r: "ok" | "fail" | "cancel" | "interrupted") => { if (!settled) { settled = true; clearInterval(watch); resolve(r); } };
+      const watch = setInterval(() => {
+        if (run.cancelled) { pb.stop(); fin("cancel"); return; }
+        if (pausedRef.current && !held) { held = true; pb.pause(); m.active = false; return; }
+        if (!pausedRef.current && held) { held = false; pb.resume(); }
+        if (held) return;
+        const { t, d } = pb.position();
+        if (d <= 0) return;
+        const u = unitAtFraction(seg.units, t / d);
+        const unit = seg.units[u.index];
+        if (!unit) return;
+        if (u.index !== cur) { cur = u.index; patch({ unit: u.index }); }
+        const unitSec = d * u.share;
+        m.text = unit.text;
+        m.msPerChar = (unitSec * 1000) / rate / Math.max(1, unit.text.length);
+        m.baseAt = now() - ((t - d * u.start) * 1000) / rate;
+        m.baseChar = 0; m.limitChar = unit.text.length; m.boundary = false; m.active = true;
+      }, 80);
+      void pb.done.then((ok) => fin(run.cancelled ? "cancel" : pb.wasStopped() && pausedRef.current ? "interrupted" : ok ? "ok" : "fail"));
+    });
+    m.active = false;
+    return result;
+  };
+
   const runFrom = useCallback(async (start: number) => {
     if (runRef.current) runRef.current.cancelled = true;
     synthOf()?.cancel();
+    stopTtsAudio();
     const run: Run = { cancelled: false };
     runRef.current = run;
     for (let i = start; i < timeline.segments.length; i++) {
       const seg = timeline.segments[i];
       segStart.current = now();
       patch({ index: i, unit: 0, phase: "speaking", pauseLeft: 0, pauseTotal: 0, segElapsed: 0 });
-      for (let k = 0; k < seg.units.length; k++) {
-        patch({ unit: k });
-        if (!(await speakUnit(seg.units[k], run))) return;
+      // run15 D: エマ先生の 声が あれば セグメントを まるごと その 音声で（なければ・ならせなければ ブラウザの 読み上げ）
+      const url = mutedRef.current ? null : await ttsUrlFor(segmentTtsText(seg));
+      if (run.cancelled) return;
+      const nextSeg = timeline.segments[i + 1];
+      if (nextSeg) prefetchTts(ttsUrlNow(segmentTtsText(nextSeg)));
+      let spoken = false;
+      if (url) {
+        if (st.current.silentMode) patch({ silentMode: false });
+        const r = await playSegmentAudio(seg, url, run);
+        if (r === "cancel") return;
+        spoken = r === "ok";
+      }
+      if (!spoken) {
+        for (let k = 0; k < seg.units.length; k++) {
+          patch({ unit: k });
+          if (!(await speakUnit(seg.units[k], run))) return;
+        }
       }
       if (seg.speakTarget) {
         // run15 B: まち時間の かわりに、子どもが いうのを まつ（タイマーで すすまない）
@@ -197,7 +276,7 @@ export function useTeacherPlayer(timeline: TeacherTimeline, initial?: Partial<Pl
       if (!(await wait(PLAYER_SEGMENT_GAP_MS, run))) return;
     }
     if (!run.cancelled) patch({ phase: "done" });
-  }, [timeline, patch, speakUnit, wait]);
+  }, [timeline, patch, speakUnit, wait, playSegmentAudio]);
 
   // セグメントの 中の 経過（シークバー）
   useEffect(() => {
@@ -207,21 +286,21 @@ export function useTeacherPlayer(timeline: TeacherTimeline, initial?: Partial<Pl
   }, [state.phase, state.index]);
 
   // おわる とき（ステップを はなれる）は かならず 声を とめる
-  useEffect(() => () => { if (runRef.current) runRef.current.cancelled = true; synthOf()?.cancel(); }, []);
+  useEffect(() => () => { if (runRef.current) runRef.current.cancelled = true; synthOf()?.cancel(); stopTtsAudio(); }, []);
 
   const controls = {
-    start: () => { pausedRef.current = false; patch({ paused: false }); void runFrom(0); },
+    start: () => { unlockTtsAudio(); pausedRef.current = false; patch({ paused: false }); void runFrom(0); },
     togglePause: () => {
       const p = !pausedRef.current;
       pausedRef.current = p;
-      if (p) synthOf()?.cancel();
+      if (p) synthOf()?.cancel(); // 音声（エマ先生の 声）は playSegmentAudio が とめて、再開で つづきから
       patch({ paused: p });
     },
     replay: () => { pausedRef.current = false; patch({ paused: false }); void runFrom(st.current.index); },
     skip: () => {
       pausedRef.current = false;
       const n = st.current.index + 1;
-      if (n >= timeline.segments.length) { if (runRef.current) runRef.current.cancelled = true; synthOf()?.cancel(); patch({ phase: "done", paused: false }); return; }
+      if (n >= timeline.segments.length) { if (runRef.current) runRef.current.cancelled = true; synthOf()?.cancel(); stopTtsAudio(); patch({ phase: "done", paused: false }); return; }
       patch({ paused: false });
       void runFrom(n);
     },
@@ -234,7 +313,7 @@ export function useTeacherPlayer(timeline: TeacherTimeline, initial?: Partial<Pl
       // いま 話している 文から 声あり / 声なしで やりなおす
       if (st.current.phase === "speaking") void runFrom(st.current.index);
     },
-    stop: () => { if (runRef.current) runRef.current.cancelled = true; synthOf()?.cancel(); },
+    stop: () => { if (runRef.current) runRef.current.cancelled = true; synthOf()?.cancel(); stopTtsAudio(); },
     /** run15 B: index の セグメントで 子どもが いえた / いえたよ！ / つぎへ → つぎへ すすむ */
     speakDone: (index: number) => { if (st.current.index === index) gateRef.current = index; },
   };

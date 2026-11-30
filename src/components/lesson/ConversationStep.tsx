@@ -15,7 +15,7 @@ import {
   CHARACTER_NAME, GENERIC_CONVERSATION, buildSuggestions, normalizeWords, scriptedReply, starterLine, targetStem, usedTargets,
   type ConversationCharacter, type ConversationTurn,
 } from "@/lib/conversation/engine";
-import { speak } from "@/lib/speech/tts";
+import { speak, stopSpeech } from "@/lib/speech/tts";
 import { isSpeechRecognitionSupported, listenForTarget } from "@/lib/speech/recognition";
 import { matchSpeech } from "@/lib/speech/speechMatch";
 import { MAX_SPEAK_TRIES } from "@/lib/speech/speakCheck";
@@ -98,7 +98,7 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
 
   useEffect(() => { setMicOk(isSpeechRecognitionSupported()); }, []);
   useEffect(() => { endRef.current?.scrollIntoView?.({ behavior: "smooth", block: "nearest" }); }, [bubbles.length]);
-  useEffect(() => { alive.current = true; return () => { alive.current = false; listenRef.current?.stop(); window.speechSynthesis?.cancel(); }; }, []);
+  useEffect(() => { alive.current = true; return () => { alive.current = false; listenRef.current?.stop(); stopSpeech(); }; }, []);
 
   const say = async (en: string) => {
     setTalking(true);
@@ -145,7 +145,7 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
   const mic = async (tryNo = 1) => {
     if (busy || done) return;
     if (tryNo === 1 && listening) return;
-    window.speechSynthesis?.cancel();
+    stopSpeech();
     setListening(true);
     setHeardNothing(false);
     setInterim("");
@@ -183,7 +183,7 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
   };
 
   const finish = () => {
-    window.speechSynthesis?.cancel();
+    stopSpeech();
     const childTexts = bubbles.filter((b) => b.role === "child").map((b) => b.text);
     onDone(conversationLogs(childTexts, conv.aiTask.targetExpressions, items), done, childTexts.length);
   };

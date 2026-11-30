@@ -47,7 +47,8 @@
     "check:e2e": "tsx scripts/e2e-check.ts",
     "verify:prod": "tsx scripts/prod-verify.ts",
     "phrasebook:doc": "tsx scripts/phrasebook-doc.ts",
-    "phrasebook:fix": "tsx scripts/phrasebook-fix.ts"
+    "phrasebook:fix": "tsx scripts/phrasebook-fix.ts",
+    "tts:generate": "tsx scripts/tts-generate.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "latest",

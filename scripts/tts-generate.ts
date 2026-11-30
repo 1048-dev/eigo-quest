@@ -1,0 +1,400 @@
+/**
+ * run15 D: エマ先生の 声を ElevenLabs で 前もって つくり、本番の 置き場所（Vercel Blob）に 置く。
+ *
+ *   npm run tts:generate -- --dry-run      # 文の 数・文字数・のこりの 文字数（クォータ）だけ 見る（音声は つくらない）
+ *   npm run tts:generate -- --voices       # アカウントで つかえる 声の 一覧（名前・ID・性別・なまり）
+ *   npm run tts:generate                   # つくる（のこりの 90% まで。もう ある ものは とばす → 来月も 同じ コマンドで つづき）
+ *
+ *   --ratio 0.9          のこりの 文字数の 何わり まで つかうか（既定 0.9。プランの 1 わりは かならず のこす）
+ *   --quota-limit N      プランの 1 か月の 文字数（API キーに User: Read が ない ときの 見つもりを かえる）
+ *
+ * クォータ: API キーに「User: Read」が あれば ElevenLabs の 記録。なければ 同時実行数の ヘッダーで プランを 見つもり、
+ *   この スクリプトが 今月（カレンダーの 月）つかった 文字数を manifest に きろくして ひく。
+ *   ElevenLabs が「クォータを こえた」と こたえたら そこで きれいに やめる（manifest は 保存）。
+ *   --max-chars N        この 文字数で やめる（ratio より 小さい とき）
+ *   --from N --to N      レッスンの はんい（既定 ぜんぶ。じゅんばんは レッスン 1 から）
+ *   --concurrency 3      同時に つくる 数（既定 3）
+ *   --timeout 10800      何秒で やめるか（既定 3 時間。とちゅうで やめても manifest は 保存する）
+ *   --secrets <file>     ひみつの ファイル（ELEVENLABS_API_KEY・BLOB_READ_WRITE_TOKEN・STORAGE_DRIVER）。
+ *                        既定は 環境変数 EQ_SECRETS_FILE か デスクトップの eigo-quest-secrets.txt
+ *
+ * ひみつ（API キー・トークン）は 表示しない・ファイルに 書かない。
+ * 音声は .data/tts/<ハッシュ>.mp3 にも のこす（アップロードに 失敗しても お金を 2 回 はらわない）。
+ */
+import { existsSync, mkdirSync, readFileSync } from "node:fs";
+import { readFile, writeFile } from "node:fs/promises";
+import os from "node:os";
+import path from "node:path";
+
+const argv = process.argv.slice(2);
+const has = (name: string) => argv.includes(`--${name}`);
+const arg = (name: string) => {
+  const i = argv.indexOf(`--${name}`);
+  return i >= 0 ? argv[i + 1] : undefined;
+};
+const num = (name: string, def: number) => {
+  const v = arg(name);
+  if (v === undefined) return def;
+  const n = Number(v);
+  if (!Number.isFinite(n) || n <= 0) {
+    console.error(`--${name} は 正の 数で: ${v}`);
+    process.exit(2);
+  }
+  return n;
+};
+
+if (has("help") || has("h")) {
+  console.log("使い方: npm run tts:generate [-- --dry-run | --voices] [-- --ratio 0.9] [-- --max-chars N] [-- --from N --to N] [-- --concurrency 3] [-- --timeout 10800] [-- --secrets <file>]");
+  process.exit(0);
+}
+
+/** ひみつの ファイル（KEY=VALUE）を 読んで、まだ ない 環境変数だけ 入れる。値は 表示しない */
+function loadSecrets(): string | null {
+  const file = arg("secrets") ?? process.env.EQ_SECRETS_FILE ?? path.join(os.homedir(), "Desktop", "eigo-quest-secrets.txt");
+  if (!existsSync(file)) return null;
+  const wanted = new Set(["ELEVENLABS_API_KEY", "BLOB_READ_WRITE_TOKEN", "STORAGE_DRIVER", "BLOB_PREFIX"]);
+  for (const line of readFileSync(file, "utf8").split(/\r?\n/)) {
+    const m = line.match(/^\s*([A-Z0-9_]+)\s*[=:]\s*(.*?)\s*$/);
+    if (!m || !wanted.has(m[1]) || process.env[m[1]]) continue;
+    process.env[m[1]] = m[2].replace(/^["']|["']$/g, "");
+  }
+  return file;
+}
+
+const API = "https://api.elevenlabs.io";
+const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
+
+class FatalError extends Error {}
+
+async function api(pathname: string, init: RequestInit = {}, timeoutMs = 60_000): Promise<Response> {
+  const key = process.env.ELEVENLABS_API_KEY;
+  if (!key) throw new FatalError("ELEVENLABS_API_KEY が ありません（ひみつの ファイルを --secrets で）");
+  const ctrl = new AbortController();
+  const t = setTimeout(() => ctrl.abort(), timeoutMs);
+  try {
+    return await fetch(`${API}${pathname}`, { ...init, headers: { ...(init.headers ?? {}), "xi-api-key": key }, signal: ctrl.signal });
+  } finally {
+    clearTimeout(t);
+  }
+}
+
+interface Quota { limit: number; used: number; resetAt: string | null; tier: string }
+
+/**
+ * API キーに「User: Read」の 権限が ない ときは null（その ときは 同時実行数の ヘッダーから プランを 見つもる）。
+ * ElevenLabs の 1 か月の 文字数（2026 年）: Starter 30,000 / Creator 100,000 / Pro 500,000 / Scale 2,000,000 / Business 11,000,000
+ */
+async function quota(): Promise<Quota | null> {
+  const r = await api("/v1/user/subscription", {}, 20_000);
+  if (r.status === 401) {
+    const t = await r.text();
+    if (/missing_permissions|user_read/.test(t)) return null;
+    throw new FatalError(`ElevenLabs の キーが つかえません: HTTP 401`);
+  }
+  if (!r.ok) throw new FatalError(`サブスクリプションの 情報が とれません: HTTP ${r.status}`);
+  const j = (await r.json()) as { character_limit: number; character_count: number; next_character_count_reset_unix?: number; tier?: string };
+  return {
+    limit: j.character_limit,
+    used: j.character_count,
+    resetAt: j.next_character_count_reset_unix ? new Date(j.next_character_count_reset_unix * 1000).toISOString() : null,
+    tier: j.tier ?? "?",
+  };
+}
+
+/** 同時実行数の 上限 → プランの 1 か月の 文字数（user_read が ない ときの 見つもり） */
+function planLimitFromConcurrency(maxConcurrent: number): { tier: string; limit: number } {
+  if (maxConcurrent >= 15) return { tier: "scale 以上（見つもり）", limit: 2_000_000 };
+  if (maxConcurrent >= 10) return { tier: "pro（見つもり）", limit: 500_000 };
+  if (maxConcurrent >= 5) return { tier: "creator（見つもり）", limit: 100_000 };
+  if (maxConcurrent >= 3) return { tier: "starter（見つもり）", limit: 30_000 };
+  return { tier: "free（見つもり）", limit: 10_000 };
+}
+
+/** クォータを こえた（のこり 文字数が わかれば remaining） */
+class QuotaError extends FatalError {
+  constructor(msg: string, readonly remaining: number | null) { super(msg); }
+}
+
+let lastMaxConcurrent = 0;
+
+/** 1 つの 文を 音声に（429・5xx は まって やりなおす） */
+async function synthesize(text: string, voice: typeof import("@/lib/speech/ttsConfig").TTS_VOICE): Promise<Uint8Array> {
+  const body = JSON.stringify({ text, model_id: voice.modelId, voice_settings: voice.settings });
+  for (let attempt = 1; ; attempt++) {
+    let r: Response;
+    try {
+      r = await api(`/v1/text-to-speech/${voice.voiceId}?output_format=${voice.outputFormat}`, {
+        method: "POST", headers: { "content-type": "application/json", accept: "audio/mpeg" }, body,
+      }, 90_000);
+    } catch (e) {
+      if (e instanceof FatalError || attempt >= 6) throw e;
+      await sleep(Math.min(60_000, 2000 * 2 ** attempt));
+      continue;
+    }
+    const mc = Number(r.headers.get("maximum-concurrent-requests"));
+    if (Number.isFinite(mc) && mc > 0) lastMaxConcurrent = mc;
+    if (r.ok) {
+      const buf = new Uint8Array(await r.arrayBuffer());
+      if (buf.length < 500) throw new Error(`音声が 小さすぎます（${buf.length} バイト）`);
+      return buf;
+    }
+    let detail = "";
+    try { detail = JSON.stringify((await r.json() as { detail?: unknown }).detail ?? "").slice(0, 300); } catch { /* */ }
+    if (/quota_exceeded|credits remaining/.test(detail)) {
+      const m = detail.match(/(\d[\d,]*)\s+credits remaining/);
+      throw new QuotaError(`クォータに とどきました（${detail.slice(0, 200)}）`, m ? Number(m[1].replace(/,/g, "")) : null);
+    }
+    if (r.status === 401 || r.status === 402) throw new FatalError(`ElevenLabs: HTTP ${r.status} ${detail}`);
+    if ((r.status === 429 || r.status >= 500) && attempt < 8) {
+      const ra = Number(r.headers.get("retry-after"));
+      const wait = Number.isFinite(ra) && ra > 0 ? ra * 1000 : Math.min(90_000, 1500 * 2 ** attempt);
+      console.log(`   … HTTP ${r.status}・${Math.round(wait / 1000)} 秒 まって やりなおし（${attempt} 回目）`);
+      await sleep(wait);
+      continue;
+    }
+    throw new Error(`ElevenLabs: HTTP ${r.status} ${detail}`);
+  }
+}
+
+interface Manifest {
+  version: 1;
+  voiceId: string;
+  voiceName: string;
+  modelId: string;
+  updatedAt: string;
+  /** これまで つくった 文字数（この スクリプトで 数えた もの） */
+  chars: number;
+  /** 月（YYYY-MM）ごとに この スクリプトが つかった 文字数（User: Read が ない ときの クォータの 見つもり） */
+  usage?: Record<string, number>;
+  /** 同時実行数の ヘッダーから 見つもった プラン */
+  plan?: { maxConcurrent: number; limit: number; tier: string };
+  /** クォータに とどいた とき ElevenLabs が おしえた のこり */
+  lastRemaining?: { month: string; at: string; remaining: number };
+  hashes: string[];
+}
+
+async function main(): Promise<number> {
+  const secretsFile = loadSecrets();
+  const timeoutSec = num("timeout", 10_800);
+  const deadline = Date.now() + timeoutSec * 1000;
+  const killer = setTimeout(() => { console.error(`⏱ ${timeoutSec + 120} 秒を こえたので 中止`); process.exit(3); }, (timeoutSec + 120) * 1000);
+  killer.unref();
+
+  const { TTS_VOICE, TTS_MANIFEST_KEY, ttsAudioKey } = await import("@/lib/speech/ttsConfig");
+
+  if (has("voices")) {
+    const r = await api("/v1/voices", {}, 30_000);
+    if (!r.ok) throw new FatalError(`声の 一覧が とれません: HTTP ${r.status}${r.status === 401 ? "（API キーに Voices: Read の 権限が ありません。ElevenLabs の API キーの 設定で ゆるして ください）" : ""}`);
+    const j = (await r.json()) as { voices: { voice_id: string; name: string; category?: string; labels?: Record<string, string>; description?: string }[] };
+    for (const v of j.voices) {
+      const l = v.labels ?? {};
+      console.log(`${v.voice_id}  ${v.name.padEnd(28)} ${(v.category ?? "").padEnd(10)} ${[l.gender, l.age, l.accent, l.descriptive ?? l.description, l.use_case ?? l["use case"]].filter(Boolean).join(" / ")}`);
+    }
+    return 0;
+  }
+
+  const { LESSONS } = await import("@/lib/curriculum");
+  const { allTtsJobs, ttsChars } = await import("@/lib/speech/ttsPlan");
+  const from = num("from", 1);
+  const to = num("to", Number.MAX_SAFE_INTEGER);
+  const lessons = LESSONS.filter((l) => l.lessonNo >= from && l.lessonNo <= to);
+  const t0 = Date.now();
+  const jobs = allTtsJobs(lessons);
+  const totalChars = jobs.reduce((a, j) => a + ttsChars(j.text), 0);
+  console.log(`▶ エマ先生の 声（${TTS_VOICE.voiceName}・${TTS_VOICE.modelId}）: レッスン ${lessons.length}・文 ${jobs.length}・${totalChars.toLocaleString()} 文字（計算 ${((Date.now() - t0) / 1000).toFixed(1)} 秒）`);
+  const byKind = new Map<string, { n: number; c: number }>();
+  for (const j of jobs) {
+    const k = byKind.get(j.kind) ?? { n: 0, c: 0 };
+    k.n++; k.c += ttsChars(j.text);
+    byKind.set(j.kind, k);
+  }
+  for (const [k, v] of byKind) console.log(`   ${k.padEnd(8)} ${String(v.n).padStart(6)} 文  ${v.c.toLocaleString().padStart(10)} 文字`);
+  const bands = new Map<number, number>();
+  for (const j of jobs) { const b = Math.floor((j.lessonNo - 1) / 360); bands.set(b, (bands.get(b) ?? 0) + ttsChars(j.text)); }
+  for (const [b, c] of [...bands].sort((a, z) => a[0] - z[0])) console.log(`   L${b * 360 + 1}〜${(b + 1) * 360}: ${c.toLocaleString()} 文字`);
+
+  if (!process.env.ELEVENLABS_API_KEY) {
+    console.log(`   （ELEVENLABS_API_KEY が ない ので クォータは 見ません${secretsFile ? "" : "・ひみつの ファイルが 見つかりません"}）`);
+    return has("dry-run") ? 0 : 2;
+  }
+
+  // 置き場所（本番の Vercel Blob）と いまの manifest
+  process.env.STORAGE_DRIVER ||= "vercel-blob";
+  const { getStorage, storageConfig } = await import("@/lib/storage");
+  const cfg = storageConfig();
+  if (cfg.missing.length) { console.error(`置き場所の 設定が 足りません: ${cfg.missing.join(", ")}`); return 2; }
+  const storage = getStorage();
+  let manifest: Manifest = { version: 1, voiceId: TTS_VOICE.voiceId, voiceName: TTS_VOICE.voiceName, modelId: TTS_VOICE.modelId, updatedAt: "", chars: 0, hashes: [] };
+  const raw = await storage.get(TTS_MANIFEST_KEY);
+  if (raw) {
+    try { manifest = { ...manifest, ...(JSON.parse(Buffer.from(raw).toString("utf8")) as Manifest) }; } catch { console.log("   manifest が こわれて いる ので あたらしく つくります"); }
+  }
+  const usage = (manifest.usage ??= {});
+  const month = new Date().toISOString().slice(0, 7);
+
+  // クォータ: API（User: Read の 権限が ある とき）→ なければ プランの 文字数 − この スクリプトが 今月 つかった 文字数
+  const ratio = Number(arg("ratio") ?? 0.9);
+  if (!(ratio > 0 && ratio <= 1)) { console.error("--ratio は 0〜1"); return 2; }
+  const maxChars = num("max-chars", Number.MAX_SAFE_INTEGER);
+  const q = await quota();
+  let budget = NaN;
+  const limitArg = arg("quota-limit");
+  /**
+   * のこりの 90% まで。ただし プランの 10% は かならず のこす（同じ 月に もう一度 うごかしても「のこりの 90%」を くりかえさない）
+   */
+  const budgetOf = (limit: number, remaining: number) =>
+    Math.max(0, Math.min(Math.floor(remaining * ratio), Math.floor(remaining - limit * (1 - ratio)), maxChars));
+  const planBudget = (limit: number, tier: string) => {
+    const usedHere = usage[month] ?? 0;
+    const remaining = Math.max(0, limit - usedHere);
+    budget = budgetOf(limit, remaining);
+    console.log(`   クォータ（${tier}・API キーに User: Read が ない ので 見つもり）: ${limit.toLocaleString()} 文字 − 今月 この スクリプトで ${usedHere.toLocaleString()} = のこり ${remaining.toLocaleString()}・こんかい つかう 上限 ${budget.toLocaleString()}`);
+  };
+  if (q) {
+    const remaining = Math.max(0, q.limit - q.used);
+    budget = budgetOf(q.limit, remaining);
+    console.log(`   クォータ（${q.tier}）: ${q.used.toLocaleString()} / ${q.limit.toLocaleString()} 文字 つかった・のこり ${remaining.toLocaleString()}・こんかい つかう 上限 ${budget.toLocaleString()}${q.resetAt ? `・リセット ${q.resetAt}` : ""}`);
+  } else if (limitArg) {
+    planBudget(Number(limitArg), "--quota-limit");
+  } else if (manifest.plan) {
+    planBudget(manifest.plan.limit, manifest.plan.tier);
+  } else {
+    console.log("   クォータ: API キーに User: Read が ない・プランは さいしょの 1 文を つくった ときの ヘッダーで 見つもります");
+  }
+  if (manifest.lastRemaining && manifest.lastRemaining.month === month) {
+    console.log(`   （${manifest.lastRemaining.at} に ElevenLabs が「のこり ${manifest.lastRemaining.remaining.toLocaleString()}」と 言いました）`);
+  }
+
+  const done = new Set(manifest.hashes);
+  const pending = jobs.filter((j) => !done.has(j.hash));
+  const pendingChars = pending.reduce((a, j) => a + ttsChars(j.text), 0);
+  console.log(`   置き場所: ${storage.description}・もう ある ${jobs.length - pending.length}・のこり ${pending.length} 文（${pendingChars.toLocaleString()} 文字）`);
+
+  const cacheDir = path.join(process.cwd(), ".data", "tts");
+  mkdirSync(cacheDir, { recursive: true });
+  const coverage = (set: Set<string>) => {
+    const byLesson = new Map<number, boolean>();
+    for (const j of jobs) byLesson.set(j.lessonNo, (byLesson.get(j.lessonNo) ?? true) && set.has(j.hash));
+    let full = 0, upto = 0, contiguous = true;
+    for (const l of lessons) {
+      const ok = byLesson.get(l.lessonNo) ?? true;
+      if (ok) full++;
+      if (ok && contiguous) upto = l.lessonNo; else contiguous = false;
+    }
+    return { full, upto };
+  };
+
+  if (has("dry-run")) {
+    const c = coverage(done);
+    if (!Number.isFinite(budget)) planBudget(100_000, "creator と 仮定");
+    // 上限で どこまで できるか
+    let acc = 0; const sim = new Set(done);
+    for (const j of pending) { const c2 = ttsChars(j.text); if (acc + c2 > budget) break; acc += c2; sim.add(j.hash); }
+    const c3 = coverage(sim);
+    console.log(`   いま: 音声が そろった レッスン ${c.full}（L1〜L${c.upto} まで つづけて）`);
+    console.log(`   こんかい つくると: ${acc.toLocaleString()} 文字・そろう レッスン ${c3.full}（L1〜L${c3.upto} まで）`);
+    console.log("   （dry-run: 音声は つくりません）");
+    return 0;
+  }
+
+  const saveManifest = async () => {
+    manifest.hashes = [...done];
+    manifest.updatedAt = new Date().toISOString();
+    manifest.voiceId = TTS_VOICE.voiceId; manifest.voiceName = TTS_VOICE.voiceName; manifest.modelId = TTS_VOICE.modelId;
+    const body = new TextEncoder().encode(JSON.stringify(manifest));
+    await storage.put(TTS_MANIFEST_KEY, body, "application/json");
+    await writeFile(path.join(cacheDir, "manifest.json"), body);
+  };
+
+  let spent = 0, made = 0, reused = 0, failed = 0, idx = 0, stopReason = "";
+  let sinceSave = 0;
+  const concurrency = Math.min(8, Math.floor(num("concurrency", 3)));
+  const started = Date.now();
+  let fatal: Error | null = null;
+
+  const next = (): (typeof pending)[number] | null => {
+    if (stopReason || fatal) return null;
+    if (Date.now() > deadline) { stopReason = "時間ぎれ"; return null; }
+    const j = pending[idx];
+    if (!j) return null;
+    const file = path.join(cacheDir, `${j.hash}.mp3`);
+    const c = existsSync(file) ? 0 : ttsChars(j.text);
+    // プランが まだ わからない ときは さいしょの 1 文だけ（ヘッダーで 見つもる）
+    if (Number.isFinite(budget) ? spent + c > budget : spent > 0) {
+      if (Number.isFinite(budget)) stopReason = `上限（${budget.toLocaleString()} 文字）`;
+      return null;
+    }
+    spent += c; idx++;
+    return j;
+  };
+
+  const worker = async () => {
+    for (let j = next(); j; j = next()) {
+      const n = idx;
+      const file = path.join(cacheDir, `${j.hash}.mp3`);
+      try {
+        let bytes: Uint8Array;
+        if (existsSync(file)) { bytes = new Uint8Array(await readFile(file)); reused++; }
+        else {
+          bytes = await synthesize(j.text, TTS_VOICE);
+          await writeFile(file, bytes);
+          made++;
+          manifest.chars += ttsChars(j.text);
+          usage[month] = (usage[month] ?? 0) + ttsChars(j.text);
+        }
+        await storage.put(ttsAudioKey(j.hash), bytes, "audio/mpeg");
+        done.add(j.hash);
+        sinceSave++;
+        if (n % 25 === 0 || n <= 3) {
+          const mins = (Date.now() - started) / 60000;
+          console.log(`[${n}/${pending.length}] L${j.lessonNo} ${j.kind} ${spent.toLocaleString()}/${budget.toLocaleString()} 文字・${mins.toFixed(1)} 分  「${j.text.slice(0, 40)}」`);
+        }
+        if (sinceSave >= 100) { sinceSave = 0; await saveManifest(); }
+      } catch (e) {
+        if (e instanceof QuotaError) {
+          stopReason = e.message;
+          if (e.remaining != null) manifest.lastRemaining = { month, at: new Date().toISOString(), remaining: e.remaining };
+          return;
+        }
+        if (e instanceof FatalError) { fatal = e; return; }
+        failed++;
+        console.error(`   ✖ L${j.lessonNo} ${j.kind}: ${(e as Error).message}`);
+        if (failed > 30) { fatal = new FatalError("失敗が 多すぎる ので やめます"); return; }
+      }
+    }
+  };
+
+  const onSig = () => { stopReason = "中断（Ctrl+C）"; };
+  process.on("SIGINT", onSig);
+  if (!Number.isFinite(budget)) {
+    await worker(); // さいしょの 1 文
+    if (!fatal && !stopReason && lastMaxConcurrent > 0) {
+      const p = planLimitFromConcurrency(lastMaxConcurrent);
+      manifest.plan = { maxConcurrent: lastMaxConcurrent, ...p };
+      console.log(`   同時実行の 上限 ${lastMaxConcurrent} → プラン ${p.tier}`);
+      planBudget(p.limit, p.tier);
+    } else if (!fatal && !stopReason && pending.length > idx) {
+      // ぜんぶ 手元に あった など。こんかいは creator と 仮定
+      planBudget(100_000, "creator と 仮定");
+    }
+  }
+  if (Number.isFinite(budget)) await Promise.all(Array.from({ length: Math.min(concurrency, Math.max(1, lastMaxConcurrent - 1 || concurrency)) }, worker));
+  await saveManifest();
+  const after = await quota().catch(() => null);
+  const c = coverage(done);
+  console.log("== おわり");
+  console.log(`   つくった ${made}・手元から アップロード ${reused}・失敗 ${failed}・のこり ${pending.length - idx} 文`);
+  console.log(`   つかった 文字（数えた もの）: ${spent.toLocaleString()}${after ? `・ElevenLabs の 記録: ${after.used.toLocaleString()} / ${after.limit.toLocaleString()}` : ""}`);
+  console.log(`   音声が そろった レッスン: ${c.full} / ${lessons.length}（L1〜L${c.upto} まで つづけて）・manifest ${done.size} 文`);
+  if (stopReason) console.log(`   やめた わけ: ${stopReason}（もう一度 npm run tts:generate で つづきから）`);
+  if (fatal) { console.error(`✖ ${(fatal as Error).message}`); return 1; }
+  return failed ? 1 : 0;
+}
+
+main().then(
+  (code) => process.exit(code),
+  (e) => {
+    console.error(`失敗: ${(e as Error)?.name ?? "Error"}: ${(e as Error)?.message ?? ""}`);
+    process.exit(1);
+  },
+);

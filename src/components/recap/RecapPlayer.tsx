@@ -16,7 +16,7 @@ import { apiPost } from "@/lib/api/client";
 import { RecapWatchedResponseSchema, type RecapWatchedResponse } from "@/lib/api/contracts";
 import { focusLabel } from "@/lib/curriculum/phonicsButtons";
 import { recapProgress, type RecapScript, type RecapSegment } from "@/lib/recap/script";
-import { speak, speakItem } from "@/lib/speech/tts";
+import { speak, speakItem, stopSpeech as stopAllSpeech } from "@/lib/speech/tts";
 
 export type RecapPhase = "speak" | "repeat" | "gap";
 type Phase = RecapPhase;
@@ -71,7 +71,7 @@ export function RecapPlayer({ script, offline = false, initial }: { script: Reca
   const reportedRef = useRef(false);
 
   const stopSpeech = () => {
-    if (typeof window !== "undefined" && "speechSynthesis" in window) window.speechSynthesis.cancel();
+    stopAllSpeech();
   };
 
   const reportWatched = useCallback(async () => {

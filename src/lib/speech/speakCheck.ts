@@ -13,6 +13,9 @@ import type { AnswerLog } from "@/lib/services/progressService";
 
 export const MAX_SPEAK_TRIES = 3;
 
+/** いえた ときの ほめことば（run15 D: 前もって 音声も つくる） */
+export const PRAISE_EN = ["Great job!", "Good job!", "Nice!", "Wonderful!", "Perfect!"] as const;
+
 export type SpeakPhase = "ready" | "listening" | "praise" | "retry" | "gaveUp" | "manual" | "done";
 
 export interface SpeakState {

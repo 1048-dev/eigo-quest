@@ -7,6 +7,8 @@
 import { estimateWordDurations, wordIndexAt, wordRanges } from "@/lib/library/words";
 import { itemSpeech } from "@/lib/teacher/listenFirst";
 import { cleanForSpeech, loadSpeechRate, pickNaturalVoice, speechLangOf, speechSentences } from "./voice";
+import { playTtsUrl, stopTtsAudio, ttsManifestReady, ttsUrlFor, ttsUrlNow } from "./ttsAudio";
+import { speakTtsText } from "./ttsKey";
 
 /**
  * 読み上げる（run15 C）。
@@ -15,6 +17,38 @@ import { cleanForSpeech, loadSpeechRate, pickNaturalVoice, speechLangOf, speechS
  *  - 記号・絵文字は 読まない。文ごとに わけて キューに 入れる（speechSynthesis.cancel() で ぜんぶ とまる）
  */
 export function speak(text: string, rate: number = loadSpeechRate(), lang: "en-US" | "ja-JP" = "en-US"): Promise<void> {
+  // run15 D: エマ先生の 声（ElevenLabs）が あれば それを ならす。なければ・ならせなければ ブラウザの 読み上げ
+  const l = lang === "en-US" ? "en" : "ja";
+  const g = speechGen;
+  const key = speakTtsText(text, l);
+  // manifest が もう ある ときは まよわず すぐ ならす（タップの なかで はじめる。iPhone の きまり）
+  if (ttsManifestReady()) {
+    const now = ttsUrlNow(key);
+    if (!now) return browserSpeak(text, rate, lang);
+    const p = playTtsUrl(now, rate);
+    return p.done.then((ok) => (ok || g !== speechGen ? undefined : browserSpeak(text, rate, lang)));
+  }
+  return (async () => {
+    const url = await ttsUrlFor(key);
+    if (g !== speechGen) return; // まって いる あいだに とめられた
+    if (url && (await playTtsUrl(url, rate).done)) return;
+    if (g !== speechGen) return;
+    await browserSpeak(text, rate, lang);
+  })();
+}
+
+/** とめた 回数（とめた あとで 音が はじまらない ように） */
+let speechGen = 0;
+
+/** run15 D: 声を ぜんぶ とめる（前もって つくった 音声 ＋ ブラウザの 読み上げ） */
+export function stopSpeech(): void {
+  speechGen++;
+  stopTtsAudio();
+  if (typeof window !== "undefined" && "speechSynthesis" in window) window.speechSynthesis.cancel();
+}
+
+/** ブラウザの 読み上げ（run15 C） */
+function browserSpeak(text: string, rate: number, lang: "en-US" | "ja-JP"): Promise<void> {
   return new Promise((resolve) => {
     if (typeof window === "undefined" || !("speechSynthesis" in window)) return resolve();
     const synth = window.speechSynthesis;
@@ -43,8 +77,8 @@ export function speak(text: string, rate: number = loadSpeechRate(), lang: "en-U
  */
 export function speakItem(text: string, rate: number = loadSpeechRate()): Promise<void> {
   const t = itemSpeech(text);
-  if (!t || typeof window === "undefined" || !("speechSynthesis" in window)) return Promise.resolve();
-  window.speechSynthesis.cancel();
+  if (!t || typeof window === "undefined") return Promise.resolve();
+  stopSpeech();
   return speak(t, rate, "en-US");
 }
 
@@ -130,7 +164,7 @@ export async function playItemAudio(audioKey: string, fallbackText: string, rate
 
 /** 日英まじりの台本を文ごとに言語を切り替えて読み上げる（AI教師アニメーションのフォールバック） */
 export async function speakMixed(script: string, onSentence?: (s: string) => void) {
-  window.speechSynthesis?.cancel();
+  stopSpeech();
   const sentences = script.match(/[^。！？!?.]+[。！？!?.]?/g) ?? [script];
   for (const s of sentences) {
     const t = s.trim();

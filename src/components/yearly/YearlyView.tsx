@@ -8,6 +8,7 @@
  *    つながらない おためしモードでは この ブラウザで ルール採点して のこす
  */
 import { useEffect, useMemo, useState, type ReactNode } from "react";
+import { stopSpeech } from "@/lib/speech/tts";
 import Link from "next/link";
 import { OfflineNote } from "@/components/common/OfflineNote";
 import { StandingFigure } from "@/components/characters/StandingArt";
@@ -65,7 +66,7 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
 
   const submit = async () => {
     setPhase("submitting");
-    window.speechSynthesis?.cancel();
+    stopSpeech();
     const r = await submitYearlyTest(test, answers, state.offline);
     setOutcome(r);
     setPhase("result");
@@ -73,14 +74,14 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
   };
 
   const next = () => {
-    window.speechSynthesis?.cancel();
+    stopSpeech();
     if (idx + 1 < sectionLength(phase)) { setIdx(idx + 1); return; }
     const i = ORDER.indexOf(phase as (typeof ORDER)[number]);
     if (i >= 0 && i < ORDER.length - 1) { setPhase(ORDER[i + 1]); setIdx(0); return; }
     void submit();
   };
   const back = () => {
-    window.speechSynthesis?.cancel();
+    stopSpeech();
     if (idx > 0) setIdx(idx - 1);
   };
 

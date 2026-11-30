@@ -6,7 +6,7 @@
  * speechSynthesis が ない ブラウザでも ハイライトは 時間の 見つもりで 動く（音は 出ない）。
  */
 import { useCallback, useEffect, useRef, useState } from "react";
-import { speak, speakTracked, type TrackedSpeech } from "@/lib/speech/tts";
+import { speak, speakTracked, type TrackedSpeech, stopSpeech } from "@/lib/speech/tts";
 import { bareWord, estimateWordDurations, wordRanges } from "@/lib/library/words";
 import type { LibraryLine } from "@/lib/library/types";
 
@@ -39,7 +39,7 @@ export function useReadAloud(lines: readonly LibraryLine[], rate: number): ReadA
     run.current++;
     current.current?.cancel();
     current.current = null;
-    if (typeof window !== "undefined") window.speechSynthesis?.cancel();
+    stopSpeech();
     setPlaying(false);
     setWordIdx(-1);
     setYourTurn(false);

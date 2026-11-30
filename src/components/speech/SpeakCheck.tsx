@@ -8,7 +8,7 @@
  * きまり: この 部品は タイマーで すすまない（setTimeout / setInterval を つかわない。tests/speak-check.test.ts で たしかめる）。
  */
 import { useCallback, useEffect, useReducer, useRef, useState } from "react";
-import { initialSpeakState, speakReducer, type SpeakState } from "@/lib/speech/speakCheck";
+import { initialSpeakState, PRAISE_EN, speakReducer, type SpeakState } from "@/lib/speech/speakCheck";
 import { matchSpeech, speechWords } from "@/lib/speech/speechMatch";
 import { isSpeechRecognitionSupported, listenForTarget } from "@/lib/speech/recognition";
 import { speak } from "@/lib/speech/tts";
@@ -35,7 +35,6 @@ export function listenWindowMs(target: string): number {
   return Math.min(9000, Math.max(5000, 4000 + speechWords(target).length * 600));
 }
 
-const PRAISE_EN = ["Great job!", "Good job!", "Nice!", "Wonderful!", "Perfect!"];
 const stars = (tries: number) => (tries <= 1 ? 3 : tries === 2 ? 2 : 1);
 
 export interface SpeakCheckProps {
