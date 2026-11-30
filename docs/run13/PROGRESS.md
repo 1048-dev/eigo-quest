@@ -114,3 +114,10 @@
   - ひみつファイルに `SITE_ACCESS_PASSWORD` の 行が ある ことを 確かめた（値は 読んで いない・出して いない）。
   - コードと 照らし合わせ: cookie 30日（`GATE_TTL_MS`）・まちがいは 15分に 10回まで（`siteGateLimiter`）・画面の 文「試験公開中です。合い言葉を入力してください。」— メモの とおり。
 - 決定: MORNING.md は かえない（なおす ところが なかった）。コードの 変更も なし。
+
+## 朝の メモの 見なおし（2026-12-01・3回目）
+
+- もう一度 たのまれたので、BRIEF を 読みなおし、`docs/run13/MORNING.md` が いまも 正しいかを 確かめた。
+  - 本番: 合い言葉 なしで 401（ゲート 有効）。`/api/health`: ok・DB つながる・storage vercel-blob（persistent）・cron 設定あり・gate 有効・メール（outbox・送れない）／LINE（すべて false）は 未設定で 予定どおり。
+  - ひみつファイルに `SITE_ACCESS_PASSWORD` の 行が 1つ ある ことを 数で 確かめた（値は 読んで いない・出して いない）。`docs/run13/OWNER-TODO.md` も ある。
+- 決定: MORNING.md は かえない（なおす ところ なし）。コードの 変更も なし（tsc・vitest・build は 対象外）。
