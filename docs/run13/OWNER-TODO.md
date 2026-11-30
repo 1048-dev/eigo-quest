@@ -10,3 +10,5 @@
 ## P4 Vercel
 - `vercel link` の とき GitHub リポジトリの 接続は「Vercel の アカウントに GitHub の Login Connection が ない」ため できなかった。
   CLI から デプロイ するので 動きには 関係 ない。push で 自動デプロイ したい ときは Vercel の Account Settings → Authentication で GitHub を つなぐ。
+- 本番: https://eigo-quest-iota.vercel.app 。合い言葉は デスクトップの ひみつファイルの `SITE_ACCESS_PASSWORD`。ためしてもらう 人には 合い言葉を 別の 方法（口頭・LINE など）で 伝える。
+- 合い言葉を かえたい とき: `npx vercel@latest env add SITE_ACCESS_PASSWORD production --force` で 入れなおして `npx vercel@latest deploy --prod`（前の cookie は 使えなく なる）。ひみつファイルも 書きかえる。

@@ -59,3 +59,22 @@
 - 手元の 本番ビルド（`next start`・DB は つながらない ダミー・ダミーの 合い言葉）でも 確認: cookie なしで 画面 401・API 401・JS 401、health と cron は 通る、ちがう 合い言葉 401、ちがう サイトからの POST 403、正しい 合い言葉で 303＋cookie（Path・Expires・Secure・HttpOnly・SameSite）、その cookie で 画面・API 200。
   - この PC では 環境変数を コマンドの 前に 書けないので、`.env.production.local` に 一時的に ダミーの 行を 足して、おわったら もとの ファイルに もどした（ローカルの 5432 の DB には つないで いない）。
 - Vercel に 本物の 合い言葉を 入れるのは P4。
+
+## Phase 4 - Vercel の プロジェクトと デプロイ（2026-11-30）
+
+- **本番の URL: https://eigo-quest-iota.vercel.app** （ひみつファイルにも `APP_BASE_URL` として 保存）
+  - `eigo-quest.vercel.app` は ほかの 人が 使って いたので、Vercel が `eigo-quest-iota.vercel.app`（と `eigo-quest-1066.vercel.app`）を わりあてた。さいしょの デプロイで 名前を 見てから `APP_BASE_URL` を 入れて もう一度 デプロイした。
+- プロジェクト `eigo-quest` は P2 で link 済み（そのまま 使った）。リージョン hnd1（vercel.json）。
+- Production の 環境変数（**Production だけ**。Preview・Development には 何も 入れて いない → プレビューは 本番の DB を 持たない。ビルドの migrate も 本番だけ）:
+  `DATABASE_URL`・`DIRECT_URL`・`APP_TIMEZONE=Asia/Tokyo`・`APP_BASE_URL`・`CRON_SECRET`・`SITE_ACCESS_PASSWORD`・`STORAGE_DRIVER=vercel-blob`・`BLOB_READ_WRITE_TOKEN`（P2 で Vercel が 入れた もの）。
+  - メール・LINE・`SEED_DEMO_PARENT` は 入れて いない。
+  - `CRON_SECRET`（64 けたの 16進）と 合い言葉（4 文字 × 4 つ・まぎらわしい 字なし）は ランダムに 作り、ひみつファイルだけに 保存（キー: CRON_SECRET・SITE_ACCESS_PASSWORD・APP_BASE_URL）。値は 標準入力で `vercel env add ... production --force` に わたし、出力は 伏せた（やり直しても 同じ 値を 使う）。
+- 1 回目の デプロイは Vercel に「Vulnerable version of Next.js detected」で 止められた（next 15.3.2）。
+  - 15.3 系の 最新（15.3.9）でも npm audit に middleware を すりぬける 不具合などが のこる ため、15 系の 修正版 **next 15.5.29**（npm の backport タグ）に した。react・react-dom も 19.1.10 に。npm audit で next の 指摘は 0。
+  - のこりの audit の 指摘（nodemailer・zod・sharp・postcss・effect・deepmerge-ts）は 今回 さわって いない（メールは 本番で 使わない・zod などは 大きい 版上げに なる）。
+- `.vercelignore` を 追加: CLI の デプロイで 手元の `.env`（ローカル DB）・`.env.local`・`.env.production.local` や 作業フォルダを 送らない。
+- tsc・vitest 2,775・next build OK → コミット。デプロイ 2 回目で Ready（ビルドで prisma migrate deploy は「変更なし」）、`APP_BASE_URL` を 入れて 3 回目も Ready。
+- 本番で 確認したこと:
+  - `/api/health`: db つながる・storage vercel-blob つながる・cron 設定あり・gate 有効・mail は outbox（送れない＝予定どおり）。
+  - cookie なしで 画面 401・API 401、ちがう 合い言葉 401、正しい 合い言葉で 303 と cookie（Path・Expires・Secure・HttpOnly・SameSite）、その cookie で 画面・API 200。
+  - cron を トークンなしで 呼ぶと 401。
