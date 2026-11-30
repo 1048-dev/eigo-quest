@@ -11,6 +11,7 @@
  */
 import type { TeacherGesture, TeacherScript, TeacherSegment, TeacherSegmentKind } from "@/lib/domain/types";
 import { MS_PER_EN_WORD, MS_PER_JA_CHAR, MS_SEGMENT_GAP, countEnWords, countJaChars, immersionFor } from "./timing";
+import { applyListenFirst, itemEmoji, lessonItemMap, type ListenFocus, type ListenItem, type ListenSegment } from "./listenFirst";
 
 /** タイムラインに 必要な レッスンの 項目だけ（API の 応答の 型でも LessonDef でも わたせる） */
 export interface TimelineLesson {
@@ -53,6 +54,10 @@ export interface TimelineSegment {
   units: SpeechUnit[];
   /** 話す 時間（1.0 倍） */
   speakMs: number;
+  /** run15: listen-first の「2 回 きく → まねする」セグメント（黒板は 大きな 絵） */
+  focus?: ListenFocus;
+  /** run15: 黒板の ことばごとの 絵（レッスンの ことば・TPR に ある とき） */
+  itemEmoji: (string | undefined)[];
   /** タイムライン上の はじまり / おわり（1.0 倍。おわり = 話す ＋ まち時間 ＋ きりかえ） */
   startMs: number;
   endMs: number;
@@ -161,12 +166,13 @@ export function speechUnits(say: string, lang: TeacherSegment["lang"]): SpeechUn
 // タイムライン
 // ---------------------------------------------------------------------------
 
-function toTimeline(source: TeacherTimeline["source"], segs: TeacherSegment[]): TeacherTimeline {
+function toTimeline(source: TeacherTimeline["source"], segs: ListenSegment[], items: Map<string, ListenItem> = new Map()): TeacherTimeline {
   let t = 0;
   const segments = segs.map((s, index): TimelineSegment => {
     const units = speechUnits(s.say, s.lang);
     const speakMs = units.reduce((a, u) => a + u.ms, 0);
     const pauseMs = Math.max(0, Math.round(s.pauseMs ?? 0));
+    const slide = s.slide ?? { title: KIND_LABEL_JA[s.kind], items: [] };
     const seg: TimelineSegment = {
       index,
       kind: s.kind,
@@ -174,11 +180,13 @@ function toTimeline(source: TeacherTimeline["source"], segs: TeacherSegment[]): 
       say: s.say,
       subtitleJa: s.subtitleJa ?? (s.lang === "en" ? "" : s.say),
       subtitleEn: s.subtitleEn ?? (s.lang === "en" ? s.say : ""),
-      slide: s.slide ?? { title: KIND_LABEL_JA[s.kind], items: [] },
+      slide,
       gesture: s.gesture ?? DEFAULT_GESTURE[s.kind],
       pauseMs,
       units,
       speakMs,
+      ...(s.focus ? { focus: s.focus } : {}),
+      itemEmoji: slide.items.map((it) => itemEmoji(items, it)),
       startMs: t,
       endMs: t + speakMs + pauseMs + MS_SEGMENT_GAP,
     };
@@ -214,10 +222,18 @@ export function segmentAt(tl: TeacherTimeline, ms: number, rate = 1): number {
 export const PARTNER_JA: Record<string, string> = { haru: "ハルくん", riko: "リコちゃん", kiko: "キコちゃん", birimo: "ビリモ" };
 export const PARTNER_EN: Record<string, string> = { haru: "Haru", riko: "Riko", kiko: "Kiko", birimo: "Birimo" };
 
-export function buildTeacherTimeline(lesson: TimelineLesson, opts: { partner?: string } = {}): TeacherTimeline {
+/**
+ * opts.listenFirst: false で もとの 台本の まま（動画の 書き出しの 比較・テスト用）。
+ * ふだんは run15 の listen-first（あたらしい 英語は 2 回 きく → まねする → 日本語の 説明）。
+ */
+export function buildTeacherTimeline(lesson: TimelineLesson, opts: { partner?: string; listenFirst?: boolean } = {}): TeacherTimeline {
   const segs = lesson.teacher?.segments?.filter((s) => s && typeof s.say === "string" && s.say.trim()) ?? [];
-  if (segs.length >= 3) return toTimeline("script", segs);
-  return toTimeline("auto", autoScript(lesson, opts.partner));
+  const source: TeacherTimeline["source"] = segs.length >= 3 ? "script" : "auto";
+  const base = source === "script" ? segs : autoScript(lesson, opts.partner);
+  const items = lessonItemMap(lesson);
+  if (opts.listenFirst === false) return toTimeline(source, base, items);
+  const band = immersionFor(lesson.world).label;
+  return toTimeline(source, applyListenFirst(base, lesson, { enOnly: band === "en-only" }), items);
 }
 
 // ---------------------------------------------------------------------------

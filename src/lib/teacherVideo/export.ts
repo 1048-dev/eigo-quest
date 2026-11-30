@@ -76,7 +76,8 @@ export function lessonDirName(lessonNo: number): string {
 }
 
 export function buildTeacherExport(lesson: ExportLessonInfo, opts: { partner?: string; teacherName?: string } = {}): TeacherExport {
-  const tl = buildTeacherTimeline(lesson, { partner: opts.partner });
+  // 動画の 書き出しは もとの 台本の まま（run15 の listen-first は プレイヤーで くわえる）
+  const tl = buildTeacherTimeline(lesson, { partner: opts.partner, listenFirst: false });
   const segments: ExportSegment[] = tl.segments.map((s) => ({
     index: s.index,
     kind: s.kind,

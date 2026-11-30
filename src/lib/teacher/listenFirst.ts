@@ -1,0 +1,187 @@
+/**
+ * run15 A: 「きいてから」の 授業（listen-first）。
+ *
+ * 小1 は まだ 字が よめない。だから あたらしい ことば・表現・からだの めいれい（TPR）が でて きたら、
+ *   1. エマ先生が 英語で 2 回 いう（黒板は 大きな 絵。W1〜2 は きいた あとで つづりを 見せる）
+ *   2. 子どもが まねして いう（まち時間）
+ *   3. そのあと 日本語の みじかい 説明（もとの 台本の セグメント）
+ * の じゅんばんに ならべかえる。
+ *
+ * もう ひとつの きまり: 黒板に 出る 英語は かならず 声で きこえる。
+ *   - あいさつ（greet）で 話さない ことばは 黒板から おろす（絵は のこす）
+ *   - ほかの セグメントで 話さない ことばは、さいごに 英語で 読みあげる
+ *
+ * ブラウザに 依存しない 純粋な 関数だけ（tests/listen-first.test.ts）。
+ */
+import type { TeacherSegment } from "@/lib/domain/types";
+import type { TimelineLesson } from "./timeline";
+
+/** 黒板の 1 つの ことばの 情報 */
+export interface ListenItem {
+  en: string;
+  ja: string;
+  emoji?: string;
+  type: "word" | "tpr" | "expr";
+}
+
+/** listen-first で ついかした セグメントの しるし（黒板が 大きな 絵に なる） */
+export interface ListenFocus {
+  en: string;
+  ja: string;
+  emoji?: string;
+  /** true = きいた あとで つづりを 見せる（W1〜2） */
+  revealAfter: boolean;
+}
+
+export type ListenSegment = TeacherSegment & { focus?: ListenFocus };
+
+const LATIN = /[A-Za-z]/;
+
+/** くらべる ための 形（小文字・記号なし・空白 1 つ） */
+export function normKey(s: string): string {
+  return s
+    .toLowerCase()
+    .replace(/[’‘]/g, "'")
+    .replace(/[^a-z0-9'～〜~ ]+/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+/** レッスンの ことば・TPR・表現・会話の 文 → 日本語・絵 */
+export function lessonItemMap(lesson: TimelineLesson): Map<string, ListenItem> {
+  const m = new Map<string, ListenItem>();
+  const put = (it: ListenItem) => {
+    const k = normKey(it.en);
+    if (k && !m.has(k)) m.set(k, it);
+  };
+  for (const v of lesson.vocab) put({ en: v.en, ja: v.ja, emoji: v.emoji || undefined, type: "word" });
+  for (const t of lesson.tpr) put({ en: t.en, ja: t.ja, emoji: t.emoji || undefined, type: "tpr" });
+  for (const e of lesson.school.expressions) put({ en: e.en, ja: e.ja, type: "expr" });
+  for (const l of lesson.conversation?.lines ?? []) put({ en: l.en, ja: l.ja, type: "expr" });
+  return m;
+}
+
+/** 黒板の ことばの 絵（なければ undefined） */
+export function itemEmoji(map: Map<string, ListenItem>, text: string): string | undefined {
+  return map.get(normKey(text))?.emoji;
+}
+
+/** タップして きく / 2 回 いう ときの 読み上げ用（/s/ の スラッシュ・～ を よまない） */
+export function itemSpeech(text: string): string {
+  return text
+    .replace(/\//g, " ")
+    .replace(/\s*[～〜]\s*/g, " ")
+    .replace(/\s*[―—]\s*/g, ", ")
+    .replace(/[^\x20-\x7E’‘]/g, " ")
+    .replace(/\s+([.,!?])/g, "$1")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+/** 英語として 話せる 黒板の ことばか（英字が あり、～ の あき が ない） */
+function isSpeakableItem(text: string): boolean {
+  return LATIN.test(text) && !/[～〜]|＿|__/.test(text);
+}
+
+/** まねして いう 時間（ことばが ながいほど ながく。ふつうの 子どもが 1 回 いえる くらい） */
+export function listenRepeatPause(en: string): number {
+  const words = (en.match(/[A-Za-z][A-Za-z'’-]*/g) ?? []).length;
+  return Math.min(4000, Math.max(1800, 1200 + words * 350));
+}
+
+/** 文の おわりに 記号が なければ「.」を つける（2 回 いう ときの 間） */
+function withStop(en: string): string {
+  const t = en.trim();
+  return /[.!?]$/.test(t) ? t : `${t}.`;
+}
+
+/** 1 つの ことばの「2 回 きく → まねして いう」セグメント */
+function listenSegment(base: TeacherSegment, item: { en: string; ja: string; emoji?: string }, world: number, enOnly: boolean): ListenSegment {
+  const en = withStop(itemSpeech(item.en));
+  return {
+    kind: base.kind,
+    lang: "en",
+    say: `${en} ${en}`,
+    subtitleEn: item.en,
+    subtitleJa: enOnly ? `よく きいて、まねして いってみよう。（${item.ja || item.en}）` : "よく きいてね。そのあと まねして いってみよう！",
+    slide: { title: base.slide?.title ?? "", items: [item.en], emoji: item.emoji ?? base.slide?.emoji },
+    gesture: base.kind === "tpr" ? "mime" : "point",
+    pauseMs: listenRepeatPause(item.en),
+    focus: { en: item.en, ja: item.ja, emoji: item.emoji ?? base.slide?.emoji, revealAfter: world <= 2 },
+  };
+}
+
+/** セグメントで 英語として 声に なる ことば（くらべる 形。前後に 空白） */
+function spokenEnglish(seg: TeacherSegment): string {
+  const parts = seg.lang === "en" ? [seg.say] : (seg.say.match(/[A-Za-z0-9'’/][A-Za-z0-9'’/ .,!?~-]*/g) ?? []);
+  return ` ${parts.map(normKey).join(" ")} `;
+}
+
+/** 黒板の ことばが 声で きこえるか（～ の ある ものは ～ の 前後が それぞれ きこえるか） */
+export function isSpoken(seg: TeacherSegment, item: string): boolean {
+  if (!LATIN.test(item)) return true;
+  const said = spokenEnglish(seg);
+  return item
+    .split(/[～〜]|＿+|_{2,}|[―—]/)
+    .map(normKey)
+    .filter((p) => LATIN.test(p))
+    .every((p) => said.includes(` ${p} `));
+}
+
+/** 声で きこえない 黒板の ことば */
+export function unspokenItems(seg: TeacherSegment): string[] {
+  return (seg.slide?.items ?? []).filter((it) => !isSpoken(seg, it));
+}
+
+const INTRO_KINDS = new Set<TeacherSegment["kind"]>(["words", "tpr", "expressions"]);
+/** 1 つの セグメントの 前に つける listen-first の 数の 上限（授業が ながく なりすぎない ように） */
+const MAX_INTRO_PER_SEGMENT = 3;
+/** 表現（会話の 文）を 2 回 きく のは みじかい 文だけ（ながい 文は 場面の 中で きく） */
+export const MAX_INTRO_EXPR_WORDS = 6;
+/** 表現の listen-first を する ワールド（BRIEF: W1〜6 で いちばん しっかり） */
+export const LISTEN_EXPR_MAX_WORLD = 6;
+const wordCount = (s: string) => (s.match(/[A-Za-z][A-Za-z'’-]*/g) ?? []).length;
+
+/**
+ * 台本（または 自動の 授業）を listen-first に ならべかえる。
+ * もとの セグメントは そのままの じゅんばんで のこる（その 前に「2 回 きく → まねする」が 入る）。
+ */
+export function applyListenFirst(segs: TeacherSegment[], lesson: TimelineLesson, opts: { enOnly?: boolean } = {}): ListenSegment[] {
+  const items = lessonItemMap(lesson);
+  const introduced = new Set<string>();
+  const out: ListenSegment[] = [];
+  for (const seg of segs) {
+    const slideItems = seg.slide?.items ?? [];
+    let added = 0;
+    if (INTRO_KINDS.has(seg.kind)) {
+      for (const it of slideItems) {
+        const k = normKey(it);
+        if (!isSpeakableItem(it) || introduced.has(k) || added >= MAX_INTRO_PER_SEGMENT) continue;
+        const info = items.get(k);
+        // tpr の セグメントでは TPR の めいれい、ことばの セグメントでは ことば（表現は 会話の 文も）
+        if (seg.kind === "tpr" && info && info.type !== "tpr") continue;
+        // 表現は W1〜6 で みじかい 文だけ（W7〜 は 場面と「いってみよう」で きく。授業が ながく なりすぎない ように）
+        if (seg.kind === "expressions" && (lesson.world > LISTEN_EXPR_MAX_WORLD || wordCount(it) > MAX_INTRO_EXPR_WORDS)) continue;
+        if (seg.kind === "tpr" && lesson.world > LISTEN_EXPR_MAX_WORLD && wordCount(it) > MAX_INTRO_EXPR_WORDS) continue;
+        introduced.add(k);
+        out.push(listenSegment(seg, { en: it, ja: info?.ja ?? "", emoji: info?.emoji }, lesson.world, !!opts.enOnly));
+        added++;
+      }
+    }
+    let next: ListenSegment = seg;
+    // ことば・表現の 説明は 子どもが もう まねした あと なので、まち時間は いらない（TPR は うごく 時間を のこす）
+    if (added > 0 && seg.kind !== "tpr" && slideItems.every((it) => introduced.has(normKey(it)) || !isSpeakableItem(it))) next = { ...next, pauseMs: 0 };
+    // 黒板に 出る 英語は かならず 声で きこえる
+    const missing = unspokenItems(next);
+    if (missing.length > 0) {
+      if (seg.kind === "greet") {
+        next = { ...next, slide: { ...next.slide!, items: slideItems.filter((it) => !missing.includes(it)) } };
+      } else {
+        const extra = missing.map((it) => withStop(itemSpeech(it))).filter((s) => LATIN.test(s)).join(" ");
+        if (extra) next = { ...next, lang: next.lang === "ja" ? "mix" : next.lang, say: `${next.say.trim()} ${extra}` };
+      }
+    }
+    out.push(next);
+  }
+  return out;
+}

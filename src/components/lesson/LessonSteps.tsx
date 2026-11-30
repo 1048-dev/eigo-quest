@@ -2,7 +2,7 @@
 /**
  * レッスンの各ステップUI。各ステップは onDone(logs) で次へ進み、解答ログを親に渡す。
  */
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import type { LearningItemDef } from "@/lib/domain/types";
 import { audioKeyOf, toPublic, type Question } from "@/lib/curriculum/questions";
 import { focusExampleWord, focusLabel } from "@/lib/curriculum/phonicsButtons";
@@ -49,13 +49,22 @@ export function Flashcards({ items, onDone, initial }: { items: LearningItemDef[
   const [flipped, setFlipped] = useState(initial?.flipped ?? false);
   const it = items[i];
   const next = () => (i + 1 < items.length ? (setI(i + 1), setFlipped(false)) : onDone());
+  // run15: カードが 出たら まず 声で きく（字が よめなくても 絵 ＋ 声で わかる）
+  useEffect(() => {
+    const card = items[i];
+    if (!card) return;
+    const t = setTimeout(() => void playItemAudio(audioKeyOf(card.id), card.text), 250);
+    return () => clearTimeout(t);
+  }, [i, items]);
+  if (!it) return <NextBtn onClick={() => onDone()} />;
   return (
     <div className="text-center">
       <p className="font-bold text-[var(--on-dark-2)]">カードをタップしてね（{i + 1}/{items.length}）</p>
-      <button className="card mx-auto mt-4 grid aspect-[3/4] w-64 place-items-center p-6" onClick={() => { setFlipped(!flipped); playItemAudio(audioKeyOf(it.id), it.text); }}>
-        {flipped ? <span><span className="block text-4xl font-black">{it.text}</span><span className="mt-3 block text-xl text-[var(--ink-2)]">{it.ja}</span></span>
+      <button className="card mx-auto mt-4 grid aspect-[3/4] w-64 place-items-center p-6" onClick={() => { setFlipped(!flipped); playItemAudio(audioKeyOf(it.id), it.text); }} aria-label={`${it.text}（タップで きく・うらがえす）`}>
+        {flipped ? <span><span className="block text-7xl" aria-hidden>{it.emoji}</span><span className="mt-2 block text-3xl font-black" lang="en">{it.text}</span><span className="mt-2 block text-xl text-[var(--ink-2)]">{it.ja}</span></span>
           : <span className="text-8xl">{it.emoji ?? "❓"}</span>}
       </button>
+      <button type="button" className="btn mx-auto mt-3 block bg-[var(--surface)] px-6" onClick={() => playItemAudio(audioKeyOf(it.id), it.text)} data-testid="flashcard-listen">🔊 もういちど きく</button>
       <NextBtn onClick={next} />
     </div>
   );

@@ -1,30 +1,20 @@
 # check:all レポート（さいごの 実行）
 
-- 日時: 2026-11-29T06:03:05.711Z
-- コミット: 53f04ca run12 決定 2: W25 L22（L743「It Can't Be Haru」）で 単語「can't be」と TPR「Shake you（コミット前の 変更あり）
-- コマンド: `npm run check:all`
-- けっか: **PASS**（11 PASS / 0 FAIL / 0 SKIP）・ぜんぶで 46m11s
+- 日時: 2026-11-30T18:25:11.271Z
+- コミット: 142acc6 run15: instructions（コミット前の 変更あり）
+- コマンド: `npm run check:all -- --only e2e`
+- けっか: **FAIL**（0 PASS / 1 FAIL / 0 SKIP）・ぜんぶで 33m28s
 
 | # | name | result | count | time | note |
 |---|---|---|---|---|---|
-| 1 | english:lint（ぜんぶ） | ✅ PASS | 161857 strings / 1635 units・error 0 warn 424 info 270 | 9s |  |
-| 2 | tsc | ✅ PASS | 0 errors | 8s |  |
-| 3 | vitest | ✅ PASS | 2750 passed / 2750 tests（91 files） | 1m14s |  |
-| 4 | next build | ✅ PASS | 81 routes | 1m18s |  |
-| 5 | データの 確認（Phase 2） | ✅ PASS | レッスン 1,200・テスト 2,719・問題 455,781・おはなし 100・力だめし 5・問題の ある データ 0 | 1m15s |  |
-| 6 | 画面の 描画（Phase 3） | ✅ PASS | レッスン 1,200・テスト 3,035・おはなし 100・力だめし 5・描画 333,550・問題 0 | 4m58s |  |
-| 7 | DB 停止の スモーク | ✅ PASS | 125 OK / 0 NG | 6m49s |  |
-| 8 | E2E（本物の DB・Phase 4） | ✅ PASS | worlds 40/40・checks 341 OK / 0 NG・1185s | 22m14s |  |
-| 9 | アクセシビリティ（axe） | ✅ PASS | 26 pages・critical/serious 0・moderate/minor 0 | 1m53s |  |
-| 10 | 内部リンク | ✅ PASS | 4125 URLs（画面 27）・broken 0・crawl errors 0 | 6m11s |  |
-| 11 | JS の 大きさ（/map・/lesson ≤ 230 kB） | ✅ PASS | /map 195/230 kB・/lesson/[lessonNo] 200/230 kB | 1s |  |
+| 1 | E2E（本物の DB・Phase 4） | ❌ FAIL | worlds 39/40・checks 339 OK / 2 NG・1825s | 33m27s | 終了コード 1: レポート: docs\run10\report\e2e.md・失敗の スクリーンショット 2 まい（docs\run10\report\e2e-failures） |
 
 ## JS の 大きさ（First Load JS）
 
 | ページ | First Load JS | 予算 |
 |---|---|---|
-| /map | 195 kB | 230 kB ✅ |
-| /lesson/[lessonNo] | 200 kB | 230 kB ✅ |
+| /map | 197 kB | 230 kB ✅ |
+| /lesson/[lessonNo] | 204 kB | 230 kB ✅ |
 
 ## くわしい レポート
 

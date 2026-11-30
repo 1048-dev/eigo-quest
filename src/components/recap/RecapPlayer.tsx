@@ -15,7 +15,7 @@ import { apiPost } from "@/lib/api/client";
 import { RecapWatchedResponseSchema, type RecapWatchedResponse } from "@/lib/api/contracts";
 import { focusLabel } from "@/lib/curriculum/phonicsButtons";
 import { recapProgress, RECAP_TIMING, type RecapScript, type RecapSegment } from "@/lib/recap/script";
-import { speak } from "@/lib/speech/tts";
+import { speak, speakItem } from "@/lib/speech/tts";
 
 export type RecapPhase = "speak" | "repeat" | "gap";
 type Phase = RecapPhase;
@@ -125,6 +125,11 @@ export function RecapPlayer({ script, offline = false, initial }: { script: Reca
     setPlaying(false);
   };
   const resume = () => void run(indexRef.current);
+  /** run15: ことばを タップして もういちど きく（再生中なら とめてから。つづきは ▶ さいせい） */
+  const sayAgain = (text: string) => {
+    if (playing) pause();
+    void speakItem(text, RECAP_TIMING.speechRate / 0.9);
+  };
   const replay = () => {
     runRef.current++;
     stopSpeech();
@@ -211,7 +216,12 @@ export function RecapPlayer({ script, offline = false, initial }: { script: Reca
               </div>
             )}
             {seg.emoji && !seg.speaker && <div className="text-5xl" aria-hidden>{seg.emoji}</div>}
-            {seg.en && <p className="mt-1 text-3xl font-black leading-tight tracking-wide" lang="en">{seg.en}</p>}
+            {seg.en && (
+              <button type="button" onClick={() => sayAgain(seg.en!)} aria-label={`${seg.en}（タップで きく）`} data-testid="recap-word"
+                className="mt-1 rounded-xl px-2 text-3xl font-black leading-tight tracking-wide hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#ffe066]" lang="en">
+                {seg.en}<span aria-hidden className="ml-1 align-middle text-sm opacity-70">🔊</span>
+              </button>
+            )}
             {seg.en && seg.ja && seg.ja !== seg.sayJa && <p className="mt-1 text-sm text-[var(--on-dark-2)]">{seg.ja}</p>}
             {phase === "repeat" && (
               <div className="mt-3 w-full">

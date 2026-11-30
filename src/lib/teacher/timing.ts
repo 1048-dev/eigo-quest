@@ -13,6 +13,11 @@ export const MS_SEGMENT_GAP = 500;
 /** 台本の 長さの はんい（ミリ秒）。3〜4 分 */
 export const TEACHER_MIN_MS = 180_000;
 export const TEACHER_MAX_MS = 240_000;
+/**
+ * run15: プレイヤーの タイムラインの 上限。listen-first（あたらしい 英語を 2 回 きいて まねする 時間）が
+ * 台本（3〜4 分）に くわわるので、タイムラインは 6 分半まで よい。台本そのものの 長さは 3〜4 分の まま。
+ */
+export const TEACHER_TIMELINE_MAX_MS = 390_000;
 
 const JA_CHAR = /[぀-ヿ㐀-鿿ー々〆]/g;
 const EN_WORD = /[A-Za-z][A-Za-z'’-]*/g;

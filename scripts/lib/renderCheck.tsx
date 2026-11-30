@@ -299,11 +299,13 @@ function teacherCases(L: string, data: LoadedLesson, partner: string | undefined
   ];
   for (const s of tl.segments) {
     const at = `${L} 先生 #${s.index + 1} ${s.kind}`;
-    const exp = [s.slide.title, ...s.slide.items, s.subtitleEn, s.subtitleJa, `${s.index + 1} / ${n}`, KIND_LABEL_JA[s.kind]];
+    // run15: listen-first の セグメントは 黒板が 大きな 絵（W1〜2 は きいている あいだ つづりを かくす）
+    const board = s.focus ? ["よく きいてね", ...(s.focus.revealAfter ? [] : [s.focus.en])] : [s.slide.title, ...s.slide.items];
+    const exp = [...board, s.subtitleEn, s.subtitleJa, `${s.index + 1} / ${n}`, KIND_LABEL_JA[s.kind]];
     out.push({ where: `${at} 話す`, el: <VirtualClassroom {...base} initial={{ phase: "speaking", index: s.index, unit: 0 }} />, expect: exp });
     if (s.units.length > 1) out.push({ where: `${at} 話す（さいごの 文）`, el: <VirtualClassroom {...base} initial={{ phase: "speaking", index: s.index, unit: s.units.length - 1 }} />, expect: [s.subtitleEn, s.subtitleJa] });
     if (s.pauseMs > 0) out.push({ where: `${at} まつ`, el: <VirtualClassroom {...base} initial={{ phase: "pausing", index: s.index, pauseLeft: s.pauseMs / 2, pauseTotal: s.pauseMs }} />, expect: [pausePrompt(s.kind), String(Math.ceil(s.pauseMs / 2 / 1000))] });
-    out.push({ where: `${at} きりかえ`, el: <VirtualClassroom {...base} initial={{ phase: "gap", index: s.index }} />, expect: [s.slide.title] });
+    out.push({ where: `${at} きりかえ`, el: <VirtualClassroom {...base} initial={{ phase: "gap", index: s.index }} />, expect: s.focus ? [s.focus.en] : [s.slide.title] });
   }
   const s0 = tl.segments[0];
   out.push(

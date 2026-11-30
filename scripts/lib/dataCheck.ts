@@ -20,7 +20,8 @@ import type { AssessmentDef, LearningItemDef, LessonConversation, LessonDef, Mem
 import { gradeLocally, normalizeInput } from "../../src/lib/grading/localGrader";
 import { offlineTestSubmit } from "../../src/lib/offline/tests";
 import { buildTeacherTimeline } from "../../src/lib/teacher/timeline";
-import { TEACHER_MAX_MS, TEACHER_MIN_MS, lessonSlideVocabulary } from "../../src/lib/teacher/timing";
+import { TEACHER_MIN_MS, TEACHER_TIMELINE_MAX_MS, lessonSlideVocabulary } from "../../src/lib/teacher/timing";
+import { unspokenItems } from "../../src/lib/teacher/listenFirst";
 import { RECAP_TIMING, buildRecapScript } from "../../src/lib/recap/script";
 import {
   CONVERSATION_CHARACTERS, GENERIC_CONVERSATION, MAX_CONVERSATION_TURNS, concreteTarget, pickConversationPartner, scriptedReply, starterLine, usedTargets,
@@ -307,7 +308,7 @@ export function teacherProblems(lesson: LessonDef): { problems: string[]; ms: nu
   const out: string[] = [];
   const partner = lesson.conversation ? pickConversationPartner(lesson.lessonNo, lesson.conversation) : undefined;
   const tl = buildTeacherTimeline(lesson, { partner });
-  if (tl.totalMs < TEACHER_MIN_MS || tl.totalMs > TEACHER_MAX_MS) out.push(`${where}: 長さ ${(tl.totalMs / 1000).toFixed(1)} 秒（${TEACHER_MIN_MS / 1000}〜${TEACHER_MAX_MS / 1000} 秒）・${tl.source}`);
+  if (tl.totalMs < TEACHER_MIN_MS || tl.totalMs > TEACHER_TIMELINE_MAX_MS) out.push(`${where}: 長さ ${(tl.totalMs / 1000).toFixed(1)} 秒（${TEACHER_MIN_MS / 1000}〜${TEACHER_TIMELINE_MAX_MS / 1000} 秒）・${tl.source}`);
   if (tl.segments.length < 3) out.push(`${where}: セグメントが ${tl.segments.length}`);
   const vocab = lessonSlideVocabulary(lesson);
   const norm = (s: string) => s.toLowerCase().replace(/[’]/g, "'").replace(/[.!?,。！？、]+$/g, "").replace(/\s+/g, " ").trim();
@@ -321,6 +322,8 @@ export function teacherProblems(lesson: LessonDef): { problems: string[]; ms: nu
     if (lesson.world <= 20 && !s.subtitleJa.trim()) out.push(`${at}: 日本語字幕が ない`);
     for (const x of [s.say, s.subtitleJa, s.subtitleEn, s.slide.title, ...s.slide.items]) if (TEMPLATE_BUG.test(x)) out.push(`${at}: 「${x}」`);
     for (const it of s.slide.items) if (!vocab.has(norm(it))) out.push(`${at}: スライドの「${it}」が レッスンに ない`);
+    // run15: 黒板の 英語は かならず 声で きこえる
+    for (const it of unspokenItems(s)) out.push(`${at}: 黒板の「${it}」が 声で きこえない`);
   }
   if (t !== tl.totalMs) out.push(`${where}: 合計 ${tl.totalMs} ≠ ${t}`);
   return { problems: out, ms: tl.totalMs, source: tl.source };

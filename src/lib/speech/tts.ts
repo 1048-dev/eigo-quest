@@ -5,6 +5,7 @@
  * 0.8 / 1.0 / 1.2 倍速のスピードリスニングでもピッチが変わらないようにする（preservesPitch）。
  */
 import { estimateWordDurations, wordIndexAt, wordRanges } from "@/lib/library/words";
+import { itemSpeech } from "@/lib/teacher/listenFirst";
 
 export function speak(text: string, rate = 1.0, lang: "en-US" | "ja-JP" = "en-US"): Promise<void> {
   return new Promise((resolve) => {
@@ -19,6 +20,17 @@ export function speak(text: string, rate = 1.0, lang: "en-US" | "ja-JP" = "en-US
     u.onerror = () => resolve();
     window.speechSynthesis.speak(u);
   });
+}
+
+/**
+ * run15: 黒板・カード・まとめの ことばを タップして もういちど きく。
+ * /s/ の スラッシュ・～・絵文字は よまない。いま 話している 声は とめてから 話す。
+ */
+export function speakItem(text: string, rate = 1.0): Promise<void> {
+  const t = itemSpeech(text);
+  if (!t || typeof window === "undefined" || !("speechSynthesis" in window)) return Promise.resolve();
+  window.speechSynthesis.cancel();
+  return speak(t, rate, "en-US");
 }
 
 export interface TrackedSpeech {

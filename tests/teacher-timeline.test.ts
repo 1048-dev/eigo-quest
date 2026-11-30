@@ -70,11 +70,19 @@ describe("言語の 切りわけ", () => {
 
 describe("台本が ある レッスン（L1）", () => {
   const lesson = L(1);
-  const tl = buildTeacherTimeline(lesson, { partner: "haru" });
+  // run15: ふだんは listen-first（台本の 前に「2 回 きく → まねする」が 入る）。ここでは もとの 台本の まま くらべる
+  const tl = buildTeacherTimeline(lesson, { partner: "haru", listenFirst: false });
   it("台本を そのまま つかう", () => {
     expect(tl.source).toBe("script");
     expect(tl.segments.length).toBe(lesson.teacher!.segments.length);
     expect(tl.segments.map((s) => s.say)).toEqual(lesson.teacher!.segments.map((s) => s.say));
+  });
+  it("listen-first でも 台本の セグメントは 同じ じゅんばんで のこる", () => {
+    const lf = buildTeacherTimeline(lesson, { partner: "haru" });
+    const original = lesson.teacher!.segments.map((s) => s.say);
+    const rest = lf.segments.filter((s) => !s.focus).map((s) => s.say);
+    expect(rest.length).toBe(original.length);
+    rest.forEach((say, i) => expect(say.startsWith(original[i].trim())).toBe(true));
   });
   it("はじまり・おわりが すきまなく つながり、合計が 台本の 長さと ほぼ 同じ", () => {
     let t = 0;

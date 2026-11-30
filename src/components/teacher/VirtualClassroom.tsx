@@ -12,6 +12,7 @@ import type { TeacherSegmentKind } from "@/lib/domain/types";
 import { EmmaAnimated, type EmmaGesture } from "./EmmaAnimated";
 import { useTeacherPlayer, type PlayerState } from "./useTeacherPlayer";
 import { ReportEnglishButton } from "@/components/common/ReportEnglishButton";
+import { speakItem } from "@/lib/speech/tts";
 
 const KIND_COLOR: Record<TeacherSegmentKind, string> = {
   greet: "#f2c14e", goal: "#ff9f43", words: "#4fc3f7", expressions: "#7e8cff", phonics: "#c77dff",
@@ -36,7 +37,23 @@ function gestureFor(seg: TimelineSegment | undefined, s: PlayerState): EmmaGestu
 
 const lc = (s: string) => s.toLowerCase().replace(/[.!?。！？]+$/g, "").trim();
 
-function Board({ seg, state, onStart, total, mic }: { seg?: TimelineSegment; state: PlayerState; onStart: () => void; total: number; mic: MicApi }) {
+type SayFn = (text: string) => void;
+
+/** 黒板の ことば（タップで もういちど きける） */
+function WordButton({ text, emoji, size, on, onSay, testId }: { text: string; emoji?: string; size: "focus" | "big" | "small"; on: boolean; onSay: SayFn; testId?: string }) {
+  const long = text.length > 22;
+  const textCls = size === "small" ? "text-base sm:text-lg" : long ? "text-lg sm:text-xl" : "text-2xl sm:text-3xl";
+  const emojiCls = size === "small" ? "text-2xl" : size === "big" ? "text-6xl sm:text-7xl" : "text-7xl sm:text-8xl";
+  return (
+    <button type="button" onClick={() => onSay(text)} data-testid={testId} aria-label={`${text}（タップで きく）`}
+      className={`font-chalk group inline-flex max-w-full items-center gap-2 rounded-xl px-2 py-1 font-black leading-tight transition-colors duration-200 hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#ffe066] ${size === "small" ? "" : "flex-col"} ${on ? "text-[#ffe066]" : "text-white"}`}>
+      {emoji && <span aria-hidden className={emojiCls}>{emoji}</span>}
+      <span lang="en" className={`break-words ${textCls} ${on ? "underline decoration-[#ffe066]/60 decoration-4 underline-offset-4" : ""}`}>{text}<span aria-hidden className="ml-1 align-middle text-xs opacity-60 group-hover:opacity-100">🔊</span></span>
+    </button>
+  );
+}
+
+function Board({ seg, state, onStart, total, mic, onSay }: { seg?: TimelineSegment; state: PlayerState; onStart: () => void; total: number; mic: MicApi; onSay: SayFn }) {
   const unitText = seg?.units[state.unit]?.text.toLowerCase() ?? "";
   if (state.phase === "ready" || !seg) {
     return (
@@ -57,37 +74,63 @@ function Board({ seg, state, onStart, total, mic }: { seg?: TimelineSegment; sta
     );
   }
   const items = seg.slide.items;
+  const focus = seg.focus;
+  // listen-first: 大きな 絵が 主役。W1〜2 は きいた あとで つづりを 見せる
+  if (focus) {
+    const hidden = focus.revealAfter && state.phase === "speaking";
+    return (
+      <div className="relative flex h-full flex-col p-3 sm:p-4" data-testid="teacher-focus">
+        <div className="flex items-center justify-between gap-2">
+          <p className="font-chalk truncate text-base font-black text-[#fff6c8] sm:text-lg">👂 よく きいてね</p>
+          <span className="shrink-0 rounded-full px-2 py-0.5 text-[10px] font-black text-[#14231c]" style={{ background: KIND_COLOR[seg.kind] }}>{KIND_LABEL_JA[seg.kind]}</span>
+        </div>
+        <div className="flex flex-1 flex-col items-center justify-center gap-1 pb-14 text-center">
+          {hidden ? (
+            <>
+              {focus.emoji && <p aria-hidden className="text-7xl sm:text-8xl">{focus.emoji}</p>}
+              <p className="font-chalk text-2xl font-black tracking-[.4em] text-white/70" aria-label="きいてね">👂 ・・・</p>
+            </>
+          ) : (
+            <WordButton text={focus.en} emoji={focus.emoji} size="focus" on={state.phase === "speaking"} onSay={onSay} testId="teacher-word" />
+          )}
+        </div>
+        {state.phase === "pausing" && <Countdown key={seg.index} left={state.pauseLeft} total={state.pauseTotal} prompt={pausePrompt(seg.kind)} mic={mic} compact />}
+      </div>
+    );
+  }
   const big = items.length <= 2;
+  const anyItemEmoji = seg.itemEmoji.some(Boolean);
   return (
     <div className="relative flex h-full flex-col p-3 sm:p-4">
       <div className="flex items-center justify-between gap-2">
-        <p className="font-chalk truncate text-base font-black text-[#fff6c8] sm:text-lg">{seg.slide.emoji ? `${seg.slide.emoji} ` : ""}{seg.slide.title}</p>
+        <p className="font-chalk truncate text-base font-black text-[#fff6c8] sm:text-lg">{seg.slide.emoji && !big ? `${seg.slide.emoji} ` : ""}{seg.slide.title}</p>
         {seg.slide.title !== KIND_LABEL_JA[seg.kind] && <span className="shrink-0 rounded-full px-2 py-0.5 text-[10px] font-black text-[#14231c]" style={{ background: KIND_COLOR[seg.kind] }}>{KIND_LABEL_JA[seg.kind]}</span>}
       </div>
-      <div className={`flex flex-1 flex-col justify-center gap-2 py-2 ${big ? "items-center text-center" : ""}`}>
-        {items.length === 0 && seg.slide.emoji && <p className="text-center text-6xl" aria-hidden>{seg.slide.emoji}</p>}
-        {items.map((it, i) => {
-          const on = unitText.includes(lc(it)) && state.phase === "speaking";
-          return (
-            <p key={`${seg.index}-${i}`} className={`font-chalk break-words font-black leading-tight transition-colors duration-200 ${big ? (it.length > 22 ? "text-xl sm:text-2xl" : "text-3xl sm:text-4xl") : "text-base sm:text-lg"} ${on ? "text-[#ffe066] underline decoration-[#ffe066]/60 decoration-4 underline-offset-4" : "text-white"}`}>
-              {!big && <span className="mr-1 text-[#9fd8b5]">•</span>}{it}
-            </p>
-          );
-        })}
+      <div className={`flex flex-1 flex-col justify-center gap-1 py-2 ${big ? "items-center text-center" : ""}`}>
+        {/* 絵が 主役: ことばに 絵が ない ときは 黒板の 絵を 大きく */}
+        {big && !anyItemEmoji && seg.slide.emoji && <p className="text-center text-6xl sm:text-7xl" aria-hidden>{seg.slide.emoji}</p>}
+        <div className={big ? "flex flex-wrap items-start justify-center gap-x-4 gap-y-1" : "flex flex-col items-start gap-0.5"}>
+          {items.map((it, i) => (
+            <WordButton key={`${seg.index}-${i}`} text={it} emoji={seg.itemEmoji[i]} size={big ? "big" : "small"} on={unitText.includes(lc(it)) && state.phase === "speaking"} onSay={onSay} />
+          ))}
+        </div>
       </div>
       {state.phase === "pausing" && <Countdown key={seg.index} left={state.pauseLeft} total={state.pauseTotal} prompt={pausePrompt(seg.kind)} mic={mic} />}
     </div>
   );
 }
 
-function Countdown({ left, total, prompt, mic }: { left: number; total: number; prompt: string; mic: MicApi }) {
+function Countdown({ left, total, prompt, mic, compact }: { left: number; total: number; prompt: string; mic: MicApi; compact?: boolean }) {
   const r = 34;
   const c = 2 * Math.PI * r;
   const frac = total > 0 ? Math.max(0, Math.min(1, left / total)) : 0;
+  const box = compact
+    ? "ring-pop absolute inset-x-2 bottom-2 flex items-center justify-center gap-3 rounded-xl bg-[#0f2a20]/85 px-3 py-1 backdrop-blur-[2px]"
+    : "ring-pop absolute inset-0 flex flex-col items-center justify-center gap-1 rounded-xl bg-[#0f2a20]/80 backdrop-blur-[2px]";
   return (
-    <div className="ring-pop absolute inset-0 flex flex-col items-center justify-center gap-1 rounded-xl bg-[#0f2a20]/80 backdrop-blur-[2px]" role="status" aria-live="polite">
-      <p className="font-chalk text-xl font-black text-[#ffe066] sm:text-2xl">{prompt}</p>
-      <svg viewBox="0 0 80 80" className="h-20 w-20 sm:h-24 sm:w-24" aria-hidden>
+    <div className={box} role="status" aria-live="polite">
+      <p className={`font-chalk font-black text-[#ffe066] ${compact ? "text-lg sm:text-xl" : "text-xl sm:text-2xl"}`}>{compact ? `🎤 ${prompt}` : prompt}</p>
+      <svg viewBox="0 0 80 80" className={compact ? "h-11 w-11" : "h-20 w-20 sm:h-24 sm:w-24"} aria-hidden>
         <circle cx={40} cy={40} r={r} fill="none" stroke="#ffffff22" strokeWidth={7} />
         <circle cx={40} cy={40} r={r} fill="none" stroke="#ffe066" strokeWidth={7} strokeLinecap="round" strokeDasharray={c} strokeDashoffset={c * (1 - frac)} transform="rotate(-90 40 40)" style={{ transition: "stroke-dashoffset 80ms linear" }} />
         <text x={40} y={47} textAnchor="middle" fontSize={22} fontWeight={900} fill="#fff">{Math.ceil(left / 1000)}</text>
@@ -202,6 +245,16 @@ export function VirtualClassroom({ lesson, partner, teacherName, onDone, initial
   const started = state.phase !== "ready";
   const showEn = (sub === "both" || sub === "en") && !!seg?.subtitleEn;
   const showJa = (sub === "both" || sub === "ja") && !!seg?.subtitleJa;
+  // 黒板の ことばを タップ → もういちど きく。先生が 話して いる ときは 一時停止してから（さいかいは ▶）
+  const sayItem = (text: string) => {
+    if (state.phase === "speaking" && !state.paused) {
+      controls.togglePause();
+      // プレイヤーが 声を とめ おわってから 話す（すぐ 話すと とめられて しまう）
+      setTimeout(() => void speakItem(text, rate), 160);
+      return;
+    }
+    void speakItem(text, rate);
+  };
 
   return (
     <div className="card overflow-hidden" data-testid="virtual-classroom" data-source={timeline.source}>
@@ -214,7 +267,7 @@ export function VirtualClassroom({ lesson, partner, teacherName, onDone, initial
         {/* 黒板 */}
         <div className="p-2 sm:p-3">
           <div className="h-full min-h-[180px] rounded-2xl border-[6px] border-[#8a5a2b] bg-[radial-gradient(130%_100%_at_50%_0%,#2f5a48_0%,#1d3d31_60%,#15302a_100%)] shadow-[inset_0_0_24px_rgba(0,0,0,.45)]">
-            <Board seg={seg} state={state} onStart={controls.start} total={timeline.totalMs} mic={mic} />
+            <Board seg={seg} state={state} onStart={controls.start} total={timeline.totalMs} mic={mic} onSay={sayItem} />
           </div>
         </div>
       </div>

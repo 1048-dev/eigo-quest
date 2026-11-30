@@ -33,7 +33,7 @@ describe("teacher export: 1 レッスン", () => {
     expect(x1.segments).toHaveLength(L1.teacher!.segments.length);
     expect(x1.segments.map((s) => s.say)).toEqual(L1.teacher!.segments.map((s) => s.say));
     expect(Math.abs(x1.totalMs - scriptMs(L1.teacher!)) / scriptMs(L1.teacher!)).toBeLessThan(0.05);
-    expect(x1.totalMs).toBe(buildTeacherTimeline(L1).totalMs);
+    expect(x1.totalMs).toBe(buildTeacherTimeline(L1, { listenFirst: false }).totalMs);
     expect(x1.speakMs + x1.pauseMs).toBeLessThan(x1.totalMs);
   });
 
