@@ -3,6 +3,7 @@ import { cronSecret } from "@/lib/cron";
 import { isDbUp } from "@/lib/db";
 import { canPush, lineMessagingConfig } from "@/lib/line/messaging";
 import { mailConfig } from "@/lib/mail";
+import { siteAccessPassword } from "@/lib/siteGate";
 import { createStorage, isEphemeralLocal, storageConfig, type StorageDriver } from "@/lib/storage";
 
 export const runtime = "nodejs";
@@ -18,6 +19,8 @@ export interface HealthReport {
   line: { login: boolean; messaging: boolean; webhook: boolean };
   mail: { provider: string; deliverable: boolean };
   cron: { configured: boolean };
+  /** run13: 試験公開の 合い言葉ゲートが 動いているか（合い言葉そのものは 出さない） */
+  gate: { enabled: boolean };
 }
 
 async function pingStorage(): Promise<boolean> {
@@ -53,6 +56,7 @@ export async function GET(): Promise<Response> {
     line: { login: isLineLoginConfigured(), messaging: canPush(lineCfg), webhook: !!lineCfg.channelSecret },
     mail: { provider: mail.provider, deliverable: mail.provider !== "outbox" },
     cron: { configured: !!cronSecret() },
+    gate: { enabled: !!siteAccessPassword() },
   };
   return Response.json(body, { status: body.ok ? 200 : 503, headers: { "cache-control": "no-store", "x-robots-tag": "noindex" } });
 }

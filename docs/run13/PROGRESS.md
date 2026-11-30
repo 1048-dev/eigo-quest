@@ -40,3 +40,22 @@
   - 確認: もう一度 実行すると 60 冊 とばす・month-07 を ドライバーで 読むと 手元の ファイルと 同じ バイト・無い キーは null・Blob の URL を トークンなしで 開くと 403（非公開）。
 - tsc・vitest 2,756（1 回目は ワークブック作成と 同時に 走らせて 1 件 落ちたが、もう一度で 全部 通った）・next build OK。
   - P2 の 文の `npm run worksheets` は レッスンごとの ワークシート（アップロードしない もの）なので、アップロードする 1か月ワークブックを 作る `npm run worksheets:month -- --all` を 使った。
+
+## Phase 3 - 合い言葉ゲート（2026-11-30）
+
+- `SITE_ACCESS_PASSWORD` が 入って いる ときだけ、すべての 画面・API・JS などの ファイルを 合い言葉で 守る ように した。空なら いままで どおり（middleware は 何も しない）。
+  - 画面: 合い言葉の ページ（401・「試験公開中です。合い言葉を入力してください」・JS なしで 動く フォーム・no-store・noindex）。もどり先（いまの パス）を フォームに 入れる。
+  - API: 401 の JSON（`code: "SITE_LOCKED"`）。
+  - 止めない もの: `/api/health`・`/api/line/webhook`・`/api/cron/*`（それぞれ じぶんの 認証が ある）と 合い言葉を 受けとる `/api/site-gate`。にた 名前（`/api/healthz` など）は 止める。
+- `POST /api/site-gate`（フォームでも JSON でも よい）: 合えば 署名つきの httpOnly cookie `eq_site_gate`（30日・SameSite=Lax・本番は Secure）を つけて もどり先へ 303。ちがえば 401 の 合い言葉ページ。
+  - cookie は `v1.<期限>.<HMAC-SHA256>`（鍵 = 合い言葉）。合い言葉を かえると 前の cookie は 使えない。期限切れ・書きかえ・30日より 先の 期限は 通さない。
+  - 比べ方: 両方を SHA-256 に して から 全部の バイトを 比べる（時間で ばれない）。前後の 空白は 取る。
+  - レート制限: 同じ IP から 15分に 10回（`SharedRateLimiter`・DB で 数える。DB が ないときは メモリ）。こえたら 429（合っていても）。
+  - もどり先は 同じ サイトの パスだけ（`//evil.example` などは `/`）。CSRF の Origin 確認も そのまま かかる（ちがう サイトからの POST は 403）。
+  - 合い言葉は ログ・答え・HTML に 出さない。
+- 決定: middleware は Edge で 動くので、署名の 確認は Web Crypto だけで 書いた（`src/lib/siteGate.ts`）。DB で 数える レート制限は Node の `/api/site-gate` の ほうで する。middleware の matcher を `/api/:path*` から `/:path*` に した（JS の ファイルにも レッスンの データが 入るので それも 守る）。
+- `/api/health` に `gate: { enabled }` を 追加（合い言葉そのものは 出さない）。`.env.example`・`docs/run5/DEPLOY.md` の 環境変数の 表を 更新。
+- テスト `tests/site-gate.test.ts`（19 件）。tsc・vitest 2,775・next build OK。
+- 手元の 本番ビルド（`next start`・DB は つながらない ダミー・ダミーの 合い言葉）でも 確認: cookie なしで 画面 401・API 401・JS 401、health と cron は 通る、ちがう 合い言葉 401、ちがう サイトからの POST 403、正しい 合い言葉で 303＋cookie（Path・Expires・Secure・HttpOnly・SameSite）、その cookie で 画面・API 200。
+  - この PC では 環境変数を コマンドの 前に 書けないので、`.env.production.local` に 一時的に ダミーの 行を 足して、おわったら もとの ファイルに もどした（ローカルの 5432 の DB には つないで いない）。
+- Vercel に 本物の 合い言葉を 入れるのは P4。

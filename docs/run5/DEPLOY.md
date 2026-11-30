@@ -197,6 +197,7 @@ npm run worksheets:upload
 | `CONVERSATION_MODEL` | 任意 | 空なら `claude-haiku-5-5` |
 | `MIGRATE_ON_BUILD` | 任意 | 空のままでよい（本番デプロイのときだけ マイグレーション） |
 | `SEED_DEMO_PARENT` | **入れない** | 本番では空（既知のパスワードのデモ保護者を作らない） |
+| `SITE_ACCESS_PASSWORD` | 試験公開のとき | 合い言葉（run13）。入れると すべての 画面・API が「試験公開中です。合い言葉を入力してください」に なる（`/api/health`・LINE の webhook・cron は のぞく）。合えば 署名つきの cookie で 30日。同じ IP から 15分に 10回まで。一般公開するときは 空に して Redeploy |
 
 `CRON_SECRET` の作り方（手元のパソコンで）:
 

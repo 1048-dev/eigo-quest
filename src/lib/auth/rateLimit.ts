@@ -206,6 +206,8 @@ export const tokenIpLimiter = new SharedRateLimiter("token-ip", 20, 15 * MIN);
 export const emailAddLimiter = new SharedRateLimiter("email-add", 5, 60 * MIN);
 /** 「この英語、へん？」（run9）: 同じ IP から 10分に 30件まで（端末の 送りなおしも ふくめる） */
 export const englishReportLimiter = new SharedRateLimiter("english-report", 30, 10 * MIN);
+/** 試験公開の 合い言葉（run13）: 同じ IP から 15分に 10回まで（合い言葉の 総当たり対策） */
+export const siteGateLimiter = new SharedRateLimiter("site-gate", 10, 15 * MIN);
 
 /**
  * レート制限のキーにする IP。x-forwarded-for の先頭 → x-real-ip → "unknown"。
@@ -220,6 +222,6 @@ export function clientIp(req: Request): string {
 
 /** テスト用: メモリの数とロックを消す（DB の分は消さない） */
 export function resetAllLimiters() {
-  for (const l of [loginLimiter, loginIpLimiter, loginEmailLimiter, registerLimiter, pinLimiter, reauthLimiter, forgotIpLimiter, forgotEmailLimiter, tokenIpLimiter, emailAddLimiter, englishReportLimiter]) l.clearMemory();
+  for (const l of [loginLimiter, loginIpLimiter, loginEmailLimiter, registerLimiter, pinLimiter, reauthLimiter, forgotIpLimiter, forgotEmailLimiter, tokenIpLimiter, emailAddLimiter, englishReportLimiter, siteGateLimiter]) l.clearMemory();
   memoryLocks.clear();
 }
