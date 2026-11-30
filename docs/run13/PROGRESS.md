@@ -121,3 +121,11 @@
   - 本番: 合い言葉 なしで 401（ゲート 有効）。`/api/health`: ok・DB つながる・storage vercel-blob（persistent）・cron 設定あり・gate 有効・メール（outbox・送れない）／LINE（すべて false）は 未設定で 予定どおり。
   - ひみつファイルに `SITE_ACCESS_PASSWORD` の 行が 1つ ある ことを 数で 確かめた（値は 読んで いない・出して いない）。`docs/run13/OWNER-TODO.md` も ある。
 - 決定: MORNING.md は かえない（なおす ところ なし）。コードの 変更も なし（tsc・vitest・build は 対象外）。
+
+## 朝の メモの 見なおし（2026-12-01・4回目）
+
+- また たのまれたので、BRIEF を 読みなおし、`docs/run13/MORNING.md` を 本番・ひみつファイル・OWNER-TODO と 照らし合わせた。
+  - `/api/health`: ok・DB つながる・storage vercel-blob（persistent）・cron 設定あり・gate 有効・メール（outbox・送れない）／LINE（すべて false）は 未設定で 予定どおり。
+  - ひみつファイルに `SITE_ACCESS_PASSWORD` の 行が 1つ ある ことを 数だけで 確かめた（値は 読んで いない・出して いない）。
+  - `docs/run13/OWNER-TODO.md`（P2 置き場所・P4 Vercel／合い言葉の かえかた）と MORNING.md の「オーナーが する こと」は 食いちがい なし。
+- 決定: MORNING.md は かえない（なおす ところ なし）。コードの 変更も なし（tsc・vitest・build は 対象外）。
