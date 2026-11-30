@@ -9,8 +9,10 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { MS_SEGMENT_GAP } from "@/lib/teacher/timing";
 import { visemeAt, type SpeechUnit, type TeacherTimeline, type Viseme } from "@/lib/teacher/timeline";
+import { waitForGate } from "@/lib/teacher/speakGate";
 
-export type PlayerPhase = "ready" | "speaking" | "pausing" | "gap" | "done";
+/** listening = run15 B: 子どもが いうのを まって いる（いえる / いえたよ！ / つぎへ まで すすまない） */
+export type PlayerPhase = "ready" | "speaking" | "pausing" | "listening" | "gap" | "done";
 
 export interface PlayerState {
   index: number;
@@ -82,6 +84,8 @@ export function useTeacherPlayer(timeline: TeacherTimeline, initial?: Partial<Pl
   const voicesRef = useRef<SpeechSynthesisVoice[]>([]);
   const mouth = useRef<MouthClock>({ text: "", msPerChar: 80, baseAt: 0, baseChar: 0, limitChar: 0, active: false, boundary: false });
   const segStart = useRef(0);
+  /** run15 B: 「いってみよう」の 門が あいた セグメント（-1 = まだ） */
+  const gateRef = useRef(-1);
 
   // 声の 一覧は あとから とどく ブラウザが ある
   useEffect(() => {
@@ -181,7 +185,12 @@ export function useTeacherPlayer(timeline: TeacherTimeline, initial?: Partial<Pl
         patch({ unit: k });
         if (!(await speakUnit(seg.units[k], run))) return;
       }
-      if (seg.pauseMs > 0) {
+      if (seg.speakTarget) {
+        // run15 B: まち時間の かわりに、子どもが いうのを まつ（タイマーで すすまない）
+        gateRef.current = -1;
+        patch({ phase: "listening", pauseLeft: 0, pauseTotal: 0 });
+        if (!(await waitForGate(() => gateRef.current === i, () => run.cancelled))) return;
+      } else if (seg.pauseMs > 0) {
         patch({ phase: "pausing", pauseLeft: seg.pauseMs, pauseTotal: seg.pauseMs });
         if (!(await wait(seg.pauseMs, run, (left) => patch({ pauseLeft: left })))) return;
       }
@@ -227,6 +236,8 @@ export function useTeacherPlayer(timeline: TeacherTimeline, initial?: Partial<Pl
       if (st.current.phase === "speaking") void runFrom(st.current.index);
     },
     stop: () => { if (runRef.current) runRef.current.cancelled = true; synthOf()?.cancel(); },
+    /** run15 B: index の セグメントで 子どもが いえた / いえたよ！ / つぎへ → つぎへ すすむ */
+    speakDone: (index: number) => { if (st.current.index === index) gateRef.current = index; },
   };
 
   /** 口の 形（毎フレーム よぶ） */

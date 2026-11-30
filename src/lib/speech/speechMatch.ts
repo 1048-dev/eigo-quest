@@ -1,0 +1,184 @@
+/**
+ * run15 B: 子どもの 発話と お手本を くらべる「やさしい」判定（ブラウザに 依存しない 純粋な 関数）。
+ *
+ *  - 大文字・記号・数字（7 → seven）・ちぢめた 形（I'm → I am）を そろえる
+ *  - 同じ 音の ことば（to / two / too、hi / high …）は 同じと みなす
+ *  - 1 語ごとに 文字の 近さ（レーベンシュタイン）と 音の 近さ（日本語話者に 多い l/r・b/v・th/s を 同じに した 音の かぎ）で くらべる
+ *  - 文は じゅんばんに ならべて どれだけ いえたか（a / the / is などの 小さな ことばは かるく 数える）
+ *  - 「hell oh」→「hello」の ように 認識が ことばを わけて しまった ときの ため、空白を ぬいた 全体でも くらべる
+ * ネットが なくても うごく（tests/speech-match.test.ts）。
+ */
+
+const FILLERS = new Set(["um", "uh", "er", "erm", "ah", "hmm", "mm", "uhm"]);
+
+const CONTRACTIONS: Record<string, string> = {
+  "i'm": "i am", "you're": "you are", "we're": "we are", "they're": "they are",
+  "it's": "it is", "that's": "that is", "what's": "what is", "where's": "where is", "who's": "who is", "how's": "how is", "there's": "there is",
+  "he's": "he is", "she's": "she is", "let's": "let us",
+  "don't": "do not", "doesn't": "does not", "didn't": "did not", "can't": "can not", "cannot": "can not", "won't": "will not",
+  "isn't": "is not", "aren't": "are not", "wasn't": "was not", "weren't": "were not", "haven't": "have not", "hasn't": "has not",
+  "i'll": "i will", "you'll": "you will", "we'll": "we will", "i've": "i have", "you've": "you have", "we've": "we have", "i'd": "i would",
+  "wanna": "want to", "gonna": "going to",
+};
+
+/** 同じ 音・同じ 意味の ことば → ひとつの 形 */
+const SAME: string[][] = [
+  ["to", "two", "too"], ["for", "four"], ["one", "won"], ["eight", "ate"], ["you", "u", "ya"], ["are", "r"], ["see", "sea", "c"],
+  ["i", "eye"], ["bye", "by", "buy"], ["hi", "high"], ["no", "know"], ["right", "write"], ["blue", "blew"], ["here", "hear"],
+  ["there", "their"], ["meet", "meat"], ["week", "weak"], ["sun", "son"], ["night", "knight"], ["oh", "o"], ["yes", "yeah", "yep", "yup"],
+  ["okay", "ok"], ["mom", "mum", "mommy", "mummy"], ["color", "colour"], ["hello", "hallo", "hullo"], ["mister", "mr"], ["miss", "ms", "mrs"],
+  ["grey", "gray"], ["dad", "daddy"],
+];
+const CANON = new Map<string, string>();
+for (const g of SAME) for (const w of g) if (!CANON.has(w)) CANON.set(w, g[0]);
+
+/** 小さな ことば（いえなくても 大きく へらさない） */
+const LIGHT = new Set(["a", "an", "the", "is", "am", "are", "to", "of", "and", "i", "you", "it", "in", "on", "at", "do", "does", "be", "my", "your", "this", "that", "us", "can", "not"]);
+const LIGHT_WEIGHT = 0.4;
+
+const ONES = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen"];
+const TENS = ["", "", "twenty", "thirty", "forty", "fifty", "sixty", "seventy", "eighty", "ninety"];
+
+/** 0〜999 の 数を 英語の ことばに（それ より 大きい 数は そのまま） */
+export function numberWords(n: number): string {
+  if (!Number.isInteger(n) || n < 0 || n > 999) return String(n);
+  if (n < 20) return ONES[n];
+  if (n < 100) return `${TENS[Math.floor(n / 10)]}${n % 10 ? ` ${ONES[n % 10]}` : ""}`;
+  return `${ONES[Math.floor(n / 100)]} hundred${n % 100 ? ` ${numberWords(n % 100)}` : ""}`;
+}
+
+/** くらべる ための ことばの ならび */
+export function speechWords(s: string): string[] {
+  const base = s
+    .toLowerCase()
+    .replace(/[’‘`]/g, "'")
+    .replace(/\d+/g, (d) => ` ${numberWords(Number(d))} `)
+    .replace(/[^a-z' ]+/g, " ");
+  const out: string[] = [];
+  for (const raw of base.split(/\s+/)) {
+    const w = raw.replace(/^'+|'+$/g, "");
+    if (!w || FILLERS.has(w)) continue;
+    const expanded = CONTRACTIONS[w] ?? w;
+    for (const p of expanded.split(" ")) {
+      const q = p.replace(/'s$/, "").replace(/'/g, "");
+      if (q) out.push(CANON.get(q) ?? q);
+    }
+  }
+  return out;
+}
+
+/** レーベンシュタイン距離 */
+export function editDistance(a: string, b: string): number {
+  if (a === b) return 0;
+  if (!a.length) return b.length;
+  if (!b.length) return a.length;
+  let prev = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) {
+    const cur = [i];
+    for (let j = 1; j <= b.length; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    prev = cur;
+  }
+  return prev[b.length];
+}
+
+const ratio = (a: string, b: string) => (a.length || b.length ? 1 - editDistance(a, b) / Math.max(a.length, b.length) : 1);
+
+/**
+ * 音の かぎ（日本語を 話す 子どもに 多い ちがいを 同じに する）:
+ * l/r・b/v・th/s/sh・f/ph・c/k/q は 同じ、母音は さいしょ 以外 けす、同じ 字の つづきは 1 つ に。
+ */
+export function soundKey(word: string): string {
+  let s = word.toLowerCase().replace(/[^a-z]/g, "");
+  if (!s) return "";
+  s = s.replace(/^kn/, "n").replace(/^wr/, "r").replace(/^wh/, "w").replace(/^ps/, "s");
+  s = s.replace(/gh/g, "").replace(/ph/g, "f").replace(/tch/g, "c").replace(/ch/g, "c").replace(/sh/g, "s").replace(/th/g, "s").replace(/ck/g, "k");
+  s = s.replace(/c(?=[eiy])/g, "s").replace(/c/g, "k").replace(/q/g, "k").replace(/x/g, "ks").replace(/z/g, "s").replace(/v/g, "b").replace(/r/g, "l").replace(/dg/g, "j");
+  if (s.length > 2) s = s.replace(/e$/, "");
+  const first = /[aeiou]/.test(s[0]) ? "a" : s[0];
+  const rest = s.slice(1).replace(/[aeiouyhw]/g, "");
+  return (first + rest).replace(/(.)\1+/g, "$1");
+}
+
+/** 1 語の 近さ（0〜1） */
+export function wordSimilarity(a: string, b: string): number {
+  if (a === b) return 1;
+  const r = ratio(a, b);
+  const ka = soundKey(a);
+  const kb = soundKey(b);
+  if (ka && ka === kb) return Math.max(r, 0.85);
+  return Math.max(r, 0.85 * ratio(ka, kb) * (Math.min(ka.length, kb.length) >= 2 ? 1 : 0.8));
+}
+
+/** この 近さ 以上なら その ことばは「いえた」 */
+export const WORD_OK = 0.7;
+
+export interface SpeechMatch {
+  /** いえたと みなすか */
+  ok: boolean;
+  /** 0〜1 */
+  score: number;
+  /** いちばん 近かった 認識の 文 */
+  heard: string;
+  /** お手本の ことばごとに いえたか */
+  words: { word: string; ok: boolean }[];
+}
+
+/** お手本の ことばの ならびに いくつ あうか（じゅんばんを まもる。重みつき） */
+function align(target: string[], heard: string[]): { covered: number; ok: boolean[] } {
+  const n = target.length;
+  const m = heard.length;
+  const w = target.map((t) => (LIGHT.has(t) ? LIGHT_WEIGHT : 1));
+  // dp[i][j] = target[0..i) と heard[0..j) で とれる いちばん 大きな 重み
+  const dp: number[][] = Array.from({ length: n + 1 }, () => new Array(m + 1).fill(0));
+  const sim: number[][] = Array.from({ length: n }, (_, i) => heard.map((h) => wordSimilarity(target[i], h)));
+  for (let i = 1; i <= n; i++) {
+    for (let j = 1; j <= m; j++) {
+      const s = sim[i - 1][j - 1];
+      dp[i][j] = Math.max(dp[i - 1][j], dp[i][j - 1], s >= WORD_OK ? dp[i - 1][j - 1] + w[i - 1] : 0);
+    }
+  }
+  // どの ことばが あったか もどって しらべる
+  const ok = new Array(n).fill(false);
+  let i = n;
+  let j = m;
+  while (i > 0 && j > 0) {
+    if (dp[i][j] === dp[i - 1][j]) i--;
+    else if (dp[i][j] === dp[i][j - 1]) j--;
+    else { ok[i - 1] = true; i--; j--; }
+  }
+  const total = w.reduce((a, b) => a + b, 0);
+  return { covered: total > 0 ? dp[n][m] / total : 1, ok };
+}
+
+/** ことばの 数ごとの「いえた」の さかいめ */
+export function coverageNeeded(targetWords: number): number {
+  if (targetWords <= 1) return 1;
+  if (targetWords <= 3) return 0.66;
+  return 0.6;
+}
+
+/** 1 つの 認識の 文と くらべる */
+export function matchOne(target: string, transcript: string): SpeechMatch {
+  const t = speechWords(target);
+  const h = speechWords(transcript);
+  if (t.length === 0) return { ok: true, score: 1, heard: transcript, words: [] };
+  if (h.length === 0) return { ok: false, score: 0, heard: transcript, words: t.map((word) => ({ word, ok: false })) };
+  const { covered, ok } = align(t, h);
+  // 認識が ことばを わけた / つなげた とき（hell oh ↔ hello、good bye ↔ goodbye）
+  const joined = ratio(t.join(""), h.join(""));
+  const joinedOk = joined >= 0.8 && Math.abs(t.join("").length - h.join("").length) <= Math.max(2, t.join("").length * 0.3);
+  const pass = covered >= coverageNeeded(t.length) - 1e-9 || joinedOk;
+  const score = Math.round(Math.min(1, Math.max(covered, joinedOk ? joined : 0)) * 100) / 100;
+  return { ok: pass, score, heard: transcript, words: t.map((word, i) => ({ word, ok: ok[i] || joinedOk })) };
+}
+
+/** いくつかの 認識の 候補（ほかの 候補・とちゅうの 結果）の うち いちばん よい もの */
+export function matchSpeech(target: string, transcripts: readonly string[]): SpeechMatch {
+  let best: SpeechMatch | null = null;
+  for (const tr of transcripts) {
+    if (!tr || !tr.trim()) continue;
+    const m = matchOne(target, tr);
+    if (!best || (m.ok && !best.ok) || (m.ok === best.ok && m.score > best.score)) best = m;
+  }
+  return best ?? { ok: false, score: 0, heard: "", words: speechWords(target).map((word) => ({ word, ok: false })) };
+}

@@ -16,7 +16,9 @@ import {
   type ConversationCharacter, type ConversationTurn,
 } from "@/lib/conversation/engine";
 import { speak } from "@/lib/speech/tts";
-import { isSpeechRecognitionSupported, listenOnce, type Listening } from "@/lib/speech/recognition";
+import { isSpeechRecognitionSupported, listenForTarget } from "@/lib/speech/recognition";
+import { matchSpeech } from "@/lib/speech/speechMatch";
+import { MAX_SPEAK_TRIES } from "@/lib/speech/speakCheck";
 import { StandingFigure } from "@/components/characters/StandingArt";
 import { COIN_RULES } from "@/lib/domain/config";
 
@@ -87,12 +89,16 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
   const [stars, setStars] = useState(initial?.stars ?? 0);
   const [micOk, setMicOk] = useState(initial?.micOk ?? false);
   const [heardNothing, setHeardNothing] = useState(initial?.heardNothing ?? false);
-  const listenRef = useRef<Listening | null>(null);
+  const [interim, setInterim] = useState("");
+  const [micTries, setMicTries] = useState(0);
+  const [micIssue, setMicIssue] = useState<"denied" | "unavailable" | null>(null);
+  const listenRef = useRef<{ stop: () => void } | null>(null);
   const endRef = useRef<HTMLDivElement | null>(null);
+  const alive = useRef(true);
 
   useEffect(() => { setMicOk(isSpeechRecognitionSupported()); }, []);
   useEffect(() => { endRef.current?.scrollIntoView?.({ behavior: "smooth", block: "nearest" }); }, [bubbles.length]);
-  useEffect(() => () => { listenRef.current?.stop(); window.speechSynthesis?.cancel(); }, []);
+  useEffect(() => { alive.current = true; return () => { alive.current = false; listenRef.current?.stop(); window.speechSynthesis?.cancel(); }; }, []);
 
   const say = async (en: string) => {
     setTalking(true);
@@ -132,17 +138,48 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
     void say(reply.replyEn);
   };
 
-  const mic = async () => {
-    if (listening || busy || done) return;
+  /**
+   * run15 B: 🎤 で きく（とちゅうの 結果あり）。こたえの 候補に 近ければ その 文で おくる（目標表現を まちがいなく 数える）。
+   * きこえない → あいてが お手本を いって もういちど きく。3 回 きこえなければ「ことばを タップしてね」（かってに すすまない）。
+   */
+  const mic = async (tryNo = 1) => {
+    if (busy || done) return;
+    if (tryNo === 1 && listening) return;
     window.speechSynthesis?.cancel();
     setListening(true);
-    const l = listenOnce();
+    setHeardNothing(false);
+    setInterim("");
+    const opts = suggestions;
+    const l = listenForTarget(opts[0] ?? "", (_t, ts) => {
+      let best = { ok: false, score: 0, heard: ts[0] ?? "" };
+      for (const sug of opts) {
+        const m = matchSpeech(sug, ts);
+        if (m.ok && (!best.ok || m.score > best.score)) best = { ok: true, score: m.score, heard: sug };
+      }
+      return best;
+    }, { timeoutMs: 8000, onInterim: setInterim });
     listenRef.current = l;
-    const heard = await l.result;
+    const o = await l.result;
     listenRef.current = null;
+    if (!alive.current) return;
     setListening(false);
-    if (heard) void send(heard);
-    else setHeardNothing(true);
+    setInterim("");
+    if (o.kind === "heard" && o.transcript) { setMicTries(0); void send(o.transcript); return; }
+    if (o.kind === "denied" || o.kind === "unavailable") {
+      setMicOk(false);
+      setMicIssue(o.kind);
+      return;
+    }
+    // きこえなかった
+    setMicTries(tryNo);
+    setHeardNothing(true);
+    if (tryNo < MAX_SPEAK_TRIES && opts[0]) {
+      setTalking(true);
+      await speak(opts[0], 0.95);
+      if (!alive.current) return;
+      setTalking(false);
+      void mic(tryNo + 1);
+    }
   };
 
   const finish = () => {
@@ -205,7 +242,20 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
               {listening ? "🎤 きいてるよ… はなしてね" : "🎤 おして えいごで はなす"}
             </button>
           )}
-          {heardNothing && <p className="text-center text-sm font-bold text-[var(--ink-2)]">うまく きこえなかったよ。もういちど はなすか、したの ことばを タップしてね。</p>}
+          {listening && interim && <p className="text-center text-sm text-[var(--ink-2)]" lang="en">“{interim}”</p>}
+          {heardNothing && !listening && (
+            <p className="text-center text-sm font-bold text-[var(--ink-2)]">
+              {micTries >= MAX_SPEAK_TRIES ? "だいじょうぶ！ したの ことばを タップしても いいよ。" : "うまく きこえなかったよ。もういちど はなすか、したの ことばを タップしてね。"}
+            </p>
+          )}
+          {heardNothing && listening && micTries > 0 && <p className="text-center text-xs font-bold text-[var(--ink-2)]">👂 {name}の まねを して いってみよう（{micTries + 1} / {MAX_SPEAK_TRIES}）</p>}
+          {micIssue && (
+            <p className="rounded-lg bg-[var(--surface)] p-2 text-center text-xs text-[var(--ink-2)]">
+              {micIssue === "denied"
+                ? "🎤 マイクが つかえない みたい。おうちの ひとと ブラウザの せっていで マイクを「ゆるす」に してね。いまは ことばを タップしても おはなし できるよ。"
+                : "🎤 いまは マイクで きけないよ。ことばを タップするか、キーボードで いれてね。"}
+            </p>
+          )}
           {suggestions.length > 0 && (
             <div>
               <p className="text-xs font-bold text-[var(--ink-2)]">こんなふうに いえるよ（タップ）</p>

@@ -8,7 +8,9 @@ import { audioKeyOf, toPublic, type Question } from "@/lib/curriculum/questions"
 import { focusExampleWord, focusLabel } from "@/lib/curriculum/phonicsButtons";
 import type { AnswerLog } from "@/lib/services/progressService";
 import { playItemAudio, speak } from "@/lib/speech/tts";
-import { QuestionView, SpeakButton, type AnswerEvent } from "@/components/test/QuestionView";
+import { QuestionView, type AnswerEvent } from "@/components/test/QuestionView";
+import { SpeakCheck } from "@/components/speech/SpeakCheck";
+import { speakLog } from "@/lib/speech/speakCheck";
 import { apiPost, isUnreachable } from "@/lib/api/client";
 import { gradeLocally } from "@/lib/grading/localGrader";
 import dynamic from "next/dynamic";
@@ -36,9 +38,9 @@ const ClassroomLoading = () => <div className="card p-6 text-center text-sm font
 const VirtualClassroom = dynamic(() => loadClassroom().then((m) => m.VirtualClassroom), { ssr: false, loading: ClassroomLoading });
 const TeacherVideoPlayer = dynamic(() => loadClassroom().then((m) => m.TeacherVideoPlayer), { ssr: false, loading: ClassroomLoading });
 
-export function TeacherVideo({ lesson, partner, videoUrl, teacherName, onDone }: { lesson: TimelineLesson; partner?: string; videoUrl?: string; teacherName: string; onDone: Done }) {
+export function TeacherVideo({ lesson, partner, videoUrl, teacherName, items, onDone }: { lesson: TimelineLesson; partner?: string; videoUrl?: string; teacherName: string; items?: LearningItemDef[]; onDone: Done }) {
   if (videoUrl) return <TeacherVideoPlayer videoUrl={videoUrl} teacherName={teacherName} onDone={() => onDone()} />;
-  return <VirtualClassroom lesson={lesson} partner={partner} teacherName={teacherName} onDone={() => onDone()} />;
+  return <VirtualClassroom lesson={lesson} partner={partner} teacherName={teacherName} items={items} onDone={(logs) => onDone(logs)} />;
 }
 
 // ---------------------------------------------------------------------------
@@ -198,17 +200,31 @@ export function localGrade(expected: string, answer: string): { verdict: "PASS" 
 // ---------------------------------------------------------------------------
 // 6. 発音チェック（マイク → 音声認識 → リアルタイム採点）
 // ---------------------------------------------------------------------------
-export function Pronunciation({ items, onDone, initial }: { items: LearningItemDef[]; onDone: Done; initial?: { index?: number } }) {
+/**
+ * run15 B: いえる（または 3 回 ためして「つぎへ」・マイクが ない ときは「いえたよ！」）まで「つぎの ことば」は 出ない。
+ * ことばが 出たら まず お手本を きく（字が よめなくても まねできる）。
+ */
+export function Pronunciation({ items, onDone, initial }: { items: LearningItemDef[]; onDone: Done; initial?: { index?: number; finished?: boolean } }) {
   const [logs, setLogs] = useState<AnswerLog[]>([]);
   const [i, setI] = useState(initial?.index ?? 0);
+  const [finished, setFinished] = useState(initial?.finished ?? false);
   const it = items[i];
+  useEffect(() => {
+    const card = items[i];
+    if (!card) return;
+    const t = setTimeout(() => void playItemAudio(audioKeyOf(card.id), card.text), 250);
+    return () => clearTimeout(t);
+  }, [i, items]);
   if (!it) return <div className="card p-6 text-center"><p className="text-5xl">🎤✨</p><NextBtn onClick={() => onDone(logs)} /></div>;
   return (
     <div className="card p-6 text-center">
       <p className="text-5xl">{it.emoji}</p>
-      <p className="mt-2 text-4xl font-black">{it.text}</p>
-      <SpeakButton key={it.id} target={it.text} itemId={audioKeyOf(it.id)} onDone={(r) => setLogs((l) => [...l, { itemId: it.id, skill: "SPEAKING", questionType: "speak", correct: r.score >= 0.7, score: r.score, answer: r.transcript }])} />
-      <NextBtn label="つぎの ことば ▶" onClick={() => setI(i + 1)} />
+      <p className="mt-2 text-4xl font-black" lang="en">{it.text}</p>
+      <div className="mt-4">
+        <SpeakCheck key={it.id} target={it.text} model={() => playItemAudio(audioKeyOf(it.id), it.text)}
+          onFinish={(r) => { setLogs((l) => [...l, speakLog(it.id, r)]); setFinished(true); }} />
+      </div>
+      {finished && <NextBtn label="つぎの ことば ▶" onClick={() => { setFinished(false); setI(i + 1); }} />}
     </div>
   );
 }

@@ -112,7 +112,7 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
         </ol>
       </header>
 
-      {s.kind === "teacher_video" && <TeacherVideo lesson={lesson} partner={steps.find((x) => x.kind === "conversation")?.character} videoUrl={s.videoUrl} teacherName={teacher.nameJa} onDone={next} />}
+      {s.kind === "teacher_video" && <TeacherVideo lesson={lesson} partner={steps.find((x) => x.kind === "conversation")?.character} videoUrl={s.videoUrl} teacherName={teacher.nameJa} items={items} onDone={next} />}
       {s.kind === "flashcards" && <Flashcards items={byIds(s.itemIds)} onDone={next} />}
       {s.kind === "tpr" && <TprDrill items={byIds(s.itemIds)} actions={Object.fromEntries(lesson.tpr.map((t) => [t.en, t.action]))} onDone={next} />}
       {s.kind === "phonics" && <Phonics focus={s.focus} words={s.words} tipJa={s.tipJa} examples={s.examples} spoken={s.spoken} onDone={next} />}

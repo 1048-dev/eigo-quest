@@ -44,6 +44,7 @@ import { LessonPlayer, STEP_LABEL, type LoadedLesson } from "../../src/component
 import { Flashcards, Phonics, Pronunciation, QuizRun, SchoolExpressions, SpeedListening, TeacherVideo, TprDrill } from "../../src/components/lesson/LessonSteps";
 import { ConversationStep, type Bubble, type ConversationInitial, type ConversationVariant } from "../../src/components/lesson/ConversationStep";
 import { TeacherVideoPlayer, VirtualClassroom } from "../../src/components/teacher/VirtualClassroom";
+import { SpeakCheck } from "../../src/components/speech/SpeakCheck";
 import { RecapPlayer } from "../../src/components/recap/RecapPlayer";
 import { QuestionView, SpeakButton } from "../../src/components/test/QuestionView";
 import { TestRunner, type Session } from "../../src/components/test/TestRunner";
@@ -265,6 +266,13 @@ export function lessonCases(lessonNo: number): LessonCases {
         }
       });
       push({ where: `${at} おわり`, el: <Pronunciation items={its} onDone={noop} initial={{ index: its.length }} />, expect: ["つぎへ"] });
+      // run15 B: いえるまで すすまない（いえた / もういちど / 3 回 だめ / マイク なし）
+      const t0 = its[0]?.text ?? "Hello";
+      push({ where: `${at} いえた`, el: <SpeakCheck target={t0} model={async () => {}} onFinish={noop} initial={{ phase: "praise", tries: 1, heard: t0 }} />, expect: ["⭐⭐⭐", "じょうずに いえたね", t0] });
+      push({ where: `${at} もういちど`, el: <SpeakCheck target={t0} model={async () => {}} onFinish={noop} initial={{ phase: "retry", tries: 1, heard: "zzz" }} />, expect: ["もういちど きいてね", "1 / 3 かいめ", "zzz"] });
+      push({ where: `${at} 3かい だめ`, el: <SpeakCheck target={t0} model={async () => {}} onFinish={noop} initial={{ phase: "gaveUp", tries: 3 }} />, expect: ["よく がんばったね", "もういちど", "つぎへ ▶"] });
+      push({ where: `${at} マイク なし（いえたよ）`, el: <SpeakCheck target={t0} model={async () => {}} onFinish={noop} initial={{ phase: "manual", micIssue: "unavailable" }} />, expect: ["いえたよ！", "もういちど きく"] });
+      push({ where: `${at} いえた あと`, el: <Pronunciation items={its} onDone={noop} initial={{ index: 0, finished: true }} />, expect: ["つぎの ことば ▶"] });
       push({ where: `${at} マイク なし`, el: <SpeakButton target={its[0]?.text ?? "Hello"} itemId="x" onDone={noop} initial={{ state: "unsupported" }} />, expect: ["マイク判定に対応していません"] });
     } else if (s.kind === "quiz") {
       s.questions.forEach((q, i) => {
@@ -304,7 +312,9 @@ function teacherCases(L: string, data: LoadedLesson, partner: string | undefined
     const exp = [...board, s.subtitleEn, s.subtitleJa, `${s.index + 1} / ${n}`, KIND_LABEL_JA[s.kind]];
     out.push({ where: `${at} 話す`, el: <VirtualClassroom {...base} initial={{ phase: "speaking", index: s.index, unit: 0 }} />, expect: exp });
     if (s.units.length > 1) out.push({ where: `${at} 話す（さいごの 文）`, el: <VirtualClassroom {...base} initial={{ phase: "speaking", index: s.index, unit: s.units.length - 1 }} />, expect: [s.subtitleEn, s.subtitleJa] });
-    if (s.pauseMs > 0) out.push({ where: `${at} まつ`, el: <VirtualClassroom {...base} initial={{ phase: "pausing", index: s.index, pauseLeft: s.pauseMs / 2, pauseTotal: s.pauseMs }} />, expect: [pausePrompt(s.kind), String(Math.ceil(s.pauseMs / 2 / 1000))] });
+    // run15 B: 「いってみよう」は マイクで きく（まち時間の カウントダウンは 出ない）
+    if (s.speakTarget) out.push({ where: `${at} きく`, el: <VirtualClassroom {...base} initial={{ phase: "listening", index: s.index }} />, expect: ["きいてるよ… いってみて！", ...(s.focus ? [s.focus.en] : [])] });
+    else if (s.pauseMs > 0) out.push({ where: `${at} まつ`, el: <VirtualClassroom {...base} initial={{ phase: "pausing", index: s.index, pauseLeft: s.pauseMs / 2, pauseTotal: s.pauseMs }} />, expect: [pausePrompt(s.kind), String(Math.ceil(s.pauseMs / 2 / 1000))] });
     out.push({ where: `${at} きりかえ`, el: <VirtualClassroom {...base} initial={{ phase: "gap", index: s.index }} />, expect: s.focus ? [s.focus.en] : [s.slide.title] });
   }
   const s0 = tl.segments[0];

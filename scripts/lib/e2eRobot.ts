@@ -213,7 +213,8 @@ export async function playLesson(page: Page, lessonNo: number, kinds: string[], 
       await btn(page, "つぎへ ▶").click();
       detail = `書きとり ${n}`;
     } else if (kind === "pronunciation") {
-      await btn(page, "つぎの ことば ▶").or(page.getByText("🎤✨")).first().waitFor({ timeout: T });
+      // run15 B: 「つぎの ことば」は いえた あとに だけ 出る（それまでは 「いってみよう」の 部品）
+      await page.getByTestId("speak-check").or(page.getByText("🎤✨")).first().waitFor({ timeout: T });
       let n = 0;
       for (; n < 30; n++) {
         // ふつうの ビルド（oracle）: 画面の 大きな 字（Pronunciation の p.text-4xl）が いう ことば

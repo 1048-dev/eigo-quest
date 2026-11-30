@@ -13,6 +13,11 @@ import { EmmaAnimated, type EmmaGesture } from "./EmmaAnimated";
 import { useTeacherPlayer, type PlayerState } from "./useTeacherPlayer";
 import { ReportEnglishButton } from "@/components/common/ReportEnglishButton";
 import { speakItem } from "@/lib/speech/tts";
+import { SpeakCheck } from "@/components/speech/SpeakCheck";
+import { speakLog, type SpeakState } from "@/lib/speech/speakCheck";
+import { normKey } from "@/lib/teacher/listenFirst";
+import type { LearningItemDef } from "@/lib/domain/types";
+import type { AnswerLog } from "@/lib/services/progressService";
 
 const KIND_COLOR: Record<TeacherSegmentKind, string> = {
   greet: "#f2c14e", goal: "#ff9f43", words: "#4fc3f7", expressions: "#7e8cff", phonics: "#c77dff",
@@ -27,7 +32,7 @@ function gestureFor(seg: TimelineSegment | undefined, s: PlayerState): EmmaGestu
   if (!seg || s.phase === "ready") return "rest";
   if (s.phase === "done") return s.segElapsed < 2500 ? "clap" : "rest";
   if (s.paused) return "rest";
-  if (s.phase === "pausing") return seg.kind === "tpr" ? "mime" : seg.kind === "check" ? "think" : "open_hands";
+  if (s.phase === "pausing" || s.phase === "listening") return seg.kind === "tpr" ? "mime" : seg.kind === "check" ? "think" : "open_hands";
   if (s.phase === "gap") return "talk";
   const g = seg.gesture;
   // 手を ふる・はくしゅ などは さいしょの 3.5 秒だけ。そのあとは 話す ときの 手に もどす
@@ -53,7 +58,27 @@ function WordButton({ text, emoji, size, on, onSay, testId }: { text: string; em
   );
 }
 
-function Board({ seg, state, onStart, total, mic, onSay }: { seg?: TimelineSegment; state: PlayerState; onStart: () => void; total: number; mic: MicApi; onSay: SayFn }) {
+/** run15 B: 黒板の 上の「いってみよう」（マイクで きいて たしかめる。一時停止中は きかない） */
+function ListenPanel({ seg, state, speak, compact }: { seg: TimelineSegment; state: PlayerState; speak: SpeakApi; compact?: boolean }) {
+  if (!seg.speakTarget) return null;
+  const box = compact
+    ? "ring-pop absolute inset-x-2 bottom-2 rounded-xl bg-[#0f2a20]/90 px-3 py-2 backdrop-blur-[2px]"
+    : "ring-pop absolute inset-0 flex flex-col items-center justify-center rounded-xl bg-[#0f2a20]/85 p-3 backdrop-blur-[2px]";
+  return (
+    <div className={box} data-testid="teacher-listen">
+      {state.paused
+        ? <p className="font-chalk text-center text-lg font-black text-[#ffe066]">⏸ ていし ちゅう（▶ で つづき）</p>
+        : <SpeakCheck key={seg.index} target={seg.speakTarget} autoStart tone="dark" muted={state.muted} model={() => speak.model(seg.speakTarget!)} onFinish={(r) => speak.finish(seg, r)} />}
+    </div>
+  );
+}
+
+interface SpeakApi {
+  model: (text: string) => Promise<void>;
+  finish: (seg: TimelineSegment, r: SpeakState) => void;
+}
+
+function Board({ seg, state, onStart, total, mic, onSay, speak }: { seg?: TimelineSegment; state: PlayerState; onStart: () => void; total: number; mic: MicApi; onSay: SayFn; speak: SpeakApi }) {
   const unitText = seg?.units[state.unit]?.text.toLowerCase() ?? "";
   if (state.phase === "ready" || !seg) {
     return (
@@ -95,6 +120,7 @@ function Board({ seg, state, onStart, total, mic, onSay }: { seg?: TimelineSegme
           )}
         </div>
         {state.phase === "pausing" && <Countdown key={seg.index} left={state.pauseLeft} total={state.pauseTotal} prompt={pausePrompt(seg.kind)} mic={mic} compact />}
+        {state.phase === "listening" && <ListenPanel seg={seg} state={state} speak={speak} compact />}
       </div>
     );
   }
@@ -116,6 +142,7 @@ function Board({ seg, state, onStart, total, mic, onSay }: { seg?: TimelineSegme
         </div>
       </div>
       {state.phase === "pausing" && <Countdown key={seg.index} left={state.pauseLeft} total={state.pauseTotal} prompt={pausePrompt(seg.kind)} mic={mic} />}
+      {state.phase === "listening" && <ListenPanel seg={seg} state={state} speak={speak} />}
     </div>
   );
 }
@@ -231,12 +258,27 @@ function Timeline({ tl, state, rate, onJump }: { tl: TeacherTimeline; state: Pla
 }
 
 /** initial: はじめの 状態（npm run check:render が とちゅうの 画面を サーバーで 描くため。ふだんは わたさない） */
-export function VirtualClassroom({ lesson, partner, teacherName, onDone, initial }: {
-  lesson: TimelineLesson; partner?: string; teacherName: string; onDone: () => void;
+export function VirtualClassroom({ lesson, partner, teacherName, onDone, items, initial }: {
+  lesson: TimelineLesson; partner?: string; teacherName: string;
+  /** logs = run15 B: 「いってみよう」の 結果（ためした 回数・いえたか。習熟度に つかう） */
+  onDone: (logs?: AnswerLog[]) => void;
+  /** レッスンの 項目（「いってみよう」の 結果を 項目の ID で きろくする。なければ きろく しない） */
+  items?: LearningItemDef[];
   initial?: Partial<PlayerState> & { sub?: SubMode };
 }) {
   const timeline = useMemo(() => buildTeacherTimeline(lesson, { partner }), [lesson, partner]);
   const { state, controls, getViseme } = useTeacherPlayer(timeline, initial);
+  // run15 B: 「いってみよう」の 結果（1 項目 1 つ。さいしょの 結果を のこす）
+  const speakLogs = useRef(new Map<string, AnswerLog>());
+  const speak: SpeakApi = {
+    model: (text) => (state.muted ? Promise.resolve() : speakItem(text, state.rate)),
+    finish: (s, r) => {
+      const en = s.focus?.en ?? (s.slide.items.length === 1 ? s.slide.items[0] : s.speakTarget ?? "");
+      const item = items?.find((it) => normKey(it.text) === normKey(en));
+      if (item && !speakLogs.current.has(item.id)) speakLogs.current.set(item.id, speakLog(item.id, r));
+      controls.speakDone(s.index);
+    },
+  };
   const [sub, setSub] = useState<SubMode>(initial?.sub ?? "both");
   const mic = useMicMeter();
   const seg = timeline.segments[state.index];
@@ -267,7 +309,7 @@ export function VirtualClassroom({ lesson, partner, teacherName, onDone, initial
         {/* 黒板 */}
         <div className="p-2 sm:p-3">
           <div className="h-full min-h-[180px] rounded-2xl border-[6px] border-[#8a5a2b] bg-[radial-gradient(130%_100%_at_50%_0%,#2f5a48_0%,#1d3d31_60%,#15302a_100%)] shadow-[inset_0_0_24px_rgba(0,0,0,.45)]">
-            <Board seg={seg} state={state} onStart={controls.start} total={timeline.totalMs} mic={mic} onSay={sayItem} />
+            <Board seg={seg} state={state} onStart={controls.start} total={timeline.totalMs} mic={mic} onSay={sayItem} speak={speak} />
           </div>
         </div>
       </div>
@@ -302,7 +344,7 @@ export function VirtualClassroom({ lesson, partner, teacherName, onDone, initial
         {mic.error && <p className="text-center text-xs font-bold text-[var(--ink-2)]">{mic.error}</p>}
         {started && state.silentMode && !state.muted && <p className="text-center text-xs text-[var(--ink-2)]">🔇 こえが でない ときは じまくで すすむよ</p>}
         <p className="text-center text-xs font-bold text-[var(--ink-2)]">{started && seg ? `${state.index + 1} / ${timeline.segments.length}　${KIND_LABEL_JA[seg.kind]}` : `${timeline.segments.length} パート`}</p>
-        <button type="button" className={`btn mt-1 w-full ${state.phase === "done" ? "btn-coin" : "btn-primary"}`} onClick={() => { controls.stop(); onDone(); }} data-testid="teacher-next">
+        <button type="button" className={`btn mt-1 w-full ${state.phase === "done" ? "btn-coin" : "btn-primary"}`} onClick={() => { controls.stop(); onDone([...speakLogs.current.values()]); }} data-testid="teacher-next">
           {state.phase === "done" ? "つぎへ ▶ れんしゅう しよう" : "つぎへ ▶"}
         </button>
       </div>

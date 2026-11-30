@@ -133,7 +133,24 @@ export function unspokenItems(seg: TeacherSegment): string[] {
   return (seg.slide?.items ?? []).filter((it) => !isSpoken(seg, it));
 }
 
-const INTRO_KINDS = new Set<TeacherSegment["kind"]>(["words", "tpr", "expressions"]);
+/**
+ * run15 B: この セグメントの あとで 子どもが いう 英語（あれば プレイヤーは マイクで きいて たしかめる まで まつ）。
+ *  - listen-first の「2 回 きく → まねする」（ことば・表現・TPR の めいれい）→ その ことば
+ *  - まち時間の ある「いってみよう」（repeat / words / expressions / phonics など。TPR の うごく 時間・クイズの かんがえる 時間は のぞく）
+ *    → 黒板の 英語（3 つ まで）。黒板に なければ みじかい 英語の 字幕
+ * 英語が ない・～ の ある 文 → undefined（いままでどおり まち時間）。
+ */
+export function speakTargetOf(seg: ListenSegment): string | undefined {
+  if (seg.focus) return isSpeakableItem(seg.focus.en) ? itemSpeech(seg.focus.en) || undefined : undefined;
+  if (!seg.pauseMs || seg.pauseMs <= 0 || seg.kind === "tpr" || seg.kind === "check") return undefined;
+  const items = (seg.slide?.items ?? []).filter(isSpeakableItem).slice(0, 3).map(itemSpeech).filter((s) => LATIN.test(s));
+  if (items.length > 0) return items.map(withStop).join(" ");
+  const sub = itemSpeech(seg.subtitleEn ?? "");
+  if (sub && LATIN.test(sub) && !/[～〜]|＿|__/.test(seg.subtitleEn ?? "") && wordCount(sub) <= 8) return sub;
+  return undefined;
+}
+
+const INTRO_KINDS =new Set<TeacherSegment["kind"]>(["words", "tpr", "expressions"]);
 /** 1 つの セグメントの 前に つける listen-first の 数の 上限（授業が ながく なりすぎない ように） */
 const MAX_INTRO_PER_SEGMENT = 3;
 /** 表現（会話の 文）を 2 回 きく のは みじかい 文だけ（ながい 文は 場面の 中で きく） */
