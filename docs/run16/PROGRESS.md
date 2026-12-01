@@ -211,3 +211,10 @@
 - ひみつファイルに ADMIN_PASSWORD・SITE_ACCESS_PASSWORD の キーが ある ことを 件数だけで 確認（値は 表示しない）。MORNING.md には キーの 名前だけ。
 - 本番: /guide は 200、/admin は 401（さきに 合い言葉の 画面）。
 - 文書だけの 変更なので tsc・vitest・build は Final-2 の 結果の まま。
+
+## Final-10. MORNING.md の 7 回目の 確認 — 2026-12-02
+
+- BRIEF.md を 読み、MORNING.md に たのまれた 中身（かわった こと・/admin と /guide の アドレス・ADMIN_PASSWORD は デスクトップの ひみつファイル・おためしの ご家庭への 文〈合い言葉は 入れず、べつに 送るよう オーナーに 指示〉）が そろって いる ことを 確認。短く まとまって いるので 中身は 変えて いない。
+- 今回は ひみつファイルを 読む 権限が なかったので 開いて いない。MORNING.md に あるのは キーの 名前だけ（値の 照合は Final-5 で すんで いる）。
+- 本番: /guide は 200、/admin は 401（さきに 合い言葉の 画面）。
+- 文書だけの 変更なので tsc・vitest・build は Final-2 の 結果の まま。
