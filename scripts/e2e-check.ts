@@ -622,7 +622,8 @@ async function parentLane(browser: Browser) {
       await A.page.goto(u, { waitUntil: "networkidle" });
       if ((await A.page.locator("body").innerText()).includes("うみ さん")) break;
     }
-    const hrefs = await A.page.locator('a[href*="/d/"]').evaluateAll((as) => as.map((a) => (a as HTMLAnchorElement).href));
+    // run16 A: レポートは /d/<token>/report（ひらいた ときに 作る）、ワークブックは しずかな ファイル /workbooks/month-NN.pdf
+    const hrefs = await A.page.locator('a[href*="/d/"], a[href*="/workbooks/"]').evaluateAll((as) => as.map((a) => (a as HTMLAnchorElement).href));
     const report = hrefs.find((h) => h.endsWith("/report"));
     if (report) {
       const r = await A.page.request.get(report);
@@ -630,7 +631,7 @@ async function parentLane(browser: Browser) {
       try { pages = (await PDFDocument.load(await r.body(), { updateMetadata: false })).getPageCount(); } catch { /* 下で 失敗 */ }
       await check(S, `レポートの PDF が ダウンロードできる（${pages} ページ）`, r.status() === 200 && r.headers()["content-type"] === "application/pdf" && pages >= 1, r.status(), A.page);
     } else await check(S, "レポートの ボタン", false, hrefs, A.page);
-    const ws = hrefs.find((h) => h.endsWith("/worksheets"));
+    const ws = hrefs.find((h) => /\/workbooks\/month-\d{2}\.pdf$/.test(h));
     if (ws) {
       const r = await A.page.request.get(ws);
       const b = await r.body();
@@ -830,17 +831,9 @@ async function main() {
     NODE_OPTIONS: `${process.env.NODE_OPTIONS ?? ""} --require ${PRELOAD}`.trim(),
     CRON_SECRET,
   };
-  if (ONLY.includes("parent")) {
-    // ワークブック No.1 の PDF（git には 入れない）が なければ python で 作る
-    const ws = path.join(ROOT, "worksheets", "out", "monthly", "month-01.pdf");
-    if (!existsSync(ws)) {
-      for (const py of isWin ? ["python", "py", "python3"] : ["python3", "python"]) {
-        const r = spawnSync(py, ["worksheets/generate_worksheets.py", "--month", "--pack", "1"], { cwd: ROOT, stdio: "inherit", timeout: 300_000 });
-        if (r.status === 0) break;
-      }
-    }
-    if (existsSync(ws)) run("npx", ["tsx", "scripts/upload-worksheets.ts", "--pack", "1", "--timeout", "120"], { ...serverEnv, NODE_OPTIONS: process.env.NODE_OPTIONS ?? "" });
-    else sec("parent").notes.push("ワークブック No.1 の PDF を 作れなかった（python / reportlab が ない）ので、ダウンロードページの ワークブックは しらべない");
+  // run16 A: ワークブックは public/workbooks（git に 入って いる しずかな ファイル）。アップロードは いらない
+  if (ONLY.includes("parent") && !existsSync(path.join(ROOT, "public", "workbooks", "month-01.pdf"))) {
+    sec("parent").notes.push("public/workbooks/month-01.pdf が ない（npm run workbooks:sync）");
   }
   server = startServer(port, serverEnv);
   const browser = await chromium.launch();

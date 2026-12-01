@@ -24,6 +24,8 @@
     "worksheets": "python3 worksheets/generate_worksheets.py --all",
     "worksheets:month": "python3 worksheets/generate_worksheets.py --month",
     "worksheets:upload": "tsx scripts/upload-worksheets.ts",
+    "workbooks:sync": "tsx scripts/workbooks-sync.ts",
+    "workbooks:check": "tsx scripts/workbooks-sync.ts --check",
     "db:deploy": "prisma migrate deploy",
     "smoke": "tsx scripts/smoke.ts",
     "smoke:offline": "tsx scripts/smoke-offline.ts",

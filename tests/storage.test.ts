@@ -6,7 +6,7 @@
  *  - 設定のえらび方（STORAGE_DRIVER / S3_BUCKET）
  *  - ワークブック: 置き場所にあれば そのキー、無ければ null（Python は呼ばない）
  */
-import { mkdtempSync, rmSync, existsSync } from "node:fs";
+import { mkdtempSync, readdirSync, rmSync, existsSync } from "node:fs";
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { createHash } from "node:crypto";
@@ -220,16 +220,17 @@ describe("ワークブック（置き場所にあるものを使う。Python は
     rmSync(root, { recursive: true, force: true });
   });
 
-  it("置き場所にあれば そのキーと大きさ、無ければ null（警告だけ）", async () => {
-    const { ensureWorksheetBundle, worksheetKey } = await import("@/lib/report/storage");
-    const { getStorage } = await import("@/lib/storage");
+  it("run16: デプロイに 入れた しずかな ファイル（/workbooks/month-NN.pdf）を 使う。置き場所は さわらない。無ければ null（警告だけ）", async () => {
+    const { staticWorkbook, worksheetKey } = await import("@/lib/report/storage");
+    const { WORKBOOKS } = await import("@/lib/report/workbooks");
     expect(worksheetKey(3)).toBe("worksheets/monthly/month-03.pdf");
-    await getStorage().put(worksheetKey(3), enc("%PDF-ws3"));
-    expect(await ensureWorksheetBundle(3)).toEqual({ key: "worksheets/monthly/month-03.pdf", bytes: 8 });
+    const w3 = WORKBOOKS.find((w) => w.pack === 3)!;
+    expect(await staticWorkbook(3)).toEqual({ url: "/workbooks/month-03.pdf", bytes: w3.bytes });
+    expect(readdirSync(root)).toEqual([]); // 置き場所には 何も 書かない
     const warn = vi.spyOn(console, "warn").mockImplementation(() => {});
     try {
-      expect(await ensureWorksheetBundle(99)).toBeNull(); // worksheets/out/monthly にも無い
-      expect(warn.mock.calls[0]![0]).toContain("worksheets:upload");
+      expect(await staticWorkbook(99)).toBeNull();
+      expect(warn.mock.calls[0]![0]).toContain("workbooks:sync");
     } finally {
       warn.mockRestore();
     }

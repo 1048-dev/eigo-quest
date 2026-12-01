@@ -138,57 +138,49 @@ describe("cron の認証", () => {
 
 // ---------------------------------------------------------------------------
 describe("/api/cron/line-monthly", () => {
-  it("送る → LINE のリンクの /d/<token>/<file> が S3 の置き場所から流れてくる（レポート・ワークブック）", async () => {
+  it("run16: 送る → LINE のリンクの /d/<token>/report は その場で 作った PDF・worksheets は しずかな ファイルへ（置き場所は さわらない）", async () => {
     await seedFamily();
-    objects.set("worksheets/monthly/month-01.pdf", new TextEncoder().encode("%PDF-1.4 month-01 workbook")); // run7: 20レッスンごとの 1か月ワークブック No.1
     const res = await cronMonthly.GET(authed("/api/cron/line-monthly?month=2026-11"));
     expect(res.status).toBe(200);
     const body = await res.json();
     expect(body).toMatchObject({ ok: true, month: "2026-11", mode: "live", counts: { sent: 1 }, remaining: 0 });
     expect(pushes).toHaveLength(1);
     expect(pushes[0]!.body.to).toBe(LINE_A);
-    // レポートは S3 の その家の場所に置かれた
-    const reportKeys = [...objects.keys()].filter((k) => k.startsWith("reports/pA/2026-11/"));
-    expect(reportKeys).toHaveLength(1);
     // LINE のボタンの URL → ダウンロード
     const uri = /"uri":"([^"]+\/d\/[^"]+)"/.exec(JSON.stringify(pushes[0]!.body))![1]!;
     expect(uri.startsWith(`${BASE}/d/`)).toBe(true);
     const token = uri.split("/d/")[1]!;
-    for (const [file, expected] of [["report", "%PDF-"], ["worksheets", "%PDF-1.4 month-01 workbook"]] as const) {
-      const r = await download.GET(new Request(`http://localhost/d/${token}/${file}`), { params: Promise.resolve({ token, file }) });
-      expect(r.status).toBe(200);
-      expect(r.headers.get("content-type")).toBe("application/pdf");
-      expect(r.headers.get("cache-control")).toContain("no-store");
-      const text = Buffer.from(await r.arrayBuffer()).toString("latin1");
-      expect(text.startsWith(expected)).toBe(true);
-      expect(Number(r.headers.get("content-length"))).toBe(Buffer.byteLength(text, "latin1"));
-    }
+    const r = await download.GET(new Request(`http://localhost/d/${token}/report`), { params: Promise.resolve({ token, file: "report" }) });
+    expect(r.status).toBe(200);
+    expect(r.headers.get("content-type")).toBe("application/pdf");
+    expect(r.headers.get("cache-control")).toContain("no-store");
+    const text = Buffer.from(await r.arrayBuffer()).toString("latin1");
+    expect(text.startsWith("%PDF-")).toBe(true);
+    expect(Number(r.headers.get("content-length"))).toBe(Buffer.byteLength(text, "latin1"));
+    const ws = await download.GET(new Request(`http://localhost/d/${token}/worksheets`), { params: Promise.resolve({ token, file: "worksheets" }) });
+    expect(ws.status).toBe(302);
+    expect(new URL(ws.headers.get("location")!).pathname).toBe("/workbooks/month-01.pdf");
+    // 置き場所（S3）には 1回も つないで いない
+    expect(objects.size).toBe(0);
+    expect(fetchMock.mock.calls.filter(([u]) => new URL(String(u)).host === ENDPOINT_HOST)).toHaveLength(0);
     // もう一度 呼んでも 送信ずみには送らない（cron は 1〜3日に 毎日動く）
     const again = await (await cronMonthly.GET(authed("/api/cron/line-monthly?month=2026-11"))).json();
     expect(again.counts).toEqual({ skipped: 1 });
     expect(pushes).toHaveLength(1);
   });
 
-  it("置き場所が こわれている → ダウンロードは 503（中身や キーは出さない）・ファイルが無い → 404", async () => {
+  it("置き場所が こわれて いても（Blob の ストアが とめられて いても）PDF は 開ける・その子が 消えたら 404", async () => {
     await seedFamily();
     await cronMonthly.GET(authed("/api/cron/line-monthly?month=2026-11"));
     const token = /\/d\/([A-Za-z0-9_-]{43})/.exec(JSON.stringify(pushes[0]!.body))![1]!;
-    const err = vi.spyOn(console, "error").mockImplementation(() => {});
-    try {
-      s3Down = true;
-      const down = await download.GET(new Request(`http://localhost/d/${token}/report`), { params: Promise.resolve({ token, file: "report" }) });
-      expect(down.status).toBe(503);
-      expect(await down.text()).not.toContain("reports/");
-    } finally {
-      err.mockRestore();
-    }
-    s3Down = false;
-    objects.clear();
+    s3Down = true;
+    vi.stubEnv("STORAGE_DRIVER", "vercel-blob");
+    vi.stubEnv("BLOB_READ_WRITE_TOKEN", "");
+    const ok = await download.GET(new Request(`http://localhost/d/${token}/report`), { params: Promise.resolve({ token, file: "report" }) });
+    expect(ok.status).toBe(200);
+    db.table("user").length = 0; // お子さまが 消えた
     const gone = await download.GET(new Request(`http://localhost/d/${token}/report`), { params: Promise.resolve({ token, file: "report" }) });
     expect(gone.status).toBe(404);
-    // ワークブックが置き場所に無かった → レポートだけ（worksheets は 404）
-    const ws = await download.GET(new Request(`http://localhost/d/${token}/worksheets`), { params: Promise.resolve({ token, file: "worksheets" }) });
-    expect(ws.status).toBe(404);
   });
 
   it("LINE の送信が未設定なら 何もしない（ファイルを書かない）・月の形が おかしければ 400・DB 停止は 503", async () => {
@@ -231,7 +223,8 @@ describe("/api/cron/trial-cleanup", () => {
 
 // ---------------------------------------------------------------------------
 describe("/api/health", () => {
-  it("DB と置き場所に つながれば 200。秘密・バケット名・ホスト名は出さない", async () => {
+  it("DB に つながり ワークブックが デプロイに あれば 200。PDF は static（ワークブック）+ on-demand（レポート）。秘密・ホスト名は出さない", async () => {
+    const { WORKBOOKS } = await import("@/lib/report/workbooks");
     const res = await health.GET();
     expect(res.status).toBe(200);
     expect(res.headers.get("cache-control")).toBe("no-store");
@@ -240,35 +233,29 @@ describe("/api/health", () => {
     expect(body).toMatchObject({
       ok: true,
       db: { configured: true, reachable: true },
-      storage: { driver: "s3", configured: true, reachable: true, persistent: true },
+      storage: { driver: "static", configured: true, reachable: true, persistent: true, workbooks: WORKBOOKS.length, reports: "on-demand" },
       line: { messaging: true, webhook: true },
       cron: { configured: true },
     });
+    expect(WORKBOOKS.length).toBeGreaterThanOrEqual(60);
     for (const secret of [CRON, S3_SECRET, LINE_TOKEN, "line-channel-secret-tests", "dbpass-for-tests", BUCKET, ENDPOINT_HOST, "AKIDTESTS", "db.example.test"]) {
       expect(raw).not.toContain(secret);
     }
+    // 外の 置き場所には つながない
+    expect(fetchMock).not.toHaveBeenCalled();
   });
 
-  it("DB 停止・置き場所の設定不足 → 503（どこが だめかは わかる）", async () => {
+  it("DB 停止 → 503。STORAGE_DRIVER（Vercel Blob・S3）の 設定が こわれて いても 関係ない", async () => {
     dbUp = false;
-    let body = await (await health.GET()).json();
-    expect(body).toMatchObject({ ok: false, db: { reachable: false }, storage: { reachable: true } });
-    dbUp = true;
-    vi.stubEnv("S3_SECRET_ACCESS_KEY", "");
-    const res = await health.GET();
+    let res = await health.GET();
     expect(res.status).toBe(503);
-    body = await res.json();
-    expect(body.storage).toMatchObject({ driver: "s3", configured: false, reachable: false });
+    expect(await res.json()).toMatchObject({ ok: false, db: { reachable: false }, storage: { reachable: true } });
+    dbUp = true;
+    vi.stubEnv("STORAGE_DRIVER", "vercel-blob");
+    vi.stubEnv("BLOB_READ_WRITE_TOKEN", "");
     s3Down = true;
-    setEnv();
-    body = await (await health.GET()).json();
-    expect(body.storage.reachable).toBe(false);
-  });
-
-  it("Vercel で local の置き場所 → persistent: false（ファイルが消える）", async () => {
-    vi.stubEnv("STORAGE_DRIVER", "local");
-    vi.stubEnv("VERCEL", "1");
-    const body = await (await health.GET()).json();
-    expect(body.storage).toMatchObject({ driver: "local", persistent: false });
+    res = await health.GET();
+    expect(res.status).toBe(200);
+    expect((await res.json()).storage).toMatchObject({ driver: "static", reachable: true });
   });
 });

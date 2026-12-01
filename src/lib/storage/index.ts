@@ -1,4 +1,8 @@
 /**
+ * run16 A: 本番の 道すじでは もう 使わない（Vercel Blob の 無料ストアが 操作の 上限で とめられた ため）。
+ *   学習レポート = ひらいた ときに その場で 作る / ワークブック = public/workbooks / 声 = public/tts。
+ *   あとで また 使う ときの ために しくみ（local / s3 / vercel-blob）と スクリプト（worksheets:upload・tts:generate）は 残す。
+ *
  * ファイルの置き場所（run5 Phase 3）。STORAGE_DRIVER で えらぶ:
  *  - local: REPORT_STORAGE_DIR（空なら <プロジェクト>/.data/reports）のフォルダ。開発・自分のサーバー用
  *  - s3   : S3 互換（AWS S3・Cloudflare R2・Supabase Storage の S3 API・MinIO など）。Vercel などのサーバーレスでは こちら

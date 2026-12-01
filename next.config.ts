@@ -38,11 +38,22 @@ const nextConfig: NextConfig = {
       // run15 E: エマ先生の 声（public/tts。合い言葉の cookie で まもられる ので private）。音声は 中身が かわらない（ハッシュ名）
       { source: "/tts/audio/:file*", headers: [{ key: "Cache-Control", value: "private, max-age=31536000, immutable" }] },
       { source: "/tts/manifest.json", headers: [{ key: "Cache-Control", value: "private, max-age=300" }] },
+      // run16 A: 1か月ワークブック（public/workbooks。合い言葉の cookie で まもられる ので private）。作りなおすと 中身が かわる ので 1日
+      {
+        source: "/workbooks/:file*",
+        headers: [
+          { key: "Cache-Control", value: "private, max-age=86400" },
+          { key: "X-Robots-Tag", value: "noindex, nofollow" },
+        ],
+      },
       { source: "/reset-password", headers: tokenPage },
       { source: "/verify-email", headers: tokenPage },
     ];
   },
+  // run16 A: 学習レポートは ダウンロードの リンクを ひらいた ときに 作る（/d/<token>/report）。
+  // line-monthly の 2 つは dry-run の outbox（手元）で 作る ことが ある ので のこす
   outputFileTracingIncludes: {
+    "/d/[token]/[file]": REPORT_FONT_FILES,
     "/api/parent/line-monthly": REPORT_FONT_FILES,
     "/api/cron/line-monthly": REPORT_FONT_FILES,
   },

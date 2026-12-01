@@ -2,7 +2,9 @@
  * 月ごとの学習レポート（PDF）を LINE で届けるサービス層。
  *
  *  1. お子さまごとに「学習レポート（1ページ）」と「これから進む 20 レッスンの 1か月ワークブック」を用意する
- *     （置き場所は STORAGE_DRIVER=local|s3。src/lib/storage。ワークブックは あらかじめアップロードしたもの）
+ *     run16 A: ファイルの置き場所（Vercel Blob など）は 使わない。
+ *       - 学習レポートは 置かない。リンクを ひらいた ときに その場で 作る（/d/<token>/report。トークンと 家を 確かめてから）
+ *       - ワークブックは デプロイに 入れた しずかな ファイル（/workbooks/month-NN.pdf。src/lib/report/workbooks.ts）
  *  2. ダウンロード用のランダムなトークンを作り、DB（ReportDelivery）には SHA-256 だけを入れる（30日で期限切れ）
  *  3. 保護者の LINE（Parent.lineUserId）に Flex メッセージ（名前・要約・「PDFをひらく」）を push する
  *     キーが無い・dry-run のときは送らず、outbox フォルダにメッセージと PDF を書く
@@ -10,17 +12,16 @@
  * 呼び出し元: npm run line:monthly（scripts/line-monthly.ts）と、おうちの方ページの「今月のPDFを今すぐ送る」。
  */
 import { randomUUID } from "node:crypto";
-import { mkdir, writeFile } from "node:fs/promises";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import type { Prisma } from "@prisma/client";
 import { prisma } from "@/lib/db";
 import { hashToken, isWellFormedToken, newToken } from "@/lib/auth/session";
 import { acquireLock } from "@/lib/auth/rateLimit";
-import { runAfterResponse } from "@/lib/mail/background";
 import { buildMonthlyReport, monthDayRange, monthOf, previousMonth, type MonthlyReport, type ReportSummary } from "@/lib/report/monthlyReport";
 import { renderReportPdf, type ReportRenderer } from "@/lib/report/pdf";
-import { ensureWorksheetBundle, newReportKey, type WorksheetProvider } from "@/lib/report/storage";
-import { getStorage, isValidKey, type ObjectStorage } from "@/lib/storage";
+import { staticWorkbook, workbookFor, workbookPackFromPath, workbookUrl, type WorksheetProvider } from "@/lib/report/workbooks";
+import { isValidKey } from "@/lib/storage/types";
 import { buildMonthlyFlexMessage, canPush, downloadUrl, lineMessagingConfig, pushMessage, type LineMessagingConfig } from "@/lib/line/messaging";
 import { computeUserMastery } from "@/lib/services/progressService";
 
@@ -35,23 +36,25 @@ export type DeliveryFileId = "report" | "worksheets";
 export interface DeliveryFile {
   id: DeliveryFileId;
   labelJa: string;
-  /** 置き場所（src/lib/storage）でのキー（例: reports/<保護者ID>/2026-11/<ランダム>.pdf） */
+  /**
+   * report: "on-demand"（run16 から。ひらいた ときに 作る）。run15 までの 行は 置き場所の キー（reports/<保護者ID>/…。もう 読まない）
+   * worksheets: /workbooks/month-NN.pdf（run16 から）。run15 までの 行は worksheets/monthly/month-NN.pdf
+   */
   path: string;
   /** ダウンロードするときのファイル名（ASCII） */
   filename: string;
   bytes: number;
 }
 
+export const ON_DEMAND_REPORT_PATH = "on-demand";
+
 export interface DeliveryDeps {
   renderReport?: ReportRenderer;
   worksheets?: WorksheetProvider;
-  storage?: ObjectStorage;
   fetchImpl?: (input: string, init?: RequestInit) => Promise<Response>;
   env?: Record<string, string | undefined>;
   log?: (line: string) => void;
 }
-
-const storageOf = (deps: DeliveryDeps = {}) => deps.storage ?? getStorage(deps.env);
 
 export function outboxDir(env: Record<string, string | undefined> = process.env): string {
   return path.resolve(env.LINE_OUTBOX_DIR?.trim() || path.join(process.cwd(), ".data", "line-outbox"));
@@ -79,6 +82,8 @@ interface PreparedPackage {
   childId: string;
   summary: ReportSummary;
   files: DeliveryFile[];
+  /** dry-run の outbox に PDF を 書く ため（本番では PDF を 作らない） */
+  report: MonthlyReport;
 }
 
 async function preparePackage(
@@ -86,25 +91,22 @@ async function preparePackage(
 ): Promise<PreparedPackage | null> {
   const report = await buildReportForChild(child.id, month, now);
   if (!report) return null;
-  const storage = storageOf(deps);
-  const reportKey = newReportKey(parentId, month);
-  const { bytes } = await (deps.renderReport ?? renderReportPdf)(report);
-  await storage.put(reportKey, bytes, "application/pdf");
+  // レポートの PDF は ここでは 作らない・置かない（リンクを ひらいた ときに 作る。バイト数は わからない ので 0）
   const files: DeliveryFile[] = [
-    { id: "report", labelJa: `${report.monthLabelJa}の 学習レポート（1ページ）`, path: reportKey, filename: `eigo-quest-report-${month}.pdf`, bytes: bytes.length },
+    { id: "report", labelJa: `${report.monthLabelJa}の 学習レポート（1ページ）`, path: ON_DEMAND_REPORT_PATH, filename: `eigo-quest-report-${month}.pdf`, bytes: 0 },
   ];
-  let ws: { key: string; bytes: number } | null = null;
+  let ws: { url: string; bytes: number } | null = null;
   try {
-    ws = await (deps.worksheets ?? ensureWorksheetBundle)(report.pack);
+    ws = await (deps.worksheets ?? staticWorkbook)(report.pack);
   } catch (e) {
     // ワークブックが用意できなくても レポートだけは届ける
     console.warn(`[report] 1か月ワークブック No.${report.pack} を確認できませんでした（${(e as Error)?.name ?? "Error"}）`);
   }
-  if (ws && isValidKey(ws.key)) {
+  if (ws && workbookPackFromPath(ws.url) === report.pack) {
     files.push({
       id: "worksheets",
       labelJa: `1か月ワークブック No.${report.pack}（Lesson ${report.packStart}〜${report.packEnd}）`,
-      path: ws.key,
+      path: ws.url,
       filename: `eigo-quest-month-${String(report.pack).padStart(2, "0")}-workbook.pdf`,
       bytes: ws.bytes,
     });
@@ -126,7 +128,7 @@ async function preparePackage(
     },
     select: { id: true },
   });
-  return { deliveryId: row.id, token, childId: child.id, summary, files };
+  return { deliveryId: row.id, token, childId: child.id, summary, files, report };
 }
 
 // ---------------------------------------------------------------------------
@@ -206,6 +208,18 @@ export async function deliverToParent(
   return { ...base, status: "dry-run", reason, children: childrenOut, outboxPath };
 }
 
+/** outbox に 書く PDF: レポートは その場で 作る・ワークブックは この パソコンの public/workbooks から 読む（無ければ とばす） */
+async function outboxFileBytes(f: DeliveryFile, report: MonthlyReport, deps: DeliveryDeps): Promise<Uint8Array | null> {
+  if (f.id === "report") return (await (deps.renderReport ?? renderReportPdf)(report)).bytes;
+  const pack = workbookPackFromPath(f.path);
+  if (pack == null) return null;
+  try {
+    return new Uint8Array(await readFile(path.join(process.cwd(), "public", workbookUrl(pack))));
+  } catch {
+    return null;
+  }
+}
+
 /** dry-run: LINE に送るはずだったメッセージ（message.json）と PDF のコピーを outbox に書く */
 async function writeOutbox(a: {
   parentId: string; to: string | null; message: unknown; packages: PreparedPackage[]; reason: string; cfg: LineMessagingConfig; now: Date; deps: DeliveryDeps;
@@ -213,11 +227,10 @@ async function writeOutbox(a: {
   const stamp = a.now.toISOString().replace(/[:.]/g, "-");
   const dir = path.join(outboxDir(a.deps.env), `${stamp}-${a.parentId}`);
   await mkdir(dir, { recursive: true });
-  const storage = storageOf(a.deps);
   const copied: string[] = [];
   for (const [i, p] of a.packages.entries()) {
     for (const f of p.files) {
-      const data = isValidKey(f.path) ? await storage.get(f.path) : null;
+      const data = await outboxFileBytes(f, p.report, a.deps);
       if (!data) continue;
       const name = `${i + 1}-${f.id === "report" ? "report" : f.filename.replace(/^eigo-quest-/, "")}`.replace(/\.pdf$/, "") + ".pdf";
       await writeFile(path.join(dir, name), data);
@@ -267,7 +280,7 @@ export async function runMonthlyDelivery(opts: MonthlyRunOptions = {}): Promise<
   const deps = opts.deps ?? {};
   const month = opts.month ?? previousMonth(monthOf(now));
   const live = !opts.dryRun && canPush(lineMessagingConfig(deps.env));
-  const purged = await purgeExpiredDeliveries(now, deps.env, deps.storage);
+  const purged = await purgeExpiredDeliveries(now);
   const parents = opts.parentId
     ? [{ id: opts.parentId }]
     : await prisma.parent.findMany({ where: { lineUserId: { not: null }, lineMonthlyEnabled: true }, select: { id: true }, orderBy: { createdAt: "asc" } });
@@ -372,11 +385,14 @@ export async function sendNowForParent(parentId: string, now = new Date(), deps:
 export interface DeliveryView {
   id: string;
   parentId: string;
+  childId: string;
   childName: string;
   month: string;
   summary: ReportSummary | null;
   files: DeliveryFile[];
   expiresAt: Date;
+  /** 送った とき（レポートは この 時点の ようすで 作る。30日の あいだ 何度 ひらいても 同じ 中身） */
+  createdAt: Date;
 }
 
 function parseFiles(raw: unknown): DeliveryFile[] {
@@ -398,53 +414,65 @@ export async function findDeliveryByToken(token: unknown, now = new Date()): Pro
   if (!isWellFormedToken(token)) return null;
   const row = await prisma.reportDelivery.findUnique({
     where: { tokenHash: hashToken(token) },
-    select: { id: true, parentId: true, childName: true, month: true, summary: true, files: true, expiresAt: true },
+    select: { id: true, parentId: true, childId: true, childName: true, month: true, summary: true, files: true, expiresAt: true, createdAt: true },
   });
   if (!row || row.expiresAt.getTime() <= now.getTime()) return null;
-  return { id: row.id, parentId: row.parentId, childName: row.childName, month: row.month, summary: parseSummary(row.summary), files: parseFiles(row.files), expiresAt: row.expiresAt };
+  return {
+    id: row.id, parentId: row.parentId, childId: row.childId, childName: row.childName, month: row.month,
+    summary: parseSummary(row.summary), files: parseFiles(row.files), expiresAt: row.expiresAt, createdAt: row.createdAt,
+  };
+}
+
+export type ResolvedDeliveryFile =
+  | { kind: "report"; file: DeliveryFile }
+  | { kind: "workbook"; file: DeliveryFile; pack: number; url: string };
+
+/**
+ * その配信のファイルだけを返す（ほかの id・おかしな 場所は null）。
+ *  - report: "on-demand"（run16 から）か、run15 までの その家の キー（reports/<保護者ID>/…）だけ。中身は 置き場所から 読まず、その場で 作る
+ *  - worksheets: /workbooks/month-NN.pdf（run15 までの worksheets/monthly/month-NN.pdf も）で、デプロイに ある No. だけ
+ */
+export function deliveryFileFor(view: DeliveryView, fileId: string): ResolvedDeliveryFile | null {
+  const file = view.files.find((f) => f.id === fileId);
+  if (!file) return null;
+  if (file.id === "report") {
+    const ok = file.path === ON_DEMAND_REPORT_PATH || (isValidKey(file.path) && file.path.startsWith(`reports/${view.parentId}/`));
+    return ok ? { kind: "report", file } : null;
+  }
+  if (file.id === "worksheets") {
+    const pack = workbookPackFromPath(file.path);
+    const w = pack == null ? null : workbookFor(pack);
+    return w ? { kind: "workbook", file, pack: w.pack, url: w.url } : null;
+  }
+  return null;
 }
 
 /**
- * その配信のファイルだけを返す（ほかの id・おかしなキーは null）。
- * お子さまのレポートは その家の場所（reports/<保護者ID>/）の中だけ、ワークブックは共有の場所（worksheets/）の中だけ。
- * キーは「.」「..」・空のセグメントを受け付けない（isValidKey）ので、「reports/<家>/../<ほかの家>/…」でも抜けられない。
+ * 学習レポートの PDF を その場で 作る（置き場所に 置かない）。
+ * トークンの あとで もう一度 「その子が いまも その家の 子か」を 確かめる（ちがう・消えた → null = 404）。
+ * 中身は 送った とき（createdAt）の ようす。
  */
-export function deliveryFileFor(view: DeliveryView, fileId: string): { file: DeliveryFile; key: string } | null {
-  const file = view.files.find((f) => f.id === fileId);
-  if (!file || !isValidKey(file.path)) return null;
-  const allowed = file.id === "report" ? `reports/${view.parentId}/` : file.id === "worksheets" ? "worksheets/" : null;
-  if (!allowed || !file.path.startsWith(allowed)) return null;
-  return { file, key: file.path };
+export async function renderDeliveryReport(view: DeliveryView, deps: Pick<DeliveryDeps, "renderReport"> = {}): Promise<Uint8Array | null> {
+  const child = await prisma.user.findUnique({ where: { id: view.childId }, select: { parentId: true } });
+  if (!child || child.parentId !== view.parentId) return null;
+  const report = await buildReportForChild(view.childId, view.month, view.createdAt);
+  if (!report) return null;
+  return (await (deps.renderReport ?? renderReportPdf)(report)).bytes;
 }
 
-async function removeReportFiles(rows: { files: unknown }[], storage: ObjectStorage): Promise<void> {
-  for (const r of rows) {
-    for (const f of parseFiles(r.files)) {
-      if (f.id === "report" && isValidKey(f.path)) await storage.delete(f.path).catch(() => {});
-    }
-  }
-}
-
-/** 期限切れの配信を消す（その家のレポート PDF も消す。ワークシートは共有なので残す） */
-export async function purgeExpiredDeliveries(now = new Date(), env: Record<string, string | undefined> = process.env, storage?: ObjectStorage): Promise<number> {
-  const old = await prisma.reportDelivery.findMany({ where: { expiresAt: { lt: now } }, select: { id: true, files: true } });
-  if (old.length === 0) return 0;
-  await removeReportFiles(old, storage ?? getStorage(env));
-  const { count } = await prisma.reportDelivery.deleteMany({ where: { id: { in: old.map((r) => r.id) } } });
+/**
+ * 期限切れの配信を消す（DB の 行だけ。run16 から PDF は どこにも 置かない）。
+ * run15 までに Vercel Blob へ 置いた レポートは ストアが とめられて いて 消せない（docs/run16/PROGRESS.md）。
+ */
+export async function purgeExpiredDeliveries(now = new Date()): Promise<number> {
+  const { count } = await prisma.reportDelivery.deleteMany({ where: { expiresAt: { lt: now } } });
   return count;
 }
 
-/**
- * お子さまを消すとき: その子の配信と レポート PDF を消す。
- * PDF の削除（S3 なら ネットワーク）は DB のトランザクションの中で待たず、応答のあとに行う（トランザクションの時間切れを防ぐ）。
- */
-export async function deleteDeliveriesForChildren(tx: Prisma.TransactionClient, childIds: string[], env: Record<string, string | undefined> = process.env): Promise<void> {
+/** お子さまを消すとき: その子の配信（リンク）を消す。PDF は 置いていない ので 消す ものは ほかに ない */
+export async function deleteDeliveriesForChildren(tx: Prisma.TransactionClient, childIds: string[]): Promise<void> {
   if (childIds.length === 0) return;
-  const rows = await tx.reportDelivery.findMany({ where: { childId: { in: childIds } }, select: { files: true } });
   await tx.reportDelivery.deleteMany({ where: { childId: { in: childIds } } });
-  if (rows.length === 0) return;
-  const storage = getStorage(env);
-  runAfterResponse("report-files-delete", () => removeReportFiles(rows, storage));
 }
 
 // ---------------------------------------------------------------------------

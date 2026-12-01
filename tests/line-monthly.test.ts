@@ -6,7 +6,7 @@
  *  - webhook の署名チェックと follow / unfollow
  *  - push のリクエストの形（fetch のモック）・失敗・送信ずみは送らない
  *  - おうちの方 API: 配信のオン/オフ・「今すぐ送る」の回数制限・暗証番号が必要
- * PDF の生成は かんたんな PDF（Python を呼ばない）、ワークシートは小さなダミーにする。
+ * PDF の生成は かんたんな PDF（Python を呼ばない）。run16: レポートは ひらいた ときに 作る・ワークブックは public/workbooks の 本物。
  */
 import { mkdtempSync, readFileSync, readdirSync, existsSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -21,19 +21,6 @@ vi.mock("@/lib/db", () => ({ prisma: db.client(), isDbUp: async () => true, mark
 vi.mock("@/lib/report/pdf", async (importOriginal) => {
   const orig = await importOriginal<typeof import("@/lib/report/pdf")>();
   return { ...orig, renderReportPdf: orig.renderBasicReportPdf };
-});
-vi.mock("@/lib/report/storage", async (importOriginal) => {
-  const orig = await importOriginal<typeof import("@/lib/report/storage")>();
-  return {
-    ...orig,
-    ensureWorksheetBundle: async (world: number) => {
-      const key = orig.worksheetKey(world);
-      const { getStorage } = await import("@/lib/storage");
-      const data = new TextEncoder().encode(`%PDF-1.4 fake worksheets world ${world}`);
-      await getStorage().put(key, data, "application/pdf");
-      return { key, bytes: data.length };
-    },
-  };
 });
 
 const R = await import("@/lib/report/monthlyReport");
@@ -391,9 +378,10 @@ describe("ダウンロード用トークン", () => {
     expect((await getFile("x".repeat(43), "report")).status).toBe(404);
   });
 
-  it("その家のファイルだけを返す（ほかの家のトークンでは見えない・ほかの id・置き場所の外は 404）", async () => {
+  it("run16: レポートは ひらいた ときに その家の 子の 分を 作る（置き場所に 何も 置かない）・ワークブックは しずかな ファイルへ", async () => {
     const tA = await deliverFor("pA", LINE_A, "kA", "はる");
     const tB = await deliverFor("pB", LINE_B, "kB", "りこ");
+    expect(readdirSync(storage)).toEqual([]); // 置き場所（REPORT_STORAGE_DIR）は 使わない
     vi.useFakeTimers({ now: new Date(NOW.getTime() + 60_000), toFake: ["Date"] });
     try {
       const a = await getFile(tA, "report");
@@ -403,26 +391,51 @@ describe("ダウンロード用トークン", () => {
       expect(a.cache).toContain("no-store");
       expect(a.body.subarray(0, 5).toString()).toBe("%PDF-");
       expect(a.body.equals(b.body)).toBe(false);
+      // 何度 ひらいても 同じ 中身（送った ときの ようす）
+      expect((await getFile(tA, "report")).body.equals(a.body)).toBe(true);
       const viewA = (await S.findDeliveryByToken(tA))!;
-      const viewB = (await S.findDeliveryByToken(tB))!;
-      expect(viewA.parentId).toBe("pA");
-      expect(viewA.files.find((f) => f.id === "report")!.path.startsWith("reports/pA/")).toBe(true);
-      expect(viewB.files.find((f) => f.id === "report")!.path.startsWith("reports/pB/")).toBe(true);
-      expect((await getFile(tA, "worksheets")).status).toBe(200);
+      expect(viewA).toMatchObject({ parentId: "pA", childId: "kA" });
+      expect(viewA.files.find((f) => f.id === "report")!.path).toBe(S.ON_DEMAND_REPORT_PATH);
+      expect(viewA.files.find((f) => f.id === "worksheets")!.path).toBe("/workbooks/month-01.pdf");
+      // ワークブック → /workbooks/month-01.pdf へ（合い言葉の cookie で まもられる しずかな ファイル）
+      const ws = await download.GET(new Request(`http://localhost/d/${tA}/worksheets`), { params: Promise.resolve({ token: tA, file: "worksheets" }) });
+      expect(ws.status).toBe(302);
+      expect(ws.headers.get("location")).toBe("http://localhost/workbooks/month-01.pdf");
       expect((await getFile(tA, "../../package.json")).status).toBe(404);
       expect((await getFile(tA, "summary")).status).toBe(404);
-      // DB の行が書きかえられて ほかの家のレポートを指しても出さない
+      expect(readdirSync(storage)).toEqual([]);
+    } finally {
+      vi.useRealTimers();
+    }
+  });
+
+  it("その家の 子 だけ（DB の 行が 書きかえられて ほかの家の 子・消えた 子を 指しても 出さない・おかしな 場所は 404）", async () => {
+    const tA = await deliverFor("pA", LINE_A, "kA", "はる");
+    await deliverFor("pB", LINE_B, "kB", "りこ");
+    vi.useFakeTimers({ now: new Date(NOW.getTime() + 60_000), toFake: ["Date"] });
+    try {
       const rowA = deliveries().find((d) => d.parentId === "pA")!;
-      const fileB = viewB.files.find((f) => f.id === "report")!;
-      rowA.files = [{ ...fileB }];
+      rowA.childId = "kB"; // ほかの家の 子
       expect((await getFile(tA, "report")).status).toBe(404);
-      rowA.files = [{ id: "report", path: "reports/pA/../../../outside.pdf", labelJa: "", filename: "x.pdf", bytes: 0 }];
+      rowA.childId = "nobody"; // 消えた 子
       expect((await getFile(tA, "report")).status).toBe(404);
-      // 「reports/pA/」で始まっていても、.. で ほかの家のフォルダへ抜けるものは出さない（run4 Phase 4）
-      rowA.files = [{ ...fileB, path: fileB.path.replace(/^reports\/pB\//, "reports/pA/../pB/") }];
-      expect((await getFile(tA, "report")).status).toBe(404);
-      rowA.files = [{ id: "worksheets", path: `worksheets/../${fileB.path}`, labelJa: "", filename: "x.pdf", bytes: 0 }];
-      expect((await getFile(tA, "worksheets")).status).toBe(404);
+      rowA.childId = "kA";
+      expect((await getFile(tA, "report")).status).toBe(200);
+      // run15 までの 行（置き場所の キー）: その家の キーなら その場で 作る。ほかの家・.. で 抜ける ものは 出さない
+      rowA.files = [{ id: "report", path: "reports/pA/2026-11/abc.pdf", labelJa: "", filename: "x.pdf", bytes: 10 }];
+      expect((await getFile(tA, "report")).status).toBe(200);
+      for (const bad of ["reports/pB/2026-11/abc.pdf", "reports/pA/../pB/abc.pdf", "reports/pA/../../../outside.pdf", "/etc/passwd"]) {
+        rowA.files = [{ id: "report", path: bad, labelJa: "", filename: "x.pdf", bytes: 0 }];
+        expect((await getFile(tA, "report")).status).toBe(404);
+      }
+      // ワークブック: run15 までの キー → おなじ No. の しずかな ファイル。ほかの 形・デプロイに 無い No. は 404
+      rowA.files = [{ id: "worksheets", path: "worksheets/monthly/month-02.pdf", labelJa: "", filename: "x.pdf", bytes: 0 }];
+      const old = await download.GET(new Request(`http://localhost/d/${tA}/worksheets`), { params: Promise.resolve({ token: tA, file: "worksheets" }) });
+      expect(old.headers.get("location")).toBe("http://localhost/workbooks/month-02.pdf");
+      for (const bad of ["worksheets/../reports/pB/x.pdf", "/workbooks/../package.json", "/workbooks/month-99.pdf", "https://evil.example/month-01.pdf"]) {
+        rowA.files = [{ id: "worksheets", path: bad, labelJa: "", filename: "x.pdf", bytes: 0 }];
+        expect((await getFile(tA, "worksheets")).status).toBe(404);
+      }
     } finally {
       vi.useRealTimers();
     }
@@ -436,15 +449,13 @@ describe("ダウンロード用トークン", () => {
     expect(resolveStored("", storage)).toBeNull();
   });
 
-  it("期限切れの配信は次の一斉配信のときに消える（レポート PDF も）", async () => {
-    const t = await deliverFor("pA", LINE_A, "kA", "はる");
-    const view = (await S.findDeliveryByToken(t, NOW))!;
-    const reportAbs = path.join(storage, view.files.find((f) => f.id === "report")!.path);
-    expect(existsSync(reportAbs)).toBe(true);
+  it("期限切れの配信は次の一斉配信のときに消える（期限内の ものは のこる）", async () => {
+    await deliverFor("pA", LINE_A, "kA", "はる");
+    expect(await S.purgeExpiredDeliveries(new Date(NOW.getTime() + S.DELIVERY_TTL_MS - 1))).toBe(0);
+    expect(deliveries()).toHaveLength(1);
     const purged = await S.purgeExpiredDeliveries(new Date(NOW.getTime() + S.DELIVERY_TTL_MS + 1));
     expect(purged).toBe(1);
     expect(deliveries()).toHaveLength(0);
-    expect(existsSync(reportAbs)).toBe(false);
   });
 });
 
@@ -643,18 +654,13 @@ describe("おうちの方 API（/api/parent/line-monthly）", () => {
     expect(deliveries()).toHaveLength(0);
   });
 
-  it("お子さまを削除すると、その子の配信と レポート PDF も消える", async () => {
+  it("お子さまを削除すると、その子の配信（リンク）も消える。PDF は もともと どこにも 置かない", async () => {
     const { childId } = await setup();
     await call(lineMonthly.POST as AnyHandler, "POST");
-    const view = deliveries()[0]!;
-    const rel = (view.files as { id: string; path: string }[]).find((f) => f.id === "report")!.path;
-    expect(existsSync(path.join(storage, rel))).toBe(true);
+    expect(deliveries()).toHaveLength(1);
+    expect(readdirSync(storage)).toEqual([]);
     const del = await call(childRoute.DELETE as AnyHandler, "DELETE", undefined, { id: childId });
     expect(del.status).toBe(200);
     expect(deliveries()).toHaveLength(0);
-    // PDF の削除は トランザクションの外（応答のあと）
-    const { flushBackgroundTasks } = await import("@/lib/mail/background");
-    await flushBackgroundTasks();
-    expect(existsSync(path.join(storage, rel))).toBe(false);
   });
 });

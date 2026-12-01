@@ -3,7 +3,7 @@
  *  - ふだん: pdf-lib + 日本語フォント Noto Sans JP（SIL Open Font License。assets/fonts）を
  *            使う文字だけ埋め込む（サブセット）。どのビューアでも同じ見た目になる。
  *  - フォントが読めないとき: 依存なしの かんたんな PDF（日本語は ビューアの CID フォント・埋め込みなし）
- * ワークブック（1か月分のワークシート）は Python で あらかじめ作って置き場所へアップロードしておく（src/lib/report/storage.ts）。
+ * ワークブック（1か月分のワークシート）は Python で あらかじめ作って public/workbooks に入れて デプロイする（src/lib/report/workbooks.ts）。
  */
 import { readFile } from "node:fs/promises";
 import path from "node:path";
@@ -14,7 +14,7 @@ export type ReportRenderer = (report: MonthlyReport) => Promise<{ bytes: Uint8Ar
 
 /**
  * フォントのパス。ビルドの依存追跡（nft）が すべての API に 5MB のフォントを入れないよう、組み立てて作る。
- * 必要な API（/api/parent/line-monthly・/api/cron/line-monthly）には next.config.ts の outputFileTracingIncludes で入れている。
+ * 必要な ところ（/d/[token]/[file]（run16: レポートを その場で 作る）・/api/parent/line-monthly・/api/cron/line-monthly）には next.config.ts の outputFileTracingIncludes で入れている。
  */
 const FONT_PATH_PARTS = ["assets", "fonts", "NotoSansJP-Regular.ttf"];
 export const REPORT_FONT_FILE = path.join(process.cwd(), ...FONT_PATH_PARTS);

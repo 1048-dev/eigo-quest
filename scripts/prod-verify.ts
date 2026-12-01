@@ -150,10 +150,10 @@ function spawnAsync(cmd: string, args: string[], env: NodeJS.ProcessEnv, timeout
 async function healthAndGate() {
   const H = "health";
   const r = await fetch(`${BASE}/api/health`);
-  const h = (await r.json()) as { ok?: boolean; db?: { reachable?: boolean }; storage?: { driver?: string; reachable?: boolean; persistent?: boolean }; cron?: { configured?: boolean }; mail?: { deliverable?: boolean }; line?: { messaging?: boolean }; gate?: { enabled?: boolean } };
+  const h = (await r.json()) as { ok?: boolean; db?: { reachable?: boolean }; storage?: { driver?: string; reachable?: boolean; persistent?: boolean; workbooks?: number; reports?: string }; cron?: { configured?: boolean }; mail?: { deliverable?: boolean }; line?: { messaging?: boolean }; gate?: { enabled?: boolean } };
   await check(H, `GET /api/health ${r.status}`, r.status === 200 && h.ok === true, h);
   await check(H, "DB つながる", h.db?.reachable === true, h.db);
-  await check(H, `ファイルの 置き場所 ${h.storage?.driver}・persistent`, h.storage?.reachable === true && h.storage?.persistent === true, h.storage);
+  await check(H, `PDF: ${h.storage?.driver}（ワークブック ${h.storage?.workbooks} 冊）・レポート ${h.storage?.reports}`, h.storage?.driver === "static" && (h.storage?.workbooks ?? 0) >= 60 && h.storage?.reports === "on-demand" && h.storage?.persistent === true, h.storage);
   await check(H, "cron 設定あり", h.cron?.configured === true, h.cron);
   await check(H, "合い言葉ゲート 有効", h.gate?.enabled === true, h.gate);
   await check(H, "メール・LINE は 未設定（予定どおり）", h.mail?.deliverable === false && h.line?.messaging === false, { mail: h.mail, line: h.line });
@@ -474,7 +474,8 @@ async function parentLane(A: Tab, db: PrismaClient) {
     const env: NodeJS.ProcessEnv = {
       ...process.env,
       DATABASE_URL: S.DATABASE_URL, DIRECT_URL: S.DIRECT_URL, APP_BASE_URL: BASE, APP_TIMEZONE: "Asia/Tokyo",
-      STORAGE_DRIVER: S.STORAGE_DRIVER || "vercel-blob", BLOB_READ_WRITE_TOKEN: S.BLOB_READ_WRITE_TOKEN,
+      // run16 A: PDF は 置き場所を 使わない（Blob の キーは わたさない）
+      STORAGE_DRIVER: "local", BLOB_READ_WRITE_TOKEN: "",
       LINE_OUTBOX_DIR: path.join(WORK, "line-outbox"), ANTHROPIC_API_KEY: "", LINE_MESSAGING_CHANNEL_ACCESS_TOKEN: "",
     };
     const out = await spawnAsync("npx", ["tsx", "scripts/line-monthly.ts", "--dry-run", "--parent", parentId, "--month", month, "--timeout", "240"], env, 330_000);
@@ -485,20 +486,25 @@ async function parentLane(A: Tab, db: PrismaClient) {
     await A.page.goto(downloadUrl, { waitUntil: "networkidle" });
     await check(P, "ダウンロードページに「ためし さん」", (await A.page.locator("body").innerText()).includes("ためし さん"), undefined, A.page);
     await shot(A.page, "monthly-download");
-    const hrefs = await A.page.locator('a[href*="/d/"]').evaluateAll((as) => as.map((a) => (a as HTMLAnchorElement).href));
+    const hrefs = await A.page.locator('a[href*="/d/"], a[href*="/workbooks/"]').evaluateAll((as) => as.map((a) => (a as HTMLAnchorElement).href));
     const report = hrefs.find((h) => h.endsWith("/report"));
     if (report) {
       const r = await A.page.request.get(report);
       let pages = 0;
       try { pages = (await PDFDocument.load(await r.body(), { updateMetadata: false })).getPageCount(); } catch { /* 下で 失敗 */ }
-      await check(P, `レポートの PDF（${pages} ページ）`, r.status() === 200 && r.headers()["content-type"] === "application/pdf" && pages >= 1, r.status(), A.page);
+      await check(P, `レポートの PDF（その場で 作る・${pages} ページ）`, r.status() === 200 && r.headers()["content-type"] === "application/pdf" && pages >= 1, r.status(), A.page);
     } else await check(P, "レポートの ボタン", false, hrefs.length, A.page);
-    const ws = hrefs.find((h) => h.endsWith("/worksheets"));
+    const ws = hrefs.find((h) => /\/workbooks\/month-\d{2}\.pdf$/.test(h));
     if (ws) {
       const r = await A.page.request.get(ws);
       const b = await r.body();
-      await check(P, `ワークブックの PDF（Vercel Blob から ${Math.round(b.length / 1024)} KB）`, r.status() === 200 && b.subarray(0, 5).toString() === "%PDF-", r.status(), A.page);
+      await check(P, `ワークブックの PDF（しずかな ファイル ${Math.round(b.length / 1024)} KB）`, r.status() === 200 && b.subarray(0, 5).toString() === "%PDF-", r.status(), A.page);
     } else await check(P, "ワークブックの ボタン", false, hrefs.length, A.page);
+    // 合い言葉の cookie が ない ときは ワークブックも 見えない
+    if (ws) {
+      const anon = await fetch(ws, { redirect: "manual" });
+      await check(P, `合い言葉 なしの ワークブックは 401（${anon.status}）`, anon.status === 401, anon.status);
+    }
   });
 
   await flow(P, "退会", A.page, async () => {

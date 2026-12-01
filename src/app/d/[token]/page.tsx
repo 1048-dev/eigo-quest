@@ -7,7 +7,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { isDbUp } from "@/lib/db";
 import { summaryLinesJa } from "@/lib/report/monthlyReport";
-import { findDeliveryByToken } from "@/lib/services/monthlyDeliveryService";
+import { deliveryFileFor, findDeliveryByToken } from "@/lib/services/monthlyDeliveryService";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
@@ -69,11 +69,17 @@ export default async function DownloadPage({ params }: { params: Promise<{ token
       </section>
       <section className="card space-y-3 p-5" aria-label="PDF">
         {view.files.length === 0 && <p className="text-sm">ファイルが見つかりません。</p>}
-        {view.files.map((f) => (
-          <a key={f.id} href={`/d/${encodeURIComponent(token)}/${f.id}`} className="btn btn-coin block text-center" rel="noreferrer">
-            📄 {f.labelJa}{f.bytes > 0 ? `（${sizeLabel(f.bytes)}）` : ""}
-          </a>
-        ))}
+        {view.files.map((f) => {
+          // run16 A: ワークブックは デプロイに 入れた しずかな ファイル（/workbooks/…）へ じかに。レポートは ひらいた ときに 作る
+          const target = deliveryFileFor(view, f.id);
+          if (!target) return null;
+          const href = target.kind === "workbook" ? target.url : `/d/${encodeURIComponent(token)}/${f.id}`;
+          return (
+            <a key={f.id} href={href} className="btn btn-coin block text-center" rel="noreferrer">
+              📄 {f.labelJa}{f.bytes > 0 ? `（${sizeLabel(f.bytes)}）` : ""}
+            </a>
+          );
+        })}
         <p className="text-xs text-[var(--ink-2)]">このリンクは {expires} まで使えます。ほかの方には共有しないでください。ワークブックは A4 で印刷してお使いください。</p>
       </section>
     </div>
