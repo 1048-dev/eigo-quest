@@ -200,7 +200,7 @@ export async function playLesson(page: Page, lessonNo: number, kinds: string[], 
           if (i === 0) await page.waitForTimeout(400);
           await page.getByTestId("teacher-skip").click();
           await page.waitForFunction((prev) => {
-            const el = [...document.querySelectorAll('[data-testid="virtual-classroom"] p')].find((p) => /^\d+ \/ \d+/.test(p.textContent ?? ""));
+            const el = [...document.querySelectorAll('[data-testid="virtual-classroom"] p')].find((p) => /^\d+ \/ \d+　/.test(p.textContent ?? ""));
             const nx = document.querySelector('[data-testid="teacher-next"]')?.textContent ?? "";
             return /れんしゅう/.test(nx) || (el && !el.textContent!.startsWith(`${prev} /`));
           }, m ? Number(m[1]) : 0, { timeout: 10_000 });
@@ -259,7 +259,9 @@ export async function playLesson(page: Page, lessonNo: number, kinds: string[], 
         if (!(await say.isVisible().catch(() => false))) break;
         await setSay(page, (oracle ? await page.locator("div.card.p-6.text-center > p.text-4xl").first().textContent() : await say.getAttribute("data-e2e-say")) ?? "");
         await btn(say, /いってみる/).click();
-        await say.getByText("⭐⭐⭐").waitFor({ timeout: T });
+        // run15 E: ふつうの ビルドの ロケーターは「いってみる」ボタンが ある 部品 → おした あと ボタンが きえて 見つからなく なる。
+        // ほしは speak-check の 部品で まつ
+        await page.getByTestId("speak-check").first().getByText("⭐⭐⭐").waitFor({ timeout: T });
         await btn(page, "つぎの ことば ▶").click();
       }
       await waitText(page, "🎤✨");

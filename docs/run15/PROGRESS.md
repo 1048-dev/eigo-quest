@@ -159,3 +159,35 @@ docs/run14 は なかったので、run15 から はじめた。
 
 ### のこり
 - E（本番への デプロイと 本番の 確認）は この 確認の あとに やる。
+
+## E: 本番への デプロイと 本番の 確認 — 2026-12-01
+
+### けっか
+- `npx --yes vercel@latest deploy --prod --yes` で 本番（https://eigo-quest-iota.vercel.app）に 3 回 デプロイ（READY）。
+- **本番の 確認 `npm run verify:prod -- --skip monthly`: 44 OK / 0 NG（318 秒）**。合い言葉は ひみつの ファイルから 読むだけ（表示しない）。
+  - **エマ先生の 声**: 本番の manifest に 2,027 文・mp3 は Range で 206・レッスン 1 の 先生が 話す とき ElevenLabs の mp3 を ならす・音声が おわって つぎの セグメントへ →「いってみよう」。
+  - **「いってみよう」は まつ**: だまって いる → 3 回 きいて「つぎへ」ボタン（それまで パートは かわらない）→ ボタンを おさないと 15 秒 まっても すすまない → おすと すすむ。「Hello」と いえた → ほめて つぎの パート（3 → 4）。マイクなし → 大きな「いえたよ！」と マイクの せつめい・15 秒 まっても すすまない → おすと すすむ。
+  - レッスン 1 を さいごまで（先生 30/30・カード・TPR・フォニックス・書きとり・発音 4 ことば ⭐⭐⭐・クイズ 8・スピードリスニング 12・かいわ 6 ターン → クリア）、まとめテスト mini-1-5 ごうかく、まとめ動画、としょかん、保護者の 登録 → お子さま → ひきつぎ → お子さまで レッスン 1（DB に COMPLETED）→ **おうちの方ページ**、退会。画面の エラー・5xx 0。
+- 1 回目（毎月の PDF も ふくむ）は 42/46: NG の 2 つは 確認ロボットの まちがい（下）・のこり 2 つは 毎月の PDF（下の「オーナーへ」）。
+
+### みつけた 問題と なおした こと
+- **本番で 声が ElevenLabs に ならなかった**: `/api/tts/manifest.json` が 503。Vercel の ログは「BLOB_Z」（本番の ビルドで SDK の クラス名が みじかく なり、エラーの 種類が わからなかった）→ メッセージも ログに 出す ように して しらべると「403 Forbidden」。直接 よぶと **「Your store is blocked」**。
+  - 原因: Vercel の 無料（Hobby）プランの Blob は **1 か月 2,000 回の 操作（アップロード・一覧）** まで。D で 音声 2,027 こ ＋ manifest を アップロード して こえ、**ストアが とめられた**（よみだし 403。一覧と head は とおる ので /api/health は「つながる」の まま）。
+  - なおし方: 音声を **デプロイに 入れる しずかな ファイル**（`public/tts/manifest.json`・`public/tts/audio/<ハッシュ>.mp3`・約 74 MB）に した。Blob の 操作を つかわない・CDN が Range（iPhone）に こたえる・合い言葉の cookie で まもられる（middleware は ぜんぶの パス）。キャッシュ: 音声 1 年（private・immutable）、manifest 5 分。
+    - ブラウザの URL: `/tts/manifest.json`・`/tts/audio/<ハッシュ>.mp3`（src/lib/speech/ttsConfig.ts）。`/api/tts/...`（Blob）は `--blob` 用に のこした。
+    - `npm run tts:generate`: 既定で `public/tts/` に 書く（`--blob` で いままでの Blob）。public に manifest が なければ 手元の `.data/tts/manifest.json` を つかい（今月 つかった 文字数も ここ → 2 回 はらわない）、public に ない 音声は .data/tts から うつす。今回 ElevenLabs は 0 文字（手元から 2,027 こ うつした だけ）。
+    - `public/tts/` は git に 入れない（.gitignore）。デプロイ（vercel CLI）には 入る。`.data` は デプロイに 送らない（.vercelignore）。音声が ない デプロイでも こわれない（ブラウザの 読み上げ）。
+    - 来月は `npm run tts:generate && npx --yes vercel@latest deploy --prod --yes`（VOICE.md を なおした）。
+  - Blob の エラーの 種類: 本番の ビルドで クラス名が みじかく なっても SDK の メッセージ（「Vercel Blob: …」）で みわける（ない → null、403 → BLOB_ACCESS）。ログには トークンを けした みじかい メッセージも 出す。テスト tests/storage-vercel-blob.test.ts に 1 つ 追加。
+- 確認ロボットの まちがい（アプリでは ない）:
+  - 本番の ビルド（正解の しかけ なし）の 発音ステップで、「いってみる」を おした あと その ボタンの ある 部品の ロケーターで ⭐⭐⭐ を まって いた → ボタンが きえて 見つからない。speak-check の 部品で まつ ように した（scripts/lib/e2eRobot.ts）。
+  - 「n / m」の パート番号を さがす とき SpeakCheck の「1 / 3 かいめ」を ひろって いた → 全角スペース（「3 / 30　くりかえし」）まで みる。
+- verify:prod に run15 の「声」の 区分を 追加（上の 11 項目。`--skip voice` で とばせる）。スクリーンショットは docs/run15/screens/prod/（git に 入れない）。
+
+### オーナーへ（だいじ）
+- **Vercel Blob の ストアが とめられて いる ので、毎月の 学習レポート・ワークブックの PDF（LINE 月間レポート・ダウンロードページ）が いま つかえません**（確認で `BLOB_STORE_SUSPENDED`）。レッスン・テスト・おうちの方ページ・声は Blob を つかわない ので だいじょうぶです。
+  - なおす には どちらか: (1) Vercel の ダッシュボードで Blob の つかった 量を 見て、つぎの 月の 期間で もとに もどるのを まつ。(2) Vercel を Pro に する（Blob の 上限が ずっと 大きい）。もどった あと `npm run verify:prod` で 毎月の PDF も OK に なるか たしかめて ください。
+  - これからは 声で Blob を つかわない ので、来月 音声を ふやしても 上限には ふれません。
+
+### 確認
+- tsc（アプリ・scripts）OK、vitest 2,873 OK（storage の テスト ＋1）、next build OK、run15-voice-check（手元・しずかな ファイル）ぜんぶ OK、本番 verify:prod 44/44。

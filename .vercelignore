@@ -22,3 +22,6 @@ exports/teacher/*
 docs/run7/screens/smoke-final/
 docs/run8/screens/smoke/
 docs/run9/screens/
+
+# run15 E: 手元の データ（音声の コピー .data/tts など）は 送らない。音声は public/tts/ に 入れて 送る
+.data

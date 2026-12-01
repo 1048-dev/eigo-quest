@@ -13,13 +13,16 @@
   - いまの プラン（1 か月 約 9 万 文字 つかう）だと L1〜360 まで 約 9 か月、ぜんぶ で 約 38 か月。
     早く そろえたい ときは プランを 上げる（Pro: 1 か月 50 万 文字 → L1〜360 は 2 か月）と 同じ コマンドで その ぶん すすむ。
 
-## 来月 つづける（コマンド 1 つ）
+## 来月 つづける（コマンド 1 行）
 ```
-npm run tts:generate
+npm run tts:generate && npx --yes vercel@latest deploy --prod --yes
 ```
 - もう ある 音声は とばす（manifest と 手元の .data/tts を 見る）ので、レッスン 47 から つづきを つくる。
 - ひみつの ファイルは デスクトップの `eigo-quest-secrets.txt` を 自動で 読む（ちがう 場所なら `-- --secrets <ファイル>`）。キーは 表示しない。
-- アップロードした 音声は **デプロイ しなくても** 本番で つかわれる（ブラウザは /api/tts/manifest.json を 5 分 キャッシュで 読む）。
+- **run15 E で かわった こと**: 音声は `public/tts/`（git には 入れない）に 置き、**デプロイ した とき** 本番に 出る（ブラウザは `/tts/manifest.json` と `/tts/audio/<ハッシュ>.mp3`。合い言葉の cookie で まもられる）。
+  - わけ: さいしょは 本番の Vercel Blob に アップロード したが、Vercel の 無料（Hobby）プランの Blob は **1 か月 2,000 回の 操作（アップロード・一覧）** まで で、2,027 この アップロードで こえて **ストアが とめられた**（「Your store is blocked」・よみだしも 403）。しずかな ファイルなら Blob の 操作を つかわない。
+  - デプロイは この PC の フォルダ から（`public/tts/` が この PC に ある）。べつの PC から デプロイ するときは さきに `npm run tts:generate`（手元の .data/tts から うつす）。音声が ない デプロイでも こわれない（ブラウザの 読み上げに なる）。
+  - Blob に 置きたい とき（Vercel を 有料に した とき）だけ `npm run tts:generate -- --blob`。
 - さきに 何が つくられるか 見るだけ: `npm run tts:generate -- --dry-run`
 
 ## クォータ（のこりの 文字数）の しくみ
@@ -40,7 +43,7 @@ npm run tts:generate
 
 ## しくみ（かいはつ メモ）
 - キー: 読む 文字（記号・絵文字を とった もの）＋ 声の 設定 の ハッシュ（`src/lib/speech/ttsKey.ts`）。同じ 文は どの レッスンでも 1 つの ファイル。
-- 置き場所: 本番の Vercel Blob（private）の `tts/audio/<ハッシュ>.mp3` と `tts/manifest.json`。ブラウザは `/api/tts/<名前>`（合い言葉の cookie で まもる・iPhone の ため Range に こたえる）。
+- 置き場所（run15 E から）: `public/tts/audio/<ハッシュ>.mp3` と `public/tts/manifest.json`（デプロイに 入る しずかな ファイル・合い言葉の cookie で まもる・CDN が Range に こたえる・音声は 1 年 キャッシュ、manifest は 5 分）。`/api/tts/<名前>`（Blob から）も のこして いる（`--blob` の とき用）。
 - プレイヤー: 先生の セグメントは まるごと 1 つの 音声（字幕と 口は 音声の 位置から）。一時停止は とめて 再開で つづきから。ゆっくり／ふつう／はやい は playbackRate（ピッチは かわらない）。
   タップで きく・カード・お手本・ほめことば も 同じ（`speak()` が さきに 音声を さがす）。**音声が ない・とれない（オフライン など）ときは いままでの ブラウザの 読み上げ**。
 - 手元の .data/tts/ に 音声の コピー（約 74 MB・git には 入れない）。アップロードに 失敗しても お金を 2 回 はらわない。

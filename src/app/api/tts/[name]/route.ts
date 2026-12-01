@@ -2,6 +2,7 @@ import { getStorage } from "@/lib/storage";
 import { TTS_MANIFEST_KEY, ttsAudioKey } from "@/lib/speech/ttsConfig";
 import { isTtsHash } from "@/lib/speech/ttsKey";
 import { parseByteRange } from "@/lib/speech/ttsRange";
+import { safeBlobMessage } from "@/lib/storage/vercelBlob";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -45,7 +46,7 @@ export async function GET(req: Request, { params }: { params: Promise<{ name: st
     }
     return new Response(new Uint8Array(data), { headers: { ...headers, "content-length": String(data.length) } });
   } catch (e) {
-    console.error(`[tts] storage ${(e as { code?: string; name?: string } | null)?.code ?? (e as Error)?.name ?? "Error"}`);
+    console.error(`[tts] storage ${(e as { code?: string; name?: string } | null)?.code ?? (e as Error)?.name ?? "Error"} ${safeBlobMessage(e)}`);
     return new Response("unavailable", { status: 503, headers: { ...base, "cache-control": "no-store" } });
   }
 }

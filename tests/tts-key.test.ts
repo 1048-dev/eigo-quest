@@ -45,7 +45,9 @@ describe("ttsHash", () => {
   it("置き場所の キー・URL", () => {
     const h = ttsHash("Hi!");
     expect(ttsAudioKey(h)).toBe(`tts/audio/${h}.mp3`);
-    expect(ttsAudioUrl(h)).toBe(`/api/tts/${h}.mp3`);
+    expect(ttsAudioUrl(h)).toBe(`/tts/audio/${h}.mp3`);
+    // run15 E: URL は デプロイの しずかな ファイル（public/ + キー）。Blob の 操作を つかわない
+    expect(`/${ttsAudioKey(h)}`).toBe(ttsAudioUrl(h));
   });
 });
 

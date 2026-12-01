@@ -15,6 +15,12 @@ export const TTS_VOICE = {
 /** 置き場所の キー（manifest は 1 つ・音声は ハッシュ名） */
 export const TTS_MANIFEST_KEY = "tts/manifest.json";
 export const ttsAudioKey = (hash: string) => `tts/audio/${hash}.mp3`;
-/** ブラウザが とりに いく URL（/api/tts/<名前>。合い言葉の cookie で まもられる） */
-export const TTS_MANIFEST_URL = "/api/tts/manifest.json";
-export const ttsAudioUrl = (hash: string) => `/api/tts/${hash}.mp3`;
+/**
+ * ブラウザが とりに いく URL。run15 E: デプロイに 入れた しずかな ファイル（public/tts/。合い言葉の cookie で まもられる）。
+ * Vercel Blob（/api/tts/<名前>）は 無料プランの 操作の 上限（1 か月 2,000 回）を アップロードで こえて ストアが とめられた ため
+ * やめた。しずかな ファイルは CDN が Range（iPhone の Safari）にも こたえる。
+ */
+export const TTS_MANIFEST_URL = "/tts/manifest.json";
+export const ttsAudioUrl = (hash: string) => `/tts/audio/${hash}.mp3`;
+/** デプロイに 入れる 場所（public/ の 下。キーと おなじ 形: tts/manifest.json・tts/audio/<ハッシュ>.mp3） */
+export const TTS_PUBLIC_DIR = "public";

@@ -1,5 +1,6 @@
 /**
- * run15 D: エマ先生の 声を ElevenLabs で 前もって つくり、本番の 置き場所（Vercel Blob）に 置く。
+ * run15 D: エマ先生の 声を ElevenLabs で 前もって つくり、public/tts/ に 置く（run15 E から。つぎの デプロイで 本番に 出る）。
+ *   --blob をつけると 本番の Vercel Blob に 置く（無料プランは 1 か月 2,000 回の 操作で ストアが とまるので 有料プランの とき だけ）。
  *
  *   npm run tts:generate -- --dry-run      # 文の 数・文字数・のこりの 文字数（クォータ）だけ 見る（音声は つくらない）
  *   npm run tts:generate -- --voices       # アカウントで つかえる 声の 一覧（名前・ID・性別・なまり）
@@ -46,6 +47,26 @@ const num = (name: string, def: number) => {
 if (has("help") || has("h")) {
   console.log("使い方: npm run tts:generate [-- --dry-run | --voices] [-- --ratio 0.9] [-- --max-chars N] [-- --from N --to N] [-- --concurrency 3] [-- --timeout 10800] [-- --secrets <file>]");
   process.exit(0);
+}
+
+/** run15 E: デプロイに 入れる public/ の 下に 置く（キー tts/... → public/tts/...） */
+function publicDirStorage(root: string) {
+  const file = (key: string) => {
+    if (!/^tts\/[0-9a-z/._-]+$/.test(key) || key.includes("..")) throw new Error(`おかしな キー: ${key}`);
+    return path.join(root, ...key.split("/"));
+  };
+  return {
+    description: `デプロイの しずかな ファイル（${path.relative(process.cwd(), root) || "."}/tts）`,
+    async get(key: string): Promise<Uint8Array | null> {
+      const f = file(key);
+      return existsSync(f) ? new Uint8Array(await readFile(f)) : null;
+    },
+    async put(key: string, data: Uint8Array): Promise<void> {
+      const f = file(key);
+      mkdirSync(path.dirname(f), { recursive: true });
+      await writeFile(f, data);
+    },
+  };
 }
 
 /** ひみつの ファイル（KEY=VALUE）を 読んで、まだ ない 環境変数だけ 入れる。値は 表示しない */
@@ -180,7 +201,7 @@ async function main(): Promise<number> {
   const killer = setTimeout(() => { console.error(`⏱ ${timeoutSec + 120} 秒を こえたので 中止`); process.exit(3); }, (timeoutSec + 120) * 1000);
   killer.unref();
 
-  const { TTS_VOICE, TTS_MANIFEST_KEY, ttsAudioKey } = await import("@/lib/speech/ttsConfig");
+  const { TTS_VOICE, TTS_MANIFEST_KEY, TTS_PUBLIC_DIR, ttsAudioKey } = await import("@/lib/speech/ttsConfig");
 
   if (has("voices")) {
     const r = await api("/v1/voices", {}, 30_000);
@@ -218,14 +239,23 @@ async function main(): Promise<number> {
     return has("dry-run") ? 0 : 2;
   }
 
-  // 置き場所（本番の Vercel Blob）と いまの manifest
-  process.env.STORAGE_DRIVER ||= "vercel-blob";
-  const { getStorage, storageConfig } = await import("@/lib/storage");
-  const cfg = storageConfig();
-  if (cfg.missing.length) { console.error(`置き場所の 設定が 足りません: ${cfg.missing.join(", ")}`); return 2; }
-  const storage = getStorage();
+  // 置き場所と いまの manifest。
+  // run15 E: 既定は デプロイに 入れる public/tts/（Vercel Blob の 無料プランは 1 か月 2,000 回の 操作で ストアが とめられる。
+  // 2,027 この アップロードで こえて しまった）。つくった あと `npx --yes vercel@latest deploy --prod --yes` で 本番に 出る。
+  // --blob を つけた ときだけ 本番の Vercel Blob（有料プランに した とき など）。
+  let storage: { description: string; get(key: string): Promise<Uint8Array | null>; put(key: string, data: Uint8Array, contentType?: string): Promise<void> };
+  if (has("blob")) {
+    process.env.STORAGE_DRIVER ||= "vercel-blob";
+    const { getStorage, storageConfig } = await import("@/lib/storage");
+    const cfg = storageConfig();
+    if (cfg.missing.length) { console.error(`置き場所の 設定が 足りません: ${cfg.missing.join(", ")}`); return 2; }
+    storage = getStorage();
+  } else {
+    storage = publicDirStorage(path.join(process.cwd(), TTS_PUBLIC_DIR));
+  }
   let manifest: Manifest = { version: 1, voiceId: TTS_VOICE.voiceId, voiceName: TTS_VOICE.voiceName, modelId: TTS_VOICE.modelId, updatedAt: "", chars: 0, hashes: [] };
-  const raw = await storage.get(TTS_MANIFEST_KEY);
+  // 置き場所に manifest が なければ 手元の .data/tts/manifest.json（今月 つかった 文字数も ここに ある → 2 回 はらわない）
+  const raw = (await storage.get(TTS_MANIFEST_KEY)) ?? (existsSync(path.join(process.cwd(), ".data", "tts", "manifest.json")) ? new Uint8Array(readFileSync(path.join(process.cwd(), ".data", "tts", "manifest.json"))) : null);
   if (raw) {
     try { manifest = { ...manifest, ...(JSON.parse(Buffer.from(raw).toString("utf8")) as Manifest) }; } catch { console.log("   manifest が こわれて いる ので あたらしく つくります"); }
   }
@@ -266,6 +296,18 @@ async function main(): Promise<number> {
   }
 
   const done = new Set(manifest.hashes);
+  if (!has("blob")) {
+    // public/tts に ない 音声は 手元の .data/tts から うつす（なければ「まだ ない」に もどす。お金を かけずに 手元から つくりなおせる）
+    const pubAudio = (h: string) => path.join(process.cwd(), TTS_PUBLIC_DIR, ttsAudioKey(h));
+    let copied = 0, missing = 0;
+    for (const h of [...done]) {
+      if (existsSync(pubAudio(h))) continue;
+      const cached = path.join(process.cwd(), ".data", "tts", `${h}.mp3`);
+      if (existsSync(cached)) { await storage.put(ttsAudioKey(h), new Uint8Array(await readFile(cached))); copied++; }
+      else { done.delete(h); missing++; }
+    }
+    if (copied || missing) console.log(`   public/tts へ 手元から うつした ${copied}・手元にも ない ${missing}（つくりなおし）`);
+  }
   const pending = jobs.filter((j) => !done.has(j.hash));
   const pendingChars = pending.reduce((a, j) => a + ttsChars(j.text), 0);
   console.log(`   置き場所: ${storage.description}・もう ある ${jobs.length - pending.length}・のこり ${pending.length} 文（${pendingChars.toLocaleString()} 文字）`);

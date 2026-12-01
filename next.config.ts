@@ -35,6 +35,9 @@ const nextConfig: NextConfig = {
           { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
         ],
       },
+      // run15 E: エマ先生の 声（public/tts。合い言葉の cookie で まもられる ので private）。音声は 中身が かわらない（ハッシュ名）
+      { source: "/tts/audio/:file*", headers: [{ key: "Cache-Control", value: "private, max-age=31536000, immutable" }] },
+      { source: "/tts/manifest.json", headers: [{ key: "Cache-Control", value: "private, max-age=300" }] },
       { source: "/reset-password", headers: tokenPage },
       { source: "/verify-email", headers: tokenPage },
     ];

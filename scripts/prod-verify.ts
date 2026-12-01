@@ -7,6 +7,7 @@
  *
  * しらべる こと: /api/health → 合い言葉ゲート（画面で 入力）→ スタート画面 → おためし → レッスン1（先生の 授業 → … → クリア）
  *   → テスト（レッスン2〜5 を クリアして まとめテスト mini-1-5）→ まとめ動画 → としょかん → 保護者の 登録 → お子さま 追加・ひきつぎ
+ *   → run15: エマ先生の 声（ElevenLabs の mp3）・「いってみよう」は いえるまで すすまない（だまる → 3 回で つぎへ・いえた → すすむ・マイクなし → いえたよ！）
  *   → お子さまで レッスン1 → おうちの方ページ → 毎月の PDF（dry-run）の ダウンロードページ → 退会（テストの アカウントを 消す）
  *
  * ひみつ（合い言葉・DB の URL・トークン）は 画面にも ログにも 出さない。DB は 読むだけ（保護者 ID と 退会の たしかめ）。
@@ -27,7 +28,7 @@ import { buildLessonFlow } from "../src/lib/curriculum/questions";
 import { loadStory } from "../src/lib/library/catalog";
 
 const ROOT = path.resolve(__dirname, "..");
-const SHOTS = path.join(ROOT, "docs", "run13", "screens");
+const SHOTS = path.join(ROOT, "docs", "run15", "screens", "prod");
 const WORK = path.join(ROOT, ".tmp", "prod-verify");
 const SECRETS = argOf("secrets") ?? path.join(os.homedir(), "Desktop", "eigo-quest-secrets.txt");
 const SKIP = (argOf("skip") ?? "").split(",").map((s) => s.trim()).filter(Boolean);
@@ -178,6 +179,129 @@ async function enterGate(t: Tab) {
   await t.page.waitForURL(/\/welcome$/);
   const c = (await t.ctx.cookies()).find((x) => x.name === "eq_site_gate");
   await check(G, "合い言葉で 入る → スタート画面・cookie（httpOnly・Secure）", !!c && c.httpOnly && c.secure, c && { httpOnly: c.httpOnly, secure: c.secure, sameSite: c.sameSite }, t.page);
+}
+
+// ---------------------------------------------------------------------------
+// 1.5 run15 E: エマ先生の 声（ElevenLabs の mp3）と「いってみよう」が まつ こと（レッスン1・本番）
+// ---------------------------------------------------------------------------
+/** HTMLMediaElement.play を 数える（/tts/audio/ の mp3 だけ） */
+const PLAY_COUNTER = "(() => { const p = HTMLMediaElement.prototype.play; window.__plays = []; HTMLMediaElement.prototype.play = function () { if (this.src && this.src.indexOf('/tts/audio/') >= 0) window.__plays.push(this.src); return p.apply(this, arguments); }; })()";
+/** マイクが ない きかい（SpeechRecognition を けす） */
+const NO_MIC = "(() => { try { delete window.SpeechRecognition; delete window.webkitSpeechRecognition; } catch (e) {} window.SpeechRecognition = undefined; window.webkitSpeechRecognition = undefined; })()";
+/** 先生の 授業の「n / m　パートの 名前」の n（全角スペースまで みる。SpeakCheck の「1 / 3 かいめ」と まちがえない） */
+const segNo = (page: Page) => page.evaluate(() => {
+  const el = [...document.querySelectorAll('[data-testid="virtual-classroom"] p')].find((p) => /^\d+ \/ \d+　/.test(p.textContent ?? ""));
+  return Number(/^(\d+) \//.exec(el?.textContent ?? "")?.[1] ?? 0);
+});
+
+async function voiceLane(browser: Browser, A: Tab) {
+  const V = "voice";
+  const man = await api<{ hashes?: string[] }>(A.page, "/tts/manifest.json");
+  const hashes = man.json?.hashes ?? [];
+  await check(V, `manifest: ${hashes.length} 文の 音声`, man.status === 200 && hashes.length > 1000, man.status);
+  if (hashes[0]) {
+    const r = await A.ctx.request.get(`${BASE}/tts/audio/${hashes[0]}.mp3`, { headers: { range: "bytes=0-1" } });
+    await check(V, `mp3 を Range で とれる（${r.status()}）`, r.status() === 206 && (await r.body()).length === 2, r.status());
+  }
+
+  // (a) マイクは あるが 子どもが だまって いる（にせの 認識が なにも きこえない）
+  await flow(V, "先生の mp3・だまって いると すすまない", A.page, async () => {
+    const ctx = await browser.newContext({ viewport: PHONE, locale: "ja-JP", timezoneId: "Asia/Tokyo" });
+    await ctx.addCookies((await A.ctx.cookies()).filter((c) => c.name === "eq_site_gate" || c.name === "eq_trial_learner"));
+    await ctx.addInitScript({ content: FAKE_MEDIA });
+    await ctx.addInitScript({ content: PLAY_COUNTER });
+    const page = await ctx.newPage();
+    const errors: string[] = [];
+    const mp3: number[] = [];
+    page.on("pageerror", (e) => errors.push(e.message.slice(0, 200)));
+    page.on("response", (r) => { if (/\/tts\/audio\/[0-9a-z]{22}\.mp3/.test(r.url())) mp3.push(r.status()); });
+    try {
+      await page.goto(`${BASE}/lesson/1`, { waitUntil: "domcontentloaded" });
+      await page.getByTestId("teacher-start").waitFor({ timeout: 45_000 });
+      await page.waitForTimeout(1500);
+      await page.getByTestId("teacher-start").click();
+      await page.waitForTimeout(6000);
+      const plays = (await page.evaluate("window.__plays")) as string[];
+      await check(V, `先生が 話す とき ElevenLabs の mp3 を ならす（play ${plays.length} 回・mp3 ${mp3.filter((s) => s === 200 || s === 206).length} こ）`, plays.length >= 1 && mp3.some((s) => s === 200 || s === 206), { plays: plays.length, mp3 }, page);
+      const sc = page.getByTestId("virtual-classroom").getByTestId("speak-check").first();
+      const got = await sc.waitFor({ timeout: 90_000 }).then(() => true).catch(() => false);
+      await check(V, "音声が おわって つぎの セグメントへ →「いってみよう」", got, undefined, page);
+      if (!got) return;
+      await shot(page, "voice-speak-check", false);
+      const seg = await segNo(page);
+      // 3 回 きいて だまって いる → お手本 → もういちど … →「つぎへ」ボタン（それまで すすまない）
+      const nextBtn = page.getByTestId("speak-next");
+      const shown = await nextBtn.waitFor({ timeout: 90_000 }).then(() => true).catch(() => false);
+      const heard = (await page.evaluate("window.__e2eHeard || 0")) as number;
+      await check(V, `だまって いると 3 回 きいて「つぎへ」ボタン（きいた ${heard} 回・パート ${seg} の まま）`, shown && heard >= 3 && (await segNo(page)) === seg, { shown, heard, seg, now: await segNo(page) }, page);
+      await page.waitForTimeout(15_000);
+      const still = (await segNo(page)) === seg && (await nextBtn.isVisible().catch(() => false));
+      await check(V, "「つぎへ」を おさないと 15 秒 まっても すすまない", still, { seg, now: await segNo(page) }, page);
+      await shot(page, "voice-speak-next", false);
+      await nextBtn.click();
+      await page.waitForFunction((s) => {
+        const el = [...document.querySelectorAll('[data-testid="virtual-classroom"] p')].find((p) => /^\d+ \/ \d+　/.test(p.textContent ?? ""));
+        return Number(/^(\d+) \//.exec(el?.textContent ?? "")?.[1] ?? 0) > s || !document.querySelector('[data-testid="speak-check"]');
+      }, seg, { timeout: 30_000 });
+      await check(V, "「つぎへ」を おすと すすむ", true);
+      await check(V, "画面の エラー なし（声）", errors.length === 0, errors.slice(0, 3), page);
+    } finally {
+      await ctx.close();
+    }
+  });
+
+  // (b) いえた → ほめて すすむ
+  await flow(V, "いえたら すすむ", A.page, async () => {
+    const ctx = await browser.newContext({ viewport: PHONE, locale: "ja-JP", timezoneId: "Asia/Tokyo" });
+    await ctx.addCookies((await A.ctx.cookies()).filter((c) => c.name === "eq_site_gate" || c.name === "eq_trial_learner"));
+    await ctx.addInitScript({ content: FAKE_MEDIA });
+    await ctx.addInitScript({ content: "window.__e2eSay = 'hello'" });
+    const page = await ctx.newPage();
+    try {
+      await page.goto(`${BASE}/lesson/1`, { waitUntil: "domcontentloaded" });
+      await page.getByTestId("teacher-start").waitFor({ timeout: 45_000 });
+      await page.getByTestId("teacher-start").click();
+      const sc = page.getByTestId("virtual-classroom").getByTestId("speak-check").first();
+      await sc.waitFor({ timeout: 90_000 });
+      const seg = await segNo(page);
+      const moved = await page.waitForFunction((s) => {
+        const el = [...document.querySelectorAll('[data-testid="virtual-classroom"] p')].find((p) => /^\d+ \/ \d+　/.test(p.textContent ?? ""));
+        return Number(/^(\d+) \//.exec(el?.textContent ?? "")?.[1] ?? 0) > s;
+      }, seg, { timeout: 45_000 }).then(() => true).catch(() => false);
+      await check(V, `「Hello」と いえた → ほめて つぎの パートへ（パート ${seg} → ${await segNo(page)}）`, moved, { seg, now: await segNo(page) }, page);
+    } finally {
+      await ctx.close();
+    }
+  });
+
+  // (c) マイクが ない →「いえたよ！」を まつ
+  await flow(V, "マイクなし →「いえたよ！」", A.page, async () => {
+    const ctx = await browser.newContext({ viewport: PHONE, locale: "ja-JP", timezoneId: "Asia/Tokyo" });
+    await ctx.addCookies((await A.ctx.cookies()).filter((c) => c.name === "eq_site_gate" || c.name === "eq_trial_learner"));
+    await ctx.addInitScript({ content: FAKE_MEDIA });
+    await ctx.addInitScript({ content: NO_MIC });
+    const page = await ctx.newPage();
+    try {
+      await page.goto(`${BASE}/lesson/1`, { waitUntil: "domcontentloaded" });
+      await page.getByTestId("teacher-start").waitFor({ timeout: 45_000 });
+      await page.getByTestId("teacher-start").click();
+      const self = page.getByTestId("speak-self");
+      await self.waitFor({ timeout: 90_000 });
+      const seg = await segNo(page);
+      await page.waitForTimeout(15_000);
+      const help = await page.getByTestId("mic-help").isVisible().catch(() => false);
+      await check(V, `マイクなし: 大きな「いえたよ！」・マイクの せつめい・15 秒 まっても すすまない（パート ${seg}）`, (await segNo(page)) === seg && (await self.isVisible()) && help, { seg, now: await segNo(page), help }, page);
+      await shot(page, "voice-self-done", false);
+      await self.click();
+      const moved = await page.waitForFunction((s) => {
+        const el = [...document.querySelectorAll('[data-testid="virtual-classroom"] p')].find((p) => /^\d+ \/ \d+　/.test(p.textContent ?? ""));
+        return Number(/^(\d+) \//.exec(el?.textContent ?? "")?.[1] ?? 0) > s;
+      }, seg, { timeout: 45_000 }).then(() => true).catch(() => false);
+      await check(V, "「いえたよ！」で すすむ", moved, undefined, page);
+    } finally {
+      await ctx.close();
+    }
+  });
 }
 
 // ---------------------------------------------------------------------------
@@ -420,7 +544,7 @@ async function main() {
   const t0 = Date.now();
   await healthAndGate();
   const db = new PrismaClient({ datasources: { db: { url: S.DIRECT_URL || S.DATABASE_URL } } });
-  const browser = await chromium.launch();
+  const browser = await chromium.launch({ args: ["--autoplay-policy=no-user-gesture-required"] });
   try {
     const A = await newTab(browser, PHONE);
     if (process.argv.includes("--gate-api")) {
@@ -431,6 +555,7 @@ async function main() {
     } else await flow("gate", "合い言葉", A.page, () => enterGate(A));
     if (!(await A.ctx.cookies()).some((c) => c.name === "eq_site_gate")) throw new Error("合い言葉ゲートを とおれないので ここで やめる");
     await trialLane(browser, A);
+    if (!SKIP.includes("voice")) await voiceLane(browser, A);
     // 保護者の 画面は タブレットの 大きさで（おなじ cookie の まま）
     await A.page.setViewportSize(TABLET);
     await parentLane(A, db);

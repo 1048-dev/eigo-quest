@@ -31,3 +31,8 @@ docs/run9/screens/
 .run10-*/
 .run11-*/
 .run[0-9]*-*/
+
+# run15 E: エマ先生の 声（npm run tts:generate が つくる。デプロイには 入る・git には 入れない 約 74 MB〜）
+/public/tts/
+# run15 E: 本番の 確認の スクリーンショット（npm run verify:prod が 毎回 つくる・約 20 MB）
+/docs/run15/screens/prod/

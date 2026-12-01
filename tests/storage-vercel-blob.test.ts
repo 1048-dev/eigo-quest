@@ -114,6 +114,24 @@ describe("Vercel Blob の置き場所", () => {
     expect(String(e2.message)).not.toContain(TOKEN);
     expect(await s.ping()).toEqual({ ok: false, detail: "BLOB_ACCESS" });
   });
+
+  it("run15 E: 本番の ビルドで クラス名が みじかく なっても メッセージで みわける（ない → null・403 → BLOB_ACCESS）", async () => {
+    const { api } = fakeBlob();
+    // 本番の ビルドでは BlobNotFoundError なども "z" の ような 名前に なる
+    class z extends Error {}
+    const min: BlobApi = {
+      ...api,
+      head: async () => { throw new z("Vercel Blob: The requested blob does not exist"); },
+      get: async () => { throw new z("Vercel Blob: Failed to fetch blob: 403 Forbidden"); },
+    };
+    const s = new VercelBlobStorage({ token: TOKEN, prefix: "" }, { api: min });
+    expect(await s.head("a.pdf")).toBeNull();
+    const e = await s.get("a.pdf").catch((x) => x);
+    expect(e).toBeInstanceOf(StorageError);
+    expect(e.code).toBe("BLOB_ACCESS");
+    expect(String(e.message)).toContain("403");
+    expect(String(e.message)).not.toContain(TOKEN);
+  });
 });
 
 describe("設定のえらび方（vercel-blob）", () => {

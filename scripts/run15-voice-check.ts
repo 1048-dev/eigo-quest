@@ -58,16 +58,16 @@ async function main() {
       try { if ((await fetch(`${BASE}/api/health`)).status < 600) break; } catch { /* まだ */ }
       await new Promise((r) => setTimeout(r, 1000));
     }
-    const man = await fetch(`${BASE}/api/tts/manifest.json`);
+    const man = await fetch(`${BASE}/tts/manifest.json`);
     const { hashes } = (await man.json()) as { hashes: string[] };
     check(`manifest: ${hashes.length} 文の 音声`, man.ok && hashes.length > 0);
-    const r206 = await fetch(`${BASE}/api/tts/${hashes[0]}.mp3`, { headers: { range: "bytes=0-1" } });
+    const r206 = await fetch(`${BASE}/tts/audio/${hashes[0]}.mp3`, { headers: { range: "bytes=0-1" } });
     check(`mp3 を Range で とれる（${r206.status} ${r206.headers.get("content-range")}）`, r206.status === 206 && (await r206.arrayBuffer()).byteLength === 2);
-    const full = await fetch(`${BASE}/api/tts/${hashes[0]}.mp3`);
+    const full = await fetch(`${BASE}/tts/audio/${hashes[0]}.mp3`);
     const buf = new Uint8Array(await full.arrayBuffer());
     check(`mp3 ぜんぶ（${buf.length} バイト・${full.headers.get("content-type")}）`, full.ok && buf.length > 1000 && full.headers.get("content-type") === "audio/mpeg");
-    check("ない 音声は 404", (await fetch(`${BASE}/api/tts/${"0".repeat(22)}.mp3`)).status === 404);
-    check("おかしな 名前は 404", (await fetch(`${BASE}/api/tts/..%2Fsecret.mp3`)).status === 404);
+    check("ない 音声は 404", (await fetch(`${BASE}/tts/audio/${"0".repeat(22)}.mp3`)).status === 404);
+    check("おかしな 名前は 404", (await fetch(`${BASE}/tts/audio/..%2Fsecret.mp3`)).status === 404);
 
     const browser = await chromium.launch({ args: ["--autoplay-policy=no-user-gesture-required"] });
     const ctx = await browser.newContext({ viewport: { width: 375, height: 812 }, locale: "ja-JP" });
@@ -76,9 +76,9 @@ async function main() {
     const mp3: { url: string; status: number }[] = [];
     page.on("pageerror", (e) => errors.push(String(e)));
     page.on("console", (m) => { if (m.type() === "error" && !/Failed to load resource|ERR_CONNECTION|500 \(Internal/.test(m.text())) errors.push(m.text()); });
-    page.on("response", (res) => { if (/\/api\/tts\/[0-9a-z]{22}\.mp3/.test(res.url())) mp3.push({ url: res.url(), status: res.status() }); });
+    page.on("response", (res) => { if (/\/tts\/audio\/[0-9a-z]{22}\.mp3/.test(res.url())) mp3.push({ url: res.url(), status: res.status() }); });
     // 音声が ほんとうに ならされたか（HTMLMediaElement.play を 数える）
-    await page.addInitScript("(() => { const p = HTMLMediaElement.prototype.play; window.__plays = []; HTMLMediaElement.prototype.play = function () { if (this.src && this.src.indexOf('/api/tts/') >= 0) window.__plays.push(this.src); return p.apply(this, arguments); }; })()");
+    await page.addInitScript("(() => { const p = HTMLMediaElement.prototype.play; window.__plays = []; HTMLMediaElement.prototype.play = function () { if (this.src && this.src.indexOf('/tts/audio/') >= 0) window.__plays.push(this.src); return p.apply(this, arguments); }; })()");
     await page.goto(`${BASE}/lesson/1`, { waitUntil: "domcontentloaded" });
     await page.waitForSelector("[data-testid=virtual-classroom]", { timeout: 45_000 });
     await page.waitForTimeout(1500);

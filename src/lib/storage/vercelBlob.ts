@@ -34,10 +34,27 @@ function errorKind(e: unknown): string {
   const ctor = (e as { constructor?: { name?: string } } | null)?.constructor?.name;
   const name = (e as Error | null)?.name;
   if (ctor && ctor.startsWith("Blob")) return ctor;
+  // run15 E: 本番の ビルドでは クラス名が みじかく なる（"z" など）→ SDK の メッセージ（"Vercel Blob: …"）で みわける
+  const msg = String((e as Error | null)?.message ?? "");
+  if (/^Vercel Blob: /.test(msg)) {
+    if (/does not exist|not found/i.test(msg)) return "BlobNotFoundError";
+    if (/access denied|forbidden|403/i.test(msg)) return "BlobAccessError";
+    if (/Failed to fetch blob: (\d+)/.test(msg)) return `BlobHttp${/Failed to fetch blob: (\d+)/.exec(msg)![1]}Error`;
+    return "BlobError";
+  }
   return name && name !== "Error" ? name : ctor || "Error";
 }
 
 const isNotFound = (e: unknown) => errorKind(e) === "BlobNotFoundError";
+
+/** ログ用: SDK の メッセージから トークンらしい ものを けした みじかい 文 */
+export function safeBlobMessage(e: unknown): string {
+  return String((e as Error | null)?.message ?? "")
+    .replace(/vercel_blob_rw_[A-Za-z0-9_]+/g, "***")
+    .replace(/Bearer\s+\S+/gi, "Bearer ***")
+    .replace(/[A-Za-z0-9_-]{32,}/g, "***")
+    .slice(0, 160);
+}
 
 /** SDK のエラーを 秘密の入らない StorageError に かえる */
 function wrap(op: string, e: unknown, aborted: boolean): StorageError {
@@ -45,7 +62,7 @@ function wrap(op: string, e: unknown, aborted: boolean): StorageError {
   if (aborted) return new StorageError("TIMEOUT", `Blob ${op}: timeout`);
   const name = errorKind(e);
   const code = name.replace(/^Blob/, "").replace(/Error$/, "").replace(/([a-z])([A-Z])/g, "$1_$2").toUpperCase() || "ERROR";
-  return new StorageError(`BLOB_${code}`, `Blob ${op}: ${name}`);
+  return new StorageError(`BLOB_${code}`, `Blob ${op}: ${name} ${safeBlobMessage(e)}`.trim());
 }
 
 export class VercelBlobStorage implements ObjectStorage {
