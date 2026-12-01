@@ -424,6 +424,37 @@ export const EnglishReportResponseSchema = z.object({
 export type EnglishReportResponse = z.output<typeof EnglishReportResponseSchema>;
 
 // ---------------------------------------------------------------------------
+// ご意見（run16 B）
+// POST /api/feedback … 保護者の 自由記述 + 5だんかいの 評価（任意）+ 場所（画面・レッスン・端末の 種類）
+// ---------------------------------------------------------------------------
+export const FEEDBACK_PAGES = ["parent", "lesson_end"] as const;
+export const FEEDBACK_DEVICES = ["phone", "tablet", "pc", "unknown"] as const;
+export const FEEDBACK_MESSAGE_MAX = 1000;
+export const FeedbackRequestSchema = z
+  .object({
+    /** 端末で つくる id（おなじ ご意見を 何回 送っても 1件だけ） */
+    clientId: z.string().regex(/^[A-Za-z0-9_-]{8,64}$/),
+    page: z.enum(FEEDBACK_PAGES),
+    /** 送った 画面の パス（クエリ・# は サーバーで けす） */
+    path: z.string().max(200).optional(),
+    lessonNo: z.number().int().min(1).max(1200).optional(),
+    rating: z.number().int().min(1).max(5).optional(),
+    message: z.string().max(FEEDBACK_MESSAGE_MAX).optional(),
+    /** 端末の 種類（ブラウザで 見わける。なければ サーバーが User-Agent から 見わける） */
+    device: z.enum(FEEDBACK_DEVICES).optional(),
+  })
+  .refine((v) => v.rating !== undefined || (v.message ?? "").trim().length > 0, { message: "rating or message", path: ["message"] });
+export type FeedbackRequest = z.infer<typeof FeedbackRequestSchema>;
+
+export const FeedbackResponseSchema = z.object({
+  ...META,
+  ok: bool(false),
+  saved: bool(false),
+  messageJa: str(""),
+});
+export type FeedbackResponse = z.output<typeof FeedbackResponseSchema>;
+
+// ---------------------------------------------------------------------------
 // 年に1回の 力だめし（run7 P-yearly）
 // ---------------------------------------------------------------------------
 const SkillScoresSchema = z.object({ listening: num(0), reading: num(0), speaking: num(0), writing: num(0) });

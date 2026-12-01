@@ -552,3 +552,26 @@ model EnglishReport {
   @@index([lessonNo, createdAt])
   @@index([status, createdAt])
 }
+
+// -----------------------------------------------------------------------------
+// ご意見（run16 B・ためしに 使う ご家庭からの 声）
+// -----------------------------------------------------------------------------
+
+/// 保護者が「ご意見」ボタンで 送った 声。運営の /admin で 読む（保護者ページには 出さない）。
+/// parentId・userId は 外部キーに しない（退会・おためしの そうじで 消えても ご意見は のこす。名前や メールは 持たない）。
+/// 音声・メール・IP・ユーザーエージェントは 保存しない（端末の 種類だけ）。
+model Feedback {
+  id        String   @id @default(cuid())
+  clientId  String   @unique /// 端末で つくった id（送りなおしても 1件だけ）
+  parentId  String? /// ログイン中の 保護者（いなければ null）
+  userId    String? /// その ときの 学習者（お子さま・おためし。わからなければ null）
+  page      String /// "parent" | "lesson_end"
+  path      String? /// 送った 画面の パス（例: "/lesson/12"。クエリは のこさない）
+  lessonNo  Int?
+  rating    Int? /// 1〜5（つけなくても よい）
+  message   String? /// 自由記述（1,000 文字まで）
+  device    String /// "phone" | "tablet" | "pc" | "unknown"
+  createdAt DateTime @default(now())
+
+  @@index([createdAt])
+}

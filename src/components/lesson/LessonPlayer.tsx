@@ -20,6 +20,7 @@ import { TOTAL_LESSONS } from "@/lib/curriculum";
 import { worldName } from "@/lib/game/worlds";
 import { OfflineNote } from "@/components/common/OfflineNote";
 import { ReportEnglishButton } from "@/components/common/ReportEnglishButton";
+import { FeedbackButton } from "@/components/common/FeedbackButton";
 import { LessonCompleteResponseSchema, type LessonCompleteResponse, type LessonResponse } from "@/lib/api/contracts";
 
 export const STEP_LABEL: Record<LessonStep["kind"], string> = {
@@ -92,6 +93,8 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
         {offline && <div className="mt-3"><OfflineNote show note="今回のきろくとコインは保存されないよ" /></div>}
         {!result.ok && <button className="btn btn-coin mt-4" onClick={() => { setResult(null); setStep(Math.max(0, steps.findIndex((s) => s.kind === "quiz"))); }}>クイズをもう一回</button>}
         <Link href="/map" className="btn btn-primary mt-4 block">マップへもどる</Link>
+        {/* run16 B: おうちの方の ご意見（いちばん 下・小さく。子どもが まちがえて おしにくい ように） */}
+        <FeedbackButton page="lesson_end" lessonNo={lesson.lessonNo} />
       </div>
     );
   }

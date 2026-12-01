@@ -16,7 +16,8 @@ import { AccountHeader, FormMessage } from "@/components/account/Form";
 import { PinPad } from "@/components/account/PinPad";
 import { ChildCard, type Guard } from "@/components/parent/ChildCard";
 import { TrialCarryPanel } from "@/components/parent/TrialCarryPanel";
-import { AddChildForm, AddEmailForm, ChangePasswordForm, ChangePinForm, DeleteAccountPanel, LineMonthlyPanel, LinePanel } from "@/components/parent/SettingsPanels";
+import { FeedbackButton } from "@/components/common/FeedbackButton";
+import { AddChildForm,AddEmailForm, ChangePasswordForm, ChangePinForm, DeleteAccountPanel, LineMonthlyPanel, LinePanel } from "@/components/parent/SettingsPanels";
 import { apiGet } from "@/lib/api/client";
 import {
   AUTH_LIMITS, AuthResultResponseSchema, ChildResponseSchema, ParentOverviewResponseSchema,
@@ -209,6 +210,14 @@ function ParentPage() {
         <div className="mt-2">
           <LineMonthlyPanel key={String(me?.parent?.lineLinked ?? false)} guard={guard} linked={me?.parent?.lineLinked ?? false} />
         </div>
+      </section>
+
+      <section className="card p-4" aria-labelledby="feedback-title">
+        <h2 id="feedback-title" className="rpg-title text-lg">ご意見</h2>
+        <p className="mt-1 text-xs text-[var(--ink-2)]">
+          使い心地やお子さまのようすなど、お気づきの点をお聞かせください。いただいたご意見は今後の改善に役立てます（お返事はできませんので、ご了承ください）。
+        </p>
+        <FeedbackButton page="parent" variant="card" />
       </section>
 
       <section className="card p-4" aria-labelledby="session-title">
