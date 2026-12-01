@@ -176,3 +176,10 @@
 - 本番で アドレスを 確認: /guide は 合い言葉 なしで 200、/ と /admin は 合い言葉の 画面（401）。
 - /admin は「合い言葉 → ADMIN_PASSWORD」の 2 だんかい で 開く ことを MORNING.md に 1 行 たした。ひみつの 値は 書いて いない。
 - 文書だけの 変更なので tsc・vitest・build は Final-2 の 結果の まま。
+
+## Final-5. MORNING.md の 再確認 — 2026-12-02
+
+- BRIEF.md を 読み、MORNING.md に たのまれた 中身（かわった こと・/admin と /guide の アドレス・ADMIN_PASSWORD は デスクトップの ひみつファイル・おためしの ご家庭への 文〈合い言葉なし・べつに 送る と オーナーに 指示〉）が そろって いる ことを もう一度 確認。中身は 変えて いない。
+- ひみつの 値が もれて いないか、ひみつファイルの 値と MORNING.md を 機械で 照らし合わせた（値は 表示しない）。一致は APP_BASE_URL（公開の アプリの アドレス）だけで、ひみつでは ない。ADMIN_PASSWORD・SITE_ACCESS_PASSWORD の キーが ひみつファイルに ある ことも 確認。
+- 本番: /guide は 200（合い言葉 なしで 見える）、/admin は 401（さきに 合い言葉の 画面）。
+- 文書だけの 変更なので tsc・vitest・build は Final-2 の 結果の まま。
