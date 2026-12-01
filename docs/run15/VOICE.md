@@ -13,10 +13,12 @@
   - いまの プラン（1 か月 約 9 万 文字 つかう）だと L1〜360 まで 約 9 か月、ぜんぶ で 約 38 か月。
     早く そろえたい ときは プランを 上げる（Pro: 1 か月 50 万 文字 → L1〜360 は 2 か月）と 同じ コマンドで その ぶん すすむ。
 
-## 来月 つづける（コマンド 1 行）
+## 来月 つづける（コマンド 2 行を じゅんばんに）
 ```
-npm run tts:generate && npx --yes vercel@latest deploy --prod --yes
+npm run tts:generate
+npx --yes vercel@latest deploy --prod --yes
 ```
+- Windows PowerShell 5.1 では `&&` が つかえない ので 2 行に わけた（1 行目が エラーなら 2 行目は しない）。
 - もう ある 音声は とばす（manifest と 手元の .data/tts を 見る）ので、レッスン 47 から つづきを つくる。
 - ひみつの ファイルは デスクトップの `eigo-quest-secrets.txt` を 自動で 読む（ちがう 場所なら `-- --secrets <ファイル>`）。キーは 表示しない。
 - **run15 E で かわった こと**: 音声は `public/tts/`（git には 入れない）に 置き、**デプロイ した とき** 本番に 出る（ブラウザは `/tts/manifest.json` と `/tts/audio/<ハッシュ>.mp3`。合い言葉の cookie で まもられる）。
