@@ -140,3 +140,26 @@
 
 ### のこり
 - BRIEF の Final の のこり: 本番デプロイ（`npx --yes vercel@latest deploy --prod --yes`）と 本番の 確認（PDF・ご意見・/admin・/guide）。
+
+## Final-2. 本番の migration・デプロイ・本番の 確認 — 2026-12-02 完了
+
+### したこと
+- **migration**: `npm run db:deploy:prod`（新しい `scripts/prod-migrate.ts`。ひみつファイルの DIRECT_URL〈session pooler・5432〉で `prisma migrate deploy`。出力の 接続文字列・ひみつは 伏せる）。
+  → 15 こ すべて 適用ずみ（`20261205090000_feedback`・`20261206090000_lesson_step_reach` も）、「No pending migrations to apply」。
+- **Vercel の env**（production）: ADMIN_PASSWORD・SITE_ACCESS_PASSWORD・DATABASE_URL・DIRECT_URL・STORAGE_DRIVER など そろって いる ことを 名前だけ 確認（値は 見て いない）。
+- **デプロイ**: `npx --yes vercel@latest deploy --prod --yes` → 成功（既存の production プロジェクト）。
+- **verify:prod に run16 B を 追加**（`scripts/prod-verify.ts`）:
+  - おうちの方ページで「ご意見を送る」→ ★5＋文 → 「ありがとう」→ DB に 1 件（page=parent・path=/parent・端末の 種類・保護者 id）。
+  - /guide: 合い言葉 なしで 200・項目（合い言葉・ホーム画面・マイク・消音・レッスン・ご意見・「保存しません」）・合い言葉そのものは 書いて いない・合い言葉の 画面の リンクから スマホで 開く。
+  - /admin: パスワード なし → ログイン画面だけ・ちがう → `?e=wrong`（cookie なし）・ADMIN_PASSWORD → 運営ページ（cookie httpOnly・Secure、ご家庭／お子さま／レッスン／ご意見、送った ご意見が 一覧に 出る、noindex）→ ログアウト。
+  - ためしの ご意見（`[verify:prod]` で はじまる）は さいごに DB から 消す（運営の 一覧を よごさない）。`--skip guide,admin` で とばせる。
+
+### 本番の 確認（npm run verify:prod）— **75 / 75 OK・0 NG**（294 秒）
+- health: DB つながる・PDF は `static`（ワークブック 60 冊）・レポートは `on-demand`・cron・合い言葉ゲート・cookie なしは 401。
+- PDF: レポート（その場で 作る・1 ページ・application/pdf）・ワークブック（262 KB・%PDF-）・合い言葉 なしの ワークブックは 401・退会の あと レポートは 404。
+- ご意見: 送れる・DB に 保存。/admin: ADMIN_PASSWORD で 開ける・ご意見が 見える。/guide: 合い言葉 なしで 見える。
+- そのほか いままでの 確認（おためし・レッスン・テスト・エマ先生の 声・保護者・ひきつぎ・退会）も すべて OK。
+- tsc OK・vitest 2,926/2,926・next build OK。スクリーンショットは `docs/run15/screens/prod/`。
+
+### のこり・メモ
+- Vercel の BLOB_READ_WRITE_TOKEN は のこって いるが 本番の 道すじでは 使わない（STORAGE_DRIVER は static の あつかい）。Blob を また 使う ときまで そのまま。

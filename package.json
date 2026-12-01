@@ -27,6 +27,7 @@
     "workbooks:sync": "tsx scripts/workbooks-sync.ts",
     "workbooks:check": "tsx scripts/workbooks-sync.ts --check",
     "db:deploy": "prisma migrate deploy",
+    "db:deploy:prod": "tsx scripts/prod-migrate.ts",
     "smoke": "tsx scripts/smoke.ts",
     "smoke:offline": "tsx scripts/smoke-offline.ts",
     "check:auth-db": "tsx scripts/auth-db-check.ts",

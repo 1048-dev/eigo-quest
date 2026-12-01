@@ -10,7 +10,10 @@
  *   → run15: エマ先生の 声（ElevenLabs の mp3）・「いってみよう」は いえるまで すすまない（だまる → 3 回で つぎへ・いえた → すすむ・マイクなし → いえたよ！）
  *   → お子さまで レッスン1 → おうちの方ページ → 毎月の PDF（dry-run）の ダウンロードページ → 退会（テストの アカウントを 消す）
  *
+ *   → run16 B: おうちの方ページから ご意見を 送る → ご利用ガイド /guide（合い言葉 なし）→ 運営ページ /admin（ADMIN_PASSWORD）
+ *
  * ひみつ（合い言葉・DB の URL・トークン）は 画面にも ログにも 出さない。DB は 読むだけ（保護者 ID と 退会の たしかめ）。
+ * ただし ためしに 送った ご意見（"[verify:prod]" で はじまる）だけは さいごに 消す。
  * スクリーンショットは docs/run13/screens/ に。さいごに「CHECK-SUMMARY: …」。失敗が あれば 終了コード 1。
  */
 import { spawn } from "node:child_process";
@@ -51,6 +54,9 @@ function readSecrets(file: string): Record<string, string> {
 const S = readSecrets(SECRETS);
 const BASE = (S.APP_BASE_URL ?? "").replace(/\/+$/, "");
 const PASSWORD = S.SITE_ACCESS_PASSWORD ?? "";
+const ADMIN_PASSWORD = S.ADMIN_PASSWORD ?? "";
+/** run16 B: verify:prod が 送る ご意見の 目じるし（さいごに DB から 消す） */
+const FEEDBACK_MARK = `[verify:prod] 本番の 動作確認 ${new Date().toISOString()}`;
 const SECRET_VALUES = Object.entries(S).filter(([k, v]) => v.length >= 8 && k !== "APP_BASE_URL" && k !== "SUPABASE_REGION" && k !== "STORAGE_DRIVER").map(([, v]) => v);
 /** ひみつの 値・ダウンロードの トークンを 伏せる */
 const mask = (s: string) => {
@@ -469,6 +475,19 @@ async function parentLane(A: Tab, db: PrismaClient) {
     await shot(A.page, "parent");
   });
 
+  // run16 B: おうちの方ページの「ご意見」を 画面から 送る → DB に 1件（あとで /admin で 見て から 消す）
+  await flow(P, "ご意見", A.page, async () => {
+    const box = A.page.getByTestId("feedback-parent");
+    await box.getByTestId("feedback-open").click();
+    await box.getByTestId("feedback-rating-5").click();
+    await box.getByTestId("feedback-message").fill(FEEDBACK_MARK);
+    await box.getByTestId("feedback-send").click();
+    await box.getByTestId("feedback-done").waitFor({ timeout: 30_000 });
+    const row = await db.feedback.findFirst({ where: { message: FEEDBACK_MARK }, select: { parentId: true, page: true, rating: true, device: true, path: true } });
+    await check(P, `ご意見を 送る → 「ありがとう」・DB に 1件（${row?.page}・★${row?.rating}・${row?.device}）`, !!row && row.parentId === parentId && row.page === "parent" && row.rating === 5 && row.path === "/parent", row, A.page);
+    await shot(A.page, "feedback-sent", false);
+  });
+
   if (!SKIP.includes("monthly")) await flow(P, "毎月の PDF（dry-run）", A.page, async () => {
     const month = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Tokyo", year: "numeric", month: "2-digit" }).format(new Date()).slice(0, 7);
     const env: NodeJS.ProcessEnv = {
@@ -544,6 +563,76 @@ async function parentLane(A: Tab, db: PrismaClient) {
 }
 
 // ---------------------------------------------------------------------------
+// 4. run16 B: ご利用ガイド /guide（合い言葉の 外）と 運営ページ /admin（ADMIN_PASSWORD）
+// ---------------------------------------------------------------------------
+async function guideLane(browser: Browser) {
+  const G = "guide";
+  const r = await fetch(`${BASE}/guide`, { redirect: "manual" });
+  const html = await r.text();
+  await check(G, `合い言葉 なしで /guide ${r.status}`, r.status === 200 && html.includes("ご利用ガイド"), r.status);
+  for (const k of ["合い言葉", "ホーム画面に追加", "マイク", "消音", "レッスン", "ご意見", "保存しません"]) {
+    await check(G, `ガイドに「${k}」`, html.includes(k));
+  }
+  await check(G, "ガイドに 合い言葉そのものは 書いて いない", !html.includes(PASSWORD));
+  const t = await newTab(browser, PHONE);
+  try {
+    await t.page.goto(BASE + "/welcome", { waitUntil: "domcontentloaded" });
+    const link = t.page.locator('a[href="/guide"]').first();
+    await check(G, "合い言葉の 画面に ガイドへの リンク", (await link.count()) > 0, undefined, t.page);
+    await link.click();
+    await t.page.waitForURL(/\/guide$/);
+    await t.page.getByRole("heading", { level: 1 }).first().waitFor();
+    await shot(t.page, "guide-phone");
+    await check(G, "リンクから ガイドが 開く（スマホ）", (await t.page.locator("body").innerText()).includes("ご利用ガイド"), undefined, t.page);
+  } finally {
+    await t.ctx.close();
+  }
+}
+
+async function adminLane(browser: Browser, A: Tab, db: PrismaClient) {
+  const AD = "admin";
+  if (!ADMIN_PASSWORD) {
+    await check(AD, "ひみつファイルに ADMIN_PASSWORD", false);
+    return;
+  }
+  const t = await newTab(browser, TABLET, A.ctx); // 合い言葉の cookie だけ もらう
+  try {
+    await flow(AD, "運営ページ", t.page, async () => {
+      await t.page.goto(BASE + "/admin", { waitUntil: "domcontentloaded" });
+      const pw = t.page.getByLabel("パスワード");
+      await pw.waitFor();
+      const body0 = await t.page.locator("body").innerText();
+      await check(AD, "パスワード なしでは ログインの 画面だけ（数字・ご意見が 出ない）", !body0.includes("ご家庭") && !body0.includes(FEEDBACK_MARK), body0.slice(0, 200), t.page);
+      await shot(t.page, "admin-login");
+      await pw.fill("wrong-" + Date.now());
+      await t.page.getByRole("button", { name: "入る" }).click();
+      await t.page.waitForURL(/\/admin\?e=wrong/);
+      await check(AD, "ちがう パスワード → /admin?e=wrong（cookie なし）", !(await t.ctx.cookies()).some((c) => /admin/i.test(c.name)), undefined, t.page);
+      await t.page.getByLabel("パスワード").fill(ADMIN_PASSWORD);
+      await t.page.getByRole("button", { name: "入る" }).click();
+      await t.page.getByRole("button", { name: "ログアウト" }).waitFor({ timeout: 45_000 });
+      const body = await t.page.locator("body").innerText();
+      const c = (await t.ctx.cookies()).find((x) => /admin/i.test(x.name));
+      await check(AD, "ADMIN_PASSWORD で 運営ページ（cookie は httpOnly・Secure）", !!c && c.httpOnly && c.secure, c && { httpOnly: c.httpOnly, secure: c.secure }, t.page);
+      for (const k of ["ご家庭", "お子さま", "レッスン", "ご意見"]) await check(AD, `運営ページに「${k}」`, body.includes(k), undefined, t.page);
+      await check(AD, "送った ご意見が 一覧に 出る", body.includes(FEEDBACK_MARK), undefined, t.page);
+      const robots = await t.page.locator('meta[name="robots"]').getAttribute("content").catch(() => null);
+      await check(AD, `検索に のらない（robots: ${robots}）`, !!robots && robots.includes("noindex"), robots, t.page);
+      await shot(t.page, "admin");
+      await t.page.getByRole("button", { name: "ログアウト" }).click();
+      await t.page.getByLabel("パスワード").waitFor({ timeout: 30_000 });
+      await check(AD, "ログアウト → ログインの 画面に もどる", true);
+    });
+    await noErrors(AD, "運営ページ", t);
+  } finally {
+    await t.ctx.close();
+    // ためしの ご意見は のこさない（運営の 一覧を よごさない）
+    const del = await db.feedback.deleteMany({ where: { message: { startsWith: "[verify:prod]" } } });
+    console.log(`  （ためしの ご意見を ${del.count} 件 けしました）`);
+  }
+}
+
+// ---------------------------------------------------------------------------
 async function main() {
   if (!/^https:\/\//.test(BASE) || !PASSWORD) throw new Error("ひみつファイルに APP_BASE_URL と SITE_ACCESS_PASSWORD が ない");
   console.log(`▶ 本番を たしかめる: ${BASE}`);
@@ -565,6 +654,8 @@ async function main() {
     // 保護者の 画面は タブレットの 大きさで（おなじ cookie の まま）
     await A.page.setViewportSize(TABLET);
     await parentLane(A, db);
+    if (!SKIP.includes("guide")) await guideLane(browser);
+    if (!SKIP.includes("admin")) await adminLane(browser, A, db);
     await A.ctx.close();
   } finally {
     await browser.close();
