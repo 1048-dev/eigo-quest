@@ -112,9 +112,9 @@ model Session {
 
 /**
  * メールで送る 1回かぎりのリンク（run5）。トークンはランダム。DB には SHA-256 だけを保存する。
- *  - PASSWORD_RESET: パスワードの再設定（30分。使ったら usedAt。再設定したら その保護者の ほかのトークンと セッションを すべて消す）
- *  - EMAIL_VERIFY : LINE だけで登録した保護者が メールアドレス + パスワードを追加する確認（24時間）。
- *                   email・passwordHash に 追加したい内容を入れておき、リンクを開いて確定したときに Parent へ写す
+ * - PASSWORD_RESET: パスワードの再設定（30分。使ったら usedAt。再設定したら その保護者の ほかのトークンと セッションを すべて消す）
+ * - EMAIL_VERIFY : LINE だけで登録した保護者が メールアドレス + パスワードを追加する確認（24時間）。
+ * email・passwordHash に 追加したい内容を入れておき、リンクを開いて確定したときに Parent へ写す
  */
 model AuthToken {
   id           String           @id @default(cuid())
@@ -176,8 +176,9 @@ model User {
   items          UserShopItem[]
   snapshots      MasterySnapshot[]
   yearlyResults  YearlyTestResult[]
-  friendsFrom    Friendship[]      @relation("FriendFrom")
-  friendsTo      Friendship[]      @relation("FriendTo")
+  stepReaches    LessonStepReach[]
+  friendsFrom    Friendship[]       @relation("FriendFrom")
+  friendsTo      Friendship[]       @relation("FriendTo")
 
   @@index([isTrial, lastActiveAt])
 }
@@ -280,6 +281,20 @@ model LessonProgress {
   speedListeningBest Float? /// 1.2倍速まで到達した正答率など
 
   @@id([userId, lessonNo])
+}
+
+/// レッスンの どの ステップまで 来たか（run16 B・運営の /admin の「どこで 止まったか」用）。
+/// 1人・1レッスン・1ステップに 1行（はじめて 来た 時刻だけ）。答えや 音声は 持たない。お子さまを 消したら いっしょに 消える。
+model LessonStepReach {
+  userId    String
+  lessonNo  Int
+  step      Int /// 0 から（buildLessonFlow の 順番）
+  kind      String /// "teacher_video" | "flashcards" | … | "conversation"
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  reachedAt DateTime @default(now())
+
+  @@id([userId, lessonNo, step])
+  @@index([reachedAt])
 }
 
 enum LessonStatus {

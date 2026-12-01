@@ -6,6 +6,10 @@
  *  - listFeedback: あたらしい 順
  */
 import { startCheckDb, prepareCheckDb } from "./lib/checkDb";
+import { installDeadline, timeoutArg } from "./lib/checkKit";
+
+// ぜんたいの時間制限（--timeout 秒。既定 300）
+installDeadline(timeoutArg(300));
 
 let failed = 0;
 const ok = (cond: unknown, label: string) => {

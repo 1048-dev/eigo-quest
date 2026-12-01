@@ -4,7 +4,7 @@
  * 教師動画 → フラッシュカード → TPR → フォニックス → 学校テスト対策 → 発音 → 確認クイズ → スピードリスニング → AIキャラと かいわ → 完了（コイン）
  * run10 P3: ページから 分けた（npm run check:render が 1,200 レッスン ぜんぶの 画面を サーバーで 描いて たしかめる）。
  */
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import type { LessonStep } from "@/lib/curriculum/questions";
 import type { AnswerLog } from "@/lib/services/progressService";
@@ -47,6 +47,14 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
     const it = items.find((i) => i.id === id);
     return it ? [it] : [];
   });
+  // run16 B: この ステップまで 来た（運営の「どこで 止まったか」用。待たない・失敗しても なにも しない）
+  const stepKind = steps[step]?.kind;
+  useEffect(() => {
+    if (offline || !stepKind || result) return;
+    void fetch(`/api/lessons/${lesson.lessonNo}/step`, {
+      method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ step, kind: stepKind }), keepalive: true,
+    }).catch(() => {});
+  }, [lesson.lessonNo, step, stepKind, offline, result]);
   const next = (more: AnswerLog[] = []) => { setLogs((l) => [...l, ...more]); setStep((s) => s + 1); };
 
   const finish = async (more: AnswerLog[], speedBest: number, conversationFinished = false) => {

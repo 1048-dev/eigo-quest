@@ -35,6 +35,7 @@
     "trial:cleanup": "tsx scripts/cleanup-trial.ts",
     "check:line-monthly-db": "tsx scripts/line-monthly-db-check.ts",
     "check:feedback-db": "tsx scripts/feedback-db-check.ts",
+    "check:admin-db": "tsx scripts/admin-db-check.ts",
     "check:run4-flow": "tsx scripts/run4-flow-check.ts",
     "check:reset-db": "tsx scripts/reset-db-check.ts",
     "check:run5-flow": "tsx scripts/run5-flow-check.ts",

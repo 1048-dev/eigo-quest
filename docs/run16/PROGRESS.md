@@ -52,3 +52,39 @@
 ### のこり・メモ
 - 本番への デプロイと 本番での「ご意見が 送れる」確認は、B の ほかの 作業（/admin・/guide）と あわせて さいごの check:all → デプロイ で する（BRIEF の Final）。
 - `prisma generate` の とき、エンジンの DLL が ほかの node に つかまれて いて 入れかえ（rename）だけ 失敗した。型と JS は 新しく なって いる（DLL は おなじ バージョンなので 問題なし）。
+
+## B-2. 運営ページ /admin — 2026-12-01 完了（本番 DB に migration ずみ・ADMIN_PASSWORD は 設定ずみ・デプロイは まだ）
+
+### きめた こと
+- **まもり方**: `ADMIN_PASSWORD`（ランダム 40 文字）。値は **デスクトップの 秘密ファイル**と **Vercel の production 環境変数**（Sensitive）に だけ 入れた（画面・ログ・git には 出して いない）。
+  - `ADMIN_PASSWORD` が 空なら `/admin` は 404。サイトの 合い言葉の **内側**（合い言葉と パスワードの 両方が いる）。
+  - パスワードの 画面 → `POST /api/admin/login`（JS なしの フォーム）→ 署名つき httpOnly cookie `eq_admin`（12時間・SameSite=Strict・HMAC の 鍵は ADMIN_PASSWORD なので パスワードを かえると 前の cookie は 使えない）。
+  - 時間で ばれない 比べ方（合い言葉と おなじ）。同じ IP から 15分に 5回まで（全体の 制限は かけない＝運営が 締め出されない。パスワードが 長いので 総当たりは できない）。ログアウト `POST /api/admin/logout`。ほかの サイトからの POST は middleware で 403。
+  - ページは `noindex`・毎回 サーバーで 作る（`force-dynamic`）。読むだけ（DB を かえない）。DB に つながらない ときは ていねいな お知らせだけ。
+- **出す もの**（`src/lib/services/adminStatsService.ts` の `buildAdminStats` は 純粋な 関数、`loadAdminRaw` が 必要な 列だけ 読む）:
+  - 全体: ご家庭の 数（お子さま登録ずみ の 数も）・お子さま・おためし・きょう／7日で 学習した お子さま・14日の レッスン完了・「いってみよう」成功率・ご意見の 数と 満足度の 平均。
+  - **毎日 学習した お子さま**（14日・縦棒）: ステップ・レッスン完了・テスト・コイン獲得の どれかが あった 日（日本時間）。おためしは べつに 延べ数。
+  - **1日の レッスン完了数**（14日・縦棒・おためしを ふくむ）。
+  - **お子さまごとの 進み**: 記号（`C-xxxxxx`＝id の SHA-256 の 先頭）・ニックネーム・ご家庭の 記号（`F-xxxxxx`）・学年・クリア数・いちばん先の レッスン・止まって いる ところ（クリアして いない いちばん 新しい レッスンと さいごの ステップ）・いってみよう の 成功率・さいごの 学習日・連続日数。メール・LINE・生の id は 読まない／出さない。
+  - **どこで 止まったか**: ステップごとの 到達数（横棒）と そこで 止まった 数、レッスンごとの 表（開始・クリア・止まった ステップ）。
+  - **「いってみよう」**: マイクで 言えた 割合（全期間・直近14日）・1回目で 言えた 割合・「いえたよ！」（マイクなし）の 回数。`ItemResponse` の `speak_check` / `speak_self` から（聞きとった 文は 画面に 出さない）。
+  - **ご意見**: 新しい 順 500 件まで（日時・画面・レッスン・端末・ご家庭／お子さまの 記号・満足度・本文）。
+  - グラフは 1 色・1 系列の かんたんな 棒（サーバーで 描く・JS なし）。棒に マウスで 値、「表で見る」で 数字の 表。
+- **ステップの 記録を 新しく 足した**（「どこで 止まったか」に ひつよう。いままでは レッスンの とちゅうは どこにも 残って いなかった）:
+  - テーブル `LessonStepReach`（userId・lessonNo・step・kind・reachedAt。1人・1レッスン・1ステップに 1行、はじめて 来た ときだけ）。migration `20261206090000_lesson_step_reach`。
+    答え・音声は 持たない。User への 外部キーは **ON DELETE CASCADE**（お子さまの 削除・退会・おためしの そうじで いっしょに 消える）。
+  - `POST /api/lessons/:n/step`（`{ step, kind }`）。レッスンの 画面が ステップを ひらく たびに 送る（待たない・失敗しても なにも しない・オフラインでは 送らない）。学習者が いない／DB が 止まって いる ときは `saved:false`。
+  - 記録は この デプロイから。それより 前の レッスンは 「どこで 止まったか」に 入らない（完了の 数には 入る）。
+- **プライバシーポリシーの 下書き**: 学習の 記録に「どのステップまで 進んだか」、利用目的に「止まりやすい ステップの 集計（運営の 集計は ニックネームと 記号だけ）」を 追記。
+
+### 確認
+- tsc OK・vitest **2,919/2,919**（新しく `tests/admin.test.tsx` 21 こ: cookie の 署名・期限・パスワード変更、ログインの 404／ちがう／合う／5回で 止まる、ログアウト、ページの 404・ログイン画面・DB 停止、数字の 計算〈日ごと・お子さまごと・止まり・発音・ご意見・生の id が 出ない〉、空の DB、ステップの API）・next build OK（`/admin`・`/api/admin/login`・`/api/admin/logout`・`/api/lessons/[lessonNo]/step`）。
+- B-1 の `scripts/feedback-db-check.ts` に 全体の 時間制限（`installDeadline`）が なく `tests/security-p4.test.ts` が 落ちて いたので なおした。
+- 本物の PostgreSQL（**ポート 5544**・使いすて）で `npm run check:admin-db`（新しい）→ migration・1行だけ・数字・生の id が 出ない・お子さまを 消すと ステップも 消える **ぜんぶ OK**。
+- ローカルの `next start`（DB なし・ためしの パスワード）で: cookie なし → パスワード画面、ちがう → `/admin?e=wrong`、ほかの サイト → 403、合う → cookie → ページ（DB 停止の お知らせ・noindex）、ステップ API は `saved:false`。
+- 本番 DB: `prisma migrate deploy` で `20261206090000_lesson_step_reach` を 適用（session pooler 経由・接続文字列は 表示して いない）。
+- Vercel: `ADMIN_PASSWORD` を production に 追加（Sensitive）。
+
+### のこり・メモ
+- 本番への デプロイと「/admin が ADMIN_PASSWORD で 開ける」確認は、/guide と あわせて さいごの check:all → デプロイ で する（BRIEF の Final）。`verify:prod` に /admin の 確認（パスワード なし → ログイン画面、秘密ファイルの パスワード → ページ）を 足すと よい。
+- ご意見・ステップの 記録が ふえて きたら（数万行〜）、`loadAdminRaw` を 期間で しぼるか SQL の 集計に かえる。
