@@ -16,6 +16,7 @@
 - アプリ: **https://eigo-quest-iota.vercel.app**
 - 運営ページ: **https://eigo-quest-iota.vercel.app/admin**
   - パスワードは デスクトップの `eigo-quest-secrets.txt` の **`ADMIN_PASSWORD`**（合い言葉とは べつ）。ご家庭には 教えないで ください。
+  - 開く 順番: さいしょに 合い言葉の 画面 → つぎに ADMIN_PASSWORD の 画面。
 - ご利用ガイド: **https://eigo-quest-iota.vercel.app/guide**（合い言葉 なしで 開けます）
 
 ## 3. おためしの ご家庭に 送る 文（ひな形）
