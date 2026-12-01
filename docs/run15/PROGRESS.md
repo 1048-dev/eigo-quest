@@ -208,3 +208,8 @@ docs/run14 は なかったので、run15 から はじめた。
 - BRIEF.md を 読み、docs/run15/MORNING.md が たのまれた 内容（かわった こと・スマホで ためす 方法〈いつもの アドレスと 合い言葉・マイクを 許可〉・ElevenLabs の 声が ある レッスン数・来月の つづけ方）を みじかく ふくんで いる ことを たしかめた。
 - public/tts/manifest.json で 数を たしかめた: 声 Sarah（eleven_multilingual_v2）・音声 2,027 こ・89,977 文字 → MORNING.md・VOICE.md と 同じ（L1〜L46）。ひみつの 値は 書いて いない・表示して いない。
 - 正しかった ので MORNING.md は かえて いない。
+
+## MORNING.md の 確認（run15 さいご）— 2026-12-01
+- BRIEF.md を 読み、docs/run15/MORNING.md に たのまれた こと（かわった こと・スマホで ためす 方法〈いつもの アドレスと 合い言葉・マイクを 許可〉・ElevenLabs の 声が ある レッスン〈L1〜L46〉・来月の つづけ方）が みじかく そろって いる ことを たしかめた。
+- public/tts/audio の mp3 は 2,027 こ で MORNING.md と 同じ。ひみつの ファイルに `SITE_ACCESS_PASSWORD` の 行が ある ことだけ たしかめた（値は 見て いない・書いて いない）。
+- かえる ところ なし。MORNING.md は そのまま。
