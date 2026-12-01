@@ -26,17 +26,20 @@ if (file) {
       } catch {
         offset = 0;
       }
+      readAt = perf.now(); // 読みおわった 時刻から 200ms は 読みなおさない
     }
     return offset;
   };
+  // run15: さきに ファイルを 読んでから いまの 時刻を とる（realNow() + off() だと、重い ときに 読む あいだ ぶん 古い 時刻に なった）
+  const fakeNow = () => { const o = off(); return realNow() + o; };
   function FakeDate(...args) {
-    if (!new.target) return new RealDate(realNow() + off()).toString();
-    if (args.length === 0) return Reflect.construct(RealDate, [realNow() + off()], new.target);
+    if (!new.target) return new RealDate(fakeNow()).toString();
+    if (args.length === 0) return Reflect.construct(RealDate, [fakeNow()], new.target);
     return Reflect.construct(RealDate, args, new.target);
   }
   FakeDate.prototype = RealDate.prototype;
   Object.setPrototypeOf(FakeDate, RealDate);
-  FakeDate.now = () => realNow() + off();
+  FakeDate.now = fakeNow;
   FakeDate.parse = RealDate.parse;
   FakeDate.UTC = RealDate.UTC;
   globalThis.Date = FakeDate;

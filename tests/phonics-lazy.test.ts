@@ -33,7 +33,7 @@ describe("フォニックス問題の あとから 読み", () => {
     const { BUNDLED_PHONICS } = await import("@/lib/curriculum/bundledPhonics");
     expect(BUNDLED_PHONICS.map((p) => p.world)).toEqual(Array.from({ length: 28 }, (_, i) => i + 13));
     for (const p of BUNDLED_PHONICS) expect(p.start, `w${p.world}`).toBe((p.world - 1) * 30 + 1);
-  });
+  }, 120_000); // さいしょの import（28 ワールドぶん）は ぜんぶの テストと いっしょだと 30 秒を こえる ことが ある
 
   it("phonicsWorldsFor: ワールド12 までは なし、L361 は 13 だけ、L1200 は 13〜40", async () => {
     const { phonicsWorldsFor } = await import("@/lib/curriculum/phonicsWorlds");

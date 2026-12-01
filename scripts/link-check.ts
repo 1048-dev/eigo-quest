@@ -19,7 +19,7 @@ import { argOf, ensureServer } from "./lib/checkServer";
 import { A11Y_PAGES } from "./a11y-check";
 
 const OUT = path.resolve(argOf("out", "docs/run10/report/links.md")!);
-const TIMEOUT_SEC = timeoutArg(900);
+const TIMEOUT_SEC = timeoutArg(1800); // run15: URL が 4,000 こ を こえ、重い ときは 900 秒で たりなかった
 const PER_PATTERN = 3;
 const MAX_RENDER = 150;
 

@@ -2,7 +2,7 @@
 /**
  * レッスンの各ステップUI。各ステップは onDone(logs) で次へ進み、解答ログを親に渡す。
  */
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { LearningItemDef } from "@/lib/domain/types";
 import { audioKeyOf, toPublic, type Question } from "@/lib/curriculum/questions";
 import { focusExampleWord, focusLabel } from "@/lib/curriculum/phonicsButtons";
@@ -238,9 +238,12 @@ export function QuizRun({ questions, title, onDone, initial }: { questions: Ques
   const [logs, setLogs] = useState<AnswerLog[]>([]);
   const [flash, setFlash] = useState<{ ok: boolean; explain: string } | null>(initial?.flash ?? null);
   const q = questions[i];
+  // run15: 1 問に 1 回だけ。時間切れと タップが ほぼ 同時だと flash（state）が まだ 古くて 2 回 こたえた ことに なっていた
+  const answeredIndex = useRef(-1);
 
   const answer = (a: AnswerEvent) => {
-    if (flash) return;
+    if (flash || answeredIndex.current === i) return;
+    answeredIndex.current = i;
     const ok = a.value === q.answer;
     const nextLogs = [...logs, { itemId: q.itemId, skill: q.skill, questionType: q.type, correct: ok, responseMs: a.responseMs, playbackRate: q.playbackRate }];
     setLogs(nextLogs);

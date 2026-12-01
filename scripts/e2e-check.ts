@@ -238,7 +238,12 @@ async function playWorldOnce(t: Tab, w: number, n: number, viewport: { width: nu
     const kinds = kindsOf(n);
     await t.page.goto(`${BASE}/lesson/${n}`, { waitUntil: "domcontentloaded" });
     const steps = t.page.getByRole("list", { name: "レッスンの進み具合" }).getByRole("listitem");
-    await steps.first().waitFor({ timeout: 45_000 });
+    // run15: PC が 重いと さいしょの 読みこみが まにあわない ことが ある → 1 回だけ 読みなおす（メモに のこす）
+    if (!(await steps.first().waitFor({ timeout: 45_000 }).then(() => true).catch(() => false))) {
+      sec("worlds").notes.push(`W${w} L${n}: レッスンの 画面が 45 秒で 出なかったので 1 回 読みなおした`);
+      await t.page.reload({ waitUntil: "domcontentloaded" });
+      await steps.first().waitFor({ timeout: 60_000 });
+    }
     const labels = await steps.allTextContents();
     const before = await db.user.findUniqueOrThrow({ where: { id: u.id }, select: { coins: true } });
     const r: LessonPlay = await playLesson(t.page, n, kinds);

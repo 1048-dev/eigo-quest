@@ -19,12 +19,15 @@ export function QuestionView({ q, onAnswer, disabled, e2eAnswer }: { q: PublicQu
   const shownAt = useRef(performance.now());
   const [text, setText] = useState("");
   const [left, setLeft] = useState(q.timeLimitMs ?? 0);
+  /** 時間切れに なった（E2E の ロボットが「おそかった」と わかる ため。data-e2e-timedout） */
+  const [timedOut, setTimedOut] = useState(false);
   const elapsed = () => Math.round(performance.now() - shownAt.current);
 
   // 出題時に自動で音声を再生（スピードリスニングは playbackRate 付き）
   useEffect(() => {
     shownAt.current = performance.now();
     setText("");
+    setTimedOut(false);
     if (q.audioText && q.type !== "speak") playItemAudio(q.audioKey, q.audioText, q.playbackRate ?? 1).then(() => (shownAt.current = performance.now()));
   }, [q]);
 
@@ -38,6 +41,7 @@ export function QuestionView({ q, onAnswer, disabled, e2eAnswer }: { q: PublicQu
       setLeft(rest);
       if (rest <= 0) {
         clearInterval(id);
+        setTimedOut(true);
         onAnswer({ value: "__timeout__", responseMs: q.timeLimitMs! });
       }
     }, 100);
@@ -45,7 +49,7 @@ export function QuestionView({ q, onAnswer, disabled, e2eAnswer }: { q: PublicQu
   }, [q, disabled, onAnswer]);
 
   // E2E=1 の ビルドだけ（src/lib/e2e.ts）。ふつうの ビルドでは "0" === "1" に なって 属性ごと 消える
-  const robot = process.env.E2E === "1" && e2eAnswer !== undefined ? { "data-e2e-answer": e2eAnswer, "data-e2e-type": q.type } : undefined;
+  const robot = process.env.E2E === "1" && e2eAnswer !== undefined ? { "data-e2e-answer": e2eAnswer, "data-e2e-type": q.type, "data-e2e-timedout": timedOut ? "1" : "0" } : undefined;
   return (
     <div className="card p-5" {...robot}>
       <p className="text-center font-bold text-[var(--ink-2)]">{q.promptJa}</p>

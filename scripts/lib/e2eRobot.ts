@@ -66,7 +66,10 @@ export async function answerQuestion(page: Page, opts: { wrong?: boolean } = {})
       await setSay(page, opts.wrong ? "" : info.answer);
       await root.getByRole("button", { name: /いってみる/ }).click({ timeout: 10_000 });
     } else {
-      const pick = opts.wrong ? root.locator("button:not([data-e2e-correct]):not([aria-label])").first() : root.locator('[data-e2e-correct="1"]');
+      // run15: さいしょに 見た 問題（handle）の 中の ボタンを おす。root（ロケーター）だと 時間切れで つぎの 問題に
+      // かわった とき つぎの 問題の ボタンを おして しまい、アプリの 時間切れが ロボットの まちがいに 見えた
+      const pick = await handle.$(opts.wrong ? "button:not([data-e2e-correct]):not([aria-label])" : '[data-e2e-correct="1"]');
+      if (!pick) throw new Error("ボタンが 見つからない");
       await pick.click({ timeout: 10_000 });
     }
   } catch (e) {
@@ -75,6 +78,8 @@ export async function answerQuestion(page: Page, opts: { wrong?: boolean } = {})
     if (!gone) throw e;
     res.late = true;
   }
+  // run15: おした ときには もう アプリの 時間切れが さきに こたえて いた（data-e2e-timedout）→ "late"（アプリの まちがいでは ない）
+  if (!res.late) res.late = await handle.evaluate((el) => el.getAttribute("data-e2e-timedout") === "1").catch(() => false);
   res.ms = Date.now() - t0;
   // つぎの 問題に なる（key が かわって 作りなおされる）か、おわって 消えるまで まつ
   await handle.waitForElementState("hidden", { timeout: T });
@@ -106,6 +111,38 @@ export function callLog(e: unknown): string {
 const waitText = (page: Page, text: string | RegExp, timeout = T) => page.getByText(text).first().waitFor({ timeout });
 const btn = (scope: Page | Locator, name: string | RegExp, exact = false) => scope.getByRole("button", { name, exact });
 
+/** おしらせ（QuizRun の <p class="card mt-3">「⭕ せいかい！」「❌ …」）を ぜんぶ window.__e2eFlashes に きろくする。いまの 数を かえす */
+// 文字列で わたす（tsx が 名前つきの 関数に __name(...) を つけ、ブラウザで ReferenceError に なる ため）
+const FLASH_RECORDER = `(() => {
+  if (!window.__e2eFlashObs) {
+    const seen = new WeakSet();
+    const flashes = (window.__e2eFlashes = []);
+    window.__e2eFlashObs = new MutationObserver(() => {
+      for (const p of Array.from(document.querySelectorAll("p.card.mt-3"))) {
+        const t = p.textContent || "";
+        if (!seen.has(p) && /^(⭕ せいかい！|❌ )/.test(t)) { seen.add(p); flashes.push(t); }
+      }
+    });
+    window.__e2eFlashObs.observe(document.body, { childList: true, subtree: true, characterData: true });
+  }
+  return window.__e2eFlashes.length;
+})()`;
+
+async function installFlashRecorder(page: Page): Promise<number> {
+  return page.evaluate(FLASH_RECORDER) as Promise<number>;
+}
+
+/** before ばんめの おしらせ（なければ waitMs まで まつ）→ "ok" / "ng <文>" / "none" */
+async function flashAt(page: Page, before: number, waitMs: number): Promise<string> {
+  const read = () => page.evaluate((i) => (window as unknown as { __e2eFlashes?: string[] }).__e2eFlashes?.[i] ?? null, before);
+  let t = await read().catch(() => null);
+  if (t === null && waitMs > 0) {
+    t = await page.waitForFunction((i) => (window as unknown as { __e2eFlashes?: string[] }).__e2eFlashes?.[i] ?? null, before, { timeout: waitMs })
+      .then((h) => h.jsonValue() as Promise<string>).catch(() => null);
+  }
+  return t === null ? "none" : t.startsWith("⭕") ? "ok" : `ng ${t}`;
+}
+
 /** クイズ・スピードリスニングの 1 ラウンド: title が 見えて いる あいだ こたえつづける */
 async function answerWhile(page: Page, title: RegExp, flashes: { ok: number; ng: number; late: number; wrong: string[] }, oracle?: LessonOracle, max = 60): Promise<number> {
   let n = 0;
@@ -119,11 +156,11 @@ async function answerWhile(page: Page, title: RegExp, flashes: { ok: number; ng:
       if (!again || !(await page.getByText(title).first().isVisible().catch(() => false))) break;
     }
     // 正解・まちがいの おしらせ（QuizRun の <p class="card mt-3">）。選択肢にも「❌ からだで X を…」が あるので ボタンは 見ない
-    const ok = page.locator("p.card.mt-3", { hasText: /^⭕ せいかい！/ }).first();
-    const ng = page.locator("p.card.mt-3", { hasText: /^❌ / }).first();
-    const flash = ok.or(ng).first().waitFor({ timeout: 10_000 }).then(async () => ((await ok.isVisible().catch(() => false)) ? "ok" : `ng ${(await ng.textContent().catch(() => "")) ?? ""}`)).catch(() => "none");
+    // run15: おしらせは ブラウザの 中の MutationObserver が ぜんぶ きろくする（⭕ は 0.7 秒で きえるので、ロボットが 重い ときに
+    // 見のがすと ⭕ を まちつづけ、その あいだに つぎの 反射クイズが 時間切れに なって その ❌ を じぶんの こたえと まちがえていた）
+    const before = await installFlashRecorder(page);
     const r = oracle ? await oracle.answer(page) : await answerQuestion(page);
-    const f = await flash;
+    const f = r.late ? await flashAt(page, before, 0) : await flashAt(page, before, 3000);
     if (r.late) { flashes.late++; flashes.wrong.push(`ロボットが おそかった ${r.type}=${r.answer}（${r.ms}ms）${f.slice(3, 60)}`); }
     else if (f === "ok") flashes.ok++;
     else if (f.startsWith("ng")) { flashes.ng++; flashes.wrong.push(`${r.type}=${r.answer}（${r.ms}ms）${f.slice(3, 80)}`); }

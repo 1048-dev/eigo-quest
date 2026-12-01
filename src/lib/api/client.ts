@@ -99,7 +99,10 @@ export async function apiRequest<S extends z.ZodTypeAny>(url: string, schema: S,
 
 export const apiGet = <S extends z.ZodTypeAny>(url: string, schema: S) => apiRequest(url, schema);
 
-export const apiPost = <S extends z.ZodTypeAny>(url: string, schema: S, body?: unknown) =>
-  apiRequest(url, schema, { method: "POST", body: JSON.stringify(body ?? {}) });
+export const apiPost = <S extends z.ZodTypeAny>(url: string, schema: S, body?: unknown, opts?: RequestOptions) =>
+  apiRequest(url, schema, { method: "POST", body: JSON.stringify(body ?? {}) }, opts);
+
+/** きろくを のこす POST（レッスン完了など）: サーバーが 重くても まつ（8 秒で あきらめると 画面は クリアでも きろくが のこらない） */
+export const SAVE_TIMEOUT_MS = 20_000;
 
 export const apiDelete = <S extends z.ZodTypeAny>(url: string, schema: S) => apiRequest(url, schema, { method: "DELETE" });

@@ -12,7 +12,7 @@ import { Flashcards, Phonics, Pronunciation, QuizRun, SchoolExpressions, SpeedLi
 import { ConversationStep } from "@/components/lesson/ConversationStep";
 import { StandingFigure } from "@/components/characters/StandingArt";
 import { HeroScene } from "@/components/scene/HeroScene";
-import { apiPost, isUnreachable } from "@/lib/api/client";
+import { apiPost, isUnreachable, SAVE_TIMEOUT_MS } from "@/lib/api/client";
 import { offlineLessonComplete } from "@/lib/offline";
 import { recordLocalLesson } from "@/lib/offline/localProgress";
 import { recordTrialLesson } from "@/lib/offline/trialLog";
@@ -51,7 +51,7 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
   const finish = async (more: AnswerLog[], speedBest: number, conversationFinished = false) => {
     const all = [...logs, ...more];
     setLogs(all);
-    const r = await apiPost(`/api/lessons/${lesson.lessonNo}/complete`, LessonCompleteResponseSchema, { quizScore, speedListeningBest: speedBest, logs: all, conversationFinished });
+    const r = await apiPost(`/api/lessons/${lesson.lessonNo}/complete`, LessonCompleteResponseSchema, { quizScore, speedListeningBest: speedBest, logs: all, conversationFinished }, { timeoutMs: SAVE_TIMEOUT_MS });
     // おためしモード: この ブラウザに だけ クリアを おぼえておく（マップに ✓ と「きょうのまとめ」が 出る）
     // おためしの きろく（あとで 保護者が登録したら 子どもに ひきつげる）: オフラインのときだけ ブラウザに のこす。
     // サーバーに つながるときは この端末の おためし学習者（DB）に きろくされる（run5）

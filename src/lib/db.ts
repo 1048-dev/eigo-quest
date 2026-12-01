@@ -1,13 +1,14 @@
 import { PrismaClient } from "@prisma/client";
 
-const g = globalThis as unknown as { prisma?: PrismaClient; dbHealth?: { up: boolean; at: number } };
+const g = globalThis as unknown as { prisma?: PrismaClient; dbHealth?: { up: boolean; at: number; lastUpAt?: number } };
 
 let client: PrismaClient | undefined = g.prisma;
 function getClient(): PrismaClient {
   if (!client) {
     // schema.prisma の directUrl（マイグレーション用）が未設定でも アプリは動くように（使うのは DATABASE_URL だけ）
     if (!process.env.DIRECT_URL && process.env.DATABASE_URL) process.env.DIRECT_URL = process.env.DATABASE_URL;
-    client = new PrismaClient();
+    // トランザクションの 時間を ながめに（きまりの 5 秒だと 重い ときに P2028 で きろくが オフラインに なる）
+    client = new PrismaClient({ transactionOptions: { maxWait: 10_000, timeout: 20_000 } });
     if (process.env.NODE_ENV !== "production") g.prisma = client;
   }
   return client;
@@ -25,6 +26,7 @@ export const prisma = new Proxy({} as PrismaClient, {
 const HEALTH_TTL_UP_MS = 30_000; // つながっていたら30秒は再確認しない
 const HEALTH_TTL_DOWN_MS = 5_000; // つながらなかったら5秒後にまた試す（DBが起動したらすぐ戻る）
 const HEALTH_TIMEOUT_MS = 1_500;
+const HEALTH_SLOW_GRACE_MS = 120_000; // 2分 いないに つながって いたら、おそい だけ とみなす
 
 /**
  * DBにつながるかを素早く確認する（結果は短時間キャッシュ）。
@@ -37,19 +39,27 @@ export async function isDbUp(): Promise<boolean> {
   const h = g.dbHealth;
   if (h && now - h.at < (h.up ? HEALTH_TTL_UP_MS : HEALTH_TTL_DOWN_MS)) return h.up;
   let up = false;
+  let slow = false;
   try {
     up = await Promise.race([
       getClient().$queryRaw`SELECT 1`.then(() => true),
-      new Promise<boolean>((resolve) => setTimeout(() => resolve(false), HEALTH_TIMEOUT_MS)),
+      new Promise<boolean>((resolve) => setTimeout(() => { slow = true; resolve(false); }, HEALTH_TIMEOUT_MS)),
     ]);
   } catch {
     up = false;
+    slow = false;
   }
-  g.dbHealth = { up, at: now };
+  // run15: さっきまで つながって いたのに 返事が おそい だけ（サーバーが 重い とき）は「止まった」と きめない。
+  // 本当の 処理に まかせ、つながらない エラーなら markDbDown() で オフラインに なる（きろくが だまって きえない ように）
+  if (!up && slow && h?.lastUpAt && now - h.lastUpAt < HEALTH_SLOW_GRACE_MS) {
+    g.dbHealth = { up: true, at: now, lastUpAt: h.lastUpAt };
+    return true;
+  }
+  g.dbHealth = { up, at: now, lastUpAt: up ? now : h?.lastUpAt };
   return up;
 }
 
 /** DBの処理中にエラーが起きたら「つながっていない」と記録し、次のリクエストはすぐオフラインにする */
 export function markDbDown() {
-  g.dbHealth = { up: false, at: Date.now() };
+  g.dbHealth = { up: false, at: Date.now() };  // lastUpAt も けす（本当に 止まった ときは すぐ オフライン）
 }

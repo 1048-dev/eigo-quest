@@ -56,14 +56,19 @@ const countOf = (log: string) => summaryLine(log) || checkMarkCount(log);
 
 async function ensureDb(c: Ctx) {
   if (c.db || c.dbError) return;
-  try {
-    c.db = await startCheckDb();
-    prepareCheckDb(c.db.url);
-  } catch (e) {
-    c.dbError = e instanceof Error ? e.message : String(e);
-    await c.db?.stop();
-    c.db = null;
-    console.log(`  ✖ 本物の DB を 用意できなかった: ${c.dbError}`);
+  // run15: PC が 重い ときに DB（コンテナ）が とちゅうで おちる ことが あった → あたらしく たてなおして 1 回だけ やりなおす
+  for (let attempt = 1; attempt <= 2; attempt++) {
+    try {
+      c.db = await startCheckDb();
+      prepareCheckDb(c.db.url);
+      return;
+    } catch (e) {
+      const msg = e instanceof Error ? e.message : String(e);
+      await c.db?.stop();
+      c.db = null;
+      console.log(`  ✖ 本物の DB を 用意できなかった（${attempt} 回目）: ${msg}`);
+      if (attempt === 2) c.dbError = msg;
+    }
   }
 }
 
@@ -119,7 +124,7 @@ export const STEPS: Step[] = [
     count: countOf,
   },
   {
-    name: "links", title: "内部リンク", timeoutSec: 1200,
+    name: "links", title: "内部リンク", timeoutSec: 2100,
     skip: (c) => needBuild(c) ?? (c.base ? null : `サーバーなし: ${c.dbError ?? "?"}`),
     before: async (c) => { if (c.buildOk) await ensureServerWithDb(c); },
     cmd: (c) => tsx("scripts/link-check.ts", "--base", c.base!, "--out", path.join(REPORT_DIR, "links.md")),
