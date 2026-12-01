@@ -191,3 +191,6 @@ docs/run14 は なかったので、run15 から はじめた。
 
 ### 確認
 - tsc（アプリ・scripts）OK、vitest 2,873 OK（storage の テスト ＋1）、next build OK、run15-voice-check（手元・しずかな ファイル）ぜんぶ OK、本番 verify:prod 44/44。
+
+## MORNING.md — 2026-12-01
+- オーナー向けの みじかい まとめ docs/run15/MORNING.md を 書いた: かわった こと（さきに 英語を いう・ElevenLabs の 声・速さ・いえるまで すすまない）、スマホで ためす 方法（いつもの アドレスと 合い言葉・マイクを 許可）、声が ある レッスン（L1〜L46・2,027 こ）と 来月 つづける 1 行の コマンド、毎月の PDF が Blob の 停止で いま つかえない こと。ひみつの 値は 書いて いない。
