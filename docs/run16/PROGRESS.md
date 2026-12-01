@@ -121,3 +121,22 @@
 ### のこり・メモ
 - 本番デプロイと「/guide が 合い言葉なしで 見える」確認は、BRIEF の Final（check:all → デプロイ → verify:prod）で まとめて する。`verify:prod` に「/guide が 200・合い言葉の 画面に リンク」を 足すと よい。
 - ガイドは 文字と 絵文字だけ。画面の 写真（スクリーンショット）を 入れる ときは `public` ではなく データ URL か ゲートの 外の 置き場所が いる（ゲートの 外では 画像も 止まる）。
+
+## Final-1. check:all（ぜんぶ・E2E こみ）— 2026-12-02 PASS
+
+- `npm run check:all`（オプション なし・E2E こみ）を 実行。**1 回目で 11 ステップ すべて PASS**（55分11秒）。直す ところは なかった。
+  - english:lint（ぜんぶ）: 162,324 strings / 1,663 units・error 0（warn 424・info 270）
+  - tsc: 0 errors
+  - vitest: 2,926 / 2,926（103 files）
+  - next build: 89 routes
+  - データの 確認: レッスン 1,200・テスト 2,719・問題 455,781・おはなし 100・力だめし 5・問題 0
+  - 画面の 描画: 描画 368,969・問題 0
+  - DB 停止の スモーク: 125 OK / 0 NG
+  - E2E（本物の DB・ポート 5544）: worlds 40/40・checks 341 OK / 0 NG
+  - アクセシビリティ（axe）: 26 ページ・critical/serious 0・moderate/minor 0
+  - 内部リンク: 4,120 URLs・broken 0
+  - JS の 大きさ: /map 197/230 kB・/lesson 214/230 kB
+- レポートは `docs/run10/report/latest.md`（ほか a11y.md・links.md・english-lint.md など）。
+
+### のこり
+- BRIEF の Final の のこり: 本番デプロイ（`npx --yes vercel@latest deploy --prod --yes`）と 本番の 確認（PDF・ご意見・/admin・/guide）。
