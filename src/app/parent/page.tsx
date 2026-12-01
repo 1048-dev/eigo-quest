@@ -218,6 +218,9 @@ function ParentPage() {
           使い心地やお子さまのようすなど、お気づきの点をお聞かせください。いただいたご意見は今後の改善に役立てます（お返事はできませんので、ご了承ください）。
         </p>
         <FeedbackButton page="parent" variant="card" />
+        <p className="mt-3 text-xs">
+          <a href="/guide" className="font-bold text-[var(--volt)] underline underline-offset-4">ご利用ガイド（ホーム画面への追加・マイク・音の設定など）</a>
+        </p>
       </section>
 
       <section className="card p-4" aria-labelledby="session-title">

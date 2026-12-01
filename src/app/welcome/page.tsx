@@ -46,6 +46,10 @@ export default function WelcomePage() {
           <Link href="/register" className="btn btn-coin block text-center">おうちの方：とうろく</Link>
           <Link href="/login" className="btn btn-ghost block text-center">おうちの方：ログイン</Link>
         </div>
+        {/* /guide は Next の ページでは なく 1 枚の HTML（route）なので ふつうの a で ひらく */}
+        <p className="mt-3 text-center text-xs">
+          <a href="/guide" className="font-black text-[var(--volt)] underline underline-offset-4">はじめての方へ：ご利用ガイド（登録・マイク・音の設定など）</a>
+        </p>
       </section>
 
       <section className="card rpg-rivets relative mt-12 p-5" aria-labelledby="trial-start">

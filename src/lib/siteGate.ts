@@ -5,11 +5,13 @@
  *    署名は HMAC-SHA256（鍵 = 合い言葉）。合い言葉を かえると 前の cookie は 使えなく なる
  *  - 比べるときは 両方を SHA-256 に してから 長さの そろった バイト列を 全部 比べる（時間で ばれない）
  *  - /api/health・LINE の webhook・cron は じぶんの 認証が あるので ゲートの 外
+ *  - run16 B: /guide（ご利用ガイド。秘密を ふくまない 1 枚の HTML）も ゲートの 外。合い言葉の 画面から リンクする
  * middleware（Edge）でも Node でも 動くよう、Web Crypto（crypto.subtle）だけを 使う。合い言葉は ログに 出さない。
  */
 export const GATE_COOKIE = "eq_site_gate";
 export const GATE_TTL_MS = 30 * 86_400_000; // 30日
 export const GATE_LOGIN_PATH = "/api/site-gate";
+export const GUIDE_PATH = "/guide";
 const COOKIE_VERSION = "v1";
 
 const enc = new TextEncoder();
@@ -24,6 +26,8 @@ export function siteAccessPassword(env: Record<string, string | undefined> = pro
 export function isGateExempt(pathname: string): boolean {
   const p = pathname.replace(/\/+$/, "") || "/";
   if (p === "/api/health" || p === "/api/line/webhook" || p === GATE_LOGIN_PATH) return true;
+  // run16 B: ご利用ガイド（合い言葉の 入れ方も 書いて あるので 入る 前に 読める。秘密は 書かない・外の ファイルを 使わない 1 枚の HTML）
+  if (p === GUIDE_PATH) return true;
   return p === "/api/cron" || p.startsWith("/api/cron/");
 }
 
@@ -123,6 +127,8 @@ label{display:block;font-weight:600;margin-bottom:6px}
 input{box-sizing:border-box;width:100%;font-size:1rem;padding:10px 12px;border:1px solid #cbd5e1;border-radius:10px}
 button{margin-top:16px;width:100%;font-size:1rem;padding:12px;border:0;border-radius:10px;background:#2563eb;color:#fff;font-weight:700;cursor:pointer}
 .err{color:#b91c1c;font-weight:600}
+.guide{margin:18px 0 0;text-align:center;font-size:.95rem}
+.guide a{color:#2563eb;font-weight:700}
 </style>
 </head>
 <body>
@@ -136,6 +142,7 @@ ${message}
 <input id="eq-gate-password" name="password" type="password" autocomplete="current-password" required autofocus maxlength="1024">
 <button type="submit">入る</button>
 </form>
+<p class="guide"><a href="${GUIDE_PATH}">はじめての方へ：ご利用ガイド</a></p>
 </main>
 </body>
 </html>`;
