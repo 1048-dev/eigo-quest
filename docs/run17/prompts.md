@@ -16,7 +16,7 @@
 - `style`: Semi-realistic 3D CG render in the style of a high-end animated feature film, realistic skin, hair and fabric textures with fine detail, subsurface scattering, soft cinematic lighting with a gentle rim light, rich but natural colors, warm and kid friendly mood, completely original design that does not imitate any existing franchise, character or mascot. No text, no letters, no numbers, no logos, no watermark, no signature, no frame, no border.
 - `cutout`: Full body visible from head to toe with a little empty space around it, nothing cropped, centered, single subject only, isolated on a plain solid pure white background (#FFFFFF), no floor, no scenery, no props on the ground, only a very soft contact shadow.
 - `reference`: Use the attached image as the character reference: exactly the same character, same face, same hair, same outfit, same colors, same proportions and same rendering style. Only change the pose and expression as described. Keep the plain solid white background and full body framing.
-- `background-base`: Wide environment illustration with no characters, no people, no animals, no creatures, no text or signs with writing. Clear readable composition with depth, atmospheric perspective, magical adventure feeling, bright and welcoming for children aged 6 to 12.
+- `background-base`: Wide environment illustration with no characters, no people, no animals, no creatures, no text or signs with writing. Clear readable composition with depth, atmospheric perspective, magical adventure feeling, bright and welcoming for children aged 6 to 12. Any signs, books, papers, flags, screens, clocks and carvings are completely blank or have only simple plain patterns: no runes, no glyphs, no numbers, no letter-like symbols anywhere.
 - `monster-base`: A cute but cool fantasy creature for a children's English learning game, friendly big expressive eyes, heroic confident pose, appealing rounded shapes, not scary, no blood, no sharp menacing teeth, square composition, the whole creature visible. Any armor, harness or jewelry has only smooth abstract ornaments and gems, no runes, glyphs or letter-like symbols. The background is pure white (#FFFFFF) from edge to edge, no grey backdrop, no vignette, no gradient.
 
 ## [characters] 人物
@@ -71,23 +71,23 @@
 - `world-02`: Town of Words - a charming colorful small town with cobblestone streets, cute shops with blank signboards, flower boxes and lanterns.
 - `world-03`: Harbor of the World - a busy cheerful seaport with sailing ships, wooden piers, seagulls far away and a lighthouse, bright blue sea.
 - `world-04`: Riddle Mountain - a tall mysterious mountain with winding trails, puzzle-like carved stone blocks and floating question-shaped clouds without symbols, misty peaks.
-- `world-05`: Tower of Time - a tall elegant clock tower with giant brass gears and a large clock face without numbers, standing on a hill under a swirling twilight sky.
+- `world-05`: Tower of Time - a tall elegant clock tower with giant brass gears and a large clock face that has only plain short tick marks and two hands (no numerals at all), standing on a hill under a swirling twilight sky.
 - `world-06`: Castle of Learning - a grand storybook castle with towers, blue rooftops, a library window glowing warmly, surrounded by gardens.
 - `world-07`: Island of Light - a small tropical island glowing with soft golden light, luminous crystals on the beach, gentle waves and a radiant sky.
 - `world-08`: Road of Departure - a long winding country road through rolling green hills at morning, signposts without writing, a wide open horizon.
 - `world-09`: Sky Continent - floating islands in the sky connected by bridges, waterfalls pouring into clouds, airy blue sky.
-- `world-10`: Sea of Life - an underwater coral reef bursting with color, sea plants, rays of sunlight through clear water, bubbles, no fish in focus.
+- `world-10`: Sea of Life - an underwater coral reef bursting with color, sea plants, rays of sunlight through clear water, bubbles, a sandy floor with round pebbles and shells, no fish in focus, no stone slabs, no tablets, no upright stones.
 - `world-11`: City of Dreams - a whimsical pastel dream city at dusk with curved towers, glowing windows, soft clouds and stars.
 - `world-12`: Kingdom of English - a majestic royal kingdom with a golden palace on a hill, colorful flags without symbols, a grand gate and a festive road.
 - `world-13`: Sunrise Harbor - a small harbor town at sunrise, orange and pink sky reflected in calm water, fishing boats and warm windows.
-- `world-14`: Bustling Market - a lively open-air market street with colorful tents, baskets of fruit and vegetables, hanging lanterns, no readable signs.
+- `world-14`: Bustling Market - a lively open-air market street with colorful tents, baskets of fruit and vegetables, hanging lanterns, plain solid-colored awnings and pennants, no signboards or hanging boards at all, no painted marks or squiggles on any cloth.
 - `world-15`: Windy Plains - vast grassy plains with grass waving in the wind, windmills on gentle hills, kites in a bright sky.
-- `world-16`: Ruins of Memory - ancient overgrown stone ruins with broken arches and glowing mossy carvings without letters, soft nostalgic light.
+- `world-16`: Ruins of Memory - ancient overgrown stone ruins with broken arches, fallen columns and stone steps covered in moss and flowers, glowing fireflies, soft nostalgic light, no upright stone slabs or tablets (nothing that looks like a gravestone), no hanging cloth.
 - `world-17`: Starfall Observatory - a domed observatory on a mountain top under a sky full of shooting stars and the milky way.
 - `world-18`: Echo Valley - a deep green valley between tall cliffs with a winding river, layered mountains fading into mist.
 - `world-19`: Gadget Workshop - a cozy inventor's workshop full of gears, tools, copper pipes, little robot parts and warm lamps.
 - `world-20`: Festival Island - a tropical island during a joyful festival with paper lanterns, colorful stalls, fireworks over the sea at night.
-- `world-21`: Tower of Messages - a tall tower with many windows where paper birds and envelopes fly around it, blue sky with clouds.
+- `world-21`: Tower of Messages - a tall tower with many windows where paper birds and plain blank envelopes fly around it, blue sky with clouds, no sign, plaque or nameboard on the tower.
 - `world-22`: Amber Library - a vast warm library with towering wooden bookshelves, amber-colored light, ladders and floating dust sparkles, book spines without text.
 - `world-23`: Green Laboratory - a bright greenhouse laboratory full of plants, glass flasks, leafy vines and sunlight through glass panels.
 - `world-24`: Cloudtop Railway - a gleaming train track running across the top of fluffy clouds, a small station platform, golden sunlight.
