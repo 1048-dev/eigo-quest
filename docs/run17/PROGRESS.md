@@ -117,3 +117,35 @@
 - **絵 182 まい（人物 24＋候補・背景 8・ワールド 40・モンスター 100）が ぜんぶ そろった**。API の 呼び出し: 194 / 450 回（こんかい 44 = 40 ＋ つくりなおし 4）。
 - tsc・vitest（2,926 件）・next build: 合格。
 - つぎ: 切りぬき（rembg）・縮小・WebP で public/art/ → 画面に 組みこみ。
+
+## フェーズ 7: 組みこみ（切りぬき・縮小・WebP・画面に 入れる・スクリーンショット・一覧）（2026-12-02）
+
+- **切りぬき: rembg（isnet-general-use）を この PC の 中で 実行**（画像は 外に 送って いない。モデルの ダウンロード だけ）。
+  PC の Python 3.15 には onnxruntime が ないので、`python -m uv` で Python 3.12 の venv を 作業フォルダ `.run17-art/venv` に つくった（git に 入らない）。
+  birefnet-general は メモリ不足で うごかなかった → isnet に した（髪の 毛先・白い くつした・光る しっぽ も きれいに のこる）。124 まい・約 8 分。
+- **キコの「A」の カード**: rembg が 白い カードを 背景と まちがえて 半とうめいに した（cheer・point）。
+  もとの 絵で「真っ白で ない・体の 近く・太い かたまり」だけ 不透明に もどす 処理を 足した（scripts/art-process.py の keep_card）。
+  1 回目は 髪の ふちに 白い もや、2 回目は 髪と かたの すきまに 白い かけら が 出たので、オープニング（細い 帯を けす）＋大きな かたまり だけ に して 4 回目で きれいに なった（拡大して 確認）。
+- `scripts/art-process.py`（つづきから・`--sheets-only` で 一覧だけ）:
+  - 人物 470×800（10:17＝SVG の 立ち絵の 箱と 同じ）。**足の 裏を SVG の 床（170 の うち 166）に そろえ、「頭の てっぺん〜足」を 高さの 88% に**
+    （手を 上に あげた cheer・wave でも 体が 小さく ならない。頭は「1 行で つながった はばが 高さの 11% を こえる 最初の 行」で 見つける）。
+  - ビリモ・モンスター 512×512（下に そろえる）。顔の 絵 256×256（haru/riko/kiko/emma の idle から 切りだし。ビリモは 丸いので 全身を そのまま）。
+  - 背景・ワールド: 横 1600 と スマホ用 横 800（`-sm`）。WebP（品質 74〜84・透明つき）。
+  - **public/art: 224 ファイル・12.5 MB**（モンスター 4.0・ワールド 6.1・背景 1.7・人物 0.7・顔 0.05 MB）。1 ページで 読むのは 背景 1 まい＋絵 十数まい（図鑑は 見える カード だけ 読む）。
+  - ある 絵の 一覧を `src/lib/art/artManifest.ts` に 書きだす。`src/lib/art/renderedArt.ts` が その 一覧を 見て パスを かえし、**ない 絵は undefined → 今までの SVG**（ない ファイルを 読みに 行かない）。
+- 画面への 組みこみ（SVG は ぜんぶ 予備として のこした）:
+  - 立ち絵（Standing / StandingFigure）: HeroScene・マップの パーティ・下の パレード・のぞき（Peek）・レッスン・おはなし など ぜんぶ。
+  - 顔（Portrait）: 下の メニュー・ステータス・アバター えらび など。ビリモの 気分（BirimoArt）: 5 つの 気分の 絵。
+  - モンスター（MonsterArt / MonsterFigure / MonsterCard）: 図鑑・ガチャ・アリーナ・マップ。文字（letter）は 右上の 金の バッジに（反転しても 読める）。図鑑の カードは `<img loading="lazy">`。
+  - HeroScene: 6 つの 背景の 絵（4:3）。welcome 用に variant `welcome`（16:9 を まんなかで 切る）を 足した。絵の ときは SVG の 空・神殿・シダを かかず、上下を 少し くらく して タイトルを 読みやすく。
+  - 画面ぜんたいの 背景（FieldBackdrop）: bg-welcome を くらく して しく（昼の 絵なので 夜の テーマに 合わせた）。
+  - ぼうけんマップ: ワールドごとの 入り口に その ワールドの 絵（横 800 版）を 下が とける マスクで。レッスンの ヘッダーは そのまま。
+  - **エマ先生（バーチャル教室）**: 教室の 絵を 背景に、ジェスチャー → 絵（rest=idle・talk/mime=open_hands・wave・point・nod・clap・think）。
+    7 まいを かさねて おき 0.32 秒で 入れかえ。いき（emma-breathe）・うなずき・ゆれ・はずみ・話して いる あいだの 小さな うごき は CSS（絵用に ひかえめな emma-psway/emma-talk/emma-phop を 足した）。
+    **口の 重ね絵は 絵に 合わないので やめた**。スマホでは ひざで ぷつっと 切れて 見えたので、下を うすく ぼかした。絵が そろって いない ときは 今までの SVG の うごく 先生。
+  - 下の パレードの レリーフの かべ（SVG）は 3DCG 風の 人物の 前で 浮いて 見えたので、絵の ときは かかない。
+- スクリーンショット（`npx tsx scripts/run17-art-screens.ts`・DB なしの next start）: 360 / 430 / 820px × welcome・map・dashboard・gacha・arena・ranking・lesson（はじめる まえ・先生が 話す）
+  → docs/run17/screens/（24 まい・JPEG 6 MB）。**横の はみ出し 0・こわれた 絵 0・コンソールの エラー 0・先生は 絵（data-art=photo）**。1 まいずつ 見て レイアウトの くずれが ない ことを 確認した。
+- 一覧（コンタクトシート・できあがりの WebP）: docs/run17/sheets/final-characters.jpg・final-birimo-portraits.jpg・final-monsters-001-050.jpg・final-monsters-051-100.jpg・final-backgrounds.jpg・final-worlds.jpg。
+- テスト: tests/run17-art.test.ts（一覧の 絵が ぜんぶ ある・ない 絵は SVG に もどる・ない ポーズは 基本形）。tsc・vitest（104 ファイル・2,929 件）・next build: 合格。
+- **まだ: `npm run check:all`（全部）と 本番（Vercel）への デプロイ・本番の 確認**（こんかいの 依頼は 組みこみ と 一覧 まで）。

@@ -8,9 +8,10 @@ import { Standing, type Pose } from "@/components/characters/StandingArt";
 import { MonsterArt } from "@/components/characters/MonsterArt";
 import type { CharacterId } from "@/lib/game/characters";
 import type { Mood } from "@/lib/game/companion";
+import { backgroundSrc } from "@/lib/art/renderedArt";
 import { AncientTree, At, ColorGrade, Fern, Flagstones, Fog, GodRays, KeyLight, MagicCircle, Motes, Mountains, RuinRelief, TempleGate, Vignette } from "./CinematicScenery";
 
-export type HeroVariant = "map" | "dashboard" | "arena" | "gacha" | "ranking" | "lesson";
+export type HeroVariant = "map" | "dashboard" | "arena" | "gacha" | "ranking" | "lesson" | "welcome";
 
 interface Cast { kind: "char"; id: CharacterId; x: number; s: number; pose?: Pose; mood?: Mood; flip?: boolean; y?: number }
 interface Mon { kind: "mon"; id: string; x: number; s: number; flip?: boolean; letter?: string; y?: number }
@@ -67,6 +68,14 @@ const CASTS: Record<HeroVariant, (Cast | Mon)[]> = {
     { kind: "char", id: "kiko", x: 214, s: 0.7, pose: "idle", flip: true },
     { kind: "char", id: "birimo", x: 290, s: 0.5, mood: "happy" },
   ],
+  welcome: [
+    { kind: "mon", id: "mon-044", x: 24, s: 0.5, y: -6 },
+    { kind: "mon", id: "mon-091", x: 318, s: 0.58, flip: true },
+    { kind: "char", id: "riko", x: 106, s: 0.79, pose: "wave" },
+    { kind: "char", id: "kiko", x: 254, s: 0.76, pose: "cheer", flip: true },
+    { kind: "char", id: "haru", x: 180, s: 0.86, pose: "point" },
+    { kind: "char", id: "birimo", x: 62, s: 0.52, mood: "excited" },
+  ],
 };
 
 /**
@@ -107,9 +116,67 @@ function LoomingBoss({ x, y, s, id }: { x: number; y: number; s: number; id: str
 
 export function HeroScene({ title, subtitle, variant = "map" }: { title: string; subtitle?: string; variant?: HeroVariant }) {
   const v = variant;
+  // run17: 3DCG 風の 背景の 絵（4:3。welcome は 16:9 を まんなかで 切る）。ない ときは 今までの SVG の 景色
+  const bg = backgroundSrc(v);
   return (
     <header className="hero-frame relative -mx-4 overflow-hidden sm:mx-0">
       <svg viewBox={`0 0 ${W} ${H}`} className="block w-full" role="img" aria-label={`${title}：ハルたちとモンスターが古代遺跡を冒険している場面`}>
+        {bg ? (
+          <>
+            <image href={bg} x={0} y={0} width={W} height={H} preserveAspectRatio="xMidYMid slice" />
+            {/* タイトルの 下を 少し くらく・足もとに 接地の 影 */}
+            <linearGradient id={`hero-shade-${v}`} x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stopColor="#06121a" stopOpacity=".55" /><stop offset="30%" stopColor="#06121a" stopOpacity="0" />
+              <stop offset="80%" stopColor="#06121a" stopOpacity="0" /><stop offset="100%" stopColor="#06121a" stopOpacity=".45" />
+            </linearGradient>
+            <rect width={W} height={H} fill={`url(#hero-shade-${v})`} />
+            <ellipse cx={180} cy={GROUND + 2} rx={160} ry={12} fill="#000" opacity={0.28} filter="url(#f-glow-soft)" />
+          </>
+        ) : <SvgScenery v={v} />}
+
+        {/* キャラクターとモンスター（逆光のふち取り＋影） */}
+        <g filter="url(#f-rim)">
+          {CASTS[v].map((c, i) => {
+            if (c.kind === "char") {
+              const h = 170 * c.s;
+              return (
+                <g key={i} transform={`translate(${c.x - 50 * c.s} ${GROUND - h + 6 + (c.y ?? 0)})`}>
+                  <g transform={`scale(${c.s})${c.flip ? " translate(100 0) scale(-1 1)" : ""}`}><Standing id={c.id} pose={c.pose} mood={c.mood} /></g>
+                </g>
+              );
+            }
+            const h = 100 * c.s;
+            return (
+              <g key={i} transform={`translate(${c.x - 50 * c.s} ${GROUND - h + 4 + (c.y ?? 0)})`}>
+                <g transform={`scale(${c.s})${c.flip ? " translate(100 0) scale(-1 1)" : ""}`}><MonsterArt id={c.id} letter={c.letter} flip={c.flip} /></g>
+              </g>
+            );
+          })}
+        </g>
+
+        {/* 手前: ぼけたシダ（SVG の 景色の とき だけ）・光の粒・ビネット */}
+        {!bg && <At x={-10} y={H + 6}><Fern s={0.9} /></At>}
+        {!bg && <At x={W + 10} y={H + 6}><Fern s={0.85} flip /></At>}
+        <Motes w={W} h={H - 40} n={bg ? 8 : 12} seed={v.length} />
+        {!bg && <ColorGrade w={W} h={H} />}
+        <Vignette w={W} h={H} id={`vig-${v}`} />
+      </svg>
+
+      {/* タイトル: ダークゴールドのメタル枠＋ガラス */}
+      <div className="absolute inset-x-0 top-3 flex justify-center px-4">
+        <div className="title-plate px-6 py-2 text-center">
+          <h1 className="title-metal text-[1.35rem] leading-tight">{title}</h1>
+          {subtitle && <p className="mt-0.5 text-[11px] font-bold text-[var(--ink-2)]">{subtitle}</p>}
+        </div>
+      </div>
+    </header>
+  );
+}
+
+/** 絵の 背景が ない ときの SVG の 景色（夕暮れの 空・ボス・神殿・古代樹・広場と 魔法陣） */
+function SvgScenery({ v }: { v: HeroVariant }) {
+  return (
+    <>
         <defs>
           <linearGradient id={`sky-${v}`} x1="0" y1="0" x2="0" y2="1">
             <stop offset="0%" stopColor="#0b1f2e" />
@@ -154,42 +221,6 @@ export function HeroScene({ title, subtitle, variant = "map" }: { title: string;
         <At x={180} y={GROUND - 4}><MagicCircle rx={110} ry={16} /></At>
         <Fog y={GROUND - 22} w={W} opacity={0.28} />
         <KeyLight x={180} y={GROUND - 90} rx={150} ry={80} opacity={0.3} />
-
-        {/* キャラクターとモンスター（逆光のふち取り＋影） */}
-        <g filter="url(#f-rim)">
-          {CASTS[v].map((c, i) => {
-            if (c.kind === "char") {
-              const h = 170 * c.s;
-              return (
-                <g key={i} transform={`translate(${c.x - 50 * c.s} ${GROUND - h + 6 + (c.y ?? 0)})`}>
-                  <g transform={`scale(${c.s})${c.flip ? " translate(100 0) scale(-1 1)" : ""}`}><Standing id={c.id} pose={c.pose} mood={c.mood} /></g>
-                </g>
-              );
-            }
-            const h = 100 * c.s;
-            return (
-              <g key={i} transform={`translate(${c.x - 50 * c.s} ${GROUND - h + 4 + (c.y ?? 0)})`}>
-                <g transform={`scale(${c.s})${c.flip ? " translate(100 0) scale(-1 1)" : ""}`}><MonsterArt id={c.id} letter={c.letter} flip={c.flip} /></g>
-              </g>
-            );
-          })}
-        </g>
-
-        {/* 手前: ぼけたシダ・霧・光の粒・ビネット */}
-        <At x={-10} y={H + 6}><Fern s={0.9} /></At>
-        <At x={W + 10} y={H + 6}><Fern s={0.85} flip /></At>
-        <Motes w={W} h={H - 40} n={12} seed={v.length} />
-        <ColorGrade w={W} h={H} />
-        <Vignette w={W} h={H} id={`vig-${v}`} />
-      </svg>
-
-      {/* タイトル: ダークゴールドのメタル枠＋ガラス */}
-      <div className="absolute inset-x-0 top-3 flex justify-center px-4">
-        <div className="title-plate px-6 py-2 text-center">
-          <h1 className="title-metal text-[1.35rem] leading-tight">{title}</h1>
-          {subtitle && <p className="mt-0.5 text-[11px] font-bold text-[var(--ink-2)]">{subtitle}</p>}
-        </div>
-      </div>
-    </header>
+    </>
   );
 }

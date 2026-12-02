@@ -1,12 +1,53 @@
 /**
- * 3DCGでレンダリングした本物のキャラクター画像の差し替え口。
+ * run17: 3DCG 風の 絵（public/art/。scripts/art-process.py が つくる）の 場所を かえす。
  *
- * public/art/ に画像（透過PNG / WebP。立ち絵は縦長 100:170 推奨）を置き、ここにパスを書くと、
- * そのキャラクターの立ち絵（StandingFigure）が SVG イラストの代わりにその画像で表示される。
- * 何も書かなければ、今までどおり SVG イラストを使う（存在しないファイルを読みに行くことはない）。
- *
- * 例: haru: "/art/haru-standing.webp",
+ * 絵が ある かどうかは artManifest.ts（art-process.py が 書きだす 一覧）で きめる。
+ * 一覧に ない 絵は undefined を かえす → よびだす がわは 今までの SVG イラストを つかう（存在しない ファイルを 読みに 行かない）。
  */
-import type { CharacterId } from "@/lib/game/characters";
+import { ART_BACKGROUNDS, ART_CHARACTERS, ART_MONSTERS, ART_PORTRAITS, ART_WORLDS } from "./artManifest";
 
-export const RENDERED_STANDING: Partial<Record<CharacterId, string>> = {};
+const BASE = "/art";
+
+/** 立ち絵（人は ポーズ、ビリモは 気分）。透明な 背景・470×800（人）/ 512×512（ビリモ）・足もとが 下に そろって いる */
+export function standingSrc(id: string, pose?: string, mood?: string): string | undefined {
+  const key = id === "birimo" ? `birimo-${mood ?? "happy"}` : `${id}-${pose ?? "idle"}`;
+  if (ART_CHARACTERS.has(key)) return `${BASE}/characters/${key}.webp`;
+  // ない ポーズは 基本形に
+  const base = id === "birimo" ? "birimo-happy" : `${id}-idle`;
+  return ART_CHARACTERS.has(base) ? `${BASE}/characters/${base}.webp` : undefined;
+}
+
+/** 顔の 絵（256×256・透明）。ビリモは 丸いので 立ち絵（気分ごと）を そのまま つかう */
+export function portraitSrc(id: string, mood?: string): string | undefined {
+  if (id === "birimo") return standingSrc("birimo", undefined, mood);
+  return ART_PORTRAITS.has(id) ? `${BASE}/portraits/${id}.webp` : undefined;
+}
+
+/** エマ先生の ジェスチャー → 絵の キー */
+const EMMA_POSE: Record<string, string> = {
+  rest: "idle", talk: "open_hands", wave: "wave", point: "point", nod: "nod", clap: "clap", think: "think", open_hands: "open_hands", mime: "open_hands",
+};
+export const EMMA_POSES = ["idle", "wave", "point", "nod", "clap", "think", "open_hands"] as const;
+
+export function emmaSrc(gesture: string): string | undefined {
+  return standingSrc("emma", EMMA_POSE[gesture] ?? "idle");
+}
+
+/** 先生の 絵が ぜんぶ そろって いるか（そろって いなければ SVG の うごく 先生を つかう） */
+export const hasEmmaArt = (): boolean => EMMA_POSES.every((p) => ART_CHARACTERS.has(`emma-${p}`));
+
+/** モンスター（512×512・透明・足もとが 下に そろって いる） */
+export function monsterSrc(id: string): string | undefined {
+  return ART_MONSTERS.has(id) ? `${BASE}/monsters/${id}.webp` : undefined;
+}
+
+/** 背景（map / dashboard / arena / gacha / ranking / lesson は 4:3、classroom / welcome は 16:9）。small = 横 800 */
+export function backgroundSrc(name: string, small = false): string | undefined {
+  return ART_BACKGROUNDS.has(`bg-${name}`) ? `${BASE}/backgrounds/bg-${name}${small ? "-sm" : ""}.webp` : undefined;
+}
+
+/** ワールドの 背景（16:9）。small = 横 800 */
+export function worldSrc(world: number, small = false): string | undefined {
+  const key = `world-${String(world).padStart(2, "0")}`;
+  return ART_WORLDS.has(key) ? `${BASE}/worlds/${key}${small ? "-sm" : ""}.webp` : undefined;
+}

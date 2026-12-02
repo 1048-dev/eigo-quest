@@ -13,6 +13,7 @@ import { Standing } from "@/components/characters/StandingArt";
 import { MonsterArt } from "@/components/characters/MonsterArt";
 import { BirimoArt } from "@/components/characters/CharacterArt";
 import { worldName } from "@/lib/game/worlds";
+import { worldSrc } from "@/lib/art/renderedArt";
 import { AncientTree, At, Crystals, Fern, Fog, Motes, RuinRelief, TempleGate } from "@/components/scene/CinematicScenery";
 
 type StageNode = MapResponse["nodes"][number];
@@ -75,6 +76,10 @@ export const THEMED_WORLDS = Object.keys(WORLD_THEMES).map(Number);
 const W = 360;
 const STEP = 96;
 const TOP = 130;
+
+/** ワールドの 入り口の 絵（16:9 → 横 360 で 高さ 203）。マップは いくつも ならぶので 横 800 の 小さい 版 */
+const BANNER_H = 203;
+const banner = (w: number) => worldSrc(w, true);
 
 const pos = (i: number) => ({ x: W / 2 + Math.sin(i * 0.85) * 100, y: TOP + i * STEP });
 
@@ -205,6 +210,12 @@ function MapSvg({ nodes: safeNodes, scrollKey }: { nodes: StageNode[]; scrollKey
 
   return (
     <svg viewBox={`0 0 ${W} ${height}`} className="w-full" role="list" aria-label="ぼうけんマップ">
+      <defs>
+        <linearGradient id="world-banner-grad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stopColor="#fff" stopOpacity={0.95} /><stop offset="55%" stopColor="#fff" stopOpacity={0.85} /><stop offset="100%" stopColor="#fff" stopOpacity={0} />
+        </linearGradient>
+        <mask id="world-banner-fade" maskContentUnits="objectBoundingBox"><rect width={1} height={1} fill="url(#world-banner-grad)" /></mask>
+      </defs>
       {/* ワールドごとの地形 */}
       {[...new Set(safeNodes.map((n) => n.world))].map((w) => {
         const idx = safeNodes.map((n, i) => (n.world === w ? i : -1)).filter((i) => i >= 0);
@@ -218,6 +229,10 @@ function MapSvg({ nodes: safeNodes, scrollKey }: { nodes: StageNode[]; scrollKey
               <stop offset="0%" stopColor={t.top} /><stop offset="100%" stopColor={t.bottom} />
             </linearGradient>
             <rect x={0} y={y0} width={W} height={y1 - y0} fill={`url(#world-${w})`} />
+            {/* run17: ワールドの 入り口に その 場所の 3DCG 風の 絵（下は ワールドの 色に とける） */}
+            {banner(w) && (
+              <image href={banner(w)} x={0} y={y0} width={W} height={BANNER_H} preserveAspectRatio="xMidYMid slice" mask="url(#world-banner-fade)" />
+            )}
             {/* 奥の古代樹（ぼかし）とレリーフ壁・霧を交互に */}
             {idx.map((i) => {
               const p = pos(i);

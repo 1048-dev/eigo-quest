@@ -8,6 +8,7 @@
  */
 import { Fragment } from "react";
 import { MonsterArt } from "@/components/characters/MonsterArt";
+import { monsterSrc } from "@/lib/art/renderedArt";
 import { archetypeOf, elementOf, RARITY_STYLE, resolveMonster } from "@/lib/game/monsters";
 
 export function MonsterCard({ id, owned = true, count = 0, size = "md", isNew = false }: { id: string; owned?: boolean; count?: number; size?: "sm" | "md" | "lg"; isNew?: boolean }) {
@@ -18,6 +19,7 @@ export function MonsterCard({ id, owned = true, count = 0, size = "md", isNew = 
   const art = size === "lg" ? 210 : size === "md" ? 120 : 86;
   const name = owned ? m.nameJa : "？？？";
   const parts = name.split("・");
+  const src = monsterSrc(m.id);
   return (
     <div className={`mcard mcard-${st.frame} mcard-${size} ${st.holo && owned ? "mcard-holo" : ""}`} style={{ ["--el" as string]: el.glow }}>
       {st.stars >= 2 && (["tl", "tr", "bl", "br"] as const).map((c) => <span key={c} className={`mcard-gem mcard-gem-${c}`} aria-hidden />)}
@@ -29,9 +31,15 @@ export function MonsterCard({ id, owned = true, count = 0, size = "md", isNew = 
         <div className="mcard-art mcard-window" style={{ height: art }}>
           {owned && <div className="mcard-glow" />}
           {owned && st.aura && <div className="mcard-rays" />}
-          <svg viewBox="-6 -8 112 110" width={art} height={art} aria-hidden overflow="visible" className={owned ? "" : "mcard-silhouette"}>
-            <g filter={owned ? "url(#f-rim)" : undefined}><MonsterArt id={m.id} /></g>
-          </svg>
+          {src ? (
+            // run17: 3DCG 風の 絵。図鑑は 100 まい ならぶので 見える ところだけ 読みこむ
+            // eslint-disable-next-line @next/next/no-img-element
+            <img src={src} alt="" aria-hidden width={art} height={art} loading="lazy" decoding="async" className={`relative object-contain ${owned ? "drop-shadow-[0_6px_8px_rgba(0,0,0,.55)]" : "mcard-silhouette"}`} />
+          ) : (
+            <svg viewBox="-6 -8 112 110" width={art} height={art} aria-hidden overflow="visible" className={owned ? "" : "mcard-silhouette"}>
+              <g filter={owned ? "url(#f-rim)" : undefined}><MonsterArt id={m.id} /></g>
+            </svg>
+          )}
           {!owned && <span className="mcard-unknown" aria-hidden>?</span>}
           {owned && <span className="mcard-el" aria-label={`${el.ja}属性`}>{el.kanji}</span>}
           {isNew && <span className="mcard-new">NEW!</span>}

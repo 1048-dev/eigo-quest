@@ -13,7 +13,7 @@ import { BirimoArt, FACE_GEO, HaruArt, KikoArt, RikoArt } from "./CharacterArt";
 import { Folds, Limb, SmoothLimb, capsule, type Pt } from "./parts";
 import type { CharacterId } from "@/lib/game/characters";
 import type { Mood } from "@/lib/game/companion";
-import { RENDERED_STANDING } from "@/lib/art/renderedArt";
+import { standingSrc } from "@/lib/art/renderedArt";
 
 export type Pose = "idle" | "wave" | "point" | "cheer";
 
@@ -499,6 +499,16 @@ export function BirimoStanding({ mood = "happy" }: { mood?: Mood }) {
 }
 
 export function Standing({ id, pose, mood }: { id: CharacterId; pose?: Pose; mood?: Mood }) {
+  // run17: 3DCG 風の 絵が あれば それを つかう（人は 100×170 の 箱いっぱい・足もとが 床に そろう。ビリモは BirimoArt の 中で 絵に なる）
+  const src = id === "birimo" ? undefined : standingSrc(id, pose);
+  if (src) {
+    return (
+      <g>
+        <Floor rx={22} />
+        <image href={src} x={0} y={0} width={100} height={170} preserveAspectRatio="xMidYMax meet" />
+      </g>
+    );
+  }
   switch (id) {
     case "haru": return <HaruStanding pose={pose} />;
     case "riko": return <RikoStanding pose={pose} />;
@@ -509,11 +519,11 @@ export function Standing({ id, pose, mood }: { id: CharacterId; pose?: Pose; moo
 
 /** 単体の <svg> として置く立ち絵（逆光のふち取り＋影つき） */
 export function StandingFigure({ id, pose, mood, height = 160, className = "", flip = false, rim = true }: { id: CharacterId; pose?: Pose; mood?: Mood; height?: number; className?: string; flip?: boolean; rim?: boolean }) {
-  const rendered = RENDERED_STANDING[id];
+  const rendered = standingSrc(id, pose, mood);
   if (rendered) {
-    // 3DCGの画像が登録されていればそれを使う（lib/art/renderedArt.ts）
+    // run17: 3DCG 風の 絵（public/art/。ない ときは 下の SVG）。ビリモは 正方形なので 箱の 下に よせる
     // eslint-disable-next-line @next/next/no-img-element
-    return <img src={rendered} alt="" aria-hidden height={height} width={(height * 100) / 170} className={`object-contain drop-shadow-[0_10px_14px_rgba(0,0,0,.55)] ${flip ? "-scale-x-100" : ""} ${className}`} />;
+    return <img src={rendered} alt="" aria-hidden height={height} width={(height * 100) / 170} decoding="async" className={`object-contain object-bottom drop-shadow-[0_8px_10px_rgba(0,0,0,.5)] ${flip ? "-scale-x-100" : ""} ${className}`} />;
   }
   return (
     <svg viewBox="0 0 100 170" height={height} width={(height * 100) / 170} className={className} aria-hidden overflow="visible">

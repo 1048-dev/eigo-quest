@@ -278,6 +278,14 @@ input, textarea { color: inherit; }
 .emma-mime-alt { animation: emma-mime .9s ease-in-out infinite; animation-delay: -.45s; }
 @keyframes emma-hop { 0%, 100% { transform: scale(1, 1) } 50% { transform: scale(1.008, 1.03) } }
 .emma-hop { animation: emma-hop .9s ease-in-out infinite; }
+/* run17: 絵の エマ先生（EmmaPhoto）。大きな 絵なので SVG より ひかえめに うごかす */
+@keyframes emma-psway { 0%, 100% { transform: rotate(0) translateY(0) } 50% { transform: rotate(.8deg) translateY(-1px) } }
+.emma-psway { animation: emma-psway 3s ease-in-out infinite; }
+@keyframes emma-talk { 0%, 100% { transform: translateY(0) rotate(0) } 50% { transform: translateY(-1.5px) rotate(-.3deg) } }
+.emma-talk { animation: emma-talk 1.6s ease-in-out infinite; }
+@keyframes emma-phop { 0%, 100% { transform: translateY(0) } 50% { transform: translateY(-4px) } }
+.emma-phop { animation: emma-phop .9s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .emma-psway, .emma-talk, .emma-phop { animation: none; } }
 .font-chalk { text-shadow: 0 0 1px rgba(255,255,255,.35), 0 1px 0 rgba(0,0,0,.3); letter-spacing: .01em; }
 @keyframes ring-pop { 0% { transform: scale(.7); opacity: 0 } 100% { transform: scale(1); opacity: 1 } }
 .ring-pop { animation: ring-pop .28s cubic-bezier(.34,1.5,.6,1) both; }

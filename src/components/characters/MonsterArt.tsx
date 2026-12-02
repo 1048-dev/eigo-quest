@@ -10,6 +10,7 @@
  *  - 羽は feather()（羽根1枚ずつ）を 風切り羽 → 雨覆い の順に重ねる / 竜の翼は 骨＋ふちが弧になった膜
  *  - 体の陰影は Shape（色 → 球の陰影 → 右ふちの逆光）。目は くぼみの影＋まゆ＋発光する虹彩
  */
+import { monsterSrc } from "@/lib/art/renderedArt";
 import { elementOf, resolveMonster, type ArchetypeId, type ElementDef, type MonsterDef, type Rarity } from "@/lib/game/monsters";
 
 const LINE = "#140a06";
@@ -851,10 +852,27 @@ function paletteOf(m: MonsterDef): P {
 }
 
 /** flip: 外側で左右反転して置くときに true（ルーンや文字は読める向きのまま） */
-export function MonsterArt({ id, letter, flip: _flip }: { id: string; letter?: string; flip?: boolean }) {
+export function MonsterArt({ id, letter, flip = false }: { id: string; letter?: string; flip?: boolean }) {
   const m = resolveMonster(id);
   const Draw = DRAW[m.archetype] ?? Dragon;
   const p = paletteOf(m);
+  // run17: 3DCG 風の 絵（512×512・足もとが 下）が あれば それを。文字（letter）は 右上の バッジに（反転しても 読める 向き）
+  const src = monsterSrc(m.id);
+  if (src) {
+    return (
+      <g>
+        <ellipse cx={50} cy={95} rx={30} ry={4.5} fill={`url(#el-${p.el.id}-aura)`} opacity={0.35 + p.tier * 0.12} />
+        <image href={src} x={0} y={0} width={100} height={100} preserveAspectRatio="xMidYMax meet" />
+        {letter && (
+          <g transform={flip ? "translate(100 0) scale(-1 1)" : undefined}>
+            <circle cx={82} cy={18} r={13} fill="url(#metal-gold)" stroke="#2a1a03" strokeWidth={1.5} />
+            <circle cx={82} cy={18} r={10} fill="#08150f" />
+            <text x={82} y={23.5} textAnchor="middle" fontSize={15} fontWeight={900} fill="#ffe9a0">{letter}</text>
+          </g>
+        )}
+      </g>
+    );
+  }
   return (
     <g>
       {/* 足もとに属性の光がにじむ（照り返し） */}

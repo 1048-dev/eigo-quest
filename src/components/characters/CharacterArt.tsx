@@ -9,6 +9,7 @@
  */
 import type { CharacterId } from "@/lib/game/characters";
 import type { Mood } from "@/lib/game/companion";
+import { portraitSrc, standingSrc } from "@/lib/art/renderedArt";
 import { Brow, BustNeck, Eye, Face, Folds, Hair, HairHalo, Mouth, Nose, type FaceGeo } from "./parts";
 
 const LINE = "#2a170a";
@@ -258,6 +259,9 @@ function MascotEye({ x, y, closed }: { x: number; y: number; closed?: boolean })
  * つやのあるレモン色のまんまるボディ・雲形のおなか・星のアンテナ・空色のいなずましっぽ・ほっぺの星。
  */
 export function BirimoArt({ mood = "happy" }: { mood?: Mood }) {
+  // run17: 3DCG 風の 絵（気分ごと・512×512・足もとが 下）が あれば それを 100×100 の 箱に
+  const src = standingSrc("birimo", undefined, mood);
+  if (src) return <image href={src} x={0} y={0} width={100} height={100} preserveAspectRatio="xMidYMax meet" />;
   const happyUp = mood === "excited" || mood === "cheer";
   const BROWN = "#5a2a0a";
   const mouth =
@@ -374,6 +378,8 @@ export function CharacterArt({ id, mood }: { id: CharacterId; mood?: Mood }) {
 /** ダークゴールドのメタル枠のメダル型ポートレート */
 export function Portrait({ id, size = 56, ring, mood, className = "" }: { id: CharacterId; size?: number; ring?: string; mood?: Mood; className?: string }) {
   const clip = `clip-${id}-${size}`;
+  // run17: 3DCG 風の 顔の 絵（idle から 切りだし。ビリモは 気分ごとの 全身）。ない ときは SVG
+  const face = portraitSrc(id, mood);
   return (
     <svg viewBox="0 0 100 100" width={size} height={size} className={className} role="img" aria-label={id}>
       <defs>
@@ -389,7 +395,9 @@ export function Portrait({ id, size = 56, ring, mood, className = "" }: { id: Ch
       <circle cx="50" cy="50" r="44.5" fill="none" stroke="#3a2404" strokeWidth={1.5} />
       <circle cx="50" cy="50" r="42" fill={`url(#bg-${id}-${size})`} />
       {/* 人間の 3人は 少し 小さく・下げて、髪の 先が 枠で 切れないように */}
-      <g clipPath={`url(#${clip})`}><g transform={id === "birimo" ? undefined : "translate(5 9) scale(0.9)"}><CharacterArt id={id} mood={mood} /></g></g>
+      {face
+        ? <image href={face} x={8} y={8} width={84} height={84} clipPath={`url(#${clip})`} preserveAspectRatio="xMidYMid slice" />
+        : <g clipPath={`url(#${clip})`}><g transform={id === "birimo" ? undefined : "translate(5 9) scale(0.9)"}><CharacterArt id={id} mood={mood} /></g></g>}
       <circle cx="50" cy="50" r="42" fill="none" stroke="#000" strokeOpacity={0.35} strokeWidth={2} />
       <path d="M14 38 A40 40 0 0 1 50 10" stroke="#fff8d6" strokeWidth={2} fill="none" opacity={0.7} strokeLinecap="round" />
     </svg>

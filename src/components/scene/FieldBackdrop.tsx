@@ -5,11 +5,44 @@
  */
 import { StandingFigure } from "@/components/characters/StandingArt";
 import { MonsterFigure } from "@/components/characters/MonsterArt";
+import { backgroundSrc } from "@/lib/art/renderedArt";
 import { AncientTree, At, ColorGrade, Fern, Flagstones, Fog, GodRays, Motes, Mountains, RuinRelief, TempleGate } from "./CinematicScenery";
 
 export function FieldBackdrop() {
+  // run17: 3DCG 風の 絵（ジャングルの 遺跡）。明るい 昼の 絵なので、夜の テーマに 合わせて くらく して パネルの 文字を 読みやすく
+  const bg = backgroundSrc("welcome");
   return (
     <div className="pointer-events-none fixed inset-0 -z-10 overflow-hidden" aria-hidden>
+      {bg ? (
+        <>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={bg} alt="" decoding="async" className="absolute inset-0 h-full w-full object-cover" />
+          <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(6,18,26,.78)_0%,rgba(8,22,24,.62)_45%,rgba(6,14,12,.84)_100%)]" />
+        </>
+      ) : <SvgBackdrop />}
+      {/* 広い画面: 左右の余白にキャラクター（奥のモンスターはぼかして奥行きを出す） */}
+      <div className="absolute inset-y-0 left-0 hidden w-[calc((100vw-48rem)/2)] items-end justify-center gap-2 pb-28 lg:flex">
+        <StandingFigure id="riko" pose="wave" height={220} />
+        <MonsterFigure id="mon-044" size={110} />
+      </div>
+      <div className="absolute inset-y-0 right-0 hidden w-[calc((100vw-48rem)/2)] items-end justify-center gap-2 pb-28 lg:flex">
+        <MonsterFigure id="mon-091" size={110} flip />
+        <StandingFigure id="kiko" pose="cheer" height={210} />
+      </div>
+      <div className="absolute left-0 top-28 hidden w-[calc((100vw-48rem)/2)] justify-center opacity-80 blur-[1.5px] lg:flex">
+        <MonsterFigure id="mon-056" size={100} className="float-slow" />
+      </div>
+      <div className="absolute right-0 top-40 hidden w-[calc((100vw-48rem)/2)] justify-center opacity-80 blur-[1.5px] lg:flex">
+        <MonsterFigure id="mon-055" size={100} className="float-slow" />
+      </div>
+    </div>
+  );
+}
+
+/** 絵が ない ときの SVG の 景色 */
+function SvgBackdrop() {
+  return (
+    <>
       {/*
         横長（1200×900）の 1枚絵を slice で しきつめる。スマホ（たて長）では まんなかの 約420幅（神殿）だけが、
         広い 画面では 左右の 森・遺跡・山なみまで 見える。以前の たて長 400×800 は 広い 画面で 3倍以上に 拡大されて ぼやけていた。
@@ -56,21 +89,6 @@ export function FieldBackdrop() {
         <Motes w={1200} h={860} n={34} seed={3} />
         <ColorGrade w={1200} h={900} />
       </svg>
-      {/* 広い画面: 左右の余白にキャラクター（奥のモンスターはぼかして奥行きを出す） */}
-      <div className="absolute inset-y-0 left-0 hidden w-[calc((100vw-48rem)/2)] items-end justify-center gap-2 pb-28 lg:flex">
-        <StandingFigure id="riko" pose="wave" height={220} />
-        <MonsterFigure id="mon-044" size={110} />
-      </div>
-      <div className="absolute inset-y-0 right-0 hidden w-[calc((100vw-48rem)/2)] items-end justify-center gap-2 pb-28 lg:flex">
-        <MonsterFigure id="mon-091" size={110} flip />
-        <StandingFigure id="kiko" pose="cheer" height={210} />
-      </div>
-      <div className="absolute left-0 top-28 hidden w-[calc((100vw-48rem)/2)] justify-center opacity-80 blur-[1.5px] lg:flex">
-        <MonsterFigure id="mon-056" size={100} className="float-slow" />
-      </div>
-      <div className="absolute right-0 top-40 hidden w-[calc((100vw-48rem)/2)] justify-center opacity-80 blur-[1.5px] lg:flex">
-        <MonsterFigure id="mon-055" size={100} className="float-slow" />
-      </div>
-    </div>
+    </>
   );
 }

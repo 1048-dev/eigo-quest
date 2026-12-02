@@ -3,6 +3,7 @@
  */
 import { Standing } from "@/components/characters/StandingArt";
 import { MonsterArt } from "@/components/characters/MonsterArt";
+import { standingSrc } from "@/lib/art/renderedArt";
 import { At, Fog, KeyLight, MagicCircle, Motes, RuinRelief } from "./CinematicScenery";
 
 const W = 360;
@@ -17,6 +18,7 @@ export function CharacterParade() {
     { id: "riko" as const, x: 248, s: 0.61, pose: "wave" as const },
     { id: "birimo" as const, x: 300, s: 0.44 },
   ];
+  const photo = !!standingSrc("haru");
   const mons = [
     { id: "mon-037", x: 128, s: 0.44 },
     { id: "mon-044", x: 338, s: 0.4, flip: true },
@@ -37,10 +39,13 @@ export function CharacterParade() {
           </linearGradient>
           <mask id="parade-wall-mask"><rect width={W} height={H} fill="url(#parade-wall-fade)" /></mask>
         </defs>
-        <g mask="url(#parade-wall-mask)">
-          <At x={70} y={G - 12} opacity={0.7}><RuinRelief w={120} h={70} glyphs={["A", "B", "C"]} /></At>
-          <At x={292} y={G - 12} opacity={0.7}><RuinRelief w={130} h={64} glyphs={["D", "E"]} /></At>
-        </g>
+        {/* レリーフの かべは SVG の 絵の とき だけ（3DCG 風の 絵の 前では 浮いて 見える） */}
+        {!photo && (
+          <g mask="url(#parade-wall-mask)">
+            <At x={70} y={G - 12} opacity={0.7}><RuinRelief w={120} h={70} glyphs={["A", "B", "C"]} /></At>
+            <At x={292} y={G - 12} opacity={0.7}><RuinRelief w={130} h={64} glyphs={["D", "E"]} /></At>
+          </g>
+        )}
         <ellipse cx={W / 2} cy={G - 40} rx={W * 0.55} ry={90} fill="url(#parade-spot)" />
         <path d={`M0 ${G - 10} L${W} ${G - 10} L${W} ${H} L0 ${H} Z`} fill="url(#parade-stage)" />
         <path d={`M0 ${G - 10} L${W} ${G - 10}`} stroke="#f2c46a" strokeOpacity={0.5} strokeWidth={1.4} />

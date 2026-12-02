@@ -11,6 +11,7 @@ import { memo, useEffect, useState, type ReactNode } from "react";
 import { Arch, EmmaBackHair, EmmaFace, EmmaSmile, EmmaTorso, OpenHand } from "@/components/characters/TeacherArt";
 import { SmoothLimb, capsule } from "@/components/characters/parts";
 import type { Viseme } from "@/lib/teacher/timeline";
+import { EMMA_POSES, emmaSrc } from "@/lib/art/renderedArt";
 
 export type EmmaGesture = "rest" | "talk" | "wave" | "point" | "nod" | "clap" | "think" | "open_hands" | "mime";
 
@@ -174,6 +175,45 @@ const StaticHead = memo(function StaticHead() {
 const StaticBack = memo(function StaticBack() {
   return (<><Arch /></>);
 });
+
+/**
+ * run17: 3DCG 風の 絵の エマ先生。ジェスチャーごとの 絵（7 まい）を かさねて おき、いまの ジェスチャーの 絵だけ ふわっと 出す。
+ * うごきは CSS だけ（いき・うなずき・ゆれ・はずみ・話して いる あいだの 小さな うなずき）。口の 重ね絵は 絵に 合わないので つかわない。
+ * 絵は 立ち絵（470×800）。頭から ひざ くらいまでを 見せる。
+ */
+export function EmmaPhoto({ gesture, talking = false, label = "Ms. Emma" }: { gesture: EmmaGesture; talking?: boolean; label?: string }) {
+  const pose = POSES[gesture] ?? POSES.rest;
+  const current = emmaSrc(gesture);
+  const motion = pose.body ? "emma-phop" : pose.nod ? "emma-nod" : gesture === "open_hands" ? "emma-psway" : talking ? "emma-talk" : "";
+  return (
+    <div
+      className="absolute inset-0 overflow-hidden"
+      // 下の ふち（ひざの あたり）で ぷつっと 切れない ように うすく ぼかす
+      style={{ maskImage: "linear-gradient(180deg, #000 80%, transparent 100%)", WebkitMaskImage: "linear-gradient(180deg, #000 80%, transparent 100%)" }}
+      role="img" aria-label={label} data-gesture={gesture} data-art="photo"
+    >
+      <div className="emma-breathe absolute inset-0" style={{ transformOrigin: "50% 100%" }}>
+        <div key={`${gesture}-${pose.nod ? "n" : ""}`} className={`absolute inset-0 ${motion}`} style={{ transformOrigin: "50% 30%" }}>
+          {EMMA_POSES.map((p) => {
+            const src = emmaSrc(p === "idle" ? "rest" : p)!;
+            return (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img
+                key={p}
+                src={src}
+                alt=""
+                aria-hidden
+                decoding="async"
+                className="absolute left-1/2 top-[2%] h-[168%] w-auto max-w-none -translate-x-1/2 drop-shadow-[0_10px_16px_rgba(0,0,0,.45)]"
+                style={{ opacity: src === current ? 1 : 0, transition: "opacity 320ms ease" }}
+              />
+            );
+          })}
+        </div>
+      </div>
+    </div>
+  );
+}
 
 export function EmmaAnimated({ gesture, getViseme, label = "Ms. Emma" }: { gesture: EmmaGesture; getViseme?: () => Viseme; label?: string }) {
   const pose = POSES[gesture] ?? POSES.rest;

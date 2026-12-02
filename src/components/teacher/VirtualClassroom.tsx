@@ -10,7 +10,8 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { buildTeacherTimeline, KIND_LABEL_JA, pausePrompt, segmentDurationMs, type TeacherTimeline, type TimelineLesson, type TimelineSegment } from "@/lib/teacher/timeline";
 import { vttUrlFor } from "@/lib/teacher/media";
 import type { TeacherSegmentKind } from "@/lib/domain/types";
-import { EmmaAnimated, type EmmaGesture } from "./EmmaAnimated";
+import { EmmaAnimated, EmmaPhoto, type EmmaGesture } from "./EmmaAnimated";
+import { backgroundSrc, hasEmmaArt } from "@/lib/art/renderedArt";
 import { useTeacherPlayer, type PlayerState } from "./useTeacherPlayer";
 import { ReportEnglishButton } from "@/components/common/ReportEnglishButton";
 import { speakItem } from "@/lib/speech/tts";
@@ -286,6 +287,8 @@ export function VirtualClassroom({ lesson, partner, teacherName, onDone, items, 
   initial?: Partial<PlayerState> & { sub?: SubMode };
 }) {
   const timeline = useMemo(() => buildTeacherTimeline(lesson, { partner }), [lesson, partner]);
+  const photoTeacher = hasEmmaArt();
+  const classroomBg = backgroundSrc("classroom", true);
   const { state, controls, getViseme } = useTeacherPlayer(timeline, initial);
   // run15 B: 「いってみよう」の 結果（1 項目 1 つ。さいしょの 結果を のこす）
   const speakLogs = useRef(new Map<string, AnswerLog>());
@@ -319,10 +322,15 @@ export function VirtualClassroom({ lesson, partner, teacherName, onDone, items, 
 
   return (
     <div className="card overflow-hidden" data-testid="virtual-classroom" data-source={timeline.source}>
-      <div className="grid bg-[radial-gradient(120%_90%_at_30%_0%,#f2c46a_0%,#1d4a52_55%,#0b1f2e_100%)] sm:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
-        {/* エマ先生 */}
+      <div
+        className="grid bg-[radial-gradient(120%_90%_at_30%_0%,#f2c46a_0%,#1d4a52_55%,#0b1f2e_100%)] bg-cover bg-left sm:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]"
+        style={classroomBg ? { backgroundImage: `linear-gradient(180deg, rgba(6,18,26,.05), rgba(6,18,26,.35)), url(${classroomBg})` } : undefined}
+      >
+        {/* エマ先生（run17: 3DCG 風の 絵が そろって いれば それ。なければ SVG の うごく 先生） */}
         <div className="relative mx-auto h-[220px] w-[220px] sm:h-auto sm:w-full sm:max-w-none sm:aspect-square">
-          <EmmaAnimated gesture={gesture} getViseme={state.phase === "speaking" ? getViseme : undefined} label={teacherName} />
+          {photoTeacher
+            ? <EmmaPhoto gesture={gesture} talking={state.phase === "speaking" && !state.paused} label={teacherName} />
+            : <EmmaAnimated gesture={gesture} getViseme={state.phase === "speaking" ? getViseme : undefined} label={teacherName} />}
           <span className="absolute left-2 top-2 rounded-full bg-black/55 px-2 py-0.5 text-[11px] font-black text-white backdrop-blur">👩‍🏫 {teacherName}</span>
         </div>
         {/* 黒板 */}

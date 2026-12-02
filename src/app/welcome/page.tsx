@@ -28,7 +28,7 @@ export default function WelcomePage() {
 
   return (
     <div className="space-y-5 pb-6">
-      <HeroScene title="英語クエスト" subtitle="ハルたちと まいにち えいごの だいぼうけん！" variant="map" />
+      <HeroScene title="英語クエスト" subtitle="ハルたちと まいにち えいごの だいぼうけん！" variant="welcome" />
 
       {loggedIn && (
         <Link href="/who" className="btn btn-primary block w-full text-center text-lg">つづきから あそぶ</Link>
