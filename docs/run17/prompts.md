@@ -116,7 +116,7 @@
 - `phoenix`: a graceful phoenix bird with wide wings and long flowing tail feathers.
 - `leviathan`: Leviathan, a sea serpent with a long coiling body, fins and a gentle dragon-like face, rising in a curl.
 - `spirit`: a floating magical spirit with a soft round glowing body, small arms, a wispy tail instead of legs and a little crown-like crest.
-- `golem`: a friendly golem made of stone blocks with a round head, big hands, glowing eyes and moss details.
+- `golem`: a friendly golem built from chunky blocks of its element's material (the element colors and material must dominate the whole body, e.g. clear faceted crystal, ice, glowing rock; moss only for forest or earth), with a round head, big hands and glowing eyes.
 - `unicorn`: a beautiful unicorn with a spiral horn, a flowing mane and tail, rearing gently.
 - `griffin`: a griffin with an eagle head, wings and front talons and a lion body and tail, standing proudly.
 - `lion`: Leo, a lion king with a magnificent mane and a small crown-like crest, sitting regally.
@@ -132,7 +132,7 @@
 - `frost`: Frost (ice) element: pale icy blue and white colors, ice crystals, snowflakes and a frosty breath.
 - `terra`: Terra (earth) element: warm brown and amber colors, rocky plates, sand and small glowing amber stones.
 - `gale`: Gale (wind) element: teal and mint colors, swirling wind currents and floating leaves.
-- `crystal`: Prism (crystal) element: magenta and pink colors, faceted gem crystals that refract rainbow light.
+- `crystal`: Prism (crystal) element: magenta and pink colors, translucent faceted gem crystals forming or covering the body, refracting rainbow light.
 
 ## [rarity] レア度（キーは Rarity。上ほど 豪華に）
 
