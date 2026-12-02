@@ -149,3 +149,15 @@
 - 一覧（コンタクトシート・できあがりの WebP）: docs/run17/sheets/final-characters.jpg・final-birimo-portraits.jpg・final-monsters-001-050.jpg・final-monsters-051-100.jpg・final-backgrounds.jpg・final-worlds.jpg。
 - テスト: tests/run17-art.test.ts（一覧の 絵が ぜんぶ ある・ない 絵は SVG に もどる・ない ポーズは 基本形）。tsc・vitest（104 ファイル・2,929 件）・next build: 合格。
 - **まだ: `npm run check:all`（全部）と 本番（Vercel）への デプロイ・本番の 確認**（こんかいの 依頼は 組みこみ と 一覧 まで）。
+
+## run17 P8: `npm run check:all`（全部・E2E つき）— 2026-12-02
+
+- P7（絵の 組みこみ）の あとで `npm run check:all` を 全部 実行 → **1 回目で 11 ステップ ぜんぶ PASS**（44 分 23 秒）。直す ところは なかった。
+  - english:lint error 0（warn 424・info 270）／tsc 0 errors／vitest 2,929 件（104 ファイル）／next build 89 ルート
+  - データの 確認: 問題の ある データ 0／画面の 描画: 368,969・問題 0
+  - DB 停止の スモーク 125 OK／E2E（本物の DB・ポート 5544）ワールド 40/40・341 OK / 0 NG
+  - アクセシビリティ（axe）26 画面・critical/serious 0／内部リンク 4,234 URL・broken 0
+  - JS の 大きさ: /map 198 kB・/lesson 215 kB（予算 230 kB 以内）
+- レポート: docs/run10/report/latest.md（と a11y.md・links.md・e2e.md など）を 更新。
+- こんかいは 秘密の ファイルは つかわなかった（check:all は ローカルだけ で 完結）。
+- **まだ: 本番（Vercel）への デプロイと 本番の 確認**。
