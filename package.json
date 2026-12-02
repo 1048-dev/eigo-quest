@@ -53,7 +53,8 @@
     "verify:prod": "tsx scripts/prod-verify.ts",
     "phrasebook:doc": "tsx scripts/phrasebook-doc.ts",
     "phrasebook:fix": "tsx scripts/phrasebook-fix.ts",
-    "tts:generate": "tsx scripts/tts-generate.ts"
+    "tts:generate": "tsx scripts/tts-generate.ts",
+    "art:generate": "tsx scripts/art-generate.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "latest",
