@@ -17,7 +17,7 @@
 - `cutout`: Full body visible from head to toe with a little empty space around it, nothing cropped, centered, single subject only, isolated on a plain solid pure white background (#FFFFFF), no floor, no scenery, no props on the ground, only a very soft contact shadow.
 - `reference`: Use the attached image as the character reference: exactly the same character, same face, same hair, same outfit, same colors, same proportions and same rendering style. Only change the pose and expression as described. Keep the plain solid white background and full body framing.
 - `background-base`: Wide environment illustration with no characters, no people, no animals, no creatures, no text or signs with writing. Clear readable composition with depth, atmospheric perspective, magical adventure feeling, bright and welcoming for children aged 6 to 12.
-- `monster-base`: A cute but cool fantasy creature for a children's English learning game, friendly big expressive eyes, heroic confident pose, appealing rounded shapes, not scary, no blood, no sharp menacing teeth, square composition, the whole creature visible.
+- `monster-base`: A cute but cool fantasy creature for a children's English learning game, friendly big expressive eyes, heroic confident pose, appealing rounded shapes, not scary, no blood, no sharp menacing teeth, square composition, the whole creature visible. Any armor, harness or jewelry has only smooth abstract ornaments and gems, no runes, glyphs or letter-like symbols. The background is pure white (#FFFFFF) from edge to edge, no grey backdrop, no vignette, no gradient.
 
 ## [characters] 人物
 
