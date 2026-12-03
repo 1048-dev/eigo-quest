@@ -440,8 +440,10 @@ input, textarea { color: inherit; }
 .summon-in { animation: summon-in 0.9s cubic-bezier(.2, .9, .3, 1.2) both; }
 @keyframes summon-burst { 0% { transform: scale(.2); opacity: 1; } 100% { transform: scale(2.4); opacity: 0; } }
 .summon-burst { animation: summon-burst 0.9s ease-out both; }
+/* run18: 召喚中は 石の 魔法陣の 光が はやく 明滅する */
+.summon-charge { animation: pulse-glow 0.5s ease-in-out infinite; }
 @media (prefers-reduced-motion: reduce) {
-  .mcard-darkepic::before, .mcard-holo .mcard-inner::after, .summon-in, .summon-burst { animation: none; }
+  .mcard-darkepic::before, .mcard-holo .mcard-inner::after, .summon-in, .summon-burst, .summon-charge { animation: none; }
 }
 /* 暗証番号がちがうときの ゆれ */
 @keyframes pin-shake { 0%, 100% { transform: translateX(0) } 20%, 60% { transform: translateX(-8px) } 40%, 80% { transform: translateX(8px) } }

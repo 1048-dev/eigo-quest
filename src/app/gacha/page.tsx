@@ -12,6 +12,7 @@ import { OfflineNote } from "@/components/common/OfflineNote";
 import { CoinBadge } from "@/components/common/CoinBadge";
 import { MonsterCard } from "@/components/monsters/MonsterCard";
 import { CompanionBubble } from "@/components/game/CompanionBubble";
+import { propArt } from "@/lib/art/renderedArt";
 import { apiGet, apiPost, isUnreachable } from "@/lib/api/client";
 import { offlineGacha } from "@/lib/offline";
 import { CollectionResponseSchema, GachaResponseSchema, type CollectionResponse, type GachaResponse } from "@/lib/api/contracts";
@@ -68,6 +69,7 @@ export default function GachaPage() {
   };
 
   const got = result?.monster ? resolveMonster(result.monster.id) : null;
+  const summonCircle = propArt("summon-circle");
   const sel = selected ? resolveMonster(selected) : null;
 
   return (
@@ -89,6 +91,12 @@ export default function GachaPage() {
             <div className="relative" key={result?.monster?.id + String(Date.now())}>
               <div className="summon-burst pointer-events-none absolute inset-0 m-auto h-40 w-40 rounded-full bg-[radial-gradient(circle,#fff8d0,rgba(242,193,78,.6)_40%,transparent_70%)]" />
               <div className="summon-in w-[240px]"><MonsterCard id={got.id} size="lg" isNew={!!result?.isNew} /></div>
+            </div>
+          ) : summonCircle ? (
+            // run18: 3DCG 風の 石の 魔法陣の 絵（ルーンの 文字は なし）。光は CSS で 重ねる
+            <div className="relative w-[300px] max-w-full" role="img" aria-label="召喚の魔法陣">
+              <img src={summonCircle.src} alt="" width={summonCircle.w} height={summonCircle.h} decoding="async" className="relative block h-auto w-full drop-shadow-[0_14px_16px_rgba(0,0,0,.6)]" />
+              <div className={`pointer-events-none absolute inset-x-[14%] top-[10%] bottom-[24%] rounded-[50%] bg-[radial-gradient(closest-side,rgba(255,226,140,.6),rgba(255,200,90,.18)_60%,transparent)] mix-blend-screen ${busy ? "summon-charge" : "pulse-glow"}`} />
             </div>
           ) : (
             <svg viewBox="0 0 200 200" className="h-64 w-64" aria-label="召喚の魔法陣">

@@ -3,7 +3,9 @@
  * シネマティックなぼうけんマップ。
  * 夜のジャングルの古代遺跡を、金のルーンが光る石の参道がくねくね進む。
  * ステージ: レッスン＝金枠の宝玉 / 復習クエスト＝カットされた宝石 / まとめ＝金具の宝箱 / ボス＝神殿の門。
- * 道の両側には古代樹・レリーフの壁・シダと、ひそむモンスター。現在地にはスポットライトの中にパーティが立つ。
+ * 道の両側には ワールドに 合う 木・レリーフの壁・シダ・クリスタルと、ひそむモンスター。
+ * run18: 宝箱・門・木・かべ・クリスタル・シダは 3DCG 風の 絵（public/art/props/）。絵が ない ときだけ 今までの SVG。
+ * かべの 文字は 絵に かかせず、アプリで 彫った 文字を 重ねる（CarvedLetters）。現在地にはスポットライトの中にパーティが立つ。
  * ノードの状態は domain/progression.ts が決め、API（/api/map）の契約どおりに受け取る。
  */
 import { useEffect, useMemo, useRef, useState } from "react";
@@ -14,7 +16,12 @@ import { MonsterArt } from "@/components/characters/MonsterArt";
 import { BirimoArt } from "@/components/characters/CharacterArt";
 import { worldName } from "@/lib/game/worlds";
 import { worldSrc } from "@/lib/art/renderedArt";
-import { AncientTree, At, Crystals, Fern, Fog, Motes, RuinRelief, TempleGate } from "@/components/scene/CinematicScenery";
+import { AncientTree, At, Crystals, Fern, Fog, Motes, TempleGate } from "@/components/scene/CinematicScenery";
+import { ReliefWallArt } from "@/components/scene/CarvedLetters";
+import { PropImage, propHeight } from "@/components/scene/PropImage";
+import type { ReliefVariant } from "@/lib/art/reliefPanels";
+import { propArt } from "@/lib/art/renderedArt";
+import { propsOfWorld } from "@/lib/art/worldProps";
 
 type StageNode = MapResponse["nodes"][number];
 
@@ -81,7 +88,25 @@ const TOP = 130;
 const BANNER_H = 203;
 const banner = (w: number) => worldSrc(w, true);
 
-const pos = (i: number) => ({ x: W / 2 + Math.sin(i * 0.85) * 100, y: TOP + i * STEP });
+/** run18: ワールドの さかいめの すきま（ボスの 門と つぎの ワールドの 絵・名前プレートが 重ならない ように） */
+const WORLD_GAP = 100;
+
+/** ステージの 位置（くねくね の x、ワールドが かわる たびに WORLD_GAP ぶん 下へ） */
+export function layoutStages(list: readonly { world: number }[]): { x: number; y: number }[] {
+  let breaks = 0;
+  return list.map((n, i) => {
+    if (i > 0 && list[i - 1].world !== n.world) breaks++;
+    return { x: W / 2 + Math.sin(i * 0.85) * 100, y: TOP + i * STEP + breaks * WORLD_GAP };
+  });
+}
+
+const RELIEF_W = 110;
+/** 画面の ふちで 切れない ように x を おさめる */
+type Box = { x0: number; x1: number; y0: number; y1: number };
+const overlaps = (a: Box, b: Box) => a.x0 < b.x1 && b.x0 < a.x1 && a.y0 < b.y1 && b.y0 < a.y1;
+const clampX = (x: number, half: number) => Math.max(half + 4, Math.min(W - half - 4, x));
+/** ロックの 宝箱・門は くらく（CSS の フィルター。SVG の フィルターは 重いので つかわない） */
+const LOCKED_LOOK = { filter: "brightness(.45) saturate(.35)" } as const;
 
 const GEM: Record<StageNode["status"], string> = {
   CLEARED: "url(#gem-emerald)",
@@ -121,6 +146,38 @@ function Node({ n }: { n: StageNode }) {
         <g>
           <ellipse cy={20} rx={28} ry={6} fill="url(#ao-floor)" />
           {lit && <circle r={36} fill="url(#g-magic)" opacity={0.45} className="pulse-glow" />}
+          {propArt("chest-closed") ? (
+            <g transform="translate(0 21)"><PropImage k="chest-closed" w={54} style={lit ? undefined : LOCKED_LOOK} /></g>
+          ) : <ChestSvg lit={lit} />}
+        </g>
+      );
+    case "BOSS":
+      return (
+        <g>
+          {n.status === "AVAILABLE" && <circle r={60} fill="#ff4f5a" opacity={0.28} filter="url(#f-glow-soft)" className="pulse-glow" />}
+          <ellipse cy={30} rx={48} ry={9} fill="url(#ao-floor)" />
+          {propArt("boss-gate") ? (
+            <>
+              <g transform="translate(0 31)"><PropImage k="boss-gate" w={76} style={lit ? undefined : LOCKED_LOOK} /></g>
+              {/* 門の とびらの 宝石の 上に ステージの 色（ひらいた＝赤 など） */}
+              <circle cy={-10} r={6.5} fill={gem} stroke="url(#metal-gold)" strokeWidth={1.5} opacity={0.9} />
+            </>
+          ) : (
+            <>
+              <g transform="translate(0 30)" opacity={lit ? 1 : 0.55}><TempleGate s={0.42} glow={lit} /></g>
+              <circle cy={-6} r={9} fill={gem} stroke="url(#metal-gold)" strokeWidth={2} />
+            </>
+          )}
+          <text y={52} textAnchor="middle" fontSize={11} fontWeight={900} fill="#ffd96a" style={{ paintOrder: "stroke", stroke: "#000", strokeWidth: 3 }}>BOSS</text>
+        </g>
+      );
+  }
+}
+
+/** 絵が ない ときの 宝箱（今までの SVG） */
+function ChestSvg({ lit }: { lit: boolean }) {
+  return (
+        <g>
           <rect x={-22} y={-4} width={44} height={24} rx={3} fill={lit ? "#7a3a12" : "#3a2c22"} />
           <path d="M-22 -4 Q0 -26 22 -4 Z" fill={lit ? "#9a4e1c" : "#4a3a2c"} />
           <rect x={-22} y={-4} width={44} height={24} rx={3} fill="url(#shade-cyl)" />
@@ -130,18 +187,7 @@ function Node({ n }: { n: StageNode }) {
           <rect x={-5} y={-3} width={10} height={11} rx={2} fill="url(#metal-gold)" />
           <circle cy={2} r={1.6} fill="#2a1a03" />
         </g>
-      );
-    case "BOSS":
-      return (
-        <g>
-          {n.status === "AVAILABLE" && <circle r={60} fill="#ff4f5a" opacity={0.28} filter="url(#f-glow-soft)" className="pulse-glow" />}
-          <ellipse cy={30} rx={48} ry={9} fill="url(#ao-floor)" />
-          <g transform="translate(0 30)" opacity={lit ? 1 : 0.55}><TempleGate s={0.42} glow={lit} /></g>
-          <circle cy={-6} r={9} fill={gem} stroke="url(#metal-gold)" strokeWidth={2} />
-          <text y={52} textAnchor="middle" fontSize={11} fontWeight={900} fill="#ffd96a" style={{ paintOrder: "stroke", stroke: "#000", strokeWidth: 3 }}>BOSS</text>
-        </g>
-      );
-  }
+  );
 }
 
 /** 現在地 = domain/progression.ts の pickCurrent と同じ優先順（受けられる復習クエスト → 次のレッスン/ゲート） */
@@ -189,14 +235,14 @@ export function WorldMap({ nodes }: { nodes: StageNode[] }) {
 function MapSvg({ nodes: safeNodes, scrollKey }: { nodes: StageNode[]; scrollKey: unknown }) {
   const router = useRouter();
   const currentRef = useRef<SVGGElement>(null);
-  const height = TOP + 90 + safeNodes.length * STEP;
+  const pts = layoutStages(safeNodes);
+  const height = pts.length ? pts[pts.length - 1].y + 90 + STEP : TOP + 90;
 
   // 現在地へ スクロールするのは マップの データが かわったときだけ（「まえの ワールドも みる」で もどされないように）
   useEffect(() => {
     currentRef.current?.scrollIntoView({ block: "center", behavior: "smooth" });
   }, [scrollKey]);
 
-  const pts = safeNodes.map((_, i) => pos(i));
   const path = pts.map((p, i) => (i === 0 ? `M${p.x},${p.y}` : `Q${(pts[i - 1].x + p.x) / 2 + (i % 2 ? 30 : -30)},${(pts[i - 1].y + p.y) / 2} ${p.x},${p.y}`)).join(" ");
 
   const open = (n: StageNode) => {
@@ -207,6 +253,19 @@ function MapSvg({ nodes: safeNodes, scrollKey }: { nodes: StageNode[]; scrollKey
   };
 
   const curIdx = currentIndex(safeNodes);
+
+  // run18: レリーフの かべの 場所（4 ステージに 1 つ）。モンスター・クリスタルは かべに 重なる ときは おかない
+  const reliefs = new Map<number, { x: number; y: number; variant: ReliefVariant; box: Box }>();
+  pts.forEach((p, i) => {
+    if (i % 4 !== 2) return;
+    const side = p.x > W / 2 ? -1 : 1;
+    const x = clampX(W / 2 + side * (120 + ((i * 29) % 30)), RELIEF_W / 2);
+    const y = p.y + 52;
+    const variant: ReliefVariant = i % 8 === 2 ? "relief-wall-a" : "relief-wall-b";
+    const h = propHeight(variant, RELIEF_W) ?? RELIEF_W * 0.66;
+    reliefs.set(i, { x, y, variant, box: { x0: x - RELIEF_W / 2, x1: x + RELIEF_W / 2, y0: y - h, y1: y } });
+  });
+  const hitsRelief = (b: Box) => [...reliefs.values()].some((r) => overlaps(r.box, b));
 
   return (
     <svg viewBox={`0 0 ${W} ${height}`} className="w-full" role="list" aria-label="ぼうけんマップ">
@@ -220,8 +279,10 @@ function MapSvg({ nodes: safeNodes, scrollKey }: { nodes: StageNode[]; scrollKey
       {[...new Set(safeNodes.map((n) => n.world))].map((w) => {
         const idx = safeNodes.map((n, i) => (n.world === w ? i : -1)).filter((i) => i >= 0);
         if (idx.length === 0) return null;
-        const y0 = pos(idx[0]).y - 110;
-        const y1 = pos(idx[idx.length - 1]).y + 80;
+        const y0 = pts[idx[0]].y - 110;
+        // つぎの ワールドの 色と すきまが できない ように、さかいめの すきまの ぶんまで のばす
+        const y1 = pts[idx[idx.length - 1]].y + (idx[idx.length - 1] === pts.length - 1 ? 80 : STEP + WORLD_GAP - 110);
+        const wp = propsOfWorld(w);
         const t = themeOfWorld(w);
         return (
           <g key={w}>
@@ -233,23 +294,38 @@ function MapSvg({ nodes: safeNodes, scrollKey }: { nodes: StageNode[]; scrollKey
             {banner(w) && (
               <image href={banner(w)} x={0} y={y0} width={W} height={BANNER_H} preserveAspectRatio="xMidYMid slice" mask="url(#world-banner-fade)" />
             )}
-            {/* 奥の古代樹（ぼかし）とレリーフ壁・霧を交互に */}
+            {/* 奥の木（ワールドに 合う 木・少し くらく）とレリーフ壁・霧を交互に */}
             {idx.map((i) => {
-              const p = pos(i);
+              const p = pts[i];
               const side = p.x > W / 2 ? -1 : 1;
               const x = W / 2 + side * (120 + ((i * 29) % 30));
-              if (i % 4 === 0) return <At key={`t${i}`} x={x} y={p.y + 70} opacity={0.75}><AncientTree s={0.75} depth="far" seed={i} /></At>;
-              if (i % 4 === 2) return <At key={`r${i}`} x={x} y={p.y + 50}><RuinRelief w={88} h={58} glyphs={t.glyphs[i % t.glyphs.length]} glow={i % 8 === 2} /></At>;
-              // 道と同じ側の画面のふち: 手前の大きな古代樹（ぼかし）
-              return <At key={`n${i}`} x={side < 0 ? W + 18 : -18} y={p.y + 120} opacity={0.85}><AncientTree s={0.7} depth="near" seed={i + 3} /></At>;
+              if (i % 4 === 0) {
+                return (
+                  <At key={`t${i}`} x={clampX(x, 30)} y={p.y + 62}>
+                    <PropImage k={wp.trees[0]} w={70} flip={i % 8 === 4} opacity={0.9} style={{ filter: "brightness(.72) saturate(.9)" }}
+                      fallback={<g opacity={0.75}><AncientTree s={0.75} depth="far" seed={i} /></g>} />
+                  </At>
+                );
+              }
+              const r = reliefs.get(i);
+              if (r) {
+                // 文字は ワールドの 文字を じゅんばんに（4 ステージに 1 つ なので i / 4 で かぞえる）
+                return (
+                  <At key={`r${i}`} x={r.x} y={r.y}>
+                    <ReliefWallArt w={RELIEF_W} variant={r.variant} glyphs={t.glyphs[Math.floor(i / 4) % t.glyphs.length]} glow={i % 8 === 2} />
+                  </At>
+                );
+              }
+              // 道と同じ側の画面のふち: 手前の大きな木（半分 画面の そと）
+              return (
+                <At key={`n${i}`} x={side < 0 ? W - 8 : 8} y={p.y + 118}>
+                  <PropImage k={wp.trees[1]} w={104} flip={side < 0} style={{ filter: "brightness(.85)" }}
+                    fallback={<At x={side < 0 ? 26 : -26} y={2} opacity={0.85}><AncientTree s={0.7} depth="near" seed={i + 3} /></At>} />
+                </At>
+              );
             })}
-            {idx.filter((i) => i % 3 === 0).map((i) => <Fog key={`f${i}`} y={pos(i).y + 40} w={W} opacity={0.16} />)}
-            {/* ワールド名のメタルプレート */}
-            <g transform={`translate(${W / 2} ${y0 + 40})`}>
-              <rect x={-132} y={-19} width={264} height={36} rx={10} fill="url(#metal-gold)" />
-              <rect x={-129} y={-16} width={258} height={30} rx={8} fill="#08150f" opacity={0.92} />
-              <text y={5} textAnchor="middle" fontSize={14} fontWeight={900} fill="#f2cf6a" letterSpacing={1}>WORLD {w}・{worldName(w)}</text>
-            </g>
+            {/* 霧は うすく（帯が 線に 見えない ように） */}
+            {idx.filter((i) => i % 3 === 0).map((i) => <Fog key={`f${i}`} y={pts[i].y + 40} w={W} opacity={0.08} />)}
           </g>
         );
       })}
@@ -262,15 +338,28 @@ function MapSvg({ nodes: safeNodes, scrollKey }: { nodes: StageNode[]; scrollKey
       <path d={path} fill="none" stroke="#fff1c9" strokeOpacity={0.18} strokeWidth={6} strokeLinejoin="round" transform="translate(-2 -2)" />
       <path d={path} fill="none" stroke="#ffd96a" strokeOpacity={0.35} strokeWidth={3} strokeLinecap="round" filter="url(#f-bloom-gold)" />
 
+      {/* ワールド名のメタルプレート（run18: 参道の 上に 出す。参道に 文字が かくれない ように） */}
+      {[...new Set(safeNodes.map((n) => n.world))].map((w) => {
+        const first = safeNodes.findIndex((n) => n.world === w);
+        return (
+          <g key={`plate${w}`} transform={`translate(${W / 2} ${pts[first].y - 70})`}>
+            <rect x={-132} y={-19} width={264} height={36} rx={10} fill="url(#metal-gold)" />
+            <rect x={-129} y={-16} width={258} height={30} rx={8} fill="#08150f" opacity={0.92} />
+            <text y={5} textAnchor="middle" fontSize={14} fontWeight={900} fill="#f2cf6a" letterSpacing={1}>WORLD {w}・{worldName(w)}</text>
+          </g>
+        );
+      })}
+
       {/* 道ばたにひそむモンスターと手前のシダ */}
       <g filter="url(#f-rim)">
         {safeNodes.map((n, i) => {
           if (i % 3 !== 1) return null;
           const t = themeOfWorld(n.world);
-          const p = pos(i);
+          const p = pts[i];
           const side = p.x > W / 2 ? -1 : 1;
           const x = Math.max(40, Math.min(W - 40, W / 2 + side * (86 + ((i * 37) % 40))));
           const s = 0.44 + ((i * 13) % 10) / 100;
+          if (hitsRelief({ x0: x - 50 * s, x1: x + 50 * s, y0: p.y + 30 - 100 * s, y1: p.y + 30 })) return null;
           return (
             <g key={`m${i}`} transform={`translate(${x - 50 * s} ${p.y + 30 - 100 * s})`}>
               <g transform={`scale(${s})${side < 0 ? " translate(100 0) scale(-1 1)" : ""}`}><MonsterArt id={t.monsters[i % t.monsters.length]} flip={side < 0} /></g>
@@ -280,21 +369,36 @@ function MapSvg({ nodes: safeNodes, scrollKey }: { nodes: StageNode[]; scrollKey
       </g>
       {safeNodes.map((_, i) => {
         if (i % 3 !== 2) return null;
-        const p = pos(i);
+        const p = pts[i];
         const side = p.x > W / 2 ? -1 : 1;
         const gems = ["sapphire", "amethyst", "emerald", "topaz"] as const;
-        return <At key={`cr${i}`} x={Math.max(34, Math.min(W - 34, W / 2 + side * 72))} y={p.y + 44}><Crystals s={0.55} gem={gems[i % 4]} /></At>;
+        const gem = gems[i % 4];
+        const cx = Math.max(34, Math.min(W - 34, W / 2 + side * 72));
+        if (hitsRelief({ x0: cx - 17, x1: cx + 17, y0: p.y + 6, y1: p.y + 46 })) return null;
+        return (
+          <At key={`cr${i}`} x={cx} y={p.y + 46}>
+            <PropImage k={`crystal-${gem}`} w={34} flip={i % 2 === 0} fallback={<Crystals s={0.55} gem={gem} />} />
+          </At>
+        );
       })}
-      {safeNodes.map((_, i) => {
+      {safeNodes.map((n, i) => {
         if (i % 5 !== 3) return null;
-        const p = pos(i);
+        const p = pts[i];
         const left = p.x > W / 2;
-        return <At key={`fern${i}`} x={left ? 6 : W - 6} y={p.y + 60} opacity={0.9}><Fern s={0.55} flip={!left} /></At>;
+        const fallback = <Fern s={0.55} flip={!left} />;
+        // 海・砂漠・空などの ワールドには 草を おかない（絵が ない ときは 今までどおり SVG の シダ）
+        const ground = propsOfWorld(n.world).ground;
+        if (!ground && propArt("fern-a")) return null;
+        return (
+          <At key={`fern${i}`} x={left ? 14 : W - 14} y={p.y + 62} opacity={0.95}>
+            <PropImage k={ground ?? "fern-a"} w={66} flip={!left} fallback={fallback} />
+          </At>
+        );
       })}
 
       {/* ステージ */}
       {safeNodes.map((n, i) => {
-        const p = pos(i);
+        const p = pts[i];
         const isCurrent = i === curIdx;
         return (
           <g
@@ -316,7 +420,7 @@ function MapSvg({ nodes: safeNodes, scrollKey }: { nodes: StageNode[]; scrollKey
 
       {/* 現在地: スポットライトの中に立つパーティ */}
       {curIdx >= 0 && (() => {
-        const p = pos(curIdx);
+        const p = pts[curIdx];
         const left = p.x > W / 2;
         const bx = left ? p.x - 150 : p.x + 38;
         const sleepy = safeNodes[curIdx]?.status === "WAIT_TOMORROW";
