@@ -16,7 +16,8 @@ const phonicsItems = (n: number) => itemsOfLesson(getLesson(n)!).filter((i) => i
 const item = (n: number, text: string) => phonicsItems(n).find((i) => i.text === text) as LearningItemDef;
 const hasW13 = !!getLesson(390);
 const ids = (q: { choices?: { id: string }[] }) => q.choices!.map((c) => c.id);
-const q = (n: number, text: string, seed = 1) => makeQuestion(item(n, text), "phonics_sound", [], seededRng(seed), 0);
+// run19: つづりを えらぶ 問題の 形そのものを たしかめる（1〜4年には 学年の 形に かわる → tests/run19-gates.test.ts）。ここでは 5・6年（L1200）に 出す 形
+const q = (n: number, text: string, seed = 1) => makeQuestion(item(n, text), "phonics_sound", [], seededRng(seed), 0, { lessonNo: 1200 });
 
 describe("ワールド13の おとの表", () => {
   it("3 単現の s の おと: いきだけの おとの あとは ス、こえの でる おとの あとは ズ、s x ch sh（ce ge）の あとは イズ", () => {

@@ -20,7 +20,8 @@ const phonicsItems = (n: number) => itemsOfLesson(getLesson(n)!).filter((i) => i
 const item = (n: number, text: string) => phonicsItems(n).find((i) => i.text === text) as LearningItemDef;
 const hasW26 = !!getLesson(780);
 const ids = (q: { choices?: { id: string }[] }) => q.choices!.map((c) => c.id);
-const q = (n: number, text: string, seed = 1) => makeQuestion(item(n, text), "phonics_sound", [], seededRng(seed), 0);
+// run19: つづりを えらぶ 問題の 形そのものを たしかめる（1〜4年には 学年の 形に かわる → tests/run19-gates.test.ts）。ここでは 5・6年（L1200）に 出す 形
+const q = (n: number, text: string, seed = 1) => makeQuestion(item(n, text), "phonics_sound", [], seededRng(seed), 0, { lessonNo: 1200 });
 
 const ED_ING_WORDS = ["tired", "tiring", "relaxed", "relaxing", "excited", "exciting", "interested", "interesting", "bored", "boring", "amazed", "amazing", "surprised", "surprising", "worried", "worrying", "confused", "confusing"];
 
@@ -167,7 +168,7 @@ describe("ワールド26の フォニックス問題", () => {
       for (const it of phonicsItems(n)) {
         expect(w26Question(it, seededRng(3)), `L${n} ${it.text}`).not.toBeNull();
         for (const seed of [1, 3, 7]) {
-          const a = makeQuestion(it, "phonics_sound", [], seededRng(seed), 0);
+          const a = makeQuestion(it, "phonics_sound", [], seededRng(seed), 0, { lessonNo: 1200 });
           expect(a.choices?.length ?? 0, `L${n} ${it.text}`).toBeGreaterThanOrEqual(3);
           expect(ids(a), `L${n} ${it.text}`).toContain(a.answer);
           expect(new Set(ids(a)).size, `L${n} ${it.text}`).toBe(ids(a).length);

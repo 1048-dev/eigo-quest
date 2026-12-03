@@ -166,7 +166,7 @@ async function mapState(page: Page, w: number, st: (typeof MAP_STATES)[number]) 
 /** レッスン 1: 先生 → カード → …（とちゅうまで クリックで すすめて、ステップごとに 1 まい） */
 async function lessonSteps(page: Page, w: number) {
   await page.goto(`${BASE}/lesson/1`, { waitUntil: "networkidle", timeout: 60_000 }).catch(() => {});
-  await page.getByRole("list", { name: "レッスンの進み具合" }).waitFor({ timeout: 45_000 }).catch(() => {});
+  await page.getByRole("list", { name: "レッスンの すすみぐあい" }).waitFor({ timeout: 45_000 }).catch(() => {});
   await page.waitForTimeout(800);
   await shot(page, `${w}-lesson-01-teacher.jpg`, true);
   const btn = (name: string | RegExp) => page.getByRole("button", { name }).first();
@@ -181,7 +181,7 @@ async function lessonSteps(page: Page, w: number) {
     }
     await page.getByTestId("teacher-next").click({ timeout: 5000 }).catch(() => {});
   }
-  const stepName = async () => ((await page.locator("ol[aria-label=レッスンの進み具合] li[class*='shadow']").first().textContent().catch(() => "")) ?? "").trim();
+  const stepName = async () => ((await page.locator("ol[aria-label='レッスンの すすみぐあい'] li[class*='shadow']").first().textContent().catch(() => "")) ?? "").trim();
   const seen = new Set<string>();
   for (let guard = 0; guard < 60; guard++) {
     await page.waitForTimeout(500);

@@ -101,7 +101,7 @@
       "teacherScript": "ワールド6「まなびの城」へ ようこそ！ さいしょは こもじ。おおもじの A は こもじで a。「What's this letter?」と きいて「It's a small b.」と こたえよう。マジック e も はじまるよ！",
       "conversation": {
         "scene": "The letter gate of the Castle of Learning",
-        "sceneJa": "まなびの城の もじの もん",
+        "sceneJa": "まなびのしろの もじの もん",
         "lines": [
           {
             "speaker": "Birimo",
@@ -594,7 +594,7 @@
       "teacherScript": "きょうは こもじ n〜z。p と q、n と h、にている もじが あるね。「Is this p or q?」と きいて、かたちを よく みよう。q は しっぽが みぎに あるよ。",
       "conversation": {
         "scene": "A letter puzzle in the castle hallway",
-        "sceneJa": "城の ろうかの もじパズル",
+        "sceneJa": "しろの ろうかの もじパズル",
         "lines": [
           {
             "speaker": "Riko",
@@ -1086,7 +1086,7 @@
       "teacherScript": "まちには こもじの かんばんが いっぱい。exit、open、closed、bus stop。「Look at the sign.」と ゆびさして、なんの かんばんか よんでみよう。",
       "conversation": {
         "scene": "Reading signs in the castle town",
-        "sceneJa": "城下町で かんばんを よむ",
+        "sceneJa": "じょうかまちで かんばんを よむ",
         "lines": [
           {
             "speaker": "Haru",
@@ -1248,7 +1248,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Look! It's open. It's a cake shop! Yummy! Let's go! Wait, Birimo! The bus is here. あらら、ビリモは ケーキに むちゅう。でも バスが きちゃった！",
-            "subtitleJa": "キコちゃん「みて！ あいてる。ケーキやさんだ！」 ビリモ「おいしそう！ いこう！」 エマ先生「まって、ビリモ！ バスが きたよ。」",
+            "subtitleJa": "キコちゃん「みて！ あいてる。ケーキやさんだ！」 ビリモ「おいしそう！ いこう！」 エマせんせい「まって、ビリモ！ バスが きたよ。」",
             "subtitleEn": "Look! It's open. It's a cake shop! / Yummy! Let's go! / Wait, Birimo! The bus is here.",
             "gesture": "open_hands",
             "slide": {
@@ -1581,7 +1581,7 @@
       "teacherScript": "まちの かんばんで こもじを さがそう。station の s、hospital の h。みつけたら「I see a small s.」。まちの ばしょの なまえも おぼえよう。",
       "conversation": {
         "scene": "A letter hunt on the castle town map",
-        "sceneJa": "城下町の ちずで こもじ さがし",
+        "sceneJa": "じょうかまちの ちずで こもじ さがし",
         "lines": [
           {
             "speaker": "Kiko",
@@ -1742,7 +1742,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "I see a small s. It's the station. Where's the post office? I have a letter. Look at the sign. It's next to the station. ビリモは てがみを だしたいんだね。ゆうびんきょくは えきの となり！",
-            "subtitleJa": "リコちゃん「こもじの s が みえる。えきだ。」 ビリモ「ゆうびんきょくは どこ？ てがみが あるんだ。」 エマ先生「かんばんを みて。えきの となりだよ。」",
+            "subtitleJa": "リコちゃん「こもじの s が みえる。えきだ。」 ビリモ「ゆうびんきょくは どこ？ てがみが あるんだ。」 エマせんせい「かんばんを みて。えきの となりだよ。」",
             "subtitleEn": "I see a small s. It's the station. / Where's the post office? I have a letter. / Look at the sign. It's next to the station.",
             "gesture": "open_hands",
             "slide": {
@@ -2076,7 +2076,7 @@
       "teacherScript": "きょうは まとめ。城下町の かんばん たんけん！ かんばんを みつけたら「Look at the sign.」、もじを みつけたら「I see a small ～.」。ぜんぶで いくつ みつけられるかな？",
       "conversation": {
         "scene": "A sign hunt game in the castle town",
-        "sceneJa": "城下町で かんばん たんけんゲーム",
+        "sceneJa": "じょうかまちで かんばん たんけんゲーム",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -2222,7 +2222,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Let's start the sign hunt! Find signs and letters. Look at the sign. It's a cake shop! What's this letter? It's a small g. リコちゃんは ケーキやさん、ハルくんは こもじの g を みつけたよ。",
-            "subtitleJa": "エマ先生「かんばん たんけん スタート！」 リコちゃん「かんばんを みて。ケーキやさんだ！」 ハルくん「これは なんの もじ？ こもじの g だ。」",
+            "subtitleJa": "エマせんせい「かんばん たんけん スタート！」 リコちゃん「かんばんを みて。ケーキやさんだ！」 ハルくん「これは なんの もじ？ こもじの g だ。」",
             "subtitleEn": "Let's start the sign hunt! Find signs and letters. / Look at the sign. It's a cake shop! / What's this letter? It's a small g.",
             "gesture": "open_hands",
             "slide": {
@@ -2573,7 +2573,7 @@
       "teacherScript": "きょうから ほしい たべもの。おなか すいた？「What do you want?」と きかれたら「I want a hamburger.」。すきな ものを えらんで こたえよう。",
       "conversation": {
         "scene": "Lunchtime at the castle cafe",
-        "sceneJa": "城の カフェで おひるごはん",
+        "sceneJa": "しろの カフェで おひるごはん",
         "lines": [
           {
             "speaker": "Birimo",
@@ -2718,7 +2718,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "I'm hungry. Let's eat lunch! Here's the menu. What do you want? I want a hamburger. ビリモも おなかが ぺこぺこ。メニューを みて、ハルくんは ハンバーガーに したよ。",
-            "subtitleJa": "ビリモ「おなか すいた。おひるに しよう！」 エマ先生「はい メニュー。なにが ほしい？」 ハルくん「ハンバーガーが ほしい。」",
+            "subtitleJa": "ビリモ「おなか すいた。おひるに しよう！」 エマせんせい「はい メニュー。なにが ほしい？」 ハルくん「ハンバーガーが ほしい。」",
             "subtitleEn": "I'm hungry. Let's eat lunch! / Here's the menu. What do you want? / I want a hamburger.",
             "gesture": "open_hands",
             "slide": {
@@ -3230,7 +3230,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "I want ice cream and jelly and pudding! Birimo! Just one, please. あはは、ビリモは ぜんぶ ほしいって。でも ひとつ だけ だよ。",
-            "subtitleJa": "ビリモ「ぼくは アイスと ゼリーと プリン！」 エマ先生「ビリモ！ ひとつ だけね。」 ぜんぶ ほしくなっちゃうね。",
+            "subtitleJa": "ビリモ「ぼくは アイスと ゼリーと プリン！」 エマせんせい「ビリモ！ ひとつ だけね。」 ぜんぶ ほしくなっちゃうね。",
             "subtitleEn": "I want ice cream and jelly and pudding! / Birimo! Just one, please.",
             "gesture": "open_hands",
             "slide": {
@@ -4058,7 +4058,7 @@
       "teacherScript": "じぶんだけの ゆめの パフェを かんがえよう。「I want ice cream and bananas.」 and で つなげると たくさん いえるね。さいごに「This is my dream parfait.」",
       "conversation": {
         "scene": "Drawing dream parfaits in the castle kitchen",
-        "sceneJa": "城の キッチンで ゆめの パフェを かく",
+        "sceneJa": "しろの キッチンで ゆめの パフェを かく",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -4203,7 +4203,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Let's draw our dream parfaits! I want ice cream and bananas. And chocolate sauce! This is my dream parfait. It's sweet and cold. ハルくんは アイスと バナナ。リコちゃんは できた パフェを しょうかい したよ。",
-            "subtitleJa": "エマ先生「ゆめの パフェを かこう！」 ハルくん「アイスと バナナが ほしい。チョコソースも！」 リコちゃん「これが わたしの ゆめの パフェ。あまくて つめたい。」",
+            "subtitleJa": "エマせんせい「ゆめの パフェを かこう！」 ハルくん「アイスと バナナが ほしい。チョコソースも！」 リコちゃん「これが わたしの ゆめの パフェ。あまくて つめたい。」",
             "subtitleEn": "Let's draw our dream parfaits! / I want ice cream and bananas. And chocolate sauce! / This is my dream parfait. It's sweet and cold.",
             "gesture": "open_hands",
             "slide": {
@@ -4552,7 +4552,7 @@
       "teacherScript": "きょうは まとめ。パフェやさんごっこ！ おみせの ひとは「What do you want?」「How many?」。おきゃくさんは「I want a parfait, please.」。やくを こうたい しよう。",
       "conversation": {
         "scene": "Playing parfait shop at the castle festival",
-        "sceneJa": "城の おまつりで パフェやさんごっこ",
+        "sceneJa": "しろの おまつりで パフェやさんごっこ",
         "lines": [
           {
             "speaker": "Riko",
@@ -5054,7 +5054,7 @@
       "teacherScript": "きょうから がっこうの ばしょ。としょしつ、おんがくしつ、たいいくかん。「This is the library.」と しょうかいしよう。ほんとうの じぶんの する ことで いってね。",
       "conversation": {
         "scene": "Showing the castle school to a new student",
-        "sceneJa": "まなびの城の がっこうを てんこうせいに あんない",
+        "sceneJa": "まなびのしろの がっこうを てんこうせいに あんない",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -5105,7 +5105,7 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Good morning, everyone! Big news today! まなびの城の がっこうに あたらしい ともだちが きたよ。ビリモの いとこの ピポ！ Pipo is new here. Let's show Pipo our school!",
-            "subtitleJa": "みんな、おはよう！ きょうは ビッグニュース！ まなびの城の がっこうに あたらしい ともだちが きたよ。ビリモの いとこの ピポ！ ピポは ここが はじめて。がっこうを あんない しよう！",
+            "subtitleJa": "みんな、おはよう！ きょうは ビッグニュース！ まなびのしろの がっこうに あたらしい ともだちが きたよ。ビリモの いとこの ピポ！ ピポは ここが はじめて。がっこうを あんない しよう！",
             "subtitleEn": "Good morning, everyone! Big news today! Pipo is new here. Let's show Pipo our school!",
             "gesture": "wave",
             "slide": {
@@ -5546,7 +5546,7 @@
       "teacherScript": "がっこうで いちばん すきな ばしょは どこ？「This is my favorite place.」 そして「I like ～.」で すきな わけも いおう。",
       "conversation": {
         "scene": "Favorite places in the castle school",
-        "sceneJa": "城の がっこうの おきにいりの ばしょ",
+        "sceneJa": "しろの がっこうの おきにいりの ばしょ",
         "lines": [
           {
             "speaker": "Riko",
@@ -5597,7 +5597,7 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Hello, hello! Pipo had a great first day. ピポ、きのうは とっても たのしかったって。きょうは みんなが ピポに、じぶんの おきにいりの ばしょを みせるよ。Ready?",
-            "subtitleJa": "こんにちは！ ピポの はじめての 1日は だいせいこう。きょうは みんなが ピポに、じぶんの おきにいりの ばしょを みせるよ。じゅんびは いい？",
+            "subtitleJa": "こんにちは！ ピポの はじめての 1にちは だいせいこう。きょうは みんなが ピポに、じぶんの おきにいりの ばしょを みせるよ。じゅんびは いい？",
             "subtitleEn": "Hello, hello! Pipo had a great first day. Ready?",
             "gesture": "wave",
             "slide": {
@@ -6094,7 +6094,7 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Hi, everyone! Today Pipo wants to go to the art room. でも、まなびの城は ひろくて、ピポは まいごに なりそう。Let's help Pipo find the way!",
-            "subtitleJa": "みんな、こんにちは！ きょう ピポは ずこうしつへ いきたいんだって。でも まなびの城は ひろくて、まいごに なりそう。みちを あんない してあげよう！",
+            "subtitleJa": "みんな、こんにちは！ きょう ピポは ずこうしつへ いきたいんだって。でも まなびのしろは ひろくて、まいごに なりそう。みちを あんない してあげよう！",
             "subtitleEn": "Hi, everyone! Today Pipo wants to go to the art room. Let's help Pipo find the way!",
             "gesture": "wave",
             "slide": {
@@ -6715,7 +6715,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "ポイント！ Where is the... で「～は どこ？」と きけるよ。こたえは and で ふたつを つなげる。Go straight and turn left. まっすぐ いって、それから ひだり。さいごに わたしが ばんそうこうを はったよ。Are you OK, Birimo?",
-            "subtitleJa": "ポイント！ Where is the ～? で「～は どこ？」。こたえは and で ふたつを つなげる。Go straight and turn left.（まっすぐ いって、それから ひだり）。さいごに エマ先生「だいじょうぶ、ビリモ？」",
+            "subtitleJa": "ポイント！ Where is the ～? で「～は どこ？」。こたえは and で ふたつを つなげる。Go straight and turn left.（まっすぐ いって、それから ひだり）。さいごに エマせんせい「だいじょうぶ、ビリモ？」",
             "subtitleEn": "Where is the...? Go straight and turn left. Are you OK, Birimo?",
             "gesture": "nod",
             "slide": {
@@ -7209,7 +7209,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Birimo asks, Pipo, where is your favorite place? ピポは なにも いわないで、ゆびを さしたよ。Pipo is pointing at the gym. Let's go!",
-            "subtitleJa": "ビリモ「ピポ、きみの おきにいりの ばしょは どこ？」 ピポは なにも いわないで ゆびを さしたよ。エマ先生「ピポは たいいくかんを ゆびさしてるね。いこう！」",
+            "subtitleJa": "ビリモ「ピポ、きみの おきにいりの ばしょは どこ？」 ピポは なにも いわないで ゆびを さしたよ。エマせんせい「ピポは たいいくかんを ゆびさしてるね。いこう！」",
             "subtitleEn": "Birimo asks, Pipo, where is your favorite place? Pipo is pointing at the gym. Let's go!",
             "gesture": "point",
             "slide": {
@@ -7434,7 +7434,7 @@
       "titleJa": "おきるよ",
       "school": {
         "grade": "小4",
-        "topic": "わたしの 1日（あさ おきて する こと）",
+        "topic": "わたしの 1にち（あさ おきて する こと）",
         "grammar": "I wake up. / I wake up at ～. / I wash my face.",
         "expressions": [
           {
@@ -7524,7 +7524,7 @@
       "teacherScript": "きょうから「わたしの 1日」。あさ おきたら なにを する？「I wake up. I wash my face.」 なんじに おきるかも「I wake up at six.」と いえるよ。",
       "conversation": {
         "scene": "Morning in the castle bedroom",
-        "sceneJa": "城の しんしつの あさ",
+        "sceneJa": "しろの しんしつの あさ",
         "lines": [
           {
             "speaker": "Birimo",
@@ -7575,7 +7575,7 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Good morning, sleepyheads! Yawn... きょうから あたらしい テーマ、「わたしの 1日」。まずは あさ！ The sun is up!",
-            "subtitleJa": "おはよう、ねぼすけさんたち！ ふあ〜。きょうから あたらしい テーマ「わたしの 1日」。まずは あさ！ おひさまが のぼったよ！",
+            "subtitleJa": "おはよう、ねぼすけさんたち！ ふあ〜。きょうから あたらしい テーマ「わたしの 1にち」。まずは あさ！ おひさまが のぼったよ！",
             "subtitleEn": "Good morning, sleepyheads! Yawn... The sun is up!",
             "gesture": "wave",
             "slide": {
@@ -7669,7 +7669,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "城の しんしつで、ビリモが さけぶよ。Good morning! It's six o'clock. Wake up! キコちゃんは ぱっと おきたよ。I wake up at six. I wash my face. キコちゃん、はやおき だね。",
-            "subtitleJa": "城の しんしつで ビリモ「おはよう！ 6じだよ。おきて！」 キコちゃんは ぱっと おきたよ。「わたしは 6じに おきる。かおを あらう。」 キコちゃん、はやおき だね。",
+            "subtitleJa": "しろの しんしつで ビリモ「おはよう！ 6じだよ。おきて！」 キコちゃんは ぱっと おきたよ。「わたしは 6じに おきる。かおを あらう。」 キコちゃん、はやおき だね。",
             "subtitleEn": "Good morning! It's six o'clock. Wake up! I wake up at six. I wash my face.",
             "gesture": "open_hands",
             "slide": {
@@ -7928,7 +7928,7 @@
       "titleJa": "あさごはんを たべる",
       "school": {
         "grade": "小4",
-        "topic": "わたしの 1日（ごはん）",
+        "topic": "わたしの 1にち（ごはん）",
         "grammar": "I eat breakfast. / I eat ～. / I drink ～.",
         "expressions": [
           {
@@ -8018,7 +8018,7 @@
       "teacherScript": "あさごはん、なにを たべる？「I eat breakfast. I eat rice and miso soup.」 のみものは「I drink milk.」。breakfast、lunch、dinner の ちがいも おぼえよう。",
       "conversation": {
         "scene": "Breakfast in the castle dining hall",
-        "sceneJa": "城の しょくどうで あさごはん",
+        "sceneJa": "しろの しょくどうで あさごはん",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -8069,7 +8069,7 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Good morning, everyone! Mmm, something smells good. くんくん、いい におい。まえの レッスンでは あさ おきたね。きょうは 城の しょくどうで あさごはん！ Are you hungry?",
-            "subtitleJa": "みんな、おはよう！ くんくん、いい におい。まえの レッスンでは あさ おきたね。きょうは 城の しょくどうで あさごはん！ おなか すいた？",
+            "subtitleJa": "みんな、おはよう！ くんくん、いい におい。まえの レッスンでは あさ おきたね。きょうは しろの しょくどうで あさごはん！ おなか すいた？",
             "subtitleEn": "Good morning, everyone! Mmm, something smells good. Are you hungry?",
             "gesture": "wave",
             "slide": {
@@ -8163,7 +8163,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "わたしが みんなに きいたよ。It's breakfast time. What do you eat? Haru says, I eat breakfast every day. I eat rice and miso soup. ハルくんは わしょく だね。",
-            "subtitleJa": "エマ先生「あさごはんの じかん。なにを たべる？」 ハルくん「まいにち あさごはんを たべるよ。ごはんと みそしる。」 ハルくんは わしょく だね。",
+            "subtitleJa": "エマせんせい「あさごはんの じかん。なにを たべる？」 ハルくん「まいにち あさごはんを たべるよ。ごはんと みそしる。」 ハルくんは わしょく だね。",
             "subtitleEn": "It's breakfast time. What do you eat? I eat breakfast every day. I eat rice and miso soup.",
             "gesture": "open_hands",
             "slide": {
@@ -8423,7 +8423,7 @@
       "titleJa": "がっこうへ いく",
       "school": {
         "grade": "小4",
-        "topic": "わたしの 1日（がっこうへ）",
+        "topic": "わたしの 1にち（がっこうへ）",
         "grammar": "I go to school. / I go to school at ～. / I walk to school.",
         "expressions": [
           {
@@ -8658,7 +8658,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "城の もんの まえで、リコちゃんが とけいを みたよ。It's eight o'clock. I go to school. Haru says, Me too! Let's walk together. ふたりで いっしょに しゅっぱつ！",
-            "subtitleJa": "城の もんの まえで リコちゃんが とけいを みたよ。「8じだ。がっこうへ いくよ。」 ハルくん「ぼくも！ いっしょに あるこう。」 ふたりで いっしょに しゅっぱつ！",
+            "subtitleJa": "しろの もんの まえで リコちゃんが とけいを みたよ。「8じだ。がっこうへ いくよ。」 ハルくん「ぼくも！ いっしょに あるこう。」 ふたりで いっしょに しゅっぱつ！",
             "subtitleEn": "It's eight o'clock. I go to school. Me too! Let's walk together.",
             "gesture": "open_hands",
             "slide": {
@@ -8674,7 +8674,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "キコちゃんも くわわったよ。I walk to school with my friends. It's fun! わたしは しんごうで ひとこと。Look both ways at the crosswalk. みぎと ひだり、ちゃんと みてね。",
-            "subtitleJa": "キコちゃんも くわわったよ。「ともだちと あるいて がっこうへ いくの。たのしい！」 エマ先生「おうだんほどうでは みぎと ひだりを みてね。」",
+            "subtitleJa": "キコちゃんも くわわったよ。「ともだちと あるいて がっこうへ いくの。たのしい！」 エマせんせい「おうだんほどうでは みぎと ひだりを みてね。」",
             "subtitleEn": "I walk to school with my friends. It's fun! Look both ways at the crosswalk.",
             "gesture": "nod",
             "slide": {
@@ -8916,7 +8916,7 @@
       "titleJa": "しゅくだいを する",
       "school": {
         "grade": "小4",
-        "topic": "わたしの 1日（ほうかごと よる）",
+        "topic": "わたしの 1にち（ほうかごと よる）",
         "grammar": "I go home. / I do my homework. / I take a bath. / I go to bed.",
         "expressions": [
           {
@@ -9008,7 +9008,7 @@
       "teacherScript": "がっこうの あとは？「I go home at four. I do my homework.」 よるは「I take a bath. I go to bed.」 1日の おわりまで いえるかな？",
       "conversation": {
         "scene": "Evening in the castle tower",
-        "sceneJa": "城の とうの ゆうがた",
+        "sceneJa": "しろの とうの ゆうがた",
         "lines": [
           {
             "speaker": "Kiko",
@@ -9060,7 +9060,7 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Good afternoon, everyone! Ding-dong. がっこうが おわったよ。ゆうがたの 城の とう から、オレンジいろの そらが みえるね。What do we do after school?",
-            "subtitleJa": "みんな、こんにちは！ キーン コーン。がっこうが おわったよ。ゆうがたの 城の とうから オレンジいろの そらが みえるね。ほうかごは なにを する？",
+            "subtitleJa": "みんな、こんにちは！ キーン コーン。がっこうが おわったよ。ゆうがたの しろの とうから オレンジいろの そらが みえるね。ほうかごは なにを する？",
             "subtitleEn": "Good afternoon, everyone! Ding-dong. What do we do after school?",
             "gesture": "wave",
             "slide": {
@@ -9170,7 +9170,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Riko says, I take a bath at eight. I go to bed at nine. でも ビリモは… I go to bed at seven. Good night! わたしも びっくり。Wow, Birimo! Good night, everyone.",
-            "subtitleJa": "リコちゃん「8じに おふろに はいる。9じに ねる。」 でも ビリモは…「7じに ねる。おやすみ！」 エマ先生も びっくり。「わあ、ビリモ！ みんな おやすみなさい。」",
+            "subtitleJa": "リコちゃん「8じに おふろに はいる。9じに ねる。」 でも ビリモは…「7じに ねる。おやすみ！」 エマせんせいも びっくり。「わあ、ビリモ！ みんな おやすみなさい。」",
             "subtitleEn": "Riko says, I take a bath at eight. I go to bed at nine. I go to bed at seven. Good night! Wow, Birimo! Good night, everyone.",
             "gesture": "clap",
             "slide": {
@@ -9413,10 +9413,10 @@
       "world": 6,
       "reviewed": "run9",
       "title": "My Day",
-      "titleJa": "わたしの 1日",
+      "titleJa": "わたしの 1にち",
       "school": {
         "grade": "小4",
-        "topic": "まとめ：わたしの 1日を しょうかい",
+        "topic": "まとめ：わたしの 1にちを しょうかい",
         "grammar": "I wake up at ～. / I eat breakfast. / I go to school. / I go to bed.",
         "expressions": [
           {
@@ -9434,7 +9434,7 @@
           }
         ],
         "testPoints": [
-          "1日の こうどうを じゅんばんに いえる",
+          "1にちの こうどうを じゅんばんに いえる",
           "u_e・e_e の ことばを よめる"
         ]
       },
@@ -9508,12 +9508,12 @@
       "teacherScript": "きょうは まとめ。「わたしの 1日」を しょうかいしよう。あさ おきて、ごはんを たべて、がっこうへ いって、よる ねる。じこくも つけてみてね。",
       "conversation": {
         "scene": "Making 'My Day' clocks",
-        "sceneJa": "「わたしの 1日」とけいを つくる",
+        "sceneJa": "「わたしの 1にち」とけいを つくる",
         "lines": [
           {
             "speaker": "Ms. Emma",
             "en": "Let's talk about our day. Haru, you go first!",
-            "ja": "1日の ことを はなそう。ハル、どうぞ。"
+            "ja": "1にちの ことを はなそう。ハル、どうぞ。"
           },
           {
             "speaker": "Haru",
@@ -9537,7 +9537,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "I wake up. / I eat breakfast. / I go to school. / I go to bed. を じゅんばんに つなげて わたしの 1日を しょうかいしよう",
+          "goalJa": "I wake up. / I eat breakfast. / I go to school. / I go to bed. を じゅんばんに つなげて わたしの 1にちを しょうかいしよう",
           "starterEn": "Let's talk about our day! I wake up at six. I eat breakfast. Tell me about your day.",
           "targetExpressions": [
             "I wake up at ～.",
@@ -9548,7 +9548,7 @@
       },
       "recap": {
         "highlightsJa": [
-          "わたしの 1日を じゅんばんに しょうかい できたね",
+          "わたしの 1にちを じゅんばんに しょうかい できたね",
           "I wake up at seven. I go to school. と いえたよ",
           "u_e と e_e の ふりかえりも ばっちり！"
         ]
@@ -9560,11 +9560,11 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Hello, everyone! Look, a big clock! きょうは みんなで「わたしの 1日」とけいを つくるよ。あさから よるまで、ぜんぶ つなげよう。Let's start!",
-            "subtitleJa": "みんな、こんにちは！ みて、おおきな とけい！ きょうは みんなで「わたしの 1日」とけいを つくるよ。あさから よるまで ぜんぶ つなげよう。はじめよう！",
+            "subtitleJa": "みんな、こんにちは！ みて、おおきな とけい！ きょうは みんなで「わたしの 1にち」とけいを つくるよ。あさから よるまで ぜんぶ つなげよう。はじめよう！",
             "subtitleEn": "Hello, everyone! Look, a big clock! Let's start!",
             "gesture": "wave",
             "slide": {
-              "title": "わたしの 1日",
+              "title": "わたしの 1にち",
               "items": [
                 "My Day"
               ],
@@ -9575,7 +9575,7 @@
             "kind": "goal",
             "lang": "mix",
             "say": "Today's goal. I wake up at seven. I eat breakfast. I go to school. I go to bed. 1日の ことを じゅんばんに しょうかい できるように なろう。",
-            "subtitleJa": "きょうの ゴール：I wake up at ～. / I eat breakfast. / I go to school. / I go to bed. 1日を じゅんばんに しょうかい しよう。",
+            "subtitleJa": "きょうの ゴール：I wake up at ～. / I eat breakfast. / I go to school. / I go to bed. 1にちを じゅんばんに しょうかい しよう。",
             "subtitleEn": "Today's goal. I wake up at seven. I eat breakfast. I go to school. I go to bed.",
             "gesture": "point",
             "slide": {
@@ -9654,7 +9654,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "わたしが はじめるよ。Let's talk about our day. Haru, you go first! ハルくんは あさの ばん。I wake up at seven. I eat breakfast. I go to school.",
-            "subtitleJa": "エマ先生「1日の ことを はなそう。ハル、どうぞ。」 ハルくんは あさの ばん。「7じに おきる。あさごはんを たべる。がっこうへ いく。」",
+            "subtitleJa": "エマせんせい「1にちの ことを はなそう。ハル、どうぞ。」 ハルくんは あさの ばん。「7じに おきる。あさごはんを たべる。がっこうへ いく。」",
             "subtitleEn": "Let's talk about our day. Haru, you go first! I wake up at seven. I eat breakfast. I go to school.",
             "gesture": "open_hands",
             "slide": {
@@ -9742,7 +9742,7 @@
             "kind": "tpr",
             "lang": "mix",
             "say": "Let's act out the whole day! Wake up! ぱっと めを あけて。Eat breakfast. ぱくぱく。",
-            "subtitleJa": "1日 まるごと やってみよう！ おきて！ ぱっと めを あけて。あさごはんを たべて。ぱくぱく。",
+            "subtitleJa": "1にち まるごと やってみよう！ おきて！ ぱっと めを あけて。あさごはんを たべて。ぱくぱく。",
             "subtitleEn": "Let's act out the whole day! Wake up! Eat breakfast.",
             "gesture": "mime",
             "slide": {
@@ -9776,7 +9776,7 @@
             "kind": "tpr",
             "lang": "mix",
             "say": "Speed challenge! 1日を はやおくり！ Wake up! Eat breakfast! Go to school! Go to bed! Wake up! もう あさ！",
-            "subtitleJa": "スピード チャレンジ！ 1日を はやおくり！ おきて！ たべて！ がっこう！ ねて！ おきて！ もう あさ！",
+            "subtitleJa": "スピード チャレンジ！ 1にちを はやおくり！ おきて！ たべて！ がっこう！ ねて！ おきて！ もう あさ！",
             "subtitleEn": "Speed challenge! Wake up! Eat breakfast! Go to school! Go to bed! Wake up!",
             "gesture": "mime",
             "slide": {
@@ -9843,7 +9843,7 @@
             "kind": "repeat",
             "lang": "mix",
             "say": "Your turn! あなたの 1日を おしえて。I wake up at... I go to school. I go to bed at... じぶんの じかんで つなげてね。",
-            "subtitleJa": "あなたの ばん！ あなたの 1日を おしえて。I wake up at ～. I go to school. I go to bed at ～. じぶんの じかんで つなげてね。",
+            "subtitleJa": "あなたの ばん！ あなたの 1にちを おしえて。I wake up at ～. I go to school. I go to bed at ～. じぶんの じかんで つなげてね。",
             "subtitleEn": "Your turn! I wake up at... I go to school. I go to bed at...",
             "gesture": "open_hands",
             "slide": {
@@ -9892,7 +9892,7 @@
             "kind": "wrap",
             "lang": "mix",
             "say": "Amazing! You can talk about your whole day. From morning to night! cute や these の ふりかえりも ばっちり。このあと リコちゃんと おはなし してみてね。See you!",
-            "subtitleJa": "すごい！ あさから よるまで、1日 まるごと しょうかい できたね。cute や these の ふりかえりも ばっちり。このあと リコちゃんと おはなし してみてね。またね！",
+            "subtitleJa": "すごい！ あさから よるまで、1にち まるごと しょうかい できたね。cute や these の ふりかえりも ばっちり。このあと リコちゃんと おはなし してみてね。またね！",
             "subtitleEn": "Amazing! You can talk about your whole day. From morning to night! See you!",
             "gesture": "clap",
             "slide": {
@@ -10010,7 +10010,7 @@
       "teacherScript": "きょうは じゅんばんの ことば。「First, I wash my hands.」 まずは てを あらう。「Then, I make a sandwich.」 それから つくる。First と Then で おはなしが つながるよ。",
       "conversation": {
         "scene": "Making sandwiches in the castle kitchen",
-        "sceneJa": "城の キッチンで サンドイッチづくり",
+        "sceneJa": "しろの キッチンで サンドイッチづくり",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -10155,7 +10155,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "みんなの ようすを みてみよう。エマ先生が いうよ。Let's make sandwiches! First, wash your hands. ハルくん。First, I wash my hands. Then, I cut the bread. ハルくんは まず てを あらって、それから パンを きったよ。じゅんばん ばっちり！",
-            "subtitleJa": "エマ先生「サンドイッチを つくろう！ まず、てを あらってね。」 ハルくん「まず、てを あらう。それから、パンを きる。」",
+            "subtitleJa": "エマせんせい「サンドイッチを つくろう！ まず、てを あらってね。」 ハルくん「まず、てを あらう。それから、パンを きる。」",
             "subtitleEn": "Let's make sandwiches! First, wash your hands. / First, I wash my hands. Then, I cut the bread.",
             "gesture": "open_hands",
             "slide": {
@@ -10510,7 +10510,7 @@
       "teacherScript": "きょうは えほん「はらぺこ うさぎ」。うさぎに なりきって はなそう。「First, I eat a carrot. Then, I take a nap.」",
       "conversation": {
         "scene": "Reading 'The Hungry Rabbit' in the castle library",
-        "sceneJa": "城の としょしつで「はらぺこ うさぎ」を よむ",
+        "sceneJa": "しろの としょしつで「はらぺこ うさぎ」を よむ",
         "lines": [
           {
             "speaker": "Kiko",
@@ -10624,7 +10624,7 @@
             "kind": "words",
             "lang": "mix",
             "say": "Cabbage. Big, round and green. キャベツ。Cab-bage. Cabbage!",
-            "subtitleJa": "cabbage は「キャベツ」。大きくて まるくて みどり。",
+            "subtitleJa": "cabbage は「キャベツ」。おおきくて まるくて みどり。",
             "subtitleEn": "Cabbage. Big, round and green. Cab-bage. Cabbage!",
             "gesture": "mime",
             "slide": {
@@ -11011,7 +11011,7 @@
       "teacherScript": "パンケーキを つくろう！「First, mix the eggs. Then, cook it. Next, put on some honey.」 First、Then、Next で じゅんばんが よく わかるね。",
       "conversation": {
         "scene": "Pancake cooking show in the castle kitchen",
-        "sceneJa": "城の キッチンで パンケーキ クッキングショー",
+        "sceneJa": "しろの キッチンで パンケーキ クッキングショー",
         "lines": [
           {
             "speaker": "Riko",
@@ -11141,7 +11141,7 @@
             "kind": "words",
             "lang": "mix",
             "say": "Pan. フライパン。英語では pan だけで いいよ。Hot, hot! Pan!",
-            "subtitleJa": "pan は「フライパン」。英語では pan だけで OK。あつい あつい！",
+            "subtitleJa": "pan は「フライパン」。えいごでは pan だけで OK。あつい あつい！",
             "subtitleEn": "Pan. Hot, hot! Pan!",
             "gesture": "mime",
             "slide": {
@@ -11458,7 +11458,7 @@
         {
           "en": "Make a rainbow.",
           "ja": "にじを つくって。",
-          "action": "うでで 大きな はんえんを かく",
+          "action": "うでで おおきな はんえんを かく",
           "emoji": "🌈"
         },
         {
@@ -11512,7 +11512,7 @@
       "teacherScript": "エマ先生の よみきかせ。おはなしは「Once upon a time.」で はじまって「The end.」で おわるよ。きょうは ちいさな くもの おはなし。",
       "conversation": {
         "scene": "Ms. Emma reads 'The Little Cloud'",
-        "sceneJa": "エマ先生の よみきかせ「ちいさな くも」",
+        "sceneJa": "エマせんせいの よみきかせ「ちいさな くも」",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -11570,7 +11570,7 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Come and sit down, everyone. Story time! みんな、すわって。エマ先生の よみきかせの じかん だよ。きょうの えほんは、ちいさな くもの おはなし。",
-            "subtitleJa": "みんな、こっちに きて すわって。おはなしの じかん！ エマ先生の よみきかせ。きょうの えほんは ちいさな くもの おはなし。",
+            "subtitleJa": "みんな、こっちに きて すわって。おはなしの じかん！ エマせんせいの よみきかせ。きょうの えほんは ちいさな くもの おはなし。",
             "subtitleEn": "Come and sit down, everyone. Story time!",
             "gesture": "wave",
             "slide": {
@@ -11664,7 +11664,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "では、はじめるよ。Once upon a time... Look! A little cloud. くもの やくは リコちゃん。I'm the little cloud! First, I fly over the sea. うみの うえを ふわふわ とんで いくよ。",
-            "subtitleJa": "エマ先生「むかし むかし… みて！ ちいさな くも。」 リコちゃん「わたしは ちいさな くも！ まず、うみの うえを とぶ。」",
+            "subtitleJa": "エマせんせい「むかし むかし… みて！ ちいさな くも。」 リコちゃん「わたしは ちいさな くも！ まず、うみの うえを とぶ。」",
             "subtitleEn": "Once upon a time... Look! A little cloud. / I'm the little cloud! First, I fly over the sea.",
             "gesture": "open_hands",
             "slide": {
@@ -11696,7 +11696,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "The end. Did you like the story? ビリモは… Yes! One more time, please! もう いっかい だって。Here's the point. Once upon a time で はじめて、The end で おしまい。",
-            "subtitleJa": "エマ先生「おしまい。おはなし、きにいった？」 ビリモ「うん！ もう いっかい！」 ポイント：Once upon a time. で はじめて、The end. で おしまい。",
+            "subtitleJa": "エマせんせい「おしまい。おはなし、きにいった？」 ビリモ「うん！ もう いっかい！」 ポイント：Once upon a time. で はじめて、The end. で おしまい。",
             "subtitleEn": "The end. Did you like the story? / Yes! One more time, please! Here's the point.",
             "gesture": "point",
             "slide": {
@@ -11767,7 +11767,7 @@
             "kind": "tpr",
             "lang": "mix",
             "say": "Make a rainbow. うでで 大きな はんえん。Close the book. ぱたん！ The end.",
-            "subtitleJa": "にじを つくって。うでで 大きな はんえん。ほんを とじて。ぱたん！ おしまい。",
+            "subtitleJa": "にじを つくって。うでで おおきな はんえん。ほんを とじて。ぱたん！ おしまい。",
             "subtitleEn": "Make a rainbow. Close the book. The end.",
             "gesture": "mime",
             "slide": {
@@ -11962,8 +11962,8 @@
         },
         {
           "en": "Read with a big voice.",
-          "ja": "大きな こえで よんで。",
-          "action": "むねを はって くちを 大きく",
+          "ja": "おおきな こえで よんで。",
+          "action": "むねを はって くちを おおきく",
           "emoji": "📢"
         },
         {
@@ -12024,7 +12024,7 @@
       "teacherScript": "きょうは まとめ。じぶんたちの えほんを つくって よもう。「Once upon a time.」で はじめて、First と Then で つないで、「The end.」で おしまい。",
       "conversation": {
         "scene": "Reading our own picture books in the castle library",
-        "sceneJa": "城の としょしつで じぶんたちの えほんを よむ",
+        "sceneJa": "しろの としょしつで じぶんたちの えほんを よむ",
         "lines": [
           {
             "speaker": "Kiko",
@@ -12278,7 +12278,7 @@
             "kind": "tpr",
             "lang": "mix",
             "say": "Read with a big voice. むねを はって、くちを 大きく。Bow to the audience. ぺこり。",
-            "subtitleJa": "大きな こえで よんで。むねを はって くちを 大きく。みんなに おじぎ。ぺこり。",
+            "subtitleJa": "おおきな こえで よんで。むねを はって くちを おおきく。みんなに おじぎ。ぺこり。",
             "subtitleEn": "Read with a big voice. Bow to the audience.",
             "gesture": "mime",
             "slide": {
@@ -12295,7 +12295,7 @@
             "kind": "tpr",
             "lang": "en",
             "say": "Speed challenge! Show the picture! Turn the page! Turn the page! Read with a big voice! Bow to the audience!",
-            "subtitleJa": "スピード チャレンジ！ えを みせて！ ページを めくって！ もう 1まい！ 大きな こえで！ おじぎ！",
+            "subtitleJa": "スピード チャレンジ！ えを みせて！ ページを めくって！ もう 1まい！ おおきな こえで！ おじぎ！",
             "subtitleEn": "Speed challenge! Show the picture! Turn the page! Turn the page! Read with a big voice! Bow to the audience!",
             "gesture": "mime",
             "slide": {
@@ -12379,7 +12379,7 @@
             "kind": "check",
             "lang": "mix",
             "say": "Quiz time! ほんの なまえ、だいめいは 英語で どっち？ Title? Or page?",
-            "subtitleJa": "クイズ！ ほんの なまえ「だいめい」は 英語で どっち？ title？ page？",
+            "subtitleJa": "クイズ！ ほんの なまえ「だいめい」は えいごで どっち？ title？ page？",
             "subtitleEn": "Quiz time! Title? Or page?",
             "gesture": "think",
             "slide": {
@@ -12532,7 +12532,7 @@
       "teacherScript": "小4まとめの はじまり！ おきにいりの ばしょ スピーチを つくろう。「This is the music room. I like singing. This is my favorite place.」 さいごは「Thank you for listening.」",
       "conversation": {
         "scene": "Writing speeches in the castle classroom",
-        "sceneJa": "城の きょうしつで スピーチづくり",
+        "sceneJa": "しろの きょうしつで スピーチづくり",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -12584,7 +12584,7 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Good morning, speakers! Here's a microphone. マイクを どうぞ。きょうから 小4の まとめ。おきにいりの ばしょの スピーチを つくるよ。Let's go!",
-            "subtitleJa": "おはよう、スピーカーの みなさん！ マイクを どうぞ。きょうから 小4の まとめ。おきにいりの ばしょの スピーチを つくるよ。いこう！",
+            "subtitleJa": "おはよう、スピーカーの みなさん！ マイクを どうぞ。きょうから 4ねんせいの まとめ。おきにいりの ばしょの スピーチを つくるよ。いこう！",
             "subtitleEn": "Good morning, speakers! Here's a microphone. Let's go!",
             "gesture": "wave",
             "slide": {
@@ -12678,7 +12678,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "エマ先生から おだい。Let's write a speech about your favorite place. トップバッターは リコちゃん。This is the music room. I like singing. This is my favorite place. ばっちり！",
-            "subtitleJa": "エマ先生「おきにいりの ばしょの スピーチを かこう。」 リコちゃん「ここは おんがくしつ。うたうのが すき。ここが わたしの おきにいりの ばしょ。」",
+            "subtitleJa": "エマせんせい「おきにいりの ばしょの スピーチを かこう。」 リコちゃん「ここは おんがくしつ。うたうのが すき。ここが わたしの おきにいりの ばしょ。」",
             "subtitleEn": "Let's write a speech about your favorite place. / This is the music room. I like singing. This is my favorite place.",
             "gesture": "open_hands",
             "slide": {
@@ -12800,7 +12800,7 @@
             "kind": "tpr",
             "lang": "en",
             "say": "Speed challenge! Smile! Stand up straight! Hold up your picture! Look at your friends! Smile, smile, big smile!",
-            "subtitleJa": "スピード チャレンジ！ にっこり！ せすじを のばして！ えを もちあげて！ ともだちを みて！ にっこり、大きな えがお！",
+            "subtitleJa": "スピード チャレンジ！ にっこり！ せすじを のばして！ えを もちあげて！ ともだちを みて！ にっこり、おおきな えがお！",
             "subtitleEn": "Speed challenge! Smile! Stand up straight! Hold up your picture! Look at your friends! Smile, smile, big smile!",
             "gesture": "mime",
             "slide": {
@@ -12939,10 +12939,10 @@
       "world": 6,
       "reviewed": "run9",
       "title": "My School Day",
-      "titleJa": "わたしの がっこうの 1日",
+      "titleJa": "わたしの がっこうの 1にち",
       "school": {
         "grade": "小4",
-        "topic": "まとめ：がっこうの 1日と ばしょ",
+        "topic": "まとめ：がっこうの 1にちと ばしょ",
         "grammar": "I go to the ～. / First, ～. Then, ～. / I eat lunch.",
         "expressions": [
           {
@@ -12960,7 +12960,7 @@
           }
         ],
         "testPoints": [
-          "がっこうの 1日を ばしょと いっしょに いえる",
+          "がっこうの 1にちを ばしょと いっしょに いえる",
           "sh / wh / th / ch ＋ マジック e の ことばを よめる"
         ]
       },
@@ -13036,7 +13036,7 @@
       "teacherScript": "がっこうの 1日を しょうかいしよう。「First, I study math. Then, I eat lunch. I go to the library after lunch.」 ばしょの ことばも つかってね。",
       "conversation": {
         "scene": "Talking about a school day",
-        "sceneJa": "がっこうの 1日の おしゃべり",
+        "sceneJa": "がっこうの 1にちの おしゃべり",
         "lines": [
           {
             "speaker": "Haru",
@@ -13061,11 +13061,11 @@
           {
             "speaker": "Ms. Emma",
             "en": "What a fun school day!",
-            "ja": "たのしい がっこうの 1日だね！"
+            "ja": "たのしい がっこうの 1にちだね！"
           }
         ],
         "aiTask": {
-          "goalJa": "First, ～. Then, ～. / I go to the ～. で がっこうの 1日を しょうかいしよう",
+          "goalJa": "First, ～. Then, ～. / I go to the ～. で がっこうの 1にちを しょうかいしよう",
           "starterEn": "Tell me about your school day! First, I study Japanese. Then, I go to the gym. How about you?",
           "targetExpressions": [
             "First, ～.",
@@ -13076,7 +13076,7 @@
       },
       "recap": {
         "highlightsJa": [
-          "がっこうの 1日を ばしょと いっしょに しょうかい できたね",
+          "がっこうの 1にちを ばしょと いっしょに しょうかい できたね",
           "I go to the library after lunch. と いえたよ",
           "shape、white、those、chase も よめたよ"
         ]
@@ -13088,11 +13088,11 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Ding-dong! Good morning, class! チャイムが なったね。きょうは みんなの がっこうの 1日を しょうかい しあうよ。What do you do at school?",
-            "subtitleJa": "キーン コーン！ おはよう、みんな！ チャイムが なったね。きょうは がっこうの 1日を しょうかい しあうよ。がっこうで なにを する？",
+            "subtitleJa": "キーン コーン！ おはよう、みんな！ チャイムが なったね。きょうは がっこうの 1にちを しょうかい しあうよ。がっこうで なにを する？",
             "subtitleEn": "Ding-dong! Good morning, class! What do you do at school?",
             "gesture": "wave",
             "slide": {
-              "title": "わたしの がっこうの 1日",
+              "title": "わたしの がっこうの 1にち",
               "items": [
                 "My School Day"
               ],
@@ -13103,7 +13103,7 @@
             "kind": "goal",
             "lang": "mix",
             "say": "Today's goal. First, I study math. Then, I eat lunch. I go to the library after lunch. じゅんばんの ことばと ばしょの ことばで、がっこうの 1日を はなせるように なろう。",
-            "subtitleJa": "きょうの ゴール：「まず さんすう。それから ひるごはん。ひるごはんの あと としょしつへ いく。」 じゅんばんと ばしょの ことばで がっこうの 1日を はなそう。",
+            "subtitleJa": "きょうの ゴール：「まず さんすう。それから ひるごはん。ひるごはんの あと としょしつへ いく。」 じゅんばんと ばしょの ことばで がっこうの 1にちを はなそう。",
             "subtitleEn": "Today's goal. First, I study math. Then, I eat lunch. I go to the library after lunch.",
             "gesture": "point",
             "slide": {
@@ -13198,7 +13198,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "キコちゃん。I play on the playground. Let's play chase! ビリモ。I like lunchtime. White rice and miso soup! さいごに エマ先生。What a fun school day!",
-            "subtitleJa": "キコちゃん「わたしは こうていで あそぶ。おいかけっこ しよう！」 ビリモ「ぼくは きゅうしょくの じかんが すき。しろい ごはんと みそしる！」 エマ先生「たのしい がっこうの 1日だね！」",
+            "subtitleJa": "キコちゃん「わたしは こうていで あそぶ。おいかけっこ しよう！」 ビリモ「ぼくは きゅうしょくの じかんが すき。しろい ごはんと みそしる！」 エマせんせい「たのしい がっこうの 1にちだね！」",
             "subtitleEn": "I play on the playground. Let's play chase! / I like lunchtime. White rice and miso soup! / What a fun school day!",
             "gesture": "open_hands",
             "slide": {
@@ -13215,7 +13215,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Here's the point. I go to the のあとに ばしょ。after lunch を つけると「ひるごはんの あと」。First と Then で つなげれば、1日の ながれが よく わかるね。",
-            "subtitleJa": "ポイント：I go to the ～. の あとに ばしょ。after lunch で「ひるごはんの あと」。First と Then で つなぐと 1日の ながれが わかる。",
+            "subtitleJa": "ポイント：I go to the ～. の あとに ばしょ。after lunch で「ひるごはんの あと」。First と Then で つなぐと 1にちの ながれが わかる。",
             "subtitleEn": "Here's the point. I go to the... after lunch. First... Then...",
             "gesture": "point",
             "slide": {
@@ -13371,7 +13371,7 @@
             "kind": "repeat",
             "lang": "mix",
             "say": "Your turn! あなたの がっこうの 1日は？ へやの なまえで いいよ。First, I study... Then, I go to the... で いってみよう。",
-            "subtitleJa": "あなたの ばん！ あなたの がっこうの 1日は？ へやの なまえで OK。First, I study ～. Then, I go to the ～. で いってみよう。",
+            "subtitleJa": "あなたの ばん！ あなたの がっこうの 1にちは？ へやの なまえで OK。First, I study ～. Then, I go to the ～. で いってみよう。",
             "subtitleEn": "Your turn! First, I study... Then, I go to the...",
             "gesture": "open_hands",
             "slide": {
@@ -13388,7 +13388,7 @@
             "kind": "check",
             "lang": "mix",
             "say": "Quiz time! たいいくの じかんは 英語で どっち？ Math? Or P.E.?",
-            "subtitleJa": "クイズ！ たいいくの じかんは 英語で どっち？ math / P.E.",
+            "subtitleJa": "クイズ！ たいいくの じかんは えいごで どっち？ math / P.E.",
             "subtitleEn": "Quiz time! Math? Or P.E.?",
             "gesture": "think",
             "slide": {
@@ -13405,7 +13405,7 @@
             "kind": "check",
             "lang": "mix",
             "say": "P.E.! Run, jump, stretch! math は さんすう だね。You're a school day star!",
-            "subtitleJa": "こたえは P.E. はしって、とんで、のびて！ math は「さんすう」だね。がっこうの 1日 スター！",
+            "subtitleJa": "こたえは P.E. はしって、とんで、のびて！ math は「さんすう」だね。がっこうの 1にち スター！",
             "subtitleEn": "P.E.! Run, jump, stretch! You're a school day star!",
             "gesture": "clap",
             "slide": {
@@ -13420,7 +13420,7 @@
             "kind": "wrap",
             "lang": "mix",
             "say": "What a fun school day! じゅんばんと ばしょの ことばで、がっこうの 1日が しょうかい できたね。shape や white も よめたよ。このあと ハルくんと おはなし してみてね。Ding-dong! See you!",
-            "subtitleJa": "たのしい がっこうの 1日！ じゅんばんと ばしょの ことばで がっこうの 1日が しょうかい できたね。shape や white も よめたよ。このあと ハルくんと おはなし してみてね。キーン コーン！ またね！",
+            "subtitleJa": "たのしい がっこうの 1にち！ じゅんばんと ばしょの ことばで がっこうの 1にちが しょうかい できたね。shape や white も よめたよ。このあと ハルくんと おはなし してみてね。キーン コーン！ またね！",
             "subtitleEn": "What a fun school day! Ding-dong! See you!",
             "gesture": "clap",
             "slide": {
@@ -13542,7 +13542,7 @@
       "teacherScript": "こもじ クイズショー！ もじが でたら はやく ボタンを おして「It's a small g.」。たべものの もんだいも あるよ。チームで がんばろう！",
       "conversation": {
         "scene": "The small letter quiz show in the castle hall",
-        "sceneJa": "城の ホールで こもじ クイズショー",
+        "sceneJa": "しろの ホールで こもじ クイズショー",
         "lines": [
           {
             "speaker": "Birimo",
@@ -13947,7 +13947,7 @@
       "titleJa": "いっしょに れんしゅう！",
       "school": {
         "grade": "小4",
-        "topic": "まとめ：小4 はっぴょうかいの れんしゅう",
+        "topic": "まとめ：4ねんせい はっぴょうかいの れんしゅう",
         "grammar": "Let's practice together. / You can do it! / Speak slowly.",
         "expressions": [
           {
@@ -13979,7 +13979,7 @@
         {
           "en": "Speak slowly.",
           "ja": "ゆっくり はなして。",
-          "action": "くちを 大きく ゆっくり うごかす",
+          "action": "くちを おおきく ゆっくり うごかす",
           "emoji": "🐢"
         },
         {
@@ -14041,7 +14041,7 @@
       "teacherScript": "あしたは 小4 はっぴょうかい！ きょうは れんしゅう。「Let's practice together.」「Speak slowly and clearly.」 ともだちには「You can do it!」と おうえんしよう。",
       "conversation": {
         "scene": "Rehearsal on the castle stage",
-        "sceneJa": "城の ステージで リハーサル",
+        "sceneJa": "しろの ステージで リハーサル",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -14097,7 +14097,7 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Hello, stars! Welcome to the castle stage. おしろの ステージに きたよ。あしたは いよいよ 小4の はっぴょうかい。きょうは リハーサル！ Are you excited?",
-            "subtitleJa": "こんにちは、スターの みなさん！ おしろの ステージへ ようこそ。あしたは いよいよ 小4の はっぴょうかい。きょうは リハーサル！ わくわく してる？",
+            "subtitleJa": "こんにちは、スターの みなさん！ おしろの ステージへ ようこそ。あしたは いよいよ 4ねんせいの はっぴょうかい。きょうは リハーサル！ わくわく してる？",
             "subtitleEn": "Hello, stars! Welcome to the castle stage. Are you excited?",
             "gesture": "wave",
             "slide": {
@@ -14143,7 +14143,7 @@
             "kind": "words",
             "lang": "mix",
             "say": "Voice. こえ。A big voice! A small voice. Voice!",
-            "subtitleJa": "voice は「こえ」。大きな こえ！ ちいさな こえ。",
+            "subtitleJa": "voice は「こえ」。おおきな こえ！ ちいさな こえ。",
             "subtitleEn": "Voice. A big voice! A small voice. Voice!",
             "gesture": "mime",
             "slide": {
@@ -14191,7 +14191,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "リハーサルが はじまるよ。Tomorrow is the big show. Let's practice together. でも キコちゃんが ちょっと しんぱい そう。I'm nervous... どきどき しちゃうよね。",
-            "subtitleJa": "エマ先生「あしたは はっぴょうかい。いっしょに れんしゅうしよう。」 キコちゃん「どきどきする…」",
+            "subtitleJa": "エマせんせい「あしたは はっぴょうかい。いっしょに れんしゅうしよう。」 キコちゃん「どきどきする…」",
             "subtitleEn": "Tomorrow is the big show. Let's practice together. / I'm nervous...",
             "gesture": "open_hands",
             "slide": {
@@ -14279,7 +14279,7 @@
             "kind": "tpr",
             "lang": "mix",
             "say": "Before the show! Take a deep breath. すーっと すって、はーっと はく。Speak slowly. くちを 大きく、ゆっくり。",
-            "subtitleJa": "ほんばんの まえに！ しんこきゅう して。すーっと すって はーっと はく。ゆっくり はなして。くちを 大きく ゆっくり。",
+            "subtitleJa": "ほんばんの まえに！ しんこきゅう して。すーっと すって はーっと はく。ゆっくり はなして。くちを おおきく ゆっくり。",
             "subtitleEn": "Before the show! Take a deep breath. Speak slowly.",
             "gesture": "mime",
             "slide": {
@@ -14454,7 +14454,7 @@
       "titleJa": "ワールド6 そうふくしゅう",
       "school": {
         "grade": "小4",
-        "topic": "まとめ：小4 はっぴょうかい（ワールド6 ぜんぶ）",
+        "topic": "まとめ：4ねんせい はっぴょうかい（ワールド6 ぜんぶ）",
         "grammar": "What's this letter? / What do you want? I want ～. / This is my favorite place. / Go straight. / I wake up. / First, ～. Then, ～.",
         "expressions": [
           {
@@ -14472,7 +14472,7 @@
           }
         ],
         "testPoints": [
-          "こもじ・ほしい もの・ばしょ・1日・じゅんばんの ことばを つなげて はっぴょうできる",
+          "こもじ・ほしい もの・ばしょ・1にち・じゅんばんの ことばを つなげて はっぴょうできる",
           "マジック e（a_e i_e o_e u_e e_e）を よみわけられる"
         ]
       },
@@ -14492,7 +14492,7 @@
         {
           "en": "Wake up! Eat breakfast! Go to school!",
           "ja": "おきて！あさごはん！がっこうへ！",
-          "action": "1日の うごきを はやおくりで",
+          "action": "1にちの うごきを はやおくりで",
           "emoji": "⏩"
         },
         {
@@ -14553,7 +14553,7 @@
       "teacherScript": "Congratulations! ワールド6 さいごの レッスン！まずは スピード TPR。そのあと 小4 はっぴょうかい。おきにいりの ばしょ、みちあんない、ほしい もの、わたしの 1日、ぜんぶ つかおう！あしたは ボスせんだよ。",
       "conversation": {
         "scene": "The fourth-grade show in the great hall of the Castle of Learning",
-        "sceneJa": "まなびの城の 大ひろまで 小4 はっぴょうかい",
+        "sceneJa": "まなびのしろの おおひろまで 4ねんせい はっぴょうかい",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -14582,7 +14582,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ワールド6の ことばで はっぴょうしよう（おきにいりの ばしょ・みちあんない・わたしの 1日・ほしい もの。なまえは ニックネームでも OK）",
+          "goalJa": "ワールド6の ことばで はっぴょうしよう（おきにいりの ばしょ・みちあんない・わたしの 1にち・ほしい もの。なまえは ニックネームでも OK）",
           "starterEn": "It's showtime! Welcome to my favorite place! It's the library. Your turn!",
           "targetExpressions": [
             "Welcome to my favorite place!",
@@ -14594,8 +14594,8 @@
       "recap": {
         "highlightsJa": [
           "スピード TPR で ワールド6の めいれいを ふくしゅう",
-          "ばしょ・みちあんない・1日・ほしい ものを ぜんぶ つかえたね",
-          "マジック e 5つを よみわけられたよ。ワールド7では 母音チームを ならうよ！"
+          "ばしょ・みちあんない・1にち・ほしい ものを ぜんぶ つかえたね",
+          "マジック e 5つを よみわけられたよ。ワールド7では ぼいんチームを ならうよ！"
         ]
       },
       "teacher": {
@@ -14605,7 +14605,7 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Welcome, everyone! It's showtime! まなびの城の 大ひろまへ ようこそ。ワールド6 さいごの レッスンは、小4の はっぴょうかい だよ！",
-            "subtitleJa": "みなさん ようこそ！ はっぴょうかいの はじまり！ まなびの城の 大ひろまへ ようこそ。ワールド6 さいごの レッスンは 小4の はっぴょうかい！",
+            "subtitleJa": "みなさん ようこそ！ はっぴょうかいの はじまり！ まなびのしろの おおひろまへ ようこそ。ワールド6 さいごの レッスンは 4ねんせいの はっぴょうかい！",
             "subtitleEn": "Welcome, everyone! It's showtime!",
             "gesture": "wave",
             "slide": {
@@ -14635,7 +14635,7 @@
             "kind": "words",
             "lang": "mix",
             "say": "Castle. おしろ。わたしたちの まなびの城！ Castle!",
-            "subtitleJa": "castle は「おしろ」。わたしたちの まなびの城！",
+            "subtitleJa": "castle は「おしろ」。わたしたちの まなびのしろ！",
             "subtitleEn": "Castle. Castle!",
             "gesture": "point",
             "slide": {
@@ -14806,7 +14806,7 @@
             "kind": "tpr",
             "lang": "mix",
             "say": "Go straight! Turn right! Turn left! すばやく むきを かえて。Wake up! Eat breakfast! Go to school! 1日を はやおくりで！",
-            "subtitleJa": "まっすぐ！ みぎ！ ひだり！ すばやく むきを かえて。おきて！ あさごはん！ がっこうへ！ 1日を はやおくりで！",
+            "subtitleJa": "まっすぐ！ みぎ！ ひだり！ すばやく むきを かえて。おきて！ あさごはん！ がっこうへ！ 1にちを はやおくりで！",
             "subtitleEn": "Go straight! Turn right! Turn left! Wake up! Eat breakfast! Go to school!",
             "gesture": "mime",
             "slide": {
@@ -14887,7 +14887,7 @@
             "kind": "repeat",
             "lang": "mix",
             "say": "Your turn! あなたの はっぴょう。なまえは ニックネームでも いいよ。Welcome to my favorite place! で はじめて、First と Then で あなたの 1日も いってみよう。",
-            "subtitleJa": "あなたの ばん！ あなたの はっぴょう（なまえは ニックネームでも OK）。Welcome to my favorite place! で はじめて、First と Then で 1日も いってみよう。",
+            "subtitleJa": "あなたの ばん！ あなたの はっぴょう（なまえは ニックネームでも OK）。Welcome to my favorite place! で はじめて、First と Then で 1にちも いってみよう。",
             "subtitleEn": "Your turn! Welcome to my favorite place! First... Then...",
             "gesture": "open_hands",
             "slide": {
@@ -14936,7 +14936,7 @@
             "kind": "wrap",
             "lang": "mix",
             "say": "Congratulations! You did it! ワールド6 クリア！ ばしょ、みちあんない、ほしい もの、1日を はっぴょう できたね。ワールド7では あたらしい ともだちと、なまえの つづり、すきな もの、たんじょうびを はなすよ。このあと ビリモと おはなし してみてね。See you in World 7!",
-            "subtitleJa": "おめでとう！ やったね！ ワールド6 クリア！ ばしょ・みちあんない・ほしい もの・1日を はっぴょう できたね。ワールド7では あたらしい ともだちと、なまえの つづり・すきな もの・たんじょうびを はなすよ。このあと ビリモと おはなし してみてね。ワールド7で またね！",
+            "subtitleJa": "おめでとう！ やったね！ ワールド6 クリア！ ばしょ・みちあんない・ほしい もの・1にちを はっぴょう できたね。ワールド7では あたらしい ともだちと、なまえの つづり・すきな もの・たんじょうびを はなすよ。このあと ビリモと おはなし してみてね。ワールド7で またね！",
             "subtitleEn": "Congratulations! You did it! See you in World 7!",
             "gesture": "clap",
             "slide": {

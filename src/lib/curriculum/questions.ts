@@ -15,6 +15,8 @@ import { R_MOUTH, R_VOWELS, R_VOWEL_INTRO, findRSpellings, rSound, shortVowelOfR
 import { CG_CHOICES, CG_KANA, CG_LETTER, W10_INTRO as W10_INTRO_MAP, W10_TEAMS, Y_TEAM, cgSounds, w10TeamSound, ySound } from "./w10Phonics";
 import { ED_KANA, ED_LABEL, ER_MORE_WORDS, SIGHT_TIP, W11_INTRO as W11_INTRO_MAP, W11_SIGHT_WORDS, edSound } from "./w11Phonics";
 import { W12_INTRO as W12_INTRO_MAP, W12_SIGHT_TIP, W12_SIGHT_WORDS, W12_START, W12_SYLLABLE_START, syllablesOf } from "./w12Phonics";
+import { gradeBand, type GradeBand } from "./stages";
+import { questionDemands } from "./questionDemands";
 
 export type QuestionType =
   | "listen_choose" // 音声を聞いて絵を選ぶ（リスニング）
@@ -29,6 +31,11 @@ export interface Choice {
   id: string;
   label: string;
   sub?: string;
+  /**
+   * run19 P1: この 選択肢の 🔊（タップで 読み上げる 英語）。1・2年（L1〜400）の 英語の 文字の 選択肢・3・4年の 文の 選択肢には かならず つける
+   * （字が よめなくても 音を きいて えらべる）。ラベルと おなじ 英語なので 正解は もれない
+   */
+  audio?: string;
 }
 
 export interface Question {
@@ -98,7 +105,7 @@ export function digraphQuestion(item: LearningItemDef, rng: () => number): Pick<
   if (!start && !focus.some((f) => (DIGRAPHS as readonly string[]).includes(f))) return null;
   if (start) {
     return { promptJa: "さいしょの おとは どれ？", choices: shuffle(START_DIGRAPHS, rng).map((d) => ({ id: d, label: d })), answer: start,
-      explanationJa: `${item.text} は「${start}」の音ではじまるよ。2もじで 1つの おと！` };
+      explanationJa: `${item.text} は「${start}」の おとで はじまるよ。2もじで 1つの おと！` };
   }
   const inside = DIGRAPHS.find((d) => w.includes(d));
   if (!inside) return null;
@@ -464,7 +471,52 @@ function distractors(target: LearningItemDef, pool: readonly LearningItemDef[], 
 // ---------------------------------------------------------------------------
 // 1項目 → 1問
 // ---------------------------------------------------------------------------
-export function makeQuestion(item: LearningItemDef, type: QuestionType, pool: readonly LearningItemDef[], rng: () => number, idx: number): Question {
+/**
+ * run19 P1: 1・2年（listen）の フォニックスで、ことば まるごとの つづりを えらぶ 問題（「ただしい つづりは どれ？」）の かわり。
+ * その回（と まえの 回）の フォニックスの ことばから 4つ。どの 選択肢にも 🔊（音を きいて おなじ ものを えらぶ）
+ */
+function listenWordQuestion(item: LearningItemDef, rng: () => number): Pick<Question, "promptJa" | "choices" | "answer" | "explanationJa" | "display"> {
+  const w = item.text;
+  const near = itemsInRange(Math.max(1, item.lessonNo - 9), item.lessonNo).filter((i) => i.kind === "PHONICS").map((i) => i.text);
+  const words = [...new Set(near.filter((x) => x.toLowerCase() !== w.toLowerCase()))];
+  const lesson = shuffle(words.filter((x) => getLesson(item.lessonNo)?.phonics.words.includes(x)), rng);
+  const others = [...lesson, ...shuffle(words.filter((x) => !lesson.includes(x)), rng)].slice(0, 3);
+  return { promptJa: "きこえた ことばは どれ？ 🔊で きいて くらべよう", display: "🔊", choices: shuffle([w, ...others], rng).map((x) => ({ id: x, label: x, audio: x })), answer: w,
+    explanationJa: `きこえた ことばは「${w}」だよ。もういちど きいてみよう！` };
+}
+
+/** 3・4年には ながい 英語（11もじ いじょうの ことば・ことばが 2つ いじょう。「play + ground」の わけかたは のぞく） */
+const longForLetters = (label: string) => /[A-Za-z]/.test(label) && !/[぀-ヿ]/.test(label)
+  && label.split(/\s*\+\s*/).some((p) => /^[A-Za-z]+(-[A-Za-z]+)+$/.test(p.trim()) ? p.split("-").some((s) => s.length > 6) : p.replace(/[^A-Za-z]/g, "").length > 10 || /[A-Za-z]\s+[A-Za-z]/.test(p.trim()));
+
+/** フォニックスの 選択肢が「ことば」（s・sh・ai・-ing のような つづりの まとまり では ない）か */
+const isWordLabel = (label: string) => /^[A-Za-z' ]+$/.test(label) && label.replace(/[^A-Za-z]/g, "").length >= 4;
+
+/**
+ * run19 P1: 1・2年（listen）の フォニックス問題を「字が よめなくても こたえられる」形に そろえる。
+ *  - ことば まるごとの つづりを えらぶ 問題（promptJa に「つづり」）→ listenWordQuestion
+ *  - ことばの 選択肢（サイトワード「きこえた ことばは どれ？」など）→ どの 選択肢にも 🔊
+ *  - その回で ならう 文字（s・sh・ai・-ing・a_e）だけの 選択肢は そのまま（フォニックスの ステップで 🔊つきで ならう）
+ */
+function listenFriendlyPhonics<T extends Pick<Question, "promptJa" | "choices" | "answer" | "explanationJa"> & { display?: string }>(q: T, item: LearningItemDef, rng: () => number): T | ReturnType<typeof listenWordQuestion> {
+  const choices = q.choices ?? [];
+  // ことば まるごとの つづり（plays / plaies）・あなうめ（ki＿en）は 音では えらべない。
+  // 「おわりの y は どの つづりと おなじ おと？」（igh・ee）のような 音の 問題は のこす
+  const spelling = /つづり/.test(q.promptJa) && (choices.some((c) => /[A-Za-z]{4,}/.test(c.label)) || /＿/.test(q.display ?? ""));
+  if (spelling) return listenWordQuestion(item, rng);
+  if (/ことば/.test(q.promptJa) || choices.some((c) => isWordLabel(c.label))) {
+    return { ...q, promptJa: /🔊/.test(q.promptJa) ? q.promptJa : `${q.promptJa} 🔊で きいて くらべよう`, choices: choices.map((c) => (/[A-Za-z]/.test(c.label) ? { ...c, audio: c.label } : c)) };
+  }
+  return q;
+}
+
+export interface MakeQuestionContext {
+  /** だれ（どの レッスンまで すすんだ 子）に 出すか。学年の 段階（gradeBand）を きめる。省略時は 項目の レッスン */
+  lessonNo?: number;
+}
+
+export function makeQuestion(item: LearningItemDef, type: QuestionType, pool: readonly LearningItemDef[], rng: () => number, idx: number, ctx: MakeQuestionContext = {}): Question {
+  const band: GradeBand = gradeBand(ctx.lessonNo ?? item.lessonNo);
   const base = { id: `q${idx}`, itemId: item.id };
   // 選択肢IDは位置ベースの記号（a,b,c,d）。正解はその記号。
   const LETTERS = "abcd";
@@ -494,24 +546,39 @@ export function makeQuestion(item: LearningItemDef, type: QuestionType, pool: re
       const choices = new Set(pics).size === pics.length ? raw : raw.map((c, k) => ({ ...c, label: `${pics[k]} ${optItems[k].ja}` }));
       return { ...base, type, skill: "LISTENING", promptJa: "きこえた ことばの えを えらんでね", audioText: item.text,
         choices, answer: correctId,
-        explanationJa: `「${item.text}」は「${item.ja}」だよ。もう一度きいてみよう！` };
+        explanationJa: `「${item.text}」は「${item.ja}」だよ。もういちど きいてみよう！` };
     }
     case "tpr_reflex": {
       const choices = opts((i) => `${i.emoji ?? ""} ${i.ja}`);
       return { ...base, type, skill: "LISTENING", promptJa: "めいれいを きいたら すぐに うごきを えらぼう！", audioText: item.text,
         choices, answer: correctId, timeLimitMs: 4000,
-        explanationJa: `「${item.text}」は「${item.ja}」。体をうごかしながら言うと覚えやすいよ。` };
+        explanationJa: `「${item.text}」は「${item.ja}」。からだを うごかしながら いうと おぼえやすいよ。` };
     }
     case "meaning_choose": {
+      // 英語の ことばは 画面にも 出るが、音が じどうで ながれる（よめなくても きいて こたえられる）
       const choices = opts((i) => i.ja);
-      return { ...base, type, skill: "VOCABULARY", promptJa: "いみを えらんでね", display: item.text, audioText: item.text,
+      return { ...base, type, skill: "VOCABULARY", promptJa: "きこえた ことばの いみを えらんでね", display: item.text, audioText: item.text,
         choices, answer: correctId, explanationJa: `${item.text} ＝ ${item.ja}` };
     }
     case "expression_choose": {
+      if (band === "listen") {
+        // run19 P1: 1・2年は 英文を よませない。英語を きいて、日本語（ひらがな）の いみを えらぶ
+        const choices = opts((i) => i.ja);
+        return { ...base, type, skill: "SCHOOL_TEST", promptJa: "きこえた えいごの いみは どれ？", audioText: item.text,
+          choices, answer: correctId,
+          explanationJa: `「${item.text}」は「${item.ja}」という いみだよ。もういちど きいてみよう！` };
+      }
+      if (band === "letters") {
+        // 3・4年: 文の 選択肢は 🔊で きいて えらぶ（文を よめなくても こたえられる）
+        const choices = opts((i) => i.text).map((c) => ({ ...c, audio: c.label }));
+        return { ...base, type, skill: "SCHOOL_TEST", promptJa: `「${item.ja}」は えいごで どれ？ 🔊で きいて えらぼう`,
+          choices, answer: correctId,
+          explanationJa: `せいかいは「${item.text}」。もういちど きいて、まねして いってみよう！` };
+      }
       const choices = opts((i) => i.text);
-      return { ...base, type, skill: "SCHOOL_TEST", promptJa: `「${item.ja}」を英語にすると？`,
+      return { ...base, type, skill: "SCHOOL_TEST", promptJa: `「${item.ja}」を えいごに すると？`,
         choices, answer: correctId,
-        explanationJa: `正解は「${item.text}」。文の最初は大文字、最後はピリオド（.）かクエスチョンマーク（?）だよ。` };
+        explanationJa: `せいかいは「${item.text}」。ぶんの はじめは おおもじ、おわりは ピリオド（.）か クエスチョンマーク（?）だよ。` };
     }
     case "phonics_sound": {
       // 語頭ブレンド → ワールド12（サイトワード・多音節語）→ ワールド10（soft c / g・-y・-le・aw au ew）→ ワールド11（-ed・-er・-est・サイトワード）→ 語末（-st / -s / -ing）→ マジック e → 母音チーム → r の つく母音 → ダイグラフ の順
@@ -550,7 +617,15 @@ export function makeQuestion(item: LearningItemDef, type: QuestionType, pool: re
         ?? rControlledQuestion(item, rng) ?? digraphQuestion(item, rng);
       // run10: 数・年号は 英語の 読みかたで 読み上げる（1600 → sixteen hundred）。ワールドの 問題が audioText を もつ ときは そちら
       const spoken = spokenPhonicsWord(item.text, getLesson(item.lessonNo)?.phonics.focus ?? [], getLesson(item.lessonNo)?.phonics.words ?? []);
-      if (dq) return { ...base, type, skill: "PHONICS", audioText: spoken, display: "🔊", ...dq };
+      if (dq) {
+        const q = { ...base, type, skill: "PHONICS" as const, audioText: spoken, display: "🔊", ...dq };
+        // 1・2年: ことばを 画面に 出す 問題（c の おと など）は 音も ながれるので よい。つづり・ことばの 選択肢は 🔊つき / きいて えらぶ 問題に
+        // 3・4年: みじかい ことば 1つ（10もじ まで）より ながい 選択肢（observation の つづり など）は 1・2年と おなじ 形に
+        if (band === "write" || (band === "letters" && !(dq.choices ?? []).some((c) => longForLetters(c.label)))) return q;
+        const friendly = { ...q, ...listenFriendlyPhonics(dq, item, rng) };
+        // それでも 文を よまないと こたえられない（セリフの くとうてん など）→ きいて えらぶ 問題に
+        return questionDemands(friendly, band).reading ? { ...q, ...listenWordQuestion(item, rng) } : friendly;
+      }
       const first = item.text[0];
       // c と k は同じ /k/ の音なので、聞き分けられない組み合わせは出さない
       const sameSound = first === "c" ? "k" : first === "k" ? "c" : "";
@@ -558,28 +633,46 @@ export function makeQuestion(item: LearningItemDef, type: QuestionType, pool: re
       const letters = shuffle([...new Set([first, ...shuffle(letterPool, rng)])].slice(0, 4), rng);
       return { ...base, type, skill: "PHONICS", promptJa: "さいしょの おとは どれ？", audioText: item.text, display: "🔊",
         choices: letters.map((l) => ({ id: l, label: l })), answer: first,
-        explanationJa: `${item.text} は「${first}」の音ではじまるよ。${item.ja}` };
+        explanationJa: `${item.text} は「${first}」の おとで はじまるよ。${item.ja}` };
     }
     case "spell":
-      return { ...base, type, skill: "WRITING", promptJa: `「${item.ja}」を英語で書いてみよう`, display: item.emoji,
-        answer: item.text, explanationJa: `正しいつづりは「${item.text}」。` };
+      return { ...base, type, skill: "WRITING", promptJa: `「${item.ja}」を えいごで かいてみよう`, display: item.emoji,
+        answer: item.text, explanationJa: `ただしい つづりは「${item.text}」。` };
     case "speak":
-      return { ...base, type, skill: "SPEAKING", promptJa: "マイクをおして、まねして言ってみよう", display: item.text, audioText: item.text,
-        answer: item.text, explanationJa: `お手本をよく聞いて、もう一回！` };
+      return { ...base, type, skill: "SPEAKING", promptJa: "マイクを おして、まねして いってみよう", display: item.text, audioText: item.text,
+        answer: item.text, explanationJa: `おてほんを よく きいて、もういちど！` };
   }
 }
 
-/** 項目の種類ごとに出題可能な形式（run10: データの 確認 scripts/lib/dataCheck.ts でも つかう） */
-export function typesFor(item: LearningItemDef, allowSpeak: boolean): QuestionType[] {
+export interface TypesForOptions {
+  /** 出す 相手の 段階（省略時は 項目の レッスンから） */
+  band?: GradeBand;
+  /**
+   * れんしゅう（アリーナの「ひっき」・レッスンの れんしゅう）。3・4年は ここでだけ ことば 1つの つづりを 出す。
+   * ゲート（まとめ・ボス）や 復習クエストでは false（つづりで 合否を きめない）
+   */
+  practice?: boolean;
+}
+
+/**
+ * 項目の種類ごとに出題可能な形式（run10: データの 確認 scripts/lib/dataCheck.ts でも つかう）。
+ * run19 P1: 学年の 段階で しぼる
+ *  - listen（1・2年）: タイプ（spell）なし
+ *  - letters（3・4年）: ことば（WORD）の つづりだけ、れんしゅうの ときだけ
+ *  - write（5・6年）: いままでどおり（学校の 重要な ことば・文の つづり）
+ */
+export function typesFor(item: LearningItemDef, allowSpeak: boolean, opts: TypesForOptions = {}): QuestionType[] {
+  const band = opts.band ?? gradeBand(item.lessonNo);
+  const spellOk = band === "write" ? item.schoolCore : band === "letters" ? !!opts.practice && item.schoolCore && item.kind === "WORD" : false;
   const t: QuestionType[] = [];
   switch (item.kind) {
     case "WORD":
       t.push("listen_choose", "meaning_choose");
-      if (item.schoolCore) t.push("spell");
+      if (spellOk) t.push("spell");
       break;
     case "EXPRESSION":
       t.push("expression_choose");
-      if (item.schoolCore) t.push("spell");
+      if (spellOk) t.push("spell");
       break;
     case "COMMAND":
       t.push("tpr_reflex");
@@ -627,14 +720,19 @@ export function buildTestQuestions(a: AssessmentDef, o: BuildTestOptions): Quest
     chosen = shuffle(chosen, rng).slice(0, a.questionCount);
   }
 
+  // run19 P1: テストを うける 子の 段階は 範囲の さいごの レッスンで きめる（ボス 1〜390 は 2年生の テスト）。
+  // タイプ（spell）は 1・2年は なし、3・4年は アリーナの「ひっき」（れんしゅう）だけ。まとめ・ボスの 合否を つづりで きめない
+  const band = gradeBand(a.rangeEnd);
+  const opts: TypesForOptions = { band, practice: o.arenaMode === "WRITING" };
   return chosen.map((item, idx) => {
-    let types = typesFor(item, allowSpeak);
+    let types = typesFor(item, allowSpeak, opts);
     if (o.arenaMode === "LISTENING") types = types.filter((t) => ["listen_choose", "tpr_reflex", "phonics_sound"].includes(t));
     if (o.arenaMode === "WRITING") types = types.filter((t) => t === "spell" || t === "expression_choose");
     if (o.arenaMode === "SPEAKING") types = ["speak"];
-    if (types.length === 0) types = typesFor(item, false);
+    // モードに あう 形式が ない（リスニングで 学校の 表現 など）→ ふつうの 形式。リスニングの ときは タイプに しない
+    if (types.length === 0) types = typesFor(item, false, opts).filter((t) => o.arenaMode !== "LISTENING" || t !== "spell");
     const type = types[Math.floor(rng() * types.length)];
-    return makeQuestion(item, type, pool, rng, idx);
+    return makeQuestion(item, type, pool, rng, idx, { lessonNo: a.rangeEnd });
   });
 }
 
@@ -647,11 +745,51 @@ export type LessonStep =
   | { kind: "tpr"; minutes: number; itemIds: string[] }
   /** examples: フォーカスごとの ボタンの おてほん（focus と おなじ 順。run8: ブラウザに ワールドごとの 表を のせない ため ここで 作る）。spoken: words の 読み上げ（run10） */
   | { kind: "phonics"; minutes: number; focus: string[]; words: string[]; tipJa: string; examples?: string[]; spoken?: string[] }
-  | { kind: "school_expressions"; minutes: number; itemIds: string[]; testPoints: string[] }
+  /**
+   * run19 P1: mode = その回の 学年の 段階での「かく」かわりの れんしゅう
+   *  - listen（1・2年）: 「おとで えらぼう」— 日本語の いみを 見て、🔊で きいて あう 英文を えらぶ（listen）。タイプなし
+   *  - word（3・4年）: ことば 1つを かく れんしゅう（wordItemIds）
+   *  - sentence（5・6年）: 学校の 重要な 文を かく（いままでどおり）
+   * mode が ない（古い 返事）ときは sentence
+   */
+  | { kind: "school_expressions"; minutes: number; itemIds: string[]; testPoints: string[]; mode?: SchoolStepMode; listen?: ListenPick[]; wordItemIds?: string[] }
   | { kind: "pronunciation"; minutes: number; itemIds: string[] }
   | { kind: "quiz"; minutes: number; questions: Question[] }
   | { kind: "speed_listening"; minutes: number; rounds: { rate: number; questions: Question[] }[] }
   | { kind: "conversation"; minutes: number; character: "haru" | "riko" | "kiko" | "birimo"; maxTurns: number };
+
+export type SchoolStepMode = "listen" | "word" | "sentence";
+/** 「おとで えらぼう」の 1もん: ja の いみの 英文を、🔊の 選択肢（options）から えらぶ。answer = 正解の 項目 id */
+export interface ListenPick { itemId: string; ja: string; answer: string; options: { id: string; text: string }[] }
+
+export const schoolStepMode = (lessonNo: number): SchoolStepMode => {
+  const b = gradeBand(lessonNo);
+  return b === "listen" ? "listen" : b === "letters" ? "word" : "sentence";
+};
+
+/** 学校の 表現の ステップ（run19 P1: 学年の 段階で「かく」を かえる） */
+function schoolStep(lesson: LessonDef, items: readonly LearningItemDef[]): Extract<LessonStep, { kind: "school_expressions" }> {
+  const exprs = items.filter((i) => i.kind === "EXPRESSION");
+  const base = { kind: "school_expressions" as const, minutes: 4, itemIds: exprs.map((i) => i.id), testPoints: lesson.school.testPoints };
+  const mode = schoolStepMode(lesson.lessonNo);
+  if (mode === "sentence") return { ...base, mode };
+  if (mode === "word") {
+    const words = items.filter((i) => i.kind === "WORD");
+    const core = words.filter((i) => i.schoolCore);
+    return { ...base, mode, wordItemIds: (core.length ? core : words).slice(0, 2).map((i) => i.id) };
+  }
+  // listen: 学校の 重要な 表現（なければ さいしょの 2つ）を、その回と まえの 回の 表現から 3択で
+  const rng = seededRng(hashSeed(`school-listen:${lesson.lessonNo}`));
+  const targets = (exprs.some((e) => e.schoolCore) ? exprs.filter((e) => e.schoolCore) : exprs).slice(0, 3);
+  const earlier = itemsInRange(Math.max(1, lesson.lessonNo - 29), lesson.lessonNo - 1).filter((i) => i.kind === "EXPRESSION");
+  const listen = targets.map((t) => {
+    const others = distractors(t, exprs, 2, rng);
+    if (others.length < 2) others.push(...distractors(t, earlier, 2 - others.length, rng, others));
+    const options = shuffle([t, ...others], rng).map((o) => ({ id: o.id, text: o.text }));
+    return { itemId: t.id, ja: t.ja, answer: t.id, options };
+  }).filter((p) => p.options.length >= 2);
+  return { ...base, mode, listen };
+}
 
 export const SPEED_ROUNDS = [0.8, 1.0, 1.2] as const;
 
@@ -678,7 +816,7 @@ export function buildLessonFlow(lesson: LessonDef, seed = lesson.lessonNo): Less
       examples: lesson.phonics.focus.map((f) => focusExampleWord(f, lesson.phonics.words)),
       // run10: ことばの ボタンで 読み上げる 文字（数・年号は 英語の 読みかた。words と おなじ 順）
       spoken: lesson.phonics.words.map((w) => spokenPhonicsWord(w, lesson.phonics.focus, lesson.phonics.words)) },
-    { kind: "school_expressions", minutes: 4, itemIds: ids("EXPRESSION"), testPoints: lesson.school.testPoints },
+    schoolStep(lesson, items),
     { kind: "pronunciation", minutes: 3, itemIds: [...ids("WORD").slice(0, 3), ...ids("EXPRESSION").slice(0, 1)] },
     { kind: "quiz", minutes: 4, questions: quizItems.map((it, i) => makeQuestion(it, typesFor(it, false)[0], items, rng, i)) },
     {

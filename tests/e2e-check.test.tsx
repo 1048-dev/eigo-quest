@@ -165,7 +165,7 @@ describe("とちゅうで 電波が なくなった テスト（run10 P4 で 見
     const session = offlineTestStart("mini-1-5", {});
     const html = renderToStaticMarkup(<TestRunner assessmentId="mini-1-5" initial={{ session: { ...session, assessment: session.assessment! }, idx: session.questions.length - 1, submitFailed: true }} />);
     expect(html).toContain("でんぱが とどかないみたい");
-    expect(html).toContain("もう一回 さいてん");
+    expect(html).toContain("もういちど さいてん");
     expect(html).toContain("こたえは ぜんぶ のこっているよ");
     for (const re of ERROR_TEXT) expect(html).not.toMatch(re);
   });

@@ -58,18 +58,18 @@
 
 | ワールド | レッスン | 学年・テーマ | フォニックス | 会話シーンの例 |
 |---|---|---|---|---|
-| 1 はじまりの森 | 1〜30 | 小1：あいさつ・きもち・色・数1〜10・からだ・かお・もちもの・動物・くだもの・食べもの・天気・ふく・かぞく・あそび・かたち・できること・たんじょうび・マナー | 文字の音 26音 | 公園で自己紹介 / 風船屋さん / ピクニック / 誕生日会 |
-| 2 ことばの町 | 31〜60 | 小2：すきなもの・おやつ・いきもの・へや・のりもの・きせつ | CVC ブレンディング・最初のサイトワード | おやつ屋さん / なくしもの探し / バスでおでかけ |
-| 3 せかいの港 | 61〜90 | 小3（Let's Try! 1 前半）：世界のあいさつ・ようす・数1〜20・すきな色・すきなスポーツと食べもの | ダイグラフ sh ch th wh ck ng | 世界の子とあいさつ / 好きなスポーツ調べ |
-| 4 なぞなぞ山 | 91〜120 | 小3（Let's Try! 1 後半）：アルファベット大文字・かたちとカード・クイズ「これなあに？」・動物の絵本 | 語頭ブレンド s- l- r- | 文字カード交換 / ヒントクイズ大会 |
-| 5 じかんの塔 | 121〜150 | 小4（Let's Try! 2 前半）：世界のあいさつ・天気とあそび・曜日・時こく・文房具 | 語末ブレンド・-s・-ing | 時間割づくり / 文房具の貸し借り |
-| 6 まなびの城 | 151〜180 | 小4（Let's Try! 2 後半）：アルファベット小文字・ほしい食べもの・学校の場所・わたしの1日 | マジック e | パフェ屋さん / 校内ツアー |
-| 7 ひかりの島 | 181〜210 | 小5（NEW HORIZON 5 前半）：自己紹介・誕生日と月・教科と時間割・できること（he/she）・まちの人 | 母音チーム ai ay ee ea oa ow | 誕生日インタビュー / 時間割の相談 |
-| 8 たびだちの道 | 211〜240 | 小5（NEW HORIZON 5 後半）：道案内・注文とねだん・日本のすてき紹介・あこがれの人・まちの紹介 | 母音チーム oo ou ow oi oy igh ie | 道に迷った旅行者 / レストランで注文 |
-| 9 そらの大陸 | 241〜270 | 小6（NEW HORIZON 6 前半）：This is me・学校生活と1日・行きたい国・夏休みの思い出 | r のつく母音 ar or er ir ur air ear | 行きたい国のプレゼン / 夏休みトーク |
-| 10 いのちの海 | 271〜300 | 小6（NEW HORIZON 6 中盤）：いきものと地球・食べもののつながり・世界のくらし・おすすめ・わたしたちにできること | soft c/g・-y・-le・aw au ew | 海の生き物クイズ / 地球を守るアイデア会議 |
-| 11 ゆめの都 | 301〜330 | 小6（NEW HORIZON 6 後半）：いちばんの思い出・学校行事・将来の夢・中学でしたいこと・ありがとうメッセージ | -ed -er -est・サイトワード | 卒業アルバムづくり / 夢のスピーチ |
-| 12 えいごの王国 | 331〜360 | 小6〜中学準備：1年の総復習・5W1H の質問・短い文章の音読 | サイトワード・多音節語・音読 | 中学校見学 / 1年のふりかえりパーティー |
+| 1 はじまりのもり | 1〜30 | 小1：あいさつ・きもち・色・数1〜10・からだ・かお・もちもの・動物・くだもの・食べもの・天気・ふく・かぞく・あそび・かたち・できること・たんじょうび・マナー | 文字の音 26音 | 公園で自己紹介 / 風船屋さん / ピクニック / 誕生日会 |
+| 2 ことばのまち | 31〜60 | 小2：すきなもの・おやつ・いきもの・へや・のりもの・きせつ | CVC ブレンディング・最初のサイトワード | おやつ屋さん / なくしもの探し / バスでおでかけ |
+| 3 せかいのみなと | 61〜90 | 小3（Let's Try! 1 前半）：世界のあいさつ・ようす・数1〜20・すきな色・すきなスポーツと食べもの | ダイグラフ sh ch th wh ck ng | 世界の子とあいさつ / 好きなスポーツ調べ |
+| 4 なぞなぞやま | 91〜120 | 小3（Let's Try! 1 後半）：アルファベット大文字・かたちとカード・クイズ「これなあに？」・動物の絵本 | 語頭ブレンド s- l- r- | 文字カード交換 / ヒントクイズ大会 |
+| 5 じかんのとう | 121〜150 | 小4（Let's Try! 2 前半）：世界のあいさつ・天気とあそび・曜日・時こく・文房具 | 語末ブレンド・-s・-ing | 時間割づくり / 文房具の貸し借り |
+| 6 まなびのしろ | 151〜180 | 小4（Let's Try! 2 後半）：アルファベット小文字・ほしい食べもの・学校の場所・わたしの1日 | マジック e | パフェ屋さん / 校内ツアー |
+| 7 ひかりのしま | 181〜210 | 小5（NEW HORIZON 5 前半）：自己紹介・誕生日と月・教科と時間割・できること（he/she）・まちの人 | 母音チーム ai ay ee ea oa ow | 誕生日インタビュー / 時間割の相談 |
+| 8 たびだちのみち | 211〜240 | 小5（NEW HORIZON 5 後半）：道案内・注文とねだん・日本のすてき紹介・あこがれの人・まちの紹介 | 母音チーム oo ou ow oi oy igh ie | 道に迷った旅行者 / レストランで注文 |
+| 9 そらのたいりく | 241〜270 | 小6（NEW HORIZON 6 前半）：This is me・学校生活と1日・行きたい国・夏休みの思い出 | r のつく母音 ar or er ir ur air ear | 行きたい国のプレゼン / 夏休みトーク |
+| 10 いのちのうみ | 271〜300 | 小6（NEW HORIZON 6 中盤）：いきものと地球・食べもののつながり・世界のくらし・おすすめ・わたしたちにできること | soft c/g・-y・-le・aw au ew | 海の生き物クイズ / 地球を守るアイデア会議 |
+| 11 ゆめのみやこ | 301〜330 | 小6（NEW HORIZON 6 後半）：いちばんの思い出・学校行事・将来の夢・中学でしたいこと・ありがとうメッセージ | -ed -er -est・サイトワード | 卒業アルバムづくり / 夢のスピーチ |
+| 12 えいごのおうこく | 331〜360 | 小6〜中学準備：1年の総復習・5W1H の質問・短い文章の音読 | サイトワード・多音節語・音読 | 中学校見学 / 1年のふりかえりパーティー |
 
 ## 5. ワールドごとのブロック表（5レッスン＝1ブロック。各ブロックの最後はまとめ回）
 
@@ -317,7 +317,7 @@
 | 87 | Feelings Dice | きもち・かず | I'm happy. How are you? | th と wh くらべ | きもち サイコロ |
 | 88 | Favorites Quiz | すきな もの | Do you like tennis? | ck ng nk しわけ | エマ先生の すきなもの あてクイズ |
 | 89 | Birimo's World Trip | あいさつ・かず・いろ | Thank you. See you! | sh ch th wh しわけ | ビリモと ふねで せかい りょこう |
-| 90 | World 3 Grand Review | ワールド総まとめ（スピードTPR） | I'm Haru. I like blue and soccer. | ダイグラフ総まとめ | せかいの港の すきなもの はっぴょうかい |
+| 90 | World 3 Grand Review | ワールド総まとめ（スピードTPR） | I'm Haru. I like blue and soccer. | ダイグラフ総まとめ | せかいのみなとの すきなもの はっぴょうかい |
 
 ## 6-4. ワールド4 のレッスン詳細（content/curriculum/lessons.json に実装済み）
 
@@ -328,7 +328,7 @@
 
 | L | タイトル | テーマ | 中心の表現（core） | フォニックス | 会話シーン |
 |---|---|---|---|---|---|
-| 91 | The ABC Song | 大文字 A〜M | Let's sing the ABC song. | st（stop, step, stick, stamp） | なぞなぞ山の ふもとの もじの もん |
+| 91 | The ABC Song | 大文字 A〜M | Let's sing the ABC song. | st（stop, step, stick, stamp） | なぞなぞやまの ふもとの もじの もん |
 | 92 | Letter Cards, Please! | 大文字 N〜Z・ほしい もじ | What do you want? | sp（spot, spin, spell, spun） | やまみちで もじカード |
 | 93 | Find the Letters! | まちの 大文字さがし | I see a T. | sn, sm（snap, snack, smell, smash） | ロープウェイから かんばんさがし |
 | 94 | Body Letters | からだで もじ | Let's make a T. | sk, sw（skip, skin, swim, swing） | おかの うえで からだで もじ |
@@ -357,7 +357,7 @@
 | 117 | My Treasure | たからもの しょうかい | This is my treasure. | back-pack, cat-fish, chip-munk, cob-web | やまごやで たからもの しょうかい |
 | 118 | Practice Time | はっぴょうの れんしゅう | You can do it! | desk-top, drum-stick, hand-stand, gum-drop | たいいくかんで リハーサル |
 | 119 | Any Questions? | しつもんタイム | Do you like frogs? | chop-stick, shell-fish, hill-top, dust-pan | おかの うえで しつもんタイム |
-| 120 | World 4 Grand Review | ワールド総まとめ（スピードTPR） | I'm Kiko. I like stars and frogs. | ブレンド＋2音節 総まとめ | なぞなぞ山の ちょうじょうで 小3 はっぴょうかい |
+| 120 | World 4 Grand Review | ワールド総まとめ（スピードTPR） | I'm Kiko. I like stars and frogs. | ブレンド＋2音節 総まとめ | なぞなぞやまの ちょうじょうで 小3 はっぴょうかい |
 
 ## 6-5. ワールド5 のレッスン詳細（content/curriculum/lessons.json に実装済み）
 
@@ -368,7 +368,7 @@
 
 | L | タイトル | テーマ | 中心の表現（core） | フォニックス | 会話シーン |
 |---|---|---|---|---|---|
-| 121 | Good Morning, World! | じかんに あわせた あいさつ | Good morning. | -st（nest, best, fast, list） | じかんの塔の まえの あさ |
+| 121 | Good Morning, World! | じかんに あわせた あいさつ | Good morning. | -st（nest, best, fast, list） | じかんのとうの まえの あさ |
 | 122 | Hello Around the World | せかいの こんにちは | Hello, world! | -nd（hand, sand, pond, bend） | ビリモの 大きな ちきゅうぎ |
 | 123 | What's for Breakfast? | せかいの あさごはん | I like toast. | -mp（camp, jump, lamp, bump） | とうの キッチンで せかいの あさごはん |
 | 124 | See You Later! | せかいの さようなら | See you later. | -st -nd -mp くらべ | とうの もんで みおくり |
@@ -397,7 +397,7 @@
 | 147 | My Afternoon | まとめ（ごご） | Good afternoon. Let's play soccer. | 語頭＋語末ブレンド（print, drift, flask, plant） | リコの ごご、こうえんで |
 | 148 | My Week | まとめ（1しゅうかん） | I like Saturdays. | -s と -ing（stamps, gifts, jumping, swimming） | キコの 1しゅうかん はっぴょう |
 | 149 | Ready for School! | まとめ（がっこうの じゅんび） | I have a pencil and a ruler. | -nd -lk -lp -ing ふりかえり | げつようびの あさの じゅんび |
-| 150 | World 5 Grand Review | ワールド総まとめ（スピードTPR） | It's Sunday. Let's play tag! | ブレンド・-s・-ing・2音節 総まとめ | じかんの塔の てっぺんで「わたしの 1しゅうかん」はっぴょうかい |
+| 150 | World 5 Grand Review | ワールド総まとめ（スピードTPR） | It's Sunday. Let's play tag! | ブレンド・-s・-ing・2音節 総まとめ | じかんのとうの てっぺんで「わたしの 1しゅうかん」はっぴょうかい |
 
 ## 6-6. ワールド6 のレッスン詳細（content/curriculum/lessons.json に実装済み）
 
@@ -408,7 +408,7 @@
 
 | L | タイトル | テーマ | 中心の表現（core） | フォニックス | 会話シーン |
 |---|---|---|---|---|---|
-| 151 | Small Letters a to m | こもじ a〜m | What's this letter? | a_e（cake, game, name, gate） | まなびの城の もじの もん |
+| 151 | Small Letters a to m | こもじ a〜m | What's this letter? | a_e（cake, game, name, gate） | まなびのしろの もじの もん |
 | 152 | Small Letters n to z | こもじ n〜z・にている もじ | Is this p or q? | a_e（make, lake, tape, cape） | 城の ろうかの もじパズル |
 | 153 | Look at the Sign! | まちの かんばん | Look at the sign. | a_e（plane, snake, skate, grape） | 城下町で かんばんを よむ |
 | 154 | Letters Around Town | まちの ばしょと こもじ | I see a small k. | a_e（shape, shade, wave, same） | 城下町の ちずで こもじ さがし |
@@ -437,7 +437,7 @@
 | 177 | My School Day | がっこうの 1日 | I go to the library after lunch. | ダイグラフ＋マジック e（shape, white, those, chase） | がっこうの 1日の おしゃべり |
 | 178 | Small Letter Quiz Show | こもじ クイズ | It's a small g. | マジック e＋s（cakes, bikes, bones, cubes） | 城の ホールで クイズショー |
 | 179 | Let's Practice Together! | はっぴょうの れんしゅう | Let's practice together. | 2音節＋マジック e（cupcake, sunshine, bedtime, trombone） | 城の ステージで リハーサル |
-| 180 | World 6 Grand Review | ワールド総まとめ（スピードTPR） | Welcome to my favorite place! | マジック e 総まとめ（cake, kite, rope, cute, these） | まなびの城の 大ひろまで 小4 はっぴょうかい |
+| 180 | World 6 Grand Review | ワールド総まとめ（スピードTPR） | Welcome to my favorite place! | マジック e 総まとめ（cake, kite, rope, cute, these） | まなびのしろの 大ひろまで 小4 はっぴょうかい |
 
 ## 6-7. ワールド7 のレッスン詳細（content/curriculum/lessons.json に実装済み）
 
@@ -449,7 +449,7 @@
 
 | L | タイトル | テーマ | 中心の表現（core） | フォニックス | 会話シーン |
 |---|---|---|---|---|---|
-| 181 | Hello, New Friends! | なまえを いう | My name is Haru. | ai（rain, mail, tail, paint） | ひかりの島の あたらしい クラスの はじめての 日 |
+| 181 | Hello, New Friends! | なまえを いう | My name is Haru. | ai（rain, mail, tail, paint） | ひかりのしまの あたらしい クラスの はじめての 日 |
 | 182 | How Do You Spell It? | なまえの つづり | How do you spell it? | ai（train, snail, nail, wait） | クラスで なまえカードづくり |
 | 183 | I Like Soccer | すきな もの | I like soccer. | ay（day, play, say, May） | がっこうの テラスで すきな もの トーク |
 | 184 | Class Likes Survey | すきな ものを たずねる | What animal do you like? | ay（gray, stay, tray, clay） | 島の クラスで すきな もの しらべ |
@@ -469,16 +469,16 @@
 | 198 | She Can Play the Piano | She can ～. | She can play the piano. | oa（goal, toad, roast, loaf） | 島の おんがくホールで リコを しょうかい |
 | 199 | She Is Good at Cooking | とくいな こと | She is good at cooking. | oa（oak, foam, cloak, throat） | 島の キッチンで とくいな こと トーク |
 | 200 | This Is My Friend | ともだち しょうかい | This is Kiko. She can dance well. | oa ea ふりかえり（boat, beach, goat, team） | はまべの ステージで ともだち しょうかいショー |
-| 201 | Jobs in Town | しごとの なまえ | He is a doctor. | ow（snow, grow, slow, show） | ひかりの島の まちを おさんぽ |
+| 201 | Jobs in Town | しごとの なまえ | He is a doctor. | ow（snow, grow, slow, show） | ひかりのしまの まちを おさんぽ |
 | 202 | She Is a Baker | しごとと できること | She is a baker. | ow（low, row, blow, glow） | 島の パンやさんを たずねる |
 | 203 | She Works at a Hospital | はたらく ばしょ | She works at a hospital. | ow（window, yellow, pillow, shadow） | だれが どこで はたらくかの まちの ちずづくり |
 | 204 | Who Is This? | ヒントクイズ | Who is this? | ow（bowl, grown, throw, below） | まちの ひろばで しごと クイズショー |
 | 205 | Town Interview | まちの ひと インタビュー | She is a vet. She works at an animal hospital. | oa ow ふりかえり（boat, snow, coat, grow） | クラスしんぶんの ために インタビューごっこ（エマ先生が じゅうい やく） |
 | 206 | My Self-Introduction | じこしょうかい スピーチを つくる | My name is Riko. My birthday is June 2nd. | ai ay ee ふりかえり（train, play, tree, sheep） | きょうしつで じこしょうかい スピーチづくり |
 | 207 | My Week at School | じかんわりと すきな きょうか | My favorite subject is art. I have art on Tuesday. | ea oa ふりかえり（read, toast, teach, coach） | 島の フェリーで がっこうの 1しゅうかんトーク |
-| 208 | Island Quiz Show | he / she クイズ | She is a vet. She can help animals. | ai ee oa ow ふりかえり（mail, queen, goat, yellow） | ひかりの島 クイズショー |
+| 208 | Island Quiz Show | he / she クイズ | She is a vet. She can help animals. | ai ee oa ow ふりかえり（mail, queen, goat, yellow） | ひかりのしま クイズショー |
 | 209 | Speech Rehearsal | はっぴょうの れんしゅう | Let's practice our speeches. | ai ay ee ea ow ふりかえり（railway, seaweed, mailbox, snowman） | とうだいの ステージで リハーサル |
-| 210 | World 7 Grand Review | 小5前半 はっぴょうかい（ワールド7 ぜんぶ） | Hello! My name is Haru. My birthday is May 5th. | 母音チーム総まとめ（rain, play, tree, sea, boat, snow） | ひかりの島の とうだいで 小5前半 はっぴょうかい |
+| 210 | World 7 Grand Review | 小5前半 はっぴょうかい（ワールド7 ぜんぶ） | Hello! My name is Haru. My birthday is May 5th. | 母音チーム総まとめ（rain, play, tree, sea, boat, snow） | ひかりのしまの とうだいで 小5前半 はっぴょうかい |
 
 ## 6-8. ワールド8 のレッスン詳細（content/curriculum/lessons.json に実装済み）
 
@@ -491,14 +491,14 @@
 
 | L | タイトル | テーマ | 中心の表現（core） | フォニックス | 会話シーン |
 |---|---|---|---|---|---|
-| 211 | Where Is the Station? | ばしょを たずねる | Where is the station? | oo（moon, zoo, food, pool） | たびだちの道で みちに まよった たびびと（エマ先生が たびびと やく） |
-| 212 | At the Crossroads | すすむ ほうこう | Go straight. | oo（spoon, room, boot, cool） | たびだちの道の こうさてんで みちあんない |
-| 213 | It's on Your Right | ばしょを つたえる | It's on your right. | oo（book, look, cook, good） | たびだちの道の まちで ほんやを さがす |
+| 211 | Where Is the Station? | ばしょを たずねる | Where is the station? | oo（moon, zoo, food, pool） | たびだちのみちで みちに まよった たびびと（エマ先生が たびびと やく） |
+| 212 | At the Crossroads | すすむ ほうこう | Go straight. | oo（spoon, room, boot, cool） | たびだちのみちの こうさてんで みちあんない |
+| 213 | It's on Your Right | ばしょを つたえる | It's on your right. | oo（book, look, cook, good） | たびだちのみちの まちで ほんやを さがす |
 | 214 | Next to the Park | となり・あいだ・まえ | It's next to the park. | oo（foot, wood, hook, wool） | こうえんの となりの カフェを さがす |
 | 215 | Help the Traveler | たびびとを たすけよう（まとめ） | Go straight and turn left. | oo ふりかえり（moon, book, food, foot） | たびびとを どうぶつえんまで あんない |
-| 216 | What Would You Like? | ていねいに たずねる | What would you like? | ou（out, house, mouse, cloud） | たびだちの道の レストランで はじめての ちゅうもん |
+| 216 | What Would You Like? | ていねいに たずねる | What would you like? | ou（out, house, mouse, cloud） | たびだちのみちの レストランで はじめての ちゅうもん |
 | 217 | I'd Like Spaghetti | たべものと のみもの | I'd like spaghetti, please. | ou（mouth, round, found, sound） | レストランで ランチと のみものを ちゅうもん |
-| 218 | How Much Is It? | いくら？ | How much is it? | ou（count, loud, shout, south） | たびだちの道の やたいで ねだんを たずねる |
+| 218 | How Much Is It? | いくら？ | How much is it? | ou（count, loud, shout, south） | たびだちのみちの やたいで ねだんを たずねる |
 | 219 | Here You Are | わたす・うけとる | Here you are. | ou（ground, proud, couch, pouch） | レストランの レジで おかいけい |
 | 220 | Restaurant Role-Play | レストランごっこ（まとめ） | I'd like curry and rice, please. | ou oo ふりかえり（house, cloud, moon, book） | レストランごっこ（てんいんさんと おきゃくさん） |
 | 221 | In Japan, We Have Sushi | にほんに ある もの | In Japan, we have sushi. | ow（cow, now, how, wow） | エマ先生の めいっこ（かいがいの ともだち）と オンラインで にほん しょうかい |
@@ -506,21 +506,21 @@
 | 223 | Festivals in Japan | ぎょうじと まつり | You can enjoy fireworks. | ow（owl, clown, flower, tower） | かいがいの ともだちに にほんの おまつりを しょうかい |
 | 224 | It's Delicious | たべものの ようす | It's delicious. | ow（crowd, growl, howl, power） | まちの ひろばの にほんの たべもの フェア |
 | 225 | Welcome to Japan! | にほん しょうかいガイド（まとめ） | Welcome to Japan! You can eat sushi. | ou ow ふりかえり（out, owl, house, town） | かいがいの ともだちに オンラインで にほん ツアー |
-| 226 | Who Is Your Hero? | ヒーローを たずねる | Who is your hero? | oi（coin, oil, boil, point） | たびだちの道の キャンプで ヒーロー トーク |
+| 226 | Who Is Your Hero? | ヒーローを たずねる | Who is your hero? | oi（coin, oil, boil, point） | たびだちのみちの キャンプで ヒーロー トーク |
 | 227 | She Is Brave | しごとと せいかく | She is brave. | oi（soil, join, noise, voice） | ヒーローの ポスターを かく |
 | 228 | He Is Good at Soccer | できる ことと とくいな こと | He is good at soccer. | oy（boy, toy, joy, enjoy） | グラウンドで ヒーローの とくいな こと トーク |
 | 229 | He Helps People | ヒーローの わけ | He helps people. | oy（soy, oyster, cowboy, annoy） | どうして ヒーローなのか はなしあう |
 | 230 | This Is My Hero | ヒーロー しょうかい（まとめ） | This is my hero. | oi oy ふりかえり（coin, boy, point, toy） | ヒーロー しょうかい ポスターの はっぴょう |
-| 231 | Our Town | まちに ある もの | We have a park in our town. | igh（high, night, light, right） | たびだちの道の まちの ガイドブックづくり |
+| 231 | Our Town | まちに ある もの | We have a park in our town. | igh（high, night, light, right） | たびだちのみちの まちの ガイドブックづくり |
 | 232 | We Don't Have a Zoo | ない もの | We don't have a zoo. | igh（bright, flight, sight, tight） | まちに ない ものを かぞえる |
 | 233 | I Want a Pool in Our Town | ほしい もの | I want a pool in our town. | ie（pie, tie, lie, fries） | ゆめの まちの アイデア かいぎ |
 | 234 | Our Town Is Nice | まちの よさ | Our town is nice. | ie（skies, flies, spies, cries） | まちの いいところを ガイドブックに かく |
 | 235 | Town Guidebook | まちの ガイドブック（まとめ） | We have a big park. You can play soccer there. | igh ie ふりかえり（night, pie, light, tie） | まちの ガイドブックを かんせい させる |
 | 236 | My Hero Speech | ヒーロー しょうかい スピーチを つくる | My hero is Ms. Emma. She is kind. | oo ou ふりかえり（spoon, foot, mouth, round） | きょうしつで ヒーロー スピーチづくり |
 | 237 | Treasure Hunt | みちあんない ゲーム | Turn right at the second corner. | ow oi oy ふりかえり（brown, join, toy, crowd） | みちあんないで たからさがし ゲーム |
-| 238 | Road Cafe Quiz Show | ちゅうもんと にほん しょうかい クイズショー | In Japan, we have ramen. It's delicious. | igh ie oo ふりかえり（bright, fries, school, wood） | たびだちの道の カフェで クイズショー |
+| 238 | Road Cafe Quiz Show | ちゅうもんと にほん しょうかい クイズショー | In Japan, we have ramen. It's delicious. | igh ie oo ふりかえり（bright, fries, school, wood） | たびだちのみちの カフェで クイズショー |
 | 239 | Hero Speech Rehearsal | 小5 はっぴょうかいの リハーサル | Please listen to my speech. | oo ou ow oy igh ふりかえり（moonlight, playground, cowboy, cookbook） | やがいステージで はっぴょうかいの リハーサル |
-| 240 | World 8 Grand Review | 小5 はっぴょうかい（ワールド8 ぜんぶ） | This is my hero. He is brave and kind. | 母音チーム総まとめ（moon, house, cow, coin, boy, night, pie） | たびだちの道の ゴールで 小5 はっぴょうかい |
+| 240 | World 8 Grand Review | 小5 はっぴょうかい（ワールド8 ぜんぶ） | This is my hero. He is brave and kind. | 母音チーム総まとめ（moon, house, cow, coin, boy, night, pie） | たびだちのみちの ゴールで 小5 はっぴょうかい |
 
 ## 6-9. ワールド9 のレッスン詳細（content/curriculum/lessons.json に実装済み）
 
@@ -534,7 +534,7 @@
 
 | L | タイトル | テーマ | 中心の表現（core） | フォニックス | 会話シーン |
 |---|---|---|---|---|---|
-| 241 | This Is Me! | とくいな こと | I'm good at drawing. | ar（car, star, park, farm） | そらの大陸の はじめての 日。じこしょうかいカードづくり |
+| 241 | This Is Me! | とくいな こと | I'm good at drawing. | ar（car, star, park, farm） | そらのたいりくの はじめての 日。じこしょうかいカードづくり |
 | 242 | My Favorite Things | おきにいり | My favorite food is curry. | ar（art, card, jar, yard） | そらの にわで おきにいりを はなす |
 | 243 | Please Call Me Haru | よびかたと たんじょうび | Please call me Haru. | ar（shark, smart, start, dark） | くもの みなとで なふだを つくる |
 | 244 | What's Your Favorite Animal? | おきにいりを たずねる | What's your favorite animal? | ar（garden, market, party, carpet） | そらの いちばで おきにいり クイズ |
@@ -547,23 +547,23 @@
 | 251 | Where Do You Want to Go? | いきたい くに | Where do you want to go? | er（her, fern, herd, perch） | そらの くうこうで せかいちずを みる |
 | 252 | I Want to See the Pyramids | その くにで したい こと | I want to see the pyramids. | ir（bird, girl, shirt, first） | くうこうの カフェで ゆめの たびの はなし |
 | 253 | You Can Eat Pizza in Italy | その くにで できる こと | You can eat pizza in Italy. | ur（turn, nurse, purple, hurt） | そらの としょかんで りょこうポスターづくり |
-| 254 | It's a Beautiful Country | くにの ようす | It's a beautiful country. | er ir ur（her, sir, fur, burst） | そらの大陸の りょこう クイズ |
+| 254 | It's a Beautiful Country | くにの ようす | It's a beautiful country. | er ir ur（her, sir, fur, burst） | そらのたいりくの りょこう クイズ |
 | 255 | Travel Agency Role-Play | りょこうがいしゃごっこ（まとめ） | Let's go to Italy. You can eat pizza. | er ir ur ふりかえり（fern, girl, turn, birthday） | そらの くうこうで りょこうがいしゃごっこ |
 | 256 | I Went to the Sea | いった ところ | I went to the sea. | air（hair, chair, fair, pair） | なつやすみ あけ、そらの はまべで おもいで トーク |
 | 257 | It Was Fun | かんそう | It was fun. | air（stairs, airport, fairy, haircut） | そらの くうこうで なつやすみの しゃしんを みせあう |
-| 258 | How Was Your Summer? | たずねる・こたえる | How was your summer? | ear（ear, hear, near, year） | そらの大陸で 2がっきの はじまり |
+| 258 | How Was Your Summer? | たずねる・こたえる | How was your summer? | ear（ear, hear, near, year） | そらのたいりくで 2がっきの はじまり |
 | 259 | I Went There with My Family | だれと・なにで いったか | I went to Okinawa with my family. | ear（clear, dear, beard, gear） | そらの でんしゃで なつやすみの はなし |
 | 260 | Summer Talk | なつやすみ トーク（まとめ） | I went to the sea. It was fun. | air ear ふりかえり（hair, ear, chair, year） | そらの ステージで なつやすみ トークショー |
 | 261 | I Saw a Rainbow | みた もの | I saw a rainbow. | ar or ふりかえり（farm, horn, harp, cork） | そらの きょうしつで えにっきを かく |
 | 262 | I Ate Shaved Ice | たべた もの | I ate shaved ice. | er ir ur ふりかえり（herd, third, church, curl） | そらの やたいで なつの たべもの おもいで |
 | 263 | I Enjoyed Swimming | たのしんだ こと | I enjoyed swimming. | air ear ふりかえり（fair, near, stair, fear） | ペアで えにっきの れんしゅう |
-| 264 | What Did You Do on Sunday? | しゅうまつの できごと | What did you do on Sunday? | ar ur ふりかえり（far, fur, barn, burn） | そらの大陸の げつようびの あさの おしゃべり |
+| 264 | What Did You Do on Sunday? | しゅうまつの できごと | What did you do on Sunday? | ar ur ふりかえり（far, fur, barn, burn） | そらのたいりくの げつようびの あさの おしゃべり |
 | 265 | My Picture Diary | えにっきの はっぴょう（まとめ） | I went to the zoo. I saw a baby panda. | or ar ふりかえり（cord, card, form, farm） | そらの きょうしつで えにっきの はっぴょう |
 | 266 | My Memory Speech | おもいで スピーチづくり | Let me tell you about my summer. | ar or ur ir ふりかえり（starfish, shortcut, sunburn, thirsty） | そらの としょかんで おもいで スピーチづくり |
-| 267 | Sky Memory Quiz Show | ともだちの おもいで クイズ | Haru went to Okinawa. | er air ear ふりかえり（summer, hairbrush, nearby, sister） | そらの大陸の おもいで クイズショー |
+| 267 | Sky Memory Quiz Show | ともだちの おもいで クイズ | Haru went to Okinawa. | er air ear ふりかえり（summer, hairbrush, nearby, sister） | そらのたいりくの おもいで クイズショー |
 | 268 | Speech Practice | はっぴょうの れんしゅう | Speak loudly and slowly. | ar or er ir ur ふりかえり（car, fork, her, bird, nurse） | そらの ステージで スピーチの リハーサル |
-| 269 | Sky Continent Review | じこしょうかいと いきたい くに | I'm good at drawing. I want to go to France. | air ear ar or ふりかえり（chair, year, park, horse） | そらの大陸 ふりかえり さんぽ |
-| 270 | World 9 Grand Review | 小6前半 はっぴょうかい（ワールド9 ぜんぶ） | I went to the sea with my family. It was fun. | ar or er ir ur air ear ふりかえり（star, corn, fern, girl, turn, hair, ear） | そらの大陸の てっぺんで 小6前半 はっぴょうかい |
+| 269 | Sky Continent Review | じこしょうかいと いきたい くに | I'm good at drawing. I want to go to France. | air ear ar or ふりかえり（chair, year, park, horse） | そらのたいりく ふりかえり さんぽ |
+| 270 | World 9 Grand Review | 小6前半 はっぴょうかい（ワールド9 ぜんぶ） | I went to the sea with my family. It was fun. | ar or er ir ur air ear ふりかえり（star, corn, fern, girl, turn, hair, ear） | そらのたいりくの てっぺんで 小6前半 はっぴょうかい |
 
 ## 6-10. ワールド10 のレッスン詳細（content/curriculum/lessons.json に実装済み）
 
@@ -581,7 +581,7 @@
 
 | L | タイトル | テーマ | 中心の表現（core） | フォニックス | 会話シーン |
 |---|---|---|---|---|---|
-| 271 | Where Do Sea Turtles Live? | すんでいる ところ | Where do sea turtles live? | soft c（ice, city, rice, pencil） | いのちの海の すいぞくかんの はじめての 日 |
+| 271 | Where Do Sea Turtles Live? | すんでいる ところ | Where do sea turtles live? | soft c（ice, city, rice, pencil） | いのちのうみの すいぞくかんの はじめての 日 |
 | 272 | Animals and Their Homes | いろいろな すみか | Penguins live in cold places. | soft c（face, dance, juice, place） | すいぞくかんで いきものの すみかマップづくり |
 | 273 | What Do Whales Eat? | いきものの たべもの | Whales eat small fish. | soft c（mice, space, slice, race） | すいぞくかんの えさの じかん |
 | 274 | Animals in Danger | いきものを まもる | Sea turtles are in danger. | soft c（fancy, cent, cell, prince） | あぶない めに あっている うみの いきものの ポスター |
@@ -609,8 +609,8 @@
 | 296 | My Proposal Speech | ていあん スピーチづくり | Let's save the sea turtles. | c g ふりかえり（ice, giant, juice, huge） | しまの としょかんで スピーチづくり |
 | 297 | Earth Quiz Show | ちきゅう クイズショー | Sea turtles live in warm seas. | -y -le ふりかえり（sunny, cry, puzzle, eagle） | しまの ステージで クイズショー |
 | 298 | Proposal Speech Rehearsal | スピーチの れんしゅう | Thank you for listening. | aw au ew ふりかえり（draw, autumn, flew, lawn） | すなはまの ステージで リハーサル |
-| 299 | Ocean of Life Review | いきもの・せかい・おすすめ | In Japan, people eat fish. Let's keep the sea clean. | c g -y -le ふりかえり（rice, gem, baby, bubble） | いのちの海の しま ふりかえり さんぽ |
-| 300 | World 10 Grand Review | 小6中盤 はっぴょうかい（ワールド10 ぜんぶ） | We can save the sea. Let's start today! | 総まとめ（ice, giant, happy, apple, draw, sauce, new） | いのちの海の ステージで 小6中盤 はっぴょうかい |
+| 299 | Ocean of Life Review | いきもの・せかい・おすすめ | In Japan, people eat fish. Let's keep the sea clean. | c g -y -le ふりかえり（rice, gem, baby, bubble） | いのちのうみの しま ふりかえり さんぽ |
+| 300 | World 10 Grand Review | 小6中盤 はっぴょうかい（ワールド10 ぜんぶ） | We can save the sea. Let's start today! | 総まとめ（ice, giant, happy, apple, draw, sauce, new） | いのちのうみの ステージで 小6中盤 はっぴょうかい |
 
 ## 6-11. ワールド11 のレッスン詳細（content/curriculum/lessons.json に実装済み）
 
@@ -627,7 +627,7 @@
 
 | L | タイトル | テーマ | 中心の表現（core） | フォニックス | 会話シーン |
 |---|---|---|---|---|---|
-| 301 | What's Your Best Memory? | おもいでを たずねる | What's your best memory? | -ed ト（jumped, walked, cooked, helped） | ゆめの都の はじめての 日。そつぎょうアルバムづくり |
+| 301 | What's Your Best Memory? | おもいでを たずねる | What's your best memory? | -ed ト（jumped, walked, cooked, helped） | ゆめのみやこの はじめての 日。そつぎょうアルバムづくり |
 | 302 | My Best Memory Is Sports Day | たのしかった こと | My best memory is sports day. | -ed ド（played, cleaned, opened, called） | アルバムに いれる うんどうかいの しゃしんを えらぶ |
 | 303 | We Visited Kyoto | した ことを くわしく | We visited Kyoto. | -ed イド（wanted, painted, visited, started） | しゅうがくりょこうの しゃしんに ひとことを かく |
 | 304 | My Album Page | しゃしんと ひとこと | This is me at the music festival. | -ed まざる（washed, smiled, needed, danced） | としょかんで アルバムの ページづくり |
@@ -655,8 +655,8 @@
 | 326 | My Dream Speech | ゆめの スピーチづくり | My dream is to be a teacher. | -ed -er ふりかえり（walked, cleaned, started, singer） | としょかんで ゆめの スピーチづくり |
 | 327 | Dream Quiz Show | ともだちの ゆめ クイズ | She wants to be a singer. | -er -est ふりかえり（writer, runner, longest, nicest） | ステージで ゆめ クイズショー |
 | 328 | Dream Speech Rehearsal | スピーチの れんしゅう | Let me tell you about my dream. | サイトワード ふりかえり（was, there, would, because） | ステージで スピーチの リハーサル |
-| 329 | City of Dreams Review | おもいで・ゆめ・ぶかつ・ありがとう | My best memory is sports day. I want to be a teacher. | -ed -er -est ふりかえり（helped, opened, dancer, biggest） | ゆめの都 ふりかえり さんぽ |
-| 330 | World 11 Grand Review | 小6 はっぴょうかい（ワールド11 ぜんぶ） | My dream is to be a singer. Thank you for listening. | 総まとめ（jumped, played, wanted, teacher, tallest, was, because） | ゆめの都の ステージで 小6 はっぴょうかい |
+| 329 | City of Dreams Review | おもいで・ゆめ・ぶかつ・ありがとう | My best memory is sports day. I want to be a teacher. | -ed -er -est ふりかえり（helped, opened, dancer, biggest） | ゆめのみやこ ふりかえり さんぽ |
+| 330 | World 11 Grand Review | 小6 はっぴょうかい（ワールド11 ぜんぶ） | My dream is to be a singer. Thank you for listening. | 総まとめ（jumped, played, wanted, teacher, tallest, was, because） | ゆめのみやこの ステージで 小6 はっぴょうかい |
 
 ## 6-12. ワールド12 のレッスン詳細（content/curriculum/lessons.json に実装済み）
 
@@ -703,7 +703,7 @@
 | 357 | I Can Speak English! | できること・したいこと | I can speak English. | ふりかえり（cake, rain, tree, moon） | パーティーで ねがいごと |
 | 358 | Memories of the Year | 1ねんの おもいで | My best memory is camp. | ふりかえり（star, corn, summer, hair） | アルバムで おもいでトーク |
 | 359 | Grand Finale Review | しつもんと こたえ | What did you learn this year? | ふりかえり（helped, singer, biggest, city, happy） | パーティーの しつもんゲーム |
-| 360 | World 12 Grand Finale | えいごの王国の グランドフィナーレ（360レッスン ぜんぶ） | Thank you for a wonderful year. | 総まとめ（because, who, rain, green, park, played, basketball） | グランドフィナーレ・パーティー |
+| 360 | World 12 Grand Finale | えいごのおうこくの グランドフィナーレ（360レッスン ぜんぶ） | Thank you for a wonderful year. | 総まとめ（because, who, rain, green, park, played, basketball） | グランドフィナーレ・パーティー |
 
 ## 7. データの書き方（新しいワールドを作るとき）
 - `content/curriculum/lessons.json` に追記。型は `src/lib/domain/types.ts` の `LessonDef`。

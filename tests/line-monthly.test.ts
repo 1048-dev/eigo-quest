@@ -133,7 +133,7 @@ describe("月間レポートの中身", () => {
     const r = R.buildMonthlyReport({ child, month: "2026-11", completedLessons: done, attempts: [], mastery: mastery(), now: NOW });
     expect(r.nextLessonNo).toBe(31);
     expect(r.world).toBe(2); // ワールド1を終えた → ワールド2のワークブック
-    expect(r.worldNameJa).toBe("ことばの町");
+    expect(r.worldNameJa).toBe("ことばのまち");
     expect(r.nextTopics.length).toBeGreaterThan(0);
     expect(r.nextTopics.length).toBeLessThanOrEqual(6);
     expect(r.nextTopics[0]!.lessonNo).toBe(31);
@@ -337,7 +337,7 @@ describe("push（LINE へ送る）", () => {
   });
 
   it("Flex: 6人でもカルーセル・代替テキストは400文字まで", () => {
-    const summary = (n: number) => ({ childName: `子ども${n}`.repeat(20), month: "2026-11", monthLabelJa: "2026年11月", lessonsThisMonth: 1, studyDaysThisMonth: 1, testsPassedThisMonth: 0, streakDays: 1, longestStreak: 1, overall: 10, lessonsDone: 1, totalLessons: 360, world: 1, worldNameJa: "はじまりの森" });
+    const summary = (n: number) => ({ childName: `子ども${n}`.repeat(20), month: "2026-11", monthLabelJa: "2026年11月", lessonsThisMonth: 1, studyDaysThisMonth: 1, testsPassedThisMonth: 0, streakDays: 1, longestStreak: 1, overall: 10, lessonsDone: 1, totalLessons: 360, world: 1, worldNameJa: "はじまりのもり" });
     const m = M.buildMonthlyFlexMessage([1, 2, 3, 4, 5, 6].map((n) => ({ summary: summary(n), url: `${BASE}/d/x${n}` })));
     expect(m.contents.type).toBe("carousel");
     expect((m.contents as { contents: unknown[] }).contents).toHaveLength(6);

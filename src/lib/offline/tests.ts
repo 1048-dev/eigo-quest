@@ -79,7 +79,7 @@ function grade(q: Question, value: string, strictness: "lenient" | "school") {
   if (q.type === "speak") {
     const s = Number(value);
     const correct = Number.isFinite(s) && s >= 0.7;
-    return { questionId: q.id, correct, verdict: undefined, feedbackJa: correct ? "いい発音！" : "もう一回まねしてみよう！", explanationJa: correct ? undefined : q.explanationJa, correctAnswer: undefined };
+    return { questionId: q.id, correct, verdict: undefined, feedbackJa: correct ? "いい はつおん！" : "もういちど まねして みよう！", explanationJa: correct ? undefined : q.explanationJa, correctAnswer: undefined };
   }
   const correct = value === q.answer;
   const right = q.choices?.find((c) => c.id === q.answer)?.label ?? q.answer;

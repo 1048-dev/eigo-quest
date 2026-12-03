@@ -11,7 +11,7 @@
       "titleJa": "ABCの うた",
       "school": {
         "grade": "小3",
-        "topic": "アルファベット 大文字（A〜M）",
+        "topic": "アルファベット おおもじ（A〜M）",
         "grammar": "Let's sing the ABC song. / What letter is this? ― It's A.",
         "expressions": [
           {
@@ -29,7 +29,7 @@
           }
         ],
         "testPoints": [
-          "A〜M の 大文字を みて いえる",
+          "A〜M の おおもじを みて いえる",
           "What letter is this? と きかれて It's ～. で こたえられる"
         ]
       },
@@ -94,19 +94,19 @@
         },
         {
           "en": "capital letter",
-          "ja": "おおもじ（大文字）",
+          "ja": "おおもじ（おおもじ）",
           "emoji": "🅰️"
         }
       ],
       "teacherScript": "Hello! ワールド4 なぞなぞ山へ ようこそ！きょうは アルファベットの 大文字。ABCの うたを うたいながら A から M まで みてみよう。「What letter is this?」と きかれたら「It's A.」だよ。",
       "conversation": {
         "scene": "A big stone gate with letters at the foot of Riddle Mountain",
-        "sceneJa": "なぞなぞ山の ふもと、もじが ほってある いしの もん",
+        "sceneJa": "なぞなぞやまの ふもと、もじが ほってある いしの もん",
         "lines": [
           {
             "speaker": "Birimo",
             "en": "Welcome to Riddle Mountain! Look at the gate!",
-            "ja": "なぞなぞ山へ ようこそ！もんを みて！"
+            "ja": "なぞなぞやまへ ようこそ！もんを みて！"
           },
           {
             "speaker": "Riko",
@@ -140,7 +140,7 @@
       },
       "recap": {
         "highlightsJa": [
-          "ABCの うたで A〜M の 大文字を みたね",
+          "ABCの うたで A〜M の おおもじを みたね",
           "What letter is this? ― It's A. で こたえられたよ",
           "stop, step！ st を つなげて よめたよ"
         ]
@@ -152,11 +152,11 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Hello, everyone! Welcome to Riddle Mountain! ワールド4 なぞなぞ山へ ようこそ！ おおきな いしの もんが あるよ。よく みると、もじが ほってある！",
-            "subtitleJa": "みんな、こんにちは！ ワールド4 なぞなぞ山へ ようこそ！ おおきな いしの もん。よく みると もじが ほってあるよ。",
+            "subtitleJa": "みんな、こんにちは！ ワールド4 なぞなぞやまへ ようこそ！ おおきな いしの もん。よく みると もじが ほってあるよ。",
             "subtitleEn": "Hello, everyone! Welcome to Riddle Mountain!",
             "gesture": "wave",
             "slide": {
-              "title": "なぞなぞ山へ ようこそ",
+              "title": "なぞなぞやまへ ようこそ",
               "items": [
                 "Welcome to Riddle Mountain! Look at the gate!"
               ],
@@ -503,7 +503,7 @@
       "titleJa": "もじカード ください！",
       "school": {
         "grade": "小3",
-        "topic": "アルファベット 大文字（N〜Z）・ほしい もじ",
+        "topic": "アルファベット おおもじ（N〜Z）・ほしい もじ",
         "grammar": "What do you want? ― N, please. / Here you are. ― Thank you.",
         "expressions": [
           {
@@ -521,7 +521,7 @@
           }
         ],
         "testPoints": [
-          "N〜Z の 大文字を みて いえる",
+          "N〜Z の おおもじを みて いえる",
           "What do you want? と きかれて ～, please. で こたえられる"
         ]
       },
@@ -632,7 +632,7 @@
       },
       "recap": {
         "highlightsJa": [
-          "N〜Z の 大文字を みたね",
+          "N〜Z の おおもじを みたね",
           "What do you want? ― N, please. で カードを もらえたよ",
           "spin, spot！ sp を よめたよ"
         ]
@@ -998,7 +998,7 @@
       "titleJa": "もじを さがそう！",
       "school": {
         "grade": "小3",
-        "topic": "まちの 大文字さがし",
+        "topic": "まちの おおもじさがし",
         "grammar": "I see a T. / Where is the S? ― Here!",
         "expressions": [
           {
@@ -1016,7 +1016,7 @@
           }
         ],
         "testPoints": [
-          "かんばんの 大文字を みつけて いえる",
+          "かんばんの おおもじを みつけて いえる",
           "I see a ～. で みつけた ものを いえる"
         ]
       },
@@ -1115,11 +1115,11 @@
           {
             "speaker": "Ms. Emma",
             "en": "Great job! You can read capital letters.",
-            "ja": "すごいね！大文字が よめるね。"
+            "ja": "すごいね！おおもじが よめるね。"
           }
         ],
         "aiTask": {
-          "goalJa": "まちの かんばんで みつけた 大文字を I see a ～. で いおう",
+          "goalJa": "まちの かんばんで みつけた おおもじを I see a ～. で いおう",
           "starterEn": "We're in town. Look at the signs! I see a B. What do you see?",
           "targetExpressions": [
             "I see a ～."
@@ -1128,7 +1128,7 @@
       },
       "recap": {
         "highlightsJa": [
-          "まちの かんばんで 大文字を みつけたね",
+          "まちの かんばんで おおもじを みつけたね",
           "I see a T. で みつけた もじを いえたよ",
           "snap, smell！ sn と sm を よめたよ"
         ]
@@ -2024,7 +2024,7 @@
         ],
         "testPoints": [
           "What do you want? ― ～, please. で カードを こうかんできる",
-          "A〜Z の 大文字を よめる"
+          "A〜Z の おおもじを よめる"
         ]
       },
       "tpr": [
@@ -4610,7 +4610,7 @@
       "teacherScript": "まとめは ありがとうカード！かたちを えらんで、カードを つくって、「This is for you. It's a thank-you card.」で わたそう。",
       "conversation": {
         "scene": "Giving a thank-you card to Ms. Emma at the mountain school",
-        "sceneJa": "やまの がっこうで エマ先生に ありがとうカード",
+        "sceneJa": "やまの がっこうで エマせんせいに ありがとうカード",
         "lines": [
           {
             "speaker": "Riko",
@@ -5163,7 +5163,7 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Hello, everyone! Welcome to Riddle Mountain! きょうから なぞなぞ山の たんけん だよ。くらい どうくつの なかに、ふしぎな はこが ひとつ。なにが はいってるのかな？ ドキドキ するね。",
-            "subtitleJa": "みんな、こんにちは！ なぞなぞ山へ ようこそ！ くらい どうくつに、ふしぎな はこが ひとつ。なにが はいってるかな？",
+            "subtitleJa": "みんな、こんにちは！ なぞなぞやまへ ようこそ！ くらい どうくつに、ふしぎな はこが ひとつ。なにが はいってるかな？",
             "subtitleEn": "Hello, everyone! Welcome to Riddle Mountain!",
             "gesture": "wave",
             "slide": {
@@ -6741,7 +6741,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Look at the shadow. What's this? エマ先生が クイズを だすよ。Is it a train? ハルくん、ざんねん。Good try! It's big. It's on the road. おおきくて、どうろに いるよ。",
-            "subtitleJa": "エマ先生「かげを みて。これ なあに？」 ハルくん「でんしゃ？」 エマ先生「おしい！ おおきいよ。どうろに いるよ。」",
+            "subtitleJa": "エマせんせい「かげを みて。これ なあに？」 ハルくん「でんしゃ？」 エマせんせい「おしい！ おおきいよ。どうろに いるよ。」",
             "subtitleEn": "Look at the shadow. What's this? / Is it a train? / Good try! It's big. It's on the road.",
             "gesture": "open_hands",
             "slide": {
@@ -6758,7 +6758,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "One more hint, please. リコちゃんが、もう ひとつ たのんだよ。Beep, beep! I know! It's a truck! キコちゃん、せいかい！",
-            "subtitleJa": "リコちゃん「もう 1つ ヒントを ください。」 エマ先生「ブッブー！」 キコちゃん「わかった！ トラックだ！」",
+            "subtitleJa": "リコちゃん「もう 1つ ヒントを ください。」 エマせんせい「ブッブー！」 キコちゃん「わかった！ トラックだ！」",
             "subtitleEn": "One more hint, please. / Beep, beep! / I know! It's a truck!",
             "gesture": "clap",
             "slide": {
@@ -7003,7 +7003,7 @@
       "titleJa": "ヒントクイズ たいかい",
       "school": {
         "grade": "小3",
-        "topic": "まとめ：ヒントクイズ大会",
+        "topic": "まとめ：ヒントクイズたいかい",
         "grammar": "What's this? ― Hint, please. / Is it a ～? ― That's right!",
         "expressions": [
           {
@@ -7098,12 +7098,12 @@
       "teacherScript": "ヒントクイズ大会！ボタンを おして こたえよう。「What's this?」「Hint, please.」「Is it a crab?」「That's right!」ぜんぶ つかってね。",
       "conversation": {
         "scene": "The Riddle Mountain hint quiz show on a stage",
-        "sceneJa": "なぞなぞ山の ヒントクイズ大会（ステージ）",
+        "sceneJa": "なぞなぞやまの ヒントクイズたいかい（ステージ）",
         "lines": [
           {
             "speaker": "Birimo",
             "en": "Welcome to the Quiz Show! What's this?",
-            "ja": "クイズ大会へ ようこそ！これ なあに？"
+            "ja": "クイズたいかいへ ようこそ！これ なあに？"
           },
           {
             "speaker": "Haru",
@@ -7127,7 +7127,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "クイズ大会！ Hint, please. で ヒントを もらい、Is it a ～? で こたえよう",
+          "goalJa": "クイズたいかい！ Hint, please. で ヒントを もらい、Is it a ～? で こたえよう",
           "starterEn": "Welcome to the Quiz Show! Here's a quiz. What's this?",
           "targetExpressions": [
             "Hint, please.",
@@ -7137,7 +7137,7 @@
       },
       "recap": {
         "highlightsJa": [
-          "ヒントクイズ大会で クイズを だしあったね",
+          "ヒントクイズたいかいで クイズを だしあったね",
           "What's this? Hint, please. Is it a crab? が つかえたよ",
           "br cr dr fr gr tr！ r の ブレンドを ぜんぶ よめたよ"
         ]
@@ -7149,7 +7149,7 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Boys and girls! Welcome to the big show! きょうは なぞなぞ山の ステージで、ヒントクイズ たいかい！ ライトが キラキラ。みんな、じゅんびは いいかな？",
-            "subtitleJa": "みんな！ おおきな ショーへ ようこそ！ きょうは なぞなぞ山の ステージで ヒントクイズ たいかい！ じゅんびは いい？",
+            "subtitleJa": "みんな！ おおきな ショーへ ようこそ！ きょうは なぞなぞやまの ステージで ヒントクイズ たいかい！ じゅんびは いい？",
             "subtitleEn": "Boys and girls! Welcome to the big show!",
             "gesture": "wave",
             "slide": {
@@ -7731,7 +7731,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Let's read a picture book. Turn the page. エマ先生が よみはじめるよ。Rustle, rustle... Who are you? くさむらで ガサガサ。リコちゃんが きいたよ。",
-            "subtitleJa": "エマ先生「えほんを よもう。ページを めくって。」 リコちゃん「ガサガサ… あなたは だれ？」",
+            "subtitleJa": "エマせんせい「えほんを よもう。ページを めくって。」 リコちゃん「ガサガサ… あなたは だれ？」",
             "subtitleEn": "Let's read a picture book. Turn the page. / Rustle, rustle... Who are you?",
             "gesture": "open_hands",
             "slide": {
@@ -8140,7 +8140,7 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Meow! Hi, everyone! It's me, Ms. Emma. ねこの おめんを つけてみたよ。にあう かな？ きょうは えほんコーナーで、おめんの あてっこ ゲームを するよ。",
-            "subtitleJa": "ニャー！ みんな、こんにちは！ エマ先生だよ。ねこの おめん、にあう？ きょうは えほんコーナーで おめんの あてっこ ゲーム！",
+            "subtitleJa": "ニャー！ みんな、こんにちは！ エマせんせいだよ。ねこの おめん、にあう？ きょうは えほんコーナーで おめんの あてっこ ゲーム！",
             "subtitleEn": "Meow! Hi, everyone! It's me, Ms. Emma.",
             "gesture": "wave",
             "slide": {
@@ -8250,7 +8250,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Squeak! Are you a mouse, Birimo? Yes, I am! Squeak, squeak! ビリモは ねずみ。さいごに エマ先生。Are you a cat, Haru? Yes, I am. Meow!",
-            "subtitleJa": "リコちゃん「チュー！ ビリモは ねずみ？」 ビリモ「うん、そうだよ！」 エマ先生「ハルは ねこ？」 ハルくん「うん、そうだよ。ニャー！」",
+            "subtitleJa": "リコちゃん「チュー！ ビリモは ねずみ？」 ビリモ「うん、そうだよ！」 エマせんせい「ハルは ねこ？」 ハルくん「うん、そうだよ。ニャー！」",
             "subtitleEn": "Squeak! Are you a mouse, Birimo? / Yes, I am! Squeak, squeak! / Are you a cat, Haru? / Yes, I am. Meow!",
             "gesture": "open_hands",
             "slide": {
@@ -8643,7 +8643,7 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Quack, quack! Guess who! ふふ、エマ先生 だよ。きょうは カーテンの うしろから、どうぶつの なきごえクイズ！ だれの こえか、よーく きいてね。",
-            "subtitleJa": "ガーガー！ だれでしょう？ ふふ、エマ先生だよ。きょうは カーテンの うしろから なきごえクイズ！ よく きいてね。",
+            "subtitleJa": "ガーガー！ だれでしょう？ ふふ、エマせんせいだよ。きょうは カーテンの うしろから なきごえクイズ！ よく きいてね。",
             "subtitleEn": "Quack, quack! Guess who!",
             "gesture": "wave",
             "slide": {
@@ -9095,7 +9095,7 @@
       "teacherScript": "きょうは えほんの よみきかせ。もりで どうぶつに あうたびに「Who are you?」。さいごは みんなで「Let's go together.」！",
       "conversation": {
         "scene": "Ms. Emma reads a story about a little mouse in the forest",
-        "sceneJa": "エマ先生の よみきかせ「ちいさな ねずみの もりの たび」",
+        "sceneJa": "エマせんせいの よみきかせ「ちいさな ねずみの もりの たび」",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -9240,7 +9240,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Here is a little mouse in the forest. I'm a mouse. Who are you? Hoo, hoo! I'm an owl. Come with me! ふくろうの ハルくんが、いっしょに おいでって さそったよ。",
-            "subtitleJa": "エマ先生「もりに ちいさな ねずみが いました。」 キコちゃん「ねずみだよ。あなたは だれ？」 ハルくん「ホーホー！ ふくろうだよ。いっしょに おいで！」",
+            "subtitleJa": "エマせんせい「もりに ちいさな ねずみが いました。」 キコちゃん「ねずみだよ。あなたは だれ？」 ハルくん「ホーホー！ ふくろうだよ。いっしょに おいで！」",
             "subtitleEn": "Here is a little mouse in the forest. / I'm a mouse. Who are you? / Hoo, hoo! I'm an owl. Come with me!",
             "gesture": "open_hands",
             "slide": {
@@ -9768,7 +9768,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Let's go together! The end! ビリモが さいごの セリフ。Wonderful play! Take a bow. エマ先生も おおきな はくしゅ！",
-            "subtitleJa": "ビリモ「いっしょに いこう！ おしまい！」 エマ先生「すてきな げき！ おじぎを して。」",
+            "subtitleJa": "ビリモ「いっしょに いこう！ おしまい！」 エマせんせい「すてきな げき！ おじぎを して。」",
             "subtitleEn": "Let's go together! The end! / Wonderful play! Take a bow.",
             "gesture": "clap",
             "slide": {
@@ -10110,7 +10110,7 @@
       "teacherScript": "どうぶつえんの ガイドに なろう！へびは「It's long.」、ビリモの しっぽは「It's short.」。ようすを いう ことばだよ。",
       "conversation": {
         "scene": "Walking around the Riddle Mountain Zoo",
-        "sceneJa": "なぞなぞ山どうぶつえんを さんぽ",
+        "sceneJa": "なぞなぞやまどうぶつえんを さんぽ",
         "lines": [
           {
             "speaker": "Kiko",
@@ -10161,11 +10161,11 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Hello, everyone! Welcome to the Riddle Mountain Zoo! みんな、こんにちは！ きょうは なぞなぞ山どうぶつえんを キコちゃんたちと おさんぽ するよ。どんな どうぶつに あえるかな？",
-            "subtitleJa": "みんな、こんにちは！ なぞなぞ山どうぶつえんへ ようこそ。きょうは キコちゃんたちと おさんぽ。どんな どうぶつに あえるかな？",
+            "subtitleJa": "みんな、こんにちは！ なぞなぞやまどうぶつえんへ ようこそ。きょうは キコちゃんたちと おさんぽ。どんな どうぶつに あえるかな？",
             "subtitleEn": "Hello, everyone! Welcome to the Riddle Mountain Zoo!",
             "gesture": "wave",
             "slide": {
-              "title": "なぞなぞ山どうぶつえん",
+              "title": "なぞなぞやまどうぶつえん",
               "items": [
                 "It's Long!"
               ],
@@ -11974,7 +11974,7 @@
         ],
         "testPoints": [
           "This is a ～. It's ～. It can ～. で どうぶつを しょうかいできる",
-          "語頭ブレンド（s- l- r- tw）の ことばを よめる"
+          "ごとうブレンド（s- l- r- tw）の ことばを よめる"
         ]
       },
       "tpr": [
@@ -12050,7 +12050,7 @@
       "teacherScript": "まとめは どうぶつえんガイド！「This is a swan. It's white. It can swim.」みたいに、なまえ・ようす・できる ことを つなげよう。",
       "conversation": {
         "scene": "The children guide Ms. Emma around the zoo",
-        "sceneJa": "子どもたちが エマ先生を どうぶつえんで あんない",
+        "sceneJa": "こどもたちが エマせんせいを どうぶつえんで あんない",
         "lines": [
           {
             "speaker": "Haru",
@@ -13541,7 +13541,7 @@
         "highlightsJa": [
           "はっぴょうの れんしゅうを したね",
           "You can do it! で ともだちを おうえん できたよ",
-          "drum-stick、hand-stand！ ブレンド入りの ながい ことばも よめたよ"
+          "drum-stick、hand-stand！ ブレンドいりの ながい ことばも よめたよ"
         ]
       },
       "teacher": {
@@ -14386,7 +14386,7 @@
       "titleJa": "ワールド4 そうふくしゅう",
       "school": {
         "grade": "小3",
-        "topic": "まとめ：小3 はっぴょうかい（ワールド4 ぜんぶ）",
+        "topic": "まとめ：3ねんせい はっぴょうかい（ワールド4 ぜんぶ）",
         "grammar": "I'm ～. I like ～. / What do you want? / This is for you. / What's this? / Who are you? / It's big.",
         "expressions": [
           {
@@ -14405,7 +14405,7 @@
         ],
         "testPoints": [
           "じこしょうかい・すきなもの・クイズ・どうぶつの ようすを つなげて いえる",
-          "語頭ブレンドと 2つに わけて よむ ことばを よめる"
+          "ごとうブレンドと 2つに わけて よむ ことばを よめる"
         ]
       },
       "tpr": [
@@ -14481,7 +14481,7 @@
       "teacherScript": "Congratulations! ワールド4 さいごの レッスン！まずは スピード TPR。そのあと 小3の はっぴょうかい。じこしょうかいと すきなものを いって、なぞなぞも だそう！あしたは ボスせんだよ。",
       "conversation": {
         "scene": "The Grade 3 presentation at the top of Riddle Mountain",
-        "sceneJa": "なぞなぞ山の ちょうじょうで 小3 はっぴょうかい",
+        "sceneJa": "なぞなぞやまの ちょうじょうで 3ねんせい はっぴょうかい",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -14533,11 +14533,11 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Welcome to the presentation! We made it to the top of Riddle Mountain! なぞなぞ山の ちょうじょうに ついたよ。きょうは ワールド4の そうふくしゅう、小3 はっぴょうかい！",
-            "subtitleJa": "はっぴょうかいへ ようこそ！ なぞなぞ山の ちょうじょうに ついたよ。きょうは ワールド4の そうふくしゅう、はっぴょうかい！",
+            "subtitleJa": "はっぴょうかいへ ようこそ！ なぞなぞやまの ちょうじょうに ついたよ。きょうは ワールド4の そうふくしゅう、はっぴょうかい！",
             "subtitleEn": "Welcome to the presentation! We made it to the top of Riddle Mountain!",
             "gesture": "wave",
             "slide": {
-              "title": "小3 はっぴょうかい",
+              "title": "3ねんせい はっぴょうかい",
               "items": [
                 "World 4 Grand Review",
                 "Welcome to the presentation! Who's first?"

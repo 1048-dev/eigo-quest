@@ -29,6 +29,15 @@ function say(text: string, pitch = 1, rate = 0.9): Promise<void> {
 }
 const pause = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
+/**
+ * run19 P1: ステージ1 の 選択肢の 🔊 で 読む 英語。あなうめ（「I like ( ). They are sweet.」）は その 選択肢を 入れた 文を、
+ * 会話（「A: How are you? B: ( )」）は A: B: を とって 読む。ほかは 選択肢 そのまま
+ */
+export function choiceSpeech(item: Pick<ChoiceItem, "prompt" | "skill">, choice: string): string {
+  if (item.skill !== "reading" || !item.prompt || !/\(\s*\)/.test(item.prompt)) return choice;
+  return item.prompt.replace(/\(\s*\)/, choice).replace(/\b[AB]:\s*/g, "").replace(/\s+/g, " ").trim();
+}
+
 export function ChoiceQuestion({ item, stage, passage, picked, onPick }: {
   item: ChoiceItem;
   stage: number;
@@ -46,6 +55,7 @@ export function ChoiceQuestion({ item, stage, passage, picked, onPick }: {
 
   const listening = item.skill === "listening";
   const readChoices = listening && item.format === "response" && stage <= 2;
+  const soundChoices = stage === 1 && item.format !== "picture";
   const left = YEARLY_RULES.playsPerItem - plays;
 
   const play = async () => {
@@ -94,9 +104,10 @@ export function ChoiceQuestion({ item, stage, passage, picked, onPick }: {
       {item.prompt && (!listening || item.format === "dialog" || item.format === "passage") && (
         <p lang="en" className="text-lg font-black leading-snug">{item.prompt}</p>
       )}
+      {soundChoices && !listening && <p className="text-xs font-bold text-[var(--ink-2)]">🔊を おすと、その ことばを いれた ぶんが きけるよ</p>}
 
       {item.format === "picture" ? (
-        <div className="grid grid-cols-3 gap-2" role="radiogroup" aria-label="絵を えらぶ">
+        <div className="grid grid-cols-3 gap-2" role="radiogroup" aria-label="えを えらぶ">
           {item.choices.map((c, i) => (
             <button
               key={i}
@@ -113,18 +124,28 @@ export function ChoiceQuestion({ item, stage, passage, picked, onPick }: {
         </div>
       ) : (
         <div className="grid gap-2" role="radiogroup" aria-label="こたえを えらぶ">
-          {item.choices.map((c, i) => (
-            <button
-              key={i}
-              role="radio"
-              aria-checked={picked === i}
-              lang="en"
-              onClick={() => onPick(i)}
-              className={`btn w-full justify-start text-left ${stage <= 2 ? "text-lg" : "text-base"} ${picked === i ? "!bg-[var(--volt)] !text-black" : ""}`}
-            >
-              <span className="mr-2 inline-block w-5 shrink-0 text-center font-black opacity-70">{NUM[i]}</span>{c}
-            </button>
-          ))}
+          {item.choices.map((c, i) => {
+            const pick = (
+              <button
+                key={i}
+                role="radio"
+                aria-checked={picked === i}
+                lang="en"
+                onClick={() => onPick(i)}
+                className={`btn w-full justify-start text-left ${stage <= 2 ? "text-lg" : "text-base"} ${picked === i ? "!bg-[var(--volt)] !text-black" : ""}`}
+              >
+                <span className="mr-2 inline-block w-5 shrink-0 text-center font-black opacity-70">{NUM[i]}</span>{c}
+              </button>
+            );
+            if (!soundChoices) return pick;
+            // run19 P1: ステージ1（1・2年）は 字を よめなくても こたえられる（えらぶ まえに 🔊で きける）
+            return (
+              <div key={i} className="flex items-center gap-2">
+                <button type="button" className="btn shrink-0 bg-[var(--surface)] px-3" onClick={() => { window.speechSynthesis?.cancel(); void say(choiceSpeech(item, c)); }} aria-label={`${NUM[i]}ばんを きく`} data-testid="yearly-choice-audio">🔊</button>
+                <div className="flex-1">{pick}</div>
+              </div>
+            );
+          })}
         </div>
       )}
     </div>

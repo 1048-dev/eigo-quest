@@ -38,6 +38,7 @@ import { YEARLY_STAGES } from "../../src/lib/yearly/spec";
 import { validateYearlyTest } from "../../src/lib/yearly/validate";
 import { SPEAKING_MAX, buildResult, gradeChoices, sanitizeAnswers, scoreSpeakingRule, scoreWritingRule, writingMax } from "../../src/lib/yearly/scoring";
 import type { YearlyTest } from "../../src/lib/yearly/types";
+import { gateSimulationProblems, kidsKanjiProblems, lessonGradeProblems, practiceTestProblems } from "./gradeCheck";
 
 export interface Section {
   name: string;
@@ -107,7 +108,12 @@ export function questionProblems(q: Question, where: string): string[] {
     else if (item) {
       // 正解の 選択肢の 文字が その ことばに あって いるか
       if (q.type === "meaning_choose" && right.label !== item.ja) bad(`正解の 選択肢「${right.label}」が 意味「${item.ja}」と ちがう`);
-      if (q.type === "expression_choose" && right.label !== item.text) bad(`正解の 選択肢「${right.label}」が「${item.text}」と ちがう`);
+      // run19 P1: 1・2年は 英語を きいて 日本語の いみを えらぶ（audioText = 英文・正解 = いみ）
+      if (q.type === "expression_choose" && q.audioText) {
+        if (right.label !== item.ja) bad(`正解の 選択肢「${right.label}」が 意味「${item.ja}」と ちがう`);
+        if (q.audioText !== item.text) bad(`読みあげ「${q.audioText}」が「${item.text}」と ちがう`);
+      } else if (q.type === "expression_choose" && right.label !== item.text) bad(`正解の 選択肢「${right.label}」が「${item.text}」と ちがう`);
+      if (cs.some((c) => c.audio !== undefined && c.audio !== c.label)) bad("選択肢の 🔊 が ラベルと ちがう");
       if (q.type === "tpr_reflex" && !right.label.includes(item.ja)) bad(`正解の 選択肢「${right.label}」に「${item.ja}」が ない`);
       if (q.type === "listen_choose" && !right.label.includes(item.emoji ?? item.ja)) bad(`正解の 選択肢「${right.label}」が 絵（${item.emoji ?? item.ja}）と ちがう`);
       if (q.type === "phonics_sound") out.push(...phonicsAnswerProblems(q, item, right.label).map((m) => `${where} ${q.id} ${q.type} ${q.itemId}: ${m}`));
@@ -537,6 +543,7 @@ export const SECTION_TITLES: Record<string, string> = {
   phonics: "フォニックス（ステージに あう 問いかた）",
   tests: "テスト（復習・まとめ・ボス・アリーナ・お宝）",
   grading: "採点（正しい こたえで 100点・まちがいで 0点）",
+  grades: "学年に あわせた 出題（ゲートの シミュレーション・1・2年は タイプ／英語を よむ／漢字なし）",
   teacher: "先生の 授業（180〜240 秒・スライド）",
   recap: "まとめ動画の 台本",
   conversation: "かいわの 台本エンジン（AI なし）",
@@ -581,6 +588,20 @@ export async function runDataChecks(opts: DataCheckOptions = {}): Promise<Sectio
     });
     if (LESSONS.length !== TOTAL_LESSONS) s.problems.push(`レッスンが ${LESSONS.length}（${TOTAL_LESSONS} の はず）`);
     s.counts = { レッスン: LESSONS.length, ながれ: flows, 問題: questions };
+  });
+
+  // run19 P1・P5: 学年に あわせた 出題（ゲートの シミュレーション・1・2年に タイプ／英語を よむ 問題／漢字なし）
+  await section("grades", (s) => {
+    const gates = gateSimulationProblems(seeds);
+    s.problems.push(...gates.problems);
+    const practice = practiceTestProblems(seeds);
+    s.problems.push(...practice.problems);
+    LESSONS.forEach((l, i) => {
+      s.problems.push(...lessonGradeProblems(l), ...kidsKanjiProblems(l));
+      every(i, LESSONS.length, "レッスン");
+    });
+    const minScore = Math.min(...gates.results.map((r) => r.score));
+    s.counts = { ゲート: gates.results.length, アリーナとお宝: practice.tests, レッスン: LESSONS.length, いちばん低い点: Math.round(minScore * 100) };
   });
 
   await section("items", (s) => {

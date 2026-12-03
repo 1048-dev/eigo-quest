@@ -32,7 +32,7 @@
 
 ### 1-2. キャラクター
 - 会話の話し手は既存の 5 人（`Haru` `Riko` `Kiko` `Birimo` `Ms. Emma`）のまま。スキーマを変えずに済み、子どもにもなじみがある。
-- 物語: ワールド12 で「えいごの王国」にたどりついた4人とエマ先生は、ビリモが見つけた「まだ地図にない せかい」の地図をもとに、新しい旅に出る。
+- 物語: ワールド12 で「えいごのおうこく」にたどりついた4人とエマ先生は、ビリモが見つけた「まだ地図にない せかい」の地図をもとに、新しい旅に出る。
   ステージが上がるごとに、行く場所が遠く・話す相手が多様になり、子どもの成長とキャラの成長が重なるようにする。
 - 外国の友だち・お店の人など「その場の人」は、ビリモやエマ先生が役を演じる（ごっこ遊び・ロールプレイ）形で出す（新しい話し手は増やさない）。
 
@@ -118,8 +118,8 @@
 
 | W | レッスン | ステージ | 名前 | 英語名 | テーマ |
 |---|---|---|---|---|---|
-| 13 | 361〜390 | 2 | あさひの港町 | Sunrise Harbor | 新しい旅のはじまり。わたしと まわりの人（3 単現・日課） |
-| 14 | 391〜420 | 2 | にぎわいの市場 | Bustling Market | 買いもの・料理・食べもの（数えられる・数えられない、how much / many） |
+| 13 | 361〜390 | 2 | あさひのみなとまち | Sunrise Harbor | 新しい旅のはじまり。わたしと まわりの人（3 単現・日課） |
+| 14 | 391〜420 | 2 | にぎわいのいちば | Bustling Market | 買いもの・料理・食べもの（数えられる・数えられない、how much / many） |
 | 15 | 421〜450 | 2 | かぜの草原 | Windy Plains | いま していること（現在進行形）・絵の説明・外あそびとスポーツ |
 | 16 | 451〜480 | 2 | きおくの遺跡 | Ruins of Memory | 過去のできごと・はじめての「おはなし」 |
 | 17 | 481〜510 | 2 | ほしふる天文台 | Starfall Observatory | 予定と予想（will / be going to）・宇宙と空 |
@@ -247,7 +247,7 @@
 - 各ブロックのまとめ回は「発表」「インタビュー」「ショー」など、話す活動で終える。
 - 書く活動はワークシートで（単語 → 1 文 → 3 文）。
 
-### ワールド13 あさひの港町（Sunrise Harbor）L361〜390 — A1 → A1+ ／ 学校の目安: 中1
+### ワールド13 あさひのみなとまち（Sunrise Harbor）L361〜390 — A1 → A1+ ／ 学校の目安: 中1
 - テーマ: 新しい旅のはじまり。「わたし」から「まわりの人」へ。家族・友だち・まちの人のくらしと仕事を紹介する。
 - 文法・表現: 3 単現（He likes ～. / She has ～.）・否定と疑問（He doesn't ～. / Does she ～? ― Yes, she does.）・頻度（always / usually / sometimes / never）・What does he do?
 - フォニックス・つづり: B1 3 単現の -s（likes の /s/・plays の /z/）／ B2 -es の /iz/（watches, washes, fixes）／ B3 -ies と特別な形（studies, goes, does, has）／ B4 -tch（catch, kitchen, watch）／ B5 -dge（bridge, badge, edge）／ B6 ふりかえり
@@ -260,7 +260,7 @@
 | 362 | All Aboard! | The ship leaves at seven. | 朝の港で、大きな船に乗りこむ |
 | 363 | Haru Likes the Sea | Haru likes the sea. | 船のデッキで、おたがいの好きなものを紹介し合う |
 | 364 | Riko Has a Notebook | Riko has a notebook. | 船室で、リコの旅ノートを見せてもらう |
-| 365 | Hello, Sunrise Harbor! | Kiko likes fish. Haru has a camera. | あさひの港町に到着し、港の人に自分たちを紹介する |
+| 365 | Hello, Sunrise Harbor! | Kiko likes fish. Haru has a camera. | あさひのみなとまちに到着し、港の人に自分たちを紹介する |
 | 366 | My Brother Plays the Guitar | My brother plays the guitar. | 港のカフェで、家族の写真を見せ合う |
 | 367 | Grandma Watches Birds | My grandma watches birds. | 海ぞいの公園で、キコのおばあちゃんの話をする |
 | 368 | He Doesn't Like Spiders | He doesn't like spiders. | 宿の部屋で、ビリモの苦手なものが見つかる |
@@ -287,7 +287,7 @@
 | 389 | Sunrise Harbor Review | She likes ～. He works at ～. | 港町のさよならさんぽ |
 | 390 | World 13 Grand Review | My friend Kiko loves fish. She always smiles. | 港の広場で、ワールド13 はっぴょうかい |
 
-### ワールド14 にぎわいの市場（Bustling Market）L391〜420 — A1+ ／ 学校の目安: 中1
+### ワールド14 にぎわいのいちば（Bustling Market）L391〜420 — A1+ ／ 学校の目安: 中1
 - テーマ: 買いもの・料理・食べもの。量と値段、お店でのやりとり、レシピ。
 - 文法・表現: some / any・How much is ～? / How many ～?・数えられない名詞（water, bread, rice）と a glass of / a piece of・Can I have ～? / Here you go.・I'd like ～.（復習）・命令文で手順（Cut the ～. Mix the ～.）
 - フォニックス・つづり: B1 複数形 -es（boxes, peaches, dishes）／ B2 -ies と -ves（berries, cherries, knives, loaves）／ B3 kn・wr（knife, knock, write, wrap）／ B4 mb・ph（lamb, crumb, phone, photo）／ B5 大きな数のつづり（fifty, hundred, thousand）／ B6 ふりかえり
@@ -1353,7 +1353,7 @@
 | L | タイトル | 中心の表現 | 会話シーン |
 |---|---|---|---|
 | 1171 | The Star of Beginnings | This star shows where every journey began. | 円卓の空の上、旅のはじまりを照らす星にたどりつく |
-| 1172 | Back to the Forest | Do you remember our first lesson? "Hello! I'm Haru." | 星の光で、はじまりの森の思い出を見る |
+| 1172 | Back to the Forest | Do you remember our first lesson? "Hello! I'm Haru." | 星の光で、はじまりのもりの思い出を見る |
 | 1173 | I've Learned So Much | I've learned so much since I started. | 6 年間でできるようになったことを話す |
 | 1174 | My Favorite World | My favorite world was ～ because ～. | 好きだったワールドを話す |
 | 1175 | Journey Timeline | In the first year, ～. By the third year, ～. | 6 年間の旅の年表を発表（まとめ） |

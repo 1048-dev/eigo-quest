@@ -11,7 +11,7 @@
       "titleJa": "ウミガメは どこに すんでいる？",
       "school": {
         "grade": "小6",
-        "topic": "いきものと地球：すんでいる ところ",
+        "topic": "いきものとちきゅう：すんでいる ところ",
         "grammar": "Where do ～ live? ― They live in ～.",
         "expressions": [
           {
@@ -101,12 +101,12 @@
       "teacherScript": "ワールド10 いのちの海へ ようこそ！「Where do sea turtles live?」で すんでいる ところを きこう。c は e・i・y の まえで「ス」！",
       "conversation": {
         "scene": "The first day at the Ocean of Life aquarium",
-        "sceneJa": "いのちの海の すいぞくかんの はじめての 日",
+        "sceneJa": "いのちのうみの すいぞくかんの はじめての ひ",
         "lines": [
           {
             "speaker": "Ms. Emma",
             "en": "Welcome to the Ocean of Life! Look at this sea turtle.",
-            "ja": "いのちの海へ ようこそ！この ウミガメを みて。"
+            "ja": "いのちのうみへ ようこそ！この ウミガメを みて。"
           },
           {
             "speaker": "Kiko",
@@ -152,7 +152,7 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Hello, ocean explorers! Welcome to World 10, the Ocean of Life! Swish, swish. Can you hear the waves? きょうから うみの ぼうけんだよ。",
-            "subtitleJa": "こんにちは、うみの たんけんたい！ ワールド10「いのちの海」へ ようこそ！ ザザー、ザザー。なみの おとが きこえる？ きょうから うみの ぼうけんだよ。",
+            "subtitleJa": "こんにちは、うみの たんけんたい！ ワールド10「いのちのうみ」へ ようこそ！ ザザー、ザザー。なみの おとが きこえる？ きょうから うみの ぼうけんだよ。",
             "subtitleEn": "Hello, ocean explorers! Welcome to World 10, the Ocean of Life! Swish, swish. Can you hear the waves?",
             "gesture": "wave",
             "slide": {
@@ -505,7 +505,7 @@
       "titleJa": "いきものの すみか",
       "school": {
         "grade": "小6",
-        "topic": "いきものと地球：いろいろな すみか",
+        "topic": "いきものとちきゅう：いろいろな すみか",
         "grammar": "～ live in ～.",
         "expressions": [
           {
@@ -994,7 +994,7 @@
       "titleJa": "クジラは なにを たべる？",
       "school": {
         "grade": "小6",
-        "topic": "いきものと地球：たべもの",
+        "topic": "いきものとちきゅう：たべもの",
         "grammar": "What do ～ eat? ― They eat ～.",
         "expressions": [
           {
@@ -1104,7 +1104,7 @@
           {
             "speaker": "Riko",
             "en": "They eat bamboo. They eat all day!",
-            "ja": "ささを たべるよ。1日じゅう たべているの！"
+            "ja": "ささを たべるよ。1にちじゅう たべているの！"
           },
           {
             "speaker": "Birimo",
@@ -1245,7 +1245,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Kiko asks, What do pandas eat? Riko says, They eat bamboo. They eat all day! Birimo says, I eat rice balls! ビリモも たべるのが だいすき。",
-            "subtitleJa": "キコちゃん「パンダは なにを たべるの？」 リコちゃん「ささを たべるよ。1日じゅう たべているの！」 ビリモ「ぼくは おにぎりを たべるよ！」 ビリモも たべるのが だいすき。",
+            "subtitleJa": "キコちゃん「パンダは なにを たべるの？」 リコちゃん「ささを たべるよ。1にちじゅう たべているの！」 ビリモ「ぼくは おにぎりを たべるよ！」 ビリモも たべるのが だいすき。",
             "subtitleEn": "Kiko asks, What do pandas eat? Riko says, They eat bamboo. They eat all day! Birimo says, I eat rice balls!",
             "gesture": "open_hands",
             "slide": {
@@ -1489,7 +1489,7 @@
       "titleJa": "あぶない めに あっている いきもの",
       "school": {
         "grade": "小6",
-        "topic": "いきものと地球：いきものを まもる",
+        "topic": "いきものとちきゅう：いきものを まもる",
         "grammar": "～ are in danger. / ～ are bad for ～.",
         "expressions": [
           {
@@ -2479,7 +2479,7 @@
       "titleJa": "この バナナは どこから？",
       "school": {
         "grade": "小6",
-        "topic": "食べもののつながり：どこから きたか",
+        "topic": "たべもののつながり：どこから きたか",
         "grammar": "Where is ～ from? ― It's from ～.",
         "expressions": [
           {
@@ -2968,7 +2968,7 @@
       "titleJa": "ほっかいどうから きたよ",
       "school": {
         "grade": "小6",
-        "topic": "食べもののつながり：にほんの さんち",
+        "topic": "たべもののつながり：にほんの さんち",
         "grammar": "～ is from ～.",
         "expressions": [
           {
@@ -3460,7 +3460,7 @@
       "titleJa": "きゅうしょくの ざいりょう",
       "school": {
         "grade": "小6",
-        "topic": "食べもののつながり：きゅうしょくの ざいりょう",
+        "topic": "たべもののつながり：きゅうしょくの ざいりょう",
         "grammar": "What's in ～? / The ～ is from ～.",
         "expressions": [
           {
@@ -3948,7 +3948,7 @@
       "titleJa": "たべものの つながり",
       "school": {
         "grade": "小6",
-        "topic": "食べもののつながり：しょくもつれんさ",
+        "topic": "たべもののつながり：しょくもつれんさ",
         "grammar": "～ eat ～. / ～ is food for ～.",
         "expressions": [
           {
@@ -4932,7 +4932,7 @@
       "titleJa": "せかいの くらし",
       "school": {
         "grade": "小6",
-        "topic": "世界のくらし：たべもの",
+        "topic": "せかいのくらし：たべもの",
         "grammar": "In ～, people ～.",
         "expressions": [
           {
@@ -5022,7 +5022,7 @@
       "teacherScript": "「In India, people eat curry.」 せかいの くにの くらしを くらべよう。happy、baby の おわりの y は「イー」！",
       "conversation": {
         "scene": "A world food fair on the Ocean of Life island",
-        "sceneJa": "いのちの海の しまで せかいの たべもの まつり",
+        "sceneJa": "いのちのうみの しまで せかいの たべもの まつり",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -5403,7 +5403,7 @@
       "titleJa": "なつの クリスマス？",
       "school": {
         "grade": "小6",
-        "topic": "世界のくらし：きせつと ぎょうじ",
+        "topic": "せかいのくらし：きせつと ぎょうじ",
         "grammar": "In ～, ～ is in ～.",
         "expressions": [
           {
@@ -5493,7 +5493,7 @@
       "teacherScript": "「In Australia, Christmas is in summer.」 みなみの くにでは きせつが ぎゃくなんだ。sunny、puppy の y も「イー」！",
       "conversation": {
         "scene": "A video call with Ms. Emma's niece Lily in Australia",
-        "sceneJa": "エマ先生の めいっこ リリー（オーストラリア）と オンラインで はなす",
+        "sceneJa": "エマせんせいの めいっこ リリー（オーストラリア）と オンラインで はなす",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -5896,7 +5896,7 @@
       "titleJa": "おじぎ？ あくしゅ？",
       "school": {
         "grade": "小6",
-        "topic": "世界のくらし：あいさつ",
+        "topic": "せかいのくらし：あいさつ",
         "grammar": "In ～, people ～.",
         "expressions": [
           {
@@ -6386,7 +6386,7 @@
       "titleJa": "せかいの いえ",
       "school": {
         "grade": "小6",
-        "topic": "世界のくらし：いえと のりもの",
+        "topic": "せかいのくらし：いえと のりもの",
         "grammar": "In ～, people ～.",
         "expressions": [
           {
@@ -6856,10 +6856,10 @@
       "world": 10,
       "reviewed": "run9",
       "title": "A Day Around the World",
-      "titleJa": "せかいの こどもの 1日",
+      "titleJa": "せかいの こどもの 1にち",
       "school": {
         "grade": "小6",
-        "topic": "まとめ：せかいの こどもの 1日",
+        "topic": "まとめ：せかいの こどもの 1にち",
         "grammar": "In ～, children ～.",
         "expressions": [
           {
@@ -6950,7 +6950,7 @@
       "teacherScript": "せかいの こどもの 1日を はっぴょうしよう！「In Finland, children start school at seven.」 おわりの y の「イー」と「アイ」も ふりかえるよ。",
       "conversation": {
         "scene": "A presentation about children's days around the world",
-        "sceneJa": "せかいの こどもの 1日 はっぴょうかい",
+        "sceneJa": "せかいの こどもの 1にち はっぴょうかい",
         "lines": [
           {
             "speaker": "Riko",
@@ -7443,7 +7443,7 @@
           {
             "speaker": "Kiko",
             "en": "What do you recommend, Ms. Emma?",
-            "ja": "エマ先生の おすすめは なに？"
+            "ja": "エマせんせいの おすすめは なに？"
           },
           {
             "speaker": "Ms. Emma",
@@ -7586,7 +7586,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Then Kiko asks me, What do you recommend, Ms. Emma? I say, I recommend this picture book. It's beautiful. えほんも いいよね。",
-            "subtitleJa": "つぎに キコちゃんが わたしに「エマ先生の おすすめは なに？」 わたし「わたしは この えほんが おすすめ。きれいなのよ。」 えほんも いいよね。",
+            "subtitleJa": "つぎに キコちゃんが わたしに「エマせんせいの おすすめは なに？」 わたし「わたしは この えほんが おすすめ。きれいなのよ。」 えほんも いいよね。",
             "subtitleEn": "Then Kiko asks me, What do you recommend, Ms. Emma? I say, I recommend this picture book. It's beautiful.",
             "gesture": "open_hands",
             "slide": {
@@ -8887,7 +8887,7 @@
       "teacherScript": "「I recommend the zoo. You can see pandas.」 おすすめには りゆうを つけよう。uncle、giggle の le も「ル」！",
       "conversation": {
         "scene": "Talking about weekend places with Ms. Emma",
-        "sceneJa": "エマ先生と しゅうまつの おでかけの はなし",
+        "sceneJa": "エマせんせいと しゅうまつの おでかけの はなし",
         "lines": [
           {
             "speaker": "Haru",
@@ -9877,7 +9877,7 @@
       "teacherScript": "「We can pick up trash.」 わたしたちに できる ことを かんがえよう。Let's ～. で さそえるよ。aw は「オー」！",
       "conversation": {
         "scene": "A beach clean-up on the Ocean of Life island",
-        "sceneJa": "いのちの海の しまで ビーチそうじ",
+        "sceneJa": "いのちのうみの しまで ビーチそうじ",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -13733,7 +13733,7 @@
       "world": 10,
       "reviewed": "run9",
       "title": "Ocean of Life Review",
-      "titleJa": "いのちの海 ふりかえり",
+      "titleJa": "いのちのうみ ふりかえり",
       "school": {
         "grade": "小6",
         "topic": "まとめ：いきもの・せかい・おすすめ",
@@ -13832,7 +13832,7 @@
       "teacherScript": "いのちの海 ふりかえり さんぽ！いきもの・せかいの くらし・おすすめ・できる ことを つなげよう。「In Japan, people eat fish. Let's keep the sea clean.」",
       "conversation": {
         "scene": "A review walk around the Ocean of Life island",
-        "sceneJa": "いのちの海の しま ふりかえり さんぽ",
+        "sceneJa": "いのちのうみの しま ふりかえり さんぽ",
         "lines": [
           {
             "speaker": "Kiko",
@@ -13879,11 +13879,11 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Hi, explorers! Put on your walking shoes. Today, we take a review walk all around the Ocean of Life island! ふりかえり さんぽ だよ。",
-            "subtitleJa": "やあ、たんけんたいの みんな！ あるく くつを はいてね。きょうは いのちの海の しまを ぐるっと ふりかえり さんぽ！ ふりかえり さんぽ だよ。",
+            "subtitleJa": "やあ、たんけんたいの みんな！ あるく くつを はいてね。きょうは いのちのうみの しまを ぐるっと ふりかえり さんぽ！ ふりかえり さんぽ だよ。",
             "subtitleEn": "Hi, explorers! Put on your walking shoes. Today, we take a review walk all around the Ocean of Life island!",
             "gesture": "wave",
             "slide": {
-              "title": "いのちの海 ふりかえり",
+              "title": "いのちのうみ ふりかえり",
               "items": [
                 "Ocean of Life Review"
               ],
@@ -14232,7 +14232,7 @@
       "titleJa": "ワールド10 そうふくしゅう",
       "school": {
         "grade": "小6",
-        "topic": "まとめ：小6中盤 はっぴょうかい（ワールド10 ぜんぶ）",
+        "topic": "まとめ：6ねんせいちゅうばん はっぴょうかい（ワールド10 ぜんぶ）",
         "grammar": "Where do ～ live? / ～ is from ～. / In ～, people ～. / I recommend ～. / We can ～. Let's ～.",
         "expressions": [
           {
@@ -14337,12 +14337,12 @@
       "teacherScript": "Congratulations! ワールド10 さいごの レッスン！まずは スピード TPR。そのあと 小6中盤 はっぴょうかい。いきもの・たべもの・せかい・おすすめ・できる こと、ぜんぶ つかおう！つぎは ボスせんだよ。",
       "conversation": {
         "scene": "The Grade 6 mid-year show on the Ocean of Life stage",
-        "sceneJa": "いのちの海の ステージで 小6中盤 はっぴょうかい",
+        "sceneJa": "いのちのうみの ステージで 6ねんせいちゅうばん はっぴょうかい",
         "lines": [
           {
             "speaker": "Ms. Emma",
             "en": "Welcome to the Grade 6 mid-year show!",
-            "ja": "小6中盤 はっぴょうかいへ ようこそ！"
+            "ja": "6ねんせいちゅうばん はっぴょうかいへ ようこそ！"
           },
           {
             "speaker": "Kiko",
@@ -14389,7 +14389,7 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Welcome, everyone, to the Grade 6 mid-year show! It's the very last lesson of World 10! ワールド10 さいごの はっぴょうかい！",
-            "subtitleJa": "みなさん、小6中盤 はっぴょうかいへ ようこそ！ ワールド10の ほんとうに さいごの レッスン！ ワールド10 さいごの はっぴょうかい！",
+            "subtitleJa": "みなさん、6ねんせいちゅうばん はっぴょうかいへ ようこそ！ ワールド10の ほんとうに さいごの レッスン！ ワールド10 さいごの はっぴょうかい！",
             "subtitleEn": "Welcome, everyone, to the Grade 6 mid-year show! It's the very last lesson of World 10!",
             "gesture": "wave",
             "slide": {
@@ -14483,7 +14483,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "I say, Welcome to the Grade 6 mid-year show! Kiko is first. Sea turtles live in the sea. They are in danger. But we can help! だいじょうぶ。",
-            "subtitleJa": "わたし「小6中盤 はっぴょうかいへ ようこそ！」 トップバッターは キコちゃん。「ウミガメは うみに すんでいます。あぶない めに あっています。」 でも わたしたちに できる ことが ある！ だいじょうぶ。",
+            "subtitleJa": "わたし「6ねんせいちゅうばん はっぴょうかいへ ようこそ！」 トップバッターは キコちゃん。「ウミガメは うみに すんでいます。あぶない めに あっています。」 でも わたしたちに できる ことが ある！ だいじょうぶ。",
             "subtitleEn": "I say, Welcome to the Grade 6 mid-year show! Kiko is first. Sea turtles live in the sea. They are in danger. But we can help!",
             "gesture": "open_hands",
             "slide": {

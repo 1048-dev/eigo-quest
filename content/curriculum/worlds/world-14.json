@@ -11,7 +11,7 @@
       "titleJa": "いちばへ ようこそ！",
       "school": {
         "grade": "中1",
-        "topic": "There is / There are（ふりかえり）：市場の ようすを いう",
+        "topic": "There is / There are（ふりかえり）：いちばの ようすを いう",
         "grammar": "There is a ～. / There are many ～. （ひとつ・ふたつ いじょう）",
         "expressions": [
           {
@@ -30,7 +30,7 @@
         ],
         "testPoints": [
           "ひとつは There is、ふたつ いじょうは There are と いいわけられる",
-          "s・x で おわる ことばの 複数形 -es（boxes, buses）が よめる"
+          "s・x で おわる ことばの ふくすうけい -es（boxes, buses）が よめる"
         ]
       },
       "tpr": [
@@ -101,7 +101,7 @@
       "teacherScript": "Hello, everyone! We left Sunrise Harbor, and now we're in a new town. Listen. Can you hear it? It's so noisy! Welcome to the Bustling Market! There are fruit shops, fish shops and bread shops. Today's sentence is: There are many shops. Say it with me. There are many shops. Great! For just one thing, say there is. There is a big fountain. For two or more, say there are. There are many shops. ひとつなら there is、ふたつ いじょうなら there are だよ。 Now, phonics. Look at these words. Boxes. Foxes. Buses. Glasses. When a word ends in x or s, we add e-s for two or more. Box, boxes. Bus, buses. Listen to the end. Iz, iz. x や s で おわる ことばは、es を つけて「イズ」と よむよ。 Here's a market tip. When you see something amazing, say, Wow, look at that! Let's say it. Wow, look at that! OK, grab a basket and stay together. Let's go shopping!",
       "conversation": {
         "scene": "The entrance of a busy market full of shops and people",
-        "sceneJa": "市場の 入り口で、お店の 多さに おどろく",
+        "sceneJa": "いちばの いりぐちで、おみせの おおさに おどろく",
         "lines": [
           {
             "speaker": "Haru",
@@ -121,7 +121,7 @@
           {
             "speaker": "Birimo",
             "en": "This is the Bustling Market. The map says, find the golden apple here!",
-            "ja": "ここが にぎわいの市場。ちずには「ここで きんの りんごを さがせ」って かいてある！"
+            "ja": "ここが にぎわいのいちば。ちずには「ここで きんの りんごを さがせ」って かいてある！"
           },
           {
             "speaker": "Ms. Emma",
@@ -130,7 +130,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "市場で 見える ものを There is ～. / There are ～. で 3つ いってみよう",
+          "goalJa": "いちばで みえる ものを There is ～. / There are ～. で 3つ いってみよう",
           "starterEn": "Hi! I'm Riko. This market is so big! What can you see? There are many shops!",
           "targetExpressions": [
             "There is a ～.",
@@ -509,7 +509,7 @@
       "titleJa": "ももは ありますか？",
       "school": {
         "grade": "中1",
-        "topic": "some / any：お店で ほしいものを さがす",
+        "topic": "some / any：おみせで ほしいものを さがす",
         "grammar": "Do you have any ～? ― Yes, we have some. / Sorry, we don't have any.",
         "expressions": [
           {
@@ -528,7 +528,7 @@
         ],
         "testPoints": [
           "しつもんと「ない」ときは any、「ある」ときは some を つかえる",
-          "ch で おわる ことばの 複数形 -es（peaches, lunches）が よめる"
+          "ch で おわる ことばの ふくすうけい -es（peaches, lunches）が よめる"
         ]
       },
       "tpr": [
@@ -599,7 +599,7 @@
       "teacherScript": "Hello, everyone! Today we're at a fruit shop. Look at all the fruit! Kiko wants peaches. How can she ask? Today's sentence is: Do you have any peaches? Say it with me. Do you have any peaches? Great! When you ask a question, use any. Do you have any cherries? The answer can be, Yes, we have some. Or, Sorry, we don't have any. しつもんと「ない」ときは any、「ある」ときは some だよ。 Let's practice. Do you have any pears? Yes, we have some! Now, phonics. Peach. Peaches. Lunch. Lunches. Sandwich. Sandwiches. Bench. Benches. Words that end in c-h also get e-s. And the end sounds like iz. ch で おわる ことばも es を つけて「イズ」。 Here's a shopping tip. When the shopkeeper says hello, say hello back and smile. It makes shopping more fun. OK, let's find some fruit!",
       "conversation": {
         "scene": "A fruit shop in the market, with the fruit seller played by Ms. Emma",
-        "sceneJa": "くだもの屋さんで、ほしいものを 探す（お店の人は エマ先生）",
+        "sceneJa": "くだものやさんで、ほしいものを さがす（おみせのひとは エマせんせい）",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -633,7 +633,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "くだもの屋さんで Do you have any ～? と きいてみよう。あれば some、なければ any で こたえが くるよ",
+          "goalJa": "くだものやさんで Do you have any ～? と きいてみよう。あれば some、なければ any で こたえが くるよ",
           "starterEn": "Hello! Welcome to my fruit shop. I'm Kiko. What are you looking for?",
           "targetExpressions": [
             "Do you have any ～?",
@@ -1034,7 +1034,7 @@
         ],
         "testPoints": [
           "Can I have some ～? で ほしいものを たのめる。bread には a を つけない",
-          "sh で おわる ことばの 複数形 -es（dishes, brushes）が よめる"
+          "sh で おわる ことばの ふくすうけい -es（dishes, brushes）が よめる"
         ]
       },
       "tpr": [
@@ -1077,7 +1077,7 @@
           "radishes",
           "bushes"
         ],
-        "tipJa": "sh で おわる ことばも es。dish → dishes、brush → brushes。radish（ラディッシュ）は 市場の やさい だね。"
+        "tipJa": "sh で おわる ことばも es。dish → dishes、brush → brushes。radish（ラディッシュ）は いちばの やさい だね。"
       },
       "vocab": [
         {
@@ -1105,7 +1105,7 @@
       "teacherScript": "Good morning, everyone! Mmm, can you smell that? It's the market bakery! Birimo is very hungry and wants some bread. Today's sentence is: Can I have some bread? Say it with me. Can I have some bread? Nice! Bread is special. We don't say one bread, two breads. We say some bread. パンや みず、ごはんは ひとつ ふたつと かぞえないよ。だから a ではなく some を つけるよ。 Water, rice, bread. Some water. Some rice. When the baker gives you the bread, she says, Here you go. Here you go means, this is for you. Now, phonics. Dish. Dishes. Brush. Brushes. Radish. Radishes. Bush. Bushes. Words that end in s-h get e-s, too. Iz, iz. Can you hear it? Great job! One more tip. Rolls are small pieces of bread, and we can count them. One roll, two rolls. Now, let's buy some bread for breakfast!",
       "conversation": {
         "scene": "The market bakery, where Birimo buys bread from the baker, played by Ms. Emma",
-        "sceneJa": "パン屋さんで、ビリモが パンを 買う（パン屋さんは エマ先生）",
+        "sceneJa": "パンやさんで、ビリモが パンを かう（パンやさんは エマせんせい）",
         "lines": [
           {
             "speaker": "Birimo",
@@ -1139,7 +1139,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "パン屋さんで Can I have some ～? と たのんでみよう。わたされたら Thank you! と いってね",
+          "goalJa": "パンやさんで Can I have some ～? と たのんでみよう。わたされたら Thank you! と いってね",
           "starterEn": "Good morning! Welcome to the market bakery. I'm Birimo, and I'm the baker today! What would you like?",
           "targetExpressions": [
             "Can I have some ～?",
@@ -1538,7 +1538,7 @@
         ],
         "testPoints": [
           "a glass of ～ / a cup of ～ / a piece of ～ で かぞえない ものの かずを いえる",
-          "子音＋o で おわる ことばの 複数形 -es（tomatoes, potatoes）が よめる"
+          "しいん＋o で おわる ことばの ふくすうけい -es（tomatoes, potatoes）が よめる"
         ]
       },
       "tpr": [
@@ -1581,7 +1581,7 @@
           "heroes",
           "echoes"
         ],
-        "tipJa": "子音＋o で おわる ことばは es を つける ことが あるよ。tomato → tomatoes、potato → potatoes。ここの es は「ズ」と よむよ。"
+        "tipJa": "しいん＋o で おわる ことばは es を つける ことが あるよ。tomato → tomatoes、potato → potatoes。ここの es は「ズ」と よむよ。"
       },
       "vocab": [
         {
@@ -1609,7 +1609,7 @@
       "teacherScript": "Hello, everyone! It's hot today. Let's get something to drink. Look, there's a juice stand! Today's sentence is: A glass of orange juice, please. Say it with me. A glass of orange juice, please. Good! We can't count juice. One juice, two juices? No. We count the glasses. A glass of juice. Two glasses of juice. のみものは コップの かずで かぞえるよ。 Tea is hot, so we use a cup. A cup of tea. And for cake, we say a piece of cake. ケーキ ひときれ は a piece of cake。 Now, phonics. Tomato. Tomatoes. Potato. Potatoes. Hero. Heroes. When a word ends in o, sometimes we add e-s. And here, the end sounds like z. Tomatoes. Potatoes. Super! Here's a tip for drinks. If you want two, just say, two glasses, please. Easy! Now, which juice do you want? Orange, apple or tomato?",
       "conversation": {
         "scene": "A juice stand in the market, with Birimo playing the juice seller",
-        "sceneJa": "市場の ジューススタンド（店員さんは ビリモ）",
+        "sceneJa": "いちばの ジューススタンド（てんいんさんは ビリモ）",
         "lines": [
           {
             "speaker": "Birimo",
@@ -2025,7 +2025,7 @@
       "titleJa": "かいものリスト ゲーム",
       "school": {
         "grade": "中1",
-        "topic": "まとめ：かいものリストを もって 市場を 回る（We need ～.）",
+        "topic": "まとめ：かいものリストを もって いちばを まわる（We need ～.）",
         "grammar": "We need some ～ and two ～. / Do we have any ～? ― No, we don't.",
         "expressions": [
           {
@@ -2044,7 +2044,7 @@
         ],
         "testPoints": [
           "かいものリストを よんで We need some ～. と いえる",
-          "-es の 複数形（boxes, peaches, dishes, tomatoes）を よめる・かける"
+          "-es の ふくすうけい（boxes, peaches, dishes, tomatoes）を よめる・かける"
         ]
       },
       "tpr": [
@@ -2063,7 +2063,7 @@
         {
           "en": "Run to the next shop.",
           "ja": "つぎの おみせへ はしって。",
-          "action": "その場で かけあし",
+          "action": "そのばで かけあし",
           "emoji": "🏃"
         },
         {
@@ -2117,12 +2117,12 @@
       "teacherScript": "Hello, everyone! Today is game day! The inn kitchen gave us a shopping list. We have two teams. Which team can finish first? Today's sentence is: We need some eggs and two apples. Say it with me. We need some eggs and two apples. Great! Need means we must have it. We can count eggs and apples, so we say two apples, three eggs. But milk and bread? Some milk. Some bread. かぞえられる ものは かずを、かぞえられない ものは some を つけるよ。 To ask, say, Do we have any milk? No, we don't. Now, let's review our phonics. Boxes. Peaches. Dishes. Tomatoes. Glasses. You can read them all! And when you write your list, don't forget the e-s. Here's a team tip. Read the list out loud together. Then nobody forgets anything. Ready, set, go! Let's go shopping, team!",
       "conversation": {
         "scene": "Going around the market with a shopping list from the inn kitchen",
-        "sceneJa": "宿の 台所の 買いものリストを もって、市場を 回る",
+        "sceneJa": "やどの だいどころの かいものリストを もって、いちばを まわる",
         "lines": [
           {
             "speaker": "Ms. Emma",
             "en": "Here's the shopping list from the inn. Let's play a game. Which team finishes first?",
-            "ja": "宿の かいものリストよ。ゲームを しましょう。どっちの チームが さきに おわるかな？"
+            "ja": "やどの かいものリストよ。ゲームを しましょう。どっちの チームが さきに おわるかな？"
           },
           {
             "speaker": "Riko",
@@ -2552,7 +2552,7 @@
         ],
         "testPoints": [
           "How much is ～? で ねだんを きいて、It's ～ yen. で こたえられる",
-          "子音＋y の 複数形 -ies（berries, cherries）が よめる"
+          "しいん＋y の ふくすうけい -ies（berries, cherries）が よめる"
         ]
       },
       "tpr": [
@@ -2571,7 +2571,7 @@
         {
           "en": "Turn around.",
           "ja": "くるっと まわって。",
-          "action": "その場で 1かい まわる",
+          "action": "そのばで 1かい まわる",
           "emoji": "🔄"
         },
         {
@@ -2595,7 +2595,7 @@
           "candies",
           "families"
         ],
-        "tipJa": "子音＋y で おわる ことばは y を i に かえて es。berry → berries、cherry → cherries、candy → candies、family → families。"
+        "tipJa": "しいん＋y で おわる ことばは y を i に かえて es。berry → berries、cherry → cherries、candy → candies、family → families。"
       },
       "vocab": [
         {
@@ -2623,7 +2623,7 @@
       "teacherScript": "Hello, everyone! Today we're at a shop with hats, socks and bags. Kiko loves a hat with cherries on it. But how much is it? Today's sentence is: How much is this hat? Say it with me. How much is this hat? Good! How much asks about the price. The answer is, It's five hundred yen. For two or more things, say, How much are these socks? They're two hundred yen. ひとつなら is、ふたつ いじょう（socks など）なら are だよ。 Let's practice. How much is this bag? It's eight hundred yen. Now, phonics. Berry. Berries. Cherry. Cherries. Candy. Candies. When a word ends in a consonant and y, change the y to i, and add e-s. y を i に かえて es だよ。 Great! Here's a shopping tip. Start with, Excuse me. It's polite. Excuse me, how much is this hat? Let's go shopping!",
       "conversation": {
         "scene": "A general store full of hats and socks, with the clerk played by Ms. Emma",
-        "sceneJa": "雑貨屋さんで、値段を 聞く（店員さんは エマ先生）",
+        "sceneJa": "ざっかやさんで、ねだんを きく（てんいんさんは エマせんせい）",
         "lines": [
           {
             "speaker": "Kiko",
@@ -2657,7 +2657,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "雑貨屋さんで How much is ～? / How much are ～? と ねだんを きこう",
+          "goalJa": "ざっかやさんで How much is ～? / How much are ～? と ねだんを きこう",
           "starterEn": "Hello! I'm Kiko, and I work at this shop today. We have hats, socks and bags. What are you looking for?",
           "targetExpressions": [
             "How much is ～?",
@@ -3040,7 +3040,7 @@
       "titleJa": "50、60、そして 100",
       "school": {
         "grade": "中1",
-        "topic": "大きな 数（fifty〜a thousand）と How many ～ are there?",
+        "topic": "おおきな かず（fifty〜a thousand）と How many ～ are there?",
         "grammar": "It's a hundred yen. / How many ～ are there? ― There are about a thousand.",
         "expressions": [
           {
@@ -3050,16 +3050,16 @@
           },
           {
             "en": "How many books are there?",
-            "ja": "本は なんさつ ありますか？"
+            "ja": "ほんは なんさつ ありますか？"
           },
           {
             "en": "There are about a thousand books here!",
-            "ja": "ここには やく 1000さつの 本が あります！"
+            "ja": "ここには やく 1000さつの ほんが あります！"
           }
         ],
         "testPoints": [
-          "fifty・sixty・a hundred・a thousand など 大きな 数が いえる",
-          "f で おわる ことばの 複数形 -ves（leaves, loaves）が よめる"
+          "fifty・sixty・a hundred・a thousand など おおきな かずが いえる",
+          "f で おわる ことばの ふくすうけい -ves（leaves, loaves）が よめる"
         ]
       },
       "tpr": [
@@ -3077,8 +3077,8 @@
         },
         {
           "en": "Open a book.",
-          "ja": "本を ひらいて。",
-          "action": "本を ひらく まね",
+          "ja": "ほんを ひらいて。",
+          "action": "ほんを ひらく まね",
           "emoji": "📖"
         },
         {
@@ -3130,7 +3130,7 @@
       "teacherScript": "Hello, everyone! Today we're visiting an old bookstore. Look at the tall shelves! There are so many books. Let's count by tens. Ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred! Great job! Today's sentence is: It's a hundred yen. Say it with me. It's a hundred yen. Good! A hundred, or one hundred, is one, zero, zero. And ten hundreds is a thousand. 100 は a hundred、1000 は a thousand だよ。 To ask about a number, say, How many books are there? There are about a thousand! Now, phonics. Leaf. Leaves. Loaf. Loaves. Half. Halves. Shelf. Shelves. In some words that end in f, the f changes to v. Then we add e-s. f が v に かわるよ。 Wonderful! One tip. Fifteen and fifty sound similar. Fifteen is long at the end. Fif-teen. Fifty is short. Fif-ty. Listen carefully when people say prices!",
       "conversation": {
         "scene": "An old bookstore in the market with tall shelves, run by Birimo in a role-play",
-        "sceneJa": "古本屋さんで、大きな 数を 数える（店主は ビリモ）",
+        "sceneJa": "ふるほんやさんで、おおきな かずを かぞえる（てんしゅは ビリモ）",
         "lines": [
           {
             "speaker": "Birimo",
@@ -3140,7 +3140,7 @@
           {
             "speaker": "Riko",
             "en": "Wow! How many books are there?",
-            "ja": "わあ！本は なんさつ あるの？"
+            "ja": "わあ！ほんは なんさつ あるの？"
           },
           {
             "speaker": "Birimo",
@@ -3164,7 +3164,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ふるほんやさんで 本の 数や ねだんを きこう。How many ～? / How much is ～? 大きな 数で こたえてね",
+          "goalJa": "ふるほんやさんで ほんの かずや ねだんを きこう。How many ～? / How much is ～? おおきな かずで こたえてね",
           "starterEn": "Welcome to my old bookstore! I'm Riko. There are so many books here. Can you guess how many?",
           "targetExpressions": [
             "How many ～ are there?",
@@ -3565,14 +3565,14 @@
         ],
         "testPoints": [
           "That's too expensive. / Do you have a cheaper one? で ねだんの やりとりが できる",
-          "f / fe で おわる ことばの 複数形 -ves（knives, wolves）が よめる"
+          "f / fe で おわる ことばの ふくすうけい -ves（knives, wolves）が よめる"
         ]
       },
       "tpr": [
         {
           "en": "Look surprised!",
           "ja": "びっくりして！",
-          "action": "目を まるくする",
+          "action": "めを まるくする",
           "emoji": "😲"
         },
         {
@@ -3636,7 +3636,7 @@
       "teacherScript": "Hello, everyone! Today we're at a toy store. Haru finds a dancing robot. He loves it! But it's five thousand yen. Oh no! Today's sentence is: That's too expensive. Say it with me. That's too expensive. Good! Expensive means the price is high. Too expensive means it's more than you want to pay. たかすぎる、と いう ときは too expensive だよ。 Then you can ask, Do you have a cheaper one? Cheaper means it costs less. もっと やすいの、だよ。 Now, phonics. Knife. Knives. Wolf. Wolves. Scarf. Scarves. Calf. Calves. The f changes to v again. Knife ends in f-e, but it also becomes knives. Great! Here's a tip. When you find something good, say, I'll take it! That means, I want to buy this. Let's say it together. I'll take it! Now, let's look for a cheaper toy.",
       "conversation": {
         "scene": "A toy store, where Haru finds a robot that costs too much",
-        "sceneJa": "おもちゃ屋さんで、高すぎる ものを 見つける（店員さんは エマ先生）",
+        "sceneJa": "おもちゃやさんで、たかすぎる ものを みつける（てんいんさんは エマせんせい）",
         "lines": [
           {
             "speaker": "Haru",
@@ -3670,7 +3670,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "おもちゃ屋さんで That's too expensive. / Do you have a cheaper one? と いって、やすい ものを さがそう",
+          "goalJa": "おもちゃやさんで That's too expensive. / Do you have a cheaper one? と いって、やすい ものを さがそう",
           "starterEn": "Welcome to the toy store! I'm Birimo. This big teddy bear is only ten thousand yen!",
           "targetExpressions": [
             "That's too expensive.",
@@ -4053,7 +4053,7 @@
       "titleJa": "おつりです",
       "school": {
         "grade": "中1",
-        "topic": "お店の 人の ことば：That's ～ yen. / Here's your change.",
+        "topic": "おみせの ひとの ことば：That's ～ yen. / Here's your change.",
         "grammar": "That's ～ yen, please. / Here's your change. / Have a nice day!",
         "expressions": [
           {
@@ -4072,7 +4072,7 @@
         ],
         "testPoints": [
           "おみせの ひとの ことば（That's ～ yen. / Here's your change.）が いえる",
-          "-ies・-ys・-ves の 複数形を くらべて よめる"
+          "-ies・-ys・-ves の ふくすうけいを くらべて よめる"
         ]
       },
       "tpr": [
@@ -4119,7 +4119,7 @@
           "keys",
           "loaves"
         ],
-        "tipJa": "y の まえが 子音なら ies（strawberries）、母音なら そのまま s（toys, keys）。f は v に かえて es（loaves）。"
+        "tipJa": "y の まえが しいんなら ies（strawberries）、ぼいんなら そのまま s（toys, keys）。f は v に かえて es（loaves）。"
       },
       "vocab": [
         {
@@ -4147,12 +4147,12 @@
       "teacherScript": "Hello, everyone! Today is a special day at the market. It's Market Day! On Market Day, kids take care of the shops. Today, you are the shopkeeper! When a customer buys something, say the price. That's three hundred and fifty yen, please. Then the customer gives you money. Five hundred yen. Now you give back the change. Today's sentence is: Here's your change. Thank you! Say it with me. Here's your change. Thank you! Excellent! Change is the money you give back. おつりの ことを change と いうよ。 At the end, say, Have a nice day! Now, phonics. Strawberries. Toys. Keys. Loaves. Strawberry has r before the y, so it's i-e-s. Toy and key have a vowel before the y, so just add s. y の まえが 母音なら s だけ だよ。 Wonderful! OK, shopkeepers. Put on your aprons and smile!",
       "conversation": {
         "scene": "Market Day, when children take care of the shops and Riko is the cashier",
-        "sceneJa": "子どもが お店番を する マーケットデー",
+        "sceneJa": "こどもが おみせばんを する マーケットデー",
         "lines": [
           {
             "speaker": "Ms. Emma",
             "en": "Today is Market Day. Kids can take care of the shops!",
-            "ja": "きょうは マーケットデー。子どもが おみせばんを できるのよ！"
+            "ja": "きょうは マーケットデー。こどもが おみせばんを できるのよ！"
           },
           {
             "speaker": "Riko",
@@ -4563,7 +4563,7 @@
       "titleJa": "マーケットデーの おみせ",
       "school": {
         "grade": "中1",
-        "topic": "まとめ：4人の おみせで うり手と かい手（400回記念）",
+        "topic": "まとめ：4にんの おみせで うりてと かいて（400かいきねん）",
         "grammar": "Welcome! What would you like? / Can I have ～? / How much ～? / That's ～ yen. Here you go!",
         "expressions": [
           {
@@ -4581,7 +4581,7 @@
           }
         ],
         "testPoints": [
-          "うり手（Welcome! What would you like?）と かい手（Can I have ～? / How much ～?）の りょうほうが できる",
+          "うりて（Welcome! What would you like?）と かいて（Can I have ～? / How much ～?）の りょうほうが できる",
           "ブロック2 の つづり（-ies・-ys・-ves・-es）を よめる"
         ]
       },
@@ -4660,7 +4660,7 @@
       "teacherScript": "Congratulations, everyone! Today is lesson four hundred! 400かい、ほんとうに すごい！ To celebrate, we're opening our own shop at the market. You can be the seller or the buyer. The seller says, Welcome! What would you like? Today's sentence is: Welcome! What would you like? Say it with me. Welcome! What would you like? Great! The buyer says, Can I have two peaches, please? How much are they? And the seller says, That's two hundred yen. Here you go! Let's review our phonics. Berries. Keys. Knives. Boxes. Cherries. Four different ways to make two or more! Fantastic. Here's a tip for sellers. Talk in a big, friendly voice. Customers love a happy shop. Let's make a sign for our shop, too. Ready? Let's open the shop!",
       "conversation": {
         "scene": "The four friends open their own shop at the market to celebrate lesson 400",
-        "sceneJa": "4人が お店を 開いて、売り手と 買い手を する（400回記念）",
+        "sceneJa": "4にんが おみせを ひらいて、うりてと かいてを する（400かいきねん）",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -4685,7 +4685,7 @@
           {
             "speaker": "Birimo",
             "en": "Now I'm the seller! Try our cherries. They're the best in the market!",
-            "ja": "こんどは ぼくが うりて！さくらんぼ どうぞ。市場で いちばん だよ！"
+            "ja": "こんどは ぼくが うりて！さくらんぼ どうぞ。いちばで いちばん だよ！"
           },
           {
             "speaker": "Riko",

@@ -39,7 +39,7 @@ export function w14Question(item: LearningItemDef, rng: () => number): Pick<Ques
     if ((W14_NUMBER_FOCUS as readonly string[]).includes(f)) {
       const n = numberSpelling(w, focus);
       if (!n) continue;
-      return { promptJa: "きこえた 数の ただしい つづりは どれ？", choices: pick([n.answer, ...n.wrong]), answer: n.answer,
+      return { promptJa: "きこえた かずの ただしい つづりは どれ？", choices: pick([n.answer, ...n.wrong]), answer: n.answer,
         explanationJa: `ただしい つづりは「${n.answer}」。${n.tip}` };
     }
   }

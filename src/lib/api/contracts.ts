@@ -188,7 +188,7 @@ const QuestionSchema = z.object({
   audioText: z.string().optional().catch(undefined),
   playbackRate: z.number().optional().catch(undefined),
   display: z.string().optional().catch(undefined),
-  choices: z.array(z.object({ id: z.string(), label: str() })).optional().catch(undefined),
+  choices: z.array(z.object({ id: z.string(), label: str(), audio: z.string().optional().catch(undefined) })).optional().catch(undefined),
   answer: str(), explanationJa: str(),
   timeLimitMs: z.number().optional().catch(undefined),
 });
@@ -197,7 +197,13 @@ const LessonStepSchema = z.discriminatedUnion("kind", [
   z.object({ kind: z.literal("flashcards"), minutes: num(4), itemIds: safeArray(z.string()) }),
   z.object({ kind: z.literal("tpr"), minutes: num(4), itemIds: safeArray(z.string()) }),
   z.object({ kind: z.literal("phonics"), minutes: num(5), focus: safeArray(z.string()), words: safeArray(z.string()), tipJa: str(), examples: z.array(z.string()).optional(), spoken: z.array(z.string()).optional() }),
-  z.object({ kind: z.literal("school_expressions"), minutes: num(4), itemIds: safeArray(z.string()), testPoints: safeArray(z.string()) }),
+  z.object({
+    kind: z.literal("school_expressions"), minutes: num(4), itemIds: safeArray(z.string()), testPoints: safeArray(z.string()),
+    // run19 P1: 学年の 段階ごとの「かく」かわりの れんしゅう（listen = おとで えらぶ・word = ことば 1つ・sentence = 文）
+    mode: z.enum(["listen", "word", "sentence"]).optional().catch(undefined),
+    listen: z.array(z.object({ itemId: z.string(), ja: str(), answer: z.string(), options: safeArray(z.object({ id: z.string(), text: str() })) })).optional().catch(undefined),
+    wordItemIds: z.array(z.string()).optional().catch(undefined),
+  }),
   z.object({ kind: z.literal("pronunciation"), minutes: num(3), itemIds: safeArray(z.string()) }),
   z.object({ kind: z.literal("quiz"), minutes: num(4), questions: safeArray(QuestionSchema) }),
   z.object({ kind: z.literal("speed_listening"), minutes: num(3), rounds: safeArray(z.object({ rate: num(1), questions: safeArray(QuestionSchema) })) }),

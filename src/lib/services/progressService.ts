@@ -167,7 +167,7 @@ export async function completeLesson(userId: string, lessonNo: number, input: { 
 // ---------------------------------------------------------------------------
 export async function startTest(userId: string, assessmentId: string, opts: { arenaMode?: ArenaMode; reviewAlertId?: string }, now = new Date()) {
   const a = getAssessment(assessmentId) ?? treasureAssessment(assessmentId);
-  if (!a) return { ok: false as const, reasonJa: "テストが見つかりません" };
+  if (!a) return { ok: false as const, reasonJa: "テストが みつからないよ" };
 
   let fixedItemIds: string[] | undefined;
   if (a.kind === "TREASURE") {
@@ -269,7 +269,7 @@ export async function submitTest(
 
 async function startTestQuestionsForGrading(userId: string, input: { assessmentId: string; seed: number; arenaMode?: ArenaMode; reviewAlertId?: string }, now: Date) {
   const a = getAssessment(input.assessmentId) ?? treasureAssessment(input.assessmentId);
-  if (!a) return { ok: false as const, reasonJa: "テストが見つかりません" };
+  if (!a) return { ok: false as const, reasonJa: "テストが みつからないよ" };
   let fixedItemIds: string[] | undefined;
   if (a.kind === "TREASURE") {
     const alert = await prisma.reviewAlert.findFirst({ where: { id: input.reviewAlertId, userId } });
@@ -290,7 +290,7 @@ async function gradeQuestion(q: Question, value: string, strictness: Strictness)
   if (q.type === "speak") {
     const s = Number(value);
     const correct = Number.isFinite(s) && s >= 0.7;
-    return { questionId: q.id, correct, feedbackJa: correct ? "いい発音！" : "もう一回まねしてみよう！", explanationJa: correct ? undefined : q.explanationJa };
+    return { questionId: q.id, correct, feedbackJa: correct ? "いい はつおん！" : "もういちど まねして みよう！", explanationJa: correct ? undefined : q.explanationJa };
   }
   const correct = value === q.answer;
   const right = q.choices?.find((c) => c.id === q.answer)?.label ?? q.answer;

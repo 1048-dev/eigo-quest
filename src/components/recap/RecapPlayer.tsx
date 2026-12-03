@@ -181,7 +181,7 @@ export function RecapPlayer({ script, offline = false, initial }: { script: Reca
       <header className="rpg-wood p-3">
         <p className="font-title text-xs text-[var(--volt)]">🎬 きょうの まとめ ・ Lesson {script.lessonNo}</p>
         <h1 className="text-xl font-black">{script.title} <span className="text-base text-[var(--on-dark-2)]">{script.titleJa}</span></h1>
-        <ol className="mt-3 flex gap-1" aria-label="まとめの進み具合">
+        <ol className="mt-3 flex gap-1" aria-label="まとめの すすみぐあい">
           {script.chapters.map((c) => {
             const done = finished || (chapterNow && c.index < chapterNow.index);
             const now = !finished && chapterNow?.index === c.index;

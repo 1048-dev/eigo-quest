@@ -41,7 +41,7 @@ import type { YearlyState } from "../../src/lib/yearly/client";
 import type { YearlyAnswers, YearlyTest } from "../../src/lib/yearly/types";
 
 import { LessonPlayer, STEP_LABEL, type LoadedLesson } from "../../src/components/lesson/LessonPlayer";
-import { Flashcards, Phonics, Pronunciation, QuizRun, SchoolExpressions, SpeedListening, TeacherVideo, TprDrill } from "../../src/components/lesson/LessonSteps";
+import { Flashcards, ListenPicks, Phonics, Pronunciation, QuizRun, SchoolExpressions, SpeedListening, TeacherVideo, TprDrill } from "../../src/components/lesson/LessonSteps";
 import { ConversationStep, type Bubble, type ConversationInitial, type ConversationVariant } from "../../src/components/lesson/ConversationStep";
 import { TeacherVideoPlayer, VirtualClassroom } from "../../src/components/teacher/VirtualClassroom";
 import { SpeakCheck } from "../../src/components/speech/SpeakCheck";
@@ -211,7 +211,7 @@ export function lessonCases(lessonNo: number): LessonCases {
   steps.forEach((s, i) => push({
     where: `${L} プレイヤー ${i + 1}.${s.kind}`,
     el: <LessonPlayer data={data} offline={i % 2 === 1} initial={{ step: i }} />,
-    expect: [`Lesson ${lessonNo}`, lesson.title, lesson.titleJa, lesson.school.topic, ...steps.map((x) => STEP_LABEL[x.kind]), s.kind === "teacher_video" ? "せんせいを よんでいるよ" : null],
+    expect: [`Lesson ${lessonNo}`, lesson.title, lesson.titleJa, ...steps.map((x) => STEP_LABEL[x.kind]), s.kind === "teacher_video" ? "せんせいを よんでいるよ" : null],
   }));
   push({ where: `${L} プレイヤー おわり`, el: <LessonPlayer data={data} offline={false} initial={{ step: steps.length }} />, expect: ["きろくしています"] });
   // クリアの 画面（オフライン・つうしん できない とき の 2 とおり）
@@ -219,9 +219,9 @@ export function lessonCases(lessonNo: number): LessonCases {
   const gate = ok.nextTest && /^(mini|boss)-/.test(ok.nextTest) ? ok.nextTest : "";
   push({
     where: `${L} クリア`, el: <LessonPlayer data={data} offline initial={{ result: ok }} />,
-    expect: [`Lesson ${lessonNo} クリア！`, `+${ok.reward.total}`, ...(ok.reward.coins.length > 1 ? ok.reward.coins.map((c) => `${c.labelJa} +${c.amount}`) : []), "きょうのまとめを見る", gate ? (gate.startsWith("boss-") ? "ボスに いどむ" : "まとめテストへ") : lessonNo < TOTAL_LESSONS ? "つぎのレッスンへ" : "ぜんぶクリア", "今回のきろくとコインは保存されないよ"],
+    expect: [`Lesson ${lessonNo} クリア！`, `+${ok.reward.total}`, ...(ok.reward.coins.length > 1 ? ok.reward.coins.map((c) => `${c.labelJa} +${c.amount}`) : []), "きょうの まとめを みる", gate ? (gate.startsWith("boss-") ? "ボスに いどむ" : "まとめテストへ") : lessonNo < TOTAL_LESSONS ? "つぎのレッスンへ" : "ぜんぶクリア", "こんかいの きろくと コインは のこらないよ"],
   });
-  push({ where: `${L} クリア できない`, el: <LessonPlayer data={data} offline={false} initial={{ result: { ...ok, ok: false, reasonJa: "きょうは ここまでに しよう。" } }} />, expect: ["きょうは ここまでに しよう。", "クイズをもう一回"] });
+  push({ where: `${L} クリア できない`, el: <LessonPlayer data={data} offline={false} initial={{ result: { ...ok, ok: false, reasonJa: "きょうは ここまでに しよう。" } }} />, expect: ["きょうは ここまでに しよう。", "クイズを もういちど"] });
 
   for (const [si, s] of steps.entries()) {
     const at = `${L} ${si + 1}.${s.kind}`;
@@ -244,17 +244,29 @@ export function lessonCases(lessonNo: number): LessonCases {
       const exp = [s.tipJa, ...s.focus.map((f) => focusLabel(f).main), ...s.focus.map((f, i) => s.examples?.[i] || focusExampleWord(f, s.words)), ...s.words];
       push({ where: at, el: <Phonics focus={s.focus} words={s.words} tipJa={s.tipJa} examples={s.examples} spoken={s.spoken} onDone={noop} />, expect: exp });
       s.words.forEach((w, i) => push({ where: `${at} 「${w}」を ひからせる`, el: <Phonics focus={s.focus} words={s.words} tipJa={s.tipJa} examples={s.examples} spoken={s.spoken} onDone={noop} initial={{ lit: { word: w, n: Math.max(1, Math.ceil(w.length / 2)) } }} />, expect: i === 0 ? exp : [w] }));
+    } else if (s.kind === "school_expressions" && s.mode === "listen") {
+      // run19 P1: 1・2年は「おとで えらぼう」（タイプなし・英語の 字を 出さない）
+      const its = byIds(s.itemIds);
+      const picks = s.listen ?? [];
+      picks.forEach((p, k) => push({
+        where: `${at} おとで えらぼう ${k + 1}もんめ`, el: <ListenPicks items={its} picks={picks} onDone={noop} initial={{ index: k }} />,
+        expect: [...(k === 0 ? its.map((i) => i.ja) : []), `「${p.ja}」は どれ？`, ...p.options.map((_, n) => `🔊 ${n + 1}`), "これ！"],
+      }));
+      push({ where: `${at} おとで えらぼう（SchoolExpressions）`, el: <SchoolExpressions items={its} testPoints={s.testPoints} mode="listen" listen={picks} onDone={noop} />, expect: ["がっこうで つかう えいご", ...(picks[0] ? [`「${picks[0].ja}」は どれ？`] : [])] });
     } else if (s.kind === "school_expressions") {
       const its = byIds(s.itemIds);
-      const core = its.filter((i) => i.schoolCore);
-      const base = [...s.testPoints, ...its.flatMap((i) => [i.text, i.ja])];
+      const word = s.mode === "word";
+      const writeItems = byIds(s.wordItemIds ?? []);
+      const core = word ? writeItems : its.filter((i) => i.schoolCore);
+      const base = [...(word ? [] : s.testPoints), ...its.flatMap((i) => [i.text, i.ja])];
+      const mk = (initial?: Parameters<typeof SchoolExpressions>[0]["initial"]) => <SchoolExpressions items={its} testPoints={s.testPoints} mode={s.mode} writeItems={writeItems} onDone={noop} initial={initial} />;
       core.forEach((t, k) => {
-        push({ where: `${at} ${k + 1}こめ`, el: <SchoolExpressions items={its} testPoints={s.testPoints} onDone={noop} initial={{ index: k }} />, expect: [...(k === 0 ? base : []), `かいてみよう：「${t.ja}」`] });
+        push({ where: `${at} ${k + 1}こめ`, el: mk({ index: k }), expect: [...(k === 0 ? base : []), word ? "ことばを かいてみよう" : `かいてみよう：「${t.ja}」`, ...(word ? [`「${t.ja}」`] : [])] });
         for (const [verdict, label] of [["PASS", "⭕ ごうかく"], ["RETRY", "🟡 さいちょうせん"], ["FAIL", "❌ ざんねん"]] as const) {
-          push({ where: `${at} ${k + 1}こめ ${verdict}`, el: <SchoolExpressions items={its} testPoints={s.testPoints} onDone={noop} initial={{ index: k, text: t.text, res: { verdict, feedbackJa: "テストの ことば" } }} />, expect: [`${label}：テストの ことば`, "つぎ"] });
+          push({ where: `${at} ${k + 1}こめ ${verdict}`, el: mk({ index: k, text: t.text, res: { verdict, feedbackJa: "テストの ことば" } }), expect: [`${label}：テストの ことば`, "つぎ"] });
         }
       });
-      push({ where: `${at} おわり`, el: <SchoolExpressions items={its} testPoints={s.testPoints} onDone={noop} initial={{ index: core.length }} />, expect: base });
+      push({ where: `${at} おわり`, el: mk({ index: core.length }), expect: base });
     } else if (s.kind === "pronunciation") {
       const its = byIds(s.itemIds);
       its.forEach((it, i) => {
@@ -273,7 +285,7 @@ export function lessonCases(lessonNo: number): LessonCases {
       push({ where: `${at} 3かい だめ`, el: <SpeakCheck target={t0} model={async () => {}} onFinish={noop} initial={{ phase: "gaveUp", tries: 3 }} />, expect: ["よく がんばったね", "もういちど", "つぎへ ▶"] });
       push({ where: `${at} マイク なし（いえたよ）`, el: <SpeakCheck target={t0} model={async () => {}} onFinish={noop} initial={{ phase: "manual", micIssue: "unavailable" }} />, expect: ["いえたよ！", "もういちど きく"] });
       push({ where: `${at} いえた あと`, el: <Pronunciation items={its} onDone={noop} initial={{ index: 0, finished: true }} />, expect: ["つぎの ことば ▶"] });
-      push({ where: `${at} マイク なし`, el: <SpeakButton target={its[0]?.text ?? "Hello"} itemId="x" onDone={noop} initial={{ state: "unsupported" }} />, expect: ["マイク判定に対応していません"] });
+      push({ where: `${at} マイク なし`, el: <SpeakButton target={its[0]?.text ?? "Hello"} itemId="x" onDone={noop} initial={{ state: "unsupported" }} />, expect: ["マイクが つかえないよ", "いえたよ！"] });
     } else if (s.kind === "quiz") {
       s.questions.forEach((q, i) => {
         const e = qExpect(q);
@@ -367,7 +379,7 @@ export function testUnits(): TestUnit[] {
   return out;
 }
 
-const TEST_TITLES: Record<string, string> = { DAILY_CHECK: "復習クエスト", MINI: "まとめテスト", BOSS: "ボス戦", ARENA: "復習アリーナ", TREASURE: "お宝クエスト" };
+const TEST_TITLES: Record<string, string> = { DAILY_CHECK: "ふくしゅうクエスト", MINI: "まとめテスト", BOSS: "ボスせん", ARENA: "ふくしゅうアリーナ", TREASURE: "おたからクエスト" };
 
 function assessmentOf(id: string): AssessmentDef {
   const a = getAssessment(id);
@@ -387,7 +399,7 @@ export function testCases(u: TestUnit): { cases: RenderCase[]; questions: number
   const cases: RenderCase[] = qs.map((q, i) => ({
     where: `${T} ${i + 1}もんめ ${q.type}`,
     el: <TestRunner {...base} initial={{ session, idx: i }} />,
-    expect: [head, `${i + 1} / ${qs.length}`, a.kind === "BOSS" ? "遺跡のボス" : null, ...qExpect(q), q.type === "spell" ? "こたえる" : null, q.type === "speak" ? "🎤 いってみる" : null],
+    expect: [head, `${i + 1} / ${qs.length}`, a.kind === "BOSS" ? "いせきの ボス" : null, ...qExpect(q), q.type === "spell" ? "こたえる" : null, q.type === "speak" ? "🎤 いってみる" : null],
   }));
   const right = qs.map((q) => ({ questionId: q.id, value: q.type === "speak" ? "0.95" : q.answer }));
   const wrong = qs.map((q) => ({ questionId: q.id, value: q.type === "speak" ? "0.1" : q.type === "spell" ? "" : "zz" }));
@@ -400,9 +412,9 @@ export function testCases(u: TestUnit): { cases: RenderCase[]; questions: number
     cases.push({
       where: `${T} 結果 ${label}`,
       el: <TestRunner {...base} initial={{ session, result: r }} />,
-      expect: [r.passed ? "ごうかく！" : "おしい！もう一回ちょうせんしよう", `せいかいりつ ${Math.round(r.score * 100)}%`, ...r.reward.coins.map((c) => `+${c.amount} ${c.labelJa}`),
-        r.unlocksLesson ? `Lesson ${r.unlocksLesson} がひらいた` : null, wrongFb.length ? "まちがえた問題のかいせつ" : null,
-        ...wrongFb.flatMap((f) => [f.feedbackJa, f.explanationJa, f.correctAnswer]), (!r.passed || a.kind === "ARENA") ? (a.kind === "ARENA" ? "もう一周！" : "もう一回！") : null],
+      expect: [r.passed ? "ごうかく！" : "おしい！もういちど ちょうせんしよう", `せいかいりつ ${Math.round(r.score * 100)}%`, ...r.reward.coins.map((c) => `+${c.amount} ${c.labelJa}`),
+        r.unlocksLesson ? `Lesson ${r.unlocksLesson} がひらいた` : null, wrongFb.length ? "まちがえた もんだいの かいせつ" : null,
+        ...wrongFb.flatMap((f) => [f.feedbackJa, f.explanationJa, f.correctAnswer]), (!r.passed || a.kind === "ARENA") ? (a.kind === "ARENA" ? "もういっしゅう！" : "もういちど！") : null],
     });
   }
   cases.push({ where: `${T} さいてんちゅう`, el: <TestRunner {...base} initial={{ session, submitting: true }} />, expect: ["さいてんちゅう"] });
@@ -508,7 +520,7 @@ export function yearlyCases(test: YearlyTest): RenderCase[] {
       const showPrompt = item.prompt && (section === "reading" || item.format === "dialog" || item.format === "passage");
       const exp = [item.promptJa, showPrompt ? item.prompt : null, ...(item.format === "picture" ? [] : item.choices), passage?.title, ...(passage?.lines ?? []), section === "listening" ? "きく（のこり" : null, `${i + 1} / ${list.length}`];
       out.push({ where: `${Y} ${section} ${i + 1}`, el: <YearlyView state={state} test={test} initial={{ phase: section, idx: i }} />, expect: exp });
-      out.push({ where: `${Y} ${section} ${i + 1} えらんだ`, el: <YearlyView state={state} test={test} initial={{ phase: section, idx: i, answers: { ...sample } }} />, expect: [i + 1 < list.length ? "つぎへ ▶" : section === "listening" ? "つぎは 読む ▶" : "つぎは 話す ▶"] });
+      out.push({ where: `${Y} ${section} ${i + 1} えらんだ`, el: <YearlyView state={state} test={test} initial={{ phase: section, idx: i, answers: { ...sample } }} />, expect: [i + 1 < list.length ? "つぎへ ▶" : section === "listening" ? "つぎは よむ ▶" : "つぎは はなす ▶"] });
     });
   }
   test.speaking.prompts.forEach((p, i) => {
@@ -516,7 +528,7 @@ export function yearlyCases(test: YearlyTest): RenderCase[] {
     out.push({ where: `${Y} speaking ${i + 1} こたえた`, el: <YearlyView state={state} test={test} initial={{ phase: "speaking", idx: i, answers: sample }} />, expect: [p.readText ?? p.sample] });
   });
   out.push(
-    { where: `${Y} writing`, el: <YearlyView state={state} test={test} initial={{ phase: "writing" }} />, expect: [test.writing.promptEn, test.writing.promptJa, ...(test.writing.email ?? []), ...(test.writing.items ?? []).map((x) => x.hintJa), "おわり（さいてんする）"] },
+    { where: `${Y} writing`, el: <YearlyView state={state} test={test} initial={{ phase: "writing" }} />, expect: [test.writing.promptEn, test.stage === 1 && test.writing.kind === "words" ? "🔊で きいて あう ことばを えらぼう" : test.writing.promptJa, ...(test.writing.email ?? []), ...(test.writing.items ?? []).map((x) => x.hintJa), test.stage === 1 ? "これ！" : null, "おわり（さいてんする）"] },
     { where: `${Y} writing 書いた`, el: <YearlyView state={state} test={test} initial={{ phase: "writing", answers: sample }} />, expect: [test.writing.kind === "words" ? null : test.writing.sample] },
     { where: `${Y} さいてんちゅう`, el: <YearlyView state={state} test={test} initial={{ phase: "submitting" }} />, expect: ["さいてんちゅう"] },
     {

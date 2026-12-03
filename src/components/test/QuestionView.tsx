@@ -4,7 +4,7 @@
  */
 import { useEffect, useRef, useState } from "react";
 import type { PublicQuestion } from "@/lib/curriculum/questions";
-import { playItemAudio } from "@/lib/speech/tts";
+import { playItemAudio, speakItem } from "@/lib/speech/tts";
 import { BrowserPronunciationScorer, type PronunciationResult } from "@/lib/speech/pronunciation";
 
 export interface AnswerEvent {
@@ -69,12 +69,22 @@ export function QuestionView({ q, onAnswer, disabled, e2eAnswer }: { q: PublicQu
 
       {q.choices && (
         <div className="mt-4 grid grid-cols-2 gap-3">
-          {q.choices.map((c) => (
-            <button key={c.id} disabled={disabled} onClick={() => onAnswer({ value: c.id, responseMs: elapsed() })} {...(process.env.E2E === "1" && c.id === e2eAnswer ? { "data-e2e-correct": "1" } : {})}
-              className="card min-h-20 border-2 border-transparent p-3 text-2xl font-black hover:border-[var(--accent)] disabled:opacity-60">
-              {c.label}
-            </button>
-          ))}
+          {q.choices.map((c) => {
+            const pick = (
+              <button key={c.id} disabled={disabled} onClick={() => onAnswer({ value: c.id, responseMs: elapsed() })} {...(process.env.E2E === "1" && c.id === e2eAnswer ? { "data-e2e-correct": "1" } : {})}
+                className={`card min-h-20 w-full border-2 border-transparent p-3 font-black hover:border-[var(--accent)] disabled:opacity-60 ${c.label.length > 14 ? "text-lg" : "text-2xl"} ${c.audio ? "pb-12" : ""}`}>
+                {c.label}
+              </button>
+            );
+            if (!c.audio) return pick;
+            // run19 P1: 字が よめなくても 🔊で きいて えらべる（えらぶ ボタンとは べつ）
+            return (
+              <div key={c.id} className="relative" data-testid="choice-with-audio">
+                {pick}
+                <button type="button" className="btn absolute bottom-1 left-1/2 -translate-x-1/2 bg-[var(--surface)] px-4 py-1 text-base" onClick={() => void speakItem(c.audio!)} aria-label={`${c.label} を きく`}>🔊</button>
+              </div>
+            );
+          })}
         </div>
       )}
 
@@ -118,7 +128,13 @@ export function SpeakButton({ target, itemId, onDone, disabled, initial }: {
         <button className="btn bg-[var(--surface)]" onClick={() => playItemAudio(itemId, target)}>🔊 おてほん</button>
         <button className="btn btn-primary" onClick={start} disabled={disabled || state === "listening"}>{state === "listening" ? "🎙️ きいてるよ…" : "🎤 いってみる"}</button>
       </div>
-      {state === "unsupported" && <p className="text-sm text-[var(--ng)]">このブラウザはマイク判定に対応していません（Chrome / Safari 推奨）</p>}
+      {state === "unsupported" && (
+        <div className="text-center">
+          <p className="text-sm text-[var(--ng)]">この ブラウザでは マイクが つかえないよ。おてほんを きいて、こえに だして いってみよう。</p>
+          {/* run19: マイクが なくても すすめる（SpeakCheck の「いえたよ！」と おなじ） */}
+          <button className="btn btn-primary mt-2" disabled={disabled} onClick={() => onDone({ transcript: "", confidence: 0, score: 0.7, stars: 1, wordResults: [] })}>いえたよ！</button>
+        </div>
+      )}
       {last && (
         <div className="text-center">
           <p className="text-3xl">{"⭐".repeat(last.stars)}{"☆".repeat(3 - last.stars)}</p>

@@ -358,7 +358,7 @@ async function trialLane(browser: Browser, A: Tab) {
       await A.page.waitForURL(/\/test\/mini-1-5$/);
     }, { wrongFirst: 1 });
     await check(S, `まとめテスト ${r.id}: ${r.answered} 問（${Object.entries(r.types).map(([k, v]) => `${k} ${v}`).join("・")}）→ ${r.title}（${r.rate}）${r.unlock}`, r.title === "ごうかく！" && !r.offline && r.unlock.includes("Lesson 6"), r, A.page);
-    await check(S, "まちがえた 問題の かいせつが 出る", await A.page.getByRole("heading", { name: /まちがえた問題のかいせつ/ }).isVisible().catch(() => false), undefined, A.page);
+    await check(S, "まちがえた 問題の かいせつが 出る", await A.page.getByRole("heading", { name: /まちがえた(問題の|\s*もんだいの\s*)かいせつ/ }).isVisible().catch(() => false), undefined, A.page);
     await shot(A.page, "test-result");
   });
 

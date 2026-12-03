@@ -24,10 +24,10 @@ import type { YearlyAnswers, YearlyTest } from "@/lib/yearly/types";
 export type YearlyPhase = "intro" | "listening" | "reading" | "speaking" | "writing" | "submitting" | "result";
 type Phase = YearlyPhase;
 const SECTION: Record<"listening" | "reading" | "speaking" | "writing", { icon: string; ja: string }> = {
-  listening: { icon: "👂", ja: "聞く" },
-  reading: { icon: "📖", ja: "読む" },
-  speaking: { icon: "🗣️", ja: "話す" },
-  writing: { icon: "✏️", ja: "書く" },
+  listening: { icon: "👂", ja: "きく" },
+  reading: { icon: "📖", ja: "よむ" },
+  speaking: { icon: "🗣️", ja: "はなす" },
+  writing: { icon: "✏️", ja: "かく" },
 };
 const ORDER = ["listening", "reading", "speaking", "writing"] as const;
 
@@ -256,6 +256,7 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
     body = (
       <WritingTaskView
         task={test.writing}
+        stage={test.stage}
         text={answers.writingText ?? ""}
         words={answers.writingWords ?? []}
         onText={(t) => setAnswers((a) => ({ ...a, writingText: t }))}

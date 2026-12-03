@@ -21,7 +21,7 @@ import { TestStartResponseSchema, TestSubmitResponseSchema, type TestStartRespon
 
 export type Session = Omit<TestStartResponse, "assessment"> & { assessment: NonNullable<TestStartResponse["assessment"]> };
 
-const TITLES: Record<string, string> = { DAILY_CHECK: "復習クエスト", MINI: "まとめテスト", BOSS: "ボス戦", ARENA: "復習アリーナ", TREASURE: "お宝クエスト" };
+const TITLES: Record<string, string> = { DAILY_CHECK: "ふくしゅうクエスト", MINI: "まとめテスト", BOSS: "ボスせん", ARENA: "ふくしゅうアリーナ", TREASURE: "おたからクエスト" };
 
 /** はじめの 状態（npm run check:render が とちゅう・結果の 画面を サーバーで 描くため。ふだんは わたさない。わたすと 問題を とりに いかない） */
 export interface TestRunnerInitial {
@@ -78,7 +78,7 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
         // おためしの きろく（オフラインのときだけ。つながるときは DB の おためし学習者に入る）: あとで 子どもに ひきつげる
         if (r.ok && r.data.ok && r.data.offline) recordTrialTest(assessmentId, { passed: r.data.passed, coins: r.data.reward.total });
         if (r.ok && r.data.ok) setResult(r.data);
-        else setError(r.data.reasonJa || r.error || "もう一回ためしてね。");
+        else setError(r.data.reasonJa || r.error || "もういちど ためしてね。");
       })
       // run10 P4: 電波が なく、ブラウザの 採点に いる データも 読めなかった → こたえは のこして「もう一回 さいてん」
       // （まえは さいごの 問題に もどるだけで、おしても なにも おきなかった）
@@ -107,8 +107,8 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
       <div className="card rpg-rivets p-6 text-center">
         <div className="flex justify-center" aria-hidden><StandingFigure id="birimo" mood="worried" height={100} /></div>
         <h2 className="font-title mt-2 text-xl text-[var(--gold-dark)]">でんぱが とどかないみたい</h2>
-        <p className="mt-2 text-[var(--ink-2)]">こたえは ぜんぶ のこっているよ。つながったら「もう一回 さいてん」を おしてね。</p>
-        <button className="btn btn-coin mt-4 w-full" onClick={() => submit(answers)}>もう一回 さいてん</button>
+        <p className="mt-2 text-[var(--ink-2)]">こたえは ぜんぶ のこっているよ。つながったら「もういちど さいてん」を おしてね。</p>
+        <button className="btn btn-coin mt-4 w-full" onClick={() => submit(answers)}>もういちど さいてん</button>
         <Link className="btn btn-primary mt-3 block" href="/map">マップへ</Link>
       </div>
     );
@@ -129,7 +129,7 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
               <StandingFigure id="birimo" mood="cheer" height={84} />
             </>)}
           </div>
-          <h2 className="font-title mt-2 text-2xl text-[var(--gold-dark)]">{result.passed ? "ごうかく！" : "おしい！もう一回ちょうせんしよう"}</h2>
+          <h2 className="font-title mt-2 text-2xl text-[var(--gold-dark)]">{result.passed ? "ごうかく！" : "おしい！もういちど ちょうせんしよう"}</h2>
           <p className="mt-1 text-[var(--ink-2)]">せいかいりつ {Math.round(result.score * 100)}%（ごうかくライン {Math.round(result.passRate * 100)}%）</p>
           {result.reward.coins.map((c, i) => <p key={i} className="mt-2 text-lg font-black text-[var(--coin)]">🪙 +{c.amount} {c.labelJa}</p>)}
           {result.reward.rareGachaTickets > 0 && <p className="mt-2 text-lg font-black">🎟️ レアガチャけん ×{result.reward.rareGachaTickets}</p>}
@@ -137,12 +137,12 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
             <p className="font-title mt-3 text-3xl text-[var(--coin)]">🎉 ぜんぶクリア！ 🎉</p>
           )}
           {result.unlocksLesson && <p className="mt-2 font-bold">🔓 Lesson {result.unlocksLesson} がひらいた！</p>}
-          {offline && <div className="mt-3"><OfflineNote show note="今回のきろくとコインは保存されないよ" /></div>}
+          {offline && <div className="mt-3"><OfflineNote show note="こんかいの きろくと コインは のこらないよ" /></div>}
         </div>
 
         {wrong.length > 0 && (
           <div className="card p-5">
-            <h3 className="font-black">📘 まちがえた問題のかいせつ</h3>
+            <h3 className="font-black">📘 まちがえた もんだいの かいせつ</h3>
             <ul className="mt-3 space-y-3">
               {wrong.map((f) => (
                 <li key={f.questionId} className="rounded-xl bg-[var(--bg)] p-3">
@@ -156,7 +156,7 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
         )}
 
         <div className="flex gap-3">
-          {(!result.passed || kind === "ARENA") && <button className="btn btn-coin flex-1" onClick={start}>{kind === "ARENA" ? "もう一周！" : "もう一回！"}</button>}
+          {(!result.passed || kind === "ARENA") && <button className="btn btn-coin flex-1" onClick={start}>{kind === "ARENA" ? "もういっしゅう！" : "もういちど！"}</button>}
           <Link className="btn btn-primary flex-1 text-center" href="/map">マップへ</Link>
         </div>
       </div>
@@ -189,7 +189,7 @@ function BossHp({ total, answered }: { total: number; answered: number }) {
       </div>
       <span className="font-title text-lg text-[var(--volt)]">VS</span>
       <div className="flex-1">
-        <p className="font-title text-xs text-[var(--on-dark-2)]">遺跡のボス・アンブラ・ドラゴン</p>
+        <p className="font-title text-xs text-[var(--on-dark-2)]">いせきの ボス・アンブラ・ドラゴン</p>
         <div className="rpg-gauge mt-1"><span style={{ width: `${100 - (answered / total) * 100}%`, ["--gauge" as string]: "linear-gradient(90deg,#ff6fa5,#e5484d)" }} /></div>
       </div>
       <MonsterFigure id="mon-006" size={56} flip className="bob" />

@@ -54,6 +54,27 @@ export const worldOfLesson = (lessonNo: number) => Math.max(1, Math.ceil(lessonN
 export const stageOfLesson = (lessonNo: number) => stageOfWorld(worldOfLesson(lessonNo));
 export const levelOfLesson = (lessonNo: number) => levelOfWorld(worldOfLesson(lessonNo));
 
+// ---------------------------------------------------------------------------
+// run19 P1・P5: 子どもの 学年（1年 = 約 200 レッスン）と「できる こと」の 段階
+// ---------------------------------------------------------------------------
+export const LESSONS_PER_SCHOOL_YEAR = 200;
+/** L1〜200 = 1年生 … L1001〜1200 = 6年生（6さいで はじめる めやす） */
+export const gradeOfLesson = (lessonNo: number) => Math.min(6, Math.max(1, Math.ceil(lessonNo / LESSONS_PER_SCHOOL_YEAR)));
+
+/**
+ * できる ことの 段階（BRIEF run19）
+ *  - listen（1・2年 = L1〜400）: 字は まだ よめない・かけない。タイプも、英語を よまないと こたえられない 問題も 出さない
+ *    （きく・絵・はなす・「きいて えらぶ」。英語の 文字の 選択肢には かならず 🔊）。フォニックスの その回で ならう 文字（s・sh・ai など）は よい
+ *  - letters（3・4年 = L401〜800）: 文字と みじかい ことば 1つは 見せて よい。ことば 1つの つづりは れんしゅうだけ（ゲートでは きめない）
+ *  - write（5・6年 = L801〜）: 文を かく（いままでどおり）
+ */
+export type GradeBand = "listen" | "letters" | "write";
+export const LISTEN_BAND_LAST_LESSON = 400;
+export const LETTERS_BAND_LAST_LESSON = 800;
+export function gradeBand(lessonNo: number): GradeBand {
+  return lessonNo <= LISTEN_BAND_LAST_LESSON ? "listen" : lessonNo <= LETTERS_BAND_LAST_LESSON ? "letters" : "write";
+}
+
 export function stageDef(stage: number): StageDef {
   return STAGES.find((s) => s.stage === stage) ?? STAGES[0];
 }

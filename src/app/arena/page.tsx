@@ -13,6 +13,7 @@ import { readLocalProgress } from "@/lib/offline/localProgress";
 import { MapResponseSchema, type MapResponse } from "@/lib/api/contracts";
 import { COIN_RULES } from "@/lib/domain/config";
 import type { CharacterId } from "@/lib/game/characters";
+import { gradeBand } from "@/lib/curriculum/stages";
 
 const MODES: { mode: string; label: string; buddy: CharacterId }[] = [
   { mode: "MIXED", label: "ミックス", buddy: "haru" },
@@ -41,9 +42,9 @@ export default function ArenaPage() {
 
   return (
     <div className="space-y-5">
-      <HeroScene title="復習アリーナ" subtitle="なんどでも ちょうせんOK！" variant="arena" />
+      <HeroScene title="ふくしゅうアリーナ" subtitle="なんどでも ちょうせんOK！" variant="arena" />
       <OfflineNote show={offline} note="コインは きろくされないよ" />
-      <CompanionBubble line={{ mood: "excited", text: `1回 🪙${COIN_RULES.arenaPlay}（1日${COIN_RULES.arenaFullRewardPlaysPerDay}回まで）もらえるビリ！わすれかけの もんだいが でやすいビリ。` }} />
+      <CompanionBubble line={{ mood: "excited", text: `1かい 🪙${COIN_RULES.arenaPlay}（1にち ${COIN_RULES.arenaFullRewardPlaysPerDay}かい まで）もらえるビリ！わすれかけの もんだいが でやすいビリ。` }} />
 
       {arenas.length === 0 && (
         <div className="card rpg-rivets relative mt-10 flex items-center gap-3 p-5">
@@ -59,7 +60,8 @@ export default function ArenaPage() {
           <p className="font-title text-lg text-[var(--gold-dark)]">{a.unlocked ? "🏟️" : "🔒"} {a.titleJa}</p>
           {a.unlocked && (
             <div className="mt-3 grid grid-cols-4 gap-2">
-              {MODES.map((m) => (
+              {/* run19 P1: 1・2年（L1〜400 の アリーナ）は タイプしない →「ひっき」は 出さない */}
+              {MODES.filter((m) => m.mode !== "WRITING" || gradeBand(a.assessment.rangeEnd) !== "listen").map((m) => (
                 <Link key={m.mode} href={`/test/${encodeURIComponent(a.assessment.id)}?mode=${m.mode}`}
                   className="btn flex flex-col items-center gap-1 px-1 py-2 text-xs">
                   <Portrait id={m.buddy} size={34} />{m.label}

@@ -101,12 +101,12 @@
       "teacherScript": "ワールド9 そらの大陸へ ようこそ！きょうから 小6。「I'm good at drawing.」で とくいな ことを いおう。ar は くちを おおきく「アー」！",
       "conversation": {
         "scene": "The first day on the Sky Continent: making This Is Me cards",
-        "sceneJa": "そらの大陸の はじめての 日。じこしょうかいカードづくり",
+        "sceneJa": "そらのたいりくの はじめての ひ。じこしょうかいカードづくり",
         "lines": [
           {
             "speaker": "Ms. Emma",
             "en": "Welcome to the Sky Continent! Let's make This Is Me cards.",
-            "ja": "そらの大陸へ ようこそ！「これが わたし」カードを つくろう。"
+            "ja": "そらのたいりくへ ようこそ！「これが わたし」カードを つくろう。"
           },
           {
             "speaker": "Haru",
@@ -479,7 +479,7 @@
             "kind": "wrap",
             "lang": "mix",
             "say": "Great first day! You can say \"I'm good at\" and ask \"What are you good at?\" ar の ことばも よめたね。Next, talk with Haru! このあと ハルくんと おはなし してみてね。See you!",
-            "subtitleJa": "はじめての 日、よく できたね！ I'm good at で とくいな ことが いえて、What are you good at? と きけるね。ar の ことばも よめたね。このあと ハルくんと おはなし してみてね。またね！",
+            "subtitleJa": "はじめての ひ、よく できたね！ I'm good at で とくいな ことが いえて、What are you good at? と きけるね。ar の ことばも よめたね。このあと ハルくんと おはなし してみてね。またね！",
             "subtitleEn": "Great first day! You can say \"I'm good at\" and ask \"What are you good at?\" Next, talk with Haru! See you!",
             "gesture": "wave",
             "slide": {
@@ -2467,7 +2467,7 @@
       "titleJa": "なんじに おきる？",
       "school": {
         "grade": "小6",
-        "topic": "学校生活と1日：おきる じかん・ねる じかん",
+        "topic": "がっこうせいかつと1にち：おきる じかん・ねる じかん",
         "grammar": "What time do you get up? ― I get up at ～.",
         "expressions": [
           {
@@ -2954,7 +2954,7 @@
       "titleJa": "たいてい あるいて いくよ",
       "school": {
         "grade": "小6",
-        "topic": "学校生活と1日：いつもの こと",
+        "topic": "がっこうせいかつと1にち：いつもの こと",
         "grammar": "I usually ～. / How do you go to school?",
         "expressions": [
           {
@@ -3167,7 +3167,7 @@
             "kind": "words",
             "lang": "mix",
             "say": "Breakfast. The first meal of the day. Yum! Breakfast! あさごはん だよ。",
-            "subtitleJa": "breakfast。1日で さいしょの ごはん。おいしい！ breakfast！「あさごはん」だよ。",
+            "subtitleJa": "breakfast。1にちで さいしょの ごはん。おいしい！ breakfast！「あさごはん」だよ。",
             "subtitleEn": "Breakfast. The first meal of the day. Yum! Breakfast!",
             "gesture": "mime",
             "slide": {
@@ -3438,10 +3438,10 @@
       "world": 9,
       "reviewed": "run9",
       "title": "A Day at Sky School",
-      "titleJa": "そらの がっこうの 1日",
+      "titleJa": "そらの がっこうの 1にち",
       "school": {
         "grade": "小6",
-        "topic": "学校生活と1日：いつも・ときどき",
+        "topic": "がっこうせいかつと1にち：いつも・ときどき",
         "grammar": "I always ～. / I sometimes ～.",
         "expressions": [
           {
@@ -3459,7 +3459,7 @@
           }
         ],
         "testPoints": [
-          "always・sometimes を つかって がっこうの 1日を いえる",
+          "always・sometimes を つかって がっこうの 1にちを いえる",
           "or（オー）の ことばを よめる"
         ]
       },
@@ -3531,12 +3531,12 @@
       "teacherScript": "「I always eat lunch with my friends.」 always は いつも、sometimes は ときどき。or の ながい ことばにも チャレンジ！",
       "conversation": {
         "scene": "Showing a school day video on the Sky Continent",
-        "sceneJa": "そらの がっこうの 1日を ビデオで しょうかい",
+        "sceneJa": "そらの がっこうの 1にちを ビデオで しょうかい",
         "lines": [
           {
             "speaker": "Haru",
             "en": "Good morning! This is my school day.",
-            "ja": "おはよう！ぼくの がっこうの 1日だよ。"
+            "ja": "おはよう！ぼくの がっこうの 1にちだよ。"
           },
           {
             "speaker": "Riko",
@@ -3560,7 +3560,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "I always ～. / I sometimes ～. で がっこうの 1日を つたえよう（がっこうの なまえは いわなくて OK）",
+          "goalJa": "I always ～. / I sometimes ～. で がっこうの 1にちを つたえよう（がっこうの なまえは いわなくて OK）",
           "starterEn": "I always eat lunch with my friends. What do you do at lunchtime?",
           "targetExpressions": [
             "I always ～.",
@@ -3582,11 +3582,11 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Lights, camera, action! Today Haru is making a video. A day at sky school! ビデオで がっこうの 1日を しょうかい！",
-            "subtitleJa": "ライト、カメラ、アクション！ きょうは ハルくんが ビデオを つくるよ。そらの がっこうの 1日！ ビデオで がっこうの 1日を しょうかい！",
+            "subtitleJa": "ライト、カメラ、アクション！ きょうは ハルくんが ビデオを つくるよ。そらの がっこうの 1にち！ ビデオで がっこうの 1にちを しょうかい！",
             "subtitleEn": "Lights, camera, action! Today Haru is making a video. A day at sky school!",
             "gesture": "wave",
             "slide": {
-              "title": "そらの がっこうの 1日",
+              "title": "そらの がっこうの 1にち",
               "items": [
                 "A Day at Sky School"
               ],
@@ -3676,7 +3676,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Haru starts the video. Good morning! This is my school day. Riko waves. I always eat lunch with my friends. Today we have curry! カレー、いいね！",
-            "subtitleJa": "ハルくんが ビデオを スタート。「おはよう！ ぼくの がっこうの 1日だよ。」 リコちゃんが てを ふる。「いつも ともだちと きゅうしょくを たべるの。きょうは カレー！」 カレー、いいね！",
+            "subtitleJa": "ハルくんが ビデオを スタート。「おはよう！ ぼくの がっこうの 1にちだよ。」 リコちゃんが てを ふる。「いつも ともだちと きゅうしょくを たべるの。きょうは カレー！」 カレー、いいね！",
             "subtitleEn": "Haru starts the video. Good morning! This is my school day. Riko waves. I always eat lunch with my friends. Today we have curry!",
             "gesture": "open_hands",
             "slide": {
@@ -3861,7 +3861,7 @@
             "kind": "repeat",
             "lang": "mix",
             "say": "Your turn! Tell me about your school day. I always... I sometimes... じぶんの する ことで いってね。",
-            "subtitleJa": "あなたの ばん！ あなたの がっこうの 1日を おしえて。I always…。I sometimes…。じぶんの する ことで いってね。",
+            "subtitleJa": "あなたの ばん！ あなたの がっこうの 1にちを おしえて。I always…。I sometimes…。じぶんの する ことで いってね。",
             "subtitleEn": "Your turn! Tell me about your school day. I always... I sometimes...",
             "gesture": "open_hands",
             "slide": {
@@ -3910,7 +3910,7 @@
             "kind": "wrap",
             "lang": "mix",
             "say": "Great video! You can talk about your school day with always and sometimes. And you can read morning and popcorn. Next, talk with Birimo! このあと ビリモと おはなし してみてね。See you!",
-            "subtitleJa": "すてきな ビデオ！ always と sometimes で がっこうの 1日を はなせたね。morning と popcorn も よめたね。このあと ビリモと おはなし してみてね。またね！",
+            "subtitleJa": "すてきな ビデオ！ always と sometimes で がっこうの 1にちを はなせたね。morning と popcorn も よめたね。このあと ビリモと おはなし してみてね。またね！",
             "subtitleEn": "Great video! You can talk about your school day with always and sometimes. And you can read morning and popcorn. Next, talk with Birimo! See you!",
             "gesture": "wave",
             "slide": {
@@ -3935,7 +3935,7 @@
       "titleJa": "ほうかごは なにを する？",
       "school": {
         "grade": "小6",
-        "topic": "学校生活と1日：ほうかご",
+        "topic": "がっこうせいかつと1にち：ほうかご",
         "grammar": "What do you do after school? ― I usually ～.",
         "expressions": [
           {
@@ -4425,7 +4425,7 @@
       "titleJa": "せかいの がっこう くらべ",
       "school": {
         "grade": "小6",
-        "topic": "学校生活と1日：せかいの がっこう くらべ（まとめ）",
+        "topic": "がっこうせいかつと1にち：せかいの がっこう くらべ（まとめ）",
         "grammar": "In ～, students ～. / In Japan, we ～.",
         "expressions": [
           {
@@ -4926,7 +4926,7 @@
       "titleJa": "どこへ いきたい？",
       "school": {
         "grade": "小6",
-        "topic": "行きたい国：いきたい くに",
+        "topic": "いきたいくに：いきたい くに",
         "grammar": "Where do you want to go? ― I want to go to ～.",
         "expressions": [
           {
@@ -5418,7 +5418,7 @@
       "titleJa": "ピラミッドが みたい",
       "school": {
         "grade": "小6",
-        "topic": "行きたい国：その くにで したい こと",
+        "topic": "いきたいくに：その くにで したい こと",
         "grammar": "Why? ― I want to see ～. / I want to eat ～.",
         "expressions": [
           {
@@ -5907,7 +5907,7 @@
       "titleJa": "イタリアでは ピザが たべられる",
       "school": {
         "grade": "小6",
-        "topic": "行きたい国：その くにで できる こと",
+        "topic": "いきたいくに：その くにで できる こと",
         "grammar": "You can ～ in ～.",
         "expressions": [
           {
@@ -6394,7 +6394,7 @@
       "titleJa": "うつくしい くに",
       "school": {
         "grade": "小6",
-        "topic": "行きたい国：くにの ようす",
+        "topic": "いきたいくに：くにの ようす",
         "grammar": "It's a beautiful country. / ～ is famous for ～.",
         "expressions": [
           {
@@ -6488,7 +6488,7 @@
       "teacherScript": "「It's a beautiful country.」 くにの ようすを いおう。famous は ゆうめいな。er・ir・ur の おなじ おとを ききくらべ！",
       "conversation": {
         "scene": "A travel quiz on the Sky Continent",
-        "sceneJa": "そらの大陸の りょこう クイズ",
+        "sceneJa": "そらのたいりくの りょこう クイズ",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -6534,7 +6534,7 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Ding, ding, ding! It's quiz show day on the Sky Continent! I'm your host, Ms. Emma. Are you ready? クイズ ショーの はじまり！",
-            "subtitleJa": "ピンポン ピンポン！ きょうは そらの大陸の クイズ ショーの ひ！ しかいは わたし、エマ先生。じゅんびは いい？ クイズ ショーの はじまり！",
+            "subtitleJa": "ピンポン ピンポン！ きょうは そらのたいりくの クイズ ショーの ひ！ しかいは わたし、エマせんせい。じゅんびは いい？ クイズ ショーの はじまり！",
             "subtitleEn": "Ding, ding, ding! It's quiz show day on the Sky Continent! I'm your host, Ms. Emma. Are you ready?",
             "gesture": "wave",
             "slide": {
@@ -6886,7 +6886,7 @@
       "titleJa": "りょこうがいしゃごっこ",
       "school": {
         "grade": "小6",
-        "topic": "行きたい国：りょこうがいしゃごっこ（まとめ）",
+        "topic": "いきたいくに：りょこうがいしゃごっこ（まとめ）",
         "grammar": "Where do you want to go? / Let's go to ～. You can ～.",
         "expressions": [
           {
@@ -7386,7 +7386,7 @@
       "titleJa": "うみへ いったよ",
       "school": {
         "grade": "小6",
-        "topic": "夏休みの思い出：いった ところ",
+        "topic": "なつやすみのおもいで：いった ところ",
         "grammar": "I went to ～.",
         "expressions": [
           {
@@ -7873,7 +7873,7 @@
       "titleJa": "たのしかった",
       "school": {
         "grade": "小6",
-        "topic": "夏休みの思い出：かんそう",
+        "topic": "なつやすみのおもいで：かんそう",
         "grammar": "It was ～.",
         "expressions": [
           {
@@ -8359,7 +8359,7 @@
       "titleJa": "なつやすみは どうだった？",
       "school": {
         "grade": "小6",
-        "topic": "夏休みの思い出：たずねる・こたえる",
+        "topic": "なつやすみのおもいで：たずねる・こたえる",
         "grammar": "How was your summer? ― It was ～.",
         "expressions": [
           {
@@ -8449,7 +8449,7 @@
       "teacherScript": "「How was your summer?」 なつやすみは どうだった？ こたえは「It was great!」。ear は「イア」！",
       "conversation": {
         "scene": "The first day of the second term on the Sky Continent",
-        "sceneJa": "そらの大陸で 2がっきの はじまり",
+        "sceneJa": "そらのたいりくで 2がっきの はじまり",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -8852,7 +8852,7 @@
       "titleJa": "かぞくと いったよ",
       "school": {
         "grade": "小6",
-        "topic": "夏休みの思い出：だれと・なにで いったか",
+        "topic": "なつやすみのおもいで：だれと・なにで いったか",
         "grammar": "I went to ～ with ～. / I went there by ～.",
         "expressions": [
           {
@@ -9338,7 +9338,7 @@
       "titleJa": "なつやすみ トーク",
       "school": {
         "grade": "小6",
-        "topic": "夏休みの思い出：なつやすみ トーク（まとめ）",
+        "topic": "なつやすみのおもいで：なつやすみ トーク（まとめ）",
         "grammar": "How was your summer vacation? ― I went to ～. It was ～.",
         "expressions": [
           {
@@ -9829,7 +9829,7 @@
       "titleJa": "にじを みたよ",
       "school": {
         "grade": "小6",
-        "topic": "過去のできごと：みた もの",
+        "topic": "かこのできごと：みた もの",
         "grammar": "I saw ～. / What did you see?",
         "expressions": [
           {
@@ -10044,7 +10044,7 @@
             "kind": "words",
             "lang": "mix",
             "say": "Diary. A little book about your day. Diary! にっき。",
-            "subtitleJa": "diary。じぶんの 1日を かく ちいさな ノート。diary！ にっき。",
+            "subtitleJa": "diary。じぶんの 1にちを かく ちいさな ノート。diary！ にっき。",
             "subtitleEn": "Diary. A little book about your day. Diary!",
             "gesture": "mime",
             "slide": {
@@ -10317,7 +10317,7 @@
       "titleJa": "かきごおりを たべたよ",
       "school": {
         "grade": "小6",
-        "topic": "過去のできごと：たべた もの",
+        "topic": "かこのできごと：たべた もの",
         "grammar": "I ate ～. / What did you eat?",
         "expressions": [
           {
@@ -10809,7 +10809,7 @@
       "titleJa": "およぐのを たのしんだよ",
       "school": {
         "grade": "小6",
-        "topic": "過去のできごと：たのしんだ こと",
+        "topic": "かこのできごと：たのしんだ こと",
         "grammar": "I enjoyed ～.",
         "expressions": [
           {
@@ -10946,7 +10946,7 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Hi, my wonderful students! Last time, we ate shaved ice. Today, let's talk about fun summer days. Grab a partner! ペアで えにっきの れんしゅう だよ。",
-            "subtitleJa": "すてきな みなさん、こんにちは！ まえは かきごおりを たべたね。きょうは たのしい なつの 日の おはなし。ペアを くんでね！ ペアで えにっきの れんしゅう だよ。",
+            "subtitleJa": "すてきな みなさん、こんにちは！ まえは かきごおりを たべたね。きょうは たのしい なつの ひの おはなし。ペアを くんでね！ ペアで えにっきの れんしゅう だよ。",
             "subtitleEn": "Hi, my wonderful students! Last time, we ate shaved ice. Today, let's talk about fun summer days. Grab a partner!",
             "gesture": "wave",
             "slide": {
@@ -11297,7 +11297,7 @@
       "titleJa": "にちようびは なにを した？",
       "school": {
         "grade": "小6",
-        "topic": "過去のできごと：しゅうまつの できごと",
+        "topic": "かこのできごと：しゅうまつの できごと",
         "grammar": "What did you do on Sunday? ― I played ～. / I watched ～.",
         "expressions": [
           {
@@ -11389,7 +11389,7 @@
       "teacherScript": "「What did you do on Sunday?」 にちようびは なにを した？ played・watched の ed は すぎた こと！ far と fur を ききくらべよう。",
       "conversation": {
         "scene": "Monday morning chat on the Sky Continent",
-        "sceneJa": "そらの大陸の げつようびの あさの おしゃべり",
+        "sceneJa": "そらのたいりくの げつようびの あさの おしゃべり",
         "lines": [
           {
             "speaker": "Kiko",
@@ -11435,7 +11435,7 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Good morning! It's Monday morning on the Sky Continent. Everyone is chatting about the weekend. げつようびの あさの おしゃべり だよ。",
-            "subtitleJa": "おはよう！ そらの大陸の げつようびの あさ。みんな しゅうまつの おはなしを して いるよ。げつようびの あさの おしゃべり だよ。",
+            "subtitleJa": "おはよう！ そらのたいりくの げつようびの あさ。みんな しゅうまつの おはなしを して いるよ。げつようびの あさの おしゃべり だよ。",
             "subtitleEn": "Good morning! It's Monday morning on the Sky Continent. Everyone is chatting about the weekend.",
             "gesture": "wave",
             "slide": {
@@ -11465,7 +11465,7 @@
             "kind": "words",
             "lang": "mix",
             "say": "Sunday. The day before Monday. A sleepy, happy day! Sunday! にちようび。",
-            "subtitleJa": "Sunday。げつようびの まえの 日。ゆっくりで たのしい 日！ Sunday！ にちようび。",
+            "subtitleJa": "Sunday。げつようびの まえの ひ。ゆっくりで たのしい ひ！ Sunday！ にちようび。",
             "subtitleEn": "Sunday. The day before Monday. A sleepy, happy day! Sunday!",
             "gesture": "point",
             "slide": {
@@ -11788,7 +11788,7 @@
       "titleJa": "えにっきの はっぴょう",
       "school": {
         "grade": "小6",
-        "topic": "過去のできごと：えにっきの はっぴょう（まとめ）",
+        "topic": "かこのできごと：えにっきの はっぴょう（まとめ）",
         "grammar": "I went to ～. I saw ～. I ate ～. I enjoyed ～.",
         "expressions": [
           {
@@ -11802,7 +11802,7 @@
           },
           {
             "en": "I enjoyed the day.",
-            "ja": "たのしい 1日でした。"
+            "ja": "たのしい 1にちでした。"
           }
         ],
         "testPoints": [
@@ -11873,7 +11873,7 @@
         },
         {
           "en": "day",
-          "ja": "1日",
+          "ja": "1にち",
           "emoji": "☀️"
         }
       ],
@@ -11895,7 +11895,7 @@
           {
             "speaker": "Kiko",
             "en": "I enjoyed the day with my grandma.",
-            "ja": "おばあちゃんと たのしい 1日を すごしたよ。"
+            "ja": "おばあちゃんと たのしい 1にちを すごしたよ。"
           },
           {
             "speaker": "Ms. Emma",
@@ -11927,7 +11927,7 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Hello, hello! The big day is here! Picture diary showtime! Are your diaries ready? えにっきの はっぴょうかい だよ！",
-            "subtitleJa": "こんにちは！ ついに その日が きたよ！ えにっきの はっぴょうの じかん！ えにっきの じゅんびは いい？ えにっきの はっぴょうかい だよ！",
+            "subtitleJa": "こんにちは！ ついに そのひが きたよ！ えにっきの はっぴょうの じかん！ えにっきの じゅんびは いい？ えにっきの はっぴょうかい だよ！",
             "subtitleEn": "Hello, hello! The big day is here! Picture diary showtime! Are your diaries ready?",
             "gesture": "wave",
             "slide": {
@@ -11942,7 +11942,7 @@
             "kind": "goal",
             "lang": "mix",
             "say": "Today's goal. Join four sentences into one diary. I went to... I saw... I ate... I enjoyed... 4つの 文を つなげて はっぴょう しよう。",
-            "subtitleJa": "きょうの ゴール。4つの 文を つなげて えにっきに しよう。I went to…。I saw…。I ate…。I enjoyed…。4つの 文を つなげて はっぴょう しよう。",
+            "subtitleJa": "きょうの ゴール。4つの ぶんを つなげて えにっきに しよう。I went to…。I saw…。I ate…。I enjoyed…。4つの ぶんを つなげて はっぴょう しよう。",
             "subtitleEn": "Today's goal. Join four sentences into one diary. I went to... I saw... I ate... I enjoyed...",
             "gesture": "point",
             "slide": {
@@ -12005,7 +12005,7 @@
             "kind": "words",
             "lang": "mix",
             "say": "Day. From morning to night. The sun comes up and goes down. Day! 1日。",
-            "subtitleJa": "day。あさから よるまで。おひさまが のぼって しずむ。day！ 1日。",
+            "subtitleJa": "day。あさから よるまで。おひさまが のぼって しずむ。day！ 1にち。",
             "subtitleEn": "Day. From morning to night. The sun comes up and goes down. Day!",
             "gesture": "open_hands",
             "slide": {
@@ -12036,7 +12036,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Haru says, I went to the park. I ate ice cream. It was delicious. Kiko says, I enjoyed the day with my grandma. And I say, What great diaries! みんな すてき！",
-            "subtitleJa": "ハルくん「こうえんへ いったよ。アイスを たべた。おいしかった。」 キコちゃん「おばあちゃんと たのしい 1日を すごしたよ。」 わたし「すてきな えにっきね！」 みんな すてき！",
+            "subtitleJa": "ハルくん「こうえんへ いったよ。アイスを たべた。おいしかった。」 キコちゃん「おばあちゃんと たのしい 1にちを すごしたよ。」 わたし「すてきな えにっきね！」 みんな すてき！",
             "subtitleEn": "Haru says, I went to the park. I ate ice cream. It was delicious. Kiko says, I enjoyed the day with my grandma. And I say, What great diaries!",
             "gesture": "open_hands",
             "slide": {
@@ -12191,7 +12191,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "I enjoyed the day.",
-            "subtitleJa": "「たのしい 1日 だったよ。」",
+            "subtitleJa": "「たのしい 1にち だったよ。」",
             "subtitleEn": "I enjoyed the day.",
             "gesture": "nod",
             "slide": {
@@ -12207,7 +12207,7 @@
             "kind": "repeat",
             "lang": "mix",
             "say": "Your turn! Your own diary. I went to... I saw... I ate... It doesn't have to be true. You can make it up! ゆめの 1日でも いいよ。",
-            "subtitleJa": "あなたの ばん！ じぶんの えにっき。I went to…。I saw…。I ate…。ほんとうの ことで なくて いいよ。つくっても OK！ ゆめの 1日でも いいよ。",
+            "subtitleJa": "あなたの ばん！ じぶんの えにっき。I went to…。I saw…。I ate…。ほんとうの ことで なくて いいよ。つくっても OK！ ゆめの 1にちでも いいよ。",
             "subtitleEn": "Your turn! Your own diary. I went to... I saw... I ate... It doesn't have to be true. You can make it up!",
             "gesture": "open_hands",
             "slide": {
@@ -12241,7 +12241,7 @@
             "kind": "check",
             "lang": "mix",
             "say": "It's B! I enjoyed the day. A happy ending! You're a diary star! たのしい しめくくり だね。",
-            "subtitleJa": "こたえは B！「たのしい 1日 だったよ。」 ハッピーエンド！ えにっきの スター！ たのしい しめくくり だね。",
+            "subtitleJa": "こたえは B！「たのしい 1にち だったよ。」 ハッピーエンド！ えにっきの スター！ たのしい しめくくり だね。",
             "subtitleEn": "It's B! I enjoyed the day. A happy ending! You're a diary star!",
             "gesture": "clap",
             "slide": {
@@ -12350,7 +12350,7 @@
           "sunburn",
           "thirsty"
         ],
-        "tipJa": "2つに わけて よもう。star-fish、short-cut、sun-burn、thirs-ty。r の つく母音を さがしてね！"
+        "tipJa": "2つに わけて よもう。star-fish、short-cut、sun-burn、thirs-ty。r の つくぼいんを さがしてね！"
       },
       "vocab": [
         {
@@ -12873,7 +12873,7 @@
       "teacherScript": "クイズショー！「Haru went to Okinawa.」 ともだちの おもいでを クイズに しよう。「Who went to the zoo?」で きくよ。",
       "conversation": {
         "scene": "A memory quiz show on the Sky Continent",
-        "sceneJa": "そらの大陸の おもいで クイズショー",
+        "sceneJa": "そらのたいりくの おもいで クイズショー",
         "lines": [
           {
             "speaker": "Birimo",
@@ -13343,7 +13343,7 @@
           "bird",
           "nurse"
         ],
-        "tipJa": "r の つく母音 5つ。car は「アー」、fork は「オー」、her・bird・nurse は「ア～」。"
+        "tipJa": "r の つくぼいん 5つ。car は「アー」、fork は「オー」、her・bird・nurse は「ア～」。"
       },
       "vocab": [
         {
@@ -13410,7 +13410,7 @@
         "highlightsJa": [
           "Speak loudly and slowly. で はっぴょうの こつ",
           "Good job! で ともだちを ほめられる",
-          "car、fork、her、bird、nurse！ r の つく母音 5つ"
+          "car、fork、her、bird、nurse！ r の つくぼいん 5つ"
         ]
       },
       "teacher": {
@@ -13530,7 +13530,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Haru claps. Good job, Kiko! Your voice was clear. Birimo jumps up. My turn! Let me tell you about my summer! ビリモ、やる気 まんまん！",
-            "subtitleJa": "ハルくんが はくしゅ。「キコ、よく できたね！ こえが はっきり きこえたよ。」 ビリモが とびあがる。「ぼくの ばん！ ぼくの なつやすみを はなすよ！」 ビリモ、やる気 まんまん！",
+            "subtitleJa": "ハルくんが はくしゅ。「キコ、よく できたね！ こえが はっきり きこえたよ。」 ビリモが とびあがる。「ぼくの ばん！ ぼくの なつやすみを はなすよ！」 ビリモ、やるき まんまん！",
             "subtitleEn": "Haru claps. Good job, Kiko! Your voice was clear. Birimo jumps up. My turn! Let me tell you about my summer!",
             "gesture": "open_hands",
             "slide": {
@@ -13776,7 +13776,7 @@
       "world": 9,
       "reviewed": "run9",
       "title": "Sky Continent Review",
-      "titleJa": "そらの大陸 ふりかえり",
+      "titleJa": "そらのたいりく ふりかえり",
       "school": {
         "grade": "小6",
         "topic": "まとめ：じこしょうかいと いきたい くに",
@@ -13797,7 +13797,7 @@
           }
         ],
         "testPoints": [
-          "とくいな こと・1日・いきたい くにを つなげて はなせる",
+          "とくいな こと・1にち・いきたい くにを つなげて はなせる",
           "air ear ar or を よみわけられる"
         ]
       },
@@ -13875,7 +13875,7 @@
       "teacherScript": "ワールド9の ふりかえり！じこしょうかい・1日・いきたい くにを つなげよう。air・ear・ar・or の ききわけも！",
       "conversation": {
         "scene": "A review walk around the Sky Continent",
-        "sceneJa": "そらの大陸 ふりかえり さんぽ",
+        "sceneJa": "そらのたいりく ふりかえり さんぽ",
         "lines": [
           {
             "speaker": "Riko",
@@ -13900,7 +13900,7 @@
           {
             "speaker": "Birimo",
             "en": "Everyone is ready for the Grade 6 show!",
-            "ja": "みんな 小6の はっぴょうかいの じゅんび ばっちり！"
+            "ja": "みんな 6ねんせいの はっぴょうかいの じゅんび ばっちり！"
           }
         ],
         "aiTask": {
@@ -13926,11 +13926,11 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Hi, everyone! Today we take a review walk around the Sky Continent. Clouds under our feet! そらの大陸を ふりかえり さんぽ！",
-            "subtitleJa": "みなさん、こんにちは！ きょうは そらの大陸を ぐるっと ふりかえり さんぽ。あしの したは くも！ そらの大陸を ふりかえり さんぽ！",
+            "subtitleJa": "みなさん、こんにちは！ きょうは そらのたいりくを ぐるっと ふりかえり さんぽ。あしの したは くも！ そらのたいりくを ふりかえり さんぽ！",
             "subtitleEn": "Hi, everyone! Today we take a review walk around the Sky Continent. Clouds under our feet!",
             "gesture": "wave",
             "slide": {
-              "title": "そらの大陸 ふりかえり",
+              "title": "そらのたいりく ふりかえり",
               "items": [
                 "Sky Continent Review"
               ],
@@ -13941,7 +13941,7 @@
             "kind": "goal",
             "lang": "mix",
             "say": "Today's goal. Join three things. What you're good at, your day, and your dream trip. とくいな こと、1日、いきたい ところ。3つを つなげて はなそう。",
-            "subtitleJa": "きょうの ゴール。3つを つなげよう。とくいな こと、1日の こと、ゆめの りょこう。とくいな こと、1日、いきたい ところ。3つを つなげて はなそう。",
+            "subtitleJa": "きょうの ゴール。3つを つなげよう。とくいな こと、1にちの こと、ゆめの りょこう。とくいな こと、1にち、いきたい ところ。3つを つなげて はなそう。",
             "subtitleEn": "Today's goal. Join three things. What you're good at, your day, and your dream trip.",
             "gesture": "point",
             "slide": {
@@ -14037,7 +14037,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Kiko says, I usually get up at seven. I want to go to Canada! Birimo cheers, Everyone is ready for the Grade 6 show! みんな じゅんび ばっちり！",
-            "subtitleJa": "キコちゃん「わたしは たいてい 7じに おきるよ。カナダへ いきたい！」 ビリモ「みんな 小6の はっぴょうかいの じゅんび ばっちり！」 みんな じゅんび ばっちり！",
+            "subtitleJa": "キコちゃん「わたしは たいてい 7じに おきるよ。カナダへ いきたい！」 ビリモ「みんな 6ねんせいの はっぴょうかいの じゅんび ばっちり！」 みんな じゅんび ばっちり！",
             "subtitleEn": "Kiko says, I usually get up at seven. I want to go to Canada! Birimo cheers, Everyone is ready for the Grade 6 show!",
             "gesture": "open_hands",
             "slide": {
@@ -14283,7 +14283,7 @@
       "titleJa": "ワールド9 そうふくしゅう",
       "school": {
         "grade": "小6",
-        "topic": "まとめ：小6前半 はっぴょうかい（ワールド9 ぜんぶ）",
+        "topic": "まとめ：6ねんせいぜんはん はっぴょうかい（ワールド9 ぜんぶ）",
         "grammar": "I'm good at ～. / I usually ～. / I want to go to ～. / I went to ～. It was ～.",
         "expressions": [
           {
@@ -14301,8 +14301,8 @@
           }
         ],
         "testPoints": [
-          "じこしょうかい・1日・いきたい くに・なつやすみの おもいでを つなげて はっぴょうできる",
-          "r の つく母音（ar or er ir ur air ear）を よみわけられる"
+          "じこしょうかい・1にち・いきたい くに・なつやすみの おもいでを つなげて はっぴょうできる",
+          "r の つくぼいん（ar or er ir ur air ear）を よみわけられる"
         ]
       },
       "tpr": [
@@ -14315,7 +14315,7 @@
         {
           "en": "Get up! Walk! Run!",
           "ja": "おきて！あるいて！はしって！",
-          "action": "1日の うごきを はやく",
+          "action": "1にちの うごきを はやく",
           "emoji": "🏃"
         },
         {
@@ -14388,12 +14388,12 @@
       "teacherScript": "Congratulations! ワールド9 さいごの レッスン！まずは スピード TPR。そのあと 小6前半 はっぴょうかい。じこしょうかい・1日・いきたい くに・なつの おもいで、ぜんぶ つかおう！つぎは ボスせんだよ。",
       "conversation": {
         "scene": "The Grade 6 first-half show at the top of the Sky Continent",
-        "sceneJa": "そらの大陸の てっぺんで 小6前半 はっぴょうかい",
+        "sceneJa": "そらのたいりくの てっぺんで 6ねんせいぜんはん はっぴょうかい",
         "lines": [
           {
             "speaker": "Ms. Emma",
             "en": "Welcome to the Grade 6 show!",
-            "ja": "小6 はっぴょうかいへ ようこそ！"
+            "ja": "6ねんせい はっぴょうかいへ ようこそ！"
           },
           {
             "speaker": "Kiko",
@@ -14430,7 +14430,7 @@
         "highlightsJa": [
           "スピード TPR で ワールド9の うごきを ふくしゅう",
           "じこしょうかい・いきたい くに・なつの おもいでを つなげたね",
-          "r の つく母音 7つを よみわけられたよ。ワールド10では soft c・soft g などを ならうよ！"
+          "r の つくぼいん 7つを よみわけられたよ。ワールド10では soft c・soft g などを ならうよ！"
         ]
       },
       "teacher": {
@@ -14440,7 +14440,7 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Congratulations, everyone! The last lesson of World 9! Welcome to the Grade 6 show! そらの大陸の てっぺんで はっぴょうかい だよ！",
-            "subtitleJa": "みなさん、おめでとう！ ワールド9 さいごの レッスン！ 小6 はっぴょうかいへ ようこそ！ そらの大陸の てっぺんで はっぴょうかい だよ！",
+            "subtitleJa": "みなさん、おめでとう！ ワールド9 さいごの レッスン！ 6ねんせい はっぴょうかいへ ようこそ！ そらのたいりくの てっぺんで はっぴょうかい だよ！",
             "subtitleEn": "Congratulations, everyone! The last lesson of World 9! Welcome to the Grade 6 show!",
             "gesture": "wave",
             "slide": {
@@ -14456,7 +14456,7 @@
             "kind": "goal",
             "lang": "mix",
             "say": "Today's goal. Use all of World 9 in one show! とくいな こと、1日、いきたい ところ、なつの おもいで。ぜんぶ つなげよう！",
-            "subtitleJa": "きょうの ゴール。ワールド9 ぜんぶを ひとつの ショーに！ とくいな こと、1日、いきたい ところ、なつの おもいで。ぜんぶ つなげよう！",
+            "subtitleJa": "きょうの ゴール。ワールド9 ぜんぶを ひとつの ショーに！ とくいな こと、1にち、いきたい ところ、なつの おもいで。ぜんぶ つなげよう！",
             "subtitleEn": "Today's goal. Use all of World 9 in one show!",
             "gesture": "point",
             "slide": {
@@ -14550,7 +14550,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Haru is next. I went to the sea with my family. It was fun. I saw a starfish! Then Riko. I usually get up at six thirty. I always eat lunch with my friends. なつの おもいでと 1日の おはなし だね。",
-            "subtitleJa": "つぎは ハルくん。「かぞくと うみへ いったよ。たのしかった。ヒトデを みたよ！」 そして リコちゃん。「たいてい 6じ30ぷんに おきるの。いつも ともだちと きゅうしょくを たべるよ。」 なつの おもいでと 1日の おはなし だね。",
+            "subtitleJa": "つぎは ハルくん。「かぞくと うみへ いったよ。たのしかった。ヒトデを みたよ！」 そして リコちゃん。「たいてい 6じ30ぷんに おきるの。いつも ともだちと きゅうしょくを たべるよ。」 なつの おもいでと 1にちの おはなし だね。",
             "subtitleEn": "Haru is next. I went to the sea with my family. It was fun. I saw a starfish! Then Riko. I usually get up at six thirty. I always eat lunch with my friends.",
             "gesture": "open_hands",
             "slide": {
@@ -14642,7 +14642,7 @@
             "kind": "tpr",
             "lang": "mix",
             "say": "Your day! Get up! Walk! Run! Summer fun! Swim! Eat! Watch the fireworks! Last, take a bow. ゆっくり おじぎ。",
-            "subtitleJa": "1日の うごき！ おきて！ あるいて！ はしって！ なつの たのしみ！ およいで！ たべて！ はなびを みて！ さいごに おじぎを して。ゆっくり おじぎ。",
+            "subtitleJa": "1にちの うごき！ おきて！ あるいて！ はしって！ なつの たのしみ！ およいで！ たべて！ はなびを みて！ さいごに おじぎを して。ゆっくり おじぎ。",
             "subtitleEn": "Your day! Get up! Walk! Run! Summer fun! Swim! Eat! Watch the fireworks! Last, take a bow.",
             "gesture": "mime",
             "slide": {
@@ -14757,7 +14757,7 @@
             "kind": "wrap",
             "lang": "mix",
             "say": "ワールド9 クリア！ You can talk about yourself, your day, your dream trip and your summer. In World 10, new sounds like soft C and soft G! Next, talk with Riko! このあと リコちゃんと おはなし してみてね。See you in World 10!",
-            "subtitleJa": "ワールド9 クリア！ じぶんの こと、1日の こと、ゆめの りょこう、なつの おもいでを はなせるね。ワールド10では soft c や soft g など あたらしい おとを ならうよ！ このあと リコちゃんと おはなし してみてね。ワールド10で またね！",
+            "subtitleJa": "ワールド9 クリア！ じぶんの こと、1にちの こと、ゆめの りょこう、なつの おもいでを はなせるね。ワールド10では soft c や soft g など あたらしい おとを ならうよ！ このあと リコちゃんと おはなし してみてね。ワールド10で またね！",
             "subtitleEn": "You can talk about yourself, your day, your dream trip and your summer. In World 10, new sounds like soft C and soft G! Next, talk with Riko! See you in World 10!",
             "gesture": "clap",
             "slide": {

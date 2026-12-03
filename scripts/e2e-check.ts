@@ -36,6 +36,7 @@ import { loadStory } from "../src/lib/library/catalog";
 import { testStageFor } from "../src/lib/yearly/availability";
 import { localDate } from "../src/lib/domain/dates";
 import type { YearlyTest } from "../src/lib/yearly/types";
+import { wordOptions } from "../src/components/yearly/WritingTaskView";
 
 const ROOT = path.resolve(__dirname, "..");
 const WORK = path.join(ROOT, ".tmp", "e2e");
@@ -237,7 +238,7 @@ async function playWorldOnce(t: Tab, w: number, n: number, viewport: { width: nu
     await seedProgress(u.id, 1, n - 1);
     const kinds = kindsOf(n);
     await t.page.goto(`${BASE}/lesson/${n}`, { waitUntil: "domcontentloaded" });
-    const steps = t.page.getByRole("list", { name: "レッスンの進み具合" }).getByRole("listitem");
+    const steps = t.page.getByRole("list", { name: "レッスンの すすみぐあい" }).getByRole("listitem");
     // run15: PC が 重いと さいしょの 読みこみが まにあわない ことが ある → 1 回だけ 読みなおす（メモに のこす）
     if (!(await steps.first().waitFor({ timeout: 45_000 }).then(() => true).catch(() => false))) {
       sec("worlds").notes.push(`W${w} L${n}: レッスンの 画面が 45 秒で 出なかったので 1 回 読みなおした`);
@@ -433,10 +434,18 @@ async function extras(t: Tab, userId: string) {
     for (const it of test.listening) await choose(it.answer);
     for (const it of test.reading) await choose(it.answer);
     for (const p of test.speaking.prompts) {
-      await t2.page.locator("textarea").fill(p.sample);
+      // run19: ステージ1 は タイプの 入力が ない（マイクの ない ロボットは そのまま つぎへ）
+      await t2.page.getByRole("button", { name: /つぎへ|つぎは/ }).waitFor();
+      if (stage > 1) await t2.page.locator("textarea").fill(p.sample);
       await t2.page.getByRole("button", { name: /つぎへ|つぎは/ }).click();
     }
-    if (test.writing.items?.length) for (const [i, it] of test.writing.items.entries()) await t2.page.getByLabel(`${i + 1}つめの ことば`).fill(it.answer);
+    if (test.writing.items?.length && stage === 1) {
+      // run19: ステージ1 の ことばは 🔊で きいて えらぶ（WritingTaskView の wordOptions と おなじ ならび）
+      for (const [i, it] of test.writing.items.entries()) {
+        const order = wordOptions(test.writing, i);
+        await t2.page.getByRole("radiogroup", { name: `${i + 1}つめの ことば` }).getByRole("radio").nth(order.indexOf(it.answer)).click();
+      }
+    } else if (test.writing.items?.length) for (const [i, it] of test.writing.items.entries()) await t2.page.getByLabel(`${i + 1}つめの ことば`).fill(it.answer);
     else await t2.page.getByLabel("英語で 書こう").fill(test.writing.sample ?? "");
     await t2.page.getByRole("button", { name: /おわり/ }).click();
     await t2.page.getByText("よく がんばったね！").waitFor({ timeout: 45_000 });
@@ -731,7 +740,7 @@ async function offlineLane(browser: Browser) {
           }
         });
       };
-      await offline("レッスン1 を さいごまで（書きとりも 合格）", "/lesson/1", () => t.page.getByRole("list", { name: "レッスンの進み具合" }).waitFor({ timeout: 45_000 }), async () => {
+      await offline("レッスン1 を さいごまで（書きとりも 合格）", "/lesson/1", () => t.page.getByRole("list", { name: "レッスンの すすみぐあい" }).waitFor({ timeout: 45_000 }), async () => {
         const r = await playLesson(t.page, 1, kindsOf(1));
         return r.resultTitle === "Lesson 1 クリア！" && r.quizFlashes.ng === 0;
       });

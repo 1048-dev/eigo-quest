@@ -95,9 +95,11 @@ describe("run10 Phase 2 で なおした もの（再発ふせぎ）", () => {
       const q = makeQuestion(e, "expression_choose", items, seededRng(seed), 0);
       expect(q.choices).toHaveLength(4);
       expect(new Set(q.choices!.map((c) => c.label)).size).toBe(4);
-      expect(q.choices!.find((c) => c.id === q.answer)!.label).toBe(e.text);
+      // run19: 1・2年（L5）は 英語を きいて 日本語の いみを えらぶ（選択肢は いみ）
+      expect(q.audioText).toBe(e.text);
+      expect(q.choices!.find((c) => c.id === q.answer)!.label).toBe(e.ja);
       // うめた 選択肢は もう ならった レッスン（L1〜5）の 表現だけ
-      for (const c of q.choices!) expect(itemsOfLesson(getLesson(1)!).concat(...[2, 3, 4, 5].map((n) => itemsOfLesson(getLesson(n)!))).some((i) => i.kind === "EXPRESSION" && i.text === c.label)).toBe(true);
+      for (const c of q.choices!) expect(itemsOfLesson(getLesson(1)!).concat(...[2, 3, 4, 5].map((n) => itemsOfLesson(getLesson(n)!))).some((i) => i.kind === "EXPRESSION" && i.ja === c.label)).toBe(true);
     }
     // 復習クエスト（範囲が 1レッスン）でも
     const qs = buildTestQuestions(getAssessment("check-5")!, { seed: 1 });

@@ -26,8 +26,8 @@ export const YEARLY_SPECS: readonly YearlyStageSpec[] = [
   {
     stage: 1, minutes: 15, listening: 10, reading: 10, choiceCounts: [3],
     listeningFormats: ["picture", "response"], readingFormats: ["vocab", "grammar", "conversation"],
-    speakingPrompts: [3, 3], speakingMust: ["intro", "question"], writing: "words", writingJa: "絵を みて ことばを 3つ",
-    formatJa: { listening: "きいて 絵を えらぶ", reading: "ことばと みじかい 文", speaking: "AI に じこしょうかいと 2 つの しつもん", writing: "絵を みて ことばを 書く" },
+    speakingPrompts: [3, 3], speakingMust: ["intro", "question"], writing: "words", writingJa: "えを みて ことばを 3つ（🔊で えらぶ）",
+    formatJa: { listening: "きいて えを えらぶ", reading: "ことばと みじかい ぶん（🔊で きける）", speaking: "じこしょうかいと 2 つの しつもん", writing: "えを みて ことばを えらぶ" },
   },
   {
     stage: 2, minutes: 20, listening: 15, reading: 15, choiceCounts: [3, 4],

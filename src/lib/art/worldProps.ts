@@ -13,20 +13,20 @@ const F = "fern-a" as const;
 const B = "fern-b" as const;
 
 export const WORLD_PROPS: Readonly<Record<number, WorldProps>> = {
-  1: { trees: ["tree-jungle", "tree-oak"], ground: F }, // はじまりの森
-  2: { trees: ["tree-lantern", "tree-oak"], ground: B }, // ことばの町
-  3: { trees: ["tree-palm", "tree-lantern"] }, // せかいの港
-  4: { trees: ["tree-pine", "tree-oak"], ground: F }, // なぞなぞ山
-  5: { trees: ["tree-column", "tree-lantern"] }, // じかんの塔
-  6: { trees: ["tree-oak", "tree-column"], ground: B }, // まなびの城
-  7: { trees: ["tree-palm", "tree-jungle"], ground: B }, // ひかりの島
-  8: { trees: ["tree-oak", "tree-pine"], ground: F }, // たびだちの道
-  9: { trees: ["tree-skyrock", "tree-skyrock"] }, // そらの大陸
-  10: { trees: ["tree-coral", "tree-coral"] }, // いのちの海
-  11: { trees: ["tree-sakura", "tree-lantern"], ground: B }, // ゆめの都
-  12: { trees: ["tree-oak", "tree-column"], ground: B }, // えいごの王国
-  13: { trees: ["tree-palm", "tree-lantern"] }, // あさひの港町
-  14: { trees: ["tree-lantern", "tree-oak"], ground: B }, // にぎわいの市場
+  1: { trees: ["tree-jungle", "tree-oak"], ground: F }, // はじまりのもり
+  2: { trees: ["tree-lantern", "tree-oak"], ground: B }, // ことばのまち
+  3: { trees: ["tree-palm", "tree-lantern"] }, // せかいのみなと
+  4: { trees: ["tree-pine", "tree-oak"], ground: F }, // なぞなぞやま
+  5: { trees: ["tree-column", "tree-lantern"] }, // じかんのとう
+  6: { trees: ["tree-oak", "tree-column"], ground: B }, // まなびのしろ
+  7: { trees: ["tree-palm", "tree-jungle"], ground: B }, // ひかりのしま
+  8: { trees: ["tree-oak", "tree-pine"], ground: F }, // たびだちのみち
+  9: { trees: ["tree-skyrock", "tree-skyrock"] }, // そらのたいりく
+  10: { trees: ["tree-coral", "tree-coral"] }, // いのちのうみ
+  11: { trees: ["tree-sakura", "tree-lantern"], ground: B }, // ゆめのみやこ
+  12: { trees: ["tree-oak", "tree-column"], ground: B }, // えいごのおうこく
+  13: { trees: ["tree-palm", "tree-lantern"] }, // あさひのみなとまち
+  14: { trees: ["tree-lantern", "tree-oak"], ground: B }, // にぎわいのいちば
   15: { trees: ["tree-oak", "tree-oak"], ground: B }, // かぜの草原
   16: { trees: ["tree-column", "tree-jungle"], ground: F }, // きおくの遺跡
   17: { trees: ["tree-pine", "tree-column"] }, // ほしふる天文台

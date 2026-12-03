@@ -4,7 +4,7 @@
  */
 import { useEffect, useRef, useState } from "react";
 import type { LearningItemDef } from "@/lib/domain/types";
-import { audioKeyOf, toPublic, type Question } from "@/lib/curriculum/questions";
+import { audioKeyOf, toPublic, type ListenPick, type Question, type SchoolStepMode } from "@/lib/curriculum/questions";
 import { focusExampleWord, focusLabel } from "@/lib/curriculum/phonicsButtons";
 import type { AnswerLog } from "@/lib/services/progressService";
 import { playItemAudio, speak } from "@/lib/speech/tts";
@@ -143,11 +143,77 @@ export function Phonics({ focus, words, tipJa, examples, spoken, onDone, initial
 // ---------------------------------------------------------------------------
 // 5. 学校テスト対策（教科書表現 ＋ テストに出るポイント ＋ 書き取り＝AI採点）
 // ---------------------------------------------------------------------------
-export function SchoolExpressions({ items, testPoints, onDone, initial }: {
+/**
+ * run19 P1: 学年の 段階で「かく」を かえる（src/lib/curriculum/questions.ts の schoolStep）
+ *  - listen（1・2年）: タイプしない。「おとで えらぼう」（ListenPicks）
+ *  - word（3・4年）: ことば 1つを かく れんしゅう（writeItems = その回の ことば）
+ *  - sentence（5・6年・mode なし）: 学校の 重要な 文を かく
+ */
+export function SchoolExpressions({ items, testPoints, onDone, initial, mode = "sentence", listen, writeItems }: {
   items: LearningItemDef[]; testPoints: string[]; onDone: Done;
   initial?: { index?: number; text?: string; res?: { verdict: string; feedbackJa: string } };
+  mode?: SchoolStepMode; listen?: ListenPick[]; writeItems?: LearningItemDef[];
 }) {
-  const core = items.filter((i) => i.schoolCore);
+  if (mode === "listen") return <ListenPicks items={items} picks={listen ?? []} onDone={onDone} />;
+  return <SchoolWriting items={items} testPoints={testPoints} onDone={onDone} initial={initial} mode={mode} writeItems={writeItems} />;
+}
+
+/**
+ * 1・2年の「おとで えらぼう」: 日本語の いみを 見て、🔊 1・2・3 を きいて あう ものを「これ！」。
+ * 英語の 字は 見せない（よめなくて よい）。まちがえたら 正しい 音を もういちど ながす
+ */
+export function ListenPicks({ items, picks, onDone, initial }: { items: LearningItemDef[]; picks: ListenPick[]; onDone: Done; initial?: { index?: number } }) {
+  const [k, setK] = useState(initial?.index ?? 0);
+  const [logs, setLogs] = useState<AnswerLog[]>([]);
+  const [res, setRes] = useState<{ ok: boolean } | null>(null);
+  const p = picks[k];
+  const say = (id: string, text: string) => void playItemAudio(audioKeyOf(id), text);
+  const choose = (id: string) => {
+    if (!p || res) return;
+    const ok = id === p.answer;
+    setRes({ ok });
+    setLogs((l) => [...l, { itemId: p.itemId, skill: "LISTENING", questionType: "expression_choose", correct: ok }]);
+    const right = p.options.find((o) => o.id === p.answer);
+    if (right) say(right.id, right.text);
+  };
+  return (
+    <div className="card p-6">
+      <h3 className="font-black">🏫 がっこうで つかう えいご</h3>
+      <div className="mt-3 space-y-2">
+        {items.map((e) => (
+          <button key={e.id} className="block w-full rounded-xl bg-[var(--bg)] p-3 text-left" onClick={() => say(e.id, e.text)}>
+            <span className="text-lg font-black">🔊 {e.ja}</span>
+          </button>
+        ))}
+      </div>
+      {p && (
+        <div className="mt-6" data-testid="listen-pick">
+          <p className="font-bold">👂 おとで えらぼう：「{p.ja}」は どれ？</p>
+          <p className="text-xs text-[var(--ink-2)]">🔊を おして きいてから「これ！」を おしてね</p>
+          <div className="mt-3 grid gap-2">
+            {p.options.map((o, n) => (
+              <div key={o.id} className={`flex items-center gap-2 rounded-xl border-2 p-2 ${res && o.id === p.answer ? "border-[var(--ok)]" : "border-transparent"} bg-[var(--bg)]`}>
+                <button className="btn flex-1 bg-[var(--surface)] text-xl" onClick={() => say(o.id, o.text)} aria-label={`${n + 1}ばんを きく`}>🔊 {n + 1}</button>
+                <button className="btn btn-primary" disabled={!!res} onClick={() => choose(o.id)} {...(process.env.E2E === "1" && o.id === p.answer ? { "data-e2e-correct": "1" } : {})}>これ！</button>
+              </div>
+            ))}
+          </div>
+          {res && <p className={`mt-2 font-bold ${res.ok ? "text-[var(--ok)]" : "text-[var(--ng)]"}`}>{res.ok ? "⭕ せいかい！" : "❌ おしい！ みどりの わくが こたえだよ。もういちど きいてみよう"}</p>}
+          {res && k + 1 < picks.length && <button className="btn mt-3 w-full bg-[var(--surface)]" onClick={() => { setK(k + 1); setRes(null); }}>つぎ</button>}
+        </div>
+      )}
+      <NextBtn onClick={() => onDone(logs)} />
+    </div>
+  );
+}
+
+function SchoolWriting({ items, testPoints, onDone, initial, mode, writeItems }: {
+  items: LearningItemDef[]; testPoints: string[]; onDone: Done;
+  initial?: { index?: number; text?: string; res?: { verdict: string; feedbackJa: string } };
+  mode: SchoolStepMode; writeItems?: LearningItemDef[];
+}) {
+  // word（3・4年）: ことば 1つ（絵 ＋ いみ）。sentence: 学校の 重要な 文
+  const core = mode === "word" ? writeItems ?? [] : items.filter((i) => i.schoolCore);
   const [k, setK] = useState(initial?.index ?? 0);
   const [text, setText] = useState(initial?.text ?? "");
   const [res, setRes] = useState<{ verdict: string; feedbackJa: string } | null>(initial?.res ?? null);
@@ -165,8 +231,8 @@ export function SchoolExpressions({ items, testPoints, onDone, initial }: {
 
   return (
     <div className="card p-6">
-      <h3 className="font-black">🏫 がっこうの テストに でる ポイント</h3>
-      <ul className="mt-2 list-inside list-disc text-sm">{testPoints.map((t) => <li key={t}>{t}</li>)}</ul>
+      <h3 className="font-black">{mode === "sentence" ? "🏫 がっこうの テストに でる ポイント" : "🏫 がっこうで つかう えいご"}</h3>
+      {mode === "sentence" && <ul className="mt-2 list-inside list-disc text-sm">{testPoints.map((t) => <li key={t}>{t}</li>)}</ul>}
       <div className="mt-4 space-y-2">
         {items.map((e) => (
           <button key={e.id} className="block w-full rounded-xl bg-[var(--bg)] p-3 text-left" onClick={() => playItemAudio(audioKeyOf(e.id), e.text)}>
@@ -176,7 +242,8 @@ export function SchoolExpressions({ items, testPoints, onDone, initial }: {
       </div>
       {target && (
         <div className="mt-6">
-          <p className="font-bold">✏️ かいてみよう：「{target.ja}」</p>
+          <p className="font-bold">{mode === "word" ? <>✏️ ことばを かいてみよう：<span aria-hidden className="text-3xl">{target.emoji}</span>「{target.ja}」</> : <>✏️ かいてみよう：「{target.ja}」</>}</p>
+          {mode === "word" && <button type="button" className="btn mt-1 bg-[var(--surface)] text-sm" onClick={() => playItemAudio(audioKeyOf(target.id), target.text)}>🔊 きく</button>}
           <input value={text} onChange={(e) => { setText(e.target.value); setRes(null); }} className="mt-2 w-full rounded-xl border-y-4 border-double border-[var(--ink-2)]/40 bg-[var(--bg)] p-3 text-xl" autoCapitalize="off" spellCheck={false}
             aria-label={`「${target.ja}」を えいごで かく`} {...(process.env.E2E === "1" ? { "data-e2e-answer": target.text } : {})} />
           {res && <p className={`mt-2 font-bold ${res.verdict === "PASS" ? "text-[var(--ok)]" : res.verdict === "RETRY" ? "text-[var(--coin)]" : "text-[var(--ng)]"}`}>{res.verdict === "PASS" ? "⭕ ごうかく" : res.verdict === "RETRY" ? "🟡 さいちょうせん" : "❌ ざんねん"}：{res.feedbackJa}</p>}

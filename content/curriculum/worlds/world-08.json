@@ -101,7 +101,7 @@
       "teacherScript": "ワールド8 スタート！たびだちの道で みちあんないを しよう。「Where is the station?」で ばしょを たずねるよ。こまったら Excuse me. から はじめよう。",
       "conversation": {
         "scene": "A traveler is lost on the Road of Journeys",
-        "sceneJa": "たびだちの道で みちに まよった たびびと（エマ先生が たびびと やく）",
+        "sceneJa": "たびだちのみちで みちに まよった たびびと（エマせんせいが たびびと やく）",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -147,7 +147,7 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Hello, explorers! Welcome to World 8, the Road of Journeys! Where does this long road go? Let's walk it together! ワールド8、たびだちの道へ ようこそ！",
-            "subtitleJa": "こんにちは、たんけんたい！ ワールド8、たびだちの道へ ようこそ！ この ながい みちは どこへ つづいて いるのかな？ いっしょに あるこう！",
+            "subtitleJa": "こんにちは、たんけんたい！ ワールド8、たびだちのみちへ ようこそ！ この ながい みちは どこへ つづいて いるのかな？ いっしょに あるこう！",
             "subtitleEn": "Hello, explorers! Welcome to World 8, the Road of Journeys! Where does this long road go? Let's walk it together!",
             "gesture": "wave",
             "slide": {
@@ -242,7 +242,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Today I'm a traveler. Oh no, I'm lost! Excuse me. I'm lost. Where is the station? Haru points. The station? It's over there! せんせいは まいごの たびびと。",
-            "subtitleJa": "きょうの 先生は たびびと。あれれ、まいごに なっちゃった！「すみません。みちに まよいました。えきは どこですか？」 ハルくんが ゆびさす。「えき？ あそこだよ！」 せんせいは まいごの たびびと。",
+            "subtitleJa": "きょうの せんせいは たびびと。あれれ、まいごに なっちゃった！「すみません。みちに まよいました。えきは どこですか？」 ハルくんが ゆびさす。「えき？ あそこだよ！」 せんせいは まいごの たびびと。",
             "subtitleEn": "Today I'm a traveler. Oh no, I'm lost! Excuse me. I'm lost. Where is the station? Haru points. The station? It's over there!",
             "gesture": "open_hands",
             "slide": {
@@ -428,7 +428,7 @@
             "kind": "repeat",
             "lang": "mix",
             "say": "Your turn! Where do you want to go? Ask me. Where is the... いきたい ばしょで いってね。",
-            "subtitleJa": "あなたの ばん！ どこへ いきたい？ 先生に きいてね。Where is the…。いきたい ばしょで いってね。",
+            "subtitleJa": "あなたの ばん！ どこへ いきたい？ せんせいに きいてね。Where is the…。いきたい ばしょで いってね。",
             "subtitleEn": "Your turn! Where do you want to go? Ask me. Where is the...",
             "gesture": "open_hands",
             "slide": {
@@ -590,7 +590,7 @@
       "teacherScript": "きょうは すすむ ほうこう。Go straight. Turn right. Turn left. からだを うごかしながら おぼえよう！",
       "conversation": {
         "scene": "Giving directions at a crossroads",
-        "sceneJa": "たびだちの道の こうさてんで みちあんない",
+        "sceneJa": "たびだちのみちの こうさてんで みちあんない",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -731,7 +731,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "I'm the traveler again. Where is the hospital? Riko says, Go straight. Turn right at the corner. I say, Go straight, turn right. OK! びょういんへ いきたいの。",
-            "subtitleJa": "先生は また たびびと。「びょういんは どこですか？」 リコちゃん「まっすぐ いって、かどを みぎに まがってください。」 先生「まっすぐ、みぎ。わかりました！」 びょういんへ いきたいの。",
+            "subtitleJa": "せんせいは また たびびと。「びょういんは どこですか？」 リコちゃん「まっすぐ いって、かどを みぎに まがってください。」 せんせい「まっすぐ、みぎ。わかりました！」 びょういんへ いきたいの。",
             "subtitleEn": "I'm the traveler again. Where is the hospital? Riko says, Go straight. Turn right at the corner. I say, Go straight, turn right. OK!",
             "gesture": "open_hands",
             "slide": {
@@ -1080,7 +1080,7 @@
       "teacherScript": "ばしょを つたえよう。「It's on your right.」 みぎがわ だよ。left なら ひだりがわ。oo の あたらしい おと「ウ」も ならうよ。",
       "conversation": {
         "scene": "Looking for a bookstore in town",
-        "sceneJa": "たびだちの道の まちで ほんやを さがす",
+        "sceneJa": "たびだちのみちの まちで ほんやを さがす",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -1220,7 +1220,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "I ask Kiko. Where is the bookstore? Kiko says, Go straight. It's on your right. I walk, walk, walk. Oh, I see it! Thank you! みぎがわに あった！",
-            "subtitleJa": "先生が キコちゃんに きく。「ほんやは どこですか？」 キコちゃん「まっすぐ いってください。みぎがわに あります。」 あるいて、あるいて。「あ、みえた！ ありがとう！」 みぎがわに あった！",
+            "subtitleJa": "せんせいが キコちゃんに きく。「ほんやは どこですか？」 キコちゃん「まっすぐ いってください。みぎがわに あります。」 あるいて、あるいて。「あ、みえた！ ありがとう！」 みぎがわに あった！",
             "subtitleEn": "I ask Kiko. Where is the bookstore? Kiko says, Go straight. It's on your right. I walk, walk, walk. Oh, I see it! Thank you!",
             "gesture": "open_hands",
             "slide": {
@@ -1725,7 +1725,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "I say it back. Between the park and the bookstore. Got it! もういちど いって たしかめたよ。",
-            "subtitleJa": "先生が くりかえす。「こうえんと ほんやの あいだ。わかった！」 もういちど いって たしかめたよ。",
+            "subtitleJa": "せんせいが くりかえす。「こうえんと ほんやの あいだ。わかった！」 もういちど いって たしかめたよ。",
             "subtitleEn": "I say it back. Between the park and the bookstore. Got it!",
             "gesture": "nod",
             "slide": {
@@ -2204,7 +2204,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "I'm the traveler with my big bag. Excuse me. Where is the zoo? Haru says, Go straight and turn left. Kiko says, It's on your right. It's next to the pool. ふたりの あんない、わかりやすい！",
-            "subtitleJa": "先生は おおきな かばんの たびびと。「すみません。どうぶつえんは どこですか？」 ハルくん「まっすぐ いって、ひだりに まがってください。」 キコちゃん「みぎがわです。プールの となりですよ。」 ふたりの あんない、わかりやすい！",
+            "subtitleJa": "せんせいは おおきな かばんの たびびと。「すみません。どうぶつえんは どこですか？」 ハルくん「まっすぐ いって、ひだりに まがってください。」 キコちゃん「みぎがわです。プールの となりですよ。」 ふたりの あんない、わかりやすい！",
             "subtitleEn": "I'm the traveler with my big bag. Excuse me. Where is the zoo? Haru says, Go straight and turn left. Kiko says, It's on your right. It's next to the pool.",
             "gesture": "open_hands",
             "slide": {
@@ -2390,7 +2390,7 @@
             "kind": "repeat",
             "lang": "mix",
             "say": "Your turn! I'm a traveler. Where is the park? Tell me the way. Go straight... Turn... It's on your... じゆうに あんない してね。",
-            "subtitleJa": "あなたの ばん！ 先生は たびびと。「こうえんは どこ？」 みちを おしえて。Go straight… Turn… It's on your…。じゆうに あんない してね。",
+            "subtitleJa": "あなたの ばん！ せんせいは たびびと。「こうえんは どこ？」 みちを おしえて。Go straight… Turn… It's on your…。じゆうに あんない してね。",
             "subtitleEn": "Your turn! I'm a traveler. Where is the park? Tell me the way. Go straight... Turn... It's on your...",
             "gesture": "open_hands",
             "slide": {
@@ -2552,7 +2552,7 @@
       "teacherScript": "レストランに いこう！てんいんさんは「What would you like?」と ていねいに きくよ。こたえは「I'd like ～, please.」 I'd は I would の みじかい かたち。",
       "conversation": {
         "scene": "The first order at the Road Cafe",
-        "sceneJa": "たびだちの道の レストランで はじめての ちゅうもん",
+        "sceneJa": "たびだちのみちの レストランで はじめての ちゅうもん",
         "lines": [
           {
             "speaker": "Riko",
@@ -2567,7 +2567,7 @@
           {
             "speaker": "Riko",
             "en": "And you, Ms. Emma?",
-            "ja": "エマ先生は？"
+            "ja": "エマせんせいは？"
           },
           {
             "speaker": "Ms. Emma",
@@ -2707,7 +2707,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Riko turns to me. And you, Ms. Emma? Hmm, let me see. I'd like a salad, please. Crunch, crunch!",
-            "subtitleJa": "リコちゃんが 先生の ほうを むく。「エマ先生は？」 うーん、どれに しようかな。「サラダを おねがいします。」 シャキシャキ！",
+            "subtitleJa": "リコちゃんが せんせいの ほうを むく。「エマせんせいは？」 うーん、どれに しようかな。「サラダを おねがいします。」 シャキシャキ！",
             "subtitleEn": "Riko turns to me. And you, Ms. Emma? Hmm, let me see. I'd like a salad, please. Crunch, crunch!",
             "gesture": "think",
             "slide": {
@@ -2877,7 +2877,7 @@
             "kind": "repeat",
             "lang": "mix",
             "say": "Your turn! I'm your waiter. What would you like? Hamburger? Salad? I'd like..., please. すきな たべもので いってね。",
-            "subtitleJa": "あなたの ばん！ 先生が てんいんさん。「なにに なさいますか？」 ハンバーガー？ サラダ？ I'd like…, please. すきな たべもので いってね。",
+            "subtitleJa": "あなたの ばん！ せんせいが てんいんさん。「なにに なさいますか？」 ハンバーガー？ サラダ？ I'd like…, please. すきな たべもので いってね。",
             "subtitleEn": "Your turn! I'm your waiter. What would you like? Hamburger? Salad? I'd like..., please.",
             "gesture": "open_hands",
             "slide": {
@@ -3526,7 +3526,7 @@
       "teacherScript": "ねだんを きこう。「How much is it?」 こたえは It's 500 yen. 100 は one hundred、500 は five hundred だよ。",
       "conversation": {
         "scene": "Checking prices at a food stand",
-        "sceneJa": "たびだちの道の やたいで ねだんを たずねる",
+        "sceneJa": "たびだちのみちの やたいで ねだんを たずねる",
         "lines": [
           {
             "speaker": "Birimo",
@@ -3791,7 +3791,7 @@
             "kind": "tpr",
             "lang": "en",
             "say": "Speed challenge! Show me five fingers! Count the coins! Pay at the counter! Say it out loud! Count the coins! Wow, super shopper!",
-            "subtitleJa": "スピード チャレンジ！ ゆびを 5ほん！ コインを かぞえて！ レジで はらって！ おおきな こえで！ コインを かぞえて！ わあ、おかいもの名人！",
+            "subtitleJa": "スピード チャレンジ！ ゆびを 5ほん！ コインを かぞえて！ レジで はらって！ おおきな こえで！ コインを かぞえて！ わあ、おかいものめいじん！",
             "subtitleEn": "Speed challenge! Show me five fingers! Count the coins! Pay at the counter! Say it out loud! Count the coins! Wow, super shopper!",
             "gesture": "mime",
             "slide": {
@@ -3890,7 +3890,7 @@
             "kind": "check",
             "lang": "mix",
             "say": "It's A! Three hundred yen. 3えん じゃ やすすぎる！ Ha ha. You're a money master!",
-            "subtitleJa": "こたえは A！ 300えん。3えん じゃ やすすぎる！ あはは。おかねの 名人だね！",
+            "subtitleJa": "こたえは A！ 300えん。3えん じゃ やすすぎる！ あはは。おかねの めいじんだね！",
             "subtitleEn": "It's A! Three hundred yen. Ha ha. You're a money master!",
             "gesture": "clap",
             "slide": {
@@ -4662,7 +4662,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Riko is the waiter. Welcome! What would you like? I say, I'd like curry and rice, please. How much is it? Riko says, It's 700 yen.",
-            "subtitleJa": "てんいんさんは リコちゃん。「いらっしゃいませ！ なにに なさいますか？」 先生「カレーライスを おねがいします。いくらですか？」 リコちゃん「700えんです。」",
+            "subtitleJa": "てんいんさんは リコちゃん。「いらっしゃいませ！ なにに なさいますか？」 せんせい「カレーライスを おねがいします。いくらですか？」 リコちゃん「700えんです。」",
             "subtitleEn": "Riko is the waiter. Welcome! What would you like? I say, I'd like curry and rice, please. How much is it? Riko says, It's 700 yen.",
             "gesture": "open_hands",
             "slide": {
@@ -4679,7 +4679,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "I give her the money. Here you are. Riko smiles. Thank you. Enjoy your meal! ごゆっくり どうぞ、だね。",
-            "subtitleJa": "先生が おかねを わたす。「はい、どうぞ。」 リコちゃんが にっこり。「ありがとうございます。ごゆっくり どうぞ！」 ごゆっくり どうぞ、だね。",
+            "subtitleJa": "せんせいが おかねを わたす。「はい、どうぞ。」 リコちゃんが にっこり。「ありがとうございます。ごゆっくり どうぞ！」 ごゆっくり どうぞ、だね。",
             "subtitleEn": "I give her the money. Here you are. Riko smiles. Thank you. Enjoy your meal!",
             "gesture": "open_hands",
             "slide": {
@@ -4851,7 +4851,7 @@
             "kind": "repeat",
             "lang": "mix",
             "say": "Your turn! I'm the waiter. Welcome! What would you like? I'd like... How much is it? すきな たべもので ちゅうもんして、ねだんも きいてね。",
-            "subtitleJa": "あなたの ばん！ 先生が てんいんさん。「いらっしゃいませ！ なにに なさいますか？」 I'd like… How much is it? すきな たべもので ちゅうもんして、ねだんも きいてね。",
+            "subtitleJa": "あなたの ばん！ せんせいが てんいんさん。「いらっしゃいませ！ なにに なさいますか？」 I'd like… How much is it? すきな たべもので ちゅうもんして、ねだんも きいてね。",
             "subtitleEn": "Your turn! I'm the waiter. Welcome! What would you like? I'd like... How much is it?",
             "gesture": "open_hands",
             "slide": {
@@ -5015,7 +5015,7 @@
       "teacherScript": "かいがいの ともだちに にほんを しょうかいしよう。「In Japan, we have sushi.」 we は わたしたち。ow の あたらしい おと「アウ」も ならうよ。",
       "conversation": {
         "scene": "A video call with Ms. Emma's niece abroad",
-        "sceneJa": "エマ先生の めいっこ（かいがいの ともだち）と オンラインで にほん しょうかい",
+        "sceneJa": "エマせんせいの めいっこ（かいがいの ともだち）と オンラインで にほん しょうかい",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -7021,7 +7021,7 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Good morning, tour guides! Today is a big day. We're making a video tour of Japan for friends abroad! きょうは まとめの 日。にほん ツアーを しよう！",
-            "subtitleJa": "おはよう、ガイドの みんな！ きょうは だいじな 日。かいがいの ともだちに にほんの ビデオ ツアーを つくるよ！ きょうは まとめの 日。にほん ツアーを しよう！",
+            "subtitleJa": "おはよう、ガイドの みんな！ きょうは だいじな ひ。かいがいの ともだちに にほんの ビデオ ツアーを つくるよ！ きょうは まとめの ひ。にほん ツアーを しよう！",
             "subtitleEn": "Good morning, tour guides! Today is a big day. We're making a video tour of Japan for friends abroad!",
             "gesture": "wave",
             "slide": {
@@ -7466,7 +7466,7 @@
       "teacherScript": "あこがれの ひとを しょうかいしよう。「Who is your hero?」 こたえは My hero is ～. かぞくでも、まんがの キャラでも いいよ。",
       "conversation": {
         "scene": "Hero talk at a camp on the road",
-        "sceneJa": "たびだちの道の キャンプで ヒーロー トーク",
+        "sceneJa": "たびだちのみちの キャンプで ヒーロー トーク",
         "lines": [
           {
             "speaker": "Riko",
@@ -9919,7 +9919,7 @@
       "teacherScript": "わたしたちの まちを しょうかいしよう。「We have a park in our town.」 our は わたしたちの。igh は 3もじで「アイ」！",
       "conversation": {
         "scene": "Making a guidebook for a town on the road",
-        "sceneJa": "たびだちの道の まちの ガイドブックづくり",
+        "sceneJa": "たびだちのみちの まちの ガイドブックづくり",
         "lines": [
           {
             "speaker": "Haru",
@@ -11913,7 +11913,7 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Hello, guides! Big day today! Our town guidebook is almost finished. ガイドブック、もうすぐ かんせい！",
-            "subtitleJa": "ガイドの みんな、こんにちは！ きょうは だいじな 日！ まちの ガイドブックが もうすぐ できるよ。ガイドブック、もうすぐ かんせい！",
+            "subtitleJa": "ガイドの みんな、こんにちは！ きょうは だいじな ひ！ まちの ガイドブックが もうすぐ できるよ。ガイドブック、もうすぐ かんせい！",
             "subtitleEn": "Hello, guides! Big day today! Our town guidebook is almost finished.",
             "gesture": "wave",
             "slide": {
@@ -12272,7 +12272,7 @@
         "expressions": [
           {
             "en": "My hero is Ms. Emma. She is kind.",
-            "ja": "わたしの ヒーローは エマ先生。やさしいです。",
+            "ja": "わたしの ヒーローは エマせんせい。やさしいです。",
             "core": true
           },
           {
@@ -12285,7 +12285,7 @@
           }
         ],
         "testPoints": [
-          "ヒーロー しょうかい スピーチを 4つの 文で つくれる",
+          "ヒーロー しょうかい スピーチを 4つの ぶんで つくれる",
           "oo と ou の おとを よみわけられる"
         ]
       },
@@ -12365,7 +12365,7 @@
           {
             "speaker": "Birimo",
             "en": "My hero is Ms. Emma. She is kind.",
-            "ja": "ぼくの ヒーローは エマ先生。やさしいんだ。"
+            "ja": "ぼくの ヒーローは エマせんせい。やさしいんだ。"
           },
           {
             "speaker": "Haru",
@@ -12395,7 +12395,7 @@
       },
       "recap": {
         "highlightsJa": [
-          "ヒーロー スピーチを 4つの 文で つくれたね",
+          "ヒーロー スピーチを 4つの ぶんで つくれたね",
           "She helps us every day. で わけも いえた",
           "spoon、foot、mouth、round を よみわけたよ"
         ]
@@ -12422,7 +12422,7 @@
             "kind": "goal",
             "lang": "mix",
             "say": "Today's goal. Make a hero speech with four sentences. Who is it? What are they like? What can they do? How do they help? 4つの 文で スピーチを つくろう。",
-            "subtitleJa": "きょうの ゴール。4つの 文で ヒーロー スピーチを つくろう。だれ、どんな ひと、できる こと、たすけて くれる こと。4つの 文で スピーチを つくろう。",
+            "subtitleJa": "きょうの ゴール。4つの ぶんで ヒーロー スピーチを つくろう。だれ、どんな ひと、できる こと、たすけて くれる こと。4つの ぶんで スピーチを つくろう。",
             "subtitleEn": "Today's goal. Make a hero speech with four sentences. Who is it? What are they like? What can they do? How do they help?",
             "gesture": "point",
             "slide": {
@@ -12501,7 +12501,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Birimo reads his speech. My hero is Ms. Emma. She is kind. Haru asks, Good! What can she do? えっ、わたし？",
-            "subtitleJa": "ビリモが スピーチを よむよ。「ぼくの ヒーローは エマ先生。やさしいんだ。」 ハルくん「いいね！ なにが できるの？」 えっ、わたし？",
+            "subtitleJa": "ビリモが スピーチを よむよ。「ぼくの ヒーローは エマせんせい。やさしいんだ。」 ハルくん「いいね！ なにが できるの？」 えっ、わたし？",
             "subtitleEn": "Birimo reads his speech. My hero is Ms. Emma. She is kind. Haru asks, Good! What can she do?",
             "gesture": "open_hands",
             "slide": {
@@ -12641,7 +12641,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Repeat after me. My hero is Ms. Emma. She is kind.",
-            "subtitleJa": "まねして いってね。「わたしの ヒーローは エマ先生。やさしいです。」",
+            "subtitleJa": "まねして いってね。「わたしの ヒーローは エマせんせい。やさしいです。」",
             "subtitleEn": "Repeat after me. My hero is Ms. Emma. She is kind.",
             "gesture": "nod",
             "slide": {
@@ -12706,7 +12706,7 @@
             "kind": "check",
             "lang": "mix",
             "say": "Quiz time! Which sentence tells what your hero can do? A, She can speak three languages. Or B, She is kind. どっちかな？",
-            "subtitleJa": "クイズ！ ヒーローの「できる こと」を つたえて いる 文は どっち？ A「She can speak three languages.」 B「She is kind.」 どっちかな？",
+            "subtitleJa": "クイズ！ ヒーローの「できる こと」を つたえて いる ぶんは どっち？ A「She can speak three languages.」 B「She is kind.」 どっちかな？",
             "subtitleEn": "Quiz time! Which sentence tells what your hero can do? A, She can speak three languages. Or B, She is kind.",
             "gesture": "think",
             "slide": {
@@ -12737,7 +12737,7 @@
             "kind": "wrap",
             "lang": "mix",
             "say": "Amazing! You can make a hero speech with four sentences. And you can read spoon, foot, mouth and round. Next, talk with Birimo! このあと ビリモと おはなし してみてね。Bye-bye!",
-            "subtitleJa": "すごい！ 4つの 文で ヒーロー スピーチが つくれたね。spoon、foot、mouth、round も よめたね。このあと ビリモと おはなし してみてね。バイバイ！",
+            "subtitleJa": "すごい！ 4つの ぶんで ヒーロー スピーチが つくれたね。spoon、foot、mouth、round も よめたね。このあと ビリモと おはなし してみてね。バイバイ！",
             "subtitleEn": "Amazing! You can make a hero speech with four sentences. And you can read spoon, foot, mouth and round. Next, talk with Birimo! Bye-bye!",
             "gesture": "wave",
             "slide": {
@@ -12902,7 +12902,7 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Ahoy, explorers! It's game day. A treasure hunt! まちの どこかに たからもの！ たからさがし ゲームの はじまり！",
-            "subtitleJa": "たんけんかの みんな、やっほー！ きょうは ゲームの 日。たからさがし！ まちの どこかに たからもの！ たからさがし ゲームの はじまり！",
+            "subtitleJa": "たんけんかの みんな、やっほー！ きょうは ゲームの ひ。たからさがし！ まちの どこかに たからもの！ たからさがし ゲームの はじまり！",
             "subtitleEn": "Ahoy, explorers! It's game day. A treasure hunt!",
             "gesture": "wave",
             "slide": {
@@ -13351,7 +13351,7 @@
       "teacherScript": "クイズショーの 日！ちゅうもん・ねだん・にほん しょうかいの もんだいが でるよ。わかったら ボタンを おしてね。",
       "conversation": {
         "scene": "A quiz show at the Road Cafe",
-        "sceneJa": "たびだちの道の カフェで クイズショー",
+        "sceneJa": "たびだちのみちの カフェで クイズショー",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -13398,7 +13398,7 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Ding, ding, ding! Welcome to the Road Cafe Quiz Show! I'm your host, Ms. Emma! きょうは カフェで クイズショー だよ！",
-            "subtitleJa": "ピンポン ピンポン！ たびだちの道の カフェ クイズショーへ ようこそ！ しかいは エマ先生！ きょうは カフェで クイズショー だよ！",
+            "subtitleJa": "ピンポン ピンポン！ たびだちのみちの カフェ クイズショーへ ようこそ！ しかいは エマせんせい！ きょうは カフェで クイズショー だよ！",
             "subtitleEn": "Ding, ding, ding! Welcome to the Road Cafe Quiz Show! I'm your host, Ms. Emma!",
             "gesture": "wave",
             "slide": {
@@ -13751,7 +13751,7 @@
       "titleJa": "ヒーロー スピーチの リハーサル",
       "school": {
         "grade": "小5",
-        "topic": "まとめ：小5 はっぴょうかいの リハーサル",
+        "topic": "まとめ：5ねんせい はっぴょうかいの リハーサル",
         "grammar": "Let me tell you about my hero. / Thank you for listening.",
         "expressions": [
           {
@@ -13770,7 +13770,7 @@
         ],
         "testPoints": [
           "スピーチの はじめと おわりの ことばを いえる",
-          "2おんせつの ことばで 母音チームを みつけられる"
+          "2おんせつの ことばで ぼいんチームを みつけられる"
         ]
       },
       "tpr": [
@@ -13896,7 +13896,7 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Lights on! Tomorrow is the big Grade 5 show. Today is our rehearsal on the outdoor stage. あしたは ほんばん、ドキドキ するね！",
-            "subtitleJa": "ライト オン！ あしたは 小5の はっぴょうかい。きょうは やがいステージで リハーサル だよ。あしたは ほんばん、ドキドキ するね！",
+            "subtitleJa": "ライト オン！ あしたは 5ねんせいの はっぴょうかい。きょうは やがいステージで リハーサル だよ。あしたは ほんばん、ドキドキ するね！",
             "subtitleEn": "Lights on! Tomorrow is the big Grade 5 show. Today is our rehearsal on the outdoor stage.",
             "gesture": "wave",
             "slide": {
@@ -14251,7 +14251,7 @@
       "titleJa": "ワールド8 そうふくしゅう",
       "school": {
         "grade": "小5",
-        "topic": "まとめ：小5 はっぴょうかい（ワールド8 ぜんぶ）",
+        "topic": "まとめ：5ねんせい はっぴょうかい（ワールド8 ぜんぶ）",
         "grammar": "Where is ～? / I'd like ～. / In Japan, we have ～. / My hero is ～. / We have ～ in our town.",
         "expressions": [
           {
@@ -14270,7 +14270,7 @@
         ],
         "testPoints": [
           "みちあんない・ちゅうもん・にほん しょうかい・ヒーロー・まちの ことばを つなげて はっぴょうできる",
-          "母音チーム（oo ou ow oi oy igh ie）を よみわけられる"
+          "ぼいんチーム（oo ou ow oi oy igh ie）を よみわけられる"
         ]
       },
       "tpr": [
@@ -14356,12 +14356,12 @@
       "teacherScript": "Congratulations! ワールド8 さいごの レッスン！まずは スピード TPR。そのあと 小5 はっぴょうかい。みちあんない・にほん しょうかい・ヒーロー・まち、ぜんぶ つかおう！つぎは ボスせんだよ。",
       "conversation": {
         "scene": "The Grade 5 show at the end of the Road of Journeys",
-        "sceneJa": "たびだちの道の ゴールで 小5 はっぴょうかい",
+        "sceneJa": "たびだちのみちの ゴールで 5ねんせい はっぴょうかい",
         "lines": [
           {
             "speaker": "Ms. Emma",
             "en": "Welcome to the Grade 5 show!",
-            "ja": "小5 はっぴょうかいへ ようこそ！"
+            "ja": "5ねんせい はっぴょうかいへ ようこそ！"
           },
           {
             "speaker": "Haru",
@@ -14401,7 +14401,7 @@
         "highlightsJa": [
           "スピード TPR で ワールド8の うごきを ふくしゅう",
           "みちあんない・ちゅうもん・にほん しょうかい・ヒーロー・まちを つなげたね",
-          "母音チーム 7つを よみわけられたよ。ワールド9では ar or er ir ur を ならうよ！"
+          "ぼいんチーム 7つを よみわけられたよ。ワールド9では ar or er ir ur を ならうよ！"
         ]
       },
       "teacher": {
@@ -14411,7 +14411,7 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Congratulations, travelers! We made it to the end of the Road of Journeys! Welcome to the Grade 5 show! たびだちの みちの ゴール だよ！",
-            "subtitleJa": "たびびとの みんな、おめでとう！ たびだちの道の さいごまで きたよ！ 小5 はっぴょうかいへ ようこそ！ たびだちの みちの ゴール だよ！",
+            "subtitleJa": "たびびとの みんな、おめでとう！ たびだちのみちの さいごまで きたよ！ 5ねんせい はっぴょうかいへ ようこそ！ たびだちの みちの ゴール だよ！",
             "subtitleEn": "Congratulations, travelers! We made it to the end of the Road of Journeys! Welcome to the Grade 5 show!",
             "gesture": "wave",
             "slide": {

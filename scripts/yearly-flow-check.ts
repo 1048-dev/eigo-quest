@@ -87,11 +87,18 @@ async function main() {
     await answerChoice(page, item.answer);
   }
   for (const [i, p] of t1.speaking.prompts.entries()) {
-    await page.locator("textarea").fill(p.sample);
+    // run19: ステージ1 は タイプしない（マイクが ない ロボットは こえを 出せないので そのまま つぎへ）
+    if (await page.locator("textarea").isVisible().catch(() => false)) await page.locator("textarea").fill(p.sample);
     if (i === 0) await shot(page, "04-speaking");
     await page.getByRole("button", { name: /つぎへ|つぎは/ }).click();
   }
-  for (const [i, it] of (t1.writing.items ?? []).entries()) await page.getByLabel(`${i + 1}つめの ことば`).fill(it.answer);
+  // run19: ステージ1 の ことばは 🔊で きいて えらぶ（WritingTaskView の wordOptions と おなじ ならび）
+  const words1 = [...new Set((t1.writing.items ?? []).map((x) => x.answer))];
+  for (const [i, it] of (t1.writing.items ?? []).entries()) {
+    const shift = (i + 1) % words1.length;
+    const order = [...words1.slice(shift), ...words1.slice(0, shift)];
+    await page.getByRole("radiogroup", { name: `${i + 1}つめの ことば` }).getByRole("radio").nth(order.indexOf(it.answer)).click();
+  }
   await shot(page, "05-writing");
   await page.getByRole("button", { name: /おわり/ }).click();
 

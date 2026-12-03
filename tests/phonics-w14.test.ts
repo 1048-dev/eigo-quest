@@ -16,7 +16,8 @@ const phonicsItems = (n: number) => itemsOfLesson(getLesson(n)!).filter((i) => i
 const item = (n: number, text: string) => phonicsItems(n).find((i) => i.text === text) as LearningItemDef;
 const hasW14 = !!getLesson(420);
 const ids = (q: { choices?: { id: string }[] }) => q.choices!.map((c) => c.id);
-const q = (n: number, text: string, seed = 1) => makeQuestion(item(n, text), "phonics_sound", [], seededRng(seed), 0);
+// run19: つづりを えらぶ 問題の 形そのものを たしかめる（1〜4年には 学年の 形に かわる → tests/run19-gates.test.ts）。ここでは 5・6年（L1200）に 出す 形
+const q = (n: number, text: string, seed = 1) => makeQuestion(item(n, text), "phonics_sound", [], seededRng(seed), 0, { lessonNo: 1200 });
 
 describe("ワールド14の つづりの表", () => {
   it("複数形: s x ch sh → es、子音＋o → es、子音＋y → ies、母音＋y → s、f / fe → ves", () => {
@@ -75,7 +76,7 @@ describe("ワールド14の フォニックス問題", () => {
 
   it.skipIf(!hasW14)("数: きこえた 数の つづり。L413 は -teen と -ty の ききわけ", () => {
     const a = q(411, "forty");
-    expect(a.promptJa).toContain("数");
+    expect(a.promptJa).toContain("かず");
     expect(ids(a)).toContain("fourty");
     expect(ids(q(413, "thirteen"))).toContain("thirty");
     expect(ids(q(413, "forty"))).toContain("fourteen");

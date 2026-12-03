@@ -30,7 +30,7 @@ export function w13Question(item: LearningItemDef, rng: () => number): Pick<Ques
       const opts: SSound[] = item.lessonNo >= W13_IZ_START || s === "iz" ? ["s", "z", "iz"] : ["s", "z"];
       const why = s === "iz" ? "s・x・ch・sh の あとは es を つけて「イズ」と よむよ。"
         : s === "s" ? "p・t・k・f のような いきだけの おとの あとの s は「ス」と よむよ。"
-        : "こえの でる おと（n・m・l・d・y や 母音）の あとの s は「ズ」と よむよ。";
+        : "こえの でる おと（n・m・l・d・y や ぼいん）の あとの s は「ズ」と よむよ。";
       return { promptJa: "この ことばの おわりの s は どの おと？", display: item.text,
         choices: shuffle(opts, rng).map((x) => ({ id: x, label: S_LABEL[x] })), answer: s,
         explanationJa: `${item.text} の おわりは「${S_KANA[s]}」。${why}` };
@@ -38,9 +38,9 @@ export function w13Question(item: LearningItemDef, rng: () => number): Pick<Ques
     if ((W13_HE_FOCUS as readonly string[]).includes(f)) {
       const h = heSpelling(w);
       if (!h) continue;
-      const why = h.kind === "ies" ? `${h.base} は y の まえが 子音なので、y を i に かえて es を つけるよ。`
-        : h.kind === "ys" ? `${h.base} は y の まえが 母音（a e i o u）なので、そのまま s を つけるよ。`
-        : `${h.base} は he / she の とき とくべつな 形「${h.answer}」に なるよ。`;
+      const why = h.kind === "ies" ? `${h.base} は y の まえが しいんなので、y を i に かえて es を つけるよ。`
+        : h.kind === "ys" ? `${h.base} は y の まえが ぼいん（a e i o u）なので、そのまま s を つけるよ。`
+        : `${h.base} は he / she の とき とくべつな かたち「${h.answer}」に なるよ。`;
       return { promptJa: "he / she の ときの ただしい つづりは どれ？", choices: pick([h.answer, ...h.wrong]), answer: h.answer,
         explanationJa: `ただしい つづりは「${h.answer}」。${why}` };
     }
@@ -51,8 +51,8 @@ export function w13Question(item: LearningItemDef, rng: () => number): Pick<Ques
       const sound = b.answer === "tch" || b.answer === "ch" ? "チ" : "ヂ";
       return { promptJa: "＿ に はいる つづりは どれ？", display: b.display, choices: pick(CH_CHOICES[b.answer]), answer: b.answer,
         explanationJa: short
-          ? `${item.text} は「${b.answer}」。みじかい 母音（${b.before}）の すぐ あとの「${sound}」は ${b.answer} と かくよ。`
-          : `${item.text} は「${b.answer}」。みじかい 母音の すぐ あと では ない（${b.before} の あと）ので ${b.answer} と かくよ。` };
+          ? `${item.text} は「${b.answer}」。みじかい ぼいん（${b.before}）の すぐ あとの「${sound}」は ${b.answer} と かくよ。`
+          : `${item.text} は「${b.answer}」。みじかい ぼいんの すぐ あと では ない（${b.before} の あと）ので ${b.answer} と かくよ。` };
     }
   }
   return null;

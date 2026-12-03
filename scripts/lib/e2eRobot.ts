@@ -174,7 +174,7 @@ async function answerWhile(page: Page, title: RegExp, flashes: { ok: number; ng:
  */
 export async function playLesson(page: Page, lessonNo: number, kinds: string[], oracle?: LessonOracle): Promise<LessonPlay> {
   const out: LessonPlay = { steps: [], resultTitle: "", coinsText: "", quizFlashes: { ok: 0, ng: 0, late: 0, wrong: [] }, conversationTurns: 0, teacherSegments: 0, notes: [] };
-  await page.getByRole("list", { name: "レッスンの進み具合" }).waitFor({ timeout: 45_000 });
+  await page.getByRole("list", { name: "レッスンの すすみぐあい" }).waitFor({ timeout: 45_000 });
   for (const kind of kinds) {
     const t0 = Date.now();
     let detail = "";
@@ -235,7 +235,18 @@ export async function playLesson(page: Page, lessonNo: number, kinds: string[], 
       await btn(page, "つぎへ ▶").click();
       detail = `ことば ${nw}`;
     } else if (kind === "school_expressions") {
-      await waitText(page, "がっこうの テストに でる ポイント");
+      await page.getByText(/がっこうの テストに でる ポイント|がっこうで つかう えいご/).first().waitFor({ timeout: T });
+      // run19 P1: 1・2年は「おとで えらぼう」（タイプなし）。E2E の ビルドは 正解の「これ！」に data-e2e-correct
+      let picks = 0;
+      for (; picks < 10; picks++) {
+        const pick = page.locator('[data-testid="listen-pick"] [data-e2e-correct="1"]:not([disabled])');
+        if (!(await pick.isVisible().catch(() => false))) break;
+        await pick.click();
+        await page.getByText(/^(⭕ せいかい！|❌ おしい！)/).first().waitFor({ timeout: T });
+        const more = page.locator('[data-testid="listen-pick"]').getByRole("button", { name: "つぎ", exact: true });
+        if (!(await more.isVisible().catch(() => false))) { picks++; break; }
+        await more.click();
+      }
       let n = 0;
       for (; n < 20; n++) {
         const input = page.locator(oracle ? 'input[aria-label$="を えいごで かく"]' : "input[data-e2e-answer]");
@@ -248,7 +259,7 @@ export async function playLesson(page: Page, lessonNo: number, kinds: string[], 
         await btn(page, "つぎ", true).click();
       }
       await btn(page, "つぎへ ▶").click();
-      detail = `書きとり ${n}`;
+      detail = picks ? `おとで えらぼう ${picks}` : `書きとり ${n}`;
     } else if (kind === "pronunciation") {
       // run15 B: 「つぎの ことば」は いえた あとに だけ 出る（それまでは 「いってみよう」の 部品）
       await page.getByTestId("speak-check").or(page.getByText("🎤✨")).first().waitFor({ timeout: T });

@@ -222,7 +222,7 @@ function MicBar({ level }: { level: number }) {
   const n = 10;
   const lit = Math.round(level * n);
   return (
-    <div className="flex items-end gap-0.5" aria-label="こえの 大きさ">
+    <div className="flex items-end gap-0.5" aria-label="こえの おおきさ">
       {Array.from({ length: n }, (_, i) => (
         <span key={i} className="w-2 rounded-sm transition-colors" style={{ height: 6 + i * 2, background: i < lit ? (i > 7 ? "#ff6b6b" : "#2fd08a") : "#ffffff33" }} />
       ))}

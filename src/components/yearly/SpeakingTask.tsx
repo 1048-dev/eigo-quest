@@ -63,6 +63,14 @@ export function SpeakingTask({ prompt, character, stage, value, onChange }: {
           {listening ? "⏹ おわったら タップ" : value ? "🎤 つづけて 話す" : "🎤 タップして 話す"}
         </button>
       )}
+      {stage === 1 ? (
+        // run19 P1: ステージ1（1・2年）は タイプしない。きこえた ことばを 見せる だけ（マイクが ない ときは こえに だして つぎへ）
+        <p className="rounded-xl bg-black/25 p-2 text-sm" data-testid="yearly-heard">
+          {supported || value
+            ? <><span className="text-xs font-bold text-[var(--ink-2)]">きこえた ことば：</span><span lang="en">{value || "…"}</span></>
+            : "マイクが つかえない ときは、こえに だして いってから「つぎへ」で すすんでね。"}
+        </p>
+      ) : (
       <label className="block">
         <span className="text-xs font-bold text-[var(--ink-2)]">{supported ? "きこえた ことば（なおしても いいよ）" : "マイクが つかえないので、英語で 入力してね"}</span>
         <textarea
@@ -74,6 +82,7 @@ export function SpeakingTask({ prompt, character, stage, value, onChange }: {
           placeholder={supported ? "🎤 で 話すと ここに 出るよ" : "I like ..."}
         />
       </label>
+      )}
     </div>
   );
 }

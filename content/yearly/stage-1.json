@@ -3,13 +3,13 @@
   "reviewed": "run9",
   "levelJa": "Pre-A1 → A1",
   "minutes": 15,
-  "titleJa": "ステージ1 の 力だめし",
+  "titleJa": "ステージ1 の ちからだめし",
   "character": "birimo",
   "listening": [
     {
       "id": "y1-l01", "skill": "listening", "format": "picture",
       "audio": [{ "speaker": "N", "en": "The cat is on the bed." }],
-      "promptJa": "きいて あう 絵を えらぼう",
+      "promptJa": "きいて あう えを えらぼう",
       "choices": ["🐶🛏️", "🐱🛏️", "🐱📦"],
       "alt": ["a dog on a bed", "a cat on a bed", "a cat in a box"],
       "answer": 1
@@ -17,7 +17,7 @@
     {
       "id": "y1-l02", "skill": "listening", "format": "picture",
       "audio": [{ "speaker": "N", "en": "I can swim." }],
-      "promptJa": "きいて あう 絵を えらぼう",
+      "promptJa": "きいて あう えを えらぼう",
       "choices": ["🏊", "🚴", "🎹"],
       "alt": ["swim", "ride a bike", "play the piano"],
       "answer": 0
@@ -130,7 +130,7 @@
     {
       "id": "y1-r07", "skill": "reading", "format": "grammar",
       "prompt": "I ( ) to the zoo yesterday.",
-      "promptJa": "yesterday に 気を つけよう",
+      "promptJa": "yesterday に きを つけよう",
       "choices": ["go", "went", "goes"],
       "answer": 1
     },
@@ -189,7 +189,7 @@
   "writing": {
     "kind": "words",
     "promptEn": "Look at the picture. Write the word.",
-    "promptJa": "絵を みて、えいごの ことばを 書こう。",
+    "promptJa": "えを みて、あう えいごの ことばを えらぼう。",
     "items": [
       { "emoji": "🐱", "answer": "cat", "hintJa": "どうぶつ（3もじ）" },
       { "emoji": "☀️", "answer": "sun", "hintJa": "そらに ある もの（3もじ）" },

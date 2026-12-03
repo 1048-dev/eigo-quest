@@ -54,9 +54,9 @@ export function pluralSpelling(word: string): PluralSpelling | null {
 
 export const PLURAL_WHY: Record<PluralKind, (base: string) => string> = {
   es: (b) => `${b} は s・x・ch・sh で おわるので es を つけるよ（「イズ」と よむ）。`,
-  oes: (b) => `${b} は 子音＋o で おわるので es を つけるよ。`,
-  ies: (b) => `${b} は y の まえが 子音なので、y を i に かえて es を つけるよ。`,
-  ys: (b) => `${b} は y の まえが 母音（a e i o u）なので、そのまま s を つけるよ。`,
+  oes: (b) => `${b} は しいん＋o で おわるので es を つけるよ。`,
+  ies: (b) => `${b} は y の まえが しいんなので、y を i に かえて es を つけるよ。`,
+  ys: (b) => `${b} は y の まえが ぼいん（a e i o u）なので、そのまま s を つけるよ。`,
   ves: (b) => `${b} は f / fe で おわるので、f を v に かえて es を つけるよ。`,
 };
 

@@ -101,7 +101,7 @@
       "teacherScript": "ワールド7「ひかりの島」へ ようこそ！ここからは 小5の テーマ。まずは じこしょうかい。「My name is ～.」で なまえを いおう。あいてには「Nice to meet you.」",
       "conversation": {
         "scene": "The first day in a new class on the Island of Light",
-        "sceneJa": "ひかりの島の あたらしい クラスの はじめての 日",
+        "sceneJa": "ひかりのしまの あたらしい クラスの はじめての ひ",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -140,7 +140,7 @@
       },
       "recap": {
         "highlightsJa": [
-          "ワールド7「ひかりの島」の はじまり！",
+          "ワールド7「ひかりのしま」の はじまり！",
           "My name is ～. Nice to meet you. と いえたよ",
           "rain、mail、tail、paint！ ai は「エイ」"
         ]
@@ -167,7 +167,7 @@
             "kind": "goal",
             "lang": "mix",
             "say": "It's the first day in a new class. Today's goal: My name is Emma. Nice to meet you. なまえを いって、あいさつ しよう。",
-            "subtitleJa": "あたらしい クラスの はじめての 日。きょうの ゴール：「わたしの なまえは エマ。はじめまして。」 なまえを いって、あいさつ しよう。",
+            "subtitleJa": "あたらしい クラスの はじめての ひ。きょうの ゴール：「わたしの なまえは エマ。はじめまして。」 なまえを いって、あいさつ しよう。",
             "subtitleEn": "It's the first day in a new class. Today's goal: My name is Emma. Nice to meet you.",
             "gesture": "point",
             "slide": {
@@ -480,7 +480,7 @@
             "kind": "wrap",
             "lang": "mix",
             "say": "What a great first day! You can say \"My name is\" and \"Nice to meet you.\" You read rain and paint, too. Next, talk with Haru! このあと ハルくんと おはなし してみてね。See you!",
-            "subtitleJa": "すてきな はじめての 日！ My name is ～. と Nice to meet you. が いえるね。rain や paint も よめたよ。このあと ハルくんと おはなし してみてね。またね！",
+            "subtitleJa": "すてきな はじめての ひ！ My name is ～. と Nice to meet you. が いえるね。rain や paint も よめたよ。このあと ハルくんと おはなし してみてね。またね！",
             "subtitleEn": "What a great first day! You can say \"My name is\" and \"Nice to meet you.\" You read rain and paint, too. Next, talk with Haru! See you!",
             "gesture": "clap",
             "slide": {
@@ -1295,7 +1295,7 @@
             "kind": "phonics",
             "lang": "mix",
             "say": "d, ay. Day. pl, ay. Play. s, ay. Say. M, ay. May. さあ、いってみて！",
-            "subtitleJa": "d・ay で day（日）。pl・ay で play（あそぶ）。s・ay で say（いう）。M・ay で May（5がつ）。さあ、いってみて！",
+            "subtitleJa": "d・ay で day（ひ）。pl・ay で play（あそぶ）。s・ay で say（いう）。M・ay で May（5がつ）。さあ、いってみて！",
             "subtitleEn": "d, ay. Day. pl, ay. Play. s, ay. Say. M, ay. May.",
             "gesture": "mime",
             "slide": {
@@ -1579,7 +1579,7 @@
       "teacherScript": "あいての すきな ものを きこう。「What animal do you like?」「What color do you like?」 animal や color を かえれば なんでも きけるよ。",
       "conversation": {
         "scene": "A likes survey in the island class",
-        "sceneJa": "島の クラスで すきな もの しらべ",
+        "sceneJa": "しまの クラスで すきな もの しらべ",
         "lines": [
           {
             "speaker": "Kiko",
@@ -2123,7 +2123,7 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Hello, beach friends! Listen. Splash, splash! The waves are singing. きょうは はまべで まとめの 日。 Let's swap name cards!",
-            "subtitleJa": "はまべの みんな、こんにちは！ きいて。ザブン、ザブン！ なみが うたってる。きょうは はまべで まとめの 日。なまえカードを こうかんしよう！",
+            "subtitleJa": "はまべの みんな、こんにちは！ きいて。ザブン、ザブン！ なみが うたってる。きょうは はまべで まとめの ひ。なまえカードを こうかんしよう！",
             "subtitleEn": "Hello, beach friends! Listen. Splash, splash! The waves are singing. Let's swap name cards!",
             "gesture": "wave",
             "slide": {
@@ -2479,7 +2479,7 @@
       "titleJa": "12の つき",
       "school": {
         "grade": "小5",
-        "topic": "たんじょうび：つき（1月〜12月）",
+        "topic": "たんじょうび：つき（1がつ〜12がつ）",
         "grammar": "What month is it? ― It's ～.",
         "expressions": [
           {
@@ -2546,7 +2546,7 @@
       "vocab": [
         {
           "en": "month",
-          "ja": "つき（1か月）",
+          "ja": "つき（1かげつ）",
           "emoji": "📅",
           "core": true
         },
@@ -2569,7 +2569,7 @@
       "teacherScript": "きょうは 12の つき！ January から December まで うたってみよう。「What month is it?」「It's April.」",
       "conversation": {
         "scene": "Singing the month song by the island calendar tree",
-        "sceneJa": "島の カレンダーの きの したで つきの うた",
+        "sceneJa": "しまの カレンダーの きの したで つきの うた",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -2594,7 +2594,7 @@
           {
             "speaker": "Birimo",
             "en": "I like all twelve months!",
-            "ja": "ぼくは 12か月 ぜんぶ すき！"
+            "ja": "ぼくは 12かげつ ぜんぶ すき！"
           }
         ],
         "aiTask": {
@@ -2620,7 +2620,7 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Hi, everyone! Look at this tree. It's the island calendar tree! Twelve big leaves, one for each month. カレンダーの き だよ。",
-            "subtitleJa": "やあ、みんな！ この きを みて。島の カレンダーの き！ おおきな はっぱが 12まい、1か月に 1まいずつ。カレンダーの き だよ。",
+            "subtitleJa": "やあ、みんな！ この きを みて。しまの カレンダーの き！ おおきな はっぱが 12まい、1かげつに 1まいずつ。カレンダーの き だよ。",
             "subtitleEn": "Hi, everyone! Look at this tree. It's the island calendar tree! Twelve big leaves, one for each month.",
             "gesture": "wave",
             "slide": {
@@ -2650,7 +2650,7 @@
             "kind": "words",
             "lang": "mix",
             "say": "Month. One month, two months. Twelve months make one year! month は 1かげつ。 Month!",
-            "subtitleJa": "month は「つき（1か月）」。1か月、2か月。12か月で 1ねん！",
+            "subtitleJa": "month は「つき（1かげつ）」。1かげつ、2かげつ。12かげつで 1ねん！",
             "subtitleEn": "Month. One month, two months. Twelve months make one year! Month!",
             "gesture": "point",
             "slide": {
@@ -2730,7 +2730,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Haru sings. January, February, March, April... Kiko says, I like July. I like summer! Birimo says, I like all twelve months! ビリモは ぜんぶ すき なんだって。",
-            "subtitleJa": "ハルくんが うたう。「1がつ、2がつ、3がつ、4がつ…」 キコちゃん「わたしは 7がつが すき。なつが すき！」 ビリモ「ぼくは 12か月 ぜんぶ すき！」 ビリモは ぜんぶ すき なんだって。",
+            "subtitleJa": "ハルくんが うたう。「1がつ、2がつ、3がつ、4がつ…」 キコちゃん「わたしは 7がつが すき。なつが すき！」 ビリモ「ぼくは 12かげつ ぜんぶ すき！」 ビリモは ぜんぶ すき なんだって。",
             "subtitleEn": "Haru sings. January, February, March, April... Kiko says, I like July. I like summer! Birimo says, I like all twelve months!",
             "gesture": "open_hands",
             "slide": {
@@ -3060,7 +3060,7 @@
       "teacherScript": "たんじょうびを きこう！「When is your birthday?」「My birthday is May 5th.」 5th は fifth と よむよ。",
       "conversation": {
         "scene": "A birthday interview with Ms. Emma",
-        "sceneJa": "エマ先生の たんじょうび インタビュー",
+        "sceneJa": "エマせんせいの たんじょうび インタビュー",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -3080,7 +3080,7 @@
           {
             "speaker": "Birimo",
             "en": "My birthday is February 29th! It's a special day.",
-            "ja": "ぼくは 2がつ 29にち！とくべつな 日なんだ。"
+            "ja": "ぼくは 2がつ 29にち！とくべつな ひなんだ。"
           },
           {
             "speaker": "Kiko",
@@ -3089,7 +3089,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "When is your birthday? と きいたり、My birthday is ～. で こたえよう（ほんとうの 日でなくても OK）",
+          "goalJa": "When is your birthday? と きいたり、My birthday is ～. で こたえよう（ほんとうの ひでなくても OK）",
           "starterEn": "Hi! Let's talk about birthdays. My birthday is December 8th. When is your birthday?",
           "targetExpressions": [
             "When is your birthday?",
@@ -3222,7 +3222,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Birimo stands tall. My birthday is February 29th! It's a special day. Kiko claps. Wow! Happy birthday, everyone! 2がつ 29にちは 4ねんに 1かい だけ！",
-            "subtitleJa": "ビリモが むねを はる。「ぼくは 2がつ 29にち！とくべつな 日なんだ。」 キコちゃんが はくしゅ。「わあ！みんな おめでとう！」 2がつ 29にちは 4ねんに 1かい だけ！",
+            "subtitleJa": "ビリモが むねを はる。「ぼくは 2がつ 29にち！とくべつな ひなんだ。」 キコちゃんが はくしゅ。「わあ！みんな おめでとう！」 2がつ 29にちは 4ねんに 1かい だけ！",
             "subtitleEn": "Birimo stands tall. My birthday is February 29th! It's a special day. Kiko claps. Wow! Happy birthday, everyone!",
             "gesture": "clap",
             "slide": {
@@ -3392,7 +3392,7 @@
             "kind": "repeat",
             "lang": "mix",
             "say": "Your turn! My birthday is... ほんとうの 日でなくても いいよ。 すきな 日で いってね。",
-            "subtitleJa": "あなたの ばん！ My birthday is の あとに ひにちを いってね。ほんとうの 日でなくても いいよ。すきな 日で いってね。",
+            "subtitleJa": "あなたの ばん！ My birthday is の あとに ひにちを いってね。ほんとうの ひでなくても いいよ。すきな ひで いってね。",
             "subtitleEn": "Your turn! My birthday is...",
             "gesture": "open_hands",
             "slide": {
@@ -3555,7 +3555,7 @@
       "teacherScript": "ひづけの いいかた！ 1日は first、2日は second、3日は third。4日からは fourth、fifth のように th が つくよ。",
       "conversation": {
         "scene": "Racing to line up by birthday in the island park",
-        "sceneJa": "島の こうえんで たんじょうびじゅんに ならぶ ゲーム",
+        "sceneJa": "しまの こうえんで たんじょうびじゅんに ならぶ ゲーム",
         "lines": [
           {
             "speaker": "Kiko",
@@ -3601,7 +3601,7 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Hi, racers! We're in the island park. Are you ready for a game? たんじょうびの じゅんばんに ならぶ ゲームだよ！",
-            "subtitleJa": "やあ、レーサーの みんな！ 島の こうえんに きたよ。ゲームの じゅんびは いい？ たんじょうびの じゅんばんに ならぶ ゲームだよ！",
+            "subtitleJa": "やあ、レーサーの みんな！ しまの こうえんに きたよ。ゲームの じゅんびは いい？ たんじょうびの じゅんばんに ならぶ ゲームだよ！",
             "subtitleEn": "Hi, racers! We're in the island park. Are you ready for a game?",
             "gesture": "wave",
             "slide": {
@@ -3883,7 +3883,7 @@
             "kind": "repeat",
             "lang": "mix",
             "say": "Your turn! My birthday is, the month, then the date. ほんとうの 日でなくても いいよ。",
-            "subtitleJa": "あなたの ばん！ My birthday is の あとに つき、それから ひにち。ほんとうの 日でなくても いいよ。",
+            "subtitleJa": "あなたの ばん！ My birthday is の あとに つき、それから ひにち。ほんとうの ひでなくても いいよ。",
             "subtitleEn": "Your turn! My birthday is, the month, then the date.",
             "gesture": "open_hands",
             "slide": {
@@ -3899,7 +3899,7 @@
             "kind": "check",
             "lang": "mix",
             "say": "Quiz time! Day number three on the calendar. Is it the second? Or the third? どっちかな？",
-            "subtitleJa": "クイズ！ カレンダーの 3の 日。the second？ それとも the third？ どっちかな？",
+            "subtitleJa": "クイズ！ カレンダーの 3の ひ。the second？ それとも the third？ どっちかな？",
             "subtitleEn": "Quiz time! Day number three on the calendar. Is it the second? Or the third?",
             "gesture": "think",
             "slide": {
@@ -4207,7 +4207,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Party day! Riko brings a box. Happy birthday, Kiko! This is for you. Thank you! Wow, a cheesecake! Birimo says, Make a wish, Kiko! キコちゃん、とっても うれしそう！",
-            "subtitleJa": "パーティーの 日！ リコちゃんが はこを もってくる。「キコ、おめでとう！これ、どうぞ。」「ありがとう！わあ、チーズケーキ！」 ビリモ「キコ、ねがいごとを して！」 キコちゃん、とっても うれしそう！",
+            "subtitleJa": "パーティーの ひ！ リコちゃんが はこを もってくる。「キコ、おめでとう！これ、どうぞ。」「ありがとう！わあ、チーズケーキ！」 ビリモ「キコ、ねがいごとを して！」 キコちゃん、とっても うれしそう！",
             "subtitleEn": "Party day! Riko brings a box. Happy birthday, Kiko! This is for you. Thank you! Wow, a cheesecake! Birimo says, Make a wish, Kiko!",
             "gesture": "clap",
             "slide": {
@@ -4551,7 +4551,7 @@
           {
             "speaker": "Ms. Emma",
             "en": "Let's make a birthday calendar! My birthday is October 10th.",
-            "ja": "たんじょうび カレンダーを つくろう！先生は 10がつ 10にち。"
+            "ja": "たんじょうび カレンダーを つくろう！せんせいは 10がつ 10にち。"
           },
           {
             "speaker": "Riko",
@@ -4561,7 +4561,7 @@
           {
             "speaker": "Haru",
             "en": "My birthday is May 5th. It's Children's Day!",
-            "ja": "5がつ 5にち。こどもの日！"
+            "ja": "5がつ 5にち。こどもの ひ！"
           },
           {
             "speaker": "Kiko",
@@ -4627,7 +4627,7 @@
             "kind": "words",
             "lang": "mix",
             "say": "Calendar. Twelve pages, lots of days. calendar は カレンダー。 Calendar!",
-            "subtitleJa": "calendar は「カレンダー」。12まいの ページ、たくさんの 日。",
+            "subtitleJa": "calendar は「カレンダー」。12まいの ページ、たくさんの ひ。",
             "subtitleEn": "Calendar. Twelve pages, lots of days. Calendar!",
             "gesture": "point",
             "slide": {
@@ -4659,7 +4659,7 @@
             "kind": "words",
             "lang": "mix",
             "say": "June. Pitter-patter, rainy days. June は 6がつ。 June!",
-            "subtitleJa": "June は「6がつ」。ぽつぽつ、あめの 日。",
+            "subtitleJa": "June は「6がつ」。ぽつぽつ、あめの ひ。",
             "subtitleEn": "June. Pitter-patter, rainy days. June!",
             "gesture": "mime",
             "slide": {
@@ -4691,7 +4691,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "I'll go first. Let's make a birthday calendar! My birthday is October 10th. Riko asks, When is your birthday, Haru? My birthday is May 5th. It's Children's Day! こどもの日 だね。",
-            "subtitleJa": "せんせいから。「たんじょうび カレンダーを つくろう！先生は 10がつ 10にち。」 リコちゃん「ハルの たんじょうびは いつ？」「5がつ 5にち。こどもの日！」 こどもの日 だね。",
+            "subtitleJa": "せんせいから。「たんじょうび カレンダーを つくろう！せんせいは 10がつ 10にち。」 リコちゃん「ハルの たんじょうびは いつ？」「5がつ 5にち。こどもの ひ！」 こどもの ひ だね。",
             "subtitleEn": "I'll go first. Let's make a birthday calendar! My birthday is October 10th. Riko asks, When is your birthday, Haru? My birthday is May 5th. It's Children's Day!",
             "gesture": "open_hands",
             "slide": {
@@ -4878,7 +4878,7 @@
             "kind": "repeat",
             "lang": "mix",
             "say": "Your turn! My birthday is... ほんとうの 日でなくても いいよ。",
-            "subtitleJa": "あなたの ばん！ My birthday is の あとに ひにちを いってね。ほんとうの 日でなくても いいよ。",
+            "subtitleJa": "あなたの ばん！ My birthday is の あとに ひにちを いってね。ほんとうの ひでなくても いいよ。",
             "subtitleEn": "Your turn! My birthday is...",
             "gesture": "open_hands",
             "slide": {
@@ -5042,7 +5042,7 @@
       "teacherScript": "きょうは きょうかの なまえ！ math、science、English、music、art、P.E. 「What subject do you like?」 すきな きょうかを きこう。",
       "conversation": {
         "scene": "Looking at the schedule in the island classroom",
-        "sceneJa": "島の きょうしつで じかんわりを みる",
+        "sceneJa": "しまの きょうしつで じかんわりを みる",
         "lines": [
           {
             "speaker": "Riko",
@@ -5088,7 +5088,7 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Good morning, island explorers! Welcome to our island classroom. Look at the wall. It's a big schedule! Let's find out what's on it! きょうは きょうかの おはなし だよ。",
-            "subtitleJa": "おはよう、島の たんけんたい！ 島の きょうしつへ ようこそ。かべを みて。おおきな じかんわり！ なにが かいて あるか しらべよう！ きょうは きょうかの おはなし だよ。",
+            "subtitleJa": "おはよう、しまの たんけんたい！ しまの きょうしつへ ようこそ。かべを みて。おおきな じかんわり！ なにが かいて あるか しらべよう！ きょうは きょうかの おはなし だよ。",
             "subtitleEn": "Good morning, island explorers! Welcome to our island classroom. Look at the wall. It's a big schedule! Let's find out what's on it!",
             "gesture": "wave",
             "slide": {
@@ -5913,7 +5913,7 @@
       "titleJa": "さんすうと ずこうが ある",
       "school": {
         "grade": "小5",
-        "topic": "きょうかと じかんわり：1日の じかんわり",
+        "topic": "きょうかと じかんわり：1にちの じかんわり",
         "grammar": "I have ～ and ～ on ～. / Do you have ～ on ～?",
         "expressions": [
           {
@@ -5931,7 +5931,7 @@
           }
         ],
         "testPoints": [
-          "I have ～ and ～ on ～. で 1日の じかんわりを いえる",
+          "I have ～ and ～ on ～. で 1にちの じかんわりを いえる",
           "Do you have ～? に Yes, I do. / No, I don't. で こたえられる"
         ]
       },
@@ -6038,7 +6038,7 @@
       },
       "recap": {
         "highlightsJa": [
-          "1日の じかんわりを いえたね",
+          "1にちの じかんわりを いえたね",
           "Do you have ～? ― Yes, I do. / No, I don't.",
           "peach、dream、meat、seat！ ea は「イー」"
         ]
@@ -6543,7 +6543,7 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Yum, yum! It's lunchtime at the island school. Everyone is eating and chatting. What are they talking about? Favorite subjects! きゅうしょくの じかんの おしゃべり だよ。",
-            "subtitleJa": "もぐもぐ！ 島の がっこうは きゅうしょくの じかん。みんな たべながら おしゃべり。なんの はなしかな？ いちばん すきな きょうか！ きゅうしょくの じかんの おしゃべり だよ。",
+            "subtitleJa": "もぐもぐ！ しまの がっこうは きゅうしょくの じかん。みんな たべながら おしゃべり。なんの はなしかな？ いちばん すきな きょうか！ きゅうしょくの じかんの おしゃべり だよ。",
             "subtitleEn": "Yum, yum! It's lunchtime at the island school. Everyone is eating and chatting. What are they talking about? Favorite subjects!",
             "gesture": "wave",
             "slide": {
@@ -6637,7 +6637,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "I ask, What's your favorite subject, Kiko? Kiko says, My favorite subject is art. It's fun. I like drawing. Haru says, My favorite subject is P.E. I like soccer. キコちゃんは ずこう、ハルくんは たいいく。",
-            "subtitleJa": "エマ先生「キコの いちばん すきな きょうかは？」 キコちゃん「ずこう！ たのしいよ。えを かくのが すき。」 ハルくん「ぼくは たいいく。サッカーが すき。」 キコちゃんは ずこう、ハルくんは たいいく。",
+            "subtitleJa": "エマせんせい「キコの いちばん すきな きょうかは？」 キコちゃん「ずこう！ たのしいよ。えを かくのが すき。」 ハルくん「ぼくは たいいく。サッカーが すき。」 キコちゃんは ずこう、ハルくんは たいいく。",
             "subtitleEn": "I ask, What's your favorite subject, Kiko? Kiko says, My favorite subject is art. It's fun. I like drawing. Haru says, My favorite subject is P.E. I like soccer.",
             "gesture": "open_hands",
             "slide": {
@@ -7486,7 +7486,7 @@
       "teacherScript": "できることを きこう。「Can you swim?」「Yes, I can.」「No, I can't.」 できない ときは できる ことも いってみよう。",
       "conversation": {
         "scene": "Boat day at the island harbor",
-        "sceneJa": "島の みなとで ボートの 日",
+        "sceneJa": "しまの みなとで ボートの ひ",
         "lines": [
           {
             "speaker": "Riko",
@@ -7538,7 +7538,7 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Ahoy, sailors! Splash, splash! Welcome to the island harbor. Today is boat day! Look, Birimo is floating on the water. みなとで ボートの ひ だよ！",
-            "subtitleJa": "やあ、ふなのりさん！ ザブン、ザブン！ 島の みなとへ ようこそ。きょうは ボートの ひ！ みて、ビリモが みずに うかんで いるよ。みなとで ボートの ひ だよ！",
+            "subtitleJa": "やあ、ふなのりさん！ ザブン、ザブン！ しまの みなとへ ようこそ。きょうは ボートの ひ！ みて、ビリモが みずに うかんで いるよ。みなとで ボートの ひ だよ！",
             "subtitleEn": "Ahoy, sailors! Splash, splash! Welcome to the island harbor. Today is boat day! Look, Birimo is floating on the water.",
             "gesture": "wave",
             "slide": {
@@ -7982,7 +7982,7 @@
       "teacherScript": "ともだちを しょうかいしよう。おとこの ひとは he。「This is Haru. He can run fast.」 できないことは「He can't swim.」",
       "conversation": {
         "scene": "Introducing friends at the island sports field",
-        "sceneJa": "島の グラウンドで ともだち しょうかい",
+        "sceneJa": "しまの グラウンドで ともだち しょうかい",
         "lines": [
           {
             "speaker": "Riko",
@@ -8028,7 +8028,7 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Hi, sports fans! We're at the island sports field. The sun is shining. Riko wants to introduce a friend to me. ともだち しょうかい だよ！",
-            "subtitleJa": "やあ、スポーツ ファンの みんな！ 島の グラウンドに きたよ。おひさまが ぴかぴか。リコちゃんが わたしに ともだちを しょうかい したいんだって。ともだち しょうかい だよ！",
+            "subtitleJa": "やあ、スポーツ ファンの みんな！ しまの グラウンドに きたよ。おひさまが ぴかぴか。リコちゃんが わたしに ともだちを しょうかい したいんだって。ともだち しょうかい だよ！",
             "subtitleEn": "Hi, sports fans! We're at the island sports field. The sun is shining. Riko wants to introduce a friend to me.",
             "gesture": "wave",
             "slide": {
@@ -8123,7 +8123,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Riko says, This is Haru. He can run fast. I say, Wow! Can he swim? Riko says, No, he can't. But he can jump high. Haru smiles. Thank you, Riko! いい ところを いって もらえて、うれしいね。",
-            "subtitleJa": "リコちゃん「こちらは ハル。はやく はしれるよ。」 エマ先生「すごい！ およげる？」 リコちゃん「ううん、およげない。でも たかく とべるよ。」 ハルくんは にっこり。「ありがとう、リコ！」 いい ところを いって もらえて、うれしいね。",
+            "subtitleJa": "リコちゃん「こちらは ハル。はやく はしれるよ。」 エマせんせい「すごい！ およげる？」 リコちゃん「ううん、およげない。でも たかく とべるよ。」 ハルくんは にっこり。「ありがとう、リコ！」 いい ところを いって もらえて、うれしいね。",
             "subtitleEn": "Riko says, This is Haru. He can run fast. I say, Wow! Can he swim? Riko says, No, he can't. But he can jump high. Haru smiles. Thank you, Riko!",
             "gesture": "open_hands",
             "slide": {
@@ -8458,7 +8458,7 @@
       "teacherScript": "おんなの ひとは she。「This is Riko. She can play the piano.」 きくときは「Can she cook?」「Yes, she can.」",
       "conversation": {
         "scene": "Introducing Riko at the island music hall",
-        "sceneJa": "島の おんがくホールで リコを しょうかい",
+        "sceneJa": "しまの おんがくホールで リコを しょうかい",
         "lines": [
           {
             "speaker": "Kiko",
@@ -8510,7 +8510,7 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Welcome to the island music hall! Listen. Plink, plink, plonk! Someone is playing the piano. Who is it? It's Riko! ピアノの おとが きこえるね。",
-            "subtitleJa": "島の おんがくホールへ ようこそ！ きいて。ポロン、ポロン！ だれかが ピアノを ひいて いるよ。だれかな？ リコちゃんだ！ ピアノの おとが きこえるね。",
+            "subtitleJa": "しまの おんがくホールへ ようこそ！ きいて。ポロン、ポロン！ だれかが ピアノを ひいて いるよ。だれかな？ リコちゃんだ！ ピアノの おとが きこえるね。",
             "subtitleEn": "Welcome to the island music hall! Listen. Plink, plink, plonk! Someone is playing the piano. Who is it? It's Riko!",
             "gesture": "wave",
             "slide": {
@@ -8953,12 +8953,12 @@
       "teacherScript": "とくいな ことは「good at ～」。「She is good at cooking.」「He is good at drawing.」 じぶんは「I'm good at ～.」",
       "conversation": {
         "scene": "Good-at talk in the island kitchen",
-        "sceneJa": "島の キッチンで とくいな こと トーク",
+        "sceneJa": "しまの キッチンで とくいな こと トーク",
         "lines": [
           {
             "speaker": "Haru",
             "en": "Ms. Emma is good at cooking.",
-            "ja": "エマ先生は りょうりが とくい。"
+            "ja": "エマせんせいは りょうりが とくい。"
           },
           {
             "speaker": "Ms. Emma",
@@ -9005,7 +9005,7 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Mmm, something smells delicious! We're in the island kitchen today. I'm making soup, and all my friends are here. キッチンで とくいな こと トーク！",
-            "subtitleJa": "うーん、いい におい！ きょうは 島の キッチンに いるよ。わたしは スープを つくって いて、ともだちも みんな きて いるよ。キッチンで とくいな こと トーク！",
+            "subtitleJa": "うーん、いい におい！ きょうは しまの キッチンに いるよ。わたしは スープを つくって いて、ともだちも みんな きて いるよ。キッチンで とくいな こと トーク！",
             "subtitleEn": "Mmm, something smells delicious! We're in the island kitchen today. I'm making soup, and all my friends are here.",
             "gesture": "wave",
             "slide": {
@@ -9099,7 +9099,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Haru says, Ms. Emma is good at cooking. Oh, thank you! I say, Kiko is good at drawing. Kiko says, Thank you. Haru is good at soccer. みんなで ほめあって いるね。",
-            "subtitleJa": "ハルくん「エマ先生は りょうりが とくい。」 まあ、ありがとう！ エマ先生「キコは えが とくいよ。」 キコちゃん「ありがとう。ハルは サッカーが とくい。」 みんなで ほめあって いるね。",
+            "subtitleJa": "ハルくん「エマせんせいは りょうりが とくい。」 まあ、ありがとう！ エマせんせい「キコは えが とくいよ。」 キコちゃん「ありがとう。ハルは サッカーが とくい。」 みんなで ほめあって いるね。",
             "subtitleEn": "Haru says, Ms. Emma is good at cooking. Oh, thank you! I say, Kiko is good at drawing. Kiko says, Thank you. Haru is good at soccer.",
             "gesture": "open_hands",
             "slide": {
@@ -9942,7 +9942,7 @@
       "teacherScript": "まちの ひとの しごとを ならおう。「He is a doctor.」「She is a teacher.」 a を わすれずに。",
       "conversation": {
         "scene": "A walk through the town on the Island of Light",
-        "sceneJa": "ひかりの島の まちを おさんぽ",
+        "sceneJa": "ひかりのしまの まちを おさんぽ",
         "lines": [
           {
             "speaker": "Kiko",
@@ -9967,7 +9967,7 @@
           {
             "speaker": "Birimo",
             "en": "And she is a teacher! Hello, Ms. Emma!",
-            "ja": "そして かのじょは せんせい！こんにちは、エマ先生！"
+            "ja": "そして かのじょは せんせい！こんにちは、エマせんせい！"
           }
         ],
         "aiTask": {
@@ -9994,7 +9994,7 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Hello, everyone! Welcome back to the Island of Light! Today, let's walk around town. きょうは まちを おさんぽ。いろんな しごとの ひとに あえるよ。",
-            "subtitleJa": "みんな、こんにちは！ ひかりの島へ おかえり！ きょうは まちを おさんぽ。いろんな しごとの ひとに あえるよ。",
+            "subtitleJa": "みんな、こんにちは！ ひかりのしまへ おかえり！ きょうは まちを おさんぽ。いろんな しごとの ひとに あえるよ。",
             "subtitleEn": "Hello, everyone! Welcome back to the Island of Light! Today, let's walk around town.",
             "gesture": "wave",
             "slide": {
@@ -10104,7 +10104,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Who is she? Riko says, She is a doctor. She is kind. やさしい おいしゃさん。Then Birimo says, And she is a teacher! Hello, Ms. Emma! That's me!",
-            "subtitleJa": "「あの ひとは？」リコちゃん「おいしゃさん。やさしいよ。」ビリモ「そして かのじょは せんせい！ こんにちは、エマ先生！」わたしだ！",
+            "subtitleJa": "「あの ひとは？」リコちゃん「おいしゃさん。やさしいよ。」ビリモ「そして かのじょは せんせい！ こんにちは、エマせんせい！」わたしだ！",
             "subtitleEn": "Who is she? Riko says, She is a doctor. She is kind. Then Birimo says, And she is a teacher! Hello, Ms. Emma! That's me!",
             "gesture": "open_hands",
             "slide": {
@@ -10437,7 +10437,7 @@
       "teacherScript": "しごとと できる ことを つなげよう。「She is a baker. She can make bread well.」「He is a farmer. He can grow rice.」",
       "conversation": {
         "scene": "Visiting the island bakery",
-        "sceneJa": "島の パンやさんを たずねる",
+        "sceneJa": "しまの パンやさんを たずねる",
         "lines": [
           {
             "speaker": "Riko",
@@ -10483,7 +10483,7 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Good morning, everyone! Sniff, sniff. Mmm, can you smell that? Fresh bread! Let's visit the island bakery. 島の パンやさんへ いこう！ いい におい！",
-            "subtitleJa": "みんな、おはよう！ くんくん。いい におい、わかる？ やきたての パン！ 島の パンやさんへ いこう！ いい におい！",
+            "subtitleJa": "みんな、おはよう！ くんくん。いい におい、わかる？ やきたての パン！ しまの パンやさんへ いこう！ いい におい！",
             "subtitleEn": "Good morning, everyone! Sniff, sniff. Mmm, can you smell that? Fresh bread! Let's visit the island bakery.",
             "gesture": "wave",
             "slide": {
@@ -10939,7 +10939,7 @@
           {
             "speaker": "Riko",
             "en": "Where does Ms. Emma work?",
-            "ja": "エマ先生は どこで はたらいている？"
+            "ja": "エマせんせいは どこで はたらいている？"
           },
           {
             "speaker": "Birimo",
@@ -11080,7 +11080,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Then Riko asks, Where does Ms. Emma work? Birimo jumps up. She works at a school! Our school! そう、わたしは がっこうで はたらいているよ。",
-            "subtitleJa": "リコちゃん「エマ先生は どこで はたらいている？」ビリモが とびあがって「がっこう！ ぼくたちの がっこうだよ！」そう、わたしは がっこうで はたらいているよ。",
+            "subtitleJa": "リコちゃん「エマせんせいは どこで はたらいている？」ビリモが とびあがって「がっこう！ ぼくたちの がっこうだよ！」そう、わたしは がっこうで はたらいているよ。",
             "subtitleEn": "Then Riko asks, Where does Ms. Emma work? Birimo jumps up. She works at a school! Our school!",
             "gesture": "open_hands",
             "slide": {
@@ -11916,7 +11916,7 @@
           {
             "speaker": "Ms. Emma",
             "en": "Let's role-play an interview! Today, I'm a vet.",
-            "ja": "インタビューごっこを しよう！きょう 先生は じゅういさん やく。"
+            "ja": "インタビューごっこを しよう！きょう せんせいは じゅういさん やく。"
           },
           {
             "speaker": "Riko",
@@ -12062,7 +12062,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Let's role-play! Today, I'm a vet. Riko asks, Hello! What do you do? I'm a vet. I work at an animal hospital. What do you do? は「おしごとは なんですか？」。",
-            "subtitleJa": "インタビューごっこ！ きょう 先生は じゅういさん。リコちゃんが きくよ「こんにちは！ おしごとは なんですか？」「じゅういです。どうぶつびょういんで はたらいています。」",
+            "subtitleJa": "インタビューごっこ！ きょう せんせいは じゅういさん。リコちゃんが きくよ「こんにちは！ おしごとは なんですか？」「じゅういです。どうぶつびょういんで はたらいています。」",
             "subtitleEn": "Let's role-play! Today, I'm a vet. Riko asks, Hello! What do you do? I'm a vet. I work at an animal hospital.",
             "gesture": "open_hands",
             "slide": {
@@ -12441,7 +12441,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "My name is ～. My birthday is ～. I like ～. I can ～. で じこしょうかい スピーチを しよう（ニックネーム・ほんとうでない 日でも OK）",
+          "goalJa": "My name is ～. My birthday is ～. I like ～. I can ～. で じこしょうかい スピーチを しよう（ニックネーム・ほんとうでない ひでも OK）",
           "starterEn": "Let's practice our speeches! I'm Riko. My birthday is June 2nd. I can play the piano. Your turn!",
           "targetExpressions": [
             "My name is ～.",
@@ -12464,7 +12464,7 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Hello, everyone! Today is a special day. We're writing speeches all about you! じぶんの ことを はなす スピーチを つくるよ。",
-            "subtitleJa": "みんな、こんにちは！ きょうは とくべつな 日。あなたの ことを はなす スピーチを つくるよ！",
+            "subtitleJa": "みんな、こんにちは！ きょうは とくべつな ひ。あなたの ことを はなす スピーチを つくるよ！",
             "subtitleEn": "Hello, everyone! Today is a special day. We're writing speeches all about you!",
             "gesture": "wave",
             "slide": {
@@ -12743,7 +12743,7 @@
             "kind": "repeat",
             "lang": "mix",
             "say": "Your turn! Make your own speech. My name is... My birthday is... I can... ニックネームでも、ごっこの 日でも いいよ。",
-            "subtitleJa": "あなたの ばん！ じぶんの スピーチを つくろう。My name is ～. My birthday is ～. I can ～. ニックネームでも、ごっこの 日でも いいよ。",
+            "subtitleJa": "あなたの ばん！ じぶんの スピーチを つくろう。My name is ～. My birthday is ～. I can ～. ニックネームでも、ごっこの ひでも いいよ。",
             "subtitleEn": "Your turn! Make your own speech. My name is... My birthday is... I can...",
             "gesture": "open_hands",
             "slide": {
@@ -12909,7 +12909,7 @@
       "teacherScript": "スピーチに がっこうの ことを たそう。「My favorite subject is art. I have art on Tuesday.」「I'm good at math.」",
       "conversation": {
         "scene": "Talking about our school week on the island ferry",
-        "sceneJa": "島の フェリーで がっこうの 1しゅうかんトーク",
+        "sceneJa": "しまの フェリーで がっこうの 1しゅうかんトーク",
         "lines": [
           {
             "speaker": "Kiko",
@@ -12956,7 +12956,7 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Toot, toot! All aboard the island ferry! Let's chat about our school week on the boat. フェリーで がっこうの おはなし しよう！",
-            "subtitleJa": "ポーッ ポーッ！ 島の フェリーに のって！ ふねの うえで がっこうの 1しゅうかんの おはなし しよう！",
+            "subtitleJa": "ポーッ ポーッ！ しまの フェリーに のって！ ふねの うえで がっこうの 1しゅうかんの おはなし しよう！",
             "subtitleEn": "Toot, toot! All aboard the island ferry! Let's chat about our school week on the boat.",
             "gesture": "wave",
             "slide": {
@@ -13307,7 +13307,7 @@
       "world": 7,
       "reviewed": "run9",
       "title": "Island Quiz Show",
-      "titleJa": "ひかりの島 クイズショー",
+      "titleJa": "ひかりのしま クイズショー",
       "school": {
         "grade": "小5",
         "topic": "まとめ：he / she クイズ",
@@ -13320,7 +13320,7 @@
           },
           {
             "en": "Who is this? ― This is Ms. Emma.",
-            "ja": "これは だれ？ ― エマ先生。"
+            "ja": "これは だれ？ ― エマせんせい。"
           },
           {
             "en": "Her birthday is October 10th.",
@@ -13329,7 +13329,7 @@
         ],
         "testPoints": [
           "he / she の ヒントで ひとを あてる クイズが できる",
-          "母音チーム（ai ay ee ea oa ow）を よみわけられる"
+          "ぼいんチーム（ai ay ee ea oa ow）を よみわけられる"
         ]
       },
       "tpr": [
@@ -13406,7 +13406,7 @@
       "teacherScript": "クイズショー！ ヒントは he / she の ぶん。「She is a vet. She can help animals. Who is this?」 たんじょうびの ヒントも あるよ。",
       "conversation": {
         "scene": "The Island of Light quiz show",
-        "sceneJa": "ひかりの島 クイズショー",
+        "sceneJa": "ひかりのしま クイズショー",
         "lines": [
           {
             "speaker": "Birimo",
@@ -13426,7 +13426,7 @@
           {
             "speaker": "Haru",
             "en": "I know! This is Ms. Emma!",
-            "ja": "わかった！エマ先生だ！"
+            "ja": "わかった！エマせんせいだ！"
           },
           {
             "speaker": "Ms. Emma",
@@ -13448,7 +13448,7 @@
         "highlightsJa": [
           "he / she の ヒントで クイズが できたね",
           "Her birthday is ～. も ヒントに なったよ",
-          "mail、queen、goat、yellow！ 母音チーム いろいろ"
+          "mail、queen、goat、yellow！ ぼいんチーム いろいろ"
         ]
       },
       "teacher": {
@@ -13458,11 +13458,11 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Lights, camera, action! Welcome to the Island of Light quiz show! ひかりの島 クイズショーの はじまり だよ！",
-            "subtitleJa": "ライト、カメラ、アクション！ ひかりの島 クイズショーへ ようこそ！ クイズショーの はじまり だよ！",
+            "subtitleJa": "ライト、カメラ、アクション！ ひかりのしま クイズショーへ ようこそ！ クイズショーの はじまり だよ！",
             "subtitleEn": "Lights, camera, action! Welcome to the Island of Light quiz show!",
             "gesture": "wave",
             "slide": {
-              "title": "ひかりの島 クイズショー",
+              "title": "ひかりのしま クイズショー",
               "items": [
                 "Island Quiz Show"
               ],
@@ -13568,7 +13568,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Her birthday is October 10th. Haru presses the buzzer. I know! This is Ms. Emma! That's right! Good job, Haru! あたり！ わたしの こと だったね。",
-            "subtitleJa": "「かのじょの たんじょうびは 10がつ 10にち。」ハルくんが ボタンを おした！「わかった！ エマ先生だ！」「せいかい！ ハル、よく できました！」あたり！ わたしの こと だったね。",
+            "subtitleJa": "「かのじょの たんじょうびは 10がつ 10にち。」ハルくんが ボタンを おした！「わかった！ エマせんせいだ！」「せいかい！ ハル、よく できました！」あたり！ わたしの こと だったね。",
             "subtitleEn": "Her birthday is October 10th. Haru presses the buzzer. I know! This is Ms. Emma! That's right! Good job, Haru!",
             "gesture": "clap",
             "slide": {
@@ -13831,7 +13831,7 @@
         ],
         "testPoints": [
           "れんしゅうで つかう ことばが わかる",
-          "2おんせつの 母音チームの ことばを よめる"
+          "2おんせつの ぼいんチームの ことばを よめる"
         ]
       },
       "tpr": [
@@ -14056,7 +14056,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "I say, Let's practice our speeches. Kiko, you're first. Kiko speaks very softly. My name is Kiko. My birthday is December 8th... ちいさな こえ だね。",
-            "subtitleJa": "先生「スピーチを れんしゅうしよう。キコから。」キコちゃんは とても ちいさな こえ。「わたしは キコ。たんじょうびは 12がつ 8にち…」ちいさな こえ だね。",
+            "subtitleJa": "せんせい「スピーチを れんしゅうしよう。キコから。」キコちゃんは とても ちいさな こえ。「わたしは キコ。たんじょうびは 12がつ 8にち…」ちいさな こえ だね。",
             "subtitleEn": "I say, Let's practice our speeches. Kiko, you're first. Kiko speaks very softly. My name is Kiko. My birthday is December 8th...",
             "gesture": "open_hands",
             "slide": {
@@ -14316,7 +14316,7 @@
       "titleJa": "ワールド7 そうふくしゅう",
       "school": {
         "grade": "小5",
-        "topic": "まとめ：小5前半 はっぴょうかい（ワールド7 ぜんぶ）",
+        "topic": "まとめ：5ねんせいぜんはん はっぴょうかい（ワールド7 ぜんぶ）",
         "grammar": "My name is ～. / When is your birthday? / What do you have on ～? / He / She can ～. / He / She is a ～.",
         "expressions": [
           {
@@ -14335,7 +14335,7 @@
         ],
         "testPoints": [
           "じこしょうかい・たんじょうび・じかんわり・ともだち・まちの ひとの ことばを つなげて はっぴょうできる",
-          "母音チーム（ai ay ee ea oa ow）を よみわけられる"
+          "ぼいんチーム（ai ay ee ea oa ow）を よみわけられる"
         ]
       },
       "tpr": [
@@ -14418,7 +14418,7 @@
       "teacherScript": "Congratulations! ワールド7 さいごの レッスン！まずは スピード TPR。そのあと 小5前半 はっぴょうかい。なまえ・たんじょうび・すきな きょうか・ともだち しょうかい、ぜんぶ つかおう！つぎは ボスせんだよ。",
       "conversation": {
         "scene": "The Grade 5 show at the lighthouse on the Island of Light",
-        "sceneJa": "ひかりの島の とうだいで 小5前半 はっぴょうかい",
+        "sceneJa": "ひかりのしまの とうだいで 5ねんせいぜんはん はっぴょうかい",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -14460,7 +14460,7 @@
         "highlightsJa": [
           "スピード TPR で ワールド7の うごきを ふくしゅう",
           "じこしょうかい・たんじょうび・きょうか・ともだち しょうかいを つなげたね",
-          "母音チーム 6つを よみわけられたよ。ワールド8では oo ou ow oi oy igh ie を ならうよ！"
+          "ぼいんチーム 6つを よみわけられたよ。ワールド8では oo ou ow oi oy igh ie を ならうよ！"
         ]
       },
       "teacher": {
@@ -14470,7 +14470,7 @@
             "kind": "greet",
             "lang": "mix",
             "say": "Welcome, everyone! It's showtime! The last lesson of World 7! ひかりの島の とうだいで、さいごの はっぴょうかい だよ！",
-            "subtitleJa": "みなさん ようこそ！ はっぴょうかいの はじまり！ ワールド7 さいごの レッスン！ ひかりの島の とうだいで、さいごの はっぴょうかい だよ！",
+            "subtitleJa": "みなさん ようこそ！ はっぴょうかいの はじまり！ ワールド7 さいごの レッスン！ ひかりのしまの とうだいで、さいごの はっぴょうかい だよ！",
             "subtitleEn": "Welcome, everyone! It's showtime! The last lesson of World 7!",
             "gesture": "wave",
             "slide": {

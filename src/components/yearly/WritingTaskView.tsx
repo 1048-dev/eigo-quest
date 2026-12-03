@@ -3,21 +3,32 @@
  * 力だめしの「書く」: ステージ1 は 絵を みて ことばを 3 つ、ステージ2 以上は 文・メールの 返事・意見文。
  */
 import { englishWords } from "@/lib/yearly/scoring";
+import { speakItem } from "@/lib/speech/tts";
 import type { WritingTask } from "@/lib/yearly/types";
 
-export function WritingTaskView({ task, text, words, onText, onWords }: {
+/** ステージ1 の ことばの 選択肢: 3つの 絵の こたえ ぜんぶ（絵ごとに ならびを ずらす。きまった じゅんばん） */
+export function wordOptions(task: WritingTask, i: number): string[] {
+  const all = [...new Set((task.items ?? []).map((x) => x.answer))];
+  const shift = all.length ? (i + 1) % all.length : 0;
+  return [...all.slice(shift), ...all.slice(0, shift)];
+}
+
+export function WritingTaskView({ task, text, words, onText, onWords, stage }: {
   task: WritingTask;
   text: string;
   words: string[];
   onText: (t: string) => void;
   onWords: (w: string[]) => void;
+  /** run19: ステージ1 は タイプしない（🔊で えらぶ） */
+  stage?: number;
 }) {
   const count = englishWords(text).length;
+  const soundPick = stage === 1 && task.kind === "words" && (task.items ?? []).length >= 2;
   return (
     <div className="space-y-3">
       <div className="rounded-2xl bg-[var(--surface)] p-3">
         <p lang="en" className="font-black leading-snug">{task.promptEn}</p>
-        <p className="mt-1 text-sm text-[var(--ink-2)]">{task.promptJa}</p>
+        <p className="mt-1 text-sm text-[var(--ink-2)]">{soundPick ? "えを みて、🔊で きいて あう ことばを えらぼう。" : task.promptJa}</p>
       </div>
 
       {task.email && (
@@ -26,7 +37,28 @@ export function WritingTaskView({ task, text, words, onText, onWords }: {
         </article>
       )}
 
-      {task.kind === "words" ? (
+      {task.kind === "words" && soundPick ? (
+        // run19 P1: ステージ1（1・2年）は タイプしない。絵を みて、🔊で きいて あう ことばを えらぶ（えらんだ ことばで 採点は おなじ）
+        <div className="grid gap-2" data-testid="yearly-word-pick">
+          {(task.items ?? []).map((it, i) => (
+            <div key={i} className="rounded-xl bg-black/25 p-2">
+              <div className="flex items-center gap-3">
+                <span className="text-4xl" aria-hidden>{it.emoji}</span>
+                <span className="text-xs text-[var(--ink-2)]">{it.hintJa}</span>
+              </div>
+              <div className="mt-2 grid grid-cols-3 gap-2" role="radiogroup" aria-label={`${i + 1}つめの ことば`}>
+                {wordOptions(task, i).map((w, k) => (
+                  <div key={w} className="flex flex-col gap-1">
+                    <button type="button" className="btn bg-[var(--surface)] px-2 py-1 text-base" onClick={() => void speakItem(w)} aria-label={`${k + 1}ばんを きく`}>🔊 {k + 1}</button>
+                    <button type="button" role="radio" aria-checked={words[i] === w} className={`btn px-2 py-1 text-sm ${words[i] === w ? "!bg-[var(--volt)] !text-black" : ""}`}
+                      onClick={() => { const next = [...words]; next[i] = w; onWords(next); }}>これ！</button>
+                  </div>
+                ))}
+              </div>
+            </div>
+          ))}
+        </div>
+      ) : task.kind === "words" ? (
         <div className="grid gap-2">
           {(task.items ?? []).map((it, i) => (
             <label key={i} className="flex items-center gap-3 rounded-xl bg-black/25 p-2">
