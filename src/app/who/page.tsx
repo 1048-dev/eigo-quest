@@ -13,7 +13,7 @@ import { PinDialog } from "@/components/account/PinPad";
 import { StandingFigure } from "@/components/characters/StandingArt";
 import { AUTH_LIMITS, ChildResponseSchema, type AuthMeResponse, type Child } from "@/lib/api/contracts";
 import { shouldOfferCarryOver, type ServerTrialStatus } from "@/lib/offline/trialLog";
-import { avatarFor, fetchMe, fetchTrialStatus, gradeLabel, notifyAccountChanged, rememberTrial, sendJson } from "@/lib/auth/client";
+import { avatarFor, fetchMe, fetchTrialStatus, gradeLabel, notifyAccountChanged, startTrial, sendJson } from "@/lib/auth/client";
 
 export default function WhoPage() {
   const router = useRouter();
@@ -60,7 +60,7 @@ export default function WhoPage() {
     else setPinFor(target);
   };
 
-  const trial = () => { rememberTrial(); router.push("/map"); };
+  const trial = () => void startTrial().then(() => router.push("/map"));
 
   if (!me) return <p className="rpg-title p-8 text-center text-xl">よみこみちゅう…</p>;
 

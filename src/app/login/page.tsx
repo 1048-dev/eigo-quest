@@ -5,7 +5,7 @@ import { useEffect, useState, type FormEvent } from "react";
 import { AccountHeader, FormMessage, PasswordField, TextField } from "@/components/account/Form";
 import { LineLoginButton } from "@/components/account/LineLoginButton";
 import { AuthResultResponseSchema } from "@/lib/api/contracts";
-import { fetchMe, notifyAccountChanged, rememberTrial, sendJson, isAccountOffline } from "@/lib/auth/client";
+import { fetchMe, notifyAccountChanged, startTrial, sendJson, isAccountOffline } from "@/lib/auth/client";
 import { readLineNoticeFromUrl } from "@/lib/auth/lineMessages";
 import { PASSWORD_RESET_DONE_JA } from "@/lib/auth/recoveryMessages";
 
@@ -64,7 +64,7 @@ export default function LoginPage() {
           <Link href="/forgot-password" className="font-bold text-[var(--on-dark-2)] underline underline-offset-4 hover:text-[var(--volt)]">パスワードを忘れた方</Link>
         </p>
         {offline && (
-          <button type="button" className="btn btn-primary block w-full" onClick={() => { rememberTrial(); router.push("/map"); }}>おためしで あそぶ</button>
+          <button type="button" className="btn btn-primary block w-full" onClick={() => void startTrial().then(() => router.push("/map"))}>おためしで あそぶ</button>
         )}
         <p className="text-center text-sm text-[var(--ink-2)]">
           はじめての方は <Link href="/register" className="font-black text-[var(--volt)] underline underline-offset-4">新規登録</Link>

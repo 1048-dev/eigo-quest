@@ -6,7 +6,7 @@
  */
 import type { z } from "zod";
 import { apiRequest, type ApiResult } from "@/lib/api/client";
-import { AuthMeResponseSchema, TrialCarryResponseSchema, TrialStatusResponseSchema, type AuthMeResponse, type TrialCarryResponse } from "@/lib/api/contracts";
+import { AuthMeResponseSchema, AuthResultResponseSchema, TrialCarryResponseSchema, TrialStatusResponseSchema, type AuthMeResponse, type TrialCarryResponse } from "@/lib/api/contracts";
 import type { ServerTrialStatus } from "@/lib/offline/trialLog";
 import { clearTrialRecords, readTrialCarryData } from "@/lib/offline/trialLog";
 import type { CharacterId } from "@/lib/game/characters";
@@ -24,6 +24,15 @@ export function notifyAccountChanged() {
 export function rememberTrial() {
   if (typeof document === "undefined") return;
   document.cookie = `${TRIAL_COOKIE}=1; path=/; max-age=${60 * 60 * 24 * 365}; samesite=lax`;
+}
+
+/**
+ * run19 QA:「おためしで あそぶ」。しるしを 入れて、おためし学習者を サーバーで 1 回だけ つくってから（cookie が 入る）よぶ がわが マップへ。
+ * つながらない・おそい（4 秒）ときも そのまま すすむ（マップは オフラインでも あそべる）。
+ */
+export async function startTrial(): Promise<void> {
+  rememberTrial();
+  await apiRequest("/api/trial", AuthResultResponseSchema, { method: "POST" }, { timeoutMs: 4000 }).catch(() => undefined);
 }
 
 export function fetchMe(): Promise<ApiResult<AuthMeResponse>> {

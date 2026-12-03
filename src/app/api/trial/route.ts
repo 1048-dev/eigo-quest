@@ -1,5 +1,7 @@
 import { authOk, withAuthApi } from "@/lib/auth/api";
 import { currentTrialLearner } from "@/lib/auth/trialLearner";
+import { resolveLearner } from "@/lib/auth";
+import { TRIAL_COOKIE } from "@/lib/auth/client";
 import type { TrialStatusResponse } from "@/lib/api/contracts";
 import { getTrialStatus } from "@/lib/services/trialCarryService";
 
@@ -14,3 +16,26 @@ export const GET = withAuthApi("trial-status", async () => {
   const status = await getTrialStatus(trial?.id ?? null);
   return authOk({ ...status } satisfies Omit<TrialStatusResponse, "ok" | "success" | "messageJa">);
 }, { offline: () => NONE });
+
+/**
+ * POST /api/trial — run19 QA:「おためしで あそぶ」で マップへ 行く まえに、おためし学習者を 1 回だけ つくる（cookie を 入れる）。
+ * まえは マップを ひらいた ときの いくつもの API が cookie なしで 同時に とどき、それぞれが おためし学習者を つくって いた
+ * （DB に 空の 学習者が ふえ、ブラウザの cookie も あとから かわった）。保護者の お子さまが えらばれて いれば つくらない。
+ */
+const startTrialApi = withAuthApi("trial-start", async () => {
+  const learner = await resolveLearner({ create: true });
+  return authOk({ kind: learner.kind });
+}, { offline: () => ({ kind: "none" }) });
+
+/**
+ * スタート画面の ボタンは <form method="post" action="/api/trial">（JS が まだ 読めて いない ときに おしても すすむ）。
+ * フォームから きた ときは 303 で /map へ（cookie は そのまま わたす・「おためしを えらんだ」しるし eq_trial も）。
+ */
+export async function POST(req: Request, ctx: unknown): Promise<Response> {
+  const res = await startTrialApi(req, ctx);
+  if (!(req.headers.get("content-type") ?? "").startsWith("application/x-www-form-urlencoded")) return res;
+  const headers = new Headers({ location: "/map", "cache-control": "no-store" });
+  for (const c of res.headers.getSetCookie()) headers.append("set-cookie", c);
+  headers.append("set-cookie", `${TRIAL_COOKIE}=1; Path=/; Max-Age=${60 * 60 * 24 * 365}; SameSite=Lax`);
+  return new Response(null, { status: 303, headers });
+}

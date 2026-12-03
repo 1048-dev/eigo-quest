@@ -6,7 +6,7 @@ import { HeroScene } from "@/components/scene/HeroScene";
 import { PeekCharacter } from "@/components/scene/Peek";
 import { LineLoginButton } from "@/components/account/LineLoginButton";
 import { LegalConsentNote } from "@/components/legal/LegalLinks";
-import { fetchMe, rememberTrial } from "@/lib/auth/client";
+import { fetchMe, startTrial } from "@/lib/auth/client";
 
 /** スタート画面: おうちの方の とうろく・ログイン ／ おためしで あそぶ */
 export default function WelcomePage() {
@@ -21,8 +21,11 @@ export default function WelcomePage() {
     });
   }, []);
 
-  const trial = () => {
-    rememberTrial();
+  const [starting, setStarting] = useState(false);
+  const trial = async () => {
+    if (starting) return;
+    setStarting(true);
+    await startTrial();
     router.push("/map");
   };
 
@@ -58,7 +61,10 @@ export default function WelcomePage() {
         <p className="mt-1 text-sm leading-relaxed text-[var(--ink-2)]">
           とうろく しなくても、すぐに ぼうけんを はじめられるよ。
         </p>
-        <button type="button" onClick={trial} className="btn btn-primary mt-4 block w-full text-lg">おためしで あそぶ</button>
+        {/* run19 QA: JS が まだ 読めて いない ときに おしても フォームで すすむ（サーバーが おためし学習者を つくって /map へ） */}
+        <form method="post" action="/api/trial" onSubmit={(e) => { e.preventDefault(); void trial(); }}>
+          <button type="submit" disabled={starting} className="btn btn-primary mt-4 block w-full text-lg">おためしで あそぶ</button>
+        </form>
       </section>
     </div>
   );

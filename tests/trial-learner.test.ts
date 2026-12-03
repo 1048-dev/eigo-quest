@@ -211,6 +211,30 @@ describe("DB の おためしの きろくを ひきつぐ（POST /api/children/
     expect(JSON.stringify(s)).not.toContain(id);
   });
 
+  it("run19 QA: POST /api/trial は おためし学習者を 1 回だけ つくる → そのあとの API は おなじ 学習者（ふえない）", async () => {
+    const r = await call(trialStatus.POST, "POST");
+    expect(r.status).toBe(200);
+    expect(r.body).toMatchObject({ ok: true, kind: "trial" });
+    const token = trialCookie()!;
+    expect(token).toBeTruthy();
+    const id = await currentUserId();
+    expect(await currentUserId()).toBe(id);
+    expect((await call(trialStatus.POST, "POST")).body.kind).toBe("trial");
+    expect(db.table("user").filter((u) => u.isTrial)).toHaveLength(1);
+    expect(trialCookie()).toBe(token);
+    expect(user(id)).toMatchObject({ trialTokenHash: hashToken(token) });
+  });
+
+  it("run19 QA: スタート画面の フォーム（JS なし）→ 303 で /map・おためし学習者 1 人・しるし eq_trial", async () => {
+    const req = new Request("http://localhost:3000/api/trial", { method: "POST", headers: { "content-type": "application/x-www-form-urlencoded" }, body: "" });
+    const res = await trialStatus.POST(req, {});
+    expect(res.status).toBe(303);
+    expect(res.headers.get("location")).toBe("/map");
+    expect(res.headers.getSetCookie().some((c) => c.startsWith("eq_trial=1"))).toBe(true);
+    expect(db.table("user").filter((u) => u.isTrial)).toHaveLength(1);
+    expect(trialCookie()).toBeTruthy();
+  });
+
   it("子どもに コピーする → 台帳に しるし・cookie を けす・おためし学習者の行は のこる・デモユーザーは そのまま", async () => {
     const trialId = await playAsTrial();
     await registerHere("a@example.com");

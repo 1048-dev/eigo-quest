@@ -15,6 +15,11 @@ import { setSay, type LessonOracle } from "./e2eRobot";
 const T = 30_000;
 /** QuestionView の いちばん 外の カード（さいしょの 子が 問題文の p） */
 export const QUESTION_CARD = "div.card.p-5:has(> p.text-center.font-bold)";
+/**
+ * 選択肢の「えらぶ」ボタン（選択肢の じゅんばん）。run19 P1 から 🔊 つきの 選択肢は div[data-testid=choice-with-audio] に
+ * つつまれて いる（さいしょの 子が えらぶ ボタン・2 つめが 🔊）ので、どちらの 形も 1 つの じゅんばんで ひろう
+ */
+export const CHOICE_BUTTONS = "div.grid-cols-2 > button, div.grid-cols-2 > [data-testid=choice-with-audio] > button:first-child";
 
 /** 1 問 こたえる（選択式は 正解の 選択肢の じゅんばんで おす・スペルは 入力・発音は にせものの マイクに いわせる） */
 async function answerKnown(page: Page, q: Question | undefined, wrong = false): Promise<{ type: string; answer: string; late: boolean; ms: number }> {
@@ -38,10 +43,10 @@ async function answerKnown(page: Page, q: Question | undefined, wrong = false): 
       const choices = q.choices ?? [];
       const idx = wrong ? choices.findIndex((c) => c.id !== q.answer) : choices.findIndex((c) => c.id === q.answer);
       if (idx < 0) throw new Error(`正解の 選択肢が ない: ${q.id}`);
-      await card.locator("div.grid-cols-2 > button").nth(idx).click({ timeout: 10_000 });
+      await card.locator(CHOICE_BUTTONS).nth(idx).click({ timeout: 10_000 });
     }
   } catch (e) {
-    const gone = await handle.evaluate((el) => !el.isConnected || !!el.querySelector("div.grid-cols-2 > button[disabled]")).catch(() => true);
+    const gone = await handle.evaluate((el) => !el.isConnected || !!el.querySelector("div.grid-cols-2 button[disabled]")).catch(() => true);
     if (!gone) throw e;
     res.late = true;
   }
@@ -73,7 +78,7 @@ export function lessonOracle(n: number): LessonOracle {
  * テストの ページ（/test/...）を ひらく 操作 open() を して、出題の seed から 正解を 作り、ぜんぶ こたえて 結果まで。
  * wrongFirst: はじめの なん問を わざと まちがえるか
  */
-export async function playTestProd(page: Page, open: () => Promise<unknown>, opts: { wrongFirst?: number; arenaMode?: ArenaMode } = {}) {
+export async function playTestProd(page: Page, open: () => Promise<unknown>, opts: { wrongFirst?: number; arenaMode?: ArenaMode; wrongIf?: (q: Question) => boolean } = {}) {
   const started = page.waitForResponse((r: Response) => /\/api\/tests\/[^/]+\/start$/.test(new URL(r.url()).pathname) && r.request().method() === "POST", { timeout: 60_000 });
   started.catch(() => undefined); // open() が 失敗した ときに「処理されない reject」で 止まらない ように
   await open();
@@ -89,7 +94,8 @@ export async function playTestProd(page: Page, open: () => Promise<unknown>, opt
   const types: Record<string, number> = {};
   for (let i = 0; i < local.length; i++) {
     const k = Number(/^(\d+) \//.exec(((await counter.textContent().catch(() => "")) ?? "").trim())?.[1] ?? i + 1);
-    const r = await answerKnown(page, local[k - 1], i < (opts.wrongFirst ?? 0));
+    // run19 QA: wrongIf ＝ その子に できない 問題（書けない 子の スペル など）は まちがえる
+    const r = await answerKnown(page, local[k - 1], i < (opts.wrongFirst ?? 0) || !!(local[k - 1] && opts.wrongIf?.(local[k - 1])));
     const type = r.late ? `${r.type}（おそかった）` : r.type;
     types[type] = (types[type] ?? 0) + 1;
   }
@@ -97,5 +103,5 @@ export async function playTestProd(page: Page, open: () => Promise<unknown>, opt
   await title.waitFor({ timeout: 45_000 });
   const rate = ((await page.getByText(/^せいかいりつ/).first().textContent()) ?? "").trim();
   const unlock = ((await page.getByText(/^🔓 Lesson \d+ がひらいた！/).first().textContent({ timeout: 1000 }).catch(() => "")) ?? "").trim();
-  return { id: a.id, answered: local.length, offline: !!body.offline, title: ((await title.textContent()) ?? "").trim(), rate, unlock, types };
+  return { id: a.id, answered: local.length, offline: !!body.offline, title: ((await title.textContent()) ?? "").trim(), rate, unlock, types, questions: local };
 }
