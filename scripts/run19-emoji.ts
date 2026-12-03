@@ -1,7 +1,7 @@
 /**
- * run19 P3・P4: ワールド 1〜30（L1〜900）の ことば（vocab）・うごき（TPR）の 絵文字を 1つずつ みなおした 結果を データに 入れる。
+ * run19 P3・P4: ワールド 1〜35（L1〜1050）の ことば（vocab）・うごき（TPR）の 絵文字を 1つずつ みなおした 結果を データに 入れる。
  *
- *   npx tsx scripts/run19-emoji.ts          … content/curriculum/worlds/world-01〜30.json を かきかえ、docs/run19/emoji/world-NN.md を 書く
+ *   npx tsx scripts/run19-emoji.ts          … content/curriculum/worlds/world-01〜35.json を かきかえ、docs/run19/emoji/world-NN.md を 書く
  *   npx tsx scripts/run19-emoji.ts --check  … かきかえが もう 入って いるかだけ みる（入って いなければ exit 1）
  *
  * 分類（QA の P4 と おなじ）:
@@ -23,6 +23,7 @@ import { FIXES_W11_15, SLIDE_REPLACE_W11_15 } from "./run19-emoji-w11-15";
 import { FIXES_W16_20, SLIDE_REPLACE_W16_20 } from "./run19-emoji-w16-20";
 import { FIXES_W21_25, SLIDE_REPLACE_W21_25 } from "./run19-emoji-w21-25";
 import { FIXES_W26_30, SLIDE_REPLACE_W26_30 } from "./run19-emoji-w26-30";
+import { FIXES_W31_35, SLIDE_REPLACE_W31_35 } from "./run19-emoji-w31-35";
 
 type Cat = "WRONG" | "AMBIGUOUS" | "ABSTRACT" | "NEW" | "DUP" | "TEXT" | "FLAG" | "CONSIST";
 /** [レッスン, V=ことば / T=うごき, 英語, あたらしい 絵文字（null = かえない）, abstract にするか, 分類, メモ] */
@@ -279,6 +280,8 @@ export const FIXES: Fix[] = [
   ...FIXES_W21_25,
   // ワールド 26〜30（L751〜900）は scripts/run19-emoji-w26-30.ts
   ...FIXES_W26_30,
+  // ワールド 31〜35（L901〜1050）は scripts/run19-emoji-w31-35.ts
+  ...FIXES_W31_35,
 ];
 
 /** 先生の スライド（slide.emoji）の Unicode 14 いこうの 絵文字の おきかえ */
@@ -290,6 +293,7 @@ export const SLIDE_REPLACE: Record<string, string> = {
   ...SLIDE_REPLACE_W16_20,
   ...SLIDE_REPLACE_W21_25,
   ...SLIDE_REPLACE_W26_30,
+  ...SLIDE_REPLACE_W31_35,
 };
 
 /** ja の なおし（漢字を ひらがなに した ときの かさなり） */
@@ -304,7 +308,7 @@ interface VocabLike { en: string; ja: string; emoji: string; core?: boolean; abs
 interface LessonLike { lessonNo: number; title: string; vocab: VocabLike[]; tpr: { en: string; emoji: string }[]; teacher?: { segments: { slide?: { emoji?: string } }[] } }
 
 /** みなおした さいごの ワールド */
-const LAST_WORLD = 30;
+const LAST_WORLD = 35;
 
 function main() {
   const check = process.argv.includes("--check");

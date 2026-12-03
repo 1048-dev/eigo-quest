@@ -264,3 +264,38 @@
 
 ### のこり
 - ワールド 26〜40（L751〜1200）の 絵文字の みなおしは まだ（check:data の「まだの レッスンの 問題」105 こ。QA の L933 など）。出題の ガードで おなじ 絵が ならぶ ことは ない。
+
+## P3・P4: ワールド 26〜30（L751〜900）の 絵文字（2026-12-04・あとから 記録）
+
+- コミット 20800ce（auto-save）で 入って いたが、PROGRESS の 記録が なかったので ここに 書く。中みは `docs/run19/emoji/world-26.md`〜`world-30.md` と `scripts/run19-emoji-w26-30.ts`。
+- L751〜900 の ことばと うごき 1,200 こを みなおし、541 こを なおした／しるしを つけた（ワールド 26: 117・27: 98・28: 107・29: 119・30: 100）。絵に できない ことば 431 こに abstract。
+- QA の 例: 🗼 とうだい・🕊️ つる／カモメ・♨️ ゆげ・🙆 ストレッチ・🙅 くびを ふる・🖐️ ハイタッチ・🔢 かぞえる・doctor／nurse の おなじ 🧑‍⚕️・Unicode 14+（🫶・🪽・🫨・🫄・🟰・🪺・🫢・🫡・🛞・🛝）。`EMOJI_REVIEWED_THROUGH = 900`。
+- 2026-12-04 に ワールド 31〜35 の 作業の まえに `run19-emoji.ts --check`（ワールド 1〜30 ぜんぶ 入って いる）と run19-emoji／emoji-marks の vitest が PASS する ことを たしかめた。
+
+## P3・P4: ワールド 31〜35（L901〜1050）の 絵文字（2026-12-04）
+
+### やった こと
+- L901〜1050 の ことばと うごき 1,200 こを ワールドごとに 1つずつ みなおした。なおした／しるしを つけた もの 500 こ（一覧は `docs/run19/emoji/world-31.md`〜`world-35.md`、まえ → あと・分類・りゆう）。
+  - ワールド 31: 93 こ・32: 86 こ・33: 108 こ・34: 104 こ・35: 109 こ。
+  - 絵に できない ことば 415 こに `abstract: true`（L1〜1050 で 2,300 こ）。5年生の ないようは れきし（past・history・biography・timeline・inventor）・ちり（climate・continent・Africa・Antarctica・direction）・
+    ぼうさい（disaster・warning・evacuation drill・safety plan）・くうこう／ホテル（check-in counter・departure・reservation・receptionist・customs の ほかの ことば）・いけん／けんり（opinion・fact・rights・compromise・vote・proposal）が おおく、絵に できない ものが さらに ふえた。
+    ほかの ことばと おなじ 絵に なる もの（caravan／camel 🐪・oasis／date palm 🌴・astronomer／telescope 🔭・flight／airplane ✈️・rainforest／tree 🌳・runway／airport・host・talk show／microphone 🎙️）も 絵で えらばない。
+    ワールド 1〜30 で きめた ことば（message・stage・speech・presentation・roof・stairs・gate・entrance・souvenir・keychain・postcard・view・blanket・traveler・visitor・neighbor…）も そろえた。
+  - QA の 例: L933 oasis／date palm の おなじ 🌴 → oasis は 絵で えらばない（うごき「Pick a sweet date」も 🌴 → 🤏）。
+    🗼 やぐら／かんせいとう・🦯 つえ（→ 🚶／🪵）・🪀 こま（→ 🔊・まわすは 🔄）・🔮 ビー玉・♨️ ゆげ（→ 💨。おんせんの ♨️ は そのまま）・🧴 リットル／スティックのり／マイボトル（→ 🔊）・🔒 シートベルト（→ 💺）・🧻 ナプキン・🛗 エスカレーター・🕊️ とぶ（→ 🦅）・🥢 ぼうで おす・🥧 えんグラフ・🎏 たれまく・🧈 しぼう・🚱 もれる。
+    🙆 ストレッチ → 🙌・🙆／🙅 くびを ふる → ↔️（L970「Cross your arms for false.」の 🙅 は ただしいので そのまま）・🙂 うなずく → ↕️・🙌 ハイタッチ → ✋・🖐️ 4ほん → 4️⃣・🔢／☝️／✋ かぞえる → 🧮・⚡ 合わせワザ → 👀・🪜 かいだん → ⬆️／⬇️。
+  - ほかの ちがう 絵: 🏛️ ろうか／てんもんだい／たいしかん／しちょう・🧑‍🏫 ガイド・🛤️ みち（→ 🛣️）・📏 きまり／じじつ・🔗 ベルト・🛍️ ぼうすいぶくろ・🏞️ もん・🦉 ぎちょう・📍 トゲ・🧅 そう・🍎 ちかく・🌫️ かざんばい・🧪 す・🚏 ならんで まつ（→ ✋）・📣 → 📢 スピーカー・🧳 ぜいかん（→ 🛃）・🌐 ちきゅうぎ（→ 🌍）・🌳 もり（→ 🌲）・🌳 えだ（→ 🌿）・👏 かんきゃく（→ 👥）・📚 しゅくだい（→ 📝）・🖼️ ポスター（→ 🪧）。
+    ただの 記号（🟤・〰️・🟠・🟫・🆓・🆘・➕・➖・⏸️・↗️・⬇️・🔺・❓）は 絵で えらばない。
+  - Unicode 14+: 🪽→🪶・🫨→😵・🫸→👐・🫧→🌋・🫲→✋・🫱→🤚・🪮→🐩・🛝→🤸／✏️・🪺→🔊・🫧（ドーム）→🔊・🪪→📇。先生の スライドも おきかえ（あたらしく 🫸→👐・🪽→🪶・🫲→✋・🫱→🤚・🪺→🐣。🫧・🫨・🪮・🛝 は まえの 表で おきかえ）。
+  - 声: 英語の セリフは かえて いない（絵文字と しるしだけ）。1か月ワークブックは 絵文字を つかわないので 作りなおし なし（workbooks:check 一致）。
+- かきかえは `scripts/run19-emoji.ts`（表は `scripts/run19-emoji-w31-35.ts`。`--check` で ワールド 1〜35 ぜんぶ 入って いるか たしかめる）。
+
+### 再発ふせぎ
+- `EMOJI_REVIEWED_THROUGH` を 1050 に: check:data の「emoji」セクションと vitest で L1〜1050 は Unicode 14+・文字・国旗・おなじ 絵 が 0 で なければ 失敗。L1〜1050 の レッスンと テストの 絵を えらぶ 問題も ぜんぶ しらべる。
+- `tests/run19-emoji.test.ts` に「ワールド 31〜35 の QA の 例が なおって いる」を たした。おなじ 絵が ならばない レッスンに L933・936・943・1043・1046 を たした。
+
+### けっか
+- tsc・curriculum:check（索引は 最新）・english:lint（error 0）・workbooks:check・vitest（109 ファイル 2,988 件）・check:data（ぜんぶの セクション 問題 0。emoji: L1〜1050 みなおしずみ・絵にできない 2,300・まだの レッスンの 問題 52）・next build: PASS。
+
+### のこり
+- ワールド 36〜40（L1051〜1200）の 絵文字の みなおしは まだ（check:data の「まだの レッスンの 問題」52 こ）。出題の ガードで おなじ 絵が ならぶ ことは ない。

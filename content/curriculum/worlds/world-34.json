@@ -86,17 +86,20 @@
           "en": "terminal",
           "ja": "ターミナル（くうこうの たてもの）",
           "emoji": "🏢",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "control tower",
           "ja": "かんせいとう",
-          "emoji": "🗼"
+          "emoji": "🗼",
+          "abstract": true
         },
         {
           "en": "wing",
           "ja": "つばさ",
-          "emoji": "🪽"
+          "emoji": "🪶",
+          "abstract": true
         },
         {
           "en": "pilot",
@@ -240,7 +243,7 @@
               "items": [
                 "wing"
               ],
-              "emoji": "🪽"
+              "emoji": "🪶"
             },
             "pauseMs": 2000
           },
@@ -594,12 +597,14 @@
           "en": "check-in counter",
           "ja": "チェックイン カウンター",
           "emoji": "🛄",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "passport",
           "ja": "パスポート",
-          "emoji": "📘"
+          "emoji": "📘",
+          "abstract": true
         },
         {
           "en": "baggage tag",
@@ -1103,12 +1108,14 @@
           "en": "window seat",
           "ja": "まどがわの せき",
           "emoji": "🪟",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "aisle seat",
           "ja": "つうろがわの せき",
-          "emoji": "💺"
+          "emoji": "💺",
+          "abstract": true
         },
         {
           "en": "boarding pass",
@@ -1118,7 +1125,8 @@
         {
           "en": "row",
           "ja": "（せきの）れつ",
-          "emoji": "🔢"
+          "emoji": "🔢",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, I'd like to check in, please. We are still at the check-in counter. Our bags have their tags, and now it's time to choose our seats. The clerk looks at Haru and asks, Would you like a window seat or an aisle seat? Say it with me. Would you like a window seat or an aisle seat? Great! An aisle is the long, narrow path between the seats. Haru doesn't need to think. A window seat, please! I want to see the clouds. Sure. Your seat is 14A. Kiko says, I'd like an aisle seat, please. Then I can stand up and stretch my legs. Riko is happy in the middle, between her two friends. I ask, Can we sit together? The clerk smiles. Of course. You're all in rows 14 and 15. I'll sit right behind Haru, Riko, and Kiko, in 15B. Then the clerk prints our boarding passes. Let's read Haru's boarding pass. \"Boarding Pass. Passenger: Haru. Flight: 205. From: the Airport of Wings. To: Skyport International Airport. Gate: 23B. Boarding time: 10:15. Departure time: 10:45. Seat: 14A, window. Seats A and F are next to the windows. Please be at your gate by boarding time. The gate closes fifteen minutes before departure. Keep this boarding pass with your passport until you are on the plane. Thank you, and enjoy your flight!\" What is Haru's seat? 14A, a window seat. What time does boarding start? At 10:15. Birimo reads his boarding pass. Seat 15A! A window seat, too! He does a happy little dance. Now, phonics. Seat numbers are a number and a letter. Seat 14A is seat fourteen A. Seat 32F is seat thirty-two F. Seat 8C is seat eight C. Seat 21D is seat twenty-one D. Be careful with fourteen and forty. Fourteen is strong at the end. Forty is strong at the beginning. Next time, we will listen to the airport announcements very carefully!",
@@ -1614,22 +1622,26 @@
           "en": "announcement",
           "ja": "アナウンス・ほうそう",
           "emoji": "📢",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "security check",
           "ja": "ほあんけんさ",
-          "emoji": "🔍"
+          "emoji": "🔍",
+          "abstract": true
         },
         {
           "en": "waiting area",
           "ja": "まちあいの ばしょ",
-          "emoji": "🛋️"
+          "emoji": "🛋️",
+          "abstract": true
         },
         {
           "en": "boarding gate",
           "ja": "とうじょう ゲート",
-          "emoji": "🚪"
+          "emoji": "🚪",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Would you like a window seat or an aisle seat? Today, we go through the security check. We put our small bags on the belt, and they ride slowly through a big machine. Then we walk through a gate, one by one, and I watch everyone go through. Beep! Oh, it's just Birimo's empty metal water bottle. A staff member checks it, smiles, and gives it back. No problem! After security, we sit in the waiting area by the big windows. Skye says, Airports are full of announcements, so listen carefully for your flight number. Let's read the announcements we heard this morning. \"Good morning, passengers. Flight 318 to Sunny Bay is now boarding at gate 41C. Passengers on Flight 760 to Pine Island, your gate has changed. Please go to gate 15. Passengers on Flight 205 to Skyport International Airport, please have your boarding pass and passport ready. Families with small children may board first. Flight 205 leaves at 10:45. Thank you for waiting.\" Where is Flight 318 boarding? At gate 41C. Who may board Flight 205 first? Families with small children. Then a bell rings. Ding-dong! Flight 205 is now boarding at gate 23B. That's us! Say it with me. Flight 205 is now boarding at gate 23B. Great! Boarding means getting on the plane. Haru jumps up. Did you hear that? Riko nods. Yes! That's our flight! I say, Let's get our things. Stay close to me, everyone. Now, phonics. Gate numbers are like seat numbers. Gate 23B is gate twenty-three B. Gate 41C is gate forty-one C. Gate 102 is gate one oh two. The zero sounds like oh. Gate 15 is gate fifteen. Fifteen is strong at the end, so don't mix it up with fifty. Next time, we will look for gate 23B and say goodbye to Skye!",
@@ -2067,7 +2079,7 @@
           "en": "Go up the stairs and turn left.",
           "ja": "かいだんを あがって ひだりに まがって。",
           "action": "あしを 上げて かいだんを のぼる まね を して、ひだりを むく",
-          "emoji": "🪜"
+          "emoji": "⬆️"
         },
         {
           "en": "Bow and say thank you.",
@@ -2109,12 +2121,14 @@
           "en": "airport staff",
           "ja": "くうこうの スタッフ",
           "emoji": "🦺",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "stairs",
           "ja": "かいだん",
-          "emoji": "🪜"
+          "emoji": "🪜",
+          "abstract": true
         },
         {
           "en": "direction sign",
@@ -2124,7 +2138,8 @@
         {
           "en": "departure",
           "ja": "しゅっぱつ",
-          "emoji": "🛫"
+          "emoji": "🛫",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Flight 205 is now boarding at gate 23B. We pick up our bags and walk down the long hall. But wait. There are two signs. One arrow says Gates 1 to 20. The other arrow says Gates 21 to 30, but it points up! Where is gate 23B? I see an airport staff member in a yellow vest. We all go over together, and Riko asks politely. Excuse me. Do you know where gate 23B is? Say it with me. Excuse me. Do you know where gate 23B is? Great! It's a softer way to say, Where is gate 23B? The staff member smiles. Yes! Go up the stairs and turn left. It's next to the big window. Riko says, Thank you so much! At gate 23B, Skye is waiting for us. She opens our Wing Stamp Books and presses a little stamp on the first page. Let's read the note she wrote next to it. \"Dear friends, today you checked in, chose your seats, listened to the announcements, and asked the way politely. You did a wonderful job! Here is your first stamp, a little blue plane. On the plane, fasten your seat belts and stay close to Ms. Emma. I'm going to fly across the sea, too, so I'll see you again soon. Every trip is a story, and yours is just beginning! Love, Skye\" What is the first stamp? A little blue plane. What will Skye do? She'll fly across the sea and see us again. Goodbye, Skye! She waves her long wings. Have a great flight! I'll fly to meet you! Now, phonics. Let's review our airport numbers. Flight 205 is flight two oh five. 10:45 is ten forty-five. Seat 14A is seat fourteen A. Gate 23B is gate twenty-three B. Next time, we will be on the plane, high above the clouds!",
@@ -2558,7 +2573,7 @@
           "en": "Fasten your seat belt! Click!",
           "ja": "シートベルトを しめて！ カチッ！",
           "action": "こしの ところで ベルトを しめる まね",
-          "emoji": "🔒"
+          "emoji": "💺"
         },
         {
           "en": "Look down at the clouds!",
@@ -2599,22 +2614,26 @@
           "en": "flight attendant",
           "ja": "きゃくしつじょうむいん",
           "emoji": "💁",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "seat belt",
           "ja": "シートベルト",
-          "emoji": "🔒"
+          "emoji": "💺",
+          "abstract": true
         },
         {
           "en": "blanket",
           "ja": "もうふ",
-          "emoji": "🛌"
+          "emoji": "🛌",
+          "abstract": true
         },
         {
           "en": "tray table",
           "ja": "ざせきの テーブル",
-          "emoji": "🍽️"
+          "emoji": "🍽️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Excuse me. Do you know where gate 23B is? Today, we are on Flight 205! Haru sits by the window in 14A, Riko is in 14B, and Kiko is on the aisle in 14C. Birimo and I are right behind them. Ding! The seat belt sign is on, so we fasten our seat belts. Click! The plane goes faster and faster down the runway, and then we're in the air! Haru's ears feel strange. I say, Try yawning or chewing. That helps. Soon a kind flight attendant comes down the aisle with a cart. Kiko is thirsty, so she asks, Could I have some water, please? Say it with me. Could I have some water, please? Great! The flight attendant smiles. Of course. Here you are. Riko feels a little cold. Could I have a blanket, please? Then the pilot makes an announcement. Let's read it. \"Hello, everyone. This is your captain speaking. Welcome aboard Flight 205. We are now flying high above the sea. The weather is clear, and the visibility is excellent, so please look out your window. You can see small green islands below. In a few minutes, our flight attendants will serve a light lunch. When the seat belt sign is on, please stay in your seat with your seat belt fastened. Thank you, and enjoy the flight!\" What can we see out the window? Small green islands. What will the flight attendants serve? A light lunch. Now, phonics. Vis means see. Vision means how well you can see. Birds like Skye have amazing vision. Visibility means how far you can see. On a foggy day, the visibility is poor. Visual means about seeing. The safety card is very visual. It has pictures, so you can understand it with your eyes. Next time, we will land in a new country and meet a passport officer!",
@@ -3046,7 +3065,7 @@
           "en": "Wait behind the line.",
           "ja": "せんの うしろで まって。",
           "action": "あしもとの せんを 見て、ぴたっと とまる",
-          "emoji": "🚏"
+          "emoji": "✋"
         },
         {
           "en": "Smile at the officer!",
@@ -3064,7 +3083,7 @@
           "en": "Ride the moving walkway!",
           "ja": "うごく あるきみちに のって！",
           "action": "その ばに たって すーっと すすむ まね",
-          "emoji": "🛤️"
+          "emoji": "🚶"
         }
       ],
       "phonics": {
@@ -3092,17 +3111,19 @@
         {
           "en": "immigration officer",
           "ja": "にゅうこく しんさかん",
-          "emoji": "👮"
+          "emoji": "👮",
+          "abstract": true
         },
         {
           "en": "sightseeing",
           "ja": "かんこう",
-          "emoji": "📸"
+          "emoji": "📸",
+          "abstract": true
         },
         {
           "en": "customs",
           "ja": "ぜいかん",
-          "emoji": "🧳"
+          "emoji": "🛃"
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Could I have some water, please? After a long flight, we land at Skyport International Airport. It's huge! There are moving walkways, bright signs, and travelers from all over the world. I say, Stay together, everyone. First, we go to passport control. Let's read the sign on the wall. \"Welcome to Skyport International Airport. All visitors, please go to Passport Control. Have your passport ready. Families may go to the officer together, and children should stay with their adult. The officer will check your passport and may ask you a few simple questions, for example, why you are visiting and how long you will stay. After that, collect your bags and go through Customs. Enjoy your stay!\" What should children do? Stay with their adult. Where do you go after passport control? To Customs. Now it's our turn. We walk up to the desk together. A friendly officer smiles at us. Hello! What's the purpose of your visit? I answer, Sightseeing. Say it with me. What's the purpose of your visit? Sightseeing. Great! Purpose means reason. Sightseeing means visiting famous and beautiful places. The officer asks, How long will you stay? For five days. Where are you staying? At the Seagull Hotel in Brightwater. Then the officer looks at Kiko and asks, Is this your first visit? Kiko answers, Yes, it is! The officer laughs and says, Welcome! Have a wonderful time! Now, phonics. Vis means see. Visit means to go and see a person or a place. A visitor is a person who comes to see a place. A visa is a paper or stamp that lets you enter a country. Some countries need a visa, and some don't. I checked everything before our trip. Next time, we will look for our next plane to Brightwater!",
@@ -3534,7 +3555,7 @@
           "en": "Follow the green signs!",
           "ja": "みどりの かんばんに ついて いって！",
           "action": "ゆびで かんばんを さしながら あるく",
-          "emoji": "🟩"
+          "emoji": "🚶"
         },
         {
           "en": "Look up at the departures board.",
@@ -3546,7 +3567,7 @@
           "en": "Ride the escalator. Hold the handrail!",
           "ja": "エスカレーターに のって。てすりを もって！",
           "action": "てすりを にぎって じっと たつ",
-          "emoji": "🛗"
+          "emoji": "⬆️"
         },
         {
           "en": "Stay right next to Ms. Emma!",
@@ -3575,22 +3596,26 @@
           "en": "transfer desk",
           "ja": "のりつぎ カウンター",
           "emoji": "💁‍♂️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "departures board",
           "ja": "しゅっぱつ あんないばん",
-          "emoji": "🪧"
+          "emoji": "🪧",
+          "abstract": true
         },
         {
           "en": "connecting flight",
           "ja": "のりつぎびん",
-          "emoji": "🔁"
+          "emoji": "🔁",
+          "abstract": true
         },
         {
           "en": "domestic flight",
           "ja": "こくないせん",
-          "emoji": "🛩️"
+          "emoji": "🛩️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, What's the purpose of your visit? Sightseeing. We are in a new country now, but our trip isn't over yet. Brightwater is a city by the sea, far from here, so we need to take one more plane. This is called a connecting flight. Our next plane is a domestic flight. Domestic means inside the same country. But Skyport is so big! We all walk to the transfer desk, and I ask, How do I transfer to my next flight? Say it with me. How do I transfer to my next flight? Great! The man at the desk smiles. Follow the green Connecting Flights signs, and check the departures board for your gate. Let's read the departures board. \"Departures. Flight 1120 to Brightwater leaves at 4:20 from gate 41C. It is on time. Flight 760 to Green Valley leaves at 4:50 from gate 15. It is delayed. Flight 540 to Maple Hill leaves at 5:10 from gate 12. It is on time. Passengers with connecting flights, please follow the green signs. Your gate may change, so please check this board again before you go. If you need help, ask at the transfer desk next to the escalators.\" When does Flight 1120 leave? At 4:20. What should you do before you go to your gate? Check the board again. We follow the green signs. Haru reads every one out loud. Connecting Flights, this way! Birimo marches like a leader, but he stays right next to me. Now, phonics. Vis means see. Television. Tele means far, so a television shows pictures from far away. The departures board is on a big screen like a television. Invisible. In means not, so invisible means impossible to see. Supervise. Super means over. I supervise you. I watch over you and keep you safe. Next time, we will change some money while we wait for our plane!",
@@ -4067,7 +4092,8 @@
         {
           "en": "exchange rate",
           "ja": "かわせ レート",
-          "emoji": "📊"
+          "emoji": "📊",
+          "abstract": true
         },
         {
           "en": "coin",
@@ -4552,7 +4578,8 @@
           "en": "arrivals gate",
           "ja": "とうちゃく ロビーの でぐち",
           "emoji": "👋",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "landing",
@@ -4567,7 +4594,8 @@
         {
           "en": "celebration",
           "ja": "おいわい",
-          "emoji": "🎉"
+          "emoji": "🎉",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, I'd like to change some yen, please. Today is a very special day. Flight 1120 flies over green hills and a sparkling blue sea. The pilot says, We will land in Brightwater in a few minutes. Haru looks out the window. He can see a tall Clock Tower, a river full of little boats, and an old castle on a hill. Bump! The plane lands at 6:05 in the evening. We walk out to the arrivals gate together, and guess who's waiting there? Skye! She's holding a big golden balloon with the number 1,000 on it. She flew all the way across the sea to meet us! Haru shouts, We've arrived! This is our 1,000th lesson! Say it with me. We've arrived! This is our 1,000th lesson! Wonderful! Skye gives us a card. Let's read it. \"Dear Haru, Riko, Kiko, Birimo, and Ms. Emma, congratulations on your 1,000th lesson! You flew across the sea, answered the officer politely, found your connecting flight, and changed money like real travelers. Welcome to Brightwater, a sunny city by the sea. Here you can see the Clock Tower, ride a boat on the river, and walk up to the old castle on the hill. Please open your Wing Stamp Books. Every trip is a story! Love, Skye\" What can you ride on the river? A boat. Where is the old castle? On the hill. Skye presses the second stamp into our books. It's a golden balloon! I say, One thousand lessons! I'm so proud of you all. Now, phonics. Let's review. Visit. Vis means see, so visit means to go and see a place. Visa. A visa is a paper or stamp that lets you enter a country. Flight 1120 is flight eleven twenty. And 6:05 is six oh five. Next time, we will check in at the Seagull Hotel!",
@@ -5053,7 +5081,8 @@
         {
           "en": "reservation",
           "ja": "よやく",
-          "emoji": "📋"
+          "emoji": "📋",
+          "abstract": true
         },
         {
           "en": "room key",
@@ -5063,7 +5092,8 @@
         {
           "en": "lobby",
           "ja": "ロビー",
-          "emoji": "🛋️"
+          "emoji": "🛋️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, We've arrived! This is our 1,000th lesson! Now it's evening in Brightwater. Skye waves goodbye and flies off to visit a friend by the harbor. Then we walk to our hotel near the sea. It's called the Seagull Hotel, and a big wooden seagull hangs above the door. Inside, the lobby smells like fresh flowers. A man in a green jacket smiles at us from the front desk. His name is Mr. Lee, and he is always smiling. Before the trip, I made our reservation, and I put it under Haru's name. So Haru steps up to the desk with me and says, Good evening. I have a reservation under the name Haru. Say it with me. I have a reservation under the name Haru. Great! Mr. Lee checks his computer and says, Yes, here it is! Five guests, one adult and four children. Then he gives us a welcome card. Let's read the welcome card. \"Welcome to the Seagull Hotel! Your room is 512 on the fifth floor. Breakfast is from seven to ten in the Harbor Room on the first floor. Check-out time is eleven in the morning. Please take your room key with you when you go out. If you need anything, call the front desk any time, day or night. We hope you enjoy your stay in Brightwater!\" What is our room number? 512. When is breakfast? From seven to ten. Birimo wants to guard the key all night, but I keep it safe in my pouch. Now, phonics. Today's words have double letters, but we say the sound only once. Accommodation means a place to stay. It has two c's and two m's. Address has two d's and two s's. Necessary has one c and two s's. Next time, we will go up to our room and ask for things very politely!",
@@ -5514,7 +5544,7 @@
           "en": "Shake your head and say, Not at all!",
           "ja": "くびを よこに ふって「ぜんぜん いいよ！」と いって。",
           "action": "にこにこ しながら くびを よこに ふる",
-          "emoji": "🙆"
+          "emoji": "↔️"
         }
       ],
       "phonics": {
@@ -5540,23 +5570,27 @@
         {
           "en": "towel",
           "ja": "タオル",
-          "emoji": "🧺",
-          "core": true
+          "emoji": "🔊",
+          "core": true,
+          "abstract": true
         },
         {
           "en": "curtain",
           "ja": "カーテン",
-          "emoji": "🪟"
+          "emoji": "🪟",
+          "abstract": true
         },
         {
           "en": "hair dryer",
           "ja": "ドライヤー",
-          "emoji": "💨"
+          "emoji": "💨",
+          "abstract": true
         },
         {
           "en": "closet",
           "ja": "クローゼット・おしいれ",
-          "emoji": "🚪"
+          "emoji": "🚪",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, I have a reservation under the name Haru. Today, we are in Room 512. It has two big beds and a window over a busy street. The room feels a little warm and stuffy. I'm unpacking my backpack. I turn to Haru and say, Would you mind opening the window? Haru says, Not at all! He opens it, and fresh sea air comes in. Would you mind（～して もらえますか）is a very polite way to ask someone to do something. After would you mind, we use an ing word: opening, closing, helping. Here is the funny part. Mind means feel bothered. So when you are happy to help, you say, Not at all! It means, It's no trouble at all. Say it with me. Would you mind opening the window? Wonderful! Let's read the room guide on the desk. \"Room Guide. Coffee and tea are free. You can find them next to the kettle. Extra pillows and blankets are in the closet. If you need more towels, please call the front desk. Please close the window when you leave the room, and turn off the lights to save energy. Quiet time starts at ten at night. Thank you for being a kind guest!\" Where are the extra pillows? In the closet. When does quiet time start? At ten at night. Kiko opens the closet, but there is only one extra pillow, and Birimo is already hugging it. Kiko smiles and asks, Birimo, would you mind sharing? Birimo says, Not at all! Now, phonics. More double letters today. Pillow has two l's. P, i, l, l, o, w. Coffee has two f's and two e's. C, o, f, f, e, e. Occupied means someone is using it, like a seat or a bathroom. It has two c's and one p. Next time, we will ask Mr. Lee how to get to the nearest station!",
@@ -6032,22 +6066,26 @@
           "en": "receptionist",
           "ja": "うけつけの 人",
           "emoji": "💁",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "entrance",
           "ja": "いりぐち",
-          "emoji": "🚪"
+          "emoji": "🚪",
+          "abstract": true
         },
         {
           "en": "guest",
           "ja": "（ホテルの）おきゃくさん",
-          "emoji": "🧑‍🤝‍🧑"
+          "emoji": "🧑‍🤝‍🧑",
+          "abstract": true
         },
         {
           "en": "walking distance",
           "ja": "あるいて いける きょり",
-          "emoji": "🚶"
+          "emoji": "🚶",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Would you mind opening the window? This morning, after a big breakfast in the Harbor Room, we want to explore Brightwater. I say the train is the easiest way. But where is the station? I say, Let's ask at the front desk. We walk to the lobby together. We could just ask, Where is the station? That's fine, but there is a softer, more polite way. Listen. Where is the station? becomes, Do you know where the station is? The verb is moves to the end. Where are the boats? becomes, Do you know where the boats are? Riko tries it. Excuse me. Do you know where the nearest station is? Say it with me. Do you know where the nearest station is? Excellent! Another polite way is, Could you tell me where the station is? Mr. Lee says, Of course! It's Clock Tower Station. It's a five-minute walk. He draws a little map for us. Let's read Mr. Lee's map card. \"From the Seagull Hotel to Clock Tower Station. Go out of the front entrance and turn left. Walk straight along Harbor Street for two blocks. You will see a bakery on the corner. Turn right at the bakery. The station is at the end of that street, right next to the tall clock tower. You can't miss it! It takes about five minutes on foot.\" Which way do we turn at the entrance? Left. Where is the station? Next to the clock tower. Kiko asks, Could you tell me when the next train to the harbor leaves? Mr. Lee checks and says, At nine thirty. I say, Thank you! Stay close to me, everyone. Now, phonics. Tomorrow has one m and two r's. Different has two f's. D, i, f, f, e, r, e, n, t. Arrive has two r's. Next time, we will ask Mr. Lee about a good place to eat dinner!",
@@ -6525,22 +6563,26 @@
           "en": "guidebook",
           "ja": "ガイドブック",
           "emoji": "📖",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "local food",
           "ja": "その とちの たべもの",
-          "emoji": "🍲"
+          "emoji": "🍲",
+          "abstract": true
         },
         {
           "en": "opening hours",
           "ja": "えいぎょう じかん",
-          "emoji": "🕔"
+          "emoji": "🕔",
+          "abstract": true
         },
         {
           "en": "popular",
           "ja": "にんきの ある",
-          "emoji": "⭐"
+          "emoji": "⭐",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Do you know where the nearest station is? We spent the day at the harbor, and now we are very hungry! Birimo's tummy rumbles like a little thunderstorm. I say, Let's ask Mr. Lee. He knows the city very well. When you want a good idea from someone who knows a place, you can say, Could you recommend a good restaurant? To recommend something means to say, This one is good. You should try it! Haru tries it. Excuse me. Could you recommend a good restaurant? Say it with me. Could you recommend a good restaurant? Great! Mr. Lee smiles and asks, What kind of food do you like? Riko says, We love fish! Mr. Lee says, Then how about the River Fish Restaurant? It's right by the river. He gives us a page from the hotel's city guide. Let's read the guide. \"River Fish Restaurant. This small family restaurant sits right by the river, near the old stone bridge. The fish comes fresh from the harbor every morning. Try the grilled fish with lemon, or the famous fish soup. There is a children's menu with fish and chips and fruit juice. It is open from eleven in the morning to nine at night. Ask for a table by the window and watch the boats go by!\" Where is the restaurant? By the river. What time does it open? At eleven in the morning. Kiko says, Thank you for the great idea, Mr. Lee! Mr. Lee says, My pleasure. I'm sure you'll love it. We decide to go there another day. Now, phonics. Recommend has one c and two m's. Excellent has two l's. Suggest has two g's. S, u, g, g, e, s, t. To suggest means to give an idea, like, I suggest the fish soup! Next time, we will practice all our hotel English, and we will need umbrellas!",
@@ -7028,7 +7070,8 @@
         {
           "en": "umbrella stand",
           "ja": "かさ たて",
-          "emoji": "🌂"
+          "emoji": "🌂",
+          "abstract": true
         },
         {
           "en": "raincoat",
@@ -7038,7 +7081,8 @@
         {
           "en": "check-out",
           "ja": "チェックアウト",
-          "emoji": "🧾"
+          "emoji": "🧾",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Could you recommend a good restaurant? Today, we are practicing all our hotel English. Birimo says, I'm playing Mr. Lee! Welcome to the Seagull Hotel! We take turns. Haru checks in with his reservation. Riko asks for an extra pillow. Kiko asks where the nearest station is. Then, oh no! Dark clouds are rolling in, and it starts to rain. We want to walk to the River Market, but we don't have umbrellas. I say, Many hotels lend umbrellas to guests. Let's ask politely. Kiko goes to the front desk with me and says, I'd like to borrow an umbrella. Could you lend me one? Say it with me. I'd like to borrow an umbrella. Could you lend me one? Super! Borrow means you take something and give it back later. Lend means you give something, and it comes back to you. Mr. Lee points to a sign. Let's read the sign. \"Rainy Day? We can help! Seagull Hotel guests may borrow umbrellas from the front desk for free. Large umbrellas are blue, and small umbrellas for children are yellow. Please write your room number on the list when you borrow one. If you need a raincoat, just ask. Bring the umbrellas back to the front desk before you check out. Enjoy Brightwater, rain or shine!\" What color are the children's umbrellas? Yellow. When do we bring them back? Before we check out. Then Skye lands by the door, shaking rain from her wings. She says, Every trip is a story, and today's story is about kind words! She opens the Wing Stamp Book and presses our third stamp onto the page. Now, phonics. Let's review. Accommodation has two c's and two m's. Recommend has one c and two m's. Visitor. Vis means see. Gate 41C is gate forty-one C, not fourteen C. Next time, I will tell you a surprising secret about my suitcase!",
@@ -7519,12 +7563,14 @@
         {
           "en": "baggage service",
           "ja": "てにもつ サービス（の まどぐち）",
-          "emoji": "🛄"
+          "emoji": "🛄",
+          "abstract": true
         },
         {
           "en": "form",
           "ja": "（かきこむ）ようし",
-          "emoji": "📝"
+          "emoji": "📝",
+          "abstract": true
         },
         {
           "en": "name tag",
@@ -7965,7 +8011,7 @@
           "en": "Press the button on the remote control.",
           "ja": "リモコンの ボタンを おして。",
           "action": "リモコンを エアコンに むけて ボタンを おす まね",
-          "emoji": "🎛️"
+          "emoji": "👆"
         },
         {
           "en": "Listen! What's that noise?",
@@ -8000,12 +8046,14 @@
           "en": "air conditioner",
           "ja": "エアコン",
           "emoji": "❄️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "remote control",
           "ja": "リモコン",
-          "emoji": "🎛️"
+          "emoji": "🎛️",
+          "abstract": true
         },
         {
           "en": "room phone",
@@ -8015,7 +8063,8 @@
         {
           "en": "repair person",
           "ja": "しゅうりの 人",
-          "emoji": "🧰"
+          "emoji": "🧰",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, My suitcase didn't arrive. Good news! I have my blue suitcase back. But today is the hottest day of our trip. After lunch, we come back to Room 512 to rest. Phew! It's like an oven in here! Riko presses the button on the remote control. The air conditioner makes a strange rattling noise, and only warm air comes out. I say, Let's call the front desk. Riko, would you like to try? I'll be right next to you. To explain a problem politely, start with I'm afraid. I'm afraid（ざんねんですが）makes your words soft and kind. Riko picks up the room phone and says, Hello, this is Room 512. I'm afraid the air conditioner is broken. Say it with me. I'm afraid the air conditioner is broken. Perfect! Riko adds, It's making a strange noise, and it's still hot. Mr. Lee says, I'm so sorry. We'll send someone right away. While we wait, Kiko finds a card next to the TV. Let's read the card. \"How to Use Your Air Conditioner. Press the red button to turn it on or off. Use the up and down arrows to make the room warmer or cooler. Keep the windows closed when it is on. If the air conditioner does not work, please do not try to fix it yourself. Call the front desk, and a member of our repair team will come to help you.\" What does the red button do? It turns the air conditioner on or off. What should you do if it doesn't work? Call the front desk. Soon, Sam the repair person arrives with his toolbox. Birimo says, I'm playing his helper! and holds the flashlight. Now, phonics. More ize verbs! Modern, add ize. Modernize means make something new. Energy, drop the y, add ize. Energize means give energy. Final, add ize. Finalize means finish the last details. Next time, Sam has some news, and we need a new plan!",
@@ -8447,7 +8496,7 @@
           "en": "Shake your head. It's still broken.",
           "ja": "くびを よこに ふって。まだ こわれて いる。",
           "action": "ざんねんそうに くびを よこに ふる",
-          "emoji": "🙅"
+          "emoji": "↔️"
         },
         {
           "en": "Put your bags on the luggage cart.",
@@ -8488,22 +8537,26 @@
           "en": "view",
           "ja": "ながめ",
           "emoji": "🌇",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "floor",
           "ja": "（たてものの）かい",
-          "emoji": "🏢"
+          "emoji": "🏢",
+          "abstract": true
         },
         {
           "en": "luggage cart",
           "ja": "にもつ用の カート",
-          "emoji": "🛒"
+          "emoji": "🛒",
+          "abstract": true
         },
         {
           "en": "porter",
           "ja": "にもつを はこぶ ホテルの 人",
-          "emoji": "🧑‍💼"
+          "emoji": "🧑‍💼",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, I'm afraid the air conditioner is broken. Sam looks inside the air conditioner for a long time. Then he shakes his head. He says, I'm sorry, but a small part is broken. We can't fix it until tomorrow. Oh no! Tonight will be very hot. I say, When the first plan doesn't work, we can ask for a different one. We use the word instead. Instead means in place of something else. We all go down to the front desk together, and I say, I see. Could you give us a different room instead? Say it with me. Could you give us a different room instead? Fantastic! Mr. Lee smiles and says, Of course. Would you like a room with a view of the Clock Tower? We all say, That sounds great! Mr. Lee gives me a new key and a small card. Let's read the card. \"Room Change. Dear Guests, we are very sorry about the air conditioner in Room 512. Your new room is Room 803 on the eighth floor. It has a large window with a view of the Clock Tower. At night, the tower lights up in gold. Our porter will help you carry your bags. Please enjoy a free basket of fruit in your new room. Thank you for your patience.\" What floor is the new room on? The eighth floor. What color does the tower light up at night? Gold. A friendly porter puts our bags on a luggage cart. Birimo asks, Could I ride on the cart instead? Everyone laughs. The porter smiles and lets him help push it. Now, phonics. Category, drop the y, add ize. Categorize means put things into groups. Special, add ize. Specialize means study or work on one special thing. Personal, add ize. Personalize means make something just for you. Next time, I can't find something very important!",
@@ -8974,17 +9027,20 @@
           "en": "lost and found",
           "ja": "おとしもの とりあつかいじょ",
           "emoji": "🔍",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "embassy",
           "ja": "たいしかん",
-          "emoji": "🏛️"
+          "emoji": "🏛️",
+          "abstract": true
         },
         {
           "en": "police station",
           "ja": "けいさつしょ",
-          "emoji": "👮"
+          "emoji": "👮",
+          "abstract": true
         },
         {
           "en": "travel pouch",
@@ -9420,7 +9476,7 @@
           "en": "Put your hand on your heart and say, Thank you!",
           "ja": "むねに てを あてて「ありがとう！」と いって。",
           "action": "むねに てを あてて にっこり わらう",
-          "emoji": "💖"
+          "emoji": "💗"
         },
         {
           "en": "Fold your thank-you card in half.",
@@ -9438,7 +9494,7 @@
           "en": "Give a big high five. Problem solved!",
           "ja": "大きく ハイタッチ。もんだい かいけつ！",
           "action": "となりの 人と ハイタッチ する",
-          "emoji": "🙌"
+          "emoji": "✋"
         }
       ],
       "phonics": {
@@ -9469,22 +9525,26 @@
           "en": "thank-you card",
           "ja": "おれいの カード",
           "emoji": "💌",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "staff",
           "ja": "スタッフ・はたらく 人たち",
-          "emoji": "🧑‍🤝‍🧑"
+          "emoji": "🧑‍🤝‍🧑",
+          "abstract": true
         },
         {
           "en": "problem",
           "ja": "もんだい・こまった こと",
-          "emoji": "❓"
+          "emoji": "❓",
+          "abstract": true
         },
         {
           "en": "solution",
           "ja": "かいけつ ほうほう",
-          "emoji": "💡"
+          "emoji": "💡",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, I lost my passport. What should I do? My passport is back, safe in the travel pouch with ours. We had a late suitcase, a broken air conditioner, and a missing passport. But every problem was solved, because we stayed calm and polite, and kind people helped us. Today, we are making thank-you cards. When someone helps you, you can say, Thank you for your help. And to make it extra warm, add, That's very kind of you. Say it with me. Thank you for your help. That's very kind of you. Beautiful! First, we play Problem Solved! Birimo says, I'm playing Mr. Lee! Haru says, I'm afraid the shower is broken. Birimo answers, I'm so sorry. We'll fix it right away. Riko says, Could we have a different room instead? Then Kiko reads her card to the real Mr. Lee. Let's read Kiko's card. \"Dear Mr. Lee, thank you for your help this week. You gave us a cool new room with a view of the Clock Tower, and you called the airport to find Ms. Emma's passport. You always smile, even when there is a problem. That's very kind of you. We will never forget the Seagull Hotel. Love, Kiko, Haru, Riko, and Birimo.\" What can we see from our new room? The Clock Tower. Who did Mr. Lee call? The airport. We also make a card for the Baggage Service staff. Then, at twelve thirty, Skye flies in through the lobby door. She says, Every trip is a story, and this one has a happy ending! She gives us our fourth stamp. Now, phonics. Let's review. Apology, drop the y, add ize. Apologize. Real, add ize. Realize. Luggage has two g's. L, u, g, g, a, g, e. Vision. Vis means see, so vision is how well you can see. 12:30 is twelve thirty. Next time, we will explore Brightwater and ask someone to take our picture!",
@@ -9972,12 +10032,14 @@
           "en": "clock tower",
           "ja": "とけいだい",
           "emoji": "🕰️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "statue",
           "ja": "どうぞう",
-          "emoji": "🗿"
+          "emoji": "🗿",
+          "abstract": true
         },
         {
           "en": "fountain",
@@ -10437,7 +10499,7 @@
           "en": "Put your napkin on your lap!",
           "ja": "ナプキンを ひざの うえに おいて！",
           "action": "ナプキンを ひろげて ひざに おく まね",
-          "emoji": "🧻"
+          "emoji": "🍽️"
         }
       ],
       "phonics": {
@@ -10467,7 +10529,8 @@
           "en": "menu",
           "ja": "メニュー",
           "emoji": "📋",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "waiter",
@@ -10477,7 +10540,8 @@
         {
           "en": "dessert",
           "ja": "デザート",
-          "emoji": "🍨"
+          "emoji": "🍨",
+          "abstract": true
         },
         {
           "en": "soup",
@@ -10928,7 +10992,7 @@
           "en": "Press the button for the elevator!",
           "ja": "エレベーターの ボタンを おして！",
           "action": "ゆびで ボタンを おす まね",
-          "emoji": "🔘"
+          "emoji": "🛗"
         },
         {
           "en": "Shake hands with Mrs. Brown!",
@@ -10976,17 +11040,20 @@
           "en": "traveler",
           "ja": "りょこうしゃ",
           "emoji": "🧳",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "lobby",
           "ja": "ロビー（ホテルの いりぐちの ひろい へや）",
-          "emoji": "🛋️"
+          "emoji": "🛋️",
+          "abstract": true
         },
         {
           "en": "stairs",
           "ja": "かいだん",
-          "emoji": "🪜"
+          "emoji": "🪜",
+          "abstract": true
         },
         {
           "en": "teapot",
@@ -11445,7 +11512,7 @@
           "en": "Hold up four fingers for four children!",
           "ja": "こども 4まいで ゆびを 4ほん たてて！",
           "action": "ゆびを 4ほん たてる",
-          "emoji": "🖐️"
+          "emoji": "4️⃣"
         },
         {
           "en": "Show your ticket at the door!",
@@ -11487,17 +11554,20 @@
           "en": "ticket office",
           "ja": "チケット うりば",
           "emoji": "🎫",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "discount",
           "ja": "わりびき",
-          "emoji": "🏷️"
+          "emoji": "🏷️",
+          "abstract": true
         },
         {
           "en": "exhibit",
           "ja": "てんじ（されて いる もの）",
-          "emoji": "🦕"
+          "emoji": "🦕",
+          "abstract": true
         },
         {
           "en": "painting",
@@ -11945,7 +12015,7 @@
           "en": "Count on your fingers: first, then, after that, finally!",
           "ja": "ゆびで かぞえて！ first, then, after that, finally！",
           "action": "1ぽんずつ ゆびを たてながら 言う",
-          "emoji": "✋"
+          "emoji": "🧮"
         },
         {
           "en": "Hold out the Wing Stamp Book for the fifth stamp!",
@@ -11994,7 +12064,8 @@
         {
           "en": "harbor",
           "ja": "みなと",
-          "emoji": "⚓"
+          "emoji": "⚓",
+          "abstract": true
         },
         {
           "en": "sunset",
@@ -12485,12 +12556,14 @@
         {
           "en": "subject line",
           "ja": "けんめい（メールの タイトル）",
-          "emoji": "📝"
+          "emoji": "📝",
+          "abstract": true
         },
         {
           "en": "reply",
           "ja": "へんじ",
-          "emoji": "↩️"
+          "emoji": "↩️",
+          "abstract": true
         },
         {
           "en": "bus stop",
@@ -12994,22 +13067,26 @@
           "en": "brochure",
           "ja": "パンフレット",
           "emoji": "📰",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "tour guide",
           "ja": "ツアー ガイド",
-          "emoji": "🚩"
+          "emoji": "🚩",
+          "abstract": true
         },
         {
           "en": "food stall",
           "ja": "やたい",
-          "emoji": "🍢"
+          "emoji": "🍢",
+          "abstract": true
         },
         {
           "en": "viewpoint",
           "ja": "けしきが よく 見える ばしょ",
-          "emoji": "⛰️"
+          "emoji": "⛰️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, I'm writing to ask about the airport bus. Today is our last full day in Brightwater, and we have one free afternoon. Mr. Lee gives us a bright brochure from the front desk. It shows three tours for visitors. I say, We can only choose one, so let's read carefully. Read the brochure. Which tour would you choose? Say it with me. Read the brochure. Which tour would you choose? Great! Let's read the brochure together. \"Brightwater Afternoon Tours. River Boat Tour. Ride a boat under five old bridges and see the city from the water. One hour. Castle Walk. Walk up the hill with a tour guide and enjoy the best viewpoint in town. About two hours. Wear good shoes! Market Food Tour. Taste fresh fruit, warm bread, and fish soup at the River Market food stalls. Ninety minutes. All tours start at one o'clock in front of the Old Theater. Children must come with an adult.\" Which tour is the longest? The Castle Walk. Where do all the tours start? In front of the Old Theater. Kiko says, I'd choose the River Boat Tour because I love boats. Haru wants the Castle Walk because he loves castles. Birimo wants the Market Food Tour, of course! We already took a boat yesterday, so we vote. The Castle Walk wins, and I promise Birimo a snack at the top. Now, phonics. Let's review. Gate 102. Read it gate one oh two. Zero is oh. Visitor. Visit means go and see, and or means a person. Excellent. Two l's, and it ends with e, n, t. Modernize. Modern plus ize. The Old Theater was modernized last year, so it looks new inside. Theater. The t is soft. All the tours start at the Old Theater. Next time, we will write our own travel journals about this trip!",
@@ -13515,7 +13592,8 @@
         {
           "en": "sticker",
           "ja": "シール",
-          "emoji": "⭐"
+          "emoji": "⭐",
+          "abstract": true
         },
         {
           "en": "drawing",
@@ -13525,7 +13603,8 @@
         {
           "en": "glue stick",
           "ja": "スティックのり",
-          "emoji": "🧴"
+          "emoji": "🔊",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Read the brochure. Which tour would you choose? Tonight is our last night in Brightwater. I give each of you a small notebook. I say, A travel journal helps you remember your trip forever. Write what you did, and then write your favorite part. Riko writes first. On the first day, we visited the market. The best part was the boat ride. Say it with me. On the first day, we visited the market. The best part was the boat ride. Great! Kiko glues her museum ticket on her page, and Haru draws the Clock Tower. Let's read Riko's journal. \"My Travel Journal. On the first day, we visited the River Market. I tried a sweet orange from a food stall. On the second day, we went to the City Museum. I was surprised by the giant dinosaur. The best part was the boat ride on the river, because Skye flew right next to our boat. Tomorrow, the airport bus leaves at seven fifteen in the morning. Now I realize that polite words really open doors!\" What surprised Riko at the museum? The giant dinosaur. Why was the boat ride the best part? Because Skye flew next to the boat. Birimo writes only one line. The best part was all the food. Everyone laughs. Now, phonics. Let's review. Seven fifteen. Fifteen has a strong end. Fifteen, not fifty. Visit. Vis means see. When you visit, you go and see a place or a person. Tomorrow. One m and two r's. T, o, m, o, r, r, o, w. Realize. Real plus ize. It means to suddenly understand something. Beautiful. The t is soft. What a beautiful trip! Next time, we will go back to the airport and use all our polite requests one more time!",
@@ -14022,22 +14101,26 @@
           "en": "souvenir",
           "ja": "おみやげ",
           "emoji": "🎁",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "gift shop",
           "ja": "おみやげやさん",
-          "emoji": "🛍️"
+          "emoji": "🛍️",
+          "abstract": true
         },
         {
           "en": "postcard",
           "ja": "えはがき",
-          "emoji": "🏞️"
+          "emoji": "🏞️",
+          "abstract": true
         },
         {
           "en": "keychain",
           "ja": "キーホルダー",
-          "emoji": "🔑"
+          "emoji": "🔑",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, On the first day, we visited the market. The best part was the boat ride. This morning, we take the airport bus at seven fifteen and say goodbye to Mr. Lee. He waves from the front door with a big smile. Now we are back at Brightwater Airport. It's very busy, and we can't see the check-in counters. I keep everyone close and stop a friendly staff member. I say, Excuse me. Would you mind helping us? Do you know where the check-in counter is? Say it with me. Would you mind helping us? Do you know where the check-in counter is? Great! That's two polite requests in a row. The staff member says, Not at all. It's next to the gift shop. Let's read the departures board. \"Brightwater Airport Departures. Flight 318 to Skyport, ten thirty, gate 6, on time. Flight 452 to Seashell Bay, ten fifty, gate 9, delayed. Flight 117 to Coral Island, eleven twenty, gate 3, on time. Please check in at least two hours before your flight. Have your passport and boarding pass ready. Thank you for visiting Brightwater. Please come back soon!\" What time does Flight 318 leave? At ten thirty. Which flight is delayed? Flight 452. At the counter, Kiko asks, Could I have a window seat, please? The clerk says, Certainly. Then we buy souvenirs at the gift shop. Haru chooses a Clock Tower keychain, and Riko buys a postcard for Skye. Now, phonics. Let's review. Flight 318. Read it flight three eighteen. Visa. Vis means see. A visa is a paper that lets you enter a country. Luggage. Two g's, and it ends with a, g, e. Apologize. Apology, drop the y, and add i, z, e. Elevator. The first part is strong, and the t is soft. Next time, we will fly home to the Airport of Wings for our big Travel Talk Show!",
@@ -14486,7 +14569,7 @@
           "en": "Look! Stop! Come here! Go!",
           "ja": "見て！ とまって！ こっちに きて！ いって！",
           "action": "さいごの スピード TPR。すばやく うごく",
-          "emoji": "⚡"
+          "emoji": "👀"
         },
         {
           "en": "Hold up the Wing Stamp Book!",
@@ -14498,7 +14581,7 @@
           "en": "Spread your arms like wings and fly!",
           "ja": "うでを つばさの ように ひろげて とんで！",
           "action": "りょううでを ひろげて その ばで くるっと まわる",
-          "emoji": "🕊️"
+          "emoji": "🦅"
         },
         {
           "en": "Wave goodbye to Skye!",
@@ -14537,12 +14620,14 @@
           "en": "observation deck",
           "ja": "てんぼう デッキ",
           "emoji": "🔭",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "talk show",
           "ja": "トークショー",
-          "emoji": "🎙️"
+          "emoji": "🎙️",
+          "abstract": true
         },
         {
           "en": "microphone",
@@ -14552,7 +14637,8 @@
         {
           "en": "invitation",
           "ja": "しょうたいじょう",
-          "emoji": "✉️"
+          "emoji": "✉️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Would you mind helping us? Do you know where the check-in counter is? We're back! Our plane landed at the Airport of Wings, and today we're on the observation deck. Visibility is perfect, so we can see the white wing roof and the blue sea. It's time for the World 34 Travel Talk Show! Haru holds the microphone and tells the story of Flight 205. Riko talks about the City Museum, and Kiko shows her travel journal. Birimo shows everyone his Clock Tower keychain. Then I say, We learned so many polite words on this trip. Traveling is the best way to learn! Say it with me. Traveling is the best way to learn! Wonderful! Suddenly, Skye lands on the railing with a letter in her beak. Let's read the letter. \"Dear friends of the Airport of Wings, Congratulations on finishing your trip! You asked politely, solved problems calmly, and thanked everyone you met. Now, children from many places are going to meet at the Hall of Wisdom. They will share ideas and talk together about our world. We would love you to join us. Please come with your teacher. Your new friends are waiting!\" Where will the children meet? At the Hall of Wisdom. Who should come with the friends? Their teacher. Skye smiles and says, Congratulations! Here is your sixth stamp! Stamp! Then something amazing happens. The six stamps make a picture of a big building with a round roof. That's the Hall of Wisdom! Now, phonics. Let's review. Flight 205. Read it flight two oh five. Visibility. Visible means you can see it, so visibility means how far you can see. Recommend. One c and two m's. Memorize. Memory, drop the y, and add i, z, e. City. The t is soft. We loved the city of Brightwater! Goodbye, Skye! Thank you, Airport of Wings! See you at the Hall of Wisdom!",

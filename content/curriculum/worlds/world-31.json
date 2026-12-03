@@ -38,7 +38,7 @@
           "en": "Walk down the stone stairs.",
           "ja": "いしの かいだんを おりて。",
           "action": "1だんずつ ゆっくり おりる まねを する",
-          "emoji": "🪜"
+          "emoji": "⬇️"
         },
         {
           "en": "Swing like a pendulum.",
@@ -80,7 +80,8 @@
           "en": "corridor",
           "ja": "ろうか・回廊",
           "emoji": "🏛️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "clock",
@@ -95,7 +96,8 @@
         {
           "en": "pendulum",
           "ja": "ふりこ",
-          "emoji": "⏳"
+          "emoji": "⏳",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, The future is something that we create together. Then the clock door under the square opened. Today, we walk down some old stone stairs. Tick, tock. Tick, tock. At the bottom, there is a very long hallway. It is full of doors. Each door has a different picture on it. Then a tall grandfather clock walks toward us! His pendulum swings from side to side, and his face is round and kind. He bows and says, Welcome to the Corridor of Time! I'm Old Tock, the keeper of the corridor. Each door opens to a different time. Say it with me. Each door opens to a different time. Great! Old Tock gives us an old paper map. It's the Time Map! There are six empty holes on it, and they are shaped like gears. Let's read the note on the back of the map. \"The Time Map. This map belongs to brave travelers who want to learn about the past. Open the doors, listen to the people, and ask good questions. Find out how people lived, worked, and played long ago. When you finish each part of your journey, a golden gear will click into one of the six holes. When all six gears shine, the last door will open. Take your time, and enjoy every door. Old Tock, Keeper of the Corridor.\" How many holes are there on the map? Six. What happens when all six gears shine? The last door will open. Now, phonics. Today, we change a verb into a noun. These verbs end in t. Add i, o, n, and t, i, o, n says shun. Invent, invention. Protect, protection. Collect, collection. Connect, connection. This corridor is a connection between now and long ago. Next time, we will open the first door and walk on a very old road!",
@@ -558,7 +560,7 @@
           "en": "Walk with a walking stick.",
           "ja": "つえを ついて あるいて。",
           "action": "かたてで つえを つく まねを して あるく",
-          "emoji": "🦯"
+          "emoji": "🚶"
         },
         {
           "en": "Carry a big pack on your back.",
@@ -599,23 +601,26 @@
         {
           "en": "road",
           "ja": "みち",
-          "emoji": "🛤️",
+          "emoji": "🛣️",
           "core": true
         },
         {
           "en": "traveler",
           "ja": "たびびと",
-          "emoji": "🚶"
+          "emoji": "🚶",
+          "abstract": true
         },
         {
           "en": "walking stick",
           "ja": "つえ",
-          "emoji": "🦯"
+          "emoji": "🪵",
+          "abstract": true
         },
         {
           "en": "rest house",
           "ja": "やすみや・やど",
-          "emoji": "🏠"
+          "emoji": "🏠",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Each door opens to a different time. Today, Old Tock opens the first door. Creak! We step onto a dusty road between green hills. There are no cars and no trains. A man with a big pack on his back walks past us. He has a walking stick and straw sandals. Old Tock says, Long ago, there were no cars. People used to walk to faraway towns. Used to（むかしは ～した） means people did something many times in the past, but they don't do it now. Say it with me. People used to walk to faraway towns. Wonderful! Haru asks, How long did it take? Old Tock says, Sometimes it took many days. Next to the road, there is an old wooden sign. Let's read it. \"Welcome, travelers, to the Pine Tree Rest House. The next town is two days away on foot. Rest here, drink some tea, and dry your sandals by the fire. Long ago, travelers used to stop at rest houses like this one every night. They shared food and stories with strangers. Many of them carried only a small bag, a hat, and a walking stick. Please be careful on the mountain road. Safe travels!\" How far is the next town? Two days away on foot. What did travelers share? Food and stories. Is this a fact or an opinion? Walking is the best way to see the world. That's an opinion. Kiko thinks walking is slow. Riko thinks walking is fun because you can see flowers and birds. Both are OK! Now, phonics. Change the verb into a noun with a, t, i, o, n, and say ay-shun. Explore, exploration. Imagine, imagination. Inform, information. Prepare, preparation. A long trip needed lots of preparation! Next time, we will visit an old house with no phones!",
@@ -1115,7 +1120,8 @@
         {
           "en": "mail carrier",
           "ja": "ゆうびん やさん",
-          "emoji": "📮"
+          "emoji": "📮",
+          "abstract": true
         },
         {
           "en": "candle",
@@ -1567,7 +1573,7 @@
           "en": "Spin a wooden top.",
           "ja": "木の こまを まわして。",
           "action": "ひもを ひいて こまを まわす まねを する",
-          "emoji": "🪀"
+          "emoji": "🔄"
         },
         {
           "en": "Fly a paper kite.",
@@ -1579,7 +1585,7 @@
           "en": "Roll a marble across the floor.",
           "ja": "ビーだまを ゆかに ころがして。",
           "action": "しゃがんで ゆびで はじく",
-          "emoji": "🔮"
+          "emoji": "🔵"
         },
         {
           "en": "Hold the doll gently.",
@@ -1616,12 +1622,14 @@
         {
           "en": "wooden",
           "ja": "木の・木で できた",
-          "emoji": "🪵"
+          "emoji": "🪵",
+          "abstract": true
         },
         {
           "en": "spinning top",
           "ja": "こま",
-          "emoji": "🪀"
+          "emoji": "🔊",
+          "abstract": true
         },
         {
           "en": "kite",
@@ -2139,12 +2147,14 @@
           "en": "past",
           "ja": "むかし・かこ",
           "emoji": "📜",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "message",
           "ja": "メッセージ",
-          "emoji": "💬"
+          "emoji": "💬",
+          "abstract": true
         },
         {
           "en": "electric light",
@@ -2154,7 +2164,8 @@
         {
           "en": "compare",
           "ja": "くらべる",
-          "emoji": "⚖️"
+          "emoji": "⚖️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Children used to play with wooden toys. Today, we give a presentation for Old Tock. Our title is Then and Now. Haru talks about travel. People used to walk to faraway towns, but now they take trains and cars. Kiko talks about toys. Then Riko talks about letters. People used to write letters, but now they send messages. Say it with me. People used to write letters, but now they send messages. Wonderful! Birimo talks about light. People used to read by candlelight, but now we have electric lights. Old Tock listens, and his pendulum swings happily. Let's read our presentation poster. \"Then and Now. In the past, people used to walk to faraway towns. Now, we can take a fast train. In the past, people used to write letters and wait for a week. Now, we can send a message in one second. In the past, children used to play with wooden toys. Now, many children play video games. Life is faster and easier now. But people long ago spent more time outside, talked face to face, and fixed things instead of throwing them away. Both have good points!\" How fast can we send a message now? In one second. What did people long ago do well? They spent time outside, talked face to face, and fixed things. Old Tock claps his hands. Tick, tock, well done! Then the Time Map starts to glow. Click! The first golden gear clicks into the map! It shines like the morning sun. Now, phonics. Let's review our word families. Celebrate, celebration, with t, i, o, n. Invite, invitation, with a, t, i, o, n. Agree, agreement, with m, e, n, t. Recover, recovery, with y. Next time, we will open a heavy door to a huge old castle!",
@@ -2674,17 +2685,20 @@
         {
           "en": "stone wall",
           "ja": "いしがき",
-          "emoji": "🧱"
+          "emoji": "🧱",
+          "abstract": true
         },
         {
           "en": "tower",
           "ja": "やぐら・とう",
-          "emoji": "🗼"
+          "emoji": "🗼",
+          "abstract": true
         },
         {
           "en": "roof",
           "ja": "やね",
-          "emoji": "🏠"
+          "emoji": "🏠",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, People used to write letters, but now they send messages. Today, Old Tock opens a heavy iron door. Boom! We are standing in front of a huge castle. It has white walls, a tall tower, and a big stone gate. Birimo wants to climb the walls, but Old Tock says, No, no! Then he says, This castle was built about 400 years ago. Was built（たてられた） means somebody built it. We don't know all their names, but many people worked together. Say it with me. This castle was built about 400 years ago. Fantastic! Kiko asks, When was it built? Old Tock points to a sign by the gate. Let's read it. \"Welcome to the Castle on the Hill. This castle was built in 1600. Its stone walls were made by hundreds of workers, and they still stand today. In 1850, a big storm broke part of the roof, so the people of the town fixed it together. In 1868, the Meiji era began, and life in Japan changed quickly. In 1964, the castle opened as a museum. Please walk slowly on the old wooden floors.\" When was the castle built? In 1600. What happened in 1850? A big storm broke part of the roof. Who fixed it? The people of the town. Is this a fact or an opinion? This castle is the most beautiful building in the world. That's an opinion! Now, phonics. We read years in two pairs. Sixteen hundred, 1600. Eighteen sixty-eight, 1868. Nineteen sixty-four, 1964. That year, the Tokyo Olympics were held. Eighteen fifty, 1850. Let's say them again, slowly. Sixteen hundred. Eighteen sixty-eight. Nineteen sixty-four. Eighteen fifty. Next time, we will visit a room full of great inventions!",
@@ -3144,7 +3158,7 @@
           "en": "Count to twelve.",
           "ja": "12まで かぞえて。",
           "action": "ゆびを おりながら 12まで かぞえる",
-          "emoji": "⏱️"
+          "emoji": "🧮"
         }
       ],
       "phonics": {
@@ -3174,7 +3188,8 @@
           "en": "inventor",
           "ja": "はつめいか",
           "emoji": "🧑‍🔬",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "light bulb",
@@ -3677,7 +3692,8 @@
           "en": "shipwreck",
           "ja": "ちんぼつせん",
           "emoji": "🚢",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "diver",
@@ -3692,7 +3708,8 @@
         {
           "en": "sailor",
           "ja": "ふなのり",
-          "emoji": "⚓"
+          "emoji": "⚓",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, The light bulb was improved by many inventors. Today, Old Tock opens a blue door. Splash! We hear waves, and the room smells like the sea. In the middle of the room, there is a big wooden ship. It's old and broken, and part of it is missing. Old Tock says, This old ship was found under the sea. Say it with me. This old ship was found under the sea. Well done! Kiko asks, Who found it? Old Tock says, It was found by divers. They swam deep, deep down to the bottom of the sea. Next to the ship, there is a timeline. Let's read it. \"The Story of the Silver Wave. The Silver Wave carried tea and plates across the sea in the 1800s. One night, a terrible storm came, and the ship sank. Luckily, all the sailors swam to a small island. In the 1960s, divers looked for the ship, but they couldn't find it. Finally, in the 1990s, it was found by a team of young divers. In the 2000s, the ship was cleaned and brought to this room.\" What did the ship carry? Tea and plates. When was it found? In the 1990s. Were the sailors safe? Yes. They swam to a small island. Haru looks into a glass box. Plates and an old compass were found inside the ship! Now, phonics. We read groups of ten years like this. The nineteen nineties, the 1990s. The nineteen sixties, the 1960s. For a whole century, we say the eighteen hundreds, the 1800s. The two thousands, the 2000s. Don't forget the s at the end! Next time, we will look at clay pots that are about 5,000 years old!",
@@ -4155,13 +4172,13 @@
           "en": "Roll the clay into a long rope.",
           "ja": "ねんどを ころがして ながい ひもに して。",
           "action": "りょうてで ねんどを ころがす まねを する",
-          "emoji": "🟤"
+          "emoji": "👐"
         },
         {
           "en": "Press a pattern with a stick.",
           "ja": "ぼうで もようを つけて。",
           "action": "ゆびで ぼうを おしつける まねを する",
-          "emoji": "🥢"
+          "emoji": "👇"
         },
         {
           "en": "Put the pieces together like a puzzle.",
@@ -4208,12 +4225,14 @@
         {
           "en": "clay",
           "ja": "ねんど",
-          "emoji": "🟤"
+          "emoji": "🟤",
+          "abstract": true
         },
         {
           "en": "pattern",
           "ja": "もよう",
-          "emoji": "〰️"
+          "emoji": "〰️",
+          "abstract": true
         },
         {
           "en": "piece",
@@ -4715,7 +4734,8 @@
           "en": "guide",
           "ja": "ガイド・あんないする 人",
           "emoji": "🧑‍🏫",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "museum",
@@ -4725,12 +4745,14 @@
         {
           "en": "visitor",
           "ja": "おきゃくさん・らいかんしゃ",
-          "emoji": "🧑‍🤝‍🧑"
+          "emoji": "🧑‍🤝‍🧑",
+          "abstract": true
         },
         {
           "en": "history",
           "ja": "れきし",
-          "emoji": "📜"
+          "emoji": "📜",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, This pot was made by people long ago. Today is a special day. Old Tock opens a door with a big golden sign. It says History Museum. Old Tock says, Today, you are the guides! Many visitors are coming. Each friend stands next to one thing. Haru talks about the castle model. Kiko talks about the old light bulbs. Birimo talks about a piece of the Silver Wave. Riko stands next to a black clay pot. She says, Welcome to the History Museum. Please follow me. This was used for cooking about 5,000 years ago. Say it with me. This was used for cooking about 5,000 years ago. Perfect! A little girl raises her hand. How do you know? Riko reads the guide card. Let's read it, too. \"Cooking Pot. This pot was found near a river in the 20th century. People long ago used it for cooking soup with fish, nuts, and wild plants. You can still see black marks from the fire on the bottom. Families sat around the fire and shared their food. Our kitchens are very different now, but people still love warm soup and eating together.\" Where was the pot found? Near a river. What do the black marks show? The pot was used over a fire. Is this a fact or an opinion? People still love warm soup. It's an opinion, but I love it! Then Old Tock chimes. Bong, bong! Click! The second golden gear clicks into the Time Map! Now, phonics. Let's review. Eighteen sixty-eight, 1868. The nineteen nineties, the 1990s. The twentieth century, the 20th century. Educate, education, with t, i, o, n. Entertain, entertainment, with m, e, n, t. A museum gives us education and entertainment! Next time, we will open the Biography Door.",
@@ -5229,17 +5251,19 @@
           "en": "biography",
           "ja": "でんき（ひとの 一生の おはなし）",
           "emoji": "📘",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "village",
           "ja": "むら",
-          "emoji": "🏡"
+          "emoji": "🏘️"
         },
         {
           "en": "astronomer",
           "ja": "てんもんがくしゃ",
-          "emoji": "🔭"
+          "emoji": "🔭",
+          "abstract": true
         },
         {
           "en": "sheep",
@@ -5715,7 +5739,8 @@
         {
           "en": "lens",
           "ja": "レンズ",
-          "emoji": "🔍"
+          "emoji": "🔍",
+          "abstract": true
         },
         {
           "en": "glasses",
@@ -5725,7 +5750,8 @@
         {
           "en": "roof",
           "ja": "やね",
-          "emoji": "🏠"
+          "emoji": "🏠",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, She was born in a small village. Today, Old Tock turns the next page of the giant picture book. Tick, tock! The page shows a girl on a roof at night. Birimo says, Is that Stella? She's bigger now! Old Tock nods. Yes. Here, she is ten years old. Riko reads the words at the top of the page. When she was ten, she loved looking at stars. Say it with me. When she was ten, she loved looking at stars. Excellent! Haru asks, What is she holding? It looks like a tube. Old Tock says, It's a telescope. She made it herself! Let's read the page. \"When Stella was ten, she loved looking at stars more than anything. She wanted to see them up close, but telescopes were very expensive. One day, she found a library book with instructions for making a telescope. She asked her grandma for her old glasses. Stella took out the lenses and put them in a paper tube. It took her three weeks. That night, she climbed onto the roof and looked at the moon. It was beautiful!\" What did Stella use to make her telescope? Old glasses lenses and a paper tube. How long did it take? Three weeks. Is this a fact or an opinion? It was beautiful. It's an opinion. Kiko says, When I was five, I loved drawing animals. Birimo says, When I was little, I loved eating clocks! Old Tock laughs, Please don't eat me! Now, phonics. Struct means build. Here, it means building knowledge in someone's head. Instruct. It's a verb. Teachers instruct students. Instruction. It's a noun. Follow each instruction carefully. Instructor. It's a person. A swimming instructor teaches you how to swim. Same family, different jobs! Next time, let's see what Stella did when she grew up.",
@@ -6191,12 +6217,14 @@
           "en": "observatory",
           "ja": "てんもんだい",
           "emoji": "🏛️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "borrow",
           "ja": "かりる",
-          "emoji": "🤲"
+          "emoji": "🤲",
+          "abstract": true
         },
         {
           "en": "candlelight",
@@ -6665,7 +6693,7 @@
           "en": "Blow the clouds away.",
           "ja": "くもを ふーっと ふきとばして。",
           "action": "ほっぺを ふくらませて ながく いきを ふく",
-          "emoji": "☁️"
+          "emoji": "🌬️"
         }
       ],
       "phonics": {
@@ -6688,17 +6716,20 @@
           "en": "challenge",
           "ja": "むずかしい こと・ちょうせん",
           "emoji": "🧗",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "give up",
           "ja": "あきらめる",
-          "emoji": "🏳️"
+          "emoji": "🏳️",
+          "abstract": true
         },
         {
           "en": "brave",
           "ja": "ゆうきの ある",
-          "emoji": "🦁"
+          "emoji": "🦁",
+          "abstract": true
         },
         {
           "en": "piece",
@@ -7196,17 +7227,20 @@
         {
           "en": "famous",
           "ja": "ゆうめいな",
-          "emoji": "🌟"
+          "emoji": "🌟",
+          "abstract": true
         },
         {
           "en": "free",
           "ja": "むりょうの",
-          "emoji": "🆓"
+          "emoji": "🆓",
+          "abstract": true
         },
         {
           "en": "sentence",
           "ja": "文",
-          "emoji": "✏️"
+          "emoji": "✏️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Many people said no, but she never gave up. Today, Old Tock turns to the last page of the picture book. The page is shining! It shows a bright comet with a long, silver tail. Old Tock says, In nineteen thirty-one, Stella found a new comet. People named it Moss's Comet. Later, she opened a free star school for children. Then he says, Now it's your turn. Can you tell Stella's whole life in five sentences? Riko starts with three sentences. She was born in a small village. She became a scientist. She is famous for finding a comet. Say it with me. She was born in a small village. She became a scientist. She is famous for finding a comet. Fantastic! Kiko writes all five sentences on a card. Let's read Kiko's card. \"Stella Moss was born in 1890 in a small village near the mountains. When she was ten, she made a telescope from old glasses lenses. She studied hard with library books and became an astronomer in 1920. In 1931, she discovered a comet, and people named it Moss's Comet. Later, she opened a free star school, so poor children could look at the stars, too.\" Why did Stella open a free star school? So poor children could look at the stars, too. What did people name her comet? Moss's Comet. Birimo says, I'm playing Stella! Welcome to my star school! Suddenly, there is a soft click. Look at the Time Map! The third golden gear is shining! Tick, tock! Old Tock says, Three gears! Well done! Now, phonics. Let's review. Construction. Struct means build. Structure. That's something that is built. Nineteen sixty-four. We read years in two pairs. Observation. Observe, observation. Stella's notebook was full of observations. Great job, everyone! Next time, a little mouse is waiting for us.",
@@ -7656,7 +7690,7 @@
           "en": "Bow to Professor Nib.",
           "ja": "ニブ先生に おじぎして。",
           "action": "ていねいに おじぎ する",
-          "emoji": "🐭"
+          "emoji": "🙇"
         },
         {
           "en": "Walk across the stone bridge.",
@@ -7692,7 +7726,8 @@
           "en": "timeline",
           "ja": "ねんぴょう",
           "emoji": "📅",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "scroll",
@@ -7707,7 +7742,8 @@
         {
           "en": "market",
           "ja": "いちば",
-          "emoji": "🧺"
+          "emoji": "🧺",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, She was born in a small village. She became a scientist. She is famous for finding a comet. Today, we walk past many doors. Tick, tock. Suddenly, something small runs across the floor. It's a little mouse with tiny round glasses and a long scroll! Old Tock says, Meet Professor Nib. He's a historian. He takes care of all the timelines in the corridor. Professor Nib bows and opens his scroll. It's the timeline of an old town called Willow Hill. Professor Nib says, A timeline shows things in order. When you explain it, use First, Then, After that, and Finally. He points to the first two pictures. First, the bridge was built in 1900. Then, the station opened in 1920. Say it with me. First, the bridge was built in 1900. Then, the station opened in 1920. Super! Let's read the timeline. \"Willow Hill Timeline. In 1900, a stone bridge was built over the river. In 1920, the station opened, and the first train arrived. In 1950, a market was built in the town square. In 1985, the new park opened with a big pond. Today, about two thousand people live in Willow Hill. Many visitors come to see the old bridge in spring.\" When was the market built? In nineteen fifty. What do visitors come to see? The old bridge. Riko says, I think the bridge is the most beautiful place in town. Is this a fact or an opinion? It's an opinion. Professor Nib twitches his nose and says, Very good! Now, phonics. Ian means a person who does something. History, historian. A historian studies history. Music, musician. A musician plays music. Library, librarian. A librarian works in a library. Magic, magician. A magician does magic tricks. Professor Nib is a historian, not a magician! Next time, we go to the Time Theater. Don't be late!",
@@ -8154,7 +8190,7 @@
           "en": "Tiptoe to your seat.",
           "ja": "つまさきで せきまで あるいて。",
           "action": "つまさき だちで そーっと あるく",
-          "emoji": "🩰"
+          "emoji": "🦶"
         },
         {
           "en": "Whisper, Sorry we're late.",
@@ -8166,7 +8202,7 @@
           "en": "Clap quietly for the pianist.",
           "ja": "ピアニストに しずかに はくしゅ して。",
           "action": "おとを たてずに ゆびさきで はくしゅ する",
-          "emoji": "🎹"
+          "emoji": "👏"
         }
       ],
       "phonics": {
@@ -8190,22 +8226,26 @@
           "en": "usher",
           "ja": "あんないの ひと（げきじょうの）",
           "emoji": "🎟️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "late",
           "ja": "おくれて",
-          "emoji": "⏰"
+          "emoji": "⏰",
+          "abstract": true
         },
         {
           "en": "program",
           "ja": "プログラム",
-          "emoji": "📋"
+          "emoji": "📋",
+          "abstract": true
         },
         {
           "en": "curtain",
           "ja": "まく・カーテン",
-          "emoji": "🎭"
+          "emoji": "🎭",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, First, the bridge was built in 1900. Then, the station opened in 1920. Today, Old Tock has tickets for the Time Theater. The show starts at three o'clock. But on the way, Birimo stops at every clock on the wall. Look at this one! And this one! Old Tock's pendulum swings faster and faster. Hurry, everyone! We run to the theater door, but it's very quiet inside. An usher whispers, The show began ten minutes ago. Haru sighs. When we arrived, the show had already started. Say it with me. When we arrived, the show had already started. Well done! We arrived in the past. The show started even earlier, so we say, had already started. The usher smiles and says, Don't worry. Come in quietly. The lights had already gone down, so we tiptoe to our seats. Let's read the program. \"Welcome to the Time Theater! Today's show is called A Hundred Years of Music. First, a pianist plays songs from the 1920s. Next, an artist paints a picture while you listen. After that, a cyclist rides an old bicycle across the stage. Please do not use phones during the show. The show lasts one hour. Enjoy the music of the past!\" Who paints a picture during the show? An artist. How long is the show? One hour. After the show, Birimo says, Sorry, everyone. It was my fault. Riko says, That's OK. Next time, let's leave earlier. Old Tock laughs, Tick, tock! A clock should never be late! Now, phonics. Ist means a person who does something. Science, scientist. Stella Moss was a scientist. Art, artist. Piano, pianist. Cycle, cyclist. A cyclist rides a bicycle. Next time, let's visit the railway room, and let's be on time!",
@@ -8705,12 +8745,14 @@
         {
           "en": "passenger",
           "ja": "じょうきゃく",
-          "emoji": "🧳"
+          "emoji": "🧳",
+          "abstract": true
         },
         {
           "en": "journey",
           "ja": "たび",
-          "emoji": "🗺️"
+          "emoji": "🗺️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, When we arrived, the show had already started. Today, we're on time! Old Tock opens a door, and we hear a loud whistle. Choo, choo! It's the railway room. A small steam train runs around a model of two towns and some tall mountains. Professor Nib is sitting on the roof of the train! He waves his tail and says, Long ago, it took a very long time to travel between these two towns. People walked over the mountains. Before the train was built, the trip took ten days. Say it with me. Before the train was built, the trip took ten days. Excellent! Kiko asks, And after the railway opened? Professor Nib says, After the railway opened, the trip took only one day. Haru says, Wow, that's a big change! Let's read the museum card. \"Japan's first railway opened in 1872. It ran between Shimbashi in Tokyo and Yokohama. Before the railway, most people walked, and some people rode horses. After the railway opened, travel between the two cities became much faster. At first, some people were surprised by the noisy, smoky steam train. But soon, many people loved riding it. Today, trains carry a huge number of people every day.\" When did Japan's first railway open? In eighteen seventy-two. How did most people travel before the railway? They walked. Haru says, I think trains are the best invention ever. Is this a fact or an opinion? It's an opinion. Birimo says, I'm playing the steam train! Choo, choo! Now, phonics. Ian means a person who does something. Comedy, comedian. A comedian makes people laugh, just like Birimo. Electric, electrician. An electrician fixes lights and wires. Mathematics, mathematician. Guard, guardian. A guardian takes care of someone. Old Tock is the guardian of the corridor. Next time, let's imagine a world with no electricity.",
@@ -9195,7 +9237,8 @@
           "en": "electricity",
           "ja": "でんき",
           "emoji": "⚡",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "candle",
@@ -9205,7 +9248,8 @@
         {
           "en": "imagine",
           "ja": "そうぞう する",
-          "emoji": "💭"
+          "emoji": "💭",
+          "abstract": true
         },
         {
           "en": "fire",
@@ -9714,7 +9758,8 @@
         {
           "en": "Olympics",
           "ja": "オリンピック",
-          "emoji": "🏅"
+          "emoji": "🏅",
+          "abstract": true
         },
         {
           "en": "fireworks",
@@ -10217,17 +10262,20 @@
         {
           "en": "Nobel Prize",
           "ja": "ノーベルしょう",
-          "emoji": "🏅"
+          "emoji": "🏅",
+          "abstract": true
         },
         {
           "en": "flight",
           "ja": "ひこう・とぶ こと",
-          "emoji": "✈️"
+          "emoji": "✈️",
+          "abstract": true
         },
         {
           "en": "idea",
           "ja": "アイデア・かんがえ",
-          "emoji": "💡"
+          "emoji": "💡",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Our town had a big festival in 1950. Tick, tock! Four golden gears are shining on our Time Map. Old Tock opens a tall door with a gold handle. Inside is a long hall with big paintings. This is the Hall of Great People. Old Tock taps his glass face, and the paintings begin to talk! A woman in a lab coat waves. A girl and her teacher smile. Two brothers stand next to a small airplane. Old Tock says, Some people changed the world with ideas. Say it with me. Some people changed the world with ideas. Excellent! Riko asks, Who is this? Old Tock says, This is Marie Curie. She was a scientist. Haru asks, What did they do? Old Tock says, They made the first airplane flight in 1903. Let's read the card under the paintings. \"Welcome to the Hall of Great People. Marie Curie was born in Poland in 1867. She was a scientist, and she was the first woman to win a Nobel Prize. She won two! Helen Keller could not see or hear from a young age. Her teacher, Anne Sullivan, helped her learn words. Later, Helen wrote books and helped many people. In 1903, the Wright brothers flew the first airplane for about twelve seconds. Their ideas changed the world.\" Who helped Helen Keller learn words? Anne Sullivan did. How long was the first airplane flight? About twelve seconds. Birimo says, Twelve seconds is short, but it was a big start! Now, phonics. Today's root is port. Port means carry. Import. Im means in, so import means carry things into a country. Export. Ex means out, so export means carry things out of a country. Portable. Able means can, so a portable radio can be carried anywhere. Next time, we talk about people we admire.",
@@ -10687,13 +10735,13 @@
           "en": "Hold up your respect card.",
           "ja": "そんけいカードを かかげて。",
           "action": "カードを 上に かかげる まね",
-          "emoji": "🪪"
+          "emoji": "📇"
         },
         {
           "en": "Support your friend with a high five.",
           "ja": "ハイタッチで ともだちを おうえんして。",
           "action": "となりの ひとと ハイタッチ する",
-          "emoji": "🙌"
+          "emoji": "✋"
         }
       ],
       "phonics": {
@@ -10716,22 +10764,26 @@
           "en": "respect",
           "ja": "そんけいする",
           "emoji": "🙇",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "patient",
           "ja": "がまんづよい・しんぼうづよい",
-          "emoji": "🧘"
+          "emoji": "🧘",
+          "abstract": true
         },
         {
           "en": "brave",
           "ja": "ゆうきの ある",
-          "emoji": "🦁"
+          "emoji": "🦁",
+          "abstract": true
         },
         {
           "en": "free",
           "ja": "むりょうの・ただの",
-          "emoji": "🆓"
+          "emoji": "🆓",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Some people changed the world with ideas. Today, we are still in the Hall of Great People. Old Tock taps his glass face. Tick, tock! He asks, Which great person do you respect, and why? Riko opens the picture book from the Biography Door. She points to Stella Moss, the astronomer who started a free star school. Riko says, I respect her because she helped many children. Say it with me. I respect her because she helped many children. Wonderful! Kiko says, I respect Helen Keller because she never gave up. Old Tock asks Haru, Why do you respect Anne Sullivan? Haru says, Because she was brave and patient. Let's read our respect cards. \"Our Respect Cards. Riko: I respect Stella Moss because she helped many children. She opened a free star school, so any child could learn about the sky. Kiko: I respect Helen Keller because she never gave up. She learned words, wrote books, and helped many people. Haru: I respect Anne Sullivan because she was a patient teacher. Birimo: I respect Marie Curie because she was the first woman to win a Nobel Prize. And she won two!\" Why does Riko respect Stella Moss? Because she opened a free star school for children. Is this a fact or an opinion? Anne Sullivan was a patient teacher. It's an opinion. Is this a fact or an opinion? Marie Curie won two Nobel Prizes. It's a fact! Now, phonics. Today's root is port again. Port means carry. Report. Re means back, so when you report, you carry news back to people. Reporter. A reporter is a person who reports the news. Support. Sup means under. When you support a friend, you help carry them from underneath. Next time, we talk about heroes in our own lives.",
@@ -11227,7 +11279,8 @@
         {
           "en": "bike shop",
           "ja": "じてんしゃや",
-          "emoji": "🚲"
+          "emoji": "🚲",
+          "abstract": true
         },
         {
           "en": "family",
@@ -11720,17 +11773,20 @@
           "en": "interview",
           "ja": "インタビュー",
           "emoji": "🎙️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "question",
           "ja": "しつもん",
-          "emoji": "❓"
+          "emoji": "❓",
+          "abstract": true
         },
         {
           "en": "answer",
           "ja": "こたえ",
-          "emoji": "💬"
+          "emoji": "💬",
+          "abstract": true
         },
         {
           "en": "notebook",
@@ -12181,7 +12237,7 @@
           "en": "Walk up to the stage.",
           "ja": "ステージに あがって。",
           "action": "その ばで かいだんを あがる まね",
-          "emoji": "🎭"
+          "emoji": "🚶"
         },
         {
           "en": "Take a deep breath.",
@@ -12232,7 +12288,8 @@
           "en": "presentation",
           "ja": "はっぴょう",
           "emoji": "📊",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "audience",
@@ -12242,12 +12299,14 @@
         {
           "en": "stage",
           "ja": "ステージ・ぶたい",
-          "emoji": "🎤"
+          "emoji": "🎤",
+          "abstract": true
         },
         {
           "en": "speech",
           "ja": "スピーチ",
-          "emoji": "🗣️"
+          "emoji": "🗣️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, When did you see your first comet? Why did you love the stars? Today is Hero Presentation Day! Old Tock sets up a little stage in the Hall of Great People. Riko goes first. She takes a deep breath and says, I'd like to talk about my hero. Say it with me. I'd like to talk about my hero. Great! Riko's hero is Marie Curie. Let's read Riko's presentation. \"I'd like to talk about my hero, Marie Curie. She was born in Poland in 1867. She was a scientist who worked very hard all her life. She was the first woman to win a Nobel Prize, and she won two! I respect her for two reasons. First, she never stopped learning. Second, she showed the world that women can be great scientists. When I grow up, I want to study science, too. Thank you for listening.\" Where was Marie Curie born? In Poland. How many Nobel Prizes did she win? Two! Next, Kiko says, I'd like to talk about my grandma. Haru talks about his grandpa and his bike shop. Then Birimo stands on a chair and says, I'd like to talk about Old Tock! There are two reasons. First, he is kind. Second, he always shows us the way. Old Tock's glass face turns a little pink. Everyone claps and says, That was a great presentation! Suddenly, the Time Map glows. Click! The fifth golden gear drops into its hole. Only one hole is left! Now, phonics. Let's review. Export. Port means carry, so export means carry things out. Musician. Ian means a person, so a musician plays music. Artist. Ist means a person, so an artist makes art. Construct. Struct means build. The 1800s. We say the eighteen hundreds. Next time, we read a short biography together.",
@@ -12752,22 +12811,26 @@
           "en": "biography",
           "ja": "でんき",
           "emoji": "📖",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "challenge",
           "ja": "こんなん・ちょうせん",
-          "emoji": "🧗"
+          "emoji": "🧗",
+          "abstract": true
         },
         {
           "en": "dream",
           "ja": "ゆめ",
-          "emoji": "🌠"
+          "emoji": "🌠",
+          "abstract": true
         },
         {
           "en": "main idea",
           "ja": "いちばん いいたい こと",
-          "emoji": "🎯"
+          "emoji": "🎯",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, I'd like to talk about my hero. Today, Professor Nib takes us to his little library at the end of the corridor. He pulls out a thin blue book and says, Squeak! This is a short biography of Stella Moss. Remember, her story is made up, but it is like the lives of many real scientists. Then he says, Read the biography. What was her biggest challenge? Say it with me. Read the biography. What was her biggest challenge? Very good! A biography is the story of a person's life. Let's read it together. \"Stella Moss: A Life Among the Stars. Stella Moss was born in 1890 in a small village near the mountains. When she was ten, she loved looking at the stars. She made a telescope from old glasses lenses. Her family was poor, so she could not buy many books. Instead, she studied hard with books from the library. In 1920, she became an astronomer. Her life was not easy. Many people said girls could not be scientists, and her first telescope broke. Still, she never gave up. In 1931, she discovered a comet, and people called it Moss's Comet. Later, she opened a free star school for children. Today, many children look up at the night sky and dream, just like Stella did.\" What was her biggest challenge? Many people said girls couldn't be scientists. What is the main idea? She never gave up on her dream. Is this a fact or an opinion? Stella opened a free star school. In the story, it's a fact. Now, phonics. Let's review. Discovery. Discover plus y makes a noun. Stella's discovery was a comet. The 19th century. That's the eighteen hundreds. Instruction. Struct means build, so instructions help you build step by step. Novelist. Ist means a person, so a novelist writes novels. Report. Port means carry. Next time, it's the History Quiz Show!",
@@ -13264,22 +13327,26 @@
           "en": "quiz show",
           "ja": "クイズばんぐみ",
           "emoji": "🎬",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "buzzer",
           "ja": "はやおし ボタン",
-          "emoji": "🔔"
+          "emoji": "🔔",
+          "abstract": true
         },
         {
           "en": "score",
           "ja": "とくてん",
-          "emoji": "💯"
+          "emoji": "💯",
+          "abstract": true
         },
         {
           "en": "tie",
           "ja": "ひきわけ・どうてん",
-          "emoji": "🤝"
+          "emoji": "🤝",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Read the biography. What was her biggest challenge? Today, Old Tock opens a door with bright lights around it. It's the quiz hall! There are two tables with big red buttons. Old Tock is the quiz host, and Professor Nib keeps the score. Team Sun is Haru and Riko. Team Moon is Kiko and Birimo. Old Tock rings a bell. Ding! Here is the first question. When was the first airplane flight? Say it with me. When was the first airplane flight? Super! Haru presses the button. Buzz! He says, It was in 1903. Old Tock says, That's right! Let's read the quiz cards. \"History Quiz Cards. Question one: When was the first airplane flight? Answer: In 1903. The Wright brothers flew for about twelve seconds. Question two: Who invented the telephone? Answer: Alexander Graham Bell, in 1876. Question three: When did Japan's first railway open? Answer: In 1872, between Shimbashi and Yokohama. Question four: When did people first walk on the moon? Answer: In 1969. Bonus question: When were the first Tokyo Olympics held? Answer: In 1964.\" How long did the first flight last? About twelve seconds. Which came first, the telephone or the airplane? The telephone came first. It was invented in eighteen seventy-six. Kiko answers the telephone question, Riko answers the moon question, and Birimo answers the bonus question. At the end, both teams have the same score. It's a tie! Professor Nib says, Everyone wins today, because everyone learned something new. Now, phonics. Let's review. Invention. Invent becomes a noun. Say the end softly, shun. 1903. We say nineteen oh three. Structure. Struct means build, so a structure is something that is built. Historian. Ian means a person, so a historian studies history, like Professor Nib. Airport. Port means harbor, so an airport is a harbor for airplanes. Next time, we write our own hero reports.",
@@ -13741,7 +13808,7 @@
           "en": "Count your words on your fingers.",
           "ja": "ゆびで ことばの かずを かぞえて。",
           "action": "ゆびを おりながら かぞえる",
-          "emoji": "🔢"
+          "emoji": "🧮"
         },
         {
           "en": "Swap reports with a friend.",
@@ -13780,17 +13847,20 @@
           "en": "report",
           "ja": "レポート・しょうかいぶん",
           "emoji": "📝",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "example",
           "ja": "れい",
-          "emoji": "📌"
+          "emoji": "📌",
+          "abstract": true
         },
         {
           "en": "neighbor",
           "ja": "きんじょの ひと",
-          "emoji": "🏘️"
+          "emoji": "🏘️",
+          "abstract": true
         },
         {
           "en": "soup",
@@ -14294,17 +14364,20 @@
           "en": "goodbye walk",
           "ja": "さよなら さんぽ",
           "emoji": "👋",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "memory",
           "ja": "おもいで",
-          "emoji": "💭"
+          "emoji": "💭",
+          "abstract": true
         },
         {
           "en": "favorite",
           "ja": "いちばん すきな",
-          "emoji": "⭐"
+          "emoji": "⭐",
+          "abstract": true
         },
         {
           "en": "map",
@@ -14756,7 +14829,7 @@
           "en": "Look! Stop! Come here! Go!",
           "ja": "見て！ とまって！ こっちに きて！ いって！",
           "action": "さいごの スピード TPR。すばやく うごく",
-          "emoji": "⚡"
+          "emoji": "👀"
         },
         {
           "en": "Hold up your Time Map.",
@@ -14807,12 +14880,14 @@
           "en": "festival",
           "ja": "おまつり・フェスティバル",
           "emoji": "🎉",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "history",
           "ja": "れきし",
-          "emoji": "📜"
+          "emoji": "📜",
+          "abstract": true
         },
         {
           "en": "sunlight",
