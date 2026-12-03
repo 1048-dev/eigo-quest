@@ -326,3 +326,28 @@
 
 ### のこり
 - P3・P4 の 絵文字の みなおしは L1〜1200 ぜんぶ おわった。
+
+## 絵文字の 確認を check:all に（2026-12-04）
+
+### やった こと
+- あたらしい `npm run check:emoji`（`scripts/emoji-check.ts`・中みは `scripts/lib/emojiCheck.ts`）を つくり、`npm run check:all` の「emoji」ステップに した（data の つぎ）。BRIEF の 4つの きまりを L1〜1200 ぜんぶに かける:
+  1. Unicode 14+・国旗の 絵文字が ない … レッスンの データ・できあがった 先生の 授業（ふつう と「きいてから」の 2とおり）・まとめ動画・出題された 問題・としょかん・力だめし・git に ある src／content／prisma／public／worksheets の ファイルの 文字（行ばんごうつき）。
+  2. おなじ 絵が ない … レッスンの「絵で えらぶ」ことば・うごき、出題された 絵を えらぶ 問題（listen_choose）と うごきを えらぶ 問題（tpr_reflex）の 選択肢。
+  3. ただの 文字（"11"・❝ など）が ない … emoji と いう なまえの ところ ぜんぶ・絵を えらぶ 問題の 選択肢。
+  4. 絵に できない ことば（abstract）が 絵を えらぶ 問題に 出ない … 正解だけで なく、まちがいの 選択肢の 絵も「絵に できる ことばの 絵」で ある ことを みる。
+  - check:data の emoji セクション（EMOJI_REVIEWED_THROUGH まで・ことばと うごきの データ）より ひろい。出題は レッスンの ながれ（seed 6 つ）と テスト 2,719（seed 5 つ・アリーナは 3 モード）で 25 万問・絵を えらぶ 問題 3.5 万問。1分半ぐらい。
+- さいしょに うごかすと 1,364 こ 見つかったので なおした:
+  - うごきを えらぶ 問題（tpr_reflex）の 選択肢に おなじ 絵が ならぶ（1,355 こ。L18「😋 😋 🍌 🍎」・L29「🤝 🤝」・L10／12「🔟 🔟」・👋／🙇／👀 が おおい）。1・2年は 絵で えらぶので こまる。
+    なおしかた（もとから）: `questions.ts` の まちがいの 選択肢えらびに「キーが ちがう ものだけ」を たし、tpr_reflex は 絵文字が 正解とも おたがいとも ちがう うごきだけを えらぶ（絵文字で ない うごきは まぜない）。
+    `distractors()` は いつも プールを ぜんぶ シャッフルするので、おなじ 絵が なかった 問題は 乱数も 出題も まえと おなじ（オフライン採点は おなじ seed で 作りなおすので だいじょうぶ）。
+  - L1134 先生の スライド「quotation marks」の ❝（絵文字で ない）→ 💬。先生の スライドの 絵文字も「絵文字で ある こと」を `lessonEmojiProblems` で みる ように した。
+  - としょかんの おはなし s5-05「When the Bubble Lights Went Out」の 🫧 → 🌊（しんかいの まち。ワールド 36〜40 と おなじ おきかえ）・s5-10「I Know How You Feel」の 🫶 → 🤝。`library:index` で index.json も 作りなおした。
+- 声: 英語の セリフは かえて いない（スライドと おはなしの アイコンの 絵文字だけ）。tts:generate は いらない。
+
+### 再発ふせぎ
+- check:all の「emoji」ステップ（問題が 1つでも あれば FAIL）。
+- `tests/emoji-check.test.ts`: きまりが ほんとうに 見つける こと（🫧・🫶・🇺🇸・❝・"11"・おなじ 絵・絵に できない ことばの 絵・おなじ 絵の うごき）、L10／12／18／29／100 の うごきの 問題が ぜんぶ ちがう 絵、ファイルに 14+ が ない、L1〜1200 の データ・先生・まとめ・としょかん・力だめしが 0、いくつかの レッスンの 出題が 0。
+- vitest で ワーカーが とまらない ように ループの とちゅうで イベントループに もどす（さいしょ「Timeout calling onTaskUpdate」が 出た）。security-p4 の きまり（-check.ts は installDeadline・spawnSync は timeout つき）にも あわせた。
+
+### けっか
+- tsc・curriculum:check・workbooks:check・library:check・vitest（110 ファイル 2,996 件）・check:data（問題 0。ゲート 7,200 の いちばん低い点 100）・check:all --only emoji（PASS・問題 0）・next build: PASS。

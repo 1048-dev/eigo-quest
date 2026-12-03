@@ -70,7 +70,7 @@ export function lessonEmojiProblems(lesson: LessonDef): string[] {
   for (const t of lesson.tpr) check(`うごき「${t.en}」`, t.emoji);
   for (const [i, s] of (lesson.teacher?.segments ?? []).entries()) {
     const e = s.slide?.emoji;
-    if (e && (isNewEmoji(e) || hasFlagEmoji(e))) at(`先生の スライド ${i + 1}: つかえない 絵文字「${e}」`);
+    if (e && (isNewEmoji(e) || hasFlagEmoji(e) || !isPictureEmoji(e))) at(`先生の スライド ${i + 1}: つかえない 絵文字「${e}」`);
   }
   // 絵で えらぶ ことば（abstract で ない）は 1つの レッスンで ぜんぶ ちがう 絵
   const pics = new Map<string, string>();

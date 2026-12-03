@@ -7,7 +7,7 @@
  *   npm run check:all -- --list                   # ステップの 一覧
  *   npm run check:all -- --strict                 # SKIP（まだ ない ステップ）も 失敗に する
  *
- * じゅんばん: english:lint（ぜんぶ）→ tsc → vitest → next build → データの 確認（Phase 2）→ 画面の 描画（Phase 3）
+ * じゅんばん: english:lint（ぜんぶ）→ tsc → vitest → next build → データの 確認（Phase 2）→ 絵文字（run19）→ 画面の 描画（Phase 3）
  *   → DB 停止の スモーク → 本物の DB（ポート 5544）で E2E（Phase 4）→ アクセシビリティ（axe）→ 内部リンク → JS の 大きさの 予算
  * 各ステップに 時間制限が あり、30秒ごとに 進みぐあいを 出す。さいごに 表（name・result・count・time）を 出し、
  * docs/run10/report/latest.md に 書く。ステップごとの ログは .data/check-all/<name>.log。
@@ -103,6 +103,8 @@ export const STEPS: Step[] = [
     after: (c, ok) => { c.buildOk = ok; },
   },
   { name: "data", title: "データの 確認（Phase 2）", timeoutSec: 1800, skip: needScript("check:data", "Phase 2"), cmd: () => ["npm", "run", "-s", "check:data"], count: countOf },
+  // run19: 絵文字（Unicode 14+・国旗・おなじ 絵・ただの 文字・絵に できない ことばの 絵を えらぶ 問題）を L1〜1200 の データ・出題・ファイル ぜんぶで
+  { name: "emoji", title: "絵文字（Unicode 14+・おなじ 絵・文字・絵にできない ことば）", timeoutSec: 900, skip: needScript("check:emoji", "run19"), cmd: () => ["npm", "run", "-s", "check:emoji"], count: countOf },
   { name: "render", title: "画面の 描画（Phase 3）", timeoutSec: 1800, skip: needScript("check:render", "Phase 3"), cmd: () => ["npm", "run", "-s", "check:render"], count: countOf },
   {
     name: "smoke-offline", title: "DB 停止の スモーク", timeoutSec: 1900, skip: needBuild,

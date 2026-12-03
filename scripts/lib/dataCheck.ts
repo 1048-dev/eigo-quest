@@ -180,7 +180,7 @@ export function phonicsStageProblems(item: LearningItemDef, world: number): stri
   return out;
 }
 
-function stepQuestions(step: LessonStep): Question[] {
+export function stepQuestions(step: LessonStep): Question[] {
   if (step.kind === "quiz") return step.questions;
   if (step.kind === "speed_listening") return step.rounds.flatMap((r) => r.questions);
   return [];

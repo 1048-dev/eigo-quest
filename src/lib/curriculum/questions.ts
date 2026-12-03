@@ -8,7 +8,7 @@ import { MAX_CONVERSATION_TURNS, pickConversationPartner } from "@/lib/conversat
 import { teacherVideoUrl } from "@/lib/teacherVideo/manifest";
 import { getLesson, itemsInRange, itemsOfLesson } from "./index";
 import { shuffle } from "./shuffle";
-import { canPicture } from "./emoji";
+import { canPicture, isPictureEmoji } from "./emoji";
 import { FIRST_LAZY_PHONICS_WORLD, LAST_PHONICS_WORLD, assertPhonicsLoaded, worldPhonics, type WorldPhonicsQuestion } from "./phonicsWorlds";
 import { focusExampleWord, spokenPhonicsWord } from "./phonicsButtons";
 import { VOWEL_TEAMS, VOWEL_TEAM_INTRO, possibleSounds, shortVowelOf, teamSound } from "./vowelTeams";
@@ -540,14 +540,32 @@ export function makeQuestion(item: LearningItemDef, type: QuestionType, pool: re
   const LETTERS = "abcd";
   let correctId = "";
   let optItems: LearningItemDef[] = [];
-  const opts = (labelOf: (i: LearningItemDef) => string, n = 3) => {
-    const ds = distractors(item, pool, n, rng);
+  /**
+   * run19: distinctKey が あると、その キー（うごきの 絵文字など）が 正解とも おたがいとも ちがう ものだけを えらぶ
+   * （まえは「👋 てを ふる」「👋 さようなら」の ような おなじ 絵の うごきが ならび、絵で えらぶ 1・2年が こまった）。
+   * distractors() は いつも プールを ぜんぶ シャッフルするので、乱数の 使いかたは キーが あっても なくても おなじ。
+   */
+  const pickDistractors = (p: readonly LearningItemDef[], k: number, taken: readonly LearningItemDef[], distinctKey?: (i: LearningItemDef) => string | undefined) => {
+    if (!distinctKey) return distractors(item, p, k, rng, taken);
+    const seen = new Set([item, ...taken].map(distinctKey));
+    const out: LearningItemDef[] = [];
+    for (const d of distractors(item, p, p.length, rng, taken)) {
+      if (out.length >= k) break;
+      const key = distinctKey(d);
+      if (!key || seen.has(key)) continue;
+      seen.add(key);
+      out.push(d);
+    }
+    return out;
+  };
+  const opts = (labelOf: (i: LearningItemDef) => string, n = 3, distinctKey?: (i: LearningItemDef) => string | undefined) => {
+    const ds = pickDistractors(pool, n, [], distinctKey);
     // run10: プールに おなじ 種類が たりない（その回の 表現が 2つ だけ など）ときは、まえの 30 レッスンの（もう ならった）項目で うめる。
     // 2択だと あてずっぽうでも 半分 あたるので 4択に そろえる。プールで たりる ときは 乱数の 使いかたも 今までと おなじ
     if (ds.length < n) {
       const inPool = new Set(pool.map((p) => p.id));
       const wider = itemsInRange(Math.max(1, item.lessonNo - 29), item.lessonNo).filter((p) => !inPool.has(p.id));
-      ds.push(...distractors(item, wider, n - ds.length, rng, ds));
+      ds.push(...pickDistractors(wider, n - ds.length, ds, distinctKey));
     }
     optItems = shuffle([item, ...ds], rng);
     return optItems.map((i, k) => {
@@ -578,7 +596,8 @@ export function makeQuestion(item: LearningItemDef, type: QuestionType, pool: re
         explanationJa: `「${item.text}」は「${item.ja}」だよ。もういちど きいてみよう！` };
     }
     case "tpr_reflex": {
-      const choices = opts((i) => `${i.emoji ?? ""} ${i.ja}`);
+      // run19: うごきの 選択肢は ぜんぶ ちがう 絵（絵が ない／絵文字で ない うごきは まぜない）
+      const choices = opts((i) => `${i.emoji ?? ""} ${i.ja}`, 3, (i) => (i.emoji && isPictureEmoji(i.emoji) ? i.emoji : undefined));
       return { ...base, type, skill: "LISTENING", promptJa: "めいれいを きいたら すぐに うごきを えらぼう！", audioText: item.text,
         choices, answer: correctId, timeLimitMs: 4000,
         explanationJa: `「${item.text}」は「${item.ja}」。からだを うごかしながら いうと おぼえやすいよ。` };
