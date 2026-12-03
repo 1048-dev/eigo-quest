@@ -211,7 +211,9 @@ describe("カリキュラム: 全体の整合性", () => {
   it("どのレッスンもレッスンフローを作れて、API 契約を通しても会話が残る", () => {
     for (const l of LESSONS) {
       const steps = buildLessonFlow(l);
-      expect(steps.length).toBe(9);
+      // run19 P9: 5・6年（L801〜）は「きいて よもう」が 1つ ふえる（かいわの 行が たりる とき）
+      expect(steps.length).toBe(steps.some((s) => s.kind === "passage") ? 10 : 9);
+      if (l.lessonNo < 801) expect(steps.some((s) => s.kind === "passage")).toBe(false);
       expect(steps[steps.length - 1].kind).toBe("conversation");
       const v = LessonResponseSchema.parse(JSON.parse(JSON.stringify({ lesson: l, teacher: TEACHER, items: itemsOfLesson(l), steps })));
       expect(v.lesson?.conversation?.lines.length).toBe(l.conversation?.lines.length);

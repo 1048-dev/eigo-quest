@@ -2,8 +2,8 @@
 
 - 日付: 2026-12-03
 - はんい: レッスン 1〜1200 ＋ としょかん ＋ 力だめし ＋ アプリの 文字（src・worksheets。フレーズブックだけ）（`npm run english:lint --`）
-- しらべた 文字列: 162687（1673 ユニット）
-- 結果: **error 0 / warn 424 / info 270**
+- しらべた 文字列: 162738（1675 ユニット）
+- 結果: **error 0 / warn 456 / info 270**
 
 ルールの いみは docs/english-style-guide.md §11。
 
@@ -16,7 +16,7 @@
 | lets-overuse | 0 | 0 | 37 |
 | near-duplicate | 0 | 0 | 3 |
 | please-command | 0 | 0 | 17 |
-| punctuation | 0 | 293 | 0 |
+| punctuation | 0 | 325 | 0 |
 | sentence-length | 0 | 35 | 0 |
 | stiff-phrase | 0 | 13 | 109 |
 | uk-word | 0 | 59 | 19 |
@@ -1617,6 +1617,36 @@
 - **warn** punctuation `teacher.segments[0].slide.items[0]` — "…" → "..."  
   > One Solution Is…
 
+### L1157 — If Everyone Did It
+- **warn** punctuation `teacher.segments[8].slide.items[0]` — "…" → "..."  
+  > Moreover,…
+- **warn** punctuation `teacher.segments[8].slide.items[1]` — "…" → "..."  
+  > as a result,…
+- **warn** punctuation `teacher.segments[8].slide.items[2]` — "…" → "..."  
+  > on the other hand,…
+
+### L1158 — Small Actions, Big Changes
+- **warn** punctuation `teacher.segments[8].slide.items[0]` — "…" → "..."  
+  > in addition,…
+- **warn** punctuation `teacher.segments[8].slide.items[1]` — "…" → "..."  
+  > Instead,…
+- **warn** punctuation `teacher.segments[8].slide.items[2]` — "…" → "..."  
+  > in conclusion,…
+
+### L1159 — Working Together
+- **warn** punctuation `teacher.segments[8].slide.items[0]` — "…" → "..."  
+  > FIRST of all,…
+- **warn** punctuation `teacher.segments[8].slide.items[1]` — "…" → "..."  
+  > Finally,…
+- **warn** punctuation `teacher.segments[8].slide.items[2]` — "…" → "..."  
+  > because of THIS,…
+
+### L1160 — Action Plan
+- **warn** punctuation `teacher.segments[8].slide.items[0]` — "…" → "..."  
+  > However,…
+- **warn** punctuation `teacher.segments[8].slide.items[1]` — "…" → "..."  
+  > Therefore,…
+
 ### L1163 — Presenting Our Proposal
 - **info** please-command `conversation.lines[3].en` — "Please take me." → Can you ~? / Let's ~. / plain imperative  
   > I'm playing a banana! Please take me. I don't want to go to waste!
@@ -1659,8 +1689,69 @@
   > I Hope to…
 - **warn** punctuation `teacher.segments[0].slide.items[0]` — "…" → "..."  
   > I Hope to…
+- **warn** punctuation `teacher.segments[9].slide.items[0]` — "…" → "..."  
+  > six years ago…
+- **warn** punctuation `teacher.segments[10].slide.items[0]` — "…" → "..."  
+  > good morning everyone…
+- **warn** punctuation `teacher.segments[10].slide.items[1]` — "…" → "..."  
+  > when I was SIX…
+
+### L1187 — By the Time I'm Twenty
+- **warn** punctuation `teacher.segments[9].slide.items[0]` — "…" → "..."  
+  > at FIRST…
+- **warn** punctuation `teacher.segments[9].slide.items[1]` — "…" → "..."  
+  > after a WHILE…
+- **warn** punctuation `teacher.segments[10].slide.items[0]` — "…" → "..."  
+  > most of ALL…
+
+### L1188 — English and My Future
+- **warn** punctuation `teacher.segments[9].slide.items[0]` — "…" → "..."  
+  > thanks to YOU…
+- **warn** punctuation `teacher.segments[9].slide.items[1]` — "…" → "..."  
+  > in the future…
+- **warn** punctuation `teacher.segments[10].slide.items[0]` — "…" → "..."  
+  > no matter WHAT…
+
+### L1189 — A Letter to Future Me
+- **warn** punctuation `teacher.segments[9].slide.items[0]` — "…" → "..."  
+  > before I finish…
+- **warn** punctuation `teacher.segments[9].slide.items[1]` — "…" → "..."  
+  > looking BACK…
+- **warn** punctuation `teacher.segments[10].slide.items[0]` — "…" → "..."  
+  > Together…
+
+### L1190 — Future Dreams Fair
+- **warn** punctuation `teacher.segments[10].slide.items[0]` — "…" → "..."  
+  > six years ago…
+- **warn** punctuation `teacher.segments[10].slide.items[1]` — "…" → "..."  
+  > most of ALL…
+- **warn** punctuation `teacher.segments[10].slide.items[2]` — "…" → "..."  
+  > looking BACK…
+
+### L1195 — Birimo's Secret
+- **warn** punctuation `teacher.segments[11].slide.items[1]` — "…" → "..."  
+  > thanks to YOU…
+
+### L1196 — Grand Review: Talk About Anything
+- **warn** punctuation `teacher.segments[11].slide.items[1]` — "…" → "..."  
+  > at FIRST…
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L1197 — Grand Review: Tell a Story
+- **warn** punctuation `teacher.segments[10].slide.items[1]` — "…" → "..."  
+  > when I was SIX…
+
+### L1198 — Grand Review: Share Your Opinion
+- **warn** punctuation `teacher.segments[10].slide.items[1]` — "…" → "..."  
+  > no matter WHAT…
+
+### L1199 — Graduation Eve
+- **warn** punctuation `teacher.segments[10].slide.items[1]` — "…" → "..."  
+  > in the future…
 
 ### L1200 — World 40 Grand Finale
+- **warn** punctuation `teacher.segments[10].slide.items[1]` — "…" → "..."  
+  > Together…
 - **info** contraction `conversation.lines[7].en` — "is not" → "isn't"?
 
 ### chant:c-13 — What Are You Doing?
@@ -1825,9 +1916,6 @@
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L1168 — A Message to the World
-- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
-
-### L1196 — Grand Review: Talk About Anything
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ## 書きかたの ゆれ（はんい ぜんたい）

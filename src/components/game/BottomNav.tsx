@@ -16,11 +16,17 @@ const NAV: { href: string; label: string; icon: Icon }[] = [
   { href: "/dashboard", label: "ステータス", icon: { char: "kiko" } },
 ];
 
+/** レッスン・まとめ／ボスの テストの 画面では 下の メニューを かくす（上の「◀ マップ」で もどれる） */
+export const hidesBottomNav = (path: string) => /^\/(lesson|test)\/[^/]+/.test(path);
+
 /** 木の板＋金縁のRPGメニュー。アイコンはキャラクターの顔 */
 export function BottomNav() {
   const path = usePathname() ?? "";
   // とうろく・ログイン・だれが あそぶ？・おうちの方 の画面では ゲームのメニューを出さない
   if (isAccountPath(path)) return null;
+  // run19 P8: レッスン・テストの とちゅうでは メニューを 出さない（ながい ステップで「つぎへ ▶」の 上に かさなり、
+  // まちがえて おすと レッスンから 出て しまった）。もどる ときは 画面の「マップへ」から
+  if (hidesBottomNav(path)) return null;
   return (
     <nav className="fixed inset-x-0 bottom-0 z-20 border-t-2 border-[#b8862a] bg-[linear-gradient(180deg,rgba(14,32,32,.88),rgba(4,10,12,.95))] shadow-[inset_0_1px_0_#fff2b0,0_-10px_30px_rgba(0,0,0,.6)] backdrop-blur-xl">
       <ul className="mx-auto grid max-w-3xl grid-cols-5 px-2 pb-[env(safe-area-inset-bottom)]">

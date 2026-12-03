@@ -41,7 +41,7 @@ import type { YearlyState } from "../../src/lib/yearly/client";
 import type { YearlyAnswers, YearlyTest } from "../../src/lib/yearly/types";
 
 import { LessonPlayer, STEP_LABEL, type LoadedLesson } from "../../src/components/lesson/LessonPlayer";
-import { Flashcards, ListenPicks, Phonics, Pronunciation, QuizRun, SchoolExpressions, SpeedListening, TeacherVideo, TprDrill } from "../../src/components/lesson/LessonSteps";
+import { Flashcards, ListenPicks, PassageReading, Phonics, Pronunciation, QuizRun, SchoolExpressions, SpeedListening, TeacherVideo, TprDrill } from "../../src/components/lesson/LessonSteps";
 import { ConversationStep, type Bubble, type ConversationInitial, type ConversationVariant } from "../../src/components/lesson/ConversationStep";
 import { TeacherVideoPlayer, VirtualClassroom } from "../../src/components/teacher/VirtualClassroom";
 import { SpeakCheck } from "../../src/components/speech/SpeakCheck";
@@ -299,6 +299,16 @@ export function lessonCases(lessonNo: number): LessonCases {
         el: <SpeedListening rounds={s.rounds} onDone={noop} initial={{ round: r, quiz: { index: i } }} />,
         expect: [`スピードリスニング ラウンド${r + 1}：${round.rate}ばいそく`, `⚡ ${round.rate}ばいそく`, ...qExpect(q)],
       })));
+    } else if (s.kind === "passage") {
+      // run19 P9: 5・6年の「きいて よもう」（文章 → しつもん → おわり）。older の カード・TPR も
+      const mk = (initial?: Parameters<typeof PassageReading>[0]["initial"]) => <PassageReading mode={s.mode} lines={s.lines} questions={s.questions} onDone={noop} initial={initial} />;
+      push({ where: `${at} 文章`, el: mk({ shown: true }), expect: [...s.lines.flatMap((l) => [l.speakerJa, l.en]), "しつもんへ ▶", s.mode === "listen" ? "Listen first" : "Read and listen"] });
+      if (s.mode === "listen") push({ where: `${at} 文章（かくす）`, el: mk(), expect: ["▶ ぜんぶ きく", "ぶんを みる"] });
+      s.questions.forEach((q, k) => push({ where: `${at} しつもん ${k + 1}`, el: mk({ phase: "questions", index: k }), expect: [`しつもん ${k + 1} / ${s.questions.length}`, q.promptJa, ...q.choices.map((c) => c.label)] }));
+      push({ where: `${at} おわり`, el: mk({ phase: "questions", index: s.questions.length }), expect: ["もん せいかい", "つぎへ ▶"] });
+      const fc = steps.find((x): x is Extract<LessonStep, { kind: "flashcards" }> => x.kind === "flashcards");
+      const cards = byIds(fc?.itemIds ?? []);
+      if (cards[0]) push({ where: `${at} カード（5・6年）`, el: <Flashcards items={cards} onDone={noop} older />, expect: ["カードを タップして いみを みよう", cards[0].text] });
     } else if (s.kind === "conversation") {
       out.conversation.push(...conversationCases(`${L} かいわ`, lesson.conversation!, s.character, s.maxTurns, items, lessonNo));
     }

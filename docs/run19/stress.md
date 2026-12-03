@@ -1,0 +1,2461 @@
+# run19 P7: 強勢・間の しるしの かきかえ
+
+npx tsx scripts/run19-stress.ts で 819 か所。英語（読み上げ・字幕・黒板）は ふつうの つづり、日本語の せつめいは ふつうの つづり ＋（to・「geth」・er）。
+
+- L337 `phonics.tipJa`
+  - まえ: com-pu-ter、ba-na-na、to-ma-to、po-ta-to。どれも 3つの まとまり。つよく よむ ところ（ba-NA-na）に きを つけると えいごらしく なるよ！
+  - あと: com-pu-ter、ba-na-na、to-ma-to、po-ta-to。どれも 3つの まとまり。つよく よむ ところ（banana（ba・「na」・na））に きを つけると えいごらしく なるよ！
+- L516 `teacherScript`
+  - まえ: Hi, everyone! Wow, look at this flower field! There are so many flowers. This flower is pretty. And this flower is very, very pretty. This flower is more beautiful. Say it with me. This flower is more beautiful. Great! Beautiful is a long word. We don't say beautifuller. We say more beautiful. ながい ことばは more を つけるよ。 More beautiful. More exciting. More interesting. Let's practice. Which is more exciting, a game or a book? For me, a game is more exciting. Which is more interesting, a movie or a comic? A comic is more interesting! Which flower is more beautiful? I think this one is. Now, phonics. Long words have one strong part. EL-e-phant. kan-ga-ROO. go-RIL-la. OC-to-pus. Say the strong part big and long. Now, look around you. Which is more beautiful, the sky or the sea? Tell me what you think!
+  - あと: Hi, everyone! Wow, look at this flower field! There are so many flowers. This flower is pretty. And this flower is very, very pretty. This flower is more beautiful. Say it with me. This flower is more beautiful. Great! Beautiful is a long word. We don't say beautifuller. We say more beautiful. ながい ことばは more を つけるよ。 More beautiful. More exciting. More interesting. Let's practice. Which is more exciting, a game or a book? For me, a game is more exciting. Which is more interesting, a movie or a comic? A comic is more interesting! Which flower is more beautiful? I think this one is. Now, phonics. Long words have one strong part. Elephant. Kangaroo. Gorilla. Octopus. Say the strong part big and long. Now, look around you. Which is more beautiful, the sky or the sea? Tell me what you think!
+- L516 `phonics.tipJa`
+  - まえ: ながい ことばは つよく よむ ところが 1つ。EL-e-phant、kan-ga-ROO、go-RIL-la、OC-to-pus。つよい ところを おおきく・ながく よもう。
+  - あと: ながい ことばは つよく よむ ところが 1つ。elephant（「el」・e・phant）、kangaroo（kan・ga・「roo」）、gorilla（go・「ril」・la）、octopus（「oc」・to・pus）。つよい ところを おおきく・ながく よもう。
+- L516 `school.testPoints[1]`
+  - まえ: つよく よむ ところ（EL-e-phant・kan-ga-ROO）
+  - あと: つよく よむ ところ（elephant（「el」・e・phant）・kangaroo（kan・ga・「roo」））
+- L516 `recap.highlightsJa[2]`
+  - まえ: EL-e-phant・kan-ga-ROO・go-RIL-la・OC-to-pus
+  - あと: elephant（「el」・e・phant）・kangaroo（kan・ga・「roo」）・gorilla（go・「ril」・la）・octopus（「oc」・to・pus）
+- L516 `teacher.segments[9].say`
+  - まえ: Sound time! Long words have one strong part. Say it big and long. EL-e-phant. kan-ga-ROO. go-RIL-la. OC-to-pus. つよい ところを おおきく.
+  - あと: Sound time! Long words have one strong part. Say it big and long. Elephant. Kangaroo. Gorilla. Octopus. つよい ところを おおきく.
+- L516 `teacher.segments[9].subtitleEn`
+  - まえ: Sound time! Long words have one strong part. Say it big and long. EL-e-phant. kan-ga-ROO. go-RIL-la. OC-to-pus.
+  - あと: Sound time! Long words have one strong part. Say it big and long. Elephant. Kangaroo. Gorilla. Octopus.
+- L516 `teacher.segments[9].subtitleJa`
+  - まえ: おとの じかん！ ながい ことばには つよい ところが 1つ。おおきく ながく いおう。EL-e-phant、kan-ga-ROO、go-RIL-la、OC-to-pus。つよい ところを おおきく。
+  - あと: おとの じかん！ ながい ことばには つよい ところが 1つ。おおきく ながく いおう。elephant（「el」・e・phant）、kangaroo（kan・ga・「roo」）、gorilla（go・「ril」・la）、octopus（「oc」・to・pus）。つよい ところを おおきく。
+- L517 `teacherScript`
+  - まえ: Hello, everyone! We're at the Valley Zoo. The zoo is asking visitors a question. What is your favorite animal? Look at the results. Ten people chose pandas. Five people chose koalas. Three people chose lions. So, pandas are the most popular. Say it with me. Pandas are the most popular. Wonderful! Popular is a long word. So for number one, we say the most. The most popular. The most beautiful. The most exciting. ながい ことばの いちばんは the most だよ。 Let's practice. What is the most popular sport in your class? Maybe soccer is the most popular. What is the most popular food? Maybe curry and rice! Now, phonics. ba-NA-na. to-MA-to. po-TA-to. PINE-ap-ple. In English, banana is strong in the middle. Now, think about your class. What is the most popular game? Tell me!
+  - あと: Hello, everyone! We're at the Valley Zoo. The zoo is asking visitors a question. What is your favorite animal? Look at the results. Ten people chose pandas. Five people chose koalas. Three people chose lions. So, pandas are the most popular. Say it with me. Pandas are the most popular. Wonderful! Popular is a long word. So for number one, we say the most. The most popular. The most beautiful. The most exciting. ながい ことばの いちばんは the most だよ。 Let's practice. What is the most popular sport in your class? Maybe soccer is the most popular. What is the most popular food? Maybe curry and rice! Now, phonics. Banana. Tomato. Potato. Pineapple. In English, banana is strong in the middle. Now, think about your class. What is the most popular game? Tell me!
+- L517 `phonics.tipJa`
+  - まえ: ba-NA-na、to-MA-to、po-TA-to は まんなかが つよい。PINE-ap-ple は はじめが つよい。日本語の「バナナ」と ちがうので きを つけよう。
+  - あと: banana（ba・「na」・na）、tomato（to・「ma」・to）、potato（po・「ta」・to） は まんなかが つよい。pineapple（「pine」・ap・ple） は はじめが つよい。日本語の「バナナ」と ちがうので きを つけよう。
+- L517 `school.testPoints[1]`
+  - まえ: つよく よむ ところ（ba-NA-na・to-MA-to）
+  - あと: つよく よむ ところ（banana（ba・「na」・na）・tomato（to・「ma」・to））
+- L517 `recap.highlightsJa[2]`
+  - まえ: ba-NA-na・to-MA-to・po-TA-to・PINE-ap-ple
+  - あと: banana（ba・「na」・na）・tomato（to・「ma」・to）・potato（po・「ta」・to）・pineapple（「pine」・ap・ple）
+- L517 `teacher.segments[9].say`
+  - まえ: Sound time! In these words, the middle part is strong. ba-NA-na. to-MA-to. po-TA-to. But PINE-ap-ple is strong at the start. バナナ と ちがうよ.
+  - あと: Sound time! In these words, the middle part is strong. Banana. Tomato. Potato. But pineapple is strong at the start. バナナ と ちがうよ.
+- L517 `teacher.segments[9].subtitleEn`
+  - まえ: Sound time! In these words, the middle part is strong. ba-NA-na. to-MA-to. po-TA-to. But PINE-ap-ple is strong at the start.
+  - あと: Sound time! In these words, the middle part is strong. Banana. Tomato. Potato. But pineapple is strong at the start.
+- L517 `teacher.segments[9].subtitleJa`
+  - まえ: おとの じかん！ この ことばは まんなかが つよい。ba-NA-na、to-MA-to、po-TA-to。でも PINE-ap-ple は はじめが つよい。にほんごの バナナ と ちがうよ。
+  - あと: おとの じかん！ この ことばは まんなかが つよい。banana（ba・「na」・na）、tomato（to・「ma」・to）、potato（po・「ta」・to）。でも pineapple（「pine」・ap・ple） は はじめが つよい。にほんごの バナナ と ちがうよ。
+- L518 `teacherScript`
+  - まえ: Hi, everyone! We're in the valley orchard. Look at all the fruit trees! There are apples, oranges and peaches. Mmm. Which do I like? I like apples better than oranges. Say it with me. I like apples better than oranges. Great! Good, better, best. Good is special. We don't say gooder. We say better and best. good は better、best に かわるよ。 And I like peaches the best. They're sweet and soft. Let's practice. Do you like dogs better than cats? I like dogs better than cats. What fruit do you like the best? I like strawberries the best. Which do you like better, juice or milk? I like juice better. Now, phonics. DI-no-saur. BUT-ter-fly. chim-pan-ZEE. fla-MIN-go. Clap and say the strong part big. OK, your turn. Which do you like better, rice or bread? Tell me!
+  - あと: Hi, everyone! We're in the valley orchard. Look at all the fruit trees! There are apples, oranges and peaches. Mmm. Which do I like? I like apples better than oranges. Say it with me. I like apples better than oranges. Great! Good, better, best. Good is special. We don't say gooder. We say better and best. good は better、best に かわるよ。 And I like peaches the best. They're sweet and soft. Let's practice. Do you like dogs better than cats? I like dogs better than cats. What fruit do you like the best? I like strawberries the best. Which do you like better, juice or milk? I like juice better. Now, phonics. Dinosaur. Butterfly. Chimpanzee. Flamingo. Clap and say the strong part big. OK, your turn. Which do you like better, rice or bread? Tell me!
+- L518 `phonics.tipJa`
+  - まえ: DI-no-saur、BUT-ter-fly は はじめ、chim-pan-ZEE は おわり、fla-MIN-go は まんなかが つよい。てを たたいて つよい ところで おおきく。
+  - あと: dinosaur（「di」・no・saur）、butterfly（「but」・ter・fly） は はじめ、chimpanzee（chim・pan・「zee」） は おわり、flamingo（fla・「min」・go） は まんなかが つよい。てを たたいて つよい ところで おおきく。
+- L518 `school.testPoints[2]`
+  - まえ: つよく よむ ところ（DI-no-saur・fla-MIN-go）
+  - あと: つよく よむ ところ（dinosaur（「di」・no・saur）・flamingo（fla・「min」・go））
+- L518 `recap.highlightsJa[2]`
+  - まえ: DI-no-saur・BUT-ter-fly・chim-pan-ZEE・fla-MIN-go
+  - あと: dinosaur（「di」・no・saur）・butterfly（「but」・ter・fly）・chimpanzee（chim・pan・「zee」）・flamingo（fla・「min」・go）
+- L518 `teacher.segments[9].say`
+  - まえ: Sound time! Clap on the strong part. DI-no-saur. BUT-ter-fly. chim-pan-ZEE. fla-MIN-go. Start, start, end, middle!
+  - あと: Sound time! Clap on the strong part. Dinosaur. Butterfly. Chimpanzee. Flamingo. Start, start, end, middle!
+- L518 `teacher.segments[9].subtitleEn`
+  - まえ: Sound time! Clap on the strong part. DI-no-saur. BUT-ter-fly. chim-pan-ZEE. fla-MIN-go. Start, start, end, middle!
+  - あと: Sound time! Clap on the strong part. Dinosaur. Butterfly. Chimpanzee. Flamingo. Start, start, end, middle!
+- L518 `teacher.segments[9].subtitleJa`
+  - まえ: おとの じかん！ つよい ところで てを たたこう。DI-no-saur、BUT-ter-fly、chim-pan-ZEE、fla-MIN-go。はじめ、はじめ、おわり、まんなか！
+  - あと: おとの じかん！ つよい ところで てを たたこう。dinosaur（「di」・no・saur）、butterfly（「but」・ter・fly）、chimpanzee（chim・pan・「zee」）、flamingo（fla・「min」・go）。はじめ、はじめ、おわり、まんなか！
+- L519 `teacherScript`
+  - まえ: Hello, everyone! It's dinnertime in Echo Valley. We're eating soup and talking. Here's a fun question. Which do you like better, summer or winter? Say it with me. Which do you like better, summer or winter? Good! To answer, say, I like summer better. Or, I like winter better. Then add a reason. I like summer better. I can swim in the sea. I like winter better. I can make a snowman. どっちが すきか きく ときは Which do you like better? だよ。 Let's practice. Which do you like better, cats or dogs? I like cats better. They're soft. Which do you like better, pizza or curry? I like curry better. It's spicy! Now, phonics. av-o-CA-do. AL-li-ga-tor. HEL-i-cop-ter. CAT-er-pil-lar. Four parts, one strong part. Now, ask your family tonight. Which do you like better, morning or night?
+  - あと: Hello, everyone! It's dinnertime in Echo Valley. We're eating soup and talking. Here's a fun question. Which do you like better, summer or winter? Say it with me. Which do you like better, summer or winter? Good! To answer, say, I like summer better. Or, I like winter better. Then add a reason. I like summer better. I can swim in the sea. I like winter better. I can make a snowman. どっちが すきか きく ときは Which do you like better? だよ。 Let's practice. Which do you like better, cats or dogs? I like cats better. They're soft. Which do you like better, pizza or curry? I like curry better. It's spicy! Now, phonics. Avocado. Alligator. Helicopter. Caterpillar. Four parts, one strong part. Now, ask your family tonight. Which do you like better, morning or night?
+- L519 `phonics.tipJa`
+  - まえ: 4つの まとまりの ことば。av-o-CA-do は 3ばんめ、AL-li-ga-tor・HEL-i-cop-ter・CAT-er-pil-lar は はじめが つよい。
+  - あと: 4つの まとまりの ことば。avocado（av・o・「ca」・do） は 3ばんめ、alligator（「al」・li・ga・tor）・helicopter（「hel」・i・cop・ter）・caterpillar（「cat」・er・pil・lar） は はじめが つよい。
+- L519 `school.testPoints[2]`
+  - まえ: つよく よむ ところ（av-o-CA-do・AL-li-ga-tor）
+  - あと: つよく よむ ところ（avocado（av・o・「ca」・do）・alligator（「al」・li・ga・tor））
+- L519 `recap.highlightsJa[2]`
+  - まえ: av-o-CA-do・AL-li-ga-tor・HEL-i-cop-ter・CAT-er-pil-lar
+  - あと: avocado（av・o・「ca」・do）・alligator（「al」・li・ga・tor）・helicopter（「hel」・i・cop・ter）・caterpillar（「cat」・er・pil・lar）
+- L519 `teacher.segments[9].say`
+  - まえ: Sound time! Long words with four parts. av-o-CA-do. AL-li-ga-tor. HEL-i-cop-ter. CAT-er-pil-lar. Where's the strong part?
+  - あと: Sound time! Long words with four parts. Avocado. Alligator. Helicopter. Caterpillar. Where's the strong part?
+- L519 `teacher.segments[9].subtitleEn`
+  - まえ: Sound time! Long words with four parts. av-o-CA-do. AL-li-ga-tor. HEL-i-cop-ter. CAT-er-pil-lar. Where's the strong part?
+  - あと: Sound time! Long words with four parts. Avocado. Alligator. Helicopter. Caterpillar. Where's the strong part?
+- L519 `teacher.segments[9].subtitleJa`
+  - まえ: おとの じかん！ 4つの まとまりの ながい ことば。av-o-CA-do、AL-li-ga-tor、HEL-i-cop-ter、CAT-er-pil-lar。つよい ところは どこ？
+  - あと: おとの じかん！ 4つの まとまりの ながい ことば。avocado（av・o・「ca」・do）、alligator（「al」・li・ga・tor）、helicopter（「hel」・i・cop・ter）、caterpillar（「cat」・er・pil・lar）。つよい ところは どこ？
+- L520 `teacherScript`
+  - まえ: Hi, everyone! Today we're doing a group survey. First, ask your friends. What sport do you like the best? Write the answers on your paper. Then count. Let's look at our results. Soccer, four people. Swimming, three people. Tennis, one person. So, soccer is the most popular sport in our group. Say it with me. Soccer is the most popular sport in our group. Wonderful! Now let's make a ranking. Number one is soccer. Number two is swimming. Number three is tennis. ランキングは Number one is ～. で 発表しよう。 Let's practice. What food do you like the best? I like sushi the best. What color do you like the best? I like green the best. Now, phonics review. EL-e-phant. ba-NA-na. BUT-ter-fly. AL-li-ga-tor. Clap the strong part. Great job! Now ask your family. What is the most popular food in your family?
+  - あと: Hi, everyone! Today we're doing a group survey. First, ask your friends. What sport do you like the best? Write the answers on your paper. Then count. Let's look at our results. Soccer, four people. Swimming, three people. Tennis, one person. So, soccer is the most popular sport in our group. Say it with me. Soccer is the most popular sport in our group. Wonderful! Now let's make a ranking. Number one is soccer. Number two is swimming. Number three is tennis. ランキングは Number one is ～. で 発表しよう。 Let's practice. What food do you like the best? I like sushi the best. What color do you like the best? I like green the best. Now, phonics review. Elephant. Banana. Butterfly. Alligator. Clap the strong part. Great job! Now ask your family. What is the most popular food in your family?
+- L520 `phonics.tipJa`
+  - まえ: ふりかえり: EL-e-phant、ba-NA-na、BUT-ter-fly、AL-li-ga-tor。つよい ところが どこか、てを たたいて たしかめよう。
+  - あと: ふりかえり: elephant（「el」・e・phant）、banana（ba・「na」・na）、butterfly（「but」・ter・fly）、alligator（「al」・li・ga・tor）。つよい ところが どこか、てを たたいて たしかめよう。
+- L520 `recap.highlightsJa[2]`
+  - まえ: EL-e-phant・ba-NA-na・BUT-ter-fly・AL-li-ga-tor
+  - あと: elephant（「el」・e・phant）・banana（ba・「na」・na）・butterfly（「but」・ter・fly）・alligator（「al」・li・ga・tor）
+- L520 `teacher.segments[9].say`
+  - まえ: Review time! Clap and find the strong part. EL-e-phant. ba-NA-na. BUT-ter-fly. AL-li-ga-tor. てを たたいて たしかめよう.
+  - あと: Review time! Clap and find the strong part. Elephant. Banana. Butterfly. Alligator. てを たたいて たしかめよう.
+- L520 `teacher.segments[9].subtitleEn`
+  - まえ: Review time! Clap and find the strong part. EL-e-phant. ba-NA-na. BUT-ter-fly. AL-li-ga-tor.
+  - あと: Review time! Clap and find the strong part. Elephant. Banana. Butterfly. Alligator.
+- L520 `teacher.segments[9].subtitleJa`
+  - まえ: ふくしゅうの じかん！ てを たたいて つよい ところを みつけよう。EL-e-phant、ba-NA-na、BUT-ter-fly、AL-li-ga-tor。てを たたいて たしかめよう。
+  - あと: ふくしゅうの じかん！ てを たたいて つよい ところを みつけよう。elephant（「el」・e・phant）、banana（ba・「na」・na）、butterfly（「but」・ter・fly）、alligator（「al」・li・ga・tor）。てを たたいて たしかめよう。
+- L538 `teacherScript`
+  - まえ: Hi, everyone! Today we're making a guidebook for Echo Valley. More visitors will come, and the echo will never be lonely again! Let's write about our favorite places. Here's my page. This is the most beautiful place in the valley. Say it with me. This is the most beautiful place in the valley. Great! Then tell visitors what they can do. You can see colorful birds here. Add a tip. It's quieter in the morning, so come early! ガイドブックは the most ～ place と You can ～ here. で かこう。 Let's practice. This is the best place for a picnic. You can see the old volcano from here. This is the most peaceful place in the valley. Now, phonics review. Prettiest. Peaceful. vol-CA-no. CAM-er-a. Now, think of your favorite place in your town. You don't need to write the real name. What can people do there?
+  - あと: Hi, everyone! Today we're making a guidebook for Echo Valley. More visitors will come, and the echo will never be lonely again! Let's write about our favorite places. Here's my page. This is the most beautiful place in the valley. Say it with me. This is the most beautiful place in the valley. Great! Then tell visitors what they can do. You can see colorful birds here. Add a tip. It's quieter in the morning, so come early! ガイドブックは the most ～ place と You can ～ here. で かこう。 Let's practice. This is the best place for a picnic. You can see the old volcano from here. This is the most peaceful place in the valley. Now, phonics review. Prettiest. Peaceful. Volcano. Camera. Now, think of your favorite place in your town. You don't need to write the real name. What can people do there?
+- L538 `phonics.tipJa`
+  - まえ: まとめ: pretty → prettiest（y → i）、peaceful（ful）、vol-CA-no・CAM-er-a（つよい ところ）。
+  - あと: まとめ: pretty → prettiest（y → i）、peaceful（ful）、volcano（vol・「ca」・no）・camera（「cam」・er・a／つよい ところ）。
+- L538 `recap.highlightsJa[2]`
+  - まえ: prettiest・peaceful・vol-CA-no・CAM-er-a
+  - あと: prettiest・peaceful・volcano（vol・「ca」・no）・camera（「cam」・er・a）
+- L538 `teacher.segments[9].say`
+  - まえ: Sound review! Pretty, prettiest. Y changes to i. Peace, peaceful. Now, find the strong part. Vol-CA-no. CAM-er-a.
+  - あと: Sound review! Pretty, prettiest. Y changes to i. Peace, peaceful. Now, find the strong part. Volcano. Camera.
+- L538 `teacher.segments[9].subtitleEn`
+  - まえ: Sound review! Pretty, prettiest. Y changes to i. Peace, peaceful. Now, find the strong part. Vol-CA-no. CAM-er-a.
+  - あと: Sound review! Pretty, prettiest. Y changes to i. Peace, peaceful. Now, find the strong part. Volcano. Camera.
+- L538 `teacher.segments[9].subtitleJa`
+  - まえ: おとの ふりかえり！ pretty、prettiest。y が i に かわるよ。peace、peaceful。こんどは つよい ところを さがそう。vol-CA-no。CAM-er-a。
+  - あと: おとの ふりかえり！ pretty、prettiest。y が i に かわるよ。peace、peaceful。こんどは つよい ところを さがそう。volcano（vol・「ca」・no）。camera（「cam」・er・a）。
+- L538 `teacher.segments[10].say`
+  - まえ: Your turn. Prettiest. Peaceful. Volcano. Camera. Clap the strong part. Vol-CA-no! CAM-er-a!
+  - あと: Your turn. Prettiest. Peaceful. Volcano. Camera. Clap the strong part. Volcano! Camera!
+- L538 `teacher.segments[10].subtitleEn`
+  - まえ: Your turn. Prettiest. Peaceful. Volcano. Camera. Clap the strong part. Vol-CA-no! CAM-er-a!
+  - あと: Your turn. Prettiest. Peaceful. Volcano. Camera. Clap the strong part. Volcano! Camera!
+- L538 `teacher.segments[10].subtitleJa`
+  - まえ: あなたの ばん。prettiest、peaceful、volcano、camera。つよい ところで てを たたいて。vol-CA-no！ CAM-er-a！
+  - あと: あなたの ばん。prettiest、peaceful、volcano、camera。つよい ところで てを たたいて。volcano（vol・「ca」・no）！ camera（「cam」・er・a）！
+- L540 `teacherScript`
+  - まえ: Hello, everyone! Welcome to the World 18 Comparison Show on the valley stage! The echo spirit is watching, too. Let's start with our big sentence. Echo Valley is the most wonderful place! Say it with me. Echo Valley is the most wonderful place! Fantastic! In this world, we learned so many ways to compare. Taller, the tallest. More beautiful, the most beautiful. Better, best. As big as a bus. Not as fast as a horse. Now, share your opinion with a reason. I like Echo Valley the best because the echo is our friend. ワールド18 の まとめだよ。くらべる ことばで 発表しよう。 Let's do a quick review. A blue whale is heavier than an elephant. The cheetah is the fastest land animal. Phonics review. Wider. Nicest. AN-i-mal. Slowly. Wonderful. Unlock. You did a wonderful job! Now, take a deep breath, stand taller and shout louder. Our echo is bigger than ever!
+  - あと: Hello, everyone! Welcome to the World 18 Comparison Show on the valley stage! The echo spirit is watching, too. Let's start with our big sentence. Echo Valley is the most wonderful place! Say it with me. Echo Valley is the most wonderful place! Fantastic! In this world, we learned so many ways to compare. Taller, the tallest. More beautiful, the most beautiful. Better, best. As big as a bus. Not as fast as a horse. Now, share your opinion with a reason. I like Echo Valley the best because the echo is our friend. ワールド18 の まとめだよ。くらべる ことばで 発表しよう。 Let's do a quick review. A blue whale is heavier than an elephant. The cheetah is the fastest land animal. Phonics review. Wider. Nicest. Animal. Slowly. Wonderful. Unlock. You did a wonderful job! Now, take a deep breath, stand taller and shout louder. Our echo is bigger than ever!
+- L540 `phonics.tipJa`
+  - まえ: ワールド18 の まとめ: wider（e で おわる er）・nicest（est）・AN-i-mal（つよい ところ）・slowly（ly）・wonderful（ful）・unlock（un）。
+  - あと: ワールド18 の まとめ: wider（e で おわる er）・nicest（est）・animal（「an」・i・mal／つよい ところ）・slowly（ly）・wonderful（ful）・unlock（un）。
+- L540 `recap.highlightsJa[2]`
+  - まえ: wider・nicest・AN-i-mal・slowly・wonderful・unlock
+  - あと: wider・nicest・animal（「an」・i・mal）・slowly・wonderful・unlock
+- L540 `teacher.segments[8].say`
+  - まえ: World 18 sound review! Wider. Nicest. AN-i-mal. Slowly. Wonderful. Unlock. Er, est, the strong part, ly, ful, and un!
+  - あと: World 18 sound review! Wider. Nicest. Animal. Slowly. Wonderful. Unlock. Er, est, the strong part, ly, ful, and un!
+- L540 `teacher.segments[8].subtitleEn`
+  - まえ: World 18 sound review! Wider. Nicest. AN-i-mal. Slowly. Wonderful. Unlock. Er, est, the strong part, ly, ful, and un!
+  - あと: World 18 sound review! Wider. Nicest. Animal. Slowly. Wonderful. Unlock. Er, est, the strong part, ly, ful, and un!
+- L540 `teacher.segments[8].subtitleJa`
+  - まえ: ワールド18 の おとの ふりかえり！ wider、nicest、AN-i-mal、slowly、wonderful、unlock。er、est、つよい ところ、ly、ful、そして un！
+  - あと: ワールド18 の おとの ふりかえり！ wider、nicest、animal（「an」・i・mal）、slowly、wonderful、unlock。er、est、つよい ところ、ly、ful、そして un！
+- L581 `teacher.segments[9].say`
+  - まえ: Sound time! Listen to the first A. About. Again. The A is weak and soft, just uh. Uh-bout. Uh-gain. Say the back part strong. Uh-BOUT!
+  - あと: Sound time! Listen to the first A. About. Again. The A is weak and soft, just uh. Uh-bout. Uh-gain. Say the back part strong. About!
+- L581 `teacher.segments[9].subtitleEn`
+  - まえ: Sound time! Listen to the first A. About. Again. The A is weak and soft, just uh. Uh-bout. Uh-gain. Say the back part strong. Uh-BOUT!
+  - あと: Sound time! Listen to the first A. About. Again. The A is weak and soft, just uh. Uh-bout. Uh-gain. Say the back part strong. About!
+- L581 `teacher.segments[9].subtitleJa`
+  - まえ: おとの じかん！ さいしょの a を きいてね。about、again。a は よわくて やわらかい「ア」。ア-バウト、ア-ゲン。うしろを つよく いうよ。a-BOUT！
+  - あと: おとの じかん！ さいしょの a を きいてね。about、again。a は よわくて やわらかい「ア」。ア-バウト、ア-ゲン。うしろを つよく いうよ。about（a・「bout」）！
+- L582 `teacher.segments[9].say`
+  - まえ: Sound time! Listen to the last A. Banana. Ba-NA-na. The last A is weak, just uh. Don't make it long. Sofa. Panda. Zebra.
+  - あと: Sound time! Listen to the last A. Banana. The last A is weak, just uh. Don't make it long. Sofa. Panda. Zebra.
+- L582 `teacher.segments[9].subtitleEn`
+  - まえ: Sound time! Listen to the last A. Banana. Ba-NA-na. The last A is weak, just uh. Don't make it long. Sofa. Panda. Zebra.
+  - あと: Sound time! Listen to the last A. Banana. The last A is weak, just uh. Don't make it long. Sofa. Panda. Zebra.
+- L583 `teacher.segments[9].say`
+  - まえ: Sound time! O and E can be weak, too. Lemon. LEM-un. Melon. MEL-un. Seven. SEV-un. Garden. GAR-dun. Strong first, soft second.
+  - あと: Sound time! O and E can be weak, too. Lemon. Melon. Seven. Garden. Strong first, soft second.
+- L583 `teacher.segments[9].subtitleEn`
+  - まえ: Sound time! O and E can be weak, too. Lemon. LEM-un. Melon. MEL-un. Seven. SEV-un. Garden. GAR-dun. Strong first, soft second.
+  - あと: Sound time! O and E can be weak, too. Lemon. Melon. Seven. Garden. Strong first, soft second.
+- L584 `teacher.segments[9].say`
+  - まえ: Sound time! Festival words have the weak uh, too. FES-ti-val. Pa-RADE. Bal-LOON. To-DAY. The weak part is quick and soft.
+  - あと: Sound time! Festival words have the weak uh, too. Festival. Parade. Balloon. Today. The weak part is quick and soft.
+- L584 `teacher.segments[9].subtitleEn`
+  - まえ: Sound time! Festival words have the weak uh, too. FES-ti-val. Pa-RADE. Bal-LOON. To-DAY. The weak part is quick and soft.
+  - あと: Sound time! Festival words have the weak uh, too. Festival. Parade. Balloon. Today. The weak part is quick and soft.
+- L584 `teacher.segments[9].subtitleJa`
+  - まえ: おとの じかん！ おまつりの ことばにも よわい「ア」。FES-ti-val、pa-RADE、bal-LOON、to-DAY。よわい ところは はやく やさしく。
+  - あと: おとの じかん！ おまつりの ことばにも よわい「ア」。festival（「fes」・ti・val）、parade（pa・「rade」）、balloon（bal・「loon」）、today（to・「day」）。よわい ところは はやく やさしく。
+- L588 `teacher.segments[9].say`
+  - まえ: Sound time! T I O N at the end says shun. Celebration. Invitation. Competition. Information. Say the part before it strong. Cel-e-BRAY-tion!
+  - あと: Sound time! T I O N at the end says shun. Celebration. Invitation. Competition. Information. Say the part before it strong. Celebration!
+- L588 `teacher.segments[9].subtitleEn`
+  - まえ: Sound time! T I O N at the end says shun. Celebration. Invitation. Competition. Information. Say the part before it strong. Cel-e-BRAY-tion!
+  - あと: Sound time! T I O N at the end says shun. Celebration. Invitation. Competition. Information. Say the part before it strong. Celebration!
+- L598 `teacher.segments[9].say`
+  - まえ: Sound review! E A R in learn says er. Learn. In festival, the strong part is FES. FES-ti-val. D G E says j. Bridge. Wave, drop the e. Waving.
+  - あと: Sound review! E A R in learn says er. Learn. In festival, the strong part is FES. Festival. D G E says j. Bridge. Wave, drop the e. Waving.
+- L598 `teacher.segments[9].subtitleEn`
+  - まえ: Sound review! E A R in learn says er. Learn. In festival, the strong part is FES. FES-ti-val. D G E says j. Bridge. Wave, drop the e. Waving.
+  - あと: Sound review! E A R in learn says er. Learn. In festival, the strong part is FES. Festival. D G E says j. Bridge. Wave, drop the e. Waving.
+- L598 `teacher.segments[9].subtitleJa`
+  - まえ: おとの ふくしゅう！ learn の ear は「アー」。festival は FES を つよく。FES-ti-val。dge は「ジ」、bridge。wave は e を とって waving。
+  - あと: おとの ふくしゅう！ learn の ear は「アー」。festival は FES を つよく。festival（「fes」・ti・val）。dge は「ジ」、bridge。wave は e を とって waving。
+- L598 `teacher.segments[10].say`
+  - まえ: Your turn. Learn. Festival. Bridge. Waving. Clap the beats. FES-ti-val!
+  - あと: Your turn. Learn. Festival. Bridge. Waving. Clap the beats. Festival!
+- L598 `teacher.segments[10].subtitleEn`
+  - まえ: Your turn. Learn. Festival. Bridge. Waving. Clap the beats. FES-ti-val!
+  - あと: Your turn. Learn. Festival. Bridge. Waving. Clap the beats. Festival!
+- L598 `teacher.segments[10].subtitleJa`
+  - まえ: あなたの ばん。learn、festival、bridge、waving。てを たたいて。FES-ti-val！
+  - あと: あなたの ばん。learn、festival、bridge、waving。てを たたいて。festival（「fes」・ti・val）！
+- L600 `teacher.segments[9].say`
+  - まえ: Last sound review! Picture, chur. Year and cheer, ear. FES-ti-val. Celebration, shun. Dancing, drop the e.
+  - あと: Last sound review! Picture, chur. Year and cheer, ear. Festival. Celebration, shun. Dancing, drop the e.
+- L600 `teacher.segments[9].subtitleEn`
+  - まえ: Last sound review! Picture, chur. Year and cheer, ear. FES-ti-val. Celebration, shun. Dancing, drop the e.
+  - あと: Last sound review! Picture, chur. Year and cheer, ear. Festival. Celebration, shun. Dancing, drop the e.
+- L600 `teacher.segments[9].subtitleJa`
+  - まえ: さいごの おとの ふくしゅう！ picture は「チャー」。year と cheer は「イア」。FES-ti-val。celebration は「ション」。dancing は e を とる。
+  - あと: さいごの おとの ふくしゅう！ picture は「チャー」。year と cheer は「イア」。festival（「fes」・ti・val）。celebration は「ション」。dancing は e を とる。
+- L671 `school.testPoints[1]`
+  - まえ: 強勢の 移動（PHO-to-graph → pho-TOG-ra-phy・pho-TOG-ra-pher・pho-to-GRAPH-ic）
+  - あと: 強勢の 移動（photograph（「pho」・to・graph） → photography（pho・「tog」・ra・phy）・photographer（pho・「tog」・ra・pher）・photographic（pho・to・「graph」・ic））
+- L672 `teacherScript`
+  - まえ: Hello, everyone! Here's a question. Does water get bigger or smaller when it freezes? Yesterday, Dr. Moss filled a plastic bottle with water and put it in the freezer. Let's open the freezer. Look at the bottle! The ice is coming out of the top! When water freezes, it gets bigger. Say it with me. When water freezes, it gets bigger. Excellent! When is like if. It shows something that always happens. When ice melts, it turns into water. Now, a safety rule. Don't put a glass bottle in the freezer. It can break! Let's read a winter story from Dr. Moss. "One cold night, the water in a pipe outside my lab froze. When water freezes, it gets bigger. The ice pushed and pushed, and the pipe cracked. In the morning, the sun came out. When the ice melted, water sprayed everywhere! Now, I always wrap my pipes in warm blankets in winter." Poor Dr. Moss! Now, phonics. Scientist. Scientific. Energy. Energetic. Listen. SCI-en-tist. sci-en-TIF-ic. The strong part moves! Let's be energetic scientists!
+  - あと: Hello, everyone! Here's a question. Does water get bigger or smaller when it freezes? Yesterday, Dr. Moss filled a plastic bottle with water and put it in the freezer. Let's open the freezer. Look at the bottle! The ice is coming out of the top! When water freezes, it gets bigger. Say it with me. When water freezes, it gets bigger. Excellent! When is like if. It shows something that always happens. When ice melts, it turns into water. Now, a safety rule. Don't put a glass bottle in the freezer. It can break! Let's read a winter story from Dr. Moss. "One cold night, the water in a pipe outside my lab froze. When water freezes, it gets bigger. The ice pushed and pushed, and the pipe cracked. In the morning, the sun came out. When the ice melted, water sprayed everywhere! Now, I always wrap my pipes in warm blankets in winter." Poor Dr. Moss! Now, phonics. Scientist. Scientific. Energy. Energetic. Listen. Scientist. Scientific. The strong part moves! Let's be energetic scientists!
+- L672 `school.testPoints[1]`
+  - まえ: 強勢の 移動（SCI-en-tist → sci-en-TIF-ic・EN-er-gy → en-er-GET-ic）
+  - あと: 強勢の 移動（scientist（「sci」・en・tist） → scientific（sci・en・「tif」・ic）・energy（「en」・er・gy） → energetic（en・er・「get」・ic））
+- L672 `teacher.segments[10].say`
+  - まえ: A tip. The part before ic is strong. TIF-ic. GET-ic. Stamp on the strong part. Scientist. Scientific. Energy. Energetic!
+  - あと: A tip. The part before ic is strong. Scientific. Energetic. Stamp on the strong part. Scientist. Scientific. Energy. Energetic!
+- L672 `teacher.segments[10].subtitleEn`
+  - まえ: A tip. The part before ic is strong. TIF-ic. GET-ic. Stamp on the strong part. Scientist. Scientific. Energy. Energetic!
+  - あと: A tip. The part before ic is strong. Scientific. Energetic. Stamp on the strong part. Scientist. Scientific. Energy. Energetic!
+- L672 `teacher.segments[10].subtitleJa`
+  - まえ: コツ。ic の すぐ まえが つよいよ。TIF-ic、GET-ic。つよい ところで あしを どん！ scientist、scientific、energy、energetic！
+  - あと: コツ。ic の すぐ まえが つよいよ。scientific（「tif」・ic）、energetic（「get」・ic）。つよい ところで あしを どん！ scientist、scientific、energy、energetic！
+- L673 `teacherScript`
+  - まえ: Hello, everyone! Today, our lab is full of colors. Dr. Moss gives us three cups of colored water. Red, blue and yellow. Scientists ask questions before they try something. What happens if we mix blue and yellow? Say it with me. What happens if we mix blue and yellow? Good! Now, let's try it and see. One drop of blue. One drop of yellow. Swirl the cup. It turns green! If you mix red and yellow, you get orange. Here's Dr. Moss's color chart. Let's read it. "Three colors can make many new colors. If you mix blue and yellow, you get green. If you mix red and yellow, you get orange. If you mix red and blue, you get purple. What happens if you mix all three? Try it and see! Write your answer in your lab notebook." Hmm, what do you think? Make a prediction first. Then try it. Remember, What happens if is a great question for every scientist. Now, phonics. Electric. Electricity. Biology. Biological. Listen. e-LEC-tric, e-lec-TRIC-i-ty. The strong part moves to the right. Let's mix some colors!
+  - あと: Hello, everyone! Today, our lab is full of colors. Dr. Moss gives us three cups of colored water. Red, blue and yellow. Scientists ask questions before they try something. What happens if we mix blue and yellow? Say it with me. What happens if we mix blue and yellow? Good! Now, let's try it and see. One drop of blue. One drop of yellow. Swirl the cup. It turns green! If you mix red and yellow, you get orange. Here's Dr. Moss's color chart. Let's read it. "Three colors can make many new colors. If you mix blue and yellow, you get green. If you mix red and yellow, you get orange. If you mix red and blue, you get purple. What happens if you mix all three? Try it and see! Write your answer in your lab notebook." Hmm, what do you think? Make a prediction first. Then try it. Remember, What happens if is a great question for every scientist. Now, phonics. Electric. Electricity. Biology. Biological. Listen. Electric, electricity. The strong part moves to the right. Let's mix some colors!
+- L673 `school.testPoints[1]`
+  - まえ: 強勢の 移動（e-LEC-tric → e-lec-TRIC-i-ty・bi-OL-o-gy → bi-o-LOG-i-cal）
+  - あと: 強勢の 移動（electric（e・「lec」・tric） → electricity（e・lec・「tric」・i・ty）・biology（bi・「ol」・o・gy） → biological（bi・o・「log」・i・cal））
+- L674 `teacherScript`
+  - まえ: Hello, everyone! Today, we will test magnets. Dr. Moss has a box of things. A paper clip, a paper cup, an iron nail, a coin, a pencil, a steel can and an aluminum can. Which things will the magnet stick to? Make your predictions. Now, let's test. The paper clip? Click! It sticks. The paper cup? No. Magnets stick to iron, but not to paper. Say it with me. Magnets stick to iron, but not to paper. Wonderful! Ask a question. Does a magnet stick to a coin? No, it doesn't. Most coins don't have iron in them. Let's read Dr. Moss's magnet card. "Magnets stick to iron and steel. Steel has iron in it. Magnets don't stick to paper, wood, glass, plastic or aluminum. Every magnet has two ends, N and S. N and S pull together. N and N push away. Be careful! Keep magnets away from phones and computers." Isn't that interesting? Now, phonics. Magnetic. Magnetism. Experiment. Experimental. Listen. mag-NET-ic, MAG-ne-tism. Same family, different strong part. Let's do some magnetic experiments!
+  - あと: Hello, everyone! Today, we will test magnets. Dr. Moss has a box of things. A paper clip, a paper cup, an iron nail, a coin, a pencil, a steel can and an aluminum can. Which things will the magnet stick to? Make your predictions. Now, let's test. The paper clip? Click! It sticks. The paper cup? No. Magnets stick to iron, but not to paper. Say it with me. Magnets stick to iron, but not to paper. Wonderful! Ask a question. Does a magnet stick to a coin? No, it doesn't. Most coins don't have iron in them. Let's read Dr. Moss's magnet card. "Magnets stick to iron and steel. Steel has iron in it. Magnets don't stick to paper, wood, glass, plastic or aluminum. Every magnet has two ends, N and S. N and S pull together. N and N push away. Be careful! Keep magnets away from phones and computers." Isn't that interesting? Now, phonics. Magnetic. Magnetism. Experiment. Experimental. Listen. Magnetic, magnetism. Same family, different strong part. Let's do some magnetic experiments!
+- L674 `school.testPoints[1]`
+  - まえ: 強勢の 移動（mag-NET-ic ↔ MAG-ne-tism・ex-PER-i-ment → ex-per-i-MEN-tal）
+  - あと: 強勢の 移動（magnetic（mag・「net」・ic） ↔ magnetism（「mag」・ne・tism）・experiment（ex・「per」・i・ment） → experimental（ex・per・i・「men」・tal））
+- L688 `teacher.segments[9].say`
+  - まえ: Sound time! Scope means a tool for looking. A telescope looks at the stars. Equipment ends in M E N T, with just one P. Pho-TOG-ra-phy. The second part is strong.
+  - あと: Sound time! Scope means a tool for looking. A telescope looks at the stars. Equipment ends in M E N T, with just one P. Photography. The second part is strong.
+- L688 `teacher.segments[9].subtitleEn`
+  - まえ: Sound time! Scope means a tool for looking. A telescope looks at the stars. Equipment ends in M E N T, with just one P. Pho-TOG-ra-phy. The second part is strong.
+  - あと: Sound time! Scope means a tool for looking. A telescope looks at the stars. Equipment ends in M E N T, with just one P. Photography. The second part is strong.
+- L689 `teacher.segments[9].say`
+  - まえ: Sound time! Thermo means heat. A thermostat keeps a room warm. Environment. Don't forget the N before M E N T. Mag-NET-ic. The middle is strong.
+  - あと: Sound time! Thermo means heat. A thermostat keeps a room warm. Environment. Don't forget the N before M E N T. Magnetic. The middle is strong.
+- L689 `teacher.segments[9].subtitleEn`
+  - まえ: Sound time! Thermo means heat. A thermostat keeps a room warm. Environment. Don't forget the N before M E N T. Mag-NET-ic. The middle is strong.
+  - あと: Sound time! Thermo means heat. A thermostat keeps a room warm. Environment. Don't forget the N before M E N T. Magnetic. The middle is strong.
+- L690 `teacher.segments[11].say`
+  - まえ: Sci-en-TIF-ic. Strong before I C. Cloudy. Cloud plus Y. Celebration! Your turn. Microwave. Pedometer. Development. Scientific. Cloudy. Celebration.
+  - あと: Scientific. Strong before I C. Cloudy. Cloud plus Y. Celebration! Your turn. Microwave. Pedometer. Development. Scientific. Cloudy. Celebration.
+- L690 `teacher.segments[11].subtitleEn`
+  - まえ: Sci-en-TIF-ic. Strong before I C. Cloudy. Cloud plus Y. Celebration! Your turn. Microwave. Pedometer. Development. Scientific. Cloudy. Celebration.
+  - あと: Scientific. Strong before I C. Cloudy. Cloud plus Y. Celebration! Your turn. Microwave. Pedometer. Development. Scientific. Cloudy. Celebration.
+- L691 `teacherScript`
+  - まえ: Hello, everyone! Welcome to World 24, the Cloudtop Railway! Do you remember the silver ticket from the Sleeping Seed? Today, we climb the stairs to the roof of the lab. Look! There's a little station on the roof, and a long white train. This train runs above the clouds! Say it with me. This train runs above the clouds! Wonderful! Runs means goes. Most trains run on tracks, but this train runs on clouds. Let's read the sign on the platform. "Welcome to Rooftop Station! The Cloud Train runs above the clouds from here to Cloud Junction. The train leaves every morning at nine. Please show your ticket to the conductor. Stand behind the yellow line. Enjoy your trip!" What time does the train leave? At nine. Where do you stand? Behind the yellow line. Good. Listen! The conductor is calling. All aboard! The train is leaving. Now, phonics. In this world, we'll say place names the English way. Canada. America. Italy. Mexico. In English, one part is strong. CAN-a-da. a-MER-i-ca. IT-a-ly. MEX-i-co. Now, let's find our seats!
+  - あと: Hello, everyone! Welcome to World 24, the Cloudtop Railway! Do you remember the silver ticket from the Sleeping Seed? Today, we climb the stairs to the roof of the lab. Look! There's a little station on the roof, and a long white train. This train runs above the clouds! Say it with me. This train runs above the clouds! Wonderful! Runs means goes. Most trains run on tracks, but this train runs on clouds. Let's read the sign on the platform. "Welcome to Rooftop Station! The Cloud Train runs above the clouds from here to Cloud Junction. The train leaves every morning at nine. Please show your ticket to the conductor. Stand behind the yellow line. Enjoy your trip!" What time does the train leave? At nine. Where do you stand? Behind the yellow line. Good. Listen! The conductor is calling. All aboard! The train is leaving. Now, phonics. In this world, we'll say place names the English way. Canada. America. Italy. Mexico. In English, one part is strong. Canada. America. Italy. Mexico. Now, let's find our seats!
+- L692 `teacherScript`
+  - まえ: Hello, everyone! We're at Cloud Junction. It's a very big station with lots of trains. Our silver tickets were only for the first ride, so now we need new tickets to the last stop, Star Station. Let's go to the ticket office. What do we say? A ticket to Star Station, please. Say it with me. A ticket to Star Station, please. Great! Then ask, How much is it? Let's read the price board next to the window. "Cloudtop Railway Prices. Cloud Junction to Rainbow Falls: 4 coins. To Mist Mountain: 6 coins. To Moon Lake: 7 coins. To Star Station: 8 coins. Children under twelve pay half price." How much is a ticket to Star Station? Eight coins. But children pay half. Half of eight is four. So you pay four coins! When the clerk gives you the ticket, they say, Here you are. Have a nice trip! Now, phonics. Osaka. Hokkaido. Korea. Okinawa. In Japanese, we say these names flat. In English, one part is strong. o-SA-ka. hok-KAI-do. ko-RE-a. o-ki-NA-wa. Let's buy our tickets!
+  - あと: Hello, everyone! We're at Cloud Junction. It's a very big station with lots of trains. Our silver tickets were only for the first ride, so now we need new tickets to the last stop, Star Station. Let's go to the ticket office. What do we say? A ticket to Star Station, please. Say it with me. A ticket to Star Station, please. Great! Then ask, How much is it? Let's read the price board next to the window. "Cloudtop Railway Prices. Cloud Junction to Rainbow Falls: 4 coins. To Mist Mountain: 6 coins. To Moon Lake: 7 coins. To Star Station: 8 coins. Children under twelve pay half price." How much is a ticket to Star Station? Eight coins. But children pay half. Half of eight is four. So you pay four coins! When the clerk gives you the ticket, they say, Here you are. Have a nice trip! Now, phonics. Osaka. Hokkaido. Korea. Okinawa. In Japanese, we say these names flat. In English, one part is strong. Osaka. Hokkaido. Korea. Okinawa. Let's buy our tickets!
+- L693 `teacherScript`
+  - まえ: Hello, everyone! At the ticket office, the clerk often asks a question. One way or round trip? What does that mean? One way means you go there, and you don't come back. Round trip (おうふく) means you go there and come back. If you want to come back, say, Round trip, please. Let's practice. One way or round trip? Round trip, please. Say it with me. One way or round trip? Round trip, please. Excellent! Here is a ticket. Let's read it together. "Cloudtop Railway. From: Cloud Junction. To: Moon Lake. Round trip. Adults: 1. Children: 4. You can use this ticket for seven days. Please keep it until the end of your trip." Is it one way or round trip? Round trip. How many children? Four. Good reading! But our trip ends at Star Station, so we need one-way tickets. Now, phonics. Africa. Australia. Nagasaki. India. AF-ri-ca. aus-TRA-li-a. na-ga-SA-ki. IN-di-a. Can you hear the strong part? Let's choose our tickets!
+  - あと: Hello, everyone! At the ticket office, the clerk often asks a question. One way or round trip? What does that mean? One way means you go there, and you don't come back. Round trip (おうふく) means you go there and come back. If you want to come back, say, Round trip, please. Let's practice. One way or round trip? Round trip, please. Say it with me. One way or round trip? Round trip, please. Excellent! Here is a ticket. Let's read it together. "Cloudtop Railway. From: Cloud Junction. To: Moon Lake. Round trip. Adults: 1. Children: 4. You can use this ticket for seven days. Please keep it until the end of your trip." Is it one way or round trip? Round trip. How many children? Four. Good reading! But our trip ends at Star Station, so we need one-way tickets. Now, phonics. Africa. Australia. Nagasaki. India. Africa. Australia. Nagasaki. India. Can you hear the strong part? Let's choose our tickets!
+- L694 `teacherScript`
+  - まえ: Hello, everyone! Cloud Junction has twelve platforms. Which one is ours? When you don't know, look at the departure board, or ask. Which platform does the train leave from? Say it with me. Which platform does the train leave from? Great! The answer is, It leaves from platform 3. Let's read the departure board. "Departures. 10:15 Cloud Express to Star Station, platform 3. 10:30 Rainbow Line to Rainbow Falls, platform 5. 10:45 Mist Line to Mist Mountain, platform 1. Please check this board before you go to the platform." Which platform does the Cloud Express leave from? Platform 3. What time does the Rainbow Line leave? At 10:30. Good job! If you're not sure, ask the station staff. Excuse me. Is this the right platform for Star Station? Now, phonics. Singapore. Antarctica. Argentina. Portugal. SIN-ga-pore. ant-ARC-ti-ca. ar-gen-TI-na. POR-tu-gal. Clap on the strong part. Remember, the board can change, so check it again before the train comes. And platform 3 is up the stairs, so walk. Don't run! Let's find the right platform!
+  - あと: Hello, everyone! Cloud Junction has twelve platforms. Which one is ours? When you don't know, look at the departure board, or ask. Which platform does the train leave from? Say it with me. Which platform does the train leave from? Great! The answer is, It leaves from platform 3. Let's read the departure board. "Departures. 10:15 Cloud Express to Star Station, platform 3. 10:30 Rainbow Line to Rainbow Falls, platform 5. 10:45 Mist Line to Mist Mountain, platform 1. Please check this board before you go to the platform." Which platform does the Cloud Express leave from? Platform 3. What time does the Rainbow Line leave? At 10:30. Good job! If you're not sure, ask the station staff. Excuse me. Is this the right platform for Star Station? Now, phonics. Singapore. Antarctica. Argentina. Portugal. Singapore. Antarctica. Argentina. Portugal. Clap on the strong part. Remember, the board can change, so check it again before the train comes. And platform 3 is up the stairs, so walk. Don't run! Let's find the right platform!
+- L695 `teacherScript`
+  - まえ: Hello, everyone! Today, you are the station staff at Cloud Junction! Station staff help travelers. First, say hello. Welcome to Cloud Junction! How can I help you? Then, answer questions about trains. The next train leaves at 10:15 from platform 3. Say it with me. The next train leaves at 10:15 from platform 3. Perfect! Station staff also make announcements. Let's read this morning's announcement. "Good morning, everyone. The next train to Star Station leaves at 10:15 from platform 3. The train to Rainbow Falls leaves at 10:30 from platform 5. Please don't run on the platform. Thank you for riding the Cloudtop Railway." Read it again in a clear, slow voice, like real staff. Great! Remember the words for tickets, too. A ticket to Star Station, please. One way or round trip? Which platform? Now, phonics review. Canada. Okinawa. Australia. Argentina. Hokkaido. CAN-a-da. o-ki-NA-wa. aus-TRA-li-a. ar-gen-TI-na. hok-KAI-do. Good station staff speak clearly and kindly. Look at the traveler, smile and use a polite voice. Let's open our station!
+  - あと: Hello, everyone! Today, you are the station staff at Cloud Junction! Station staff help travelers. First, say hello. Welcome to Cloud Junction! How can I help you? Then, answer questions about trains. The next train leaves at 10:15 from platform 3. Say it with me. The next train leaves at 10:15 from platform 3. Perfect! Station staff also make announcements. Let's read this morning's announcement. "Good morning, everyone. The next train to Star Station leaves at 10:15 from platform 3. The train to Rainbow Falls leaves at 10:30 from platform 5. Please don't run on the platform. Thank you for riding the Cloudtop Railway." Read it again in a clear, slow voice, like real staff. Great! Remember the words for tickets, too. A ticket to Star Station, please. One way or round trip? Which platform? Now, phonics review. Canada. Okinawa. Australia. Argentina. Hokkaido. Canada. Okinawa. Australia. Argentina. Hokkaido. Good station staff speak clearly and kindly. Look at the traveler, smile and use a polite voice. Let's open our station!
+- L796 `phonics.tipJa`
+  - まえ: -able は「～できる」。drink＋able＝drinkable（のめる）、wash＋able＝washable（あらえる）。value は e を とって valuable。comfortable は COMF-ta-ble と みじかく いうよ。
+  - あと: -able は「～できる」。drink＋able＝drinkable（のめる）、wash＋able＝washable（あらえる）。value は e を とって valuable。comfortable は 「comf」・ta・ble と みじかく いうよ。
+- L796 `teacher.segments[10].say`
+  - まえ: Value, drop the e. Valuable. Comfortable is short. COMF-ta-ble. Your turn! Comfortable. Drinkable. Washable. Valuable.
+  - あと: Value, drop the e. Valuable. Comfortable is short. Comfortable. Your turn! Comfortable. Drinkable. Washable. Valuable.
+- L796 `teacher.segments[10].subtitleEn`
+  - まえ: Value, drop the e. Valuable. Comfortable is short. COMF-ta-ble. Your turn! Comfortable. Drinkable. Washable. Valuable.
+  - あと: Value, drop the e. Valuable. Comfortable is short. Comfortable. Your turn! Comfortable. Drinkable. Washable. Valuable.
+- L796 `teacher.segments[10].subtitleJa`
+  - まえ: value は e を とって valuable。comfortable は みじかく COMF-ta-ble。あなたの ばん！ comfortable。drinkable。washable。valuable。
+  - あと: value は e を とって valuable。comfortable は みじかく comfortable（「comf」・ta・ble）。あなたの ばん！ comfortable。drinkable。washable。valuable。
+- L800 `phonics.tipJa`
+  - まえ: comfortable は COMF-ta-ble と みじかく いう。since Monday は はじまりの とき。listen の t は かくけど いわない。headache は head＋ache で ch は /k/。
+  - あと: comfortable は 「comf」・ta・ble と みじかく いう。since Monday は はじまりの とき。listen の t は かくけど いわない。headache は head＋ache で ch は /k/。
+- L800 `teacher.segments[9].say`
+  - まえ: Big sound review! Comfortable. Say it short, COMF-ta-ble. Since Monday. Since tells the start.
+  - あと: Big sound review! Comfortable. Say it short, comfortable. Since Monday. Since tells the start.
+- L800 `teacher.segments[9].subtitleEn`
+  - まえ: Big sound review! Comfortable. Say it short, COMF-ta-ble. Since Monday. Since tells the start.
+  - あと: Big sound review! Comfortable. Say it short, comfortable. Since Monday. Since tells the start.
+- L800 `teacher.segments[9].subtitleJa`
+  - まえ: おとの だい ふくしゅう！ comfortable。みじかく COMF-ta-ble と いうよ。since Monday。since は はじまりを いうよ。
+  - あと: おとの だい ふくしゅう！ comfortable。みじかく comfortable（「comf」・ta・ble） と いうよ。since Monday。since は はじまりを いうよ。
+- L811 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, Healthy body, happy mind! Today, we follow the rainbow from the Village of Springs. We climb up, up, up, above the clouds. Look! The rainbow is a huge bridge! But its colors are very pale. An old white crane flies down to meet us. Her name is Iris. She is the keeper of the bridge. She says, Welcome to the Rainbow Bridge! This bridge connects many countries. Say it with me. This bridge connects many countries. Wonderful! Kiko asks, Why are the colors so pale? Iris answers, Not many friends visit now. Let's read the sign at the bridge gate. "Welcome to the Rainbow Bridge! This bridge connects many countries. Please walk to Friendship Plaza in the middle. Meet new friends and share your stories. Every kind word brings back one color. When all seven colors shine, the bridge will be happy again. From Iris, Keeper of the Bridge." Where is Friendship Plaza? In the middle of the bridge. How many colors are there? Seven. Now, phonics. Today, we listen to words we use in Japanese, too. But English sounds different! Energy. EN-er-gy. Not e-ne-ru-gi. Allergy. AL-ler-gy. Vitamin. VI-ta-min. Hamburger. HAM-bur-ger. Say the strong part loudly. Let's walk to Friendship Plaza!
+  - あと: Hello, everyone! Last time, we said, Healthy body, happy mind! Today, we follow the rainbow from the Village of Springs. We climb up, up, up, above the clouds. Look! The rainbow is a huge bridge! But its colors are very pale. An old white crane flies down to meet us. Her name is Iris. She is the keeper of the bridge. She says, Welcome to the Rainbow Bridge! This bridge connects many countries. Say it with me. This bridge connects many countries. Wonderful! Kiko asks, Why are the colors so pale? Iris answers, Not many friends visit now. Let's read the sign at the bridge gate. "Welcome to the Rainbow Bridge! This bridge connects many countries. Please walk to Friendship Plaza in the middle. Meet new friends and share your stories. Every kind word brings back one color. When all seven colors shine, the bridge will be happy again. From Iris, Keeper of the Bridge." Where is Friendship Plaza? In the middle of the bridge. How many colors are there? Seven. Now, phonics. Today, we listen to words we use in Japanese, too. But English sounds different! Energy. Not e-ne-ru-gi. Allergy. Vitamin. Hamburger. Say the strong part loudly. Let's walk to Friendship Plaza!
+- L811 `phonics.tipJa`
+  - まえ: エネルギー・アレルギーは カタカナと 英語で おとが ちがうよ。英語では EN-er-gy・AL-ler-gy・VI-ta-min・HAM-bur-ger と、大きい もじの ところを つよく いおう。
+  - あと: エネルギー・アレルギーは カタカナと 英語で おとが ちがうよ。英語では energy（「en」・er・gy）・allergy（「al」・ler・gy）・vitamin（「vi」・ta・min）・hamburger（「ham」・bur・ger） と、大きい もじの ところを つよく いおう。
+- L811 `school.testPoints[1]`
+  - まえ: カタカナ語と 英語の 音（energy は EN-er-gy と さいしょを つよく。エネルギー では ない）
+  - あと: カタカナ語と 英語の 音（energy は 「en」・er・gy と さいしょを つよく。エネルギー では ない）
+- L811 `teacher.segments[9].say`
+  - まえ: Sound time! In English, one part is strong. The other parts are short and soft. Listen. EN-er-gy. Not five long sounds. EN-er-gy!
+  - あと: Sound time! In English, one part is strong. The other parts are short and soft. Listen. Energy. Not five long sounds. Energy!
+- L811 `teacher.segments[9].subtitleEn`
+  - まえ: Sound time! In English, one part is strong. The other parts are short and soft. Listen. EN-er-gy. Not five long sounds. EN-er-gy!
+  - あと: Sound time! In English, one part is strong. The other parts are short and soft. Listen. Energy. Not five long sounds. Energy!
+- L811 `teacher.segments[9].subtitleJa`
+  - まえ: おとの じかん！ えいごでは 1つの ところが つよいの。ほかは みじかく やさしく。きいてね。EN-er-gy。ながい おと 5つ では ないよ。EN-er-gy！
+  - あと: おとの じかん！ えいごでは 1つの ところが つよいの。ほかは みじかく やさしく。きいてね。energy（「en」・er・gy）。ながい おと 5つ では ないよ。energy（「en」・er・gy）！
+- L811 `teacher.segments[10].say`
+  - まえ: Clap the parts with me. AL-ler-gy. Clap, clap, clap. VI-ta-min. HAM-bur-ger. The first part is big and strong. Now you! Energy, allergy, vitamin, hamburger.
+  - あと: Clap the parts with me. Allergy. Clap, clap, clap. Vitamin. Hamburger. The first part is big and strong. Now you! Energy, allergy, vitamin, hamburger.
+- L811 `teacher.segments[10].subtitleEn`
+  - まえ: Clap the parts with me. AL-ler-gy. Clap, clap, clap. VI-ta-min. HAM-bur-ger. The first part is big and strong. Now you! Energy, allergy, vitamin, hamburger.
+  - あと: Clap the parts with me. Allergy. Clap, clap, clap. Vitamin. Hamburger. The first part is big and strong. Now you! Energy, allergy, vitamin, hamburger.
+- L811 `teacher.segments[10].subtitleJa`
+  - まえ: いっしょに てを たたいて くぎろう。AL-ler-gy。パン、パン、パン。VI-ta-min。HAM-bur-ger。さいしょが おおきくて つよいよ。こんどは あなた！ energy、allergy、vitamin、hamburger。
+  - あと: いっしょに てを たたいて くぎろう。allergy（「al」・ler・gy）。パン、パン、パン。vitamin（「vi」・ta・min）。hamburger（「ham」・bur・ger）。さいしょが おおきくて つよいよ。こんどは あなた！ energy、allergy、vitamin、hamburger。
+- L812 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, This bridge connects many countries. Today, we arrive at Friendship Plaza in the middle of the bridge. Three children are waiting for us. Aino is from Finland. She says, Moi! Amara is from Kenya. She says, Jambo! Mateo is from Mexico. He says, Hola! Birimo is our interpreter. Moi, Jambo, Hola! That means hello, hello, hello! Before we sit down on the soft carpet, Haru takes off his shoes. He says, In Japan, we take off our shoes at home. Say it with me. In Japan, we take off our shoes at home. Great! Aino smiles. In my family, we take off our shoes, too. It's the same! Mateo says, In my family, we wear slippers at home. Iris says, Every family is different. Let's read the plaza board. "Friendship Plaza Rules. Please say hello in your own language. Ask questions about your new friends. Listen carefully and smile. Some things are the same. Some things are different. Both are wonderful! Please take off your shoes on the blue carpet. Thank you! From Iris." Where do you take off your shoes? On the blue carpet. What should you do with new friends? Ask questions and listen. Now, phonics. Camera. CAM-er-a. Not ka-me-ra. Video. VID-e-o. Radio. RA-di-o. Calendar. CAL-en-dar. Say the strong part loudly. Same or different? Let's find out!
+  - あと: Hello, everyone! Last time, we said, This bridge connects many countries. Today, we arrive at Friendship Plaza in the middle of the bridge. Three children are waiting for us. Aino is from Finland. She says, Moi! Amara is from Kenya. She says, Jambo! Mateo is from Mexico. He says, Hola! Birimo is our interpreter. Moi, Jambo, Hola! That means hello, hello, hello! Before we sit down on the soft carpet, Haru takes off his shoes. He says, In Japan, we take off our shoes at home. Say it with me. In Japan, we take off our shoes at home. Great! Aino smiles. In my family, we take off our shoes, too. It's the same! Mateo says, In my family, we wear slippers at home. Iris says, Every family is different. Let's read the plaza board. "Friendship Plaza Rules. Please say hello in your own language. Ask questions about your new friends. Listen carefully and smile. Some things are the same. Some things are different. Both are wonderful! Please take off your shoes on the blue carpet. Thank you! From Iris." Where do you take off your shoes? On the blue carpet. What should you do with new friends? Ask questions and listen. Now, phonics. Camera. Not ka-me-ra. Video. Radio. Calendar. Say the strong part loudly. Same or different? Let's find out!
+- L812 `phonics.tipJa`
+  - まえ: カメラ・ビデオ・ラジオ・カレンダーも 英語では おとが ちがうよ。CAM-er-a・VID-e-o・RA-di-o・CAL-en-dar と、さいしょを つよく いおう。
+  - あと: カメラ・ビデオ・ラジオ・カレンダーも 英語では おとが ちがうよ。camera（「cam」・er・a）・video（「vid」・e・o）・radio（「ra」・di・o）・calendar（「cal」・en・dar） と、さいしょを つよく いおう。
+- L812 `school.testPoints[1]`
+  - まえ: カタカナ語と 英語の 音（camera は CAM-er-a、video は VID-e-o と さいしょを つよく）
+  - あと: カタカナ語と 英語の 音（camera は 「cam」・er・a、video は 「vid」・e・o と さいしょを つよく）
+- L812 `teacher.segments[9].say`
+  - まえ: Sound time! Camera. In English, it's CAM-er-a. The first part is strong. CAM-er-a. And video. VID-e-o!
+  - あと: Sound time! Camera. In English, it's camera. The first part is strong. Camera. And video.
+- L812 `teacher.segments[9].subtitleEn`
+  - まえ: Sound time! Camera. In English, it's CAM-er-a. The first part is strong. CAM-er-a. And video. VID-e-o!
+  - あと: Sound time! Camera. In English, it's camera. The first part is strong. Camera. And video.
+- L812 `teacher.segments[9].subtitleJa`
+  - まえ: おとの じかん！ camera。えいごでは CAM-er-a。さいしょが つよいよ。CAM-er-a。それから video。VID-e-o！
+  - あと: おとの じかん！ camera。えいごでは camera（「cam」・er・a）。さいしょが つよいよ。camera（「cam」・er・a）。それから video。video（「vid」・e・o）！
+- L812 `teacher.segments[10].say`
+  - まえ: Clap and say. RA-di-o. CAL-en-dar. Your turn! Camera, video, radio, calendar.
+  - あと: Clap and say. Radio. Calendar. Your turn! Camera, video, radio, calendar.
+- L812 `teacher.segments[10].subtitleEn`
+  - まえ: Clap and say. RA-di-o. CAL-en-dar. Your turn! Camera, video, radio, calendar.
+  - あと: Clap and say. Radio. Calendar. Your turn! Camera, video, radio, calendar.
+- L812 `teacher.segments[10].subtitleJa`
+  - まえ: てを たたいて いおう。RA-di-o。CAL-en-dar。あなたの ばん！ camera、video、radio、calendar。
+  - あと: てを たたいて いおう。radio（「ra」・di・o）。calendar（「cal」・en・dar）。あなたの ばん！ camera、video、radio、calendar。
+- L813 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, In Japan, we take off our shoes at home. Today, we talk about school life on the bridge. Riko says, In Japan, the school year starts in April. How about in your country? Say it with me. How about in your country? Wonderful! Amara says, At my school, the school year starts in January. Mateo says, In Mexico, it starts in late August. Aino says, In Finland, children start school at seven. Kiko is surprised. Seven? Wow! Then Haru says, In Japan, we clean our classroom. Mateo says, That's cool! Let's read Amara's school card. "Jambo! I'm Amara. At my school, the school year starts in January. We wear green uniforms. Our first class starts at eight. My favorite subject is science, because I love the stars. After school, I go running with my friends. How about in your country? Please tell me!" When does Amara's school year start? In January. What is her favorite subject? Science. Now, phonics. These words sound different in English, too. Idea. i-DE-a. Not a-i-de-a. Piano. pi-AN-o. Museum. mu-SE-um. Volunteer. vol-un-TEER. The strong part is in the middle or at the end. Let's ask our new friends more questions!
+  - あと: Hello, everyone! Last time, we said, In Japan, we take off our shoes at home. Today, we talk about school life on the bridge. Riko says, In Japan, the school year starts in April. How about in your country? Say it with me. How about in your country? Wonderful! Amara says, At my school, the school year starts in January. Mateo says, In Mexico, it starts in late August. Aino says, In Finland, children start school at seven. Kiko is surprised. Seven? Wow! Then Haru says, In Japan, we clean our classroom. Mateo says, That's cool! Let's read Amara's school card. "Jambo! I'm Amara. At my school, the school year starts in January. We wear green uniforms. Our first class starts at eight. My favorite subject is science, because I love the stars. After school, I go running with my friends. How about in your country? Please tell me!" When does Amara's school year start? In January. What is her favorite subject? Science. Now, phonics. These words sound different in English, too. Idea. Not a-i-de-a. Piano. Museum. Volunteer. The strong part is in the middle or at the end. Let's ask our new friends more questions!
+- L813 `phonics.tipJa`
+  - まえ: アイデア・ピアノ・ミュージアム・ボランティアは、英語では つよい ところが まんなかや おわりに あるよ。i-DE-a・pi-AN-o・mu-SE-um・vol-un-TEER。
+  - あと: アイデア・ピアノ・ミュージアム・ボランティアは、英語では つよい ところが まんなかや おわりに あるよ。idea（i・「de」・a）・piano（pi・「an」・o）・museum（mu・「se」・um）・volunteer（vol・un・「teer」）。
+- L813 `school.testPoints[1]`
+  - まえ: カタカナ語と 英語の 音（idea は i-DE-a、museum は mu-SE-um と まんなかを つよく）
+  - あと: カタカナ語と 英語の 音（idea は i・「de」・a、museum は mu・「se」・um と まんなかを つよく）
+- L813 `teacher.segments[9].say`
+  - まえ: Sound time! These words are strong in the middle. Idea. i-DE-a. Piano. pi-AN-o. Make the middle part big!
+  - あと: Sound time! These words are strong in the middle. Idea. Piano. Make the middle part big!
+- L813 `teacher.segments[9].subtitleEn`
+  - まえ: Sound time! These words are strong in the middle. Idea. i-DE-a. Piano. pi-AN-o. Make the middle part big!
+  - あと: Sound time! These words are strong in the middle. Idea. Piano. Make the middle part big!
+- L813 `teacher.segments[9].subtitleJa`
+  - まえ: おとの じかん！ この ことばは まんなかが つよいよ。idea。i-DE-a。piano。pi-AN-o。まんなかを おおきく！
+  - あと: おとの じかん！ この ことばは まんなかが つよいよ。idea。idea（i・「de」・a）。piano。piano（pi・「an」・o）。まんなかを おおきく！
+- L813 `teacher.segments[10].say`
+  - まえ: Museum. mu-SE-um. Volunteer. vol-un-TEER. This one is strong at the end! Your turn! Idea, piano, museum, volunteer.
+  - あと: Museum. Volunteer. This one is strong at the end! Your turn! Idea, piano, museum, volunteer.
+- L813 `teacher.segments[10].subtitleEn`
+  - まえ: Museum. mu-SE-um. Volunteer. vol-un-TEER. This one is strong at the end! Your turn! Idea, piano, museum, volunteer.
+  - あと: Museum. Volunteer. This one is strong at the end! Your turn! Idea, piano, museum, volunteer.
+- L813 `teacher.segments[10].subtitleJa`
+  - まえ: museum。mu-SE-um。volunteer。vol-un-TEER。これは おわりが つよいよ！ あなたの ばん！ idea、piano、museum、volunteer。
+  - あと: museum。museum（mu・「se」・um）。volunteer。volunteer（vol・un・「teer」）。これは おわりが つよいよ！ あなたの ばん！ idea、piano、museum、volunteer。
+- L814 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, How about in your country? Today, it's lunchtime on the bridge. Everyone opens a lunch box. Haru uses chopsticks. Mateo eats a tortilla with his hands. He says, In Mexico, I eat tortillas with my hands. Kiko says, That's interesting! We do it differently（ちがう やりかたで）. We use chopsticks. Say it with me. That's interesting! We do it differently. Great! Mateo asks, Can you show me? Haru shows him how to hold chopsticks. Then Mateo shows Haru how to fold a tortilla. Riko says, Let's try it your way! Aino says, At my school, lunch is free for everyone. Let's read today's lunch menu. "Friendship Plaza Lunch. Today we have rice balls from Japan, tortillas with beans from Mexico, fish soup from Finland, and chapati from Kenya. You can use chopsticks, a fork, a spoon, or your hands. Try something new today! For dessert, there is vanilla ice cream." What is from Finland? Fish soup. What is for dessert? Vanilla ice cream. Now, phonics. Vanilla. va-NIL-la. Pajamas. pa-JA-mas. Spaghetti. spa-GHET-ti. Macaroni. mac-a-RO-ni. Say the strong part loudly and a little longer. Let's try new food together!
+  - あと: Hello, everyone! Last time, we said, How about in your country? Today, it's lunchtime on the bridge. Everyone opens a lunch box. Haru uses chopsticks. Mateo eats a tortilla with his hands. He says, In Mexico, I eat tortillas with my hands. Kiko says, That's interesting! We do it differently（ちがう やりかたで）. We use chopsticks. Say it with me. That's interesting! We do it differently. Great! Mateo asks, Can you show me? Haru shows him how to hold chopsticks. Then Mateo shows Haru how to fold a tortilla. Riko says, Let's try it your way! Aino says, At my school, lunch is free for everyone. Let's read today's lunch menu. "Friendship Plaza Lunch. Today we have rice balls from Japan, tortillas with beans from Mexico, fish soup from Finland, and chapati from Kenya. You can use chopsticks, a fork, a spoon, or your hands. Try something new today! For dessert, there is vanilla ice cream." What is from Finland? Fish soup. What is for dessert? Vanilla ice cream. Now, phonics. Vanilla. Pajamas. Spaghetti. Macaroni. Say the strong part loudly and a little longer. Let's try new food together!
+- L814 `phonics.tipJa`
+  - まえ: バニラ・パジャマ・スパゲッティ・マカロニは、英語では va-NIL-la・pa-JA-mas・spa-GHET-ti・mac-a-RO-ni と、大きい もじの ところを つよく ながく いうよ。
+  - あと: バニラ・パジャマ・スパゲッティ・マカロニは、英語では vanilla（va・「nil」・la）・pajamas（pa・「ja」・mas）・spaghetti（spa・「ghet」・ti）・macaroni（mac・a・「ro」・ni） と、大きい もじの ところを つよく ながく いうよ。
+- L814 `school.testPoints[1]`
+  - まえ: カタカナ語と 英語の 音（vanilla は va-NIL-la、spaghetti は spa-GHET-ti と まんなかを つよく）
+  - あと: カタカナ語と 英語の 音（vanilla は va・「nil」・la、spaghetti は spa・「ghet」・ti と まんなかを つよく）
+- L814 `teacher.segments[9].say`
+  - まえ: Sound time! Vanilla. va-NIL-la. Spaghetti. spa-GHET-ti. The strong part is in the middle. Make it big and a little long!
+  - あと: Sound time! Vanilla. Spaghetti. The strong part is in the middle. Make it big and a little long!
+- L814 `teacher.segments[9].subtitleEn`
+  - まえ: Sound time! Vanilla. va-NIL-la. Spaghetti. spa-GHET-ti. The strong part is in the middle. Make it big and a little long!
+  - あと: Sound time! Vanilla. Spaghetti. The strong part is in the middle. Make it big and a little long!
+- L814 `teacher.segments[9].subtitleJa`
+  - まえ: おとの じかん！ vanilla。va-NIL-la。spaghetti。spa-GHET-ti。つよい ところは まんなか。おおきく、すこし ながく いおう！
+  - あと: おとの じかん！ vanilla。vanilla（va・「nil」・la）。spaghetti。spaghetti（spa・「ghet」・ti）。つよい ところは まんなか。おおきく、すこし ながく いおう！
+- L814 `teacher.segments[10].say`
+  - まえ: Pajamas. pa-JA-mas. Macaroni. mac-a-RO-ni. Clap on the strong part. Your turn! Vanilla, pajamas, spaghetti, macaroni.
+  - あと: Pajamas. Macaroni. Clap on the strong part. Your turn! Vanilla, pajamas, spaghetti, macaroni.
+- L814 `teacher.segments[10].subtitleEn`
+  - まえ: Pajamas. pa-JA-mas. Macaroni. mac-a-RO-ni. Clap on the strong part. Your turn! Vanilla, pajamas, spaghetti, macaroni.
+  - あと: Pajamas. Macaroni. Clap on the strong part. Your turn! Vanilla, pajamas, spaghetti, macaroni.
+- L814 `teacher.segments[10].subtitleJa`
+  - まえ: pajamas。pa-JA-mas。macaroni。mac-a-RO-ni。つよい ところで てを たたこう。あなたの ばん！ vanilla、pajamas、spaghetti、macaroni。
+  - あと: pajamas。pajamas（pa・「ja」・mas）。macaroni。macaroni（mac・a・「ro」・ni）。つよい ところで てを たたこう。あなたの ばん！ vanilla、pajamas、spaghetti、macaroni。
+- L815 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, That's interesting! We do it differently. Today, we make a culture comparison chart. Riko draws a big chart on the plaza board. Japan and Finland. What's the same? What's different? Aino says, In Finland, people watch fireworks on New Year's Eve. Haru says, In Japan, we eat soba on New Year's Eve. Then Kiko says, In both countries, people celebrate New Year. Say it with me. In both countries, people celebrate New Year. Fantastic! Let's read the chart. "Culture Comparison Chart: Japan and Finland. New Year's Eve: In Japan, many people eat soba. In Finland, many people watch fireworks. School starts: April in Japan, August in Finland. Shoes at home: In both countries, people take off their shoes. Winter: Both countries have lots of snow!" When does school start in Finland? In August. What is the same? Shoes at home and snow. Everyone claps. Look! A red light runs across the bridge. The first color is back! Iris says, Thank you, friends. Every friend is a color. Now, phonics review. Energy. EN-er-gy. Camera. CAM-er-a. Idea. i-DE-a. Spaghetti. spa-GHET-ti. One color is back. Six more to go!
+  - あと: Hello, everyone! Last time, we said, That's interesting! We do it differently. Today, we make a culture comparison chart. Riko draws a big chart on the plaza board. Japan and Finland. What's the same? What's different? Aino says, In Finland, people watch fireworks on New Year's Eve. Haru says, In Japan, we eat soba on New Year's Eve. Then Kiko says, In both countries, people celebrate New Year. Say it with me. In both countries, people celebrate New Year. Fantastic! Let's read the chart. "Culture Comparison Chart: Japan and Finland. New Year's Eve: In Japan, many people eat soba. In Finland, many people watch fireworks. School starts: April in Japan, August in Finland. Shoes at home: In both countries, people take off their shoes. Winter: Both countries have lots of snow!" When does school start in Finland? In August. What is the same? Shoes at home and snow. Everyone claps. Look! A red light runs across the bridge. The first color is back! Iris says, Thank you, friends. Every friend is a color. Now, phonics review. Energy. Camera. Idea. Spaghetti. One color is back. Six more to go!
+- L815 `phonics.tipJa`
+  - まえ: カタカナ語の ふりかえり: EN-er-gy・CAM-er-a は さいしょ、i-DE-a・spa-GHET-ti は まんなかを つよく いうよ。
+  - あと: カタカナ語の ふりかえり: energy（「en」・er・gy）・camera（「cam」・er・a） は さいしょ、idea（i・「de」・a）・spaghetti（spa・「ghet」・ti） は まんなかを つよく いうよ。
+- L815 `school.testPoints[1]`
+  - まえ: カタカナ語の つよい はくの ふりかえり（EN-er-gy・CAM-er-a・i-DE-a・spa-GHET-ti）
+  - あと: カタカナ語の つよい はくの ふりかえり（energy（「en」・er・gy）・camera（「cam」・er・a）・idea（i・「de」・a）・spaghetti（spa・「ghet」・ti））
+- L815 `teacher.segments[9].say`
+  - まえ: Sound review! Remember these? EN-er-gy. CAM-er-a. Strong at the start. Say them with me!
+  - あと: Sound review! Remember these? Energy. Camera. Strong at the start. Say them with me!
+- L815 `teacher.segments[9].subtitleEn`
+  - まえ: Sound review! Remember these? EN-er-gy. CAM-er-a. Strong at the start. Say them with me!
+  - あと: Sound review! Remember these? Energy. Camera. Strong at the start. Say them with me!
+- L815 `teacher.segments[9].subtitleJa`
+  - まえ: おとの ふりかえり！ おぼえて いる？ EN-er-gy。CAM-er-a。さいしょが つよいね。いっしょに いおう！
+  - あと: おとの ふりかえり！ おぼえて いる？ energy（「en」・er・gy）。camera（「cam」・er・a）。さいしょが つよいね。いっしょに いおう！
+- L815 `teacher.segments[10].say`
+  - まえ: Now i-DE-a and spa-GHET-ti. Strong in the middle. All four! Energy, camera, idea, spaghetti!
+  - あと: Now idea and spaghetti. Strong in the middle. All four! Energy, camera, idea, spaghetti!
+- L815 `teacher.segments[10].subtitleEn`
+  - まえ: Now i-DE-a and spa-GHET-ti. Strong in the middle. All four! Energy, camera, idea, spaghetti!
+  - あと: Now idea and spaghetti. Strong in the middle. All four! Energy, camera, idea, spaghetti!
+- L815 `teacher.segments[10].subtitleJa`
+  - まえ: つぎは i-DE-a と spa-GHET-ti。まんなかが つよいよ。4つ ぜんぶ！ energy、camera、idea、spaghetti！
+  - あと: つぎは idea（i・「de」・a） と spaghetti（spa・「ghet」・ti）。まんなかが つよいよ。4つ ぜんぶ！ energy、camera、idea、spaghetti！
+- L816 `teacher.segments[9].say`
+  - まえ: Sound time! Some Japanese words are English words, too! Fun fact. English speakers make one part strong. SU-shi. TO-fu. BEN-to.
+  - あと: Sound time! Some Japanese words are English words, too! Fun fact. English speakers make one part strong. Sushi. Tofu. Bento.
+- L816 `teacher.segments[9].subtitleEn`
+  - まえ: Sound time! Some Japanese words are English words, too! Fun fact. English speakers make one part strong. SU-shi. TO-fu. BEN-to.
+  - あと: Sound time! Some Japanese words are English words, too! Fun fact. English speakers make one part strong. Sushi. Tofu. Bento.
+- L816 `teacher.segments[9].subtitleJa`
+  - まえ: おとの じかん！ えいごにも なった にほんごが あるよ！ おもしろい ことに、えいごを はなす ひとは 1つの ところを つよく いうの。SU-shi。TO-fu。BEN-to。
+  - あと: おとの じかん！ えいごにも なった にほんごが あるよ！ おもしろい ことに、えいごを はなす ひとは 1つの ところを つよく いうの。sushi（「su」・shi）。tofu（「to」・fu）。bento（「ben」・to）。
+- L816 `teacher.segments[10].say`
+  - まえ: Tempura. tem-PU-ra. The middle is strong. And look at the spelling. There's an m before the p. Your turn! Sushi, tofu, tempura, bento.
+  - あと: Tempura. The middle is strong. And look at the spelling. There's an m before the p. Your turn! Sushi, tofu, tempura, bento.
+- L816 `teacher.segments[10].subtitleEn`
+  - まえ: Tempura. tem-PU-ra. The middle is strong. And look at the spelling. There's an m before the p. Your turn! Sushi, tofu, tempura, bento.
+  - あと: Tempura. The middle is strong. And look at the spelling. There's an m before the p. Your turn! Sushi, tofu, tempura, bento.
+- L816 `teacher.segments[10].subtitleJa`
+  - まえ: tempura。tem-PU-ra。まんなかが つよいよ。つづりも みて。p の まえは m だよ。あなたの ばん！ sushi、tofu、tempura、bento。
+  - あと: tempura。tempura（tem・「pu」・ra）。まんなかが つよいよ。つづりも みて。p の まえは m だよ。あなたの ばん！ sushi、tofu、tempura、bento。
+- L817 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, Onigiri is a kind of rice ball. Today, Kiko takes out a beautiful square cloth. Amara asks, What is it used for? Kiko says, A furoshiki is used for wrapping things. Say it with me. A furoshiki is used for wrapping things. Great! It's made of cloth. You can carry a lunch box in it. Kiko ties the corners, and it becomes a bag! Haru shows a paper fan. It's used for cooling your face. Riko shows chopsticks. They're used for eating. Let's read the labels at the Japan table. "Japanese Tools. Furoshiki: It's used for wrapping and carrying things. It's made of cloth. You can use it again and again. Uchiwa: It's a paper fan. It's used for cooling your face on hot days. Chopsticks: They're used for eating. Please touch them and try!" What is a furoshiki made of? Cloth. What is an uchiwa used for? Cooling your face. Now, phonics. These Japanese words are English words, too! Origami. In English, we say o-ri-GA-mi. Futon. We write f u for fu. Kimono. ki-MO-no. Emoji. We write j i for ji. Let's wrap something together!
+  - あと: Hello, everyone! Last time, we said, Onigiri is a kind of rice ball. Today, Kiko takes out a beautiful square cloth. Amara asks, What is it used for? Kiko says, A furoshiki is used for wrapping things. Say it with me. A furoshiki is used for wrapping things. Great! It's made of cloth. You can carry a lunch box in it. Kiko ties the corners, and it becomes a bag! Haru shows a paper fan. It's used for cooling your face. Riko shows chopsticks. They're used for eating. Let's read the labels at the Japan table. "Japanese Tools. Furoshiki: It's used for wrapping and carrying things. It's made of cloth. You can use it again and again. Uchiwa: It's a paper fan. It's used for cooling your face on hot days. Chopsticks: They're used for eating. Please touch them and try!" What is a furoshiki made of? Cloth. What is an uchiwa used for? Cooling your face. Now, phonics. These Japanese words are English words, too! Origami. In English, we say origami. Futon. We write f u for fu. Kimono. Emoji. We write j i for ji. Let's wrap something together!
+- L817 `teacher.segments[9].say`
+  - まえ: Sound time! More Japanese words in English. Listen to the English way. or-i-GA-mi. FU-ton. ki-MO-no. e-MO-ji.
+  - あと: Sound time! More Japanese words in English. Listen to the English way. Origami. Futon. Kimono. Emoji.
+- L817 `teacher.segments[9].subtitleEn`
+  - まえ: Sound time! More Japanese words in English. Listen to the English way. or-i-GA-mi. FU-ton. ki-MO-no. e-MO-ji.
+  - あと: Sound time! More Japanese words in English. Listen to the English way. Origami. Futon. Kimono. Emoji.
+- L817 `teacher.segments[9].subtitleJa`
+  - まえ: おとの じかん！ えいごに なった にほんごが まだ あるよ。えいごの いいかたを きいてね。or-i-GA-mi。FU-ton。ki-MO-no。e-MO-ji。
+  - あと: おとの じかん！ えいごに なった にほんごが まだ あるよ。えいごの いいかたを きいてね。origami（or・i・「ga」・mi）。futon（「fu」・ton）。kimono（ki・「mo」・no）。emoji（e・「mo」・ji）。
+- L818 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, A furoshiki is used for wrapping things. Today, our new friends ask, When is the best time to visit Japan? Riko shows a photo of pink trees. You can see cherry blossoms in spring. Say it with me. You can see cherry blossoms in spring. Wonderful! Haru says, In summer, you can watch fireworks. Kiko says, I think fall is the best. The leaves turn red. Aino says, In Finland, the summer days are very long. Let's read Riko's season guide. "Japan in Four Seasons. In spring, you can see cherry blossoms. People have picnics under the trees. In summer, you can watch fireworks and write wishes for Tanabata. In fall, the leaves turn red and yellow. In winter, you can see snow festivals in the north. Every season is special!" What can you see in spring? Cherry blossoms. What do people write for Tanabata? Wishes. Now, phonics. These words came from Japan. Haiku. A short Japanese poem. Karaoke. In English, people say carry-OH-key. Tsunami. A very big wave from the sea. We write t s u. Samurai. SA-mu-rai. Let's write a haiku about spring!
+  - あと: Hello, everyone! Last time, we said, A furoshiki is used for wrapping things. Today, our new friends ask, When is the best time to visit Japan? Riko shows a photo of pink trees. You can see cherry blossoms in spring. Say it with me. You can see cherry blossoms in spring. Wonderful! Haru says, In summer, you can watch fireworks. Kiko says, I think fall is the best. The leaves turn red. Aino says, In Finland, the summer days are very long. Let's read Riko's season guide. "Japan in Four Seasons. In spring, you can see cherry blossoms. People have picnics under the trees. In summer, you can watch fireworks and write wishes for Tanabata. In fall, the leaves turn red and yellow. In winter, you can see snow festivals in the north. Every season is special!" What can you see in spring? Cherry blossoms. What do people write for Tanabata? Wishes. Now, phonics. These words came from Japan. Haiku. A short Japanese poem. Karaoke. In English, people say karaoke. Tsunami. A very big wave from the sea. We write t s u. Samurai. Let's write a haiku about spring!
+- L818 `teacher.segments[9].say`
+  - まえ: Sound time! Haiku, karaoke, tsunami, samurai. They're English words now! Listen to the English way. HAI-ku. carry-OH-key. SAM-u-rai.
+  - あと: Sound time! Haiku, karaoke, tsunami, samurai. They're English words now! Listen to the English way. Haiku. Karaoke. Samurai.
+- L818 `teacher.segments[9].subtitleEn`
+  - まえ: Sound time! Haiku, karaoke, tsunami, samurai. They're English words now! Listen to the English way. HAI-ku. carry-OH-key. SAM-u-rai.
+  - あと: Sound time! Haiku, karaoke, tsunami, samurai. They're English words now! Listen to the English way. Haiku. Karaoke. Samurai.
+- L818 `teacher.segments[9].subtitleJa`
+  - まえ: おとの じかん！ haiku、karaoke、tsunami、samurai。いまでは えいごの ことばでも あるよ！ えいごの いいかたを きいてね。HAI-ku。carry-OH-key。SAM-u-rai。
+  - あと: おとの じかん！ haiku、karaoke、tsunami、samurai。いまでは えいごの ことばでも あるよ！ えいごの いいかたを きいてね。haiku（「hai」・ku）。karaoke（carry・「oh」・key）。samurai（「sam」・u・rai）。
+- L818 `teacher.segments[10].say`
+  - まえ: Tsunami. tsu-NA-mi. It's a word for a very big wave. Safety tip. Go to high ground with grown-ups. Spelling tip. It starts with t, s. Your turn! Haiku, karaoke, tsunami, samurai.
+  - あと: Tsunami. It's a word for a very big wave. Safety tip. Go to high ground with grown-ups. Spelling tip. It starts with t, s. Your turn! Haiku, karaoke, tsunami, samurai.
+- L818 `teacher.segments[10].subtitleEn`
+  - まえ: Tsunami. tsu-NA-mi. It's a word for a very big wave. Safety tip. Go to high ground with grown-ups. Spelling tip. It starts with t, s. Your turn! Haiku, karaoke, tsunami, samurai.
+  - あと: Tsunami. It's a word for a very big wave. Safety tip. Go to high ground with grown-ups. Spelling tip. It starts with t, s. Your turn! Haiku, karaoke, tsunami, samurai.
+- L818 `teacher.segments[10].subtitleJa`
+  - まえ: tsunami。tsu-NA-mi。とても おおきな なみの ことば。あんぜんの コツ。おとなと いっしょに たかい ところへ いこう。つづりの コツ。t、s で はじまるよ。あなたの ばん！ haiku、karaoke、tsunami、samurai。
+  - あと: tsunami。tsunami（tsu・「na」・mi）。とても おおきな なみの ことば。あんぜんの コツ。おとなと いっしょに たかい ところへ いこう。つづりの コツ。t、s で はじまるよ。あなたの ばん！ haiku、karaoke、tsunami、samurai。
+- L819 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, You can see cherry blossoms in spring. Today, everyone talks about their town. Haru stands up and says, Let me tell you about my town. Say it with me. Let me tell you about my town. Great! Haru says, My town has a big river and a famous festival. Amara asks, What's special about your town? Riko says, We have a beautiful old temple. Mateo says, My town has a big market and colorful houses. Iris says, You don't need to say your address. Just tell us about the fun places. Let's read Haru's town speech. "Let me tell you about my town. My town has a big river. In summer, there is a famous festival by the river. People dance and eat shaved ice. There is also a judo club at the park. I go there every Saturday. My town is small, but I love it!" What is in Haru's town? A big river. When does Haru go to judo? Every Saturday. Now, phonics. These words came from Japan, too. Judo. We write j u. Manga. Japanese comics. Anime. In English, people say AN-i-may. Ninja. We write j a. Let's tell our friends more about Japan!
+  - あと: Hello, everyone! Last time, we said, You can see cherry blossoms in spring. Today, everyone talks about their town. Haru stands up and says, Let me tell you about my town. Say it with me. Let me tell you about my town. Great! Haru says, My town has a big river and a famous festival. Amara asks, What's special about your town? Riko says, We have a beautiful old temple. Mateo says, My town has a big market and colorful houses. Iris says, You don't need to say your address. Just tell us about the fun places. Let's read Haru's town speech. "Let me tell you about my town. My town has a big river. In summer, there is a famous festival by the river. People dance and eat shaved ice. There is also a judo club at the park. I go there every Saturday. My town is small, but I love it!" What is in Haru's town? A big river. When does Haru go to judo? Every Saturday. Now, phonics. These words came from Japan, too. Judo. We write j u. Manga. Japanese comics. Anime. In English, people say anime. Ninja. We write j a. Let's tell our friends more about Japan!
+- L819 `teacher.segments[9].say`
+  - まえ: Sound time! Judo, manga, anime, ninja. English speakers love these words! The English way. JU-do. MAN-ga. NIN-ja.
+  - あと: Sound time! Judo, manga, anime, ninja. English speakers love these words! The English way. Judo. Manga. Ninja.
+- L819 `teacher.segments[9].subtitleEn`
+  - まえ: Sound time! Judo, manga, anime, ninja. English speakers love these words! The English way. JU-do. MAN-ga. NIN-ja.
+  - あと: Sound time! Judo, manga, anime, ninja. English speakers love these words! The English way. Judo. Manga. Ninja.
+- L819 `teacher.segments[9].subtitleJa`
+  - まえ: おとの じかん！ judo、manga、anime、ninja。えいごを はなす ひとが だいすきな ことば！ えいごの いいかた。JU-do。MAN-ga。NIN-ja。
+  - あと: おとの じかん！ judo、manga、anime、ninja。えいごを はなす ひとが だいすきな ことば！ えいごの いいかた。judo（「ju」・do）。manga（「man」・ga）。ninja（「nin」・ja）。
+- L819 `teacher.segments[10].say`
+  - まえ: Anime. AN-i-may. Strong at the start! Spelling tip. Judo and ninja use the letter j. Your turn! Judo, manga, anime, ninja.
+  - あと: Anime. Strong at the start! Spelling tip. Judo and ninja use the letter j. Your turn! Judo, manga, anime, ninja.
+- L819 `teacher.segments[10].subtitleEn`
+  - まえ: Anime. AN-i-may. Strong at the start! Spelling tip. Judo and ninja use the letter j. Your turn! Judo, manga, anime, ninja.
+  - あと: Anime. Strong at the start! Spelling tip. Judo and ninja use the letter j. Your turn! Judo, manga, anime, ninja.
+- L819 `teacher.segments[10].subtitleJa`
+  - まえ: anime。AN-i-may。さいしょが つよいよ！ つづりの コツ。judo と ninja は j の もじを つかうよ。あなたの ばん！ judo、manga、anime、ninja。
+  - あと: anime。anime（「an」・i・may）。さいしょが つよいよ！ つづりの コツ。judo と ninja は j の もじを つかうよ。あなたの ばん！ judo、manga、anime、ninja。
+- L820 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, Let me tell you about my town. Today, we make a Japan guide video with Iris's camera. Birimo is the camera operator. Kiko smiles at the camera and says, Welcome to Japan! Let me show you around. Say it with me. Welcome to Japan! Let me show you around. Fantastic! Riko shows a picture of a shrine. This is a shrine. You can make a wish here. Haru shows tempura and onigiri. At the end, everyone waves. Thank you for watching! See you in Japan! Oh no, Birimo's camera is upside down! Let's try again. Let's read the video plan. "Japan Guide Video Plan. Scene one: Kiko says welcome. Scene two: Riko shows a shrine. Scene three: Haru explains tempura and onigiri. Scene four: Everyone shows origami and emoji cards. Last scene: Everyone waves and says goodbye. Camera: Birimo. Please hold the camera the right way!" Who shows a shrine? Riko. Who holds the camera? Birimo. After the video, an orange light runs across the bridge. The second color is back! Now, phonics review. Tempura. Before p, write m. Emoji. We write j i. Tsunami. We write t s u. Allergy. AL-ler-gy. Museum. mu-SE-um. Two colors are back. Let's keep going!
+  - あと: Hello, everyone! Last time, we said, Let me tell you about my town. Today, we make a Japan guide video with Iris's camera. Birimo is the camera operator. Kiko smiles at the camera and says, Welcome to Japan! Let me show you around. Say it with me. Welcome to Japan! Let me show you around. Fantastic! Riko shows a picture of a shrine. This is a shrine. You can make a wish here. Haru shows tempura and onigiri. At the end, everyone waves. Thank you for watching! See you in Japan! Oh no, Birimo's camera is upside down! Let's try again. Let's read the video plan. "Japan Guide Video Plan. Scene one: Kiko says welcome. Scene two: Riko shows a shrine. Scene three: Haru explains tempura and onigiri. Scene four: Everyone shows origami and emoji cards. Last scene: Everyone waves and says goodbye. Camera: Birimo. Please hold the camera the right way!" Who shows a shrine? Riko. Who holds the camera? Birimo. After the video, an orange light runs across the bridge. The second color is back! Now, phonics review. Tempura. Before p, write m. Emoji. We write j i. Tsunami. We write t s u. Allergy. Museum. Two colors are back. Let's keep going!
+- L820 `phonics.tipJa`
+  - まえ: ふりかえり: tempura は p の まえが m、emoji は ji、tsunami は tsu。カタカナ語の allergy は AL-ler-gy、museum は mu-SE-um と つよく いうよ。
+  - あと: ふりかえり: tempura は p の まえが m、emoji は ji、tsunami は tsu。カタカナ語の allergy は 「al」・ler・gy、museum は mu・「se」・um と つよく いうよ。
+- L820 `school.testPoints[1]`
+  - まえ: 英語に なった 日本語と カタカナ語の ふりかえり（tempura・emoji・tsunami・AL-ler-gy・mu-SE-um）
+  - あと: 英語に なった 日本語と カタカナ語の ふりかえり（tempura・emoji・tsunami・allergy（「al」・ler・gy）・museum（mu・「se」・um））
+- L820 `teacher.segments[10].say`
+  - まえ: Now the strong parts. AL-ler-gy. Strong at the start. mu-SE-um. Strong in the middle. Your turn! Allergy, museum.
+  - あと: Now the strong parts. Allergy. Strong at the start. Museum. Strong in the middle. Your turn! Allergy, museum.
+- L820 `teacher.segments[10].subtitleEn`
+  - まえ: Now the strong parts. AL-ler-gy. Strong at the start. mu-SE-um. Strong in the middle. Your turn! Allergy, museum.
+  - あと: Now the strong parts. Allergy. Strong at the start. Museum. Strong in the middle. Your turn! Allergy, museum.
+- L820 `teacher.segments[10].subtitleJa`
+  - まえ: つぎは つよい ところ。AL-ler-gy。さいしょが つよい。mu-SE-um。まんなかが つよい。あなたの ばん！ allergy、museum。
+  - あと: つぎは つよい ところ。allergy（「al」・ler・gy）。さいしょが つよい。museum（mu・「se」・um）。まんなかが つよい。あなたの ばん！ allergy、museum。
+- L825 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, First, it's fun. Second, it's good for our health. Today is Opinion Corner on the Rainbow Bridge! There is a little stage in the middle of Friendship Plaza. Each friend gives an opinion with two reasons. Kiko goes first. I think picnics are the best. First, the food is tasty. Second, we can play outside. Say it with me. I think picnics are the best. First, the food is tasty. Second, we can play outside. Fantastic! Then Kiko says, Thank you for listening. Do you agree? Mateo says, That's a good point! Kiko says, Thank you. Look! The bridge is shining. The yellow color is back! Let's read the Opinion Corner program. "Opinion Corner on the Bridge. Speaker one, Kiko: Picnics are the best. Speaker two, Mateo: Drawing is a great hobby. Speaker three, Aino: Everyone should try a sauna. Speaker four, Birimo: Snacks are important. Each speaker has one minute. Please listen quietly and clap at the end." How long does each speaker have? One minute. What is Mateo's topic? Drawing. Now, phonics. We can SEE FIREWORKS in SUMMER. Can is soft. What do you THINK of my IDEA? Of is tiny. Ninja. English speakers use this Japanese word too. Vitamin. VI-ta-min. Say the VI part strongly. Great speeches, everyone!
+  - あと: Hello, everyone! Last time, we said, First, it's fun. Second, it's good for our health. Today is Opinion Corner on the Rainbow Bridge! There is a little stage in the middle of Friendship Plaza. Each friend gives an opinion with two reasons. Kiko goes first. I think picnics are the best. First, the food is tasty. Second, we can play outside. Say it with me. I think picnics are the best. First, the food is tasty. Second, we can play outside. Fantastic! Then Kiko says, Thank you for listening. Do you agree? Mateo says, That's a good point! Kiko says, Thank you. Look! The bridge is shining. The yellow color is back! Let's read the Opinion Corner program. "Opinion Corner on the Bridge. Speaker one, Kiko: Picnics are the best. Speaker two, Mateo: Drawing is a great hobby. Speaker three, Aino: Everyone should try a sauna. Speaker four, Birimo: Snacks are important. Each speaker has one minute. Please listen quietly and clap at the end." How long does each speaker have? One minute. What is Mateo's topic? Drawing. Now, phonics. We can SEE FIREWORKS in SUMMER. Can is soft. What do you THINK of my IDEA? Of is tiny. Ninja. English speakers use this Japanese word too. Vitamin. Say the VI part strongly. Great speeches, everyone!
+- L825 `school.testPoints[1]`
+  - まえ: まとめ: よわく いう can・of、英語に なった 日本語（ninja）、カタカナと ちがう 強勢（VI-ta-min）
+  - あと: まとめ: よわく いう can・of、英語に なった 日本語（ninja）、カタカナと ちがう 強勢（vitamin（「vi」・ta・min））
+- L825 `teacher.segments[10].say`
+  - まえ: Ninja is a Japanese word in English, too. NIN-ja. And vitamin. VI-ta-min. The first part is strong, the rest is short. Your turn! Ninja. Vitamin.
+  - あと: Ninja is a Japanese word in English, too. Ninja. And vitamin. The first part is strong, the rest is short. Your turn! Ninja. Vitamin.
+- L825 `teacher.segments[10].subtitleEn`
+  - まえ: Ninja is a Japanese word in English, too. NIN-ja. And vitamin. VI-ta-min. The first part is strong, the rest is short. Your turn! Ninja. Vitamin.
+  - あと: Ninja is a Japanese word in English, too. Ninja. And vitamin. The first part is strong, the rest is short. Your turn! Ninja. Vitamin.
+- L825 `teacher.segments[10].subtitleJa`
+  - まえ: ninja は 英語でも つかう 日本の ことば。NIN-ja。そして vitamin。VI-ta-min。さいしょが つよくて、あとは みじかく。あなたの ばん！ ninja。vitamin。
+  - あと: ninja は 英語でも つかう 日本の ことば。ninja（「nin」・ja）。そして vitamin。vitamin（「vi」・ta・min）。さいしょが つよくて、あとは みじかく。あなたの ばん！ ninja。vitamin。
+- L830 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, Have you ever made sushi? Today, we use two big skills from Stage 3. We explain, and we give advice. Do you remember the Green Laboratory? We said, This chair is made of wood. And in the Village of Springs, we said, You should drink more water. Now, Riko shows Aino an origami frog. It's made of paper. You should try it! Say it with me. It's made of paper. You should try it! Wonderful! Then Haru shows Mateo a kendama. This is a kendama. It's used for playing. Mateo tries, but the ball falls. Haru says, It's a little difficult. You should practice every day. Let's read the label on the kendama box. "Kendama. A Japanese toy. It's made of wood. There is a ball on a string and three cups. Swing the ball up and catch it in a cup. It looks easy, but it's difficult at first. Practice for ten minutes every day. Soon you can do amazing tricks!" What is it made of? Wood. How many cups are there? Three. Look! The bridge is shining. The green color is back! Now, phonics. Keep in touch. Kee-pin-touch. I want to SWIM in the SEA. To is weak. Origami. English speakers use this Japanese word too. Video. VID-e-o. Say the VID part strongly. You should try it, too!
+  - あと: Hello, everyone! Last time, we said, Have you ever made sushi? Today, we use two big skills from Stage 3. We explain, and we give advice. Do you remember the Green Laboratory? We said, This chair is made of wood. And in the Village of Springs, we said, You should drink more water. Now, Riko shows Aino an origami frog. It's made of paper. You should try it! Say it with me. It's made of paper. You should try it! Wonderful! Then Haru shows Mateo a kendama. This is a kendama. It's used for playing. Mateo tries, but the ball falls. Haru says, It's a little difficult. You should practice every day. Let's read the label on the kendama box. "Kendama. A Japanese toy. It's made of wood. There is a ball on a string and three cups. Swing the ball up and catch it in a cup. It looks easy, but it's difficult at first. Practice for ten minutes every day. Soon you can do amazing tricks!" What is it made of? Wood. How many cups are there? Three. Look! The bridge is shining. The green color is back! Now, phonics. Keep in touch. Kee-pin-touch. I want to SWIM in the SEA. To is weak. Origami. English speakers use this Japanese word too. Video. Say the VID part strongly. You should try it, too!
+- L830 `school.testPoints[1]`
+  - まえ: まとめ: keep in touch（つながる）・to（よわく）・origami（英語に なった 日本語）・VID-e-o（強勢）
+  - あと: まとめ: keep in touch（つながる）・to（よわく）・origami（英語に なった 日本語）・video（「vid」・e・o／強勢）
+- L830 `teacher.segments[10].say`
+  - まえ: Origami is a Japanese word in English, too. Or-i-GA-mi. And video. VID-e-o. In video, the first part is strong. Your turn! Origami. Video.
+  - あと: Origami is a Japanese word in English, too. Origami. And video. In video, the first part is strong. Your turn! Origami. Video.
+- L830 `teacher.segments[10].subtitleEn`
+  - まえ: Origami is a Japanese word in English, too. Or-i-GA-mi. And video. VID-e-o. In video, the first part is strong. Your turn! Origami. Video.
+  - あと: Origami is a Japanese word in English, too. Origami. And video. In video, the first part is strong. Your turn! Origami. Video.
+- L830 `teacher.segments[10].subtitleJa`
+  - まえ: origami は 英語でも つかう 日本の ことば。Or-i-GA-mi。そして video。VID-e-o。video は さいしょが つよいよ。あなたの ばん！ origami。video。
+  - あと: origami は 英語でも つかう 日本の ことば。Origami（or・i・「ga」・mi）。そして video。video（「vid」・e・o）。video は さいしょが つよいよ。あなたの ばん！ origami。video。
+- L835 `teacher.segments[10].say`
+  - まえ: And haiku, a short poem from Japan. English speakers say HAI-ku. Your turn! Disagreement. Nice to meet you. Can I ask a question? Haiku.
+  - あと: And haiku, a short poem from Japan. English speakers say haiku. Your turn! Disagreement. Nice to meet you. Can I ask a question? Haiku.
+- L835 `teacher.segments[10].subtitleEn`
+  - まえ: And haiku, a short poem from Japan. English speakers say HAI-ku. Your turn! Disagreement. Nice to meet you. Can I ask a question? Haiku.
+  - あと: And haiku, a short poem from Japan. English speakers say haiku. Your turn! Disagreement. Nice to meet you. Can I ask a question? Haiku.
+- L835 `teacher.segments[10].subtitleJa`
+  - まえ: それから haiku、日本の みじかい し。英語では HAI-ku と いうよ。あなたの ばん！ disagreement。nice to meet you。can I ask a question？ haiku。
+  - あと: それから haiku、日本の みじかい し。英語では haiku（「hai」・ku） と いうよ。あなたの ばん！ disagreement。nice to meet you。can I ask a question？ haiku。
+- L836 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, Welcome to the friendship festival! The festival was a big success. Now, our new friends are going home soon. So we're writing letters. Haru writes to his pen pal Leo, and Riko writes to Aino. Haru starts his letter like this. Dear friend, thank you for sharing your culture with me. Say it with me. Dear friend, thank you for sharing your culture with me. Great! Then he writes, I enjoyed learning about your school. At the end, he writes, Please write back soon. Your friend, Haru. Remember, we don't write our address or our school name. Let's read Riko's letter to Aino. "Dear Aino, Thank you for sharing your culture with me. I enjoyed learning about your school. I was surprised to hear you start school at age seven! Your winter game was so much fun. Someday, I want to see the long summer days in Finland. Could you send me a photo of the snow? Please write back soon. Your friend, Riko" When do children in Finland start school? At age seven. What does Riko ask for? A photo of the snow. Now, phonics. Piano. pi-AN-o. Sushi. A Japanese word in English. Let's ask them to help. Them is small and quick. Could you. Could-joo. Thankfulness. Thank plus ful plus ness. My heart is full of thankfulness!
+  - あと: Hello, everyone! Last time, we said, Welcome to the friendship festival! The festival was a big success. Now, our new friends are going home soon. So we're writing letters. Haru writes to his pen pal Leo, and Riko writes to Aino. Haru starts his letter like this. Dear friend, thank you for sharing your culture with me. Say it with me. Dear friend, thank you for sharing your culture with me. Great! Then he writes, I enjoyed learning about your school. At the end, he writes, Please write back soon. Your friend, Haru. Remember, we don't write our address or our school name. Let's read Riko's letter to Aino. "Dear Aino, Thank you for sharing your culture with me. I enjoyed learning about your school. I was surprised to hear you start school at age seven! Your winter game was so much fun. Someday, I want to see the long summer days in Finland. Could you send me a photo of the snow? Please write back soon. Your friend, Riko" When do children in Finland start school? At age seven. What does Riko ask for? A photo of the snow. Now, phonics. Piano. Sushi. A Japanese word in English. Let's ask them to help. Them is small and quick. Could you. Could-joo. Thankfulness. Thank plus ful plus ness. My heart is full of thankfulness!
+- L836 `phonics.tipJa`
+  - まえ: piano は pi-AN-o と AN を つよく。sushi は 英語でも つかう 日本語。Let's ask them to help の them は よわく。could you は「クッジュー」。thank＋ful＋ness で thankfulness だよ。
+  - あと: piano は pi・「an」・o と AN を つよく。sushi は 英語でも つかう 日本語。Let's ask them to help の them は よわく。could you は「クッジュー」。thank＋ful＋ness で thankfulness だよ。
+- L836 `teacher.segments[9].say`
+  - まえ: Sound review! Piano. Pi-AN-o. The middle is strong. Sushi, SU-shi. In Let's ask them to help, them is weak and quick. Could you sounds like could-joo.
+  - あと: Sound review! Piano. The middle is strong. Sushi. In Let's ask them to help, them is weak and quick. Could you sounds like could-joo.
+- L836 `teacher.segments[9].subtitleEn`
+  - まえ: Sound review! Piano. Pi-AN-o. The middle is strong. Sushi, SU-shi. In Let's ask them to help, them is weak and quick. Could you sounds like could-joo.
+  - あと: Sound review! Piano. The middle is strong. Sushi. In Let's ask them to help, them is weak and quick. Could you sounds like could-joo.
+- L836 `teacher.segments[9].subtitleJa`
+  - まえ: おとの ふりかえり！ piano は pi-AN-o。まんなかが つよいよ。sushi は SU-shi。Let's ask them to help の them は よわく みじかく。could you は「クッジュー」みたいに きこえるよ。
+  - あと: おとの ふりかえり！ piano は pi・「an」・o。まんなかが つよいよ。sushi は 「su」・shi。Let's ask them to help の them は よわく みじかく。could you は「クッジュー」みたいに きこえるよ。
+- L837 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, Dear friend, thank you for sharing your culture with me. Today, Iris has an idea. She says, This bridge connects many countries. Let's make a question box for children around the world! Good questions help us learn. Kiko asks her first question. What do children in your country do for fun? Say it with me. What do children in your country do for fun? Excellent! Haru asks, What time does school start in your country? Riko asks, What's a popular food in your country? Mateo answers, Tacos are popular in Mexico. Then Riko asks a follow-up question. What do you put in your tacos? Let's read the card on the question box. "The World Question Box. Write one question on a card. Ask about school, food, games, or holidays. Good questions start with What, When, Where, Why, or How. Please don't ask for names or addresses. Every week, children from other countries will answer. Then you can ask a follow-up question!" What words do good questions start with? What, When, Where, Why, or How. What should you not ask for? Names or addresses. Now, phonics. Calendar. CAL-en-dar. Kimono. A Japanese word in English. Do you want rice or bread? Or is small and quick. Take care. Say the k sound only once. Unhelpful. Un plus help plus ful. Keep asking good questions!
+  - あと: Hello, everyone! Last time, we said, Dear friend, thank you for sharing your culture with me. Today, Iris has an idea. She says, This bridge connects many countries. Let's make a question box for children around the world! Good questions help us learn. Kiko asks her first question. What do children in your country do for fun? Say it with me. What do children in your country do for fun? Excellent! Haru asks, What time does school start in your country? Riko asks, What's a popular food in your country? Mateo answers, Tacos are popular in Mexico. Then Riko asks a follow-up question. What do you put in your tacos? Let's read the card on the question box. "The World Question Box. Write one question on a card. Ask about school, food, games, or holidays. Good questions start with What, When, Where, Why, or How. Please don't ask for names or addresses. Every week, children from other countries will answer. Then you can ask a follow-up question!" What words do good questions start with? What, When, Where, Why, or How. What should you not ask for? Names or addresses. Now, phonics. Calendar. Kimono. A Japanese word in English. Do you want rice or bread? Or is small and quick. Take care. Say the k sound only once. Unhelpful. Un plus help plus ful. Keep asking good questions!
+- L837 `phonics.tipJa`
+  - まえ: calendar は CAL-en-dar と CAL を つよく。kimono は 英語でも つかう 日本語。rice or bread の or は よわく。take care は k の おとを 1かいだけ。un＋help＋ful で unhelpful だよ。
+  - あと: calendar は 「cal」・en・dar と CAL を つよく。kimono は 英語でも つかう 日本語。rice or bread の or は よわく。take care は k の おとを 1かいだけ。un＋help＋ful で unhelpful だよ。
+- L837 `teacher.segments[9].say`
+  - まえ: Sound review! Calendar. CAL-en-dar. Kimono, ki-MO-no. In rice or bread, or is weak. Take care has just one k sound. Tay-care.
+  - あと: Sound review! Calendar. Kimono. In rice or bread, or is weak. Take care has just one k sound. Tay-care.
+- L837 `teacher.segments[9].subtitleEn`
+  - まえ: Sound review! Calendar. CAL-en-dar. Kimono, ki-MO-no. In rice or bread, or is weak. Take care has just one k sound. Tay-care.
+  - あと: Sound review! Calendar. Kimono. In rice or bread, or is weak. Take care has just one k sound. Tay-care.
+- L837 `teacher.segments[9].subtitleJa`
+  - まえ: おとの ふりかえり！ calendar は CAL-en-dar、さいしょが つよいよ。kimono は ki-MO-no。rice or bread の or は よわく。take care の k の おとは 1かい だけ。テイケア。
+  - あと: おとの ふりかえり！ calendar は 「cal」・en・dar、さいしょが つよいよ。kimono は ki・「mo」・no。rice or bread の or は よわく。take care の k の おとは 1かい だけ。テイケア。
+- L838 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, What do children in your country do for fun? Today, we are writing an introduction to Japan for the World Question Box. Riko starts with a big fact. Japan has four seasons. Say it with me. Japan has four seasons. Wonderful! Then she writes about her town. In my town, there is a big festival in summer. A good introduction has a beginning, some facts, and an ending. Let's read Riko's draft. "My Japan. Japan has four seasons. In spring, you can see cherry blossoms. In summer, we watch fireworks. In fall, the leaves turn red and yellow. In winter, it snows in many places. In my town, there is a big festival in summer. People in Japan say itadakimasu before meals. It means thank you for the food. Please visit Japan someday!" What can you see in spring? Cherry blossoms. What does itadakimasu mean? Thank you for the food. Count the sentences. There are nine. Perfect! Now, phonics. Hamburger. HAM-bur-ger. Judo. A Japanese word in English. We eat lunch at school. At is small and quick. Made of. Made-of, the words hold hands. Unhappiness. Un plus happy, change the y to i, plus ness. Japan is a wonderful place to introduce!
+  - あと: Hello, everyone! Last time, we said, What do children in your country do for fun? Today, we are writing an introduction to Japan for the World Question Box. Riko starts with a big fact. Japan has four seasons. Say it with me. Japan has four seasons. Wonderful! Then she writes about her town. In my town, there is a big festival in summer. A good introduction has a beginning, some facts, and an ending. Let's read Riko's draft. "My Japan. Japan has four seasons. In spring, you can see cherry blossoms. In summer, we watch fireworks. In fall, the leaves turn red and yellow. In winter, it snows in many places. In my town, there is a big festival in summer. People in Japan say itadakimasu before meals. It means thank you for the food. Please visit Japan someday!" What can you see in spring? Cherry blossoms. What does itadakimasu mean? Thank you for the food. Count the sentences. There are nine. Perfect! Now, phonics. Hamburger. Judo. A Japanese word in English. We eat lunch at school. At is small and quick. Made of. Made-of, the words hold hands. Unhappiness. Un plus happy, change the y to i, plus ness. Japan is a wonderful place to introduce!
+- L838 `phonics.tipJa`
+  - まえ: hamburger は HAM-bur-ger と HAM を つよく。judo は 英語でも つかう 日本語。lunch at school の at は よわく。made of は「メイダヴ」と つながる。un＋happy＋ness で unhappiness（y を i に）だよ。
+  - あと: hamburger は 「ham」・bur・ger と HAM を つよく。judo は 英語でも つかう 日本語。lunch at school の at は よわく。made of は「メイダヴ」と つながる。un＋happy＋ness で unhappiness（y を i に）だよ。
+- L838 `teacher.segments[9].say`
+  - まえ: Sound review! Hamburger. HAM-bur-ger. Judo, JU-do. In We eat lunch at school, at is weak and quick. Made of sounds like may-dov.
+  - あと: Sound review! Hamburger. Judo. In We eat lunch at school, at is weak and quick. Made of sounds like may-dov.
+- L838 `teacher.segments[9].subtitleEn`
+  - まえ: Sound review! Hamburger. HAM-bur-ger. Judo, JU-do. In We eat lunch at school, at is weak and quick. Made of sounds like may-dov.
+  - あと: Sound review! Hamburger. Judo. In We eat lunch at school, at is weak and quick. Made of sounds like may-dov.
+- L838 `teacher.segments[9].subtitleJa`
+  - まえ: おとの ふりかえり！ hamburger は HAM-bur-ger。judo は JU-do。We eat lunch at school の at は よわく みじかく。made of は「メイダヴ」みたいに きこえるよ。
+  - あと: おとの ふりかえり！ hamburger は 「ham」・bur・ger。judo は 「ju」・do。We eat lunch at school の at は よわく みじかく。made of は「メイダヴ」みたいに きこえるよ。
+- L839 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, Japan has four seasons. Today is our goodbye walk on the Rainbow Bridge. Kiko gives Amara a little box of mochi. She explains, Mochi is a kind of rice cake. I think you'll love it because it's soft and sweet. Say it with me. Mochi is a kind of rice cake. I think you'll love it because it's soft and sweet. Great! Haru adds, We eat it to celebrate New Year. Amara says, Asante! That means thank you. Then Birimo stops and points far away. Look! What's that light over there? Riko says, It must be a lighthouse! Iris smiles and says, Yes. That is the Lighthouse of Ideas. Let's read Iris's goodbye card. "Dear friends, Thank you for visiting the Rainbow Bridge. You shared your food, your games, and your kind words. Now six colors are bright again. Tomorrow, the last color will come back. Far away, you can see a light. It shines from a lighthouse by the sea. Follow the light, and keep sharing your ideas. Love, Iris" How many colors are bright now? Six. Where does the light come from? A lighthouse by the sea. Now, phonics. Pajamas. pa-JA-mas. Manga. A Japanese word in English. What do you think of my idea? Of is small and quick. All over. All-over, the words hold hands. Disrespectful. Dis plus respect plus ful. What a beautiful goodbye walk!
+  - あと: Hello, everyone! Last time, we said, Japan has four seasons. Today is our goodbye walk on the Rainbow Bridge. Kiko gives Amara a little box of mochi. She explains, Mochi is a kind of rice cake. I think you'll love it because it's soft and sweet. Say it with me. Mochi is a kind of rice cake. I think you'll love it because it's soft and sweet. Great! Haru adds, We eat it to celebrate New Year. Amara says, Asante! That means thank you. Then Birimo stops and points far away. Look! What's that light over there? Riko says, It must be a lighthouse! Iris smiles and says, Yes. That is the Lighthouse of Ideas. Let's read Iris's goodbye card. "Dear friends, Thank you for visiting the Rainbow Bridge. You shared your food, your games, and your kind words. Now six colors are bright again. Tomorrow, the last color will come back. Far away, you can see a light. It shines from a lighthouse by the sea. Follow the light, and keep sharing your ideas. Love, Iris" How many colors are bright now? Six. Where does the light come from? A lighthouse by the sea. Now, phonics. Pajamas. Manga. A Japanese word in English. What do you think of my idea? Of is small and quick. All over. All-over, the words hold hands. Disrespectful. Dis plus respect plus ful. What a beautiful goodbye walk!
+- L839 `phonics.tipJa`
+  - まえ: pajamas は pa-JA-mas と JA を つよく。manga は 英語でも つかう 日本語。think of の of は よわく。all over は「オーロウヴァー」と つながる。dis＋respect＋ful で disrespectful だよ。
+  - あと: pajamas は pa・「ja」・mas と JA を つよく。manga は 英語でも つかう 日本語。think of の of は よわく。all over は「オーロウヴァー」と つながる。dis＋respect＋ful で disrespectful だよ。
+- L839 `teacher.segments[9].say`
+  - まえ: Sound review! Pajamas. Pa-JA-mas. Manga, MAN-ga. In What do you think of my idea, of is weak. All over sounds like aw-low-ver.
+  - あと: Sound review! Pajamas. Manga. In What do you think of my idea, of is weak. All over sounds like aw-low-ver.
+- L839 `teacher.segments[9].subtitleEn`
+  - まえ: Sound review! Pajamas. Pa-JA-mas. Manga, MAN-ga. In What do you think of my idea, of is weak. All over sounds like aw-low-ver.
+  - あと: Sound review! Pajamas. Manga. In What do you think of my idea, of is weak. All over sounds like aw-low-ver.
+- L839 `teacher.segments[9].subtitleJa`
+  - まえ: おとの ふりかえり！ pajamas は pa-JA-mas。manga は MAN-ga。What do you think of my idea の of は よわく。all over は「オーロウヴァー」みたいに きこえるよ。
+  - あと: おとの ふりかえり！ pajamas は pa・「ja」・mas。manga は 「man」・ga。What do you think of my idea の of は よわく。all over は「オーロウヴァー」みたいに きこえるよ。
+- L840 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, Mochi is a kind of rice cake. I think you'll love it because it's soft and sweet. Today is the grand finale on the Rainbow Bridge. All our friends stand together. Aino says Moi, Amara says Jambo, and Mateo says Hola. They are different words, but they all mean hello. Haru says, Our languages are different, but our hearts are the same. Say it with me. Our languages are different, but our hearts are the same. Fantastic! Suddenly, the last color comes back. Violet! Now the bridge shines in all seven colors. Iris gives us a special badge. Let's read it. "Rainbow Bridge Friendship Badge. This badge is for Haru, Riko, Kiko, and Birimo. You explained Japan, shared your opinions, and listened to new friends. You made the bridge shine again. Congratulations! You finished Stage 3. Keep in touch with your friends, and keep your hearts open. From Iris" What color came back last? Violet. What did they finish? Stage 3. We say, Thank you, Iris! Thank you, everyone! Then we look at the light far away. Next stop, the Lighthouse of Ideas! Now, phonics. Volunteer. vol-un-TEER. Karaoke. A Japanese word in English. I like summer and winter. And is small and quick. Keep in touch. Keep-in-touch. Unkindness. Un plus kind plus ness. Friendliness. Friendly, change the y to i, plus ness. See you at the lighthouse!
+  - あと: Hello, everyone! Last time, we said, Mochi is a kind of rice cake. I think you'll love it because it's soft and sweet. Today is the grand finale on the Rainbow Bridge. All our friends stand together. Aino says Moi, Amara says Jambo, and Mateo says Hola. They are different words, but they all mean hello. Haru says, Our languages are different, but our hearts are the same. Say it with me. Our languages are different, but our hearts are the same. Fantastic! Suddenly, the last color comes back. Violet! Now the bridge shines in all seven colors. Iris gives us a special badge. Let's read it. "Rainbow Bridge Friendship Badge. This badge is for Haru, Riko, Kiko, and Birimo. You explained Japan, shared your opinions, and listened to new friends. You made the bridge shine again. Congratulations! You finished Stage 3. Keep in touch with your friends, and keep your hearts open. From Iris" What color came back last? Violet. What did they finish? Stage 3. We say, Thank you, Iris! Thank you, everyone! Then we look at the light far away. Next stop, the Lighthouse of Ideas! Now, phonics. Volunteer. Karaoke. A Japanese word in English. I like summer and winter. And is small and quick. Keep in touch. Keep-in-touch. Unkindness. Un plus kind plus ness. Friendliness. Friendly, change the y to i, plus ness. See you at the lighthouse!
+- L840 `phonics.tipJa`
+  - まえ: ワールド28 の まとめ: volunteer は vol-un-TEER と さいごを つよく。karaoke は 英語でも つかう 日本語。summer and winter の and は よわく。keep in touch は「キーピンタッチ」。un＋kind＋ness で unkindness、friendly＋ness で friendliness（y を i に）。
+  - あと: ワールド28 の まとめ: volunteer は vol・un・「teer」 と さいごを つよく。karaoke は 英語でも つかう 日本語。summer and winter の and は よわく。keep in touch は「キーピンタッチ」。un＋kind＋ness で unkindness、friendly＋ness で friendliness（y を i に）。
+- L840 `teacher.segments[9].say`
+  - まえ: Big sound review! Volunteer. Vol-un-TEER. The end is strong. Karaoke, carry-OH-key. In I like summer and winter, and is weak. Keep in touch sounds like kee-pin-touch.
+  - あと: Big sound review! Volunteer. The end is strong. Karaoke. In I like summer and winter, and is weak. Keep in touch sounds like kee-pin-touch.
+- L840 `teacher.segments[9].subtitleEn`
+  - まえ: Big sound review! Volunteer. Vol-un-TEER. The end is strong. Karaoke, carry-OH-key. In I like summer and winter, and is weak. Keep in touch sounds like kee-pin-touch.
+  - あと: Big sound review! Volunteer. The end is strong. Karaoke. In I like summer and winter, and is weak. Keep in touch sounds like kee-pin-touch.
+- L840 `teacher.segments[9].subtitleJa`
+  - まえ: おとの だい ふりかえり！ volunteer は vol-un-TEER。さいごが つよいよ。karaoke は carry-OH-key。I like summer and winter の and は よわく。keep in touch は「キーピンタッチ」みたいに きこえるよ。
+  - あと: おとの だい ふりかえり！ volunteer は vol・un・「teer」。さいごが つよいよ。karaoke は carry・「oh」・key。I like summer and winter の and は よわく。keep in touch は「キーピンタッチ」みたいに きこえるよ。
+- L881 `phonics.tipJa`
+  - まえ: -ic で おわる ことばは、ic の すぐ まえの おとを つよく いう。e-LEC-tric・ro-BOT-ic・sci-en-TIF-ic・fan-TAS-tic。
+  - あと: -ic で おわる ことばは、ic の すぐ まえの おとを つよく いう。electric（e・「lec」・tric）・robotic（ro・「bot」・ic）・scientific（sci・en・「tif」・ic）・fantastic（fan・「tas」・tic）。
+- L881 `teacher.segments[9].say`
+  - まえ: Sound time! Words that end in ic. The strong beat comes right before ic. e-LEC-tric. Electric! ro-BOT-ic. Robotic!
+  - あと: Sound time! Words that end in ic. The strong beat comes right before ic. Electric. Robotic.
+- L881 `teacher.segments[9].subtitleEn`
+  - まえ: Sound time! Words that end in ic. The strong beat comes right before ic. e-LEC-tric. Electric! ro-BOT-ic. Robotic!
+  - あと: Sound time! Words that end in ic. The strong beat comes right before ic. Electric. Robotic.
+- L881 `teacher.segments[9].subtitleJa`
+  - まえ: おとの じかん！ ic で おわる ことば。つよく いうのは ic の すぐ まえ だよ。e-LEC-tric。electric！ ro-BOT-ic。robotic！
+  - あと: おとの じかん！ ic で おわる ことば。つよく いうのは ic の すぐ まえ だよ。electric（e・「lec」・tric）。electric！ robotic（ro・「bot」・ic）。robotic！
+- L881 `teacher.segments[10].say`
+  - まえ: Clap on the strong beat! sci-en-TIF-ic. Scientific! fan-TAS-tic. Fantastic! Your turn. Electric. Robotic. Scientific. Fantastic.
+  - あと: Clap on the strong beat! Scientific. Fantastic. Your turn. Electric. Robotic. Scientific. Fantastic.
+- L881 `teacher.segments[10].subtitleEn`
+  - まえ: Clap on the strong beat! sci-en-TIF-ic. Scientific! fan-TAS-tic. Fantastic! Your turn. Electric. Robotic. Scientific. Fantastic.
+  - あと: Clap on the strong beat! Scientific. Fantastic. Your turn. Electric. Robotic. Scientific. Fantastic.
+- L881 `teacher.segments[10].subtitleJa`
+  - まえ: つよい ところで てを たたこう！ sci-en-TIF-ic。scientific！ fan-TAS-tic。fantastic！ あなたの ばん。electric。robotic。scientific。fantastic。
+  - あと: つよい ところで てを たたこう！ scientific（sci・en・「tif」・ic）。scientific！ fantastic（fan・「tas」・tic）。fantastic！ あなたの ばん。electric。robotic。scientific。fantastic。
+- L882 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, The problem is that older people can't carry heavy bags. Today, we go to Tess's lab. It is full of tools, wires, and old robot parts. Sprocket runs around and barks happily. Tess puts a big board on the wall. She says, This is our idea board. Every idea is welcome. I ask, Do you have any ideas? Haru says, How about a robot arm? Kiko says, How about a moving sidewalk on Hill Street? Birimo says, How about balloons? Then Riko stands up. She says, My idea is a bag that follows you. Say it with me. My idea is a bag that follows you. Wonderful! Tess claps her hands and says, That's a great idea! Let's draw it. Let's read the idea board. "Tess's Idea Board. Idea 1, from Haru: a robot arm that lifts heavy bags. It is strong, but it is very big. Idea 2, from Kiko: a moving sidewalk on Hill Street. It helps everyone, but it takes years to build. Idea 3, from Birimo: balloons that lift bags into the sky. It is fun, but windy days are dangerous. Idea 4, from Riko: a bag that follows you. It is small, and it can go anywhere." Whose idea is the moving sidewalk? It's Kiko's idea. Which idea can go anywhere? Riko's bag. The friends talk about every idea and give reasons. In the end, they choose Riko's idea. Small ideas can help a lot. Now, phonics. Remember, with words that end in ic, say the part just before ic strongly. Magnetic. NET is strong. Electronic. TRON is strong. Energetic. JET is strong. Futuristic. fu-tur-IS-tic. The City of Tomorrow looks so futuristic! Next time, let's find out how the bag works.
+  - あと: Hello, everyone! Last time, we said, The problem is that older people can't carry heavy bags. Today, we go to Tess's lab. It is full of tools, wires, and old robot parts. Sprocket runs around and barks happily. Tess puts a big board on the wall. She says, This is our idea board. Every idea is welcome. I ask, Do you have any ideas? Haru says, How about a robot arm? Kiko says, How about a moving sidewalk on Hill Street? Birimo says, How about balloons? Then Riko stands up. She says, My idea is a bag that follows you. Say it with me. My idea is a bag that follows you. Wonderful! Tess claps her hands and says, That's a great idea! Let's draw it. Let's read the idea board. "Tess's Idea Board. Idea 1, from Haru: a robot arm that lifts heavy bags. It is strong, but it is very big. Idea 2, from Kiko: a moving sidewalk on Hill Street. It helps everyone, but it takes years to build. Idea 3, from Birimo: balloons that lift bags into the sky. It is fun, but windy days are dangerous. Idea 4, from Riko: a bag that follows you. It is small, and it can go anywhere." Whose idea is the moving sidewalk? It's Kiko's idea. Which idea can go anywhere? Riko's bag. The friends talk about every idea and give reasons. In the end, they choose Riko's idea. Small ideas can help a lot. Now, phonics. Remember, with words that end in ic, say the part just before ic strongly. Magnetic. NET is strong. Electronic. TRON is strong. Energetic. JET is strong. Futuristic. The City of Tomorrow looks so futuristic! Next time, let's find out how the bag works.
+- L882 `phonics.tipJa`
+  - まえ: -ic の ことばは ic の すぐ まえを つよく いう。mag-NET-ic・e-lec-TRON-ic・en-er-GET-ic・fu-tur-IS-tic。ながい ことばでも きまりは おなじ。
+  - あと: -ic の ことばは ic の すぐ まえを つよく いう。magnetic（mag・「net」・ic）・electronic（e・lec・「tron」・ic）・energetic（en・er・「get」・ic）・futuristic（fu・tur・「is」・tic）。ながい ことばでも きまりは おなじ。
+- L882 `teacher.segments[10].say`
+  - まえ: Sound time! More ic words. The strong beat is right before ic. mag-NET-ic. Magnetic! e-lec-TRON-ic. Electronic!
+  - あと: Sound time! More ic words. The strong beat is right before ic. Magnetic. Electronic.
+- L882 `teacher.segments[10].subtitleEn`
+  - まえ: Sound time! More ic words. The strong beat is right before ic. mag-NET-ic. Magnetic! e-lec-TRON-ic. Electronic!
+  - あと: Sound time! More ic words. The strong beat is right before ic. Magnetic. Electronic.
+- L882 `teacher.segments[10].subtitleJa`
+  - まえ: おとの じかん！ ic の ことばを もっと。つよく いうのは ic の すぐ まえ。mag-NET-ic。magnetic！ e-lec-TRON-ic。electronic！
+  - あと: おとの じかん！ ic の ことばを もっと。つよく いうのは ic の すぐ まえ。magnetic（mag・「net」・ic）。magnetic！ electronic（e・lec・「tron」・ic）。electronic！
+- L882 `teacher.segments[11].say`
+  - まえ: Long words, same rule! en-er-JET-ic. Energetic! fu-tur-IS-tic. Futuristic! Your turn. Magnetic. Electronic. Energetic. Futuristic.
+  - あと: Long words, same rule! Energetic. Futuristic. Your turn. Magnetic. Electronic. Energetic. Futuristic.
+- L882 `teacher.segments[11].subtitleEn`
+  - まえ: Long words, same rule! en-er-JET-ic. Energetic! fu-tur-IS-tic. Futuristic! Your turn. Magnetic. Electronic. Energetic. Futuristic.
+  - あと: Long words, same rule! Energetic. Futuristic. Your turn. Magnetic. Electronic. Energetic. Futuristic.
+- L882 `teacher.segments[11].subtitleJa`
+  - まえ: ながい ことばでも きまりは おなじ！ en-er-JET-ic。energetic！ fu-tur-IS-tic。futuristic！ あなたの ばん。magnetic。electronic。energetic。futuristic。
+  - あと: ながい ことばでも きまりは おなじ！ energetic（en・er・「jet」・ic）。energetic！ futuristic（fu・tur・「is」・tic）。futuristic！ あなたの ばん。magnetic。electronic。energetic。futuristic。
+- L883 `phonics.tipJa`
+  - まえ: -ic の ことばは ic の すぐ まえを つよく いう。ar-TIS-tic・ath-LET-ic・dra-MAT-ic・ter-RIF-ic。さいごの ic は よわく みじかく。
+  - あと: -ic の ことばは ic の すぐ まえを つよく いう。artistic（ar・「tis」・tic）・athletic（ath・「let」・ic）・dramatic（dra・「mat」・ic）・terrific（ter・「rif」・ic）。さいごの ic は よわく みじかく。
+- L883 `teacher.segments[9].say`
+  - まえ: Sound time! The beat before ic is strong. The last ic is short and soft. ar-TIS-tic. Artistic! ath-LET-ic. Athletic!
+  - あと: Sound time! The beat before ic is strong. The last ic is short and soft. Artistic. Athletic.
+- L883 `teacher.segments[9].subtitleEn`
+  - まえ: Sound time! The beat before ic is strong. The last ic is short and soft. ar-TIS-tic. Artistic! ath-LET-ic. Athletic!
+  - あと: Sound time! The beat before ic is strong. The last ic is short and soft. Artistic. Athletic.
+- L883 `teacher.segments[9].subtitleJa`
+  - まえ: おとの じかん！ ic の まえを つよく。さいごの ic は よわく みじかく。ar-TIS-tic。artistic！ ath-LET-ic。athletic！
+  - あと: おとの じかん！ ic の まえを つよく。さいごの ic は よわく みじかく。artistic（ar・「tis」・tic）。artistic！ athletic（ath・「let」・ic）。athletic！
+- L883 `teacher.segments[10].say`
+  - まえ: dra-MAT-ic. Dramatic! ter-RIF-ic. Terrific! Clap the strong beat. Artistic. Athletic. Dramatic. Terrific.
+  - あと: Dramatic. Terrific. Clap the strong beat. Artistic. Athletic. Dramatic. Terrific.
+- L883 `teacher.segments[10].subtitleEn`
+  - まえ: dra-MAT-ic. Dramatic! ter-RIF-ic. Terrific! Clap the strong beat. Artistic. Athletic. Dramatic. Terrific.
+  - あと: Dramatic. Terrific. Clap the strong beat. Artistic. Athletic. Dramatic. Terrific.
+- L883 `teacher.segments[10].subtitleJa`
+  - まえ: dra-MAT-ic。dramatic！ ter-RIF-ic。terrific！ つよい ところで てを たたいて。artistic。athletic。dramatic。terrific。
+  - あと: dramatic（dra・「mat」・ic）。dramatic！ terrific（ter・「rif」・ic）。terrific！ つよい ところで てを たたいて。artistic。athletic。dramatic。terrific。
+- L884 `phonics.tipJa`
+  - まえ: -ic の ことばは ic の すぐ まえを つよく いう。re-al-IS-tic・his-TOR-ic・or-GAN-ic・vol-CAN-ic。
+  - あと: -ic の ことばは ic の すぐ まえを つよく いう。realistic（re・al・「is」・tic）・historic（his・「tor」・ic）・organic（or・「gan」・ic）・volcanic（vol・「can」・ic）。
+- L884 `teacher.segments[10].say`
+  - まえ: Sound time! More ic words. Find the strong beat before ic. re-al-IS-tic. Realistic! his-TOR-ic. Historic!
+  - あと: Sound time! More ic words. Find the strong beat before ic. Realistic. Historic.
+- L884 `teacher.segments[10].subtitleEn`
+  - まえ: Sound time! More ic words. Find the strong beat before ic. re-al-IS-tic. Realistic! his-TOR-ic. Historic!
+  - あと: Sound time! More ic words. Find the strong beat before ic. Realistic. Historic.
+- L884 `teacher.segments[10].subtitleJa`
+  - まえ: おとの じかん！ ic の ことばを もっと。ic の まえの つよい ところを 見つけよう。re-al-IS-tic。realistic！ his-TOR-ic。historic！
+  - あと: おとの じかん！ ic の ことばを もっと。ic の まえの つよい ところを 見つけよう。realistic（re・al・「is」・tic）。realistic！ historic（his・「tor」・ic）。historic！
+- L884 `teacher.segments[11].say`
+  - まえ: or-GAN-ic. Organic! vol-CAN-ic. Volcanic! Clap and say. Realistic. Historic. Organic. Volcanic.
+  - あと: Organic. Volcanic. Clap and say. Realistic. Historic. Organic. Volcanic.
+- L884 `teacher.segments[11].subtitleEn`
+  - まえ: or-GAN-ic. Organic! vol-CAN-ic. Volcanic! Clap and say. Realistic. Historic. Organic. Volcanic.
+  - あと: Organic. Volcanic. Clap and say. Realistic. Historic. Organic. Volcanic.
+- L884 `teacher.segments[11].subtitleJa`
+  - まえ: or-GAN-ic。organic！ vol-CAN-ic。volcanic！ てを たたいて いおう。realistic。historic。organic。volcanic。
+  - あと: organic（or・「gan」・ic）。organic！ volcanic（vol・「can」・ic）。volcanic！ てを たたいて いおう。realistic。historic。organic。volcanic。
+- L885 `phonics.tipJa`
+  - まえ: ふりかえり。-ic は ic の まえを つよく（e-LEC-tric・fan-TAS-tic）。trans は「むこうへ」で transmit は おくりとどける、auto は「じぶんで」で autosave は じどうで ほぞんする。
+  - あと: ふりかえり。-ic は ic の まえを つよく（electric（e・「lec」・tric）・fantastic（fan・「tas」・tic））。trans は「むこうへ」で transmit は おくりとどける、auto は「じぶんで」で autosave は じどうで ほぞんする。
+- L890 `phonics.tipJa`
+  - まえ: ふりかえり。AI は A・I、3D は three D。robotic は ro-BOT-ic と ic の まえを つよく。translator は trans（むこうへ）で ことばを べつの ことばに うつす ひと、automate は auto（じぶんで）で じどうに する。
+  - あと: ふりかえり。AI は A・I、3D は three D。robotic は ro・「bot」・ic と ic の まえを つよく。translator は trans（むこうへ）で ことばを べつの ことばに うつす ひと、automate は auto（じぶんで）で じどうに する。
+- L890 `teacher.segments[9].say`
+  - まえ: Sound time! Let's review. A, I. AI. Three D. 3D. ro-BOT-ic. Robotic! The strong beat comes before ic.
+  - あと: Sound time! Let's review. A, I. AI. Three D. 3D. Robotic. The strong beat comes before ic.
+- L890 `teacher.segments[9].subtitleEn`
+  - まえ: Sound time! Let's review. A, I. AI. Three D. 3D. ro-BOT-ic. Robotic! The strong beat comes before ic.
+  - あと: Sound time! Let's review. A, I. AI. Three D. 3D. Robotic. The strong beat comes before ic.
+- L890 `teacher.segments[9].subtitleJa`
+  - まえ: おとの じかん！ ふりかえり だよ。A、I。AI。three D。3D。ro-BOT-ic。robotic！ ic の まえを つよく いうよ。
+  - あと: おとの じかん！ ふりかえり だよ。A、I。AI。three D。3D。robotic（ro・「bot」・ic）。robotic！ ic の まえを つよく いうよ。
+- L895 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, If we use clean energy, the air will be cleaner. Today is presentation day in Tomorrow Hall! The friends made a big map of their own future city. Now they stand in front of everyone. Kiko starts. In our future city, there will be many parks and quiet buses. Say it with me. In our future city, there will be many parks and quiet buses. Wonderful! Haru gives a reason. One reason is that clean air is good for everyone. Riko adds, There will be a library which floats in the sky. Birimo says, There will be a giant cake shop, of course! Then he asks, Nova, what will there be in your future city? Nova answers, There will be benches and gentle hills for older people. Let's read their plan. "Our Future City Plan. In our future city, there will be many parks and quiet buses. The buses will run on clean energy. Every home will have a roof garden, and the streets will have solar trees for shade. There will be a sky library, a big sports field, and benches for older people. One problem is that it will cost a lot of money. So we will build the city little by little, together." What will the buses run on? Clean energy. What is one problem? It will cost a lot of money. Nova beeps happily. The fifth star badge on our Expo Passes is shining! Now, phonics. Let's review. I'm gonna try it. Gonna means going to. USB. We say U, S, B, one letter at a time. Futuristic. Say fu-tu-RIS-tic. Transport. Trans means across, so we carry things across. Automatic. Auto means self. Only one more badge to go!
+  - あと: Hello, everyone! Last time, we said, If we use clean energy, the air will be cleaner. Today is presentation day in Tomorrow Hall! The friends made a big map of their own future city. Now they stand in front of everyone. Kiko starts. In our future city, there will be many parks and quiet buses. Say it with me. In our future city, there will be many parks and quiet buses. Wonderful! Haru gives a reason. One reason is that clean air is good for everyone. Riko adds, There will be a library which floats in the sky. Birimo says, There will be a giant cake shop, of course! Then he asks, Nova, what will there be in your future city? Nova answers, There will be benches and gentle hills for older people. Let's read their plan. "Our Future City Plan. In our future city, there will be many parks and quiet buses. The buses will run on clean energy. Every home will have a roof garden, and the streets will have solar trees for shade. There will be a sky library, a big sports field, and benches for older people. One problem is that it will cost a lot of money. So we will build the city little by little, together." What will the buses run on? Clean energy. What is one problem? It will cost a lot of money. Nova beeps happily. The fifth star badge on our Expo Passes is shining! Now, phonics. Let's review. I'm gonna try it. Gonna means going to. USB. We say U, S, B, one letter at a time. Futuristic. Say futuristic. Transport. Trans means across, so we carry things across. Automatic. Auto means self. Only one more badge to go!
+- L895 `teacher.segments[10].say`
+  - まえ: Futuristic. Fu-tu-RIS-tic. Clap the beat just before the I C ending! Transport. Trans means across. Automatic. Auto means self. Your turn! Futuristic. Transport. Automatic.
+  - あと: Futuristic. Clap the beat just before the I C ending! Transport. Trans means across. Automatic. Auto means self. Your turn! Futuristic. Transport. Automatic.
+- L895 `teacher.segments[10].subtitleEn`
+  - まえ: Futuristic. Fu-tu-RIS-tic. Clap the beat just before the I C ending! Transport. Trans means across. Automatic. Auto means self. Your turn! Futuristic. Transport. Automatic.
+  - あと: Futuristic. Clap the beat just before the I C ending! Transport. Trans means across. Automatic. Auto means self. Your turn! Futuristic. Transport. Automatic.
+- L896 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, In our future city, there will be many parks and quiet buses. Today, we visit Tess and Sprocket again. Tess is fixing a robot arm in her lab. She talks very fast. Tess says, I'm gonna try it! Haru looks confused. Gonna? What does that mean? Nova says, Beep! Gonna is a short way to say going to. Say it with me. "I'm gonna try it!" means "I'm going to try it." Great job! Then Tess asks, Do you wanna play a robot game? Riko answers, Sure! I'm gonna win! Let's read the note on the lab wall. "Fast Friend Talk, by Tess. When I talk with my friends, I often use short words. Gonna means going to. Wanna means want to. Gotta means got to. Kinda means kind of. We say these words with friends, but we write going to and want to. In a letter, a report, or a test, please use the full words. Then people all around the world can understand you. Sprocket only says woof, so he doesn't need this note!" What does wanna mean? Want to. When do we use the full words? In a letter, a report, or a test. Gonna means going to. Is this a fact or an opinion? It's a fact. Birimo says, I'm gonna eat lunch now! Ha ha. Remember, gonna is fine with friends, but not in your notebook. Now, phonics. We're gonna be late. Do you wanna play? TV. We say T, V. Electric. Say e-LEC-tric. Transform. Trans means change, so transform means change shape. Autograph. Auto means self, so it's your own name. Have fun talking with your friends!
+  - あと: Hello, everyone! Last time, we said, In our future city, there will be many parks and quiet buses. Today, we visit Tess and Sprocket again. Tess is fixing a robot arm in her lab. She talks very fast. Tess says, I'm gonna try it! Haru looks confused. Gonna? What does that mean? Nova says, Beep! Gonna is a short way to say going to. Say it with me. "I'm gonna try it!" means "I'm going to try it." Great job! Then Tess asks, Do you wanna play a robot game? Riko answers, Sure! I'm gonna win! Let's read the note on the lab wall. "Fast Friend Talk, by Tess. When I talk with my friends, I often use short words. Gonna means going to. Wanna means want to. Gotta means got to. Kinda means kind of. We say these words with friends, but we write going to and want to. In a letter, a report, or a test, please use the full words. Then people all around the world can understand you. Sprocket only says woof, so he doesn't need this note!" What does wanna mean? Want to. When do we use the full words? In a letter, a report, or a test. Gonna means going to. Is this a fact or an opinion? It's a fact. Birimo says, I'm gonna eat lunch now! Ha ha. Remember, gonna is fine with friends, but not in your notebook. Now, phonics. We're gonna be late. Do you wanna play? TV. We say T, V. Electric. Say electric. Transform. Trans means change, so transform means change shape. Autograph. Auto means self, so it's your own name. Have fun talking with your friends!
+- L896 `teacher.segments[10].say`
+  - まえ: Electric. E-LEC-tric. Clap on lec! Transform. Trans means change. Change shape! Autograph. Auto means self. Your own name! Your turn! Electric. Transform. Autograph.
+  - あと: Electric. Clap on lec! Transform. Trans means change. Change shape! Autograph. Auto means self. Your own name! Your turn! Electric. Transform. Autograph.
+- L896 `teacher.segments[10].subtitleEn`
+  - まえ: Electric. E-LEC-tric. Clap on lec! Transform. Trans means change. Change shape! Autograph. Auto means self. Your own name! Your turn! Electric. Transform. Autograph.
+  - あと: Electric. Clap on lec! Transform. Trans means change. Change shape! Autograph. Auto means self. Your own name! Your turn! Electric. Transform. Autograph.
+- L897 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, "I'm gonna try it!" means "I'm going to try it." Today, Nova gives us the city newspaper, The Tomorrow Times. Let's read the top article together. "Tree Robot Helps Bald Mountain. Last spring, a small robot named Rooty went to work on Bald Mountain. Strong winds knocked down the trees there five years ago. Rooty can dig a hole, plant a seed, and give it water. It plants three hundred trees a day. It uses a camera to find good soil. Some people worry that robots will take people's jobs. But here, local children plant trees with Rooty every weekend. Now the mountain is turning green again." Kiko says, This article is about a robot that plants trees. Say it with me. This article is about a robot that plants trees. Excellent! Riko asks, What's the main idea? Haru answers, The main idea is that robots can help nature. Where did the robot plant the trees? It planted them on a mountain. How many trees does Rooty plant a day? Three hundred. Some people worry about jobs. Is this a fact or an opinion? It's a fact that some people feel this way. Birimo says, I think Rooty is the best robot ever! That's an opinion. Good readers always find the main idea first. Then they carefully look for details, like numbers, names, and places. Now, phonics. You gotta see this. Gotta means got to. GPS. We say G, P, S. It helps us find places. Scientific. Say sci-en-TIF-ic. Transmission. Trans means across, so it sends something across. Automation. Auto means self. Keep reading, everyone!
+  - あと: Hello, everyone! Last time, we said, "I'm gonna try it!" means "I'm going to try it." Today, Nova gives us the city newspaper, The Tomorrow Times. Let's read the top article together. "Tree Robot Helps Bald Mountain. Last spring, a small robot named Rooty went to work on Bald Mountain. Strong winds knocked down the trees there five years ago. Rooty can dig a hole, plant a seed, and give it water. It plants three hundred trees a day. It uses a camera to find good soil. Some people worry that robots will take people's jobs. But here, local children plant trees with Rooty every weekend. Now the mountain is turning green again." Kiko says, This article is about a robot that plants trees. Say it with me. This article is about a robot that plants trees. Excellent! Riko asks, What's the main idea? Haru answers, The main idea is that robots can help nature. Where did the robot plant the trees? It planted them on a mountain. How many trees does Rooty plant a day? Three hundred. Some people worry about jobs. Is this a fact or an opinion? It's a fact that some people feel this way. Birimo says, I think Rooty is the best robot ever! That's an opinion. Good readers always find the main idea first. Then they carefully look for details, like numbers, names, and places. Now, phonics. You gotta see this. Gotta means got to. GPS. We say G, P, S. It helps us find places. Scientific. Say scientific. Transmission. Trans means across, so it sends something across. Automation. Auto means self. Keep reading, everyone!
+- L897 `teacher.segments[10].say`
+  - まえ: Scientific. Sci-en-TIF-ic. Clap on tif! Transmission. Trans means across. Send it across! Automation. Auto means self. Your turn! Scientific. Transmission. Automation.
+  - あと: Scientific. Clap on tif! Transmission. Trans means across. Send it across! Automation. Auto means self. Your turn! Scientific. Transmission. Automation.
+- L897 `teacher.segments[10].subtitleEn`
+  - まえ: Scientific. Sci-en-TIF-ic. Clap on tif! Transmission. Trans means across. Send it across! Automation. Auto means self. Your turn! Scientific. Transmission. Automation.
+  - あと: Scientific. Clap on tif! Transmission. Trans means across. Send it across! Automation. Auto means self. Your turn! Scientific. Transmission. Automation.
+- L898 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, This article is about a robot that plants trees. Today, we write invention proposals for the Expo. Tess says, A good proposal tells the name, what it does, how it works, who it helps, and one problem. Kiko has an idea. My invention is a pencil that checks spelling. It will help students write better. Say it with me. My invention is a pencil that checks spelling. It will help students write better. Super! Let's read Kiko's proposal. "Invention Proposal: The Spell Pencil. My invention is a pencil that checks spelling. It will help students write better. It has a tiny light that turns red when I make a mistake. A small computer inside the pencil knows many words. It does not fix the mistake for you. You think and fix it yourself, so you learn. One problem is that it might be expensive. We can use cheap parts and share the pencils in class." Who will the Spell Pencil help? Students. When does the light turn red? When you make a mistake. Why doesn't it fix mistakes? Because you learn more when you fix them yourself. Haru wants to make a shoe that cleans the floor. Birimo wants a lunch box that sings! Now it's your turn. Write about eighty words. Tell the name, the job, how it works, who it helps, and one problem. Now, phonics. It's kinda cool. Kinda means kind of. STEM. We say it like one word, STEM. It means science, technology, engineering, and math. Energetic. Say en-er-JET-ic. Translation. Trans means across, from one language to another. Autocorrect. Auto means self. Happy writing, inventors!
+  - あと: Hello, everyone! Last time, we said, This article is about a robot that plants trees. Today, we write invention proposals for the Expo. Tess says, A good proposal tells the name, what it does, how it works, who it helps, and one problem. Kiko has an idea. My invention is a pencil that checks spelling. It will help students write better. Say it with me. My invention is a pencil that checks spelling. It will help students write better. Super! Let's read Kiko's proposal. "Invention Proposal: The Spell Pencil. My invention is a pencil that checks spelling. It will help students write better. It has a tiny light that turns red when I make a mistake. A small computer inside the pencil knows many words. It does not fix the mistake for you. You think and fix it yourself, so you learn. One problem is that it might be expensive. We can use cheap parts and share the pencils in class." Who will the Spell Pencil help? Students. When does the light turn red? When you make a mistake. Why doesn't it fix mistakes? Because you learn more when you fix them yourself. Haru wants to make a shoe that cleans the floor. Birimo wants a lunch box that sings! Now it's your turn. Write about eighty words. Tell the name, the job, how it works, who it helps, and one problem. Now, phonics. It's kinda cool. Kinda means kind of. STEM. We say it like one word, STEM. It means science, technology, engineering, and math. Energetic. Say energetic. Translation. Trans means across, from one language to another. Autocorrect. Auto means self. Happy writing, inventors!
+- L898 `teacher.segments[10].say`
+  - まえ: Energetic. En-er-JET-ic. Clap on jet! Translation. Trans means across, one language to another. Autocorrect. Auto means self. Your turn! Energetic. Translation. Autocorrect.
+  - あと: Energetic. Clap on jet! Translation. Trans means across, one language to another. Autocorrect. Auto means self. Your turn! Energetic. Translation. Autocorrect.
+- L898 `teacher.segments[10].subtitleEn`
+  - まえ: Energetic. En-er-JET-ic. Clap on jet! Translation. Trans means across, one language to another. Autocorrect. Auto means self. Your turn! Energetic. Translation. Autocorrect.
+  - あと: Energetic. Clap on jet! Translation. Trans means across, one language to another. Autocorrect. Auto means self. Your turn! Energetic. Translation. Autocorrect.
+- L899 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, My invention is a pencil that checks spelling. It will help students write better. Today, Nova takes us on a goodbye tour of the city. We ride the bus that drives itself. We wave to the street-cleaning robots and the Sun Tower. In Solar Tree Park, a little green robot is busy. Haru says, This is a robot that waters flowers. One good point is that it saves water. Say it with me. This is a robot that waters flowers. One good point is that it saves water. Perfect! We also visit our friends. Ms. Lin is a person who designs games. Tess is a girl who invents robots. Then Nova takes us to the city square. Under the square, there is an old stone stairway. At the bottom, there is a wooden door with a big clock on it. Kiko asks, What's behind that old door? Nova says, I'm not sure. It has been closed for a long time. Let's read the sign on the door. "This door opens to a very long hallway. Each room in the hallway shows a different time. Some rooms are full of old toys, old houses, and old roads. People built this city with ideas from the past. To open the door, bring an idea for the future. Then the clock will tick, and the heavy wooden door will slowly open for you." What is behind the door? A long hallway. When will the door open? When we bring an idea for the future. Now, phonics. Let's get outta here. Outta means out of. VR. We say V, R. Magnetic. Say mag-NET-ic. Transplant. Trans means across, so we move a plant to a new place. Automatic. Auto means self. Let's get ready for the Expo!
+  - あと: Hello, everyone! Last time, we said, My invention is a pencil that checks spelling. It will help students write better. Today, Nova takes us on a goodbye tour of the city. We ride the bus that drives itself. We wave to the street-cleaning robots and the Sun Tower. In Solar Tree Park, a little green robot is busy. Haru says, This is a robot that waters flowers. One good point is that it saves water. Say it with me. This is a robot that waters flowers. One good point is that it saves water. Perfect! We also visit our friends. Ms. Lin is a person who designs games. Tess is a girl who invents robots. Then Nova takes us to the city square. Under the square, there is an old stone stairway. At the bottom, there is a wooden door with a big clock on it. Kiko asks, What's behind that old door? Nova says, I'm not sure. It has been closed for a long time. Let's read the sign on the door. "This door opens to a very long hallway. Each room in the hallway shows a different time. Some rooms are full of old toys, old houses, and old roads. People built this city with ideas from the past. To open the door, bring an idea for the future. Then the clock will tick, and the heavy wooden door will slowly open for you." What is behind the door? A long hallway. When will the door open? When we bring an idea for the future. Now, phonics. Let's get outta here. Outta means out of. VR. We say V, R. Magnetic. Say magnetic. Transplant. Trans means across, so we move a plant to a new place. Automatic. Auto means self. Let's get ready for the Expo!
+- L899 `teacher.segments[10].say`
+  - まえ: Magnetic. Mag-NET-ic. Clap on net! Transplant. Trans means across. Move a plant to a new place. Automatic. Auto means self. Your turn! Magnetic. Transplant. Automatic.
+  - あと: Magnetic. Clap on net! Transplant. Trans means across. Move a plant to a new place. Automatic. Auto means self. Your turn! Magnetic. Transplant. Automatic.
+- L899 `teacher.segments[10].subtitleEn`
+  - まえ: Magnetic. Mag-NET-ic. Clap on net! Transplant. Trans means across. Move a plant to a new place. Automatic. Auto means self. Your turn! Magnetic. Transplant. Automatic.
+  - あと: Magnetic. Clap on net! Transplant. Trans means across. Move a plant to a new place. Automatic. Auto means self. Your turn! Magnetic. Transplant. Automatic.
+- L900 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, This is a robot that waters flowers. One good point is that it saves water. Today is the big day. It's the World 30 Invention Expo! It's also our nine hundredth lesson! The city square is full of tables and lights. Mr. Shell shows the Follow-Me Bag. Kiko shows the Spell Pencil. Haru shows his floor-cleaning shoe, and Birimo shows a lunch box that sings. Tess and Sprocket cheer for everyone. Nova says, Congratulations on nine hundred lessons! Then she says, The future is something that we create together. Say it with me. The future is something that we create together. Fantastic! Suddenly, the sixth star badge on our Expo Passes begins to shine. All six badges are shining! Let's read the Expo poster. "Welcome to the World 30 Invention Expo! Today, young inventors share ideas that help people and nature. Some inventions are big, and some are small. Some worked the first time, and some needed many tests. Every inventor asked good questions, listened to friends, and never gave up. Thank you for visiting the City of Tomorrow. The future is not something we just wait for. We build it together, one idea at a time." What did every inventor do? They asked good questions, listened to friends, and never gave up. Is this a fact or an opinion? The future is something we build together. It's an opinion, and a good one! Look! Under the square, the clock door is opening! Tick, tock! It's the Corridor of Time! Now, phonics. Gimme five! Gimme means give me. AI. We say A, I. Futuristic. Say fu-tu-RIS-tic. Transportation. Trans means across. Automaton. Auto means self. See you in the Corridor of Time!
+  - あと: Hello, everyone! Last time, we said, This is a robot that waters flowers. One good point is that it saves water. Today is the big day. It's the World 30 Invention Expo! It's also our nine hundredth lesson! The city square is full of tables and lights. Mr. Shell shows the Follow-Me Bag. Kiko shows the Spell Pencil. Haru shows his floor-cleaning shoe, and Birimo shows a lunch box that sings. Tess and Sprocket cheer for everyone. Nova says, Congratulations on nine hundred lessons! Then she says, The future is something that we create together. Say it with me. The future is something that we create together. Fantastic! Suddenly, the sixth star badge on our Expo Passes begins to shine. All six badges are shining! Let's read the Expo poster. "Welcome to the World 30 Invention Expo! Today, young inventors share ideas that help people and nature. Some inventions are big, and some are small. Some worked the first time, and some needed many tests. Every inventor asked good questions, listened to friends, and never gave up. Thank you for visiting the City of Tomorrow. The future is not something we just wait for. We build it together, one idea at a time." What did every inventor do? They asked good questions, listened to friends, and never gave up. Is this a fact or an opinion? The future is something we build together. It's an opinion, and a good one! Look! Under the square, the clock door is opening! Tick, tock! It's the Corridor of Time! Now, phonics. Gimme five! Gimme means give me. AI. We say A, I. Futuristic. Say futuristic. Transportation. Trans means across. Automaton. Auto means self. See you in the Corridor of Time!
+- L900 `teacher.segments[10].say`
+  - まえ: Futuristic. Fu-tu-RIS-tic. Clap on ris! Transportation. Trans means across. Automaton. Auto means self. A machine that moves by itself. Your turn! Futuristic. Transportation. Automaton.
+  - あと: Futuristic. Clap on ris! Transportation. Trans means across. Automaton. Auto means self. A machine that moves by itself. Your turn! Futuristic. Transportation. Automaton.
+- L900 `teacher.segments[10].subtitleEn`
+  - まえ: Futuristic. Fu-tu-RIS-tic. Clap on ris! Transportation. Trans means across. Automaton. Auto means self. A machine that moves by itself. Your turn! Futuristic. Transportation. Automaton.
+  - あと: Futuristic. Clap on ris! Transportation. Trans means across. Automaton. Auto means self. A machine that moves by itself. Your turn! Futuristic. Transportation. Automaton.
+- L915 `teacher.segments[10].say`
+  - まえ: And a, t, i, o, n. Observe means watch carefully. Observe, observation. Ob-ser-VA-tion! Your turn! Construction. Structure. Nineteen sixty-four. Observation.
+  - あと: And a, t, i, o, n. Observe means watch carefully. Observe, observation. Your turn! Construction. Structure. Nineteen sixty-four. Observation.
+- L915 `teacher.segments[10].subtitleEn`
+  - まえ: And a, t, i, o, n. Observe means watch carefully. Observe, observation. Ob-ser-VA-tion! Your turn! Construction. Structure. Nineteen sixty-four. Observation.
+  - あと: And a, t, i, o, n. Observe means watch carefully. Observe, observation. Your turn! Construction. Structure. Nineteen sixty-four. Observation.
+- L915 `teacher.segments[10].subtitleJa`
+  - まえ: それと ation。observe は「よく 見る」。observe に ation で observation。VA を つよく。ob-ser-VA-tion！ あなたの ばん！ construction。structure。1964。observation。
+  - あと: それと ation。observe は「よく 見る」。observe に ation で observation。VA を つよく。observation（ob・ser・「va」・tion）！ あなたの ばん！ construction。structure。1964。observation。
+- L916 `teacher.segments[9].say`
+  - まえ: Sound time! The ending ian means a person who does something. History, historian. A person who studies history. Listen to the beat. HIS-to-ry. His-TO-ri-an. The beat moves!
+  - あと: Sound time! The ending ian means a person who does something. History, historian. A person who studies history. Listen to the beat. History. Historian. The beat moves!
+- L916 `teacher.segments[9].subtitleEn`
+  - まえ: Sound time! The ending ian means a person who does something. History, historian. A person who studies history. Listen to the beat. HIS-to-ry. His-TO-ri-an. The beat moves!
+  - あと: Sound time! The ending ian means a person who does something. History, historian. A person who studies history. Listen to the beat. History. Historian. The beat moves!
+- L916 `teacher.segments[9].subtitleJa`
+  - まえ: おとの じかん！ おわりの ian は「〜する ひと」。history から historian。れきしを しらべる ひと。リズムを きいて。HIS-to-ry。his-TO-ri-an。つよい ところが うごくよ！
+  - あと: おとの じかん！ おわりの ian は「〜する ひと」。history から historian。れきしを しらべる ひと。リズムを きいて。history（「his」・to・ry）。historian（his・「to」・ri・an）。つよい ところが うごくよ！
+- L916 `teacher.segments[10].say`
+  - まえ: Music, musician. MU-sic, mu-SI-cian. Library, librarian. Magic, magician. Your turn! Historian. Musician. Librarian. Magician.
+  - あと: Music, musician. Music, musician. Library, librarian. Magic, magician. Your turn! Historian. Musician. Librarian. Magician.
+- L916 `teacher.segments[10].subtitleEn`
+  - まえ: Music, musician. MU-sic, mu-SI-cian. Library, librarian. Magic, magician. Your turn! Historian. Musician. Librarian. Magician.
+  - あと: Music, musician. Music, musician. Library, librarian. Magic, magician. Your turn! Historian. Musician. Librarian. Magician.
+- L916 `teacher.segments[10].subtitleJa`
+  - まえ: music から musician。MU-sic、mu-SI-cian。library から librarian。magic から magician。あなたの ばん！ historian。musician。librarian。magician。
+  - あと: music から musician。music（「mu」・sic）、musician（mu・「si」・cian）。library から librarian。magic から magician。あなたの ばん！ historian。musician。librarian。magician。
+- L929 `teacher.segments[9].say`
+  - まえ: Sound review! Explore, exploration. The strong beat is ra. Ex-plo-RA-tion! The nineteen sixties, from nineteen sixty to nineteen sixty-nine.
+  - あと: Sound review! Explore, exploration. The strong beat is ra. Exploration! The nineteen sixties, from nineteen sixty to nineteen sixty-nine.
+- L929 `teacher.segments[9].subtitleEn`
+  - まえ: Sound review! Explore, exploration. The strong beat is ra. Ex-plo-RA-tion! The nineteen sixties, from nineteen sixty to nineteen sixty-nine.
+  - あと: Sound review! Explore, exploration. The strong beat is ra. Exploration! The nineteen sixties, from nineteen sixty to nineteen sixty-nine.
+- L929 `teacher.segments[9].subtitleJa`
+  - まえ: おとの ふりかえり！ explore が exploration に なるよ。つよい ところは ra。ex-plo-RA-tion！ the 1960s は 1960ねんから 1969ねんまで。
+  - あと: おとの ふりかえり！ explore が exploration に なるよ。つよい ところは ra。exploration（ex・plo・「ra」・tion）！ the 1960s は 1960ねんから 1969ねんまで。
+- L939 `teacher.segments[9].say`
+  - まえ: Sound time! More a l words. Environment, environmental. About nature and the world around us. Say it strong in the middle: en-vi-ron-MEN-tal!
+  - あと: Sound time! More a l words. Environment, environmental. About nature and the world around us. Say it strong in the middle: environmental!
+- L939 `teacher.segments[9].subtitleEn`
+  - まえ: Sound time! More a l words. Environment, environmental. About nature and the world around us. Say it strong in the middle: en-vi-ron-MEN-tal!
+  - あと: Sound time! More a l words. Environment, environmental. About nature and the world around us. Say it strong in the middle: environmental!
+- L941 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, This animal has wide feet so that it can walk on soft sand. Today, the sun is just coming up over our desert camp. Fen runs out of the tent with a big roll of paper. Good morning, explorers! Let's learn to read a map! Fen unrolls the map on the sand and holds up the Sun Compass. It has two shining crystals and a little gold needle. The needle points north. North is at the top of the map. South is at the bottom. East is on the right, and west is on the left. Fen taps a small blue circle. Here's the oasis. And here's our camp. Which way is the oasis? Kiko looks carefully. The oasis is to the east of the camp. Say it with me. The oasis is to the east of the camp. Wonderful! Haru points at the rising sun. That's east, too! The sun rises in the east and sets in the west. Let's read the notes on Fen's map. "Fen's Camp Map. North of the camp, there are rocky hills. Don't climb them in the afternoon, because the rocks get very hot. South of the camp, there are tall sand dunes. They change shape when the wind blows. The oasis is to the east of the camp, about one hour on foot. An old stone road starts to the west of the camp and leads to the western edge of the desert. Always carry water, and always check your compass!" What is to the south of the camp? Tall sand dunes. Why shouldn't you climb the hills in the afternoon? Because the rocks get very hot. Now, phonics. Add e, r, n to a direction, and it means in that direction or in that part. North, northern. South, southern. Listen! We say SUH-thern, not south-ern. East, eastern. West, western. Next time, we will look at a map of the whole desert country.
+  - あと: Hello, everyone! Last time, we said, This animal has wide feet so that it can walk on soft sand. Today, the sun is just coming up over our desert camp. Fen runs out of the tent with a big roll of paper. Good morning, explorers! Let's learn to read a map! Fen unrolls the map on the sand and holds up the Sun Compass. It has two shining crystals and a little gold needle. The needle points north. North is at the top of the map. South is at the bottom. East is on the right, and west is on the left. Fen taps a small blue circle. Here's the oasis. And here's our camp. Which way is the oasis? Kiko looks carefully. The oasis is to the east of the camp. Say it with me. The oasis is to the east of the camp. Wonderful! Haru points at the rising sun. That's east, too! The sun rises in the east and sets in the west. Let's read the notes on Fen's map. "Fen's Camp Map. North of the camp, there are rocky hills. Don't climb them in the afternoon, because the rocks get very hot. South of the camp, there are tall sand dunes. They change shape when the wind blows. The oasis is to the east of the camp, about one hour on foot. An old stone road starts to the west of the camp and leads to the western edge of the desert. Always carry water, and always check your compass!" What is to the south of the camp? Tall sand dunes. Why shouldn't you climb the hills in the afternoon? Because the rocks get very hot. Now, phonics. Add e, r, n to a direction, and it means in that direction or in that part. North, northern. South, southern. Listen! We say southern, not south-ern. East, eastern. West, western. Next time, we will look at a map of the whole desert country.
+- L941 `teacher.segments[10].say`
+  - まえ: Tricky one! South, southern. Not south-ern. Say SUH-thern! Your turn! Northern. Southern. Eastern. Western.
+  - あと: Tricky one! South, southern. Not south-ern. Say southern! Your turn! Northern. Southern. Eastern. Western.
+- L941 `teacher.segments[10].subtitleEn`
+  - まえ: Tricky one! South, southern. Not south-ern. Say SUH-thern! Your turn! Northern. Southern. Eastern. Western.
+  - あと: Tricky one! South, southern. Not south-ern. Say southern! Your turn! Northern. Southern. Eastern. Western.
+- L945 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, It's a country in South America. Today, Fen finds an old, yellow piece of paper inside a clay jar. It's a treasure map! At the top, it says, The Old Well. Fen's huge ears stand straight up. Long ago, travelers drank from this well, but now nobody remembers where it is. Can you guide us? Haru reads the first line. Start at the three palm trees. Then he points to a long arrow. Go north for two kilometers. You'll see the well. Say it with me. Go north for two kilometers. You'll see the well. Wonderful! Kiko checks the Sun Compass. North is this way! Let's read the whole map. "The Way to the Old Well. Start at the three palm trees on the southern side of the oasis. Walk westward until you reach a big red rock. It looks like a sleeping camel. Turn north at the big red rock. Go north for two kilometers. You'll see the well. It is located between two small hills. If the wind is strong, cover your face and walk slowly. A good traveler always checks the compass!" Where do you turn north? At the big red rock. What does the rock look like? A sleeping camel. We walk and walk across the hot sand. Then Riko shouts, Look! Two small hills, and a circle of old stones between them! It's the well! Haru pulls up the bucket. Cool, clear water! Suddenly the Sun Compass glows. Click! The third sun crystal clicks into its slot. Three crystals now! Now, phonics. Let's review. Southern. Remember, SUH-thern. Northeast. North comes first. Westward. Toward the west, spelled w, a, r, d. Coastal. Coast plus a, l. Geographer. A geographer studies places, just like our great map readers! Next time, we will visit a weather station and meet a scientist who loves graphs!
+  - あと: Hello, everyone! Last time, we said, It's a country in South America. Today, Fen finds an old, yellow piece of paper inside a clay jar. It's a treasure map! At the top, it says, The Old Well. Fen's huge ears stand straight up. Long ago, travelers drank from this well, but now nobody remembers where it is. Can you guide us? Haru reads the first line. Start at the three palm trees. Then he points to a long arrow. Go north for two kilometers. You'll see the well. Say it with me. Go north for two kilometers. You'll see the well. Wonderful! Kiko checks the Sun Compass. North is this way! Let's read the whole map. "The Way to the Old Well. Start at the three palm trees on the southern side of the oasis. Walk westward until you reach a big red rock. It looks like a sleeping camel. Turn north at the big red rock. Go north for two kilometers. You'll see the well. It is located between two small hills. If the wind is strong, cover your face and walk slowly. A good traveler always checks the compass!" Where do you turn north? At the big red rock. What does the rock look like? A sleeping camel. We walk and walk across the hot sand. Then Riko shouts, Look! Two small hills, and a circle of old stones between them! It's the well! Haru pulls up the bucket. Cool, clear water! Suddenly the Sun Compass glows. Click! The third sun crystal clicks into its slot. Three crystals now! Now, phonics. Let's review. Southern. Remember, southern. Northeast. North comes first. Westward. Toward the west, spelled w, a, r, d. Coastal. Coast plus a, l. Geographer. A geographer studies places, just like our great map readers! Next time, we will visit a weather station and meet a scientist who loves graphs!
+- L945 `teacher.segments[9].say`
+  - まえ: Sound review! Southern. Remember, SUH-thern. Northeast. North comes first. Westward. Spelled w, a, r, d.
+  - あと: Sound review! Southern. Remember, southern. Northeast. North comes first. Westward. Spelled w, a, r, d.
+- L945 `teacher.segments[9].subtitleEn`
+  - まえ: Sound review! Southern. Remember, SUH-thern. Northeast. North comes first. Westward. Spelled w, a, r, d.
+  - あと: Sound review! Southern. Remember, southern. Northeast. North comes first. Westward. Spelled w, a, r, d.
+- L992 `teacher.segments[10].say`
+  - まえ: Now listen and clap. Seven fif-TEEN. Strong at the end! FIF-ty. Strong at the front! Your turn! Ten forty-five. Six oh five. Twelve thirty. Seven fifteen.
+  - あと: Now listen and clap. Seven fifteen. Strong at the end! Fifty. Strong at the front! Your turn! Ten forty-five. Six oh five. Twelve thirty. Seven fifteen.
+- L992 `teacher.segments[10].subtitleEn`
+  - まえ: Now listen and clap. Seven fif-TEEN. Strong at the end! FIF-ty. Strong at the front! Your turn! Ten forty-five. Six oh five. Twelve thirty. Seven fifteen.
+  - あと: Now listen and clap. Seven fifteen. Strong at the end! Fifty. Strong at the front! Your turn! Ten forty-five. Six oh five. Twelve thirty. Seven fifteen.
+- L992 `teacher.segments[18].say`
+  - まえ: Quiz time! Listen. Check-in opens at seven fif-TEEN. Is that seven fifteen or seven fifty? A, fifteen. B, fifty. Think!
+  - あと: Quiz time! Listen. Check-in opens at seven fifteen. Is that seven fifteen or seven fifty? A, fifteen. B, fifty. Think!
+- L992 `teacher.segments[18].subtitleEn`
+  - まえ: Quiz time! Listen. Check-in opens at seven fif-TEEN. Is that seven fifteen or seven fifty? A, fifteen. B, fifty. Think!
+  - あと: Quiz time! Listen. Check-in opens at seven fifteen. Is that seven fifteen or seven fifty? A, fifteen. B, fifty. Think!
+- L992 `teacher.segments[18].subtitleJa`
+  - まえ: クイズ！ きいてね。「チェックインは seven fif-TEEN に はじまります。」 それは 7:15？ それとも 7:50？ A、fifteen。B、fifty。かんがえて！
+  - あと: クイズ！ きいてね。「チェックインは seven fifteen（fif・「teen」） に はじまります。」 それは 7:15？ それとも 7:50？ A、fifteen。B、fifty。かんがえて！
+- L992 `teacher.segments[19].say`
+  - まえ: It's A! Fif-TEEN. Strong at the end. Great ears, everyone!
+  - あと: It's A! Fifteen. Strong at the end. Great ears, everyone!
+- L992 `teacher.segments[19].subtitleEn`
+  - まえ: It's A! Fif-TEEN. Strong at the end. Great ears, everyone!
+  - あと: It's A! Fifteen. Strong at the end. Great ears, everyone!
+- L992 `teacher.segments[19].subtitleJa`
+  - まえ: こたえは A！ fif-TEEN。さいごが つよいね。みんな、よく きけたね！
+  - あと: こたえは A！ fifteen（fif・「teen」）。さいごが つよいね。みんな、よく きけたね！
+- L993 `teacher.segments[10].say`
+  - まえ: Clap it! Four-TEEN. Strong at the end. FOR-ty. Strong at the front. Your turn! Fourteen A. Thirty-two F. Eight C. Twenty-one D.
+  - あと: Clap it! Fourteen. Strong at the end. Forty. Strong at the front. Your turn! Fourteen A. Thirty-two F. Eight C. Twenty-one D.
+- L993 `teacher.segments[10].subtitleEn`
+  - まえ: Clap it! Four-TEEN. Strong at the end. FOR-ty. Strong at the front. Your turn! Fourteen A. Thirty-two F. Eight C. Twenty-one D.
+  - あと: Clap it! Fourteen. Strong at the end. Forty. Strong at the front. Your turn! Fourteen A. Thirty-two F. Eight C. Twenty-one D.
+- L993 `teacher.segments[10].subtitleJa`
+  - まえ: てを たたこう！ four-TEEN（14）は さいごが つよい。FOR-ty（40）は まえが つよい。あなたの ばん！ fourteen A。thirty-two F。eight C。twenty-one D。
+  - あと: てを たたこう！ fourteen（four・「teen」／14）は さいごが つよい。forty（「for」・ty／40）は まえが つよい。あなたの ばん！ fourteen A。thirty-two F。eight C。twenty-one D。
+- L994 `teacher.segments[9].say`
+  - まえ: Gate fif-TEEN. Strong at the end, not fifty! Your turn! Twenty-three B. Forty-one C. One oh two. Fifteen.
+  - あと: Gate fifteen. Strong at the end, not fifty! Your turn! Twenty-three B. Forty-one C. One oh two. Fifteen.
+- L994 `teacher.segments[9].subtitleEn`
+  - まえ: Gate fif-TEEN. Strong at the end, not fifty! Your turn! Twenty-three B. Forty-one C. One oh two. Fifteen.
+  - あと: Gate fifteen. Strong at the end, not fifty! Your turn! Twenty-three B. Forty-one C. One oh two. Fifteen.
+- L994 `teacher.segments[9].subtitleJa`
+  - まえ: Gate 15 は fif-TEEN。さいごを つよく、fifty じゃ ないよ！ あなたの ばん！ twenty-three B。forty-one C。one oh two。fifteen。
+  - あと: Gate 15 は fifteen（fif・「teen」）。さいごを つよく、fifty じゃ ないよ！ あなたの ばん！ twenty-three B。forty-one C。one oh two。fifteen。
+- L995 `teacher.segments[8].say`
+  - まえ: Number review! Flight two oh five. Two parts, zero is oh. Ten forty-five. Hour, then minutes. Seat four-TEEN A. Gate twenty-three B.
+  - あと: Number review! Flight two oh five. Two parts, zero is oh. Ten forty-five. Hour, then minutes. Seat fourteen A. Gate twenty-three B.
+- L995 `teacher.segments[8].subtitleEn`
+  - まえ: Number review! Flight two oh five. Two parts, zero is oh. Ten forty-five. Hour, then minutes. Seat four-TEEN A. Gate twenty-three B.
+  - あと: Number review! Flight two oh five. Two parts, zero is oh. Ten forty-five. Hour, then minutes. Seat fourteen A. Gate twenty-three B.
+- L995 `teacher.segments[8].subtitleJa`
+  - まえ: かずの おさらい！ Flight 205 は two oh five。2つに わけて、0 は oh。10:45 は ten forty-five。じ、それから ふん。Seat 14A は four-TEEN A。Gate 23B は twenty-three B。
+  - あと: かずの おさらい！ Flight 205 は two oh five。2つに わけて、0 は oh。10:45 は ten forty-five。じ、それから ふん。Seat 14A は fourteen（four・「teen」） A。Gate 23B は twenty-three B。
+- L1005 `teacher.segments[10].say`
+  - まえ: Gate forty-one C. Not fourteen! Forty is strong at the front. FOR-ty-one. Clap it! Your turn! Accommodation. Recommend. Visitor. Gate forty-one C.
+  - あと: Gate forty-one C. Not fourteen! Forty is strong at the front. Forty-one. Clap it! Your turn! Accommodation. Recommend. Visitor. Gate forty-one C.
+- L1005 `teacher.segments[10].subtitleEn`
+  - まえ: Gate forty-one C. Not fourteen! Forty is strong at the front. FOR-ty-one. Clap it! Your turn! Accommodation. Recommend. Visitor. Gate forty-one C.
+  - あと: Gate forty-one C. Not fourteen! Forty is strong at the front. Forty-one. Clap it! Your turn! Accommodation. Recommend. Visitor. Gate forty-one C.
+- L1005 `teacher.segments[10].subtitleJa`
+  - まえ: ゲート 41C。fourteen じゃ ないよ！ forty は まえを つよく。FOR-ty-one。てを たたいて！ あなたの ばん！ accommodation。recommend。visitor。ゲート 41C。
+  - あと: ゲート 41C。fourteen じゃ ないよ！ forty は まえを つよく。forty-one（「for」・ty・one）。てを たたいて！ あなたの ばん！ accommodation。recommend。visitor。ゲート 41C。
+- L1010 `teacher.segments[10].say`
+  - まえ: And a time. Twelve thirty. Not twelve thirteen! Thirty is strong at the front. THIR-ty. Your turn! Luggage. Vision. Twelve thirty.
+  - あと: And a time. Twelve thirty. Not twelve thirteen! Thirty is strong at the front. Thirty. Your turn! Luggage. Vision. Twelve thirty.
+- L1010 `teacher.segments[10].subtitleEn`
+  - まえ: And a time. Twelve thirty. Not twelve thirteen! Thirty is strong at the front. THIR-ty. Your turn! Luggage. Vision. Twelve thirty.
+  - あと: And a time. Twelve thirty. Not twelve thirteen! Thirty is strong at the front. Thirty. Your turn! Luggage. Vision. Twelve thirty.
+- L1010 `teacher.segments[10].subtitleJa`
+  - まえ: それから じこく。12:30 は twelve thirty。twelve thirteen じゃ ないよ！ thirty は まえを つよく。THIR-ty。あなたの ばん！ luggage。vision。twelve thirty。
+  - あと: それから じこく。12:30 は twelve thirty。twelve thirteen じゃ ないよ！ thirty は まえを つよく。thirty（「thir」・ty）。あなたの ばん！ luggage。vision。twelve thirty。
+- L1018 `teacher.segments[9].say`
+  - まえ: Sound time! Let's review. Seven fifteen. Fifteen is strong at the end. Fif-TEEN! Fifty is strong at the front. FIF-ty. Clap it! Visit. Vis means see.
+  - あと: Sound time! Let's review. Seven fifteen. Fifteen is strong at the end. Fifteen! Fifty is strong at the front. Fifty. Clap it! Visit. Vis means see.
+- L1018 `teacher.segments[9].subtitleEn`
+  - まえ: Sound time! Let's review. Seven fifteen. Fifteen is strong at the end. Fif-TEEN! Fifty is strong at the front. FIF-ty. Clap it! Visit. Vis means see.
+  - あと: Sound time! Let's review. Seven fifteen. Fifteen is strong at the end. Fifteen! Fifty is strong at the front. Fifty. Clap it! Visit. Vis means see.
+- L1018 `teacher.segments[19].say`
+  - まえ: It's B, the end! Fif-TEEN. Great listening!
+  - あと: It's B, the end! Fifteen. Great listening!
+- L1018 `teacher.segments[19].subtitleEn`
+  - まえ: It's B, the end! Fif-TEEN. Great listening!
+  - あと: It's B, the end! Fifteen. Great listening!
+- L1019 `teacher.segments[9].say`
+  - まえ: Sound time! Let's review. Flight three eighteen. Eigh-TEEN! Strong at the end. Visa. Vis means see. Luggage. Two g's, and it ends with a, g, e.
+  - あと: Sound time! Let's review. Flight three eighteen. Strong at the end. Visa. Vis means see. Luggage. Two g's, and it ends with a, g, e.
+- L1019 `teacher.segments[9].subtitleEn`
+  - まえ: Sound time! Let's review. Flight three eighteen. Eigh-TEEN! Strong at the end. Visa. Vis means see. Luggage. Two g's, and it ends with a, g, e.
+  - あと: Sound time! Let's review. Flight three eighteen. Strong at the end. Visa. Vis means see. Luggage. Two g's, and it ends with a, g, e.
+- L1021 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, Traveling is the best way to learn! Skye flies with us part of the way, then waves goodbye. We walk into a town called Willowford. Look! There's a big old building with a round green roof and wide stone steps. It's the Hall of Wisdom! Inside, there is a round meeting hall with seats in a circle. A barn owl with round glasses flies down, holding a small wooden bell. Ding! She says, Welcome! I'm Olive, the chairperson of the Children's Council. Every voice matters! Birimo whispers, What is a council? I say, It's a group that meets to share ideas and decide things together. Olive says, Children from many places meet here to talk. Say it with me. Children from many places meet here to talk. Wonderful! In the center, an old tree grows indoors with six empty branches. Olive says, This is the Tree of Voices. When children share ideas kindly and listen well, a golden leaf grows. Let's read the sign by the door. "Welcome to the Hall of Wisdom! Here, children from many places meet to talk about things that matter to them. At the Children's Council, everyone can speak, and everyone listens. You may agree, or you may disagree, but please be kind. Raise your hand when you want to speak, and wait for your turn. Remember, good listeners make good speakers. Every voice matters!" When do you raise your hand? When you want to speak. Who makes a good speaker? A good listener. Then we meet three new friends. Leo is from a mountain town and loves soccer. Amara is from a seaside village and loves animals. Priya is from a big city and loves books. Now, phonics. Adding i, t, y makes a noun. Equal becomes equality. Diverse, drop the e, becomes diversity. Curious changes o, u, s to o, s: curiosity. Say the part before i, t, y strongly. e-QUAL-i-ty, di-VER-si-ty, cu-ri-OS-i-ty. Next time, the council talks about school uniforms!
+  - あと: Hello, everyone! Last time, we said, Traveling is the best way to learn! Skye flies with us part of the way, then waves goodbye. We walk into a town called Willowford. Look! There's a big old building with a round green roof and wide stone steps. It's the Hall of Wisdom! Inside, there is a round meeting hall with seats in a circle. A barn owl with round glasses flies down, holding a small wooden bell. Ding! She says, Welcome! I'm Olive, the chairperson of the Children's Council. Every voice matters! Birimo whispers, What is a council? I say, It's a group that meets to share ideas and decide things together. Olive says, Children from many places meet here to talk. Say it with me. Children from many places meet here to talk. Wonderful! In the center, an old tree grows indoors with six empty branches. Olive says, This is the Tree of Voices. When children share ideas kindly and listen well, a golden leaf grows. Let's read the sign by the door. "Welcome to the Hall of Wisdom! Here, children from many places meet to talk about things that matter to them. At the Children's Council, everyone can speak, and everyone listens. You may agree, or you may disagree, but please be kind. Raise your hand when you want to speak, and wait for your turn. Remember, good listeners make good speakers. Every voice matters!" When do you raise your hand? When you want to speak. Who makes a good speaker? A good listener. Then we meet three new friends. Leo is from a mountain town and loves soccer. Amara is from a seaside village and loves animals. Priya is from a big city and loves books. Now, phonics. Adding i, t, y makes a noun. Equal becomes equality. Diverse, drop the e, becomes diversity. Curious changes o, u, s to o, s: curiosity. Say the part before i, t, y strongly. Equality, diversity, curiosity. Next time, the council talks about school uniforms!
+- L1021 `phonics.tipJa`
+  - まえ: -ity が つくと「〜な こと・〜さ」と いう ことば（名詞）に なるよ。equal（おなじ・びょうどうな）→ equality（びょうどう）、diverse（いろいろな）は e を とって → diversity（いろいろな ちがい）、curious（しりたがりの）は ous が os に なって → curiosity（こうきしん）。ity の すぐ まえを つよく いおう（e-QUAL-i-ty・di-VER-si-ty・cu-ri-OS-i-ty）。
+  - あと: -ity が つくと「〜な こと・〜さ」と いう ことば（名詞）に なるよ。equal（おなじ・びょうどうな）→ equality（びょうどう）、diverse（いろいろな）は e を とって → diversity（いろいろな ちがい）、curious（しりたがりの）は ous が os に なって → curiosity（こうきしん）。ity の すぐ まえを つよく いおう（equality（e・「qual」・i・ty）・diversity（di・「ver」・si・ty）・curiosity（cu・ri・「os」・i・ty））。
+- L1021 `teacher.segments[10].say`
+  - まえ: Make the part before i, t, y strong. Clap it! e-QUAL-i-ty. di-VER-si-ty. cu-ri-OS-i-ty. Your turn!
+  - あと: Make the part before i, t, y strong. Clap it! Equality. Diversity. Curiosity. Your turn!
+- L1021 `teacher.segments[10].subtitleEn`
+  - まえ: Make the part before i, t, y strong. Clap it! e-QUAL-i-ty. di-VER-si-ty. cu-ri-OS-i-ty. Your turn!
+  - あと: Make the part before i, t, y strong. Clap it! Equality. Diversity. Curiosity. Your turn!
+- L1021 `teacher.segments[10].subtitleJa`
+  - まえ: ity の すぐ まえを つよく いおう。手を たたいて！ e-QUAL-i-ty。di-VER-si-ty。cu-ri-OS-i-ty。あなたの ばん！
+  - あと: ity の すぐ まえを つよく いおう。手を たたいて！ equality（e・「qual」・i・ty）。diversity（di・「ver」・si・ty）。curiosity（cu・ri・「os」・i・ty）。あなたの ばん！
+- L1022 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, Children from many places meet here to talk. This morning, twenty council children sit in the big circle. We sit together, and Birimo is so excited that he can't stop wiggling. Olive rings her little wooden bell. Ding! She says, Good morning, everyone! Here is our first question. Should students wear uniforms? Say it with me. Should students wear uniforms? Great! Olive says, There is no wrong answer. Let's listen to both sides. Leo raises his hand first. Then Priya raises her hand. Let's read what they said. "Leo says: At my school, we all wear uniforms. I think uniforms are good because everyone looks the same, so nobody feels bad about their clothes. Getting ready in the morning is quick, too. Priya says: My school doesn't have uniforms. I think choosing our own clothes is better because it shows our personality and creativity. Also, uniforms can cost a lot, and they are not always comfortable." Why does Leo like uniforms? Because nobody feels bad about their clothes, and the mornings are quick. What can our clothes show, according to Priya? Our personality. Now, here is a fun question. Leo's school has uniforms. Is that a fact or an opinion? It's a fact, because we can check it. Uniforms are better than our own clothes. Is that a fact or an opinion? It's an opinion, because people think differently. Amara says, I see your point, Leo, but I like choosing my own clothes. Leo smiles and says, That's fine! We can think differently and still be friends. Olive says, Thank you both. You disagreed so politely! Now, phonics. Today's words end in i, t, y, too. Personal becomes personality. Creative, drop the e, becomes creativity. Similar becomes similarity. Say the part before i, t, y strongly. per-son-AL-i-ty, cre-a-TIV-i-ty, sim-i-LAR-i-ty. Next time, Amara asks the council a new question: should we have longer breaks?
+  - あと: Hello, everyone! Last time, we said, Children from many places meet here to talk. This morning, twenty council children sit in the big circle. We sit together, and Birimo is so excited that he can't stop wiggling. Olive rings her little wooden bell. Ding! She says, Good morning, everyone! Here is our first question. Should students wear uniforms? Say it with me. Should students wear uniforms? Great! Olive says, There is no wrong answer. Let's listen to both sides. Leo raises his hand first. Then Priya raises her hand. Let's read what they said. "Leo says: At my school, we all wear uniforms. I think uniforms are good because everyone looks the same, so nobody feels bad about their clothes. Getting ready in the morning is quick, too. Priya says: My school doesn't have uniforms. I think choosing our own clothes is better because it shows our personality and creativity. Also, uniforms can cost a lot, and they are not always comfortable." Why does Leo like uniforms? Because nobody feels bad about their clothes, and the mornings are quick. What can our clothes show, according to Priya? Our personality. Now, here is a fun question. Leo's school has uniforms. Is that a fact or an opinion? It's a fact, because we can check it. Uniforms are better than our own clothes. Is that a fact or an opinion? It's an opinion, because people think differently. Amara says, I see your point, Leo, but I like choosing my own clothes. Leo smiles and says, That's fine! We can think differently and still be friends. Olive says, Thank you both. You disagreed so politely! Now, phonics. Today's words end in i, t, y, too. Personal becomes personality. Creative, drop the e, becomes creativity. Similar becomes similarity. Say the part before i, t, y strongly. Personality, creativity, similarity. Next time, Amara asks the council a new question: should we have longer breaks?
+- L1022 `phonics.tipJa`
+  - まえ: -ity で「〜な こと・〜さ」。personal（その 人の）→ personality（せいかく・その 人らしさ）、creative（そうぞう ゆたかな）は e を とって → creativity（そうぞうりょく）、similar（にて いる）→ similarity（にて いる ところ）。ity の すぐ まえを つよく（per-son-AL-i-ty・cre-a-TIV-i-ty・sim-i-LAR-i-ty）。
+  - あと: -ity で「〜な こと・〜さ」。personal（その 人の）→ personality（せいかく・その 人らしさ）、creative（そうぞう ゆたかな）は e を とって → creativity（そうぞうりょく）、similar（にて いる）→ similarity（にて いる ところ）。ity の すぐ まえを つよく（personality（per・son・「al」・i・ty）・creativity（cre・a・「tiv」・i・ty）・similarity（sim・i・「lar」・i・ty））。
+- L1022 `teacher.segments[10].say`
+  - まえ: The beat is strong right before i, t, y. Clap it! per-son-AL-i-ty. cre-a-TIV-i-ty. sim-i-LAR-i-ty. Now you!
+  - あと: The beat is strong right before i, t, y. Clap it! Personality. Creativity. Similarity. Now you!
+- L1022 `teacher.segments[10].subtitleEn`
+  - まえ: The beat is strong right before i, t, y. Clap it! per-son-AL-i-ty. cre-a-TIV-i-ty. sim-i-LAR-i-ty. Now you!
+  - あと: The beat is strong right before i, t, y. Clap it! Personality. Creativity. Similarity. Now you!
+- L1022 `teacher.segments[10].subtitleJa`
+  - まえ: ity の すぐ まえが つよいよ。手を たたこう！ per-son-AL-i-ty。cre-a-TIV-i-ty。sim-i-LAR-i-ty。こんどは あなた！
+  - あと: ity の すぐ まえが つよいよ。手を たたこう！ personality（per・son・「al」・i・ty）。creativity（cre・a・「tiv」・i・ty）。similarity（sim・i・「lar」・i・ty）。こんどは あなた！
+- L1023 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, Should students wear uniforms? Today, Olive rings her bell, and Amara raises her hand. She says, At my school, break time is only ten minutes. That's not enough time to go outside and come back! Olive says, Thank you, Amara. Who has an opinion? Remember to give a reason. Haru raises his hand and says, I think we should have longer breaks because we need time to relax. Say it with me. I think we should have longer breaks because we need time to relax. Excellent! An opinion is stronger with a reason and an example. Haru adds, For example, we can play outside and talk with our friends. Then Priya says, I partly agree. But then school will finish later. Both ideas are fair. Olive gives everyone a short article from the Hall's newsletter. Let's read the article. "Do children need longer breaks? Some people say yes. After a good break, many children can concentrate better in class. Break time is also an important activity, because children make friends, solve small problems, and move their bodies. Other people worry about longer breaks. If breaks are longer, the school day may finish later, or there may be less time for lessons. One possibility is to keep the same schedule but add one long break at lunchtime." Why can children concentrate better? Because they had a good break. What is one possibility? One long break at lunchtime. Leo says, I like that idea. Kiko says, Me too, but let's ask the teachers what they think. Olive smiles and says, Good listeners make good speakers! Now, phonics. Active, drop the e, add i, t, y. Activity. Able changes b, l, e to b, i, l. Ability. Possible changes b, l, e to b, i, l, too. Possibility. Say the part before i, t, y strongly. ac-TIV-i-ty, a-BIL-i-ty, pos-si-BIL-i-ty. Next time, Priya brings the results of a survey about school rules!
+  - あと: Hello, everyone! Last time, we said, Should students wear uniforms? Today, Olive rings her bell, and Amara raises her hand. She says, At my school, break time is only ten minutes. That's not enough time to go outside and come back! Olive says, Thank you, Amara. Who has an opinion? Remember to give a reason. Haru raises his hand and says, I think we should have longer breaks because we need time to relax. Say it with me. I think we should have longer breaks because we need time to relax. Excellent! An opinion is stronger with a reason and an example. Haru adds, For example, we can play outside and talk with our friends. Then Priya says, I partly agree. But then school will finish later. Both ideas are fair. Olive gives everyone a short article from the Hall's newsletter. Let's read the article. "Do children need longer breaks? Some people say yes. After a good break, many children can concentrate better in class. Break time is also an important activity, because children make friends, solve small problems, and move their bodies. Other people worry about longer breaks. If breaks are longer, the school day may finish later, or there may be less time for lessons. One possibility is to keep the same schedule but add one long break at lunchtime." Why can children concentrate better? Because they had a good break. What is one possibility? One long break at lunchtime. Leo says, I like that idea. Kiko says, Me too, but let's ask the teachers what they think. Olive smiles and says, Good listeners make good speakers! Now, phonics. Active, drop the e, add i, t, y. Activity. Able changes b, l, e to b, i, l. Ability. Possible changes b, l, e to b, i, l, too. Possibility. Say the part before i, t, y strongly. Activity, ability, possibility. Next time, Priya brings the results of a survey about school rules!
+- L1023 `phonics.tipJa`
+  - まえ: -ity で「〜な こと・〜さ」。active（かっぱつな）は e を とって → activity（かつどう）。able（できる）は ble が bil に かわって → ability（のうりょく・できる 力）。possible（ありえる）も ble → bil で → possibility（かのうせい）。ity の すぐ まえを つよく（ac-TIV-i-ty・a-BIL-i-ty・pos-si-BIL-i-ty）。
+  - あと: -ity で「〜な こと・〜さ」。active（かっぱつな）は e を とって → activity（かつどう）。able（できる）は ble が bil に かわって → ability（のうりょく・できる 力）。possible（ありえる）も ble → bil で → possibility（かのうせい）。ity の すぐ まえを つよく（activity（ac・「tiv」・i・ty）・ability（a・「bil」・i・ty）・possibility（pos・si・「bil」・i・ty））。
+- L1023 `teacher.segments[10].say`
+  - まえ: Strong right before i, t, y. Clap! ac-TIV-i-ty. a-BIL-i-ty. pos-si-BIL-i-ty. Your turn!
+  - あと: Strong right before i, t, y. Clap! Activity. Ability. Possibility. Your turn!
+- L1023 `teacher.segments[10].subtitleEn`
+  - まえ: Strong right before i, t, y. Clap! ac-TIV-i-ty. a-BIL-i-ty. pos-si-BIL-i-ty. Your turn!
+  - あと: Strong right before i, t, y. Clap! Activity. Ability. Possibility. Your turn!
+- L1023 `teacher.segments[10].subtitleJa`
+  - まえ: ity の すぐ まえを つよく。手を たたいて！ ac-TIV-i-ty。a-BIL-i-ty。pos-si-BIL-i-ty。あなたの ばん！
+  - あと: ity の すぐ まえを つよく。手を たたいて！ activity（ac・「tiv」・i・ty）。ability（a・「bil」・i・ty）。possibility（pos・si・「bil」・i・ty）。あなたの ばん！
+- L1024 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, I think we should have longer breaks because we need time to relax. Today, Priya stands in the middle of the circle with a big sheet of paper. She did a survey! She asked all twenty council children five questions about school rules. Of course, the survey has no names, so nobody had to share private information. Priya says, Here are the results. Most students want to choose their own seats. Say it with me. Most students want to choose their own seats. Great! Most means more than half. When we talk about numbers, we can also say, Fifteen out of twenty. Let's read Priya's survey results. "School Rules Survey. Twenty council children answered. Fifteen out of twenty want to choose their own seats in class. Twelve want longer breaks. Eight think students should wear uniforms, and twelve do not. Seventeen think phones should stay in our bags during lessons. Only a few students, just two, want more homework! Thank you for answering. Your answers help us understand each other." How many children want to choose their own seats? Fifteen out of twenty. How many want more homework? Only two. Leo laughs and says, I'm one of the two! I like homework because it helps me remember. Priya says, That's a fact I didn't know about you! Then Kiko raises her hand. She says, I partly agree with choosing seats, but some people might feel left out. Olive rings her bell gently. She says, That's an important point, Kiko. Rules should be fair for everyone. Now, phonics. Look at the word before i, t, y. Major becomes majority. The majority means more than half. Popular becomes popularity. Responsible changes b, l, e to b, i, l and becomes responsibility. Say the part before i, t, y strongly. ma-JOR-i-ty, pop-u-LAR-i-ty, re-spon-si-BIL-i-ty. Next time, we look at both sides of the uniform question again, and something golden may happen!
+  - あと: Hello, everyone! Last time, we said, I think we should have longer breaks because we need time to relax. Today, Priya stands in the middle of the circle with a big sheet of paper. She did a survey! She asked all twenty council children five questions about school rules. Of course, the survey has no names, so nobody had to share private information. Priya says, Here are the results. Most students want to choose their own seats. Say it with me. Most students want to choose their own seats. Great! Most means more than half. When we talk about numbers, we can also say, Fifteen out of twenty. Let's read Priya's survey results. "School Rules Survey. Twenty council children answered. Fifteen out of twenty want to choose their own seats in class. Twelve want longer breaks. Eight think students should wear uniforms, and twelve do not. Seventeen think phones should stay in our bags during lessons. Only a few students, just two, want more homework! Thank you for answering. Your answers help us understand each other." How many children want to choose their own seats? Fifteen out of twenty. How many want more homework? Only two. Leo laughs and says, I'm one of the two! I like homework because it helps me remember. Priya says, That's a fact I didn't know about you! Then Kiko raises her hand. She says, I partly agree with choosing seats, but some people might feel left out. Olive rings her bell gently. She says, That's an important point, Kiko. Rules should be fair for everyone. Now, phonics. Look at the word before i, t, y. Major becomes majority. The majority means more than half. Popular becomes popularity. Responsible changes b, l, e to b, i, l and becomes responsibility. Say the part before i, t, y strongly. Majority, popularity, responsibility. Next time, we look at both sides of the uniform question again, and something golden may happen!
+- L1024 `phonics.tipJa`
+  - まえ: -ity の まえを 見ると もとの ことばが わかるよ。major（大きい ほうの）→ majority（はんぶんより おおい 人たち）、popular（人気の ある）→ popularity（人気）、responsible（せきにんの ある）は ble が bil に なって → responsibility（せきにん）。ity の すぐ まえを つよく（ma-JOR-i-ty・pop-u-LAR-i-ty・re-spon-si-BIL-i-ty）。
+  - あと: -ity の まえを 見ると もとの ことばが わかるよ。major（大きい ほうの）→ majority（はんぶんより おおい 人たち）、popular（人気の ある）→ popularity（人気）、responsible（せきにんの ある）は ble が bil に なって → responsibility（せきにん）。ity の すぐ まえを つよく（majority（ma・「jor」・i・ty）・popularity（pop・u・「lar」・i・ty）・responsibility（re・spon・si・「bil」・i・ty））。
+- L1024 `teacher.segments[10].say`
+  - まえ: Strong right before i, t, y. Clap! ma-JOR-i-ty. pop-u-LAR-i-ty. re-spon-si-BIL-i-ty. Now you!
+  - あと: Strong right before i, t, y. Clap! Majority. Popularity. Responsibility. Now you!
+- L1024 `teacher.segments[10].subtitleEn`
+  - まえ: Strong right before i, t, y. Clap! ma-JOR-i-ty. pop-u-LAR-i-ty. re-spon-si-BIL-i-ty. Now you!
+  - あと: Strong right before i, t, y. Clap! Majority. Popularity. Responsibility. Now you!
+- L1024 `teacher.segments[10].subtitleJa`
+  - まえ: ity の すぐ まえを つよく。手を たたいて！ ma-JOR-i-ty。pop-u-LAR-i-ty。re-spon-si-BIL-i-ty。こんどは あなた！
+  - あと: ity の すぐ まえを つよく。手を たたいて！ majority（ma・「jor」・i・ty）。popularity（pop・u・「lar」・i・ty）。responsibility（re・spon・si・「bil」・i・ty）。こんどは あなた！
+- L1025 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, Most students want to choose their own seats. Today is our big school rules discussion. Olive rings her bell and says, Let's think about uniforms one more time. This time, let's look at both sides together. I hold out my right hand and say, On the one hand（いっぽうでは）, uniforms save time. Then I hold out my left hand and say, On the other hand, students can't choose their clothes. Say it with me. On the one hand, uniforms save time. On the other hand, students can't choose their clothes. Fantastic! This is a great way to show two points of view. Every idea has advantages and disadvantages. Birimo asks, What do you mean by save time? Leo answers, I mean we don't have to choose clothes every morning. Then Priya writes a summary on the big board. Let's read the summary. "Our School Rules Discussion. Uniforms: On the one hand, they save time, and everyone looks equal. On the other hand, students can't choose their clothes, and uniforms can cost a lot. Longer breaks: On the one hand, they help us relax and concentrate. On the other hand, school may finish later. Choosing seats: Most students like it, but nobody should feel left out. Thank you for listening to each other!" What is one disadvantage of uniforms? They can cost a lot. What is one advantage of longer breaks? They help us relax. Olive looks around the circle. She says, You shared your ideas kindly, and you listened so well. Suddenly, the Tree of Voices begins to shine. On the first empty branch, a golden leaf grows! Everyone cheers. Now, phonics. Let's review i, t, y words. Equal becomes equality. Responsible changes b, l, e to b, i, l and becomes responsibility. Major becomes majority. Say the part before i, t, y strongly. e-QUAL-i-ty, re-spon-si-BIL-i-ty, ma-JOR-i-ty. Next time, Amara tells us about a problem at break time. Is it fair or not fair?
+  - あと: Hello, everyone! Last time, we said, Most students want to choose their own seats. Today is our big school rules discussion. Olive rings her bell and says, Let's think about uniforms one more time. This time, let's look at both sides together. I hold out my right hand and say, On the one hand（いっぽうでは）, uniforms save time. Then I hold out my left hand and say, On the other hand, students can't choose their clothes. Say it with me. On the one hand, uniforms save time. On the other hand, students can't choose their clothes. Fantastic! This is a great way to show two points of view. Every idea has advantages and disadvantages. Birimo asks, What do you mean by save time? Leo answers, I mean we don't have to choose clothes every morning. Then Priya writes a summary on the big board. Let's read the summary. "Our School Rules Discussion. Uniforms: On the one hand, they save time, and everyone looks equal. On the other hand, students can't choose their clothes, and uniforms can cost a lot. Longer breaks: On the one hand, they help us relax and concentrate. On the other hand, school may finish later. Choosing seats: Most students like it, but nobody should feel left out. Thank you for listening to each other!" What is one disadvantage of uniforms? They can cost a lot. What is one advantage of longer breaks? They help us relax. Olive looks around the circle. She says, You shared your ideas kindly, and you listened so well. Suddenly, the Tree of Voices begins to shine. On the first empty branch, a golden leaf grows! Everyone cheers. Now, phonics. Let's review i, t, y words. Equal becomes equality. Responsible changes b, l, e to b, i, l and becomes responsibility. Major becomes majority. Say the part before i, t, y strongly. Equality, responsibility, majority. Next time, Amara tells us about a problem at break time. Is it fair or not fair?
+- L1025 `phonics.tipJa`
+  - まえ: -ity の ふりかえり。equality（equal ＋ ity → びょうどう）、responsibility（responsible の ble が bil に なって ＋ ity → せきにん）、majority（major ＋ ity → はんぶんより おおい 人たち）。どれも ity の すぐ まえを つよく いうよ（e-QUAL-i-ty・re-spon-si-BIL-i-ty・ma-JOR-i-ty）。
+  - あと: -ity の ふりかえり。equality（equal ＋ ity → びょうどう）、responsibility（responsible の ble が bil に なって ＋ ity → せきにん）、majority（major ＋ ity → はんぶんより おおい 人たち）。どれも ity の すぐ まえを つよく いうよ（equality（e・「qual」・i・ty）・responsibility（re・spon・si・「bil」・i・ty）・majority（ma・「jor」・i・ty））。
+- L1025 `teacher.segments[10].say`
+  - まえ: Strong right before i, t, y. Clap! e-QUAL-i-ty. re-spon-si-BIL-i-ty. ma-JOR-i-ty. Your turn!
+  - あと: Strong right before i, t, y. Clap! Equality. Responsibility. Majority. Your turn!
+- L1025 `teacher.segments[10].subtitleEn`
+  - まえ: Strong right before i, t, y. Clap! e-QUAL-i-ty. re-spon-si-BIL-i-ty. ma-JOR-i-ty. Your turn!
+  - あと: Strong right before i, t, y. Clap! Equality. Responsibility. Majority. Your turn!
+- L1025 `teacher.segments[10].subtitleJa`
+  - まえ: ity の すぐ まえを つよく。手を たたいて！ e-QUAL-i-ty。re-spon-si-BIL-i-ty。ma-JOR-i-ty。あなたの ばん！
+  - あと: ity の すぐ まえを つよく。手を たたいて！ equality（e・「qual」・i・ty）。responsibility（re・spon・si・「bil」・i・ty）。majority（ma・「jor」・i・ty）。あなたの ばん！
+- L1030 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, Do you want to join us? Today is a special day. Olive rings her bell and says, This week, we talked about fairness and kindness. Now, let's share what we learned with the whole Hall. It's time for our Kindness Campaign! We work in groups with Leo, Amara, Priya, and Ken. We cooperate, and everyone uses their own ability. Amara draws pictures, Priya checks the spelling, and Leo thinks of the slogan. Haru stands up with the poster and says, Let's make our school a kind place. Say it with me. Let's make our school a kind place. Beautiful! Then the four friends give their presentation. Let's read the poster. "Kindness Campaign. Let's make our school a kind place! First, say hello to everyone, even people you don't know yet. Second, take turns and share, so everyone has a fair chance. Finally, invite people to play, and listen if they want quiet time. If you see someone being unkind, say calmly, Stop it, and tell a teacher right away. Kind words make a happy school!" What is the second idea? Take turns and share. What should you do if you see someone being unkind? Say, Stop it, and tell a teacher. At the end, Kiko says, Thank you for listening. Do you have any questions? Priya asks, Which idea is the most important? Kiko says, I think inviting people is the most important because nobody feels left out. Haru says, I partly agree, but saying hello is the easiest way to start. Olive says, You listened to each other so well. Then the Tree of Voices shines again, and a second golden leaf grows! Now, phonics. Let's review. International. Inter means between, so it means between nations. Cooperate. Co means together, so it means work together. Ability. Able changes b, l, e to b, i, l and adds i, t, y. a-BIL-i-ty. Next time, Olive will tell us about something very important that many countries agreed on.
+  - あと: Hello, everyone! Last time, we said, Do you want to join us? Today is a special day. Olive rings her bell and says, This week, we talked about fairness and kindness. Now, let's share what we learned with the whole Hall. It's time for our Kindness Campaign! We work in groups with Leo, Amara, Priya, and Ken. We cooperate, and everyone uses their own ability. Amara draws pictures, Priya checks the spelling, and Leo thinks of the slogan. Haru stands up with the poster and says, Let's make our school a kind place. Say it with me. Let's make our school a kind place. Beautiful! Then the four friends give their presentation. Let's read the poster. "Kindness Campaign. Let's make our school a kind place! First, say hello to everyone, even people you don't know yet. Second, take turns and share, so everyone has a fair chance. Finally, invite people to play, and listen if they want quiet time. If you see someone being unkind, say calmly, Stop it, and tell a teacher right away. Kind words make a happy school!" What is the second idea? Take turns and share. What should you do if you see someone being unkind? Say, Stop it, and tell a teacher. At the end, Kiko says, Thank you for listening. Do you have any questions? Priya asks, Which idea is the most important? Kiko says, I think inviting people is the most important because nobody feels left out. Haru says, I partly agree, but saying hello is the easiest way to start. Olive says, You listened to each other so well. Then the Tree of Voices shines again, and a second golden leaf grows! Now, phonics. Let's review. International. Inter means between, so it means between nations. Cooperate. Co means together, so it means work together. Ability. Able changes b, l, e to b, i, l and adds i, t, y. Ability. Next time, Olive will tell us about something very important that many countries agreed on.
+- L1030 `teacher.segments[10].say`
+  - まえ: And ability. Able, b, l, e becomes b, i, l, plus i, t, y. Clap the strong part! a-BIL-i-ty. Your turn! International. Cooperate. Ability.
+  - あと: And ability. Able, b, l, e becomes b, i, l, plus i, t, y. Clap the strong part! Ability. Your turn! International. Cooperate. Ability.
+- L1030 `teacher.segments[10].subtitleEn`
+  - まえ: And ability. Able, b, l, e becomes b, i, l, plus i, t, y. Clap the strong part! a-BIL-i-ty. Your turn! International. Cooperate. Ability.
+  - あと: And ability. Able, b, l, e becomes b, i, l, plus i, t, y. Clap the strong part! Ability. Your turn! International. Cooperate. Ability.
+- L1030 `teacher.segments[10].subtitleJa`
+  - まえ: それから ability。able の ble が bil に なって ity が つくよ。つよい ところで 手を たたいて！ a-BIL-i-ty。あなたの ばん！ international。cooperate。ability。
+  - あと: それから ability。able の ble が bil に なって ity が つくよ。つよい ところで 手を たたいて！ ability（a・「bil」・i・ty）。あなたの ばん！ international。cooperate。ability。
+- L1035 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, What can children do for our community? On Saturday afternoon, we cleaned Willowford Park together with the other adults, and we said hello to so many neighbors. Today is a special day. Each group will give a short talk about rights and responsibilities. Priya interviews Leo about safety at school. Amara talks about her pets. Then it's our turn. Riko stands up and says, I'd like to talk about rights and responsibilities. Olive says, Go ahead. We're listening. Riko's big idea is this. We have the right to speak, and we should listen to others. Say it with me. We have the right to speak, and we should listen to others. Beautiful! Let's read Riko's speech. "Hello, everyone. Children have many rights. We have the right to learn, so we should try our best at school. We have the right to play, so we should share the ball and take turns. We have the right to be safe, so we should help keep our town clean and safe. And we have the right to speak, and we should listen to others. Every voice matters, so every ear matters, too. Thank you!" What should we do because we have the right to play? Share the ball and take turns. Why does every ear matter? Because every voice matters. The audience claps, and Olive rings her bell. Then the Tree of Voices begins to glow. A third golden leaf slowly grows on its branch! Now, phonics. Let's review. Do you like that one? No, I like THIS one. Interview. Inter means each other, so you see each other and talk. Coexist. Co means together, so coexist means live together. Security. Secure, drop the e, and add i, t, y. Say the part before i, t, y strongly. se-CU-ri-ty. Next time, a very special visitor from the town is coming to the Hall of Wisdom!
+  - あと: Hello, everyone! Last time, we said, What can children do for our community? On Saturday afternoon, we cleaned Willowford Park together with the other adults, and we said hello to so many neighbors. Today is a special day. Each group will give a short talk about rights and responsibilities. Priya interviews Leo about safety at school. Amara talks about her pets. Then it's our turn. Riko stands up and says, I'd like to talk about rights and responsibilities. Olive says, Go ahead. We're listening. Riko's big idea is this. We have the right to speak, and we should listen to others. Say it with me. We have the right to speak, and we should listen to others. Beautiful! Let's read Riko's speech. "Hello, everyone. Children have many rights. We have the right to learn, so we should try our best at school. We have the right to play, so we should share the ball and take turns. We have the right to be safe, so we should help keep our town clean and safe. And we have the right to speak, and we should listen to others. Every voice matters, so every ear matters, too. Thank you!" What should we do because we have the right to play? Share the ball and take turns. Why does every ear matter? Because every voice matters. The audience claps, and Olive rings her bell. Then the Tree of Voices begins to glow. A third golden leaf slowly grows on its branch! Now, phonics. Let's review. Do you like that one? No, I like THIS one. Interview. Inter means each other, so you see each other and talk. Coexist. Co means together, so coexist means live together. Security. Secure, drop the e, and add i, t, y. Say the part before i, t, y strongly. Security. Next time, a very special visitor from the town is coming to the Hall of Wisdom!
+- L1035 `teacher.segments[10].say`
+  - まえ: Coexist. Co means together. Live together. Security. Make the second beat strong. se-CU-ri-ty. Your turn! Interview. Coexist. Security.
+  - あと: Coexist. Co means together. Live together. Security. Make the second beat strong. Security. Your turn! Interview. Coexist. Security.
+- L1035 `teacher.segments[10].subtitleEn`
+  - まえ: Coexist. Co means together. Live together. Security. Make the second beat strong. se-CU-ri-ty. Your turn! Interview. Coexist. Security.
+  - あと: Coexist. Co means together. Live together. Security. Make the second beat strong. Security. Your turn! Interview. Coexist. Security.
+- L1037 `teacher.segments[9].say`
+  - まえ: Word time! Formal words for signs and shops. Buy becomes purchase. Make PUR strong. PUR-chase. Help becomes assist. It has a double s. A, s, s, i, s, t.
+  - あと: Word time! Formal words for signs and shops. Buy becomes purchase. Make PUR strong. Purchase. Help becomes assist. It has a double s. A, s, s, i, s, t.
+- L1037 `teacher.segments[9].subtitleEn`
+  - まえ: Word time! Formal words for signs and shops. Buy becomes purchase. Make PUR strong. PUR-chase. Help becomes assist. It has a double s. A, s, s, i, s, t.
+  - あと: Word time! Formal words for signs and shops. Buy becomes purchase. Make PUR strong. Purchase. Help becomes assist. It has a double s. A, s, s, i, s, t.
+- L1038 `teacher.segments[9].say`
+  - まえ: Word time! Formal words for signs and notices. Maybe becomes perhaps. Make HAPS strong. per-HAPS. Need becomes require. R, e, q, u, i, r, e.
+  - あと: Word time! Formal words for signs and notices. Maybe becomes perhaps. Make HAPS strong. Perhaps. Need becomes require. R, e, q, u, i, r, e.
+- L1038 `teacher.segments[9].subtitleEn`
+  - まえ: Word time! Formal words for signs and notices. Maybe becomes perhaps. Make HAPS strong. per-HAPS. Need becomes require. R, e, q, u, i, r, e.
+  - あと: Word time! Formal words for signs and notices. Maybe becomes perhaps. Make HAPS strong. Perhaps. Need becomes require. R, e, q, u, i, r, e.
+- L1038 `teacher.segments[10].say`
+  - まえ: Fix becomes repair. re-PAIR. With friends, maybe, need, and fix are fine. Both are correct English! Your turn! Perhaps. Require. Repair.
+  - あと: Fix becomes repair. With friends, maybe, need, and fix are fine. Both are correct English! Your turn! Perhaps. Require. Repair.
+- L1038 `teacher.segments[10].subtitleEn`
+  - まえ: Fix becomes repair. re-PAIR. With friends, maybe, need, and fix are fine. Both are correct English! Your turn! Perhaps. Require. Repair.
+  - あと: Fix becomes repair. With friends, maybe, need, and fix are fine. Both are correct English! Your turn! Perhaps. Require. Repair.
+- L1038 `teacher.segments[10].subtitleJa`
+  - まえ: fix は repair に。re-PAIR。友だちとは maybe、need、fix で だいじょうぶ。どちらも ただしい 英語だよ！ あなたの ばん！ perhaps。require。repair。
+  - あと: fix は repair に。repair（re・「pair」）。友だちとは maybe、need、fix で だいじょうぶ。どちらも ただしい 英語だよ！ あなたの ばん！ perhaps。require。repair。
+- L1040 `phonics.tipJa`
+  - まえ: ふりかえり。receive（get の かしこまった ことば。c の あとは ei）、I said THURSDAY（Tuesday? と きかれたら THURSDAY を つよく）、interact（inter ＝ おたがいに ＋ act → かかわりあう）、reality（real ＋ ity → ほんとうの こと。AL を つよく: re-AL-i-ty）。
+  - あと: ふりかえり。receive（get の かしこまった ことば。c の あとは ei）、I said THURSDAY（Tuesday? と きかれたら THURSDAY を つよく）、interact（inter ＝ おたがいに ＋ act → かかわりあう）、reality（real ＋ ity → ほんとうの こと。AL を つよく: reality（re・「al」・i・ty））。
+- L1040 `teacher.segments[10].say`
+  - まえ: Interact. Inter means each other. We act together. Reality. Make AL strong. re-AL-i-ty. Your turn! Receive. THURSDAY. Interact. Reality.
+  - あと: Interact. Inter means each other. We act together. Reality. Make AL strong. Reality. Your turn! Receive. THURSDAY. Interact. Reality.
+- L1040 `teacher.segments[10].subtitleEn`
+  - まえ: Interact. Inter means each other. We act together. Reality. Make AL strong. re-AL-i-ty. Your turn! Receive. THURSDAY. Interact. Reality.
+  - あと: Interact. Inter means each other. We act together. Reality. Make AL strong. Reality. Your turn! Receive. THURSDAY. Interact. Reality.
+- L1046 `teacher.segments[9].say`
+  - まえ: Review time! Popularity. Make LAR strong. Pop-u-LAR-i-ty! Internet, inter means between. Computers connect with each other.
+  - あと: Review time! Popularity. Make LAR strong. Popularity! Internet, inter means between. Computers connect with each other.
+- L1046 `teacher.segments[9].subtitleEn`
+  - まえ: Review time! Popularity. Make LAR strong. Pop-u-LAR-i-ty! Internet, inter means between. Computers connect with each other.
+  - あと: Review time! Popularity. Make LAR strong. Popularity! Internet, inter means between. Computers connect with each other.
+- L1050 `teacher.segments[9].say`
+  - まえ: Review time! Equality. Make QUAL strong. E-QUAL-i-ty! International, inter means between, between countries.
+  - あと: Review time! Equality. Make QUAL strong. Equality! International, inter means between, between countries.
+- L1050 `teacher.segments[9].subtitleEn`
+  - まえ: Review time! Equality. Make QUAL strong. E-QUAL-i-ty! International, inter means between, between countries.
+  - あと: Review time! Equality. Make QUAL strong. Equality! International, inter means between, between countries.
+- L1056 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, One amazing fact is that giant squid have eyes as big as plates. Today, Dr. Vale opens the door of the Research Center. Inside, there are glass tanks, big screens and long tables covered with maps of the seafloor. Researchers in blue coats wave hello. Dr. Vale says, In one month, you will present at the Research Festival. Every good research project starts with a question. A research question is something you really want to find out. Riko thinks about the dark water and the hungry fish. How can they find food when they can't see? She picks up a pen and writes on the whiteboard. My research question is: How do deep-sea fish find food? Say it with me. My research question is: How do deep-sea fish find food? Very good! Let's read Dr. Vale's whiteboard. "How to Choose a Research Question. Step 1: Think about what you wonder. What surprised you in the aquarium hall? What do you want to know more about? Step 2: Make it clear. Write one short question that starts with How, Why, What or Do. Step 3: Make sure you can find out. Can books, websites or scientists help you? Our team's research questions: Riko: How do deep-sea fish find food? Haru: How big can giant squid grow? Kiko: Why do some animals glow? Birimo: Do deep-sea animals sleep? Remember, a good researcher is curious, careful and honest. If nobody knows yet, that's OK. That's why we do research!" What are the three steps? Think about what you wonder, make it clear, and make sure you can find out. What is Birimo's question? Do deep-sea animals sleep? Dr. Vale laughs and says, Scientists are still finding out! Birimo's eyes go wide. Nobody knows? Then maybe I can help! Lumi does a flip and says, Let's find out! Now, phonics. Long study words have one strong part. Research. Re-SEARCH. Compare. Com-PARE. Result. Re-SULT. Summary. SUM-ma-ry. Some people say RE-search for the noun, but re-SEARCH is always fine. Clap on the strong part with me! Next time, we'll visit the Coral Library and meet a very slow, very wise friend.
+  - あと: Hello, everyone! Last time, we said, One amazing fact is that giant squid have eyes as big as plates. Today, Dr. Vale opens the door of the Research Center. Inside, there are glass tanks, big screens and long tables covered with maps of the seafloor. Researchers in blue coats wave hello. Dr. Vale says, In one month, you will present at the Research Festival. Every good research project starts with a question. A research question is something you really want to find out. Riko thinks about the dark water and the hungry fish. How can they find food when they can't see? She picks up a pen and writes on the whiteboard. My research question is: How do deep-sea fish find food? Say it with me. My research question is: How do deep-sea fish find food? Very good! Let's read Dr. Vale's whiteboard. "How to Choose a Research Question. Step 1: Think about what you wonder. What surprised you in the aquarium hall? What do you want to know more about? Step 2: Make it clear. Write one short question that starts with How, Why, What or Do. Step 3: Make sure you can find out. Can books, websites or scientists help you? Our team's research questions: Riko: How do deep-sea fish find food? Haru: How big can giant squid grow? Kiko: Why do some animals glow? Birimo: Do deep-sea animals sleep? Remember, a good researcher is curious, careful and honest. If nobody knows yet, that's OK. That's why we do research!" What are the three steps? Think about what you wonder, make it clear, and make sure you can find out. What is Birimo's question? Do deep-sea animals sleep? Dr. Vale laughs and says, Scientists are still finding out! Birimo's eyes go wide. Nobody knows? Then maybe I can help! Lumi does a flip and says, Let's find out! Now, phonics. Long study words have one strong part. Research. Compare. Result. Summary. Some people say research for the noun, but research is always fine. Clap on the strong part with me! Next time, we'll visit the Coral Library and meet a very slow, very wise friend.
+- L1056 `phonics.sounds[0]`
+  - まえ: re-SEARCH
+  - あと: Research
+- L1056 `phonics.sounds[1]`
+  - まえ: com-PARE
+  - あと: Compare
+- L1056 `phonics.sounds[2]`
+  - まえ: re-SULT
+  - あと: Result
+- L1056 `phonics.sounds[3]`
+  - まえ: SUM-ma-ry
+  - あと: Summary
+- L1056 `phonics.tipJa`
+  - まえ: 長い 学習の ことばは つよく いう ところが 1つ。re-SEARCH（○●）、com-PARE（○●）、re-SULT（○●）、SUM-ma-ry（●○○）。つよい ところで 手を たたいて みよう。名詞の research は RE-search と いう 人も いるけど、re-SEARCH なら いつでも だいじょうぶ。
+  - あと: 長い 学習の ことばは つよく いう ところが 1つ。research（re・「search」／○●）、compare（com・「pare」／○●）、result（re・「sult」／○●）、summary（「sum」・ma・ry／●○○）。つよい ところで 手を たたいて みよう。名詞の research は 「re」・search と いう 人も いるけど、research（re・「search」） なら いつでも だいじょうぶ。
+- L1056 `school.testPoints[1]`
+  - まえ: 学習の ことばの つよい ところ（re-SEARCH、com-PARE、re-SULT、SUM-ma-ry。つよい ところは 1つ）
+  - あと: 学習の ことばの つよい ところ（research（re・「search」）、compare（com・「pare」）、result（re・「sult」）、summary（「sum」・ma・ry）。つよい ところは 1つ）
+- L1056 `teacher.segments[9].say`
+  - まえ: Sound time! Long study words have one strong beat. Clap on it! Re-SEARCH. Com-PARE. Re-SULT. Small, then BIG!
+  - あと: Sound time! Long study words have one strong beat. Clap on it! Research. Compare. Result. Small, then BIG!
+- L1056 `teacher.segments[9].subtitleEn`
+  - まえ: Sound time! Long study words have one strong beat. Clap on it! Re-SEARCH. Com-PARE. Re-SULT. Small, then BIG!
+  - あと: Sound time! Long study words have one strong beat. Clap on it! Research. Compare. Result. Small, then BIG!
+- L1056 `teacher.segments[9].subtitleJa`
+  - まえ: おとの じかん！ ながい べんきょうの ことばは、つよい ところが 1つ。そこで 手を たたこう！ re-SEARCH。com-PARE。re-SULT。小さく、そして 大きく！
+  - あと: おとの じかん！ ながい べんきょうの ことばは、つよい ところが 1つ。そこで 手を たたこう！ research（re・「search」）。compare（com・「pare」）。result（re・「sult」）。小さく、そして 大きく！
+- L1056 `teacher.segments[9].slide.items[0]`
+  - まえ: re-SEARCH
+  - あと: Research
+- L1056 `teacher.segments[9].slide.items[1]`
+  - まえ: com-PARE
+  - あと: Compare
+- L1056 `teacher.segments[9].slide.items[2]`
+  - まえ: re-SULT
+  - あと: Result
+- L1056 `teacher.segments[10].say`
+  - まえ: Summary is different. The strong beat comes first. SUM-ma-ry. Big, small, small. Your turn, with claps! Research. Compare. Result. Summary.
+  - あと: Summary is different. The strong beat comes first. Summary. Big, small, small. Your turn, with claps! Research. Compare. Result. Summary.
+- L1056 `teacher.segments[10].subtitleEn`
+  - まえ: Summary is different. The strong beat comes first. SUM-ma-ry. Big, small, small. Your turn, with claps! Research. Compare. Result. Summary.
+  - あと: Summary is different. The strong beat comes first. Summary. Big, small, small. Your turn, with claps! Research. Compare. Result. Summary.
+- L1056 `teacher.segments[10].subtitleJa`
+  - まえ: summary は ちがうよ。つよい ところが さいしょ。SUM-ma-ry。大きく、小さく、小さく。あなたの ばん、手を たたいて！ research。compare。result。summary。
+  - あと: summary は ちがうよ。つよい ところが さいしょ。summary（「sum」・ma・ry）。大きく、小さく、小さく。あなたの ばん、手を たたいて！ research。compare。result。summary。
+- L1056 `teacher.segments[18].say`
+  - まえ: Quiz time! Where is the strong beat in summary? A, SUM-ma-ry. B, sum-MA-ry. Think!
+  - あと: Quiz time! Where is the strong beat in summary? A, summary. B, summary. Think!
+- L1056 `teacher.segments[18].subtitleEn`
+  - まえ: Quiz time! Where is the strong beat in summary? A, SUM-ma-ry. B, sum-MA-ry. Think!
+  - あと: Quiz time! Where is the strong beat in summary? A, summary. B, summary. Think!
+- L1056 `teacher.segments[18].subtitleJa`
+  - まえ: クイズ！ summary の つよい ところは どこ？ A、SUM-ma-ry。B、sum-MA-ry。かんがえて！
+  - あと: クイズ！ summary の つよい ところは どこ？ A、summary（「sum」・ma・ry）。B、summary（sum・「ma」・ry）。かんがえて！
+- L1056 `teacher.segments[19].say`
+  - まえ: It's A! SUM-ma-ry. Big beat first. Clap, clap! Super ears!
+  - あと: It's A! Summary. Big beat first. Clap, clap! Super ears!
+- L1056 `teacher.segments[19].subtitleEn`
+  - まえ: It's A! SUM-ma-ry. Big beat first. Clap, clap! Super ears!
+  - あと: It's A! Summary. Big beat first. Clap, clap! Super ears!
+- L1056 `teacher.segments[19].subtitleJa`
+  - まえ: こたえは A！ SUM-ma-ry。さいしょが つよい。ぱち、ぱち！ すばらしい みみ！
+  - あと: こたえは A！ summary（「sum」・ma・ry）。さいしょが つよい。ぱち、ぱち！ すばらしい みみ！
+- L1056 `teacher.segments[19].slide.items[0]`
+  - まえ: SUM-ma-ry
+  - あと: Summary
+- L1057 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, My research question is: How do deep-sea fish find food? Now we all have our research questions. But where can we find information? Dr. Vale says, Let's ask the best helper in Deep Sea City. Lumi leads us through a long glass tunnel to the Coral Library. The shelves are made of pink and orange coral, and the books glow softly under blue lamps. Behind the desk sits Mr. Oswin, a very old sea turtle with tiny reading glasses. He speaks very slowly. Wel... come... young... researchers. Haru asks, Mr. Oswin, where can I find information about giant squid? Mr. Oswin smiles and points to a poster with his flipper. Riko reads the poster and says, We can use books, websites and interviews. Say it with me. We can use books, websites and interviews. Well done! Let's read Mr. Oswin's poster. "Three Ways to Find Information. Books: Books in the Coral Library are written and checked carefully before they are printed. Use the table of contents and the index to find your topic quickly. Websites: Websites are fast, and many have pictures and videos. But anyone can make a website, so always ask who wrote it. Search online with a grown-up. Interviews: You can talk to a scientist or someone who knows a lot about your topic. Write your questions before the interview, listen carefully, and say thank you at the end. A good researcher uses more than one kind of source. And remember the most important rule in this library: Check your sources!" Why should we ask who wrote a website? Because anyone can make a website. What should we do before an interview? Write our questions. Mr. Oswin taps the last line of the poster and says his favorite words. Check... your... sources! Birimo tries to say it as slowly as Mr. Oswin, and everyone giggles. Now, phonics. Remember, long study words have one strong part. Evidence. EV-i-dence. Discover. Dis-COV-er. Explain. Ex-PLAIN. Information. In-for-MA-tion. Words that end in t, i, o, n are strong just before the ending. Information! Next time, we'll learn how to tell people where we found our information.
+  - あと: Hello, everyone! Last time, we said, My research question is: How do deep-sea fish find food? Now we all have our research questions. But where can we find information? Dr. Vale says, Let's ask the best helper in Deep Sea City. Lumi leads us through a long glass tunnel to the Coral Library. The shelves are made of pink and orange coral, and the books glow softly under blue lamps. Behind the desk sits Mr. Oswin, a very old sea turtle with tiny reading glasses. He speaks very slowly. Wel... come... young... researchers. Haru asks, Mr. Oswin, where can I find information about giant squid? Mr. Oswin smiles and points to a poster with his flipper. Riko reads the poster and says, We can use books, websites and interviews. Say it with me. We can use books, websites and interviews. Well done! Let's read Mr. Oswin's poster. "Three Ways to Find Information. Books: Books in the Coral Library are written and checked carefully before they are printed. Use the table of contents and the index to find your topic quickly. Websites: Websites are fast, and many have pictures and videos. But anyone can make a website, so always ask who wrote it. Search online with a grown-up. Interviews: You can talk to a scientist or someone who knows a lot about your topic. Write your questions before the interview, listen carefully, and say thank you at the end. A good researcher uses more than one kind of source. And remember the most important rule in this library: Check your sources!" Why should we ask who wrote a website? Because anyone can make a website. What should we do before an interview? Write our questions. Mr. Oswin taps the last line of the poster and says his favorite words. Check... your... sources! Birimo tries to say it as slowly as Mr. Oswin, and everyone giggles. Now, phonics. Remember, long study words have one strong part. Evidence. Discover. Explain. Information. Words that end in t, i, o, n are strong just before the ending. Information! Next time, we'll learn how to tell people where we found our information.
+- L1057 `phonics.sounds[0]`
+  - まえ: EV-i-dence
+  - あと: Evidence
+- L1057 `phonics.sounds[1]`
+  - まえ: dis-COV-er
+  - あと: Discover
+- L1057 `phonics.sounds[2]`
+  - まえ: ex-PLAIN
+  - あと: Explain
+- L1057 `phonics.sounds[3]`
+  - まえ: in-for-MA-tion
+  - あと: Information
+- L1057 `phonics.tipJa`
+  - まえ: つよい ところは 1つ。EV-i-dence（●○○）、dis-COV-er（○●○）、ex-PLAIN（○●）、in-for-MA-tion（○○●○）。-tion で おわる ことばは、-tion の すぐ まえを つよく いうよ。
+  - あと: つよい ところは 1つ。evidence（「ev」・i・dence／●○○）、discover（dis・「cov」・er／○●○）、explain（ex・「plain」／○●）、information（in・for・「ma」・tion／○○●○）。-tion で おわる ことばは、-tion の すぐ まえを つよく いうよ。
+- L1057 `school.testPoints[1]`
+  - まえ: 学習の ことばの つよい ところ（EV-i-dence、dis-COV-er、ex-PLAIN、in-for-MA-tion。-tion の ことばは -tion の すぐ まえが つよい）
+  - あと: 学習の ことばの つよい ところ（evidence（「ev」・i・dence）、discover（dis・「cov」・er）、explain（ex・「plain」）、information（in・for・「ma」・tion）。-tion の ことばは -tion の すぐ まえが つよい）
+- L1057 `teacher.segments[9].say`
+  - まえ: Sound time! One strong beat. Clap it! EV-i-dence. Dis-COV-er. Ex-PLAIN.
+  - あと: Sound time! One strong beat. Clap it! Evidence. Discover. Explain.
+- L1057 `teacher.segments[9].subtitleEn`
+  - まえ: Sound time! One strong beat. Clap it! EV-i-dence. Dis-COV-er. Ex-PLAIN.
+  - あと: Sound time! One strong beat. Clap it! Evidence. Discover. Explain.
+- L1057 `teacher.segments[9].subtitleJa`
+  - まえ: おとの じかん！ つよい ところは 1つ。手を たたこう！ EV-i-dence。dis-COV-er。ex-PLAIN。
+  - あと: おとの じかん！ つよい ところは 1つ。手を たたこう！ evidence（「ev」・i・dence）。discover（dis・「cov」・er）。explain（ex・「plain」）。
+- L1057 `teacher.segments[9].slide.items[0]`
+  - まえ: EV-i-dence
+  - あと: Evidence
+- L1057 `teacher.segments[9].slide.items[1]`
+  - まえ: dis-COV-er
+  - あと: Discover
+- L1057 `teacher.segments[9].slide.items[2]`
+  - まえ: ex-PLAIN
+  - あと: Explain
+- L1057 `teacher.segments[10].say`
+  - まえ: Words that end in t, i, o, n are strong just before the ending. In-for-MA-tion. Your turn, with claps! Evidence. Discover. Explain. Information.
+  - あと: Words that end in t, i, o, n are strong just before the ending. Information. Your turn, with claps! Evidence. Discover. Explain. Information.
+- L1057 `teacher.segments[10].subtitleEn`
+  - まえ: Words that end in t, i, o, n are strong just before the ending. In-for-MA-tion. Your turn, with claps! Evidence. Discover. Explain. Information.
+  - あと: Words that end in t, i, o, n are strong just before the ending. Information. Your turn, with claps! Evidence. Discover. Explain. Information.
+- L1057 `teacher.segments[10].subtitleJa`
+  - まえ: t、i、o、n で おわる ことばは、その すぐ まえが つよいよ。in-for-MA-tion。あなたの ばん、手を たたいて！ evidence。discover。explain。information。
+  - あと: t、i、o、n で おわる ことばは、その すぐ まえが つよいよ。information（in・for・「ma」・tion）。あなたの ばん、手を たたいて！ evidence。discover。explain。information。
+- L1057 `teacher.segments[10].slide.items[0]`
+  - まえ: in-for-MA-tion
+  - あと: Information
+- L1058 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, We can use books, websites and interviews. Today, we are back in the Coral Library. Mr. Oswin slowly pulls a thick blue reference book from a coral shelf and gives it to Riko. It is called Lights of the Deep. Riko opens the table of contents and finds Chapter 3: Lanternfish. She reads quietly for a long time. Then she looks up with big eyes. Everyone, listen! Lanternfish swim up at night! Birimo asks, Really? How do you know? I say, That's a good thing to ask. When you share information, tell people where you found it. Then they can check it, too. Researchers often say, According to this book. Riko tries again. According to this book, lanternfish swim up at night to eat. Say it with me. According to this book, lanternfish swim up at night to eat. Excellent! Let's read the page from Riko's book. "Lights of the Deep. Chapter 3: Lanternfish. Lanternfish are small fish with glowing spots on their bodies. They are not as famous as sharks or whales, but there are huge numbers of them in the ocean. During the day, many lanternfish stay deep down in the dark water. When night comes, they swim up toward the surface to eat. Then, when the sun comes up, they swim back down again. So every night and every morning, huge crowds of little fish travel up and down the ocean. Scientists are still finding out many things about lanternfish. Maybe one day, you will help them find out more!" When do lanternfish swim up toward the surface? At night. What do they do when the sun comes up? They swim back down again. Lumi does a happy flip in her water tunnel. That's true! My cousins swim up every night! Mr. Oswin nods slowly. Good... Now you have a book and a lanternfish. Two sources! Now, phonics. Here are more study words with one strong part. Experiment. Ex-PER-i-ment. Conclusion. Con-CLU-sion. Words like information and conclusion are strong just before the ending. Observe. Ob-SERVE. Example. Ex-AM-ple. Next time, Birimo finds a very surprising website.
+  - あと: Hello, everyone! Last time, we said, We can use books, websites and interviews. Today, we are back in the Coral Library. Mr. Oswin slowly pulls a thick blue reference book from a coral shelf and gives it to Riko. It is called Lights of the Deep. Riko opens the table of contents and finds Chapter 3: Lanternfish. She reads quietly for a long time. Then she looks up with big eyes. Everyone, listen! Lanternfish swim up at night! Birimo asks, Really? How do you know? I say, That's a good thing to ask. When you share information, tell people where you found it. Then they can check it, too. Researchers often say, According to this book. Riko tries again. According to this book, lanternfish swim up at night to eat. Say it with me. According to this book, lanternfish swim up at night to eat. Excellent! Let's read the page from Riko's book. "Lights of the Deep. Chapter 3: Lanternfish. Lanternfish are small fish with glowing spots on their bodies. They are not as famous as sharks or whales, but there are huge numbers of them in the ocean. During the day, many lanternfish stay deep down in the dark water. When night comes, they swim up toward the surface to eat. Then, when the sun comes up, they swim back down again. So every night and every morning, huge crowds of little fish travel up and down the ocean. Scientists are still finding out many things about lanternfish. Maybe one day, you will help them find out more!" When do lanternfish swim up toward the surface? At night. What do they do when the sun comes up? They swim back down again. Lumi does a happy flip in her water tunnel. That's true! My cousins swim up every night! Mr. Oswin nods slowly. Good... Now you have a book and a lanternfish. Two sources! Now, phonics. Here are more study words with one strong part. Experiment. Conclusion. Words like information and conclusion are strong just before the ending. Observe. Example. Next time, Birimo finds a very surprising website.
+- L1058 `phonics.sounds[0]`
+  - まえ: ex-PER-i-ment
+  - あと: Experiment
+- L1058 `phonics.sounds[1]`
+  - まえ: con-CLU-sion
+  - あと: Conclusion
+- L1058 `phonics.sounds[2]`
+  - まえ: ob-SERVE
+  - あと: Observe
+- L1058 `phonics.sounds[3]`
+  - まえ: ex-AM-ple
+  - あと: Example
+- L1058 `phonics.tipJa`
+  - まえ: つよい ところは 1つ。ex-PER-i-ment（○●○○）、con-CLU-sion（○●○。-sion も すぐ まえが つよい）、ob-SERVE（○●）、ex-AM-ple（○●○）。さいしょの ex- や ob- は よわく みじかく いうよ。
+  - あと: つよい ところは 1つ。experiment（ex・「per」・i・ment／○●○○）、conclusion（con・「clu」・sion／○●○。-sion も すぐ まえが つよい）、observe（ob・「serve」／○●）、example（ex・「am」・ple／○●○）。さいしょの ex- や ob- は よわく みじかく いうよ。
+- L1058 `school.testPoints[1]`
+  - まえ: 学習の ことばの つよい ところ（ex-PER-i-ment、con-CLU-sion、ob-SERVE、ex-AM-ple）
+  - あと: 学習の ことばの つよい ところ（experiment（ex・「per」・i・ment）、conclusion（con・「clu」・sion）、observe（ob・「serve」）、example（ex・「am」・ple））
+- L1058 `teacher.segments[9].say`
+  - まえ: Sound time! The start is small and quick. Ex, ob. Then BIG. Ex-PER-i-ment. Ob-SERVE. Ex-AM-ple.
+  - あと: Sound time! The start is small and quick. Ex, ob. Then BIG. Experiment. Observe. Example.
+- L1058 `teacher.segments[9].subtitleEn`
+  - まえ: Sound time! The start is small and quick. Ex, ob. Then BIG. Ex-PER-i-ment. Ob-SERVE. Ex-AM-ple.
+  - あと: Sound time! The start is small and quick. Ex, ob. Then BIG. Experiment. Observe. Example.
+- L1058 `teacher.segments[9].subtitleJa`
+  - まえ: おとの じかん！ はじめは 小さく みじかく。ex、ob。そして 大きく。ex-PER-i-ment。ob-SERVE。ex-AM-ple。
+  - あと: おとの じかん！ はじめは 小さく みじかく。ex、ob。そして 大きく。experiment（ex・「per」・i・ment）。observe（ob・「serve」）。example（ex・「am」・ple）。
+- L1058 `teacher.segments[9].slide.items[0]`
+  - まえ: ex-PER-i-ment
+  - あと: Experiment
+- L1058 `teacher.segments[9].slide.items[1]`
+  - まえ: ob-SERVE
+  - あと: Observe
+- L1058 `teacher.segments[9].slide.items[2]`
+  - まえ: ex-AM-ple
+  - あと: Example
+- L1058 `teacher.segments[10].say`
+  - まえ: Conclusion ends like information. The beat just before the ending is strong. Con-CLU-sion. Clap it! Your turn. Experiment. Observe. Example. Conclusion.
+  - あと: Conclusion ends like information. The beat just before the ending is strong. Conclusion. Clap it! Your turn. Experiment. Observe. Example. Conclusion.
+- L1058 `teacher.segments[10].subtitleEn`
+  - まえ: Conclusion ends like information. The beat just before the ending is strong. Con-CLU-sion. Clap it! Your turn. Experiment. Observe. Example. Conclusion.
+  - あと: Conclusion ends like information. The beat just before the ending is strong. Conclusion. Clap it! Your turn. Experiment. Observe. Example. Conclusion.
+- L1058 `teacher.segments[10].subtitleJa`
+  - まえ: conclusion の おわりは information と おなじ。その すぐ まえが つよいよ。con-CLU-sion。手を たたいて！ あなたの ばん。experiment。observe。example。conclusion。
+  - あと: conclusion の おわりは information と おなじ。その すぐ まえが つよいよ。conclusion（con・「clu」・sion）。手を たたいて！ あなたの ばん。experiment。observe。example。conclusion。
+- L1058 `teacher.segments[10].slide.items[0]`
+  - まえ: con-CLU-sion
+  - あと: Conclusion
+- L1059 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, According to this book, lanternfish swim up at night to eat. Today, Dr. Vale and I help everyone look for information online in the Research Center. Birimo is searching for anglerfish. Suddenly, he jumps up. Everyone, look! This website says anglerfish are as big as buses! Haru's mouth falls open. As big as buses? Riko frowns. Hmm. That sounds strange. I say, Good researchers ask questions about every website. Is it reliable（しんらい できる）? Reliable means we can trust it. To find out, we ask four questions. Who wrote it? When was it written? Does it show its sources? Can we find the same information in a book? Kiko says the first two questions out loud. Who wrote it? When was it written? Say it with me. Who wrote it? When was it written? Super! Let's read the web page Birimo found. "Fishy Fun Facts Page! Welcome to the coolest fish page in the whole world! Did you know? Anglerfish are as big as buses! Their lights are brighter than the sun! Giant squid can fly over the waves like birds! Lanternfish sing songs every night! Top Fact of the Week: Octopuses can drive tiny cars on the seafloor! All of these facts are one hundred percent true, we promise! We know everything about the ocean, so you never need to read a book again! Click here for more crazy facts! Click here to win a free submarine! Author: not shown. Date: not shown. Sources: none. Share this page with all your friends!" What does the web page say about anglerfish? They are as big as buses. Who wrote it? We don't know. There is no author and no date. I add, And never click on prizes like that free submarine. Then Lumi brings a message from Mr. Oswin. He looked in all of his books, and none of them say that anglerfish are as big as buses. Birimo sighs. I almost believed it! Lumi says, It's OK, Birimo. Now you know how to check. Let's find out the real facts! Now, phonics. Here are four more study words. Presentation. Pres-en-TA-tion. It ends in t, i, o, n, so the strong part is just before the ending. Important. Im-POR-tant. Topic. TOP-ic. Conclude. Con-CLUDE. Next time, we'll put everything together and make our research plan.
+  - あと: Hello, everyone! Last time, we said, According to this book, lanternfish swim up at night to eat. Today, Dr. Vale and I help everyone look for information online in the Research Center. Birimo is searching for anglerfish. Suddenly, he jumps up. Everyone, look! This website says anglerfish are as big as buses! Haru's mouth falls open. As big as buses? Riko frowns. Hmm. That sounds strange. I say, Good researchers ask questions about every website. Is it reliable（しんらい できる）? Reliable means we can trust it. To find out, we ask four questions. Who wrote it? When was it written? Does it show its sources? Can we find the same information in a book? Kiko says the first two questions out loud. Who wrote it? When was it written? Say it with me. Who wrote it? When was it written? Super! Let's read the web page Birimo found. "Fishy Fun Facts Page! Welcome to the coolest fish page in the whole world! Did you know? Anglerfish are as big as buses! Their lights are brighter than the sun! Giant squid can fly over the waves like birds! Lanternfish sing songs every night! Top Fact of the Week: Octopuses can drive tiny cars on the seafloor! All of these facts are one hundred percent true, we promise! We know everything about the ocean, so you never need to read a book again! Click here for more crazy facts! Click here to win a free submarine! Author: not shown. Date: not shown. Sources: none. Share this page with all your friends!" What does the web page say about anglerfish? They are as big as buses. Who wrote it? We don't know. There is no author and no date. I add, And never click on prizes like that free submarine. Then Lumi brings a message from Mr. Oswin. He looked in all of his books, and none of them say that anglerfish are as big as buses. Birimo sighs. I almost believed it! Lumi says, It's OK, Birimo. Now you know how to check. Let's find out the real facts! Now, phonics. Here are four more study words. Presentation. It ends in t, i, o, n, so the strong part is just before the ending. Important. Topic. Conclude. Next time, we'll put everything together and make our research plan.
+- L1059 `phonics.sounds[0]`
+  - まえ: pres-en-TA-tion
+  - あと: Presentation
+- L1059 `phonics.sounds[1]`
+  - まえ: im-POR-tant
+  - あと: Important
+- L1059 `phonics.sounds[2]`
+  - まえ: TOP-ic
+  - あと: Topic
+- L1059 `phonics.sounds[3]`
+  - まえ: con-CLUDE
+  - あと: Conclude
+- L1059 `phonics.tipJa`
+  - まえ: つよい ところは 1つ。pres-en-TA-tion（○○●○。-tion の すぐ まえ）、im-POR-tant（○●○）、TOP-ic（●○）、con-CLUDE（○●）。conclusion（con-CLU-sion）と conclude（con-CLUDE）は なかまの ことばだよ。
+  - あと: つよい ところは 1つ。presentation（pres・en・「ta」・tion／○○●○。-tion の すぐ まえ）、important（im・「por」・tant／○●○）、topic（「top」・ic／●○）、conclude（con・「clude」／○●）。conclusion（con・「clu」・sion）と conclude（con・「clude」）は なかまの ことばだよ。
+- L1059 `school.testPoints[1]`
+  - まえ: 学習の ことばの つよい ところ（pres-en-TA-tion、im-POR-tant、TOP-ic、con-CLUDE）
+  - あと: 学習の ことばの つよい ところ（presentation（pres・en・「ta」・tion）、important（im・「por」・tant）、topic（「top」・ic）、conclude（con・「clude」））
+- L1059 `teacher.segments[9].say`
+  - まえ: Sound time! One strong beat. Clap it! Im-POR-tant. TOP-ic. Con-CLUDE. Conclude and conclusion are word friends.
+  - あと: Sound time! One strong beat. Clap it! Important. Topic. Conclude. Conclude and conclusion are word friends.
+- L1059 `teacher.segments[9].subtitleEn`
+  - まえ: Sound time! One strong beat. Clap it! Im-POR-tant. TOP-ic. Con-CLUDE. Conclude and conclusion are word friends.
+  - あと: Sound time! One strong beat. Clap it! Important. Topic. Conclude. Conclude and conclusion are word friends.
+- L1059 `teacher.segments[9].subtitleJa`
+  - まえ: おとの じかん！ つよい ところは 1つ。手を たたこう！ im-POR-tant。TOP-ic。con-CLUDE。conclude と conclusion は なかまの ことば だよ。
+  - あと: おとの じかん！ つよい ところは 1つ。手を たたこう！ important（im・「por」・tant）。topic（「top」・ic）。conclude（con・「clude」）。conclude と conclusion は なかまの ことば だよ。
+- L1059 `teacher.segments[9].slide.items[0]`
+  - まえ: im-POR-tant
+  - あと: Important
+- L1059 `teacher.segments[9].slide.items[1]`
+  - まえ: TOP-ic
+  - あと: Topic
+- L1059 `teacher.segments[9].slide.items[2]`
+  - まえ: con-CLUDE
+  - あと: Conclude
+- L1059 `teacher.segments[10].say`
+  - まえ: Presentation ends in t, i, o, n, so the beat just before it is strong. Pres-en-TA-tion. Your turn! Presentation. Important. Topic. Conclude.
+  - あと: Presentation ends in t, i, o, n, so the beat just before it is strong. Presentation. Your turn! Presentation. Important. Topic. Conclude.
+- L1059 `teacher.segments[10].subtitleEn`
+  - まえ: Presentation ends in t, i, o, n, so the beat just before it is strong. Pres-en-TA-tion. Your turn! Presentation. Important. Topic. Conclude.
+  - あと: Presentation ends in t, i, o, n, so the beat just before it is strong. Presentation. Your turn! Presentation. Important. Topic. Conclude.
+- L1059 `teacher.segments[10].subtitleJa`
+  - まえ: presentation は t、i、o、n で おわるから、すぐ まえが つよい。pres-en-TA-tion。あなたの ばん！ presentation。important。topic。conclude。
+  - あと: presentation は t、i、o、n で おわるから、すぐ まえが つよい。presentation（pres・en・「ta」・tion）。あなたの ばん！ presentation。important。topic。conclude。
+- L1059 `teacher.segments[10].slide.items[0]`
+  - まえ: pres-en-TA-tion
+  - あと: Presentation
+- L1060 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, Who wrote it? When was it written? Now we know how to choose a research question, where to find information, how to tell people our sources, and how to check a website. Dr. Vale says, The Research Festival is in about three weeks. A good researcher makes a plan before starting. So we sit around a big round table in the Research Center and make a research plan together. Kiko writes the steps on a big card, and Riko draws a little calendar. Birimo wants to interview a giant squid, but Haru says, Maybe we should start with a scientist. Dr. Vale smiles. I'd be happy to help. Haru reads the first two steps. First, we'll read books. Then, we'll interview a scientist. Say it with me. First, we'll read books. Then, we'll interview a scientist. Wonderful! Let's read our research plan card. "Our Research Plan. Team: Haru, Riko, Kiko and Birimo. Goal: Share what we found at the Research Festival in the Great Dome. Step 1: First, we'll read books in the Coral Library. Mr. Oswin will help us find them. Step 2: Then, we'll interview a scientist. Dr. Vale said yes! We will write our questions before we meet her and say thank you at the end. Step 3: Next, we'll check one or two websites with Ms. Emma. We will ask who wrote them and when. Step 4: Finally, we'll compare our sources and write down our results. Schedule: about three weeks. Remember: Check your sources!" Who will help us find books? Mr. Oswin. What will we do in Step 4? We'll compare our sources and write down our results. We read our plan to Lumi. She swims in a happy circle and says, Let's find out! Then the Lamp of Knowledge begins to glow, and a second pearl appears next to the first one. Two pearls! Now, phonics. Let's review. Research. Re-SEARCH. It's what we're doing right now! Result. Re-SULT. A result is what we find at the end. And a biography is a book about someone's life. Bio means life, and graphy means writing. Next time, we'll learn how to say a long explanation in a short way.
+  - あと: Hello, everyone! Last time, we said, Who wrote it? When was it written? Now we know how to choose a research question, where to find information, how to tell people our sources, and how to check a website. Dr. Vale says, The Research Festival is in about three weeks. A good researcher makes a plan before starting. So we sit around a big round table in the Research Center and make a research plan together. Kiko writes the steps on a big card, and Riko draws a little calendar. Birimo wants to interview a giant squid, but Haru says, Maybe we should start with a scientist. Dr. Vale smiles. I'd be happy to help. Haru reads the first two steps. First, we'll read books. Then, we'll interview a scientist. Say it with me. First, we'll read books. Then, we'll interview a scientist. Wonderful! Let's read our research plan card. "Our Research Plan. Team: Haru, Riko, Kiko and Birimo. Goal: Share what we found at the Research Festival in the Great Dome. Step 1: First, we'll read books in the Coral Library. Mr. Oswin will help us find them. Step 2: Then, we'll interview a scientist. Dr. Vale said yes! We will write our questions before we meet her and say thank you at the end. Step 3: Next, we'll check one or two websites with Ms. Emma. We will ask who wrote them and when. Step 4: Finally, we'll compare our sources and write down our results. Schedule: about three weeks. Remember: Check your sources!" Who will help us find books? Mr. Oswin. What will we do in Step 4? We'll compare our sources and write down our results. We read our plan to Lumi. She swims in a happy circle and says, Let's find out! Then the Lamp of Knowledge begins to glow, and a second pearl appears next to the first one. Two pearls! Now, phonics. Let's review. Research. It's what we're doing right now! Result. A result is what we find at the end. And a biography is a book about someone's life. Bio means life, and graphy means writing. Next time, we'll learn how to say a long explanation in a short way.
+- L1060 `phonics.sounds[0]`
+  - まえ: re-SEARCH
+  - あと: Research
+- L1060 `phonics.sounds[1]`
+  - まえ: re-SULT
+  - あと: Result
+- L1060 `phonics.tipJa`
+  - まえ: ふりかえり。research（re-SEARCH。SEARCH を つよく → 調べる こと）、result（re-SULT。SULT を つよく → けっか）、biography（bio ＝ いのち ＋ graphy ＝ 書く → 人の 一生を 書いた 本）。
+  - あと: ふりかえり。research（re・「search」。SEARCH を つよく → 調べる こと）、result（re・「sult」。SULT を つよく → けっか）、biography（bio ＝ いのち ＋ graphy ＝ 書く → 人の 一生を 書いた 本）。
+- L1060 `school.testPoints[1]`
+  - まえ: ふりかえり（re-SEARCH、re-SULT の つよい ところ、biography ＝ bio ＋ graphy で 人の 一生を 書いた 本）
+  - あと: ふりかえり（research（re・「search」）、result（re・「sult」） の つよい ところ、biography ＝ bio ＋ graphy で 人の 一生を 書いた 本）
+- L1060 `teacher.segments[9].say`
+  - まえ: Sound time! Let's review. Re-SEARCH. Re-SULT. Small, then BIG. Clap on the big part! A result is what you find at the end.
+  - あと: Sound time! Let's review. Research. Result. Small, then BIG. Clap on the big part! A result is what you find at the end.
+- L1060 `teacher.segments[9].subtitleEn`
+  - まえ: Sound time! Let's review. Re-SEARCH. Re-SULT. Small, then BIG. Clap on the big part! A result is what you find at the end.
+  - あと: Sound time! Let's review. Research. Result. Small, then BIG. Clap on the big part! A result is what you find at the end.
+- L1060 `teacher.segments[9].subtitleJa`
+  - まえ: おとの じかん！ ふりかえり。re-SEARCH。re-SULT。小さく、そして 大きく。大きい ところで 手を たたこう！ result は さいごに わかる こと。
+  - あと: おとの じかん！ ふりかえり。research（re・「search」）。result（re・「sult」）。小さく、そして 大きく。大きい ところで 手を たたこう！ result は さいごに わかる こと。
+- L1060 `teacher.segments[9].slide.items[0]`
+  - まえ: re-SEARCH
+  - あと: Research
+- L1060 `teacher.segments[9].slide.items[1]`
+  - まえ: re-SULT
+  - あと: Result
+- L1065 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, Take notes: glow, food, dark. Today, Lumi has a surprise for us in the aquarium hall. She swims in happy circles in her water tunnel, and her blue spots sparkle. I put a big sand timer on the table. Lumi says, It's time for the Summary Challenge! Each of you has thirty seconds to tell us what you learned. Ready? Can you summarize it in 30 seconds? Say it with me. Can you summarize it in 30 seconds? Great! Let's read Lumi's challenge card. "The Summary Challenge. Step one: Look at your notes, not at a long page. Step two: When it's your turn, turn over the sand timer. Step three: Start with your topic, and then give the main point. You can use In short or The main point is. Step four: Give one or two details, not ten. Step five: Stop when the sand runs out. Everyone listens and cheers, and nobody laughs at mistakes. Remember, a good summary is short, clear and true. If you're not sure about a fact, say so. Don't forget to say where you found your facts. Breathe and smile before you start. Good luck, young researchers!" How long does each friend have? Thirty seconds. What should a good summary be? Short, clear and true. Riko goes first. In short, anglerfish use light to catch food. Then Kiko talks about the four reasons why animals glow. Haru says, The main point is that giant squid are really big. He even gives his source. According to Mr. Oswin's book, the biggest ones measured are about 12 to 13 meters long. Birimo goes last. He says, Scientists are still finding out if deep-sea animals sleep. In short, it's a mystery! The sand runs out just as he finishes. Everybody cheers! Then the Lamp of Knowledge begins to glow, and a third pearl appears inside it. Lumi says, You learned how to summarize! Now, phonics. Let's review. In short, pause, the deep sea is dark and cold. Experiment has a strong PER: ex-PER-i-ment. Biodiversity begins with bio, which means life. It means lots of different kinds of living things. Next time, we'll start learning how to give a real presentation!
+  - あと: Hello, everyone! Last time, we said, Take notes: glow, food, dark. Today, Lumi has a surprise for us in the aquarium hall. She swims in happy circles in her water tunnel, and her blue spots sparkle. I put a big sand timer on the table. Lumi says, It's time for the Summary Challenge! Each of you has thirty seconds to tell us what you learned. Ready? Can you summarize it in 30 seconds? Say it with me. Can you summarize it in 30 seconds? Great! Let's read Lumi's challenge card. "The Summary Challenge. Step one: Look at your notes, not at a long page. Step two: When it's your turn, turn over the sand timer. Step three: Start with your topic, and then give the main point. You can use In short or The main point is. Step four: Give one or two details, not ten. Step five: Stop when the sand runs out. Everyone listens and cheers, and nobody laughs at mistakes. Remember, a good summary is short, clear and true. If you're not sure about a fact, say so. Don't forget to say where you found your facts. Breathe and smile before you start. Good luck, young researchers!" How long does each friend have? Thirty seconds. What should a good summary be? Short, clear and true. Riko goes first. In short, anglerfish use light to catch food. Then Kiko talks about the four reasons why animals glow. Haru says, The main point is that giant squid are really big. He even gives his source. According to Mr. Oswin's book, the biggest ones measured are about 12 to 13 meters long. Birimo goes last. He says, Scientists are still finding out if deep-sea animals sleep. In short, it's a mystery! The sand runs out just as he finishes. Everybody cheers! Then the Lamp of Knowledge begins to glow, and a third pearl appears inside it. Lumi says, You learned how to summarize! Now, phonics. Let's review. In short, pause, the deep sea is dark and cold. Experiment has a strong PER: experiment. Biodiversity begins with bio, which means life. It means lots of different kinds of living things. Next time, we'll start learning how to give a real presentation!
+- L1065 `phonics.sounds[1]`
+  - まえ: ex-PER-i-ment
+  - あと: Experiment
+- L1065 `phonics.tipJa`
+  - まえ: ふりかえり。In short, ｜ the deep sea is dark and cold（In short の あとで ひと休み）、experiment（ex-PER-i-ment。PER を つよく）、biodiversity（bio ＝ いのち → いろいろな 生きものが いる こと）。
+  - あと: ふりかえり。In short, ｜ the deep sea is dark and cold（In short の あとで ひと休み）、experiment（ex・「per」・i・ment。PER を つよく）、biodiversity（bio ＝ いのち → いろいろな 生きものが いる こと）。
+- L1065 `school.testPoints[1]`
+  - まえ: ふりかえり（In short, ｜ の 区切り、ex-PER-i-ment の つよい ところ、biodiversity の bio）
+  - あと: ふりかえり（In short, ｜ の 区切り、experiment（ex・「per」・i・ment） の つよい ところ、biodiversity の bio）
+- L1065 `teacher.segments[9].say`
+  - まえ: Sound time! Let's review. In short, pause here, the deep sea is dark and cold. Experiment. Ex-PER-i-ment. Make PER strong!
+  - あと: Sound time! Let's review. In short, pause here, the deep sea is dark and cold. Experiment. Make PER strong!
+- L1065 `teacher.segments[9].subtitleEn`
+  - まえ: Sound time! Let's review. In short, pause here, the deep sea is dark and cold. Experiment. Ex-PER-i-ment. Make PER strong!
+  - あと: Sound time! Let's review. In short, pause here, the deep sea is dark and cold. Experiment. Make PER strong!
+- L1065 `teacher.segments[9].subtitleJa`
+  - まえ: おとの じかん！ ふりかえりだよ。In short,（ひと休み）the deep sea is dark and cold。experiment。ex-PER-i-ment。PER を つよく！
+  - あと: おとの じかん！ ふりかえりだよ。In short,（ひと休み）the deep sea is dark and cold。experiment。experiment（ex・「per」・i・ment）。PER を つよく！
+- L1065 `teacher.segments[9].slide.items[2]`
+  - まえ: ex-PER-i-ment
+  - あと: Experiment
+- L1066 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, Can you summarize it in 30 seconds? Today, Lumi takes us to the Great Dome for the first time. It's huge! There are rows and rows of seats, a round stage, and a big screen. Lumi says, This is where the Research Festival will be. Young researchers from all over the city will stand right here. At the festival, each of you will give a research talk about your own research question. Haru gulps. Here? In front of all those seats? Dr. Vale laughs kindly. Don't worry, Haru. Every good talk starts with a good opening, and an opening is easy to learn. First, say hello. Next, ask a fun question to wake up your listeners. Then, tell them your topic. Riko walks to the middle of the stage and tries it. Hello, everyone. Did you know that some fish make their own light? Today, I'd like to talk about the deep sea. Say it with me. Today, I'd like to talk about the deep sea. Great! Let's read the tips Dr. Vale wrote on the board. "How to Start a Great Talk. One: Walk to the middle of the stage, stand up straight, and smile. Two: Say hello to your listeners. Good morning, everyone! is a friendly way to start. Three: Ask a question or share a surprising fact. For example, ask, Have you ever seen a fish that glows? Or share a fact, like this one: below about 1,000 meters, the sea is completely dark. This makes your listeners curious. Four: Tell them your topic. Start with, Today, I'd like to talk about... Five: Breathe! The first ten seconds are the hardest. After that, it gets easier. Your listeners want you to do well!" What should you do after you say hello? Ask a question or share a surprising fact. Why? Because it makes your listeners curious. Birimo jumps onto the stage. Good morning, fish and friends! Then Haru tries. His voice shakes a little, but he finishes, and everyone claps. Now, phonics. Ology means the study of. Biology is the study of living things, and a biologist is a person who studies them. Dr. Vale is a marine biologist! Zoology is the study of animals, and a zoologist studies animals. Say the strong part: bi-OL-o-gist, zo-OL-o-gy, zo-OL-o-gist. Next time, we'll put our points in order with first, second and finally!
+  - あと: Hello, everyone! Last time, we said, Can you summarize it in 30 seconds? Today, Lumi takes us to the Great Dome for the first time. It's huge! There are rows and rows of seats, a round stage, and a big screen. Lumi says, This is where the Research Festival will be. Young researchers from all over the city will stand right here. At the festival, each of you will give a research talk about your own research question. Haru gulps. Here? In front of all those seats? Dr. Vale laughs kindly. Don't worry, Haru. Every good talk starts with a good opening, and an opening is easy to learn. First, say hello. Next, ask a fun question to wake up your listeners. Then, tell them your topic. Riko walks to the middle of the stage and tries it. Hello, everyone. Did you know that some fish make their own light? Today, I'd like to talk about the deep sea. Say it with me. Today, I'd like to talk about the deep sea. Great! Let's read the tips Dr. Vale wrote on the board. "How to Start a Great Talk. One: Walk to the middle of the stage, stand up straight, and smile. Two: Say hello to your listeners. Good morning, everyone! is a friendly way to start. Three: Ask a question or share a surprising fact. For example, ask, Have you ever seen a fish that glows? Or share a fact, like this one: below about 1,000 meters, the sea is completely dark. This makes your listeners curious. Four: Tell them your topic. Start with, Today, I'd like to talk about... Five: Breathe! The first ten seconds are the hardest. After that, it gets easier. Your listeners want you to do well!" What should you do after you say hello? Ask a question or share a surprising fact. Why? Because it makes your listeners curious. Birimo jumps onto the stage. Good morning, fish and friends! Then Haru tries. His voice shakes a little, but he finishes, and everyone claps. Now, phonics. Ology means the study of. Biology is the study of living things, and a biologist is a person who studies them. Dr. Vale is a marine biologist! Zoology is the study of animals, and a zoologist studies animals. Say the strong part: biologist, zoology, zoologist. Next time, we'll put our points in order with first, second and finally!
+- L1066 `phonics.tipJa`
+  - まえ: -ology は「～の 学問」、-ologist は「～を 研究する 人」。bio（いのち）＋ logist → biologist（生物学者）。zoo（どうぶつ）＋ logy → zoology（どうぶつ学）、zoologist（どうぶつ学者）。OL を つよく：bi-OL-o-gist、zo-OL-o-gy。
+  - あと: -ology は「～の 学問」、-ologist は「～を 研究する 人」。bio（いのち）＋ logist → biologist（生物学者）。zoo（どうぶつ）＋ logy → zoology（どうぶつ学）、zoologist（どうぶつ学者）。OL を つよく：biologist（bi・「ol」・o・gist）、zoology（zo・「ol」・o・gy）。
+- L1066 `school.testPoints[1]`
+  - まえ: -ologist（～を 研究する 人）と -ology（～の 学問）。bi-OL-o-gist、zo-OL-o-gy、zo-OL-o-gist の OL を つよく
+  - あと: -ologist（～を 研究する 人）と -ology（～の 学問）。biologist（bi・「ol」・o・gist）、zoology（zo・「ol」・o・gy）、zoologist（zo・「ol」・o・gist） の OL を つよく
+- L1066 `teacher.segments[9].say`
+  - まえ: Sound time! Ology means the study of. Ologist means a person who studies it. Bio means life. A biologist studies living things. Bi-OL-o-gist!
+  - あと: Sound time! Ology means the study of. Ologist means a person who studies it. Bio means life. A biologist studies living things. Biologist!
+- L1066 `teacher.segments[9].subtitleEn`
+  - まえ: Sound time! Ology means the study of. Ologist means a person who studies it. Bio means life. A biologist studies living things. Bi-OL-o-gist!
+  - あと: Sound time! Ology means the study of. Ologist means a person who studies it. Bio means life. A biologist studies living things. Biologist!
+- L1066 `teacher.segments[9].subtitleJa`
+  - まえ: おとの じかん！ ology は「～の 学問」。ologist は「それを 研究する 人」。bio は「いのち」。biologist は 生きものを 研究する 人。bi-OL-o-gist！
+  - あと: おとの じかん！ ology は「～の 学問」。ologist は「それを 研究する 人」。bio は「いのち」。biologist は 生きものを 研究する 人。biologist（bi・「ol」・o・gist）！
+- L1066 `teacher.segments[10].say`
+  - まえ: Zoo means animals. Zoology is the study of animals. Make OL strong. Zo-OL-o-gy. Your turn! Biologist. Zoology. Zoologist.
+  - あと: Zoo means animals. Zoology is the study of animals. Make OL strong. Zoology. Your turn! Biologist. Zoology. Zoologist.
+- L1066 `teacher.segments[10].subtitleEn`
+  - まえ: Zoo means animals. Zoology is the study of animals. Make OL strong. Zo-OL-o-gy. Your turn! Biologist. Zoology. Zoologist.
+  - あと: Zoo means animals. Zoology is the study of animals. Make OL strong. Zoology. Your turn! Biologist. Zoology. Zoologist.
+- L1066 `teacher.segments[10].subtitleJa`
+  - まえ: zoo は「どうぶつ」。zoology は どうぶつの 学問。OL を つよく。zo-OL-o-gy。あなたの ばん！ biologist。zoology。zoologist。
+  - あと: zoo は「どうぶつ」。zoology は どうぶつの 学問。OL を つよく。zoology（zo・「ol」・o・gy）。あなたの ばん！ biologist。zoology。zoologist。
+- L1067 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, Today, I'd like to talk about the deep sea. At the festival, the four friends will begin with a short team talk called Three Things About the Deep Sea, and Haru is writing it. He has a great opening now, but the rest of his talk is a mess. He has twenty facts on one long page, and they're all mixed up! Back at the Research Center, Dr. Vale hands him a small stack of note cards. She says, Write one point on each card. Then put the cards in order. Three points are usually enough for a short talk. Haru picks his three best points and lines up the cards on the table. Then he practices with three helpful words: first, second and finally. First, the deep sea is dark. Second, it is cold. Finally, the pressure is strong. Say it with me. First, the deep sea is dark. Second, it is cold. Finally, the pressure is strong. Fantastic! These words are like signs on a path. They tell your listeners where they are in your talk. Let's read Haru's note cards. "Card one. First, the deep sea is dark. Sunlight only lights up the top part of the ocean, about the first 200 meters. Below about 1,000 meters, it is completely dark. Card two. Second, it is cold. Deep water is only about 2 to 4 degrees Celsius. Brr! Card three. Finally, the pressure is strong. Every 10 meters down adds about the same push as all the air above us. At 4,000 meters, the water pushes about 400 times harder than at the surface. Many deep-sea animals have soft, jelly-like bodies, so the pressure doesn't crush them. That's also why the Bluebell has such thick walls and windows." How cold is deep water? About 2 to 4 degrees Celsius. How much harder does the water push at 4,000 meters? About 400 times harder. Kiko says, Your talk is so easy to follow now! Haru grins. And my giant squid facts can go in my own talk! Now, phonics. Ecology is the study of how living things and their homes are connected. An ecologist studies ecology. Technology means the tools and machines that people invent, like the Bluebell. Remember the strong part: e-COL-o-gy, e-COL-o-gist, tech-NOL-o-gy. Next time, we'll use pictures and a graph to make our talks even clearer!
+  - あと: Hello, everyone! Last time, we said, Today, I'd like to talk about the deep sea. At the festival, the four friends will begin with a short team talk called Three Things About the Deep Sea, and Haru is writing it. He has a great opening now, but the rest of his talk is a mess. He has twenty facts on one long page, and they're all mixed up! Back at the Research Center, Dr. Vale hands him a small stack of note cards. She says, Write one point on each card. Then put the cards in order. Three points are usually enough for a short talk. Haru picks his three best points and lines up the cards on the table. Then he practices with three helpful words: first, second and finally. First, the deep sea is dark. Second, it is cold. Finally, the pressure is strong. Say it with me. First, the deep sea is dark. Second, it is cold. Finally, the pressure is strong. Fantastic! These words are like signs on a path. They tell your listeners where they are in your talk. Let's read Haru's note cards. "Card one. First, the deep sea is dark. Sunlight only lights up the top part of the ocean, about the first 200 meters. Below about 1,000 meters, it is completely dark. Card two. Second, it is cold. Deep water is only about 2 to 4 degrees Celsius. Brr! Card three. Finally, the pressure is strong. Every 10 meters down adds about the same push as all the air above us. At 4,000 meters, the water pushes about 400 times harder than at the surface. Many deep-sea animals have soft, jelly-like bodies, so the pressure doesn't crush them. That's also why the Bluebell has such thick walls and windows." How cold is deep water? About 2 to 4 degrees Celsius. How much harder does the water push at 4,000 meters? About 400 times harder. Kiko says, Your talk is so easy to follow now! Haru grins. And my giant squid facts can go in my own talk! Now, phonics. Ecology is the study of how living things and their homes are connected. An ecologist studies ecology. Technology means the tools and machines that people invent, like the Bluebell. Remember the strong part: ecology, ecologist, technology. Next time, we'll use pictures and a graph to make our talks even clearer!
+- L1067 `phonics.tipJa`
+  - まえ: eco（すみか）＋ logy → ecology（生きものと すみかの つながりを しらべる 学問）。ecologist は その 研究者。techno（わざ）＋ logy → technology（技術）。e-COL-o-gy、tech-NOL-o-gy と OL の ところを つよく いうよ。
+  - あと: eco（すみか）＋ logy → ecology（生きものと すみかの つながりを しらべる 学問）。ecologist は その 研究者。techno（わざ）＋ logy → technology（技術）。ecology（e・「col」・o・gy）、technology（tech・「nol」・o・gy） と OL の ところを つよく いうよ。
+- L1067 `school.testPoints[1]`
+  - まえ: -ology と -ologist（ecology・ecologist・technology。e-COL-o-gy、tech-NOL-o-gy と OL を つよく）
+  - あと: -ology と -ologist（ecology・ecologist・technology。ecology（e・「col」・o・gy）、technology（tech・「nol」・o・gy） と OL を つよく）
+- L1067 `teacher.segments[9].say`
+  - まえ: Sound time! Ology means the study of. Eco means home. Ecology studies living things and their homes. An ecologist studies ecology. E-COL-o-gy!
+  - あと: Sound time! Ology means the study of. Eco means home. Ecology studies living things and their homes. An ecologist studies ecology.
+- L1067 `teacher.segments[9].subtitleEn`
+  - まえ: Sound time! Ology means the study of. Eco means home. Ecology studies living things and their homes. An ecologist studies ecology. E-COL-o-gy!
+  - あと: Sound time! Ology means the study of. Eco means home. Ecology studies living things and their homes. An ecologist studies ecology.
+- L1067 `teacher.segments[9].subtitleJa`
+  - まえ: おとの じかん！ ology は「～の 学問」。eco は「すみか」。ecology は 生きものと すみかの つながりを しらべる 学問。ecologist は その 研究者。e-COL-o-gy！
+  - あと: おとの じかん！ ology は「～の 学問」。eco は「すみか」。ecology は 生きものと すみかの つながりを しらべる 学問。ecologist は その 研究者。ecology（e・「col」・o・gy）！
+- L1067 `teacher.segments[10].say`
+  - まえ: Techno means skill. Technology. Make NOL strong. Tech-NOL-o-gy. Your turn! Ecology. Ecologist. Technology.
+  - あと: Techno means skill. Technology. Make NOL strong. Technology. Your turn! Ecology. Ecologist. Technology.
+- L1067 `teacher.segments[10].subtitleEn`
+  - まえ: Techno means skill. Technology. Make NOL strong. Tech-NOL-o-gy. Your turn! Ecology. Ecologist. Technology.
+  - あと: Techno means skill. Technology. Make NOL strong. Technology. Your turn! Ecology. Ecologist. Technology.
+- L1067 `teacher.segments[10].subtitleJa`
+  - まえ: techno は「わざ」。technology。NOL を つよく。tech-NOL-o-gy。あなたの ばん！ ecology。ecologist。technology。
+  - あと: techno は「わざ」。technology。NOL を つよく。technology（tech・「nol」・o・gy）。あなたの ばん！ ecology。ecologist。technology。
+- L1068 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, First, the deep sea is dark. Second, it is cold. Finally, the pressure is strong. Today, Riko is getting her talk ready in the Great Dome. Dr. Vale shows her how to use the big screen. Riko can put pictures and a graph on her slides and point to them with a long glowing pointer. Dr. Vale says, Pictures help your listeners understand quickly. But don't just show a picture. Tell your listeners what to look at. Riko clicks, and a picture of an anglerfish fills the screen. She points to the little light on its head and says, As you can see in this picture, the anglerfish has a glowing light. Say it with me. As you can see in this picture, the anglerfish has a glowing light. Excellent! Next, Riko shows a graph about depth and light. Let's read the words for her slide. "Slide Three: Light in the Ocean. This graph shows how much sunlight there is at different depths. At the top, near the surface, the water is bright and blue. But sunlight only lights up the top part of the ocean, about the first 200 meters. After that, the line goes down quickly. Below about 1,000 meters, the line reaches zero. There is no sunlight at all. This is called the midnight zone. Deep Sea City is at 3,800 meters, so it is completely dark outside the domes. In a place with no sunlight, light from animals is very important. That's why the anglerfish uses its glowing lure to find food." How deep does bright sunlight go? About 200 meters. What happens below about 1,000 meters? It is completely dark. Then Birimo, sitting in the back row, waves his arms. Riko, I can't see the bottom of the graph! Riko makes the graph bigger, and she steps to the side so she isn't standing in front of the screen. Much better! Now, phonics. Archaeology is the study of people from long ago. We learn about them from the old things they left behind. An archaeologist digs up old pots and tools. Mythology means the old stories about gods and heroes. Say the strong part: ar-chae-OL-o-gy, ar-chae-OL-o-gist, my-THOL-o-gy. Next time, we'll learn how to finish a talk with a strong ending!
+  - あと: Hello, everyone! Last time, we said, First, the deep sea is dark. Second, it is cold. Finally, the pressure is strong. Today, Riko is getting her talk ready in the Great Dome. Dr. Vale shows her how to use the big screen. Riko can put pictures and a graph on her slides and point to them with a long glowing pointer. Dr. Vale says, Pictures help your listeners understand quickly. But don't just show a picture. Tell your listeners what to look at. Riko clicks, and a picture of an anglerfish fills the screen. She points to the little light on its head and says, As you can see in this picture, the anglerfish has a glowing light. Say it with me. As you can see in this picture, the anglerfish has a glowing light. Excellent! Next, Riko shows a graph about depth and light. Let's read the words for her slide. "Slide Three: Light in the Ocean. This graph shows how much sunlight there is at different depths. At the top, near the surface, the water is bright and blue. But sunlight only lights up the top part of the ocean, about the first 200 meters. After that, the line goes down quickly. Below about 1,000 meters, the line reaches zero. There is no sunlight at all. This is called the midnight zone. Deep Sea City is at 3,800 meters, so it is completely dark outside the domes. In a place with no sunlight, light from animals is very important. That's why the anglerfish uses its glowing lure to find food." How deep does bright sunlight go? About 200 meters. What happens below about 1,000 meters? It is completely dark. Then Birimo, sitting in the back row, waves his arms. Riko, I can't see the bottom of the graph! Riko makes the graph bigger, and she steps to the side so she isn't standing in front of the screen. Much better! Now, phonics. Archaeology is the study of people from long ago. We learn about them from the old things they left behind. An archaeologist digs up old pots and tools. Mythology means the old stories about gods and heroes. Say the strong part: archaeology, archaeologist, mythology. Next time, we'll learn how to finish a talk with a strong ending!
+- L1068 `phonics.tipJa`
+  - まえ: archaeo（むかし）＋ logy → archaeology（こうこ学：むかしの 人の くらしを しらべる 学問）、archaeologist は その 研究者。myth（しんわ）＋ ology → mythology（しんわ）。ar-chae-OL-o-gy、ar-chae-OL-o-gist、my-THOL-o-gy と OL を つよく。
+  - あと: archaeo（むかし）＋ logy → archaeology（こうこ学：むかしの 人の くらしを しらべる 学問）、archaeologist は その 研究者。myth（しんわ）＋ ology → mythology（しんわ）。archaeology（ar・chae・「ol」・o・gy）、archaeologist（ar・chae・「ol」・o・gist）、mythology（my・「thol」・o・gy） と OL を つよく。
+- L1068 `school.testPoints[1]`
+  - まえ: -ology と -ologist（archaeology・archaeologist・mythology。ar-chae-OL-o-gy、my-THOL-o-gy と OL を つよく）
+  - あと: -ology と -ologist（archaeology・archaeologist・mythology。archaeology（ar・chae・「ol」・o・gy）、mythology（my・「thol」・o・gy） と OL を つよく）
+- L1068 `teacher.segments[9].say`
+  - まえ: Sound time! Ology means the study of. Archaeo means long ago. Archaeology studies how people lived long ago. Ar-chae-OL-o-gy!
+  - あと: Sound time! Ology means the study of. Archaeo means long ago. Archaeology studies how people lived long ago. Archaeology!
+- L1068 `teacher.segments[9].subtitleEn`
+  - まえ: Sound time! Ology means the study of. Archaeo means long ago. Archaeology studies how people lived long ago. Ar-chae-OL-o-gy!
+  - あと: Sound time! Ology means the study of. Archaeo means long ago. Archaeology studies how people lived long ago. Archaeology!
+- L1068 `teacher.segments[9].subtitleJa`
+  - まえ: おとの じかん！ ology は「～の 学問」。archaeo は「むかし」。archaeology は むかしの 人の くらしを しらべる 学問。ar-chae-OL-o-gy！
+  - あと: おとの じかん！ ology は「～の 学問」。archaeo は「むかし」。archaeology は むかしの 人の くらしを しらべる 学問。archaeology（ar・chae・「ol」・o・gy）！
+- L1068 `teacher.segments[10].say`
+  - まえ: An archaeologist digs up old things. Myth means old stories. My-THOL-o-gy. Your turn! Archaeology. Archaeologist. Mythology.
+  - あと: An archaeologist digs up old things. Myth means old stories. Mythology. Your turn! Archaeology. Archaeologist. Mythology.
+- L1068 `teacher.segments[10].subtitleEn`
+  - まえ: An archaeologist digs up old things. Myth means old stories. My-THOL-o-gy. Your turn! Archaeology. Archaeologist. Mythology.
+  - あと: An archaeologist digs up old things. Myth means old stories. Mythology. Your turn! Archaeology. Archaeologist. Mythology.
+- L1068 `teacher.segments[10].subtitleJa`
+  - まえ: archaeologist は むかしの ものを ほりだす 人。myth は「しんわ」。my-THOL-o-gy。あなたの ばん！ archaeology。archaeologist。mythology。
+  - あと: archaeologist は むかしの ものを ほりだす 人。myth は「しんわ」。mythology（my・「thol」・o・gy）。あなたの ばん！ archaeology。archaeologist。mythology。
+- L1069 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, As you can see in this picture, the anglerfish has a glowing light. Today, Kiko practices her whole talk for Lumi in front of the big windows of the aquarium hall. Her opening is great, and her three points are clear. But at the very end, she just says, That's all. Bye! and runs off the stage. Lumi blinks her blue spots. Kiko, that was a bit sudden! A good talk needs a good ending, too. I explain that the ending of a talk is called the conclusion. In the conclusion, we say our main point again, so our listeners remember it. Then we can add a short message or a hope. We often start with two special words: in conclusion. Kiko thinks about her whole talk. What does she want everyone to remember? Then she says, In conclusion, the deep sea is full of surprises. Say it with me. In conclusion, the deep sea is full of surprises. Perfect! Let's read the new ending of Kiko's talk. "So why do some animals glow? Many deep-sea animals make their own light, and they use it in clever ways. Some glow to find food, some glow to hide, some use light to talk to each other, and some flash to scare enemies away. Before I started my research, I thought the deep sea was just dark and empty. Now I know that it is full of tiny lights, like stars in the night sky. Much of the deep sea has never been explored, so there may be glowing animals that nobody has seen yet. I hope you will keep asking questions about the ocean, too. In conclusion, the deep sea is full of surprises. Thank you!" What does Kiko say again in her ending? The four reasons why animals glow. What did Kiko think before her research? She thought the deep sea was just dark and empty. Lumi spins happily in her tunnel. That ending gave me goosebumps, and I'm a fish! Now, phonics. Meteorology is the study of weather. A meteorologist studies the weather and tells us if it will rain tomorrow. A volcanologist studies volcanoes, like Dr. Mori on the Island of Fire. Remember the strong part: me-te-or-OL-o-gy, me-te-or-OL-o-gist, vol-can-OL-o-gist. Next time, we'll have a big practice day in the Great Dome!
+  - あと: Hello, everyone! Last time, we said, As you can see in this picture, the anglerfish has a glowing light. Today, Kiko practices her whole talk for Lumi in front of the big windows of the aquarium hall. Her opening is great, and her three points are clear. But at the very end, she just says, That's all. Bye! and runs off the stage. Lumi blinks her blue spots. Kiko, that was a bit sudden! A good talk needs a good ending, too. I explain that the ending of a talk is called the conclusion. In the conclusion, we say our main point again, so our listeners remember it. Then we can add a short message or a hope. We often start with two special words: in conclusion. Kiko thinks about her whole talk. What does she want everyone to remember? Then she says, In conclusion, the deep sea is full of surprises. Say it with me. In conclusion, the deep sea is full of surprises. Perfect! Let's read the new ending of Kiko's talk. "So why do some animals glow? Many deep-sea animals make their own light, and they use it in clever ways. Some glow to find food, some glow to hide, some use light to talk to each other, and some flash to scare enemies away. Before I started my research, I thought the deep sea was just dark and empty. Now I know that it is full of tiny lights, like stars in the night sky. Much of the deep sea has never been explored, so there may be glowing animals that nobody has seen yet. I hope you will keep asking questions about the ocean, too. In conclusion, the deep sea is full of surprises. Thank you!" What does Kiko say again in her ending? The four reasons why animals glow. What did Kiko think before her research? She thought the deep sea was just dark and empty. Lumi spins happily in her tunnel. That ending gave me goosebumps, and I'm a fish! Now, phonics. Meteorology is the study of weather. A meteorologist studies the weather and tells us if it will rain tomorrow. A volcanologist studies volcanoes, like Dr. Mori on the Island of Fire. Remember the strong part: meteorology, meteorologist, volcanologist. Next time, we'll have a big practice day in the Great Dome!
+- L1069 `phonics.tipJa`
+  - まえ: meteor（空の 上の もの）＋ ology → meteorology（天気の 学問）、meteorologist は 天気を 研究する 人。volcano（火山）＋ logist → volcanologist（火山を 研究する 人）。me-te-or-OL-o-gy、vol-can-OL-o-gist と OL を つよく。
+  - あと: meteor（空の 上の もの）＋ ology → meteorology（天気の 学問）、meteorologist は 天気を 研究する 人。volcano（火山）＋ logist → volcanologist（火山を 研究する 人）。meteorology（me・te・or・「ol」・o・gy）、volcanologist（vol・can・「ol」・o・gist） と OL を つよく。
+- L1069 `school.testPoints[1]`
+  - まえ: -ology と -ologist（meteorology・meteorologist・volcanologist。me-te-or-OL-o-gy、vol-can-OL-o-gist と OL を つよく）
+  - あと: -ology と -ologist（meteorology・meteorologist・volcanologist。meteorology（me・te・or・「ol」・o・gy）、volcanologist（vol・can・「ol」・o・gist） と OL を つよく）
+- L1069 `teacher.segments[9].say`
+  - まえ: Sound time! Meteor means things up in the sky. Meteorology is the study of weather. A meteorologist studies weather. Me-te-or-OL-o-gy!
+  - あと: Sound time! Meteor means things up in the sky. Meteorology is the study of weather. A meteorologist studies weather. Meteorology!
+- L1069 `teacher.segments[9].subtitleEn`
+  - まえ: Sound time! Meteor means things up in the sky. Meteorology is the study of weather. A meteorologist studies weather. Me-te-or-OL-o-gy!
+  - あと: Sound time! Meteor means things up in the sky. Meteorology is the study of weather. A meteorologist studies weather. Meteorology!
+- L1069 `teacher.segments[9].subtitleJa`
+  - まえ: おとの じかん！ meteor は「空の 上の もの」。meteorology は 天気の 学問。meteorologist は 天気を 研究する 人。me-te-or-OL-o-gy！
+  - あと: おとの じかん！ meteor は「空の 上の もの」。meteorology は 天気の 学問。meteorologist は 天気を 研究する 人。meteorology（me・te・or・「ol」・o・gy）！
+- L1069 `teacher.segments[10].say`
+  - まえ: Volcano. Boom! A volcanologist studies volcanoes. Vol-can-OL-o-gist. Your turn! Meteorology. Meteorologist. Volcanologist.
+  - あと: Volcano. Boom! A volcanologist studies volcanoes. Volcanologist. Your turn! Meteorology. Meteorologist. Volcanologist.
+- L1069 `teacher.segments[10].subtitleEn`
+  - まえ: Volcano. Boom! A volcanologist studies volcanoes. Vol-can-OL-o-gist. Your turn! Meteorology. Meteorologist. Volcanologist.
+  - あと: Volcano. Boom! A volcanologist studies volcanoes. Volcanologist. Your turn! Meteorology. Meteorologist. Volcanologist.
+- L1069 `teacher.segments[10].subtitleJa`
+  - まえ: volcano は 火山。ドーン！ volcanologist は 火山を 研究する 人。vol-can-OL-o-gist。あなたの ばん！ meteorology。meteorologist。volcanologist。
+  - あと: volcano は 火山。ドーン！ volcanologist は 火山を 研究する 人。volcanologist（vol・can・「ol」・o・gist）。あなたの ばん！ meteorology。meteorologist。volcanologist。
+- L1070 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, In conclusion, the deep sea is full of surprises. Today is rehearsal day in the Great Dome. Lumi, Dr. Vale and even Mr. Oswin are sitting in the front row. Mr. Oswin came very slowly, of course, but he's here! Haru goes first with our team talk. He's nervous, so he talks very, very fast. Firstthedeepseaisdarksecondit... Nobody can follow him! Mr. Oswin raises one flipper and says, Slow down, young one. Even a turtle can win a race if he takes his time. I give Haru two tips. Speak slowly. Pause after each point. Say it with me. Speak slowly. Pause after each point. Well done! Pauses give your listeners time to think, and they give you time to breathe. Let's read the tips Dr. Vale wrote on our rehearsal card. "Rehearsal Tips for Young Researchers. Speak slowly. It may feel too slow to you, but it's just right for your audience. Pause after each point, and count one, two in your head. Look at the audience, not at your notes. Make eye contact with people on the left, in the middle and on the right. Smile! When you smile, your audience smiles too. Speak loudly enough for the people in the back row to hear you. If you make a mistake, that's OK. Just take a breath and keep going. Practice your talk three times with a friend or a family member, and you'll feel much more confident." What should you do after each point? Pause and count one, two in your head. Who should you make eye contact with? People on the left, in the middle and on the right. Haru tries again. This time, he speaks slowly, pauses after each point, looks around and smiles. Then Riko, Kiko and Birimo practice their own talks, too. When the four friends bow together, the Lamp of Knowledge glows, and a fourth pearl appears! Lumi cheers, You learned how to present! Now, phonics. Let's review. A biologist studies living things: bi-OL-o-gist. Most of the deep sea, pause, has never been explored. Discover has a strong COV: dis-COV-er. And the deep sea is a biome, a big area with its own special conditions and living things. Next time, we'll learn how to answer questions from the audience!
+  - あと: Hello, everyone! Last time, we said, In conclusion, the deep sea is full of surprises. Today is rehearsal day in the Great Dome. Lumi, Dr. Vale and even Mr. Oswin are sitting in the front row. Mr. Oswin came very slowly, of course, but he's here! Haru goes first with our team talk. He's nervous, so he talks very, very fast. Firstthedeepseaisdarksecondit... Nobody can follow him! Mr. Oswin raises one flipper and says, Slow down, young one. Even a turtle can win a race if he takes his time. I give Haru two tips. Speak slowly. Pause after each point. Say it with me. Speak slowly. Pause after each point. Well done! Pauses give your listeners time to think, and they give you time to breathe. Let's read the tips Dr. Vale wrote on our rehearsal card. "Rehearsal Tips for Young Researchers. Speak slowly. It may feel too slow to you, but it's just right for your audience. Pause after each point, and count one, two in your head. Look at the audience, not at your notes. Make eye contact with people on the left, in the middle and on the right. Smile! When you smile, your audience smiles too. Speak loudly enough for the people in the back row to hear you. If you make a mistake, that's OK. Just take a breath and keep going. Practice your talk three times with a friend or a family member, and you'll feel much more confident." What should you do after each point? Pause and count one, two in your head. Who should you make eye contact with? People on the left, in the middle and on the right. Haru tries again. This time, he speaks slowly, pauses after each point, looks around and smiles. Then Riko, Kiko and Birimo practice their own talks, too. When the four friends bow together, the Lamp of Knowledge glows, and a fourth pearl appears! Lumi cheers, You learned how to present! Now, phonics. Let's review. A biologist studies living things: biologist. Most of the deep sea, pause, has never been explored. Discover has a strong COV: discover. And the deep sea is a biome, a big area with its own special conditions and living things. Next time, we'll learn how to answer questions from the audience!
+- L1070 `phonics.sounds[2]`
+  - まえ: dis-COV-er
+  - あと: Discover
+- L1070 `phonics.tipJa`
+  - まえ: ふりかえり。biologist（bio ＋ logist → 生きものを 研究する 人。bi-OL-o-gist）、Most of the deep sea ｜ has never been explored（ながい 主語の あとで ひと休み）、discover（dis-COV-er。COV を つよく）、biome（bio → 気候や 生きものが にて いる 大きな 地いき。深海も バイオームだよ）。
+  - あと: ふりかえり。biologist（bio ＋ logist → 生きものを 研究する 人。biologist（bi・「ol」・o・gist））、Most of the deep sea ｜ has never been explored（ながい 主語の あとで ひと休み）、discover（dis・「cov」・er。COV を つよく）、biome（bio → 気候や 生きものが にて いる 大きな 地いき。深海も バイオームだよ）。
+- L1070 `school.testPoints[1]`
+  - まえ: ふりかえり（biologist の -ologist、Most of the deep sea ｜ has の 区切り、dis-COV-er の つよい ところ、biome の bio）
+  - あと: ふりかえり（biologist の -ologist、Most of the deep sea ｜ has の 区切り、discover（dis・「cov」・er） の つよい ところ、biome の bio）
+- L1070 `teacher.segments[9].say`
+  - まえ: Sound time! Let's review. Biologist. Bi-OL-o-gist. Biome. A big area with its own special conditions and living things. The deep sea is a biome, too!
+  - あと: Sound time! Let's review. Biologist. Biome. A big area with its own special conditions and living things. The deep sea is a biome, too!
+- L1070 `teacher.segments[9].subtitleEn`
+  - まえ: Sound time! Let's review. Biologist. Bi-OL-o-gist. Biome. A big area with its own special conditions and living things. The deep sea is a biome, too!
+  - あと: Sound time! Let's review. Biologist. Biome. A big area with its own special conditions and living things. The deep sea is a biome, too!
+- L1070 `teacher.segments[9].subtitleJa`
+  - まえ: おとの じかん！ ふりかえりだよ。biologist。bi-OL-o-gist。biome。とくべつな かんきょうと 生きものが そろった 大きな ちいき。深海も バイオームだよ！
+  - あと: おとの じかん！ ふりかえりだよ。biologist。biologist（bi・「ol」・o・gist）。biome。とくべつな かんきょうと 生きものが そろった 大きな ちいき。深海も バイオームだよ！
+- L1070 `teacher.segments[10].say`
+  - まえ: Discover. Dis-COV-er. And pause after a long subject. Most of the deep sea, pause here, has never been explored. Your turn!
+  - あと: Discover. And pause after a long subject. Most of the deep sea, pause here, has never been explored. Your turn!
+- L1070 `teacher.segments[10].subtitleEn`
+  - まえ: Discover. Dis-COV-er. And pause after a long subject. Most of the deep sea, pause here, has never been explored. Your turn!
+  - あと: Discover. And pause after a long subject. Most of the deep sea, pause here, has never been explored. Your turn!
+- L1070 `teacher.segments[10].subtitleJa`
+  - まえ: discover。dis-COV-er。それから ながい 主語の あとで ひと休み。Most of the deep sea,（ひと休み）has never been explored。あなたの ばん！
+  - あと: discover。discover（dis・「cov」・er）。それから ながい 主語の あとで ひと休み。Most of the deep sea,（ひと休み）has never been explored。あなたの ばん！
+- L1070 `teacher.segments[10].slide.items[0]`
+  - まえ: dis-COV-er
+  - あと: Discover
+- L1073 `teacher.segments[10].say`
+  - まえ: Sound time! Lengths. Thirteen meters. Say TEEN strongly! Thir-TEEN. The biggest giant squid measured are about thirteen meters long!
+  - あと: Sound time! Lengths. Thirteen meters. Say TEEN strongly! Thirteen. The biggest giant squid measured are about thirteen meters long!
+- L1073 `teacher.segments[10].subtitleEn`
+  - まえ: Sound time! Lengths. Thirteen meters. Say TEEN strongly! Thir-TEEN. The biggest giant squid measured are about thirteen meters long!
+  - あと: Sound time! Lengths. Thirteen meters. Say TEEN strongly! Thirteen. The biggest giant squid measured are about thirteen meters long!
+- L1075 `teacher.segments[10].say`
+  - まえ: Sound review! Three thousand eight hundred meters. Ecology. The study of living things and the places around them. The strong beat is on COL. e-COL-o-gy.
+  - あと: Sound review! Three thousand eight hundred meters. Ecology. The study of living things and the places around them. The strong beat is on COL. Ecology.
+- L1075 `teacher.segments[10].subtitleEn`
+  - まえ: Sound review! Three thousand eight hundred meters. Ecology. The study of living things and the places around them. The strong beat is on COL. e-COL-o-gy.
+  - あと: Sound review! Three thousand eight hundred meters. Ecology. The study of living things and the places around them. The strong beat is on COL. Ecology.
+- L1076 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, Does anyone have any questions? Today, Haru has a problem. He wants to say how long giant squid can grow, but he found two different numbers! So we go to the Coral Library together. Mr. Oswin puts three sources on the big stone table, very, very slowly. He says, Read them all, and then compare them. Haru reads the first two and frowns. Source A says the squid was 12 meters long, but source B says it was 13 meters long. Say it with me. Source A says the squid was 12 meters long, but source B says it was 13 meters long. Great! Let's read all three sources together. "Source A, from a book called Giants of the Sea. In this book, the writer describes a giant squid that scientists measured. It was 12 meters long. Source B, from a card in a sea museum. This giant squid was 13 meters long, from the top of its body to the end of its long tentacles. It was a female. Source C, from Dr. Vale's science magazine. How long can giant squid grow? Scientists are still finding out, because these animals live in the deep sea and are very hard to find. Most of the big ones that scientists have measured are about 10 to 13 meters long. Females are bigger than males." How long was the squid in source B? 13 meters. Which are bigger, males or females? Females. So which source is right? Maybe all of them! Each source may be about a different squid, and different squid can have different sizes. Mr. Oswin nods. Sources can disagree. That's normal. Good researchers say, Let's check more sources. Then they write down where each fact came from. Haru smiles and writes in his notes, The biggest ones measured are about 12 to 13 meters long. Now, phonics. Let's review. Biodiversity means many different kinds of living things. Compare has a strong second part, com-PARE. Every night, pause, they swim up to find food. An ecologist studies living things and the places around them. −2°C is minus two degrees Celsius. Next time, we will think about how to protect the deep sea.
+  - あと: Hello, everyone! Last time, we said, Does anyone have any questions? Today, Haru has a problem. He wants to say how long giant squid can grow, but he found two different numbers! So we go to the Coral Library together. Mr. Oswin puts three sources on the big stone table, very, very slowly. He says, Read them all, and then compare them. Haru reads the first two and frowns. Source A says the squid was 12 meters long, but source B says it was 13 meters long. Say it with me. Source A says the squid was 12 meters long, but source B says it was 13 meters long. Great! Let's read all three sources together. "Source A, from a book called Giants of the Sea. In this book, the writer describes a giant squid that scientists measured. It was 12 meters long. Source B, from a card in a sea museum. This giant squid was 13 meters long, from the top of its body to the end of its long tentacles. It was a female. Source C, from Dr. Vale's science magazine. How long can giant squid grow? Scientists are still finding out, because these animals live in the deep sea and are very hard to find. Most of the big ones that scientists have measured are about 10 to 13 meters long. Females are bigger than males." How long was the squid in source B? 13 meters. Which are bigger, males or females? Females. So which source is right? Maybe all of them! Each source may be about a different squid, and different squid can have different sizes. Mr. Oswin nods. Sources can disagree. That's normal. Good researchers say, Let's check more sources. Then they write down where each fact came from. Haru smiles and writes in his notes, The biggest ones measured are about 12 to 13 meters long. Now, phonics. Let's review. Biodiversity means many different kinds of living things. Compare has a strong second part, compare. Every night, pause, they swim up to find food. An ecologist studies living things and the places around them. −2°C is minus two degrees Celsius. Next time, we will think about how to protect the deep sea.
+- L1076 `phonics.sounds[1]`
+  - まえ: com-PARE
+  - あと: Compare
+- L1076 `phonics.tipJa`
+  - まえ: ふりかえり。biodiversity（bio ＝ いのち → いろいろな 生きもの）、compare（com-PARE。うしろを つよく）、Every night, ｜ they swim up to find food（カンマで ひと休み）、ecologist（-ologist ＝ 学ぶ 人。生きものと かんきょうを 学ぶ 人）、−2°C ＝ minus two degrees。
+  - あと: ふりかえり。biodiversity（bio ＝ いのち → いろいろな 生きもの）、compare（com・「pare」。うしろを つよく）、Every night, ｜ they swim up to find food（カンマで ひと休み）、ecologist（-ologist ＝ 学ぶ 人。生きものと かんきょうを 学ぶ 人）、−2°C ＝ minus two degrees。
+- L1076 `school.testPoints[1]`
+  - まえ: ふりかえり（biodiversity の bio、compare の com-PARE、Every night, ｜ の 区切り、ecologist の -ologist、−2°C ＝ minus two degrees）
+  - あと: ふりかえり（biodiversity の bio、compare の compare（com・「pare」）、Every night, ｜ の 区切り、ecologist の -ologist、−2°C ＝ minus two degrees）
+- L1076 `teacher.segments[9].say`
+  - まえ: Sound review! Biodiversity. Bio means life, so, many different kinds of living things. Compare. The second part is strong. com-PARE!
+  - あと: Sound review! Biodiversity. Bio means life, so, many different kinds of living things. Compare. The second part is strong. Compare!
+- L1076 `teacher.segments[9].subtitleEn`
+  - まえ: Sound review! Biodiversity. Bio means life, so, many different kinds of living things. Compare. The second part is strong. com-PARE!
+  - あと: Sound review! Biodiversity. Bio means life, so, many different kinds of living things. Compare. The second part is strong. Compare!
+- L1077 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, Source A says the squid was 12 meters long, but source B says it was 13 meters long. Today, Dr. Vale shows us something surprising in the aquarium hall. On a big screen, there is a photo from the bottom of a very deep trench. Next to a tiny white sea animal, there is a plastic bag! Kiko gasps. How did plastic get all the way down there? Dr. Vale explains. Plastic can travel a long way in the ocean, and some of it sinks to the seafloor. Scientists have found plastic even in the deepest trench. Haru looks at the glowing fish outside the window. The deep sea is home to so many amazing animals. He says, We need to protect the places where these animals live. Say it with me. We need to protect the places where these animals live. Great! Let's read the poster the friends make together. "Protect the Deep Sea! The deep sea is dark, cold and far away, but it is not too far for plastic. Scientists have found plastic even in the deepest trench in the world. Much of the deep sea has never been explored, so we don't even know all the animals that live there yet. Here are three things kids can do. One, use less plastic. Bring your own bottle and bag. Two, share what you learned. Tell your family and friends about the amazing animals of the deep sea. Three, support careful research. When scientists study the deep sea carefully, they can find better ways to protect it. Small actions can make a big difference!" Where have scientists found plastic? Even in the deepest trench. What are the three things kids can do? Use less plastic, share what you learned, and support careful research. Lumi does a happy little spin in her tunnel. Thank you for caring about my home! Now, phonics. Let's review. The biosphere is all the parts of the Earth where life exists, and that includes the deep sea. Evidence has a strong first part, EV-i-dence. If you take notes, pause, you can remember more. Zoology is the study of animals. 200 meters is two hundred meters. Next time, we will write our own presentation scripts!
+  - あと: Hello, everyone! Last time, we said, Source A says the squid was 12 meters long, but source B says it was 13 meters long. Today, Dr. Vale shows us something surprising in the aquarium hall. On a big screen, there is a photo from the bottom of a very deep trench. Next to a tiny white sea animal, there is a plastic bag! Kiko gasps. How did plastic get all the way down there? Dr. Vale explains. Plastic can travel a long way in the ocean, and some of it sinks to the seafloor. Scientists have found plastic even in the deepest trench. Haru looks at the glowing fish outside the window. The deep sea is home to so many amazing animals. He says, We need to protect the places where these animals live. Say it with me. We need to protect the places where these animals live. Great! Let's read the poster the friends make together. "Protect the Deep Sea! The deep sea is dark, cold and far away, but it is not too far for plastic. Scientists have found plastic even in the deepest trench in the world. Much of the deep sea has never been explored, so we don't even know all the animals that live there yet. Here are three things kids can do. One, use less plastic. Bring your own bottle and bag. Two, share what you learned. Tell your family and friends about the amazing animals of the deep sea. Three, support careful research. When scientists study the deep sea carefully, they can find better ways to protect it. Small actions can make a big difference!" Where have scientists found plastic? Even in the deepest trench. What are the three things kids can do? Use less plastic, share what you learned, and support careful research. Lumi does a happy little spin in her tunnel. Thank you for caring about my home! Now, phonics. Let's review. The biosphere is all the parts of the Earth where life exists, and that includes the deep sea. Evidence has a strong first part, evidence. If you take notes, pause, you can remember more. Zoology is the study of animals. 200 meters is two hundred meters. Next time, we will write our own presentation scripts!
+- L1077 `phonics.sounds[1]`
+  - まえ: EV-i-dence
+  - あと: Evidence
+- L1077 `phonics.tipJa`
+  - まえ: ふりかえり。biosphere（bio ＝ いのち → 生きものが いる 地球の ぜんぶの ところ。深海も 入るよ）、evidence（EV-i-dence。さいしょを つよく）、If you take notes, ｜ you can remember more（カンマで ひと休み）、zoology（zo-OL-o-gy → どうぶつを 学ぶ）、200 meters ＝ two hundred meters。
+  - あと: ふりかえり。biosphere（bio ＝ いのち → 生きものが いる 地球の ぜんぶの ところ。深海も 入るよ）、evidence（「ev」・i・dence。さいしょを つよく）、If you take notes, ｜ you can remember more（カンマで ひと休み）、zoology（zo・「ol」・o・gy → どうぶつを 学ぶ）、200 meters ＝ two hundred meters。
+- L1077 `school.testPoints[1]`
+  - まえ: ふりかえり（biosphere の bio、evidence の EV-i-dence、If you take notes, ｜ の 区切り、zoology の -ology、200 meters ＝ two hundred meters）
+  - あと: ふりかえり（biosphere の bio、evidence の evidence（「ev」・i・dence）、If you take notes, ｜ の 区切り、zoology の -ology、200 meters ＝ two hundred meters）
+- L1077 `teacher.segments[10].say`
+  - まえ: Sound review! Biosphere. Bio means life. All the places on Earth where life exists, even the deep sea! Evidence. The first part is strong. EV-i-dence.
+  - あと: Sound review! Biosphere. Bio means life. All the places on Earth where life exists, even the deep sea! Evidence. The first part is strong. Evidence.
+- L1077 `teacher.segments[10].subtitleEn`
+  - まえ: Sound review! Biosphere. Bio means life. All the places on Earth where life exists, even the deep sea! Evidence. The first part is strong. EV-i-dence.
+  - あと: Sound review! Biosphere. Bio means life. All the places on Earth where life exists, even the deep sea! Evidence. The first part is strong. Evidence.
+- L1077 `teacher.segments[11].say`
+  - まえ: If you take notes, pause here, you can remember more. Zoology, zo-OL-o-gy, the study of animals. Two hundred meters. Your turn! Evidence. Zoology. Two hundred meters.
+  - あと: If you take notes, pause here, you can remember more. Zoology,, the study of animals. Two hundred meters. Your turn! Evidence. Zoology. Two hundred meters.
+- L1077 `teacher.segments[11].subtitleEn`
+  - まえ: If you take notes, pause here, you can remember more. Zoology, zo-OL-o-gy, the study of animals. Two hundred meters. Your turn! Evidence. Zoology. Two hundred meters.
+  - あと: If you take notes, pause here, you can remember more. Zoology,, the study of animals. Two hundred meters. Your turn! Evidence. Zoology. Two hundred meters.
+- L1078 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, We need to protect the places where these animals live. Today, it's time to write our presentation scripts for the Research Festival. I say, Let's practice together first. We'll write one script about Lumi's family, the lanternfish. Then each of you will write your own. Our goal is about 120 words. Our first draft is much too long. One sentence says, Lanternfish are really, really small and they are very, very cute and I like them a lot. Lumi giggles. Thank you, but that's not a fact! So we revise. First, we make it clearer. Second, we add a fact and say where we found it. Third, we cut the extra words. Here is how our talk starts and ends. Today, I'd like to talk about lanternfish. In conclusion, they are small but very important. Say it with me. Today, I'd like to talk about lanternfish. In conclusion, they are small but very important. Great! Let's read our new script. "Today, I'd like to talk about lanternfish. They are small fish that live in the deep sea. Our guide, Lumi, is one of them! First, lanternfish have glowing spots on their bodies. They make their own light. Second, they travel every day. According to a book at the Coral Library, many lanternfish swim up toward the surface at night to eat. Later, they go back down into the dark water. Finally, there are huge numbers of lanternfish in the ocean. Because there are so many of them, they are an important part of life in the sea. Scientists are still finding out more about them. In conclusion, they are small but very important. Thank you very much." Where did we find the fact about swimming up at night? In a book at the Coral Library. How long is our new script? About 120 words. Now, phonics. Let's review. A biography is a book about someone's life. Presentation has a strong beat just before the ending, pres-en-TA-tion. First, pause, it tells us where lanternfish live. An archaeologist studies things from long ago. 13 meters is thirteen meters. Next time, we will take a goodbye tour of Deep Sea City.
+  - あと: Hello, everyone! Last time, we said, We need to protect the places where these animals live. Today, it's time to write our presentation scripts for the Research Festival. I say, Let's practice together first. We'll write one script about Lumi's family, the lanternfish. Then each of you will write your own. Our goal is about 120 words. Our first draft is much too long. One sentence says, Lanternfish are really, really small and they are very, very cute and I like them a lot. Lumi giggles. Thank you, but that's not a fact! So we revise. First, we make it clearer. Second, we add a fact and say where we found it. Third, we cut the extra words. Here is how our talk starts and ends. Today, I'd like to talk about lanternfish. In conclusion, they are small but very important. Say it with me. Today, I'd like to talk about lanternfish. In conclusion, they are small but very important. Great! Let's read our new script. "Today, I'd like to talk about lanternfish. They are small fish that live in the deep sea. Our guide, Lumi, is one of them! First, lanternfish have glowing spots on their bodies. They make their own light. Second, they travel every day. According to a book at the Coral Library, many lanternfish swim up toward the surface at night to eat. Later, they go back down into the dark water. Finally, there are huge numbers of lanternfish in the ocean. Because there are so many of them, they are an important part of life in the sea. Scientists are still finding out more about them. In conclusion, they are small but very important. Thank you very much." Where did we find the fact about swimming up at night? In a book at the Coral Library. How long is our new script? About 120 words. Now, phonics. Let's review. A biography is a book about someone's life. Presentation has a strong beat just before the ending, presentation. First, pause, it tells us where lanternfish live. An archaeologist studies things from long ago. 13 meters is thirteen meters. Next time, we will take a goodbye tour of Deep Sea City.
+- L1078 `phonics.sounds[1]`
+  - まえ: pres-en-TA-tion
+  - あと: Presentation
+- L1078 `school.testPoints[1]`
+  - まえ: ふりかえり（biography の bio、presentation の pres-en-TA-tion、First, ｜ の 区切り、archaeologist の -ologist、13 meters ＝ thirteen meters）
+  - あと: ふりかえり（biography の bio、presentation の presentation（pres・en・「ta」・tion）、First, ｜ の 区切り、archaeologist の -ologist、13 meters ＝ thirteen meters）
+- L1078 `teacher.segments[10].say`
+  - まえ: Sound review! Biography. Bio means life, and graph means write. A book about someone's life! Presentation. Clap the beat just before the ending. pres-en-TA-tion!
+  - あと: Sound review! Biography. Bio means life, and graph means write. A book about someone's life! Presentation. Clap the beat just before the ending. Presentation!
+- L1078 `teacher.segments[10].subtitleEn`
+  - まえ: Sound review! Biography. Bio means life, and graph means write. A book about someone's life! Presentation. Clap the beat just before the ending. pres-en-TA-tion!
+  - あと: Sound review! Biography. Bio means life, and graph means write. A book about someone's life! Presentation. Clap the beat just before the ending. Presentation!
+- L1078 `teacher.segments[11].say`
+  - まえ: First, pause here, it tells us where lanternfish live. Archaeologist, ar-chae-OL-o-gist, someone who studies things from long ago. Thirteen meters. Your turn! Presentation. Archaeologist. Thirteen meters.
+  - あと: First, pause here, it tells us where lanternfish live. Archaeologist,, someone who studies things from long ago. Thirteen meters. Your turn! Presentation. Archaeologist. Thirteen meters.
+- L1078 `teacher.segments[11].subtitleEn`
+  - まえ: First, pause here, it tells us where lanternfish live. Archaeologist, ar-chae-OL-o-gist, someone who studies things from long ago. Thirteen meters. Your turn! Presentation. Archaeologist. Thirteen meters.
+  - あと: First, pause here, it tells us where lanternfish live. Archaeologist,, someone who studies things from long ago. Thirteen meters. Your turn! Presentation. Archaeologist. Thirteen meters.
+- L1079 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, Today, I'd like to talk about lanternfish. In conclusion, they are small but very important. Tomorrow is the Research Festival, and soon we will say goodbye to Deep Sea City. Today, Lumi takes us on a goodbye tour, together with Dr. Vale. We wave to the glowing fish in the aquarium hall. We visit the Research Center, where we chose our research questions. At the Coral Library, Mr. Oswin waves one slow flipper. Lumi asks, What did you learn here? Riko thinks for a moment and gives a short answer. In short, we learned how to research, summarize and present. Say it with me. In short, we learned how to research, summarize and present. Great! Let's read Lumi's goodbye card. "Dear young researchers, thank you for visiting Deep Sea City! When you arrived, you asked so many questions. Why is it dark? Why do some animals glow? Then you found out the answers. You read books, checked websites and interviewed Mr. Oswin and Dr. Vale. You learned to say where you found each fact. You made short summaries and clear notes. You gave talks, and you answered questions honestly, even when you weren't sure. You also learned how to protect the deep sea. Most of all, you learned that every good answer begins with a good question. Keep asking, and let's find out together! Your friend, Lumi" Who did the friends interview? Mr. Oswin and Dr. Vale. What begins with a good question? Every good answer. At the very back of the Great Dome, Kiko suddenly stops. There is a tall old door. It is carved with dragons, castles, rabbits and stars. Kiko pushes it gently, but it is locked. Lumi says quietly, Nobody knows where it goes. Now, phonics. Let's review. Symbiosis means two living things helping each other. Summary has a strong first part, SUM-ma-ry. In short, pause, the deep sea is dark and cold. Technology means using science to make useful tools and machines. 400 times is four hundred times. Next time, it's the big Research Festival in the Great Dome!
+  - あと: Hello, everyone! Last time, we said, Today, I'd like to talk about lanternfish. In conclusion, they are small but very important. Tomorrow is the Research Festival, and soon we will say goodbye to Deep Sea City. Today, Lumi takes us on a goodbye tour, together with Dr. Vale. We wave to the glowing fish in the aquarium hall. We visit the Research Center, where we chose our research questions. At the Coral Library, Mr. Oswin waves one slow flipper. Lumi asks, What did you learn here? Riko thinks for a moment and gives a short answer. In short, we learned how to research, summarize and present. Say it with me. In short, we learned how to research, summarize and present. Great! Let's read Lumi's goodbye card. "Dear young researchers, thank you for visiting Deep Sea City! When you arrived, you asked so many questions. Why is it dark? Why do some animals glow? Then you found out the answers. You read books, checked websites and interviewed Mr. Oswin and Dr. Vale. You learned to say where you found each fact. You made short summaries and clear notes. You gave talks, and you answered questions honestly, even when you weren't sure. You also learned how to protect the deep sea. Most of all, you learned that every good answer begins with a good question. Keep asking, and let's find out together! Your friend, Lumi" Who did the friends interview? Mr. Oswin and Dr. Vale. What begins with a good question? Every good answer. At the very back of the Great Dome, Kiko suddenly stops. There is a tall old door. It is carved with dragons, castles, rabbits and stars. Kiko pushes it gently, but it is locked. Lumi says quietly, Nobody knows where it goes. Now, phonics. Let's review. Symbiosis means two living things helping each other. Summary has a strong first part, summary. In short, pause, the deep sea is dark and cold. Technology means using science to make useful tools and machines. 400 times is four hundred times. Next time, it's the big Research Festival in the Great Dome!
+- L1079 `phonics.sounds[1]`
+  - まえ: SUM-ma-ry
+  - あと: Summary
+- L1079 `phonics.tipJa`
+  - まえ: ふりかえり。symbiosis（sym ＝ いっしょに ＋ bio → 生きもの どうしが たすけあう）、summary（SUM-ma-ry。さいしょを つよく）、In short, ｜ the deep sea is dark and cold（In short の あとで ひと休み）、technology（-ology の なかま。OL を つよく）、400 times ＝ four hundred times。
+  - あと: ふりかえり。symbiosis（sym ＝ いっしょに ＋ bio → 生きもの どうしが たすけあう）、summary（「sum」・ma・ry。さいしょを つよく）、In short, ｜ the deep sea is dark and cold（In short の あとで ひと休み）、technology（-ology の なかま。OL を つよく）、400 times ＝ four hundred times。
+- L1079 `school.testPoints[1]`
+  - まえ: ふりかえり（symbiosis の bio、summary の SUM-ma-ry、In short, ｜ の 区切り、technology の -ology、400 times ＝ four hundred times）
+  - あと: ふりかえり（symbiosis の bio、summary の summary（「sum」・ma・ry）、In short, ｜ の 区切り、technology の -ology、400 times ＝ four hundred times）
+- L1079 `teacher.segments[9].say`
+  - まえ: Review time! Symbiosis. Sym means together, bio means life. Living things helping each other. Summary. The first part is strong. SUM-ma-ry.
+  - あと: Review time! Symbiosis. Sym means together, bio means life. Living things helping each other. Summary. The first part is strong. Summary.
+- L1079 `teacher.segments[9].subtitleEn`
+  - まえ: Review time! Symbiosis. Sym means together, bio means life. Living things helping each other. Summary. The first part is strong. SUM-ma-ry.
+  - あと: Review time! Symbiosis. Sym means together, bio means life. Living things helping each other. Summary. The first part is strong. Summary.
+- L1079 `teacher.segments[9].subtitleJa`
+  - まえ: ふりかえりの じかん！ symbiosis。sym は「いっしょに」、bio は「いのち」。生きもの どうしが たすけあう こと。summary。さいしょを つよく。SUM-ma-ry。
+  - あと: ふりかえりの じかん！ symbiosis。sym は「いっしょに」、bio は「いのち」。生きもの どうしが たすけあう こと。summary。さいしょを つよく。summary（「sum」・ma・ry）。
+- L1079 `teacher.segments[9].slide.items[2]`
+  - まえ: SUM-ma-ry
+  - あと: Summary
+- L1079 `teacher.segments[10].say`
+  - まえ: In short, pause here, the deep sea is dark and cold. Technology. The strong beat is on NOL. tech-NOL-o-gy. And four hundred times. Your turn!
+  - あと: In short, pause here, the deep sea is dark and cold. Technology. The strong beat is on NOL. Technology. And four hundred times. Your turn!
+- L1079 `teacher.segments[10].subtitleEn`
+  - まえ: In short, pause here, the deep sea is dark and cold. Technology. The strong beat is on NOL. tech-NOL-o-gy. And four hundred times. Your turn!
+  - あと: In short, pause here, the deep sea is dark and cold. Technology. The strong beat is on NOL. Technology. And four hundred times. Your turn!
+- L1079 `teacher.segments[10].subtitleJa`
+  - まえ: In short の あとで ひと休み。しんかいは くらくて つめたい。technology。NOL の ところを つよく。tech-NOL-o-gy。そして 400ばい。あなたの ばん！
+  - あと: In short の あとで ひと休み。しんかいは くらくて つめたい。technology。NOL の ところを つよく。technology（tech・「nol」・o・gy）。そして 400ばい。あなたの ばん！
+- L1080 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, In short, we learned how to research, summarize and present. Today is the big day! The Great Dome is full of young researchers, scientists and sea creatures. Dr. Vale and I sit in the front row, and Mr. Oswin sits near the back in his tiny glasses. Lumi swims into the spotlight and says through the shell microphone, Welcome to the Research Festival! Let's find out! Haru talks about giant squid. Riko talks about how deep-sea fish find food. Kiko explains why some animals glow. Birimo talks about sleep, and he says honestly, Scientists are still finding out! Each speaker ends the same way. Thank you for listening. Are there any questions? Say it with me. Thank you for listening. Are there any questions? Wonderful! Let's read the festival program. "Deep Sea City Research Festival. Welcome to the Great Dome! Today, four young researchers from the land above will share what they found out. Haru asks, How big can giant squid grow? Riko asks, How do deep-sea fish find food? Kiko asks, Why do some animals glow? Birimo asks, Do deep-sea animals sleep? After each talk, there will be time for questions, so please think of a good one. Raise your hand and wait for the host. Please clap after every talk. These young researchers read books, looked at websites, asked experts and checked their sources. We are very proud of them!" Who are the four speakers? Riko, Haru, Kiko and Birimo. What should everyone do after every talk? Clap. The cheers are loud and warm. Then the sixth pearl appears, and the Lamp of Knowledge shines brightly! Behind us, the old carved door slowly opens. There is a path of glowing pages, and we can hear someone telling a story. Now, phonics. Let's review. Bioluminescent animals make their own light. Research is strong at the end, re-SEARCH. Like a flashlight, pause, some fish can make light. A volcanologist studies volcanoes. 3,800 meters is three thousand eight hundred meters. Our next adventure is in a world of stories! Goodbye, Lumi! Thank you, Deep Sea City!
+  - あと: Hello, everyone! Last time, we said, In short, we learned how to research, summarize and present. Today is the big day! The Great Dome is full of young researchers, scientists and sea creatures. Dr. Vale and I sit in the front row, and Mr. Oswin sits near the back in his tiny glasses. Lumi swims into the spotlight and says through the shell microphone, Welcome to the Research Festival! Let's find out! Haru talks about giant squid. Riko talks about how deep-sea fish find food. Kiko explains why some animals glow. Birimo talks about sleep, and he says honestly, Scientists are still finding out! Each speaker ends the same way. Thank you for listening. Are there any questions? Say it with me. Thank you for listening. Are there any questions? Wonderful! Let's read the festival program. "Deep Sea City Research Festival. Welcome to the Great Dome! Today, four young researchers from the land above will share what they found out. Haru asks, How big can giant squid grow? Riko asks, How do deep-sea fish find food? Kiko asks, Why do some animals glow? Birimo asks, Do deep-sea animals sleep? After each talk, there will be time for questions, so please think of a good one. Raise your hand and wait for the host. Please clap after every talk. These young researchers read books, looked at websites, asked experts and checked their sources. We are very proud of them!" Who are the four speakers? Riko, Haru, Kiko and Birimo. What should everyone do after every talk? Clap. The cheers are loud and warm. Then the sixth pearl appears, and the Lamp of Knowledge shines brightly! Behind us, the old carved door slowly opens. There is a path of glowing pages, and we can hear someone telling a story. Now, phonics. Let's review. Bioluminescent animals make their own light. Research is strong at the end, research. Like a flashlight, pause, some fish can make light. A volcanologist studies volcanoes. 3,800 meters is three thousand eight hundred meters. Our next adventure is in a world of stories! Goodbye, Lumi! Thank you, Deep Sea City!
+- L1080 `phonics.sounds[1]`
+  - まえ: re-SEARCH
+  - あと: Research
+- L1080 `phonics.tipJa`
+  - まえ: ワールド36 の まとめ。bioluminescent（bio ＝ いのち → 自分で 光を 出す）、research（re-SEARCH。うしろを つよく）、Like a flashlight, ｜ some fish can make light（カンマで ひと休み）、volcanologist（火山を 学ぶ 人。OL を つよく）、3,800 meters ＝ three thousand eight hundred meters。
+  - あと: ワールド36 の まとめ。bioluminescent（bio ＝ いのち → 自分で 光を 出す）、research（re・「search」。うしろを つよく）、Like a flashlight, ｜ some fish can make light（カンマで ひと休み）、volcanologist（火山を 学ぶ 人。OL を つよく）、3,800 meters ＝ three thousand eight hundred meters。
+- L1080 `school.testPoints[1]`
+  - まえ: ワールド36 の まとめ（bioluminescent の bio、research の re-SEARCH、Like a flashlight, ｜ の 区切り、volcanologist の -ologist、3,800 meters ＝ three thousand eight hundred meters）
+  - あと: ワールド36 の まとめ（bioluminescent の bio、research の research（re・「search」）、Like a flashlight, ｜ の 区切り、volcanologist の -ologist、3,800 meters ＝ three thousand eight hundred meters）
+- L1080 `teacher.segments[9].say`
+  - まえ: Grand review! Bioluminescent. Bio means life. Animals that make their own light. Research. Strong at the end. re-SEARCH.
+  - あと: Grand review! Bioluminescent. Bio means life. Animals that make their own light. Research. Strong at the end. Research.
+- L1080 `teacher.segments[9].subtitleEn`
+  - まえ: Grand review! Bioluminescent. Bio means life. Animals that make their own light. Research. Strong at the end. re-SEARCH.
+  - あと: Grand review! Bioluminescent. Bio means life. Animals that make their own light. Research. Strong at the end. Research.
+- L1080 `teacher.segments[9].subtitleJa`
+  - まえ: グランド ふりかえり！ bioluminescent。bio は「いのち」。じぶんで ひかりを だす いきもの。research。うしろを つよく。re-SEARCH。
+  - あと: グランド ふりかえり！ bioluminescent。bio は「いのち」。じぶんで ひかりを だす いきもの。research。うしろを つよく。research（re・「search」）。
+- L1080 `teacher.segments[9].slide.items[2]`
+  - まえ: re-SEARCH
+  - あと: Research
+- L1080 `teacher.segments[10].say`
+  - まえ: Like a flashlight, pause here, some fish can make light. Volcanologist. A person who studies volcanoes. vol-can-OL-o-gist. And three thousand eight hundred meters. Your turn!
+  - あと: Like a flashlight, pause here, some fish can make light. Volcanologist. A person who studies volcanoes. Volcanologist. And three thousand eight hundred meters. Your turn!
+- L1080 `teacher.segments[10].subtitleEn`
+  - まえ: Like a flashlight, pause here, some fish can make light. Volcanologist. A person who studies volcanoes. vol-can-OL-o-gist. And three thousand eight hundred meters. Your turn!
+  - あと: Like a flashlight, pause here, some fish can make light. Volcanologist. A person who studies volcanoes. Volcanologist. And three thousand eight hundred meters. Your turn!
+- L1080 `teacher.segments[10].subtitleJa`
+  - まえ: Like a flashlight の あとで ひと休み。ひかりを だせる 魚も いる。volcanologist。かざんを 学ぶ 人。OL を つよく。vol-can-OL-o-gist。そして 3,800 メートル。あなたの ばん！
+  - あと: Like a flashlight の あとで ひと休み。ひかりを だせる 魚も いる。volcanologist。かざんを 学ぶ 人。OL を つよく。volcanologist（vol・can・「ol」・o・gist）。そして 3,800 メートル。あなたの ばん！
+- L1152 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, In a debate, two teams share different opinions. Today, Orbit spins faster and faster, and words appear on the painted map: Schools should have gardens. That's our topic! Orbit says, Haru and Riko, you are the yes team. Kiko and Birimo, you are the no team. Kiko blinks. But I love gardens! Orbit smiles. That's OK. In a debate, you sometimes speak for a side that isn't your own opinion. It helps you understand other people. Birimo salutes. I'm playing the toughest no team in history! First, the yes team needs a claim. A claim is the main idea your team wants to show is true. Haru and Riko whisper together, and then Riko stands up and says it clearly. We believe that schools should have gardens. Say it with me. We believe that schools should have gardens. Excellent! The words we believe that tell everyone this is your team's opinion, not a fact. Priya brings over a claim card from her class. Let's read the claim card. "Claim Card. Topic: Schools should have gardens. Our side: Yes. Our claim: We believe that schools should have gardens. What is a school garden? It is a small piece of land where students grow vegetables, flowers or herbs. Why does our claim matter? Many children never see how food grows. They only see food in boxes and bags at the store. A garden could change that. Tips for saying your claim: Stand up straight. Look at the judge and the other team. Speak slowly, and stress the word believe. Don't say, Everybody knows this! Just say, We believe that, and give your reasons later. Remember: a strong claim is short, clear and kind." What is a school garden? A small piece of land where students grow vegetables, flowers or herbs. Which word should you stress in the claim? Believe. Haru practices the claim three times. The first time, he speaks too fast. The second time, he looks at the floor. The third time, he looks up and speaks slowly, and everyone claps. Nadia gives him a big thumbs-up. Now, phonics. When you say your claim, stress the most important word. We beLIEVE that. We STRONGly believe. That is NOT true. Say the big part strongly, then let your voice go down at the end. Next time, the yes team will give their reasons.
+  - あと: Hello, everyone! Last time, we said, In a debate, two teams share different opinions. Today, Orbit spins faster and faster, and words appear on the painted map: Schools should have gardens. That's our topic! Orbit says, Haru and Riko, you are the yes team. Kiko and Birimo, you are the no team. Kiko blinks. But I love gardens! Orbit smiles. That's OK. In a debate, you sometimes speak for a side that isn't your own opinion. It helps you understand other people. Birimo salutes. I'm playing the toughest no team in history! First, the yes team needs a claim. A claim is the main idea your team wants to show is true. Haru and Riko whisper together, and then Riko stands up and says it clearly. We believe that schools should have gardens. Say it with me. We believe that schools should have gardens. Excellent! The words we believe that tell everyone this is your team's opinion, not a fact. Priya brings over a claim card from her class. Let's read the claim card. "Claim Card. Topic: Schools should have gardens. Our side: Yes. Our claim: We believe that schools should have gardens. What is a school garden? It is a small piece of land where students grow vegetables, flowers or herbs. Why does our claim matter? Many children never see how food grows. They only see food in boxes and bags at the store. A garden could change that. Tips for saying your claim: Stand up straight. Look at the judge and the other team. Speak slowly, and stress the word believe. Don't say, Everybody knows this! Just say, We believe that, and give your reasons later. Remember: a strong claim is short, clear and kind." What is a school garden? A small piece of land where students grow vegetables, flowers or herbs. Which word should you stress in the claim? Believe. Haru practices the claim three times. The first time, he speaks too fast. The second time, he looks at the floor. The third time, he looks up and speaks slowly, and everyone claps. Nadia gives him a big thumbs-up. Now, phonics. When you say your claim, stress the most important word. We believe that. We strongly believe. That is NOT true. Say the big part strongly, then let your voice go down at the end. Next time, the yes team will give their reasons.
+- L1152 `phonics.sounds[0]`
+  - まえ: we beLIEVE that
+  - あと: we believe that
+- L1152 `phonics.sounds[1]`
+  - まえ: we STRONGly believe
+  - あと: we strongly believe
+- L1152 `phonics.tipJa`
+  - まえ: 主張を いう ときは、いちばん だいじな ところを つよく。we beLIEVE that（～と 考えます。LIE を つよく）、we STRONGly believe（つよく そう 思う）、that is NOT true（それは ほんとうでは ない。NOT を つよく）。さいごは ↘ と さげよう。
+  - あと: 主張を いう ときは、いちばん だいじな ところを つよく。we believe（be・「lieve」） that（～と 考えます。LIE を つよく）、we strongly（「strong」・ly） believe（つよく そう 思う）、that is NOT true（それは ほんとうでは ない。NOT を つよく）。さいごは ↘ と さげよう。
+- L1152 `school.testPoints[1]`
+  - まえ: 主張の いいかた（we beLIEVE that・we STRONGly believe・that is NOT true。大文字の ところを つよく いって、さいごは ↘）
+  - あと: 主張の いいかた（we believe（be・「lieve」） that・we strongly（「strong」・ly） believe・that is NOT true。大文字や「」の ところを つよく いって、さいごは ↘）
+- L1152 `teacher.segments[8].say`
+  - まえ: Sound time! Stress the most important part. We beLIEVE that. We STRONGly believe. That is NOT true. Strong on the key word, and down at the end.
+  - あと: Sound time! Stress the most important part. We believe that. We strongly believe. That is NOT true. Strong on the key word, and down at the end.
+- L1152 `teacher.segments[8].subtitleEn`
+  - まえ: Sound time! Stress the most important part. We beLIEVE that. We STRONGly believe. That is NOT true. Strong on the key word, and down at the end.
+  - あと: Sound time! Stress the most important part. We believe that. We strongly believe. That is NOT true. Strong on the key word, and down at the end.
+- L1152 `teacher.segments[8].subtitleJa`
+  - まえ: おとの じかん！ いちばん だいじな ところを つよく。we beLIEVE that。we STRONGly believe。that is NOT true。だいじな ことばを つよく、さいごは さげて。
+  - あと: おとの じかん！ いちばん だいじな ところを つよく。we believe（be・「lieve」） that。we strongly（「strong」・ly） believe。that is NOT true。だいじな ことばを つよく、さいごは さげて。
+- L1152 `teacher.segments[8].slide.items[0]`
+  - まえ: we beLIEVE that
+  - あと: we believe that
+- L1152 `teacher.segments[8].slide.items[1]`
+  - まえ: we STRONGly believe
+  - あと: we strongly believe
+- L1152 `teacher.segments[9].say`
+  - まえ: Your turn! Chin up, calm voice. We beLIEVE that. We STRONGly believe. That is NOT true.
+  - あと: Your turn! Chin up, calm voice. We believe that. We strongly believe. That is NOT true.
+- L1152 `teacher.segments[9].subtitleEn`
+  - まえ: Your turn! Chin up, calm voice. We beLIEVE that. We STRONGly believe. That is NOT true.
+  - あと: Your turn! Chin up, calm voice. We believe that. We strongly believe. That is NOT true.
+- L1152 `teacher.segments[9].subtitleJa`
+  - まえ: あなたの ばん！ 顔を あげて、おちついた こえで。we beLIEVE that。we STRONGly believe。that is NOT true。
+  - あと: あなたの ばん！ 顔を あげて、おちついた こえで。we believe（be・「lieve」） that。we strongly（「strong」・ly） believe。that is NOT true。
+- L1153 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, We believe that schools should have gardens. Today, the yes team needs reasons. Orbit says, A claim without reasons is like a tree without roots. Haru and Riko sit at one corner of the round table with paper and pencils. Liam and Sam come over to help. What do you learn in a garden? asks Liam. Riko thinks. You learn where food comes from! Haru adds, And you get outside and move your body. That's two reasons. Orbit spins happily. Now put them in order. Start with, Our first point is. Haru stands up. Our first point is that gardens teach us about food. Say it with me. Our first point is that gardens teach us about food. Great! But a reason needs evidence, too. Evidence means facts or examples that show your reason is true. Mateo says, My uncle is a farmer. He says children who grow carrots usually want to eat them! Suddenly, Birimo wants a carrot, and everyone laughs. Let's read the yes team's reasons. "Our first point is that gardens teach us about food. In a garden, students plant seeds, water them and wait. They see how a tiny seed becomes a carrot or a tomato. For example, at Mateo's school in South America, children grow beans, and then they cook them for lunch. Many of them try new vegetables for the first time. Our second point is that gardens are good for our bodies and minds. Students dig, carry water and pull weeds, so they move a lot. Working outside in the fresh air can also help people feel calm. Let me give an example. When Riko feels nervous before a test, watering plants helps her relax. Therefore, we believe that schools should have gardens." What do the children at Mateo's school grow? Beans. What helps Riko relax? Watering plants. Orbit nods. Two clear points, and an example for each one. Wonderful! Kiko and Birimo listen very carefully and take notes. They will need them soon. Now, phonics. When you give reasons, stress the order word or the key word. Our FIRST point is. Our SECond point is. Let me give an exAMple. Say the strong part clearly and then pause, so the judge can follow you. Next time, Kiko and Birimo will answer the yes team.
+  - あと: Hello, everyone! Last time, we said, We believe that schools should have gardens. Today, the yes team needs reasons. Orbit says, A claim without reasons is like a tree without roots. Haru and Riko sit at one corner of the round table with paper and pencils. Liam and Sam come over to help. What do you learn in a garden? asks Liam. Riko thinks. You learn where food comes from! Haru adds, And you get outside and move your body. That's two reasons. Orbit spins happily. Now put them in order. Start with, Our first point is. Haru stands up. Our first point is that gardens teach us about food. Say it with me. Our first point is that gardens teach us about food. Great! But a reason needs evidence, too. Evidence means facts or examples that show your reason is true. Mateo says, My uncle is a farmer. He says children who grow carrots usually want to eat them! Suddenly, Birimo wants a carrot, and everyone laughs. Let's read the yes team's reasons. "Our first point is that gardens teach us about food. In a garden, students plant seeds, water them and wait. They see how a tiny seed becomes a carrot or a tomato. For example, at Mateo's school in South America, children grow beans, and then they cook them for lunch. Many of them try new vegetables for the first time. Our second point is that gardens are good for our bodies and minds. Students dig, carry water and pull weeds, so they move a lot. Working outside in the fresh air can also help people feel calm. Let me give an example. When Riko feels nervous before a test, watering plants helps her relax. Therefore, we believe that schools should have gardens." What do the children at Mateo's school grow? Beans. What helps Riko relax? Watering plants. Orbit nods. Two clear points, and an example for each one. Wonderful! Kiko and Birimo listen very carefully and take notes. They will need them soon. Now, phonics. When you give reasons, stress the order word or the key word. Our FIRST point is. Our second point is. Let me give an example. Say the strong part clearly and then pause, so the judge can follow you. Next time, Kiko and Birimo will answer the yes team.
+- L1153 `phonics.sounds[1]`
+  - まえ: our SECond point is
+  - あと: our second point is
+- L1153 `phonics.sounds[2]`
+  - まえ: let me give an exAMple
+  - あと: let me give an example
+- L1153 `phonics.tipJa`
+  - まえ: りゆうを いう ときは、じゅんばんの ことばを つよく。our FIRST point is（1 つめの ポイントは）、our SECond point is（2 つめの ポイントは。SEC を つよく）、let me give an exAMple（れいを あげるね。AM を つよく）。つよく いったら 少し 間を とろう。
+  - あと: りゆうを いう ときは、じゅんばんの ことばを つよく。our FIRST point is（1 つめの ポイントは）、our second（「sec」・ond） point is（2 つめの ポイントは。SEC を つよく）、let me give an example（ex・「am」・ple／れいを あげるね。AM を つよく）。つよく いったら 少し 間を とろう。
+- L1153 `school.testPoints[1]`
+  - まえ: りゆうの いいかた（our FIRST point is・our SECond point is・let me give an exAMple。じゅんばんの ことばを つよく いって 間を とる）
+  - あと: りゆうの いいかた（our FIRST point is・our second（「sec」・ond） point is・let me give an example（ex・「am」・ple）。じゅんばんの ことばを つよく いって 間を とる）
+- L1153 `teacher.segments[8].say`
+  - まえ: Sound time! Make the order word strong, then take a little pause. Our FIRST point is. Our SECond point is. Let me give an exAMple.
+  - あと: Sound time! Make the order word strong, then take a little pause. Our FIRST point is. Our second point is. Let me give an example.
+- L1153 `teacher.segments[8].subtitleEn`
+  - まえ: Sound time! Make the order word strong, then take a little pause. Our FIRST point is. Our SECond point is. Let me give an exAMple.
+  - あと: Sound time! Make the order word strong, then take a little pause. Our FIRST point is. Our second point is. Let me give an example.
+- L1153 `teacher.segments[8].subtitleJa`
+  - まえ: おとの じかん！ じゅんばんの ことばを つよく いって、少し 間を とろう。our FIRST point is。our SECond point is。let me give an exAMple。
+  - あと: おとの じかん！ じゅんばんの ことばを つよく いって、少し 間を とろう。our FIRST point is。our second（「sec」・ond） point is。let me give an example（ex・「am」・ple）。
+- L1153 `teacher.segments[8].slide.items[1]`
+  - まえ: our SECond point is
+  - あと: our second point is
+- L1153 `teacher.segments[8].slide.items[2]`
+  - まえ: let me give an exAMple
+  - あと: let me give an example
+- L1153 `teacher.segments[9].say`
+  - まえ: Your turn! Strong, then pause. Our FIRST point is. Our SECond point is. Let me give an exAMple.
+  - あと: Your turn! Strong, then pause. Our FIRST point is. Our second point is. Let me give an example.
+- L1153 `teacher.segments[9].subtitleEn`
+  - まえ: Your turn! Strong, then pause. Our FIRST point is. Our SECond point is. Let me give an exAMple.
+  - あと: Your turn! Strong, then pause. Our FIRST point is. Our second point is. Let me give an example.
+- L1153 `teacher.segments[9].subtitleJa`
+  - まえ: あなたの ばん！ つよく、それから 間。our FIRST point is。our SECond point is。let me give an exAMple。
+  - あと: あなたの ばん！ つよく、それから 間。our FIRST point is。our second（「sec」・ond） point is。let me give an example（ex・「am」・ple）。
+- L1154 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, Our first point is that gardens teach us about food. Today, it's the no team's turn. Kiko and Birimo listened carefully to the yes team. Now they must give a rebuttal. A rebuttal is an answer that shows a problem with the other team's idea. Orbit reminds everyone, Remember rule five. Disagree with ideas, not people. Kiko takes a deep breath. Gardens are lovely, but they need a lot of work. Who waters the plants every day? Who pulls the weeds? Birimo nods seriously. I'm playing a very tired gardener! He pretends to carry a heavy watering can and flops onto a cushion. Then Kiko says it clearly. We disagree because gardens take a lot of time. Say it with me. We disagree because gardens take a lot of time. Well done! Notice how Kiko starts. She doesn't say, You're wrong! She says, We disagree because, and then she gives a reason. Nadia helps the no team write their rebuttal card. Let's read it. "Rebuttal Card. The other team said that gardens teach us about food. That is a good point, and we agree that learning about food is important. However, we disagree because gardens take a lot of time. Plants need water every day, and weeds grow very fast. Teachers and students are already busy with lessons, clubs and tests. Also, what happens during the long summer vacation? Nobody is at school, so the plants might dry up. A garden needs a lot of water, too, and in some places water is precious. Instead of a big garden, students could visit a farm or grow herbs in small pots in the classroom. These ideas teach us about food, too, but they take much less time." What could happen during summer vacation? The plants might dry up. What ideas does the no team give instead of a big garden? Visiting a farm or growing herbs in small pots. Haru scratches his head. Hmm, summer vacation. That's a tough one. Riko smiles. Good point! Now we have to think harder. That's the magic of a debate. Now, phonics. When you disagree, stay calm, but say the key word strongly. We disaGREE because. We do NOT agree. The OTHer team said. Stress the big sound, then fall at the end. Next time, we'll have a real mini debate, with Orbit as our timer!
+  - あと: Hello, everyone! Last time, we said, Our first point is that gardens teach us about food. Today, it's the no team's turn. Kiko and Birimo listened carefully to the yes team. Now they must give a rebuttal. A rebuttal is an answer that shows a problem with the other team's idea. Orbit reminds everyone, Remember rule five. Disagree with ideas, not people. Kiko takes a deep breath. Gardens are lovely, but they need a lot of work. Who waters the plants every day? Who pulls the weeds? Birimo nods seriously. I'm playing a very tired gardener! He pretends to carry a heavy watering can and flops onto a cushion. Then Kiko says it clearly. We disagree because gardens take a lot of time. Say it with me. We disagree because gardens take a lot of time. Well done! Notice how Kiko starts. She doesn't say, You're wrong! She says, We disagree because, and then she gives a reason. Nadia helps the no team write their rebuttal card. Let's read it. "Rebuttal Card. The other team said that gardens teach us about food. That is a good point, and we agree that learning about food is important. However, we disagree because gardens take a lot of time. Plants need water every day, and weeds grow very fast. Teachers and students are already busy with lessons, clubs and tests. Also, what happens during the long summer vacation? Nobody is at school, so the plants might dry up. A garden needs a lot of water, too, and in some places water is precious. Instead of a big garden, students could visit a farm or grow herbs in small pots in the classroom. These ideas teach us about food, too, but they take much less time." What could happen during summer vacation? The plants might dry up. What ideas does the no team give instead of a big garden? Visiting a farm or growing herbs in small pots. Haru scratches his head. Hmm, summer vacation. That's a tough one. Riko smiles. Good point! Now we have to think harder. That's the magic of a debate. Now, phonics. When you disagree, stay calm, but say the key word strongly. We disagree because. We do NOT agree. The other team said. Stress the big sound, then fall at the end. Next time, we'll have a real mini debate, with Orbit as our timer!
+- L1154 `phonics.sounds[0]`
+  - まえ: we disaGREE because
+  - あと: we disagree because
+- L1154 `phonics.sounds[2]`
+  - まえ: the OTHer team said
+  - あと: the other team said
+- L1154 `phonics.tipJa`
+  - まえ: 反論する ときは おちついて、でも だいじな ところは つよく。we disaGREE because（はんたいです。なぜなら。GREE を つよく）、we do NOT agree（さんせい しません。NOT を つよく）、the OTHer team said（あいての チームは ～と いいました）。人では なく 意見に こたえよう。
+  - あと: 反論する ときは おちついて、でも だいじな ところは つよく。we disagree（disa・「gree」） because（はんたいです。なぜなら。GREE を つよく）、we do NOT agree（さんせい しません。NOT を つよく）、the other（「oth」・er） team said（あいての チームは ～と いいました）。人では なく 意見に こたえよう。
+- L1154 `school.testPoints[1]`
+  - まえ: 反論の いいかた（we disaGREE because・we do NOT agree・the OTHer team said。おちついて、大文字の ところを つよく）
+  - あと: 反論の いいかた（we disagree（disa・「gree」） because・we do NOT agree・the other（「oth」・er） team said。おちついて、大文字や「」の ところを つよく）
+- L1154 `teacher.segments[8].say`
+  - まえ: Sound time! Stay calm, but make the key part strong. We disaGREE because. We do NOT agree. The OTHer team said. Then let your voice fall.
+  - あと: Sound time! Stay calm, but make the key part strong. We disagree because. We do NOT agree. The other team said. Then let your voice fall.
+- L1154 `teacher.segments[8].subtitleEn`
+  - まえ: Sound time! Stay calm, but make the key part strong. We disaGREE because. We do NOT agree. The OTHer team said. Then let your voice fall.
+  - あと: Sound time! Stay calm, but make the key part strong. We disagree because. We do NOT agree. The other team said. Then let your voice fall.
+- L1154 `teacher.segments[8].subtitleJa`
+  - まえ: おとの じかん！ おちついて、でも だいじな ところは つよく。we disaGREE because。we do NOT agree。the OTHer team said。そして こえを さげよう。
+  - あと: おとの じかん！ おちついて、でも だいじな ところは つよく。we disagree（disa・「gree」） because。we do NOT agree。the other（「oth」・er） team said。そして こえを さげよう。
+- L1154 `teacher.segments[8].slide.items[0]`
+  - まえ: we disaGREE because
+  - あと: we disagree because
+- L1154 `teacher.segments[8].slide.items[2]`
+  - まえ: the OTHer team said
+  - あと: the other team said
+- L1154 `teacher.segments[9].say`
+  - まえ: Your turn! Calm face, strong word. We disaGREE because. We do NOT agree. The OTHer team said.
+  - あと: Your turn! Calm face, strong word. We disagree because. We do NOT agree. The other team said.
+- L1154 `teacher.segments[9].subtitleEn`
+  - まえ: Your turn! Calm face, strong word. We disaGREE because. We do NOT agree. The OTHer team said.
+  - あと: Your turn! Calm face, strong word. We disagree because. We do NOT agree. The other team said.
+- L1154 `teacher.segments[9].subtitleJa`
+  - まえ: あなたの ばん！ おちついた 顔で、ことばは つよく。we disaGREE because。we do NOT agree。the OTHer team said。
+  - あと: あなたの ばん！ おちついた 顔で、ことばは つよく。we disagree（disa・「gree」） because。we do NOT agree。the other（「oth」・er） team said。
+- L1155 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, We disagree because gardens take a lot of time. Today is the big day: our first mini debate! All six children and their teachers sit around the round table to watch. Orbit floats in the middle with a little clock on his front. I am the timer today! Each speaker has one minute. Birimo bows to the audience. I'm playing a famous debate star! Orbit chuckles and spins once. Let's begin! Riko goes first and gives the claim. Beep! The minute is up. Orbit says, Thank you. Now, the other team, please. Say it with me. Thank you. Now, the other team, please. Perfect! A good chair always thanks the speaker and gives the next team a turn. Let's read the debate script. "Orbit: Welcome to our mini debate! The topic is, Schools should have gardens. Yes team, please begin. Riko: We believe that schools should have gardens. Our first point is that gardens teach us about food. Orbit: Thank you. Now, the other team, please. Kiko: We disagree because gardens take a lot of time, especially during summer vacation. Haru: That's a fair point. However, families and teachers can take turns, and we can plant vegetables that grow before summer. Birimo: The other team said families could help. But not every family has free time. Orbit: Thank you, both teams. Every voice counts! Now, let's thank each other." Who gave the yes team's claim? Riko. What did Haru say about the summer? Families and teachers can take turns, and they can plant vegetables that grow before summer. Then all four friends stand up and shake hands. Orbit asks for a show of hands, just for fun. Amina, Sam and Liam vote yes. Priya, Nadia and Mateo vote no. It's a tie! Everyone laughs. Orbit says, Both sides had good points, and both teams were kind. That is the real win! Suddenly, the third lantern by the table begins to shine. The Lantern of Debate lights up! Now three lanterns shine together. Now, phonics. Let's review. We beLIEVE that: stress believe. We disaGREE because: stress agree. Half means one of two equal parts, and we write it as one over two. Pollution comes from pollute: drop the e and add i, o, n. Next time, we'll put our heads together and look for solutions.
+  - あと: Hello, everyone! Last time, we said, We disagree because gardens take a lot of time. Today is the big day: our first mini debate! All six children and their teachers sit around the round table to watch. Orbit floats in the middle with a little clock on his front. I am the timer today! Each speaker has one minute. Birimo bows to the audience. I'm playing a famous debate star! Orbit chuckles and spins once. Let's begin! Riko goes first and gives the claim. Beep! The minute is up. Orbit says, Thank you. Now, the other team, please. Say it with me. Thank you. Now, the other team, please. Perfect! A good chair always thanks the speaker and gives the next team a turn. Let's read the debate script. "Orbit: Welcome to our mini debate! The topic is, Schools should have gardens. Yes team, please begin. Riko: We believe that schools should have gardens. Our first point is that gardens teach us about food. Orbit: Thank you. Now, the other team, please. Kiko: We disagree because gardens take a lot of time, especially during summer vacation. Haru: That's a fair point. However, families and teachers can take turns, and we can plant vegetables that grow before summer. Birimo: The other team said families could help. But not every family has free time. Orbit: Thank you, both teams. Every voice counts! Now, let's thank each other." Who gave the yes team's claim? Riko. What did Haru say about the summer? Families and teachers can take turns, and they can plant vegetables that grow before summer. Then all four friends stand up and shake hands. Orbit asks for a show of hands, just for fun. Amina, Sam and Liam vote yes. Priya, Nadia and Mateo vote no. It's a tie! Everyone laughs. Orbit says, Both sides had good points, and both teams were kind. That is the real win! Suddenly, the third lantern by the table begins to shine. The Lantern of Debate lights up! Now three lanterns shine together. Now, phonics. Let's review. We believe that: stress believe. We disagree because: stress agree. Half means one of two equal parts, and we write it as one over two. Pollution comes from pollute: drop the e and add i, o, n. Next time, we'll put our heads together and look for solutions.
+- L1155 `phonics.sounds[0]`
+  - まえ: we beLIEVE that
+  - あと: we believe that
+- L1155 `phonics.sounds[1]`
+  - まえ: we disaGREE because
+  - あと: we disagree because
+- L1155 `phonics.tipJa`
+  - まえ: まとめ。we beLIEVE that（LIE を つよく）、we disaGREE because（GREE を つよく）。half は 1/2（2 つに わけた 1 つ）。pollution は pollute の e を とって ion を つける。
+  - あと: まとめ。we believe（be・「lieve」） that（LIE を つよく）、we disagree（disa・「gree」） because（GREE を つよく）。half は 1/2（2 つに わけた 1 つ）。pollution は pollute の e を とって ion を つける。
+- L1155 `school.testPoints[1]`
+  - まえ: まとめ（we beLIEVE that・we disaGREE because の つよく いう ところ、half ＝ 1/2、pollution ＝ pollute の e を とって + ion）
+  - あと: まとめ（we believe（be・「lieve」） that・we disagree（disa・「gree」） because の つよく いう ところ、half ＝ 1/2、pollution ＝ pollute の e を とって + ion）
+- L1155 `teacher.segments[8].say`
+  - まえ: Review time! We beLIEVE that, stress believe. We disaGREE because, stress agree. Half means one of two equal parts. Pollution comes from pollute. Drop the e, and add i, o, n.
+  - あと: Review time! We believe that, stress believe. We disagree because, stress agree. Half means one of two equal parts. Pollution comes from pollute. Drop the e, and add i, o, n.
+- L1155 `teacher.segments[8].subtitleEn`
+  - まえ: Review time! We beLIEVE that, stress believe. We disaGREE because, stress agree. Half means one of two equal parts. Pollution comes from pollute. Drop the e, and add i, o, n.
+  - あと: Review time! We believe that, stress believe. We disagree because, stress agree. Half means one of two equal parts. Pollution comes from pollute. Drop the e, and add i, o, n.
+- L1155 `teacher.segments[8].subtitleJa`
+  - まえ: ふくしゅうの じかん！ we beLIEVE that は believe を つよく。we disaGREE because は agree を つよく。half は 2 つに おなじく わけた うちの 1 つ。pollution は pollute から。e を とって ion を つけるよ。
+  - あと: ふくしゅうの じかん！ we believe（be・「lieve」） that は believe を つよく。we disagree（disa・「gree」） because は agree を つよく。half は 2 つに おなじく わけた うちの 1 つ。pollution は pollute から。e を とって ion を つけるよ。
+- L1155 `teacher.segments[8].slide.items[0]`
+  - まえ: we beLIEVE that
+  - あと: we believe that
+- L1155 `teacher.segments[8].slide.items[1]`
+  - まえ: we disaGREE because
+  - あと: we disagree because
+- L1155 `teacher.segments[9].say`
+  - まえ: Your turn! We beLIEVE that. We disaGREE because. Half. Pollution.
+  - あと: Your turn! We believe that. We disagree because. Half. Pollution.
+- L1155 `teacher.segments[9].subtitleEn`
+  - まえ: Your turn! We beLIEVE that. We disaGREE because. Half. Pollution.
+  - あと: Your turn! We believe that. We disagree because. Half. Pollution.
+- L1155 `teacher.segments[9].subtitleJa`
+  - まえ: あなたの ばん！ we beLIEVE that。we disaGREE because。half。pollution。
+  - あと: あなたの ばん！ we believe（be・「lieve」） that。we disagree（disa・「gree」） because。half。pollution。
+- L1156 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, Thank you. Now, the other team, please. The mini debate was fun, but today Orbit has a new challenge. We've talked about problems. Now, let's look for solutions! A solution is an idea that helps fix a problem. Orbit spins over the part of the map that says food waste. Remember, about one third of food is wasted. What can we do about it? Sam raises his hand first. In my town, there is a sharing fridge at the community center. People put extra food inside, and anyone who needs it can take some. Haru's eyes go wide. Anyone? For free? Sam nods. Yes. A bakery brings bread at the end of the day, and families bring vegetables from their gardens. Riko writes on the solution board. One solution is to share extra food. Say it with me. One solution is to share extra food. Fantastic! Kiko adds another idea. At school, we could have a sharing shelf. If you don't want your apple, you put it on the shelf, and someone else can enjoy it. Birimo raises both hands. I'm playing a hungry squirrel! I'll take all the nuts! I laugh. Then the shelf wouldn't be fair, Birimo. Let's read the notice on Sam's sharing fridge. "Welcome to the Sharing Fridge! This fridge belongs to everyone in our neighborhood. Please share extra food that is fresh and clean, such as fruit, vegetables, bread and sealed packages. Please write today's date on a sticker before you put food inside. However, please don't bring raw meat or fish, because they go bad quickly. Volunteers check the fridge every morning and every evening. Therefore, the food stays safe and the fridge stays clean. Take what you need, and leave some for others. For example, last week a bakery shared twenty loaves of bread, and every loaf found a home. Thank you for helping us waste less food!" Why shouldn't people bring raw meat or fish? Because they go bad quickly. How many loaves of bread did the bakery share? Twenty. Now, phonics. Linking words guide the listener. Stress the strong part and take a short pause after the comma. HowEVer, pause, shows a different idea. THEREfore, pause, shows a result. For exAMple, pause, gives an example. Next time, Nadia will show us how her whole town saves energy.
+  - あと: Hello, everyone! Last time, we said, Thank you. Now, the other team, please. The mini debate was fun, but today Orbit has a new challenge. We've talked about problems. Now, let's look for solutions! A solution is an idea that helps fix a problem. Orbit spins over the part of the map that says food waste. Remember, about one third of food is wasted. What can we do about it? Sam raises his hand first. In my town, there is a sharing fridge at the community center. People put extra food inside, and anyone who needs it can take some. Haru's eyes go wide. Anyone? For free? Sam nods. Yes. A bakery brings bread at the end of the day, and families bring vegetables from their gardens. Riko writes on the solution board. One solution is to share extra food. Say it with me. One solution is to share extra food. Fantastic! Kiko adds another idea. At school, we could have a sharing shelf. If you don't want your apple, you put it on the shelf, and someone else can enjoy it. Birimo raises both hands. I'm playing a hungry squirrel! I'll take all the nuts! I laugh. Then the shelf wouldn't be fair, Birimo. Let's read the notice on Sam's sharing fridge. "Welcome to the Sharing Fridge! This fridge belongs to everyone in our neighborhood. Please share extra food that is fresh and clean, such as fruit, vegetables, bread and sealed packages. Please write today's date on a sticker before you put food inside. However, please don't bring raw meat or fish, because they go bad quickly. Volunteers check the fridge every morning and every evening. Therefore, the food stays safe and the fridge stays clean. Take what you need, and leave some for others. For example, last week a bakery shared twenty loaves of bread, and every loaf found a home. Thank you for helping us waste less food!" Why shouldn't people bring raw meat or fish? Because they go bad quickly. How many loaves of bread did the bakery share? Twenty. Now, phonics. Linking words guide the listener. Stress the strong part and take a short pause after the comma. However, pause, shows a different idea. Therefore, pause, shows a result. For example, pause, gives an example. Next time, Nadia will show us how her whole town saves energy.
+- L1156 `phonics.sounds[0]`
+  - まえ: howEVer, ‖
+  - あと: However,…
+- L1156 `phonics.sounds[1]`
+  - まえ: THEREfore, ‖
+  - あと: Therefore,…
+- L1156 `phonics.sounds[2]`
+  - まえ: for exAMple, ‖
+  - あと: for example,…
+- L1156 `phonics.tipJa`
+  - まえ: つなぎの ことばは きく 人の 道あんない。howEVer, ‖（でも・しかし）、THEREfore, ‖（だから）、for exAMple, ‖（たとえば）。大文字の ところを つよく いって、コンマの あとで 少し 間を とろう。
+  - あと: つなぎの ことばは きく 人の 道あんない。however（how・「ev」・er）,…（でも・しかし）、therefore（「there」・fore）,…（だから）、for example（ex・「am」・ple）,…（たとえば）。「」の ところを つよく いって、コンマの あとで 少し 間を とろう。
+- L1156 `school.testPoints[1]`
+  - まえ: つなぎの ことば（howEVer, ‖ ＝ はんたいの こと、THEREfore, ‖ ＝ だから、for exAMple, ‖ ＝ たとえば。大文字の ところを つよく、コンマの あとで 少し 間）
+  - あと: つなぎの ことば（however（how・「ev」・er）,… ＝ はんたいの こと、therefore（「there」・fore）,… ＝ だから、for example（ex・「am」・ple）,… ＝ たとえば。「」の ところを つよく、コンマの あとで 少し 間）
+- L1156 `teacher.segments[8].say`
+  - まえ: Sound time! Linking words guide the listener. Say the capital part strongly, then pause after the comma. HowEVer, pause. THEREfore, pause. For exAMple, pause.
+  - あと: Sound time! Linking words guide the listener. Say the strong part strongly, then pause after the comma. However, pause. Therefore, pause. For example, pause.
+- L1156 `teacher.segments[8].subtitleEn`
+  - まえ: Sound time! Linking words guide the listener. Say the capital part strongly, then pause after the comma. HowEVer, pause. THEREfore, pause. For exAMple, pause.
+  - あと: Sound time! Linking words guide the listener. Say the strong part strongly, then pause after the comma. However, pause. Therefore, pause. For example, pause.
+- L1156 `teacher.segments[8].subtitleJa`
+  - まえ: おとの じかん！ つなぎの ことばは 聞く 人の 道あんない。大文字の ところを つよく いって、コンマの あとで 間を とろう。howEVer、ひと休み。THEREfore、ひと休み。for exAMple、ひと休み。
+  - あと: おとの じかん！ つなぎの ことばは 聞く 人の 道あんない。「」の ところを つよく いって、コンマの あとで 間を とろう。however（how・「ev」・er）、ひと休み。therefore（「there」・fore）、ひと休み。for example（ex・「am」・ple）、ひと休み。
+- L1156 `teacher.segments[9].say`
+  - まえ: Listen. The fridge is great. HowEVer, pause, some food goes bad. Grown-ups check it. THEREfore, pause, it stays safe. Your turn! HowEVer. THEREfore. For exAMple.
+  - あと: Listen. The fridge is great. However, pause, some food goes bad. Grown-ups check it. Therefore, pause, it stays safe. Your turn! However. Therefore. For example.
+- L1156 `teacher.segments[9].subtitleEn`
+  - まえ: Listen. The fridge is great. HowEVer, pause, some food goes bad. Grown-ups check it. THEREfore, pause, it stays safe. Your turn! HowEVer. THEREfore. For exAMple.
+  - あと: Listen. The fridge is great. However, pause, some food goes bad. Grown-ups check it. Therefore, pause, it stays safe. Your turn! However. Therefore. For example.
+- L1156 `teacher.segments[9].subtitleJa`
+  - まえ: 聞いてね。れいぞうこは すてき。howEVer、ひと休み、いたむ 食べものも ある。大人が チェック する。THEREfore、ひと休み、あんぜん。あなたの ばん！ howEVer。THEREfore。for exAMple。
+  - あと: 聞いてね。れいぞうこは すてき。however（how・「ev」・er）、ひと休み、いたむ 食べものも ある。大人が チェック する。therefore（「there」・fore）、ひと休み、あんぜん。あなたの ばん！ however（how・「ev」・er）。therefore（「there」・fore）。for example（ex・「am」・ple）。
+- L1157 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, One solution is to share extra food. Today, Nadia from Europe stands up with a photo of her town at night. In my town, we have a special evening once a month called Dark Sky Hour. For one hour, families turn off the lights they don't need. Shops turn off their big signs. Then everyone looks up at the stars. Wait, really? says Birimo. I'm playing a sleepy light bulb! Good night! He closes his eyes and pretends to snore. Nadia laughs. Saving energy is important, because making electricity can use a lot of fuel. When one family turns off one light, it saves a little energy. But imagine a whole town doing it. Orbit spins slowly. Let's imagine it together. If everyone turned off the lights, we would save energy. Say it with me. If everyone turned off the lights, we would save energy. Excellent! Notice the words turned and would. We use them to imagine something that isn't happening yet. Let's read Nadia's poster. "Dark Sky Hour in Our Town. On the first Saturday of every month, from eight to nine in the evening, we turn off the lights we don't need. Why? Making electricity can use a lot of fuel. Moreover, bright lights at night can confuse birds and insects. As a result of Dark Sky Hour, our town uses a little less energy every month. On the other hand, some people worry about safety in the dark. Therefore, the lights on busy roads and at train stations stay on. Families stay together at home or in the park, and many children see the Milky Way for the first time. Imagine this: if everyone in the world turned off one light for one hour, we would save a lot of energy together." When is Dark Sky Hour? On the first Saturday of every month, from eight to nine in the evening. Which lights stay on? The lights on busy roads and at train stations. Riko thinks for a moment and says, If everyone unplugged their chargers, we would save energy, too. Orbit spins happily. Every voice counts! Now, phonics. MoreOver adds a stronger point. As a reSULT shows what happens next. On the OTHer hand shows the other side. Pause after each comma. Next time, we'll look at small actions that children can do every day.
+  - あと: Hello, everyone! Last time, we said, One solution is to share extra food. Today, Nadia from Europe stands up with a photo of her town at night. In my town, we have a special evening once a month called Dark Sky Hour. For one hour, families turn off the lights they don't need. Shops turn off their big signs. Then everyone looks up at the stars. Wait, really? says Birimo. I'm playing a sleepy light bulb! Good night! He closes his eyes and pretends to snore. Nadia laughs. Saving energy is important, because making electricity can use a lot of fuel. When one family turns off one light, it saves a little energy. But imagine a whole town doing it. Orbit spins slowly. Let's imagine it together. If everyone turned off the lights, we would save energy. Say it with me. If everyone turned off the lights, we would save energy. Excellent! Notice the words turned and would. We use them to imagine something that isn't happening yet. Let's read Nadia's poster. "Dark Sky Hour in Our Town. On the first Saturday of every month, from eight to nine in the evening, we turn off the lights we don't need. Why? Making electricity can use a lot of fuel. Moreover, bright lights at night can confuse birds and insects. As a result of Dark Sky Hour, our town uses a little less energy every month. On the other hand, some people worry about safety in the dark. Therefore, the lights on busy roads and at train stations stay on. Families stay together at home or in the park, and many children see the Milky Way for the first time. Imagine this: if everyone in the world turned off one light for one hour, we would save a lot of energy together." When is Dark Sky Hour? On the first Saturday of every month, from eight to nine in the evening. Which lights stay on? The lights on busy roads and at train stations. Riko thinks for a moment and says, If everyone unplugged their chargers, we would save energy, too. Orbit spins happily. Every voice counts! Now, phonics. Moreover adds a stronger point. As a result shows what happens next. On the other hand shows the other side. Pause after each comma. Next time, we'll look at small actions that children can do every day.
+- L1157 `phonics.sounds[0]`
+  - まえ: moreOver, ‖
+  - あと: Moreover,…
+- L1157 `phonics.sounds[1]`
+  - まえ: as a reSULT, ‖
+  - あと: as a result,…
+- L1157 `phonics.sounds[2]`
+  - まえ: on the OTHer hand, ‖
+  - あと: on the other hand,…
+- L1157 `phonics.tipJa`
+  - まえ: つなぎの ことばを つよく いって 間を とろう。moreOver, ‖（そのうえ。もっと つよい 点を たす）、as a reSULT, ‖（その けっか）、on the OTHer hand, ‖（その いっぽうで。べつの 見かた）。
+  - あと: つなぎの ことばを つよく いって 間を とろう。moreover（more・「over」）,…（そのうえ。もっと つよい 点を たす）、as a result（re・「sult」）,…（その けっか）、on the other（「oth」・er） hand,…（その いっぽうで。べつの 見かた）。
+- L1157 `school.testPoints[1]`
+  - まえ: つなぎの ことば（moreOver, ‖ ＝ そのうえ、as a reSULT, ‖ ＝ その けっか、on the OTHer hand, ‖ ＝ その いっぽうで。つよく いって 間を とる）
+  - あと: つなぎの ことば（moreover（more・「over」）,… ＝ そのうえ、as a result（re・「sult」）,… ＝ その けっか、on the other（「oth」・er） hand,… ＝ その いっぽうで。つよく いって 間を とる）
+- L1157 `teacher.segments[8].say`
+  - まえ: Sound time! Strong part, then pause. moreOver, pause, adds a stronger point. As a reSULT, pause, shows what happens. On the OTHer hand, pause, shows the other side.
+  - あと: Sound time! Strong part, then pause. Moreover, pause, adds a stronger point. As a result, pause, shows what happens. On the other hand, pause, shows the other side.
+- L1157 `teacher.segments[8].subtitleEn`
+  - まえ: Sound time! Strong part, then pause. moreOver, pause, adds a stronger point. As a reSULT, pause, shows what happens. On the OTHer hand, pause, shows the other side.
+  - あと: Sound time! Strong part, then pause. Moreover, pause, adds a stronger point. As a result, pause, shows what happens. On the other hand, pause, shows the other side.
+- L1157 `teacher.segments[8].subtitleJa`
+  - まえ: おとの じかん！ 大文字の ところを つよく、それから 間。moreOver、ひと休み、もっと つよい 点を たす。as a reSULT、ひと休み、どう なったか。on the OTHer hand、ひと休み、べつの 見かた。
+  - あと: おとの じかん！ 「」の ところを つよく、それから 間。moreover（more・「over」）、ひと休み、もっと つよい 点を たす。as a result（re・「sult」）、ひと休み、どう なったか。on the other（「oth」・er） hand、ひと休み、べつの 見かた。
+- L1157 `teacher.segments[8].slide.items[0]`
+  - まえ: moreOver, ‖
+  - あと: Moreover,…
+- L1157 `teacher.segments[8].slide.items[1]`
+  - まえ: as a reSULT, ‖
+  - あと: as a result,…
+- L1157 `teacher.segments[8].slide.items[2]`
+  - まえ: on the OTHer hand, ‖
+  - あと: on the other hand,…
+- L1157 `teacher.segments[9].say`
+  - まえ: Your turn! Strong, then pause. moreOver, pause. As a reSULT, pause. On the OTHer hand, pause.
+  - あと: Your turn! Strong, then pause. Moreover, pause. As a result, pause. On the other hand, pause.
+- L1157 `teacher.segments[9].subtitleEn`
+  - まえ: Your turn! Strong, then pause. moreOver, pause. As a reSULT, pause. On the OTHer hand, pause.
+  - あと: Your turn! Strong, then pause. Moreover, pause. As a result, pause. On the other hand, pause.
+- L1157 `teacher.segments[9].subtitleJa`
+  - まえ: あなたの ばん！ つよく、それから 間。moreOver、ひと休み。as a reSULT、ひと休み。on the OTHer hand、ひと休み。
+  - あと: あなたの ばん！ つよく、それから 間。moreover（more・「over」）、ひと休み。as a result（re・「sult」）、ひと休み。on the other（「oth」・er） hand、ひと休み。
+- L1158 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, If everyone turned off the lights, we would save energy. Today, Kiko is a little quiet. She looks at the big map with all its pins. There are so many problems in the world, she says softly. Food, water, energy... I'm just a kid. What can I do? I sit down next to her. Kiko, that's a very normal feeling. Here's something important for everyone. You don't have to fix the whole world. Small actions count. And if world news ever makes you feel worried, talk to a grown-up you trust, like a family member or a teacher. Kiko nods and smiles a little. Orbit floats down and spins gently. Think of raindrops. One raindrop is tiny, but many raindrops make a river. Small actions can make a big difference. Say it with me. Small actions can make a big difference. Beautiful! Liam shows everyone a chart from his class. Let's read Liam's chart. "Our Small Actions Chart. Here are six things kids can do every day. One: Bring your own water bottle. In addition, you can fill it at home or at school. Two: Turn off the tap while you brush your teeth. Three: Take only the food you can eat, and eat what you take. Four: Use both sides of the paper. Instead of throwing it away, use scrap paper for drawing. Five: Turn off the lights when you leave a room. Six: Ask a grown-up to help you sort your trash. In our class, twenty children did these things for one month. Each action was small, but together they added up. In conclusion, you don't need to be a superhero. You just need to start." How many children did the actions? Twenty. What can you do while you brush your teeth? Turn off the tap. Birimo puts a towel on his back like a cape. I'm playing Captain Tap! Drip, drip, no more drips! Everyone laughs, even Kiko. Then Kiko picks one action for herself. I'll use scrap paper for my drawings. Now, phonics. In adDItion adds one more idea. InSTEAD means in place of that. In conCLUsion ends your talk. Stress the strong part and pause after the comma. Next time, we'll put everyone's ideas together.
+  - あと: Hello, everyone! Last time, we said, If everyone turned off the lights, we would save energy. Today, Kiko is a little quiet. She looks at the big map with all its pins. There are so many problems in the world, she says softly. Food, water, energy... I'm just a kid. What can I do? I sit down next to her. Kiko, that's a very normal feeling. Here's something important for everyone. You don't have to fix the whole world. Small actions count. And if world news ever makes you feel worried, talk to a grown-up you trust, like a family member or a teacher. Kiko nods and smiles a little. Orbit floats down and spins gently. Think of raindrops. One raindrop is tiny, but many raindrops make a river. Small actions can make a big difference. Say it with me. Small actions can make a big difference. Beautiful! Liam shows everyone a chart from his class. Let's read Liam's chart. "Our Small Actions Chart. Here are six things kids can do every day. One: Bring your own water bottle. In addition, you can fill it at home or at school. Two: Turn off the tap while you brush your teeth. Three: Take only the food you can eat, and eat what you take. Four: Use both sides of the paper. Instead of throwing it away, use scrap paper for drawing. Five: Turn off the lights when you leave a room. Six: Ask a grown-up to help you sort your trash. In our class, twenty children did these things for one month. Each action was small, but together they added up. In conclusion, you don't need to be a superhero. You just need to start." How many children did the actions? Twenty. What can you do while you brush your teeth? Turn off the tap. Birimo puts a towel on his back like a cape. I'm playing Captain Tap! Drip, drip, no more drips! Everyone laughs, even Kiko. Then Kiko picks one action for herself. I'll use scrap paper for my drawings. Now, phonics. In addition adds one more idea. Instead means in place of that. In conclusion ends your talk. Stress the strong part and pause after the comma. Next time, we'll put everyone's ideas together.
+- L1158 `phonics.sounds[0]`
+  - まえ: in adDItion, ‖
+  - あと: in addition,…
+- L1158 `phonics.sounds[1]`
+  - まえ: inSTEAD, ‖
+  - あと: Instead,…
+- L1158 `phonics.sounds[2]`
+  - まえ: in conCLUsion, ‖
+  - あと: in conclusion,…
+- L1158 `phonics.tipJa`
+  - まえ: つなぎの ことばを つよく いって 間を とろう。in adDItion, ‖（それに・さらに）、inSTEAD, ‖（そのかわりに）、in conCLUsion, ‖（まとめると。さいごに つかう）。
+  - あと: つなぎの ことばを つよく いって 間を とろう。in addition（ad・「di」・tion）,…（それに・さらに）、instead（in・「stead」）,…（そのかわりに）、in conclusion（con・「clu」・sion）,…（まとめると。さいごに つかう）。
+- L1158 `school.testPoints[1]`
+  - まえ: つなぎの ことば（in adDItion, ‖ ＝ それに、inSTEAD, ‖ ＝ そのかわりに、in conCLUsion, ‖ ＝ まとめると。つよく いって 間を とる）
+  - あと: つなぎの ことば（in addition（ad・「di」・tion）,… ＝ それに、instead（in・「stead」）,… ＝ そのかわりに、in conclusion（con・「clu」・sion）,… ＝ まとめると。つよく いって 間を とる）
+- L1158 `teacher.segments[8].say`
+  - まえ: Sound time! Strong part, then pause. In adDItion, pause, adds one more idea. InSTEAD, pause, means in place of that. In conCLUsion, pause, ends your talk.
+  - あと: Sound time! Strong part, then pause. In addition, pause, adds one more idea. Instead, pause, means in place of that. In conclusion, pause, ends your talk.
+- L1158 `teacher.segments[8].subtitleEn`
+  - まえ: Sound time! Strong part, then pause. In adDItion, pause, adds one more idea. InSTEAD, pause, means in place of that. In conCLUsion, pause, ends your talk.
+  - あと: Sound time! Strong part, then pause. In addition, pause, adds one more idea. Instead, pause, means in place of that. In conclusion, pause, ends your talk.
+- L1158 `teacher.segments[8].subtitleJa`
+  - まえ: おとの じかん！ つよい ところ、それから 間。in adDItion、ひと休み、もう 1 つ たす。inSTEAD、ひと休み、その かわりに。in conCLUsion、ひと休み、話の さいご。
+  - あと: おとの じかん！ つよい ところ、それから 間。in addition（ad・「di」・tion）、ひと休み、もう 1 つ たす。instead（in・「stead」）、ひと休み、その かわりに。in conclusion（con・「clu」・sion）、ひと休み、話の さいご。
+- L1158 `teacher.segments[8].slide.items[0]`
+  - まえ: in adDItion, ‖
+  - あと: in addition,…
+- L1158 `teacher.segments[8].slide.items[1]`
+  - まえ: inSTEAD, ‖
+  - あと: Instead,…
+- L1158 `teacher.segments[8].slide.items[2]`
+  - まえ: in conCLUsion, ‖
+  - あと: in conclusion,…
+- L1158 `teacher.segments[9].say`
+  - まえ: Your turn! In adDItion, pause. InSTEAD, pause. In conCLUsion, pause.
+  - あと: Your turn! In addition, pause. Instead, pause. In conclusion, pause.
+- L1158 `teacher.segments[9].subtitleEn`
+  - まえ: Your turn! In adDItion, pause. InSTEAD, pause. In conCLUsion, pause.
+  - あと: Your turn! In addition, pause. Instead, pause. In conclusion, pause.
+- L1158 `teacher.segments[9].subtitleJa`
+  - まえ: あなたの ばん！ in adDItion、ひと休み。inSTEAD、ひと休み。in conCLUsion、ひと休み。
+  - あと: あなたの ばん！ in addition（ad・「di」・tion）、ひと休み。instead（in・「stead」）、ひと休み。in conclusion（con・「clu」・sion）、ひと休み。
+- L1159 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, Small actions can make a big difference. Today, the round table is covered with sticky notes. Everyone has an idea, and many of them are really good. Sam still loves his sharing fridge. Haru wants to make a poster. Kiko wants to write a song. And Birimo wants to build a giant robot that eats leftovers. A robot? asks Riko. Birimo grins. I'm playing a famous inventor! But soon there is a problem. Everyone wants their own idea to be chosen. Sam says, The fridge is the most important part! Haru says, But people won't even know about it without a poster! Orbit spins between them. Wait, wait. Why choose only one? Your ideas can help each other. Riko claps her hands. Let's combine our ideas. Say it with me. Let's combine our ideas. Super! Combine means put two or more things together to make something better. Priya draws a big circle on a sheet of paper and writes the three ideas inside it. Let's read the idea board. "Our Idea Board. Idea one, from Sam: a sharing fridge where people leave extra food. Idea two, from Haru: a colorful poster that tells people where the fridge is and what to bring. Idea three, from Kiko: a short, catchy song about not wasting food. First of all, the fridge is the heart of our plan, because it really saves food. Next, the poster helps people find the fridge. Finally, the song helps everyone remember the rules. Each idea is stronger with the others. Because of this, we will use all three ideas together. Teamwork tip: listen to every idea before you choose. Every voice counts!" Whose idea is the poster? Haru's. Why do they need the song? It helps everyone remember the rules. Sam and Haru look at each other. Sorry I got so excited, says Sam. Me too, says Haru, and they shake hands. And Birimo's robot? It will be drawn on the poster, waving hello. Now, phonics. FIRST of all starts your first point. FInally starts your last point. Because of THIS connects a reason and a result. Say them strongly and pause after the comma. Next time, we'll turn our ideas into a real action plan.
+  - あと: Hello, everyone! Last time, we said, Small actions can make a big difference. Today, the round table is covered with sticky notes. Everyone has an idea, and many of them are really good. Sam still loves his sharing fridge. Haru wants to make a poster. Kiko wants to write a song. And Birimo wants to build a giant robot that eats leftovers. A robot? asks Riko. Birimo grins. I'm playing a famous inventor! But soon there is a problem. Everyone wants their own idea to be chosen. Sam says, The fridge is the most important part! Haru says, But people won't even know about it without a poster! Orbit spins between them. Wait, wait. Why choose only one? Your ideas can help each other. Riko claps her hands. Let's combine our ideas. Say it with me. Let's combine our ideas. Super! Combine means put two or more things together to make something better. Priya draws a big circle on a sheet of paper and writes the three ideas inside it. Let's read the idea board. "Our Idea Board. Idea one, from Sam: a sharing fridge where people leave extra food. Idea two, from Haru: a colorful poster that tells people where the fridge is and what to bring. Idea three, from Kiko: a short, catchy song about not wasting food. First of all, the fridge is the heart of our plan, because it really saves food. Next, the poster helps people find the fridge. Finally, the song helps everyone remember the rules. Each idea is stronger with the others. Because of this, we will use all three ideas together. Teamwork tip: listen to every idea before you choose. Every voice counts!" Whose idea is the poster? Haru's. Why do they need the song? It helps everyone remember the rules. Sam and Haru look at each other. Sorry I got so excited, says Sam. Me too, says Haru, and they shake hands. And Birimo's robot? It will be drawn on the poster, waving hello. Now, phonics. FIRST of all starts your first point. Finally starts your last point. Because of THIS connects a reason and a result. Say them strongly and pause after the comma. Next time, we'll turn our ideas into a real action plan.
+- L1159 `phonics.sounds[0]`
+  - まえ: FIRST of all, ‖
+  - あと: FIRST of all,…
+- L1159 `phonics.sounds[1]`
+  - まえ: FInally, ‖
+  - あと: Finally,…
+- L1159 `phonics.sounds[2]`
+  - まえ: because of THIS, ‖
+  - あと: because of THIS,…
+- L1159 `phonics.tipJa`
+  - まえ: じゅんばんや りゆうを しめす つなぎの ことば。FIRST of all, ‖（まず はじめに）、FInally, ‖（さいごに）、because of THIS, ‖（この ために・だから）。大文字の ところを つよく いって、コンマの あとで 間を とろう。
+  - あと: じゅんばんや りゆうを しめす つなぎの ことば。FIRST of all,…（まず はじめに）、finally（「fi」・nally）,…（さいごに）、because of THIS,…（この ために・だから）。大文字や「」の ところを つよく いって、コンマの あとで 間を とろう。
+- L1159 `school.testPoints[1]`
+  - まえ: つなぎの ことば（FIRST of all, ‖ ＝ まず はじめに、FInally, ‖ ＝ さいごに、because of THIS, ‖ ＝ この ために。つよく いって 間を とる）
+  - あと: つなぎの ことば（FIRST of all,… ＝ まず はじめに、finally（「fi」・nally）,… ＝ さいごに、because of THIS,… ＝ この ために。つよく いって 間を とる）
+- L1159 `teacher.segments[8].say`
+  - まえ: Sound time! These linking words show order and reasons. Strong part, then pause. FIRST of all, pause. FInally, pause. Because of THIS, pause.
+  - あと: Sound time! These linking words show order and reasons. Strong part, then pause. FIRST of all, pause. Finally, pause. Because of THIS, pause.
+- L1159 `teacher.segments[8].subtitleEn`
+  - まえ: Sound time! These linking words show order and reasons. Strong part, then pause. FIRST of all, pause. FInally, pause. Because of THIS, pause.
+  - あと: Sound time! These linking words show order and reasons. Strong part, then pause. FIRST of all, pause. Finally, pause. Because of THIS, pause.
+- L1159 `teacher.segments[8].subtitleJa`
+  - まえ: おとの じかん！ じゅんばんや りゆうを しめす つなぎの ことば。つよい ところ、それから 間。FIRST of all、ひと休み。FInally、ひと休み。because of THIS、ひと休み。
+  - あと: おとの じかん！ じゅんばんや りゆうを しめす つなぎの ことば。つよい ところ、それから 間。FIRST of all、ひと休み。finally（「fi」・nally）、ひと休み。because of THIS、ひと休み。
+- L1159 `teacher.segments[8].slide.items[0]`
+  - まえ: FIRST of all, ‖
+  - あと: FIRST of all,…
+- L1159 `teacher.segments[8].slide.items[1]`
+  - まえ: FInally, ‖
+  - あと: Finally,…
+- L1159 `teacher.segments[8].slide.items[2]`
+  - まえ: because of THIS, ‖
+  - あと: because of THIS,…
+- L1159 `teacher.segments[9].say`
+  - まえ: Listen. FIRST of all, pause, the fridge saves food. FInally, pause, the song helps us remember. Your turn! FIRST of all. FInally. Because of THIS.
+  - あと: Listen. FIRST of all, pause, the fridge saves food. Finally, pause, the song helps us remember. Your turn! FIRST of all. Finally. Because of THIS.
+- L1159 `teacher.segments[9].subtitleEn`
+  - まえ: Listen. FIRST of all, pause, the fridge saves food. FInally, pause, the song helps us remember. Your turn! FIRST of all. FInally. Because of THIS.
+  - あと: Listen. FIRST of all, pause, the fridge saves food. Finally, pause, the song helps us remember. Your turn! FIRST of all. Finally. Because of THIS.
+- L1159 `teacher.segments[9].subtitleJa`
+  - まえ: 聞いてね。FIRST of all、ひと休み、れいぞうこが 食べものを すくう。FInally、ひと休み、歌で おぼえられる。あなたの ばん！ FIRST of all。FInally。because of THIS。
+  - あと: 聞いてね。FIRST of all、ひと休み、れいぞうこが 食べものを すくう。finally（「fi」・nally）、ひと休み、歌で おぼえられる。あなたの ばん！ FIRST of all。finally（「fi」・nally）。because of THIS。
+- L1160 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, Let's combine our ideas. Today, the friends turn their ideas into an action plan. An action plan tells you what to do, who will do it and when. Orbit says, A good plan has steps, like stairs. You climb one step at a time. Haru, Riko, Kiko and Birimo work with Sam and Priya. They write each step on a big card. Then Riko stands in front of the round table and says, Our action plan has three steps. Say it with me. Our action plan has three steps. Wonderful! Let's read the action plan. "Our Action Plan: The Sharing Fridge Project. Our goal: to waste less food in our neighborhood. Step one: Next week, we will ask the grown-ups at the community center if we can use an old fridge. Ms. Emma will help us write a polite letter. Step two: After that, we will make posters and practice Kiko's song. However, we will only put up posters where the community center says it's OK. Step three: At the end of the month, we will open the sharing fridge with our families and teachers. Grown-ups will check the fridge every day. We hope that fifty percent of the extra bread from the bakery will go into the fridge instead of the trash. With this plan, everyone can help, step by step." Who will help write the letter? Ms. Emma. Who will check the fridge every day? Grown-ups. Amina raises her hand. What happens if nobody uses the fridge? Haru thinks. Good question. Then we'll sing Kiko's song louder! Everyone laughs, and Riko adds, And we'll ask people why, and change our plan. Amina smiles. That's a smart answer. Orbit spins so fast that he sparkles. Every voice counts! At that moment, the fourth lantern begins to shine. The Lantern of Action lights up! Now four lanterns shine around the table. Now, phonics. Let's review. HowEVer, pause, shows a different idea. THEREfore, pause, shows a result. Our FIRST point is: stress first. Fifty percent is the same as half, and there is no s on percent. Next time, we'll start preparing for the Children's World Conference, and each team will practice with a timer.
+  - あと: Hello, everyone! Last time, we said, Let's combine our ideas. Today, the friends turn their ideas into an action plan. An action plan tells you what to do, who will do it and when. Orbit says, A good plan has steps, like stairs. You climb one step at a time. Haru, Riko, Kiko and Birimo work with Sam and Priya. They write each step on a big card. Then Riko stands in front of the round table and says, Our action plan has three steps. Say it with me. Our action plan has three steps. Wonderful! Let's read the action plan. "Our Action Plan: The Sharing Fridge Project. Our goal: to waste less food in our neighborhood. Step one: Next week, we will ask the grown-ups at the community center if we can use an old fridge. Ms. Emma will help us write a polite letter. Step two: After that, we will make posters and practice Kiko's song. However, we will only put up posters where the community center says it's OK. Step three: At the end of the month, we will open the sharing fridge with our families and teachers. Grown-ups will check the fridge every day. We hope that fifty percent of the extra bread from the bakery will go into the fridge instead of the trash. With this plan, everyone can help, step by step." Who will help write the letter? Ms. Emma. Who will check the fridge every day? Grown-ups. Amina raises her hand. What happens if nobody uses the fridge? Haru thinks. Good question. Then we'll sing Kiko's song louder! Everyone laughs, and Riko adds, And we'll ask people why, and change our plan. Amina smiles. That's a smart answer. Orbit spins so fast that he sparkles. Every voice counts! At that moment, the fourth lantern begins to shine. The Lantern of Action lights up! Now four lanterns shine around the table. Now, phonics. Let's review. However, pause, shows a different idea. Therefore, pause, shows a result. Our FIRST point is: stress first. Fifty percent is the same as half, and there is no s on percent. Next time, we'll start preparing for the Children's World Conference, and each team will practice with a timer.
+- L1160 `phonics.sounds[0]`
+  - まえ: howEVer, ‖
+  - あと: However,…
+- L1160 `phonics.sounds[1]`
+  - まえ: THEREfore, ‖
+  - あと: Therefore,…
+- L1160 `phonics.tipJa`
+  - まえ: まとめ。howEVer, ‖ と THEREfore, ‖（大文字の ところを つよく、コンマの あとで 間）、our FIRST point is（FIRST を つよく）。fifty percent は 50%（percent に s は つけない）。
+  - あと: まとめ。however（how・「ev」・er）,… と therefore（「there」・fore）,…（大文字や「」の ところを つよく、コンマの あとで 間）、our FIRST point is（FIRST を つよく）。fifty percent は 50%（percent に s は つけない）。
+- L1160 `school.testPoints[1]`
+  - まえ: まとめ（howEVer, ‖・THEREfore, ‖ の 間、our FIRST point is の つよく いう ところ、fifty percent ＝ 50%。percent に s は つけない）
+  - あと: まとめ（however（how・「ev」・er）,… ・therefore（「there」・fore）,… の 間、our FIRST point is の つよく いう ところ、fifty percent ＝ 50%。percent に s は つけない）
+- L1160 `teacher.segments[8].say`
+  - まえ: Review time! HowEVer, pause. THEREfore, pause. Stress the capital part, then pause. Our FIRST point is, stress first. And fifty percent is half. No s on percent!
+  - あと: Review time! However, pause. Therefore, pause. Stress the strong part, then pause. Our FIRST point is, stress first. And fifty percent is half. No s on percent!
+- L1160 `teacher.segments[8].subtitleEn`
+  - まえ: Review time! HowEVer, pause. THEREfore, pause. Stress the capital part, then pause. Our FIRST point is, stress first. And fifty percent is half. No s on percent!
+  - あと: Review time! However, pause. Therefore, pause. Stress the strong part, then pause. Our FIRST point is, stress first. And fifty percent is half. No s on percent!
+- L1160 `teacher.segments[8].subtitleJa`
+  - まえ: ふくしゅうの じかん！ howEVer、ひと休み。THEREfore、ひと休み。大文字の ところを つよく、それから 間。our FIRST point is は first を つよく。そして fifty percent は 半分。percent に s は つけないよ！
+  - あと: ふくしゅうの じかん！ however（how・「ev」・er）、ひと休み。therefore（「there」・fore）、ひと休み。大文字や「」の ところを つよく、それから 間。our FIRST point is は first を つよく。そして fifty percent は 半分。percent に s は つけないよ！
+- L1160 `teacher.segments[8].slide.items[0]`
+  - まえ: howEVer, ‖
+  - あと: However,…
+- L1160 `teacher.segments[8].slide.items[1]`
+  - まえ: THEREfore, ‖
+  - あと: Therefore,…
+- L1160 `teacher.segments[9].say`
+  - まえ: Your turn! HowEVer. THEREfore. Our FIRST point is. Fifty percent.
+  - あと: Your turn! However. Therefore. Our FIRST point is. Fifty percent.
+- L1160 `teacher.segments[9].subtitleEn`
+  - まえ: Your turn! HowEVer. THEREfore. Our FIRST point is. Fifty percent.
+  - あと: Your turn! However. Therefore. Our FIRST point is. Fifty percent.
+- L1160 `teacher.segments[9].subtitleJa`
+  - まえ: あなたの ばん！ howEVer。THEREfore。our FIRST point is。fifty percent。
+  - あと: あなたの ばん！ however（how・「ev」・er）。therefore（「there」・fore）。our FIRST point is。fifty percent。
+- L1165 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, That's a great point. However, someone needs to look after the shelf. Thanks to the questions, our plan got better. Then the other teams presented, too. Amina's team talked about saving water, Priya's team talked about sharing books, and Liam's team talked about keeping beaches clean. Every plan was different. Then Orbit floats to the center of the round table and asks, Is there one thing we can all agree on? The delegates talk and talk. Some ideas might not work everywhere, because every place is different. But one idea makes everyone nod. Kiko stands up and says, We all agree that no food should go to waste. Say it with me. We all agree that no food should go to waste. Beautiful! I write it on a big scroll called the Round Table Promise. Let's read it. "The Round Table Promise. We, the children of the Round Table, come from many places, and we have many different ideas. We listened to each other, asked questions, and changed our plans when we heard good points. We all agree that no food should go to waste. Therefore, we promise to take only what we can eat, to share extra food kindly, and to tell our families and friends what we learned. We will probably not fix everything at once, and that's OK. Small actions, done together, can make a big difference. We will keep listening, because every voice counts. Signed, the children of every continent, with our teachers." Who signed the promise? The children of every continent, with their teachers. What do the children promise to take? Only what they can eat. One by one, we all sign the scroll. Birimo signs with a big smiley face. Suddenly, the fifth lantern starts to shine, warm and golden. The Lantern of Agreement lights up! Orbit spins so fast that he gets dizzy. Now, phonics. Let's review. Might and probably help us be careful. Some ideas might not work everywhere. On the other hand shows the other side: say OTHer strongly, and pause after the comma. Plastic is useful. On the other hand, it can harm the sea. Ecosystem is eco plus system. Next time, we'll read two articles with different views.
+  - あと: Hello, everyone! Last time, we said, That's a great point. However, someone needs to look after the shelf. Thanks to the questions, our plan got better. Then the other teams presented, too. Amina's team talked about saving water, Priya's team talked about sharing books, and Liam's team talked about keeping beaches clean. Every plan was different. Then Orbit floats to the center of the round table and asks, Is there one thing we can all agree on? The delegates talk and talk. Some ideas might not work everywhere, because every place is different. But one idea makes everyone nod. Kiko stands up and says, We all agree that no food should go to waste. Say it with me. We all agree that no food should go to waste. Beautiful! I write it on a big scroll called the Round Table Promise. Let's read it. "The Round Table Promise. We, the children of the Round Table, come from many places, and we have many different ideas. We listened to each other, asked questions, and changed our plans when we heard good points. We all agree that no food should go to waste. Therefore, we promise to take only what we can eat, to share extra food kindly, and to tell our families and friends what we learned. We will probably not fix everything at once, and that's OK. Small actions, done together, can make a big difference. We will keep listening, because every voice counts. Signed, the children of every continent, with our teachers." Who signed the promise? The children of every continent, with their teachers. What do the children promise to take? Only what they can eat. One by one, we all sign the scroll. Birimo signs with a big smiley face. Suddenly, the fifth lantern starts to shine, warm and golden. The Lantern of Agreement lights up! Orbit spins so fast that he gets dizzy. Now, phonics. Let's review. Might and probably help us be careful. Some ideas might not work everywhere. On the other hand shows the other side: say other strongly, and pause after the comma. Plastic is useful. On the other hand, it can harm the sea. Ecosystem is eco plus system. Next time, we'll read two articles with different views.
+- L1165 `phonics.sounds[2]`
+  - まえ: on the OTHer hand, ‖
+  - あと: on the other hand,…
+- L1165 `phonics.tipJa`
+  - まえ: まとめ。might（～かも しれない）、probably（たぶん）は いいきりすぎない ことば。On the other hand は OTHer を つよく いって、コンマで ひと休み（‖）。ecosystem は eco（しぜん）＋ system（しくみ）。
+  - あと: まとめ。might（～かも しれない）、probably（たぶん）は いいきりすぎない ことば。On the other hand は other（「oth」・er） を つよく いって、コンマで ひと休み。ecosystem は eco（しぜん）＋ system（しくみ）。
+- L1165 `teacher.segments[9].say`
+  - まえ: On the other hand shows the other side. Say OTHer strongly, then pause. Plastic is useful. On the OTHer hand, pause, it can harm the sea.
+  - あと: On the other hand shows the other side. Say other strongly, then pause. Plastic is useful. On the other hand, pause, it can harm the sea.
+- L1165 `teacher.segments[9].subtitleEn`
+  - まえ: On the other hand shows the other side. Say OTHer strongly, then pause. Plastic is useful. On the OTHer hand, pause, it can harm the sea.
+  - あと: On the other hand shows the other side. Say other strongly, then pause. Plastic is useful. On the other hand, pause, it can harm the sea.
+- L1165 `teacher.segments[9].subtitleJa`
+  - まえ: On the other hand は「その いっぽうで」。OTHer を つよく いって、ひと休み。プラスチックは べんり。その いっぽうで、（ひと休み）海を きずつける ことも ある。
+  - あと: On the other hand は「その いっぽうで」。other（「oth」・er） を つよく いって、ひと休み。プラスチックは べんり。その いっぽうで、（ひと休み）海を きずつける ことも ある。
+- L1166 `phonics.sounds[3]`
+  - まえ: in adDItion, ‖
+  - あと: in addition,…
+- L1166 `phonics.tipJa`
+  - まえ: まとめ。sustainable（sustain ＋ able ＝ ずっと つづけられる）、ten million（10,000,000。0 が 7 こ）、our MAIN point is（MAIN を つよく）、In addition（つけたす とき。コンマで ひと休み ‖）、seem（～みたい）。
+  - あと: まとめ。sustainable（sustain ＋ able ＝ ずっと つづけられる）、ten million（10,000,000。0 が 7 こ）、our MAIN point is（MAIN を つよく）、In addition（つけたす とき。コンマで ひと休み…）、seem（～みたい）。
+- L1166 `school.testPoints[1]`
+  - まえ: まとめ（sustainable ＝ sustain ＋ able、ten million ＝ 0 が 7 こ、our MAIN point is、In addition, ‖、seem ＝ ～みたい）
+  - あと: まとめ（sustainable ＝ sustain ＋ able、ten million ＝ 0 が 7 こ、our MAIN point is、In addition,、seem ＝ ～みたい）
+- L1166 `teacher.segments[10].say`
+  - まえ: Our MAIN point is. Make MAIN strong. In adDItion, pause, then add a new point. In addition, pause, we could see the stars again.
+  - あと: Our MAIN point is. Make MAIN strong. In addition, pause, then add a new point. In addition, pause, we could see the stars again.
+- L1166 `teacher.segments[10].subtitleEn`
+  - まえ: Our MAIN point is. Make MAIN strong. In adDItion, pause, then add a new point. In addition, pause, we could see the stars again.
+  - あと: Our MAIN point is. Make MAIN strong. In addition, pause, then add a new point. In addition, pause, we could see the stars again.
+- L1166 `teacher.segments[10].subtitleJa`
+  - まえ: Our MAIN point is。MAIN を つよく。In adDItion、ひと休み して、あたらしい 点を つけたすよ。さらに、（ひと休み）星が また 見えるかも しれない。
+  - あと: Our MAIN point is。MAIN を つよく。In addition（ad・「di」・tion）、ひと休み して、あたらしい 点を つけたすよ。さらに、（ひと休み）星が また 見えるかも しれない。
+- L1167 `phonics.sounds[2]`
+  - まえ: we STRONGly believe
+  - あと: we strongly believe
+- L1167 `phonics.sounds[3]`
+  - まえ: on the OTHer hand, ‖
+  - あと: on the other hand,…
+- L1167 `phonics.tipJa`
+  - まえ: まとめ。conservation（conserve の e を とって ＋ ation ＝ たいせつに まもる こと）、two thirds（3 分の 2。2 つ だから s）、we STRONGly believe（STRONG を つよく）、On the other hand（その いっぽうで。コンマで ひと休み ‖）、perhaps（もしかすると）。
+  - あと: まとめ。conservation（conserve の e を とって ＋ ation ＝ たいせつに まもる こと）、two thirds（3 分の 2。2 つ だから s）、we strongly（「strong」・ly） believe（STRONG を つよく）、On the other hand（その いっぽうで。コンマで ひと休み…）、perhaps（もしかすると）。
+- L1167 `school.testPoints[1]`
+  - まえ: まとめ（conservation ＝ conserve の e を とって ＋ ation、two thirds の s、we STRONGly believe、On the other hand, ‖、perhaps ＝ もしかすると）
+  - あと: まとめ（conservation ＝ conserve の e を とって ＋ ation、two thirds の s、we strongly（「strong」・ly） believe、On the other hand,、perhaps ＝ もしかすると）
+- L1167 `teacher.segments[9].say`
+  - まえ: Review time! Conservation. Conserve, drop the e, add a, t, i, o, n. Two thirds. Two of them, so add an s! We STRONGly believe. Make STRONG strong!
+  - あと: Review time! Conservation. Conserve, drop the e, add a, t, i, o, n. Two thirds. Two of them, so add an s! We strongly believe. Make STRONG strong!
+- L1167 `teacher.segments[9].subtitleEn`
+  - まえ: Review time! Conservation. Conserve, drop the e, add a, t, i, o, n. Two thirds. Two of them, so add an s! We STRONGly believe. Make STRONG strong!
+  - あと: Review time! Conservation. Conserve, drop the e, add a, t, i, o, n. Two thirds. Two of them, so add an s! We strongly believe. Make STRONG strong!
+- L1167 `teacher.segments[9].subtitleJa`
+  - まえ: ふくしゅうの じかん！ conservation は conserve の e を とって ation。two thirds は 2 つ だから s。we STRONGly believe は STRONG を つよく！
+  - あと: ふくしゅうの じかん！ conservation は conserve の e を とって ation。two thirds は 2 つ だから s。we strongly（「strong」・ly） believe は STRONG を つよく！
+- L1167 `teacher.segments[9].slide.items[2]`
+  - まえ: we STRONGly believe
+  - あと: we strongly believe
+- L1167 `teacher.segments[10].say`
+  - まえ: On the OTHer hand, pause. Perhaps means maybe. Your turn! Conservation. Two thirds. We strongly believe. On the other hand. Perhaps.
+  - あと: On the other hand, pause. Perhaps means maybe. Your turn! Conservation. Two thirds. We strongly believe. On the other hand. Perhaps.
+- L1167 `teacher.segments[10].subtitleEn`
+  - まえ: On the OTHer hand, pause. Perhaps means maybe. Your turn! Conservation. Two thirds. We strongly believe. On the other hand. Perhaps.
+  - あと: On the other hand, pause. Perhaps means maybe. Your turn! Conservation. Two thirds. We strongly believe. On the other hand. Perhaps.
+- L1167 `teacher.segments[10].subtitleJa`
+  - まえ: On the OTHer hand、（ひと休み）。perhaps は「もしかすると」。あなたの ばん！ conservation。two thirds。We strongly believe。On the other hand。perhaps。
+  - あと: On the other（「oth」・er） hand、（ひと休み）。perhaps は「もしかすると」。あなたの ばん！ conservation。two thirds。We strongly believe。On the other hand。perhaps。
+- L1168 `phonics.sounds[3]`
+  - まえ: as a reSULT, ‖
+  - あと: as a result,…
+- L1168 `phonics.tipJa`
+  - まえ: まとめ。global（globe の e を とって ＋ al ＝ せかいの）、eight billion（8,000,000,000。0 が 9 こ。billion に s は つけない）、let me explain WHY（WHY を つよく）、As a result（その けっか。コンマで ひと休み ‖）、likely（たぶん ～しそう）。
+  - あと: まとめ。global（globe の e を とって ＋ al ＝ せかいの）、eight billion（8,000,000,000。0 が 9 こ。billion に s は つけない）、let me explain WHY（WHY を つよく）、As a result（その けっか。コンマで ひと休み…）、likely（たぶん ～しそう）。
+- L1168 `school.testPoints[1]`
+  - まえ: まとめ（global ＝ globe の e を とって ＋ al、eight billion ＝ 80 おく、let me explain WHY、As a result, ‖、likely ＝ たぶん ～しそう）
+  - あと: まとめ（global ＝ globe の e を とって ＋ al、eight billion ＝ 80 おく、let me explain WHY、As a result,、likely ＝ たぶん ～しそう）
+- L1168 `teacher.segments[10].say`
+  - まえ: Let me explain WHY. Make WHY strong! As a reSULT, pause. Likely means it will probably happen. Your turn! Global. Eight billion. Let me explain why. As a result. Likely.
+  - あと: Let me explain WHY. Make WHY strong! As a result, pause. Likely means it will probably happen. Your turn! Global. Eight billion. Let me explain why. As a result. Likely.
+- L1168 `teacher.segments[10].subtitleEn`
+  - まえ: Let me explain WHY. Make WHY strong! As a reSULT, pause. Likely means it will probably happen. Your turn! Global. Eight billion. Let me explain why. As a result. Likely.
+  - あと: Let me explain WHY. Make WHY strong! As a result, pause. Likely means it will probably happen. Your turn! Global. Eight billion. Let me explain why. As a result. Likely.
+- L1168 `teacher.segments[10].subtitleJa`
+  - まえ: let me explain WHY は WHY を つよく！ As a reSULT、（ひと休み）。likely は「たぶん ～しそう」。あなたの ばん！ global。eight billion。Let me explain why。As a result。likely。
+  - あと: let me explain WHY は WHY を つよく！ As a result（re・「sult」）、（ひと休み）。likely は「たぶん ～しそう」。あなたの ばん！ global。eight billion。Let me explain why。As a result。likely。
+- L1169 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, Dear world, we children want a cleaner and kinder planet. Tomorrow is the closing ceremony, so today we take a goodbye walk around the Hall of the Round Table. We stop at our world map of challenges, which still has all our pins and cards. We remember Sam's lunch talk about food waste, Amina's new well, and Priya's library bus. We visit Mateo, whose uncle grows funny-shaped carrots, and Liam, who cleaned his beach with his class. We laugh about our garden debate, when Kiko and Birimo said gardens take a lot of time. Then we thank each of the six children. Haru says, You taught us to see things from many sides. Riko adds, We believe that every point of view matters. Say it with me. We believe that every point of view matters. Wonderful! Let's read our thank-you card. "Dear Amina, Priya, Nadia, Sam, Mateo and Liam, thank you for sharing your stories with us. Amina, your well showed us that clean water changes lives. Priya, your library bus showed us that books can travel. Nadia, you taught us to think about lights and stars. Sam, you helped us understand shops. Mateo, you made us love funny-shaped carrots. Liam, you showed us how to care for the sea. Before we came here, we usually thought there was only one right answer. Now we believe that every point of view matters. We will never forget you, and we will keep your stories in our hearts. Your friends, Haru, Riko, Kiko and Birimo." What did Priya's library bus show the friends? That books can travel. What did the friends usually think before they came? That there was only one right answer. The six children give us big smiles and warm hugs, and Orbit spins slowly, humming a happy tune. Now, phonics. Let's review. Endangered is en plus danger plus e, d: it means in danger. A quarter is one out of four. The other team said: say OTHer strongly. In conclusion starts the end of your talk, so pause after the comma. Usually means most of the time. Next time, it's the grand closing ceremony of the Children's World Conference!
+  - あと: Hello, everyone! Last time, we said, Dear world, we children want a cleaner and kinder planet. Tomorrow is the closing ceremony, so today we take a goodbye walk around the Hall of the Round Table. We stop at our world map of challenges, which still has all our pins and cards. We remember Sam's lunch talk about food waste, Amina's new well, and Priya's library bus. We visit Mateo, whose uncle grows funny-shaped carrots, and Liam, who cleaned his beach with his class. We laugh about our garden debate, when Kiko and Birimo said gardens take a lot of time. Then we thank each of the six children. Haru says, You taught us to see things from many sides. Riko adds, We believe that every point of view matters. Say it with me. We believe that every point of view matters. Wonderful! Let's read our thank-you card. "Dear Amina, Priya, Nadia, Sam, Mateo and Liam, thank you for sharing your stories with us. Amina, your well showed us that clean water changes lives. Priya, your library bus showed us that books can travel. Nadia, you taught us to think about lights and stars. Sam, you helped us understand shops. Mateo, you made us love funny-shaped carrots. Liam, you showed us how to care for the sea. Before we came here, we usually thought there was only one right answer. Now we believe that every point of view matters. We will never forget you, and we will keep your stories in our hearts. Your friends, Haru, Riko, Kiko and Birimo." What did Priya's library bus show the friends? That books can travel. What did the friends usually think before they came? That there was only one right answer. The six children give us big smiles and warm hugs, and Orbit spins slowly, humming a happy tune. Now, phonics. Let's review. Endangered is en plus danger plus e, d: it means in danger. A quarter is one out of four. The other team said: say other strongly. In conclusion starts the end of your talk, so pause after the comma. Usually means most of the time. Next time, it's the grand closing ceremony of the Children's World Conference!
+- L1169 `phonics.sounds[2]`
+  - まえ: the OTHer team said
+  - あと: the other team said
+- L1169 `phonics.sounds[3]`
+  - まえ: in conCLUsion, ‖
+  - あと: in conclusion,…
+- L1169 `phonics.tipJa`
+  - まえ: まとめ。endangered（en ＋ danger ＋ ed ＝ きけんな じょうたいの）、a quarter（1/4）、the OTHer team said（OTHer を つよく）、In conclusion（さいごに まとめると。コンマで ひと休み ‖）、usually（たいてい）。
+  - あと: まとめ。endangered（en ＋ danger ＋ ed ＝ きけんな じょうたいの）、a quarter（1/4）、the other（「oth」・er） team said（other（「oth」・er） を つよく）、In conclusion（さいごに まとめると。コンマで ひと休み…）、usually（たいてい）。
+- L1169 `school.testPoints[1]`
+  - まえ: まとめ（endangered ＝ en ＋ danger ＋ ed、a quarter ＝ 4 分の 1、the OTHer team said、In conclusion, ‖、usually ＝ たいてい）
+  - あと: まとめ（endangered ＝ en ＋ danger ＋ ed、a quarter ＝ 4 分の 1、the other（「oth」・er） team said、In conclusion,、usually ＝ たいてい）
+- L1169 `teacher.segments[9].say`
+  - まえ: Review time! Endangered. En, plus danger, plus e, d. In danger. A quarter is one out of four. The OTHer team said. Make OTHer strong!
+  - あと: Review time! Endangered. En, plus danger, plus e, d. In danger. A quarter is one out of four. The other team said. Make other strong!
+- L1169 `teacher.segments[9].subtitleEn`
+  - まえ: Review time! Endangered. En, plus danger, plus e, d. In danger. A quarter is one out of four. The OTHer team said. Make OTHer strong!
+  - あと: Review time! Endangered. En, plus danger, plus e, d. In danger. A quarter is one out of four. The other team said. Make other strong!
+- L1169 `teacher.segments[9].subtitleJa`
+  - まえ: ふくしゅうの じかん！ endangered は en たす danger たす ed。きけんな じょうたいの こと。a quarter は 4 つの うちの 1 つ。the OTHer team said は OTHer を つよく！
+  - あと: ふくしゅうの じかん！ endangered は en たす danger たす ed。きけんな じょうたいの こと。a quarter は 4 つの うちの 1 つ。the other（「oth」・er） team said は other（「oth」・er） を つよく！
+- L1169 `teacher.segments[9].slide.items[2]`
+  - まえ: the OTHer team said
+  - あと: the other team said
+- L1169 `teacher.segments[10].say`
+  - まえ: In conCLUsion, pause. Usually means most of the time. Your turn! Endangered. A quarter. The other team said. In conclusion. Usually.
+  - あと: In conclusion, pause. Usually means most of the time. Your turn! Endangered. A quarter. The other team said. In conclusion. Usually.
+- L1169 `teacher.segments[10].subtitleEn`
+  - まえ: In conCLUsion, pause. Usually means most of the time. Your turn! Endangered. A quarter. The other team said. In conclusion. Usually.
+  - あと: In conclusion, pause. Usually means most of the time. Your turn! Endangered. A quarter. The other team said. In conclusion. Usually.
+- L1169 `teacher.segments[10].subtitleJa`
+  - まえ: In conCLUsion、（ひと休み）。usually は「たいてい」。あなたの ばん！ endangered。a quarter。The other team said。In conclusion。usually。
+  - あと: In conclusion（con・「clu」・sion）、（ひと休み）。usually は「たいてい」。あなたの ばん！ endangered。a quarter。The other team said。In conclusion。usually。
+- L1170 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, We believe that every point of view matters. Today is the closing ceremony of the Children's World Conference! The hall is full of families, teachers and children. Orbit floats above the round table, and five lanterns are shining around it. Only the sixth one is still dark. Orbit asks each team to share one hope for the future. Amina hopes every town will have clean water nearby. Priya hopes every child can go to school. Sam hopes no food will go to waste. Then Orbit asks everyone to stand, hold hands, and say it together. Together, we can make the world a better place. Say it with me. Together, we can make the world a better place. Fantastic! Let's read Orbit's closing words. "Dear children of the Round Table, four weeks ago, you came here with different languages, different homes and different ideas. You learned about the world's challenges. You looked at problems from many points of view. You debated kindly, found solutions, made a plan, and reached an agreement. Finally, you wrote a message to the whole world. Let me give an example of your kindness: whenever you had different opinions, you thanked each other. Some problems could possibly take many years to solve, but you have already started. Go home, share what you learned, and keep listening to each other. Together, we can make the world a better place. Every voice counts!" What did the children do when they had different opinions? They thanked each other. What should the children do when they go home? Share what they learned and keep listening. Suddenly, the sixth lantern begins to glow. The Lantern of Hope lights up! All six lanterns shine at once, and the whole round table glows. A beam of light rises from the center of the table, up through the clouds, to one bright star high above. Orbit whispers, That star shows where every journey began. Now, phonics. Let's review. Renewable is re plus new plus able. One billion has nine zeros. Let me give an example: stress AM in exAMple. Finally starts the last point, so pause after the comma. Possibly means maybe, but less sure. Goodbye, Hall of the Round Table! I wonder what that star could be.
+  - あと: Hello, everyone! Last time, we said, We believe that every point of view matters. Today is the closing ceremony of the Children's World Conference! The hall is full of families, teachers and children. Orbit floats above the round table, and five lanterns are shining around it. Only the sixth one is still dark. Orbit asks each team to share one hope for the future. Amina hopes every town will have clean water nearby. Priya hopes every child can go to school. Sam hopes no food will go to waste. Then Orbit asks everyone to stand, hold hands, and say it together. Together, we can make the world a better place. Say it with me. Together, we can make the world a better place. Fantastic! Let's read Orbit's closing words. "Dear children of the Round Table, four weeks ago, you came here with different languages, different homes and different ideas. You learned about the world's challenges. You looked at problems from many points of view. You debated kindly, found solutions, made a plan, and reached an agreement. Finally, you wrote a message to the whole world. Let me give an example of your kindness: whenever you had different opinions, you thanked each other. Some problems could possibly take many years to solve, but you have already started. Go home, share what you learned, and keep listening to each other. Together, we can make the world a better place. Every voice counts!" What did the children do when they had different opinions? They thanked each other. What should the children do when they go home? Share what they learned and keep listening. Suddenly, the sixth lantern begins to glow. The Lantern of Hope lights up! All six lanterns shine at once, and the whole round table glows. A beam of light rises from the center of the table, up through the clouds, to one bright star high above. Orbit whispers, That star shows where every journey began. Now, phonics. Let's review. Renewable is re plus new plus able. One billion has nine zeros. Let me give an example: stress AM in example. Finally starts the last point, so pause after the comma. Possibly means maybe, but less sure. Goodbye, Hall of the Round Table! I wonder what that star could be.
+- L1170 `phonics.sounds[2]`
+  - まえ: let me give an exAMple
+  - あと: let me give an example
+- L1170 `phonics.sounds[3]`
+  - まえ: FInally, ‖
+  - あと: Finally,…
+- L1170 `phonics.tipJa`
+  - まえ: ワールド39 の まとめ。renewable（re ＋ new ＋ able ＝ また 新しく できる）、one billion（10 おく。0 が 9 こ）、let me give an exAMple（AM を つよく）、Finally（さいごに。コンマで ひと休み ‖）、possibly（もしかしたら）。
+  - あと: ワールド39 の まとめ。renewable（re ＋ new ＋ able ＝ また 新しく できる）、one billion（10 おく。0 が 9 こ）、let me give an example（ex・「am」・ple／AM を つよく）、Finally（さいごに。コンマで ひと休み…）、possibly（もしかしたら）。
+- L1170 `school.testPoints[1]`
+  - まえ: ワールド39 の まとめ（renewable ＝ re ＋ new ＋ able、one billion ＝ 0 が 9 こ、let me give an exAMple、Finally, ‖、possibly ＝ もしかしたら）
+  - あと: ワールド39 の まとめ（renewable ＝ re ＋ new ＋ able、one billion ＝ 0 が 9 こ、let me give an example（ex・「am」・ple）、Finally,、possibly ＝ もしかしたら）
+- L1170 `teacher.segments[9].say`
+  - まえ: World review! Renewable. Re, plus new, plus able. One billion. A one with nine zeros! Let me give an exAMple. Make AM strong!
+  - あと: World review! Renewable. Re, plus new, plus able. One billion. A one with nine zeros! Let me give an example. Make AM strong!
+- L1170 `teacher.segments[9].subtitleEn`
+  - まえ: World review! Renewable. Re, plus new, plus able. One billion. A one with nine zeros! Let me give an exAMple. Make AM strong!
+  - あと: World review! Renewable. Re, plus new, plus able. One billion. A one with nine zeros! Let me give an example. Make AM strong!
+- L1170 `teacher.segments[9].subtitleJa`
+  - まえ: ワールドの ふくしゅう！ renewable は re たす new たす able。one billion は 1 の あとに 0 が 9 こ！ let me give an exAMple は AM を つよく！
+  - あと: ワールドの ふくしゅう！ renewable は re たす new たす able。one billion は 1 の あとに 0 が 9 こ！ let me give an example（ex・「am」・ple） は AM を つよく！
+- L1170 `teacher.segments[9].slide.items[2]`
+  - まえ: let me give an exAMple
+  - あと: let me give an example
+- L1170 `teacher.segments[10].say`
+  - まえ: FInally, pause. That starts the last point. Possibly means maybe, but less sure. Your turn! Renewable. One billion. Let me give an example. Finally. Possibly.
+  - あと: Finally, pause. That starts the last point. Possibly means maybe, but less sure. Your turn! Renewable. One billion. Let me give an example. Finally. Possibly.
+- L1170 `teacher.segments[10].subtitleEn`
+  - まえ: FInally, pause. That starts the last point. Possibly means maybe, but less sure. Your turn! Renewable. One billion. Let me give an example. Finally. Possibly.
+  - あと: Finally, pause. That starts the last point. Possibly means maybe, but less sure. Your turn! Renewable. One billion. Let me give an example. Finally. Possibly.
+- L1170 `teacher.segments[10].subtitleJa`
+  - まえ: FInally、（ひと休み）。さいごの 点の はじまりだよ。possibly は「もしかしたら」。maybe より もっと たしかじゃ ない。あなたの ばん！ renewable。one billion。Let me give an example。Finally。possibly。
+  - あと: finally（「fi」・nally）、（ひと休み）。さいごの 点の はじまりだよ。possibly は「もしかしたら」。maybe より もっと たしかじゃ ない。あなたの ばん！ renewable。one billion。Let me give an example。Finally。possibly。
+- L1186 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, Thank you. That's the end of the test. Everyone finished the mock interview, and the third point of the star is shining brightly. Today, Celeste takes us to the Pool of Starlight again. Before, the pool showed us the past. Now Celeste says, This pool can also hold your wishes for the future. Say a wish out loud, and a little light will rise. Riko kneels by the water. She thinks for a moment and says, I hope to visit many countries someday. Say it with me. I hope to visit many countries someday. Beautiful! A tiny blue light floats up from the pool and dances above Riko's head. We use I hope to when we'd really like to do something in the future. I give everyone a star-shaped card, and we write our wishes together. Let's read our hope list. "Our Hope List. Haru: I hope to swim with dolphins someday, because they are my favorite sea animals. I also hope to see a real coral reef. Riko: I hope to visit many countries someday. I want to learn about different cultures and read stories in many languages. Kiko: I hope to play the flute on a big stage with children from other continents. Music is a language everyone understands. Birimo: I hope to taste pancakes in every country in the world. I will need a very big plate. Ms. Emma: I hope to keep learning new things with all of you, every single day." What does Haru hope to see? A real coral reef. Why does Kiko want to play music with other children? Because music is a language everyone understands. As we read each hope aloud, more lights rise from the pool. Soon, the air around us is full of tiny lights, blue and pink and gold. Celeste smiles at Birimo's light, which is shaped like a pancake. Now, phonics. In a speech, we pause after an opening phrase and stress its last important word. Six years aGO, pause. Good morning, EVeryone, pause. When I was SIX, pause. Next time, we'll imagine what we'll be like when we're twenty.
+  - あと: Hello, everyone! Last time, we said, Thank you. That's the end of the test. Everyone finished the mock interview, and the third point of the star is shining brightly. Today, Celeste takes us to the Pool of Starlight again. Before, the pool showed us the past. Now Celeste says, This pool can also hold your wishes for the future. Say a wish out loud, and a little light will rise. Riko kneels by the water. She thinks for a moment and says, I hope to visit many countries someday. Say it with me. I hope to visit many countries someday. Beautiful! A tiny blue light floats up from the pool and dances above Riko's head. We use I hope to when we'd really like to do something in the future. I give everyone a star-shaped card, and we write our wishes together. Let's read our hope list. "Our Hope List. Haru: I hope to swim with dolphins someday, because they are my favorite sea animals. I also hope to see a real coral reef. Riko: I hope to visit many countries someday. I want to learn about different cultures and read stories in many languages. Kiko: I hope to play the flute on a big stage with children from other continents. Music is a language everyone understands. Birimo: I hope to taste pancakes in every country in the world. I will need a very big plate. Ms. Emma: I hope to keep learning new things with all of you, every single day." What does Haru hope to see? A real coral reef. Why does Kiko want to play music with other children? Because music is a language everyone understands. As we read each hope aloud, more lights rise from the pool. Soon, the air around us is full of tiny lights, blue and pink and gold. Celeste smiles at Birimo's light, which is shaped like a pancake. Now, phonics. In a speech, we pause after an opening phrase and stress its last important word. Six years ago, pause. Good morning, everyone, pause. When I was SIX, pause. Next time, we'll imagine what we'll be like when we're twenty.
+- L1186 `phonics.sounds[0]`
+  - まえ: six years aGO ‖
+  - あと: six years ago…
+- L1186 `phonics.sounds[1]`
+  - まえ: good morning EVeryone ‖
+  - あと: good morning everyone…
+- L1186 `phonics.sounds[2]`
+  - まえ: when I was SIX ‖
+  - あと: when I was SIX…
+- L1186 `phonics.tipJa`
+  - まえ: スピーチの はじめの ことばの あとは ひと休み（‖）。さいごの だいじな ことばを つよく いうよ。six years aGO ‖（6 年まえ）、good morning EVeryone ‖（みなさん おはよう ございます）、when I was SIX ‖（6 さいの とき）。
+  - あと: スピーチの はじめの ことばの あとは ひと休み。さいごの だいじな ことばを つよく いうよ。six years ago…（a・「go」／6 年まえ）、good morning everyone…（「ev」・eryone／みなさん おはよう ございます）、when I was SIX…（6 さいの とき）。
+- L1186 `school.testPoints[1]`
+  - まえ: スピーチの 間（six years aGO ‖ / good morning EVeryone ‖ / when I was SIX ‖。さいごの だいじな ことばを つよく いって、ひと休み）
+  - あと: スピーチの 間（six years ago…（a・「go」） / good morning everyone…（「ev」・eryone） / when I was SIX。さいごの だいじな ことばを つよく いって、ひと休み）
+- L1186 `teacher.segments[9].say`
+  - まえ: Sound time! Speech music. Make the last important word strong, then pause. Six years aGO, pause.
+  - あと: Sound time! Speech music. Make the last important word strong, then pause. Six years ago, pause.
+- L1186 `teacher.segments[9].subtitleEn`
+  - まえ: Sound time! Speech music. Make the last important word strong, then pause. Six years aGO, pause.
+  - あと: Sound time! Speech music. Make the last important word strong, then pause. Six years ago, pause.
+- L1186 `teacher.segments[9].subtitleJa`
+  - まえ: おとの じかん！ スピーチの リズムだよ。さいごの だいじな ことばを つよく いって、ひと休み。six years aGO、ひと休み。
+  - あと: おとの じかん！ スピーチの リズムだよ。さいごの だいじな ことばを つよく いって、ひと休み。six years ago（a・「go」）、ひと休み。
+- L1186 `teacher.segments[9].slide.items[0]`
+  - まえ: six years aGO ‖
+  - あと: six years ago…
+- L1186 `teacher.segments[10].say`
+  - まえ: Good morning, EVeryone, pause. When I was SIX, pause. Strong, then stop!
+  - あと: Good morning, everyone, pause. When I was SIX, pause. Strong, then stop!
+- L1186 `teacher.segments[10].subtitleEn`
+  - まえ: Good morning, EVeryone, pause. When I was SIX, pause. Strong, then stop!
+  - あと: Good morning, everyone, pause. When I was SIX, pause. Strong, then stop!
+- L1186 `teacher.segments[10].subtitleJa`
+  - まえ: good morning EVeryone、ひと休み。when I was SIX、ひと休み。つよく いって、とまる！
+  - あと: good morning everyone（「ev」・eryone）、ひと休み。when I was SIX、ひと休み。つよく いって、とまる！
+- L1186 `teacher.segments[10].slide.items[0]`
+  - まえ: good morning EVeryone ‖
+  - あと: good morning everyone…
+- L1186 `teacher.segments[10].slide.items[1]`
+  - まえ: when I was SIX ‖
+  - あと: when I was SIX…
+- L1186 `teacher.segments[11].say`
+  - まえ: Your turn! Six years aGO. Good morning, EVeryone. When I was SIX.
+  - あと: Your turn! Six years ago. Good morning, everyone. When I was SIX.
+- L1186 `teacher.segments[11].subtitleEn`
+  - まえ: Your turn! Six years aGO. Good morning, EVeryone. When I was SIX.
+  - あと: Your turn! Six years ago. Good morning, everyone. When I was SIX.
+- L1186 `teacher.segments[11].subtitleJa`
+  - まえ: あなたの ばん！ six years aGO。good morning EVeryone。when I was SIX。
+  - あと: あなたの ばん！ six years ago（a・「go」）。good morning everyone（「ev」・eryone）。when I was SIX。
+- L1187 `phonics.sounds[0]`
+  - まえ: at FIRST ‖
+  - あと: at FIRST…
+- L1187 `phonics.sounds[1]`
+  - まえ: after a WHILE ‖
+  - あと: after a WHILE…
+- L1187 `phonics.sounds[2]`
+  - まえ: most of ALL ‖
+  - あと: most of ALL…
+- L1187 `phonics.tipJa`
+  - まえ: スピーチの つなぎの ことばの あとは ひと休み（‖）。at FIRST ‖（さいしょは）、after a WHILE ‖（しばらく すると）、most of ALL ‖（なにより）。さいごの ことばを つよく いってから 間を とろう。
+  - あと: スピーチの つなぎの ことばの あとは ひと休み。at FIRST…（さいしょは）、after a WHILE…（しばらく すると）、most of ALL…（なにより）。さいごの ことばを つよく いってから 間を とろう。
+- L1187 `school.testPoints[1]`
+  - まえ: スピーチの 間（at FIRST ‖ / after a WHILE ‖ / most of ALL ‖。さいごの だいじな ことばを つよく いって、ひと休み）
+  - あと: スピーチの 間（at FIRST… / after a WHILE… / most of ALL。さいごの だいじな ことばを つよく いって、ひと休み）
+- L1187 `teacher.segments[9].slide.items[0]`
+  - まえ: at FIRST ‖
+  - あと: at FIRST…
+- L1187 `teacher.segments[9].slide.items[1]`
+  - まえ: after a WHILE ‖
+  - あと: after a WHILE…
+- L1187 `teacher.segments[10].slide.items[0]`
+  - まえ: most of ALL ‖
+  - あと: most of ALL…
+- L1188 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, By the time I'm twenty, I'd like to speak three languages. We imagined our future selves, and Birimo looked very funny with his mustache. Today, Celeste waves her tiny arms, and the starlight forms moving pictures in the air. We see a scientist sharing a discovery with people from many countries. We see a doctor helping a traveler who is lost and worried. We see a pilot talking to the control tower, and a translator turning a story from one language into another. Celeste says, All of them use English in their careers. But English isn't only for work. It's also for friendship. Kiko watches a picture of children playing music together, and she says, I want to use English to make friends all over the world. Say it with me. I want to use English to make friends all over the world. Wonderful! After I want to use English to, we say what we want to do. Celeste shows us a glowing card. Let's read it. "Ways to Use English. You can use English to make friends all over the world. You can write to a pen pal on another continent, or chat with a new friend at a festival. You can use English to help people. Doctors, nurses and guides use it to help travelers. You can use English to learn. Many science books, websites and videos are in English. You can use English to share. Writers, musicians and scientists share their work with the world. Most of all, you can use English to understand people who are different from you. In the future, no matter what job you choose, English can open doors." Who uses English to help travelers? Doctors, nurses and guides. What can English do in the future, no matter what job you choose? It can open doors. Haru says he wants to use English to share his discoveries about the ocean. Riko wants to use English to read books from other countries, and maybe become a translator. Birimo says, I want to use English to order pancakes everywhere! I laugh. That's a real skill, too. Now, phonics. Thanks to YOU, pause. In the FUture, pause. No matter WHAT, pause. Stress the last important word, then take a short breath. Next time, we'll write letters to ourselves in ten years.
+  - あと: Hello, everyone! Last time, we said, By the time I'm twenty, I'd like to speak three languages. We imagined our future selves, and Birimo looked very funny with his mustache. Today, Celeste waves her tiny arms, and the starlight forms moving pictures in the air. We see a scientist sharing a discovery with people from many countries. We see a doctor helping a traveler who is lost and worried. We see a pilot talking to the control tower, and a translator turning a story from one language into another. Celeste says, All of them use English in their careers. But English isn't only for work. It's also for friendship. Kiko watches a picture of children playing music together, and she says, I want to use English to make friends all over the world. Say it with me. I want to use English to make friends all over the world. Wonderful! After I want to use English to, we say what we want to do. Celeste shows us a glowing card. Let's read it. "Ways to Use English. You can use English to make friends all over the world. You can write to a pen pal on another continent, or chat with a new friend at a festival. You can use English to help people. Doctors, nurses and guides use it to help travelers. You can use English to learn. Many science books, websites and videos are in English. You can use English to share. Writers, musicians and scientists share their work with the world. Most of all, you can use English to understand people who are different from you. In the future, no matter what job you choose, English can open doors." Who uses English to help travelers? Doctors, nurses and guides. What can English do in the future, no matter what job you choose? It can open doors. Haru says he wants to use English to share his discoveries about the ocean. Riko wants to use English to read books from other countries, and maybe become a translator. Birimo says, I want to use English to order pancakes everywhere! I laugh. That's a real skill, too. Now, phonics. Thanks to YOU, pause. In the future, pause. No matter WHAT, pause. Stress the last important word, then take a short breath. Next time, we'll write letters to ourselves in ten years.
+- L1188 `phonics.sounds[0]`
+  - まえ: thanks to YOU ‖
+  - あと: thanks to YOU…
+- L1188 `phonics.sounds[1]`
+  - まえ: in the FUture ‖
+  - あと: in the future…
+- L1188 `phonics.sounds[2]`
+  - まえ: no matter WHAT ‖
+  - あと: no matter WHAT…
+- L1188 `phonics.tipJa`
+  - まえ: スピーチでは まとまりの あとで ひと休み（‖）。thanks to YOU ‖（あなたの おかげで）、in the FUture ‖（みらいに）、no matter WHAT ‖（なにが あっても）。大文字の ところを つよく いおう。
+  - あと: スピーチでは まとまりの あとで ひと休み。thanks to YOU…（あなたの おかげで）、in the future…（「fu」・ture／みらいに）、no matter WHAT…（なにが あっても）。大文字や「」の ところを つよく いおう。
+- L1188 `school.testPoints[1]`
+  - まえ: スピーチの 間（thanks to YOU ‖ / in the FUture ‖ / no matter WHAT ‖。さいごの だいじな ことばを つよく いって、ひと休み）
+  - あと: スピーチの 間（thanks to YOU… / in the future…（「fu」・ture） / no matter WHAT。さいごの だいじな ことばを つよく いって、ひと休み）
+- L1188 `teacher.segments[9].say`
+  - まえ: Sound time! Stress the last important word, then take a short breath. Thanks to YOU, pause. In the FUture, pause.
+  - あと: Sound time! Stress the last important word, then take a short breath. Thanks to YOU, pause. In the future, pause.
+- L1188 `teacher.segments[9].subtitleEn`
+  - まえ: Sound time! Stress the last important word, then take a short breath. Thanks to YOU, pause. In the FUture, pause.
+  - あと: Sound time! Stress the last important word, then take a short breath. Thanks to YOU, pause. In the future, pause.
+- L1188 `teacher.segments[9].subtitleJa`
+  - まえ: おとの じかん！ さいごの だいじな ことばを つよく いって、みじかく いきつぎ。thanks to YOU、ひと休み。in the FUture、ひと休み。
+  - あと: おとの じかん！ さいごの だいじな ことばを つよく いって、みじかく いきつぎ。thanks to YOU、ひと休み。in the future（「fu」・ture）、ひと休み。
+- L1188 `teacher.segments[9].slide.items[0]`
+  - まえ: thanks to YOU ‖
+  - あと: thanks to YOU…
+- L1188 `teacher.segments[9].slide.items[1]`
+  - まえ: in the FUture ‖
+  - あと: in the future…
+- L1188 `teacher.segments[10].slide.items[0]`
+  - まえ: no matter WHAT ‖
+  - あと: no matter WHAT…
+- L1188 `teacher.segments[11].say`
+  - まえ: Your turn! Thanks to YOU. In the FUture. No matter WHAT.
+  - あと: Your turn! Thanks to YOU. In the future. No matter WHAT.
+- L1188 `teacher.segments[11].subtitleEn`
+  - まえ: Your turn! Thanks to YOU. In the FUture. No matter WHAT.
+  - あと: Your turn! Thanks to YOU. In the future. No matter WHAT.
+- L1188 `teacher.segments[11].subtitleJa`
+  - まえ: あなたの ばん！ thanks to YOU。in the FUture。no matter WHAT。
+  - あと: あなたの ばん！ thanks to YOU。in the future（「fu」・ture）。no matter WHAT。
+- L1189 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, I want to use English to make friends all over the world. We talked about pen pals, translators, scientists and even ordering pancakes. Today, Celeste gives each of us a soft, glowing envelope. She says, Write a letter to yourself in ten years. I'll keep your letters inside the star like a time capsule. In ten years, your letter will find its way back to you. Riko looks at her empty paper and smiles. She writes the first line. Dear me in ten years, I hope you still love learning. Say it with me. Dear me in ten years, I hope you still love learning. Wonderful! A letter to your future self can ask questions, remember the past and give some kind advice. Haru lets us read his letter. Let's read it together. "Dear me in ten years, I hope you still love learning. Right now, I'm on the Star of Beginnings with Riko, Kiko, Birimo and Ms. Emma. Looking back, I've come such a long way. Six years ago, I could only say hello. Now, I can give presentations and answer questions in English. Are you studying the ocean now? Have you seen a real coral reef? Do you still swim every weekend? Remember how hard past tense verbs were for me? Went, ate, saw! I made lots of mistakes, but I kept going. So if something is difficult for you now, keep going, too. Before I finish, please say hello to Riko, Kiko and Birimo for me. I hope we're still friends, and I hope we're still laughing together. Shine on! Love, me." What was hard for Haru? Past tense verbs. What does Haru want his future self to say to his friends? Hello. Kiko writes about her flute, and Birimo writes a very short letter: Dear me, are there still pancakes? Love, Birimo. We seal our envelopes, and Celeste carries them gently into the heart of the star. Now, phonics. Before I FINish, pause. Looking BACK, pause. ToGETHer, pause. Say the strong part clearly, then take a short breath before you go on. Next time, the Future Dreams Fair opens on the star!
+  - あと: Hello, everyone! Last time, we said, I want to use English to make friends all over the world. We talked about pen pals, translators, scientists and even ordering pancakes. Today, Celeste gives each of us a soft, glowing envelope. She says, Write a letter to yourself in ten years. I'll keep your letters inside the star like a time capsule. In ten years, your letter will find its way back to you. Riko looks at her empty paper and smiles. She writes the first line. Dear me in ten years, I hope you still love learning. Say it with me. Dear me in ten years, I hope you still love learning. Wonderful! A letter to your future self can ask questions, remember the past and give some kind advice. Haru lets us read his letter. Let's read it together. "Dear me in ten years, I hope you still love learning. Right now, I'm on the Star of Beginnings with Riko, Kiko, Birimo and Ms. Emma. Looking back, I've come such a long way. Six years ago, I could only say hello. Now, I can give presentations and answer questions in English. Are you studying the ocean now? Have you seen a real coral reef? Do you still swim every weekend? Remember how hard past tense verbs were for me? Went, ate, saw! I made lots of mistakes, but I kept going. So if something is difficult for you now, keep going, too. Before I finish, please say hello to Riko, Kiko and Birimo for me. I hope we're still friends, and I hope we're still laughing together. Shine on! Love, me." What was hard for Haru? Past tense verbs. What does Haru want his future self to say to his friends? Hello. Kiko writes about her flute, and Birimo writes a very short letter: Dear me, are there still pancakes? Love, Birimo. We seal our envelopes, and Celeste carries them gently into the heart of the star. Now, phonics. Before I finish, pause. Looking BACK, pause. Together, pause. Say the strong part clearly, then take a short breath before you go on. Next time, the Future Dreams Fair opens on the star!
+- L1189 `phonics.sounds[0]`
+  - まえ: before I FINish ‖
+  - あと: before I finish…
+- L1189 `phonics.sounds[1]`
+  - まえ: looking BACK ‖
+  - あと: looking BACK…
+- L1189 `phonics.sounds[2]`
+  - まえ: toGETHer ‖
+  - あと: Together…
+- L1189 `phonics.tipJa`
+  - まえ: スピーチの まとまりの あとで ひと休み（‖）。before I FINish ‖（さいごに）、looking BACK ‖（ふりかえると）、toGETHer ‖（いっしょに）。together は GETH を つよく いうよ。
+  - あと: スピーチの まとまりの あとで ひと休み。before I finish…（「fin」・ish／さいごに）、looking BACK…（ふりかえると）、together…（to・「geth」・er／いっしょに）。together は GETH を つよく いうよ。
+- L1189 `school.testPoints[1]`
+  - まえ: スピーチの 間（before I FINish ‖ / looking BACK ‖ / toGETHer ‖。さいごの だいじな ことばを つよく いって、ひと休み）
+  - あと: スピーチの 間（before I finish…（「fin」・ish） / looking BACK… / together…（to・「geth」・er）。さいごの だいじな ことばを つよく いって、ひと休み）
+- L1189 `teacher.segments[9].say`
+  - まえ: Sound time! Say the strong part, then pause. Before I FINish, pause. Looking BACK, pause.
+  - あと: Sound time! Say the strong part, then pause. Before I finish, pause. Looking BACK, pause.
+- L1189 `teacher.segments[9].subtitleEn`
+  - まえ: Sound time! Say the strong part, then pause. Before I FINish, pause. Looking BACK, pause.
+  - あと: Sound time! Say the strong part, then pause. Before I finish, pause. Looking BACK, pause.
+- L1189 `teacher.segments[9].subtitleJa`
+  - まえ: おとの じかん！ つよい ところを いって、ひと休み。before I FINish、ひと休み。looking BACK、ひと休み。
+  - あと: おとの じかん！ つよい ところを いって、ひと休み。before I finish（「fin」・ish）、ひと休み。looking BACK、ひと休み。
+- L1189 `teacher.segments[9].slide.items[0]`
+  - まえ: before I FINish ‖
+  - あと: before I finish…
+- L1189 `teacher.segments[9].slide.items[1]`
+  - まえ: looking BACK ‖
+  - あと: looking BACK…
+- L1189 `teacher.segments[10].say`
+  - まえ: ToGETHer, pause. In together, the middle part is strong. ToGETHer!
+  - あと: Together, pause. In together, the middle part is strong. Together!
+- L1189 `teacher.segments[10].subtitleEn`
+  - まえ: ToGETHer, pause. In together, the middle part is strong. ToGETHer!
+  - あと: Together, pause. In together, the middle part is strong. Together!
+- L1189 `teacher.segments[10].subtitleJa`
+  - まえ: toGETHer、ひと休み。together は まんなかの GETH を つよく いうよ。toGETHer！
+  - あと: together（to・「geth」・er）、ひと休み。together は まんなかの GETH を つよく いうよ。together（to・「geth」・er）！
+- L1189 `teacher.segments[10].slide.items[0]`
+  - まえ: toGETHer ‖
+  - あと: Together…
+- L1189 `teacher.segments[11].say`
+  - まえ: Your turn! Before I FINish. Looking BACK. ToGETHer.
+  - あと: Your turn! Before I finish. Looking BACK. Together.
+- L1189 `teacher.segments[11].subtitleEn`
+  - まえ: Your turn! Before I FINish. Looking BACK. ToGETHer.
+  - あと: Your turn! Before I finish. Looking BACK. Together.
+- L1189 `teacher.segments[11].subtitleJa`
+  - まえ: あなたの ばん！ before I FINish。looking BACK。toGETHer。
+  - あと: あなたの ばん！ before I finish（「fin」・ish）。looking BACK。together（to・「geth」・er）。
+- L1190 `teacherScript`
+  - まえ: Hello, everyone! Last time, we said, Dear me in ten years, I hope you still love learning. Celeste is keeping our letters safe inside the star. Today is the Future Dreams Fair! The silver grass is full of booths made of light, and hundreds of tiny lights from the star float around like curious visitors. Each of us has a booth with a sign. Haru's booth is first. He has drawn a deep blue sea with glowing fish, and he says proudly, In the future, I'd like to study the ocean because I love sea animals. Say it with me. In the future, I'd like to study the ocean because I love sea animals. Fantastic! Let's read the booth signs. "Future Dreams Fair. Booth 1, Haru: In the future, I'd like to study the ocean because I love sea animals. Ever since Deep Sea City, I've wanted to explore places where light never reaches. Booth 2, Riko: I'd like to write children's books and translate stories, so children everywhere can enjoy them. Booth 3, Kiko: I'd like to be a music teacher and play the flute with children around the world. Booth 4, Birimo: I'd like to be a pancake chef on a spaceship. Pancakes taste better with a view of the stars! A note from Ms. Emma: Dreams can change, and that's OK. Keep learning, and your dream will grow with you." Why does Haru want to study the ocean? Because he loves sea animals. What does Ms. Emma say about dreams? Dreams can change, and that's OK. When we read Birimo's sign, everyone bursts out laughing, and Birimo takes a bow. Then Kiko asks me, What if I want a different dream next year? I smile. Then you'll have a new adventure. Six years ago, you didn't know you'd stand here. Suddenly, the fourth point of the star begins to glow, soft and pink like a sunrise. The Ray of Dreams lights up! Celeste says, Your dreams make the star brighter. Shine on! Now, phonics. Let's review. Six years aGO, pause. Most of ALL, pause. Looking BACK, pause. Predict has dict, which means say. Next time, we'll say thank you to the friends who helped us along the way.
+  - あと: Hello, everyone! Last time, we said, Dear me in ten years, I hope you still love learning. Celeste is keeping our letters safe inside the star. Today is the Future Dreams Fair! The silver grass is full of booths made of light, and hundreds of tiny lights from the star float around like curious visitors. Each of us has a booth with a sign. Haru's booth is first. He has drawn a deep blue sea with glowing fish, and he says proudly, In the future, I'd like to study the ocean because I love sea animals. Say it with me. In the future, I'd like to study the ocean because I love sea animals. Fantastic! Let's read the booth signs. "Future Dreams Fair. Booth 1, Haru: In the future, I'd like to study the ocean because I love sea animals. Ever since Deep Sea City, I've wanted to explore places where light never reaches. Booth 2, Riko: I'd like to write children's books and translate stories, so children everywhere can enjoy them. Booth 3, Kiko: I'd like to be a music teacher and play the flute with children around the world. Booth 4, Birimo: I'd like to be a pancake chef on a spaceship. Pancakes taste better with a view of the stars! A note from Ms. Emma: Dreams can change, and that's OK. Keep learning, and your dream will grow with you." Why does Haru want to study the ocean? Because he loves sea animals. What does Ms. Emma say about dreams? Dreams can change, and that's OK. When we read Birimo's sign, everyone bursts out laughing, and Birimo takes a bow. Then Kiko asks me, What if I want a different dream next year? I smile. Then you'll have a new adventure. Six years ago, you didn't know you'd stand here. Suddenly, the fourth point of the star begins to glow, soft and pink like a sunrise. The Ray of Dreams lights up! Celeste says, Your dreams make the star brighter. Shine on! Now, phonics. Let's review. Six years ago, pause. Most of ALL, pause. Looking BACK, pause. Predict has dict, which means say. Next time, we'll say thank you to the friends who helped us along the way.
+- L1190 `phonics.sounds[0]`
+  - まえ: six years aGO ‖
+  - あと: six years ago…
+- L1190 `phonics.sounds[1]`
+  - まえ: most of ALL ‖
+  - あと: most of ALL…
+- L1190 `phonics.sounds[2]`
+  - まえ: looking BACK ‖
+  - あと: looking BACK…
+- L1190 `phonics.tipJa`
+  - まえ: まとめ。six years aGO ‖（6 年まえ）、most of ALL ‖（なにより）、looking BACK ‖（ふりかえると）は さいごの ことばを つよく いって ひと休み。predict は pre（まえに）＋ dict（いう）＝ 予想する。
+  - あと: まとめ。six years ago…（a・「go」／6 年まえ）、most of ALL…（なにより）、looking BACK…（ふりかえると）は さいごの ことばを つよく いって ひと休み。predict は pre（まえに）＋ dict（いう）＝ 予想する。
+- L1190 `school.testPoints[1]`
+  - まえ: まとめ（six years aGO ‖ / most of ALL ‖ / looking BACK ‖ の 間と、predict の 語根 dict ＝ いう）
+  - あと: まとめ（six years ago…（a・「go」） / most of ALL… / looking BACK… の 間と、predict の 語根 dict ＝ いう）
+- L1190 `teacher.segments[10].say`
+  - まえ: Sound time! Let's review. Six years aGO, pause. Most of ALL, pause. Looking BACK, pause. And predict. Pre means before, dict means say.
+  - あと: Sound time! Let's review. Six years ago, pause. Most of ALL, pause. Looking BACK, pause. And predict. Pre means before, dict means say.
+- L1190 `teacher.segments[10].subtitleEn`
+  - まえ: Sound time! Let's review. Six years aGO, pause. Most of ALL, pause. Looking BACK, pause. And predict. Pre means before, dict means say.
+  - あと: Sound time! Let's review. Six years ago, pause. Most of ALL, pause. Looking BACK, pause. And predict. Pre means before, dict means say.
+- L1190 `teacher.segments[10].subtitleJa`
+  - まえ: おとの じかん！ ふくしゅうだよ。six years aGO、ひと休み。most of ALL、ひと休み。looking BACK、ひと休み。それから predict。pre は「まえに」、dict は「いう」。
+  - あと: おとの じかん！ ふくしゅうだよ。six years ago（a・「go」）、ひと休み。most of ALL、ひと休み。looking BACK、ひと休み。それから predict。pre は「まえに」、dict は「いう」。
+- L1190 `teacher.segments[10].slide.items[0]`
+  - まえ: six years aGO ‖
+  - あと: six years ago…
+- L1190 `teacher.segments[10].slide.items[1]`
+  - まえ: most of ALL ‖
+  - あと: most of ALL…
+- L1190 `teacher.segments[10].slide.items[2]`
+  - まえ: looking BACK ‖
+  - あと: looking BACK…
+- L1190 `teacher.segments[11].say`
+  - まえ: Your turn! Six years aGO. Most of ALL. Looking BACK. Predict.
+  - あと: Your turn! Six years ago. Most of ALL. Looking BACK. Predict.
+- L1190 `teacher.segments[11].subtitleEn`
+  - まえ: Your turn! Six years aGO. Most of ALL. Looking BACK. Predict.
+  - あと: Your turn! Six years ago. Most of ALL. Looking BACK. Predict.
+- L1190 `teacher.segments[11].subtitleJa`
+  - まえ: あなたの ばん！ six years aGO。most of ALL。looking BACK。predict。
+  - あと: あなたの ばん！ six years ago（a・「go」）。most of ALL。looking BACK。predict。
+- L1195 `phonics.sounds[3]`
+  - まえ: thanks to YOU ‖
+  - あと: thanks to YOU…
+- L1195 `phonics.tipJa`
+  - まえ: まとめ。very の V（上の 前歯を 下くちびるに）、think の TH（したを 歯の あいだに）、world（ER の あとに L）。Thanks to you は YOU を つよく いって ひと休み（‖）。
+  - あと: まとめ。very の V（上の 前歯を 下くちびるに）、think の TH（したを 歯の あいだに）、world（ER の あとに L）。Thanks to you は YOU を つよく いって ひと休み。
+- L1195 `teacher.segments[11].slide.items[1]`
+  - まえ: thanks to YOU ‖
+  - あと: thanks to YOU…
+- L1196 `phonics.sounds[3]`
+  - まえ: at FIRST ‖
+  - あと: at FIRST…
+- L1196 `phonics.tipJa`
+  - まえ: まとめ。play（さいごは ay）、dislike（dis ＝ はんたい）、construct（struct ＝ たてる）、At first（FIRST を つよく いって ひと休み ‖）、read（R は したを どこにも つけない）。
+  - あと: まとめ。play（さいごは ay）、dislike（dis ＝ はんたい）、construct（struct ＝ たてる）、At first（FIRST を つよく いって ひと休み…）、read（R は したを どこにも つけない）。
+- L1196 `teacher.segments[11].slide.items[1]`
+  - まえ: at FIRST ‖
+  - あと: at FIRST…
+- L1197 `phonics.sounds[3]`
+  - まえ: when I was SIX ‖
+  - あと: when I was SIX…
+- L1197 `phonics.tipJa`
+  - まえ: まとめ。green（ee）、kindness（-ness で 名詞に なる）、transport（port ＝ はこぶ）、When I was six（SIX を つよく いって ひと休み ‖）、she（SH は くちびるを まるく）。
+  - あと: まとめ。green（ee）、kindness（-ness で 名詞に なる）、transport（port ＝ はこぶ）、When I was six（SIX を つよく いって ひと休み…）、she（SH は くちびるを まるく）。
+- L1197 `teacher.segments[10].slide.items[1]`
+  - まえ: when I was SIX ‖
+  - あと: when I was SIX…
+- L1198 `phonics.sounds[3]`
+  - まえ: no matter WHAT ‖
+  - あと: no matter WHAT…
+- L1198 `phonics.tipJa`
+  - まえ: まとめ。shirt（ir は er・ur と おなじ 音）、impossible（im ＝ ～ない。p の まえは im）、visible（vis ＝ 見る）、No matter what（WHAT を つよく いって ひと休み ‖）、walk（l は よまないで「オー」）。
+  - あと: まとめ。shirt（ir は er・ur と おなじ 音）、impossible（im ＝ ～ない。p の まえは im）、visible（vis ＝ 見る）、No matter what（WHAT を つよく いって ひと休み…）、walk（l は よまないで「オー」）。
+- L1198 `teacher.segments[10].slide.items[1]`
+  - まえ: no matter WHAT ‖
+  - あと: no matter WHAT…
+- L1199 `phonics.sounds[3]`
+  - まえ: in the FUture ‖
+  - あと: in the future…
+- L1199 `phonics.tipJa`
+  - まえ: まとめ。knee（k は よまない）、preview（pre ＝ まえに）、telephone（tele ＝ とおく）、In the future（FU を つよく いって ひと休み ‖）、fall（F は 上の 前歯を 下くちびるに。hall の H は 息だけ）。
+  - あと: まとめ。knee（k は よまない）、preview（pre ＝ まえに）、telephone（tele ＝ とおく）、In the future（FU を つよく いって ひと休み…）、fall（F は 上の 前歯を 下くちびるに。hall の H は 息だけ）。
+- L1199 `teacher.segments[10].say`
+  - まえ: In the FUture. Make the start of future strong, then pause. In the FUture, pause, I'll keep reading. Your turn! In the FUture.
+  - あと: In the future. Make the start of future strong, then pause. In the future, pause, I'll keep reading. Your turn! In the future.
+- L1199 `teacher.segments[10].subtitleEn`
+  - まえ: In the FUture. Make the start of future strong, then pause. In the FUture, pause, I'll keep reading. Your turn! In the FUture.
+  - あと: In the future. Make the start of future strong, then pause. In the future, pause, I'll keep reading. Your turn! In the future.
+- L1199 `teacher.segments[10].subtitleJa`
+  - まえ: In the FUture。FU を つよく いって、ひと休み。「In the FUture、（ひと休み）これからも 読みつづける。」 あなたの ばん！ In the FUture。
+  - あと: In the future（「fu」・ture）。FU を つよく いって、ひと休み。「In the future（「fu」・ture）、（ひと休み）これからも 読みつづける。」 あなたの ばん！ In the future（「fu」・ture）。
+- L1199 `teacher.segments[10].slide.items[1]`
+  - まえ: in the FUture ‖
+  - あと: in the future…
+- L1200 `phonics.sounds[3]`
+  - まえ: toGETHer ‖
+  - あと: Together…
+- L1200 `phonics.tipJa`
+  - まえ: 6 年間の まとめ。light（igh。L は したを 上の 前歯の うらに）、comfortable（comfort ＋ able）、paragraph（graph ＝ 書く）、Together（GETH を つよく いって ひと休み ‖）、right（R は したを どこにも つけない）。
+  - あと: 6 年間の まとめ。light（igh。L は したを 上の 前歯の うらに）、comfortable（comfort ＋ able）、paragraph（graph ＝ 書く）、Together（GETH を つよく いって ひと休み…）、right（R は したを どこにも つけない）。
+- L1200 `teacher.segments[10].say`
+  - まえ: ToGETHer. Make GETH strong, then pause. ToGETHer, pause, we grew. Your turn! ToGETHer.
+  - あと: Together. Make GETH strong, then pause. Together, pause, we grew. Your turn! Together.
+- L1200 `teacher.segments[10].subtitleEn`
+  - まえ: ToGETHer. Make GETH strong, then pause. ToGETHer, pause, we grew. Your turn! ToGETHer.
+  - あと: Together. Make GETH strong, then pause. Together, pause, we grew. Your turn! Together.
+- L1200 `teacher.segments[10].subtitleJa`
+  - まえ: toGETHer。GETH を つよく いって、ひと休み。「toGETHer、（ひと休み）わたしたちは せいちょう した。」 あなたの ばん！ toGETHer。
+  - あと: together（to・「geth」・er）。GETH を つよく いって、ひと休み。「together（to・「geth」・er）、（ひと休み）わたしたちは せいちょう した。」 あなたの ばん！ together（to・「geth」・er）。
+- L1200 `teacher.segments[10].slide.items[1]`
+  - まえ: toGETHer ‖
+  - あと: Together…

@@ -12,6 +12,17 @@
 import type { TeacherGesture, TeacherScript, TeacherSegment, TeacherSegmentKind } from "@/lib/domain/types";
 import { MS_PER_EN_WORD, MS_PER_JA_CHAR, MS_SEGMENT_GAP, countEnWords, countJaChars, immersionFor } from "./timing";
 import { stripSymbols } from "@/lib/speech/voice";
+import { stressMarkupToJa, stripStressMarkup } from "@/lib/curriculum/stressMarkup";
+
+/** run19 P7: セグメントの 読み上げ・字幕・黒板から 強勢・間の しるしを とる（しるしが なければ おなじ もの） */
+export function withoutStressMarkup(s: TeacherSegment): TeacherSegment {
+  const en = (t: string | undefined) => (t === undefined ? t : stripStressMarkup(t));
+  const out: TeacherSegment = { ...s, say: stripStressMarkup(s.say), subtitleEn: en(s.subtitleEn), subtitleJa: s.subtitleJa === undefined ? undefined : stressMarkupToJa(s.subtitleJa) };
+  if (s.subtitleEn === undefined) delete out.subtitleEn;
+  if (s.subtitleJa === undefined) delete out.subtitleJa;
+  if (s.slide) out.slide = { ...s.slide, title: stripStressMarkup(s.slide.title), items: s.slide.items.map(stripStressMarkup) };
+  return out;
+}
 import { applyListenFirst, itemEmoji, lessonItemMap, speakTargetOf, type ListenFocus, type ListenItem, type ListenSegment } from "./listenFirst";
 
 /** タイムラインに 必要な レッスンの 項目だけ（API の 応答の 型でも LessonDef でも わたせる） */
@@ -238,7 +249,8 @@ export const PARTNER_EN: Record<string, string> = { haru: "Haru", riko: "Riko", 
 export function buildTeacherTimeline(lesson: TimelineLesson, opts: { partner?: string; listenFirst?: boolean } = {}): TeacherTimeline {
   const segs = lesson.teacher?.segments?.filter((s) => s && typeof s.say === "string" && s.say.trim()) ?? [];
   const source: TeacherTimeline["source"] = segs.length >= 3 ? "script" : "auto";
-  const base = source === "script" ? segs : autoScript(lesson, opts.partner);
+  // run19 P7: 強勢・間の しるし（toGETHer ‖）は 黒板にも 字幕にも 声にも 出さない（データは なおして ある。これは ガード）
+  const base = (source === "script" ? segs : autoScript(lesson, opts.partner)).map(withoutStressMarkup);
   const items = lessonItemMap(lesson);
   if (opts.listenFirst === false) return toTimeline(source, base, items);
   const band = immersionFor(lesson.world).label;

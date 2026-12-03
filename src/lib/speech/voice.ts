@@ -6,6 +6,7 @@
  *
  * ブラウザに 依存しない 純粋な 関数（localStorage だけ ある ときに つかう）。tests/speech-voice.test.ts
  */
+import { stripStressMarkup } from "@/lib/curriculum/stressMarkup";
 
 export const SPEECH_RATES = [0.85, 1, 1.15] as const;
 export type SpeechRate = (typeof SPEECH_RATES)[number];
@@ -115,7 +116,8 @@ export function stripSymbols(text: string): string {
  */
 export function cleanForSpeech(text: string, lang: "en" | "ja" = "en"): string {
   const pause = lang === "en" ? ", " : "、";
-  return stripSymbols(text)
+  // run19 P7: 強勢・間の しるし（toGETHer ‖・EL-e-phant）は 読まない（ふつうの つづりに して よむ）
+  return stripSymbols(stripStressMarkup(text))
     .replace(/[～〜]+/g, pause)
     .replace(/\s*[―—–]+\s*/g, pause)
     .replace(/＿＿+|__+/g, lang === "en" ? " blank " : "、")

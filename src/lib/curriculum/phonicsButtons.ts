@@ -89,6 +89,23 @@ export function focusExampleWord(focus: string, words: readonly string[] = []): 
  * "1600" を そのまま 読み上げると「one thousand six hundred」に なる 声が あるので、その ことばが その回の フォーカスなら
  * ワールドの 表の 読みかた（sixteen hundred・one half・minus two degrees など）に する。ふつうの ことばは そのまま。
  */
+/**
+ * run19 P8: ブレンディングの ことばボタンの 文字の 大きさと 字間。
+ * まえは どの ことばも text-3xl ＋ 字間 .3em で、スマホ（2れつ・1つ 約 130px）では「thought」などが ボタンから はみ出して いた。
+ * 文字数で 大きさと 字間を へらし、それでも 入らない ときは ことばの とちゅうで おりかえす（はみ出さない）。
+ */
+export function phonicsWordClass(word: string): string {
+  const letters = word.replace(/\s+/g, "").length;
+  const phrase = /\s/.test(word.trim());
+  const size = phrase
+    ? "text-lg tracking-normal"
+    : letters <= 4 ? "text-3xl tracking-[.15em]"
+    : letters <= 6 ? "text-2xl tracking-[.05em]"
+    : letters <= 8 ? "text-xl tracking-normal"
+    : "text-base tracking-normal";
+  return `${size} min-w-0 break-words [overflow-wrap:anywhere]`;
+}
+
 export function spokenPhonicsWord(word: string, focus: readonly string[], words: readonly string[] = []): string {
   if (!/[0-9%°/]/.test(word)) return word;
   const f = focus.find((x) => x.trim().toLowerCase() === word.trim().toLowerCase());

@@ -18,6 +18,7 @@ import { ED_KANA, ED_LABEL, ER_MORE_WORDS, SIGHT_TIP, W11_INTRO as W11_INTRO_MAP
 import { W12_INTRO as W12_INTRO_MAP, W12_SIGHT_TIP, W12_SIGHT_WORDS, W12_START, W12_SYLLABLE_START, syllablesOf } from "./w12Phonics";
 import { gradeBand, type GradeBand } from "./stages";
 import { questionDemands } from "./questionDemands";
+import { buildPassage, type PassageStep } from "./passage";
 
 export type QuestionType =
   | "listen_choose" // 音声を聞いて絵を選ぶ（リスニング）
@@ -806,7 +807,9 @@ export type LessonStep =
   | { kind: "pronunciation"; minutes: number; itemIds: string[] }
   | { kind: "quiz"; minutes: number; questions: Question[] }
   | { kind: "speed_listening"; minutes: number; rounds: { rate: number; questions: Question[] }[] }
-  | { kind: "conversation"; minutes: number; character: "haru" | "riko" | "kiko" | "birimo"; maxTurns: number };
+  | { kind: "conversation"; minutes: number; character: "haru" | "riko" | "kiko" | "birimo"; maxTurns: number }
+  /** run19 P9: 5・6年の「きいて よもう」（その回の かいわを みじかい 文章と して きく／よむ ＋ しつもん 3つ。./passage.ts） */
+  | PassageStep;
 
 export type SchoolStepMode = "listen" | "word" | "sentence";
 /** 「おとで えらぼう」の 1もん: ja の いみの 英文を、🔊の 選択肢（options）から えらぶ。answer = 正解の 項目 id */
@@ -848,6 +851,9 @@ function withTeacherVideo(lessonNo: number): { videoUrl?: string } {
   return url ? { videoUrl: url } : {};
 }
 
+/** run19 P9: レッスンの クイズの 数（1〜4年 8問・5・6年 10問。項目が すくない ときは その 数） */
+export const quizSize = (lessonNo: number) => (gradeBand(lessonNo) === "write" ? 10 : 8);
+
 export function buildLessonFlow(lesson: LessonDef, seed = lesson.lessonNo): LessonStep[] {
   const rng = seededRng(seed);
   const items = itemsOfLesson(lesson);
@@ -856,7 +862,15 @@ export function buildLessonFlow(lesson: LessonDef, seed = lesson.lessonNo): Less
   const reflexPool = itemsInRange(Math.max(1, lesson.lessonNo - 4), lesson.lessonNo).filter((i) => i.kind !== "PHONICS" && i.kind !== "EXPRESSION");
   const todays = items.filter((i) => i.kind === "WORD" || i.kind === "COMMAND");
 
-  const quizItems = shuffle(items, rng).slice(0, 8);
+  const older = gradeBand(lesson.lessonNo) === "write";
+  const quizItems = shuffle(items, rng).slice(0, quizSize(lesson.lessonNo));
+  // run19 P9: 5・6年は 絵を えらぶ 問題ばかりに しない（絵に できる ことばも 2問に 1問は「きいて いみを えらぶ」）
+  const quizType = (it: LearningItemDef, i: number): QuestionType => {
+    const types = typesFor(it, false);
+    if (older && types[0] === "listen_choose" && i % 2 === 1 && types.includes("meaning_choose")) return "meaning_choose";
+    return types[0];
+  };
+  const passage = buildPassage(lesson, (n) => getLesson(n)?.conversation?.sceneJa);
   return [
     // run8 P9: content/teacher-videos.json に 動画が つないで あれば その URL（なければ バーチャル先生）
     { kind: "teacher_video", minutes: 3, script: lesson.teacherScript, ...withTeacherVideo(lesson.lessonNo) },
@@ -867,8 +881,9 @@ export function buildLessonFlow(lesson: LessonDef, seed = lesson.lessonNo): Less
       // run10: ことばの ボタンで 読み上げる 文字（数・年号は 英語の 読みかた。words と おなじ 順）
       spoken: lesson.phonics.words.map((w) => spokenPhonicsWord(w, lesson.phonics.focus, lesson.phonics.words)) },
     schoolStep(lesson, items),
+    ...(passage ? [passage] : []),
     { kind: "pronunciation", minutes: 3, itemIds: [...ids("WORD").slice(0, 3), ...ids("EXPRESSION").slice(0, 1)] },
-    { kind: "quiz", minutes: 4, questions: quizItems.map((it, i) => makeQuestion(it, typesFor(it, false)[0], items, rng, i)) },
+    { kind: "quiz", minutes: 4, questions: quizItems.map((it, i) => makeQuestion(it, quizType(it, i), items, rng, i)) },
     {
       kind: "speed_listening",
       minutes: 3,

@@ -8,10 +8,11 @@
  */
 import { ASSESSMENTS, LESSONS, TOTAL_LESSONS, gateTestAfterLesson, getItem, itemsInRange, itemsOfLesson } from "../../src/lib/curriculum";
 import {
-  SPEED_ROUNDS, blendQuestion, buildLessonFlow, buildTestQuestions, makeQuestion, seededRng, typesFor, w10Question, w11Question, w12Question,
+  SPEED_ROUNDS, blendQuestion, buildLessonFlow, buildTestQuestions, makeQuestion, quizSize, seededRng, typesFor, w10Question, w11Question, w12Question,
   type LessonStep, type Question,
 } from "../../src/lib/curriculum/questions";
 import { shuffle } from "../../src/lib/curriculum/shuffle";
+import { buildPassage, type PassageStep } from "../../src/lib/curriculum/passage";
 import { FIRST_LAZY_PHONICS_WORLD, LAST_PHONICS_WORLD, worldPhonics } from "../../src/lib/curriculum/phonicsWorlds";
 import { LESSONS_PER_MONTH_PACK, monthPack, monthPackCount } from "../../src/lib/curriculum/stages";
 import { CURRICULUM_RULES } from "../../src/lib/domain/config";
@@ -41,6 +42,8 @@ import { SPEAKING_MAX, buildResult, gradeChoices, sanitizeAnswers, scoreSpeaking
 import type { YearlyTest } from "../../src/lib/yearly/types";
 import { gateSimulationProblems, kidsKanjiProblems, lessonGradeProblems, practiceTestProblems } from "./gradeCheck";
 import { EMOJI_REVIEWED_THROUGH, isPictureEmoji, lessonEmojiProblems } from "../../src/lib/curriculum/emoji";
+import { findStressMarkup } from "../../src/lib/curriculum/stressMarkup";
+import { lessonStressFields } from "./stressFields";
 
 export interface Section {
   name: string;
@@ -188,6 +191,28 @@ export function stepQuestions(step: LessonStep): Question[] {
 
 const STEP_ORDER: LessonStep["kind"][] = ["teacher_video", "flashcards", "tpr", "phonics", "school_expressions", "pronunciation", "quiz", "speed_listening"];
 
+/** run19 P9: 「きいて よもう」（行が 4つ いじょう・2人 いじょう・しつもんの 正解が 選択肢に ある・選択肢が かさならない・しるし なし） */
+export function passageProblems(step: PassageStep, where: string): string[] {
+  const out: string[] = [];
+  if (step.lines.length < 4) out.push(`${where} よもう: 行が ${step.lines.length}`);
+  if (new Set(step.lines.map((l) => l.speakerJa)).size < 2) out.push(`${where} よもう: 話す 人が 1人`);
+  for (const l of step.lines) {
+    if (!l.en.trim() || !l.ja.trim()) out.push(`${where} よもう: からっぽの 行`);
+    if (JA.test(l.en)) out.push(`${where} よもう: 英語に 日本語「${l.en}」`);
+    if (findStressMarkup(l.en).length) out.push(`${where} よもう: しるし「${l.en}」`);
+  }
+  if (step.questions.length < 2) out.push(`${where} よもう: しつもんが ${step.questions.length}`);
+  for (const q of step.questions) {
+    const at = `${where} よもう ${q.id}`;
+    if (!q.choices.some((c) => c.id === q.answer)) out.push(`${at}: 正解が 選択肢に ない`);
+    if (q.choices.length < 2) out.push(`${at}: 選択肢が ${q.choices.length}`);
+    if (new Set(q.choices.map((c) => c.label)).size !== q.choices.length) out.push(`${at}: おなじ 選択肢`);
+    if (!q.explanationJa.trim() || !q.promptJa.trim()) out.push(`${at}: 問題文／解説が からっぽ`);
+    for (const x of [q.promptJa, q.explanationJa, ...q.choices.map((c) => c.label)]) if (TEMPLATE_BUG.test(x)) out.push(`${at}: 「${x}」`);
+  }
+  return out;
+}
+
 /** 1レッスンの ながれ（ステップの じゅんばん・項目 ID・クイズ・スピードリスニング） */
 export function lessonFlowProblems(lesson: LessonDef, seed: number): { problems: string[]; questions: number } {
   const out: string[] = [];
@@ -199,7 +224,9 @@ export function lessonFlowProblems(lesson: LessonDef, seed: number): { problems:
     return { problems: [`${where}: レッスンの ながれが 作れない: ${e instanceof Error ? e.message : e}`], questions: 0 };
   }
   const kinds = flow.map((s) => s.kind);
-  const expected = [...STEP_ORDER, ...(lesson.conversation ? (["conversation"] as const) : [])];
+  // run19 P9: 5・6年は「がっこう」の あとに「きいて よもう」（かいわの 行が たりる とき）
+  const withPassage: LessonStep["kind"][] = STEP_ORDER.flatMap((k) => (k === "school_expressions" && buildPassage(lesson) ? [k, "passage" as const] : [k]));
+  const expected = [...withPassage, ...(lesson.conversation ? (["conversation"] as const) : [])];
   if (kinds.join(",") !== expected.join(",")) out.push(`${where}: ステップの じゅんばん ${kinds.join(",")}`);
   const ids = new Set(itemsOfLesson(lesson).map((i) => i.id));
   let questions = 0;
@@ -217,7 +244,8 @@ export function lessonFlowProblems(lesson: LessonDef, seed: number): { problems:
       step.examples?.forEach((x, i) => { if (!x?.trim()) out.push(`${where}: フォーカス「${step.focus[i]}」の おてほんが からっぽ`); });
     }
     if (step.kind === "conversation" && !CONVERSATION_CHARACTERS.includes(step.character)) out.push(`${where}: かいわの あいて ${step.character}`);
-    if (step.kind === "quiz" && step.questions.length !== Math.min(8, ids.size)) out.push(`${where}: クイズが ${step.questions.length}問`);
+    if (step.kind === "quiz" && step.questions.length !== Math.min(quizSize(lesson.lessonNo), ids.size)) out.push(`${where}: クイズが ${step.questions.length}問`);
+    if (step.kind === "passage") out.push(...passageProblems(step, where));
     if (step.kind === "speed_listening") {
       if (step.rounds.length !== SPEED_ROUNDS.length) out.push(`${where}: スピードリスニングの ラウンド ${step.rounds.length}`);
       for (const r of step.rounds) {
@@ -340,6 +368,31 @@ export function teacherProblems(lesson: LessonDef): { problems: string[]; ms: nu
   }
   if (t !== tl.totalMs) out.push(`${where}: 合計 ${tl.totalMs} ≠ ${t}`);
   return { problems: out, ms: tl.totalMs, source: tl.source };
+}
+
+/**
+ * run19 P7: 強勢・間の しるし（toGETHer ‖・EL-e-phant・beLIEVE）が 黒板・字幕・読み上げ・まとめ動画に ない。
+ * レッスンの データの 欄（scripts/lib/stressFields.ts）と、じっさいに 作った 先生の 授業（ふつう／きいてから）・まとめ動画を みる
+ */
+export function stressProblems(lesson: LessonDef): { problems: string[]; texts: number } {
+  const out: string[] = [];
+  let texts = 0;
+  const look = (where: string, text: string | undefined) => {
+    if (!text) return;
+    texts++;
+    const found = findStressMarkup(text);
+    if (found.length) out.push(`L${lesson.lessonNo} ${where}: しるし ${[...new Set(found)].join(" ")}「${text.slice(0, 80)}」`);
+  };
+  for (const f of lessonStressFields(lesson)) look(f.path, f.value);
+  const partner = lesson.conversation ? pickConversationPartner(lesson.lessonNo, lesson.conversation) : undefined;
+  for (const listenFirst of [true, false]) {
+    for (const s of buildTeacherTimeline(lesson, { partner, listenFirst }).segments) {
+      const at = `先生${listenFirst ? "" : "（ふつう）"} #${s.index}`;
+      for (const x of [s.say, s.subtitleJa, s.subtitleEn, s.slide.title, ...s.slide.items, ...s.units.map((u) => u.speak)]) look(at, x);
+    }
+  }
+  for (const seg of buildRecapScript(lesson).segments) for (const x of [seg.sayJa, seg.en, seg.ja]) look(`まとめ ${seg.id}`, x);
+  return { problems: out, texts };
 }
 
 export function recapProblems(lesson: LessonDef): { problems: string[]; ms: number } {
@@ -564,6 +617,7 @@ export const SECTION_TITLES: Record<string, string> = {
   grading: "採点（正しい こたえで 100点・まちがいで 0点）",
   grades: "学年に あわせた 出題（ゲートの シミュレーション・1・2年は タイプ／英語を よむ／漢字なし）",
   teacher: "先生の 授業（180〜240 秒・スライド）",
+  stress: "強勢・間の しるし（toGETHer ‖ など）が 黒板・字幕・読み上げ・まとめ動画に ない",
   emoji: `ことば・うごきの 絵文字（L1〜${EMOJI_REVIEWED_THROUGH} は みなおしずみ: Unicode 14+・文字・国旗・おなじ 絵 なし）`,
   recap: "まとめ動画の 台本",
   conversation: "かいわの 台本エンジン（AI なし）",
@@ -726,6 +780,18 @@ export async function runDataChecks(opts: DataCheckOptions = {}): Promise<Sectio
       max = Math.max(max, r.ms);
     }
     s.counts = { レッスン: LESSONS.length, 台本あり: script, "最短(秒)": Math.round(min / 1000), "最長(秒)": Math.round(max / 1000) };
+  });
+
+  // run19 P7: 強勢・間の しるし（黒板・字幕・読み上げ・まとめ動画）
+  await section("stress", (s) => {
+    let texts = 0;
+    LESSONS.forEach((l, i) => {
+      const r = stressProblems(l);
+      s.problems.push(...r.problems);
+      texts += r.texts;
+      every(i, LESSONS.length, "レッスン");
+    });
+    s.counts = { レッスン: LESSONS.length, 文: texts };
   });
 
   // run19 P3・P4: 絵文字（みなおした レッスンは 問題 0 で なければ だめ。まだの レッスンは 数だけ 出す）

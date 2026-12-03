@@ -211,20 +211,21 @@ export async function playLesson(page: Page, lessonNo: number, kinds: string[], 
         await next.click();
       }
     } else if (kind === "flashcards") {
-      const label = page.getByText(/カードをタップしてね（\d+\/\d+）/).first();
+      // run19 P9: 5・6年は「カードを タップして いみを みよう」
+      const label = page.getByText(/(?:カードをタップしてね|カードを タップして いみを みよう)（\d+\/\d+）/).first();
       await label.waitFor({ timeout: T });
       const total = Number(/\/(\d+)）/.exec((await label.textContent()) ?? "")?.[1] ?? 0);
       for (let i = 0; i < total; i++) {
-        await page.getByText(`カードをタップしてね（${i + 1}/${total}）`).waitFor({ timeout: T });
+        await page.getByText(new RegExp(`(?:カードをタップしてね|カードを タップして いみを みよう)（${i + 1}/${total}）`)).waitFor({ timeout: T });
         await page.locator("button[class*='aspect-[3/4]']").click();
         await btn(page, "つぎへ ▶").click();
       }
       detail = `カード ${total}`;
     } else if (kind === "tpr") {
-      await waitText(page, "せんせいの めいれいを きいて うごこう！");
+      await waitText(page, /せんせいの めいれいを きいて うごこう！|Listen and do/);
       let n = 0;
       while (n < 40 && (await btn(page, "できた！").isVisible().catch(() => false))) { await btn(page, "できた！").click(); n++; }
-      await waitText(page, "からだで おぼえたね！");
+      await waitText(page, /からだで おぼえたね/);
       await btn(page, "つぎへ ▶").click();
       detail = `めいれい ${n}`;
     } else if (kind === "phonics") {
@@ -260,6 +261,22 @@ export async function playLesson(page: Page, lessonNo: number, kinds: string[], 
       }
       await btn(page, "つぎへ ▶").click();
       detail = picks ? `おとで えらぼう ${picks}` : `書きとり ${n}`;
+    } else if (kind === "passage") {
+      // run19 P9: 5・6年の「きいて よもう」→ しつもん（E2E の ビルドは 正解に data-e2e-correct）
+      await btn(page, "しつもんへ ▶").click();
+      let n = 0;
+      for (; n < 6; n++) {
+        const q = page.getByText(/しつもん \d+ \/ \d+/).first();
+        if (!(await q.isVisible().catch(() => false))) break;
+        const label = ((await q.textContent()) ?? "").trim();
+        const ok = page.locator('[data-e2e-correct="1"]').first();
+        if (await ok.isVisible().catch(() => false)) await ok.click();
+        else await page.locator("div.grid.gap-2 > button").first().click();
+        await page.waitForFunction((prev) => !document.body.innerText.includes(prev), label, { timeout: T });
+      }
+      await waitText(page, /もん せいかい|よく きけたね/);
+      await btn(page, "つぎへ ▶").click();
+      detail = `しつもん ${n}`;
     } else if (kind === "pronunciation") {
       // run15 B: 「つぎの ことば」は いえた あとに だけ 出る（それまでは 「いってみよう」の 部品）
       await page.getByTestId("speak-check").or(page.getByText("🎤✨")).first().waitFor({ timeout: T });

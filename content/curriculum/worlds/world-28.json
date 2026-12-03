@@ -30,7 +30,7 @@
         ],
         "testPoints": [
           "This bridge connects many countries. で もの・ばしょの はたらきを つたえ、Why are ～? と りゆうを きける",
-          "カタカナ語と 英語の 音（energy は EN-er-gy と さいしょを つよく。エネルギー では ない）"
+          "カタカナ語と 英語の 音（energy は 「en」・er・gy と さいしょを つよく。エネルギー では ない）"
         ]
       },
       "tpr": [
@@ -79,7 +79,7 @@
           "vitamin",
           "hamburger"
         ],
-        "tipJa": "エネルギー・アレルギーは カタカナと 英語で おとが ちがうよ。英語では EN-er-gy・AL-ler-gy・VI-ta-min・HAM-bur-ger と、大きい もじの ところを つよく いおう。"
+        "tipJa": "エネルギー・アレルギーは カタカナと 英語で おとが ちがうよ。英語では energy（「en」・er・gy）・allergy（「al」・ler・gy）・vitamin（「vi」・ta・min）・hamburger（「ham」・bur・ger） と、大きい もじの ところを つよく いおう。"
       },
       "vocab": [
         {
@@ -107,7 +107,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, Healthy body, happy mind! Today, we follow the rainbow from the Village of Springs. We climb up, up, up, above the clouds. Look! The rainbow is a huge bridge! But its colors are very pale. An old white crane flies down to meet us. Her name is Iris. She is the keeper of the bridge. She says, Welcome to the Rainbow Bridge! This bridge connects many countries. Say it with me. This bridge connects many countries. Wonderful! Kiko asks, Why are the colors so pale? Iris answers, Not many friends visit now. Let's read the sign at the bridge gate. \"Welcome to the Rainbow Bridge! This bridge connects many countries. Please walk to Friendship Plaza in the middle. Meet new friends and share your stories. Every kind word brings back one color. When all seven colors shine, the bridge will be happy again. From Iris, Keeper of the Bridge.\" Where is Friendship Plaza? In the middle of the bridge. How many colors are there? Seven. Now, phonics. Today, we listen to words we use in Japanese, too. But English sounds different! Energy. EN-er-gy. Not e-ne-ru-gi. Allergy. AL-ler-gy. Vitamin. VI-ta-min. Hamburger. HAM-bur-ger. Say the strong part loudly. Let's walk to Friendship Plaza!",
+      "teacherScript": "Hello, everyone! Last time, we said, Healthy body, happy mind! Today, we follow the rainbow from the Village of Springs. We climb up, up, up, above the clouds. Look! The rainbow is a huge bridge! But its colors are very pale. An old white crane flies down to meet us. Her name is Iris. She is the keeper of the bridge. She says, Welcome to the Rainbow Bridge! This bridge connects many countries. Say it with me. This bridge connects many countries. Wonderful! Kiko asks, Why are the colors so pale? Iris answers, Not many friends visit now. Let's read the sign at the bridge gate. \"Welcome to the Rainbow Bridge! This bridge connects many countries. Please walk to Friendship Plaza in the middle. Meet new friends and share your stories. Every kind word brings back one color. When all seven colors shine, the bridge will be happy again. From Iris, Keeper of the Bridge.\" Where is Friendship Plaza? In the middle of the bridge. How many colors are there? Seven. Now, phonics. Today, we listen to words we use in Japanese, too. But English sounds different! Energy. Not e-ne-ru-gi. Allergy. Vitamin. Hamburger. Say the strong part loudly. Let's walk to Friendship Plaza!",
       "conversation": {
         "scene": "The friends arrive at the Rainbow Bridge",
         "sceneJa": "くもの 上の にじの はしに とうちゃく",
@@ -317,9 +317,9 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Sound time! In English, one part is strong. The other parts are short and soft. Listen. EN-er-gy. Not five long sounds. EN-er-gy!",
-            "subtitleJa": "おとの じかん！ えいごでは 1つの ところが つよいの。ほかは みじかく やさしく。きいてね。EN-er-gy。ながい おと 5つ では ないよ。EN-er-gy！",
-            "subtitleEn": "Sound time! In English, one part is strong. The other parts are short and soft. Listen. EN-er-gy. Not five long sounds. EN-er-gy!",
+            "say": "Sound time! In English, one part is strong. The other parts are short and soft. Listen. Energy. Not five long sounds. Energy!",
+            "subtitleJa": "おとの じかん！ えいごでは 1つの ところが つよいの。ほかは みじかく やさしく。きいてね。energy（「en」・er・gy）。ながい おと 5つ では ないよ。energy（「en」・er・gy）！",
+            "subtitleEn": "Sound time! In English, one part is strong. The other parts are short and soft. Listen. Energy. Not five long sounds. Energy!",
             "gesture": "point",
             "slide": {
               "title": "Sounds",
@@ -334,9 +334,9 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Clap the parts with me. AL-ler-gy. Clap, clap, clap. VI-ta-min. HAM-bur-ger. The first part is big and strong. Now you! Energy, allergy, vitamin, hamburger.",
-            "subtitleJa": "いっしょに てを たたいて くぎろう。AL-ler-gy。パン、パン、パン。VI-ta-min。HAM-bur-ger。さいしょが おおきくて つよいよ。こんどは あなた！ energy、allergy、vitamin、hamburger。",
-            "subtitleEn": "Clap the parts with me. AL-ler-gy. Clap, clap, clap. VI-ta-min. HAM-bur-ger. The first part is big and strong. Now you! Energy, allergy, vitamin, hamburger.",
+            "say": "Clap the parts with me. Allergy. Clap, clap, clap. Vitamin. Hamburger. The first part is big and strong. Now you! Energy, allergy, vitamin, hamburger.",
+            "subtitleJa": "いっしょに てを たたいて くぎろう。allergy（「al」・ler・gy）。パン、パン、パン。vitamin（「vi」・ta・min）。hamburger（「ham」・bur・ger）。さいしょが おおきくて つよいよ。こんどは あなた！ energy、allergy、vitamin、hamburger。",
+            "subtitleEn": "Clap the parts with me. Allergy. Clap, clap, clap. Vitamin. Hamburger. The first part is big and strong. Now you! Energy, allergy, vitamin, hamburger.",
             "gesture": "clap",
             "slide": {
               "title": "Sounds",
@@ -548,7 +548,7 @@
         ],
         "testPoints": [
           "In Japan, we ～. / In my family, we ～. で くらしの しゅうかんを つたえ、Is it the same or different? と くらべられる",
-          "カタカナ語と 英語の 音（camera は CAM-er-a、video は VID-e-o と さいしょを つよく）"
+          "カタカナ語と 英語の 音（camera は 「cam」・er・a、video は 「vid」・e・o と さいしょを つよく）"
         ]
       },
       "tpr": [
@@ -597,7 +597,7 @@
           "radio",
           "calendar"
         ],
-        "tipJa": "カメラ・ビデオ・ラジオ・カレンダーも 英語では おとが ちがうよ。CAM-er-a・VID-e-o・RA-di-o・CAL-en-dar と、さいしょを つよく いおう。"
+        "tipJa": "カメラ・ビデオ・ラジオ・カレンダーも 英語では おとが ちがうよ。camera（「cam」・er・a）・video（「vid」・e・o）・radio（「ra」・di・o）・calendar（「cal」・en・dar） と、さいしょを つよく いおう。"
       },
       "vocab": [
         {
@@ -624,7 +624,7 @@
           "emoji": "🩴"
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, This bridge connects many countries. Today, we arrive at Friendship Plaza in the middle of the bridge. Three children are waiting for us. Aino is from Finland. She says, Moi! Amara is from Kenya. She says, Jambo! Mateo is from Mexico. He says, Hola! Birimo is our interpreter. Moi, Jambo, Hola! That means hello, hello, hello! Before we sit down on the soft carpet, Haru takes off his shoes. He says, In Japan, we take off our shoes at home. Say it with me. In Japan, we take off our shoes at home. Great! Aino smiles. In my family, we take off our shoes, too. It's the same! Mateo says, In my family, we wear slippers at home. Iris says, Every family is different. Let's read the plaza board. \"Friendship Plaza Rules. Please say hello in your own language. Ask questions about your new friends. Listen carefully and smile. Some things are the same. Some things are different. Both are wonderful! Please take off your shoes on the blue carpet. Thank you! From Iris.\" Where do you take off your shoes? On the blue carpet. What should you do with new friends? Ask questions and listen. Now, phonics. Camera. CAM-er-a. Not ka-me-ra. Video. VID-e-o. Radio. RA-di-o. Calendar. CAL-en-dar. Say the strong part loudly. Same or different? Let's find out!",
+      "teacherScript": "Hello, everyone! Last time, we said, This bridge connects many countries. Today, we arrive at Friendship Plaza in the middle of the bridge. Three children are waiting for us. Aino is from Finland. She says, Moi! Amara is from Kenya. She says, Jambo! Mateo is from Mexico. He says, Hola! Birimo is our interpreter. Moi, Jambo, Hola! That means hello, hello, hello! Before we sit down on the soft carpet, Haru takes off his shoes. He says, In Japan, we take off our shoes at home. Say it with me. In Japan, we take off our shoes at home. Great! Aino smiles. In my family, we take off our shoes, too. It's the same! Mateo says, In my family, we wear slippers at home. Iris says, Every family is different. Let's read the plaza board. \"Friendship Plaza Rules. Please say hello in your own language. Ask questions about your new friends. Listen carefully and smile. Some things are the same. Some things are different. Both are wonderful! Please take off your shoes on the blue carpet. Thank you! From Iris.\" Where do you take off your shoes? On the blue carpet. What should you do with new friends? Ask questions and listen. Now, phonics. Camera. Not ka-me-ra. Video. Radio. Calendar. Say the strong part loudly. Same or different? Let's find out!",
       "conversation": {
         "scene": "Meeting new friends at Friendship Plaza",
         "sceneJa": "はしの 上の ひろばで、ちがう 国の 子と であう",
@@ -826,9 +826,9 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Sound time! Camera. In English, it's CAM-er-a. The first part is strong. CAM-er-a. And video. VID-e-o!",
-            "subtitleJa": "おとの じかん！ camera。えいごでは CAM-er-a。さいしょが つよいよ。CAM-er-a。それから video。VID-e-o！",
-            "subtitleEn": "Sound time! Camera. In English, it's CAM-er-a. The first part is strong. CAM-er-a. And video. VID-e-o!",
+            "say": "Sound time! Camera. In English, it's camera. The first part is strong. Camera. And video.",
+            "subtitleJa": "おとの じかん！ camera。えいごでは camera（「cam」・er・a）。さいしょが つよいよ。camera（「cam」・er・a）。それから video。video（「vid」・e・o）！",
+            "subtitleEn": "Sound time! Camera. In English, it's camera. The first part is strong. Camera. And video.",
             "gesture": "point",
             "slide": {
               "title": "Sounds",
@@ -843,9 +843,9 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Clap and say. RA-di-o. CAL-en-dar. Your turn! Camera, video, radio, calendar.",
-            "subtitleJa": "てを たたいて いおう。RA-di-o。CAL-en-dar。あなたの ばん！ camera、video、radio、calendar。",
-            "subtitleEn": "Clap and say. RA-di-o. CAL-en-dar. Your turn! Camera, video, radio, calendar.",
+            "say": "Clap and say. Radio. Calendar. Your turn! Camera, video, radio, calendar.",
+            "subtitleJa": "てを たたいて いおう。radio（「ra」・di・o）。calendar（「cal」・en・dar）。あなたの ばん！ camera、video、radio、calendar。",
+            "subtitleEn": "Clap and say. Radio. Calendar. Your turn! Camera, video, radio, calendar.",
             "gesture": "clap",
             "slide": {
               "title": "Sounds",
@@ -1057,7 +1057,7 @@
         ],
         "testPoints": [
           "How about in your country? で あいての 国の ようすを きき、In Japan, we ～. / At my school, ～. で くらべられる",
-          "カタカナ語と 英語の 音（idea は i-DE-a、museum は mu-SE-um と まんなかを つよく）"
+          "カタカナ語と 英語の 音（idea は i・「de」・a、museum は mu・「se」・um と まんなかを つよく）"
         ]
       },
       "tpr": [
@@ -1106,7 +1106,7 @@
           "museum",
           "volunteer"
         ],
-        "tipJa": "アイデア・ピアノ・ミュージアム・ボランティアは、英語では つよい ところが まんなかや おわりに あるよ。i-DE-a・pi-AN-o・mu-SE-um・vol-un-TEER。"
+        "tipJa": "アイデア・ピアノ・ミュージアム・ボランティアは、英語では つよい ところが まんなかや おわりに あるよ。idea（i・「de」・a）・piano（pi・「an」・o）・museum（mu・「se」・um）・volunteer（vol・un・「teer」）。"
       },
       "vocab": [
         {
@@ -1134,7 +1134,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, In Japan, we take off our shoes at home. Today, we talk about school life on the bridge. Riko says, In Japan, the school year starts in April. How about in your country? Say it with me. How about in your country? Wonderful! Amara says, At my school, the school year starts in January. Mateo says, In Mexico, it starts in late August. Aino says, In Finland, children start school at seven. Kiko is surprised. Seven? Wow! Then Haru says, In Japan, we clean our classroom. Mateo says, That's cool! Let's read Amara's school card. \"Jambo! I'm Amara. At my school, the school year starts in January. We wear green uniforms. Our first class starts at eight. My favorite subject is science, because I love the stars. After school, I go running with my friends. How about in your country? Please tell me!\" When does Amara's school year start? In January. What is her favorite subject? Science. Now, phonics. These words sound different in English, too. Idea. i-DE-a. Not a-i-de-a. Piano. pi-AN-o. Museum. mu-SE-um. Volunteer. vol-un-TEER. The strong part is in the middle or at the end. Let's ask our new friends more questions!",
+      "teacherScript": "Hello, everyone! Last time, we said, In Japan, we take off our shoes at home. Today, we talk about school life on the bridge. Riko says, In Japan, the school year starts in April. How about in your country? Say it with me. How about in your country? Wonderful! Amara says, At my school, the school year starts in January. Mateo says, In Mexico, it starts in late August. Aino says, In Finland, children start school at seven. Kiko is surprised. Seven? Wow! Then Haru says, In Japan, we clean our classroom. Mateo says, That's cool! Let's read Amara's school card. \"Jambo! I'm Amara. At my school, the school year starts in January. We wear green uniforms. Our first class starts at eight. My favorite subject is science, because I love the stars. After school, I go running with my friends. How about in your country? Please tell me!\" When does Amara's school year start? In January. What is her favorite subject? Science. Now, phonics. These words sound different in English, too. Idea. Not a-i-de-a. Piano. Museum. Volunteer. The strong part is in the middle or at the end. Let's ask our new friends more questions!",
       "conversation": {
         "scene": "Comparing school life",
         "sceneJa": "がっこうの くらしを くらべる",
@@ -1341,9 +1341,9 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Sound time! These words are strong in the middle. Idea. i-DE-a. Piano. pi-AN-o. Make the middle part big!",
-            "subtitleJa": "おとの じかん！ この ことばは まんなかが つよいよ。idea。i-DE-a。piano。pi-AN-o。まんなかを おおきく！",
-            "subtitleEn": "Sound time! These words are strong in the middle. Idea. i-DE-a. Piano. pi-AN-o. Make the middle part big!",
+            "say": "Sound time! These words are strong in the middle. Idea. Piano. Make the middle part big!",
+            "subtitleJa": "おとの じかん！ この ことばは まんなかが つよいよ。idea。idea（i・「de」・a）。piano。piano（pi・「an」・o）。まんなかを おおきく！",
+            "subtitleEn": "Sound time! These words are strong in the middle. Idea. Piano. Make the middle part big!",
             "gesture": "point",
             "slide": {
               "title": "Sounds",
@@ -1360,9 +1360,9 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Museum. mu-SE-um. Volunteer. vol-un-TEER. This one is strong at the end! Your turn! Idea, piano, museum, volunteer.",
-            "subtitleJa": "museum。mu-SE-um。volunteer。vol-un-TEER。これは おわりが つよいよ！ あなたの ばん！ idea、piano、museum、volunteer。",
-            "subtitleEn": "Museum. mu-SE-um. Volunteer. vol-un-TEER. This one is strong at the end! Your turn! Idea, piano, museum, volunteer.",
+            "say": "Museum. Volunteer. This one is strong at the end! Your turn! Idea, piano, museum, volunteer.",
+            "subtitleJa": "museum。museum（mu・「se」・um）。volunteer。volunteer（vol・un・「teer」）。これは おわりが つよいよ！ あなたの ばん！ idea、piano、museum、volunteer。",
+            "subtitleEn": "Museum. Volunteer. This one is strong at the end! Your turn! Idea, piano, museum, volunteer.",
             "gesture": "clap",
             "slide": {
               "title": "Sounds",
@@ -1572,7 +1572,7 @@
         ],
         "testPoints": [
           "That's interesting! We do it differently. で ちがいを みとめて たのしみ、Let's try it your way! と さそえる",
-          "カタカナ語と 英語の 音（vanilla は va-NIL-la、spaghetti は spa-GHET-ti と まんなかを つよく）"
+          "カタカナ語と 英語の 音（vanilla は va・「nil」・la、spaghetti は spa・「ghet」・ti と まんなかを つよく）"
         ]
       },
       "tpr": [
@@ -1621,7 +1621,7 @@
           "spaghetti",
           "macaroni"
         ],
-        "tipJa": "バニラ・パジャマ・スパゲッティ・マカロニは、英語では va-NIL-la・pa-JA-mas・spa-GHET-ti・mac-a-RO-ni と、大きい もじの ところを つよく ながく いうよ。"
+        "tipJa": "バニラ・パジャマ・スパゲッティ・マカロニは、英語では vanilla（va・「nil」・la）・pajamas（pa・「ja」・mas）・spaghetti（spa・「ghet」・ti）・macaroni（mac・a・「ro」・ni） と、大きい もじの ところを つよく ながく いうよ。"
       },
       "vocab": [
         {
@@ -1648,7 +1648,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, How about in your country? Today, it's lunchtime on the bridge. Everyone opens a lunch box. Haru uses chopsticks. Mateo eats a tortilla with his hands. He says, In Mexico, I eat tortillas with my hands. Kiko says, That's interesting! We do it differently（ちがう やりかたで）. We use chopsticks. Say it with me. That's interesting! We do it differently. Great! Mateo asks, Can you show me? Haru shows him how to hold chopsticks. Then Mateo shows Haru how to fold a tortilla. Riko says, Let's try it your way! Aino says, At my school, lunch is free for everyone. Let's read today's lunch menu. \"Friendship Plaza Lunch. Today we have rice balls from Japan, tortillas with beans from Mexico, fish soup from Finland, and chapati from Kenya. You can use chopsticks, a fork, a spoon, or your hands. Try something new today! For dessert, there is vanilla ice cream.\" What is from Finland? Fish soup. What is for dessert? Vanilla ice cream. Now, phonics. Vanilla. va-NIL-la. Pajamas. pa-JA-mas. Spaghetti. spa-GHET-ti. Macaroni. mac-a-RO-ni. Say the strong part loudly and a little longer. Let's try new food together!",
+      "teacherScript": "Hello, everyone! Last time, we said, How about in your country? Today, it's lunchtime on the bridge. Everyone opens a lunch box. Haru uses chopsticks. Mateo eats a tortilla with his hands. He says, In Mexico, I eat tortillas with my hands. Kiko says, That's interesting! We do it differently（ちがう やりかたで）. We use chopsticks. Say it with me. That's interesting! We do it differently. Great! Mateo asks, Can you show me? Haru shows him how to hold chopsticks. Then Mateo shows Haru how to fold a tortilla. Riko says, Let's try it your way! Aino says, At my school, lunch is free for everyone. Let's read today's lunch menu. \"Friendship Plaza Lunch. Today we have rice balls from Japan, tortillas with beans from Mexico, fish soup from Finland, and chapati from Kenya. You can use chopsticks, a fork, a spoon, or your hands. Try something new today! For dessert, there is vanilla ice cream.\" What is from Finland? Fish soup. What is for dessert? Vanilla ice cream. Now, phonics. Vanilla. Pajamas. Spaghetti. Macaroni. Say the strong part loudly and a little longer. Let's try new food together!",
       "conversation": {
         "scene": "Lunchtime on the bridge",
         "sceneJa": "はしの 上の おひるごはんで、ちがいを たのしむ",
@@ -1850,9 +1850,9 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Sound time! Vanilla. va-NIL-la. Spaghetti. spa-GHET-ti. The strong part is in the middle. Make it big and a little long!",
-            "subtitleJa": "おとの じかん！ vanilla。va-NIL-la。spaghetti。spa-GHET-ti。つよい ところは まんなか。おおきく、すこし ながく いおう！",
-            "subtitleEn": "Sound time! Vanilla. va-NIL-la. Spaghetti. spa-GHET-ti. The strong part is in the middle. Make it big and a little long!",
+            "say": "Sound time! Vanilla. Spaghetti. The strong part is in the middle. Make it big and a little long!",
+            "subtitleJa": "おとの じかん！ vanilla。vanilla（va・「nil」・la）。spaghetti。spaghetti（spa・「ghet」・ti）。つよい ところは まんなか。おおきく、すこし ながく いおう！",
+            "subtitleEn": "Sound time! Vanilla. Spaghetti. The strong part is in the middle. Make it big and a little long!",
             "gesture": "point",
             "slide": {
               "title": "Sounds",
@@ -1869,9 +1869,9 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Pajamas. pa-JA-mas. Macaroni. mac-a-RO-ni. Clap on the strong part. Your turn! Vanilla, pajamas, spaghetti, macaroni.",
-            "subtitleJa": "pajamas。pa-JA-mas。macaroni。mac-a-RO-ni。つよい ところで てを たたこう。あなたの ばん！ vanilla、pajamas、spaghetti、macaroni。",
-            "subtitleEn": "Pajamas. pa-JA-mas. Macaroni. mac-a-RO-ni. Clap on the strong part. Your turn! Vanilla, pajamas, spaghetti, macaroni.",
+            "say": "Pajamas. Macaroni. Clap on the strong part. Your turn! Vanilla, pajamas, spaghetti, macaroni.",
+            "subtitleJa": "pajamas。pajamas（pa・「ja」・mas）。macaroni。macaroni（mac・a・「ro」・ni）。つよい ところで てを たたこう。あなたの ばん！ vanilla、pajamas、spaghetti、macaroni。",
+            "subtitleEn": "Pajamas. Macaroni. Clap on the strong part. Your turn! Vanilla, pajamas, spaghetti, macaroni.",
             "gesture": "clap",
             "slide": {
               "title": "Sounds",
@@ -2081,7 +2081,7 @@
         ],
         "testPoints": [
           "In both countries, people ～. で おなじ ところを まとめ、In Japan, we ～. In Finland, people ～. で ちがいを くらべられる",
-          "カタカナ語の つよい はくの ふりかえり（EN-er-gy・CAM-er-a・i-DE-a・spa-GHET-ti）"
+          "カタカナ語の つよい はくの ふりかえり（energy（「en」・er・gy）・camera（「cam」・er・a）・idea（i・「de」・a）・spaghetti（spa・「ghet」・ti））"
         ]
       },
       "tpr": [
@@ -2130,7 +2130,7 @@
           "idea",
           "spaghetti"
         ],
-        "tipJa": "カタカナ語の ふりかえり: EN-er-gy・CAM-er-a は さいしょ、i-DE-a・spa-GHET-ti は まんなかを つよく いうよ。"
+        "tipJa": "カタカナ語の ふりかえり: energy（「en」・er・gy）・camera（「cam」・er・a） は さいしょ、idea（i・「de」・a）・spaghetti（spa・「ghet」・ti） は まんなかを つよく いうよ。"
       },
       "vocab": [
         {
@@ -2157,7 +2157,7 @@
           "emoji": "🎆"
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, That's interesting! We do it differently. Today, we make a culture comparison chart. Riko draws a big chart on the plaza board. Japan and Finland. What's the same? What's different? Aino says, In Finland, people watch fireworks on New Year's Eve. Haru says, In Japan, we eat soba on New Year's Eve. Then Kiko says, In both countries, people celebrate New Year. Say it with me. In both countries, people celebrate New Year. Fantastic! Let's read the chart. \"Culture Comparison Chart: Japan and Finland. New Year's Eve: In Japan, many people eat soba. In Finland, many people watch fireworks. School starts: April in Japan, August in Finland. Shoes at home: In both countries, people take off their shoes. Winter: Both countries have lots of snow!\" When does school start in Finland? In August. What is the same? Shoes at home and snow. Everyone claps. Look! A red light runs across the bridge. The first color is back! Iris says, Thank you, friends. Every friend is a color. Now, phonics review. Energy. EN-er-gy. Camera. CAM-er-a. Idea. i-DE-a. Spaghetti. spa-GHET-ti. One color is back. Six more to go!",
+      "teacherScript": "Hello, everyone! Last time, we said, That's interesting! We do it differently. Today, we make a culture comparison chart. Riko draws a big chart on the plaza board. Japan and Finland. What's the same? What's different? Aino says, In Finland, people watch fireworks on New Year's Eve. Haru says, In Japan, we eat soba on New Year's Eve. Then Kiko says, In both countries, people celebrate New Year. Say it with me. In both countries, people celebrate New Year. Fantastic! Let's read the chart. \"Culture Comparison Chart: Japan and Finland. New Year's Eve: In Japan, many people eat soba. In Finland, many people watch fireworks. School starts: April in Japan, August in Finland. Shoes at home: In both countries, people take off their shoes. Winter: Both countries have lots of snow!\" When does school start in Finland? In August. What is the same? Shoes at home and snow. Everyone claps. Look! A red light runs across the bridge. The first color is back! Iris says, Thank you, friends. Every friend is a color. Now, phonics review. Energy. Camera. Idea. Spaghetti. One color is back. Six more to go!",
       "conversation": {
         "scene": "Presenting a culture comparison chart",
         "sceneJa": "文化くらべ表を はっぴょうする",
@@ -2365,9 +2365,9 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Sound review! Remember these? EN-er-gy. CAM-er-a. Strong at the start. Say them with me!",
-            "subtitleJa": "おとの ふりかえり！ おぼえて いる？ EN-er-gy。CAM-er-a。さいしょが つよいね。いっしょに いおう！",
-            "subtitleEn": "Sound review! Remember these? EN-er-gy. CAM-er-a. Strong at the start. Say them with me!",
+            "say": "Sound review! Remember these? Energy. Camera. Strong at the start. Say them with me!",
+            "subtitleJa": "おとの ふりかえり！ おぼえて いる？ energy（「en」・er・gy）。camera（「cam」・er・a）。さいしょが つよいね。いっしょに いおう！",
+            "subtitleEn": "Sound review! Remember these? Energy. Camera. Strong at the start. Say them with me!",
             "gesture": "point",
             "slide": {
               "title": "Sounds",
@@ -2384,9 +2384,9 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Now i-DE-a and spa-GHET-ti. Strong in the middle. All four! Energy, camera, idea, spaghetti!",
-            "subtitleJa": "つぎは i-DE-a と spa-GHET-ti。まんなかが つよいよ。4つ ぜんぶ！ energy、camera、idea、spaghetti！",
-            "subtitleEn": "Now i-DE-a and spa-GHET-ti. Strong in the middle. All four! Energy, camera, idea, spaghetti!",
+            "say": "Now idea and spaghetti. Strong in the middle. All four! Energy, camera, idea, spaghetti!",
+            "subtitleJa": "つぎは idea（i・「de」・a） と spaghetti（spa・「ghet」・ti）。まんなかが つよいよ。4つ ぜんぶ！ energy、camera、idea、spaghetti！",
+            "subtitleEn": "Now idea and spaghetti. Strong in the middle. All four! Energy, camera, idea, spaghetti!",
             "gesture": "clap",
             "slide": {
               "title": "Sounds",
@@ -2881,9 +2881,9 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Sound time! Some Japanese words are English words, too! Fun fact. English speakers make one part strong. SU-shi. TO-fu. BEN-to.",
-            "subtitleJa": "おとの じかん！ えいごにも なった にほんごが あるよ！ おもしろい ことに、えいごを はなす ひとは 1つの ところを つよく いうの。SU-shi。TO-fu。BEN-to。",
-            "subtitleEn": "Sound time! Some Japanese words are English words, too! Fun fact. English speakers make one part strong. SU-shi. TO-fu. BEN-to.",
+            "say": "Sound time! Some Japanese words are English words, too! Fun fact. English speakers make one part strong. Sushi. Tofu. Bento.",
+            "subtitleJa": "おとの じかん！ えいごにも なった にほんごが あるよ！ おもしろい ことに、えいごを はなす ひとは 1つの ところを つよく いうの。sushi（「su」・shi）。tofu（「to」・fu）。bento（「ben」・to）。",
+            "subtitleEn": "Sound time! Some Japanese words are English words, too! Fun fact. English speakers make one part strong. Sushi. Tofu. Bento.",
             "gesture": "point",
             "slide": {
               "title": "Sounds",
@@ -2899,9 +2899,9 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Tempura. tem-PU-ra. The middle is strong. And look at the spelling. There's an m before the p. Your turn! Sushi, tofu, tempura, bento.",
-            "subtitleJa": "tempura。tem-PU-ra。まんなかが つよいよ。つづりも みて。p の まえは m だよ。あなたの ばん！ sushi、tofu、tempura、bento。",
-            "subtitleEn": "Tempura. tem-PU-ra. The middle is strong. And look at the spelling. There's an m before the p. Your turn! Sushi, tofu, tempura, bento.",
+            "say": "Tempura. The middle is strong. And look at the spelling. There's an m before the p. Your turn! Sushi, tofu, tempura, bento.",
+            "subtitleJa": "tempura。tempura（tem・「pu」・ra）。まんなかが つよいよ。つづりも みて。p の まえは m だよ。あなたの ばん！ sushi、tofu、tempura、bento。",
+            "subtitleEn": "Tempura. The middle is strong. And look at the spelling. There's an m before the p. Your turn! Sushi, tofu, tempura, bento.",
             "gesture": "clap",
             "slide": {
               "title": "Sounds",
@@ -3189,7 +3189,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, Onigiri is a kind of rice ball. Today, Kiko takes out a beautiful square cloth. Amara asks, What is it used for? Kiko says, A furoshiki is used for wrapping things. Say it with me. A furoshiki is used for wrapping things. Great! It's made of cloth. You can carry a lunch box in it. Kiko ties the corners, and it becomes a bag! Haru shows a paper fan. It's used for cooling your face. Riko shows chopsticks. They're used for eating. Let's read the labels at the Japan table. \"Japanese Tools. Furoshiki: It's used for wrapping and carrying things. It's made of cloth. You can use it again and again. Uchiwa: It's a paper fan. It's used for cooling your face on hot days. Chopsticks: They're used for eating. Please touch them and try!\" What is a furoshiki made of? Cloth. What is an uchiwa used for? Cooling your face. Now, phonics. These Japanese words are English words, too! Origami. In English, we say o-ri-GA-mi. Futon. We write f u for fu. Kimono. ki-MO-no. Emoji. We write j i for ji. Let's wrap something together!",
+      "teacherScript": "Hello, everyone! Last time, we said, Onigiri is a kind of rice ball. Today, Kiko takes out a beautiful square cloth. Amara asks, What is it used for? Kiko says, A furoshiki is used for wrapping things. Say it with me. A furoshiki is used for wrapping things. Great! It's made of cloth. You can carry a lunch box in it. Kiko ties the corners, and it becomes a bag! Haru shows a paper fan. It's used for cooling your face. Riko shows chopsticks. They're used for eating. Let's read the labels at the Japan table. \"Japanese Tools. Furoshiki: It's used for wrapping and carrying things. It's made of cloth. You can use it again and again. Uchiwa: It's a paper fan. It's used for cooling your face on hot days. Chopsticks: They're used for eating. Please touch them and try!\" What is a furoshiki made of? Cloth. What is an uchiwa used for? Cooling your face. Now, phonics. These Japanese words are English words, too! Origami. In English, we say origami. Futon. We write f u for fu. Kimono. Emoji. We write j i for ji. Let's wrap something together!",
       "conversation": {
         "scene": "Explaining Japanese tools",
         "sceneJa": "日本の どうぐを せつめいする",
@@ -3391,9 +3391,9 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Sound time! More Japanese words in English. Listen to the English way. or-i-GA-mi. FU-ton. ki-MO-no. e-MO-ji.",
-            "subtitleJa": "おとの じかん！ えいごに なった にほんごが まだ あるよ。えいごの いいかたを きいてね。or-i-GA-mi。FU-ton。ki-MO-no。e-MO-ji。",
-            "subtitleEn": "Sound time! More Japanese words in English. Listen to the English way. or-i-GA-mi. FU-ton. ki-MO-no. e-MO-ji.",
+            "say": "Sound time! More Japanese words in English. Listen to the English way. Origami. Futon. Kimono. Emoji.",
+            "subtitleJa": "おとの じかん！ えいごに なった にほんごが まだ あるよ。えいごの いいかたを きいてね。origami（or・i・「ga」・mi）。futon（「fu」・ton）。kimono（ki・「mo」・no）。emoji（e・「mo」・ji）。",
+            "subtitleEn": "Sound time! More Japanese words in English. Listen to the English way. Origami. Futon. Kimono. Emoji.",
             "gesture": "point",
             "slide": {
               "title": "Sounds",
@@ -3698,7 +3698,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, A furoshiki is used for wrapping things. Today, our new friends ask, When is the best time to visit Japan? Riko shows a photo of pink trees. You can see cherry blossoms in spring. Say it with me. You can see cherry blossoms in spring. Wonderful! Haru says, In summer, you can watch fireworks. Kiko says, I think fall is the best. The leaves turn red. Aino says, In Finland, the summer days are very long. Let's read Riko's season guide. \"Japan in Four Seasons. In spring, you can see cherry blossoms. People have picnics under the trees. In summer, you can watch fireworks and write wishes for Tanabata. In fall, the leaves turn red and yellow. In winter, you can see snow festivals in the north. Every season is special!\" What can you see in spring? Cherry blossoms. What do people write for Tanabata? Wishes. Now, phonics. These words came from Japan. Haiku. A short Japanese poem. Karaoke. In English, people say carry-OH-key. Tsunami. A very big wave from the sea. We write t s u. Samurai. SA-mu-rai. Let's write a haiku about spring!",
+      "teacherScript": "Hello, everyone! Last time, we said, A furoshiki is used for wrapping things. Today, our new friends ask, When is the best time to visit Japan? Riko shows a photo of pink trees. You can see cherry blossoms in spring. Say it with me. You can see cherry blossoms in spring. Wonderful! Haru says, In summer, you can watch fireworks. Kiko says, I think fall is the best. The leaves turn red. Aino says, In Finland, the summer days are very long. Let's read Riko's season guide. \"Japan in Four Seasons. In spring, you can see cherry blossoms. People have picnics under the trees. In summer, you can watch fireworks and write wishes for Tanabata. In fall, the leaves turn red and yellow. In winter, you can see snow festivals in the north. Every season is special!\" What can you see in spring? Cherry blossoms. What do people write for Tanabata? Wishes. Now, phonics. These words came from Japan. Haiku. A short Japanese poem. Karaoke. In English, people say karaoke. Tsunami. A very big wave from the sea. We write t s u. Samurai. Let's write a haiku about spring!",
       "conversation": {
         "scene": "Explaining Japanese seasons and events",
         "sceneJa": "日本の きせつと ぎょうじを せつめいする",
@@ -3899,9 +3899,9 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Sound time! Haiku, karaoke, tsunami, samurai. They're English words now! Listen to the English way. HAI-ku. carry-OH-key. SAM-u-rai.",
-            "subtitleJa": "おとの じかん！ haiku、karaoke、tsunami、samurai。いまでは えいごの ことばでも あるよ！ えいごの いいかたを きいてね。HAI-ku。carry-OH-key。SAM-u-rai。",
-            "subtitleEn": "Sound time! Haiku, karaoke, tsunami, samurai. They're English words now! Listen to the English way. HAI-ku. carry-OH-key. SAM-u-rai.",
+            "say": "Sound time! Haiku, karaoke, tsunami, samurai. They're English words now! Listen to the English way. Haiku. Karaoke. Samurai.",
+            "subtitleJa": "おとの じかん！ haiku、karaoke、tsunami、samurai。いまでは えいごの ことばでも あるよ！ えいごの いいかたを きいてね。haiku（「hai」・ku）。karaoke（carry・「oh」・key）。samurai（「sam」・u・rai）。",
+            "subtitleEn": "Sound time! Haiku, karaoke, tsunami, samurai. They're English words now! Listen to the English way. Haiku. Karaoke. Samurai.",
             "gesture": "point",
             "slide": {
               "title": "Sounds",
@@ -3917,9 +3917,9 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Tsunami. tsu-NA-mi. It's a word for a very big wave. Safety tip. Go to high ground with grown-ups. Spelling tip. It starts with t, s. Your turn! Haiku, karaoke, tsunami, samurai.",
-            "subtitleJa": "tsunami。tsu-NA-mi。とても おおきな なみの ことば。あんぜんの コツ。おとなと いっしょに たかい ところへ いこう。つづりの コツ。t、s で はじまるよ。あなたの ばん！ haiku、karaoke、tsunami、samurai。",
-            "subtitleEn": "Tsunami. tsu-NA-mi. It's a word for a very big wave. Safety tip. Go to high ground with grown-ups. Spelling tip. It starts with t, s. Your turn! Haiku, karaoke, tsunami, samurai.",
+            "say": "Tsunami. It's a word for a very big wave. Safety tip. Go to high ground with grown-ups. Spelling tip. It starts with t, s. Your turn! Haiku, karaoke, tsunami, samurai.",
+            "subtitleJa": "tsunami。tsunami（tsu・「na」・mi）。とても おおきな なみの ことば。あんぜんの コツ。おとなと いっしょに たかい ところへ いこう。つづりの コツ。t、s で はじまるよ。あなたの ばん！ haiku、karaoke、tsunami、samurai。",
+            "subtitleEn": "Tsunami. It's a word for a very big wave. Safety tip. Go to high ground with grown-ups. Spelling tip. It starts with t, s. Your turn! Haiku, karaoke, tsunami, samurai.",
             "gesture": "clap",
             "slide": {
               "title": "Sounds",
@@ -4204,7 +4204,7 @@
           "emoji": "🏮"
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, You can see cherry blossoms in spring. Today, everyone talks about their town. Haru stands up and says, Let me tell you about my town. Say it with me. Let me tell you about my town. Great! Haru says, My town has a big river and a famous festival. Amara asks, What's special about your town? Riko says, We have a beautiful old temple. Mateo says, My town has a big market and colorful houses. Iris says, You don't need to say your address. Just tell us about the fun places. Let's read Haru's town speech. \"Let me tell you about my town. My town has a big river. In summer, there is a famous festival by the river. People dance and eat shaved ice. There is also a judo club at the park. I go there every Saturday. My town is small, but I love it!\" What is in Haru's town? A big river. When does Haru go to judo? Every Saturday. Now, phonics. These words came from Japan, too. Judo. We write j u. Manga. Japanese comics. Anime. In English, people say AN-i-may. Ninja. We write j a. Let's tell our friends more about Japan!",
+      "teacherScript": "Hello, everyone! Last time, we said, You can see cherry blossoms in spring. Today, everyone talks about their town. Haru stands up and says, Let me tell you about my town. Say it with me. Let me tell you about my town. Great! Haru says, My town has a big river and a famous festival. Amara asks, What's special about your town? Riko says, We have a beautiful old temple. Mateo says, My town has a big market and colorful houses. Iris says, You don't need to say your address. Just tell us about the fun places. Let's read Haru's town speech. \"Let me tell you about my town. My town has a big river. In summer, there is a famous festival by the river. People dance and eat shaved ice. There is also a judo club at the park. I go there every Saturday. My town is small, but I love it!\" What is in Haru's town? A big river. When does Haru go to judo? Every Saturday. Now, phonics. These words came from Japan, too. Judo. We write j u. Manga. Japanese comics. Anime. In English, people say anime. Ninja. We write j a. Let's tell our friends more about Japan!",
       "conversation": {
         "scene": "Telling friends about our towns",
         "sceneJa": "じぶんの まちを しょうかいする",
@@ -4405,9 +4405,9 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Sound time! Judo, manga, anime, ninja. English speakers love these words! The English way. JU-do. MAN-ga. NIN-ja.",
-            "subtitleJa": "おとの じかん！ judo、manga、anime、ninja。えいごを はなす ひとが だいすきな ことば！ えいごの いいかた。JU-do。MAN-ga。NIN-ja。",
-            "subtitleEn": "Sound time! Judo, manga, anime, ninja. English speakers love these words! The English way. JU-do. MAN-ga. NIN-ja.",
+            "say": "Sound time! Judo, manga, anime, ninja. English speakers love these words! The English way. Judo. Manga. Ninja.",
+            "subtitleJa": "おとの じかん！ judo、manga、anime、ninja。えいごを はなす ひとが だいすきな ことば！ えいごの いいかた。judo（「ju」・do）。manga（「man」・ga）。ninja（「nin」・ja）。",
+            "subtitleEn": "Sound time! Judo, manga, anime, ninja. English speakers love these words! The English way. Judo. Manga. Ninja.",
             "gesture": "point",
             "slide": {
               "title": "Sounds",
@@ -4423,9 +4423,9 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Anime. AN-i-may. Strong at the start! Spelling tip. Judo and ninja use the letter j. Your turn! Judo, manga, anime, ninja.",
-            "subtitleJa": "anime。AN-i-may。さいしょが つよいよ！ つづりの コツ。judo と ninja は j の もじを つかうよ。あなたの ばん！ judo、manga、anime、ninja。",
-            "subtitleEn": "Anime. AN-i-may. Strong at the start! Spelling tip. Judo and ninja use the letter j. Your turn! Judo, manga, anime, ninja.",
+            "say": "Anime. Strong at the start! Spelling tip. Judo and ninja use the letter j. Your turn! Judo, manga, anime, ninja.",
+            "subtitleJa": "anime。anime（「an」・i・may）。さいしょが つよいよ！ つづりの コツ。judo と ninja は j の もじを つかうよ。あなたの ばん！ judo、manga、anime、ninja。",
+            "subtitleEn": "Anime. Strong at the start! Spelling tip. Judo and ninja use the letter j. Your turn! Judo, manga, anime, ninja.",
             "gesture": "clap",
             "slide": {
               "title": "Sounds",
@@ -4635,7 +4635,7 @@
         ],
         "testPoints": [
           "Welcome to ～! Let me show you around. で あんないを はじめ、This is ～. You can ～ here. で ばしょを せつめいできる",
-          "英語に なった 日本語と カタカナ語の ふりかえり（tempura・emoji・tsunami・AL-ler-gy・mu-SE-um）"
+          "英語に なった 日本語と カタカナ語の ふりかえり（tempura・emoji・tsunami・allergy（「al」・ler・gy）・museum（mu・「se」・um））"
         ]
       },
       "tpr": [
@@ -4687,7 +4687,7 @@
           "allergy",
           "museum"
         ],
-        "tipJa": "ふりかえり: tempura は p の まえが m、emoji は ji、tsunami は tsu。カタカナ語の allergy は AL-ler-gy、museum は mu-SE-um と つよく いうよ。"
+        "tipJa": "ふりかえり: tempura は p の まえが m、emoji は ji、tsunami は tsu。カタカナ語の allergy は 「al」・ler・gy、museum は mu・「se」・um と つよく いうよ。"
       },
       "vocab": [
         {
@@ -4715,7 +4715,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, Let me tell you about my town. Today, we make a Japan guide video with Iris's camera. Birimo is the camera operator. Kiko smiles at the camera and says, Welcome to Japan! Let me show you around. Say it with me. Welcome to Japan! Let me show you around. Fantastic! Riko shows a picture of a shrine. This is a shrine. You can make a wish here. Haru shows tempura and onigiri. At the end, everyone waves. Thank you for watching! See you in Japan! Oh no, Birimo's camera is upside down! Let's try again. Let's read the video plan. \"Japan Guide Video Plan. Scene one: Kiko says welcome. Scene two: Riko shows a shrine. Scene three: Haru explains tempura and onigiri. Scene four: Everyone shows origami and emoji cards. Last scene: Everyone waves and says goodbye. Camera: Birimo. Please hold the camera the right way!\" Who shows a shrine? Riko. Who holds the camera? Birimo. After the video, an orange light runs across the bridge. The second color is back! Now, phonics review. Tempura. Before p, write m. Emoji. We write j i. Tsunami. We write t s u. Allergy. AL-ler-gy. Museum. mu-SE-um. Two colors are back. Let's keep going!",
+      "teacherScript": "Hello, everyone! Last time, we said, Let me tell you about my town. Today, we make a Japan guide video with Iris's camera. Birimo is the camera operator. Kiko smiles at the camera and says, Welcome to Japan! Let me show you around. Say it with me. Welcome to Japan! Let me show you around. Fantastic! Riko shows a picture of a shrine. This is a shrine. You can make a wish here. Haru shows tempura and onigiri. At the end, everyone waves. Thank you for watching! See you in Japan! Oh no, Birimo's camera is upside down! Let's try again. Let's read the video plan. \"Japan Guide Video Plan. Scene one: Kiko says welcome. Scene two: Riko shows a shrine. Scene three: Haru explains tempura and onigiri. Scene four: Everyone shows origami and emoji cards. Last scene: Everyone waves and says goodbye. Camera: Birimo. Please hold the camera the right way!\" Who shows a shrine? Riko. Who holds the camera? Birimo. After the video, an orange light runs across the bridge. The second color is back! Now, phonics review. Tempura. Before p, write m. Emoji. We write j i. Tsunami. We write t s u. Allergy. Museum. Two colors are back. Let's keep going!",
       "conversation": {
         "scene": "Making a Japan guide video",
         "sceneJa": "日本しょうかいビデオを つくる",
@@ -4941,9 +4941,9 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Now the strong parts. AL-ler-gy. Strong at the start. mu-SE-um. Strong in the middle. Your turn! Allergy, museum.",
-            "subtitleJa": "つぎは つよい ところ。AL-ler-gy。さいしょが つよい。mu-SE-um。まんなかが つよい。あなたの ばん！ allergy、museum。",
-            "subtitleEn": "Now the strong parts. AL-ler-gy. Strong at the start. mu-SE-um. Strong in the middle. Your turn! Allergy, museum.",
+            "say": "Now the strong parts. Allergy. Strong at the start. Museum. Strong in the middle. Your turn! Allergy, museum.",
+            "subtitleJa": "つぎは つよい ところ。allergy（「al」・ler・gy）。さいしょが つよい。museum（mu・「se」・um）。まんなかが つよい。あなたの ばん！ allergy、museum。",
+            "subtitleEn": "Now the strong parts. Allergy. Strong at the start. Museum. Strong in the middle. Your turn! Allergy, museum.",
             "gesture": "clap",
             "slide": {
               "title": "Sounds",
@@ -7176,7 +7176,7 @@
         ],
         "testPoints": [
           "I think ～. First, ～. Second, ～. で いけんと りゆう 2つを はっぴょうし、Do you agree? と きける",
-          "まとめ: よわく いう can・of、英語に なった 日本語（ninja）、カタカナと ちがう 強勢（VI-ta-min）"
+          "まとめ: よわく いう can・of、英語に なった 日本語（ninja）、カタカナと ちがう 強勢（vitamin（「vi」・ta・min））"
         ]
       },
       "tpr": [
@@ -7252,7 +7252,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, First, it's fun. Second, it's good for our health. Today is Opinion Corner on the Rainbow Bridge! There is a little stage in the middle of Friendship Plaza. Each friend gives an opinion with two reasons. Kiko goes first. I think picnics are the best. First, the food is tasty. Second, we can play outside. Say it with me. I think picnics are the best. First, the food is tasty. Second, we can play outside. Fantastic! Then Kiko says, Thank you for listening. Do you agree? Mateo says, That's a good point! Kiko says, Thank you. Look! The bridge is shining. The yellow color is back! Let's read the Opinion Corner program. \"Opinion Corner on the Bridge. Speaker one, Kiko: Picnics are the best. Speaker two, Mateo: Drawing is a great hobby. Speaker three, Aino: Everyone should try a sauna. Speaker four, Birimo: Snacks are important. Each speaker has one minute. Please listen quietly and clap at the end.\" How long does each speaker have? One minute. What is Mateo's topic? Drawing. Now, phonics. We can SEE FIREWORKS in SUMMER. Can is soft. What do you THINK of my IDEA? Of is tiny. Ninja. English speakers use this Japanese word too. Vitamin. VI-ta-min. Say the VI part strongly. Great speeches, everyone!",
+      "teacherScript": "Hello, everyone! Last time, we said, First, it's fun. Second, it's good for our health. Today is Opinion Corner on the Rainbow Bridge! There is a little stage in the middle of Friendship Plaza. Each friend gives an opinion with two reasons. Kiko goes first. I think picnics are the best. First, the food is tasty. Second, we can play outside. Say it with me. I think picnics are the best. First, the food is tasty. Second, we can play outside. Fantastic! Then Kiko says, Thank you for listening. Do you agree? Mateo says, That's a good point! Kiko says, Thank you. Look! The bridge is shining. The yellow color is back! Let's read the Opinion Corner program. \"Opinion Corner on the Bridge. Speaker one, Kiko: Picnics are the best. Speaker two, Mateo: Drawing is a great hobby. Speaker three, Aino: Everyone should try a sauna. Speaker four, Birimo: Snacks are important. Each speaker has one minute. Please listen quietly and clap at the end.\" How long does each speaker have? One minute. What is Mateo's topic? Drawing. Now, phonics. We can SEE FIREWORKS in SUMMER. Can is soft. What do you THINK of my IDEA? Of is tiny. Ninja. English speakers use this Japanese word too. Vitamin. Say the VI part strongly. Great speeches, everyone!",
       "conversation": {
         "scene": "Opinion Corner on a small stage in Friendship Plaza",
         "sceneJa": "はしの ひろばの ちいさな ステージで、いけん はっぴょう コーナー",
@@ -7478,9 +7478,9 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Ninja is a Japanese word in English, too. NIN-ja. And vitamin. VI-ta-min. The first part is strong, the rest is short. Your turn! Ninja. Vitamin.",
-            "subtitleJa": "ninja は 英語でも つかう 日本の ことば。NIN-ja。そして vitamin。VI-ta-min。さいしょが つよくて、あとは みじかく。あなたの ばん！ ninja。vitamin。",
-            "subtitleEn": "Ninja is a Japanese word in English, too. NIN-ja. And vitamin. VI-ta-min. The first part is strong, the rest is short. Your turn! Ninja. Vitamin.",
+            "say": "Ninja is a Japanese word in English, too. Ninja. And vitamin. The first part is strong, the rest is short. Your turn! Ninja. Vitamin.",
+            "subtitleJa": "ninja は 英語でも つかう 日本の ことば。ninja（「nin」・ja）。そして vitamin。vitamin（「vi」・ta・min）。さいしょが つよくて、あとは みじかく。あなたの ばん！ ninja。vitamin。",
+            "subtitleEn": "Ninja is a Japanese word in English, too. Ninja. And vitamin. The first part is strong, the rest is short. Your turn! Ninja. Vitamin.",
             "gesture": "mime",
             "slide": {
               "title": "Sounds",
@@ -9735,7 +9735,7 @@
         ],
         "testPoints": [
           "It's made of ～. / It's used for ～. で せつめいし、You should ～. で アドバイス できる",
-          "まとめ: keep in touch（つながる）・to（よわく）・origami（英語に なった 日本語）・VID-e-o（強勢）"
+          "まとめ: keep in touch（つながる）・to（よわく）・origami（英語に なった 日本語）・video（「vid」・e・o／強勢）"
         ]
       },
       "tpr": [
@@ -9812,7 +9812,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, Have you ever made sushi? Today, we use two big skills from Stage 3. We explain, and we give advice. Do you remember the Green Laboratory? We said, This chair is made of wood. And in the Village of Springs, we said, You should drink more water. Now, Riko shows Aino an origami frog. It's made of paper. You should try it! Say it with me. It's made of paper. You should try it! Wonderful! Then Haru shows Mateo a kendama. This is a kendama. It's used for playing. Mateo tries, but the ball falls. Haru says, It's a little difficult. You should practice every day. Let's read the label on the kendama box. \"Kendama. A Japanese toy. It's made of wood. There is a ball on a string and three cups. Swing the ball up and catch it in a cup. It looks easy, but it's difficult at first. Practice for ten minutes every day. Soon you can do amazing tricks!\" What is it made of? Wood. How many cups are there? Three. Look! The bridge is shining. The green color is back! Now, phonics. Keep in touch. Kee-pin-touch. I want to SWIM in the SEA. To is weak. Origami. English speakers use this Japanese word too. Video. VID-e-o. Say the VID part strongly. You should try it, too!",
+      "teacherScript": "Hello, everyone! Last time, we said, Have you ever made sushi? Today, we use two big skills from Stage 3. We explain, and we give advice. Do you remember the Green Laboratory? We said, This chair is made of wood. And in the Village of Springs, we said, You should drink more water. Now, Riko shows Aino an origami frog. It's made of paper. You should try it! Say it with me. It's made of paper. You should try it! Wonderful! Then Haru shows Mateo a kendama. This is a kendama. It's used for playing. Mateo tries, but the ball falls. Haru says, It's a little difficult. You should practice every day. Let's read the label on the kendama box. \"Kendama. A Japanese toy. It's made of wood. There is a ball on a string and three cups. Swing the ball up and catch it in a cup. It looks easy, but it's difficult at first. Practice for ten minutes every day. Soon you can do amazing tricks!\" What is it made of? Wood. How many cups are there? Three. Look! The bridge is shining. The green color is back! Now, phonics. Keep in touch. Kee-pin-touch. I want to SWIM in the SEA. To is weak. Origami. English speakers use this Japanese word too. Video. Say the VID part strongly. You should try it, too!",
       "conversation": {
         "scene": "The friends explain Japanese toys and give advice",
         "sceneJa": "日本の おもちゃを せつめいして、アドバイス する",
@@ -10037,9 +10037,9 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Origami is a Japanese word in English, too. Or-i-GA-mi. And video. VID-e-o. In video, the first part is strong. Your turn! Origami. Video.",
-            "subtitleJa": "origami は 英語でも つかう 日本の ことば。Or-i-GA-mi。そして video。VID-e-o。video は さいしょが つよいよ。あなたの ばん！ origami。video。",
-            "subtitleEn": "Origami is a Japanese word in English, too. Or-i-GA-mi. And video. VID-e-o. In video, the first part is strong. Your turn! Origami. Video.",
+            "say": "Origami is a Japanese word in English, too. Origami. And video. In video, the first part is strong. Your turn! Origami. Video.",
+            "subtitleJa": "origami は 英語でも つかう 日本の ことば。Origami（or・i・「ga」・mi）。そして video。video（「vid」・e・o）。video は さいしょが つよいよ。あなたの ばん！ origami。video。",
+            "subtitleEn": "Origami is a Japanese word in English, too. Origami. And video. In video, the first part is strong. Your turn! Origami. Video.",
             "gesture": "mime",
             "slide": {
               "title": "Sounds",
@@ -12568,9 +12568,9 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "And haiku, a short poem from Japan. English speakers say HAI-ku. Your turn! Disagreement. Nice to meet you. Can I ask a question? Haiku.",
-            "subtitleJa": "それから haiku、日本の みじかい し。英語では HAI-ku と いうよ。あなたの ばん！ disagreement。nice to meet you。can I ask a question？ haiku。",
-            "subtitleEn": "And haiku, a short poem from Japan. English speakers say HAI-ku. Your turn! Disagreement. Nice to meet you. Can I ask a question? Haiku.",
+            "say": "And haiku, a short poem from Japan. English speakers say haiku. Your turn! Disagreement. Nice to meet you. Can I ask a question? Haiku.",
+            "subtitleJa": "それから haiku、日本の みじかい し。英語では haiku（「hai」・ku） と いうよ。あなたの ばん！ disagreement。nice to meet you。can I ask a question？ haiku。",
+            "subtitleEn": "And haiku, a short poem from Japan. English speakers say haiku. Your turn! Disagreement. Nice to meet you. Can I ask a question? Haiku.",
             "gesture": "mime",
             "slide": {
               "title": "Sounds",
@@ -12832,7 +12832,7 @@
           "could you",
           "thankfulness"
         ],
-        "tipJa": "piano は pi-AN-o と AN を つよく。sushi は 英語でも つかう 日本語。Let's ask them to help の them は よわく。could you は「クッジュー」。thank＋ful＋ness で thankfulness だよ。"
+        "tipJa": "piano は pi・「an」・o と AN を つよく。sushi は 英語でも つかう 日本語。Let's ask them to help の them は よわく。could you は「クッジュー」。thank＋ful＋ness で thankfulness だよ。"
       },
       "vocab": [
         {
@@ -12860,7 +12860,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, Welcome to the friendship festival! The festival was a big success. Now, our new friends are going home soon. So we're writing letters. Haru writes to his pen pal Leo, and Riko writes to Aino. Haru starts his letter like this. Dear friend, thank you for sharing your culture with me. Say it with me. Dear friend, thank you for sharing your culture with me. Great! Then he writes, I enjoyed learning about your school. At the end, he writes, Please write back soon. Your friend, Haru. Remember, we don't write our address or our school name. Let's read Riko's letter to Aino. \"Dear Aino, Thank you for sharing your culture with me. I enjoyed learning about your school. I was surprised to hear you start school at age seven! Your winter game was so much fun. Someday, I want to see the long summer days in Finland. Could you send me a photo of the snow? Please write back soon. Your friend, Riko\" When do children in Finland start school? At age seven. What does Riko ask for? A photo of the snow. Now, phonics. Piano. pi-AN-o. Sushi. A Japanese word in English. Let's ask them to help. Them is small and quick. Could you. Could-joo. Thankfulness. Thank plus ful plus ness. My heart is full of thankfulness!",
+      "teacherScript": "Hello, everyone! Last time, we said, Welcome to the friendship festival! The festival was a big success. Now, our new friends are going home soon. So we're writing letters. Haru writes to his pen pal Leo, and Riko writes to Aino. Haru starts his letter like this. Dear friend, thank you for sharing your culture with me. Say it with me. Dear friend, thank you for sharing your culture with me. Great! Then he writes, I enjoyed learning about your school. At the end, he writes, Please write back soon. Your friend, Haru. Remember, we don't write our address or our school name. Let's read Riko's letter to Aino. \"Dear Aino, Thank you for sharing your culture with me. I enjoyed learning about your school. I was surprised to hear you start school at age seven! Your winter game was so much fun. Someday, I want to see the long summer days in Finland. Could you send me a photo of the snow? Please write back soon. Your friend, Riko\" When do children in Finland start school? At age seven. What does Riko ask for? A photo of the snow. Now, phonics. Piano. Sushi. A Japanese word in English. Let's ask them to help. Them is small and quick. Could you. Could-joo. Thankfulness. Thank plus ful plus ness. My heart is full of thankfulness!",
       "conversation": {
         "scene": "Writing thank-you letters to new friends",
         "sceneJa": "あたらしい ともだちに おれいの てがみを かく",
@@ -13062,9 +13062,9 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Sound review! Piano. Pi-AN-o. The middle is strong. Sushi, SU-shi. In Let's ask them to help, them is weak and quick. Could you sounds like could-joo.",
-            "subtitleJa": "おとの ふりかえり！ piano は pi-AN-o。まんなかが つよいよ。sushi は SU-shi。Let's ask them to help の them は よわく みじかく。could you は「クッジュー」みたいに きこえるよ。",
-            "subtitleEn": "Sound review! Piano. Pi-AN-o. The middle is strong. Sushi, SU-shi. In Let's ask them to help, them is weak and quick. Could you sounds like could-joo.",
+            "say": "Sound review! Piano. The middle is strong. Sushi. In Let's ask them to help, them is weak and quick. Could you sounds like could-joo.",
+            "subtitleJa": "おとの ふりかえり！ piano は pi・「an」・o。まんなかが つよいよ。sushi は 「su」・shi。Let's ask them to help の them は よわく みじかく。could you は「クッジュー」みたいに きこえるよ。",
+            "subtitleEn": "Sound review! Piano. The middle is strong. Sushi. In Let's ask them to help, them is weak and quick. Could you sounds like could-joo.",
             "gesture": "point",
             "slide": {
               "title": "Sounds",
@@ -13345,7 +13345,7 @@
           "take care",
           "unhelpful"
         ],
-        "tipJa": "calendar は CAL-en-dar と CAL を つよく。kimono は 英語でも つかう 日本語。rice or bread の or は よわく。take care は k の おとを 1かいだけ。un＋help＋ful で unhelpful だよ。"
+        "tipJa": "calendar は 「cal」・en・dar と CAL を つよく。kimono は 英語でも つかう 日本語。rice or bread の or は よわく。take care は k の おとを 1かいだけ。un＋help＋ful で unhelpful だよ。"
       },
       "vocab": [
         {
@@ -13374,7 +13374,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, Dear friend, thank you for sharing your culture with me. Today, Iris has an idea. She says, This bridge connects many countries. Let's make a question box for children around the world! Good questions help us learn. Kiko asks her first question. What do children in your country do for fun? Say it with me. What do children in your country do for fun? Excellent! Haru asks, What time does school start in your country? Riko asks, What's a popular food in your country? Mateo answers, Tacos are popular in Mexico. Then Riko asks a follow-up question. What do you put in your tacos? Let's read the card on the question box. \"The World Question Box. Write one question on a card. Ask about school, food, games, or holidays. Good questions start with What, When, Where, Why, or How. Please don't ask for names or addresses. Every week, children from other countries will answer. Then you can ask a follow-up question!\" What words do good questions start with? What, When, Where, Why, or How. What should you not ask for? Names or addresses. Now, phonics. Calendar. CAL-en-dar. Kimono. A Japanese word in English. Do you want rice or bread? Or is small and quick. Take care. Say the k sound only once. Unhelpful. Un plus help plus ful. Keep asking good questions!",
+      "teacherScript": "Hello, everyone! Last time, we said, Dear friend, thank you for sharing your culture with me. Today, Iris has an idea. She says, This bridge connects many countries. Let's make a question box for children around the world! Good questions help us learn. Kiko asks her first question. What do children in your country do for fun? Say it with me. What do children in your country do for fun? Excellent! Haru asks, What time does school start in your country? Riko asks, What's a popular food in your country? Mateo answers, Tacos are popular in Mexico. Then Riko asks a follow-up question. What do you put in your tacos? Let's read the card on the question box. \"The World Question Box. Write one question on a card. Ask about school, food, games, or holidays. Good questions start with What, When, Where, Why, or How. Please don't ask for names or addresses. Every week, children from other countries will answer. Then you can ask a follow-up question!\" What words do good questions start with? What, When, Where, Why, or How. What should you not ask for? Names or addresses. Now, phonics. Calendar. Kimono. A Japanese word in English. Do you want rice or bread? Or is small and quick. Take care. Say the k sound only once. Unhelpful. Un plus help plus ful. Keep asking good questions!",
       "conversation": {
         "scene": "Making a question box for children around the world",
         "sceneJa": "せかいの 子どもへの しつもんばこを つくる",
@@ -13581,9 +13581,9 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Sound review! Calendar. CAL-en-dar. Kimono, ki-MO-no. In rice or bread, or is weak. Take care has just one k sound. Tay-care.",
-            "subtitleJa": "おとの ふりかえり！ calendar は CAL-en-dar、さいしょが つよいよ。kimono は ki-MO-no。rice or bread の or は よわく。take care の k の おとは 1かい だけ。テイケア。",
-            "subtitleEn": "Sound review! Calendar. CAL-en-dar. Kimono, ki-MO-no. In rice or bread, or is weak. Take care has just one k sound. Tay-care.",
+            "say": "Sound review! Calendar. Kimono. In rice or bread, or is weak. Take care has just one k sound. Tay-care.",
+            "subtitleJa": "おとの ふりかえり！ calendar は 「cal」・en・dar、さいしょが つよいよ。kimono は ki・「mo」・no。rice or bread の or は よわく。take care の k の おとは 1かい だけ。テイケア。",
+            "subtitleEn": "Sound review! Calendar. Kimono. In rice or bread, or is weak. Take care has just one k sound. Tay-care.",
             "gesture": "point",
             "slide": {
               "title": "Sounds",
@@ -13864,7 +13864,7 @@
           "made of",
           "unhappiness"
         ],
-        "tipJa": "hamburger は HAM-bur-ger と HAM を つよく。judo は 英語でも つかう 日本語。lunch at school の at は よわく。made of は「メイダヴ」と つながる。un＋happy＋ness で unhappiness（y を i に）だよ。"
+        "tipJa": "hamburger は 「ham」・bur・ger と HAM を つよく。judo は 英語でも つかう 日本語。lunch at school の at は よわく。made of は「メイダヴ」と つながる。un＋happy＋ness で unhappiness（y を i に）だよ。"
       },
       "vocab": [
         {
@@ -13892,7 +13892,7 @@
           "emoji": "🏝️"
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, What do children in your country do for fun? Today, we are writing an introduction to Japan for the World Question Box. Riko starts with a big fact. Japan has four seasons. Say it with me. Japan has four seasons. Wonderful! Then she writes about her town. In my town, there is a big festival in summer. A good introduction has a beginning, some facts, and an ending. Let's read Riko's draft. \"My Japan. Japan has four seasons. In spring, you can see cherry blossoms. In summer, we watch fireworks. In fall, the leaves turn red and yellow. In winter, it snows in many places. In my town, there is a big festival in summer. People in Japan say itadakimasu before meals. It means thank you for the food. Please visit Japan someday!\" What can you see in spring? Cherry blossoms. What does itadakimasu mean? Thank you for the food. Count the sentences. There are nine. Perfect! Now, phonics. Hamburger. HAM-bur-ger. Judo. A Japanese word in English. We eat lunch at school. At is small and quick. Made of. Made-of, the words hold hands. Unhappiness. Un plus happy, change the y to i, plus ness. Japan is a wonderful place to introduce!",
+      "teacherScript": "Hello, everyone! Last time, we said, What do children in your country do for fun? Today, we are writing an introduction to Japan for the World Question Box. Riko starts with a big fact. Japan has four seasons. Say it with me. Japan has four seasons. Wonderful! Then she writes about her town. In my town, there is a big festival in summer. A good introduction has a beginning, some facts, and an ending. Let's read Riko's draft. \"My Japan. Japan has four seasons. In spring, you can see cherry blossoms. In summer, we watch fireworks. In fall, the leaves turn red and yellow. In winter, it snows in many places. In my town, there is a big festival in summer. People in Japan say itadakimasu before meals. It means thank you for the food. Please visit Japan someday!\" What can you see in spring? Cherry blossoms. What does itadakimasu mean? Thank you for the food. Count the sentences. There are nine. Perfect! Now, phonics. Hamburger. Judo. A Japanese word in English. We eat lunch at school. At is small and quick. Made of. Made-of, the words hold hands. Unhappiness. Un plus happy, change the y to i, plus ness. Japan is a wonderful place to introduce!",
       "conversation": {
         "scene": "Writing an introduction to Japan",
         "sceneJa": "日本の しょうかい文を かく",
@@ -14095,9 +14095,9 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Sound review! Hamburger. HAM-bur-ger. Judo, JU-do. In We eat lunch at school, at is weak and quick. Made of sounds like may-dov.",
-            "subtitleJa": "おとの ふりかえり！ hamburger は HAM-bur-ger。judo は JU-do。We eat lunch at school の at は よわく みじかく。made of は「メイダヴ」みたいに きこえるよ。",
-            "subtitleEn": "Sound review! Hamburger. HAM-bur-ger. Judo, JU-do. In We eat lunch at school, at is weak and quick. Made of sounds like may-dov.",
+            "say": "Sound review! Hamburger. Judo. In We eat lunch at school, at is weak and quick. Made of sounds like may-dov.",
+            "subtitleJa": "おとの ふりかえり！ hamburger は 「ham」・bur・ger。judo は 「ju」・do。We eat lunch at school の at は よわく みじかく。made of は「メイダヴ」みたいに きこえるよ。",
+            "subtitleEn": "Sound review! Hamburger. Judo. In We eat lunch at school, at is weak and quick. Made of sounds like may-dov.",
             "gesture": "point",
             "slide": {
               "title": "Sounds",
@@ -14378,7 +14378,7 @@
           "all over",
           "disrespectful"
         ],
-        "tipJa": "pajamas は pa-JA-mas と JA を つよく。manga は 英語でも つかう 日本語。think of の of は よわく。all over は「オーロウヴァー」と つながる。dis＋respect＋ful で disrespectful だよ。"
+        "tipJa": "pajamas は pa・「ja」・mas と JA を つよく。manga は 英語でも つかう 日本語。think of の of は よわく。all over は「オーロウヴァー」と つながる。dis＋respect＋ful で disrespectful だよ。"
       },
       "vocab": [
         {
@@ -14405,7 +14405,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, Japan has four seasons. Today is our goodbye walk on the Rainbow Bridge. Kiko gives Amara a little box of mochi. She explains, Mochi is a kind of rice cake. I think you'll love it because it's soft and sweet. Say it with me. Mochi is a kind of rice cake. I think you'll love it because it's soft and sweet. Great! Haru adds, We eat it to celebrate New Year. Amara says, Asante! That means thank you. Then Birimo stops and points far away. Look! What's that light over there? Riko says, It must be a lighthouse! Iris smiles and says, Yes. That is the Lighthouse of Ideas. Let's read Iris's goodbye card. \"Dear friends, Thank you for visiting the Rainbow Bridge. You shared your food, your games, and your kind words. Now six colors are bright again. Tomorrow, the last color will come back. Far away, you can see a light. It shines from a lighthouse by the sea. Follow the light, and keep sharing your ideas. Love, Iris\" How many colors are bright now? Six. Where does the light come from? A lighthouse by the sea. Now, phonics. Pajamas. pa-JA-mas. Manga. A Japanese word in English. What do you think of my idea? Of is small and quick. All over. All-over, the words hold hands. Disrespectful. Dis plus respect plus ful. What a beautiful goodbye walk!",
+      "teacherScript": "Hello, everyone! Last time, we said, Japan has four seasons. Today is our goodbye walk on the Rainbow Bridge. Kiko gives Amara a little box of mochi. She explains, Mochi is a kind of rice cake. I think you'll love it because it's soft and sweet. Say it with me. Mochi is a kind of rice cake. I think you'll love it because it's soft and sweet. Great! Haru adds, We eat it to celebrate New Year. Amara says, Asante! That means thank you. Then Birimo stops and points far away. Look! What's that light over there? Riko says, It must be a lighthouse! Iris smiles and says, Yes. That is the Lighthouse of Ideas. Let's read Iris's goodbye card. \"Dear friends, Thank you for visiting the Rainbow Bridge. You shared your food, your games, and your kind words. Now six colors are bright again. Tomorrow, the last color will come back. Far away, you can see a light. It shines from a lighthouse by the sea. Follow the light, and keep sharing your ideas. Love, Iris\" How many colors are bright now? Six. Where does the light come from? A lighthouse by the sea. Now, phonics. Pajamas. Manga. A Japanese word in English. What do you think of my idea? Of is small and quick. All over. All-over, the words hold hands. Disrespectful. Dis plus respect plus ful. What a beautiful goodbye walk!",
       "conversation": {
         "scene": "A goodbye walk on the Rainbow Bridge",
         "sceneJa": "にじの架け橋の さよなら さんぽ",
@@ -14606,9 +14606,9 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Sound review! Pajamas. Pa-JA-mas. Manga, MAN-ga. In What do you think of my idea, of is weak. All over sounds like aw-low-ver.",
-            "subtitleJa": "おとの ふりかえり！ pajamas は pa-JA-mas。manga は MAN-ga。What do you think of my idea の of は よわく。all over は「オーロウヴァー」みたいに きこえるよ。",
-            "subtitleEn": "Sound review! Pajamas. Pa-JA-mas. Manga, MAN-ga. In What do you think of my idea, of is weak. All over sounds like aw-low-ver.",
+            "say": "Sound review! Pajamas. Manga. In What do you think of my idea, of is weak. All over sounds like aw-low-ver.",
+            "subtitleJa": "おとの ふりかえり！ pajamas は pa・「ja」・mas。manga は 「man」・ga。What do you think of my idea の of は よわく。all over は「オーロウヴァー」みたいに きこえるよ。",
+            "subtitleEn": "Sound review! Pajamas. Manga. In What do you think of my idea, of is weak. All over sounds like aw-low-ver.",
             "gesture": "point",
             "slide": {
               "title": "Sounds",
@@ -14893,7 +14893,7 @@
           "unkindness",
           "friendliness"
         ],
-        "tipJa": "ワールド28 の まとめ: volunteer は vol-un-TEER と さいごを つよく。karaoke は 英語でも つかう 日本語。summer and winter の and は よわく。keep in touch は「キーピンタッチ」。un＋kind＋ness で unkindness、friendly＋ness で friendliness（y を i に）。"
+        "tipJa": "ワールド28 の まとめ: volunteer は vol・un・「teer」 と さいごを つよく。karaoke は 英語でも つかう 日本語。summer and winter の and は よわく。keep in touch は「キーピンタッチ」。un＋kind＋ness で unkindness、friendly＋ness で friendliness（y を i に）。"
       },
       "vocab": [
         {
@@ -14920,7 +14920,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, Mochi is a kind of rice cake. I think you'll love it because it's soft and sweet. Today is the grand finale on the Rainbow Bridge. All our friends stand together. Aino says Moi, Amara says Jambo, and Mateo says Hola. They are different words, but they all mean hello. Haru says, Our languages are different, but our hearts are the same. Say it with me. Our languages are different, but our hearts are the same. Fantastic! Suddenly, the last color comes back. Violet! Now the bridge shines in all seven colors. Iris gives us a special badge. Let's read it. \"Rainbow Bridge Friendship Badge. This badge is for Haru, Riko, Kiko, and Birimo. You explained Japan, shared your opinions, and listened to new friends. You made the bridge shine again. Congratulations! You finished Stage 3. Keep in touch with your friends, and keep your hearts open. From Iris\" What color came back last? Violet. What did they finish? Stage 3. We say, Thank you, Iris! Thank you, everyone! Then we look at the light far away. Next stop, the Lighthouse of Ideas! Now, phonics. Volunteer. vol-un-TEER. Karaoke. A Japanese word in English. I like summer and winter. And is small and quick. Keep in touch. Keep-in-touch. Unkindness. Un plus kind plus ness. Friendliness. Friendly, change the y to i, plus ness. See you at the lighthouse!",
+      "teacherScript": "Hello, everyone! Last time, we said, Mochi is a kind of rice cake. I think you'll love it because it's soft and sweet. Today is the grand finale on the Rainbow Bridge. All our friends stand together. Aino says Moi, Amara says Jambo, and Mateo says Hola. They are different words, but they all mean hello. Haru says, Our languages are different, but our hearts are the same. Say it with me. Our languages are different, but our hearts are the same. Fantastic! Suddenly, the last color comes back. Violet! Now the bridge shines in all seven colors. Iris gives us a special badge. Let's read it. \"Rainbow Bridge Friendship Badge. This badge is for Haru, Riko, Kiko, and Birimo. You explained Japan, shared your opinions, and listened to new friends. You made the bridge shine again. Congratulations! You finished Stage 3. Keep in touch with your friends, and keep your hearts open. From Iris\" What color came back last? Violet. What did they finish? Stage 3. We say, Thank you, Iris! Thank you, everyone! Then we look at the light far away. Next stop, the Lighthouse of Ideas! Now, phonics. Volunteer. Karaoke. A Japanese word in English. I like summer and winter. And is small and quick. Keep in touch. Keep-in-touch. Unkindness. Un plus kind plus ness. Friendliness. Friendly, change the y to i, plus ness. See you at the lighthouse!",
       "conversation": {
         "scene": "The grand finale on the Rainbow Bridge",
         "sceneJa": "にじの架け橋の 上で ステージ3 の グランドフィナーレ",
@@ -15123,9 +15123,9 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Big sound review! Volunteer. Vol-un-TEER. The end is strong. Karaoke, carry-OH-key. In I like summer and winter, and is weak. Keep in touch sounds like kee-pin-touch.",
-            "subtitleJa": "おとの だい ふりかえり！ volunteer は vol-un-TEER。さいごが つよいよ。karaoke は carry-OH-key。I like summer and winter の and は よわく。keep in touch は「キーピンタッチ」みたいに きこえるよ。",
-            "subtitleEn": "Big sound review! Volunteer. Vol-un-TEER. The end is strong. Karaoke, carry-OH-key. In I like summer and winter, and is weak. Keep in touch sounds like kee-pin-touch.",
+            "say": "Big sound review! Volunteer. The end is strong. Karaoke. In I like summer and winter, and is weak. Keep in touch sounds like kee-pin-touch.",
+            "subtitleJa": "おとの だい ふりかえり！ volunteer は vol・un・「teer」。さいごが つよいよ。karaoke は carry・「oh」・key。I like summer and winter の and は よわく。keep in touch は「キーピンタッチ」みたいに きこえるよ。",
+            "subtitleEn": "Big sound review! Volunteer. The end is strong. Karaoke. In I like summer and winter, and is weak. Keep in touch sounds like kee-pin-touch.",
             "gesture": "point",
             "slide": {
               "title": "Sounds",

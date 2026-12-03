@@ -18,7 +18,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {/* eslint-disable-next-line @next/next/no-page-custom-font */}
         <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;800;900&display=swap" rel="stylesheet" />
       </head>
-      <body className="min-h-dvh pb-24">
+      {/* run19 P8: 下の メニュー（約 80px ＋ iPhone の ホームバー）に いちばん 下の ボタンが かくれない ように */}
+      <body className="min-h-dvh pb-[calc(7rem+env(safe-area-inset-bottom))]">
         <ArtDefs />
         <FieldBackdrop />
         <main className="mx-auto max-w-3xl px-4 pt-4">

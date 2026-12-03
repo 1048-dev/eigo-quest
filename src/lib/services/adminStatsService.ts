@@ -18,6 +18,7 @@ export const STEP_LABEL_JA: Record<StepKind, string> = {
   tpr: "体を動かす",
   phonics: "フォニックス",
   school_expressions: "学校の表現",
+  passage: "きいて よもう（5・6年）",
   pronunciation: "発音（いってみよう）",
   quiz: "確認クイズ",
   speed_listening: "スピードリスニング",

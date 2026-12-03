@@ -8,7 +8,8 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import type { LessonStep } from "@/lib/curriculum/questions";
 import type { AnswerLog } from "@/lib/services/progressService";
-import { Flashcards, Phonics, Pronunciation, QuizRun, SchoolExpressions, SpeedListening, TeacherVideo, TprDrill } from "@/components/lesson/LessonSteps";
+import { Flashcards, PassageReading, Phonics, Pronunciation, QuizRun, SchoolExpressions, SpeedListening, TeacherVideo, TprDrill } from "@/components/lesson/LessonSteps";
+import { gradeBand } from "@/lib/curriculum/stages";
 import { ConversationStep } from "@/components/lesson/ConversationStep";
 import { StandingFigure } from "@/components/characters/StandingArt";
 import { HeroScene } from "@/components/scene/HeroScene";
@@ -25,7 +26,7 @@ import { LessonCompleteResponseSchema, type LessonCompleteResponse, type LessonR
 
 export const STEP_LABEL: Record<LessonStep["kind"], string> = {
   teacher_video: "せんせい", flashcards: "カード", tpr: "うごこう", phonics: "フォニックス",
-  school_expressions: "がっこう", pronunciation: "はつおん", quiz: "クイズ", speed_listening: "スピード", conversation: "かいわ",
+  school_expressions: "がっこう", passage: "よもう", pronunciation: "はつおん", quiz: "クイズ", speed_listening: "スピード", conversation: "かいわ",
 };
 
 export type LoadedLesson = LessonResponse & { lesson: NonNullable<LessonResponse["lesson"]> };
@@ -108,12 +109,16 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
   }
 
   const s = steps[step];
+  // run19 P9: 5・6年（L801〜）は カード・TPR を すこし おとなっぽく（英語が 主・絵は 小さく）
+  const older = gradeBand(lesson.lessonNo) === "write";
   if (!s) return <p className="rpg-title p-8 text-center text-xl">きろくしています…</p>;
   return (
     <div className="space-y-4">
       <OfflineNote show={offline} />
       {s.kind === "teacher_video" && <HeroScene title={`Lesson ${lesson.lessonNo}`} subtitle={`${lesson.title}｜${lesson.titleJa}`} variant="lesson" />}
       <header className="rpg-wood p-3">
+        {/* run19 P8: レッスン中は 下の メニューを かくすので、もどる ときは ここ（小さく・上に。まちがえて おしにくい） */}
+        <Link href="/map" className="float-right text-xs font-bold text-[var(--on-dark-2)] underline">◀ マップ</Link>
         <p className="font-title text-xs text-[var(--volt)]">Lesson {lesson.lessonNo} ・ {worldName(lesson.world)}{lesson.stage ? ` ・ ステージ${lesson.stage}${lesson.level ? `（${lesson.level}）` : ""}` : ""}</p>
         <h1 className="text-xl font-black">{lesson.title} <span className="text-base text-[var(--on-dark-2)]">{lesson.titleJa}</span></h1>
         <ol className="mt-3 flex gap-1" aria-label="レッスンの すすみぐあい">
@@ -124,11 +129,12 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
       </header>
 
       {s.kind === "teacher_video" && <TeacherVideo lesson={lesson} partner={steps.find((x) => x.kind === "conversation")?.character} videoUrl={s.videoUrl} teacherName={teacher.nameJa} items={items} onDone={next} />}
-      {s.kind === "flashcards" && <Flashcards items={byIds(s.itemIds)} onDone={next} />}
-      {s.kind === "tpr" && <TprDrill items={byIds(s.itemIds)} actions={Object.fromEntries(lesson.tpr.map((t) => [t.en, t.action]))} onDone={next} />}
+      {s.kind === "flashcards" && <Flashcards items={byIds(s.itemIds)} onDone={next} older={older} />}
+      {s.kind === "tpr" && <TprDrill items={byIds(s.itemIds)} actions={Object.fromEntries(lesson.tpr.map((t) => [t.en, t.action]))} onDone={next} older={older} />}
       {s.kind === "phonics" && <Phonics focus={s.focus} words={s.words} tipJa={s.tipJa} examples={s.examples} spoken={s.spoken} onDone={next} />}
       {s.kind === "school_expressions" && <SchoolExpressions items={byIds(s.itemIds)} testPoints={s.testPoints} mode={s.mode} listen={s.listen} writeItems={byIds(s.wordItemIds)} onDone={next} />}
-      {s.kind === "pronunciation" && <Pronunciation items={byIds(s.itemIds)} onDone={next} />}
+      {s.kind === "passage" && <PassageReading mode={s.mode} lines={s.lines} questions={s.questions} onDone={next} />}
+      {s.kind === "pronunciation" &&<Pronunciation items={byIds(s.itemIds)} onDone={next} />}
       {s.kind === "quiz" && <QuizRun title="✅ かくにんクイズ" questions={s.questions} onDone={(l, score) => { setQuizScore(score); next(l); }} />}
       {s.kind === "speed_listening" && <SpeedListening rounds={s.rounds} onDone={(l, best) => {
         // さいごの「かいわ」ステップがあれば そこへ。なければ ここで完了

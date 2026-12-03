@@ -208,6 +208,15 @@ const LessonStepSchema = z.discriminatedUnion("kind", [
   z.object({ kind: z.literal("quiz"), minutes: num(4), questions: safeArray(QuestionSchema) }),
   z.object({ kind: z.literal("speed_listening"), minutes: num(3), rounds: safeArray(z.object({ rate: num(1), questions: safeArray(QuestionSchema) })) }),
   z.object({ kind: z.literal("conversation"), minutes: num(3), character: z.enum(["haru", "riko", "kiko", "birimo"]).catch("haru"), maxTurns: num(6) }),
+  // run19 P9: 5・6年の「きいて よもう」（その回の かいわを 文章と して きく／よむ ＋ しつもん）
+  z.object({
+    kind: z.literal("passage"), minutes: num(3), mode: z.enum(["listen", "read"]).catch("read"), sceneJa: str(),
+    lines: safeArray(z.object({ speaker: str(), speakerJa: str(), en: str(), ja: str() })),
+    questions: safeArray(z.object({
+      id: z.string(), promptJa: str(), audioText: z.string().optional().catch(undefined),
+      choices: safeArray(z.object({ id: z.string(), label: str() })), answer: str(), explanationJa: str(),
+    })),
+  }),
 ]);
 // run8: 3〜4 分の 先生の 台本（docs/teacher-plan.md）。こわれた セグメントは すてる
 const TeacherSegmentSchema = z.object({

@@ -5,7 +5,9 @@
 import { useEffect, useRef, useState } from "react";
 import type { LearningItemDef } from "@/lib/domain/types";
 import { audioKeyOf, toPublic, type ListenPick, type Question, type SchoolStepMode } from "@/lib/curriculum/questions";
-import { focusExampleWord, focusLabel } from "@/lib/curriculum/phonicsButtons";
+import type { PassageLine, PassageMode, PassageQuestion } from "@/lib/curriculum/passage";
+import { canPicture } from "@/lib/curriculum/emoji";
+import { focusExampleWord, focusLabel, phonicsWordClass } from "@/lib/curriculum/phonicsButtons";
 import type { AnswerLog } from "@/lib/services/progressService";
 import { playItemAudio, speak } from "@/lib/speech/tts";
 import { QuestionView, type AnswerEvent } from "@/components/test/QuestionView";
@@ -46,7 +48,8 @@ export function TeacherVideo({ lesson, partner, videoUrl, teacherName, items, on
 // ---------------------------------------------------------------------------
 // 2. フラッシュカード（Session 1: Look / Stop / Come here / Go ＋ あいさつ単語）
 // ---------------------------------------------------------------------------
-export function Flashcards({ items, onDone, initial }: { items: LearningItemDef[]; onDone: Done; initial?: { index?: number; flipped?: boolean } }) {
+/** older（run19 P9・5・6年）: おもては 英語の ことば（絵は 小さく）、うらは いみ。1〜4年は いままでどおり おもてが 絵 */
+export function Flashcards({ items, onDone, initial, older = false }: { items: LearningItemDef[]; onDone: Done; initial?: { index?: number; flipped?: boolean }; older?: boolean }) {
   const [i, setI] = useState(initial?.index ?? 0);
   const [flipped, setFlipped] = useState(initial?.flipped ?? false);
   const it = items[i];
@@ -61,9 +64,12 @@ export function Flashcards({ items, onDone, initial }: { items: LearningItemDef[
   if (!it) return <NextBtn onClick={() => onDone()} />;
   return (
     <div className="text-center">
-      <p className="font-bold text-[var(--on-dark-2)]">カードをタップしてね（{i + 1}/{items.length}）</p>
+      <p className="font-bold text-[var(--on-dark-2)]">{older ? "カードを タップして いみを みよう" : "カードをタップしてね"}（{i + 1}/{items.length}）</p>
       <button className="card mx-auto mt-4 grid aspect-[3/4] w-64 place-items-center p-6" onClick={() => { setFlipped(!flipped); playItemAudio(audioKeyOf(it.id), it.text); }} aria-label={`${it.text}（タップで きく・うらがえす）`}>
-        {flipped ? <span><span className="block text-7xl" aria-hidden>{it.emoji}</span><span className="mt-2 block text-3xl font-black" lang="en">{it.text}</span><span className="mt-2 block text-xl text-[var(--ink-2)]">{it.ja}</span></span>
+        {older ? (flipped
+          ? <span><span className="block text-3xl font-black [overflow-wrap:anywhere]" lang="en">{it.text}</span><span className="mt-3 block text-2xl font-bold">{it.ja}</span>{canPicture(it) && <span className="mt-3 block text-4xl" aria-hidden>{it.emoji}</span>}</span>
+          : <span><span className="block text-3xl font-black [overflow-wrap:anywhere]" lang="en">{it.text}</span>{canPicture(it) && <span className="mt-4 block text-3xl opacity-80" aria-hidden>{it.emoji}</span>}</span>)
+        : flipped ? <span><span className="block text-7xl" aria-hidden>{it.emoji}</span><span className="mt-2 block text-3xl font-black" lang="en">{it.text}</span><span className="mt-2 block text-xl text-[var(--ink-2)]">{it.ja}</span></span>
           : <span className="text-8xl">{it.emoji ?? "❓"}</span>}
       </button>
       <button type="button" className="btn mx-auto mt-3 block bg-[var(--surface)] px-6" onClick={() => playItemAudio(audioKeyOf(it.id), it.text)} data-testid="flashcard-listen">🔊 もういちど きく</button>
@@ -75,16 +81,17 @@ export function Flashcards({ items, onDone, initial }: { items: LearningItemDef[
 // ---------------------------------------------------------------------------
 // 3. TPR（体を動かす命令）: 聞く → 動く → 自己申告。サイモンセッズ方式で反射を鍛える
 // ---------------------------------------------------------------------------
-export function TprDrill({ items, actions, onDone, initial }: { items: LearningItemDef[]; actions: Record<string, string>; onDone: Done; initial?: { round?: number } }) {
+/** older（run19 P9・5・6年）: 1まわり だけ・文を 大きく 絵は 小さく・「Listen and do」 */
+export function TprDrill({ items, actions, onDone, initial, older = false }: { items: LearningItemDef[]; actions: Record<string, string>; onDone: Done; initial?: { round?: number }; older?: boolean }) {
   const [round, setRound] = useState(initial?.round ?? 0);
-  const order = [...items, ...items].slice(0, Math.max(4, items.length * 2));
+  const order = older ? items : [...items, ...items].slice(0, Math.max(4, items.length * 2));
   const it = order[round];
-  if (!it) return <div className="card p-6 text-center"><p className="text-5xl">🙌</p><p className="mt-2 font-black">からだで おぼえたね！</p><NextBtn onClick={() => onDone()} /></div>;
+  if (!it) return <div className="card p-6 text-center"><p className="text-5xl">🙌</p><p className="mt-2 font-black">{older ? "Nice moves! からだで おぼえたね" : "からだで おぼえたね！"}</p><NextBtn onClick={() => onDone()} /></div>;
   return (
     <div className="card p-6 text-center">
-      <p className="font-bold text-[var(--ink-2)]">せんせいの めいれいを きいて うごこう！</p>
-      <p className="my-4 text-7xl">{it.emoji}</p>
-      <p className="text-4xl font-black">{it.text}</p>
+      <p className="font-bold text-[var(--ink-2)]">{older ? "Listen and do — えいごの しじを きいて うごこう" : "せんせいの めいれいを きいて うごこう！"}</p>
+      <p className={older ? "my-3 text-4xl" : "my-4 text-7xl"}>{it.emoji}</p>
+      <p className={`${older ? "text-2xl" : "text-4xl"} font-black [overflow-wrap:anywhere]`}>{it.text}</p>
       <p className="mt-2 text-[var(--ink-2)]">{it.ja} — {actions[it.text]}</p>
       <div className="mt-5 flex gap-3">
         <button className="btn flex-1 bg-[var(--surface)]" onClick={() => playItemAudio(audioKeyOf(it.id), it.text)}>🔊 きく</button>
@@ -119,8 +126,8 @@ export function Phonics({ focus, words, tipJa, examples, spoken, onDone, initial
           const label = focusLabel(f);
           const example = examples?.[i] || focusExampleWord(f, words);
           return (
-            <button key={f} className="card flex min-w-24 flex-col items-center px-5 py-3" onClick={() => speak(example, 0.75)} aria-label={`${label.main}（${example} を きく）`}>
-              <span className="text-4xl font-black text-[var(--accent)]">{label.main}</span>
+            <button key={f} className="card flex min-w-24 max-w-full flex-col items-center px-4 py-3" onClick={() => speak(example, 0.75)} aria-label={`${label.main}（${example} を きく）`}>
+              <span className={`${label.main.length <= 6 ? "text-4xl" : label.main.length <= 12 ? "text-2xl" : "text-xl"} max-w-full font-black text-[var(--accent)] [overflow-wrap:anywhere]`}>{label.main}</span>
               {label.hintJa && <span className="text-xs font-bold text-[var(--ink-2)]">{label.hintJa}</span>}
               <span className="mt-1 text-sm font-bold text-[var(--ink-2)]">🔊 {example}</span>
             </button>
@@ -130,7 +137,7 @@ export function Phonics({ focus, words, tipJa, examples, spoken, onDone, initial
       <p className="mt-6 text-center font-bold text-[var(--ink-2)]">おとを つなげて よもう（ブレンディング）</p>
       <div className="mt-3 grid grid-cols-2 gap-3">
         {words.map((w, i) => (
-          <button key={w} className="card p-4 text-3xl font-black tracking-[.3em]" onClick={() => blend(w, spoken?.[i] || w)}>
+          <button key={w} className={`card px-2 py-4 font-black ${phonicsWordClass(w)}`} onClick={() => blend(w, spoken?.[i] || w)}>
             {w.split("").map((ch, i) => <span key={i} className={lit?.word === w && i < lit.n ? "text-[var(--coin)]" : ""}>{ch}</span>)}
           </button>
         ))}
@@ -292,6 +299,91 @@ export function Pronunciation({ items, onDone, initial }: { items: LearningItemD
           onFinish={(r) => { setLogs((l) => [...l, speakLog(it.id, r)]); setFinished(true); }} />
       </div>
       {finished && <NextBtn label="つぎの ことば ▶" onClick={() => { setFinished(false); setI(i + 1); }} />}
+    </div>
+  );
+}
+
+// ---------------------------------------------------------------------------
+// 6.5 run19 P9: 5・6年の「きいて よもう」（その回の かいわを みじかい 文章と して きく／よむ → しつもん 3つ）
+//   listen: さいしょは 文を かくして 音だけ（「▶ ぜんぶ きく」）→ ぶんを みる ／ read: 文を 見ながら 1行ずつ 🔊
+//   こたえは きろく しない（理解の れんしゅう）
+// ---------------------------------------------------------------------------
+export function PassageReading({ mode, lines, questions, onDone, initial }: {
+  mode: PassageMode; lines: PassageLine[]; questions: PassageQuestion[]; onDone: Done;
+  initial?: { phase?: "text" | "questions"; shown?: boolean; index?: number };
+}) {
+  const [phase, setPhase] = useState<"text" | "questions">(initial?.phase ?? "text");
+  const [shown, setShown] = useState(mode === "read" || !!initial?.shown);
+  const [showJa, setShowJa] = useState(false);
+  const [playing, setPlaying] = useState(false);
+  const [qi, setQi] = useState(initial?.index ?? 0);
+  const [flash, setFlash] = useState<{ ok: boolean; explain: string } | null>(null);
+  const [correct, setCorrect] = useState(0);
+  const q = questions[qi];
+  const playAll = async () => {
+    setPlaying(true);
+    for (const l of lines) await speak(l.en, 0.9);
+    setPlaying(false);
+    setShown(true);
+  };
+  useEffect(() => {
+    if (phase === "questions" && q?.audioText) { const t = setTimeout(() => void speak(q.audioText!, 0.9), 300); return () => clearTimeout(t); }
+  }, [phase, q]);
+
+  if (phase === "text") {
+    return (
+      <div className="card p-5">
+        <p className="font-black">📖 {mode === "listen" ? "Listen first — まずは ぶんを みないで きいてみよう" : "Read and listen — ぶんを よみながら きいてみよう"}</p>
+        {mode === "listen" && <button type="button" className="btn btn-coin mt-3 w-full" disabled={playing} onClick={() => void playAll()}>{playing ? "🔊 きいているよ…" : "▶ ぜんぶ きく"}</button>}
+        {shown ? (
+          <ol className="mt-4 space-y-2" lang="en">
+            {lines.map((l, i) => (
+              <li key={i} className="flex items-start gap-2 rounded-xl bg-[var(--bg)] p-2">
+                <button type="button" className="shrink-0 rounded-full bg-[var(--surface)] px-2 py-1 text-sm" onClick={() => void speak(l.en, 0.9)} aria-label={`${l.speakerJa} の ぶんを きく`}>🔊</button>
+                <span className="min-w-0 [overflow-wrap:anywhere]">
+                  <span className="text-xs font-black text-[var(--ink-2)]" lang="ja">{l.speakerJa}</span>
+                  <span className="block font-bold leading-snug">{l.en}</span>
+                  {showJa && <span className="block text-sm text-[var(--ink-2)]" lang="ja">{l.ja}</span>}
+                </span>
+              </li>
+            ))}
+          </ol>
+        ) : (
+          <button type="button" className="btn mt-3 w-full bg-[var(--surface)]" onClick={() => setShown(true)}>ぶんを みる</button>
+        )}
+        {shown && <button type="button" className="mt-3 text-sm font-bold text-[var(--ink-2)] underline" onClick={() => setShowJa(!showJa)}>{showJa ? "にほんごを かくす" : "にほんごの いみも みる"}</button>}
+        <NextBtn label="しつもんへ ▶" onClick={() => setPhase("questions")} />
+      </div>
+    );
+  }
+  if (!q) {
+    return (
+      <div className="card p-6 text-center">
+        <p className="text-4xl" aria-hidden>📖</p>
+        <p className="mt-2 font-black">{questions.length ? `${questions.length}もんちゅう ${correct}もん せいかい` : "よく きけたね"}</p>
+        <NextBtn onClick={() => onDone()} />
+      </div>
+    );
+  }
+  const answer = (id: string) => {
+    if (flash) return;
+    const ok = id === q.answer;
+    if (ok) setCorrect(correct + 1);
+    setFlash({ ok, explain: q.explanationJa });
+    setTimeout(() => { setFlash(null); setQi(qi + 1); }, ok ? 900 : 2600);
+  };
+  return (
+    <div className="card p-5">
+      <p className="text-sm font-bold text-[var(--ink-2)]">しつもん {qi + 1} / {questions.length}</p>
+      <p className="mt-1 text-lg font-black">{q.promptJa}</p>
+      {q.audioText && <button type="button" className="btn mt-3 bg-[var(--surface)]" onClick={() => void speak(q.audioText!, 0.9)}>🔊 もういちど きく</button>}
+      <div className="mt-4 grid gap-2">
+        {q.choices.map((c) => (
+          <button key={c.id} type="button" disabled={!!flash} className="card min-w-0 px-3 py-3 text-left font-bold [overflow-wrap:anywhere]" onClick={() => answer(c.id)}
+            {...(process.env.E2E === "1" && c.id === q.answer ? { "data-e2e-correct": "1" } : {})}>{c.label}</button>
+        ))}
+      </div>
+      {flash && <p className={`mt-3 text-center font-bold ${flash.ok ? "text-[var(--ok)]" : "text-[var(--ng)]"}`}>{flash.ok ? "⭕ せいかい！" : `❌ ${flash.explain}`}</p>}
     </div>
   );
 }

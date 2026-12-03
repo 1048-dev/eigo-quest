@@ -71,7 +71,7 @@ id: `greeting`
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
 | Good morning! / Good afternoon! / Good evening! | 1+ | L3 | 322 / 164 / 58 / 48 / 48 |  | Time-of-day greetings (school textbook unit). |
-| Hi, everyone! / Good morning, everyone! | 1+ | L4 | 139 / 160 / 96 / 137 / 107 |  | Teacher opening. |
+| Hi, everyone! / Good morning, everyone! | 1+ | L4 | 139 / 160 / 96 / 137 / 112 |  | Teacher opening. |
 | Welcome back! | 1+ | L71 | 23 / 13 / 13 / 9 / 5 |  | Teacher opening for a lesson that continues a story. |
 | Hi there! / Hey! | 1+ | L84 | 24 / 47 / 17 / 17 / 20 |  | Casual, between friends. |
 

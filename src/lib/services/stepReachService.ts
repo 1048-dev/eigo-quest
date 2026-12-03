@@ -6,7 +6,7 @@
 import { prisma } from "@/lib/db";
 
 export const STEP_KINDS = [
-  "teacher_video", "flashcards", "tpr", "phonics", "school_expressions", "pronunciation", "quiz", "speed_listening", "conversation",
+  "teacher_video", "flashcards", "tpr", "phonics", "school_expressions", "passage", "pronunciation", "quiz", "speed_listening", "conversation",
 ] as const;
 export type StepKind = (typeof STEP_KINDS)[number];
 export const MAX_STEP_INDEX = 20;
