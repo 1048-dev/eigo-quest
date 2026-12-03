@@ -12,7 +12,7 @@
 import type { LessonDef } from "@/lib/domain/types";
 
 /** ここまでの レッスンは 絵文字を 1つずつ みなおした（docs/run19/emoji/world-NN.md）。check:data の きまりは ここまでに かける */
-export const EMOJI_REVIEWED_THROUGH = 300;
+export const EMOJI_REVIEWED_THROUGH = 450;
 
 /** Symbols and Pictographs Extended-A（U+1FA70–1FAFF）の うち Unicode 13 までに あった もの */
 const EXT_A_OLD: readonly [number, number][] = [

@@ -95,7 +95,8 @@
         {
           "en": "journey",
           "ja": "たび",
-          "emoji": "🧭"
+          "emoji": "🧭",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Welcome to Stage 2. ステージ2では、わたしは ほとんど えいごで はなすよ。Don't worry. Listen and enjoy! Look, Birimo found something in the library. It's a map! A map of places that are not on any map yet. Wow! Today's sentence is: Birimo has a new map. Say it with me. Birimo has a new map. Great! Listen again. I have a map. But Birimo has a map. When we talk about one person, like he or she, the verb changes. ひとり の ひと の ことを いう ときは、うごきの ことばに s が つくよ。 have は has に なるよ。 I like maps. He likes maps. I eat bread. She eats bread. Can you hear the s? Now, phonics time. Listen to the end of these words: likes, eats, jumps, sleeps. The s is a quiet sound, like a little snake. Sss. Likes. Eats. Jumps. Sleeps. Nice! Our new journey starts today. Let's see the map with Birimo and our friends. Ready? Let's go!",
@@ -590,7 +591,8 @@
         {
           "en": "harbor",
           "ja": "みなと",
-          "emoji": "⚓"
+          "emoji": "⚓",
+          "abstract": true
         },
         {
           "en": "ticket",
@@ -1080,7 +1082,8 @@
           "en": "sea",
           "ja": "うみ",
           "emoji": "🌊",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "dolphin",
@@ -1090,7 +1093,8 @@
         {
           "en": "deck",
           "ja": "デッキ（ふねの うえの ゆか）",
-          "emoji": "🛳️"
+          "emoji": "🛳️",
+          "abstract": true
         },
         {
           "en": "wave",
@@ -1586,12 +1590,14 @@
         {
           "en": "cabin",
           "ja": "せんしつ（ふねの へや）",
-          "emoji": "🛏️"
+          "emoji": "🛏️",
+          "abstract": true
         },
         {
           "en": "sticker",
           "ja": "シール",
-          "emoji": "⭐"
+          "emoji": "⭐",
+          "abstract": true
         },
         {
           "en": "diary",
@@ -2102,7 +2108,8 @@
         {
           "en": "lighthouse",
           "ja": "とうだい",
-          "emoji": "🗼"
+          "emoji": "🔦",
+          "abstract": true
         },
         {
           "en": "seagull",
@@ -2576,7 +2583,7 @@
           "en": "Push the swing.",
           "ja": "ブランコを おして。",
           "action": "りょうてで まえに おす",
-          "emoji": "🛝"
+          "emoji": "🧒"
         }
       ],
       "phonics": {
@@ -2615,7 +2622,7 @@
         {
           "en": "photo",
           "ja": "しゃしん",
-          "emoji": "🖼️"
+          "emoji": "📷"
         }
       ],
       "teacherScript": "Hello, everyone! Today we're at a little cafe by the harbor. It's cozy, and the hot chocolate is yummy. Our friends brought photos of their families. Let's talk about families! Today's sentence is: My brother plays the guitar. Say it with me. My brother plays the guitar. Nice! Now listen to this one. My mom washes the car on Sundays. Washes. Not washs. Wash ends with s h. After s h, we add e s, and we say iz. sh・ch・x・s で おわる ことばには es を つけて「イズ」と よむよ。 Wash, washes. Brush, brushes. Let's practice the phonics words. Washes. Brushes. Wishes. Pushes. Great! Can you hear the iz at the end? One more thing. When you see a photo, you can ask, Who is this? And your friend can say, This is my sister. Let's try. Who is this? This is my brother. Perfect! Now let's look at the family photos together.",
@@ -2849,7 +2856,7 @@
                 "wishes",
                 "pushes"
               ],
-              "emoji": "🫧"
+              "emoji": "🧼"
             },
             "pauseMs": 3500
           },
@@ -3559,13 +3566,13 @@
           "en": "Shake your head.",
           "ja": "くびを よこに ふって。",
           "action": "いやいやと くびを ふる",
-          "emoji": "🙅"
+          "emoji": "↔️"
         },
         {
           "en": "Hide under the blanket.",
           "ja": "もうふの したに かくれて。",
           "action": "あたまを かかえて ちいさく なる",
-          "emoji": "🫣"
+          "emoji": "🙈"
         },
         {
           "en": "Tiptoe to the door.",
@@ -3871,7 +3878,7 @@
                 "Shake your head.",
                 "Hide under the blanket."
               ],
-              "emoji": "🫣"
+              "emoji": "🙈"
             },
             "pauseMs": 4000
           },
@@ -4109,12 +4116,14 @@
         {
           "en": "kitten",
           "ja": "こねこ",
-          "emoji": "🐱"
+          "emoji": "🐱",
+          "abstract": true
         },
         {
           "en": "owner",
           "ja": "かいぬし・おみせの ひと",
-          "emoji": "🧑‍🍳"
+          "emoji": "🧑‍🍳",
+          "abstract": true
         },
         {
           "en": "milk",
@@ -5127,7 +5136,8 @@
         {
           "en": "towel",
           "ja": "タオル",
-          "emoji": "🧻"
+          "emoji": "🔊",
+          "abstract": true
         },
         {
           "en": "mirror",
@@ -5631,12 +5641,14 @@
         {
           "en": "classroom",
           "ja": "きょうしつ",
-          "emoji": "🏫"
+          "emoji": "🏫",
+          "abstract": true
         },
         {
           "en": "habit",
           "ja": "しゅうかん・くせ",
-          "emoji": "🔁"
+          "emoji": "🔁",
+          "abstract": true
         }
       ],
       "teacherScript": "Hi, everyone! Today we're visiting an elementary school in Sunrise Harbor. The children here are friendly. Let's compare our habits with theirs. Today's sentence is: I sometimes forget my hat. Say it with me. I sometimes forget my hat. Good! Here's a list. Always, every time. Usually, most of the time. Often, a lot. Sometimes, now and then. Never, not at all. Zero! never は「ぜったいに しない」。 ゼロ だよ。 I never eat breakfast in bed. He often hurries to school. Now, phonics. Remember the rule from last time? Y changes to i, and we add e s. Carry, carries. Worry, worries. Copy, copies. Hurry, hurries. Say them with me. Carries. Worries. Copies. Hurries. Wonderful! A speaking tip. When your friend says something about their habits, you can answer, Me too! or Really? I never do that! Let's meet the children now.",
@@ -6082,7 +6094,7 @@
           "en": "Wake up and stretch.",
           "ja": "おきて のびを して。",
           "action": "めを こすって おおきく のび",
-          "emoji": "🥱"
+          "emoji": "🙌"
         },
         {
           "en": "Look at the clock.",
@@ -6100,7 +6112,7 @@
           "en": "Yawn.",
           "ja": "あくびを して。",
           "action": "くちを おおきく あけて あくび",
-          "emoji": "😪"
+          "emoji": "🥱"
         }
       ],
       "phonics": {
@@ -6129,7 +6141,8 @@
           "en": "baker",
           "ja": "パンやさん（パンを やく ひと）",
           "emoji": "🧑‍🍳",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "bread",
@@ -6139,12 +6152,14 @@
         {
           "en": "oven",
           "ja": "オーブン",
-          "emoji": "🔥"
+          "emoji": "🔥",
+          "abstract": true
         },
         {
           "en": "early",
           "ja": "はやく（じかんが）",
-          "emoji": "🌄"
+          "emoji": "🌄",
+          "abstract": true
         }
       ],
       "teacherScript": "Good morning, everyone! We're having breakfast at the inn. Mmm, this bread is delicious! It's from the bakery next door. The baker is amazing. Guess what time she gets up! Today's sentence is: What time does she get up? Say it with me. What time does she get up? Good! She gets up at four in the morning. Four! That's very early! To ask about time, use does. The verb has no s. What time does he go to bed? What time does she eat lunch? Now, phonics. Some verbs have special forms. Go becomes goes. Do becomes does. Have becomes has. does は「ダズ」と よむよ。 「ドゥーズ」 じゃないよ。 Say them with me. Goes. Does. Has. And remember, study, studies. Great! Speaking tip. When you are surprised, say, Wow! or That's early! Let's ask the baker some questions!",
@@ -6634,7 +6649,8 @@
           "en": "after school",
           "ja": "ほうかご",
           "emoji": "🏫",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "homework",
@@ -6644,12 +6660,14 @@
         {
           "en": "practice",
           "ja": "れんしゅう",
-          "emoji": "🏋️"
+          "emoji": "🔁",
+          "abstract": true
         },
         {
           "en": "playground",
           "ja": "うんどうじょう",
-          "emoji": "🛝"
+          "emoji": "🤸",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! We're back at the elementary school. It's the end of the day. The bell is ringing. What do the children do after school? Today's sentence is: She studies after school. Say it with me. She studies after school. Very good! To ask, say, What does he do after school? What does she do after school? He plays soccer on Mondays and Fridays. She studies at the library. Now, phonics. Today, let's be spelling detectives! Look at the letter before y. Play. A is a vowel. So we just add s. Plays. Enjoy, enjoys. Cry. R is not a vowel. So y changes to i. Cries. Carry, carries. y の まえが 母音（a i u e o）なら s だけ、子音なら ies だよ。 Say them with me. Plays. Enjoys. Cries. Carries. Good job, detectives! Speaking tip. After you answer a question, ask it back. What about you? Let's go meet the children on the playground.",
@@ -6794,7 +6812,7 @@
               "items": [
                 "playground"
               ],
-              "emoji": "🛝"
+              "emoji": "🤸"
             },
             "pauseMs": 2500
           },
@@ -7151,12 +7169,14 @@
         {
           "en": "bedtime",
           "ja": "ねる じかん",
-          "emoji": "🛏️"
+          "emoji": "🛏️",
+          "abstract": true
         },
         {
           "en": "schedule",
           "ja": "よていひょう",
-          "emoji": "🗓️"
+          "emoji": "🗓️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Today is video day! We're going to make a video diary called, A Day in My Life. わたしの 1にち、を ビデオで しょうかいするよ。 Today's sentence is: I usually get up at seven. Say it with me. I usually get up at seven. Good! Let's build our video. Start with the morning. I usually get up at seven. Then add an always sentence. I always eat breakfast with my family. Next, after school. I sometimes play with my friends. Finally, the night. I sometimes read before bed. Four sentences. That's a great video! Use time words, too. Then. After that. At night. Now, a quick phonics review. Gets. Washes. Studies. Goes. Can you hear the different endings? Super! Remember, look at the camera, speak slowly, and smile. Don't say your real address or school name in the video. ビデオでは、じゅうしょや がっこうの なまえは いわないでね。 OK, camera on. Action!",
@@ -7651,7 +7671,8 @@
         {
           "en": "net",
           "ja": "あみ",
-          "emoji": "🥅"
+          "emoji": "🥅",
+          "abstract": true
         },
         {
           "en": "sunrise",
@@ -7661,7 +7682,8 @@
         {
           "en": "job",
           "ja": "しごと",
-          "emoji": "💼"
+          "emoji": "💼",
+          "abstract": true
         }
       ],
       "teacherScript": "Good morning, everyone! It's very early. Look, the sun is rising! We're at the fishing port, and the fishing boats are coming back. Today we learn how to talk about jobs. Today's sentence is: What does he do? Say it with me. What does he do? Good! Be careful. What does he do? doesn't mean, what is he doing now. It means, what's his job? What does he do? は「いま なにを している？」 では なく「おしごとは なに？」 だよ。 Answer like this. He's a fisher. He catches fish every morning. She drives a boat. Now, phonics. Listen to the end of catch. Catch. It sounds like ch, but we write t c h. After a short vowel, we use t c h. Catch. Match. Watch. Kitchen. Say them with me. Catch. Match. Watch. Kitchen. Excellent! A speaking tip. When you meet someone at work, you can say, Your job looks fun! or That's cool! Let's watch the fishers at work.",
@@ -8109,7 +8131,7 @@
           "en": "Stretch your arms.",
           "ja": "うでを のばして。",
           "action": "りょううでを よこに ぐーんと のばす",
-          "emoji": "🙆"
+          "emoji": "🙌"
         },
         {
           "en": "Roll the dough.",
@@ -8150,7 +8172,8 @@
         {
           "en": "apron",
           "ja": "エプロン",
-          "emoji": "🧑‍🍳"
+          "emoji": "🧑‍🍳",
+          "abstract": true
         },
         {
           "en": "post office",
@@ -8160,7 +8183,8 @@
         {
           "en": "customer",
           "ja": "おきゃくさん",
-          "emoji": "🧍"
+          "emoji": "🧍",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Do you remember the baker? She gets up at four. Today we're helping at her bakery! Put on your apron. Today's sentence is: She works at the bakery. Say it with me. She works at the bakery. Good! To ask about a workplace, say, Where does she work? She works at the bakery. Where does he work? He works at the post office. はたらく ばしょ は works at の あとに いうよ。 And when a customer comes in, the workers say, Can I help you? That's a friendly way to say, Hello, what do you need? Now, phonics. More t c h words! Fetch. Sketch. Stretch. Ketchup. Say them with me. Fetch. Sketch. Stretch. Ketchup. Great! After a short e, we write t c h, too. One more tip. When you get something, say, Thank you! And when someone says thank you, say, You're welcome! OK, bakers, let's get to work!",
@@ -8650,7 +8674,8 @@
           "en": "shipyard",
           "ja": "ぞうせんじょ",
           "emoji": "🏗️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "hammer",
@@ -9156,7 +9181,8 @@
           "en": "fish market",
           "ja": "さかないちば",
           "emoji": "🐟",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "box",
@@ -9171,7 +9197,8 @@
         {
           "en": "price",
           "ja": "ねだん",
-          "emoji": "🏷️"
+          "emoji": "🏷️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Welcome to the fish market! It's noisy and busy. People are carrying boxes of fish and ice. So many jobs! Let's find out who does what. Today's sentence is: Who catches the fish? Say it with me. Who catches the fish? Good! Who means, which person? Who catches the fish? The fisher does. Who sells the fish? That woman does. Who が「だれが」の ときは、うごきに s が つくよ。 こたえは ～ does. で みじかく いえるよ。 Who carries the boxes? Those men do. Now, phonics. Here are our last new t c h words. Hatch. Pitch. Itch. Witch. Say them with me. Hatch. Pitch. Itch. Witch. Great! Speaking tip. In a busy place, people talk fast. If you don't understand, it's OK. You can say, Sorry? We'll practice that soon. Now, let's be job detectives at the fish market!",
@@ -9665,12 +9692,14 @@
           "en": "interview",
           "ja": "インタビュー",
           "emoji": "🎤",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "lighthouse keeper",
           "ja": "とうだいもり",
-          "emoji": "🗼"
+          "emoji": "🔦",
+          "abstract": true
         },
         {
           "en": "lamp",
@@ -9680,7 +9709,8 @@
         {
           "en": "question",
           "ja": "しつもん",
-          "emoji": "❓"
+          "emoji": "❓",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, reporters! Today, you are all news reporters. We will interview the people of Sunrise Harbor about their jobs. Microphones ready? Today's sentence is: What do you do every day? Say it with me. What do you do every day? Good! In an interview, we talk to the person, so we say you. What do you do every day? I check the lighthouse lamp every night. Do you like your job? Yes, I love it! Then, we report to our friends. He checks the lamp every night. He loves his job. インタビューでは you、ほうこくする ときは he や she に かえるよ。 Now, phonics review. Catch and teach. Both have the ch sound. But catch has a short a, so we write t c h. Teach has a long e sound, so we write c h. Kitchen, lunch, sketch. Say them with me. Catch. Kitchen. Teach. Lunch. Sketch. Excellent! At the end, always say, Thank you for your time! Let's start the interviews!",
@@ -10131,7 +10161,7 @@
           "en": "Nod your head.",
           "ja": "うなずいて。",
           "action": "うんうんと うなずく",
-          "emoji": "🙂"
+          "emoji": "↕️"
         },
         {
           "en": "Look surprised.",
@@ -10143,7 +10173,7 @@
           "en": "Give a high five.",
           "ja": "ハイタッチして。",
           "action": "てを あげて パチン",
-          "emoji": "🙌"
+          "emoji": "✋"
         },
         {
           "en": "Point to yourself.",
@@ -10173,7 +10203,8 @@
           "en": "badge",
           "ja": "バッジ",
           "emoji": "📛",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "bridge",
@@ -10183,12 +10214,14 @@
         {
           "en": "local",
           "ja": "じもとの",
-          "emoji": "🏘️"
+          "emoji": "🏘️",
+          "abstract": true
         },
         {
           "en": "hobby",
           "ja": "しゅみ",
-          "emoji": "🎨"
+          "emoji": "🎨",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Today we're under the big lighthouse. A local girl is here. She's very friendly. Let's practice real conversation! When you listen to a friend, don't be quiet like a stone. Give a reaction! はなしを きく ときは、あいづちを うとう。 Today's sentence is: Really? Me too! Say it with me. Really? Me too! Great! If your friend says, I like soccer, and you like soccer, too, say, Really? Me too! If something is new to you, say, Oh, I see. And if you both don't like something, say, Me neither. I don't like rainy days. Me neither. Now, phonics. New spelling! Listen. Bridge. Badge. Edge. Hedge. The sound is j, but we write d g e. After a short vowel, we use d g e. Say them with me. Bridge. Badge. Edge. Hedge. Wonderful! One more tip. Smile and nod when you listen. Your friend will want to talk more. Let's go and say hi!",
@@ -10675,22 +10708,26 @@
           "en": "plaza",
           "ja": "ひろば",
           "emoji": "⛲",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "favorite",
           "ja": "いちばん すきな",
-          "emoji": "💖"
+          "emoji": "💖",
+          "abstract": true
         },
         {
           "en": "player",
           "ja": "せんしゅ",
-          "emoji": "🏃"
+          "emoji": "🏃",
+          "abstract": true
         },
         {
           "en": "team",
           "ja": "チーム",
-          "emoji": "👥"
+          "emoji": "👥",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! We're in the harbor plaza. There's a fountain and kids are playing ball. Last time, we learned reactions. Today, let's learn how to keep a conversation going. Here's the secret. After you talk about yourself, ask the same question back! じぶんの ことを いったら、おなじ しつもんを あいてに かえそう。 Today's sentence is: I like soccer. How about you? Say it with me. I like soccer. How about you? Very good! How about you? means, what do you think? What do you like? What about you? means the same thing. Let's practice. I'm from Japan. What about you? I like dogs. How about you? Now, phonics. More d g e words. Judge. Fudge. Lodge. Dodge. Say them with me. Judge. Fudge. Lodge. Dodge. Great! Another tip. Conversation is like playing catch. You throw a question, your friend throws it back. Let's play ball in the plaza. Ready? How about you?",
@@ -11131,7 +11168,7 @@
           "en": "Sway from side to side.",
           "ja": "よこに ゆれて。",
           "action": "からだを ゆっくり さゆうに ゆらす",
-          "emoji": "🎶"
+          "emoji": "↔️"
         }
       ],
       "phonics": {
@@ -11160,7 +11197,8 @@
         {
           "en": "concert",
           "ja": "コンサート・おんがくかい",
-          "emoji": "🎤"
+          "emoji": "🎤",
+          "abstract": true
         },
         {
           "en": "drum",
@@ -11170,7 +11208,8 @@
         {
           "en": "beat",
           "ja": "リズム・はく",
-          "emoji": "🎶"
+          "emoji": "🎶",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, music lovers! Tonight there's a small concert at the harbor. Can you hear the drums? Boom, boom! Today, let's learn how to ask for more details. Sometimes a friend says, I like music. That's nice, but music is a big word. So ask, What kind? くわしく ききたい ときは What kind? 「どんな？」 と きこう。 Today's sentence is: What kind of music do you like? Say it with me. What kind of music do you like? Good! What kind of food do you like? What kind of books do you like? I like books. What kind? Funny books! Now, phonics. Here are more d g e words. Wedge. Ledge. Ridge. Gadget. In gadget, d g e is in the middle. Say them with me. Wedge. Ledge. Ridge. Gadget. Super! Speaking tip. Your friend will be happy when you ask a second question. It shows you are interested. Let's enjoy the concert and ask our friends some questions.",
@@ -11640,7 +11679,8 @@
           "en": "pier",
           "ja": "さんばし",
           "emoji": "🌊",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "wind",
@@ -11655,7 +11695,8 @@
         {
           "en": "voice",
           "ja": "こえ",
-          "emoji": "🗣️"
+          "emoji": "🗣️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Whoa, it's so windy today! We're on the pier, and the wind is very loud. Sometimes we can't hear our friends. Sometimes people talk too fast. What should we do? Don't just say yes! Ask again. ききとれない ときは、わかった ふりを しないで、ききかえそう。 それは はずかしい ことじゃ ないよ。 Today's sentence is: Sorry? Can you say that again? Say it with me. Sorry? Can you say that again? Excellent! And if it's too fast, say, Can you speak more slowly, please? When you understand, say, Oh, I got it. Thank you! Let's try. Blah blah blah! Sorry? Can you say that again? Perfect! Now, phonics. Find d g e in these words. Fridge. Badger. Hedgehog. Porridge. Say them with me. Fridge. Badger. Hedgehog. Porridge. Great! Remember, good speakers ask again. It's a strong skill. Let's walk to the end of the pier. Hold your hat!",
@@ -12148,12 +12189,14 @@
         {
           "en": "festival",
           "ja": "おまつり",
-          "emoji": "🎆"
+          "emoji": "🎆",
+          "abstract": true
         },
         {
           "en": "pet",
           "ja": "ペット",
-          "emoji": "🐾"
+          "emoji": "🐾",
+          "abstract": true
         },
         {
           "en": "lizard",
@@ -12608,7 +12651,7 @@
           "en": "Make a circle with your arms.",
           "ja": "うでで まるを つくって。",
           "action": "あたまの うえで まる",
-          "emoji": "⭕"
+          "emoji": "🙆"
         },
         {
           "en": "Make an X with your arms.",
@@ -12641,22 +12684,26 @@
           "en": "quiz",
           "ja": "クイズ",
           "emoji": "❓",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "hint",
           "ja": "ヒント",
-          "emoji": "💡"
+          "emoji": "💡",
+          "abstract": true
         },
         {
           "en": "answer",
           "ja": "こたえ",
-          "emoji": "✅"
+          "emoji": "✅",
+          "abstract": true
         },
         {
           "en": "buzzer",
           "ja": "はやおし ボタン",
-          "emoji": "🔔"
+          "emoji": "🔔",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, quiz fans! Welcome to Harbor Quiz Time! We're at the top of the lighthouse. We met so many people in Sunrise Harbor. The fisher, the baker, the boat fixer, the lighthouse keeper. Let's see if you remember them. Today's sentence is: Does he work at the lighthouse? Say it with me. Does he work at the lighthouse? Good! Here's how the game works. I think of a person. You ask yes or no questions with Does he or Does she. Does she work at the bakery? Yes, she does! Does he fix boats? No, he doesn't. He catches fish. クイズの こたえは Yes か No。 Does で きいてね。 When you know the answer, say, Is it the baker? Now, phonics review. Listen to the endings. Works. Rides. Fixes. Washes. Sss, zzz, iz, iz. Wonderful! Quiz tip. Listen carefully to every hint. Ready? Hands on your buzzers. Let's play!",
@@ -13142,17 +13189,20 @@
         {
           "en": "routine",
           "ja": "まいにちの ながれ・しゅうかん",
-          "emoji": "🔁"
+          "emoji": "🔁",
+          "abstract": true
         },
         {
           "en": "early bird",
           "ja": "はやおきの ひと",
-          "emoji": "🐤"
+          "emoji": "🐤",
+          "abstract": true
         },
         {
           "en": "night owl",
           "ja": "よふかしの ひと",
-          "emoji": "🦉"
+          "emoji": "🦉",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! We're on the ship again, sailing around the harbor. The sea is calm today. Today, let's talk about our friends' days. You know a lot about Riko, Haru, Kiko, and Birimo now. Today's sentences are: Riko gets up at six. She reads every morning. Say them with me. Riko gets up at six. She reads every morning. Very good! Remember, when we talk about a friend, the verb gets an s. Gets. Reads. And use words like always and never. She always has a notebook in her bag. Haru never goes to bed early! Riko is an early bird. She gets up early. Haru is a night owl. He stays up late. early bird は はやおきの ひと、 night owl は よふかしの ひと。 Now, phonics review. Studies. Goes. Has. Reads. Say them with me. Studies. Goes. Has. Reads. Great job! Speaking tip. Connect your sentences with and, then, or after that. Let's talk about our friends!",
@@ -13569,7 +13619,7 @@
           "en": "Stick on a stamp.",
           "ja": "きってを はって。",
           "action": "かどに ぺたっと はる まね",
-          "emoji": "📮"
+          "emoji": "👇"
         },
         {
           "en": "Drop it in the mailbox.",
@@ -13607,12 +13657,14 @@
           "en": "postcard",
           "ja": "えはがき",
           "emoji": "🖼️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "stamp",
           "ja": "きって",
-          "emoji": "📮"
+          "emoji": "🔊",
+          "abstract": true
         },
         {
           "en": "mailbox",
@@ -13622,7 +13674,8 @@
         {
           "en": "post office clerk",
           "ja": "ゆうびんきょくの ひと",
-          "emoji": "🧑‍💼"
+          "emoji": "🧑‍💼",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! We're at the post office in Sunrise Harbor. Let's write postcards to our families! A postcard is short. Just three sentences is great. Today's sentence is: This town has a big lighthouse. Say it with me. This town has a big lighthouse. Good! Here's how to write a postcard. Start with Dear and the person. Dear Mom. Then write three sentences. One, about the town. This town has a big lighthouse. Two, about the people. The people here get up very early. Three, about you. I love the fish here! End with, See you soon! and your name. Dear で はじめて、3文 かいて、さいごに じぶんの なまえ。 It's easy! Now, phonics review. Sketch. Catch. Bridge. Badge. Say them with me. Sketch. Catch. Bridge. Badge. When you write these words, don't forget the t and the d! Writing tip. Start every sentence with a capital letter and end with a period. Let's get our pens!",
@@ -14108,12 +14161,14 @@
         {
           "en": "memory",
           "ja": "おもいで",
-          "emoji": "💭"
+          "emoji": "💭",
+          "abstract": true
         },
         {
           "en": "goodbye",
           "ja": "さようなら",
-          "emoji": "👋"
+          "emoji": "👋",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! This is our last walk in Sunrise Harbor. Let's walk along the beach and remember all the people we met. Today's sentences are: She likes cats. He works at the shipyard. Say them with me. She likes cats. He works at the shipyard. Excellent! Let's remember more. The baker gets up at four. She doesn't sleep late. The fisher catches fish. He doesn't fix boats. The cat cafe owner has twelve cats. Does she like cats? Yes, she does! You can say so many things now. 3人称単数の s、doesn't、Does ～? ぜんぶ つかえるように なったね。 Now, phonics review. Match, beach. Fridge, page. Remember the rule. After a short vowel, t c h and d g e. Say them with me. Match. Beach. Fridge. Page. Wonderful! Speaking tip. When you leave a place, you can say, We'll miss you! It means, we will feel sad without you. Let's say goodbye to our friends in the town.",
@@ -14538,7 +14593,7 @@
           "en": "Look! Stop! Come here! Go!",
           "ja": "みて！とまって！きて！いって！",
           "action": "ワールド1の 4つの めいれいを はやく",
-          "emoji": "⚡"
+          "emoji": "👀"
         },
         {
           "en": "Catch the fish! Fix the boat! Wash the car!",
@@ -14589,7 +14644,8 @@
           "en": "speech",
           "ja": "スピーチ",
           "emoji": "🎤",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "stage",
@@ -14604,7 +14660,8 @@
         {
           "en": "clue",
           "ja": "てがかり",
-          "emoji": "🔍"
+          "emoji": "🔍",
+          "abstract": true
         }
       ],
       "teacherScript": "Congratulations, everyone! This is the last lesson of World 13. ワールド13 さいごの レッスンだよ。 First, speed moves! Look! Stop! Come here! Go! Catch the fish! Fix the boat! Great! Now, it's the World 13 presentation show in the harbor plaza. Today, you will give a speech about a friend. Today's sentences are: My friend Kiko loves fish. She always smiles. Say them with me. My friend Kiko loves fish. She always smiles. Wonderful! A good friend speech has four parts. What your friend likes. My friend Kiko loves fish. Something she always does. She always smiles. Her day. She gets up at seven and studies after school. And something she doesn't do. She doesn't like rainy days. Finish with, Thank you for listening! Now, the last phonics review. Likes. Plays. Watches. Studies. Bridge. Super! And listen, Birimo found a clue on the map. A busy market is waiting for us! But first, your speech. Stand up tall, look at the audience, and smile. You can do it!",

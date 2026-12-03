@@ -38,7 +38,7 @@
           "en": "Hold your hat.",
           "ja": "ぼうしを おさえて。",
           "action": "りょうてで あたまを おさえる",
-          "emoji": "🎩"
+          "emoji": "👒"
         },
         {
           "en": "Lean into the wind.",
@@ -85,12 +85,13 @@
         {
           "en": "plains",
           "ja": "そうげん",
-          "emoji": "🌾"
+          "emoji": "🌾",
+          "abstract": true
         },
         {
           "en": "grass",
           "ja": "くさ",
-          "emoji": "🌱"
+          "emoji": "🌿"
         },
         {
           "en": "hill",
@@ -600,12 +601,14 @@
         {
           "en": "tail",
           "ja": "しっぽ",
-          "emoji": "🎏"
+          "emoji": "🎏",
+          "abstract": true
         },
         {
           "en": "high",
           "ja": "たかく",
-          "emoji": "⬆️"
+          "emoji": "⬆️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hi, everyone! It's a perfect day for kites. The wind is strong, and the sky is blue. Riko is on the hill. Haru wants to know what she's doing. Today's sentence is: What are you doing? Say it with me. What are you doing? Good! And Riko answers, I'm flying a kite. Say it. I'm flying a kite. I'm is I am. I'm flying means I am flying right now. 「なにを しているの？」は What are you doing? こたえは I'm ～ing. だよ。 Now, phonics. Ride, riding. Hide, hiding. Slide, sliding. Write, writing. Do you remember? When a word ends with e, take the e away and add i-n-g. Excellent! Here's a talking tip. When your friend tells you what they're doing, you can say, That looks fun! Let's say it. That looks fun! Now, let's grab our kites and run up the hill. Ready? Let's fly!",
@@ -846,7 +849,7 @@
                 "sliding",
                 "writing"
               ],
-              "emoji": "🛝"
+              "emoji": "🤸"
             },
             "pauseMs": 3000
           },
@@ -1054,13 +1057,13 @@
           "en": "Get ready.",
           "ja": "よーい。",
           "action": "かまえる",
-          "emoji": "🙌"
+          "emoji": "🧍"
         },
         {
           "en": "Run fast!",
           "ja": "はやく はしって！",
           "action": "その場で すばやく はしる",
-          "emoji": "💨"
+          "emoji": "🏃"
         },
         {
           "en": "Cheer for your friend.",
@@ -1101,7 +1104,8 @@
         {
           "en": "fast",
           "ja": "はやく",
-          "emoji": "💨"
+          "emoji": "💨",
+          "abstract": true
         },
         {
           "en": "finish line",
@@ -1564,7 +1568,7 @@
           "en": "Sit down on the blanket.",
           "ja": "シートに すわって。",
           "action": "その場で すわる",
-          "emoji": "🪑"
+          "emoji": "⬇️"
         },
         {
           "en": "Pass the plate.",
@@ -1605,7 +1609,8 @@
         {
           "en": "blanket",
           "ja": "シート・もうふ",
-          "emoji": "🟥"
+          "emoji": "🟥",
+          "abstract": true
         },
         {
           "en": "sandwich",
@@ -1615,7 +1620,8 @@
         {
           "en": "fun",
           "ja": "たのしい こと",
-          "emoji": "🎉"
+          "emoji": "🎉",
+          "abstract": true
         }
       ],
       "teacherScript": "Hi, everyone! Today we're having a picnic on the plains. The sun is shining, and the wind is soft today. Ms. Emma wants to know if everyone is happy. Today's sentence is: Are you having fun? Say it with me. Are you having fun? Wonderful! To make a question, put are at the front. You are having fun. Are you having fun? The answer is, Yes, I am! or No, I'm not. Are you ～ing? と きかれたら、Yes, I am. か No, I'm not. で こたえよう。 Now, phonics. Have, having. Come, coming. Give, giving. Share, sharing. Even these short words drop the e. Have becomes having. Here's a picnic tip. When you want to share your food, say, Do you want some? Let's say it. Do you want some? Now, let's spread the blanket and open our lunch boxes. Are you hungry? Yes, I am!",
@@ -2107,7 +2113,8 @@
           "en": "video call",
           "ja": "ビデオ通話",
           "emoji": "📱",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "cloud",
@@ -2616,7 +2623,7 @@
         {
           "en": "farm",
           "ja": "ぼくじょう",
-          "emoji": "🏡"
+          "emoji": "🚜"
         },
         {
           "en": "sheep",
@@ -2626,7 +2633,8 @@
         {
           "en": "baby horse",
           "ja": "こうま",
-          "emoji": "🐎"
+          "emoji": "🐎",
+          "abstract": true
         }
       ],
       "teacherScript": "Hi, everyone! Today we're visiting a farm on the plains. There are horses, sheep and cows. Let's watch the animals quietly. When two or more animals are doing something, we use are. Today's sentence is: The horses are eating grass. Say it with me. The horses are eating grass. Good! You can also say they. They're trotting slowly. They're means they are. ふたつ いじょうなら are、または they're を つかうよ。 Now, new phonics! Trot, trotting. Hop, hopping. Sit, sitting. Nap, napping. These words are short. They have one short vowel and one last consonant. So we double the last letter. Sit becomes s-i-t-t-i-n-g. みじかい 母音と 子音 ひとつで おわる ことばは、さいごの もじを ふたつに するよ。 Here's a tip for animal watching. When you see something cute, whisper, Aww, so cute! Let's whisper. Aww, so cute! Now, let's walk to the fence slowly. Don't run, or the horses will be scared.",
@@ -3130,7 +3138,8 @@
         {
           "en": "hide-and-seek",
           "ja": "かくれんぼ",
-          "emoji": "🙈"
+          "emoji": "🙈",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! The animals on the plains are playing hide-and-seek. Can you find them? Look carefully. Today's sentence is: The rabbit is behind the rock. Say it with me. The rabbit is behind the rock. Great! Behind means at the back. In front of means at the front. Now it's in front of the rock! And next to means right beside. A fox is next to the tree. behind は うしろ、in front of は まえ、next to は となり だよ。 Use your hands to show the places. Behind. In front of. Next to. Now, phonics. Run, running. Stop, stopping. Drop, dropping. Skip, skipping. One short vowel, one last consonant. Double it! Then add i-n-g. Here's a game tip. When you find someone, say, I found you! Let's say it. I found you! OK, let's be quiet like detectives and look for the animals. Shh!",
@@ -3633,7 +3642,8 @@
         {
           "en": "nest",
           "ja": "す",
-          "emoji": "🪺"
+          "emoji": "🐣",
+          "abstract": true
         },
         {
           "en": "binoculars",
@@ -3772,7 +3782,7 @@
               "items": [
                 "nest"
               ],
-              "emoji": "🪺"
+              "emoji": "🐣"
             },
             "pauseMs": 2000
           },
@@ -3822,7 +3832,7 @@
                 "It's sitting between the big tree and the small tree.",
                 "Oh! Now it's flapping its wings. Where is the bird now?"
               ],
-              "emoji": "🪺"
+              "emoji": "🐣"
             }
           },
           {
@@ -4102,7 +4112,7 @@
           "en": "Grab the stick.",
           "ja": "ぼうを つかんで。",
           "action": "さっと つかむ まね",
-          "emoji": "🦯"
+          "emoji": "🪵"
         }
       ],
       "phonics": {
@@ -4141,7 +4151,7 @@
         {
           "en": "stick",
           "ja": "ぼう",
-          "emoji": "🦯"
+          "emoji": "🪵"
         }
       ],
       "teacherScript": "Hello, everyone! There's a big friendly dog on the farm. Its name is Pochi. Pochi is very busy today. Let's watch. To ask about an animal, say, What is the dog doing? Say it with me. What is the dog doing? Good! The answer starts with It's. It's digging. It's means it is. For animals, we often say it. どうぶつの ことは It's ～ing. で こたえるよ。 You can also ask a yes or no question. Is it wagging its tail? Yes, it is. Or, No, it isn't. Now, phonics. Dig, digging. Wag, wagging. Jog, jogging. Grab, grabbing. Can you see the double letters? g-g, g-g, g-g, b-b. Great job! Here's a tip. When a dog comes to you, ask the owner first. Can I pet your dog? Let's say it. Can I pet your dog? OK, let's watch Pochi and ask questions!",
@@ -4629,7 +4639,8 @@
           "en": "report",
           "ja": "報告",
           "emoji": "📝",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "cow",
@@ -4639,7 +4650,8 @@
         {
           "en": "lamb",
           "ja": "こひつじ",
-          "emoji": "🐑"
+          "emoji": "🐑",
+          "abstract": true
         },
         {
           "en": "notebook",
@@ -5113,7 +5125,7 @@
           "en": "High five!",
           "ja": "ハイタッチ！",
           "action": "ともだちと てを あわせる",
-          "emoji": "🙌"
+          "emoji": "✋"
         }
       ],
       "phonics": {
@@ -5145,17 +5157,20 @@
         {
           "en": "every day",
           "ja": "まいにち",
-          "emoji": "📅"
+          "emoji": "📅",
+          "abstract": true
         },
         {
           "en": "now",
           "ja": "いま",
-          "emoji": "⏰"
+          "emoji": "⏰",
+          "abstract": true
         },
         {
           "en": "team",
           "ja": "チーム",
-          "emoji": "👕"
+          "emoji": "👕",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! The children on the plains are playing soccer. They ask us to join them. Let's play! Today we're learning two kinds of sentences. Listen. I play soccer every day. That's a habit. いつも する こと だよ. I'm playing soccer now. That's happening right now. いま している こと だよ。 Say them with me. I play soccer every day. I'm playing soccer now. Great! Every day, usually and on Sundays go with I play. Now and look go with I'm playing. Can you hear the difference? Now, new phonics. Classroom. Class and room. Playground. Play and ground. Homework. Home and work. Weekend. Week and end. Two words become one word. 2つの ことばが くっついて いるよ。 Here's a team tip. When your friend wants to play, say, Come and join us! Let's say it. Come and join us! OK, lace up your shoes. Let's play some soccer!",
@@ -5644,7 +5659,8 @@
           "en": "pass",
           "ja": "パスする",
           "emoji": "➡️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "goal",
@@ -5659,7 +5675,8 @@
         {
           "en": "teammate",
           "ja": "チームメイト",
-          "emoji": "🤝"
+          "emoji": "🤝",
+          "abstract": true
         }
       ],
       "teacherScript": "Hi, everyone! Today we have a mini soccer game. Our team plays against the Plains team. In a game, players talk a lot. Today's sentences are: Pass the ball! Nice try! Say them with me. Pass the ball! Nice try! Great! Pass the ball means kick it to me. Nice try means you didn't make it, but it was a good try. おしい！は Nice try! だよ。 When nobody is near you, shout, I'm open! Over here! When your friend makes a good pass, say, Good pass! Now, phonics. Goalkeeper. Goal and keeper. Teammate. Team and mate. Baseball. Base and ball. Basketball. Basket and ball. Long words are easy if you split them. Here's an important tip. Good teammates always say kind words, even when they lose. Say, Nice try! and Good game! Let's say them. Nice try! Good game! OK, team. Let's go!",
@@ -6112,7 +6129,7 @@
           "en": "Wipe your face.",
           "ja": "かおを ふいて。",
           "action": "タオルで ふく まね",
-          "emoji": "🧻"
+          "emoji": "😅"
         },
         {
           "en": "Drink some water.",
@@ -6151,7 +6168,8 @@
           "en": "marathon",
           "ja": "マラソン",
           "emoji": "🏃",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "runner",
@@ -6161,12 +6179,13 @@
         {
           "en": "water bottle",
           "ja": "すいとう",
-          "emoji": "🧴"
+          "emoji": "🧴",
+          "abstract": true
         },
         {
           "en": "tired",
           "ja": "つかれた",
-          "emoji": "😓"
+          "emoji": "😫"
         }
       ],
       "teacherScript": "Hello, everyone! There's a marathon on the plains today. Riko is running in it. It's a long race, and she's getting tired. Let's cheer for her. Today's sentence is: Keep going! You can do it! Say it with me. Keep going! You can do it! Wonderful! Keep going means don't stop, continue. そのまま つづけて、という いみ だよ。 You can also say, Don't give up! And near the end, You're almost there! Cheering words give people power. Use a big voice and a big smile. Now, phonics. Sunglasses. Sun and glasses. Downhill. Down and hill. Raincoat. Rain and coat. Grasshopper. Grass and hopper. A grasshopper is an insect that hops in the grass! Here's a tip. After the race, tell the runner, You did it! I'm proud of you! Let's say it. You did it! OK, find a good spot by the road. The runners are coming!",
@@ -6657,7 +6676,8 @@
           "en": "tug-of-war",
           "ja": "つなひき",
           "emoji": "🪢",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "rope",
@@ -6667,12 +6687,14 @@
         {
           "en": "win",
           "ja": "かつ",
-          "emoji": "🏆"
+          "emoji": "🏆",
+          "abstract": true
         },
         {
           "en": "red team",
           "ja": "赤チーム",
-          "emoji": "🟥"
+          "emoji": "🟥",
+          "abstract": true
         }
       ],
       "teacherScript": "Hi, everyone! It's the tug-of-war contest on the plains. The red team and the blue team are pulling a long rope. Pull! Pull! Today's sentence is: Who's winning? Say it with me. Who's winning? Good! Who's means who is. Who is winning? The answer is short. The red team is. You don't need to say winning again. どっちが かってる？ と きかれたら、The red team is. と みじかく こたえよう。 You can also cheer, Everyone is pulling hard! Everyone is one word, and it uses is. Now, phonics. Everyone. Every and one. Something. Some and thing. Outside. Out and side. Sunflower. Sun and flower. Split them, and read them. Here's a tip for contests. When the other team wins, say, Congratulations! Let's say it. Congratulations! OK, choose a team. Red or blue? Hold the rope tightly with both hands. Let's pull!",
@@ -7164,7 +7186,8 @@
           "en": "sports day",
           "ja": "運動会",
           "emoji": "🏅",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "relay",
@@ -7174,12 +7197,14 @@
         {
           "en": "jump rope",
           "ja": "なわとび",
-          "emoji": "🪢"
+          "emoji": "🪢",
+          "abstract": true
         },
         {
           "en": "reporter",
           "ja": "リポーター",
-          "emoji": "🎤"
+          "emoji": "🎤",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Today is Sports Day on the Plains, and you are the sports reporters. Here's your microphone! A reporter tells everyone what's happening now. Today's sentences are: Haru is running. Riko is cheering. Say them with me. Haru is running. Riko is cheering. Excellent! For two people, use are. Kiko and Birimo are jumping rope. Start with Look! to get attention. And add your feelings. What a race! リポーターに なって、いま おきている ことを みんなに つたえよう。 Now, phonics review. Rainbow. Rain and bow. Butterfly. Butter and fly. Ladybug. Lady and bug. Firefly. Fire and fly. A firefly glows at night! Here's a reporter tip. Speak loudly, speak clearly, and smile. At the end, say, Back to you! That means, now it's your turn. Let's say it. Back to you! OK, reporters. The relay is starting!",
@@ -7677,7 +7702,8 @@
         {
           "en": "studio",
           "ja": "アトリエ",
-          "emoji": "🏠"
+          "emoji": "🏠",
+          "abstract": true
         },
         {
           "en": "paintbrush",
@@ -8176,12 +8202,14 @@
         {
           "en": "middle",
           "ja": "まんなか",
-          "emoji": "⏺️"
+          "emoji": "⏺️",
+          "abstract": true
         },
         {
           "en": "festival",
           "ja": "おまつり",
-          "emoji": "🎪"
+          "emoji": "🎪",
+          "abstract": true
         }
       ],
       "teacherScript": "Hi, everyone! The painter has a very big picture today. It shows a festival on the plains. There are so many people in it! When a picture is big, tell us where to look. Today's sentence is: On the left, two girls are dancing. Say it with me. On the left, two girls are dancing. Great! Then, on the right, they're eating lunch. And in the middle, there's a big tree. ひだりは on the left、みぎは on the right、まんなかは in the middle だよ。 Left, middle, right. Talk about the picture in that order. It's easy for listeners. Now, phonics. They are, they're. We are, we're. You are, you're. The a in are is missing. And let's review. She is, she's. Be careful! They're sounds like there, but the spelling is different. Here's a tip. If your friend can't find something, help them. It's on the left, next to the tree. Let's look at the big picture now!",
@@ -8645,7 +8673,7 @@
           "en": "Nod your head.",
           "ja": "うなずいて。",
           "action": "くびを たてに ふる",
-          "emoji": "🙂"
+          "emoji": "↕️"
         }
       ],
       "phonics": {
@@ -9169,17 +9197,20 @@
           "en": "difference",
           "ja": "ちがい",
           "emoji": "🔍",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "same",
           "ja": "おなじ",
-          "emoji": "🟰"
+          "emoji": "👯",
+          "abstract": true
         },
         {
           "en": "different",
           "ja": "ちがう",
-          "emoji": "↔️"
+          "emoji": "↔️",
+          "abstract": true
         },
         {
           "en": "cat",
@@ -9302,7 +9333,7 @@
               "items": [
                 "same"
               ],
-              "emoji": "🟰"
+              "emoji": "👯"
             },
             "pauseMs": 2000
           },
@@ -9684,12 +9715,14 @@
         {
           "en": "kind",
           "ja": "やさしい",
-          "emoji": "💗"
+          "emoji": "💗",
+          "abstract": true
         },
         {
           "en": "show",
           "ja": "はっぴょうかい・ショー",
-          "emoji": "🎤"
+          "emoji": "🎤",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! It's the Picture Talk Show at the studio. Each of you will talk about one picture. A good picture talk has three parts. First, say In the picture and what's happening. Next, people and what they're doing. Last, what you think. Today's sentences are: In the picture, it's raining. People are running. Say them with me. In the picture, it's raining. People are running. Excellent! Then add one more. A girl is holding an umbrella. I think she's kind. 3つの 文と、さいごに I think ～. で じぶんの かんがえ だよ。 Now, phonics review. I am, I'm. They are, they're. Is not, isn't. Let us, let's. Where did the letters go? The apostrophe tells you! Here's a tip for presenting. Point to the picture when you talk. Then everyone can follow you. Start with, Let's look at my picture. OK, presenters, are you ready? Let's start the show!",
@@ -10143,7 +10176,7 @@
           "en": "Close the tent.",
           "ja": "テントを しめて。",
           "action": "まくを とじる まね",
-          "emoji": "🔒"
+          "emoji": "✊"
         },
         {
           "en": "Shuffle the cards.",
@@ -10155,7 +10188,7 @@
           "en": "Listen to the rain.",
           "ja": "あめの おとを きいて。",
           "action": "みみに てを あてる",
-          "emoji": "🌧️"
+          "emoji": "👂"
         }
       ],
       "phonics": {
@@ -10189,12 +10222,14 @@
         {
           "en": "inside",
           "ja": "なかで",
-          "emoji": "🏠"
+          "emoji": "🏠",
+          "abstract": true
         },
         {
           "en": "afternoon",
           "ja": "ごご",
-          "emoji": "🕑"
+          "emoji": "🌤️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Oh no, look outside. Drip, drop, drip, drop. It's raining on the plains. We can't play outside today. Today's sentence is: It's raining. We're staying inside. Say it with me. It's raining. We're staying inside. Great! For weather, say It's and an i-n-g word. It's raining. It's snowing. てんきは It's raining. の ように いうよ。 We're means we are. We're playing cards in the tent. A rainy afternoon can be fun, too! Now, new phonics. Rainy. Cloudy. Windy. Sunny. Listen to the end. Ee, ee, ee, ee. When y is at the end of a long word, it says ee. ながい ことばの おわりの y は「イー」だよ。 Here's a rainy day tip. When you hear the rain getting louder, say, Listen! The rain is getting stronger. Let's say it. Listen! The rain is getting stronger. OK, everyone, let's get cozy in the tent and play a game!",
@@ -10644,7 +10679,7 @@
           "en": "Point to the rainbow.",
           "ja": "にじを ゆびさして。",
           "action": "そらを ゆびさす",
-          "emoji": "🌈"
+          "emoji": "👉"
         },
         {
           "en": "Draw a rainbow in the air.",
@@ -10696,12 +10731,14 @@
         {
           "en": "puddle",
           "ja": "みずたまり",
-          "emoji": "💧"
+          "emoji": "💧",
+          "abstract": true
         },
         {
           "en": "bright",
           "ja": "あかるい",
-          "emoji": "✨"
+          "emoji": "✨",
+          "abstract": true
         }
       ],
       "teacherScript": "Hi, everyone! The rain stopped. Let's go outside. Everything is wet and shiny. Look up! What can you see? Today's sentence is: Look! A rainbow is coming out. Say it with me. Look! A rainbow is coming out. Wonderful! Coming out means appearing. We can also say, The sky is getting brighter. Getting means it's changing little by little. だんだん かわっていく ようすは getting で いうよ。 Can you name the colors of the rainbow? Red, orange, yellow, green, blue and purple. Now, phonics. Sky. Fly. Dry. Why. Listen to the end. Eye, eye, eye, eye. In short words with one beat, y at the end says eye. Last time, we learned rainy. Rainy says ee. Sky says eye. みじかい ことばの おわりの y は「アイ」だよ。 Here's a tip. When you see something beautiful, say, How beautiful! Let's say it. How beautiful! OK, put on your boots. Let's walk to the rainbow!",
@@ -11208,7 +11245,8 @@
         {
           "en": "tall",
           "ja": "せが たかい",
-          "emoji": "📏"
+          "emoji": "📏",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Wow, look at this field. It's full of yellow sunflowers! They're so big. Let's walk through the field. Today's sentence is: The sunflowers are growing tall. Say it with me. The sunflowers are growing tall. Great! Growing means getting bigger. You can compare, too. They're taller than me! And look closely. A bee is visiting the flowers. いきものや しょくぶつの ようすも ～ing で いえるよ。 Sunflowers love the sun. That's why they're called sunflowers. Sun and flower! Now, phonics. Yellow. Yes. Yard. Yawn. Listen to the beginning. Yeh, yuh, yuh. At the start of a word, y says yuh. ことばの はじめの y は「イェ」。 So y has different sounds. Sunny says ee. Sky says eye. Yellow says yuh. Here's a tip. When something is bigger than you, say, Wow, it's taller than me! Let's say it. Wow, it's taller than me! OK, let's find the tallest sunflower in the field!",
@@ -11674,7 +11712,7 @@
           "en": "Whisper, Good night.",
           "ja": "「おやすみ」と ささやいて。",
           "action": "ちいさな こえで いう",
-          "emoji": "🌙"
+          "emoji": "🤫"
         }
       ],
       "phonics": {
@@ -12718,22 +12756,26 @@
           "en": "gesture",
           "ja": "ジェスチャー",
           "emoji": "🙆",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "guess",
           "ja": "あてる",
-          "emoji": "❓"
+          "emoji": "❓",
+          "abstract": true
         },
         {
           "en": "act",
           "ja": "まねを する",
-          "emoji": "🎭"
+          "emoji": "🎭",
+          "abstract": true
         },
         {
           "en": "point",
           "ja": "てんすう",
-          "emoji": "💯"
+          "emoji": "💯",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Let's play the Gesture Game. One person acts something out without words. Everyone else guesses what they're doing. To guess, ask a question. Today's sentences are: Are you swimming? No! I'm flying! Say them with me. Are you swimming? No! I'm flying! Great! If the guess is right, say, Yes, I am! If it's wrong, say, No, I'm not. I'm flying! はずれのときは No! I'm ～ing! で こたえよう。 You can ask about another person, too. Is he dancing? Yes, he is! Is she sleeping? No, she isn't! Now, phonics review. Swimming and hopping. Double the letter. Dancing. Drop the e. Flying. Just add i-n-g. Three rules again! Here's a game tip. When someone guesses right, say, You got it! Let's say it. You got it! OK, who wants to act first? No talking, only gestures!",
@@ -13240,7 +13282,8 @@
         {
           "en": "crowd",
           "ja": "人ごみ",
-          "emoji": "👥"
+          "emoji": "👥",
+          "abstract": true
         }
       ],
       "teacherScript": "Hi, everyone! There's a big kite festival on the plains today. There are so many people! Let's play Who Is It? Describe one person, and your friends find them. Today's sentences are: She's wearing a red hat. She's holding a kite. Say them with me. She's wearing a red hat. She's holding a kite. Wonderful! Wearing is for clothes, hats and glasses. Holding is for things in your hands. wearing は みに つけている もの、holding は てに もっている もの だよ。 You can also say what they're not wearing. He isn't wearing a hat. He's wearing glasses. Then ask, Who is it? Now, phonics review. She is, she's. Is not, isn't. Wear, wearing. Smile, smiling. Contractions and i-n-g words together! Here's a tip. Describe clothes and actions, but be kind. Don't say mean things about people. OK, look at the crowd. Who is it?",
@@ -13738,17 +13781,19 @@
         {
           "en": "sentence",
           "ja": "文",
-          "emoji": "✍️"
+          "emoji": "✍️",
+          "abstract": true
         },
         {
           "en": "drawing",
           "ja": "え（かいた もの）",
-          "emoji": "🎨"
+          "emoji": "🖼️"
         },
         {
           "en": "color",
           "ja": "いろを ぬる",
-          "emoji": "🎨"
+          "emoji": "🎨",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Today you're the artist. Draw a picture of the plains, and write three sentences about it. Today's sentence is: In my picture, Birimo is eating a sandwich. Say it with me. In my picture, Birimo is eating a sandwich. Great! Then add two more sentences. He's sitting under a sunflower. There's a rainbow in the sky. えを かいたら、In my picture, から 3つの 文を かこう。 Remember the rules for writing. Start with a capital letter. End with a period. Leave a space between words. Now, phonics review. Sunflower. Rainbow. Two words in one. It is, it's. Sit, sitting. We can use everything from this world! Here's a tip. Check your sentences with a friend. Ask, Can you read my sentences? Let's say it. Can you read my sentences? OK, take out your crayons. Let's draw and write!",
@@ -14248,12 +14293,14 @@
         {
           "en": "goodbye",
           "ja": "さようなら",
-          "emoji": "👋"
+          "emoji": "👋",
+          "abstract": true
         },
         {
           "en": "memory",
           "ja": "おもいで",
-          "emoji": "💭"
+          "emoji": "💭",
+          "abstract": true
         },
         {
           "en": "treasure",
@@ -14706,7 +14753,7 @@
           "en": "Look! Stop! Come here! Go!",
           "ja": "みて！とまって！きて！いって！",
           "action": "ワールド1の 4つの めいれいを はやく",
-          "emoji": "⚡"
+          "emoji": "👀"
         },
         {
           "en": "Run! Hop! Swim! Fly!",
@@ -14752,23 +14799,25 @@
         {
           "en": "stage",
           "ja": "ステージ",
-          "emoji": "🎤",
+          "emoji": "🎭",
           "core": true
         },
         {
           "en": "audience",
           "ja": "かんきゃく",
-          "emoji": "👏"
+          "emoji": "👥"
         },
         {
           "en": "live",
           "ja": "なまの・ライブの",
-          "emoji": "📺"
+          "emoji": "📺",
+          "abstract": true
         },
         {
           "en": "great time",
           "ja": "すばらしい じかん",
-          "emoji": "🎉"
+          "emoji": "🎉",
+          "abstract": true
         }
       ],
       "teacherScript": "Congratulations, everyone! This is the last lesson of World 15. ワールド15 さいごの レッスンだよ。 First, speed challenge! Look! Stop! Come here! Go! Run! Hop! Swim! Fly! Great! Now, it's the World 15 live show on the plains stage. You are the reporters. Tell the audience what's happening right now. Today's sentence is: We're having a great time on the plains! Say it with me. We're having a great time on the plains! Wonderful! A good live report has three parts. Start with Look! Then say who is doing what. Look! Haru is flying a kite. Riko and Kiko are dancing. Then cheer. Keep going, everyone! Now, the last phonics review. Making. Running. Grasshopper. They're. Happy. Amazing! And look, the wind feather is glowing. It's showing us old stone ruins on the map. Where are we going next? But first, your live show. Speak loudly and smile. You can do it!",

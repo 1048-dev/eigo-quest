@@ -80,7 +80,8 @@
           "en": "memory",
           "ja": "おもいで",
           "emoji": "💭",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "school trip",
@@ -541,7 +542,7 @@
           "en": "Call your friend.",
           "ja": "ともだちを よんで。",
           "action": "てを くちに あてて よぶ まね",
-          "emoji": "📣"
+          "emoji": "📞"
         },
         {
           "en": "Clean your desk.",
@@ -570,8 +571,9 @@
         {
           "en": "sports day",
           "ja": "うんどうかい",
-          "emoji": "🏃",
-          "core": true
+          "emoji": "🏅",
+          "core": true,
+          "abstract": true
         },
         {
           "en": "relay",
@@ -581,7 +583,8 @@
         {
           "en": "tug-of-war",
           "ja": "つなひき",
-          "emoji": "🪢"
+          "emoji": "🪢",
+          "abstract": true
         },
         {
           "en": "cheer",
@@ -1023,7 +1026,7 @@
           "en": "Start running.",
           "ja": "はしりはじめて。",
           "action": "その ばで はしる",
-          "emoji": "🏁"
+          "emoji": "🏃"
         },
         {
           "en": "Point to the temple.",
@@ -1064,7 +1067,8 @@
         {
           "en": "temple",
           "ja": "おてら",
-          "emoji": "🛕"
+          "emoji": "🛕",
+          "abstract": true
         },
         {
           "en": "picture",
@@ -1549,7 +1553,8 @@
           "en": "music festival",
           "ja": "おんがくかい",
           "emoji": "🎵",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "camera",
@@ -1564,7 +1569,8 @@
         {
           "en": "practice",
           "ja": "れんしゅう",
-          "emoji": "💪"
+          "emoji": "🔁",
+          "abstract": true
         }
       ],
       "teacherScript": "アルバムの ページを つくろう！This is me at ～. I danced ～. -ed には「ト」「ド」「イド」の 3つの おとが あるよ。",
@@ -2015,7 +2021,7 @@
           "en": "Glue the photo.",
           "ja": "しゃしんを はって。",
           "action": "のりで はる まね",
-          "emoji": "🧴"
+          "emoji": "👇"
         }
       ],
       "phonics": {
@@ -2047,7 +2053,8 @@
         {
           "en": "classmate",
           "ja": "クラスメート",
-          "emoji": "🧑‍🤝‍🧑"
+          "emoji": "🧑‍🤝‍🧑",
+          "abstract": true
         },
         {
           "en": "drums",
@@ -2057,7 +2064,8 @@
         {
           "en": "glue",
           "ja": "のり",
-          "emoji": "🧴"
+          "emoji": "🔊",
+          "abstract": true
         }
       ],
       "teacherScript": "そつぎょうアルバムを かんせい させよう！What's your best memory? My best memory is ～. -ed の 3つの おとも ふりかえるよ。",
@@ -2530,12 +2538,14 @@
           "en": "school event",
           "ja": "がっこうの ぎょうじ",
           "emoji": "🎪",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "team",
           "ja": "チーム",
-          "emoji": "👥"
+          "emoji": "👥",
+          "abstract": true
         },
         {
           "en": "goal",
@@ -2992,7 +3002,7 @@
           "en": "Give a high five.",
           "ja": "ハイタッチして。",
           "action": "となりの ひとと ハイタッチ",
-          "emoji": "🙌"
+          "emoji": "✋"
         }
       ],
       "phonics": {
@@ -3026,12 +3036,13 @@
         {
           "en": "tired",
           "ja": "つかれた",
-          "emoji": "😮‍💨"
+          "emoji": "😫"
         },
         {
           "en": "exciting",
           "ja": "わくわくする",
-          "emoji": "🤩"
+          "emoji": "🤩",
+          "abstract": true
         }
       ],
       "teacherScript": "ひとつなら was、ふたつ いじょうなら were。The races were exciting. サイトワード were を よめるように なろう！",
@@ -3507,17 +3518,19 @@
         {
           "en": "contest",
           "ja": "コンクール",
-          "emoji": "🏆"
+          "emoji": "🏆",
+          "abstract": true
         },
         {
           "en": "audience",
           "ja": "みている ひと",
-          "emoji": "👀"
+          "emoji": "👥"
         },
         {
           "en": "voice",
           "ja": "こえ",
-          "emoji": "🗣️"
+          "emoji": "🗣️",
+          "abstract": true
         }
       ],
       "teacherScript": "Our teacher said, \"Well done!\" said は「いった」。ai でも「エ」と よむ とくべつな ことば（サイトワード）だよ。",
@@ -3951,13 +3964,13 @@
           "en": "Come over here.",
           "ja": "こっちに きて。",
           "action": "てまねきする",
-          "emoji": "🫴"
+          "emoji": "👈"
         },
         {
           "en": "Count the people.",
           "ja": "ひとを かぞえて。",
           "action": "ゆびで かぞえる",
-          "emoji": "🔢"
+          "emoji": "🧮"
         },
         {
           "en": "Put up the poster.",
@@ -3987,17 +4000,20 @@
           "en": "school festival",
           "ja": "がくえんさい",
           "emoji": "🎡",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "people",
           "ja": "ひとびと",
-          "emoji": "👨‍👩‍👧"
+          "emoji": "👨‍👩‍👧",
+          "abstract": true
         },
         {
           "en": "booth",
           "ja": "おみせ",
-          "emoji": "🏪"
+          "emoji": "🏪",
+          "abstract": true
         },
         {
           "en": "poster",
@@ -4484,7 +4500,7 @@
         {
           "en": "family",
           "ja": "かぞく",
-          "emoji": "👪"
+          "emoji": "👨‍👩‍👧"
         },
         {
           "en": "medal",
@@ -4494,7 +4510,8 @@
         {
           "en": "news",
           "ja": "ニュース",
-          "emoji": "🗞️"
+          "emoji": "🗞️",
+          "abstract": true
         }
       ],
       "teacherScript": "うんどうかいの かべしんぶんを つくろう！We had ～. It was ～. There were ～. サイトワードも ふりかえるよ。",
@@ -4973,17 +4990,20 @@
           "en": "dream",
           "ja": "ゆめ",
           "emoji": "🌟",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "job",
           "ja": "しごと",
-          "emoji": "💼"
+          "emoji": "💼",
+          "abstract": true
         },
         {
           "en": "future",
           "ja": "しょうらい",
-          "emoji": "🌈"
+          "emoji": "🌈",
+          "abstract": true
         },
         {
           "en": "soccer player",
@@ -5463,7 +5483,8 @@
           "en": "reason",
           "ja": "りゆう",
           "emoji": "💡",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "bread",
@@ -5473,7 +5494,8 @@
         {
           "en": "story",
           "ja": "おはなし",
-          "emoji": "📖"
+          "emoji": "📖",
+          "abstract": true
         },
         {
           "en": "bus driver",
@@ -5933,7 +5955,7 @@
           "en": "Raise your arms like a winner.",
           "ja": "かった ひとみたいに りょうてを あげて。",
           "action": "りょうてを たかく あげる",
-          "emoji": "🏆"
+          "emoji": "🙌"
         },
         {
           "en": "Practice hard.",
@@ -5962,13 +5984,14 @@
         {
           "en": "doctor",
           "ja": "いしゃ",
-          "emoji": "🩺",
+          "emoji": "🧑‍⚕️",
           "core": true
         },
         {
           "en": "every day",
           "ja": "まいにち",
-          "emoji": "📅"
+          "emoji": "📅",
+          "abstract": true
         },
         {
           "en": "pool",
@@ -5978,7 +6001,8 @@
         {
           "en": "coach",
           "ja": "コーチ",
-          "emoji": "🧢"
+          "emoji": "🧢",
+          "abstract": true
         }
       ],
       "teacherScript": "ゆめの ために なにを がんばる？I practice swimming every day. swim は m を 2つに して swimmer！",
@@ -6451,7 +6475,8 @@
           "en": "grown-up",
           "ja": "おとな",
           "emoji": "🧑",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "strong",
@@ -6466,7 +6491,8 @@
         {
           "en": "fast",
           "ja": "はやい",
-          "emoji": "💨"
+          "emoji": "💨",
+          "abstract": true
         }
       ],
       "teacherScript": "-er には「もっと」の いみも あるよ。I want to run faster. みらいの じぶんを そうぞうしよう！",
@@ -6902,13 +6928,13 @@
           "en": "Ask a question.",
           "ja": "しつもんして。",
           "action": "てを あげる",
-          "emoji": "❓"
+          "emoji": "🙋"
         },
         {
           "en": "Nod your head.",
           "ja": "うなずいて。",
           "action": "うんうん うなずく",
-          "emoji": "🙂"
+          "emoji": "↕️"
         },
         {
           "en": "Write it down.",
@@ -6943,17 +6969,20 @@
           "en": "interview",
           "ja": "インタビュー",
           "emoji": "🎤",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "question",
           "ja": "しつもん",
-          "emoji": "❓"
+          "emoji": "❓",
+          "abstract": true
         },
         {
           "en": "answer",
           "ja": "こたえ",
-          "emoji": "💬"
+          "emoji": "💬",
+          "abstract": true
         },
         {
           "en": "radio",
@@ -7444,12 +7473,14 @@
           "en": "club",
           "ja": "ぶかつ",
           "emoji": "🎽",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "junior high school",
           "ja": "ちゅうがっこう",
-          "emoji": "🏫"
+          "emoji": "🏫",
+          "abstract": true
         },
         {
           "en": "tennis",
@@ -7934,7 +7965,8 @@
           "en": "junior high student",
           "ja": "ちゅうがくせい",
           "emoji": "🧑‍🎓",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "uniform",
@@ -7944,7 +7976,8 @@
         {
           "en": "subject",
           "ja": "きょうか",
-          "emoji": "📚"
+          "emoji": "📚",
+          "abstract": true
         },
         {
           "en": "test",
@@ -8423,12 +8456,14 @@
           "en": "member",
           "ja": "メンバー",
           "emoji": "👥",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "after school",
           "ja": "ほうかご",
-          "emoji": "🌇"
+          "emoji": "🌇",
+          "abstract": true
         },
         {
           "en": "gym",
@@ -8438,7 +8473,8 @@
         {
           "en": "art club",
           "ja": "びじゅつぶ",
-          "emoji": "🎨"
+          "emoji": "🎨",
+          "abstract": true
         }
       ],
       "teacherScript": "ぶかつを しょうかいしよう！The soccer club is the biggest club. big は g を 2つに して biggest！",
@@ -8912,7 +8948,8 @@
           "en": "trial",
           "ja": "たいけん",
           "emoji": "🔰",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "badminton",
@@ -8922,12 +8959,14 @@
         {
           "en": "drama club",
           "ja": "えんげきぶ",
-          "emoji": "🎭"
+          "emoji": "🎭",
+          "abstract": true
         },
         {
           "en": "older student",
           "ja": "せんぱい",
-          "emoji": "🧑‍🎓"
+          "emoji": "🧑‍🎓",
+          "abstract": true
         }
       ],
       "teacherScript": "たいけんにゅうぶに いこう！This is the happiest day. happy は y を i に かえて happiest！",
@@ -9401,7 +9440,8 @@
           "en": "introduction",
           "ja": "しょうかい",
           "emoji": "📣",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "tennis",
@@ -9411,12 +9451,14 @@
         {
           "en": "art club",
           "ja": "びじゅつぶ",
-          "emoji": "🎨"
+          "emoji": "🎨",
+          "abstract": true
         },
         {
           "en": "best",
           "ja": "いちばん いい",
-          "emoji": "🥇"
+          "emoji": "🥇",
+          "abstract": true
         }
       ],
       "teacherScript": "ぶかつ しょうかいポスターを つくろう！I want to join ～. Because ～. -er と -est で くらべも いえるよ。",
@@ -9860,7 +9902,7 @@
           "en": "Hand over the card.",
           "ja": "カードを わたして。",
           "action": "りょうてで わたす まね",
-          "emoji": "💌"
+          "emoji": "🤲"
         },
         {
           "en": "Bow and say thanks.",
@@ -9890,17 +9932,20 @@
           "en": "message",
           "ja": "メッセージ",
           "emoji": "💌",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "help",
           "ja": "てつだい",
-          "emoji": "🤝"
+          "emoji": "🤝",
+          "abstract": true
         },
         {
           "en": "card",
           "ja": "カード",
-          "emoji": "🃏"
+          "emoji": "💌",
+          "abstract": true
         },
         {
           "en": "meter",
@@ -10075,7 +10120,7 @@
                 "Good job, Kiko! You did it.",
                 "Thank you for everything, Ms. Emma."
               ],
-              "emoji": "🥹"
+              "emoji": "🥲"
             }
           },
           {
@@ -10341,7 +10386,7 @@
           "en": "Read the letter aloud.",
           "ja": "てがみを こえに だして よんで。",
           "action": "てがみを もって よむ",
-          "emoji": "📜"
+          "emoji": "🗣️"
         },
         {
           "en": "Look at your teacher.",
@@ -10382,7 +10427,7 @@
         {
           "en": "teachers' room",
           "ja": "しょくいんしつ",
-          "emoji": "🏫"
+          "emoji": "👩‍🏫"
         },
         {
           "en": "flowers",
@@ -10392,7 +10437,8 @@
         {
           "en": "polite",
           "ja": "ていねいな",
-          "emoji": "🎩"
+          "emoji": "🎩",
+          "abstract": true
         }
       ],
       "teacherScript": "ていねいに いいたい ときは I would like to ～. would は「ウッド」。wood（き）と おなじ おとだよ！",
@@ -10828,7 +10874,7 @@
           "en": "Make a heart.",
           "ja": "ハートを つくって。",
           "action": "りょうてで ハート",
-          "emoji": "🫶"
+          "emoji": "💗"
         },
         {
           "en": "Point to yourself.",
@@ -10863,13 +10909,15 @@
         {
           "en": "friendship",
           "ja": "ゆうじょう",
-          "emoji": "🫶",
-          "core": true
+          "emoji": "🤝",
+          "core": true,
+          "abstract": true
         },
         {
           "en": "kind",
           "ja": "やさしい",
-          "emoji": "😊"
+          "emoji": "😊",
+          "abstract": true
         },
         {
           "en": "best friend",
@@ -10879,7 +10927,7 @@
         {
           "en": "smile",
           "ja": "えがお",
-          "emoji": "😄"
+          "emoji": "😊"
         }
       ],
       "teacherScript": "りゆうを つけると きもちが もっと つたわるよ。I'm happy because you were kind to me. because は サイトワード！",
@@ -10939,7 +10987,7 @@
               "items": [
                 "Because You Were Kind"
               ],
-              "emoji": "🫶"
+              "emoji": "👫"
             }
           },
           {
@@ -10969,7 +11017,7 @@
               "items": [
                 "friendship"
               ],
-              "emoji": "🫶"
+              "emoji": "👫"
             },
             "pauseMs": 2000
           },
@@ -11118,7 +11166,7 @@
                 "Smile at your friend.",
                 "Make a heart."
               ],
-              "emoji": "🫶"
+              "emoji": "👫"
             },
             "pauseMs": 4000
           },
@@ -11356,12 +11404,14 @@
           "en": "message board",
           "ja": "よせがき",
           "emoji": "📋",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "words",
           "ja": "ことば",
-          "emoji": "💬"
+          "emoji": "💬",
+          "abstract": true
         },
         {
           "en": "paper",
@@ -11371,7 +11421,8 @@
         {
           "en": "secret",
           "ja": "ないしょ",
-          "emoji": "🤫"
+          "emoji": "🤫",
+          "abstract": true
         }
       ],
       "teacherScript": "せんせいへの メッセージを かこう！Because of you, I could speak English. could、would、because を つかうと すてきな メッセージに なるよ。",
@@ -11860,12 +11911,13 @@
         {
           "en": "song",
           "ja": "うた",
-          "emoji": "🎶"
+          "emoji": "🎵"
         },
         {
           "en": "surprise",
           "ja": "サプライズ",
-          "emoji": "🎊"
+          "emoji": "🎊",
+          "abstract": true
         }
       ],
       "teacherScript": "ありがとうパーティーで メッセージを わたそう！Thank you for ～. I would like to ～. サイトワードも ふりかえるよ。",
@@ -12036,7 +12088,7 @@
                 "Oh my! I'm so happy. You all did your best.",
                 "We did our best because you helped us. Thank you!"
               ],
-              "emoji": "🥹"
+              "emoji": "🥲"
             }
           },
           {
@@ -12343,7 +12395,8 @@
           "en": "dream speech",
           "ja": "ゆめの スピーチ",
           "emoji": "🎤",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "children",
@@ -12358,7 +12411,8 @@
         {
           "en": "first",
           "ja": "まず",
-          "emoji": "1️⃣"
+          "emoji": "1️⃣",
+          "abstract": true
         }
       ],
       "teacherScript": "ゆめの スピーチを つくろう！おもいで（My best memory is ～.）→ ゆめ（My dream is to be ～.）→ りゆう（Because ～.）の じゅんだよ。",
@@ -12834,23 +12888,27 @@
         {
           "en": "quiz",
           "ja": "クイズ",
-          "emoji": "🎲",
-          "core": true
+          "emoji": "❓",
+          "core": true,
+          "abstract": true
         },
         {
           "en": "hint",
           "ja": "ヒント",
-          "emoji": "💡"
+          "emoji": "💡",
+          "abstract": true
         },
         {
           "en": "point",
           "ja": "てん",
-          "emoji": "💯"
+          "emoji": "💯",
+          "abstract": true
         },
         {
           "en": "buzzer",
           "ja": "ボタン",
-          "emoji": "🔔"
+          "emoji": "🔔",
+          "abstract": true
         }
       ],
       "teacherScript": "ともだちの ゆめ クイズ！He wants to be ～. She wants to be ～. ひとの ことを いう ときは wants に なるよ。",
@@ -13333,22 +13391,26 @@
           "en": "rehearsal",
           "ja": "リハーサル",
           "emoji": "🎬",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "gesture",
           "ja": "みぶり",
-          "emoji": "🙌"
+          "emoji": "🙌",
+          "abstract": true
         },
         {
           "en": "voice",
           "ja": "こえ",
-          "emoji": "🗣️"
+          "emoji": "🗣️",
+          "abstract": true
         },
         {
           "en": "slowly",
           "ja": "ゆっくり",
-          "emoji": "🐢"
+          "emoji": "🐢",
+          "abstract": true
         }
       ],
       "teacherScript": "スピーチの れんしゅう！Let me tell you about my dream. で はじめて、Thank you for listening. で おわろう。ゆっくり、おおきな こえでね。",
@@ -13844,7 +13906,8 @@
         {
           "en": "memory book",
           "ja": "おもいでノート",
-          "emoji": "📓"
+          "emoji": "📓",
+          "abstract": true
         }
       ],
       "teacherScript": "ゆめの都を ふりかえろう！おもいで・ゆめ・ぶかつ・ありがとう。ぜんぶ つなげて いえるかな？",
@@ -14286,7 +14349,7 @@
           "en": "Look! Stop! Come here! Go!",
           "ja": "みて！とまって！きて！いって！",
           "action": "ワールド1の 4つの めいれいを はやく",
-          "emoji": "⚡"
+          "emoji": "👀"
         },
         {
           "en": "Run! Swim! Dance!",
@@ -14344,7 +14407,8 @@
           "en": "show",
           "ja": "はっぴょうかい",
           "emoji": "🎭",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "diploma",
@@ -14354,12 +14418,14 @@
         {
           "en": "dream",
           "ja": "ゆめ",
-          "emoji": "🌟"
+          "emoji": "🌟",
+          "abstract": true
         },
         {
           "en": "junior high school",
           "ja": "ちゅうがっこう",
-          "emoji": "🏫"
+          "emoji": "🏫",
+          "abstract": true
         }
       ],
       "teacherScript": "Congratulations! ワールド11 さいごの レッスン！まずは スピード TPR。そのあと 小6 はっぴょうかい。おもいで・ゆめ・ぶかつ・ありがとう、ぜんぶ つかおう！つぎは ボスせんだよ。",
@@ -14538,7 +14604,7 @@
                 "My best memory is the school trip. My dream is to be a soccer player.",
                 "Ms. Emma, thank you for everything. Because of you, I could speak English."
               ],
-              "emoji": "🥹"
+              "emoji": "🥲"
             }
           },
           {

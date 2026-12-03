@@ -1,7 +1,7 @@
 /**
- * run19 P3・P4: ワールド 1〜10（L1〜300）の ことば（vocab）・うごき（TPR）の 絵文字を 1つずつ みなおした 結果を データに 入れる。
+ * run19 P3・P4: ワールド 1〜15（L1〜450）の ことば（vocab）・うごき（TPR）の 絵文字を 1つずつ みなおした 結果を データに 入れる。
  *
- *   npx tsx scripts/run19-emoji.ts          … content/curriculum/worlds/world-01〜10.json を かきかえ、docs/run19/emoji/world-NN.md を 書く
+ *   npx tsx scripts/run19-emoji.ts          … content/curriculum/worlds/world-01〜15.json を かきかえ、docs/run19/emoji/world-NN.md を 書く
  *   npx tsx scripts/run19-emoji.ts --check  … かきかえが もう 入って いるかだけ みる（入って いなければ exit 1）
  *
  * 分類（QA の P4 と おなじ）:
@@ -19,6 +19,7 @@
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 import { FIXES_W06_10, SLIDE_REPLACE_W06_10 } from "./run19-emoji-w06-10";
+import { FIXES_W11_15, SLIDE_REPLACE_W11_15 } from "./run19-emoji-w11-15";
 
 type Cat = "WRONG" | "AMBIGUOUS" | "ABSTRACT" | "NEW" | "DUP" | "TEXT" | "FLAG" | "CONSIST";
 /** [レッスン, V=ことば / T=うごき, 英語, あたらしい 絵文字（null = かえない）, abstract にするか, 分類, メモ] */
@@ -267,6 +268,8 @@ export const FIXES: Fix[] = [
 
   // ワールド 6〜10（L151〜300）は scripts/run19-emoji-w06-10.ts
   ...FIXES_W06_10,
+  // ワールド 11〜15（L301〜450）は scripts/run19-emoji-w11-15.ts
+  ...FIXES_W11_15,
 ];
 
 /** 先生の スライド（slide.emoji）の Unicode 14 いこうの 絵文字の おきかえ */
@@ -274,6 +277,7 @@ export const SLIDE_REPLACE: Record<string, string> = {
   "🫴": "👈", "🩷": "💗", "🫣": "🙈", "🫶": "👫", "🪽": "🪶", "🪪": "📇", "🫰": "🤌", "🫳": "✊", "🩶": "🔘",
   "🫙": "🍯", "🪺": "🐣", "🇮🇹": "🍕", "🇬🇧": "💂",
   ...SLIDE_REPLACE_W06_10,
+  ...SLIDE_REPLACE_W11_15,
 };
 
 /** ja の なおし（漢字を ひらがなに した ときの かさなり） */
@@ -288,7 +292,7 @@ interface VocabLike { en: string; ja: string; emoji: string; core?: boolean; abs
 interface LessonLike { lessonNo: number; title: string; vocab: VocabLike[]; tpr: { en: string; emoji: string }[]; teacher?: { segments: { slide?: { emoji?: string } }[] } }
 
 /** みなおした さいごの ワールド */
-const LAST_WORLD = 10;
+const LAST_WORLD = 15;
 
 function main() {
   const check = process.argv.includes("--check");

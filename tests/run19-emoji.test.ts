@@ -1,5 +1,5 @@
 /**
- * run19 P3・P4: ことば・うごきの 絵文字（ワールド 1〜10 は 1つずつ みなおした）と「絵を えらぶ 問題」の きまり。
+ * run19 P3・P4: ことば・うごきの 絵文字（ワールド 1〜15 は 1つずつ みなおした）と「絵を えらぶ 問題」の きまり。
  */
 import { describe, expect, it } from "vitest";
 import { LESSONS, getLesson, itemsInRange, itemsOfLesson } from "@/lib/curriculum";
@@ -93,6 +93,33 @@ describe("run19 P4: 絵文字の きまり", () => {
     // 30 は とけいで なく キーキャップ
     expect(vocab(246, "thirty").emoji).toBe("3️⃣0️⃣");
   });
+
+  it("ワールド 11〜15（L301〜450）の QA の 例が なおって いる", () => {
+    // L363 sea / wave・L434 tug-of-war / rope・L448 drawing / color が おなじ 絵 → 1つは 絵で えらばない
+    expect(vocab(363, "sea").abstract).toBe(true);
+    expect(canPicture(vocab(363, "wave"))).toBe(true);
+    expect(vocab(434, "tug-of-war").abstract).toBe(true);
+    expect(canPicture(vocab(434, "rope"))).toBe(true);
+    expect(vocab(448, "drawing").emoji).not.toBe(vocab(448, "color").emoji);
+    // ちがう 絵（🗼 とうだい・🧴 のり／すいとう・🧻 タオル／ナプキン・🦯 ぼう・🏁 スタート・🖐️ 6ぽん・🙆 ストレッチ・🙅 くびを ふる・📛 バッジ）
+    expect(vocab(365, "lighthouse").emoji).not.toBe("🗼");
+    expect(vocab(380, "lighthouse keeper").emoji).not.toBe("🗼");
+    expect(vocab(305, "glue").emoji).not.toBe("🧴");
+    expect(canPicture(vocab(433, "water bottle"))).toBe(false);
+    expect(vocab(371, "towel").emoji).not.toBe("🧻");
+    expect(vocab(410, "napkin").emoji).not.toBe("🧻");
+    expect(vocab(429, "stick").emoji).not.toBe("🦯");
+    expect(canPicture(vocab(381, "badge"))).toBe(false);
+    expect(tpr(303, "Start running.").emoji).not.toBe("🏁");
+    expect(tpr(354, "Hold up six fingers.").emoji).toBe("6️⃣");
+    expect(tpr(341, "Wake up and stretch.").emoji).not.toBe("🙆");
+    expect(tpr(368, "Shake your head.").emoji).not.toBe("🙅");
+    expect(vocab(397, "thousand").emoji).toBe("1️⃣0️⃣0️⃣0️⃣");
+    // 絵に できない ことば（QA の 例: kind・あじ・曜日）
+    for (const [n, en] of [[323, "kind"], [409, "spicy"], [409, "bitter"], [417, "Sunday"], [352, "December"], [439, "same"]] as const) {
+      expect(vocab(n, en).abstract, `L${n} ${en}`).toBe(true);
+    }
+  });
 });
 
 describe("run19 P3: 絵を えらぶ 問題", () => {
@@ -106,7 +133,7 @@ describe("run19 P3: 絵を えらぶ 問題", () => {
   });
 
   it("L131・L132 の 曜日・L71〜72 の 数は おなじ 絵が ならばない", () => {
-    for (const n of [71, 72, 131, 132, 165, 192, 193, 251, 253]) {
+    for (const n of [71, 72, 131, 132, 165, 192, 193, 251, 253, 363, 434, 442, 448]) {
       const l = getLesson(n);
       if (!l) continue;
       for (const seed of [1, 2, 3, 42]) {
