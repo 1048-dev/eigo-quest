@@ -15,6 +15,9 @@ if (E2E_BUILD && (process.env.VERCEL || process.env.VERCEL_ENV)) throw new Error
 const nextConfig: NextConfig = {
   distDir: E2E_BUILD ? ".next-e2e" : ".next",
   env: { E2E: E2E_BUILD ? "1" : "0" },
+  // run19: E2E の ビルドは テスト用の DB（コンテナ）が うごいて いる なかで はしる。ページを つくる ワーカーが CPU の 数だけ
+  // 立ちあがると Windows の メモリ（コミット）が たりなく なり、ワーカーが おちた（Zone Allocation failed・0xC0000409）→ 2 つに しぼる
+  ...(E2E_BUILD ? { experimental: { cpus: 2 } } : {}),
   // マイク（発音判定）を使うため、Permissions-Policy で microphone を自ドメインに許可
   // run5 Phase 4（セキュリティの見直し）: ほかのサイトの枠（iframe）に入れさせない・ファイルの種類を ブラウザに推測させない・
   // 外のサイトへ URL の パスを送らない。メールのリンク（?token=）で開く画面は Referer を まったく送らない

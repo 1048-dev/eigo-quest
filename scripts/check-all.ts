@@ -25,6 +25,7 @@ import { isWin, startServer, stopServer, waitForServer } from "./lib/checkKit";
 import { prepareCheckDb, startCheckDb, type CheckDb } from "./lib/checkDb";
 import { checkServerEnv, freePort } from "./lib/checkServer";
 import { BUDGETS_KB } from "./bundle-budget";
+import { killStaleServers } from "./lib/staleServers";
 
 const ROOT = path.resolve(__dirname, "..");
 const LOG_DIR = path.join(ROOT, ".data", "check-all");
@@ -197,12 +198,17 @@ async function main() {
   // --only で build を えらんで いないときは、すでに ある .next を つかう
   const ctx: Ctx = { buildOk: false, db: null, base: null, server: null };
   if (only && !only.includes("build")) ctx.buildOk = parseBuildRoutes(safeRead(path.join(LOG_DIR, "build.log"))).length > 0;
+  // run19: まえの 確認で のこった next start（ポート 3100 いじょう）を とめる。のこりが 14 こ たまって メモリが たりなく なり、
+  // next build の ワーカーが おちた（Zone Allocation failed）
+  const sweep = (when: string) => { const n = killStaleServers(); if (n) console.log(`  🧹 ${when}: のこって いた サーバー ${n} こを とめた`); };
+  sweep("はじめ");
   const cleanup = async () => {
     if (current) killTree(current);
     stopServer(ctx.server);
     ctx.server = null;
     await ctx.db?.stop();
     ctx.db = null;
+    sweep("おわり");
   };
   const onSignal = () => { void cleanup().finally(() => process.exit(130)); };
   process.on("SIGINT", onSignal);

@@ -823,7 +823,13 @@ async function main() {
   else {
     const b0 = Date.now();
     console.log("$ E2E=1 next build（.next-e2e）");
-    const r = spawnSync("npx", ["next", "build"], { cwd: ROOT, env: { ...process.env, E2E: "1", NEXT_TELEMETRY_DISABLED: "1" }, stdio: "inherit", shell: isWin, timeout: 1_200_000 });
+    const build = () => spawnSync("npx", ["next", "build"], { cwd: ROOT, env: { ...process.env, E2E: "1", NEXT_TELEMETRY_DISABLED: "1" }, stdio: "inherit", shell: isWin, timeout: 1_200_000 });
+    let r = build();
+    // run19: PC の メモリが たりない とき ビルドの ワーカーが おちる（Zone Allocation failed・終了コード 134）→ 1 回だけ やりなおす
+    if (r.status !== 0 && !r.error) {
+      console.log(`  ↻ E2E=1 の next build が 終了コード ${r.status} で おちた → 1 回だけ やりなおす`);
+      r = build();
+    }
     await check("build", `E2E=1 の next build（${Math.round((Date.now() - b0) / 1000)}秒）`, r.status === 0, r.error?.message ?? r.status);
     if (r.status !== 0) throw new Error("E2E の ビルドに 失敗");
   }
