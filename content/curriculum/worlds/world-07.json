@@ -79,8 +79,9 @@
         {
           "en": "name",
           "ja": "なまえ",
-          "emoji": "📛",
-          "core": true
+          "emoji": "🏷️",
+          "core": true,
+          "abstract": true
         },
         {
           "en": "friend",
@@ -90,7 +91,8 @@
         {
           "en": "class",
           "ja": "クラス",
-          "emoji": "🏫"
+          "emoji": "🏫",
+          "abstract": true
         },
         {
           "en": "island",
@@ -550,7 +552,7 @@
           "en": "Show me your name card.",
           "ja": "なまえカードを みせて。",
           "action": "カードを まえに だす",
-          "emoji": "📛"
+          "emoji": "📇"
         }
       ],
       "phonics": {
@@ -574,22 +576,24 @@
           "en": "spell",
           "ja": "つづる",
           "emoji": "🔤",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "letter",
           "ja": "もじ",
-          "emoji": "🅰️"
+          "emoji": "🔤",
+          "abstract": true
         },
         {
           "en": "card",
           "ja": "カード",
-          "emoji": "🪪"
+          "emoji": "📇"
         },
         {
           "en": "alphabet",
           "ja": "アルファベット",
-          "emoji": "🔠"
+          "emoji": "🔤"
         }
       ],
       "teacherScript": "なまえの つづりを きいてみよう。「How do you spell it?」 こたえは「H-A-R-U. Haru.」のように 1もじずつ。",
@@ -654,7 +658,7 @@
               "items": [
                 "How Do You Spell It?"
               ],
-              "emoji": "🪪"
+              "emoji": "📇"
             }
           },
           {
@@ -716,7 +720,7 @@
               "items": [
                 "card"
               ],
-              "emoji": "🪪"
+              "emoji": "📇"
             },
             "pauseMs": 2000
           },
@@ -1558,7 +1562,8 @@
           "en": "animal",
           "ja": "どうぶつ",
           "emoji": "🐾",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "penguin",
@@ -1568,12 +1573,14 @@
         {
           "en": "color",
           "ja": "いろ",
-          "emoji": "🎨"
+          "emoji": "🎨",
+          "abstract": true
         },
         {
           "en": "cute",
           "ja": "かわいい",
-          "emoji": "🥰"
+          "emoji": "🥰",
+          "abstract": true
         }
       ],
       "teacherScript": "あいての すきな ものを きこう。「What animal do you like?」「What color do you like?」 animal や color を かえれば なんでも きけるよ。",
@@ -1750,7 +1757,7 @@
                 "Because they are cute! What color do you like?",
                 "I like gray. Baby penguins are gray!"
               ],
-              "emoji": "🩶"
+              "emoji": "🔘"
             }
           },
           {
@@ -1801,7 +1808,7 @@
                 "tray",
                 "clay"
               ],
-              "emoji": "🩶"
+              "emoji": "🔘"
             },
             "pauseMs": 4000
           },
@@ -2011,7 +2018,7 @@
           "en": "Hold up your card.",
           "ja": "カードを もちあげて。",
           "action": "カードを たかく あげる",
-          "emoji": "🪪"
+          "emoji": "📇"
         },
         {
           "en": "Turn around.",
@@ -2055,7 +2062,8 @@
           "en": "introduction",
           "ja": "じこしょうかい",
           "emoji": "🙋",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "cat",
@@ -2070,7 +2078,8 @@
         {
           "en": "exchange",
           "ja": "こうかん",
-          "emoji": "🔁"
+          "emoji": "🔁",
+          "abstract": true
         }
       ],
       "teacherScript": "まとめの 日！ なまえカードを つかって じこしょうかい。「My name is Kiko. I like cats.」 つづりも きいてみよう。",
@@ -2227,7 +2236,7 @@
                 "Nice to meet you. How do you spell it?",
                 "K-I-K-O. Here is my card!"
               ],
-              "emoji": "🪪"
+              "emoji": "📇"
             }
           },
           {
@@ -2512,7 +2521,7 @@
           "en": "Count to twelve.",
           "ja": "12まで かぞえて。",
           "action": "ゆびを おって かぞえる",
-          "emoji": "🔢"
+          "emoji": "🧮"
         },
         {
           "en": "Make a big circle.",
@@ -2548,22 +2557,26 @@
           "en": "month",
           "ja": "つき（1かげつ）",
           "emoji": "📅",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "January",
           "ja": "1がつ",
-          "emoji": "⛄"
+          "emoji": "⛄",
+          "abstract": true
         },
         {
           "en": "April",
           "ja": "4がつ",
-          "emoji": "🌸"
+          "emoji": "🌸",
+          "abstract": true
         },
         {
           "en": "July",
           "ja": "7がつ",
-          "emoji": "🎐"
+          "emoji": "🎐",
+          "abstract": true
         }
       ],
       "teacherScript": "きょうは 12の つき！ January から December まで うたってみよう。「What month is it?」「It's April.」",
@@ -3044,7 +3057,8 @@
         {
           "en": "May",
           "ja": "5がつ",
-          "emoji": "🎏"
+          "emoji": "🎏",
+          "abstract": true
         },
         {
           "en": "present",
@@ -3534,7 +3548,8 @@
           "en": "date",
           "ja": "ひづけ",
           "emoji": "🗓️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "first",
@@ -4025,7 +4040,8 @@
           "en": "wish",
           "ja": "ねがいごと",
           "emoji": "🌠",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "bike",
@@ -4497,7 +4513,7 @@
           "en": "Give me a high five.",
           "ja": "ハイタッチ しよう。",
           "action": "てのひらを パチン",
-          "emoji": "🙌"
+          "emoji": "✋"
         }
       ],
       "phonics": {
@@ -4530,17 +4546,20 @@
         {
           "en": "October",
           "ja": "10がつ",
-          "emoji": "🎃"
+          "emoji": "🎃",
+          "abstract": true
         },
         {
           "en": "June",
           "ja": "6がつ",
-          "emoji": "☔"
+          "emoji": "☔",
+          "abstract": true
         },
         {
           "en": "summer",
           "ja": "なつ",
-          "emoji": "☀️"
+          "emoji": "☀️",
+          "abstract": true
         }
       ],
       "teacherScript": "まとめ！ クラスの たんじょうび カレンダーを つくろう。「When is your birthday?」 ききあって カレンダーに かきこもう。",
@@ -5021,7 +5040,8 @@
           "en": "subject",
           "ja": "きょうか",
           "emoji": "📚",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "math",
@@ -5036,7 +5056,8 @@
         {
           "en": "English",
           "ja": "えいご",
-          "emoji": "🔤"
+          "emoji": "🔤",
+          "abstract": true
         }
       ],
       "teacherScript": "きょうは きょうかの なまえ！ math、science、English、music、art、P.E. 「What subject do you like?」 すきな きょうかを きこう。",
@@ -5508,17 +5529,20 @@
           "en": "schedule",
           "ja": "じかんわり",
           "emoji": "🗓️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "Monday",
           "ja": "げつようび",
-          "emoji": "1️⃣"
+          "emoji": "🌙",
+          "abstract": true
         },
         {
           "en": "Tuesday",
           "ja": "かようび",
-          "emoji": "2️⃣"
+          "emoji": "🔥",
+          "abstract": true
         },
         {
           "en": "music",
@@ -5987,12 +6011,14 @@
         {
           "en": "Wednesday",
           "ja": "すいようび",
-          "emoji": "3️⃣"
+          "emoji": "💧",
+          "abstract": true
         },
         {
           "en": "Thursday",
           "ja": "もくようび",
-          "emoji": "4️⃣"
+          "emoji": "🌳",
+          "abstract": true
         },
         {
           "en": "P.E.",
@@ -6471,7 +6497,8 @@
           "en": "favorite",
           "ja": "いちばん すきな",
           "emoji": "⭐",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "drawing",
@@ -6481,12 +6508,14 @@
         {
           "en": "fun",
           "ja": "たのしい",
-          "emoji": "😆"
+          "emoji": "😆",
+          "abstract": true
         },
         {
           "en": "Friday",
           "ja": "きんようび",
-          "emoji": "5️⃣"
+          "emoji": "🪙",
+          "abstract": true
         }
       ],
       "teacherScript": "いちばん すきな きょうかを いおう。「My favorite subject is art.」 わけも たそう。「It's fun. I like drawing.」",
@@ -6968,12 +6997,14 @@
           "en": "dream",
           "ja": "ゆめ",
           "emoji": "💭",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "week",
           "ja": "しゅう・1しゅうかん",
-          "emoji": "📅"
+          "emoji": "🗓️",
+          "abstract": true
         },
         {
           "en": "soccer",
@@ -7475,12 +7506,14 @@
         {
           "en": "fast",
           "ja": "はやく",
-          "emoji": "💨"
+          "emoji": "💨",
+          "abstract": true
         },
         {
           "en": "can",
           "ja": "〜できる",
-          "emoji": "💪"
+          "emoji": "💪",
+          "abstract": true
         }
       ],
       "teacherScript": "できることを きこう。「Can you swim?」「Yes, I can.」「No, I can't.」 できない ときは できる ことも いってみよう。",
@@ -7961,7 +7994,8 @@
           "en": "he",
           "ja": "かれ（おとこの ひと）",
           "emoji": "👦",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "run",
@@ -7971,7 +8005,8 @@
         {
           "en": "coach",
           "ja": "コーチ",
-          "emoji": "🧢"
+          "emoji": "🧢",
+          "abstract": true
         },
         {
           "en": "jump",
@@ -8437,7 +8472,8 @@
           "en": "she",
           "ja": "かのじょ（おんなの ひと）",
           "emoji": "👧",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "piano",
@@ -8932,7 +8968,8 @@
           "en": "good at",
           "ja": "〜が とくい",
           "emoji": "🌟",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "cooking",
@@ -9178,7 +9215,7 @@
                 "foam",
                 "throat"
               ],
-              "emoji": "🫧"
+              "emoji": "🧼"
             },
             "pauseMs": 3500
           },
@@ -9434,17 +9471,20 @@
         {
           "en": "well",
           "ja": "じょうずに",
-          "emoji": "👌"
+          "emoji": "👌",
+          "abstract": true
         },
         {
           "en": "kind",
           "ja": "やさしい",
-          "emoji": "💗"
+          "emoji": "💗",
+          "abstract": true
         },
         {
           "en": "funny",
           "ja": "おもしろい",
-          "emoji": "🤣"
+          "emoji": "🤣",
+          "abstract": true
         }
       ],
       "teacherScript": "まとめ！ he と she で ともだちを しょうかい。「This is Kiko. She can dance well. She is kind.」",
@@ -9897,7 +9937,7 @@
           "en": "Salute.",
           "ja": "けいれい。",
           "action": "ぴしっと けいれい",
-          "emoji": "🫡"
+          "emoji": "👮"
         }
       ],
       "phonics": {
@@ -9921,7 +9961,8 @@
           "en": "job",
           "ja": "しごと",
           "emoji": "💼",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "doctor",
@@ -10217,7 +10258,7 @@
                 "Write on the board.",
                 "Listen to your heart."
               ],
-              "emoji": "🫡"
+              "emoji": "👮"
             },
             "pauseMs": 5000
           },
@@ -10918,7 +10959,8 @@
         {
           "en": "work",
           "ja": "はたらく",
-          "emoji": "💼"
+          "emoji": "💼",
+          "abstract": true
         }
       ],
       "teacherScript": "はたらく ばしょを いおう。「She works at a hospital.」 he と she の ときは work に s が ついて works に なるよ。",
@@ -11391,12 +11433,14 @@
           "en": "hint",
           "ja": "ヒント",
           "emoji": "💡",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "zookeeper",
           "ja": "しいくいん",
-          "emoji": "🦒"
+          "emoji": "🦒",
+          "abstract": true
         },
         {
           "en": "police officer",
@@ -11890,17 +11934,20 @@
           "en": "interview",
           "ja": "インタビュー",
           "emoji": "🎤",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "vet",
           "ja": "じゅうい",
-          "emoji": "🐶"
+          "emoji": "🐶",
+          "abstract": true
         },
         {
           "en": "animal hospital",
           "ja": "どうぶつびょういん",
-          "emoji": "🏥"
+          "emoji": "🏥",
+          "abstract": true
         },
         {
           "en": "town",
@@ -12396,7 +12443,8 @@
           "en": "speech",
           "ja": "スピーチ",
           "emoji": "🎤",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "audience",
@@ -12898,7 +12946,8 @@
         {
           "en": "Thursday",
           "ja": "もくようび",
-          "emoji": "4️⃣"
+          "emoji": "🌳",
+          "abstract": true
         },
         {
           "en": "drum",
@@ -13337,7 +13386,7 @@
           "en": "Press the buzzer.",
           "ja": "ボタンを おして。",
           "action": "バシッと ボタンを おす まね",
-          "emoji": "🔴"
+          "emoji": "🔔"
         },
         {
           "en": "Hands on your head.",
@@ -13349,13 +13398,13 @@
           "en": "Shake your head.",
           "ja": "くびを よこに ふって。",
           "action": "いやいやと くびを ふる",
-          "emoji": "🙅"
+          "emoji": "↔️"
         },
         {
           "en": "Nod your head.",
           "ja": "うなずいて。",
           "action": "こくこく うなずく",
-          "emoji": "🙂"
+          "emoji": "↕️"
         }
       ],
       "phonics": {
@@ -13385,22 +13434,26 @@
           "en": "quiz",
           "ja": "クイズ",
           "emoji": "❓",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "buzzer",
           "ja": "はやおしボタン",
-          "emoji": "🔴"
+          "emoji": "🔔",
+          "abstract": true
         },
         {
           "en": "answer",
           "ja": "こたえ",
-          "emoji": "✅"
+          "emoji": "✅",
+          "abstract": true
         },
         {
           "en": "her",
           "ja": "かのじょの",
-          "emoji": "👩"
+          "emoji": "👩",
+          "abstract": true
         }
       ],
       "teacherScript": "クイズショー！ ヒントは he / she の ぶん。「She is a vet. She can help animals. Who is this?」 たんじょうびの ヒントも あるよ。",
@@ -13889,22 +13942,25 @@
           "en": "rehearsal",
           "ja": "リハーサル",
           "emoji": "🎭",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "stage",
           "ja": "ステージ",
-          "emoji": "🎪"
+          "emoji": "🎭"
         },
         {
           "en": "loud",
           "ja": "おおきな こえ",
-          "emoji": "📢"
+          "emoji": "📢",
+          "abstract": true
         },
         {
           "en": "practice",
           "ja": "れんしゅう",
-          "emoji": "🔁"
+          "emoji": "🔁",
+          "abstract": true
         }
       ],
       "teacherScript": "つぎは はっぴょうかい！ きょうは リハーサル。「Let's practice our speeches.」 ともだちに「You can do it!」と おうえんしよう。",
@@ -14343,7 +14399,7 @@
           "en": "Look! Stop! Come here! Go!",
           "ja": "みて！とまって！きて！いって！",
           "action": "ワールド1の 4つの めいれいを はやく",
-          "emoji": "⚡"
+          "emoji": "👀"
         },
         {
           "en": "Swim! Run! Jump! Dance!",
@@ -14402,17 +14458,20 @@
         {
           "en": "light",
           "ja": "ひかり",
-          "emoji": "✨"
+          "emoji": "✨",
+          "abstract": true
         },
         {
           "en": "show",
           "ja": "はっぴょうかい・ショー",
-          "emoji": "🎉"
+          "emoji": "🎉",
+          "abstract": true
         },
         {
           "en": "lighthouse",
           "ja": "とうだい",
-          "emoji": "🗼"
+          "emoji": "🔦",
+          "abstract": true
         }
       ],
       "teacherScript": "Congratulations! ワールド7 さいごの レッスン！まずは スピード TPR。そのあと 小5前半 はっぴょうかい。なまえ・たんじょうび・すきな きょうか・ともだち しょうかい、ぜんぶ つかおう！つぎは ボスせんだよ。",

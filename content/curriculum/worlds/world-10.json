@@ -90,7 +90,8 @@
         {
           "en": "jellyfish",
           "ja": "クラゲ",
-          "emoji": "🪼"
+          "emoji": "🌊",
+          "abstract": true
         },
         {
           "en": "earth",
@@ -222,7 +223,7 @@
               "items": [
                 "jellyfish"
               ],
-              "emoji": "🪼"
+              "emoji": "🌊"
             },
             "pauseMs": 2000
           },
@@ -1021,7 +1022,7 @@
           "en": "Open your mouth wide.",
           "ja": "くちを おおきく あけて。",
           "action": "クジラみたいに くちを あける",
-          "emoji": "🐋"
+          "emoji": "😮"
         },
         {
           "en": "Eat some bamboo.",
@@ -1563,17 +1564,20 @@
         {
           "en": "plastic",
           "ja": "プラスチック",
-          "emoji": "🧴"
+          "emoji": "🧴",
+          "abstract": true
         },
         {
           "en": "clean",
           "ja": "きれいな",
-          "emoji": "✨"
+          "emoji": "✨",
+          "abstract": true
         },
         {
           "en": "animal",
           "ja": "どうぶつ",
-          "emoji": "🐾"
+          "emoji": "🐾",
+          "abstract": true
         }
       ],
       "teacherScript": "「Sea turtles are in danger.」 プラスチックの ゴミは うみの いきものに よくないね。fancy、cent の c も「ス」！",
@@ -2051,7 +2055,8 @@
         {
           "en": "quiz",
           "ja": "クイズ",
-          "emoji": "❓"
+          "emoji": "❓",
+          "abstract": true
         },
         {
           "en": "octopus",
@@ -3007,7 +3012,7 @@
           "en": "Stand on the stage.",
           "ja": "ステージに たって。",
           "action": "むねを はって たつ",
-          "emoji": "🎤"
+          "emoji": "🎭"
         },
         {
           "en": "Peel an orange.",
@@ -3544,7 +3549,8 @@
         {
           "en": "energy",
           "ja": "げんき（エネルギー）",
-          "emoji": "⚡"
+          "emoji": "⚡",
+          "abstract": true
         }
       ],
       "teacherScript": "「The rice is from Niigata.」 きゅうしょくの ざいりょうを さがそう。gym、magic の g も「ジ」！",
@@ -4017,7 +4023,8 @@
           "en": "food chain",
           "ja": "たべものの つながり",
           "emoji": "🔗",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "rabbit",
@@ -4475,7 +4482,7 @@
           "en": "Give me five!",
           "ja": "ハイタッチ！",
           "action": "てを あげて ハイタッチ",
-          "emoji": "🙌"
+          "emoji": "✋"
         },
         {
           "en": "Hold up your bag.",
@@ -4521,7 +4528,8 @@
         {
           "en": "menu",
           "ja": "こんだて",
-          "emoji": "📋"
+          "emoji": "📋",
+          "abstract": true
         }
       ],
       "teacherScript": "きゅうしょく たんていだん しゅつどう！「The beef is from Australia.」 ざいりょうの ふるさとを はっぴょうしよう。g の「ジ」と「グ」も くらべるよ。",
@@ -4980,7 +4988,7 @@
           "en": "Spin the globe.",
           "ja": "ちきゅうぎを まわして。",
           "action": "ちきゅうぎを まわす まね",
-          "emoji": "🌐"
+          "emoji": "🌍"
         }
       ],
       "phonics": {
@@ -5004,7 +5012,8 @@
           "en": "people",
           "ja": "ひとびと",
           "emoji": "👫",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "pasta",
@@ -5480,12 +5489,14 @@
         {
           "en": "summer",
           "ja": "なつ",
-          "emoji": "☀️"
+          "emoji": "☀️",
+          "abstract": true
         },
         {
           "en": "winter",
           "ja": "ふゆ",
-          "emoji": "⛄"
+          "emoji": "⛄",
+          "abstract": true
         },
         {
           "en": "beach",
@@ -5978,12 +5989,14 @@
         {
           "en": "greeting",
           "ja": "あいさつ",
-          "emoji": "👋"
+          "emoji": "👋",
+          "abstract": true
         },
         {
           "en": "cheek",
           "ja": "ほお",
-          "emoji": "😊"
+          "emoji": "😊",
+          "abstract": true
         }
       ],
       "teacherScript": "「In Japan, people bow.」 あいさつは くにで ちがうね。fly、sky の おわりの y は「アイ」！",
@@ -6937,7 +6950,8 @@
         {
           "en": "classroom",
           "ja": "きょうしつ",
-          "emoji": "🏫"
+          "emoji": "🏫",
+          "abstract": true
         },
         {
           "en": "hat",
@@ -7369,7 +7383,7 @@
           "en": "Blow a bubble.",
           "ja": "シャボンだまを ふいて。",
           "action": "ふーっと ふく まね",
-          "emoji": "🫧"
+          "emoji": "🧼"
         },
         {
           "en": "Touch the table.",
@@ -7405,7 +7419,8 @@
           "en": "recommend",
           "ja": "おすすめする",
           "emoji": "👍",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "book",
@@ -7415,12 +7430,14 @@
         {
           "en": "exciting",
           "ja": "わくわくする",
-          "emoji": "🤩"
+          "emoji": "🤩",
+          "abstract": true
         },
         {
           "en": "library",
           "ja": "としょかん",
-          "emoji": "🏛️"
+          "emoji": "📚",
+          "abstract": true
         }
       ],
       "teacherScript": "「I recommend this book. It's exciting.」 おすすめを つたえよう。apple、little の おわりの le は「ル」！",
@@ -7669,7 +7686,7 @@
                 "Open the book.",
                 "Blow a bubble."
               ],
-              "emoji": "🫧"
+              "emoji": "🧼"
             },
             "pauseMs": 4000
           },
@@ -7872,7 +7889,7 @@
           "en": "Open the bottle.",
           "ja": "ボトルを あけて。",
           "action": "ふたを あける まね",
-          "emoji": "🍼"
+          "emoji": "🥤"
         },
         {
           "en": "Taste it.",
@@ -7907,7 +7924,8 @@
         {
           "en": "sweet",
           "ja": "あまい",
-          "emoji": "🍬"
+          "emoji": "🍬",
+          "abstract": true
         },
         {
           "en": "delicious",
@@ -8408,7 +8426,8 @@
         {
           "en": "beautiful",
           "ja": "きれいな",
-          "emoji": "💐"
+          "emoji": "💐",
+          "abstract": true
         }
       ],
       "teacherScript": "「I recommend the park. It's beautiful.」 You can ～. で できる ことも つたえよう。turtle、purple の le も「ル」！",
@@ -8874,17 +8893,20 @@
         {
           "en": "reason",
           "ja": "りゆう",
-          "emoji": "💡"
+          "emoji": "💡",
+          "abstract": true
         },
         {
           "en": "fun",
           "ja": "たのしい",
-          "emoji": "🎉"
+          "emoji": "🎉",
+          "abstract": true
         },
         {
           "en": "uncle",
           "ja": "おじさん",
-          "emoji": "👨"
+          "emoji": "👨",
+          "abstract": true
         }
       ],
       "teacherScript": "「I recommend the zoo. You can see pandas.」 おすすめには りゆうを つけよう。uncle、giggle の le も「ル」！",
@@ -9367,12 +9389,14 @@
         {
           "en": "cute",
           "ja": "かわいい",
-          "emoji": "🥰"
+          "emoji": "🥰",
+          "abstract": true
         },
         {
           "en": "cover",
           "ja": "ひょうし",
-          "emoji": "📕"
+          "emoji": "📕",
+          "abstract": true
         },
         {
           "en": "page",
@@ -10362,7 +10386,8 @@
         {
           "en": "save",
           "ja": "たいせつに つかう",
-          "emoji": "💙"
+          "emoji": "💙",
+          "abstract": true
         }
       ],
       "teacherScript": "「We can turn off the water.」 はを みがく とき みずを とめようね。au も「オー」！aw と おなじ おと。",
@@ -10849,7 +10874,8 @@
         {
           "en": "eco bag",
           "ja": "エコバッグ",
-          "emoji": "👜"
+          "emoji": "👜",
+          "abstract": true
         }
       ],
       "teacherScript": "「We can use our own bags.」 へらす・くりかえし つかう・リサイクル。3つの R だよ。ew は「ウー」！",
@@ -11340,7 +11366,8 @@
         {
           "en": "sweater",
           "ja": "セーター",
-          "emoji": "🧶"
+          "emoji": "🧶",
+          "abstract": true
         },
         {
           "en": "car",
@@ -11784,7 +11811,7 @@
           "en": "Nod.",
           "ja": "うなずいて。",
           "action": "こくっと うなずく",
-          "emoji": "🙂"
+          "emoji": "↕️"
         },
         {
           "en": "Write your idea.",
@@ -11824,17 +11851,20 @@
           "en": "idea",
           "ja": "アイデア",
           "emoji": "💡",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "meeting",
           "ja": "かいぎ",
-          "emoji": "🗣️"
+          "emoji": "🗣️",
+          "abstract": true
         },
         {
           "en": "bottle",
           "ja": "すいとう（ボトル）",
-          "emoji": "🧴"
+          "emoji": "🧴",
+          "abstract": true
         },
         {
           "en": "earth",
@@ -12294,7 +12324,7 @@
           "en": "Take a deep breath.",
           "ja": "しんこきゅうして。",
           "action": "おおきく いきを すう",
-          "emoji": "😮‍💨"
+          "emoji": "🌬️"
         }
       ],
       "phonics": {
@@ -12320,7 +12350,8 @@
           "en": "speech",
           "ja": "スピーチ",
           "emoji": "🎤",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "poster",
@@ -12330,12 +12361,14 @@
         {
           "en": "problem",
           "ja": "もんだい",
-          "emoji": "❗"
+          "emoji": "❗",
+          "abstract": true
         },
         {
           "en": "save",
           "ja": "まもる",
-          "emoji": "🛟"
+          "emoji": "💙",
+          "abstract": true
         }
       ],
       "teacherScript": "ていあん スピーチを つくろう！もんだい（Sea turtles are in danger.）→ できる こと（We can ～.）→ よびかけ（Let's save the sea turtles.）の じゅんだよ。",
@@ -12473,7 +12506,7 @@
               "items": [
                 "save"
               ],
-              "emoji": "🛟"
+              "emoji": "💙"
             },
             "pauseMs": 2000
           },
@@ -12811,17 +12844,20 @@
           "en": "quiz show",
           "ja": "クイズショー",
           "emoji": "🎙️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "answer",
           "ja": "こたえ",
-          "emoji": "✅"
+          "emoji": "✅",
+          "abstract": true
         },
         {
           "en": "question",
           "ja": "しつもん",
-          "emoji": "❓"
+          "emoji": "❓",
+          "abstract": true
         },
         {
           "en": "point",
@@ -13324,12 +13360,14 @@
         {
           "en": "voice",
           "ja": "こえ",
-          "emoji": "🗣️"
+          "emoji": "🗣️",
+          "abstract": true
         },
         {
           "en": "practice",
           "ja": "れんしゅう",
-          "emoji": "🔁"
+          "emoji": "🔁",
+          "abstract": true
         }
       ],
       "teacherScript": "スピーチの れんしゅう！はじめは「Look at this picture.」、おわりは「Thank you for listening.」 おおきな こえで いおう。",
@@ -13778,7 +13816,7 @@
           "en": "Blow bubbles.",
           "ja": "シャボンだまを ふいて。",
           "action": "ふーっと ふく まね",
-          "emoji": "🫧"
+          "emoji": "🧼"
         },
         {
           "en": "Pick up a can.",
@@ -13814,7 +13852,8 @@
           "en": "review",
           "ja": "ふりかえり",
           "emoji": "🔁",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "sea",
@@ -14055,7 +14094,7 @@
                 "baby",
                 "bubble"
               ],
-              "emoji": "🫧"
+              "emoji": "🧼"
             },
             "pauseMs": 3500
           },
@@ -14262,7 +14301,7 @@
           "en": "Look! Stop! Come here! Go!",
           "ja": "みて！とまって！きて！いって！",
           "action": "ワールド1の 4つの めいれいを はやく",
-          "emoji": "⚡"
+          "emoji": "👀"
         },
         {
           "en": "Swim! Hop! Fly!",
@@ -14274,7 +14313,7 @@
           "en": "Pick up trash! Turn off the lights!",
           "ja": "ゴミを ひろって！でんきを けして！",
           "action": "ちきゅうを まもる うごきを はやく",
-          "emoji": "🌏"
+          "emoji": "🚮"
         },
         {
           "en": "Take a bow.",
@@ -14319,22 +14358,26 @@
           "en": "life",
           "ja": "いのち",
           "emoji": "💗",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "future",
           "ja": "みらい",
-          "emoji": "🌈"
+          "emoji": "🌈",
+          "abstract": true
         },
         {
           "en": "proposal",
           "ja": "ていあん",
-          "emoji": "📣"
+          "emoji": "📣",
+          "abstract": true
         },
         {
           "en": "together",
           "ja": "いっしょに",
-          "emoji": "🤝"
+          "emoji": "🤝",
+          "abstract": true
         }
       ],
       "teacherScript": "Congratulations! ワールド10 さいごの レッスン！まずは スピード TPR。そのあと 小6中盤 はっぴょうかい。いきもの・たべもの・せかい・おすすめ・できる こと、ぜんぶ つかおう！つぎは ボスせんだよ。",

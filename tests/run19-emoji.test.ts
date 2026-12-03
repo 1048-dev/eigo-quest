@@ -1,5 +1,5 @@
 /**
- * run19 P3・P4: ことば・うごきの 絵文字（ワールド 1〜5 は 1つずつ みなおした）と「絵を えらぶ 問題」の きまり。
+ * run19 P3・P4: ことば・うごきの 絵文字（ワールド 1〜10 は 1つずつ みなおした）と「絵を えらぶ 問題」の きまり。
  */
 import { describe, expect, it } from "vitest";
 import { LESSONS, getLesson, itemsInRange, itemsOfLesson } from "@/lib/curriculum";
@@ -66,6 +66,33 @@ describe("run19 P4: 絵文字の きまり", () => {
     for (const en of ["sixteen", "seventeen", "eighteen", "nineteen", "twenty"]) expect(isPictureEmoji(vocab(72, en).emoji), en).toBe(true);
     for (const en of ["tomorrow", "goodbye", "see you"]) expect(vocab(2, en).abstract, en).toBe(true);
   });
+
+  it("ワールド 6〜10（L151〜300）の QA の 例が なおって いる", () => {
+    // L165 tour / map が おなじ 🗺️ → tour は 絵で えらばない
+    expect(vocab(165, "tour").abstract).toBe(true);
+    expect(canPicture(vocab(165, "map"))).toBe(true);
+    // 国旗は つかわない（L251・253・254・269）
+    for (const [n, en] of [[251, "Italy"], [251, "Egypt"], [253, "Australia"], [253, "Germany"], [254, "Canada"], [269, "France"]] as const) {
+      expect(vocab(n, en).emoji, en).not.toMatch(/[\u{1F1E6}-\u{1F1FF}]/u);
+      expect(vocab(n, en).abstract, en).toBe(true);
+    }
+    // ちがう 絵（QA の 例: 🗼 とうだい・🧴 ボトル／プラスチック・🏁 スタート・✝️ t・🛝 ブランコ・🙆 ストレッチ・🙅 くびを ふる・🎐 うちわ）
+    expect(vocab(210, "lighthouse").emoji).not.toBe("🗼");
+    expect(vocab(295, "bottle").emoji === "🧴" ? vocab(295, "bottle").abstract : true).toBe(true);
+    expect(canPicture(vocab(274, "plastic"))).toBe(false);
+    expect(tpr(243, "Start the race.").emoji).not.toBe("🏁");
+    expect(tpr(152, "Make a small t with your arms.").emoji).not.toBe("✝️");
+    expect(tpr(162, "Swing on the swing.").emoji).not.toBe("🛝");
+    expect(tpr(166, "Wake up and stretch.").emoji).not.toBe("🙆");
+    expect(tpr(208, "Shake your head.").emoji).not.toBe("🙅");
+    expect(tpr(223, "Wave a fan.").emoji).not.toBe("🎐");
+    // 曜日は かずの キーキャップで なく、絵で えらばない（L192〜194・207・264）
+    for (const [n, en] of [[192, "Monday"], [192, "Tuesday"], [193, "Wednesday"], [193, "Thursday"], [194, "Friday"], [207, "Thursday"], [264, "Sunday"]] as const) {
+      expect(vocab(n, en).abstract, `L${n} ${en}`).toBe(true);
+    }
+    // 30 は とけいで なく キーキャップ
+    expect(vocab(246, "thirty").emoji).toBe("3️⃣0️⃣");
+  });
 });
 
 describe("run19 P3: 絵を えらぶ 問題", () => {
@@ -79,7 +106,7 @@ describe("run19 P3: 絵を えらぶ 問題", () => {
   });
 
   it("L131・L132 の 曜日・L71〜72 の 数は おなじ 絵が ならばない", () => {
-    for (const n of [71, 72, 131, 132, 165]) {
+    for (const n of [71, 72, 131, 132, 165, 192, 193, 251, 253]) {
       const l = getLesson(n);
       if (!l) continue;
       for (const seed of [1, 2, 3, 42]) {

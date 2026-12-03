@@ -584,7 +584,8 @@
         {
           "en": "corner",
           "ja": "かど",
-          "emoji": "📍"
+          "emoji": "📍",
+          "abstract": true
         }
       ],
       "teacherScript": "きょうは すすむ ほうこう。Go straight. Turn right. Turn left. からだを うごかしながら おぼえよう！",
@@ -1547,17 +1548,20 @@
           "en": "next to",
           "ja": "となり",
           "emoji": "↔️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "between",
           "ja": "あいだ",
-          "emoji": "🔀"
+          "emoji": "🔀",
+          "abstract": true
         },
         {
           "en": "in front of",
           "ja": "まえ",
-          "emoji": "🎯"
+          "emoji": "🎯",
+          "abstract": true
         },
         {
           "en": "supermarket",
@@ -1994,7 +1998,7 @@
           "en": "Go straight! Turn right! Turn left!",
           "ja": "まっすぐ！みぎ！ひだり！",
           "action": "ほうこうの うごきを つづけて",
-          "emoji": "🧭"
+          "emoji": "➡️"
         },
         {
           "en": "Point to the map.",
@@ -2042,17 +2046,20 @@
         {
           "en": "trip",
           "ja": "たび",
-          "emoji": "✈️"
+          "emoji": "✈️",
+          "abstract": true
         },
         {
           "en": "way",
           "ja": "みち",
-          "emoji": "🛣️"
+          "emoji": "🛣️",
+          "abstract": true
         },
         {
           "en": "help",
           "ja": "たすける",
-          "emoji": "🙋"
+          "emoji": "🙋",
+          "abstract": true
         }
       ],
       "teacherScript": "まとめの 日！たびびとを たすけよう。Where is ～? に Go straight. Turn left. It's on your right. を つなげて こたえるよ。",
@@ -2489,7 +2496,7 @@
           "en": "Open the menu.",
           "ja": "メニューを ひらいて。",
           "action": "メニューを ひらく まね",
-          "emoji": "📋"
+          "emoji": "📖"
         },
         {
           "en": "Sit down, please.",
@@ -2531,7 +2538,8 @@
           "en": "menu",
           "ja": "メニュー",
           "emoji": "📋",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "hamburger",
@@ -3026,12 +3034,14 @@
         {
           "en": "drink",
           "ja": "のみもの",
-          "emoji": "🥤"
+          "emoji": "🥤",
+          "abstract": true
         },
         {
           "en": "dessert",
           "ja": "デザート",
-          "emoji": "🍨"
+          "emoji": "🍨",
+          "abstract": true
         }
       ],
       "teacherScript": "たべものと のみものを ちゅうもんしよう。「I'd like spaghetti, please.」 のみものは What would you like to drink? と きかれるよ。",
@@ -3515,7 +3525,8 @@
         {
           "en": "price",
           "ja": "ねだん",
-          "emoji": "🏷️"
+          "emoji": "🏷️",
+          "abstract": true
         },
         {
           "en": "ice cream",
@@ -3998,12 +4009,14 @@
           "en": "total",
           "ja": "ごうけい",
           "emoji": "🧾",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "change",
           "ja": "おつり",
-          "emoji": "💱"
+          "emoji": "💱",
+          "abstract": true
         },
         {
           "en": "bag",
@@ -4450,7 +4463,7 @@
           "en": "Bring the menu.",
           "ja": "メニューを もってきて。",
           "action": "メニューを はこぶ まね",
-          "emoji": "📋"
+          "emoji": "📖"
         },
         {
           "en": "Pour the water.",
@@ -4505,12 +4518,13 @@
         {
           "en": "meal",
           "ja": "しょくじ",
-          "emoji": "🍽️"
+          "emoji": "🍽️",
+          "abstract": true
         },
         {
           "en": "waiter",
           "ja": "てんいんさん",
-          "emoji": "🧑‍🍳"
+          "emoji": "🤵"
         }
       ],
       "teacherScript": "レストランごっこの 日！てんいんさんと おきゃくさんに わかれて、ちゅうもん → ねだん → しはらい まで やってみよう。",
@@ -4970,7 +4984,7 @@
           "en": "Open your arms wide.",
           "ja": "りょうてを ひろげて。",
           "action": "りょうてを おおきく ひろげる",
-          "emoji": "🤩"
+          "emoji": "👐"
         }
       ],
       "phonics": {
@@ -5487,7 +5501,8 @@
         {
           "en": "temple",
           "ja": "おてら",
-          "emoji": "🛕"
+          "emoji": "🛕",
+          "abstract": true
         },
         {
           "en": "ramen",
@@ -5497,7 +5512,8 @@
         {
           "en": "visit",
           "ja": "たずねる",
-          "emoji": "🧳"
+          "emoji": "🧳",
+          "abstract": true
         }
       ],
       "teacherScript": "「You can see Mount Fuji.」 You can ～. は「～できますよ」と おすすめする いいかた。にほんで できる ことを つたえよう。",
@@ -5948,7 +5964,7 @@
           "en": "Wave a fan.",
           "ja": "うちわで あおいで。",
           "action": "うちわを ふる まね",
-          "emoji": "🎐"
+          "emoji": "💨"
         }
       ],
       "phonics": {
@@ -5987,7 +6003,8 @@
         {
           "en": "July",
           "ja": "7がつ",
-          "emoji": "📅"
+          "emoji": "🎐",
+          "abstract": true
         }
       ],
       "teacherScript": "にほんの おまつりを しょうかいしよう。「We have Tanabata in July.」「You can enjoy fireworks.」 enjoy は たのしむ。",
@@ -6419,19 +6436,19 @@
           "en": "Take a bite.",
           "ja": "ひとくち たべて。",
           "action": "ぱくっと たべる まね",
-          "emoji": "😋"
+          "emoji": "🍡"
         },
         {
           "en": "Blow on it. It's hot!",
           "ja": "ふーふー して。あついよ！",
           "action": "ふーふーと いきを ふく",
-          "emoji": "🔥"
+          "emoji": "💨"
         },
         {
           "en": "Rub your tummy.",
           "ja": "おなかを さすって。",
           "action": "おなかを まるく さする",
-          "emoji": "🤤"
+          "emoji": "😋"
         },
         {
           "en": "Give a thumbs-up.",
@@ -6466,17 +6483,20 @@
         {
           "en": "takoyaki",
           "ja": "たこやき",
-          "emoji": "🐙"
+          "emoji": "🐙",
+          "abstract": true
         },
         {
           "en": "mochi",
           "ja": "もち",
-          "emoji": "🍡"
+          "emoji": "🍡",
+          "abstract": true
         },
         {
           "en": "chewy",
           "ja": "もちもちした",
-          "emoji": "🤤"
+          "emoji": "🤤",
+          "abstract": true
         }
       ],
       "teacherScript": "たべものの ようすを つたえよう。「It's delicious.」 hot（あつい）、sweet（あまい）、soft（やわらかい）も つかえるよ。",
@@ -6954,22 +6974,26 @@
           "en": "welcome",
           "ja": "ようこそ",
           "emoji": "🤗",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "guide",
           "ja": "ガイド",
-          "emoji": "🧭"
+          "emoji": "🚩",
+          "abstract": true
         },
         {
           "en": "culture",
           "ja": "ぶんか",
-          "emoji": "🎎"
+          "emoji": "🎎",
+          "abstract": true
         },
         {
           "en": "abroad",
           "ja": "かいがい",
-          "emoji": "🌏"
+          "emoji": "🌏",
+          "abstract": true
         }
       ],
       "teacherScript": "まとめの 日！にほん しょうかいガイドに なろう。In Japan, we have ～. You can ～. It's ～. を つなげて はなすよ。",
@@ -7450,17 +7474,20 @@
         {
           "en": "coach",
           "ja": "コーチ",
-          "emoji": "🧑‍🏫"
+          "emoji": "🧑‍🏫",
+          "abstract": true
         },
         {
           "en": "kind",
           "ja": "やさしい",
-          "emoji": "💗"
+          "emoji": "💗",
+          "abstract": true
         },
         {
           "en": "why",
           "ja": "どうして",
-          "emoji": "❓"
+          "emoji": "❓",
+          "abstract": true
         }
       ],
       "teacherScript": "あこがれの ひとを しょうかいしよう。「Who is your hero?」 こたえは My hero is ～. かぞくでも、まんがの キャラでも いいよ。",
@@ -7935,7 +7962,8 @@
           "en": "brave",
           "ja": "ゆうかん",
           "emoji": "🦁",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "strong",
@@ -8423,7 +8451,8 @@
           "en": "good at",
           "ja": "とくい",
           "emoji": "🌟",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "soccer player",
@@ -8433,12 +8462,13 @@
         {
           "en": "singer",
           "ja": "かしゅ",
-          "emoji": "🎤"
+          "emoji": "🧑‍🎤"
         },
         {
           "en": "well",
           "ja": "じょうずに",
-          "emoji": "👍"
+          "emoji": "👍",
+          "abstract": true
         }
       ],
       "teacherScript": "ヒーローの とくいな ことを つたえよう。「He is good at soccer.」 He can ～. も つかえるね。",
@@ -8914,7 +8944,8 @@
           "en": "people",
           "ja": "ひとびと",
           "emoji": "🧑‍🤝‍🧑",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "sick",
@@ -8924,12 +8955,14 @@
         {
           "en": "everyone",
           "ja": "みんな",
-          "emoji": "🙌"
+          "emoji": "🙌",
+          "abstract": true
         },
         {
           "en": "vet",
           "ja": "じゅうい",
-          "emoji": "🐾"
+          "emoji": "🐾",
+          "abstract": true
         }
       ],
       "teacherScript": "ヒーローの わけを いおう。「He helps people.」 he と she の ときは help に s が ついて helps に なるよ（works と おなじ）。",
@@ -9409,12 +9442,13 @@
         {
           "en": "speech",
           "ja": "スピーチ",
-          "emoji": "🎤"
+          "emoji": "🎤",
+          "abstract": true
         },
         {
           "en": "doctor",
           "ja": "いしゃ",
-          "emoji": "🩺"
+          "emoji": "🧑‍⚕️"
         },
         {
           "en": "audience",
@@ -9856,7 +9890,7 @@
           "en": "Reach up to the sky.",
           "ja": "そらに てを のばして。",
           "action": "せのびして てを のばす",
-          "emoji": "🙆"
+          "emoji": "🙌"
         },
         {
           "en": "Draw a map of the town.",
@@ -9913,7 +9947,8 @@
         {
           "en": "our",
           "ja": "わたしたちの",
-          "emoji": "👫"
+          "emoji": "👫",
+          "abstract": true
         }
       ],
       "teacherScript": "わたしたちの まちを しょうかいしよう。「We have a park in our town.」 our は わたしたちの。igh は 3もじで「アイ」！",
@@ -10342,7 +10377,7 @@
           "en": "Shake your head.",
           "ja": "くびを よこに ふって。",
           "action": "いいえの ように くびを ふる",
-          "emoji": "🙅"
+          "emoji": "↔️"
         },
         {
           "en": "Fly like an airplane.",
@@ -10875,7 +10910,8 @@
         {
           "en": "want",
           "ja": "ほしい",
-          "emoji": "🙏"
+          "emoji": "🙏",
+          "abstract": true
         },
         {
           "en": "candy shop",
@@ -10885,7 +10921,8 @@
         {
           "en": "idea",
           "ja": "アイデア",
-          "emoji": "💡"
+          "emoji": "💡",
+          "abstract": true
         }
       ],
       "teacherScript": "まちに ほしい ものを いおう。「I want a pool in our town.」 わけは Why? ― I like ～. で いえるよ。",
@@ -11356,12 +11393,14 @@
           "en": "nice",
           "ja": "すてき",
           "emoji": "✨",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "quiet",
           "ja": "しずか",
-          "emoji": "🤫"
+          "emoji": "🤫",
+          "abstract": true
         },
         {
           "en": "market",
@@ -11851,17 +11890,19 @@
         {
           "en": "farm",
           "ja": "ぼくじょう",
-          "emoji": "🐄"
+          "emoji": "🚜"
         },
         {
           "en": "visitor",
           "ja": "おきゃくさん",
-          "emoji": "🧳"
+          "emoji": "🧳",
+          "abstract": true
         },
         {
           "en": "there",
           "ja": "そこで",
-          "emoji": "👉"
+          "emoji": "👉",
+          "abstract": true
         }
       ],
       "teacherScript": "まとめの 日！まちの ガイドブックを かんせい させよう。ある もの・ない もの・できる ことを つなげるよ。",
@@ -12339,17 +12380,20 @@
           "en": "speech",
           "ja": "スピーチ",
           "emoji": "🎤",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "language",
           "ja": "げんご（ことば）",
-          "emoji": "🌐"
+          "emoji": "🌐",
+          "abstract": true
         },
         {
           "en": "every day",
           "ja": "まいにち",
-          "emoji": "📅"
+          "emoji": "📅",
+          "abstract": true
         },
         {
           "en": "microphone",
@@ -12788,13 +12832,13 @@
           "en": "Go straight! Turn right! Stop!",
           "ja": "まっすぐ！みぎ！とまれ！",
           "action": "いわれた とおりに うごく",
-          "emoji": "🧭"
+          "emoji": "➡️"
         },
         {
           "en": "Count the corners.",
           "ja": "かどを かぞえて。",
           "action": "ゆびで 1つ、2つ",
-          "emoji": "☝️"
+          "emoji": "🧮"
         },
         {
           "en": "Point to your left.",
@@ -12833,7 +12877,7 @@
         {
           "en": "second",
           "ja": "2ばんめ",
-          "emoji": "2️⃣",
+          "emoji": "🥈",
           "core": true
         },
         {
@@ -12844,7 +12888,8 @@
         {
           "en": "block",
           "ja": "くかく（ブロック）",
-          "emoji": "🧱"
+          "emoji": "🧱",
+          "abstract": true
         },
         {
           "en": "goal",
@@ -13330,7 +13375,8 @@
           "en": "quiz",
           "ja": "クイズ",
           "emoji": "🧠",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "rice ball",
@@ -13340,12 +13386,14 @@
         {
           "en": "buzzer",
           "ja": "はやおし ボタン",
-          "emoji": "🔔"
+          "emoji": "🔔",
+          "abstract": true
         },
         {
           "en": "answer",
           "ja": "こたえ",
-          "emoji": "💡"
+          "emoji": "💡",
+          "abstract": true
         }
       ],
       "teacherScript": "クイズショーの 日！ちゅうもん・ねだん・にほん しょうかいの もんだいが でるよ。わかったら ボタンを おしてね。",
@@ -13829,7 +13877,8 @@
           "en": "rehearsal",
           "ja": "リハーサル",
           "emoji": "🎬",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "stage",
@@ -13844,7 +13893,8 @@
         {
           "en": "practice",
           "ja": "れんしゅう",
-          "emoji": "🔁"
+          "emoji": "🔁",
+          "abstract": true
         }
       ],
       "teacherScript": "あしたの はっぴょうかいの リハーサル！はじめは Let me tell you about my hero. おわりは Thank you for listening. ゆっくり、えがおで！",
@@ -14278,13 +14328,13 @@
           "en": "Look! Stop! Come here! Go!",
           "ja": "みて！とまって！きて！いって！",
           "action": "ワールド1の 4つの めいれいを はやく",
-          "emoji": "⚡"
+          "emoji": "👀"
         },
         {
           "en": "Go straight! Turn right! Turn left!",
           "ja": "まっすぐ！みぎ！ひだり！",
           "action": "みちあんないの うごきを はやく",
-          "emoji": "🧭"
+          "emoji": "➡️"
         },
         {
           "en": "Hero pose! Wave! Bow!",
@@ -14334,18 +14384,20 @@
         {
           "en": "road",
           "ja": "みち",
-          "emoji": "🛤️",
+          "emoji": "🛣️",
           "core": true
         },
         {
           "en": "journey",
           "ja": "たび",
-          "emoji": "🌅"
+          "emoji": "🌅",
+          "abstract": true
         },
         {
           "en": "dream",
           "ja": "ゆめ",
-          "emoji": "🌈"
+          "emoji": "🌈",
+          "abstract": true
         },
         {
           "en": "flag",

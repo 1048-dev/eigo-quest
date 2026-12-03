@@ -56,7 +56,7 @@
           "en": "Show me your card.",
           "ja": "カードを みせて。",
           "action": "カードを みせる まね",
-          "emoji": "🪪"
+          "emoji": "📇"
         }
       ],
       "phonics": {
@@ -90,12 +90,13 @@
         {
           "en": "card",
           "ja": "カード",
-          "emoji": "🪪"
+          "emoji": "📇"
         },
         {
           "en": "continent",
           "ja": "たいりく",
-          "emoji": "🗺️"
+          "emoji": "🗺️",
+          "abstract": true
         }
       ],
       "teacherScript": "ワールド9 そらの大陸へ ようこそ！きょうから 小6。「I'm good at drawing.」で とくいな ことを いおう。ar は くちを おおきく「アー」！",
@@ -222,7 +223,7 @@
               "items": [
                 "card"
               ],
-              "emoji": "🪪"
+              "emoji": "📇"
             },
             "pauseMs": 2000
           },
@@ -255,7 +256,7 @@
                 "I'm good at running. I can run very fast!",
                 "I'm good at drawing. I can draw a star on my card."
               ],
-              "emoji": "🪪"
+              "emoji": "📇"
             }
           },
           {
@@ -537,7 +538,7 @@
           "en": "Hold a jar.",
           "ja": "びんを もって。",
           "action": "りょうてで びんを もつ まね",
-          "emoji": "🫙"
+          "emoji": "🍯"
         },
         {
           "en": "Eat curry.",
@@ -573,7 +574,8 @@
           "en": "favorite",
           "ja": "いちばん すきな",
           "emoji": "💖",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "curry",
@@ -583,12 +585,14 @@
         {
           "en": "color",
           "ja": "いろ",
-          "emoji": "🌈"
+          "emoji": "🌈",
+          "abstract": true
         },
         {
           "en": "sport",
           "ja": "スポーツ",
-          "emoji": "⚽"
+          "emoji": "⚽",
+          "abstract": true
         }
       ],
       "teacherScript": "「My favorite food is curry.」 favorite は いちばん すきな。いろや スポーツでも いえるよ。ar の「アー」を もういちど！",
@@ -793,7 +797,7 @@
                 "jar",
                 "yard"
               ],
-              "emoji": "🫙"
+              "emoji": "🍯"
             },
             "pauseMs": 2000
           },
@@ -1026,7 +1030,7 @@
           "en": "Start the race.",
           "ja": "レースを スタートして。",
           "action": "スタートの ポーズ",
-          "emoji": "🏁"
+          "emoji": "🏃"
         },
         {
           "en": "Swim like a shark.",
@@ -1062,12 +1066,14 @@
           "en": "nickname",
           "ja": "ニックネーム",
           "emoji": "🏷️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "call",
           "ja": "よぶ",
-          "emoji": "📣"
+          "emoji": "📣",
+          "abstract": true
         },
         {
           "en": "Japan",
@@ -1549,7 +1555,8 @@
           "en": "animal",
           "ja": "どうぶつ",
           "emoji": "🐾",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "panda",
@@ -1559,12 +1566,14 @@
         {
           "en": "season",
           "ja": "きせつ",
-          "emoji": "🍂"
+          "emoji": "🍂",
+          "abstract": true
         },
         {
           "en": "too",
           "ja": "〜も",
-          "emoji": "➕"
+          "emoji": "➕",
+          "abstract": true
         }
       ],
       "teacherScript": "「What's your favorite animal?」で ともだちの おきにいりを きこう。おなじなら「Me too!」。garden や market は 2つに わけて よもう！",
@@ -2054,7 +2063,8 @@
         {
           "en": "exchange",
           "ja": "こうかん",
-          "emoji": "🔄"
+          "emoji": "🔄",
+          "abstract": true
         },
         {
           "en": "friend",
@@ -2215,7 +2225,7 @@
                 "Hi! Please call me Riko. I'm good at swimming.",
                 "Please call me Haru. I'm good at running. My favorite food is ramen."
               ],
-              "emoji": "🪪"
+              "emoji": "📇"
             }
           },
           {
@@ -2435,7 +2445,7 @@
               "items": [
                 "Here is my card."
               ],
-              "emoji": "🪪"
+              "emoji": "📇"
             }
           },
           {
@@ -2546,12 +2556,12 @@
         {
           "en": "thirty",
           "ja": "30（さんじゅう）",
-          "emoji": "🕧"
+          "emoji": "3️⃣0️⃣"
         },
         {
           "en": "morning",
           "ja": "あさ",
-          "emoji": "🌄"
+          "emoji": "🌅"
         }
       ],
       "teacherScript": "「What time do you get up?」 なんじに おきる？ こたえは「I get up at six thirty.」。or は くちを まるく「オー」！",
@@ -3023,7 +3033,8 @@
           "en": "usually",
           "ja": "たいてい",
           "emoji": "🔁",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "walk",
@@ -3038,7 +3049,7 @@
         {
           "en": "breakfast",
           "ja": "あさごはん",
-          "emoji": "🍚"
+          "emoji": "🍳"
         }
       ],
       "teacherScript": "「I usually walk to school.」 usually は たいてい・いつもは。or の「オー」を つづけて れんしゅう！",
@@ -3510,12 +3521,14 @@
           "en": "always",
           "ja": "いつも",
           "emoji": "💯",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "sometimes",
           "ja": "ときどき",
-          "emoji": "🔀"
+          "emoji": "🔀",
+          "abstract": true
         },
         {
           "en": "lunch",
@@ -4004,12 +4017,14 @@
           "en": "after school",
           "ja": "ほうかご",
           "emoji": "🏫",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "practice",
           "ja": "れんしゅうする",
-          "emoji": "🔁"
+          "emoji": "🔁",
+          "abstract": true
         },
         {
           "en": "piano",
@@ -4019,7 +4034,8 @@
         {
           "en": "club",
           "ja": "クラブ",
-          "emoji": "🏸"
+          "emoji": "🏸",
+          "abstract": true
         }
       ],
       "teacherScript": "「What do you do after school?」 ほうかごの ことを きこう。usually や sometimes も つかってね。or の さいごの れんしゅう！",
@@ -4971,7 +4987,7 @@
           "en": "Spin the globe.",
           "ja": "ちきゅうぎを まわして。",
           "action": "ちきゅうぎを まわす まね",
-          "emoji": "🌐"
+          "emoji": "🌍"
         }
       ],
       "phonics": {
@@ -4995,22 +5011,26 @@
           "en": "country",
           "ja": "くに",
           "emoji": "🗺️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "Italy",
           "ja": "イタリア",
-          "emoji": "🇮🇹"
+          "emoji": "🍕",
+          "abstract": true
         },
         {
           "en": "Egypt",
           "ja": "エジプト",
-          "emoji": "🇪🇬"
+          "emoji": "🐫",
+          "abstract": true
         },
         {
           "en": "travel",
           "ja": "りょこう",
-          "emoji": "🧳"
+          "emoji": "🧳",
+          "abstract": true
         }
       ],
       "teacherScript": "「Where do you want to go?」 どこへ いきたい？「I want to go to Italy.」 er は くちを ちいさく「ア～」！",
@@ -5120,7 +5140,7 @@
               "items": [
                 "Italy"
               ],
-              "emoji": "🇮🇹"
+              "emoji": "🍕"
             },
             "pauseMs": 2000
           },
@@ -5136,7 +5156,7 @@
               "items": [
                 "Egypt"
               ],
-              "emoji": "🇪🇬"
+              "emoji": "🐫"
             },
             "pauseMs": 2000
           },
@@ -5387,7 +5407,7 @@
               "items": [
                 "I want to go to Egypt!"
               ],
-              "emoji": "🇪🇬"
+              "emoji": "🐫"
             }
           },
           {
@@ -5487,17 +5507,20 @@
           "en": "see",
           "ja": "みる",
           "emoji": "👀",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "pyramid",
           "ja": "ピラミッド",
-          "emoji": "🔺"
+          "emoji": "🔺",
+          "abstract": true
         },
         {
           "en": "why",
           "ja": "どうして",
-          "emoji": "❓"
+          "emoji": "❓",
+          "abstract": true
         },
         {
           "en": "pizza",
@@ -5976,7 +5999,8 @@
           "en": "visit",
           "ja": "たずねる",
           "emoji": "🧭",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "castle",
@@ -5986,12 +6010,14 @@
         {
           "en": "Australia",
           "ja": "オーストラリア",
-          "emoji": "🇦🇺"
+          "emoji": "🐨",
+          "abstract": true
         },
         {
           "en": "Germany",
           "ja": "ドイツ",
-          "emoji": "🇩🇪"
+          "emoji": "🥨",
+          "abstract": true
         }
       ],
       "teacherScript": "「You can eat pizza in Italy.」 その くにで できる ことを しょうかいしよう。ur も「ア～」。er・ir・ur は 3つとも おなじ おと！",
@@ -6112,7 +6138,7 @@
               "items": [
                 "Australia"
               ],
-              "emoji": "🇦🇺"
+              "emoji": "🐨"
             },
             "pauseMs": 2000
           },
@@ -6128,7 +6154,7 @@
               "items": [
                 "Germany"
               ],
-              "emoji": "🇩🇪"
+              "emoji": "🥨"
             },
             "pauseMs": 2000
           },
@@ -6467,22 +6493,26 @@
           "en": "beautiful",
           "ja": "うつくしい",
           "emoji": "🌸",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "famous",
           "ja": "ゆうめいな",
-          "emoji": "🌟"
+          "emoji": "🌟",
+          "abstract": true
         },
         {
           "en": "Canada",
           "ja": "カナダ",
-          "emoji": "🇨🇦"
+          "emoji": "🍁",
+          "abstract": true
         },
         {
           "en": "exciting",
           "ja": "わくわくする",
-          "emoji": "🤩"
+          "emoji": "🤩",
+          "abstract": true
         }
       ],
       "teacherScript": "「It's a beautiful country.」 くにの ようすを いおう。famous は ゆうめいな。er・ir・ur の おなじ おとを ききくらべ！",
@@ -6604,7 +6634,7 @@
               "items": [
                 "Canada"
               ],
-              "emoji": "🇨🇦"
+              "emoji": "🍁"
             },
             "pauseMs": 2000
           },
@@ -6637,7 +6667,7 @@
                 "Quiz time! This country is famous for maple syrup.",
                 "Canada! It's a beautiful country."
               ],
-              "emoji": "🇨🇦"
+              "emoji": "🍁"
             }
           },
           {
@@ -6959,7 +6989,8 @@
           "en": "trip",
           "ja": "たび",
           "emoji": "🧳",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "ticket",
@@ -7355,7 +7386,7 @@
               "items": [
                 "How about Canada?"
               ],
-              "emoji": "🇨🇦"
+              "emoji": "🍁"
             }
           },
           {
@@ -7456,7 +7487,8 @@
           "en": "went",
           "ja": "いった",
           "emoji": "🚶",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "sea",
@@ -7466,7 +7498,8 @@
         {
           "en": "summer vacation",
           "ja": "なつやすみ",
-          "emoji": "🏖️"
+          "emoji": "🏖️",
+          "abstract": true
         },
         {
           "en": "grandma",
@@ -7942,7 +7975,8 @@
           "en": "fun",
           "ja": "たのしい",
           "emoji": "😆",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "hot",
@@ -7957,7 +7991,8 @@
         {
           "en": "was",
           "ja": "〜だった",
-          "emoji": "⏪"
+          "emoji": "⏪",
+          "abstract": true
         }
       ],
       "teacherScript": "「It was fun.」 たのしかった。was は「だった」。おもいでの きもちを いおう。air の ながい ことばも よもう！",
@@ -8392,7 +8427,7 @@
           "en": "Come near me.",
           "ja": "ちかくに きて。",
           "action": "いっぽ まえに でる",
-          "emoji": "🫴"
+          "emoji": "👈"
         },
         {
           "en": "Listen. Can you hear it?",
@@ -8428,17 +8463,20 @@
           "en": "summer",
           "ja": "なつ",
           "emoji": "🌻",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "great",
           "ja": "さいこうの",
-          "emoji": "👍"
+          "emoji": "👍",
+          "abstract": true
         },
         {
           "en": "anywhere",
           "ja": "どこかへ",
-          "emoji": "📍"
+          "emoji": "📍",
+          "abstract": true
         },
         {
           "en": "ear",
@@ -8926,7 +8964,8 @@
         {
           "en": "there",
           "ja": "そこへ",
-          "emoji": "👉"
+          "emoji": "👉",
+          "abstract": true
         },
         {
           "en": "plane",
@@ -8936,7 +8975,8 @@
         {
           "en": "clear",
           "ja": "すきとおった",
-          "emoji": "💎"
+          "emoji": "💎",
+          "abstract": true
         }
       ],
       "teacherScript": "「I went to Okinawa with my family.」 with は「〜と いっしょに」。by plane は「ひこうきで」。ear の「イア」を もういちど！",
@@ -9409,7 +9449,8 @@
           "en": "vacation",
           "ja": "やすみ",
           "emoji": "🏝️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "photo",
@@ -9419,12 +9460,14 @@
         {
           "en": "memory",
           "ja": "おもいで",
-          "emoji": "💭"
+          "emoji": "💭",
+          "abstract": true
         },
         {
           "en": "nice",
           "ja": "いい・すてき",
-          "emoji": "😊"
+          "emoji": "😊",
+          "abstract": true
         }
       ],
       "teacherScript": "なつやすみ トークの まとめ！ I went to ～. It was ～. を つなげよう。air と ear の ききわけも！",
@@ -9900,7 +9943,8 @@
           "en": "saw",
           "ja": "みた",
           "emoji": "👀",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "rainbow",
@@ -10356,7 +10400,7 @@
           "en": "Hold up three fingers.",
           "ja": "ゆびを 3ぼん たてて。",
           "action": "ゆびを 3ぼん みせる",
-          "emoji": "🤟"
+          "emoji": "3️⃣"
         },
         {
           "en": "Ring the church bell.",
@@ -10390,7 +10434,8 @@
           "en": "ate",
           "ja": "たべた",
           "emoji": "🍽️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "shaved ice",
@@ -10400,12 +10445,13 @@
         {
           "en": "sweet",
           "ja": "あまい",
-          "emoji": "🍬"
+          "emoji": "🍬",
+          "abstract": true
         },
         {
           "en": "cold",
           "ja": "つめたい",
-          "emoji": "🧊"
+          "emoji": "🥶"
         }
       ],
       "teacherScript": "「I ate shaved ice.」 ate は eat の「たべた」。たべた ものと あじを いおう。er・ir・ur の ふりかえり！",
@@ -10880,7 +10926,8 @@
           "en": "enjoyed",
           "ja": "たのしんだ",
           "emoji": "😄",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "barbecue",
@@ -11367,18 +11414,21 @@
         {
           "en": "Sunday",
           "ja": "にちようび",
-          "emoji": "📅",
-          "core": true
+          "emoji": "☀️",
+          "core": true,
+          "abstract": true
         },
         {
           "en": "played",
           "ja": "した・あそんだ",
-          "emoji": "⚽"
+          "emoji": "⚽",
+          "abstract": true
         },
         {
           "en": "watched",
           "ja": "みた",
-          "emoji": "📺"
+          "emoji": "📺",
+          "abstract": true
         },
         {
           "en": "movie",
@@ -11874,7 +11924,8 @@
         {
           "en": "day",
           "ja": "1にち",
-          "emoji": "☀️"
+          "emoji": "☀️",
+          "abstract": true
         }
       ],
       "teacherScript": "えにっきの はっぴょう！ went・saw・ate・enjoyed を つかって、1日の おもいでを はなそう。or と ar の ききわけも！",
@@ -12357,22 +12408,26 @@
           "en": "speech",
           "ja": "スピーチ",
           "emoji": "🎤",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "wonderful",
           "ja": "すばらしい",
-          "emoji": "✨"
+          "emoji": "✨",
+          "abstract": true
         },
         {
           "en": "first",
           "ja": "まず・さいしょに",
-          "emoji": "1️⃣"
+          "emoji": "1️⃣",
+          "abstract": true
         },
         {
           "en": "then",
           "ja": "それから",
-          "emoji": "➡️"
+          "emoji": "➡️",
+          "abstract": true
         }
       ],
       "teacherScript": "おもいで スピーチを つくろう！「Let me tell you about my summer.」で はじめて、First・Then で つなげよう。r の つく母音の 2音節語も よむよ。",
@@ -12806,7 +12861,7 @@
           "en": "Press the buzzer.",
           "ja": "ボタンを おして。",
           "action": "ボタンを おす まね",
-          "emoji": "🔴"
+          "emoji": "🔔"
         },
         {
           "en": "Raise your hand.",
@@ -12852,17 +12907,20 @@
           "en": "quiz",
           "ja": "クイズ",
           "emoji": "❓",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "who",
           "ja": "だれ",
-          "emoji": "🧑"
+          "emoji": "🧑",
+          "abstract": true
         },
         {
           "en": "answer",
           "ja": "こたえ",
-          "emoji": "💡"
+          "emoji": "💡",
+          "abstract": true
         },
         {
           "en": "point",
@@ -13090,7 +13148,7 @@
                 "hairbrush",
                 "nearby"
               ],
-              "emoji": "🪮"
+              "emoji": "💇"
             },
             "pauseMs": 3500
           },
@@ -13350,12 +13408,14 @@
           "en": "loudly",
           "ja": "おおきな こえで",
           "emoji": "📢",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "slowly",
           "ja": "ゆっくり",
-          "emoji": "🐢"
+          "emoji": "🐢",
+          "abstract": true
         },
         {
           "en": "audience",
@@ -13365,7 +13425,8 @@
         {
           "en": "voice",
           "ja": "こえ",
-          "emoji": "🗣️"
+          "emoji": "🗣️",
+          "abstract": true
         }
       ],
       "teacherScript": "スピーチの れんしゅう！「Speak loudly and slowly.」 おおきな こえで ゆっくり。ar・or・er・ir・ur を ぜんぶ よもう。",
@@ -13853,8 +13914,9 @@
         {
           "en": "France",
           "ja": "フランス",
-          "emoji": "🇫🇷",
-          "core": true
+          "emoji": "🥖",
+          "core": true,
+          "abstract": true
         },
         {
           "en": "museum",
@@ -13869,7 +13931,8 @@
         {
           "en": "ready",
           "ja": "じゅんびが できた",
-          "emoji": "👌"
+          "emoji": "👌",
+          "abstract": true
         }
       ],
       "teacherScript": "ワールド9の ふりかえり！じこしょうかい・1日・いきたい くにを つなげよう。air・ear・ar・or の ききわけも！",
@@ -13964,7 +14027,7 @@
               "items": [
                 "France"
               ],
-              "emoji": "🇫🇷"
+              "emoji": "🥖"
             },
             "pauseMs": 2000
           },
@@ -14310,7 +14373,7 @@
           "en": "Look! Stop! Come here! Go!",
           "ja": "みて！とまって！きて！いって！",
           "action": "ワールド1の 4つの めいれいを はやく",
-          "emoji": "⚡"
+          "emoji": "👀"
         },
         {
           "en": "Get up! Walk! Run!",
@@ -14372,17 +14435,20 @@
         {
           "en": "show",
           "ja": "はっぴょうかい",
-          "emoji": "🎤"
+          "emoji": "🎤",
+          "abstract": true
         },
         {
           "en": "memory",
           "ja": "おもいで",
-          "emoji": "💭"
+          "emoji": "💭",
+          "abstract": true
         },
         {
           "en": "grade",
           "ja": "がくねん",
-          "emoji": "🎓"
+          "emoji": "🎓",
+          "abstract": true
         }
       ],
       "teacherScript": "Congratulations! ワールド9 さいごの レッスン！まずは スピード TPR。そのあと 小6前半 はっぴょうかい。じこしょうかい・1日・いきたい くに・なつの おもいで、ぜんぶ つかおう！つぎは ボスせんだよ。",

@@ -1,7 +1,7 @@
 /**
- * run19 P3・P4: ワールド 1〜5（L1〜150）の ことば（vocab）・うごき（TPR）の 絵文字を 1つずつ みなおした 結果を データに 入れる。
+ * run19 P3・P4: ワールド 1〜10（L1〜300）の ことば（vocab）・うごき（TPR）の 絵文字を 1つずつ みなおした 結果を データに 入れる。
  *
- *   npx tsx scripts/run19-emoji.ts          … content/curriculum/worlds/world-01〜05.json を かきかえ、docs/run19/emoji/world-NN.md を 書く
+ *   npx tsx scripts/run19-emoji.ts          … content/curriculum/worlds/world-01〜10.json を かきかえ、docs/run19/emoji/world-NN.md を 書く
  *   npx tsx scripts/run19-emoji.ts --check  … かきかえが もう 入って いるかだけ みる（入って いなければ exit 1）
  *
  * 分類（QA の P4 と おなじ）:
@@ -18,6 +18,7 @@
  */
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
+import { FIXES_W06_10, SLIDE_REPLACE_W06_10 } from "./run19-emoji-w06-10";
 
 type Cat = "WRONG" | "AMBIGUOUS" | "ABSTRACT" | "NEW" | "DUP" | "TEXT" | "FLAG" | "CONSIST";
 /** [レッスン, V=ことば / T=うごき, 英語, あたらしい 絵文字（null = かえない）, abstract にするか, 分類, メモ] */
@@ -263,12 +264,16 @@ export const FIXES: Fix[] = [
   [150, "V", "every day", null, A, ["ABSTRACT"], "まいにちは 絵に できない"],
   [150, "V", "life", null, A, ["ABSTRACT"], "くらしは 絵に できない"],
   [150, "T", "Look! Stop! Come here! Go!", "👀", _, ["WRONG"], "⚡ は かみなり"],
+
+  // ワールド 6〜10（L151〜300）は scripts/run19-emoji-w06-10.ts
+  ...FIXES_W06_10,
 ];
 
 /** 先生の スライド（slide.emoji）の Unicode 14 いこうの 絵文字の おきかえ */
 export const SLIDE_REPLACE: Record<string, string> = {
   "🫴": "👈", "🩷": "💗", "🫣": "🙈", "🫶": "👫", "🪽": "🪶", "🪪": "📇", "🫰": "🤌", "🫳": "✊", "🩶": "🔘",
   "🫙": "🍯", "🪺": "🐣", "🇮🇹": "🍕", "🇬🇧": "💂",
+  ...SLIDE_REPLACE_W06_10,
 };
 
 /** ja の なおし（漢字を ひらがなに した ときの かさなり） */
@@ -282,11 +287,14 @@ const CAT_JA: Record<Cat, string> = {
 interface VocabLike { en: string; ja: string; emoji: string; core?: boolean; abstract?: boolean }
 interface LessonLike { lessonNo: number; title: string; vocab: VocabLike[]; tpr: { en: string; emoji: string }[]; teacher?: { segments: { slide?: { emoji?: string } }[] } }
 
+/** みなおした さいごの ワールド */
+const LAST_WORLD = 10;
+
 function main() {
   const check = process.argv.includes("--check");
   let pending = 0;
   mkdirSync(join(ROOT, "docs/run19/emoji"), { recursive: true });
-  for (let w = 1; w <= 5; w++) {
+  for (let w = 1; w <= LAST_WORLD; w++) {
     const file = join(ROOT, `content/curriculum/worlds/world-${String(w).padStart(2, "0")}.json`);
     const data = JSON.parse(readFileSync(file, "utf8")) as { lessons: LessonLike[] };
     const rows: string[] = [];
@@ -339,7 +347,7 @@ function main() {
     }
   }
   if (check) {
-    console.log(pending ? `まだ 入って いない なおし: ${pending}` : "ワールド 1〜5 の 絵文字の なおしは ぜんぶ 入って いる");
+    console.log(pending ? `まだ 入って いない なおし: ${pending}` : `ワールド 1〜${LAST_WORLD} の 絵文字の なおしは ぜんぶ 入って いる`);
     process.exit(pending ? 1 : 0);
   }
   console.log(`なおした: ${pending}`);
