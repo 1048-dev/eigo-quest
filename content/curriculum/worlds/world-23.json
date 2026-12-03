@@ -56,7 +56,7 @@
           "en": "Shake hands with Dr. Moss.",
           "ja": "モスはかせと あくしゅして。",
           "action": "ゆっくり あくしゅする",
-          "emoji": "🐢"
+          "emoji": "🤝"
         }
       ],
       "phonics": {
@@ -79,7 +79,7 @@
         {
           "en": "scientist",
           "ja": "かがくしゃ",
-          "emoji": "🔬",
+          "emoji": "🧑‍🔬",
           "core": true
         },
         {
@@ -90,12 +90,14 @@
         {
           "en": "greenhouse",
           "ja": "おんしつ",
-          "emoji": "🌿"
+          "emoji": "🌿",
+          "abstract": true
         },
         {
           "en": "study",
           "ja": "けんきゅうする・べんきょうする",
-          "emoji": "📓"
+          "emoji": "📓",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Welcome to a brand-new world. Last time, we found a map with a green leaf in the Amber Library. We opened the back door of the library, and look! We are in a big glass house full of plants. This is the Green Laboratory. A laboratory is a place for experiments. Many people say lab for short. Scientists study plants here. Say it with me. Scientists study plants here. Great job! Here comes the head scientist. He's a very old tortoise, and his name is Dr. Moss. He moves slowly, but he thinks fast. There's a sign on the wall. Let's read it. \"Welcome to the Green Laboratory. Here, we ask questions about nature. We look closely, we measure carefully, and we write down everything. Please do not touch the Sleeping Seed.\" Hmm, the Sleeping Seed? What's that? Dr. Moss says, It's a very old seed. It never opened. Maybe you can help me someday. Now, phonics. Microscope. Microphone. Microwave. Microchip. Micro means small. A microscope helps us see small things. Let's start our science adventure!",
@@ -584,17 +586,20 @@
         {
           "en": "hot plate",
           "ja": "ホットプレート",
-          "emoji": "♨️"
+          "emoji": "🔥",
+          "abstract": true
         },
         {
           "en": "adult",
           "ja": "おとな",
-          "emoji": "🧑"
+          "emoji": "🧑",
+          "abstract": true
         },
         {
           "en": "safety",
           "ja": "あんぜん",
-          "emoji": "⛑️"
+          "emoji": "⛑️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Before we do any experiments, we need to learn the lab rules. Safety first! Dr. Moss is holding a pair of goggles. Goggles protect your eyes. Wear your goggles. Don't touch the hot plate. Say it with me. Wear your goggles. Don't touch the hot plate. Very good! When we tell someone a safety rule, we start with a verb. Wear. Don't touch. Wash. And we can say need to. We need to wash our hands after the experiment. Let's read the safety poster together. \"Lab Safety Rules. One: Always ask an adult first. Two: Wear your goggles. Three: Don't touch the hot plate. Four: Never taste anything in the lab. Five: Wash your hands after the experiment. Six: If something spills, tell an adult right away.\" Great reading! Rule number four is very important. Some things look like juice, but they are not juice! Now, phonics. Telescope. Periscope. Kaleidoscope. Stethoscope. Scope means a tool for looking. A telescope helps us look at faraway stars. Let's be safe scientists!",
@@ -1085,7 +1090,8 @@
           "en": "tiny",
           "ja": "とても ちいさい",
           "emoji": "🤏",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "circle",
@@ -1100,7 +1106,8 @@
         {
           "en": "look through",
           "ja": "のぞく",
-          "emoji": "🔍"
+          "emoji": "🔍",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Today, we will use a real microscope. Dr. Moss puts a tiny piece of a leaf on a glass slide. Now, look through the microscope. Turn the knob slowly. What can you see? I can see tiny circles! Say it with me. I can see tiny circles! Wonderful! To say more, use looks like. It looks like a green honeycomb. These tiny circles are the parts of the leaf. We call them cells. Every plant has many, many cells. Let's read Dr. Moss's note about the microscope. \"This microscope makes things look one hundred times bigger. A leaf looks flat and smooth to your eyes. But under the microscope, you can see many small green boxes and circles. Plants are full of tiny surprises!\" Isn't that amazing? Remember, use short sentences. I can see. It looks like. It's green. Now, phonics. Thermometer. Speedometer. Pedometer. Barometer. Meter means a tool for measuring. A thermometer measures how hot or cold something is. Next time, we will use one! Let's look closely like real scientists!",
@@ -1561,7 +1568,7 @@
           "en": "Read the number out loud.",
           "ja": "すうじを こえに だして よんで。",
           "action": "てを くちの よこに あてる",
-          "emoji": "🔢"
+          "emoji": "🗣️"
         }
       ],
       "phonics": {
@@ -1591,17 +1598,20 @@
           "en": "measure",
           "ja": "はかる",
           "emoji": "📏",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "degree",
           "ja": "～ど（おんど）",
-          "emoji": "🌡️"
+          "emoji": "🌡️",
+          "abstract": true
         },
         {
           "en": "centimeter",
           "ja": "センチメートル",
-          "emoji": "📐"
+          "emoji": "📐",
+          "abstract": true
         },
         {
           "en": "ruler",
@@ -2075,7 +2085,7 @@
           "en": "Show your notebook to a friend.",
           "ja": "ともだちに ノートを みせて。",
           "action": "ノートを まえに さしだす",
-          "emoji": "🤝"
+          "emoji": "🤲"
         }
       ],
       "phonics": {
@@ -2105,7 +2115,8 @@
           "en": "observe",
           "ja": "かんさつする",
           "emoji": "👀",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "notebook",
@@ -2115,12 +2126,14 @@
         {
           "en": "date",
           "ja": "ひづけ",
-          "emoji": "📅"
+          "emoji": "📅",
+          "abstract": true
         },
         {
           "en": "record",
           "ja": "きろくする",
-          "emoji": "📝"
+          "emoji": "📝",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Every scientist has a lab notebook. Today, we will learn how to write one. Dr. Moss writes in his notebook every day. A good page has four parts. The date. What I did. What I saw. And a picture. Here's a new word. Observe. Observe means to look very carefully. Today, I observed a leaf. Say it with me. Today, I observed a leaf. Excellent! Let's read Haru's notebook page. \"Date: May 12. Today, I observed a leaf. I used a microscope and a ruler. The leaf was 15 centimeters long. Under the microscope, I saw tiny green circles. They looked like a honeycomb. Question: Why are leaves green?\" Wow, Haru even wrote a question. Scientists always have new questions. Use the past tense in your notebook, because you write after the experiment. I used. I saw. It was. Now, phonics review. Microphone. Periscope. Pedometer. Thermometer. Small, look, measure, heat. Now, write your first notebook page. Write four or five sentences, and draw a picture. Let's be careful observers!",
@@ -2608,22 +2621,26 @@
           "en": "predict",
           "ja": "よそうする",
           "emoji": "🤔",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "float",
           "ja": "うく",
-          "emoji": "🎈"
+          "emoji": "🎈",
+          "abstract": true
         },
         {
           "en": "sink",
           "ja": "しずむ",
-          "emoji": "⬇️"
+          "emoji": "⬇️",
+          "abstract": true
         },
         {
           "en": "tank",
           "ja": "すいそう",
-          "emoji": "🐟"
+          "emoji": "🐟",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Today, we will do our first experiment. Before an experiment, a scientist makes a guess. That's called a prediction. Predict means to say what will happen. Here's a big tank of water. Here's an apple. Will it float or sink? I predict the apple will float. Say it with me. I predict the apple will float. Wonderful! Now, ask your friend. What do you predict? You can also say I think. I think the stone will sink. Let's read the experiment card from Dr. Moss. \"Float or Sink? You need: a tank of water, an apple, a stone, a coin, a leaf, a carrot and a plastic spoon. Step one: Hold each thing over the water. Step two: Write your prediction. Step three: Put it in the water gently. Step four: Write the result.\" Remember, a prediction is not right or wrong. It's just a smart guess. Scientists are happy when they are surprised! Now, phonics. Experiment. Instrument. Document. Ornament. The end is weak, so it sounds like ment, mant or mint. But the spelling is always m, e, n, t. Let's make predictions!",
@@ -3107,17 +3124,20 @@
           "en": "bubble",
           "ja": "あわ",
           "emoji": "⚪",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "soda water",
           "ja": "たんさんすい",
-          "emoji": "🥤"
+          "emoji": "🥤",
+          "abstract": true
         },
         {
           "en": "raisin",
           "ja": "レーズン",
-          "emoji": "🍇"
+          "emoji": "🍇",
+          "abstract": true
         },
         {
           "en": "glass",
@@ -3613,12 +3633,14 @@
           "en": "result",
           "ja": "けっか",
           "emoji": "📊",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "surprising",
           "ja": "びっくりする",
-          "emoji": "😲"
+          "emoji": "😲",
+          "abstract": true
         },
         {
           "en": "salt",
@@ -4116,22 +4138,26 @@
           "en": "reason",
           "ja": "りゆう",
           "emoji": "💡",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "heavy",
           "ja": "おもい",
-          "emoji": "🏋️"
+          "emoji": "🏋️",
+          "abstract": true
         },
         {
           "en": "fresh water",
           "ja": "ふつうの みず（しおが ない みず）",
-          "emoji": "💧"
+          "emoji": "💧",
+          "abstract": true
         },
         {
           "en": "the Dead Sea",
           "ja": "しかい（とても しおからい みずうみ）",
-          "emoji": "🌊"
+          "emoji": "🌊",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, the egg floated in salt water. But why did it happen? Scientists always ask why. Dr. Moss has two cups of water, the same size. One is fresh water. One is salt water. Let's put them on the scale. Look! The salt water is heavier. It happened because salt water is heavier. Say it with me. It happened because salt water is heavier. Good job! The heavy water pushes the egg up. Let's read about a real place. \"The Dead Sea is a big lake in West Asia. Its water is very, very salty. It's much saltier than the ocean. When people go into the water, they float easily. Some people float on their backs and read a newspaper! The salty water pushes them up.\" Isn't that amazing? Now you know why. To give a reason, use because. The egg floated because the water was salty. Now, phonics review. Measurement. Equipment. Environment. Amazement. Keep the e in measurement and amazement. Don't double the p in equipment. Now, let's explain the reasons for our results!",
@@ -4617,7 +4643,8 @@
           "en": "report",
           "ja": "ほうこく・はっぴょう",
           "emoji": "📢",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "poster",
@@ -4632,7 +4659,8 @@
         {
           "en": "different",
           "ja": "ちがう",
-          "emoji": "🔄"
+          "emoji": "🔄",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Today is report day. Each team will present one experiment. A good science report has four parts. The question. The prediction. The result. And the reason. When we talk about our prediction, we say predicted. We predicted the egg would sink. The result was different. Say it with me. We predicted the egg would sink. The result was different. Excellent! Remember, after predicted, will becomes would. Let's read Haru and Riko's poster. \"Our question: Can an egg float? Our prediction: We predicted the egg would sink. What we did: We put an egg in water. Then we added salt, one spoon at a time. The result: The egg floated after many spoons of salt. The reason: It happened because salt water is heavier than fresh water.\" That's a perfect report. Speak slowly, look at the audience and point to your poster. At the end, ask, Do you have any questions? Now, phonics review. Experiment. Measurement. Equipment. Environment. Write them correctly on your poster. Let's give great reports!",
@@ -5104,7 +5132,7 @@
           "en": "Turn into steam and float up!",
           "ja": "ゆげに なって うえに のぼって！",
           "action": "せのびして てを ひらひら",
-          "emoji": "♨️"
+          "emoji": "💨"
         }
       ],
       "phonics": {
@@ -5134,17 +5162,20 @@
           "en": "heat",
           "ja": "あたためる・ねつ",
           "emoji": "🔥",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "melt",
           "ja": "とける",
-          "emoji": "💧"
+          "emoji": "💧",
+          "abstract": true
         },
         {
           "en": "steam",
           "ja": "ゆげ・すいじょうき",
-          "emoji": "♨️"
+          "emoji": "💨",
+          "abstract": true
         },
         {
           "en": "ice",
@@ -5597,7 +5628,7 @@
           "en": "Fill the bottle to the top.",
           "ja": "ボトルを いっぱいまで みたして。",
           "action": "みずを そそぐ まね",
-          "emoji": "🍶"
+          "emoji": "⬆️"
         },
         {
           "en": "Open the freezer. Brr!",
@@ -5645,22 +5676,26 @@
           "en": "freeze",
           "ja": "こおる",
           "emoji": "🧊",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "freezer",
           "ja": "れいとうこ",
-          "emoji": "🥶"
+          "emoji": "🥶",
+          "abstract": true
         },
         {
           "en": "bottle",
           "ja": "ボトル・びん",
-          "emoji": "🍶"
+          "emoji": "🔊",
+          "abstract": true
         },
         {
           "en": "bigger",
           "ja": "もっと おおきい",
-          "emoji": "📈"
+          "emoji": "📈",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Here's a question. Does water get bigger or smaller when it freezes? Yesterday, Dr. Moss filled a plastic bottle with water and put it in the freezer. Let's open the freezer. Look at the bottle! The ice is coming out of the top! When water freezes, it gets bigger. Say it with me. When water freezes, it gets bigger. Excellent! When is like if. It shows something that always happens. When ice melts, it turns into water. Now, a safety rule. Don't put a glass bottle in the freezer. It can break! Let's read a winter story from Dr. Moss. \"One cold night, the water in a pipe outside my lab froze. When water freezes, it gets bigger. The ice pushed and pushed, and the pipe cracked. In the morning, the sun came out. When the ice melted, water sprayed everywhere! Now, I always wrap my pipes in warm blankets in winter.\" Poor Dr. Moss! Now, phonics. Scientist. Scientific. Energy. Energetic. Listen. SCI-en-tist. sci-en-TIF-ic. The strong part moves! Let's be energetic scientists!",
@@ -6156,17 +6191,20 @@
           "en": "mix",
           "ja": "まぜる",
           "emoji": "🥣",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "dropper",
           "ja": "スポイト",
-          "emoji": "💧"
+          "emoji": "💧",
+          "abstract": true
         },
         {
           "en": "turn",
           "ja": "（いろが）かわる・なる",
-          "emoji": "🔄"
+          "emoji": "🔄",
+          "abstract": true
         },
         {
           "en": "orange",
@@ -6677,12 +6715,14 @@
         {
           "en": "iron",
           "ja": "てつ",
-          "emoji": "🔩"
+          "emoji": "🔩",
+          "abstract": true
         },
         {
           "en": "stick to",
           "ja": "くっつく",
-          "emoji": "📎"
+          "emoji": "📎",
+          "abstract": true
         },
         {
           "en": "coin",
@@ -7154,7 +7194,7 @@
           "en": "Give your team a high five.",
           "ja": "チームの みんなと ハイタッチ。",
           "action": "てを たかく あわせる",
-          "emoji": "🙌"
+          "emoji": "✋"
         }
       ],
       "phonics": {
@@ -7184,22 +7224,26 @@
           "en": "drop",
           "ja": "おとす・はなす",
           "emoji": "⬇️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "fall",
           "ja": "おちる",
-          "emoji": "🍂"
+          "emoji": "🍂",
+          "abstract": true
         },
         {
           "en": "quiz",
           "ja": "クイズ",
-          "emoji": "❓"
+          "emoji": "❓",
+          "abstract": true
         },
         {
           "en": "buzzer",
           "ja": "ブザー",
-          "emoji": "🔔"
+          "emoji": "🔔",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Welcome to the If-Then Science Quiz! Two teams. Red team and green team. I'm the quiz master. I will read the questions. Press the buzzer and answer with if. Here's an easy one. What happens if you drop a ball? If you drop a ball, it falls. Say it with me. If you drop a ball, it falls. Perfect! When your friend answers, you can say, That's right! Good guess! Let's read the quiz cards. \"Question one: What happens if you heat ice? Question two: What happens if you mix blue and yellow? Question three: What happens if you put a magnet near a nail? Question four: What happens if you put an egg in very salty water? Question five: What happens if you put a full bottle of water in the freezer?\" Do you know all the answers? I think you do! Answer in a full sentence. If you heat ice, it melts. Now, phonics review. Photography. Scientific. Electricity. Magnetic. Say the strong part loudly. Ready? Buzzers up. Let's start the quiz!",
@@ -7701,17 +7745,20 @@
         {
           "en": "glass",
           "ja": "ガラス",
-          "emoji": "🪟"
+          "emoji": "🪟",
+          "abstract": true
         },
         {
           "en": "metal",
           "ja": "きんぞく",
-          "emoji": "🔩"
+          "emoji": "🔩",
+          "abstract": true
         },
         {
           "en": "material",
           "ja": "ざいりょう",
-          "emoji": "🧱"
+          "emoji": "🧱",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Today, we are in the lab's storeroom. It's full of materials. Materials are the things we use to make other things. Wood. Glass. Metal. Plastic. Paper. Dr. Moss's chair is very old. What is it made of? This chair is made of wood. Say it with me. This chair is made of wood. Great! Made of tells us the material. You can still see the material. The window is made of glass. Ask a question. Is this spoon made of metal? Yes, it is. Here is the storeroom list. Let's read it. \"Shelf A: Wooden blocks and wooden spoons. Shelf B: Glass jars and glass tubes. Be careful. Glass can break. Shelf C: Metal tools. Some of them are a little rusty. Shelf D: Plastic cups and sticky tape. Shelf E: Bumpy rocks from the mountain. Please clean the dusty shelves every Friday.\" It sounds like a busy storeroom! Now, phonics. Sticky. Bumpy. Rusty. Dusty. Stick plus y. Bump plus y. Add y, not e y. Let's find out what things are made of!",
@@ -8165,7 +8212,7 @@
           "en": "Chop, chop! Cut the tree.",
           "ja": "とんとん！きを きって。",
           "action": "おのを ふる まね",
-          "emoji": "🌲"
+          "emoji": "🪓"
         },
         {
           "en": "Mix the wood and water. Stir!",
@@ -8217,7 +8264,8 @@
         {
           "en": "sand",
           "ja": "すな",
-          "emoji": "🏖️"
+          "emoji": "🏖️",
+          "abstract": true
         },
         {
           "en": "recycle",
@@ -8681,7 +8729,7 @@
           "en": "Wipe your muddy hands.",
           "ja": "どろだらけの てを ふいて。",
           "action": "てを ぱっぱと ふく",
-          "emoji": "🧻"
+          "emoji": "👐"
         },
         {
           "en": "Look up at the sunny sky.",
@@ -8721,12 +8769,14 @@
         {
           "en": "grow",
           "ja": "そだつ・そだてる",
-          "emoji": "🌱"
+          "emoji": "🌱",
+          "abstract": true
         },
         {
           "en": "mud",
           "ja": "どろ",
-          "emoji": "🟫"
+          "emoji": "🟫",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Behind the Green Laboratory, there's a small rice field. Dr. Moss grows rice here every year. Rice is grown in many parts of Japan. Say it with me. Rice is grown in many parts of Japan. Wonderful! Is grown means people grow it there. We can also say, Rice grows in wet fields. Apples are grown in Aomori. Let's read the sign next to the rice field. \"Rice is grown in many parts of Asia. In Japan, people plant young rice plants in spring. The fields are full of water and mud. In summer, the plants grow tall and green in the sunny weather. In the fall, the rice turns gold, and people cut it. Niigata is famous for its rice.\" Let's think. What food is grown near your home? Maybe strawberries, or tea, or cabbages. Now, phonics. Sunny. Muddy. Spotty. Starry. Sun has a short u and one n. So, double the n and add y. Let's get muddy and plant some rice!",
@@ -9175,7 +9225,7 @@
           "en": "Open the cacao pod.",
           "ja": "カカオの みを わって。",
           "action": "りょうてで ぱかっと ひらく",
-          "emoji": "🥥"
+          "emoji": "👐"
         },
         {
           "en": "Dry the beans in the sun.",
@@ -9222,12 +9272,14 @@
         {
           "en": "cacao bean",
           "ja": "カカオまめ",
-          "emoji": "🌰"
+          "emoji": "🌰",
+          "abstract": true
         },
         {
           "en": "country",
           "ja": "くに",
-          "emoji": "🌍"
+          "emoji": "🌍",
+          "abstract": true
         },
         {
           "en": "factory",
@@ -9723,17 +9775,20 @@
           "en": "plastic",
           "ja": "プラスチック",
           "emoji": "🥤",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "rubber",
           "ja": "ゴム",
-          "emoji": "🎈"
+          "emoji": "🎈",
+          "abstract": true
         },
         {
           "en": "cotton",
           "ja": "めん（コットン）",
-          "emoji": "👕"
+          "emoji": "👕",
+          "abstract": true
         },
         {
           "en": "stone",
@@ -10192,7 +10247,7 @@
           "en": "Put the cotton in the cup.",
           "ja": "カップに わたを いれて。",
           "action": "わたを そっと おく まね",
-          "emoji": "☁️"
+          "emoji": "🥛"
         },
         {
           "en": "Water it with a spray.",
@@ -10210,7 +10265,7 @@
           "en": "Curl up like a seed.",
           "ja": "たねの ように まるく なって。",
           "action": "しゃがんで まるく なる",
-          "emoji": "🌰"
+          "emoji": "🌱"
         }
       ],
       "phonics": {
@@ -10233,23 +10288,26 @@
         {
           "en": "seed",
           "ja": "たね",
-          "emoji": "🌰",
+          "emoji": "🌱",
           "core": true
         },
         {
           "en": "cotton",
           "ja": "わた・だっしめん",
-          "emoji": "☁️"
+          "emoji": "☁️",
+          "abstract": true
         },
         {
           "en": "dry",
           "ja": "かわいた",
-          "emoji": "🏜️"
+          "emoji": "🏜️",
+          "abstract": true
         },
         {
           "en": "warm",
           "ja": "あたたかい",
-          "emoji": "🌡️"
+          "emoji": "🌡️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Today, we will start a seed experiment. What do seeds need to start growing? Dr. Moss gives us three cups. Each cup has cotton and five bean seeds. Cup A: wet cotton, in a warm room. Cup B: dry cotton, in a warm room. Cup C: wet cotton, in the fridge. Make your prediction. Three days later, here are the results. Only the seeds in cup A started to grow. Seeds need water and warm air. Say it with me. Seeds need water and warm air. Great! The seeds in the dry cup didn't change. We need to keep the cotton wet. Let's read Dr. Moss's observation card. \"Most seeds don't need light to start. They need water, air and the right temperature. When a seed drinks water, it gets bigger and softer. Then a tiny root pushes out.\" Hmm. The Sleeping Seed has water and warm air, but it's still sleeping. Maybe it needs something else. Now, phonics. Prediction. Reaction. Collection. Observation. Predict plus ion. Observe, drop the e, plus ation. Let's take care of our seeds!",
@@ -10735,12 +10793,14 @@
           "en": "root",
           "ja": "ね",
           "emoji": "🥕",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "stem",
           "ja": "くき",
-          "emoji": "🌱"
+          "emoji": "🌱",
+          "abstract": true
         },
         {
           "en": "sprout",
@@ -10750,7 +10810,8 @@
         {
           "en": "soil",
           "ja": "つち",
-          "emoji": "🟫"
+          "emoji": "🟫",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Our bean seeds are growing! Today, we will move them into pots with soil and observe them every day. Plants grow in order. Let's learn the order. First, a root grows. Then, a stem grows. Say it with me. First, a root grows. Then, a stem grows. Wonderful! Next, two small leaves open. Isn't it interesting? The root grows down, and the stem grows up. Even if you turn the seed upside down, the root still grows down! Let's read a page from Dr. Moss's plant book. \"How a bean plant grows. First, the seed drinks water and gets bigger. Then, the seed coat cracks, and a root grows down into the soil. Next, a stem grows up toward the light. After that, two small leaves open. Finally, more leaves grow, and the plant gets taller and taller.\" Use First, Then, Next, After that and Finally. They help us explain the order clearly. Now, phonics. Observation. Preparation. Collection. Prediction. Observe and prepare drop the e. Let's watch our plants grow!",
@@ -10917,7 +10978,7 @@
                 "Look at my bean. First, a root grows.",
                 "Then, a stem grows. Mine has a little stem now!"
               ],
-              "emoji": "🫘"
+              "emoji": "🌱"
             }
           },
           {
@@ -11246,12 +11307,14 @@
         {
           "en": "chrysalis",
           "ja": "さなぎ",
-          "emoji": "💤"
+          "emoji": "💤",
+          "abstract": true
         },
         {
           "en": "lay",
           "ja": "（たまごを）うむ",
-          "emoji": "🥚"
+          "emoji": "🥚",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Look at the lemon tree in the greenhouse. There's a little green caterpillar (いもむし) on a leaf. Dr. Moss says it will change a lot. A caterpillar becomes a butterfly. Say it with me. A caterpillar becomes a butterfly. Excellent! Becomes means changes into. Let's learn the steps. First, a butterfly lays an egg on a leaf. Then, a tiny caterpillar comes out and eats and eats. Next, the caterpillar makes a chrysalis. Let's read the life cycle poster. \"The life of a swallowtail butterfly. Day 1: A butterfly lays a small yellow egg on a lemon leaf. Day 5: A tiny caterpillar comes out of the egg. It eats the leaves and grows bigger. Day 25: The caterpillar makes a chrysalis and stays very still. Day 35: A beautiful butterfly comes out. It dries its wings and flies away.\" Some butterflies even fly to warm places in the fall. That's called migration. Now, phonics. Migration. Rotation. Evaporation. Celebration. Migrate, take away t e, add tion. Let's watch our caterpillar change!",
@@ -11741,17 +11804,20 @@
         {
           "en": "shade",
           "ja": "ひかげ",
-          "emoji": "🌳"
+          "emoji": "🌳",
+          "abstract": true
         },
         {
           "en": "pale",
           "ja": "いろが うすい",
-          "emoji": "🥬"
+          "emoji": "🥬",
+          "abstract": true
         },
         {
           "en": "both",
           "ja": "どちらも",
-          "emoji": "✌️"
+          "emoji": "✌️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Two weeks ago, we put two bean plants in two places. One plant was by the sunny window. One plant was in a dark corner, in the shade. We gave both plants the same water. That's important. In a fair test, we change only one thing. Here are the results. The plant by the window was green and strong. The plant in the shade was pale and thin. Plants need sunlight to grow. Say it with me. Plants need sunlight to grow. Wonderful! Plants use sunlight to make their own food in their leaves. Let's read Riko's observation notes. \"Window plant: The stem was 18 centimeters tall. It had six green leaves. It looked strong and healthy. Shade plant: The stem was very long and thin, but it was weak. The leaves were small and yellow. It leaned toward the window, because a little light came from there.\" So the dark plant was looking for light! Now, phonics. Evaporation. Observation. Prediction. Rotation. Listen. The strong part comes just before tion. Let's give our plants some sunlight!",
@@ -12246,17 +12312,20 @@
         {
           "en": "tall",
           "ja": "たかい・〜の たかさ",
-          "emoji": "📏"
+          "emoji": "📏",
+          "abstract": true
         },
         {
           "en": "day",
           "ja": "〜にちめ・ひ",
-          "emoji": "📅"
+          "emoji": "📅",
+          "abstract": true
         },
         {
           "en": "grow",
           "ja": "のびる・そだつ",
-          "emoji": "🌱"
+          "emoji": "🌱",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! For two weeks, we watched our bean plants and wrote a growth diary every day. Today, you will share your diary. Use numbers to show the changes. On day five, the stem was three centimeters tall. Say it with me. On day five, the stem was three centimeters tall. Excellent! You can talk about leaves, too. On day ten, it had four leaves. And you can talk about how fast it grew. It grew two centimeters in three days. Let's read Kiko's diary. \"Day 1: I planted my bean seed. Day 3: A small root came out. Day 5: The stem was three centimeters tall. Day 7: Two small leaves opened. Day 10: It had four leaves. The stem was eight centimeters tall. Day 14: The stem was twelve centimeters tall. It grew four centimeters in four days! My bean is growing fast.\" Great diary, Kiko! Remember to use the past tense. It was. It had. It grew. Now, phonics review. Prediction. Observation. Migration. Celebration. Let's present our growth diaries!",
@@ -12771,22 +12840,26 @@
           "en": "science fair",
           "ja": "かがくフェア",
           "emoji": "🏆",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "question",
           "ja": "しつもん・ぎもん",
-          "emoji": "❓"
+          "emoji": "❓",
+          "abstract": true
         },
         {
           "en": "speaker",
           "ja": "スピーカー",
-          "emoji": "🔊"
+          "emoji": "🔊",
+          "abstract": true
         },
         {
           "en": "same",
           "ja": "おなじ",
-          "emoji": "🟰"
+          "emoji": "👯",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Big news! The Green Laboratory will have a science fair at the end of this world. Every team will do an experiment and present it. First, we need a good question. A good question is something you can test. Haru and Riko have an idea. Our question is, Do plants like music? Say it with me. Our question is, Do plants like music? Great! Next, think about what you will need. We will need two plants, a speaker and a ruler. And here's the most important question for a fair test. What will you change, and what will you keep the same? Let's read the team's plan. \"Our question: Do plants like music? What we will change: One plant will hear music every day. The other plant will not. What we will keep the same: The same kind of plant, the same pot, the same water and the same sunlight. What we will measure: The height of the plants every morning.\" That's a very scientific plan. Now, phonics review. Microscope. Experiment. Scientist. Prediction. Let's plan our science fair projects!",
@@ -12941,7 +13014,7 @@
               "items": [
                 "same"
               ],
-              "emoji": "🟰"
+              "emoji": "👯"
             },
             "pauseMs": 2000
           },
@@ -13242,13 +13315,13 @@
           "en": "Dance to the music.",
           "ja": "おんがくに あわせて おどって。",
           "action": "からだを ゆらす",
-          "emoji": "🎵"
+          "emoji": "💃"
         },
         {
           "en": "Water both plants.",
           "ja": "どちらの しょくぶつにも みずを あげて。",
           "action": "じょうろで 2かい みずやり",
-          "emoji": "🚿"
+          "emoji": "💧"
         },
         {
           "en": "Measure the stem from the soil.",
@@ -13284,12 +13357,14 @@
           "en": "play music",
           "ja": "おんがくを ながす",
           "emoji": "🎶",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "every day",
           "ja": "まいにち",
-          "emoji": "📅"
+          "emoji": "📅",
+          "abstract": true
         },
         {
           "en": "morning",
@@ -13299,7 +13374,8 @@
         {
           "en": "height",
           "ja": "たかさ",
-          "emoji": "📏"
+          "emoji": "📏",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Haru and Riko's experiment is going well. For two weeks, they played music for one plant. The other plant stayed in a quiet room. Now, let's tell people what we did. Use the past tense. We played music for one plant every day. Say it with me. We played music for one plant every day. Wonderful! Then explain the fair test. We gave both plants the same water and sunlight. And we measured the plants every morning. Let's read their measurement table. \"Music plant: Day 1, five centimeters. Day 7, nine centimeters. Day 14, fourteen centimeters. Quiet plant: Day 1, five centimeters. Day 7, nine centimeters. Day 14, thirteen centimeters. Notes: Every morning, we checked both rooms with a thermometer. The temperature was the same for both plants. We played gentle piano music for one hour each day.\" Hmm. The music plant is one centimeter taller. Is that a big difference? Let's think about it next time. Now, phonics review. Thermometer. Measurement. Energy. Sunny. Let's do our experiments carefully!",
@@ -13813,12 +13889,14 @@
           "en": "purpose",
           "ja": "もくてき",
           "emoji": "🎯",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "conclusion",
           "ja": "けつろん",
-          "emoji": "✅"
+          "emoji": "✅",
+          "abstract": true
         },
         {
           "en": "graph",
@@ -13828,7 +13906,8 @@
         {
           "en": "sure",
           "ja": "たしかな",
-          "emoji": "👍"
+          "emoji": "👍",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Today, we will write a lab report. A lab report has four parts. Purpose. Prediction. Result. Conclusion. Our report has four parts: purpose, prediction, result and conclusion. Say it with me. Our report has four parts: purpose, prediction, result and conclusion. Great! The purpose is why we did the experiment. The conclusion (けつろん) is what we learned. Let's read Riko's lab report. \"Purpose: The purpose of our experiment was to find out about plants and music. Prediction: We predicted the music plant would grow taller. Result: After two weeks, the music plant was 14 centimeters tall. The quiet plant was 13 centimeters tall. Conclusion: The music plant grew a little more. But one centimeter is a very small difference. We only used two plants. We can't be sure yet. We need to try again with more plants.\" What an honest report! Good scientists don't jump to conclusions. They say, We can't be sure yet. Now, phonics review. Telescope. Equipment. Photography. Shiny. Observation. Let's write our lab reports!",
@@ -14327,17 +14406,20 @@
           "en": "tour",
           "ja": "けんがく・ツアー",
           "emoji": "🚶",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "learn",
           "ja": "まなぶ",
-          "emoji": "📚"
+          "emoji": "📚",
+          "abstract": true
         },
         {
           "en": "winter",
           "ja": "ふゆ",
-          "emoji": "❄️"
+          "emoji": "❄️",
+          "abstract": true
         },
         {
           "en": "wake up",
@@ -14788,7 +14870,7 @@
           "en": "Look! Stop! Come here! Go!",
           "ja": "みて！とまって！こっちに きて！いって！",
           "action": "スピードで うごきを かえる",
-          "emoji": "⚡"
+          "emoji": "👀"
         },
         {
           "en": "Hold up your science poster.",
@@ -14842,17 +14924,20 @@
           "en": "amazing",
           "ja": "すごい・おどろくような",
           "emoji": "🤩",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "find out",
           "ja": "（しらべて）わかる",
-          "emoji": "🔎"
+          "emoji": "🔎",
+          "abstract": true
         },
         {
           "en": "present",
           "ja": "はっぴょうする",
-          "emoji": "🎤"
+          "emoji": "🎤",
+          "abstract": true
         },
         {
           "en": "ticket",

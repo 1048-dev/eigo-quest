@@ -42,7 +42,7 @@ describe("教材の 絵に バツ印を つかわない", () => {
     expect(xs.filter((e) => e.emoji !== "🙅").map((e) => `${e.at} ${e.en} ${e.emoji}`)).toEqual([]);
   });
 
-  it("run12 決定 2: L743 の 単語 can't be（🚫）と TPR の Shake your head（🙅）は ちがう 絵", () => {
+  it("run12 決定 2: L743 の 単語 can't be（🚫）と TPR の Shake your head（run19 で ↔️）は ちがう 絵", () => {
     const w25 = JSON.parse(readFileSync(path.join(WORLDS_DIR, "world-25.json"), "utf8"));
     const lessons = (Array.isArray(w25) ? w25 : w25.lessons) as {
       lessonNo: number;
@@ -53,7 +53,8 @@ describe("教材の 絵に バツ印を つかわない", () => {
     const word = l743.vocab.find((v) => v.en === "can't be")!;
     const shake = l743.tpr.find((t) => t.en.startsWith("Shake your head"))!;
     expect(word.emoji).toBe("🚫");
-    expect(shake.emoji).toBe("🙅");
+    // run19 P4: 🙅 は「ダメ」の ポーズで くびを ふる 絵では ない → ↔️（よこに ふる）
+    expect(shake.emoji).toBe("↔️");
     expect(l743.vocab.map((v) => v.emoji)).not.toContain(shake.emoji);
   });
 

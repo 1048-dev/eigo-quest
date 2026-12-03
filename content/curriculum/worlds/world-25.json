@@ -50,7 +50,7 @@
           "en": "Hold hands with your friend.",
           "ja": "ともだちと てを つないで。",
           "action": "となりの ひとと てを つなぐ まね",
-          "emoji": "🤝"
+          "emoji": "🧑‍🤝‍🧑"
         },
         {
           "en": "Shine the light on the wall.",
@@ -85,17 +85,20 @@
         {
           "en": "cave",
           "ja": "どうくつ",
-          "emoji": "🕳️"
+          "emoji": "🕳️",
+          "abstract": true
         },
         {
           "en": "dark",
           "ja": "くらい",
-          "emoji": "🌑"
+          "emoji": "🌑",
+          "abstract": true
         },
         {
           "en": "entrance",
           "ja": "いりぐち",
-          "emoji": "🚪"
+          "emoji": "🚪",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, I've had the best trip ever! Today, our adventure goes underground. The old map is glowing, and it points to a cave. When a place has no light, you can say, It's dark in here. Then, you can say, Turn on your flashlight. Say it with me. It's dark in here. Turn on your flashlight. Great! In a dark place, always stay close to a grown-up. Never go into a real cave alone. Let's read the sign at the cave door. \"Welcome to the Cave of Riddles! It's dark inside, so bring a flashlight. Stay with your group, and walk slowly. Listen carefully. This cave is full of secrets and riddles. Can you solve them all? From Luma, the cave keeper.\" What should you bring? A flashlight. Who is the cave keeper? Luma. Now, phonics. Darkness. Brightness. Softness. Coldness. Dark becomes darkness. Bright becomes brightness. Add n, e, s, s, and the word becomes a thing. Let's step into the darkness together!",
@@ -579,12 +582,14 @@
           "en": "at the back",
           "ja": "おくに・うしろに",
           "emoji": "🚪",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "in the middle",
           "ja": "まんなかに",
-          "emoji": "🎯"
+          "emoji": "🎯",
+          "abstract": true
         },
         {
           "en": "lamp",
@@ -1080,17 +1085,20 @@
           "en": "corner",
           "ja": "すみ",
           "emoji": "📐",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "top left",
           "ja": "ひだりうえ",
-          "emoji": "↖️"
+          "emoji": "↖️",
+          "abstract": true
         },
         {
           "en": "bottom right",
           "ja": "みぎした",
-          "emoji": "↘️"
+          "emoji": "↘️",
+          "abstract": true
         },
         {
           "en": "painting",
@@ -1583,22 +1591,26 @@
           "en": "next to",
           "ja": "〜の となりに",
           "emoji": "➡️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "under",
           "ja": "〜の したに",
-          "emoji": "⬇️"
+          "emoji": "⬇️",
+          "abstract": true
         },
         {
           "en": "between",
           "ja": "〜の あいだに",
-          "emoji": "↔️"
+          "emoji": "↔️",
+          "abstract": true
         },
         {
           "en": "describe",
           "ja": "せつめいする",
-          "emoji": "🗣️"
+          "emoji": "🗣️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, In the top left corner, there's a bat. Today, we'll play a game called Describe and Draw. One person describes a picture. The other person listens and draws. Listen for the position words. Next to, under, on, behind, between. There's a lamp next to the box. Say it with me. There's a lamp next to the box. Super! If you're not sure, ask a question. Is the box big or small? Let's read the game card. \"Describe and Draw. Player A: Look at the picture, but don't show it. Describe it in five sentences. Player B: Listen and draw. You can ask three questions. Then, compare the two pictures. Are they the same? Have fun!\" How many sentences does Player A say? Five. How many questions can Player B ask? Three. Now, phonics. Fairness. Cleverness. Laziness. Tidiness. Lazy, laziness. Tidy, tidiness. Change y to i before ness. Now, find a partner. Let's describe and draw!",
@@ -2048,7 +2060,7 @@
           "en": "Draw a long tunnel.",
           "ja": "ながい トンネルを かいて。",
           "action": "くうちゅうに ながい みちを かく",
-          "emoji": "🚇"
+          "emoji": "✏️"
         },
         {
           "en": "Go straight. Turn left at the rock.",
@@ -2090,12 +2102,14 @@
           "en": "tunnel",
           "ja": "トンネル",
           "emoji": "🚇",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "end",
           "ja": "おわり・はし",
-          "emoji": "🔚"
+          "emoji": "🔚",
+          "abstract": true
         },
         {
           "en": "lake",
@@ -2560,7 +2574,7 @@
           "en": "Tiptoe down the passage.",
           "ja": "つうろを つまさきで あるいて。",
           "action": "つまさきで そっと あるく",
-          "emoji": "🦶"
+          "emoji": "🚶"
         },
         {
           "en": "Say Shh! with your finger.",
@@ -2590,12 +2604,14 @@
           "en": "sound",
           "ja": "おと",
           "emoji": "🔊",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "might",
           "ja": "〜かもしれない",
-          "emoji": "🤔"
+          "emoji": "🤔",
+          "abstract": true
         },
         {
           "en": "bat",
@@ -2605,7 +2621,8 @@
         {
           "en": "passage",
           "ja": "つうろ",
-          "emoji": "🛤️"
+          "emoji": "🛤️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, At the end of the tunnel, there's a lake. Today, we're walking in a dark passage. Shh! Listen. Flap, flap, flap. What's that sound? We don't know for sure. So we can say, It might be a bat. Say it with me. What's that sound? It might be a bat. Great! Might means maybe. Use it when you're not sure. It might be the wind. It might be water. Let's read a page from Luma's cave guide. \"Sounds in the Cave. Drip, drip: It might be water from the ceiling. Whoosh: It might be the wind in the tunnels. Flap, flap: It might be Bella the bat. She flies around at night. Don't worry. She's very friendly.\" What might drip, drip be? Water from the ceiling. Who is Bella? A friendly bat. Now, phonics. Active. Creative. Detective. Inventive. Act, active. Create, creative. These words end in v and e. Let's listen like careful detectives!",
@@ -3096,17 +3113,20 @@
         {
           "en": "must",
           "ja": "きっと 〜に ちがいない",
-          "emoji": "✅"
+          "emoji": "✅",
+          "abstract": true
         },
         {
           "en": "shiny",
           "ja": "ぴかぴかの",
-          "emoji": "✨"
+          "emoji": "✨",
+          "abstract": true
         },
         {
           "en": "gold",
           "ja": "きんいろの",
-          "emoji": "🟡"
+          "emoji": "🟡",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, What's that sound? It might be a bat. Today, Kiko found something shiny between two rocks. It's small and gold. It has a round top and little teeth. We're almost sure what it is. So we can say, It must be a key. Say it with me. It's small and gold. It must be a key. Excellent! Might means maybe. Must means I'm almost sure. Let's read the note next to the rocks. \"Clever explorer, you found it! This small gold thing is old and very special. It opens something in the Great Hall. Don't lose it, and don't give it to anybody. Use it at the right time. From Luma.\" What does it open? Something in the Great Hall. So, it must be the key to the small door! Now, phonics. Expensive. Explosive. Impressive. Attractive. Expense, expensive. Explode, explosive. The d changes to s. Let's find more clues and use them well!",
@@ -3568,7 +3588,7 @@
           "en": "Give your friend a high five.",
           "ja": "ともだちと ハイタッチ して。",
           "action": "てを あげて ハイタッチ",
-          "emoji": "🙌"
+          "emoji": "✋"
         }
       ],
       "phonics": {
@@ -3597,7 +3617,8 @@
         {
           "en": "real",
           "ja": "ほんものの",
-          "emoji": "💯"
+          "emoji": "💯",
+          "abstract": true
         },
         {
           "en": "scared",
@@ -3607,7 +3628,8 @@
         {
           "en": "echo",
           "ja": "こだま・はんきょう",
-          "emoji": "🗣️"
+          "emoji": "🗣️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, It's small and gold. It must be a key. Today, Birimo is scared. He heard a long, low sound. Whoooo! Is it a ghost? No! When something is impossible, we say, It can't be. It can't be a ghost. Ghosts aren't real! Say it with me. It can't be a ghost. Ghosts aren't real! Great! Remember: it must be means almost sure, yes. It can't be means almost sure, no. Let's read the poem on the cave wall. \"In the cave, the wind can sing. Whoooo, whoooo, a scary thing! But listen well, and you will hear: it's only wind, so have no fear. Your voice comes back from far away. That's an echo, so please stay!\" What makes the whoooo sound? The wind. What is an echo? Your own voice coming back. Now, phonics. Protective. Descriptive. Decorative. Massive. Describe, descriptive. Decorate, decorative. When a friend is scared, say kind words. Let's be brave together!",
@@ -4062,7 +4084,7 @@
           "en": "Shake your head. No claws!",
           "ja": "くびを よこに ふって。ツメは ない！",
           "action": "くびを よこに ふる",
-          "emoji": "🙅"
+          "emoji": "↔️"
         },
         {
           "en": "Stamp like a big boot.",
@@ -4092,17 +4114,20 @@
           "en": "probably",
           "ja": "たぶん",
           "emoji": "🤔",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "maybe",
           "ja": "もしかしたら",
-          "emoji": "❓"
+          "emoji": "❓",
+          "abstract": true
         },
         {
           "en": "definitely",
           "ja": "ぜったいに",
-          "emoji": "💯"
+          "emoji": "💯",
+          "abstract": true
         },
         {
           "en": "footprint",
@@ -4600,22 +4625,26 @@
           "en": "object",
           "ja": "もの",
           "emoji": "📦",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "guess",
           "ja": "すいりする・あてる",
-          "emoji": "🎯"
+          "emoji": "🎯",
+          "abstract": true
         },
         {
           "en": "because",
           "ja": "なぜなら",
-          "emoji": "💬"
+          "emoji": "💬",
+          "abstract": true
         },
         {
           "en": "reason",
           "ja": "りゆう",
-          "emoji": "🧠"
+          "emoji": "🧠",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, It's probably a bear's footprint. Today, we'll play a guessing game. There's something in Luma's bag. You can touch it, but you can't look. Then, say your guess and a reason. It might be a ball because it's round. Say it with me. It might be a ball because it's round. Great! Remember our three words. Might is maybe. Must is almost sure, yes. Can't is almost sure, no. Let's read the game rules. \"Guess the Object. Put your hand in the bag. Touch the object, but don't look. Say one thing about it, like It's soft or It's round. Then, make a guess with might, must or can't. Give a reason with because. Three right guesses win a prize!\" What can't you do? Look. Which word do we use for a reason? Because. Now, phonics review. Sadness. Brightness. Detective. Expensive. Imaginative. Ness makes a thing word, and I, V, E makes a describing word. Let's guess like detectives!",
@@ -5114,17 +5143,20 @@
         {
           "en": "clue",
           "ja": "てがかり",
-          "emoji": "🔍"
+          "emoji": "🔍",
+          "abstract": true
         },
         {
           "en": "someone",
           "ja": "だれか",
-          "emoji": "👤"
+          "emoji": "👤",
+          "abstract": true
         },
         {
           "en": "closely",
           "ja": "よく・じっくり",
-          "emoji": "👀"
+          "emoji": "👀",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we played a guessing game with a mystery bag. Today, we go deep into the cave and look for clues. A detective says, Look at these footprints. Someone was here. Say it with me. Look at these footprints. Someone was here. Great! Someone means a person or an animal, but we don't know which one. Let's read a note from Luma, the glowworm keeper of the cave. \"Welcome to the deep hall, explorers. Please walk slowly. The floor is wet near the lake. Yesterday evening, I cleaned the floor, so it was perfectly clean. Please tell me about anything new on the floor.\" Was the floor clean yesterday? Yes, it was. So, if we see footprints today, someone was here after Luma cleaned. That's a clue! Ask your friend, Whose footprints are they? You can answer, They might be Mr. Mole's. Now, phonics. Footprint. Foot and print. Flashlight. Flash and light. Somebody. Some and body. Fingerprint. Finger and print. Two small words make one long word. Let's look for clues like real detectives!",
@@ -5619,12 +5651,14 @@
         {
           "en": "gone",
           "ja": "なくなった",
-          "emoji": "💨"
+          "emoji": "💨",
+          "abstract": true
         },
         {
           "en": "empty",
           "ja": "からっぽの",
-          "emoji": "📦"
+          "emoji": "📦",
+          "abstract": true
         },
         {
           "en": "treasure",
@@ -6121,22 +6155,26 @@
           "en": "o'clock",
           "ja": "〜じ（ちょうど）",
           "emoji": "🕒",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "nest",
           "ja": "す",
-          "emoji": "🪺"
+          "emoji": "🐣",
+          "abstract": true
         },
         {
           "en": "waterfall",
           "ja": "たき",
-          "emoji": "🌊"
+          "emoji": "🌊",
+          "abstract": true
         },
         {
           "en": "then",
           "ja": "その とき",
-          "emoji": "⏰"
+          "emoji": "⏰",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, The crown was here yesterday. Now it's gone. Today, we'll talk to the animals in the cave. Luma thinks the crown disappeared at about three o'clock. So, a detective asks, Where were you at three o'clock? Say it with me. Where were you at three o'clock? Great! To answer, we say, I was sleeping, or, I was reading. Let's read Luma's list of the cave animals. \"Cave animals: Mr. Mole lives in a tunnel under the big rock. Bella the bat sleeps on the ceiling in the daytime. Pip the bluebird sings by the waterfall. Cora the crow loves shiny stones. Everyone was in the cave yesterday afternoon.\" Who sings by the waterfall? Pip does. Who loves shiny stones? Cora does. Hmm. That's interesting. After the first answer, ask one more question. What were you doing then? Write every answer in your notebook. Now, phonics. Keyhole. Key and hole. Footstep. Foot and step. Moonlight. Moon and light. Waterfall. Water and fall. Let's ask good questions, detectives!",
@@ -6260,7 +6298,7 @@
               "items": [
                 "nest"
               ],
-              "emoji": "🪺"
+              "emoji": "🐣"
             },
             "pauseMs": 2000
           },
@@ -6633,7 +6671,8 @@
           "en": "witness",
           "ja": "もくげきしゃ",
           "emoji": "👁️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "lake",
@@ -6643,12 +6682,14 @@
         {
           "en": "shiny",
           "ja": "ぴかぴかの",
-          "emoji": "✨"
+          "emoji": "✨",
+          "abstract": true
         },
         {
           "en": "near",
           "ja": "〜の ちかくで",
-          "emoji": "📍"
+          "emoji": "📍",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we asked, Where were you at three o'clock? Today, we'll talk to a witness（もくげきしゃ）. A witness saw something happen. We can ask, Do you know who took it? Say it with me. Do you know who took it? Wonderful! Look carefully. We don't say, Do you know who did take it. We say, Do you know who took it. You can also ask, Do you know where Cora is? If you don't know the answer, say, Sorry, I don't know. Let's read Pip's words in our notebook. \"Pip the bluebird: At three o'clock, I was singing by the waterfall. Then I saw a black bird. It flew fast toward the lake. It had something shiny in its beak. Maybe it was a stone, but I'm not sure.\" What color was the bird? Black. Where did it fly? Toward the lake. What did it have in its beak? Something shiny. Now, phonics. Doorway. Door and way. Staircase. Stair and case. Bookshelf. Book and shelf. Notebook. Note and book. Let's ask our witness!",
@@ -7149,17 +7190,20 @@
         {
           "en": "wet",
           "ja": "ぬれた",
-          "emoji": "💧"
+          "emoji": "💧",
+          "abstract": true
         },
         {
           "en": "toe",
           "ja": "あしの ゆび",
-          "emoji": "🦶"
+          "emoji": "🦶",
+          "abstract": true
         },
         {
           "en": "board",
           "ja": "ボード・いた",
-          "emoji": "📋"
+          "emoji": "📋",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we asked, Do you know who took it? Today, let's put all our clues on a clue board. Say it with me. Clue 1: wet footprints. Clue 2: a blue feather. Good job! Let's read our clue board together. \"Clue 1: wet footprints. They are small, and they have three toes. They go from the glass box to the lake. Clue 2: a blue feather. It was next to the empty box. Clue 3: Pip saw a black bird with something shiny.\" Now, let's think together. Three toes. Those are bird feet! Mr. Mole has big paws, so it can't be Mr. Mole. The feather is blue, so it might be Pip. But wait. Pip saw a black bird. Hmm. That's strange. A good detective doesn't decide too fast. Look at every clue again, and say, It might be, or, It can't be, with a reason. Now, phonics review. Footprint. Foot and print. Flashlight. Flash and light. Darkness. Dark and ness. Creative. Create, drop the e, add i, v, e. Let's check every clue, detectives!",
@@ -7649,7 +7693,8 @@
           "en": "riddle",
           "ja": "なぞなぞ",
           "emoji": "❓",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "leg",
@@ -7659,7 +7704,8 @@
         {
           "en": "answer",
           "ja": "こたえ",
-          "emoji": "💡"
+          "emoji": "💡",
+          "abstract": true
         },
         {
           "en": "stone",
@@ -8159,22 +8205,26 @@
           "en": "hint",
           "ja": "ヒント",
           "emoji": "💡",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "behind",
           "ja": "うしろに",
-          "emoji": "🔙"
+          "emoji": "🔙",
+          "abstract": true
         },
         {
           "en": "step",
           "ja": "いっぽ・あしの はこび",
-          "emoji": "👣"
+          "emoji": "👣",
+          "abstract": true
         },
         {
           "en": "leave",
           "ja": "のこす",
-          "emoji": "📍"
+          "emoji": "📍",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we answered riddle one. It has four legs, but it can't walk. A table! Today, the second Riddle Door has a more difficult riddle. Let's read it. \"Riddle two: The more you take, the more you leave behind. You make me with your feet. You can see me in the snow, in the sand and in the mud. What am I?\" Say it with me. The more you take, the more you leave behind. Great! If you don't know the answer, you can say, Let me think. Or give me a hint, please. Here's a hint. Take one step. Now, look behind you. What did you leave? Take two more steps. You left more! So, what's the answer? Footsteps! Now, phonics. Similar words again. Begin and start. Finish and end. Quick and fast. Simple and easy. This riddle wasn't simple, but you were quick! Let's try the next riddle soon!",
@@ -8623,7 +8673,7 @@
           "en": "Make a tiny circle with your fingers.",
           "ja": "ゆびで とても ちいさな まるを つくって。",
           "action": "ゆびさきで ちいさな わを つくる",
-          "emoji": "👌"
+          "emoji": "🤏"
         },
         {
           "en": "Walk like a giant. Stomp, stomp!",
@@ -8665,12 +8715,14 @@
           "en": "huge",
           "ja": "とても おおきい",
           "emoji": "🪨",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "tiny",
           "ja": "とても ちいさい",
-          "emoji": "🐜"
+          "emoji": "🐜",
+          "abstract": true
         },
         {
           "en": "mushroom",
@@ -9142,7 +9194,7 @@
           "en": "Pass your riddle to a friend.",
           "ja": "なぞなぞを ともだちに わたして。",
           "action": "となりに かみを わたす まね",
-          "emoji": "🤝"
+          "emoji": "👉"
         }
       ],
       "phonics": {
@@ -9172,7 +9224,8 @@
           "en": "guess",
           "ja": "あてる・すいりする",
           "emoji": "🤔",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "monkey",
@@ -9182,12 +9235,14 @@
         {
           "en": "peel",
           "ja": "かわを むく",
-          "emoji": "🍌"
+          "emoji": "🍌",
+          "abstract": true
         },
         {
           "en": "fold",
           "ja": "おる",
-          "emoji": "📄"
+          "emoji": "📄",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, It's a huge rock with a tiny hole. There's a riddle contest in the cave soon, so today, we'll write our own riddles. Say it with me. It's yellow. Monkeys love it. What is it? A banana! Let's read Haru's riddle card. \"My riddle. Hint 1: I'm long and yellow. Hint 2: Monkeys love me. Hint 3: You peel me before you eat me. What am I?\" Here's how to write a good riddle. First, think of an answer. Then, write three hints. Start with a difficult hint, and finish with a simple hint. Don't say the answer in your hints! Try it now. Think of an animal or a food. Is it large or little? What color is it? Where can you find it? Now, phonics. Large and big. Little and small. Glad and happy. Correct and right. When your friend guesses the answer, say, That's correct! Let's write our riddles!",
@@ -9679,12 +9734,14 @@
           "en": "contest",
           "ja": "たいかい・コンテスト",
           "emoji": "🏆",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "round",
           "ja": "まるい",
-          "emoji": "⭕"
+          "emoji": "⭕",
+          "abstract": true
         },
         {
           "en": "audience",
@@ -9694,7 +9751,8 @@
         {
           "en": "prize",
           "ja": "しょうひん",
-          "emoji": "🎁"
+          "emoji": "🎁",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we wrote our own riddles. Today is the Cave Riddle Contest! Let's read the poster. \"The Cave Riddle Contest! Tonight at seven in the Mushroom Hall. Bring your best riddle. Read it loudly and clearly. The audience will guess the answer. The cleverest riddle wins a glowing stone. Everyone is welcome!\" Where is the contest? In the Mushroom Hall. What time does it start? At seven. What's the prize? A glowing stone. Say it with me. I'm round. I have a face, but no eyes. Great! The audience can ask, Are you a clock? Answer, Yes, I am, or, No, I'm not. If your riddle is too difficult, give a tiny hint. Listen kindly to every riddle, and clap for your friends. Now, phonics review. Huge. Big. Tiny. Small. Footstep. Foot and step. Kindness. Kind and ness. Read your riddles loudly and clearly. Let the contest begin!",
@@ -10192,22 +10250,26 @@
           "en": "bigger than",
           "ja": "〜より おおきい",
           "emoji": "📦",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "guess",
           "ja": "あてる",
-          "emoji": "🤔"
+          "emoji": "🤔",
+          "abstract": true
         },
         {
           "en": "question",
           "ja": "しつもん",
-          "emoji": "❓"
+          "emoji": "❓",
+          "abstract": true
         },
         {
           "en": "wings",
           "ja": "はね",
-          "emoji": "🪽"
+          "emoji": "🪶",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we made our own riddles and had a riddle contest. Today, we'll play a guessing game called Twenty Questions. One person thinks of an animal or a thing. The others ask yes or no questions. Listen. Is it bigger than a box? No, it isn't. It's smaller than a box. Can it fly? Yes, it can. Say it with me. Is it bigger than a box? Great! Good detectives ask big questions first, and then small questions. Let's read the rules on a stone in the cave. \"Twenty Questions. Think of an animal or a thing. Your friends can ask twenty questions. You can only answer yes or no. Ask about size, color and what it can do. If your friends guess the answer, they get a shiny stone!\" How many questions can you ask? Twenty. How can you answer? Only yes or no. Now, phonics. Listen to the end of each question. Is it bigger than a box? It goes up. What is it? It goes down. Can it fly? Up. Where does it live? Down. Yes or no questions go up. Questions with what or where go down. Let's play Twenty Questions!",
@@ -10363,7 +10425,7 @@
               "items": [
                 "wings"
               ],
-              "emoji": "🪽"
+              "emoji": "🪶"
             },
             "pauseMs": 2000
           },
@@ -10687,7 +10749,8 @@
           "en": "thief",
           "ja": "どろぼう",
           "emoji": "🦹",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "shadow",
@@ -10697,12 +10760,14 @@
         {
           "en": "suspect",
           "ja": "ようぎしゃ（あやしい ひと）",
-          "emoji": "🕵️"
+          "emoji": "🕵️",
+          "abstract": true
         },
         {
           "en": "shiny",
           "ja": "ぴかぴかの",
-          "emoji": "✨"
+          "emoji": "✨",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we played Twenty Questions. Is it bigger than a box? No, it isn't. Today, we'll use yes or no questions to find the thief. Remember, the crown was in the glass box yesterday. Now it's gone. When we ask about the past, we say, Was the thief tall? No, it wasn't. It was small. Did it have wings? Yes, it did. Say it with me. Was the thief tall? Wonderful! Every answer helps us. A small thief with wings. Now our list of suspects is shorter. Let's read a note from Luma, the glowworm keeper of the cave. \"Yesterday afternoon, I heard a sound near the crown. I saw a small shadow on the wall. It moved very fast. Then I heard flap, flap, flap. I was too sleepy to look carefully. Please help me find my crown!\" What did Luma see? A small shadow. What did she hear? Flap, flap, flap. Now, phonics. Was the thief tall? Up. Who took the crown? Down. Did you see anything? Up. What color was it? Down. Let's ask more questions, detectives!",
@@ -11152,7 +11217,7 @@
           "en": "Shake your head. No, no, no!",
           "ja": "くびを よこに ふって。ちがう、ちがう！",
           "action": "くびを よこに ふる",
-          "emoji": "🙅"
+          "emoji": "↔️"
         },
         {
           "en": "Stand next to your friend.",
@@ -11200,12 +11265,14 @@
           "en": "can't be",
           "ja": "〜の はずが ない",
           "emoji": "🚫",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "together",
           "ja": "いっしょに",
-          "emoji": "🤝"
+          "emoji": "🤝",
+          "abstract": true
         },
         {
           "en": "feather",
@@ -11215,7 +11282,8 @@
         {
           "en": "waterfall",
           "ja": "たき",
-          "emoji": "🏞️"
+          "emoji": "🏞️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we asked yes or no questions. Was the thief tall? No, it wasn't. Today, someone thinks Haru took the crown! When you know it's not true, you can say, It can't be Haru. Then, give a reason. He was with me. Say it with me. It can't be Haru. He was with me. Excellent! A good detective listens to other ideas, too. Ask kindly, Why do you think so? Are you sure? Then explain your reason. Let's read a page from Riko's notebook. \"Three o'clock: Haru and I were at the waterfall. We took a photo of a rainbow. Pip was singing nearby. Three thirty: we walked back to the big hall with Kiko. Six o'clock: Luma told us the crown was gone.\" Where was Haru at three o'clock? At the waterfall with Riko. So, can it be Haru? No! It can't be Haru. Now, phonics. Where were you? Down. Were you with Haru? Up. Why do you think so? Down. Are you sure? Up. Let's give good reasons!",
@@ -11669,7 +11737,7 @@
           "en": "Snap your fingers. I know the answer!",
           "ja": "ゆびを ならして。こたえが わかった！",
           "action": "ゆびを ならす",
-          "emoji": "🫰"
+          "emoji": "💡"
         },
         {
           "en": "Hold your lamp up high.",
@@ -11681,7 +11749,7 @@
           "en": "Peek into the nest.",
           "ja": "すの なかを のぞいて。",
           "action": "せのびして のぞきこむ",
-          "emoji": "🪺"
+          "emoji": "👀"
         },
         {
           "en": "Give the crown back gently.",
@@ -11716,23 +11784,27 @@
         {
           "en": "crow",
           "ja": "カラス",
-          "emoji": "🐦‍⬛",
-          "core": true
+          "emoji": "🐦",
+          "core": true,
+          "abstract": true
         },
         {
           "en": "nest",
           "ja": "す",
-          "emoji": "🪺"
+          "emoji": "🐣",
+          "abstract": true
         },
         {
           "en": "clue",
           "ja": "てがかり",
-          "emoji": "🔎"
+          "emoji": "🔎",
+          "abstract": true
         },
         {
           "en": "say sorry",
           "ja": "あやまる",
-          "emoji": "🙇"
+          "emoji": "🙇",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, Riko said, It can't be Haru. He was with me. Today, we'll solve the mystery! When you know the answer, say it clearly, and give a reason. The thief was the crow! It loves shiny things. Say it with me. The thief was the crow! Great! Your friends may ask, How did you know? Then, connect the clues. Let's read Kiko's detective notebook. \"Clue 1: wet footprints with three toes. A bird walked by the lake. Clue 2: a blue feather. But crow feathers look blue in the lamp light. Clue 3: crows love shiny things. Answer: Cora the crow took the crown!\" How many clues did Kiko find? Three. Why did the feather look blue? Because of the lamp light. In the end, Cora gave the crown back and said sorry. She only wanted to watch it shine. Now, phonics. Do you know who took it? Up. How did you know? Down. Does it like shiny things? Up. When did it happen? Down. Let's explain our answers!",
@@ -11835,7 +11907,7 @@
               "items": [
                 "crow"
               ],
-              "emoji": "🐦‍⬛"
+              "emoji": "🐦"
             },
             "pauseMs": 2000
           },
@@ -11851,7 +11923,7 @@
               "items": [
                 "nest"
               ],
-              "emoji": "🪺"
+              "emoji": "🐣"
             },
             "pauseMs": 2000
           },
@@ -11901,7 +11973,7 @@
                 "Cora the crow? How did you know?",
                 "The wet footprints had three toes. And crow feathers look blue in the lamp light."
               ],
-              "emoji": "🐦‍⬛"
+              "emoji": "🐦"
             }
           },
           {
@@ -11917,7 +11989,7 @@
                 "And the crow loves shiny things! Look, the crown is in Cora's nest.",
                 "I'll be Cora. I'm sorry. I only wanted to watch it shine."
               ],
-              "emoji": "🪺"
+              "emoji": "🐣"
             }
           },
           {
@@ -12177,13 +12249,13 @@
           "en": "Hold up one finger. First!",
           "ja": "ゆびを 1本 たてて。まず！",
           "action": "ひとさしゆびを たてる",
-          "emoji": "☝️"
+          "emoji": "1️⃣"
         },
         {
           "en": "Hold up two fingers. Then!",
           "ja": "ゆびを 2本 たてて。つぎに！",
           "action": "ゆびを 2本 たてる",
-          "emoji": "✌️"
+          "emoji": "2️⃣"
         },
         {
           "en": "Point to the clue board.",
@@ -12225,22 +12297,26 @@
           "en": "mystery",
           "ja": "なぞ・ミステリー",
           "emoji": "🕵️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "solve",
           "ja": "とく・かいけつする",
-          "emoji": "💡"
+          "emoji": "💡",
+          "abstract": true
         },
         {
           "en": "explain",
           "ja": "せつめいする",
-          "emoji": "🗣️"
+          "emoji": "🗣️",
+          "abstract": true
         },
         {
           "en": "first",
           "ja": "まず・さいしょに",
-          "emoji": "1️⃣"
+          "emoji": "1️⃣",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, Kiko said, The thief was the crow! It loves shiny things. Today, you are the detectives. Let's explain the whole mystery in order. Use these words. First, then, and so. First, we found wet footprints. Then, we found a blue feather. So, the thief was the crow. Say it with me. First, we found wet footprints. Wonderful! You can also say why other suspects were not the thief. It can't be Haru. He was with Riko. Let's read the report on the clue board. \"The Case of the Missing Crown. First, we found wet footprints with three toes. Then, we found a blue feather near the glass box. Haru and Pip were not the thief. They were with friends. So, the thief was Cora the crow. She gave the crown back.\" What did they find first? Wet footprints. Who gave the crown back? Cora. Now, phonics review. Is it bigger than a box? Up. Where were you? Down. Do you know who took it? Up. Detective. Detect, detective. Now, give your mystery report, detectives!",
@@ -12419,7 +12495,7 @@
                 "Pip has blue feathers, but it can't be Pip. He was singing by the waterfall.",
                 "So, the thief was the crow."
               ],
-              "emoji": "🐦‍⬛"
+              "emoji": "🐦"
             }
           },
           {
@@ -12695,7 +12771,7 @@
           "en": "Wipe the crumbs off your nose.",
           "ja": "はなの くずを ふいて。",
           "action": "はなを てで はらう",
-          "emoji": "🤧"
+          "emoji": "👃"
         }
       ],
       "phonics": {
@@ -12728,7 +12804,8 @@
           "en": "crumbs",
           "ja": "（パンや クッキーの）くず",
           "emoji": "🍪",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "plate",
@@ -13240,22 +13317,26 @@
           "en": "strange",
           "ja": "へんな・ふしぎな",
           "emoji": "🤨",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "upside down",
           "ja": "さかさまに",
-          "emoji": "🙃"
+          "emoji": "🙃",
+          "abstract": true
         },
         {
           "en": "corner",
           "ja": "すみ",
-          "emoji": "📐"
+          "emoji": "📐",
+          "abstract": true
         },
         {
           "en": "hands (of a clock)",
           "ja": "（とけいの）はり",
-          "emoji": "🕰️"
+          "emoji": "🕰️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we read a mini mystery. Who ate the cookies? It must be the dog. Today, we are picture detectives. Luma has a big painting on the cave wall. Some things in it are strange. When you find one, say, In this picture, something is strange. Then, say where it is and what is wrong. The clock has no hands. In the top right corner, there's a fish in the tree! Say it with me. In this picture, something is strange. Very good! Let's read Luma's sign next to the painting. \"Welcome, picture detectives! This is my garden party. Look very closely. There are five strange things in this picture. Find them all, and describe them in English. Use corners and words like next to and under. Good luck!\" How many strange things are there? Five. Where is the painting? On the cave wall. Now, phonics review. Sadness. Descriptive. Keyhole. Strange. Is something strange? Up. Now, let's find all five strange things, picture detectives!",
@@ -13750,8 +13831,9 @@
         {
           "en": "disappear",
           "ja": "きえる",
-          "emoji": "🫥",
-          "core": true
+          "emoji": "💨",
+          "core": true,
+          "abstract": true
         },
         {
           "en": "museum",
@@ -13766,7 +13848,8 @@
         {
           "en": "storeroom",
           "ja": "そうこ",
-          "emoji": "🚪"
+          "emoji": "🚪",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we were picture detectives. In this picture, something is strange. Today, you'll write your own mystery story. A good mystery has three parts. The beginning. Something disappears. One night, the museum's painting disappeared. The clues. The next morning, a guard found a clue. And the answer. In the end, the painting was in the storeroom. Say it with me. One night, the museum's painting disappeared. Wonderful! Let's read my example story. \"One night, the museum's famous painting of a cat disappeared. Nobody heard anything. The next morning, a guard found a clue. There was a tiny trail of white paint on the floor. It went to the storeroom door. In the end, the painting was in the storeroom. A painter was fixing the cat's whiskers!\" What disappeared? The painting of a cat. Where was the clue? On the floor. Now, phonics review. Happiness. Imaginative. Nobody. Begin. Where did it go? Down. Now, begin your story. Be imaginative!",
@@ -13869,7 +13952,7 @@
               "items": [
                 "disappear"
               ],
-              "emoji": "🫥"
+              "emoji": "💨"
             },
             "pauseMs": 2000
           },
@@ -14263,22 +14346,26 @@
           "en": "tunnel",
           "ja": "トンネル",
           "emoji": "🕳️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "echo",
           "ja": "こだま・ひびき",
-          "emoji": "🔊"
+          "emoji": "🔊",
+          "abstract": true
         },
         {
           "en": "invitation",
           "ja": "しょうたいじょう",
-          "emoji": "💌"
+          "emoji": "💌",
+          "abstract": true
         },
         {
           "en": "goodbye",
           "ja": "さようなら",
-          "emoji": "👋"
+          "emoji": "👋",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we wrote our own mystery stories. One night, the museum's painting disappeared. Today, we'll take one last walk through the Cave of Riddles. Let's use everything we learned. To describe places, say, There's a light at the end of the tunnel. To guess, say, It might be a bat. It must be the wind. It can't be a ghost! Say it with me. There's a light at the end of the tunnel. Great! At the end of our walk, Luma gave us a letter. Let's read it. \"Dear detectives, thank you for finding my crown. Your kindness and your clever questions helped everyone in the cave. Cora and I are good friends again. Please take this invitation. Follow the echoes. They will take you to the Theater of Echoes. Love, Luma.\" What did Luma give us? An invitation. Where will the echoes take us? To the Theater of Echoes. Now, phonics review. Kindness. Detective. Flashlight. Huge. Was it the crow? Up. Let's say goodbye to the cave!",
@@ -14723,7 +14810,7 @@
           "en": "Look! Stop! Come here! Go!",
           "ja": "みて！ とまって！ こっちへ きて！ いって！",
           "action": "スピード TPR：ことばに あわせて すばやく うごく",
-          "emoji": "⚡"
+          "emoji": "👀"
         },
         {
           "en": "Tip your detective hat.",
@@ -14777,12 +14864,14 @@
           "en": "case",
           "ja": "じけん",
           "emoji": "🗂️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "show",
           "ja": "ショー",
-          "emoji": "🎪"
+          "emoji": "🎪",
+          "abstract": true
         },
         {
           "en": "audience",

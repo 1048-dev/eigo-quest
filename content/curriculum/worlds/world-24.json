@@ -38,7 +38,7 @@
           "en": "Climb the stairs to the roof.",
           "ja": "かいだんを のぼって おくじょうへ。",
           "action": "その場で かいだんを のぼる まね",
-          "emoji": "🏃"
+          "emoji": "⬆️"
         },
         {
           "en": "Show your ticket.",
@@ -96,12 +96,14 @@
         {
           "en": "roof",
           "ja": "おくじょう・やね",
-          "emoji": "🏠"
+          "emoji": "🏠",
+          "abstract": true
         },
         {
           "en": "conductor",
           "ja": "しゃしょう",
-          "emoji": "🎩"
+          "emoji": "🎩",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Welcome to World 24, the Cloudtop Railway! Do you remember the silver ticket from the Sleeping Seed? Today, we climb the stairs to the roof of the lab. Look! There's a little station on the roof, and a long white train. This train runs above the clouds! Say it with me. This train runs above the clouds! Wonderful! Runs means goes. Most trains run on tracks, but this train runs on clouds. Let's read the sign on the platform. \"Welcome to Rooftop Station! The Cloud Train runs above the clouds from here to Cloud Junction. The train leaves every morning at nine. Please show your ticket to the conductor. Stand behind the yellow line. Enjoy your trip!\" What time does the train leave? At nine. Where do you stand? Behind the yellow line. Good. Listen! The conductor is calling. All aboard! The train is leaving. Now, phonics. In this world, we'll say place names the English way. Canada. America. Italy. Mexico. In English, one part is strong. CAN-a-da. a-MER-i-ca. IT-a-ly. MEX-i-co. Now, let's find our seats!",
@@ -550,13 +552,13 @@
           "en": "Stand in line.",
           "ja": "れつに ならんで。",
           "action": "まえの ひとの うしろに ならぶ",
-          "emoji": "🚶"
+          "emoji": "🧍"
         },
         {
           "en": "Count your coins.",
           "ja": "コインを かぞえて。",
           "action": "ゆびで 1まいずつ かぞえる まね",
-          "emoji": "💰"
+          "emoji": "🪙"
         },
         {
           "en": "Hold out your hand.",
@@ -608,12 +610,14 @@
         {
           "en": "price",
           "ja": "ねだん",
-          "emoji": "💰"
+          "emoji": "💰",
+          "abstract": true
         },
         {
           "en": "half",
           "ja": "はんぶん",
-          "emoji": "🌗"
+          "emoji": "🌗",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! We're at Cloud Junction. It's a very big station with lots of trains. Our silver tickets were only for the first ride, so now we need new tickets to the last stop, Star Station. Let's go to the ticket office. What do we say? A ticket to Star Station, please. Say it with me. A ticket to Star Station, please. Great! Then ask, How much is it? Let's read the price board next to the window. \"Cloudtop Railway Prices. Cloud Junction to Rainbow Falls: 4 coins. To Mist Mountain: 6 coins. To Moon Lake: 7 coins. To Star Station: 8 coins. Children under twelve pay half price.\" How much is a ticket to Star Station? Eight coins. But children pay half. Half of eight is four. So you pay four coins! When the clerk gives you the ticket, they say, Here you are. Have a nice trip! Now, phonics. Osaka. Hokkaido. Korea. Okinawa. In Japanese, we say these names flat. In English, one part is strong. o-SA-ka. hok-KAI-do. ko-RE-a. o-ki-NA-wa. Let's buy our tickets!",
@@ -1064,13 +1068,13 @@
           "en": "Go there and come back.",
           "ja": "いって もどって きて。",
           "action": "3ぽ すすんで 3ぽ もどる",
-          "emoji": "🔄"
+          "emoji": "↩️"
         },
         {
           "en": "Turn around.",
           "ja": "くるっと まわって。",
           "action": "その場で 1かい まわる",
-          "emoji": "↩️"
+          "emoji": "🔄"
         },
         {
           "en": "Wave goodbye, then wave hello.",
@@ -1106,22 +1110,26 @@
           "en": "round trip",
           "ja": "おうふく",
           "emoji": "🔄",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "one way",
           "ja": "かたみち",
-          "emoji": "➡️"
+          "emoji": "➡️",
+          "abstract": true
         },
         {
           "en": "come back",
           "ja": "もどって くる",
-          "emoji": "↩️"
+          "emoji": "↩️",
+          "abstract": true
         },
         {
           "en": "adult",
           "ja": "おとな",
-          "emoji": "🧑"
+          "emoji": "🧑",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! At the ticket office, the clerk often asks a question. One way or round trip? What does that mean? One way means you go there, and you don't come back. Round trip (おうふく) means you go there and come back. If you want to come back, say, Round trip, please. Let's practice. One way or round trip? Round trip, please. Say it with me. One way or round trip? Round trip, please. Excellent! Here is a ticket. Let's read it together. \"Cloudtop Railway. From: Cloud Junction. To: Moon Lake. Round trip. Adults: 1. Children: 4. You can use this ticket for seven days. Please keep it until the end of your trip.\" Is it one way or round trip? Round trip. How many children? Four. Good reading! But our trip ends at Star Station, so we need one-way tickets. Now, phonics. Africa. Australia. Nagasaki. India. AF-ri-ca. aus-TRA-li-a. na-ga-SA-ki. IN-di-a. Can you hear the strong part? Let's choose our tickets!",
@@ -1616,22 +1624,26 @@
           "en": "platform",
           "ja": "ホーム・〜ばんせん",
           "emoji": "🚉",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "board",
           "ja": "あんないばん",
-          "emoji": "📋"
+          "emoji": "📋",
+          "abstract": true
         },
         {
           "en": "leave",
           "ja": "しゅっぱつする",
-          "emoji": "🚆"
+          "emoji": "🚆",
+          "abstract": true
         },
         {
           "en": "right",
           "ja": "ただしい・あって いる",
-          "emoji": "✅"
+          "emoji": "✅",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Cloud Junction has twelve platforms. Which one is ours? When you don't know, look at the departure board, or ask. Which platform does the train leave from? Say it with me. Which platform does the train leave from? Great! The answer is, It leaves from platform 3. Let's read the departure board. \"Departures. 10:15 Cloud Express to Star Station, platform 3. 10:30 Rainbow Line to Rainbow Falls, platform 5. 10:45 Mist Line to Mist Mountain, platform 1. Please check this board before you go to the platform.\" Which platform does the Cloud Express leave from? Platform 3. What time does the Rainbow Line leave? At 10:30. Good job! If you're not sure, ask the station staff. Excuse me. Is this the right platform for Star Station? Now, phonics. Singapore. Antarctica. Argentina. Portugal. SIN-ga-pore. ant-ARC-ti-ca. ar-gen-TI-na. POR-tu-gal. Clap on the strong part. Remember, the board can change, so check it again before the train comes. And platform 3 is up the stairs, so walk. Don't run! Let's find the right platform!",
@@ -2078,13 +2090,13 @@
           "en": "Point to the clock.",
           "ja": "とけいを ゆびさして。",
           "action": "かべの とけいを ゆびさす",
-          "emoji": "🕙"
+          "emoji": "🕰️"
         },
         {
           "en": "Show three fingers. Platform 3!",
           "ja": "ゆびを 3ぼん。3ばんせん！",
           "action": "ゆびを 3ぼん たてる",
-          "emoji": "✋"
+          "emoji": "3️⃣"
         },
         {
           "en": "Bow like station staff.",
@@ -2129,22 +2141,25 @@
           "en": "next",
           "ja": "つぎの",
           "emoji": "⏭️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "announcement",
           "ja": "アナウンス・おしらせ",
-          "emoji": "📢"
+          "emoji": "📢",
+          "abstract": true
         },
         {
           "en": "clock",
           "ja": "とけい",
-          "emoji": "🕙"
+          "emoji": "🕰️"
         },
         {
           "en": "help",
           "ja": "たすける・てつだう",
-          "emoji": "🤝"
+          "emoji": "🤝",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Today, you are the station staff at Cloud Junction! Station staff help travelers. First, say hello. Welcome to Cloud Junction! How can I help you? Then, answer questions about trains. The next train leaves at 10:15 from platform 3. Say it with me. The next train leaves at 10:15 from platform 3. Perfect! Station staff also make announcements. Let's read this morning's announcement. \"Good morning, everyone. The next train to Star Station leaves at 10:15 from platform 3. The train to Rainbow Falls leaves at 10:30 from platform 5. Please don't run on the platform. Thank you for riding the Cloudtop Railway.\" Read it again in a clear, slow voice, like real staff. Great! Remember the words for tickets, too. A ticket to Star Station, please. One way or round trip? Which platform? Now, phonics review. Canada. Okinawa. Australia. Argentina. Hokkaido. CAN-a-da. o-ki-NA-wa. aus-TRA-li-a. ar-gen-TI-na. hok-KAI-do. Good station staff speak clearly and kindly. Look at the traveler, smile and use a polite voice. Let's open our station!",
@@ -2594,7 +2609,7 @@
           "en": "Look out the window.",
           "ja": "まどの そとを みて。",
           "action": "よこを むいて のぞく",
-          "emoji": "👀"
+          "emoji": "🪟"
         },
         {
           "en": "Point to the rainbow.",
@@ -2612,7 +2627,7 @@
           "en": "Say, \"No, I haven't.\" and shake your head.",
           "ja": "くびを ふって「No, I haven't.」。",
           "action": "くびを よこに ふる",
-          "emoji": "🙅"
+          "emoji": "↔️"
         }
       ],
       "phonics": {
@@ -2638,7 +2653,8 @@
           "en": "ever",
           "ja": "いままでに",
           "emoji": "⏳",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "rainbow",
@@ -2648,12 +2664,14 @@
         {
           "en": "magazine",
           "ja": "ざっし",
-          "emoji": "📖"
+          "emoji": "📖",
+          "abstract": true
         },
         {
           "en": "luck",
           "ja": "うん",
-          "emoji": "🍀"
+          "emoji": "🍀",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! We're on the Cloud Express now. Today, we'll learn how to ask about experiences. An experience is something you did in your life. Have you ever seen a rainbow? Have you ever seen a shooting star? Have you ever means, at any time in your life. Today's question is, Have you ever seen a rainbow train? Say it with me. Have you ever seen a rainbow train? Wonderful! The answer is, Yes, I have. Or no, I haven't. Look, there's a magazine in the seat pocket. Let's read it. \"The Rainbow Train runs only once a month. It has seven cars, and each car is a different color. Many people want to see it, but only a few people have seen it. Some people say it brings good luck.\" How often does it run? Once a month. How many cars does it have? Seven. After you say Yes, I have, tell us more. Yes, I have. I saw it ten years ago. Now, phonics. Seen. Been. Done. Gone. See, saw, seen. Be, was, been. Do, did, done. Go, went, gone. After have, use seen. Keep your eyes on the window!",
@@ -3111,7 +3129,7 @@
           "en": "Walk carefully on the ice.",
           "ja": "こおりの うえを そっと あるいて。",
           "action": "つるつる すべらない ように あるく",
-          "emoji": "❄️"
+          "emoji": "🧊"
         },
         {
           "en": "Eat hot ramen. Slurp!",
@@ -3141,17 +3159,20 @@
           "en": "been to",
           "ja": "〜に いった ことが ある",
           "emoji": "🗾",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "last winter",
           "ja": "この まえの ふゆ",
-          "emoji": "❄️"
+          "emoji": "❄️",
+          "abstract": true
         },
         {
           "en": "trip",
           "ja": "りょこう",
-          "emoji": "🧳"
+          "emoji": "🧳",
+          "abstract": true
         },
         {
           "en": "snowman",
@@ -3644,12 +3665,14 @@
           "en": "never",
           "ja": "いちども 〜ない",
           "emoji": "🚫",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "try",
           "ja": "ためす・たべて みる",
-          "emoji": "🍴"
+          "emoji": "🍴",
+          "abstract": true
         },
         {
           "en": "snack",
@@ -3659,7 +3682,8 @@
         {
           "en": "spicy",
           "ja": "からい",
-          "emoji": "🌶️"
+          "emoji": "🌶️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Listen. Snacks! Drinks! Here comes the snack cart. On a train, you can buy food from a cart. But what are these? I've never eaten them! When you have no experience, say, I've never. Say it with me. I've never eaten it. Is it good? Wonderful! Never means not even one time. Let's read the menu on the cart. \"Cloud Cart Snacks. Cloud bun: soft and sweet, like a real cloud. 2 coins. Thunder chips: spicy and crunchy! 1 coin. Moon milk: warm milk with honey. 2 coins. Rainbow jelly: seven flavors in one cup. 3 coins.\" Which snack is spicy? Thunder chips. Which snack is like a cloud? The cloud bun. Have you ever tried thunder chips? You can answer, No, never. Or no, I've never tried them. Here, try means eat something new. Now, phonics. Written. Ridden. Forgotten. Hidden. Write, wrote, written. Ride, rode, ridden. The middle sound is short, so we double the letter. Let's try something new!",
@@ -4109,13 +4133,13 @@
           "en": "Clap twice.",
           "ja": "2かい てを たたいて。",
           "action": "2かい たたく",
-          "emoji": "👏"
+          "emoji": "2️⃣"
         },
         {
           "en": "Jump three times.",
           "ja": "3かい ジャンプして。",
           "action": "3かい とぶ",
-          "emoji": "⬆️"
+          "emoji": "3️⃣"
         },
         {
           "en": "Fly like a bird.",
@@ -4147,17 +4171,20 @@
           "en": "twice",
           "ja": "2かい",
           "emoji": "✌️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "once",
           "ja": "1かい",
-          "emoji": "☝️"
+          "emoji": "☝️",
+          "abstract": true
         },
         {
           "en": "times",
           "ja": "〜かい",
-          "emoji": "🔁"
+          "emoji": "🔁",
+          "abstract": true
         },
         {
           "en": "bridge",
@@ -4609,7 +4636,7 @@
           "en": "Gallop like a horse.",
           "ja": "うまの ように はねて。",
           "action": "パカパカ スキップ",
-          "emoji": "🐴"
+          "emoji": "🐎"
         },
         {
           "en": "Swim in the sea.",
@@ -4658,7 +4685,8 @@
           "en": "experience",
           "ja": "けいけん",
           "emoji": "🌟",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "horse",
@@ -4668,12 +4696,14 @@
         {
           "en": "bingo",
           "ja": "ビンゴ",
-          "emoji": "🎯"
+          "emoji": "🔊",
+          "abstract": true
         },
         {
           "en": "row",
           "ja": "（よこ・たての）れつ",
-          "emoji": "➖"
+          "emoji": "➖",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! This is our 700th lesson! Congratulations! You've come so far. Let's celebrate with Experience Bingo! Here's your bingo card. Ask your friends the questions. If your friend says, Yes, I have, write their name in the box. Let's read the card. \"Experience Bingo. Ask your friends! Have you ever ridden a horse? Have you ever eaten curry for breakfast? Have you ever seen a shooting star? Have you ever swum in the sea? Have you ever flown in a plane?\" Let's practice the first question. Have you ever ridden a horse? Say it with me. Have you ever ridden a horse? Great! When you say Yes, I have, add one more thing. Yes, I have. I rode one at a farm. When? Where? How was it? If you get five in a row, shout, Bingo! I got five in a row! Now, phonics review. Seen. Gone. Eaten. Written. Flown. See, saw, seen. Go, went, gone. Eat, ate, eaten. Write, wrote, written. Fly, flew, flown. Ready? Let's play!",
@@ -5138,7 +5168,7 @@
           "en": "Walk to the information desk.",
           "ja": "あんないじょまで あるいて。",
           "action": "まっすぐ あるく",
-          "emoji": "ℹ️"
+          "emoji": "🚶"
         },
         {
           "en": "Raise your hand and say, \"Excuse me.\"",
@@ -5168,22 +5198,26 @@
           "en": "lost",
           "ja": "まいごの・みちに まよった",
           "emoji": "😵",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "information desk",
           "ja": "あんないじょ",
-          "emoji": "ℹ️"
+          "emoji": "ℹ️",
+          "abstract": true
         },
         {
           "en": "staff",
           "ja": "えきいん・かかりの ひと",
-          "emoji": "🧢"
+          "emoji": "🧢",
+          "abstract": true
         },
         {
           "en": "calm",
           "ja": "おちついた",
-          "emoji": "😌"
+          "emoji": "😌",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Today, we're at Sky Harbor. It's the biggest station on the Cloudtop Railway. There are twenty platforms and lots of people. Oh no! Where's Birimo? He was lost for a few minutes! But he did the right thing. He went to the information desk and said, Excuse me. I'm lost. Could you help me? Say it with me. Excuse me. I'm lost. Could you help me? Very good! Look, there's a poster on the wall. Let's read it. \"Lost at the station? Don't worry! 1. Stay calm. 2. Look for station staff in blue uniforms. 3. Go to the information desk. 4. Don't go anywhere with strangers. 5. Tell the staff your group's meeting place.\" Who can help you? Station staff in blue uniforms. Should you go anywhere with strangers? No! The staff will ask, Where do you want to go? You can answer, I want to go to the Rainbow Line. Now, phonics. I've. You've. We've. They've. I have becomes I've. We have becomes we've. Bite your lip softly for the v. Stay calm, and ask for help!",
@@ -5674,17 +5708,20 @@
           "en": "miss",
           "ja": "のりおくれる",
           "emoji": "😫",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "next",
           "ja": "つぎの",
-          "emoji": "⏭️"
+          "emoji": "⏭️",
+          "abstract": true
         },
         {
           "en": "schedule",
           "ja": "じこくひょう",
-          "emoji": "🗓️"
+          "emoji": "🗓️",
+          "abstract": true
         },
         {
           "en": "bench",
@@ -6178,22 +6215,26 @@
           "en": "leave",
           "ja": "おいて くる・わすれる（すぎた かたちは left）",
           "emoji": "👜",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "lost and found",
           "ja": "わすれもの センター",
-          "emoji": "📦"
+          "emoji": "📦",
+          "abstract": true
         },
         {
           "en": "car",
           "ja": "（れっしゃの）〜ごうしゃ",
-          "emoji": "🚃"
+          "emoji": "🚃",
+          "abstract": true
         },
         {
           "en": "form",
           "ja": "ようし",
-          "emoji": "📝"
+          "emoji": "📝",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! We arrived at Rainbow Falls. But Kiko looks worried. Her small blue bag is gone. She left it on the train! Say it with me. I left my bag on the train. Good. Left is the past of leave. Where can we go? The lost and found (わすれもの センター). People bring lost things there. Let's go to the lost and found. Look, the staff gave us a form. Let's read it. \"Lost and Found. What did you lose? Which train were you on? Which car did you sit in? What does it look like? Please wait here. We'll call the train.\" Which train were you on, Kiko? The 11:20 train to Rainbow Falls. Which car? Car 4. Good. Kiko answered every question. The staff will call the train. Has anyone found it yet? Not yet. Let's wait and hope. Now, phonics. She's. He's. It's. Who's. Usually, she's means she is. But in she's been, it means she has. Who's seen my bag? Who has seen my bag? Let's cross our fingers for Kiko!",
@@ -6644,7 +6685,7 @@
           "en": "Make a small circle with your hands.",
           "ja": "てで ちいさな まるを つくって。",
           "action": "りょうてで ちいさな わ",
-          "emoji": "👌"
+          "emoji": "⭕"
         },
         {
           "en": "Open the bag and look inside.",
@@ -6684,7 +6725,8 @@
           "en": "look like",
           "ja": "〜の ように みえる・〜な みためだ",
           "emoji": "👀",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "star",
@@ -6694,7 +6736,8 @@
         {
           "en": "inside",
           "ja": "なかに",
-          "emoji": "📦"
+          "emoji": "📦",
+          "abstract": true
         },
         {
           "en": "umbrella",
@@ -7156,7 +7199,7 @@
           "en": "Pat your friend's shoulder gently.",
           "ja": "ともだちの かたを やさしく たたいて。",
           "action": "やさしく かたを ぽんぽん",
-          "emoji": "🤝"
+          "emoji": "✋"
         },
         {
           "en": "Point to the station staff.",
@@ -7199,22 +7242,26 @@
           "en": "worried",
           "ja": "しんぱいな・こまった",
           "emoji": "😟",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "together",
           "ja": "いっしょに",
-          "emoji": "👫"
+          "emoji": "👫",
+          "abstract": true
         },
         {
           "en": "traveler",
           "ja": "りょこうしゃ",
-          "emoji": "🧳"
+          "emoji": "🧳",
+          "abstract": true
         },
         {
           "en": "kind",
           "ja": "やさしい・しんせつな",
-          "emoji": "💗"
+          "emoji": "💗",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! On this trip, people helped us many times. Today, it's our turn to help other people. Let's read the Station Helper Card. \"Station Helper Card. If someone looks worried: 1. Say, Are you OK? 2. Listen carefully. 3. Say, Don't worry. I'll help you. 4. Find the station staff or your grown-up. Never go anywhere alone with a stranger.\" First, we ask, Are you OK? You look worried. Then, we listen. Then, we say, Don't worry. I'll help you. Say it with me. Don't worry. I'll help you. Wonderful! You are kind helpers. But remember, children help by finding an adult. Let's ask the station staff together. Today, Birimo will be a traveler with a problem. Can you help him? Use the words from our trip. I'm lost. I missed the train. I left my bag on the train. It's a small blue bag. Now, phonics review. I've. Haven't. Who's. It's. Taken. Who's taken my ticket? Who has taken my ticket? Let's be station helpers!",
@@ -7710,7 +7757,8 @@
           "en": "view",
           "ja": "ながめ・けしき",
           "emoji": "🏞️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "mountain",
@@ -7720,12 +7768,13 @@
         {
           "en": "lake",
           "ja": "みずうみ",
-          "emoji": "🌊"
+          "emoji": "🏞️"
         },
         {
           "en": "valley",
           "ja": "たに",
-          "emoji": "🏔️"
+          "emoji": "🏔️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! The train is climbing up, up, up. Let's go to the observation car. It's the best car for looking outside. Wow! When something is really amazing, we say, What a view! Say it with me. What a view! I can see the mountains. Wonderful! You can use What a with other things, too. What a beautiful lake! What a big waterfall! What a long bridge! Here's a page from the train guidebook. Let's read it. \"The Observation Car. This car has glass walls and a glass roof. From here, you can see Mist Mountain, Moon Lake and the Cloud Sea. The best view is at the top of the Cloud Bridge. Don't forget your camera!\" What can you see from the observation car? Mist Mountain, Moon Lake and the Cloud Sea. Where is the best view? At the top of the Cloud Bridge. Now, phonics. Overlook. Overpass. Overflow. Overtake. Over means above or across. The station overlooks the valley. It's up high, and you can see everything below. What a view!",
@@ -8219,17 +8268,20 @@
         {
           "en": "hill",
           "ja": "おか",
-          "emoji": "🌄"
+          "emoji": "🌄",
+          "abstract": true
         },
         {
           "en": "waterfall",
           "ja": "たき",
-          "emoji": "💦"
+          "emoji": "💦",
+          "abstract": true
         },
         {
           "en": "on the left",
           "ja": "ひだりに",
-          "emoji": "⬅️"
+          "emoji": "⬅️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! The train is passing Rainbow Falls Valley. There's so much to see! Today, we'll describe the view, like a picture. First, say what you see. Look out the window! There's a castle. Say it with me. Look out the window! There's a castle. Great! Then, tell us where it is. On the left. On the right. On top of a hill. Next to the castle. Under the waterfall. In front of the castle. Riko bought a postcard of this view. Let's read the back of it. \"A postcard from Rainbow Falls. On the left, there's an old castle on top of a hill. On the right, there's a tall waterfall. Under the waterfall, there's a small rainbow. In front of the castle, sheep are eating grass.\" Where is the castle? On top of a hill. What's under the waterfall? A small rainbow. When you describe a picture, move your eyes from left to right. Now, phonics. Underwater. Underline. Undersea. Underpass. Under means below. Underline the place words on the postcard. Let's describe the view!",
@@ -8689,7 +8741,7 @@
           "en": "Stand up and offer your seat.",
           "ja": "たって せきを ゆずって。",
           "action": "たって てで「どうぞ」",
-          "emoji": "🙂"
+          "emoji": "⬆️"
         },
         {
           "en": "Talk quietly. Shh!",
@@ -8726,17 +8778,20 @@
         {
           "en": "taken",
           "ja": "（せきが）ふさがって いる",
-          "emoji": "🚫"
+          "emoji": "🚫",
+          "abstract": true
         },
         {
           "en": "crowded",
           "ja": "こんで いる",
-          "emoji": "👥"
+          "emoji": "👥",
+          "abstract": true
         },
         {
           "en": "rack",
           "ja": "たな",
-          "emoji": "🗄️"
+          "emoji": "🗄️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! At Mist Mountain, many people got on the train. Now the car is crowded. Where can we sit? There's an empty seat, but maybe it's somebody's seat. So, we ask politely. Excuse me. Is this seat taken? Say it with me. Excuse me. Is this seat taken? Very polite! Taken means somebody is using it. If it's free, you'll hear, No, it isn't. Please sit down. Look, there's a sign about train manners. Let's read it. \"Car 6 Manners. Please put big bags on the overhead rack. Please give your seat to older people and people with small children. Please talk quietly. Please don't put your feet on the seats.\" Where do big bags go? On the overhead rack. Who should we give our seats to? Older people and people with small children. If you need help with your bag, ask, Can I put my bag up there? Now, phonics. Overhead. Overcoat. Undershirt. Underground. Over means above. Under means below. Let's be polite on the train!",
@@ -9226,22 +9281,26 @@
           "en": "order",
           "ja": "ちゅうもんする",
           "emoji": "🍽️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "menu",
           "ja": "メニュー",
-          "emoji": "📖"
+          "emoji": "📖",
+          "abstract": true
         },
         {
           "en": "drink",
           "ja": "のみもの",
-          "emoji": "🥤"
+          "emoji": "🥤",
+          "abstract": true
         },
         {
           "en": "dining car",
           "ja": "しょくどうしゃ",
-          "emoji": "🚃"
+          "emoji": "🚃",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! It's lunchtime. Some trains have a dining car. It's like a restaurant on a train. Let's go and order lunch. To order, say, I'll have the sandwich set, please. Say it with me. I'll have the sandwich set, please. Delicious! The waiter will ask, Would you like something to drink? You can say, Orange juice, please. Let's read the menu first. \"Dining Car Menu. Sandwich set: two sandwiches, soup and fruit. 6 coins. Cloud curry: mild and creamy. 7 coins. Mountain noodles: hot noodles with vegetables. 6 coins. Drinks: orange juice, apple juice, milk or tea. 2 coins.\" What's in the sandwich set? Two sandwiches, soup and fruit. How much is the cloud curry? Seven coins. If you need something else, ask politely. Can I have some water, please? When the food comes, say, Thank you. It looks delicious! Now, phonics. Overeat. Oversleep. Overnight. Underpass. Over can mean too much. Overeat means eat too much. Don't overeat, Haru! Let's order lunch!",
@@ -9737,12 +9796,14 @@
           "en": "talk",
           "ja": "おしゃべり・はなす",
           "emoji": "💬",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "sea",
           "ja": "うみ",
-          "emoji": "🌊"
+          "emoji": "🌊",
+          "abstract": true
         },
         {
           "en": "fishing",
@@ -9752,7 +9813,8 @@
         {
           "en": "passenger",
           "ja": "じょうきゃく",
-          "emoji": "🧳"
+          "emoji": "🧳",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! On a long train ride, you can talk with other passengers. This is called small talk. Let's read some tips. \"Train Talk Tips. 1. Say hello and smile. 2. Ask an easy question: Where are you going? 3. Listen, and ask one more question: Have you ever been there? Why are you going there? 4. Say something nice at the end: That sounds fun! Have a nice trip!\" Let's practice the easy question. Where are you going? I'm going to the sea. Say it with me. Where are you going? I'm going to the sea. Great! The secret of good small talk is asking one more question. If someone says, I love fishing, ask, Have you ever caught a big fish? Then, say something nice at the end. That sounds fun! Have a nice trip! And remember, talk with new people only when your family or teacher is with you. Now, phonics review. Overlook. Overtake. Underwater. Overhead. Undersea. Over is above. Under is below. Let's have some train talk!",
@@ -10213,7 +10275,7 @@
           "en": "Show me two fingers. Two hours!",
           "ja": "ゆびを 2ほん。2じかん！",
           "action": "ゆびを 2ほん たてる",
-          "emoji": "✌️"
+          "emoji": "2️⃣"
         },
         {
           "en": "Look at your watch.",
@@ -10249,17 +10311,20 @@
           "en": "take",
           "ja": "（じかんが）かかる",
           "emoji": "⏱️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "hour",
           "ja": "1じかん",
-          "emoji": "🕐"
+          "emoji": "🕐",
+          "abstract": true
         },
         {
           "en": "minute",
           "ja": "〜ふん",
-          "emoji": "⏲️"
+          "emoji": "⏲️",
+          "abstract": true
         },
         {
           "en": "map",
@@ -10717,13 +10782,13 @@
           "en": "Pull up your blanket.",
           "ja": "もうふを かけて。",
           "action": "むねまで ひっぱりあげる",
-          "emoji": "🛏️"
+          "emoji": "🛌"
         },
         {
           "en": "Yawn and stretch.",
           "ja": "あくびを して のびを して。",
           "action": "おおきく のび",
-          "emoji": "😪"
+          "emoji": "🥱"
         },
         {
           "en": "Turn off the light. Click!",
@@ -10753,7 +10818,8 @@
           "en": "overnight",
           "ja": "ひとばん じゅう・よるの あいだの",
           "emoji": "🌙",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "bed",
@@ -10763,7 +10829,8 @@
         {
           "en": "top",
           "ja": "うえの・いちばん うえ",
-          "emoji": "⬆️"
+          "emoji": "⬆️",
+          "abstract": true
         },
         {
           "en": "morning",
@@ -11259,12 +11326,14 @@
           "en": "underground",
           "ja": "ちかの・ちかで",
           "emoji": "🚇",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "change",
           "ja": "のりかえる",
-          "emoji": "🔄"
+          "emoji": "🔄",
+          "abstract": true
         },
         {
           "en": "stop",
@@ -11724,13 +11793,13 @@
           "en": "Count on your fingers. One, two, three.",
           "ja": "ゆびで かぞえて。1、2、3。",
           "action": "ゆびを おりながら かぞえる",
-          "emoji": "🖐️"
+          "emoji": "🧮"
         },
         {
           "en": "Shake your head. Impossible!",
           "ja": "くびを ふって。むり！",
           "action": "くびを よこに ふる",
-          "emoji": "🙅"
+          "emoji": "↔️"
         },
         {
           "en": "Choose one. Point!",
@@ -11742,7 +11811,7 @@
           "en": "Shiver in the Ice Palace.",
           "ja": "こおりの きゅうでんで ぶるぶる。",
           "action": "からだを ふるわせる",
-          "emoji": "❄️"
+          "emoji": "🥶"
         }
       ],
       "phonics": {
@@ -11768,22 +11837,26 @@
           "en": "impossible",
           "ja": "むりな・ありえない",
           "emoji": "🤯",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "everything",
           "ja": "ぜんぶ",
-          "emoji": "🌐"
+          "emoji": "🌐",
+          "abstract": true
         },
         {
           "en": "choose",
           "ja": "えらぶ",
-          "emoji": "👆"
+          "emoji": "👆",
+          "abstract": true
         },
         {
           "en": "place",
           "ja": "ばしょ",
-          "emoji": "📍"
+          "emoji": "📍",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Crystal City is full of interesting places. Haru wants to go everywhere! But our train to Star Station leaves at four. We have only one day. So Riko said, It's impossible to see everything in one day. Say it with me. It's impossible to see everything in one day. Good! Impossible means it can't happen. So, let's choose three places. Here's the city guide. Let's read it. \"Crystal City Guide. 1. Crystal Museum: big crystals from around the world. 2. Glass Tower: see the whole city from the top. 3. Rainbow Garden: flowers in seven colors. 4. Ice Palace: a castle made of ice. 5. Starlight Market: snacks and souvenirs.\" Which place is made of ice? The Ice Palace. Where can you see the whole city? From the Glass Tower. Now, choose your favorite. I want to go to the museum the most. Then, say why. I love crystals. Now, phonics. Impossible. Incomplete. Incorrect. Invisible. Possible becomes impossible. Correct becomes incorrect. Let's choose our places!",
@@ -12280,22 +12353,26 @@
           "en": "plan",
           "ja": "けいかく",
           "emoji": "📋",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "first",
           "ja": "まず・さいしょに",
-          "emoji": "☝️"
+          "emoji": "☝️",
+          "abstract": true
         },
         {
           "en": "then",
           "ja": "つぎに・それから",
-          "emoji": "➡️"
+          "emoji": "➡️",
+          "abstract": true
         },
         {
           "en": "finally",
           "ja": "さいごに",
-          "emoji": "🏁"
+          "emoji": "🏁",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Today, each team will present a travel plan for our day in Crystal City. A good plan is easy to follow. Use order words. First, then, after that, finally. And tell us the time. It takes twenty minutes. Say it with me. First, we'll take the train. It takes twenty minutes. Excellent! Let's read Kiko's plan. \"Our Day Plan. First, we'll take the Blue Line to the Crystal Museum. It takes twenty minutes. Then, we'll walk to the Ice Palace. After that, we'll have lunch at Starlight Market. It's inexpensive and delicious. Finally, we'll take the subway back to the station at three thirty.\" What will they do first? Take the Blue Line. Where will they have lunch? At Starlight Market. What time will they go back? At three thirty. When you listen, ask a question at the end. How long does it take from the market to the station? Now, phonics review. Impossible. Informal. Overnight. Underground. Inexpensive. Let's present our plans!",
@@ -12748,7 +12825,7 @@
           "en": "Type on the keyboard.",
           "ja": "キーボードを うって。",
           "action": "ゆびで うつ まね",
-          "emoji": "💻"
+          "emoji": "⌨️"
         },
         {
           "en": "Take a photo of the stars.",
@@ -12799,22 +12876,26 @@
           "en": "blog",
           "ja": "ブログ",
           "emoji": "💻",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "arrive",
           "ja": "つく・とうちゃくする",
-          "emoji": "🚉"
+          "emoji": "🚉",
+          "abstract": true
         },
         {
           "en": "post",
           "ja": "（ネットに）のせる",
-          "emoji": "📤"
+          "emoji": "📤",
+          "abstract": true
         },
         {
           "en": "online",
           "ja": "ネットで",
-          "emoji": "🌐"
+          "emoji": "🌐",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! We made it! We've arrived at Star Station, the last stop on the Cloudtop Railway. The station roof is made of glass. Riko wants to write a travel blog about our trip. A blog is like a diary on the internet. Let's read her first post. \"Day 1: I've arrived at Star Station! The station roof is made of glass, so I can see the stars at night. Today, I visited the Crystal Museum and the Ice Palace. I've never seen so many crystals! Tomorrow, we'll explore the town. See you!\" How does Riko start? Day 1: I've arrived at Star Station! Say it with me. Day 1: I've arrived at Star Station! Great! For what you did today, use the past. Today, I visited the Crystal Museum. For an amazing first time, say, I've never seen so many crystals! But stop and think before you post. Don't put your face or your school's name online. And always ask your family first. Now, phonics review. Hokkaido. Eaten. I've. Overnight. Impossible. Let's write our blogs!",
@@ -13315,12 +13396,14 @@
           "en": "souvenir",
           "ja": "おみやげ",
           "emoji": "🎁",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "keychain",
           "ja": "キーホルダー",
-          "emoji": "🔑"
+          "emoji": "🔑",
+          "abstract": true
         },
         {
           "en": "cookie",
@@ -13330,7 +13413,8 @@
         {
           "en": "grandparents",
           "ja": "おじいちゃんと おばあちゃん",
-          "emoji": "👴"
+          "emoji": "👴",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Before we leave Star Station, let's buy souvenirs. A souvenir is something you buy on a trip to remember it. Many people buy souvenirs for their family. Let's read the sign in the shop. \"Star Station Souvenirs. Star keychains: 3 coins. Cloud cookies, box of twelve: 5 coins. Rainbow pencils: 2 coins. Moon snow globes: 8 coins. We wrap gifts for free!\" How much is a box of cloud cookies? Five coins. Which souvenir is the most expensive? The snow globe. When you decide, say, I'll buy this for my sister. Say it with me. I'll buy this for my sister. Wonderful! When you give an idea to a friend, say, How about this star keychain? And if you want the staff to wrap it, ask, Could you wrap it, please? Think about the person. My sister loves stars. My grandparents love sweets. Now, phonics review. Italy. Seen. Haven't. Underground. Invisible. I haven't seen a snow globe like this! Let's go shopping!",
@@ -13832,22 +13916,26 @@
           "en": "abroad",
           "ja": "がいこくへ・がいこくで",
           "emoji": "✈️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "country",
           "ja": "くに",
-          "emoji": "🌍"
+          "emoji": "🌍",
+          "abstract": true
         },
         {
           "en": "someday",
           "ja": "いつか",
-          "emoji": "🌠"
+          "emoji": "🌠",
+          "abstract": true
         },
         {
           "en": "visit",
           "ja": "たずねる・おとずれる",
-          "emoji": "🧳"
+          "emoji": "🧳",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! There are travelers from many countries at Star Station. Today, Birimo will play Marco, a traveler from Italy. When you go to another country, you go abroad. To ask, say, Have you ever been abroad? Say it with me. Have you ever been abroad? Great! You can answer, Yes, I've been to Canada once. Or no, I haven't been abroad yet. Here's a page from Marco's travel notebook. Let's read it. \"Marco's World Map. Countries I've been to: Japan, Canada, Mexico and Australia. My favorite trip was to Australia. I saw kangaroos in the wild! Next, I want to visit Argentina and Korea.\" How many countries has Marco been to? Four. What did he see in Australia? Kangaroos! Then ask about the future. Which country do you want to visit someday? I want to visit Italy someday. Remember, when you talk with new people, stay with your family or teacher. Now, phonics review. Canada. America. Been. We've. She's. She's been to America. Let's talk with Marco!",
@@ -14355,7 +14443,8 @@
           "en": "travel",
           "ja": "たびを する",
           "emoji": "🧳",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "letter",
@@ -14370,7 +14459,8 @@
         {
           "en": "riddle",
           "ja": "なぞなぞ",
-          "emoji": "❓"
+          "emoji": "❓",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! This is Star Station, the last stop. We traveled a long way on the Cloudtop Railway. Say it with me. We traveled a long way on the Cloudtop Railway. Wonderful! Let's remember. A ticket to Star Station, please. Which platform? Have you ever seen a rainbow train? I've been to Hokkaido. I'm lost. Could you help me? What a view! How long does it take? Before we leave the train, Conductor Nimbus gives us a letter and an old map. Let's read the letter. \"Dear travelers, thank you for riding the Cloudtop Railway. You asked for help, you helped others, and you made many friends. Here is a present: an old map. I've never been to the place on this map, but you are brave travelers. Maybe you can go there. Your friend, Conductor Nimbus.\" Look at the map. There's a cave with a big question mark. What is it? Now, phonics review. Okinawa. Ridden. Flown. Who's. Overlook. Impolite. Who's ridden a cloud train? We have! Let's say goodbye to the train!",
@@ -14821,7 +14911,7 @@
           "en": "Look! Stop! Come here! Go!",
           "ja": "みて！とまって！こっちに きて！いって！",
           "action": "スピードで うごきを かえる",
-          "emoji": "⚡"
+          "emoji": "👀"
         },
         {
           "en": "Hold up your travel poster.",
@@ -14875,22 +14965,26 @@
           "en": "best",
           "ja": "いちばん よい",
           "emoji": "🏆",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "favorite",
           "ja": "いちばん すきな",
-          "emoji": "💖"
+          "emoji": "💖",
+          "abstract": true
         },
         {
           "en": "part",
           "ja": "ぶぶん・ところ",
-          "emoji": "🧩"
+          "emoji": "🧩",
+          "abstract": true
         },
         {
           "en": "ever",
           "ja": "いままでで",
-          "emoji": "⏳"
+          "emoji": "⏳",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Welcome to the World 24 Grand Review! Today is our travel show in the plaza in front of Star Station. Everyone will talk about their favorite part of the trip. Start with this. I've had the best trip ever! Say it with me. I've had the best trip ever! Fantastic! In this world, you learned so much. A ticket to Star Station, please. One way or round trip? Have you ever seen a rainbow train? I've been to Hokkaido. I've never eaten it. I left my bag on the train. What a view! Is this seat taken? How long does it take? It's impossible to see everything in one day. Here's the program. Let's read it. \"Cloudtop Railway Travel Show. Part one: Haru, Lunch on the Train. Part two: Kiko, The Lost Blue Bag. Part three: Riko, The Rainbow Train. Part four: Birimo, My First Overnight Train. Special thanks: Conductor Nimbus.\" Now, phonics review. Australia. Done. Written. They've. Underwater. Incorrect. You are wonderful travelers. Let the travel show begin!",

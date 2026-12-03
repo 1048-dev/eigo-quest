@@ -1,7 +1,7 @@
 /**
- * run19 P3・P4: ワールド 1〜20（L1〜600）の ことば（vocab）・うごき（TPR）の 絵文字を 1つずつ みなおした 結果を データに 入れる。
+ * run19 P3・P4: ワールド 1〜25（L1〜750）の ことば（vocab）・うごき（TPR）の 絵文字を 1つずつ みなおした 結果を データに 入れる。
  *
- *   npx tsx scripts/run19-emoji.ts          … content/curriculum/worlds/world-01〜20.json を かきかえ、docs/run19/emoji/world-NN.md を 書く
+ *   npx tsx scripts/run19-emoji.ts          … content/curriculum/worlds/world-01〜25.json を かきかえ、docs/run19/emoji/world-NN.md を 書く
  *   npx tsx scripts/run19-emoji.ts --check  … かきかえが もう 入って いるかだけ みる（入って いなければ exit 1）
  *
  * 分類（QA の P4 と おなじ）:
@@ -21,6 +21,7 @@ import { join } from "node:path";
 import { FIXES_W06_10, SLIDE_REPLACE_W06_10 } from "./run19-emoji-w06-10";
 import { FIXES_W11_15, SLIDE_REPLACE_W11_15 } from "./run19-emoji-w11-15";
 import { FIXES_W16_20, SLIDE_REPLACE_W16_20 } from "./run19-emoji-w16-20";
+import { FIXES_W21_25, SLIDE_REPLACE_W21_25 } from "./run19-emoji-w21-25";
 
 type Cat = "WRONG" | "AMBIGUOUS" | "ABSTRACT" | "NEW" | "DUP" | "TEXT" | "FLAG" | "CONSIST";
 /** [レッスン, V=ことば / T=うごき, 英語, あたらしい 絵文字（null = かえない）, abstract にするか, 分類, メモ] */
@@ -273,6 +274,8 @@ export const FIXES: Fix[] = [
   ...FIXES_W11_15,
   // ワールド 16〜20（L451〜600）は scripts/run19-emoji-w16-20.ts
   ...FIXES_W16_20,
+  // ワールド 21〜25（L601〜750）は scripts/run19-emoji-w21-25.ts
+  ...FIXES_W21_25,
 ];
 
 /** 先生の スライド（slide.emoji）の Unicode 14 いこうの 絵文字の おきかえ */
@@ -282,6 +285,7 @@ export const SLIDE_REPLACE: Record<string, string> = {
   ...SLIDE_REPLACE_W06_10,
   ...SLIDE_REPLACE_W11_15,
   ...SLIDE_REPLACE_W16_20,
+  ...SLIDE_REPLACE_W21_25,
 };
 
 /** ja の なおし（漢字を ひらがなに した ときの かさなり） */
@@ -296,7 +300,7 @@ interface VocabLike { en: string; ja: string; emoji: string; core?: boolean; abs
 interface LessonLike { lessonNo: number; title: string; vocab: VocabLike[]; tpr: { en: string; emoji: string }[]; teacher?: { segments: { slide?: { emoji?: string } }[] } }
 
 /** みなおした さいごの ワールド */
-const LAST_WORLD = 20;
+const LAST_WORLD = 25;
 
 function main() {
   const check = process.argv.includes("--check");

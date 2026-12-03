@@ -1,5 +1,5 @@
 /**
- * run19 P3・P4: ことば・うごきの 絵文字（ワールド 1〜20 は 1つずつ みなおした）と「絵を えらぶ 問題」の きまり。
+ * run19 P3・P4: ことば・うごきの 絵文字（ワールド 1〜25 は 1つずつ みなおした）と「絵を えらぶ 問題」の きまり。
  */
 import { describe, expect, it } from "vitest";
 import { LESSONS, getLesson, itemsInRange, itemsOfLesson } from "@/lib/curriculum";
@@ -157,6 +157,46 @@ describe("run19 P4: 絵文字の きまり", () => {
       expect(vocab(n, en).abstract, `L${n} ${en}`).toBe(true);
     }
   });
+
+  it("ワールド 21〜25（L601〜750）の QA の 例が なおって いる", () => {
+    // L664 measure / ruler が おなじ 📏 → measure は 絵で えらばない
+    expect(vocab(664, "measure").abstract).toBe(true);
+    expect(canPicture(vocab(664, "ruler"))).toBe(true);
+    // L682 stem / sprout が おなじ 🌱・root が 🥕（にんじん）→ stem・root は 絵で えらばない
+    expect(vocab(682, "stem").abstract).toBe(true);
+    expect(canPicture(vocab(682, "sprout"))).toBe(true);
+    expect(vocab(682, "root").abstract).toBe(true);
+    // ちがう 絵（🍂 きつね・♨️ ホットプレート／ゆげ・🧴 かみを あらう・🧻 てを ふく・🧢 かかりの ひと・🎯 ビンゴ・🔢 ダイヤル／かぞえる）
+    expect(vocab(639, "fox").emoji).toBe("🦊");
+    expect(vocab(662, "hot plate").emoji).not.toBe("♨️");
+    expect(vocab(671, "steam").emoji).not.toBe("♨️");
+    expect(tpr(671, "Turn into steam and float up!").emoji).not.toBe("♨️");
+    expect(tpr(617, "Pretend to wash your hair.").emoji).not.toBe("🧴");
+    expect(tpr(678, "Wipe your muddy hands.").emoji).not.toBe("🧻");
+    expect(vocab(701, "staff").abstract).toBe(true);
+    expect(canPicture(vocab(700, "bingo"))).toBe(false);
+    expect(tpr(602, "Dial the number.").emoji).not.toBe("🔢");
+    expect(tpr(656, "Count to three on your fingers.").emoji).toBe("3️⃣");
+    expect(vocab(615, "stamp").emoji).not.toBe("🏷️");
+    expect(tpr(601, "Climb the stairs.").emoji).toBe("⬆️");
+    // QA の ポーズ: 🙆 ストレッチ・🙅 くびを ふる・🙂／😌 うなずく・🙌 ハイタッチ
+    expect(tpr(641, "Wake up and stretch.").emoji).toBe("🙌");
+    expect(tpr(639, "Shake your head if you don't.").emoji).toBe("↔️");
+    expect(tpr(613, "Nod your head.").emoji).toBe("↕️");
+    expect(tpr(728, "Give your friend a high five.").emoji).toBe("✋");
+    // Unicode 14+（🪪・🫳・🫣・🫴・🛟・🟰・🪺・🪽・🐦‍⬛・🫰・🫥）
+    expect(vocab(640, "card").emoji).toBe("📇");
+    expect(vocab(652, "save").emoji).not.toBe("🛟");
+    expect(vocab(686, "same").emoji).toBe("👯");
+    expect(vocab(744, "crow").emoji).toBe("🐦");
+    expect(vocab(741, "wings").emoji).not.toBe("🪽");
+    expect(vocab(748, "disappear").emoji).not.toBe("🫥");
+    for (const n of [657, 733, 744]) expect(vocab(n, "nest").abstract, `L${n} nest`).toBe(true);
+    // 絵に できない ことば
+    for (const [n, en] of [[601, "message"], [605, "Saturday"], [623, "soon"], [637, "kind"], [653, "sadly"], [699, "twice"], [715, "finally"], [729, "probably"]] as const) {
+      expect(vocab(n, en).abstract, `L${n} ${en}`).toBe(true);
+    }
+  });
 });
 
 describe("run19 P3: 絵を えらぶ 問題", () => {
@@ -170,7 +210,7 @@ describe("run19 P3: 絵を えらぶ 問題", () => {
   });
 
   it("L131・L132 の 曜日・L71〜72 の 数は おなじ 絵が ならばない", () => {
-    for (const n of [71, 72, 131, 132, 165, 192, 193, 251, 253, 363, 434, 442, 448, 457, 461, 489, 546, 561]) {
+    for (const n of [71, 72, 131, 132, 165, 192, 193, 251, 253, 363, 434, 442, 448, 457, 461, 489, 546, 561, 631, 664, 682, 706, 746]) {
       const l = getLesson(n);
       if (!l) continue;
       for (const seed of [1, 2, 3, 42]) {
