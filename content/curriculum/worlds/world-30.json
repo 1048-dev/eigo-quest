@@ -90,12 +90,14 @@
         {
           "en": "fly",
           "ja": "とぶ",
-          "emoji": "🚁"
+          "emoji": "🚁",
+          "abstract": true
         },
         {
           "en": "future",
           "ja": "みらい",
-          "emoji": "🔮"
+          "emoji": "🔮",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Sharing ideas makes the light brighter! Today, we follow the bright beam from the lighthouse. We walk on a long glass bridge over the clouds. At the end of the bridge, there is a shining city. Tall towers have gardens on their roofs. Trees on the streets look like big solar panels. The air is clean and fresh. Look up! Cars are flying in the sky! Look down! Robots are working on the streets. Kiko says, Wow! Cars fly and robots work here. Say it with me. Cars fly and robots work here. Great job! Then a small round robot floats toward us. She is silver, and her eyes shine blue. She says, Beep! Welcome to the City of Tomorrow! Her name is Nova. She is our guide. Nova gives each of us a card. Let's read it. \"Expo Pass. Welcome to the City of Tomorrow! This pass is for our special guests. In thirty days, we will have the World 30 Invention Expo in the city square. On your pass, there are six empty star badges. Learn about our city, our jobs, and our ideas, and your badges will light up. When all six badges shine, you can show your own invention at the Expo. Have fun, and ask lots of questions! From Nova, City Guide.\" How many star badges are there? Six. Where is the Expo? In the city square. Haru points at the sky. What's that? Nova answers, It's a flying car! Now, phonics. Today's word part is auto. Auto means self. Automatic. It works by itself. Autograph. You write your own name. Automobile. A car. It moves by itself. Autopilot. A plane can fly by itself. Let's explore the City of Tomorrow with Nova!",
@@ -594,12 +596,14 @@
         {
           "en": "clean",
           "ja": "そうじする・きれいな",
-          "emoji": "🧹"
+          "emoji": "🧹",
+          "abstract": true
         },
         {
           "en": "sort",
           "ja": "わける",
-          "emoji": "♻️"
+          "emoji": "♻️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Cars fly and robots work here. Today, we walk down Main Street with Nova. The street is very clean. There is no trash anywhere. Why? Look! A small green robot is rolling along the sidewalk. It has two soft brushes and a long arm. Nova says, This is a robot that cleans the streets. A robot that cleans（そうじする ロボット）. Say it with me. This is a robot that cleans the streets. Very good! The robot picks up a can. Then it picks up a paper cup. It picks up trash and sorts it. Cans go in one box, and paper goes in another box. Riko asks, What does it do at night? Nova says, It cleans the streets at night, too. It never sleeps! Let's read the sign on the robot. \"Hello! I am Street Helper Number Seven. I clean Main Street every day and every night. I pick up cans, bottles, and paper. I sort them, and then I take them to the recycling center. Please put your trash in the trash cans. That makes my job easier. If you see me, please step aside. I move slowly, so I am safe for people and pets. Thank you for keeping our city clean!\" Where does the robot take the trash? To the recycling center. Is the robot safe for pets? Yes, because it moves slowly. The sign says, I move slowly. Is that a fact or an opinion? It's a fact. Now, phonics. Auto means self. Autobiography. A book about your own life. You write it yourself. Automate. To make a machine do a job by itself. Automation. Machines doing jobs by themselves. Autocorrect. It fixes your spelling by itself. Let's keep the City of Tomorrow clean!",
@@ -1064,7 +1068,7 @@
           "en": "Hold the handle tightly.",
           "ja": "てすりを しっかり もって。",
           "action": "上の つりかわを にぎる まね",
-          "emoji": "🚌"
+          "emoji": "✊"
         }
       ],
       "phonics": {
@@ -1092,17 +1096,20 @@
         {
           "en": "driver",
           "ja": "うんてんしゅ",
-          "emoji": "🧑‍✈️"
+          "emoji": "🧑‍✈️",
+          "abstract": true
         },
         {
           "en": "seat belt",
           "ja": "シートベルト",
-          "emoji": "💺"
+          "emoji": "💺",
+          "abstract": true
         },
         {
           "en": "safe",
           "ja": "あんぜんな",
-          "emoji": "🦺"
+          "emoji": "🦺",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, This is a robot that cleans the streets. Today, Nova takes us to a bus stop. A round white bus comes quietly. The door opens. We get on, but wait! There's no driver. Birimo says, Where is the driver? Nova laughs. Beep! There's no driver. It drives itself. We sit down and fasten our seat belts. The bus starts to move. Kiko says, We're riding a bus that drives itself. Say it with me. We're riding a bus that drives itself. Excellent! The bus moves slowly and carefully. Suddenly, a cat walks into the street. The bus stops at once. The cat looks at the bus and walks away. Everyone claps. Haru asks, Where does this bus go? Nova answers, It goes to the Sun Tower. Let's read the card on the wall. \"Welcome aboard the Sky Line Bus. This bus drives itself. It has cameras on all sides, so it can see people, bikes, and animals. It always stops at red lights, and it never drives fast. Please fasten your seat belt. Press the blue button before your stop. If you need help, talk to the screen at the front. Next stops: Main Street, Solar Tree Park, the Sun Tower. Enjoy your ride, and please be kind to other passengers!\" What does the bus have on all sides? Cameras. What should you press before your stop? The blue button. Riko says, I think this bus is safe because it never drives fast. Now, phonics. Auto means self. Autosave. The computer saves your work by itself. Autofocus. A camera makes the picture clear by itself. Autoplay. The next video starts by itself. Next stop, the Sun Tower!",
@@ -1591,7 +1598,8 @@
           "en": "energy",
           "ja": "エネルギー",
           "emoji": "⚡",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "building",
@@ -1601,7 +1609,8 @@
         {
           "en": "solar panel",
           "ja": "ソーラーパネル",
-          "emoji": "☀️"
+          "emoji": "☀️",
+          "abstract": true
         },
         {
           "en": "wind",
@@ -2094,23 +2103,26 @@
         {
           "en": "park",
           "ja": "公園",
-          "emoji": "🌳",
+          "emoji": "🏞️",
           "core": true
         },
         {
           "en": "guide",
           "ja": "ガイド・あんないする",
-          "emoji": "🚩"
+          "emoji": "🚩",
+          "abstract": true
         },
         {
           "en": "shade",
           "ja": "ひかげ",
-          "emoji": "⛱️"
+          "emoji": "⛱️",
+          "abstract": true
         },
         {
           "en": "question",
           "ja": "しつもん",
-          "emoji": "❓"
+          "emoji": "❓",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, That building makes its own energy. Today, we have an important job. A group of little ducklings is visiting the city with their teacher, Mrs. Waddle. Nova asks, Can you be their tour guides? Of course! Riko holds up a yellow flag. She says, Please follow me. We walk past Street Helper Number Seven and the Sun Tower. Then we arrive at a green park. Here we are! Kiko says, This is a park that has solar trees. Say it with me. This is a park that has solar trees. Perfect! The solar trees are tall, and their leaves are solar panels. Haru asks, Do you have any questions? A duckling says, Yes! What do the solar trees do? Haru reads the sign. \"Solar Tree Park. Our solar trees are not real trees, but they work hard! Their leaves are solar panels. They give shade on hot days, so you can rest under them. They also make electricity from sunlight. You can charge bikes and scooters at the bottom of each tree. At night, the trees use the energy to light the paths. There are also real trees in the park, with birds and flowers. Enjoy both kinds of trees!\" What can you charge at the bottom of each tree? Bikes and scooters. What do the trees do at night? They light the paths. The ducklings say, Thank you, guides! Then they ask for our autographs. Look at your Expo Pass. Beep! The first star badge is shining! Now, phonics. Let's review auto. Auto means self. Automatic. Autograph. Autopilot. Automation. Say auto clearly. Great job, tour guides!",
@@ -2569,7 +2581,7 @@
           "en": "Take a break and stretch.",
           "ja": "ひと休みして のびを して。",
           "action": "りょううでを 上に のばして のびを する",
-          "emoji": "🙆"
+          "emoji": "🙌"
         },
         {
           "en": "Give a thumbs-up.",
@@ -2599,22 +2611,26 @@
           "en": "job",
           "ja": "しごと",
           "emoji": "💼",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "design",
           "ja": "せっけいする・デザインする",
-          "emoji": "✏️"
+          "emoji": "✏️",
+          "abstract": true
         },
         {
           "en": "fair",
           "ja": "こうへいな・ずるの ない",
-          "emoji": "⚖️"
+          "emoji": "⚖️",
+          "abstract": true
         },
         {
           "en": "player",
           "ja": "あそぶ ひと・プレーヤー",
-          "emoji": "🎮"
+          "emoji": "🎮",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, This is a park that has solar trees. Today, Nova takes us on a job tour. We visit a bright studio full of colorful screens. A fox with round glasses waves at us. Her name is Ms. Lin. Nova says, She's a person who designs games. Say it with me. She's a person who designs games. Fantastic! Birimo is so excited. He loves games! Ms. Lin says, My job is to make games fun and fair. So Nova tells us, Her job is to make games fun and fair. Ms. Lin shows us her new game. Players help a little robot build a bridge. Kiko asks, How do you make a game? Ms. Lin shows us her planning board. Let's read it. \"How I Design a Game. Step one: I think of an idea. My new game is about a robot that builds bridges. Step two: I draw the characters and the world. Step three: I test the game with children, and I listen to their opinions. Step four: I make it better. A good game is fun, but it is also fair. Everyone can win if they practice. My games also say, Time for a break, after thirty minutes. Our eyes and bodies need rest.\" What does Ms. Lin do in step three? She tests the game with children. What do her games say after thirty minutes? Time for a break! Riko says, I think that's a great idea because breaks are important. Now, phonics. Today's word part is trans. Trans means across or change. Transport. To carry things from one place to another. Transform. To change into something new. Translate. To change words into another language. Transfer. To move something to a different place. Let's thank Ms. Lin!",
@@ -3102,13 +3118,14 @@
         {
           "en": "doctor",
           "ja": "いしゃ",
-          "emoji": "🩺",
+          "emoji": "🧑‍⚕️",
           "core": true
         },
         {
           "en": "nurse",
           "ja": "かんごし",
-          "emoji": "🧑‍⚕️"
+          "emoji": "🧑‍⚕️",
+          "abstract": true
         },
         {
           "en": "firefighter",
@@ -3118,7 +3135,8 @@
         {
           "en": "helper",
           "ja": "たすける ひと",
-          "emoji": "🤝"
+          "emoji": "🤝",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, She's a person who designs games. Today, our job tour continues. Nova takes us to the City Helper Center. There are many different jobs here. In the first room, we meet a doctor and a nurse. Nova says, Doctors are people who help sick people. Say it with me. Doctors are people who help sick people. Very nice! In the next room, there is a big red fire truck. Haru says, Firefighters are people who put out fires. In the last room, a woman is fixing a robot arm. She is a robot mechanic. Kiko asks, Who helps us when we're sick? Riko answers, Doctors and nurses do. On the wall, there is a big poster. Let's read it. \"Thank You, City Helpers! Every day, many people help our city. Doctors and nurses help sick people get better. Firefighters put out fires and rescue people. Recycling workers collect cans and bottles, so we can use them again. Robot mechanics fix our street robots and buses. Robots can do many jobs, but they can't do everything. People are still very important! Next time you see a city helper, please say thank you.\" Who collects cans and bottles? Recycling workers. Who fixes the street robots? Robot mechanics. Birimo says, I think firefighters are the bravest people because they help people in danger. Is that a fact or an opinion? It's an opinion. Now, phonics. Trans means across or change. Transmit. To send a message or a signal across. Transplant. To move a plant to a new place. Transportation. Buses, trains, and cars. They carry people from place to place. Let's say thank you to our city helpers!",
@@ -3606,22 +3624,26 @@
           "en": "inventor",
           "ja": "発明家",
           "emoji": "💡",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "invent",
           "ja": "はつめいする",
-          "emoji": "🛠️"
+          "emoji": "🛠️",
+          "abstract": true
         },
         {
           "en": "mistake",
           "ja": "まちがい・しっぱい",
-          "emoji": "🤦"
+          "emoji": "🤦",
+          "abstract": true
         },
         {
           "en": "give up",
           "ja": "あきらめる",
-          "emoji": "🏳️"
+          "emoji": "🏳️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Doctors are people who help sick people. Today, we hear a happy bark. Woof! Woof! A shiny metal dog runs to us. It wags its silver tail. Then a girl with a big tool belt runs after it. Nova says, This is Tess. This is the girl who invented the robot dog. Say it with me. This is the girl who invented the robot dog. Great! Tess is eleven years old. Her robot dog's name is Sprocket. Riko asks, When did you make it? Tess says, I made it when I was ten. Haru asks, Was it easy? Tess laughs. No! I made many mistakes, but I didn't give up. Tess shows us her notebook. Let's read one page. \"My Robot Dog Notebook. Try one: Sprocket's legs were too weak. He fell down. Try two: His battery was too small. He stopped after five minutes. Try three: He walked, but he walked backward! Try four: I changed his legs, his battery, and his program. He walked forward, he wagged his tail, and he barked! I learned something important. Mistakes are not bad. Mistakes help me learn. Now Sprocket is my best friend.\" How many tries did Tess need? Four. What did Sprocket do in try three? He walked backward. Kiko says, I think Tess is amazing because she never gave up. Do you agree? Now, phonics. Trans means across or change. Translation. Changing words into another language. Transformation. A big change, like a caterpillar into a butterfly. Transit. Moving people from place to place, like a city bus or a train. Let's never give up, just like Tess!",
@@ -4613,12 +4635,14 @@
           "en": "future",
           "ja": "みらい",
           "emoji": "🔮",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "space",
           "ja": "うちゅう",
-          "emoji": "🚀"
+          "emoji": "🚀",
+          "abstract": true
         },
         {
           "en": "ocean",
@@ -5120,22 +5144,26 @@
           "en": "problem",
           "ja": "こまった こと・もんだい",
           "emoji": "🤔",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "steep",
           "ja": "（さかが）きゅうな",
-          "emoji": "⛰️"
+          "emoji": "⛰️",
+          "abstract": true
         },
         {
           "en": "heavy",
           "ja": "おもい",
-          "emoji": "🏋️"
+          "emoji": "🏋️",
+          "abstract": true
         },
         {
           "en": "carry",
           "ja": "はこぶ",
-          "emoji": "🛍️"
+          "emoji": "🛍️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, In the future, there will be people who take care of robots. Today, we walk up Hill Street with Tess and Sprocket. Hill Street is very steep. Halfway up the hill, we see an old tortoise. His name is Mr. Shell. He is carrying two big shopping bags, and he is walking very slowly. He puts the bags down and breathes hard. Kiko asks, What's the problem? Mr. Shell smiles and says, The hill is steep, and the bags are heavy. Tess opens her notebook. She says, Inventors always start with a problem. The problem is that older people can't carry heavy bags. Say it with me. The problem is that older people can't carry heavy bags. Great job! Haru carries one bag, and Riko carries the other one. Mr. Shell says, Thank you, but you can't help me every day. Tess nods and says, Let's find a way to help. Let's read a page from Tess's notebook. \"Tess's Problem Notebook, Page 12. Today I watched Hill Street for one hour. Seven older people walked up the hill with shopping bags. Five of them stopped to rest three times or more. Mr. Shell stopped six times. His bags were full of apples, milk, and bread. He told me, The hill is not my problem. The bags are my problem. Big question for tomorrow: How can we make heavy bags easy to carry?\" How many older people walked up the hill? Seven. How many times did Mr. Shell stop? Six times. Is this a fact or an opinion? It's a fact. Tess counted carefully. Now, phonics. Today's word ending is ic. Listen carefully. Say the part just before ic strongly. Electric. LEC is strong. Robotic. BOT is strong. Scientific. TIF is strong. Fantastic. TAS is strong. Fantastic job! Next time, let's think of a great idea for Mr. Shell!",
@@ -5600,7 +5628,7 @@
           "en": "Draw a bag with wheels.",
           "ja": "タイヤの ついた かばんを かいて。",
           "action": "くうちゅうに ゆびで かばんと タイヤを かく",
-          "emoji": "🛞"
+          "emoji": "🧳"
         },
         {
           "en": "Raise your hand and share an idea.",
@@ -5612,7 +5640,7 @@
           "en": "Give Riko a high five.",
           "ja": "リコと ハイタッチして。",
           "action": "となりの ひとと ハイタッチする",
-          "emoji": "🙌"
+          "emoji": "✋"
         }
       ],
       "phonics": {
@@ -5636,17 +5664,20 @@
           "en": "brainstorm",
           "ja": "アイデアを たくさん 出しあう",
           "emoji": "🧠",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "wheel",
           "ja": "タイヤ・しゃりん",
-          "emoji": "🛞"
+          "emoji": "🚲",
+          "abstract": true
         },
         {
           "en": "lift",
           "ja": "もちあげる",
-          "emoji": "🏋️"
+          "emoji": "🏋️",
+          "abstract": true
         },
         {
           "en": "balloon",
@@ -5774,7 +5805,7 @@
               "items": [
                 "wheel"
               ],
-              "emoji": "🛞"
+              "emoji": "🚲"
             },
             "pauseMs": 2000
           },
@@ -6120,7 +6151,7 @@
           "en": "Stop! Freeze like the bag.",
           "ja": "とまって！ かばんみたいに ぴたっと とまって。",
           "action": "その ばで ぴたっと とまる",
-          "emoji": "🧊"
+          "emoji": "🧍"
         },
         {
           "en": "Wear a band on your wrist.",
@@ -6156,7 +6187,8 @@
           "en": "sensor",
           "ja": "センサー",
           "emoji": "📡",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "camera",
@@ -6171,7 +6203,8 @@
         {
           "en": "wrist",
           "ja": "てくび",
-          "emoji": "⌚"
+          "emoji": "⌚",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, My idea is a bag that follows you. Today, we design the bag. Tess gives us a big piece of paper and some colored pens. Haru asks, How does the bag know where Mr. Shell is? Nova floats over. Beep! She says, It uses sensors to find you. Say it with me. It uses sensors to find you. Great! Nova says, I use sensors, too. They help me see the street, and they help me stop before I hit a wall. Riko draws the bag. It has a small camera and four wheels. Kiko writes, When you walk, it moves. When you stop, it stops. Haru says, I think the wheels should be big because Hill Street is bumpy. Everyone agrees. Let's read our design card. \"Design Card: The Follow-Me Bag. Size: as big as a backpack. Parts: four wheels, a small camera, two sensors, a battery, and a solar panel on the lid. How it works: First, you wear a small band on your wrist. The sensors look for the band. When you walk, the bag moves. When you stop, it stops. The battery charges in the sunshine, so you never need to plug it in.\" What is on the lid? A solar panel. What do the sensors look for? The band on your wrist. Is this a fact or an opinion? Well, it's a plan. We haven't tested it yet! Now, phonics. Let's say more ic words. Say the part just before ic strongly. Artistic. TIS is strong. Riko's drawing is very artistic. Athletic. LET is strong. Dramatic. MAT is strong. Terrific. RIF is strong. Terrific work today! Next time, we test the bag on Hill Street.",
@@ -6354,7 +6387,7 @@
                 "How does it work on the hill?",
                 "It has a small camera and four wheels. When you walk, it moves. When you stop, it stops."
               ],
-              "emoji": "🛞"
+              "emoji": "🚲"
             }
           },
           {
@@ -6614,7 +6647,7 @@
           "en": "Wobble and fall over like the bag.",
           "ja": "かばんみたいに ぐらぐら して たおれて。",
           "action": "ぐらぐら ゆれて ゆっくり すわりこむ",
-          "emoji": "🫨"
+          "emoji": "😵"
         },
         {
           "en": "Push the red stop button.",
@@ -6626,7 +6659,7 @@
           "en": "Climb the stairs with big steps.",
           "ja": "大きな あしどりで かいだんを のぼって。",
           "action": "あしを 高く あげて のぼる まね",
-          "emoji": "🪜"
+          "emoji": "⬆️"
         },
         {
           "en": "Cheer for the second test.",
@@ -6656,22 +6689,26 @@
           "en": "test",
           "ja": "ためす・テスト",
           "emoji": "🧪",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "improve",
           "ja": "よく する",
-          "emoji": "📈"
+          "emoji": "📈",
+          "abstract": true
         },
         {
           "en": "mistake",
           "ja": "まちがい・しっぱい",
-          "emoji": "🤦"
+          "emoji": "🤦",
+          "abstract": true
         },
         {
           "en": "stairs",
           "ja": "かいだん",
-          "emoji": "🪜"
+          "emoji": "🪜",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, It uses sensors to find you. Today is test day! We take the Follow-Me Bag to Hill Street. Mr. Shell puts on the wrist band and starts to walk. The bag follows him. Hooray! But then a cat runs by. The bag turns and follows the cat into a garden! Then, at the stairs, the bag falls over. Oh no! Haru asks, What went wrong? Riko says, The camera saw the cat. Kiko says, And the wheels are too small for the stairs. Tess smiles. She says, Mistakes help me learn. We turn off the camera and put on bigger wheels. Tess says, It didn't work well, so we changed the design. Say it with me. It didn't work well, so we changed the design. Excellent! Then we say, Let's try again. Mr. Shell walks up the hill, and the bag follows him all the way. This time, it worked! Let's read Tess's test report. \"Test Report: The Follow-Me Bag. Test 1, Monday. The bag followed Mr. Shell for ten meters. Then it saw a cat and followed the cat into a garden. At the stairs, it fell over. Changes: We turned off the camera, so now the bag follows only the wrist band. We put on bigger wheels and added a red stop button. Test 2, Tuesday. The bag climbed all the way up Hill Street. Mr. Shell did not stop even once!\" What did the bag follow in the first test? A cat. What did they add? Bigger wheels and a red stop button. Is this a fact or an opinion? It's a fact. Tess wrote down what really happened. Now, phonics. More ic words! Say the part just before ic strongly. Realistic. LIS is strong. Historic. TOR is strong. Organic. GAN is strong. Volcanic. CAN is strong. Fantastic testing, everyone! Next time, we show our invention to the judges.",
@@ -6943,7 +6980,7 @@
               "items": [
                 "Wobble and fall over like the bag."
               ],
-              "emoji": "🫨"
+              "emoji": "😵"
             },
             "pauseMs": 3500
           },
@@ -7180,7 +7217,8 @@
           "en": "pitch",
           "ja": "（アイデアの）プレゼン",
           "emoji": "🎤",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "judge",
@@ -7195,7 +7233,8 @@
         {
           "en": "waterproof",
           "ja": "みずに つよい・ぼうすいの",
-          "emoji": "☔"
+          "emoji": "☔",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, It didn't work well, so we changed the design. Today is the Invention Pitch! Teams from all over the city come to Tess's lab. One team has a hat that plays music. Another team has shoes that light up at night. The judges are Nova and Ms. Lin. Our team is next. Riko stands up and says, Hello, judges! This is an invention that helps older people carry bags. Say it with me. This is an invention that helps older people carry bags. Wonderful! Haru says, Let me show you how it works. Mr. Shell walks, and the bag follows him. Kiko says, Thank you for listening. Do you have any questions? Let's read our pitch. \"Hello, judges! This is the Follow-Me Bag. Here is the problem. Hill Street is steep, and shopping bags are heavy. Here is our idea. The bag uses sensors to find a band on your wrist, so it follows you everywhere. We tested it two times. The first test didn't work well, so we changed the design. Now it climbs the whole hill. Mr. Shell uses it every day. Thank you for listening!\" How many times did they test the bag? Two times. Who uses it every day? Mr. Shell. Then Nova asks, What happens in the rain? Riko says, The bag is waterproof. The judges smile and give us the Best Helper Prize! Look at your Expo Pass. The third star badge is shining! Now, phonics. Let's review. Electric. Say LEC strongly. Fantastic. Say TAS strongly. Transmit. Trans means across. Transmit means send across. Autosave. Auto means self. The computer saves your work by itself. Great job, inventors! Next time, we talk about robots, their good points and their problems.",
@@ -7710,22 +7749,26 @@
           "en": "good point",
           "ja": "いい ところ",
           "emoji": "👍",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "dangerous",
           "ja": "きけんな",
-          "emoji": "⚠️"
+          "emoji": "⚠️",
+          "abstract": true
         },
         {
           "en": "energy",
           "ja": "エネルギー",
-          "emoji": "⚡"
+          "emoji": "⚡",
+          "abstract": true
         },
         {
           "en": "feeling",
           "ja": "きもち",
-          "emoji": "💗"
+          "emoji": "💗",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, This is an invention that helps older people carry bags. Today, we visit the Robot Station. Many robots are resting and charging here. Kiko asks Nova, What are the good points of robots? Nova says, Beep! Robots can do hard jobs for you. We work at night, and we check bridges in the rain. Then Haru says, One good point is that robots never get tired. One problem is that they can break. Say it with me. One good point is that robots never get tired. One problem is that they can break. Very good! Nova nods. That's true. I need energy every day, and sometimes I need repairs. And I can't give you a warm hug like a friend. I ask, What do you think about robots? Let's read the big sign at the Robot Station. \"Robots in the City of Tomorrow. There are about two thousand robots in our city. They clean streets, drive buses, and check bridges at night. Robots never get tired, and they can do jobs that are dangerous for people. But robots can break, and they need a lot of energy. They also cannot understand feelings the way friends do. That is why robots and people work together here. Robots do the heavy jobs, and people make the big decisions.\" How many robots are there in the city? About two thousand. Who makes the big decisions? People do. Is this sign mostly facts or opinions? It's mostly facts. Now, phonics. Today, we read short words made of capital letters. Say each letter clearly. AI. A, I. It means artificial intelligence. USB. U, S, B. TV. T, V. PC. P, C. Good job! Next time, let's talk about screens.",
@@ -8208,7 +8251,7 @@
           "en": "Stretch your arms up high.",
           "ja": "うでを 上に 高く のばして。",
           "action": "りょううでを 上に のばす",
-          "emoji": "🙆"
+          "emoji": "🙌"
         }
       ],
       "phonics": {
@@ -8237,18 +8280,20 @@
         {
           "en": "screen",
           "ja": "がめん",
-          "emoji": "📱",
+          "emoji": "🖥️",
           "core": true
         },
         {
           "en": "break",
           "ja": "やすみ・きゅうけい",
-          "emoji": "☕"
+          "emoji": "☕",
+          "abstract": true
         },
         {
           "en": "useful",
           "ja": "べんりな・やくに たつ",
-          "emoji": "🧰"
+          "emoji": "🧰",
+          "abstract": true
         },
         {
           "en": "sunlight",
@@ -8756,22 +8801,26 @@
           "en": "post",
           "ja": "（ネットに）とうこうする・のせる",
           "emoji": "📮",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "online",
           "ja": "ネットで・オンラインで",
-          "emoji": "🌐"
+          "emoji": "🌐",
+          "abstract": true
         },
         {
           "en": "safe",
           "ja": "あんぜんな",
-          "emoji": "🛡️"
+          "emoji": "🛡️",
+          "abstract": true
         },
         {
           "en": "grown-up",
           "ja": "おとな",
-          "emoji": "🧑"
+          "emoji": "🧑",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Screens are useful, but we need breaks. Today, we visit the City Library. Children in this city share pictures and stories on the Kids Board. Birimo takes a photo and says, I'm going to post it on the Kids Board! Post（とうこうする） means put something online for other people to see. Riko looks at the photo. Wait! I can see your house number in the photo. Haru says, Think before you post. Say it with me. Think before you post. Great! Haru adds, Don't share your address or school name online. Birimo says, Oops! I didn't think about that. I'll choose a different photo. Nova says, Beep! And if something feels wrong, tell a grown-up. Let's read the rules of the Kids Board. \"Kids Board Rules. One: Think before you post. Once you post something, many people can see it, and it is hard to take back. Two: Never share your address, your phone number, or your school name. Three: Be kind. Write only things you would say to someone's face. Four: Some people online are not who they say they are. Never meet people from the internet. Five: If something feels wrong, tell a grown-up right away.\" What should you never share? Your address, your phone number, or your school name. Who should you tell when something feels wrong? A grown-up. Is rule three a fact or an opinion? It's a rule, and a very good one! Now, phonics. Some short words have numbers or letters. 3D. We say three D. It means you can see something from every side. VR. V, R. LED. L, E, D. Our classroom lights are LED lights. GPS. G, P, S. A GPS helps you find the way. Next time, we meet the AI Helper.",
@@ -9241,7 +9290,7 @@
           "en": "Count spider legs on your fingers.",
           "ja": "クモの あしを ゆびで かぞえて。",
           "action": "ゆびを 1本ずつ おって 8まで かぞえる",
-          "emoji": "🕷️"
+          "emoji": "🧮"
         },
         {
           "en": "Tap your head and think.",
@@ -9277,12 +9326,14 @@
           "en": "check",
           "ja": "たしかめる",
           "emoji": "🔍",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "librarian",
           "ja": "としょかんの せんせい・ししょ",
-          "emoji": "📚"
+          "emoji": "📚",
+          "abstract": true
         },
         {
           "en": "spider",
@@ -9292,7 +9343,8 @@
         {
           "en": "website",
           "ja": "ウェブサイト",
-          "emoji": "💻"
+          "emoji": "💻",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Think before you post. Today, we go back to the City Library. There is an AI Helper on a big screen. You can ask it questions. Kiko is doing her homework about spiders. She asks the AI Helper, How many legs do spiders have? The AI Helper says, Spiders have six legs. Haru asks, Is that answer right? Let's check it in a book. Riko opens a big book about insects and spiders. It says spiders have eight legs! Nova says, Beep! AI can make mistakes, too. Even I make mistakes sometimes. Kiko says, AI can help us, but we should check the answers. Say it with me. AI can help us, but we should check the answers. Well done! Let's read the sign next to the AI Helper. \"How to Use the AI Helper. The AI Helper can answer questions, explain hard words, and give you ideas. It is fast and friendly. But sometimes it makes mistakes, and it can sound sure even when it is wrong. So check important answers in two places, like a book and a museum website. Ask a teacher or a librarian, too. Remember, the AI Helper can help you think, but your own thinking is the most important part.\" How many places should you check? Two places. Who else can you ask? A teacher or a librarian. Is it a fact that spiders have eight legs? Yes, it is. Now, phonics. Some short words are read as one word. NASA. We say NASA, not N, A, S, A. STEM. We say STEM. It means science, technology, engineering, and math. Other short words use letters. ID. I, D. DIY. D, I, Y. It means do it yourself. Next time, let's have a Technology Talk!",
@@ -9766,7 +9818,7 @@
           "en": "Nod when you agree.",
           "ja": "さんせいの ときは うなずいて。",
           "action": "大きく うなずく",
-          "emoji": "🙂"
+          "emoji": "↕️"
         },
         {
           "en": "Hold up your Expo Pass.",
@@ -9805,17 +9857,20 @@
           "en": "technology",
           "ja": "テクノロジー・かがく ぎじゅつ",
           "emoji": "💻",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "helpful",
           "ja": "やくに たつ",
-          "emoji": "🤝"
+          "emoji": "🤝",
+          "abstract": true
         },
         {
           "en": "save time",
           "ja": "じかんを せつやくする",
-          "emoji": "⏱️"
+          "emoji": "⏱️",
+          "abstract": true
         },
         {
           "en": "tool",
@@ -10326,7 +10381,8 @@
           "en": "prediction",
           "ja": "よそう",
           "emoji": "🔮",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "medicine",
@@ -10341,7 +10397,8 @@
         {
           "en": "healthy",
           "ja": "けんこうに いい",
-          "emoji": "🥦"
+          "emoji": "🥦",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, I think technology is helpful because it saves time. However, we shouldn't use it too much. Today, Nova takes us to a new place. It's Tomorrow Hall, a museum of predictions. A prediction is a guess about the future. On the walls, there are big screens with pictures of the year 2050. Nova floats to the first screen and says, Beep! In 2050, people will probably live longer. Say it with me. In 2050, people will probably live longer. Excellent! Riko asks, Why do you think so? Nova answers, Because medicine will be better, and people will eat healthier food. Kiko asks, What will life be like in 2050? Haru says, I think we'll travel to the moon for vacation. Birimo says, I think robots will probably cook all my snacks! Let's read the card under the screen. \"Prediction Number One. In 2050, people will probably live longer than today. Why? Doctors are learning more every year. New medicine can stop many illnesses early. Many people also exercise more and eat more vegetables. But nobody can see the future for sure. A prediction is not a fact. It is a smart guess with good reasons. What do you think? Write your own prediction on a paper star and stick it on the wall!\" Is a prediction a fact? No, it's a smart guess. What do people eat more of? Vegetables. Doctors are learning more every year. Is this a fact or an opinion? It's a fact. Now, phonics. Today, we listen to fast, friendly English. I'm gonna try it. Gonna means going to. We're gonna be late. I wanna see the robot. Wanna means want to. Do you wanna play? Friends talk like this, but when we write, we use going to and want to. Let's make a prediction star together!",
@@ -10836,17 +10893,20 @@
         {
           "en": "classroom",
           "ja": "きょうしつ",
-          "emoji": "🏫"
+          "emoji": "🏫",
+          "abstract": true
         },
         {
           "en": "outside",
           "ja": "そとで",
-          "emoji": "🌳"
+          "emoji": "🌳",
+          "abstract": true
         },
         {
           "en": "miss",
           "ja": "（いなくて）さびしく おもう",
-          "emoji": "🥺"
+          "emoji": "🥺",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, In 2050, people will probably live longer. Today, we visit the second room in Tomorrow Hall. It looks like a classroom, but there are no desks! There is a robot teacher with a friendly face, and a big window that shows a rainforest. Nova says, Beep! In the future, students might learn at home with robots. Say it with me. Students might learn at home with robots. Great! Kiko says, That might be fun, but I'd miss my friends. Haru asks, What will schools be like in the future? Riko answers, Maybe classes will be outside, in gardens and forests. Birimo says, Maybe lunch will be four hours long! Everyone laughs. Let's read the poster on the wall. \"Schools in the Future: Three Ideas. Idea one: Students might learn at home with robot teachers. They can study at their own speed. Idea two: Classes might happen outside more often. Students can learn about plants by touching real plants. Idea three: Students might visit faraway places on screens and talk with children around the world. But one thing will not change. Friends and teachers help us learn and grow.\" What is idea two? Classes might happen outside more often. What will not change? Friends and teachers help us learn and grow. Students might learn at home. Is this a fact or an opinion? It's a prediction, so it's not a fact yet. Now, phonics. Here is more fast, friendly English. You gotta see this. Gotta means got to. I gotta go now. It's kinda cool. Kinda means kind of. I'm kinda tired. We hear these words with friends, but we write got to and kind of. See you next time in Tomorrow Hall!",
@@ -11305,7 +11365,7 @@
           "en": "Slide down like Birimo.",
           "ja": "ビリモみたいに すべりおりて。",
           "action": "すべりだいを すべる まね",
-          "emoji": "🛝"
+          "emoji": "⬇️"
         },
         {
           "en": "Open a round window.",
@@ -11337,7 +11397,8 @@
           "en": "roof",
           "ja": "やね",
           "emoji": "🏠",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "garden",
@@ -11347,7 +11408,8 @@
         {
           "en": "design",
           "ja": "せっけいする・デザインする",
-          "emoji": "✏️"
+          "emoji": "✏️",
+          "abstract": true
         },
         {
           "en": "tank",
@@ -11541,7 +11603,7 @@
                 "Birimo, what will your future home have?",
                 "It will have a slide from my bedroom to the kitchen!"
               ],
-              "emoji": "🛝"
+              "emoji": "🤸"
             }
           },
           {
@@ -11626,7 +11688,7 @@
                 "Slide down like Birimo.",
                 "Open a round window."
               ],
-              "emoji": "🛝"
+              "emoji": "🤸"
             },
             "pauseMs": 4000
           },
@@ -11844,7 +11906,8 @@
           "en": "energy",
           "ja": "エネルギー",
           "emoji": "⚡",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "wind",
@@ -11854,7 +11917,8 @@
         {
           "en": "smoke",
           "ja": "けむり",
-          "emoji": "💨"
+          "emoji": "💨",
+          "abstract": true
         },
         {
           "en": "planet",
@@ -12357,12 +12421,13 @@
           "en": "plan",
           "ja": "けいかく",
           "emoji": "🗺️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "map",
           "ja": "ちず",
-          "emoji": "📍"
+          "emoji": "🗺️"
         },
         {
           "en": "bench",
@@ -12372,7 +12437,8 @@
         {
           "en": "badge",
           "ja": "バッジ",
-          "emoji": "🏅"
+          "emoji": "🏅",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, If we use clean energy, the air will be cleaner. Today is presentation day in Tomorrow Hall! The friends made a big map of their own future city. Now they stand in front of everyone. Kiko starts. In our future city, there will be many parks and quiet buses. Say it with me. In our future city, there will be many parks and quiet buses. Wonderful! Haru gives a reason. One reason is that clean air is good for everyone. Riko adds, There will be a library which floats in the sky. Birimo says, There will be a giant cake shop, of course! Then he asks, Nova, what will there be in your future city? Nova answers, There will be benches and gentle hills for older people. Let's read their plan. \"Our Future City Plan. In our future city, there will be many parks and quiet buses. The buses will run on clean energy. Every home will have a roof garden, and the streets will have solar trees for shade. There will be a sky library, a big sports field, and benches for older people. One problem is that it will cost a lot of money. So we will build the city little by little, together.\" What will the buses run on? Clean energy. What is one problem? It will cost a lot of money. Nova beeps happily. The fifth star badge on our Expo Passes is shining! Now, phonics. Let's review. I'm gonna try it. Gonna means going to. USB. We say U, S, B, one letter at a time. Futuristic. Say fu-tu-RIS-tic. Transport. Trans means across, so we carry things across. Automatic. Auto means self. Only one more badge to go!",
@@ -12859,22 +12925,24 @@
           "en": "casual",
           "ja": "くだけた・ふだんの",
           "emoji": "😎",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "note",
           "ja": "メモ",
-          "emoji": "📝"
+          "emoji": "🗒️"
         },
         {
           "en": "full",
           "ja": "（はぶかない）ぜんぶの",
-          "emoji": "✅"
+          "emoji": "✅",
+          "abstract": true
         },
         {
           "en": "arm",
           "ja": "うで",
-          "emoji": "🦾"
+          "emoji": "💪"
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, In our future city, there will be many parks and quiet buses. Today, we visit Tess and Sprocket again. Tess is fixing a robot arm in her lab. She talks very fast. Tess says, I'm gonna try it! Haru looks confused. Gonna? What does that mean? Nova says, Beep! Gonna is a short way to say going to. Say it with me. \"I'm gonna try it!\" means \"I'm going to try it.\" Great job! Then Tess asks, Do you wanna play a robot game? Riko answers, Sure! I'm gonna win! Let's read the note on the lab wall. \"Fast Friend Talk, by Tess. When I talk with my friends, I often use short words. Gonna means going to. Wanna means want to. Gotta means got to. Kinda means kind of. We say these words with friends, but we write going to and want to. In a letter, a report, or a test, please use the full words. Then people all around the world can understand you. Sprocket only says woof, so he doesn't need this note!\" What does wanna mean? Want to. When do we use the full words? In a letter, a report, or a test. Gonna means going to. Is this a fact or an opinion? It's a fact. Birimo says, I'm gonna eat lunch now! Ha ha. Remember, gonna is fine with friends, but not in your notebook. Now, phonics. We're gonna be late. Do you wanna play? TV. We say T, V. Electric. Say e-LEC-tric. Transform. Trans means change, so transform means change shape. Autograph. Auto means self, so it's your own name. Have fun talking with your friends!",
@@ -13375,12 +13443,14 @@
           "en": "article",
           "ja": "きじ",
           "emoji": "📰",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "main idea",
           "ja": "いちばん だいじな こと",
-          "emoji": "💡"
+          "emoji": "💡",
+          "abstract": true
         },
         {
           "en": "seed",
@@ -13390,7 +13460,8 @@
         {
           "en": "soil",
           "ja": "つち",
-          "emoji": "🟫"
+          "emoji": "🟫",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, \"I'm gonna try it!\" means \"I'm going to try it.\" Today, Nova gives us the city newspaper, The Tomorrow Times. Let's read the top article together. \"Tree Robot Helps Bald Mountain. Last spring, a small robot named Rooty went to work on Bald Mountain. Strong winds knocked down the trees there five years ago. Rooty can dig a hole, plant a seed, and give it water. It plants three hundred trees a day. It uses a camera to find good soil. Some people worry that robots will take people's jobs. But here, local children plant trees with Rooty every weekend. Now the mountain is turning green again.\" Kiko says, This article is about a robot that plants trees. Say it with me. This article is about a robot that plants trees. Excellent! Riko asks, What's the main idea? Haru answers, The main idea is that robots can help nature. Where did the robot plant the trees? It planted them on a mountain. How many trees does Rooty plant a day? Three hundred. Some people worry about jobs. Is this a fact or an opinion? It's a fact that some people feel this way. Birimo says, I think Rooty is the best robot ever! That's an opinion. Good readers always find the main idea first. Then they carefully look for details, like numbers, names, and places. Now, phonics. You gotta see this. Gotta means got to. GPS. We say G, P, S. It helps us find places. Scientific. Say sci-en-TIF-ic. Transmission. Trans means across, so it sends something across. Automation. Auto means self. Keep reading, everyone!",
@@ -13873,22 +13944,26 @@
           "en": "proposal",
           "ja": "きかくしょ・ていあん",
           "emoji": "📄",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "invention",
           "ja": "はつめい",
-          "emoji": "💡"
+          "emoji": "💡",
+          "abstract": true
         },
         {
           "en": "spelling",
           "ja": "つづり",
-          "emoji": "🔤"
+          "emoji": "🔤",
+          "abstract": true
         },
         {
           "en": "mistake",
           "ja": "まちがい",
-          "emoji": "🤦"
+          "emoji": "🤦",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, This article is about a robot that plants trees. Today, we write invention proposals for the Expo. Tess says, A good proposal tells the name, what it does, how it works, who it helps, and one problem. Kiko has an idea. My invention is a pencil that checks spelling. It will help students write better. Say it with me. My invention is a pencil that checks spelling. It will help students write better. Super! Let's read Kiko's proposal. \"Invention Proposal: The Spell Pencil. My invention is a pencil that checks spelling. It will help students write better. It has a tiny light that turns red when I make a mistake. A small computer inside the pencil knows many words. It does not fix the mistake for you. You think and fix it yourself, so you learn. One problem is that it might be expensive. We can use cheap parts and share the pencils in class.\" Who will the Spell Pencil help? Students. When does the light turn red? When you make a mistake. Why doesn't it fix mistakes? Because you learn more when you fix them yourself. Haru wants to make a shoe that cleans the floor. Birimo wants a lunch box that sings! Now it's your turn. Write about eighty words. Tell the name, the job, how it works, who it helps, and one problem. Now, phonics. It's kinda cool. Kinda means kind of. STEM. We say it like one word, STEM. It means science, technology, engineering, and math. Energetic. Say en-er-JET-ic. Translation. Trans means across, from one language to another. Autocorrect. Auto means self. Happy writing, inventors!",
@@ -14326,7 +14401,7 @@
           "en": "Walk down the stone stairs.",
           "ja": "いしの かいだんを おりて。",
           "action": "その ばで ゆっくり かいだんを おりる まね",
-          "emoji": "🪜"
+          "emoji": "⬇️"
         },
         {
           "en": "Knock on the old door.",
@@ -14371,7 +14446,8 @@
           "en": "stairway",
           "ja": "かいだん",
           "emoji": "🪜",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "door",
@@ -14386,7 +14462,8 @@
         {
           "en": "hallway",
           "ja": "ろうか",
-          "emoji": "🏛️"
+          "emoji": "🏛️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, My invention is a pencil that checks spelling. It will help students write better. Today, Nova takes us on a goodbye tour of the city. We ride the bus that drives itself. We wave to the street-cleaning robots and the Sun Tower. In Solar Tree Park, a little green robot is busy. Haru says, This is a robot that waters flowers. One good point is that it saves water. Say it with me. This is a robot that waters flowers. One good point is that it saves water. Perfect! We also visit our friends. Ms. Lin is a person who designs games. Tess is a girl who invents robots. Then Nova takes us to the city square. Under the square, there is an old stone stairway. At the bottom, there is a wooden door with a big clock on it. Kiko asks, What's behind that old door? Nova says, I'm not sure. It has been closed for a long time. Let's read the sign on the door. \"This door opens to a very long hallway. Each room in the hallway shows a different time. Some rooms are full of old toys, old houses, and old roads. People built this city with ideas from the past. To open the door, bring an idea for the future. Then the clock will tick, and the heavy wooden door will slowly open for you.\" What is behind the door? A long hallway. When will the door open? When we bring an idea for the future. Now, phonics. Let's get outta here. Outta means out of. VR. We say V, R. Magnetic. Say mag-NET-ic. Transplant. Trans means across, so we move a plant to a new place. Automatic. Auto means self. Let's get ready for the Expo!",
@@ -14834,7 +14911,7 @@
           "en": "Look! Stop! Come here! Go!",
           "ja": "見て！ とまって！ こっちに きて！ いって！",
           "action": "さいごの スピード TPR。すばやく うごく",
-          "emoji": "⚡"
+          "emoji": "👀"
         },
         {
           "en": "Show your invention to everyone.",
@@ -14885,22 +14962,26 @@
           "en": "expo",
           "ja": "はくらんかい",
           "emoji": "🎪",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "congratulations",
           "ja": "おめでとう",
-          "emoji": "🎉"
+          "emoji": "🎉",
+          "abstract": true
         },
         {
           "en": "together",
           "ja": "いっしょに",
-          "emoji": "🤝"
+          "emoji": "🤝",
+          "abstract": true
         },
         {
           "en": "future",
           "ja": "みらい",
-          "emoji": "🔭"
+          "emoji": "🔭",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, This is a robot that waters flowers. One good point is that it saves water. Today is the big day. It's the World 30 Invention Expo! It's also our nine hundredth lesson! The city square is full of tables and lights. Mr. Shell shows the Follow-Me Bag. Kiko shows the Spell Pencil. Haru shows his floor-cleaning shoe, and Birimo shows a lunch box that sings. Tess and Sprocket cheer for everyone. Nova says, Congratulations on nine hundred lessons! Then she says, The future is something that we create together. Say it with me. The future is something that we create together. Fantastic! Suddenly, the sixth star badge on our Expo Passes begins to shine. All six badges are shining! Let's read the Expo poster. \"Welcome to the World 30 Invention Expo! Today, young inventors share ideas that help people and nature. Some inventions are big, and some are small. Some worked the first time, and some needed many tests. Every inventor asked good questions, listened to friends, and never gave up. Thank you for visiting the City of Tomorrow. The future is not something we just wait for. We build it together, one idea at a time.\" What did every inventor do? They asked good questions, listened to friends, and never gave up. Is this a fact or an opinion? The future is something we build together. It's an opinion, and a good one! Look! Under the square, the clock door is opening! Tick, tock! It's the Corridor of Time! Now, phonics. Gimme five! Gimme means give me. AI. We say A, I. Futuristic. Say fu-tu-RIS-tic. Transportation. Trans means across. Automaton. Auto means self. See you in the Corridor of Time!",

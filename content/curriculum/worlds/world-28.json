@@ -50,7 +50,7 @@
           "en": "Spread your arms like a crane.",
           "ja": "ツルの ように りょうてを ひろげて。",
           "action": "りょうてを おおきく ひろげて はばたく",
-          "emoji": "🕊️"
+          "emoji": "🐦"
         },
         {
           "en": "Point at the pale colors.",
@@ -91,17 +91,20 @@
         {
           "en": "connect",
           "ja": "つなぐ",
-          "emoji": "🔗"
+          "emoji": "🔗",
+          "abstract": true
         },
         {
           "en": "country",
           "ja": "国",
-          "emoji": "🌍"
+          "emoji": "🌍",
+          "abstract": true
         },
         {
           "en": "pale",
           "ja": "（いろが）うすい",
-          "emoji": "🎨"
+          "emoji": "🎨",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Healthy body, happy mind! Today, we follow the rainbow from the Village of Springs. We climb up, up, up, above the clouds. Look! The rainbow is a huge bridge! But its colors are very pale. An old white crane flies down to meet us. Her name is Iris. She is the keeper of the bridge. She says, Welcome to the Rainbow Bridge! This bridge connects many countries. Say it with me. This bridge connects many countries. Wonderful! Kiko asks, Why are the colors so pale? Iris answers, Not many friends visit now. Let's read the sign at the bridge gate. \"Welcome to the Rainbow Bridge! This bridge connects many countries. Please walk to Friendship Plaza in the middle. Meet new friends and share your stories. Every kind word brings back one color. When all seven colors shine, the bridge will be happy again. From Iris, Keeper of the Bridge.\" Where is Friendship Plaza? In the middle of the bridge. How many colors are there? Seven. Now, phonics. Today, we listen to words we use in Japanese, too. But English sounds different! Energy. EN-er-gy. Not e-ne-ru-gi. Allergy. AL-ler-gy. Vitamin. VI-ta-min. Hamburger. HAM-bur-ger. Say the strong part loudly. Let's walk to Friendship Plaza!",
@@ -600,13 +603,15 @@
         {
           "en": "same",
           "ja": "おなじ",
-          "emoji": "🟰",
-          "core": true
+          "emoji": "👯",
+          "core": true,
+          "abstract": true
         },
         {
           "en": "different",
           "ja": "ちがう",
-          "emoji": "↔️"
+          "emoji": "↔️",
+          "abstract": true
         },
         {
           "en": "shoes",
@@ -718,7 +723,7 @@
               "items": [
                 "same"
               ],
-              "emoji": "🟰"
+              "emoji": "👯"
             },
             "pauseMs": 2000
           },
@@ -1108,12 +1113,14 @@
           "en": "country",
           "ja": "国",
           "emoji": "🌍",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "school year",
           "ja": "がっこうの 1ねん（がくねん）",
-          "emoji": "📅"
+          "emoji": "📅",
+          "abstract": true
         },
         {
           "en": "uniform",
@@ -1123,7 +1130,8 @@
         {
           "en": "classroom",
           "ja": "きょうしつ",
-          "emoji": "🏫"
+          "emoji": "🏫",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, In Japan, we take off our shoes at home. Today, we talk about school life on the bridge. Riko says, In Japan, the school year starts in April. How about in your country? Say it with me. How about in your country? Wonderful! Amara says, At my school, the school year starts in January. Mateo says, In Mexico, it starts in late August. Aino says, In Finland, children start school at seven. Kiko is surprised. Seven? Wow! Then Haru says, In Japan, we clean our classroom. Mateo says, That's cool! Let's read Amara's school card. \"Jambo! I'm Amara. At my school, the school year starts in January. We wear green uniforms. Our first class starts at eight. My favorite subject is science, because I love the stars. After school, I go running with my friends. How about in your country? Please tell me!\" When does Amara's school year start? In January. What is her favorite subject? Science. Now, phonics. These words sound different in English, too. Idea. i-DE-a. Not a-i-de-a. Piano. pi-AN-o. Museum. mu-SE-um. Volunteer. vol-un-TEER. The strong part is in the middle or at the end. Let's ask our new friends more questions!",
@@ -1620,7 +1628,8 @@
           "en": "interesting",
           "ja": "おもしろい・きょうみぶかい",
           "emoji": "🤔",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "chopsticks",
@@ -1630,12 +1639,13 @@
         {
           "en": "tortilla",
           "ja": "トルティーヤ",
-          "emoji": "🌮"
+          "emoji": "🫓"
         },
         {
           "en": "way",
           "ja": "やりかた",
-          "emoji": "🛤️"
+          "emoji": "🛤️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, How about in your country? Today, it's lunchtime on the bridge. Everyone opens a lunch box. Haru uses chopsticks. Mateo eats a tortilla with his hands. He says, In Mexico, I eat tortillas with my hands. Kiko says, That's interesting! We do it differently（ちがう やりかたで）. We use chopsticks. Say it with me. That's interesting! We do it differently. Great! Mateo asks, Can you show me? Haru shows him how to hold chopsticks. Then Mateo shows Haru how to fold a tortilla. Riko says, Let's try it your way! Aino says, At my school, lunch is free for everyone. Let's read today's lunch menu. \"Friendship Plaza Lunch. Today we have rice balls from Japan, tortillas with beans from Mexico, fish soup from Finland, and chapati from Kenya. You can use chopsticks, a fork, a spoon, or your hands. Try something new today! For dessert, there is vanilla ice cream.\" What is from Finland? Fish soup. What is for dessert? Vanilla ice cream. Now, phonics. Vanilla. va-NIL-la. Pajamas. pa-JA-mas. Spaghetti. spa-GHET-ti. Macaroni. mac-a-RO-ni. Say the strong part loudly and a little longer. Let's try new food together!",
@@ -2097,7 +2107,7 @@
           "en": "Count the colors with your fingers.",
           "ja": "ゆびで いろを かぞえて。",
           "action": "ゆびを 1ぽんずつ おって かぞえる",
-          "emoji": "🖐️"
+          "emoji": "🧮"
         }
       ],
       "phonics": {
@@ -2127,12 +2137,14 @@
           "en": "both",
           "ja": "りょうほうの・どちらも",
           "emoji": "👫",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "celebrate",
           "ja": "おいわいする",
-          "emoji": "🎉"
+          "emoji": "🎉",
+          "abstract": true
         },
         {
           "en": "chart",
@@ -2647,17 +2659,20 @@
         {
           "en": "salmon",
           "ja": "さけ（さかな）",
-          "emoji": "🐟"
+          "emoji": "🐟",
+          "abstract": true
         },
         {
           "en": "salty",
           "ja": "しょっぱい",
-          "emoji": "🧂"
+          "emoji": "🧂",
+          "abstract": true
         },
         {
           "en": "inside",
           "ja": "なかに",
-          "emoji": "📦"
+          "emoji": "📦",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, In both countries, people celebrate New Year. Today, Kiko opens her lunch box. Mateo points and asks, What's that? Kiko says, Onigiri is a kind of rice ball. Say it with me. Onigiri is a kind of rice ball. Wonderful! Kiko says, You can put salmon or umeboshi inside. Aino asks, What's it like? Haru says, It's salty and delicious. Then Birimo eats one, two, three, four onigiri! Birimo, slow down! Let's read Kiko's food cards. \"Japanese Food Cards. Onigiri is a kind of rice ball. You can put salmon, tuna, or umeboshi inside. Umeboshi is a sour pickled plum. Miso soup is a kind of soup. It has tofu and green onions in it. Mochi is a kind of rice cake. It is soft and sticky. Enjoy!\" What is umeboshi? A sour pickled plum. What is in the miso soup? Tofu and green onions. Now, phonics. English speakers use some Japanese words, too! Sushi. We write s h i for shi. Tofu. We write f u for fu. Tempura. Before p, we write m, not n. Bento. It's a boxed lunch. Let's explain more Japanese food to our friends!",
@@ -3152,22 +3167,26 @@
           "en": "wrap",
           "ja": "つつむ",
           "emoji": "🎁",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "cloth",
           "ja": "ぬの",
-          "emoji": "🧣"
+          "emoji": "🧵",
+          "abstract": true
         },
         {
           "en": "carry",
           "ja": "はこぶ",
-          "emoji": "👜"
+          "emoji": "👜",
+          "abstract": true
         },
         {
           "en": "tie",
           "ja": "むすぶ",
-          "emoji": "🎀"
+          "emoji": "🎀",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Onigiri is a kind of rice ball. Today, Kiko takes out a beautiful square cloth. Amara asks, What is it used for? Kiko says, A furoshiki is used for wrapping things. Say it with me. A furoshiki is used for wrapping things. Great! It's made of cloth. You can carry a lunch box in it. Kiko ties the corners, and it becomes a bag! Haru shows a paper fan. It's used for cooling your face. Riko shows chopsticks. They're used for eating. Let's read the labels at the Japan table. \"Japanese Tools. Furoshiki: It's used for wrapping and carrying things. It's made of cloth. You can use it again and again. Uchiwa: It's a paper fan. It's used for cooling your face on hot days. Chopsticks: They're used for eating. Please touch them and try!\" What is a furoshiki made of? Cloth. What is an uchiwa used for? Cooling your face. Now, phonics. These Japanese words are English words, too! Origami. In English, we say o-ri-GA-mi. Futon. We write f u for fu. Kimono. ki-MO-no. Emoji. We write j i for ji. Let's wrap something together!",
@@ -3664,7 +3683,8 @@
         {
           "en": "season",
           "ja": "きせつ",
-          "emoji": "🗓️"
+          "emoji": "🗓️",
+          "abstract": true
         },
         {
           "en": "leaf",
@@ -3674,7 +3694,8 @@
         {
           "en": "visit",
           "ja": "たずねる・おとずれる",
-          "emoji": "✈️"
+          "emoji": "✈️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, A furoshiki is used for wrapping things. Today, our new friends ask, When is the best time to visit Japan? Riko shows a photo of pink trees. You can see cherry blossoms in spring. Say it with me. You can see cherry blossoms in spring. Wonderful! Haru says, In summer, you can watch fireworks. Kiko says, I think fall is the best. The leaves turn red. Aino says, In Finland, the summer days are very long. Let's read Riko's season guide. \"Japan in Four Seasons. In spring, you can see cherry blossoms. People have picnics under the trees. In summer, you can watch fireworks and write wishes for Tanabata. In fall, the leaves turn red and yellow. In winter, you can see snow festivals in the north. Every season is special!\" What can you see in spring? Cherry blossoms. What do people write for Tanabata? Wishes. Now, phonics. These words came from Japan. Haiku. A short Japanese poem. Karaoke. In English, people say carry-OH-key. Tsunami. A very big wave from the sea. We write t s u. Samurai. SA-mu-rai. Let's write a haiku about spring!",
@@ -4116,7 +4137,7 @@
           "en": "Stand up and wave.",
           "ja": "たって てを ふって。",
           "action": "たちあがって てを ふる",
-          "emoji": "🙋"
+          "emoji": "👋"
         },
         {
           "en": "Draw a river in the air.",
@@ -4174,7 +4195,8 @@
         {
           "en": "temple",
           "ja": "おてら",
-          "emoji": "🛕"
+          "emoji": "🛕",
+          "abstract": true
         },
         {
           "en": "festival",
@@ -4672,12 +4694,14 @@
           "en": "guide",
           "ja": "あんない",
           "emoji": "🗺️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "show around",
           "ja": "あんないして まわる",
-          "emoji": "🚶"
+          "emoji": "🚶",
+          "abstract": true
         },
         {
           "en": "shrine",
@@ -4687,7 +4711,8 @@
         {
           "en": "wish",
           "ja": "ねがいごと",
-          "emoji": "🌠"
+          "emoji": "🌠",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Let me tell you about my town. Today, we make a Japan guide video with Iris's camera. Birimo is the camera operator. Kiko smiles at the camera and says, Welcome to Japan! Let me show you around. Say it with me. Welcome to Japan! Let me show you around. Fantastic! Riko shows a picture of a shrine. This is a shrine. You can make a wish here. Haru shows tempura and onigiri. At the end, everyone waves. Thank you for watching! See you in Japan! Oh no, Birimo's camera is upside down! Let's try again. Let's read the video plan. \"Japan Guide Video Plan. Scene one: Kiko says welcome. Scene two: Riko shows a shrine. Scene three: Haru explains tempura and onigiri. Scene four: Everyone shows origami and emoji cards. Last scene: Everyone waves and says goodbye. Camera: Birimo. Please hold the camera the right way!\" Who shows a shrine? Riko. Who holds the camera? Birimo. After the video, an orange light runs across the bridge. The second color is back! Now, phonics review. Tempura. Before p, write m. Emoji. We write j i. Tsunami. We write t s u. Allergy. AL-ler-gy. Museum. mu-SE-um. Two colors are back. Let's keep going!",
@@ -5148,13 +5173,13 @@
           "en": "Fan yourself. It's hot!",
           "ja": "あおいで。あついね！",
           "action": "てで かおを ぱたぱた あおぐ",
-          "emoji": "🌞"
+          "emoji": "🥵"
         },
         {
           "en": "Hold up four fingers for four seasons.",
           "ja": "4つの きせつ、ゆびを 4ほん たてて。",
           "action": "ゆびを 4ほん たてる",
-          "emoji": "🍂"
+          "emoji": "4️⃣"
         }
       ],
       "phonics": {
@@ -5184,17 +5209,20 @@
           "en": "season",
           "ja": "きせつ",
           "emoji": "🍂",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "reason",
           "ja": "りゆう",
-          "emoji": "💭"
+          "emoji": "💭",
+          "abstract": true
         },
         {
           "en": "best",
           "ja": "いちばん いい",
-          "emoji": "🏆"
+          "emoji": "🏆",
+          "abstract": true
         },
         {
           "en": "snow",
@@ -5674,7 +5702,8 @@
           "en": "opinion",
           "ja": "いけん",
           "emoji": "💬",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "school lunch",
@@ -5684,7 +5713,8 @@
         {
           "en": "tray",
           "ja": "トレー・おぼん",
-          "emoji": "🍽️"
+          "emoji": "🍽️",
+          "abstract": true
         },
         {
           "en": "delicious",
@@ -6135,7 +6165,7 @@
           "en": "Nod your head slowly.",
           "ja": "ゆっくり うなずいて。",
           "action": "ゆっくり 2かい うなずく",
-          "emoji": "🙂"
+          "emoji": "↕️"
         },
         {
           "en": "Shake hands with a friend.",
@@ -6171,22 +6201,26 @@
           "en": "agree",
           "ja": "さんせい する",
           "emoji": "🤝",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "sure",
           "ja": "たしかな",
-          "emoji": "✅"
+          "emoji": "✅",
+          "abstract": true
         },
         {
           "en": "point",
           "ja": "いいたい こと・ポイント",
-          "emoji": "👉"
+          "emoji": "👉",
+          "abstract": true
         },
         {
           "en": "idea",
           "ja": "かんがえ・アイデア",
-          "emoji": "💡"
+          "emoji": "💡",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, In my opinion, school lunch is great. Today, Iris has a question for everyone on the plaza. Which is better, a summer vacation at the sea or a winter vacation in the snow? Haru says, The sea is better. Then he asks, Do you agree? Say it with me. Do you agree? Great! Riko says, Yes, I agree. Kiko says, Me too! But Aino says, I'm not sure. I see your point, but I like winter better. Everyone smiles. It's OK to have different opinions. We listen, and we speak kindly. Let's read Iris's sign about talking rules. \"Friendship Plaza Talking Rules. Listen to the end. Don't stop your friend in the middle. Say I agree, or say I'm not sure. Use kind words, like I see your point. Give a reason for your opinion. Different ideas make our bridge brighter. Thank you!\" What should you do first? Listen to the end. What makes the bridge brighter? Different ideas. Now, phonics. Listen to the rhythm. What do you THINK of my IDEA? Of is tiny. Can I ASK a QUESTION? Can is soft. I was SURPRISED at FIRST. Was is quick. Are your REASONS the SAME? Are is weak. Different opinions, kind words!",
@@ -6634,13 +6668,13 @@
           "en": "Hold up one finger. First!",
           "ja": "ゆびを 1ぽん たてて。1つめ！",
           "action": "ひとさしゆびを たてる",
-          "emoji": "☝️"
+          "emoji": "1️⃣"
         },
         {
           "en": "Hold up two fingers. Second!",
           "ja": "ゆびを 2ほん たてて。2つめ！",
           "action": "ゆびを 2ほん たてる",
-          "emoji": "✌️"
+          "emoji": "2️⃣"
         },
         {
           "en": "Walk in place.",
@@ -6682,22 +6716,26 @@
           "en": "first",
           "ja": "1つめ・さいしょに",
           "emoji": "1️⃣",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "second",
           "ja": "2つめ・つぎに",
-          "emoji": "2️⃣"
+          "emoji": "2️⃣",
+          "abstract": true
         },
         {
           "en": "health",
           "ja": "けんこう",
-          "emoji": "💪"
+          "emoji": "💪",
+          "abstract": true
         },
         {
           "en": "another",
           "ja": "もう 1つの・ほかの",
-          "emoji": "➕"
+          "emoji": "➕",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Do you agree? Today, we learn a strong way to give an opinion. Give two reasons! Amara loves running. She walks to school every day. Haru says, I think walking to school is good. First, it's fun. Second, it's good for our health. Say it with me. First, it's fun. Second, it's good for our health. Super! First and second make your opinion clear. Mateo asks, Do you have another reason? Riko says, Yes. We can talk with friends. Let's read Amara's opinion card. \"Walking to School, by Amara. I think walking to school is great. First, it's good for my health. My legs are strong, so I can run fast in races. Second, I can see beautiful things on the way. I see birds, trees, and the morning sky. I walk with my sister every day. It's my favorite time.\" What is her first reason? It's good for her health. Who does she walk with? Her sister. Now, phonics. Listen to the rhythm. It's GOOD for our HEALTH. For is short. It's FUN to COOK with FRIENDS. To is weak. VEGETABLES are GOOD for your BODY. Are is quick. Let's ASK them to HELP. Them is soft. First, practice. Second, have fun!",
@@ -7199,7 +7237,8 @@
         {
           "en": "outside",
           "ja": "そとで",
-          "emoji": "🌳"
+          "emoji": "🌳",
+          "abstract": true
         },
         {
           "en": "tasty",
@@ -7209,7 +7248,8 @@
         {
           "en": "speaker",
           "ja": "はっぴょうする ひと",
-          "emoji": "🎤"
+          "emoji": "🎤",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, First, it's fun. Second, it's good for our health. Today is Opinion Corner on the Rainbow Bridge! There is a little stage in the middle of Friendship Plaza. Each friend gives an opinion with two reasons. Kiko goes first. I think picnics are the best. First, the food is tasty. Second, we can play outside. Say it with me. I think picnics are the best. First, the food is tasty. Second, we can play outside. Fantastic! Then Kiko says, Thank you for listening. Do you agree? Mateo says, That's a good point! Kiko says, Thank you. Look! The bridge is shining. The yellow color is back! Let's read the Opinion Corner program. \"Opinion Corner on the Bridge. Speaker one, Kiko: Picnics are the best. Speaker two, Mateo: Drawing is a great hobby. Speaker three, Aino: Everyone should try a sauna. Speaker four, Birimo: Snacks are important. Each speaker has one minute. Please listen quietly and clap at the end.\" How long does each speaker have? One minute. What is Mateo's topic? Drawing. Now, phonics. We can SEE FIREWORKS in SUMMER. Can is soft. What do you THINK of my IDEA? Of is tiny. Ninja. English speakers use this Japanese word too. Vitamin. VI-ta-min. Say the VI part strongly. Great speeches, everyone!",
@@ -7704,7 +7744,8 @@
           "en": "video call",
           "ja": "ビデオ通話",
           "emoji": "📹",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "screen",
@@ -7719,7 +7760,8 @@
         {
           "en": "finally",
           "ja": "やっと・ついに",
-          "emoji": "🎉"
+          "emoji": "🎉",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, I think picnics are the best. First, the food is tasty. Second, we can play outside. Today is a special day for Haru. Do you remember Leo? He is Haru's pen pal from the Tower of Messages. They wrote emails, but they have never talked face to face. Today, Iris turns on the big screen at Friendship Plaza. It's a video call! Leo waves from his home near the snowy mountains. Haru says, It's nice to finally see you! Say it with me. It's nice to finally see you! Wonderful! Then Haru asks, Can you hear me? Leo says, Yes, loud and clear! Sometimes the sound is bad. Then we say, Sorry, could you say that again? Let's read Iris's card about video call manners. \"Video Call Manners. Find a quiet place. Look at the camera and smile. Wave hello at the start. If the sound is bad, ask, Could you say that again? Wait for your turn to speak. Use the mute button when it's noisy. Don't share your address or your school name. Say goodbye with a wave.\" Where should you look? At the camera. What should you not share? Your address or your school name. Now, phonics. Meet you. Meet-chu! The t and the y join. Could you. Could-joo. Would you. Would-joo. Did you. Did-joo. Nice to meet you, everyone!",
@@ -8186,7 +8228,7 @@
           "en": "Flap your arms like a crane.",
           "ja": "つるの ように うでを はばたかせて。",
           "action": "りょううでを ゆっくり はばたかせる",
-          "emoji": "🕊️"
+          "emoji": "🐦"
         }
       ],
       "phonics": {
@@ -8215,8 +8257,9 @@
         {
           "en": "paper crane",
           "ja": "おりづる",
-          "emoji": "🕊️",
-          "core": true
+          "emoji": "🔊",
+          "core": true,
+          "abstract": true
         },
         {
           "en": "gift",
@@ -8226,12 +8269,14 @@
         {
           "en": "fold",
           "ja": "おる",
-          "emoji": "📄"
+          "emoji": "📄",
+          "abstract": true
         },
         {
           "en": "forever",
           "ja": "ずっと・えいえんに",
-          "emoji": "♾️"
+          "emoji": "♾️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, It's nice to finally see you! Today, Kiko has a surprise. Last night, she folded paper cranes for our new friends. She gives one to Amara. I've made this for you. It's a paper crane. Say it with me. I've made this for you. It's a paper crane. Beautiful! Amara asks, What is it made of? Kiko says, It's made of paper. In Japan, cranes mean long life. Amara says, Thank you! I'll keep it forever. Then Iris laughs. Iris is a crane, too! She says, Now I have many little sisters! Let's read the card with the cranes. \"To Aino, Amara, and Mateo. These are paper cranes. They are a kind of origami. We made them from one square of paper. No scissors and no glue! In Japan, people sometimes fold one thousand cranes for a wish. Our wish is easy. Please keep in touch! From Kiko and friends.\" How many cranes do people fold for a wish? One thousand. What is their wish? Keep in touch. Now, phonics. A kind of. A-kind-of. The words hold hands. Made of. Made-of. Put it on. Pu-ti-ton. Keep in touch. Kee-pin-touch. Let's fold a crane together!",
@@ -8682,19 +8727,19 @@
           "en": "Freeze! Did you hear that?",
           "ja": "とまって！ いまの きこえた？",
           "action": "ぴたっと とまって みみを すます",
-          "emoji": "🫢"
+          "emoji": "👂"
         },
         {
           "en": "Tiptoe quietly.",
           "ja": "しずかに つまさきで あるいて。",
           "action": "つまさきで そっと あるく",
-          "emoji": "🦶"
+          "emoji": "🤫"
         },
         {
           "en": "Point up at the nest.",
           "ja": "うえの すを ゆびさして。",
           "action": "うえを ゆびさす",
-          "emoji": "🪺"
+          "emoji": "👆"
         }
       ],
       "phonics": {
@@ -8724,7 +8769,8 @@
           "en": "clue",
           "ja": "てがかり",
           "emoji": "🔍",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "scarf",
@@ -8734,12 +8780,14 @@
         {
           "en": "nest",
           "ja": "す（とりの）",
-          "emoji": "🪺"
+          "emoji": "🐣",
+          "abstract": true
         },
         {
           "en": "noise",
           "ja": "もの おと",
-          "emoji": "🔊"
+          "emoji": "🔊",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, I've made this for you. It's a paper crane. Today, there is a mystery on the bridge! Aino says, My scarf is gone! Where did it go? Do you remember the Cave of Riddles? We are good detectives now. First, Riko finds a clue. It's a blue thread on the railing. Then, everyone is quiet. Suddenly, they hear a noise. Peep, peep! Haru says, First, we found a clue. Suddenly, we heard a noise. It must be a bird! Say it with me. First, we found a clue. Suddenly, we heard a noise. It must be a bird! Excellent! Kiko looks up and says, Look! A baby bird is sleeping in it. The scarf is a warm nest! Let's read Riko's detective notes. \"The Case of the Missing Scarf. Clue one: a blue thread on the railing. Clue two: small feathers near the lamp. Clue three: a peep peep sound from above. Answer: a mother bird took the scarf. Now her baby is warm and happy. Aino says the bird can keep it. Case closed!\" What was clue two? Small feathers near the lamp. Who took the scarf? A mother bird. Now, phonics. Bus stop. Say the s sound only once. Take care. One k sound. Good day. One d sound. Hot tea. One t sound. Great detective work, everyone!",
@@ -8878,7 +8926,7 @@
               "items": [
                 "nest"
               ],
-              "emoji": "🪺"
+              "emoji": "🐣"
             },
             "pauseMs": 2000
           },
@@ -8929,7 +8977,7 @@
                 "Look! A baby bird is sleeping in it.",
                 "Aww. OK, little bird, you can keep my scarf. Take care!"
               ],
-              "emoji": "🪺"
+              "emoji": "🐣"
             }
           },
           {
@@ -9232,22 +9280,26 @@
           "en": "experience",
           "ja": "けいけん",
           "emoji": "🌟",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "ever",
           "ja": "いままでに",
-          "emoji": "❓"
+          "emoji": "❓",
+          "abstract": true
         },
         {
           "en": "never",
           "ja": "いちども ～ない",
-          "emoji": "🚫"
+          "emoji": "🚫",
+          "abstract": true
         },
         {
           "en": "since",
           "ja": "～から ずっと",
-          "emoji": "⏳"
+          "emoji": "⏳",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, First, we found a clue. Suddenly, we heard a noise. It must be a bird! Today, we talk about experiences. Do you remember the Cloudtop Railway? We asked, Have you ever seen a rainbow train? Now, Haru asks Mateo, Have you ever made sushi? Say it with me. Have you ever made sushi? Great! Mateo says, No, I haven't. But I've made tacos many times! Then Mateo says, I've played soccer since I was six. In the Village of Springs, we learned since. Do you remember? Amara says, I've never seen snow. Aino smiles and says, You should come to Finland! Let's read the bingo card on the plaza. \"Experience Bingo. Find a friend for each box. Have you ever seen snow? Have you ever ridden a train above the clouds? Have you ever made a paper crane? Have you ever been on a stage? Have you ever eaten tacos? Write your friend's name in the box. Get five in a row and shout, Bingo!\" How many in a row for bingo? Five. What do you write in the box? Your friend's name. Now, phonics. Don't you. Don-chu. The t and the y join. Take off. Tay-koff. All over. Aw-low-ver. This summer. Say the s sound only once. Have you ever played bingo in English?",
@@ -9697,7 +9749,7 @@
           "en": "Swing the kendama ball up.",
           "ja": "けんだまの たまを ふりあげて。",
           "action": "てを くいっと うえに あげる",
-          "emoji": "🎯"
+          "emoji": "🤹"
         },
         {
           "en": "Catch the ball on the cup!",
@@ -9738,8 +9790,9 @@
         {
           "en": "kendama",
           "ja": "けんだま",
-          "emoji": "🎯",
-          "core": true
+          "emoji": "🔊",
+          "core": true,
+          "abstract": true
         },
         {
           "en": "practice",
@@ -9749,12 +9802,14 @@
         {
           "en": "difficult",
           "ja": "むずかしい",
-          "emoji": "😣"
+          "emoji": "😣",
+          "abstract": true
         },
         {
           "en": "try",
           "ja": "やって みる",
-          "emoji": "💪"
+          "emoji": "💪",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Have you ever made sushi? Today, we use two big skills from Stage 3. We explain, and we give advice. Do you remember the Green Laboratory? We said, This chair is made of wood. And in the Village of Springs, we said, You should drink more water. Now, Riko shows Aino an origami frog. It's made of paper. You should try it! Say it with me. It's made of paper. You should try it! Wonderful! Then Haru shows Mateo a kendama. This is a kendama. It's used for playing. Mateo tries, but the ball falls. Haru says, It's a little difficult. You should practice every day. Let's read the label on the kendama box. \"Kendama. A Japanese toy. It's made of wood. There is a ball on a string and three cups. Swing the ball up and catch it in a cup. It looks easy, but it's difficult at first. Practice for ten minutes every day. Soon you can do amazing tricks!\" What is it made of? Wood. How many cups are there? Three. Look! The bridge is shining. The green color is back! Now, phonics. Keep in touch. Kee-pin-touch. I want to SWIM in the SEA. To is weak. Origami. English speakers use this Japanese word too. Video. VID-e-o. Say the VID part strongly. You should try it, too!",
@@ -10218,7 +10273,7 @@
           "en": "Give yourself a pat on the back.",
           "ja": "じぶんの せなかを ぽんと たたいて。",
           "action": "かたごしに せなかを かるく たたく",
-          "emoji": "👏"
+          "emoji": "🤗"
         }
       ],
       "phonics": {
@@ -10244,22 +10299,26 @@
           "en": "journey",
           "ja": "たび",
           "emoji": "🗺️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "travel",
           "ja": "たびを する",
-          "emoji": "✈️"
+          "emoji": "✈️",
+          "abstract": true
         },
         {
           "en": "place",
           "ja": "ばしょ",
-          "emoji": "📍"
+          "emoji": "📍",
+          "abstract": true
         },
         {
           "en": "favorite",
           "ja": "いちばん すきな",
-          "emoji": "⭐"
+          "emoji": "⭐",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, It's made of paper. You should try it! Today, Iris shows us a big map on the bridge. It's a map of our journey. Look! There is the Tower of Messages, the Amber Library, and the Green Laboratory. There is the Cloudtop Railway, the Cave of Riddles, the Theater of Echoes, and the Village of Springs. Haru smiles and says, I've traveled to many places. Say it with me. I've traveled to many places. Wonderful! Riko points at the map and says, We've been to a tower, a library, a laboratory, and a cave! Kiko asks, Which place was your favorite? Birimo says, The Village of Springs. The food was so good! Let's read the words under the map. \"Stage 3 Journey Map. You started at the Tower of Messages. You wrote emails and made phone calls. You rode a train above the clouds. You solved mysteries in a dark cave. You acted in a play. You learned about health in a warm village. Now you are on the Rainbow Bridge. Well done, travelers!\" Where did they ride a train? Above the clouds. Where did they solve mysteries? In a dark cave. Now, phonics. Disappear. Dis plus appear. One s and two p's. Unnatural. Un plus natural. Two n's! Dishonest. Dis plus honest. The h is silent. Unusual. Un plus usual. Not usual at all! What an amazing journey!",
@@ -10715,7 +10774,7 @@
           "en": "Count on your fingers.",
           "ja": "ゆびで かぞえて。",
           "action": "ゆびを 1ぽんずつ おる",
-          "emoji": "🖐️"
+          "emoji": "🧮"
         },
         {
           "en": "Raise both arms. You did it!",
@@ -10745,7 +10804,8 @@
           "en": "phone call",
           "ja": "でんわ",
           "emoji": "📞",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "email",
@@ -10755,12 +10815,14 @@
         {
           "en": "story",
           "ja": "ものがたり",
-          "emoji": "📖"
+          "emoji": "📖",
+          "abstract": true
         },
         {
           "en": "before",
           "ja": "まえは",
-          "emoji": "⏪"
+          "emoji": "⏪",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, I've traveled to many places. Today, Iris asks a big question. What can you do now? Think about the start of Stage 3. At the Tower of Messages, Haru was nervous on the phone. Now he says, I can make phone calls in English now. Say it with me. I can make phone calls in English now. Great! Riko says, Before, I couldn't write emails. Now I can! Kiko says, I can tell stories in English. Birimo says, I can order three desserts in English! Ha ha. Let's read Kiko's list. \"Things I Can Do Now. I can make phone calls and leave messages. I can write emails to a pen pal. I can tell a story with First, Then, and Suddenly. I can explain how things are made. I can give helpful advice to my friends. I can't speak perfectly yet, but I'm not afraid anymore!\" Can Kiko write emails? Yes, she can. Is she afraid now? No, she isn't. Now, phonics. Beautiful. Beauty, change the y to i, plus ful. Helpful. Help plus ful. Only one l! Wonderful. Wonder plus ful. Peaceful. Peace plus ful. Keep the e. You are all wonderful learners!",
@@ -11244,22 +11306,26 @@
           "en": "friendship",
           "ja": "ゆうじょう",
           "emoji": "🤝",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "speech",
           "ja": "スピーチ",
-          "emoji": "🎤"
+          "emoji": "🎤",
+          "abstract": true
         },
         {
           "en": "different",
           "ja": "ちがう",
-          "emoji": "🌈"
+          "emoji": "🌈",
+          "abstract": true
         },
         {
           "en": "each other",
           "ja": "おたがい",
-          "emoji": "👫"
+          "emoji": "👫",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, I can make phone calls in English now. The Friendship Festival is coming soon. Each of us will give a short speech about friendship. Riko starts her draft. She thinks about Aino, Amara, and Mateo. They live in different countries. They eat different food. But they are our friends. Riko writes, Friends can be different, but we can learn from each other. Say it with me. Friends can be different, but we can learn from each other. Beautiful! Let's read Riko's speech draft. \"My Friends on the Bridge. Hello, everyone. My friend Amara taught me Swahili. Jambo means hello! Aino taught me a winter game. Mateo taught me how to draw a funny cat. We are all different, and that is wonderful. Friends can be different, but we can learn from each other. Kindness is the best language. Thank you.\" What does Jambo mean? Hello. Who taught Riko a winter game? Aino did. Now, phonics. Kindness. Kind plus ness. Happiness. Happy, change the y to i, plus ness. Friendliness. Friendly, y to i, plus ness. Openness. Open plus ness. Two n's! Let's write our speeches with kindness and happiness!",
@@ -11744,7 +11810,8 @@
           "en": "rehearsal",
           "ja": "リハーサル",
           "emoji": "🎭",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "audience",
@@ -11754,12 +11821,14 @@
         {
           "en": "clearly",
           "ja": "はっきりと",
-          "emoji": "🗣️"
+          "emoji": "🗣️",
+          "abstract": true
         },
         {
           "en": "stage",
           "ja": "ステージ",
-          "emoji": "🎤"
+          "emoji": "🎤",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Friends can be different, but we can learn from each other. Today is rehearsal day on the bridge. There is a small stage in Friendship Plaza. Kiko goes first. She reads her speech very fast, and she only looks at her paper. I give her some tips. Speak clearly. Smile at the audience. Say it with me. Speak clearly. Smile at the audience. Great! Then I say, Look up from your paper. Kiko says, OK, I'll try. Remember the theater and the springs? Take a deep breath. Don't hurry. Take your time. Iris hangs a list of speech tips next to the stage. Let's read it. \"Five Speech Tips. One, speak clearly and slowly. Two, look up from your paper. Three, smile at the audience. Four, stand up straight. Five, if you make a mistake, don't worry. Just take a breath and go on. Your friends are here to help you. Enjoy your speech!\" What is tip number two? Look up from your paper. What do you do after a mistake? Take a breath and go on. Now, phonics. Excitement. Excite plus ment. Keep the e. Argument. Argue, drop the e, plus ment. Enjoyment. Enjoy plus ment. Amazement. Amaze plus ment. Keep the e again. Kiko, you can do it!",
@@ -12256,12 +12325,14 @@
           "en": "festival",
           "ja": "おまつり",
           "emoji": "🎉",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "share",
           "ja": "わけあう",
-          "emoji": "🤲"
+          "emoji": "🤲",
+          "abstract": true
         },
         {
           "en": "dance",
@@ -12271,7 +12342,8 @@
         {
           "en": "program",
           "ja": "プログラム",
-          "emoji": "📋"
+          "emoji": "📋",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Speak clearly. Smile at the audience. Today is the big day. It's the Friendship Festival on the Rainbow Bridge! Children from many countries are here. Iris opens the festival. She says, Welcome to the friendship festival! Say it with me. Welcome to the friendship festival! Fantastic! Then Haru says, Let's share our songs, games, and food! Kiko gives her speech. She speaks clearly and smiles. Everyone claps. Mateo brings a piñata. Aino teaches a dance. Amara sings a song in Swahili. Birimo shares onigiri, but first, he eats three! Let's read the festival program. \"Friendship Festival Program. At one, opening words from Iris. At half past one, friendship speeches. At two, songs from many countries. At half past two, games, like the piñata and the paper crane contest. At three, food from around the world. Please share, smile, and make new friends!\" What time are the speeches? At half past one. What happens at three? Food from around the world. Look up! The bridge is shining blue and indigo now. Now, phonics. Disagreement. Dis plus agree plus ment. Meet you. Meet-chu! Can I ask a question? Can is small and quick. Haiku. A short Japanese poem. What a wonderful festival!",
@@ -12772,17 +12844,20 @@
         {
           "en": "culture",
           "ja": "ぶんか",
-          "emoji": "🎎"
+          "emoji": "🎎",
+          "abstract": true
         },
         {
           "en": "envelope",
           "ja": "ふうとう",
-          "emoji": "📩"
+          "emoji": "📩",
+          "abstract": true
         },
         {
           "en": "write back",
           "ja": "へんじを かく",
-          "emoji": "↩️"
+          "emoji": "↩️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Welcome to the friendship festival! The festival was a big success. Now, our new friends are going home soon. So we're writing letters. Haru writes to his pen pal Leo, and Riko writes to Aino. Haru starts his letter like this. Dear friend, thank you for sharing your culture with me. Say it with me. Dear friend, thank you for sharing your culture with me. Great! Then he writes, I enjoyed learning about your school. At the end, he writes, Please write back soon. Your friend, Haru. Remember, we don't write our address or our school name. Let's read Riko's letter to Aino. \"Dear Aino, Thank you for sharing your culture with me. I enjoyed learning about your school. I was surprised to hear you start school at age seven! Your winter game was so much fun. Someday, I want to see the long summer days in Finland. Could you send me a photo of the snow? Please write back soon. Your friend, Riko\" When do children in Finland start school? At age seven. What does Riko ask for? A photo of the snow. Now, phonics. Piano. pi-AN-o. Sushi. A Japanese word in English. Let's ask them to help. Them is small and quick. Could you. Could-joo. Thankfulness. Thank plus ful plus ness. My heart is full of thankfulness!",
@@ -13244,7 +13319,7 @@
           "en": "Shake the question box.",
           "ja": "しつもんばこを ふって。",
           "action": "はこを りょうてで ふる まね",
-          "emoji": "🎁"
+          "emoji": "🗳️"
         }
       ],
       "phonics": {
@@ -13277,22 +13352,26 @@
           "en": "question",
           "ja": "しつもん",
           "emoji": "❓",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "country",
           "ja": "国",
-          "emoji": "🌍"
+          "emoji": "🌍",
+          "abstract": true
         },
         {
           "en": "popular",
           "ja": "にんきの ある",
-          "emoji": "🔥"
+          "emoji": "🔥",
+          "abstract": true
         },
         {
           "en": "for fun",
           "ja": "たのしみで",
-          "emoji": "🎈"
+          "emoji": "🎈",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Dear friend, thank you for sharing your culture with me. Today, Iris has an idea. She says, This bridge connects many countries. Let's make a question box for children around the world! Good questions help us learn. Kiko asks her first question. What do children in your country do for fun? Say it with me. What do children in your country do for fun? Excellent! Haru asks, What time does school start in your country? Riko asks, What's a popular food in your country? Mateo answers, Tacos are popular in Mexico. Then Riko asks a follow-up question. What do you put in your tacos? Let's read the card on the question box. \"The World Question Box. Write one question on a card. Ask about school, food, games, or holidays. Good questions start with What, When, Where, Why, or How. Please don't ask for names or addresses. Every week, children from other countries will answer. Then you can ask a follow-up question!\" What words do good questions start with? What, When, Where, Why, or How. What should you not ask for? Names or addresses. Now, phonics. Calendar. CAL-en-dar. Kimono. A Japanese word in English. Do you want rice or bread? Or is small and quick. Take care. Say the k sound only once. Unhelpful. Un plus help plus ful. Keep asking good questions!",
@@ -13741,7 +13820,7 @@
           "en": "Show four fingers for four seasons.",
           "ja": "4つの きせつで ゆびを 4ほん 見せて。",
           "action": "ゆびを 4ほん たてる",
-          "emoji": "🍂"
+          "emoji": "4️⃣"
         },
         {
           "en": "Pretend to watch fireworks.",
@@ -13792,17 +13871,20 @@
           "en": "season",
           "ja": "きせつ",
           "emoji": "🍂",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "introduction",
           "ja": "しょうかい",
-          "emoji": "📝"
+          "emoji": "📝",
+          "abstract": true
         },
         {
           "en": "meal",
           "ja": "しょくじ",
-          "emoji": "🍱"
+          "emoji": "🍱",
+          "abstract": true
         },
         {
           "en": "island",
@@ -14308,7 +14390,8 @@
         {
           "en": "lighthouse",
           "ja": "とうだい",
-          "emoji": "🗼"
+          "emoji": "🔦",
+          "abstract": true
         },
         {
           "en": "light",
@@ -14318,7 +14401,8 @@
         {
           "en": "goodbye",
           "ja": "さようなら",
-          "emoji": "👋"
+          "emoji": "👋",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Japan has four seasons. Today is our goodbye walk on the Rainbow Bridge. Kiko gives Amara a little box of mochi. She explains, Mochi is a kind of rice cake. I think you'll love it because it's soft and sweet. Say it with me. Mochi is a kind of rice cake. I think you'll love it because it's soft and sweet. Great! Haru adds, We eat it to celebrate New Year. Amara says, Asante! That means thank you. Then Birimo stops and points far away. Look! What's that light over there? Riko says, It must be a lighthouse! Iris smiles and says, Yes. That is the Lighthouse of Ideas. Let's read Iris's goodbye card. \"Dear friends, Thank you for visiting the Rainbow Bridge. You shared your food, your games, and your kind words. Now six colors are bright again. Tomorrow, the last color will come back. Far away, you can see a light. It shines from a lighthouse by the sea. Follow the light, and keep sharing your ideas. Love, Iris\" How many colors are bright now? Six. Where does the light come from? A lighthouse by the sea. Now, phonics. Pajamas. pa-JA-mas. Manga. A Japanese word in English. What do you think of my idea? Of is small and quick. All over. All-over, the words hold hands. Disrespectful. Dis plus respect plus ful. What a beautiful goodbye walk!",
@@ -14762,13 +14846,13 @@
           "en": "Look! Stop! Come here! Go!",
           "ja": "見て！ とまって！ こっちに きて！ いって！",
           "action": "さいごの スピード TPR。すばやく うごく",
-          "emoji": "⚡"
+          "emoji": "👀"
         },
         {
           "en": "Hold hands and make a bridge.",
           "ja": "てを つないで はしを つくって。",
           "action": "となりの ひとと てを つないで アーチを つくる",
-          "emoji": "🌈"
+          "emoji": "🧑‍🤝‍🧑"
         },
         {
           "en": "Wave goodbye to Iris.",
@@ -14780,7 +14864,7 @@
           "en": "Walk toward the lighthouse.",
           "ja": "とうだいに むかって あるいて。",
           "action": "まえを 見て あるく",
-          "emoji": "🗼"
+          "emoji": "🚶"
         }
       ],
       "phonics": {
@@ -14816,7 +14900,8 @@
           "en": "language",
           "ja": "ことば・げんご",
           "emoji": "🗣️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "heart",
@@ -14831,7 +14916,8 @@
         {
           "en": "badge",
           "ja": "バッジ",
-          "emoji": "🏅"
+          "emoji": "🏅",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Mochi is a kind of rice cake. I think you'll love it because it's soft and sweet. Today is the grand finale on the Rainbow Bridge. All our friends stand together. Aino says Moi, Amara says Jambo, and Mateo says Hola. They are different words, but they all mean hello. Haru says, Our languages are different, but our hearts are the same. Say it with me. Our languages are different, but our hearts are the same. Fantastic! Suddenly, the last color comes back. Violet! Now the bridge shines in all seven colors. Iris gives us a special badge. Let's read it. \"Rainbow Bridge Friendship Badge. This badge is for Haru, Riko, Kiko, and Birimo. You explained Japan, shared your opinions, and listened to new friends. You made the bridge shine again. Congratulations! You finished Stage 3. Keep in touch with your friends, and keep your hearts open. From Iris\" What color came back last? Violet. What did they finish? Stage 3. We say, Thank you, Iris! Thank you, everyone! Then we look at the light far away. Next stop, the Lighthouse of Ideas! Now, phonics. Volunteer. vol-un-TEER. Karaoke. A Japanese word in English. I like summer and winter. And is small and quick. Keep in touch. Keep-in-touch. Unkindness. Un plus kind plus ness. Friendliness. Friendly, change the y to i, plus ness. See you at the lighthouse!",

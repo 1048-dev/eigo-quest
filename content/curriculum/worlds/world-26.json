@@ -50,13 +50,13 @@
           "en": "Tiptoe to your seat.",
           "ja": "つまさきで せきまで あるいて。",
           "action": "つまさきだちで そっと あるく",
-          "emoji": "🩰"
+          "emoji": "🤫"
         },
         {
           "en": "Sit down and look at the stage.",
           "ja": "すわって ステージを みて。",
           "action": "すわって まえを みる",
-          "emoji": "🎭"
+          "emoji": "🪑"
         }
       ],
       "phonics": {
@@ -87,12 +87,14 @@
         {
           "en": "echo",
           "ja": "こだま・はんきょう",
-          "emoji": "🔊"
+          "emoji": "🔊",
+          "abstract": true
         },
         {
           "en": "stage",
           "ja": "ステージ・ぶたい",
-          "emoji": "🎪"
+          "emoji": "🎤",
+          "abstract": true
         },
         {
           "en": "seat",
@@ -591,7 +593,8 @@
         {
           "en": "actor",
           "ja": "やくしゃ",
-          "emoji": "🧑‍🎤"
+          "emoji": "🧑‍🎤",
+          "abstract": true
         },
         {
           "en": "dancing",
@@ -601,7 +604,8 @@
         {
           "en": "enjoy",
           "ja": "たのしむ",
-          "emoji": "😊"
+          "emoji": "😊",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Welcome to the theater! The show starts soon. Today, we meet the actors at the theater. Mr. Hoot has a small group of actors. One of them is Lulu, a rabbit. She loves the stage. She says, I enjoy dancing. After enjoy, we use an ing word. I enjoy acting. I enjoy singing. Then, ask your friend, How about you? Say it with me. I enjoy acting. How about you? Wonderful! Let's read the actors' board in the hall. \"Meet our actors! Lulu the rabbit enjoys dancing and jumping. Mr. Hoot enjoys reading old plays. Echo, the voice of the theater, enjoys repeating your words. We need new actors for our next play. Do you enjoy acting? Come and join us!\" What does Lulu enjoy? Dancing and jumping. What does Echo enjoy? Repeating your words. Now, phonics. Let's use our voice again. Yes! I got it! High and happy. Yes… I think so. Low and quiet. Thank you so much! Bright and excited. Thank you… goodbye. Soft and a little sad. Great feelings! Now, tell me, what do you enjoy?",
@@ -1088,7 +1092,8 @@
           "en": "role",
           "ja": "やく",
           "emoji": "🎭",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "dragon",
@@ -1103,7 +1108,8 @@
         {
           "en": "knight",
           "ja": "きし",
-          "emoji": "🛡️"
+          "emoji": "🛡️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, I enjoy acting. How about you? Today, Mr. Hoot shows us his old play. It's called The Princess and the Dragon. The play needs actors. Which role do you want? Haru wants a big role. He says, I want to be the dragon in the play. Say it with me. I want to be the dragon in the play. Excellent! But Birimo wants to be the dragon, too. What can they do? Let's read the list of roles. \"The Princess and the Dragon. Roles: the princess, brave and kind. The dragon, big and loud. The knight, strong and helpful. The little bird, small and clever. Do you want a role? Come to the audition tomorrow at ten o'clock. From Mr. Hoot.\" How many roles are there? Four. When is the audition? Tomorrow at ten. Now, phonics. Oh no! The dragon is coming! High and surprised. Oh no… I forgot my lines. Low and sad. I'm so happy! High and bright. I'm so sleepy… Low and slow. Your voice tells the feeling. Which role do you want? Think about it!",
@@ -1546,7 +1552,7 @@
           "en": "Walk to the center of the stage.",
           "ja": "ステージの まんなかへ あるいて。",
           "action": "まえに すすんで まんなかで とまる",
-          "emoji": "🎯"
+          "emoji": "🚶"
         },
         {
           "en": "Take a deep breath.",
@@ -1592,17 +1598,20 @@
           "en": "audition",
           "ja": "オーディション",
           "emoji": "🎤",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "good at",
           "ja": "〜が とくい",
-          "emoji": "👍"
+          "emoji": "👍",
+          "abstract": true
         },
         {
           "en": "roar",
           "ja": "ほえる",
-          "emoji": "🦁"
+          "emoji": "🦁",
+          "abstract": true
         },
         {
           "en": "judge",
@@ -2065,7 +2074,7 @@
           "en": "Give your friend a high five.",
           "ja": "ともだちと ハイタッチして。",
           "action": "てを あげて ハイタッチする",
-          "emoji": "🖐️"
+          "emoji": "✋"
         },
         {
           "en": "Clap for the new actors.",
@@ -2099,22 +2108,26 @@
           "en": "cast list",
           "ja": "はいやくひょう",
           "emoji": "📋",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "play",
           "ja": "（やくを）えんじる・げき",
-          "emoji": "🎭"
+          "emoji": "🎭",
+          "abstract": true
         },
         {
           "en": "congratulations",
           "ja": "おめでとう",
-          "emoji": "🎉"
+          "emoji": "🎉",
+          "abstract": true
         },
         {
           "en": "little",
           "ja": "ちいさな",
-          "emoji": "🐤"
+          "emoji": "🐤",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, I'm good at singing. Can I try? Today, Mr. Hoot puts the cast list on the wall. A cast list tells us who plays each role. To talk about it, we say, Riko plays the princess. Birimo plays the dragon. Say it with me. Riko plays the princess. Birimo plays the dragon. Perfect! Haru wanted to be the dragon. Is he sad? Let's read the cast list. \"The Princess and the Dragon. Cast list. The princess: Riko. The dragon: Birimo, for his amazing roar. The knight: Haru, for his brave sword fighting. The little bird: Kiko. Director: Mr. Hoot, with help from Ms. Emma. First practice: tomorrow morning. Congratulations, everyone!\" Who plays the knight? Haru does. Who helps Mr. Hoot? Ms. Emma does. Haru says, A knight is cool, too! Now, phonics. Let's review our feeling voices. Really?! High and surprised. Oh, really… Low and sad. I can't wait! High and excited. Oh no… I forgot my lines. Low and quiet. Great job! Congratulations to our new actors!",
@@ -2565,7 +2578,7 @@
           "en": "Shake your hands. Shake, shake, shake.",
           "ja": "てを ぶらぶら させて。ぶらぶら。",
           "action": "りょうてを ぶらぶら ふる",
-          "emoji": "🤲"
+          "emoji": "👐"
         },
         {
           "en": "Breathe in. Breathe out.",
@@ -2583,7 +2596,7 @@
           "en": "Stretch your arms up high.",
           "ja": "うでを たかく のばして。",
           "action": "りょううでを うえに のばす",
-          "emoji": "🙆"
+          "emoji": "🙌"
         }
       ],
       "phonics": {
@@ -2614,12 +2627,14 @@
         {
           "en": "practice",
           "ja": "れんしゅう",
-          "emoji": "📖"
+          "emoji": "🔁",
+          "abstract": true
         },
         {
           "en": "break",
           "ja": "やすみ",
-          "emoji": "☕"
+          "emoji": "☕",
+          "abstract": true
         },
         {
           "en": "relaxed",
@@ -3112,7 +3127,8 @@
           "en": "exciting",
           "ja": "わくわくさせる",
           "emoji": "🎢",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "excited",
@@ -3122,12 +3138,14 @@
         {
           "en": "interesting",
           "ja": "おもしろい・きょうみぶかい",
-          "emoji": "🧐"
+          "emoji": "🧐",
+          "abstract": true
         },
         {
           "en": "script",
           "ja": "だいほん",
-          "emoji": "📜"
+          "emoji": "📜",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, I'm nervous. Today, we read the exciting part of the play. Listen to two words. Excited. Exciting. They look almost the same, but they are different. Excited（わくわく） is how a person feels. Exciting is about the thing. It makes you feel that way. The play is exciting. I'm excited! Say it with me. The play is exciting. I'm excited! Wonderful! We can't say, I'm exciting, when we mean our feeling. Let's read a page from Mr. Hoot's play. \"The princess walks into the dark forest. Suddenly, she hears a big roar. A dragon flies over the trees! The princess is surprised, but she is not afraid. The knight runs to her side. The little bird sings a warning song. Everyone in the audience holds their breath.\" Is this part exciting? Yes, it is! How does the audience feel? Excited! Now, phonics. Excited. I'm excited. Exciting. The play is exciting. Interested. I'm interested in dragons. Interesting. This story is interesting. Ed for people's feelings. Ing for things. Let's turn the page!",
@@ -3583,7 +3601,7 @@
           "en": "Spin around and strike a pose.",
           "ja": "くるっと まわって ポーズ。",
           "action": "1かい まわって ポーズを きめる",
-          "emoji": "🌀"
+          "emoji": "🕺"
         },
         {
           "en": "Show me an amazed face.",
@@ -3615,7 +3633,8 @@
           "en": "boring",
           "ja": "たいくつな",
           "emoji": "😑",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "bored",
@@ -3625,12 +3644,14 @@
         {
           "en": "scene",
           "ja": "ばめん",
-          "emoji": "🎬"
+          "emoji": "🎬",
+          "abstract": true
         },
         {
           "en": "amazing",
           "ja": "すばらしい",
-          "emoji": "🤩"
+          "emoji": "🤩",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, The play is exciting. I'm excited! Today, we practice scene three. In this scene, the king talks for a long, long time. Birimo is yawning. Kiko is looking at the ceiling. Haru says, This scene is boring. Let's make it better. Say it with me. This scene is boring. Let's make it better. Great! Remember, boring is for the scene, and bored is for people. The scene is boring, so we are bored. How can we make it better? We can say, How about adding a song? Let's read the king's long speech. \"Hello, my people. Today I will talk about the weather. Yesterday it was sunny. The day before, it was sunny, too. Last week, it was cloudy on Monday and sunny on Tuesday. Now, let me tell you about the clouds.\" Is it exciting? No, it's boring! What can we add? A song, a dance, or a joke. Now, phonics. Bored. I'm bored. Boring. The speech is boring. Amazed. The audience is amazed. Amazing. Your idea is amazing. Let's make this scene amazing!",
@@ -4074,7 +4095,7 @@
           "en": "Put your hand on your heart.",
           "ja": "むねに てを あてて。",
           "action": "むねに てを あてる",
-          "emoji": "🫶"
+          "emoji": "💗"
         },
         {
           "en": "Stand tall. You're proud!",
@@ -4118,22 +4139,26 @@
           "en": "proud",
           "ja": "ほこらしい",
           "emoji": "🏅",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "myself",
           "ja": "じぶん じしん",
-          "emoji": "🙋"
+          "emoji": "🙋",
+          "abstract": true
         },
         {
           "en": "worried",
           "ja": "しんぱい して いる",
-          "emoji": "😟"
+          "emoji": "😟",
+          "abstract": true
         },
         {
           "en": "remember",
           "ja": "おぼえて いる・おもいだす",
-          "emoji": "🧠"
+          "emoji": "🧠",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, This scene is boring. Let's make it better. Today, we finished our first full practice! Now we sit in a circle and talk about our feelings. I ask, How do you feel now? Riko was nervous at first, but she remembered all her lines. She says, I feel proud of myself. Say it with me. I feel proud of myself. Beautiful! When you work hard, you can feel proud of yourself. Let's read Riko's practice diary. \"Today was our first full practice. In the morning, I was worried. My hands were shaking. But Kiko said, 'You'll be great.' I took a deep breath and said my lines. I didn't forget anything! Birimo's roar was surprising and funny. Now I feel proud of myself.\" How did Riko feel in the morning? Worried. How does she feel now? Proud. Now, phonics. Surprised. I was surprised. Surprising. The roar was surprising. Worried. Change y to i, and add ed. Worrying. Keep the y, and add ing. Remember, feelings change. How do you feel now?",
@@ -4622,7 +4647,7 @@
         {
           "en": "surprised",
           "ja": "びっくり して いる",
-          "emoji": "😮",
+          "emoji": "😲",
           "core": true
         },
         {
@@ -4633,12 +4658,14 @@
         {
           "en": "charades",
           "ja": "ジェスチャーゲーム",
-          "emoji": "🙆"
+          "emoji": "🙆",
+          "abstract": true
         },
         {
           "en": "gesture",
           "ja": "みぶり",
-          "emoji": "🤷"
+          "emoji": "🤷",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, I feel proud of myself. Today, we play a game called Feelings Charades. One actor shows a feeling with their face and body, but says nothing. The others guess. You can ask, Are you surprised? Say it with me. Are you surprised? Good! If the guess is wrong, the actor says, No, I'm confused! Let's say that, too. No, I'm confused! Actors use their faces and bodies to show feelings, so this game is great practice. Let's read the game rules from Mr. Hoot. \"Feelings Charades. One player picks a feeling card. Don't show it to anyone! Show the feeling with your face, hands, and body. No words, please. The other players ask questions, like 'Are you nervous?' The first correct guess wins a point. Then it's the next player's turn.\" Can you use words? No! What do the other players do? They ask questions. Now, phonics. Let's review. Confused. I'm confused. Confusing. This map is confusing. Exciting. The game is exciting. I'm so happy! High and bright. OK, pick a card!",
@@ -5103,7 +5130,7 @@
           "en": "Give your team a high five.",
           "ja": "チームの なかまと ハイタッチ。",
           "action": "となりの ひとと ハイタッチする",
-          "emoji": "🙌"
+          "emoji": "✋"
         }
       ],
       "phonics": {
@@ -5129,22 +5156,26 @@
           "en": "decide",
           "ja": "きめる",
           "emoji": "✅",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "script",
           "ja": "だいほん",
-          "emoji": "📜"
+          "emoji": "📜",
+          "abstract": true
         },
         {
           "en": "missing",
           "ja": "なくなって いる",
-          "emoji": "❓"
+          "emoji": "❓",
+          "abstract": true
         },
         {
           "en": "narrator",
           "ja": "ナレーター",
-          "emoji": "🎙️"
+          "emoji": "🎙️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we played a feelings game. Are you surprised? No, I'm confused! Today, we have a problem. Mr. Hoot opened the old script, and the last pages are missing. Nobody knows the ending! So, what did the friends do? They made a big choice. We say, We decided to write our own play. Say it with me. We decided to write our own play. Great! Decided to means we chose to do it. Let's read Mr. Hoot's note. \"Dear actors, I am so sorry. The last pages of The Princess and the Dragon are gone. Maybe the mice ate them. Please write a new story with your own ideas. A good story needs a hero, a problem, and a happy ending. I believe in you. Mr. Hoot.\" What does a good story need? A hero, a problem, and a happy ending. Who believes in the actors? Mr. Hoot does. Now, phonics. Today, we look at how we write lines. Let's write a play, said Riko. The comma goes inside the quotation marks. I'll be the narrator, said Haru. Kiko said, I have an idea. Good idea, said Ms. Emma. Now, let's write our own play!",
@@ -5587,13 +5618,13 @@
           "en": "Climb the tall tower. Step, step, step.",
           "ja": "たかい とうを のぼって。いっぽ、いっぽ。",
           "action": "かいだんを のぼる まね",
-          "emoji": "🗼"
+          "emoji": "⬆️"
         },
         {
           "en": "The lights went out! Cover your eyes.",
           "ja": "あかりが きえた！ めを かくして。",
           "action": "りょうてで めを おおう",
-          "emoji": "🌑"
+          "emoji": "🙈"
         },
         {
           "en": "Listen. What's that sound?",
@@ -5631,7 +5662,8 @@
           "en": "suddenly",
           "ja": "とつぜん",
           "emoji": "⚡",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "tower",
@@ -5641,12 +5673,14 @@
         {
           "en": "knight",
           "ja": "きし",
-          "emoji": "🛡️"
+          "emoji": "🛡️",
+          "abstract": true
         },
         {
           "en": "music box",
           "ja": "オルゴール",
-          "emoji": "🎶"
+          "emoji": "🎶",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, We decided to write our own play. Today, we think about the problem in our story. Every good story has a surprise. Something happens, and nobody expects it. We start with one word. Suddenly. Say it with me. Suddenly, the lights went out. Great! Can you feel the surprise? Let's read the first page of our new script. \"The Princess and the Locked Tower. Long ago, a dragon took the town's music box. Now the town is quiet. Nobody sings, and nobody dances. The princess and the knight climb the tall tower to get it back. They walk up one hundred stairs. Suddenly, the lights go out. The tower is dark.\" Why is the town quiet? Because the dragon took the music box. Where do the princess and the knight go? They climb the tall tower. Now, phonics. Look at these lines. Help, shouted the princess. The exclamation mark goes inside the quotation marks. Run, cried the knight. Who's there, asked the dragon. The question mark goes inside, too. Look out, yelled the little bird. Now, what happened next? Let's think together!",
@@ -6134,12 +6168,14 @@
           "en": "luckily",
           "ja": "よかった ことに・うんよく",
           "emoji": "🍀",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "whisper",
           "ja": "ささやく",
-          "emoji": "🤫"
+          "emoji": "🤫",
+          "abstract": true
         },
         {
           "en": "key",
@@ -6149,7 +6185,8 @@
         {
           "en": "brought",
           "ja": "もって きた（bring の すぎた かたち）",
-          "emoji": "🏮"
+          "emoji": "🏮",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Suddenly, the lights went out. Oh no! The princess and the knight are in the dark tower. Now our story needs help. Something good happens. We start with another word. Luckily. Say it with me. Luckily, a little bird helped them. Wonderful! Suddenly brings a problem, and luckily brings help. Kiko plays the little bird. Let's read the next page of our script. \"The tower is dark and cold. The princess whispers, 'I'm... I'm scared.' Then they hear a soft sound. Tweet, tweet! Luckily, a little bird flies in through the window. It finds a shiny key on the floor and brings a small light. Now the princess and the knight can see the stairs.\" What did the bird find? A shiny key. What did it bring? A small light. Now, phonics. Look at the three dots. They show a pause. I'm, I'm scared, whispered the princess. Wait, what's that sound, asked the knight. The door is, locked, said the bird. Stop a little at the dots. Luckily, I have a key, said the bird. Let's read our lines with little pauses!",
@@ -6645,7 +6682,8 @@
           "en": "escape",
           "ja": "にげる",
           "emoji": "🏃",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "locked",
@@ -6655,12 +6693,14 @@
         {
           "en": "lonely",
           "ja": "さびしい",
-          "emoji": "🥺"
+          "emoji": "🥺",
+          "abstract": true
         },
         {
           "en": "gate",
           "ja": "もん",
-          "emoji": "⛩️"
+          "emoji": "🚪",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Luckily, a little bird helped them. Today, we write the most exciting part of the story. The princess and the knight want to run away from the dark tower. They try, but there is a problem. We say, They tried to escape, but the door was locked. Say it with me. They tried to escape, but the door was locked. Excellent! Tried to means they did their best. But tells us it didn't work. Let's read the big scene. \"The princess and the knight run down the stairs. They try to open the big gate, but it is locked. Then the little bird gives them the key. Click! The gate opens. 'We're free!' they shout. But the dragon flies down. 'Please stay,' he says in a small voice. 'I took the music box because I was lonely.'\" Why did the dragon take the music box? Because he was lonely. What did he say? Please stay. Now, phonics. We're free, shouted the friends. Is anyone there, called the princess. Oh, thank you, said the dragon, with a little pause after oh. The dragon said, Please stay. The comma comes before the quotation marks. What a scene!",
@@ -7125,7 +7165,7 @@
           "en": "Open your arms wide. The ending!",
           "ja": "りょうてを ひろげて。おわり！",
           "action": "りょううでを おおきく ひろげる",
-          "emoji": "🌈"
+          "emoji": "👐"
         }
       ],
       "phonics": {
@@ -7155,22 +7195,26 @@
           "en": "beginning",
           "ja": "はじめ",
           "emoji": "🌅",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "problem",
           "ja": "じけん・こまった こと",
-          "emoji": "⚠️"
+          "emoji": "⚠️",
+          "abstract": true
         },
         {
           "en": "solution",
           "ja": "かいけつ",
-          "emoji": "💡"
+          "emoji": "💡",
+          "abstract": true
         },
         {
           "en": "ending",
           "ja": "おわり",
-          "emoji": "🏁"
+          "emoji": "🏁",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, They tried to escape, but the door was locked. Now our story is ready. Today, we show the whole story to Mr. Hoot. A good story has four parts. Say it with me. Our story has a beginning, a problem, a solution, and an ending. Great! Let's read our story outline on the big board. \"Beginning: A lonely dragon takes the town's music box. The princess and the knight climb the tower. Problem: Suddenly, the lights go out, and the gate is locked. Solution: Luckily, a little bird finds the key and brings a light. Ending: The dragon says sorry, and they all play music together.\" What is the problem? The lights go out, and the gate is locked. What is the solution? A little bird finds the key. And the ending? They play music together. Now, phonics. Let's look back. Help, shouted the princess. The exclamation mark goes inside. Let's write a play, said Riko. The comma goes inside, too. The door is, locked, said the bird. Pause at the dots. And amazing. Amaze, amazing. Mr. Hoot says our story is amazing!",
@@ -7610,7 +7654,7 @@
           "en": "Say, I'm free! Jump up high.",
           "ja": "「じゆうだ！」と いって たかく ジャンプ。",
           "action": "ばんざいして ジャンプする",
-          "emoji": "🕊️"
+          "emoji": "🙌"
         },
         {
           "en": "Say it again in a sad voice.",
@@ -7658,22 +7702,26 @@
           "en": "feeling",
           "ja": "きもち",
           "emoji": "💗",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "free",
           "ja": "じゆうな",
-          "emoji": "🕊️"
+          "emoji": "🕊️",
+          "abstract": true
         },
         {
           "en": "line",
           "ja": "セリフ",
-          "emoji": "💬"
+          "emoji": "💬",
+          "abstract": true
         },
         {
           "en": "voice",
           "ja": "こえ",
-          "emoji": "🗣️"
+          "emoji": "🗣️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Our story has a beginning, a problem, a solution, and an ending. Now it's time to practice our lines. Mr. Hoot says, Words are not enough. Say it with feeling. Say it with me. Say it with feeling. Great! When the gate opens, the princess says, I'm free! Is she happy or sad? She's very happy! So she says it with a big, bright voice. Let's read Mr. Hoot's acting tips. \"Acting Tips from Mr. Hoot. One: Think about the feeling first. Is your character happy, sad, angry, or surprised? Two: Use your face and your body, too. Three: Change your voice. Happy lines are high and bright. Sad lines are low and slow. Four: Listen to the echoes. They love real feelings!\" What should you think about first? The feeling. How are sad lines? Low and slow. Now, phonics. Which word is strong? I want the RED cape. Not the blue one! The show starts at SIX. Not five! Can you OPEN the door? Not close it! We need TWO chairs. Not three! Now, say your lines with feeling!",
@@ -8117,7 +8165,7 @@
           "en": "Stand at the back of the theater.",
           "ja": "げきじょうの いちばん うしろに たって。",
           "action": "うしろに さがって たつ",
-          "emoji": "🏛️"
+          "emoji": "🧍"
         },
         {
           "en": "Cup your hand to your ear.",
@@ -8165,17 +8213,20 @@
           "en": "louder",
           "ja": "もっと おおきな こえで",
           "emoji": "📢",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "back",
           "ja": "うしろ",
-          "emoji": "🔙"
+          "emoji": "🔙",
+          "abstract": true
         },
         {
           "en": "slowly",
           "ja": "ゆっくり",
-          "emoji": "🐢"
+          "emoji": "🐢",
+          "abstract": true
         },
         {
           "en": "audience",
@@ -8631,7 +8682,7 @@
           "en": "Shake your head. Not me!",
           "ja": "くびを ふって。ぼくじゃ ない！",
           "action": "くびを よこに ふる",
-          "emoji": "🙅"
+          "emoji": "↔️"
         },
         {
           "en": "Clap on the strong word.",
@@ -8673,22 +8724,26 @@
           "en": "important",
           "ja": "だいじな",
           "emoji": "❗",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "whose",
           "ja": "だれの",
-          "emoji": "❓"
+          "emoji": "❓",
+          "abstract": true
         },
         {
           "en": "backstage",
           "ja": "がくや・ぶたいうら",
-          "emoji": "🎭"
+          "emoji": "🎭",
+          "abstract": true
         },
         {
           "en": "strongly",
           "ja": "つよく",
-          "emoji": "💪"
+          "emoji": "💪",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Speak louder, please. The people at the back can't hear. Today, something funny happened backstage. Two cakes were on the table. Now one is gone, and Birimo has cream on his face! Birimo says, I didn't eat YOUR cake. Listen. Your is strong. So what does he mean? He ate a different cake! Say it with me. I didn't eat YOUR cake. Great! One sentence can mean different things. It depends on the strong word. Let's read the note on the table. \"Backstage Snack Table. Two cakes are here today. The big chocolate cake is for Ms. Emma. The small strawberry cake is for Birimo. Please eat only your own cake. And please share the cookies. There are six cookies for the whole team. Thank you! Mr. Hoot.\" Whose cake is the strawberry one? Birimo's. How many cookies are there? Six. Now, phonics. I didn't eat YOUR cake. Strong on your. I didn't say SHE took it. Strong on she. Birimo ate the LAST cookie. The last one! My BROTHER made this crown. Brother, not sister. Which word is important? You decide!",
@@ -9180,22 +9235,26 @@
           "en": "center",
           "ja": "まんなか",
           "emoji": "🎯",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "enter",
           "ja": "（ぶたいに）でる・はいる",
-          "emoji": "🚶"
+          "emoji": "🚶",
+          "abstract": true
         },
         {
           "en": "exit",
           "ja": "（ぶたいから）さがる・でる",
-          "emoji": "🚪"
+          "emoji": "🚪",
+          "abstract": true
         },
         {
           "en": "stage directions",
           "ja": "ト書き",
-          "emoji": "📋"
+          "emoji": "📋",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, I didn't eat YOUR cake. Today, we read something special in our script. Some words are not for saying. They tell actors how to move. We call them stage directions. Here is one. Walk to the center. Then, look up. Say it with me. Walk to the center. Then, look up. Good! We also say enter for coming onto the stage and exit for leaving. Let's read a page with stage directions. They are in parentheses, the round marks. \"Scene Three. The top of the tower. (The knight enters from the left. He walks to the center. Then, he looks up.) Knight: 'The dragon must be up there.' (The little bird flies in from the right. It drops a key.) Knight: 'Thank you, little bird!' (The knight picks up the key and exits to the right.)\" Where does the knight enter from? The left. What does the bird drop? A key. Now, phonics. The bird FOUND the key. Found, not lost! I'll bring the props TOMORROW. Tomorrow, not today. Haru was the KNIGHT. The knight, not the dragon. I like your BLUE hat. Blue, not red. Let's follow the stage directions!",
@@ -9644,7 +9703,7 @@
           "en": "Ask, Who's there? in a deep voice.",
           "ja": "ひくい こえで「だれだ？」と きいて。",
           "action": "ひくい こえで きく",
-          "emoji": "🐉"
+          "emoji": "🗣️"
         },
         {
           "en": "Smile and wave. It's me!",
@@ -9686,22 +9745,25 @@
           "en": "scene",
           "ja": "ばめん",
           "emoji": "🎬",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "again",
           "ja": "もう いちど",
-          "emoji": "🔁"
+          "emoji": "🔁",
+          "abstract": true
         },
         {
           "en": "from the top",
           "ja": "さいしょから",
-          "emoji": "⏮️"
+          "emoji": "⏮️",
+          "abstract": true
         },
         {
           "en": "friend",
           "ja": "ともだち",
-          "emoji": "🤝"
+          "emoji": "🧑‍🤝‍🧑"
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Walk to the center. Then, look up. Today, we practice our play scene by scene. We use everything. Feelings, big voices, strong words, and stage directions. Let's start with the last scene. The dragon is alone in the tower. Someone knocks on the door. The dragon asks, Who's there? Say it with me. Who's there? Good! Then the princess answers, It's me, your friend! When a scene doesn't go well, we say, Let's try that scene again. From the top! Let's read the last scene. \"Scene Five. (The dragon sits alone. Knock, knock.) Dragon: 'Who's there?' Princess: 'It's me, your friend! We brought the music box back. Let's play it together.' Dragon: 'Oh... thank you.' (Everyone sings. The town is happy again.)\" Who knocks on the door? The princess. What do they do together? They sing and play music. Now, phonics. I didn't eat YOUR cake. Strong on your. The show starts at SIX. Strong on six. Who's there, asked the dragon. The question mark goes inside. Oh, thank you, said the dragon. Pause after oh. Let's try that scene again. From the top!",
@@ -10197,7 +10259,8 @@
         {
           "en": "prop",
           "ja": "こどうぐ",
-          "emoji": "🪄"
+          "emoji": "🪄",
+          "abstract": true
         },
         {
           "en": "cape",
@@ -10207,7 +10270,8 @@
         {
           "en": "cloth",
           "ja": "ぬの",
-          "emoji": "🧵"
+          "emoji": "🧵",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Who's there? It's me, your friend! Today, we're making costumes and props for our play. A princess needs a crown. A knight needs a cape. So we say, We need a crown and a cape. Say it with me. We need a crown and a cape. Great! And guess what? A letter came from the Cave of Riddles. Cora the crow carried it here. Let's read it. \"Dear friends, I heard about your play. Please use my crystal crown on the stage. Cora is bringing it to you. She wants to say thank you and sorry again. Take good care of it, and have a wonderful show! Your friend, Luma.\" Who sent the crown? Luma did. Who is bringing it? Cora the crow is. How kind! We still need a cape, a sword and a music box. Kiko is good at sewing, so she'll make the cape. To ask for more ideas, say, What else do we need? Now, phonics. Tongue twisters help us speak clearly. Crazy crows carry crunchy crackers. Slowly first. Now faster! A creaky crown and a crumpled cape. Pink paper props pop on the purple stage. Pip packs puppets in purple paper. Lips together, pop! Let's get making!",
@@ -10679,22 +10743,26 @@
           "en": "rehearsal",
           "ja": "リハーサル・けいこ",
           "emoji": "🎬",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "wing",
           "ja": "はね",
-          "emoji": "🪽"
+          "emoji": "🪶",
+          "abstract": true
         },
         {
           "en": "mistake",
           "ja": "まちがい",
-          "emoji": "🤦"
+          "emoji": "🤦",
+          "abstract": true
         },
         {
           "en": "place",
           "ja": "いち・ばしょ",
-          "emoji": "📍"
+          "emoji": "📍",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, We need a crown and a cape. Now we have them all. Today is the dress rehearsal. A dress rehearsal is the last practice before the show. We wear our costumes and act the whole play, from the beginning to the end. It feels different in costumes! So we say, It's fun to act in costumes! Say it with me. It's fun to act in costumes! Wonderful! Let's read Mr. Hoot's rehearsal plan. \"Dress rehearsal plan: Four o'clock, put on your costumes. Four fifteen, check the lights and the music. Four thirty, start from the top. Do not stop, even if you make a mistake. Keep going! After that, we will talk about the good points.\" What time do we start the play? At four thirty. What should you do after a mistake? Keep going! Birimo's dragon wings are very big, so it's hard to walk through the door. Take small steps, Birimo! Now, phonics. Three thin thumbs and thirty thick threads. Tongue between your teeth. Think first, then thank the theater. Cheerful children choose cheese and cherries. A chubby chick chews chocolate chips. Ch, ch, ch! Places, everyone!",
@@ -10812,7 +10880,7 @@
               "items": [
                 "wing"
               ],
-              "emoji": "🪽"
+              "emoji": "🪶"
             },
             "pauseMs": 2000
           },
@@ -11133,7 +11201,7 @@
           "en": "Give your friend a high five.",
           "ja": "ともだちと ハイタッチ して。",
           "action": "ハイタッチ する",
-          "emoji": "🙌"
+          "emoji": "✋"
         },
         {
           "en": "Give a thumbs-up. Break a leg!",
@@ -11165,22 +11233,26 @@
           "en": "luck",
           "ja": "うん",
           "emoji": "🍀",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "breath",
           "ja": "いき",
-          "emoji": "🌬️"
+          "emoji": "🌬️",
+          "abstract": true
         },
         {
           "en": "curtain",
           "ja": "まく（カーテン）",
-          "emoji": "🎭"
+          "emoji": "🎭",
+          "abstract": true
         },
         {
           "en": "shake",
           "ja": "ふるえる・ふる",
-          "emoji": "🫨"
+          "emoji": "😖",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, It's fun to act in costumes! Today is the big day. The show starts in ten minutes. Everyone is a little nervous. Before a show, actors say a funny thing to each other. Break a leg!（がんばって） It doesn't mean, Hurt your leg. It means, Good luck! Have a great show! Say it with me. Break a leg! To answer, say, Thanks! I'll do my best. Let's read a card from Mr. Hoot. \"To my brave new actors. Your hearts may be beating fast. That's OK. It means you care about the show. Take a deep breath. Look at your friends and smile. Remember, the echoes are waiting for your voices. Break a leg, everyone! Mr. Hoot.\" Why are your hearts beating fast? Because you care about the show. What should you do? Take a deep breath. If a friend's hands are shaking, say, You can do it! Now, phonics. Let's warm up our tongues. Riko rolls a round red rug. Tongue back, no touching. Lucky Lulu lights little lamps. Tongue up behind your teeth. Real rabbits run around the rocks. Lily's lion loves lemon lollipops. R and L, great! Now, break a leg!",
@@ -11330,7 +11402,7 @@
               "items": [
                 "shake"
               ],
-              "emoji": "🫨"
+              "emoji": "😵"
             },
             "pauseMs": 2000
           },
@@ -11347,7 +11419,7 @@
                 "My hands are shaking. I'm so nervous.",
                 "Take a deep breath. You can do it, Riko!"
               ],
-              "emoji": "🫨"
+              "emoji": "😵"
             }
           },
           {
@@ -11654,7 +11726,8 @@
           "en": "gate",
           "ja": "もん",
           "emoji": "🚪",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "audience",
@@ -11664,12 +11737,14 @@
         {
           "en": "lonely",
           "ja": "さびしい",
-          "emoji": "🥺"
+          "emoji": "🥺",
+          "abstract": true
         },
         {
           "en": "music box",
           "ja": "オルゴール",
-          "emoji": "🎶"
+          "emoji": "🎶",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Break a leg! Thanks! I'll do my best. And now, it's showtime! The curtain is going up. Today, we tell the story of our play, so we use the past. The princess opened the gate. Say it with me. The princess opened the gate. Great! Let's read the story page from the program. \"The Princess and the Locked Tower. One day, a princess and a knight climbed a tall tower. They wanted to get back the town's music box. Suddenly, the lights went out. The door was locked! Luckily, a little bird found the key. The princess opened the gate. The lonely dragon said, 'Please stay.' In the end, they all played music together.\" Who found the key? The little bird did. Why did the dragon take the music box? Because he was lonely. And listen! When Riko shouted, I'm free, the theater answered, free, free, free! The echoes are coming back! Now, phonics. Brave Birimo bakes big blue buns. Lips together for b. Very vivid violets in a velvet vase. Teeth on your lip for v. Five funny frogs find a flute. Fresh fruit for four friends. Quiet air for f. What a show!",
@@ -12147,22 +12222,26 @@
           "en": "amazing",
           "ja": "すばらしい",
           "emoji": "🤩",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "ending",
           "ja": "おわり・けつまつ",
-          "emoji": "🏁"
+          "emoji": "🏁",
+          "abstract": true
         },
         {
           "en": "favorite",
           "ja": "いちばん すきな",
-          "emoji": "💖"
+          "emoji": "💖",
+          "abstract": true
         },
         {
           "en": "scene",
           "ja": "ばめん",
-          "emoji": "🎬"
+          "emoji": "🎬",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, The princess opened the gate. The show is over, and the audience is clapping. Now it's time to say nice things to each other. You were amazing! I loved the ending. Say it with me. You were amazing! I loved the ending. Wonderful! When a friend says something nice to you, say, Thank you! You were great, too. Let's read the notes from the audience. \"Thank you for the wonderful play! The dark scene was exciting. The little bird was so brave. I almost cried when the dragon said, 'Please stay.' The music at the end was beautiful. I loved the ending! From Lulu, Mr. Hoot and the echoes.\" Which scene was exciting? The dark scene. How was the music at the end? Beautiful. Here's a tip. Be specific. Don't only say, Good job. Say what you liked. My favorite part was the dark scene. Now, phonics. Let's review. Crazy crows carry crunchy crackers. Five funny frogs find a flute. I didn't say SHE took it. Strong on she. We need TWO chairs. Strong on two. You were all amazing!",
@@ -12637,22 +12716,26 @@
           "en": "best",
           "ja": "いちばん よい",
           "emoji": "🥇",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "difficult",
           "ja": "むずかしい",
-          "emoji": "😣"
+          "emoji": "😣",
+          "abstract": true
         },
         {
           "en": "slowly",
           "ja": "ゆっくり",
-          "emoji": "🐢"
+          "emoji": "🐢",
+          "abstract": true
         },
         {
           "en": "next time",
           "ja": "つぎは",
-          "emoji": "⏭️"
+          "emoji": "⏭️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, You were amazing! I loved the ending. Today, we look back on our play. Good actors think about two things. What was good? And what can we do better next time? The best part was the dragon's song. Say it with me. The best part was the dragon's song. Next time, we should speak more slowly. Great! Let's read Mr. Hoot's notes. \"Notes on the play: The best part was the dragon's song. Everyone was quiet and listened. The lights and the music were perfect. But some lines were too fast. Next time, we should speak more slowly and look at the audience. I am proud of you all!\" What was the best part? The dragon's song. What should we do next time? Speak more slowly and look at the audience. Now, phonics. Let's review everything. Really?! High and excited. Excited. A person feels excited. Help, shouted the princess. The exclamation mark goes inside the quotation marks. Can you OPEN the door. Strong on open. Riko rolls a round red rug. Clear r sounds! So, what was your best part?",
@@ -13132,17 +13215,20 @@
           "en": "script",
           "ja": "だいほん",
           "emoji": "📜",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "narrator",
           "ja": "ナレーター",
-          "emoji": "🎙️"
+          "emoji": "🎙️",
+          "abstract": true
         },
         {
           "en": "character",
           "ja": "とうじょうじんぶつ",
-          "emoji": "🦊"
+          "emoji": "🦊",
+          "abstract": true
         },
         {
           "en": "magic",
@@ -13633,17 +13719,20 @@
         {
           "en": "turn",
           "ja": "じゅんばん",
-          "emoji": "🔄"
+          "emoji": "🔄",
+          "abstract": true
         },
         {
           "en": "silly",
           "ja": "へんてこな・おかしな",
-          "emoji": "🤪"
+          "emoji": "🤪",
+          "abstract": true
         },
         {
           "en": "whole",
           "ja": "ぜんぶの",
-          "emoji": "🧩"
+          "emoji": "🧩",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Narrator: One day, a fox found a magic hat. Today, we'll play Story Circle. We sit in a circle. Each person says only one word. Together, we make a story. Let's make a story one word at a time. Say it with me. Let's make a story one word at a time. Great! Here are the rules. Let's read them. \"Story Circle rules: Sit in a circle with three friends. Say one word, then point to the next person. Listen carefully to every word. Don't stop the story. If the story gets silly, that's OK. Laugh and keep going! At the end, say the whole story together.\" How many words do you say? Only one. What if the story gets silly? Laugh and keep going! Let's start. Once. Upon. A. Time. When it's your friend's turn, say, It's your turn! Now, phonics. Well, OK… Low and quiet. Bored. A person feels bored. Wait, what's that sound, asked the knight. The three dots mean a long pause. The bird FOUND the key. Strong on found. Three thin thumbs and thirty thick threads. Tongue between your teeth. Your turn!",
@@ -14086,7 +14175,7 @@
           "en": "Tiptoe across the stage.",
           "ja": "つまさきで ステージを あるいて。",
           "action": "つまさきだちで そっと あるく",
-          "emoji": "🩰"
+          "emoji": "🤫"
         },
         {
           "en": "Wave goodbye to the theater.",
@@ -14125,22 +14214,26 @@
           "en": "enjoy",
           "ja": "たのしむ",
           "emoji": "😊",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "decide",
           "ja": "きめる",
-          "emoji": "✅"
+          "emoji": "✅",
+          "abstract": true
         },
         {
           "en": "voice",
           "ja": "こえ",
-          "emoji": "🗣️"
+          "emoji": "🗣️",
+          "abstract": true
         },
         {
           "en": "spring",
           "ja": "いずみ・わきみず",
-          "emoji": "♨️"
+          "emoji": "♨️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Let's make a story one word at a time. Today is our goodbye show at the Theater of Echoes. Let's remember everything. First, we talked about what we enjoy. I enjoy singing on the stage. Say it with me. I enjoy singing on the stage. We also talked about our choices. I decided to try something new. Great! Let's read Mr. Hoot's goodbye letter. \"Dear friends, thank you for bringing the echoes back. My theater is full of voices again. When you are ready, take the mountain road to the east. You will find the Village of Springs. The spring water there is warm. Rest your tired feet. Please come back and act again someday! Mr. Hoot.\" Where does the mountain road go? To the Village of Springs. How is the water there? Warm. Now, phonics. Thank you so much! High and happy. Amazing. Something amazing. We're free, shouted the friends. The exclamation mark goes inside the quotation marks. Haru was the KNIGHT. Strong on knight. Lucky Lulu lights little lamps. Tongue up for l. Let's start our goodbye show!",
@@ -14566,7 +14659,7 @@
           "en": "Look! Stop! Come here! Go!",
           "ja": "みて！ とまって！ こっちへ きて！ いって！",
           "action": "スピード TPR：ことばに あわせて すばやく うごく",
-          "emoji": "⚡"
+          "emoji": "👀"
         },
         {
           "en": "Bow to the audience.",
@@ -14620,7 +14713,8 @@
           "en": "watch",
           "ja": "みる",
           "emoji": "👀",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "bow",
@@ -14630,12 +14724,14 @@
         {
           "en": "echo",
           "ja": "こだま",
-          "emoji": "🔊"
+          "emoji": "🔊",
+          "abstract": true
         },
         {
           "en": "special",
           "ja": "とくべつな",
-          "emoji": "🌟"
+          "emoji": "🌟",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, I enjoy singing on the stage. Today is the World 26 grand show on the big stage. Everyone is here. Mr. Hoot, Lulu, Luma and Cora are in the audience. First, we act our play. Then, Kiko reads her fox script. At the end, we bow and say, Thank you for watching our play! Say it with me. Thank you for watching our play! Fantastic! Let's read the program. \"The Theater of Echoes presents a special show! Part one: The Princess and the Locked Tower. Part two: The Fox and the Magic Hat. Part three: Story Circle with the audience. Please clap, laugh and sing along. The echoes will sing with you!\" How many parts are there? Three. Who will sing with you? The echoes. After the show, we'll take the mountain road to the Village of Springs. Now, phonics. I did it! High and proud. Exciting. Something exciting. Surprised. A person feels surprised. Good idea, said Ms. Emma. The comma goes inside the quotation marks. I didn't eat YOUR cake. Strong on your. Brave Birimo bakes big blue buns. Curtain up!",

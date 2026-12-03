@@ -90,12 +90,14 @@
         {
           "en": "steam",
           "ja": "ゆげ",
-          "emoji": "🌫️"
+          "emoji": "💨",
+          "abstract": true
         },
         {
           "en": "warm",
           "ja": "あたたかい",
-          "emoji": "🔥"
+          "emoji": "🔥",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Thank you for watching our play! Today, we walk down the mountain path from the theater. It's a long walk. Look! There's white steam everywhere. This is the Village of Springs. An old capybara comes to meet us. Her name is Granny Capy. She smiles and says, Welcome to the Village of Springs! Kiko puts her hand in a little spring. Oh, it's warm! The spring water here is warm. Say it with me. The spring water here is warm. Wonderful! Let's read the sign by the stone path. \"Welcome to the Village of Springs! There are twelve warm springs in our village. The biggest one is the Heart Spring. It is in the middle of the village. You can put your hands and feet in the water. Please do not swim in the springs. Warm water, warm hearts! From the Spring Inn.\" How many springs are there? Twelve. What is the biggest spring? The Heart Spring. Now, phonics. Today, c h makes a k sound. Echo. Hello, hello, hello. School. A short k sound. Chorus. Let's sing together. Character. Birimo is a funny character. Let's go and find the Heart Spring!",
@@ -589,12 +591,13 @@
         {
           "en": "tired",
           "ja": "つかれた",
-          "emoji": "😩"
+          "emoji": "😫"
         },
         {
           "en": "rest",
           "ja": "やすみ・きゅうけい",
-          "emoji": "🛌"
+          "emoji": "🛌",
+          "abstract": true
         },
         {
           "en": "tea",
@@ -1062,7 +1065,7 @@
           "en": "Drink a little warm water.",
           "ja": "あたたかい みずを すこし のんで。",
           "action": "コップで ゆっくり のむ まね",
-          "emoji": "🥤"
+          "emoji": "☕"
         }
       ],
       "phonics": {
@@ -1087,13 +1090,15 @@
         {
           "en": "stomach",
           "ja": "おなか・い",
-          "emoji": "🫄",
-          "core": true
+          "emoji": "🤢",
+          "core": true,
+          "abstract": true
         },
         {
           "en": "food stall",
           "ja": "やたい",
-          "emoji": "🏮"
+          "emoji": "🏮",
+          "abstract": true
         },
         {
           "en": "rice ball",
@@ -1103,7 +1108,8 @@
         {
           "en": "too much",
           "ja": "（たべ）すぎ",
-          "emoji": "🍽️"
+          "emoji": "🍽️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, What's wrong? Kiko had a good rest, and now she feels better. Tonight, there is a small fair in the village. There are food stalls with rice balls, soup and cakes. Birimo is so happy. He eats and eats. Later, he sits down on a bench and holds his tummy. Haru asks, Are you OK? Birimo says, Not really. My stomach hurts. I ate too much. Say it with me. My stomach hurts. I ate too much. Great! I tell Birimo to sit and rest. Let's read the menu at the soup stall. \"Village Fair Food Stalls. Open tonight from five to eight. Rice balls: salmon or plum. Hot vegetable soup. Sweet potato cakes. Fresh fruit cups. Our tip: eat slowly and stop when you feel full. Your stomach will thank you! Water is free at every stall. Please put your trash in the bins.\" What kind of soup is there? Hot vegetable soup. When should you stop eating? When you feel full. Now, phonics. Stomach. The c h makes a k sound. Stomachache. Stomach plus ache. Bellyache. Belly is another word for stomach. Orchestra. Here, c h makes a k sound, too. Eat slowly, everyone!",
@@ -1205,7 +1211,7 @@
               "items": [
                 "stomach"
               ],
-              "emoji": "🫄"
+              "emoji": "🤢"
             },
             "pauseMs": 2000
           },
@@ -1601,7 +1607,8 @@
         {
           "en": "sore throat",
           "ja": "のどの いたみ",
-          "emoji": "🗣️"
+          "emoji": "🗣️",
+          "abstract": true
         },
         {
           "en": "clinic",
@@ -2095,22 +2102,26 @@
           "en": "hope",
           "ja": "ねがう・のぞむ",
           "emoji": "🙏",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "card",
           "ja": "カード",
-          "emoji": "💌"
+          "emoji": "💌",
+          "abstract": true
         },
         {
           "en": "soon",
           "ja": "すぐに",
-          "emoji": "⏰"
+          "emoji": "⏰",
+          "abstract": true
         },
         {
           "en": "message",
           "ja": "メッセージ",
-          "emoji": "📝"
+          "emoji": "📝",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, How long have you had a fever? Since yesterday. Haru is resting in his room at the Spring Inn today. He can't come out and play. So, let's make him a get-well card! Riko draws a big sun. Kiko draws some flowers. Birimo draws a rice ball, of course. Then, we write a message. I hope you feel better soon. Say it with me. I hope you feel better soon. Great! We can also write, Get well soon! And, Take care of yourself. Let's read our card together. \"Dear Haru, We miss you! The village is quiet without you. Please drink lots of water and get lots of sleep. Granny Capy is making you warm soup. Birimo wants to play cards with you. Get well soon! Take care of yourself. I hope you feel better soon. Love, Riko, Kiko, Birimo and Ms. Emma\" Who is making soup? Granny Capy. What does Birimo want to do? Play cards with Haru. Now, phonics. Let's review. School. C h makes a k sound. Stomach. C h makes a k sound again. Headache. A c h e says ache. Stomachache. Stomach plus ache. Let's take the card to Haru!",
@@ -2614,17 +2625,20 @@
         {
           "en": "stretch",
           "ja": "ストレッチ（する）",
-          "emoji": "🙆"
+          "emoji": "🙌",
+          "abstract": true
         },
         {
           "en": "square",
           "ja": "ひろば",
-          "emoji": "⛲"
+          "emoji": "⛲",
+          "abstract": true
         },
         {
           "en": "knee",
           "ja": "ひざ",
-          "emoji": "🦵"
+          "emoji": "🦵",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, I hope you feel better soon. Good news! Haru feels much better today. Early in the morning, we hear music in the village square. A young snow monkey is jumping and stretching. His name is Toto. He waves and says, Come and join us! Toto does morning exercises with the village kids. Haru asks him, How often do you exercise? Toto says, Every day! I stretch every morning. Say it with me. How often do you exercise? Super! You can answer, Three times a week. Or every day. Let's read the poster in the square. \"Morning Exercise in the Village Square! Every day at seven o'clock. Ten minutes of stretching, then ten minutes of walking. Everyone is welcome, young and old. Wear comfortable shoes. Bring some water. Toto will lead the exercises today. Move your body and start your day with a smile!\" What time does it start? At seven o'clock. What should you bring? Some water. Now, phonics. Today, some letters are silent. Knee. Don't say the k. Wrist. Don't say the w. Thumb. Don't say the b. Muscle. Don't say the c. Let's stretch together!",
@@ -3073,7 +3087,7 @@
           "en": "Put on your pajamas.",
           "ja": "パジャマを きて。",
           "action": "パジャマに きがえる まね",
-          "emoji": "👕"
+          "emoji": "🛌"
         },
         {
           "en": "Brush your teeth.",
@@ -3121,22 +3135,26 @@
           "en": "bedtime",
           "ja": "ねる じかん",
           "emoji": "🛏️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "usually",
           "ja": "たいてい",
-          "emoji": "🔁"
+          "emoji": "🔁",
+          "abstract": true
         },
         {
           "en": "hour",
           "ja": "（1）じかん",
-          "emoji": "⏰"
+          "emoji": "⏰",
+          "abstract": true
         },
         {
           "en": "pajamas",
           "ja": "パジャマ",
-          "emoji": "👕"
+          "emoji": "🛌",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, How often do you exercise? Tonight, we're at the Spring Inn. Everyone is in pajamas. Granny Capy brings us warm milk. Riko asks, What time do you go to bed? Kiko says, At half past nine. Haru says, I usually go to bed at nine. Birimo says, I go to bed when I'm sleepy. Ha ha! Say it with me. I usually go to bed at nine. Nice! Sleep is very important. Children need about nine to twelve hours of sleep every night. Let's read the sign in our room. \"Good Night at the Spring Inn. Quiet time starts at eight thirty. Please turn off the lights at nine. Sleep well and dream sweet dreams. Breakfast is at seven in the dining room. Fresh bread, eggs and fruit. A good sleep and a good breakfast make a happy day!\" When does quiet time start? At eight thirty. What time is breakfast? At seven. Now, phonics. More silent letters. Hour. Don't say the h. Half. Don't say the l. Listen. Don't say the t. Climb. Don't say the b. Good night, everyone!",
@@ -3625,7 +3643,8 @@
           "en": "habit",
           "ja": "しゅうかん",
           "emoji": "🔁",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "brain",
@@ -4085,7 +4104,7 @@
           "en": "Turn off the screen.",
           "ja": "がめんを けして。",
           "action": "スイッチを おす まね",
-          "emoji": "📱"
+          "emoji": "📴"
         },
         {
           "en": "Rest your eyes. Look far away.",
@@ -4097,7 +4116,7 @@
           "en": "Stretch your arms up high.",
           "ja": "うでを たかく のばして。",
           "action": "りょううでを うえに のばす",
-          "emoji": "🙆"
+          "emoji": "🙌"
         },
         {
           "en": "Run outside and play.",
@@ -4129,7 +4148,8 @@
           "en": "screen time",
           "ja": "がめんを みる じかん",
           "emoji": "📱",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "video game",
@@ -4139,12 +4159,14 @@
         {
           "en": "break",
           "ja": "きゅうけい",
-          "emoji": "☕"
+          "emoji": "☕",
+          "abstract": true
         },
         {
           "en": "outside",
           "ja": "そとで・そとへ",
-          "emoji": "🌳"
+          "emoji": "🌳",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Eating breakfast is good for your brain. Today, it's raining in the village. We stay inside the Spring Inn. Toto comes to visit with his tablet. He loves games and videos. I ask, How much screen time do you have? Haru says, I play video games for one hour a day. Toto says, After one hour, I take a break and go outside. Say it with me. I play video games for one hour a day. Good job! Games and videos are fun. The important thing is a good balance. Let's read a column in the Spring News. \"Screen Time Tips. Games and videos can be fun and useful. Here are some tips for a good balance. Talk with your family about a time limit. Rest your eyes every thirty minutes. Look far away for a moment. Turn off screens one hour before bed. Then go outside, play and move your body!\" When should you turn off screens? One hour before bed. How often should you rest your eyes? Every thirty minutes. Now, phonics. Talk. Don't say the l. Palm. Don't say the l. Honest. Don't say the h. An honest answer. Calf. The l is silent. Let's find a good balance!",
@@ -4596,7 +4618,7 @@
           "en": "Count the hands.",
           "ja": "てを かぞえて。",
           "action": "ゆびを さして かぞえる",
-          "emoji": "🔢"
+          "emoji": "🧮"
         },
         {
           "en": "Point to the chart.",
@@ -4638,22 +4660,26 @@
           "en": "survey",
           "ja": "アンケート・ちょうさ",
           "emoji": "📋",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "most",
           "ja": "ほとんどの",
-          "emoji": "📊"
+          "emoji": "📊",
+          "abstract": true
         },
         {
           "en": "only",
           "ja": "～だけ",
-          "emoji": "☝️"
+          "emoji": "☝️",
+          "abstract": true
         },
         {
           "en": "result",
           "ja": "けっか",
-          "emoji": "📈"
+          "emoji": "📈",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, I play video games for one hour a day. The village will have a Health Festival soon. Granny Capy asks us to help. So, we did a habit survey. We asked eight people in the village about their habits. Today, we present the results. Riko says, Five people eat breakfast every day. Say it with me. Five people eat breakfast every day. Great! Kiko says, Most people sleep for nine hours or more. Haru says, Only two people exercise every day. Let's read our survey chart together. \"Habit Survey for the Health Festival. We asked eight people. Eat breakfast every day: five people. Sleep for nine hours or more: six people. Exercise every day: two people. Wash hands before meals: seven people. Favorite healthy snack: fruit! Most people want to walk more. Thank you for answering our survey!\" How many people did we ask? Eight. How many people wash their hands before meals? Seven. Now, phonics. Let's review. Knee. Silent k. Should. Silent l. Hour. Silent h. Toothache. Tooth plus ache. You are great survey reporters!",
@@ -5142,7 +5168,8 @@
           "en": "live",
           "ja": "すむ",
           "emoji": "🏠",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "inn",
@@ -5612,7 +5639,7 @@
           "en": "Draw a big circle in the air.",
           "ja": "くうちゅうに おおきな まるを かいて。",
           "action": "ゆびで おおきな まるを かく",
-          "emoji": "🎨"
+          "emoji": "⭕"
         },
         {
           "en": "Stir the soup in the pot.",
@@ -5642,7 +5669,8 @@
           "en": "since",
           "ja": "～から（ずっと）",
           "emoji": "🕐",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "piano",
@@ -5657,7 +5685,8 @@
         {
           "en": "lobby",
           "ja": "ロビー",
-          "emoji": "🛋️"
+          "emoji": "🛋️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, I've lived here for ten years. Granny Capy came to the village ten years ago. Today, it's raining, so we stay inside the Spring Inn. There's an old piano in the lobby. Riko sits down and plays a gentle song. Granny Capy claps her paws. Riko says, I've played the piano since I was five. Say it with me. I've played the piano since I was five. Beautiful! Since tells us the starting point. Riko started at five, and she still plays today. Haru says, I've done karate since I was seven. Kiko loves drawing, and Birimo loves cooking. Granny Capy puts a poster on the lobby wall. Let's read it. \"Rainy Day Show at the Spring Inn! This evening, our guests will share their favorite things. Riko will play the piano. Haru will show some karate moves. Kiko will draw pictures of the springs. Birimo will cook sweet potato soup for everyone. Come to the lobby at six o'clock. Everyone is welcome!\" What will Kiko do? She will draw pictures of the springs. What time does the show start? At six o'clock. Now, phonics. Since I was five. Since is short. Five is strong. Since April. Since kindergarten. Kin-der-gar-ten. Since Monday. Monday is strong. What have you done for a long time? Tell a friend!",
@@ -6118,7 +6147,7 @@
           "en": "Give a high five.",
           "ja": "ハイタッチ して。",
           "action": "てを あげて ハイタッチ",
-          "emoji": "🙌"
+          "emoji": "✋"
         }
       ],
       "phonics": {
@@ -6144,17 +6173,19 @@
           "en": "know",
           "ja": "しって いる",
           "emoji": "🤝",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "friend",
           "ja": "ともだち",
-          "emoji": "👫"
+          "emoji": "🧑‍🤝‍🧑"
         },
         {
           "en": "kindergarten",
           "ja": "ようちえん",
-          "emoji": "🏫"
+          "emoji": "🏫",
+          "abstract": true
         },
         {
           "en": "foot spring",
@@ -6609,7 +6640,7 @@
           "en": "Count five days on your fingers.",
           "ja": "ゆびで 5かを かぞえて。",
           "action": "ゆびを 1ぽんずつ おって 5まで かぞえる",
-          "emoji": "🖐️"
+          "emoji": "5️⃣"
         },
         {
           "en": "Open the guest book.",
@@ -6647,7 +6678,8 @@
           "en": "stay",
           "ja": "とまる・いる",
           "emoji": "🛏️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "calendar",
@@ -6657,12 +6689,14 @@
         {
           "en": "guest book",
           "ja": "ゲストブック・きねんちょう",
-          "emoji": "📖"
+          "emoji": "📖",
+          "abstract": true
         },
         {
           "en": "Wednesday",
           "ja": "すいようび",
-          "emoji": "🗓️"
+          "emoji": "🗓️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, How long have you known Riko? Today is Friday. We look at the big calendar in the lobby of the Spring Inn. I point to Monday and say, We've been here since Monday. Say it with me. We've been here since Monday. Very good! We came on Monday, and we are still here today. Kiko counts on her fingers. Monday, Tuesday, Wednesday, Thursday, Friday. We've stayed at the Spring Inn for five days! And Haru has felt much better since Wednesday. Granny Capy gives us the guest book. Kiko writes a message in it. Let's read Kiko's message. \"Dear Granny Capy, we've been here since Monday. On our first day, we put our hands in the warm springs. Then Haru got a fever, and Dr. Fern helped him. Now he's full of energy again! Every morning, we exercise with Toto in the square. Thank you for the yummy food and the cozy beds. From Kiko\" Who helped Haru? Dr. Fern did. Where do they exercise every morning? In the square. Now, phonics. For a week. A week is strong. Since yesterday. Since is short. For five minutes. Since lunch. Lunch is strong. Five days, and lots of happy memories. Let's make more!",
@@ -7152,23 +7186,27 @@
         {
           "en": "practice",
           "ja": "れんしゅう する",
-          "emoji": "🏋️",
-          "core": true
+          "emoji": "🔁",
+          "core": true,
+          "abstract": true
         },
         {
           "en": "hobby",
           "ja": "しゅみ",
-          "emoji": "🎯"
+          "emoji": "🎯",
+          "abstract": true
         },
         {
           "en": "belt",
           "ja": "おび",
-          "emoji": "🥋"
+          "emoji": "🥋",
+          "abstract": true
         },
         {
           "en": "dream",
           "ja": "ゆめ",
-          "emoji": "🌠"
+          "emoji": "🌠",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, We've been here since Monday. Tonight is Hobby Night at the Spring Inn. Granny Capy, Dr. Fern and Toto sit in the front row. Each of us talks about a long-time hobby. Haru goes first. He stands up and bows. He says, I've practiced karate for three years. Say it with me. I've practiced karate for three years. Excellent! Toto asks, Is it hard? Haru smiles and says, It's hard, but I love it. Here is Haru's speech card. Let's read it together. \"My Long-Time Hobby. My hobby is karate. I've practiced karate for three years. I go to my dojo every Tuesday and Saturday. It's hard, but I love it. My karate teacher always says, Be strong and be kind. Last year, I got a yellow belt. My dream is a black belt!\" When does Haru go to his dojo? Every Tuesday and Saturday. What is his dream? A black belt. Now, phonics. For ten years. For is soft, ten years is strong. Since I was five. Since is short. Thumb. We write b, but we don't say it. Thumb. Echo. The C H makes a k sound. Echo, echo. Now it's your turn. What is your long-time hobby? Tell us with a big smile!",
@@ -7667,12 +7705,14 @@
         {
           "en": "shade",
           "ja": "ひかげ",
-          "emoji": "🌳"
+          "emoji": "🌳",
+          "abstract": true
         },
         {
           "en": "thirsty",
           "ja": "のどが かわいた",
-          "emoji": "🥵"
+          "emoji": "🥵",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, I've practiced karate for three years. Today, we walk up the mountain path above the village. The sun is hot, and there are no clouds. Kiko stops and says, I'm so thirsty. I give her a water bottle and say, You should drink more water. Say it with me. You should drink more water. Great! We use should for good advice. Birimo's face is red. Haru says, It's hot today. You should wear a hat. At the side of the path, there's a wooden sign. Let's read it together. \"Sunny Hill Path. Walking time: about one hour. Before you go, wear a hat and comfortable shoes. Bring a water bottle. The spring water at the top is drinkable, so you can fill your bottle there. Feeling tired? Take a short rest under the big tree. Please take your trash home.\" What should you wear? A hat and comfortable shoes. Where can you fill your bottle? At the top. Now, phonics. Comfortable. Say it short, Comf-ta-ble. Drinkable. You can drink it. Washable. You can wash it. Valuable. Value, drop the e, able. Very important. Water is valuable on a hot day. Keep drinking, everyone!",
@@ -8157,7 +8197,8 @@
           "en": "skip",
           "ja": "ぬかす・とばす",
           "emoji": "⏭️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "breakfast",
@@ -8172,7 +8213,8 @@
         {
           "en": "energy",
           "ja": "げんき・エネルギー",
-          "emoji": "⚡"
+          "emoji": "⚡",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, You should drink more water. This morning, we meet Toto in the square for morning exercises. But Haru can't jump, and he can't keep up. He says, I'm hungry and sleepy. Riko asks, Did you eat breakfast? No, he didn't. He got up late, so he skipped it. Kiko says, You shouldn't skip breakfast. Say it with me. You shouldn't skip breakfast. Good! Should not, shouldn't. It's gentle advice. Haru read comics until midnight. So I say, You shouldn't stay up late. Dr. Fern has a poster on the clinic door. Let's read it together. \"Dr. Fern's Morning Tips. Breakfast gives your body and brain energy for the day. Without breakfast, you can feel hungry, sleepy and grumpy. Try rice, eggs, fruit or a glass of milk. No time? Eat a banana and a piece of toast. And go to bed early, so you can wake up on time.\" What can you eat with no time? A banana and a piece of toast. How can you wake up on time? Go to bed early. Now, phonics. Enjoyable. Enjoy, able. Readable. Easy to read. Believable. Believe, drop the e, able. Reliable. Rely, change y to i, able. Breakfast first, then fun!",
@@ -8627,7 +8669,7 @@
           "en": "Stand up and stretch.",
           "ja": "たって、のびを して。",
           "action": "たちあがって りょうてを うえに のばす",
-          "emoji": "🙆"
+          "emoji": "🙌"
         },
         {
           "en": "Rest your eyes.",
@@ -8663,12 +8705,14 @@
           "en": "break",
           "ja": "やすみ・きゅうけい",
           "emoji": "☕",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "study",
           "ja": "べんきょう する",
-          "emoji": "📚"
+          "emoji": "📚",
+          "abstract": true
         },
         {
           "en": "walk",
@@ -8678,7 +8722,8 @@
         {
           "en": "fresh air",
           "ja": "しんせんな くうき",
-          "emoji": "🌬️"
+          "emoji": "🌬️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, You shouldn't skip breakfast. Today, Haru eats a big breakfast. He feels great! But where is Riko? She's in the study room at the Spring Inn. She wants to learn every health word for the festival quiz. Kiko looks at the clock and says, Riko, you've studied for three hours! Riko rubs her eyes. Haru says, Why don't you take a break? Say it with me. Why don't you take a break? Nice and kind! This is a soft way to give advice. Then Birimo says, Why don't we go for a walk? Riko smiles. That's a good idea. On the study room door, there's a note from Granny Capy. Let's read it together. \"Study Room Rules. One, open the window for fresh air. Two, drink some water. Three, after thirty minutes, stand up and stretch. Four, after one hour, take a ten-minute break and go outside. Your brain needs rest, too. Five, sleep well every night. Six, be kind to yourself.\" What should you do after one hour? Take a ten-minute break. What does your brain need? Rest. Now, phonics. Foldable. You can fold it. Bendable. You can bend it. Breakable. Be careful! Adorable. Adore, drop the e, able. So cute! Now, close your books. Let's go outside!",
@@ -9169,7 +9214,8 @@
           "en": "advice",
           "ja": "アドバイス",
           "emoji": "💡",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "letter",
@@ -9179,7 +9225,7 @@
         {
           "en": "screen",
           "ja": "がめん",
-          "emoji": "📱"
+          "emoji": "🖥️"
         },
         {
           "en": "squirrel",
@@ -9681,22 +9727,26 @@
           "en": "advice",
           "ja": "アドバイス",
           "emoji": "💡",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "because",
           "ja": "～だから",
-          "emoji": "🔗"
+          "emoji": "🔗",
+          "abstract": true
         },
         {
           "en": "important",
           "ja": "だいじな",
-          "emoji": "❗"
+          "emoji": "❗",
+          "abstract": true
         },
         {
           "en": "celebrate",
           "ja": "おいわい する",
-          "emoji": "🎂"
+          "emoji": "🎂",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Dear Birimo, I can't sleep well. What should I do? Today is a very special day. This is our 800th lesson! 800 lessons! Thank you for learning with us every day. You are amazing! To celebrate, we have an Advice Show on the village stage. Villagers ask, What should I do? We give advice with a reason. Toto says, I always feel sleepy in class. Haru answers, I think you should go to bed early because sleep is important. Say it with me. I think you should go to bed early because sleep is important. Fantastic! Because gives the reason. Toto says, That's good advice. Thank you! Let's read the poster for the show. \"800 Lessons Party and Advice Show! Today is our 800th English lesson. Come to the village stage at three o'clock. Bring your problems, big or small. Birimo and his friends will give you advice. After the show, there will be herbal tea and a big 800 cake for everyone. Everyone is welcome. Please come!\" What time does the show start? At three o'clock. What will there be after the show? Herbal tea and a big cake. Now, phonics. Comfortable. Since Monday. Since is short. Listen. Don't say the t. Headache. Head, ache. Happy 800 lessons, everyone! Let's keep going together!",
@@ -10158,7 +10208,7 @@
           "en": "Pat your friend on the back.",
           "ja": "ともだちの せなかを ぽんぽん して。",
           "action": "となりの ひとの せなかを やさしく たたく まね",
-          "emoji": "🤝"
+          "emoji": "🤗"
         },
         {
           "en": "Cup your ear. I hear you!",
@@ -10194,22 +10244,26 @@
           "en": "worried",
           "ja": "しんぱいな",
           "emoji": "😟",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "speech",
           "ja": "スピーチ",
-          "emoji": "🎤"
+          "emoji": "🎤",
+          "abstract": true
         },
         {
           "en": "talk",
           "ja": "はなす",
-          "emoji": "🗣️"
+          "emoji": "🗣️",
+          "abstract": true
         },
         {
           "en": "normal",
           "ja": "ふつうの",
-          "emoji": "🙂"
+          "emoji": "🙂",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, I think you should go to bed early because sleep is important. What a great advice show! Today, Kiko is very quiet. She is sitting by the window at the Spring Inn. Next week, she has to give a speech at the Health Festival. She says, I'm worried about the festival speech. Riko asks her, What do you do when you're worried? Kiko thinks for a moment. Then she says, When I'm worried, I talk to my mom. Say it with me. When I'm worried, I talk to my mom. Wonderful! Talking really helps. Granny Capy has a poster on the wall of the inn. Let's read it together. \"Feeling Worried? Everyone feels worried sometimes. It is a normal feeling. Here are three ideas. One: Talk to your family, a teacher or a good friend. Two: Take a slow walk or drink some warm tea. Three: Write your worries on paper. Then fold the paper and put it away. Small steps help a lot. Warm water, warm hearts!\" Is it OK to feel worried? Yes, it is. What can you write on paper? Your worries. Now, phonics. Week. There are seven days in a week. Weak. Not strong. They sound the same! Here. Come here. Hear. Listen with your ear. There's an ear in hear! Kiko, we are here for you.",
@@ -10702,22 +10756,26 @@
           "en": "breath",
           "ja": "いき",
           "emoji": "🌬️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "breathe",
           "ja": "いきを する",
-          "emoji": "😮‍💨"
+          "emoji": "😮‍💨",
+          "abstract": true
         },
         {
           "en": "calm",
           "ja": "おちついた",
-          "emoji": "😌"
+          "emoji": "😌",
+          "abstract": true
         },
         {
           "en": "slowly",
           "ja": "ゆっくり",
-          "emoji": "🐢"
+          "emoji": "🐢",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, When I'm worried, I talk to my mom. Today, we are sitting by the Heart Spring. The water is warm, and the steam is soft and white. Kiko practiced her speech this morning, and her heart was beating fast. So I teach everyone a calm-down trick. Take a deep breath. Count to five. Say it with me. Take a deep breath. Count to five. Very good! Now breathe（いきを する）with me. Breathe in through your nose. One, two, three, four, five. Breathe out slowly. Kiko smiles and says, I feel calm now. There is a little wooden sign by the spring. Let's read it. \"Heart Spring Calm Corner. Sit down on the warm stones and close your eyes. Breathe in through your nose and count to five. Then breathe out slowly through your mouth. Do this three times. Listen to the sound of the water. Feel the warm steam on your face. Now you are ready for a calm and happy day.\" How many times do you do it? Three times. How do you breathe in? Through your nose. Now, phonics. Piece. A piece of cake. Peace. Quiet and calm. Nose. Touch your nose. Knows. Birimo knows the answer. The k is silent! Peace and quiet, everyone.",
@@ -11216,7 +11274,8 @@
         {
           "en": "move away",
           "ja": "ひっこして いく",
-          "emoji": "🚚"
+          "emoji": "🚚",
+          "abstract": true
         },
         {
           "en": "letter",
@@ -11226,7 +11285,8 @@
         {
           "en": "miss",
           "ja": "いなくて さびしい",
-          "emoji": "💭"
+          "emoji": "💭",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Take a deep breath. Count to five. Today, Toto is not at morning exercise. Riko finds him alone on a bench in the village square. Toto looks sad. His best friend Mimi moved away to another village. Toto misses her very much. Haru sits next to him and says, It's OK to feel sad sometimes. Say it with me. It's OK to feel sad sometimes. Beautiful! Every feeling is OK. Then Kiko has an idea. You can write her a letter! Granny Capy brings a copy of The Spring News. Let's read the Feelings Corner. \"Sad days come to everyone. Kids feel sad, and grown-ups feel sad, too. That is OK. When you feel sad, tell a grown-up in your family or a teacher. You can also draw a picture, hug a pet or look at the clouds. Sad feelings often get smaller when you share them. Tomorrow can be a brighter day.\" Do grown-ups feel sad, too? Yes, they do. Who can you tell? A grown-up in your family or a teacher. Now, phonics. Flour. We make bread with flour. Flower. A pretty flower for Mimi. Whole. The whole cake. The w is silent. Hole. A hole in the ground. Same sound, different words! Toto, we are with you.",
@@ -11719,22 +11779,26 @@
           "en": "proud",
           "ja": "ほこりに おもう",
           "emoji": "🏅",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "best",
           "ja": "いちばん・せいいっぱい",
-          "emoji": "⭐"
+          "emoji": "⭐",
+          "abstract": true
         },
         {
           "en": "give up",
           "ja": "あきらめる",
-          "emoji": "🏳️"
+          "emoji": "🏳️",
+          "abstract": true
         },
         {
           "en": "mistake",
           "ja": "まちがい",
-          "emoji": "🤦"
+          "emoji": "🤦",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, It's OK to feel sad sometimes. Today, Kiko practices her speech on the village stage. In the middle, she forgets a line. Her face turns red. Kiko says, Oh no! I made a mistake. Birimo shouts, Don't give up. You can do it! Kiko starts again and finishes the speech. Then I say, You did your best. I'm proud of you. Say it with me. You did your best. I'm proud of you. Wonderful! Kiko answers, Thank you. That makes me happy. In the village square, there is a new board. Let's read it. \"The Kind Words Wall. Write a kind word on a card and put it here. Anyone can read it. You can say kind words to your friends and to yourself, too. Try it in the mirror every morning. I can do it! Mistakes help me learn. Kind words are like warm water. They warm your heart.\" Where do you put the card? On the wall. Can you say kind words to yourself? Yes, you can. Now, phonics. Right. Turn right. Write. Write a kind card. The w is silent. Pair. A pair of socks. Pear. A sweet, juicy pear. Same sound, different spelling! You all did your best today.",
@@ -12233,7 +12297,7 @@
         {
           "en": "nervous",
           "ja": "きんちょうした",
-          "emoji": "😬"
+          "emoji": "😰"
         },
         {
           "en": "teddy bear",
@@ -12243,7 +12307,8 @@
         {
           "en": "plan",
           "ja": "プラン・けいかく",
-          "emoji": "📋"
+          "emoji": "📋",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, You did your best. I'm proud of you. Today, everyone makes a calm-down plan for the Health Festival. We will put our plans in the calm-down corner. Haru goes first. He says, When I'm angry, I count to ten. Say it with me. When I'm angry, I count to ten. Excellent! Riko says, When I'm sad, I hug my teddy bear. Kiko says, When I'm nervous, I take deep breaths. Now let's read Birimo's plan. He drew a lot of food on it! \"My Calm-Down Plan by Birimo. When I'm angry, I count to ten. Then I drink some water. When I'm sad, I hug my teddy bear, Mr. Fluff. When I'm nervous, I take deep breaths. When I feel weak and hungry, I eat a healthy snack. Feelings come and go, like the steam over the spring. Every feeling is OK.\" What is his teddy bear's name? Mr. Fluff. What does he do when he's angry? He counts to ten. Now, phonics. Weak. Not strong. It sounds like week. Enjoyable. Enjoy plus able. For a long time. The word for is short and soft. Walk. The l is silent. Great plans, everyone. Let's enjoy a calm, happy week!",
@@ -12739,7 +12804,8 @@
           "en": "plan",
           "ja": "プラン・けいかく",
           "emoji": "📅",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "vegetables",
@@ -12749,12 +12815,14 @@
         {
           "en": "outside",
           "ja": "そとで",
-          "emoji": "🌳"
+          "emoji": "🌳",
+          "abstract": true
         },
         {
           "en": "stretch",
           "ja": "ストレッチ する",
-          "emoji": "🙆"
+          "emoji": "🙌",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, When I'm angry, I count to ten. Today, we are at the Spring Inn. Granny Capy gives everyone a big piece of paper. Our trip will end soon. So let's make a healthy week plan for home. Haru writes first. He says, On Monday, I'm going to walk to school. Say it with me. On Monday, I'm going to walk to school. Super! Riko says, On Wednesday, I'm going to eat more vegetables. Kiko says, On Saturday, I'm going to play outside. Now let's read Haru's plan. \"Haru's Healthy Week Plan. Monday: walk to school with my friends. Tuesday: go to bed at nine. Wednesday: eat more vegetables. Thursday: drink water, not sweet drinks. Friday: stretch my arms and wrists for ten minutes. Saturday: play outside with my friends. Sunday: help cook a healthy dinner with Dad. Every day: wash my hands and smile!\" What is Haru going to do on Tuesday? Go to bed at nine. Who is he going to cook with? His dad. Now, phonics. Stomach. The C H makes a k sound. Wrist. The w is silent. Since yesterday. Since tells us the starting time. Washable. You can wash it. Hear. Listen. It sounds like here. What a healthy week!",
@@ -13221,7 +13289,7 @@
           "en": "Show me nine fingers.",
           "ja": "ゆびで 9を みせて。",
           "action": "ゆびを 9ほん たてる",
-          "emoji": "🖐️"
+          "emoji": "9️⃣"
         }
       ],
       "phonics": {
@@ -13254,17 +13322,20 @@
           "en": "quiz",
           "ja": "クイズ",
           "emoji": "❓",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "true",
           "ja": "ほんとう",
-          "emoji": "⭕"
+          "emoji": "⭕",
+          "abstract": true
         },
         {
           "en": "false",
           "ja": "うそ・まちがい",
-          "emoji": "👎"
+          "emoji": "👎",
+          "abstract": true
         },
         {
           "en": "germs",
@@ -13767,7 +13838,8 @@
           "en": "advice",
           "ja": "アドバイス",
           "emoji": "💡",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "letter",
@@ -13777,12 +13849,14 @@
         {
           "en": "mind",
           "ja": "こころ",
-          "emoji": "🧠"
+          "emoji": "🧠",
+          "abstract": true
         },
         {
           "en": "pen pal",
           "ja": "ペンパル",
-          "emoji": "🌏"
+          "emoji": "🌏",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, How many hours should children sleep? Today, Kiko gets a letter from her pen pal back home. Her pen pal feels sleepy and grumpy every morning. Kiko wants to help. She walks with Toto every morning here, and she feels great. So she writes a letter of advice. She starts with, Dear friend, you should try a morning walk. Say it with me. Dear friend, you should try a morning walk. Perfect! Let's read Kiko's letter. \"Dear friend, How are you? You feel sleepy every morning. You should try a morning walk. It's good for your body and your mind. Walk for ten minutes before breakfast. Look at the sky and listen to the birds. Then eat a good breakfast. I walk with Toto every morning here. I feel great! Your friend, Kiko\" How long should her friend walk? For ten minutes. What should her friend eat after the walk? A good breakfast. Now, phonics. Character. The C H makes a k sound. Salmon. The l is silent. Since April. Since tells us the starting time. Valuable. Very important. Drop the e and add able. Write. Write a letter. The w is silent. Your letters are valuable gifts!",
@@ -14249,7 +14323,7 @@
           "en": "Draw a big arch in the air.",
           "ja": "そらに おおきな アーチを かいて。",
           "action": "りょうてで にじの かたちを かく",
-          "emoji": "🖐️"
+          "emoji": "✏️"
         }
       ],
       "phonics": {
@@ -14287,7 +14361,8 @@
         {
           "en": "steam",
           "ja": "ゆげ",
-          "emoji": "♨️"
+          "emoji": "💨",
+          "abstract": true
         },
         {
           "en": "bridge",
@@ -14297,7 +14372,8 @@
         {
           "en": "goodbye",
           "ja": "さようなら",
-          "emoji": "👋"
+          "emoji": "👋",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Dear friend, you should try a morning walk. Today is our goodbye walk around the Village of Springs. We walk along the stone path, past the clinic and the Spring Inn. Haru smiles and says, We've been here for two weeks, and I feel great! Say it with me. We've been here for two weeks, and I feel great! Wonderful! Birimo sits down on a rock. Riko asks, What's wrong? Birimo says, I'm a little tired. Kiko says, You should rest. Then, look! There's a rainbow over the Heart Spring! It shines in the warm steam. Granny Capy smiles and says, Follow the rainbow. It is a bridge to faraway friends. Maybe it leads to the Rainbow Bridge! Here is today's Spring News. \"Thank You, Visitors! Our friends from far away came two weeks ago. They helped with the habit survey, the advice show and the health quiz. Haru had a fever, but now he is strong. Kiko was worried, but now she is brave. Tomorrow is the Health Festival. Come to the village square at ten!\" What time is the festival? At ten. Was Haru sick? Yes, but now he is strong. Now, phonics. Backache. Back plus ache. Climb. The b is silent. For a week. Say for softly. Reliable. You can count on it. Flower. A spring flower. What a beautiful rainbow!",
@@ -14743,13 +14819,13 @@
           "en": "Look! Stop! Come here! Go!",
           "ja": "みて！ とまって！ こっちへ きて！ いって！",
           "action": "スピード TPR：ことばに あわせて すばやく うごく",
-          "emoji": "⚡"
+          "emoji": "👀"
         },
         {
           "en": "Touch your knees and stretch up high.",
           "ja": "ひざを さわって、うえに のびて。",
           "action": "ひざを さわって から おおきく のびる",
-          "emoji": "🙆"
+          "emoji": "🙌"
         },
         {
           "en": "Bow to Granny Capy.",
@@ -14797,22 +14873,26 @@
           "en": "healthy",
           "ja": "けんこうな",
           "emoji": "💪",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "mind",
           "ja": "こころ",
-          "emoji": "💖"
+          "emoji": "💖",
+          "abstract": true
         },
         {
           "en": "festival",
           "ja": "おまつり",
-          "emoji": "🎉"
+          "emoji": "🎉",
+          "abstract": true
         },
         {
           "en": "follow",
           "ja": "ついて いく・おいかける",
-          "emoji": "👣"
+          "emoji": "👣",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, We've been here for two weeks, and I feel great! Today is the Health Festival in the village square. Everyone is here. Granny Capy, Dr. Fern and Toto are in the front row. First, Toto leads the morning exercise. Then, Kiko gives her speech. She takes a deep breath, and she does it! At the end, everyone shouts, Healthy body, happy mind! Say it with me. Healthy body, happy mind! Fantastic! Let's read the festival program. \"Village of Springs Health Festival. At ten, morning exercise with Toto. At half past ten, habit survey results. At eleven, Kiko's speech. At half past eleven, health quiz with prizes. At twelve, healthy lunch at the Spring Inn. All day, the calm-down corner is open by the Heart Spring. Warm water, warm hearts!\" What time is Kiko's speech? At eleven. Where is the lunch? At the Spring Inn. After the festival, we say, Thank you for everything, Granny Capy! Then the rainbow appears again over the Heart Spring. Let's follow the rainbow to the Rainbow Bridge! Now, phonics. Echo. The C H makes a k sound. Headache. Head plus ache. Knee. The k is silent. Since kindergarten. Since tells us the start. Unforgettable. We will never forget it. Week. Seven days. What an unforgettable stay!",
