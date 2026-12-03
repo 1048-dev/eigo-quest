@@ -50,7 +50,7 @@
           "en": "Come here!",
           "ja": "こっちに きて！",
           "action": "せんせいの ほうへ あるいて くる",
-          "emoji": "🫴"
+          "emoji": "👈"
         },
         {
           "en": "Go!",
@@ -87,12 +87,14 @@
         {
           "en": "hi",
           "ja": "やあ",
-          "emoji": "🙌"
+          "emoji": "🙋",
+          "abstract": true
         },
         {
           "en": "name",
           "ja": "なまえ",
-          "emoji": "📛"
+          "emoji": "🏷️",
+          "abstract": true
         },
         {
           "en": "friend",
@@ -545,22 +547,26 @@
           "en": "goodbye",
           "ja": "さようなら",
           "emoji": "👋",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "bye-bye",
           "ja": "バイバイ",
-          "emoji": "🙋"
+          "emoji": "👋",
+          "abstract": true
         },
         {
           "en": "see you",
           "ja": "またね",
-          "emoji": "😊"
+          "emoji": "👋",
+          "abstract": true
         },
         {
           "en": "tomorrow",
           "ja": "あした",
-          "emoji": "📅"
+          "emoji": "📅",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello again! きょうは さよならの あいさつ。Goodbye! See you tomorrow! それから Stand up. Sit down. で たったり すわったり しよう！",
@@ -1057,13 +1063,13 @@
         {
           "en": "good morning",
           "ja": "おはよう",
-          "emoji": "☀️",
+          "emoji": "🌅",
           "core": true
         },
         {
           "en": "fine",
           "ja": "げんき",
-          "emoji": "🙂",
+          "emoji": "👍",
           "core": true
         },
         {
@@ -1533,7 +1539,7 @@
           "en": "Stretch.",
           "ja": "のびを して。",
           "action": "りょうてを うえに のばす",
-          "emoji": "🙆"
+          "emoji": "🙌"
         },
         {
           "en": "Yawn.",
@@ -2103,12 +2109,13 @@
         {
           "en": "goodbye",
           "ja": "さようなら",
-          "emoji": "🚶"
+          "emoji": "👋",
+          "abstract": true
         },
         {
           "en": "fine",
           "ja": "げんき",
-          "emoji": "🙂"
+          "emoji": "👍"
         },
         {
           "en": "happy",
@@ -3130,7 +3137,7 @@
         {
           "en": "pink",
           "ja": "ピンク",
-          "emoji": "🩷",
+          "emoji": "💗",
           "core": true
         },
         {
@@ -3243,7 +3250,7 @@
                 "pink",
                 "orange"
               ],
-              "emoji": "🩷"
+              "emoji": "💗"
             },
             "pauseMs": 3000
           },
@@ -4110,7 +4117,7 @@
           "en": "Hide!",
           "ja": "かくれて！",
           "action": "しゃがんで かくれる まね",
-          "emoji": "🫣"
+          "emoji": "🌳"
         },
         {
           "en": "Count to ten.",
@@ -4335,7 +4342,7 @@
                 "Let's play hide-and-seek!",
                 "OK! One, two, three. Four, five, six. Seven, eight, nine, ten!"
               ],
-              "emoji": "🫣"
+              "emoji": "🙈"
             }
           },
           {
@@ -4367,7 +4374,7 @@
               "items": [
                 "Let's play hide-and-seek!"
               ],
-              "emoji": "🫣"
+              "emoji": "🙈"
             }
           },
           {
@@ -4675,7 +4682,8 @@
         {
           "en": "please",
           "ja": "おねがいします",
-          "emoji": "🙏"
+          "emoji": "🙏",
+          "abstract": true
         },
         {
           "en": "red",
@@ -6630,7 +6638,8 @@
           "en": "sorry",
           "ja": "ごめんね",
           "emoji": "🙇",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "chair",
@@ -7103,7 +7112,8 @@
           "en": "my turn",
           "ja": "わたしの ばん",
           "emoji": "🙋",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "nose",
@@ -10773,7 +10783,7 @@
           "en": "Smile!",
           "ja": "にっこり！",
           "action": "しゃしんを とる ポーズで にっこり",
-          "emoji": "📸"
+          "emoji": "😁"
         }
       ],
       "phonics": {
@@ -12216,7 +12226,7 @@
         {
           "en": "square",
           "ja": "しかく",
-          "emoji": "🔲"
+          "emoji": "🟦"
         },
         {
           "en": "triangle",
@@ -13618,7 +13628,7 @@
           "en": "High five!",
           "ja": "ハイタッチ！",
           "action": "てを たかく あげて タッチ",
-          "emoji": "🙌"
+          "emoji": "✋"
         }
       ],
       "phonics": {
@@ -13642,18 +13652,21 @@
           "en": "please",
           "ja": "おねがいします",
           "emoji": "🙏",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "thank you",
           "ja": "ありがとう",
           "emoji": "💖",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "you're welcome",
           "ja": "どういたしまして",
-          "emoji": "😊"
+          "emoji": "😊",
+          "abstract": true
         },
         {
           "en": "cookie",
@@ -14081,19 +14094,19 @@
           "en": "Look! Stop! Come here! Go!",
           "ja": "みて！とまって！きて！いって！",
           "action": "Session 1 の 4つの めいれいを はやく",
-          "emoji": "⚡"
+          "emoji": "👀"
         },
         {
           "en": "Touch your head. Touch your toes.",
           "ja": "あたまを さわって。つまさきを さわって。",
           "action": "あたまと つまさきを すばやく さわる",
-          "emoji": "🔥"
+          "emoji": "🦶"
         },
         {
           "en": "Stand up! Sit down! Jump!",
           "ja": "たって！すわって！ジャンプ！",
           "action": "どんどん はやく うごく",
-          "emoji": "💨"
+          "emoji": "🧍"
         },
         {
           "en": "Take a bow.",
@@ -14154,13 +14167,15 @@
           "en": "like",
           "ja": "すき",
           "emoji": "💖",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "can",
           "ja": "できる",
           "emoji": "💪",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "friend",

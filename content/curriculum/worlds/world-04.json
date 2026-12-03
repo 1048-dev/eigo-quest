@@ -80,7 +80,8 @@
           "en": "letter",
           "ja": "もじ",
           "emoji": "🔤",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "alphabet",
@@ -94,7 +95,7 @@
         },
         {
           "en": "capital letter",
-          "ja": "おおもじ（おおもじ）",
+          "ja": "おおもじ",
           "emoji": "🅰️"
         }
       ],
@@ -530,7 +531,7 @@
           "en": "Spin around.",
           "ja": "くるっと まわって。",
           "action": "その ばで 1かい まわる",
-          "emoji": "🌀"
+          "emoji": "🔄"
         },
         {
           "en": "Point to the N.",
@@ -572,7 +573,8 @@
           "en": "want",
           "ja": "ほしい",
           "emoji": "🙏",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "card",
@@ -582,7 +584,7 @@
         {
           "en": "queen",
           "ja": "じょおう",
-          "emoji": "👸"
+          "emoji": "👑"
         },
         {
           "en": "zebra",
@@ -1025,7 +1027,7 @@
           "en": "Snap your fingers.",
           "ja": "ゆびを ならして。",
           "action": "ゆびを パチンと ならす",
-          "emoji": "🫰"
+          "emoji": "🤌"
         },
         {
           "en": "Smell the flowers.",
@@ -1037,7 +1039,7 @@
           "en": "Look up.",
           "ja": "うえを みて。",
           "action": "かおを あげて うえを みる",
-          "emoji": "👀"
+          "emoji": "☝️"
         },
         {
           "en": "Find the T.",
@@ -1069,7 +1071,8 @@
           "en": "see",
           "ja": "みる・みえる",
           "emoji": "👀",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "sign",
@@ -1554,7 +1557,7 @@
           "en": "Make a Y with your arms.",
           "ja": "うでで Y を つくって。",
           "action": "りょううでを ななめ うえに あげる",
-          "emoji": "🙆"
+          "emoji": "🙌"
         }
       ],
       "phonics": {
@@ -1580,7 +1583,8 @@
           "en": "make",
           "ja": "つくる",
           "emoji": "🛠️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "arm",
@@ -1595,7 +1599,8 @@
         {
           "en": "line",
           "ja": "せん",
-          "emoji": "📏"
+          "emoji": "📏",
+          "abstract": true
         }
       ],
       "teacherScript": "きょうは からだで もじを つくるよ！りょううでを ななめに あげたら Y。「Let's make a T.」で ともだちと いっしょに つくろう。",
@@ -2084,17 +2089,20 @@
         {
           "en": "swap",
           "ja": "こうかんする",
-          "emoji": "🔄"
+          "emoji": "🔄",
+          "abstract": true
         },
         {
           "en": "word",
           "ja": "ことば（たんご）",
-          "emoji": "💬"
+          "emoji": "💬",
+          "abstract": true
         },
         {
           "en": "collect",
           "ja": "あつめる",
-          "emoji": "🧺"
+          "emoji": "🧺",
+          "abstract": true
         }
       ],
       "teacherScript": "まとめの カードこうかん！ほしい もじを あつめて、ことばを つくろう。「What do you want?」「K, please.」「Here you are.」「Thank you!」",
@@ -3065,7 +3073,7 @@
           "en": "Count the stars.",
           "ja": "ほしを かぞえて。",
           "action": "ゆびを おりながら かぞえる",
-          "emoji": "🔢"
+          "emoji": "🧮"
         },
         {
           "en": "Hold up two fingers.",
@@ -3105,7 +3113,8 @@
         {
           "en": "sticker",
           "ja": "シール",
-          "emoji": "✨"
+          "emoji": "⭐",
+          "abstract": true
         },
         {
           "en": "shop",
@@ -3558,7 +3567,7 @@
           "en": "Glue it on.",
           "ja": "のりで はって。",
           "action": "のりを ぬって ぎゅっと おす",
-          "emoji": "🧴"
+          "emoji": "👇"
         },
         {
           "en": "Flip the card.",
@@ -3600,7 +3609,8 @@
         {
           "en": "glue",
           "ja": "のり",
-          "emoji": "🧴"
+          "emoji": "🔊",
+          "abstract": true
         },
         {
           "en": "pen",
@@ -4091,7 +4101,8 @@
         {
           "en": "for you",
           "ja": "あなたに",
-          "emoji": "💝"
+          "emoji": "💝",
+          "abstract": true
         },
         {
           "en": "flower",
@@ -4589,7 +4600,8 @@
           "en": "thank you",
           "ja": "ありがとう",
           "emoji": "🙏",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "teacher",
@@ -4599,12 +4611,12 @@
         {
           "en": "friend",
           "ja": "ともだち",
-          "emoji": "🧒"
+          "emoji": "🧑‍🤝‍🧑"
         },
         {
           "en": "school nurse",
           "ja": "ほけんの せんせい",
-          "emoji": "🩺"
+          "emoji": "🧑‍⚕️"
         }
       ],
       "teacherScript": "まとめは ありがとうカード！かたちを えらんで、カードを つくって、「This is for you. It's a thank-you card.」で わたそう。",
@@ -5091,7 +5103,8 @@
           "en": "quiz",
           "ja": "クイズ",
           "emoji": "❓",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "crab",
@@ -5106,7 +5119,8 @@
         {
           "en": "guess",
           "ja": "あてる",
-          "emoji": "🤔"
+          "emoji": "🤔",
+          "abstract": true
         }
       ],
       "teacherScript": "なぞなぞ山の クイズが はじまるよ！「What's this?」（これ なあに？）と きかれたら「It's a ～.」。わからなければ「I don't know.」で だいじょうぶ。",
@@ -5557,7 +5571,7 @@
           "en": "Raise your hand.",
           "ja": "てを あげて。",
           "action": "てを まっすぐ あげる",
-          "emoji": "✋"
+          "emoji": "🙋"
         },
         {
           "en": "Whisper the answer.",
@@ -5587,17 +5601,20 @@
           "en": "hint",
           "ja": "ヒント",
           "emoji": "💡",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "round",
           "ja": "まるい",
-          "emoji": "⚪"
+          "emoji": "⚪",
+          "abstract": true
         },
         {
           "en": "answer",
           "ja": "こたえ",
-          "emoji": "✅"
+          "emoji": "✅",
+          "abstract": true
         },
         {
           "en": "drum",
@@ -6063,7 +6080,7 @@
           "en": "Grab the ball.",
           "ja": "ボールを つかんで。",
           "action": "ボールを ぎゅっと つかむ まね",
-          "emoji": "🫳"
+          "emoji": "✊"
         },
         {
           "en": "Grin.",
@@ -6075,7 +6092,7 @@
           "en": "Shake your head.",
           "ja": "くびを よこに ふって。",
           "action": "くびを よこに ふって「ちがう」",
-          "emoji": "🙅"
+          "emoji": "↔️"
         }
       ],
       "phonics": {
@@ -6106,12 +6123,14 @@
         {
           "en": "right",
           "ja": "せいかい（ただしい）",
-          "emoji": "⭕"
+          "emoji": "⭕",
+          "abstract": true
         },
         {
           "en": "wrong",
           "ja": "まちがい",
-          "emoji": "👎"
+          "emoji": "👎",
+          "abstract": true
         },
         {
           "en": "pond",
@@ -7077,7 +7096,8 @@
           "en": "team",
           "ja": "チーム",
           "emoji": "👫",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "winner",
@@ -7087,7 +7107,8 @@
         {
           "en": "point",
           "ja": "てん",
-          "emoji": "💯"
+          "emoji": "💯",
+          "abstract": true
         },
         {
           "en": "button",
@@ -7524,7 +7545,7 @@
           "en": "Twist your body.",
           "ja": "からだを ひねって。",
           "action": "こしを ひねって みぎ・ひだり",
-          "emoji": "🌪️"
+          "emoji": "🔄"
         },
         {
           "en": "Turn the page.",
@@ -7565,7 +7586,8 @@
           "en": "who",
           "ja": "だれ",
           "emoji": "❓",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "rabbit",
@@ -8523,7 +8545,7 @@
           "en": "Flap your wings.",
           "ja": "はねを ぱたぱた して。",
           "action": "うでを はねのように ぱたぱた",
-          "emoji": "🪽"
+          "emoji": "🦅"
         },
         {
           "en": "Freeze!",
@@ -8586,7 +8608,8 @@
         {
           "en": "wing",
           "ja": "はね",
-          "emoji": "🪽"
+          "emoji": "🪶",
+          "abstract": true
         }
       ],
       "teacherScript": "えほんの なりきり ゲーム。なきごえを きいて「Are you a pig?」。こたえは「No, I'm not. I'm a duck.」だよ。",
@@ -8729,7 +8752,7 @@
               "items": [
                 "wing"
               ],
-              "emoji": "🪽"
+              "emoji": "🪶"
             },
             "pauseMs": 2000
           },
@@ -9074,7 +9097,8 @@
           "en": "story",
           "ja": "おはなし",
           "emoji": "📚",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "mouse",
@@ -9583,7 +9607,8 @@
         {
           "en": "play",
           "ja": "げき（おしばい）",
-          "emoji": "🎬"
+          "emoji": "🎬",
+          "abstract": true
         },
         {
           "en": "mask",
@@ -9593,7 +9618,8 @@
         {
           "en": "stage",
           "ja": "ステージ",
-          "emoji": "🎤"
+          "emoji": "🎤",
+          "abstract": true
         }
       ],
       "teacherScript": "まとめは えほんの げき！おめんを つけて、どうぶつに なりきろう。「Who are you?」「Are you a ～?」で やりとり してね。",
@@ -10046,7 +10072,7 @@
           "en": "Stretch your arms.",
           "ja": "うでを のばして。",
           "action": "りょううでを ながーく のばす",
-          "emoji": "🙆"
+          "emoji": "🙌"
         },
         {
           "en": "Swing like a monkey.",
@@ -10089,12 +10115,14 @@
           "en": "long",
           "ja": "ながい",
           "emoji": "📏",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "short",
           "ja": "みじかい",
-          "emoji": "🤏"
+          "emoji": "🤏",
+          "abstract": true
         },
         {
           "en": "snake",
@@ -10571,12 +10599,14 @@
           "en": "small",
           "ja": "ちいさい",
           "emoji": "🐜",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "big",
           "ja": "おおきい",
-          "emoji": "⛰️"
+          "emoji": "⛰️",
+          "abstract": true
         },
         {
           "en": "elephant",
@@ -10586,7 +10616,7 @@
         {
           "en": "gray",
           "ja": "はいいろ",
-          "emoji": "🩶"
+          "emoji": "🔘"
         }
       ],
       "teacherScript": "「It's big.」「It's small.」に いろを くっつけると「It's big and gray.」。どうぶつえんの ガイドっぽく なるね！",
@@ -10730,7 +10760,7 @@
               "items": [
                 "gray"
               ],
-              "emoji": "🩶"
+              "emoji": "🔘"
             },
             "pauseMs": 2500
           },
@@ -11053,17 +11083,20 @@
           "en": "fast",
           "ja": "はやい",
           "emoji": "💨",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "slow",
           "ja": "ゆっくり（おそい）",
-          "emoji": "🐌"
+          "emoji": "🐌",
+          "abstract": true
         },
         {
           "en": "strong",
           "ja": "つよい",
-          "emoji": "💪"
+          "emoji": "💪",
+          "abstract": true
         },
         {
           "en": "turtle",
@@ -11537,12 +11570,13 @@
           "en": "riddle",
           "ja": "なぞなぞ",
           "emoji": "❓",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "green",
           "ja": "みどり",
-          "emoji": "💚"
+          "emoji": "🟢"
         },
         {
           "en": "owl",
@@ -12034,7 +12068,8 @@
         {
           "en": "guide",
           "ja": "あんないする ひと（ガイド）",
-          "emoji": "🧭"
+          "emoji": "🧭",
+          "abstract": true
         },
         {
           "en": "swan",
@@ -12527,7 +12562,7 @@
         {
           "en": "sunset",
           "ja": "ゆうひ",
-          "emoji": "🌅"
+          "emoji": "🌇"
         },
         {
           "en": "hotdog",
@@ -12970,7 +13005,7 @@
           "en": "Show it to your friend.",
           "ja": "ともだちに みせて。",
           "action": "りょうてで まえに さしだす",
-          "emoji": "🙌"
+          "emoji": "🤲"
         },
         {
           "en": "Put it back.",
@@ -13478,17 +13513,20 @@
           "en": "practice",
           "ja": "れんしゅう",
           "emoji": "🔁",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "voice",
           "ja": "こえ",
-          "emoji": "🗣️"
+          "emoji": "🗣️",
+          "abstract": true
         },
         {
           "en": "loud",
           "ja": "（こえが）おおきい",
-          "emoji": "📢"
+          "emoji": "📢",
+          "abstract": true
         },
         {
           "en": "mic",
@@ -13931,7 +13969,7 @@
           "en": "Nod your head.",
           "ja": "うなずいて。",
           "action": "くびを たてに ふる",
-          "emoji": "😊"
+          "emoji": "↕️"
         },
         {
           "en": "Dust off your hands.",
@@ -13962,7 +14000,8 @@
           "en": "question",
           "ja": "しつもん",
           "emoji": "❓",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "chopsticks",
@@ -13972,7 +14011,8 @@
         {
           "en": "answer",
           "ja": "こたえ",
-          "emoji": "💬"
+          "emoji": "💬",
+          "abstract": true
         },
         {
           "en": "hilltop",
@@ -14413,13 +14453,13 @@
           "en": "Look! Stop! Come here! Go!",
           "ja": "みて！とまって！きて！いって！",
           "action": "ワールド1の 4つの めいれいを はやく",
-          "emoji": "⚡"
+          "emoji": "👀"
         },
         {
           "en": "Make a T with your body.",
           "ja": "からだで T を つくって。",
           "action": "りょううでを よこに のばす",
-          "emoji": "🙆"
+          "emoji": "🧍"
         },
         {
           "en": "Hop like a frog! Stomp like an elephant!",
@@ -14470,12 +14510,14 @@
         {
           "en": "presentation",
           "ja": "はっぴょう",
-          "emoji": "🎤"
+          "emoji": "🎤",
+          "abstract": true
         },
         {
           "en": "riddle",
           "ja": "なぞなぞ",
-          "emoji": "❓"
+          "emoji": "❓",
+          "abstract": true
         }
       ],
       "teacherScript": "Congratulations! ワールド4 さいごの レッスン！まずは スピード TPR。そのあと 小3の はっぴょうかい。じこしょうかいと すきなものを いって、なぞなぞも だそう！あしたは ボスせんだよ。",

@@ -90,7 +90,8 @@
         {
           "en": "country",
           "ja": "くに",
-          "emoji": "🗺️"
+          "emoji": "🗺️",
+          "abstract": true
         },
         {
           "en": "flag",
@@ -558,18 +559,21 @@
         {
           "en": "name",
           "ja": "なまえ",
-          "emoji": "📛",
-          "core": true
+          "emoji": "🏷️",
+          "core": true,
+          "abstract": true
         },
         {
           "en": "you",
           "ja": "あなた",
-          "emoji": "👉"
+          "emoji": "👉",
+          "abstract": true
         },
         {
           "en": "and",
           "ja": "と・そして",
-          "emoji": "➕"
+          "emoji": "➕",
+          "abstract": true
         },
         {
           "en": "circle",
@@ -1037,7 +1041,7 @@
         {
           "en": "card",
           "ja": "カード",
-          "emoji": "🪪",
+          "emoji": "📇",
           "core": true
         },
         {
@@ -1118,7 +1122,7 @@
               "items": [
                 "My Name Card"
               ],
-              "emoji": "🪪"
+              "emoji": "📇"
             }
           },
           {
@@ -1148,7 +1152,7 @@
               "items": [
                 "card"
               ],
-              "emoji": "🪪"
+              "emoji": "📇"
             },
             "pauseMs": 2500
           },
@@ -1548,7 +1552,8 @@
         {
           "en": "together",
           "ja": "いっしょに",
-          "emoji": "🤲"
+          "emoji": "🤲",
+          "abstract": true
         }
       ],
       "teacherScript": "Hi! せかいには いろいろな あいさつの しかたが あるよ。あくしゅ、おじぎ、てを あわせる ナマステ。「Let's shake hands.」で ともだちと あくしゅ しよう！",
@@ -2028,8 +2033,9 @@
         {
           "en": "name",
           "ja": "なまえ",
-          "emoji": "📛",
-          "core": true
+          "emoji": "🏷️",
+          "core": true,
+          "abstract": true
         },
         {
           "en": "world",
@@ -2526,7 +2532,8 @@
         {
           "en": "today",
           "ja": "きょう",
-          "emoji": "📅"
+          "emoji": "📅",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! How are you today? きょうは ちょうしの こたえかたを ふやそう。great（さいこう）、good（いいよ）、so-so（まあまあ）。ジェスチャーも つけてね！",
@@ -2963,7 +2970,7 @@
           "en": "Stretch your arms.",
           "ja": "うでを のばして。",
           "action": "りょううでを うえに ぐーっと のばす",
-          "emoji": "🙆"
+          "emoji": "🙌"
         },
         {
           "en": "Yawn.",
@@ -3020,7 +3027,8 @@
         {
           "en": "break",
           "ja": "ひとやすみ",
-          "emoji": "☕"
+          "emoji": "☕",
+          "abstract": true
         }
       ],
       "teacherScript": "Hi! たくさん あそぶと つかれるよね。そんなときは「I'm tired.」。ねむいときは「I'm sleepy.」、かなしいときは「I'm sad.」だよ。",
@@ -3474,7 +3482,7 @@
           "en": "Shake your head.",
           "ja": "くびを よこに ふって。",
           "action": "くびを よこに ふって「ちがうよ」",
-          "emoji": "🙅"
+          "emoji": "↔️"
         }
       ],
       "phonics": {
@@ -3508,7 +3516,7 @@
         {
           "en": "hungry",
           "ja": "おなかが すいた",
-          "emoji": "😋"
+          "emoji": "🍽️"
         },
         {
           "en": "scared",
@@ -3977,7 +3985,7 @@
           "en": "Rub your hands.",
           "ja": "てを こすって。",
           "action": "りょうてを すりすり こする",
-          "emoji": "🙌"
+          "emoji": "🤲"
         }
       ],
       "phonics": {
@@ -4962,7 +4970,7 @@
           "en": "Count with me.",
           "ja": "いっしょに かぞえよう。",
           "action": "ゆびを おりながら いっしょに かぞえる",
-          "emoji": "🔢"
+          "emoji": "🧮"
         }
       ],
       "phonics": {
@@ -4985,28 +4993,28 @@
         {
           "en": "eleven",
           "ja": "じゅういち（11）",
-          "emoji": "11"
+          "emoji": "1️⃣1️⃣"
         },
         {
           "en": "twelve",
           "ja": "じゅうに（12）",
-          "emoji": "12",
+          "emoji": "1️⃣2️⃣",
           "core": true
         },
         {
           "en": "thirteen",
           "ja": "じゅうさん（13）",
-          "emoji": "13"
+          "emoji": "1️⃣3️⃣"
         },
         {
           "en": "fourteen",
           "ja": "じゅうよん（14）",
-          "emoji": "14"
+          "emoji": "1️⃣4️⃣"
         },
         {
           "en": "fifteen",
           "ja": "じゅうご（15）",
-          "emoji": "15"
+          "emoji": "1️⃣5️⃣"
         }
       ],
       "teacherScript": "Hello! きょうは 11から 15。eleven, twelve は とくべつな いいかた。13・14・15 は おわりが -teen に なるよ。thirteen の th は したを はさんでね。いっしょに かぞえよう！",
@@ -5432,13 +5440,13 @@
           "en": "Spin around.",
           "ja": "くるっと まわって。",
           "action": "その ばで 1かい まわる",
-          "emoji": "🌀"
+          "emoji": "🔄"
         },
         {
           "en": "Count to twenty.",
           "ja": "20まで かぞえて。",
           "action": "ゆびを つかって 20まで かぞえる",
-          "emoji": "🔢"
+          "emoji": "🧮"
         },
         {
           "en": "Stomp your feet.",
@@ -5467,27 +5475,27 @@
         {
           "en": "sixteen",
           "ja": "じゅうろく（16）",
-          "emoji": "16"
+          "emoji": "1️⃣6️⃣"
         },
         {
           "en": "seventeen",
           "ja": "じゅうなな（17）",
-          "emoji": "17"
+          "emoji": "1️⃣7️⃣"
         },
         {
           "en": "eighteen",
           "ja": "じゅうはち（18）",
-          "emoji": "18"
+          "emoji": "1️⃣8️⃣"
         },
         {
           "en": "nineteen",
           "ja": "じゅうきゅう（19）",
-          "emoji": "19"
+          "emoji": "1️⃣9️⃣"
         },
         {
           "en": "twenty",
           "ja": "にじゅう（20）",
-          "emoji": "20",
+          "emoji": "2️⃣0️⃣",
           "core": true
         }
       ],
@@ -5906,7 +5914,7 @@
           "en": "Catch the ball.",
           "ja": "ボールを とって。",
           "action": "りょうてで ボールを とる まね",
-          "emoji": "🙌"
+          "emoji": "🤲"
         },
         {
           "en": "Put it in the basket.",
@@ -5951,7 +5959,8 @@
         {
           "en": "number",
           "ja": "かず",
-          "emoji": "🔢"
+          "emoji": "🔢",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello! きょうは 1から 20を ぜんぶ つかうよ。「How many balls?」と きかれたら「Thirteen balls.」のように こたえよう。",
@@ -6848,7 +6857,7 @@
           "en": "Count the pins.",
           "ja": "ピンを かぞえて。",
           "action": "ゆびさしながら ピンを かぞえる",
-          "emoji": "🔢"
+          "emoji": "🧮"
         },
         {
           "en": "Cheer for your friend.",
@@ -6891,17 +6900,20 @@
         {
           "en": "point",
           "ja": "てん",
-          "emoji": "⭐"
+          "emoji": "⭐",
+          "abstract": true
         },
         {
           "en": "team",
           "ja": "チーム",
-          "emoji": "👫"
+          "emoji": "👫",
+          "abstract": true
         },
         {
           "en": "turn",
           "ja": "じゅんばん",
-          "emoji": "🔄"
+          "emoji": "🔄",
+          "abstract": true
         }
       ],
       "teacherScript": "Great job! きょうは まとめ。ボウリング たいかいで かずを かぞえよう。「How many pins?」で きいて、1〜20 で こたえてね。",
@@ -8288,7 +8300,8 @@
         {
           "en": "mix",
           "ja": "まぜる",
-          "emoji": "🥣"
+          "emoji": "🥣",
+          "abstract": true
         },
         {
           "en": "white",
@@ -8714,7 +8727,7 @@
           "en": "Count the colors.",
           "ja": "いろを かぞえて。",
           "action": "ゆびを おりながら いろを かぞえる",
-          "emoji": "🔢"
+          "emoji": "🧮"
         },
         {
           "en": "Say wow!",
@@ -11171,7 +11184,8 @@
         {
           "en": "play",
           "ja": "（スポーツを）する",
-          "emoji": "🤾"
+          "emoji": "🤾",
+          "abstract": true
         },
         {
           "en": "tennis",
@@ -11669,7 +11683,8 @@
         {
           "en": "survey",
           "ja": "アンケート・しらべ",
-          "emoji": "📋"
+          "emoji": "📋",
+          "abstract": true
         },
         {
           "en": "chart",
@@ -12141,7 +12156,7 @@
           "en": "Show your card.",
           "ja": "カードを みせて。",
           "action": "カードを りょうてで みせる",
-          "emoji": "🪪"
+          "emoji": "📇"
         }
       ],
       "phonics": {
@@ -12168,7 +12183,7 @@
         {
           "en": "card",
           "ja": "カード",
-          "emoji": "🪪",
+          "emoji": "📇",
           "core": true
         },
         {
@@ -12179,7 +12194,8 @@
         {
           "en": "favorite",
           "ja": "いちばん すきな",
-          "emoji": "⭐"
+          "emoji": "⭐",
+          "abstract": true
         },
         {
           "en": "spider",
@@ -12249,7 +12265,7 @@
               "items": [
                 "My Profile Card"
               ],
-              "emoji": "🪪"
+              "emoji": "📇"
             }
           },
           {
@@ -12329,7 +12345,7 @@
                 "Look at my card! Hello. I'm Riko. I like pink.",
                 "Nice card! What food do you like?"
               ],
-              "emoji": "🪪"
+              "emoji": "📇"
             }
           },
           {
@@ -12675,7 +12691,8 @@
         {
           "en": "feeling",
           "ja": "きもち",
-          "emoji": "💭"
+          "emoji": "💭",
+          "abstract": true
         },
         {
           "en": "six",
@@ -13189,22 +13206,26 @@
           "en": "quiz",
           "ja": "クイズ",
           "emoji": "❓",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "guess",
           "ja": "あてる",
-          "emoji": "🤔"
+          "emoji": "🤔",
+          "abstract": true
         },
         {
           "en": "right",
           "ja": "せいかい",
-          "emoji": "⭕"
+          "emoji": "⭕",
+          "abstract": true
         },
         {
           "en": "wrong",
           "ja": "まちがい",
-          "emoji": "🙅"
+          "emoji": "👎",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello! きょうは すきなもの クイズ。エマ先生の すきな ものを「Do you like ～?」で あてよう。あたったら「Bingo!」",
@@ -14124,7 +14145,7 @@
           "en": "Look! Stop! Come here! Go!",
           "ja": "みて！とまって！きて！いって！",
           "action": "ワールド1の 4つの めいれいを はやく",
-          "emoji": "⚡"
+          "emoji": "👀"
         },
         {
           "en": "Shake hands. Bow.",
@@ -14136,7 +14157,7 @@
           "en": "Kick! Shoot! Swim!",
           "ja": "キック！シュート！およいで！",
           "action": "スポーツの まねを すばやく つづけて",
-          "emoji": "💨"
+          "emoji": "⚽"
         },
         {
           "en": "Take a bow.",
@@ -14181,7 +14202,8 @@
           "en": "like",
           "ja": "すき",
           "emoji": "💖",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "world",
@@ -14191,7 +14213,8 @@
         {
           "en": "presentation",
           "ja": "はっぴょう",
-          "emoji": "🎤"
+          "emoji": "🎤",
+          "abstract": true
         },
         {
           "en": "port",

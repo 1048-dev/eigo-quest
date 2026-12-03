@@ -27,7 +27,8 @@ export interface LessonDef {
   };
   tpr: { en: string; ja: string; action: string; emoji: string }[];
   phonics: { rule: string; focus: string[]; sounds: string[]; words: string[]; tipJa: string };
-  vocab: { en: string; ja: string; emoji: string; core?: boolean }[];
+  /** run19 P3: abstract = 絵に できない ことば（あした・すき・のり など）。絵を えらぶ 問題に 出さず、音を きいて いみを えらぶ（src/lib/curriculum/emoji.ts） */
+  vocab: { en: string; ja: string; emoji: string; core?: boolean; abstract?: boolean }[];
   teacherScript: string;
   /** その日の「日常会話シーン」（インプット → AIキャラとのアウトプット）。旧データには無いので省略可 */
   conversation?: LessonConversation;
@@ -97,6 +98,8 @@ export interface LearningItemDef {
   text: string;
   ja: string;
   emoji?: string;
+  /** run19 P3: 絵に できない ことば（絵を えらぶ 問題に 出さない） */
+  abstract?: boolean;
   schoolCore: boolean;
   skills: Skill[];
 }

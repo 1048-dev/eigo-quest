@@ -523,7 +523,8 @@
         {
           "en": "class",
           "ja": "クラス",
-          "emoji": "🏫"
+          "emoji": "🏫",
+          "abstract": true
         },
         {
           "en": "smile",
@@ -533,7 +534,8 @@
         {
           "en": "together",
           "ja": "いっしょに",
-          "emoji": "🫶"
+          "emoji": "👫",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello! きょうは ともだちを しょうかいする ことば。「This is my friend, ～.」と「Let's be friends!」を つかって、あたらしい ともだちを つくろう！",
@@ -1917,7 +1919,8 @@
           "en": "like",
           "ja": "すき",
           "emoji": "💖",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "friend",
@@ -1932,7 +1935,8 @@
         {
           "en": "favorite",
           "ja": "いちばん すきな",
-          "emoji": "⭐"
+          "emoji": "⭐",
+          "abstract": true
         }
       ],
       "teacherScript": "Show and tell! きょうは まとめ。すきな ものや すきな ことを みんなに はっぴょうしよう。「I'm ～. I like ～.」で いえるかな？",
@@ -3286,7 +3290,8 @@
         {
           "en": "vanilla",
           "ja": "バニラ",
-          "emoji": "🍦"
+          "emoji": "🍦",
+          "abstract": true
         },
         {
           "en": "melon",
@@ -3301,7 +3306,8 @@
         {
           "en": "cone",
           "ja": "コーン",
-          "emoji": "🧇"
+          "emoji": "🍦",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello! きょうは アイスクリームやさん。すきな あじを「Strawberry, please.」と たのもう。「One or two?」と きかれたら かずで こたえてね。",
@@ -3730,7 +3736,7 @@
           "en": "Rub your tummy.",
           "ja": "おなかを さすって。",
           "action": "おなかを まるく さする",
-          "emoji": "🤤"
+          "emoji": "😋"
         }
       ],
       "phonics": {
@@ -3958,7 +3964,7 @@
                 "lid",
                 "kid"
               ],
-              "emoji": "🫙"
+              "emoji": "🍯"
             },
             "pauseMs": 3000
           },
@@ -4224,7 +4230,8 @@
           "en": "want",
           "ja": "ほしい",
           "emoji": "🙏",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "snack",
@@ -4639,7 +4646,7 @@
           "en": "Flap your wings.",
           "ja": "はねを パタパタ。",
           "action": "りょううでを はねのように うごかす",
-          "emoji": "🪽"
+          "emoji": "🦅"
         },
         {
           "en": "Fly high.",
@@ -4690,7 +4697,8 @@
         {
           "en": "wing",
           "ja": "はね",
-          "emoji": "🪽"
+          "emoji": "🪶",
+          "abstract": true
         },
         {
           "en": "fly",
@@ -4824,7 +4832,7 @@
                 "wing",
                 "fly"
               ],
-              "emoji": "🪽"
+              "emoji": "🪶"
             },
             "pauseMs": 3000
           },
@@ -5628,7 +5636,8 @@
         {
           "en": "small",
           "ja": "ちいさい",
-          "emoji": "🤏"
+          "emoji": "🤏",
+          "abstract": true
         }
       ],
       "teacherScript": "Shh... きょうは むしを さがすよ。みつけたら「I see a ladybug!」と いおう。I see ～. は「〜が みえる」だよ。",
@@ -6557,7 +6566,8 @@
           "en": "quiz",
           "ja": "クイズ",
           "emoji": "❓",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "fish",
@@ -7025,7 +7035,8 @@
           "en": "room",
           "ja": "へや",
           "emoji": "🚪",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "house",
@@ -7976,12 +7987,14 @@
         {
           "en": "shelf",
           "ja": "たな",
-          "emoji": "🗄️"
+          "emoji": "📚",
+          "abstract": true
         },
         {
           "en": "under",
           "ja": "した",
-          "emoji": "⬇️"
+          "emoji": "⬇️",
+          "abstract": true
         }
       ],
       "teacherScript": "Peekaboo! きょうは under（した）と by（そば）。「It's under the table.」 からだを つかって「した」と「そば」を おぼえよう！",
@@ -8459,7 +8472,8 @@
         {
           "en": "mess",
           "ja": "ちらかった ようす",
-          "emoji": "🌪️"
+          "emoji": "🌪️",
+          "abstract": true
         }
       ],
       "teacherScript": "Uh-oh, what a mess! きょうは おかたづけの えいご。「Clean up, please.」「Put the toys in the box.」を きいて、からだを うごかそう！",
@@ -8874,7 +8888,7 @@
           "en": "Look on the table.",
           "ja": "テーブルの うえを みて。",
           "action": "テーブルの うえを のぞく まね",
-          "emoji": "🔝"
+          "emoji": "🍽️"
         },
         {
           "en": "Look in the box.",
@@ -8917,17 +8931,20 @@
           "en": "where",
           "ja": "どこ",
           "emoji": "📍",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "on",
           "ja": "うえに",
-          "emoji": "🔝"
+          "emoji": "⬆️",
+          "abstract": true
         },
         {
           "en": "in",
           "ja": "なかに",
-          "emoji": "📥"
+          "emoji": "📥",
+          "abstract": true
         },
         {
           "en": "key",
@@ -9796,7 +9813,7 @@
           "en": "Ring the bell.",
           "ja": "ベルを ならして。",
           "action": "チリンチリン と ベルを ならす まね",
-          "emoji": "🛎️"
+          "emoji": "🔔"
         },
         {
           "en": "Hold on tight.",
@@ -10323,7 +10340,8 @@
         {
           "en": "wait",
           "ja": "まつ",
-          "emoji": "⏳"
+          "emoji": "⏳",
+          "abstract": true
         }
       ],
       "teacherScript": "Safety first! きょうは こうつうルール。しんごうが あかなら「Stop!」、みどりなら「Go!」。わたる まえには「Look left and right.」だよ。",
@@ -11244,7 +11262,8 @@
           "en": "go",
           "ja": "いく",
           "emoji": "👉",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "trip",
@@ -11735,7 +11754,8 @@
         {
           "en": "season",
           "ja": "きせつ",
-          "emoji": "🗓️"
+          "emoji": "🗓️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! きょうは きせつ。はる・なつ・あき・ふゆ。すきな きせつを「I like summer.」と いおう。きせつの うごきも するよ！",
@@ -13568,19 +13588,19 @@
           "en": "Look! Stop! Come here! Go!",
           "ja": "みて！とまって！きて！いって！",
           "action": "ワールド1の 4つの めいれいを はやく",
-          "emoji": "⚡"
+          "emoji": "👀"
         },
         {
           "en": "Flap your wings. Swim like a fish.",
           "ja": "パタパタ！およいで！",
           "action": "とりと さかなの まねを すばやく",
-          "emoji": "🔥"
+          "emoji": "🐦"
         },
         {
           "en": "Look under the table. Look in the box.",
           "ja": "テーブルの した！はこの なか！",
           "action": "したと なかを すばやく のぞく",
-          "emoji": "💨"
+          "emoji": "📦"
         },
         {
           "en": "Get on the bus. Take a bow.",
@@ -13618,18 +13638,21 @@
           "en": "like",
           "ja": "すき",
           "emoji": "💖",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "want",
           "ja": "ほしい",
           "emoji": "🙏",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "where",
           "ja": "どこ",
-          "emoji": "📍"
+          "emoji": "📍",
+          "abstract": true
         },
         {
           "en": "town",
@@ -13639,7 +13662,8 @@
         {
           "en": "season",
           "ja": "きせつ",
-          "emoji": "🗓️"
+          "emoji": "🗓️",
+          "abstract": true
         }
       ],
       "teacherScript": "Congratulations! ワールド2 さいごの レッスン！まずは スピード TPR。どんどん はやく なるよ。さいごは ビリモの ショーで、すきな もの・ほしい もの・おでかけを ぜんぶ はなそう！あしたは ボスせんだよ。",

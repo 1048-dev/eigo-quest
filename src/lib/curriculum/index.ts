@@ -111,7 +111,7 @@ function skillsFor(kind: ItemKind, core: boolean): Skill[] {
 export function itemsOfLesson(lesson: LessonDef): LearningItemDef[] {
   const p = `L${pad(lesson.lessonNo)}`;
   const items: LearningItemDef[] = [];
-  const push = (kind: ItemKind, code: string, text: string, ja: string, emoji: string | undefined, core: boolean) =>
+  const push = (kind: ItemKind, code: string, text: string, ja: string, emoji: string | undefined, core: boolean, abstract = false) =>
     items.push({
       id: `${p}-${code}-${slug(text)}`,
       lessonNo: lesson.lessonNo,
@@ -119,11 +119,12 @@ export function itemsOfLesson(lesson: LessonDef): LearningItemDef[] {
       text,
       ja,
       emoji,
+      ...(abstract ? { abstract: true } : {}),
       schoolCore: core,
       skills: skillsFor(kind, core),
     });
 
-  for (const v of lesson.vocab) push("WORD", "W", v.en, v.ja, v.emoji, !!v.core);
+  for (const v of lesson.vocab) push("WORD", "W", v.en, v.ja, v.emoji, !!v.core, !!v.abstract);
   lesson.school.expressions.forEach((e, i) => push("EXPRESSION", `E${i + 1}`, e.en, e.ja, undefined, !!e.core));
   for (const c of lesson.tpr) push("COMMAND", "C", c.en, c.ja, c.emoji, false);
   for (const w of lesson.phonics.words) push("PHONICS", "P", w, lesson.phonics.tipJa, undefined, false);

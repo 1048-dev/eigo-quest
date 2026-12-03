@@ -40,6 +40,7 @@ import { validateYearlyTest } from "../../src/lib/yearly/validate";
 import { SPEAKING_MAX, buildResult, gradeChoices, sanitizeAnswers, scoreSpeakingRule, scoreWritingRule, writingMax } from "../../src/lib/yearly/scoring";
 import type { YearlyTest } from "../../src/lib/yearly/types";
 import { gateSimulationProblems, kidsKanjiProblems, lessonGradeProblems, practiceTestProblems } from "./gradeCheck";
+import { EMOJI_REVIEWED_THROUGH, isPictureEmoji, lessonEmojiProblems } from "../../src/lib/curriculum/emoji";
 
 export interface Section {
   name: string;
@@ -117,6 +118,11 @@ export function questionProblems(q: Question, where: string): string[] {
       if (cs.some((c) => c.audio !== undefined && c.audio !== c.label)) bad("選択肢の 🔊 が ラベルと ちがう");
       if (q.type === "tpr_reflex" && !right.label.includes(item.ja)) bad(`正解の 選択肢「${right.label}」に「${item.ja}」が ない`);
       if (q.type === "listen_choose" && !right.label.includes(item.emoji ?? item.ja)) bad(`正解の 選択肢「${right.label}」が 絵（${item.emoji ?? item.ja}）と ちがう`);
+      // run19 P3: 絵を えらぶ 問題に 絵に できない ことばを 出さない・選択肢は ぜんぶ 絵文字（"11" の ような 文字で ない）で ぜんぶ ちがう 絵
+      if (q.type === "listen_choose") {
+        if (item.abstract) bad(`絵に できない ことば「${item.text}」を 絵で えらばせて いる`);
+        for (const c of cs) if (!isPictureEmoji(c.label)) bad(`絵の 選択肢が 絵文字で ない「${c.label}」`);
+      }
       if (q.type === "phonics_sound") out.push(...phonicsAnswerProblems(q, item, right.label).map((m) => `${where} ${q.id} ${q.type} ${q.itemId}: ${m}`));
     }
   } else if (q.choices?.length) bad("この 形式に 選択肢は いらない");
@@ -558,6 +564,7 @@ export const SECTION_TITLES: Record<string, string> = {
   grading: "採点（正しい こたえで 100点・まちがいで 0点）",
   grades: "学年に あわせた 出題（ゲートの シミュレーション・1・2年は タイプ／英語を よむ／漢字なし）",
   teacher: "先生の 授業（180〜240 秒・スライド）",
+  emoji: `ことば・うごきの 絵文字（L1〜${EMOJI_REVIEWED_THROUGH} は みなおしずみ: Unicode 14+・文字・国旗・おなじ 絵 なし）`,
   recap: "まとめ動画の 台本",
   conversation: "かいわの 台本エンジン（AI なし）",
   worksheets: "1か月ワークブック（20 レッスンごと）",
@@ -719,6 +726,21 @@ export async function runDataChecks(opts: DataCheckOptions = {}): Promise<Sectio
       max = Math.max(max, r.ms);
     }
     s.counts = { レッスン: LESSONS.length, 台本あり: script, "最短(秒)": Math.round(min / 1000), "最長(秒)": Math.round(max / 1000) };
+  });
+
+  // run19 P3・P4: 絵文字（みなおした レッスンは 問題 0 で なければ だめ。まだの レッスンは 数だけ 出す）
+  await section("emoji", (s) => {
+    let pairs = 0;
+    let abstract = 0;
+    let todo = 0;
+    for (const l of LESSONS) {
+      pairs += l.vocab.length + l.tpr.length;
+      abstract += l.vocab.filter((v) => v.abstract).length;
+      const p = lessonEmojiProblems(l);
+      if (l.lessonNo <= EMOJI_REVIEWED_THROUGH) s.problems.push(...p);
+      else todo += p.length;
+    }
+    s.counts = { "みなおした レッスン": Math.min(EMOJI_REVIEWED_THROUGH, LESSONS.length), ことばとうごき: pairs, 絵にできない: abstract, "まだの レッスンの 問題": todo };
   });
 
   await section("recap", (s) => {

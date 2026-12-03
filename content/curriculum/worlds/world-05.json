@@ -38,7 +38,7 @@
           "en": "Stretch your arms.",
           "ja": "のびを して。",
           "action": "りょううでを うえに のばす",
-          "emoji": "🙆"
+          "emoji": "🙌"
         },
         {
           "en": "Rub your eyes.",
@@ -326,7 +326,7 @@
                 "fast",
                 "list"
               ],
-              "emoji": "🪺"
+              "emoji": "🐣"
             },
             "pauseMs": 3500
           },
@@ -585,7 +585,8 @@
         {
           "en": "country",
           "ja": "くに",
-          "emoji": "🗺️"
+          "emoji": "🗺️",
+          "abstract": true
         },
         {
           "en": "friend",
@@ -788,7 +789,7 @@
                 "Spin again! Italy! Ciao!",
                 "Ciao! Let's say hello to the world. Hello, world!"
               ],
-              "emoji": "🇮🇹"
+              "emoji": "🍕"
             }
           },
           {
@@ -1584,12 +1585,14 @@
           "en": "goodbye",
           "ja": "さようなら",
           "emoji": "👋",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "later",
           "ja": "あとで",
-          "emoji": "⏰"
+          "emoji": "⏰",
+          "abstract": true
         },
         {
           "en": "door",
@@ -1599,7 +1602,8 @@
         {
           "en": "day",
           "ja": "ひ・1にち",
-          "emoji": "📅"
+          "emoji": "📅",
+          "abstract": true
         }
       ],
       "teacherScript": "わかれの あいさつも せかいで ちがうよ。スペインでは Adios、イタリアでは Ciao。英語では See you later. や Have a nice day! きょうは とうの もんで みんなを みおくろう。",
@@ -2090,7 +2094,8 @@
         {
           "en": "jam",
           "ja": "ジャム",
-          "emoji": "🍓"
+          "emoji": "🍓",
+          "abstract": true
         },
         {
           "en": "table",
@@ -2567,7 +2572,8 @@
           "en": "weather",
           "ja": "てんき",
           "emoji": "🌤️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "rainy",
@@ -3066,7 +3072,7 @@
         {
           "en": "dodgeball",
           "ja": "ドッジボール",
-          "emoji": "🔴"
+          "emoji": "🤾"
         },
         {
           "en": "jump rope",
@@ -3572,7 +3578,8 @@
         {
           "en": "inside",
           "ja": "なかで",
-          "emoji": "🏠"
+          "emoji": "🏠",
+          "abstract": true
         }
       ],
       "teacherScript": "あめの ひは へやの なかで あそぼう。「It's rainy. Let's play inside.」「Let's play cards.」。トランプ、つみき、パズル。じゅんばんを まもって「Your turn.」も いえるかな？",
@@ -4007,7 +4014,7 @@
           "en": "Swim like a fish.",
           "ja": "さかなみたいに およいで。",
           "action": "うでで クロールの まね",
-          "emoji": "🏊"
+          "emoji": "🐟"
         },
         {
           "en": "Roll a snowball.",
@@ -4550,7 +4557,8 @@
           "en": "plan",
           "ja": "よてい",
           "emoji": "📝",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "raincoat",
@@ -4565,7 +4573,8 @@
         {
           "en": "outside",
           "ja": "そとで",
-          "emoji": "🌳"
+          "emoji": "🌳",
+          "abstract": true
         }
       ],
       "teacherScript": "きょうは まとめ。てんきを きいて、あそびを そうだんしよう。はれなら そとで、あめなら なかで。「How's the weather?」「It's rainy. Let's play cards.」",
@@ -5002,7 +5011,7 @@
           "en": "Count the days.",
           "ja": "ひにちを かぞえて。",
           "action": "ゆびを おって かぞえる",
-          "emoji": "🔢"
+          "emoji": "🧮"
         },
         {
           "en": "Circle today.",
@@ -5029,23 +5038,27 @@
         {
           "en": "Monday",
           "ja": "げつようび",
-          "emoji": "📅",
-          "core": true
+          "emoji": "🌙",
+          "core": true,
+          "abstract": true
         },
         {
           "en": "Tuesday",
           "ja": "かようび",
-          "emoji": "📅"
+          "emoji": "🔥",
+          "abstract": true
         },
         {
           "en": "Wednesday",
           "ja": "すいようび",
-          "emoji": "📅"
+          "emoji": "💧",
+          "abstract": true
         },
         {
           "en": "Thursday",
           "ja": "もくようび",
-          "emoji": "📅"
+          "emoji": "🌳",
+          "abstract": true
         }
       ],
       "teacherScript": "じかんの塔には 7つの へやが あるよ。1つずつ ようびの へや！ きょうは Monday、Tuesday、Wednesday、Thursday。「What day is it?」「It's Monday.」",
@@ -5490,7 +5503,7 @@
           "en": "Hold up seven fingers.",
           "ja": "ゆびで 7を だして。",
           "action": "りょうてで 7を つくる",
-          "emoji": "✋"
+          "emoji": "7️⃣"
         },
         {
           "en": "Help a friend.",
@@ -5523,23 +5536,27 @@
         {
           "en": "Friday",
           "ja": "きんようび",
-          "emoji": "📅"
+          "emoji": "🪙",
+          "abstract": true
         },
         {
           "en": "Saturday",
           "ja": "どようび",
-          "emoji": "📅"
+          "emoji": "🟫",
+          "abstract": true
         },
         {
           "en": "Sunday",
           "ja": "にちようび",
-          "emoji": "📅",
-          "core": true
+          "emoji": "☀️",
+          "core": true,
+          "abstract": true
         },
         {
           "en": "week",
           "ja": "しゅう（1しゅうかん）",
-          "emoji": "🗓️"
+          "emoji": "🗓️",
+          "abstract": true
         }
       ],
       "teacherScript": "のこりの ようびは Friday、Saturday、Sunday。1しゅうかんは 7にち。ようびの うたで じゅんばんに いえるかな？「What day is it?」「It's Sunday.」",
@@ -5999,7 +6016,7 @@
           "en": "Shake your head.",
           "ja": "くびを よこに ふって。",
           "action": "くびを よこに ふる",
-          "emoji": "🙅"
+          "emoji": "↔️"
         }
       ],
       "phonics": {
@@ -6036,7 +6053,8 @@
         {
           "en": "favorite",
           "ja": "いちばん すきな",
-          "emoji": "⭐"
+          "emoji": "⭐",
+          "abstract": true
         }
       ],
       "teacherScript": "すきな ようびは ある？ サッカーの ある げつようび？ ピアノの ある きんようび？ すきな ようびを いう ときは s を つけて「I like Mondays.」と いうよ。",
@@ -6520,17 +6538,20 @@
         {
           "en": "weekend",
           "ja": "しゅうまつ",
-          "emoji": "🎈"
+          "emoji": "🎈",
+          "abstract": true
         },
         {
           "en": "today",
           "ja": "きょう",
-          "emoji": "👉"
+          "emoji": "👉",
+          "abstract": true
         },
         {
           "en": "tomorrow",
           "ja": "あした",
-          "emoji": "➡️"
+          "emoji": "📅",
+          "abstract": true
         }
       ],
       "teacherScript": "ともだちと いつ あそぶ？ ようびで よていを きめよう。「Let's play on Saturday.」 だめな ときは「Sorry.」と いって、ちがう ようびを いおう。",
@@ -6725,7 +6746,7 @@
               "items": [
                 "-s"
               ],
-              "emoji": "🪺"
+              "emoji": "🐣"
             },
             "pauseMs": 2000
           },
@@ -6995,22 +7016,26 @@
           "en": "schedule",
           "ja": "よていひょう",
           "emoji": "🗓️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "sticker",
           "ja": "シール",
-          "emoji": "⭐"
+          "emoji": "⭐",
+          "abstract": true
         },
         {
           "en": "class",
           "ja": "クラス・じゅぎょう",
-          "emoji": "🏫"
+          "emoji": "🏫",
+          "abstract": true
         },
         {
           "en": "club",
           "ja": "クラブ",
-          "emoji": "🏅"
+          "emoji": "🏅",
+          "abstract": true
         }
       ],
       "teacherScript": "きょうは まとめ。みんなで 1しゅうかんの よていひょうを つくろう。ようびを いって、すきな ようびと する ことを いおう。",
@@ -7478,12 +7503,14 @@
         {
           "en": "o'clock",
           "ja": "〜じ（ちょうど）",
-          "emoji": "🕐"
+          "emoji": "🕐",
+          "abstract": true
         },
         {
           "en": "time",
           "ja": "じかん",
-          "emoji": "⏰"
+          "emoji": "⏰",
+          "abstract": true
         },
         {
           "en": "bell",
@@ -8418,7 +8445,7 @@
           "en": "Wake up and stretch.",
           "ja": "おきて のびを して。",
           "action": "ねた ところから おきて のび",
-          "emoji": "🙆"
+          "emoji": "🙌"
         },
         {
           "en": "Brush your teeth.",
@@ -8430,7 +8457,7 @@
           "en": "Put on your pajamas.",
           "ja": "パジャマを きて。",
           "action": "ふくを きる まね",
-          "emoji": "👕"
+          "emoji": "🛌"
         },
         {
           "en": "Turn off the light.",
@@ -8468,7 +8495,8 @@
         {
           "en": "pajamas",
           "ja": "パジャマ",
-          "emoji": "👕"
+          "emoji": "🛌",
+          "abstract": true
         },
         {
           "en": "toothbrush",
@@ -8954,7 +8982,7 @@
         {
           "en": "London",
           "ja": "ロンドン",
-          "emoji": "🇬🇧"
+          "emoji": "💂"
         },
         {
           "en": "New York",
@@ -9080,7 +9108,7 @@
               "items": [
                 "London"
               ],
-              "emoji": "🇬🇧"
+              "emoji": "💂"
             },
             "pauseMs": 2500
           },
@@ -9454,17 +9482,20 @@
         {
           "en": "quiz",
           "ja": "クイズ",
-          "emoji": "❓"
+          "emoji": "❓",
+          "abstract": true
         },
         {
           "en": "minute",
           "ja": "ふん",
-          "emoji": "⏱️"
+          "emoji": "⏱️",
+          "abstract": true
         },
         {
           "en": "now",
           "ja": "いま",
-          "emoji": "👉"
+          "emoji": "👉",
+          "abstract": true
         }
       ],
       "teacherScript": "きょうは まとめ。せかいの とけい クイズ！ とけいを みて なんじか こたえて、なんの じかんか いおう。3じは…おやつの じかん！",
@@ -9919,7 +9950,7 @@
           "en": "Put your eraser on the desk.",
           "ja": "けしゴムを つくえに おいて。",
           "action": "つくえに そっと おく",
-          "emoji": "⬜"
+          "emoji": "⬇️"
         },
         {
           "en": "Draw a line with your ruler.",
@@ -9960,7 +9991,8 @@
         {
           "en": "eraser",
           "ja": "けしゴム",
-          "emoji": "⬜"
+          "emoji": "🔊",
+          "abstract": true
         },
         {
           "en": "ruler",
@@ -10457,12 +10489,14 @@
         {
           "en": "glue stick",
           "ja": "スティックのり",
-          "emoji": "🧴"
+          "emoji": "🔊",
+          "abstract": true
         },
         {
           "en": "marker",
           "ja": "マーカー",
-          "emoji": "🖍️"
+          "emoji": "🖍️",
+          "abstract": true
         },
         {
           "en": "notebook",
@@ -10960,7 +10994,8 @@
         {
           "en": "pencil sharpener",
           "ja": "えんぴつけずり",
-          "emoji": "✏️"
+          "emoji": "🔊",
+          "abstract": true
         },
         {
           "en": "crayon",
@@ -10970,7 +11005,8 @@
         {
           "en": "stapler",
           "ja": "ホッチキス",
-          "emoji": "📎"
+          "emoji": "🔊",
+          "abstract": true
         }
       ],
       "teacherScript": "きょうは ふでばこの しょうかい。「This is my pencil case.」「I have a pencil and an eraser.」 ともだちには「What's in your pencil case?」と きいてみよう。",
@@ -11409,7 +11445,7 @@
           "en": "Count your pencils.",
           "ja": "えんぴつを かぞえて。",
           "action": "ゆびで 1ぽんずつ かぞえる",
-          "emoji": "🔢"
+          "emoji": "🧮"
         },
         {
           "en": "Line up the crayons.",
@@ -11427,7 +11463,7 @@
           "en": "Hold up three fingers.",
           "ja": "ゆびで 3を だして。",
           "action": "ゆびを 3ぼん たてる",
-          "emoji": "🤟"
+          "emoji": "3️⃣"
         }
       ],
       "phonics": {
@@ -11915,7 +11951,7 @@
           "en": "Give it back.",
           "ja": "かえして。",
           "action": "りょうてで かえす まね",
-          "emoji": "🔁"
+          "emoji": "↩️"
         },
         {
           "en": "Draw a rabbit.",
@@ -11946,17 +11982,20 @@
           "en": "red pen",
           "ja": "あかい ペン",
           "emoji": "🖊️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "blue pencil",
           "ja": "あおい えんぴつ",
-          "emoji": "✏️"
+          "emoji": "✏️",
+          "abstract": true
         },
         {
           "en": "yellow marker",
           "ja": "きいろの マーカー",
-          "emoji": "🖍️"
+          "emoji": "🖍️",
+          "abstract": true
         },
         {
           "en": "magnet",
@@ -12456,7 +12495,8 @@
         {
           "en": "curtain",
           "ja": "カーテン",
-          "emoji": "🪟"
+          "emoji": "🪟",
+          "abstract": true
         },
         {
           "en": "juice",
@@ -14438,7 +14478,7 @@
           "en": "Look! Stop! Come here! Go!",
           "ja": "みて！とまって！きて！いって！",
           "action": "ワールド1の 4つの めいれいを はやく",
-          "emoji": "⚡"
+          "emoji": "👀"
         },
         {
           "en": "Make ten o'clock with your arms.",
@@ -14490,7 +14530,8 @@
         {
           "en": "every day",
           "ja": "まいにち",
-          "emoji": "📆"
+          "emoji": "📆",
+          "abstract": true
         },
         {
           "en": "diary",
@@ -14500,7 +14541,8 @@
         {
           "en": "life",
           "ja": "くらし",
-          "emoji": "🏡"
+          "emoji": "🏡",
+          "abstract": true
         }
       ],
       "teacherScript": "Congratulations! ワールド5 さいごの レッスン！まずは スピード TPR。そのあと「わたしの 1しゅうかん」はっぴょうかい。あいさつ、てんき、ようび、じこく、もちもの、ぜんぶ つかおう！つぎは ボスせんだよ。",

@@ -8,6 +8,7 @@ import { MAX_CONVERSATION_TURNS, pickConversationPartner } from "@/lib/conversat
 import { teacherVideoUrl } from "@/lib/teacherVideo/manifest";
 import { getLesson, itemsInRange, itemsOfLesson } from "./index";
 import { shuffle } from "./shuffle";
+import { canPicture } from "./emoji";
 import { FIRST_LAZY_PHONICS_WORLD, LAST_PHONICS_WORLD, assertPhonicsLoaded, worldPhonics, type WorldPhonicsQuestion } from "./phonicsWorlds";
 import { focusExampleWord, spokenPhonicsWord } from "./phonicsButtons";
 import { VOWEL_TEAMS, VOWEL_TEAM_INTRO, possibleSounds, shortVowelOf, teamSound } from "./vowelTeams";
@@ -468,6 +469,23 @@ function distractors(target: LearningItemDef, pool: readonly LearningItemDef[], 
   return out;
 }
 
+/**
+ * run19 P3: 絵を えらぶ 問題の まちがいの 選択肢。ことば（WORD）で 絵に できる もの だけ・正解とも おたがいとも ちがう 絵。
+ * （まえは おなじ 📅 の 曜日や 👋 の hello / goodbye が ならぶ ことが あった）
+ */
+function pictureDistractors(target: LearningItemDef, pool: readonly LearningItemDef[], n: number, rng: () => number, taken: readonly LearningItemDef[] = []) {
+  const seen = new Set([target, ...taken].map((t) => t.emoji));
+  const cands = pool.filter((p) => p.kind === "WORD" && canPicture(p));
+  const out: LearningItemDef[] = [];
+  for (const p of distractors(target, cands, cands.length, rng, taken)) {
+    if (out.length >= n) break;
+    if (seen.has(p.emoji)) continue;
+    seen.add(p.emoji);
+    out.push(p);
+  }
+  return out;
+}
+
 // ---------------------------------------------------------------------------
 // 1項目 → 1問
 // ---------------------------------------------------------------------------
@@ -540,10 +558,21 @@ export function makeQuestion(item: LearningItemDef, type: QuestionType, pool: re
 
   switch (type) {
     case "listen_choose": {
-      const raw = opts((i) => i.emoji ?? i.ja);
-      // 絵だけで区別できないとき（曜日がすべて📅など）は日本語も添える
-      const pics = optItems.map((i) => i.emoji ?? i.ja);
-      const choices = new Set(pics).size === pics.length ? raw : raw.map((c, k) => ({ ...c, label: `${pics[k]} ${optItems[k].ja}` }));
+      // run19 P3: 絵に できない ことば（abstract）・絵が ない ことばは 絵を えらぶ 問題に しない → 音を きいて いみを えらぶ
+      if (!canPicture(item)) return makeQuestion(item, "meaning_choose", pool, rng, idx, ctx);
+      // 選択肢は ぜんぶ ちがう 絵（おなじ 絵の ことば・絵に できない ことばは まぜない）。たりなければ まえの 30 レッスンから
+      const ds = pictureDistractors(item, pool, 3, rng);
+      if (ds.length < 3) {
+        const inPool = new Set(pool.map((p) => p.id));
+        const wider = itemsInRange(Math.max(1, item.lessonNo - 29), item.lessonNo).filter((p) => !inPool.has(p.id));
+        ds.push(...pictureDistractors(item, wider, 3 - ds.length, rng, ds));
+      }
+      if (ds.length < 3) return makeQuestion(item, "meaning_choose", pool, rng, idx, ctx);
+      optItems = shuffle([item, ...ds], rng);
+      const choices = optItems.map((i, k) => {
+        if (i.id === item.id) correctId = LETTERS[k];
+        return { id: LETTERS[k], label: i.emoji! };
+      });
       return { ...base, type, skill: "LISTENING", promptJa: "きこえた ことばの えを えらんでね", audioText: item.text,
         choices, answer: correctId,
         explanationJa: `「${item.text}」は「${item.ja}」だよ。もういちど きいてみよう！` };
@@ -667,7 +696,9 @@ export function typesFor(item: LearningItemDef, allowSpeak: boolean, opts: Types
   const t: QuestionType[] = [];
   switch (item.kind) {
     case "WORD":
-      t.push("listen_choose", "meaning_choose");
+      // run19 P3: 絵に できない ことば（abstract・国旗・文字だけ）は 絵を えらぶ 問題に しない（音を きいて いみを えらぶ）
+      if (canPicture(item)) t.push("listen_choose");
+      t.push("meaning_choose");
       if (spellOk) t.push("spell");
       break;
     case "EXPRESSION":
