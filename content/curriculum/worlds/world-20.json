@@ -80,7 +80,8 @@
           "en": "festival",
           "ja": "おまつり",
           "emoji": "🎉",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "island",
@@ -591,22 +592,26 @@
           "en": "come",
           "ja": "くる",
           "emoji": "👋",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "invite",
           "ja": "さそう・まねく",
-          "emoji": "✉️"
+          "emoji": "✉️",
+          "abstract": true
         },
         {
           "en": "Saturday",
           "ja": "土曜日",
-          "emoji": "📅"
+          "emoji": "📅",
+          "abstract": true
         },
         {
           "en": "flyer",
           "ja": "チラシ",
-          "emoji": "📄"
+          "emoji": "📄",
+          "abstract": true
         }
       ],
       "teacherScript": "Hi, everyone! Last time, we arrived on Festival Island. Today, a boy on the beach gave Birimo a flyer. The festival is on Saturday! I want to ask you nicely. Would you like to come to the festival? Say it with me. Would you like to come to the festival? Nice! Would you like to is a polite way to invite someone. It's softer than Do you want to. Answer, Yes, I'd love to! Would you like to ～? は ていねいな さそいかた。 Let's practice. Would you like to play tag? Yes, I'd love to! Would you like to see the dance? Sure! Now, phonics. Treasure. Measure. Pleasure. The s u r e says zher. Treasure, not trea-chur. Nature has t u r e, so it says chur. Listen. Treasure, nature. Now, invite me! Would you like to come to my house?",
@@ -1066,7 +1071,7 @@
           "en": "Shake your head gently.",
           "ja": "やさしく くびを ふって。",
           "action": "ゆっくり くびを よこに ふる",
-          "emoji": "🙅"
+          "emoji": "↔️"
         },
         {
           "en": "Give a thumbs-up.",
@@ -1103,22 +1108,26 @@
           "en": "busy",
           "ja": "いそがしい",
           "emoji": "🏃",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "help",
           "ja": "てつだう",
-          "emoji": "🙌"
+          "emoji": "🙌",
+          "abstract": true
         },
         {
           "en": "reason",
           "ja": "りゆう",
-          "emoji": "💬"
+          "emoji": "💬",
+          "abstract": true
         },
         {
           "en": "next time",
           "ja": "こんど",
-          "emoji": "🔜"
+          "emoji": "🔜",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Sometimes a friend invites us, but we can't go. That's OK. We can say no kindly. Listen. Would you like to play soccer? I'd love to, but I have to help my mom. Say it with me. I'd love to, but I have to help my mom. Great! First, say I'd love to. Then, give a reason. ことわる ときは「いきたいけど」と きもちを いってから りゆうを いおう。 And when your friend says no, don't be sad. Just say, That's OK. Maybe next time! It's OK to say no. Let's practice. Would you like to go swimming? I'd love to, but I have a cold. Sorry, I can't. I'm busy today. Now, phonics. Pure. Cure. Secure. The u r e after p or c says yoor. Pure, cure. Furniture has t u r e. Chur! Now, I'll invite you. Would you like to clean my room? Ha ha!",
@@ -1630,7 +1639,8 @@
         {
           "en": "join",
           "ja": "くわわる",
-          "emoji": "🙋"
+          "emoji": "🙋",
+          "abstract": true
         }
       ],
       "teacherScript": "Hi, everyone! Listen to the music. The island people are dancing in a big circle. Shall we dance? Say it with me. Shall we dance? Sure! Shall we means let's do it together. It's like Let's, but it's a question. Shall we ～? は「いっしょに ～しようか？」と さそう いいかた。 Answer, Sure! Or, Yes, let's! Let's practice. Shall we join the circle? Yes, let's! Shall we sing? Sure! Shall we play the drums? Yes, let's! Shall we go to the beach? Sure! If you're shy, you can watch first and clap. That's OK, too. Now, dance with me. Step to the right. Clap two times. Turn around. Great! Phonics. Adventure, chur. Measure, zher. Pure, yoor. Creature, chur. Look at the letter before u r e. Now, invite your friend. Shall we play? Shall we sing?",
@@ -2094,7 +2104,7 @@
           "en": "Write your message.",
           "ja": "メッセージを かいて。",
           "action": "かく まね",
-          "emoji": "✏️"
+          "emoji": "✍️"
         },
         {
           "en": "Give the card to your friend.",
@@ -2106,7 +2116,7 @@
           "en": "Put it in the mailbox.",
           "ja": "ポストに いれて。",
           "action": "ポストに いれる まね",
-          "emoji": "📮"
+          "emoji": "📫"
         }
       ],
       "phonics": {
@@ -2132,7 +2142,8 @@
           "en": "invitation",
           "ja": "しょうたいじょう",
           "emoji": "💌",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "card",
@@ -2142,12 +2153,14 @@
         {
           "en": "start",
           "ja": "はじまる",
-          "emoji": "▶️"
+          "emoji": "▶️",
+          "abstract": true
         },
         {
           "en": "hope",
           "ja": "のぞむ・たのしみに する",
-          "emoji": "🌈"
+          "emoji": "🌈",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Let's make invitation cards for our festival friends. An invitation tells three things. When? Where? What? Listen. Dear friends, please come to our festival on Saturday. It starts at five o'clock. We hope to see you there! Say it with me. Please come to our festival on Saturday. Wonderful! しょうたいじょうには「いつ・どこで・なにを」を かこう。 Let's practice. Please come to my party on Sunday. It starts at two o'clock. It's at the park. We hope to see you there! Now, phonics review. Picture, chur. Treasure, zher. Cure, yoor. Future, chur. Draw a picture of a lantern on your card! One more thing. Never write your home address on the internet. Paper cards for friends are fine. Now, read your invitation to me. When is it? What time does it start?",
@@ -2609,7 +2622,7 @@
           "en": "Make a wish.",
           "ja": "ねがいごとを して。",
           "action": "めを とじて ねがう",
-          "emoji": "🌟"
+          "emoji": "🙏"
         },
         {
           "en": "Put the lantern on the water.",
@@ -2650,12 +2663,14 @@
         {
           "en": "float",
           "ja": "うかべる・うかぶ",
-          "emoji": "🛶"
+          "emoji": "🛶",
+          "abstract": true
         },
         {
           "en": "wish",
           "ja": "ねがい",
-          "emoji": "🌟"
+          "emoji": "🌟",
+          "abstract": true
         },
         {
           "en": "river",
@@ -3139,7 +3154,7 @@
           "en": "Laugh out loud.",
           "ja": "こえを だして わらって。",
           "action": "おなかを かかえて わらう",
-          "emoji": "😆"
+          "emoji": "😂"
         },
         {
           "en": "Cheer for your friends.",
@@ -3169,12 +3184,14 @@
           "en": "powder",
           "ja": "こな",
           "emoji": "🎨",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "throw",
           "ja": "なげる",
-          "emoji": "⚾"
+          "emoji": "⚾",
+          "abstract": true
         },
         {
           "en": "laugh",
@@ -3184,7 +3201,8 @@
         {
           "en": "spring",
           "ja": "はる",
-          "emoji": "🌸"
+          "emoji": "🌸",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! The island has a small festival museum. Let's learn about festivals around the world. Look at this picture. It's a color festival. In India, people celebrate spring with colors. People throw colored powder and laugh. Say it with me. People throw colored powder and laugh. Super! Everyone gets pink, green, and yellow! When you play with powder, close your eyes and your mouth. いろの こなが め や くちに はいらないように しよう。 Let's practice. People sing and dance. People cheer and clap. People wear white clothes. Everyone gets colorful. Then, people wash and share sweets together. Now, phonics. Cheer. Deer. Steer. Volunteer. The e e r says eer, just like e a r. Cheer! Let's cheer together. Hooray! Volunteers help at the festival. Now, tell me. What color do you want to throw?",
@@ -3678,12 +3696,13 @@
           "en": "harvest",
           "ja": "しゅうかく",
           "emoji": "🌾",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "farmer",
           "ja": "のうかの ひと",
-          "emoji": "🚜"
+          "emoji": "🧑‍🌾"
         },
         {
           "en": "rice",
@@ -4164,7 +4183,7 @@
           "en": "Make a big snowball.",
           "ja": "おおきな ゆきだまを つくって。",
           "action": "ゆきを まるめる まね",
-          "emoji": "⛄"
+          "emoji": "❄️"
         }
       ],
       "phonics": {
@@ -4194,7 +4213,8 @@
         {
           "en": "winter",
           "ja": "ふゆ",
-          "emoji": "❄️"
+          "emoji": "❄️",
+          "abstract": true
         },
         {
           "en": "town",
@@ -4658,7 +4678,7 @@
           "en": "Show your poster.",
           "ja": "ポスターを みせて。",
           "action": "ポスターを かかげる",
-          "emoji": "🖼️"
+          "emoji": "🪧"
         },
         {
           "en": "Point to the map.",
@@ -4706,12 +4726,13 @@
           "en": "country",
           "ja": "くに",
           "emoji": "🌏",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "poster",
           "ja": "ポスター",
-          "emoji": "🖼️"
+          "emoji": "🪧"
         },
         {
           "en": "world",
@@ -4721,7 +4742,8 @@
         {
           "en": "favorite",
           "ja": "いちばん すきな",
-          "emoji": "⭐"
+          "emoji": "⭐",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Welcome to the Festivals Around the World Show! Today, you'll introduce a festival. Use this sentence. In some countries, people float lanterns at the festival. Say it with me. In some countries, people float lanterns at the festival. Excellent! Then, say why you like it. My favorite festival is the color festival because it looks fun. 「どこで・なにを する・なぜ すき」の じゅんで はなそう。 Let's practice. In some countries, people throw colored powder. In the fall, people say thank you for the food. In winter, there will be lights all over the town. Now, phonics review. Picture. Near. Cheer. Bear. Early. Great job! Remember, use because to give a reason. Show your poster, too. When you present, speak slowly and look at your friends. Now, it's your turn. Which festival do you like? Why?",
@@ -5226,7 +5248,8 @@
         {
           "en": "guest",
           "ja": "おきゃくさん",
-          "emoji": "🙋"
+          "emoji": "🙋",
+          "abstract": true
         },
         {
           "en": "shoes",
@@ -5236,7 +5259,8 @@
         {
           "en": "lovely",
           "ja": "すてきな",
-          "emoji": "💐"
+          "emoji": "💐",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Today, we're visiting my aunt's house on the island. When guests come, hosts say, Come on in. Make yourself at home. Say it with me. Make yourself at home. Great! It means, relax and feel comfortable here, like in your own home. Make yourself at home. は「くつろいでね」と いう もてなしの ことば。 Guests can say, Thank you. What a lovely house! Let's practice. Come on in. Please take off your shoes here. Please sit down. Would you like a cushion? Guests say, Thank you so much. Hosts say, Please make yourself at home. Relax! Now, phonics. About. Again. Away. Alone. The first a is very weak. It sounds like uh. Uh-bout. Uh-gain. This weak sound is very common in English. Now, I'm your guest. Knock, knock! What do you say?",
@@ -5750,7 +5774,8 @@
         {
           "en": "full",
           "ja": "おなかが いっぱい",
-          "emoji": "🍽️"
+          "emoji": "🍽️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! It's snack time at my aunt's house. When we offer food or drinks, we say, Would you like some tea? Say it with me. Would you like some tea? Very nice! Answer, Yes, please. Or, No, thank you. Remember, Would you like to is for inviting. Would you like some is for offering things. Would you like some ～? は たべものや のみものを すすめる いいかた。 Let's practice. Would you like some cake? Yes, please. Would you like some juice? No, thank you. I'm full. Would you like some water? Yes, please. Would you like some more? No, thank you. Now, phonics. Banana. Sofa. Panda. Zebra. The last a is weak. Uh. Banan-uh. Sof-uh. Don't say banana-ah. Now, I'll be the host. Would you like some banana cake? What do you say?",
@@ -6249,12 +6274,14 @@
           "en": "visit",
           "ja": "たずねる",
           "emoji": "🏡",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "great",
           "ja": "すばらしい",
-          "emoji": "🌟"
+          "emoji": "🌟",
+          "abstract": true
         },
         {
           "en": "garden",
@@ -6264,7 +6291,8 @@
         {
           "en": "goodbye",
           "ja": "さようなら",
-          "emoji": "👋"
+          "emoji": "👋",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! It's time to leave my aunt's house. When we leave a friend's house, we say thank you. Thank you for having me. Say it with me. Thank you for having me. Perfect! Having me means inviting me to your house. Then, add, I had a great time. The host says, Please come again! よその いえを でる ときは Thank you for having me. と いおう。 Let's practice. Thank you for the delicious cake. Thank you for showing me your garden. I had a great time. Thank you for the lovely lemon tea, too. Now, phonics. Lemon. Melon. Seven. Garden. The o and the e are weak here. Lem-un. Sev-un. A weak sound can be spelled with any vowel letter. Now, say goodbye to me. What do you say when you leave?",
@@ -6762,7 +6790,8 @@
           "en": "little",
           "ja": "ちいさい",
           "emoji": "👶",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "scared",
@@ -6777,7 +6806,8 @@
         {
           "en": "brave",
           "ja": "ゆうかんな",
-          "emoji": "🦁"
+          "emoji": "🦁",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Yesterday, Grandpa Toma, my aunt's father, told us a story. When he was little, he was scared of drums. Now he plays the biggest drum at the festival! Let's talk about when we were little. When I was little, I was scared of drums. Say it with me. When I was little, I was scared of drums. Great! When I was little は「ちいさい ころ」。むかしの ことなので was を つかうよ。 Now I love them! Let's practice. When I was little, I couldn't ride a bike. When I was five, I couldn't swim. Everyone was scared of something. That's OK. We grow little by little. Now, phonics. Festival. Parade. Balloon. Today. Listen for the weak uh. Festiv-ul. Puh-rade. Buh-loon. Now, tell me. When you were little, what were you scared of?",
@@ -7234,7 +7264,7 @@
           "en": "Stir the soup.",
           "ja": "スープを まぜて。",
           "action": "おなべを まぜる まね",
-          "emoji": "🍲"
+          "emoji": "🥣"
         },
         {
           "en": "Taste it.",
@@ -7278,12 +7308,14 @@
         {
           "en": "market",
           "ja": "いちば",
-          "emoji": "🛒"
+          "emoji": "🛒",
+          "abstract": true
         },
         {
           "en": "schedule",
           "ja": "よていひょう",
-          "emoji": "📋"
+          "emoji": "📋",
+          "abstract": true
         },
         {
           "en": "soup",
@@ -7746,7 +7778,7 @@
           "en": "Look at the sky.",
           "ja": "そらを みて。",
           "action": "そらを みあげる",
-          "emoji": "🌥️"
+          "emoji": "☁️"
         },
         {
           "en": "Run inside!",
@@ -7758,7 +7790,7 @@
           "en": "Stretch your arms.",
           "ja": "うでを のばして。",
           "action": "うでを うえに のばす",
-          "emoji": "🙆"
+          "emoji": "🙌"
         }
       ],
       "phonics": {
@@ -7787,12 +7819,14 @@
         {
           "en": "weather",
           "ja": "てんき",
-          "emoji": "🌤️"
+          "emoji": "🌤️",
+          "abstract": true
         },
         {
           "en": "inside",
           "ja": "なかで",
-          "emoji": "🏠"
+          "emoji": "🏠",
+          "abstract": true
         },
         {
           "en": "umbrella",
@@ -8296,17 +8330,20 @@
         {
           "en": "cloth",
           "ja": "ぬの",
-          "emoji": "🧵"
+          "emoji": "🧵",
+          "abstract": true
         },
         {
           "en": "badge",
           "ja": "バッジ",
-          "emoji": "📛"
+          "emoji": "📛",
+          "abstract": true
         },
         {
           "en": "ready",
           "ja": "じゅんびが できた",
-          "emoji": "✅"
+          "emoji": "✅",
+          "abstract": true
         }
       ],
       "teacherScript": "Hi, everyone! Big news! Our island friends asked us to join their show at the festival! We have a lot to do. We have to make the costumes. Say it with me. We have to make the costumes. Excellent! Remember have to from the Gadget Workshop? It means it's necessary. We don't have to buy new cloth. We can reuse old shirts. have to は「しなければ ならない」。ワールド19 の ふくしゅうだよ。 Let's practice. We have to practice the song. We have to make a list. We don't have to hurry. We can take our time. Now, phonics. Bridge. Badge. Edge. Judge. After a short vowel, the j sound is spelled d g e. Scissors are sharp, so cut slowly and carefully. Now, tell me. What do we have to do for our show?",
@@ -8802,7 +8839,8 @@
           "en": "practice",
           "ja": "れんしゅうする",
           "emoji": "🔁",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "song",
@@ -8817,7 +8855,8 @@
         {
           "en": "mistake",
           "ja": "まちがい",
-          "emoji": "🤦"
+          "emoji": "🤦",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! The show is in three days. We're practicing every day. Say it with me. We're practicing every day. Great! We use be plus ing for actions happening now, and also for things we're doing these days. Haru is playing the drum, and Riko is singing. 「この ごろ ずっと している こと」も 進行形で いえるよ。 Let's practice. Kiko is dancing. Birimo is clapping. I'm counting. One, two, three, four. We're getting better and better. Mistakes are OK. Let's try it one more time! Now, phonics. Celebration. Invitation. Competition. Information. The ending t i o n says shun. Is our show a competition? No, it's a celebration! Everyone can enjoy it. The audience can clap and dance with us. It will be a happy day. Now, tell me. What are you practicing these days?",
@@ -9282,7 +9321,7 @@
           "en": "Give a high five.",
           "ja": "ハイタッチ！",
           "action": "となりの ひとと ハイタッチ",
-          "emoji": "🙌"
+          "emoji": "✋"
         },
         {
           "en": "Write the idea on the board.",
@@ -9316,7 +9355,8 @@
           "en": "idea",
           "ja": "かんがえ・アイデア",
           "emoji": "💡",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "audience",
@@ -9326,12 +9366,14 @@
         {
           "en": "end",
           "ja": "さいご",
-          "emoji": "🏁"
+          "emoji": "🏁",
+          "abstract": true
         },
         {
           "en": "choose",
           "ja": "えらぶ",
-          "emoji": "👆"
+          "emoji": "👆",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Let's decide the program for our show. When we suggest an idea, we can say, Why don't we sing together? Say it with me. Why don't we sing together? Super! It looks like a question, but it means, let's try this idea. Why don't we ～? は「～しない？」と ていあんする いいかた。 Answer, That's a great idea! Or give another idea. How about a dance at the end? Let's practice. Why don't we play the drums first? Why don't we invite the audience to dance? Listen to all the ideas. Every idea is welcome. Say thank you for every idea. Be kind. Now, phonics review. Scratch. Hedge. Station. Action. The spellings are t c h, d g e, and t i o n. Now, tell me your idea for a class party. Why don't we...?",
@@ -9786,7 +9828,7 @@
           "en": "Show the poster.",
           "ja": "ポスターを みせて。",
           "action": "ポスターを かかげる",
-          "emoji": "🖼️"
+          "emoji": "🪧"
         },
         {
           "en": "Point to the stage.",
@@ -9832,12 +9874,14 @@
           "en": "plan",
           "ja": "けいかく",
           "emoji": "📋",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "food stand",
           "ja": "やたい",
-          "emoji": "🍢"
+          "emoji": "🍢",
+          "abstract": true
         },
         {
           "en": "fireworks",
@@ -9847,7 +9891,8 @@
         {
           "en": "program",
           "ja": "プログラム",
-          "emoji": "📜"
+          "emoji": "📜",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Now, let's present our own festival plan. Use There will be. There will be food stands and a dance show. Say it with me. There will be food stands and a dance show. Wonderful! Add the time. It's going to start at four o'clock. Add a rain plan. If it rains, we will move inside. ワールド20 の いいかたを たくさん つかって はっぴょうしよう。 Let's practice. There will be fireworks. There will be a drum show. Why don't we invite everyone? There will be a lantern walk at night. It's going to be beautiful. If it's sunny, we will dance on the beach. Now, phonics review. Kitchen. Badge. Invitation. Sketch. Great spelling work! When you present, speak clearly and smile. Now, show me your poster. What's the name of your festival? What will there be?",
@@ -10346,23 +10391,26 @@
         {
           "en": "friend",
           "ja": "ともだち",
-          "emoji": "👭",
+          "emoji": "🧑‍🤝‍🧑",
           "core": true
         },
         {
           "en": "sea",
           "ja": "うみ",
-          "emoji": "🌊"
+          "emoji": "🌊",
+          "abstract": true
         },
         {
           "en": "kind",
           "ja": "やさしい",
-          "emoji": "💖"
+          "emoji": "💖",
+          "abstract": true
         },
         {
           "en": "funny",
           "ja": "おもしろい",
-          "emoji": "🤣"
+          "emoji": "🤣",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! This week, we'll review all of Stage 2. Today, let's talk about people. Remember Sunrise Harbor? We learned he and she sentences there. My friend lives by the sea. She plays the drums. Say it with me. My friend lives by the sea. She plays the drums. Great! Don't forget the s! Lives. Plays. He doesn't like spiders, but he loves bananas. Who is it? Birimo! 3人称の s を わすれずに。 Does she like music? Yes, she does. Does he like spiders? No, he doesn't. Does she like cats? Yes, she does. Now, phonics review. Knock. Knee. Wrap. Lamb. Silent letters! The k, the w, and the b are quiet. Now, tell me about a friend. You don't need to say the real name. Where does your friend live? What does your friend like?",
@@ -10859,12 +10907,14 @@
           "en": "now",
           "ja": "いま",
           "emoji": "⏰",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "yesterday",
           "ja": "きのう",
-          "emoji": "📆"
+          "emoji": "📆",
+          "abstract": true
         },
         {
           "en": "swim",
@@ -11345,7 +11395,7 @@
           "en": "Jump for joy.",
           "ja": "うれしくて ジャンプ。",
           "action": "おもいきり ジャンプ",
-          "emoji": "🦘"
+          "emoji": "🙌"
         }
       ],
       "phonics": {
@@ -11369,22 +11419,26 @@
           "en": "next year",
           "ja": "らいねん",
           "emoji": "🗓️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "dream",
           "ja": "ゆめ",
-          "emoji": "💭"
+          "emoji": "💭",
+          "abstract": true
         },
         {
           "en": "taller",
           "ja": "もっと せが たかい",
-          "emoji": "📏"
+          "emoji": "📏",
+          "abstract": true
         },
         {
           "en": "someday",
           "ja": "いつか",
-          "emoji": "🌠"
+          "emoji": "🌠",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Today, let's talk about the future. At Starfall Observatory, we learned be going to and will. Next year, I'm going to learn the drums. Say it with me. Next year, I'm going to learn the drums. Wonderful! Going to is for plans. I think I will be taller next year. Will is for guessing. よていは going to、よそうは will。 Let's practice. What are you going to do next year? I'm going to join the swimming club. I think it will be fun. Someday, I will visit many countries. Now, phonics review. Dancing. Swimming. Clapping. Singing. Drop the e, or double the last letter, or just add i n g. Now, tell me. What are you going to do next year? What do you think will happen?",
@@ -11883,22 +11937,26 @@
           "en": "exciting",
           "ja": "わくわくする",
           "emoji": "🤩",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "quiet",
           "ja": "しずかな",
-          "emoji": "🤫"
+          "emoji": "🤫",
+          "abstract": true
         },
         {
           "en": "place",
           "ja": "ばしょ",
-          "emoji": "📍"
+          "emoji": "📍",
+          "abstract": true
         },
         {
           "en": "trip",
           "ja": "たび",
-          "emoji": "🧳"
+          "emoji": "🧳",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! We visited eight places in Stage 2. Let's compare them. In Echo Valley, we learned bigger, the biggest, and more exciting. The island is more exciting than the market. Say it with me. The island is more exciting than the market. Excellent! Long words use more. Short words use e r. Echo Valley was the quietest place. The workshop was as fun as the observatory. ながい ことばは more、みじかい ことばは -er。 Let's practice. The sea is bigger than the river. Which place was the most beautiful? The lantern river was the most beautiful. The market was noisier than the valley. The harbor was as busy as the market. Which place was the biggest? Now, phonics review. Knot. Hopped. Cried. Waving. Now, tell me. Which place do you like the best? Why?",
@@ -12402,12 +12460,14 @@
           "en": "rule",
           "ja": "きまり",
           "emoji": "📜",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "group",
           "ja": "グループ",
-          "emoji": "👫"
+          "emoji": "👫",
+          "abstract": true
         },
         {
           "en": "trash",
@@ -12417,7 +12477,8 @@
         {
           "en": "helper",
           "ja": "てつだいの ひと・スタッフ",
-          "emoji": "🦺"
+          "emoji": "🦺",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! The festival will be crowded, so let's review the rules. At the festival, you have to stay with your group. Say it with me. At the festival, you have to stay with your group. Good! You must not touch the fireworks. You should drink water. It's hot. have to と must は きまり、should は アドバイス。 If you get lost, don't walk around. Stay in one place and ask a festival helper for help. Let's practice. You have to throw your trash in the bin. You must not run near the fire. You should wear a hat. You should walk slowly, too. Now, phonics review. Write. Climb. Smiled. Running. Silent w, silent b, drop the e, double the n. Now, tell me one festival rule and one piece of advice.",
@@ -12920,12 +12981,14 @@
           "en": "memory",
           "ja": "おもいで",
           "emoji": "💭",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "album",
           "ja": "アルバム",
-          "emoji": "📔"
+          "emoji": "📔",
+          "abstract": true
         },
         {
           "en": "photo",
@@ -12935,7 +12998,8 @@
         {
           "en": "forget",
           "ja": "わすれる",
-          "emoji": "❓"
+          "emoji": "❓",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Our trip in Stage 2 is almost over. Let's make a memory album. Choose your favorite photo. My best memory of this trip is the lantern festival. Say it with me. My best memory of this trip is the lantern festival. Wonderful! Then, say why. I'll never forget the river full of lights. This photo makes me smile. いちばんの おもいでと、その りゆうを かこう。 Let's practice. My best memory is the harbor. I'll never forget the market. This photo makes me laugh. My best memory is the workshop, because we made a dream machine together. I'll never forget the echo in the valley. Hello, hello, hello! Now, phonics review. Treasure. Cheer. Banana. Catch. Our memories are our treasure! Let's keep them forever. Now, show me your page. What's your best memory? Why?",
@@ -13387,7 +13451,7 @@
           "en": "Stand up straight.",
           "ja": "せすじを のばして たって。",
           "action": "ピンと たつ",
-          "emoji": "🙋"
+          "emoji": "🧍"
         },
         {
           "en": "Hold up five fingers.",
@@ -13399,7 +13463,7 @@
           "en": "Count your sentences.",
           "ja": "ぶんを かぞえて。",
           "action": "ゆびを おって かぞえる",
-          "emoji": "🔢"
+          "emoji": "🧮"
         },
         {
           "en": "Say thank you and bow.",
@@ -13438,22 +13502,26 @@
           "en": "speech",
           "ja": "スピーチ",
           "emoji": "🎤",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "sentence",
           "ja": "ぶん",
-          "emoji": "📝"
+          "emoji": "📝",
+          "abstract": true
         },
         {
           "en": "last year",
           "ja": "きょねん",
-          "emoji": "⏪"
+          "emoji": "⏪",
+          "abstract": true
         },
         {
           "en": "proud",
           "ja": "ほこらしい",
-          "emoji": "🏅"
+          "emoji": "🏅",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Today, let's make a five-sentence speech. Sentence one, Hello. Sentence two, I'm and your name. Sentence three, I like something. Sentence four, Last year. Sentence five, Next year. Listen. Hello. I'm Kiko. I like music. Last year, I couldn't swim, but now I can. Next year, I'm going to learn the drums. Say it with me. Hello. I'm Kiko. I like music. Great! 5つの ぶんで、いまと むかしと みらいを はなそう。 Use the present, the past, and the future. You can use a nickname. Look at Haru's speech. Hello. I'm Haru. I like soccer. Last year, I went to Sunrise Harbor. Next year, I'm going to climb a mountain. Now, phonics review. Future. Near. Again. Celebration. Danced. Now, make your speech. Hold up five fingers and count. One, two, three, four, five!",
@@ -13959,7 +14027,8 @@
           "en": "rehearsal",
           "ja": "リハーサル",
           "emoji": "🎬",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "audience",
@@ -13974,7 +14043,8 @@
         {
           "en": "slowly",
           "ja": "ゆっくり",
-          "emoji": "🐢"
+          "emoji": "🐢",
+          "abstract": true
         }
       ],
       "teacherScript": "Good evening, everyone! Tonight is rehearsal night. Here are three tips for a great show. Speak slowly. Look at the audience. Say it with me. Speak slowly. Look at the audience. Perfect! Tip number three. Take a deep breath and smile. Are you nervous? It's OK to be nervous. Everyone feels nervous before a show, even teachers. きんちょうしても だいじょうぶ。ゆっくり はなそう。 Let's practice. Speak loudly. Don't speak too fast. Look at your friends' faces. Speak slowly, and smile. If you forget a word, that's OK. Take a breath and try again. Your friends will help you. We are a team! Now, phonics review. Learn. Festival. Bridge. Waving. Now, stand up and say your first sentence. Speak slowly. Look at me. Great job! You're ready for tomorrow. I believe in you!",
@@ -14477,13 +14547,15 @@
         {
           "en": "tomorrow",
           "ja": "あした",
-          "emoji": "🌅",
-          "core": true
+          "emoji": "📅",
+          "core": true,
+          "abstract": true
         },
         {
           "en": "wait",
           "ja": "まつ",
-          "emoji": "⏳"
+          "emoji": "⏳",
+          "abstract": true
         },
         {
           "en": "map",
@@ -14949,7 +15021,7 @@
           "en": "Look! Stop! Come here! Go!",
           "ja": "みて！とまって！きて！いって！",
           "action": "ワールド1の 4つの めいれいを はやく",
-          "emoji": "⚡"
+          "emoji": "👀"
         },
         {
           "en": "Play the drums!",
@@ -15003,7 +15075,8 @@
           "en": "celebrate",
           "ja": "おいわいする",
           "emoji": "🎉",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "stage",
@@ -15018,7 +15091,8 @@
         {
           "en": "proud",
           "ja": "ほこらしい",
-          "emoji": "🏅"
+          "emoji": "🏅",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Welcome to the World 20 Grand Festival! This is our 600th lesson! We finished Stage 2. Let's start the show with our big sentence. Thank you for coming to our festival! Say it with me. Thank you for coming to our festival! Fantastic! In Stage 2, you learned so much. She plays the drums. I'm dancing now. Yesterday, I swam. Next year, I'm going to learn more. The island is more exciting than the market. You have to stay with your group. Would you like to dance with us? Make yourself at home. Thank you for having me. Why don't we sing together? Shall we? ステージ2 クリア！600 かい、ほんとうに よく がんばったね。 Phonics review. Picture. Year. Cheer. Festival. Celebration. Dancing. You were brave travelers and great friends. Now, look at the sky. Fireworks! Let's dance together!",

@@ -561,13 +561,13 @@
           "en": "Try again.",
           "ja": "もう いちど やってみて。",
           "action": "こぶしを にぎって もう いっかい",
-          "emoji": "💪"
+          "emoji": "🔁"
         },
         {
           "en": "Dry your hands.",
           "ja": "てを ふいて。",
           "action": "タオルで てを ふく まね",
-          "emoji": "🧻"
+          "emoji": "👐"
         }
       ],
       "phonics": {
@@ -591,7 +591,8 @@
           "en": "yesterday",
           "ja": "きのう",
           "emoji": "📅",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "map",
@@ -1071,13 +1072,13 @@
           "en": "Hop on one foot.",
           "ja": "かたあしで はねて。",
           "action": "かたあしで ぴょんぴょん",
-          "emoji": "🦶"
+          "emoji": "🦩"
         },
         {
           "en": "Drop the ball.",
           "ja": "ボールを おとして。",
           "action": "てを ひらいて おとす まね",
-          "emoji": "⚾"
+          "emoji": "⚽"
         }
       ],
       "phonics": {
@@ -1616,7 +1617,8 @@
         {
           "en": "noise",
           "ja": "もの音",
-          "emoji": "🔊"
+          "emoji": "🔊",
+          "abstract": true
         },
         {
           "en": "lizard",
@@ -2137,7 +2139,8 @@
         {
           "en": "date",
           "ja": "ひづけ",
-          "emoji": "📅"
+          "emoji": "📅",
+          "abstract": true
         },
         {
           "en": "tent",
@@ -2607,7 +2610,7 @@
           "en": "Drink some water.",
           "ja": "みずを のんで。",
           "action": "コップで のむ まね",
-          "emoji": "🥤"
+          "emoji": "💧"
         },
         {
           "en": "Ring the bell.",
@@ -2652,7 +2655,8 @@
         {
           "en": "marshmallow",
           "ja": "マシュマロ",
-          "emoji": "🍡"
+          "emoji": "🔊",
+          "abstract": true
         }
       ],
       "teacherScript": "Good morning, everyone! Last night, we all made a campfire together in the plaza. Do you remember? Today's sentence is: We sang a song by the campfire. Say it with me. We sang a song by the campfire. Wonderful! Sang is the past form of sing. Some verbs don't use ed. They change their spelling instead. sing の すぎた かたちは singed では なく、sang だよ。 Now, phonics. Sing, sang. Swim, swam. Drink, drank. Ring, rang. Can you hear it? The i changes to a. Let's say them again quickly. Sang, swam, drank, rang! Great! You can also ask a friend, Did you sing, too? Yes, I did. Here's a tip. A campfire is very hot, so always make one with a grown-up. Never play with fire. OK, let's talk about our campfire night!",
@@ -3124,7 +3128,7 @@
           "en": "Drop it in the mailbox.",
           "ja": "ポストに いれて。",
           "action": "ポストに ことんと いれる まね",
-          "emoji": "📮"
+          "emoji": "📫"
         }
       ],
       "phonics": {
@@ -3154,17 +3158,19 @@
         {
           "en": "mailbox",
           "ja": "ポスト",
-          "emoji": "📮"
+          "emoji": "📫"
         },
         {
           "en": "stamp",
           "ja": "きって",
-          "emoji": "🏷️"
+          "emoji": "🔊",
+          "abstract": true
         },
         {
           "en": "envelope",
           "ja": "ふうとう",
-          "emoji": "📨"
+          "emoji": "📨",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Look, there's an old mailbox near the ruins. And it still works! Last night, Riko wrote a letter. Today's sentence is: I wrote a letter to my grandma. Say it with me. I wrote a letter to my grandma. Great! Wrote is the past form of write. It's a special one, with no ed. A letter starts with Dear. Dear Grandma. And it often ends with Love, and your name. てがみの はじめは Dear ～, だよ。 Now, phonics. Begin, began. Give, gave. Sink, sank. Drink, drank. The i changes to a again. Here's a tip. On an envelope, we write an address. But on the internet or in a chat, never share your address. That's a safety rule. OK, who will you write to? Let's write a short letter!",
@@ -3636,7 +3642,7 @@
           "en": "Say the answer.",
           "ja": "こたえを いって。",
           "action": "てを くちに あてて おおきな こえで",
-          "emoji": "💡"
+          "emoji": "🗣️"
         }
       ],
       "phonics": {
@@ -3660,12 +3666,14 @@
           "en": "riddle",
           "ja": "なぞなぞ",
           "emoji": "❓",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "answer",
           "ja": "こたえ",
-          "emoji": "💡"
+          "emoji": "💡",
+          "abstract": true
         },
         {
           "en": "book",
@@ -3675,7 +3683,8 @@
         {
           "en": "clue",
           "ja": "ヒント",
-          "emoji": "🔍"
+          "emoji": "🔍",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Today we found a big stone door. There's a riddle on it. I have many words, but I can't talk. You open me, but I'm not a door. What am I? Think hard! Birimo knew the answer. It's a book! Today's sentence is: Birimo knew the answer! Say it with me. Birimo knew the answer! Great! Knew is the past form of know. The k is silent, so we don't say it. know も knew も k は よまないよ。 If you didn't know, say, I didn't know the answer. Now, phonics. Swim, swam. Ring, rang. Sing, sang. Begin, began. The i changes to a. Here's a tip. When a friend gets the answer, say, Good job! And when you don't know, that's OK. OK, let's make riddles for each other!",
@@ -4173,7 +4182,8 @@
           "en": "weekend",
           "ja": "しゅうまつ",
           "emoji": "🗓️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "beach",
@@ -5202,17 +5212,20 @@
           "en": "souvenir",
           "ja": "おみやげ",
           "emoji": "🎁",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "postcard",
           "ja": "えはがき",
-          "emoji": "🖼️"
+          "emoji": "🖼️",
+          "abstract": true
         },
         {
           "en": "keychain",
           "ja": "キーホルダー",
-          "emoji": "🔑"
+          "emoji": "🔑",
+          "abstract": true
         },
         {
           "en": "shop",
@@ -5717,7 +5730,8 @@
         {
           "en": "sheet",
           "ja": "シーツ",
-          "emoji": "🛏️"
+          "emoji": "🛏️",
+          "abstract": true
         },
         {
           "en": "moon",
@@ -6180,7 +6194,7 @@
           "en": "Roll the clay.",
           "ja": "ねんどを ころがして。",
           "action": "てのひらで ころころ",
-          "emoji": "🟤"
+          "emoji": "🤲"
         },
         {
           "en": "Make a cup.",
@@ -6227,17 +6241,20 @@
         {
           "en": "clay",
           "ja": "ねんど",
-          "emoji": "🟤"
+          "emoji": "🟤",
+          "abstract": true
         },
         {
           "en": "pattern",
           "ja": "もよう",
-          "emoji": "〰️"
+          "emoji": "〰️",
+          "abstract": true
         },
         {
           "en": "workshop",
           "ja": "しごとば",
-          "emoji": "🛠️"
+          "emoji": "🛠️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Today we visit a pot maker's workshop at the ruins. Ms. Emma will play the pot maker. Look at these beautiful old patterns. To ask who taught someone, say, Who taught you? Say it with me. Who taught you? Great! Taught is the past form of teach. To answer, say, My grandpa taught me. Or say it short, My grandpa did. Who ～? の こたえは「～ did.」と みじかく いっても いいよ。 Let's practice. Who taught you? My mom taught me. My mom did. Now, phonics. Know, knew. Grow, grew. Throw, threw. Blow, blew. The past form ends in ew. It sounds like oo, as in moon. Here's a tip. When someone teaches you something, say, Thank you for teaching me! Let's say it. Thank you for teaching me! OK, let's ask the pot maker!",
@@ -6690,7 +6707,7 @@
           "en": "Climb the stairs.",
           "ja": "かいだんを のぼって。",
           "action": "ももを あげて のぼる まね",
-          "emoji": "🪜"
+          "emoji": "⬆️"
         },
         {
           "en": "Hold the rail.",
@@ -6732,12 +6749,14 @@
           "en": "stairs",
           "ja": "かいだん",
           "emoji": "🪜",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "top",
           "ja": "てっぺん",
-          "emoji": "🔝"
+          "emoji": "🔝",
+          "abstract": true
         },
         {
           "en": "view",
@@ -6747,7 +6766,8 @@
         {
           "en": "rail",
           "ja": "てすり",
-          "emoji": "🛤️"
+          "emoji": "🛤️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Look up. Can you see the top of the tower? There are one hundred stairs! Let's climb. Today's sentence is: It wasn't easy, but I did it. Say it with me. It wasn't easy, but I did it. Great! Wasn't means was not. You can use this sentence for things that were hard for you. You can also ask, Were you tired? Yes, I was. Or, No, I wasn't. was / were の いいえは wasn't / weren't だよ。 Now, phonics. Fly, flew. Draw, drew. Throw, threw. Grow, grew. The past form ends in ew again. Here's a tip. On high stairs, hold the rail and never push your friends. Go one step at a time. OK, let's climb carefully and talk about hard things we did!",
@@ -7198,7 +7218,7 @@
           "en": "Hold up the key.",
           "ja": "かぎを たかく もって。",
           "action": "かぎを たかく かかげる",
-          "emoji": "🗝️"
+          "emoji": "🔑"
         },
         {
           "en": "Laugh out loud.",
@@ -7210,7 +7230,7 @@
           "en": "Give me a high five.",
           "ja": "ハイタッチ して。",
           "action": "てのひらを パチン",
-          "emoji": "🙌"
+          "emoji": "✋"
         },
         {
           "en": "Count to three.",
@@ -7241,13 +7261,14 @@
         {
           "en": "key",
           "ja": "かぎ",
-          "emoji": "🗝️",
+          "emoji": "🔑",
           "core": true
         },
         {
           "en": "treasure box",
           "ja": "たからばこ",
-          "emoji": "🧰"
+          "emoji": "🧰",
+          "abstract": true
         },
         {
           "en": "morning",
@@ -7762,7 +7783,8 @@
         {
           "en": "stone tablet",
           "ja": "せきばん（もじの ある いし）",
-          "emoji": "🪨"
+          "emoji": "🪨",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Today we found a big stone with old words on it. It's a story! Many stories start with Once upon a time. It means long, long ago. むかしむかし、と おなじ いみだよ。 Today's sentence is: Once upon a time, a king lived here. Say it with me. Once upon a time, a king lived here. Wonderful! Let's read on. He had a big castle, but he was lonely. One day, a little bird brought him a box. One day is another good story word. Now, phonics. Buy, bought. Think, thought. Bring, brought. Fight, fought. These past forms have ought. The g and h are silent. Here's a tip. When you listen to a story, make pictures in your head. OK, let's read the story on the stone!",
@@ -8230,7 +8252,7 @@
           "en": "Water the plant.",
           "ja": "しょくぶつに みずを あげて。",
           "action": "じょうろで みずを かける まね",
-          "emoji": "🚿"
+          "emoji": "💧"
         }
       ],
       "phonics": {
@@ -8270,7 +8292,8 @@
         {
           "en": "watering can",
           "ja": "じょうろ",
-          "emoji": "🚿"
+          "emoji": "🔊",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Let's read more of the king's story. Stories happen in order, so we use special words to show the order. First. Then. After that. Today's sentences are: First, he opened the box. Then, he looked inside. Say them with me. First, he opened the box. Then, he looked inside. Great! What did he find? A tiny seed! After that, he planted the seed. じゅんばんを あらわす ことばを つかうと、おはなしが わかりやすく なるよ。 Let's say the order words again. First. Then. After that. To ask about a story, say, What happened next? Now, phonics. Catch, caught. Teach, taught. Buy, bought. Think, thought. Caught and taught have aught. Bought and thought have ought. They sound the same! Here's a tip. Remember the cooking class in World 14? We said First and Next. Stories use order words, too! OK, let's read on!",
@@ -8736,7 +8759,7 @@
           "en": "Stretch your arms.",
           "ja": "うでを のばして。",
           "action": "えだの ように うでを ひろげる",
-          "emoji": "🙆"
+          "emoji": "🙌"
         },
         {
           "en": "Pick an apple.",
@@ -8788,7 +8811,8 @@
         {
           "en": "the end",
           "ja": "おしまい",
-          "emoji": "🔚"
+          "emoji": "🔚",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Today we read the end of the king's story. The seed grew and grew into a big tree. Children came and played under it. The king brought them apples from the tree. Today's sentence is: Finally, the king smiled. Say it with me. Finally, the king smiled. Great! Finally means at the end. We use it for the last part of a story. Finally は「さいごに」。おはなしの おわりに つかうよ。 He wasn't lonely anymore. The end! Let's say the last part again together. Finally, the king smiled. The end! Now, phonics. Bring, brought. Fight, fought. Catch, caught. Teach, taught. Ought or aught? Look carefully at the spelling. Here's a tip. A good story ending makes people feel something. Happy, surprised, or warm inside. OK, let's finish the story!",
@@ -9286,7 +9310,8 @@
           "en": "feeling",
           "ja": "きもち",
           "emoji": "💭",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "sad",
@@ -9301,7 +9326,8 @@
         {
           "en": "lonely",
           "ja": "さびしい",
-          "emoji": "🥺"
+          "emoji": "🥺",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Let's think about the king's feelings. To ask, say, How did he feel? Say it with me. How did he feel? Good! Felt is the past form of feel. He felt sad. He felt surprised. He felt happy. You can add a reason with because. He felt sad because he was lonely. きもちと りゆうを いえると、おはなしが もっと ふかく わかるよ。 At the start, he felt sad. At the end, he felt happy. Feelings can change in a story. Let's practice. How did she feel? She felt happy because she won the race. Now, phonics. Think, thought. Catch, caught. Buy, bought. Teach, taught. Let's say them fast. Thought, caught, bought, taught! Here's a tip. Thinking about feelings in stories helps us be kind to real people, too. OK, let's talk about feelings!",
@@ -9800,7 +9826,8 @@
           "en": "story",
           "ja": "おはなし",
           "emoji": "📖",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "dragon",
@@ -9815,7 +9842,7 @@
         {
           "en": "best friend",
           "ja": "なかよし",
-          "emoji": "🤝"
+          "emoji": "🤗"
         }
       ],
       "teacherScript": "Hello, everyone! Tonight is story time in the plaza of the ruins. Each of us will tell a short story. Use these story words. Once upon a time. First. Then. After that. Finally. Today's sentence is: Once upon a time, a little dragon lived in the tower. Say it with me. Once upon a time, a little dragon lived in the tower. Great! First, it flew to the river. Then, it met a fish. Finally, they became best friends. Your story can be about anything. An animal, a robot, or a magic tree. おはなしの なかみは じゆう。すきな ものを だしてね。 Now, phonics review. Thought. Caught. Rode. Knew. Here's a tip. When a friend tells a story, listen quietly and clap at the end. OK, who wants to go first?",
@@ -10277,7 +10304,7 @@
           "en": "Fan yourself.",
           "ja": "うちわで あおいで。",
           "action": "てで ぱたぱた あおぐ",
-          "emoji": "🪭"
+          "emoji": "🥵"
         },
         {
           "en": "Eat some watermelon.",
@@ -10315,12 +10342,14 @@
           "en": "summer",
           "ja": "なつ",
           "emoji": "☀️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "vacation",
           "ja": "やすみ",
-          "emoji": "🏖️"
+          "emoji": "🏖️",
+          "abstract": true
         },
         {
           "en": "watermelon",
@@ -10816,7 +10845,8 @@
         {
           "en": "cousin",
           "ja": "いとこ",
-          "emoji": "🧒"
+          "emoji": "🧒",
+          "abstract": true
         },
         {
           "en": "train",
@@ -11281,7 +11311,7 @@
           "en": "Shake your head.",
           "ja": "くびを よこに ふって。",
           "action": "くびを ゆっくり よこに ふる",
-          "emoji": "🙅"
+          "emoji": "↔️"
         }
       ],
       "phonics": {
@@ -11307,7 +11337,8 @@
           "en": "mistake",
           "ja": "しっぱい",
           "emoji": "😅",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "ice cream",
@@ -11322,7 +11353,8 @@
         {
           "en": "puddle",
           "ja": "みずたまり",
-          "emoji": "💧"
+          "emoji": "💧",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Good listeners react to stories. Today, let's learn two reactions. For a happy story, say, Sounds fun! Say it with me. Sounds fun! For a bad story, say, Oh no! What happened? Say it with me. Oh no! What happened? Great! たのしい はなしには Sounds fun! こまった はなしには Oh no! だよ。 Then you can ask, Are you OK now? Yes, I'm fine. Let's practice. I lost my pencil case yesterday. Oh no! What happened? I went to the zoo with my class. Sounds fun! Wonderful reactions! Now, phonics. Listen to the ed sounds. Dropped, t. Cried, d. Shouted, id. Missed, t. Here's a tip. Everyone makes mistakes. When a friend shares a funny mistake, don't laugh at them. Laugh with them. OK, let's tell our stories and react!",
@@ -12292,7 +12324,7 @@
           "en": "Nod your head.",
           "ja": "うなずいて。",
           "action": "くびを たてに ふる",
-          "emoji": "🙂"
+          "emoji": "↕️"
         },
         {
           "en": "Write the answer.",
@@ -12324,7 +12356,8 @@
           "en": "interview",
           "ja": "インタビュー",
           "emoji": "🎤",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "bike",
@@ -12334,12 +12367,14 @@
         {
           "en": "memory",
           "ja": "おもいで",
-          "emoji": "💭"
+          "emoji": "💭",
+          "abstract": true
         },
         {
           "en": "question",
           "ja": "しつもん",
-          "emoji": "❓"
+          "emoji": "❓",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Today we're reporters. Let's do a memory interview. To ask about the time, say, When did you learn to ride a bike? Say it with me. When did you learn to ride a bike? Great! Answers can be short. Last year. When I was five. Then ask, How was it? It was hard at first. And then, How was it in the end? It was great! いつ？ どうだった？ と きくと、おもいでの はなしが ひろがるよ。 Let's practice once more. When did you learn to swim? When I was six. How was it? It was fun! Now, phonics review. Asked. Worried. Nodded. Smiled. Do you remember the four ed rules? Here's a tip. In an interview, you don't need to say your real name. Just have fun and listen well. OK, let's start the interview!",
@@ -12789,13 +12824,13 @@
           "en": "Turn the key.",
           "ja": "かぎを まわして。",
           "action": "かぎを ひねる まね",
-          "emoji": "🗝️"
+          "emoji": "🔑"
         },
         {
           "en": "Lift the lid.",
           "ja": "ふたを もちあげて。",
           "action": "りょうてで ふたを あける まね",
-          "emoji": "🧰"
+          "emoji": "⬆️"
         },
         {
           "en": "Say the password.",
@@ -12807,7 +12842,7 @@
           "en": "Jump for joy.",
           "ja": "よろこんで とびはねて。",
           "action": "りょうてを あげて ジャンプ",
-          "emoji": "🥳"
+          "emoji": "🙌"
         }
       ],
       "phonics": {
@@ -12842,17 +12877,20 @@
         {
           "en": "lid",
           "ja": "ふた",
-          "emoji": "🧰"
+          "emoji": "🔊",
+          "abstract": true
         },
         {
           "en": "password",
           "ja": "あいことば",
-          "emoji": "🔐"
+          "emoji": "🔐",
+          "abstract": true
         },
         {
           "en": "quest",
           "ja": "クエスト（ぼうけんの かだい）",
-          "emoji": "⚔️"
+          "emoji": "⚔️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Do you remember the key we found at the top of the tower? Today we found a treasure box for it! But the box has a password. To open it, we must say past forms. Today's sentence is: I went, I saw, I ate, I bought. Say it with me. I went, I saw, I ate, I bought. Great! Go, went. See, saw. Eat, ate. Buy, bought. These past forms are special. ed を つけない とくべつな かたちだよ。 Remember, we don't say goed or eated. Those words are not English. Let's try more. Sing, sang. Know, knew. Write, wrote. Now, phonics review. Bought. Sang. Knew. Wrote. Let's say them fast! Here's a tip. Make past form cards and play a game with your family. OK, let's open the treasure box!",
@@ -13878,7 +13916,8 @@
         {
           "en": "Sunday",
           "ja": "にちようび",
-          "emoji": "📅"
+          "emoji": "📅",
+          "abstract": true
         },
         {
           "en": "dinosaur",
@@ -14366,12 +14405,14 @@
           "en": "tour",
           "ja": "ツアー",
           "emoji": "🗺️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "gate",
           "ja": "もん",
-          "emoji": "🚪"
+          "emoji": "🚪",
+          "abstract": true
         },
         {
           "en": "trash",
@@ -14381,7 +14422,8 @@
         {
           "en": "goodbye",
           "ja": "さようなら",
-          "emoji": "👋"
+          "emoji": "👋",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! This is our last tour of the Ruins of Memory. Let's look back at everything we did. Ask your friends, What did you do at the ruins? Where did you go first? Did you like it? Say it with me. What did you do at the ruins? Great! Remember these question starters. What did. Where did. Who did. And How was. They help you talk about the past. すぎた ことを きく しつもんを ぜんぶ つかってみよう。 Let's practice. Where did you go first? I went to the tower. Did you like it? Yes, I did! Now, phonics review. Stopped. Began. Rode. Taught. We learned ed words and special past forms! Here's a tip. Take care of the places you visit, and leave them clean for the next visitors. OK, let's start the goodbye tour!",
@@ -14817,7 +14859,7 @@
           "en": "Look! Stop! Come here! Go!",
           "ja": "みて！とまって！きて！いって！",
           "action": "ワールド1の 4つの めいれいを はやく",
-          "emoji": "⚡"
+          "emoji": "👀"
         },
         {
           "en": "Sing! Swim! Write! Fly!",
@@ -14868,7 +14910,8 @@
           "en": "presentation",
           "ja": "はっぴょう",
           "emoji": "🎤",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "stage",
@@ -14878,12 +14921,13 @@
         {
           "en": "audience",
           "ja": "かんきゃく",
-          "emoji": "👏"
+          "emoji": "👥"
         },
         {
           "en": "star map",
           "ja": "ほしの ちず",
-          "emoji": "✨"
+          "emoji": "✨",
+          "abstract": true
         }
       ],
       "teacherScript": "Congratulations, everyone! This is the last lesson of World 16. ワールド16 さいごの レッスンだよ。 First, speed challenge! Look! Stop! Come here! Go! Sing! Swim! Write! Fly! Great! Now, it's the World 16 story show in the plaza. Today's sentence is: Once upon a time, four friends found a map. Say it with me. Once upon a time, four friends found a map. Wonderful! A good story uses order words. First. Then. After that. Finally. And it uses past forms. Walked. Found. Opened. Smiled. Now, the last phonics review. Lived. Sang. Flew. Thought. Wrote. Amazing! And look, the old diary has one more page. It's a map of the stars! Where are we going next? But first, your story show. Speak loudly and smile. You can do it!",

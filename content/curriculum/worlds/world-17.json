@@ -80,7 +80,8 @@
           "en": "observatory",
           "ja": "てんもんだい",
           "emoji": "🔭",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "star",
@@ -95,7 +96,8 @@
         {
           "en": "tonight",
           "ja": "こんや",
-          "emoji": "🌙"
+          "emoji": "🌙",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Welcome to World 17, Starfall Observatory! Remember the star map from the old diary? It brought us here, to a white building on a hill. It's an observatory. People look at the stars here with a big telescope. Today, we're going to talk about plans. Today's sentence is: We're going to see the stars tonight. Say it with me. We're going to see the stars tonight. Great! We use going to for plans. これから する ことを いう ときに つかうよ。 I'm going to, you're going to, we're going to. Let's try. I'm going to eat dinner. We're going to sing a song. Good job! Now, phonics. Listen. Station. Vacation. Information. Observation. They all end with the same sound, shun. We spell it t, i, o, n. Station, vacation. Easy! OK, what are you going to do tonight? Let's talk!",
@@ -574,7 +576,8 @@
           "en": "weekend",
           "ja": "しゅうまつ",
           "emoji": "📅",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "cafeteria",
@@ -584,12 +587,14 @@
         {
           "en": "plan",
           "ja": "よてい",
-          "emoji": "📝"
+          "emoji": "📝",
+          "abstract": true
         },
         {
           "en": "clean",
           "ja": "そうじする",
-          "emoji": "🧹"
+          "emoji": "🧹",
+          "abstract": true
         }
       ],
       "teacherScript": "Good morning, everyone! We're in the observatory cafeteria. Mmm, I smell pancakes! Today, we have a day off. So let's talk about plans for the weekend. Today's sentence is: What are you going to do this weekend? Say it with me. What are you going to do this weekend? Nice! You can answer, I'm going to clean my room. I'm going to play soccer. I'm going to read a book. しゅうまつの よていを きいて、こたえよう。 After you answer, ask back. How about you? That's a good conversation skill. Let's practice. What are you going to do this weekend? I'm going to draw pictures. How about you? Great! Now, phonics. Action. Direction. Collection. Invitation. Shun, shun, shun. Remember, t, i, o, n. OK, now ask your friends about their weekend plans!",
@@ -1068,7 +1073,8 @@
           "en": "souvenir",
           "ja": "おみやげ",
           "emoji": "🎁",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "grandma",
@@ -1078,12 +1084,14 @@
         {
           "en": "keychain",
           "ja": "キーホルダー",
-          "emoji": "🔑"
+          "emoji": "🔑",
+          "abstract": true
         },
         {
           "en": "postcard",
           "ja": "ポストカード",
-          "emoji": "💌"
+          "emoji": "💌",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! We're at the observatory gift shop. Look at all the star gifts! There are star keychains, moon postcards, and planet stickers. Kiko wants to buy something for her family. Today's sentence is: I'm going to visit my grandma. Say it with me. I'm going to visit my grandma. Wonderful! You can also say who a present is for. This is for my brother. This is for my mom. だれへの おみやげか いえるよ。 And you can say your plan with it. I'm going to give her this keychain. Let's practice. I'm going to visit my grandpa. I'm going to give him this postcard. Great job! Now, phonics. Lotion. Motion. Section. Emotion. All of them end with t, i, o, n, shun. OK, who are you going to visit? Let's talk about it!",
@@ -1526,19 +1534,19 @@
           "en": "Show the poster.",
           "ja": "ポスターを みせて。",
           "action": "りょうてで かみを ひろげて みせる",
-          "emoji": "📜"
+          "emoji": "🪧"
         },
         {
           "en": "Nod your head.",
           "ja": "うなずいて。",
           "action": "くびを たてに ふる",
-          "emoji": "🙂"
+          "emoji": "↕️"
         },
         {
           "en": "Shake your head.",
           "ja": "くびを よこに ふって。",
           "action": "くびを よこに ふる",
-          "emoji": "🙅"
+          "emoji": "↔️"
         }
       ],
       "phonics": {
@@ -1562,7 +1570,8 @@
           "en": "join",
           "ja": "くわわる",
           "emoji": "🙋",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "party",
@@ -1572,12 +1581,13 @@
         {
           "en": "poster",
           "ja": "ポスター",
-          "emoji": "📜"
+          "emoji": "🪧"
         },
         {
           "en": "early",
           "ja": "はやく",
-          "emoji": "⏰"
+          "emoji": "⏰",
+          "abstract": true
         }
       ],
       "teacherScript": "Hi, everyone! There's a poster on the wall. Star Party Tonight! Riko wants to invite everyone. How do we invite people? Today's sentence is: Are you going to join us? Say it with me. Are you going to join us? Great! The answer is, Yes, I am. Or, No, I'm not. If you say no, tell them your plan. No, I'm not. I'm going to sleep early. ことわる ときは、よていも いうと やさしいね。 And if your friend says no, you can say, OK. Maybe next time! Let's practice. Are you going to join us? Yes, I am! Are you going to join us? No, I'm not. I'm going to do my homework. Maybe next time! Nice! Now, phonics. Imagination. Competition. Exploration. Solution. Long words, but the end is easy. It's t, i, o, n. OK, let's invite our friends!",
@@ -2058,12 +2068,13 @@
           "en": "schedule",
           "ja": "スケジュール",
           "emoji": "🗓️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "dinner",
           "ja": "ばんごはん",
-          "emoji": "🍛"
+          "emoji": "🍽️"
         },
         {
           "en": "jacket",
@@ -2571,7 +2582,8 @@
           "en": "weather",
           "ja": "てんき",
           "emoji": "🌦️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "rain",
@@ -2586,7 +2598,8 @@
         {
           "en": "tomorrow",
           "ja": "あした",
-          "emoji": "📅"
+          "emoji": "📅",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! We're in the weather room of the observatory. There are lots of screens and maps. Stargazers need good weather. If it rains, we can't see the stars! Today, we learn a new word for the future, will. Today's sentence is: Will it rain tomorrow? Say it with me. Will it rain tomorrow? Great! The answer is, I think it will. Or, I don't think so. We aren't sure about tomorrow, so we say I think. わからない ことを よそうする ときは will を つかうよ。 Let's practice. Will it be sunny tomorrow? I think it will. Will it snow tomorrow? I don't think so. Good job! Now, phonics. Television. Vision. Decision. Division. Listen to the end. Zhun. We spell it s, i, o, n. Not t, i, o, n. OK, will it rain tomorrow where you live? Let's guess!",
@@ -3080,7 +3093,8 @@
         {
           "en": "forecast",
           "ja": "てんきよほう",
-          "emoji": "📺"
+          "emoji": "📺",
+          "abstract": true
         },
         {
           "en": "umbrella",
@@ -3090,7 +3104,8 @@
         {
           "en": "afternoon",
           "ja": "ごご",
-          "emoji": "🕒"
+          "emoji": "🌤️",
+          "abstract": true
         }
       ],
       "teacherScript": "Good morning, everyone! Today, we're going to be weather reporters. Riko is going to stand in front of the map. Haru has the microphone. Kiko is the camera person. Today's sentence is: It will be sunny tomorrow. Say it with me. It will be sunny tomorrow. Wonderful! It will be cloudy. It will be windy. It will be cold. You can also say, It will rain. It will snow. will の あとは うごきの ことばの もとの かたちだよ。 Rain, not rains. Let's practice. Look at the map. It will be sunny in the morning. It will rain in the afternoon. And a weather reporter often says, Don't forget your umbrella! Nice! Now, phonics. Mission. Permission. Expression. Discussion. These words have double s, then i, o, n. Shun. OK, it's your turn. Tell us tomorrow's weather!",
@@ -3556,7 +3571,7 @@
           "en": "Pack your bag.",
           "ja": "かばんに つめて。",
           "action": "ものを かばんに いれる まね",
-          "emoji": "🎒"
+          "emoji": "🧳"
         },
         {
           "en": "Zip up your jacket.",
@@ -3591,7 +3606,8 @@
         {
           "en": "blanket",
           "ja": "もうふ",
-          "emoji": "🛌"
+          "emoji": "🛌",
+          "abstract": true
         },
         {
           "en": "thermometer",
@@ -3601,7 +3617,8 @@
         {
           "en": "worry",
           "ja": "しんぱいする",
-          "emoji": "😟"
+          "emoji": "😟",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! We're getting ready for the star party. Kiko is worried. She thinks it will be cold on the roof. Let's check the thermometer. Today's sentence is: It won't be cold. Don't worry. Say it with me. It won't be cold. Don't worry. Great! Won't means will not. It won't rain. It won't be windy. 「〜しないでしょう」は won't だよ。 You can answer a question, too. Will it be cold tonight? No, it won't. Will it be cloudy tonight? No, it won't. When a friend is worried, you can say, Don't worry. That's a kind thing to say. And it's good to bring a blanket, just in case. Now, phonics. Temperature. Picture. Nature. Adventure. The end sounds like chur, but we spell it t, u, r, e. OK, let's pack our bags for the party!",
@@ -4052,7 +4069,7 @@
           "en": "Give me a high five.",
           "ja": "ハイタッチ して。",
           "action": "てを あげて パチン",
-          "emoji": "🙌"
+          "emoji": "✋"
         }
       ],
       "phonics": {
@@ -4081,17 +4098,20 @@
         {
           "en": "heavy",
           "ja": "おもい",
-          "emoji": "🏋️"
+          "emoji": "🏋️",
+          "abstract": true
         },
         {
           "en": "carry",
           "ja": "はこぶ",
-          "emoji": "📦"
+          "emoji": "📦",
+          "abstract": true
         },
         {
           "en": "roof",
           "ja": "やね",
-          "emoji": "🏠"
+          "emoji": "🏠",
+          "abstract": true
         }
       ],
       "teacherScript": "Hi, everyone! We need to carry the telescope to the roof. Oh, it's heavy! Who can help? Today's sentence is: I'll help you. Say it with me. I'll help you. Great! I'll is short for I will. We use I'll when we decide something right now. その場で「〜するよ」と きめた ときは I'll だよ。 This box is heavy. I'll carry it. It's dark. I'll get a flashlight. When someone helps you, say, Thanks! Let's practice. This bag is heavy. I'll carry it. Thanks! The door is closed. I'll open the door for you. Thank you! Helping is a wonderful thing. Now, phonics. Future. Creature. Furniture. Capture. Remember, chur at the end is t, u, r, e. OK, look around you. How can you help your friends today? Let's say, I'll help you!",
@@ -4593,7 +4613,8 @@
           "en": "show",
           "ja": "ばんぐみ",
           "emoji": "📺",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "cloudy",
@@ -4603,7 +4624,7 @@
         {
           "en": "snowy",
           "ja": "ゆき",
-          "emoji": "❄️"
+          "emoji": "🌨️"
         },
         {
           "en": "windy",
@@ -5114,7 +5135,7 @@
         {
           "en": "Earth",
           "ja": "ちきゅう",
-          "emoji": "🌍"
+          "emoji": "🌏"
         },
         {
           "en": "sun",
@@ -5124,7 +5145,8 @@
         {
           "en": "planetarium",
           "ja": "プラネタリウム",
-          "emoji": "🌌"
+          "emoji": "🌌",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! We're in the planetarium. The room is dark, and the stars are on the ceiling. It's beautiful! Today, we're going to learn about the moon and the Earth. Today's sentence is: The moon goes around the Earth. Say it with me. The moon goes around the Earth. Great! And the Earth goes around the sun. It takes about one year. いつも ほんとうの ことは goes や takes の かたちで いうよ。 Let's do it with our bodies. Be the sun. Be the Earth. Now, walk around the sun. Riko is the moon. She goes around the Earth. It takes about one month. Fun! Now, phonics. I will. I'll. We will. We'll. You will. You'll. They will. They'll. The apostrophe shows the missing letters, w and i. OK, let's talk about the moon and the sun!",
@@ -5596,7 +5618,7 @@
           "en": "Count the planets.",
           "ja": "わくせいを かぞえて。",
           "action": "ゆびを おって 1から 8まで かぞえる",
-          "emoji": "🔢"
+          "emoji": "🧮"
         }
       ],
       "phonics": {
@@ -5625,12 +5647,14 @@
         {
           "en": "Mars",
           "ja": "かせい",
-          "emoji": "🔴"
+          "emoji": "🔴",
+          "abstract": true
         },
         {
           "en": "Jupiter",
           "ja": "もくせい",
-          "emoji": "🟠"
+          "emoji": "🟠",
+          "abstract": true
         },
         {
           "en": "ring",
@@ -6140,12 +6164,14 @@
         {
           "en": "float",
           "ja": "うく",
-          "emoji": "🎈"
+          "emoji": "🎈",
+          "abstract": true
         },
         {
           "en": "sleeping bag",
           "ja": "ねぶくろ",
-          "emoji": "🛌"
+          "emoji": "🛌",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Today, we're in the space station room. There's a model of a real space station. Astronauts live there for months! How do they live? Today's sentence is: Astronauts sleep in sleeping bags. Say it with me. Astronauts sleep in sleeping bags. Great! The bags are on the wall, so they don't float away. In space, everything floats. They float in the space station. They can't take a bath. They use wet towels. うちゅうでは みずも ういて しまうんだ。 Let's pretend. Float like an astronaut. Get into your sleeping bag. Good night! Now, phonics. Will not. Won't. Won't is special. We don't say willn't. Did not. Didn't. Were not. Weren't. Could not. Couldn't. The apostrophe shows the missing o. OK, what do you want to know about life in space? Let's talk!",
@@ -6648,12 +6674,14 @@
         {
           "en": "wish",
           "ja": "ねがいごと",
-          "emoji": "🙏"
+          "emoji": "🙏",
+          "abstract": true
         },
         {
           "en": "secret",
           "ja": "ひみつ",
-          "emoji": "🤫"
+          "emoji": "🤫",
+          "abstract": true
         },
         {
           "en": "sky",
@@ -7161,22 +7189,26 @@
           "en": "quiz",
           "ja": "クイズ",
           "emoji": "❓",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "answer",
           "ja": "こたえ",
-          "emoji": "💡"
+          "emoji": "💡",
+          "abstract": true
         },
         {
           "en": "team",
           "ja": "チーム",
-          "emoji": "👥"
+          "emoji": "👥",
+          "abstract": true
         },
         {
           "en": "point",
           "ja": "てんすう",
-          "emoji": "💯"
+          "emoji": "💯",
+          "abstract": true
         }
       ],
       "teacherScript": "Good evening, everyone! It's Space Quiz Night at the observatory! We have two teams. Red team and blue team. Today's sentence is: Which planet is the biggest? Say it with me. Which planet is the biggest? Great! The biggest means number one in size. いちばん おおきいは the biggest だよ。 To answer, say, I think it's Jupiter. If it's correct, the quiz master says, That's right! If not, Good try! The answer is Mars. Let's make our own quiz questions, too. Which planet is red? Which planet has rings? What goes around the Earth? Great questions! Listen carefully, and don't shout the answer. Wait for your turn. Now, phonics review. I'll. Won't. She'll. Rotation. Vision. You remember them all! OK, are you ready? Raise your hand and answer! Good luck, everyone!",
@@ -7638,7 +7670,7 @@
           "en": "Count down from five.",
           "ja": "5から カウントダウン して。",
           "action": "ゆびを 5から おって いく",
-          "emoji": "🔢"
+          "emoji": "5️⃣"
         },
         {
           "en": "Blast off!",
@@ -7650,7 +7682,7 @@
           "en": "Wave to the Earth.",
           "ja": "ちきゅうに てを ふって。",
           "action": "したを みて てを ふる",
-          "emoji": "🌍"
+          "emoji": "🌏"
         }
       ],
       "phonics": {
@@ -7675,12 +7707,14 @@
           "en": "someday",
           "ja": "いつか",
           "emoji": "🌈",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "dream",
           "ja": "ゆめ",
-          "emoji": "💭"
+          "emoji": "💭",
+          "abstract": true
         },
         {
           "en": "rocket",
@@ -8182,22 +8216,23 @@
           "en": "future",
           "ja": "みらい",
           "emoji": "🔮",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "doctor",
           "ja": "いしゃ",
-          "emoji": "🩺"
+          "emoji": "🧑‍⚕️"
         },
         {
           "en": "chef",
           "ja": "シェフ",
-          "emoji": "👨‍🍳"
+          "emoji": "👩‍🍳"
         },
         {
           "en": "pilot",
           "ja": "パイロット",
-          "emoji": "✈️"
+          "emoji": "👨‍✈️"
         }
       ],
       "teacherScript": "Hi, everyone! Today, let's use our imagination. Close your eyes. It's twenty years from now. You're a grown-up! What are you doing? Today's sentence is: What will you be in twenty years? Say it with me. What will you be in twenty years? Great! You can answer, I'll be a doctor. I'll be a chef. Not sure? Then you can say, I think I'll be a teacher. Add a reason. I like helping people. I like cooking. りゆうを ひとこと いうと、もっと つたわるね。 Let's practice. What will you be in twenty years? I think I'll be a pilot. I like airplanes. Great! Now, phonics. Sun and son. One and won. The sun is hot. He is her son. I have one cat. We won the game! Same sounds, different spellings. OK, what will you be?",
@@ -8709,7 +8744,8 @@
         {
           "en": "flying car",
           "ja": "そらとぶ くるま",
-          "emoji": "🚗"
+          "emoji": "🚗",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! We're in the Future Life room. Look! There's a robot folding laundry, and a model of a flying car. What will life be like in the future? Today's sentence is: I think robots will help us at home. Say it with me. I think robots will help us at home. Excellent! I think cars will fly in the sky. I think we will live on the moon. Your friend may say, I don't think so. That's OK. Ask, Really? Why? いけんが ちがっても だいじょうぶ。りゆうを きいてみよう。 Let's practice. I think robots will cook dinner. I don't think so. Really? Why? Robots can't taste food! Ha ha! Now, phonics. Two, to, too. I have two eyes. Let's go to the moon. I like it, too. Blue and blew. The sky is blue. The wind blew. OK, what will the future be like? Tell us your idea!",
@@ -9210,22 +9246,26 @@
           "en": "because",
           "ja": "なぜなら",
           "emoji": "💡",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "exciting",
           "ja": "わくわく する",
-          "emoji": "🤩"
+          "emoji": "🤩",
+          "abstract": true
         },
         {
           "en": "reason",
           "ja": "りゆう",
-          "emoji": "🗨️"
+          "emoji": "🗨️",
+          "abstract": true
         },
         {
           "en": "trip",
           "ja": "りょこう",
-          "emoji": "🧳"
+          "emoji": "🧳",
+          "abstract": true
         }
       ],
       "teacherScript": "Hi, everyone! Imagine you have a space rocket. You can go anywhere! Where do you want to go? And why? Today's sentence is: I want to go to Mars because it's exciting. Say it with me. I want to go to Mars because it's exciting. Great! Because tells the reason. I want to go to the moon because it's close. I want to go to Saturn because the rings are pretty. りゆうは because の あとに いうよ。 Your friend can ask, Why? Then you say, Because I like red. Let's practice. Where do you want to go? I want to go to Jupiter. Why? Because it's very big! Great job! Now, phonics. There and their. Look over there! It's their telescope. Here and hear. Come here. I can hear music. OK, where do you want to go, and why?",
@@ -9697,7 +9737,7 @@
           "en": "Jump for joy!",
           "ja": "よろこんで ジャンプ！",
           "action": "ばんざいして ジャンプ",
-          "emoji": "🎉"
+          "emoji": "🙌"
         }
       ],
       "phonics": {
@@ -9730,12 +9770,14 @@
           "en": "celebrate",
           "ja": "いわう",
           "emoji": "🎉",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "congratulations",
           "ja": "おめでとう",
-          "emoji": "🎊"
+          "emoji": "🎊",
+          "abstract": true
         },
         {
           "en": "hundred",
@@ -9745,7 +9787,7 @@
         {
           "en": "cake",
           "ja": "ケーキ",
-          "emoji": "🎂"
+          "emoji": "🍰"
         }
       ],
       "teacherScript": "Congratulations, everyone! This is Lesson 500! Five hundred lessons! You studied so hard. Let's have a star party! Today's sentence is: Let's celebrate! We will keep going! Say it with me. Let's celebrate! We will keep going! Wonderful! When your friend does something great, say, Congratulations! And when someone says it to you, say, Thank you! ここまで がんばった じぶんを ほめてね。 Do you remember Lesson 1? Look! Stop! Come here! Go! Now you can talk about the future, the past, and your dreams. You can ask questions, give reasons, and tell stories. Amazing! Now, phonics. Sea, two, their. Same sounds, different spellings. Celebration. We'll. Great! There are seven hundred more lessons. Step by step, we will keep going together. Let's eat some cake first! What will you do in the next lesson? Let's find out together! OK, let's celebrate!",
@@ -10253,7 +10295,8 @@
           "en": "constellation",
           "ja": "せいざ",
           "emoji": "✨",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "bear",
@@ -10263,12 +10306,13 @@
         {
           "en": "line",
           "ja": "せん",
-          "emoji": "📏"
+          "emoji": "➖"
         },
         {
           "en": "long ago",
           "ja": "むかし",
-          "emoji": "📜"
+          "emoji": "📜",
+          "abstract": true
         }
       ],
       "teacherScript": "Good evening, everyone! Tonight, we're going to listen to an old story about the stars. Long ago, there were no lights in the towns. The night sky was very dark, and the stars were very bright. Today's sentence is: Long ago, people saw pictures in the stars. Say it with me. Long ago, people saw pictures in the stars. Great! They connected the stars with lines. They called it the Sleepy Bear. ほしを せんで つなぐと、えに みえるんだ。 Here's our story. A little bear lived in the north. Every night, it looked up at the sky. One night, the stars said, Come up and sleep with us! The bear climbed up, and it fell asleep in the sky. Now, phonics. North. Storm. Orbit. Short. The or sound. OK, let's tell the story together!",
@@ -10764,7 +10808,8 @@
           "en": "shape",
           "ja": "かたち",
           "emoji": "🔷",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "guitar",
@@ -10774,7 +10819,8 @@
         {
           "en": "name",
           "ja": "なまえ",
-          "emoji": "🏷️"
+          "emoji": "🏷️",
+          "abstract": true
         },
         {
           "en": "dot",
@@ -11269,7 +11315,8 @@
           "en": "message",
           "ja": "メッセージ",
           "emoji": "💌",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "ocean",
@@ -11284,7 +11331,8 @@
         {
           "en": "capsule",
           "ja": "カプセル",
-          "emoji": "🛸"
+          "emoji": "💊",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! The observatory is going to send a message into space. Maybe someone far away will read it! What do we want to say about Earth? Today's sentence is: Hello! We live on Earth. We like music. Say it with me. Hello! We live on Earth. We like music. Great! Tell them about our planet. We have oceans, forests, and many animals. We like soccer. We eat rice and bread. And at the end, Please write back to us! Here's an important rule. You don't need to write your real name or address. ほんとうの なまえや じゅうしょは かかなくて いいよ。 You can sign it, From the children of Earth. Now, phonics. Roar. Board. Aboard. Keyboard. The or sound here is o, a, r. Lions roar. All aboard! OK, let's write our message to space!",
@@ -11781,7 +11829,8 @@
           "en": "promise",
           "ja": "やくそく",
           "emoji": "🤙",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "phone",
@@ -11791,12 +11840,14 @@
         {
           "en": "video call",
           "ja": "ビデオつうわ",
-          "emoji": "💻"
+          "emoji": "💻",
+          "abstract": true
         },
         {
           "en": "forget",
           "ja": "わすれる",
-          "emoji": "💭"
+          "emoji": "💭",
+          "abstract": true
         }
       ],
       "teacherScript": "Hi, everyone! Today, Birimo is going to play a boy who lives at the observatory. His name is Luka. Luka loves stars, and he wants to talk with us. Today's sentence is: I'll call you tomorrow. I promise. Say it with me. I'll call you tomorrow. I promise. Great! I'll is also for promises. I'll write to you. I'll visit you again. やくそくの ときも I'll を つかうよ。 Your friend may say, Don't forget! Then you say, I won't! On a video call, you can ask, Can you hear me? Yes, I can hear you. Remember, ask a grown-up before you make a call. And don't share your address or password online. Now, phonics. Four. Pour. Your. Fourteen. The or sound is o, u, r here. OK, let's make a promise!",
@@ -12259,7 +12310,7 @@
           "en": "Show your poster.",
           "ja": "ポスターを みせて。",
           "action": "りょうてで ポスターを ひろげる",
-          "emoji": "📜"
+          "emoji": "🪧"
         },
         {
           "en": "Answer a question.",
@@ -12298,7 +12349,8 @@
           "en": "fair",
           "ja": "フェア",
           "emoji": "🎪",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "scientist",
@@ -12308,12 +12360,14 @@
         {
           "en": "booth",
           "ja": "ブース",
-          "emoji": "🏬"
+          "emoji": "🏬",
+          "abstract": true
         },
         {
           "en": "question",
           "ja": "しつもん",
-          "emoji": "❓"
+          "emoji": "❓",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Welcome to the Future Fair! Everyone has a booth and a poster. You're going to talk about your future plans. Today's sentence is: In the future, I'm going to be a scientist. Say it with me. In the future, I'm going to be a scientist. Great! Then add more. I'm going to study the stars because they're beautiful. At the end, say, Thank you for listening. Any questions? さいごに しつもんを うけると、ほんものの はっぴょう みたいだね。 Listeners, ask one question. What are you going to study? Where are you going to work? A good speaker looks at the people and speaks slowly. Hold your poster up high so everyone can see it. And smile! Now, phonics review. Sport. Score. Board. Your. Four spellings, one sound. OK, let's start the Future Fair!",
@@ -12811,8 +12865,9 @@
         {
           "en": "bingo",
           "ja": "ビンゴ",
-          "emoji": "🎱",
-          "core": true
+          "emoji": "🔊",
+          "core": true,
+          "abstract": true
         },
         {
           "en": "curry",
@@ -12827,7 +12882,8 @@
         {
           "en": "line",
           "ja": "れつ",
-          "emoji": "➖"
+          "emoji": "➖",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Let's play Going-to Bingo! Look at your bingo card. Each box has a question. Ask your friends and mark each box. Today's sentence is: What are you going to eat tonight? Say it with me. What are you going to eat tonight? Great! The answer is, I'm going to eat curry and rice. Other questions are, What are you going to watch on TV? What are you going to do after dinner? Are you going to take a bath? カードの しつもんを どんどん きいてみよう。 When you get a line, shout, Bingo! Remember to say thank you after each answer. And your friends can say, Wow, you got a line! Now, phonics review. Vacation. Television. Picture. I'll. Tion, sion, ture, and the short form of I will. OK, ready? Let's play bingo!",
@@ -13334,12 +13390,14 @@
         {
           "en": "together",
           "ja": "いっしょに",
-          "emoji": "🤝"
+          "emoji": "🤝",
+          "abstract": true
         },
         {
           "en": "idea",
           "ja": "かんがえ",
-          "emoji": "💡"
+          "emoji": "💡",
+          "abstract": true
         },
         {
           "en": "calendar",
@@ -13838,13 +13896,14 @@
         {
           "en": "note",
           "ja": "メモ",
-          "emoji": "📝",
+          "emoji": "🗒️",
           "core": true
         },
         {
           "en": "time capsule",
           "ja": "タイムカプセル",
-          "emoji": "📦"
+          "emoji": "📦",
+          "abstract": true
         },
         {
           "en": "envelope",
@@ -13854,7 +13913,8 @@
         {
           "en": "hope",
           "ja": "ねがう",
-          "emoji": "🌟"
+          "emoji": "🌟",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Today, we're going to write a note to ourselves. Not for today, for the future! We'll put the notes in the observatory time capsule. Today's sentence is: Dear future me, I will keep studying English. Say it with me. Dear future me, I will keep studying English. Wonderful! Write three or four sentences. I will practice the piano. I hope you are happy. Are you still drawing pictures? みらいの じぶんに しつもんを しても いいよ。 And remember, you don't need to write your real name or address. You can sign it, From me. Read your note to a friend. Your friend can say, That's a nice note! Maybe you'll open the time capsule when you're grown up. Now, phonics review. Future. Adventure. Explore. Before. OK, take out your pencils, and let's write to future you!",
@@ -14359,22 +14419,26 @@
           "en": "goodbye",
           "ja": "さようなら",
           "emoji": "👋",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "miss",
           "ja": "さびしく おもう",
-          "emoji": "🥲"
+          "emoji": "🥲",
+          "abstract": true
         },
         {
           "en": "memory",
           "ja": "おもいで",
-          "emoji": "💭"
+          "emoji": "💭",
+          "abstract": true
         },
         {
           "en": "clear",
           "ja": "はれた",
-          "emoji": "🌌"
+          "emoji": "🌌",
+          "abstract": true
         }
       ],
       "teacherScript": "Good evening, everyone! This is our last night at the observatory. Let's have a goodbye stargazing party and look back at World 17. Today's sentence is: Will it be clear tonight? I think it will. Say it with me. Will it be clear tonight? I think it will. Great! Let's remember. Going to is for plans. I'm going to visit my grandma. Will is for guesses. It will rain. Will is also for offers and promises. I'll help you. I'll call you. よてい、よそう、もうしで、やくそく。ぜんぶ いえるね。 And you can say, I'll miss the observatory. That means you will feel sad because you're leaving. We had so many good times here. Thank you, observatory! Now, phonics review. Station. It'll. See. North. Four. OK, let's look at the stars one more time!",
@@ -14831,7 +14895,7 @@
           "en": "Look! Stop! Come here! Go!",
           "ja": "みて！とまって！きて！いって！",
           "action": "ワールド1の 4つの めいれいを はやく",
-          "emoji": "⚡"
+          "emoji": "👀"
         },
         {
           "en": "Blast off! Float! Make a wish!",
@@ -14885,17 +14949,20 @@
           "en": "show",
           "ja": "ショー",
           "emoji": "🎭",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "dome",
           "ja": "ドーム",
-          "emoji": "🔭"
+          "emoji": "🔭",
+          "abstract": true
         },
         {
           "en": "travel",
           "ja": "たびを する",
-          "emoji": "🧳"
+          "emoji": "🧳",
+          "abstract": true
         },
         {
           "en": "valley",

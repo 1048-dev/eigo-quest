@@ -56,7 +56,7 @@
           "en": "Stretch your arms wide.",
           "ja": "りょうてを ひろげて。",
           "action": "てを よこに おおきく ひろげる",
-          "emoji": "🙆"
+          "emoji": "🙌"
         }
       ],
       "phonics": {
@@ -87,7 +87,8 @@
         {
           "en": "echo",
           "ja": "こだま",
-          "emoji": "🗣️"
+          "emoji": "🗣️",
+          "abstract": true
         },
         {
           "en": "mountain",
@@ -97,7 +98,8 @@
         {
           "en": "plains",
           "ja": "へいげん・くさはら",
-          "emoji": "🌾"
+          "emoji": "🌾",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Welcome to Echo Valley! Look at the mountains. Now listen. Hello! Hello... hello... hello! That's an echo. Today we compare two things. Echo Valley is bigger than the plains. Say it with me. Echo Valley is bigger than the plains. Great! Big, bigger. Tall, taller. When we compare two things, we add e, r and say than. 2つを くらべる ときは ～er than だよ。 The mountains are taller than the trees. The river is longer than the road. Let's practice. An elephant is bigger than a dog. A giraffe is taller than a horse. Now you. Look at your pencil and your eraser. My pencil is longer than my eraser. Wonderful! Now, phonics. Taller. Tallest. Longer. Longest. Just add e, r or e, s, t. Tallest means number one. OK, let's shout together. Hello, Echo Valley!",
@@ -592,7 +594,8 @@
         {
           "en": "short",
           "ja": "ひくい・みじかい",
-          "emoji": "📏"
+          "emoji": "📏",
+          "abstract": true
         },
         {
           "en": "branch",
@@ -1089,7 +1092,8 @@
         {
           "en": "deep",
           "ja": "ふかい",
-          "emoji": "🌊"
+          "emoji": "🌊",
+          "abstract": true
         },
         {
           "en": "bridge",
@@ -1580,12 +1584,14 @@
           "en": "heavy",
           "ja": "おもい",
           "emoji": "🏋️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "light",
           "ja": "かるい",
-          "emoji": "🪶"
+          "emoji": "🪶",
+          "abstract": true
         },
         {
           "en": "whale",
@@ -2045,7 +2051,7 @@
           "en": "Hold up your record card.",
           "ja": "きろくカードを みせて。",
           "action": "カードを むねの まえに かかげる",
-          "emoji": "🪪"
+          "emoji": "📇"
         },
         {
           "en": "Clap for your friends.",
@@ -2077,7 +2083,8 @@
           "en": "record",
           "ja": "きろく",
           "emoji": "🏆",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "cheetah",
@@ -2092,7 +2099,8 @@
         {
           "en": "land",
           "ja": "りく",
-          "emoji": "🌍"
+          "emoji": "🌍",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Today we're making the Valley Record Book. It has amazing animal records. Here is the first card. The cheetah is the fastest land animal. Say it with me. The cheetah is the fastest land animal. Great! Land means not in the water and not in the sky. Here is the next card. The giraffe is the tallest animal in the world. And the blue whale is the biggest animal. Let's read a card together. Name: cheetah. Record: the fastest land animal. It is faster than a horse. きろくカードは the ～est で 発表しよう。 Now, phonics review. Older. Cutest. Hotter. Earliest. Old, just add e, r. Cute, just add s, t. Hot, double the t. Early, change y to i. Now it's your turn. Choose an animal and make a record card. Read it to your friends!",
@@ -2260,7 +2268,7 @@
                 "Me! The cheetah is the fastest land animal. It's faster than a horse.",
                 "My card is about the giraffe. It's the tallest animal in the world."
               ],
-              "emoji": "🪪"
+              "emoji": "📇"
             }
           },
           {
@@ -2574,12 +2582,13 @@
         {
           "en": "beautiful",
           "ja": "うつくしい",
-          "emoji": "✨"
+          "emoji": "✨",
+          "abstract": true
         },
         {
           "en": "field",
           "ja": "のはら・はたけ",
-          "emoji": "🌻"
+          "emoji": "🌾"
         },
         {
           "en": "bee",
@@ -3020,7 +3029,7 @@
           "en": "Raise your hand.",
           "ja": "てを あげて。",
           "action": "まっすぐ てを あげる",
-          "emoji": "✋"
+          "emoji": "🙋"
         },
         {
           "en": "Count with your fingers.",
@@ -3063,7 +3072,8 @@
           "en": "popular",
           "ja": "にんきの",
           "emoji": "🌟",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "zoo",
@@ -3078,7 +3088,8 @@
         {
           "en": "choose",
           "ja": "えらぶ",
-          "emoji": "☝️"
+          "emoji": "☝️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! We're at the Valley Zoo. The zoo is asking visitors a question. What is your favorite animal? Look at the results. Ten people chose pandas. Five people chose koalas. Three people chose lions. So, pandas are the most popular. Say it with me. Pandas are the most popular. Wonderful! Popular is a long word. So for number one, we say the most. The most popular. The most beautiful. The most exciting. ながい ことばの いちばんは the most だよ。 Let's practice. What is the most popular sport in your class? Maybe soccer is the most popular. What is the most popular food? Maybe curry and rice! Now, phonics. ba-NA-na. to-MA-to. po-TA-to. PINE-ap-ple. In English, banana is strong in the middle. Now, think about your class. What is the most popular game? Tell me!",
@@ -3561,12 +3572,14 @@
           "en": "better",
           "ja": "もっと いい",
           "emoji": "👍",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "orchard",
           "ja": "かじゅえん",
-          "emoji": "🌳"
+          "emoji": "🌳",
+          "abstract": true
         },
         {
           "en": "peach",
@@ -4034,7 +4047,7 @@
           "en": "Make a snowball.",
           "ja": "ゆきだまを つくって。",
           "action": "てで まるめる まね",
-          "emoji": "⛄"
+          "emoji": "❄️"
         }
       ],
       "phonics": {
@@ -4059,12 +4072,14 @@
           "en": "summer",
           "ja": "なつ",
           "emoji": "☀️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "winter",
           "ja": "ふゆ",
-          "emoji": "❄️"
+          "emoji": "❄️",
+          "abstract": true
         },
         {
           "en": "dinner",
@@ -4074,7 +4089,8 @@
         {
           "en": "season",
           "ja": "きせつ",
-          "emoji": "🍂"
+          "emoji": "🍂",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! It's dinnertime in Echo Valley. We're eating soup and talking. Here's a fun question. Which do you like better, summer or winter? Say it with me. Which do you like better, summer or winter? Good! To answer, say, I like summer better. Or, I like winter better. Then add a reason. I like summer better. I can swim in the sea. I like winter better. I can make a snowman. どっちが すきか きく ときは Which do you like better? だよ。 Let's practice. Which do you like better, cats or dogs? I like cats better. They're soft. Which do you like better, pizza or curry? I like curry better. It's spicy! Now, phonics. av-o-CA-do. AL-li-ga-tor. HEL-i-cop-ter. CAT-er-pil-lar. Four parts, one strong part. Now, ask your family tonight. Which do you like better, morning or night?",
@@ -4554,22 +4570,26 @@
           "en": "survey",
           "ja": "アンケート",
           "emoji": "📋",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "sport",
           "ja": "スポーツ",
-          "emoji": "⚽"
+          "emoji": "⚽",
+          "abstract": true
         },
         {
           "en": "first",
           "ja": "1ばんめ",
-          "emoji": "🥇"
+          "emoji": "🥇",
+          "abstract": true
         },
         {
           "en": "group",
           "ja": "グループ",
-          "emoji": "👥"
+          "emoji": "👥",
+          "abstract": true
         }
       ],
       "teacherScript": "Hi, everyone! Today we're doing a group survey. First, ask your friends. What sport do you like the best? Write the answers on your paper. Then count. Let's look at our results. Soccer, four people. Swimming, three people. Tennis, one person. So, soccer is the most popular sport in our group. Say it with me. Soccer is the most popular sport in our group. Wonderful! Now let's make a ranking. Number one is soccer. Number two is swimming. Number three is tennis. ランキングは Number one is ～. で 発表しよう。 Let's practice. What food do you like the best? I like sushi the best. What color do you like the best? I like green the best. Now, phonics review. EL-e-phant. ba-NA-na. BUT-ter-fly. AL-li-ga-tor. Clap the strong part. Great job! Now ask your family. What is the most popular food in your family?",
@@ -5077,7 +5097,8 @@
         {
           "en": "dig",
           "ja": "ほる",
-          "emoji": "⛏️"
+          "emoji": "⛏️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Today we're at the dinosaur dig in Echo Valley. Look! People found a big fossil here. Let's look at the picture. This dinosaur was very big. It was as big as a bus. Say it with me. This dinosaur was as big as a bus. Excellent! As big as means the same size. おなじくらいは as ～ as だよ。 Look at this tooth. Its tooth is as long as a banana! Was it as tall as a giraffe? Almost! Let's practice. My bag is as heavy as a big book. You are as quick as a rabbit! This rock is as round as a ball. Now, phonics. Quickly. Slowly. Quietly. Loudly. Add l, y and we can say how something happens. Walk slowly. Dig quickly. Now, look around. Find two things that are the same size. My pencil is as long as my ruler!",
@@ -5530,7 +5551,7 @@
           "en": "Get ready, set, go!",
           "ja": "よーい、どん！",
           "action": "スタートの かまえから はしりだす",
-          "emoji": "🏁"
+          "emoji": "🚦"
         },
         {
           "en": "Run in place.",
@@ -5542,7 +5563,7 @@
           "en": "Hop like a rabbit.",
           "ja": "うさぎの ように はねて。",
           "action": "りょうあしで ぴょんぴょん",
-          "emoji": "🐇"
+          "emoji": "🐰"
         },
         {
           "en": "Walk slowly like a turtle.",
@@ -5572,17 +5593,18 @@
           "en": "fast",
           "ja": "はやい",
           "emoji": "💨",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "race",
           "ja": "かけっこ",
-          "emoji": "🏁"
+          "emoji": "🏃"
         },
         {
           "en": "horse",
           "ja": "うま",
-          "emoji": "🐎"
+          "emoji": "🐴"
         },
         {
           "en": "turtle",
@@ -6085,7 +6107,8 @@
         {
           "en": "nest",
           "ja": "す",
-          "emoji": "🪺"
+          "emoji": "🐣",
+          "abstract": true
         },
         {
           "en": "window",
@@ -6229,7 +6252,7 @@
               "items": [
                 "nest"
               ],
-              "emoji": "🪺"
+              "emoji": "🐣"
             },
             "pauseMs": 2000
           },
@@ -6263,7 +6286,7 @@
                 "Oops. Sorry.",
                 "Look! There's a nest in that tree."
               ],
-              "emoji": "🪺"
+              "emoji": "🐣"
             }
           },
           {
@@ -6586,7 +6609,8 @@
           "en": "colorful",
           "ja": "カラフルな",
           "emoji": "🌈",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "feather",
@@ -6601,7 +6625,7 @@
         {
           "en": "gray",
           "ja": "はいいろ",
-          "emoji": "🌫️"
+          "emoji": "🔘"
         }
       ],
       "teacherScript": "Hi, everyone! We're still in the bird hut. Look at these two birds. This bird is gray. That bird is red, blue and yellow. That bird is more colorful than this one. Say it with me. That bird is more colorful than this one. Great! This one means this bird. We don't say bird two times. one で おなじ ことばを くりかえさないよ。 Now listen. This one is smaller, but its song is more beautiful. Let's practice. Which bird is bigger? That one is. Which feather is longer? This one is. Which bird is more colorful? That one is. Now, phonics. Carefully. Beautifully. Wonderfully. Cheerfully. Careful plus l, y. So we have two l's. Hold the binoculars carefully. Now, look at two things on your desk. Which one is more colorful?",
@@ -7107,12 +7131,14 @@
         {
           "en": "hunter",
           "ja": "かりを する どうぶつ",
-          "emoji": "🏹"
+          "emoji": "🏹",
+          "abstract": true
         },
         {
           "en": "report",
           "ja": "レポート",
-          "emoji": "📝"
+          "emoji": "📝",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, nature detectives! Today you will give a report about an animal. Here's my report. The owl flies quietly. It's one of the best hunters. Say it with me. The owl flies quietly. It's one of the best hunters. Excellent! One of the best hunters means it's in the top group. いちばん…な ものの 1つ は one of the ～est だよ。 After one of the, use two or more. Hunters, with s. Let's practice. A cheetah is one of the fastest animals. A whale is one of the biggest animals. Now listen to my whole report. The owl flies quietly. It can see well at night. It's one of the best hunters in the forest. It's my favorite bird. Now, phonics review. Quietly. Safely. Happily. Carefully. Now it's your turn. Choose an animal. Say how it moves. Then say, it's one of the... Tell me your report!",
@@ -7616,12 +7642,14 @@
         {
           "en": "lonely",
           "ja": "さびしい",
-          "emoji": "🥺"
+          "emoji": "🥺",
+          "abstract": true
         },
         {
           "en": "nobody",
           "ja": "だれも〜ない",
-          "emoji": "🚫"
+          "emoji": "🚫",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone. Listen. Hello! ...hello... Hmm. The echo is very quiet today. The echo sounds unhappy today. Say it with me. The echo sounds unhappy today. Good. Unhappy means not happy. Sounds unhappy means I hear it, and I think it's not happy. きこえる ようすは sounds ～ だよ。 When a friend has a sad face, say, what's wrong? You look sad. Let's practice. Your friend is crying. What's wrong? You look sad. Your friend is smiling. You look cheerful! The music is slow and quiet. It sounds sad. The music is fast and loud. It sounds happy! The echo is weak and quiet. It sounds unhappy. Now, phonics. Colorful. Helpful. Wonderful. Cheerful. Ful means full of something. But f, u, l has only one l. Let's be helpful friends. How can we cheer up the echo? Let's think together!",
@@ -8121,12 +8149,14 @@
           "en": "careful",
           "ja": "ちゅういぶかい",
           "emoji": "⚠️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "careless",
           "ja": "ふちゅういな",
-          "emoji": "😵"
+          "emoji": "😵",
+          "abstract": true
         },
         {
           "en": "rope",
@@ -8136,7 +8166,8 @@
         {
           "en": "both",
           "ja": "りょうほうの",
-          "emoji": "🙌"
+          "emoji": "🙌",
+          "abstract": true
         }
       ],
       "teacherScript": "Hi, everyone! Look. This is the rope bridge over the valley. It's long, and it moves a little. Be careful! Don't be careless. Say it with me. Be careful! Don't be careless. Great! Careful means you think and you stay safe. Careless means you don't think. careful は「ちゅういぶかい」、careless は「ふちゅういな」だよ。 Here are the bridge rules. Hold the rope with both hands. Don't run on the bridge. Walk slowly. Let's practice. Your friend is running near the pool. Be careful! Don't run! Your friend is carrying hot soup. Be careful! It's hot! Your friend left a bag on the stairs. Don't be careless. Someone may fall! Now, phonics. Careful. Careless. Useful. Useless. Ful means full of. Less means without. Careful, full of care. Careless, without care. Now, when do you need to be careful at home? Tell me!",
@@ -8594,13 +8625,13 @@
           "en": "Nod your head.",
           "ja": "うなずいて。",
           "action": "くびを たてに ふる",
-          "emoji": "🙆"
+          "emoji": "↕️"
         },
         {
           "en": "Shake your head.",
           "ja": "くびを よこに ふって。",
           "action": "くびを よこに ふる",
-          "emoji": "🙅"
+          "emoji": "↔️"
         },
         {
           "en": "Hold up two choices.",
@@ -8636,7 +8667,8 @@
           "en": "souvenir",
           "ja": "おみやげ",
           "emoji": "🎁",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "shop",
@@ -8646,12 +8678,14 @@
         {
           "en": "keychain",
           "ja": "キーホルダー",
-          "emoji": "🔑"
+          "emoji": "🔑",
+          "abstract": true
         },
         {
           "en": "postcard",
           "ja": "えはがき",
-          "emoji": "📮"
+          "emoji": "🖼️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! We're at the valley gift shop. Let's buy a souvenir for our friends at home. Here are two choices, a keychain and a postcard. Hmm. I think the keychain is better. I think this one is better. Say it with me. I think this one is better. Good! When you agree, say, I think so, too. おなじ いけんの ときは I think so, too. だよ。 When you have a different idea, say, really? I don't think so. Then give a reason. That one is more useful. Let's practice. I think summer is better than winter. I think so, too! I think math is the easiest subject. Hmm, I don't think so. Now, phonics. Endless. Fearless. Harmless. Spotless. Less means without. Endless, without an end. OK, I think chocolate is the best snack. Do you think so, too?",
@@ -9147,7 +9181,8 @@
           "en": "reason",
           "ja": "りゆう",
           "emoji": "💭",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "cup",
@@ -9157,7 +9192,8 @@
         {
           "en": "soft",
           "ja": "やわらかい",
-          "emoji": "☁️"
+          "emoji": "☁️",
+          "abstract": true
         },
         {
           "en": "stuffed animal",
@@ -9660,22 +9696,26 @@
           "en": "friendly",
           "ja": "ひとなつっこい・やさしい",
           "emoji": "😊",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "pet",
           "ja": "ペット",
-          "emoji": "🐾"
+          "emoji": "🐾",
+          "abstract": true
         },
         {
           "en": "quiet",
           "ja": "しずかな",
-          "emoji": "🤫"
+          "emoji": "🤫",
+          "abstract": true
         },
         {
           "en": "opinion",
           "ja": "いけん",
-          "emoji": "💬"
+          "emoji": "💬",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Today we're having a mini discussion. The question is, dogs or cats? Which do you like better? Here is my opinion. I like dogs better because they're friendly. Say it with me. I like dogs better because they're friendly. Great! They're means they are. We say they because we mean all dogs. Now listen to Riko's opinion. I like cats better because they're quiet and soft. When you hear a good reason, say, that's a good point. なるほど と おもったら That's a good point. だよ。 You don't need a pet to join the discussion. Let's practice. Which do you like better, rabbits or hamsters? I like rabbits better because they're cute. That's a good point! Now, phonics review. Colorful. Careless. Playful. Harmless. Now it's your turn. Dogs or cats? Tell me your opinion and your reason!",
@@ -10168,7 +10208,8 @@
           "en": "farther",
           "ja": "もっと とおくに",
           "emoji": "➡️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "frog",
@@ -10183,7 +10224,8 @@
         {
           "en": "superpower",
           "ja": "すごい ちから",
-          "emoji": "🦸"
+          "emoji": "🦸",
+          "abstract": true
         }
       ],
       "teacherScript": "Hi, everyone! Welcome to the Animal Superpowers Quiz! Animals in the valley have amazing powers. Look at this little frog. It's small, but it can jump very far. A frog can jump farther than you think! Say it with me. A frog can jump farther than you think! Great! Far, farther. Farther means a longer way. far の くらべる かたちは farther だよ。 Here's another one. A kangaroo can jump higher than a car! High, higher. Quiz time! Which can swim faster, a penguin or a duck? A penguin can! Let's practice. Which can run faster, a cheetah or a horse? A cheetah can. Which can climb higher, a monkey or a dog? A monkey can. Now, phonics. Unhappy. Unkind. Unfair. Unsafe. U, n at the start makes the opposite. Now, think of an animal. What is its superpower? Tell me!",
@@ -10629,7 +10671,7 @@
           "en": "Climb the stairs.",
           "ja": "かいだんを のぼって。",
           "action": "その場で ももを あげる",
-          "emoji": "🪜"
+          "emoji": "⬆️"
         },
         {
           "en": "Open the old door slowly.",
@@ -11158,12 +11200,14 @@
         {
           "en": "difference",
           "ja": "ちがい",
-          "emoji": "🔍"
+          "emoji": "🔍",
+          "abstract": true
         },
         {
           "en": "same",
           "ja": "おなじ",
-          "emoji": "🟰"
+          "emoji": "👯",
+          "abstract": true
         },
         {
           "en": "tent",
@@ -11307,7 +11351,7 @@
               "items": [
                 "same"
               ],
-              "emoji": "🟰"
+              "emoji": "👯"
             },
             "pauseMs": 2000
           },
@@ -11648,7 +11692,8 @@
           "en": "sentence",
           "ja": "ぶん",
           "emoji": "📝",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "notebook",
@@ -11658,12 +11703,14 @@
         {
           "en": "eraser",
           "ja": "けしゴム",
-          "emoji": "🧽"
+          "emoji": "🔊",
+          "abstract": true
         },
         {
           "en": "compare",
           "ja": "くらべる",
-          "emoji": "⚖️"
+          "emoji": "⚖️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, writers! Today you'll write comparison sentences. Let's look at Haru's sentences. My bag is heavier than Riko's bag. Say it with me. My bag is heavier than Riko's bag. Good! Riko's bag means the bag that belongs to Riko. ～の は 's で あらわすよ。 Here's the next one. My pencil is longer than my eraser. And one more. Riko's bag is more colorful, but my bag is bigger. Use but to show two sides. Now, it's your turn. Look at the things on your desk. Write three or four sentences. My book is bigger than my notebook. My eraser is smaller than my pencil case. My bag is heavier than my lunch box. Compare things, not people. That's kind. Now, phonics. Unfriendly. Unhealthy. Unwrap. Unbutton. Friendly, unfriendly. Wrap, unwrap. OK, writers. Read your sentences to a friend!",
@@ -12143,22 +12190,26 @@
           "en": "quiz",
           "ja": "クイズ",
           "emoji": "❓",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "buzzer",
           "ja": "ブザー",
-          "emoji": "🔔"
+          "emoji": "🔔",
+          "abstract": true
         },
         {
           "en": "correct",
           "ja": "せいかいの",
-          "emoji": "⭕"
+          "emoji": "⭕",
+          "abstract": true
         },
         {
           "en": "answer",
           "ja": "こたえ",
-          "emoji": "💬"
+          "emoji": "💬",
+          "abstract": true
         }
       ],
       "teacherScript": "Welcome to the Echo Valley Quiz Show! I'm your host, Ms. Emma. Are you ready? Here's the first question. What is the tallest animal? Say it with me. What is the tallest animal? Great! Do you know the answer? It's the giraffe! Correct! For a quiz, use what is the and e, s, t. クイズは What is the ～est ～? で だせるよ。 Next question. What is the biggest planet? It's Jupiter! Correct! What is the fastest land animal? It's the cheetah! Let's practice. Make your own quiz. What is the longest river in Japan? What is the coldest season? What is the biggest animal in the sea? Now, phonics review. Unhappy. Unlock. Unusual. Unwrap. Un makes the opposite, or it undoes something. OK, it's your turn to be the host. Ask me a quiz question!",
@@ -12643,22 +12694,26 @@
           "en": "plan",
           "ja": "さくせん・けいかく",
           "emoji": "🗺️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "voice",
           "ja": "こえ",
-          "emoji": "🗣️"
+          "emoji": "🗣️",
+          "abstract": true
         },
         {
           "en": "together",
           "ja": "いっしょに",
-          "emoji": "🤝"
+          "emoji": "🤝",
+          "abstract": true
         },
         {
           "en": "ever",
           "ja": "いままでで",
-          "emoji": "✨"
+          "emoji": "✨",
+          "abstract": true
         }
       ],
       "teacherScript": "Hi, everyone! The echo spirit is still unhappy. Let's make a plan to cheer it up. Here's my idea. Let's make the biggest echo ever! Say it with me. Let's make the biggest echo ever! Wonderful! Ever means of all time. The biggest echo ever is bigger than all the echoes before. ever は「いままでで」だよ。 How can we make a big echo? Why don't we shout together? Good idea! Our voices will be louder together. What should we shout? Let's shout kind words. Thank you! You're wonderful! Let's practice. Why don't we sing a song? Good idea! Why don't we invite the animals? Good idea! Why don't we clap, too? Good idea! Now, phonics review. Biggest. Louder. Loudly. Happily. OK, everyone. Take a deep breath. Are you ready for the biggest echo ever?",
@@ -13104,7 +13159,7 @@
           "en": "Make a heart with your hands.",
           "ja": "てで ハートを つくって。",
           "action": "りょうての ゆびで ハート",
-          "emoji": "🫶"
+          "emoji": "💗"
         },
         {
           "en": "Bow politely.",
@@ -13144,22 +13199,25 @@
           "en": "best",
           "ja": "いちばん いい",
           "emoji": "🏆",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "friend",
           "ja": "ともだち",
-          "emoji": "🤗"
+          "emoji": "🧑‍🤝‍🧑"
         },
         {
           "en": "thankful",
           "ja": "かんしゃ している",
-          "emoji": "🙏"
+          "emoji": "🙏",
+          "abstract": true
         },
         {
           "en": "promise",
           "ja": "やくそく（する）",
-          "emoji": "🤙"
+          "emoji": "🤙",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Listen. Hello! Hello! Hello! The echo is big and cheerful again! The echo spirit is happy. Let's say thank you. You're the best friend in the valley. Say it with me. You're the best friend in the valley. Beautiful! The best means number one. Good, better, best. いちばんの ともだちは the best friend だよ。 To say thank you for something, say thank you for, and add i, n, g to the action. Thank you for playing with us. Thank you for helping me. Let's practice. Thank you for listening. You're the best listener! Thank you for the present. You're the best! Now, phonics review. Thankful. Wonderful. Unhappy. Kindly. The echo isn't unhappy now. It's thankful. OK, who is the best friend in your life? Think about it. Then say thank you to that person today!",
@@ -13422,7 +13480,7 @@
                 "Make a heart with your hands.",
                 "Bow politely."
               ],
-              "emoji": "🫶"
+              "emoji": "👫"
             },
             "pauseMs": 4000
           },
@@ -13659,22 +13717,25 @@
           "en": "guidebook",
           "ja": "ガイドブック",
           "emoji": "📖",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "place",
           "ja": "ばしょ",
-          "emoji": "📍"
+          "emoji": "📍",
+          "abstract": true
         },
         {
           "en": "visitor",
           "ja": "おとずれる ひと",
-          "emoji": "🧳"
+          "emoji": "🧳",
+          "abstract": true
         },
         {
           "en": "view",
           "ja": "けしき",
-          "emoji": "🌄"
+          "emoji": "🏞️"
         }
       ],
       "teacherScript": "Hi, everyone! Today we're making a guidebook for Echo Valley. More visitors will come, and the echo will never be lonely again! Let's write about our favorite places. Here's my page. This is the most beautiful place in the valley. Say it with me. This is the most beautiful place in the valley. Great! Then tell visitors what they can do. You can see colorful birds here. Add a tip. It's quieter in the morning, so come early! ガイドブックは the most ～ place と You can ～ here. で かこう。 Let's practice. This is the best place for a picnic. You can see the old volcano from here. This is the most peaceful place in the valley. Now, phonics review. Prettiest. Peaceful. vol-CA-no. CAM-er-a. Now, think of your favorite place in your town. You don't need to write the real name. What can people do there?",
@@ -14166,7 +14227,8 @@
         {
           "en": "path",
           "ja": "こみち",
-          "emoji": "🛤️"
+          "emoji": "🛤️",
+          "abstract": true
         },
         {
           "en": "backpack",
@@ -14612,7 +14674,7 @@
           "en": "Look! Stop! Come here! Go!",
           "ja": "みて！とまって！きて！いって！",
           "action": "ワールド1の 4つの めいれいを はやく",
-          "emoji": "⚡"
+          "emoji": "👀"
         },
         {
           "en": "Stand taller! Shout louder!",
@@ -14664,18 +14726,20 @@
         {
           "en": "stage",
           "ja": "ステージ",
-          "emoji": "🎤",
+          "emoji": "🎭",
           "core": true
         },
         {
           "en": "show",
           "ja": "ショー",
-          "emoji": "🎪"
+          "emoji": "🎪",
+          "abstract": true
         },
         {
           "en": "wonderful",
           "ja": "すてきな",
-          "emoji": "🌟"
+          "emoji": "🌟",
+          "abstract": true
         },
         {
           "en": "audience",
