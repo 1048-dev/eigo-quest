@@ -22,3 +22,33 @@
 - 気づいた こと: マップを 何十回も 読みなおすと ヘッドレスの Chromium が とじる ことが あった（SVG の フィルターが 多い ため と 思われる）。スクリプトは マップの 状態ごとに ブラウザを 立ちあげなおす ように した。
 - 秘密の ファイルは つかって いない（ローカルだけ）。Gemini の 呼び出しは まだ 0 回。
 - tsc・vitest（104 ファイル・2,929 件）・next build: 合格。
+
+## run18 P2・P3: 小物の 絵を つくった ＋ レリーフの 文字は アプリで 重ねる — 2026-12-03
+
+### P2 小物の 絵（23 まい・Gemini 26 回 / 上限 80 回）
+
+- `scripts/art-generate.ts` に `--run 18` を 足した（作業は `.run18-art/`・上限 80 回・モデルは run17 と 同じ **gemini-3-pro-image**・
+  共通の 文は run17 の `style` ＋ 新しい `prop-base`（白い 背景・1 つだけ・文字/ルーン なし））。プロンプトは `docs/run18/prompts.md`。
+- 新しい `scripts/art-props.py`（run17 の venv）: rembg（isnet-general-use）で 切りぬき → 余白を 切る → WebP → `public/art/props/`（23 ファイル・約 1.0 MB）・
+  一覧 `src/lib/art/propsManifest.ts`（大きさ つき）・コンタクトシート `docs/run18/sheets/props-raw.jpg` / `props-final.jpg`。
+- つくった もの: レリーフの かべ 2（文字なし）・クリスタル 4（青・紫・緑・金）・シダ 2・木 11（ジャングル・オーク・針葉樹・ヤシ・桜・サボテン・サンゴ・
+  きのこ・浮き岩・街灯・遺跡の 柱 → ワールドの 種類ごとに つかいわける）・宝箱・ボスの 門・召喚の 魔法陣（石の 台・ルーン なし）・パレードの 石の 舞台。
+- 1 まいずつ 見て、3 まい つくりなおした（`docs/run18/rejects.md`）:
+  - `relief-wall-b` … 墓石に 見えた → 横長の 神殿の かべの かけらに
+  - `boss-gate` … rembg が 光る 入り口を けして 空っぽの 門に なった（下が あいて いて 穴うめも きかない）→ 光る 宝石の ついた 石の とびらに
+  - `tree-lantern` … rembg で 下の しげみが すけた → 植木ばちに
+  - （切りぬきの あとで 色の ある ピクセルを もどす 方法も ためしたが、なおらなかったので やめて プロンプトを かえた）
+- どの 絵にも 文字・数字・ルーンは ない（ボスの 門の かざりは 四角・三角・丸だけ）。
+- `src/lib/art/renderedArt.ts` に `propArt(key)`（ない 小物は undefined → SVG に もどる）を 足した。
+
+### P3 レリーフの 文字（計画と しくみ: `docs/run18/letters-overlay.md`）
+
+- かべの 絵は 文字なしの へこんだ 面。面の 位置を `src/lib/art/reliefPanels.ts`（`RELIEF_PANELS`）に 書き、`layoutCarvedGlyphs` で 文字を ならべる。
+- `src/components/scene/CarvedLetters.tsx`: `CarvedLetters`（光・影・みぞの 3 まいの `<text>` で 彫った 見え方。SVG フィルターは つかわない＝軽い）と
+  `ReliefWallArt`（絵 ＋ 文字。原点は 今の `RuinRelief` と 同じ。絵が ない ときは `RuinRelief`）。書体は 読みやすい 太い サンセリフ。
+- たしかめ: `scripts/run18-relief-preview.ts` → `docs/run18/sheets/relief-letters.jpg`。大きい 版は くっきり 彫って 見える。
+  マップの 大きさ（はば 96）だと `research`・`however` が 小さい ので、ステップ 4 では はば 110 前後に する（計画に 書いた）。
+- テスト `tests/run18-props.test.tsx`（5 件）: 小物の ファイルが ぜんぶ ある・40 ワールド ぜんぶの 文字が 2 しゅるいの かべの 面から はみださず 6 以上の 大きさ・
+  フィルターなし・つづりが そのまま 出る。
+- マップへの くみこみ（古い SVG の いれかえ）は まだ（ステップ 4）。
+- tsc・vitest（105 ファイル・2,934 件）・next build: 合格。生の 絵（`.run18-art/`）は git に 入れて いない。キーは 表示・保存して いない。

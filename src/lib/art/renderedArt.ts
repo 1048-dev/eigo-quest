@@ -5,6 +5,7 @@
  * 一覧に ない 絵は undefined を かえす → よびだす がわは 今までの SVG イラストを つかう（存在しない ファイルを 読みに 行かない）。
  */
 import { ART_BACKGROUNDS, ART_CHARACTERS, ART_MONSTERS, ART_PORTRAITS, ART_WORLDS } from "./artManifest";
+import { ART_PROPS } from "./propsManifest";
 
 const BASE = "/art";
 
@@ -50,4 +51,10 @@ export function backgroundSrc(name: string, small = false): string | undefined {
 export function worldSrc(world: number, small = false): string | undefined {
   const key = `world-${String(world).padStart(2, "0")}`;
   return ART_WORLDS.has(key) ? `${BASE}/worlds/${key}${small ? "-sm" : ""}.webp` : undefined;
+}
+
+/** run18: 小物（public/art/props/・透明・下が 地面）。scripts/art-props.py が つくる。ない ときは undefined → SVG の 小物 */
+export function propArt(key: string): { src: string; w: number; h: number } | undefined {
+  const size = ART_PROPS[key];
+  return size ? { src: `${BASE}/props/${key}.webp`, ...size } : undefined;
 }

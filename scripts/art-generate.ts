@@ -17,6 +17,8 @@
  *   --redo <キー>          理由なしで つくりなおし（--reject と 同じ。理由は「redo」）
  *   --force                1 つの キーで 3 回 つくった あとも つくる
  *   --secrets <file>       ひみつの ファイル（GEMINI_API_KEY）。既定は 環境変数 EQ_SECRETS_FILE か デスクトップの eigo-quest-secrets.txt
+ *   --run 18               run18 の 小物（props）: プロンプトは docs/run18/prompts.md の [props]（共通の 文は run17 の [shared]）、
+ *                          作業は .run18-art/、上限 80 回、モデルは run17 と 同じ（.run17-art/state.json の model）
  *
  * まもる こと:
  *   - API の 画像の 呼び出しは この run 全体で 450 回 まで（.run17-art/state.json に 数える。429 の やりなおしは 数えない）。
@@ -31,16 +33,20 @@ import { MONSTERS } from "@/lib/game/monsters";
 import { WORLD_NAMES, WORLD_NAMES_EN, WORLD_COUNT } from "@/lib/game/worlds";
 
 const ROOT = process.cwd();
-const WORK = path.join(ROOT, ".run17-art");
+/** run18: 小物（props）の モード */
+const RUN18 = process.argv.slice(2).join(" ").includes("--run 18");
+const RUN_DIR = RUN18 ? "run18" : "run17";
+const WORK = path.join(ROOT, `.${RUN_DIR}-art`);
 const RAW = path.join(WORK, "raw");
 const REJECTS = path.join(WORK, "rejects");
 const STATE_FILE = path.join(WORK, "state.json");
 const PROMPTS_FILE = path.join(ROOT, "docs", "run17", "prompts.md");
-const REJECT_LOG = path.join(ROOT, "docs", "run17", "rejects.md");
-const OWNER_TODO = path.join(ROOT, "docs", "run17", "OWNER-TODO.md");
+const PROPS_PROMPTS_FILE = path.join(ROOT, "docs", "run18", "prompts.md");
+const REJECT_LOG = path.join(ROOT, "docs", RUN_DIR, "rejects.md");
+const OWNER_TODO = path.join(ROOT, "docs", RUN_DIR, "OWNER-TODO.md");
 const API = "https://generativelanguage.googleapis.com/v1beta";
-/** この run 全体の 画像の 呼び出しの 上限 */
-const CALL_CAP = 450;
+/** この run 全体の 画像の 呼び出しの 上限（run18 は 80 回） */
+const CALL_CAP = RUN18 ? 80 : 450;
 /** 1 つの キーで つくる 回数の 上限（品質の やりなおしは 3 回 まで） */
 const MAX_TRIES = 3;
 /** 基本形の 候補の 数 */
@@ -123,8 +129,8 @@ function parsePrompts(md: string): Prompts {
   return out;
 }
 
-type Group = "characters" | "backgrounds" | "worlds" | "monsters";
-const GROUPS: Group[] = ["characters", "backgrounds", "worlds", "monsters"];
+type Group = "characters" | "backgrounds" | "worlds" | "monsters" | "props";
+const GROUPS: Group[] = RUN18 ? ["props"] : ["characters", "backgrounds", "worlds", "monsters"];
 
 interface Job {
   /** ファイル名にも なる キー（例 haru-idle.c1・haru-wave・bg-map・world-01・mon-001） */
@@ -149,6 +155,17 @@ function buildJobs(p: Prompts): Job[] {
   const style = need("shared", "style");
   const cutout = need("shared", "cutout");
   const jobs: Job[] = [];
+
+  // run18: 小物。本文の 先頭に [3:4] の ように 縦横比を 書ける（既定 1:1）
+  if (RUN18) {
+    const propBase = need("props-shared", "prop-base");
+    for (const [key, raw] of Object.entries(p.props ?? {})) {
+      const m = raw.match(/^\[(1:1|3:4|4:3|16:9)\]\s*(.+)$/);
+      const aspectRatio = (m?.[1] ?? "1:1") as Job["aspectRatio"];
+      jobs.push({ key, group: "props", prompt: `${style} ${propBase} Object: ${m?.[2] ?? raw}`, aspectRatio, big: false });
+    }
+    return jobs;
+  }
 
   // 人物: 人物ごとに さいしょの ポーズが 基本形（候補 3 まい）。のこりは 基本形を 参考画像に
   const poses = Object.entries(p.poses ?? {});
@@ -365,7 +382,7 @@ async function generate(model: string, kind: "gemini" | "imagen", job: Job, ref:
 // ───────────────────────── オーナーへの メモ ─────────────────────────
 
 function writeOwnerTodo(reason: string, state: State) {
-  const body = `# オーナーが する こと（run17 の 絵）
+  const body = `# オーナーが する こと（${RUN_DIR} の 絵）
 
 ${new Date().toISOString().slice(0, 16).replace("T", " ")} に Gemini API が とまりました（${state.calls} / ${CALL_CAP} 回 つかった ところ）。
 
@@ -381,7 +398,7 @@ ${new Date().toISOString().slice(0, 16).replace("T", " ")} に Gemini API が �
 // ───────────────────────── 記録 ─────────────────────────
 
 function logReject(key: string, reason: string, n: number) {
-  if (!existsSync(REJECT_LOG)) writeFileSync(REJECT_LOG, "# run17 不合格の 記録\n\n| 日時 | キー | 何回目 | 理由 |\n| --- | --- | --- | --- |\n");
+  if (!existsSync(REJECT_LOG)) writeFileSync(REJECT_LOG, `# ${RUN_DIR} 不合格の 記録\n\n| 日時 | キー | 何回目 | 理由 |\n| --- | --- | --- | --- |\n`);
   appendFileSync(REJECT_LOG, `| ${new Date().toISOString().slice(0, 16).replace("T", " ")} | ${key} | ${n} | ${reason.replace(/\|/g, "/")} |\n`);
 }
 
@@ -393,6 +410,7 @@ async function main(): Promise<number> {
     return 0;
   }
   const prompts = parsePrompts(readFileSync(PROMPTS_FILE, "utf8"));
+  if (RUN18) Object.assign(prompts, parsePrompts(readFileSync(PROPS_PROMPTS_FILE, "utf8")));
   const jobs = buildJobs(prompts);
   const state = loadState();
   const byKey = new Map(jobs.map((j) => [j.key, j]));
@@ -464,8 +482,12 @@ async function main(): Promise<number> {
   if (!process.env.GEMINI_API_KEY) { console.error(`GEMINI_API_KEY が ありません${secretsFile ? "（ひみつの ファイルに ない）" : "（ひみつの ファイルが 見つかりません）"}`); return 2; }
 
   // モデル
-  let model = arg("model") ?? state.model;
-  let kind = state.modelKind;
+  // run18 は run17 と 同じ モデル（同じ 絵の 感じに する）
+  const run17Model = RUN18 && existsSync(path.join(ROOT, ".run17-art", "state.json"))
+    ? (JSON.parse(readFileSync(path.join(ROOT, ".run17-art", "state.json"), "utf8")) as State).model
+    : undefined;
+  let model = arg("model") ?? state.model ?? run17Model;
+  let kind = state.modelKind ?? (model ? (/^imagen/.test(model) ? "imagen" : "gemini") : undefined);
   if (has("models") || !model) {
     const models = await listModels();
     const usable = models.filter((m) => isGeminiImage(m) || isImagen(m));
