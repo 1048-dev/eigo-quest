@@ -141,7 +141,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI に くもの上の れっしゃを しょうかいしよう。AI が「どんな れっしゃ？」「どこへ いくの？」と きくから、This train runs above the clouds! の ように こたえよう",
+          "goalJa": "キコに くもの上の れっしゃを しょうかいしよう。キコが「どんな れっしゃ？」「どこへ いくの？」と きくから、This train runs above the clouds! の ように こたえよう",
           "starterEn": "Wow, what a strange train! Where does it run? And where is it going?",
           "targetExpressions": [
             "This train runs above the clouds!",
@@ -653,7 +653,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の えきいんさんから きっぷを かおう。A ticket to ～, please. / How much is it? を つかって、AI の しつもん（なんまい？ いつ？）にも こたえよう",
+          "goalJa": "ビリモが えきいんさんの やくを するよ。えきいんさんから きっぷを かおう。A ticket to ～, please. / How much is it? を つかって、ビリモの しつもん（なんまい？ いつ？）にも こたえよう",
           "starterEn": "Good morning! Welcome to Cloud Junction. Where are you going today?",
           "targetExpressions": [
             "A ticket to Star Station, please.",
@@ -1161,7 +1161,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の えきいんさんに きっぷの しゅるいを きかれるよ。One way or round trip? に こたえて、なまえは いわずに なんまい いるかも つたえよう",
+          "goalJa": "ハルが えきいんさんの やくを するよ。えきいんさんに きっぷの しゅるいを きかれるよ。One way or round trip? に こたえて、なまえは いわずに なんまい いるかも つたえよう",
           "starterEn": "Hello! Next, please! Where are you going today? One way or round trip?",
           "targetExpressions": [
             "One way or round trip?",
@@ -1671,7 +1671,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の えきいんさんに ホームを たずねよう。Which platform does the train leave from? / Is this the right platform for ～? を つかって、きいた ことを くりかえして たしかめよう",
+          "goalJa": "リコが えきいんさんの やくを するよ。えきいんさんに ホームを たずねよう。Which platform does the train leave from? / Is this the right platform for ～? を つかって、きいた ことを くりかえして たしかめよう",
           "starterEn": "Hi there! You look a little lost. Which train are you taking?",
           "targetExpressions": [
             "Which platform does the train leave from?",
@@ -2189,7 +2189,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "こんどは あなたが あんないがかり。AI の りょこうしゃに The next train leaves at ～ from platform ～. の ように こたえて、AI の しつもんにも こたえよう",
+          "goalJa": "キコが りょこうしゃの やくを するよ。こんどは あなたが あんないがかり。りょこうしゃに The next train leaves at ～ from platform ～. の ように こたえて、キコの しつもんにも こたえよう",
           "starterEn": "Excuse me! I'm in a hurry. When does the next train to Star Station leave?",
           "targetExpressions": [
             "The next train leaves at 10:15 from platform 3.",
@@ -2693,7 +2693,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と「みた ことが ある？」の はなしを しよう。Have you ever seen ～? と きいたり、Yes, I have. / No, I haven't. で こたえたり しよう。AI は「いつ みたの？」とも きくよ",
+          "goalJa": "ビリモと「みた ことが ある？」の はなしを しよう。Have you ever seen ～? と きいたり、Yes, I have. / No, I haven't. で こたえたり しよう。ビリモは「いつ みたの？」とも きくよ",
           "starterEn": "Hi! I love trains. Have you ever seen a rainbow? I saw one last week!",
           "targetExpressions": [
             "Have you ever seen a rainbow train?",
@@ -3196,7 +3196,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI に いった ことの ある ばしょを はなそう。I've been to ～. と いって、AI の When did you go? / How was it? に こたえよう。じぶんからも 1つ しつもんしよう",
+          "goalJa": "ハルが Whenの やくを するよ。ハルに いった ことの ある ばしょを はなそう。I've been to ～. と いって、When did you go? / How was it? に こたえよう。じぶんからも 1つ しつもんしよう",
           "starterEn": "Hello! I love traveling. Have you ever been to the mountains or the sea?",
           "targetExpressions": [
             "I've been to Hokkaido.",
@@ -3699,7 +3699,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の うりこさんと はなそう。しらない たべものが でて くるよ。What's this? と きいて、I've never eaten it. Is it good? と いおう。さいごに 1つ えらんで かおう",
+          "goalJa": "キコが うりこさんの やくを するよ。うりこさんと はなそう。しらない たべものが でて くるよ。What's this? と きいて、I've never eaten it. Is it good? と いおう。さいごに 1つ えらんで かおう",
           "starterEn": "Snacks! Drinks! Would you like something? Have you ever tried a cloud bun?",
           "targetExpressions": [
             "I've never eaten it. Is it good?",
@@ -4202,7 +4202,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と けいけんの かいすうを はなそう。How many times have you ～? と きいたり、once / twice / ～ times で こたえたり しよう",
+          "goalJa": "キコと けいけんの かいすうを はなそう。How many times have you ～? と きいたり、once / twice / ～ times で こたえたり しよう",
           "starterEn": "I've been to the sea many times! How many times have you been to the sea?",
           "targetExpressions": [
             "I've been there twice.",
@@ -4718,7 +4718,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と けいけん ビンゴを しよう。Have you ever ～? で 5つ きいて、AI の こたえに When? / How was it? と もう 1つ きこう。AI からの しつもんにも こたえてね",
+          "goalJa": "ビリモと けいけん ビンゴを しよう。Have you ever ～? で 5つ きいて、ビリモの こたえに When? / How was it? と もう 1つ きこう。ビリモからの しつもんにも こたえてね",
           "starterEn": "Let's play Experience Bingo! You ask first. What's your first question?",
           "targetExpressions": [
             "Have you ever ridden a horse?",
@@ -5223,7 +5223,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の えきいんさんに たすけを もとめよう。Excuse me. I'm lost. Could you help me? と いって、どこへ いきたいか つたえよう。じぶんの なまえや すんで いる ところは いわなくて OK",
+          "goalJa": "ハルが えきいんさんの やくを するよ。えきいんさんに たすけを もとめよう。Excuse me. I'm lost. Could you help me? と いって、どこへ いきたいか つたえよう。じぶんの なまえや すんで いる ところは いわなくて OK",
           "starterEn": "Hello! I'm the station staff. You look worried. Are you OK?",
           "targetExpressions": [
             "Excuse me. I'm lost. Could you help me?",
@@ -5729,7 +5729,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI に のりおくれた ことを つたえよう。I missed the train! When's the next one? と きいて、AI の こたえを きいたら なんぷん まつか くりかえそう",
+          "goalJa": "リコに のりおくれた ことを つたえよう。I missed the train! When's the next one? と きいて、リコの こたえを きいたら なんぷん まつか くりかえそう",
           "starterEn": "Oh, you're out of breath! What happened? Did you miss your train?",
           "targetExpressions": [
             "I missed the train! When's the next one?",
@@ -6233,7 +6233,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の わすれもの センターの かかりの ひとに はなそう。I left my ～ on the train. と いって、Which train were you on? / Which car? に こたえよう",
+          "goalJa": "キコが わすれもの センターの かかりの ひとの やくを するよ。わすれもの センターの かかりの ひとに はなそう。I left my ～ on the train. と いって、Which train were you on? / Which car? に こたえよう",
           "starterEn": "Hello, this is the lost and found. Did you lose something?",
           "targetExpressions": [
             "I left my bag on the train.",
@@ -6744,7 +6744,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI に なくした ものの とくちょうを つたえよう。AI が What does it look like? / What's inside? と きくから、おおきさ・いろ・とくちょうの じゅんで こたえよう",
+          "goalJa": "リコに なくした ものの とくちょうを つたえよう。リコが What does it look like? / What's inside? と きくから、おおきさ・いろ・とくちょうの じゅんで こたえよう",
           "starterEn": "We found some lost bags today. What does your bag look like?",
           "targetExpressions": [
             "It's a small blue bag with a star on it.",
@@ -7259,7 +7259,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI が こまって いる りょこうしゃに なるよ。Are you OK? と こえを かけて、なにに こまって いるか きいて、Don't worry. I'll help you. Let's ask the station staff together. と いおう",
+          "goalJa": "ハルが こまって いる りょこうしゃに なるよ。Are you OK? と こえを かけて、なにに こまって いるか きいて、Don't worry. I'll help you. Let's ask the station staff together. と いおう",
           "starterEn": "Oh dear, oh dear... I can't find my train. What should I do?",
           "targetExpressions": [
             "Don't worry. I'll help you.",
@@ -7765,7 +7765,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と いっしょに まどの そとを みて いる つもりで はなそう。What a ～! と かんどうを いって、I can see ～. で みえる ものを 2つ いじょう つたえよう",
+          "goalJa": "リコと いっしょに まどの そとを みて いる つもりで はなそう。What a ～! と かんどうを いって、I can see ～. で みえる ものを 2つ いじょう つたえよう",
           "starterEn": "Look out the window! What can you see? I think the view is amazing!",
           "targetExpressions": [
             "What a view! I can see the mountains.",
@@ -8269,7 +8269,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI に まどの そとの けしきを せつめいしよう。There's ～. と いって、on the left / next to / under などで ばしょも つたえよう。AI の「ほかには？」にも こたえてね",
+          "goalJa": "キコに まどの そとの けしきを せつめいしよう。There's ～. と いって、on the left / next to / under などで ばしょも つたえよう。キコの「ほかには？」にも こたえてね",
           "starterEn": "I'm sitting on the other side, so I can't see your window. What's out there?",
           "targetExpressions": [
             "Look out the window! There's a castle.",
@@ -8776,7 +8776,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と こんだ れっしゃの ロールプレイを しよう。Excuse me. Is this seat taken? と ていねいに きいて、AI の こたえに Thank you. と こたえよう",
+          "goalJa": "ビリモと こんだ れっしゃの ロールプレイを しよう。Excuse me. Is this seat taken? と ていねいに きいて、ビリモの こたえに Thank you. と こたえよう",
           "starterEn": "Hello! This train is really crowded today, isn't it?",
           "targetExpressions": [
             "Excuse me. Is this seat taken?",
@@ -9286,7 +9286,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ウェイターに ランチを ちゅうもんしよう。I'll have ～, please. と いって、Would you like something to drink? にも こたえよう",
+          "goalJa": "ハルが ウェイターの やくを するよ。ウェイターに ランチを ちゅうもんしよう。I'll have ～, please. と いって、Would you like something to drink? にも こたえよう",
           "starterEn": "Good afternoon! Welcome to the dining car. Here's the menu. What would you like?",
           "targetExpressions": [
             "I'll have the sandwich set, please.",
@@ -9797,7 +9797,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の じょうきゃくと おしゃべりしよう。Where are you going? と きいて、こたえに Have you ever ～? か Why ～? で もう 1つ きこう。さいごは That sounds fun! で おわろう。なまえや すんで いる ところは いわなくて OK",
+          "goalJa": "リコが じょうきゃくの やくを するよ。じょうきゃくと おしゃべりしよう。Where are you going? と きいて、こたえに Have you ever ～? か Why ～? で もう 1つ きこう。さいごは That sounds fun! で おわろう。なまえや すんで いる ところは いわなくて OK",
           "starterEn": "Hello! Nice day, isn't it? Is this your first time on the Cloudtop Railway?",
           "targetExpressions": [
             "Where are you going?",
@@ -10304,7 +10304,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と たびの けいかくを たてよう。How long does it take? と きいて、It takes ～. で こたえよう。AI が「なんじに つく？」と きいたら We'll arrive at ～. で こたえてね",
+          "goalJa": "キコと たびの けいかくを たてよう。How long does it take? と きいて、It takes ～. で こたえよう。キコが「なんじに つく？」と きいたら We'll arrive at ～. で こたえてね",
           "starterEn": "Let's plan a trip together! Where do you want to go? How long does it take from your town?",
           "targetExpressions": [
             "How long does it take?",
@@ -10808,7 +10808,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と しんだい れっしゃの はなしを しよう。We're taking the overnight train. と いって、AI の「どの ベッド？」「なんじに ねる？」に こたえよう",
+          "goalJa": "ビリモと しんだい れっしゃの はなしを しよう。We're taking the overnight train. と いって、ビリモの「どの ベッド？」「なんじに ねる？」に こたえよう",
           "starterEn": "Wow, an overnight train! I've never been on one. What's it like inside?",
           "targetExpressions": [
             "We're taking the overnight train.",
@@ -11314,7 +11314,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI に のりかえの みちじゅんを おしえよう。AI が「はくぶつかんへ いきたい」と いうから、Take ～. / Change trains at ～. / Get off at ～. の じゅんで せつめいしよう",
+          "goalJa": "ハルに のりかえの みちじゅんを おしえよう。ハルが「はくぶつかんへ いきたい」と いうから、Take ～. / Change trains at ～. / Get off at ～. の じゅんで せつめいしよう",
           "starterEn": "Excuse me. I want to go to the Crystal Museum. How do I get there by subway?",
           "targetExpressions": [
             "Take the underground line to the museum.",
@@ -11823,7 +11823,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と かんこうの けいかくを たてよう。AI が いきたい ばしょを 5つ いうから、It's impossible to ～. と いって、Let's choose ～. / I want to ～ the most. で えらんで りゆうも いおう",
+          "goalJa": "リコと かんこうの けいかくを たてよう。リコが いきたい ばしょを 5つ いうから、It's impossible to ～. と いって、Let's choose ～. / I want to ～ the most. で えらんで りゆうも いおう",
           "starterEn": "I have one free day in Crystal City. I want to see everything! What do you think?",
           "targetExpressions": [
             "It's impossible to see everything in one day.",
@@ -12335,7 +12335,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI に たびの けいかくを はっぴょうしよう。First, ～. Then, ～. Finally, ～. の じゅんで はなして、It takes ～. で じかんも いおう。AI の しつもんにも こたえてね",
+          "goalJa": "キコに たびの けいかくを はっぴょうしよう。First, ～. Then, ～. Finally, ～. の じゅんで はなして、It takes ～. で じかんも いおう。キコの しつもんにも こたえてね",
           "starterEn": "I'm ready to listen to your travel plan! Where will you go first?",
           "targetExpressions": [
             "First, we'll take the train. It takes twenty minutes.",
@@ -12854,7 +12854,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI に たびの ブログの ないようを はなそう。Day 1: I've arrived at ～! / Today, I visited ～. / I've never seen ～! を つかおう。なまえや がっこう、すんで いる ところは いわないでね",
+          "goalJa": "ビリモに たびの ブログの ないようを はなそう。Day 1: I've arrived at ～! / Today, I visited ～. / I've never seen ～! を つかおう。なまえや がっこう、すんで いる ところは いわないでね",
           "starterEn": "I love reading travel blogs! What will you write about today?",
           "targetExpressions": [
             "Day 1: I've arrived at Star Station!",
@@ -13370,7 +13370,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の おみせの ひとと はなそう。だれに かうか つたえて、AI の How about ～? に こたえたり、I'll buy this for ～. で きめたり しよう。さいごに Could you wrap it, please? と たのもう",
+          "goalJa": "ハルが おみせの ひとの やくを するよ。おみせの ひとと はなそう。だれに かうか つたえて、How about ～? に こたえたり、I'll buy this for ～. で きめたり しよう。さいごに Could you wrap it, please? と たのもう",
           "starterEn": "Welcome to the souvenir shop! Who are you shopping for today?",
           "targetExpressions": [
             "I'll buy this for my sister.",
@@ -13892,7 +13892,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の がいこくの りょこうしゃと はなそう。Have you ever been abroad? と きいて、こたえに When did you go? / How was it? と もう 1つ きこう。Which country do you want to visit someday? にも こたえてね",
+          "goalJa": "リコが がいこくの りょこうしゃの やくを するよ。がいこくの りょこうしゃと はなそう。Have you ever been abroad? と きいて、こたえに When did you go? / How was it? と もう 1つ きこう。Which country do you want to visit someday? にも こたえてね",
           "starterEn": "Ciao! I'm a traveler from far away. Have you ever been abroad?",
           "targetExpressions": [
             "Have you ever been abroad?",
@@ -14410,7 +14410,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と ワールド24 の たびを ふりかえろう。AI が Have you ever ～? / How long does it take? と きくから、たびの おもいでを つかって こたえよう",
+          "goalJa": "キコと ワールド24 の たびを ふりかえろう。キコが Have you ever ～? / How long does it take? と きくから、たびの おもいでを つかって こたえよう",
           "starterEn": "Welcome back from your trip! What was the most exciting part? Have you ever been on such a long train ride?",
           "targetExpressions": [
             "We traveled a long way on the Cloudtop Railway.",
@@ -14935,7 +14935,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI に たびの はっぴょうを しよう。I've had the best trip ever! から はじめて、My favorite part was ～. / I've ～. / Next time, I want to ～. の じゅんで はなそう。AI の しつもんにも こたえてね",
+          "goalJa": "ビリモに たびの はっぴょうを しよう。I've had the best trip ever! から はじめて、My favorite part was ～. / I've ～. / Next time, I want to ～. の じゅんで はなそう。ビリモの しつもんにも こたえてね",
           "starterEn": "Welcome to the travel show! I'm in the audience. Tell me about your trip. What was your favorite part?",
           "targetExpressions": [
             "I've had the best trip ever!",

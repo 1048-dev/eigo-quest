@@ -1,8 +1,8 @@
 # English lint: all
 
-- 日付: 2026-11-29
+- 日付: 2026-12-03
 - はんい: レッスン 1〜1200 ＋ としょかん ＋ 力だめし ＋ アプリの 文字（src・worksheets。フレーズブックだけ）（`npm run english:lint --`）
-- しらべた 文字列: 161857（1635 ユニット）
+- しらべた 文字列: 162684（1672 ユニット）
 - 結果: **error 0 / warn 424 / info 270**
 
 ルールの いみは docs/english-style-guide.md §11。

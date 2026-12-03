@@ -153,7 +153,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の オービットが 円卓の 会議場を あんない して くれるよ。どの 大陸の 子が いるか きいたり、いちばん 知りたい 大陸と その りゆうを 話そう。オービットが「Why?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう。ほんとうの なまえや じゅうしょは いわなくて いいよ",
+          "goalJa": "ハルが オービットの やくを するよ。オービットが 円卓の 会議場を あんない して くれるよ。どの 大陸の 子が いるか きいたり、いちばん 知りたい 大陸と その りゆうを 話そう。オービットが「Why?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう。ほんとうの なまえや じゅうしょは いわなくて いいよ",
           "starterEn": "Let's pretend I'm Orbit, the chair. Welcome to the Hall of the Round Table! Every voice counts! Look at the map on our table. Which continent would you like to learn about first?",
           "targetExpressions": [
             "Children from every continent sit at this table.",
@@ -652,7 +652,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の サムと 食べものの むだに ついて 話そう。About one third of food is wasted. を つかって、家や 学校で できる ことを りゆうと いっしょに いおう。サムが「Why?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
+          "goalJa": "リコが サムの やくを するよ。サムと 食べものの むだに ついて 話そう。About one third of food is wasted. を つかって、家や 学校で できる ことを りゆうと いっしょに いおう。サムが「Why?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Sam. Wow, look at all the food at this lunch! But did you know that a lot of food never gets eaten? What do you usually do when you can't finish your lunch?",
           "targetExpressions": [
             "About one third of food is wasted.",
@@ -1167,7 +1167,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の アミナと きれいな 水に ついて 話そう。Millions of people don't have clean water nearby. を つかって、新しい 井戸で なにが かわったか きこう。アミナが「Why is the well important?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう。せかいの 問題で しんぱいに なったら おうちの 人や 先生に 話そう",
+          "goalJa": "キコが アミナの やくを するよ。アミナと きれいな 水に ついて 話そう。Millions of people don't have clean water nearby. を つかって、新しい 井戸で なにが かわったか きこう。アミナが「Why is the well important?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう。せかいの 問題で しんぱいに なったら おうちの 人や 先生に 話そう",
           "starterEn": "Let's pretend I'm Amina. Hello! Have you seen the photo of my town? Last year, we got a new well with a pump. Do you want to know how it changed our days?",
           "targetExpressions": [
             "Millions of people don't have clean water nearby.",
@@ -1683,7 +1683,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の プリヤと 図書館バスに ついて 話そう。Every child should be able to go to school. を つかって、学ぶ ことが どうして だいじか りゆうを いおう。プリヤが「What book would you borrow?」と きいたら 本と りゆうを こたえよう。6 かい いじょう やりとり しよう",
+          "goalJa": "ビリモが プリヤの やくを するよ。プリヤと 図書館バスに ついて 話そう。Every child should be able to go to school. を つかって、学ぶ ことが どうして だいじか りゆうを いおう。プリヤが「What book would you borrow?」と きいたら 本と りゆうを こたえよう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Priya. Beep beep! Here comes our library bus! It visits five villages every Saturday. If the bus came to your town, what kind of book would you borrow?",
           "targetExpressions": [
             "Every child should be able to go to school.",
@@ -2203,7 +2203,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の オービットに せかいの 課題マップを 発表しよう。This challenge affects many countries. を つかって、水・食べもの・学びの なかから 1 つ えらんで せつめい しよう。オービットが「Which challenge is the biggest? Why?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
+          "goalJa": "ハルが オービットの やくを するよ。オービットに せかいの 課題マップを 発表しよう。This challenge affects many countries. を つかって、水・食べもの・学びの なかから 1 つ えらんで せつめい しよう。オービットが「Which challenge is the biggest? Why?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Orbit. What a colorful map! I see blue, green and yellow pins all over the world. Can you tell me what the pins mean?",
           "targetExpressions": [
             "This challenge affects many countries.",
@@ -2718,7 +2718,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の マテオの おじさんに 畑の 話を きこう。From the farmer's point of view, ～. を つかって 農家の 立場から 考えよう。おじさんが「What would you do with funny-shaped carrots?」と きいたら アイデアと りゆうを いおう。6 かい いじょう やりとり しよう",
+          "goalJa": "リコが マテオの おじさんの やくを するよ。マテオの おじさんに 畑の 話を きこう。From the farmer's point of view, ～. を つかって 農家の 立場から 考えよう。おじさんが「What would you do with funny-shaped carrots?」と きいたら アイデアと りゆうを いおう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Mateo's uncle, a farmer. Hello from the mountains! Look at this carrot. It has two legs! Many shops don't want carrots like this. What do you think about that?",
           "targetExpressions": [
             "From the farmer's point of view, every carrot is precious.",
@@ -3218,7 +3218,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の サムの おばさんと お店の 立場から 食べものの むだを 考えよう。Shops throw away food because ～. を つかって りゆうを いおう。おばさんが「What about the customers?」と きいたら お客さんの 立場から 考えよう。6 かい いじょう やりとり しよう",
+          "goalJa": "キコが サムの おばさんの やくを するよ。サムの おばさんと お店の 立場から 食べものの むだを 考えよう。Shops throw away food because ～. を つかって りゆうを いおう。おばさんが「What about the customers?」と きいたら お客さんの 立場から 考えよう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Sam's aunt. Welcome to my little grocery shop! Look at these apples. Some are shiny, and some have little spots. Which ones would you choose, and why?",
           "targetExpressions": [
             "Shops throw away food because customers want perfect fruit.",
@@ -3718,7 +3718,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の リアムと プラスチックに ついて 話そう。～ is useful. However, ～. を つかって、よい 点と わるい 点を つなげて いおう。リアムが「So should we stop using plastic?」と きいたら、べつの 立場も 考えて こたえよう。6 かい いじょう やりとり しよう",
+          "goalJa": "ビリモが リアムの やくを するよ。リアムと プラスチックに ついて 話そう。～ is useful. However, ～. を つかって、よい 点と わるい 点を つなげて いおう。リアムが「So should we stop using plastic?」と きいたら、べつの 立場も 考えて こたえよう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Liam. Hi there! Look at this plastic bottle. It's light and handy. But I found lots of bottles like this on our beach. What do you think about plastic?",
           "targetExpressions": [
             "Plastic is useful. However, it can harm the sea.",
@@ -4218,7 +4218,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の オービットと アンケートの けっかを 話そう。It seems that ～. や This might mean ～. を つかって、いいきりすぎずに せつめい しよう。オービットが「So does everyone recycle?」と きいたら、いいきらずに こたえよう。6 かい いじょう やりとり しよう",
+          "goalJa": "ハルが オービットの やくを するよ。オービットと アンケートの けっかを 話そう。It seems that ～. や This might mean ～. を つかって、いいきりすぎずに せつめい しよう。オービットが「So does everyone recycle?」と きいたら、いいきらずに こたえよう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Orbit. What an amazing tally chart! Thirty out of forty people said they recycle more now. So, does everyone at the hall recycle?",
           "targetExpressions": [
             "It seems that more people are recycling.",
@@ -4724,7 +4724,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の オービットに いろいろな 立場の 発表を しよう。農家・お店・家族・海の なかから 2 つ いじょう えらんで、Moreover, ～. Therefore, ～. で つなげよう。オービットが「What about the shops?」と きいたら べつの 立場から 考えよう。6 かい いじょう やりとり しよう",
+          "goalJa": "リコが オービットの やくを するよ。オービットに いろいろな 立場の 発表を しよう。農家・お店・家族・海の なかから 2 つ いじょう えらんで、Moreover, ～. Therefore, ～. で つなげよう。オービットが「What about the shops?」と きいたら べつの 立場から 考えよう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Orbit. What wonderful posters! A farmer, a shop, a family and the sea. Which point of view would you like to start with?",
           "targetExpressions": [
             "Moreover, it saves money. Therefore, we should share extra food.",
@@ -5224,7 +5224,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の オービットに ディベートの ルールを きこう。In a debate, two teams share different opinions. で ディベートを せつめい しよう。AI が「Why is that rule important?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
+          "goalJa": "キコが オービットの やくを するよ。オービットに ディベートの ルールを きこう。In a debate, two teams share different opinions. で ディベートを せつめい しよう。キコが「Why is that rule important?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Orbit. Welcome back to the round table! Every voice counts! Today, we're learning about debates. Can you tell me what happens in a debate?",
           "targetExpressions": [
             "In a debate, two teams share different opinions.",
@@ -5727,7 +5727,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の オービットが「Which side are you on?」と きくよ。さんせいか はんたいを えらんで、We believe that ～. で 主張を いおう。AI が「Why?」と きいたら りゆうを 1 つ いおう。6 かい いじょう やりとり しよう",
+          "goalJa": "ビリモが オービットの やくを するよ。オービットが「Which side are you on?」と きくよ。さんせいか はんたいを えらんで、We believe that ～. で 主張を いおう。ビリモが「Why?」と きいたら りゆうを 1 つ いおう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Orbit. Our debate topic is, Schools should have gardens. Every voice counts! So, which side are you on, and what is your claim?",
           "targetExpressions": [
             "We believe that schools should have gardens.",
@@ -6229,7 +6229,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI は はんたいチームの メンバー。Our first point is ～. で りゆうを いおう。AI が「Can you give an example?」と きいたら れいを いおう。AI が「What's your second point?」と きいたら 2 つめの りゆうも いおう。6 かい いじょう やりとり しよう",
+          "goalJa": "ハルは はんたいチームの メンバー。Our first point is ～. で りゆうを いおう。ハルが「Can you give an example?」と きいたら れいを いおう。ハルが「What's your second point?」と きいたら 2 つめの りゆうも いおう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm on the other team. Your claim is that schools should have gardens. OK, I'm listening carefully. What are your reasons?",
           "targetExpressions": [
             "Our first point is that gardens teach us about food.",
@@ -6727,7 +6727,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI は さんせいチームの オービット。AI が「Schools should have gardens because ～.」と いったら We disagree because ～. で 反論 しよう。AI が いいかえして きたら、べつの りゆう（時間・水・夏休み）を いおう。人では なく 意見に はんたい しよう。6 かい いじょう やりとり しよう",
+          "goalJa": "リコは さんせいチームの オービット。リコが「Schools should have gardens because ～.」と いったら We disagree because ～. で 反論 しよう。リコが いいかえして きたら、べつの りゆう（時間・水・夏休み）を いおう。人では なく 意見に はんたい しよう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Orbit, on the yes team. Our team says schools should have gardens, because students can learn about food. What does your team think about that?",
           "targetExpressions": [
             "We disagree because gardens take a lot of time.",
@@ -7238,7 +7238,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の オービットが タイマーに なって ミニ ディベートを しよう。テーマは「Schools should have gardens」。さんせいなら We believe that ～.、はんたいなら We disagree because ～. で いおう。AI が はんたいの 意見を いったら Good point, but ～. で こたえよう。さいごは Thank you for a great debate. で おわろう。6 かい いじょう やりとり しよう",
+          "goalJa": "キコが オービットの やくを するよ。オービットが タイマーに なって ミニ ディベートを しよう。テーマは「Schools should have gardens」。さんせいなら We believe that ～.、はんたいなら We disagree because ～. で いおう。キコが はんたいの 意見を いったら Good point, but ～. で こたえよう。さいごは Thank you for a great debate. で おわろう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Orbit. Welcome to our mini debate! Every voice counts! The topic is, Schools should have gardens. You have one minute. Please begin!",
           "targetExpressions": [
             "Thank you. Now, the other team, please.",
@@ -7745,7 +7745,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の サムと 食べものの むだの 解決策を 話そう。One solution is to ～. で アイデアを 出そう。AI が「What if the food goes bad?」など しんぱいな 点を いったら、どう すれば いいか こたえよう。6 かい いじょう やりとり しよう",
+          "goalJa": "ビリモが サムの やくを するよ。サムと 食べものの むだの 解決策を 話そう。One solution is to ～. で アイデアを 出そう。ビリモが「What if the food goes bad?」など しんぱいな 点を いったら、どう すれば いいか こたえよう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Sam. In my town, we have a sharing fridge at the community center. But there's still a lot of food waste. What can we do about it?",
           "targetExpressions": [
             "One solution is to share extra food.",
@@ -8243,7 +8243,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ナディアと「もし みんなが したら」を 考えよう。If everyone ～, we would ～. を つかって アイデアを 2 つ いじょう いおう。AI が「Isn't it dangerous?」など はんたいの 見かたを いったら、どう すれば いいか こたえよう。6 かい いじょう やりとり しよう",
+          "goalJa": "ハルが ナディアの やくを するよ。ナディアと「もし みんなが したら」を 考えよう。If everyone ～, we would ～. を つかって アイデアを 2 つ いじょう いおう。ハルが「Isn't it dangerous?」など はんたいの 見かたを いったら、どう すれば いいか こたえよう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Nadia. Once a month, my town has Dark Sky Hour, and families turn off the lights they don't need. What do you think would happen if every town did it?",
           "targetExpressions": [
             "If everyone turned off the lights, we would save energy.",
@@ -8746,7 +8746,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の リアムと 子どもに できる 小さな 行動を 話そう。Small actions can make a big difference. を つかって、じぶんに できる ことを 1 つ いおう。AI が「Does it really help?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう。せかいを ぜんぶ なおさなくて いいよ。せかいの 問題で しんぱいに なったら おうちの 人や 先生に 話そう",
+          "goalJa": "リコが リアムの やくを するよ。リアムと 子どもに できる 小さな 行動を 話そう。Small actions can make a big difference. を つかって、じぶんに できる ことを 1 つ いおう。リコが「Does it really help?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう。せかいを ぜんぶ なおさなくて いいよ。せかいの 問題で しんぱいに なったら おうちの 人や 先生に 話そう",
           "starterEn": "Let's pretend I'm Liam. Hi! My class made a chart of small actions. I bring my own water bottle every day. What small action could you try?",
           "targetExpressions": [
             "Small actions can make a big difference.",
@@ -9248,7 +9248,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の サムは「わけあい れいぞうこが いちばん！」と いって いるよ。Let's combine our ideas. を つかって、じぶんの アイデア（ポスター・歌など）と あわせる ほうほうを ていあん しよう。AI が「Why do we need your idea?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
+          "goalJa": "キコが サムの やくを するよ。サムは「わけあい れいぞうこが いちばん！」と いって いるよ。Let's combine our ideas. を つかって、じぶんの アイデア（ポスター・歌など）と あわせる ほうほうを ていあん しよう。キコが「Why do we need your idea?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Sam. I think the sharing fridge is the most important idea. We don't really need anything else. What do you think?",
           "targetExpressions": [
             "Let's combine our ideas.",
@@ -9759,7 +9759,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の アミナに わけあい れいぞうこの 行動計画を 発表しよう。Our action plan has three steps. で はじめて、ステップを じゅんばんに いおう。AI が「What if nobody uses it?」など しつもんを したら、どう するか こたえよう。6 かい いじょう やりとり しよう",
+          "goalJa": "ビリモが アミナの やくを するよ。アミナに わけあい れいぞうこの 行動計画を 発表しよう。Our action plan has three steps. で はじめて、ステップを じゅんばんに いおう。ビリモが「What if nobody uses it?」など しつもんを したら、どう するか こたえよう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Amina. I heard your team made an action plan for a sharing fridge. That sounds exciting! Can you tell me about it?",
           "targetExpressions": [
             "Our action plan has three steps.",
@@ -10266,7 +10266,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の オービットと 会議の 発表の じゅんびを しよう。Each team will present for two minutes. を つかって きまりを たしかめ、メモカードや れんしゅうの しかたを 話そう。オービットが「Why only key words?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
+          "goalJa": "ハルが オービットの やくを するよ。オービットと 会議の 発表の じゅんびを しよう。Each team will present for two minutes. を つかって きまりを たしかめ、メモカードや れんしゅうの しかたを 話そう。オービットが「Why only key words?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Orbit. Every voice counts! The conference is only one week away. Do you remember how long each team can talk? How will you get ready?",
           "targetExpressions": [
             "Each team will present for two minutes.",
@@ -10783,7 +10783,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の オービットが 会議の はじまりを たのんで くるよ。Welcome, everyone. Today, we'll talk about food waste. で 開会の あいさつを しよう。オービットが「Why is food waste important?」と きいたら りゆうや データ（about one third）を いおう。6 かい いじょう やりとり しよう。ほんとうの なまえや じゅうしょは いわなくて いいよ",
+          "goalJa": "リコが オービットの やくを するよ。オービットが 会議の はじまりを たのんで くるよ。Welcome, everyone. Today, we'll talk about food waste. で 開会の あいさつを しよう。オービットが「Why is food waste important?」と きいたら りゆうや データ（about one third）を いおう。6 かい いじょう やりとり しよう。ほんとうの なまえや じゅうしょは いわなくて いいよ",
           "starterEn": "Let's pretend I'm Orbit. Ding, ding! Every voice counts! The delegates are all here, and the hall is full. Are you ready to begin the conference?",
           "targetExpressions": [
             "Welcome, everyone. Today, we'll talk about food waste.",
@@ -11299,7 +11299,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の サムが 提案を きいて しつもん するよ。We propose that every school has a sharing shelf. This will help reduce food waste. で 提案を つたえよう。サムが「How does it work?」「Why?」と きいたら りゆうや 例を いおう。6 かい いじょう やりとり しよう",
+          "goalJa": "キコが サムの やくを するよ。サムが 提案を きいて しつもん するよ。We propose that every school has a sharing shelf. This will help reduce food waste. で 提案を つたえよう。サムが「How does it work?」「Why?」と きいたら りゆうや 例を いおう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Sam from North America. Your team is next. What's your proposal for reducing food waste?",
           "targetExpressions": [
             "We propose that every school has a sharing shelf. This will help reduce food waste.",
@@ -11814,7 +11814,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の アミナが 提案に しつもんや しんぱいを いうよ。アミナが「Who will look after the shelf?」と きいたら 解決策で こたえよう。あなたも That's a great point. However, ～. で よい 点を みとめてから しんぱいを つたえて みよう。6 かい いじょう やりとり しよう",
+          "goalJa": "ビリモが アミナの やくを するよ。アミナが 提案に しつもんや しんぱいを いうよ。アミナが「Who will look after the shelf?」と きいたら 解決策で こたえよう。あなたも That's a great point. However, ～. で よい 点を みとめてから しんぱいを つたえて みよう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Amina. Thank you for your presentation! I really like the idea of a sharing shelf. But I have a question. Who will look after it every day?",
           "targetExpressions": [
             "That's a great point. However, someone needs to look after the shelf.",
@@ -12338,7 +12338,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の オービットと みんなが 賛成できる ことを さがそう。We all agree that ～. で 合意を まとめよう。オービットが「But what about the farmers?」のように べつの 立場の しんぱいを いったら、That's a great point. However, ～. で こたえよう。6 かい いじょう やりとり しよう",
+          "goalJa": "ハルが オービットの やくを するよ。オービットと みんなが 賛成できる ことを さがそう。We all agree that ～. で 合意を まとめよう。オービットが「But what about the farmers?」のように べつの 立場の しんぱいを いったら、That's a great point. However, ～. で こたえよう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Orbit. Every voice counts! Each team has a different plan, and that's wonderful. But is there one thing we can all agree on?",
           "targetExpressions": [
             "We all agree that no food should go to waste.",
@@ -12845,7 +12845,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ナディアと 2 つの 記事に ついて 話そう。Article A and article B have different opinions. を つかって、それぞれの りゆうを まとめよう。ナディアが「Which article do you agree with? Why?」と きいたら りゆうを いおう。ナディアが はんたいの 立場を いったら、Good point, but ～. で こたえよう。6 かい いじょう やりとり しよう",
+          "goalJa": "リコが ナディアの やくを するよ。ナディアと 2 つの 記事に ついて 話そう。Article A and article B have different opinions. を つかって、それぞれの りゆうを まとめよう。ナディアが「Which article do you agree with? Why?」と きいたら りゆうを いおう。ナディアが はんたいの 立場を いったら、Good point, but ～. で こたえよう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Nadia. Hi! My town is talking about turning off some street lights at night. I brought two articles from our newspaper. Did you read them?",
           "targetExpressions": [
             "Article A and article B have different opinions.",
@@ -13369,7 +13369,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の リアムと 意見文に ついて 話そう。Some people think ～. However, I believe ～. で 両方の 立場に ふれて 意見を いおう。リアムが はんたいの 意見を いったら、That's a great point. However, ～. で こたえよう。リアムが「Why?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
+          "goalJa": "キコが リアムの やくを するよ。リアムと 意見文に ついて 話そう。Some people think ～. However, I believe ～. で 両方の 立場に ふれて 意見を いおう。リアムが はんたいの 意見を いったら、That's a great point. However, ～. で こたえよう。リアムが「Why?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Liam. I'm writing my essay, too. I think all street lights should stay on all night, because people need to feel safe. What do you think?",
           "targetExpressions": [
             "Some people think street lights should stay on all night. However, I believe we can turn some off.",
@@ -13876,7 +13876,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の プリヤと いっしょに せかいへの メッセージを 考えよう。Dear world, we children want ～. で はじめて、ねがいと 自分たちが する ことを いおう。プリヤが「Why?」と きいたら りゆうを いおう。プリヤが「What about the sea?」と きいたら べつの テーマも 考えよう。6 かい いじょう やりとり しよう。ほんとうの なまえや じゅうしょは いわなくて いいよ",
+          "goalJa": "ビリモが プリヤの やくを するよ。プリヤと いっしょに せかいへの メッセージを 考えよう。Dear world, we children want ～. で はじめて、ねがいと 自分たちが する ことを いおう。プリヤが「Why?」と きいたら りゆうを いおう。プリヤが「What about the sea?」と きいたら べつの テーマも 考えよう。6 かい いじょう やりとり しよう。ほんとうの なまえや じゅうしょは いわなくて いいよ",
           "starterEn": "Let's pretend I'm Priya. We can write a message to the whole world together! I think we should start with Dear world. What do children want to tell the world?",
           "targetExpressions": [
             "Dear world, we children want a cleaner and kinder planet.",
@@ -14384,7 +14384,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の マテオと ワールド39 を ふりかえろう。We believe that every point of view matters. を つかって、まなんだ ことを りゆうと いっしょに 話そう。マテオが「What was the hardest part?」「Why?」と きいたら くわしく こたえよう。マテオが べつの 意見を いったら Good point, but ～. で こたえよう。6 かい いじょう やりとり しよう",
+          "goalJa": "ハルが マテオの やくを するよ。マテオと ワールド39 を ふりかえろう。We believe that every point of view matters. を つかって、まなんだ ことを りゆうと いっしょに 話そう。マテオが「What was the hardest part?」「Why?」と きいたら くわしく こたえよう。マテオが べつの 意見を いったら Good point, but ～. で こたえよう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Mateo. I can't believe tomorrow is the closing ceremony! My uncle says hello from the farm. What did you learn at the Round Table?",
           "targetExpressions": [
             "We believe that every point of view matters.",
@@ -14896,7 +14896,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の オービットと ワールド39 を ふりかえろう。知る こと・いろいろな 見かた・ディベート・解決策・合意の なかから、いちばん 心に のこった ことを りゆうと いっしょに 話そう。オービットが「Why?」「Can you give an example?」と きいたら りゆうや 例を いおう。さいごに Together, we can make the world a better place. と いおう。6 かい いじょう やりとり しよう",
+          "goalJa": "リコが オービットの やくを するよ。オービットと ワールド39 を ふりかえろう。知る こと・いろいろな 見かた・ディベート・解決策・合意の なかから、いちばん 心に のこった ことを りゆうと いっしょに 話そう。オービットが「Why?」「Can you give an example?」と きいたら りゆうや 例を いおう。さいごに Together, we can make the world a better place. と いおう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Orbit. Welcome to the closing ceremony! Every voice counts! Before the last lantern shines, tell me, what was your favorite moment at the Round Table?",
           "targetExpressions": [
             "Together, we can make the world a better place.",

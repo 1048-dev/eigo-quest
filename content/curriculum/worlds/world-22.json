@@ -140,7 +140,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と としょかんの はなしを しよう。This library has ～. / Where can I find ～? で としょかんの ようすを いったり きいたり しよう（ちかくの としょかんの なまえは いわなくて OK）",
+          "goalJa": "キコと としょかんの はなしを しよう。This library has ～. / Where can I find ～? で としょかんの ようすを いったり きいたり しよう（ちかくの としょかんの なまえは いわなくて OK）",
           "starterEn": "Wow, look! This library has a million books. What kind of books do you like?",
           "targetExpressions": [
             "This library has ～.",
@@ -647,7 +647,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI が ほんの はなしを するよ。What's it about? / What kind of book is it? と きいて、さいごに It looks interesting! と いおう。じぶんの すきな ほんの ことも It's about ～. で いって みよう",
+          "goalJa": "ビリモが ほんの はなしを するよ。What's it about? / What kind of book is it? と きいて、さいごに It looks interesting! と いおう。じぶんの すきな ほんの ことも It's about ～. で いって みよう",
           "starterEn": "I'm reading a new book. It has a dragon on the cover! Do you want to know about it?",
           "targetExpressions": [
             "What's it about?",
@@ -1155,7 +1155,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と すきな ほんの さくしゃの はなしを しよう。Who wrote it? / Who drew the pictures? と きいたり、～ did. で こたえたり しよう",
+          "goalJa": "ハルと すきな ほんの さくしゃの はなしを しよう。Who wrote it? / Who drew the pictures? と きいたり、～ did. で こたえたり しよう",
           "starterEn": "Look at this poster! A writer is coming to the library. Do you have a favorite book?",
           "targetExpressions": [
             "Who wrote this book?",
@@ -1669,7 +1669,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI に すきな ほんを すすめよう。You should read it. It's really ～. と いって、もう 1つ いい ところ（The pictures are ～, too.）も つたえよう。AI からの しつもんにも こたえてね",
+          "goalJa": "リコに すきな ほんを すすめよう。You should read it. It's really ～. と いって、もう 1つ いい ところ（The pictures are ～, too.）も つたえよう。リコからの しつもんにも こたえてね",
           "starterEn": "I want to read a new book this weekend. Do you know a good one?",
           "targetExpressions": [
             "You should read it.",
@@ -2182,7 +2182,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ブックトークに さんか！じぶんの すきな ほんを This book is about ～. I like it because ～. で しょうかいしよう。AI の しつもん（Who wrote it? など）にも こたえよう（ほんとうの なまえは いわなくて OK）",
+          "goalJa": "キコの ブックトークに さんか！じぶんの すきな ほんを This book is about ～. I like it because ～. で しょうかいしよう。キコの しつもん（Who wrote it? など）にも こたえよう（ほんとうの なまえは いわなくて OK）",
           "starterEn": "Welcome to the Book Talk Corner! Please tell me about a book you like. What's it about?",
           "targetExpressions": [
             "This book is about ～.",
@@ -2695,7 +2695,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と ほんの しゅじんこうの はなしを しよう。The main character is ～. / His (Her) name is ～. / He (She) lives in ～. で すきな ほんの しゅじんこうを しょうかいしよう",
+          "goalJa": "ビリモと ほんの しゅじんこうの はなしを しよう。The main character is ～. / His (Her) name is ～. / He (She) lives in ～. で すきな ほんの しゅじんこうを しょうかいしよう",
           "starterEn": "I just read a great picture book. Do you want to hear about the main character?",
           "targetExpressions": [
             "The main character is ～.",
@@ -3203,7 +3203,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と ほんの とうじょうじんぶつの せいかくを はなそう。What's ～ like? と きいたり、He's (She's) ～ and ～. / He's a little ～. で こたえたり しよう",
+          "goalJa": "ハルと ほんの とうじょうじんぶつの せいかくを はなそう。What's ～ like? と きいたり、He's (She's) ～ and ～. / He's a little ～. で こたえたり しよう",
           "starterEn": "I love the characters in my book. Do you know a brave character?",
           "targetExpressions": [
             "She's brave and kind.",
@@ -3710,7 +3710,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と ぼうけんの おはなしの ヒーローと わるものに ついて はなそう。The hero is ～. / The villain wanted ～. / ～ tried to ～. を つかおう。じぶんで かんがえた ヒーローでも いいよ",
+          "goalJa": "リコと ぼうけんの おはなしの ヒーローと わるものに ついて はなそう。The hero is ～. / The villain wanted ～. / ～ tried to ～. を つかおう。じぶんで かんがえた ヒーローでも いいよ",
           "starterEn": "I love adventure stories with a hero and a villain! Who's your favorite hero?",
           "targetExpressions": [
             "The hero is ～.",
@@ -4221,7 +4221,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と すきな とうじょうじんぶつの はなしを しよう。I like ～ because ～. で りゆうを いおう。AI の こたえには Me too! / Really? で はんのうしてね",
+          "goalJa": "キコと すきな とうじょうじんぶつの はなしを しよう。I like ～ because ～. で りゆうを いおう。キコの こたえには Me too! / Really? で はんのうしてね",
           "starterEn": "I'm thinking about my favorite story characters. Which character do you like the best? Why?",
           "targetExpressions": [
             "I like ～ because ～.",
@@ -4734,7 +4734,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と いっしょに とうじょうじんぶつカードを つくろう。This is ～. He's (She's) a ～. / He likes ～. / He's ～ and ～. で すきな キャラクターを しょうかいしてね。じぶんで かんがえた キャラクターでも OK",
+          "goalJa": "ビリモと いっしょに とうじょうじんぶつカードを つくろう。This is ～. He's (She's) a ～. / He likes ～. / He's ～ and ～. で すきな キャラクターを しょうかいしてね。じぶんで かんがえた キャラクターでも OK",
           "starterEn": "Let's make character cards together! Who's your character? Tell me about him or her.",
           "targetExpressions": [
             "This is ～. She's a ～.",
@@ -5251,7 +5251,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と おはなしの はじめに ついて はなそう。At the beginning, ～. で すきな おはなしや じぶんで かんがえた おはなしの はじめを せつめいしよう",
+          "goalJa": "ハルと おはなしの はじめに ついて はなそう。At the beginning, ～. で すきな おはなしや じぶんで かんがえた おはなしの はじめを せつめいしよう",
           "starterEn": "I'm starting a new story today! Do you know a story with a dragon? What happens at the beginning?",
           "targetExpressions": [
             "At the beginning, ～.",
@@ -5761,7 +5761,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と おはなしの なかごろに ついて はなそう。In the middle, ～. / One day, ～. / Suddenly, ～. を つかって、なにが おこったか せつめいしよう",
+          "goalJa": "リコと おはなしの なかごろに ついて はなそう。In the middle, ～. / One day, ～. / Suddenly, ～. を つかって、なにが おこったか せつめいしよう",
           "starterEn": "I'm reading the middle of a story. Something exciting happened! What happens in the middle of your favorite story?",
           "targetExpressions": [
             "In the middle, ～.",
@@ -6273,7 +6273,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と おはなしの おわりに ついて はなそう。At the end, ～. / Finally, ～. / The ending was ～. で すきな おはなしの けつまつを つたえよう（さいごを しらない 人の ために、ないしょに しても OK）",
+          "goalJa": "キコと おはなしの おわりに ついて はなそう。At the end, ～. / Finally, ～. / The ending was ～. で すきな おはなしの けつまつを つたえよう（さいごを しらない 人の ために、ないしょに しても OK）",
           "starterEn": "I just finished a great book! The ending surprised me. Do you like happy endings or surprise endings?",
           "targetExpressions": [
             "At the end, ～.",
@@ -6785,7 +6785,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI が おはなしを すこしずつ はなすよ。What happened next? / Can you tell me more? / And then? と きいて、つづきを ききだそう。さいごに じぶんの かんそうも いおう",
+          "goalJa": "ビリモが おはなしを すこしずつ はなすよ。What happened next? / Can you tell me more? / And then? と きいて、つづきを ききだそう。さいごに じぶんの かんそうも いおう",
           "starterEn": "Let me tell you a story. Once, a boy found a key in the sand. That's all I'll say... unless you ask me!",
           "targetExpressions": [
             "What happened next?",
@@ -7294,7 +7294,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI に すきな おはなしの あらすじを 30びょうで はなそう。First, ～. Then, ～. At the end, ～. の 3つの ステップで。AI の しつもんにも こたえてね",
+          "goalJa": "ハルに すきな おはなしの あらすじを 30びょうで はなそう。First, ～. Then, ～. At the end, ～. の 3つの ステップで。ハルの しつもんにも こたえてね",
           "starterEn": "Let's play the thirty-second story game! Choose a story you know, and tell me what happens. First, what's the story about?",
           "targetExpressions": [
             "The story is about ～.",
@@ -7803,7 +7803,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と おはなしの とうじょうじんぶつの きもちに ついて はなそう。Why was ～ sad? と きいたり、She was ～ because ～. / I think she felt ～ because ～. で こたえたり しよう",
+          "goalJa": "リコと おはなしの とうじょうじんぶつの きもちに ついて はなそう。Why was ～ sad? と きいたり、She was ～ because ～. / I think she felt ～ because ～. で こたえたり しよう",
           "starterEn": "In my story, a boy cried at the end of chapter one. Can you guess why? Ask me questions!",
           "targetExpressions": [
             "She was sad because ～.",
@@ -8311,7 +8311,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と so を つかって はなそう。AI が「きもち」を いうから、～, so ～. で その あと どう したかを つなげて こたえよう。とくに さいごの しつもんは じぶんの ことで こたえてね",
+          "goalJa": "キコと so を つかって はなそう。キコが「きもち」を いうから、～, so ～. で その あと どう したかを つなげて こたえよう。とくに さいごの しつもんは じぶんの ことで こたえてね",
           "starterEn": "Let's play the So Game! I'll say a feeling, and you say what happened. I was hungry, so... what did I do?",
           "targetExpressions": [
             "He was scared, so he ran away.",
@@ -8814,7 +8814,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と when を つかって おはなしを つくろう。AI が「ふしぎな ばめん」を はなすから、When ～, ～. で つづきを たして いこう",
+          "goalJa": "ビリモと when を つかって おはなしを つくろう。ビリモが「ふしぎな ばめん」を はなすから、When ～, ～. で つづきを たして いこう",
           "starterEn": "Let's make a magical story together. When I opened my bedroom window, a bird flew in! What happened when it landed? You decide!",
           "targetExpressions": [
             "When ～, ～.",
@@ -9322,7 +9322,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と if を つかって はなそう。AI が ふしぎな ほんの はなしを するから、If ～, we can (will) ～. で アイデアを いおう",
+          "goalJa": "ハルと if を つかって はなそう。ハルが ふしぎな ほんの はなしを するから、If ～, we can (will) ～. で アイデアを いおう",
           "starterEn": "I found a strange box in the library. It's locked! What can we do? Start with If we...",
           "targetExpressions": [
             "If we find the key, we can ～.",
@@ -9834,7 +9834,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と いっしょに きもちの ちずを つくろう。すきな おはなしの とうじょうじんぶつを えらんで、At first, he felt ～. Later, he felt ～. / His feelings changed because ～. で きもちの へんかを つたえよう",
+          "goalJa": "リコと いっしょに きもちの ちずを つくろう。すきな おはなしの とうじょうじんぶつを えらんで、At first, he felt ～. Later, he felt ～. / His feelings changed because ～. で きもちの へんかを つたえよう",
           "starterEn": "Let's make a Feelings Map! Choose a character from a story you know. How did the character feel at first?",
           "targetExpressions": [
             "At first, she felt ～.",
@@ -10344,7 +10344,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と いっしょに セリフの ある おはなしを つくろう。\"～!\" shouted ～. / \"～,\" said ～. / \"～,\" whispered ～. の かたちで、だれが どう いったかを つたえよう",
+          "goalJa": "キコと いっしょに セリフの ある おはなしを つくろう。\"～!\" shouted ～. / \"～,\" said ～. / \"～,\" whispered ～. の かたちで、だれが どう いったかを つたえよう",
           "starterEn": "Let's make a story with lines! A cat is stuck in a tree. What did the cat say? Tell me like this: \"Help!\" cried the cat.",
           "targetExpressions": [
             "\"Help!\" shouted the boy.",
@@ -10833,7 +10833,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と「だれの セリフ？」ゲームを しよう。AI が セリフを いうから、She said, \"～.\" / ～ did. で だれの セリフか こたえよう。じぶんも Who said, \"～\"? と もんだいを だして みよう",
+          "goalJa": "ビリモと「だれの セリフ？」ゲームを しよう。ビリモが セリフを いうから、She said, \"～.\" / ～ did. で だれの セリフか こたえよう。じぶんも Who said, \"～\"? と もんだいを だして みよう",
           "starterEn": "Let's play Who Said It! Here's a line: \"Oh, Grandma, what big eyes you have!\" Who said it? Then you give me a line!",
           "targetExpressions": [
             "She said, \"～.\"",
@@ -11338,7 +11338,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と きもちを こめて セリフを よむ ゲームを しよう。AI が「きもち」を いうから、その きもちで セリフを いって みよう。How does she feel? と AI に きいて みてもいいよ",
+          "goalJa": "ハルと きもちを こめて セリフを よむ ゲームを しよう。ハルが「きもち」を いうから、その きもちで セリフを いって みよう。How does she feel? と ハルに きいて みてもいいよ",
           "starterEn": "Let's read with feeling! Pick a feeling and say \"I found it!\" Then I'll guess your feeling. Ready?",
           "targetExpressions": [
             "Let's read it with feeling.",
@@ -11848,7 +11848,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI に えほんを よみきかせよう。Once upon a time, there was ～. ではじめて、セリフを 1つ 入れて、The end. Did you like the story? で おわろう。じぶんで かんがえた おはなしでも OK",
+          "goalJa": "リコに えほんを よみきかせよう。Once upon a time, there was ～. ではじめて、セリフを 1つ 入れて、The end. Did you like the story? で おわろう。じぶんで かんがえた おはなしでも OK",
           "starterEn": "Let's pretend! I'm a little bunny, and I love stories. Will you read me a story? Please start with \"Once upon a time\"!",
           "targetExpressions": [
             "Once upon a time, there was ～.",
@@ -12360,7 +12360,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と いっしょに みじかい げきを しよう。AI が ナレーターを するよ。じぶんの やくを きめて（I'll be ～.）、\"Who are you?\" の ような セリフを きもちを こめて いおう",
+          "goalJa": "キコと いっしょに みじかい げきを しよう。キコが ナレーターを するよ。じぶんの やくを きめて（I'll be ～.）、\"Who are you?\" の ような セリフを きもちを こめて いおう",
           "starterEn": "Welcome to Story Theater! I'll be the narrator. Which role do you want? The dragon or the lost child?",
           "targetExpressions": [
             "I'll be ～.",
@@ -12874,7 +12874,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の なぞなぞに ちょうせん！AI が ヒントを だすから、I think the answer is ～ because ～. で りゆうを つけて こたえよう。こたえが わからない ときは Can you give me a hint? と きいてね",
+          "goalJa": "ビリモの なぞなぞに ちょうせん！ビリモが ヒントを だすから、I think the answer is ～ because ～. で りゆうを つけて こたえよう。こたえが わからない ときは Can you give me a hint? と きいてね",
           "starterEn": "I have a riddle for you. It has pages, but it's not a tree. It has a spine, but it's not an animal. What is it?",
           "targetExpressions": [
             "I think the answer is ～ because ～.",
@@ -13390,7 +13390,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と おはなしの つづきを かんがえよう。AI が おはなしの はじめを はなすから、In my ending, ～. / Maybe ～. / I think ～ will ～. で じぶんの おわりかたを つたえよう",
+          "goalJa": "ハルと おはなしの つづきを かんがえよう。ハルが おはなしの はじめを はなすから、In my ending, ～. / Maybe ～. / I think ～ will ～. で じぶんの おわりかたを つたえよう",
           "starterEn": "Here's a story with no ending. A little girl found a door at the bottom of the sea. She opened it and... What's your ending?",
           "targetExpressions": [
             "In my ending, ～.",
@@ -13906,7 +13906,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI に すきな ほんを しょうかいしよう。Title: ～. / It's about ～. / The main character is ～. / You should read it because ～. の じゅんばんで はなしてね。AI の しつもん（すきな ところ など）にも こたえよう",
+          "goalJa": "リコに すきな ほんを しょうかいしよう。Title: ～. / It's about ～. / The main character is ～. / You should read it because ～. の じゅんばんで はなしてね。リコの しつもん（すきな ところ など）にも こたえよう",
           "starterEn": "I'm looking for a good book to read. Can you recommend one? What's the title?",
           "targetExpressions": [
             "Title: ～.",
@@ -14423,7 +14423,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と ワールド22 の ふりかえりを しよう。AI の しつもんに、What's it about? / The main character is ～. / At the end, ～. / I think she felt ～ because ～. を つかって こたえよう",
+          "goalJa": "キコと ワールド22 の ふりかえりを しよう。キコの しつもんに、What's it about? / The main character is ～. / At the end, ～. / I think she felt ～ because ～. を つかって こたえよう",
           "starterEn": "Let's remember the Amber Library! Which story did you like the best? What's it about?",
           "targetExpressions": [
             "It's about ～.",
@@ -14948,7 +14948,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ブックフェスティバルで AI の しかいしゃと はなそう。すきな おはなしを It's about ～. / The main character is ～. / At the end, ～. で しょうかいして、さいごに This story is about ～. I loved it! で しめくくろう（ほんとうの なまえは いわなくて OK・ニックネームで いいよ）",
+          "goalJa": "ビリモが しかいしゃの やくを するよ。ブックフェスティバルで しかいしゃと はなそう。すきな おはなしを It's about ～. / The main character is ～. / At the end, ～. で しょうかいして、さいごに This story is about ～. I loved it! で しめくくろう（ほんとうの なまえは いわなくて OK・ニックネームで いいよ）",
           "starterEn": "Welcome to the Book Festival! I'm the host. What story will you talk about today?",
           "targetExpressions": [
             "This story is about ～. I loved it!",

@@ -130,7 +130,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "My name is ～. と Nice to meet you. で じこしょうかいしよう（なまえは ニックネームでも OK）",
+          "goalJa": "ハルと、My name is ～. と Nice to meet you. で じこしょうかいしよう（なまえは ニックネームでも OK）",
           "starterEn": "Hello! I'm Haru. Nice to meet you. What's your name?",
           "targetExpressions": [
             "My name is ～.",
@@ -624,7 +624,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "How do you spell it? と きかれたら、じぶんの なまえを 1もじずつ いおう（ニックネームでも OK）",
+          "goalJa": "リコと、How do you spell it? と きかれたら、じぶんの なまえを 1もじずつ いおう（ニックネームでも OK）",
           "starterEn": "Let's make your name card! What's your name? How do you spell it?",
           "targetExpressions": [
             "How do you spell it?",
@@ -1113,7 +1113,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "I like ～. と I don't like ～. で すきな もの・にがてな ものを つたえよう",
+          "goalJa": "キコと、I like ～. と I don't like ～. で すきな もの・にがてな ものを つたえよう",
           "starterEn": "I like soccer. I don't like snakes. What do you like?",
           "targetExpressions": [
             "I like ～.",
@@ -1608,7 +1608,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "What animal do you like? / What color do you like? で しつもんして、こたえよう",
+          "goalJa": "キコと、What animal do you like? / What color do you like? で しつもんして、こたえよう",
           "starterEn": "Let's do a survey! What animal do you like?",
           "targetExpressions": [
             "What ～ do you like?",
@@ -2100,7 +2100,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "なまえ・つづり・すきな ものを いって、カードを こうかんしよう（なまえは ニックネームでも OK）",
+          "goalJa": "リコと、なまえ・つづり・すきな ものを いって、カードを こうかんしよう（なまえは ニックネームでも OK）",
           "starterEn": "Hello! I'm Riko. R-I-K-O. I like swimming. Let's swap cards!",
           "targetExpressions": [
             "My name is ～.",
@@ -2598,7 +2598,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "What month is it? に こたえたり、すきな つきを I like ～. で いおう",
+          "goalJa": "リコと、What month is it? に こたえたり、すきな つきを I like ～. で いおう",
           "starterEn": "Let's sing the month song! January, February, March... What month is it now? What month do you like?",
           "targetExpressions": [
             "It's ～.",
@@ -3089,7 +3089,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "When is your birthday? と きいたり、My birthday is ～. で こたえよう（ほんとうの ひでなくても OK）",
+          "goalJa": "キコと、When is your birthday? と きいたり、My birthday is ～. で こたえよう（ほんとうの ひでなくても OK）",
           "starterEn": "Hi! Let's talk about birthdays. My birthday is December 8th. When is your birthday?",
           "targetExpressions": [
             "When is your birthday?",
@@ -3579,7 +3579,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "My birthday is ～ 1st / 2nd / 3rd. のように ひづけまで いってみよう",
+          "goalJa": "リコと、My birthday is ～ 1st / 2nd / 3rd. のように ひづけまで いってみよう",
           "starterEn": "Let's line up by birthday! My birthday is June 2nd. When is your birthday?",
           "targetExpressions": [
             "My birthday is ～.",
@@ -4075,7 +4075,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "What do you want for your birthday? に I want ～. で こたえよう。あいてにも きいてみよう",
+          "goalJa": "ハルと、What do you want for your birthday? に I want ～. で こたえよう。あいてにも きいてみよう",
           "starterEn": "Your birthday is coming! What do you want for your birthday?",
           "targetExpressions": [
             "What do you want for your birthday?",
@@ -4575,7 +4575,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "たんじょうびを ききあって、My birthday is ～. で こたえよう",
+          "goalJa": "リコと、たんじょうびを ききあって、My birthday is ～. で こたえよう",
           "starterEn": "Let's make a birthday calendar together! My birthday is June 2nd. When is your birthday?",
           "targetExpressions": [
             "When is your birthday?",
@@ -5066,7 +5066,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "What subject do you like? に I like ～. で こたえて、あいてにも きこう",
+          "goalJa": "キコと、What subject do you like? に I like ～. で こたえて、あいてにも きこう",
           "starterEn": "Hi! I like math and English. What subject do you like?",
           "targetExpressions": [
             "What subject do you like?",
@@ -5553,7 +5553,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "What do you have on ～? と きいたり、I have ～. で こたえよう",
+          "goalJa": "キコと、What do you have on ～? と きいたり、I have ～. で こたえよう",
           "starterEn": "Let's look at the schedule! I have music on Monday. What do you have on Monday?",
           "targetExpressions": [
             "What do you have on ～?",
@@ -6027,7 +6027,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "I have ～ and ～ on ～. で じかんわりを いい、Do you have ～? にも こたえよう",
+          "goalJa": "ハルと、I have ～ and ～ on ～. で じかんわりを いい、Do you have ～? にも こたえよう",
           "starterEn": "Let's compare our schedules! I have math and art on Wednesday. Do you have music on Thursday?",
           "targetExpressions": [
             "I have ～ and ～ on ～.",
@@ -6521,7 +6521,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "My favorite subject is ～. と わけ（It's fun. / I like ～.）を いおう",
+          "goalJa": "リコと、My favorite subject is ～. と わけ（It's fun. / I like ～.）を いおう",
           "starterEn": "My favorite subject is science. It's fun! What's your favorite subject?",
           "targetExpressions": [
             "My favorite subject is ～.",
@@ -7018,7 +7018,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "This is my dream schedule. I have ～ on ～. で ゆめの じかんわりを しょうかいしよう",
+          "goalJa": "キコと、This is my dream schedule. I have ～ on ～. で ゆめの じかんわりを しょうかいしよう",
           "starterEn": "Let's share dream schedules! I have cooking on Monday. What do you have on Monday?",
           "targetExpressions": [
             "What do you have on ～?",
@@ -7515,7 +7515,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "Can you ～? と きいたり、Yes, I can. / No, I can't. で こたえよう",
+          "goalJa": "ビリモと、Can you ～? と きいたり、Yes, I can. / No, I can't. で こたえよう",
           "starterEn": "Welcome to the harbor! I can float on the water. Can you swim?",
           "targetExpressions": [
             "Can you ～?",
@@ -8006,7 +8006,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "This is ～. He can ～. で おとこの ともだちを しょうかいしよう（なまえは ニックネームでも OK）",
+          "goalJa": "リコと、This is ～. He can ～. で おとこの ともだちを しょうかいしよう（なまえは ニックネームでも OK）",
           "starterEn": "Let's introduce a friend! This is Haru. He can run fast. Tell me about your friend.",
           "targetExpressions": [
             "This is ～.",
@@ -8487,7 +8487,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "This is ～. She can ～. で おんなの ともだちや かぞくを しょうかいしよう（なまえは ニックネームでも OK）",
+          "goalJa": "リコと、This is ～. She can ～. で おんなの ともだちや かぞくを しょうかいしよう（なまえは ニックネームでも OK）",
           "starterEn": "This is Kiko. She can dance. Tell me about a girl. What can she do?",
           "targetExpressions": [
             "This is ～.",
@@ -8982,7 +8982,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "He / She is good at ～. で ともだちの とくいな ことを、I'm good at ～. で じぶんの ことを いおう",
+          "goalJa": "ハルと、He / She is good at ～. で ともだちの とくいな ことを、I'm good at ～. で じぶんの ことを いおう",
           "starterEn": "Ms. Emma is good at cooking. Kiko is good at drawing. What are you good at?",
           "targetExpressions": [
             "He is good at ～.",
@@ -9474,7 +9474,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "This is ～. He / She can ～. He / She is good at ～. で ともだちを しょうかいしよう（ニックネームでも OK）",
+          "goalJa": "ビリモと、This is ～. He / She can ～. He / She is good at ～. で ともだちを しょうかいしよう（ニックネームでも OK）",
           "starterEn": "Let's introduce our friends! This is Riko. She is good at swimming. Who is your friend?",
           "targetExpressions": [
             "This is ～.",
@@ -9971,7 +9971,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "Who is he / she? と きいたり、He / She is a ～. で しごとを こたえよう",
+          "goalJa": "ハルと、Who is he / she? と きいたり、He / She is a ～. で しごとを こたえよう",
           "starterEn": "Let's walk around town! Look, she is a doctor. Who is he?",
           "targetExpressions": [
             "Who is he?",
@@ -10461,7 +10461,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "He / She is a ～. He / She can ～. で まちの ひとを しょうかいしよう",
+          "goalJa": "リコと、He / She is a ～. He / She can ～. で まちの ひとを しょうかいしよう",
           "starterEn": "Welcome to the bakery! She is a baker. She can make bread well. Tell me about a farmer or a teacher!",
           "targetExpressions": [
             "She is a ～.",
@@ -10948,7 +10948,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "He / She works at ～. で まちの ひとが はたらく ばしょを いおう",
+          "goalJa": "キコと、He / She works at ～. で まちの ひとが はたらく ばしょを いおう",
           "starterEn": "Let's make a town map! She works at a hospital. Who works at the fire station?",
           "targetExpressions": [
             "He works at ～.",
@@ -11441,7 +11441,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "Who is this? Hint, please. で ヒントクイズを しよう。ヒントは He / She works at ～.",
+          "goalJa": "ビリモと、Who is this? Hint, please. で ヒントクイズを しよう。ヒントは He / She works at ～.",
           "starterEn": "Let's play a job quiz! Who is this? Hint: he works at a hospital. He can help sick people.",
           "targetExpressions": [
             "Who is this?",
@@ -11945,7 +11945,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "What do you do? と インタビューして、He / She is a ～. He / She works at ～. で しょうかいしよう",
+          "goalJa": "ハルと、What do you do? と インタビューして、He / She is a ～. He / She works at ～. で しょうかいしよう",
           "starterEn": "Hello, reporter! Let's role-play. Today, I'm a baker. Ask me a question!",
           "targetExpressions": [
             "What do you do?",
@@ -12441,7 +12441,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "My name is ～. My birthday is ～. I like ～. I can ～. で じこしょうかい スピーチを しよう（ニックネーム・ほんとうでない ひでも OK）",
+          "goalJa": "リコと、My name is ～. My birthday is ～. I like ～. I can ～. で じこしょうかい スピーチを しよう（ニックネーム・ほんとうでない ひでも OK）",
           "starterEn": "Let's practice our speeches! I'm Riko. My birthday is June 2nd. I can play the piano. Your turn!",
           "targetExpressions": [
             "My name is ～.",
@@ -12933,7 +12933,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "My favorite subject is ～. I have ～ on ～. I'm good at ～. で がっこうの ことを はなそう",
+          "goalJa": "キコと、My favorite subject is ～. I have ～ on ～. I'm good at ～. で がっこうの ことを はなそう",
           "starterEn": "Tell me about your school week! I have music on Monday. What's your favorite subject?",
           "targetExpressions": [
             "My favorite subject is ～.",
@@ -13435,7 +13435,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "He / She is ～. He / She can ～. の ヒントで クイズを だしたり こたえたり しよう",
+          "goalJa": "ビリモと、He / She is ～. He / She can ～. の ヒントで クイズを だしたり こたえたり しよう",
           "starterEn": "Quiz time! He is a firefighter. He can drive a fire truck. Who is this? Now you make a quiz!",
           "targetExpressions": [
             "Who is this?",
@@ -13939,7 +13939,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "じこしょうかい スピーチを れんしゅうしよう。Let's practice. / You can do it! も つかってみよう",
+          "goalJa": "ハルと、じこしょうかい スピーチを れんしゅうしよう。Let's practice. / You can do it! も つかってみよう",
           "starterEn": "Let's practice! I'm your coach today. Can you give your speech? You can do it!",
           "targetExpressions": [
             "Let's practice.",
@@ -14447,7 +14447,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ワールド7の ことばで はっぴょうしよう（なまえと つづり・たんじょうび・すきな きょうか・ともだち しょうかい。ニックネームでも OK）",
+          "goalJa": "リコと、ワールド7の ことばで はっぴょうしよう（なまえと つづり・たんじょうび・すきな きょうか・ともだち しょうかい。ニックネームでも OK）",
           "starterEn": "Welcome to the Grade 5 show! I'm Riko. My birthday is June 2nd. My favorite subject is science. Your turn!",
           "targetExpressions": [
             "My name is ～.",

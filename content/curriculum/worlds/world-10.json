@@ -130,7 +130,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "Where do ～ live? と They live in ～. で いきものの すみかを はなそう",
+          "goalJa": "キコと、Where do ～ live? と They live in ～. で いきものの すみかを はなそう",
           "starterEn": "Hi! I like sea turtles. Where do sea turtles live?",
           "targetExpressions": [
             "Where do ～ live?",
@@ -619,7 +619,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "～ live in ～. で すきな いきものの すみかを つたえよう",
+          "goalJa": "リコと、～ live in ～. で すきな いきものの すみかを つたえよう",
           "starterEn": "Penguins live in cold places. What animal do you like? Where do they live?",
           "targetExpressions": [
             "～ live in ～.",
@@ -1113,7 +1113,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "What do ～ eat? で いきものの たべものを たずねよう",
+          "goalJa": "ハルと、What do ～ eat? で いきものの たべものを たずねよう",
           "starterEn": "Look at the whale! Whales eat small fish. What do pandas eat?",
           "targetExpressions": [
             "What do ～ eat?",
@@ -1603,7 +1603,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "～ are in danger. で しっている いきものの ききを つたえよう",
+          "goalJa": "リコと、～ are in danger. で しっている いきものの ききを つたえよう",
           "starterEn": "Sea turtles are in danger. Plastic bags are bad for them. What do you think?",
           "targetExpressions": [
             "～ are in danger.",
@@ -2101,7 +2101,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "Where do ～ live? と What do ～ eat? で うみの いきもの クイズを しよう",
+          "goalJa": "キコと、Where do ～ live? と What do ～ eat? で うみの いきもの クイズを しよう",
           "starterEn": "Let's do a quiz! They live in the sea. They eat fish. They can jump. What animal is it?",
           "targetExpressions": [
             "They live in ～.",
@@ -2593,7 +2593,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "Where is ～ from? と It's from ～. で たべものが どこから きたか はなそう",
+          "goalJa": "キコと、Where is ～ from? と It's from ～. で たべものが どこから きたか はなそう",
           "starterEn": "I have a banana. Where is this banana from? Let's look at the sticker!",
           "targetExpressions": [
             "Where is ～ from?",
@@ -3082,7 +3082,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "～ is from ～. で すきな たべものの さんちを つたえよう",
+          "goalJa": "ハルと、～ is from ～. で すきな たべものの さんちを つたえよう",
           "starterEn": "This milk is from Hokkaido. Do you know where your food is from?",
           "targetExpressions": [
             "～ is from ～.",
@@ -3574,7 +3574,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "What's in ～? と ～ is from ～. で きゅうしょくの ざいりょうを はなそう",
+          "goalJa": "リコと、What's in ～? と ～ is from ～. で きゅうしょくの ざいりょうを はなそう",
           "starterEn": "Today's lunch is curry and rice. What's in the curry?",
           "targetExpressions": [
             "What's in ～?",
@@ -4062,7 +4062,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "～ eat ～. で たべものの つながりを つたえよう",
+          "goalJa": "キコと、～ eat ～. で たべものの つながりを つたえよう",
           "starterEn": "Let's make a food chain! Rabbits eat grass. Who eats rabbits?",
           "targetExpressions": [
             "～ eat ～.",
@@ -4556,11 +4556,14 @@
           }
         ],
         "aiTask": {
-          "goalJa": "Where is ～ from? で きゅうしょくの ざいりょうの ふるさとを はなそう（がっこうの なまえは いわなくて OK）",
+          "goalJa": "ビリモと、Where is ～ from? で きゅうしょくの ざいりょうの ふるさとを はなそう（がっこうの なまえは いわなくて OK）",
           "starterEn": "I'm a school lunch detective! The beef is from Australia. Where is the fish from?",
           "targetExpressions": [
             "Where is ～ from?",
             "～ is from ～."
+          ],
+          "examples": [
+            "The fish is from Hokkaido."
           ]
         }
       },
@@ -5046,7 +5049,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "In ～, people ～. で しっている くにの くらしを つたえよう",
+          "goalJa": "ハルと、In ～, people ～. で しっている くにの くらしを つたえよう",
           "starterEn": "In India, people eat curry. Do you know other countries?",
           "targetExpressions": [
             "In ～, people ～."
@@ -5522,7 +5525,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "In ～, ～ is in ～. で くにの きせつの ちがいを はなそう",
+          "goalJa": "ビリモと、In ～, ～ is in ～. で くにの きせつの ちがいを はなそう",
           "starterEn": "In Australia, Christmas is in summer! When is Christmas in Japan?",
           "targetExpressions": [
             "In ～, ～ is in ～."
@@ -6010,7 +6013,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "In ～, people ～. で せかいの あいさつを つたえよう",
+          "goalJa": "キコと、In ～, people ～. で せかいの あいさつを つたえよう",
           "starterEn": "In Japan, people bow. Do you know other greetings?",
           "targetExpressions": [
             "In ～, people ～."
@@ -6501,7 +6504,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "In ～, people ～. で せかいの いえや のりものを はなそう",
+          "goalJa": "リコと、In ～, people ～. で せかいの いえや のりものを はなそう",
           "starterEn": "In Venice, people go by boat. What do you think is interesting?",
           "targetExpressions": [
             "In ～, people ～."
@@ -6974,7 +6977,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "In ～, children ～. で せかいの こどもの くらしを はっぴょうしよう",
+          "goalJa": "ハルと、In ～, children ～. で せかいの こどもの くらしを はっぴょうしよう",
           "starterEn": "In Japan, children clean the classroom. What do children do in other countries?",
           "targetExpressions": [
             "In ～, children ～."
@@ -7452,7 +7455,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "I recommend ～. It's ～. で すきな ほんを すすめよう",
+          "goalJa": "リコと、I recommend ～. It's ～. で すきな ほんを すすめよう",
           "starterEn": "I recommend this book. It's exciting. What do you recommend?",
           "targetExpressions": [
             "I recommend ～.",
@@ -7944,7 +7947,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "I recommend ～. It's ～. で おすすめの たべものを つたえよう",
+          "goalJa": "キコと、I recommend ～. It's ～. で おすすめの たべものを つたえよう",
           "starterEn": "I recommend apple pie. It's sweet. What food do you recommend?",
           "targetExpressions": [
             "I recommend ～.",
@@ -8435,7 +8438,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "I recommend ～. You can ～. で まちの おすすめの ばしょを つたえよう（ほんとうの まちの なまえや ばしょの なまえは いわなくて OK）",
+          "goalJa": "キコと、I recommend ～. You can ～. で まちの おすすめの ばしょを つたえよう（ほんとうの まちの なまえや ばしょの なまえは いわなくて OK）",
           "starterEn": "I recommend the park. It's beautiful. What place do you recommend?",
           "targetExpressions": [
             "I recommend ～.",
@@ -8911,7 +8914,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "I recommend ～. と You can ～. で おすすめと りゆうを つたえよう（ばしょの なまえは いわなくて OK）",
+          "goalJa": "ハルと、I recommend ～. と You can ～. で おすすめと りゆうを つたえよう（ばしょの なまえは いわなくて OK）",
           "starterEn": "I recommend the zoo. You can see pandas. What do you recommend? Why?",
           "targetExpressions": [
             "I recommend ～.",
@@ -9409,7 +9412,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "I recommend ～. It's ～. You can ～. で おすすめずかんの 1ページを はっぴょうしよう",
+          "goalJa": "リコと、I recommend ～. It's ～. You can ～. で おすすめずかんの 1ページを はっぴょうしよう",
           "starterEn": "Let's make a recommendation book! I recommend sea turtles. They are cute. What do you recommend?",
           "targetExpressions": [
             "I recommend ～.",
@@ -9901,7 +9904,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "We can ～. と Let's ～. で うみを まもる アイデアを つたえよう",
+          "goalJa": "キコと、We can ～. と Let's ～. で うみを まもる アイデアを つたえよう",
           "starterEn": "The beach is dirty. We can pick up trash. What can we do?",
           "targetExpressions": [
             "We can ～.",
@@ -10389,7 +10392,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "We can ～. と Let's ～. で みずを まもる アイデアを つたえよう",
+          "goalJa": "ハルと、We can ～. と Let's ～. で みずを まもる アイデアを つたえよう",
           "starterEn": "Let's save water! We can turn off the water. What else can we do?",
           "targetExpressions": [
             "We can ～.",
@@ -10881,7 +10884,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "We can ～. と Let's ～. で 3つの R の アイデアを つたえよう",
+          "goalJa": "ハルと、We can ～. と Let's ～. で 3つの R の アイデアを つたえよう",
           "starterEn": "Reduce, reuse, recycle! We can use our own bags. What can you do?",
           "targetExpressions": [
             "We can ～.",
@@ -11372,7 +11375,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "We can ～. と Let's ～. で エネルギーを たいせつにする アイデアを つたえよう",
+          "goalJa": "リコと、We can ～. と Let's ～. で エネルギーを たいせつにする アイデアを つたえよう",
           "starterEn": "Let's save energy! We can turn off the lights. What can you do?",
           "targetExpressions": [
             "We can ～.",
@@ -11871,7 +11874,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "We can ～. と Let's ～. で ちきゅうを まもる アイデアを だそう",
+          "goalJa": "キコと、We can ～. と Let's ～. で ちきゅうを まもる アイデアを だそう",
           "starterEn": "Let's have an idea meeting! Let's use our own bottles. What's your idea?",
           "targetExpressions": [
             "We can ～.",
@@ -12362,7 +12365,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "もんだい → We can ～. → Let's ～. の じゅんで みじかい ていあんを つたえよう",
+          "goalJa": "リコと、もんだい → We can ～. → Let's ～. の じゅんで みじかい ていあんを つたえよう",
           "starterEn": "Let's make a speech! Sea turtles are in danger. We can use eco bags. What's your idea?",
           "targetExpressions": [
             "We can ～.",
@@ -12863,7 +12866,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ワールド10の ひょうげんで クイズを だそう・こたえよう",
+          "goalJa": "ハルと、ワールド10の ひょうげんで クイズを だそう・こたえよう",
           "starterEn": "Welcome to the quiz show! Where do sea turtles live?",
           "targetExpressions": [
             "Where do ～ live?",
@@ -13361,7 +13364,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "Look at this picture. ではじめて、Thank you for listening. で おわる みじかい スピーチを しよう",
+          "goalJa": "リコと、Look at this picture. ではじめて、Thank you for listening. で おわる みじかい スピーチを しよう",
           "starterEn": "Let's practice! Look at this picture. Thank you for listening. Now you try!",
           "targetExpressions": [
             "Look at this picture.",
@@ -13856,7 +13859,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ワールド10の ひょうげん（In ～, people ～. / I recommend ～. / We can ～.）を つなげて はなそう",
+          "goalJa": "キコと、ワールド10の ひょうげん（In ～, people ～. / I recommend ～. / We can ～.）を つなげて はなそう",
           "starterEn": "Let's look back! In Japan, people eat fish. What do you recommend?",
           "targetExpressions": [
             "In ～, people ～.",
@@ -14366,7 +14369,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ワールド10の ことばで ていあんスピーチを しよう（いきもの・せかい・おすすめ・できる こと。ほんとうの なまえや ばしょの なまえは いわなくて OK）",
+          "goalJa": "ビリモと、ワールド10の ことばで ていあんスピーチを しよう（いきもの・せかい・おすすめ・できる こと。ほんとうの なまえや ばしょの なまえは いわなくて OK）",
           "starterEn": "Welcome to the show! We can save the sea. Let's start today! Tell me your idea!",
           "targetExpressions": [
             "We can ～.",

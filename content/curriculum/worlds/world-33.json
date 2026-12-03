@@ -139,7 +139,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の エンバーに しまの かざんの ことを きこう。That mountain is a volcano. や What's that white smoke? を つかって はなして みよう",
+          "goalJa": "ハルが エンバーの やくを するよ。エンバーに しまの かざんの ことを きこう。That mountain is a volcano. や What's that white smoke? を つかって はなして みよう",
           "starterEn": "Let's pretend I'm Ember, the junior safety ranger. Welcome to the Island of Fire! Can you see the big mountain behind the town? Ask me anything about it!",
           "targetExpressions": [
             "That mountain is a volcano.",
@@ -657,7 +657,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の モリ はかせに ちきゅうの そうの ことを きこう。The earth is made of layers. を つかって、いちばん うすい そうや まんなかの そうを たずねよう",
+          "goalJa": "リコが モリ はかせの やくを するよ。モリ はかせに ちきゅうの そうの ことを きこう。The earth is made of layers. を つかって、いちばん うすい そうや まんなかの そうを たずねよう",
           "starterEn": "Let's pretend I'm Dr. Mori. Welcome to the Earth Science Museum! Look at this giant model of the earth. What do you see inside? Ask me about any layer!",
           "targetExpressions": [
             "The earth is made of layers.",
@@ -1159,7 +1159,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の モリ はかせと かざんの もけいの じっけんを しよう。When a volcano erupts, ～. で かざんの しくみを せつめいして みよう",
+          "goalJa": "キコが モリ はかせの やくを するよ。モリ はかせと かざんの もけいの じっけんを しよう。When a volcano erupts, ～. で かざんの しくみを せつめいして みよう",
           "starterEn": "Let's pretend I'm Dr. Mori. Welcome to the science room! Today we'll make a model volcano with baking soda and vinegar. But first, can you tell me what happens when a real volcano erupts?",
           "targetExpressions": [
             "When a volcano erupts, hot lava comes out.",
@@ -1662,7 +1662,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の エンバーと おんせんで はなそう。Volcanoes make hot springs and new islands. を つかって、かざんの めぐみを 2つ いって みよう",
+          "goalJa": "ビリモが エンバーの やくを するよ。エンバーと おんせんで はなそう。Volcanoes make hot springs and new islands. を つかって、かざんの めぐみを 2つ いって みよう",
           "starterEn": "Ahh! Let's pretend I'm Ember. The hot spring feels great today! Did you know that our volcano gives us lots of gifts? Can you tell me one of them?",
           "targetExpressions": [
             "Volcanoes make hot springs and new islands.",
@@ -2166,7 +2166,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の モリ はかせに はっぴょうを きいて もらおう。The earth's crust moves slowly. で プレートの はなしを して、しつもんにも こたえよう",
+          "goalJa": "ハルが モリ はかせの やくを するよ。モリ はかせに はっぴょうを きいて もらおう。The earth's crust moves slowly. で プレートの はなしを して、しつもんにも こたえよう",
           "starterEn": "Let's pretend I'm Dr. Mori. Welcome to the Earth Science Show! I'm so excited to hear your presentation. What will you tell us about the earth today?",
           "targetExpressions": [
             "The earth's crust moves slowly.",
@@ -2673,7 +2673,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の モリ はかせに じしんの しくみを きこう。An earthquake happens when the ground moves. を つかって、じしんが おきる わけを せつめいして みよう",
+          "goalJa": "リコが モリ はかせの やくを するよ。モリ はかせに じしんの しくみを きこう。An earthquake happens when the ground moves. を つかって、じしんが おきる わけを せつめいして みよう",
           "starterEn": "Let's pretend I'm Dr. Mori. Welcome to the earthquake corner! Try pushing these two wooden blocks together. What happens? Can you explain why earthquakes happen?",
           "targetExpressions": [
             "An earthquake happens when the ground moves.",
@@ -3181,7 +3181,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の モリ はかせと てんきの モニターを 見よう。A typhoon brings strong wind and heavy rain. を つかって、たいふうの ときに どう すれば いいかも いって みよう",
+          "goalJa": "キコが モリ はかせの やくを するよ。モリ はかせと てんきの モニターを 見よう。A typhoon brings strong wind and heavy rain. を つかって、たいふうの ときに どう すれば いいかも いって みよう",
           "starterEn": "Let's pretend I'm Dr. Mori. Look at this big screen. Do you see that white swirl of clouds far out at sea? Do you know what it is?",
           "targetExpressions": [
             "A typhoon brings strong wind and heavy rain.",
@@ -3687,7 +3687,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の エンバーと ヒルトップ・パークまで あるこう。If you hear a warning, go to high ground. を つかって、つなみの ときの やくそくを いって みよう",
+          "goalJa": "ビリモが エンバーの やくを するよ。エンバーと ヒルトップ・パークまで あるこう。If you hear a warning, go to high ground. を つかって、つなみの ときの やくそくを いって みよう",
           "starterEn": "Let's pretend I'm Ember. See this green sign with an arrow? It shows the way to high ground. We can walk up to Hilltop Park together! Do you know why this path is important?",
           "targetExpressions": [
             "If you hear a warning, go to high ground.",
@@ -4193,7 +4193,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の エンバーが ほうそうの れんしゅうを するよ。よく きいて、The announcement said to ～. で ないようを つたえよう",
+          "goalJa": "ハルが エンバーの やくを するよ。エンバーが ほうそうの れんしゅうを するよ。よく きいて、The announcement said to ～. で ないようを つたえよう",
           "starterEn": "Let's pretend I'm Ember. Ding-dong! This is a drill. Listen carefully: a strong typhoon is coming tonight, so please stay inside and close your windows. Now, what did the announcement say?",
           "targetExpressions": [
             "The announcement said to stay inside.",
@@ -4708,7 +4708,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の モリ はかせの ぼうさい クイズに こたえよう。What should you do during a typhoon? の ような しつもんを して、You should ～. で こたえて みよう",
+          "goalJa": "リコが モリ はかせの やくを するよ。モリ はかせの ぼうさい クイズに こたえよう。What should you do during a typhoon? の ような しつもんを して、You should ～. で こたえて みよう",
           "starterEn": "Let's pretend I'm Dr. Mori, the quiz master. Welcome to the Disaster Science Quiz! Are you ready? Here's the first question: What should you do during a typhoon?",
           "targetExpressions": [
             "What should you do during a typhoon?",
@@ -5213,7 +5213,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の エンバーと いっしょに ひじょう もちだし ぶくろを つくろう。An emergency kit has ～, ～, and ～. で 入れる ものを ならべて いって みよう",
+          "goalJa": "キコが エンバーの やくを するよ。エンバーと いっしょに ひじょう もちだし ぶくろを つくろう。An emergency kit has ～, ～, and ～. で 入れる ものを ならべて いって みよう",
           "starterEn": "Safety first, fun always! Let's pretend I'm Ember. Here's an empty backpack. We can make an emergency kit together. What should we put in it first?",
           "targetExpressions": [
             "An emergency kit has water, food, and a flashlight.",
@@ -5733,7 +5733,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の エンバーと セーフティ・ハウスの あんぜん チェックを しよう。Make sure ～. を つかって たしかめる ことを いおう。ほんとうの じゅうしょや ばしょは いわなくて いいよ",
+          "goalJa": "ビリモが エンバーの やくを するよ。エンバーと セーフティ・ハウスの あんぜん チェックを しよう。Make sure ～. を つかって たしかめる ことを いおう。ほんとうの じゅうしょや ばしょは いわなくて いいよ",
           "starterEn": "Let's pretend I'm Ember. Welcome to the Safety House, detectives! We can check this home together. What should we make sure of first? Look around and tell me!",
           "targetExpressions": [
             "Make sure you know where the exits are.",
@@ -6249,7 +6249,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の エンバーと おはなしの かぞくの あつまる ばしょを きめよう。Our family meeting place is ～. や By ～. で ばしょを いおう。ほんとうの じゅうしょや ばしょは いわなくて いいよ",
+          "goalJa": "ハルが エンバーの やくを するよ。エンバーと おはなしの かぞくの あつまる ばしょを きめよう。Our family meeting place is ～. や By ～. で ばしょを いおう。ほんとうの じゅうしょや ばしょは いわなくて いいよ",
           "starterEn": "Let's pretend I'm Ember. Here we are at Hilltop Park! Time to make a plan for a pretend family. Where should our story family meet? Look around the park and choose a spot!",
           "targetExpressions": [
             "Our family meeting place is the park.",
@@ -6749,7 +6749,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の モリ博士と そなえの どうぐを くらべよう。Keep ～ in a waterproof bag. や Which is better for ～? を つかって、どうぐの いい ところを いおう",
+          "goalJa": "リコが モリ博士の やくを するよ。モリ博士と そなえの どうぐを くらべよう。Keep ～ in a waterproof bag. や Which is better for ～? を つかって、どうぐの いい ところを いおう",
           "starterEn": "Let's pretend I'm Dr. Mori. Welcome to the museum shop! I have a waterproof bag, a fireproof box, and a big flashlight here. Which one would you put in your emergency kit? Why?",
           "targetExpressions": [
             "Keep your papers in a waterproof bag.",
@@ -7273,7 +7273,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の エンバーに おはなしの かぞくの あんぜん けいかくを はっぴょうしよう。If there's an earthquake, we will ～. Our meeting place is ～. を つかおう。ほんとうの じゅうしょや ばしょは いわなくて いいよ",
+          "goalJa": "キコが エンバーの やくを するよ。エンバーに おはなしの かぞくの あんぜん けいかくを はっぴょうしよう。If there's an earthquake, we will ～. Our meeting place is ～. を つかおう。ほんとうの じゅうしょや ばしょは いわなくて いいよ",
           "starterEn": "Let's pretend I'm Ember. It's Safety Plan Day! I can't wait to hear your plan. Tell me about a pretend family. If there's an earthquake, where will they go?",
           "targetExpressions": [
             "If there's an earthquake, we will go to Hilltop Park. Our meeting place is the big tree.",
@@ -7782,7 +7782,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の エンバーと ひなん くんれんを しよう。Get under a desk and hold on. を つかって、じしんの ときの うごきかたを せつめい しよう",
+          "goalJa": "ビリモが エンバーの やくを するよ。エンバーと ひなん くんれんを しよう。Get under a desk and hold on. を つかって、じしんの ときの うごきかたを せつめい しよう",
           "starterEn": "Let's pretend I'm Ember. This is a drill! Imagine the ground is shaking right now. What do you do first? Tell me step by step!",
           "targetExpressions": [
             "Get under a desk and hold on.",
@@ -8294,7 +8294,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の エンバーと おちついて うごく れんしゅうを しよう。Stay calm. Follow your teacher. や おはしもの やくそく（Don't push, don't run, ～）を いおう",
+          "goalJa": "ハルが エンバーの やくを するよ。エンバーと おちついて うごく れんしゅうを しよう。Stay calm. Follow your teacher. や おはしもの やくそく（Don't push, don't run, ～）を いおう",
           "starterEn": "Let's pretend I'm Ember. The shaking has stopped, and it's time to go outside. Oh, I want to run! What should I do? Can you help me remember the rules?",
           "targetExpressions": [
             "Stay calm. Follow your teacher.",
@@ -8790,7 +8790,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の エンバーと ゆれが おさまった あとの 手じゅんを たしかめよう。First, ～. Then, ～. As soon as ～, ～. で じゅんばんに いって みよう",
+          "goalJa": "リコが エンバーの やくを するよ。エンバーと ゆれが おさまった あとの 手じゅんを たしかめよう。First, ～. Then, ～. As soon as ～, ～. で じゅんばんに いって みよう",
           "starterEn": "Let's pretend I'm Ember. Oh no, my step cards are all mixed up! Can you help me put them in order? What do we do first when the ground shakes?",
           "targetExpressions": [
             "As soon as the shaking stops, go outside carefully.",
@@ -9291,7 +9291,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の エンバーが「もどって いい？」と きいて きたら、Don't go back inside unless an adult says it's safe. を つかって やさしく とめよう",
+          "goalJa": "キコが エンバーの やくを するよ。エンバーが「もどって いい？」と きいて きたら、Don't go back inside unless an adult says it's safe. を つかって やさしく とめよう",
           "starterEn": "Let's pretend I'm Ember. The drill is over, and we're all on the playground. Oh! I left my helmet in the classroom. Can I run back and get it?",
           "targetExpressions": [
             "Don't go back inside unless an adult says it's safe.",
@@ -9801,7 +9801,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の エンバーと いっしょに ひなん くんれんの しかいを しよう。First, ～. As soon as ～, ～. で 手じゅんを じゅんばんに アナウンス しよう",
+          "goalJa": "ビリモが エンバーの やくを するよ。エンバーと いっしょに ひなん くんれんの しかいを しよう。First, ～. As soon as ～, ～. で 手じゅんを じゅんばんに アナウンス しよう",
           "starterEn": "Let's pretend I'm Ember. You are today's hosts! Here's the microphone. The drill starts in one minute. What will you say first? Time to practice!",
           "targetExpressions": [
             "First, get under your desk. As soon as the shaking stops, line up at the door.",
@@ -10304,7 +10304,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の トモおばあちゃんに How can we help? と きいて、We can ～. で できる ことを つたえよう。What can I do? とも きいて みよう",
+          "goalJa": "ハルが トモおばあちゃんの やくを するよ。トモおばあちゃんに How can we help? と きいて、We can ～. で できる ことを つたえよう。What can I do? とも きいて みよう",
           "starterEn": "Let's pretend I'm Grandma Tomo. Hello, dear! Welcome to the volunteer center. We have so many jobs today. There's water to carry and blankets to fold. Would you like to help?",
           "targetExpressions": [
             "How can we help? We can carry water.",
@@ -10807,7 +10807,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の きんじょの おじいさんに Are you OK? Do you need anything? と こえを かけよう。Can I help you ～? で てつだいも もうしでて みよう",
+          "goalJa": "リコが きんじょの おじいさんの やくを するよ。きんじょの おじいさんに Are you OK? Do you need anything? と こえを かけよう。Can I help you ～? で てつだいも もうしでて みよう",
           "starterEn": "Let's pretend I'm an old man who lives next door. Oh, hello there! It was very windy last night. I'm fine, but my garden chairs fell over, and I have a heavy bag of oranges.",
           "targetExpressions": [
             "Are you OK? Do you need anything?",
@@ -11310,7 +11310,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の りょこうしゃに、これは くんれん（drill）だと つたえて、This way, please. The shelter is over there. で ひなんじょへ やさしく あんないしよう",
+          "goalJa": "キコが りょこうしゃの やくを するよ。りょこうしゃに、これは くんれん（drill）だと つたえて、This way, please. The shelter is over there. で ひなんじょへ やさしく あんないしよう",
           "starterEn": "Let's pretend I'm a traveler. Excuse me! I just got off the ferry. I heard an announcement, but I don't understand Japanese. What's happening? Where should I go?",
           "targetExpressions": [
             "This way, please. The shelter is over there.",
@@ -11814,7 +11814,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の トモおばあちゃんに むかしの おはなしを きこう。What happened after ～? と きいて、～ were rebuilt by ～. を つかって まとめて みよう",
+          "goalJa": "ビリモが トモおばあちゃんの やくを するよ。トモおばあちゃんに むかしの おはなしを きこう。What happened after ～? と きいて、～ were rebuilt by ～. を つかって まとめて みよう",
           "starterEn": "Let's pretend I'm Grandma Tomo. Come and sit down, dear. Would you like to hear an old story about our island? It's a made-up story, but it's full of kind people. Ask me anything!",
           "targetExpressions": [
             "Many houses were rebuilt by volunteers.",
@@ -12323,7 +12323,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の まいごの りょこうしゃを Don't worry. I'll show you the way. で あんしん させよう。Are you OK? と きいて、ひなんじょまで あんないしよう",
+          "goalJa": "ハルが まいごの りょこうしゃの やくを するよ。まいごの りょこうしゃを Don't worry. I'll show you the way. で あんしん させよう。Are you OK? と きいて、ひなんじょまで あんないしよう",
           "starterEn": "Let's pretend I'm a traveler. Hello! I'm sorry, I'm a little lost. I heard the drill announcement, but I don't know where the shelter is. Can you help me?",
           "targetExpressions": [
             "Don't worry. I'll show you the way.",
@@ -12835,7 +12835,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の エンバーと いっしょに ぼうさい ポスターを かんがえよう。Be ready! Know your exits! の ような みじかい よびかけを つくって、Make sure ～. で アドバイスも しよう",
+          "goalJa": "リコが エンバーの やくを するよ。エンバーと いっしょに ぼうさい ポスターを かんがえよう。Be ready! Know your exits! の ような みじかい よびかけを つくって、Make sure ～. で アドバイスも しよう",
           "starterEn": "Let's pretend I'm Ember. Hi, poster makers! Safety first, fun always! I'm making a poster for the festival, too. What should I write on it? What should I draw?",
           "targetExpressions": [
             "Be ready! Know your exits!",
@@ -13349,7 +13349,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の やどの スタッフに ひなんカードの てじゅんを せつめいしよう。First, ～. Then, ～. で じゅんばんを いって、Let me check. で たしかめよう",
+          "goalJa": "キコが やどの スタッフの やくを するよ。やどの スタッフに ひなんカードの てじゅんを せつめいしよう。First, ～. Then, ～. で じゅんばんを いって、Let me check. で たしかめよう",
           "starterEn": "Let's pretend I work at this inn. Welcome! Before you go to your room, please look at the safety card on the door. If the alarm rings, what should you do first?",
           "targetExpressions": [
             "Read the instructions. What should you do first?",
@@ -13862,7 +13862,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の トモおばあちゃんに I promise to ～. で ぼうさいの やくそくを つたえよう。ほんとうの じゅうしょや ばしょは いわなくて いいよ",
+          "goalJa": "ビリモが トモおばあちゃんの やくを するよ。トモおばあちゃんに I promise to ～. で ぼうさいの やくそくを つたえよう。ほんとうの じゅうしょや ばしょは いわなくて いいよ",
           "starterEn": "Let's pretend I'm Grandma Tomo. Hello, dear! I'm writing my safety promise today. I promise to check my flashlight every month. What's your safety promise?",
           "targetExpressions": [
             "I promise to check my emergency kit every month.",
@@ -14375,7 +14375,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の モリ はかせに 島で まなんだ ことを つたえよう。When ～, ～. / If ～, ～. / Make sure ～. を つかって まとめて、さいごに おれいも いおう",
+          "goalJa": "ハルが モリ はかせの やくを するよ。モリ はかせに 島で まなんだ ことを つたえよう。When ～, ～. / If ～, ～. / Make sure ～. を つかって まとめて、さいごに おれいも いおう",
           "starterEn": "Let's pretend I'm Dr. Mori. Hello again! Mount Cinder is calm today. Before you leave the island, please tell me: What did you learn here? What will you do when the ground shakes?",
           "targetExpressions": [
             "When the ground shakes, get under a desk. If you hear a warning, go to high ground. Make sure your kit is ready.",
@@ -14890,7 +14890,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の エンバーに フェスティバルの かんそうを きかれたら Know it, prepare for it, and help each other. を つかって こたえよう。ほのおの火山島で いちばん こころに のこった ことも make sure や as soon as で いおう",
+          "goalJa": "リコが エンバーの やくを するよ。エンバーに フェスティバルの かんそうを きかれたら Know it, prepare for it, and help each other. を つかって こたえよう。ほのおの火山島で いちばん こころに のこった ことも make sure や as soon as で いおう",
           "starterEn": "Let's pretend I'm Ember. Safety first, fun always! Welcome to the Safety Festival! What was your favorite part of the Island of Fire? What did you learn here?",
           "targetExpressions": [
             "Know it, prepare for it, and help each other.",

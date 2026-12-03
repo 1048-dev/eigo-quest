@@ -630,7 +630,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ふねの ことを The ship leaves at ～. と いってみよう。じかんを きかれたら こたえてね",
+          "goalJa": "ハルと、ふねの ことを The ship leaves at ～. と いってみよう。じかんを きかれたら こたえてね",
           "starterEn": "Good morning! I'm Haru. Look, here's our ship! What time does it leave?",
           "targetExpressions": [
             "The ship leaves at ～.",
@@ -2147,7 +2147,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "なかまを ひとり えらんで、This is ～. He (She) likes ～. の 2ぶんで しょうかいしよう（ほんとうの なまえは いわなくて OK・ニックネームで OK）",
+          "goalJa": "ハルと、なかまを ひとり えらんで、This is ～. He (She) likes ～. の 2ぶんで しょうかいしよう（ほんとうの なまえは いわなくて OK・ニックネームで OK）",
           "starterEn": "Hello! Welcome to Sunrise Harbor! Who are your friends? Please tell me about them.",
           "targetExpressions": [
             "This is ～.",
@@ -2650,7 +2650,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "かぞくの ひとを ひとり えらんで、My ～ plays (washes) …. と しょうかいしよう（ほんとうの なまえは いわなくて OK）",
+          "goalJa": "リコと、かぞくの ひとを ひとり えらんで、My ～ plays (washes) …. と しょうかいしよう（ほんとうの なまえは いわなくて OK）",
           "starterEn": "Hi! I'm Riko. This is a photo of my family. Do you have a brother or a sister?",
           "targetExpressions": [
             "My brother plays ～.",
@@ -3149,7 +3149,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "おじいちゃんや おばあちゃん（または しりあいの おとな）が すきな ことを My grandma watches ～. のように いってみよう",
+          "goalJa": "キコと、おじいちゃんや おばあちゃん（または しりあいの おとな）が すきな ことを My grandma watches ～. のように いってみよう",
           "starterEn": "Hi, I'm Kiko. My grandma watches birds. What does your grandma or grandpa like?",
           "targetExpressions": [
             "My grandma watches ～.",
@@ -4159,7 +4159,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ねこカフェの ねこに ついて Does he (she) like ～? と しつもんしてみよう。こたえは Yes, she does. / No, he doesn't.",
+          "goalJa": "リコと、ねこカフェの ねこに ついて Does he (she) like ～? と しつもんしてみよう。こたえは Yes, she does. / No, he doesn't.",
           "starterEn": "Welcome to our cat cafe! I'm Riko, and I'm helping here today. Do you have a question about the cats?",
           "targetExpressions": [
             "Does she like ～?",
@@ -4669,7 +4669,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "かぞく（または すきな ひと）を 3ぶんで しょうかいしよう。This is my ～. He (She) ～s. He (She) doesn't ～.（ほんとうの なまえは いわなくて OK）",
+          "goalJa": "キコと、かぞく（または すきな ひと）を 3ぶんで しょうかいしよう。This is my ～. He (She) ～s. He (She) doesn't ～.（ほんとうの なまえは いわなくて OK）",
           "starterEn": "Hi, I'm Kiko! I love posters. Please tell me about your family poster. Who is on it?",
           "targetExpressions": [
             "This is my ～.",
@@ -5172,7 +5172,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "あさ いつも する ことを I always ～. / I usually ～. で 2つ いってみよう",
+          "goalJa": "ハルと、あさ いつも する ことを I always ～. / I usually ～. で 2つ いってみよう",
           "starterEn": "Good morning! I'm Haru. I always brush my teeth after breakfast. What do you always do in the morning?",
           "targetExpressions": [
             "I always ～.",
@@ -5671,7 +5671,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "I sometimes ～. / I never ～. を つかって、じぶんの しゅうかんを 2つ いってみよう",
+          "goalJa": "リコと、I sometimes ～. / I never ～. を つかって、じぶんの しゅうかんを 2つ いってみよう",
           "starterEn": "Hi! I'm Riko. I never forget my notebook. But I sometimes forget my hat. How about you?",
           "targetExpressions": [
             "I sometimes ～.",
@@ -6184,7 +6184,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "パンやさんの 1にちに ついて What time does she ～? と きいてみよう",
+          "goalJa": "キコと、パンやさんの 1にちに ついて What time does she ～? と きいてみよう",
           "starterEn": "Good morning! I'm Kiko. I love this bread. The baker next door makes it. Do you want to ask about her day?",
           "targetExpressions": [
             "What time does she ～?",
@@ -6684,7 +6684,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ほうかごに する ことを はなそう。What do you do after school? と きかれたら こたえて、What about you? と きき かえしてね",
+          "goalJa": "ハルと、ほうかごに する ことを はなそう。What do you do after school? と きかれたら こたえて、What about you? と きき かえしてね",
           "starterEn": "Hi! I'm Haru. After school, I usually play soccer. What do you do after school?",
           "targetExpressions": [
             "I ～ after school.",
@@ -7196,7 +7196,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "じぶんの 1にちを 3〜4ぶんで はなそう。I usually get up at ～. I always ～. I sometimes ～.（じゅうしょや がっこうの なまえは いわなくて OK）",
+          "goalJa": "リコと、じぶんの 1にちを 3〜4ぶんで はなそう。I usually get up at ～. I always ～. I sometimes ～.（じゅうしょや がっこうの なまえは いわなくて OK）",
           "starterEn": "Hi! I'm Riko. Let's make a video! Tell me about your day. What time do you usually get up?",
           "targetExpressions": [
             "I usually get up at ～.",
@@ -7696,7 +7696,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "みなとで はたらく ひとに ついて What does he (she) do? と きいてみよう。こたえは He's a ～.",
+          "goalJa": "キコと、みなとで はたらく ひとに ついて What does he (she) do? と きいてみよう。こたえは He's a ～.",
           "starterEn": "Good morning! I'm Kiko. Look at all the people at the port! Who do you want to ask about?",
           "targetExpressions": [
             "What does he do?",
@@ -8200,7 +8200,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "パンやさんごっこを しよう。Can I help you? と きかれたら、ほしい パンを たのんでね。Where does she work? も きいてみよう",
+          "goalJa": "キコと、パンやさんごっこを しよう。Can I help you? と きかれたら、ほしい パンを たのんでね。Where does she work? も きいてみよう",
           "starterEn": "Good morning! Welcome to the harbor bakery. I'm Kiko, and I'm helping today. Can I help you?",
           "targetExpressions": [
             "Can I help you?",
@@ -8705,7 +8705,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ふねを なおす ひとの しごとを He fixes ～. / He uses ～. で せつめいしよう。わからない ものは What's this called? と きいてね",
+          "goalJa": "ハルと、ふねを なおす ひとの しごとを He fixes ～. / He uses ～. で せつめいしよう。わからない ものは What's this called? と きいてね",
           "starterEn": "Hello! I'm Haru. We're at the shipyard. Look at that man! What does he do?",
           "targetExpressions": [
             "He fixes ～.",
@@ -9211,7 +9211,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "いちばの しごとに ついて Who ～s …? と きいて、～ does. で こたえよう",
+          "goalJa": "リコと、いちばの しごとに ついて Who ～s …? と きいて、～ does. で こたえよう",
           "starterEn": "Hi! I'm Riko. This fish market is so busy! Let's play a quiz. Who catches the fish?",
           "targetExpressions": [
             "Who catches ～?",
@@ -9720,7 +9720,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "とうだいもりさんに インタビューしよう。What do you do every day? / Do you like your job? と きいて、さいごに Thank you for your time! と いおう",
+          "goalJa": "リコと、とうだいもりさんに インタビューしよう。What do you do every day? / Do you like your job? と きいて、さいごに Thank you for your time! と いおう",
           "starterEn": "Hello, reporter! I'm the lighthouse keeper of Sunrise Harbor. What do you want to know about my job?",
           "targetExpressions": [
             "What do you do every day?",
@@ -10228,7 +10228,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "あいての はなしに Really? Me too! / Oh, I see. / Me neither. で あいづちを うとう（すんでいる ばしょの なまえは いわなくて OK）",
+          "goalJa": "ハルと、あいての はなしに Really? Me too! / Oh, I see. / Me neither. で あいづちを うとう（すんでいる ばしょの なまえは いわなくて OK）",
           "starterEn": "Hi! I'm a kid from Sunrise Harbor. I like collecting badges. Do you collect anything?",
           "targetExpressions": [
             "Really? Me too!",
@@ -10725,7 +10725,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "すきな ものを いった あとに How about you? と しつもんを かえそう。2かい いじょう かえしてみてね",
+          "goalJa": "リコと、すきな ものを いった あとに How about you? と しつもんを かえそう。2かい いじょう かえしてみてね",
           "starterEn": "Hi! I'm Riko. I like soccer. How about you? What sport do you like?",
           "targetExpressions": [
             "I like ～. How about you?",
@@ -11210,7 +11210,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "すきな ものを きいたら What kind? / What kind of ～ do you like? と ついかの しつもんを しよう",
+          "goalJa": "キコと、すきな ものを きいたら What kind? / What kind of ～ do you like? と ついかの しつもんを しよう",
           "starterEn": "Hi! I'm Kiko. I love music! What kind of music do you like?",
           "targetExpressions": [
             "What kind of ～ do you like?",
@@ -11695,7 +11695,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ききとれなかったら Sorry? Can you say that again? / Can you speak more slowly, please? と ききかえそう",
+          "goalJa": "ビリモと、ききとれなかったら Sorry? Can you say that again? / Can you speak more slowly, please? と ききかえそう",
           "starterEn": "Hi! I'm Birimo! The wind is so strong today! And I talk super fast when I'm excited. Can you understand me?",
           "targetExpressions": [
             "Sorry? Can you say that again?",
@@ -12198,7 +12198,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "4つの わざ（Really? Me too! / What kind? / How about you? / Sorry?）を つかって、できるだけ ながく おしゃべりしよう（ほんとうの なまえや ばしょは いわなくて OK）",
+          "goalJa": "ハルと、4つの わざ（Really? Me too! / What kind? / How about you? / Sorry?）を つかって、できるだけ ながく おしゃべりしよう（ほんとうの なまえや ばしょは いわなくて OK）",
           "starterEn": "Hi! I'm a kid from Sunrise Harbor. The festival is tomorrow! I have a pet lizard. Do you have a pet?",
           "targetExpressions": [
             "That's cool! What kind?",
@@ -12701,7 +12701,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "みなとの ひと クイズ！Does he (she) ～? と しつもんして、だれの ことか あてよう",
+          "goalJa": "リコと、みなとの ひと クイズ！Does he (she) ～? と しつもんして、だれの ことか あてよう",
           "starterEn": "Welcome to Harbor Quiz Time! I'm thinking of a person in Sunrise Harbor. Ask me yes or no questions!",
           "targetExpressions": [
             "Does he work at ～?",
@@ -13187,7 +13187,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ともだち（キャラクターでも OK）の 1にちを 3ぶんで しょうかいしよう。He gets up at ～. He always ～. Then he ～.（ほんとうの なまえは いわなくて OK）",
+          "goalJa": "キコと、ともだち（キャラクターでも OK）の 1にちを 3ぶんで しょうかいしよう。He gets up at ～. He always ～. Then he ～.（ほんとうの なまえは いわなくて OK）",
           "starterEn": "Hi! I'm Kiko. Let's talk about our friends. Tell me about a friend's day. What time does your friend get up?",
           "targetExpressions": [
             "He gets up at ～.",
@@ -13662,7 +13662,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "えはがきに かく 3ぶんを いってみよう。This town has ～. The people here ～. I love ～.（じぶんの じゅうしょは いわなくて OK）",
+          "goalJa": "リコと、えはがきに かく 3ぶんを いってみよう。This town has ～. The people here ～. I love ～.（じぶんの じゅうしょは いわなくて OK）",
           "starterEn": "Hi! I'm Riko. I'm writing a postcard. What can we write about this town? Let's make three sentences together!",
           "targetExpressions": [
             "This town has ～.",
@@ -14148,7 +14148,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "あさひのみなとまちで あった ひとを ふたり えらんで、She likes ～. / He works at ～. で しょうかいしよう",
+          "goalJa": "ハルと、あさひのみなとまちで あった ひとを ふたり えらんで、She likes ～. / He works at ～. で しょうかいしよう",
           "starterEn": "Hi! I'm Haru. This is our last walk in Sunrise Harbor. Who do you remember? Tell me about someone!",
           "targetExpressions": [
             "She likes ～.",
@@ -14644,7 +14644,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ともだち（キャラクターでも OK）を 4ぶんで しょうかいする スピーチを しよう。さいごは Thank you for listening!（ほんとうの なまえは いわなくて OK）",
+          "goalJa": "ハルと、ともだち（キャラクターでも OK）を 4ぶんで しょうかいする スピーチを しよう。さいごは Thank you for listening!（ほんとうの なまえは いわなくて OK）",
           "starterEn": "Welcome to the World 13 show! I'm Haru. Please tell us about a friend. What does your friend like?",
           "targetExpressions": [
             "My friend ～ loves ～.",

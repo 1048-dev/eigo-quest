@@ -140,7 +140,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "工房の きかいを みて、This machine makes ～. / What does it do? で はたらきを いいあおう",
+          "goalJa": "ハルと、工房の きかいを みて、This machine makes ～. / What does it do? で はたらきを いいあおう",
           "starterEn": "Hi! I'm Haru. Look at this funny machine! What do you think it makes?",
           "targetExpressions": [
             "This machine makes ～.",
@@ -651,7 +651,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "工房の どうぐを ゆびさして、What's this tool? / It's used for ～ing. で つかいみちを せつめいしよう",
+          "goalJa": "リコと、工房の どうぐを ゆびさして、What's this tool? / It's used for ～ing. で つかいみちを せつめいしよう",
           "starterEn": "Hi! I'm Riko. Look at this tool shelf. Pick one tool and tell me what it's used for!",
           "targetExpressions": [
             "What's this tool?",
@@ -1162,7 +1162,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "きかいの つかいかたを きかれたら、Push ～. Then, ～. で 2つの ステップで こたえよう",
+          "goalJa": "キコと、きかいの つかいかたを きかれたら、Push ～. Then, ～. で 2つの ステップで こたえよう",
           "starterEn": "Hi! I'm Kiko. I have a new music box. But I don't know how to use it. Can you help me? How do you use it?",
           "targetExpressions": [
             "How do you use it?",
@@ -1675,7 +1675,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ネジを しめる とき、Like this? / Is this right? と たしかめながら すすめよう",
+          "goalJa": "リコと、ネジを しめる とき、Like this? / Is this right? と たしかめながら すすめよう",
           "starterEn": "Hi! I'm Riko. Let's fix this toy car together. First, hold the screw. Show me. Can you do it?",
           "targetExpressions": [
             "Like this?",
@@ -2191,7 +2191,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "どうぐ あてクイズ。It's used for ～ing. で ヒントを だしたり、Is it used for ～ing? と きいたり しよう",
+          "goalJa": "ハルと、どうぐ あてクイズ。It's used for ～ing. で ヒントを だしたり、Is it used for ～ing? と きいたり しよう",
           "starterEn": "Hi! I'm Haru. Let's play a tool quiz! Here's my hint. It's used for cutting paper. What is it? Then you give me a quiz!",
           "targetExpressions": [
             "It's used for ～ing.",
@@ -2702,7 +2702,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "かみひこうきの つくりかたを First, ～. / Then, ～. で じゅんばんに せつめいしよう",
+          "goalJa": "リコと、かみひこうきの つくりかたを First, ～. / Then, ～. で じゅんばんに せつめいしよう",
           "starterEn": "Hi! I'm Riko. I want to make a paper plane, but I forgot how. Can you tell me the steps? What do I do first?",
           "targetExpressions": [
             "First, fold the paper in half.",
@@ -3215,7 +3215,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ペーパークラフトの つくりかたを First, ～. / Next, ～. / Then, ～. で せつめいしよう",
+          "goalJa": "キコと、ペーパークラフトの つくりかたを First, ～. / Next, ～. / Then, ～. で せつめいしよう",
           "starterEn": "Hi! I'm Kiko. Let's make a paper crown! I have paper, scissors and glue. What do we do first? And next?",
           "targetExpressions": [
             "First, ～.",
@@ -3728,7 +3728,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "からくり人形の しあげを First / Next / Then / Finally で せつめいして、うごいたら Finally, it works! と いおう",
+          "goalJa": "ビリモと、からくり人形の しあげを First / Next / Then / Finally で せつめいして、うごいたら Finally, it works! と いおう",
           "starterEn": "Hi! I'm Birimo. Our karakuri doll needs the last steps. Can you tell me the steps in order? What's the last step?",
           "targetExpressions": [
             "First, put the gears in.",
@@ -4242,7 +4242,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "うまく いかなかった ことを It didn't work. で つたえて、What went wrong? / Let's try again. で もう いちど ちょうせんしよう",
+          "goalJa": "ハルと、うまく いかなかった ことを It didn't work. で つたえて、What went wrong? / Let's try again. で もう いちど ちょうせんしよう",
           "starterEn": "Hi! I'm Haru. Oh no, my paper boat sank in the water! It didn't work. What should I do?",
           "targetExpressions": [
             "It didn't work.",
@@ -4758,7 +4758,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "かんたんな ものの つくりかたを First / Next / Then / Finally の 4つの ステップで はっぴょうしよう。ほんとうの なまえは いわなくて OK",
+          "goalJa": "リコと、かんたんな ものの つくりかたを First / Next / Then / Finally の 4つの ステップで はっぴょうしよう。ほんとうの なまえは いわなくて OK",
           "starterEn": "Hi! I'm Riko. Welcome to the How-To Show! What will you show us today? Please tell us the steps.",
           "targetExpressions": [
             "Today, I'll show you how to make ～.",
@@ -5255,7 +5255,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "工房の あんぜんの きまりを You have to ～. で つたえよう。Do I have to ～? と きかれたら Yes, you do. で こたえよう",
+          "goalJa": "リコと、工房の あんぜんの きまりを You have to ～. で つたえよう。Do I have to ～? と きかれたら Yes, you do. で こたえよう",
           "starterEn": "Hi! I'm Riko. Let's pretend I'm new here. What do I have to do first?",
           "targetExpressions": [
             "You have to wear goggles.",
@@ -5766,7 +5766,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "あぶない ものの まえで、You must not ～. / You must ～. で ともだちに ちゅういしよう",
+          "goalJa": "ビリモと、あぶない ものの まえで、You must not ～. / You must ～. で ともだちに ちゅういしよう",
           "starterEn": "Hi! I'm Birimo. Oh, look! There's a hot iron on the table. A little boy wants to touch it. What should I tell him?",
           "targetExpressions": [
             "You must not touch it.",
@@ -6274,7 +6274,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "あせっている ともだちに You don't have to hurry. / Take your time. と やさしく こえを かけよう",
+          "goalJa": "ハルと、あせっている ともだちに You don't have to hurry. / Take your time. と やさしく こえを かけよう",
           "starterEn": "Hi! I'm Haru. I'm making a birthday card, but it's taking so long! I'm worried. What do you think?",
           "targetExpressions": [
             "You don't have to hurry.",
@@ -6783,7 +6783,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "工房の おやかたに May I use ～? と ていねいに きいて、どうぐを かりよう。かりたら Thank you! と いおう",
+          "goalJa": "リコと、工房の おやかたに May I use ～? と ていねいに きいて、どうぐを かりよう。かりたら Thank you! と いおう",
           "starterEn": "Hi! I'm Riko. Let's pretend I'm the workshop master. These are my tools. Do you need anything?",
           "targetExpressions": [
             "May I use this ～?",
@@ -7301,7 +7301,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "工房や きょうしつの きまりを We must ～. / We have to ～. / We should ～. で 3つ かんがえよう",
+          "goalJa": "キコと、工房や きょうしつの きまりを We must ～. / We have to ～. / We should ～. で 3つ かんがえよう",
           "starterEn": "Hi! I'm Kiko. Let's make a rules poster for our classroom. What's rule number one?",
           "targetExpressions": [
             "We must ～.",
@@ -7815,7 +7815,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "つかれた ともだちや かぜを ひいた ともだちに You should ～. / You shouldn't ～. で アドバイスしよう",
+          "goalJa": "ビリモと、つかれた ともだちや かぜを ひいた ともだちに You should ～. / You shouldn't ～. で アドバイスしよう",
           "starterEn": "Hi! I'm Birimo. I worked all day, and now my head feels heavy. I'm so tired. What should I do?",
           "targetExpressions": [
             "You look tired.",
@@ -8328,7 +8328,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "すきな ゲームの ルールを First, you have to ～. / Then, you can ～. / You must not ～. で せつめいしよう",
+          "goalJa": "ハルと、すきな ゲームの ルールを First, you have to ～. / Then, you can ～. / You must not ～. で せつめいしよう",
           "starterEn": "Hi! I'm Haru. I want to play your favorite game. But I don't know the rules. Can you teach me? What do I have to do first?",
           "targetExpressions": [
             "First, you have to ～.",
@@ -8838,7 +8838,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "すごろくで あそびながら It's your turn. / Whose turn is it? / You can move ～ spaces. と いいあおう",
+          "goalJa": "リコと、すごろくで あそびながら It's your turn. / Whose turn is it? / You can move ～ spaces. と いいあおう",
           "starterEn": "Hi! I'm Riko. Let's play a board game! I rolled a four. One, two, three, four. Now, whose turn is it?",
           "targetExpressions": [
             "It's your turn.",
@@ -9354,7 +9354,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ゲームで ずるいと おもったとき、That's not fair! / Let's check the rules. と おだやかに はなしあおう。あやまられたら It's OK. と いおう",
+          "goalJa": "ハルと、ゲームで ずるいと おもったとき、That's not fair! / Let's check the rules. と おだやかに はなしあおう。あやまられたら It's OK. と いおう",
           "starterEn": "Hi! I'm Haru. Let's play cards. Oh, look, I took three cards, but the rule says two! Hehe. What do you say?",
           "targetExpressions": [
             "That's not fair!",
@@ -9868,7 +9868,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "じぶんで かんがえた ゲームを In our game, you have to ～. / The first player ～ wins. で しょうかいしよう。ほんとうの なまえは いわなくて OK",
+          "goalJa": "ビリモと、じぶんで かんがえた ゲームを In our game, you have to ～. / The first player ～ wins. で しょうかいしよう。ほんとうの なまえは いわなくて OK",
           "starterEn": "Hi! I'm Birimo. I heard you made an original game! What's it called? What do players have to do?",
           "targetExpressions": [
             "In our game, you have to ～.",
@@ -10381,7 +10381,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "すきな はつめいを えらんで、～ helps people ～. で なにに やくだつか せつめいしよう",
+          "goalJa": "ハルと、すきな はつめいを えらんで、～ helps people ～. で なにに やくだつか せつめいしよう",
           "starterEn": "Hi! I'm Haru. I think inventions are amazing. What's your favorite invention? How does it help people?",
           "targetExpressions": [
             "The ～ helps people ～.",
@@ -10896,7 +10896,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "じぶんの ゆめの きかいを My machine can ～. / It has ～. / It can also ～. で せつめいしよう。ほんとうの なまえは いわなくて OK",
+          "goalJa": "リコと、じぶんの ゆめの きかいを My machine can ～. / It has ～. / It can also ～. で せつめいしよう。ほんとうの なまえは いわなくて OK",
           "starterEn": "Hi! I'm Riko. If you could make any machine, what would it be? Tell me about your dream machine!",
           "targetExpressions": [
             "My machine can ～.",
@@ -11409,7 +11409,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "きかいの つかいかたを You can ～ by ～ing. で せつめいしよう",
+          "goalJa": "キコと、きかいの つかいかたを You can ～ by ～ing. で せつめいしよう",
           "starterEn": "Hi! I'm Kiko. Wow, what a cool machine! I want to try it. How can I start it? How can I stop it?",
           "targetExpressions": [
             "You can start it by ～ing.",
@@ -11919,7 +11919,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "いえに ある ものを えらんで、We can reuse ～. / We can remake it into ～. で リサイクルの アイデアを いおう",
+          "goalJa": "ビリモと、いえに ある ものを えらんで、We can reuse ～. / We can remake it into ～. で リサイクルの アイデアを いおう",
           "starterEn": "Hi! I'm Birimo. I have an empty milk carton and some old newspapers. I want to throw them away. Do you have a better idea?",
           "targetExpressions": [
             "We can reuse ～.",
@@ -12435,7 +12435,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "じぶんの はつめいを This is my invention. It's used for ～ing. / You can use it by ～ing. で はっぴょうし、しつもんに こたえよう。ほんとうの なまえは いわなくて OK",
+          "goalJa": "ハルと、じぶんの はつめいを This is my invention. It's used for ～ing. / You can use it by ～ing. で はっぴょうし、しつもんに こたえよう。ほんとうの なまえは いわなくて OK",
           "starterEn": "Hi! I'm Haru. Welcome to the Invention Fair! What did you invent? Please tell me about it!",
           "targetExpressions": [
             "This is my invention.",
@@ -12960,7 +12960,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "なぞときの はこを あける てじゅんを Squeeze it. / Turn it. / Pull it. で つたえ、こまったら What should we do next? と そうだんしよう",
+          "goalJa": "リコと、なぞときの はこを あける てじゅんを Squeeze it. / Turn it. / Pull it. で つたえ、こまったら What should we do next? と そうだんしよう",
           "starterEn": "Hi! I'm Riko. I have a puzzle box, but I can't open it. Here's the hint: squeeze, turn, pull. Can you tell me what to do?",
           "targetExpressions": [
             "Squeeze it.",
@@ -13482,7 +13482,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "こわれた ものを みて、What should we do? と きいたり、We should ～. / We have to ～. で アイデアを だしたり しよう",
+          "goalJa": "キコと、こわれた ものを みて、What should we do? と きいたり、We should ～. / We have to ～. で アイデアを だしたり しよう",
           "starterEn": "Hi! I'm Kiko. Oh no, my old music box stopped working. It's broken. What should we do?",
           "targetExpressions": [
             "It's broken.",
@@ -14006,7 +14006,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "かんたんな ものの つくりかたを How to make ～: First, ～. Next, ～. Then, ～. Finally, ～. の カードに しよう",
+          "goalJa": "ビリモと、かんたんな ものの つくりかたを How to make ～: First, ～. Next, ～. Then, ～. Finally, ～. の カードに しよう",
           "starterEn": "Hi! I'm Birimo. I want to make something fun, but I need a how-to card. What can you teach me? What's the title?",
           "targetExpressions": [
             "How to make ～:",
@@ -14538,7 +14538,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "かたづけの てじゅんを First / Next / Finally で いい、have to / must / should / don't have to を つかいわけよう",
+          "goalJa": "ハルと、かたづけの てじゅんを First / Next / Finally で いい、have to / must / should / don't have to を つかいわけよう",
           "starterEn": "Hi! I'm Haru. Our room is so messy after craft time! What do we have to do? What should we do first?",
           "targetExpressions": [
             "First, we have to ～.",
@@ -15069,7 +15069,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ワールド19 で ならった いいかた（It's used for ～ing. / You can ～ by ～ing. / First, ～.）で、ゆめの きかいを はっぴょうしよう。ほんとうの なまえは いわなくて OK",
+          "goalJa": "リコと、ワールド19 で ならった いいかた（It's used for ～ing. / You can ～ by ～ing. / First, ～.）で、ゆめの きかいを はっぴょうしよう。ほんとうの なまえは いわなくて OK",
           "starterEn": "Hi! I'm Riko. Welcome to the invention show! Please tell me about your dream machine. What's it used for? How do you use it?",
           "targetExpressions": [
             "We made ～ together!",

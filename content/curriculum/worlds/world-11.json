@@ -125,11 +125,14 @@
           }
         ],
         "aiTask": {
-          "goalJa": "What's your best memory? と きかれたら My best memory is ～. で こたえよう",
+          "goalJa": "ハルと、What's your best memory? と きかれたら My best memory is ～. で こたえよう",
           "starterEn": "Let's make an album! My best memory is our school trip. What's your best memory?",
           "targetExpressions": [
             "What's your best memory?",
             "My best memory is ～."
+          ],
+          "examples": [
+            "My best memory is the sports day."
           ]
         }
       },
@@ -613,7 +616,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "My best memory is ～. と I enjoyed ～. で いちばんの おもいでを つたえよう",
+          "goalJa": "リコと、My best memory is ～. と I enjoyed ～. で いちばんの おもいでを つたえよう",
           "starterEn": "This is a sports day photo. My best memory is sports day. What's your best memory?",
           "targetExpressions": [
             "My best memory is ～.",
@@ -1101,7 +1104,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "What did you do? と きかれたら We visited ～. のように した ことを つたえよう（ばしょの なまえは いわなくて OK）",
+          "goalJa": "ビリモと、What did you do? と きかれたら We visited ～. のように した ことを つたえよう（ばしょの なまえは いわなくて OK）",
           "starterEn": "I visited a big zoo on my trip. What did you do on your trip?",
           "targetExpressions": [
             "What did you do?",
@@ -1591,7 +1594,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "This is me at ～. と した こと（-ed）で アルバムの しゃしんを しょうかいしよう",
+          "goalJa": "キコと、This is me at ～. と した こと（-ed）で アルバムの しゃしんを しょうかいしよう",
           "starterEn": "This is me at the music festival. I danced with my friends. Tell me about your photo!",
           "targetExpressions": [
             "This is me at ～.",
@@ -2084,7 +2087,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "そつぎょうアルバムに のせる いちばんの おもいでを、My best memory is ～. と した こと（-ed）で つたえよう",
+          "goalJa": "ハルと、そつぎょうアルバムに のせる いちばんの おもいでを、My best memory is ～. と した こと（-ed）で つたえよう",
           "starterEn": "Let's finish our album! My best memory is the school trip. What's your best memory?",
           "targetExpressions": [
             "My best memory is ～.",
@@ -2572,7 +2575,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "We had ～. と It was ～. で がっこうの ぎょうじの ことを つたえよう",
+          "goalJa": "リコと、We had ～. と It was ～. で がっこうの ぎょうじの ことを つたえよう",
           "starterEn": "We had sports day. It was exciting. What school event did you have?",
           "targetExpressions": [
             "We had ～.",
@@ -3058,7 +3061,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "～ was ～. / ～ were ～. で ぎょうじの ようすを つたえよう",
+          "goalJa": "キコと、～ was ～. / ～ were ～. で ぎょうじの ようすを つたえよう",
           "starterEn": "The races were exciting. The dance was beautiful. How was your school event?",
           "targetExpressions": [
             "～ were ～.",
@@ -3544,7 +3547,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "We had ～. と ～ said, ～. で ぎょうじと いわれた ことを つたえよう",
+          "goalJa": "リコと、We had ～. と ～ said, ～. で ぎょうじと いわれた ことを つたえよう",
           "starterEn": "We had a chorus contest. Our teacher said, \"Well done!\" What event did you have?",
           "targetExpressions": [
             "We had ～.",
@@ -4029,7 +4032,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "There was ～. / There were ～. で ぎょうじの ようすを くわしく つたえよう",
+          "goalJa": "ハルと、There was ～. / There were ～. で ぎょうじの ようすを くわしく つたえよう",
           "starterEn": "There were many people at the festival. There was a big stage. What was there at your event?",
           "targetExpressions": [
             "There was ～.",
@@ -4521,7 +4524,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "We had ～. It was ～. There were ～. で ぎょうじの ニュースを つたえよう（ほんとうの がっこうの なまえは いわなくて OK）",
+          "goalJa": "リコと、We had ～. It was ～. There were ～. で ぎょうじの ニュースを つたえよう（ほんとうの がっこうの なまえは いわなくて OK）",
           "starterEn": "Let's make a newspaper! We had sports day. It was exciting. Tell me about your school event!",
           "targetExpressions": [
             "We had ～.",
@@ -5015,7 +5018,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "What do you want to be? と きかれたら I want to be ～. で しょうらいの ゆめを つたえよう",
+          "goalJa": "キコと、What do you want to be? と きかれたら I want to be ～. で しょうらいの ゆめを つたえよう",
           "starterEn": "Let's talk about dreams! I want to be a singer. What do you want to be?",
           "targetExpressions": [
             "What do you want to be?",
@@ -5515,7 +5518,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "I want to be ～. Because ～. で ゆめと りゆうを つたえよう",
+          "goalJa": "ビリモと、I want to be ～. Because ～. で ゆめと りゆうを つたえよう",
           "starterEn": "I want to be a baker. Because I like bread. What do you want to be? Why?",
           "targetExpressions": [
             "I want to be ～.",
@@ -6005,7 +6008,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "I want to be ～. と I practice ～ every day. で ゆめと がんばって いる ことを つたえよう",
+          "goalJa": "ハルと、I want to be ～. と I practice ～ every day. で ゆめと がんばって いる ことを つたえよう",
           "starterEn": "I want to be a fast runner. I practice running every day. What do you practice?",
           "targetExpressions": [
             "I want to be ～.",
@@ -6493,7 +6496,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "taller・faster などの -er（もっと）や When I'm older, ～. で みらいの じぶんの ことを つたえよう",
+          "goalJa": "リコと、taller・faster などの -er（もっと）や When I'm older, ～. で みらいの じぶんの ことを つたえよう",
           "starterEn": "When I'm older, I want to be a teacher. What do you want to be when you're older?",
           "targetExpressions": [
             "I want to run faster.",
@@ -6995,7 +6998,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ゆめラジオの インタビューに I want to be ～. Because ～. で こたえよう（ほんとうの なまえは いわなくて OK、ニックネームで OK）",
+          "goalJa": "キコと、ゆめラジオの インタビューに I want to be ～. Because ～. で こたえよう（ほんとうの なまえは いわなくて OK、ニックネームで OK）",
           "starterEn": "Welcome to Dream Radio! I want to be a singer. Because I like music. What do you want to be?",
           "targetExpressions": [
             "I want to be ～.",
@@ -7486,7 +7489,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "What club do you want to join? と きかれたら I want to join ～. で はいりたい ぶかつを つたえよう（ほんとうの がっこうの なまえは いわなくて OK）",
+          "goalJa": "ハルと、What club do you want to join? と きかれたら I want to join ～. で はいりたい ぶかつを つたえよう（ほんとうの がっこうの なまえは いわなくて OK）",
           "starterEn": "Junior high is coming soon! I want to join the basketball team. What club do you want to join?",
           "targetExpressions": [
             "What club do you want to join?",
@@ -7976,7 +7979,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "I want to ～. で ちゅうがっこうで したい ことを つたえよう",
+          "goalJa": "ハルと、I want to ～. で ちゅうがっこうで したい ことを つたえよう",
           "starterEn": "In junior high school, I want to study English hard. What do you want to do?",
           "targetExpressions": [
             "I want to ～.",
@@ -8465,7 +8468,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "～ is the biggest club. や It's fun. で ぶかつを しょうかいしよう",
+          "goalJa": "リコと、～ is the biggest club. や It's fun. で ぶかつを しょうかいしよう",
           "starterEn": "The soccer club is the biggest club. It's fun! What club do you like?",
           "targetExpressions": [
             "～ is the biggest club.",
@@ -8954,7 +8957,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "the happiest・the funniest などの -est で たいけんにゅうぶの かんそうを つたえよう",
+          "goalJa": "キコと、the happiest・the funniest などの -est で たいけんにゅうぶの かんそうを つたえよう",
           "starterEn": "This is the happiest day! I tried badminton. What club do you want to try?",
           "targetExpressions": [
             "This is the happiest day.",
@@ -9443,7 +9446,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "I want to join ～. Because ～. で ぶかつ しょうかいを しよう（ほんとうの がっこうの なまえは いわなくて OK）",
+          "goalJa": "リコと、I want to join ～. Because ～. で ぶかつ しょうかいを しよう（ほんとうの がっこうの なまえは いわなくて OK）",
           "starterEn": "I want to join the tennis team. Because I like tennis. What club do you want to join? Why?",
           "targetExpressions": [
             "I want to join ～.",
@@ -9932,7 +9935,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "Thank you for ～. で ありがとうの きもちを つたえよう（ほんとうの なまえは いわなくて OK）",
+          "goalJa": "ハルと、Thank you for ～. で ありがとうの きもちを つたえよう（ほんとうの なまえは いわなくて OK）",
           "starterEn": "Let's say thank you! Thank you for your help. What do you want to say thank you for?",
           "targetExpressions": [
             "Thank you for ～.",
@@ -10419,7 +10422,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "I would like to ～. と Thank you for ～. で ていねいに かんしゃを つたえよう",
+          "goalJa": "リコと、I would like to ～. と Thank you for ～. で ていねいに かんしゃを つたえよう",
           "starterEn": "Hello! I would like to say thank you. Thank you for playing with me. What would you like to say?",
           "targetExpressions": [
             "I would like to ～.",
@@ -10906,7 +10909,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "Thank you for ～. に because ～. で りゆうを つけて つたえよう",
+          "goalJa": "ハルと、Thank you for ～. に because ～. で りゆうを つけて つたえよう",
           "starterEn": "Thank you for being my friend. I'm happy because you always listen to me. Why are you happy today?",
           "targetExpressions": [
             "Thank you for ～.",
@@ -11398,7 +11401,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "Thank you for ～. と Because of you, I could ～. で せんせいへの メッセージを つくろう（ほんとうの せんせいの なまえは いわなくて OK）",
+          "goalJa": "ビリモと、Thank you for ～. と Because of you, I could ～. で せんせいへの メッセージを つくろう（ほんとうの せんせいの なまえは いわなくて OK）",
           "starterEn": "Let's make a message for our teacher. Because of you, I could speak English. What's your message?",
           "targetExpressions": [
             "Thank you for ～.",
@@ -11892,7 +11895,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ありがとうパーティーで、Thank you for ～. と I would like to ～. で メッセージを つたえよう（ほんとうの なまえは いわなくて OK）",
+          "goalJa": "ハルと、ありがとうパーティーで、Thank you for ～. と I would like to ～. で メッセージを つたえよう（ほんとうの なまえは いわなくて OK）",
           "starterEn": "Welcome to the thank-you party! Thank you for coming. What message would you like to give?",
           "targetExpressions": [
             "Thank you for ～.",
@@ -12385,7 +12388,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "おもいで → ゆめ → りゆう の じゅんで ゆめの スピーチを つくろう",
+          "goalJa": "リコと、おもいで → ゆめ → りゆう の じゅんで ゆめの スピーチを つくろう",
           "starterEn": "My best memory is sports day. My dream is to be a teacher. Because I want to teach children. What's your dream?",
           "targetExpressions": [
             "My dream is to be ～.",
@@ -12877,7 +12880,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "He wants to be ～. / She wants to be ～. で ゆめクイズを だそう（ほんとうの なまえは いわなくて OK）",
+          "goalJa": "ビリモと、He wants to be ～. / She wants to be ～. で ゆめクイズを だそう（ほんとうの なまえは いわなくて OK）",
           "starterEn": "Quiz time! She wants to be a teacher. Who is she? Now, can you make a quiz for me?",
           "targetExpressions": [
             "He wants to be ～.",
@@ -13375,7 +13378,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "Let me tell you about my dream. で はじめて Thank you for listening. で おわる スピーチを れんしゅうしよう",
+          "goalJa": "キコと、Let me tell you about my dream. で はじめて Thank you for listening. で おわる スピーチを れんしゅうしよう",
           "starterEn": "Let's practice! Let me tell you about my dream. I want to be a singer. Now it's your turn!",
           "targetExpressions": [
             "Let me tell you about my dream.",
@@ -13876,7 +13879,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "おもいで・ゆめ・ぶかつ・ありがとうを つなげて はなそう（ほんとうの なまえや がっこうの なまえは いわなくて OK）",
+          "goalJa": "ハルと、おもいで・ゆめ・ぶかつ・ありがとうを つなげて はなそう（ほんとうの なまえや がっこうの なまえは いわなくて OK）",
           "starterEn": "Let's walk around the city! My best memory is the school trip. I want to be a soccer player. What about you?",
           "targetExpressions": [
             "My best memory is ～.",
@@ -14391,7 +14394,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ワールド11の ことばで ゆめの スピーチを しよう（おもいで・ゆめ・ぶかつ・ありがとう。ほんとうの なまえや がっこうの なまえは いわなくて OK）",
+          "goalJa": "リコと、ワールド11の ことばで ゆめの スピーチを しよう（おもいで・ゆめ・ぶかつ・ありがとう。ほんとうの なまえや がっこうの なまえは いわなくて OK）",
           "starterEn": "Welcome to the show! My best memory is sports day. My dream is to be a teacher. Tell me your dream!",
           "targetExpressions": [
             "My best memory is ～.",

@@ -146,7 +146,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の スカイに くうこうを あんない して もらおう。Planes leave for every corner of the world. を つかって、いつか いって みたい ところを はなそう",
+          "goalJa": "キコが スカイの やくを するよ。スカイに くうこうを あんない して もらおう。Planes leave for every corner of the world. を つかって、いつか いって みたい ところを はなそう",
           "starterEn": "Let's pretend I'm Skye, the junior guide of the Airport of Wings. Every trip is a story! Look out the big window. What can you see? Where would you like to fly someday?",
           "targetExpressions": [
             "Planes leave for every corner of the world.",
@@ -654,7 +654,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の チェックインの かかりの 人に I'd like to check in, please. と いって チェックイン しよう。パスポートを 見せて、あずける にもつの かずも いおう",
+          "goalJa": "ビリモが チェックインの かかりの 人の やくを するよ。チェックインの かかりの 人に I'd like to check in, please. と いって チェックイン しよう。パスポートを 見せて、あずける にもつの かずも いおう",
           "starterEn": "Let's pretend I'm your check-in clerk. Good morning, and welcome to the Airport of Wings! How can I help you?",
           "targetExpressions": [
             "I'd like to check in, please.",
@@ -1163,7 +1163,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の チェックインの かかりの 人に Would you like a window seat or an aisle seat? と きかれたら、すきな せきと その りゆうを いおう",
+          "goalJa": "ハルが チェックインの かかりの 人の やくを するよ。チェックインの かかりの 人に Would you like a window seat or an aisle seat? と きかれたら、すきな せきと その りゆうを いおう",
           "starterEn": "Let's pretend I'm your check-in clerk. Thank you for waiting! Now it's time to choose your seat. Would you like a window seat or an aisle seat?",
           "targetExpressions": [
             "Would you like a window seat or an aisle seat?",
@@ -1674,7 +1674,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の くうこうの アナウンサーの ほうそうを きいて、Flight 205 is now boarding at gate 23B. の ように じぶんの びんと ゲートを いいなおそう",
+          "goalJa": "リコが くうこうの アナウンサーの ほうそうの やくを するよ。くうこうの アナウンサーの ほうそうを きいて、Flight 205 is now boarding at gate 23B. の ように じぶんの びんと ゲートを いいなおそう",
           "starterEn": "Let's pretend I'm the airport announcer. Good morning, passengers! Flight 205 is now boarding at gate 23B. Can you tell me which flight is boarding and where?",
           "targetExpressions": [
             "Flight 205 is now boarding at gate 23B.",
@@ -2169,7 +2169,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の くうこうの スタッフに Excuse me. Do you know where gate 23B is? と ていねいに きいて、おしえて もらったら お礼を いおう",
+          "goalJa": "キコが くうこうの スタッフの やくを するよ。くうこうの スタッフに Excuse me. Do you know where gate 23B is? と ていねいに きいて、おしえて もらったら お礼を いおう",
           "starterEn": "Let's pretend I work at the airport. Hello there! You look a little lost. Can I help you find something?",
           "targetExpressions": [
             "Excuse me. Do you know where gate 23B is?",
@@ -2659,7 +2659,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の きゃくしつじょうむいんさんに Could I have some water, please? の ように、ほしい ものを ていねいに たのもう。もうふや ジュースも たのんで みよう",
+          "goalJa": "ビリモが きゃくしつじょうむいんさんの やくを するよ。きゃくしつじょうむいんさんに Could I have some water, please? の ように、ほしい ものを ていねいに たのもう。もうふや ジュースも たのんで みよう",
           "starterEn": "Let's pretend I'm a flight attendant. Hello! Welcome aboard Flight 205. Is there anything I can get for you?",
           "targetExpressions": [
             "Could I have some water, please?",
@@ -3147,7 +3147,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の にゅうこく しんさかんの しつもんに What's the purpose of your visit? Sightseeing. の ように こたえよう。なんにち いるかと、どこに とまるかも いおう。ほんとうの なまえや じゅうしょは いわなくて いいよ（ものがたりの なまえで いいよ）",
+          "goalJa": "ハルが にゅうこくの やくを するよ。にゅうこく しんさかんの しつもんに What's the purpose of your visit? Sightseeing. の ように こたえよう。なんにち いるかと、どこに とまるかも いおう。ほんとうの なまえや じゅうしょは いわなくて いいよ（ものがたりの なまえで いいよ）",
           "starterEn": "Let's pretend I'm an immigration officer. Hello, and welcome to Skyport International Airport! I just have a few simple questions. What's the purpose of your visit?",
           "targetExpressions": [
             "What's the purpose of your visit? Sightseeing.",
@@ -3635,7 +3635,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の のりつぎ カウンターの 人に How do I transfer to my next flight? と きいて、ブライトウォーター行きの びんの ゲートと じかんを たしかめよう",
+          "goalJa": "リコが のりつぎ カウンターの やくを するよ。のりつぎ カウンターの 人に How do I transfer to my next flight? と きいて、ブライトウォーター行きの びんの ゲートと じかんを たしかめよう",
           "starterEn": "Let's pretend I work at the transfer desk at Skyport. Hello! You look like you have a connecting flight. How can I help you?",
           "targetExpressions": [
             "How do I transfer to my next flight?",
@@ -4122,7 +4122,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の りょうがえじょの 人に I'd like to change some yen, please. と いって りょうがえ しよう。コインも たのんで、さいごに いっしょに かぞえよう",
+          "goalJa": "キコが りょうがえじょの 人の やくを するよ。りょうがえじょの 人に I'd like to change some yen, please. と いって りょうがえ しよう。コインも たのんで、さいごに いっしょに かぞえよう",
           "starterEn": "Let's pretend I work at the currency exchange counter. Hello! Today's rate is on the board above me. How can I help you?",
           "targetExpressions": [
             "I'd like to change some yen, please.",
@@ -4617,7 +4617,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の スカイと 1,000かいめを おいわい しよう。We've arrived! This is our 1,000th lesson! と いって、くうこうで いちばん たのしかった ことも はなそう",
+          "goalJa": "ビリモが スカイの やくを するよ。スカイと 1,000かいめを おいわい しよう。We've arrived! This is our 1,000th lesson! と いって、くうこうで いちばん たのしかった ことも はなそう",
           "starterEn": "Let's pretend I'm Skye. Welcome to Brightwater! Congratulations on your 1,000th lesson! I flew all the way here to see you. How was your trip? What was the best part?",
           "targetExpressions": [
             "We've arrived! This is our 1,000th lesson!",
@@ -5108,7 +5108,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の リーさん（ホテルの フロントの 人）に I have a reservation under the name Haru. と いって チェックイン しよう。ほんとうの なまえや じゅうしょは いわなくて いいよ（ものがたりの なまえで いいよ）",
+          "goalJa": "ハルが リーさんの やくを するよ。リーさん（ホテルの フロントの 人）に I have a reservation under the name Haru. と いって チェックイン しよう。ほんとうの なまえや じゅうしょは いわなくて いいよ（ものがたりの なまえで いいよ）",
           "starterEn": "Let's pretend I'm Mr. Lee at the front desk. Good evening, and welcome to the Seagull Hotel! Do you have a reservation with us tonight?",
           "targetExpressions": [
             "I have a reservation under the name Haru.",
@@ -5601,7 +5601,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の リーさんに でんわで ていねいに たのもう。Would you mind ～ing? と Could I have ～, please? を つかって、へやで ほしい ものや して ほしい ことを つたえよう",
+          "goalJa": "リコが リーさんの やくを するよ。リーさんに でんわで ていねいに たのもう。Would you mind ～ing? と Could I have ～, please? を つかって、へやで ほしい ものや して ほしい ことを つたえよう",
           "starterEn": "Let's pretend I'm Mr. Lee. Hello, this is the front desk. How is your room? Is there anything I can do for you?",
           "targetExpressions": [
             "Would you mind opening the window?",
@@ -6092,7 +6092,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の リーさんに Do you know where ～ is? や Could you tell me how to ～? で ていねいに みちを きこう。いきかたを きいたら、ききとった ことを くりかえして たしかめよう",
+          "goalJa": "キコが リーさんの やくを するよ。リーさんに Do you know where ～ is? や Could you tell me how to ～? で ていねいに みちを きこう。いきかたを きいたら、ききとった ことを くりかえして たしかめよう",
           "starterEn": "Let's pretend I'm Mr. Lee. Good morning! Did you enjoy your breakfast? Where would you like to go today? I'm happy to help you find the way.",
           "targetExpressions": [
             "Do you know where the nearest station is?",
@@ -6585,7 +6585,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の リーさんに Could you recommend ～? で おすすめを きこう。すきな たべものを つたえて、How about ～? と いわれたら かんそうや しつもんを かえそう",
+          "goalJa": "ビリモが リーさんの やくを するよ。リーさんに Could you recommend ～? で おすすめを きこう。すきな たべものを つたえて、How about ～? と いわれたら かんそうや しつもんを かえそう",
           "starterEn": "Let's pretend I'm Mr. Lee. Good evening! You look hungry after your day in the city. Are you looking for a place to eat? I know many good places in Brightwater.",
           "targetExpressions": [
             "Could you recommend a good restaurant?",
@@ -7083,7 +7083,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の リーさんと ホテルの ロールプレイを しよう。I'd like to borrow ～. Could you lend me one? で かさを かりて、Would you mind ～ing? と いわれたら Not at all. で こたえよう",
+          "goalJa": "ハルが リーさんの やくを するよ。リーさんと ホテルの ロールプレイを しよう。I'd like to borrow ～. Could you lend me one? で かさを かりて、Would you mind ～ing? と いわれたら Not at all. で こたえよう",
           "starterEn": "Let's pretend I'm Mr. Lee. Oh dear, look at that rain! Welcome back. Are you going out this afternoon? How can I help you?",
           "targetExpressions": [
             "I'd like to borrow an umbrella. Could you lend me one?",
@@ -7574,7 +7574,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の 手荷物サービスの スタッフに My suitcase didn't arrive. と おちついて つたえよう。What does it look like? と きかれたら、いろや 大きさや しるしを せつめい しよう",
+          "goalJa": "リコが 手荷物サービスの スタッフの やくを するよ。手荷物サービスの スタッフに My suitcase didn't arrive. と おちついて つたえよう。What does it look like? と きかれたら、いろや 大きさや しるしを せつめい しよう",
           "starterEn": "Let's pretend I work at the Baggage Service desk. Hello! I'm sorry you had to come here. Is something wrong with your bag?",
           "targetExpressions": [
             "My suitcase didn't arrive.",
@@ -8060,7 +8060,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の リーさんに でんわで I'm afraid ～ is broken. と へやの こまった ことを ていねいに つたえよう。どう なって いるか せつめい して、Could you ～? で たのもう",
+          "goalJa": "キコが リーさんの やくを するよ。リーさんに でんわで I'm afraid ～ is broken. と へやの こまった ことを ていねいに つたえよう。どう なって いるか せつめい して、Could you ～? で たのもう",
           "starterEn": "Let's pretend I'm Mr. Lee. Hello, this is the front desk. Is everything all right with your room this afternoon?",
           "targetExpressions": [
             "I'm afraid the air conditioner is broken.",
@@ -8548,7 +8548,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の リーさんに Could you ～ instead? で かわりの あんを ていねいに たのもう。Would you like ～? と いわれたら、That sounds great! や No, thank you. で こたえよう",
+          "goalJa": "ビリモが リーさんの やくを するよ。リーさんに Could you ～ instead? で かわりの あんを ていねいに たのもう。Would you like ～? と いわれたら、That sounds great! や No, thank you. で こたえよう",
           "starterEn": "Let's pretend I'm Mr. Lee. I'm so sorry. Sam says the air conditioner in your room can't be fixed until tomorrow. What would you like us to do?",
           "targetExpressions": [
             "Could you give us a different room instead?",
@@ -9034,7 +9034,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の リーさんに I lost my ～. What should I do? と そうだん しよう（ものがたりの エマ先生の パスポートの はなしだよ）。ほんとうの なまえや じゅうしょは いわなくて いいよ（ものがたりの なまえで いいよ）",
+          "goalJa": "ハルが リーさんの やくを するよ。リーさんに I lost my ～. What should I do? と そうだん しよう（ものがたりの エマ先生の パスポートの はなしだよ）。ほんとうの なまえや じゅうしょは いわなくて いいよ（ものがたりの なまえで いいよ）",
           "starterEn": "Let's pretend I'm Mr. Lee. Good morning! You look a little worried. Is everything OK? Please tell me what happened, and we'll figure it out together.",
           "targetExpressions": [
             "I lost my passport. What should I do?",
@@ -9534,7 +9534,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の リーさんに こころを こめて おれいを いおう。Thank you for ～. That's very kind of you. を つかって、なにが うれしかったか くわしく つたえよう",
+          "goalJa": "リコが リーさんの やくを するよ。リーさんに こころを こめて おれいを いおう。Thank you for ～. That's very kind of you. を つかって、なにが うれしかったか くわしく つたえよう",
           "starterEn": "Let's pretend I'm Mr. Lee. Hello there! I heard you made something special in the lobby today. Is there anything you'd like to tell me?",
           "targetExpressions": [
             "Thank you for your help. That's very kind of you.",
@@ -10032,7 +10032,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の かんこうきゃくに Excuse me. Could you take our picture? で 写真を たのもう。とって もらったら Thank you so much! で お礼を 言おう（エマ先生が そばに いる つもりで）",
+          "goalJa": "キコが かんこうきゃくの やくを するよ。かんこうきゃくに Excuse me. Could you take our picture? で 写真を たのもう。とって もらったら Thank you so much! で お礼を 言おう（エマ先生が そばに いる つもりで）",
           "starterEn": "Let's pretend I'm a tourist by the Clock Tower. Hello there! What a beautiful day. Do you need some help?",
           "targetExpressions": [
             "Excuse me. Could you take our picture?",
@@ -10527,7 +10527,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ウェイターに Could we have the menu, please? で メニューを たのみ、I'd like ～, please. で ちゅうもん しよう。さいごに Could we have the check, please? で おかんじょうを たのもう",
+          "goalJa": "ビリモが ウェイターの やくを するよ。ウェイターに Could we have the menu, please? で メニューを たのみ、I'd like ～, please. で ちゅうもん しよう。さいごに Could we have the check, please? で おかんじょうを たのもう",
           "starterEn": "Let's pretend I'm your waiter. Good afternoon, and welcome to the River Fish Restaurant! Here's some water for you. How can I help you today?",
           "targetExpressions": [
             "Could we have the menu, please?",
@@ -11036,7 +11036,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の グリーンさん（ホテルに とまって いる りょこうしゃ）と エレベーターに のろう。Which floor are you going to? と きかれたら The fifth floor, please. で こたえて、こんどは じぶんから Which floor are you going to? と たずねて みよう",
+          "goalJa": "ハルが グリーンさんの やくを するよ。グリーンさん（ホテルに とまって いる りょこうしゃ）と エレベーターに のろう。Which floor are you going to? と きかれたら The fifth floor, please. で こたえて、こんどは じぶんから Which floor are you going to? と たずねて みよう",
           "starterEn": "Let's pretend I'm Mr. Green, a traveler at the Seagull Hotel. Ding! Here's the elevator. Hello there! Which floor are you going to?",
           "targetExpressions": [
             "Which floor are you going to?",
@@ -11547,7 +11547,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の はくぶつかんの スタッフに One adult and four children, please. Is there a family discount? で チケットを 買おう。見たい ものの ばしょも Where can we see ～? で たずねよう",
+          "goalJa": "リコが はくぶつかんの スタッフの やくを するよ。はくぶつかんの スタッフに One adult and four children, please. Is there a family discount? で チケットを 買おう。見たい ものの ばしょも Where can we see ～? で たずねよう",
           "starterEn": "Let's pretend I work at the City Museum. Good morning, and welcome! How many tickets would you like today?",
           "targetExpressions": [
             "One adult and four children, please. Is there a family discount?",
@@ -12044,7 +12044,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の スカイに まちでの 1日を 話そう。We visited ～. Then, we ～. After that, ～. Finally, ～. の じゅんばんで 4つ いじょう 話そう",
+          "goalJa": "キコが スカイの やくを するよ。スカイに まちでの 1日を 話そう。We visited ～. Then, we ～. After that, ～. Finally, ～. の じゅんばんで 4つ いじょう 話そう",
           "starterEn": "Let's pretend I'm Skye. Every trip is a story! I flew over the city all day. What did you do in Brightwater today? Tell me in order!",
           "targetExpressions": [
             "We visited the Clock Tower. Then, we took a boat on the river.",
@@ -12540,7 +12540,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の リーさん（フロント）に メールの つもりで はなしかけよう。I'm writing to ask about the airport bus. で はじめて、バスの じかんを たずねよう。ほんとうの なまえや じゅうしょは いわなくて いいよ（ものがたりの なまえで いいよ）",
+          "goalJa": "ビリモが リーさんの やくを するよ。リーさん（フロント）に メールの つもりで はなしかけよう。I'm writing to ask about the airport bus. で はじめて、バスの じかんを たずねよう。ほんとうの なまえや じゅうしょは いわなくて いいよ（ものがたりの なまえで いいよ）",
           "starterEn": "Let's pretend I'm Mr. Lee at the front desk of the Seagull Hotel. Hello! I just got your message. How can I help you?",
           "targetExpressions": [
             "I'm writing to ask about the airport bus.",
@@ -13054,7 +13054,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ツアー ガイドに パンフレットの ツアーに ついて きかれたら、I'd choose ～ because ～. で えらんだ ツアーと りゆうを 言おう",
+          "goalJa": "ハルが ツアー ガイドの やくを するよ。ツアー ガイドに パンフレットの ツアーに ついて きかれたら、I'd choose ～ because ～. で えらんだ ツアーと りゆうを 言おう",
           "starterEn": "Let's pretend I'm a tour guide. Hello, visitors! Here's our brochure with three afternoon tours. Which one sounds fun to you, and why?",
           "targetExpressions": [
             "Read the brochure. Which tour would you choose?",
@@ -13570,7 +13570,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の スカイに りょこうきを 読んで きかせよう。On the first day, ～. The best part was ～. の かたちで 話そう。ほんとうの なまえや じゅうしょは いわなくて いいよ（ものがたりの なまえで いいよ）",
+          "goalJa": "リコが スカイの やくを するよ。スカイに りょこうきを 読んで きかせよう。On the first day, ～. The best part was ～. の かたちで 話そう。ほんとうの なまえや じゅうしょは いわなくて いいよ（ものがたりの なまえで いいよ）",
           "starterEn": "Let's pretend I'm Skye. Every trip is a story! I love reading travel journals. What did you write on your first page?",
           "targetExpressions": [
             "On the first day, we visited the market. The best part was the boat ride.",
@@ -14082,7 +14082,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の 空港の スタッフに Would you mind helping us? Do you know where the check-in counter is? で たのもう。この ワールドで ならった たのみかた（Could I ～? / Could you ～? など）を できるだけ たくさん つかおう",
+          "goalJa": "キコが 空港の スタッフの やくを するよ。空港の スタッフに Would you mind helping us? Do you know where the check-in counter is? で たのもう。この ワールドで ならった たのみかた（Could I ～? / Could you ～? など）を できるだけ たくさん つかおう",
           "starterEn": "Let's pretend I work at Brightwater Airport. Good morning, and welcome! It's a busy day today. Can I help you with something?",
           "targetExpressions": [
             "Would you mind helping us? Do you know where the check-in counter is?",
@@ -14602,7 +14602,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の スカイに たびの かんそうを きかれたら Traveling is the best way to learn! を つかって こたえよう。たびで いちばん やくに たった ていねいな たのみかたも 1つ 言おう",
+          "goalJa": "ビリモが スカイの やくを するよ。スカイに たびの かんそうを きかれたら Traveling is the best way to learn! を つかって こたえよう。たびで いちばん やくに たった ていねいな たのみかたも 1つ 言おう",
           "starterEn": "Let's pretend I'm Skye. Every trip is a story! Welcome home to the Airport of Wings! What was your favorite part of the trip? What did you learn?",
           "targetExpressions": [
             "Traveling is the best way to learn!",

@@ -153,7 +153,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ニブが 物語の 迷宮を 案内するよ。Every path in this maze tells a story. を つかって、どの みちに 行きたいか りゆうと いっしょに いおう。ニブが「And then what happened?」と きいたら つづきを 考えて 話そう。ほんとうの なまえや じゅうしょは いわなくて いいよ（ものがたりの なまえで いいよ）。6 かい いじょう やりとり しよう",
+          "goalJa": "ハルが ニブの やくを するよ。ニブが 物語の 迷宮を 案内するよ。Every path in this maze tells a story. を つかって、どの みちに 行きたいか りゆうと いっしょに いおう。ニブが「And then what happened?」と きいたら つづきを 考えて 話そう。ほんとうの なまえや じゅうしょは いわなくて いいよ（ものがたりの なまえで いいよ）。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Nib. Welcome to the Labyrinth of Tales! I'm your guide. Every path here leads to a room with a story. Look at the signposts: The Clever Rabbit, The Moon Room, The Hall of Many Lands. Which path would you like to try first, and why?",
           "targetExpressions": [
             "Every path in this maze tells a story.",
@@ -633,7 +633,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ニブが かしこい ウサギの お話に ついて きくよ。The rabbit tricked the tiger with a smart idea. を つかって お話を せつめい しよう。ニブが「Why?」と きいたら I think ～ because ～. で りゆうを いおう。6 かい いじょう やりとり しよう",
+          "goalJa": "リコが ニブの やくを するよ。ニブが かしこい ウサギの お話に ついて きくよ。The rabbit tricked the tiger with a smart idea. を つかって お話を せつめい しよう。ニブが「Why?」と きいたら I think ～ because ～. で りゆうを いおう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Nib. Wasn't that a fun story? A tiny rabbit and a big, grumpy tiger! How did the rabbit get home safely? And do you think the rabbit was clever? Why?",
           "targetExpressions": [
             "The rabbit tricked the tiger with a smart idea.",
@@ -1111,7 +1111,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ニブが 月の 部屋で しつもんするよ。Long ago, people told stories to explain the moon. を つかって、むかしの お話と ほんとうの りゆうを くらべて 話そう。ニブが「Which do you like better? Why?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
+          "goalJa": "キコが ニブの やくを するよ。ニブが 月の 部屋で しつもんするよ。Long ago, people told stories to explain the moon. を つかって、むかしの お話と ほんとうの りゆうを くらべて 話そう。ニブが「Which do you like better? Why?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Nib. Welcome to the Moon Room! Long ago, people made up stories about the moon. Some said it gave pieces of its light to sleepy animals. But why does the moon really seem to change shape? Can you explain it to me?",
           "targetExpressions": [
             "Long ago, people told stories to explain the moon.",
@@ -1589,7 +1589,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ニブと せかいの 物語の「型」を くらべよう。Many countries have stories about ～. を つかって、すきな 型と りゆうを いおう。ニブが「Can you give me an example?」と きいたら みじかい れいを 考えよう。6 かい いじょう やりとり しよう",
+          "goalJa": "ビリモが ニブの やくを するよ。ニブと せかいの 物語の「型」を くらべよう。Many countries have stories about ～. を つかって、すきな 型と りゆうを いおう。ニブが「Can you give me an example?」と きいたら みじかい れいを 考えよう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Nib. This is the Hall of Many Lands! Stories from far away often have the same patterns: brave children, three tries, clever animals and magic objects. Which pattern do you like best? Why?",
           "targetExpressions": [
             "Many countries have stories about brave children.",
@@ -2074,7 +2074,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ニブと 物語の 教えを 話し合おう。The lesson of this story is: ～. を つかって、すきな 教えと りゆうを いおう。ニブが「Why?」と きいたり はんたいの 意見を いったり したら、自分の 考えを いおう。6 かい いじょう やりとり しよう",
+          "goalJa": "ハルが ニブの やくを するよ。ニブと 物語の 教えを 話し合おう。The lesson of this story is: ～. を つかって、すきな 教えと りゆうを いおう。ニブが「Why?」と きいたり はんたいの 意見を いったり したら、自分の 考えを いおう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Nib. We've heard some wonderful stories: Pip the little bird, the clever rabbit, and the girl at the third door. What's the lesson of one of them? I think Brains beat strength is the best lesson. Do you agree?",
           "targetExpressions": [
             "The lesson of this story is: Don't give up.",
@@ -2566,7 +2566,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ニブと こおりの 王国の お話を しらべよう。The story takes place in ～. を つかって、場所・登場人物・問題を いおう。ニブが「Which is the most important? Why?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
+          "goalJa": "リコが ニブの やくを するよ。ニブと こおりの 王国の お話を しらべよう。The story takes place in ～. を つかって、場所・登場人物・問題を いおう。ニブが「Which is the most important? Why?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Nib. Welcome to my Story Workshop! Here's a drawer marked SETTING. Where does The Frozen Kingdom take place? And who is the main character?",
           "targetExpressions": [
             "The story takes place in a frozen kingdom.",
@@ -3080,7 +3080,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ニブが「Oren was cold.」の ような「いう」文を 出すよ。Her hands were shaking. の ように 体の ようすで「見せる」文に かえよう。ニブが「How else can you show it?」と きいたら べつの 文を 考えよう。6 かい いじょう やりとり しよう",
+          "goalJa": "キコが ニブの やくを するよ。ニブが「Oren was cold.」の ような「いう」文を 出すよ。Her hands were shaking. の ように 体の ようすで「見せる」文に かえよう。ニブが「How else can you show it?」と きいたら べつの 文を 考えよう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Nib. Here's a boring sentence: Oren was cold. Can you show it instead of telling it? What does his body do? What does he say?",
           "targetExpressions": [
             "Her hands were shaking.",
@@ -3595,7 +3595,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ニブと たとえ（as ～ as ～・like ～）を つくろう。He was as brave as a lion. の ように 登場人物や 場所を たとえで えがこう。ニブが「Why that animal?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
+          "goalJa": "ビリモが ニブの やくを するよ。ニブと たとえ（as ～ as ～・like ～）を つくろう。He was as brave as a lion. の ように 登場人物や 場所を たとえで えがこう。ニブが「Why that animal?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Nib. Similes make pictures in our heads! Oren was as brave as a lion. Now you try. How cold was the cave? How fast was the Sun Bird? Use as ... as or like!",
           "targetExpressions": [
             "He was as brave as a lion.",
@@ -4109,7 +4109,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ニブと きしむ ろうかで 音の ことばを つかった 場面を つくろう。Creak! The old door slowly opened. の ように 音の ことばから 文を はじめよう。ニブが「And then what happened?」と きいたら つづきを 話そう。6 かい いじょう やりとり しよう",
+          "goalJa": "ハルが ニブの やくを するよ。ニブと きしむ ろうかで 音の ことばを つかった 場面を つくろう。Creak! The old door slowly opened. の ように 音の ことばから 文を はじめよう。ニブが「And then what happened?」と きいたら つづきを 話そう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Nib. Shh! Welcome to the Creaking Corridor. Listen. Creak! Something is behind that door. Can you start the next part of the scene with a sound word? And then what happened?",
           "targetExpressions": [
             "Creak! The old door slowly opened.",
@@ -4630,7 +4630,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ニブが ストーリー・ラボで きみの 文を きくよ。The forest was so ～ that ～. を つかって 場面を えがこう。ニブが「What did you use?」と きいたら たとえや 音の ことばを せつめい しよう。6 かい いじょう やりとり しよう",
+          "goalJa": "リコが ニブの やくを するよ。ニブが ストーリー・ラボで きみの 文を きくよ。The forest was so ～ that ～. を つかって 場面を えがこう。ニブが「What did you use?」と きいたら たとえや 音の ことばを せつめい しよう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Nib. Welcome to the Story Lab! Please describe a place for me in a few sentences. Try a so ... that sentence, a simile or a sound word. I can't wait to hear it!",
           "targetExpressions": [
             "The forest was so quiet that she could hear her heartbeat.",
@@ -5130,7 +5130,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の サフランが「If you were a dragon, where would you fly?」と きくよ。If I were a dragon, I would ～. で こたえよう。サフランが「Why?」と きいたら りゆうを いおう。なぞなぞにも こたえて みよう。6 かい いじょう やりとり しよう",
+          "goalJa": "キコが サフランの やくを するよ。サフランが「If you were a dragon, where would you fly?」と きくよ。If I were a dragon, I would ～. で こたえよう。サフランが「Why?」と きいたら りゆうを いおう。なぞなぞにも こたえて みよう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Saffron, the old golden dragon. Welcome, little traveler! My wings are old now, so I love to hear about other people's dreams. If you were a dragon, where would you fly? And why?",
           "targetExpressions": [
             "If I were a dragon, I would fly over the ocean.",
@@ -5648,7 +5648,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ねがいの 泉が「What do you wish you could do?」と きくよ。I wish I could ～. で やさしい ねがいを いおう。泉が「Why?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
+          "goalJa": "ビリモが ねがいの 泉の やくを するよ。ねがいの 泉が「What do you wish you could do?」と きくよ。I wish I could ～. で やさしい ねがいを いおう。泉が「Why?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm the Well of Wishes. Blub, blub! Welcome, traveler! I don't want coins. I want a kind wish, said out loud. What do you wish you could do? Tell me why, too!",
           "targetExpressions": [
             "I wish I could talk to animals.",
@@ -6167,7 +6167,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ニブが「What would you do if ～?」の カードを 読むよ。If I found ～, I would ～. で こたえよう。ニブが「Why would you do that?」と きいたら りゆうを いおう。こんどは あなたも ニブに しつもん しよう。6 かい いじょう やりとり しよう",
+          "goalJa": "ハルが ニブの やくを するよ。ニブが「What would you do if ～?」の カードを 読むよ。If I found ～, I would ～. で こたえよう。ニブが「Why would you do that?」と きいたら りゆうを いおう。こんどは あなたも ニブに しつもん しよう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Nib. Welcome to my favorite game! Here's your first card. What would you do if you found a magic key? It can open any door, but only once. Which door, and why?",
           "targetExpressions": [
             "What would you do if you found a magic key?",
@@ -6687,7 +6687,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ペルが はじめて 海を 見た 日の ことを 話すよ。She had never ～ before. を つかって お話を 説明しよう。ペルが「How do you think I felt? Why?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
+          "goalJa": "リコが ペルの やくを するよ。ペルが はじめて 海を 見た 日の ことを 話すよ。She had never ～ before. を つかって お話を 説明しよう。ペルが「How do you think I felt? Why?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Pell. I live in a village high in the mountains. Before my trip, I had never seen the sea. How do you think I felt on top of that sandy hill? Why?",
           "targetExpressions": [
             "She had never seen the sea before.",
@@ -7207,7 +7207,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の サフランが「If you had three wishes, what would you ask for?」と きくよ。If I had three wishes, I would ask for ～. で こたえよう。1 つは ほかの 人を たすける ねがいに しよう。サフランが「Which wish helps others? Why?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
+          "goalJa": "キコが サフランの やくを するよ。サフランが「If you had three wishes, what would you ask for?」と きくよ。If I had three wishes, I would ask for ～. で こたえよう。1 つは ほかの 人を たすける ねがいに しよう。サフランが「Which wish helps others? Why?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Saffron, the old golden dragon. Ah, little traveler, in many old stories, someone gets three wishes. If you had three wishes, what would you ask for? Remember, one wish must help others!",
           "targetExpressions": [
             "If I had three wishes, I would ask for a flying bike, a library in my room and a sunny day for everyone.",
@@ -7720,7 +7720,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ニブと 自分の 物語の 計画を たてよう。主人公（hero）・場所（place）・問題（problem）を きめて My hero is ～ who can ～. で しょうかい しよう。ニブが「What's the problem?」「Why?」と きいたら こたえよう。ほんとうの なまえや じゅうしょは いわなくて いいよ（ものがたりの なまえで いいよ）。6 かい いじょう やりとり しよう",
+          "goalJa": "ビリモが ニブの やくを するよ。ニブと 自分の 物語の 計画を たてよう。主人公（hero）・場所（place）・問題（problem）を きめて My hero is ～ who can ～. で しょうかい しよう。ニブが「What's the problem?」「Why?」と きいたら こたえよう。ほんとうの なまえや じゅうしょは いわなくて いいよ（ものがたりの なまえで いいよ）。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Nib. Welcome back to my Story Workshop! Here's a blank story map with three boxes: hero, place and problem. First, the hero. Who is your hero, and what can they do?",
           "targetExpressions": [
             "My hero is a girl who can talk to the wind.",
@@ -8232,7 +8232,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ニブが 2 つの 書き出しを 見せるよ。どちらが いいか えらんで、because で りゆうを いおう。そのあと 自分の 物語の 書き出しを つくって みよう。ニブが「Why does it grab the reader?」と きいたら こたえよう。6 かい いじょう やりとり しよう",
+          "goalJa": "ハルが ニブの やくを するよ。ニブが 2 つの 書き出しを 見せるよ。どちらが いいか えらんで、because で りゆうを いおう。そのあと 自分の 物語の 書き出しを つくって みよう。ニブが「Why does it grab the reader?」と きいたら こたえよう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Nib. Here are two beginnings. A: Once there was a boy. He was nice. B: Late one night, something tapped on the boy's window, three times. Which beginning is better? Why?",
           "targetExpressions": [
             "On the coldest night of the year, a strange wind knocked on her window.",
@@ -8726,7 +8726,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ニブと 物語の 山場を つくろう。Just then, ～. で なにかが かわる 場面を いおう。ニブが「Wait, what happened next?」と きいたら つづきを 話そう。6 かい いじょう やりとり しよう",
+          "goalJa": "リコが ニブの やくを するよ。ニブと 物語の 山場を つくろう。Just then, ～. で なにかが かわる 場面を いおう。ニブが「Wait, what happened next?」と きいたら つづきを 話そう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Nib. A boy is walking through a snowy forest, looking for his lost puppy. He's tired, and he wants to go home. Now you add the turning point! Start with Just then, ...",
           "targetExpressions": [
             "Just then, she heard a voice behind her.",
@@ -9239,7 +9239,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ニブが お話の はじめと 山場を 話すよ。In the end, ～. で おわりを つくろう。ニブが「How does the hero change?」と きいたら こたえよう。6 かい いじょう やりとり しよう",
+          "goalJa": "キコが ニブの やくを するよ。ニブが お話の はじめと 山場を 話すよ。In the end, ～. で おわりを つくろう。ニブが「How does the hero change?」と きいたら こたえよう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Nib. Here's a story. A little turtle was lost in a big park. Just then, a kind pigeon offered to show him the way to the pond. How should it end? Start with In the end, ...",
           "targetExpressions": [
             "In the end, the wind carried her home.",
@@ -9745,7 +9745,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ニブと 1,100 回 記念 パーティーで 物語の アイデアを 話そう。タイトル・主人公・問題を つたえよう。ニブが「Who helps the hero?」「And then what happened?」と きいたら つづきを 話そう。6 かい いじょう やりとり しよう",
+          "goalJa": "ビリモが ニブの やくを するよ。ニブと 1,100 回 記念 パーティーで 物語の アイデアを 話そう。タイトル・主人公・問題を つたえよう。ニブが「Who helps the hero?」「And then what happened?」と きいたら つづきを 話そう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Nib. Happy 1,100th lesson! Have some cake and lemonade. Now, it's time to share our story ideas! What's your story called, and who is the hero?",
           "targetExpressions": [
             "Let's share our story ideas!",
@@ -10238,7 +10238,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ウィラおばあさんが みじかい お話を 語るよ。Pause. Lower your voice. Then, BOO! の わざで 自分も びっくりの ある お話を 語って みよう。おばあさんが「Why did you stop there?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
+          "goalJa": "ハルが ウィラおばあさんの やくを するよ。ウィラおばあさんが みじかい お話を 語るよ。Pause. Lower your voice. Then, BOO! の わざで 自分も びっくりの ある お話を 語って みよう。おばあさんが「Why did you stop there?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Granny Willa. Come in, my dear, and sit by the fire. Let me show you a trick. The old box was very quiet, and then... it moved! Did you jump? Now it's your turn. Tell me a tiny story with a surprise at the end.",
           "targetExpressions": [
             "Pause. Lower your voice. Then, BOO!",
@@ -10745,7 +10745,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ウィラおばあさんが お話を 語りながら、とちゅうで「Can you guess what happened next?」と きくよ。すいそくを いおう。おばあさんが「Why do you think so?」と きいたら りゆうを いおう。こんどは 自分が 語って、Can you guess what happened next? と きいて みよう。6 かい いじょう やりとり しよう",
+          "goalJa": "リコが ウィラおばあさんの やくを するよ。ウィラおばあさんが お話を 語りながら、とちゅうで「Can you guess what happened next?」と きくよ。すいそくを いおう。おばあさんが「Why do you think so?」と きいたら りゆうを いおう。こんどは 自分が 語って、Can you guess what happened next? と きいて みよう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Granny Willa. Once upon a time, a little fox found a tiny wooden door at the bottom of a tree. She knocked three times, and the door slowly opened. Can you guess what happened next?",
           "targetExpressions": [
             "Can you guess what happened next?",
@@ -11259,7 +11259,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ニブが じぶんの みじかい お話を 読むよ。I loved the part where ～. で よかった ところを さきに いって、Maybe you could ～. で アドバイスを 1 つ いおう。ニブが「Why?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
+          "goalJa": "キコが ニブの やくを するよ。ニブが じぶんの みじかい お話を 読むよ。I loved the part where ～. で よかった ところを さきに いって、Maybe you could ～. で アドバイスを 1 つ いおう。ニブが「Why?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Nib. Here's my story! A tiny mouse found a giant cheese in the moonlight. It was too heavy to carry, so he asked a friendly owl for help. The end! What did you like? And do you have one idea for me?",
           "targetExpressions": [
             "I loved the part where the dragon sneezed. Maybe you could tell us more about the castle.",
@@ -11768,7 +11768,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ウィラおばあさんが みじかくて ふつうの 文を 見せるよ。said を ほかの ことばに かえたり、たとえを たしたり して 書きなおそう。I changed ～ to ～. で せつめい して、おばあさんが「Why?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
+          "goalJa": "ビリモが ウィラおばあさんの やくを するよ。ウィラおばあさんが みじかくて ふつうの 文を 見せるよ。said を ほかの ことばに かえたり、たとえを たしたり して 書きなおそう。I changed ～ to ～. で せつめい して、おばあさんが「Why?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Granny Willa. Here are two plain sentences, my dear: The boy said, There's a dragon. He went home. Hmm, it's a bit flat, isn't it? How would you rewrite it? Tell me what you changed.",
           "targetExpressions": [
             "I changed 'said' to 'whispered.'",
@@ -12292,7 +12292,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ニブが 語りの 夜の 司会を するよ。Once, in a land beyond ～, there lived ～. で 自分の 物語の はじまりを 語ろう。ニブが「And then what happened?」と きいたら つづきを 話そう。6 かい いじょう やりとり しよう",
+          "goalJa": "ハルが ニブの やくを するよ。ニブが 語りの 夜の 司会を するよ。Once, in a land beyond ～, there lived ～. で 自分の 物語の はじまりを 語ろう。ニブが「And then what happened?」と きいたら つづきを 話そう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Nib. Welcome to Storytelling Night! The fire is warm, and everyone is listening. It's your turn now. How does your story begin?",
           "targetExpressions": [
             "Once, in a land beyond the clouds, there lived a girl who could talk to the wind.",
@@ -12806,7 +12806,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ニブが「王さまは どうして 気が かわったの？」と きくよ。Because ～. で 理由を いおう。ニブが「I see your point, but ～.」と はんたいの 意見を いったら、自分の 考えと 理由を もう いちど いおう。6 かい いじょう やりとり しよう",
+          "goalJa": "リコが ニブの やくを するよ。ニブが「王さまは どうして 気が かわったの？」と きくよ。Because ～. で 理由を いおう。ニブが「I see your point, but ～.」と はんたいの 意見を いったら、自分の 考えと 理由を もう いちど いおう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Nib. You've read the tale of the grumpy king. Now, the big question: why did the king change his mind? And here's a harder one: was he a bad king, or just a tired one?",
           "targetExpressions": [
             "Read the tale. Why did the king change his mind?",
@@ -13321,7 +13321,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の オオカミが「ぼくは わるものじゃ ない」と 自分の 目から お話を 語るよ。オオカミを しんじるか どうか、Yes, because ～. / No, because ～. で 理由を いおう。オオカミが「Why don't you believe me?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
+          "goalJa": "キコが オオカミの やくを するよ。オオカミが「ぼくは わるものじゃ ない」と 自分の 目から お話を 語るよ。オオカミを しんじるか どうか、Yes, because ～. / No, because ～. で 理由を いおう。オオカミが「Why don't you believe me?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm the wolf from The Lost Lamb. Hello there. Everyone thinks I'm the bad guy, but I was only trying to help that little lamb. Do you believe me? Why or why not?",
           "targetExpressions": [
             "What if the story were told by the wolf?",
@@ -13836,7 +13836,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ニブが あなたの 物語に ついて きくよ。My story is called ～. で タイトルを、It's about ～. で テーマを いおう。ほんとうの なまえや じゅうしょは いわなくて いいよ（ものがたりの なまえで いいよ）。ニブが「Which part are you most proud of? Why?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
+          "goalJa": "ビリモが ニブの やくを するよ。ニブが あなたの 物語に ついて きくよ。My story is called ～. で タイトルを、It's about ～. で テーマを いおう。ほんとうの なまえや じゅうしょは いわなくて いいよ（ものがたりの なまえで いいよ）。ニブが「Which part are you most proud of? Why?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Nib. Your story is finished! Congratulations! I'd love to hear about it. What is your story called, and what is it about?",
           "targetExpressions": [
             "My story is called The Girl Who Talked to the Wind.",
@@ -14356,7 +14356,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ニブと 迷宮の さよなら ツアーを するよ。What was your favorite room? に ～, because ～. で 理由を こたえよう。If I were ～, I would ～. で ゆめも 話そう。ニブが「Why?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
+          "goalJa": "ハルが ニブの やくを するよ。ニブと 迷宮の さよなら ツアーを するよ。What was your favorite room? に ～, because ～. で 理由を こたえよう。If I were ～, I would ～. で ゆめも 話そう。ニブが「Why?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Nib. This is our goodbye tour! We've passed the Moon Room, the Story Workshop, the Dragon Room and the Hearth Room. Which room was your favorite, and why?",
           "targetExpressions": [
             "If I were a storyteller, I would tell stories as bright as the stars.",
@@ -14880,7 +14880,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ニブが 物語フェスティバルの 司会を するよ。自分の 物語の 一部を 語って、Every one of us has a story to tell. で しめくくろう。ニブが「And then what happened?」と きいたら つづきを 話そう。ニブが「What was your favorite part of the Labyrinth? Why?」と きいたら りゆうも いおう。6 かい いじょう やりとり しよう",
+          "goalJa": "リコが ニブの やくを するよ。ニブが 物語フェスティバルの 司会を するよ。自分の 物語の 一部を 語って、Every one of us has a story to tell. で しめくくろう。ニブが「And then what happened?」と きいたら つづきを 話そう。ニブが「What was your favorite part of the Labyrinth? Why?」と きいたら りゆうも いおう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Nib. Welcome to the Storytelling Festival! The Central Hall is full, and everyone is waiting for your story. Please tell us how it begins. I'll be listening!",
           "targetExpressions": [
             "Every one of us has a story to tell.",

@@ -53,6 +53,8 @@ export interface RecapSegment {
   speaker?: string;
   /** フォニックスで大きく表示する文字 */
   letters?: string[];
+  /** run19 P6: はじめの 画面に ならべる きょうの ことばの 絵（アイコン だけの 画面に しない） */
+  preview?: { emoji: string; en: string }[];
   /** true なら読み上げのあと「いってみよう！」で repeatPauseMs まつ */
   repeat: boolean;
   /** 読み上げ（またはトーク表示）の見積もり時間 */
@@ -103,6 +105,43 @@ const phrase = (section: RecapSection, host: RecapHost, sayJa: string, en: strin
 
 const HOST_OF_SPEAKER = (speaker: string): RecapHost => (/birimo/i.test(speaker) ? "birimo" : "haru");
 
+const CHARACTERS = ["Haru", "Riko", "Kiko", "Birimo", "Emma"] as const;
+const CHARACTER_JA: Record<string, string> = { Haru: "ハル", Riko: "リコ", Kiko: "キコ", Birimo: "ビリモ", Emma: "エマ" };
+
+/** run19 P6: 「I'm Riko.」「わたしは リコです。」のように なのって いる キャラ（いなければ null） */
+export function introducedCharacter(en: string, ja = ""): string | null {
+  const m = /\b(?:I'm|I am|My name is)\s+(?:Ms\.\s+)?(Haru|Riko|Kiko|Birimo|Emma)\b(?!['’])/.exec(en);
+  if (m) return m[1];
+  for (const c of CHARACTERS) if (new RegExp(`(?:わたしは|ぼくは|ぼく、|わたし、)\\s*${CHARACTER_JA[c]}(?:です|だよ|。|！|$)`).test(ja)) return c;
+  return null;
+}
+
+/** ふきだしに 出す 話し手の なまえ（"Riko" → "リコ"、"Ms. Emma" → "エマせんせい"） */
+export function speakerLabelJa(speaker: string | undefined, host: RecapHost): string {
+  if (!speaker) return host === "birimo" ? "ビリモ" : "ハル";
+  if (/emma/i.test(speaker)) return "エマせんせい";
+  return CHARACTER_JA[speaker] ?? speaker;
+}
+
+/** その セグメントで 話して いる 人（ふきだしの なまえ）。speaker が なければ ホスト */
+export const segmentSpeaker = (s: Pick<RecapSegment, "speaker" | "host">): string => s.speaker ?? (s.host === "birimo" ? "Birimo" : "Haru");
+
+/**
+ * run19 P6: 話し手と セリフが あって いるか（ハルの ふきだしで「わたしは リコです」と いわない）。
+ * npm run check:data と tests で 1,200 レッスン ぜんぶ しらべる
+ */
+export function recapSpeakerIssues(script: RecapScript): string[] {
+  const out: string[] = [];
+  for (const s of script.segments) {
+    const who = segmentSpeaker(s).replace(/^Ms\.\s+/, "");
+    const said = introducedCharacter(s.en ?? "", `${s.sayJa} ${s.ja ?? ""}`);
+    if (said && said !== who) out.push(`L${script.lessonNo} ${s.id}: ${who} の ふきだしで「${s.en ?? s.sayJa}」`);
+  }
+  const first = script.segments[0];
+  if (first && !first.preview?.length && !first.en) out.push(`L${script.lessonNo}: さいしょの 画面が アイコンだけ`);
+  return out;
+}
+
 /** 会話の中で「きょうの表現」をふくむ行（くりかえし練習する行）を選ぶ */
 function keyConversationLines(lesson: LessonDef, max: number) {
   const lines = lesson.conversation?.lines ?? [];
@@ -120,8 +159,9 @@ function draftSegments(lesson: LessonDef, lim: typeof LIMITS, extraRounds: numbe
   const d: Draft[] = [];
   const nonEmpty = <T extends { en: string }>(xs: readonly T[]) => xs.filter((x) => x.en.trim().length > 0);
 
-  // オープニング
-  d.push(talk("intro", "haru", `きょうの まとめだよ！ Lesson ${lesson.lessonNo}「${lesson.titleJa}」`, { emoji: "🎬" }));
+  // オープニング（run19 P6: きょうの ことばの 絵を ならべる。🎬 だけの 画面に しない）
+  const preview = lesson.vocab.filter((v) => v.en.trim() && v.emoji).slice(0, 4).map((v) => ({ emoji: v.emoji!, en: v.en }));
+  d.push(talk("intro", "haru", `きょうの まとめだよ！ Lesson ${lesson.lessonNo}「${lesson.titleJa}」`, { emoji: "🎬", preview }));
   d.push(talk("intro", "birimo", "ハルの あとに つづけて、こえに だして いってみよう！", { emoji: "🗣️" }));
 
   // ことば
@@ -135,7 +175,12 @@ function draftSegments(lesson: LessonDef, lim: typeof LIMITS, extraRounds: numbe
   const exprs = [...nonEmpty(lesson.school.expressions)].sort((a, b) => Number(!!b.core) - Number(!!a.core)).slice(0, lim.expressions);
   if (exprs.length > 0) {
     d.push(talk("expressions", "birimo", "つぎは きょうの ひょうげん！", { emoji: "💬" }));
-    for (const e of exprs) d.push(phrase("expressions", "haru", e.ja, e.en, { ja: e.ja }));
+    // run19 P6:「Hi! I'm Riko.」は リコの セリフ（ハルの ふきだしで いわない）
+    for (const e of exprs) {
+      const who = introducedCharacter(e.en, e.ja);
+      const host: RecapHost = who === "Birimo" ? "birimo" : "haru";
+      d.push(phrase("expressions", host, e.ja, e.en, { ja: e.ja, ...(who ? { speaker: who === "Emma" ? "Ms. Emma" : who } : {}) }));
+    }
   }
 
   // フォニックス
@@ -169,7 +214,7 @@ function draftSegments(lesson: LessonDef, lim: typeof LIMITS, extraRounds: numbe
     const keys = keyConversationLines({ ...lesson, conversation: { ...conv, lines } }, lim.conversationRepeats);
     if (keys.length > 0) {
       d.push(talk("conversation", "haru", "だいじな ところを もういちど！", { emoji: "⭐" }));
-      for (const l of keys) d.push(phrase("conversation", "haru", l.ja, l.en, { ja: l.ja, speaker: l.speaker }));
+      for (const l of keys) d.push(phrase("conversation", HOST_OF_SPEAKER(l.speaker), l.ja, l.en, { ja: l.ja, speaker: l.speaker }));
     }
   }
 
@@ -181,7 +226,10 @@ function draftSegments(lesson: LessonDef, lim: typeof LIMITS, extraRounds: numbe
     ];
     if (pool.length === 0) break;
     d.push(talk("highlights", "birimo", r === 0 ? "もういちど チャレンジ！ はやく いえるかな？" : "さいごに もういっかい！", { emoji: "⚡" }));
-    for (const p of pool) d.push(phrase("highlights", "haru", p.ja, p.en, { ja: p.ja, emoji: p.emoji }));
+    for (const p of pool) {
+      const who = introducedCharacter(p.en, p.ja);
+      d.push(phrase("highlights", who === "Birimo" ? "birimo" : "haru", p.ja, p.en, { ja: p.ja, emoji: p.emoji, ...(who ? { speaker: who === "Emma" ? "Ms. Emma" : who } : {}) }));
+    }
   }
 
   // きょうのポイント

@@ -135,7 +135,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と くらい どうくつに はいる ごっこを しよう。It's dark in here. Turn on your flashlight. と いって、なにが みえるか はなそう",
+          "goalJa": "ハルと くらい どうくつに はいる ごっこを しよう。It's dark in here. Turn on your flashlight. と いって、なにが みえるか はなそう",
           "starterEn": "Hello! We're standing at the door of a dark cave. What should we do first?",
           "targetExpressions": [
             "It's dark in here. Turn on your flashlight.",
@@ -634,7 +634,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI に ひろまの ようすを せつめいしよう。There's ～ at the back. / There are ～. を つかって、どこに なにが あるか いおう",
+          "goalJa": "リコに ひろまの ようすを せつめいしよう。There's ～ at the back. / There are ～. を つかって、どこに なにが あるか いおう",
           "starterEn": "I'm in a big room in a cave, but I can't see well. What's in the room?",
           "targetExpressions": [
             "There's a small door at the back of the cave.",
@@ -1135,7 +1135,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と いっしょに えを そうぞうして、すみごとに せつめいしよう。In the top left corner, there's ～. を つかおう",
+          "goalJa": "キコと いっしょに えを そうぞうして、すみごとに せつめいしよう。In the top left corner, there's ～. を つかおう",
           "starterEn": "Let's imagine a painting together. I'll start. In the center, there's a big tree. What's in the top left corner?",
           "targetExpressions": [
             "In the top left corner, there's a bat.",
@@ -1643,7 +1643,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI が いう えの せつめいを きいて かこう。わからない ときは Is it big or small? と しつもんしよう。じぶんも せつめいしよう",
+          "goalJa": "ビリモが いう えの せつめいを きいて かこう。わからない ときは Is it big or small? と しつもんしよう。じぶんも せつめいしよう",
           "starterEn": "Let's play Describe and Draw! Get a pencil and paper. There's a big box in the middle. Are you ready for more?",
           "targetExpressions": [
             "There's a lamp next to the box.",
@@ -2145,7 +2145,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI に どうくつの ちずを せつめいしよう。At the end of the tunnel, there's ～. / Turn left at ～. を つかおう",
+          "goalJa": "ハルに どうくつの ちずを せつめいしよう。At the end of the tunnel, there's ～. / Turn left at ～. を つかおう",
           "starterEn": "I want to explore the cave too. Can you tell me the way with your map?",
           "targetExpressions": [
             "At the end of the tunnel, there's a lake.",
@@ -2645,7 +2645,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI が いう ふしぎな おとを きいて、It might be ～. で よそうしよう。りゆうも いえたら すごい",
+          "goalJa": "リコが いう ふしぎな おとを きいて、It might be ～. で よそうしよう。りゆうも いえたら すごい",
           "starterEn": "Listen! Drip, drip, drip. What's that sound?",
           "targetExpressions": [
             "What's that sound?",
@@ -3146,7 +3146,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI が いう ヒントを きいて、It must be ～. で あてよう。Why do you think so? と きかれたら Because ～. で りゆうを いおう",
+          "goalJa": "キコが いう ヒントを きいて、It must be ～. で あてよう。Why do you think so? と きかれたら Because ～. で りゆうを いおう",
           "starterEn": "I'm holding something. It's round, it's orange, and it's a fruit. What do you think it is?",
           "targetExpressions": [
             "It's small and gold. It must be a key.",
@@ -3647,7 +3647,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI が こわがって いるよ。It can't be ～. と いって、りゆうを つけて あんしん させよう",
+          "goalJa": "ビリモが こわがって いるよ。It can't be ～. と いって、りゆうを つけて あんしん させよう",
           "starterEn": "Eek! I hear a strange sound in the dark. Is it a monster?",
           "targetExpressions": [
             "It can't be a ghost. Ghosts aren't real!",
@@ -4147,7 +4147,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と あしあとの なぞときを しよう。maybe・probably・definitely を つかいわけて、どの くらい たしかか いおう",
+          "goalJa": "ハルと あしあとの なぞときを しよう。maybe・probably・definitely を つかいわけて、どの くらい たしかか いおう",
           "starterEn": "I found some small footprints in the snow. They have four little toes. What do you think made them?",
           "targetExpressions": [
             "It's probably a bear's footprint.",
@@ -4655,7 +4655,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ふくろの なかみを あてよう。AI の ヒントを きいて、It might be ～ because ～. / It must be ～. / It can't be ～. で こたえよう",
+          "goalJa": "リコの ふくろの なかみを あてよう。リコの ヒントを きいて、It might be ～ because ～. / It must be ～. / It can't be ～. で こたえよう",
           "starterEn": "I have a mystery object in my bag. It's long and thin, and you can write with it. What do you think?",
           "targetExpressions": [
             "It might be a ball because it's round.",
@@ -5164,7 +5164,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と いっしょに てがかりを さがそう。Look at these footprints. Someone was here. と いって、だれの あしあとか They might be ～. で かんがえを いおう",
+          "goalJa": "キコと いっしょに てがかりを さがそう。Look at these footprints. Someone was here. と いって、だれの あしあとか They might be ～. で かんがえを いおう",
           "starterEn": "We're detectives in a dark cave! I can see something on the floor. What can you see?",
           "targetExpressions": [
             "Look at these footprints. Someone was here.",
@@ -5669,7 +5669,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI に なくなった ものの ことを はなそう。～ was here yesterday. Now it's gone. と いって、It must be somewhere ～. で どこに あるか かんがえよう",
+          "goalJa": "ビリモに なくなった ものの ことを はなそう。～ was here yesterday. Now it's gone. と いって、It must be somewhere ～. で どこに あるか かんがえよう",
           "starterEn": "Oh no! My magic pencil was on my desk yesterday. Now it's gone! Can you help me?",
           "targetExpressions": [
             "The crown was here yesterday. Now it's gone.",
@@ -6181,7 +6181,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI に Where were you at ～? と きこう。AI の こたえを きいたら、もう 1つ What were you doing then? と きいて ノートに まとめよう",
+          "goalJa": "ハルに Where were you at ～? と きこう。ハルの こたえを きいたら、もう 1つ What were you doing then? と きいて ノートに まとめよう",
           "starterEn": "Hello, detective! Let's pretend I'm Mr. Mole. I live in this cave. What do you want to ask me?",
           "targetExpressions": [
             "Where were you at three o'clock?",
@@ -6693,7 +6693,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI に Do you know who ～? / Do you know where ～ is? と きいて、てがかりを あつめよう。わからない ときは Sorry, I don't know. と いおう",
+          "goalJa": "リコに Do you know who ～? / Do you know where ～ is? と きいて、てがかりを あつめよう。わからない ときは Sorry, I don't know. と いおう",
           "starterEn": "Hi! I was in the park this morning, and I saw lots of things. What do you want to know?",
           "targetExpressions": [
             "Do you know who took it?",
@@ -7199,7 +7199,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と てがかりを ならべよう。Clue 1: ～. Clue 2: ～. と いって、It might be ～. / It can't be ～. で りゆうと いっしょに かんがえを いおう",
+          "goalJa": "キコと てがかりを ならべよう。Clue 1: ～. Clue 2: ～. と いって、It might be ～. / It can't be ～. で りゆうと いっしょに かんがえを いおう",
           "starterEn": "My cookie is gone! There are crumbs on the floor and a small paw print on the table. Can you make a clue list with me?",
           "targetExpressions": [
             "Clue 1: wet footprints. Clue 2: a blue feather.",
@@ -7704,7 +7704,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の なぞなぞに こたえよう。こたえが わかったら It's a ～! と いって、じぶんも It has ～, but it can't ～. の なぞなぞを 1つ だそう",
+          "goalJa": "ビリモの なぞなぞに こたえよう。こたえが わかったら It's a ～! と いって、じぶんも It has ～, but it can't ～. の なぞなぞを 1つ だそう",
           "starterEn": "Here's a riddle for you. It has teeth, but it can't eat. You use it on your hair. What is it?",
           "targetExpressions": [
             "It has four legs, but it can't walk.",
@@ -8214,7 +8214,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI に なぞなぞを だして もらおう。わからない ときは Let me think. / Give me a hint, please. と いって、こたえを いおう",
+          "goalJa": "ハルに なぞなぞを だして もらおう。わからない ときは Let me think. / Give me a hint, please. と いって、こたえを いおう",
           "starterEn": "I have a riddle for you. The more you take away, the bigger I get. What am I?",
           "targetExpressions": [
             "The more you take, the more you leave behind.",
@@ -8720,7 +8720,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と へやの ようすを くわしく はなそう。big の かわりに huge / giant、small の かわりに tiny を つかって せつめいしよう",
+          "goalJa": "リコと へやの ようすを くわしく はなそう。big の かわりに huge / giant、small の かわりに tiny を つかって せつめいしよう",
           "starterEn": "I'm in a strange garden. There's a very big flower and a very small door. Can you describe it with better words?",
           "targetExpressions": [
             "It's a huge rock with a tiny hole.",
@@ -9227,7 +9227,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と なぞなぞを つくろう。どうぶつか たべものを 1つ きめて、It's ～. の ヒントを 3つ いって、AI に あてて もらおう",
+          "goalJa": "キコと なぞなぞを つくろう。どうぶつか たべものを 1つ きめて、It's ～. の ヒントを 3つ いって、キコに あてて もらおう",
           "starterEn": "Let's play riddles! Think of an animal or a food. Give me three hints, and I'll guess.",
           "targetExpressions": [
             "It's yellow. Monkeys love it.",
@@ -9739,7 +9739,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と なぞなぞ たいかいを しよう。I'm ～. I have ～, but no ～. で なぞなぞを だして、AI の Are you ～? に Yes, I am. / No, I'm not. で こたえよう",
+          "goalJa": "ビリモが Areの やくを するよ。ビリモと なぞなぞ たいかいを しよう。I'm ～. I have ～, but no ～. で なぞなぞを だして、Are you ～? に Yes, I am. / No, I'm not. で こたえよう",
           "starterEn": "Welcome to the riddle contest! Please read your riddle first. I'll try to guess!",
           "targetExpressions": [
             "I'm round. I have a face, but no eyes.",
@@ -10252,7 +10252,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と 20 の しつもん ゲームを しよう。AI が かんがえた どうぶつを Is it bigger than a box? / Can it fly? など はい・いいえの しつもんで あてよう",
+          "goalJa": "ハルと 20 の しつもん ゲームを しよう。ハルが かんがえた どうぶつを Is it bigger than a box? / Can it fly? など はい・いいえの しつもんで あてよう",
           "starterEn": "Let's play Twenty Questions! I'm thinking of an animal. Ask me yes or no questions.",
           "targetExpressions": [
             "Is it bigger than a box?",
@@ -10747,7 +10747,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI が みた どろぼうを Was the thief tall? / Did it have wings? など はい・いいえの しつもんで しぼりこもう。さいごに どんな どろぼうか まとめて いおう",
+          "goalJa": "リコが みた どろぼうを Was the thief tall? / Did it have wings? など はい・いいえの しつもんで しぼりこもう。さいごに どんな どろぼうか まとめて いおう",
           "starterEn": "I saw a mystery animal in the forest last night! I can only answer yes or no. Ask me questions!",
           "targetExpressions": [
             "Was the thief tall?",
@@ -11260,7 +11260,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI が「ネコが ケーキを たべた」と すいりするよ。It can't be the cat. ＋ りゆう で はんろんしよう。Why do you think so? / Are you sure? も つかおう",
+          "goalJa": "キコが「ネコが ケーキを たべた」と すいりするよ。It can't be the cat. ＋ りゆう で はんろんしよう。Why do you think so? / Are you sure? も つかおう",
           "starterEn": "Someone ate the cake! I think it was the cat. It was in the kitchen this morning.",
           "targetExpressions": [
             "It can't be Haru.",
@@ -11772,7 +11772,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の だす てがかりを きいて、だれが やったか あてよう。The thief was ～! と いって、It loves ～. の ように りゆうも いおう",
+          "goalJa": "ビリモの だす てがかりを きいて、だれが やったか あてよう。The thief was ～! と いって、It loves ～. の ように りゆうも いおう",
           "starterEn": "Here's a mystery! Someone took the fish from the kitchen. Clue 1: there are wet paw prints. Clue 2: there's orange fur on the floor. Who was the thief?",
           "targetExpressions": [
             "The thief was the crow!",
@@ -12275,7 +12275,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI に きえた おうかんの なぞを せつめいしよう。First, we found ～. Then, ～. So, ～. の じゅんばんで はなし、AI の しつもんに こたえよう",
+          "goalJa": "ハルに きえた おうかんの なぞを せつめいしよう。First, we found ～. Then, ～. So, ～. の じゅんばんで はなし、ハルの しつもんに こたえよう",
           "starterEn": "I heard you solved a mystery in the cave! What happened? Can you tell me from the beginning?",
           "targetExpressions": [
             "First, we found wet footprints.",
@@ -12783,7 +12783,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI が みじかい ミステリーを はなすよ。よく きいて Who ～? と しつもんし、It must be ～. ＋ りゆう で はんにんを あてよう",
+          "goalJa": "リコが みじかい ミステリーを はなすよ。よく きいて Who ～? と しつもんし、It must be ～. ＋ りゆう で はんにんを あてよう",
           "starterEn": "Listen to my mini mystery. A sandwich disappeared from the picnic basket. The bird was in the tree. The rabbit had bread on its ears. Who ate the sandwich?",
           "targetExpressions": [
             "Who ate the cookies?",
@@ -13295,7 +13295,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI が へんな え を ことばで せつめいするよ。きいて Is something strange? と たしかめ、In this picture, something is strange. ＋ ばしょ で おかしな ところを いおう",
+          "goalJa": "キコが へんな え を ことばで せつめいするよ。きいて Is something strange? と たしかめ、In this picture, something is strange. ＋ ばしょ で おかしな ところを いおう",
           "starterEn": "Imagine a picture of a classroom. There's a teacher, a blackboard, and a dog at a desk. The dog is reading a book. What's strange?",
           "targetExpressions": [
             "In this picture, something is strange.",
@@ -13806,7 +13806,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と いっしょに ミステリーを つくろう。One night, ～ disappeared. で はじめて、The next morning, ～. で てがかり、In the end, ～. で こたえを いおう",
+          "goalJa": "ハルと いっしょに ミステリーを つくろう。One night, ～ disappeared. で はじめて、The next morning, ～. で てがかり、In the end, ～. で こたえを いおう",
           "starterEn": "Let's make a mystery story together! Something disappeared one night. What was it?",
           "targetExpressions": [
             "One night, the museum's painting disappeared.",
@@ -14318,7 +14318,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と 洞くつを さいごに たんけんしよう。There's ～. で みえる ものを せつめいし、AI の ふしぎな おとに It might be ～. / It must be ～. / It can't be ～. で こたえよう",
+          "goalJa": "ハルと 洞くつを さいごに たんけんしよう。There's ～. で みえる ものを せつめいし、ハルの ふしぎな おとに It might be ～. / It must be ～. / It can't be ～. で こたえよう",
           "starterEn": "We're walking through a dark cave together. Shh! I can hear a strange sound. What do you think it is?",
           "targetExpressions": [
             "There's a light at the end of the tunnel.",
@@ -14832,7 +14832,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と なぞときショーを しよう。なぞなぞを 1つ だし、AI の なぞなぞには Is it ～? で しつもんして あてよう。さいごに The case is closed! で しめくくろう",
+          "goalJa": "リコと なぞときショーを しよう。なぞなぞを 1つ だし、リコの なぞなぞには Is it ～? で しつもんして あてよう。さいごに The case is closed! で しめくくろう",
           "starterEn": "Welcome to the riddle show! I have a riddle for you. I have keys, but I can't open any doors. What am I?",
           "targetExpressions": [
             "The case is closed!",

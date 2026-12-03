@@ -140,7 +140,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "We're going to ～. で こんやの よていを いおう",
+          "goalJa": "リコと、We're going to ～. で こんやの よていを いおう",
           "starterEn": "Hi! I'm Riko. We're at the observatory! We're going to see the stars tonight. What are you going to do tonight?",
           "targetExpressions": [
             "We're going to ～.",
@@ -634,7 +634,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "What are you going to do this weekend? と きかれたら、I'm going to ～. と こたえて、How about you? と ききかえそう",
+          "goalJa": "ハルと、What are you going to do this weekend? と きかれたら、I'm going to ～. と こたえて、How about you? と ききかえそう",
           "starterEn": "Hi! I'm Haru. I'm going to clean the big telescope this weekend. What are you going to do this weekend?",
           "targetExpressions": [
             "What are you going to do this weekend?",
@@ -1128,7 +1128,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "おみやげを えらんで、I'm going to ～. This is for ～. と いおう（ほんとうの なまえは いわなくて OK）",
+          "goalJa": "キコと、おみやげを えらんで、I'm going to ～. This is for ～. と いおう（ほんとうの なまえは いわなくて OK）",
           "starterEn": "Hi! I'm Kiko. I'm going to visit my grandma. This keychain is for her. Who are you going to give a present to?",
           "targetExpressions": [
             "I'm going to visit ～.",
@@ -1622,7 +1622,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "Are you going to join us? と さそったり、Yes, I am. / No, I'm not. I'm going to ～. と こたえたり しよう",
+          "goalJa": "リコと、Are you going to join us? と さそったり、Yes, I am. / No, I'm not. I'm going to ～. と こたえたり しよう",
           "starterEn": "Hi! I'm Riko. We're going to have a star party tonight. Are you going to join us?",
           "targetExpressions": [
             "Are you going to join us?",
@@ -2113,7 +2113,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "First, ～. Then, ～. After that, ～. Finally, ～. と、じぶんの こんやの けいかくを 4つの ぶんで はっぴょうしよう",
+          "goalJa": "ビリモと、First, ～. Then, ～. After that, ～. Finally, ～. と、じぶんの こんやの けいかくを 4つの ぶんで はっぴょうしよう",
           "starterEn": "Hi! I'm Birimo. Let's share our plans for tonight! First, I'm going to eat dinner. What about you? Tell me your plan!",
           "targetExpressions": [
             "First, I'm going to ～.",
@@ -2626,7 +2626,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "Will it rain tomorrow? と きいて、I think it will. / I don't think so. と よそうしよう（すんでいる まちの なまえは いわなくて OK）",
+          "goalJa": "キコと、Will it rain tomorrow? と きいて、I think it will. / I don't think so. と よそうしよう（すんでいる まちの なまえは いわなくて OK）",
           "starterEn": "Hi! I'm Kiko. I'm in the weather room. Look at the clouds! Will it rain tomorrow? What do you think?",
           "targetExpressions": [
             "Will it rain tomorrow?",
@@ -3135,7 +3135,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "てんきよほうの キャスターに なって、It will be ～. It will rain. で あしたの てんきを つたえよう",
+          "goalJa": "ハルと、てんきよほうの キャスターに なって、It will be ～. It will rain. で あしたの てんきを つたえよう",
           "starterEn": "Good evening! I'm Haru, the weather reporter. It will be sunny tomorrow morning. Now it's your turn. What will the weather be like?",
           "targetExpressions": [
             "It will be sunny.",
@@ -4136,7 +4136,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "こまっている ひとに I'll help you. / I'll carry it. と もうしでよう。たすけて もらったら Thanks! と いおう",
+          "goalJa": "ハルと、こまっている ひとに I'll help you. / I'll carry it. と もうしでよう。たすけて もらったら Thanks! と いおう",
           "starterEn": "Hi! I'm Haru. Oh no, this box of star maps is so heavy. And the door is closed. Can anyone help me?",
           "targetExpressions": [
             "I'll help you.",
@@ -4653,7 +4653,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "てんきよほうの ばんぐみを つくろう。in the morning / in the afternoon と It will be ～. It won't ～. で つたえて、さいごの あいさつも いおう",
+          "goalJa": "リコと、てんきよほうの ばんぐみを つくろう。in the morning / in the afternoon と It will be ～. It won't ～. で つたえて、さいごの あいさつも いおう",
           "starterEn": "Three, two, one, action! Hi! I'm Riko. Welcome to the weather show. Today, you're the reporter. What will the weather be like tomorrow?",
           "targetExpressions": [
             "Tomorrow, it will be ～ in the morning.",
@@ -5169,7 +5169,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "The moon goes around the Earth. の ように、うちゅうの ことを 1つ おしえて あげよう。How long does it take? と きかれたら It takes about ～. で こたえよう",
+          "goalJa": "ビリモと、The moon goes around the Earth. の ように、うちゅうの ことを 1つ おしえて あげよう。How long does it take? と きかれたら It takes about ～. で こたえよう",
           "starterEn": "Hi! I'm Birimo. We're in the planetarium. The moon goes around the Earth. Do you know something about space? Tell me!",
           "targetExpressions": [
             "The moon goes around the Earth.",
@@ -5675,7 +5675,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "すきな わくせいを えらんで、～ is red / big. ～ has rings. の ように せつめい しよう",
+          "goalJa": "キコと、すきな わくせいを えらんで、～ is red / big. ～ has rings. の ように せつめい しよう",
           "starterEn": "Hi! I'm Kiko. My favorite planet is Saturn. It has beautiful rings. What's your favorite planet? Tell me about it!",
           "targetExpressions": [
             "Mars is red.",
@@ -6190,7 +6190,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "うちゅうの くらしで しりたい ことを きいたり、Astronauts ～. で せつめい したり しよう",
+          "goalJa": "ハルと、うちゅうの くらしで しりたい ことを きいたり、Astronauts ～. で せつめい したり しよう",
           "starterEn": "Hi! I'm Haru. I'm at the space station model. Astronauts sleep in sleeping bags! What do you want to know about life in space?",
           "targetExpressions": [
             "Astronauts sleep in sleeping bags.",
@@ -6703,7 +6703,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ながれぼしを みつけたら Look! A shooting star! Make a wish! と いおう。ねがいごとを きかれても It's a secret! で OK",
+          "goalJa": "リコと、ながれぼしを みつけたら Look! A shooting star! Make a wish! と いおう。ねがいごとを きかれても It's a secret! で OK",
           "starterEn": "Look! Look! A shooting star! Make a wish! I'm Riko. Did you make a wish? What did you wish for?",
           "targetExpressions": [
             "Look! A shooting star!",
@@ -7221,7 +7221,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "うちゅうクイズを だしあおう。Which planet is ～? と きいて、I think it's ～. で こたえよう。あいてが まちがえたら Good try! と いおう",
+          "goalJa": "ビリモと、うちゅうクイズを だしあおう。Which planet is ～? と きいて、I think it's ～. で こたえよう。あいてが まちがえたら Good try! と いおう",
           "starterEn": "Welcome to Space Quiz Night! I'm Birimo, the quiz master. Question one. Which planet is red? What do you think?",
           "targetExpressions": [
             "Which planet is ～?",
@@ -7730,7 +7730,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "Someday I will ～. で じぶんの ゆめを いおう（うちゅう いがいの ゆめでも OK）",
+          "goalJa": "ハルと、Someday I will ～. で じぶんの ゆめを いおう（うちゅう いがいの ゆめでも OK）",
           "starterEn": "Hi! I'm Haru. Someday I will go to space! I will see the Earth from a rocket. What's your dream? What will you do someday?",
           "targetExpressions": [
             "Someday I will ～.",
@@ -8237,7 +8237,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "What will you be in twenty years? と きかれたら、I think I'll be ～. I like ～. と りゆうも いおう（まだ きまって いなくても OK）",
+          "goalJa": "リコと、What will you be in twenty years? と きかれたら、I think I'll be ～. I like ～. と りゆうも いおう（まだ きまって いなくても OK）",
           "starterEn": "Hi! I'm Riko. Let's imagine. It's twenty years from now. I think I'll be a doctor. What will you be in twenty years?",
           "targetExpressions": [
             "What will you be in twenty years?",
@@ -8754,7 +8754,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "I think ～ will ～. で みらいの くらしを よそうしよう。いけんが ちがったら Really? Why? と きいてみよう",
+          "goalJa": "リコと、I think ～ will ～. で みらいの くらしを よそうしよう。いけんが ちがったら Really? Why? と きいてみよう",
           "starterEn": "Hi! I'm Riko. I'm in the Future Life room. I think robots will help us at home. What do you think the future will be like?",
           "targetExpressions": [
             "I think ～ will ～.",
@@ -9270,7 +9270,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "I want to go to ～ because ～. で いきたい ばしょと りゆうを いおう。Why? と きかれたら Because ～. で こたえよう",
+          "goalJa": "キコと、I want to go to ～ because ～. で いきたい ばしょと りゆうを いおう。Why? と きかれたら Because ～. で こたえよう",
           "starterEn": "Hi! I'm Kiko. I want to go to Saturn because the rings are pretty. Where do you want to go? Why?",
           "targetExpressions": [
             "I want to go to ～ because ～.",
@@ -9785,7 +9785,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "500かいの おいわい！Congratulations! と いって、We will keep going! と これからの ことを いおう",
+          "goalJa": "ビリモと、500かいの おいわい！Congratulations! と いって、We will keep going! と これからの ことを いおう",
           "starterEn": "Congratulations! This is Lesson 500! I'm Birimo. Let's celebrate! What do you want to do in the next lessons?",
           "targetExpressions": [
             "Congratulations!",
@@ -10313,7 +10313,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ねむい くまの おはなしを きいて、Long ago, ～. で つづきや じぶんの おはなしを かたろう",
+          "goalJa": "ハルと、ねむい くまの おはなしを きいて、Long ago, ～. で つづきや じぶんの おはなしを かたろう",
           "starterEn": "Hi! I'm Haru. Long ago, people saw pictures in the stars. A little bear lived in the north. Can you tell me what happened next?",
           "targetExpressions": [
             "Long ago, ～.",
@@ -10819,7 +10819,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "てんを つないで じぶんの せいざを つくろう。These stars look like ～. Let's call it ～. と いおう",
+          "goalJa": "キコと、てんを つないで じぶんの せいざを つくろう。These stars look like ～. Let's call it ～. と いおう",
           "starterEn": "Hi! I'm Kiko. I made a constellation. These stars look like a cat. Let's call it the Happy Cat! What does your constellation look like?",
           "targetExpressions": [
             "These stars look like ～.",
@@ -11329,7 +11329,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "うちゅうへの メッセージを つくろう。We live on Earth. We like ～. We have ～. で ちきゅうを しょうかいしよう（ほんとうの なまえや じゅうしょは かかなくて OK）",
+          "goalJa": "ビリモと、うちゅうへの メッセージを つくろう。We live on Earth. We like ～. We have ～. で ちきゅうを しょうかいしよう（ほんとうの なまえや じゅうしょは かかなくて OK）",
           "starterEn": "Hi! I'm Birimo. We're writing a message to space! We live on Earth. We like music. What do you want to tell them about Earth?",
           "targetExpressions": [
             "Hello! We live on Earth.",
@@ -12353,7 +12353,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "みらい フェアで はっぴょう しよう。In the future, I'm going to ～ because ～. と いって、Any questions? と しつもんを うけよう（ほんとうの なまえは いわなくて OK）",
+          "goalJa": "リコと、みらい フェアで はっぴょう しよう。In the future, I'm going to ～ because ～. と いって、Any questions? と しつもんを うけよう（ほんとうの なまえは いわなくて OK）",
           "starterEn": "Welcome to my booth at the Future Fair! I'm Riko. In the future, I'm going to be a scientist. What are you going to do in the future?",
           "targetExpressions": [
             "In the future, I'm going to ～.",
@@ -12872,7 +12872,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ビンゴの しつもんで What are you going to ～? / Are you going to ～? と ききあおう",
+          "goalJa": "ハルと、ビンゴの しつもんで What are you going to ～? / Are you going to ～? と ききあおう",
           "starterEn": "Let's play Going-to Bingo! I'm Haru. Here's my first question. What are you going to eat tonight?",
           "targetExpressions": [
             "What are you going to ～?",
@@ -13389,7 +13389,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "I'm going to ～. How about you? と しゅうまつの けいかくを はなして、Why don't we ～ together? と さそってみよう",
+          "goalJa": "キコと、I'm going to ～. How about you? と しゅうまつの けいかくを はなして、Why don't we ～ together? と さそってみよう",
           "starterEn": "Hi! I'm Kiko. This weekend, I'm going to draw pictures in the park. How about you? What are you going to do?",
           "targetExpressions": [
             "I'm going to ～. How about you?",
@@ -13899,7 +13899,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "Dear future me, I will ～. I hope ～. で みらいの じぶんへの メモを つくって よもう（ほんとうの なまえや じゅうしょは かかなくて OK）",
+          "goalJa": "キコと、Dear future me, I will ～. I hope ～. で みらいの じぶんへの メモを つくって よもう（ほんとうの なまえや じゅうしょは かかなくて OK）",
           "starterEn": "Hi! I'm Kiko. I wrote a note to future me. Dear future me, I will keep drawing pictures. What will you write to your future self?",
           "targetExpressions": [
             "Dear future me,",
@@ -14419,7 +14419,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "さよなら観察会で、Will it ～? I'm going to ～. I'll ～. を つかって ワールド17 の おもいでを はなそう",
+          "goalJa": "リコと、さよなら観察会で、Will it ～? I'm going to ～. I'll ～. を つかって ワールド17 の おもいでを はなそう",
           "starterEn": "Good evening! I'm Riko. It's our last night at the observatory. Will it be clear tonight? What's your favorite memory here?",
           "targetExpressions": [
             "Will it ～?",
@@ -14945,7 +14945,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ワールド17 ほしぞらショー。Someday we will ～. Tonight, we're going to ～. I think ～ will ～. で ゆめと よていを はっぴょう しよう（ほんとうの なまえは いわなくて OK）",
+          "goalJa": "ビリモと、ワールド17 ほしぞらショー。Someday we will ～. Tonight, we're going to ～. I think ～ will ～. で ゆめと よていを はっぴょう しよう（ほんとうの なまえは いわなくて OK）",
           "starterEn": "Welcome to the World 17 star show! I'm Birimo. Someday we will travel to the stars! What will you do someday? Tell us your dream!",
           "targetExpressions": [
             "Someday we will ～.",

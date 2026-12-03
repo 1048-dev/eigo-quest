@@ -125,7 +125,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "Where is the ～? で ばしょを たずねたり、It's over there. で こたえたり しよう",
+          "goalJa": "キコと、Where is the ～? で ばしょを たずねたり、It's over there. で こたえたり しよう",
           "starterEn": "Excuse me. I'm a traveler. Where is the station?",
           "targetExpressions": [
             "Where is the ～?",
@@ -614,7 +614,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "Go straight. / Turn right. / Turn left. で みちを あんないしよう",
+          "goalJa": "ビリモと、Go straight. / Turn right. / Turn left. で みちを あんないしよう",
           "starterEn": "Hello! Where is the library? Can you help me?",
           "targetExpressions": [
             "Go straight.",
@@ -1104,7 +1104,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "It's on your right. / It's on your left. で ばしょを つたえよう",
+          "goalJa": "ハルと、It's on your right. / It's on your left. で ばしょを つたえよう",
           "starterEn": "Excuse me. Where is the post office?",
           "targetExpressions": [
             "It's on your right.",
@@ -1592,7 +1592,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "It's next to ～. / It's between ～ and ～. で ばしょを せつめいしよう",
+          "goalJa": "リコと、It's next to ～. / It's between ～ and ～. で ばしょを せつめいしよう",
           "starterEn": "I'm looking for the supermarket. Where is it?",
           "targetExpressions": [
             "It's next to ～.",
@@ -2087,7 +2087,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "たびびとに みちを あんないしよう（Go straight. / Turn right. / It's on your left. など）",
+          "goalJa": "キコと、たびびとに みちを あんないしよう（Go straight. / Turn right. / It's on your left. など）",
           "starterEn": "Hello! I'm a traveler. Where is the zoo?",
           "targetExpressions": [
             "Go straight.",
@@ -2576,7 +2576,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "What would you like? に I'd like ～, please. で こたえよう",
+          "goalJa": "ビリモと、What would you like? に I'd like ～, please. で こたえよう",
           "starterEn": "Welcome to the Road Cafe! Here's the menu. What would you like?",
           "targetExpressions": [
             "I'd like ～, please."
@@ -3061,7 +3061,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "I'd like ～, please. で たべものと のみものを ちゅうもんしよう",
+          "goalJa": "ハルと、I'd like ～, please. で たべものと のみものを ちゅうもんしよう",
           "starterEn": "Hello! What would you like? We have spaghetti, pizza and curry.",
           "targetExpressions": [
             "I'd like ～, please.",
@@ -3555,7 +3555,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "How much is it? で ねだんを たずねよう（It's ～ yen. で こたえても OK）",
+          "goalJa": "リコと、How much is it? で ねだんを たずねよう（It's ～ yen. で こたえても OK）",
           "starterEn": "Welcome to my food stand! We have pizza and ice cream. What would you like?",
           "targetExpressions": [
             "How much is it?",
@@ -4048,7 +4048,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "Here you are. / That's all. で おみせの やりとりを しよう",
+          "goalJa": "キコと、Here you are. / That's all. で おみせの やりとりを しよう",
           "starterEn": "Here's your sandwich. Anything else?",
           "targetExpressions": [
             "Here you are.",
@@ -4545,7 +4545,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "レストランで ちゅうもんして ねだんを きこう（I'd like ～, please. / How much is it?）",
+          "goalJa": "リコと、レストランで ちゅうもんして ねだんを きこう（I'd like ～, please. / How much is it?）",
           "starterEn": "Welcome to the Road Cafe! What would you like today?",
           "targetExpressions": [
             "I'd like ～, please.",
@@ -5039,7 +5039,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "In Japan, we have ～. で にほんの すてきな ものを しょうかいしよう",
+          "goalJa": "ハルと、In Japan, we have ～. で にほんの すてきな ものを しょうかいしよう",
           "starterEn": "Let's role-play! I'm a friend from far away. What do you have in Japan?",
           "targetExpressions": [
             "In Japan, we have ～."
@@ -5527,7 +5527,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "You can ～. で にほんで できる ことを おすすめしよう",
+          "goalJa": "ビリモと、You can ～. で にほんで できる ことを おすすめしよう",
           "starterEn": "I want to visit Japan. What can I do there?",
           "targetExpressions": [
             "You can see ～.",
@@ -6017,7 +6017,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "We have ～ in ～. / You can enjoy ～. で にほんの おまつりを しょうかいしよう",
+          "goalJa": "キコと、We have ～ in ～. / You can enjoy ～. で にほんの おまつりを しょうかいしよう",
           "starterEn": "Do you have festivals in Japan? Tell me about them!",
           "targetExpressions": [
             "We have ～ in ～.",
@@ -6506,7 +6506,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "It's delicious. / It's sweet. など ようすの ことばで にほんの たべものを しょうかいしよう",
+          "goalJa": "ビリモと、It's delicious. / It's sweet. など ようすの ことばで にほんの たべものを しょうかいしよう",
           "starterEn": "What Japanese food do you like? Is it sweet?",
           "targetExpressions": [
             "It's delicious.",
@@ -6999,7 +6999,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "にほん しょうかいガイドに なろう（In Japan, we have ～. / You can ～. / It's ～.）",
+          "goalJa": "ハルと、にほん しょうかいガイドに なろう（In Japan, we have ～. / You can ～. / It's ～.）",
           "starterEn": "Let's role-play! I'm a visitor from abroad. What's fun in Japan?",
           "targetExpressions": [
             "In Japan, we have ～.",
@@ -7490,7 +7490,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "Who is your hero? に My hero is ～. で こたえよう（かぞく・まんがの キャラ・どうぶつ でも OK。ほんとうの なまえは いわなくて OK）",
+          "goalJa": "リコと、Who is your hero? に My hero is ～. で こたえよう（かぞく・まんがの キャラ・どうぶつ でも OK。ほんとうの なまえは いわなくて OK）",
           "starterEn": "Hi! My hero is my grandmother. She is strong. Who is your hero?",
           "targetExpressions": [
             "My hero is ～.",
@@ -7980,7 +7980,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "He / She is brave. など せいかくの ことばで ヒーローを しょうかいしよう",
+          "goalJa": "キコと、He / She is brave. など せいかくの ことばで ヒーローを しょうかいしよう",
           "starterEn": "My hero is a firefighter. She is brave. Tell me about your hero!",
           "targetExpressions": [
             "He is ～.",
@@ -8468,7 +8468,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "He / She is good at ～. / He / She can ～. で ヒーローの とくいな ことを つたえよう",
+          "goalJa": "ビリモと、He / She is good at ～. / He / She can ～. で ヒーローの とくいな ことを つたえよう",
           "starterEn": "My hero is a soccer player. He is good at running. What's your hero good at?",
           "targetExpressions": [
             "He is good at ～.",
@@ -8959,7 +8959,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "He / She helps ～. で ヒーローの わけを つたえよう",
+          "goalJa": "ハルと、He / She helps ～. で ヒーローの わけを つたえよう",
           "starterEn": "My hero is my coach. He helps everyone on the team. Why is your hero cool?",
           "targetExpressions": [
             "He helps ～.",
@@ -9449,7 +9449,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ヒーローを しょうかいしよう（This is my hero. / He / She is ～. / He / She can ～.）。ほんとうの なまえは いわなくて OK",
+          "goalJa": "リコと、ヒーローを しょうかいしよう（This is my hero. / He / She is ～. / He / She can ～.）。ほんとうの なまえは いわなくて OK",
           "starterEn": "Show me your hero! Is your hero kind? What can your hero do?",
           "targetExpressions": [
             "This is my hero.",
@@ -9943,7 +9943,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "We have a ～ in our town. で まちに ある ものを つたえよう（ほんとうの まちの なまえは いわなくて OK）",
+          "goalJa": "キコと、We have a ～ in our town. で まちに ある ものを つたえよう（ほんとうの まちの なまえは いわなくて OK）",
           "starterEn": "Hi! We have a big park in our town. What do you have in your town?",
           "targetExpressions": [
             "We have a ～ in our town."
@@ -10429,7 +10429,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "We don't have a ～. で まちに ない ものを つたえよう（ほんとうの まちの なまえは いわなくて OK）",
+          "goalJa": "ビリモと、We don't have a ～. で まちに ない ものを つたえよう（ほんとうの まちの なまえは いわなくて OK）",
           "starterEn": "We have a station, but we don't have an airport. Do you have an aquarium in your town?",
           "targetExpressions": [
             "We don't have a ～."
@@ -10915,7 +10915,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "I want a ～ in our town. で まちに ほしい ものと わけを つたえよう",
+          "goalJa": "キコと、I want a ～ in our town. で まちに ほしい ものと わけを つたえよう",
           "starterEn": "I want a pie shop in our town. I like apple pie. What do you want in your town?",
           "targetExpressions": [
             "I want a ～ in our town."
@@ -11401,7 +11401,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "Our town is ～. / You can ～. で まちの よさを つたえよう（ほんとうの まちの なまえは いわなくて OK）",
+          "goalJa": "リコと、Our town is ～. / You can ～. で まちの よさを つたえよう（ほんとうの まちの なまえは いわなくて OK）",
           "starterEn": "Our town is quiet. You can see stars at night. What's your town like?",
           "targetExpressions": [
             "Our town is ～.",
@@ -11891,7 +11891,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "まちの ガイドに なろう（We have ～. / We don't have ～. / You can ～.）。ほんとうの まちの なまえは いわなくて OK",
+          "goalJa": "キコと、まちの ガイドに なろう（We have ～. / We don't have ～. / You can ～.）。ほんとうの まちの なまえは いわなくて OK",
           "starterEn": "Hello! I'm a visitor. What do you have in your town?",
           "targetExpressions": [
             "We have a ～.",
@@ -12384,7 +12384,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ヒーロー スピーチを つくろう（My hero is ～. / He / She is ～. / He / She can ～.）。ほんとうの なまえは いわなくて OK",
+          "goalJa": "ビリモと、ヒーロー スピーチを つくろう（My hero is ～. / He / She is ～. / He / She can ～.）。ほんとうの なまえは いわなくて OK",
           "starterEn": "Let's make a hero speech! My hero is Ms. Emma. She is kind. Who is your hero?",
           "targetExpressions": [
             "My hero is ～.",
@@ -12879,7 +12879,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "たからものの ばしょを あんないしよう（Go straight. / Turn right at the second corner. / It's next to ～.）",
+          "goalJa": "ハルと、たからものの ばしょを あんないしよう（Go straight. / Turn right at the second corner. / It's next to ～.）",
           "starterEn": "Where is the treasure? Please tell me the way!",
           "targetExpressions": [
             "Go straight.",
@@ -13375,7 +13375,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "クイズに こたえよう（I'd like ～. / How much is it? / In Japan, we have ～.）",
+          "goalJa": "キコと、クイズに こたえよう（I'd like ～. / How much is it? / In Japan, we have ～.）",
           "starterEn": "Quiz time! What do we have in Japan? Tell me one thing!",
           "targetExpressions": [
             "In Japan, we have ～.",
@@ -13874,7 +13874,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "スピーチの はじめと おわりの ことばを つかって、みじかい スピーチを しよう",
+          "goalJa": "リコと、スピーチの はじめと おわりの ことばを つかって、みじかい スピーチを しよう",
           "starterEn": "It's rehearsal time! Start your speech! \"Let me tell you about my hero.\"",
           "targetExpressions": [
             "Let me tell you about my hero.",
@@ -14385,7 +14385,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ワールド8の ことばで はっぴょうしよう（ヒーロー・にほん しょうかい・まち。ほんとうの なまえや まちの なまえは いわなくて OK）",
+          "goalJa": "ビリモと、ワールド8の ことばで はっぴょうしよう（ヒーロー・にほん しょうかい・まち。ほんとうの なまえや まちの なまえは いわなくて OK）",
           "starterEn": "Welcome to the Grade 5 show! My hero is Ms. Emma. She is kind. Who is your hero?",
           "targetExpressions": [
             "My hero is ～.",

@@ -140,7 +140,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ペル船長に Why is the light so weak? と りゆうを きこう。どう したら いいと おもう？ と きかれたら I think ～ because ～. で こたえよう。Why? と きかれたら りゆうを もう 1つ",
+          "goalJa": "ハルが ペル船長の やくを するよ。ペル船長に Why is the light so weak? と りゆうを きこう。どう したら いいと おもう？ と きかれたら I think ～ because ～. で こたえよう。Why? と きかれたら りゆうを もう 1つ",
           "starterEn": "Welcome, young friends! Let's pretend I'm Captain Pell. My light is very weak today. How do you think we can make it brighter?",
           "targetExpressions": [
             "This light shines when people share ideas.",
@@ -645,7 +645,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ペル船長に すきな ペットを きかれたら、I think ～ are great pets because ～. で こたえよう。Why? と きかれたら りゆうを もう 1つ",
+          "goalJa": "リコが ペル船長の やくを するよ。ペル船長に すきな ペットを きかれたら、I think ～ are great pets because ～. で こたえよう。Why? と きかれたら りゆうを もう 1つ",
           "starterEn": "Let's pretend I'm Captain Pell. Anchor is my best friend. Which animal do you think makes a good pet?",
           "targetExpressions": [
             "I think dogs are great pets because they're loyal.",
@@ -1143,7 +1143,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ペル船長に すきな どうぶつの いけんを いって、For example, ～. で れいを つけよう。For example? と きかれたら れいを もう 1つ",
+          "goalJa": "キコが ペル船長の やくを するよ。ペル船長に すきな どうぶつの いけんを いって、For example, ～. で れいを つけよう。For example? と きかれたら れいを もう 1つ",
           "starterEn": "Let's pretend I'm Captain Pell. An example makes an opinion strong! Which animal do you like, and can you tell me why?",
           "targetExpressions": [
             "For example, my dog waits for me every day.",
@@ -1641,7 +1641,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ペル船長に ねこと いぬの どちらが すきか きかれたら、One reason is that ～. Another reason is that ～. で りゆうを 2つ いおう。For example? と きかれたら れいも いって みよう",
+          "goalJa": "ビリモが ペル船長の やくを するよ。ペル船長に ねこと いぬの どちらが すきか きかれたら、One reason is that ～. Another reason is that ～. で りゆうを 2つ いおう。For example? と きかれたら れいも いって みよう",
           "starterEn": "Hello again! Let's pretend I'm Captain Pell. Cats or dogs? Which do you think are better pets? Please give me two reasons.",
           "targetExpressions": [
             "One reason is that cats are quiet. Another reason is that they're easy to care for.",
@@ -2139,7 +2139,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ペル船長に なにが たのしいか きかれたら、I think ～. One reason is that ～. For example, ～. で こたえよう。Why? や For example? と きかれたら もう 1つ いおう",
+          "goalJa": "ハルが ペル船長の やくを するよ。ペル船長に なにが たのしいか きかれたら、I think ～. One reason is that ～. For example, ～. で こたえよう。Why? や For example? と きかれたら もう 1つ いおう",
           "starterEn": "Let's pretend I'm Captain Pell. Each idea makes my lamp brighter! What do you think is fun? Tell me your reason, too.",
           "targetExpressions": [
             "I think reading is fun. One reason is that books take us to new places. For example, I visited a dragon island in a story.",
@@ -2636,7 +2636,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ペル船長の いけんを きいて、おなじ かんがえなら I agree with you. と いい、りゆうも つけよう。Why? と きかれたら りゆうを もう 1つ",
+          "goalJa": "リコが ペル船長の いけんの やくを するよ。ペル船長の いけんを きいて、おなじ かんがえなら I agree with you. と いい、りゆうも つけよう。Why? と きかれたら りゆうを もう 1つ",
           "starterEn": "Let's pretend I'm Captain Pell. Welcome to my library! I think books about the sea are the best. What kind of books do you like?",
           "targetExpressions": [
             "I agree with you. Reading is fun.",
@@ -3134,7 +3134,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ガスの いけんを きいて、ちがう かんがえなら I see your point, but I think ～. で ていねいに こたえよう。Why? と きかれたら りゆうを いおう",
+          "goalJa": "キコが ガスの いけんの やくを するよ。ガスの いけんを きいて、ちがう かんがえなら I see your point, but I think ～. で ていねいに こたえよう。Why? と きかれたら りゆうを いおう",
           "starterEn": "Hey! Let's pretend I'm Gus. I think the mountains are more fun than the beach. What do you think?",
           "targetExpressions": [
             "I see your point, but I think the beach is more fun.",
@@ -3632,7 +3632,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ゲイルに どちらが いいか きかれて きめられない ときは I'm not sure about that. や It's hard to decide. と いおう。Why? と きかれたら りゆうを いおう",
+          "goalJa": "ビリモが ゲイルの やくを するよ。ゲイルに どちらが いいか きかれて きめられない ときは I'm not sure about that. や It's hard to decide. と いおう。Why? と きかれたら りゆうを いおう",
           "starterEn": "Hi! Let's pretend I'm Gale. Which is better, a rainy day or a sunny day? What do you think?",
           "targetExpressions": [
             "I'm not sure about that.",
@@ -4130,7 +4130,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ガスの いけんに 一ぶだけ さんせいなら I partly agree. ～, but ～. と こたえよう。Why? と きかれたら りゆうを いおう",
+          "goalJa": "ハルが ガスの いけんの やくを するよ。ガスの いけんに 一ぶだけ さんせいなら I partly agree. ～, but ～. と こたえよう。Why? と きかれたら りゆうを いおう",
           "starterEn": "Hi! Let's pretend I'm Gus again. I think summer is the best season. Do you agree?",
           "targetExpressions": [
             "I partly agree. Summer is fun, but it's too hot.",
@@ -4632,7 +4632,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ペル船長の 文を きいて、I agree because ～. か I disagree because ～. で こたえよう。Why? と きかれたら りゆうを もう 1つ",
+          "goalJa": "リコが ペル船長の 文の やくを するよ。ペル船長の 文を きいて、I agree because ～. か I disagree because ～. で こたえよう。Why? と きかれたら りゆうを もう 1つ",
           "starterEn": "Let's pretend I'm Captain Pell. Time for the Agree or Disagree Game! Here's my sentence: Winter is the best season. Do you agree?",
           "targetExpressions": [
             "I disagree because winter is my favorite season.",
@@ -5146,7 +5146,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ペル船長に おまつりで なにを つくるか きかれたら、I think ～ because ～. で こたえて、What do you think? と ききかえそう。Why? と きかれたら りゆうを もう 1つ いおう",
+          "goalJa": "キコが ペル船長の やくを するよ。ペル船長に おまつりで なにを つくるか きかれたら、I think ～ because ～. で こたえて、What do you think? と ききかえそう。Why? と きかれたら りゆうを もう 1つ いおう",
           "starterEn": "Ahoy! Let's pretend I'm Captain Pell. The island festival is coming soon. What do you think we should make for it?",
           "targetExpressions": [
             "What do you think, Kiko?",
@@ -5656,7 +5656,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ペル船長と かいぎの しかいを しよう。Let's hear from everyone. と いって、じぶんの いけんも I think ～ because ～. で いおう。Why? と きかれたら りゆうを もう 1つ いおう",
+          "goalJa": "ビリモが ペル船長の やくを するよ。ペル船長と かいぎの しかいを しよう。Let's hear from everyone. と いって、じぶんの いけんも I think ～ because ～. で いおう。Why? と きかれたら りゆうを もう 1つ いおう",
           "starterEn": "Ahoy! Let's pretend I'm Captain Pell. You are the chair today. What food do you think we should have at the festival?",
           "targetExpressions": [
             "Let's hear from everyone.",
@@ -6166,7 +6166,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ペル船長たちの かいぎに Can I say something? で 入って、I think ～ because ～. で じぶんの アイデアを いおう。Why? と きかれたら りゆうを もう 1つ いおう",
+          "goalJa": "ハルが ペル船長たちの かいぎの やくを するよ。ペル船長たちの かいぎに Can I say something? で 入って、I think ～ because ～. で じぶんの アイデアを いおう。Why? と きかれたら りゆうを もう 1つ いおう",
           "starterEn": "Ahoy! Let's pretend I'm Captain Pell. We are talking about festival decorations. I think flags are nice. What do you think?",
           "targetExpressions": [
             "Can I say something?",
@@ -6677,7 +6677,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ペル船長と ピクニックの ばしょを きめよう。I like ～ because ～. と いけんを いって、さいごに Let's vote. Most people chose ～. で まとめよう。Why? と きかれたら りゆうを もう 1つ いおう",
+          "goalJa": "リコが ペル船長の やくを するよ。ペル船長と ピクニックの ばしょを きめよう。I like ～ because ～. と いけんを いって、さいごに Let's vote. Most people chose ～. で まとめよう。Why? と きかれたら りゆうを もう 1つ いおう",
           "starterEn": "Ahoy! Let's pretend I'm Captain Pell. Where should we have the picnic: the park, the beach, or the garden? Which do you like?",
           "targetExpressions": [
             "Let's vote. Most people chose the park.",
@@ -7188,7 +7188,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ペル船長と クラス かいぎを しよう。I'd like to go to ～ because ～. で いけんを いって、Today's topic is ～. What do you think? と ききかえそう。Why? と きかれたら りゆうを もう 1つ いおう",
+          "goalJa": "キコが ペル船長の やくを するよ。ペル船長と クラス かいぎを しよう。I'd like to go to ～ because ～. で いけんを いって、Today's topic is ～. What do you think? と ききかえそう。Why? と きかれたら りゆうを もう 1つ いおう",
           "starterEn": "Ahoy! Let's pretend I'm Captain Pell. It's time for a class meeting. Today's topic is our school trip. Where would you like to go?",
           "targetExpressions": [
             "Today's topic is our school trip. What do you think?",
@@ -7691,7 +7691,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ペル船長が つかう ふなのりの ことばを、What do you mean by ～? で たしかめよう。いけんを きかれたら I think ～ because ～. で こたえよう。Why? と きかれたら りゆうを もう 1つ いおう",
+          "goalJa": "ビリモが ペル船長の やくを するよ。ペル船長が つかう ふなのりの ことばを、What do you mean by ～? で たしかめよう。いけんを きかれたら I think ～ because ～. で こたえよう。Why? と きかれたら りゆうを もう 1つ いおう",
           "starterEn": "Ahoy! Let's pretend I'm Captain Pell. My lighthouse is shipshape today! What do you think of my lighthouse?",
           "targetExpressions": [
             "What do you mean by \"cool\"?",
@@ -8194,7 +8194,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ペル船長の はなしを So you mean ～? で いいかえて たしかめよう。じぶんの いけんも I think ～ because ～. で いおう。Why? と きかれたら りゆうを もう 1つ いおう",
+          "goalJa": "ハルが ペル船長の はなしの やくを するよ。ペル船長の はなしを So you mean ～? で いいかえて たしかめよう。じぶんの いけんも I think ～ because ～. で いおう。Why? と きかれたら りゆうを もう 1つ いおう",
           "starterEn": "Ahoy! Let's pretend I'm Captain Pell. Thick fog comes after lunch tomorrow. What time do you think we should start?",
           "targetExpressions": [
             "So you mean we should start early?",
@@ -8699,7 +8699,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ペル船長に どう てつだえるか きかれたら、I can ～. For example, ～. で れいを あげて こたえよう。Could you give me an example? と ききかえしても いいよ。For example? と きかれたら れいを もう 1つ いおう",
+          "goalJa": "リコが ペル船長の やくを するよ。ペル船長に どう てつだえるか きかれたら、I can ～. For example, ～. で れいを あげて こたえよう。Could you give me an example? と ききかえしても いいよ。For example? と きかれたら れいを もう 1つ いおう",
           "starterEn": "Ahoy! Let's pretend I'm Captain Pell. Today is festival day! I think everyone can be a good helper. How can you help?",
           "targetExpressions": [
             "Could you give me an example?",
@@ -9203,7 +9203,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ペル船長の むずかしい しつもんに That's a good question. Let me think. と いって から、I think ～ because ～. で こたえよう。Why? と きかれたら りゆうを もう 1つ いおう",
+          "goalJa": "キコが ペル船長の むずかしいの やくを するよ。ペル船長の むずかしい しつもんに That's a good question. Let me think. と いって から、I think ～ because ～. で こたえよう。Why? と きかれたら りゆうを もう 1つ いおう",
           "starterEn": "Ahoy! Let's pretend I'm Captain Pell. Here's a card from my Question Box. Which is more fun, a festival or a picnic?",
           "targetExpressions": [
             "That's a good question. Let me think.",
@@ -9718,7 +9718,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ペル船長に 灯台の くらしを インタビューしよう。こたえを きいたら Why do you think so? Can you tell me more? と ついかの しつもんを しよう。ペル船長から Why? と きかれたら じぶんの りゆうも いおう",
+          "goalJa": "ビリモが ペル船長の やくを するよ。ペル船長に 灯台の くらしを インタビューしよう。こたえを きいたら Why do you think so? Can you tell me more? と ついかの しつもんを しよう。ペル船長から Why? と きかれたら じぶんの りゆうも いおう",
           "starterEn": "Ahoy! Let's pretend I'm Captain Pell. You can interview me about lighthouse life. But first, what job do you think is the most interesting?",
           "targetExpressions": [
             "Why do you think so? Can you tell me more?",
@@ -10222,7 +10222,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の きしゃ ピップに、すきな どうぶつの 事実と 意見を 1つずつ つたえよう。\"～\" is a fact. / \"～\" is an opinion. を つかって、Why? と きかれたら りゆうも いおう",
+          "goalJa": "ハルが きしゃ ピップの やくを するよ。きしゃ ピップに、すきな どうぶつの 事実と 意見を 1つずつ つたえよう。\"～\" is a fact. / \"～\" is an opinion. を つかって、Why? と きかれたら りゆうも いおう",
           "starterEn": "Hi! Let's pretend I'm Pip from The Lighthouse News. What's your favorite animal? Can you tell me one fact and one opinion about it?",
           "targetExpressions": [
             "\"Cats sleep a lot\" is a fact.",
@@ -10718,7 +10718,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ピップに It's just my opinion, but I think ～. で すきな いろを やわらかく つたえよう。Why? と きかれたら りゆうを もう 1つ いおう",
+          "goalJa": "リコが ピップの やくを するよ。ピップに It's just my opinion, but I think ～. で すきな いろを やわらかく つたえよう。Why? と きかれたら りゆうを もう 1つ いおう",
           "starterEn": "Hello again! Let's pretend I'm Pip. The Lighthouse News is asking readers about colors. In your opinion, what's the best color?",
           "targetExpressions": [
             "It's just my opinion, but I think green is the best color.",
@@ -11226,7 +11226,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ピップが ふしぎな うわさを はなすよ。Is that true? Where did you read that? と たしかめて、I think ～ because ～. で じぶんの かんがえも いおう。Why? と きかれたら りゆうを もう 1つ",
+          "goalJa": "キコが ピップの やくを するよ。ピップが ふしぎな うわさを はなすよ。Is that true? Where did you read that? と たしかめて、I think ～ because ～. で じぶんの かんがえも いおう。Why? と きかれたら りゆうを もう 1つ",
           "starterEn": "Psst! Let's pretend I'm Pip. I found a funny note. It says Anchor can fly at night! What do you think about this news?",
           "targetExpressions": [
             "Is that true? Where did you read that?",
@@ -11735,7 +11735,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ピップと いっしょに こうこくを かんがえよう。\"～\" Is it a fact? / Hmm, that's an opinion. を つかって、I think ～ because ～. で こたえよう。Why? と きかれたら りゆうを もう 1つ",
+          "goalJa": "ビリモが ピップの やくを するよ。ピップと いっしょに こうこくを かんがえよう。\"～\" Is it a fact? / Hmm, that's an opinion. を つかって、I think ～ because ～. で こたえよう。Why? と きかれたら りゆうを もう 1つ",
           "starterEn": "Let's pretend I'm Pip. Look at this ad in our newspaper! It says this toy is the best toy ever. Do you believe it? Why or why not?",
           "targetExpressions": [
             "\"This is the best toy ever!\" Is it a fact?",
@@ -12248,7 +12248,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ピップに 事実チェックの けっかを はっぴょうしよう。That's a fact. We checked it in a book. / That's an opinion, and that's OK. を つかおう。Why? や How did you check it? と きかれたら こたえよう",
+          "goalJa": "ハルが ピップの やくを するよ。ピップに 事実チェックの けっかを はっぴょうしよう。That's a fact. We checked it in a book. / That's an opinion, and that's OK. を つかおう。Why? や How did you check it? と きかれたら こたえよう",
           "starterEn": "Let's pretend I'm Pip. Welcome, Fact Check Team! What did you check today? Is it a fact or an opinion, and how do you know?",
           "targetExpressions": [
             "That's a fact. We checked it in a book.",
@@ -12763,7 +12763,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ペル船長と しゅうまつの しゅくだいに ついて はなそう。I think we should, because ～. / I see your point, but ～. で こたえよう。Why? や For example? と きかれたら りゆうや れいを いおう",
+          "goalJa": "リコが ペル船長の やくを するよ。ペル船長と しゅうまつの しゅくだいに ついて はなそう。I think we should, because ～. / I see your point, but ～. で こたえよう。Why? や For example? と きかれたら りゆうや れいを いおう",
           "starterEn": "Ahoy, my friend! Let's pretend I'm Captain Pell. Here is today's topic. Should we have homework on weekends? What do you think?",
           "targetExpressions": [
             "Should we have homework on weekends?",
@@ -13280,7 +13280,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ペル船長と クラスの ペットに ついて はなそう。I think so. ～. / I'm not sure about that. で 意見を いって、What do you mean by ～? で いみも たしかめよう。Why? と きかれたら りゆうを もう 1つ",
+          "goalJa": "キコが ペル船長の やくを するよ。ペル船長と クラスの ペットに ついて はなそう。I think so. ～. / I'm not sure about that. で 意見を いって、What do you mean by ～? で いみも たしかめよう。Why? と きかれたら りゆうを もう 1つ",
           "starterEn": "Let's pretend I'm Captain Pell. Anchor is my best buddy, but caring for him is a big job. Should a school have a class pet? What do you think?",
           "targetExpressions": [
             "Should our school have a class pet?",
@@ -13782,7 +13782,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ピップに 意見文を よんで きかせよう。I think we should ～. First, ～. Second, ～. So, ～! の じゅんばんで いおう。Why? や For example? と きかれたら りゆうや れいを たそう",
+          "goalJa": "ビリモが ピップの やくを するよ。ピップに 意見文を よんで きかせよう。I think we should ～. First, ～. Second, ～. So, ～! の じゅんばんで いおう。Why? や For example? と きかれたら りゆうや れいを たそう",
           "starterEn": "Hi, writer! Let's pretend I'm Pip. I need one more opinion paragraph for the last page. What do you think we should do every day?",
           "targetExpressions": [
             "I think we should read every day. First, it's fun. Second, we learn new words. So, let's read together!",
@@ -14297,7 +14297,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ペル船長と さよなら けんがくの じゅんばんを きめよう。I see your point, but I have a different idea. / So you mean ～? を つかおう。Why? と きかれたら りゆうを もう 1つ いおう",
+          "goalJa": "ハルが ペル船長の やくを するよ。ペル船長と さよなら けんがくの じゅんばんを きめよう。I see your point, but I have a different idea. / So you mean ～? を つかおう。Why? と きかれたら りゆうを もう 1つ いおう",
           "starterEn": "Let's pretend I'm Captain Pell. Welcome to your goodbye tour, my friends! Which room do you want to see first, and why?",
           "targetExpressions": [
             "I see your point, but I have a different idea.",
@@ -14817,7 +14817,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ペル船長に かんがえる灯台で まなんだ ことを はなそう。Sharing ideas makes the light brighter! と、I think ～ because ～. で いちばん たのしかった ことを つたえよう。Why? と きかれたら りゆうを もう 1つ",
+          "goalJa": "リコが ペル船長の やくを するよ。ペル船長に かんがえる灯台で まなんだ ことを はなそう。Sharing ideas makes the light brighter! と、I think ～ because ～. で いちばん たのしかった ことを つたえよう。Why? と きかれたら りゆうを もう 1つ",
           "starterEn": "Let's pretend I'm Captain Pell. My friends, the light is shining brightly again! Before you go, what was your favorite part of the lighthouse, and why?",
           "targetExpressions": [
             "Sharing ideas makes the light brighter!",

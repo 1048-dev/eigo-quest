@@ -139,7 +139,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "とうに ついた ことを はなそう。ともだちに どうやって メッセージを おくるか こたえて、あいてにも しつもんしよう（なまえは いわなくて OK）",
+          "goalJa": "ハルと、とうに ついた ことを はなそう。ともだちに どうやって メッセージを おくるか こたえて、あいてにも しつもんしよう（なまえは いわなくて OK）",
           "starterEn": "Welcome to the Tower of Messages! Birds carry letters from here every day. How do you send messages to your friends?",
           "targetExpressions": [
             "Messages fly from this tower every day.",
@@ -663,7 +663,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "でんわの ロールプレイ。This is ～. と なのって（ニックネームで OK・ほんとうの なまえは いわなくて OK）、May I speak to ～? で とりついで もらおう",
+          "goalJa": "リコと、でんわの ロールプレイ。This is ～. と なのって（ニックネームで OK・ほんとうの なまえは いわなくて OK）、May I speak to ～? で とりついで もらおう",
           "starterEn": "Hello? This is the Tower of Messages. Who's calling, please?",
           "targetExpressions": [
             "Hello, this is ～.",
@@ -1170,7 +1170,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "うけつけの ロールプレイ。AI が でんわを かけて くるので、Who's calling, please? と きいて、Hold on, please. I'll get him. で とりついで みよう",
+          "goalJa": "うけつけの ロールプレイ。キコが でんわを かけて くるので、Who's calling, please? と きいて、Hold on, please. I'll get him. で とりついで みよう",
           "starterEn": "Hello! May I speak to Birimo, please?",
           "targetExpressions": [
             "Who's calling, please?",
@@ -1682,7 +1682,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI が まちがい でんわを かけて くるよ。I'm sorry. I think you have the wrong number. と ていねいに こたえよう（なまえ・じゅうしょは いわなくて OK）",
+          "goalJa": "ビリモが まちがい でんわを かけて くるよ。I'm sorry. I think you have the wrong number. と ていねいに こたえよう（なまえ・じゅうしょは いわなくて OK）",
           "starterEn": "Hello! Is this the pizza shop? I'd like one big pizza, please.",
           "targetExpressions": [
             "I'm sorry.",
@@ -2192,7 +2192,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ともだちに でんわを かけて、Are you free on ～? で よていを きいて、あそびに さそおう。なんじに あうかも きめよう（なまえは いわなくて OK）",
+          "goalJa": "キコが ともだちの やくを するよ。ともだちに でんわを かけて、Are you free on ～? で よていを きいて、あそびに さそおう。なんじに あうかも きめよう（なまえは いわなくて OK）",
           "starterEn": "Hello? Oh, hi! What's up?",
           "targetExpressions": [
             "Hi, it's ～.",
@@ -2704,7 +2704,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ビデオ通話の はじめの ロールプレイ。Can you hear me? / Can you see me? で ようすを たしかめて、きこえたら Yes, loud and clear. と こたえよう",
+          "goalJa": "リコと、ビデオ通話の はじめの ロールプレイ。Can you hear me? / Can you see me? で ようすを たしかめて、きこえたら Yes, loud and clear. と こたえよう",
           "starterEn": "Hi! I'm calling from the tower. Can you hear me?",
           "targetExpressions": [
             "Yes, loud and clear.",
@@ -3214,7 +3214,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ビデオ通話で こまっている AI を たすけよう。You're on mute. / Can you turn on your camera? で やさしく おしえて、なおったら Now I can hear you! と いおう",
+          "goalJa": "ビデオ通話で こまっている キコを たすけよう。You're on mute. / Can you turn on your camera? で やさしく おしえて、なおったら Now I can hear you! と いおう",
           "starterEn": "Hello? Hello? Can you hear me? Everyone looks surprised. Is something wrong with my computer?",
           "targetExpressions": [
             "You're on mute.",
@@ -3723,7 +3723,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "つながりが わるい ビデオ通話の ロールプレイ。きこえない ところが あったら The screen froze. Can you say that again? / Sorry, you're breaking up. で ききかえそう",
+          "goalJa": "ビリモと、つながりが わるい ビデオ通話の ロールプレイ。きこえない ところが あったら The screen froze. Can you say that again? / Sorry, you're breaking up. で ききかえそう",
           "starterEn": "Hi! Today I ... the ... at the ... Hmm, can you hear me?",
           "targetExpressions": [
             "The screen froze.",
@@ -4236,7 +4236,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ビデオ通話で じぶんの へや（または すきな へや・そうぞうの へや）を あんないしよう。Let me show you ～. / On the left, there's ～. を つかおう（じゅうしょが わかる ものは みせない・いわなくて OK）",
+          "goalJa": "ハルと、ビデオ通話で じぶんの へや（または すきな へや・そうぞうの へや）を あんないしよう。Let me show you ～. / On the left, there's ～. を つかおう（じゅうしょが わかる ものは みせない・いわなくて OK）",
           "starterEn": "Hi! I'm in my room in the tower now. Can you show me your room? What's in it?",
           "targetExpressions": [
             "Let me show you my room.",
@@ -4753,7 +4753,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "とおい くにの ともだち（AI）と ビデオ通話。What time is it there? と きいて、こちらの じかんと ようすも It's ～ here. で つたえよう",
+          "goalJa": "とおい くにの ともだち（リコ）と ビデオ通話。What time is it there? と きいて、こちらの じかんと ようすも It's ～ here. で つたえよう",
           "starterEn": "Hi! I'm calling from a faraway country. It's very late here, and the stars are out. What time is it there?",
           "targetExpressions": [
             "What time is it there?",
@@ -5260,7 +5260,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "でんごんセンターの ロールプレイ。AI が でんわを かけて くるので、She's out right now. Can I take a message? と こたえて、でんごんを きき、さいごに Sure. I'll tell her. と いおう",
+          "goalJa": "でんごんセンターの ロールプレイ。キコが でんわを かけて くるので、She's out right now. Can I take a message? と こたえて、でんごんを きき、さいごに Sure. I'll tell her. と いおう",
           "starterEn": "Hello! May I speak to Ms. Emma, please?",
           "targetExpressions": [
             "She's out right now.",
@@ -5765,7 +5765,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI が でんわに でるけど、あいては いないよ。Could you tell her to call me back? / Could you tell her ～? で でんごんを たのもう",
+          "goalJa": "ビリモが でんわに でるけど、あいては いないよ。Could you tell her to call me back? / Could you tell her ～? で でんごんを たのもう",
           "starterEn": "Hello, this is the Message Center. Sorry, Kiko is out right now. Can I take a message?",
           "targetExpressions": [
             "Could you tell her to call me back?",
@@ -6273,7 +6273,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI に たのまれた でんごんを つたえる れんしゅう。～ called you. / She said she was ～. / He said he would ～. で つたえよう",
+          "goalJa": "ハルに たのまれた でんごんを つたえる れんしゅう。～ called you. / She said she was ～. / He said he would ～. で つたえよう",
           "starterEn": "Hi! Did anyone call me today? I was out all morning.",
           "targetExpressions": [
             "～ called you.",
@@ -6791,7 +6791,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "でんごんリレー。AI から きいた でんごんを ～ says ～. の かたちで つぎの ひとに つたえて、ただしいか たしかめよう",
+          "goalJa": "でんごんリレー。リコから きいた でんごんを ～ says ～. の かたちで つぎの ひとに つたえて、ただしいか たしかめよう",
           "starterEn": "Let's play Message Relay! Here's the message from Kiko: The bird show starts at five on the top floor. Now, pass it on to Haru. What do you say?",
           "targetExpressions": [
             "～ says ～.",
@@ -7307,7 +7307,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "でんごんセンターの しごとの まとめ。AI に Here's a message for you. と メモを わたして、～ called. ～ said ～. で でんごんを つたえよう（なまえは いわなくて OK）",
+          "goalJa": "でんごんセンターの しごとの まとめ。キコに Here's a message for you. と メモを わたして、～ called. ～ said ～. で でんごんを つたえよう（なまえは いわなくて OK）",
           "starterEn": "Hi! I just came back to the tower. Are there any messages for me?",
           "targetExpressions": [
             "Here's a message for you.",
@@ -7815,7 +7815,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "パイが きえた なぞときの ロールプレイ。AI の たんていに What were you doing at ～? と きかれたら I was ～ing. で こたえて、AI にも しつもんしよう",
+          "goalJa": "ビリモが たんていの やくを するよ。パイが きえた なぞときの ロールプレイ。たんていに What were you doing at ～? と きかれたら I was ～ing. で こたえて、ビリモにも しつもんしよう",
           "starterEn": "I'm the detective! The pie disappeared last night. What were you doing at seven last night?",
           "targetExpressions": [
             "I was ～ing.",
@@ -8316,7 +8316,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI に「どうして でんわに でなかったの？」と きかれるよ。Sorry I missed your call. I was ～ing when you called. で りゆうを いおう",
+          "goalJa": "ハルに「どうして でんわに でなかったの？」と きかれるよ。Sorry I missed your call. I was ～ing when you called. で りゆうを いおう",
           "starterEn": "Hi! I called you last night at eight, but you didn't answer. What were you doing?",
           "targetExpressions": [
             "Sorry I missed your call.",
@@ -8818,7 +8818,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ゆきの あさの はなし。While I was ～ing, ～. / It was ～ing when I woke up. を つかって、ねている あいだや あさの ようすを はなそう",
+          "goalJa": "リコと、ゆきの あさの はなし。While I was ～ing, ～. / It was ～ing when I woke up. を つかって、ねている あいだや あさの ようすを はなそう",
           "starterEn": "Good morning! While we were sleeping, it snowed a lot. What did you see when you woke up today?",
           "targetExpressions": [
             "While we were sleeping, it snowed.",
@@ -9329,7 +9329,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ちいさな ハプニングの はなし。When ～, I was ～ing. / While I was ～ing, ～. を つかって AI に はなそう（AI が What happened next? と きくよ）",
+          "goalJa": "ちいさな ハプニングの はなし。When ～, I was ～ing. / While I was ～ing, ～. を つかって キコに はなそう（キコが What happened next? と きくよ）",
           "starterEn": "Hi! Something funny happened to me yesterday. When the doorbell rang, I was eating noodles! Did something funny happen to you this week?",
           "targetExpressions": [
             "When the phone rang, I was ～ing.",
@@ -9835,7 +9835,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "なぞときの はっぴょう。～ was ～ing. で 7じに みんなが していた ことを AI に せつめいして、はんにんを はっぴょうしよう（なまえは いわなくて OK）",
+          "goalJa": "なぞときの はっぴょう。～ was ～ing. で 7じに みんなが していた ことを ビリモに せつめいして、はんにんを はっぴょうしよう（なまえは いわなくて OK）",
           "starterEn": "Detective, did you solve the pie mystery? Please tell me! What was everyone doing at seven?",
           "targetExpressions": [
             "～ was ～ing.",
@@ -10341,7 +10341,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "メールの はじめかたの れんしゅう。Dear ～, How are you? で はじめて、きょう つたえたい ことを 1つ いって、Please write back soon. で おわろう（ほんとうの なまえ・じゅうしょは かかなくて OK）",
+          "goalJa": "ハルと、メールの はじめかたの れんしゅう。Dear ～, How are you? で はじめて、きょう つたえたい ことを 1つ いって、Please write back soon. で おわろう（ほんとうの なまえ・じゅうしょは かかなくて OK）",
           "starterEn": "Hi! I'm writing an email to Ms. Emma. Can you help me? How should I start it?",
           "targetExpressions": [
             "Dear Ms. Emma, How are you?",
@@ -10845,7 +10845,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI からの メールに へんじを する ロールプレイ。Thanks for your email. I was happy to hear from you. で はじめて、That sounds ～! と こたえ、AI にも しつもんを 1つ しよう",
+          "goalJa": "リコからの メールに へんじを する ロールプレイ。Thanks for your email. I was happy to hear from you. で はじめて、That sounds ～! と こたえ、リコにも しつもんを 1つ しよう",
           "starterEn": "Hi! I sent you an email yesterday. I told you about my new puppy. Did you read it?",
           "targetExpressions": [
             "Thanks for your email.",
@@ -11351,7 +11351,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "メールの むすびを えらぶ れんしゅう。AI が あいて（先生・ともだち・かぞく）を いうので、See you soon. / Take care. / Best wishes, / Love, から えらんで いおう",
+          "goalJa": "メールの むすびを えらぶ れんしゅう。キコが あいて（先生・ともだち・かぞく）を いうので、See you soon. / Take care. / Best wishes, / Love, から えらんで いおう",
           "starterEn": "Hi! I'm writing an email to my teacher. How should I end it?",
           "targetExpressions": [
             "Best wishes,",
@@ -11863,7 +11863,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ネットの あんぜんに ついて はなそう。Don't share ～ online. / Keep your password secret. / If something feels strange, tell an adult. を つかって AI に アドバイスしよう（じぶんの じゅうしょ・パスワードは ぜったいに いわない）",
+          "goalJa": "ネットの あんぜんに ついて はなそう。Don't share ～ online. / Keep your password secret. / If something feels strange, tell an adult. を つかって ビリモに アドバイスしよう（じぶんの じゅうしょ・パスワードは ぜったいに いわない）",
           "starterEn": "Hi! I want to post a picture of my cat online. What should I be careful about?",
           "targetExpressions": [
             "Don't share your address online.",
@@ -12373,7 +12373,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "とおい くにの ペンパル（AI）と メールこうかん。I'm writing to tell you about ～. と First, / Then, / Also, で たびや さいきんの ことを つたえて、AI にも しつもんしよう（ほんとうの なまえ・じゅうしょ・がっこうは いわなくて OK）",
+          "goalJa": "とおい くにの ペンパル（ハル）と メールこうかん。I'm writing to tell you about ～. と First, / Then, / Also, で たびや さいきんの ことを つたえて、ハルにも しつもんしよう（ほんとうの なまえ・じゅうしょ・がっこうは いわなくて OK）",
           "starterEn": "Hi! Let's pretend we're pen pals. You can call me Leo. I live near the mountains. What's new with you?",
           "targetExpressions": [
             "I'm writing to tell you about ～.",
@@ -12881,7 +12881,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "えもじの いみを AI に せつめいしよう。This emoji means ～. / It looks like ～. / You can use it when ～. を つかおう（AI が しつもんを かえすよ）",
+          "goalJa": "えもじの いみを リコに せつめいしよう。This emoji means ～. / It looks like ～. / You can use it when ～. を つかおう（リコが しつもんを かえすよ）",
           "starterEn": "Hi! My friend sent me an emoji. It's a face with stars for eyes. What does it mean?",
           "targetExpressions": [
             "This emoji means ～.",
@@ -13390,7 +13390,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "れんらくの ほうほう（でんわ・ビデオ通話・メール・てがみ）で どれが すきか、I think ～ is better for ～. と because ～ で りゆうを つけて はなそう。AI が しつもんを かえすよ",
+          "goalJa": "れんらくの ほうほう（でんわ・ビデオ通話・メール・てがみ）で どれが すきか、I think ～ is better for ～. と because ～ で りゆうを つけて はなそう。キコが しつもんを かえすよ",
           "starterEn": "Hi! I want to tell my friend about my weekend. Should I call, make a video call, or send an email? What do you think?",
           "targetExpressions": [
             "I think ～ is better for ～.",
@@ -13898,7 +13898,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "かぞくや だいじな ひとへの てがみを AI と いっしょに かんがえよう。I'm writing this letter from ～. / I miss you, but ～. を つかって、つたえたい ことを はなそう（ほんとうの なまえ・じゅうしょは いわなくて OK）",
+          "goalJa": "かぞくや だいじな ひとへの てがみを ビリモと いっしょに かんがえよう。I'm writing this letter from ～. / I miss you, but ～. を つかって、つたえたい ことを はなそう（ほんとうの なまえ・じゅうしょは いわなくて OK）",
           "starterEn": "Hi! Captain Pip can carry a letter for you. Who do you want to write to? What do you want to tell them?",
           "targetExpressions": [
             "I'm writing this letter from ～.",
@@ -14408,7 +14408,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ワールド21 の ふりかえり。でんわ（May I speak to ～?）・ビデオ通話（Can you hear me?）・I was ～ing when ～. など、とうで ならった ことを つかって AI と おもいでを はなそう",
+          "goalJa": "ワールド21 の ふりかえり。でんわ（May I speak to ～?）・ビデオ通話（Can you hear me?）・I was ～ing when ～. など、とうで ならった ことを つかって ハルと おもいでを はなそう",
           "starterEn": "Hi! This is our last tour of the Tower of Messages. What was your favorite room? What did you do there?",
           "targetExpressions": [
             "May I speak to ～?",
@@ -14929,7 +14929,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ラジオばんぐみに でんわで さんか！ワールド21 で ならった いいかた（Can you hear me? / I was ～ing when ～. / Thank you for calling.）で AI の しかいしゃと はなそう（ほんとうの なまえは いわなくて OK・ニックネームで いいよ）",
+          "goalJa": "ビリモが しかいしゃの やくを するよ。ラジオばんぐみに でんわで さんか！ワールド21 で ならった いいかた（Can you hear me? / I was ～ing when ～. / Thank you for calling.）で しかいしゃと はなそう（ほんとうの なまえは いわなくて OK・ニックネームで いいよ）",
           "starterEn": "Welcome to Tower Radio! You're on the air. Can you hear me? What's your nickname?",
           "targetExpressions": [
             "Can you hear me?",

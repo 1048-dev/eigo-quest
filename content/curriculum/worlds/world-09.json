@@ -130,7 +130,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "I'm good at ～. で じぶんの とくいな ことを つたえよう（なまえは ニックネームで OK）",
+          "goalJa": "ハルと、I'm good at ～. で じぶんの とくいな ことを つたえよう（なまえは ニックネームで OK）",
           "starterEn": "Hi! I'm Haru. I'm good at running. What are you good at?",
           "targetExpressions": [
             "I'm good at ～."
@@ -618,7 +618,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "My favorite ～ is ～. で じぶんの おきにいりを つたえよう",
+          "goalJa": "リコと、My favorite ～ is ～. で じぶんの おきにいりを つたえよう",
           "starterEn": "My favorite food is curry. What's your favorite food?",
           "targetExpressions": [
             "My favorite ～ is ～."
@@ -1107,7 +1107,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "Please call me ～. で よんでほしい なまえを つたえよう（ほんとうの なまえや たんじょうびは いわなくて OK。ニックネームで OK）",
+          "goalJa": "キコと、Please call me ～. で よんでほしい なまえを つたえよう（ほんとうの なまえや たんじょうびは いわなくて OK。ニックネームで OK）",
           "starterEn": "Hi! I'm Kiko. Please call me Kiki. What can I call you?",
           "targetExpressions": [
             "Please call me ～."
@@ -1599,7 +1599,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "What's your favorite ～? で ともだちの おきにいりを きいて、こたえよう",
+          "goalJa": "ビリモと、What's your favorite ～? で ともだちの おきにいりを きいて、こたえよう",
           "starterEn": "My favorite season is spring. What's your favorite animal?",
           "targetExpressions": [
             "What's your favorite ～?",
@@ -2089,7 +2089,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "よびかた・とくいな こと・おきにいりを つなげて じこしょうかいしよう（なまえは ニックネームで OK）",
+          "goalJa": "ハルと、よびかた・とくいな こと・おきにいりを つなげて じこしょうかいしよう（なまえは ニックネームで OK）",
           "starterEn": "Hi! I'm Haru. I'm good at running. My favorite food is ramen. Tell me about you!",
           "targetExpressions": [
             "Please call me ～.",
@@ -2581,7 +2581,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "What time do you get up? ― I get up at ～. で おきる じかんを つたえよう（ほんとうの じかんで なくても OK）",
+          "goalJa": "ビリモと、What time do you get up? ― I get up at ～. で おきる じかんを つたえよう（ほんとうの じかんで なくても OK）",
           "starterEn": "I get up at five. I like the morning sky! What time do you get up?",
           "targetExpressions": [
             "I get up at ～."
@@ -3068,7 +3068,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "I usually ～. で いつもの ことを つたえよう",
+          "goalJa": "キコと、I usually ～. で いつもの ことを つたえよう",
           "starterEn": "I usually walk to school. How do you go to school?",
           "targetExpressions": [
             "I usually ～."
@@ -3560,7 +3560,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "I always ～. / I sometimes ～. で がっこうの 1にちを つたえよう（がっこうの なまえは いわなくて OK）",
+          "goalJa": "ビリモと、I always ～. / I sometimes ～. で がっこうの 1にちを つたえよう（がっこうの なまえは いわなくて OK）",
           "starterEn": "I always eat lunch with my friends. What do you do at lunchtime?",
           "targetExpressions": [
             "I always ～.",
@@ -4049,7 +4049,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "What do you do after school? ― I usually ～. で ほうかごの ことを つたえよう",
+          "goalJa": "ハルと、What do you do after school? ― I usually ～. で ほうかごの ことを つたえよう",
           "starterEn": "I usually play soccer after school. What do you do after school?",
           "targetExpressions": [
             "What do you do after school?",
@@ -4546,7 +4546,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "In Japan, we ～. / I usually ～. で じぶんの がっこうの ことを しょうかいしよう（がっこうの なまえは いわなくて OK）",
+          "goalJa": "リコと、In Japan, we ～. / I usually ～. で じぶんの がっこうの ことを しょうかいしよう（がっこうの なまえは いわなくて OK）",
           "starterEn": "In Australia, students wear hats at school. What do you do at your school?",
           "targetExpressions": [
             "In Japan, we ～.",
@@ -5045,7 +5045,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "Where do you want to go? ― I want to go to ～. で いきたい くにを つたえよう",
+          "goalJa": "キコと、Where do you want to go? ― I want to go to ～. で いきたい くにを つたえよう",
           "starterEn": "I want to go to Australia. I want to see koalas. Where do you want to go?",
           "targetExpressions": [
             "I want to go to ～."
@@ -5532,7 +5532,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "I want to see ～. / I want to eat ～. で その くにで したい ことを つたえよう",
+          "goalJa": "キコと、I want to see ～. / I want to eat ～. で その くにで したい ことを つたえよう",
           "starterEn": "I want to see colorful birds in Australia. What do you want to see?",
           "targetExpressions": [
             "I want to see ～.",
@@ -6021,7 +6021,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "You can ～ in ～. で その くにで できる ことを しょうかいしよう",
+          "goalJa": "ハルと、You can ～ in ～. で その くにで できる ことを しょうかいしよう",
           "starterEn": "You can visit old castles in Germany. What can you do in your favorite country?",
           "targetExpressions": [
             "You can ～ in ～."
@@ -6512,7 +6512,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "It's a beautiful country. / ～ is famous for ～. で いきたい くにの ようすを つたえよう",
+          "goalJa": "キコと、It's a beautiful country. / ～ is famous for ～. で いきたい くにの ようすを つたえよう",
           "starterEn": "Canada is a beautiful country. It's famous for maple syrup. Tell me about your favorite country!",
           "targetExpressions": [
             "It's a beautiful country.",
@@ -7009,7 +7009,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "りょこうがいしゃの てんいんに なって、Let's go to ～. You can ～. で くにを すすめよう",
+          "goalJa": "キコと、りょこうがいしゃの てんいんに なって、Let's go to ～. You can ～. で くにを すすめよう",
           "starterEn": "Hello! I want to go on a trip. Where can I go?",
           "targetExpressions": [
             "Let's go to ～.",
@@ -7501,7 +7501,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "I went to ～. で なつやすみに いった ところを つたえよう（ほんとうの ばしょの なまえは いわなくて OK）",
+          "goalJa": "ビリモと、I went to ～. で なつやすみに いった ところを つたえよう（ほんとうの ばしょの なまえは いわなくて OK）",
           "starterEn": "I went to a summer fair. Where did you go in summer?",
           "targetExpressions": [
             "I went to ～."
@@ -7987,7 +7987,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "It was fun. / It was ～. で なつやすみの かんそうを つたえよう",
+          "goalJa": "ハルと、It was fun. / It was ～. で なつやすみの かんそうを つたえよう",
           "starterEn": "I went to the sea. It was fun! What was your summer like?",
           "targetExpressions": [
             "It was ～."
@@ -8478,7 +8478,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "How was your summer? ― It was ～. で なつやすみの ことを ききあおう",
+          "goalJa": "リコと、How was your summer? ― It was ～. で なつやすみの ことを ききあおう",
           "starterEn": "Welcome back! How was your summer?",
           "targetExpressions": [
             "How was your summer?",
@@ -8966,7 +8966,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "I went to ～ with ～. で だれと どこへ いったかを つたえよう（ほんとうの ばしょで なくても OK）",
+          "goalJa": "キコと、I went to ～ with ～. で だれと どこへ いったかを つたえよう（ほんとうの ばしょで なくても OK）",
           "starterEn": "I went camping with my family. Where did you go in summer? Who did you go with?",
           "targetExpressions": [
             "I went to ～ with ～."
@@ -9454,7 +9454,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "I went to ～. It was ～. で なつやすみの おもいでを はなそう（ほんとうの ばしょの なまえは いわなくて OK）",
+          "goalJa": "ビリモと、I went to ～. It was ～. で なつやすみの おもいでを はなそう（ほんとうの ばしょの なまえは いわなくて OK）",
           "starterEn": "Welcome to the summer talk show! How was your summer vacation?",
           "targetExpressions": [
             "I went to ～.",
@@ -9945,7 +9945,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "I saw ～. で みた ものを つたえよう",
+          "goalJa": "ハルと、I saw ～. で みた ものを つたえよう",
           "starterEn": "I saw a big fish at the aquarium. What did you see?",
           "targetExpressions": [
             "I saw ～."
@@ -10435,7 +10435,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "I ate ～. It was ～. で たべた ものと あじを つたえよう",
+          "goalJa": "リコと、I ate ～. It was ～. で たべた ものと あじを つたえよう",
           "starterEn": "I ate corn at a summer festival. It was hot and sweet. What did you eat?",
           "targetExpressions": [
             "I ate ～."
@@ -10925,7 +10925,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "I enjoyed ～. で たのしんだ ことを つたえよう",
+          "goalJa": "キコと、I enjoyed ～. で たのしんだ ことを つたえよう",
           "starterEn": "I enjoyed the fireworks at the festival. What did you enjoy?",
           "targetExpressions": [
             "I enjoyed ～."
@@ -11413,7 +11413,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "What did you do on Sunday? ― I played ～. / I watched ～. で しゅうまつの ことを ききあおう",
+          "goalJa": "ビリモと、What did you do on Sunday? ― I played ～. / I watched ～. で しゅうまつの ことを ききあおう",
           "starterEn": "I played with the cows on the farm on Sunday. What did you do on Sunday?",
           "targetExpressions": [
             "What did you do on Sunday?",
@@ -11904,7 +11904,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "I went to ～. I saw ～. I ate ～. を つなげて えにっきを はっぴょうしよう",
+          "goalJa": "ハルと、I went to ～. I saw ～. I ate ～. を つなげて えにっきを はっぴょうしよう",
           "starterEn": "This is my picture diary. I went to the park. I ate ice cream. It was delicious. Tell me about your day!",
           "targetExpressions": [
             "I went to ～.",
@@ -12402,7 +12402,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "Let me tell you about my summer. First, ～. で おもいで スピーチの はじめを つくろう",
+          "goalJa": "リコと、Let me tell you about my summer. First, ～. で おもいで スピーチの はじめを つくろう",
           "starterEn": "Let me tell you about my summer. First, I went to the mountains. What did you do first?",
           "targetExpressions": [
             "Let me tell you about my summer.",
@@ -12897,7 +12897,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "～ went to ～. で ともだちの おもいでを クイズに しよう",
+          "goalJa": "キコと、～ went to ～. で ともだちの おもいでを クイズに しよう",
           "starterEn": "Quiz time! Haru went to Okinawa. Where did you go?",
           "targetExpressions": [
             "～ went to ～."
@@ -13395,7 +13395,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "Let me tell you about my summer. から はじめて、おおきな こえで おもいでを はなそう",
+          "goalJa": "ビリモと、Let me tell you about my summer. から はじめて、おおきな こえで おもいでを はなそう",
           "starterEn": "Let me tell you about my summer. I went to a summer fair. What about you?",
           "targetExpressions": [
             "Let me tell you about my summer.",
@@ -13904,7 +13904,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "I'm good at ～. I want to go to ～. で じこしょうかいと いきたい くにを つなげよう",
+          "goalJa": "ハルと、I'm good at ～. I want to go to ～. で じこしょうかいと いきたい くにを つなげよう",
           "starterEn": "I'm good at running. I want to go to Egypt. What are you good at?",
           "targetExpressions": [
             "I'm good at ～.",
@@ -14417,7 +14417,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ワールド9の ことばで はっぴょうしよう（じこしょうかい・いきたい くに・なつの おもいで。ほんとうの なまえや ばしょの なまえは いわなくて OK）",
+          "goalJa": "リコと、ワールド9の ことばで はっぴょうしよう（じこしょうかい・いきたい くに・なつの おもいで。ほんとうの なまえや ばしょの なまえは いわなくて OK）",
           "starterEn": "Welcome to the Grade 6 show! I went to the mountains with my family. It was fun. Tell me about you!",
           "targetExpressions": [
             "I'm good at ～.",

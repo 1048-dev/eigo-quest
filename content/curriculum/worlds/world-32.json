@@ -139,7 +139,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の フェンに 砂漠の ことを きこう。How often does it rain here? と きいて、It hardly ever rains here. の ように hardly ever を つかって こたえて みよう",
+          "goalJa": "キコが フェンの やくを するよ。フェンに 砂漠の ことを きこう。How often does it rain here? と きいて、It hardly ever rains here. の ように hardly ever を つかって こたえて みよう",
           "starterEn": "Hi there! Let's pretend I'm Fen, a fennec fox. Welcome to the Desert of the Sun! Look around. What do you see? What do you think the weather is like here?",
           "targetExpressions": [
             "It hardly ever rains here.",
@@ -641,7 +641,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の フェンと 砂漠の キャンプで はなそう。It's very hot during the day, but cold at night. を つかって、ひると よるの ちがいと その りゆうを つたえて みよう",
+          "goalJa": "ビリモが フェンの やくを するよ。フェンと 砂漠の キャンプで はなそう。It's very hot during the day, but cold at night. を つかって、ひると よるの ちがいと その りゆうを つたえて みよう",
           "starterEn": "Brr! Let's pretend I'm Fen. The sun is gone, and the desert is getting cold. This afternoon was so hot! What was the day like for you? What's the night like?",
           "targetExpressions": [
             "It's very hot during the day, but cold at night.",
@@ -1143,7 +1143,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の オアシスの ガイドに しつもんしよう。Where does the water come from? と きいて、An oasis is a place where ～. の かたちで オアシスを せつめい して みよう",
+          "goalJa": "ハルが オアシスの ガイドの やくを するよ。オアシスの ガイドに しつもんしよう。Where does the water come from? と きいて、An oasis is a place where ～. の かたちで オアシスを せつめい して みよう",
           "starterEn": "Let's pretend I'm the guide at the oasis. Welcome, tired travelers! Sit under the palm trees and rest. Do you know what an oasis is? Can you explain it to me?",
           "targetExpressions": [
             "An oasis is a place where water comes out.",
@@ -1645,7 +1645,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の フェンと きこう マップを 見よう。What's the weather like in ～? と きいたり、Some places are ～ all year. を つかって すきな きこうを えらんで みよう",
+          "goalJa": "リコが フェンの やくを するよ。フェンと きこう マップを 見よう。What's the weather like in ～? と きいたり、Some places are ～ all year. を つかって すきな きこうを えらんで みよう",
           "starterEn": "Let's pretend I'm Fen. Welcome to my tent! Look at my climate map. It has many colors. Which color do you want to know about? I can tell you what the weather is like there.",
           "targetExpressions": [
             "Some places are rainy all year.",
@@ -2142,7 +2142,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の フェンに 砂漠の きこう レポートを しよう。～ is located in ～. It's ～ and ～. の かたちで、砂漠を 2つ しょうかい して みよう",
+          "goalJa": "キコが フェンの やくを するよ。フェンに 砂漠の きこう レポートを しよう。～ is located in ～. It's ～ and ～. の かたちで、砂漠を 2つ しょうかい して みよう",
           "starterEn": "Let's pretend I'm Fen. My ears are ready! Can you give me your climate report? Which desert do you want to talk about? Where is it, and what's the weather like?",
           "targetExpressions": [
             "The Sahara is located in North Africa. It's hot and dry.",
@@ -2645,7 +2645,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ハンフリーに ラクダの ことを きこう。Camels can go many days without water. や Their humps store fat, not water. を つかって、ラクダの すごい ところを いって みよう",
+          "goalJa": "ビリモが ハンフリーの やくを するよ。ハンフリーに ラクダの ことを きこう。Camels can go many days without water. や Their humps store fat, not water. を つかって、ラクダの すごい ところを いって みよう",
           "starterEn": "Hello, little travelers! Let's pretend I'm Humphrey, the leader of this caravan. Hop on my back! Do you have any questions about camels?",
           "targetExpressions": [
             "Camels can go many days without water.",
@@ -3149,7 +3149,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の フェンに からだの ひみつを きこう。Why do ～? と きいて、～ so that they can ～. で こたえて みよう",
+          "goalJa": "ハルが フェンの やくを するよ。フェンに からだの ひみつを きこう。Why do ～? と きいて、～ so that they can ～. で こたえて みよう",
           "starterEn": "Shh! Let's pretend I'm Fen. Look at that little lizard. Every desert animal has a secret for staying alive here. Do you want to know my secrets? Ask me about my ears or my feet!",
           "targetExpressions": [
             "Desert foxes have big ears so that they can stay cool.",
@@ -3651,7 +3651,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の サボテンの にわの ガイドに しつもんしよう。A cactus stores water in its thick stem. を つかい、Why does a cactus have spines? の こたえを To ～. で いって みよう",
+          "goalJa": "リコが サボテンの にわの ガイドの やくを するよ。サボテンの にわの ガイドに しつもんしよう。A cactus stores water in its thick stem. を つかい、Why does a cactus have spines? の こたえを To ～. で いって みよう",
           "starterEn": "Let's pretend I'm a guide in the cactus garden. Welcome! Please don't touch the spines. Look at this giant saguaro. It's very old! What would you like to know about cactus plants?",
           "targetExpressions": [
             "A cactus stores water in its thick stem.",
@@ -4154,7 +4154,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の フェンと さむい ところの どうぶつを くらべよう。～ have ～ to keep warm. や in order to ～ を つかって、ペンギンや ホッキョクグマの ひみつを いって みよう",
+          "goalJa": "キコが フェンの やくを するよ。フェンと さむい ところの どうぶつを くらべよう。～ have ～ to keep warm. や in order to ～ を つかって、ペンギンや ホッキョクグマの ひみつを いって みよう",
           "starterEn": "Let's pretend I'm Fen. Wow, look at the picture from the Sun Compass! It's so cold there. I live in the hot desert, so I want to learn. How do animals stay warm in icy places?",
           "targetExpressions": [
             "Penguins have thick feathers to keep warm.",
@@ -4654,7 +4654,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と どうぶつ あてクイズを しよう。This animal has ～ so that it can ～. の かたちで ヒントを 2つ だして、AI に あてて もらおう",
+          "goalJa": "ビリモと どうぶつ あてクイズを しよう。This animal has ～ so that it can ～. の かたちで ヒントを 2つ だして、ビリモに あてて もらおう",
           "starterEn": "Welcome to the Adaptation Fair! I love quizzes. Please think of an animal, and give me some hints. What does it have, and what can it do with it?",
           "targetExpressions": [
             "This animal has wide feet so that it can walk on soft sand.",
@@ -5157,7 +5157,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の フェンと いっしょに ちずを 見よう。The oasis is to the east of the camp. のように、～ is to the east / west / north / south of ～. で ばしょを 2つ いって みよう",
+          "goalJa": "ハルが フェンの やくを するよ。フェンと いっしょに ちずを 見よう。The oasis is to the east of the camp. のように、～ is to the east / west / north / south of ～. で ばしょを 2つ いって みよう",
           "starterEn": "Hi, explorer! Let's pretend I'm Fen. Here's my camp map. The needle on the Sun Compass points north. Can you tell me where the oasis is? And what's to the south of the camp?",
           "targetExpressions": [
             "The oasis is to the east of the camp.",
@@ -5667,7 +5667,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の フェンに さばくの くにの ちずを せつめいしよう。～ are located in the north. や ～ are in the southwest. を つかって、山・川・すなの おかの ばしょを いおう",
+          "goalJa": "リコが フェンの やくを するよ。フェンに さばくの くにの ちずを せつめいしよう。～ are located in the north. や ～ are in the southwest. を つかって、山・川・すなの おかの ばしょを いおう",
           "starterEn": "Hi, geographer! Let's pretend I'm Fen. This is a map of my desert country. I can see mountains, a river, and lots of sand. Can you tell me where these places are located?",
           "targetExpressions": [
             "The mountains are located in the north.",
@@ -6175,7 +6175,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の フェンと ちきゅうぎを まわそう。There are seven continents. や Asia is the largest continent. を つかって、たいりくと 大きな うみに ついて はなそう",
+          "goalJa": "キコが フェンの やくを するよ。フェンと ちきゅうぎを まわそう。There are seven continents. や Asia is the largest continent. を つかって、たいりくと 大きな うみに ついて はなそう",
           "starterEn": "Let's pretend I'm Fen. Time to spin my giant globe! Whoosh! Can you name some continents? How many continents are there?",
           "targetExpressions": [
             "There are seven continents.",
@@ -6681,7 +6681,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の フェンと くにあて クイズを しよう。It's a country in South America. のように ヒントを だしたり、Is it ～? と きいたり しよう。ほんとうの なまえや すんで いる ところは いわなくて いい よ",
+          "goalJa": "ビリモが フェンの やくを するよ。フェンと くにあて クイズを しよう。It's a country in South America. のように ヒントを だしたり、Is it ～? と きいたり しよう。ほんとうの なまえや すんで いる ところは いわなくて いい よ",
           "starterEn": "Ding, ding! Let's pretend I'm Fen. Welcome to Where in the World? Here's your first hint: It's a country in South America, and it has the Amazon rainforest. Can you guess the country?",
           "targetExpressions": [
             "It's a country in South America.",
@@ -7197,7 +7197,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の フェンを ちずで あんないしよう。Go north for ～ kilometers. You'll see ～. や Turn north at ～. を つかって、ふるい いどまでの みちを つたえよう",
+          "goalJa": "ハルが フェンの やくを するよ。フェンを ちずで あんないしよう。Go north for ～ kilometers. You'll see ～. や Turn north at ～. を つかって、ふるい いどまでの みちを つたえよう",
           "starterEn": "Let's pretend I'm Fen. I have the treasure map, but I'm a little lost! I'm standing at the three palm trees. How do I get to the old well? Please guide me!",
           "targetExpressions": [
             "Go north for two kilometers. You'll see the well.",
@@ -7713,7 +7713,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ミラはかせと きおんの グラフを 見よう。The graph shows ～. で グラフが なにを あらわして いるか いい、いちばん たかい きおんも きいて みよう",
+          "goalJa": "リコが ミラはかせの やくを するよ。ミラはかせと きおんの グラフを 見よう。The graph shows ～. で グラフが なにを あらわして いるか いい、いちばん たかい きおんも きいて みよう",
           "starterEn": "Let's pretend I'm Dr. Mira. Welcome to my weather station! I love graphs. Here's my red line graph. What does the graph show? Can you find the hottest day?",
           "targetExpressions": [
             "The graph shows the temperature in July.",
@@ -8225,7 +8225,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ミラはかせと ぼうグラフを 見よう。The number of visitors increased. や It stayed the same. を つかって、かずが ふえたか へったかを せつめいしよう",
+          "goalJa": "キコが ミラはかせの やくを するよ。ミラはかせと ぼうグラフを 見よう。The number of visitors increased. や It stayed the same. を つかって、かずが ふえたか へったかを せつめいしよう",
           "starterEn": "Let's pretend I'm Dr. Mira. Here's my bar graph of visitors to Sunrise Desert Park. Ten years ago, two hundred fifty thousand people came. Last year, one million came! What happened to the number of visitors?",
           "targetExpressions": [
             "The number of visitors increased.",
@@ -8734,7 +8734,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ミラはかせと どうぶつの ひょうを 見よう。There are twice as many ～ as ～. や Half of ～. を つかって、かずを くらべよう",
+          "goalJa": "ビリモが ミラはかせの やくを するよ。ミラはかせと どうぶつの ひょうを 見よう。There are twice as many ～ as ～. や Half of ～. を つかって、かずを くらべよう",
           "starterEn": "Hi! Let's pretend I'm Dr. Mira. I counted the animals at the oasis today: sixty goats, forty camels, and twenty horses. Can you compare the numbers for me?",
           "targetExpressions": [
             "There are twice as many camels as horses.",
@@ -9259,7 +9259,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ミラはかせと えんグラフを 見よう。About thirty percent of the land is desert. のように percent を つかって、わりあいを いって みよう",
+          "goalJa": "ハルが ミラはかせの やくを するよ。ミラはかせと えんグラフを 見よう。About thirty percent of the land is desert. のように percent を つかって、わりあいを いって みよう",
           "starterEn": "Let's pretend I'm Dr. Mira. Look at my pie chart! The whole circle is all the land on Earth. The big yellow slice shows the deserts. How much of the land is desert?",
           "targetExpressions": [
             "About thirty percent of the land is desert.",
@@ -9791,7 +9791,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ミラはかせに グラフの はっぴょうを しよう。This graph shows ～. As you can see, ～. を つかって、さいごに Do you have any questions? と きいて みよう",
+          "goalJa": "リコが ミラはかせの やくを するよ。ミラはかせに グラフの はっぴょうを しよう。This graph shows ～. As you can see, ～. を つかって、さいごに Do you have any questions? と きいて みよう",
           "starterEn": "Let's pretend I'm Dr. Mira. It's Graph Presentation Day! I'm so excited. Can you show me your graph? What does it show, and what can we see?",
           "targetExpressions": [
             "This graph shows the rain in our desert town. As you can see, it hardly ever rains in summer.",
@@ -10308,7 +10308,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の フェンと パームむらの いどを 見に いこう。Water is precious in the desert. と いって、Why is water so precious? と きかれたら りゆうを いおう",
+          "goalJa": "キコが フェンの やくを するよ。フェンと パームむらの いどを 見に いこう。Water is precious in the desert. と いって、Why is water so precious? と きかれたら りゆうを いおう",
           "starterEn": "Hi, friend! Let's pretend I'm Fen. This is the well in Palm Village. Look how carefully everyone carries the water. Why do you think they never waste a drop?",
           "targetExpressions": [
             "Water is precious in the desert.",
@@ -10814,7 +10814,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ミラ はかせと ミラーこを しらべよう。Because of the heat, the lake became smaller. で りゆうを いい、Why? と きかれたら Because ～. で もう 1つ りゆうを いおう",
+          "goalJa": "ビリモが ミラ はかせの やくを するよ。ミラ はかせと ミラーこを しらべよう。Because of the heat, the lake became smaller. で りゆうを いい、Why? と きかれたら Because ～. で もう 1つ りゆうを いおう",
           "starterEn": "Hello again, scientist! Let's pretend I'm Dr. Mira. Look at Mirror Lake. Ten years ago, the water came up to that big rock. Why do you think the lake became smaller?",
           "targetExpressions": [
             "Because of the heat, the lake became smaller.",
@@ -11319,7 +11319,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の フェンと みどりの たにの おはなしを しよう。People planted trees. As a result, ～. の ように「したこと」と「その けっか」を じゅんばんに いおう",
+          "goalJa": "ハルが フェンの やくを するよ。フェンと みどりの たにの おはなしを しよう。People planted trees. As a result, ～. の ように「したこと」と「その けっか」を じゅんばんに いおう",
           "starterEn": "Let's pretend I'm Fen. Look down there! That's Green Valley. Forty years ago, it was brown and dusty. Can you guess what the people did? And what happened as a result?",
           "targetExpressions": [
             "People planted trees. As a result, the village became green again.",
@@ -11822,7 +11822,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ミラ はかせと、あさ おきてから ねるまでに つかう 水を いっしょに かぞえよう。We use about ～ liters ～. で こたえよう（ほんとうの なまえや すんで いる ところは いわなくて いい）",
+          "goalJa": "リコが ミラ はかせの やくを するよ。ミラ はかせと、あさ おきてから ねるまでに つかう 水を いっしょに かぞえよう。We use about ～ liters ～. で こたえよう（ほんとうの なまえや すんで いる ところは いわなくて いい）",
           "starterEn": "Hello! Let's pretend I'm Dr. Mira. Time to be water detectives! Think about your morning. When do you use water? We can count the liters together!",
           "targetExpressions": [
             "We use about 200 liters of water a day.",
@@ -12321,7 +12321,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の フェンに「水を まもろう キャンペーン」を はっぴょうしよう。We can save water by ～ing. を 2つ いって、さいごに Every drop counts! で しめくくろう",
+          "goalJa": "キコが フェンの やくを するよ。フェンに「水を まもろう キャンペーン」を はっぴょうしよう。We can save water by ～ing. を 2つ いって、さいごに Every drop counts! で しめくくろう",
           "starterEn": "Yip, yip! Let's pretend I'm Fen. The whole village is here to listen. How can we save water? Tell us your best ideas!",
           "targetExpressions": [
             "We can save water by turning off the tap.",
@@ -12839,7 +12839,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の フェンと リナの おはなしに ついて はなそう。Why did Lina think there was water? や What is the lesson of the story? に じぶんの ことばで こたえよう",
+          "goalJa": "ビリモが フェンの やくを するよ。フェンと リナの おはなしに ついて はなそう。Why did Lina think there was water? や What is the lesson of the story? に じぶんの ことばで こたえよう",
           "starterEn": "Yip! Let's pretend I'm Fen. Did you like Lina's story? Why do you think she was so sure there was water under the ground?",
           "targetExpressions": [
             "Read the story of a girl who found water.",
@@ -13357,7 +13357,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の フェンと ちりの クイズを だしあおう。Which is the largest ～? で クイズを だし、まちがえたら Is it ～? ― No, it's ～. の ように やりとり しよう",
+          "goalJa": "ハルが フェンの やくを するよ。フェンと ちりの クイズを だしあおう。Which is the largest ～? で クイズを だし、まちがえたら Is it ～? ― No, it's ～. の ように やりとり しよう",
           "starterEn": "Yip, yip! Let's pretend I'm Fen. Welcome to station one! Here's my quiz: Which is the largest desert? Then it's your turn to give me a quiz!",
           "targetExpressions": [
             "Which is the largest desert?",
@@ -13876,7 +13876,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ミラ はかせに じぶんで えらんだ グラフの レポートを よんで きかせよう。The graph shows ～. It increased from ～ to ～. で はじめて、りゆうと じぶんの いけんも いおう（ほんとうの なまえや すんで いる ところは いわなくて いい）",
+          "goalJa": "リコが ミラ はかせの やくを するよ。ミラ はかせに じぶんで えらんだ グラフの レポートを よんで きかせよう。The graph shows ～. It increased from ～ to ～. で はじめて、りゆうと じぶんの いけんも いおう（ほんとうの なまえや すんで いる ところは いわなくて いい）",
           "starterEn": "Hello, young scientist! Let's pretend I'm Dr. Mira. I'm ready for your graph report. What does your graph show? How did the numbers change?",
           "targetExpressions": [
             "The graph shows the number of trees in the village. It increased from 100 to 900.",
@@ -14408,7 +14408,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ハンフリーと さばくを さよなら たび。so that ～ / The graph shows ～ / because of ～ / As a result, ～ を つかって、たいようの砂漠の おもいでを はなそう",
+          "goalJa": "キコが ハンフリーの やくを するよ。ハンフリーと さばくを さよなら たび。so that ～ / The graph shows ～ / because of ～ / As a result, ～ を つかって、たいようの砂漠の おもいでを はなそう",
           "starterEn": "Hello, little traveler! Let's pretend I'm Humphrey. This is our last ride together. What do you remember best about the Desert of the Sun?",
           "targetExpressions": [
             "Camels have humps so that they can go a long time without food. The graph shows how hot it is.",
@@ -14945,7 +14945,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の フェンに フェスティバルの かんそうを きかれたら Every place on Earth has its own amazing story. を つかって こたえよう。たいようの砂漠で いちばん すきだった ことも so that や because of で いおう",
+          "goalJa": "ビリモが フェンの やくを するよ。フェンに フェスティバルの かんそうを きかれたら Every place on Earth has its own amazing story. を つかって こたえよう。たいようの砂漠で いちばん すきだった ことも so that や because of で いおう",
           "starterEn": "Yip, yip! Let's pretend I'm Fen. Welcome to the Earth Festival! What was your favorite place in the Desert of the Sun? What did you learn there?",
           "targetExpressions": [
             "Every place on Earth has its own amazing story.",

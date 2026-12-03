@@ -153,7 +153,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の パフが こころの高原を あんない するよ。How are you really feeling? と きかれたら、いまの 気持ちと りゆうを 話そう。パフが「Why?」と きいたら りゆうを いおう。ほんとうの なまえや じゅうしょは いわなくて いいよ。6 かい いじょう やりとり しよう",
+          "goalJa": "キコが パフの やくを するよ。パフが こころの高原を あんない するよ。How are you really feeling? と きかれたら、いまの 気持ちと りゆうを 話そう。パフが「Why?」と きいたら りゆうを いおう。ほんとうの なまえや じゅうしょは いわなくて いいよ。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Puff, a little cloud. Welcome to the Highlands of the Heart! Look, the hills are green and the sheep are saying hello. How are you really feeling right now?",
           "targetExpressions": [
             "The weather here changes with your feelings.",
@@ -683,7 +683,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ローワンおばあさんが 朝ごはんを 出して くれるよ。happy だけで なく over the moon・thrilled・grateful など くわしい ことばで 気持ちを つたえよう。おばあさんが「Why?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
+          "goalJa": "ビリモが ローワンおばあさんの やくを するよ。ローワンおばあさんが 朝ごはんを 出して くれるよ。happy だけで なく over the moon・thrilled・grateful など くわしい ことばで 気持ちを つたえよう。おばあさんが「Why?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Grandma Rowan. Good morning, dear! Here are some warm pancakes with syrup and berries. Puff tells me you know some new feeling words. So, how do you feel this morning?",
           "targetExpressions": [
             "I'm not just happy. I'm over the moon!",
@@ -1212,7 +1212,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の パフが こまった ばめんを 出して「How are you really feeling?」と きくよ。a little annoyed・angry・furious など つよさを えらんで こたえよう。パフが「How annoyed are you?」と きいたら 温度計の 数字と りゆうで こたえよう。6 かい いじょう やりとり しよう",
+          "goalJa": "ハルが パフの やくを するよ。パフが こまった ばめんを 出して「How are you really feeling?」と きくよ。a little annoyed・angry・furious など つよさを えらんで こたえよう。パフが「How annoyed are you?」と きいたら 温度計の 数字と りゆうで こたえよう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Puff. Oh dear, Biscuit took your sock and ran across the whole field! Now it's wet and muddy. How are you really feeling? Are you angry, or just a little annoyed?",
           "targetExpressions": [
             "I'm a little annoyed, not angry.",
@@ -1741,7 +1741,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の パフが きょう あった ことを きくよ。At first I was ～, but then ～. や I was so embarrassed, but then I felt relieved. で 気持ちの へんかを 話そう。パフが「How did you feel when ～?」と きいたら 気持ちと りゆうを くわしく いおう。6 かい いじょう やりとり しよう",
+          "goalJa": "ハルが パフの やくを するよ。パフが きょう あった ことを きくよ。At first I was ～, but then ～. や I was so embarrassed, but then I felt relieved. で 気持ちの へんかを 話そう。パフが「How did you feel when ～?」と きいたら 気持ちと りゆうを くわしく いおう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Puff. Now imagine you slipped into that muddy puddle on the village green, just like Riko. Splat! How did you feel at first, and how did you feel later?",
           "targetExpressions": [
             "I was so embarrassed, but then I felt relieved.",
@@ -2277,7 +2277,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の パフと 気持ちの 天気予報ばんぐみを するよ。Today, my feelings are ～. で きょうの 気持ちを 天気に たとえて、because で りゆうも いおう。パフが「Why?」と きいたら りゆうを くわしく いおう。6 かい いじょう やりとり しよう",
+          "goalJa": "キコが パフの やくを するよ。パフと 気持ちの 天気予報ばんぐみを するよ。Today, my feelings are ～. で きょうの 気持ちを 天気に たとえて、because で りゆうも いおう。パフが「Why?」と きいたら りゆうを くわしく いおう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Puff. Good evening, and welcome to the Feelings Weather Report! I'm your host. Our next reporter is you! What's the weather like in your heart today?",
           "targetExpressions": [
             "Today, my feelings are cloudy with some sunshine.",
@@ -2792,7 +2792,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の キコが フルートの ことで おちこんで いるよ。What's wrong? と きいて、That must be hard. I'm sorry to hear that. で 気持ちに よりそおう。アドバイスより まず きこう。キコが「I want to give up.」と いったら、Do you want to talk about it? と きいて つづきを きこう。6 かい いじょう やりとり しよう。ほんとうに つらい ことは おうちの 人や 先生に 話そう",
+          "goalJa": "キコが フルートの ことで おちこんで いるよ。What's wrong? と きいて、That must be hard. I'm sorry to hear that. で 気持ちに よりそおう。アドバイスより まず きこう。キコが「I want to give up.」と いったら、Do you want to talk about it? と きいて つづきを きこう。6 かい いじょう やりとり しよう。ほんとうに つらい ことは おうちの 人や 先生に 話そう",
           "starterEn": "Squeak! Oh no, there it goes again. Even Birimo covered his ears! Sorry, I just need to sit down for a minute. My flute keeps making squeaky sounds today.",
           "targetExpressions": [
             "That must be hard. I'm sorry to hear that.",
@@ -3324,7 +3324,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の キコが パーティーで フルートを ふくのが しんぱいだと 話すよ。I know how you feel. I had the same problem. で 共感して、自分の にた 経験（きんちょう した ことや しっぱい した こと）を 話そう。キコが「What did you do?」と きいたら どう したかを くわしく いおう。6 かい いじょう やりとり しよう",
+          "goalJa": "キコが パーティーで フルートを ふくのが しんぱいだと 話すよ。I know how you feel. I had the same problem. で 共感して、自分の にた 経験（きんちょう した ことや しっぱい した こと）を 話そう。キコが「What did you do?」と きいたら どう したかを くわしく いおう。6 かい いじょう やりとり しよう",
           "starterEn": "The welcome party is on Saturday, and I'm so nervous. Haru and Riko say I'll be fine, but what if I play the wrong notes in front of everyone? Have you ever felt like this?",
           "targetExpressions": [
             "I know how you feel. I had the same problem.",
@@ -3855,7 +3855,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ビリモが あみものが うまく いかなくて くやしがって いるよ。Do you want advice, or do you just want me to listen? と きいて みよう。ビリモが「Just listen.」と いったら うなずいて きいて、つづきを たずねよう。「Advice, please.」と いったら やさしく アイデアを 1つ いおう。6 かい いじょう やりとり しよう。ほんとうに つらい ことは おうちの 人や 先生に 話そう",
+          "goalJa": "ビリモが あみものが うまく いかなくて くやしがって いるよ。Do you want advice, or do you just want me to listen? と きいて みよう。ビリモが「Just listen.」と いったら うなずいて きいて、つづきを たずねよう。「Advice, please.」と いったら やさしく アイデアを 1つ いおう。6 かい いじょう やりとり しよう。ほんとうに つらい ことは おうちの 人や 先生に 話そう",
           "starterEn": "Oh, this yarn! My scarf for Puff fell apart again. Grandma Rowan makes it look so easy, and Riko and Kiko keep cheering me on! I've been knitting all morning, and look, it's just one big tangle. I'm so frustrated!",
           "targetExpressions": [
             "Do you want advice, or do you just want me to listen?",
@@ -4386,7 +4386,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の キコが パーティーの まえに しっぱいして しょんぼり して いるよ。Cheer up! You'll do better next time. や You can do it! で はげまそう。キコが「But what if ～?」と しんぱいを いったら、べつの ことばで もう いちど はげまそう。6 かい いじょう やりとり しよう",
+          "goalJa": "キコが パーティーの まえに しっぱいして しょんぼり して いるよ。Cheer up! You'll do better next time. や You can do it! で はげまそう。キコが「But what if ～?」と しんぱいを いったら、べつの ことばで もう いちど はげまそう。6 かい いじょう やりとり しよう",
           "starterEn": "The last note squeaked again, and the party starts in one hour. I'm starting to think I can't do this. What should I do?",
           "targetExpressions": [
             "Cheer up! You'll do better next time.",
@@ -4922,7 +4922,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI が 小さな こまった ことを 話すよ（絵が どろだらけ・のみものを こぼした など）。あなたは きき手。Tell me what happened. で 話を うながし、とちゅうで わりこまずに きこう。AI が 話したら Then what happened? や How do you feel now? で つづけて きこう。6 かい いじょう やりとり しよう。ほんとうに つらい ことは おうちの 人や 先生に 話そう",
+          "goalJa": "ビリモが 小さな こまった ことを 話すよ（絵が どろだらけ・のみものを こぼした など）。あなたは きき手。Tell me what happened. で 話を うながし、とちゅうで わりこまずに きこう。ビリモが 話したら Then what happened? や How do you feel now? で つづけて きこう。6 かい いじょう やりとり しよう。ほんとうに つらい ことは おうちの 人や 先生に 話そう",
           "starterEn": "Oh, hi. Can I talk to you for a minute? Something happened this morning, and I'm feeling a bit upset.",
           "targetExpressions": [
             "Tell me what happened.",
@@ -5437,7 +5437,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の パフが きりの 中で 話を きいて くれるよ。Haru and Riko had a fight about the map. の ように なにが あったか せつめいしよう。パフが「Which way did you want to go? Why?」と きいたら りゆうを いおう。「How are you really feeling?」と きいたら 気持ちを くわしく いおう。6 かい いじょう やりとり しよう",
+          "goalJa": "ハルが パフの やくを するよ。パフが きりの 中で 話を きいて くれるよ。Haru and Riko had a fight about the map. の ように なにが あったか せつめいしよう。パフが「Which way did you want to go? Why?」と きいたら りゆうを いおう。「How are you really feeling?」と きいたら 気持ちを くわしく いおう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Puff. Oh dear, this fog is so thick! I heard loud voices a moment ago. What happened on the path? And how are you really feeling?",
           "targetExpressions": [
             "Haru and Riko had a fight about the map.",
@@ -5940,7 +5940,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の 友だちが「サッカーで ぼくに パスして くれなくて さびしかった」と いうよ（ごっこ だよ）。I'm sorry. I didn't mean to ～. で あやまろう。AI が「Why didn't you pass to me?」と きいたら りゆうを いって、つぎは どう するか いっしょに 考えよう。6 かい いじょう やりとり しよう",
+          "goalJa": "リコが 友だちの やくを するよ。友だちが「サッカーで ぼくに パスして くれなくて さびしかった」と いうよ（ごっこ だよ）。I'm sorry. I didn't mean to ～. で あやまろう。リコが「Why didn't you pass to me?」と きいたら りゆうを いって、つぎは どう するか いっしょに 考えよう。6 かい いじょう やりとり しよう",
           "starterEn": "Hey, can I tell you something? In the soccer game today, you never passed the ball to me. I felt left out. Why didn't you pass to me?",
           "targetExpressions": [
             "I'm sorry. I didn't mean to hurt you.",
@@ -6438,7 +6438,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の パフと ふりかえり カードを やるよ（ごっこ だよ）。ゲームの ことで 友だちと ちいさな 言いあいを した ことに して、I should have ～. / I could have ～. で ふりかえろう。パフが「How did you feel?」と きいたら 気持ちを、「Why?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
+          "goalJa": "キコが パフの やくを するよ。パフと ふりかえり カードを やるよ（ごっこ だよ）。ゲームの ことで 友だちと ちいさな 言いあいを した ことに して、I should have ～. / I could have ～. で ふりかえろう。パフが「How did you feel?」と きいたら 気持ちを、「Why?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Puff. Here's a Think-Back Card. Imagine you had a small argument with a friend about a game. First question: what happened? Then tell me what you should have done.",
           "targetExpressions": [
             "I should have listened to you.",
@@ -6940,7 +6940,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の 友だちと 言いあいを した あとの ごっこ だよ。I'm sorry. の あと Let's make up. Friends? で なかなおりを よびかけよう。AI が「Are you still upset?」と きいたら 今の 気持ちを りゆうと いっしょに いおう。How about we ～ together? で いっしょに する ことも ていあんしよう。6 かい いじょう やりとり しよう",
+          "goalJa": "ビリモが 友だちの やくを するよ。友だちと 言いあいを した あとの ごっこ だよ。I'm sorry. の あと Let's make up. Friends? で なかなおりを よびかけよう。ビリモが「Are you still upset?」と きいたら 今の 気持ちを りゆうと いっしょに いおう。How about we ～ together? で いっしょに する ことも ていあんしよう。6 かい いじょう やりとり しよう",
           "starterEn": "Um... hi. I'm still a little sad about our argument this morning. I didn't like how we left things. Can we talk?",
           "targetExpressions": [
             "Let's make up. Friends?",
@@ -7467,7 +7467,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI は 村の 学校の 子ども だよ。友だちと 言いあいを した 話を するので、Calm down. Listen. Say how you feel. Find a solution. の 4 つの ステップを つかって アドバイス しよう。AI が「But what if my friend doesn't listen?」と きいたら べつの アイデアも いおう。6 かい いじょう やりとり しよう",
+          "goalJa": "ハルは 村の 学校の 子ども だよ。友だちと 言いあいを した 話を するので、Calm down. Listen. Say how you feel. Find a solution. の 4 つの ステップを つかって アドバイス しよう。ハルが「But what if my friend doesn't listen?」と きいたら べつの アイデアも いおう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm a child at the village school. Hi! I saw your poster. Yesterday, my friend and I argued about who should go first on the swing. We're still not talking. What should I do first?",
           "targetExpressions": [
             "Calm down. Listen. Say how you feel. Find a solution.",
@@ -7968,7 +7968,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI は ねぼう したい 友だちだよ。Wouldn't it be better if we left early? で 早く 出かけようと せっとくしよう。AI が「But I'm sleepy.」や「No.」と いったら べつの りゆうで せっとくしよう。さいごの こたえが No でも にっこり うけとめよう。6 かい いじょう やりとり しよう",
+          "goalJa": "リコは ねぼう したい 友だちだよ。Wouldn't it be better if we left early? で 早く 出かけようと せっとくしよう。リコが「But I'm sleepy.」や「No.」と いったら べつの りゆうで せっとくしよう。さいごの こたえが No でも にっこり うけとめよう。6 かい いじょう やりとり しよう",
           "starterEn": "Tomorrow morning? I really want to sleep late. Why should we get up so early? Give me a good reason!",
           "targetExpressions": [
             "Wouldn't it be better if we left early?",
@@ -8469,7 +8469,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI は あるくのが ちょっと にがての 友だちだよ。とおまわりの みちで すてきな けしきを 見ようと Trust me. It'll be worth it. で せっとくしよう。AI が「Are you sure?」や「Why?」と きいたら りゆうを いって 安心させよう。6 かい いじょう やりとり しよう",
+          "goalJa": "キコは あるくのが ちょっと にがての 友だちだよ。とおまわりの みちで すてきな けしきを 見ようと Trust me. It'll be worth it. で せっとくしよう。キコが「Are you sure?」や「Why?」と きいたら りゆうを いって 安心させよう。6 かい いじょう やりとり しよう",
           "starterEn": "The long path? Hmm, my legs are already tired, and the short path is right here. Why should we go the long way?",
           "targetExpressions": [
             "Trust me. It'll be worth it.",
@@ -8968,7 +8968,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ブラムさんに なかよし ベンチを 提案しよう。If we do this, everyone will benefit. と りゆうを いくつか いおう。ブラムさんが「But it takes money.」や「Why?」と きいたら べつの りゆうや アイデアで こたえよう。6 かい いじょう やりとり しよう",
+          "goalJa": "ビリモが ブラムさんの やくを するよ。ブラムさんに なかよし ベンチを 提案しよう。If we do this, everyone will benefit. と りゆうを いくつか いおう。ブラムさんが「But it takes money.」や「Why?」と きいたら べつの りゆうや アイデアで こたえよう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Mr. Bram. Good morning, young friends. Grandma Rowan says you have an idea for the village. A bench, is it? Tell me more. Why does Heatherbrook need it?",
           "targetExpressions": [
             "If we do this, everyone will benefit.",
@@ -9434,7 +9434,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI が いろいろな ことに さそって くるよ（ごっこ だよ）。やりたく ない ときは Thanks for asking, but I'd rather not. で ていねいに ことわろう。AI が「Why not?」と きいたら みじかい りゆうを いって、かわりの アイデアも いって みよう。6 かい いじょう やりとり しよう",
+          "goalJa": "ハルが いろいろな ことに さそって くるよ（ごっこ だよ）。やりたく ない ときは Thanks for asking, but I'd rather not. で ていねいに ことわろう。ハルが「Why not?」と きいたら みじかい りゆうを いって、かわりの アイデアも いって みよう。6 かい いじょう やりとり しよう",
           "starterEn": "Hey! My dad is taking us for a quick swim in the icy lake. It's super cold, but it's fun! Do you want to come?",
           "targetExpressions": [
             "Thanks for asking, but I'd rather not.",
@@ -9960,7 +9960,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ブラムさんに、村の ための アイデアを ひとつ 考えて スピーチで せっとくしよう（れい: 花だん、小さな 本だな）。Let me tell you why this is a great idea. で はじめて、First, Second, Third で りゆうを いおう。ブラムさんが「Hmm, I'm not sure.」や「No.」と いったら べつの りゆうで せっとくしよう。6 かい いじょう やりとり しよう",
+          "goalJa": "リコが ブラムさんの やくを するよ。ブラムさんに、村の ための アイデアを ひとつ 考えて スピーチで せっとくしよう（れい: 花だん、小さな 本だな）。Let me tell you why this is a great idea. で はじめて、First, Second, Third で りゆうを いおう。ブラムさんが「Hmm, I'm not sure.」や「No.」と いったら べつの りゆうで せっとくしよう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Mr. Bram. Welcome to the village hall, everyone. Our next speaker has an idea for Heatherbrook. Please come up and tell us. Why is your idea a good one?",
           "targetExpressions": [
             "Let me tell you why this is a great idea.",
@@ -10485,7 +10485,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ローワンおばあさんが「Who do you look up to?」と きくよ。I look up to ～ because ～. で あこがれの 人と りゆうを 話そう。ほんとうの なまえや じゅうしょは いわなくて いいよ（my aunt・my coach の ように いおう）。おばあさんが「Why?」や「What do you like about that person?」と きいたら りゆうを くわしく いおう。6 かい いじょう やりとり しよう",
+          "goalJa": "キコが ローワンおばあさんの やくを するよ。ローワンおばあさんが「Who do you look up to?」と きくよ。I look up to ～ because ～. で あこがれの 人と りゆうを 話そう。ほんとうの なまえや じゅうしょは いわなくて いいよ（my aunt・my coach の ように いおう）。おばあさんが「Why?」や「What do you like about that person?」と きいたら りゆうを くわしく いおう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Grandma Rowan. Come and sit by the warm stove, dear. Here's a question I love to ask. Who do you look up to, and what makes that person special?",
           "targetExpressions": [
             "I look up to my aunt because she's so patient.",
@@ -11006,7 +11006,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の キコに インタビュー しよう。Why? や How did you feel at that moment? や What did you learn? で ふかく きこう。キコが こたえたら、もう ひとつ 質問（follow-up question）を しよう。キコが「What about you? Have you ever felt that way?」と きいたら 自分の 気持ちも 話そう。6 かい いじょう やりとり しよう",
+          "goalJa": "キコに インタビュー しよう。Why? や How did you feel at that moment? や What did you learn? で ふかく きこう。キコが こたえたら、もう ひとつ 質問（follow-up question）を しよう。キコが「What about you? Have you ever felt that way?」と きいたら 自分の 気持ちも 話そう。6 かい いじょう やりとり しよう",
           "starterEn": "Hi! I'm ready to be your interview guest. You can ask me about the welcome party, when I played my flute again. Haru and Birimo were in the front row! What's your first question?",
           "targetExpressions": [
             "How did you feel at that moment?",
@@ -11525,7 +11525,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ローワンおばあさんに こどもの ころの インタビューを しよう。What was your childhood like? から はじめて、Why? や How did you feel? で ふかく きこう。おばあさんが「What about you? What do you love doing?」と きいたら 自分の ことも 話そう（ほんとうの なまえや じゅうしょは いわなくて いいよ）。6 かい いじょう やりとり しよう",
+          "goalJa": "ハルが ローワンおばあさんの やくを するよ。ローワンおばあさんに こどもの ころの インタビューを しよう。What was your childhood like? から はじめて、Why? や How did you feel? で ふかく きこう。おばあさんが「What about you? What do you love doing?」と きいたら 自分の ことも 話そう（ほんとうの なまえや じゅうしょは いわなくて いいよ）。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Grandma Rowan. Come in, come in! Biscuit and I are ready for your questions. I warn you, my stories are very old ones. Where shall we start?",
           "targetExpressions": [
             "What was your childhood like?",
@@ -12037,7 +12037,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ブラムさんは 村の 新聞の へんしゅう長。いっしょに ローワンおばあさんの インタビュー記事を 書こう。'～,' she told me. の かたちで ことばを 引用しよう。ブラムさんが「Why is that quote important?」と きいたら りゆうを いおう。見出しの アイデアに「Hmm, I'm not sure.」と いったら べつの 案を 出そう。6 かい いじょう やりとり しよう",
+          "goalJa": "リコが ブラムさんの やくを するよ。ブラムさんは 村の 新聞の へんしゅう長。いっしょに ローワンおばあさんの インタビュー記事を 書こう。'～,' she told me. の かたちで ことばを 引用しよう。ブラムさんが「Why is that quote important?」と きいたら りゆうを いおう。見出しの アイデアに「Hmm, I'm not sure.」と いったら べつの 案を 出そう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Mr. Bram, the editor of the village newspaper. Welcome to the Heatherbrook Village News! I hear you interviewed Grandma Rowan. Which of her words should we put in our article, and why?",
           "targetExpressions": [
             "'I never gave up,' she told me.",
@@ -12565,7 +12565,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "インタビュー番組の 司会に なろう。Our guest today is ～. で AI の ローワンおばあさんを しょうかいして、質問しよう。おばあさんが こたえたら、How did you feel at that moment? や Why? で もう ひとつ きこう。おばあさんが「Oh, that's a hard question!」と いったら べつの いいかたで きこう。さいごは Please give our guest a big hand! で しめくくろう。6 かい いじょう やりとり しよう",
+          "goalJa": "キコが ローワンおばあさんの やくを するよ。インタビュー番組の 司会に なろう。Our guest today is ～. で ローワンおばあさんを しょうかいして、質問しよう。おばあさんが こたえたら、How did you feel at that moment? や Why? で もう ひとつ きこう。おばあさんが「Oh, that's a hard question!」と いったら べつの いいかたで きこう。さいごは Please give our guest a big hand! で しめくくろう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Grandma Rowan. Oh my, look at all these people! I'm a little nervous, dear, but I'm ready. Please introduce me and ask your first question.",
           "targetExpressions": [
             "Our guest today is Grandma Rowan.",
@@ -13087,7 +13087,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ローワンおばあさんの 慣用句クイズに こたえよう。It means ～. で いみを いおう。おばあさんが「When do you feel that way?」と きいたら、自分の 場面で その 慣用句を つかって みよう。まちがえても「Good try!」で もう いちど ちょうせん。6 かい いじょう やりとり しよう",
+          "goalJa": "ビリモが ローワンおばあさんの 慣用句クイズの やくを するよ。ローワンおばあさんの 慣用句クイズに こたえよう。It means ～. で いみを いおう。おばあさんが「When do you feel that way?」と きいたら、自分の 場面で その 慣用句を つかって みよう。まちがえても「Good try!」で もう いちど ちょうせん。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Grandma Rowan. Welcome to the Heart Idiom Quiz! Ding, ding! First question: if your friend is over the moon, how does your friend feel?",
           "targetExpressions": [
             "Learning English is a piece of cake now? Not yet!",
@@ -13605,7 +13605,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の パフと いっしょに、だいじな 人への 手紙を 考えよう（ほんとうの なまえや じゅうしょは いわなくて いいよ。my friend や my grandma で だいじょうぶ）。I wanted to tell you how much you mean to me. を つかおう。パフが「Why is this person special to you?」と きいたら りゆうを くわしく いおう。6 かい いじょう やりとり しよう",
+          "goalJa": "ハルが パフの やくを するよ。パフと いっしょに、だいじな 人への 手紙を 考えよう（ほんとうの なまえや じゅうしょは いわなくて いいよ。my friend や my grandma で だいじょうぶ）。I wanted to tell you how much you mean to me. を つかおう。パフが「Why is this person special to you?」と きいたら りゆうを くわしく いおう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Puff. How are you really feeling? We can write a letter together! Think of someone special, like a friend or someone in your family. What would you like to tell them?",
           "targetExpressions": [
             "I wanted to tell you how much you mean to me.",
@@ -14126,7 +14126,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "やさしさの リレーを しよう。AI の 村の 人に やさしい ひとことを いったり、てつだいを もうしでたり しよう。AI が「Why are you so kind to me?」と きいたら りゆうを いおう。AI が「Thank you!」と いったら Pass it on! と いって つないで もらおう。6 かい いじょう やりとり しよう",
+          "goalJa": "リコが 村の 人の やくを するよ。やさしさの リレーを しよう。村の 人に やさしい ひとことを いったり、てつだいを もうしでたり しよう。リコが「Why are you so kind to me?」と きいたら りゆうを いおう。リコが「Thank you!」と いったら Pass it on! と いって つないで もらおう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm a farmer from the village. Oh, hello there! I've been carrying these heavy baskets of apples all morning, and I'm a little tired. What brings you to the village green today?",
           "targetExpressions": [
             "One kind word can change someone's day.",
@@ -14648,7 +14648,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ビリモと さよならの さんぽを しよう。ワールド38 で いちばん すきな 場面を りゆうと いっしょに 話そう。ビリモが「I'm going to miss everyone.」と いったら That must be hard for you. で 気持ちに よりそおう。ビリモが「What was your favorite moment? Why?」と きいたら りゆうも いおう。6 かい いじょう やりとり しよう",
+          "goalJa": "ビリモと さよならの さんぽを しよう。ワールド38 で いちばん すきな 場面を りゆうと いっしょに 話そう。ビリモが「I'm going to miss everyone.」と いったら That must be hard for you. で 気持ちに よりそおう。ビリモが「What was your favorite moment? Why?」と きいたら りゆうも いおう。6 かい いじょう やりとり しよう",
           "starterEn": "Look, there's the village hall and the buddy bench. Haru, Riko and Kiko are walking way ahead of us! I can't believe this is our last walk! What was your favorite moment in the highlands, and why?",
           "targetExpressions": [
             "That must be hard for you. I should have noticed sooner.",
@@ -15160,7 +15160,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の パフと ハートの丘の フェスティバルで ワールド38 を ふりかえろう。気持ちの ことば・きく こと・あやまる こと・せっとく・インタビューの なかから、いちばん だいじだと 思う ことを りゆうと いっしょに 話そう。パフが「How are you really feeling?」と きいたら 気持ちを くわしく いおう。パフが「Why?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
+          "goalJa": "ビリモが パフの やくを するよ。パフと ハートの丘の フェスティバルで ワールド38 を ふりかえろう。気持ちの ことば・きく こと・あやまる こと・せっとく・インタビューの なかから、いちばん だいじだと 思う ことを りゆうと いっしょに 話そう。パフが「How are you really feeling?」と きいたら 気持ちを くわしく いおう。パフが「Why?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Puff. Welcome to the Heart Festival! The whole village is here, and the Great Rainbow is waiting. What did you learn in the Highlands of the Heart?",
           "targetExpressions": [
             "Words can heal hearts.",

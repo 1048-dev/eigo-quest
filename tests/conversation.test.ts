@@ -79,14 +79,14 @@ describe("台本エンジン: 返事", () => {
     expect(starterLine(null, "riko")).toContain("Riko");
   });
 
-  it("キーワードに近い台本の行の『つぎの行』を返し、目標表現をほめる", () => {
-    const r = scriptedReply({ conversation: C1, history: start, childText: "I'm Ken. Nice to meet you." });
+  it("run19: ロールプレイの つぎの 相手の セリフで こたえる（L1 は ハルの「Nice to meet you, too.」で おしまい）", () => {
+    const r = scriptedReply({ conversation: C1, history: start, childText: "I'm Ken. Nice to meet you.", character: "haru", lessonNo: 1 });
     expect(r.usedTarget).toBe(true);
-    expect(r.replyEn).toMatch(/^Great! /);
     expect(r.replyEn).toContain("Nice to meet you, too.");
+    expect(r.replyEn).not.toMatch(/Good job|I'm Riko/);
     expect(r.replyJa).toContain("こちらこそ");
     expect(r.source).toBe("script");
-    expect(r.done).toBe(false);
+    expect(r.done).toBe(true);
     expect(r.turn).toBe(1);
   });
 
@@ -102,23 +102,26 @@ describe("台本エンジン: 返事", () => {
     expect(r.replyEn).not.toMatch(/takeshi/i);
   });
 
-  it("何も聞きとれなかったら お手本を見せる", () => {
-    const r = scriptedReply({ conversation: C1, history: start, childText: "   " });
+  it("何も聞きとれなかったら お手本を見せる（なまえを いう ところでは「Tell me your name!」）", () => {
+    const r = scriptedReply({ conversation: C6, history: [{ role: "ai", text: starterLine(C6) }], childText: "   " });
     expect(r.usedTarget).toBe(false);
     expect(r.replyEn).toMatch(/Say, "/);
     expect(r.suggestions.length).toBeGreaterThan(0);
+    const n = scriptedReply({ conversation: C1, history: start, childText: "   ", character: "haru", lessonNo: 1 });
+    expect(n.replyEn).toMatch(/Tell me your name!/);
+    expect(n.suggestions[0]).toContain("〇〇");
   });
 
-  it("同じ台本の行を くりかえさない", () => {
-    let history = [...start];
-    const replies: string[] = [];
-    for (let i = 0; i < MAX_CONVERSATION_TURNS - 1; i++) {
+  it("同じ返事を つづけて くりかえさない", () => {
+    let history: ConversationTurn[] = [{ role: "ai", text: starterLine(C6) }];
+    let prev = history[0].text;
+    for (let i = 0; i < MAX_CONVERSATION_TURNS; i++) {
       const r = scriptedReply({ conversation: C6, history, childText: "It's red." });
-      replies.push(r.replyEn);
+      expect(r.replyEn).not.toBe(prev);
+      prev = r.replyEn;
       history = [...history, { role: "child", text: "It's red." }, { role: "ai", text: r.replyEn }];
+      if (r.done) break;
     }
-    const lineReplies = replies.filter((x) => !/Can you say/.test(x));
-    expect(new Set(lineReplies).size).toBe(lineReplies.length);
   });
 
   it(`${MAX_CONVERSATION_TURNS} ターン目で おしまい（done）`, () => {

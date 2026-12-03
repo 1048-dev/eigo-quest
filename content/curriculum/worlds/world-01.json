@@ -132,7 +132,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "Hello! と あいさつして、I'm ～. で なまえを いおう（ニックネームでも OK）",
+          "goalJa": "ハルと、Hello! と あいさつして、I'm ～. で なまえを いおう（ニックネームでも OK）",
           "starterEn": "Hello! I'm Haru. What's your name?",
           "targetExpressions": [
             "Hello!",
@@ -595,7 +595,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "Goodbye! や See you! で さよならの あいさつを しよう",
+          "goalJa": "キコと、Goodbye! や See you! で さよならの あいさつを しよう",
           "starterEn": "It's time to go home. Goodbye!",
           "targetExpressions": [
             "Goodbye!",
@@ -1109,7 +1109,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "How are you? と きかれたら、I'm fine. などで こたえよう",
+          "goalJa": "リコと、How are you? と きかれたら、I'm fine. などで こたえよう",
           "starterEn": "Good morning! How are you?",
           "targetExpressions": [
             "I'm fine.",
@@ -1625,7 +1625,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "いまの きもちを I'm ～. で いおう（happy, sad, hungry, sleepy）",
+          "goalJa": "ビリモと、いまの きもちを I'm ～. で いおう（happy, sad, hungry, sleepy）",
           "starterEn": "I'm hungry! How are you?",
           "targetExpressions": [
             "I'm happy.",
@@ -2158,7 +2158,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "あいさつ → なまえ → きもち → さよなら を つづけて いおう",
+          "goalJa": "ビリモと、あいさつ → なまえ → きもち → さよなら を つづけて いおう",
           "starterEn": "Hello! I'm Birimo! How are you?",
           "targetExpressions": [
             "Hello!",
@@ -2663,7 +2663,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "What color is it? と きかれたら It's ～. で いろを こたえよう",
+          "goalJa": "キコと、What color is it? と きかれたら It's ～. で いろを こたえよう",
           "starterEn": "Look at my apple picture. What color is it?",
           "targetExpressions": [
             "It's red.",
@@ -3181,7 +3181,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "すきな いろを I like ～. で つたえよう",
+          "goalJa": "キコと、すきな いろを I like ～. で つたえよう",
           "starterEn": "I like orange. What color do you like?",
           "targetExpressions": [
             "I like ～.",
@@ -3685,7 +3685,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "How many? と きかれたら かずで こたえよう（1〜5）",
+          "goalJa": "キコと、How many? と きかれたら かずで こたえよう（1〜5）",
           "starterEn": "Look! Bananas! How many bananas? One, two...",
           "targetExpressions": [
             "One.",
@@ -4197,7 +4197,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "いっしょに 1から10まで かぞえよう",
+          "goalJa": "ハルと、いっしょに 1から10まで かぞえよう",
           "starterEn": "Let's count to ten! One, two, three...",
           "targetExpressions": [
             "Four, five, six.",
@@ -4735,7 +4735,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ふうせんやさんで いろと かずを いって かってみよう",
+          "goalJa": "ビリモと、ふうせんやさんで いろと かずを いって かってみよう",
           "starterEn": "Welcome to my balloon shop! What color?",
           "targetExpressions": [
             "Red, please.",
@@ -5234,7 +5234,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "Touch your ～. で からだを さわろう。こんどは きみが めいれいを だしてみよう",
+          "goalJa": "キコと、Touch your ～. で からだを さわろう。こんどは きみが めいれいを だしてみよう",
           "starterEn": "Let's warm up! Touch your head!",
           "targetExpressions": [
             "Touch your ～.",
@@ -5757,7 +5757,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "かおの パーツを This is ～. で せつめいしよう",
+          "goalJa": "リコと、かおの パーツを This is ～. で せつめいしよう",
           "starterEn": "Let's draw a face! This is the face. What's next?",
           "targetExpressions": [
             "Eyes!",
@@ -6233,7 +6233,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "What's this? と きかれたら It's a ～. で こたえよう",
+          "goalJa": "ハルと、What's this? と きかれたら It's a ～. で こたえよう",
           "starterEn": "What's in my bag? What's this?",
           "targetExpressions": [
             "It's a pencil.",
@@ -6681,7 +6681,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "あやまる とき I'm sorry.、ゆるす とき That's OK. を つかおう",
+          "goalJa": "リコと、あやまる とき I'm sorry.、ゆるす とき That's OK. を つかおう",
           "starterEn": "Oops! Your pencil! I'm sorry!",
           "targetExpressions": [
             "That's OK.",
@@ -7163,7 +7163,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "めいれいゲーム！ Touch your ～. を きいて こたえたり、だしたり しよう",
+          "goalJa": "キコと、めいれいゲーム！ Touch your ～. を きいて こたえたり、だしたり しよう",
           "starterEn": "Let's play! Emma says, touch your nose!",
           "targetExpressions": [
             "Touch your ～.",
@@ -7607,7 +7607,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "すきな どうぶつを I like ～. で いおう",
+          "goalJa": "キコと、すきな どうぶつを I like ～. で いおう",
           "starterEn": "I like dogs. Woof woof! What animal do you like?",
           "targetExpressions": [
             "I like cats.",
@@ -8058,7 +8058,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "どうぶつの なまえを It's a ～. で いおう。おおきさも いってみよう",
+          "goalJa": "ハルと、どうぶつの なまえを It's a ～. で いおう。おおきさも いってみよう",
           "starterEn": "Let's go to the zoo! Look! A long, long nose! What's this?",
           "targetExpressions": [
             "It's an elephant.",
@@ -8528,7 +8528,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "Do you like ～? に Yes, I do. / No, I don't. で こたえよう",
+          "goalJa": "キコと、Do you like ～? に Yes, I do. / No, I don't. で こたえよう",
           "starterEn": "I have fruit! Do you like apples?",
           "targetExpressions": [
             "Yes, I do.",
@@ -8996,7 +8996,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "たべもの・のみものを ～, please. で たのんで、Thank you. と いおう",
+          "goalJa": "ハルと、たべもの・のみものを ～, please. で たのんで、Thank you. と いおう",
           "starterEn": "Good morning! It's breakfast time. Bread or rice?",
           "targetExpressions": [
             "Bread, please.",
@@ -9465,7 +9465,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ピクニックで たべものを すすめたり、すきか きいたり しよう",
+          "goalJa": "ビリモと、ピクニックで たべものを すすめたり、すきか きいたり しよう",
           "starterEn": "Let's have a picnic! I have sandwiches and apples. Do you like apples?",
           "targetExpressions": [
             "Yes, I do.",
@@ -9913,7 +9913,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "How's the weather? に It's ～. で こたえよう",
+          "goalJa": "ハルと、How's the weather? に It's ～. で こたえよう",
           "starterEn": "Good morning! Look outside. How's the weather today?",
           "targetExpressions": [
             "It's sunny.",
@@ -10382,7 +10382,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "そとが さむい！ Put on your ～. で したくを てつだおう",
+          "goalJa": "リコと、そとが さむい！ Put on your ～. で したくを てつだおう",
           "starterEn": "Brr! It's cold outside. Help me get ready!",
           "targetExpressions": [
             "Put on your coat.",
@@ -10858,7 +10858,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "This is my ～. で かぞくを しょうかい しよう（ほんとうの なまえは いわなくて OK）",
+          "goalJa": "キコと、This is my ～. で かぞくを しょうかい しよう（ほんとうの なまえは いわなくて OK）",
           "starterEn": "Look! This is my family. This is my dad. Show me your family!",
           "targetExpressions": [
             "This is my mom.",
@@ -11327,7 +11327,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "Let's play ～. で あそびに さそったり、OK! で こたえたり しよう",
+          "goalJa": "キコと、Let's play ～. で あそびに さそったり、OK! で こたえたり しよう",
           "starterEn": "Hi! I have a ball. Let's play!",
           "targetExpressions": [
             "OK!",
@@ -11801,7 +11801,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "てんき・かぞく・あそびの ことばを つかって おしゃべりしよう",
+          "goalJa": "ハルと、てんき・かぞく・あそびの ことばを つかって おしゃべりしよう",
           "starterEn": "It's a sunny day! This is my dad. Let's play in the park!",
           "targetExpressions": [
             "Nice to meet you.",
@@ -12269,7 +12269,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "かたちの ことばを いいながら、This is for you. で カードを わたそう",
+          "goalJa": "キコと、かたちの ことばを いいながら、This is for you. で カードを わたそう",
           "starterEn": "Let's make a card! Look, a star! What shape do you like?",
           "targetExpressions": [
             "This is for you.",
@@ -12746,7 +12746,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "できる ことを I can ～. で じまんしよう",
+          "goalJa": "ビリモと、できる ことを I can ～. で じまんしよう",
           "starterEn": "Let's practice for sports day! I can run fast. What can you do?",
           "targetExpressions": [
             "I can jump.",
@@ -13227,7 +13227,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "おいわいの パーティー！ Happy birthday! と いって、プレゼントを わたそう",
+          "goalJa": "キコと、おいわいの パーティー！ Happy birthday! と いって、プレゼントを わたそう",
           "starterEn": "Hi! I'm Kiko. It's my birthday today! Welcome to my party!",
           "targetExpressions": [
             "Happy birthday!",
@@ -13703,7 +13703,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "おやつを ～, please. で たのんで、Thank you. / You're welcome. を つかおう",
+          "goalJa": "キコと、おやつを ～, please. で たのんで、Thank you. / You're welcome. を つかおう",
           "starterEn": "Snack time! I have cookies and candy. Cookies or candy?",
           "targetExpressions": [
             "A cookie, please.",
@@ -14210,7 +14210,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "じこしょうかいに ちょうせん！ なまえ・すきな もの・できる ことを いおう",
+          "goalJa": "ハルと、じこしょうかいに ちょうせん！ なまえ・すきな もの・できる ことを いおう",
           "starterEn": "Hello! I'm Haru. I like blue. I can run fast. Now, your turn!",
           "targetExpressions": [
             "I'm ～.",

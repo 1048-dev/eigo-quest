@@ -140,7 +140,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の オールド・トックに Who are you? と きこう。どの とびらを あけたい？ と きかれたら Each door opens to a different time. を つかって、見たい じだいを こたえよう",
+          "goalJa": "ハルが オールド・トックの やくを するよ。オールド・トックに Who are you? と きこう。どの とびらを あけたい？ と きかれたら Each door opens to a different time. を つかって、見たい じだいを こたえよう",
           "starterEn": "Tick, tock! Let's pretend I'm the keeper of this corridor. Welcome to the Corridor of Time! Each door here opens to a different time. Which time would you like to visit?",
           "targetExpressions": [
             "Each door opens to a different time.",
@@ -660,7 +660,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の たびびとに むかしの たびの ことを きこう。People used to ～. を つかって、むかしの 人が した ことを 1つ いって みよう",
+          "goalJa": "リコが たびびとの やくを するよ。たびびとに むかしの たびの ことを きこう。People used to ～. を つかって、むかしの 人が した ことを 1つ いって みよう",
           "starterEn": "Hello there, young travelers! Let's pretend I'm a traveler from long ago. I'm walking to the next town. It's two days away. Did you know that people used to walk everywhere? What do you think about that?",
           "targetExpressions": [
             "People used to walk to faraway towns.",
@@ -1165,7 +1165,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ハナに いまの くらしを おしえて あげよう。There were no phones, so ～. や It took ～. を つかって、むかしと いまの ちがいを はなそう",
+          "goalJa": "キコが ハナの やくを するよ。ハナに いまの くらしを おしえて あげよう。There were no phones, so ～. や It took ～. を つかって、むかしと いまの ちがいを はなそう",
           "starterEn": "Hello! Let's pretend I'm Hana, a girl from long ago. I'm writing a letter to my grandma. In your time, how do people talk to faraway friends?",
           "targetExpressions": [
             "There were no phones, so people wrote letters.",
@@ -1671,7 +1671,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の オールド・トックに むかしの おもちゃに ついて きこう。Which do you like better? と きかれたら、りゆうを つけて こたえよう",
+          "goalJa": "ビリモが オールド・トックの やくを するよ。オールド・トックに むかしの おもちゃに ついて きこう。Which do you like better? と きかれたら、りゆうを つけて こたえよう",
           "starterEn": "Tick, tock! Let's pretend I'm Old Tock. Welcome to the toy room! Children used to play with toys like these. Which do you like better, old toys or new toys? Why?",
           "targetExpressions": [
             "Children used to play with wooden toys.",
@@ -2199,7 +2199,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の オールド・トックに むかしと いまの ちがいを はっぴょうしよう。People used to ～, but now they ～. を 2つ いって、さいごに Both have good points. で まとめよう",
+          "goalJa": "ハルが オールド・トックの やくを するよ。オールド・トックに むかしと いまの ちがいを はっぴょうしよう。People used to ～, but now they ～. を 2つ いって、さいごに Both have good points. で まとめよう",
           "starterEn": "Tick, tock! Let's pretend I'm Old Tock. I'm ready for your presentation. How was life different in the past? Tell me about then and now.",
           "targetExpressions": [
             "People used to write letters, but now they send messages.",
@@ -2724,7 +2724,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の おしろの ガイドに When was it built? と きこう。ガイドの はなしを きいたら、This castle was built ～. で まとめて いって みよう",
+          "goalJa": "リコが おしろの ガイドの やくを するよ。おしろの ガイドに When was it built? と きこう。ガイドの はなしを きいたら、This castle was built ～. で まとめて いって みよう",
           "starterEn": "Let's pretend I'm the castle guide. Welcome to the Castle on the Hill! This castle has a long history. What would you like to know about it?",
           "targetExpressions": [
             "This castle was built about 400 years ago.",
@@ -3229,7 +3229,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の はつめいの へやの ガイドに Who was it invented by? と きこう。こたえを きいたら ～ was invented by ～. で くりかえして みよう",
+          "goalJa": "キコが はつめいの へやの ガイドの やくを するよ。はつめいの へやの ガイドに Who was it invented by? と きこう。こたえを きいたら ～ was invented by ～. で くりかえして みよう",
           "starterEn": "Let's pretend I'm a guide in the Invention Room. Welcome! Here you can see light bulbs, telephones, and airplanes. Which invention would you like to learn about first?",
           "targetExpressions": [
             "The light bulb was improved by many inventors.",
@@ -3737,7 +3737,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ダイバーに ふねの ことを きこう。When was it found? や What was found inside? を つかって しつもんし、こたえを ～ was found ～. で まとめよう",
+          "goalJa": "ビリモが ダイバーの やくを するよ。ダイバーに ふねの ことを きこう。When was it found? や What was found inside? を つかって しつもんし、こたえを ～ was found ～. で まとめよう",
           "starterEn": "Hi! Let's pretend I'm one of the divers who found the Silver Wave. It was a long and exciting search. What would you like to ask me about the ship?",
           "targetExpressions": [
             "This old ship was found under the sea.",
@@ -4263,7 +4263,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の はくぶつかんの ガイドに Who was it made by? と How old is it? を きこう。きいた ことを This pot was made by ～. で まとめよう",
+          "goalJa": "ハルが はくぶつかんの ガイドの やくを するよ。はくぶつかんの ガイドに Who was it made by? と How old is it? を きこう。きいた ことを This pot was made by ～. で まとめよう",
           "starterEn": "Let's pretend I'm a museum guide. Welcome to the clay pot room! These pots are really old. Which pot would you like to know about? Go ahead and ask me a question.",
           "targetExpressions": [
             "This pot was made by people long ago.",
@@ -4770,7 +4770,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の おきゃくさんを はくぶつかんで あんない しよう。This was used for ～. や This was built / made / found ～. で てんじひんを せつめいし、しつもんにも こたえよう",
+          "goalJa": "リコが おきゃくさんの やくを するよ。おきゃくさんを はくぶつかんで あんない しよう。This was used for ～. や This was built / made / found ～. で てんじひんを せつめいし、しつもんにも こたえよう",
           "starterEn": "Hello! Let's pretend I'm a visitor at the History Museum, and you're the guide. Can you tell me about this old clay pot? What was it used for?",
           "targetExpressions": [
             "This was used for cooking about 5,000 years ago.",
@@ -5284,7 +5284,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の オールド・トックと いっしょに えほんを よもう。Where was she born? と きいたり、She was born in a small village. と こたえたり しよう",
+          "goalJa": "キコが オールド・トックの やくを するよ。オールド・トックと いっしょに えほんを よもう。Where was she born? と きいたり、She was born in a small village. と こたえたり しよう",
           "starterEn": "Tick, tock! Let's pretend I'm Old Tock. Welcome to the Biography Door. This is the story of Stella Moss. Look at the first page. Where was she born?",
           "targetExpressions": [
             "She was born in a small village.",
@@ -5765,7 +5765,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の オールド・トックに ステラの こども じだいの ことを はなそう。When she was ten, ～. を つかって、じぶんが 小さい ときに すきだった ことも いって みよう",
+          "goalJa": "ビリモが オールド・トックの やくを するよ。オールド・トックに ステラの こども じだいの ことを はなそう。When she was ten, ～. を つかって、じぶんが 小さい ときに すきだった ことも いって みよう",
           "starterEn": "Tick, tock! Let's pretend I'm Old Tock. Look at Stella on the roof. What did she love when she was ten? And what did you love when you were little?",
           "targetExpressions": [
             "When she was ten, she loved looking at stars.",
@@ -6246,7 +6246,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の オールド・トックに ステラが どうやって かがくしゃに なったか せつめい しよう。She studied hard and became a scientist. と so を つかって はなそう",
+          "goalJa": "ハルが オールド・トックの やくを するよ。オールド・トックに ステラが どうやって かがくしゃに なったか せつめい しよう。She studied hard and became a scientist. と so を つかって はなそう",
           "starterEn": "Tick, tock! Let's pretend I'm Old Tock. Stella grew up fast, didn't she? How did she become a scientist? Tell me about her books and her hard work.",
           "targetExpressions": [
             "She studied hard and became a scientist.",
@@ -6743,7 +6743,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ステラ・モスに こまった ときの はなしを きこう。What did you do? と きいて、さいごに Many people said no, but you never gave up. と つたえよう",
+          "goalJa": "リコが ステラ・モスの やくを するよ。ステラ・モスに こまった ときの はなしを きこう。What did you do? と きいて、さいごに Many people said no, but you never gave up. と つたえよう",
           "starterEn": "Hello! Let's pretend I'm Stella Moss. My first telescope broke into pieces one windy night. I was so sad. Can you guess what I did next?",
           "targetExpressions": [
             "Many people said no, but she never gave up.",
@@ -7246,7 +7246,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の オールド・トックに ステラの 一生を 5つの 文で しょうかい しよう。was born・became・is famous for を つかって じゅんばんに はなそう",
+          "goalJa": "キコが オールド・トックの やくを するよ。オールド・トックに ステラの 一生を 5つの 文で しょうかい しよう。was born・became・is famous for を つかって じゅんばんに はなそう",
           "starterEn": "Tick, tock! Let's pretend I'm Old Tock. You read the whole picture book. Now, tell me Stella's life in five sentences. Where do you want to start?",
           "targetExpressions": [
             "She was born in a small village. She became a scientist. She is famous for finding a comet.",
@@ -7747,7 +7747,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ニブ先生に ウィロー・ヒルの ねんぴょうを せつめい しよう。First, Then, After that, Finally を つかって じゅんばんに いおう",
+          "goalJa": "ビリモが ニブ先生の やくを するよ。ニブ先生に ウィロー・ヒルの ねんぴょうを せつめい しよう。First, Then, After that, Finally を つかって じゅんばんに いおう",
           "starterEn": "Squeak! Let's pretend I'm Professor Nib. Here is the timeline of Willow Hill. Can you explain it to me in order? Start with the word First.",
           "targetExpressions": [
             "First, the bridge was built in 1900. Then, the station opened in 1920.",
@@ -8250,7 +8250,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の げきじょうの あんないの ひとに おくれた ことを あやまろう。When we arrived, the show had already started. で なにが おきて いたか せつめい しよう",
+          "goalJa": "ハルが げきじょうの あんないの ひとの やくを するよ。げきじょうの あんないの ひとに おくれた ことを あやまろう。When we arrived, the show had already started. で なにが おきて いたか せつめい しよう",
           "starterEn": "Shh! Let's pretend I work at the Time Theater. Oh, you're late! What happened? Was the show still at the beginning when you arrived?",
           "targetExpressions": [
             "When we arrived, the show had already started.",
@@ -8750,7 +8750,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ニブ先生と てつどうの まえと あとを くらべよう。Before the train was built, ～. / After the railway opened, ～. を つかって はなそう",
+          "goalJa": "リコが ニブ先生の やくを するよ。ニブ先生と てつどうの まえと あとを くらべよう。Before the train was built, ～. / After the railway opened, ～. を つかって はなそう",
           "starterEn": "Squeak! Let's pretend I'm Professor Nib. Welcome to the railway room. Long ago, there were no trains between these towns. How was the trip before and after the railway?",
           "targetExpressions": [
             "Before the train was built, the trip took ten days.",
@@ -9255,7 +9255,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ニブ先生と「もし でんきが なかったら？」を そうぞう しよう。If there were no electricity, we would ～. で こまる ことと たのしい ことを 1つずつ いおう",
+          "goalJa": "キコが ニブ先生の やくを するよ。ニブ先生と「もし でんきが なかったら？」を そうぞう しよう。If there were no electricity, we would ～. で こまる ことと たのしい ことを 1つずつ いおう",
           "starterEn": "Squeak! Let's pretend I'm Professor Nib. I just lit a candle. Imagine a world with no electricity. What would be hard? What would be fun?",
           "targetExpressions": [
             "What if there were no electricity?",
@@ -9764,7 +9764,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ニブ先生に まちの ねんぴょうを はっぴょう しよう。Our town had ～ in ～. を つかって 2つ いじょう いおう。ほんとうの なまえや ばしょは いわなくて いいよ（our town で OK）",
+          "goalJa": "ビリモが ニブ先生の やくを するよ。ニブ先生に まちの ねんぴょうを はっぴょう しよう。Our town had ～ in ～. を つかって 2つ いじょう いおう。ほんとうの なまえや ばしょは いわなくて いいよ（our town で OK）",
           "starterEn": "Squeak! Let's pretend I'm Professor Nib. I love timelines. Can you tell me about the history of our town? What happened first? You can say our town.",
           "targetExpressions": [
             "Our town had a big festival in 1950.",
@@ -10272,7 +10272,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の オールド・トックと 偉人の へやを 見て まわろう。Who is this? や What did they do? と きいて、Some people changed the world with ideas. を つかおう",
+          "goalJa": "ハルが オールド・トックの やくを するよ。オールド・トックと 偉人の へやを 見て まわろう。Who is this? や What did they do? と きいて、Some people changed the world with ideas. を つかおう",
           "starterEn": "Tick, tock! Let's pretend I'm Old Tock. Welcome to the Hall of Great People. Which painting do you want to know about? What do you think this person did?",
           "targetExpressions": [
             "Some people changed the world with ideas.",
@@ -10776,7 +10776,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の オールド・トックに、そんけいする ひとを I respect ～ because ～. で つたえよう。Why? と きかれたら りゆうを もう 1つ いおう",
+          "goalJa": "リコが オールド・トックの やくを するよ。オールド・トックに、そんけいする ひとを I respect ～ because ～. で つたえよう。Why? と きかれたら りゆうを もう 1つ いおう",
           "starterEn": "Tick, tock! Let's pretend I'm Old Tock. There are many great people in this hall. Who do you respect? Please tell me why.",
           "targetExpressions": [
             "I respect her because she helped many children.",
@@ -11277,7 +11277,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の オールド・トックに、みぢかな ヒーローを My ～ is my hero. で しょうかいしよう。ほんとうの なまえや ばしょは いわなくて いいよ（my grandpa・my grandma・my friend で OK）",
+          "goalJa": "キコが オールド・トックの やくを するよ。オールド・トックに、みぢかな ヒーローを My ～ is my hero. で しょうかいしよう。ほんとうの なまえや ばしょは いわなくて いいよ（my grandpa・my grandma・my friend で OK）",
           "starterEn": "Tick, tock! Let's pretend I'm Old Tock. Look at this empty frame. Think of an everyday hero, like a grandpa, a grandma, or a neighbor. Who is your hero? What does that person do?",
           "targetExpressions": [
             "My grandpa is my hero. He worked hard for our family.",
@@ -11780,7 +11780,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ステラ・モスに インタビューしよう。When did you ～? / Why did you ～? / What was the hardest part? で しつもんし、さいごに Thank you for your time. と いおう",
+          "goalJa": "ビリモが ステラ・モスの やくを するよ。ステラ・モスに インタビューしよう。When did you ～? / Why did you ～? / What was the hardest part? で しつもんし、さいごに Thank you for your time. と いおう",
           "starterEn": "Hello! Let's pretend I'm Stella Moss. I study the stars. You can ask me anything about my life. What's your first question?",
           "targetExpressions": [
             "When did you see your first comet? Why did you love the stars?",
@@ -12297,7 +12297,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ニブ先生の まえで ヒーローの はっぴょうを しよう。I'd like to talk about ～. で はじめ、First, ～. Second, ～. で りゆうを 2つ いおう。ほんとうの なまえや ばしょは いわなくて いいよ",
+          "goalJa": "ハルが ニブ先生の まえで ヒーローの やくを するよ。ニブ先生の まえで ヒーローの はっぴょうを しよう。I'd like to talk about ～. で はじめ、First, ～. Second, ～. で りゆうを 2つ いおう。ほんとうの なまえや ばしょは いわなくて いいよ",
           "starterEn": "Squeak! Let's pretend I'm Professor Nib. I love hero presentations. Who would you like to talk about? Please start your presentation now.",
           "targetExpressions": [
             "I'd like to talk about my hero.",
@@ -12812,7 +12812,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ニブ先生と ステラ・モスの でんきに ついて はなそう。What was her biggest challenge? や What is the main idea? に じぶんの ことばで こたえよう",
+          "goalJa": "リコが ニブ先生の やくを するよ。ニブ先生と ステラ・モスの でんきに ついて はなそう。What was her biggest challenge? や What is the main idea? に じぶんの ことばで こたえよう",
           "starterEn": "Squeak! Let's pretend I'm Professor Nib. You read Stella Moss's biography. Great job! What was her biggest challenge? And what do you think the main idea is?",
           "targetExpressions": [
             "Read the biography. What was her biggest challenge?",
@@ -13324,7 +13324,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の オールド・トックと れきし クイズを しよう。こたえる だけで なく、When was ～? や Who invented ～? で じぶんでも クイズを だそう",
+          "goalJa": "キコが オールド・トックの やくを するよ。オールド・トックと れきし クイズを しよう。こたえる だけで なく、When was ～? や Who invented ～? で じぶんでも クイズを だそう",
           "starterEn": "Tick, tock! Let's pretend I'm Old Tock. Welcome to the History Quiz Show! Here's your first question. When was the first airplane flight? After that, you can ask me a quiz question, too.",
           "targetExpressions": [
             "When was the first airplane flight?",
@@ -13840,7 +13840,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ニブ先生と いっしょに ヒーロー レポートを つくろう。My hero is ～. I respect ～ because ～. For example, ～. の じゅんに いおう。ほんとうの なまえや ばしょは いわなくて いいよ",
+          "goalJa": "ビリモが ニブ先生の やくを するよ。ニブ先生と いっしょに ヒーロー レポートを つくろう。My hero is ～. I respect ～ because ～. For example, ～. の じゅんに いおう。ほんとうの なまえや ばしょは いわなくて いいよ",
           "starterEn": "Squeak! Let's pretend I'm Professor Nib. We can write a hero report together. Who is your hero? You can say my grandma, my grandpa, or a famous person.",
           "targetExpressions": [
             "My hero is my grandma. She was born in 1950. I respect her because she is always kind.",
@@ -14354,7 +14354,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の オールド・トックと さよなら さんぽ。used to ～ / was built ～ / had already ～ を つかって、ときの回廊の おもいでを はなそう",
+          "goalJa": "ハルが オールド・トックの やくを するよ。オールド・トックと さよなら さんぽ。used to ～ / was built ～ / had already ～ を つかって、ときの回廊の おもいでを はなそう",
           "starterEn": "Tick, tock! Let's pretend I'm Old Tock. This is our goodbye walk. Which door do you remember best? What did people use to do there?",
           "targetExpressions": [
             "People used to live in this castle. It was built long ago.",
@@ -14872,7 +14872,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の オールド・トックに フェスティバルの かんそうを きかれたら History is the story of people like us. を つかって こたえよう。ときの回廊で いちばん すきだった ことも used to や was built で いおう",
+          "goalJa": "リコが オールド・トックの やくを するよ。オールド・トックに フェスティバルの かんそうを きかれたら History is the story of people like us. を つかって こたえよう。ときの回廊で いちばん すきだった ことも used to や was built で いおう",
           "starterEn": "Tick, tock! Let's pretend I'm Old Tock. Welcome to the History Festival! What was your favorite door in the Corridor of Time? What did you learn there?",
           "targetExpressions": [
             "History is the story of people like us.",

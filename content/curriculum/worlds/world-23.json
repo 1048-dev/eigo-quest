@@ -135,7 +135,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と けんきゅうじょの ばしょを はなそう。AI が「ここで なにを する？」と きくから、Scientists study ～ here. の ように こたえて、さいごに AI にも しつもんを かえそう",
+          "goalJa": "ハルと けんきゅうじょの ばしょを はなそう。ハルが「ここで なにを する？」と きくから、Scientists study ～ here. の ように こたえて、さいごに ハルにも しつもんを かえそう",
           "starterEn": "Welcome to the Green Laboratory! I'm a scientist. What do you think scientists study here?",
           "targetExpressions": [
             "Scientists study plants here.",
@@ -639,7 +639,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と あんぜんの きまりを いいあおう。AI が「こんな とき どうする？」と きくから、Wear ～. / Don't ～. / We need to ～. で こたえよう",
+          "goalJa": "リコと あんぜんの きまりを いいあおう。リコが「こんな とき どうする？」と きくから、Wear ～. / Don't ～. / We need to ～. で こたえよう",
           "starterEn": "Let's play Safety Check! I'm going to do an experiment with a hot plate. What do I need to do first?",
           "targetExpressions": [
             "Wear your goggles. Don't touch the hot plate.",
@@ -1140,7 +1140,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI に けんびきょうで みえた ものを つたえよう。AI が「なにが みえる？」と きくから、I can see ～. / It looks like ～. で 2つ いじょう せつめいしよう",
+          "goalJa": "キコに けんびきょうで みえた ものを つたえよう。キコが「なにが みえる？」と きくから、I can see ～. / It looks like ～. で 2つ いじょう せつめいしよう",
           "starterEn": "Let's pretend we have a microscope. I'm looking at a drop of pond water. Now it's your turn. What can you see?",
           "targetExpressions": [
             "I can see tiny circles!",
@@ -1651,7 +1651,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と「はかる」ゲームを しよう。AI が「どのくらい？」と きくから、It's ～ centimeters long. / The water is ～ degrees. で すうじを つかって こたえよう",
+          "goalJa": "ビリモと「はかる」ゲームを しよう。ビリモが「どのくらい？」と きくから、It's ～ centimeters long. / The water is ～ degrees. で すうじを つかって こたえよう",
           "starterEn": "I have a cup of water and a thermometer. Let's guess together. How warm is the water? What do you think?",
           "targetExpressions": [
             "The water is 20 degrees.",
@@ -2160,7 +2160,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI に「けんきゅうノート」を よみあげよう。AI が「きょう なにを かんさつした？」と きくから、Today, I observed ～. I used ～. It was ～. の 3 文で こたえよう",
+          "goalJa": "ハルに「けんきゅうノート」を よみあげよう。ハルが「きょう なにを かんさつした？」と きくから、Today, I observed ～. I used ～. It was ～. の 3 文で こたえよう",
           "starterEn": "Hello, young scientist! Let's write a lab notebook together. What did you observe today?",
           "targetExpressions": [
             "Today, I observed a leaf.",
@@ -2663,7 +2663,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と「うく？しずむ？」の よそうゲームを しよう。AI が もの（たまご・ボール・コイン など）を いうから、I predict it will ～. / I think it will ～. と りゆうも つけて こたえよう",
+          "goalJa": "リコと「うく？しずむ？」の よそうゲームを しよう。リコが もの（たまご・ボール・コイン など）を いうから、I predict it will ～. / I think it will ～. と りゆうも つけて こたえよう",
           "starterEn": "Let's play Float or Sink! I'm holding a rubber duck over the water. What do you predict?",
           "targetExpressions": [
             "I predict the apple will float.",
@@ -3167,7 +3167,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI に かんさつした ことを ほうこくしよう。AI が「なにを みた？」と きくから、I observed ～. / First, ～. Then, ～. で すぎた かたちを つかって 2〜3 文で こたえよう",
+          "goalJa": "キコに かんさつした ことを ほうこくしよう。キコが「なにを みた？」と きくから、I observed ～. / First, ～. Then, ～. で すぎた かたちを つかって 2〜3 文で こたえよう",
           "starterEn": "I heard you did the dancing raisin experiment. That sounds fun! What did you observe?",
           "targetExpressions": [
             "I observed small bubbles.",
@@ -3668,7 +3668,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI に じっけんの けっかを ほうこくしよう。AI が「どう なった？」と きくから、At first, ～. After ～, ～. The result was ～. の じゅんで こたえよう",
+          "goalJa": "ビリモに じっけんの けっかを ほうこくしよう。ビリモが「どう なった？」と きくから、At first, ～. After ～, ～. The result was ～. の じゅんで こたえよう",
           "starterEn": "I want to hear about your egg experiment! What happened at first? And what was the result?",
           "targetExpressions": [
             "The result was surprising. The egg floated!",
@@ -4171,7 +4171,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と「どうして？」の なぞときを しよう。AI が ふしぎな けっかを いうから、It happened because ～. で りゆうを こたえて、さいごに AI にも Why did it happen? と きこう",
+          "goalJa": "ハルと「どうして？」の なぞときを しよう。ハルが ふしぎな けっかを いうから、It happened because ～. で りゆうを こたえて、さいごに ハルにも Why did it happen? と きこう",
           "starterEn": "Here's a mystery. I put ice in my juice, and the ice floated at the top. Why did it happen? What do you think?",
           "targetExpressions": [
             "It happened because salt water is heavier.",
@@ -4677,7 +4677,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI に じっけんの はっぴょうを しよう。We predicted ～. The result was ～. It happened because ～. の 3 文で はなして、AI の しつもんにも こたえよう",
+          "goalJa": "リコに じっけんの はっぴょうを しよう。We predicted ～. The result was ～. It happened because ～. の 3 文で はなして、リコの しつもんにも こたえよう",
           "starterEn": "Welcome to the report corner! Please tell me about your experiment. What did you predict?",
           "targetExpressions": [
             "We predicted the egg would sink. The result was different.",
@@ -5189,7 +5189,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と「もし〜すると？」クイズを しよう。AI が「こおりを あたためると？」の ように きくから、If you ～, it ～. の かたちで こたえよう。さいごに じぶんでも 1もん だそう",
+          "goalJa": "キコと「もし〜すると？」クイズを しよう。キコが「こおりを あたためると？」の ように きくから、If you ～, it ～. の かたちで こたえよう。さいごに じぶんでも 1もん だそう",
           "starterEn": "Let's talk about water! Dr. Moss has ice cubes and a hot plate. What happens if you heat ice?",
           "targetExpressions": [
             "If you heat ice, it melts.",
@@ -5700,7 +5700,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と「〜すると いつも こう なる」を はなそう。AI が しぜんの ことを きくから、When ～, it ～. で こたえて、あんぜんの ちゅういも 1つ いおう",
+          "goalJa": "ビリモと「〜すると いつも こう なる」を はなそう。ビリモが しぜんの ことを きくから、When ～, it ～. で こたえて、あんぜんの ちゅういも 1つ いおう",
           "starterEn": "I'm making ice pops for summer! When water freezes, what happens to it? Do you know?",
           "targetExpressions": [
             "When water freezes, it gets bigger.",
@@ -6216,7 +6216,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と いろの まぜかたクイズを しよう。What happens if we mix ～ and ～? と きいたり、If you mix ～ and ～, you get ～. で こたえたり しよう",
+          "goalJa": "ハルと いろの まぜかたクイズを しよう。What happens if we mix ～ and ～? と きいたり、If you mix ～ and ～, you get ～. で こたえたり しよう",
           "starterEn": "I have red, blue and yellow paint. Let's be color scientists! Ask me a question with What happens if?",
           "targetExpressions": [
             "What happens if we mix blue and yellow?",
@@ -6727,7 +6727,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と じしゃくクイズを しよう。AI が「〜に くっつく？」と きくから、Yes, it does. / No, it doesn't. と こたえて、Magnets stick to ～, but not to ～. で りゆうも いおう",
+          "goalJa": "リコと じしゃくクイズを しよう。リコが「〜に くっつく？」と きくから、Yes, it does. / No, it doesn't. と こたえて、Magnets stick to ～, but not to ～. で りゆうも いおう",
           "starterEn": "I have a magnet and a box of things. Let's guess together. Does a magnet stick to a spoon? What do you think?",
           "targetExpressions": [
             "Magnets stick to iron, but not to paper.",
@@ -7244,7 +7244,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と「もし〜なら」クイズを だしあおう。AI に What happens if ～? と もんだいを だして、AI の もんだいには If you ～, it ～. で こたえよう",
+          "goalJa": "キコと「もし〜なら」クイズを だしあおう。キコに What happens if ～? と もんだいを だして、キコの もんだいには If you ～, it ～. で こたえよう",
           "starterEn": "Welcome to the If-Then Quiz Show! I'll ask first. What happens if you put ice cream in the sun?",
           "targetExpressions": [
             "If you drop a ball, it falls.",
@@ -7756,7 +7756,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と「なにで できて いる？」クイズを しよう。AI が みの まわりの ものを いうから、It's made of ～. で こたえて、Is it made of ～? と しつもんも しよう",
+          "goalJa": "ビリモと「なにで できて いる？」クイズを しよう。ビリモが みの まわりの ものを いうから、It's made of ～. で こたえて、Is it made of ～? と しつもんも しよう",
           "starterEn": "Let's look around my room. Here's my desk. What do you think it's made of?",
           "targetExpressions": [
             "This chair is made of wood.",
@@ -8262,7 +8262,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と「なにから できて いる？」を はなそう。AI が ものを いうから、～ is made from ～. と こたえて、リサイクルできる ものも 1つ いおう",
+          "goalJa": "ハルと「なにから できて いる？」を はなそう。ハルが ものを いうから、～ is made from ～. と こたえて、リサイクルできる ものも 1つ いおう",
           "starterEn": "Do you know where things come from? Let's start with cheese. What is cheese made from?",
           "targetExpressions": [
             "Paper is made from trees.",
@@ -8766,7 +8766,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と「どこで そだてられて いる？」を はなそう。AI が たべものを いうから、～ is grown in ～. / ～ are grown in ～. で こたえよう。わからない ときは I'm not sure. Where is it grown? と きこう",
+          "goalJa": "リコと「どこで そだてられて いる？」を はなそう。リコが たべものを いうから、～ is grown in ～. / ～ are grown in ～. で こたえよう。わからない ときは I'm not sure. Where is it grown? と きこう",
           "starterEn": "I love fruit! Let's talk about where food is grown. Do you know where apples are grown in Japan?",
           "targetExpressions": [
             "Rice is grown in many parts of Japan.",
@@ -9272,7 +9272,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と「どこで つくられて いる？」クイズを しよう。Where is ～ made? / Where are ～ grown? と きいたり、～ is made in ～. で こたえたり しよう",
+          "goalJa": "キコと「どこで つくられて いる？」クイズを しよう。Where is ～ made? / Where are ～ grown? と きいたり、～ is made in ～. で こたえたり しよう",
           "starterEn": "I'm eating a banana right now. Let's play the Where Game! Ask me where something is made or grown.",
           "targetExpressions": [
             "Where is chocolate made?",
@@ -9783,7 +9783,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と なぞの はこ クイズを しよう。AI が はこの なかの ものを かんがえるから、What is it made of? / Is it made of ～? と しつもんして あてよう。こうたいで じぶんも ヒントを だそう",
+          "goalJa": "ビリモと なぞの はこ クイズを しよう。ビリモが はこの なかの ものを かんがえるから、What is it made of? / Is it made of ～? と しつもんして あてよう。こうたいで じぶんも ヒントを だそう",
           "starterEn": "I have a mystery box. There's something inside. You can ask me questions. What do you want to ask?",
           "targetExpressions": [
             "It's made of glass and metal.",
@@ -10289,7 +10289,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と たねを そだてる はなしを しよう。AI が「たねに なにが ひつよう？」と きくから、Seeds need ～. / We need to ～. で こたえて、じっけんの けっかも はなそう",
+          "goalJa": "ハルと たねを そだてる はなしを しよう。ハルが「たねに なにが ひつよう？」と きくから、Seeds need ～. / We need to ～. で こたえて、じっけんの けっかも はなそう",
           "starterEn": "I want to grow sunflowers this spring. I have some seeds and a pot. What do seeds need?",
           "targetExpressions": [
             "Seeds need water and warm air.",
@@ -10790,7 +10790,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI に しょくぶつの そだちかたを せつめいしよう。First, ～. Then, ～. Next, ～. Finally, ～. の じゅんで、AI に わかりやすく はなそう",
+          "goalJa": "リコに しょくぶつの そだちかたを せつめいしよう。First, ～. Then, ～. Next, ～. Finally, ～. の じゅんで、リコに わかりやすく はなそう",
           "starterEn": "I planted a bean seed, but I don't know what will happen. Can you explain how a bean plant grows?",
           "targetExpressions": [
             "First, a root grows. Then, a stem grows.",
@@ -11291,7 +11291,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI に チョウの いっしょうを せつめいしよう。A caterpillar becomes a butterfly. と、First, ～. Then, ～. Next, ～. で じゅんばんに はなそう",
+          "goalJa": "キコに チョウの いっしょうを せつめいしよう。A caterpillar becomes a butterfly. と、First, ～. Then, ～. Next, ～. で じゅんばんに はなそう",
           "starterEn": "I found a caterpillar in my garden! What will happen to it? Can you tell me the steps?",
           "targetExpressions": [
             "A caterpillar becomes a butterfly.",
@@ -11796,7 +11796,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と ひなたと ひかげの じっけんの はなしを しよう。Plants need ～ to grow. と、くらべた けっか（The plant in the shade was ～.）を AI に つたえよう",
+          "goalJa": "ビリモと ひなたと ひかげの じっけんの はなしを しよう。Plants need ～ to grow. と、くらべた けっか（The plant in the shade was ～.）を ビリモに つたえよう",
           "starterEn": "My plant looks pale and thin. I keep it in a dark corner of my room. What do you think it needs?",
           "targetExpressions": [
             "Plants need sunlight to grow.",
@@ -12301,7 +12301,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI に せいちょう にっきを はっぴょうしよう。On day ～, the stem was ～ centimeters tall. / It had ～ leaves. の ように すうじを つかって 3 文 いじょう はなそう",
+          "goalJa": "ハルに せいちょう にっきを はっぴょうしよう。On day ～, the stem was ～ centimeters tall. / It had ～ leaves. の ように すうじを つかって 3 文 いじょう はなそう",
           "starterEn": "I'd love to hear about your plant! What happened on day one? And how tall was it at the end?",
           "targetExpressions": [
             "On day five, the stem was three centimeters tall.",
@@ -12831,7 +12831,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と かがくフェアの けいかくを たてよう。Our question is \"～?\" と しつもんを いって、We will need ～. / We will change ～. / We will keep ～ the same. で けいかくを せつめいしよう",
+          "goalJa": "リコと かがくフェアの けいかくを たてよう。Our question is \"～?\" と しつもんを いって、We will need ～. / We will change ～. / We will keep ～ the same. で けいかくを せつめいしよう",
           "starterEn": "I'm a judge at the science fair. Tell me about your plan! What's your question?",
           "targetExpressions": [
             "Our question is \"Do plants like music?\"",
@@ -13339,7 +13339,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI に じっけんで した ことを はなそう。We played ～. / We gave ～. / We measured ～. の ように すぎた かたちで 3 文 いじょう、じゅんばんに せつめいしよう",
+          "goalJa": "キコに じっけんで した ことを はなそう。We played ～. / We gave ～. / We measured ～. の ように すぎた かたちで 3 文 いじょう、じゅんばんに せつめいしよう",
           "starterEn": "I heard you did an experiment with plants and music. That's so interesting! What did you do?",
           "targetExpressions": [
             "We played music for one plant every day.",
@@ -13868,7 +13868,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI に じっけん レポートを はっぴょうしよう。The purpose ～ was to ～. / We predicted ～. / The result was ～. / We can't be sure yet. の じゅんで、さいごに つぎに ためしたい ことも いおう",
+          "goalJa": "ハルに じっけん レポートを はっぴょうしよう。The purpose ～ was to ～. / We predicted ～. / The result was ～. / We can't be sure yet. の じゅんで、さいごに つぎに ためしたい ことも いおう",
           "starterEn": "I'm reading lab reports today. Please tell me about yours. What was the purpose of your experiment?",
           "targetExpressions": [
             "Our report has four parts: purpose, prediction, result and conclusion.",
@@ -14382,7 +14382,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI と ワールド23 の ふりかえりを しよう。I predict ～. / It's made of ～. / If ～, ～. / Plants need ～. の なかから 3つ えらんで、AI に じっけんの おもいでを はなそう",
+          "goalJa": "ハルと ワールド23 の ふりかえりを しよう。I predict ～. / It's made of ～. / If ～, ～. / Plants need ～. の なかから 3つ えらんで、ハルに じっけんの おもいでを はなそう",
           "starterEn": "You did so many experiments in the Green Laboratory! Which experiment was your favorite? Why?",
           "targetExpressions": [
             "We learned a lot in the Green Laboratory.",
@@ -14902,7 +14902,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI に かがくフェアの はっぴょうを しよう。Our question was \"～?\" / We predicted ～. / The result was ～. / We found out ～. の じゅんで はなして、AI の しつもんにも こたえよう",
+          "goalJa": "リコに かがくフェアの はっぴょうを しよう。Our question was \"～?\" / We predicted ～. / The result was ～. / We found out ～. の じゅんで はなして、リコの しつもんにも こたえよう",
           "starterEn": "Welcome to the science fair! I'm a visitor. Your poster looks great. What did you find out?",
           "targetExpressions": [
             "We found out something amazing!",

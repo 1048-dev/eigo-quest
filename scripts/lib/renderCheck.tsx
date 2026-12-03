@@ -24,7 +24,7 @@ import type { AssessmentDef, LearningItemDef, LessonConversation, LessonDef } fr
 import { offlineLesson, offlineLessonComplete } from "../../src/lib/offline";
 import { offlineTestSubmit } from "../../src/lib/offline/tests";
 import { buildTeacherTimeline, KIND_LABEL_JA, pausePrompt } from "../../src/lib/teacher/timeline";
-import { buildRecapScript } from "../../src/lib/recap/script";
+import { buildRecapScript, speakerLabelJa } from "../../src/lib/recap/script";
 import { CHARACTER_NAME, buildSuggestions, concreteTarget, scriptedReply, starterLine, type ConversationCharacter, type ConversationTurn } from "../../src/lib/conversation/engine";
 import { scorePronunciation } from "../../src/lib/speech/pronunciation";
 import { LessonCompleteResponseSchema, RecapWatchedResponseSchema, type TestSubmitResponse } from "../../src/lib/api/contracts";
@@ -346,7 +346,9 @@ function recapCases(L: string, lesson: LessonDef): RenderCase[] {
   const head = [`Lesson ${lesson.lessonNo}`, script.title, script.titleJa, ...script.chapters.map((c) => c.labelJa)];
   const out: RenderCase[] = [];
   script.segments.forEach((s, i) => {
-    const exp = [...(i === 0 ? head : []), s.sayJa, s.en, s.en && s.ja && s.ja !== s.sayJa ? s.ja : null, s.speaker, ...(s.letters ?? []).map((l) => focusLabel(l).main)];
+    // run19 P6: ふきだしの なまえは いつも 話して いる 人（かな: リコ・エマせんせい）。はじめの 画面には きょうの ことば
+    const exp = [...(i === 0 ? head : []), s.sayJa, s.en, s.en && s.ja && s.ja !== s.sayJa ? s.ja : null, speakerLabelJa(s.speaker, s.host),
+      ...(s.preview ?? []).map((p) => p.en), ...(s.letters ?? []).map((l) => focusLabel(l).main)];
     out.push({ where: `${L} まとめ ${s.id}`, el: <RecapPlayer script={script} initial={{ index: i, playing: true }} />, expect: [...exp, "とめる"] });
     if (s.repeat) out.push({ where: `${L} まとめ ${s.id} いってみよう`, el: <RecapPlayer script={script} initial={{ index: i, phase: "repeat", playing: true }} />, expect: ["🎤 いってみよう！"] });
   });

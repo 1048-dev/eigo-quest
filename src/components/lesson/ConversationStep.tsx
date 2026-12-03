@@ -15,6 +15,7 @@ import {
   CHARACTER_NAME, GENERIC_CONVERSATION, buildSuggestions, normalizeWords, scriptedReply, starterLine, targetStem, usedTargets,
   type ConversationCharacter, type ConversationTurn,
 } from "@/lib/conversation/engine";
+import { NAME_SLOT } from "@/lib/conversation/roleplay";
 import { speak, stopSpeech } from "@/lib/speech/tts";
 import { isSpeechRecognitionSupported, listenForTarget } from "@/lib/speech/recognition";
 import { matchSpeech } from "@/lib/speech/speechMatch";
@@ -107,10 +108,10 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
   };
 
   const start = () => {
-    const first = starterLine(conv, character);
+    const first = starterLine(conv, character, lessonNo);
     setStarted(true);
     setBubbles([{ role: "ai", text: first }]);
-    setSuggestions(buildSuggestions(conv, []));
+    setSuggestions(buildSuggestions(conv, [], 3, character, lessonNo));
     void say(first);
   };
 
@@ -127,7 +128,7 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
     const r = await apiPost(endpoint.url, ConversationResponseSchema, { ...endpoint.body, history, childText: said });
     const reply: ConversationResponse = r.ok
       ? r.data
-      : { success: true, ...scriptedReply({ conversation: conv, history, childText: said, maxTurns }) };
+      : { success: true, ...scriptedReply({ conversation: conv, history, childText: said, maxTurns, character, lessonNo }) };
     setBubbles((b) => [...b, { role: "ai", text: reply.replyEn, ja: reply.replyJa }]);
     setSuggestions(reply.suggestions);
     if (reply.usedTarget) setStars((s) => s + 1);
@@ -150,11 +151,13 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
     setHeardNothing(false);
     setInterim("");
     const opts = suggestions;
-    const l = listenForTarget(opts[0] ?? "", (_t, ts) => {
+    const l = listenForTarget((opts[0] ?? "").replace(NAME_SLOT, ""), (_t, ts) => {
       let best = { ok: false, score: 0, heard: ts[0] ?? "" };
       for (const sug of opts) {
-        const m = matchSpeech(sug, ts);
-        if (m.ok && (!best.ok || m.score > best.score)) best = { ok: true, score: m.score, heard: sug };
+        // 「I'm 〇〇.」は 〇〇 を のぞいて くらべ、こどもが いった とおり（じぶんの なまえ入り）で おくる
+        const slot = sug.includes(NAME_SLOT);
+        const m = matchSpeech(slot ? sug.replace(NAME_SLOT, "").replace(/\s+([.!?,])/g, "$1") : sug, ts);
+        if (m.ok && (!best.ok || m.score > best.score)) best = { ok: true, score: m.score, heard: slot ? (ts[0] ?? sug) : sug };
       }
       return best;
     }, { timeoutMs: 8000, onInterim: setInterim });
@@ -259,6 +262,9 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
           {suggestions.length > 0 && (
             <div>
               <p className="text-xs font-bold text-[var(--ink-2)]">こんなふうに いえるよ（タップ）</p>
+              {suggestions.some((s) => s.includes(NAME_SLOT)) && (
+                <p className="text-xs text-[var(--ink-2)]">{NAME_SLOT} は きみの なまえ（ニックネームで いいよ）。{micOk ? "🎤 で なまえを いれて いってね。" : "タップしても いいよ。"}</p>
+              )}
               <div className="mt-1 flex flex-wrap gap-2">
                 {suggestions.map((s) => (
                   <button key={s} className="btn bg-[var(--surface)] px-3 py-1 text-base" onClick={() => void send(s)} disabled={busy}>{s}</button>

@@ -12,7 +12,7 @@ export const POST = withApi("conversation", async (req) => {
   const parsed = ConversationRequestSchema.safeParse(await readJsonBody(req));
   const input = parsed.success ? parsed.data : ConversationRequestSchema.parse({});
   const conversation = getLesson(input.lessonNo)?.conversation ?? GENERIC_CONVERSATION;
-  const args = { conversation, character: input.character, history: input.history, childText: input.childText, maxTurns: MAX_CONVERSATION_TURNS };
+  const args = { conversation, character: input.character, lessonNo: input.lessonNo, history: input.history, childText: input.childText, maxTurns: MAX_CONVERSATION_TURNS };
   const r = await converse(args).catch(() => scriptedReply(args));
   return jsonOk({ success: true, ...r } satisfies ConversationResponse);
 });

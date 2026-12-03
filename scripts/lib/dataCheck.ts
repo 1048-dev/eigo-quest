@@ -22,10 +22,11 @@ import { offlineTestSubmit } from "../../src/lib/offline/tests";
 import { buildTeacherTimeline } from "../../src/lib/teacher/timeline";
 import { TEACHER_MIN_MS, TEACHER_TIMELINE_MAX_MS, lessonSlideVocabulary } from "../../src/lib/teacher/timing";
 import { unspokenItems } from "../../src/lib/teacher/listenFirst";
-import { RECAP_TIMING, buildRecapScript } from "../../src/lib/recap/script";
+import { RECAP_TIMING, buildRecapScript, introducedCharacter, recapSpeakerIssues } from "../../src/lib/recap/script";
+import { simulateConversation } from "../../src/lib/conversation/simulate";
 import {
   CONVERSATION_CHARACTERS, GENERIC_CONVERSATION, MAX_CONVERSATION_TURNS, concreteTarget, pickConversationPartner, scriptedReply, starterLine, usedTargets,
-  type ConversationTurn,
+  type ConversationCharacter, type ConversationTurn,
 } from "../../src/lib/conversation/engine";
 import { worksheetKey } from "../../src/lib/report/storage";
 import { LIBRARY_INDEX, STORY_STAGES, loadChants, loadStory, loadStoryStage, loadTalkThemes } from "../../src/lib/library/catalog";
@@ -356,6 +357,12 @@ export function recapProblems(lesson: LessonDef): { problems: string[]; ms: numb
     for (const x of [seg.sayJa, seg.en ?? "", seg.ja ?? ""]) if (TEMPLATE_BUG.test(x)) out.push(`${where} ${seg.id}: 「${x}」`);
   }
   if (t !== s.totalMs) out.push(`${where}: 合計が あわない`);
+  // run19 P6: ふきだしの 話し手と セリフ（ハルの ふきだしで「わたしは リコです」）・さいしょの 画面が アイコンだけ
+  out.push(...recapSpeakerIssues(s).map((p) => `${where}: ${p}`));
+  for (const l of lesson.conversation?.lines ?? []) {
+    const who = introducedCharacter(l.en, l.ja);
+    if (who && !l.speaker.includes(who)) out.push(`${where}: かいわの ${l.speaker} が「${l.en}」`);
+  }
   const sections = s.chapters.map((c) => c.section);
   for (const need of ["intro", "words", "outro"] as const) if (!sections.includes(need)) out.push(`${where}: 「${need}」の 章が ない`);
   return { problems: out, ms: s.totalMs };
@@ -365,11 +372,17 @@ export function recapProblems(lesson: LessonDef): { problems: string[]; ms: numb
  * かいわの 台本エンジン（AI が つかえない ときの 返事）: 目標の 表現を 言う・なにも 言えない・ちがう ことを 言う の 3とおりで
  * さいごまで 話して、返事が かならず ある・～ が のこらない・おわる ことを みる。
  */
-export function conversationProblems(conv: LessonConversation, where: string, lessonNo: number): { problems: string[]; replies: number } {
+export function conversationProblems(conv: LessonConversation, where: string, lessonNo: number, opts: { roleplay?: boolean; character?: ConversationCharacter } = {}): { problems: string[]; replies: number } {
   const out: string[] = [];
   let replies = 0;
-  const char = pickConversationPartner(lessonNo, conv);
-  const starter = starterLine(conv, char);
+  const char = opts.character ?? pickConversationPartner(lessonNo, conv);
+  const starter = starterLine(conv, char, lessonNo);
+  // run19 P2: ロールプレイの シミュレーション（相手が ほかの なまえを 名のらない・子どもに 相手の なまえを 名のらせない・
+  // 2人の セリフを つないだ 候補が ない・とちゅうで「See you in World 2!」と いわない・ほめことばが あう・目標に 相手の なまえ／AI と 書かない）
+  if (opts.roleplay !== false) {
+    const sim = simulateConversation(lessonNo, conv, char);
+    out.push(...sim.map((i) => `${where}: [${i.kind}] ${i.detail}`));
+  }
   if (!starter.trim() || JA.test(starter)) out.push(`${where}: さいしょの ひとこと「${starter}」`);
   if (!conv.aiTask.goalJa.trim()) out.push(`${where}: goalJa が からっぽ`);
   if (conv.aiTask.targetExpressions.length === 0) out.push(`${where}: 目標の 表現が ない`);
@@ -391,7 +404,7 @@ export function conversationProblems(conv: LessonConversation, where: string, le
     let done = false;
     for (let k = 0; k < MAX_CONVERSATION_TURNS + 1 && !done; k++) {
       const childText = say(k);
-      const r = scriptedReply({ conversation: conv, history, childText });
+      const r = scriptedReply({ conversation: conv, history, childText, character: char, lessonNo });
       replies++;
       const at = `${where} ${label} ${k + 1}回目`;
       if (!r.replyEn.trim() || !r.replyJa.trim()) out.push(`${at}: 返事が からっぽ`);
@@ -730,12 +743,12 @@ export async function runDataChecks(opts: DataCheckOptions = {}): Promise<Sectio
       s.problems.push(...r.problems);
       replies += r.replies;
     }
-    const g = conversationProblems(GENERIC_CONVERSATION, "GENERIC かいわ", 1);
+    const g = conversationProblems(GENERIC_CONVERSATION, "GENERIC かいわ", 1, { roleplay: false });
     s.problems.push(...g.problems);
     replies += g.replies;
     const talks = await loadTalkThemes();
     for (const t of talks) {
-      const r = conversationProblems(themeConversation(t), `${t.id} フリートーク`, 1);
+      const r = conversationProblems(themeConversation(t), `${t.id} フリートーク`, 1, { roleplay: false, character: t.character });
       s.problems.push(...r.problems);
       replies += r.replies;
     }

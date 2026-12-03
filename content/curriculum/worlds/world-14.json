@@ -130,7 +130,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "いちばで みえる ものを There is ～. / There are ～. で 3つ いってみよう",
+          "goalJa": "リコと、いちばで みえる ものを There is ～. / There are ～. で 3つ いってみよう",
           "starterEn": "Hi! I'm Riko. This market is so big! What can you see? There are many shops!",
           "targetExpressions": [
             "There is a ～.",
@@ -633,7 +633,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "くだものやさんで Do you have any ～? と きいてみよう。あれば some、なければ any で こたえが くるよ",
+          "goalJa": "キコと、くだものやさんで Do you have any ～? と きいてみよう。あれば some、なければ any で こたえが くるよ",
           "starterEn": "Hello! Welcome to my fruit shop. I'm Kiko. What are you looking for?",
           "targetExpressions": [
             "Do you have any ～?",
@@ -1139,7 +1139,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "パンやさんで Can I have some ～? と たのんでみよう。わたされたら Thank you! と いってね",
+          "goalJa": "ビリモと、パンやさんで Can I have some ～? と たのんでみよう。わたされたら Thank you! と いってね",
           "starterEn": "Good morning! Welcome to the market bakery. I'm Birimo, and I'm the baker today! What would you like?",
           "targetExpressions": [
             "Can I have some ～?",
@@ -1643,7 +1643,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ジューススタンドで A glass of ～, please. / A cup of ～, please. と たのもう。2はいなら two glasses of ～",
+          "goalJa": "ビリモと、ジューススタンドで A glass of ～, please. / A cup of ～, please. と たのもう。2はいなら two glasses of ～",
           "starterEn": "Hi! I'm Birimo, the juice seller. We have orange, apple and tomato juice. What would you like?",
           "targetExpressions": [
             "A glass of ～, please.",
@@ -2151,7 +2151,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "かいものリストを いっしょに つくろう。We need some ～. / Do we have any ～? で きいたり こたえたり しよう",
+          "goalJa": "リコと、かいものリストを いっしょに つくろう。We need some ～. / Do we have any ～? で きいたり こたえたり しよう",
           "starterEn": "Hi! I'm Riko. We're making a shopping list for dinner. Do we have any eggs?",
           "targetExpressions": [
             "We need some ～.",
@@ -2657,7 +2657,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ざっかやさんで How much is ～? / How much are ～? と ねだんを きこう",
+          "goalJa": "キコと、ざっかやさんで How much is ～? / How much are ～? と ねだんを きこう",
           "starterEn": "Hello! I'm Kiko, and I work at this shop today. We have hats, socks and bags. What are you looking for?",
           "targetExpressions": [
             "How much is ～?",
@@ -3164,7 +3164,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ふるほんやさんで ほんの かずや ねだんを きこう。How many ～? / How much is ～? おおきな かずで こたえてね",
+          "goalJa": "リコと、ふるほんやさんで ほんの かずや ねだんを きこう。How many ～? / How much is ～? おおきな かずで こたえてね",
           "starterEn": "Welcome to my old bookstore! I'm Riko. There are so many books here. Can you guess how many?",
           "targetExpressions": [
             "How many ～ are there?",
@@ -3670,7 +3670,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "おもちゃやさんで That's too expensive. / Do you have a cheaper one? と いって、やすい ものを さがそう",
+          "goalJa": "ビリモと、おもちゃやさんで That's too expensive. / Do you have a cheaper one? と いって、やすい ものを さがそう",
           "starterEn": "Welcome to the toy store! I'm Birimo. This big teddy bear is only ten thousand yen!",
           "targetExpressions": [
             "That's too expensive.",
@@ -4181,7 +4181,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "おみせばんを してみよう。ねだんを いって、おつりを わたすよ。Here's your change. Thank you!",
+          "goalJa": "ビリモと、おみせばんを してみよう。ねだんを いって、おつりを わたすよ。Here's your change. Thank you!",
           "starterEn": "Hi! I'm Birimo, and I want to buy this pencil. How much is it?",
           "targetExpressions": [
             "That's ～ yen, please.",
@@ -4694,7 +4694,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "400かい きねん！おみせやさんごっこ。うりて なら Welcome! What would you like? かいて なら Can I have ～? / How much ～? を つかおう",
+          "goalJa": "キコと、400かい きねん！おみせやさんごっこ。うりて なら Welcome! What would you like? かいて なら Can I have ～? / How much ～? を つかおう",
           "starterEn": "Congratulations on four hundred lessons! I'm Kiko. Welcome to our shop! What would you like?",
           "targetExpressions": [
             "Welcome! What would you like?",
@@ -5207,7 +5207,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "スープや カレーに なにが はいってるか、What's in ～? / There are ～. で はなそう",
+          "goalJa": "キコと、スープや カレーに なにが はいってるか、What's in ～? / There are ～. で はなそう",
           "starterEn": "Hi! I'm Kiko. I made some soup! Guess what's in the soup!",
           "targetExpressions": [
             "What's in the soup?",
@@ -5713,7 +5713,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "りょうりの せんせいに なって、First, ～. Next, ～. で てじゅんを いってみよう",
+          "goalJa": "リコと、りょうりの せんせいに なって、First, ～. Next, ～. で てじゅんを いってみよう",
           "starterEn": "Hi! I'm Riko. I want to make vegetable soup. What do I do first?",
           "targetExpressions": [
             "First, ～.",
@@ -6220,7 +6220,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "パンケーキの つくりかたを、Put in ～. / Mix it well. / Then add ～. で じゅんばんに いおう",
+          "goalJa": "ハルと、パンケーキの つくりかたを、Put in ～. / Mix it well. / Then add ～. で じゅんばんに いおう",
           "starterEn": "Hi! I'm Haru. I want to make pancakes, but I don't know how. Can you help me? What do I put in first?",
           "targetExpressions": [
             "Put in ～.",
@@ -6726,7 +6726,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "たべものの かんそうを It smells ～. / It tastes ～. / It looks ～. で いおう",
+          "goalJa": "キコと、たべものの かんそうを It smells ～. / It tastes ～. / It looks ～. で いおう",
           "starterEn": "Hi! I'm Kiko. I made cookies! Here, try one. How does it taste?",
           "targetExpressions": [
             "It smells good!",
@@ -7235,7 +7235,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "すきな たべものの レシピを First / Next / Then / Finally で はっぴょうしよう",
+          "goalJa": "リコと、すきな たべものの レシピを First / Next / Then / Finally で はっぴょうしよう",
           "starterEn": "Hi! I'm Riko. I'm making a recipe book. What's your favorite easy food? How do you make it?",
           "targetExpressions": [
             "Let's make ～.",
@@ -7747,7 +7747,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ししょくの コーナーで、Try this! / Do you want to try some? で たべものを すすめよう。すすめられたら Sure! Thanks.",
+          "goalJa": "ハルと、ししょくの コーナーで、Try this! / Do you want to try some? で たべものを すすめよう。すすめられたら Sure! Thanks.",
           "starterEn": "Hi! I'm Haru. Look at all these samples! What food do you want to try?",
           "targetExpressions": [
             "Try this! It's delicious.",
@@ -8254,7 +8254,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "やたいで すすめられたら、No, thank you. I'm full. か Yes, please. Just a little. で こたえよう",
+          "goalJa": "キコと、やたいで すすめられたら、No, thank you. I'm full. か Yes, please. Just a little. で こたえよう",
           "starterEn": "Welcome to my food stall! I'm Kiko. Here are some noodles. Would you like some more?",
           "targetExpressions": [
             "No, thank you. I'm full.",
@@ -8766,7 +8766,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "レストランで たべられない もの（ほんとうでも ごっこでも OK）を I can't eat ～. で つたえて、Does it have ～ in it? と きこう",
+          "goalJa": "ハルと、レストランで たべられない もの（ほんとうでも ごっこでも OK）を I can't eat ～. で つたえて、Does it have ～ in it? と きこう",
           "starterEn": "Hello! I'm Haru, your waiter today. Here's the menu. What would you like?",
           "targetExpressions": [
             "I can't eat ～.",
@@ -9275,7 +9275,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "せかいの やたいで Is it spicy / sour / salty? と あじを きいて、こたえよう",
+          "goalJa": "ビリモと、せかいの やたいで Is it spicy / sour / salty? と あじを きいて、こたえよう",
           "starterEn": "Welcome to the world food street! I'm Birimo. This is my famous chili soup. Do you want to try it?",
           "targetExpressions": [
             "Is it spicy?",
@@ -9793,7 +9793,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "やたいの おみせの ひとに なって、おきゃくさんを もてなそう。Try this! / Would you like some more? を つかってね",
+          "goalJa": "リコと、やたいの おみせの ひとに なって、おきゃくさんを もてなそう。Try this! / Would you like some more? を つかってね",
           "starterEn": "Hello! I'm Riko, and I'm hungry. What do you have at your food stand?",
           "targetExpressions": [
             "Try this!",
@@ -10302,7 +10302,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "せかいの たべものに ついて People in ～ eat a lot of ～. で はなそう。しっている 国を 1つ えらんでね",
+          "goalJa": "リコと、せかいの たべものに ついて People in ～ eat a lot of ～. で はなそう。しっている 国を 1つ えらんでね",
           "starterEn": "Hi! I'm Riko. I love learning about food from other countries. Do you know any food from Italy?",
           "targetExpressions": [
             "People in ～ eat a lot of ～.",
@@ -10788,7 +10788,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "あさごはんに ついて What do you usually eat for breakfast? と きいたり こたえたり しよう",
+          "goalJa": "キコと、あさごはんに ついて What do you usually eat for breakfast? と きいたり こたえたり しよう",
           "starterEn": "Good morning! I'm Kiko. I always eat fish for breakfast. What do you usually eat for breakfast?",
           "targetExpressions": [
             "What do you usually eat for breakfast?",
@@ -11291,7 +11291,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "たべものの ふるさとを Where does ～ come from? / It comes from ～. で きいたり こたえたり しよう",
+          "goalJa": "ハルと、たべものの ふるさとを Where does ～ come from? / It comes from ～. で きいたり こたえたり しよう",
           "starterEn": "Hi! I'm Haru. I'm checking the boxes in the warehouse. Look, oranges! Where do you think they come from?",
           "targetExpressions": [
             "Where does ～ come from?",
@@ -11803,7 +11803,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "けんこうな おべんとうを かんがえよう。～ are good for you. / ～ gives you energy. で りゆうも いってね",
+          "goalJa": "リコと、けんこうな おべんとうを かんがえよう。～ are good for you. / ～ gives you energy. で りゆうも いってね",
           "starterEn": "Hi! I'm Riko. I'm making a healthy lunch box for the contest. What should I put in it?",
           "targetExpressions": [
             "～ are good for you.",
@@ -12310,7 +12310,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "じぶんの おべんとう（ゆめの おべんとうでも OK）を My lunch box has ～. で 3文 いじょう せつめいしよう",
+          "goalJa": "ビリモと、じぶんの おべんとう（ゆめの おべんとうでも OK）を My lunch box has ～. で 3文 いじょう せつめいしよう",
           "starterEn": "Welcome to the lunch box contest! I'm Birimo, the judge. Please tell me about your lunch box!",
           "targetExpressions": [
             "My lunch box has ～.",
@@ -12823,7 +12823,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "たべものの なぞなぞを だしあおう。いろ・かたち・いつ たべるかを ヒントに してね",
+          "goalJa": "キコと、たべものの なぞなぞを だしあおう。いろ・かたち・いつ たべるかを ヒントに してね",
           "starterEn": "Hi! I'm Kiko. Let's do riddles! Here's mine. It's orange and long. Rabbits love it. What is it?",
           "targetExpressions": [
             "It's ～ and ～.",
@@ -13334,7 +13334,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "すきな たべものの おはなしを しよう。だれが つくる？ いつ？ どんな あじ？（かぞくの なまえは いわなくて OK）",
+          "goalJa": "ハルと、すきな たべものの おはなしを しよう。だれが つくる？ いつ？ どんな あじ？（かぞくの なまえは いわなくて OK）",
           "starterEn": "Hi! I'm Haru. My favorite food is curry. My dad makes it on Sundays. What's your favorite food?",
           "targetExpressions": [
             "I love ～.",
@@ -13839,7 +13839,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "かんたんな レシピカードを いっしょに つくろう。いる もの（You need ～.）と てじゅん（Wash ～. Cut ～. Put ～.）を いってね",
+          "goalJa": "リコと、かんたんな レシピカードを いっしょに つくろう。いる もの（You need ～.）と てじゅん（Wash ～. Cut ～. Put ～.）を いってね",
           "starterEn": "Hi! I'm Riko. I'm writing a recipe card for a sandwich. What do we need?",
           "targetExpressions": [
             "You need ～.",
@@ -14356,7 +14356,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "市場で さいごの かいもの。How much ～? / Can I have ～? / That's too expensive. を つかって おみやげを かおう",
+          "goalJa": "キコと、市場で さいごの かいもの。How much ～? / Can I have ～? / That's too expensive. を つかって おみやげを かおう",
           "starterEn": "Hello! I'm Kiko, and this is my souvenir shop. We have cookies, cups and key chains. What would you like?",
           "targetExpressions": [
             "How much are these ～?",
@@ -14878,7 +14878,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "じぶんの おみせを ひらいて しょうかいしよう。Welcome! / Try ～! / First, ～. Then ～. / ねだん の 4文で（おみせの なまえは じぶんで つくって OK。ほんとうの なまえは いわなくて OK）",
+          "goalJa": "ハルと、じぶんの おみせを ひらいて しょうかいしよう。Welcome! / Try ～! / First, ～. Then ～. / ねだん の 4文で（おみせの なまえは じぶんで つくって OK。ほんとうの なまえは いわなくて OK）",
           "starterEn": "Welcome to the World 14 market show! I'm Haru. Please tell us about your shop. What do you sell?",
           "targetExpressions": [
             "Welcome to our shop!",

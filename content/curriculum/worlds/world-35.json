@@ -139,7 +139,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の オリーブに ちえの議事堂の かんそうを つたえよう。オリーブが Why? と きくので、I think ～ because ～. で 理由も 言おう。ほんとうの なまえや じゅうしょは いわなくて いいよ（ものがたりの なまえで いいよ）",
+          "goalJa": "ハルが オリーブの やくを するよ。オリーブに ちえの議事堂の かんそうを つたえよう。オリーブが Why? と きくので、I think ～ because ～. で 理由も 言おう。ほんとうの なまえや じゅうしょは いわなくて いいよ（ものがたりの なまえで いいよ）",
           "starterEn": "Let's pretend I'm Olive, the chairperson of the Children's Council. Ding! Welcome to the Hall of Wisdom! Children from many places meet here to talk. What do you think of our round meeting hall? Why?",
           "targetExpressions": [
             "Children from many places meet here to talk.",
@@ -644,7 +644,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の プリヤ（せいふくの ない 学校）と せいふくに ついて 話そう。プリヤが Why? や Can you give me an example? と きくので、I think ～ because ～. で 理由と れいを 言おう。ちがう 意見なら I see your point, but ～. で ていねいに",
+          "goalJa": "リコが プリヤの やくを するよ。プリヤ（せいふくの ない 学校）と せいふくに ついて 話そう。プリヤが Why? や Can you give me an example? と きくので、I think ～ because ～. で 理由と れいを 言おう。ちがう 意見なら I see your point, but ～. で ていねいに",
           "starterEn": "Let's pretend I'm Priya. At my school, we choose our own clothes. Should students wear uniforms? What do you think? Why?",
           "targetExpressions": [
             "Should students wear uniforms?",
@@ -1151,7 +1151,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の アマラと 休み時間に ついて 話そう。アマラが Why? や Can you give me an example? と きくので、I think we should ～ because ～. For example, ～. で こたえよう。べつの 見かたも I partly agree. But ～. で 言って みよう",
+          "goalJa": "キコが アマラの やくを するよ。アマラと 休み時間に ついて 話そう。アマラが Why? や Can you give me an example? と きくので、I think we should ～ because ～. For example, ～. で こたえよう。べつの 見かたも I partly agree. But ～. で 言って みよう",
           "starterEn": "Let's pretend I'm Amara. At my school, break time is only ten minutes. Do you think we should have longer breaks? Why?",
           "targetExpressions": [
             "I think we should have longer breaks because we need time to relax.",
@@ -1656,7 +1656,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の プリヤと アンケートの 結果に ついて 話そう。Most students want to ～. / Twelve out of twenty. で 結果を つたえ、プリヤに Why? と きかれたら 理由を 言おう。ほんとうの なまえや じゅうしょは いわなくて いいよ（ものがたりの なまえで いいよ）",
+          "goalJa": "ビリモが プリヤの やくを するよ。プリヤと アンケートの 結果に ついて 話そう。Most students want to ～. / Twelve out of twenty. で 結果を つたえ、プリヤに Why? と きかれたら 理由を 言おう。ほんとうの なまえや じゅうしょは いわなくて いいよ（ものがたりの なまえで いいよ）",
           "starterEn": "Let's pretend I'm Priya. Here are my survey results. Fifteen out of twenty children want to choose their own seats. Do you think that's a good rule? Why?",
           "targetExpressions": [
             "Most students want to choose their own seats.",
@@ -2162,7 +2162,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の オリーブと 学校の ルール（せいふく・休み時間・せき）に ついて 話そう。On the one hand, ～. On the other hand, ～. で 両方の 見かたを 言い、オリーブに Why? と きかれたら じぶんの 意見と 理由を 言おう",
+          "goalJa": "ハルが オリーブの やくを するよ。オリーブと 学校の ルール（せいふく・休み時間・せき）に ついて 話そう。On the one hand, ～. On the other hand, ～. で 両方の 見かたを 言い、オリーブに Why? と きかれたら じぶんの 意見と 理由を 言おう",
           "starterEn": "Let's pretend I'm Olive. Ding! Welcome to our school rules discussion! Pick one rule: uniforms, longer breaks, or choosing seats. Can you tell me both sides? Then tell me your own opinion and why.",
           "targetExpressions": [
             "On the one hand, uniforms save time. On the other hand, students can't choose their clothes.",
@@ -2670,7 +2670,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の アマラと 休み時間の ボールの もんだいに ついて 話そう。It's not fair if ～. で 意見を 言い、アマラが Why? と きいたら 理由を 言おう。上の 学年の 子たちの 気もちも Maybe they ～. で 考えて みよう",
+          "goalJa": "リコが アマラの やくを するよ。アマラと 休み時間の ボールの もんだいに ついて 話そう。It's not fair if ～. で 意見を 言い、アマラが Why? と きいたら 理由を 言おう。上の 学年の 子たちの 気もちも Maybe they ～. で 考えて みよう",
           "starterEn": "Let's pretend I'm Amara. At my school, some older students take the only ball every day. Is that fair? Why or why not?",
           "targetExpressions": [
             "It's not fair if only some people can play.",
@@ -3177,7 +3177,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の レオと 休み時間を 公平に する アイデアを 話しあおう。How about ～ing? / Why don't we ～? で ていあん して、レオに Why? と きかれたら Everyone should have a chance to ～. を つかって 理由を 言おう",
+          "goalJa": "キコが レオの やくを するよ。レオと 休み時間を 公平に する アイデアを 話しあおう。How about ～ing? / Why don't we ～? で ていあん して、レオに Why? と きかれたら Everyone should have a chance to ～. を つかって 理由を 言おう",
           "starterEn": "Let's pretend I'm Leo. I love soccer, but some kids never get the ball. How can we make break time fair? Tell me your idea, and I'll ask you why!",
           "targetExpressions": [
             "Everyone should have a chance to try.",
@@ -3684,7 +3684,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の オリーブに「友だちが からかわれて いたら どう する？」と きかれるよ。Stop it. That's not kind. / Are you OK? I'll stay with you. / Let's tell a teacher right away. を つかって こたえよう。オリーブが Why? と きいたら 理由も 言おう",
+          "goalJa": "ビリモが オリーブの やくを するよ。オリーブに「友だちが からかわれて いたら どう する？」と きかれるよ。Stop it. That's not kind. / Are you OK? I'll stay with you. / Let's tell a teacher right away. を つかって こたえよう。オリーブが Why? と きいたら 理由も 言おう",
           "starterEn": "Let's pretend I'm Olive. Ding! We can think about this together. Imagine you see someone teasing your friend at break time. What can you say and do? Why?",
           "targetExpressions": [
             "Stop it. That's not kind.",
@@ -4192,7 +4192,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ケン（あたらしい こども議会の 子）を Do you want to join us? で あそびに さそおう。ケンが Why? と きいたら 理由を 言おう。ケンが まよって いたら It's OK if ～. Maybe next time! で 気もちを たいせつに しよう",
+          "goalJa": "ハルが ケンの やくを するよ。ケン（あたらしい こども議会の 子）を Do you want to join us? で あそびに さそおう。ケンが Why? と きいたら 理由を 言おう。ケンが まよって いたら It's OK if ～. Maybe next time! で 気もちを たいせつに しよう",
           "starterEn": "Let's pretend I'm Ken, the new boy. Oh, hi. I'm new here, so I don't know many people yet. What are you all doing?",
           "targetExpressions": [
             "Do you want to join us?",
@@ -4704,7 +4704,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の オリーブに やさしさキャンペーンの 発表を しよう。Let's make our school a kind place. / First, ～. Second, ～. Finally, ～. で アイデアを ならべ、オリーブが Why? や Can you give me an example? と きいたら こたえよう",
+          "goalJa": "リコが オリーブの やくを するよ。オリーブに やさしさキャンペーンの 発表を しよう。Let's make our school a kind place. / First, ～. Second, ～. Finally, ～. で アイデアを ならべ、オリーブが Why? や Can you give me an example? と きいたら こたえよう",
           "starterEn": "Let's pretend I'm Olive. Ding! I'm so excited to hear about your Kindness Campaign. What are your ideas? Please tell me, and I'll ask you some questions afterward!",
           "targetExpressions": [
             "Let's make our school a kind place.",
@@ -5217,7 +5217,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の オリーブに Children have the right to ～. で 子どもの けんりを つたえよう。いちばん たいせつな けんりを 1つ えらんで、Why? と きかれたら りゆうを 言おう",
+          "goalJa": "キコが オリーブの やくを するよ。オリーブに Children have the right to ～. で 子どもの けんりを つたえよう。いちばん たいせつな けんりを 1つ えらんで、Why? と きかれたら りゆうを 言おう",
           "starterEn": "Let's pretend I'm Olive. Ding! Welcome to the Children's Council. Which right do you think is the most important for children? Why?",
           "targetExpressions": [
             "Children have the right to learn and play.",
@@ -5725,7 +5725,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の アマラに We are responsible for ～ing. を つかって ペットの せわで たいせつな ことを つたえよう。Why? や Can you give me an example? と きかれたら れいを 言おう",
+          "goalJa": "ビリモが アマラの やくを するよ。アマラに We are responsible for ～ing. を つかって ペットの せわで たいせつな ことを つたえよう。Why? や Can you give me an example? と きかれたら れいを 言おう",
           "starterEn": "Let's pretend I'm Amara. I have a dog named Biscuit and a cat named Pepper. What should pet owners do every day? Can you give me an example?",
           "targetExpressions": [
             "We are responsible for taking care of our pets.",
@@ -6232,7 +6232,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の プリヤに I'm responsible for ～ing. で いえでの じぶんの 係を つたえよう。Why? と きかれたら、その しごとが たいせつな りゆうも 言おう",
+          "goalJa": "ハルが プリヤの やくを するよ。プリヤに I'm responsible for ～ing. で いえでの じぶんの 係を つたえよう。Why? と きかれたら、その しごとが たいせつな りゆうも 言おう",
           "starterEn": "Let's pretend I'm Priya. In my family, we have a chore chart. What chores do you do at home? Why are they important?",
           "targetExpressions": [
             "I'm responsible for washing the dishes.",
@@ -6735,7 +6735,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の 図書館の 人（司書）に What can children do for our community? の こたえを つたえよう。Can you give me an example? と きかれたら れいを 1つ 言おう",
+          "goalJa": "リコが 図書館の 人の やくを するよ。図書館の 人（司書）に What can children do for our community? の こたえを つたえよう。Can you give me an example? と きかれたら れいを 1つ 言おう",
           "starterEn": "Let's pretend I'm the librarian at Willowford Library. Hello, and welcome! What can children do to help our town? Can you give me an example?",
           "targetExpressions": [
             "What can children do for our community?",
@@ -7243,7 +7243,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の オリーブの まえで We have the right to ～, and we should ～. を つかって 短い 発表を しよう。Can you give me an example? と きかれたら れいを 言おう",
+          "goalJa": "キコが オリーブの まえでの やくを するよ。オリーブの まえで We have the right to ～, and we should ～. を つかって 短い 発表を しよう。Can you give me an example? と きかれたら れいを 言おう",
           "starterEn": "Let's pretend I'm Olive. Ding! Welcome to the stage. You have the right to speak, and we are all listening. What would you like to tell us about rights and responsibilities?",
           "targetExpressions": [
             "We have the right to speak, and we should listen to others.",
@@ -7741,7 +7741,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ハート市長に I suggest that we ～. で まちを よく する 提案を しよう。Why? と きかれたら りゆうを 言い、How about ～ing? / Why don't we ～? も つかって みよう",
+          "goalJa": "ビリモが ハート市長の やくを するよ。ハート市長に I suggest that we ～. で まちを よく する 提案を しよう。Why? と きかれたら りゆうを 言い、How about ～ing? / Why don't we ～? も つかって みよう",
           "starterEn": "Let's pretend I'm Mayor Hart. Hello! I'd love to hear your ideas. How can we make Willowford better? Why do you think so?",
           "targetExpressions": [
             "I suggest that we plant flowers at the station.",
@@ -8240,7 +8240,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の プリヤと アイデアを 出しあおう。How about ～ing? で 提案し、Why? と きかれたら りゆうを 言おう。地図に のせたい ばしょも 言おう",
+          "goalJa": "ハルが プリヤの やくを するよ。プリヤと アイデアを 出しあおう。How about ～ing? で 提案し、Why? と きかれたら りゆうを 言おう。地図に のせたい ばしょも 言おう",
           "starterEn": "Let's pretend I'm Priya. Time to brainstorm! What can we make for people who visit Willowford for the first time? Why is it a good idea?",
           "targetExpressions": [
             "How about making a map for visitors?",
@@ -8744,7 +8744,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の レオと アマラの 意見が わかれて いるよ。両方の りゆうを きいて Let's find a compromise. / What if we ～? で だきょうあんを 出そう。Why? と きかれたら りゆうも 言おう",
+          "goalJa": "リコが レオの やくを するよ。レオと アマラの 意見が わかれて いるよ。両方の りゆうを きいて Let's find a compromise. / What if we ～? で だきょうあんを 出そう。Why? と きかれたら りゆうも 言おう",
           "starterEn": "Let's pretend I'm Leo. I want a playground on the empty lot, but Amara wants a flower garden. We can't agree! What do you think we should do? Why?",
           "targetExpressions": [
             "Let's find a compromise.",
@@ -9248,7 +9248,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の レオに とうひょうの 結果を ほうこく しよう。～ people voted for ～. / The majority ～. を つかい、Why? と きかれたら じぶんが えらんだ 案の りゆうも 言おう",
+          "goalJa": "キコが レオの やくを するよ。レオに とうひょうの 結果を ほうこく しよう。～ people voted for ～. / The majority ～. を つかい、Why? と きかれたら じぶんが えらんだ 案の りゆうも 言おう",
           "starterEn": "Let's pretend I'm Leo. I was outside, so I missed the vote. What were the results? Which idea did you vote for, and why?",
           "targetExpressions": [
             "Twelve people voted for the idea.",
@@ -9760,7 +9760,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ハート市長に Our proposal is to ～. It will help ～. で 提案を 発表しよう。Why? や Can you give me an example? と きかれたら りゆうと れいで こたえよう",
+          "goalJa": "ビリモが ハート市長の やくを するよ。ハート市長に Our proposal is to ～. It will help ～. で 提案を 発表しよう。Why? や Can you give me an example? と きかれたら りゆうと れいで こたえよう",
           "starterEn": "Let's pretend I'm Mayor Hart. Hello again, Children's Council! I'm so excited to hear your proposal. What is your idea for Willowford, and why will it help?",
           "targetExpressions": [
             "Our proposal is to make a map for visitors. It will help people find their way.",
@@ -10264,7 +10264,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の アマラと「野生の どうぶつを ペットに する？」に ついて 話そう。アマラが Why? と きいたら 理由を 言おう。On the one hand, ～. On the other hand, ～. で りょうほうの 意見も みとめよう",
+          "goalJa": "ハルが アマラの やくを するよ。アマラと「野生の どうぶつを ペットに する？」に ついて 話そう。アマラが Why? と きいたら 理由を 言おう。On the one hand, ～. On the other hand, ～. で りょうほうの 意見も みとめよう",
           "starterEn": "Let's pretend I'm Amara. I love animals so much. Sometimes I dream about having a baby fox as a pet. Should people keep wild animals as pets? What do you think? Why?",
           "targetExpressions": [
             "Should people keep wild animals as pets?",
@@ -10773,7 +10773,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の プリヤに プラスチックを へらす アイデアを 提案しよう。I suggest that we ～. を つかい、プリヤが Why? と きいたら 理由を 言おう",
+          "goalJa": "リコが プリヤの やくを するよ。プリヤに プラスチックを へらす アイデアを 提案しよう。I suggest that we ～. を つかい、プリヤが Why? と きいたら 理由を 言おう",
           "starterEn": "Let's pretend I'm Priya. I counted thirty-one plastic bottles in the recycling bin this week! What can the Children's Council do about it? Do you have a suggestion? Tell me why, too!",
           "targetExpressions": [
             "I suggest that we bring our own bottles.",
@@ -11284,7 +11284,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の レオと オピニオン・ピンポンを しよう。I see your point, but ～. で ていねいに ちがう 意見を 言い、レオが Can you give me an example? と きいたら れいを 言おう",
+          "goalJa": "キコが レオの やくを するよ。レオと オピニオン・ピンポンを しよう。I see your point, but ～. で ていねいに ちがう 意見を 言い、レオが Can you give me an example? と きいたら れいを 言おう",
           "starterEn": "Let's pretend I'm Leo. Time for Opinion Ping-Pong! Here's my opinion. I think a pet penguin would be fun, because it can swim in my bathtub! What do you think? Can you give me an example?",
           "targetExpressions": [
             "I see your point, but I think wild animals should live in nature.",
@@ -11793,7 +11793,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の オリーブに ぼうグラフを せつめいしよう。The graph shows that ～. や It went down from ～ to ～. を つかい、オリーブが Why? と きいたら 理由を 言おう",
+          "goalJa": "ビリモが オリーブの やくを するよ。オリーブに ぼうグラフを せつめいしよう。The graph shows that ～. や It went down from ～ to ～. を つかい、オリーブが Why? と きいたら 理由を 言おう",
           "starterEn": "Let's pretend I'm Olive. Hoo-hoo! What a great bar graph! Could you explain it to me? What does it show? Why do you think it changed?",
           "targetExpressions": [
             "The graph shows that our class used less plastic this month.",
@@ -12306,7 +12306,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の オリーブと 大会議の じゅんびを しよう。Would you mind ～ing? や Could you ～? で ていねいに おねがいしよう。オリーブが Why? と きいたら 理由も 言おう",
+          "goalJa": "ハルが オリーブの やくを するよ。オリーブと 大会議の じゅんびを しよう。Would you mind ～ing? や Could you ～? で ていねいに おねがいしよう。オリーブが Why? と きいたら 理由も 言おう",
           "starterEn": "Let's pretend I'm Olive. Hoo-hoo! The big council meeting is coming soon, and there is so much to do! How can I help you get ready? Tell me why, too!",
           "targetExpressions": [
             "Would you mind helping us set up the chairs?",
@@ -12819,7 +12819,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の レオと しゅくだいの 2つの 意見に ついて 話そう。どちらに さんせいか 理由を つけて 言おう。レオが Can you give me an example? と きいたら れいを 言おう",
+          "goalJa": "リコが レオの やくを するよ。レオと しゅくだいの 2つの 意見に ついて 話そう。どちらに さんせいか 理由を つけて 言おう。レオが Can you give me an example? と きいたら れいを 言おう",
           "starterEn": "Let's pretend I'm Leo. Did you read my opinion piece and Priya's? I think homework every day helps us remember. Which opinion do you agree with? Can you give me an example?",
           "targetExpressions": [
             "Read two opinions. Which do you agree with?",
@@ -13334,7 +13334,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ハート市長に 提案の 手紙を 読んで きかせよう。Dear Mayor, I suggest that ～. で はじめ、市長が Why? と きいたら 理由を 言おう。ほんとうの なまえや じゅうしょは いわなくて いいよ（ものがたりの なまえで いいよ）",
+          "goalJa": "キコが ハート市長の やくを するよ。ハート市長に 提案の 手紙を 読んで きかせよう。Dear Mayor, I suggest that ～. で はじめ、市長が Why? と きいたら 理由を 言おう。ほんとうの なまえや じゅうしょは いわなくて いいよ（ものがたりの なまえで いいよ）",
           "starterEn": "Let's pretend I'm Mayor Hart. Hello, Children's Council! I heard you wrote me a letter. I'd love to hear it! What do you suggest for Willowford, and why?",
           "targetExpressions": [
             "Dear Mayor, I suggest that we put more benches in the park.",
@@ -13850,7 +13850,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の プリヤと ディベートの 練習を しよう。First, I'd like to say that ～. で 意見を はじめよう。プリヤが Why? や Can you give me an example? と きいたら こたえ、あいての 意見も みとめよう",
+          "goalJa": "ビリモが プリヤの やくを するよ。プリヤと ディベートの 練習を しよう。First, I'd like to say that ～. で 意見を はじめよう。プリヤが Why? や Can you give me an example? と きいたら こたえ、あいての 意見も みとめよう",
           "starterEn": "Let's pretend I'm Priya. Time to practice our debate! The question is, Should every school have a school garden? You can choose your team. Please start with your first point, and I'll ask you why.",
           "targetExpressions": [
             "First, I'd like to say that school gardens teach us about nature.",
@@ -14365,7 +14365,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の オリーブと 議事堂での おもいでを 話そう。On the one hand, ～. On the other hand, ～. で 2つの きもちを 言い、オリーブが Why? と きいたら 理由を 言おう",
+          "goalJa": "ハルが オリーブの やくを するよ。オリーブと 議事堂での おもいでを 話そう。On the one hand, ～. On the other hand, ～. で 2つの きもちを 言い、オリーブが Why? と きいたら 理由を 言おう",
           "starterEn": "Let's pretend I'm Olive. Hoo-hoo! Our time together is almost over. Which day at the Hall of Wisdom was your favorite? How do you feel now, and why?",
           "targetExpressions": [
             "On the one hand, I'm sad to leave. On the other hand, I'm excited about our next adventure.",
@@ -14886,7 +14886,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ハート市長に ステージ4 で 学んだ ことを 話そう。Children's voices can change the world. を つかい、市長が Can you give me an example? と きいたら れいを 言おう",
+          "goalJa": "リコが ハート市長の やくを するよ。ハート市長に ステージ4 で 学んだ ことを 話そう。Children's voices can change the world. を つかい、市長が Can you give me an example? と きいたら れいを 言おう",
           "starterEn": "Let's pretend I'm Mayor Hart. What a wonderful Children's Council! I'm so proud of you all. What is the most important thing you learned here? Can you give me an example?",
           "targetExpressions": [
             "Children's voices can change the world.",

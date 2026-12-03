@@ -140,7 +140,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ノバに What's that? と まちの ものを きこう。この まちを どう おもう？ と きかれたら I think ～ because ～. で こたえよう。Why? と きかれたら りゆうを もう 1つ",
+          "goalJa": "キコが ノバの やくを するよ。ノバに What's that? と まちの ものを きこう。この まちを どう おもう？ と きかれたら I think ～ because ～. で こたえよう。Why? と きかれたら りゆうを もう 1つ",
           "starterEn": "Beep! Let's pretend I'm Nova, your guide. Welcome to the City of Tomorrow! Cars fly and robots work here. What do you want to see first?",
           "targetExpressions": [
             "Cars fly and robots work here.",
@@ -644,7 +644,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ノバに What does it do? と ロボットの しごとを きこう。This is a robot that ～. で ロボットを せつめいして、どう おもう？ と きかれたら I think ～ because ～. で こたえよう",
+          "goalJa": "ビリモが ノバの やくを するよ。ノバに What does it do? と ロボットの しごとを きこう。This is a robot that ～. で ロボットを せつめいして、どう おもう？ と きかれたら I think ～ because ～. で こたえよう",
           "starterEn": "Beep! Let's pretend I'm Nova again. Look at this little green robot. What do you think it does?",
           "targetExpressions": [
             "This is a robot that cleans the streets.",
@@ -1147,7 +1147,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ノバに Where does this bus go? と いきさきを きこう。うんてんしゅの いない バスを どう おもう？ と きかれたら I think ～ because ～. で こたえ、Why? と きかれたら りゆうを もう 1つ",
+          "goalJa": "ハルが ノバの やくを するよ。ノバに Where does this bus go? と いきさきを きこう。うんてんしゅの いない バスを どう おもう？ と きかれたら I think ～ because ～. で こたえ、Why? と きかれたら りゆうを もう 1つ",
           "starterEn": "Beep! Let's pretend I'm Nova. Welcome aboard! This bus drives itself. Do you think a bus with no driver is a good idea?",
           "targetExpressions": [
             "We're riding a bus that drives itself.",
@@ -1651,7 +1651,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ノバに Where does the extra energy go? と きこう。じぶんで エネルギーを つくる ビルを どう おもう？ と きかれたら I think ～ because ～. で こたえ、For example? と きかれたら れいを 1つ",
+          "goalJa": "リコが ノバの やくを するよ。ノバに Where does the extra energy go? と きこう。じぶんで エネルギーを つくる ビルを どう おもう？ と きかれたら I think ～ because ～. で こたえ、For example? と きかれたら れいを 1つ",
           "starterEn": "Beep! Let's pretend I'm Nova. Welcome to the Sun Tower! This building makes its own energy. Why do you think that's a good idea?",
           "targetExpressions": [
             "That building makes its own energy.",
@@ -2155,7 +2155,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ノバに ツアーガイドを しよう。Please follow me. と いい、This is a ～ that has ～. で ばしょを あんないしよう。なぜ すきなの？ と きかれたら りゆうを いおう",
+          "goalJa": "キコが ノバの やくを するよ。ノバに ツアーガイドを しよう。Please follow me. と いい、This is a ～ that has ～. で ばしょを あんないしよう。なぜ すきなの？ と きかれたら りゆうを いおう",
           "starterEn": "Beep! Let's pretend I'm Nova. Today you're the tour guide, and I'm a visitor. Can you show me Solar Tree Park? What can I see here?",
           "targetExpressions": [
             "This is a park that has solar trees.",
@@ -2659,7 +2659,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の リンさんに What does a game designer do? と しごとを きこう。どんな ゲームが たのしいと おもう？ と きかれたら I think ～ because ～. で こたえ、For example? と きかれたら れいを いおう",
+          "goalJa": "ビリモが リンさんの やくを するよ。リンさんに What does a game designer do? と しごとを きこう。どんな ゲームが たのしいと おもう？ と きかれたら I think ～ because ～. で こたえ、For example? と きかれたら れいを いおう",
           "starterEn": "Hello! Let's pretend I'm Ms. Lin. I design games. I want to make a new game for kids. What kind of game do you think is fun?",
           "targetExpressions": [
             "She's a person who designs games.",
@@ -3163,7 +3163,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ノバと しごとの はなしを しよう。～ are people who ～. で しごとを せつめいし、どの しごとが 大切だと おもう？ と きかれたら I think ～ because ～. で こたえよう",
+          "goalJa": "ハルが ノバの やくを するよ。ノバと しごとの はなしを しよう。～ are people who ～. で しごとを せつめいし、どの しごとが 大切だと おもう？ と きかれたら I think ～ because ～. で こたえよう",
           "starterEn": "Beep! Let's pretend I'm Nova. Welcome to the City Helper Center! There are many jobs here. Which job do you think is very important, and why?",
           "targetExpressions": [
             "Doctors are people who help sick people.",
@@ -3666,7 +3666,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の テスに When did you make it? と きこう。むずかしい とき どう する？ と きかれたら I ～, but I didn't give up. を つかって こたえ、Why? と きかれたら りゆうを いおう",
+          "goalJa": "リコが テスの やくを するよ。テスに When did you make it? と きこう。むずかしい とき どう する？ と きかれたら I ～, but I didn't give up. を つかって こたえ、Why? と きかれたら りゆうを いおう",
           "starterEn": "Hi! Let's pretend I'm Tess, and this is my robot dog, Sprocket. I made a lot of mistakes when I built him. What do you do when something is difficult?",
           "targetExpressions": [
             "This is the girl who invented the robot dog.",
@@ -4167,7 +4167,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ノバと しごと当てクイズを しよう。Give me one more hint, please. で ヒントを もらい、Are you a ～? と こたえよう。つぎは I'm a person who ～. で じぶんで クイズを だそう",
+          "goalJa": "キコが ノバの やくを するよ。ノバと しごと当てクイズを しよう。Give me one more hint, please. で ヒントを もらい、Are you a ～? と こたえよう。つぎは I'm a person who ～. で じぶんで クイズを だそう",
           "starterEn": "Beep! Let's pretend I'm Nova. Time for Who Am I? Here's my riddle: I'm a person who grows vegetables. Can you guess my job? Then you make a quiz for me!",
           "targetExpressions": [
             "I'm a person who works at night and keeps you safe.",
@@ -4673,7 +4673,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ノバと みらいの しごとの はなしを しよう。In the future, there will be people who ～. で よそうし、なにに なりたい？ と きかれたら I want to be ～ because ～. で こたえよう",
+          "goalJa": "ビリモが ノバの やくを するよ。ノバと みらいの しごとの はなしを しよう。In the future, there will be people who ～. で よそうし、なにに なりたい？ と きかれたら I want to be ～ because ～. で こたえよう",
           "starterEn": "Beep! Let's pretend I'm Nova. Welcome to the Future Job Fair! In the future, there will be many new jobs. What job do you want, and why?",
           "targetExpressions": [
             "In the future, there will be people who take care of robots.",
@@ -5175,7 +5175,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の テスに まちで こまって いる ことを はなそう。The problem is that ～. で もんだいを いい、Why? と きかれたら りゆうを、For example? と きかれたら れいを いおう",
+          "goalJa": "ハルが テスの やくを するよ。テスに まちで こまって いる ことを はなそう。The problem is that ～. で もんだいを いい、Why? と きかれたら りゆうを、For example? と きかれたら れいを いおう",
           "starterEn": "Hi! Let's pretend I'm Tess. Inventors always start with a problem. Can you think of a problem in a town? What's the problem, and why is it hard?",
           "targetExpressions": [
             "The problem is that older people can't carry heavy bags.",
@@ -5696,7 +5696,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の テスに シェルさんを たすける アイデアを つたえよう。My idea is a ～ that ～. で せつめいし、Why? と きかれたら りゆうを いおう",
+          "goalJa": "リコが テスの やくを するよ。テスに シェルさんを たすける アイデアを つたえよう。My idea is a ～ that ～. で せつめいし、Why? と きかれたら りゆうを いおう",
           "starterEn": "Hi! Let's pretend I'm Tess. Mr. Shell can't carry heavy bags up the hill. Do you have any ideas? Tell me your idea and why it's good.",
           "targetExpressions": [
             "My idea is a bag that follows you.",
@@ -6211,7 +6211,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ノバに いえに ある きかいの しくみを せつめいしよう。It uses ～ to ～. や It has ～. を つかい、Why? と きかれたら りゆうを いおう",
+          "goalJa": "キコが ノバの やくを するよ。ノバに いえに ある きかいの しくみを せつめいしよう。It uses ～ to ～. や It has ～. を つかい、Why? と きかれたら りゆうを いおう",
           "starterEn": "Beep! Let's pretend I'm Nova. I use sensors to see the street. Can you think of a machine at home? How does it work?",
           "targetExpressions": [
             "It uses sensors to find you.",
@@ -6716,7 +6716,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の テスに しっぱいして やりなおした ことを はなそう。It didn't ～, so I ～. で せつめいし、What went wrong? と きかれたら りゆうを いおう",
+          "goalJa": "ビリモが テスの やくを するよ。テスに しっぱいして やりなおした ことを はなそう。It didn't ～, so I ～. で せつめいし、What went wrong? と きかれたら りゆうを いおう",
           "starterEn": "Hi! Let's pretend I'm Tess. My first robot didn't work at all. Have you ever tried something again after a mistake? What went wrong, and what did you change?",
           "targetExpressions": [
             "It didn't work well, so we changed the design.",
@@ -7245,7 +7245,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の しんさいん ノバに じぶんの はつめいを プレゼンしよう。This is an invention that helps ～. で しょうかいし、Why? や For example? と きかれたら くわしく こたえよう",
+          "goalJa": "ハルが しんさいん ノバの やくを するよ。しんさいん ノバに じぶんの はつめいを プレゼンしよう。This is an invention that helps ～. で しょうかいし、Why? や For example? と きかれたら くわしく こたえよう",
           "starterEn": "Hello! Let's pretend I'm Nova, a judge at the Invention Pitch. Please tell me about your invention. What does it do, and who does it help?",
           "targetExpressions": [
             "This is an invention that helps older people carry bags.",
@@ -7770,7 +7770,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ノバに ロボットに ついての かんがえを つたえよう。One good point is that ～. One problem is that ～. で くらべ、Why? と きかれたら りゆうを いおう",
+          "goalJa": "リコが ノバの やくを するよ。ノバに ロボットに ついての かんがえを つたえよう。One good point is that ～. One problem is that ～. で くらべ、Why? と きかれたら りゆうを いおう",
           "starterEn": "Beep! Let's pretend I'm Nova, a guide robot. Robots can do many jobs. What do you think about robots? Tell me one good point and one problem.",
           "targetExpressions": [
             "One good point is that robots never get tired. One problem is that they can break.",
@@ -8293,7 +8293,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ノバと がめんとの つきあいかたを はなそう。～ are useful, but we need ～. を つかい、Why? と きかれたら りゆうを いおう",
+          "goalJa": "キコが ノバの やくを するよ。ノバと がめんとの つきあいかたを はなそう。～ are useful, but we need ～. を つかい、Why? と きかれたら りゆうを いおう",
           "starterEn": "Hi! Let's pretend I'm Nova. In this city, there are screens everywhere. Screens are useful, but what's one problem? And how can we take good breaks?",
           "targetExpressions": [
             "Screens are useful, but we need breaks.",
@@ -8811,7 +8811,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ノバと ネットの きまりを はなそう。Think before you ～. や Don't share ～. を つかい、Why? と きかれたら りゆうを いおう（じぶんの じゅうしょや なまえは いわない）",
+          "goalJa": "ビリモが ノバの やくを するよ。ノバと ネットの きまりを はなそう。Think before you ～. や Don't share ～. を つかい、Why? と きかれたら りゆうを いおう（じぶんの じゅうしょや なまえは いわない）",
           "starterEn": "Hi! Let's pretend I'm Nova. Today, our topic is being safe online. What's one good rule for posting? Why is it important?",
           "targetExpressions": [
             "Think before you post.",
@@ -9337,7 +9337,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ノバと AI の じょうずな つかいかたを はなそう。～ can help us, but we should ～. を つかい、For example? と きかれたら たしかめかたの れいを いおう",
+          "goalJa": "ハルが ノバの やくを するよ。ノバと じょうずな つかいかたを はなそう。～ can help us, but we should ～. を つかい、For example? と きかれたら たしかめかたの れいを いおう",
           "starterEn": "Hello! Let's pretend I'm Nova. Some people ask AI helpers for answers. How can AI help you? And why should we check the answers?",
           "targetExpressions": [
             "AI can help us, but we should check the answers.",
@@ -9860,7 +9860,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ノバと テクノロジーに ついて はなそう。I think ～ because ～. However, ～. で いけんと しんぱいな ことを いい、Why? や For example? と きかれたら こたえよう",
+          "goalJa": "リコが ノバの やくを するよ。ノバと テクノロジーに ついて はなそう。I think ～ because ～. However, ～. で いけんと しんぱいな ことを いい、Why? や For example? と きかれたら こたえよう",
           "starterEn": "Hi! Let's pretend I'm Nova. It's time for a Technology Talk. Do you think technology is helpful? Tell me why. Then tell me one worry.",
           "targetExpressions": [
             "I think technology is helpful because it saves time. However, we shouldn't use it too much.",
@@ -10386,7 +10386,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ノバに 2050ねんの くらしを きかれたら In 2050, people will probably ～. で こたえよう。Why do you think so? と きかれたら Because ～. で りゆうを いおう",
+          "goalJa": "キコが ノバの やくを するよ。ノバに 2050ねんの くらしを きかれたら In 2050, people will probably ～. で こたえよう。Why do you think so? と きかれたら Because ～. で りゆうを いおう",
           "starterEn": "Beep! Let's pretend I'm Nova. Welcome to Tomorrow Hall! What do you think life will be like in 2050? Please tell me your reason, too.",
           "targetExpressions": [
             "In 2050, people will probably live longer.",
@@ -10891,7 +10891,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ロボット先生に みらいの がっこうを きかれたら ～ might ～. で こたえよう。Why? と きかれたら りゆうを、For example? と きかれたら れいを いおう",
+          "goalJa": "ビリモが ロボット先生の やくを するよ。ロボット先生に みらいの がっこうを きかれたら ～ might ～. で こたえよう。Why? と きかれたら りゆうを、For example? と きかれたら れいを いおう",
           "starterEn": "Hello! Let's pretend I'm a robot teacher from the future. What do you think schools will be like in the future? Why?",
           "targetExpressions": [
             "Students might learn at home with robots.",
@@ -11397,7 +11397,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ノバに みらいの いえを きかれたら My future home will have ～. で こたえよう。Why? と きかれたら りゆうも いおう",
+          "goalJa": "ハルが ノバの やくを するよ。ノバに みらいの いえを きかれたら My future home will have ～. で こたえよう。Why? と きかれたら りゆうも いおう",
           "starterEn": "Beep! Let's pretend I'm Nova. We can design a home for the future together. What will your future home have? Why do you want it?",
           "targetExpressions": [
             "My future home will have a garden on the roof.",
@@ -11904,7 +11904,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ノバに エネルギーの ことを きかれたら If we use clean energy, ～. で こたえよう。Why? と きかれたら りゆうを いおう",
+          "goalJa": "リコが ノバの やくを するよ。ノバに エネルギーの ことを きかれたら If we use clean energy, ～. で こたえよう。Why? と きかれたら りゆうを いおう",
           "starterEn": "Beep! Let's pretend I'm Nova. I run on sunlight. What kind of clean energy do you like best? Why?",
           "targetExpressions": [
             "If we use clean energy, the air will be cleaner.",
@@ -12417,7 +12417,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ノバに みらいの まちの けいかくを きかれたら In our future city, there will be ～. で こたえ、One reason is that ～. で りゆうを いおう",
+          "goalJa": "キコが ノバの やくを するよ。ノバに みらいの まちの けいかくを きかれたら In our future city, there will be ～. で こたえ、One reason is that ～. で りゆうを いおう",
           "starterEn": "Beep! Let's pretend I'm Nova. I love city plans. What will there be in your future city? Please give me one reason.",
           "targetExpressions": [
             "In our future city, there will be many parks and quiet buses.",
@@ -12919,7 +12919,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の テスに くだけた ことばで はなしかけられたら、So you mean ～? で いみを たしかめよう。さいごに We say ～ with friends, but we write ～. と いおう",
+          "goalJa": "ビリモが テスの やくを するよ。テスに くだけた ことばで はなしかけられたら、So you mean ～? で いみを たしかめよう。さいごに We say ～ with friends, but we write ～. と いおう",
           "starterEn": "Hey! Let's pretend I'm Tess. I'm gonna build a new robot today. Do you wanna help me? What should it do?",
           "targetExpressions": [
             "\"I'm gonna try it!\" means \"I'm going to try it.\"",
@@ -13435,7 +13435,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ノバと きじを よもう。What is this article about? と きかれたら This article is about ～. で こたえ、The main idea is that ～. で だいじな ところを いおう",
+          "goalJa": "ハルが ノバの やくを するよ。ノバと きじを よもう。What is this article about? と きかれたら This article is about ～. で こたえ、The main idea is that ～. で だいじな ところを いおう",
           "starterEn": "Beep! Let's pretend I'm Nova. Here's today's Tomorrow Times. What's this article about? What do you think the main idea is?",
           "targetExpressions": [
             "This article is about a robot that plants trees.",
@@ -13933,7 +13933,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の テスに じぶんの はつめいを My invention is a ～ that ～. It will help ～. で しょうかいしよう。How does it work? や One problem? と きかれたら こたえよう",
+          "goalJa": "リコが テスの やくを するよ。テスに じぶんの はつめいを My invention is a ～ that ～. It will help ～. で しょうかいしよう。How does it work? や One problem? と きかれたら こたえよう",
           "starterEn": "Hi! Let's pretend I'm Tess. The Expo is coming soon. What's your invention? How does it work, and who will it help?",
           "targetExpressions": [
             "My invention is a pencil that checks spelling. It will help students write better.",
@@ -14431,7 +14431,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ノバと さよなら ツアー。まちで 見た ものを This is a ～ that ～. で せつめいし、One good point is that ～. で いい ところも いおう",
+          "goalJa": "キコが ノバの やくを するよ。ノバと さよなら ツアー。まちで 見た ものを This is a ～ that ～. で せつめいし、One good point is that ～. で いい ところも いおう",
           "starterEn": "Beep! Let's pretend I'm Nova. This is our goodbye tour. What was your favorite thing in the City of Tomorrow? What's one good point about it?",
           "targetExpressions": [
             "This is a robot that waters flowers. One good point is that it saves water.",
@@ -14950,7 +14950,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "AI の ノバに はくらんかいの かんそうを きかれたら The future is something that we create together. を つかって こたえよう。Why? と きかれたら りゆうも いおう",
+          "goalJa": "ビリモが ノバの やくを するよ。ノバに はくらんかいの かんそうを きかれたら The future is something that we create together. を つかって こたえよう。Why? と きかれたら りゆうも いおう",
           "starterEn": "Beep! Let's pretend I'm Nova. Welcome to the Invention Expo! Which invention do you like best? Why do you like it?",
           "targetExpressions": [
             "The future is something that we create together.",

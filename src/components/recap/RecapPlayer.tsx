@@ -15,7 +15,7 @@ import type { CharacterId } from "@/lib/game/characters";
 import { apiPost } from "@/lib/api/client";
 import { RecapWatchedResponseSchema, type RecapWatchedResponse } from "@/lib/api/contracts";
 import { focusLabel } from "@/lib/curriculum/phonicsButtons";
-import { recapProgress, type RecapScript, type RecapSegment } from "@/lib/recap/script";
+import { recapProgress, speakerLabelJa, type RecapScript, type RecapSegment } from "@/lib/recap/script";
 import { speak, speakItem, stopSpeech as stopAllSpeech } from "@/lib/speech/tts";
 
 export type RecapPhase = "speak" | "repeat" | "gap";
@@ -172,8 +172,11 @@ export function RecapPlayer({ script, offline = false, initial }: { script: Reca
 
   const progress = finished ? 1 : recapProgress(script, index, elapsed);
   const chapterNow = [...script.chapters].reverse().find((c) => c.index <= index);
-  const activeHost = seg.host;
+  // run19 P6: ふきだしの なまえは いつも 話して いる 人。リコ・キコ・エマせんせいの セリフでは ホストの ふたりは うごかない
   const sid = speakerId(seg.speaker);
+  const guest = !!seg.speaker && !/^(haru|birimo)$/i.test(seg.speaker);
+  const activeHost = guest ? null : seg.speaker ? (seg.speaker.toLowerCase() as RecapSegment["host"]) : seg.host;
+  const label = speakerLabelJa(seg.speaker, seg.host);
   const repeatLeft = phase === "repeat" ? Math.max(0, 1 - phaseElapsed / seg.pauseMs) : 0;
 
   return (
@@ -197,7 +200,7 @@ export function RecapPlayer({ script, offline = false, initial }: { script: Reca
         <div className="relative min-h-[360px] bg-[radial-gradient(120%_90%_at_50%_10%,#f2c46a_0%,#1d4a52_55%,#0b1f2e_100%)] px-3 pb-4 pt-3">
           {/* ホストのふきだし */}
           <div className={`mx-auto max-w-md rounded-2xl border-2 border-[#7a4e0c] bg-[#fff8e6] px-4 py-2 text-center text-base font-black text-[#2a1a03] shadow-md ${activeHost === "birimo" ? "mr-2" : "ml-2"}`}>
-            <span className="mr-1 text-xs text-[#9a6a12]">{seg.speaker && !seg.repeat ? seg.speaker : activeHost === "birimo" ? "ビリモ" : "ハル"}</span>
+            <span className="mr-1 text-xs text-[#9a6a12]" data-testid="recap-speaker">{label}</span>
             {seg.sayJa}
           </div>
 
@@ -213,10 +216,23 @@ export function RecapPlayer({ script, offline = false, initial }: { script: Reca
             {seg.speaker && (
               <div className="mb-1 flex items-center gap-2 text-sm font-bold text-[var(--gold-dark)]">
                 {sid ? <Portrait id={sid} size={36} /> : <span className="text-2xl" aria-hidden>👩‍🏫</span>}
-                {seg.speaker}
+                {label}
               </div>
             )}
-            {seg.emoji && !seg.speaker && <div className="text-5xl" aria-hidden>{seg.emoji}</div>}
+            {seg.preview && seg.preview.length > 0 ? (
+              <div className="w-full" data-testid="recap-preview">
+                <p className="font-title text-lg text-[var(--gold)]">Lesson {script.lessonNo}</p>
+                <p className="text-sm font-bold text-[var(--on-dark-2)]">{script.titleJa}</p>
+                <ul className="mt-2 flex flex-wrap justify-center gap-2" aria-label="きょうの ことば">
+                  {seg.preview.map((p) => (
+                    <li key={p.en} className="flex w-16 flex-col items-center rounded-xl bg-white/10 px-1 py-1">
+                      <span className="text-3xl" aria-hidden>{p.emoji}</span>
+                      <span className="text-xs font-bold" lang="en">{p.en}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ) : seg.emoji && !seg.speaker && <div className="text-5xl" aria-hidden>{seg.emoji}</div>}
             {seg.en && (
               <button type="button" onClick={() => sayAgain(seg.en!)} aria-label={`${seg.en}（タップで きく）`} data-testid="recap-word"
                 className="mt-1 rounded-xl px-2 text-3xl font-black leading-tight tracking-wide hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#ffe066]" lang="en">

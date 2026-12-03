@@ -46,7 +46,7 @@ export function TalkView({ theme, state, initial, onLeave }: { theme: TalkTheme;
 
   return (
     <div className="space-y-4">
-      <OfflineNote show={state.offline} note="AI の かわりに だいほんで おへんじ するよ" />
+      <OfflineNote show={state.offline} note="いまは だいほんで おへんじ するよ" />
       <Link href="/library" className="text-sm font-bold text-[var(--on-dark-2)] underline">◀ としょかん</Link>
       <h1 className="rpg-title text-center text-2xl">{theme.emoji} {theme.titleJa}</h1>
 
