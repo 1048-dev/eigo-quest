@@ -38,13 +38,13 @@
           "en": "Climb the cloud stairs!",
           "ja": "雲の 階段を のぼって！",
           "action": "ひざを 上げて ふわふわ 足ぶみ",
-          "emoji": "☁️"
+          "emoji": "⬆️"
         },
         {
           "en": "Spin like a globe!",
           "ja": "地球儀みたいに くるっと まわって！",
           "action": "その場で ゆっくり 1 かい まわる",
-          "emoji": "🌐"
+          "emoji": "🌍"
         },
         {
           "en": "Point to a continent!",
@@ -56,7 +56,7 @@
           "en": "Wave hello to the penguins!",
           "ja": "ペンギンに 手を ふって こんにちは！",
           "action": "ペンギンみたいに 手を パタパタ",
-          "emoji": "🐧"
+          "emoji": "👋"
         }
       ],
       "phonics": {
@@ -82,7 +82,7 @@
         {
           "en": "globe",
           "ja": "地球儀",
-          "emoji": "🌐",
+          "emoji": "🌍",
           "core": true
         },
         {
@@ -93,12 +93,14 @@
         {
           "en": "hall",
           "ja": "大きな 広間・会議場",
-          "emoji": "🏛️"
+          "emoji": "🏛️",
+          "abstract": true
         },
         {
           "en": "chair",
           "ja": "議長",
-          "emoji": "🪑"
+          "emoji": "🪑",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Words can heal hearts. Today, we climb the cloud stairs at the very top of Heart Hill. The steps are soft and white, and they bounce a little under our feet. Birimo bounces the most. At the top, a huge door opens, and we walk into the Hall of the Round Table. In the middle stands a giant round table with a world map painted on it. Above the table floats a small, friendly globe with a big smile. He spins and says, Welcome, friends! I'm Orbit, the chair of this table. Every voice counts! Six children are sitting around the table with their teachers. Amina is from Africa, Priya is from Asia, Nadia is from Europe, Sam is from North America, Mateo is from South America, and Liam is from Oceania. One chair is empty. It's for Antarctica. Orbit laughs. No children live there, but the penguins send their hello! Haru says, Children from every continent sit at this table. Say it with me. Children from every continent sit at this table. Excellent! Orbit points to a golden sign on the wall. Let's read the sign. \"Welcome to the Hall of the Round Table. At this table, children from every continent meet to talk about our big, beautiful world. We share what we know, we listen to different ideas, and we look for answers together. In four weeks, this hall will hold the Children's World Conference. Every child at the table will have a chance to speak, and you will make new friends from all over the world. Around the table stand six lanterns. Right now, they are all dark. Each time you learn a new way of working together, something wonderful will happen. Remember, there are no small voices here. Every voice counts!\" When is the Children's World Conference? In four weeks. How many lanterns are there? Six, and right now they are all dark. Kiko touches one lantern gently. It feels cool and quiet, as if it is waiting for us. Now, phonics. Many environment words are built from parts. Environment is environ plus ment, so don't forget the n before the m. Sustainable is sustain plus able, so it can keep going. Renewable is re plus new plus able, so it can be made new again. Next time, we'll have lunch at the hall and learn about food.",
@@ -582,22 +584,26 @@
           "en": "leftovers",
           "ja": "のこりもの",
           "emoji": "🍱",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "buffet",
           "ja": "バイキング（すきな ものを とる 食事）",
-          "emoji": "🍛"
+          "emoji": "🍛",
+          "abstract": true
         },
         {
           "en": "serving",
           "ja": "1 人分の りょう",
-          "emoji": "🥄"
+          "emoji": "🥄",
+          "abstract": true
         },
         {
           "en": "fried rice",
           "ja": "チャーハン",
-          "emoji": "🍚"
+          "emoji": "🍚",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Children from every continent sit at this table. Today, it's lunchtime at the Hall of the Round Table. There is a long buffet with rice, bread, noodles, soup, salad and fruit from every continent. Birimo grabs the biggest plate he can find. He takes three rolls, two bowls of noodles, a mountain of rice and five pancakes. The mountain is taller than his head! He eats and eats, and then he leans back and holds his tummy. I can't eat another bite! Sam looks at all the leftovers and smiles kindly. He says, In my town, we learned something surprising. About one third of food is wasted. Say it with me. About one third of food is wasted. Well done! Birimo's face turns pink. Oops. Sorry, food! Orbit spins over to us and shows us a fact card. Let's read it. \"Food Facts from the Round Table. Around the world, about one third of all the food we grow is never eaten. Some food goes bad on farms, some is thrown away at shops, and some is left on plates at home and at school. When food is wasted, the water, land and hard work that went into it are wasted, too. But here is the good news. People everywhere are finding ways to help. Many schools now let children take smaller servings and come back for more. Some families plan their meals and turn leftovers into new dishes, like fried rice or soup. Every bite we eat instead of throwing away makes a difference.\" How much food is wasted around the world? About one third. What can families do with leftovers? They can make new dishes, like fried rice or soup. Birimo takes a small plate this time and wraps up his extra rolls to share later. Now, phonics. More environment words are built from parts. Pollution comes from pollute. Drop the e and add i, o, n. Recycle is re, which means again, plus cycle, which means circle. Conservation comes from conserve. Drop the e and add a, t, i, o, n. Next time, Amina will tell us about clean water.",
@@ -1058,7 +1064,7 @@
           "en": "Push the pump handle up and down!",
           "ja": "ポンプの とっての 上げ下げを して！",
           "action": "うでを 上下に うごかす",
-          "emoji": "⛽"
+          "emoji": "↕️"
         },
         {
           "en": "Catch the cool water in your hands!",
@@ -1096,13 +1102,15 @@
         {
           "en": "well",
           "ja": "井戸",
-          "emoji": "🕳️",
-          "core": true
+          "emoji": "🔊",
+          "core": true,
+          "abstract": true
         },
         {
           "en": "pump",
           "ja": "ポンプ",
-          "emoji": "⛽"
+          "emoji": "⛽",
+          "abstract": true
         },
         {
           "en": "bucket",
@@ -1112,7 +1120,8 @@
         {
           "en": "market",
           "ja": "市場",
-          "emoji": "🧺"
+          "emoji": "🧺",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, About one third of food is wasted. Today, Amina from Africa shares a story with the whole table. She holds up a photo of her town. It is sunny and dry, with red earth and tall, shady trees. Amina says, When my mother was a girl, she walked a long way every morning to get water. She carried a heavy bucket home on her head. In some places, many girls and boys still do that today, so they have less time for school and play. Then Amina smiles. But last year, my town built a new well with a pump. Now the water is close to our homes. Orbit spins slowly and says, Around the world, millions of people don't have clean water nearby. Say it with me. Millions of people don't have clean water nearby. Very good! Amina passes around a letter she wrote for the table. Let's read Amina's letter. \"Dear friends at the Round Table, I want to tell you about our new well. Before, the closest clean water was far away, near the next village. Girls and boys spent hours walking there and back. Last year, grown-ups from our town worked together with builders to dig a deep well. Now there is a strong pump right next to the market. You push the handle up and down, and clean, cool water comes out. My little brother says it is the best thing in town. Now girls and boys have more time for school, homework and soccer. Water is precious, so we use it carefully. From your friend, Amina.\" Where is the new pump? Right next to the market. What do girls and boys have more time for now? School, homework and soccer. I say, These are big problems, and you don't have to fix the whole world. Small actions count. If world news ever makes you feel worried, talk to a grown-up you trust, like a family member or a teacher. Now, phonics. Ecosystem is eco, which means home or nature, plus system. Deforestation is de, which means take away, plus forest plus a, t, i, o, n. Global comes from globe. Drop the e and add a, l. Next time, Priya will tell us about a very special bus.",
@@ -1574,7 +1583,7 @@
           "en": "Honk the horn! Beep beep!",
           "ja": "クラクションを ならして！ ブッブー！",
           "action": "手の ひらで ぽんと おす",
-          "emoji": "📯"
+          "emoji": "🔊"
         },
         {
           "en": "Open a book and read!",
@@ -1618,12 +1627,14 @@
         {
           "en": "volunteer",
           "ja": "ボランティア",
-          "emoji": "🙋"
+          "emoji": "🙋",
+          "abstract": true
         },
         {
           "en": "borrow",
           "ja": "かりる",
-          "emoji": "📚"
+          "emoji": "📚",
+          "abstract": true
         },
         {
           "en": "rice field",
@@ -2128,7 +2139,8 @@
           "en": "challenge",
           "ja": "課題・むずかしい 問題",
           "emoji": "🧩",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "pin",
@@ -2138,12 +2150,14 @@
         {
           "en": "affect",
           "ja": "えいきょう する",
-          "emoji": "🌏"
+          "emoji": "🌏",
+          "abstract": true
         },
         {
           "en": "handwriting",
           "ja": "手書きの 字",
-          "emoji": "✍️"
+          "emoji": "✍️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Every child should be able to go to school. Today, we're making a world map of challenges. Orbit rolls out a giant paper map across the round table. We have colorful pins and cards. Blue pins are for clean water, green pins are for food, and yellow pins are for learning. Kiko writes the cards in her neatest handwriting, Haru and Riko push in the pins, and Birimo draws tiny pictures of buckets, books and bread. I help everyone check every card, so each fact is true. Soon, the map is covered with pins, from the hills of Asia to the beaches of Oceania. Haru steps back and points at the green pins. Look! They're everywhere. This challenge affects many countries. Say it with me. This challenge affects many countries. Fantastic! Then we present our map to the six children. Let's read our presentation. \"Hello, everyone. This is our world map of challenges. The blue pins show places where people are working to bring clean water closer to homes, like Amina's new well. The green pins show food waste. About one third of food is wasted, and this challenge affects many countries, including ours. The yellow pins show places where children are getting new chances to learn, like Priya's library bus. Each challenge is big, but each pin also has a card with good news. People are building wells, sharing food and driving books to villages. Thank you for listening. We hope you can help, too. Do you have any questions?\" What do the yellow pins show? Places where children are getting new chances to learn. What is on each card? Good news. Everyone claps, and Orbit spins so fast that he almost wobbles. Every voice counts! Suddenly, the first lantern begins to glow, softly at first, then bright and golden. The Lantern of Knowing lights up! We know so much more about our world now. Now, phonics. Let's review. Environment has an n before the m. Recycle is re plus cycle, which means circle again. Solar comes from sol, which means sun. Next time, we'll visit Mateo's uncle on his farm.",
@@ -2647,23 +2661,26 @@
         {
           "en": "farmer",
           "ja": "農家の 人",
-          "emoji": "👨‍🌾",
+          "emoji": "🧑‍🌾",
           "core": true
         },
         {
           "en": "point of view",
           "ja": "見かた・立場",
-          "emoji": "👀"
+          "emoji": "👀",
+          "abstract": true
         },
         {
           "en": "field",
           "ja": "畑",
-          "emoji": "🌱"
+          "emoji": "🌱",
+          "abstract": true
         },
         {
           "en": "weed",
           "ja": "ざっ草",
-          "emoji": "🌿"
+          "emoji": "🌿",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, This challenge affects many countries. Today, Mateo from South America brings us a surprise. Orbit opens a round window in the hall, and through it we can see his uncle's farm, high in the green mountains. Mateo's uncle waves at us from a field of carrots. He pulls up a carrot with two legs, like a little dancer. Then he pulls up another one shaped like a heart, and a tiny one that looks like a smiling face. Birimo laughs. Can carrots dance? Mateo's uncle laughs, too, but then he explains that funny-shaped carrots are hard to sell. Many shops only want straight ones. I say, Let's think from a different point of view（見かた・立場）. A point of view is the way someone sees a problem from their own place. Kiko thinks about all that hard work and says, From the farmer's point of view, every carrot is precious. Say it with me. From the farmer's point of view, every carrot is precious. Super! Mateo shares an interview with his uncle. Let's read it. \"Mateo: Uncle, how long does it take to grow a carrot? Uncle: About three months. I plant the seeds, water them, pull the weeds and protect them from hungry rabbits. Mateo: What happens to carrots with funny shapes? Uncle: Some shops don't want them, because they think customers won't buy them. But they taste just as sweet as straight ones. Mateo: So what do you do with them? Uncle: I sell some at the village market, and some become carrot soup and juice. Mateo: What do you wish people knew? Uncle: That a carrot is a carrot, whatever its shape. From my point of view, every carrot is precious.\" How long does it take to grow a carrot? About three months. Do funny-shaped carrots taste different? No, they taste just as sweet. Now, phonics. Let's say big numbers. One million has six zeros. Ten million has seven zeros. One hundred million has eight zeros. Remember, we say two million, not two millions. Next time, Sam will tell us about his aunt's grocery shop.",
@@ -3153,17 +3170,20 @@
         {
           "en": "customer",
           "ja": "お客さん",
-          "emoji": "🛒"
+          "emoji": "🛒",
+          "abstract": true
         },
         {
           "en": "date label",
           "ja": "日づけの ラベル",
-          "emoji": "🏷️"
+          "emoji": "🏷️",
+          "abstract": true
         },
         {
           "en": "wonky veggie box",
           "ja": "ふぞろい やさいの はこ",
-          "emoji": "📦"
+          "emoji": "📦",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, From the farmer's point of view, every carrot is precious. Today, we look at food from a shop's point of view. Sam from North America tells us about his aunt. She runs a small grocery shop on a busy street, with baskets of apples, bananas and tomatoes out front. Every morning, she opens the doors at seven, and her neighbors stop by for fresh bread and fruit. Birimo asks, Why would a shop throw away good food? Sam explains that many customers pick only the shiniest, roundest apples. The ones with little spots stay on the shelf. Also, every package has a date label, and some people won't buy anything when the date is close. Riko nods and says, Shops throw away food because customers want perfect fruit. Say it with me. Shops throw away food because customers want perfect fruit. Nice job! But Sam's aunt had an idea. Let's read the notice in her shop window. \"Hello, shoppers! Meet our new Wonky Veggie Boxes! Inside each box, you'll find carrots with two legs, bumpy potatoes, tiny apples and tomatoes in funny shapes. They look a little different, but they taste just as delicious. Each box costs less than regular vegetables, so you save money, too. And please remember, a best-by date tells you when food is at its best. Food is often still good after that date, so look, smell and ask a grown-up. Every box you buy helps farmers and keeps good food from being thrown away. Ask us about this week's box. Thank you for shopping with us!\" What's inside a Wonky Veggie Box? Carrots with two legs, bumpy potatoes, tiny apples and funny-shaped tomatoes. What does a best-by date tell you? When food is at its best. Sam says the boxes sell out every Friday, and his aunt throws away much less food now! Now, phonics. Here are even bigger numbers. One billion has nine zeros. About eight billion people live on Earth, so eight billion is a very big number. Two point five million means two and a half million. Next time, Liam will tell us about plastic and the sea.",
@@ -3609,7 +3629,7 @@
           "en": "Pick up a bottle cap!",
           "ja": "ペットボトルの ふたを ひろって！",
           "action": "しゃがんで つまみ上げる",
-          "emoji": "🔵"
+          "emoji": "🤏"
         },
         {
           "en": "Swim like a sea turtle!",
@@ -3647,13 +3667,15 @@
         {
           "en": "plastic",
           "ja": "プラスチック",
-          "emoji": "🧴",
-          "core": true
+          "emoji": "🥤",
+          "core": true,
+          "abstract": true
         },
         {
           "en": "beach clean-up",
           "ja": "海岸そうじ",
-          "emoji": "🏖️"
+          "emoji": "🏖️",
+          "abstract": true
         },
         {
           "en": "gloves",
@@ -3663,7 +3685,8 @@
         {
           "en": "bottle cap",
           "ja": "ペットボトルの ふた",
-          "emoji": "🔵"
+          "emoji": "🔊",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Shops throw away food because customers want perfect fruit. Today, Liam from Oceania holds up a plastic water bottle. He says, Plastic is amazing in many ways. It's light, it's cheap, and it keeps food fresh. Then he shows us a photo of a beach near his home, with bottle caps and plastic bags in the sand. I teach everyone a new linking word. When you connect a good point and a bad point, you can use however. Haru tries it. Plastic is useful. However, it can harm the sea. Say it with me. Plastic is useful. However, it can harm the sea. Perfect! Birimo gasps. Oh no! The sea is not a trash can! Liam nods. That's right, and the good news is that many people are helping. Liam's class decided to do something about it. Let's read his beach clean-up report. \"Our Beach Clean-Up Report. Last Saturday, our class and our teachers held a beach clean-up. Everyone wore gloves, and the grown-ups picked up anything sharp. In two hours, we filled twelve big bags. We found bottle caps, straws, food wrappers and one very old flip-flop. Plastic is useful, because it keeps our sandwiches fresh. However, when plastic ends up in the sea, turtles and seabirds can mistake it for food. After the clean-up, we made a promise. We will bring reusable bottles to school and use lunch boxes instead of plastic bags. The beach looked beautiful, and a little crab came out to say thank you!\" How many bags did the class fill? Twelve big bags. What did the class promise to bring to school? Reusable bottles. Birimo walks sideways and says, I'm playing the crab! Thank you, friends! Now, phonics. Let's say parts of a whole. One of two equal parts is half. One of three equal parts is one third. Two of three equal parts is two thirds. Thirds has an s, because there are two of them. Remember, about one third of food is wasted. Next time, we'll ask everyone at the hall some questions.",
@@ -4109,7 +4132,7 @@
           "en": "Count on your fingers!",
           "ja": "ゆびで かぞえて！",
           "action": "ゆびを 1 本ずつ おる",
-          "emoji": "🖐️"
+          "emoji": "🧮"
         },
         {
           "en": "Draw a tall tally chart!",
@@ -4148,22 +4171,25 @@
           "en": "survey",
           "ja": "アンケート",
           "emoji": "📋",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "result",
           "ja": "けっか",
-          "emoji": "📊"
+          "emoji": "📊",
+          "abstract": true
         },
         {
           "en": "tally chart",
           "ja": "正の字の ひょう",
-          "emoji": "✏️"
+          "emoji": "✏️",
+          "abstract": true
         },
         {
           "en": "clipboard",
           "ja": "クリップボード",
-          "emoji": "📎"
+          "emoji": "📋"
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Plastic is useful. However, it can harm the sea. Today, Orbit asks us to do a survey. We ask the children and teachers at the hall the same three questions about recycling, water and food. Riko and Kiko hold clipboards, Haru counts the answers, and Birimo makes a very tall tally chart. In the end, we ask forty people. Nadia and Mateo even help us count the last answers, and everyone is very kind and patient. Haru looks at the results and shouts, Everyone recycles! But I smile. Careful! Not everyone answered yes. Haru laughs. Oops! You're right. When we aren't completely sure, we can say it seems that. Haru tries again. It seems that more people are recycling. Say it with me. It seems that more people are recycling. Great! We can also say, This might mean that something is true. Let's read our survey results. \"Round Table Survey Results. We asked forty children and teachers at the hall three questions. First, do you recycle more now than two years ago? Thirty people said yes. It seems that more people are recycling. Second, do you turn off the water while you brush your teeth? Twenty people said yes. That is half of the group. This might mean that many of us can still save more water. Third, do you always take only the food you can finish? Ten people said yes. That is a quarter. This might mean that many of us are still learning. We did not ask everyone in the world, so these results are only about our group.\" How many people said they recycle more? Thirty people. Why can't we say everyone? Because we only asked our group, and not everyone said yes. Now, phonics. A quarter means one of four equal parts. Fifty percent is the same as half. Seventy percent means seventy out of one hundred. Don't add an s to percent. About seventy percent of the Earth's surface is water. Next time, we'll put many points of view together in one big presentation.",
@@ -4604,7 +4630,7 @@
           "en": "Hold up your poster!",
           "ja": "ポスターを かかげて！",
           "action": "りょう手で 高く もち上げる",
-          "emoji": "🖼️"
+          "emoji": "🪧"
         },
         {
           "en": "Point to the farmer, then the shop!",
@@ -4649,7 +4675,8 @@
           "en": "presentation",
           "ja": "発表",
           "emoji": "📽️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "audience",
@@ -4659,12 +4686,14 @@
         {
           "en": "neighbor",
           "ja": "ご近所さん",
-          "emoji": "🏡"
+          "emoji": "🏡",
+          "abstract": true
         },
         {
           "en": "packaging",
           "ja": "つつみ・パッケージ",
-          "emoji": "🛍️"
+          "emoji": "🛍️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, It seems that more people are recycling. Today, we give a big presentation to the whole Round Table. Amina, Priya, Nadia, Sam, Mateo and Liam sit with their teachers, ready to listen. Each of us holds a poster. Haru has the farmer, Riko has the shop, Birimo has the family, and Kiko has the sea. I teach everyone two more linking words. Moreover adds another strong point. Therefore shows the result. Haru asks, Is moreover the same as and? I say, It's similar, but moreover sounds great in a presentation, and it adds a stronger point. Kiko practices the ending. Sharing food helps people. Moreover, it saves money. Therefore, we should share extra food. Say it with me. Moreover, it saves money. Therefore, we should share extra food. Great job! Now, let's read our presentation. \"Today, we'd like to look at food from many points of view. From the farmer's point of view, every carrot is precious, even the funny-shaped ones. From the shop's point of view, it's hard to sell food that doesn't look perfect. However, wonky veggie boxes are helping. From a family's point of view, leftovers can become tasty new meals. From the sea's point of view, less plastic packaging means a cleaner home for turtles. When we share extra food with neighbors, fewer good things go to waste. Moreover, it saves money. Therefore, we should share extra food. Let's work together. Thank you for listening!\" How many points of view did we talk about? Four: the farmer, the shop, the family and the sea. What does moreover do? It adds another strong point. The six children clap, and Orbit spins and spins. Every voice counts! Then the second lantern flickers and starts to glow with soft rainbow light. The Lantern of Many Views lights up! Two lanterns are shining now. Now, phonics. Let's review. One billion has nine zeros. One third means one of three equal parts. Renewable is re plus new plus able. Next time, Orbit will teach us about debates, where two teams take turns sharing different opinions.",
@@ -5154,12 +5183,14 @@
           "en": "debate",
           "ja": "ディベート・とうろん",
           "emoji": "🗣️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "team",
           "ja": "チーム",
-          "emoji": "👥"
+          "emoji": "👥",
+          "abstract": true
         },
         {
           "en": "timer",
@@ -5169,7 +5200,8 @@
         {
           "en": "take turns",
           "ja": "じゅんばんに する",
-          "emoji": "🔄"
+          "emoji": "🔄",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Moreover, it saves money. Therefore, we should share extra food. Two lanterns are shining beside the round table now, and the Lantern of Many Views shines the warmest. This morning, Orbit spins slowly above the table and says, Every voice counts! Today, we'll learn how to have a debate. A debate（ディベート） is a special kind of talk. Haru looks a little worried. Is it a fight? Orbit laughs. Not at all! In a debate, two teams share different opinions. Say it with me. In a debate, two teams share different opinions. Great! One team says yes to a topic, and the other team says no. Both teams listen carefully and give reasons. Birimo puts on a pair of glasses with no glass in them. I'm playing a very serious judge! Hmm, hmm. Everybody giggles. Then a sign appears over the table. Let's read Orbit's debate rules. \"Welcome to the Round Table Debate! Here are our six rules. Rule one: There are two teams. One team agrees with the topic, and the other team does not. Rule two: Take turns. Only one person speaks at a time, and everyone else listens. Rule three: Watch the timer. Each speaker has one minute, so speak clearly and don't rush. Rule four: Use reasons and facts. Don't just say, I'm right! Explain why. Rule five: Disagree with ideas, not people. You can say, I see your point, but... Never laugh at anyone. Rule six: When the debate is over, thank the other team. Remember, a debate is not about winning. It is about thinking more deeply, together. Every voice counts!\" How long can each speaker talk? One minute. What should you do when the debate is over? Thank the other team. Amina raises her hand. In my class, we had a debate about longer lunch breaks. It was really fun, because I heard ideas I had never thought of. Mateo nods. And we all shook hands at the end. Now, phonics. In a debate, say your main idea strongly and clearly. Slow down, look up, and stress the most important word. Our MAIN point is. Let me explain WHY. This is the KEY point. Then let your voice fall at the end. Next time, Orbit will give us our debate topic, and Haru and Riko will get their side.",
@@ -5657,17 +5689,20 @@
           "en": "claim",
           "ja": "主張",
           "emoji": "📣",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "school garden",
           "ja": "学校の 畑",
-          "emoji": "🌱"
+          "emoji": "🌱",
+          "abstract": true
         },
         {
           "en": "side",
           "ja": "がわ・立場",
-          "emoji": "⚖️"
+          "emoji": "⚖️",
+          "abstract": true
         },
         {
           "en": "judge",
@@ -6159,17 +6194,20 @@
           "en": "reason",
           "ja": "りゆう",
           "emoji": "💡",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "evidence",
           "ja": "しょうこ",
-          "emoji": "🔍"
+          "emoji": "🔍",
+          "abstract": true
         },
         {
           "en": "seed",
           "ja": "たね",
-          "emoji": "🌰"
+          "emoji": "🔊",
+          "abstract": true
         },
         {
           "en": "sprout",
@@ -6357,7 +6395,7 @@
                 "Hmm. Can you give an example?",
                 "Sure. At Mateo's school, children grow beans and cook them for lunch."
               ],
-              "emoji": "🫘"
+              "emoji": "🌱"
             },
             "subtitleEn": "Haru stands up. Our first point is that gardens teach us about food. Kiko asks, Can you give an example? Riko says, Sure. At Mateo's school, children grow beans."
           },
@@ -6617,7 +6655,7 @@
           "en": "Carry a heavy watering can!",
           "ja": "おもい じょうろを はこんで！",
           "action": "りょう手で おもそうに じょうろを もって あるく",
-          "emoji": "🪣"
+          "emoji": "💧"
         },
         {
           "en": "Pull the weeds!",
@@ -6629,7 +6667,7 @@
           "en": "Shake your head politely!",
           "ja": "ていねいに くびを よこに ふって！",
           "action": "にこっと しながら ゆっくり くびを ふる",
-          "emoji": "🙂"
+          "emoji": "↔️"
         },
         {
           "en": "Raise your hand to answer!",
@@ -6662,17 +6700,20 @@
           "en": "rebuttal",
           "ja": "反論",
           "emoji": "🛡️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "watering can",
           "ja": "じょうろ",
-          "emoji": "🚿"
+          "emoji": "🔊",
+          "abstract": true
         },
         {
           "en": "summer vacation",
           "ja": "夏休み",
-          "emoji": "🏖️"
+          "emoji": "🏖️",
+          "abstract": true
         },
         {
           "en": "herb",
@@ -7163,12 +7204,14 @@
           "en": "mini debate",
           "ja": "ミニ ディベート",
           "emoji": "🎤",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "tie",
           "ja": "ひきわけ",
-          "emoji": "🟰"
+          "emoji": "🔊",
+          "abstract": true
         },
         {
           "en": "show of hands",
@@ -7178,7 +7221,8 @@
         {
           "en": "fair play",
           "ja": "フェアプレー・せいせいどうどう",
-          "emoji": "🤝"
+          "emoji": "🤝",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, We disagree because gardens take a lot of time. Today is the big day: our first mini debate! All six children and their teachers sit around the round table to watch. Orbit floats in the middle with a little clock on his front. I am the timer today! Each speaker has one minute. Birimo bows to the audience. I'm playing a famous debate star! Orbit chuckles and spins once. Let's begin! Riko goes first and gives the claim. Beep! The minute is up. Orbit says, Thank you. Now, the other team, please. Say it with me. Thank you. Now, the other team, please. Perfect! A good chair always thanks the speaker and gives the next team a turn. Let's read the debate script. \"Orbit: Welcome to our mini debate! The topic is, Schools should have gardens. Yes team, please begin. Riko: We believe that schools should have gardens. Our first point is that gardens teach us about food. Orbit: Thank you. Now, the other team, please. Kiko: We disagree because gardens take a lot of time, especially during summer vacation. Haru: That's a fair point. However, families and teachers can take turns, and we can plant vegetables that grow before summer. Birimo: The other team said families could help. But not every family has free time. Orbit: Thank you, both teams. Every voice counts! Now, let's thank each other.\" Who gave the yes team's claim? Riko. What did Haru say about the summer? Families and teachers can take turns, and they can plant vegetables that grow before summer. Then all four friends stand up and shake hands. Orbit asks for a show of hands, just for fun. Amina, Sam and Liam vote yes. Priya, Nadia and Mateo vote no. It's a tie! Everyone laughs. Orbit says, Both sides had good points, and both teams were kind. That is the real win! Suddenly, the third lantern by the table begins to shine. The Lantern of Debate lights up! Now three lanterns shine together. Now, phonics. Let's review. We beLIEVE that: stress believe. We disaGREE because: stress agree. Half means one of two equal parts, and we write it as one over two. Pollution comes from pollute: drop the e and add i, o, n. Next time, we'll put our heads together and look for solutions.",
@@ -7332,7 +7376,7 @@
               "items": [
                 "tie"
               ],
-              "emoji": "🟰"
+              "emoji": "👯"
             },
             "pauseMs": 2000,
             "subtitleEn": "Tie. Three hands for yes, three hands for no. The same! Tie!"
@@ -7630,7 +7674,7 @@
           "en": "Open the fridge!",
           "ja": "れいぞうこを あけて！",
           "action": "とびらを ひらく まね",
-          "emoji": "🧊"
+          "emoji": "🚪"
         },
         {
           "en": "Put an apple on the shelf!",
@@ -7648,7 +7692,7 @@
           "en": "Share with your friend!",
           "ja": "友だちと わけて！",
           "action": "となりの 人に なにかを わたす まね",
-          "emoji": "🫶"
+          "emoji": "🤝"
         }
       ],
       "phonics": {
@@ -7675,22 +7719,26 @@
           "en": "solution board",
           "ja": "解決策ボード",
           "emoji": "📋",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "sharing fridge",
           "ja": "わけあい れいぞうこ",
-          "emoji": "🧊"
+          "emoji": "🧊",
+          "abstract": true
         },
         {
           "en": "community center",
           "ja": "公民館",
-          "emoji": "🏢"
+          "emoji": "🏢",
+          "abstract": true
         },
         {
           "en": "extra",
           "ja": "あまった・よぶんの",
-          "emoji": "➕"
+          "emoji": "➕",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Thank you. Now, the other team, please. The mini debate was fun, but today Orbit has a new challenge. We've talked about problems. Now, let's look for solutions! A solution is an idea that helps fix a problem. Orbit spins over the part of the map that says food waste. Remember, about one third of food is wasted. What can we do about it? Sam raises his hand first. In my town, there is a sharing fridge at the community center. People put extra food inside, and anyone who needs it can take some. Haru's eyes go wide. Anyone? For free? Sam nods. Yes. A bakery brings bread at the end of the day, and families bring vegetables from their gardens. Riko writes on the solution board. One solution is to share extra food. Say it with me. One solution is to share extra food. Fantastic! Kiko adds another idea. At school, we could have a sharing shelf. If you don't want your apple, you put it on the shelf, and someone else can enjoy it. Birimo raises both hands. I'm playing a hungry squirrel! I'll take all the nuts! I laugh. Then the shelf wouldn't be fair, Birimo. Let's read the notice on Sam's sharing fridge. \"Welcome to the Sharing Fridge! This fridge belongs to everyone in our neighborhood. Please share extra food that is fresh and clean, such as fruit, vegetables, bread and sealed packages. Please write today's date on a sticker before you put food inside. However, please don't bring raw meat or fish, because they go bad quickly. Volunteers check the fridge every morning and every evening. Therefore, the food stays safe and the fridge stays clean. Take what you need, and leave some for others. For example, last week a bakery shared twenty loaves of bread, and every loaf found a home. Thank you for helping us waste less food!\" Why shouldn't people bring raw meat or fish? Because they go bad quickly. How many loaves of bread did the bakery share? Twenty. Now, phonics. Linking words guide the listener. Stress the strong part and take a short pause after the comma. HowEVer, pause, shows a different idea. THEREfore, pause, shows a result. For exAMple, pause, gives an example. Next time, Nadia will show us how her whole town saves energy.",
@@ -7959,7 +8007,7 @@
                 "Write on the solution board!",
                 "Share with your friend!"
               ],
-              "emoji": "🫶"
+              "emoji": "👫"
             },
             "pauseMs": 4000,
             "subtitleEn": "Write on the solution board! Big letters. Now share with your friend! Here you are!"
@@ -8133,7 +8181,7 @@
           "en": "Turn off the light!",
           "ja": "電気を けして！",
           "action": "スイッチを パチッと おす まね",
-          "emoji": "🔘"
+          "emoji": "👆"
         },
         {
           "en": "Look up at the stars!",
@@ -8178,12 +8226,14 @@
           "en": "energy",
           "ja": "エネルギー",
           "emoji": "⚡",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "switch",
           "ja": "スイッチ",
-          "emoji": "🔘"
+          "emoji": "🔘",
+          "abstract": true
         },
         {
           "en": "light bulb",
@@ -8637,7 +8687,7 @@
           "en": "Drink from your bottle!",
           "ja": "水とうから のんで！",
           "action": "水とうを もって ごくごく のむ まね",
-          "emoji": "🧴"
+          "emoji": "🥤"
         },
         {
           "en": "Fold the paper in half!",
@@ -8676,7 +8726,8 @@
           "en": "difference",
           "ja": "ちがい・変化",
           "emoji": "✨",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "tap",
@@ -8686,12 +8737,14 @@
         {
           "en": "water bottle",
           "ja": "水とう",
-          "emoji": "🧴"
+          "emoji": "🔊",
+          "abstract": true
         },
         {
           "en": "scrap paper",
           "ja": "うら紙",
-          "emoji": "📄"
+          "emoji": "📄",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, If everyone turned off the lights, we would save energy. Today, Kiko is a little quiet. She looks at the big map with all its pins. There are so many problems in the world, she says softly. Food, water, energy... I'm just a kid. What can I do? I sit down next to her. Kiko, that's a very normal feeling. Here's something important for everyone. You don't have to fix the whole world. Small actions count. And if world news ever makes you feel worried, talk to a grown-up you trust, like a family member or a teacher. Kiko nods and smiles a little. Orbit floats down and spins gently. Think of raindrops. One raindrop is tiny, but many raindrops make a river. Small actions can make a big difference. Say it with me. Small actions can make a big difference. Beautiful! Liam shows everyone a chart from his class. Let's read Liam's chart. \"Our Small Actions Chart. Here are six things kids can do every day. One: Bring your own water bottle. In addition, you can fill it at home or at school. Two: Turn off the tap while you brush your teeth. Three: Take only the food you can eat, and eat what you take. Four: Use both sides of the paper. Instead of throwing it away, use scrap paper for drawing. Five: Turn off the lights when you leave a room. Six: Ask a grown-up to help you sort your trash. In our class, twenty children did these things for one month. Each action was small, but together they added up. In conclusion, you don't need to be a superhero. You just need to start.\" How many children did the actions? Twenty. What can you do while you brush your teeth? Turn off the tap. Birimo puts a towel on his back like a cape. I'm playing Captain Tap! Drip, drip, no more drips! Everyone laughs, even Kiko. Then Kiko picks one action for herself. I'll use scrap paper for my drawings. Now, phonics. In adDItion adds one more idea. InSTEAD means in place of that. In conCLUsion ends your talk. Stress the strong part and pause after the comma. Next time, we'll put everyone's ideas together.",
@@ -9151,7 +9204,7 @@
           "en": "High-five your teammate!",
           "ja": "チームの 友だちと ハイタッチ！",
           "action": "となりの 人と ハイタッチ",
-          "emoji": "🙌"
+          "emoji": "✋"
         }
       ],
       "phonics": {
@@ -9178,7 +9231,8 @@
           "en": "teamwork",
           "ja": "チームワーク",
           "emoji": "🤝",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "sticky note",
@@ -9188,12 +9242,14 @@
         {
           "en": "inventor",
           "ja": "発明家",
-          "emoji": "🤖"
+          "emoji": "🤖",
+          "abstract": true
         },
         {
           "en": "catchy",
           "ja": "おぼえやすい",
-          "emoji": "🎵"
+          "emoji": "🎵",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Small actions can make a big difference. Today, the round table is covered with sticky notes. Everyone has an idea, and many of them are really good. Sam still loves his sharing fridge. Haru wants to make a poster. Kiko wants to write a song. And Birimo wants to build a giant robot that eats leftovers. A robot? asks Riko. Birimo grins. I'm playing a famous inventor! But soon there is a problem. Everyone wants their own idea to be chosen. Sam says, The fridge is the most important part! Haru says, But people won't even know about it without a poster! Orbit spins between them. Wait, wait. Why choose only one? Your ideas can help each other. Riko claps her hands. Let's combine our ideas. Say it with me. Let's combine our ideas. Super! Combine means put two or more things together to make something better. Priya draws a big circle on a sheet of paper and writes the three ideas inside it. Let's read the idea board. \"Our Idea Board. Idea one, from Sam: a sharing fridge where people leave extra food. Idea two, from Haru: a colorful poster that tells people where the fridge is and what to bring. Idea three, from Kiko: a short, catchy song about not wasting food. First of all, the fridge is the heart of our plan, because it really saves food. Next, the poster helps people find the fridge. Finally, the song helps everyone remember the rules. Each idea is stronger with the others. Because of this, we will use all three ideas together. Teamwork tip: listen to every idea before you choose. Every voice counts!\" Whose idea is the poster? Haru's. Why do they need the song? It helps everyone remember the rules. Sam and Haru look at each other. Sorry I got so excited, says Sam. Me too, says Haru, and they shake hands. And Birimo's robot? It will be drawn on the poster, waving hello. Now, phonics. FIRST of all starts your first point. FInally starts your last point. Because of THIS connects a reason and a result. Say them strongly and pause after the comma. Next time, we'll turn our ideas into a real action plan.",
@@ -9636,19 +9692,19 @@
           "en": "Hold up three fingers for three steps!",
           "ja": "3 つの ステップで ゆびを 3 本 立てて！",
           "action": "ゆびを 1 本、2 本、3 本と 立てる",
-          "emoji": "🤟"
+          "emoji": "3️⃣"
         },
         {
           "en": "Climb the stairs, one step at a time!",
           "ja": "かいだんを 1 だんずつ のぼって！",
           "action": "ひざを あげて 足ぶみ",
-          "emoji": "🪜"
+          "emoji": "⬆️"
         },
         {
           "en": "Hang up a poster!",
           "ja": "ポスターを はって！",
           "action": "かべに ポスターを はる まね",
-          "emoji": "🖼️"
+          "emoji": "🪧"
         },
         {
           "en": "Spin like a globe and cheer!",
@@ -9684,22 +9740,26 @@
           "en": "action plan",
           "ja": "行動計画",
           "emoji": "📋",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "project",
           "ja": "プロジェクト",
-          "emoji": "🛠️"
+          "emoji": "🛠️",
+          "abstract": true
         },
         {
           "en": "goal",
           "ja": "目標",
-          "emoji": "🎯"
+          "emoji": "🎯",
+          "abstract": true
         },
         {
           "en": "checklist",
           "ja": "チェックリスト",
-          "emoji": "✅"
+          "emoji": "✅",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Let's combine our ideas. Today, the friends turn their ideas into an action plan. An action plan tells you what to do, who will do it and when. Orbit says, A good plan has steps, like stairs. You climb one step at a time. Haru, Riko, Kiko and Birimo work with Sam and Priya. They write each step on a big card. Then Riko stands in front of the round table and says, Our action plan has three steps. Say it with me. Our action plan has three steps. Wonderful! Let's read the action plan. \"Our Action Plan: The Sharing Fridge Project. Our goal: to waste less food in our neighborhood. Step one: Next week, we will ask the grown-ups at the community center if we can use an old fridge. Ms. Emma will help us write a polite letter. Step two: After that, we will make posters and practice Kiko's song. However, we will only put up posters where the community center says it's OK. Step three: At the end of the month, we will open the sharing fridge with our families and teachers. Grown-ups will check the fridge every day. We hope that fifty percent of the extra bread from the bakery will go into the fridge instead of the trash. With this plan, everyone can help, step by step.\" Who will help write the letter? Ms. Emma. Who will check the fridge every day? Grown-ups. Amina raises her hand. What happens if nobody uses the fridge? Haru thinks. Good question. Then we'll sing Kiko's song louder! Everyone laughs, and Riko adds, And we'll ask people why, and change our plan. Amina smiles. That's a smart answer. Orbit spins so fast that he sparkles. Every voice counts! At that moment, the fourth lantern begins to shine. The Lantern of Action lights up! Now four lanterns shine around the table. Now, phonics. Let's review. HowEVer, pause, shows a different idea. THEREfore, pause, shows a result. Our FIRST point is: stress first. Fifty percent is the same as half, and there is no s on percent. Next time, we'll start preparing for the Children's World Conference, and each team will practice with a timer.",
@@ -10196,17 +10256,20 @@
           "en": "conference",
           "ja": "会議",
           "emoji": "🏛️",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "cue card",
           "ja": "メモカード",
-          "emoji": "🗂️"
+          "emoji": "🗂️",
+          "abstract": true
         },
         {
           "en": "rehearsal",
           "ja": "リハーサル・本番まえの れんしゅう",
-          "emoji": "🎬"
+          "emoji": "🎬",
+          "abstract": true
         },
         {
           "en": "stopwatch",
@@ -10713,7 +10776,8 @@
           "en": "delegate",
           "ja": "代表",
           "emoji": "🙋",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "applause",
@@ -10723,7 +10787,8 @@
         {
           "en": "opening",
           "ja": "はじまり・開会",
-          "emoji": "🎀"
+          "emoji": "🎀",
+          "abstract": true
         },
         {
           "en": "bell",
@@ -11229,17 +11294,20 @@
           "en": "proposal",
           "ja": "提案",
           "emoji": "📜",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "shelf",
           "ja": "たな",
-          "emoji": "🗄️"
+          "emoji": "🗄️",
+          "abstract": true
         },
         {
           "en": "reduce",
           "ja": "へらす",
-          "emoji": "📉"
+          "emoji": "📉",
+          "abstract": true
         },
         {
           "en": "cardboard",
@@ -11705,7 +11773,7 @@
           "en": "Nod and say, Good point!",
           "ja": "うなずいて Good point! と いって！",
           "action": "うなずいて にっこり",
-          "emoji": "👍"
+          "emoji": "↕️"
         },
         {
           "en": "Take turns! Your turn, my turn!",
@@ -11744,22 +11812,26 @@
           "en": "look after",
           "ja": "せわを する",
           "emoji": "🤲",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "schedule",
           "ja": "予定表・スケジュール",
-          "emoji": "🗓️"
+          "emoji": "🗓️",
+          "abstract": true
         },
         {
           "en": "helper chart",
           "ja": "当番表",
-          "emoji": "📋"
+          "emoji": "📋",
+          "abstract": true
         },
         {
           "en": "tidy",
           "ja": "きちんと した・かたづいた",
-          "emoji": "✨"
+          "emoji": "✨",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, We propose that every school has a sharing shelf. This will help reduce food waste. After our presentation, Orbit rings his bell. Question time! Hands go up all around the round table. Amina raises her hand first. She says our idea is wonderful, and then she adds, That's a great point. However, someone needs to look after the shelf. Say it with me. That's a great point. However, someone needs to look after the shelf. Great! When you like part of an idea but have a worry, you can say, That's a great point. However, and then share your worry kindly. Riko answers, Thank you, Amina. Students can take turns as shelf helpers each week, with a teacher. Then Mateo asks what happens to the food on Friday afternoon, and Nadia asks how schools will keep the food safe. I write everything down. Let's read the question and answer notes. \"Questions and Answers. Question one, from Amina: Who will look after the shelf? Answer: Students will take turns as shelf helpers each week, with a teacher. Helpers check the shelf at lunch and keep it tidy. Question two, from Mateo: What happens to food that is still on the shelf on Friday? Answer: On Friday afternoon, the helpers and the teacher can give it to the school kitchen or to families who would like it. That way, almost nothing is thrown away. Question three, from Nadia: How will we keep the food safe? Answer: Only fruit and closed snacks can go on the shelf, and the helpers check the dates. Generally, these foods stay fresh for a few days. Thank you for your great questions!\" Who will look after the shelf? Students, as shelf helpers each week, with a teacher. What food can go on the shelf? Only fruit and closed snacks. Birimo whispers, I'm playing a shelf helper! I'll guard the bananas day and night! Everyone laughs. Our plan is better now, thanks to the questions. Now, phonics. Generally means in most cases. Generally, fruit stays fresh for a few days. Almost means nearly, but not one hundred percent. Almost nothing is thrown away. About means around a number. About one third of food is wasted. Next time, the delegates will try to find one idea that everyone can accept.",
@@ -12215,7 +12287,7 @@
           "en": "Nod if you agree!",
           "ja": "賛成なら うなずいて！",
           "action": "大きく うなずく",
-          "emoji": "🙆"
+          "emoji": "↕️"
         },
         {
           "en": "Sign the promise in the air!",
@@ -12263,17 +12335,20 @@
           "en": "agreement",
           "ja": "合意・みんなの 賛成",
           "emoji": "🤝",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "signature",
           "ja": "サイン・署名",
-          "emoji": "✍️"
+          "emoji": "✍️",
+          "abstract": true
         },
         {
           "en": "promise",
           "ja": "やくそく",
-          "emoji": "🤙"
+          "emoji": "🤙",
+          "abstract": true
         },
         {
           "en": "scroll",
@@ -12724,7 +12799,7 @@
           "en": "Turn off the light!",
           "ja": "電気を けして！",
           "action": "スイッチを パチンと おす まね",
-          "emoji": "💡"
+          "emoji": "👆"
         },
         {
           "en": "Look up at the stars!",
@@ -12775,17 +12850,20 @@
           "en": "news article",
           "ja": "ニュース記事",
           "emoji": "📰",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "street light",
           "ja": "街灯",
-          "emoji": "🏮"
+          "emoji": "🏮",
+          "abstract": true
         },
         {
           "en": "darkness",
           "ja": "くらやみ",
-          "emoji": "🌑"
+          "emoji": "🌑",
+          "abstract": true
         },
         {
           "en": "owl",
@@ -13254,7 +13332,7 @@
           "en": "Hold up one hand for this side, then the other hand for that side!",
           "ja": "こっちの 立場で 右手、あっちの 立場で 左手！",
           "action": "片手ずつ じゅんばんに あげる",
-          "emoji": "🙌"
+          "emoji": "👐"
         },
         {
           "en": "Walk by and switch on the sensor light!",
@@ -13299,22 +13377,26 @@
           "en": "essay",
           "ja": "意見文・作文",
           "emoji": "📝",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "paragraph",
           "ja": "だんらく",
-          "emoji": "📄"
+          "emoji": "📄",
+          "abstract": true
         },
         {
           "en": "both sides",
           "ja": "両方の 立場",
-          "emoji": "⚖️"
+          "emoji": "⚖️",
+          "abstract": true
         },
         {
           "en": "sensor light",
           "ja": "センサーライト（人が くると つく 明かり）",
-          "emoji": "💡"
+          "emoji": "💡",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Article A and article B have different opinions. Today, Orbit asks each of us to write a short opinion essay about the street lights. He says a good essay is like a fair judge. It shows both sides, and then it gives your opinion with reasons. Riko starts her essay like this: Some people think street lights should stay on all night. However, I believe we can turn some off. Say it with me. Some people think street lights should stay on all night. However, I believe we can turn some off. Excellent! First, you show the other side. Then you say what you believe. Let's read Riko's essay. \"Street Lights at Night. Some people think street lights should stay on all night. However, I believe we can turn some off. On the one hand, lights help people feel safe when they walk home, and they make it easier to see. This is an important point, and we should listen to it. On the other hand, many lights shine on empty parks and fields where nobody walks at night. These lights use a lot of energy, and they make it hard for owls and bats to find food. Therefore, I believe we should turn off the lights in empty places after midnight and keep the lights on busy streets. Perhaps we could also use sensor lights that turn on when someone walks by. In this way, people can stay safe, and night animals can enjoy the dark. We can take care of both people and nature.\" Which lights does Riko want to keep on? The lights on busy streets. What idea does Riko add near the end? Sensor lights that turn on when someone walks by. Kiko writes the opposite opinion, and her essay is fair and kind, too. Haru asks, Wait, really? We can have different opinions and still both be fair? I nod. Yes, of course! Now, phonics. Let's review. Conservation is conserve, drop the e, plus a, t, i, o, n. Two thirds has an s, because there are two. We strongly believe: say STRONG strongly. On the other hand shows the other side. Perhaps means maybe. Next time, we'll write a message to the whole world.",
@@ -13811,17 +13893,20 @@
         {
           "en": "message",
           "ja": "メッセージ",
-          "emoji": "💌"
+          "emoji": "💌",
+          "abstract": true
         },
         {
           "en": "hopeful",
           "ja": "希望の もてる",
-          "emoji": "🌱"
+          "emoji": "🌱",
+          "abstract": true
         },
         {
           "en": "P.S.",
           "ja": "ついしん",
-          "emoji": "✏️"
+          "emoji": "✏️",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Some people think street lights should stay on all night. However, I believe we can turn some off. Today, Orbit has a special idea. He says, Let's send a message from the Round Table to the whole world! All the children sit together. Priya suggests starting with Dear world. Sam wants to write about food, Amina wants to write about water, and Liam wants to write about the sea. Mateo says, Don't forget the farmers! Nadia adds, And the stars! Birimo wants a line about pancakes, but everyone laughs and says, Maybe next time. Then Kiko writes the first line: Dear world, we children want a cleaner and kinder planet. Say it with me. Dear world, we children want a cleaner and kinder planet. Wonderful! Let's read our message. \"Dear world, we children want a cleaner and kinder planet. About eight billion people live on Earth, and we all share one home. We came to the Round Table from every continent. We learned that big problems have many sides, and that listening is the first step. Let me explain why we are hopeful. People everywhere are already helping. Towns are building new wells, buses are bringing books to villages, and classes are cleaning beaches with their teachers. We will do our part, too. We will take only what we can eat, turn off lights we don't need, and share kindly. Please work with us. If everyone helps a little, our planet will likely become a better home for all of us. With love, the children of the Round Table.\" About how many people live on Earth? About eight billion. What will the children do? Take only what they can eat, turn off lights they don't need, and share kindly. Orbit rolls up the message and places it in the center of the round table. As a result, the whole table seems to hum softly. Now, phonics. Let's review. Global is globe, drop the e, plus a, l. Eight billion has nine zeros after the eight, and no s on billion. Let me explain why: say WHY strongly. As a result shows a result, so pause after the comma. Likely means it will probably happen. Next time, we'll say goodbye to our new friends around the hall.",
@@ -14314,22 +14399,26 @@
           "en": "matter",
           "ja": "だいじである",
           "emoji": "💎",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "thank-you card",
           "ja": "おれいの カード",
-          "emoji": "💌"
+          "emoji": "💌",
+          "abstract": true
         },
         {
           "en": "memory",
           "ja": "思い出",
-          "emoji": "📸"
+          "emoji": "📸",
+          "abstract": true
         },
         {
           "en": "farewell",
           "ja": "おわかれ",
-          "emoji": "👋"
+          "emoji": "👋",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, Dear world, we children want a cleaner and kinder planet. Tomorrow is the closing ceremony, so today we take a goodbye walk around the Hall of the Round Table. We stop at our world map of challenges, which still has all our pins and cards. We remember Sam's lunch talk about food waste, Amina's new well, and Priya's library bus. We visit Mateo, whose uncle grows funny-shaped carrots, and Liam, who cleaned his beach with his class. We laugh about our garden debate, when Kiko and Birimo said gardens take a lot of time. Then we thank each of the six children. Haru says, You taught us to see things from many sides. Riko adds, We believe that every point of view matters. Say it with me. We believe that every point of view matters. Wonderful! Let's read our thank-you card. \"Dear Amina, Priya, Nadia, Sam, Mateo and Liam, thank you for sharing your stories with us. Amina, your well showed us that clean water changes lives. Priya, your library bus showed us that books can travel. Nadia, you taught us to think about lights and stars. Sam, you helped us understand shops. Mateo, you made us love funny-shaped carrots. Liam, you showed us how to care for the sea. Before we came here, we usually thought there was only one right answer. Now we believe that every point of view matters. We will never forget you, and we will keep your stories in our hearts. Your friends, Haru, Riko, Kiko and Birimo.\" What did Priya's library bus show the friends? That books can travel. What did the friends usually think before they came? That there was only one right answer. The six children give us big smiles and warm hugs, and Orbit spins slowly, humming a happy tune. Now, phonics. Let's review. Endangered is en plus danger plus e, d: it means in danger. A quarter is one out of four. The other team said: say OTHer strongly. In conclusion starts the end of your talk, so pause after the comma. Usually means most of the time. Next time, it's the grand closing ceremony of the Children's World Conference!",
@@ -14770,7 +14859,7 @@
           "en": "Look! Stop! Come here! Go!",
           "ja": "見て！ とまって！ こっちに きて！ いって！",
           "action": "さいごの スピード TPR。すばやく うごく",
-          "emoji": "⚡"
+          "emoji": "👀"
         },
         {
           "en": "Spin like a globe!",
@@ -14821,22 +14910,26 @@
           "en": "hope",
           "ja": "希望・ねがい",
           "emoji": "🌟",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "beam",
           "ja": "光の すじ",
-          "emoji": "🔦"
+          "emoji": "🔦",
+          "abstract": true
         },
         {
           "en": "ceremony",
           "ja": "式",
-          "emoji": "🎊"
+          "emoji": "🎊",
+          "abstract": true
         },
         {
           "en": "journey",
           "ja": "旅",
-          "emoji": "🧭"
+          "emoji": "🧭",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! Last time, we said, We believe that every point of view matters. Today is the closing ceremony of the Children's World Conference! The hall is full of families, teachers and children. Orbit floats above the round table, and five lanterns are shining around it. Only the sixth one is still dark. Orbit asks each team to share one hope for the future. Amina hopes every town will have clean water nearby. Priya hopes every child can go to school. Sam hopes no food will go to waste. Then Orbit asks everyone to stand, hold hands, and say it together. Together, we can make the world a better place. Say it with me. Together, we can make the world a better place. Fantastic! Let's read Orbit's closing words. \"Dear children of the Round Table, four weeks ago, you came here with different languages, different homes and different ideas. You learned about the world's challenges. You looked at problems from many points of view. You debated kindly, found solutions, made a plan, and reached an agreement. Finally, you wrote a message to the whole world. Let me give an example of your kindness: whenever you had different opinions, you thanked each other. Some problems could possibly take many years to solve, but you have already started. Go home, share what you learned, and keep listening to each other. Together, we can make the world a better place. Every voice counts!\" What did the children do when they had different opinions? They thanked each other. What should the children do when they go home? Share what they learned and keep listening. Suddenly, the sixth lantern begins to glow. The Lantern of Hope lights up! All six lanterns shine at once, and the whole round table glows. A beam of light rises from the center of the table, up through the clouds, to one bright star high above. Orbit whispers, That star shows where every journey began. Now, phonics. Let's review. Renewable is re plus new plus able. One billion has nine zeros. Let me give an example: stress AM in exAMple. Finally starts the last point, so pause after the comma. Possibly means maybe, but less sure. Goodbye, Hall of the Round Table! I wonder what that star could be.",
