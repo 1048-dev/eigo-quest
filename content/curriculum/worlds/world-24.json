@@ -144,12 +144,149 @@
         ],
         "aiTask": {
           "goalJa": "キコに くもの上の れっしゃを しょうかいしよう。キコが「どんな れっしゃ？」「どこへ いくの？」と きくから、This train runs above the clouds! の ように こたえよう",
-          "starterEn": "Wow, what a strange train! Where does it run? And where is it going?",
+          "starterEn": "Wow! There's a station on the roof! Look at that train! What kind of train is it?",
           "targetExpressions": [
             "This train runs above the clouds!",
             "All aboard! The train is leaving.",
             "Let's find our seats."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Wow! There's a station on the roof! Look at that train! What kind of train is it?",
+                "ja": "わあ！ おくじょうに えきが ある！ あの れっしゃを みて！ どんな れっしゃ なの？"
+              },
+              "answers": [
+                {
+                  "en": "This train runs above the clouds!",
+                  "ja": "この れっしゃは くもの うえを はしるんだよ！",
+                  "reply": {
+                    "en": "Above the clouds? Amazing!",
+                    "ja": "くもの うえ？ すごい！"
+                  }
+                },
+                {
+                  "en": "It's a cloud train. It floats in the sky!",
+                  "ja": "くもの れっしゃ だよ。そらに うかんで いるの！",
+                  "reply": {
+                    "en": "In the sky? Wow!",
+                    "ja": "そらに？ わあ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Where does this train go?",
+                "ja": "この れっしゃは どこへ いくの？"
+              },
+              "answers": [
+                {
+                  "en": "It stops at Cloud Junction first.",
+                  "ja": "さいしょは クラウド・ジャンクションに とまるよ。",
+                  "reply": {
+                    "en": "Cloud Junction! I can't wait!",
+                    "ja": "クラウド・ジャンクション！ たのしみ！"
+                  }
+                },
+                {
+                  "en": "The first stop is Cloud Junction. It's on the ticket!",
+                  "ja": "さいしょの えきは クラウド・ジャンクション。きっぷに かいて あるよ！",
+                  "reply": {
+                    "en": "Oh, I see it on my ticket, too!",
+                    "ja": "あ、わたしの きっぷにも かいて ある！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Listen! The bell is ringing! What does the conductor say?",
+                "ja": "きいて！ ベルが なってる！ しゃしょうさんは なんて いってる？"
+              },
+              "answers": [
+                {
+                  "en": "All aboard! The train is leaving.",
+                  "ja": "みなさん、のって ください！ れっしゃが でますよ。",
+                  "reply": {
+                    "en": "Oh! We have to get on now!",
+                    "ja": "あっ！ もう のらなくちゃ！"
+                  }
+                },
+                {
+                  "en": "The train is moving soon! Hurry up!",
+                  "ja": "れっしゃが もうすぐ うごくよ！ いそいで！",
+                  "reply": {
+                    "en": "OK! Let's jump on!",
+                    "ja": "うん！ とびのろう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "We're on the train! It's so crowded. What should we do now?",
+                "ja": "れっしゃに のれた！ すごく こんでるね。これから どう する？"
+              },
+              "answers": [
+                {
+                  "en": "Let's find our seats.",
+                  "ja": "じぶんたちの せきを さがそう。",
+                  "reply": {
+                    "en": "OK! Look, two seats by the window!",
+                    "ja": "うん！ みて、まどの そばに せきが 2つ！"
+                  }
+                },
+                {
+                  "en": "We can sit over there!",
+                  "ja": "あそこに すわれるよ！",
+                  "reply": {
+                    "en": "Yes! Two seats by the window!",
+                    "ja": "ほんとだ！ まどの そばに せきが 2つ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here we are! Look out the window! What can you see?",
+                "ja": "すわれた！ まどの そとを みて！ なにが みえる？"
+              },
+              "answers": [
+                {
+                  "en": "I can see clouds below us!",
+                  "ja": "したに くもが みえる！",
+                  "reply": {
+                    "en": "It's like a white sea!",
+                    "ja": "しろい うみ みたい！"
+                  }
+                },
+                {
+                  "en": "I can see the lab roof! It's so small now!",
+                  "ja": "けんきゅうじょの おくじょうが みえる！ もう すごく ちいさい！",
+                  "reply": {
+                    "en": "We're so high up!",
+                    "ja": "すごく たかい ところに いるんだね！"
+                  }
+                },
+                {
+                  "en": "I can see 〇〇!",
+                  "ja": "〇〇 が みえる！",
+                  "reply": {
+                    "en": "Oh, I see it, too!",
+                    "ja": "あ、わたしにも みえる！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a wonderful train ride!",
+            "ja": "すてきな れっしゃの たび だね！"
+          }
         }
       },
       "recap": {
@@ -658,12 +795,165 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが えきいんさんの やくを するよ。えきいんさんから きっぷを かおう。A ticket to ～, please. / How much is it? を つかって、ビリモの しつもん（なんまい？ いつ？）にも こたえよう",
-          "starterEn": "Good morning! Welcome to Cloud Junction. Where are you going today?",
+          "starterEn": "Let's pretend I'm a ticket clerk at Cloud Junction. Hello! How can I help you?",
           "targetExpressions": [
             "A ticket to Star Station, please.",
             "How much is it? ― It's eight coins.",
             "Here you are. Have a nice trip!"
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm a ticket clerk at Cloud Junction. Hello! How can I help you?",
+                "ja": "ぼくが クラウド・ジャンクションの えきいんさんって ことに しよう。こんにちは！ どう しましたか？"
+              },
+              "answers": [
+                {
+                  "en": "A ticket to Star Station, please.",
+                  "ja": "スター・ステーションまで きっぷを 1まい ください。",
+                  "reply": {
+                    "en": "Star Station. Sure!",
+                    "ja": "スター・ステーション ですね。わかりました！"
+                  }
+                },
+                {
+                  "en": "Hi! I want to go to Moon Lake.",
+                  "ja": "こんにちは！ ムーン・レイクに いきたいです。",
+                  "reply": {
+                    "en": "Moon Lake. Sure!",
+                    "ja": "ムーン・レイク ですね。わかりました！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How many tickets do you need?",
+                "ja": "きっぷは なんまい いりますか？"
+              },
+              "answers": [
+                {
+                  "en": "One ticket, please.",
+                  "ja": "1まい ください。",
+                  "reply": {
+                    "en": "OK, one ticket.",
+                    "ja": "はい、1まい ですね。"
+                  }
+                },
+                {
+                  "en": "Just one. It's for me.",
+                  "ja": "1まい だけ。わたしの ぶん です。",
+                  "reply": {
+                    "en": "OK, one ticket for you.",
+                    "ja": "はい、あなたの ぶんを 1まい ですね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "When do you want to go?",
+                "ja": "いつ いきたい ですか？"
+              },
+              "answers": [
+                {
+                  "en": "Today, please. How much is it?",
+                  "ja": "きょう です。いくら ですか？",
+                  "reply": {
+                    "en": "It's eight coins. But children pay half!",
+                    "ja": "コイン 8まい です。でも こどもは はんぶん！"
+                  }
+                },
+                {
+                  "en": "Right now! How much is it?",
+                  "ja": "いますぐ です！ いくら ですか？",
+                  "reply": {
+                    "en": "Eight coins. But children pay half!",
+                    "ja": "コイン 8まい。でも こどもは はんぶん！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So it's four coins for you!",
+                "ja": "だから あなたは コイン 4まい です！"
+              },
+              "answers": [
+                {
+                  "en": "Here are four coins.",
+                  "ja": "はい、コイン 4まい です。",
+                  "reply": {
+                    "en": "Thank you! Here's your ticket.",
+                    "ja": "ありがとう ございます！ はい、きっぷ です。"
+                  }
+                },
+                {
+                  "en": "Sure! Here's the money.",
+                  "ja": "はい！ おかね です。",
+                  "reply": {
+                    "en": "Thank you! Here's your ticket.",
+                    "ja": "ありがとう ございます！ はい、きっぷ です。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're the clerk. How much is a ticket to Star Station?",
+                "ja": "こんどは こうたい しよう！ きみが えきいんさん。スター・ステーションまで いくら ですか？"
+              },
+              "answers": [
+                {
+                  "en": "It's eight coins.",
+                  "ja": "コイン 8まい です。",
+                  "reply": {
+                    "en": "Eight coins? But I'm a child!",
+                    "ja": "8まい？ でも ぼく、こども だよ！"
+                  }
+                },
+                {
+                  "en": "Adults pay eight. Children pay four.",
+                  "ja": "おとなは 8まい。こどもは 4まい です。",
+                  "reply": {
+                    "en": "I'm a child! So I pay half.",
+                    "ja": "ぼくは こども！ だから はんぶん だね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here are four coins! Can I have my ticket?",
+                "ja": "はい、コイン 4まい！ きっぷを もらえますか？"
+              },
+              "answers": [
+                {
+                  "en": "Thank you! Here you are. Have a nice trip!",
+                  "ja": "ありがとう ございます！ はい、どうぞ。よい たびを！",
+                  "reply": {
+                    "en": "Thanks! I'm so excited!",
+                    "ja": "ありがとう！ すごく わくわく する！"
+                  }
+                },
+                {
+                  "en": "Here's your ticket. Enjoy Star Station!",
+                  "ja": "はい、きっぷ です。スター・ステーションを たのしんで！",
+                  "reply": {
+                    "en": "Thanks! I will!",
+                    "ja": "ありがとう！ たのしむね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "You're a great ticket clerk!",
+            "ja": "きみは すてきな えきいんさん だね！"
+          }
         }
       },
       "recap": {
@@ -1170,12 +1460,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルが えきいんさんの やくを するよ。えきいんさんに きっぷの しゅるいを きかれるよ。One way or round trip? に こたえて、なまえは いわずに なんまい いるかも つたえよう",
-          "starterEn": "Hello! Next, please! Where are you going today? One way or round trip?",
+          "starterEn": "Let's pretend I'm a ticket clerk. Next, please! How can I help you?",
           "targetExpressions": [
             "One way or round trip?",
             "Round trip, please. ― Round trip means you go there and come back.",
             "Five one-way tickets to Star Station, please."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm a ticket clerk. Next, please! How can I help you?",
+                "ja": "ぼくが えきいんさんって ことに しよう。つぎの かた、どうぞ！ どう しましたか？"
+              },
+              "answers": [
+                {
+                  "en": "A ticket to Moon Lake, please.",
+                  "ja": "ムーン・レイクまで きっぷを 1まい ください。",
+                  "reply": {
+                    "en": "Moon Lake. OK!",
+                    "ja": "ムーン・レイク ですね。わかりました！"
+                  }
+                },
+                {
+                  "en": "I'd like to go to Moon Lake.",
+                  "ja": "ムーン・レイクに いきたいです。",
+                  "reply": {
+                    "en": "Moon Lake. OK!",
+                    "ja": "ムーン・レイク ですね。わかりました！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "One way or round trip?",
+                "ja": "かたみち ですか？ おうふく ですか？"
+              },
+              "answers": [
+                {
+                  "en": "Round trip, please.",
+                  "ja": "おうふくで おねがいします。",
+                  "reply": {
+                    "en": "Round trip. Sure!",
+                    "ja": "おうふく ですね。わかりました！"
+                  }
+                },
+                {
+                  "en": "One way, please.",
+                  "ja": "かたみちで おねがいします。",
+                  "reply": {
+                    "en": "One way. Sure!",
+                    "ja": "かたみち ですね。わかりました！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "By the way, can you tell me what round trip means?",
+                "ja": "ところで、おうふくって どういう いみか いえる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Round trip means you go there and come back.",
+                  "ja": "いいよ！ おうふくは いって、もどって くる ことだよ。",
+                  "reply": {
+                    "en": "That's right!",
+                    "ja": "そのとおり！"
+                  }
+                },
+                {
+                  "en": "Yes! You go to a place and come back home.",
+                  "ja": "うん！ ある ところへ いって、いえに もどって くるの。",
+                  "reply": {
+                    "en": "Yes, exactly!",
+                    "ja": "うん、そのとおり！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're the clerk, and I'm a traveler. A ticket to Moon Lake, please!",
+                "ja": "こんどは こうたい しよう！ きみが えきいんさんで、ぼくが おきゃくさん。ムーン・レイクまで 1まい ください！"
+              },
+              "answers": [
+                {
+                  "en": "One way or round trip?",
+                  "ja": "かたみち ですか？ おうふく ですか？",
+                  "reply": {
+                    "en": "Round trip, please! I want to come back.",
+                    "ja": "おうふくで おねがいします！ もどって きたいので。"
+                  }
+                },
+                {
+                  "en": "Sure! Do you want to come back?",
+                  "ja": "はい！ もどって きますか？",
+                  "reply": {
+                    "en": "Yes! A round-trip ticket, please.",
+                    "ja": "はい！ おうふくの きっぷを ください。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! I'm the clerk again. Your whole group is here now. How many tickets do you need?",
+                "ja": "また こうたい！ ぼくが えきいんさんに もどるね。グループの みんなが きたね。きっぷは なんまい いりますか？"
+              },
+              "answers": [
+                {
+                  "en": "Five one-way tickets to Star Station, please.",
+                  "ja": "スター・ステーションまで かたみちの きっぷを 5まい ください。",
+                  "reply": {
+                    "en": "Five tickets. Here you are!",
+                    "ja": "5まい ですね。はい、どうぞ！"
+                  }
+                },
+                {
+                  "en": "Five round-trip tickets to Moon Lake, please.",
+                  "ja": "ムーン・レイクまで おうふくの きっぷを 5まい ください。",
+                  "reply": {
+                    "en": "Five round trips. Here you are!",
+                    "ja": "おうふくで 5まい ですね。はい、どうぞ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thank you! Have a great trip!",
+            "ja": "ありがとう ございました！ よい たびを！"
+          }
         }
       },
       "recap": {
@@ -1684,12 +2103,141 @@
         ],
         "aiTask": {
           "goalJa": "リコが えきいんさんの やくを するよ。えきいんさんに ホームを たずねよう。Which platform does the train leave from? / Is this the right platform for ～? を つかって、きいた ことを くりかえして たしかめよう",
-          "starterEn": "Hi there! You look a little lost. Which train are you taking?",
+          "starterEn": "Let's pretend I'm the station staff. Hello! Where are you going today?",
           "targetExpressions": [
             "Which platform does the train leave from?",
             "It leaves from platform 3.",
             "Is this the right platform for Star Station?"
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm the station staff. Hello! Where are you going today?",
+                "ja": "わたしが えきいんさんって ことに しよう。こんにちは！ きょうは どこへ いきますか？"
+              },
+              "answers": [
+                {
+                  "en": "We're going to Star Station. Our train is at 10:15.",
+                  "ja": "スター・ステーションに いきます。れっしゃは 10じ15ふん です。",
+                  "reply": {
+                    "en": "Star Station. I see.",
+                    "ja": "スター・ステーション ですね。なるほど。"
+                  }
+                },
+                {
+                  "en": "To Star Station. The train leaves at 10:15.",
+                  "ja": "スター・ステーションまで。れっしゃは 10じ15ふんに でます。",
+                  "reply": {
+                    "en": "The 10:15 train. I see.",
+                    "ja": "10じ15ふんの れっしゃ ですね。なるほど。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What do you want to know?",
+                "ja": "なにが しりたい ですか？"
+              },
+              "answers": [
+                {
+                  "en": "Which platform does the train leave from?",
+                  "ja": "その れっしゃは なんばんせんから でますか？",
+                  "reply": {
+                    "en": "The Cloud Express leaves from platform 3.",
+                    "ja": "クラウド・エクスプレスは 3ばんせんから でます。"
+                  }
+                },
+                {
+                  "en": "Where is the Cloud Express?",
+                  "ja": "クラウド・エクスプレスは どこ ですか？",
+                  "reply": {
+                    "en": "The Cloud Express leaves from platform 3.",
+                    "ja": "クラウド・エクスプレスは 3ばんせんから でます。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "It's up the stairs!",
+                "ja": "かいだんを のぼった ところ です！"
+              },
+              "answers": [
+                {
+                  "en": "It leaves from platform 3. Thank you!",
+                  "ja": "3ばんせんから でるんですね。ありがとう！",
+                  "reply": {
+                    "en": "You're welcome!",
+                    "ja": "どういたしまして！"
+                  }
+                },
+                {
+                  "en": "Up the stairs. Got it!",
+                  "ja": "かいだんを のぼるんですね。わかりました！",
+                  "reply": {
+                    "en": "Yes, that's right!",
+                    "ja": "はい、そのとおり です！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you're on the platform. But there are two trains here! Ask me to check!",
+                "ja": "ホームに ついたね。でも れっしゃが 2つ ある！ わたしに たしかめて！"
+              },
+              "answers": [
+                {
+                  "en": "Is this the right platform for Star Station?",
+                  "ja": "ここは スター・ステーションへ いく ホームで あって いますか？",
+                  "reply": {
+                    "en": "Yes, it is! The Cloud Express is on this side.",
+                    "ja": "はい、あって います！ クラウド・エクスプレスは こちらがわ です。"
+                  }
+                },
+                {
+                  "en": "Excuse me. Is this the train to Star Station?",
+                  "ja": "すみません。これは スター・ステーションへ いく れっしゃ ですか？",
+                  "reply": {
+                    "en": "Yes, it is! This is the Cloud Express.",
+                    "ja": "はい、そう です！ これが クラウド・エクスプレス です。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Always check the board, too. What does the board say?",
+                "ja": "あんないばんも いつも みてね。あんないばんには なんて かいて ある？"
+              },
+              "answers": [
+                {
+                  "en": "It says Cloud Express, 10:15, platform 3.",
+                  "ja": "クラウド・エクスプレス、10じ15ふん、3ばんせん って かいて あるよ。",
+                  "reply": {
+                    "en": "Perfect! You're ready to go!",
+                    "ja": "ばっちり！ これで じゅんび OK！"
+                  }
+                },
+                {
+                  "en": "It leaves from platform 3 at 10:15!",
+                  "ja": "10じ15ふんに 3ばんせんから でる！",
+                  "reply": {
+                    "en": "Right! Now you know for sure!",
+                    "ja": "そのとおり！ これで あんしん だね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Have a nice trip on the Cloud Express!",
+            "ja": "クラウド・エクスプレスで よい たびを！"
+          }
         }
       },
       "recap": {
@@ -2205,12 +2753,165 @@
         ],
         "aiTask": {
           "goalJa": "キコが りょこうしゃの やくを するよ。こんどは あなたが あんないがかり。りょこうしゃに The next train leaves at ～ from platform ～. の ように こたえて、キコの しつもんにも こたえよう",
-          "starterEn": "Excuse me! I'm in a hurry. When does the next train to Star Station leave?",
+          "starterEn": "Let's pretend I'm a traveler, and you're the station staff. Here I come! Say hello!",
           "targetExpressions": [
             "The next train leaves at 10:15 from platform 3.",
             "Excuse me. When does the next train to Star Station leave?",
             "Welcome to Cloud Junction! How can I help you?"
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm a traveler, and you're the station staff. Here I come! Say hello!",
+                "ja": "わたしが りょこうしゃで、きみが えきの あんないがかりって ことに しよう。いくよ！ あいさつ して！"
+              },
+              "answers": [
+                {
+                  "en": "Welcome to Cloud Junction! How can I help you?",
+                  "ja": "クラウド・ジャンクションへ ようこそ！ どう しましたか？",
+                  "reply": {
+                    "en": "Hi! I have a question.",
+                    "ja": "こんにちは！ ききたい ことが あるの。"
+                  }
+                },
+                {
+                  "en": "Hello! Welcome! Can I help you?",
+                  "ja": "こんにちは！ ようこそ！ なにか おこまり ですか？",
+                  "reply": {
+                    "en": "Hi! Yes, I have a question.",
+                    "ja": "こんにちは！ はい、ききたい ことが あるの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "When does the next train to Star Station leave?",
+                "ja": "スター・ステーションへ いく つぎの れっしゃは いつ でますか？"
+              },
+              "answers": [
+                {
+                  "en": "The next train leaves at 10:15 from platform 3.",
+                  "ja": "つぎの れっしゃは 10じ15ふんに 3ばんせんから でます。",
+                  "reply": {
+                    "en": "10:15, platform 3. Thank you!",
+                    "ja": "10じ15ふん、3ばんせん ですね。ありがとう！"
+                  }
+                },
+                {
+                  "en": "It leaves at 10:15. It's on platform 3.",
+                  "ja": "10じ15ふんに でます。3ばんせん です。",
+                  "reply": {
+                    "en": "Platform 3 at 10:15. Thank you!",
+                    "ja": "3ばんせんで 10じ15ふん ですね。ありがとう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And the train to Rainbow Falls? Which platform?",
+                "ja": "それと、レインボー・フォールズへ いく れっしゃは？ なんばんせん？"
+              },
+              "answers": [
+                {
+                  "en": "It leaves from platform 5 at 10:30.",
+                  "ja": "10じ30ぷんに 5ばんせんから でます。",
+                  "reply": {
+                    "en": "Platform 5. Got it!",
+                    "ja": "5ばんせん ですね。わかりました！"
+                  }
+                },
+                {
+                  "en": "Platform 5. It leaves at 10:30.",
+                  "ja": "5ばんせん です。10じ30ぷんに でます。",
+                  "reply": {
+                    "en": "10:30. Got it!",
+                    "ja": "10じ30ぷん ですね。わかりました！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! I'm the station staff. Welcome! How can I help you?",
+                "ja": "こんどは こうたい しよう！ わたしが あんないがかり。ようこそ！ どう しましたか？"
+              },
+              "answers": [
+                {
+                  "en": "Excuse me. When does the next train to Star Station leave?",
+                  "ja": "すみません。スター・ステーションへ いく つぎの れっしゃは いつ でますか？",
+                  "reply": {
+                    "en": "It leaves at 10:15 from platform 3.",
+                    "ja": "10じ15ふんに 3ばんせんから でます。"
+                  }
+                },
+                {
+                  "en": "Excuse me. Which platform is the train to Rainbow Falls?",
+                  "ja": "すみません。レインボー・フォールズへ いく れっしゃは なんばんせん ですか？",
+                  "reply": {
+                    "en": "Platform 5! It leaves at 10:30.",
+                    "ja": "5ばんせん です！ 10じ30ぷんに でます。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Do you have any other questions?",
+                "ja": "ほかに しつもんは ありますか？"
+              },
+              "answers": [
+                {
+                  "en": "No, that's all. Thank you!",
+                  "ja": "いいえ、それだけ です。ありがとう！",
+                  "reply": {
+                    "en": "You're welcome!",
+                    "ja": "どういたしまして！"
+                  }
+                },
+                {
+                  "en": "Yes. Where can I buy a snack?",
+                  "ja": "はい。おやつは どこで かえますか？",
+                  "reply": {
+                    "en": "There's a shop next to platform 3!",
+                    "ja": "3ばんせんの よこに おみせが あります！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! I'm a traveler again. Excuse me! Is this Cloud Junction?",
+                "ja": "また こうたい！ わたしが りょこうしゃに もどるね。すみません！ ここは クラウド・ジャンクション ですか？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, it is! Welcome to Cloud Junction! How can I help you?",
+                  "ja": "はい、そう です！ クラウド・ジャンクションへ ようこそ！ どう しましたか？",
+                  "reply": {
+                    "en": "You sound like real station staff!",
+                    "ja": "ほんものの あんないがかりさん みたい！"
+                  }
+                },
+                {
+                  "en": "Yes! This is Cloud Junction. Do you need help?",
+                  "ja": "はい！ ここは クラウド・ジャンクション です。おてつだい しましょうか？",
+                  "reply": {
+                    "en": "Wow! You sound like real station staff!",
+                    "ja": "わあ！ ほんものの あんないがかりさん みたい！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thank you for your help! You're a great station helper!",
+            "ja": "たすけて くれて ありがとう！ きみは すてきな あんないがかり だね！"
+          }
         }
       },
       "recap": {
@@ -2712,12 +3413,149 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと「みた ことが ある？」の はなしを しよう。Have you ever seen ～? と きいたり、Yes, I have. / No, I haven't. で こたえたり しよう。ビリモは「いつ みたの？」とも きくよ",
-          "starterEn": "Hi! I love trains. Have you ever seen a rainbow? I saw one last week!",
+          "starterEn": "Look at this magazine! The Rainbow Train runs only once a month. Ask me something about it!",
           "targetExpressions": [
             "Have you ever seen a rainbow train?",
             "Yes, I have. I saw it ten years ago.",
             "No, I haven't. I want to see it!"
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look at this magazine! The Rainbow Train runs only once a month. Ask me something about it!",
+                "ja": "この ざっしを みて！ にじいろの れっしゃは 1かげつに 1かい しか はしらないんだって。この れっしゃの こと、ぼくに なにか きいて！"
+              },
+              "answers": [
+                {
+                  "en": "Have you ever seen a rainbow train?",
+                  "ja": "にじいろの れっしゃを みた ことが ある？",
+                  "reply": {
+                    "en": "No, never! It only runs once a month.",
+                    "ja": "ううん、いちども ない！ 1かげつに 1かい だけ だもん。"
+                  }
+                },
+                {
+                  "en": "Is it really rainbow colored?",
+                  "ja": "ほんとうに にじいろ なの？",
+                  "reply": {
+                    "en": "Yes! It has seven colors!",
+                    "ja": "うん！ 7しょくも あるんだ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What about you? Have you ever seen a rainbow train?",
+                "ja": "きみは どう？ にじいろの れっしゃを みた ことが ある？"
+              },
+              "answers": [
+                {
+                  "en": "No, I haven't. I want to see it!",
+                  "ja": "ううん、ない。みて みたい！",
+                  "reply": {
+                    "en": "Me too! Let's watch out the window!",
+                    "ja": "ぼくも！ まどの そとを みて いよう！"
+                  }
+                },
+                {
+                  "en": "Yes, I have. I saw it ten years ago.",
+                  "ja": "うん、あるよ。10ねん まえに みたの。",
+                  "reply": {
+                    "en": "Ten years ago? You were a baby then!",
+                    "ja": "10ねん まえ？ その ころは あかちゃん だよね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Have you ever seen Mount Fuji?",
+                "ja": "ふじさんを みた ことは ある？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, I have! I saw it last summer.",
+                  "ja": "うん、あるよ！ この まえの なつに みたの。",
+                  "reply": {
+                    "en": "Last summer! How lucky!",
+                    "ja": "この まえの なつ！ ラッキー だね！"
+                  }
+                },
+                {
+                  "en": "No, I haven't. I want to see it!",
+                  "ja": "ううん、ない。みて みたい！",
+                  "reply": {
+                    "en": "I hope you see it soon!",
+                    "ja": "はやく みられると いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now ask me about something else!",
+                "ja": "こんどは ほかの ことを ぼくに きいて！"
+              },
+              "answers": [
+                {
+                  "en": "Have you ever seen a shooting star?",
+                  "ja": "ながれぼしを みた ことが ある？",
+                  "reply": {
+                    "en": "Yes, I have! It was so pretty!",
+                    "ja": "うん、あるよ！ すごく きれい だった！"
+                  }
+                },
+                {
+                  "en": "Have you ever seen a whale?",
+                  "ja": "クジラを みた ことが ある？",
+                  "reply": {
+                    "en": "No, I haven't. I want to see one!",
+                    "ja": "ううん、ない。みて みたいな！"
+                  }
+                },
+                {
+                  "en": "Have you ever seen 〇〇?",
+                  "ja": "〇〇 を みた ことが ある？",
+                  "reply": {
+                    "en": "Good question! Let me think!",
+                    "ja": "いい しつもん！ かんがえさせて！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Wait! Look out the window! What's that?",
+                "ja": "まって！ まどの そとを みて！ あれは なに？"
+              },
+              "answers": [
+                {
+                  "en": "It's the Rainbow Train! Seven colors!",
+                  "ja": "にじいろの れっしゃ だ！ 7しょく ある！",
+                  "reply": {
+                    "en": "Yes! We're so lucky!",
+                    "ja": "ほんとだ！ すごく ラッキー！"
+                  }
+                },
+                {
+                  "en": "It's a rainbow train! So beautiful!",
+                  "ja": "にじいろの れっしゃ！ すごく きれい！",
+                  "reply": {
+                    "en": "So beautiful! I can't believe it!",
+                    "ja": "すごく きれい！ しんじられない！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Now we've seen the Rainbow Train together!",
+            "ja": "これで いっしょに にじいろの れっしゃを みたね！"
+          }
         }
       },
       "recap": {
@@ -3218,12 +4056,149 @@
         ],
         "aiTask": {
           "goalJa": "ハルが Whenの やくを するよ。ハルに いった ことの ある ばしょを はなそう。I've been to ～. と いって、When did you go? / How was it? に こたえよう。じぶんからも 1つ しつもんしよう",
-          "starterEn": "Hello! I love traveling. Have you ever been to the mountains or the sea?",
+          "starterEn": "Have you ever been to Hokkaido? I haven't!",
           "targetExpressions": [
             "I've been to Hokkaido.",
             "When did you go? ― I went there last winter.",
             "How was it? ― It was really cold, but fun!"
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Have you ever been to Hokkaido? I haven't!",
+                "ja": "ほっかいどうに いった ことが ある？ ぼくは ないんだ！"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I've been to Hokkaido.",
+                  "ja": "うん！ ほっかいどうに いった ことが あるよ。",
+                  "reply": {
+                    "en": "Really? Wow!",
+                    "ja": "ほんと？ わあ！"
+                  }
+                },
+                {
+                  "en": "No, but I've been to Okinawa.",
+                  "ja": "ううん、でも おきなわには いった ことが あるよ。",
+                  "reply": {
+                    "en": "Okinawa? Wow!",
+                    "ja": "おきなわ？ わあ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "When did you go?",
+                "ja": "いつ いったの？"
+              },
+              "answers": [
+                {
+                  "en": "I went there last winter.",
+                  "ja": "この まえの ふゆに いったよ。",
+                  "reply": {
+                    "en": "Last winter! Cool.",
+                    "ja": "この まえの ふゆ！ いいね。"
+                  }
+                },
+                {
+                  "en": "I went there last summer.",
+                  "ja": "この まえの なつに いったよ。",
+                  "reply": {
+                    "en": "Last summer! Nice.",
+                    "ja": "この まえの なつ！ いいね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How was it?",
+                "ja": "どう だった？"
+              },
+              "answers": [
+                {
+                  "en": "It was really cold, but fun!",
+                  "ja": "すごく さむかった けど、たのしかった！",
+                  "reply": {
+                    "en": "Cold but fun! I love snow!",
+                    "ja": "さむいけど たのしい！ ぼく、ゆきが だいすき！"
+                  }
+                },
+                {
+                  "en": "It was really hot, but fun!",
+                  "ja": "すごく あつかった けど、たのしかった！",
+                  "reply": {
+                    "en": "Hot but fun! I love summer!",
+                    "ja": "あついけど たのしい！ ぼく、なつが だいすき！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I've been to Kyoto! Ask me a question!",
+                "ja": "ぼくは きょうとに いった ことが あるよ！ ぼくに しつもん して！"
+              },
+              "answers": [
+                {
+                  "en": "When did you go?",
+                  "ja": "いつ いったの？",
+                  "reply": {
+                    "en": "I went there last spring!",
+                    "ja": "この まえの はるに いったよ！"
+                  }
+                },
+                {
+                  "en": "How was it?",
+                  "ja": "どう だった？",
+                  "reply": {
+                    "en": "It was beautiful! I saw a lot of old temples.",
+                    "ja": "きれい だった！ ふるい おてらを たくさん みたよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Where do you want to go next?",
+                "ja": "つぎは どこに いきたい？"
+              },
+              "answers": [
+                {
+                  "en": "I want to go to Hokkaido. I want to make a snowman there!",
+                  "ja": "ほっかいどうに いきたい。そこで ゆきだるまを つくりたい！",
+                  "reply": {
+                    "en": "A snowman! Fun!",
+                    "ja": "ゆきだるま！ たのしそう！"
+                  }
+                },
+                {
+                  "en": "I want to go to Okinawa. I want to swim in the sea!",
+                  "ja": "おきなわに いきたい。うみで およぎたい！",
+                  "reply": {
+                    "en": "Swimming in the sea! Nice!",
+                    "ja": "うみで すいえい！ いいね！"
+                  }
+                },
+                {
+                  "en": "I want to go to 〇〇. I want to see everything there!",
+                  "ja": "〇〇 に いきたい。そこで ぜんぶ みて みたい！",
+                  "reply": {
+                    "en": "That sounds great!",
+                    "ja": "すごく よさそう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's share more travel stories later!",
+            "ja": "また たびの はなしを しようね！"
+          }
         }
       },
       "recap": {
@@ -3724,12 +4699,165 @@
         ],
         "aiTask": {
           "goalJa": "キコが うりこさんの やくを するよ。うりこさんと はなそう。しらない たべものが でて くるよ。What's this? と きいて、I've never eaten it. Is it good? と いおう。さいごに 1つ えらんで かおう",
-          "starterEn": "Snacks! Drinks! Would you like something? Have you ever tried a cloud bun?",
+          "starterEn": "Let's pretend I'm the cart seller. Snacks! Drinks! Cloud buns! Look at my cart!",
           "targetExpressions": [
             "I've never eaten it. Is it good?",
             "What's this? ― It's a cloud bun.",
             "Have you ever tried thunder chips? ― No, never."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm the cart seller. Snacks! Drinks! Cloud buns! Look at my cart!",
+                "ja": "わたしが しゃないはんばいの うりこさんって ことに しよう。おやつ！ のみもの！ くもパン！ わたしの カートを みて！"
+              },
+              "answers": [
+                {
+                  "en": "What's this? It looks like a little cloud.",
+                  "ja": "これ なに？ ちいさな くもみたい。",
+                  "reply": {
+                    "en": "It's a cloud bun! It's soft and sweet.",
+                    "ja": "くもパン だよ！ ふわふわで あまいの。"
+                  }
+                },
+                {
+                  "en": "What's this? It's so round!",
+                  "ja": "これ なに？ すごく まるい！",
+                  "reply": {
+                    "en": "It's a cloud bun! It's soft and sweet.",
+                    "ja": "くもパン だよ！ ふわふわで あまいの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Have you ever eaten one?",
+                "ja": "たべた ことは ある？"
+              },
+              "answers": [
+                {
+                  "en": "I've never eaten it. Is it good?",
+                  "ja": "たべた ことが ないよ。おいしい？",
+                  "reply": {
+                    "en": "Yes! It's delicious!",
+                    "ja": "うん！ とっても おいしいよ！"
+                  }
+                },
+                {
+                  "en": "No, I haven't. Is it sweet?",
+                  "ja": "ううん、ない。あまいの？",
+                  "reply": {
+                    "en": "Yes! Very sweet!",
+                    "ja": "うん！ とっても あまいよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Have you ever tried thunder chips? They're spicy!",
+                "ja": "かみなりチップスを たべて みた ことは ある？ からいよ！"
+              },
+              "answers": [
+                {
+                  "en": "No, never. Are they very spicy?",
+                  "ja": "ううん、いちども ない。すごく からいの？",
+                  "reply": {
+                    "en": "Yes! Super spicy!",
+                    "ja": "うん！ ものすごく からいよ！"
+                  }
+                },
+                {
+                  "en": "Yes, I have! I love spicy snacks!",
+                  "ja": "うん、あるよ！ からい おやつ だいすき！",
+                  "reply": {
+                    "en": "Wow! You're brave!",
+                    "ja": "わあ！ ゆうき あるね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So, what do you want? A cloud bun or thunder chips?",
+                "ja": "それで、どれに する？ くもパン？ かみなりチップス？"
+              },
+              "answers": [
+                {
+                  "en": "A cloud bun, please!",
+                  "ja": "くもパンを ください！",
+                  "reply": {
+                    "en": "Here you are! Enjoy!",
+                    "ja": "はい、どうぞ！ めしあがれ！"
+                  }
+                },
+                {
+                  "en": "Thunder chips, please!",
+                  "ja": "かみなりチップスを ください！",
+                  "reply": {
+                    "en": "Here you are! Be careful!",
+                    "ja": "はい、どうぞ！ きを つけてね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're the seller. I'm a traveler. What's this?",
+                "ja": "こんどは こうたい しよう！ きみが うりこさん。わたしは りょこうしゃ。これ なに？"
+              },
+              "answers": [
+                {
+                  "en": "It's a cloud bun. It's soft and sweet.",
+                  "ja": "くもパン です。ふわふわで あまいですよ。",
+                  "reply": {
+                    "en": "I've never eaten it. I'll try one!",
+                    "ja": "たべた ことが ないの。1つ ためして みる！"
+                  }
+                },
+                {
+                  "en": "It's a cloud cookie! It's crunchy.",
+                  "ja": "くもクッキー です！ サクサク ですよ。",
+                  "reply": {
+                    "en": "Cookies! They look good!",
+                    "ja": "クッキー！ おいしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What else do you have?",
+                "ja": "ほかには なにが ある？"
+              },
+              "answers": [
+                {
+                  "en": "Have you ever tried thunder chips?",
+                  "ja": "かみなりチップスを たべて みた ことは ありますか？",
+                  "reply": {
+                    "en": "No, never! I'll try them, too!",
+                    "ja": "ううん、いちども ない！ それも ためして みる！"
+                  }
+                },
+                {
+                  "en": "We have orange juice, too!",
+                  "ja": "オレンジジュースも ありますよ！",
+                  "reply": {
+                    "en": "Orange juice! One, please!",
+                    "ja": "オレンジジュース！ 1つ ください！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Snacks on a train are the best!",
+            "ja": "れっしゃの なかで たべる おやつって さいこう！"
+          }
         }
       },
       "recap": {
@@ -4230,12 +5358,141 @@
         ],
         "aiTask": {
           "goalJa": "キコと けいけんの かいすうを はなそう。How many times have you ～? と きいたり、once / twice / ～ times で こたえたり しよう",
-          "starterEn": "I've been to the sea many times! How many times have you been to the sea?",
+          "starterEn": "The conductor has crossed the Cloud Bridge more than a thousand times! Have you ridden this train before?",
           "targetExpressions": [
             "I've been there twice.",
             "How many times have you been to the sea? ― Many times.",
             "I've ridden this train once."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "The conductor has crossed the Cloud Bridge more than a thousand times! Have you ridden this train before?",
+                "ja": "しゃしょうさんは くもの はしを 1000かい いじょう わたったんだって！ きみは この れっしゃに のった こと ある？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I've ridden this train once. Today!",
+                  "ja": "うん！ この れっしゃには 1かい のった ことが あるよ。きょう！",
+                  "reply": {
+                    "en": "Ha ha! Me too! Just today!",
+                    "ja": "あはは！ わたしも！ きょう だけ！"
+                  }
+                },
+                {
+                  "en": "No! This is my first ride!",
+                  "ja": "ううん！ これが はじめて！",
+                  "reply": {
+                    "en": "Me too! My first ride!",
+                    "ja": "わたしも！ はじめて のったよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How many times have you been to the sea?",
+                "ja": "うみには なんかい いった ことが ある？"
+              },
+              "answers": [
+                {
+                  "en": "Many times! Maybe ten times!",
+                  "ja": "なんかいも！ たぶん 10かいくらい！",
+                  "reply": {
+                    "en": "Ten times! You must love the sea!",
+                    "ja": "10かい！ うみが だいすき なんだね！"
+                  }
+                },
+                {
+                  "en": "Only one time. I want to go again!",
+                  "ja": "1かい だけ。また いきたい！",
+                  "reply": {
+                    "en": "I hope you can go again soon!",
+                    "ja": "また すぐ いけると いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I've been to Okinawa once. Have you ever been to Okinawa?",
+                "ja": "わたしは おきなわに 1かい いった ことが あるよ。きみは おきなわに いった ことが ある？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I've been there twice.",
+                  "ja": "うん！ 2かい いった ことが あるよ。",
+                  "reply": {
+                    "en": "Twice! Lucky you!",
+                    "ja": "2かい！ いいなあ！"
+                  }
+                },
+                {
+                  "en": "No, I haven't. But I want to go!",
+                  "ja": "ううん、ない。でも いって みたい！",
+                  "reply": {
+                    "en": "I hope you can go someday!",
+                    "ja": "いつか いけると いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Your turn! Ask me how many times!",
+                "ja": "きみの ばん！ わたしに なんかいか きいて！"
+              },
+              "answers": [
+                {
+                  "en": "How many times have you been to the sea?",
+                  "ja": "うみには なんかい いった ことが ある？",
+                  "reply": {
+                    "en": "Many times! I go every summer!",
+                    "ja": "なんかいも！ まいとし なつに いくの！"
+                  }
+                },
+                {
+                  "en": "How many times have you seen the Rainbow Train?",
+                  "ja": "にじいろの れっしゃは なんかい みた ことが ある？",
+                  "reply": {
+                    "en": "Just once! It was so pretty!",
+                    "ja": "1かい だけ！ すごく きれい だった！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Once, twice, three times! How many times have you eaten ice cream this week?",
+                "ja": "1かい、2かい、3かい！ こんしゅう アイスは なんかい たべた？"
+              },
+              "answers": [
+                {
+                  "en": "Three times! I love ice cream!",
+                  "ja": "3かい！ アイス だいすき！",
+                  "reply": {
+                    "en": "Three times? Wow!",
+                    "ja": "3かい？ すごい！"
+                  }
+                },
+                {
+                  "en": "Zero times. I want some now!",
+                  "ja": "0かい。いま たべたい！",
+                  "reply": {
+                    "en": "Me too! Let's get some later!",
+                    "ja": "わたしも！ あとで たべよう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Counting is fun! Once, twice, three times!",
+            "ja": "かぞえるのって たのしいね！ 1かい、2かい、3かい！"
+          }
         }
       },
       "recap": {
@@ -4749,12 +6006,165 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと けいけん ビンゴを しよう。Have you ever ～? で 5つ きいて、ビリモの こたえに When? / How was it? と もう 1つ きこう。ビリモからの しつもんにも こたえてね",
-          "starterEn": "Let's play Experience Bingo! You ask first. What's your first question?",
+          "starterEn": "Let's play Experience Bingo! Ask me the question in the first box!",
           "targetExpressions": [
             "Have you ever ridden a horse?",
             "Yes, I have. I rode one at a farm.",
             "Bingo! I got five in a row!"
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's play Experience Bingo! Ask me the question in the first box!",
+                "ja": "けいけん ビンゴを しよう！ 1つめの マスの しつもんを ぼくに きいて！"
+              },
+              "answers": [
+                {
+                  "en": "Have you ever ridden a horse?",
+                  "ja": "うまに のった ことは ある？",
+                  "reply": {
+                    "en": "No, I haven't. Horses are too big for me!",
+                    "ja": "ううん、ない。うまは ぼくには おおきすぎるよ！"
+                  }
+                },
+                {
+                  "en": "Have you ever swum in the sea?",
+                  "ja": "うみで およいだ ことは ある？",
+                  "reply": {
+                    "en": "No, I haven't. I can't swim yet!",
+                    "ja": "ううん、ない。まだ およげないんだ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now I'll ask you. Have you ever ridden a horse?",
+                "ja": "こんどは ぼくが きくね。うまに のった ことは ある？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, I have. I rode one at a farm.",
+                  "ja": "うん、あるよ。ぼくじょうで のったの。",
+                  "reply": {
+                    "en": "At a farm! Cool!",
+                    "ja": "ぼくじょうで！ かっこいい！"
+                  }
+                },
+                {
+                  "en": "No, I haven't. I want to try!",
+                  "ja": "ううん、ない。のって みたい！",
+                  "reply": {
+                    "en": "Me too! Someday!",
+                    "ja": "ぼくも！ いつか のろうね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Next box! Ask me another question!",
+                "ja": "つぎの マス！ ほかの しつもんを して！"
+              },
+              "answers": [
+                {
+                  "en": "Have you ever climbed a mountain?",
+                  "ja": "やまに のぼった ことは ある？",
+                  "reply": {
+                    "en": "Yes, I have! I climbed a big mountain last year.",
+                    "ja": "うん、あるよ！ きょねん おおきな やまに のぼったんだ。"
+                  }
+                },
+                {
+                  "en": "Have you ever eaten a cloud bun?",
+                  "ja": "くもパンを たべた ことは ある？",
+                  "reply": {
+                    "en": "Yes, I have! I ate one on this train!",
+                    "ja": "うん、あるよ！ この れっしゃで 1つ たべたんだ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Ask me more about it!",
+                "ja": "その ことを もっと きいて！"
+              },
+              "answers": [
+                {
+                  "en": "How was it?",
+                  "ja": "どう だった？",
+                  "reply": {
+                    "en": "It was great! I want to do it again!",
+                    "ja": "さいこう だった！ また やりたいな！"
+                  }
+                },
+                {
+                  "en": "When did you do that?",
+                  "ja": "それは いつ したの？",
+                  "reply": {
+                    "en": "Not long ago! It was so much fun!",
+                    "ja": "ついこの まえ だよ！ すごく たのしかった！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Have you ever slept on a train?",
+                "ja": "れっしゃで ねた ことは ある？"
+              },
+              "answers": [
+                {
+                  "en": "No, I haven't. I want to try it!",
+                  "ja": "ううん、ない。やって みたい！",
+                  "reply": {
+                    "en": "Me too! Maybe tonight!",
+                    "ja": "ぼくも！ こんや かも！"
+                  }
+                },
+                {
+                  "en": "Yes, I have! It was fun!",
+                  "ja": "うん、あるよ！ たのしかった！",
+                  "reply": {
+                    "en": "Lucky you!",
+                    "ja": "いいなあ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at your card! Do you have five in a row?",
+                "ja": "きみの カードを みて！ 5つ ならんだ？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Bingo! I got five in a row!",
+                  "ja": "うん！ ビンゴ！ 5つ ならんだよ！",
+                  "reply": {
+                    "en": "You did it! Hooray!",
+                    "ja": "やったね！ ばんざい！"
+                  }
+                },
+                {
+                  "en": "No, not yet. Just four in a row.",
+                  "ja": "ううん、まだ。4つ だけ ならんでる。",
+                  "reply": {
+                    "en": "So close! Next time!",
+                    "ja": "おしい！ つぎは きっと！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Experience Bingo is so fun! Let's play again!",
+            "ja": "けいけん ビンゴって すごく たのしいね！ また やろう！"
+          }
         }
       },
       "recap": {
@@ -5258,12 +6668,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルが えきいんさんの やくを するよ。えきいんさんに たすけを もとめよう。Excuse me. I'm lost. Could you help me? と いって、どこへ いきたいか つたえよう。じぶんの なまえや すんで いる ところは いわなくて OK",
-          "starterEn": "Hello! I'm the station staff. You look worried. Are you OK?",
+          "starterEn": "Let's pretend I'm the station staff at Sky Harbor. Hello! Do you need help?",
           "targetExpressions": [
             "Excuse me. I'm lost. Could you help me?",
             "Where do you want to go? ― I want to go to the Rainbow Line.",
             "If you're lost, stay calm and ask the station staff."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm the station staff at Sky Harbor. Hello! Do you need help?",
+                "ja": "ぼくが スカイ・ハーバーの えきいんさんって ことに しよう。こんにちは！ おこまり ですか？"
+              },
+              "answers": [
+                {
+                  "en": "Yes. Excuse me. I'm lost. Could you help me?",
+                  "ja": "はい。すみません。みちに まよいました。たすけて もらえますか？",
+                  "reply": {
+                    "en": "Of course!",
+                    "ja": "もちろん！"
+                  }
+                },
+                {
+                  "en": "Yes, please. I can't find my train.",
+                  "ja": "はい、おねがいします。のる れっしゃが みつからないんです。",
+                  "reply": {
+                    "en": "Don't worry. I can help!",
+                    "ja": "だいじょうぶ。おてつだい しますよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Where do you want to go?",
+                "ja": "どこに いきたい ですか？"
+              },
+              "answers": [
+                {
+                  "en": "I want to go to the Rainbow Line. How can I get there?",
+                  "ja": "レインボー・ラインに いきたいです。どうやって いけますか？",
+                  "reply": {
+                    "en": "Go up those stairs. It's platform 12.",
+                    "ja": "あの かいだんを のぼって ください。12ばんせん です。"
+                  }
+                },
+                {
+                  "en": "I want to go to Moon Lake. Which train goes there?",
+                  "ja": "ムーン・レイクに いきたいです。どの れっしゃが いきますか？",
+                  "reply": {
+                    "en": "Take the Rainbow Line on platform 12.",
+                    "ja": "12ばんせんの レインボー・ラインに のって ください。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're the staff. Excuse me. I'm lost!",
+                "ja": "こんどは こうたい しよう！ きみが えきいんさん。すみません。みちに まよいました！"
+              },
+              "answers": [
+                {
+                  "en": "Don't worry. Where do you want to go?",
+                  "ja": "だいじょうぶ ですよ。どこに いきたい ですか？",
+                  "reply": {
+                    "en": "I want to go to the Rainbow Line.",
+                    "ja": "レインボー・ラインに いきたいです。"
+                  }
+                },
+                {
+                  "en": "Stay calm. How can I help you?",
+                  "ja": "おちついて。どう しましたか？",
+                  "reply": {
+                    "en": "I can't find the Rainbow Line.",
+                    "ja": "レインボー・ラインが みつからないんです。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! I'm the staff again. Here's a quiz! What should you do if you're lost?",
+                "ja": "また こうたい！ ぼくが えきいんさんに もどるね。クイズ だよ！ まいごに なったら どう する？"
+              },
+              "answers": [
+                {
+                  "en": "If you're lost, stay calm and ask the station staff.",
+                  "ja": "まいごに なったら、おちついて えきいんさんに きこう。",
+                  "reply": {
+                    "en": "That's right!",
+                    "ja": "そのとおり！"
+                  }
+                },
+                {
+                  "en": "Stay calm and go to the information desk.",
+                  "ja": "おちついて、あんないじょに いく。",
+                  "reply": {
+                    "en": "Yes! That's a good idea, too!",
+                    "ja": "うん！ それも いい かんがえ だね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Should you tell strangers your home address?",
+                "ja": "しらない ひとに じゅうしょを いう？"
+              },
+              "answers": [
+                {
+                  "en": "No! I just say where I want to go.",
+                  "ja": "いわない！ いきたい ところ だけ いうよ。",
+                  "reply": {
+                    "en": "Good! Stay safe!",
+                    "ja": "いいね！ きを つけようね！"
+                  }
+                },
+                {
+                  "en": "No. I only talk to the station staff.",
+                  "ja": "いわない。えきいんさん だけと はなすよ。",
+                  "reply": {
+                    "en": "Good! The staff can help you.",
+                    "ja": "いいね！ えきいんさんが たすけて くれるよ。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Now you know what to do if you're lost!",
+            "ja": "これで まいごに なっても だいじょうぶ だね！"
+          }
         }
       },
       "recap": {
@@ -5767,12 +7306,141 @@
         ],
         "aiTask": {
           "goalJa": "リコに のりおくれた ことを つたえよう。I missed the train! When's the next one? と きいて、リコの こたえを きいたら なんぷん まつか くりかえそう",
-          "starterEn": "Oh, you're out of breath! What happened? Did you miss your train?",
+          "starterEn": "Oh no! The doors closed! Our train is leaving!",
           "targetExpressions": [
             "I missed the train! When's the next one?",
             "The next one comes in twenty minutes.",
             "Let's wait on the bench."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Oh no! The doors closed! Our train is leaving!",
+                "ja": "たいへん！ ドアが しまった！ わたしたちの れっしゃが いっちゃう！"
+              },
+              "answers": [
+                {
+                  "en": "I missed the train! When's the next one?",
+                  "ja": "のりおくれちゃった！ つぎの れっしゃは いつ？",
+                  "reply": {
+                    "en": "Don't worry! There's always another train.",
+                    "ja": "だいじょうぶ！ つぎの れっしゃが ちゃんと あるよ。"
+                  }
+                },
+                {
+                  "en": "Oh no! Wait for us!",
+                  "ja": "まって！ おいて いかないで！",
+                  "reply": {
+                    "en": "Too late! It's gone.",
+                    "ja": "もう おそい！ いっちゃった。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at the schedule. Trains come every twenty minutes. So when's the next one?",
+                "ja": "じこくひょうを みて。れっしゃは 20ぷん ごとに くるよ。じゃあ、つぎの れっしゃは いつ？"
+              },
+              "answers": [
+                {
+                  "en": "The next one comes in twenty minutes.",
+                  "ja": "つぎの れっしゃは 20ぷんごに くるよ。",
+                  "reply": {
+                    "en": "Twenty minutes. Not too bad!",
+                    "ja": "20ぷん。そんなに ながく ないね！"
+                  }
+                },
+                {
+                  "en": "In twenty minutes, I think.",
+                  "ja": "20ぷんご だと おもう。",
+                  "reply": {
+                    "en": "Right! Not too long!",
+                    "ja": "そうだね！ そんなに ながく ないね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What should we do for twenty minutes?",
+                "ja": "20ぷん、なにを して いようか？"
+              },
+              "answers": [
+                {
+                  "en": "Let's wait on the bench.",
+                  "ja": "ベンチで まとう。",
+                  "reply": {
+                    "en": "Good idea! My feet are tired.",
+                    "ja": "いい かんがえ！ あしが つかれちゃった。"
+                  }
+                },
+                {
+                  "en": "Let's eat our snacks!",
+                  "ja": "おやつを たべよう！",
+                  "reply": {
+                    "en": "Yes! I'm hungry!",
+                    "ja": "うん！ おなか すいた！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I have some cloud cookies. Do you want one?",
+                "ja": "くもクッキーが あるよ。1つ たべる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, please! Thank you!",
+                  "ja": "うん、ちょうだい！ ありがとう！",
+                  "reply": {
+                    "en": "Here you are!",
+                    "ja": "はい、どうぞ！"
+                  }
+                },
+                {
+                  "en": "No, thanks. I'm full.",
+                  "ja": "ううん、だいじょうぶ。おなか いっぱい。",
+                  "reply": {
+                    "en": "OK! Maybe later.",
+                    "ja": "わかった！ また あとでね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Next time, what can we do so we don't miss the train?",
+                "ja": "つぎは のりおくれない ように、どう したら いいかな？"
+              },
+              "answers": [
+                {
+                  "en": "We can come to the platform early!",
+                  "ja": "はやめに ホームに くれば いいよ！",
+                  "reply": {
+                    "en": "Yes! Early is always better.",
+                    "ja": "うん！ はやめが いちばん だね。"
+                  }
+                },
+                {
+                  "en": "We can buy snacks first!",
+                  "ja": "さきに おやつを かえば いいよ！",
+                  "reply": {
+                    "en": "Yes! Snacks first, then the train!",
+                    "ja": "うん！ おやつが さき、それから れっしゃ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Look! The next train is coming!",
+            "ja": "みて！ つぎの れっしゃが きたよ！"
+          }
         }
       },
       "recap": {
@@ -6275,12 +7943,141 @@
         ],
         "aiTask": {
           "goalJa": "キコが わすれもの センターの かかりの ひとの やくを するよ。わすれもの センターの かかりの ひとに はなそう。I left my ～ on the train. と いって、Which train were you on? / Which car? に こたえよう",
-          "starterEn": "Hello, this is the lost and found. Did you lose something?",
+          "starterEn": "Let's pretend I'm the staff at the lost and found. Hello! How can I help you?",
           "targetExpressions": [
             "I left my bag on the train.",
             "Let's go to the lost and found.",
             "Which train were you on? ― The 11:20 train to Rainbow Falls."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm the staff at the lost and found. Hello! How can I help you?",
+                "ja": "わたしが わすれもの センターの かかりの ひとって ことに しよう。こんにちは！ どう しましたか？"
+              },
+              "answers": [
+                {
+                  "en": "I left my bag on the train.",
+                  "ja": "れっしゃに かばんを わすれました。",
+                  "reply": {
+                    "en": "Oh no! Don't worry. We can find it.",
+                    "ja": "あらら！ だいじょうぶ。きっと みつかりますよ。"
+                  }
+                },
+                {
+                  "en": "I left my umbrella on the train.",
+                  "ja": "れっしゃに かさを わすれました。",
+                  "reply": {
+                    "en": "Oh no! Don't worry. We can find it.",
+                    "ja": "あらら！ だいじょうぶ。きっと みつかりますよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Which train were you on?",
+                "ja": "どの れっしゃに のって いましたか？"
+              },
+              "answers": [
+                {
+                  "en": "The 11:20 train to Rainbow Falls.",
+                  "ja": "11じ20ぷんの レインボー・フォールズいきの れっしゃ です。",
+                  "reply": {
+                    "en": "The 11:20 train. OK.",
+                    "ja": "11じ20ぷんの れっしゃ ですね。わかりました。"
+                  }
+                },
+                {
+                  "en": "The train to Moon Lake. It left at noon.",
+                  "ja": "ムーン・レイクいきの れっしゃ です。おひるに でました。",
+                  "reply": {
+                    "en": "The Moon Lake train. OK.",
+                    "ja": "ムーン・レイクいきの れっしゃ ですね。わかりました。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Which car were you in?",
+                "ja": "なんごうしゃに のって いましたか？"
+              },
+              "answers": [
+                {
+                  "en": "I was in car 4.",
+                  "ja": "4ごうしゃ でした。",
+                  "reply": {
+                    "en": "Car 4. I'll call the train now.",
+                    "ja": "4ごうしゃ ですね。いま れっしゃに でんわ します。"
+                  }
+                },
+                {
+                  "en": "I sat near the door. It was the fourth car.",
+                  "ja": "ドアの ちかくに すわって いました。4ばんめの しゃりょう です。",
+                  "reply": {
+                    "en": "The fourth car. I'll call the train now.",
+                    "ja": "4ばんめの しゃりょう ですね。いま れっしゃに でんわ します。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! I'm a traveler, and you're my friend. Oh no! I left my hat on the train!",
+                "ja": "こんどは こうたい しよう！ わたしが りょこうしゃで、きみは わたしの ともだち。たいへん！ れっしゃに ぼうしを わすれちゃった！"
+              },
+              "answers": [
+                {
+                  "en": "Don't worry. Let's go to the lost and found.",
+                  "ja": "だいじょうぶ。わすれもの センターに いこう。",
+                  "reply": {
+                    "en": "OK! Thank you!",
+                    "ja": "うん！ ありがとう！"
+                  }
+                },
+                {
+                  "en": "Oh no! Which train were you on?",
+                  "ja": "たいへん！ どの れっしゃに のって いたの？",
+                  "reply": {
+                    "en": "The 11:20 train to Rainbow Falls!",
+                    "ja": "11じ20ぷんの レインボー・フォールズいきの れっしゃ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! I'm the staff again. Good news! They found something in car 4!",
+                "ja": "また こうたい！ わたしが かかりの ひとに もどるね。いい しらせ です！ 4ごうしゃで わすれものが みつかりました！"
+              },
+              "answers": [
+                {
+                  "en": "Really? Thank you so much!",
+                  "ja": "ほんとう ですか？ ほんとうに ありがとう！",
+                  "reply": {
+                    "en": "You're welcome! It's coming back on the next train.",
+                    "ja": "どういたしまして！ つぎの れっしゃで もどって きますよ。"
+                  }
+                },
+                {
+                  "en": "Yay! Can I get it today?",
+                  "ja": "やったあ！ きょう うけとれますか？",
+                  "reply": {
+                    "en": "Yes! It's coming back on the next train.",
+                    "ja": "はい！ つぎの れっしゃで もどって きますよ。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "I'm so glad they found it!",
+            "ja": "みつかって ほんとうに よかったね！"
+          }
         }
       },
       "recap": {
@@ -6788,12 +8585,141 @@
         ],
         "aiTask": {
           "goalJa": "リコに なくした ものの とくちょうを つたえよう。リコが What does it look like? / What's inside? と きくから、おおきさ・いろ・とくちょうの じゅんで こたえよう",
-          "starterEn": "We found some lost bags today. What does your bag look like?",
+          "starterEn": "Let's pretend I'm the staff at the lost and found. We found two blue bags. What does your bag look like?",
           "targetExpressions": [
             "It's a small blue bag with a star on it.",
             "What's inside? ― My notebook and a camera.",
             "Is this your bag? ― Yes, it is! Thank you!"
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm the staff at the lost and found. We found two blue bags. What does your bag look like?",
+                "ja": "わたしが わすれもの センターの かかりの ひとって ことに しよう。あおい かばんが 2つ みつかったの。あなたの かばんは どんな かばん？"
+              },
+              "answers": [
+                {
+                  "en": "It's a small blue bag with a star on it.",
+                  "ja": "ほしが ついた ちいさな あおい かばん です。",
+                  "reply": {
+                    "en": "A star! Let me check the list.",
+                    "ja": "ほし ですね！ リストを みて みます。"
+                  }
+                },
+                {
+                  "en": "It's a big blue bag with a moon on it.",
+                  "ja": "つきが ついた おおきな あおい かばん です。",
+                  "reply": {
+                    "en": "A moon! Let me check the list.",
+                    "ja": "つき ですね！ リストを みて みます。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What's inside your bag?",
+                "ja": "かばんの なかには なにが はいって いますか？"
+              },
+              "answers": [
+                {
+                  "en": "My notebook and a camera.",
+                  "ja": "ノートと カメラ です。",
+                  "reply": {
+                    "en": "A notebook and a camera. OK!",
+                    "ja": "ノートと カメラ ですね。わかりました！"
+                  }
+                },
+                {
+                  "en": "My lunch box and a picture book.",
+                  "ja": "おべんとうばこと えほん です。",
+                  "reply": {
+                    "en": "A lunch box and a picture book. OK!",
+                    "ja": "おべんとうばこと えほん ですね。わかりました！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here it is. Is this your bag?",
+                "ja": "これ ですね。これは あなたの かばん ですか？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, it is! Thank you!",
+                  "ja": "はい、そう です！ ありがとう！",
+                  "reply": {
+                    "en": "You're welcome!",
+                    "ja": "どういたしまして！"
+                  }
+                },
+                {
+                  "en": "Yes! That's mine! I'm so happy!",
+                  "ja": "はい！ わたしのです！ すごく うれしい！",
+                  "reply": {
+                    "en": "I'm happy, too!",
+                    "ja": "わたしも うれしい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're the staff. I lost my bag! It's small and red!",
+                "ja": "こんどは こうたい しよう！ あなたが かかりの ひと。かばんを なくしちゃった！ ちいさくて あかい かばん なの！"
+              },
+              "answers": [
+                {
+                  "en": "What's inside?",
+                  "ja": "なかには なにが はいって いますか？",
+                  "reply": {
+                    "en": "My pencil case and a hat!",
+                    "ja": "ふでばこと ぼうし！"
+                  }
+                },
+                {
+                  "en": "Don't worry. Which train were you on?",
+                  "ja": "だいじょうぶ ですよ。どの れっしゃに のって いましたか？",
+                  "reply": {
+                    "en": "The train to Moon Lake!",
+                    "ja": "ムーン・レイクいきの れっしゃ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Did you find it?",
+                "ja": "みつかった？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Here it is. Is this your bag?",
+                  "ja": "はい！ これ です。これは あなたの かばん ですか？",
+                  "reply": {
+                    "en": "Yes, it is! Thank you so much!",
+                    "ja": "うん、そう！ ほんとうに ありがとう！"
+                  }
+                },
+                {
+                  "en": "Yes. Is this your bag? It's small and red.",
+                  "ja": "はい。これは あなたの かばん ですか？ ちいさくて あかいですよ。",
+                  "reply": {
+                    "en": "Yes! That's my bag! Thank you!",
+                    "ja": "うん！ わたしの かばん！ ありがとう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "The lost and found is a great place!",
+            "ja": "わすれもの センターって すてきな ところ だね！"
+          }
         }
       },
       "recap": {
@@ -7307,12 +9233,165 @@
         ],
         "aiTask": {
           "goalJa": "ハルが こまって いる りょこうしゃに なるよ。Are you OK? と こえを かけて、なにに こまって いるか きいて、Don't worry. I'll help you. Let's ask the station staff together. と いおう",
-          "starterEn": "Oh dear, oh dear... I can't find my train. What should I do?",
+          "starterEn": "Let's pretend I'm a traveler at the station. Oh no! Oh no! My train! My ticket!",
           "targetExpressions": [
             "Don't worry. I'll help you.",
             "Are you OK? You look worried.",
             "Let's ask the station staff together."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm a traveler at the station. Oh no! Oh no! My train! My ticket!",
+                "ja": "ぼくが えきに いる りょこうしゃって ことに しよう。どうしよう！ どうしよう！ れっしゃが！ きっぷが！"
+              },
+              "answers": [
+                {
+                  "en": "Are you OK? You look worried.",
+                  "ja": "だいじょうぶ？ こまって いる みたい だね。",
+                  "reply": {
+                    "en": "I lost my ticket! My train leaves soon!",
+                    "ja": "きっぷを なくしたんだ！ もうすぐ れっしゃが でちゃう！"
+                  }
+                },
+                {
+                  "en": "Excuse me. Are you all right?",
+                  "ja": "すみません。だいじょうぶ ですか？",
+                  "reply": {
+                    "en": "No! I lost my ticket! My train leaves soon!",
+                    "ja": "だいじょうぶ じゃない！ きっぷを なくしたんだ！ もうすぐ れっしゃが でちゃう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What should I do?",
+                "ja": "どう したら いい？"
+              },
+              "answers": [
+                {
+                  "en": "Don't worry. I'll help you.",
+                  "ja": "しんぱい しないで。わたしが てつだうよ。",
+                  "reply": {
+                    "en": "Thank you! You're so kind.",
+                    "ja": "ありがとう！ やさしいね。"
+                  }
+                },
+                {
+                  "en": "Don't worry. Let's look for it together.",
+                  "ja": "しんぱい しないで。いっしょに さがそう。",
+                  "reply": {
+                    "en": "Thank you! You're so kind.",
+                    "ja": "ありがとう！ やさしいね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Where did I put it? I can't find it anywhere!",
+                "ja": "どこに いれたかな？ どこにも ない！"
+              },
+              "answers": [
+                {
+                  "en": "Let's look in your bag.",
+                  "ja": "かばんの なかを みて みよう。",
+                  "reply": {
+                    "en": "It's not in my bag!",
+                    "ja": "かばんの なかには ない！"
+                  }
+                },
+                {
+                  "en": "Is it in your pocket?",
+                  "ja": "ポケットの なかに ある？",
+                  "reply": {
+                    "en": "It's not in my pocket!",
+                    "ja": "ポケットには ない！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh no! What can we do now?",
+                "ja": "ああ、どう しよう？"
+              },
+              "answers": [
+                {
+                  "en": "Let's ask the station staff together.",
+                  "ja": "いっしょに えきいんさんに きこう。",
+                  "reply": {
+                    "en": "Good idea! Thank you!",
+                    "ja": "いい かんがえ！ ありがとう！"
+                  }
+                },
+                {
+                  "en": "Let's go to the information desk together.",
+                  "ja": "いっしょに あんないじょに いこう。",
+                  "reply": {
+                    "en": "OK! Thank you!",
+                    "ja": "うん！ ありがとう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Wait! Look at my hat! Is that my ticket?",
+                "ja": "まって！ ぼくの ぼうしを みて！ あれ、ぼくの きっぷ？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Your ticket is in your hat!",
+                  "ja": "うん！ きっぷが ぼうしの なかに ある！",
+                  "reply": {
+                    "en": "There it is! Thank you!",
+                    "ja": "あった！ ありがとう！"
+                  }
+                },
+                {
+                  "en": "Yes, it is! It's on your hat!",
+                  "ja": "うん、そうだよ！ ぼうしに ついてる！",
+                  "reply": {
+                    "en": "There it is! Thank you!",
+                    "ja": "あった！ ありがとう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "You're a great helper! How do you feel now?",
+                "ja": "きみは すごい おてつだいさん だね！ いま どんな きもち？"
+              },
+              "answers": [
+                {
+                  "en": "I'm happy I could help!",
+                  "ja": "てつだえて うれしい！",
+                  "reply": {
+                    "en": "Thanks again! Have a good day!",
+                    "ja": "ほんとうに ありがとう！ いい 1にちを！"
+                  }
+                },
+                {
+                  "en": "I'm glad! Have a nice trip!",
+                  "ja": "よかった！ よい たびを！",
+                  "reply": {
+                    "en": "Thanks! I will!",
+                    "ja": "ありがとう！ たのしんで くるね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Helping people is wonderful!",
+            "ja": "ひとを たすけるって すてきな ことだね！"
+          }
         }
       },
       "recap": {
@@ -7815,12 +9894,149 @@
         ],
         "aiTask": {
           "goalJa": "リコと いっしょに まどの そとを みて いる つもりで はなそう。What a ～! と かんどうを いって、I can see ～. で みえる ものを 2つ いじょう つたえよう",
-          "starterEn": "Look out the window! What can you see? I think the view is amazing!",
+          "starterEn": "This car is so crowded. I can't see outside! What should we do?",
           "targetExpressions": [
             "What a view! I can see the mountains.",
             "What a beautiful lake!",
             "Let's go to the observation car."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "This car is so crowded. I can't see outside! What should we do?",
+                "ja": "この しゃりょう、すごく こんでる。そとが みえない！ どう しよう？"
+              },
+              "answers": [
+                {
+                  "en": "Let's go to the observation car.",
+                  "ja": "てんぼうしゃに いこう。",
+                  "reply": {
+                    "en": "Good idea! It has glass walls!",
+                    "ja": "いい かんがえ！ ガラスの かべ なんだよ！"
+                  }
+                },
+                {
+                  "en": "Let's find a window over there!",
+                  "ja": "あっちで まどを さがそう！",
+                  "reply": {
+                    "en": "The windows are full. But the observation car has glass walls!",
+                    "ja": "まどの ところは いっぱい。でも てんぼうしゃは ガラスの かべ だよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here we are! The walls are all glass! What do you think?",
+                "ja": "ついた！ かべが ぜんぶ ガラス！ どう？"
+              },
+              "answers": [
+                {
+                  "en": "What a view! I can see the mountains.",
+                  "ja": "なんて いい ながめ！ やまが みえる。",
+                  "reply": {
+                    "en": "Me too! They're so tall!",
+                    "ja": "わたしも！ すごく たかいね！"
+                  }
+                },
+                {
+                  "en": "What a view! I can see the clouds below us!",
+                  "ja": "なんて いい ながめ！ したに くもが みえる！",
+                  "reply": {
+                    "en": "It's like a sea of clouds!",
+                    "ja": "くもの うみ みたい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look down there! What's that blue thing?",
+                "ja": "したの ほうを みて！ あの あおい ものは なに？"
+              },
+              "answers": [
+                {
+                  "en": "It's a lake! What a beautiful lake!",
+                  "ja": "みずうみ だ！ なんて きれいな みずうみ！",
+                  "reply": {
+                    "en": "Yes! It looks like a mirror!",
+                    "ja": "うん！ かがみ みたい！"
+                  }
+                },
+                {
+                  "en": "It's a big lake! It's shining!",
+                  "ja": "おおきな みずうみ だ！ きらきら してる！",
+                  "reply": {
+                    "en": "Yes! It looks like a mirror!",
+                    "ja": "うん！ かがみ みたい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "That's Mist Mountain over there. What else can you see?",
+                "ja": "あそこが ミスト・マウンテン だよ。ほかに なにが みえる？"
+              },
+              "answers": [
+                {
+                  "en": "I can see a green valley!",
+                  "ja": "みどりの たにが みえる！",
+                  "reply": {
+                    "en": "So green and pretty!",
+                    "ja": "みどりで きれい！"
+                  }
+                },
+                {
+                  "en": "I can see a little village!",
+                  "ja": "ちいさな むらが みえる！",
+                  "reply": {
+                    "en": "It looks like a toy village!",
+                    "ja": "おもちゃの むら みたい！"
+                  }
+                },
+                {
+                  "en": "I can see 〇〇!",
+                  "ja": "〇〇 が みえる！",
+                  "reply": {
+                    "en": "Oh, I see it, too!",
+                    "ja": "あ、わたしにも みえる！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "This view is amazing! I don't want to forget it!",
+                "ja": "この ながめ、すごい！ わすれたくない！"
+              },
+              "answers": [
+                {
+                  "en": "Let's take a picture of this view!",
+                  "ja": "この ながめの しゃしんを とろう！",
+                  "reply": {
+                    "en": "Good idea! Smile!",
+                    "ja": "いい かんがえ！ はい、わらって！"
+                  }
+                },
+                {
+                  "en": "Let's draw a picture of the lake!",
+                  "ja": "みずうみの えを かこう！",
+                  "reply": {
+                    "en": "Good idea! I have my colored pencils!",
+                    "ja": "いい かんがえ！ いろえんぴつ もってるよ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a wonderful view! I'll remember it forever.",
+            "ja": "すてきな ながめ！ ずっと わすれないよ。"
+          }
         }
       },
       "recap": {
@@ -8322,12 +10538,149 @@
         ],
         "aiTask": {
           "goalJa": "キコに まどの そとの けしきを せつめいしよう。There's ～. と いって、on the left / next to / under などで ばしょも つたえよう。キコの「ほかには？」にも こたえてね",
-          "starterEn": "I'm sitting on the other side, so I can't see your window. What's out there?",
+          "starterEn": "I'm a little bored. Is there anything interesting outside?",
           "targetExpressions": [
             "Look out the window! There's a castle.",
             "It's on top of a hill.",
             "Next to the castle, there's a big waterfall."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "I'm a little bored. Is there anything interesting outside?",
+                "ja": "ちょっと たいくつ。そとに なにか おもしろい もの ある？"
+              },
+              "answers": [
+                {
+                  "en": "Look out the window! There's a castle.",
+                  "ja": "まどの そとを みて！ おしろが あるよ。",
+                  "reply": {
+                    "en": "A castle? I can't see it!",
+                    "ja": "おしろ？ みえないよ！"
+                  }
+                },
+                {
+                  "en": "Look! There's a castle outside!",
+                  "ja": "みて！ そとに おしろが ある！",
+                  "reply": {
+                    "en": "A castle? I can't see it!",
+                    "ja": "おしろ？ みえないよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Where is it?",
+                "ja": "どこに あるの？"
+              },
+              "answers": [
+                {
+                  "en": "It's on top of a hill.",
+                  "ja": "おかの うえに あるよ。",
+                  "reply": {
+                    "en": "On top of a hill? Oh, I see it now!",
+                    "ja": "おかの うえ？ あ、いま みえた！"
+                  }
+                },
+                {
+                  "en": "On the left! Look up there!",
+                  "ja": "ひだりだよ！ あの うえを みて！",
+                  "reply": {
+                    "en": "On the left? Oh, I see it now!",
+                    "ja": "ひだり？ あ、いま みえた！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What else? Tell me more!",
+                "ja": "ほかには？ もっと おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "Next to the castle, there's a big waterfall.",
+                  "ja": "おしろの よこに おおきな たきが あるよ。",
+                  "reply": {
+                    "en": "A big waterfall! So pretty!",
+                    "ja": "おおきな たき！ すごく きれい！"
+                  }
+                },
+                {
+                  "en": "There's a small rainbow under the waterfall.",
+                  "ja": "たきの したに ちいさな にじが あるよ。",
+                  "reply": {
+                    "en": "A rainbow! So pretty!",
+                    "ja": "にじ！ すごく きれい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Is the castle big or small?",
+                "ja": "おしろは おおきい？ ちいさい？"
+              },
+              "answers": [
+                {
+                  "en": "It's big! It has four towers.",
+                  "ja": "おおきいよ！ とうが 4つ ある。",
+                  "reply": {
+                    "en": "Four towers! Like a fairy tale!",
+                    "ja": "とうが 4つ！ おとぎばなし みたい！"
+                  }
+                },
+                {
+                  "en": "It's small. It looks like a toy!",
+                  "ja": "ちいさいよ。おもちゃ みたい！",
+                  "reply": {
+                    "en": "A toy castle! So cute!",
+                    "ja": "おもちゃの おしろ！ かわいい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What else can you see out the window?",
+                "ja": "まどの そとに ほかに なにが みえる？"
+              },
+              "answers": [
+                {
+                  "en": "There's a red bridge on the right.",
+                  "ja": "みぎに あかい はしが あるよ。",
+                  "reply": {
+                    "en": "Oh, I see it! It's so long!",
+                    "ja": "あ、みえた！ すごく ながいね！"
+                  }
+                },
+                {
+                  "en": "There are some cows on the hill!",
+                  "ja": "おかの うえに ウシが いるよ！",
+                  "reply": {
+                    "en": "Cows! They look so small from here!",
+                    "ja": "ウシ！ ここから だと すごく ちいさく みえる！"
+                  }
+                },
+                {
+                  "en": "There's 〇〇.",
+                  "ja": "〇〇 が あるよ。",
+                  "reply": {
+                    "en": "Oh, I see it, too!",
+                    "ja": "あ、わたしにも みえる！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "You're great at describing! I can see it all now!",
+            "ja": "せつめいが じょうず！ ぜんぶ みえたよ！"
+          }
         }
       },
       "recap": {
@@ -8832,12 +11185,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと こんだ れっしゃの ロールプレイを しよう。Excuse me. Is this seat taken? と ていねいに きいて、ビリモの こたえに Thank you. と こたえよう",
-          "starterEn": "Hello! This train is really crowded today, isn't it?",
+          "starterEn": "Let's pretend I'm a passenger on a crowded train. There's an empty seat next to me! Ask me!",
           "targetExpressions": [
             "Excuse me. Is this seat taken?",
             "No, it isn't. Please sit down.",
             "Can I put my bag up there? ― Sure. Here, let me help."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm a passenger on a crowded train. There's an empty seat next to me! Ask me!",
+                "ja": "ぼくが こんだ れっしゃの じょうきゃくって ことに しよう。ぼくの となりの せきが あいてるよ！ きいて みて！"
+              },
+              "answers": [
+                {
+                  "en": "Excuse me. Is this seat taken?",
+                  "ja": "すみません。この せき、だれか すわって いますか？",
+                  "reply": {
+                    "en": "No, it isn't. Please sit down.",
+                    "ja": "いいえ、だれも すわって いませんよ。どうぞ すわって ください。"
+                  }
+                },
+                {
+                  "en": "Excuse me. Can I sit here?",
+                  "ja": "すみません。ここに すわっても いいですか？",
+                  "reply": {
+                    "en": "Sure! Go ahead.",
+                    "ja": "もちろん！ どうぞ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh, you have a big bag. Where will you put it?",
+                "ja": "あ、おおきな かばんを もってるね。どこに おく？"
+              },
+              "answers": [
+                {
+                  "en": "Can I put my bag up there?",
+                  "ja": "かばんを あそこの うえに おいても いいですか？",
+                  "reply": {
+                    "en": "Sure. Here, let me help.",
+                    "ja": "いいですよ。ほら、てつだいますね。"
+                  }
+                },
+                {
+                  "en": "I'll put it under the seat.",
+                  "ja": "せきの したに おきます。",
+                  "reply": {
+                    "en": "OK! There's space under the seat.",
+                    "ja": "うん！ せきの したに すきまが あるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're sitting, and I'm the new passenger. Excuse me. Is this seat taken?",
+                "ja": "こんどは こうたい しよう！ きみが すわって いて、ぼくが あとから きた じょうきゃく。すみません。この せき、だれか すわって いますか？"
+              },
+              "answers": [
+                {
+                  "en": "No, it isn't. Please sit down.",
+                  "ja": "いいえ、だれも すわって いませんよ。どうぞ すわって ください。",
+                  "reply": {
+                    "en": "Thank you!",
+                    "ja": "ありがとう ございます！"
+                  }
+                },
+                {
+                  "en": "No, it's free. Go ahead!",
+                  "ja": "いいえ、あいて いますよ。どうぞ！",
+                  "reply": {
+                    "en": "Thanks a lot!",
+                    "ja": "どうも ありがとう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can I put my bag up there?",
+                "ja": "かばんを あそこの うえに おいても いいですか？"
+              },
+              "answers": [
+                {
+                  "en": "Sure. Here, let me help.",
+                  "ja": "いいですよ。ほら、てつだいますね。",
+                  "reply": {
+                    "en": "Thank you so much!",
+                    "ja": "ほんとうに ありがとう ございます！"
+                  }
+                },
+                {
+                  "en": "Of course! The rack is right above you.",
+                  "ja": "もちろん！ たなは ちょうど うえに ありますよ。",
+                  "reply": {
+                    "en": "Oh, I see it! Thanks!",
+                    "ja": "あ、ほんとだ！ ありがとう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! I'm the passenger again. Look! An older man is standing! What can you say?",
+                "ja": "また こうたい！ ぼくが じょうきゃくに もどるね。みて！ おじいさんが たって いるよ！ なんて いう？"
+              },
+              "answers": [
+                {
+                  "en": "Excuse me. Please take this seat.",
+                  "ja": "すみません。この せきに どうぞ。",
+                  "reply": {
+                    "en": "He's smiling! That was so kind!",
+                    "ja": "にっこり してるよ！ やさしいね！"
+                  }
+                },
+                {
+                  "en": "Excuse me. Would you like to sit here?",
+                  "ja": "すみません。ここに すわりませんか？",
+                  "reply": {
+                    "en": "He's sitting down! That was so kind!",
+                    "ja": "すわったよ！ やさしいね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Being kind on the train makes everyone happy!",
+            "ja": "れっしゃで やさしく すると、みんなが うれしく なるね！"
+          }
         }
       },
       "recap": {
@@ -9346,12 +11828,165 @@
         ],
         "aiTask": {
           "goalJa": "ハルが ウェイターの やくを するよ。ウェイターに ランチを ちゅうもんしよう。I'll have ～, please. と いって、Would you like something to drink? にも こたえよう",
-          "starterEn": "Good afternoon! Welcome to the dining car. Here's the menu. What would you like?",
+          "starterEn": "Let's pretend I'm the waiter in the dining car. Welcome! Are you ready to order?",
           "targetExpressions": [
             "I'll have the sandwich set, please.",
             "Would you like something to drink? ― Orange juice, please.",
             "Can I have some water, please?"
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm the waiter in the dining car. Welcome! Are you ready to order?",
+                "ja": "ぼくが しょくどうしゃの ウェイターって ことに しよう。いらっしゃいませ！ ごちゅうもんは おきまり ですか？"
+              },
+              "answers": [
+                {
+                  "en": "Yes. I'll have the sandwich set, please.",
+                  "ja": "はい。サンドイッチセットを ください。",
+                  "reply": {
+                    "en": "The sandwich set. Sure!",
+                    "ja": "サンドイッチセット ですね。かしこまりました！"
+                  }
+                },
+                {
+                  "en": "Yes. I'll have the cloud curry, please.",
+                  "ja": "はい。くもカレーを ください。",
+                  "reply": {
+                    "en": "The cloud curry. Sure!",
+                    "ja": "くもカレー ですね。かしこまりました！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Would you like something to drink?",
+                "ja": "なにか おのみものは いかが ですか？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Orange juice, please.",
+                  "ja": "はい！ オレンジジュースを ください。",
+                  "reply": {
+                    "en": "Orange juice. OK!",
+                    "ja": "オレンジジュース ですね。わかりました！"
+                  }
+                },
+                {
+                  "en": "Yes. Apple juice, please.",
+                  "ja": "はい。りんごジュースを ください。",
+                  "reply": {
+                    "en": "Apple juice. OK!",
+                    "ja": "りんごジュース ですね。わかりました！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Anything else?",
+                "ja": "ほかに なにか ありますか？"
+              },
+              "answers": [
+                {
+                  "en": "Can I have some water, please?",
+                  "ja": "おみずを もらえますか？",
+                  "reply": {
+                    "en": "Of course! Here you are.",
+                    "ja": "もちろん！ どうぞ。"
+                  }
+                },
+                {
+                  "en": "No, thank you. That's all.",
+                  "ja": "いいえ、けっこう です。それで ぜんぶ です。",
+                  "reply": {
+                    "en": "OK! Your food is coming soon.",
+                    "ja": "わかりました！ もうすぐ おりょうりが きますよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's your lunch! How is it?",
+                "ja": "おまたせ しました！ おあじは いかが ですか？"
+              },
+              "answers": [
+                {
+                  "en": "It's delicious! Thank you!",
+                  "ja": "とっても おいしい です！ ありがとう！",
+                  "reply": {
+                    "en": "I'm glad you like it!",
+                    "ja": "きに いって もらえて うれしい です！"
+                  }
+                },
+                {
+                  "en": "It's really good! I love it!",
+                  "ja": "すごく おいしい！ だいすき！",
+                  "reply": {
+                    "en": "Great! Enjoy the view, too!",
+                    "ja": "よかった！ けしきも たのしんでね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're the waiter. I'm a hungry passenger!",
+                "ja": "こんどは こうたい しよう！ きみが ウェイター。ぼくは おなかが すいた おきゃくさん！"
+              },
+              "answers": [
+                {
+                  "en": "Welcome! Would you like something to drink?",
+                  "ja": "いらっしゃいませ！ なにか おのみものは いかが ですか？",
+                  "reply": {
+                    "en": "Yes! Milk, please.",
+                    "ja": "はい！ ミルクを ください。"
+                  }
+                },
+                {
+                  "en": "Welcome! Are you ready to order?",
+                  "ja": "いらっしゃいませ！ ごちゅうもんは おきまり ですか？",
+                  "reply": {
+                    "en": "Yes! I'll have the curry and the noodles!",
+                    "ja": "はい！ カレーと めんを ください！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! I'm the waiter again. Would you like some dessert?",
+                "ja": "また こうたい！ ぼくが ウェイターに もどるね。デザートは いかが ですか？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, please! Can I have some ice cream?",
+                  "ja": "はい、おねがいします！ アイスクリームを もらえますか？",
+                  "reply": {
+                    "en": "Sure! Here you are.",
+                    "ja": "もちろん！ どうぞ。"
+                  }
+                },
+                {
+                  "en": "No, thank you. I'm full!",
+                  "ja": "いいえ、けっこう です。おなか いっぱい！",
+                  "reply": {
+                    "en": "OK! Thank you for coming!",
+                    "ja": "わかりました！ ありがとう ございました！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Lunch in the dining car is so much fun!",
+            "ja": "しょくどうしゃの ランチって すごく たのしいね！"
+          }
         }
       },
       "recap": {
@@ -9860,12 +12495,165 @@
         ],
         "aiTask": {
           "goalJa": "リコが じょうきゃくの やくを するよ。じょうきゃくと おしゃべりしよう。Where are you going? と きいて、こたえに Have you ever ～? か Why ～? で もう 1つ きこう。さいごは That sounds fun! で おわろう。なまえや すんで いる ところは いわなくて OK",
-          "starterEn": "Hello! Nice day, isn't it? Is this your first time on the Cloudtop Railway?",
+          "starterEn": "Let's pretend I'm a passenger on this train. Hello! Nice day, isn't it?",
           "targetExpressions": [
             "Where are you going?",
             "I'm going to the sea. ― That sounds fun! Have a nice trip!",
             "Have you ever caught a big fish?"
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm a passenger on this train. Hello! Nice day, isn't it?",
+                "ja": "わたしが この れっしゃの じょうきゃくって ことに しよう。こんにちは！ いい てんき ですね？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, it is! Where are you going?",
+                  "ja": "はい、そう ですね！ どこへ いくんですか？",
+                  "reply": {
+                    "en": "I'm going to the sea. I love fishing!",
+                    "ja": "うみに いくの。つりが だいすき なの！"
+                  }
+                },
+                {
+                  "en": "Hello! It's sunny! Where are you going?",
+                  "ja": "こんにちは！ はれて いますね！ どこへ いくんですか？",
+                  "reply": {
+                    "en": "I'm going to the sea. I love fishing!",
+                    "ja": "うみに いくの。つりが だいすき なの！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Ask me one more question!",
+                "ja": "もう 1つ しつもん して！"
+              },
+              "answers": [
+                {
+                  "en": "Have you ever caught a big fish?",
+                  "ja": "おおきな さかなを つった ことは ありますか？",
+                  "reply": {
+                    "en": "Yes, I have! Last year, I caught a fish as big as me!",
+                    "ja": "ええ、あるわよ！ きょねん、わたしと おなじくらい おおきな さかなを つったの！"
+                  }
+                },
+                {
+                  "en": "Why do you like fishing?",
+                  "ja": "どうして つりが すき なんですか？",
+                  "reply": {
+                    "en": "Because the sea is so beautiful!",
+                    "ja": "うみが とても きれい だから！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh, my stop is next! I can't wait to go fishing!",
+                "ja": "あ、つぎで おりるの！ つりが たのしみ！"
+              },
+              "answers": [
+                {
+                  "en": "That sounds fun! Have a nice trip!",
+                  "ja": "たのしそう！ よい たびを！",
+                  "reply": {
+                    "en": "Thank you! You too!",
+                    "ja": "ありがとう！ あなたもね！"
+                  }
+                },
+                {
+                  "en": "Good luck with your fishing! Bye!",
+                  "ja": "つり、がんばってね！ さようなら！",
+                  "reply": {
+                    "en": "Thanks! Bye!",
+                    "ja": "ありがとう！ さようなら！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! I'm a kid on the train, and you're the passenger. Hello! Where are you going?",
+                "ja": "こんどは こうたい しよう！ わたしが れっしゃに のって いる こどもで、あなたが じょうきゃく。こんにちは！ どこへ いくんですか？"
+              },
+              "answers": [
+                {
+                  "en": "I'm going to the sea. I love fishing there!",
+                  "ja": "うみに いくの。そこで つりを するのが だいすき！",
+                  "reply": {
+                    "en": "The sea! That's so cool!",
+                    "ja": "うみ！ すごく いいね！"
+                  }
+                },
+                {
+                  "en": "I'm going to the mountains. I love hiking there!",
+                  "ja": "やまに いくの。そこで ハイキングを するのが だいすき！",
+                  "reply": {
+                    "en": "The mountains! That's so cool!",
+                    "ja": "やま！ すごく いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Have you ever been there before?",
+                "ja": "まえにも そこへ いった ことは ありますか？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, I have! I go every summer.",
+                  "ja": "うん、あるよ！ まいとし なつに いくの。",
+                  "reply": {
+                    "en": "Every summer! Lucky you!",
+                    "ja": "まいとし なつに！ いいなあ！"
+                  }
+                },
+                {
+                  "en": "No, this is my first time!",
+                  "ja": "ううん、こんかいが はじめて！",
+                  "reply": {
+                    "en": "Your first time! How exciting!",
+                    "ja": "はじめて！ わくわく するね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "That sounds really fun! Have a nice trip!",
+                "ja": "すごく たのしそう！ よい たびを！"
+              },
+              "answers": [
+                {
+                  "en": "Thank you! You too!",
+                  "ja": "ありがとう！ あなたもね！",
+                  "reply": {
+                    "en": "Thanks!",
+                    "ja": "ありがとう！"
+                  }
+                },
+                {
+                  "en": "Thanks! Enjoy your trip, too!",
+                  "ja": "ありがとう！ あなたも たびを たのしんでね！",
+                  "reply": {
+                    "en": "I will!",
+                    "ja": "うん、たのしむね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's switch back! I'm Riko again. That was great train talk!",
+            "ja": "もとに もどろう！ わたしは リコに もどるね。すてきな れっしゃの おしゃべり だったね！"
+          }
         }
       },
       "recap": {
@@ -10370,12 +13158,141 @@
         ],
         "aiTask": {
           "goalJa": "キコと たびの けいかくを たてよう。How long does it take? と きいて、It takes ～. で こたえよう。キコが「なんじに つく？」と きいたら We'll arrive at ～. で こたえてね",
-          "starterEn": "Let's plan a trip together! Where do you want to go? How long does it take from your town?",
+          "starterEn": "Let's look at the route map. We're at Mist Mountain now. Our next stop is Moon Lake! Ask me something!",
           "targetExpressions": [
             "How long does it take?",
             "It takes two hours. We'll arrive at Moon Lake at six.",
             "It takes about thirty minutes by subway."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's look at the route map. We're at Mist Mountain now. Our next stop is Moon Lake! Ask me something!",
+                "ja": "ろせんずを みよう。いまは ミスト・マウンテン。つぎの えきは ムーン・レイク！ なにか きいて！"
+              },
+              "answers": [
+                {
+                  "en": "How long does it take?",
+                  "ja": "どのくらい かかるの？",
+                  "reply": {
+                    "en": "Good question! I'm not sure.",
+                    "ja": "いい しつもん！ わからないな。"
+                  }
+                },
+                {
+                  "en": "What time is it now?",
+                  "ja": "いま なんじ？",
+                  "reply": {
+                    "en": "It's four o'clock now.",
+                    "ja": "いまは 4じ だよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at the map. How long does it take to Moon Lake?",
+                "ja": "ちずを みて。ムーン・レイクまで どのくらい かかる？"
+              },
+              "answers": [
+                {
+                  "en": "It takes two hours.",
+                  "ja": "2じかん かかるよ。",
+                  "reply": {
+                    "en": "Two hours? That's a long time!",
+                    "ja": "2じかん？ ながいね！"
+                  }
+                },
+                {
+                  "en": "About two hours, I think.",
+                  "ja": "だいたい 2じかん だと おもう。",
+                  "reply": {
+                    "en": "Two hours? That's a long time!",
+                    "ja": "2じかん？ ながいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "We're leaving at four. What time will we arrive?",
+                "ja": "4じに でるよ。なんじに つく？"
+              },
+              "answers": [
+                {
+                  "en": "It takes two hours. We'll arrive at Moon Lake at six.",
+                  "ja": "2じかん かかるから、ムーン・レイクには 6じに つくよ。",
+                  "reply": {
+                    "en": "Six! Just in time for dinner!",
+                    "ja": "6じ！ ちょうど ばんごはんの じかん！"
+                  }
+                },
+                {
+                  "en": "We'll arrive at six o'clock.",
+                  "ja": "6じに つくよ。",
+                  "reply": {
+                    "en": "Six! Just in time for dinner!",
+                    "ja": "6じ！ ちょうど ばんごはんの じかん！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Then we'll take the overnight train to Crystal City. From there, how long does it take to Star Station?",
+                "ja": "それから しんだい れっしゃで クリスタル・シティへ。そこから スター・ステーションまで どのくらい かかる？"
+              },
+              "answers": [
+                {
+                  "en": "It takes about thirty minutes by subway.",
+                  "ja": "ちかてつで だいたい 30ぷん かかるよ。",
+                  "reply": {
+                    "en": "Only thirty minutes! That's short!",
+                    "ja": "たった 30ぷん！ みじかいね！"
+                  }
+                },
+                {
+                  "en": "About thirty minutes by bus, I think.",
+                  "ja": "バスで だいたい 30ぷん だと おもう。",
+                  "reply": {
+                    "en": "Only thirty minutes! That's short!",
+                    "ja": "たった 30ぷん！ みじかいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me! Pick a place on the map!",
+                "ja": "こんどは きみが きいて！ ちずで ばしょを えらんでね！"
+              },
+              "answers": [
+                {
+                  "en": "How long does it take to the Ice Palace?",
+                  "ja": "アイス・パレスまで どのくらい かかる？",
+                  "reply": {
+                    "en": "From Crystal City, it takes ten minutes on foot!",
+                    "ja": "クリスタル・シティから あるいて 10ぷん だよ！"
+                  }
+                },
+                {
+                  "en": "How long does it take to Rainbow Falls?",
+                  "ja": "レインボー・フォールズまで どのくらい かかる？",
+                  "reply": {
+                    "en": "It takes about one hour!",
+                    "ja": "だいたい 1じかん かかるよ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Our trip plan is ready! I can't wait!",
+            "ja": "たびの けいかくが できた！ たのしみ！"
+          }
         }
       },
       "recap": {
@@ -10876,12 +13793,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと しんだい れっしゃの はなしを しよう。We're taking the overnight train. と いって、ビリモの「どの ベッド？」「なんじに ねる？」に こたえよう",
-          "starterEn": "Wow, an overnight train! I've never been on one. What's it like inside?",
+          "starterEn": "Tonight is special! What are we doing tonight?",
           "targetExpressions": [
             "We're taking the overnight train.",
             "Which bed is mine? ― You're on the top bunk.",
             "Good night! See you in the morning."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Tonight is special! What are we doing tonight?",
+                "ja": "こんやは とくべつ！ こんや なにを するんだっけ？"
+              },
+              "answers": [
+                {
+                  "en": "We're taking the overnight train.",
+                  "ja": "しんだい れっしゃに のるんだよ。",
+                  "reply": {
+                    "en": "Yay! I've never slept on a train!",
+                    "ja": "やったあ！ れっしゃで ねた こと ないんだ！"
+                  }
+                },
+                {
+                  "en": "We're sleeping on a train tonight!",
+                  "ja": "こんやは れっしゃで ねるんだよ！",
+                  "reply": {
+                    "en": "Yay! I've never done that!",
+                    "ja": "やったあ！ はじめて だよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! Our room has four beds! Ask me something!",
+                "ja": "みて！ へやに ベッドが 4つ ある！ なにか きいて！"
+              },
+              "answers": [
+                {
+                  "en": "Which bed is mine?",
+                  "ja": "どの ベッドが わたしの？",
+                  "reply": {
+                    "en": "That one, by the window!",
+                    "ja": "あれ だよ、まどの そばの！"
+                  }
+                },
+                {
+                  "en": "Wow! Is there a ladder?",
+                  "ja": "わあ！ はしごは ある？",
+                  "reply": {
+                    "en": "Yes! It goes up to the top bunk!",
+                    "ja": "うん！ うえの だんに のぼれるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now tell me! Which bed is mine?",
+                "ja": "こんどは おしえて！ ぼくの ベッドは どれ？"
+              },
+              "answers": [
+                {
+                  "en": "You're on the top bunk.",
+                  "ja": "きみは うえの だんだよ。",
+                  "reply": {
+                    "en": "The top bunk? Yay! I love high places!",
+                    "ja": "うえの だん？ やったあ！ たかい ところ だいすき！"
+                  }
+                },
+                {
+                  "en": "You're on the bottom bunk.",
+                  "ja": "きみは したの だんだよ。",
+                  "reply": {
+                    "en": "The bottom bunk? OK! It's cozy!",
+                    "ja": "したの だん？ いいよ！ おちつくね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "The lights go off at nine. What time is it now?",
+                "ja": "でんきは 9じに きえるよ。いま なんじ？"
+              },
+              "answers": [
+                {
+                  "en": "It's eight thirty. Thirty minutes to go!",
+                  "ja": "8じ30ぷん。あと 30ぷん！",
+                  "reply": {
+                    "en": "Time to get ready for bed!",
+                    "ja": "ねる じゅんびを しなくちゃ！"
+                  }
+                },
+                {
+                  "en": "It's almost nine!",
+                  "ja": "もうすぐ 9じ だよ！",
+                  "reply": {
+                    "en": "Time to brush our teeth!",
+                    "ja": "はを みがく じかん だ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look out the window! The moon is shining on the lake. Good night!",
+                "ja": "まどの そとを みて！ つきが みずうみを てらしてる。おやすみ！"
+              },
+              "answers": [
+                {
+                  "en": "Good night! See you in the morning.",
+                  "ja": "おやすみ！ また あしたの あさね。",
+                  "reply": {
+                    "en": "Sleep well!",
+                    "ja": "ぐっすり ねてね！"
+                  }
+                },
+                {
+                  "en": "Good night! Sleep well!",
+                  "ja": "おやすみ！ ぐっすり ねてね！",
+                  "reply": {
+                    "en": "You too!",
+                    "ja": "きみもね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Sweet dreams on the overnight train!",
+            "ja": "しんだい れっしゃで いい ゆめを！"
+          }
         }
       },
       "recap": {
@@ -11384,12 +14430,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルに のりかえの みちじゅんを おしえよう。ハルが「はくぶつかんへ いきたい」と いうから、Take ～. / Change trains at ～. / Get off at ～. の じゅんで せつめいしよう",
-          "starterEn": "Excuse me. I want to go to the Crystal Museum. How do I get there by subway?",
+          "starterEn": "Good morning! We're in Crystal City. I want to go to the museum. How do I get there?",
           "targetExpressions": [
             "Take the underground line to the museum.",
             "Change trains at Crystal Square.",
             "Get off at the second stop."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Good morning! We're in Crystal City. I want to go to the museum. How do I get there?",
+                "ja": "おはよう！ クリスタル・シティに ついたよ。はくぶつかんに いきたいな。どうやって いけば いい？"
+              },
+              "answers": [
+                {
+                  "en": "Take the underground line to the museum.",
+                  "ja": "ちかてつで はくぶつかんへ いこう。",
+                  "reply": {
+                    "en": "The underground line! OK!",
+                    "ja": "ちかてつ だね！ わかった！"
+                  }
+                },
+                {
+                  "en": "Take the subway. Here's the map!",
+                  "ja": "ちかてつに のって。はい、ちず だよ！",
+                  "reply": {
+                    "en": "The subway! OK!",
+                    "ja": "ちかてつ だね！ わかった！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Which line do I take first?",
+                "ja": "さいしょに どの せんに のれば いい？"
+              },
+              "answers": [
+                {
+                  "en": "First, take the Blue Line.",
+                  "ja": "まず、ブルーラインに のって。",
+                  "reply": {
+                    "en": "The Blue Line. Got it!",
+                    "ja": "ブルーライン だね。わかった！"
+                  }
+                },
+                {
+                  "en": "The Blue Line. It's over there!",
+                  "ja": "ブルーライン。あそこだよ！",
+                  "reply": {
+                    "en": "I see it! Got it!",
+                    "ja": "みえた！ わかった！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Then what?",
+                "ja": "それから？"
+              },
+              "answers": [
+                {
+                  "en": "Change trains at Crystal Square.",
+                  "ja": "クリスタル・スクエアで のりかえて。",
+                  "reply": {
+                    "en": "Crystal Square. OK!",
+                    "ja": "クリスタル・スクエア だね。わかった！"
+                  }
+                },
+                {
+                  "en": "Then, take the Green Line.",
+                  "ja": "それから、グリーンラインに のって。",
+                  "reply": {
+                    "en": "The Green Line. OK!",
+                    "ja": "グリーンライン だね。わかった！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Where do I get off?",
+                "ja": "どこで おりれば いい？"
+              },
+              "answers": [
+                {
+                  "en": "Get off at the second stop.",
+                  "ja": "2つめの えきで おりて。",
+                  "reply": {
+                    "en": "The second stop. Easy!",
+                    "ja": "2つめの えき。かんたん だね！"
+                  }
+                },
+                {
+                  "en": "At Museum Park!",
+                  "ja": "ミュージアム・パークだよ！",
+                  "reply": {
+                    "en": "Museum Park. Easy!",
+                    "ja": "ミュージアム・パーク。かんたん だね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Which exit should we use?",
+                "ja": "どの でぐちを つかえば いい？"
+              },
+              "answers": [
+                {
+                  "en": "Use Exit 4. Let's stay together!",
+                  "ja": "4ばん でぐちを つかって。みんなで いっしょに いようね！",
+                  "reply": {
+                    "en": "OK! Thanks for your help!",
+                    "ja": "うん！ おしえて くれて ありがとう！"
+                  }
+                },
+                {
+                  "en": "Exit 4! It's near the stairs.",
+                  "ja": "4ばん でぐち！ かいだんの ちかく だよ。",
+                  "reply": {
+                    "en": "Exit 4. Thanks for your help!",
+                    "ja": "4ばん でぐち だね。おしえて くれて ありがとう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Now I can get to the museum!",
+            "ja": "これで はくぶつかんに いけるね！"
+          }
         }
       },
       "recap": {
@@ -11897,12 +15072,149 @@
         ],
         "aiTask": {
           "goalJa": "リコと かんこうの けいかくを たてよう。リコが いきたい ばしょを 5つ いうから、It's impossible to ～. と いって、Let's choose ～. / I want to ～ the most. で えらんで りゆうも いおう",
-          "starterEn": "I have one free day in Crystal City. I want to see everything! What do you think?",
+          "starterEn": "I want to see five places today! The museum, the tower, the garden, the palace and the market!",
           "targetExpressions": [
             "It's impossible to see everything in one day.",
             "Let's choose three places.",
             "I want to go to the museum the most."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "I want to see five places today! The museum, the tower, the garden, the palace and the market!",
+                "ja": "きょう 5かしょ いきたい！ はくぶつかんと タワーと にわと きゅうでんと いちば！"
+              },
+              "answers": [
+                {
+                  "en": "It's impossible to see everything in one day.",
+                  "ja": "1にちで ぜんぶ みるのは むりだよ。",
+                  "reply": {
+                    "en": "Oh no, you're right.",
+                    "ja": "あーあ、そのとおり だね。"
+                  }
+                },
+                {
+                  "en": "That's too many! We don't have time!",
+                  "ja": "おおすぎるよ！ じかんが ないよ！",
+                  "reply": {
+                    "en": "Oh no, you're right.",
+                    "ja": "あーあ、そのとおり だね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Our train leaves at four. What should we do?",
+                "ja": "わたしたちの れっしゃは 4じに でるの。どう しよう？"
+              },
+              "answers": [
+                {
+                  "en": "Let's choose three places.",
+                  "ja": "3かしょ えらぼう。",
+                  "reply": {
+                    "en": "OK! Three places.",
+                    "ja": "わかった！ 3かしょ ね。"
+                  }
+                },
+                {
+                  "en": "Let's pick the best three!",
+                  "ja": "いちばん いい ところを 3つ えらぼう！",
+                  "reply": {
+                    "en": "OK! The best three.",
+                    "ja": "わかった！ いちばん いい 3つ ね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Which place do you want to go to the most?",
+                "ja": "どこに いちばん いきたい？"
+              },
+              "answers": [
+                {
+                  "en": "I want to go to the museum the most.",
+                  "ja": "はくぶつかんに いちばん いきたい。",
+                  "reply": {
+                    "en": "The museum! Good choice!",
+                    "ja": "はくぶつかん！ いいね！"
+                  }
+                },
+                {
+                  "en": "I want to go to the Ice Palace the most.",
+                  "ja": "アイス・パレスに いちばん いきたい。",
+                  "reply": {
+                    "en": "The Ice Palace! Good choice!",
+                    "ja": "アイス・パレス！ いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why do you want to go there?",
+                "ja": "どうして そこに いきたいの？"
+              },
+              "answers": [
+                {
+                  "en": "Because I love crystals!",
+                  "ja": "クリスタルが だいすき だから！",
+                  "reply": {
+                    "en": "Me too! They're so pretty!",
+                    "ja": "わたしも！ すごく きれい だよね！"
+                  }
+                },
+                {
+                  "en": "Because it's made of ice!",
+                  "ja": "こおりで できて いる から！",
+                  "reply": {
+                    "en": "Wow! I want to see that, too!",
+                    "ja": "わあ！ わたしも みたい！"
+                  }
+                },
+                {
+                  "en": "Because 〇〇!",
+                  "ja": "〇〇 だから！",
+                  "reply": {
+                    "en": "That's a great reason!",
+                    "ja": "すてきな りゆう だね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "OK! And for lunch? I want to go to the market!",
+                "ja": "いいね！ それで おひるごはんは？ わたしは いちばに いきたい！"
+              },
+              "answers": [
+                {
+                  "en": "Good idea! Let's go to the market for lunch!",
+                  "ja": "いい かんがえ！ おひるは いちばに いこう！",
+                  "reply": {
+                    "en": "Yay! Our plan is ready!",
+                    "ja": "やったあ！ けいかくが できた！"
+                  }
+                },
+                {
+                  "en": "Sounds good! I want to eat noodles there.",
+                  "ja": "いいね！ そこで めんが たべたい。",
+                  "reply": {
+                    "en": "Yum! Our plan is ready!",
+                    "ja": "おいしそう！ けいかくが できた！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "We can't see everything, but this will be fun!",
+            "ja": "ぜんぶは みられない けど、きっと たのしいよ！"
+          }
         }
       },
       "recap": {
@@ -12413,12 +15725,165 @@
         ],
         "aiTask": {
           "goalJa": "キコに たびの けいかくを はっぴょうしよう。First, ～. Then, ～. Finally, ～. の じゅんで はなして、It takes ～. で じかんも いおう。キコの しつもんにも こたえてね",
-          "starterEn": "I'm ready to listen to your travel plan! Where will you go first?",
+          "starterEn": "It's presentation time! Tell me your travel plan. What will you do first?",
           "targetExpressions": [
             "First, we'll take the train. It takes twenty minutes.",
             "Then, we'll visit the Ice Palace.",
             "Finally, we'll have lunch at the market."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "It's presentation time! Tell me your travel plan. What will you do first?",
+                "ja": "はっぴょうの じかん だよ！ たびの けいかくを おしえて。まず なにを する？"
+              },
+              "answers": [
+                {
+                  "en": "First, we'll take the train. It takes twenty minutes.",
+                  "ja": "まず、れっしゃに のります。20ぷん かかります。",
+                  "reply": {
+                    "en": "OK! A short ride!",
+                    "ja": "うん！ みじかい のりもの だね！"
+                  }
+                },
+                {
+                  "en": "First, we'll take the subway. It takes ten minutes.",
+                  "ja": "まず、ちかてつに のります。10ぷん かかります。",
+                  "reply": {
+                    "en": "OK! A short ride!",
+                    "ja": "うん！ みじかい のりもの だね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What will you do then?",
+                "ja": "それから なにを する？"
+              },
+              "answers": [
+                {
+                  "en": "Then, we'll visit the Ice Palace.",
+                  "ja": "それから、アイス・パレスに いきます。",
+                  "reply": {
+                    "en": "The Ice Palace! Bring a warm jacket!",
+                    "ja": "アイス・パレス！ あたたかい ジャケットを もって いってね！"
+                  }
+                },
+                {
+                  "en": "Then, we'll visit the Crystal Museum.",
+                  "ja": "それから、クリスタル・ミュージアムに いきます。",
+                  "reply": {
+                    "en": "The Crystal Museum! I love crystals!",
+                    "ja": "クリスタル・ミュージアム！ クリスタル だいすき！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And finally?",
+                "ja": "そして さいごは？"
+              },
+              "answers": [
+                {
+                  "en": "Finally, we'll have lunch at the market.",
+                  "ja": "さいごに、いちばで おひるごはんを たべます。",
+                  "reply": {
+                    "en": "Lunch at the market! Yum!",
+                    "ja": "いちばで おひるごはん！ おいしそう！"
+                  }
+                },
+                {
+                  "en": "Finally, we'll go up the tower.",
+                  "ja": "さいごに、タワーに のぼります。",
+                  "reply": {
+                    "en": "The tower! What a view!",
+                    "ja": "タワー！ ながめが よさそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I have a question! How long does it take from there to the station?",
+                "ja": "しつもん です！ そこから えきまで どのくらい かかりますか？"
+              },
+              "answers": [
+                {
+                  "en": "It takes thirty minutes by subway.",
+                  "ja": "ちかてつで 30ぷん かかります。",
+                  "reply": {
+                    "en": "Thirty minutes. Good!",
+                    "ja": "30ぷん ですね。いいですね！"
+                  }
+                },
+                {
+                  "en": "It takes about fifteen minutes on foot.",
+                  "ja": "あるいて だいたい 15ふん です。",
+                  "reply": {
+                    "en": "Fifteen minutes. Good!",
+                    "ja": "15ふん ですね。いいですね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What time does our train leave?",
+                "ja": "わたしたちの れっしゃは なんじに でますか？"
+              },
+              "answers": [
+                {
+                  "en": "It leaves at four. We won't miss it!",
+                  "ja": "4じに でます。のりおくれませんよ！",
+                  "reply": {
+                    "en": "Perfect! You planned well!",
+                    "ja": "ばっちり！ よく かんがえたね！"
+                  }
+                },
+                {
+                  "en": "At four o'clock!",
+                  "ja": "4じ です！",
+                  "reply": {
+                    "en": "Great! We have lots of time!",
+                    "ja": "いいね！ じかんは たっぷり ある！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Thank you for your presentation! How do you finish?",
+                "ja": "はっぴょう ありがとう！ さいごは どう しめくくる？"
+              },
+              "answers": [
+                {
+                  "en": "Thank you for listening!",
+                  "ja": "きいて くれて ありがとう ございました！",
+                  "reply": {
+                    "en": "Wow! Everyone is clapping!",
+                    "ja": "わあ！ みんな はくしゅ してるよ！"
+                  }
+                },
+                {
+                  "en": "Thank you! Any questions?",
+                  "ja": "ありがとう ございました！ しつもんは ありますか？",
+                  "reply": {
+                    "en": "Me! Can I come on your trip, too?",
+                    "ja": "はい！ その たびに わたしも いって いい？"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a great travel plan!",
+            "ja": "すてきな たびの けいかく だね！"
+          }
         }
       },
       "recap": {
@@ -12936,12 +16401,149 @@
         ],
         "aiTask": {
           "goalJa": "ビリモに たびの ブログの ないようを はなそう。Day 1: I've arrived at ～! / Today, I visited ～. / I've never seen ～! を つかおう。なまえや がっこう、すんで いる ところは いわないでね",
-          "starterEn": "I love reading travel blogs! What will you write about today?",
+          "starterEn": "Let's write a travel blog! How should we start?",
           "targetExpressions": [
             "Day 1: I've arrived at Star Station!",
             "Today, I visited the Crystal Museum.",
             "Don't put your face or your school's name online."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's write a travel blog! How should we start?",
+                "ja": "たびの ブログを かこう！ どうやって はじめる？"
+              },
+              "answers": [
+                {
+                  "en": "Day 1: I've arrived at Star Station!",
+                  "ja": "1にちめ：スター・ステーションに つきました！",
+                  "reply": {
+                    "en": "Great start! Let's add a photo of the glass roof!",
+                    "ja": "いい はじまり！ ガラスの やねの しゃしんを のせよう！"
+                  }
+                },
+                {
+                  "en": "Hello, everyone! We're at Star Station!",
+                  "ja": "みなさん、こんにちは！ スター・ステーションに います！",
+                  "reply": {
+                    "en": "Nice! Let's add a photo of the glass roof!",
+                    "ja": "いいね！ ガラスの やねの しゃしんを のせよう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can we put a photo of our faces on the blog, too?",
+                "ja": "ぼくたちの かおの しゃしんも ブログに のせて いい？"
+              },
+              "answers": [
+                {
+                  "en": "No! Don't put your face or your school's name online.",
+                  "ja": "だめ！ かおや がっこうの なまえは ネットに のせないで。",
+                  "reply": {
+                    "en": "Oh, OK! No faces!",
+                    "ja": "そっか、わかった！ かおは なし！"
+                  }
+                },
+                {
+                  "en": "No. Let's ask our family first.",
+                  "ja": "だめ。まず おうちの ひとに きこう。",
+                  "reply": {
+                    "en": "Oh, OK! I'll ask first!",
+                    "ja": "そっか、わかった！ さきに きくね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I'll post a photo of the stars instead. What did you do today?",
+                "ja": "かわりに ほしの しゃしんを のせるね。きょうは なにを した？"
+              },
+              "answers": [
+                {
+                  "en": "Today, I visited the Crystal Museum.",
+                  "ja": "きょうは クリスタル・ミュージアムに いきました。",
+                  "reply": {
+                    "en": "The Crystal Museum! Cool!",
+                    "ja": "クリスタル・ミュージアム！ いいね！"
+                  }
+                },
+                {
+                  "en": "Today, I visited the Ice Palace.",
+                  "ja": "きょうは アイス・パレスに いきました。",
+                  "reply": {
+                    "en": "The Ice Palace! Cool!",
+                    "ja": "アイス・パレス！ いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's add something exciting! What's new for you on this trip?",
+                "ja": "こんどは わくわく する ことを かこう！ この たびで はじめての ことは なに？"
+              },
+              "answers": [
+                {
+                  "en": "I've never seen so many crystals!",
+                  "ja": "こんなに たくさんの クリスタルは みた ことが ない！",
+                  "reply": {
+                    "en": "Me neither! They were so shiny!",
+                    "ja": "ぼくも！ すごく ぴかぴか だった！"
+                  }
+                },
+                {
+                  "en": "I've never seen a palace made of ice!",
+                  "ja": "こおりで できた きゅうでんは みた ことが ない！",
+                  "reply": {
+                    "en": "Me neither! It was so cold!",
+                    "ja": "ぼくも！ すごく つめたかった！"
+                  }
+                },
+                {
+                  "en": "I've never seen 〇〇!",
+                  "ja": "〇〇 は みた ことが ない！",
+                  "reply": {
+                    "en": "Wow! That's exciting!",
+                    "ja": "わあ！ わくわく するね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How should we end the blog?",
+                "ja": "ブログの さいごは どう する？"
+              },
+              "answers": [
+                {
+                  "en": "Thanks for reading! See you on Day 2!",
+                  "ja": "よんで くれて ありがとう！ 2にちめも みてね！",
+                  "reply": {
+                    "en": "Perfect ending!",
+                    "ja": "ばっちりな おわりかた！"
+                  }
+                },
+                {
+                  "en": "Tomorrow, I'll visit the tower!",
+                  "ja": "あしたは タワーに いきます！",
+                  "reply": {
+                    "en": "Good! Now they'll want to read more!",
+                    "ja": "いいね！ みんな つづきを よみたく なるよ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Our travel blog looks great!",
+            "ja": "ぼくたちの たびの ブログ、すてきだね！"
+          }
         }
       },
       "recap": {
@@ -13455,12 +17057,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルが おみせの ひとの やくを するよ。おみせの ひとと はなそう。だれに かうか つたえて、How about ～? に こたえたり、I'll buy this for ～. で きめたり しよう。さいごに Could you wrap it, please? と たのもう",
-          "starterEn": "Welcome to the souvenir shop! Who are you shopping for today?",
+          "starterEn": "Let's pretend I'm the shop clerk. Welcome! What are you looking for today?",
           "targetExpressions": [
             "I'll buy this for my sister.",
             "How about this star keychain?",
             "Could you wrap it, please?"
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm the shop clerk. Welcome! What are you looking for today?",
+                "ja": "ぼくが おみせの ひとって ことに しよう。いらっしゃいませ！ きょうは なにを おさがし ですか？"
+              },
+              "answers": [
+                {
+                  "en": "I want to buy souvenirs for my family.",
+                  "ja": "かぞくに おみやげを かいたいです。",
+                  "reply": {
+                    "en": "Great! We have lots of souvenirs.",
+                    "ja": "いいですね！ おみやげは たくさん ありますよ。"
+                  }
+                },
+                {
+                  "en": "I'm looking for a gift for my sister.",
+                  "ja": "いもうとへの プレゼントを さがして います。",
+                  "reply": {
+                    "en": "Great! We have lots of gifts.",
+                    "ja": "いいですね！ プレゼントは たくさん ありますよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "We have keychains and cookies. Do you like this star keychain?",
+                "ja": "キーホルダーと クッキーが ありますよ。この ほしの キーホルダーは いかが ですか？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I'll buy this for my sister.",
+                  "ja": "はい！ これを いもうとに かいます。",
+                  "reply": {
+                    "en": "Great choice! It's 500 yen.",
+                    "ja": "いい えらびかた ですね！ 500えん です。"
+                  }
+                },
+                {
+                  "en": "Yes, it's cute! I'll buy this for my brother.",
+                  "ja": "はい、かわいい！ これを おとうとに かいます。",
+                  "reply": {
+                    "en": "Great choice! It's 500 yen.",
+                    "ja": "いい えらびかた ですね！ 500えん です。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here you are. Anything else?",
+                "ja": "はい、どうぞ。ほかに なにか ありますか？"
+              },
+              "answers": [
+                {
+                  "en": "Yes. Could you wrap it, please?",
+                  "ja": "はい。つつんで もらえますか？",
+                  "reply": {
+                    "en": "Sure! The wrapping is free.",
+                    "ja": "いいですよ！ ラッピングは むりょう です。"
+                  }
+                },
+                {
+                  "en": "Yes. Do you have cloud cookies?",
+                  "ja": "はい。くもクッキーは ありますか？",
+                  "reply": {
+                    "en": "Yes! They're 800 yen.",
+                    "ja": "はい！ 800えん です。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're the clerk. I want a gift for my mom!",
+                "ja": "こんどは こうたい しよう！ きみが おみせの ひと。ぼくは おかあさんへの プレゼントが ほしい！"
+              },
+              "answers": [
+                {
+                  "en": "How about this star keychain?",
+                  "ja": "この ほしの キーホルダーは どう ですか？",
+                  "reply": {
+                    "en": "Nice! She loves stars!",
+                    "ja": "いいね！ おかあさんは ほしが すき なんだ！"
+                  }
+                },
+                {
+                  "en": "How about these cloud cookies?",
+                  "ja": "この くもクッキーは どう ですか？",
+                  "reply": {
+                    "en": "Good idea! She loves sweets!",
+                    "ja": "いい かんがえ！ おかあさんは あまい ものが すき なんだ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I'll take it! Could you wrap it, please?",
+                "ja": "それに します！ つつんで もらえますか？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Here you are.",
+                  "ja": "いいですよ！ はい、どうぞ。",
+                  "reply": {
+                    "en": "Thank you! It looks so nice!",
+                    "ja": "ありがとう！ すごく すてき！"
+                  }
+                },
+                {
+                  "en": "Of course! It's free.",
+                  "ja": "もちろん！ むりょう ですよ。",
+                  "reply": {
+                    "en": "Thank you! My mom will be so happy!",
+                    "ja": "ありがとう！ おかあさん、きっと よろこぶよ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "These souvenirs will make everyone happy!",
+            "ja": "この おみやげで みんな にっこり するね！"
+          }
         }
       },
       "recap": {
@@ -13981,12 +17712,149 @@
         ],
         "aiTask": {
           "goalJa": "リコが がいこくの りょこうしゃの やくを するよ。がいこくの りょこうしゃと はなそう。Have you ever been abroad? と きいて、こたえに When did you go? / How was it? と もう 1つ きこう。Which country do you want to visit someday? にも こたえてね",
-          "starterEn": "Ciao! I'm a traveler from far away. Have you ever been abroad?",
+          "starterEn": "Let's pretend I'm Marco, a traveler from Italy. Hello! Is this your first trip on this railway?",
           "targetExpressions": [
             "Have you ever been abroad?",
             "I've been to Canada once. It was amazing.",
             "Which country do you want to visit someday?"
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Marco, a traveler from Italy. Hello! Is this your first trip on this railway?",
+                "ja": "わたしが イタリアから きた りょこうしゃの マルコって ことに しよう。こんにちは！ この てつどうは はじめて ですか？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, it is! Have you ever been abroad?",
+                  "ja": "はい、そう です！ がいこくに いった ことは ありますか？",
+                  "reply": {
+                    "en": "Yes, many times! I've been to Japan three times.",
+                    "ja": "ええ、なんども！ にほんには 3かい きた ことが あります。"
+                  }
+                },
+                {
+                  "en": "Yes! Where are you from?",
+                  "ja": "はい！ どこから きたんですか？",
+                  "reply": {
+                    "en": "I'm from Italy! This is my third trip to Japan.",
+                    "ja": "イタリアから です！ にほんは これで 3かいめ です。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now I'll ask you. Have you ever been abroad?",
+                "ja": "こんどは わたしが ききますね。あなたは がいこくに いった ことが ありますか？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I've been to Canada once. It was amazing.",
+                  "ja": "はい！ カナダに 1かい いった ことが あります。すばらしかった です。",
+                  "reply": {
+                    "en": "Canada! Wonderful!",
+                    "ja": "カナダ！ すてき！"
+                  }
+                },
+                {
+                  "en": "No, I haven't been abroad yet.",
+                  "ja": "いいえ、まだ がいこくには いった ことが ありません。",
+                  "reply": {
+                    "en": "That's OK! You have lots of time!",
+                    "ja": "だいじょうぶ！ じかんは たくさん ありますよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Ask me more about my trips!",
+                "ja": "わたしの たびの こと、もっと きいて ください！"
+              },
+              "answers": [
+                {
+                  "en": "When did you first come to Japan?",
+                  "ja": "はじめて にほんに きたのは いつ ですか？",
+                  "reply": {
+                    "en": "Ten years ago! I loved it!",
+                    "ja": "10ねん まえ です！ だいすきに なりました！"
+                  }
+                },
+                {
+                  "en": "How was Japan?",
+                  "ja": "にほんは どう でしたか？",
+                  "reply": {
+                    "en": "It was amazing! The food is so good!",
+                    "ja": "すばらしかった です！ たべものが とても おいしい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Which country do you want to visit someday?",
+                "ja": "いつか どの くにに いって みたい ですか？"
+              },
+              "answers": [
+                {
+                  "en": "I want to visit Italy someday!",
+                  "ja": "いつか イタリアに いって みたい です！",
+                  "reply": {
+                    "en": "Italy! My home! Please come!",
+                    "ja": "イタリア！ わたしの くに です！ ぜひ きて ください！"
+                  }
+                },
+                {
+                  "en": "I want to visit France someday.",
+                  "ja": "いつか フランスに いって みたい です。",
+                  "reply": {
+                    "en": "France! It's very beautiful!",
+                    "ja": "フランス！ とても きれいな くに ですよ！"
+                  }
+                },
+                {
+                  "en": "I want to visit 〇〇 someday.",
+                  "ja": "いつか 〇〇 に いって みたい です。",
+                  "reply": {
+                    "en": "That sounds wonderful!",
+                    "ja": "すてき ですね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Your turn! Ask me the same question!",
+                "ja": "あなたの ばん です！ おなじ しつもんを して ください！"
+              },
+              "answers": [
+                {
+                  "en": "Which country do you want to visit someday?",
+                  "ja": "いつか どの くにに いって みたい ですか？",
+                  "reply": {
+                    "en": "I want to visit Canada! I've never been there.",
+                    "ja": "カナダに いって みたい です！ いった ことが ないので。"
+                  }
+                },
+                {
+                  "en": "How about you? Which country do you want to go to?",
+                  "ja": "あなたは？ どの くにに いきたい ですか？",
+                  "reply": {
+                    "en": "Canada! I want to see the mountains there.",
+                    "ja": "カナダ！ そこの やまを みたい です。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thank you! It was so nice talking with you!",
+            "ja": "ありがとう！ おはなし できて とても たのしかった です！"
+          }
         }
       },
       "recap": {
@@ -14501,12 +18369,173 @@
         ],
         "aiTask": {
           "goalJa": "キコと ワールド24 の たびを ふりかえろう。キコが Have you ever ～? / How long does it take? と きくから、たびの おもいでを つかって こたえよう",
-          "starterEn": "Welcome back from your trip! What was the most exciting part? Have you ever been on such a long train ride?",
+          "starterEn": "This is the last stop! What can you say about our trip?",
           "targetExpressions": [
             "We traveled a long way on the Cloudtop Railway.",
             "Have you ever ridden a cloud train? ― Yes, I have!",
             "How long does it take to go home? ― It takes one day."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "This is the last stop! What can you say about our trip?",
+                "ja": "ここが さいごの えき！ わたしたちの たびの こと、なんて いえる？"
+              },
+              "answers": [
+                {
+                  "en": "We traveled a long way on the Cloudtop Railway.",
+                  "ja": "くもの うえの てつどうで とおくまで たびを したね。",
+                  "reply": {
+                    "en": "Yes! So many stations!",
+                    "ja": "うん！ えきが たくさん あったね！"
+                  }
+                },
+                {
+                  "en": "It was a long trip! I loved it!",
+                  "ja": "ながい たび だった！ だいすき だった！",
+                  "reply": {
+                    "en": "Me too! So many stations!",
+                    "ja": "わたしも！ えきが たくさん あったね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What do you remember the most?",
+                "ja": "いちばん おぼえて いる ことは なに？"
+              },
+              "answers": [
+                {
+                  "en": "The ticket office! A ticket to Star Station, please!",
+                  "ja": "きっぷうりば！ スター・ステーションまで 1まい ください！",
+                  "reply": {
+                    "en": "Ha ha! That was our first stop!",
+                    "ja": "あはは！ あれが さいしょの えき だったね！"
+                  }
+                },
+                {
+                  "en": "Your lost bag! You were so worried!",
+                  "ja": "きみの かばんが なくなった こと！ すごく しんぱい してたね！",
+                  "reply": {
+                    "en": "Oh, I've never been so worried!",
+                    "ja": "ああ、あんなに しんぱい したのは はじめて！"
+                  }
+                },
+                {
+                  "en": "The overnight train! It was so fun!",
+                  "ja": "しんだい れっしゃ！ すごく たのしかった！",
+                  "reply": {
+                    "en": "I slept so well on it!",
+                    "ja": "わたし、ぐっすり ねむれたよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Back home, friends will ask you. Have you ever ridden a cloud train?",
+                "ja": "おうちに かえったら、ともだちに きかれるよ。くもの れっしゃに のった ことが ある？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, I have! It runs above the clouds!",
+                  "ja": "うん、あるよ！ くもの うえを はしるんだよ！",
+                  "reply": {
+                    "en": "They'll be so surprised!",
+                    "ja": "みんな すごく びっくり するね！"
+                  }
+                },
+                {
+                  "en": "Yes, I have! I slept on it, too!",
+                  "ja": "うん、あるよ！ その なかで ねたんだよ！",
+                  "reply": {
+                    "en": "They won't believe it!",
+                    "ja": "みんな しんじて くれないかも！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me! Ask about the train!",
+                "ja": "こんどは きみが きいて！ れっしゃの ことを きいて！"
+              },
+              "answers": [
+                {
+                  "en": "Have you ever ridden a cloud train?",
+                  "ja": "くもの れっしゃに のった ことが ある？",
+                  "reply": {
+                    "en": "Yes, I have! It was the best!",
+                    "ja": "うん、あるよ！ さいこう だった！"
+                  }
+                },
+                {
+                  "en": "Did you like the cloud train?",
+                  "ja": "くもの れっしゃは すき だった？",
+                  "reply": {
+                    "en": "Yes! I loved the observation car!",
+                    "ja": "うん！ てんぼうしゃが だいすき だった！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I miss home a little. Ask me about the trip home!",
+                "ja": "ちょっと おうちが こいしいな。かえりの たびの こと、きいて！"
+              },
+              "answers": [
+                {
+                  "en": "How long does it take to go home?",
+                  "ja": "おうちに かえるのに どのくらい かかるの？",
+                  "reply": {
+                    "en": "Good question! I'm not sure.",
+                    "ja": "いい しつもん！ わからないな。"
+                  }
+                },
+                {
+                  "en": "When do we go home?",
+                  "ja": "いつ おうちに かえるの？",
+                  "reply": {
+                    "en": "I don't know yet! Let's look at the map.",
+                    "ja": "まだ わからない！ ちずを みて みよう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's the map. Can you guess how long it takes to go home?",
+                "ja": "ちずが あるよ。おうちに かえるのに どのくらい かかるか あてられる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! It takes one day.",
+                  "ja": "うん！ 1にち かかるよ。",
+                  "reply": {
+                    "en": "Yes! Just one day!",
+                    "ja": "そう！ たった 1にち！"
+                  }
+                },
+                {
+                  "en": "Sure! It takes about two days.",
+                  "ja": "いいよ！ だいたい ふつか かかるよ。",
+                  "reply": {
+                    "en": "Close! It's just one day!",
+                    "ja": "おしい！ たった 1にち だよ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "We traveled so far together! What a trip!",
+            "ja": "いっしょに とおくまで たびを したね！ すごい たび だった！"
+          }
         }
       },
       "recap": {
@@ -15030,12 +19059,189 @@
         ],
         "aiTask": {
           "goalJa": "ビリモに たびの はっぴょうを しよう。I've had the best trip ever! から はじめて、My favorite part was ～. / I've ～. / Next time, I want to ～. の じゅんで はなそう。ビリモの しつもんにも こたえてね",
-          "starterEn": "Welcome to the travel show! I'm in the audience. Tell me about your trip. What was your favorite part?",
+          "starterEn": "Welcome to our travel show! Tell us about your trip!",
           "targetExpressions": [
             "I've had the best trip ever!",
             "My favorite part was the observation car.",
             "Next time, I want to ride the Rainbow Train."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Welcome to our travel show! Tell us about your trip!",
+                "ja": "たびの はっぴょうかいへ ようこそ！ きみの たびの こと、おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "I've had the best trip ever!",
+                  "ja": "いままでで いちばん いい たび だった！",
+                  "reply": {
+                    "en": "The best trip ever! Me too!",
+                    "ja": "いままでで いちばん いい たび！ ぼくも！"
+                  }
+                },
+                {
+                  "en": "It was so much fun! I loved every day!",
+                  "ja": "すごく たのしかった！ まいにち だいすき だった！",
+                  "reply": {
+                    "en": "Every day was fun for me, too!",
+                    "ja": "ぼくも まいにち たのしかった！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What was your favorite part?",
+                "ja": "いちばん すきな ところは どこ だった？"
+              },
+              "answers": [
+                {
+                  "en": "My favorite part was the observation car.",
+                  "ja": "いちばん すきな ところは てんぼうしゃ だった。",
+                  "reply": {
+                    "en": "The view was amazing!",
+                    "ja": "ながめが すごかった よね！"
+                  }
+                },
+                {
+                  "en": "My favorite part was the dining car.",
+                  "ja": "いちばん すきな ところは しょくどうしゃ だった。",
+                  "reply": {
+                    "en": "The curry was so good!",
+                    "ja": "カレーが すごく おいしかった よね！"
+                  }
+                },
+                {
+                  "en": "My favorite part was 〇〇.",
+                  "ja": "いちばん すきな ところは 〇〇 だった。",
+                  "reply": {
+                    "en": "Oh, that sounds great!",
+                    "ja": "わあ、すてき！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What have you done for the first time on this trip?",
+                "ja": "この たびで はじめて した ことは なに？"
+              },
+              "answers": [
+                {
+                  "en": "I've slept on a train!",
+                  "ja": "れっしゃで ねたよ！",
+                  "reply": {
+                    "en": "Me too! It was my first time!",
+                    "ja": "ぼくも！ はじめて だった！"
+                  }
+                },
+                {
+                  "en": "I've eaten cloud buns!",
+                  "ja": "くもパンを たべたよ！",
+                  "reply": {
+                    "en": "They're so soft!",
+                    "ja": "すごく ふわふわ だよね！"
+                  }
+                },
+                {
+                  "en": "I've seen the Rainbow Train!",
+                  "ja": "にじいろの れっしゃを みたよ！",
+                  "reply": {
+                    "en": "It was beautiful!",
+                    "ja": "きれい だった よね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Which station did you like the best?",
+                "ja": "どの えきが いちばん よかった？"
+              },
+              "answers": [
+                {
+                  "en": "I liked Star Station the best. The glass roof is beautiful!",
+                  "ja": "スター・ステーションが いちばん。ガラスの やねが きれい！",
+                  "reply": {
+                    "en": "It shines like the stars!",
+                    "ja": "ほしみたいに ひかってる よね！"
+                  }
+                },
+                {
+                  "en": "I liked Cloud Junction. It's so big!",
+                  "ja": "クラウド・ジャンクションが よかった。すごく おおきい！",
+                  "reply": {
+                    "en": "It's so big and busy!",
+                    "ja": "おおきくて にぎやか だよね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What do you want to do next time?",
+                "ja": "つぎは なにを したい？"
+              },
+              "answers": [
+                {
+                  "en": "Next time, I want to ride the Rainbow Train.",
+                  "ja": "つぎは にじいろの れっしゃに のりたい。",
+                  "reply": {
+                    "en": "Me too! Seven colors!",
+                    "ja": "ぼくも！ 7しょくの れっしゃ！"
+                  }
+                },
+                {
+                  "en": "Next time, I want to sleep on the top bunk!",
+                  "ja": "つぎは うえの だんで ねたい！",
+                  "reply": {
+                    "en": "Ha ha! Me too!",
+                    "ja": "あはは！ ぼくも！"
+                  }
+                },
+                {
+                  "en": "Next time, I want to 〇〇.",
+                  "ja": "つぎは 〇〇 したい。",
+                  "reply": {
+                    "en": "That sounds fun!",
+                    "ja": "たのしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh, look! The old map is glowing! What does it say?",
+                "ja": "あっ、みて！ ふるい ちずが ひかってる！ なんて かいて ある？"
+              },
+              "answers": [
+                {
+                  "en": "The path starts behind Star Station!",
+                  "ja": "みちは スター・ステーションの うしろから はじまってる！",
+                  "reply": {
+                    "en": "Behind Star Station? Let's go and see!",
+                    "ja": "スター・ステーションの うしろ？ みに いこう！"
+                  }
+                },
+                {
+                  "en": "It goes to the Cave of Riddles!",
+                  "ja": "なぞなぞの どうくつに つづいてる！",
+                  "reply": {
+                    "en": "The Cave of Riddles? Let's go!",
+                    "ja": "なぞなぞの どうくつ？ いこう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Our next adventure is waiting!",
+            "ja": "つぎの ぼうけんが まって いるよ！"
+          }
         }
       },
       "recap": {

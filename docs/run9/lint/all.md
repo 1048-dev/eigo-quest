@@ -2,24 +2,24 @@
 
 - 日付: 2026-12-04
 - はんい: レッスン 1〜1200 ＋ としょかん ＋ 力だめし ＋ アプリの 文字（src・worksheets。フレーズブックだけ）（`npm run english:lint --`）
-- しらべた 文字列: 191734（1675 ユニット）
-- 結果: **error 0 / warn 497 / info 632**
+- しらべた 文字列: 197045（1675 ユニット）
+- 結果: **error 0 / warn 506 / info 713**
 
 ルールの いみは docs/english-style-guide.md §11。
 
 | rule | error | warn | info |
 |---|---:|---:|---:|
 | capitalization | 0 | 3 | 0 |
-| contraction | 0 | 0 | 80 |
+| contraction | 0 | 0 | 75 |
 | grammar-habit | 0 | 4 | 0 |
-| inconsistent-form | 0 | 34 | 0 |
-| lets-overuse | 0 | 0 | 365 |
+| inconsistent-form | 0 | 46 | 0 |
+| lets-overuse | 0 | 0 | 450 |
 | near-duplicate | 0 | 0 | 33 |
-| please-command | 0 | 0 | 19 |
-| punctuation | 0 | 325 | 0 |
+| please-command | 0 | 0 | 18 |
+| punctuation | 0 | 321 | 0 |
 | sentence-length | 0 | 41 | 0 |
-| stiff-phrase | 0 | 14 | 114 |
-| uk-word | 0 | 74 | 21 |
+| stiff-phrase | 0 | 15 | 115 |
+| uk-word | 0 | 74 | 22 |
 | wasei-eigo | 0 | 2 | 0 |
 
 ## ユニットごと
@@ -430,6 +430,7 @@
 
 ### L0661 — The Green Laboratory
 - **info** contraction `conversation.lines[4].en` — "do not" → "don't"?
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
 ### L0663 — Look Through the Microscope
 - **info** stiff-phrase `teacher.segments[2].say` — "Very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
@@ -442,6 +443,7 @@
   > Observe. Look very, very carefully. Hmm! Observe!
 - **info** stiff-phrase `teacher.segments[2].subtitleEn` — "very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
   > Observe. Look very, very carefully. Hmm! Observe!
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L0669 — Why Did It Happen?
 - **info** stiff-phrase `teacherScript` — "very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
@@ -453,7 +455,7 @@
 
 ### L0677 — Paper Is Made from Trees
 - **info** contraction `conversation.lines[3].en` — "What is" → "what's"?
-- **info** contraction `conversation.aiTask.starterEn` — "What is" → "what's"?
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
 
 ### L0680 — What Is It Made Of?
 - **info** contraction `conversation.lines[1].en` — "What is" → "what's"?
@@ -463,6 +465,7 @@
   > Mountain. Very, very tall land. Up, up, up to the top! Mountain!
 - **info** stiff-phrase `teacher.segments[3].subtitleEn` — "Very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
   > Mountain. Very, very tall land. Up, up, up to the top! Mountain!
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
 
 ### L0708 — Is This Seat Taken?
 - **info** please-command `conversation.lines[2].en` — "Please sit down." → Can you ~? / Let's ~. / plain imperative  
@@ -471,26 +474,27 @@
 ### L0714 — It's Impossible!
 - **warn** sentence-length `conversation.lines[0].en` — 16 words > 15 (stage 3): "I want to go to the museum, the tower, the garden, the palace and the market!"  
   > I want to go to the museum, the tower, the garden, the palace and the market!
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
 ### L0717 — Souvenir Shopping
 - **info** uk-word `teacherScript` — "sweets" → candy (sweets is OK for 'sweet things')  
   > Hello, everyone! Before we leave Star Station, let's buy souvenirs. A souvenir is something you buy on a trip to remember it. Many people b…
 - **info** uk-word `conversation.lines[3].en` — "sweets" → candy (sweets is OK for 'sweet things')  
   > I'll buy cloud cookies for my grandparents. They love sweets.
+- **info** uk-word `conversation.rolePlay.turns[3].answers[1].reply.en` — "sweets" → candy (sweets is OK for 'sweet things')  
+  > Good idea! She loves sweets!
 - **info** uk-word `teacher.segments[7].slide.items[0]` — "sweets" → candy (sweets is OK for 'sweet things')  
   > I'll buy cloud cookies for my grandparents. They love sweets.
 
 ### L0727 — It Must Be a Key
 - **info** contraction `conversation.lines[1].en` — "What is" → "what's"?
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L0728 — It Can't Be a Ghost
 - **info** stiff-phrase `teacher.segments[9].say` — "very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
   > Sound time! More I, V, E words. Protect, protective. Mass, massive. Just add I, V, E. Massive means very, very big!
 - **info** stiff-phrase `teacher.segments[9].subtitleEn` — "very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
   > Sound time! More I, V, E words. Protect, protective. Mass, massive. Just add I, V, E. Massive means very, very big!
-
-### L0736 — It Has Four Legs
-- **info** contraction `conversation.aiTask.starterEn` — "What is" → "what's"?
 
 ### L0738 — Huge, Tiny, Giant
 - **info** stiff-phrase `teacherScript` — "very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
@@ -499,10 +503,7 @@
   > Quiz time! An ant is very, very small. An ant is A, huge. Or B, tiny. Think!
 - **info** stiff-phrase `teacher.segments[18].subtitleEn` — "very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
   > Quiz time! An ant is very, very small. An ant is A, huge. Or B, tiny. Think!
-
-### L0740 — Riddle Contest
-- **info** please-command `conversation.aiTask.starterEn` — "Please read your riddle first." → Can you ~? / Let's ~. / plain imperative  
-  > Welcome to the riddle contest! Please read your riddle first. I'll try to guess!
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L0744 — The Answer Is…
 - **warn** punctuation `title` — "…" → "..."  
@@ -553,6 +554,7 @@
   > Really?!
 - **warn** punctuation `teacher.segments[20].slide.items[2]` — use one ! or ?  
   > Really?!
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
 ### L0752 — I Enjoy Acting
 - **warn** punctuation `phonics.words[1]` — "…" → "..."  
@@ -563,6 +565,7 @@
   > Yes… I think so.
 - **warn** punctuation `teacher.segments[10].slide.items[3]` — "…" → "..."  
   > Thank you… goodbye.
+- **info** lets-overuse `(lesson)` — 7 "Let's" in one lesson (aim ≤ 3)
 
 ### L0753 — I Want to Be the Dragon
 - **warn** punctuation `phonics.words[1]` — "…" → "..."  
@@ -577,6 +580,9 @@
   > Oh no… I forgot my lines.
 - **warn** punctuation `teacher.segments[19].slide.items[0]` — "…" → "..."  
   > Oh no… I forgot my lines.
+- **info** stiff-phrase `conversation.rolePlay.turns[4].answers[2].reply.en` — "Do your best" → You can do it! (Do your best is OK)  
+  > OK! Do your best!
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
 
 ### L0754 — Audition Day
 - **warn** punctuation `phonics.words[2]` — "…" → "..."  
@@ -623,18 +629,21 @@
   > Oh, really…
 - **warn** punctuation `teacher.segments[10].slide.items[4]` — "…" → "..."  
   > Oh no… I forgot my lines.
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
 ### L0756 — I'm Nervous
 - **warn** punctuation `conversation.lines[3].en` — "…" → "..."  
   > OK. Who is that? Is it the dragon? … I did it!
 - **info** stiff-phrase `teacherScript` — "do your best" → You can do it! (Do your best is OK)  
   > Hello, everyone! Last time, we said, Riko plays the princess. Birimo plays the dragon. Today is our first practice. Riko holds the script. …
+- **info** lets-overuse `(lesson)` — 7 "Let's" in one lesson (aim ≤ 3)
 
 ### L0758 — Bored or Boring?
 - **info** stiff-phrase `teacher.segments[18].say` — "very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
   > Quiz! The king's speech is very, very long. A, The speech is boring. B, The speech is bored. Think!
 - **info** stiff-phrase `teacher.segments[18].subtitleEn` — "very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
   > Quiz! The king's speech is very, very long. A, The speech is boring. B, The speech is bored. Think!
+- **info** lets-overuse `(lesson)` — 8 "Let's" in one lesson (aim ≤ 3)
 
 ### L0759 — How Do You Feel Now?
 - **warn** punctuation `conversation.lines[5].en` — use one ! or ?  
@@ -649,6 +658,7 @@
 ### L0761 — I Decided to Write a Play
 - **warn** punctuation `teacher.segments[5].subtitleEn` — "…" → "..."  
   > Narrator. The narrator tells the story. Once upon a time… Narrator!
+- **info** lets-overuse `(lesson)` — 9 "Let's" in one lesson (aim ≤ 3)
 
 ### L0762 — Suddenly…
 - **warn** punctuation `title` — "…" → "..."  
@@ -659,6 +669,7 @@
   > Suddenly…
 - **warn** punctuation `teacher.segments[2].subtitleEn` — "…" → "..."  
   > Suddenly. Very fast, with no warning. I'm walking, walking… boom! Suddenly!
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L0763 — Luckily…
 - **warn** punctuation `title` — "…" → "..."  
@@ -709,8 +720,6 @@
   > "Oh… thank you," said the dragon.
 - **warn** punctuation `conversation.lines[4].en` — "…" → "..."  
   > Oh… you were lonely? Then come with us!
-- **warn** punctuation `conversation.aiTask.starterEn` — "…" → "..."  
-  > Roar… I'm the dragon in your play. I'm in my tall tower. Why are you here?
 - **warn** punctuation `teacher.segments[7].subtitleEn` — "…" → "..."  
   > Kiko says, Click! The gate is open. Then Birimo, the dragon, says softly, Please stay. I took the music box because I was lonely. Riko says…
 - **warn** punctuation `teacher.segments[7].slide.items[1]` — "…" → "..."  
@@ -719,6 +728,7 @@
   > Three dots, a long pause. Oh… thank you, said the dragon. Said comes first? The comma goes before the quotation marks. The dragon said, Ple…
 - **warn** punctuation `teacher.segments[10].slide.items[4]` — "…" → "..."  
   > "Oh… thank you," said the dragon.
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
 ### L0765 — Our Story Outline
 - **warn** punctuation `phonics.words[2]` — "…" → "..."  
@@ -741,12 +751,11 @@
   > Let's move! Say, I'm free! Jump up high. Now, say it again in a sad voice. I'm free… Oh.
 - **warn** punctuation `teacher.segments[12].subtitleEn` — use one ! or ?  
   > Say it in a surprised voice. I'm free?! Now, put your hand on your heart.
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
 
 ### L0767 — Speak Louder, Please
 - **warn** punctuation `tpr[3].en` — "…" → "..."  
   > Now say it slowly. Hel… lo…
-- **warn** punctuation `conversation.aiTask.starterEn` — "…" → "..."  
-  > Let's pretend I'm Lulu the rabbit. I'm on the stage, and you're at the back. Hello… can you hear me?
 - **warn** punctuation `teacher.segments[4].subtitleEn` — "…" → "..."  
   > Slowly. Not fast. Like a turtle. Walk… slowly. Slowly!
 - **warn** punctuation `teacher.segments[12].subtitleEn` — "…" → "..."  
@@ -767,6 +776,7 @@
   > Riko says, Which word is important? YOUR is important. Kiko asks, So whose cake did you eat? Birimo says, I ate MY cake! But… I ate the LAS…
 - **warn** punctuation `teacher.segments[7].slide.items[2]` — "…" → "..."  
   > I ate MY cake! The strawberry one. But… I ate the LAST cookie, too.
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L0769 — Stage Directions
 - **warn** punctuation `conversation.lines[2].en` — "…" → "..."  
@@ -777,6 +787,7 @@
   > OK. I'm walking to the center… and I'm looking up. The dragon must be up there!
 - **warn** punctuation `teacher.segments[12].subtitleEn` — "…" → "..."  
   > Kneel down slowly. Slowly… Now stand up, and exit to the right.
+- **info** lets-overuse `(lesson)` — 8 "Let's" in one lesson (aim ≤ 3)
 
 ### L0770 — Scene Practice
 - **warn** punctuation `phonics.words[3]` — "…" → "..."  
@@ -793,6 +804,7 @@
   > Now, the marks. Who's there? asked the dragon. The question mark goes inside. Oh… thank you, said the dragon. A long pause. Your turn!
 - **warn** punctuation `teacher.segments[10].slide.items[5]` — "…" → "..."  
   > "Oh… thank you," said the dragon.
+- **info** lets-overuse `(lesson)` — 8 "Let's" in one lesson (aim ≤ 3)
 
 ### L0774 — Showtime!
 - **warn** punctuation `conversation.lines[4].en` — "…" → "..."  
@@ -819,6 +831,7 @@
   > Sound review! Voice up for surprise. Really?! Can you OPEN the door? Make OPEN strong! And R. Riko rolls a round red rug.
 - **warn** punctuation `teacher.segments[8].slide.items[1]` — use one ! or ?  
   > Really?!
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
 ### L0777 — My Short Script
 - **warn** punctuation `teacher.segments[3].subtitleEn` — "…" → "..."  
@@ -859,10 +872,6 @@
   > time… It's your turn, Birimo!
 - **warn** punctuation `conversation.lines[4].en` — "…" → "..."  
   > OK. Dragon! A dragon ate a… banana!
-- **warn** punctuation `conversation.aiTask.starterEn` — "…" → "..."  
-  > Hello! Let's pretend I'm Echo. I love stories. We can make one together, one word at a time. Once…
-- **warn** punctuation `conversation.aiTask.starterEn` — missing end mark (. ! ?)  
-  > Hello! Let's pretend I'm Echo. I love stories. We can make one together, one word at a time. Once…
 - **warn** punctuation `conversation.aiTask.targetExpressions[1]` — "…" → "..."  
   > Once… upon… a… time…
 - **warn** punctuation `teacher.segments[6].subtitleEn` — "…" → "..."  
@@ -891,7 +900,7 @@
   > Your turn! Once upon a time, a dragon ate a… What? Say one silly word!
 - **warn** punctuation `teacher.segments[19].slide.items[1]` — "…" → "..."  
   > Once… upon… a… time…
-- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+- **info** lets-overuse `(lesson)` — 9 "Let's" in one lesson (aim ≤ 3)
 
 ### L0779 — Theater of Echoes Review
 - **warn** punctuation `teacher.segments[3].subtitleEn` — "…" → "..."  
@@ -912,26 +921,32 @@
   > Five rice balls and three cakes! And some soup…
 - **warn** punctuation `conversation.lines[3].en` — missing end mark (. ! ?)  
   > Five rice balls and three cakes! And some soup…
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
 ### L0784 — At the Clinic
 - **warn** punctuation `conversation.lines[3].en` — "…" → "..."  
   > Ahhh…
 - **warn** punctuation `conversation.lines[3].en` — missing end mark (. ! ?)  
   > Ahhh…
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L0792 — Since I Was Five
 - **warn** punctuation `conversation.lines[4].en` — "…" → "..."  
   > And I've cooked since… since I was hungry! So, forever!
 - **warn** punctuation `teacher.segments[7].slide.items[2]` — "…" → "..."  
   > And I've cooked since… since I was hungry! So, forever!
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
 ### L0795 — My Long-Time Hobby
 - **warn** stiff-phrase `conversation.aiTask.starterEn` — "What's your hobby" → What do you like to do for fun?  
-  > Hi! Let's pretend I'm Toto. I've practiced morning exercises for two years. What's your hobby? How long have you practiced?
+  > Let's pretend I'm Toto. Welcome to Hobby Night! What's your hobby?
+- **warn** stiff-phrase `conversation.rolePlay.turns[0].partner.en` — "What's your hobby" → What do you like to do for fun?  
+  > Let's pretend I'm Toto. Welcome to Hobby Night! What's your hobby?
 
 ### L0796 — You Should Drink Water
 - **warn** punctuation `conversation.lines[5].en` — "…" → "..."  
   > Good idea. Water, a hat, some shade… and one cookie!
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
 ### L0798 — Why Don't You Take a Break?
 - **warn** punctuation `conversation.lines[3].en` — "…" → "..."  
@@ -940,6 +955,7 @@
   > But I'm not finished yet…
 - **warn** punctuation `teacher.segments[7].slide.items[0]` — "…" → "..."  
   > But I'm not finished yet…
+- **info** lets-overuse `(lesson)` — 7 "Let's" in one lesson (aim ≤ 3)
 
 ### L0802 — Deep Breaths
 - **warn** punctuation `conversation.lines[4].en` — "…" → "..."  
@@ -948,12 +964,14 @@
   > Me too! But my nose smells cake. Breathe in… cake!
 - **warn** punctuation `teacher.segments[7].slide.items[2]` — "…" → "..."  
   > Ahh… I feel calm now. Thank you.
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L0805 — My Calm-Down Plan
 - **warn** punctuation `conversation.lines[4].en` — "…" → "..."  
   > When I'm hungry, I… eat! Is that a calm-down plan?
 - **warn** punctuation `teacher.segments[7].slide.items[1]` — "…" → "..."  
   > When I'm hungry, I… eat! Is that a calm-down plan?
+- **info** lets-overuse `(lesson)` — 7 "Let's" in one lesson (aim ≤ 3)
 
 ### L0808 — A Letter of Advice
 - **warn** punctuation `school.expressions[2].en` — missing end mark (. ! ?)  
@@ -962,11 +980,10 @@
 ### L0816 — It's a Kind of Rice Ball
 - **warn** punctuation `conversation.lines[5].en` — "…" → "..."  
   > Mmm! One more… and one more… and one more!
-- **info** contraction `conversation.aiTask.starterEn` — "What is" → "what's"?
 
 ### L0817 — It's Used for Wrapping
 - **info** contraction `conversation.lines[0].en` — "What is" → "what's"?
-- **info** contraction `conversation.aiTask.starterEn` — "What is" → "what's"?
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L0821 — I Think… Because…
 - **warn** punctuation `title` — "…" → "..."  
@@ -979,6 +996,7 @@
   > Delicious. Very, very tasty! Mmm, yum! Delicious!
 - **info** stiff-phrase `teacher.segments[5].subtitleEn` — "Very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
   > Delicious. Very, very tasty! Mmm, yum! Delicious!
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L0824 — Two Reasons
 - **warn** punctuation `conversation.lines[5].en` — "…" → "..."  
@@ -987,6 +1005,7 @@
   > Birimo asks, Do you have another reason? Riko says, Yes. We can talk with friends on the way. Birimo says, OK, I agree! Tomorrow, I'll walk…
 - **warn** punctuation `teacher.segments[7].slide.items[2]` — "…" → "..."  
   > OK, I agree! Tomorrow, I'll walk… to the snack shop.
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L0825 — Opinion Corner
 - **warn** punctuation `conversation.lines[4].en` — "…" → "..."  
@@ -998,17 +1017,18 @@
 
 ### L0827 — A Gift from Japan
 - **info** contraction `conversation.lines[1].en` — "What is" → "what's"?
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
 
 ### L0830 — Stage 3 Review: Explain and Advise
 - **warn** punctuation `conversation.lines[5].en` — "…" → "..."  
   > OK! I'll practice for ten minutes every day… after snacks.
-- **info** contraction `conversation.aiTask.starterEn` — "What is" → "what's"?
 
 ### L0832 — Things I Can Do Now
 - **warn** punctuation `conversation.lines[3].en` — "…" → "..."  
   > I can tell stories in English. Once upon a time…
 - **warn** punctuation `conversation.lines[3].en` — missing end mark (. ! ?)  
   > I can tell stories in English. Once upon a time…
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
 ### L0833 — A Speech About Friendship
 - **warn** punctuation `conversation.lines[4].en` — "…" → "..."  
@@ -1017,6 +1037,7 @@
 ### L0834 — Rehearsal on the Bridge
 - **warn** punctuation `conversation.lines[0].en` — "…" → "..."  
   > Hello, everyone. My speech is about… um… friendship.
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
 ### L0836 — Letters Across the Bridge
 - **warn** punctuation `school.expressions[2].en` — missing end mark (. ! ?)  
@@ -2517,6 +2538,159 @@
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L0664 — Measure It!
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L0666 — I Predict It Will Float
+- **info** lets-overuse `(lesson)` — 8 "Let's" in one lesson (aim ≤ 3)
+
+### L0668 — The Result Was Surprising
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0673 — What Happens If...?
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0678 — Rice Is Grown in Japan
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0681 — Seeds Need Water
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L0684 — Plants Need Sunlight
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0688 — My Lab Report
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0691 — All Aboard the Cloud Train
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0695 — At the Station
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0700 — Experience Bingo
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0701 — I'm Lost
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0702 — I Missed the Train!
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0703 — I Left My Bag on the Train
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L0705 — Help at the Station
+- **info** lets-overuse `(lesson)` — 9 "Let's" in one lesson (aim ≤ 3)
+
+### L0709 — Lunch on the Train
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0716 — My Travel Blog
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0721 — Into the Cave
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0722 — There's a Door at the Back
+- **info** lets-overuse `(lesson)` — 7 "Let's" in one lesson (aim ≤ 3)
+
+### L0725 — Cave Map
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0726 — It Might Be a Bat
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0731 — Look at These Footprints
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0732 — The Missing Crown
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0733 — Where Were You?
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0734 — Do You Know Who Did It?
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0735 — Clue Board
+- **info** lets-overuse `(lesson)` — 9 "Let's" in one lesson (aim ≤ 3)
+
+### L0736 — It Has Four Legs
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0739 — Write Your Own Riddle
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L0743 — It Can't Be Haru
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L0750 — World 25 Grand Review
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0771 — Costumes and Props
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0773 — Break a Leg!
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0785 — I Hope You Feel Better
+- **info** lets-overuse `(lesson)` — 11 "Let's" in one lesson (aim ≤ 3)
+
+### L0789 — Screen Time
+- **info** lets-overuse `(lesson)` — 7 "Let's" in one lesson (aim ≤ 3)
+
+### L0790 — Habit Survey
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L0791 — I've Lived Here for Ten Years
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0801 — When I'm Worried
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0803 — It's OK to Feel Sad
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L0804 — Kind Words
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0806 — A Healthy Week Plan
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0809 — Village of Springs Review
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0810 — World 27 Grand Review
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0811 — A Rainbow Bridge
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0813 — How About in Your Country?
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0814 — That's Interesting!
+- **info** lets-overuse `(lesson)` — 9 "Let's" in one lesson (aim ≤ 3)
+
+### L0815 — Culture Comparison Chart
+- **info** lets-overuse `(lesson)` — 7 "Let's" in one lesson (aim ≤ 3)
+
+### L0820 — Japan Guide Video
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0826 — Video Call with a Pen Pal
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0828 — Stage 3 Review: Story and Mystery
+- **info** lets-overuse `(lesson)` — 8 "Let's" in one lesson (aim ≤ 3)
+
+### L0829 — Stage 3 Review: Experiences
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L0835 — Friendship Festival
+- **info** lets-overuse `(lesson)` — 9 "Let's" in one lesson (aim ≤ 3)
+
+### L0839 — Rainbow Bridge Review
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L0841 — The Lighthouse of Ideas
@@ -2892,37 +3066,49 @@
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ## 書きかたの ゆれ（はんい ぜんたい）
-- "riko" ×272 (L0003, L0012, L0014, …) vs "r-I-K-O" ×2 (L0182, L0185)
-- "thank you" ×55 (L0007, L0010, L0019, …) vs "thank-you" ×1 (L0569)
+- "riko" ×316 (L0003, L0012, L0014, …) vs "r-I-K-O" ×2 (L0182, L0185)
+- "yes. I'm ready" ×29 (L0003, L0035, L0118, …) vs "yes, I'm ready" ×2 (L0772, L0773)
+- "yes. Let's go" ×14 (L0003, L0054, L0057, …) vs "yes, let's go" ×1 (L0796)
+- "thank you" ×56 (L0007, L0010, L0019, …) vs "thank-you" ×1 (L0569)
 - "hmm. Yes, I do" ×1 (L0020) vs "hmm. yes, I do" ×1 (L0088)
 - "OK. Here I go" ×6 (L0035, L0074, L0180, …) vs "OK, here I go" ×1 (L1119)
 - "oh. There it is. Thanks" ×2 (L0060, L0424) vs "oh, there it is. Thanks" ×1 (L0371)
+- "here. Have some water" ×1 (L0067) vs "here, have some water" ×1 (L0796)
 - "wow, so many" ×2 (L0072, L0089) vs "wow. So many" ×1 (L0291)
 - "beep, beep" ×1 (L0104) vs "beep beep" ×1 (L0498)
 - "wow, great" ×11 (L0120, L0199, L0202, …) vs "wow. Great" ×2 (L0228, L0240)
+- "thank you. You, too" ×1 (L0124) vs "thank you. You too" ×1 (L0710)
 - "say thank you and bow" ×4 (L0145, L0160, L0380, …) vs "say, "Thank you!" and bow" ×1 (L0633)
-- "once upon a time" ×4 (L0174, L0175, L0654, …) vs "once. upon. a. time" ×1 (L0778)
+- "once upon a time" ×5 (L0174, L0175, L0654, …) vs "once. upon. a. time" ×1 (L0778)
 - "make an x with your arms" ×1 (L0178) vs "make an X with your arms" ×1 (L0386)
 - "blue like the sea" ×1 (L0184) vs "blue, like the sea" ×1 (L0290)
 - "january, February, March, April" ×1 (L0186) vs "january, February, March, April," ×1 (chant:c-10)
+- "that's all, thank you" ×1 (L0219) vs "that's all. Thank you" ×1 (L0825)
 - "bow and say thank you" ×10 (L0219, L0298, L0520, …) vs "bow and say, Thank you" ×3 (L1001, L1180, L1191)
 - "bow like this" ×1 (L0221) vs "bow. Like this" ×1 (L0297)
 - "wow. I want to see it" ×4 (L0221, L0222, L0303, …) vs "wow, I want to see it" ×1 (L0286)
 - "wow. Lucky you" ×1 (L0232) vs "wow, lucky you" ×1 (L0372)
 - "wow, early" ×3 (L0341, L0344, L0345) vs "wow. Early" ×1 (L0375)
-- "oh. Thank you" ×1 (L0371) vs "oh, thank you" ×1 (L0611) vs "oh. thank you" ×1 (L0770)
+- "oh. Thank you" ×2 (L0371, L0770) vs "oh, thank you" ×1 (L0611) vs "oh. thank you" ×1 (L0770)
 - "let's pretend I'm a kid from this town. Hi. I like collecting badges" ×1 (L0381) vs "let's pretend. I'm a kid from this town. Hi. I like collecting badges" ×1 (L0381)
+- "OK. I'll try" ×2 (L0433, L0802) vs "OK, I'll try" ×1 (L0834)
 - "yes. I think so, too" ×2 (L0498, L0528) vs "yes, I think so, too" ×2 (L0528, L0637)
 - "shout Bingo" ×1 (L0506) vs "shout, "Bingo" ×1 (L0700)
+- "yes. Of course" ×1 (L0507) vs "yes, of course" ×1 (L0776)
+- "yes. It really is" ×1 (L0510) vs "yes, it really is" ×1 (L0753)
 - "whisper thank you" ×1 (L0537) vs "whisper, "Thank you" ×1 (L0651)
+- "yes, that's right" ×5 (L0544, L0546, L0694, …) vs "yes. That's right" ×2 (L0724, L0736)
 - "rub your tummy and say yum" ×1 (L0582) vs "rub your tummy and say, Yum" ×1 (L1174)
 - "hello everyone welcome to our show" ×1 (L0598) vs "hello, everyone. Welcome to our show" ×1 (L0598)
+- "yes, loud and clear" ×5 (L0606, L0607, L0630, …) vs "yes. Loud and clear" ×1 (L0780)
 - "dear Ms. Emma, How are you" ×1 (L0621) vs "dear Ms. Emma, how are you" ×1 (L0621)
 - "this emoji means "I'm excited" ×1 (L0626) vs "this emoji means I'm excited" ×1 (L0626)
+- "wow. Everyone is clapping" ×3 (L0635, L0715, L0955) vs "wow, everyone is clapping" ×3 (L0670, L0685, L0690)
 - "shout, "Help" ×1 (L0651) vs "shout, Help" ×1 (L0762)
 - "stem" ×2 (L0682, L0938) vs "STEM" ×2 (L0889, L0898)
+- "sure. Go ahead" ×3 (L0708, L0833, L1119) vs "sure, go ahead" ×1 (L0853)
+- "let's try that scene again. From the top" ×1 (L0770) vs "let's try that scene again from the top" ×1 (L0770)
 - "take a deep breath. In and out" ×1 (L0773) vs "take a deep breath, in and out" ×1 (L1113)
-- "sure. Go ahead" ×2 (L0833, L1119) vs "sure, go ahead" ×1 (L0853)
 - "yes. Thank you" ×1 (L0998) vs "yes, thank you" ×1 (L1071)
 - "put your hand on your heart and say thank you" ×2 (L1112, L1169) vs "put your hand on your heart and say, Thank you" ×1 (L1010)
 - "six years ago. I didn't know any English. How was that" ×1 (L1194) vs "six years ago, I didn't know any English. How was that" ×1 (L1194)

@@ -139,12 +139,149 @@
         ],
         "aiTask": {
           "goalJa": "ハルと くらい どうくつに はいる ごっこを しよう。It's dark in here. Turn on your flashlight. と いって、なにが みえるか はなそう",
-          "starterEn": "Hello! We're standing at the door of a dark cave. What should we do first?",
+          "starterEn": "Wow, we're inside the cave now! What do you think?",
           "targetExpressions": [
             "It's dark in here. Turn on your flashlight.",
             "Where are we? ― We're in the Cave of Riddles.",
             "Stay close. Don't go alone."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Wow, we're inside the cave now! What do you think?",
+                "ja": "わあ、どうくつの なかに はいったよ！ どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "Wow! It's dark in here. Turn on your flashlight.",
+                  "ja": "わあ！ ここ、くらいね。かいちゅうでんとうを つけて。",
+                  "reply": {
+                    "en": "OK! Click! Now we can see.",
+                    "ja": "わかった！ カチッ！ これで みえるね。"
+                  }
+                },
+                {
+                  "en": "Where are we? It's so dark!",
+                  "ja": "ここ、どこ？ すごく くらい！",
+                  "reply": {
+                    "en": "Good question! Let me turn on my flashlight. Click!",
+                    "ja": "いい しつもん！ かいちゅうでんとうを つけるね。カチッ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look, there's an old sign on the wall. Can you read it?",
+                "ja": "みて、かべに ふるい かんばんが あるよ。よめる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! We're in the Cave of Riddles.",
+                  "ja": "うん！ ここは なぞときの どうくつ だよ。",
+                  "reply": {
+                    "en": "The Cave of Riddles! I love riddles!",
+                    "ja": "なぞときの どうくつ！ なぞなぞ だいすき！"
+                  }
+                },
+                {
+                  "en": "Sure! It says, Cave of Riddles.",
+                  "ja": "いいよ！「なぞときの どうくつ」って かいて ある。",
+                  "reply": {
+                    "en": "Riddles? This is exciting!",
+                    "ja": "なぞなぞ？ わくわく するね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I want to look in that tunnel over there. Let's split up!",
+                "ja": "あっちの トンネルを みて みたいな。わかれて さがそう！"
+              },
+              "answers": [
+                {
+                  "en": "No! Stay close. Don't go alone.",
+                  "ja": "だめ！ そばに いて。ひとりで いかないで。",
+                  "reply": {
+                    "en": "You're right. I'll stay with you.",
+                    "ja": "そうだね。きみと いっしょに いるよ。"
+                  }
+                },
+                {
+                  "en": "Wait! It's dark. Let's go together!",
+                  "ja": "まって！ くらいよ。いっしょに いこう！",
+                  "reply": {
+                    "en": "OK! I'll stay with you.",
+                    "ja": "わかった！ きみと いっしょに いるよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Shine your light on the walls. What can you see?",
+                "ja": "かべを てらして みて。なにが みえる？"
+              },
+              "answers": [
+                {
+                  "en": "I can see big rocks!",
+                  "ja": "おおきな いわが みえる！",
+                  "reply": {
+                    "en": "Big rocks! Be careful!",
+                    "ja": "おおきな いわ！ きを つけてね！"
+                  }
+                },
+                {
+                  "en": "I can see an old painting!",
+                  "ja": "ふるい えが みえる！",
+                  "reply": {
+                    "en": "A painting? It looks very old!",
+                    "ja": "えが あるの？ すごく ふるそう！"
+                  }
+                },
+                {
+                  "en": "I can see 〇〇!",
+                  "ja": "〇〇 が みえる！",
+                  "reply": {
+                    "en": "Wow! This cave is full of surprises!",
+                    "ja": "わあ！ この どうくつは びっくりが いっぱい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh no! My flashlight is getting weak. What should we do?",
+                "ja": "あっ、たいへん！ ぼくの かいちゅうでんとうが くらく なって きた。どう しよう？"
+              },
+              "answers": [
+                {
+                  "en": "Stay close. Don't go alone. I have a flashlight, too!",
+                  "ja": "そばに いて。ひとりで いかないで。わたしも かいちゅうでんとう もってるよ！",
+                  "reply": {
+                    "en": "Thanks! You're a great partner.",
+                    "ja": "ありがとう！ きみは さいこうの なかまだね。"
+                  }
+                },
+                {
+                  "en": "Let's walk slowly. Hold my hand!",
+                  "ja": "ゆっくり あるこう。てを つないで！",
+                  "reply": {
+                    "en": "OK! Step by step.",
+                    "ja": "うん！ いっぽずつ ね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's find the secrets of this cave!",
+            "ja": "この どうくつの ひみつを みつけよう！"
+          }
         }
       },
       "recap": {
@@ -640,12 +777,141 @@
         ],
         "aiTask": {
           "goalJa": "リコに ひろまの ようすを せつめいしよう。There's ～ at the back. / There are ～. を つかって、どこに なにが あるか いおう",
-          "starterEn": "I'm in a big room in a cave, but I can't see well. What's in the room?",
+          "starterEn": "Wow, this hall is so big! I'm drawing a picture of it. What's on the walls?",
           "targetExpressions": [
             "There's a small door at the back of the cave.",
             "What's in the middle? ― There's a big stone table.",
             "There are lots of lamps on the walls."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Wow, this hall is so big! I'm drawing a picture of it. What's on the walls?",
+                "ja": "わあ、この ひろま、すごく ひろい！ わたし、ここの えを かいてるの。かべには なにが ある？"
+              },
+              "answers": [
+                {
+                  "en": "There are lots of lamps on the walls.",
+                  "ja": "かべに ランプが たくさん あるよ。",
+                  "reply": {
+                    "en": "Lots of lamps! I'll draw them.",
+                    "ja": "ランプが たくさん！ かいて おくね。"
+                  }
+                },
+                {
+                  "en": "There are old paintings on the walls!",
+                  "ja": "かべに ふるい えが あるよ！",
+                  "reply": {
+                    "en": "Old paintings! I'll draw them.",
+                    "ja": "ふるい え！ かいて おくね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I can't see the middle of the hall from here. Ask me about it!",
+                "ja": "ここからだと ひろまの まんなかが みえないの。きいて みて！"
+              },
+              "answers": [
+                {
+                  "en": "What's in the middle?",
+                  "ja": "まんなかには なにが あるの？",
+                  "reply": {
+                    "en": "I don't know! Please go and look.",
+                    "ja": "わからない！ みに いって みて。"
+                  }
+                },
+                {
+                  "en": "Is there something in the middle?",
+                  "ja": "まんなかに なにか ある？",
+                  "reply": {
+                    "en": "Maybe! Please go and look.",
+                    "ja": "あるかも！ みに いって みて。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can you see the middle now?",
+                "ja": "まんなかが みえた？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! There's a big stone table.",
+                  "ja": "うん！ おおきな いしの テーブルが あるよ。",
+                  "reply": {
+                    "en": "A stone table! I'll draw it in the middle.",
+                    "ja": "いしの テーブル！ まんなかに かくね。"
+                  }
+                },
+                {
+                  "en": "Yes! I see a huge table made of stone!",
+                  "ja": "うん！ いしで できた とても おおきな テーブルが みえる！",
+                  "reply": {
+                    "en": "A huge stone table! I'll draw it in the middle.",
+                    "ja": "おおきな いしの テーブル！ まんなかに かくね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now walk to the back of the cave. What do you see there?",
+                "ja": "こんどは どうくつの おくまで あるいて みて。そこには なにが みえる？"
+              },
+              "answers": [
+                {
+                  "en": "There's a small door at the back of the cave.",
+                  "ja": "どうくつの おくに ちいさな ドアが あるよ。",
+                  "reply": {
+                    "en": "A small door? Let's go and see it!",
+                    "ja": "ちいさな ドア？ みに いこう！"
+                  }
+                },
+                {
+                  "en": "There's a small door! It's very old.",
+                  "ja": "ちいさな ドアが ある！ すごく ふるいよ。",
+                  "reply": {
+                    "en": "An old door? Let's go and see it!",
+                    "ja": "ふるい ドア？ みに いこう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh no, the door is locked! The sign says the key is hidden in the cave. What should we do?",
+                "ja": "あっ、ドアに かぎが かかってる！ かんばんに、かぎは どうくつの どこかに かくして あるって。どう しよう？"
+              },
+              "answers": [
+                {
+                  "en": "Let's look for the key!",
+                  "ja": "かぎを さがそう！",
+                  "reply": {
+                    "en": "Good idea! It must be somewhere here.",
+                    "ja": "いい かんがえ！ きっと ここの どこかに あるね。"
+                  }
+                },
+                {
+                  "en": "Let's look around the hall together!",
+                  "ja": "いっしょに ひろまを みて まわろう！",
+                  "reply": {
+                    "en": "OK! Let's check every corner.",
+                    "ja": "うん！ すみずみまで しらべよう。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "My drawing of the hall is done, too. Let's go key hunting!",
+            "ja": "ひろまの えも できたよ。かぎを さがしに いこう！"
+          }
         }
       },
       "recap": {
@@ -1144,12 +1410,149 @@
         ],
         "aiTask": {
           "goalJa": "キコと いっしょに えを そうぞうして、すみごとに せつめいしよう。In the top left corner, there's ～. を つかおう",
-          "starterEn": "Let's imagine a painting together. I'll start. In the center, there's a big tree. What's in the top left corner?",
+          "starterEn": "Look at this old painting on the wall! What's in the top left corner?",
           "targetExpressions": [
             "In the top left corner, there's a bat.",
             "In the bottom right corner, there are three stars.",
             "What's in the center? ― There's a big moon."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look at this old painting on the wall! What's in the top left corner?",
+                "ja": "かべの この ふるい えを みて！ ひだりうえの すみには なにが ある？"
+              },
+              "answers": [
+                {
+                  "en": "In the top left corner, there's a bat.",
+                  "ja": "ひだりうえの すみに こうもりが いるよ。",
+                  "reply": {
+                    "en": "A bat! It has big wings.",
+                    "ja": "こうもり！ おおきな はねが あるね。"
+                  }
+                },
+                {
+                  "en": "There's a little bat!",
+                  "ja": "ちいさな こうもりが いる！",
+                  "reply": {
+                    "en": "Yes, a bat! It has big wings.",
+                    "ja": "うん、こうもり！ おおきな はねが あるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "In the top right corner, there's a gold crown. Now ask me about the center!",
+                "ja": "みぎうえの すみには きんの おうかんが あるよ。こんどは まんなかの ことを きいて！"
+              },
+              "answers": [
+                {
+                  "en": "What's in the center?",
+                  "ja": "まんなかには なにが あるの？",
+                  "reply": {
+                    "en": "Good question! Look closely.",
+                    "ja": "いい しつもん！ よく みてね。"
+                  }
+                },
+                {
+                  "en": "Is there something in the center?",
+                  "ja": "まんなかに なにか ある？",
+                  "reply": {
+                    "en": "Yes! Look closely.",
+                    "ja": "うん！ よく みてね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "It's round, and it shines at night. Do you see it?",
+                "ja": "まるくて、よるに ひかるもの だよ。みえる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! There's a big moon.",
+                  "ja": "うん！ おおきな つきが あるよ。",
+                  "reply": {
+                    "en": "Right! A big moon in the center.",
+                    "ja": "そのとおり！ まんなかに おおきな つき。"
+                  }
+                },
+                {
+                  "en": "Yes! It's the moon! It's so bright.",
+                  "ja": "うん！ つき だね！ すごく あかるい。",
+                  "reply": {
+                    "en": "Right! A big, bright moon.",
+                    "ja": "そのとおり！ おおきくて あかるい つき。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now look at the bottom right corner. What can you see?",
+                "ja": "こんどは みぎしたの すみを みて。なにが みえる？"
+              },
+              "answers": [
+                {
+                  "en": "In the bottom right corner, there are three stars.",
+                  "ja": "みぎしたの すみに ほしが 3つ あるよ。",
+                  "reply": {
+                    "en": "Three stars! They're so pretty.",
+                    "ja": "ほしが 3つ！ とても きれいだね。"
+                  }
+                },
+                {
+                  "en": "There are three little stars!",
+                  "ja": "ちいさな ほしが 3つ ある！",
+                  "reply": {
+                    "en": "Yes! They're so pretty.",
+                    "ja": "うん！ とても きれいだね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's make our own painting! What's in the top left corner of your painting?",
+                "ja": "こんどは じぶんの えを つくろう！ きみの えの ひだりうえの すみには なにが ある？"
+              },
+              "answers": [
+                {
+                  "en": "In the top left corner, there's a rainbow.",
+                  "ja": "ひだりうえの すみに にじが あるよ。",
+                  "reply": {
+                    "en": "A rainbow! So colorful!",
+                    "ja": "にじ！ カラフルだね！"
+                  }
+                },
+                {
+                  "en": "In the top left corner, there's a cat.",
+                  "ja": "ひだりうえの すみに ネコが いるよ。",
+                  "reply": {
+                    "en": "A cat! I love cats!",
+                    "ja": "ネコ！ ネコ だいすき！"
+                  }
+                },
+                {
+                  "en": "In the top left corner, there's 〇〇.",
+                  "ja": "ひだりうえの すみに 〇〇 が あるよ。",
+                  "reply": {
+                    "en": "Nice! I can see it in my mind!",
+                    "ja": "いいね！ あたまの なかに みえるよ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Your painting sounds beautiful! Let's draw it later.",
+            "ja": "きみの え、すてきだね！ あとで かこうね。"
+          }
         }
       },
       "recap": {
@@ -1656,12 +2059,149 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが いう えの せつめいを きいて かこう。わからない ときは Is it big or small? と しつもんしよう。じぶんも せつめいしよう",
-          "starterEn": "Let's play Describe and Draw! Get a pencil and paper. There's a big box in the middle. Are you ready for more?",
+          "starterEn": "Let's play Describe and Draw! I'll describe, and you draw. Do you have a pencil?",
           "targetExpressions": [
             "There's a lamp next to the box.",
             "Is the box big or small? ― It's small.",
             "Now, draw a key under the table."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's play Describe and Draw! I'll describe, and you draw. Do you have a pencil?",
+                "ja": "「せつめいして かこう」で あそぼう！ ぼくが せつめいして、きみが かくよ。えんぴつ ある？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, I do! I'm ready.",
+                  "ja": "うん、あるよ！ じゅんび できた。",
+                  "reply": {
+                    "en": "Great! Listen carefully.",
+                    "ja": "いいね！ よく きいてね。"
+                  }
+                },
+                {
+                  "en": "Yes! Here's my pencil.",
+                  "ja": "うん！ これが わたしの えんぴつ。",
+                  "reply": {
+                    "en": "OK! Listen carefully.",
+                    "ja": "よし！ よく きいてね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "There's a table in the middle. There's a box on it. Ask me a question!",
+                "ja": "まんなかに テーブルが あるよ。その うえに はこが ある。しつもんして！"
+              },
+              "answers": [
+                {
+                  "en": "Is the box big or small?",
+                  "ja": "はこは おおきい？ ちいさい？",
+                  "reply": {
+                    "en": "It's very small.",
+                    "ja": "とても ちいさいよ。"
+                  }
+                },
+                {
+                  "en": "What color is the box?",
+                  "ja": "はこは なにいろ？",
+                  "reply": {
+                    "en": "It's brown. And it's very small.",
+                    "ja": "ちゃいろだよ。それに とても ちいさいんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Next, there's a lamp next to the box. Can you say that back to me?",
+                "ja": "つぎ。はこの となりに ランプが あるよ。くりかえして いって くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! There's a lamp next to the box.",
+                  "ja": "いいよ！ はこの となりに ランプが ある。",
+                  "reply": {
+                    "en": "Yes! That's right.",
+                    "ja": "うん！ そのとおり。"
+                  }
+                },
+                {
+                  "en": "OK! A lamp next to the box. I'm drawing it now!",
+                  "ja": "わかった！ はこの となりに ランプ。いま かいてるよ！",
+                  "reply": {
+                    "en": "Good! Keep going.",
+                    "ja": "いいね！ その ちょうし。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You describe, and I draw. Tell me one more thing to draw!",
+                "ja": "こんどは こうたい しよう！ きみが せつめいして、ぼくが かくよ。もう 1つ かく ものを いって！"
+              },
+              "answers": [
+                {
+                  "en": "Now, draw a key under the table.",
+                  "ja": "じゃあ、テーブルの したに かぎを かいて。",
+                  "reply": {
+                    "en": "A key under the table. Done!",
+                    "ja": "テーブルの したに かぎ。できた！"
+                  }
+                },
+                {
+                  "en": "Now, draw a cat under the table.",
+                  "ja": "じゃあ、テーブルの したに ネコを かいて。",
+                  "reply": {
+                    "en": "A cat under the table! Meow!",
+                    "ja": "テーブルの したに ネコ！ ニャー！"
+                  }
+                },
+                {
+                  "en": "Now, draw 〇〇 under the table.",
+                  "ja": "じゃあ、テーブルの したに 〇〇 を かいて。",
+                  "reply": {
+                    "en": "OK! I'm drawing it now.",
+                    "ja": "わかった！ いま かいてるよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I'm drawing a box on the table, too. Is the box big or small?",
+                "ja": "テーブルの うえに はこも かくね。はこは おおきい？ ちいさい？"
+              },
+              "answers": [
+                {
+                  "en": "It's small.",
+                  "ja": "ちいさいよ。",
+                  "reply": {
+                    "en": "Small. OK!",
+                    "ja": "ちいさい だね。わかった！"
+                  }
+                },
+                {
+                  "en": "It's very small!",
+                  "ja": "とても ちいさいよ！",
+                  "reply": {
+                    "en": "Very small. OK!",
+                    "ja": "とても ちいさい だね。わかった！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Look! Our pictures are almost the same! We make a great team.",
+            "ja": "みて！ ふたりの え、ほとんど おなじ だよ！ ぼくたち いい チームだね。"
+          }
         }
       },
       "recap": {
@@ -2160,12 +2700,165 @@
         ],
         "aiTask": {
           "goalJa": "ハルに どうくつの ちずを せつめいしよう。At the end of the tunnel, there's ～. / Turn left at ～. を つかおう",
-          "starterEn": "I want to explore the cave too. Can you tell me the way with your map?",
+          "starterEn": "Let's make a map of the cave! The entrance is here, at the bottom. What's near the entrance?",
           "targetExpressions": [
             "At the end of the tunnel, there's a lake.",
             "Go straight, and turn left at the big rock.",
             "There are two tunnels near the entrance."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's make a map of the cave! The entrance is here, at the bottom. What's near the entrance?",
+                "ja": "どうくつの ちずを つくろう！ いりぐちは ここ、いちばん したに あるよ。いりぐちの ちかくには なにが ある？"
+              },
+              "answers": [
+                {
+                  "en": "There are two tunnels near the entrance.",
+                  "ja": "いりぐちの ちかくに トンネルが 2つ あるよ。",
+                  "reply": {
+                    "en": "Two tunnels. I'm drawing them now.",
+                    "ja": "トンネルが 2つ。いま かいてるよ。"
+                  }
+                },
+                {
+                  "en": "There are two tunnels. One is on the left!",
+                  "ja": "トンネルが 2つ あるよ。1つは ひだりに ある！",
+                  "reply": {
+                    "en": "Two tunnels. I'm drawing them now.",
+                    "ja": "トンネルが 2つ。いま かいてるよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Which tunnel goes to the lake?",
+                "ja": "どっちの トンネルが みずうみに つづいてる？"
+              },
+              "answers": [
+                {
+                  "en": "The left one, I think.",
+                  "ja": "ひだりの ほう だと おもう。",
+                  "reply": {
+                    "en": "The left one. Got it!",
+                    "ja": "ひだりの ほう だね。わかった！"
+                  }
+                },
+                {
+                  "en": "Take the left one!",
+                  "ja": "ひだりの ほうに すすんで！",
+                  "reply": {
+                    "en": "The left one. OK!",
+                    "ja": "ひだりの ほう だね。よし！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Then how do we get to the lake?",
+                "ja": "それから、みずうみには どう いけば いい？"
+              },
+              "answers": [
+                {
+                  "en": "Go straight, and turn left at the big rock.",
+                  "ja": "まっすぐ すすんで、おおきな いわの ところで ひだりに まがって。",
+                  "reply": {
+                    "en": "Straight, then left at the big rock. OK!",
+                    "ja": "まっすぐ、それから おおきな いわで ひだり。わかった！"
+                  }
+                },
+                {
+                  "en": "Go straight. Then turn left at the big rock.",
+                  "ja": "まっすぐ すすんで。それから おおきな いわの ところで ひだりに まがって。",
+                  "reply": {
+                    "en": "Left at the big rock. Got it!",
+                    "ja": "おおきな いわで ひだり だね。わかった！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What's at the end of the tunnel?",
+                "ja": "トンネルの おわりには なにが ある？"
+              },
+              "answers": [
+                {
+                  "en": "At the end of the tunnel, there's a lake.",
+                  "ja": "トンネルの おわりに みずうみが あるよ。",
+                  "reply": {
+                    "en": "A lake! Let me draw it.",
+                    "ja": "みずうみ！ かいて おくね。"
+                  }
+                },
+                {
+                  "en": "There's a lake! It's very blue.",
+                  "ja": "みずうみが ある！ すごく あおいよ。",
+                  "reply": {
+                    "en": "A lake! Let me draw it.",
+                    "ja": "みずうみ！ かいて おくね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Where's the Great Hall on the map?",
+                "ja": "ちずの どこに ひろまが ある？"
+              },
+              "answers": [
+                {
+                  "en": "It's on the right.",
+                  "ja": "みぎがわに あるよ。",
+                  "reply": {
+                    "en": "On the right. Got it!",
+                    "ja": "みぎがわ だね。わかった！"
+                  }
+                },
+                {
+                  "en": "It's here, on the right side.",
+                  "ja": "ここ、みぎがわに あるよ。",
+                  "reply": {
+                    "en": "On the right side. OK!",
+                    "ja": "みぎがわ だね。よし！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at our map! Now tell me the way from the entrance to the lake!",
+                "ja": "ぼくたちの ちずを みて！ いりぐちから みずうみまでの いきかたを おしえて。"
+              },
+              "answers": [
+                {
+                  "en": "Take the left tunnel. At the end of the tunnel, there's a lake.",
+                  "ja": "ひだりの トンネルに すすんで。トンネルの おわりに みずうみが あるよ。",
+                  "reply": {
+                    "en": "Perfect! Now anyone can find the way.",
+                    "ja": "かんぺき！ これで だれでも みちが わかるね。"
+                  }
+                },
+                {
+                  "en": "Go straight, and turn left at the big rock. Then you see the lake!",
+                  "ja": "まっすぐ すすんで、おおきな いわで ひだりに まがって。そうしたら みずうみが みえるよ！",
+                  "reply": {
+                    "en": "Perfect! Now anyone can find the way.",
+                    "ja": "かんぺき！ これで だれでも みちが わかるね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a great map! Let's show it to everyone.",
+            "ja": "すてきな ちずが できたね！ みんなに みせよう。"
+          }
         }
       },
       "recap": {
@@ -2663,12 +3356,141 @@
         ],
         "aiTask": {
           "goalJa": "リコが いう ふしぎな おとを きいて、It might be ～. で よそうしよう。りゆうも いえたら すごい",
-          "starterEn": "Listen! Drip, drip, drip. What's that sound?",
+          "starterEn": "Listen! Flap, flap, flap. Do you hear that?",
           "targetExpressions": [
             "What's that sound?",
             "It might be a bat.",
             "I'm not sure. It might be the wind."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Listen! Flap, flap, flap. Do you hear that?",
+                "ja": "きいて！ パタ、パタ、パタ。きこえる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! What's that sound?",
+                  "ja": "うん！ あれは なんの おと？",
+                  "reply": {
+                    "en": "I don't know. It's coming from up there.",
+                    "ja": "わからない。うえの ほうから きこえるよ。"
+                  }
+                },
+                {
+                  "en": "Yes! It's coming from up there.",
+                  "ja": "うん！ うえの ほうから きこえる。",
+                  "reply": {
+                    "en": "Up there? Let's listen again.",
+                    "ja": "うえの ほう？ もう いちど きいて みよう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Flap, flap, flap. What do you think it is?",
+                "ja": "パタ、パタ、パタ。なんだと おもう？"
+              },
+              "answers": [
+                {
+                  "en": "It might be a bat.",
+                  "ja": "こうもり かもしれない。",
+                  "reply": {
+                    "en": "A bat? Maybe! Bats live in caves.",
+                    "ja": "こうもり？ そうかも！ こうもりは どうくつに すんでるもんね。"
+                  }
+                },
+                {
+                  "en": "It might be a bird.",
+                  "ja": "とり かもしれない。",
+                  "reply": {
+                    "en": "A bird in a cave? Maybe!",
+                    "ja": "どうくつに とり？ そうかも！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's shine the flashlight up there. Look! It's a little bat!",
+                "ja": "うえを かいちゅうでんとうで てらして みよう。みて！ ちいさな こうもり だよ！"
+              },
+              "answers": [
+                {
+                  "en": "Hello, little bat!",
+                  "ja": "こんにちは、ちいさな こうもりさん！",
+                  "reply": {
+                    "en": "It's looking at us!",
+                    "ja": "こっちを みてるよ！"
+                  }
+                },
+                {
+                  "en": "Wow! It's so small and cute!",
+                  "ja": "わあ！ すごく ちいさくて かわいい！",
+                  "reply": {
+                    "en": "Yes! It's going back to sleep now.",
+                    "ja": "うん！ また ねむる みたい。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now listen to this sound. Whoosh, whoosh. What do you think?",
+                "ja": "こんどは この おとを きいて。ヒュー、ヒュー。どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "I'm not sure. It might be the wind.",
+                  "ja": "よく わからない。かぜ かもしれない。",
+                  "reply": {
+                    "en": "The wind? Maybe! It's coming from the tunnel.",
+                    "ja": "かぜ？ そうかも！ トンネルから きこえるね。"
+                  }
+                },
+                {
+                  "en": "It might be a river.",
+                  "ja": "かわ かもしれない。",
+                  "reply": {
+                    "en": "A river? Maybe! It's coming from the tunnel.",
+                    "ja": "かわ？ そうかも！ トンネルから きこえるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "One more! Drip, drip, drip. What's that sound? Guess!",
+                "ja": "もう 1つ！ ポタ、ポタ、ポタ。あれは なんの おと？ あてて みて！"
+              },
+              "answers": [
+                {
+                  "en": "It might be water. It's dripping from the ceiling.",
+                  "ja": "みず かもしれない。てんじょうから たれてるんだ。",
+                  "reply": {
+                    "en": "I think so, too! Look, the rocks are wet.",
+                    "ja": "わたしも そう おもう！ みて、いわが ぬれてる。"
+                  }
+                },
+                {
+                  "en": "It might be rain. Maybe it's raining outside!",
+                  "ja": "あめ かもしれない。そとで あめが ふってるのかも！",
+                  "reply": {
+                    "en": "Maybe! Look, the rocks are wet.",
+                    "ja": "そうかも！ みて、いわが ぬれてる。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "You're a great sound detective! Let's listen for more sounds.",
+            "ja": "きみは すごい おとの たんていだね！ もっと おとを さがそう。"
+          }
         }
       },
       "recap": {
@@ -3167,12 +3989,141 @@
         ],
         "aiTask": {
           "goalJa": "キコが いう ヒントを きいて、It must be ～. で あてよう。Why do you think so? と きかれたら Because ～. で りゆうを いおう",
-          "starterEn": "I'm holding something. It's round, it's orange, and it's a fruit. What do you think it is?",
+          "starterEn": "Look! Something is shining between the rocks. Can you see it?",
           "targetExpressions": [
             "It's small and gold. It must be a key.",
             "Why do you think so? ― Because it has a round top and little teeth.",
             "It must be the key to the small door."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look! Something is shining between the rocks. Can you see it?",
+                "ja": "みて！ いわの あいだで なにかが ひかってる。みえる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! It's small and gold. It must be a key.",
+                  "ja": "うん！ ちいさくて きんいろ。きっと かぎだ。",
+                  "reply": {
+                    "en": "A key? Let me pick it up.",
+                    "ja": "かぎ？ ひろって みるね。"
+                  }
+                },
+                {
+                  "en": "Yes! It's small and shiny!",
+                  "ja": "うん！ ちいさくて ぴかぴか してる！",
+                  "reply": {
+                    "en": "Shiny? Let me pick it up.",
+                    "ja": "ぴかぴか？ ひろって みるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here it is. It's small and gold. I think it must be a key!",
+                "ja": "はい、これ。ちいさくて きんいろ。きっと かぎ だと おもう！"
+              },
+              "answers": [
+                {
+                  "en": "Why do you think so?",
+                  "ja": "どうして そう おもうの？",
+                  "reply": {
+                    "en": "Good question! Let's look at it closely first.",
+                    "ja": "いい しつもん！ まず よく みて みよう。"
+                  }
+                },
+                {
+                  "en": "Me too! It looks like a key.",
+                  "ja": "わたしも！ かぎみたいに みえる。",
+                  "reply": {
+                    "en": "Let's look at it closely.",
+                    "ja": "よく みて みよう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why do you think it's a key?",
+                "ja": "どうして かぎ だと おもう？"
+              },
+              "answers": [
+                {
+                  "en": "Because it has a round top and little teeth.",
+                  "ja": "うえが まるくて、ちいさな ギザギザが あるから。",
+                  "reply": {
+                    "en": "Yes, those little teeth! Keys have teeth like that.",
+                    "ja": "うん、その ちいさな ギザギザ！ かぎには そういう ギザギザが あるよね。"
+                  }
+                },
+                {
+                  "en": "Because it looks like my house key!",
+                  "ja": "うちの かぎに にてるから！",
+                  "reply": {
+                    "en": "Your house key? It does look like one!",
+                    "ja": "きみの いえの かぎ？ ほんとに にてるね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So, what can this key open? Do you have an idea?",
+                "ja": "じゃあ、この かぎで なにが あけられる？ アイデア ある？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! It must be the key to the small door.",
+                  "ja": "うん！ きっと ちいさな ドアの かぎだ。",
+                  "reply": {
+                    "en": "The small door! I think so, too!",
+                    "ja": "ちいさな ドア！ わたしも そう おもう！"
+                  }
+                },
+                {
+                  "en": "Yes! Maybe it opens a treasure box.",
+                  "ja": "うん！ たからばこが あくのかも。",
+                  "reply": {
+                    "en": "A treasure box? Maybe!",
+                    "ja": "たからばこ？ そうかも！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's keep it safe. Who should carry the key?",
+                "ja": "なくさない ように しよう。だれが かぎを もつ？"
+              },
+              "answers": [
+                {
+                  "en": "I can carry it in my bag!",
+                  "ja": "わたしが かばんに いれて もつよ！",
+                  "reply": {
+                    "en": "Thanks! Keep it safe.",
+                    "ja": "ありがとう！ だいじに してね。"
+                  }
+                },
+                {
+                  "en": "You can carry it in your pocket!",
+                  "ja": "きみが ポケットに いれて もって！",
+                  "reply": {
+                    "en": "OK! I'll keep it safe.",
+                    "ja": "わかった！ だいじに するね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Great detective thinking today! Let's go and try the key.",
+            "ja": "きょうは すごい たんていの かんがえだったね！ かぎを ためしに いこう。"
+          }
         }
       },
       "recap": {
@@ -3670,12 +4621,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが こわがって いるよ。It can't be ～. と いって、りゆうを つけて あんしん させよう",
-          "starterEn": "Eek! I hear a strange sound in the dark. Is it a monster?",
+          "starterEn": "Whoooo! What's that? I'm scared! Is it a ghost?",
           "targetExpressions": [
             "It can't be a ghost. Ghosts aren't real!",
             "Don't worry. It's only the wind.",
             "It must be an echo. It can't be a monster."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Whoooo! What's that? I'm scared! Is it a ghost?",
+                "ja": "ヒューー！ あれ なに？ こわいよ！ おばけ？"
+              },
+              "answers": [
+                {
+                  "en": "No! It can't be a ghost. Ghosts aren't real!",
+                  "ja": "ちがうよ！ おばけの はずが ない。おばけは ほんとは いないよ！",
+                  "reply": {
+                    "en": "Really? But I'm still scared!",
+                    "ja": "ほんと？ でも まだ こわいよ！"
+                  }
+                },
+                {
+                  "en": "No, it isn't. Ghosts aren't real!",
+                  "ja": "ちがうよ。おばけは ほんとは いないよ！",
+                  "reply": {
+                    "en": "Really? But I'm still scared!",
+                    "ja": "ほんと？ でも まだ こわいよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Listen! Whoooo! It's coming from the tunnel. What is it?",
+                "ja": "きいて！ ヒューー！ トンネルから きこえる。なに？"
+              },
+              "answers": [
+                {
+                  "en": "Don't worry. It's only the wind.",
+                  "ja": "しんぱい しないで。ただの かぜだよ。",
+                  "reply": {
+                    "en": "Only the wind? Oh, OK.",
+                    "ja": "ただの かぜ？ そっか。"
+                  }
+                },
+                {
+                  "en": "It's the wind in the tunnel.",
+                  "ja": "トンネルの なかの かぜ だよ。",
+                  "reply": {
+                    "en": "The wind? Oh, OK.",
+                    "ja": "かぜ？ そっか。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now listen to this! Hello! Hello! Hello! My voice is coming back! What's happening?",
+                "ja": "こんどは これを きいて！ ハロー！ ハロー！ ハロー！ ぼくの こえが かえって くる！ どう なってるの？"
+              },
+              "answers": [
+                {
+                  "en": "It must be an echo. It can't be a monster.",
+                  "ja": "きっと こだまだよ。かいぶつの はずが ない。",
+                  "reply": {
+                    "en": "An echo! That's fun!",
+                    "ja": "こだま！ おもしろいね！"
+                  }
+                },
+                {
+                  "en": "It's an echo! Your voice comes back.",
+                  "ja": "こだま だよ！ きみの こえが かえって くるんだ。",
+                  "reply": {
+                    "en": "An echo! That's fun!",
+                    "ja": "こだま！ おもしろいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "But it's so dark here. Do you feel scared, too?",
+                "ja": "でも ここ、すごく くらいね。きみも こわい？"
+              },
+              "answers": [
+                {
+                  "en": "No, I don't. Don't worry. I'm here!",
+                  "ja": "ううん、こわくないよ。しんぱい しないで。わたしが いるよ！",
+                  "reply": {
+                    "en": "Thank you! I feel brave now.",
+                    "ja": "ありがとう！ ゆうきが でて きたよ。"
+                  }
+                },
+                {
+                  "en": "Yes, a little. But let's hold hands!",
+                  "ja": "うん、ちょっと。でも てを つなごう！",
+                  "reply": {
+                    "en": "OK! I feel safe with you.",
+                    "ja": "うん！ きみと いると あんしん。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Wait! I hear something again! Tap, tap, tap. Is it a ghost?",
+                "ja": "まって！ また なにか きこえる！ トン、トン、トン。おばけ？"
+              },
+              "answers": [
+                {
+                  "en": "No! Don't worry. It's only water.",
+                  "ja": "ちがうよ！ しんぱい しないで。ただの みずだよ。",
+                  "reply": {
+                    "en": "Water! Silly me!",
+                    "ja": "みず！ ぼくって おっちょこちょい！"
+                  }
+                },
+                {
+                  "en": "No. It's only my footsteps!",
+                  "ja": "ちがうよ。わたしの あしおと だよ！",
+                  "reply": {
+                    "en": "Your footsteps! Silly me!",
+                    "ja": "きみの あしおと！ ぼくって おっちょこちょい！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thank you for your kind words. I'm not scared anymore!",
+            "ja": "やさしい ことば、ありがとう。もう こわくないよ！"
+          }
         }
       },
       "recap": {
@@ -4173,12 +5253,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルと あしあとの なぞときを しよう。maybe・probably・definitely を つかいわけて、どの くらい たしかか いおう",
-          "starterEn": "I found some small footprints in the snow. They have four little toes. What do you think made them?",
+          "starterEn": "Look at these big footprints in the mud! What made them?",
           "targetExpressions": [
             "It's probably a bear's footprint.",
             "Maybe it's a big dog.",
             "It's definitely Mr. Mole's boot!"
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look at these big footprints in the mud! What made them?",
+                "ja": "どろの なかの この おおきな あしあとを みて！ だれの かな？"
+              },
+              "answers": [
+                {
+                  "en": "Maybe it's a big dog.",
+                  "ja": "もしかしたら おおきな いぬ かも。",
+                  "reply": {
+                    "en": "A big dog? Maybe!",
+                    "ja": "おおきな いぬ？ そうかも！"
+                  }
+                },
+                {
+                  "en": "Maybe it's a big cat!",
+                  "ja": "もしかしたら おおきな ネコ かも！",
+                  "reply": {
+                    "en": "A big cat? Maybe!",
+                    "ja": "おおきな ネコ？ そうかも！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look, they're bigger than my hand! What do you think now?",
+                "ja": "みて、ぼくの てより おおきいよ！ いまは どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "It's probably a bear's footprint.",
+                  "ja": "たぶん クマの あしあと だよ。",
+                  "reply": {
+                    "en": "A bear? Maybe!",
+                    "ja": "クマ？ そうかも！"
+                  }
+                },
+                {
+                  "en": "It's probably a giant's footprint!",
+                  "ja": "たぶん きょじんの あしあと だよ！",
+                  "reply": {
+                    "en": "A giant? Maybe!",
+                    "ja": "きょじん？ そうかも！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "But look. There are no claws. And there are lines, like a shoe! What do you think?",
+                "ja": "でも みて。ツメの あとが ないよ。それに くつみたいな せんが ある！ どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "Then it isn't an animal! Maybe it's a person.",
+                  "ja": "じゃあ どうぶつ じゃないね！ もしかしたら ひと かも。",
+                  "reply": {
+                    "en": "Good thinking! Let's find more clues.",
+                    "ja": "いい かんがえ！ もっと てがかりを さがそう。"
+                  }
+                },
+                {
+                  "en": "A shoe? Then it can't be a bear.",
+                  "ja": "くつ？ じゃあ クマの はずが ないね。",
+                  "reply": {
+                    "en": "Good thinking! Let's find more clues.",
+                    "ja": "いい かんがえ！ もっと てがかりを さがそう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look, there's fresh dirt next to the footprints. Who loves digging?",
+                "ja": "みて、あしあとの よこに ほったばかりの つちが あるよ。あなほりが だいすきなのは だれ？"
+              },
+              "answers": [
+                {
+                  "en": "Mr. Mole loves digging!",
+                  "ja": "モグラさんは あなほりが だいすき！",
+                  "reply": {
+                    "en": "Yes! And he wears big boots.",
+                    "ja": "そう！ それに おおきな ながぐつを はいてる。"
+                  }
+                },
+                {
+                  "en": "Moles love digging!",
+                  "ja": "モグラは あなほりが だいすき！",
+                  "reply": {
+                    "en": "Yes! And Mr. Mole wears big boots.",
+                    "ja": "そう！ それに モグラさんは おおきな ながぐつを はいてる。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So, whose footprints are they?",
+                "ja": "じゃあ、これは だれの あしあと？"
+              },
+              "answers": [
+                {
+                  "en": "It's definitely Mr. Mole's boot!",
+                  "ja": "ぜったい モグラさんの ながぐつ だよ！",
+                  "reply": {
+                    "en": "Definitely! Mystery solved.",
+                    "ja": "ぜったいに ね！ なぞが とけた。"
+                  }
+                },
+                {
+                  "en": "They're definitely Mr. Mole's!",
+                  "ja": "ぜったい モグラさんの だよ！",
+                  "reply": {
+                    "en": "I agree! Mystery solved.",
+                    "ja": "さんせい！ なぞが とけた。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "We checked every clue. We're real detectives!",
+            "ja": "てがかりを ぜんぶ たしかめたね。ぼくたち ほんものの たんていだ！"
+          }
         }
       },
       "recap": {
@@ -4685,12 +5894,173 @@
         ],
         "aiTask": {
           "goalJa": "リコの ふくろの なかみを あてよう。リコの ヒントを きいて、It might be ～ because ～. / It must be ～. / It can't be ～. で こたえよう",
-          "starterEn": "I have a mystery object in my bag. It's long and thin, and you can write with it. What do you think?",
+          "starterEn": "Let's play a guessing game! There's something in my bag. Are you ready?",
           "targetExpressions": [
             "It might be a ball because it's round.",
             "It can't be an apple. It's too soft.",
             "It must be a sock ball!"
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's play a guessing game! There's something in my bag. Are you ready?",
+                "ja": "なかみあて ゲームを しよう！ わたしの ふくろに なにか はいってるよ。じゅんび いい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I'm ready.",
+                  "ja": "うん！ じゅんび できたよ。",
+                  "reply": {
+                    "en": "OK! Here we go.",
+                    "ja": "よし！ いくよ。"
+                  }
+                },
+                {
+                  "en": "Yes! Give me a hint.",
+                  "ja": "うん！ ヒントを ちょうだい。",
+                  "reply": {
+                    "en": "OK! Here we go.",
+                    "ja": "よし！ いくよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Hint one. It's round. What do you think it is?",
+                "ja": "ヒント 1。まるいよ。なんだと おもう？"
+              },
+              "answers": [
+                {
+                  "en": "It might be a ball because it's round.",
+                  "ja": "まるいから、ボール かもしれない。",
+                  "reply": {
+                    "en": "A ball? Maybe!",
+                    "ja": "ボール？ そうかも！"
+                  }
+                },
+                {
+                  "en": "It might be an orange because it's round.",
+                  "ja": "まるいから、オレンジ かもしれない。",
+                  "reply": {
+                    "en": "An orange? Maybe!",
+                    "ja": "オレンジ？ そうかも！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Hint two. It's very soft and light. What do you think now?",
+                "ja": "ヒント 2。とても やわらかくて かるいよ。いまは どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "It can't be an apple. It's too soft.",
+                  "ja": "りんごの はずが ない。やわらかすぎるもん。",
+                  "reply": {
+                    "en": "That's true! Good thinking.",
+                    "ja": "そのとおり！ いい かんがえ。"
+                  }
+                },
+                {
+                  "en": "It can't be a rock. It's too light!",
+                  "ja": "いしの はずが ない。かるすぎるもん！",
+                  "reply": {
+                    "en": "That's true! Good thinking.",
+                    "ja": "そのとおり！ いい かんがえ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Hint three. Birimo made it this morning with old socks!",
+                "ja": "ヒント 3。ビリモが けさ、ふるい くつしたで つくったんだよ！"
+              },
+              "answers": [
+                {
+                  "en": "It must be a sock ball!",
+                  "ja": "きっと くつしたの ボールだ！",
+                  "reply": {
+                    "en": "Yes! Look, here it is!",
+                    "ja": "あたり！ みて、これだよ！"
+                  }
+                },
+                {
+                  "en": "Oh! A sock ball? Really?",
+                  "ja": "えっ！ くつしたの ボール？ ほんと？",
+                  "reply": {
+                    "en": "Yes, really! Look, here it is!",
+                    "ja": "うん、ほんと！ みて、これだよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You put something in the bag, and I guess. Give me a hint!",
+                "ja": "こんどは こうたい しよう！ きみが ふくろに なにか いれて、わたしが あてるね。ヒントを ちょうだい！"
+              },
+              "answers": [
+                {
+                  "en": "It's long and yellow.",
+                  "ja": "ながくて きいろいよ。",
+                  "reply": {
+                    "en": "Long and yellow! Let me think.",
+                    "ja": "ながくて きいろい！ かんがえさせて。"
+                  }
+                },
+                {
+                  "en": "It's red and round.",
+                  "ja": "あかくて まるいよ。",
+                  "reply": {
+                    "en": "Red and round! Let me think.",
+                    "ja": "あかくて まるい！ かんがえさせて。"
+                  }
+                },
+                {
+                  "en": "It's 〇〇.",
+                  "ja": "〇〇 だよ。",
+                  "reply": {
+                    "en": "OK! Let me think.",
+                    "ja": "わかった！ かんがえさせて。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "One more hint, please! Is it soft or hard?",
+                "ja": "もう 1つ ヒントを ちょうだい！ やわらかい？ かたい？"
+              },
+              "answers": [
+                {
+                  "en": "It's soft.",
+                  "ja": "やわらかいよ。",
+                  "reply": {
+                    "en": "Soft! Then it can't be a rock.",
+                    "ja": "やわらかい！ じゃあ いしの はずが ない。"
+                  }
+                },
+                {
+                  "en": "It's hard!",
+                  "ja": "かたいよ！",
+                  "reply": {
+                    "en": "Hard! Then it can't be a sock ball.",
+                    "ja": "かたい！ じゃあ くつしたの ボールの はずが ない。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "This game is so much fun! Let's play again tomorrow.",
+            "ja": "この ゲーム、すごく たのしいね！ あしたも あそぼう。"
+          }
         }
       },
       "recap": {
@@ -5197,12 +6567,141 @@
         ],
         "aiTask": {
           "goalJa": "キコと いっしょに てがかりを さがそう。Look at these footprints. Someone was here. と いって、だれの あしあとか They might be ～. で かんがえを いおう",
-          "starterEn": "We're detectives in a dark cave! I can see something on the floor. What can you see?",
+          "starterEn": "It's so dark back here. What can you see?",
           "targetExpressions": [
             "Look at these footprints. Someone was here.",
             "Whose footprints are they? ― They might be Mr. Mole's.",
             "Shine your flashlight here. I see a fingerprint!"
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "It's so dark back here. What can you see?",
+                "ja": "この おくは すごく くらいね。なにが みえる？"
+              },
+              "answers": [
+                {
+                  "en": "Look at these footprints. Someone was here.",
+                  "ja": "この あしあとを みて。だれかが ここに いたんだ。",
+                  "reply": {
+                    "en": "Footprints! And they're wet.",
+                    "ja": "あしあと！ それに ぬれてる。"
+                  }
+                },
+                {
+                  "en": "Look! There are footprints on the floor!",
+                  "ja": "みて！ ゆかに あしあとが ある！",
+                  "reply": {
+                    "en": "Footprints! And they're wet.",
+                    "ja": "あしあと！ それに ぬれてる。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So they're new! Ask me a question about them!",
+                "ja": "だから、あたらしい あしあとだね。あしあとの こと、なにか きいて！"
+              },
+              "answers": [
+                {
+                  "en": "Whose footprints are they?",
+                  "ja": "これは だれの あしあと？",
+                  "reply": {
+                    "en": "Good question! Let's think.",
+                    "ja": "いい しつもん！ かんがえて みよう。"
+                  }
+                },
+                {
+                  "en": "Are they big or small?",
+                  "ja": "おおきい？ ちいさい？",
+                  "reply": {
+                    "en": "Look! They're tiny!",
+                    "ja": "みて！ とても ちいさいよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "There's fresh dirt next to them. Whose footprints do you think they are?",
+                "ja": "その よこに ほったばかりの つちが あるよ。だれの あしあと だと おもう？"
+              },
+              "answers": [
+                {
+                  "en": "They might be Mr. Mole's.",
+                  "ja": "モグラさんの かもしれない。",
+                  "reply": {
+                    "en": "Maybe! Or somebody else's.",
+                    "ja": "そうかも！ それとも ほかの だれかの かな。"
+                  }
+                },
+                {
+                  "en": "They might be Mr. Mole's. He loves digging!",
+                  "ja": "モグラさんの かもしれない。あなほりが だいすき だもん！",
+                  "reply": {
+                    "en": "Maybe! Or somebody else's.",
+                    "ja": "そうかも！ それとも ほかの だれかの かな。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's look for more clues. Where should we look?",
+                "ja": "もっと てがかりを さがそう。どこを さがす？"
+              },
+              "answers": [
+                {
+                  "en": "Shine your flashlight here. I see a fingerprint!",
+                  "ja": "ここを かいちゅうでんとうで てらして。ゆびの あとが みえる！",
+                  "reply": {
+                    "en": "A fingerprint! Great find!",
+                    "ja": "ゆびの あと！ よく みつけたね！"
+                  }
+                },
+                {
+                  "en": "Let's look over there, by the rocks!",
+                  "ja": "あっちの いわの そばを さがそう！",
+                  "reply": {
+                    "en": "OK! Look, there's a fingerprint on that rock!",
+                    "ja": "うん！ みて、あの いわに ゆびの あとが ある！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's write the clues in our notebook. What's the first clue?",
+                "ja": "てがかりを ノートに かこう。1つめの てがかりは なに？"
+              },
+              "answers": [
+                {
+                  "en": "Wet footprints!",
+                  "ja": "ぬれた あしあと！",
+                  "reply": {
+                    "en": "OK! And the second clue is the fingerprint.",
+                    "ja": "よし！ 2つめの てがかりは ゆびの あと だね。"
+                  }
+                },
+                {
+                  "en": "The first clue is the small footprints.",
+                  "ja": "1つめの てがかりは ちいさな あしあと。",
+                  "reply": {
+                    "en": "OK! And the second clue is the fingerprint.",
+                    "ja": "よし！ 2つめの てがかりは ゆびの あと だね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Good detectives write down every clue. Let's keep looking!",
+            "ja": "いい たんていは てがかりを ぜんぶ かいて おくんだ。もっと さがそう！"
+          }
         }
       },
       "recap": {
@@ -5704,12 +7203,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモに なくなった ものの ことを はなそう。～ was here yesterday. Now it's gone. と いって、It must be somewhere ～. で どこに あるか かんがえよう",
-          "starterEn": "Oh no! My magic pencil was on my desk yesterday. Now it's gone! Can you help me?",
+          "starterEn": "Look! The glass box is empty! What was in it?",
           "targetExpressions": [
             "The crown was here yesterday. Now it's gone.",
             "What happened to the crown? ― Nobody knows.",
             "It must be somewhere in the cave."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look! The glass box is empty! What was in it?",
+                "ja": "みて！ ガラスの はこが からっぽ だよ！ なにが はいってたっけ？"
+              },
+              "answers": [
+                {
+                  "en": "The crown was here yesterday. Now it's gone.",
+                  "ja": "きのうは ここに おうかんが あったのに。いまは なくなってる。",
+                  "reply": {
+                    "en": "Oh no! Luma loves that crown!",
+                    "ja": "たいへん！ ルーマは あの おうかんが だいすき なのに！"
+                  }
+                },
+                {
+                  "en": "A gold crown! Oh no!",
+                  "ja": "きんの おうかん！ たいへん！",
+                  "reply": {
+                    "en": "Oh no! Luma loves that crown!",
+                    "ja": "たいへん！ ルーマは あの おうかんが だいすき なのに！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Luma is coming. She looks sad. What can we ask her?",
+                "ja": "ルーマが くるよ。かなしそう。なにを きいたら いいかな？"
+              },
+              "answers": [
+                {
+                  "en": "What happened to the crown?",
+                  "ja": "おうかんは どう なったの？",
+                  "reply": {
+                    "en": "Good question! She says she doesn't know.",
+                    "ja": "いい しつもん！ わからないって。"
+                  }
+                },
+                {
+                  "en": "When did you last see the crown?",
+                  "ja": "さいごに おうかんを みたのは いつ？",
+                  "reply": {
+                    "en": "Good question! She saw it yesterday.",
+                    "ja": "いい しつもん！ きのう みたって。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now I'm asking you. What happened to the crown?",
+                "ja": "こんどは ぼくが きくよ。おうかんは どう なったの？"
+              },
+              "answers": [
+                {
+                  "en": "Nobody knows.",
+                  "ja": "だれも しらないんだ。",
+                  "reply": {
+                    "en": "Oh no! Poor Luma.",
+                    "ja": "そんな！ ルーマ、かわいそう。"
+                  }
+                },
+                {
+                  "en": "Nobody knows. It's a mystery!",
+                  "ja": "だれも しらないんだ。なぞ だよ！",
+                  "reply": {
+                    "en": "Oh no! Poor Luma.",
+                    "ja": "そんな！ ルーマ、かわいそう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Where can the crown be? Do you have an idea?",
+                "ja": "おうかんは どこに あるのかな？ なにか アイデア ある？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! It must be somewhere in the cave.",
+                  "ja": "うん！ きっと どうくつの どこかに あるよ。",
+                  "reply": {
+                    "en": "In the cave? Let's look everywhere!",
+                    "ja": "どうくつの なか？ あちこち さがそう！"
+                  }
+                },
+                {
+                  "en": "Yes! Maybe it's under the bridge.",
+                  "ja": "うん！ はしの したに あるかも。",
+                  "reply": {
+                    "en": "Under the bridge? Let's look there!",
+                    "ja": "はしの した？ そこを さがそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Wait! I want to touch the glass box. Is that OK?",
+                "ja": "まって！ ガラスの はこを さわりたいな。いい？"
+              },
+              "answers": [
+                {
+                  "en": "No! Don't touch anything yet.",
+                  "ja": "だめ！ まだ なにも さわらないで。",
+                  "reply": {
+                    "en": "Oh, right! It might be a clue.",
+                    "ja": "あっ、そうか！ てがかり かもしれないね。"
+                  }
+                },
+                {
+                  "en": "No. It might have a clue!",
+                  "ja": "だめ。てがかりが ついてる かもしれない！",
+                  "reply": {
+                    "en": "Oh, right! I won't touch it.",
+                    "ja": "あっ、そうか！ さわらないよ。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's find the crown for Luma. We can do it!",
+            "ja": "ルーマの ために おうかんを みつけよう。きっと できるよ！"
+          }
         }
       },
       "recap": {
@@ -6220,12 +7848,173 @@
         ],
         "aiTask": {
           "goalJa": "ハルに Where were you at ～? と きこう。ハルの こたえを きいたら、もう 1つ What were you doing then? と きいて ノートに まとめよう",
-          "starterEn": "Hello, detective! Let's pretend I'm Mr. Mole. I live in this cave. What do you want to ask me?",
+          "starterEn": "Let's pretend I'm Pip the bluebird. Ask me about three o'clock, detective!",
           "targetExpressions": [
             "Where were you at three o'clock?",
             "I was sleeping in my nest.",
             "What were you doing then? ― I was reading by the waterfall."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Pip the bluebird. Ask me about three o'clock, detective!",
+                "ja": "ぼくが あおい とりの ピップって ことに しよう。たんていさん、3じの ことを きいて！"
+              },
+              "answers": [
+                {
+                  "en": "Where were you at three o'clock?",
+                  "ja": "3じに どこに いたの？",
+                  "reply": {
+                    "en": "At three o'clock? I was by the waterfall!",
+                    "ja": "3じ？ たきの そばに いたよ！"
+                  }
+                },
+                {
+                  "en": "Hello! Where were you at three o'clock?",
+                  "ja": "こんにちは！ 3じに どこに いたの？",
+                  "reply": {
+                    "en": "Hello! I was by the waterfall!",
+                    "ja": "こんにちは！ たきの そばに いたよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Ask me one more question!",
+                "ja": "もう 1つ しつもんして！"
+              },
+              "answers": [
+                {
+                  "en": "What were you doing then?",
+                  "ja": "その とき なにを してたの？",
+                  "reply": {
+                    "en": "I was singing my favorite song!",
+                    "ja": "だいすきな うたを うたってたよ！"
+                  }
+                },
+                {
+                  "en": "Were you alone?",
+                  "ja": "ひとりだった？",
+                  "reply": {
+                    "en": "No. Bella the bat was there, too. She was sleeping.",
+                    "ja": "ううん。こうもりの ベラも いたよ。ねむってたけど。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! I'm Haru again, and I'm the detective. You're a little owl. Where were you at three o'clock?",
+                "ja": "こんどは こうたい！ ぼくは ハルに もどって たんていに なるよ。きみは ちいさな フクロウ。3じに どこに いたの？"
+              },
+              "answers": [
+                {
+                  "en": "I was sleeping in my nest.",
+                  "ja": "すの なかで ねむってたよ。",
+                  "reply": {
+                    "en": "In your nest! Owls sleep in the daytime.",
+                    "ja": "すの なか！ フクロウは ひるま ねむるもんね。"
+                  }
+                },
+                {
+                  "en": "I was in my nest, up high.",
+                  "ja": "たかい ところの すに いたよ。",
+                  "reply": {
+                    "en": "In your nest! Owls sleep in the daytime.",
+                    "ja": "すの なか！ フクロウは ひるま ねむるもんね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Did you hear anything?",
+                "ja": "なにか きこえた？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I heard a bird singing.",
+                  "ja": "うん！ とりが うたってるのが きこえた。",
+                  "reply": {
+                    "en": "That must be Pip!",
+                    "ja": "それは きっと ピップだね！"
+                  }
+                },
+                {
+                  "en": "No. I was asleep!",
+                  "ja": "ううん。ねむってたもん！",
+                  "reply": {
+                    "en": "OK. Thank you, little owl.",
+                    "ja": "わかった。ありがとう、ちいさな フクロウさん。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now be yourself! What were you doing at three o'clock today?",
+                "ja": "こんどは きみ じしんの ことを おしえて！ きょうの 3じ、なにを してた？"
+              },
+              "answers": [
+                {
+                  "en": "I was reading by the waterfall.",
+                  "ja": "たきの そばで ほんを よんでたよ。",
+                  "reply": {
+                    "en": "By the waterfall? That sounds nice!",
+                    "ja": "たきの そば？ すてきだね！"
+                  }
+                },
+                {
+                  "en": "I was playing by the waterfall.",
+                  "ja": "たきの そばで あそんでたよ。",
+                  "reply": {
+                    "en": "By the waterfall? Fun!",
+                    "ja": "たきの そば？ たのしそう！"
+                  }
+                },
+                {
+                  "en": "I was 〇〇.",
+                  "ja": "〇〇 してたよ。",
+                  "reply": {
+                    "en": "Oh, I see! Let me write it down.",
+                    "ja": "なるほど！ かいて おくね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "We have lots of answers! But nobody saw Cora the crow. Where was she?",
+                "ja": "こたえが たくさん あつまったね！ でも カラスの コーラを みた ひとは いないんだ。どこに いたのかな？"
+              },
+              "answers": [
+                {
+                  "en": "I don't know. Maybe she was by the lake.",
+                  "ja": "わからない。みずうみの そばに いたのかも。",
+                  "reply": {
+                    "en": "Good idea. Let's check later.",
+                    "ja": "いい かんがえ。あとで しらべよう。"
+                  }
+                },
+                {
+                  "en": "I don't know. Maybe she was in her nest.",
+                  "ja": "わからない。じぶんの すに いたのかも。",
+                  "reply": {
+                    "en": "Maybe! Let's check later.",
+                    "ja": "そうかも！ あとで しらべよう。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Great questions, detective! Let's check our notes later.",
+            "ja": "いい しつもん だったね、たんていさん！ あとで ノートを たしかめよう。"
+          }
         }
       },
       "recap": {
@@ -6735,12 +8524,141 @@
         ],
         "aiTask": {
           "goalJa": "リコに Do you know who ～? / Do you know where ～ is? と きいて、てがかりを あつめよう。わからない ときは Sorry, I don't know. と いおう",
-          "starterEn": "Hi! I was in the park this morning, and I saw lots of things. What do you want to know?",
+          "starterEn": "Let's pretend I'm Pip the bluebird. Hello, detective! Do you have a question for me?",
           "targetExpressions": [
             "Do you know who took it?",
             "Do you know where Cora is? ― Sorry, I don't know.",
             "I saw a black bird near the lake."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Pip the bluebird. Hello, detective! Do you have a question for me?",
+                "ja": "わたしが あおい とりの ピップって ことに しよう。こんにちは、たんていさん！ わたしに なにか しつもん ある？"
+              },
+              "answers": [
+                {
+                  "en": "Yes. The crown is gone. Do you know who took it?",
+                  "ja": "うん。おうかんが なくなったの。だれが とったか しってる？",
+                  "reply": {
+                    "en": "Sorry, I don't know.",
+                    "ja": "ごめんね、しらないの。"
+                  }
+                },
+                {
+                  "en": "Yes! Do you know who took the crown?",
+                  "ja": "うん！ だれが おうかんを とったか しってる？",
+                  "reply": {
+                    "en": "Sorry, I don't know.",
+                    "ja": "ごめんね、しらないの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "But I saw something strange near the lake! Ask me about it!",
+                "ja": "でも みずうみの ちかくで へんな ものを みたよ！ きいて みて！"
+              },
+              "answers": [
+                {
+                  "en": "What did you see?",
+                  "ja": "なにを みたの？",
+                  "reply": {
+                    "en": "A black bird! It had something shiny.",
+                    "ja": "くろい とり！ なにか ぴかぴかの ものを もってた。"
+                  }
+                },
+                {
+                  "en": "Really? What was it?",
+                  "ja": "ほんと？ なんだったの？",
+                  "reply": {
+                    "en": "A black bird! It had something shiny.",
+                    "ja": "くろい とり！ なにか ぴかぴかの ものを もってた。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "That black bird might be a crow! Ask me one more question!",
+                "ja": "その くろい とりは カラス かもしれないね！ もう 1つ しつもんして！"
+              },
+              "answers": [
+                {
+                  "en": "Do you know where Cora is?",
+                  "ja": "コーラが どこに いるか しってる？",
+                  "reply": {
+                    "en": "Sorry, I don't know. Maybe she's by the lake.",
+                    "ja": "ごめんね、しらないの。みずうみの そばかも。"
+                  }
+                },
+                {
+                  "en": "Do you know where the crow is?",
+                  "ja": "その カラスが どこに いるか しってる？",
+                  "reply": {
+                    "en": "Sorry, I don't know. Maybe she's by the lake.",
+                    "ja": "ごめんね、しらないの。みずうみの そばかも。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Pip, and I'm the detective. What did you see?",
+                "ja": "こんどは こうたい！ きみが ピップで、わたしが たんてい。なにを みたの？"
+              },
+              "answers": [
+                {
+                  "en": "I saw a black bird near the lake.",
+                  "ja": "みずうみの ちかくで くろい とりを みたよ。",
+                  "reply": {
+                    "en": "Near the lake? That's a big clue!",
+                    "ja": "みずうみの ちかく？ おおきな てがかりだね！"
+                  }
+                },
+                {
+                  "en": "I saw a black bird. It had something shiny!",
+                  "ja": "くろい とりを みたよ。なにか ぴかぴかの ものを もってた！",
+                  "reply": {
+                    "en": "Something shiny? That's a big clue!",
+                    "ja": "ぴかぴかの もの？ おおきな てがかりだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "One more question. Do you know where the crown is?",
+                "ja": "もう 1つ しつもん。おうかんが どこに あるか しってる？"
+              },
+              "answers": [
+                {
+                  "en": "No. Sorry, I don't know.",
+                  "ja": "ううん。ごめんね、しらないの。",
+                  "reply": {
+                    "en": "OK. Thank you for your help!",
+                    "ja": "わかった。てつだって くれて ありがとう！"
+                  }
+                },
+                {
+                  "en": "No, I don't. Maybe it's in a nest!",
+                  "ja": "ううん、しらない。すの なかに あるのかも！",
+                  "reply": {
+                    "en": "In a nest? Interesting!",
+                    "ja": "すの なか？ おもしろいね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's switch back! I'm Riko again. Let's go to the lake and look!",
+            "ja": "やくを もどそう！ わたしは リコに もどるね。みずうみに さがしに いこう！"
+          }
         }
       },
       "recap": {
@@ -7244,12 +9162,165 @@
         ],
         "aiTask": {
           "goalJa": "キコと てがかりを ならべよう。Clue 1: ～. Clue 2: ～. と いって、It might be ～. / It can't be ～. で りゆうと いっしょに かんがえを いおう",
-          "starterEn": "My cookie is gone! There are crumbs on the floor and a small paw print on the table. Can you make a clue list with me?",
+          "starterEn": "Let's make a clue board! What clues do we have?",
           "targetExpressions": [
             "Clue 1: wet footprints. Clue 2: a blue feather.",
             "The footprints go to the lake.",
             "It might be Pip, but it can't be Mr. Mole."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's make a clue board! What clues do we have?",
+                "ja": "てがかりボードを つくろう！ どんな てがかりが ある？"
+              },
+              "answers": [
+                {
+                  "en": "Clue 1: wet footprints. Clue 2: a blue feather.",
+                  "ja": "てがかり 1：ぬれた あしあと。てがかり 2：あおい はね。",
+                  "reply": {
+                    "en": "OK! I'll put them on the board.",
+                    "ja": "よし！ ボードに はるね。"
+                  }
+                },
+                {
+                  "en": "We have wet footprints and a blue feather.",
+                  "ja": "ぬれた あしあとと あおい はねが あるよ。",
+                  "reply": {
+                    "en": "OK! I'll put them on the board.",
+                    "ja": "よし！ ボードに はるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at the footprints. They have three toes! What animal has three toes?",
+                "ja": "あしあとを みて。ゆびが 3ぼん あるよ！ ゆびが 3ぼんの どうぶつって なに？"
+              },
+              "answers": [
+                {
+                  "en": "A bird has three toes!",
+                  "ja": "とりは ゆびが 3ぼん だよ！",
+                  "reply": {
+                    "en": "Right! They're bird footprints.",
+                    "ja": "そのとおり！ とりの あしあと だね。"
+                  }
+                },
+                {
+                  "en": "Birds do!",
+                  "ja": "とり だよ！",
+                  "reply": {
+                    "en": "Right! They're bird footprints.",
+                    "ja": "そのとおり！ とりの あしあと だね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's follow the footprints. Look! What do you see?",
+                "ja": "あしあとを たどって みよう。みて！ なにが みえる？"
+              },
+              "answers": [
+                {
+                  "en": "The footprints go to the lake.",
+                  "ja": "あしあとは みずうみに つづいてる。",
+                  "reply": {
+                    "en": "Yes! Let's add that to the board.",
+                    "ja": "うん！ それも ボードに たそう。"
+                  }
+                },
+                {
+                  "en": "They go to the water!",
+                  "ja": "みずの ほうに つづいてる！",
+                  "reply": {
+                    "en": "Yes! Let's add that to the board.",
+                    "ja": "うん！ それも ボードに たそう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Mr. Mole has big paws. Is it Mr. Mole?",
+                "ja": "モグラさんは おおきな てを してるよ。モグラさん かな？"
+              },
+              "answers": [
+                {
+                  "en": "No. It might be Pip, but it can't be Mr. Mole.",
+                  "ja": "ちがう。ピップ かもしれないけど、モグラさんの はずが ない。",
+                  "reply": {
+                    "en": "Right! Mr. Mole doesn't have three toes.",
+                    "ja": "そうだね！ モグラさんの ゆびは 3ぼん じゃない。"
+                  }
+                },
+                {
+                  "en": "No! Mr. Mole has paws, not three toes.",
+                  "ja": "ちがう！ モグラさんの あしは ゆびが 3ぼん じゃないよ。",
+                  "reply": {
+                    "en": "Right! So it's not Mr. Mole.",
+                    "ja": "そうだね！ だから モグラさん じゃない。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Pip is blue, and the feather is blue. Is it Pip?",
+                "ja": "ピップは あおくて、はねも あおい。ピップ かな？"
+              },
+              "answers": [
+                {
+                  "en": "Maybe. But let's check every clue.",
+                  "ja": "かもね。でも てがかりを ぜんぶ たしかめよう。",
+                  "reply": {
+                    "en": "You're right. Let's not decide too fast.",
+                    "ja": "そうだね。いそいで きめないで おこう。"
+                  }
+                },
+                {
+                  "en": "I'm not sure. He was singing at three.",
+                  "ja": "わからない。3じには うたを うたってたって。",
+                  "reply": {
+                    "en": "You're right. Let's not decide too fast.",
+                    "ja": "そうだね。いそいで きめないで おこう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Our clue board is getting big! Which clue do you like best?",
+                "ja": "てがかりボードが おおきく なって きたね！ どの てがかりが いちばん すき？"
+              },
+              "answers": [
+                {
+                  "en": "I like the blue feather clue.",
+                  "ja": "あおい はねの てがかりが すき。",
+                  "reply": {
+                    "en": "Me too! It's a great clue.",
+                    "ja": "わたしも！ すごい てがかり だよね。"
+                  }
+                },
+                {
+                  "en": "I like the bird footprints!",
+                  "ja": "とりの あしあとが すき！",
+                  "reply": {
+                    "en": "Me too! Three toes is a great clue.",
+                    "ja": "わたしも！ ゆびが 3ぼんって すごい てがかり だよね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Good detectives check every clue. Let's find more tomorrow!",
+            "ja": "いい たんていは てがかりを ぜんぶ たしかめるんだ。あしたも さがそう！"
+          }
         }
       },
       "recap": {
@@ -7751,12 +9822,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモの なぞなぞに こたえよう。こたえが わかったら It's a ～! と いって、じぶんも It has ～, but it can't ～. の なぞなぞを 1つ だそう",
-          "starterEn": "Here's a riddle for you. It has teeth, but it can't eat. You use it on your hair. What is it?",
+          "starterEn": "Look at the stone door! There are words on it. Can you read them?",
           "targetExpressions": [
             "It has four legs, but it can't walk.",
             "What is it? ― It's a table!",
             "Here's another riddle."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look at the stone door! There are words on it. Can you read them?",
+                "ja": "いしの とびらを みて！ ことばが かいて あるよ。よめる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! It has four legs, but it can't walk.",
+                  "ja": "うん！ あしが 4ほん あるけど、あるけない。",
+                  "reply": {
+                    "en": "Four legs, but it can't walk? A sleeping cat?",
+                    "ja": "あしが 4ほん あるのに あるけない？ ねてる ネコ？"
+                  }
+                },
+                {
+                  "en": "Sure! It says, it has four legs, but it can't walk.",
+                  "ja": "いいよ！「あしが 4ほん あるけど、あるけない」って かいて ある。",
+                  "reply": {
+                    "en": "Four legs, but it can't walk? A sleeping cat?",
+                    "ja": "あしが 4ほん あるのに あるけない？ ねてる ネコ？"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Wait, a cat can walk! What is it?",
+                "ja": "まって、ネコは あるけるよね！ なに かな？"
+              },
+              "answers": [
+                {
+                  "en": "It's a table!",
+                  "ja": "テーブル だよ！",
+                  "reply": {
+                    "en": "A table! Yes! Look, the door is opening!",
+                    "ja": "テーブル！ そうだ！ みて、とびらが あいて いく！"
+                  }
+                },
+                {
+                  "en": "It's a chair!",
+                  "ja": "いす だよ！",
+                  "reply": {
+                    "en": "A chair? Good answer! Look, the door is opening!",
+                    "ja": "いす？ いい こたえ！ みて、とびらが あいて いく！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "There's one more door. You read the riddle, and I'll guess!",
+                "ja": "もう 1つ とびらが あるよ。きみが なぞなぞを よんで、ぼくが あてるね！"
+              },
+              "answers": [
+                {
+                  "en": "Here's another riddle. It has keys, but it can't open a door. What is it?",
+                  "ja": "もう 1つ なぞなぞ だよ。かぎが あるけど、ドアは あけられない。なーんだ？",
+                  "reply": {
+                    "en": "Keys, but no door? Is it a piano?",
+                    "ja": "かぎが あるのに ドアが あけられない？ ピアノ？"
+                  }
+                },
+                {
+                  "en": "Here's another riddle. It has a face, but no eyes. What is it?",
+                  "ja": "もう 1つ なぞなぞ だよ。かおが あるけど、めが ない。なーんだ？",
+                  "reply": {
+                    "en": "A face, but no eyes? Is it a clock?",
+                    "ja": "かおが あるのに めが ない？ とけい？"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Am I right? Tell me!",
+                "ja": "あたり？ おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "Yes! That's right!",
+                  "ja": "うん！ あたり！",
+                  "reply": {
+                    "en": "Yay! I'm so happy!",
+                    "ja": "やった！ すごく うれしい！"
+                  }
+                },
+                {
+                  "en": "Yes! You're so smart!",
+                  "ja": "うん！ すごく かしこいね！",
+                  "reply": {
+                    "en": "Yay! I'm so happy!",
+                    "ja": "やった！ すごく うれしい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I love riddles! Do you want to make more riddles with me?",
+                "ja": "なぞなぞ だいすき！ ぼくと もっと なぞなぞを つくらない？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Let's make lots of riddles!",
+                  "ja": "うん！ なぞなぞを たくさん つくろう！",
+                  "reply": {
+                    "en": "Hooray! Let's write them down!",
+                    "ja": "やったー！ かいて おこう！"
+                  }
+                },
+                {
+                  "en": "Yes, I do! Riddles are fun!",
+                  "ja": "うん、つくりたい！ なぞなぞって たのしい！",
+                  "reply": {
+                    "en": "Hooray! Let's write them down!",
+                    "ja": "やったー！ かいて おこう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "You're a great riddle solver! The door is open. Let's go in!",
+            "ja": "きみは なぞときの めいじんだね！ とびらが あいたよ。はいろう！"
+          }
         }
       },
       "recap": {
@@ -8265,12 +10465,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルに なぞなぞを だして もらおう。わからない ときは Let me think. / Give me a hint, please. と いって、こたえを いおう",
-          "starterEn": "I have a riddle for you. The more you take away, the bigger I get. What am I?",
+          "starterEn": "Here's a riddle from the door. The more you take, the more you leave behind. What am I?",
           "targetExpressions": [
             "The more you take, the more you leave behind.",
             "What am I? ― Footsteps!",
             "Let me think. Give me a hint, please."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Here's a riddle from the door. The more you take, the more you leave behind. What am I?",
+                "ja": "とびらの なぞなぞ だよ。とれば とるほど、うしろに のこして いく。なーんだ？"
+              },
+              "answers": [
+                {
+                  "en": "Let me think. Give me a hint, please.",
+                  "ja": "かんがえさせて。ヒントを ちょうだい。",
+                  "reply": {
+                    "en": "OK! You make me with your feet.",
+                    "ja": "いいよ！ あしで つくるもの だよ。"
+                  }
+                },
+                {
+                  "en": "Let me think. Is it food?",
+                  "ja": "かんがえさせて。たべもの？",
+                  "reply": {
+                    "en": "No, it isn't. Here's a hint. You make me with your feet.",
+                    "ja": "ちがうよ。ヒントね。あしで つくるもの だよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look behind us. Do you see something on the ground?",
+                "ja": "うしろを みて。じめんに なにか みえる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Footsteps! The answer is footsteps!",
+                  "ja": "うん！ あしあと！ こたえは あしあと だ！",
+                  "reply": {
+                    "en": "Yes! We leave them behind us.",
+                    "ja": "そう！ うしろに のこして いくよね。"
+                  }
+                },
+                {
+                  "en": "Yes, I see our footprints!",
+                  "ja": "うん、わたしたちの あしあとが みえる！",
+                  "reply": {
+                    "en": "Yes! We leave them behind us.",
+                    "ja": "そう！ うしろに のこして いくよね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You read the riddle to me. Go!",
+                "ja": "こんどは こうたい！ きみが ぼくに なぞなぞを よんで。どうぞ！"
+              },
+              "answers": [
+                {
+                  "en": "The more you take, the more you leave behind.",
+                  "ja": "とれば とるほど、うしろに のこして いく。",
+                  "reply": {
+                    "en": "That's a hard one!",
+                    "ja": "それは むずかしいね！"
+                  }
+                },
+                {
+                  "en": "The more you take, the more you leave behind. What am I?",
+                  "ja": "とれば とるほど、うしろに のこして いく。なーんだ？",
+                  "reply": {
+                    "en": "That's a hard one!",
+                    "ja": "それは むずかしいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can I have a hint, please?",
+                "ja": "ヒントを もらえる？"
+              },
+              "answers": [
+                {
+                  "en": "OK! You make me with your feet.",
+                  "ja": "いいよ！ あしで つくるもの だよ。",
+                  "reply": {
+                    "en": "With my feet? Footsteps!",
+                    "ja": "あしで？ あしあと だ！"
+                  }
+                },
+                {
+                  "en": "Sure! Look behind you!",
+                  "ja": "いいよ！ うしろを みて！",
+                  "reply": {
+                    "en": "Behind me? Footsteps!",
+                    "ja": "うしろ？ あしあと だ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "That was fun! Do you know another riddle?",
+                "ja": "たのしかった！ ほかの なぞなぞも しってる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! What has four legs, but can't walk?",
+                  "ja": "うん！ あしが 4ほん あるけど、あるけないものは なーんだ？",
+                  "reply": {
+                    "en": "A table! I know that one.",
+                    "ja": "テーブル！ それ しってる。"
+                  }
+                },
+                {
+                  "en": "No, not now. Let me think about it.",
+                  "ja": "ううん、いまは ない。かんがえて みるね。",
+                  "reply": {
+                    "en": "OK! Tell me later.",
+                    "ja": "わかった！ あとで おしえてね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Riddles are so much fun! Let's open the next door.",
+            "ja": "なぞなぞって すごく たのしい！ つぎの とびらを あけよう。"
+          }
         }
       },
       "recap": {
@@ -8773,12 +11102,141 @@
         ],
         "aiTask": {
           "goalJa": "リコと へやの ようすを くわしく はなそう。big の かわりに huge / giant、small の かわりに tiny を つかって せつめいしよう",
-          "starterEn": "I'm in a strange garden. There's a very big flower and a very small door. Can you describe it with better words?",
+          "starterEn": "We're in a new room! What's in front of us?",
           "targetExpressions": [
             "It's a huge rock with a tiny hole.",
             "Look at that giant mushroom!",
             "The hole is too small for me."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "We're in a new room! What's in front of us?",
+                "ja": "あたらしい へやに きたよ！ めの まえには なにが ある？"
+              },
+              "answers": [
+                {
+                  "en": "It's a huge rock with a tiny hole.",
+                  "ja": "ちいさな あなが ある、とても おおきな いわ だよ。",
+                  "reply": {
+                    "en": "Wow! It's taller than a house!",
+                    "ja": "わあ！ いえより たかいね！"
+                  }
+                },
+                {
+                  "en": "There's a huge rock!",
+                  "ja": "とても おおきな いわが ある！",
+                  "reply": {
+                    "en": "Wow! It's taller than a house!",
+                    "ja": "わあ！ いえより たかいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look around the room. What else can you see?",
+                "ja": "へやを みまわして みて。ほかに なにが みえる？"
+              },
+              "answers": [
+                {
+                  "en": "Look at that giant mushroom!",
+                  "ja": "あの きょだいな キノコを みて！",
+                  "reply": {
+                    "en": "A giant mushroom! Don't eat it!",
+                    "ja": "きょだいな キノコ！ たべちゃ だめだよ！"
+                  }
+                },
+                {
+                  "en": "I see tiny flowers on the wall!",
+                  "ja": "かべに とても ちいさな はなが みえる！",
+                  "reply": {
+                    "en": "Tiny flowers! They're so cute!",
+                    "ja": "ちいさな はな！ すごく かわいい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "There's a hole in the rock. Can you go through it?",
+                "ja": "いわに あなが あるよ。とおりぬけられる？"
+              },
+              "answers": [
+                {
+                  "en": "No. The hole is too small for me.",
+                  "ja": "むり。あなが わたしには ちいさすぎる。",
+                  "reply": {
+                    "en": "Too bad! Let's look closely at it.",
+                    "ja": "ざんねん！ よく みて みよう。"
+                  }
+                },
+                {
+                  "en": "No, I can't. It's too tiny!",
+                  "ja": "ううん、むり。ちいさすぎるよ！",
+                  "reply": {
+                    "en": "Too bad! Let's look closely at it.",
+                    "ja": "ざんねん！ よく みて みよう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! The hole has a strange shape. What does it look like?",
+                "ja": "みて！ あなが へんな かたちを してる。なにに みえる？"
+              },
+              "answers": [
+                {
+                  "en": "It looks like a key!",
+                  "ja": "かぎみたいに みえる！",
+                  "reply": {
+                    "en": "A key! Wait, we have a gold key!",
+                    "ja": "かぎ！ まって、わたしたち きんの かぎを もってる！"
+                  }
+                },
+                {
+                  "en": "It's shaped like a key!",
+                  "ja": "かぎの かたちを してる！",
+                  "reply": {
+                    "en": "Yes! Wait, we have a gold key!",
+                    "ja": "ほんとだ！ まって、わたしたち きんの かぎを もってる！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's try it! Can you put it in the hole?",
+                "ja": "ためして みよう！ あなに いれて くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Click! The huge rock is moving!",
+                  "ja": "いいよ！ カチッ！ おおきな いわが うごいてる！",
+                  "reply": {
+                    "en": "It's opening! Hooray!",
+                    "ja": "あいて いく！ やったー！"
+                  }
+                },
+                {
+                  "en": "OK! Wow, it fits!",
+                  "ja": "うん！ わあ、ぴったり！",
+                  "reply": {
+                    "en": "Yes! The rock is opening!",
+                    "ja": "ほんとだ！ いわが あいて いく！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Huge, tiny, giant. You used great words today!",
+            "ja": "とても おおきい、とても ちいさい、きょだいな。きょうは すてきな ことばを つかったね！"
+          }
         }
       },
       "recap": {
@@ -9283,12 +11741,141 @@
         ],
         "aiTask": {
           "goalJa": "キコと なぞなぞを つくろう。どうぶつか たべものを 1つ きめて、It's ～. の ヒントを 3つ いって、キコに あてて もらおう",
-          "starterEn": "Let's play riddles! Think of an animal or a food. Give me three hints, and I'll guess.",
+          "starterEn": "Let's practice riddles for the contest! You go first. Give me two easy hints!",
           "targetExpressions": [
             "It's yellow. Monkeys love it.",
             "What is it? ― A banana!",
             "First, think of an answer. Then, write three hints."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's practice riddles for the contest! You go first. Give me two easy hints!",
+                "ja": "たいかいの ために なぞなぞの れんしゅうを しよう！ きみから どうぞ。かんたんな ヒントを 2つ ちょうだい！"
+              },
+              "answers": [
+                {
+                  "en": "It's yellow. Monkeys love it.",
+                  "ja": "きいろいよ。サルが だいすき。",
+                  "reply": {
+                    "en": "Yellow? Is it a lemon?",
+                    "ja": "きいろい？ レモン かな？"
+                  }
+                },
+                {
+                  "en": "It's yellow. You peel it, and you eat it.",
+                  "ja": "きいろいよ。かわを むいて たべるよ。",
+                  "reply": {
+                    "en": "Yellow? Is it a lemon?",
+                    "ja": "きいろい？ レモン かな？"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Am I right? What is it?",
+                "ja": "あたり？ なに？"
+              },
+              "answers": [
+                {
+                  "en": "No! It's a banana!",
+                  "ja": "ちがう！ バナナ だよ！",
+                  "reply": {
+                    "en": "A banana! Oh, of course!",
+                    "ja": "バナナ！ あ、そうか！"
+                  }
+                },
+                {
+                  "en": "Good try! But it's a banana.",
+                  "ja": "おしい！ でも バナナ だよ。",
+                  "reply": {
+                    "en": "A banana! Oh, of course!",
+                    "ja": "バナナ！ あ、そうか！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Easy riddles are fun, but contest riddles must be hard. How can we make one?",
+                "ja": "かんたんな なぞなぞも たのしいけど、たいかいの なぞなぞは むずかしく なくちゃ。どう やって つくる？"
+              },
+              "answers": [
+                {
+                  "en": "First, think of an answer. Then, write three hints.",
+                  "ja": "まず、こたえを きめる。それから、ヒントを 3つ かく。",
+                  "reply": {
+                    "en": "Good idea! Let's try it.",
+                    "ja": "いい かんがえ！ やって みよう。"
+                  }
+                },
+                {
+                  "en": "Make the first hint really difficult!",
+                  "ja": "さいしょの ヒントを すごく むずかしく するの！",
+                  "reply": {
+                    "en": "Good idea! Let's try it.",
+                    "ja": "いい かんがえ！ やって みよう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now make a new riddle! Tell me your hints, and then ask me.",
+                "ja": "あたらしい なぞなぞを つくって！ ヒントを いってから、わたしに きいてね。"
+              },
+              "answers": [
+                {
+                  "en": "It has a long nose. It's big and gray. What is it?",
+                  "ja": "はなが ながいよ。おおきくて はいいろ。なーんだ？",
+                  "reply": {
+                    "en": "An elephant! That's a fun riddle!",
+                    "ja": "ゾウ！ たのしい なぞなぞ！"
+                  }
+                },
+                {
+                  "en": "It's black and white. It eats bamboo. What is it?",
+                  "ja": "くろと しろだよ。ささを たべる。なーんだ？",
+                  "reply": {
+                    "en": "A panda! That's a fun riddle!",
+                    "ja": "パンダ！ たのしい なぞなぞ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Your riddles are good! What will you say at the contest?",
+                "ja": "きみの なぞなぞ、いいね！ たいかいでは なにを いう？"
+              },
+              "answers": [
+                {
+                  "en": "I'll say my new riddle!",
+                  "ja": "あたらしい なぞなぞを いうよ！",
+                  "reply": {
+                    "en": "I can't wait to hear it!",
+                    "ja": "きくのが たのしみ！"
+                  }
+                },
+                {
+                  "en": "I'll make a harder one!",
+                  "ja": "もっと むずかしいのを つくるよ！",
+                  "reply": {
+                    "en": "Wow! I can't wait!",
+                    "ja": "わあ！ たのしみ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's practice more. See you at the contest!",
+            "ja": "もっと れんしゅうしよう。たいかいで あおうね！"
+          }
         }
       },
       "recap": {
@@ -9798,12 +12385,165 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが Areの やくを するよ。ビリモと なぞなぞ たいかいを しよう。I'm ～. I have ～, but no ～. で なぞなぞを だして、Are you ～? に Yes, I am. / No, I'm not. で こたえよう",
-          "starterEn": "Welcome to the riddle contest! Please read your riddle first. I'll try to guess!",
+          "starterEn": "Welcome to the Riddle Contest! You're first. Tell me your riddle!",
           "targetExpressions": [
             "I'm round. I have a face, but no eyes.",
             "Are you a clock? ― Yes, I am!",
             "Here's a tiny hint. You look at me in the morning."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Welcome to the Riddle Contest! You're first. Tell me your riddle!",
+                "ja": "なぞなぞ たいかいへ ようこそ！ きみが いちばん。なぞなぞを だして！"
+              },
+              "answers": [
+                {
+                  "en": "I'm round. I have a face, but no eyes.",
+                  "ja": "わたしは まるいよ。かおが あるけど、めは ない。",
+                  "reply": {
+                    "en": "Round, with a face. Let me think!",
+                    "ja": "まるくて、かおが ある。かんがえさせて！"
+                  }
+                },
+                {
+                  "en": "I'm round. I have a face, but no eyes. What am I?",
+                  "ja": "わたしは まるいよ。かおが あるけど、めは ない。なーんだ？",
+                  "reply": {
+                    "en": "Round, with a face. Let me think!",
+                    "ja": "まるくて、かおが ある。かんがえさせて！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Are you a giant cookie?",
+                "ja": "きみは きょだいな クッキー？"
+              },
+              "answers": [
+                {
+                  "en": "No, I'm not! Here's a tiny hint. You look at me in the morning.",
+                  "ja": "ちがうよ！ ちょっとだけ ヒント。あさ わたしを みるよ。",
+                  "reply": {
+                    "en": "In the morning? Let me think!",
+                    "ja": "あさ？ かんがえさせて！"
+                  }
+                },
+                {
+                  "en": "No, I'm not! Here's a tiny hint. You look at me every day.",
+                  "ja": "ちがうよ！ ちょっとだけ ヒント。まいにち わたしを みるよ。",
+                  "reply": {
+                    "en": "Every day? Let me think!",
+                    "ja": "まいにち？ かんがえさせて！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Are you a clock?",
+                "ja": "きみは とけい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, I am!",
+                  "ja": "うん、そうだよ！",
+                  "reply": {
+                    "en": "Hooray! I get a point!",
+                    "ja": "やったー！ ぼくに 1てん！"
+                  }
+                },
+                {
+                  "en": "Yes, I am! You got it!",
+                  "ja": "うん、そうだよ！ あたり！",
+                  "reply": {
+                    "en": "Hooray! I get a point!",
+                    "ja": "やったー！ ぼくに 1てん！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now it's my turn! I'm very tall. I have two hands, but I can't clap. I say tick-tock. Ask me a question!",
+                "ja": "こんどは ぼくの ばん！ ぼくは とても せが たかいよ。てが 2つ あるけど、はくしゅは できない。チクタク って いうよ。しつもんして！"
+              },
+              "answers": [
+                {
+                  "en": "Are you a clock?",
+                  "ja": "きみは とけい？",
+                  "reply": {
+                    "en": "Yes, I am! A big, tall clock! You get a point!",
+                    "ja": "そうだよ！ おおきくて せの たかい とけい！ きみに 1てん！"
+                  }
+                },
+                {
+                  "en": "Are you a watch?",
+                  "ja": "きみは うでどけい？",
+                  "reply": {
+                    "en": "Close! I'm a big, tall clock! You get a point!",
+                    "ja": "おしい！ ぼくは おおきくて せの たかい とけい だよ！ きみに 1てん！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "One more! I'm white. I'm cold. Children make me in winter. What am I?",
+                "ja": "もう 1つ！ ぼくは しろいよ。つめたいよ。ふゆに こどもが つくるよ。なーんだ？"
+              },
+              "answers": [
+                {
+                  "en": "Are you a snowman?",
+                  "ja": "きみは ゆきだるま？",
+                  "reply": {
+                    "en": "Yes, I am! Great guess!",
+                    "ja": "そうだよ！ よく わかったね！"
+                  }
+                },
+                {
+                  "en": "You're a snowman!",
+                  "ja": "きみは ゆきだるま だね！",
+                  "reply": {
+                    "en": "That's right! Great guess!",
+                    "ja": "そのとおり！ よく わかったね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "That was so much fun! Do you want to play again?",
+                "ja": "すごく たのしかった！ また あそびたい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Let's play again!",
+                  "ja": "うん！ また あそぼう！",
+                  "reply": {
+                    "en": "Hooray! Tomorrow, then!",
+                    "ja": "やったー！ じゃあ、あしたね！"
+                  }
+                },
+                {
+                  "en": "Yes, I do! Riddles are fun!",
+                  "ja": "うん、あそびたい！ なぞなぞって たのしい！",
+                  "reply": {
+                    "en": "Hooray! Tomorrow, then!",
+                    "ja": "やったー！ じゃあ、あしたね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "You're a riddle star! What a fun contest!",
+            "ja": "きみは なぞなぞの スターだね！ たのしい たいかい だった！"
+          }
         }
       },
       "recap": {
@@ -10315,12 +13055,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルと 20 の しつもん ゲームを しよう。ハルが かんがえた どうぶつを Is it bigger than a box? / Can it fly? など はい・いいえの しつもんで あてよう",
-          "starterEn": "Let's play Twenty Questions! I'm thinking of an animal. Ask me yes or no questions.",
+          "starterEn": "Let's play Twenty Questions! I'm thinking of an animal. Ask me a yes or no question!",
           "targetExpressions": [
             "Is it bigger than a box?",
             "No, it isn't. It's smaller than a box.",
             "Can it fly? ― Yes, it can."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's play Twenty Questions! I'm thinking of an animal. Ask me a yes or no question!",
+                "ja": "20の しつもん ゲームを しよう！ ぼくは どうぶつを 1ぴき おもいうかべてるよ。はい・いいえで こたえる しつもんを して！"
+              },
+              "answers": [
+                {
+                  "en": "Is it bigger than a box?",
+                  "ja": "はこより おおきい？",
+                  "reply": {
+                    "en": "No, it isn't. It's quite small.",
+                    "ja": "ううん。けっこう ちいさいよ。"
+                  }
+                },
+                {
+                  "en": "Is it big?",
+                  "ja": "おおきい？",
+                  "reply": {
+                    "en": "No, it isn't. It's small.",
+                    "ja": "ううん。ちいさいよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Ask me another question!",
+                "ja": "べつの しつもんを して！"
+              },
+              "answers": [
+                {
+                  "en": "Can it fly?",
+                  "ja": "とべる？",
+                  "reply": {
+                    "en": "Yes, it can. It has big wings.",
+                    "ja": "うん、とべるよ。おおきな はねが あるんだ。"
+                  }
+                },
+                {
+                  "en": "Does it live in the sea?",
+                  "ja": "うみに すんでる？",
+                  "reply": {
+                    "en": "No, it doesn't. It lives in this cave!",
+                    "ja": "ううん。この どうくつに すんでるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "You're close! Ask me one more question!",
+                "ja": "おしい！ もう 1つ しつもんして！"
+              },
+              "answers": [
+                {
+                  "en": "Is it a bat?",
+                  "ja": "こうもり？",
+                  "reply": {
+                    "en": "Yes! You got it! It's a bat!",
+                    "ja": "そう！ あたり！ こうもり だよ！"
+                  }
+                },
+                {
+                  "en": "Does it sleep in the daytime?",
+                  "ja": "ひるまに ねむる？",
+                  "reply": {
+                    "en": "Yes, it does! It's a bat!",
+                    "ja": "うん、ねむるよ！ こうもり だよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You think of an animal, and I'll ask. Is it bigger than a box?",
+                "ja": "こんどは こうたい！ きみが どうぶつを おもいうかべて、ぼくが きくね。はこより おおきい？"
+              },
+              "answers": [
+                {
+                  "en": "No, it isn't. It's smaller than a box.",
+                  "ja": "ううん。はこより ちいさいよ。",
+                  "reply": {
+                    "en": "Smaller than a box! OK.",
+                    "ja": "はこより ちいさい！ わかった。"
+                  }
+                },
+                {
+                  "en": "Yes, it is. It's much bigger!",
+                  "ja": "うん。ずっと おおきいよ！",
+                  "reply": {
+                    "en": "Bigger than a box! OK.",
+                    "ja": "はこより おおきい！ わかった。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can it fly?",
+                "ja": "とべる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, it can.",
+                  "ja": "うん、とべるよ。",
+                  "reply": {
+                    "en": "It can fly! Let me think.",
+                    "ja": "とべるんだ！ かんがえさせて。"
+                  }
+                },
+                {
+                  "en": "No, it can't.",
+                  "ja": "ううん、とべないよ。",
+                  "reply": {
+                    "en": "It can't fly. Let me think.",
+                    "ja": "とべないんだ。かんがえさせて。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Twenty Questions is so fun! Let's play again later.",
+            "ja": "20の しつもん ゲーム、すごく たのしいね！ あとで また あそぼう。"
+          }
         }
       },
       "recap": {
@@ -10813,12 +13682,141 @@
         ],
         "aiTask": {
           "goalJa": "リコが みた どろぼうを Was the thief tall? / Did it have wings? など はい・いいえの しつもんで しぼりこもう。さいごに どんな どろぼうか まとめて いおう",
-          "starterEn": "I saw a mystery animal in the forest last night! I can only answer yes or no. Ask me questions!",
+          "starterEn": "Let's pretend I'm Bella the bat. I woke up and saw the thief! Ask me yes or no questions!",
           "targetExpressions": [
             "Was the thief tall?",
             "No, it wasn't. It was small.",
             "Did it have wings? ― Yes, it did."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Bella the bat. I woke up and saw the thief! Ask me yes or no questions!",
+                "ja": "わたしが こうもりの ベラって ことに しよう。おきたら どろぼうを みたの！ はい・いいえで こたえる しつもんを して！"
+              },
+              "answers": [
+                {
+                  "en": "Was the thief tall?",
+                  "ja": "どろぼうは せが たかかった？",
+                  "reply": {
+                    "en": "No! It was very small.",
+                    "ja": "ううん！ とても ちいさかったよ。"
+                  }
+                },
+                {
+                  "en": "Was the thief a person?",
+                  "ja": "どろぼうは にんげん だった？",
+                  "reply": {
+                    "en": "No, it wasn't! It was very small.",
+                    "ja": "ううん、ちがう！ とても ちいさかったよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Ask me one more question!",
+                "ja": "もう 1つ しつもんして！"
+              },
+              "answers": [
+                {
+                  "en": "Did it have wings?",
+                  "ja": "はねは あった？",
+                  "reply": {
+                    "en": "Yes, it did! And it had shiny eyes.",
+                    "ja": "うん、あったよ！ それに ぴかぴかの めを してた。"
+                  }
+                },
+                {
+                  "en": "Did it have a long tail?",
+                  "ja": "ながい しっぽは あった？",
+                  "reply": {
+                    "en": "No, it didn't. But it had wings and shiny eyes.",
+                    "ja": "ううん、なかった。でも はねが あって、ぴかぴかの めを してた。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So, what do you think? What kind of thief is it?",
+                "ja": "じゃあ、どう おもう？ どんな どろぼう かな？"
+              },
+              "answers": [
+                {
+                  "en": "It's small, and it has wings. It can fly!",
+                  "ja": "ちいさくて、はねが ある。とべるんだ！",
+                  "reply": {
+                    "en": "Maybe! That's a good idea.",
+                    "ja": "そうかも！ いい かんがえ だね。"
+                  }
+                },
+                {
+                  "en": "It might be a bird!",
+                  "ja": "とり かもしれない！",
+                  "reply": {
+                    "en": "Maybe! That's a good idea.",
+                    "ja": "そうかも！ いい かんがえ だね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! I'm the detective, and you're Bella. Was the thief tall?",
+                "ja": "こんどは こうたい！ わたしが たんていで、きみが ベラ。どろぼうは せが たかかった？"
+              },
+              "answers": [
+                {
+                  "en": "No, it wasn't. It was small.",
+                  "ja": "ううん。ちいさかったよ。",
+                  "reply": {
+                    "en": "Small! Thank you.",
+                    "ja": "ちいさい！ ありがとう。"
+                  }
+                },
+                {
+                  "en": "No, it wasn't. It was very small.",
+                  "ja": "ううん。とても ちいさかったよ。",
+                  "reply": {
+                    "en": "Very small! Thank you.",
+                    "ja": "とても ちいさい！ ありがとう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Did it have wings?",
+                "ja": "はねは あった？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, it did.",
+                  "ja": "うん、あったよ。",
+                  "reply": {
+                    "en": "Wings! That's a big clue.",
+                    "ja": "はね！ おおきな てがかりだね。"
+                  }
+                },
+                {
+                  "en": "Yes, it did. Black wings!",
+                  "ja": "うん、あったよ。くろい はね！",
+                  "reply": {
+                    "en": "Black wings! That's a big clue.",
+                    "ja": "くろい はね！ おおきな てがかりだね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's switch back! I'm Riko again. Our list of suspects is getting shorter!",
+            "ja": "やくを もどそう！ わたしは リコに もどるね。ようぎしゃの リストが みじかく なって きたね！"
+          }
         }
       },
       "recap": {
@@ -11329,12 +14327,141 @@
         ],
         "aiTask": {
           "goalJa": "キコが「ネコが ケーキを たべた」と すいりするよ。It can't be the cat. ＋ りゆう で はんろんしよう。Why do you think so? / Are you sure? も つかおう",
-          "starterEn": "Someone ate the cake! I think it was the cat. It was in the kitchen this morning.",
+          "starterEn": "Let's pretend I'm Pip the bluebird. I think Haru took the crown! He touched the glass box yesterday. What do you think?",
           "targetExpressions": [
             "It can't be Haru.",
             "He was with me.",
             "Are you sure? ― Yes. We were at the waterfall together."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Pip the bluebird. I think Haru took the crown! He touched the glass box yesterday. What do you think?",
+                "ja": "わたしが あおい とりの ピップって ことに しよう。ハルが おうかんを とったと おもう！ きのう ガラスの はこを さわってたもん。きみは どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "It can't be Haru. He was with me.",
+                  "ja": "ハルの はずが ない。わたしと いっしょに いたもん。",
+                  "reply": {
+                    "en": "Really?",
+                    "ja": "ほんと？"
+                  }
+                },
+                {
+                  "en": "It can't be Haru! He's our friend.",
+                  "ja": "ハルの はずが ない！ わたしたちの ともだち だもん。",
+                  "reply": {
+                    "en": "Really?",
+                    "ja": "ほんと？"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Are you sure?",
+                "ja": "ほんとに？"
+              },
+              "answers": [
+                {
+                  "en": "Yes. We were at the waterfall together.",
+                  "ja": "うん。いっしょに たきに いたんだ。",
+                  "reply": {
+                    "en": "At the waterfall? Oh, I see.",
+                    "ja": "たきに？ そっか、わかった。"
+                  }
+                },
+                {
+                  "en": "Yes! He was with me at three o'clock.",
+                  "ja": "うん！ 3じには わたしと いっしょ だったよ。",
+                  "reply": {
+                    "en": "At three o'clock? Oh, I see.",
+                    "ja": "3じに？ そっか、わかった。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Then it must be Riko! She loves shiny things!",
+                "ja": "じゃあ、きっと リコだ！ ぴかぴかの ものが すき だもん。"
+              },
+              "answers": [
+                {
+                  "en": "Are you sure? She was with us, too.",
+                  "ja": "ほんとに？ リコも わたしたちと いっしょ だったよ。",
+                  "reply": {
+                    "en": "Oh! Then who did it?",
+                    "ja": "えっ！ じゃあ だれが やったの？"
+                  }
+                },
+                {
+                  "en": "It can't be Riko. She was at the waterfall, too.",
+                  "ja": "リコの はずが ない。リコも たきに いたもん。",
+                  "reply": {
+                    "en": "Oh! Then who did it?",
+                    "ja": "えっ！ じゃあ だれが やったの？"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! I'm the detective, and you're Pip. Where were you at three o'clock?",
+                "ja": "こんどは こうたい！ わたしが たんていで、きみが ピップ。3じに どこに いたの？"
+              },
+              "answers": [
+                {
+                  "en": "I was singing by the waterfall.",
+                  "ja": "たきの そばで うたってたよ。",
+                  "reply": {
+                    "en": "Then it can't be Pip, either.",
+                    "ja": "じゃあ ピップの はずも ないね。"
+                  }
+                },
+                {
+                  "en": "I was at the waterfall all afternoon.",
+                  "ja": "ごご ずっと たきに いたよ。",
+                  "reply": {
+                    "en": "Then it can't be Pip, either.",
+                    "ja": "じゃあ ピップの はずも ないね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So, who did it? What do you think?",
+                "ja": "じゃあ、だれが やったの？ どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "I'm not sure. Let's look for more clues.",
+                  "ja": "わからない。もっと てがかりを さがそう。",
+                  "reply": {
+                    "en": "Good idea. Let's keep looking.",
+                    "ja": "いい かんがえ。さがしつづけよう。"
+                  }
+                },
+                {
+                  "en": "It might be the crow!",
+                  "ja": "カラス かもしれない！",
+                  "reply": {
+                    "en": "The crow? Maybe! Let's check.",
+                    "ja": "カラス？ そうかも！ しらべよう。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's switch back! I'm Kiko again. Good detectives always give reasons!",
+            "ja": "やくを もどそう！ わたしは キコに もどるね。いい たんていは いつも りゆうを いうんだよ！"
+          }
         }
       },
       "recap": {
@@ -11845,12 +14972,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモの だす てがかりを きいて、だれが やったか あてよう。The thief was ～! と いって、It loves ～. の ように りゆうも いおう",
-          "starterEn": "Here's a mystery! Someone took the fish from the kitchen. Clue 1: there are wet paw prints. Clue 2: there's orange fur on the floor. Who was the thief?",
+          "starterEn": "I have three clues! The footprints have three toes. There's a blue feather. And the thief loves shiny things. Who did it?",
           "targetExpressions": [
             "The thief was the crow!",
             "It loves shiny things.",
             "How did you know? ― Crow feathers look blue in the lamp light."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "I have three clues! The footprints have three toes. There's a blue feather. And the thief loves shiny things. Who did it?",
+                "ja": "てがかりが 3つ あるよ！ あしあとは ゆびが 3ぼん。あおい はねが ある。それに どろぼうは ぴかぴかの ものが すき。だれが やったと おもう？"
+              },
+              "answers": [
+                {
+                  "en": "The thief was the crow!",
+                  "ja": "どろぼうは カラス だったんだ！",
+                  "reply": {
+                    "en": "The crow? But the feather is blue!",
+                    "ja": "カラス？ でも はねは あおいよ！"
+                  }
+                },
+                {
+                  "en": "It must be the crow!",
+                  "ja": "きっと カラス だよ！",
+                  "reply": {
+                    "en": "The crow? But the feather is blue!",
+                    "ja": "カラス？ でも はねは あおいよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Crows are black. Why is the feather blue?",
+                "ja": "カラスは くろいよ。どうして はねが あおいの？"
+              },
+              "answers": [
+                {
+                  "en": "Because crow feathers look blue in the lamp light.",
+                  "ja": "カラスの はねは ランプの ひかりで あおく みえるから。",
+                  "reply": {
+                    "en": "Oh, I see! That's clever!",
+                    "ja": "あっ、なるほど！ かしこいね！"
+                  }
+                },
+                {
+                  "en": "It's the lamp light! Black looks blue in it.",
+                  "ja": "ランプの ひかりの せい だよ！ くろが あおく みえるの。",
+                  "reply": {
+                    "en": "Oh, I see! That's clever!",
+                    "ja": "あっ、なるほど！ かしこいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I know something, too! The crown is in Cora's nest!",
+                "ja": "ぼくも しってる ことが あるよ！ おうかんは コーラの すの なかに あるんだ！"
+              },
+              "answers": [
+                {
+                  "en": "How did you know?",
+                  "ja": "どうして わかったの？",
+                  "reply": {
+                    "en": "I saw something shiny in her nest!",
+                    "ja": "コーラの すの なかに ぴかぴかの ものが みえたんだ！"
+                  }
+                },
+                {
+                  "en": "Really? Let's go and look!",
+                  "ja": "ほんと？ みに いこう！",
+                  "reply": {
+                    "en": "OK! Look, there it is!",
+                    "ja": "うん！ みて、あそこに ある！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why did the crow take the crown? What do you think?",
+                "ja": "どうして カラスは おうかんを とったのかな？ どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "It loves shiny things.",
+                  "ja": "ぴかぴかの ものが すき なんだよ。",
+                  "reply": {
+                    "en": "That's right! The crown is very shiny.",
+                    "ja": "そのとおり！ おうかんは すごく ぴかぴか だもんね。"
+                  }
+                },
+                {
+                  "en": "Because it loves shiny things!",
+                  "ja": "ぴかぴかの ものが すき だから！",
+                  "reply": {
+                    "en": "That's right! The crown is very shiny.",
+                    "ja": "そのとおり！ おうかんは すごく ぴかぴか だもんね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I'll be Cora now. I only wanted to watch it shine. I'm sorry.",
+                "ja": "こんどは ぼくが コーラに なるね。ひかるのを みたかった だけなの。ごめんなさい。"
+              },
+              "answers": [
+                {
+                  "en": "That's OK. But next time, please ask first.",
+                  "ja": "いいよ。でも こんどは さきに きいてね。",
+                  "reply": {
+                    "en": "I will! Here's the crown.",
+                    "ja": "そうする！ はい、おうかん。"
+                  }
+                },
+                {
+                  "en": "It's OK. Please give it back to Luma.",
+                  "ja": "だいじょうぶ。ルーマに かえしてね。",
+                  "reply": {
+                    "en": "I will! Here's the crown.",
+                    "ja": "そうする！ はい、おうかん。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's switch back! I'm Birimo again. Mystery solved!",
+            "ja": "やくを もどそう！ ぼくは ビリモに もどるよ。なぞが とけた！"
+          }
         }
       },
       "recap": {
@@ -12352,12 +15608,165 @@
         ],
         "aiTask": {
           "goalJa": "ハルに きえた おうかんの なぞを せつめいしよう。First, we found ～. Then, ～. So, ～. の じゅんばんで はなし、ハルの しつもんに こたえよう",
-          "starterEn": "I heard you solved a mystery in the cave! What happened? Can you tell me from the beginning?",
+          "starterEn": "Let's give our report about the crown! How did it start?",
           "targetExpressions": [
             "First, we found wet footprints.",
             "Then, we found a blue feather.",
             "So, the thief was the crow."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's give our report about the crown! How did it start?",
+                "ja": "おうかんの じけんの はっぴょうを しよう！ どう はじまった？"
+              },
+              "answers": [
+                {
+                  "en": "First, we found wet footprints.",
+                  "ja": "まず、ぬれた あしあとを みつけた。",
+                  "reply": {
+                    "en": "Wet footprints! They had three toes.",
+                    "ja": "ぬれた あしあと！ ゆびが 3ぼん だったね。"
+                  }
+                },
+                {
+                  "en": "First, we found wet footprints near the box.",
+                  "ja": "まず、はこの ちかくで ぬれた あしあとを みつけた。",
+                  "reply": {
+                    "en": "Wet footprints! They had three toes.",
+                    "ja": "ぬれた あしあと！ ゆびが 3ぼん だったね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What did we find next?",
+                "ja": "つぎに なにを みつけた？"
+              },
+              "answers": [
+                {
+                  "en": "Then, we found a blue feather.",
+                  "ja": "それから、あおい はねを みつけた。",
+                  "reply": {
+                    "en": "Yes! It was next to the glass box.",
+                    "ja": "うん！ ガラスの はこの よこに あったね。"
+                  }
+                },
+                {
+                  "en": "Then, we found a blue feather by the glass box.",
+                  "ja": "それから、ガラスの はこの そばで あおい はねを みつけた。",
+                  "reply": {
+                    "en": "Yes! That was a big clue.",
+                    "ja": "うん！ おおきな てがかり だったね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Pip has blue feathers. Was it Pip?",
+                "ja": "ピップは はねが あおいよ。ピップ だったの？"
+              },
+              "answers": [
+                {
+                  "en": "No. It can't be Pip. He was singing by the waterfall.",
+                  "ja": "ちがう。ピップの はずが ない。たきの そばで うたってたもん。",
+                  "reply": {
+                    "en": "Right!",
+                    "ja": "そのとおり！"
+                  }
+                },
+                {
+                  "en": "No, it wasn't. He was at the waterfall.",
+                  "ja": "ちがうよ。ピップは たきに いたもん。",
+                  "reply": {
+                    "en": "Right!",
+                    "ja": "そのとおり！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So, who was the thief?",
+                "ja": "じゃあ、どろぼうは だれ だった？"
+              },
+              "answers": [
+                {
+                  "en": "So, the thief was the crow.",
+                  "ja": "だから、どろぼうは カラス だった。",
+                  "reply": {
+                    "en": "The crow! But crows are black.",
+                    "ja": "カラス！ でも カラスは くろいよ。"
+                  }
+                },
+                {
+                  "en": "So, the thief was Cora the crow!",
+                  "ja": "だから、どろぼうは カラスの コーラ だった！",
+                  "reply": {
+                    "en": "Cora! But crows are black.",
+                    "ja": "コーラ！ でも カラスは くろいよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why was the feather blue?",
+                "ja": "どうして はねが あおかったの？"
+              },
+              "answers": [
+                {
+                  "en": "Because crow feathers look blue in the lamp light.",
+                  "ja": "カラスの はねは ランプの ひかりで あおく みえるから。",
+                  "reply": {
+                    "en": "Yes! Mystery solved.",
+                    "ja": "そう！ なぞが とけた。"
+                  }
+                },
+                {
+                  "en": "It's the lamp light! It makes black look blue.",
+                  "ja": "ランプの ひかりの せい だよ！ くろが あおく みえるの。",
+                  "reply": {
+                    "en": "Yes! Mystery solved.",
+                    "ja": "そう！ なぞが とけた。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Everyone is listening. Say the report one more time!",
+                "ja": "みんなが きいてるよ。もう いちど はっぴょうして！"
+              },
+              "answers": [
+                {
+                  "en": "First, we found wet footprints. Then, we found a blue feather.",
+                  "ja": "まず、ぬれた あしあとを みつけた。それから、あおい はねを みつけた。",
+                  "reply": {
+                    "en": "And so, the thief was the crow! The audience is clapping!",
+                    "ja": "だから、どろぼうは カラス！ みんなが はくしゅ してるよ！"
+                  }
+                },
+                {
+                  "en": "First, wet footprints. Then, a blue feather. So, the thief was the crow.",
+                  "ja": "まず、ぬれた あしあと。それから、あおい はね。だから、どろぼうは カラス。",
+                  "reply": {
+                    "en": "The audience is clapping!",
+                    "ja": "みんなが はくしゅ してるよ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Clear and easy to follow. That's how detectives explain!",
+            "ja": "わかりやすくて ききやすい。たんていは そうやって せつめい するんだね！"
+          }
         }
       },
       "recap": {
@@ -12861,12 +16270,141 @@
         ],
         "aiTask": {
           "goalJa": "リコが みじかい ミステリーを はなすよ。よく きいて Who ～? と しつもんし、It must be ～. ＋ りゆう で はんにんを あてよう",
-          "starterEn": "Listen to my mini mystery. A sandwich disappeared from the picnic basket. The bird was in the tree. The rabbit had bread on its ears. Who ate the sandwich?",
+          "starterEn": "I have a mini mystery from Luma's storybook. Three cookies are gone! Ask me a question!",
           "targetExpressions": [
             "Who ate the cookies?",
             "Read the story. Then, guess.",
             "It must be the dog. There are crumbs on its nose."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "I have a mini mystery from Luma's storybook. Three cookies are gone! Ask me a question!",
+                "ja": "ルーマの えほんに みじかい ミステリーが あるの。クッキーが 3まい なくなった！ しつもんして！"
+              },
+              "answers": [
+                {
+                  "en": "Who ate the cookies?",
+                  "ja": "だれが クッキーを たべたの？",
+                  "reply": {
+                    "en": "That's the mystery! Let's find out.",
+                    "ja": "それが なぞ なの！ しらべよう。"
+                  }
+                },
+                {
+                  "en": "Where were the cookies?",
+                  "ja": "クッキーは どこに あったの？",
+                  "reply": {
+                    "en": "On a plate in the kitchen. Now the plate is empty!",
+                    "ja": "だいどころの おさらの うえ。いまは おさらが からっぽ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Ken is a little boy. He has blue paint on his hands, not crumbs. Is it Ken?",
+                "ja": "ケンは ちいさな おとこのこ。てに ついてるのは あおい えのぐで、クッキーの くずじゃ ないの。ケン かな？"
+              },
+              "answers": [
+                {
+                  "en": "No. It can't be Ken.",
+                  "ja": "ちがう。ケンの はずが ない。",
+                  "reply": {
+                    "en": "Right! What about the cat?",
+                    "ja": "そうだね！ ネコは どう？"
+                  }
+                },
+                {
+                  "en": "No, it isn't. He was painting!",
+                  "ja": "ちがうよ。えを かいてたんだ！",
+                  "reply": {
+                    "en": "Right! What about the cat?",
+                    "ja": "そうだね！ ネコは どう？"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "It was asleep all day. Was it the cat?",
+                "ja": "1にちじゅう ねむってたよ。ネコ だった？"
+              },
+              "answers": [
+                {
+                  "en": "No. It can't be the cat, either.",
+                  "ja": "ちがう。ネコの はずも ない。",
+                  "reply": {
+                    "en": "Right! So, who is left?",
+                    "ja": "そうだね！ じゃあ、のこってるのは だれ？"
+                  }
+                },
+                {
+                  "en": "No, it wasn't. It was sleeping!",
+                  "ja": "ちがうよ。ねむってたもん！",
+                  "reply": {
+                    "en": "Right! So, who is left?",
+                    "ja": "そうだね！ じゃあ、のこってるのは だれ？"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at this picture of the dog! What do you see?",
+                "ja": "この いぬの えを みて！ なにが みえる？"
+              },
+              "answers": [
+                {
+                  "en": "It must be the dog. There are crumbs on its nose.",
+                  "ja": "きっと いぬだ。はなに クッキーの くずが ついてる。",
+                  "reply": {
+                    "en": "Yes! Case solved!",
+                    "ja": "そう！ じけん かいけつ！"
+                  }
+                },
+                {
+                  "en": "There are crumbs on its nose! It's the dog!",
+                  "ja": "はなに クッキーの くずが ついてる！ いぬ だよ！",
+                  "reply": {
+                    "en": "Yes! Case solved!",
+                    "ja": "そう！ じけん かいけつ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "That was fun! What should our friends do with this storybook? Tell me!",
+                "ja": "たのしかった！ ともだちは この えほんで どう したら いい？ おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "Read the story. Then, guess.",
+                  "ja": "おはなしを よんで。それから、あてて みて。",
+                  "reply": {
+                    "en": "Yes! Everyone can be a detective.",
+                    "ja": "うん！ だれでも たんていに なれるね。"
+                  }
+                },
+                {
+                  "en": "They should read it and guess the answer!",
+                  "ja": "よんで こたえを あてると いいよ！",
+                  "reply": {
+                    "en": "Yes! Everyone can be a detective.",
+                    "ja": "うん！ だれでも たんていに なれるね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's find another mystery in the book!",
+            "ja": "えほんで ほかの ミステリーも さがそう！"
+          }
         }
       },
       "recap": {
@@ -13377,12 +16915,141 @@
         ],
         "aiTask": {
           "goalJa": "キコが へんな え を ことばで せつめいするよ。きいて Is something strange? と たしかめ、In this picture, something is strange. ＋ ばしょ で おかしな ところを いおう",
-          "starterEn": "Imagine a picture of a classroom. There's a teacher, a blackboard, and a dog at a desk. The dog is reading a book. What's strange?",
+          "starterEn": "Look at Luma's new painting! Is something strange?",
           "targetExpressions": [
             "In this picture, something is strange.",
             "The clock has no hands.",
             "In the top right corner, there's a fish in the tree!"
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look at Luma's new painting! Is something strange?",
+                "ja": "ルーマの あたらしい えを みて！ なにか へんな ところ ある？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! In this picture, something is strange.",
+                  "ja": "うん！ この えには、なにか へんな ところが ある。",
+                  "reply": {
+                    "en": "Let's find all the strange things!",
+                    "ja": "へんな ところを ぜんぶ みつけよう！"
+                  }
+                },
+                {
+                  "en": "Yes, I think so. Let's look closely.",
+                  "ja": "うん、そう おもう。よく みて みよう。",
+                  "reply": {
+                    "en": "Let's find all the strange things!",
+                    "ja": "へんな ところを ぜんぶ みつけよう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at the top right corner. What can you see?",
+                "ja": "みぎうえの すみを みて。なにが みえる？"
+              },
+              "answers": [
+                {
+                  "en": "In the top right corner, there's a fish in the tree!",
+                  "ja": "みぎうえの すみの きに、さかなが いる！",
+                  "reply": {
+                    "en": "A fish in a tree! So funny!",
+                    "ja": "きに さかな！ おもしろい！"
+                  }
+                },
+                {
+                  "en": "There's a fish in the tree! Fish can't climb!",
+                  "ja": "きに さかなが いる！ さかなは きに のぼれないよ！",
+                  "reply": {
+                    "en": "A fish in a tree! So funny!",
+                    "ja": "きに さかな！ おもしろい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now look at the clock next to the door. What's strange about it?",
+                "ja": "こんどは ドアの となりの とけいを みて。なにが へん？"
+              },
+              "answers": [
+                {
+                  "en": "The clock has no hands.",
+                  "ja": "とけいに はりが ない。",
+                  "reply": {
+                    "en": "No hands! That's two strange things.",
+                    "ja": "はりが ない！ これで へんな ところ 2つめ。"
+                  }
+                },
+                {
+                  "en": "It has no hands! I can't tell the time.",
+                  "ja": "はりが ない！ じかんが わからないよ。",
+                  "reply": {
+                    "en": "No hands! That's two strange things.",
+                    "ja": "はりが ない！ これで へんな ところ 2つめ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "The cat is drinking tea. Look at the cup. Is it OK?",
+                "ja": "ネコが おちゃを のんでるよ。カップを みて。だいじょうぶ？"
+              },
+              "answers": [
+                {
+                  "en": "No! The cup is upside down!",
+                  "ja": "だめ！ カップが さかさま！",
+                  "reply": {
+                    "en": "Upside down! That's three.",
+                    "ja": "さかさま！ これで 3つめ。"
+                  }
+                },
+                {
+                  "en": "No, it isn't. It's upside down!",
+                  "ja": "ううん。さかさま だよ！",
+                  "reply": {
+                    "en": "Upside down! That's three.",
+                    "ja": "さかさま！ これで 3つめ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at the bottom left corner. Look at the girl's shoes!",
+                "ja": "ひだりしたの すみを みて。おんなのこの くつを みて！"
+              },
+              "answers": [
+                {
+                  "en": "She has two left shoes!",
+                  "ja": "ひだりの くつを 2つ はいてる！",
+                  "reply": {
+                    "en": "Yes! That's four strange things!",
+                    "ja": "そう！ これで へんな ところ 4つ！"
+                  }
+                },
+                {
+                  "en": "Her shoes are the same! Two left shoes!",
+                  "ja": "くつが おなじ！ どっちも ひだりの くつ！",
+                  "reply": {
+                    "en": "Yes! That's four strange things!",
+                    "ja": "そう！ これで へんな ところ 4つ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "You said where and what. You're a great picture detective!",
+            "ja": "どこに なにが あるか いえたね。きみは すごい えの たんていだね！"
+          }
         }
       },
       "recap": {
@@ -13890,12 +17557,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルと いっしょに ミステリーを つくろう。One night, ～ disappeared. で はじめて、The next morning, ～. で てがかり、In the end, ～. で こたえを いおう",
-          "starterEn": "Let's make a mystery story together! Something disappeared one night. What was it?",
+          "starterEn": "Let's make a mystery story together! How does it start?",
           "targetExpressions": [
             "One night, the museum's painting disappeared.",
             "The next morning, a guard found a clue.",
             "In the end, the painting was in the storeroom."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's make a mystery story together! How does it start?",
+                "ja": "いっしょに ミステリーの おはなしを つくろう！ どう はじまる？"
+              },
+              "answers": [
+                {
+                  "en": "One night, the museum's painting disappeared.",
+                  "ja": "ある よる、はくぶつかんの えが きえた。",
+                  "reply": {
+                    "en": "A missing painting! How exciting!",
+                    "ja": "えが なくなった！ わくわく するね！"
+                  }
+                },
+                {
+                  "en": "One night, the museum's painting disappeared! Nobody saw anything.",
+                  "ja": "ある よる、はくぶつかんの えが きえた！ だれも なにも みて いない。",
+                  "reply": {
+                    "en": "Nobody saw anything? How exciting!",
+                    "ja": "だれも なにも みて いない？ わくわく するね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What happened the next morning?",
+                "ja": "つぎの あさ、なにが あった？"
+              },
+              "answers": [
+                {
+                  "en": "The next morning, a guard found a clue.",
+                  "ja": "つぎの あさ、けいびいんが てがかりを みつけた。",
+                  "reply": {
+                    "en": "A clue! Interesting!",
+                    "ja": "てがかり！ おもしろい！"
+                  }
+                },
+                {
+                  "en": "The next morning, a guard found a tiny key!",
+                  "ja": "つぎの あさ、けいびいんが ちいさな かぎを みつけた！",
+                  "reply": {
+                    "en": "A tiny key! Interesting!",
+                    "ja": "ちいさな かぎ！ おもしろい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Was it on the floor?",
+                "ja": "それは ゆかに あったの？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! It was on the floor by the door.",
+                  "ja": "うん！ ドアの そばの ゆかに あったよ。",
+                  "reply": {
+                    "en": "By the door! Good detail.",
+                    "ja": "ドアの そば！ くわしくて いいね。"
+                  }
+                },
+                {
+                  "en": "No. It was under a chair.",
+                  "ja": "ううん。いすの したに あったよ。",
+                  "reply": {
+                    "en": "Under a chair! Good detail.",
+                    "ja": "いすの した！ くわしくて いいね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So, where was the painting? Tell me the ending!",
+                "ja": "じゃあ、えは どこに あったの？ おわりを おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "In the end, the painting was in the storeroom.",
+                  "ja": "さいごに、えは そうこに あった。",
+                  "reply": {
+                    "en": "In the storeroom! What a surprise!",
+                    "ja": "そうこに！ びっくり！"
+                  }
+                },
+                {
+                  "en": "In the end, it was in the storeroom. A worker was cleaning it.",
+                  "ja": "さいごに、えは そうこに あった。はくぶつかんの ひとが きれいに してたんだ。",
+                  "reply": {
+                    "en": "Cleaning it! What a surprise!",
+                    "ja": "きれいに してたんだ！ びっくり！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Our story is done! What should we call it?",
+                "ja": "おはなしが できたね！ なんて いう だいめいに する？"
+              },
+              "answers": [
+                {
+                  "en": "The Missing Painting!",
+                  "ja": "『きえた え』！",
+                  "reply": {
+                    "en": "I love it! What a great title!",
+                    "ja": "いいね！ すてきな だいめい！"
+                  }
+                },
+                {
+                  "en": "The Museum Mystery!",
+                  "ja": "『はくぶつかんの なぞ』！",
+                  "reply": {
+                    "en": "I love it! What a great title!",
+                    "ja": "いいね！ すてきな だいめい！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "A beginning, a clue and an ending. We wrote a great mystery!",
+            "ja": "はじまり、てがかり、そして おわり。すてきな ミステリーが かけたね！"
+          }
         }
       },
       "recap": {
@@ -14406,12 +18202,165 @@
         ],
         "aiTask": {
           "goalJa": "ハルと 洞くつを さいごに たんけんしよう。There's ～. で みえる ものを せつめいし、ハルの ふしぎな おとに It might be ～. / It must be ～. / It can't be ～. で こたえよう",
-          "starterEn": "We're walking through a dark cave together. Shh! I can hear a strange sound. What do you think it is?",
+          "starterEn": "This is our last walk in the cave. Look ahead! What do you see?",
           "targetExpressions": [
             "There's a light at the end of the tunnel.",
             "It might be a bat. ― No, it must be the wind.",
             "It can't be a ghost!"
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "This is our last walk in the cave. Look ahead! What do you see?",
+                "ja": "どうくつの さいごの たんけん だよ。まえを みて！ なにが みえる？"
+              },
+              "answers": [
+                {
+                  "en": "There's a light at the end of the tunnel.",
+                  "ja": "トンネルの おわりに ひかりが ある。",
+                  "reply": {
+                    "en": "A light! Let's walk to it.",
+                    "ja": "ひかり！ そこまで あるこう。"
+                  }
+                },
+                {
+                  "en": "There's a light! It's so bright!",
+                  "ja": "ひかりが ある！ すごく あかるい！",
+                  "reply": {
+                    "en": "A light! Let's walk to it.",
+                    "ja": "ひかり！ そこまで あるこう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Listen! Whoooo. What do you think it is?",
+                "ja": "きいて！ ヒューー。なんだと おもう？"
+              },
+              "answers": [
+                {
+                  "en": "It might be a bat.",
+                  "ja": "こうもり かもしれない。",
+                  "reply": {
+                    "en": "A bat? Maybe. But I think it's a ghost!",
+                    "ja": "こうもり？ そうかも。でも ぼくは おばけ だと おもう！"
+                  }
+                },
+                {
+                  "en": "It might be the wind.",
+                  "ja": "かぜ かもしれない。",
+                  "reply": {
+                    "en": "The wind? Maybe. But I think it's a ghost!",
+                    "ja": "かぜ？ そうかも。でも ぼくは おばけ だと おもう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Whoooo! It's a ghost, right?",
+                "ja": "ヒューー！ おばけ だよね？"
+              },
+              "answers": [
+                {
+                  "en": "No! It can't be a ghost!",
+                  "ja": "ちがうよ！ おばけの はずが ない！",
+                  "reply": {
+                    "en": "OK, OK!",
+                    "ja": "わかった、わかった！"
+                  }
+                },
+                {
+                  "en": "It can't be a ghost! Ghosts aren't real.",
+                  "ja": "おばけの はずが ない！ おばけは ほんとは いないよ。",
+                  "reply": {
+                    "en": "OK, OK!",
+                    "ja": "わかった、わかった！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let me guess again. It might be a bat!",
+                "ja": "もう いちど あてて みるね。こうもり かもしれない！"
+              },
+              "answers": [
+                {
+                  "en": "No, it must be the wind.",
+                  "ja": "ううん、きっと かぜだよ。",
+                  "reply": {
+                    "en": "You're right! I can feel the wind.",
+                    "ja": "ほんとだ！ かぜを かんじる。"
+                  }
+                },
+                {
+                  "en": "No, it must be the wind. Feel the air!",
+                  "ja": "ううん、きっと かぜだよ。くうきを かんじて！",
+                  "reply": {
+                    "en": "You're right! The air is moving.",
+                    "ja": "ほんとだ！ くうきが うごいてる。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! Luma gave us something. It's an invitation! What does it say?",
+                "ja": "みて！ ルーマが なにか くれたよ。しょうたいじょう だ！ なんて かいて ある？"
+              },
+              "answers": [
+                {
+                  "en": "Follow the echoes to the Theater of Echoes.",
+                  "ja": "こだまを たどって、こだまの げきじょうへ。",
+                  "reply": {
+                    "en": "The Theater of Echoes! It sounds fun!",
+                    "ja": "こだまの げきじょう！ たのしそう！"
+                  }
+                },
+                {
+                  "en": "It says, follow the echoes!",
+                  "ja": "「こだまを たどって」って かいて ある！",
+                  "reply": {
+                    "en": "Follow the echoes? It sounds fun!",
+                    "ja": "こだまを たどる？ たのしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Listen. Hello! Hello! Hello! What do you hear?",
+                "ja": "きいて。ハロー！ ハロー！ ハロー！ なにが きこえる？"
+              },
+              "answers": [
+                {
+                  "en": "I hear the echoes! They're calling us.",
+                  "ja": "こだまが きこえる！ わたしたちを よんでるよ。",
+                  "reply": {
+                    "en": "Yes! The echoes are calling.",
+                    "ja": "うん！ こだまが よんでる。"
+                  }
+                },
+                {
+                  "en": "It's an echo! It can't be a ghost!",
+                  "ja": "こだま だよ！ おばけの はずが ない！",
+                  "reply": {
+                    "en": "Right! It's just an echo.",
+                    "ja": "そのとおり！ ただの こだまだ。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "We described, guessed and solved. Let's follow the echoes!",
+            "ja": "せつめいして、すいりして、なぞを といたね。こだまを たどって いこう！"
+          }
         }
       },
       "recap": {
@@ -14922,12 +18871,173 @@
         ],
         "aiTask": {
           "goalJa": "リコと なぞときショーを しよう。なぞなぞを 1つ だし、リコの なぞなぞには Is it ～? で しつもんして あてよう。さいごに The case is closed! で しめくくろう",
-          "starterEn": "Welcome to the riddle show! I have a riddle for you. I have keys, but I can't open any doors. What am I?",
+          "starterEn": "Welcome to our riddle show! Everyone is here. Can you say hello to the audience?",
           "targetExpressions": [
             "The case is closed!",
             "Great detective work!",
             "Thank you for coming to our riddle show!"
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Welcome to our riddle show! Everyone is here. Can you say hello to the audience?",
+                "ja": "なぞときショーへ ようこそ！ みんな きてるよ。おきゃくさんに あいさつ して くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Hello, everyone! Welcome to our riddle show!",
+                  "ja": "いいよ！ みなさん、こんにちは！ なぞときショーへ ようこそ！",
+                  "reply": {
+                    "en": "They're clapping! Let's start.",
+                    "ja": "はくしゅ してるよ！ はじめよう。"
+                  }
+                },
+                {
+                  "en": "Yes! Hi, everyone! Let's have fun!",
+                  "ja": "うん！ みなさん、こんにちは！ たのしもうね！",
+                  "reply": {
+                    "en": "They're clapping! Let's start.",
+                    "ja": "はくしゅ してるよ！ はじめよう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's my riddle. It has keys, but it can't open a door. Ask me a question!",
+                "ja": "わたしの なぞなぞ だよ。かぎが あるけど、ドアは あけられない。しつもんして！"
+              },
+              "answers": [
+                {
+                  "en": "Is it a piano?",
+                  "ja": "ピアノ？",
+                  "reply": {
+                    "en": "Yes! It's a piano!",
+                    "ja": "そう！ ピアノ だよ！"
+                  }
+                },
+                {
+                  "en": "Is it big?",
+                  "ja": "おおきい？",
+                  "reply": {
+                    "en": "Yes, it's big. It's a piano!",
+                    "ja": "うん、おおきいよ。ピアノ だよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now it's your turn. Tell us your riddle!",
+                "ja": "こんどは きみの ばん。なぞなぞを だして！"
+              },
+              "answers": [
+                {
+                  "en": "It has four legs, but it can't walk. What is it?",
+                  "ja": "あしが 4ほん あるけど、あるけない。なーんだ？",
+                  "reply": {
+                    "en": "I know! It's a table!",
+                    "ja": "わかった！ テーブル だね！"
+                  }
+                },
+                {
+                  "en": "The more you take, the more you leave behind. What am I?",
+                  "ja": "とれば とるほど、うしろに のこして いく。なーんだ？",
+                  "reply": {
+                    "en": "I know! Footsteps!",
+                    "ja": "わかった！ あしあと だね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now, the crown mystery! Tell the audience the answer!",
+                "ja": "つぎは おうかんの じけん！ おきゃくさんに こたえを いって！"
+              },
+              "answers": [
+                {
+                  "en": "The thief was the crow! The case is closed!",
+                  "ja": "どろぼうは カラス だった！ じけん かいけつ！",
+                  "reply": {
+                    "en": "Yes! The crown is back with Luma.",
+                    "ja": "そう！ おうかんは ルーマの ところに もどったよ。"
+                  }
+                },
+                {
+                  "en": "So, the thief was the crow. Crow feathers look blue!",
+                  "ja": "だから、どろぼうは カラス。カラスの はねは あおく みえるんだ！",
+                  "reply": {
+                    "en": "Yes! The crown is back with Luma.",
+                    "ja": "そう！ おうかんは ルーマの ところに もどったよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "The audience loved our show! What do you want to say to our team?",
+                "ja": "おきゃくさん、ショーを すごく よろこんで くれたね！ チームの みんなに なんて いいたい？"
+              },
+              "answers": [
+                {
+                  "en": "Great detective work!",
+                  "ja": "すばらしい たんていの しごと だったね！",
+                  "reply": {
+                    "en": "Thank you! You're a great detective, too!",
+                    "ja": "ありがとう！ きみも すごい たんてい だよ！"
+                  }
+                },
+                {
+                  "en": "Great detective work, everyone!",
+                  "ja": "みんな、すばらしい たんていの しごと だったね！",
+                  "reply": {
+                    "en": "Thank you! You're a great detective, too!",
+                    "ja": "ありがとう！ きみも すごい たんてい だよ！"
+                  }
+                },
+                {
+                  "en": "We make a great team!",
+                  "ja": "わたしたち、いい チームだね！",
+                  "reply": {
+                    "en": "Yes, we do! You're a great detective!",
+                    "ja": "うん、そうだね！ きみは すごい たんてい だよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "The show is almost over. What do we say to the audience?",
+                "ja": "ショーは もうすぐ おわり。おきゃくさんに なんて いう？"
+              },
+              "answers": [
+                {
+                  "en": "Thank you for coming to our riddle show!",
+                  "ja": "なぞときショーに きて くれて ありがとう！",
+                  "reply": {
+                    "en": "Everyone is cheering!",
+                    "ja": "みんな かんせいを あげてるよ！"
+                  }
+                },
+                {
+                  "en": "The case is closed! Thank you, everyone!",
+                  "ja": "じけん かいけつ！ みなさん、ありがとう！",
+                  "reply": {
+                    "en": "Everyone is cheering!",
+                    "ja": "みんな かんせいを あげてるよ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "That was the best show ever! Listen, the echoes are calling!",
+            "ja": "さいこうの ショー だったね！ きいて、こだまが よんでるよ！"
+          }
         }
       },
       "recap": {

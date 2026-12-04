@@ -138,12 +138,157 @@
         ],
         "aiTask": {
           "goalJa": "ハルが カピーおばあちゃんの やくを するよ。カピーおばあちゃんに あいさつして、Can we put our hands in the water? と きき、おんせんの ようすを はなそう",
-          "starterEn": "Welcome to the Village of Springs! Let's pretend I'm Granny Capy. Would you like to touch the warm water?",
+          "starterEn": "Let's pretend I'm Granny Capy. Hello, travelers! Can you read the sign by the gate?",
           "targetExpressions": [
             "The spring water here is warm.",
             "Welcome to the Village of Springs!",
             "Can we put our hands in the water? ― Yes. It feels nice."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Granny Capy. Hello, travelers! Can you read the sign by the gate?",
+                "ja": "ぼくが カピーおばあちゃんって ことに しよう。こんにちは、たびの みなさん！ もんの よこの かんばん、よめる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Welcome to the Village of Springs!",
+                  "ja": "いいよ！ いずみの さとへ ようこそ！",
+                  "reply": {
+                    "en": "That's right! Welcome, welcome!",
+                    "ja": "そのとおり！ ようこそ、ようこそ！"
+                  }
+                },
+                {
+                  "en": "Yes! It says, Welcome to the Village of Springs!",
+                  "ja": "うん！「いずみの さとへ ようこそ！」って かいて あるよ！",
+                  "reply": {
+                    "en": "Yes! I painted that sign myself.",
+                    "ja": "そう！ その かんばんは わたしが かいたのよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "This is our famous spring. Look at all the steam! Do you have a question for me?",
+                "ja": "これが さとの ゆうめいな いずみ。ゆげが いっぱいでしょう！ なにか ききたい ことは ある？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Can we put our hands in the water?",
+                  "ja": "うん！ みずに てを いれても いい？",
+                  "reply": {
+                    "en": "Of course! The water is very clean.",
+                    "ja": "もちろん！ とても きれいな みずなのよ。"
+                  }
+                },
+                {
+                  "en": "Yes! Is the water hot?",
+                  "ja": "うん！ おゆは あつい？",
+                  "reply": {
+                    "en": "No, it's not too hot. It's just right.",
+                    "ja": "ううん、あつすぎないわ。ちょうど いいのよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here, try it! Does it feel nice?",
+                "ja": "さあ、さわって みて！ きもちいい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes. It feels nice.",
+                  "ja": "うん。きもちいい。",
+                  "reply": {
+                    "en": "I'm so glad!",
+                    "ja": "よかったわ！"
+                  }
+                },
+                {
+                  "en": "Yes! It's like a warm bath!",
+                  "ja": "うん！ あったかい おふろ みたい！",
+                  "reply": {
+                    "en": "Ha ha! Many visitors say that.",
+                    "ja": "あはは！ そう いう おきゃくさんが おおいのよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Our spring water is famous. What will you tell your friends about it?",
+                "ja": "さとの いずみの みずは ゆうめいなの。ともだちに どんな ふうに はなす？"
+              },
+              "answers": [
+                {
+                  "en": "The spring water here is warm.",
+                  "ja": "ここの いずみの みずは あたたかいよって。",
+                  "reply": {
+                    "en": "Yes! It's warm all year long.",
+                    "ja": "そう！ 1ねんじゅう あたたかいのよ。"
+                  }
+                },
+                {
+                  "en": "There's lots of steam in this village!",
+                  "ja": "この さとは ゆげが いっぱい！",
+                  "reply": {
+                    "en": "Yes! It looks like clouds on the ground.",
+                    "ja": "そう！ じめんの うえの くもみたいでしょう。"
+                  }
+                },
+                {
+                  "en": "The water feels soft and nice!",
+                  "ja": "みずが やわらかくて きもちいいよ！",
+                  "reply": {
+                    "en": "Soft water is good for your skin.",
+                    "ja": "やわらかい みずは はだに いいのよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I hope you enjoy your stay. What do you want to do in our village?",
+                "ja": "たのしんで いってね。この さとで なにが したい？"
+              },
+              "answers": [
+                {
+                  "en": "I want to visit all the springs!",
+                  "ja": "いずみを ぜんぶ まわりたい！",
+                  "reply": {
+                    "en": "There are seven springs. Have fun!",
+                    "ja": "いずみは 7つ あるのよ。たのしんでね！"
+                  }
+                },
+                {
+                  "en": "I want to eat the village food!",
+                  "ja": "さとの たべものが たべたい！",
+                  "reply": {
+                    "en": "The food stalls are by the bridge. Have fun!",
+                    "ja": "やたいは はしの そばよ。たのしんでね！"
+                  }
+                },
+                {
+                  "en": "I want to 〇〇.",
+                  "ja": "〇〇 が したい。",
+                  "reply": {
+                    "en": "Sounds fun! Have a good time.",
+                    "ja": "たのしそう！ ゆっくり してね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Warm water, warm hearts! Enjoy your stay.",
+            "ja": "あたたかい みずに、あたたかい こころ！ ゆっくり してね。"
+          }
         }
       },
       "recap": {
@@ -643,12 +788,141 @@
         ],
         "aiTask": {
           "goalJa": "リコが カピーおばあちゃんの やくを するよ。カピーおばあちゃんに What's wrong? と きかれたら、I have a headache. / I'm tired. と ぐあいを つたえよう",
-          "starterEn": "Hello, dear. Let's pretend I'm Granny Capy. You look a little tired. What's wrong?",
+          "starterEn": "Let's pretend I'm Granny Capy. Welcome back, dear! Oh, you look pale. What's wrong?",
           "targetExpressions": [
             "What's wrong?",
             "I have a headache. ― That's too bad.",
             "I'm tired. I need some rest."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Granny Capy. Welcome back, dear! Oh, you look pale. What's wrong?",
+                "ja": "わたしが カピーおばあちゃんって ことに しよう。おかえり！ あら、かおいろが わるいわね。どう したの？"
+              },
+              "answers": [
+                {
+                  "en": "I have a headache.",
+                  "ja": "あたまが いたいの。",
+                  "reply": {
+                    "en": "Oh, that's too bad! Sit down here.",
+                    "ja": "まあ、たいへん！ ここに すわって。"
+                  }
+                },
+                {
+                  "en": "I'm tired. I need some rest.",
+                  "ja": "つかれたよ。ちょっと やすみたい。",
+                  "reply": {
+                    "en": "Of course. The mountain path was long.",
+                    "ja": "そうよね。やまみちが ながかったものね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's some warm herbal tea for you. How do you feel now?",
+                "ja": "はい、あたたかい ハーブティーよ。いまは どう？"
+              },
+              "answers": [
+                {
+                  "en": "I'm a little better. Thank you.",
+                  "ja": "すこし よく なったよ。ありがとう。",
+                  "reply": {
+                    "en": "Good! Drink it slowly.",
+                    "ja": "よかった！ ゆっくり のんでね。"
+                  }
+                },
+                {
+                  "en": "I'm still tired.",
+                  "ja": "まだ つかれてる。",
+                  "reply": {
+                    "en": "Then rest in your room for a while.",
+                    "ja": "じゃあ、しばらく へやで やすんでね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! This time, I'm the one who feels sick. Ask me how I am!",
+                "ja": "こんどは こうたい しよう！ いまから わたしが ぐあいの わるい ほう。わたしに ぐあいを きいて！"
+              },
+              "answers": [
+                {
+                  "en": "What's wrong?",
+                  "ja": "どう したの？",
+                  "reply": {
+                    "en": "I have a headache. I cooked all day.",
+                    "ja": "あたまが いたいの。1にちじゅう りょうりを したから。"
+                  }
+                },
+                {
+                  "en": "Are you feeling sick?",
+                  "ja": "ぐあいが わるいの？",
+                  "reply": {
+                    "en": "Yes. I have a headache. I made soup all day.",
+                    "ja": "ええ。あたまが いたいの。1にちじゅう スープを つくって いたから。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Ouch, my head! What can you say to me?",
+                "ja": "いたた、あたまが！ わたしに なんて いって くれる？"
+              },
+              "answers": [
+                {
+                  "en": "That's too bad. Please sit down.",
+                  "ja": "たいへんだね。すわって。",
+                  "reply": {
+                    "en": "Thank you, dear. You're very kind.",
+                    "ja": "ありがとう。やさしいのね。"
+                  }
+                },
+                {
+                  "en": "Oh, that's too bad. Here's some tea.",
+                  "ja": "わあ、たいへんだね。おちゃを どうぞ。",
+                  "reply": {
+                    "en": "Tea for me? How nice!",
+                    "ja": "わたしに おちゃ？ うれしいわ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I feel a little better. What should I do now?",
+                "ja": "すこし よく なったわ。これから どう したら いい？"
+              },
+              "answers": [
+                {
+                  "en": "You should rest in your room.",
+                  "ja": "へやで やすんだ ほうが いいよ。",
+                  "reply": {
+                    "en": "Yes, I'll lie down for a while.",
+                    "ja": "そうね、しばらく よこに なるわ。"
+                  }
+                },
+                {
+                  "en": "You should drink some water.",
+                  "ja": "みずを のんだ ほうが いいよ。",
+                  "reply": {
+                    "en": "Good idea. Water helps a lot.",
+                    "ja": "いい かんがえ。みずは だいじよね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thank you, dear. Let's both rest now.",
+            "ja": "ありがとう。ふたりとも やすみましょう。"
+          }
         }
       },
       "recap": {
@@ -1150,12 +1424,141 @@
         ],
         "aiTask": {
           "goalJa": "キコと やたいの はなしを しよう。たべすぎた やくに なって、My stomach hurts. I ate too much. と ぐあいを つたえよう",
-          "starterEn": "The food stalls were so much fun! Oh, you look a little sick. Are you OK?",
+          "starterEn": "Let's pretend you ate too much at the food stalls. Oh, you're holding your tummy! Is your tummy OK?",
           "targetExpressions": [
             "My stomach hurts. I ate too much.",
             "Are you OK? ― Not really.",
             "How much did you eat? ― Five rice balls and three cakes!"
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend you ate too much at the food stalls. Oh, you're holding your tummy! Is your tummy OK?",
+                "ja": "きみが やたいで たべすぎたって ことに しよう。あれ、おなかを おさえてる！ おなか、だいじょうぶ？"
+              },
+              "answers": [
+                {
+                  "en": "Not really. My stomach hurts. I ate too much.",
+                  "ja": "あんまり。おなかが いたいの。たべすぎちゃった。",
+                  "reply": {
+                    "en": "Oh no! You poor thing.",
+                    "ja": "あらら！ かわいそうに。"
+                  }
+                },
+                {
+                  "en": "Not really. I ate too much at the food stalls.",
+                  "ja": "あんまり。やたいで たべすぎちゃった。",
+                  "reply": {
+                    "en": "Oh no! The food there is so good.",
+                    "ja": "あらら！ あそこの たべもの、すごく おいしいもんね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How much did you eat?",
+                "ja": "どのくらい たべたの？"
+              },
+              "answers": [
+                {
+                  "en": "Five rice balls and three cakes!",
+                  "ja": "おにぎり 5こと ケーキ 3こ！",
+                  "reply": {
+                    "en": "Wow! That's a lot!",
+                    "ja": "わあ！ たくさん！"
+                  }
+                },
+                {
+                  "en": "Two big bowls of noodles and four ice creams!",
+                  "ja": "おおもりの めん 2はいと アイス 4こ！",
+                  "reply": {
+                    "en": "Four ice creams? Wow!",
+                    "ja": "アイス 4こ？ わあ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Sit down and rest for a while. Now let's switch! My tummy hurts, too. Ask me something!",
+                "ja": "すわって しばらく やすんでね。こんどは こうたい しよう！ わたしも おなかが いたいの。なにか きいて！"
+              },
+              "answers": [
+                {
+                  "en": "Are you OK?",
+                  "ja": "だいじょうぶ？",
+                  "reply": {
+                    "en": "Not really. I ate too much, too!",
+                    "ja": "あんまり。わたしも たべすぎちゃった！"
+                  }
+                },
+                {
+                  "en": "Does your tummy hurt a lot?",
+                  "ja": "おなか、すごく いたい？",
+                  "reply": {
+                    "en": "Yes! I ate too much, too!",
+                    "ja": "うん！ わたしも たべすぎちゃった！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Ask me one more question!",
+                "ja": "もう 1つ きいて！"
+              },
+              "answers": [
+                {
+                  "en": "How much did you eat?",
+                  "ja": "どのくらい たべたの？",
+                  "reply": {
+                    "en": "Six rice balls! Too many!",
+                    "ja": "おにぎり 6こ！ たべすぎ！"
+                  }
+                },
+                {
+                  "en": "What did you eat at the food stalls?",
+                  "ja": "やたいで なにを たべたの？",
+                  "reply": {
+                    "en": "Six rice balls and some soup!",
+                    "ja": "おにぎり 6こと スープ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "We both ate too much! What should we do next time?",
+                "ja": "ふたりとも たべすぎちゃったね！ つぎは どう したら いい？"
+              },
+              "answers": [
+                {
+                  "en": "Let's eat slowly next time.",
+                  "ja": "つぎは ゆっくり たべよう。",
+                  "reply": {
+                    "en": "Yes! Slowly, slowly.",
+                    "ja": "うん！ ゆっくり、ゆっくり。"
+                  }
+                },
+                {
+                  "en": "Let's stop when we feel full.",
+                  "ja": "おなかが いっぱいに なったら やめよう。",
+                  "reply": {
+                    "en": "Good idea! No sixth rice ball next time.",
+                    "ja": "いい かんがえ！ つぎは 6こめの おにぎりは なしね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "OK! No more food today. Let's rest!",
+            "ja": "よし！ きょうは もう たべない。やすもう！"
+          }
         }
       },
       "recap": {
@@ -1654,12 +2057,165 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが ファーン先生の やくを するよ。ファーン先生に How long have you had a fever? と きかれたら、Since yesterday. などで こたえて ぐあいを つたえよう",
-          "starterEn": "Hello. Let's pretend I'm Dr. Fern. Come in and sit down. How long have you had a fever?",
+          "starterEn": "Let's pretend I'm Dr. Fern. Hello! Come in and sit down. How do you feel today?",
           "targetExpressions": [
             "How long have you had a fever?",
             "Since yesterday.",
             "I have a cough and a sore throat."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Dr. Fern. Hello! Come in and sit down. How do you feel today?",
+                "ja": "ぼくが ファーンせんせいって ことに しよう。こんにちは！ どうぞ、すわって。きょうは ぐあいは どう？"
+              },
+              "answers": [
+                {
+                  "en": "I'm sick. I have a cough and a sore throat.",
+                  "ja": "ぐあいが わるいです。せきが でて、のどが いたいです。",
+                  "reply": {
+                    "en": "Oh dear. Let me take a look.",
+                    "ja": "おや、それは たいへん。みて みましょう。"
+                  }
+                },
+                {
+                  "en": "I'm hot and tired. I think I have a fever.",
+                  "ja": "あつくて つかれて います。ねつが あると おもいます。",
+                  "reply": {
+                    "en": "Oh dear. Let me check.",
+                    "ja": "おや、それは たいへん。しらべて みましょう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "You feel warm. How long have you had a fever?",
+                "ja": "からだが あついですね。いつから ねつが ありますか？"
+              },
+              "answers": [
+                {
+                  "en": "Since yesterday.",
+                  "ja": "きのうから です。",
+                  "reply": {
+                    "en": "I see. Only one day.",
+                    "ja": "なるほど。まだ 1にち ですね。"
+                  }
+                },
+                {
+                  "en": "Since this morning.",
+                  "ja": "けさから です。",
+                  "reply": {
+                    "en": "Just this morning? I see.",
+                    "ja": "けさから？ なるほど。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Open your mouth and say ah.",
+                "ja": "くちを あけて「あー」って いって ください。"
+              },
+              "answers": [
+                {
+                  "en": "OK! Ah!",
+                  "ja": "はい！ あー！",
+                  "reply": {
+                    "en": "Your throat is a little red.",
+                    "ja": "のどが すこし あかいですね。"
+                  }
+                },
+                {
+                  "en": "Sure. Is it bad?",
+                  "ja": "はい。わるいですか？",
+                  "reply": {
+                    "en": "No, not too bad. It's a little red.",
+                    "ja": "いいえ、そんなに わるく ないですよ。すこし あかいだけ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Drink lots of water, rest, and sleep well. Now let's switch! You be the doctor!",
+                "ja": "みずを たくさん のんで、やすんで、よく ねて ください。こんどは こうたい しよう！ きみが おいしゃさんね！"
+              },
+              "answers": [
+                {
+                  "en": "OK! Hello. How long have you had a fever?",
+                  "ja": "いいよ！ こんにちは。いつから ねつが ありますか？",
+                  "reply": {
+                    "en": "Since last night. I'm so hot!",
+                    "ja": "きのうの よるから。すごく あついんです！"
+                  }
+                },
+                {
+                  "en": "OK! Hello. Do you have a cough?",
+                  "ja": "いいよ！ こんにちは。せきは でますか？",
+                  "reply": {
+                    "en": "Yes. And my throat hurts.",
+                    "ja": "はい。それに のども いたいんです。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What should I do, Doctor?",
+                "ja": "おいしゃさん、どう したら いいですか？"
+              },
+              "answers": [
+                {
+                  "en": "Drink lots of water and rest.",
+                  "ja": "みずを たくさん のんで、やすんで ください。",
+                  "reply": {
+                    "en": "OK! I'll drink lots of water.",
+                    "ja": "わかりました！ みずを たくさん のみます。"
+                  }
+                },
+                {
+                  "en": "Sleep well. You'll feel better soon.",
+                  "ja": "よく ねて ください。すぐに よく なりますよ。",
+                  "reply": {
+                    "en": "Thank you, Doctor!",
+                    "ja": "ありがとう ございます、せんせい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! I'm Dr. Fern again. So, how do you feel now?",
+                "ja": "もとに もどろう！ ぼくは また ファーンせんせい。さて、いまは ぐあいは どう？"
+              },
+              "answers": [
+                {
+                  "en": "I'm a little better. Thank you!",
+                  "ja": "すこし よく なりました。ありがとう ございます！",
+                  "reply": {
+                    "en": "Wonderful! Keep resting.",
+                    "ja": "よかった！ やすみつづけて くださいね。"
+                  }
+                },
+                {
+                  "en": "I'm still a little tired.",
+                  "ja": "まだ すこし つかれて います。",
+                  "reply": {
+                    "en": "That's OK. Rest and sleep well tonight.",
+                    "ja": "だいじょうぶ。こんやは やすんで よく ねてね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Take care, and come back if you need me!",
+            "ja": "おだいじに。また なにか あったら きてね！"
+          }
         }
       },
       "recap": {
@@ -2167,12 +2723,181 @@
         ],
         "aiTask": {
           "goalJa": "キコと いっしょに、ぐあいが わるい ともだちへの おみまいの ことばを かんがえて いって みよう",
-          "starterEn": "Haru is still in bed. Let's make him a card. What can we write?",
+          "starterEn": "Haru is sick in bed. Let's make a get-well card for him! What should we write?",
           "targetExpressions": [
             "I hope you feel better soon.",
             "Get well soon!",
             "Take care of yourself."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Haru is sick in bed. Let's make a get-well card for him! What should we write?",
+                "ja": "ハルが ねこんでるの。おみまいの カードを つくろう！ なんて かこうか？"
+              },
+              "answers": [
+                {
+                  "en": "Get well soon!",
+                  "ja": "はやく よく なってね！",
+                  "reply": {
+                    "en": "Perfect! I'll write it big.",
+                    "ja": "ぴったり！ おおきく かくね。"
+                  }
+                },
+                {
+                  "en": "I hope you feel better soon.",
+                  "ja": "はやく げんきに なると いいね。",
+                  "reply": {
+                    "en": "So kind! Let's write that.",
+                    "ja": "やさしい！ それを かこう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's draw a picture. What should we draw?",
+                "ja": "つぎは えを かこう。なにを かこうか？"
+              },
+              "answers": [
+                {
+                  "en": "Let's draw a big rice ball!",
+                  "ja": "おおきな おにぎりを かこう！",
+                  "reply": {
+                    "en": "Ha ha! He loves rice balls.",
+                    "ja": "あはは！ ハルは おにぎりが だいすきだもんね。"
+                  }
+                },
+                {
+                  "en": "Let's draw a sunny sky!",
+                  "ja": "はれた そらを かこう！",
+                  "reply": {
+                    "en": "A sunny sky! That looks happy.",
+                    "ja": "はれた そら！ げんきが でそう。"
+                  }
+                },
+                {
+                  "en": "Let's draw 〇〇!",
+                  "ja": "〇〇 を かこう！",
+                  "reply": {
+                    "en": "Nice idea! Let's draw it.",
+                    "ja": "いい アイデア！ かこう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's add one more message at the bottom. What else can we write?",
+                "ja": "したに もう 1つ メッセージを たそう。ほかに なんて かける？"
+              },
+              "answers": [
+                {
+                  "en": "Take care of yourself.",
+                  "ja": "からだを たいせつに してね。",
+                  "reply": {
+                    "en": "Good! That's a kind message.",
+                    "ja": "いいね！ やさしい メッセージ。"
+                  }
+                },
+                {
+                  "en": "We miss you! Come and play soon!",
+                  "ja": "さびしいよ！ また すぐ あそぼうね！",
+                  "reply": {
+                    "en": "He'll be so happy to read that!",
+                    "ja": "それを よんだら すごく よろこぶよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "The card is ready! Let's take it to his room. Knock quietly! What do you say when he opens the door?",
+                "ja": "カードが できた！ へやに もって いこう。そっと ノックしてね！ ドアが あいたら なんて いう？"
+              },
+              "answers": [
+                {
+                  "en": "This is for you. I hope you feel better soon.",
+                  "ja": "これ、どうぞ。はやく げんきに なると いいね。",
+                  "reply": {
+                    "en": "Look, he's smiling!",
+                    "ja": "みて、わらってる！"
+                  }
+                },
+                {
+                  "en": "Hi! We made a card for you. Get well soon!",
+                  "ja": "やあ！ カードを つくったよ。はやく よく なってね！",
+                  "reply": {
+                    "en": "Look, he's holding it close!",
+                    "ja": "みて、カードを だいじそうに もってる！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "He says he feels better already. What do you say before we leave?",
+                "ja": "もう げんきに なって きたって。かえる まえに なんて いう？"
+              },
+              "answers": [
+                {
+                  "en": "Take care of yourself. See you tomorrow!",
+                  "ja": "からだを たいせつにね。また あしたね！",
+                  "reply": {
+                    "en": "He's waving! See you tomorrow!",
+                    "ja": "てを ふってる！ また あした！"
+                  }
+                },
+                {
+                  "en": "Rest well, and drink lots of water!",
+                  "ja": "よく やすんで、みずを たくさん のんでね！",
+                  "reply": {
+                    "en": "Good advice! He's nodding.",
+                    "ja": "いい アドバイス！ うなずいてる。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "That was fun. Let's make cards for other sick friends, too. What will you write next time?",
+                "ja": "たのしかったね。ほかの ぐあいの わるい ともだちにも カードを つくろう。つぎは なんて かく？"
+              },
+              "answers": [
+                {
+                  "en": "I hope you feel better soon!",
+                  "ja": "はやく げんきに なると いいね！",
+                  "reply": {
+                    "en": "That's a perfect message for anyone.",
+                    "ja": "だれにでも ぴったりの メッセージだね。"
+                  }
+                },
+                {
+                  "en": "Get well soon! I'm thinking of you.",
+                  "ja": "はやく よく なってね！ きみの こと おもってるよ。",
+                  "reply": {
+                    "en": "Lovely! That will make them smile.",
+                    "ja": "すてき！ きっと にっこり するよ。"
+                  }
+                },
+                {
+                  "en": "I'll write 〇〇.",
+                  "ja": "〇〇 って かくよ。",
+                  "reply": {
+                    "en": "Nice! I'm sure they'll love it.",
+                    "ja": "いいね！ きっと よろこぶよ。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Kind words are the best medicine!",
+            "ja": "やさしい ことばは いちばんの くすりだね！"
+          }
         }
       },
       "recap": {
@@ -2684,12 +3409,149 @@
         ],
         "aiTask": {
           "goalJa": "リコが トトの やくを するよ。トトに How often do you exercise? と きいて、じぶんの うんどうの かいすうも つたえよう",
-          "starterEn": "Hi! Let's pretend I'm Toto. I exercise every morning. How often do you exercise?",
+          "starterEn": "Let's pretend I'm Toto. Good morning! Come and join our exercises! Touch your knees!",
           "targetExpressions": [
             "How often do you exercise?",
             "Three times a week.",
             "I stretch every morning."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Toto. Good morning! Come and join our exercises! Touch your knees!",
+                "ja": "わたしが トトって ことに しよう。おはよう！ いっしょに たいそう しよう！ ひざを さわって！"
+              },
+              "answers": [
+                {
+                  "en": "OK! This is fun!",
+                  "ja": "うん！ たのしい！",
+                  "reply": {
+                    "en": "Yes! Now touch your toes!",
+                    "ja": "そう！ つぎは つまさきを さわって！"
+                  }
+                },
+                {
+                  "en": "Good morning! I stretch every morning, too!",
+                  "ja": "おはよう！ わたしも まいあさ ストレッチ してるよ！",
+                  "reply": {
+                    "en": "Wow! Then you're good at this!",
+                    "ja": "わあ！ じゃあ じょうずだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "You're doing great! Ask me about my exercise!",
+                "ja": "じょうず じょうず！ わたしの うんどうの こと、きいて みて！"
+              },
+              "answers": [
+                {
+                  "en": "How often do you exercise?",
+                  "ja": "どのくらい うんどう するの？",
+                  "reply": {
+                    "en": "Every day! I never skip it.",
+                    "ja": "まいにち！ 1にちも やすまないよ。"
+                  }
+                },
+                {
+                  "en": "Do you exercise every day?",
+                  "ja": "まいにち うんどう するの？",
+                  "reply": {
+                    "en": "Yes! Every day, rain or shine.",
+                    "ja": "うん！ あめでも はれでも まいにち！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How about you? How often do you exercise?",
+                "ja": "きみは？ どのくらい うんどう する？"
+              },
+              "answers": [
+                {
+                  "en": "Three times a week.",
+                  "ja": "1しゅうかんに 3かい。",
+                  "reply": {
+                    "en": "Three times! That's great.",
+                    "ja": "3かい！ すごいね。"
+                  }
+                },
+                {
+                  "en": "Every day! I walk to school.",
+                  "ja": "まいにち！ がっこうまで あるいて いくの。",
+                  "reply": {
+                    "en": "Walking every day is great!",
+                    "ja": "まいにち あるくのは すごいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What kind of exercise do you do?",
+                "ja": "どんな うんどうを するの？"
+              },
+              "answers": [
+                {
+                  "en": "I play soccer after school.",
+                  "ja": "ほうかごに サッカーを するよ。",
+                  "reply": {
+                    "en": "Soccer! You must run a lot.",
+                    "ja": "サッカー！ たくさん はしるんだね。"
+                  }
+                },
+                {
+                  "en": "I stretch every morning.",
+                  "ja": "まいあさ ストレッチを するよ。",
+                  "reply": {
+                    "en": "Me too! It feels great.",
+                    "ja": "わたしも！ きもちいいよね。"
+                  }
+                },
+                {
+                  "en": "I do 〇〇.",
+                  "ja": "〇〇 を するよ。",
+                  "reply": {
+                    "en": "That sounds fun!",
+                    "ja": "たのしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Exercise is more fun with friends. Will you come again tomorrow?",
+                "ja": "うんどうは ともだちと いっしょだと もっと たのしいね。あしたも きて くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I'll come tomorrow morning!",
+                  "ja": "うん！ あしたの あさも くるよ！",
+                  "reply": {
+                    "en": "Yay! I'll wait for you.",
+                    "ja": "やった！ まってるね。"
+                  }
+                },
+                {
+                  "en": "Sure! I'll bring my friends, too.",
+                  "ja": "いいよ！ ともだちも つれて くるね。",
+                  "reply": {
+                    "en": "More friends! Even better!",
+                    "ja": "ともだちも！ もっと いいね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "See you in the square tomorrow!",
+            "ja": "あした ひろばで あおうね！"
+          }
         }
       },
       "recap": {
@@ -3195,12 +4057,149 @@
         ],
         "aiTask": {
           "goalJa": "キコが カピーおばあちゃんの やくを するよ。カピーおばあちゃんと ねる じかんの はなしを しよう。What time do you go to bed? や How many hours do you sleep? と きいて みよう",
-          "starterEn": "Let's pretend I'm Granny Capy. It's getting late, dear. Here's some warm milk. What time do you usually go to bed?",
+          "starterEn": "Let's pretend I'm Granny Capy. It's getting late, dear. What time do you go to bed?",
           "targetExpressions": [
             "I usually go to bed at nine.",
             "What time do you go to bed? ― At half past nine.",
             "How many hours do you sleep? ― About ten hours."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Granny Capy. It's getting late, dear. What time do you go to bed?",
+                "ja": "わたしが カピーおばあちゃんって ことに しよう。もう おそいわね。なんじに ねるの？"
+              },
+              "answers": [
+                {
+                  "en": "I usually go to bed at nine.",
+                  "ja": "たいてい 9じに ねるよ。",
+                  "reply": {
+                    "en": "Nine o'clock! Very good.",
+                    "ja": "9じ！ とても いいわね。"
+                  }
+                },
+                {
+                  "en": "At half past nine.",
+                  "ja": "9じはん。",
+                  "reply": {
+                    "en": "Half past nine. That's good.",
+                    "ja": "9じはんね。いいわね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And how many hours do you sleep?",
+                "ja": "それで、なんじかん ねるの？"
+              },
+              "answers": [
+                {
+                  "en": "About ten hours.",
+                  "ja": "だいたい 10じかん。",
+                  "reply": {
+                    "en": "Ten hours! That's healthy.",
+                    "ja": "10じかん！ けんこうてきね。"
+                  }
+                },
+                {
+                  "en": "About nine hours.",
+                  "ja": "だいたい 9じかん。",
+                  "reply": {
+                    "en": "Nine hours is good for kids.",
+                    "ja": "9じかんは こどもに ちょうど いいわ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me!",
+                "ja": "こんどは あなたが きいて！"
+              },
+              "answers": [
+                {
+                  "en": "What time do you go to bed?",
+                  "ja": "なんじに ねるの？",
+                  "reply": {
+                    "en": "At eight o'clock! Old capybaras go to bed early.",
+                    "ja": "8じよ！ おばあちゃん カピバラは はやく ねるの。"
+                  }
+                },
+                {
+                  "en": "How many hours do you sleep?",
+                  "ja": "なんじかん ねるの？",
+                  "reply": {
+                    "en": "About ten hours! I love sleeping.",
+                    "ja": "だいたい 10じかんよ！ ねるのが だいすきなの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I take a warm bath every night. What do you do before bed?",
+                "ja": "わたしは まいばん あたたかい おふろに はいるの。あなたは ねる まえに なにを する？"
+              },
+              "answers": [
+                {
+                  "en": "I brush my teeth and put on my pajamas.",
+                  "ja": "はを みがいて、パジャマを きるよ。",
+                  "reply": {
+                    "en": "Good habits!",
+                    "ja": "いい しゅうかんね！"
+                  }
+                },
+                {
+                  "en": "I listen to quiet music.",
+                  "ja": "しずかな おんがくを きくよ。",
+                  "reply": {
+                    "en": "Quiet music helps you sleep.",
+                    "ja": "しずかな おんがくは ねむりやすく なるわ。"
+                  }
+                },
+                {
+                  "en": "I 〇〇.",
+                  "ja": "〇〇 するよ。",
+                  "reply": {
+                    "en": "That sounds nice and calm.",
+                    "ja": "おちついて いいわね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Kids need nine to twelve hours of sleep. Are you sleepy now?",
+                "ja": "こどもは 9じかんから 12じかん ねむるのが いいのよ。いま ねむい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I'm ready for bed.",
+                  "ja": "うん！ もう ねられるよ。",
+                  "reply": {
+                    "en": "Then off to bed you go!",
+                    "ja": "じゃあ、おふとんへ どうぞ！"
+                  }
+                },
+                {
+                  "en": "No, not yet. But I'll go to bed soon.",
+                  "ja": "ううん、まだ。でも もうすぐ ねるよ。",
+                  "reply": {
+                    "en": "OK. Don't stay up too late.",
+                    "ja": "わかったわ。よふかし しないでね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Good night, dear. Sweet dreams!",
+            "ja": "おやすみ。いい ゆめを みてね！"
+          }
         }
       },
       "recap": {
@@ -3700,12 +4699,165 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが ファーン先生の しつもんの やくを するよ。ファーン先生の しつもんに、～ing is good for ～. / ～ing is important. の かたちで こたえよう",
-          "starterEn": "Hello! Let's pretend I'm Dr. Fern. Let's talk about healthy habits. Why is eating breakfast important?",
+          "starterEn": "Let's pretend I'm Dr. Fern. Welcome to health class! Why is breakfast important?",
           "targetExpressions": [
             "Eating breakfast is good for your brain.",
             "Washing your hands is important.",
             "Walking is good for your body."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Dr. Fern. Welcome to health class! Why is breakfast important?",
+                "ja": "ぼくが ファーンせんせいって ことに しよう。けんこう きょうしつへ ようこそ！ どうして あさごはんは だいじ なのかな？"
+              },
+              "answers": [
+                {
+                  "en": "Because eating breakfast is good for your brain!",
+                  "ja": "あさごはんを たべるのは のうに いいから！",
+                  "reply": {
+                    "en": "Correct! Your brain needs energy.",
+                    "ja": "せいかい！ のうには エネルギーが いるんだ。"
+                  }
+                },
+                {
+                  "en": "It's good for your body. It gives you energy!",
+                  "ja": "からだに いいから。げんきが でるよ！",
+                  "reply": {
+                    "en": "Correct! Breakfast gives you power.",
+                    "ja": "せいかい！ あさごはんで ちからが でるんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What else is important? Tell me one more habit.",
+                "ja": "ほかに だいじな ことは なにかな？ しゅうかんを もう 1つ おしえて。"
+              },
+              "answers": [
+                {
+                  "en": "Washing your hands is important.",
+                  "ja": "てを あらうのは だいじ。",
+                  "reply": {
+                    "en": "Yes! Soap stops germs.",
+                    "ja": "そう！ せっけんで ばいきんを とめられるね。"
+                  }
+                },
+                {
+                  "en": "Sleeping well is important.",
+                  "ja": "よく ねるのは だいじ。",
+                  "reply": {
+                    "en": "Yes! Sleep helps you grow.",
+                    "ja": "そう！ ねると おおきく なれるんだ。"
+                  }
+                },
+                {
+                  "en": "I think 〇〇 is important.",
+                  "ja": "〇〇 は だいじだと おもう。",
+                  "reply": {
+                    "en": "Good thinking!",
+                    "ja": "よく かんがえたね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now, what's good for your body?",
+                "ja": "では、からだに いい ことは なにかな？"
+              },
+              "answers": [
+                {
+                  "en": "Walking is good for your body.",
+                  "ja": "あるくのは からだに いい。",
+                  "reply": {
+                    "en": "Right! Walking makes your legs strong.",
+                    "ja": "そのとおり！ あるくと あしが つよく なるよ。"
+                  }
+                },
+                {
+                  "en": "Swimming is good for your body.",
+                  "ja": "およぐのは からだに いい。",
+                  "reply": {
+                    "en": "Right! Swimming uses your whole body.",
+                    "ja": "そのとおり！ およぐと からだ ぜんぶを つかうよ。"
+                  }
+                },
+                {
+                  "en": "I think 〇〇 is good for your body.",
+                  "ja": "〇〇 は からだに いいと おもう。",
+                  "reply": {
+                    "en": "Interesting idea!",
+                    "ja": "おもしろい かんがえ だね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "When do you wash your hands?",
+                "ja": "きみは いつ てを あらう？"
+              },
+              "answers": [
+                {
+                  "en": "Before I eat. Washing your hands is important!",
+                  "ja": "たべる まえ。てを あらうのは だいじ だよ！",
+                  "reply": {
+                    "en": "Before eating! Very smart.",
+                    "ja": "たべる まえ！ とても かしこいね。"
+                  }
+                },
+                {
+                  "en": "When I come home from school.",
+                  "ja": "がっこうから かえった とき。",
+                  "reply": {
+                    "en": "Good! You bring home germs from outside.",
+                    "ja": "いいね！ そとから ばいきんを もって かえるからね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Great answers! What healthy habit will you try this week?",
+                "ja": "すばらしい こたえ！ こんしゅう どんな けんこうな しゅうかんを やって みる？"
+              },
+              "answers": [
+                {
+                  "en": "I'll eat breakfast every day.",
+                  "ja": "まいにち あさごはんを たべるよ。",
+                  "reply": {
+                    "en": "Your brain will thank you!",
+                    "ja": "のうが よろこぶよ！"
+                  }
+                },
+                {
+                  "en": "I'll walk to school every day.",
+                  "ja": "まいにち がっこうまで あるいて いくよ。",
+                  "reply": {
+                    "en": "Your legs will be strong!",
+                    "ja": "あしが つよく なるね！"
+                  }
+                },
+                {
+                  "en": "I'll try 〇〇.",
+                  "ja": "〇〇 を やって みるよ。",
+                  "reply": {
+                    "en": "Good luck! You can do it.",
+                    "ja": "がんばってね！ きみなら できるよ。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Small habits make a big difference. Class is over!",
+            "ja": "ちいさな しゅうかんが おおきな ちがいに なるよ。じゅぎょうは おしまい！"
+          }
         }
       },
       "recap": {
@@ -4207,12 +5359,149 @@
         ],
         "aiTask": {
           "goalJa": "ハルが トトの やくを するよ。トトと スクリーン タイムの はなしを しよう。How much screen time do you have? と きいて、じぶんの じかんと きゅうけいの とりかたを つたえよう",
-          "starterEn": "Hi! Let's pretend I'm Toto. I like games, but I take breaks, too. How much screen time do you have?",
+          "starterEn": "Let's pretend I'm Toto. It's raining today, so I'm inside with my tablet. Ask me about it!",
           "targetExpressions": [
             "I play video games for one hour a day.",
             "How much screen time do you have?",
             "After one hour, I take a break and go outside."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Toto. It's raining today, so I'm inside with my tablet. Ask me about it!",
+                "ja": "ぼくが トトって ことに しよう。きょうは あめだから、いえの なかで タブレットを つかってるんだ。それに ついて きいて！"
+              },
+              "answers": [
+                {
+                  "en": "How much screen time do you have?",
+                  "ja": "どのくらい がめんを みてるの？",
+                  "reply": {
+                    "en": "About one hour a day.",
+                    "ja": "1にち だいたい 1じかん だよ。"
+                  }
+                },
+                {
+                  "en": "What do you watch on your tablet?",
+                  "ja": "タブレットで なにを みてるの？",
+                  "reply": {
+                    "en": "Funny animal videos!",
+                    "ja": "おもしろい どうぶつの どうが！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How about you? How much screen time do you have?",
+                "ja": "きみは？ どのくらい がめんを みる？"
+              },
+              "answers": [
+                {
+                  "en": "I play video games for one hour a day.",
+                  "ja": "1にち 1じかん テレビゲームを するよ。",
+                  "reply": {
+                    "en": "One hour. I have about one hour a day, too!",
+                    "ja": "1じかん。ぼくも 1にち だいたい 1じかん だよ！"
+                  }
+                },
+                {
+                  "en": "I watch videos for one hour on Sundays.",
+                  "ja": "にちようびに 1じかん どうがを みるよ。",
+                  "reply": {
+                    "en": "Only on Sundays? Not bad!",
+                    "ja": "にちようび だけ？ いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What do you do after that?",
+                "ja": "その あとは なにを するの？"
+              },
+              "answers": [
+                {
+                  "en": "After one hour, I take a break and go outside.",
+                  "ja": "1じかん たったら、きゅうけいして そとに でるよ。",
+                  "reply": {
+                    "en": "Me too! Fresh air is the best.",
+                    "ja": "ぼくも！ そとの くうきは さいこう。"
+                  }
+                },
+                {
+                  "en": "I take a break and stretch.",
+                  "ja": "きゅうけいして ストレッチ するよ。",
+                  "reply": {
+                    "en": "Stretching is good for your body!",
+                    "ja": "ストレッチは からだに いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "But it's raining today, so we can't go outside. What can we do instead?",
+                "ja": "でも きょうは あめで そとに いけないね。かわりに なにが できるかな？"
+              },
+              "answers": [
+                {
+                  "en": "Let's stretch inside!",
+                  "ja": "なかで ストレッチ しよう！",
+                  "reply": {
+                    "en": "OK! Arms up high!",
+                    "ja": "いいよ！ うでを たかく あげて！"
+                  }
+                },
+                {
+                  "en": "Let's read some books!",
+                  "ja": "ほんを よもう！",
+                  "reply": {
+                    "en": "Good idea! I have a fun comic book.",
+                    "ja": "いいね！ おもしろい マンガが あるよ。"
+                  }
+                },
+                {
+                  "en": "Let's play a card game!",
+                  "ja": "カードゲームを しよう！",
+                  "reply": {
+                    "en": "Yes! Cards are fun, and no screens!",
+                    "ja": "うん！ カードは たのしいし、がめんも ない！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Is too much screen time bad for your eyes?",
+                "ja": "がめんを みすぎると めに よく ないかな？"
+              },
+              "answers": [
+                {
+                  "en": "Yes. Let's rest our eyes!",
+                  "ja": "うん。めを やすめよう！",
+                  "reply": {
+                    "en": "OK! Close your eyes for a minute.",
+                    "ja": "うん！ ちょっと めを とじて。"
+                  }
+                },
+                {
+                  "en": "Yes, I think so. We should take breaks.",
+                  "ja": "うん、そう おもう。きゅうけいを とった ほうが いいね。",
+                  "reply": {
+                    "en": "You're right. Breaks are important.",
+                    "ja": "そうだね。きゅうけいは だいじ。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "One hour, then a break. That's our rule!",
+            "ja": "1じかん みたら、きゅうけい。それが ぼくたちの ルール！"
+          }
         }
       },
       "recap": {
@@ -4720,12 +6009,165 @@
         ],
         "aiTask": {
           "goalJa": "リコに アンケートの けっかを はっぴょう しよう。～ people ～. / Most people ～. / Only ～. を つかおう",
-          "starterEn": "Let's look at your survey results. How many people eat breakfast every day?",
+          "starterEn": "Let's present our habit survey! We asked eight people. What's our first result?",
           "targetExpressions": [
             "Five people eat breakfast every day.",
             "Most people sleep for nine hours or more.",
             "Only two people exercise every day."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's present our habit survey! We asked eight people. What's our first result?",
+                "ja": "しゅうかん アンケートを はっぴょう しよう！ 8にんに きいたよ。さいしょの けっかは？"
+              },
+              "answers": [
+                {
+                  "en": "Five people eat breakfast every day.",
+                  "ja": "5にんが まいにち あさごはんを たべます。",
+                  "reply": {
+                    "en": "Good start! Five out of eight.",
+                    "ja": "いい スタート！ 8にん ちゅう 5にん。"
+                  }
+                },
+                {
+                  "en": "Our first result is about breakfast. Five people eat breakfast every day.",
+                  "ja": "さいしょの けっかは あさごはんに ついて です。5にんが まいにち あさごはんを たべます。",
+                  "reply": {
+                    "en": "Clear and easy to understand!",
+                    "ja": "はっきりして いて わかりやすい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Next, what about sleep?",
+                "ja": "つぎは、ねる じかんは？"
+              },
+              "answers": [
+                {
+                  "en": "Most people sleep for nine hours or more.",
+                  "ja": "ほとんどの ひとが 9じかん いじょう ねます。",
+                  "reply": {
+                    "en": "Great! That's healthy.",
+                    "ja": "いいね！ けんこうてき。"
+                  }
+                },
+                {
+                  "en": "Six people sleep for nine hours or more.",
+                  "ja": "6にんが 9じかん いじょう ねます。",
+                  "reply": {
+                    "en": "Six! That's most people.",
+                    "ja": "6にん！ ほとんどの ひとだね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And exercise? Look at the chart.",
+                "ja": "それから うんどうは？ グラフを みて。"
+              },
+              "answers": [
+                {
+                  "en": "Only two people exercise every day.",
+                  "ja": "まいにち うんどう するのは 2にん だけ です。",
+                  "reply": {
+                    "en": "Only two! That's not many.",
+                    "ja": "2にん だけ！ すくないね。"
+                  }
+                },
+                {
+                  "en": "Two people exercise every day. That's not many.",
+                  "ja": "まいにち うんどう するのは 2にん。すくないね。",
+                  "reply": {
+                    "en": "Right. We need more exercise!",
+                    "ja": "そうだね。もっと うんどう しなくちゃ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why do you think so few people exercise every day?",
+                "ja": "どうして まいにち うんどう する ひとが すくないと おもう？"
+              },
+              "answers": [
+                {
+                  "en": "I think people are busy.",
+                  "ja": "みんな いそがしいんだと おもう。",
+                  "reply": {
+                    "en": "That's a good point.",
+                    "ja": "いい ところに きが ついたね。"
+                  }
+                },
+                {
+                  "en": "Because it rains a lot here.",
+                  "ja": "ここは あめが よく ふるから。",
+                  "reply": {
+                    "en": "That's true! It's hard on rainy days.",
+                    "ja": "たしかに！ あめの ひは むずかしいね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What's everyone's favorite healthy snack?",
+                "ja": "みんなの いちばん すきな けんこうな おやつは？"
+              },
+              "answers": [
+                {
+                  "en": "It's fruit! Most people like fruit.",
+                  "ja": "くだもの！ ほとんどの ひとが くだものが すき。",
+                  "reply": {
+                    "en": "Yum! I love fruit, too.",
+                    "ja": "おいしいよね！ わたしも くだもの だいすき。"
+                  }
+                },
+                {
+                  "en": "Fruit is everyone's favorite!",
+                  "ja": "くだものが みんなの いちばん！",
+                  "reply": {
+                    "en": "Yes! Apples and bananas!",
+                    "ja": "うん！ りんごと バナナ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Our presentation is almost done. What do you want to say to the audience?",
+                "ja": "はっぴょうは もうすぐ おわり。みんなに なにを いいたい？"
+              },
+              "answers": [
+                {
+                  "en": "Thank you for listening!",
+                  "ja": "きいて くれて ありがとう！",
+                  "reply": {
+                    "en": "Listen! Everyone is clapping!",
+                    "ja": "きいて！ みんな はくしゅ してる！"
+                  }
+                },
+                {
+                  "en": "Let's all eat breakfast every day!",
+                  "ja": "みんなで まいにち あさごはんを たべよう！",
+                  "reply": {
+                    "en": "Great message! Everyone is nodding.",
+                    "ja": "いい メッセージ！ みんな うなずいてる。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Wonderful! Let's show our chart at the Health Festival.",
+            "ja": "すばらしい！ けんこう まつりで グラフを みせようね。"
+          }
         }
       },
       "recap": {
@@ -5225,12 +6667,149 @@
         ],
         "aiTask": {
           "goalJa": "キコが カピーおばあちゃんの やくを するよ。カピーおばあちゃんに How long have you lived here? と きいて、むかしの はなしを きこう",
-          "starterEn": "Let's pretend I'm Granny Capy. Welcome to the Spring Inn, dear. Have some herbal tea. I've lived here for ten years. Before that, I lived by the sea. Do you like the sea?",
+          "starterEn": "Let's pretend I'm Granny Capy. Come and sit by the fire, dear. Do you have a question for me?",
           "targetExpressions": [
             "I've lived here for ten years.",
             "Before that, I lived by the sea.",
             "How long have you lived here? ― For ten years."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Granny Capy. Come and sit by the fire, dear. Do you have a question for me?",
+                "ja": "わたしが カピーおばあちゃんって ことに しよう。だんろの そばに すわって。なにか ききたい ことは ある？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! How long have you lived here?",
+                  "ja": "うん！ ここに どのくらい すんでるの？",
+                  "reply": {
+                    "en": "For ten years. I love this village.",
+                    "ja": "10ねんよ。この さとが だいすきなの。"
+                  }
+                },
+                {
+                  "en": "Yes! Do you like this village?",
+                  "ja": "うん！ この さとは すき？",
+                  "reply": {
+                    "en": "Yes, I love it. I've lived here for ten years.",
+                    "ja": "ええ、だいすき。ここに 10ねん すんで いるのよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Ask me one more question!",
+                "ja": "もう 1つ きいて！"
+              },
+              "answers": [
+                {
+                  "en": "Where did you live before that?",
+                  "ja": "その まえは どこに すんでたの？",
+                  "reply": {
+                    "en": "Before that, I lived by the sea. I still miss the waves.",
+                    "ja": "その まえは うみの そばに すんで いたの。いまでも なみが なつかしいわ。"
+                  }
+                },
+                {
+                  "en": "Did you live by the sea before?",
+                  "ja": "まえは うみの そばに すんでたの？",
+                  "reply": {
+                    "en": "Yes, I did. I still miss the waves.",
+                    "ja": "ええ、そうよ。いまでも なみが なつかしいわ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You be Granny Capy, and I'll ask. How long have you lived here?",
+                "ja": "こんどは こうたい しよう！ あなたが カピーおばあちゃんで、わたしが きくね。ここに どのくらい すんで いるの？"
+              },
+              "answers": [
+                {
+                  "en": "I've lived here for ten years.",
+                  "ja": "ここに 10ねん すんで いるのよ。",
+                  "reply": {
+                    "en": "Ten years! That's a long time.",
+                    "ja": "10ねん！ ながいね。"
+                  }
+                },
+                {
+                  "en": "For ten years.",
+                  "ja": "10ねんよ。",
+                  "reply": {
+                    "en": "Wow, ten whole years!",
+                    "ja": "わあ、まるまる 10ねん！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Where did you live before that?",
+                "ja": "その まえは どこに すんで いたの？"
+              },
+              "answers": [
+                {
+                  "en": "Before that, I lived by the sea.",
+                  "ja": "その まえは うみの そばに すんで いたのよ。",
+                  "reply": {
+                    "en": "By the sea! You remember my story well.",
+                    "ja": "うみの そば！ わたしの はなし、よく おぼえてるね。"
+                  }
+                },
+                {
+                  "en": "I lived by the sea. I miss the waves.",
+                  "ja": "うみの そばに すんで いたの。なみが なつかしいわ。",
+                  "reply": {
+                    "en": "Perfect! You sound just like me.",
+                    "ja": "かんぺき！ わたしに そっくり。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! I'm Granny Capy again. What do you like about this village?",
+                "ja": "もとに もどろう！ わたしは また カピーおばあちゃん。この さとの どんな ところが すき？"
+              },
+              "answers": [
+                {
+                  "en": "I like the warm springs.",
+                  "ja": "あたたかい いずみが すき。",
+                  "reply": {
+                    "en": "Me too! They warm my heart.",
+                    "ja": "わたしも！ こころまで あたたかく なるの。"
+                  }
+                },
+                {
+                  "en": "I love the friendly people here!",
+                  "ja": "ここの やさしい ひとたちが だいすき！",
+                  "reply": {
+                    "en": "Thank you, dear. We love you, too!",
+                    "ja": "ありがとう。わたしたちも あなたが だいすきよ！"
+                  }
+                },
+                {
+                  "en": "I like 〇〇.",
+                  "ja": "〇〇 が すき。",
+                  "reply": {
+                    "en": "Oh, how nice!",
+                    "ja": "まあ、すてきね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Warm water, warm hearts! Let's drink our tea before it gets cold.",
+            "ja": "あたたかい みずに、あたたかい こころ！ おちゃが さめない うちに のみましょう。"
+          }
         }
       },
       "recap": {
@@ -5727,12 +7306,149 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが カピーおばあちゃんの やくを するよ。カピーおばあちゃんと、ずっと つづけて いる ことを はなそう。I've ～ since I was ～. を つかおう",
-          "starterEn": "Let's pretend I'm Granny Capy. Oh, what a lovely song! I've grown herbs since I came to this village. What have you done for a long time?",
+          "starterEn": "Let's pretend I'm Granny Capy. It's a rainy afternoon. Let's talk in the lobby. What have you done for a long time?",
           "targetExpressions": [
             "I've played the piano since I was five.",
             "I've done karate since I was seven.",
             "What have you done for a long time?"
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Granny Capy. It's a rainy afternoon. Let's talk in the lobby. What have you done for a long time?",
+                "ja": "ぼくが カピーおばあちゃんって ことに しよう。あめの ごごね。ロビーで おしゃべり しましょう。あなたが ずっと つづけて いる ことは なに？"
+              },
+              "answers": [
+                {
+                  "en": "I've played the piano since I was five.",
+                  "ja": "5さいの ときから ピアノを ひいて いるよ。",
+                  "reply": {
+                    "en": "The piano! How lovely.",
+                    "ja": "ピアノ！ すてきね。"
+                  }
+                },
+                {
+                  "en": "I've done karate since I was seven.",
+                  "ja": "7さいの ときから からてを して いるよ。",
+                  "reply": {
+                    "en": "Karate! You must be strong.",
+                    "ja": "からて！ つよいのね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Do you still practice every week?",
+                "ja": "いまも まいしゅう れんしゅう して いるの？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Every Saturday.",
+                  "ja": "うん！ まいしゅう どようび。",
+                  "reply": {
+                    "en": "Every Saturday! Wonderful.",
+                    "ja": "まいしゅう どようび！ えらいわね。"
+                  }
+                },
+                {
+                  "en": "Yes, but sometimes I'm lazy.",
+                  "ja": "うん、でも ときどき さぼっちゃう。",
+                  "reply": {
+                    "en": "Ha ha! Everyone is lazy sometimes.",
+                    "ja": "あはは！ だれでも ときどき あるわよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now ask me the same question!",
+                "ja": "こんどは わたしに おなじ ことを きいて！"
+              },
+              "answers": [
+                {
+                  "en": "What have you done for a long time?",
+                  "ja": "ずっと つづけて いる ことは なに？",
+                  "reply": {
+                    "en": "Good question! I've cooked since I was little.",
+                    "ja": "いい しつもん！ ちいさい ころから りょうりを して いるのよ。"
+                  }
+                },
+                {
+                  "en": "How about you? Do you have a long-time hobby?",
+                  "ja": "あなたは？ ながく つづけて いる しゅみは ある？",
+                  "reply": {
+                    "en": "Yes! I've baked cookies since I was little.",
+                    "ja": "ええ！ ちいさい ころから クッキーを やいて いるのよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Do you like cooking, too?",
+                "ja": "あなたも りょうりは すき？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I make pancakes with my dad.",
+                  "ja": "うん！ おとうさんと パンケーキを つくるよ。",
+                  "reply": {
+                    "en": "Pancakes! Yummy!",
+                    "ja": "パンケーキ！ おいしそう！"
+                  }
+                },
+                {
+                  "en": "No, but I love eating!",
+                  "ja": "ううん、でも たべるのは だいすき！",
+                  "reply": {
+                    "en": "Ha ha! Eating is fun, too.",
+                    "ja": "あはは！ たべるのも たのしいわね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Tonight is the Rainy Day Show! Can you practice your introduction?",
+                "ja": "こんやは あめの ひの ショーよ！ じこしょうかいの れんしゅう、できる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! I've played the piano since I was five.",
+                  "ja": "いいよ！ 5さいの ときから ピアノを ひいて います。",
+                  "reply": {
+                    "en": "Perfect! Everyone will love it.",
+                    "ja": "かんぺき！ みんな きっと よろこぶわ。"
+                  }
+                },
+                {
+                  "en": "OK! I've done karate since I was seven.",
+                  "ja": "うん！ 7さいの ときから からてを して います。",
+                  "reply": {
+                    "en": "Strong and clear! Great.",
+                    "ja": "げんきで はっきり！ いいわね。"
+                  }
+                },
+                {
+                  "en": "Sure! I've done 〇〇 since I was six.",
+                  "ja": "いいよ！ 6さいの ときから 〇〇 を して います。",
+                  "reply": {
+                    "en": "Very nice! I can't wait to see it.",
+                    "ja": "とても いいわ！ みるのが たのしみ。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Wonderful! See you at the show tonight.",
+            "ja": "すばらしい！ こんやの ショーで あいましょう。"
+          }
         }
       },
       "recap": {
@@ -6231,12 +7947,149 @@
         ],
         "aiTask": {
           "goalJa": "ハルが トトの やくを するよ。トトと、ともだちの はなしを しよう。How long have you known ～? と きいたり、since や for で こたえたり しよう",
-          "starterEn": "Hi! Let's pretend I'm Toto. You two look like good friends. How long have you known your best friend?",
+          "starterEn": "Let's pretend I'm Toto. Look, Riko is over there by the foot spring! Ask me about her!",
           "targetExpressions": [
             "How long have you known Riko?",
             "I've known her since kindergarten.",
             "We've been friends for five years."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Toto. Look, Riko is over there by the foot spring! Ask me about her!",
+                "ja": "ぼくが トトって ことに しよう。みて、あしゆの そばに リコが いるよ！ リコの こと、きいて みて！"
+              },
+              "answers": [
+                {
+                  "en": "How long have you known Riko?",
+                  "ja": "リコと いつから しりあいなの？",
+                  "reply": {
+                    "en": "Since Monday! She came to my morning exercises.",
+                    "ja": "げつようび から！ ぼくの あさの たいそうに きて くれたんだ。"
+                  }
+                },
+                {
+                  "en": "Is Riko your friend?",
+                  "ja": "リコは ともだち？",
+                  "reply": {
+                    "en": "Yes! I met her on Monday at my morning exercises.",
+                    "ja": "うん！ げつようびに あさの たいそうで あったんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now I'll ask you. How long have you known your best friend?",
+                "ja": "こんどは ぼくが きくね。きみの しんゆうとは いつから しりあい？"
+              },
+              "answers": [
+                {
+                  "en": "I've known her since kindergarten.",
+                  "ja": "ようちえんの ときから しって いるよ。",
+                  "reply": {
+                    "en": "Kindergarten! That's a long time.",
+                    "ja": "ようちえん！ ながいね。"
+                  }
+                },
+                {
+                  "en": "I've known him since first grade.",
+                  "ja": "1ねんせいの ときから しって いるよ。",
+                  "reply": {
+                    "en": "First grade! That's a long time.",
+                    "ja": "1ねんせい！ ながいね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So how many years is that?",
+                "ja": "じゃあ、なんねんに なる？"
+              },
+              "answers": [
+                {
+                  "en": "We've been friends for five years.",
+                  "ja": "5ねん ともだち だよ。",
+                  "reply": {
+                    "en": "Five years! Wow!",
+                    "ja": "5ねん！ すごい！"
+                  }
+                },
+                {
+                  "en": "We've been friends for four years.",
+                  "ja": "4ねん ともだち だよ。",
+                  "reply": {
+                    "en": "Four years! Wow!",
+                    "ja": "4ねん！ すごい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What do you two do together?",
+                "ja": "ふたりで いっしょに なにを するの？"
+              },
+              "answers": [
+                {
+                  "en": "We play tag at the park.",
+                  "ja": "こうえんで おにごっこを するよ。",
+                  "reply": {
+                    "en": "Fun! I love tag, too.",
+                    "ja": "たのしそう！ ぼくも おにごっこ だいすき。"
+                  }
+                },
+                {
+                  "en": "We draw pictures together.",
+                  "ja": "いっしょに えを かくよ。",
+                  "reply": {
+                    "en": "That sounds fun!",
+                    "ja": "たのしそう！"
+                  }
+                },
+                {
+                  "en": "We 〇〇 together.",
+                  "ja": "いっしょに 〇〇 するよ。",
+                  "reply": {
+                    "en": "That sounds like fun!",
+                    "ja": "たのしそうだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Good friends are like warm springs! Do you know how long we've known each other?",
+                "ja": "いい ともだちは あたたかい いずみみたい！ ぼくたちは いつから しりあいか わかる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Since Monday!",
+                  "ja": "うん！ げつようび から！",
+                  "reply": {
+                    "en": "That's right! It feels like forever.",
+                    "ja": "そのとおり！ ずっと まえから みたいだね。"
+                  }
+                },
+                {
+                  "en": "Yes! Only five days, but it feels like forever!",
+                  "ja": "うん！ まだ 5かかん だけど、ずっと まえから みたい！",
+                  "reply": {
+                    "en": "I think so, too!",
+                    "ja": "ぼくも そう おもう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Warm water, warm hearts! Let's be friends forever.",
+            "ja": "あたたかい みずに、あたたかい こころ！ ずっと ともだちで いようね。"
+          }
         }
       },
       "recap": {
@@ -6737,12 +8590,149 @@
         ],
         "aiTask": {
           "goalJa": "リコが カピーおばあちゃんの やくを するよ。カピーおばあちゃんに、いずみの里での 1しゅうかんを はなそう。since Monday や for five days を つかおう",
-          "starterEn": "Let's pretend I'm Granny Capy. Hello, dear! You've been very busy this week. How long have you stayed at the Spring Inn?",
+          "starterEn": "Let's pretend I'm Granny Capy. Look at the calendar, dear. When did you come to my inn?",
           "targetExpressions": [
             "We've been here since Monday.",
             "We've stayed at the Spring Inn for five days.",
             "Haru has felt much better since Wednesday."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Granny Capy. Look at the calendar, dear. When did you come to my inn?",
+                "ja": "わたしが カピーおばあちゃんって ことに しよう。カレンダーを みて。いつ わたしの やどに きたかしら？"
+              },
+              "answers": [
+                {
+                  "en": "We've been here since Monday.",
+                  "ja": "げつようびから ここに いるよ。",
+                  "reply": {
+                    "en": "Since Monday! Time goes fast.",
+                    "ja": "げつようびから！ じかんが たつのは はやいわね。"
+                  }
+                },
+                {
+                  "en": "We came on Monday!",
+                  "ja": "げつようびに きたよ！",
+                  "reply": {
+                    "en": "That's right. Monday afternoon.",
+                    "ja": "そうね。げつようびの ごご だったわ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So how long have you stayed here?",
+                "ja": "じゃあ、ここに どのくらい とまって いるの？"
+              },
+              "answers": [
+                {
+                  "en": "We've stayed at the Spring Inn for five days.",
+                  "ja": "いずみの やどに 5かかん とまって いるよ。",
+                  "reply": {
+                    "en": "Five days already!",
+                    "ja": "もう 5かかん！"
+                  }
+                },
+                {
+                  "en": "Five days! Time goes so fast!",
+                  "ja": "5かかん！ じかんが たつのは すごく はやい！",
+                  "reply": {
+                    "en": "It really does!",
+                    "ja": "ほんとうに そうね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How is your friend Haru? He was sick.",
+                "ja": "ともだちの ハルは どう？ ぐあいが わるかったわね。"
+              },
+              "answers": [
+                {
+                  "en": "Haru has felt much better since Wednesday.",
+                  "ja": "ハルは すいようびから ずっと げんきに なって いるよ。",
+                  "reply": {
+                    "en": "Oh, I'm so glad!",
+                    "ja": "まあ、よかったわ！"
+                  }
+                },
+                {
+                  "en": "He feels great now! Thanks to Dr. Fern.",
+                  "ja": "いまは すごく げんき！ ファーンせんせいの おかげ。",
+                  "reply": {
+                    "en": "Dr. Fern is a wonderful doctor.",
+                    "ja": "ファーンせんせいは すばらしい おいしゃさんね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What do you like best about your stay?",
+                "ja": "とまって いて いちばん すきな ことは なに？"
+              },
+              "answers": [
+                {
+                  "en": "I like the warm springs best.",
+                  "ja": "あたたかい いずみが いちばん すき。",
+                  "reply": {
+                    "en": "The springs are our treasure.",
+                    "ja": "いずみは さとの たからものよ。"
+                  }
+                },
+                {
+                  "en": "I love your cookies!",
+                  "ja": "おばあちゃんの クッキーが だいすき！",
+                  "reply": {
+                    "en": "Ha ha! I'll bake some more.",
+                    "ja": "あはは！ もっと やくわね。"
+                  }
+                },
+                {
+                  "en": "I like 〇〇 best.",
+                  "ja": "〇〇 が いちばん すき。",
+                  "reply": {
+                    "en": "I'm happy to hear that.",
+                    "ja": "それを きいて うれしいわ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Please write something in the guest book. What will you write?",
+                "ja": "ゲストブックに なにか かいてね。なんて かく？"
+              },
+              "answers": [
+                {
+                  "en": "We've stayed here for five days, and we love it!",
+                  "ja": "ここに 5かかん とまって、だいすきに なったよ！",
+                  "reply": {
+                    "en": "What a lovely message!",
+                    "ja": "なんて すてきな メッセージ！"
+                  }
+                },
+                {
+                  "en": "Thank you for the warm springs and cookies!",
+                  "ja": "あたたかい いずみと クッキーを ありがとう！",
+                  "reply": {
+                    "en": "Oh, how sweet!",
+                    "ja": "まあ、うれしいわ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thank you, dear. I'll keep it forever.",
+            "ja": "ありがとう。ずっと だいじに するわね。"
+          }
         }
       },
       "recap": {
@@ -7247,12 +9237,189 @@
         ],
         "aiTask": {
           "goalJa": "キコが トトの やくを するよ。トトに、ずっと つづけて いる しゅみを はっぴょう しよう。I've practiced ～ for ～. と It's hard, but I love it. を つかおう",
-          "starterEn": "Hi! Let's pretend I'm Toto. I've practiced morning exercises for two years. What's your hobby? How long have you practiced?",
+          "starterEn": "Let's pretend I'm Toto. Welcome to Hobby Night! What's your hobby?",
           "targetExpressions": [
             "I've practiced karate for three years.",
             "It's hard, but I love it.",
             "How long have you practiced? ― For three years."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Toto. Welcome to Hobby Night! What's your hobby?",
+                "ja": "わたしが トトって ことに しよう。しゅみの よるへ ようこそ！ きみの しゅみは なに？"
+              },
+              "answers": [
+                {
+                  "en": "My hobby is karate!",
+                  "ja": "わたしの しゅみは からて！",
+                  "reply": {
+                    "en": "Karate! Cool!",
+                    "ja": "からて！ かっこいい！"
+                  }
+                },
+                {
+                  "en": "My hobby is the piano!",
+                  "ja": "わたしの しゅみは ピアノ！",
+                  "reply": {
+                    "en": "The piano! Lovely!",
+                    "ja": "ピアノ！ すてき！"
+                  }
+                },
+                {
+                  "en": "My hobby is 〇〇.",
+                  "ja": "わたしの しゅみは 〇〇。",
+                  "reply": {
+                    "en": "Oh, nice!",
+                    "ja": "わあ、いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How long have you practiced?",
+                "ja": "どのくらい れんしゅう して いるの？"
+              },
+              "answers": [
+                {
+                  "en": "For three years.",
+                  "ja": "3ねん だよ。",
+                  "reply": {
+                    "en": "Three years! That's a long time.",
+                    "ja": "3ねん！ ながいね。"
+                  }
+                },
+                {
+                  "en": "For about two years.",
+                  "ja": "だいたい 2ねん だよ。",
+                  "reply": {
+                    "en": "Two years! You must be good.",
+                    "ja": "2ねん！ きっと じょうずだね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Is it hard?",
+                "ja": "むずかしい？"
+              },
+              "answers": [
+                {
+                  "en": "It's hard, but I love it.",
+                  "ja": "むずかしいけど、だいすき。",
+                  "reply": {
+                    "en": "That's the best feeling!",
+                    "ja": "それが いちばん だね！"
+                  }
+                },
+                {
+                  "en": "Not really. It's easy and fun!",
+                  "ja": "そうでも ない。かんたんで たのしいよ！",
+                  "reply": {
+                    "en": "Lucky you!",
+                    "ja": "いいなあ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now say it all together for the audience!",
+                "ja": "じゃあ、みんなに まとめて いって みて！"
+              },
+              "answers": [
+                {
+                  "en": "I've practiced karate for three years.",
+                  "ja": "からてを 3ねん れんしゅう して います。",
+                  "reply": {
+                    "en": "Everyone is clapping!",
+                    "ja": "みんな はくしゅ してる！"
+                  }
+                },
+                {
+                  "en": "I've practiced the piano for two years.",
+                  "ja": "ピアノを 2ねん れんしゅう して います。",
+                  "reply": {
+                    "en": "Clear and strong! Everyone is clapping!",
+                    "ja": "はっきり げんきに いえた！ みんな はくしゅ してる！"
+                  }
+                },
+                {
+                  "en": "I've practiced 〇〇 for a long time.",
+                  "ja": "〇〇 を ながい あいだ れんしゅう して います。",
+                  "reply": {
+                    "en": "Nice speech! Everyone is listening.",
+                    "ja": "いい はっぴょう！ みんな きいてるよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now it's my turn! My hobby is jumping rope. Ask me a question!",
+                "ja": "こんどは わたしの ばん！ わたしの しゅみは なわとび。なにか きいて！"
+              },
+              "answers": [
+                {
+                  "en": "How long have you practiced?",
+                  "ja": "どのくらい れんしゅう して いるの？",
+                  "reply": {
+                    "en": "For three years! Every morning.",
+                    "ja": "3ねん！ まいあさ だよ。"
+                  }
+                },
+                {
+                  "en": "Is jumping rope hard?",
+                  "ja": "なわとびは むずかしい？",
+                  "reply": {
+                    "en": "Yes! Double jumps are very hard.",
+                    "ja": "うん！ にじゅうとびは すごく むずかしいの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Thank you for asking! What's your dream for your hobby?",
+                "ja": "きいて くれて ありがとう！ きみの しゅみの ゆめは なに？"
+              },
+              "answers": [
+                {
+                  "en": "I want to get a black belt!",
+                  "ja": "くろおびが とりたい！",
+                  "reply": {
+                    "en": "A black belt! You can do it!",
+                    "ja": "くろおび！ きみなら できるよ！"
+                  }
+                },
+                {
+                  "en": "I want to play at a big concert!",
+                  "ja": "おおきな コンサートで ひきたい！",
+                  "reply": {
+                    "en": "A big concert! I'll come and listen!",
+                    "ja": "おおきな コンサート！ ききに いくね！"
+                  }
+                },
+                {
+                  "en": "I want to 〇〇.",
+                  "ja": "〇〇 したい。",
+                  "reply": {
+                    "en": "What a great dream!",
+                    "ja": "すてきな ゆめだね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Keep practicing! Your dream will come true.",
+            "ja": "れんしゅう がんばってね！ ゆめは きっと かなうよ。"
+          }
         }
       },
       "recap": {
@@ -7753,12 +9920,149 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが エマ先生の やくを するよ。エマ先生が あつくて つかれて いるよ。You should ～. で アドバイス しよう",
-          "starterEn": "Let's pretend I'm Ms. Emma. Phew! This mountain path is long, and the sun is very hot. I feel tired and thirsty. What should I do?",
+          "starterEn": "Let's pretend I'm your teacher. The sun is so strong. I'm really thirsty! What should I do?",
           "targetExpressions": [
             "You should drink more water.",
             "It's hot today. You should wear a hat.",
             "You should take a short rest in the shade."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm your teacher. The sun is so strong. I'm really thirsty! What should I do?",
+                "ja": "ぼくが きみの せんせいって ことに しよう。ひざしが すごく つよいね。のどが からから！ どう したら いい？"
+              },
+              "answers": [
+                {
+                  "en": "You should drink more water.",
+                  "ja": "もっと みずを のんだ ほうが いいよ。",
+                  "reply": {
+                    "en": "Good idea. Small sips!",
+                    "ja": "いい かんがえ。すこしずつ のむね！"
+                  }
+                },
+                {
+                  "en": "Here, have some water!",
+                  "ja": "はい、みずを どうぞ！",
+                  "reply": {
+                    "en": "Thank you! Small sips are best.",
+                    "ja": "ありがとう！ すこしずつ のむのが いちばん。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh, my face feels hot, too. Any ideas?",
+                "ja": "あれ、かおも あつい。なにか いい かんがえ ある？"
+              },
+              "answers": [
+                {
+                  "en": "It's hot today. You should wear a hat.",
+                  "ja": "きょうは あついね。ぼうしを かぶった ほうが いいよ。",
+                  "reply": {
+                    "en": "You're right. I need a hat!",
+                    "ja": "そうだね。ぼうしが いる！"
+                  }
+                },
+                {
+                  "en": "You should put on a hat!",
+                  "ja": "ぼうしを かぶると いいよ！",
+                  "reply": {
+                    "en": "Good idea! I have one somewhere.",
+                    "ja": "いい かんがえ！ どこかに あるはず。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh no, my hat is at the bottom of my bag! There it is. What else can I do?",
+                "ja": "あれれ、ぼうしが かばんの いちばん したに！ あった。ほかに なにが できる？"
+              },
+              "answers": [
+                {
+                  "en": "You should take a short rest in the shade.",
+                  "ja": "ひかげで すこし やすんだ ほうが いいよ。",
+                  "reply": {
+                    "en": "Good idea. Let's sit under that big tree.",
+                    "ja": "いい かんがえ。あの おおきな きの したに すわろう。"
+                  }
+                },
+                {
+                  "en": "Look, a big tree! Let's sit in the shade.",
+                  "ja": "みて、おおきな き！ ひかげに すわろう。",
+                  "reply": {
+                    "en": "Yes, let's go!",
+                    "ja": "うん、いこう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "The shade feels nice. Are you OK, too?",
+                "ja": "ひかげは きもちいいね。きみも だいじょうぶ？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, I'm fine. But I'm thirsty, too.",
+                  "ja": "うん、だいじょうぶ。でも わたしも のどが かわいた。",
+                  "reply": {
+                    "en": "Then drink some water, too!",
+                    "ja": "じゃあ、きみも みずを のんでね！"
+                  }
+                },
+                {
+                  "en": "I'm a little hot. I should drink water, too.",
+                  "ja": "ちょっと あつい。わたしも みずを のまなきゃ。",
+                  "reply": {
+                    "en": "Yes, let's drink together.",
+                    "ja": "うん、いっしょに のもう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What should we do before we walk again?",
+                "ja": "また あるきだす まえに なにを したら いい？"
+              },
+              "answers": [
+                {
+                  "en": "We should put on our hats!",
+                  "ja": "ぼうしを かぶらなきゃ！",
+                  "reply": {
+                    "en": "Hats on! Ready to go.",
+                    "ja": "ぼうし よし！ じゅんび できた。"
+                  }
+                },
+                {
+                  "en": "Let's rest for five more minutes!",
+                  "ja": "あと 5ふん やすもう！",
+                  "reply": {
+                    "en": "Five more minutes. Good idea.",
+                    "ja": "あと 5ふん。いい かんがえ。"
+                  }
+                },
+                {
+                  "en": "We should 〇〇.",
+                  "ja": "〇〇 した ほうが いいね。",
+                  "reply": {
+                    "en": "OK, let's do that.",
+                    "ja": "わかった、そう しよう。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Water, a hat, and some shade. Now we're ready to walk!",
+            "ja": "みず、ぼうし、それに ひかげ。これで あるく じゅんびは ばっちり！"
+          }
         }
       },
       "recap": {
@@ -8260,12 +10564,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルが トトの やくを するよ。トトが あさごはんを ぬいて ねむそうだよ。You shouldn't ～. / You should ～. で やさしく アドバイス しよう",
-          "starterEn": "Hi! Let's pretend I'm Toto. I'm hungry and sleepy today. I didn't eat breakfast, and I went to bed very late. What should I do?",
+          "starterEn": "Let's pretend I'm Toto. Good morning! Time for morning exercises! Oh, you look tired. How do you feel?",
           "targetExpressions": [
             "You shouldn't skip breakfast.",
             "I'm hungry and sleepy. ― Did you eat breakfast?",
             "You shouldn't stay up late."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Toto. Good morning! Time for morning exercises! Oh, you look tired. How do you feel?",
+                "ja": "ぼくが トトって ことに しよう。おはよう！ あさの たいそうの じかん だよ！ あれ、つかれた かおだね。きぶんは どう？"
+              },
+              "answers": [
+                {
+                  "en": "I'm hungry and sleepy.",
+                  "ja": "おなかが すいて ねむい。",
+                  "reply": {
+                    "en": "Oh, me too! My legs feel heavy.",
+                    "ja": "あっ、ぼくも！ あしが おもいんだ。"
+                  }
+                },
+                {
+                  "en": "I'm OK. Just a little sleepy.",
+                  "ja": "だいじょうぶ。ちょっと ねむい だけ。",
+                  "reply": {
+                    "en": "Me too! My legs feel so heavy today.",
+                    "ja": "ぼくも！ きょうは あしが すごく おもいんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I wonder why. Ask me about my morning!",
+                "ja": "なんで だろう。ぼくの けさの こと、きいて みて！"
+              },
+              "answers": [
+                {
+                  "en": "Did you eat breakfast?",
+                  "ja": "あさごはんは たべた？",
+                  "reply": {
+                    "en": "No. I got up late, so I skipped it.",
+                    "ja": "ううん。ねぼうしたから ぬいちゃった。"
+                  }
+                },
+                {
+                  "en": "What did you eat this morning?",
+                  "ja": "けさは なにを たべたの？",
+                  "reply": {
+                    "en": "Nothing! I got up late, so I skipped breakfast.",
+                    "ja": "なにも！ ねぼうしたから あさごはんを ぬいちゃった。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Is it OK to skip breakfast?",
+                "ja": "あさごはんを ぬいても いいの？"
+              },
+              "answers": [
+                {
+                  "en": "No! You shouldn't skip breakfast.",
+                  "ja": "だめ！ あさごはんを ぬいちゃ だめだよ。",
+                  "reply": {
+                    "en": "OK. I won't skip it again.",
+                    "ja": "わかった。もう ぬかないよ。"
+                  }
+                },
+                {
+                  "en": "No. Your brain needs energy, too!",
+                  "ja": "だめ。のうにも エネルギーが いるんだよ！",
+                  "reply": {
+                    "en": "I didn't know that!",
+                    "ja": "しらなかった！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Last night, I played games until midnight. Was that OK?",
+                "ja": "きのうの よる、まよなかまで ゲームを して いたんだ。それって よかった？"
+              },
+              "answers": [
+                {
+                  "en": "No. You shouldn't stay up late.",
+                  "ja": "ううん。よふかし しちゃ だめだよ。",
+                  "reply": {
+                    "en": "You're right. That's why I got up late.",
+                    "ja": "そうだね。だから ねぼうしたんだ。"
+                  }
+                },
+                {
+                  "en": "No! You need lots of sleep.",
+                  "ja": "だめ！ たくさん ねなきゃ。",
+                  "reply": {
+                    "en": "You're right. I didn't get enough sleep.",
+                    "ja": "そうだね。ねむりが たりなかったんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So, what should I do tomorrow?",
+                "ja": "じゃあ、あしたは どう したら いい？"
+              },
+              "answers": [
+                {
+                  "en": "Go to bed early and eat breakfast!",
+                  "ja": "はやく ねて、あさごはんを たべてね！",
+                  "reply": {
+                    "en": "OK! I'll try it.",
+                    "ja": "わかった！ やって みるね。"
+                  }
+                },
+                {
+                  "en": "Eat a big breakfast, like rice and soup!",
+                  "ja": "ごはんと スープ みたいな しっかりした あさごはんを たべてね！",
+                  "reply": {
+                    "en": "Rice and soup! I'll ask for some.",
+                    "ja": "ごはんと スープ！ たのんで みるね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Early to bed, and breakfast every day!",
+            "ja": "はやく ねて、あさごはんは まいにち！"
+          }
         }
       },
       "recap": {
@@ -8769,12 +11202,149 @@
         ],
         "aiTask": {
           "goalJa": "リコが カピーおばあちゃんの やくを するよ。カピーおばあちゃんが はたらきすぎて つかれて いるよ。Why don't you ～? / Why don't we ～? で ていあん しよう",
-          "starterEn": "Let's pretend I'm Granny Capy. Oh dear, I've cleaned rooms all morning. My back is a little tired, but there's so much work.",
+          "starterEn": "Let's pretend I'm Granny Capy. I'm studying health words for the festival quiz. I started at nine o'clock, and now it's noon!",
           "targetExpressions": [
             "Why don't you take a break?",
             "You've studied for three hours!",
             "Why don't we go for a walk? ― That's a good idea."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Granny Capy. I'm studying health words for the festival quiz. I started at nine o'clock, and now it's noon!",
+                "ja": "わたしが カピーおばあちゃんって ことに しよう。おまつりの クイズの ために けんこうの ことばを べんきょう してるの。9じに はじめて、もう おひるよ！"
+              },
+              "answers": [
+                {
+                  "en": "Wow! You've studied for three hours!",
+                  "ja": "わあ！ 3じかんも べんきょう してるよ！",
+                  "reply": {
+                    "en": "Yes, I have. But I want to learn every word!",
+                    "ja": "ええ、そうなの。でも ぜんぶの ことばを おぼえたいの！"
+                  }
+                },
+                {
+                  "en": "Noon? That's a long time!",
+                  "ja": "おひる？ ながいね！",
+                  "reply": {
+                    "en": "I know. But I want to learn every word!",
+                    "ja": "そうなの。でも ぜんぶの ことばを おぼえたいの！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "But my eyes are so tired. What should I do?",
+                "ja": "でも めが すごく つかれたわ。どう したら いい？"
+              },
+              "answers": [
+                {
+                  "en": "Why don't you take a break?",
+                  "ja": "ひと やすみ したら？",
+                  "reply": {
+                    "en": "A break? But I'm not finished yet.",
+                    "ja": "ひと やすみ？ でも まだ おわって ないの。"
+                  }
+                },
+                {
+                  "en": "You should rest your eyes.",
+                  "ja": "めを やすめた ほうが いいよ。",
+                  "reply": {
+                    "en": "My eyes? But I'm not finished yet.",
+                    "ja": "め？ でも まだ おわって ないの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can you give me another idea?",
+                "ja": "ほかの アイデアも くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Why don't we go for a walk?",
+                  "ja": "いいよ！ いっしょに さんぽに いかない？",
+                  "reply": {
+                    "en": "A walk? That sounds nice.",
+                    "ja": "さんぽ？ いいわね。"
+                  }
+                },
+                {
+                  "en": "Sure! Let's go and see Toto in the square.",
+                  "ja": "いいよ！ ひろばの トトに あいに いこう。",
+                  "reply": {
+                    "en": "Toto? He always makes me smile.",
+                    "ja": "トト？ いつも わらわせて くれるのよね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "OK! Let's have some herbal tea after that, too!",
+                "ja": "いいわ！ その あとで ハーブティーも のみましょう！"
+              },
+              "answers": [
+                {
+                  "en": "That's a good idea.",
+                  "ja": "それは いい かんがえ だね。",
+                  "reply": {
+                    "en": "Then let's go!",
+                    "ja": "じゃあ、いきましょう！"
+                  }
+                },
+                {
+                  "en": "Yes! Your herbal tea is the best!",
+                  "ja": "うん！ おばあちゃんの ハーブティーは さいこう！",
+                  "reply": {
+                    "en": "Thank you, dear. Let's go!",
+                    "ja": "ありがとう。いきましょう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "The fresh air feels great! What do you want to do next?",
+                "ja": "そとの くうきが きもちいいわ！ つぎは なにが したい？"
+              },
+              "answers": [
+                {
+                  "en": "Let's walk to the foot spring!",
+                  "ja": "あしゆまで あるこう！",
+                  "reply": {
+                    "en": "Yes! Warm feet, happy heart.",
+                    "ja": "ええ！ あしが あたたまると こころも ぽかぽか。"
+                  }
+                },
+                {
+                  "en": "Let's look at the flowers!",
+                  "ja": "はなを みよう！",
+                  "reply": {
+                    "en": "They're so pretty this time of year.",
+                    "ja": "いまの きせつは とても きれいなのよ。"
+                  }
+                },
+                {
+                  "en": "Let's 〇〇!",
+                  "ja": "〇〇 しよう！",
+                  "reply": {
+                    "en": "Sounds fun!",
+                    "ja": "たのしそう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Fresh air is good for your brain. Thank you, dear!",
+            "ja": "そとの くうきは のうにも いいのね。ありがとう！"
+          }
         }
       },
       "recap": {
@@ -9276,12 +11846,149 @@
         ],
         "aiTask": {
           "goalJa": "キコが ねむい リスさんの やくを するよ。ねむい リスさんの なやみを きいて、You should ～. / Don't ～. で アドバイス しよう",
-          "starterEn": "Hello, Ask Birimo team! Let's pretend I'm Sleepy Squirrel. Dear Birimo, I can't sleep well. What should I do?",
+          "starterEn": "Let's pretend I'm Sleepy Squirrel. I sent a letter to the Ask Birimo! column. Can you read it for me?",
           "targetExpressions": [
             "Dear Birimo, I can't sleep well. What should I do?",
             "You should read a book before bed.",
             "Don't look at screens before bed."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Sleepy Squirrel. I sent a letter to the Ask Birimo! column. Can you read it for me?",
+                "ja": "わたしが ねむい リスさんって ことに しよう。「ビリモに きいて！」コーナーに てがみを おくったの。かわりに よんで くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Dear Birimo, I can't sleep well. What should I do?",
+                  "ja": "いいよ！ ビリモへ、よく ねむれません。どう したら いいですか？",
+                  "reply": {
+                    "en": "Yes, that's my letter. I really need help!",
+                    "ja": "そう、それが わたしの てがみ。ほんとうに こまってるの！"
+                  }
+                },
+                {
+                  "en": "OK! Dear Birimo, I can't sleep well. What should I do? From Sleepy Squirrel.",
+                  "ja": "うん！ ビリモへ、よく ねむれません。どう したら いいですか？ ねむい リスより。",
+                  "reply": {
+                    "en": "Thank you for reading it. I really need help!",
+                    "ja": "よんで くれて ありがとう。ほんとうに こまってるの！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Every night, I play games in bed. Then I can't sleep. What should I do?",
+                "ja": "まいばん、ベッドで ゲームを するの。そう すると ねむれないの。どう したら いい？"
+              },
+              "answers": [
+                {
+                  "en": "Don't look at screens before bed.",
+                  "ja": "ねる まえに がめんを みないで。",
+                  "reply": {
+                    "en": "No screens? OK, I'll try.",
+                    "ja": "がめんは なし？ わかった、やって みる。"
+                  }
+                },
+                {
+                  "en": "Don't play games in bed!",
+                  "ja": "ベッドで ゲームを しないで！",
+                  "reply": {
+                    "en": "No games in bed? OK, I'll try.",
+                    "ja": "ベッドで ゲームは なし？ わかった、やって みる。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "But what can I do before bed?",
+                "ja": "でも、ねる まえに なにを したら いいの？"
+              },
+              "answers": [
+                {
+                  "en": "You should read a book before bed.",
+                  "ja": "ねる まえに ほんを よむと いいよ。",
+                  "reply": {
+                    "en": "A book! That sounds calm and quiet.",
+                    "ja": "ほん！ おちついて しずかで いいね。"
+                  }
+                },
+                {
+                  "en": "You should drink some warm milk.",
+                  "ja": "あたたかい ミルクを のむと いいよ。",
+                  "reply": {
+                    "en": "Warm milk! That sounds cozy.",
+                    "ja": "あたたかい ミルク！ ほっと しそう。"
+                  }
+                },
+                {
+                  "en": "You should 〇〇.",
+                  "ja": "〇〇 すると いいよ。",
+                  "reply": {
+                    "en": "I'll try that tonight!",
+                    "ja": "こんばん やって みる！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Thank you! What time should I go to bed?",
+                "ja": "ありがとう！ なんじに ねたら いい？"
+              },
+              "answers": [
+                {
+                  "en": "At nine o'clock!",
+                  "ja": "9じ！",
+                  "reply": {
+                    "en": "Nine o'clock. I'll remember that!",
+                    "ja": "9じね。おぼえて おくね！"
+                  }
+                },
+                {
+                  "en": "You should go to bed at eight thirty.",
+                  "ja": "8じはんに ねると いいよ。",
+                  "reply": {
+                    "en": "Eight thirty. That's early, but OK!",
+                    "ja": "8じはん。はやいけど、わかった！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Birimo says a big snack in bed is a good idea. Is that good advice?",
+                "ja": "ビリモは ベッドで おやつを たくさん たべると いいって いうの。それって いい アドバイス？"
+              },
+              "answers": [
+                {
+                  "en": "No! Don't eat snacks in bed.",
+                  "ja": "ううん！ ベッドで おやつを たべないで。",
+                  "reply": {
+                    "en": "Ha ha! I thought so.",
+                    "ja": "あはは！ そう おもった。"
+                  }
+                },
+                {
+                  "en": "No, but a little warm milk is OK.",
+                  "ja": "ううん、でも あたたかい ミルクを すこし なら いいよ。",
+                  "reply": {
+                    "en": "OK! Just a little milk.",
+                    "ja": "わかった！ ミルクを すこし だけね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thank you! Tonight, I'll sleep well.",
+            "ja": "ありがとう！ こんやは ぐっすり ねむれそう。"
+          }
         }
       },
       "recap": {
@@ -9792,12 +12499,165 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが トトの そうだんの やくを するよ。トトの そうだんを きいて、I think you should ～ because ～. で りゆうも つけて アドバイス しよう",
-          "starterEn": "Happy 800 lessons! Let's pretend I'm Toto. I always feel sleepy in class. What should I do?",
+          "starterEn": "Let's pretend I'm Toto. Welcome to the Advice Show! I always feel sleepy in class. What should I do?",
           "targetExpressions": [
             "I think you should go to bed early because sleep is important.",
             "What should I do?",
             "That's good advice. Thank you!"
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Toto. Welcome to the Advice Show! I always feel sleepy in class. What should I do?",
+                "ja": "ぼくが トトって ことに しよう。アドバイス ショーへ ようこそ！ ぼく、じゅぎょう ちゅうに いつも ねむく なるんだ。どう したら いい？"
+              },
+              "answers": [
+                {
+                  "en": "I think you should go to bed early because sleep is important.",
+                  "ja": "ねむる ことは だいじ だから、はやく ねた ほうが いいと おもう。",
+                  "reply": {
+                    "en": "Go to bed early. OK!",
+                    "ja": "はやく ねる。わかった！"
+                  }
+                },
+                {
+                  "en": "I think you should eat breakfast because it gives you energy.",
+                  "ja": "げんきが でるから、あさごはんを たべた ほうが いいと おもう。",
+                  "reply": {
+                    "en": "Breakfast for energy. OK!",
+                    "ja": "げんきの ために あさごはん。わかった！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now it's your turn. Tell me your problem, and ask me for advice!",
+                "ja": "こんどは きみの ばん。きみの なやみを はなして、アドバイスを もとめて！"
+              },
+              "answers": [
+                {
+                  "en": "I have a headache. What should I do?",
+                  "ja": "あたまが いたいの。どう したら いい？",
+                  "reply": {
+                    "en": "I think you should rest and drink some water.",
+                    "ja": "やすんで、みずを のんだ ほうが いいと おもうよ。"
+                  }
+                },
+                {
+                  "en": "I'm nervous about tests. What should I do?",
+                  "ja": "テストが しんぱいなの。どう したら いい？",
+                  "reply": {
+                    "en": "I think you should take deep breaths.",
+                    "ja": "しんこきゅう すると いいと おもうよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Was my advice good?",
+                "ja": "ぼくの アドバイス、よかった？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! That's good advice. Thank you!",
+                  "ja": "うん！ いい アドバイス だね。ありがとう！",
+                  "reply": {
+                    "en": "You're welcome!",
+                    "ja": "どう いたしまして！"
+                  }
+                },
+                {
+                  "en": "Yes! I'll try it tonight.",
+                  "ja": "うん！ こんや やって みる。",
+                  "reply": {
+                    "en": "Great! Tell me how it goes.",
+                    "ja": "よかった！ どう だったか おしえてね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's a new problem! My friend and I had a fight. What should I do?",
+                "ja": "あたらしい なやみ だよ！ ともだちと けんか しちゃった。どう したら いい？"
+              },
+              "answers": [
+                {
+                  "en": "I think you should say sorry because friends are important.",
+                  "ja": "ともだちは だいじ だから、ごめんねって いった ほうが いいと おもう。",
+                  "reply": {
+                    "en": "Say sorry. You're right.",
+                    "ja": "ごめんねって いう。そうだね。"
+                  }
+                },
+                {
+                  "en": "I think you should talk to your friend.",
+                  "ja": "ともだちと はなした ほうが いいと おもう。",
+                  "reply": {
+                    "en": "Talk to my friend. I'll try.",
+                    "ja": "ともだちと はなす。やって みる。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "One more problem! I always forget my homework. What should I do?",
+                "ja": "もう 1つ なやみ！ いつも しゅくだいを わすれちゃうんだ。どう したら いい？"
+              },
+              "answers": [
+                {
+                  "en": "I think you should check your bag every night.",
+                  "ja": "まいばん かばんを たしかめた ほうが いいと おもう。",
+                  "reply": {
+                    "en": "Every night. Got it!",
+                    "ja": "まいばんね。わかった！"
+                  }
+                },
+                {
+                  "en": "I think you should write a note because it helps you remember.",
+                  "ja": "おぼえやすく なるから、メモを かいた ほうが いいと おもう。",
+                  "reply": {
+                    "en": "A note! Good idea.",
+                    "ja": "メモ！ いい かんがえ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Thank you for all your advice! Do you want to ask for one more piece of advice?",
+                "ja": "たくさん アドバイスを ありがとう！ もう 1つ アドバイスを もとめたい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I can't sleep well. What should I do?",
+                  "ja": "うん！ よく ねむれないの。どう したら いい？",
+                  "reply": {
+                    "en": "I think you should read a book before bed.",
+                    "ja": "ねる まえに ほんを よむと いいと おもうよ。"
+                  }
+                },
+                {
+                  "en": "No, thank you. That was fun!",
+                  "ja": "ううん、だいじょうぶ。たのしかった！",
+                  "reply": {
+                    "en": "It was! You gave great advice.",
+                    "ja": "うん！ すてきな アドバイスを くれたね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "That's the end of the Advice Show. Thank you, everyone!",
+            "ja": "これで アドバイス ショーは おしまい。みんな、ありがとう！"
+          }
         }
       },
       "recap": {
@@ -10304,12 +13164,149 @@
         ],
         "aiTask": {
           "goalJa": "カピーおばあちゃん（ハル）と しんぱいな ときに する ことを はなそう。When I'm worried, I ～. で こたえて、ハルにも きいて みよう",
-          "starterEn": "Hello, dear. Let's pretend I'm Granny Capy. You look a little worried. What do you do when you're worried?",
+          "starterEn": "Let's pretend I'm Granny Capy. Oh, dear, you look worried. Are you OK?",
           "targetExpressions": [
             "When I'm worried, I talk to my mom.",
             "What do you do when you're worried?",
             "I'm worried about the festival speech."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Granny Capy. Oh, dear, you look worried. Are you OK?",
+                "ja": "ぼくが カピーおばあちゃんって ことに しよう。あら、しんぱいそうな かおね。だいじょうぶ？"
+              },
+              "answers": [
+                {
+                  "en": "I'm worried about the festival speech.",
+                  "ja": "おまつりの スピーチが しんぱいなの。",
+                  "reply": {
+                    "en": "Oh, I see. The festival is next week.",
+                    "ja": "そうなのね。おまつりは らいしゅうだものね。"
+                  }
+                },
+                {
+                  "en": "Not really. I'm worried about my speech next week.",
+                  "ja": "あんまり。らいしゅうの スピーチが しんぱいなの。",
+                  "reply": {
+                    "en": "Oh, I see. Speeches can be scary.",
+                    "ja": "そうなのね。スピーチは どきどき するわよね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What do you do when you're worried?",
+                "ja": "しんぱいな とき、あなたは どう するの？"
+              },
+              "answers": [
+                {
+                  "en": "When I'm worried, I talk to my mom.",
+                  "ja": "しんぱいな ときは、おかあさんに はなすよ。",
+                  "reply": {
+                    "en": "That's a good idea. Talking helps.",
+                    "ja": "いい かんがえね。はなすと らくに なるわ。"
+                  }
+                },
+                {
+                  "en": "When I'm worried, I take a walk.",
+                  "ja": "しんぱいな ときは、さんぽを するよ。",
+                  "reply": {
+                    "en": "A walk! That helps a lot.",
+                    "ja": "さんぽ！ それは とても いいわね。"
+                  }
+                },
+                {
+                  "en": "When I'm worried, I 〇〇.",
+                  "ja": "しんぱいな ときは、〇〇 するよ。",
+                  "reply": {
+                    "en": "I see. That's a good way.",
+                    "ja": "なるほど。いい ほうほうね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now ask me the same question!",
+                "ja": "こんどは わたしに おなじ ことを きいて！"
+              },
+              "answers": [
+                {
+                  "en": "What do you do when you're worried?",
+                  "ja": "しんぱいな とき、どう するの？",
+                  "reply": {
+                    "en": "When I'm worried, I drink warm tea by the fire.",
+                    "ja": "しんぱいな ときは、だんろの そばで あたたかい おちゃを のむの。"
+                  }
+                },
+                {
+                  "en": "Do you get worried, too?",
+                  "ja": "おばあちゃんも しんぱいに なる？",
+                  "reply": {
+                    "en": "Yes, sometimes! Then I drink warm tea by the fire.",
+                    "ja": "ええ、ときどきね！ そう いう ときは だんろの そばで あたたかい おちゃを のむの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Remember, you're not alone here. Who can you talk to at the inn?",
+                "ja": "わすれないで、ここでは ひとりじゃ ないのよ。やどで だれに はなせる？"
+              },
+              "answers": [
+                {
+                  "en": "I can talk to you and my friends!",
+                  "ja": "おばあちゃんと ともだちに はなせる！",
+                  "reply": {
+                    "en": "Yes! We're always here for you.",
+                    "ja": "そうよ！ いつでも そばに いるわ。"
+                  }
+                },
+                {
+                  "en": "I can talk to our teacher.",
+                  "ja": "せんせいに はなせる。",
+                  "reply": {
+                    "en": "Yes! She's a good listener.",
+                    "ja": "そうね！ せんせいは よく きいて くれるわ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And how can we help you with your speech?",
+                "ja": "それで、スピーチの こと、どう やって てつだったら いい？"
+              },
+              "answers": [
+                {
+                  "en": "Can you listen to my speech tomorrow?",
+                  "ja": "あした わたしの スピーチを きいて くれる？",
+                  "reply": {
+                    "en": "Of course! I'll bring some tea.",
+                    "ja": "もちろん！ おちゃを もって いくわ。"
+                  }
+                },
+                {
+                  "en": "Let's practice the speech together!",
+                  "ja": "いっしょに スピーチの れんしゅうを しよう！",
+                  "reply": {
+                    "en": "Yes, let's! Practice makes it easier.",
+                    "ja": "ええ、そうしましょう！ れんしゅうすると らくに なるわ。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Talking helps. You'll do great at the festival!",
+            "ja": "はなすと らくに なるわね。おまつりでは きっと うまく いくわ！"
+          }
         }
       },
       "recap": {
@@ -10816,12 +13813,165 @@
         ],
         "aiTask": {
           "goalJa": "エマ先生（リコ）と いっしょに しんこきゅうを しよう。Take a deep breath. / Breathe in through your nose. / Breathe out slowly. を つかって、こんどは あなたが リコに おしえて みよう",
-          "starterEn": "Hi! Let's pretend I'm Ms. Emma. We can relax by the spring. Can you tell me how to take a deep breath?",
+          "starterEn": "Let's pretend I'm your teacher. Your heart is beating fast. Are you nervous?",
           "targetExpressions": [
             "Take a deep breath. Count to five.",
             "Breathe in through your nose.",
             "Breathe out slowly. ― I feel calm now."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm your teacher. Your heart is beating fast. Are you nervous?",
+                "ja": "わたしが あなたの せんせいって ことに しよう。むねが どきどき してるね。きんちょう してる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes. I'm nervous about my speech.",
+                  "ja": "うん。スピーチで きんちょう してる。",
+                  "reply": {
+                    "en": "That's OK. Everyone gets nervous.",
+                    "ja": "だいじょうぶ。だれでも きんちょう するよ。"
+                  }
+                },
+                {
+                  "en": "Yes, a little. My hands are shaking.",
+                  "ja": "うん、すこし。てが ふるえてる。",
+                  "reply": {
+                    "en": "That's OK. Let's calm down together.",
+                    "ja": "だいじょうぶ。いっしょに おちつこうね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Take a deep breath. Count to five. Ready?",
+                "ja": "しんこきゅう しよう。5まで かぞえてね。いい？"
+              },
+              "answers": [
+                {
+                  "en": "OK! One, two, three, four, five.",
+                  "ja": "うん！ 1、2、3、4、5。",
+                  "reply": {
+                    "en": "Very good!",
+                    "ja": "とても いいね！"
+                  }
+                },
+                {
+                  "en": "Yes. Can we count together?",
+                  "ja": "うん。いっしょに かぞえて くれる？",
+                  "reply": {
+                    "en": "Sure! One, two, three, four, five.",
+                    "ja": "いいよ！ 1、2、3、4、5。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now breathe out slowly, like a warm wind. Better?",
+                "ja": "こんどは ゆっくり いきを はいて。あたたかい かぜ みたいに。らくに なった？"
+              },
+              "answers": [
+                {
+                  "en": "I feel calm now. Thank you.",
+                  "ja": "いまは おちついたよ。ありがとう。",
+                  "reply": {
+                    "en": "I'm so glad.",
+                    "ja": "よかった。"
+                  }
+                },
+                {
+                  "en": "Yes, much better. My heart is slow now.",
+                  "ja": "うん、ずっと らく。どきどきが おさまった。",
+                  "reply": {
+                    "en": "Wonderful!",
+                    "ja": "すばらしい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're the teacher, and I'm nervous. Help me, please!",
+                "ja": "こんどは こうたい しよう！ あなたが せんせいで、わたしが きんちょう してる ほう。たすけて！"
+              },
+              "answers": [
+                {
+                  "en": "Take a deep breath. Count to five.",
+                  "ja": "しんこきゅう して。5まで かぞえてね。",
+                  "reply": {
+                    "en": "OK. One, two, three, four, five.",
+                    "ja": "うん。1、2、3、4、5。"
+                  }
+                },
+                {
+                  "en": "Don't worry. Let's breathe together.",
+                  "ja": "しんぱい しないで。いっしょに いきを しよう。",
+                  "reply": {
+                    "en": "OK. I'll try.",
+                    "ja": "うん。やって みる。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What do I do next?",
+                "ja": "つぎは どう するの？"
+              },
+              "answers": [
+                {
+                  "en": "Breathe in through your nose.",
+                  "ja": "はなから いきを すって。",
+                  "reply": {
+                    "en": "In through my nose. Like this?",
+                    "ja": "はなから すう。こんな かんじ？"
+                  }
+                },
+                {
+                  "en": "Close your eyes and breathe in slowly.",
+                  "ja": "めを とじて、ゆっくり いきを すって。",
+                  "reply": {
+                    "en": "Eyes closed. Like this?",
+                    "ja": "めを とじて。こんな かんじ？"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I did it! And then?",
+                "ja": "できた！ それから？"
+              },
+              "answers": [
+                {
+                  "en": "Breathe out slowly.",
+                  "ja": "ゆっくり いきを はいて。",
+                  "reply": {
+                    "en": "That feels nice. I feel calm now, too.",
+                    "ja": "きもちいい。わたしも おちついたよ。"
+                  }
+                },
+                {
+                  "en": "Now let the air out slowly, like a warm wind.",
+                  "ja": "こんどは あたたかい かぜ みたいに、ゆっくり いきを だして。",
+                  "reply": {
+                    "en": "Like a warm wind. My heart is calm now.",
+                    "ja": "あたたかい かぜ みたいに。むねが おちついたよ。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thank you, teacher! Deep breaths really work.",
+            "ja": "ありがとう、せんせい！ しんこきゅうって ほんとうに きくね。"
+          }
         }
       },
       "recap": {
@@ -11327,12 +14477,149 @@
         ],
         "aiTask": {
           "goalJa": "かなしい トト（キコ）の はなしを きいて、It's OK to feel sad sometimes. / You can ～. で やさしく はげまそう",
-          "starterEn": "Let's pretend I'm Toto. My best friend Mimi moved away. I feel so sad today.",
+          "starterEn": "Look over there, in the square. How does Toto look?",
           "targetExpressions": [
             "It's OK to feel sad sometimes.",
             "Toto looks sad. ― His friend moved away.",
             "You can write her a letter."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look over there, in the square. How does Toto look?",
+                "ja": "あそこの ひろばを みて。トトは どんな ようす？"
+              },
+              "answers": [
+                {
+                  "en": "Toto looks sad.",
+                  "ja": "トトは かなしそう。",
+                  "reply": {
+                    "en": "Yes. He's sitting all alone.",
+                    "ja": "うん。ひとりぼっちで すわってる。"
+                  }
+                },
+                {
+                  "en": "He looks sad. He's sitting alone.",
+                  "ja": "かなしそう。ひとりで すわってる。",
+                  "reply": {
+                    "en": "Yes. He isn't smiling today.",
+                    "ja": "うん。きょうは わらって ないね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Do you know why?",
+                "ja": "どうしてか しってる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes. His friend moved away.",
+                  "ja": "うん。ともだちが ひっこして いったの。",
+                  "reply": {
+                    "en": "Oh, that's sad. Let's go and talk to him.",
+                    "ja": "それは かなしいね。はなしに いこう。"
+                  }
+                },
+                {
+                  "en": "I'm not sure. Let's ask him.",
+                  "ja": "わからない。きいて みよう。",
+                  "reply": {
+                    "en": "OK. Let's go and talk to him.",
+                    "ja": "うん。はなしに いこう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's pretend I'm Toto now. My best friend Mimi moved away. I miss her so much!",
+                "ja": "わたしが トトって ことに しよう。しんゆうの ミミが ひっこして いっちゃったの。すごく さびしい！"
+              },
+              "answers": [
+                {
+                  "en": "It's OK to feel sad sometimes.",
+                  "ja": "ときどき かなしく なっても いいんだよ。",
+                  "reply": {
+                    "en": "Thank you. That helps a little.",
+                    "ja": "ありがとう。すこし らくに なった。"
+                  }
+                },
+                {
+                  "en": "I'm sorry. That's really sad.",
+                  "ja": "それは つらいね。ほんとうに かなしいね。",
+                  "reply": {
+                    "en": "Thank you for listening.",
+                    "ja": "きいて くれて ありがとう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "But what can I do?",
+                "ja": "でも、どう したら いいの？"
+              },
+              "answers": [
+                {
+                  "en": "You can write her a letter.",
+                  "ja": "てがみを かけるよ。",
+                  "reply": {
+                    "en": "A letter? Good idea!",
+                    "ja": "てがみ？ いい かんがえ！"
+                  }
+                },
+                {
+                  "en": "You can call her on the phone.",
+                  "ja": "でんわ できるよ。",
+                  "reply": {
+                    "en": "A phone call? Good idea!",
+                    "ja": "でんわ？ いい かんがえ！"
+                  }
+                },
+                {
+                  "en": "You can 〇〇.",
+                  "ja": "〇〇 できるよ。",
+                  "reply": {
+                    "en": "Oh, I didn't think of that!",
+                    "ja": "わあ、それは おもいつかなかった！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I'll do that! Will you help me?",
+                "ja": "そう する！ てつだって くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! I can help you.",
+                  "ja": "いいよ！ てつだうよ。",
+                  "reply": {
+                    "en": "Thank you! You're a good friend.",
+                    "ja": "ありがとう！ きみは いい ともだちだね。"
+                  }
+                },
+                {
+                  "en": "Of course! Let's do it together.",
+                  "ja": "もちろん！ いっしょに やろう。",
+                  "reply": {
+                    "en": "Yay! Thank you so much.",
+                    "ja": "やった！ ほんとうに ありがとう。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "I feel a little better now. Let's start!",
+            "ja": "すこし げんきに なったよ。さっそく はじめよう！"
+          }
         }
       },
       "recap": {
@@ -11839,12 +15126,149 @@
         ],
         "aiTask": {
           "goalJa": "しっぱいして おちこんで いる トト（ビリモ）に You did your best. / Don't give up. などの やさしい ことばを かけよう",
-          "starterEn": "Let's pretend I'm Toto. I fell down in the race today. I came last. I feel bad.",
+          "starterEn": "Let's pretend I'm Toto. I'm practicing my speech. Oh no! I forgot the next line. I can't do it!",
           "targetExpressions": [
             "You did your best. I'm proud of you.",
             "Don't give up. You can do it!",
             "Thank you. That makes me happy."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Toto. I'm practicing my speech. Oh no! I forgot the next line. I can't do it!",
+                "ja": "ぼくが トトって ことに しよう。スピーチの れんしゅうを してるんだ。あっ！ つぎの ことばを わすれちゃった。もう むり！"
+              },
+              "answers": [
+                {
+                  "en": "Don't give up. You can do it!",
+                  "ja": "あきらめないで。きみなら できるよ！",
+                  "reply": {
+                    "en": "OK. I'll try again.",
+                    "ja": "わかった。もう いちど やって みる。"
+                  }
+                },
+                {
+                  "en": "It's OK. Take a deep breath.",
+                  "ja": "だいじょうぶ。しんこきゅう して。",
+                  "reply": {
+                    "en": "OK. In and out. I'll try again.",
+                    "ja": "うん。すって、はいて。もう いちど やって みる。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I said the whole speech! There! I did it!",
+                "ja": "スピーチを ぜんぶ いえた！ ほら！ できた！"
+              },
+              "answers": [
+                {
+                  "en": "You did your best. I'm proud of you.",
+                  "ja": "せいいっぱい やったね。きみを ほこりに おもうよ。",
+                  "reply": {
+                    "en": "Really? Thank you!",
+                    "ja": "ほんとう？ ありがとう！"
+                  }
+                },
+                {
+                  "en": "Wow! That was great!",
+                  "ja": "わあ！ すごかったよ！",
+                  "reply": {
+                    "en": "Really? Thank you!",
+                    "ja": "ほんとう？ ありがとう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "But I was so nervous. Was it OK?",
+                "ja": "でも すごく きんちょう したんだ。だいじょうぶ だった？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! You spoke loud and clear.",
+                  "ja": "うん！ おおきな こえで はっきり いえてたよ。",
+                  "reply": {
+                    "en": "Loud and clear! Yay!",
+                    "ja": "おおきな こえで はっきり！ やった！"
+                  }
+                },
+                {
+                  "en": "Yes, it was great! Everyone gets nervous.",
+                  "ja": "うん、すごく よかった！ だれでも きんちょう するよ。",
+                  "reply": {
+                    "en": "That makes me feel better.",
+                    "ja": "それを きいて ほっと したよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "You're so kind. You always say nice things to me!",
+                "ja": "きみは ほんとうに やさしいね。いつも すてきな ことを いって くれる！"
+              },
+              "answers": [
+                {
+                  "en": "Thank you. That makes me happy.",
+                  "ja": "ありがとう。うれしいな。",
+                  "reply": {
+                    "en": "I mean it!",
+                    "ja": "ほんとうだよ！"
+                  }
+                },
+                {
+                  "en": "Thanks! You're my good friend.",
+                  "ja": "ありがとう！ きみは わたしの なかよしだよ。",
+                  "reply": {
+                    "en": "You're my good friend, too!",
+                    "ja": "きみも ぼくの なかよしだよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's write kind words on cards for the wall! What will you write?",
+                "ja": "かべに はる カードに やさしい ことばを かこう！ なんて かく？"
+              },
+              "answers": [
+                {
+                  "en": "Don't give up. You can do it!",
+                  "ja": "あきらめないで。きみなら できる！",
+                  "reply": {
+                    "en": "Great words! Everyone needs those.",
+                    "ja": "すてきな ことば！ みんなに ひつよう だね。"
+                  }
+                },
+                {
+                  "en": "You did your best!",
+                  "ja": "せいいっぱい やったね！",
+                  "reply": {
+                    "en": "Those words are so warm.",
+                    "ja": "その ことば、すごく あたたかいね。"
+                  }
+                },
+                {
+                  "en": "I'll write 〇〇.",
+                  "ja": "〇〇 って かくよ。",
+                  "reply": {
+                    "en": "Nice! Let's put it on the wall.",
+                    "ja": "いいね！ かべに はろう。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Kind words make everyone strong!",
+            "ja": "やさしい ことばは みんなを つよく するね！"
+          }
         }
       },
       "recap": {
@@ -12349,12 +15773,181 @@
         ],
         "aiTask": {
           "goalJa": "トト（ハル）と おちつく プランを はなそう。When I'm angry / sad / nervous, I ～. で じぶんの プランを つたえよう",
-          "starterEn": "Hi! Let's pretend I'm Toto. I'm making a calm-down plan, too. What do you do when you're angry?",
+          "starterEn": "Let's pretend I'm Toto. The festival is coming. Let's share our calm-down plans! What do you do when you're angry?",
           "targetExpressions": [
             "When I'm angry, I count to ten.",
             "When I'm sad, I hug my teddy bear.",
             "When I'm nervous, I take deep breaths."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Toto. The festival is coming. Let's share our calm-down plans! What do you do when you're angry?",
+                "ja": "ぼくが トトって ことに しよう。もうすぐ おまつり。おちつく プランを はなそう！ おこった とき、きみは どう する？"
+              },
+              "answers": [
+                {
+                  "en": "When I'm angry, I count to ten.",
+                  "ja": "おこった ときは、10まで かぞえるよ。",
+                  "reply": {
+                    "en": "Counting to ten! Smart.",
+                    "ja": "10まで かぞえる！ かしこいね。"
+                  }
+                },
+                {
+                  "en": "When I'm angry, I go to my room.",
+                  "ja": "おこった ときは、じぶんの へやに いくよ。",
+                  "reply": {
+                    "en": "Some quiet time! Good idea.",
+                    "ja": "しずかな じかん！ いい かんがえ。"
+                  }
+                },
+                {
+                  "en": "When I'm angry, I 〇〇.",
+                  "ja": "おこった ときは、〇〇 するよ。",
+                  "reply": {
+                    "en": "I see. That's a good plan.",
+                    "ja": "なるほど。いい プランだね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And what do you do when you're sad?",
+                "ja": "じゃあ、かなしい ときは どう する？"
+              },
+              "answers": [
+                {
+                  "en": "When I'm sad, I hug my teddy bear.",
+                  "ja": "かなしい ときは、くまの ぬいぐるみを ぎゅっと するよ。",
+                  "reply": {
+                    "en": "A teddy bear hug! So sweet.",
+                    "ja": "くまの ぬいぐるみを ぎゅっ！ かわいいね。"
+                  }
+                },
+                {
+                  "en": "When I'm sad, I listen to music.",
+                  "ja": "かなしい ときは、おんがくを きくよ。",
+                  "reply": {
+                    "en": "Music can help a lot.",
+                    "ja": "おんがくって すごく たすけに なるよね。"
+                  }
+                },
+                {
+                  "en": "When I'm sad, I 〇〇.",
+                  "ja": "かなしい ときは、〇〇 するよ。",
+                  "reply": {
+                    "en": "That sounds like a nice way.",
+                    "ja": "それは いい ほうほう だね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What about when you're nervous?",
+                "ja": "きんちょう した ときは？"
+              },
+              "answers": [
+                {
+                  "en": "When I'm nervous, I take deep breaths.",
+                  "ja": "きんちょう した ときは、しんこきゅう するよ。",
+                  "reply": {
+                    "en": "Deep breaths really work!",
+                    "ja": "しんこきゅうって ほんとうに きくよね！"
+                  }
+                },
+                {
+                  "en": "When I'm nervous, I drink some water.",
+                  "ja": "きんちょう した ときは、みずを のむよ。",
+                  "reply": {
+                    "en": "Water helps you relax!",
+                    "ja": "みずを のむと おちつくよね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Great plans! Now ask me about my plan!",
+                "ja": "いい プラン！ こんどは ぼくの プランを きいて！"
+              },
+              "answers": [
+                {
+                  "en": "What do you do when you're angry?",
+                  "ja": "おこった とき、どう するの？",
+                  "reply": {
+                    "en": "When I'm angry, I run around the square!",
+                    "ja": "おこった ときは、ひろばを はしりまわるよ！"
+                  }
+                },
+                {
+                  "en": "What do you do when you're nervous?",
+                  "ja": "きんちょう した とき、どう するの？",
+                  "reply": {
+                    "en": "When I'm nervous, I sing a song.",
+                    "ja": "きんちょう した ときは、うたを うたうよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Which plan works best for you?",
+                "ja": "きみには どの プランが いちばん きく？"
+              },
+              "answers": [
+                {
+                  "en": "Taking deep breaths works best.",
+                  "ja": "しんこきゅうが いちばん きく。",
+                  "reply": {
+                    "en": "Me too! It's easy, too.",
+                    "ja": "ぼくも！ かんたん だしね。"
+                  }
+                },
+                {
+                  "en": "Counting to ten works best for me.",
+                  "ja": "わたしには 10まで かぞえるのが いちばん きく。",
+                  "reply": {
+                    "en": "Nice! You can do it anywhere.",
+                    "ja": "いいね！ どこでも できるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's share our plans at the festival! What will you tell everyone?",
+                "ja": "おまつりで プランを はっぴょう しよう！ みんなに なんて いう？"
+              },
+              "answers": [
+                {
+                  "en": "When I'm nervous, I take deep breaths. It really works!",
+                  "ja": "きんちょう した ときは、しんこきゅう します。ほんとうに ききます！",
+                  "reply": {
+                    "en": "Everyone will want to try it!",
+                    "ja": "みんな やって みたく なるよ！"
+                  }
+                },
+                {
+                  "en": "Everyone can make a calm-down plan!",
+                  "ja": "だれでも おちつく プランが つくれるよ！",
+                  "reply": {
+                    "en": "Yes! Great message.",
+                    "ja": "うん！ すてきな メッセージ。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's stay calm and have fun at the festival!",
+            "ja": "おちついて、おまつりを たのしもう！"
+          }
         }
       },
       "recap": {
@@ -12863,12 +16456,141 @@
         ],
         "aiTask": {
           "goalJa": "カピーおばあちゃん（リコ）に けんこうな 1しゅうかんの プランを はなそう。On ～day, I'm going to ～. を つかって ようびごとに つたえよう",
-          "starterEn": "Hello, dear. Let's pretend I'm Granny Capy. You're going home soon. What are you going to do on Monday?",
+          "starterEn": "Let's pretend I'm Granny Capy. Let's make a healthy plan for next week. What are you going to do on Monday?",
           "targetExpressions": [
             "On Monday, I'm going to walk to school.",
             "On Wednesday, I'm going to eat more vegetables.",
             "On Saturday, I'm going to play outside."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Granny Capy. Let's make a healthy plan for next week. What are you going to do on Monday?",
+                "ja": "わたしが カピーおばあちゃんって ことに しよう。らいしゅうの けんこうな プランを つくりましょう。げつようびは なにを する？"
+              },
+              "answers": [
+                {
+                  "en": "On Monday, I'm going to walk to school.",
+                  "ja": "げつようびは、がっこうまで あるいて いくよ。",
+                  "reply": {
+                    "en": "Walking! Good for your legs.",
+                    "ja": "あるくのね！ あしに いいわ。"
+                  }
+                },
+                {
+                  "en": "On Monday, I'm going to go to bed early.",
+                  "ja": "げつようびは、はやく ねるよ。",
+                  "reply": {
+                    "en": "Early to bed! Very good.",
+                    "ja": "はやね！ とても いいわ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Good! What about Wednesday?",
+                "ja": "いいわね！ すいようびは？"
+              },
+              "answers": [
+                {
+                  "en": "On Wednesday, I'm going to eat more vegetables.",
+                  "ja": "すいようびは、やさいを もっと たべるよ。",
+                  "reply": {
+                    "en": "Vegetables! I'm proud of you.",
+                    "ja": "やさい！ えらいわ。"
+                  }
+                },
+                {
+                  "en": "On Wednesday, I'm going to jump rope.",
+                  "ja": "すいようびは、なわとびを するよ。",
+                  "reply": {
+                    "en": "Jump rope! That's fun exercise.",
+                    "ja": "なわとび！ たのしい うんどうね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And on Saturday?",
+                "ja": "それから どようびは？"
+              },
+              "answers": [
+                {
+                  "en": "On Saturday, I'm going to play outside.",
+                  "ja": "どようびは、そとで あそぶよ。",
+                  "reply": {
+                    "en": "Fresh air and sunshine!",
+                    "ja": "そとの くうきと おひさま！"
+                  }
+                },
+                {
+                  "en": "On Saturday, I'm going to go swimming.",
+                  "ja": "どようびは、およぎに いくよ。",
+                  "reply": {
+                    "en": "Swimming! Your whole body will be strong.",
+                    "ja": "すいえい！ からだ ぜんぶが つよく なるわ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What a healthy week! Now ask me about my plan!",
+                "ja": "なんて けんこうな 1しゅうかん！ こんどは わたしの プランを きいて！"
+              },
+              "answers": [
+                {
+                  "en": "What are you going to do on Sunday?",
+                  "ja": "にちようびは なにを するの？",
+                  "reply": {
+                    "en": "On Sunday, I'm going to cook vegetable soup. A big pot!",
+                    "ja": "にちようびは、やさいスープを つくるの。おおきな おなべで！"
+                  }
+                },
+                {
+                  "en": "What are you going to do next week?",
+                  "ja": "らいしゅうは なにを するの？",
+                  "reply": {
+                    "en": "I'm going to cook a big pot of vegetable soup on Sunday!",
+                    "ja": "にちようびに おおきな おなべで やさいスープを つくるの！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Do you want some of my soup?",
+                "ja": "わたしの スープ、すこし ほしい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, please! I'll bring a big bowl!",
+                  "ja": "うん、ほしい！ おおきな おわんを もって いくね！",
+                  "reply": {
+                    "en": "Ha ha! A big bowl for a healthy tummy!",
+                    "ja": "あはは！ けんこうな おなかに おおきな おわんね！"
+                  }
+                },
+                {
+                  "en": "Yes! I love vegetable soup.",
+                  "ja": "うん！ やさいスープ だいすき。",
+                  "reply": {
+                    "en": "Then I'll make a bowl for you.",
+                    "ja": "じゃあ あなたの ぶんも つくるわね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Wonderful! A healthy week starts with a good plan.",
+            "ja": "すばらしい！ けんこうな 1しゅうかんは いい プランから はじまるのよ。"
+          }
         }
       },
       "recap": {
@@ -13381,12 +17103,141 @@
         ],
         "aiTask": {
           "goalJa": "ファーン先生（キコ）の けんこう クイズに こたえよう。こんどは あなたが How many hours should ～? / Is it true or false? で クイズを だして みよう",
-          "starterEn": "Hello! Let's pretend I'm Dr. Fern. Let's do a health quiz. How many hours should children sleep?",
+          "starterEn": "Let's pretend I'm Dr. Fern. Welcome to the health quiz! Question one. How many hours should children sleep?",
           "targetExpressions": [
             "How many hours should children sleep?",
             "Nine to twelve hours.",
             "Is it true or false? ― It's true!"
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Dr. Fern. Welcome to the health quiz! Question one. How many hours should children sleep?",
+                "ja": "わたしが ファーンせんせいって ことに しよう。けんこう クイズへ ようこそ！ だい1もん。こどもは なんじかん ねると いい？"
+              },
+              "answers": [
+                {
+                  "en": "Nine to twelve hours.",
+                  "ja": "9じかんから 12じかん。",
+                  "reply": {
+                    "en": "Correct! Well done.",
+                    "ja": "せいかい！ よく できました。"
+                  }
+                },
+                {
+                  "en": "About six hours.",
+                  "ja": "だいたい 6じかん。",
+                  "reply": {
+                    "en": "Not quite. Kids need nine to twelve hours!",
+                    "ja": "ざんねん。こどもは 9じかんから 12じかん ひつようなの！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Question two. Washing your hands helps stop germs. Is it true or false?",
+                "ja": "だい2もん。てを あらうと ばいきんを ふせげる。ほんとう かな、うそ かな？"
+              },
+              "answers": [
+                {
+                  "en": "It's true!",
+                  "ja": "ほんとう！",
+                  "reply": {
+                    "en": "Correct! Soap and water stop germs.",
+                    "ja": "せいかい！ せっけんと みずで ばいきんを ふせげるの。"
+                  }
+                },
+                {
+                  "en": "It's false.",
+                  "ja": "うそ。",
+                  "reply": {
+                    "en": "Sorry, it's true! Soap and water stop germs.",
+                    "ja": "ざんねん、ほんとう なの！ せっけんと みずで ばいきんを ふせげるの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you're the quiz master! Ask me a question about sleep.",
+                "ja": "こんどは あなたが クイズの だしやくね！ ねむりに ついて しつもんして。"
+              },
+              "answers": [
+                {
+                  "en": "How many hours should children sleep?",
+                  "ja": "こどもは なんじかん ねると いい？",
+                  "reply": {
+                    "en": "Nine to twelve hours! Easy!",
+                    "ja": "9じかんから 12じかん！ かんたん！"
+                  }
+                },
+                {
+                  "en": "What time should children go to bed?",
+                  "ja": "こどもは なんじに ねると いい？",
+                  "reply": {
+                    "en": "Around eight or nine o'clock!",
+                    "ja": "8じか 9じ くらい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Next, ask me a true or false question!",
+                "ja": "つぎは、ほんとうか うそかの クイズを だして！"
+              },
+              "answers": [
+                {
+                  "en": "Carrots are vegetables. Is it true or false?",
+                  "ja": "にんじんは やさい。ほんとう かな、うそ かな？",
+                  "reply": {
+                    "en": "It's true! Easy!",
+                    "ja": "ほんとう！ かんたん！"
+                  }
+                },
+                {
+                  "en": "Cake is a vegetable. Is it true or false?",
+                  "ja": "ケーキは やさい。ほんとう かな、うそ かな？",
+                  "reply": {
+                    "en": "Ha ha! It's false!",
+                    "ja": "あはは！ うそ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "That was fun! Which question was your favorite?",
+                "ja": "たのしかった！ どの もんだいが いちばん すき だった？"
+              },
+              "answers": [
+                {
+                  "en": "My favorite was the sleep question.",
+                  "ja": "ねむりの もんだいが いちばん すき だった。",
+                  "reply": {
+                    "en": "Sleep is important!",
+                    "ja": "ねむりは だいじ だもんね！"
+                  }
+                },
+                {
+                  "en": "The germs question! It was a good one.",
+                  "ja": "ばいきんの もんだい！ いい もんだい だった。",
+                  "reply": {
+                    "en": "Germs are tiny, but important!",
+                    "ja": "ばいきんは ちいさいけど、だいじな ことだね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Great quiz! Let's do it again at the festival.",
+            "ja": "いい クイズ だったね！ おまつりでも やろう。"
+          }
         }
       },
       "recap": {
@@ -13897,12 +17748,149 @@
         ],
         "aiTask": {
           "goalJa": "ねむくて げんきが ない ペンパル（ビリモ）に、Dear friend, you should ～. / It's good for ～. で アドバイスを つたえよう",
-          "starterEn": "Hi! Let's pretend I'm your pen pal. I feel tired and sleepy in the morning. What should I do?",
+          "starterEn": "Let's pretend I'm a pen pal far away, and you're helping Kiko write to me. I feel sleepy every morning. What's the first line?",
           "targetExpressions": [
             "Dear friend, you should try a morning walk.",
             "It's good for your body and your mind.",
             "Your friend, Kiko"
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm a pen pal far away, and you're helping Kiko write to me. I feel sleepy every morning. What's the first line?",
+                "ja": "ぼくが とおくに すむ ペンパルで、きみは キコの てがみを てつだうって ことに しよう。まいあさ ねむいんだ。さいしょの ぎょうは なんて かく？"
+              },
+              "answers": [
+                {
+                  "en": "Dear friend, you should try a morning walk.",
+                  "ja": "ともだちへ、あさの さんぽを して みると いいよ。",
+                  "reply": {
+                    "en": "A morning walk? Sounds nice!",
+                    "ja": "あさの さんぽ？ よさそう！"
+                  }
+                },
+                {
+                  "en": "Dear friend, you should go to bed early.",
+                  "ja": "ともだちへ、はやく ねると いいよ。",
+                  "reply": {
+                    "en": "Early to bed? OK!",
+                    "ja": "はやく ねる？ わかった！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why is that good for me?",
+                "ja": "どうして それが ぼくに いいの？"
+              },
+              "answers": [
+                {
+                  "en": "It's good for your body and your mind.",
+                  "ja": "からだにも こころにも いいから。",
+                  "reply": {
+                    "en": "My body and my mind! Both!",
+                    "ja": "からだも こころも！ りょうほう！"
+                  }
+                },
+                {
+                  "en": "Because you'll feel fresh and awake!",
+                  "ja": "すっきり めが さめるから！",
+                  "reply": {
+                    "en": "Fresh and awake! I want that.",
+                    "ja": "すっきり めが さめる！ そう なりたい。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Thank you! What else should I do?",
+                "ja": "ありがとう！ ほかに なにを したら いい？"
+              },
+              "answers": [
+                {
+                  "en": "Eat a big breakfast, like salmon and rice!",
+                  "ja": "さけと ごはん みたいな しっかりした あさごはんを たべて！",
+                  "reply": {
+                    "en": "Salmon and rice! Yum!",
+                    "ja": "さけと ごはん！ おいしそう！"
+                  }
+                },
+                {
+                  "en": "Don't look at screens before bed.",
+                  "ja": "ねる まえに がめんを みないで。",
+                  "reply": {
+                    "en": "No screens at night. Got it!",
+                    "ja": "よるは がめんなし。わかった！"
+                  }
+                },
+                {
+                  "en": "You should 〇〇.",
+                  "ja": "〇〇 すると いいよ。",
+                  "reply": {
+                    "en": "OK! I'll try that.",
+                    "ja": "わかった！ やって みるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Great ideas! How should Kiko end the letter?",
+                "ja": "いい アイデア！ キコは てがみの さいごを どう しめくくったら いい？"
+              },
+              "answers": [
+                {
+                  "en": "Let's write \"Your friend, Kiko\" at the end.",
+                  "ja": "さいごに「あなたの ともだち、キコより」って かこう。",
+                  "reply": {
+                    "en": "Perfect! A warm ending.",
+                    "ja": "かんぺき！ あたたかい おわりかた。"
+                  }
+                },
+                {
+                  "en": "Write \"Take care!\" and then her name.",
+                  "ja": "「げんきでね！」って かいて、それから なまえを かいて。",
+                  "reply": {
+                    "en": "Nice! Short and kind.",
+                    "ja": "いいね！ みじかくて やさしい。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "The letter is ready to send! Will you write to me, too?",
+                "ja": "てがみを おくる じゅんびが できた！ きみも ぼくに かいて くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! I'll write to you soon.",
+                  "ja": "いいよ！ すぐ かくね。",
+                  "reply": {
+                    "en": "Yay! I'll wait for your letter.",
+                    "ja": "やった！ てがみを まってるね。"
+                  }
+                },
+                {
+                  "en": "Of course! I'll tell you about my mornings.",
+                  "ja": "もちろん！ わたしの あさの ことを かくね。",
+                  "reply": {
+                    "en": "I can't wait to read it!",
+                    "ja": "よむのが たのしみ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thank you! Tomorrow, I'll try your advice.",
+            "ja": "ありがとう！ あした、きみの アドバイスを やって みるね。"
+          }
         }
       },
       "recap": {
@@ -14414,12 +18402,165 @@
         ],
         "aiTask": {
           "goalJa": "カピーおばあちゃん（ハル）に たびの ふりかえりを はなそう。We've been here for ～. / You should ～. を つかい、にじの ことも はなそう",
-          "starterEn": "Hello, dear. Let's pretend I'm Granny Capy. You're leaving soon. How do you feel after your stay?",
+          "starterEn": "Let's pretend I'm Granny Capy. Your trip is almost over, dear. How was your stay?",
           "targetExpressions": [
             "We've been here for two weeks, and I feel great!",
             "What's wrong? ― I'm a little tired. You should rest.",
             "Look! There's a rainbow over the Heart Spring!"
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Granny Capy. Your trip is almost over, dear. How was your stay?",
+                "ja": "ぼくが カピーおばあちゃんって ことに しよう。たびも もうすぐ おわりね。ここでの くらしは どう だった？"
+              },
+              "answers": [
+                {
+                  "en": "We've been here for two weeks, and I feel great!",
+                  "ja": "ここに 2しゅうかん いて、すごく げんきに なったよ！",
+                  "reply": {
+                    "en": "I'm so happy to hear that!",
+                    "ja": "それを きいて とても うれしいわ！"
+                  }
+                },
+                {
+                  "en": "It was wonderful! I love this village.",
+                  "ja": "すばらしかった！ この さとが だいすき。",
+                  "reply": {
+                    "en": "Thank you, dear!",
+                    "ja": "ありがとう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "We climbed so many stairs today. How do you feel?",
+                "ja": "きょうは かいだんを たくさん のぼったわね。きぶんは どう？"
+              },
+              "answers": [
+                {
+                  "en": "I'm a little tired.",
+                  "ja": "ちょっと つかれた。",
+                  "reply": {
+                    "en": "Me too. My old legs!",
+                    "ja": "わたしも。としを とった あしには こたえるわ！"
+                  }
+                },
+                {
+                  "en": "I'm fine! But my legs are tired.",
+                  "ja": "げんき！ でも あしが つかれた。",
+                  "reply": {
+                    "en": "Mine, too. My old legs!",
+                    "ja": "わたしもよ。としを とった あしには こたえるわ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Ouch! Oh, dear!",
+                "ja": "いたた！ あらまあ！"
+              },
+              "answers": [
+                {
+                  "en": "What's wrong?",
+                  "ja": "どう したの？",
+                  "reply": {
+                    "en": "My knees hurt a little. I'm a little tired, too.",
+                    "ja": "ひざが すこし いたいの。それに すこし つかれたわ。"
+                  }
+                },
+                {
+                  "en": "Are you OK, Granny Capy?",
+                  "ja": "だいじょうぶ、カピーおばあちゃん？",
+                  "reply": {
+                    "en": "Not really. My knees hurt a little.",
+                    "ja": "あんまり。ひざが すこし いたいの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What should I do?",
+                "ja": "どう したら いいかしら？"
+              },
+              "answers": [
+                {
+                  "en": "I'm a little tired. You should rest. Let's both sit down.",
+                  "ja": "わたしも ちょっと つかれた。おばあちゃんは やすんだ ほうが いいよ。ふたりで すわろう。",
+                  "reply": {
+                    "en": "Yes, let's rest together.",
+                    "ja": "そうね、いっしょに やすみましょう。"
+                  }
+                },
+                {
+                  "en": "Let's sit down here by the spring.",
+                  "ja": "いずみの そばに すわろう。",
+                  "reply": {
+                    "en": "Good idea. Thank you.",
+                    "ja": "いい かんがえ。ありがとう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "This is nice. Oh! Look up at the sky!",
+                "ja": "ここは いいわね。あら！ そらを みて！"
+              },
+              "answers": [
+                {
+                  "en": "Look! There's a rainbow over the Heart Spring!",
+                  "ja": "みて！ ハートの いずみの うえに にじが かかってる！",
+                  "reply": {
+                    "en": "How beautiful!",
+                    "ja": "なんて きれいなの！"
+                  }
+                },
+                {
+                  "en": "Wow! It's a big rainbow!",
+                  "ja": "わあ！ おおきな にじ！",
+                  "reply": {
+                    "en": "How beautiful!",
+                    "ja": "なんて きれいなの！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "People say a rainbow is a bridge to faraway friends. Where do you think it goes?",
+                "ja": "にじは とおくの ともだちへの はしだって いわれて いるの。どこへ つづいて いると おもう？"
+              },
+              "answers": [
+                {
+                  "en": "I think it goes over the mountains.",
+                  "ja": "やまの むこうへ つづいて いると おもう。",
+                  "reply": {
+                    "en": "Maybe! Over the mountains and far away.",
+                    "ja": "そうかも！ やまを こえて、ずっと とおくへ。"
+                  }
+                },
+                {
+                  "en": "Maybe it goes to the Rainbow Bridge over there!",
+                  "ja": "あそこの にじの かけはしまで つづいて いるのかも！",
+                  "reply": {
+                    "en": "What a fun idea!",
+                    "ja": "たのしい かんがえね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a wonderful goodbye present! Come back again, dear.",
+            "ja": "なんて すてきな おわかれの プレゼント！ また きてね。"
+          }
         }
       },
       "recap": {
@@ -14933,12 +19074,181 @@
         ],
         "aiTask": {
           "goalJa": "カピーおばあちゃん（リコ）に けんこう まつりの かんそうと おれいを つたえよう。Healthy body, happy mind! / Thank you for everything. / Let's ～. を つかおう",
-          "starterEn": "Hello, dear. Let's pretend I'm Granny Capy. What a wonderful festival! Did you have fun today?",
+          "starterEn": "Let's pretend I'm Granny Capy. Welcome to the Health Festival! What's our festival motto?",
           "targetExpressions": [
             "Healthy body, happy mind!",
             "Thank you for everything, Granny Capy!",
             "Let's follow the rainbow!"
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Granny Capy. Welcome to the Health Festival! What's our festival motto?",
+                "ja": "わたしが カピーおばあちゃんって ことに しよう。けんこう まつりへ ようこそ！ おまつりの あいことばは なに？"
+              },
+              "answers": [
+                {
+                  "en": "Healthy body, happy mind!",
+                  "ja": "げんきな からだ、しあわせな こころ！",
+                  "reply": {
+                    "en": "That's right!",
+                    "ja": "そのとおり！"
+                  }
+                },
+                {
+                  "en": "Our motto is Healthy body, happy mind!",
+                  "ja": "あいことばは「げんきな からだ、しあわせな こころ！」だよ！",
+                  "reply": {
+                    "en": "Yes! That's it!",
+                    "ja": "そう！ それよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What did you learn in my village?",
+                "ja": "わたしの さとで なにを まなんだ？"
+              },
+              "answers": [
+                {
+                  "en": "I learned to take deep breaths.",
+                  "ja": "しんこきゅうの しかたを まなんだよ。",
+                  "reply": {
+                    "en": "Deep breaths help a lot.",
+                    "ja": "しんこきゅうは とても やくに たつわね。"
+                  }
+                },
+                {
+                  "en": "I learned to eat breakfast every day.",
+                  "ja": "まいにち あさごはんを たべる ことを まなんだよ。",
+                  "reply": {
+                    "en": "Breakfast gives you energy!",
+                    "ja": "あさごはんで げんきが でるわね！"
+                  }
+                },
+                {
+                  "en": "I learned 〇〇.",
+                  "ja": "〇〇 を まなんだよ。",
+                  "reply": {
+                    "en": "Wonderful!",
+                    "ja": "すばらしいわ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Which part of the festival is the most fun for you?",
+                "ja": "おまつりで いちばん たのしいのは どこ？"
+              },
+              "answers": [
+                {
+                  "en": "I like the health quiz best!",
+                  "ja": "けんこう クイズが いちばん すき！",
+                  "reply": {
+                    "en": "The quiz is fun!",
+                    "ja": "クイズは たのしいわね！"
+                  }
+                },
+                {
+                  "en": "I like the healthy snacks!",
+                  "ja": "けんこうな おやつが すき！",
+                  "reply": {
+                    "en": "Fruit is so good!",
+                    "ja": "くだものは おいしいわね！"
+                  }
+                },
+                {
+                  "en": "I like 〇〇 best.",
+                  "ja": "〇〇 が いちばん すき。",
+                  "reply": {
+                    "en": "Oh, how nice!",
+                    "ja": "まあ、いいわね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Your trip here is almost over. Is there anything you want to say to me?",
+                "ja": "ここでの たびも もうすぐ おわりね。わたしに なにか いいたい ことは ある？"
+              },
+              "answers": [
+                {
+                  "en": "Thank you for everything, Granny Capy!",
+                  "ja": "いろいろ ありがとう、カピーおばあちゃん！",
+                  "reply": {
+                    "en": "Oh, you're welcome, dear!",
+                    "ja": "まあ、どう いたしまして！"
+                  }
+                },
+                {
+                  "en": "Thank you for the warm tea and cookies!",
+                  "ja": "あたたかい おちゃと クッキーを ありがとう！",
+                  "reply": {
+                    "en": "Oh, you're welcome, dear!",
+                    "ja": "まあ、どう いたしまして！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "The rainbow is back! It goes over the mountains. Look!",
+                "ja": "にじが また でたわ！ やまの むこうへ つづいて いる。みて！"
+              },
+              "answers": [
+                {
+                  "en": "Let's follow the rainbow!",
+                  "ja": "にじを おいかけよう！",
+                  "reply": {
+                    "en": "Yes! It's time for your next adventure.",
+                    "ja": "ええ！ つぎの ぼうけんの じかんね。"
+                  }
+                },
+                {
+                  "en": "Wow! It's so big and bright!",
+                  "ja": "わあ！ すごく おおきくて あかるい！",
+                  "reply": {
+                    "en": "It's a sign for your next adventure.",
+                    "ja": "つぎの ぼうけんの しるしよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Before you go, let's say our motto together one more time! Ready?",
+                "ja": "でかける まえに、もう いちど いっしょに あいことばを いいましょう！ いい？"
+              },
+              "answers": [
+                {
+                  "en": "Healthy body, happy mind!",
+                  "ja": "げんきな からだ、しあわせな こころ！",
+                  "reply": {
+                    "en": "Healthy body, happy mind!",
+                    "ja": "げんきな からだ、しあわせな こころ！"
+                  }
+                },
+                {
+                  "en": "Sure! One, two, three!",
+                  "ja": "いいよ！ いち、に、さん！",
+                  "reply": {
+                    "en": "Healthy body, happy mind!",
+                    "ja": "げんきな からだ、しあわせな こころ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Goodbye, dear! Follow the rainbow, and stay healthy!",
+            "ja": "さようなら！ にじを おいかけて、げんきでね！"
+          }
         }
       },
       "recap": {

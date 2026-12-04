@@ -237,7 +237,7 @@ export const WORLD_23: LessonRolePlay[] = [
       ["Twelve spoons! It took a long time.", "じゅうにはい！ じかんが かかりました。", "Twelve? Wow!", "じゅうにはい？ わあ！"],
     ]),
     T("Did you try a carrot, too?", "にんじんも ためした？", [
-      ["Yes! We predicted it would float. It sank.", "うん！ うくと よそうしたけど、しずんだよ。", "Ha ha! Bye-bye, carrot!", "あはは！ にんじん、ばいばーい！"],
+      ["Yes! We predicted it would float. It sank.", "うん！ うくと よそうしたけど、しずんだよ。", "Ha ha! Goodbye, carrot!", "あはは！ にんじん、ばいばーい！"],
       ["No, we didn't. Birimo's team did!", "ううん、しなかった。ビリモの チームが したよ！", "Ha ha! Their carrot sank!", "あはは！ あの チームの にんじんは しずんだね！"],
     ]),
     T("That was a great report! Any last words for the audience?", "すてきな はっぴょう だったよ！ さいごに みんなに ひとこと ある？", [
@@ -424,8 +424,8 @@ export const WORLD_23: LessonRolePlay[] = [
       ["Apples are grown in Aomori.", "りんごは あおもりで そだてられてるよ。", "Yes! Aomori apples are so sweet.", "そう！ あおもりの りんごは とても あまいよね。"],
       ["They're grown in Aomori and Nagano.", "あおもりと ながので そだてられてるよ。", "Yes! Both places have great apples.", "そう！ どっちも おいしい りんごが あるね。"],
     ]),
-    T("Next, mikan oranges! Tell me where they're grown!", "つぎは みかん！ どこで そだてられて いるか おしえて！", [
-      ["They're grown in Ehime.", "えひめで そだてられてるよ。", "That's right! Ehime has lots of mikan.", "そのとおり！ えひめには みかんが いっぱい。"],
+    T("Next, mandarin oranges! Tell me where they're grown!", "つぎは みかん！ どこで そだてられて いるか おしえて！", [
+      ["They're grown in Ehime.", "えひめで そだてられてるよ。", "That's right! Ehime has lots of orange trees.", "そのとおり！ えひめには みかんの きが いっぱい。"],
       ["I'm not sure. Where are they grown?", "わからない。どこで そだてられてるの？", "They're grown in Ehime and Wakayama.", "えひめや わかやまで そだてられてるよ。"],
     ]),
     T("What food is grown near your home?", "きみの いえの ちかくでは どんな たべものが そだてられてる？", [

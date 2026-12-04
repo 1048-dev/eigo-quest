@@ -725,7 +725,7 @@ export const WORLD_26: LessonRolePlay[] = [
   L(780, "birimo", [
     T("Let's pretend I'm a visitor. I watched your whole play from the back! Clap, clap!", "ぼくが おきゃくさんって ことに しよう。うしろの せきから きみたちの げきを ぜんぶ みたよ！ パチパチ！", [
       ["Thank you for watching our play!", "わたしたちの げきを みて くれて ありがとう！", "You're welcome! It was wonderful!", "どういたしまして！ すばらしかったよ！"],
-      ["Thank you so much for coming!", "きて くれて ほんとうに ありがとう！", "My pleasure! It was wonderful!", "こちらこそ！ すばらしかったよ！"],
+      ["Thank you so much for coming!", "きて くれて ほんとうに ありがとう！", "I'm so glad I came! It was wonderful!", "きて よかった！ すばらしかったよ！"],
     ]),
     T("That was my first time in a big theater!", "おおきな げきじょうは はじめて だったんだ！", [
       ["We hope you enjoyed it.", "たのしんで もらえて いたら うれしいな。", "I did! Very much!", "たのしかった！ とっても！"],

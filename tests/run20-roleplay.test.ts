@@ -159,9 +159,11 @@ describe("run20: ロールプレイ台本の データ チェック", () => {
     expect(rolePlayDataIssues(1172, claims).map((i) => i.kind)).toContain("child-told-character-name");
   });
 
-  it("台本の ある レッスンは ぜんぶ 問題 0（データ・シミュレーション）", () => {
+  it("1,200 レッスン ぜんぶに 台本が あり、ぜんぶ 問題 0（データ・シミュレーション）", () => {
     const withRp = LESSONS.filter((l) => l.conversation?.rolePlay);
-    expect(withRp.length).toBeGreaterThanOrEqual(660);
+    expect(LESSONS.length).toBe(1200);
+    expect(LESSONS.filter((l) => !l.conversation?.rolePlay).map((l) => l.lessonNo)).toEqual([]);
+    expect(withRp.length).toBe(1200);
     const issues = withRp.flatMap((l) => simulateConversation(l.lessonNo, l.conversation!));
     expect(issues).toEqual([]);
   });
@@ -180,8 +182,16 @@ describe("run20: ロールプレイ台本の データ チェック", () => {
     expect(usedTargets("Our teacher said, 'Well done!'", ["～ said, ～."])).toEqual(["～ said, ～."]);
   });
 
-  it("ワールド1〜22（L1〜660）と 台本ファイルの ある ワールドは ぜんぶ 台本が あり、小1（〜L200）は 3〜4 ターン・それより あとは 4〜6 ターン", () => {
-    for (let w = 1; w <= 22; w++) expect(SCRIPTED_WORLDS, `world-${w}`).toContain(w);
+  it("台本の ない レッスンは シミュレーションで roleplay-missing に なる（1,200 レッスン ぜんぶに 台本が いる）", () => {
+    const { rolePlay: _rp, ...noRp } = getLesson(700)!.conversation!;
+    void _rp;
+    const kinds = simulateConversation(700, noRp).map((i) => i.kind);
+    expect(kinds).toContain("roleplay-missing");
+    expect(simulateConversation(700, getLesson(700)!.conversation!).map((i) => i.kind)).not.toContain("roleplay-missing");
+  });
+
+  it("ワールド1〜40（L1〜1200）ぜんぶに 台本ファイルと 台本が あり、小1（〜L200）は 3〜4 ターン・それより あとは 4〜6 ターン", () => {
+    for (let w = 1; w <= 40; w++) expect(SCRIPTED_WORLDS, `world-${w}`).toContain(w);
     const nos = SCRIPTED_WORLDS.flatMap((w) => Array.from({ length: 30 }, (_, i) => (w - 1) * 30 + i + 1));
     for (const n of nos) {
       const rp = getLesson(n)!.conversation!.rolePlay;

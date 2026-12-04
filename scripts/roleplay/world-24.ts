@@ -571,7 +571,7 @@ export const WORLD_24: LessonRolePlay[] = [
   ], ["Now I can get to the museum!", "これで はくぶつかんに いけるね！"]),
 
   L(714, "riko", [
-    T("I want to go to the museum, the tower, the garden, the palace and the market! All today!", "はくぶつかんと タワーと にわと きゅうでんと いちばに いきたい！ ぜんぶ きょう！", [
+    T("I want to see five places today! The museum, the tower, the garden, the palace and the market!", "きょう 5かしょ いきたい！ はくぶつかんと タワーと にわと きゅうでんと いちば！", [
       ["It's impossible to see everything in one day.", "1にちで ぜんぶ みるのは むりだよ。", "Oh no, you're right.", "あーあ、そのとおり だね。"],
       ["That's too many! We don't have time!", "おおすぎるよ！ じかんが ないよ！", "Oh no, you're right.", "あーあ、そのとおり だね。"],
     ]),
@@ -688,7 +688,7 @@ export const WORLD_24: LessonRolePlay[] = [
     ]),
     T("Your turn! Ask me the same question!", "あなたの ばん です！ おなじ しつもんを して ください！", [
       ["Which country do you want to visit someday?", "いつか どの くにに いって みたい ですか？", "I want to visit Canada! I've never been there.", "カナダに いって みたい です！ いった ことが ないので。"],
-      ["And you? Which country do you want to go to?", "あなたは？ どの くにに いきたい ですか？", "Canada! I want to see the mountains there.", "カナダ！ そこの やまを みたい です。"],
+      ["How about you? Which country do you want to go to?", "あなたは？ どの くにに いきたい ですか？", "Canada! I want to see the mountains there.", "カナダ！ そこの やまを みたい です。"],
     ]),
   ], ["Thank you! It was so nice talking with you!", "ありがとう！ おはなし できて とても たのしかった です！"]),
 

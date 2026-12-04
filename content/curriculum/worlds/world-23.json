@@ -138,12 +138,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルと けんきゅうじょの ばしょを はなそう。ハルが「ここで なにを する？」と きくから、Scientists study ～ here. の ように こたえて、さいごに ハルにも しつもんを かえそう",
-          "starterEn": "Welcome to the Green Laboratory! I'm a scientist. What do you think scientists study here?",
+          "starterEn": "We're at the Green Laboratory! Let's go in. How does it feel inside?",
           "targetExpressions": [
             "Scientists study plants here.",
             "What do scientists do here?",
             "It's warm and green inside."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "We're at the Green Laboratory! Let's go in. How does it feel inside?",
+                "ja": "みどりの けんきゅうじょに ついたよ！ はいって みよう。なかは どんな かんじ？"
+              },
+              "answers": [
+                {
+                  "en": "It's warm and green inside.",
+                  "ja": "なかは あたたかくて、みどりが いっぱい。",
+                  "reply": {
+                    "en": "Yes! It feels like a jungle!",
+                    "ja": "うん！ ジャングル みたい！"
+                  }
+                },
+                {
+                  "en": "It's hot and wet in here!",
+                  "ja": "ここは あつくて、しめってるね！",
+                  "reply": {
+                    "en": "Yes! So many plants, like a jungle!",
+                    "ja": "うん！ しょくぶつが いっぱいで、ジャングル みたい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look, there's Dr. Moss, the head scientist. What should we ask?",
+                "ja": "みて、いちばん えらい かがくしゃの モスはかせが いるよ。なにを きこうか？"
+              },
+              "answers": [
+                {
+                  "en": "What do scientists do here?",
+                  "ja": "かがくしゃは ここで なにを するの？",
+                  "reply": {
+                    "en": "Good question! Let's listen.",
+                    "ja": "いい しつもん！ きいて みよう。"
+                  }
+                },
+                {
+                  "en": "What's in that glass box?",
+                  "ja": "あの ガラスの はこには なにが はいってるの？",
+                  "reply": {
+                    "en": "Good question! Let's ask about it later.",
+                    "ja": "いい しつもん！ あとで きいて みよう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh no, Dr. Moss talks so fast! I missed the first part. What do scientists do here?",
+                "ja": "あれっ、モスはかせ はやくちだね！ さいしょを ききのがしちゃった。かがくしゃは ここで なにを するの？"
+              },
+              "answers": [
+                {
+                  "en": "Scientists study plants here.",
+                  "ja": "かがくしゃは ここで しょくぶつを けんきゅうするんだって。",
+                  "reply": {
+                    "en": "Plants! That's why it's so green!",
+                    "ja": "しょくぶつ！ だから こんなに みどりなんだね！"
+                  }
+                },
+                {
+                  "en": "They study plants. And they grow them, too!",
+                  "ja": "しょくぶつを けんきゅうするの。そだても するんだって！",
+                  "reply": {
+                    "en": "Wow! That's why it's so green!",
+                    "ja": "わあ！ だから こんなに みどりなんだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at that glass box! There's a big seed inside. What does the sign say?",
+                "ja": "あの ガラスの はこを みて！ なかに おおきな たねが あるよ。かんばんには なんて かいて ある？"
+              },
+              "answers": [
+                {
+                  "en": "It says, Please do not touch the Sleeping Seed.",
+                  "ja": "「ねむる たねに さわらないで ください」って かいて ある。",
+                  "reply": {
+                    "en": "A sleeping seed? How strange!",
+                    "ja": "ねむる たね？ ふしぎだね！"
+                  }
+                },
+                {
+                  "en": "Don't touch! It's the Sleeping Seed.",
+                  "ja": "さわっちゃ だめ！ ねむる たね だって。",
+                  "reply": {
+                    "en": "The Sleeping Seed? How strange!",
+                    "ja": "ねむる たね？ ふしぎだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So mysterious! Now you ask me something!",
+                "ja": "なぞだらけ だね！ こんどは きみが なにか きいて！"
+              },
+              "answers": [
+                {
+                  "en": "What do you want to study here?",
+                  "ja": "ここで なにを けんきゅう したい？",
+                  "reply": {
+                    "en": "I want to study the Sleeping Seed!",
+                    "ja": "ぼくは ねむる たねを けんきゅう したい！"
+                  }
+                },
+                {
+                  "en": "Do you like plants?",
+                  "ja": "しょくぶつは すき？",
+                  "reply": {
+                    "en": "Yes, I do! I love green plants.",
+                    "ja": "うん、すきだよ！ みどりの しょくぶつ だいすき。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's be scientists today!",
+            "ja": "きょうは かがくしゃに なろう！"
+          }
         }
       },
       "recap": {
@@ -645,12 +774,141 @@
         ],
         "aiTask": {
           "goalJa": "リコと あんぜんの きまりを いいあおう。リコが「こんな とき どうする？」と きくから、Wear ～. / Don't ～. / We need to ～. で こたえよう",
-          "starterEn": "Let's play Safety Check! I'm going to do an experiment with a hot plate. What do I need to do first?",
+          "starterEn": "Before we start, let's check the safety rules. What's the first rule?",
           "targetExpressions": [
             "Wear your goggles. Don't touch the hot plate.",
             "We need to ～.",
             "Always ask an adult first."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Before we start, let's check the safety rules. What's the first rule?",
+                "ja": "はじめる まえに、あんぜんの きまりを たしかめよう。さいしょの きまりは？"
+              },
+              "answers": [
+                {
+                  "en": "Wear your goggles. Don't touch the hot plate.",
+                  "ja": "ゴーグルを つけて。ホットプレートに さわらないで。",
+                  "reply": {
+                    "en": "Right! Goggles on, hands away!",
+                    "ja": "そのとおり！ ゴーグルを つけて、てを はなす！"
+                  }
+                },
+                {
+                  "en": "Put on your goggles first!",
+                  "ja": "まず ゴーグルを つけてね！",
+                  "reply": {
+                    "en": "Right! Goggles on!",
+                    "ja": "そのとおり！ ゴーグルを つける！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh, look! The hot plate is on. What should we do?",
+                "ja": "あっ、みて！ ホットプレートが ついてる。どう したら いい？"
+              },
+              "answers": [
+                {
+                  "en": "Don't touch it! It's very hot.",
+                  "ja": "さわらないで！ すごく あついよ。",
+                  "reply": {
+                    "en": "OK. I'll keep my hands away.",
+                    "ja": "わかった。てを ちかづけないね。"
+                  }
+                },
+                {
+                  "en": "Let's stay away from it!",
+                  "ja": "ちかづかないで おこう！",
+                  "reply": {
+                    "en": "OK. I'll stay back.",
+                    "ja": "わかった。はなれて いるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I want to use these scissors. What should I do first?",
+                "ja": "この はさみを つかいたいな。まず なにを すれば いい？"
+              },
+              "answers": [
+                {
+                  "en": "Always ask an adult first.",
+                  "ja": "いつも まず おとなに きいてね。",
+                  "reply": {
+                    "en": "OK! I'll ask an adult.",
+                    "ja": "わかった！ おとなに きくね。"
+                  }
+                },
+                {
+                  "en": "Ask our teacher first!",
+                  "ja": "まず せんせいに きいてね！",
+                  "reply": {
+                    "en": "OK! I'll ask our teacher.",
+                    "ja": "わかった！ せんせいに きくね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh no! Birimo wants to taste the blue water! What do we tell him?",
+                "ja": "たいへん！ ビリモが あおい みずを なめたがってる！ なんて いう？"
+              },
+              "answers": [
+                {
+                  "en": "Never taste anything in the lab!",
+                  "ja": "けんきゅうじょでは なにも なめちゃ だめ！",
+                  "reply": {
+                    "en": "Yes! He stopped. That was close!",
+                    "ja": "そう！ やめたよ。あぶなかった！"
+                  }
+                },
+                {
+                  "en": "No tasting! It's not juice!",
+                  "ja": "なめちゃ だめ！ ジュースじゃ ないよ！",
+                  "reply": {
+                    "en": "Ha ha! He stopped. That was close!",
+                    "ja": "あはは！ やめたよ。あぶなかった！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "The experiment is over. What do we need to do now?",
+                "ja": "じっけんが おわったよ。いま なにを しないと いけない？"
+              },
+              "answers": [
+                {
+                  "en": "We need to wash our hands.",
+                  "ja": "てを あらわないと いけないね。",
+                  "reply": {
+                    "en": "Yes! Let's go to the sink.",
+                    "ja": "そうだね！ ながしに いこう。"
+                  }
+                },
+                {
+                  "en": "We need to clean the table.",
+                  "ja": "つくえを きれいに しないと いけないね。",
+                  "reply": {
+                    "en": "Yes! Let's get a cloth.",
+                    "ja": "そうだね！ ふきんを とって こよう。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Safety first, every time!",
+            "ja": "いつも あんぜんが いちばん！"
+          }
         }
       },
       "recap": {
@@ -1148,12 +1406,149 @@
         ],
         "aiTask": {
           "goalJa": "キコに けんびきょうで みえた ものを つたえよう。キコが「なにが みえる？」と きくから、I can see ～. / It looks like ～. で 2つ いじょう せつめいしよう",
-          "starterEn": "Let's pretend we have a microscope. I'm looking at a drop of pond water. Now it's your turn. What can you see?",
+          "starterEn": "Here's the microscope. I put a leaf under it. Look through it! What can you see?",
           "targetExpressions": [
             "I can see tiny circles!",
             "What can you see?",
             "It looks like ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Here's the microscope. I put a leaf under it. Look through it! What can you see?",
+                "ja": "けんびきょうだよ。はっぱを したに おいたよ。のぞいて みて！ なにが みえる？"
+              },
+              "answers": [
+                {
+                  "en": "I can see tiny circles!",
+                  "ja": "とても ちいさな まるが みえる！",
+                  "reply": {
+                    "en": "Tiny circles? Wow!",
+                    "ja": "ちいさな まる？ わあ！"
+                  }
+                },
+                {
+                  "en": "I can see lots of green dots!",
+                  "ja": "みどりの てんてんが いっぱい みえる！",
+                  "reply": {
+                    "en": "Green dots? Wow!",
+                    "ja": "みどりの てんてん？ わあ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let me see. Oh, I see them, too! What do they look like?",
+                "ja": "みせて。あっ、わたしにも みえる！ なにに にてる？"
+              },
+              "answers": [
+                {
+                  "en": "It looks like a green honeycomb!",
+                  "ja": "みどりの ハチの す みたい！",
+                  "reply": {
+                    "en": "Yes! A honeycomb for bees!",
+                    "ja": "ほんとだ！ ハチの すだね！"
+                  }
+                },
+                {
+                  "en": "It looks like little bubbles!",
+                  "ja": "ちいさな あわ みたい！",
+                  "reply": {
+                    "en": "Yes! Tiny bubbles in a row!",
+                    "ja": "ほんとだ！ ちいさな あわが ならんでる！"
+                  }
+                },
+                {
+                  "en": "It looks like 〇〇.",
+                  "ja": "〇〇 みたい。",
+                  "reply": {
+                    "en": "Oh, I can see that, too!",
+                    "ja": "あっ、わたしにも そう みえる！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now it's my turn to look. Ask me a question!",
+                "ja": "こんどは わたしが のぞく ばん。しつもん して！"
+              },
+              "answers": [
+                {
+                  "en": "What can you see?",
+                  "ja": "なにが みえる？",
+                  "reply": {
+                    "en": "I can see a big black line! What is it?",
+                    "ja": "おおきな くろい せんが みえる！ なにかな？"
+                  }
+                },
+                {
+                  "en": "What does it look like?",
+                  "ja": "なにに みえる？",
+                  "reply": {
+                    "en": "It looks like a big black line! What is it?",
+                    "ja": "おおきな くろい せんに みえる！ なにかな？"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh wait, it moves when I blink! What do you think it is?",
+                "ja": "まって、まばたき すると うごくの！ なんだと おもう？"
+              },
+              "answers": [
+                {
+                  "en": "It's your eyelash!",
+                  "ja": "それ、きみの まつげだよ！",
+                  "reply": {
+                    "en": "Ha ha! You're right! Silly me!",
+                    "ja": "あはは！ ほんとだ！ わたしったら！"
+                  }
+                },
+                {
+                  "en": "I think it's your eyelash!",
+                  "ja": "きみの まつげだと おもう！",
+                  "reply": {
+                    "en": "Ha ha! Yes! Silly me!",
+                    "ja": "あはは！ そうだね！ わたしったら！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's look at the leaf one more time. Tell me one more thing!",
+                "ja": "もう いちど はっぱを みよう。もう 1つ おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "I can see tiny circles. It looks like a net.",
+                  "ja": "ちいさな まるが みえる。あみ みたい。",
+                  "reply": {
+                    "en": "A net! That's a good way to say it.",
+                    "ja": "あみ！ わかりやすい いいかた だね。"
+                  }
+                },
+                {
+                  "en": "I can see a thin line. It looks like a road!",
+                  "ja": "ほそい せんが みえる。みち みたい！",
+                  "reply": {
+                    "en": "A road! I see it, too!",
+                    "ja": "みち！ わたしにも みえる！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Microscopes are so much fun!",
+            "ja": "けんびきょうって すごく たのしいね！"
+          }
         }
       },
       "recap": {
@@ -1662,12 +2057,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと「はかる」ゲームを しよう。ビリモが「どのくらい？」と きくから、It's ～ centimeters long. / The water is ～ degrees. で すうじを つかって こたえよう",
-          "starterEn": "I have a cup of water and a thermometer. Let's guess together. How warm is the water? What do you think?",
+          "starterEn": "The thermometer is in the water. Ten seconds. Done! How warm is the water?",
           "targetExpressions": [
             "The water is 20 degrees.",
             "How long is it? It's ～ centimeters long.",
             "Let's measure it again to check."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "The thermometer is in the water. Ten seconds. Done! How warm is the water?",
+                "ja": "おんどけいが みずに はいってるよ。10びょう。できた！ みずは なんど？"
+              },
+              "answers": [
+                {
+                  "en": "The water is 20 degrees.",
+                  "ja": "みずは 20どだよ。",
+                  "reply": {
+                    "en": "20 degrees! Not too cold!",
+                    "ja": "20ど！ つめたすぎないね！"
+                  }
+                },
+                {
+                  "en": "It's 20 degrees. Not hot!",
+                  "ja": "20どだよ。あつくないね！",
+                  "reply": {
+                    "en": "Right! Not too cold, either!",
+                    "ja": "そうだね！ つめたすぎも しないね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now look at this long leaf. Use the ruler! How long is it?",
+                "ja": "こんどは この ながい はっぱを みて。じょうぎを つかって！ ながさは どのくらい？"
+              },
+              "answers": [
+                {
+                  "en": "It's 15 centimeters long.",
+                  "ja": "15センチメートルだよ。",
+                  "reply": {
+                    "en": "Really? I got 16!",
+                    "ja": "ほんと？ ぼくは 16 だったよ！"
+                  }
+                },
+                {
+                  "en": "Let me see. 15 centimeters!",
+                  "ja": "ええと。15センチ！",
+                  "reply": {
+                    "en": "Really? I got 16!",
+                    "ja": "ほんと？ ぼくは 16 だったよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Which one is right? What should we do?",
+                "ja": "どっちが ただしいの？ どう したら いい？"
+              },
+              "answers": [
+                {
+                  "en": "Let's measure it again to check.",
+                  "ja": "たしかめる ために もう いちど はかろう。",
+                  "reply": {
+                    "en": "Good idea! Oh, it's 15! I started at one!",
+                    "ja": "いい かんがえ！ あっ、15 だ！ ぼく 1から はかってた！"
+                  }
+                },
+                {
+                  "en": "Let's start at zero this time.",
+                  "ja": "こんどは 0から はかろう。",
+                  "reply": {
+                    "en": "Oh, I see! It's 15! I started at one!",
+                    "ja": "そうか！ 15 だ！ ぼく 1から はかってた！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you measure something! Ask the question and say the answer, too!",
+                "ja": "こんどは きみが なにか はかって！ しつもんも こたえも いってね！"
+              },
+              "answers": [
+                {
+                  "en": "How long is it? It's 12 centimeters long.",
+                  "ja": "ながさは どのくらい？ 12センチメートル。",
+                  "reply": {
+                    "en": "12 centimeters! You're fast!",
+                    "ja": "12センチ！ はやいね！"
+                  }
+                },
+                {
+                  "en": "How long is it? It's 3 centimeters long. So short!",
+                  "ja": "ながさは どのくらい？ 3センチメートル。みじかい！",
+                  "reply": {
+                    "en": "3 centimeters! That's tiny!",
+                    "ja": "3センチ！ ちっちゃい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Last one! The water is cooling down. Look at the thermometer again. How warm is it now?",
+                "ja": "さいごだよ！ みずが ひえて きたよ。もう いちど おんどけいを みて。いまは なんど？"
+              },
+              "answers": [
+                {
+                  "en": "The water is 18 degrees now.",
+                  "ja": "みずは いま 18どだよ。",
+                  "reply": {
+                    "en": "It's getting colder!",
+                    "ja": "だんだん つめたく なってるね！"
+                  }
+                },
+                {
+                  "en": "It's 18 degrees. It went down!",
+                  "ja": "18どだよ。さがったね！",
+                  "reply": {
+                    "en": "Yes! Two degrees down!",
+                    "ja": "うん！ 2ど さがった！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Measuring is fun! Let's do more!",
+            "ja": "はかるのって たのしい！ もっと やろう！"
+          }
         }
       },
       "recap": {
@@ -2174,12 +2698,165 @@
         ],
         "aiTask": {
           "goalJa": "ハルに「けんきゅうノート」を よみあげよう。ハルが「きょう なにを かんさつした？」と きくから、Today, I observed ～. I used ～. It was ～. の 3 文で こたえよう",
-          "starterEn": "Hello, young scientist! Let's write a lab notebook together. What did you observe today?",
+          "starterEn": "Let's read our lab notebooks! You go first. What did you observe today?",
           "targetExpressions": [
             "Today, I observed a leaf.",
             "I used a microscope and a ruler.",
             "It was 15 centimeters long."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's read our lab notebooks! You go first. What did you observe today?",
+                "ja": "けんきゅうノートを よもう！ きみから どうぞ。きょうは なにを かんさつした？"
+              },
+              "answers": [
+                {
+                  "en": "Today, I observed a leaf.",
+                  "ja": "きょうは はっぱを かんさつしたよ。",
+                  "reply": {
+                    "en": "A leaf! Nice picture, too!",
+                    "ja": "はっぱ！ えも じょうずだね！"
+                  }
+                },
+                {
+                  "en": "Today, I observed a big green leaf.",
+                  "ja": "きょうは おおきな みどりの はっぱを かんさつしたよ。",
+                  "reply": {
+                    "en": "Wow! Nice picture, too!",
+                    "ja": "わあ！ えも じょうずだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What did you use?",
+                "ja": "なにを つかったの？"
+              },
+              "answers": [
+                {
+                  "en": "I used a microscope and a ruler.",
+                  "ja": "けんびきょうと じょうぎを つかったよ。",
+                  "reply": {
+                    "en": "Me too! They're so useful.",
+                    "ja": "ぼくも！ とても べんりだよね。"
+                  }
+                },
+                {
+                  "en": "I used a magnifying glass and a ruler!",
+                  "ja": "むしめがねと じょうぎを つかったよ！",
+                  "reply": {
+                    "en": "Good tools! The ruler is great for measuring.",
+                    "ja": "いい どうぐだね！ じょうぎは はかるのに ぴったり。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How long was it?",
+                "ja": "ながさは どのくらい だった？"
+              },
+              "answers": [
+                {
+                  "en": "It was 15 centimeters long.",
+                  "ja": "15センチメートル だったよ。",
+                  "reply": {
+                    "en": "That's a long leaf!",
+                    "ja": "ながい はっぱ だね！"
+                  }
+                },
+                {
+                  "en": "15 centimeters! It was big.",
+                  "ja": "15センチ！ おおきかったよ。",
+                  "reply": {
+                    "en": "That's a big one!",
+                    "ja": "おおきいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Did you write the date? Don't forget!",
+                "ja": "ひづけは かいた？ わすれないでね！"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I wrote it at the top.",
+                  "ja": "うん！ うえに かいたよ。",
+                  "reply": {
+                    "en": "Perfect!",
+                    "ja": "かんぺき！"
+                  }
+                },
+                {
+                  "en": "No! I'll write it now. Thanks!",
+                  "ja": "まだ！ いま かくね。ありがとう！",
+                  "reply": {
+                    "en": "OK! Right at the top.",
+                    "ja": "うん！ うえの ところにね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Did you write a question, too?",
+                "ja": "しつもんも かいた？"
+              },
+              "answers": [
+                {
+                  "en": "Yes. Why are leaves green?",
+                  "ja": "うん。どうして はっぱは みどりなの？",
+                  "reply": {
+                    "en": "Interesting! Let's find out together.",
+                    "ja": "おもしろい！ いっしょに しらべよう。"
+                  }
+                },
+                {
+                  "en": "No, not yet. I'll think of one.",
+                  "ja": "ううん、まだ。かんがえて みる。",
+                  "reply": {
+                    "en": "OK! Take your time.",
+                    "ja": "うん！ ゆっくりで いいよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now read your notebook to me from the start!",
+                "ja": "じゃあ、ノートを さいしょから よんで きかせて！"
+              },
+              "answers": [
+                {
+                  "en": "Today, I observed a leaf. I used a microscope and a ruler.",
+                  "ja": "きょうは はっぱを かんさつした。けんびきょうと じょうぎを つかった。",
+                  "reply": {
+                    "en": "Clear and easy to understand!",
+                    "ja": "はっきりして いて わかりやすい！"
+                  }
+                },
+                {
+                  "en": "I observed a leaf. It was 15 centimeters long.",
+                  "ja": "はっぱを かんさつした。15センチメートル だった。",
+                  "reply": {
+                    "en": "Short and clear!",
+                    "ja": "みじかくて わかりやすい！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's keep writing in our notebooks!",
+            "ja": "これからも ノートに かいて いこうね！"
+          }
         }
       },
       "recap": {
@@ -2681,12 +3358,141 @@
         ],
         "aiTask": {
           "goalJa": "リコと「うく？しずむ？」の よそうゲームを しよう。リコが もの（たまご・ボール・コイン など）を いうから、I predict it will ～. / I think it will ～. と りゆうも つけて こたえよう",
-          "starterEn": "Let's play Float or Sink! I'm holding a rubber duck over the water. What do you predict?",
+          "starterEn": "Here's a tank of water and an apple. Will it float or sink?",
           "targetExpressions": [
             "I predict the apple will float.",
             "What do you predict?",
             "I think the stone will sink."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Here's a tank of water and an apple. Will it float or sink?",
+                "ja": "みずの はいった すいそうと りんごが あるよ。うく？ しずむ？"
+              },
+              "answers": [
+                {
+                  "en": "I predict the apple will float.",
+                  "ja": "りんごは うくと よそうするよ。",
+                  "reply": {
+                    "en": "Let's see! Plop! It floats!",
+                    "ja": "みて みよう！ ポチャン！ ういた！"
+                  }
+                },
+                {
+                  "en": "I think it will sink.",
+                  "ja": "しずむと おもう。",
+                  "reply": {
+                    "en": "Let's see! Plop! Oh, it floats!",
+                    "ja": "みて みよう！ ポチャン！ あっ、ういた！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now, this stone. Will it float or sink?",
+                "ja": "つぎは この いし。うく？ しずむ？"
+              },
+              "answers": [
+                {
+                  "en": "I think the stone will sink.",
+                  "ja": "いしは しずむと おもう。",
+                  "reply": {
+                    "en": "Let's try! Yes, it went down!",
+                    "ja": "やって みよう！ ほんとだ、しずんだ！"
+                  }
+                },
+                {
+                  "en": "I predict it will sink. It's heavy.",
+                  "ja": "しずむと よそうする。おもいから。",
+                  "reply": {
+                    "en": "Let's try! Yes, it went down fast!",
+                    "ja": "やって みよう！ ほんとだ、すぐ しずんだ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's an egg. Now you ask me!",
+                "ja": "たまごが あるよ。こんどは きみが きいて！"
+              },
+              "answers": [
+                {
+                  "en": "What do you predict?",
+                  "ja": "どう よそうする？",
+                  "reply": {
+                    "en": "I predict it will sink!",
+                    "ja": "しずむと よそうするよ！"
+                  }
+                },
+                {
+                  "en": "Will the egg float or sink?",
+                  "ja": "たまごは うく？ しずむ？",
+                  "reply": {
+                    "en": "I think it will sink!",
+                    "ja": "しずむと おもう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's check. Yes, it sank! Next, a coin. What do you predict?",
+                "ja": "たしかめよう。うん、しずんだ！ つぎは コイン。どう よそうする？"
+              },
+              "answers": [
+                {
+                  "en": "I predict it will sink. It's metal.",
+                  "ja": "しずむと よそうする。きんぞくだから。",
+                  "reply": {
+                    "en": "Metal is heavy. Good thinking!",
+                    "ja": "きんぞくは おもいもんね。よく かんがえたね！"
+                  }
+                },
+                {
+                  "en": "I think it will sink because it's heavy.",
+                  "ja": "おもいから しずむと おもう。",
+                  "reply": {
+                    "en": "Heavy things often sink!",
+                    "ja": "おもい ものは しずむ ことが おおいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Last one! A ping-pong ball. Will it float or sink?",
+                "ja": "さいごだよ！ ピンポンだま。うく？ しずむ？"
+              },
+              "answers": [
+                {
+                  "en": "I predict it will float. It's light.",
+                  "ja": "うくと よそうする。かるいから。",
+                  "reply": {
+                    "en": "Let's try! It floats like a boat!",
+                    "ja": "やって みよう！ ボートみたいに ういた！"
+                  }
+                },
+                {
+                  "en": "I think it will float because it has air inside.",
+                  "ja": "なかに くうきが あるから うくと おもう。",
+                  "reply": {
+                    "en": "Smart! It floats like a boat!",
+                    "ja": "かしこい！ ボートみたいに ういた！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's write our predictions in our notebooks!",
+            "ja": "よそうを ノートに かいて おこう！"
+          }
         }
       },
       "recap": {
@@ -3188,12 +3994,141 @@
         ],
         "aiTask": {
           "goalJa": "キコに かんさつした ことを ほうこくしよう。キコが「なにを みた？」と きくから、I observed ～. / First, ～. Then, ～. で すぎた かたちを つかって 2〜3 文で こたえよう",
-          "starterEn": "I heard you did the dancing raisin experiment. That sounds fun! What did you observe?",
+          "starterEn": "Look at the raisins in the soda water! Watch closely. What did you observe?",
           "targetExpressions": [
             "I observed small bubbles.",
             "What did you observe?",
             "The raisins went up and down."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look at the raisins in the soda water! Watch closely. What did you observe?",
+                "ja": "たんさんすいの なかの レーズンを みて！ よく みてね。なにを かんさつした？"
+              },
+              "answers": [
+                {
+                  "en": "I observed small bubbles.",
+                  "ja": "ちいさな あわを かんさつしたよ。",
+                  "reply": {
+                    "en": "Me too! Tiny bubbles everywhere!",
+                    "ja": "わたしも！ ちいさな あわが いっぱい！"
+                  }
+                },
+                {
+                  "en": "I observed small bubbles on the raisins.",
+                  "ja": "レーズンに ちいさな あわが ついてるのを かんさつしたよ。",
+                  "reply": {
+                    "en": "Yes! The bubbles stick to them!",
+                    "ja": "うん！ あわが くっついてる！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Then what happened to the raisins?",
+                "ja": "それから レーズンは どう なった？"
+              },
+              "answers": [
+                {
+                  "en": "The raisins went up and down.",
+                  "ja": "レーズンが あがったり さがったり したよ。",
+                  "reply": {
+                    "en": "Like dancers!",
+                    "ja": "ダンサー みたい！"
+                  }
+                },
+                {
+                  "en": "They went up to the top. Then they went down.",
+                  "ja": "うえまで あがって、それから さがったよ。",
+                  "reply": {
+                    "en": "Up to the top and back down!",
+                    "ja": "うえまで いって、また したへ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now ask me about what I saw!",
+                "ja": "こんどは わたしが みた ことを きいて！"
+              },
+              "answers": [
+                {
+                  "en": "What did you observe?",
+                  "ja": "なにを かんさつしたの？",
+                  "reply": {
+                    "en": "I observed the bubbles pop at the top!",
+                    "ja": "うえで あわが はじけるのを かんさつしたよ！"
+                  }
+                },
+                {
+                  "en": "What did you see?",
+                  "ja": "なにを みたの？",
+                  "reply": {
+                    "en": "I saw the bubbles pop at the top!",
+                    "ja": "うえで あわが はじけるのを みたよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Then the raisins sank again. Tell me in order. What happened first?",
+                "ja": "それから レーズンは また しずんだの。じゅんばんに おしえて。さいしょに なにが おきた？"
+              },
+              "answers": [
+                {
+                  "en": "First, bubbles stuck to the raisins. Then, they went up.",
+                  "ja": "まず、あわが レーズンに ついた。それから、うかんだ。",
+                  "reply": {
+                    "en": "That's the right order!",
+                    "ja": "ただしい じゅんばん だね！"
+                  }
+                },
+                {
+                  "en": "First, the raisins sank. Then, they went up!",
+                  "ja": "まず、レーズンが しずんだ。それから、うかんだ！",
+                  "reply": {
+                    "en": "Yes! That's how it started!",
+                    "ja": "そう！ そうやって はじまったね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh no, Birimo is drinking his soda in the lab! What do we tell him?",
+                "ja": "たいへん、ビリモが けんきゅうじょで じぶんの ソーダを のんでる！ なんて いう？"
+              },
+              "answers": [
+                {
+                  "en": "No drinks in the lab!",
+                  "ja": "けんきゅうじょでは のみものは だめ！",
+                  "reply": {
+                    "en": "Right! He's putting it away.",
+                    "ja": "そうだね！ しまってるよ。"
+                  }
+                },
+                {
+                  "en": "Stop! Never taste anything in the lab.",
+                  "ja": "やめて！ けんきゅうじょでは なにも なめちゃ だめ。",
+                  "reply": {
+                    "en": "Right! He's putting it away.",
+                    "ja": "そうだね！ しまってるよ。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's write it all in our notebooks!",
+            "ja": "ぜんぶ ノートに かいて おこう！"
+          }
         }
       },
       "recap": {
@@ -3691,12 +4626,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモに じっけんの けっかを ほうこくしよう。ビリモが「どう なった？」と きくから、At first, ～. After ～, ～. The result was ～. の じゅんで こたえよう",
-          "starterEn": "I want to hear about your egg experiment! What happened at first? And what was the result?",
+          "starterEn": "I missed the experiment! I was eating a snack. What happened at first?",
           "targetExpressions": [
             "The result was surprising. The egg floated!",
             "At first, the egg sank to the bottom.",
             "After we added salt, it floated."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "I missed the experiment! I was eating a snack. What happened at first?",
+                "ja": "じっけん みのがしちゃった！ おやつを たべてたんだ。さいしょは どう なったの？"
+              },
+              "answers": [
+                {
+                  "en": "At first, the egg sank to the bottom.",
+                  "ja": "さいしょ、たまごは そこに しずんだよ。",
+                  "reply": {
+                    "en": "Oh, it sank!",
+                    "ja": "へえ、しずんだんだ！"
+                  }
+                },
+                {
+                  "en": "At first, it sank. It went down to the bottom.",
+                  "ja": "さいしょ、しずんだよ。そこまで いったの。",
+                  "reply": {
+                    "en": "Oh, all the way down!",
+                    "ja": "へえ、いちばん したまで！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Then what did you do?",
+                "ja": "それから どう したの？"
+              },
+              "answers": [
+                {
+                  "en": "We added salt and stirred it.",
+                  "ja": "しおを いれて まぜたよ。",
+                  "reply": {
+                    "en": "Salt! Stir, stir, stir!",
+                    "ja": "しお！ ぐるぐる まぜまぜ！"
+                  }
+                },
+                {
+                  "en": "We added lots of salt. Two spoons, three spoons!",
+                  "ja": "しおを たくさん いれたよ。2はい、3ばい！",
+                  "reply": {
+                    "en": "More salt! More salt!",
+                    "ja": "もっと しお！ もっと しお！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And then? What happened after that?",
+                "ja": "それで？ その あと どう なったの？"
+              },
+              "answers": [
+                {
+                  "en": "After we added salt, it floated.",
+                  "ja": "しおを いれたら、うかんだよ。",
+                  "reply": {
+                    "en": "It floated? No way!",
+                    "ja": "ういたの？ うそ！"
+                  }
+                },
+                {
+                  "en": "The egg went up! It floated!",
+                  "ja": "たまごが あがって きた！ ういたよ！",
+                  "reply": {
+                    "en": "Up, up, up? No way!",
+                    "ja": "うえに うえに？ うそ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So, how was the result?",
+                "ja": "それで、けっかは どう だった？"
+              },
+              "answers": [
+                {
+                  "en": "The result was surprising. The egg floated!",
+                  "ja": "けっかに びっくり。たまごが ういたんだ！",
+                  "reply": {
+                    "en": "Wow! I want to see it, too!",
+                    "ja": "わあ！ ぼくも みたい！"
+                  }
+                },
+                {
+                  "en": "It was surprising! We predicted it would sink.",
+                  "ja": "びっくりしたよ！ しずむと よそうしてたから。",
+                  "reply": {
+                    "en": "Wow! Science is full of surprises!",
+                    "ja": "わあ！ かがくって びっくりが いっぱい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why do you think it floated?",
+                "ja": "どうして ういたと おもう？"
+              },
+              "answers": [
+                {
+                  "en": "I think salt water is heavier.",
+                  "ja": "しおみずの ほうが おもいからだと おもう。",
+                  "reply": {
+                    "en": "Maybe! Let's check it.",
+                    "ja": "そうかも！ たしかめよう。"
+                  }
+                },
+                {
+                  "en": "I'm not sure. Let's think about it next time.",
+                  "ja": "わからない。つぎの ときに かんがえよう。",
+                  "reply": {
+                    "en": "OK! It's a good mystery.",
+                    "ja": "うん！ いい なぞだね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "I'll never miss an experiment again!",
+            "ja": "もう じっけんは ぜったい みのがさない！"
+          }
         }
       },
       "recap": {
@@ -4198,12 +5262,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルと「どうして？」の なぞときを しよう。ハルが ふしぎな けっかを いうから、It happened because ～. で りゆうを こたえて、さいごに ハルにも Why did it happen? と きこう",
-          "starterEn": "Here's a mystery. I put ice in my juice, and the ice floated at the top. Why did it happen? What do you think?",
+          "starterEn": "The egg floated in salt water. But it sank in fresh water. Why did it happen?",
           "targetExpressions": [
             "It happened because salt water is heavier.",
             "Why did it happen?",
             "～ is heavier than ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "The egg floated in salt water. But it sank in fresh water. Why did it happen?",
+                "ja": "たまごは しおみずでは ういた。でも ふつうの みずでは しずんだ。どうして そう なったの？"
+              },
+              "answers": [
+                {
+                  "en": "It happened because salt water is heavier.",
+                  "ja": "しおみずの ほうが おもいから そう なったんだよ。",
+                  "reply": {
+                    "en": "Good thinking! Let's check with the scale!",
+                    "ja": "いい かんがえ！ はかりで たしかめて みよう！"
+                  }
+                },
+                {
+                  "en": "Because salt water is heavier than fresh water.",
+                  "ja": "しおみずの ほうが ふつうの みずより おもいから。",
+                  "reply": {
+                    "en": "Let's check with the scale!",
+                    "ja": "はかりで たしかめて みよう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I put the two cups on the scale. Look! Which one is heavier?",
+                "ja": "2つの コップを はかりに のせたよ。みて！ どっちが おもい？"
+              },
+              "answers": [
+                {
+                  "en": "Salt water is heavier than fresh water.",
+                  "ja": "しおみずの ほうが ふつうの みずより おもい。",
+                  "reply": {
+                    "en": "You're right! The scale says so, too.",
+                    "ja": "そのとおり！ はかりも そう いってる。"
+                  }
+                },
+                {
+                  "en": "The salt water cup is heavier!",
+                  "ja": "しおみずの コップの ほうが おもい！",
+                  "reply": {
+                    "en": "Yes! The scale goes down on that side.",
+                    "ja": "うん！ そっちが さがってる。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's another mystery. People float easily in the Dead Sea. Why do people float there?",
+                "ja": "もう 1つ なぞが あるよ。しかいでは ひとが かんたんに うくんだ。どうして うくの？"
+              },
+              "answers": [
+                {
+                  "en": "They float because the water is very salty.",
+                  "ja": "みずが とても しおからいから うくんだよ。",
+                  "reply": {
+                    "en": "Yes! Salty water helps people float.",
+                    "ja": "そう！ しおからい みずは ひとを うかせるんだ。"
+                  }
+                },
+                {
+                  "en": "Because salty water is heavier.",
+                  "ja": "しおからい みずの ほうが おもいから。",
+                  "reply": {
+                    "en": "Yes! That's the same reason as the egg.",
+                    "ja": "そう！ たまごと おなじ りゆう だね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now look at my juice. The ice is floating! Ask me about it!",
+                "ja": "こんどは ぼくの ジュースを みて。こおりが ういてる！ きいて みて！"
+              },
+              "answers": [
+                {
+                  "en": "Why did it happen?",
+                  "ja": "どうして そう なったの？",
+                  "reply": {
+                    "en": "Ice is lighter than water. That's why!",
+                    "ja": "こおりは みずより かるいんだ。だからだよ！"
+                  }
+                },
+                {
+                  "en": "Why does the ice float?",
+                  "ja": "どうして こおりは うくの？",
+                  "reply": {
+                    "en": "Because ice is lighter than water!",
+                    "ja": "こおりは みずより かるいから！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Birimo wants to float in the bath. What does he need?",
+                "ja": "ビリモが おふろで うきたいんだって。なにが いる？"
+              },
+              "answers": [
+                {
+                  "en": "He needs a lot of salt!",
+                  "ja": "しおが たくさん いるね！",
+                  "reply": {
+                    "en": "Ha ha! A whole bag of salt!",
+                    "ja": "あはは！ ふくろ ごと だね！"
+                  }
+                },
+                {
+                  "en": "Lots of salt, like the Dead Sea!",
+                  "ja": "しかい みたいに しおが たくさん！",
+                  "reply": {
+                    "en": "Ha ha! A bath like the Dead Sea!",
+                    "ja": "あはは！ しかい みたいな おふろ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Solving mysteries is fun!",
+            "ja": "なぞときって たのしいね！"
+          }
         }
       },
       "recap": {
@@ -4706,7 +5899,7 @@
         ],
         "aiTask": {
           "goalJa": "リコに じっけんの はっぴょうを しよう。We predicted ～. The result was ～. It happened because ～. の 3 文で はなして、リコの しつもんにも こたえよう",
-          "starterEn": "Welcome to the report corner! Please tell me about your experiment. What did you predict?",
+          "starterEn": "It's report time! Please start. What was your experiment about?",
           "targetExpressions": [
             "We predicted the egg would sink. The result was different.",
             "Our experiment was about ～.",
@@ -4715,6 +5908,159 @@
           "examples": [
             "It happened because salt water is heavier."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "It's report time! Please start. What was your experiment about?",
+                "ja": "はっぴょうの じかんだよ！ どうぞ はじめて。どんな じっけん だった？"
+              },
+              "answers": [
+                {
+                  "en": "Our experiment was about floating and sinking.",
+                  "ja": "わたしたちの じっけんは うく ことと しずむ ことに ついて です。",
+                  "reply": {
+                    "en": "Floating and sinking! Go on.",
+                    "ja": "うく ことと しずむ こと！ つづけて。"
+                  }
+                },
+                {
+                  "en": "Our experiment was about an egg in salt water.",
+                  "ja": "わたしたちの じっけんは しおみずの なかの たまごに ついて です。",
+                  "reply": {
+                    "en": "An egg in salt water! Go on.",
+                    "ja": "しおみずの なかの たまご！ つづけて。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What did you predict?",
+                "ja": "どう よそうしたの？"
+              },
+              "answers": [
+                {
+                  "en": "We predicted the egg would sink. The result was different.",
+                  "ja": "たまごは しずむと よそうしました。けっかは ちがいました。",
+                  "reply": {
+                    "en": "Different? So the egg floated!",
+                    "ja": "ちがったの？ じゃあ たまごは ういたんだね！"
+                  }
+                },
+                {
+                  "en": "We predicted the egg would sink. But it floated!",
+                  "ja": "たまごは しずむと よそうしました。でも ういたんです！",
+                  "reply": {
+                    "en": "It floated? Surprising!",
+                    "ja": "ういたの？ びっくり！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why did it float?",
+                "ja": "どうして ういたの？"
+              },
+              "answers": [
+                {
+                  "en": "It happened because salt water is heavier.",
+                  "ja": "しおみずの ほうが おもいから そう なりました。",
+                  "reply": {
+                    "en": "I see! That makes sense.",
+                    "ja": "なるほど！ よく わかる。"
+                  }
+                },
+                {
+                  "en": "It happened because we added salt.",
+                  "ja": "しおを いれたから そう なりました。",
+                  "reply": {
+                    "en": "I see! Salt is the key.",
+                    "ja": "なるほど！ しおが だいじ なんだね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I have a question. How many spoons of salt did you use?",
+                "ja": "しつもんです。しおは スプーン なんばい つかったの？"
+              },
+              "answers": [
+                {
+                  "en": "We used twelve spoons.",
+                  "ja": "じゅうにはい つかいました。",
+                  "reply": {
+                    "en": "Twelve? That's a lot!",
+                    "ja": "じゅうにはい？ たくさんだね！"
+                  }
+                },
+                {
+                  "en": "Twelve spoons! It took a long time.",
+                  "ja": "じゅうにはい！ じかんが かかりました。",
+                  "reply": {
+                    "en": "Twelve? Wow!",
+                    "ja": "じゅうにはい？ わあ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Did you try a carrot, too?",
+                "ja": "にんじんも ためした？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! We predicted it would float. It sank.",
+                  "ja": "うん！ うくと よそうしたけど、しずんだよ。",
+                  "reply": {
+                    "en": "Ha ha! Goodbye, carrot!",
+                    "ja": "あはは！ にんじん、ばいばーい！"
+                  }
+                },
+                {
+                  "en": "No, we didn't. Birimo's team did!",
+                  "ja": "ううん、しなかった。ビリモの チームが したよ！",
+                  "reply": {
+                    "en": "Ha ha! Their carrot sank!",
+                    "ja": "あはは！ あの チームの にんじんは しずんだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "That was a great report! Any last words for the audience?",
+                "ja": "すてきな はっぴょう だったよ！ さいごに みんなに ひとこと ある？"
+              },
+              "answers": [
+                {
+                  "en": "Thank you for listening!",
+                  "ja": "きいて くれて ありがとう！",
+                  "reply": {
+                    "en": "Wow, everyone is clapping!",
+                    "ja": "わあ、みんな はくしゅ してる！"
+                  }
+                },
+                {
+                  "en": "Do you have any questions?",
+                  "ja": "なにか しつもんは ありますか？",
+                  "reply": {
+                    "en": "Look! Lots of hands are up!",
+                    "ja": "みて！ たくさん てが あがってる！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "I'm proud of our report!",
+            "ja": "わたしたちの はっぴょう、じまんだよ！"
+          }
         }
       },
       "recap": {
@@ -5221,12 +6567,141 @@
         ],
         "aiTask": {
           "goalJa": "キコと「もし〜すると？」クイズを しよう。キコが「こおりを あたためると？」の ように きくから、If you ～, it ～. の かたちで こたえよう。さいごに じぶんでも 1もん だそう",
-          "starterEn": "Let's talk about water! Dr. Moss has ice cubes and a hot plate. What happens if you heat ice?",
+          "starterEn": "Look at the ice in the pan. It's getting smaller! Quiz time! What happens if you heat ice?",
           "targetExpressions": [
             "If you heat ice, it melts.",
             "If you heat water, it turns into steam.",
             "If you cool steam, it turns back into water."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look at the ice in the pan. It's getting smaller! Quiz time! What happens if you heat ice?",
+                "ja": "なべの なかの こおりを みて。ちいさく なってる！ クイズの じかん！ こおりを あたためると どう なる？"
+              },
+              "answers": [
+                {
+                  "en": "If you heat ice, it melts.",
+                  "ja": "こおりを あたためると、とけるよ。",
+                  "reply": {
+                    "en": "Correct! It turns into water.",
+                    "ja": "せいかい！ みずに なるね。"
+                  }
+                },
+                {
+                  "en": "It melts! It turns into water.",
+                  "ja": "とける！ みずに なるよ。",
+                  "reply": {
+                    "en": "Correct! Look, it's all water now.",
+                    "ja": "せいかい！ みて、ぜんぶ みずに なった。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now the water is bubbling. Next question! What happens if you heat water?",
+                "ja": "こんどは みずが ぶくぶく してる。つぎの もんだい！ みずを あたためると どう なる？"
+              },
+              "answers": [
+                {
+                  "en": "If you heat water, it turns into steam.",
+                  "ja": "みずを あたためると、ゆげに なるよ。",
+                  "reply": {
+                    "en": "Correct! Look at the steam!",
+                    "ja": "せいかい！ ゆげを みて！"
+                  }
+                },
+                {
+                  "en": "It turns into steam! Look!",
+                  "ja": "ゆげに なる！ みて！",
+                  "reply": {
+                    "en": "Correct! So much steam!",
+                    "ja": "せいかい！ ゆげが いっぱい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at the cold lid! There are drops on it. What happens if you cool steam?",
+                "ja": "つめたい ふたを みて！ しずくが ついてる。ゆげを ひやすと どう なる？"
+              },
+              "answers": [
+                {
+                  "en": "If you cool steam, it turns back into water.",
+                  "ja": "ゆげを ひやすと、みずに もどるよ。",
+                  "reply": {
+                    "en": "Correct! The drops are water.",
+                    "ja": "せいかい！ しずくは みず なんだ。"
+                  }
+                },
+                {
+                  "en": "It turns back into water drops.",
+                  "ja": "みずの しずくに もどるよ。",
+                  "reply": {
+                    "en": "Correct! Water again!",
+                    "ja": "せいかい！ また みずだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Birimo says the lid is crying! Is it?",
+                "ja": "ビリモが「ふたが ないてる」って いうの！ そうなの？"
+              },
+              "answers": [
+                {
+                  "en": "No, it isn't! It's just water.",
+                  "ja": "ううん、ないて ないよ！ ただの みずの しずくだよ。",
+                  "reply": {
+                    "en": "Ha ha! I'll tell him.",
+                    "ja": "あはは！ ビリモに おしえて あげる。"
+                  }
+                },
+                {
+                  "en": "No! The steam turned back into water.",
+                  "ja": "ちがうよ！ ゆげが みずに もどったんだよ。",
+                  "reply": {
+                    "en": "Ha ha! I'll tell him.",
+                    "ja": "あはは！ ビリモに おしえて あげる。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now it's your turn. Give me a quiz!",
+                "ja": "こんどは きみの ばん。クイズを だして！"
+              },
+              "answers": [
+                {
+                  "en": "What happens if you heat chocolate?",
+                  "ja": "チョコレートを あたためると どう なる？",
+                  "reply": {
+                    "en": "If you heat chocolate, it melts! Yummy!",
+                    "ja": "チョコレートを あたためると、とける！ おいしそう！"
+                  }
+                },
+                {
+                  "en": "What happens if you put water in the freezer?",
+                  "ja": "みずを れいとうこに いれると どう なる？",
+                  "reply": {
+                    "en": "It turns into ice!",
+                    "ja": "こおりに なる！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Science quizzes are so much fun!",
+            "ja": "かがくの クイズって すごく たのしいね！"
+          }
         }
       },
       "recap": {
@@ -5736,12 +7211,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと「〜すると いつも こう なる」を はなそう。ビリモが しぜんの ことを きくから、When ～, it ～. で こたえて、あんぜんの ちゅういも 1つ いおう",
-          "starterEn": "I'm making ice pops for summer! When water freezes, what happens to it? Do you know?",
+          "starterEn": "Let's open the freezer. It's so cold! Look at the bottle! Why is the ice coming out of the top?",
           "targetExpressions": [
             "When water freezes, it gets bigger.",
             "When ice melts, it turns into water.",
             "Don't put a glass bottle in the freezer."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's open the freezer. It's so cold! Look at the bottle! Why is the ice coming out of the top?",
+                "ja": "れいとうこを あけよう。すごく つめたい！ ボトルを みて！ どうして こおりが うえから でて きてるの？"
+              },
+              "answers": [
+                {
+                  "en": "Because when water freezes, it gets bigger.",
+                  "ja": "みずは こおると おおきく なるから。",
+                  "reply": {
+                    "en": "Bigger? Wow!",
+                    "ja": "おおきく なるの？ わあ！"
+                  }
+                },
+                {
+                  "en": "It's because water gets bigger when it freezes.",
+                  "ja": "みずは こおると おおきく なる からだよ。",
+                  "reply": {
+                    "en": "Really? Wow!",
+                    "ja": "ほんと？ わあ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can I freeze my juice in this glass bottle?",
+                "ja": "この ガラスの びんで ジュースを こおらせて いい？"
+              },
+              "answers": [
+                {
+                  "en": "No! Don't put a glass bottle in the freezer.",
+                  "ja": "だめ！ ガラスの びんを れいとうこに いれないで。",
+                  "reply": {
+                    "en": "Oh! It can break, right?",
+                    "ja": "そうか！ われちゃうんだね？"
+                  }
+                },
+                {
+                  "en": "No, it can break! Use a plastic bottle.",
+                  "ja": "だめ、われちゃうよ！ プラスチックの ボトルを つかって。",
+                  "reply": {
+                    "en": "Oh! Plastic is safer!",
+                    "ja": "そうか！ プラスチックの ほうが あんぜんだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "OK! Now this ice cube is in the sun. What will happen?",
+                "ja": "わかった！ こんどは この こおりが ひなたに あるよ。どう なる？"
+              },
+              "answers": [
+                {
+                  "en": "When ice melts, it turns into water.",
+                  "ja": "こおりは とけると みずに なるよ。",
+                  "reply": {
+                    "en": "Look, it's a little puddle!",
+                    "ja": "みて、ちいさな みずたまりに なった！"
+                  }
+                },
+                {
+                  "en": "It will melt and turn into water.",
+                  "ja": "とけて みずに なるよ。",
+                  "reply": {
+                    "en": "Look, it's getting smaller!",
+                    "ja": "みて、ちいさく なって きた！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What happens when snow melts?",
+                "ja": "ゆきが とけると どう なる？"
+              },
+              "answers": [
+                {
+                  "en": "When snow melts, it turns into water.",
+                  "ja": "ゆきは とけると みずに なるよ。",
+                  "reply": {
+                    "en": "Oh no! No more snowmen!",
+                    "ja": "えー！ ゆきだるまが いなく なっちゃう！"
+                  }
+                },
+                {
+                  "en": "It turns into water, too!",
+                  "ja": "それも みずに なるよ！",
+                  "reply": {
+                    "en": "Oh no! My snowman!",
+                    "ja": "えー！ ぼくの ゆきだるまが！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Use the word \"when\"! Tell me one more fact!",
+                "ja": "「〜すると」を つかって もう 1つ おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "When it rains, the ground gets wet.",
+                  "ja": "あめが ふると、じめんが ぬれる。",
+                  "reply": {
+                    "en": "That's true! Muddy puddles!",
+                    "ja": "ほんとだね！ どろの みずたまり！"
+                  }
+                },
+                {
+                  "en": "When it's very cold, water turns into ice.",
+                  "ja": "すごく さむいと、みずは こおりに なる。",
+                  "reply": {
+                    "en": "That's true! I love skating!",
+                    "ja": "ほんとだね！ スケート だいすき！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Freezing and melting are so cool!",
+            "ja": "こおるのも とけるのも おもしろいね！"
+          }
         }
       },
       "recap": {
@@ -6255,12 +7859,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルと いろの まぜかたクイズを しよう。What happens if we mix ～ and ～? と きいたり、If you mix ～ and ～, you get ～. で こたえたり しよう",
-          "starterEn": "I have red, blue and yellow paint. Let's be color scientists! Ask me a question with What happens if?",
+          "starterEn": "Look at these colors! Blue, yellow and red. Ask me a question about them!",
           "targetExpressions": [
             "What happens if we mix blue and yellow?",
             "It turns green!",
             "If you mix red and yellow, you get orange."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look at these colors! Blue, yellow and red. Ask me a question about them!",
+                "ja": "この いろを みて！ あお、きいろ、あか。いろに ついて しつもん して！"
+              },
+              "answers": [
+                {
+                  "en": "What happens if we mix blue and yellow?",
+                  "ja": "あおと きいろを まぜると どう なる？",
+                  "reply": {
+                    "en": "Let's try it and see!",
+                    "ja": "やって みよう！"
+                  }
+                },
+                {
+                  "en": "Can we mix blue and yellow?",
+                  "ja": "あおと きいろを まぜても いい？",
+                  "reply": {
+                    "en": "Sure! Let's try it!",
+                    "ja": "いいよ！ やって みよう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "One drop of blue, one drop of yellow. Look! What happens?",
+                "ja": "あおを 1てき、きいろを 1てき。みて！ どう なる？"
+              },
+              "answers": [
+                {
+                  "en": "It turns green!",
+                  "ja": "みどりに なる！",
+                  "reply": {
+                    "en": "Yes! Like a leaf!",
+                    "ja": "そう！ はっぱ みたい！"
+                  }
+                },
+                {
+                  "en": "Wow! Green, like a leaf!",
+                  "ja": "わあ！ はっぱ みたいな みどり！",
+                  "reply": {
+                    "en": "Yes! Leaf green!",
+                    "ja": "そう！ はっぱの みどり！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now a quiz for you. What happens if you mix red and yellow?",
+                "ja": "こんどは きみに クイズ。あかと きいろを まぜると どう なる？"
+              },
+              "answers": [
+                {
+                  "en": "If you mix red and yellow, you get orange.",
+                  "ja": "あかと きいろを まぜると、オレンジいろに なるよ。",
+                  "reply": {
+                    "en": "Right! Look, orange!",
+                    "ja": "せいかい！ みて、オレンジいろ！"
+                  }
+                },
+                {
+                  "en": "You get orange! Like a carrot.",
+                  "ja": "オレンジいろに なる！ にんじん みたい。",
+                  "reply": {
+                    "en": "Right! Carrot orange!",
+                    "ja": "せいかい！ にんじんの オレンジ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "One more! What happens if we mix red and blue?",
+                "ja": "もう 1もん！ あかと あおを まぜると どう なる？"
+              },
+              "answers": [
+                {
+                  "en": "It turns purple!",
+                  "ja": "むらさきに なる！",
+                  "reply": {
+                    "en": "Yes! Like grapes!",
+                    "ja": "そう！ ぶどう みたい！"
+                  }
+                },
+                {
+                  "en": "If you mix red and blue, you get purple.",
+                  "ja": "あかと あおを まぜると、むらさきに なるよ。",
+                  "reply": {
+                    "en": "Yes! Grape purple!",
+                    "ja": "そう！ ぶどうの むらさき！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh no! Birimo mixed all the colors! What color is it now?",
+                "ja": "たいへん！ ビリモが ぜんぶの いろを まぜちゃった！ いま なにいろ？"
+              },
+              "answers": [
+                {
+                  "en": "It's brown, like mud!",
+                  "ja": "ちゃいろ、どろ みたい！",
+                  "reply": {
+                    "en": "Ha ha! That's a result, too!",
+                    "ja": "あはは！ それも けっか だね！"
+                  }
+                },
+                {
+                  "en": "Oh no! It turned brown!",
+                  "ja": "えー！ ちゃいろに なっちゃった！",
+                  "reply": {
+                    "en": "Ha ha! Let's write that down, too!",
+                    "ja": "あはは！ それも かいて おこう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Mixing colors is like magic!",
+            "ja": "いろを まぜるのって まほう みたい！"
+          }
         }
       },
       "recap": {
@@ -6768,12 +8501,141 @@
         ],
         "aiTask": {
           "goalJa": "リコと じしゃくクイズを しよう。リコが「〜に くっつく？」と きくから、Yes, it does. / No, it doesn't. と こたえて、Magnets stick to ～, but not to ～. で りゆうも いおう",
-          "starterEn": "I have a magnet and a box of things. Let's guess together. Does a magnet stick to a spoon? What do you think?",
+          "starterEn": "Here's a magnet! Click! It sticks to the paper clip. Does it stick to the paper cup?",
           "targetExpressions": [
             "Magnets stick to iron, but not to paper.",
             "Does a magnet stick to a coin?",
             "No, it doesn't."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Here's a magnet! Click! It sticks to the paper clip. Does it stick to the paper cup?",
+                "ja": "じしゃくだよ！ カチッ！ クリップに くっついた。かみコップには くっつく？"
+              },
+              "answers": [
+                {
+                  "en": "No, it doesn't.",
+                  "ja": "ううん、くっつかない。",
+                  "reply": {
+                    "en": "Right! No click.",
+                    "ja": "そのとおり！ カチッて ならない。"
+                  }
+                },
+                {
+                  "en": "No. Magnets stick to iron, but not to paper.",
+                  "ja": "ううん。じしゃくは てつに くっつくけど、かみには くっつかない。",
+                  "reply": {
+                    "en": "Right! Paper has no iron.",
+                    "ja": "そのとおり！ かみには てつが ないもんね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me about this coin!",
+                "ja": "こんどは この コインに ついて きいて！"
+              },
+              "answers": [
+                {
+                  "en": "Does a magnet stick to a coin?",
+                  "ja": "じしゃくは コインに くっつく？",
+                  "reply": {
+                    "en": "Let's try! No, it doesn't stick.",
+                    "ja": "やって みよう！ ううん、くっつかない。"
+                  }
+                },
+                {
+                  "en": "Will the magnet stick to this coin?",
+                  "ja": "じしゃくは この コインに くっつくかな？",
+                  "reply": {
+                    "en": "Let's try! No, it doesn't stick.",
+                    "ja": "やって みよう！ ううん、くっつかない。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why didn't it stick?",
+                "ja": "どうして くっつかなかったの？"
+              },
+              "answers": [
+                {
+                  "en": "Because most coins don't have iron in them.",
+                  "ja": "たいていの コインには てつが はいって いないから。",
+                  "reply": {
+                    "en": "Yes! You know a lot!",
+                    "ja": "そう！ よく しってるね！"
+                  }
+                },
+                {
+                  "en": "I think the coin isn't made of iron.",
+                  "ja": "コインは てつで できて いないんだと おもう。",
+                  "reply": {
+                    "en": "Yes! That's the reason.",
+                    "ja": "そう！ それが りゆうだよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Does a magnet stick to a nail?",
+                "ja": "じしゃくは くぎに くっつく？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Magnets stick to iron.",
+                  "ja": "うん！ じしゃくは てつに くっつくよ。",
+                  "reply": {
+                    "en": "Right! Nails are made of iron.",
+                    "ja": "そのとおり！ くぎは てつで できてるね。"
+                  }
+                },
+                {
+                  "en": "Yes, it does! Nails are iron.",
+                  "ja": "うん、くっつく！ くぎは てつだもん。",
+                  "reply": {
+                    "en": "Right! Click!",
+                    "ja": "そのとおり！ カチッ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! It sticks to my lunch box, but not to my paper bag! Why?",
+                "ja": "みて！ わたしの おべんとうばこには くっつくけど、かみぶくろには くっつかない！ どうして？"
+              },
+              "answers": [
+                {
+                  "en": "Because your lunch box has iron in it.",
+                  "ja": "きみの おべんとうばこには てつが はいって いるから。",
+                  "reply": {
+                    "en": "Oh! I didn't know that!",
+                    "ja": "へえ！ しらなかった！"
+                  }
+                },
+                {
+                  "en": "Because magnets stick to iron, but not to paper.",
+                  "ja": "じしゃくは てつに くっつくけど、かみには くっつかないから。",
+                  "reply": {
+                    "en": "Oh! So my lunch box has iron in it!",
+                    "ja": "そうか！ おべんとうばこには てつが はいって いるんだね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's keep magnets away from phones!",
+            "ja": "じしゃくは でんわから はなして おこうね！"
+          }
         }
       },
       "recap": {
@@ -7289,12 +9151,165 @@
         ],
         "aiTask": {
           "goalJa": "キコと「もし〜なら」クイズを だしあおう。キコに What happens if ～? と もんだいを だして、キコの もんだいには If you ～, it ～. で こたえよう",
-          "starterEn": "Welcome to the If-Then Quiz Show! I'll ask first. What happens if you put ice cream in the sun?",
+          "starterEn": "Welcome to the If-Then Science Quiz! Question one. What happens if you drop a ball?",
           "targetExpressions": [
             "If you drop a ball, it falls.",
             "What happens if ～?",
             "That's right! Good guess!"
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Welcome to the If-Then Science Quiz! Question one. What happens if you drop a ball?",
+                "ja": "「もし〜なら」りかクイズへ ようこそ！ だい1もん。ボールを はなすと どう なる？"
+              },
+              "answers": [
+                {
+                  "en": "If you drop a ball, it falls.",
+                  "ja": "ボールを はなすと、おちる。",
+                  "reply": {
+                    "en": "Correct! Ding, ding!",
+                    "ja": "せいかい！ ピンポーン！"
+                  }
+                },
+                {
+                  "en": "It falls to the floor!",
+                  "ja": "ゆかに おちる！",
+                  "reply": {
+                    "en": "Correct! Bounce, bounce!",
+                    "ja": "せいかい！ ポンポン！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Question two. What happens if you put a magnet near a nail?",
+                "ja": "だい2もん。くぎの ちかくに じしゃくを おくと どう なる？"
+              },
+              "answers": [
+                {
+                  "en": "The nail sticks to the magnet!",
+                  "ja": "くぎが じしゃくに くっつく！",
+                  "reply": {
+                    "en": "Correct! Click!",
+                    "ja": "せいかい！ カチッ！"
+                  }
+                },
+                {
+                  "en": "If you put a magnet near a nail, it sticks.",
+                  "ja": "くぎの ちかくに じしゃくを おくと、くっつく。",
+                  "reply": {
+                    "en": "Correct! It sticks with a click!",
+                    "ja": "せいかい！ カチッて くっつくね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now it's your turn. Give me a question!",
+                "ja": "こんどは きみの ばん。もんだいを だして！"
+              },
+              "answers": [
+                {
+                  "en": "What happens if you heat ice?",
+                  "ja": "こおりを あたためると どう なる？",
+                  "reply": {
+                    "en": "If you heat ice, it melts!",
+                    "ja": "こおりを あたためると、とける！"
+                  }
+                },
+                {
+                  "en": "What happens if you mix blue and yellow?",
+                  "ja": "あおと きいろを まぜると どう なる？",
+                  "reply": {
+                    "en": "It turns green!",
+                    "ja": "みどりに なる！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Was I right?",
+                "ja": "あってた？"
+              },
+              "answers": [
+                {
+                  "en": "That's right! Good guess!",
+                  "ja": "せいかい！ いい よそう！",
+                  "reply": {
+                    "en": "Yay! I love this quiz!",
+                    "ja": "やった！ この クイズ だいすき！"
+                  }
+                },
+                {
+                  "en": "Yes! You're right!",
+                  "ja": "うん！ あたり！",
+                  "reply": {
+                    "en": "Yay! I got it!",
+                    "ja": "やった！ あたった！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Question three. What happens if you give Birimo a cookie?",
+                "ja": "だい3もん。ビリモに クッキーを あげると どう なる？"
+              },
+              "answers": [
+                {
+                  "en": "If you give Birimo a cookie, he dances!",
+                  "ja": "ビリモに クッキーを あげると、おどる！",
+                  "reply": {
+                    "en": "Ha ha! Correct!",
+                    "ja": "あはは！ せいかい！"
+                  }
+                },
+                {
+                  "en": "He eats it in one bite!",
+                  "ja": "ひとくちで たべちゃう！",
+                  "reply": {
+                    "en": "Ha ha! That's true, too!",
+                    "ja": "あはは！ それも ほんとうだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Last round! Give me a hard question!",
+                "ja": "さいごの もんだい！ むずかしい もんだいを だして！"
+              },
+              "answers": [
+                {
+                  "en": "What happens if you cool steam?",
+                  "ja": "ゆげを ひやすと どう なる？",
+                  "reply": {
+                    "en": "It turns back into water!",
+                    "ja": "みずに もどる！"
+                  }
+                },
+                {
+                  "en": "What happens if you freeze water?",
+                  "ja": "みずを こおらせると どう なる？",
+                  "reply": {
+                    "en": "It turns into ice and gets bigger!",
+                    "ja": "こおりに なって、おおきく なる！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "That was a fun quiz!",
+            "ja": "たのしい クイズ だったね！"
+          }
         }
       },
       "recap": {
@@ -7804,12 +9819,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと「なにで できて いる？」クイズを しよう。ビリモが みの まわりの ものを いうから、It's made of ～. で こたえて、Is it made of ～? と しつもんも しよう",
-          "starterEn": "Let's look around my room. Here's my desk. What do you think it's made of?",
+          "starterEn": "This storeroom is so dusty! Achoo! Look at this old chair. What's the chair made of?",
           "targetExpressions": [
             "This chair is made of wood.",
             "The window is made of glass.",
             "Is this spoon made of metal? Yes, it is."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "This storeroom is so dusty! Achoo! Look at this old chair. What's the chair made of?",
+                "ja": "この ざいりょうこ、ほこりだらけ！ ハクション！ この ふるい いすを みて。いすは なにで できてる？"
+              },
+              "answers": [
+                {
+                  "en": "This chair is made of wood.",
+                  "ja": "この いすは きで できてるよ。",
+                  "reply": {
+                    "en": "Wood! It's very old.",
+                    "ja": "き！ すごく ふるいね。"
+                  }
+                },
+                {
+                  "en": "It's made of wood. It's very old!",
+                  "ja": "きで できてるよ。すごく ふるい！",
+                  "reply": {
+                    "en": "Yes! Maybe a hundred years old!",
+                    "ja": "うん！ 100さい くらいかも！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And the window over there? What's the window made of?",
+                "ja": "あそこの まどは？ まどは なにで できてる？"
+              },
+              "answers": [
+                {
+                  "en": "The window is made of glass.",
+                  "ja": "まどは ガラスで できてるよ。",
+                  "reply": {
+                    "en": "Glass! I can see the garden.",
+                    "ja": "ガラス！ にわが みえるね。"
+                  }
+                },
+                {
+                  "en": "It's made of glass. It's dusty, too!",
+                  "ja": "ガラスで できてるよ。ほこりも ついてる！",
+                  "reply": {
+                    "en": "Ha ha! Let's clean it later.",
+                    "ja": "あはは！ あとで ふこう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's a spoon. It's a little rusty. Ask a question about it and answer it, too!",
+                "ja": "スプーンが あるよ。ちょっと さびてる。スプーンの しつもんを して、こたえも いってね！"
+              },
+              "answers": [
+                {
+                  "en": "Is this spoon made of metal? Yes, it is.",
+                  "ja": "この スプーンは きんぞくで できてる？ うん、そうだよ。",
+                  "reply": {
+                    "en": "That's right! Metal can get rusty.",
+                    "ja": "そのとおり！ きんぞくは さびる ことが あるんだ。"
+                  }
+                },
+                {
+                  "en": "Is this spoon made of plastic? No, it isn't.",
+                  "ja": "この スプーンは プラスチックで できてる？ ううん、ちがう。",
+                  "reply": {
+                    "en": "That's right! It's metal.",
+                    "ja": "そのとおり！ きんぞくだね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now ask me about something else here!",
+                "ja": "こんどは ここに ある ほかの ものに ついて きいて！"
+              },
+              "answers": [
+                {
+                  "en": "Is this box made of wood?",
+                  "ja": "この はこは きで できてる？",
+                  "reply": {
+                    "en": "Yes, it is! It's an old wooden box.",
+                    "ja": "うん、そうだよ！ ふるい きの はこ だよ。"
+                  }
+                },
+                {
+                  "en": "Is this cup made of glass?",
+                  "ja": "この コップは ガラスで できてる？",
+                  "reply": {
+                    "en": "Yes, it is! Be careful!",
+                    "ja": "うん、そうだよ！ きを つけてね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Help! My hands are stuck! This tape is so sticky! What should I do?",
+                "ja": "たすけて！ てが くっついちゃった！ この テープ すごく ベタベタ！ どう したら いい？"
+              },
+              "answers": [
+                {
+                  "en": "Hold still! I'll help you.",
+                  "ja": "じっと してて！ てつだうよ。",
+                  "reply": {
+                    "en": "Thanks! My hands are free!",
+                    "ja": "ありがとう！ てが とれた！"
+                  }
+                },
+                {
+                  "en": "Don't move! Let's ask an adult.",
+                  "ja": "うごかないで！ おとなに たのもう。",
+                  "reply": {
+                    "en": "Thanks! My hands are free now!",
+                    "ja": "ありがとう！ やっと てが とれた！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Everything is made of something!",
+            "ja": "どんな ものも なにかで できてるんだね！"
+          }
         }
       },
       "recap": {
@@ -8311,12 +10455,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルと「なにから できて いる？」を はなそう。ハルが ものを いうから、～ is made from ～. と こたえて、リサイクルできる ものも 1つ いおう",
-          "starterEn": "Do you know where things come from? Let's start with cheese. What is cheese made from?",
+          "starterEn": "Look at this model of a paper factory! What's paper made from?",
           "targetExpressions": [
             "Paper is made from trees.",
             "Glass is made from sand.",
             "We can recycle old paper."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look at this model of a paper factory! What's paper made from?",
+                "ja": "この かみの こうじょうの もけいを みて！ かみは なにから できてる？"
+              },
+              "answers": [
+                {
+                  "en": "Paper is made from trees.",
+                  "ja": "かみは きから できてるよ。",
+                  "reply": {
+                    "en": "Right! But it doesn't look like wood!",
+                    "ja": "そのとおり！ でも きには みえないね！"
+                  }
+                },
+                {
+                  "en": "It's made from trees! Wow!",
+                  "ja": "きから できてるんだ！ すごい！",
+                  "reply": {
+                    "en": "Yes! But it doesn't look like wood!",
+                    "ja": "そう！ でも きには みえないね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "The wood changes a lot. What about glass? What's glass made from?",
+                "ja": "きは すごく かわるんだね。ガラスは どう？ ガラスは なにから できてる？"
+              },
+              "answers": [
+                {
+                  "en": "Glass is made from sand.",
+                  "ja": "ガラスは すなから できてるよ。",
+                  "reply": {
+                    "en": "Sand! It changes a lot, too.",
+                    "ja": "すな！ それも すごく かわるね。"
+                  }
+                },
+                {
+                  "en": "It's made from sand. Amazing!",
+                  "ja": "すなから できてるんだよ。すごい！",
+                  "reply": {
+                    "en": "Yes! The sand changes a lot.",
+                    "ja": "うん！ すなが すごく かわるんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "This machine is so noisy! What is it doing?",
+                "ja": "この きかい、すごく うるさい！ なにを してるの？"
+              },
+              "answers": [
+                {
+                  "en": "It's making shiny paper!",
+                  "ja": "ぴかぴかの かみを つくってるよ！",
+                  "reply": {
+                    "en": "Shiny! I can see my face in it!",
+                    "ja": "ぴかぴか！ かおが うつってる！"
+                  }
+                },
+                {
+                  "en": "It's cutting the paper.",
+                  "ja": "かみを きってるよ。",
+                  "reply": {
+                    "en": "Snip, snip! So fast!",
+                    "ja": "チョキチョキ！ すごく はやい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "We use lots of paper every day. What can we do with old paper?",
+                "ja": "ぼくたちは まいにち かみを たくさん つかうよね。ふるい かみは どう できる？"
+              },
+              "answers": [
+                {
+                  "en": "We can recycle old paper.",
+                  "ja": "ふるい かみは リサイクル できるよ。",
+                  "reply": {
+                    "en": "Yes! Let's collect our old notebooks.",
+                    "ja": "そう！ ふるい ノートを あつめよう。"
+                  }
+                },
+                {
+                  "en": "We can recycle it and make new paper.",
+                  "ja": "リサイクルして、あたらしい かみに できるよ。",
+                  "reply": {
+                    "en": "Yes! Let's collect our old notebooks.",
+                    "ja": "そう！ ふるい ノートを あつめよう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What else can we recycle?",
+                "ja": "ほかに なにが リサイクル できる？"
+              },
+              "answers": [
+                {
+                  "en": "We can recycle bottles and cans.",
+                  "ja": "ボトルや かんも リサイクル できるよ。",
+                  "reply": {
+                    "en": "Good idea! Let's sort them.",
+                    "ja": "いい かんがえ！ わけて すてよう。"
+                  }
+                },
+                {
+                  "en": "We can recycle 〇〇, too.",
+                  "ja": "〇〇 も リサイクル できるよ。",
+                  "reply": {
+                    "en": "Good idea! Let's try it.",
+                    "ja": "いい かんがえ！ やって みよう。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's recycle more at home, too!",
+            "ja": "うちでも もっと リサイクル しよう！"
+          }
         }
       },
       "recap": {
@@ -8817,12 +11090,149 @@
         ],
         "aiTask": {
           "goalJa": "リコと「どこで そだてられて いる？」を はなそう。リコが たべものを いうから、～ is grown in ～. / ～ are grown in ～. で こたえよう。わからない ときは I'm not sure. Where is it grown? と きこう",
-          "starterEn": "I love fruit! Let's talk about where food is grown. Do you know where apples are grown in Japan?",
+          "starterEn": "The field is full of water and mud! Why is it so wet?",
           "targetExpressions": [
             "Rice is grown in many parts of Japan.",
             "Rice grows in wet fields.",
             "Apples are grown in Aomori."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "The field is full of water and mud! Why is it so wet?",
+                "ja": "たんぼは みずと どろで いっぱい！ どうして こんなに ぬれてるの？"
+              },
+              "answers": [
+                {
+                  "en": "Because rice grows in wet fields.",
+                  "ja": "おこめは ぬれた たんぼで そだつから。",
+                  "reply": {
+                    "en": "I see! Let's plant it.",
+                    "ja": "なるほど！ うえて みよう。"
+                  }
+                },
+                {
+                  "en": "It's for the rice. Rice loves water!",
+                  "ja": "おこめの ためだよ。おこめは みずが だいすき！",
+                  "reply": {
+                    "en": "I see! Let's plant it.",
+                    "ja": "なるほど！ うえて みよう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "This is fun! Where is rice grown in Japan?",
+                "ja": "たのしいね！ にほんでは どこで おこめが そだてられてる？"
+              },
+              "answers": [
+                {
+                  "en": "Rice is grown in many parts of Japan.",
+                  "ja": "おこめは にほんの いろいろな ところで そだてられてるよ。",
+                  "reply": {
+                    "en": "Right! It's everywhere.",
+                    "ja": "そうだね！ どこでも そだてて いるね。"
+                  }
+                },
+                {
+                  "en": "It's grown in Niigata and many other places.",
+                  "ja": "にいがたや ほかの いろいろな ところで そだてられてるよ。",
+                  "reply": {
+                    "en": "Right! Niigata is famous for rice.",
+                    "ja": "そうだね！ にいがたは おこめで ゆうめいだね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How about apples? Where are apples grown?",
+                "ja": "りんごは どう？ りんごは どこで そだてられてる？"
+              },
+              "answers": [
+                {
+                  "en": "Apples are grown in Aomori.",
+                  "ja": "りんごは あおもりで そだてられてるよ。",
+                  "reply": {
+                    "en": "Yes! Aomori apples are so sweet.",
+                    "ja": "そう！ あおもりの りんごは とても あまいよね。"
+                  }
+                },
+                {
+                  "en": "They're grown in Aomori and Nagano.",
+                  "ja": "あおもりと ながので そだてられてるよ。",
+                  "reply": {
+                    "en": "Yes! Both places have great apples.",
+                    "ja": "そう！ どっちも おいしい りんごが あるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Next, mandarin oranges! Tell me where they're grown!",
+                "ja": "つぎは みかん！ どこで そだてられて いるか おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "They're grown in Ehime.",
+                  "ja": "えひめで そだてられてるよ。",
+                  "reply": {
+                    "en": "That's right! Ehime has lots of orange trees.",
+                    "ja": "そのとおり！ えひめには みかんの きが いっぱい。"
+                  }
+                },
+                {
+                  "en": "I'm not sure. Where are they grown?",
+                  "ja": "わからない。どこで そだてられてるの？",
+                  "reply": {
+                    "en": "They're grown in Ehime and Wakayama.",
+                    "ja": "えひめや わかやまで そだてられてるよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What food is grown near your home?",
+                "ja": "きみの いえの ちかくでは どんな たべものが そだてられてる？"
+              },
+              "answers": [
+                {
+                  "en": "Rice is grown near my home.",
+                  "ja": "いえの ちかくでは おこめが そだてられてるよ。",
+                  "reply": {
+                    "en": "Nice! Fresh rice is the best.",
+                    "ja": "いいね！ しんまいは さいこう。"
+                  }
+                },
+                {
+                  "en": "Cabbages are grown near my home.",
+                  "ja": "いえの ちかくでは キャベツが そだてられてるよ。",
+                  "reply": {
+                    "en": "Nice! Fresh cabbages are so crunchy.",
+                    "ja": "いいね！ とれたての キャベツは シャキシャキ。"
+                  }
+                },
+                {
+                  "en": "I think 〇〇 is grown near my home.",
+                  "ja": "いえの ちかくでは 〇〇 が そだてられてると おもう。",
+                  "reply": {
+                    "en": "Oh, I want to try it!",
+                    "ja": "へえ、たべて みたいな！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's wash our muddy feet!",
+            "ja": "どろだらけの あしを あらおう！"
+          }
         }
       },
       "recap": {
@@ -9325,12 +11735,141 @@
         ],
         "aiTask": {
           "goalJa": "キコと「どこで つくられて いる？」クイズを しよう。Where is ～ made? / Where are ～ grown? と きいたり、～ is made in ～. で こたえたり しよう",
-          "starterEn": "I'm eating a banana right now. Let's play the Where Game! Ask me where something is made or grown.",
+          "starterEn": "Look! Birimo is eating chocolate again. Ask me a question about chocolate!",
           "targetExpressions": [
             "Where is chocolate made?",
             "Chocolate is made in many countries.",
             "～ are grown in ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look! Birimo is eating chocolate again. Ask me a question about chocolate!",
+                "ja": "みて！ ビリモが また チョコレートを たべてる。チョコレートの こと しつもん して！"
+              },
+              "answers": [
+                {
+                  "en": "Where is chocolate made?",
+                  "ja": "チョコレートは どこで つくられてるの？",
+                  "reply": {
+                    "en": "Good question! Let's look at the label.",
+                    "ja": "いい しつもん！ ラベルを みよう。"
+                  }
+                },
+                {
+                  "en": "What is chocolate made from?",
+                  "ja": "チョコレートは なにから できてるの？",
+                  "reply": {
+                    "en": "Cacao beans! Let's look at the label, too.",
+                    "ja": "カカオまめ！ ラベルも みて みよう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "This label says it's made in Japan. Many other countries make chocolate, too! So, where is chocolate made?",
+                "ja": "この ラベルには にほんで つくられたって かいて ある。ほかの くにでも たくさん つくってるの！ じゃあ、チョコレートは どこで つくられてる？"
+              },
+              "answers": [
+                {
+                  "en": "Chocolate is made in many countries.",
+                  "ja": "チョコレートは たくさんの くにで つくられてるよ。",
+                  "reply": {
+                    "en": "That's right!",
+                    "ja": "そのとおり！"
+                  }
+                },
+                {
+                  "en": "It's made in many countries, like Japan.",
+                  "ja": "にほん みたいに、たくさんの くにで つくられてるよ。",
+                  "reply": {
+                    "en": "Yes! Japan, too!",
+                    "ja": "うん！ にほんでもね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "But cacao beans are grown in hot countries. Can you name one?",
+                "ja": "でも カカオまめは あつい くにで そだてられてるの。1つ いえる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Cacao beans are grown in Ghana.",
+                  "ja": "うん！ カカオまめは ガーナで そだてられてるよ。",
+                  "reply": {
+                    "en": "Yes! Ghana is very hot.",
+                    "ja": "そう！ ガーナは とても あついよ。"
+                  }
+                },
+                {
+                  "en": "Sure! Ghana. It's hot there.",
+                  "ja": "いいよ！ ガーナ。あそこは あついよ。",
+                  "reply": {
+                    "en": "Yes! Ghana grows lots of cacao.",
+                    "ja": "そう！ ガーナでは カカオが たくさん そだつよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now look at this banana label. Ask me a question!",
+                "ja": "こんどは この バナナの ラベルを みて。しつもん して！"
+              },
+              "answers": [
+                {
+                  "en": "Where are these bananas grown?",
+                  "ja": "この バナナは どこで そだてられてるの？",
+                  "reply": {
+                    "en": "They're grown in the Philippines. It's sunny there.",
+                    "ja": "フィリピンで そだてられてるよ。あそこは はれの ひが おおいの。"
+                  }
+                },
+                {
+                  "en": "Where are these bananas from?",
+                  "ja": "この バナナは どこから きたの？",
+                  "reply": {
+                    "en": "They're from the Philippines. It's sunny there.",
+                    "ja": "フィリピンから だよ。あそこは はれの ひが おおいの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's check the labels at home, too. What do you want to check?",
+                "ja": "うちでも ラベルを しらべよう。なにを しらべたい？"
+              },
+              "answers": [
+                {
+                  "en": "I want to check my chocolate!",
+                  "ja": "チョコレートを しらべたい！",
+                  "reply": {
+                    "en": "Ha ha! Don't eat it all first!",
+                    "ja": "あはは！ さきに ぜんぶ たべないでね！"
+                  }
+                },
+                {
+                  "en": "I want to check where my oranges are grown.",
+                  "ja": "オレンジが どこで そだてられたか しらべたい。",
+                  "reply": {
+                    "en": "Fun! Tell me tomorrow!",
+                    "ja": "たのしそう！ あした おしえてね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Labels tell us so much!",
+            "ja": "ラベルって いろいろ おしえて くれるね！"
+          }
         }
       },
       "recap": {
@@ -9839,12 +12378,165 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと なぞの はこ クイズを しよう。ビリモが はこの なかの ものを かんがえるから、What is it made of? / Is it made of ～? と しつもんして あてよう。こうたいで じぶんも ヒントを だそう",
-          "starterEn": "I have a mystery box. There's something inside. You can ask me questions. What do you want to ask?",
+          "starterEn": "Here's the mystery box! There's something inside. Ask me a question!",
           "targetExpressions": [
             "It's made of glass and metal.",
             "What is it made of?",
             "Is it made of plastic? No, it isn't."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Here's the mystery box! There's something inside. Ask me a question!",
+                "ja": "なぞの はこだよ！ なかに なにか はいってる。しつもん して！"
+              },
+              "answers": [
+                {
+                  "en": "What is it made of?",
+                  "ja": "それは なにで できてるの？",
+                  "reply": {
+                    "en": "It's made of rubber. It's round and bouncy!",
+                    "ja": "ゴムで できてるよ。まるくて よく はずむんだ！"
+                  }
+                },
+                {
+                  "en": "Is it soft or hard?",
+                  "ja": "やわらかい？ かたい？",
+                  "reply": {
+                    "en": "It's soft and bouncy! It's made of rubber.",
+                    "ja": "やわらかくて よく はずむよ！ ゴムで できてるんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can you guess what it is?",
+                "ja": "なにか わかる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! It's a rubber ball!",
+                  "ja": "うん！ ゴムの ボールだ！",
+                  "reply": {
+                    "en": "That's right!",
+                    "ja": "せいかい！"
+                  }
+                },
+                {
+                  "en": "Sure! Is it a ball?",
+                  "ja": "うん！ ボール？",
+                  "reply": {
+                    "en": "Yes! You got it!",
+                    "ja": "そう！ あたり！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you put something in the box. Give me a hint! What is it made of?",
+                "ja": "こんどは きみが はこに なにか いれて。ヒントを ちょうだい！ なにで できてる？"
+              },
+              "answers": [
+                {
+                  "en": "It's made of glass and metal.",
+                  "ja": "ガラスと きんぞくで できてるよ。",
+                  "reply": {
+                    "en": "Glass and metal! Is it a microscope?",
+                    "ja": "ガラスと きんぞく！ けんびきょう？"
+                  }
+                },
+                {
+                  "en": "It's made of cotton. It's soft.",
+                  "ja": "めんで できてるよ。やわらかいよ。",
+                  "reply": {
+                    "en": "Soft cotton! Is it a T-shirt?",
+                    "ja": "やわらかい めん！ Tシャツ？"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Am I right?",
+                "ja": "あたってる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! You're right!",
+                  "ja": "うん！ あたり！",
+                  "reply": {
+                    "en": "Yay! I'm a good guesser!",
+                    "ja": "やった！ ぼく あてるの とくい！"
+                  }
+                },
+                {
+                  "en": "Not quite! Nice try!",
+                  "ja": "ちょっと ちがう！ おしい！",
+                  "reply": {
+                    "en": "Oh no! So close!",
+                    "ja": "えー！ おしかった！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's play like a quiz show! Say a question and answer it, too!",
+                "ja": "こんどは クイズばんぐみ みたいに やろう！ しつもんを して、こたえも いってね！"
+              },
+              "answers": [
+                {
+                  "en": "Is it made of plastic? No, it isn't.",
+                  "ja": "それは プラスチックで できてる？ ううん、ちがうよ。",
+                  "reply": {
+                    "en": "Ha ha! You sound like a quiz host!",
+                    "ja": "あはは！ クイズの しかいしゃ みたい！"
+                  }
+                },
+                {
+                  "en": "Is it made of paper? Yes, it is.",
+                  "ja": "それは かみで できてる？ うん、そうだよ。",
+                  "reply": {
+                    "en": "Ha ha! That's an easy one!",
+                    "ja": "あはは！ かんたんな もんだい だね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "My turn! It's soft and sweet, and it's made from milk and sugar. What is it?",
+                "ja": "ぼくの ばん！ やわらかくて あまくて、ぎゅうにゅうと さとうから できてるよ。なーんだ？"
+              },
+              "answers": [
+                {
+                  "en": "It's pudding!",
+                  "ja": "プリン！",
+                  "reply": {
+                    "en": "Yes! Yummy pudding!",
+                    "ja": "せいかい！ おいしい プリン！"
+                  }
+                },
+                {
+                  "en": "It's ice cream!",
+                  "ja": "アイスクリーム！",
+                  "reply": {
+                    "en": "Close! It's pudding!",
+                    "ja": "おしい！ プリン だよ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Mystery boxes are so much fun!",
+            "ja": "なぞの はこって すごく たのしい！"
+          }
         }
       },
       "recap": {
@@ -10348,12 +13040,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルと たねを そだてる はなしを しよう。ハルが「たねに なにが ひつよう？」と きくから、Seeds need ～. / We need to ～. で こたえて、じっけんの けっかも はなそう",
-          "starterEn": "I want to grow sunflowers this spring. I have some seeds and a pot. What do seeds need?",
+          "starterEn": "Look at cup A! The seeds have tiny white roots! But what about the dry cup?",
           "targetExpressions": [
             "Seeds need water and warm air.",
             "The seeds in the dry cup didn't change.",
             "We need to keep the cotton wet."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look at cup A! The seeds have tiny white roots! But what about the dry cup?",
+                "ja": "コップAを みて！ たねから ちいさな しろい ねが でてる！ でも かわいた コップは どう？"
+              },
+              "answers": [
+                {
+                  "en": "The seeds in the dry cup didn't change.",
+                  "ja": "かわいた コップの たねは かわらなかった。",
+                  "reply": {
+                    "en": "Right! Nothing happened.",
+                    "ja": "そうだね！ なにも おきなかった。"
+                  }
+                },
+                {
+                  "en": "Nothing happened in the dry cup.",
+                  "ja": "かわいた コップでは なにも おきなかった。",
+                  "reply": {
+                    "en": "Right! The seeds look the same.",
+                    "ja": "そうだね！ たねは そのまま。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And cup C was in the fridge. Nothing happened there, either. So what do seeds need?",
+                "ja": "コップCは れいぞうこに あったけど、そこでも なにも おきなかった。じゃあ、たねには なにが ひつよう？"
+              },
+              "answers": [
+                {
+                  "en": "Seeds need water and warm air.",
+                  "ja": "たねには みずと あたたかい くうきが ひつよう。",
+                  "reply": {
+                    "en": "Yes! That's our result.",
+                    "ja": "そう！ それが ぼくたちの けっかだね。"
+                  }
+                },
+                {
+                  "en": "They need water. And warm air, too!",
+                  "ja": "みずが ひつよう。あたたかい くうきもね！",
+                  "reply": {
+                    "en": "Yes! Both are important.",
+                    "ja": "そう！ どっちも だいじ なんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's grow more seeds! What do we need to do every day?",
+                "ja": "もっと たねを そだてよう！ まいにち なにを しないと いけない？"
+              },
+              "answers": [
+                {
+                  "en": "We need to keep the cotton wet.",
+                  "ja": "だっしめんを ぬらして おかないと いけない。",
+                  "reply": {
+                    "en": "OK! I'll add a little water every day.",
+                    "ja": "わかった！ まいにち すこし みずを たすね。"
+                  }
+                },
+                {
+                  "en": "We need to give them water.",
+                  "ja": "みずを あげないと いけない。",
+                  "reply": {
+                    "en": "OK! A little water every day.",
+                    "ja": "わかった！ まいにち すこし みずを あげよう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Where should we put the cup?",
+                "ja": "コップは どこに おけば いい？"
+              },
+              "answers": [
+                {
+                  "en": "Let's put it in a warm place.",
+                  "ja": "あたたかい ところに おこう。",
+                  "reply": {
+                    "en": "Good idea! Not in the fridge!",
+                    "ja": "いい かんがえ！ れいぞうこは だめだね！"
+                  }
+                },
+                {
+                  "en": "By the window. It's warm there.",
+                  "ja": "まどの そば。あそこは あたたかいよ。",
+                  "reply": {
+                    "en": "Good idea! Not in the fridge!",
+                    "ja": "いい かんがえ！ れいぞうこは だめだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "But the Sleeping Seed has water and warm air. Why is it still sleeping?",
+                "ja": "でも ねむる たねには みずも あたたかい くうきも あるよ。どうして まだ ねむってるの？"
+              },
+              "answers": [
+                {
+                  "en": "I don't know. Let's keep thinking.",
+                  "ja": "わからない。かんがえ つづけよう。",
+                  "reply": {
+                    "en": "Yes! It's a big mystery.",
+                    "ja": "うん！ おおきな なぞだね。"
+                  }
+                },
+                {
+                  "en": "Maybe it needs something else. I'm not sure.",
+                  "ja": "ほかに なにか ひつようなのかも。わからないけど。",
+                  "reply": {
+                    "en": "Something else? Let's find out!",
+                    "ja": "ほかの もの？ しらべよう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's check our seeds again tomorrow!",
+            "ja": "あした また たねを みに こよう！"
+          }
         }
       },
       "recap": {
@@ -10852,12 +13673,141 @@
         ],
         "aiTask": {
           "goalJa": "リコに しょくぶつの そだちかたを せつめいしよう。First, ～. Then, ～. Next, ～. Finally, ～. の じゅんで、リコに わかりやすく はなそう",
-          "starterEn": "I planted a bean seed, but I don't know what will happen. Can you explain how a bean plant grows?",
+          "starterEn": "Look at my bean! It's growing. How does a bean grow? Tell me from the start!",
           "targetExpressions": [
             "First, a root grows. Then, a stem grows.",
             "Next, two small leaves open.",
             "The root grows down, and the stem grows up."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look at my bean! It's growing. How does a bean grow? Tell me from the start!",
+                "ja": "わたしの まめを みて！ そだってるよ。まめは どう やって そだつの？ はじめから おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "First, a root grows. Then, a stem grows.",
+                  "ja": "まず、ねが のびる。それから、くきが のびる。",
+                  "reply": {
+                    "en": "Yes! Mine has a little stem now!",
+                    "ja": "そう！ わたしのは もう ちいさな くきが あるよ！"
+                  }
+                },
+                {
+                  "en": "First, a little root grows.",
+                  "ja": "まず、ちいさな ねが のびる。",
+                  "reply": {
+                    "en": "Yes! And mine has a little stem now!",
+                    "ja": "そう！ わたしのは もう ちいさな くきも あるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What happens next?",
+                "ja": "つぎは どう なるの？"
+              },
+              "answers": [
+                {
+                  "en": "Next, two small leaves open.",
+                  "ja": "つぎに、ちいさな はっぱが 2まい ひらく。",
+                  "reply": {
+                    "en": "They look like little hands!",
+                    "ja": "ちいさな て みたいだね！"
+                  }
+                },
+                {
+                  "en": "Next, two leaves come out. They look like hands!",
+                  "ja": "つぎに、はっぱが 2まい でて くる。て みたい！",
+                  "reply": {
+                    "en": "Yes! Little green hands!",
+                    "ja": "うん！ ちいさな みどりの て！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Kiko turned her seed upside down. Which way does the root grow?",
+                "ja": "キコは たねを さかさまに したの。ねは どっちに のびる？"
+              },
+              "answers": [
+                {
+                  "en": "The root grows down, and the stem grows up.",
+                  "ja": "ねは したに、くきは うえに のびるよ。",
+                  "reply": {
+                    "en": "Even upside down! Cool!",
+                    "ja": "さかさまでも！ すごい！"
+                  }
+                },
+                {
+                  "en": "It still grows down! The stem goes up.",
+                  "ja": "それでも したに のびるよ！ くきは うえに いく。",
+                  "reply": {
+                    "en": "Even upside down! Cool!",
+                    "ja": "さかさまでも！ すごい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And what happens at the end?",
+                "ja": "それで、さいごは どう なるの？"
+              },
+              "answers": [
+                {
+                  "en": "Finally, the plant gets big and tall.",
+                  "ja": "さいごに、しょくぶつは おおきく たかく なる。",
+                  "reply": {
+                    "en": "Taller than me, maybe!",
+                    "ja": "わたしより たかく なるかも！"
+                  }
+                },
+                {
+                  "en": "Finally, it has flowers.",
+                  "ja": "さいごに、はなが さく。",
+                  "reply": {
+                    "en": "Flowers! I can't wait!",
+                    "ja": "はな！ たのしみ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's draw our beans in our notebooks. What will you draw first?",
+                "ja": "ノートに まめの えを かこう。さいしょに なにを かく？"
+              },
+              "answers": [
+                {
+                  "en": "I'll draw the root first.",
+                  "ja": "さいしょに ねを かくよ。",
+                  "reply": {
+                    "en": "Nice! I'll draw the stem.",
+                    "ja": "いいね！ わたしは くきを かくね。"
+                  }
+                },
+                {
+                  "en": "I'll draw the two little leaves.",
+                  "ja": "2まいの ちいさな はっぱを かくよ。",
+                  "reply": {
+                    "en": "Nice! I'll draw the root.",
+                    "ja": "いいね！ わたしは ねを かくね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Plants are amazing!",
+            "ja": "しょくぶつって すごいね！"
+          }
         }
       },
       "recap": {
@@ -11355,12 +14305,141 @@
         ],
         "aiTask": {
           "goalJa": "キコに チョウの いっしょうを せつめいしよう。A caterpillar becomes a butterfly. と、First, ～. Then, ～. Next, ～. で じゅんばんに はなそう",
-          "starterEn": "I found a caterpillar in my garden! What will happen to it? Can you tell me the steps?",
+          "starterEn": "There's a green caterpillar on the lemon tree! What will it become?",
           "targetExpressions": [
             "A caterpillar becomes a butterfly.",
             "First, a butterfly lays an egg on a leaf.",
             "The caterpillar makes a chrysalis."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "There's a green caterpillar on the lemon tree! What will it become?",
+                "ja": "レモンの きに みどりの いもむしが いる！ なにに なるの？"
+              },
+              "answers": [
+                {
+                  "en": "A caterpillar becomes a butterfly.",
+                  "ja": "いもむしは チョウに なるよ。",
+                  "reply": {
+                    "en": "A butterfly! I can't wait!",
+                    "ja": "チョウ！ たのしみ！"
+                  }
+                },
+                {
+                  "en": "It will become a butterfly!",
+                  "ja": "チョウに なるよ！",
+                  "reply": {
+                    "en": "Really? I can't wait!",
+                    "ja": "ほんと？ たのしみ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How does it all start? Tell me in order!",
+                "ja": "さいしょは どう やって はじまるの？ じゅんばんに おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "First, a butterfly lays an egg on a leaf.",
+                  "ja": "まず、チョウが はっぱに たまごを うむ。",
+                  "reply": {
+                    "en": "A tiny egg! Then what?",
+                    "ja": "ちいさな たまご！ それから？"
+                  }
+                },
+                {
+                  "en": "First, there's a tiny egg on a leaf.",
+                  "ja": "まず、はっぱの うえに ちいさな たまごが ある。",
+                  "reply": {
+                    "en": "A tiny egg! Then what?",
+                    "ja": "ちいさな たまご！ それから？"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "A caterpillar comes out. It eats and eats! What happens next?",
+                "ja": "いもむしが でて くる。たべて たべて たべまくる！ つぎは どう なる？"
+              },
+              "answers": [
+                {
+                  "en": "Next, the caterpillar makes a chrysalis.",
+                  "ja": "つぎに、いもむしは さなぎに なる。",
+                  "reply": {
+                    "en": "A chrysalis! It's like a little bed.",
+                    "ja": "さなぎ！ ちいさな ベッド みたい。"
+                  }
+                },
+                {
+                  "en": "Then, it makes a chrysalis and stays still.",
+                  "ja": "それから、さなぎに なって じっと する。",
+                  "reply": {
+                    "en": "Very still! Like it's sleeping.",
+                    "ja": "じーっと！ ねてる みたいに。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How long does it stay in the chrysalis?",
+                "ja": "さなぎの なかに どのくらい いるの？"
+              },
+              "answers": [
+                {
+                  "en": "For about ten days.",
+                  "ja": "とおかかん くらい。",
+                  "reply": {
+                    "en": "Ten days! Then a butterfly comes out!",
+                    "ja": "とおかかん！ それから チョウが でて くるんだね！"
+                  }
+                },
+                {
+                  "en": "About ten days. Then a butterfly comes out!",
+                  "ja": "とおかかん くらい。それから チョウが でて くる！",
+                  "reply": {
+                    "en": "Ten days! I'll count them!",
+                    "ja": "とおかかん！ かぞえよう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's check it every day! What will you write in your notebook?",
+                "ja": "まいにち みに こよう！ ノートに なにを かく？"
+              },
+              "answers": [
+                {
+                  "en": "I'll write the date and draw a picture.",
+                  "ja": "ひづけを かいて、えも かくよ。",
+                  "reply": {
+                    "en": "Great! Me too!",
+                    "ja": "いいね！ わたしも！"
+                  }
+                },
+                {
+                  "en": "I'll write how big it is.",
+                  "ja": "どのくらい おおきいか かくよ。",
+                  "reply": {
+                    "en": "Great! Let's bring a ruler!",
+                    "ja": "いいね！ じょうぎを もって こよう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "I can't wait to see the butterfly!",
+            "ja": "チョウを みるのが まちきれない！"
+          }
         }
       },
       "recap": {
@@ -11863,12 +14942,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと ひなたと ひかげの じっけんの はなしを しよう。Plants need ～ to grow. と、くらべた けっか（The plant in the shade was ～.）を ビリモに つたえよう",
-          "starterEn": "My plant looks pale and thin. I keep it in a dark corner of my room. What do you think it needs?",
+          "starterEn": "Let's look at our notes on the two bean plants. How was the plant by the window?",
           "targetExpressions": [
             "Plants need sunlight to grow.",
             "The plant in the shade was pale and thin.",
             "We gave both plants the same water."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's look at our notes on the two bean plants. How was the plant by the window?",
+                "ja": "2つの まめの しょくぶつの メモを みよう。まどの そばの しょくぶつは どう だった？"
+              },
+              "answers": [
+                {
+                  "en": "It was green and strong.",
+                  "ja": "みどりで げんき だったよ。",
+                  "reply": {
+                    "en": "Green and strong! Like me!",
+                    "ja": "みどりで げんき！ ぼくみたい！"
+                  }
+                },
+                {
+                  "en": "The plant by the window was very tall.",
+                  "ja": "まどの そばの しょくぶつは とても たかかったよ。",
+                  "reply": {
+                    "en": "Very tall! Taller than me!",
+                    "ja": "とても たかい！ ぼくより たかい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And the plant in the shade?",
+                "ja": "じゃあ、ひかげの しょくぶつは？"
+              },
+              "answers": [
+                {
+                  "en": "The plant in the shade was pale and thin.",
+                  "ja": "ひかげの しょくぶつは いろが うすくて ほそかったよ。",
+                  "reply": {
+                    "en": "Oh no! Poor thing!",
+                    "ja": "えー！ かわいそう！"
+                  }
+                },
+                {
+                  "en": "It was pale and thin. Poor plant!",
+                  "ja": "いろが うすくて ほそかったよ。かわいそう！",
+                  "reply": {
+                    "en": "Oh no! I feel sad for it.",
+                    "ja": "えー！ かなしいね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Maybe the shade plant didn't get water?",
+                "ja": "ひかげの しょくぶつは みずを もらえなかったのかな？"
+              },
+              "answers": [
+                {
+                  "en": "No. We gave both plants the same water.",
+                  "ja": "ううん。どちらの しょくぶつにも おなじ みずを あげたよ。",
+                  "reply": {
+                    "en": "Oh! So the only difference was the light.",
+                    "ja": "そうか！ じゃあ ちがいは ひかり だけ だね。"
+                  }
+                },
+                {
+                  "en": "No, we gave them the same water.",
+                  "ja": "ううん、おなじ みずを あげたよ。",
+                  "reply": {
+                    "en": "Oh! So it was the light.",
+                    "ja": "そうか！ じゃあ ひかりの せい だね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Then what do plants need?",
+                "ja": "じゃあ、しょくぶつには なにが ひつよう？"
+              },
+              "answers": [
+                {
+                  "en": "Plants need sunlight to grow.",
+                  "ja": "しょくぶつが そだつには ひかりが ひつよう。",
+                  "reply": {
+                    "en": "Sunlight! Now I understand.",
+                    "ja": "ひかり！ やっと わかった。"
+                  }
+                },
+                {
+                  "en": "They need sunlight and water to grow.",
+                  "ja": "そだつには ひかりと みずが ひつよう。",
+                  "reply": {
+                    "en": "Sunlight and water! Now I understand.",
+                    "ja": "ひかりと みず！ やっと わかった。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Maybe the Sleeping Seed needs sunlight, too! What do you think?",
+                "ja": "ねむる たねも ひかりが ひつようかも！ きみは どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "Maybe! But seeds don't need light to start.",
+                  "ja": "かもね！ でも たねは めを だすのに ひかりは いらないよ。",
+                  "reply": {
+                    "en": "Oh, right! It's still a mystery.",
+                    "ja": "そっか！ まだ なぞだね。"
+                  }
+                },
+                {
+                  "en": "I'm not sure. It's still a mystery.",
+                  "ja": "わからない。まだ なぞだね。",
+                  "reply": {
+                    "en": "Yes! A big mystery!",
+                    "ja": "うん！ おおきな なぞ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's move the pale plant to the window!",
+            "ja": "いろの うすい しょくぶつを まどの そばに うつそう！"
+          }
         }
       },
       "recap": {
@@ -12371,12 +15579,165 @@
         ],
         "aiTask": {
           "goalJa": "ハルに せいちょう にっきを はっぴょうしよう。On day ～, the stem was ～ centimeters tall. / It had ～ leaves. の ように すうじを つかって 3 文 いじょう はなそう",
-          "starterEn": "I'd love to hear about your plant! What happened on day one? And how tall was it at the end?",
+          "starterEn": "Let's present our growth diaries! You go first. How tall was the stem on day five?",
           "targetExpressions": [
             "On day five, the stem was three centimeters tall.",
             "On day ten, it had four leaves.",
             "It grew two centimeters in three days."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's present our growth diaries! You go first. How tall was the stem on day five?",
+                "ja": "せいちょう にっきを はっぴょうしよう！ きみから どうぞ。いつかめ、くきの たかさは どのくらい だった？"
+              },
+              "answers": [
+                {
+                  "en": "On day five, the stem was three centimeters tall.",
+                  "ja": "いつかめ、くきは 3センチメートル だったよ。",
+                  "reply": {
+                    "en": "Three centimeters! A good start!",
+                    "ja": "3センチ！ いい スタート！"
+                  }
+                },
+                {
+                  "en": "It was three centimeters tall.",
+                  "ja": "3センチメートル だったよ。",
+                  "reply": {
+                    "en": "Three centimeters! Not bad!",
+                    "ja": "3センチ！ いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How many leaves did it have on day ten?",
+                "ja": "とおかめには はっぱが なんまい あった？"
+              },
+              "answers": [
+                {
+                  "en": "On day ten, it had four leaves.",
+                  "ja": "とおかめには はっぱが 4まい あったよ。",
+                  "reply": {
+                    "en": "Four leaves! Nice!",
+                    "ja": "4まい！ いいね！"
+                  }
+                },
+                {
+                  "en": "It had four green leaves.",
+                  "ja": "みどりの はっぱが 4まい あったよ。",
+                  "reply": {
+                    "en": "Four! That's a lot!",
+                    "ja": "4まい！ たくさんだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Is it growing fast?",
+                "ja": "はやく のびてる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! It grew two centimeters in three days.",
+                  "ja": "うん！ みっかで 2センチメートル のびたよ。",
+                  "reply": {
+                    "en": "Two in three days? That's fast!",
+                    "ja": "みっかで 2センチ？ はやいね！"
+                  }
+                },
+                {
+                  "en": "Yes, it is! Two centimeters in three days.",
+                  "ja": "うん、のびてる！ みっかで 2センチメートル。",
+                  "reply": {
+                    "en": "Wow, that's fast!",
+                    "ja": "わあ、はやいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How tall is it now?",
+                "ja": "いまは どのくらいの たかさ？"
+              },
+              "answers": [
+                {
+                  "en": "Now it's seven centimeters tall.",
+                  "ja": "いまは 7センチメートル だよ。",
+                  "reply": {
+                    "en": "Seven! It's getting big!",
+                    "ja": "7センチ！ おおきく なってるね！"
+                  }
+                },
+                {
+                  "en": "It's seven centimeters. It grows every day!",
+                  "ja": "7センチメートル。まいにち のびてるよ！",
+                  "reply": {
+                    "en": "Every day! Amazing!",
+                    "ja": "まいにち！ すごい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Does it have any flowers yet?",
+                "ja": "もう はなは さいた？"
+              },
+              "answers": [
+                {
+                  "en": "Not yet. Maybe next week!",
+                  "ja": "まだだよ。らいしゅう かも！",
+                  "reply": {
+                    "en": "Me neither! Birimo's flower was really Dr. Moss's flower pot.",
+                    "ja": "ぼくのも まだ！ ビリモの はなは ほんとうは モスはかせの うえきばち だったよ。"
+                  }
+                },
+                {
+                  "en": "No, not yet. But it has six leaves now.",
+                  "ja": "ううん、まだ。でも いまは はっぱが 6まい あるよ。",
+                  "reply": {
+                    "en": "Six leaves! Flowers will come soon.",
+                    "ja": "6まい！ もうすぐ はなも さくね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now tell your whole diary to everyone! Start with day five!",
+                "ja": "じゃあ、みんなに にっきを ぜんぶ はっぴょうして！ いつかめから どうぞ！"
+              },
+              "answers": [
+                {
+                  "en": "On day five, the stem was three centimeters tall. On day ten, it had four leaves.",
+                  "ja": "いつかめ、くきは 3センチメートル。とおかめには はっぱが 4まい。",
+                  "reply": {
+                    "en": "Wow, everyone is clapping!",
+                    "ja": "わあ、みんな はくしゅ してる！"
+                  }
+                },
+                {
+                  "en": "On day five, it was three centimeters tall. It grew fast!",
+                  "ja": "いつかめ、3センチメートル だった。はやく のびたよ！",
+                  "reply": {
+                    "en": "Everyone loved it!",
+                    "ja": "みんな よろこんでたよ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's keep writing our growth diaries!",
+            "ja": "これからも せいちょう にっきを かこうね！"
+          }
         }
       },
       "recap": {
@@ -12905,12 +16266,141 @@
         ],
         "aiTask": {
           "goalJa": "リコと かがくフェアの けいかくを たてよう。Our question is \"～?\" と しつもんを いって、We will need ～. / We will change ～. / We will keep ～ the same. で けいかくを せつめいしよう",
-          "starterEn": "I'm a judge at the science fair. Tell me about your plan! What's your question?",
+          "starterEn": "Every team needs a question for the science fair. What's your question?",
           "targetExpressions": [
             "Our question is \"Do plants like music?\"",
             "We will need two plants, a speaker and a ruler.",
             "What will you change, and what will you keep the same?"
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Every team needs a question for the science fair. What's your question?",
+                "ja": "かがくフェアでは どの チームも しつもんが いるの。きみの しつもんは？"
+              },
+              "answers": [
+                {
+                  "en": "Our question is \"Do plants like music?\"",
+                  "ja": "わたしたちの しつもんは「しょくぶつは おんがくが すき？」だよ。",
+                  "reply": {
+                    "en": "Plants and music? What a fun question!",
+                    "ja": "しょくぶつと おんがく？ たのしい しつもん！"
+                  }
+                },
+                {
+                  "en": "We want to know about plants and music.",
+                  "ja": "しょくぶつと おんがくの ことを しりたいの。",
+                  "reply": {
+                    "en": "Plants and music? What a fun idea!",
+                    "ja": "しょくぶつと おんがく？ たのしい アイデア！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What will you need?",
+                "ja": "なにが ひつよう？"
+              },
+              "answers": [
+                {
+                  "en": "We will need two plants, a speaker and a ruler.",
+                  "ja": "しょくぶつ 2つと、スピーカーと、じょうぎが ひつよう。",
+                  "reply": {
+                    "en": "Good! The ruler is for measuring.",
+                    "ja": "いいね！ じょうぎは はかる ためだね。"
+                  }
+                },
+                {
+                  "en": "We will need two plants and a speaker.",
+                  "ja": "しょくぶつ 2つと スピーカーが ひつよう。",
+                  "reply": {
+                    "en": "Good! Don't forget a ruler, too.",
+                    "ja": "いいね！ じょうぎも わすれないで。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Our teacher always asks one more question about the plan. Do you remember it?",
+                "ja": "せんせいは けいかくに ついて いつも もう 1つ しつもんするよね。おぼえてる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! What will you change, and what will you keep the same?",
+                  "ja": "うん！ なにを かえて、なにを おなじに する？",
+                  "reply": {
+                    "en": "That's it! So, tell me your plan.",
+                    "ja": "それそれ！ じゃあ、けいかくを おしえて。"
+                  }
+                },
+                {
+                  "en": "Yes. What will you keep the same?",
+                  "ja": "うん。なにを おなじに する？",
+                  "reply": {
+                    "en": "That's part of it! So, tell me your plan.",
+                    "ja": "それも その 1つ！ じゃあ、けいかくを おしえて。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What will you change?",
+                "ja": "なにを かえるの？"
+              },
+              "answers": [
+                {
+                  "en": "We will change only the music.",
+                  "ja": "おんがく だけを かえるよ。",
+                  "reply": {
+                    "en": "Only the music. Good!",
+                    "ja": "おんがく だけ。いいね！"
+                  }
+                },
+                {
+                  "en": "Only the music! Nothing else.",
+                  "ja": "おんがく だけ！ ほかは なにも かえない。",
+                  "reply": {
+                    "en": "Just one thing. Good!",
+                    "ja": "1つ だけ。いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And what will you keep the same?",
+                "ja": "じゃあ、なにを おなじに するの？"
+              },
+              "answers": [
+                {
+                  "en": "We will keep the water and sunlight the same.",
+                  "ja": "みずと ひかりは おなじに するよ。",
+                  "reply": {
+                    "en": "Perfect! That's a fair test.",
+                    "ja": "かんぺき！ それで ただしく くらべられるね。"
+                  }
+                },
+                {
+                  "en": "The water, the sunlight and the soil.",
+                  "ja": "みずと、ひかりと、つち。",
+                  "reply": {
+                    "en": "Perfect! That's a fair test.",
+                    "ja": "かんぺき！ それで ただしく くらべられるね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Your plan is ready! Let's start!",
+            "ja": "けいかくが できたね！ はじめよう！"
+          }
         }
       },
       "recap": {
@@ -13416,12 +16906,141 @@
         ],
         "aiTask": {
           "goalJa": "キコに じっけんで した ことを はなそう。We played ～. / We gave ～. / We measured ～. の ように すぎた かたちで 3 文 いじょう、じゅんばんに せつめいしよう",
-          "starterEn": "I heard you did an experiment with plants and music. That's so interesting! What did you do?",
+          "starterEn": "Tell me about your science fair experiment! What did you do?",
           "targetExpressions": [
             "We played music for one plant every day.",
             "We gave both plants the same water and sunlight.",
             "We measured the plants every morning."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Tell me about your science fair experiment! What did you do?",
+                "ja": "かがくフェアの じっけんの こと おしえて！ なにを したの？"
+              },
+              "answers": [
+                {
+                  "en": "We played music for one plant every day.",
+                  "ja": "まいにち 1つの しょくぶつに おんがくを ながしたよ。",
+                  "reply": {
+                    "en": "Music for a plant? How fun!",
+                    "ja": "しょくぶつに おんがく？ たのしそう！"
+                  }
+                },
+                {
+                  "en": "We played music for one plant. The other had no music.",
+                  "ja": "1つの しょくぶつに おんがくを ながしたよ。もう 1つは おんがく なし。",
+                  "reply": {
+                    "en": "One with music, one without. Smart!",
+                    "ja": "おんがく ありと なし。かしこい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What kind of music did you play?",
+                "ja": "どんな おんがくを ながしたの？"
+              },
+              "answers": [
+                {
+                  "en": "Gentle piano music.",
+                  "ja": "やさしい ピアノの おんがく。",
+                  "reply": {
+                    "en": "Nice! Plants might like that.",
+                    "ja": "いいね！ しょくぶつも すきかも。"
+                  }
+                },
+                {
+                  "en": "We played quiet guitar music.",
+                  "ja": "しずかな ギターの おんがくを ながしたよ。",
+                  "reply": {
+                    "en": "Nice! So relaxing.",
+                    "ja": "いいね！ おちつくね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Did you give the plants the same water?",
+                "ja": "しょくぶつに おなじ みずを あげた？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! We gave both plants the same water and sunlight.",
+                  "ja": "うん！ どちらにも おなじ みずと ひかりを あげたよ。",
+                  "reply": {
+                    "en": "Good! Only the music was different.",
+                    "ja": "いいね！ ちがうのは おんがく だけ。"
+                  }
+                },
+                {
+                  "en": "Yes, we did. Same water, same sunlight.",
+                  "ja": "うん、あげたよ。おなじ みず、おなじ ひかり。",
+                  "reply": {
+                    "en": "Good! Only the music was different.",
+                    "ja": "いいね！ ちがうのは おんがく だけ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How did you check the plants?",
+                "ja": "しょくぶつは どう やって しらべたの？"
+              },
+              "answers": [
+                {
+                  "en": "We measured the plants every morning.",
+                  "ja": "まいあさ しょくぶつを はかったよ。",
+                  "reply": {
+                    "en": "Every morning! You worked hard.",
+                    "ja": "まいあさ！ がんばったね。"
+                  }
+                },
+                {
+                  "en": "We measured them with a ruler every morning.",
+                  "ja": "まいあさ じょうぎで はかったよ。",
+                  "reply": {
+                    "en": "With a ruler! You worked hard.",
+                    "ja": "じょうぎで！ がんばったね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Birimo sang for the Sleeping Seed every day. But it's still sleeping! What should he do?",
+                "ja": "ビリモは まいにち ねむる たねに うたを うたったの。でも まだ ねむってる！ どう したら いい？"
+              },
+              "answers": [
+                {
+                  "en": "Keep trying! Scientists never give up.",
+                  "ja": "がんばって つづけよう！ かがくしゃは あきらめない。",
+                  "reply": {
+                    "en": "Yes! I'll tell him that.",
+                    "ja": "そうだね！ そう つたえるね。"
+                  }
+                },
+                {
+                  "en": "Maybe he can try something new.",
+                  "ja": "なにか あたらしい ことを ためすと いいかも。",
+                  "reply": {
+                    "en": "Good idea! I'll tell him that.",
+                    "ja": "いい かんがえ！ そう つたえるね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "I can't wait to see your results!",
+            "ja": "けっかを みるのが まちきれない！"
+          }
         }
       },
       "recap": {
@@ -13948,12 +17567,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルに じっけん レポートを はっぴょうしよう。The purpose ～ was to ～. / We predicted ～. / The result was ～. / We can't be sure yet. の じゅんで、さいごに つぎに ためしたい ことも いおう",
-          "starterEn": "I'm reading lab reports today. Please tell me about yours. What was the purpose of your experiment?",
+          "starterEn": "Let's check your lab report! How many parts does it have?",
           "targetExpressions": [
             "Our report has four parts: purpose, prediction, result and conclusion.",
             "The purpose of our experiment was to ～.",
             "We can't be sure yet. We need to try again."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's check your lab report! How many parts does it have?",
+                "ja": "きみの じっけん レポートを みよう！ いくつの ぶぶんが ある？"
+              },
+              "answers": [
+                {
+                  "en": "Our report has four parts: purpose, prediction, result and conclusion.",
+                  "ja": "レポートは 4つの ぶぶん：もくてき、よそう、けっか、けつろん。",
+                  "reply": {
+                    "en": "Four parts! Very clear.",
+                    "ja": "4つ！ とても わかりやすい。"
+                  }
+                },
+                {
+                  "en": "It has four parts.",
+                  "ja": "4つの ぶぶんが あるよ。",
+                  "reply": {
+                    "en": "Four parts! Let's read them.",
+                    "ja": "4つ！ よんで みよう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What was the purpose of your experiment?",
+                "ja": "じっけんの もくてきは なに だった？"
+              },
+              "answers": [
+                {
+                  "en": "The purpose of our experiment was to find out if plants like music.",
+                  "ja": "じっけんの もくてきは、しょくぶつが おんがくを すきか しらべる こと だったよ。",
+                  "reply": {
+                    "en": "A great purpose!",
+                    "ja": "すてきな もくてき！"
+                  }
+                },
+                {
+                  "en": "The purpose of our experiment was to test music and plants.",
+                  "ja": "じっけんの もくてきは、おんがくと しょくぶつを ためす こと だったよ。",
+                  "reply": {
+                    "en": "A great purpose!",
+                    "ja": "すてきな もくてき！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What did you predict?",
+                "ja": "どう よそうしたの？"
+              },
+              "answers": [
+                {
+                  "en": "We predicted the music plant would grow taller.",
+                  "ja": "おんがくの しょくぶつの ほうが たかく なると よそうしたよ。",
+                  "reply": {
+                    "en": "I predicted that, too!",
+                    "ja": "ぼくも おなじ よそう だった！"
+                  }
+                },
+                {
+                  "en": "We predicted plants like music.",
+                  "ja": "しょくぶつは おんがくが すきだと よそうしたよ。",
+                  "reply": {
+                    "en": "I predicted that, too!",
+                    "ja": "ぼくも おなじ よそう だった！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And the result?",
+                "ja": "それで、けっかは？"
+              },
+              "answers": [
+                {
+                  "en": "The music plant was one centimeter taller.",
+                  "ja": "おんがくの しょくぶつが 1センチメートル たかかったよ。",
+                  "reply": {
+                    "en": "One centimeter taller!",
+                    "ja": "1センチ たかい！"
+                  }
+                },
+                {
+                  "en": "The result was a small difference. Only one centimeter.",
+                  "ja": "けっかは ちいさな ちがい。たった 1センチメートル。",
+                  "reply": {
+                    "en": "Only one centimeter!",
+                    "ja": "たった 1センチ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So plants like music, right?",
+                "ja": "じゃあ、しょくぶつは おんがくが すき なんだよね？"
+              },
+              "answers": [
+                {
+                  "en": "We can't be sure yet. We need to try again.",
+                  "ja": "まだ たしかとは いえない。もう いちど ためさないと。",
+                  "reply": {
+                    "en": "You're right. Let's use more plants next time.",
+                    "ja": "そうだね。つぎは もっと たくさんの しょくぶつで やろう。"
+                  }
+                },
+                {
+                  "en": "Maybe. But we only used two plants.",
+                  "ja": "かもね。でも しょくぶつは 2つ だけ だったよ。",
+                  "reply": {
+                    "en": "Good point. Let's use more plants next time.",
+                    "ja": "いい ところに きづいたね。つぎは もっと たくさんの しょくぶつで やろう。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Honest scientists always try again!",
+            "ja": "しょうじきな かがくしゃは いつも もう いちど ためすんだ！"
+          }
         }
       },
       "recap": {
@@ -14465,12 +18213,165 @@
         ],
         "aiTask": {
           "goalJa": "ハルと ワールド23 の ふりかえりを しよう。I predict ～. / It's made of ～. / If ～, ～. / Plants need ～. の なかから 3つ えらんで、ハルに じっけんの おもいでを はなそう",
-          "starterEn": "You did so many experiments in the Green Laboratory! Which experiment was your favorite? Why?",
+          "starterEn": "This is our last tour! Here's the water room. Remember the egg? What happened?",
           "targetExpressions": [
             "We learned a lot in the Green Laboratory.",
             "If you heat ice, it melts.",
             "I predict the Sleeping Seed will wake up."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "This is our last tour! Here's the water room. Remember the egg? What happened?",
+                "ja": "これが さいごの けんがくだよ！ ここは みずの へや。たまごを おぼえてる？ どう なった？"
+              },
+              "answers": [
+                {
+                  "en": "At first, it sank. Then it floated!",
+                  "ja": "さいしょは しずんだ。それから ういたよ！",
+                  "reply": {
+                    "en": "Yes! The result was surprising!",
+                    "ja": "そう！ けっかに びっくり したね！"
+                  }
+                },
+                {
+                  "en": "The egg floated in salt water!",
+                  "ja": "たまごが しおみずで ういたよ！",
+                  "reply": {
+                    "en": "Yes! What a surprise!",
+                    "ja": "そう！ びっくり したね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And here's the kitchen corner. We heated ice in a pan. Do you remember?",
+                "ja": "そして ここは キッチンコーナー。なべで こおりを あたためたね。おぼえてる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! If you heat ice, it melts.",
+                  "ja": "うん！ こおりを あたためると、とける。",
+                  "reply": {
+                    "en": "Right! Then it turned into steam.",
+                    "ja": "そう！ それから ゆげに なったね。"
+                  }
+                },
+                {
+                  "en": "Yes! It melted into water.",
+                  "ja": "うん！ とけて みずに なったよ。",
+                  "reply": {
+                    "en": "Right! Then it turned into steam.",
+                    "ja": "そう！ それから ゆげに なったね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Next is the storeroom. Look at this dusty box! What's the box made of?",
+                "ja": "つぎは ざいりょうこ。この ほこりだらけの はこを みて！ はこは なにで できてる？"
+              },
+              "answers": [
+                {
+                  "en": "It's made of wood!",
+                  "ja": "きで できてる！",
+                  "reply": {
+                    "en": "Yes! There's something inside.",
+                    "ja": "そう！ なかに なにか あるよ。"
+                  }
+                },
+                {
+                  "en": "Wood, I think! It's so dusty.",
+                  "ja": "き だと おもう！ すごく ほこりっぽい。",
+                  "reply": {
+                    "en": "Yes! There's something inside.",
+                    "ja": "そう！ なかに なにか あるよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! An old notebook! It says the seed needs a cold winter. What should we do?",
+                "ja": "みて！ ふるい ノート！ たねには さむい ふゆが ひつようって かいて ある。どう しよう？"
+              },
+              "answers": [
+                {
+                  "en": "Let's put the seed in the fridge!",
+                  "ja": "たねを れいぞうこに いれよう！",
+                  "reply": {
+                    "en": "Good idea! Seeds need cold, not ice!",
+                    "ja": "いい かんがえ！ たねに いるのは さむさ。こおりじゃ ないよ！"
+                  }
+                },
+                {
+                  "en": "Let's keep it somewhere cold.",
+                  "ja": "どこか さむい ところに おこう。",
+                  "reply": {
+                    "en": "Good idea! The fridge is perfect.",
+                    "ja": "いい かんがえ！ れいぞうこが ぴったり。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What do you predict?",
+                "ja": "どう よそうする？"
+              },
+              "answers": [
+                {
+                  "en": "I predict the Sleeping Seed will wake up.",
+                  "ja": "ねむる たねは めを さますと よそうするよ。",
+                  "reply": {
+                    "en": "I hope so!",
+                    "ja": "そう だと いいな！"
+                  }
+                },
+                {
+                  "en": "I think it will wake up in spring!",
+                  "ja": "はるに めを さますと おもう！",
+                  "reply": {
+                    "en": "Spring! I hope so!",
+                    "ja": "はる！ そう だと いいな！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "It's our last day here. How do you feel?",
+                "ja": "ここに いるのも きょうで さいご。どんな きもち？"
+              },
+              "answers": [
+                {
+                  "en": "I'm a little sad. We learned a lot in the Green Laboratory.",
+                  "ja": "ちょっと さびしい。みどりの けんきゅうじょで たくさん まなんだね。",
+                  "reply": {
+                    "en": "Me too. It was a great place.",
+                    "ja": "ぼくも。すてきな ところ だったね。"
+                  }
+                },
+                {
+                  "en": "I'm happy! We learned a lot in the Green Laboratory.",
+                  "ja": "うれしい！ みどりの けんきゅうじょで たくさん まなんだね。",
+                  "reply": {
+                    "en": "Me too! So many experiments!",
+                    "ja": "ぼくも！ じっけんが いっぱい だったね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thank you, Dr. Moss! We'll miss this place!",
+            "ja": "モスはかせ、ありがとう！ ここが なつかしく なるよ！"
+          }
         }
       },
       "recap": {
@@ -14988,12 +18889,165 @@
         ],
         "aiTask": {
           "goalJa": "リコに かがくフェアの はっぴょうを しよう。Our question was \"～?\" / We predicted ～. / The result was ～. / We found out ～. の じゅんで はなして、リコの しつもんにも こたえよう",
-          "starterEn": "Welcome to the science fair! I'm a visitor. Your poster looks great. What did you find out?",
+          "starterEn": "The science fair is starting! You're the host. Please start the show!",
           "targetExpressions": [
             "We found out something amazing!",
             "Welcome to the Green Laboratory Science Fair!",
             "The seed needed a cold winter, water and warm air."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "The science fair is starting! You're the host. Please start the show!",
+                "ja": "かがくフェアが はじまるよ！ きみが しかいしゃ。はじめて！"
+              },
+              "answers": [
+                {
+                  "en": "Welcome to the Green Laboratory Science Fair!",
+                  "ja": "みどりの けんきゅうじょ かがくフェアへ ようこそ！",
+                  "reply": {
+                    "en": "Wow, everyone is clapping!",
+                    "ja": "わあ、みんな はくしゅ してる！"
+                  }
+                },
+                {
+                  "en": "Hello, everyone! Welcome to the Green Laboratory Science Fair!",
+                  "ja": "みなさん、こんにちは！ みどりの けんきゅうじょ かがくフェアへ ようこそ！",
+                  "reply": {
+                    "en": "Everyone is smiling!",
+                    "ja": "みんな にこにこ してる！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now tell us about your team. What was your question?",
+                "ja": "じゃあ、きみの チームの ことを おしえて。しつもんは なに だった？"
+              },
+              "answers": [
+                {
+                  "en": "Our question was \"Why is the Sleeping Seed still sleeping?\"",
+                  "ja": "わたしたちの しつもんは「どうして ねむる たねは まだ ねむってるの？」でした。",
+                  "reply": {
+                    "en": "Everyone wants to know that!",
+                    "ja": "みんな それを しりたいよね！"
+                  }
+                },
+                {
+                  "en": "We wanted to know why the seed didn't wake up.",
+                  "ja": "たねが どうして めを さまさないのか しりたかったんです。",
+                  "reply": {
+                    "en": "A big mystery!",
+                    "ja": "おおきな なぞ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What did you predict?",
+                "ja": "どう よそうしたの？"
+              },
+              "answers": [
+                {
+                  "en": "We predicted it needed a cold winter.",
+                  "ja": "さむい ふゆが ひつようだと よそうしました。",
+                  "reply": {
+                    "en": "Because of the old notebook!",
+                    "ja": "ふるい ノートの おかげ だね！"
+                  }
+                },
+                {
+                  "en": "We predicted it would wake up after two weeks in the fridge.",
+                  "ja": "れいぞうこに 2しゅうかん いれたら めを さますと よそうしました。",
+                  "reply": {
+                    "en": "The fridge! What a fun idea!",
+                    "ja": "れいぞうこ！ おもしろい アイデア！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So what did the seed need?",
+                "ja": "それで、たねには なにが ひつよう だったの？"
+              },
+              "answers": [
+                {
+                  "en": "The seed needed a cold winter, water and warm air.",
+                  "ja": "たねには さむい ふゆと、みずと、あたたかい くうきが ひつよう でした。",
+                  "reply": {
+                    "en": "So that's the secret!",
+                    "ja": "それが ひみつ だったんだね！"
+                  }
+                },
+                {
+                  "en": "It needed a cold winter. And water and warm air!",
+                  "ja": "さむい ふゆが ひつよう でした。それから みずと あたたかい くうきも！",
+                  "reply": {
+                    "en": "Three things! So that's the secret!",
+                    "ja": "3つ！ それが ひみつ だったんだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! The seed is opening! What can you see?",
+                "ja": "みて！ たねが ひらいてる！ なにが みえる？"
+              },
+              "answers": [
+                {
+                  "en": "There's a tiny green sprout! We found out something amazing!",
+                  "ja": "ちいさな みどりの めが でてる！ すごい ことが わかったね！",
+                  "reply": {
+                    "en": "Yes! It's awake at last!",
+                    "ja": "うん！ やっと めを さましたね！"
+                  }
+                },
+                {
+                  "en": "We found out something amazing! It's waking up!",
+                  "ja": "すごい ことが わかったね！ めを さましてる！",
+                  "reply": {
+                    "en": "Yes! It's awake at last!",
+                    "ja": "うん！ やっと めを さましたね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Wait, there's something on the first leaf. What is it?",
+                "ja": "まって、さいしょの はっぱに なにか ついてる。なにかな？"
+              },
+              "answers": [
+                {
+                  "en": "It's a silver ticket!",
+                  "ja": "ぎんいろの きっぷだ！",
+                  "reply": {
+                    "en": "A silver ticket! It says Cloudtop Railway!",
+                    "ja": "ぎんいろの きっぷ！「くもの うえの てつどう」って かいて ある！"
+                  }
+                },
+                {
+                  "en": "It's a ticket! It says Cloudtop Railway.",
+                  "ja": "きっぷだ！「くもの うえの てつどう」って かいて ある。",
+                  "reply": {
+                    "en": "Cloudtop Railway! The station is on the roof!",
+                    "ja": "くもの うえの てつどう！ えきは やねの うえ だって！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "This was the best science fair ever!",
+            "ja": "さいこうの かがくフェア だったね！"
+          }
         }
       },
       "recap": {
