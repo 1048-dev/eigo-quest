@@ -45,12 +45,12 @@ export const WORLD_35: LessonRolePlay[] = [
       ["Sure. I don't have to choose my clothes every morning.", "うん。まいあさ ふくを えらばなくて いいの。", "I see. That saves a lot of time!", "なるほど。じかんが すごく せつやく できるね！"],
     ]),
     T("Well, at my school, I wear my favorite T-shirt every day. I think choosing clothes is more fun!", "でも、わたしの がっこうでは まいにち おきにいりの Tシャツを きて いるの。ふくを えらぶ ほうが たのしいと おもう！", [
-      ["I see your point, but uniforms can be comfortable, too.", "いいたい ことは わかるよ。でも、せいふくも きごこちが いい ことが あるよ。", "Comfortable? Even on hot days?", "きごこちが いい？ あつい ひでも？"],
+      ["I see your point, but uniforms can be comfortable, too.", "いいたい ことは わかるよ。でも、せいふくも きごこちが いい ことが あるよ。", "Comfortable? Maybe with summer uniforms!", "きごこちが いい？ なつの せいふくなら そうかもね！"],
       ["I see your point, but I still think uniforms are good.", "いいたい ことは わかるよ。でも、やっぱり せいふくは いいと おもう。", "That's OK. We can have different opinions.", "だいじょうぶ。ちがう いけんが あって いいのよ。"],
     ]),
     T("Now let's switch! You're Priya, and I'm a student with a uniform. I think uniforms are good because we feel like one team!", "こんどは こうたい！ きみが プリヤで、わたしが せいふくの ある がっこうの こ。みんなが 1つの チームみたいに かんじるから、せいふくは いいと おもう！", [
       ["I see your point, but I like choosing my own clothes.", "いいたい ことは わかるよ。でも、わたしは じぶんで ふくを えらぶのが すき。", "That's fair. Choosing clothes can be fun!", "それも そうね。ふくを えらぶのも たのしいよね！"],
-      ["I see your point, but I like choosing my own clothes. It shows my personality.", "いいたい ことは わかるよ。でも、わたしは じぶんで ふくを えらぶのが すき。わたしらしさが でるから。", "Your personality! What a good reason.", "その ひとらしさ！ いい りゆうね。"],
+      ["I see your point, but I like choosing my own clothes. It shows my personality.", "いいたい ことは わかるよ。でも、わたしは じぶんで ふくを えらぶのが すき。わたしらしさが でるから。", "Your personality! What a good reason.", "きみらしさ！ いい りゆうね。"],
     ]),
   ], ["Both sides have good reasons! You listened so well.", "どちらの がわにも いい りゆうが あるね！ とても よく きいて いたよ。"]),
 
@@ -83,7 +83,7 @@ export const WORLD_35: LessonRolePlay[] = [
       ["Let me see. Most students want to choose their own seats.", "どれどれ。ほとんどの せいとは じぶんで せきを えらびたいんだね。", "That's right! You read it well.", "そのとおり！ よく よめたね。"],
     ]),
     T("Do you have a question about the results?", "けっかに ついて しつもんは ある？", [
-      ["Yes. How many students want longer breaks?", "うん。やすみじかんを ながく したい せいとは なんにん？", "Let me check. Twelve students do. That's more than half!", "しらべて みるね。12にん だよ。はんぶんより おおいね！"],
+      ["Yes. How many students want longer breaks?", "うん。やすみじかんを ながく したい せいとは なんにん？", "Let me check. Twelve out of twenty students do. That's more than half!", "しらべて みるね。20にん ちゅう 12にん だよ。はんぶんより おおいね！"],
       ["Yes! How many students want more homework?", "うん！ しゅくだいを ふやしたい せいとは なんにん？", "Only three! Most kids don't want more homework.", "たった 3にん！ ほとんどの こは しゅくだいを ふやしたく ないんだ。"],
     ]),
     T("Look at the homework bar. What does it show?", "しゅくだいの ぼうを みて。なにが わかる？", [
@@ -113,9 +113,9 @@ export const WORLD_35: LessonRolePlay[] = [
       ["Sure. On the one hand, longer breaks help us relax. On the other hand, school will finish later.", "うん。いっぽうでは、ながい やすみじかんで のんびり できる。もういっぽうでは、がっこうが おわるのが おそく なる。", "Very fair! You thought about both.", "とても こうへい！ りょうほうを かんがえたね。"],
       ["Sure. On the one hand, longer breaks are fun. On the other hand, we'll have less class time.", "うん。いっぽうでは、ながい やすみじかんは たのしい。もういっぽうでは、じゅぎょうの じかんが へる。", "Good thinking! Both sides are important.", "よく かんがえたね！ どちらの がわも たいせつだね。"],
     ]),
-    T("Which do you think is more important? Why?", "きみは どちらが たいせつだと おもう？ どうして？", [
+    T("Let's go back to uniforms. Which side do you think is more important? Why?", "せいふくの はなしに もどろう。きみは どちらの がわが たいせつだと おもう？ どうして？", [
       ["I think saving time is more important because my mornings are always busy.", "わたしは あさが いつも いそがしいから、じかんの せつやくの ほうが たいせつだと おもう。", "Busy mornings! I understand.", "いそがしい あさ！ わかるよ。"],
-      ["I think relaxing is more important because we can concentrate better.", "しゅうちゅう しやすく なるから、のんびり する ほうが たいせつだと おもう。", "That's a strong reason!", "しっかりした りゆう だね！"],
+      ["I think choosing clothes is more important because it makes me happy.", "ふくを えらぶと うれしいから、ふくを えらぶ ほうが たいせつだと おもう。", "That's a strong reason!", "しっかりした りゆう だね！"],
       ["I think 〇〇 is more important.", "〇〇 の ほうが たいせつだと おもう。", "Thank you for sharing your opinion!", "いけんを おしえて くれて ありがとう！"],
     ]),
     T("Now let's switch! You're Olive, and I'm a council member. Uniforms save time!", "こんどは こうたい！ きみが オリーブで、ぼくが ぎかいの メンバー。せいふくは じかんの せつやくに なるよ！", [
@@ -156,7 +156,7 @@ export const WORLD_35: LessonRolePlay[] = [
       ["How about taking turns?", "じゅんばんこに するのは どう？", "Taking turns? Tell me more!", "じゅんばんこ？ もっと おしえて！"],
       ["How about taking turns? Younger kids on Monday, older kids on Tuesday.", "じゅんばんこに するのは どう？ げつようびは したの こ、かようびは うえの こ。", "Monday and Tuesday! That's easy to follow.", "げつようびと かようび！ わかりやすいね。"],
     ]),
-    T("Taking turns? Why is that a good idea?", "じゅんばんこ？ どうして じゅんばんこが いい かんがえ なの？", [
+    T("Why is taking turns a good idea?", "どうして じゅんばんこが いい かんがえ なの？", [
       ["Because everyone should have a chance to try.", "みんなに やって みる チャンスが あるべき だから。", "A chance to try! I like that.", "やって みる チャンス！ いいね。"],
       ["I think everyone should have a chance to try.", "みんなに やって みる チャンスが あるべきだと おもう。", "You're right. Soccer is more fun with everyone.", "そうだね。サッカーは みんなで やる ほうが たのしい。"],
     ]),
@@ -172,7 +172,7 @@ export const WORLD_35: LessonRolePlay[] = [
       ["That's a good idea.", "それは いい かんがえ だね。", "Thanks! Let's make a sign-up sheet.", "ありがとう！ もうしこみひょうを つくろう。"],
       ["That's a good idea. Everyone should have a chance to try.", "それは いい かんがえ だね。みんなに やって みる チャンスが あるべき だもの。", "Exactly! Nobody will feel left out.", "そのとおり！ だれも なかまはずれに ならないね。"],
     ]),
-  ], ["Now break time is fair for everyone! Nice try, everyone!", "これで やすみじかんは みんなに こうへい！ みんな、よく がんばったね！"]),
+  ], ["Now break time is fair for everyone! Great job, everyone!", "これで やすみじかんは みんなに こうへい！ みんな、よく がんばったね！"]),
 
   L(1028, "birimo", [
     T("Let's pretend I'm Olive. Ding! In this picture book, some kids are teasing a boy. What can you say to them?", "ぼくは オリーブって ことに しよう。チーン！ この えほんでは、なんにんかの こが おとこの こを からかって いるんだ。その こたちに なんて いえる？", [
@@ -282,22 +282,22 @@ export const WORLD_35: LessonRolePlay[] = [
     ]),
     T("Now here's a council question. Should children walk the dog every day?", "こんどは ぎかいの しつもん。こどもは まいにち いぬの さんぽを するべき？", [
       ["I think so, but an adult should come, too.", "そう おもう。でも、おとなも いっしょに くるべき だよ。", "An adult, too? Good idea. The roads can be busy.", "おとなも？ いい かんがえ。どうろは くるまが おおい ことが あるもんね。"],
-      ["I think so, because dogs need exercise.", "そう おもう。いぬには うんどうが ひつよう だから。", "Exercise is important for dogs. Biscuit loves his walks!", "いぬに うんどうは たいせつ だね。ビスケットは さんぽが だいすき！"],
+      ["Yes, I think so, because dogs need exercise.", "うん、そう おもう。いぬには うんどうが ひつよう だから。", "Exercise is important for dogs. Biscuit loves his walks!", "いぬに うんどうは たいせつ だね。ビスケットは さんぽが だいすき！"],
     ]),
     T("Now let's switch! You're Amara, and I'm a council member. Ask me the council question!", "こんどは こうたい！ きみが アマラで、ぼくが ぎかいの メンバー。ぎかいの しつもんを ぼくに して！", [
       ["Should children walk the dog every day?", "こどもは まいにち いぬの さんぽを するべき？", "Yes, I think so, because dogs need exercise!", "うん、そう おもう。いぬには うんどうが ひつよう だから！"],
       ["Here's the question. Should children walk the dog every day?", "しつもんは これ。こどもは まいにち いぬの さんぽを するべき？", "I think so. But I'll go with my mom. It's safer!", "そう おもう。でも おかあさんと いっしょに いくよ。その ほうが あんぜん！"],
     ]),
-    T("Now let's switch again! You tell a new member about my chart, and I'm the new member. Who is responsible for feeding the cat?", "また こうたい！ きみが あたらしい メンバーに おせわひょうを せつめい して、ぼくが その メンバー。ねこに ごはんを あげる かかりは だれ？", [
+    T("Now let's switch again! You're a council member, and I'm a new member. Look at Amara's chart. Who is responsible for feeding the cat?", "また こうたい！ きみが ぎかいの メンバーで、ぼくが あたらしい メンバー。アマラの おせわひょうを みて。ねこに ごはんを あげる かかりは だれ？", [
       ["Amara is. She feeds her every evening.", "アマラ だよ。まいばん ペッパーに ごはんを あげて いるの。", "Every evening! Amara is very responsible.", "まいばん！ アマラは とても せきにんかんが あるね。"],
-      ["Amara is. She feeds her every evening, and the water bowl is always full.", "アマラ だよ。まいばん ペッパーに ごはんを あげて いて、みずの おさらも いつも いっぱい なの。", "Wow! Pepper is a lucky cat.", "わあ！ ペッパーは しあわせな ねこ だね。"],
+      ["Amara is. She feeds Pepper every evening, and the water bowl is always full.", "アマラ だよ。まいばん ペッパーに ごはんを あげて いて、みずの おさらも いつも いっぱい なの。", "Wow! Pepper is a lucky cat.", "わあ！ ペッパーは しあわせな ねこ だね。"],
     ]),
   ], ["What a responsible council! Biscuit and Pepper say thank you!", "せきにんかんの ある ぎかい だね！ ビスケットと ペッパーも ありがとうって いってるよ！"]),
 
   L(1033, "haru", [
     T("Let's pretend I'm Priya. Let's talk about chores! What are you responsible for at home?", "ぼくは プリヤって ことに しよう。おてつだいの はなしを しよう！ きみは いえで なんの かかり？", [
       ["I'm responsible for washing the dishes.", "わたしは おさらあらいの かかり。", "Washing the dishes! That's a big help.", "おさらあらい！ すごく たすかるね。"],
-      ["I'm responsible for folding the laundry.", "わたしは せんたくものを たたむ かかり。", "Folding the laundry! You must be careful.", "せんたくものを たたむ！ ていねいに やるんだね。"],
+      ["I'm responsible for folding the laundry.", "わたしは せんたくものを たたむ かかり。", "Folding the laundry! You must be good at it.", "せんたくものを たたむ！ きっと じょうず なんだね。"],
       ["I'm responsible for 〇〇.", "わたしは 〇〇 の かかり。", "That's an important job!", "たいせつな しごと だね！"],
     ]),
     T("Why is that job important?", "どうして その しごとが たいせつ なの？", [
@@ -331,11 +331,11 @@ export const WORLD_35: LessonRolePlay[] = [
       ["That's easy, and it makes people smile.", "それは かんたんで、みんなを えがおに するね。", "Yes! A smile is the best gift.", "そう！ えがおは さいこうの プレゼント！"],
       ["Good idea! That's easy, and it makes people smile.", "いい かんがえ！ それは かんたんで、みんなを えがおに するね。", "Thanks! I'll say hello every morning.", "ありがとう！ まいあさ あいさつ するね。"],
     ]),
-    T("Look at this notice. There's a park clean-up on Saturday. How about joining it?", "この おしらせを みて。どようびに こうえんの そうじが あるの。さんか するのは どう？", [
+    T("Let's switch back! I'm the librarian again. Look at this notice. There's a park clean-up on Saturday. How about joining it?", "また こうたい！ わたしが ししょに もどるね。この おしらせを みて。どようびに こうえんの そうじが あるの。さんか するのは どう？", [
       ["Good idea, but let's go with the adults.", "いい かんがえ。でも、おとなと いっしょに いこう。", "You're right. The notice says children must come with an adult.", "そうね。おしらせにも こどもは おとなと くるように って かいて あるわ。"],
-      ["Good idea, but let's go with the adults. It's safer.", "いい かんがえ。でも、おとなと いっしょに いこう。その ほうが あんぜん。", "Safety first! I'll ask my mom.", "あんぜんが いちばん！ おかあさんに きいて みるね。"],
+      ["Good idea, but let's go with the adults. It's safer.", "いい かんがえ。でも、おとなと いっしょに いこう。その ほうが あんぜん。", "Safety first! Ask your family to come.", "あんぜんが いちばん！ おうちの ひとと きてね。"],
     ]),
-    T("Let's switch back! I'm the librarian again. What will you say to your friends at school?", "また こうたい！ わたしが ししょに もどるね。がっこうの ともだちに なんて いう？", [
+    T("So, what will you say to your friends at school?", "それで、がっこうの ともだちに なんて いう？", [
       ["Why don't we join the park clean-up?", "こうえんの そうじに さんか しない？", "Great idea! Bring an adult with you.", "いい かんがえ！ おとなと いっしょに きてね。"],
       ["Why don't we join the park clean-up with our families?", "かぞくと いっしょに こうえんの そうじに さんか しない？", "With your families! That's perfect.", "かぞくと いっしょ！ ぴったりね。"],
     ]),
@@ -355,7 +355,7 @@ export const WORLD_35: LessonRolePlay[] = [
       ["Sure. For example, we don't talk when someone is speaking.", "はい。たとえば、だれかが はなして いる ときは しゃべりません。", "That's a kind way to listen.", "それは やさしい ききかた ね。"],
     ]),
     T("Great! Do you have a second point?", "いいね！ 2つめの ポイントは ある？", [
-      ["Yes. We have the right to play, so we should share the ball.", "はい。わたしたちには あそぶ けんりが ある から、ボールを わけあうべき です。", "Sharing the ball! Remember break time?", "ボールを わけあう！ やすみじかんの こと、おぼえてる？"],
+      ["Yes. We have the right to play, so we should share the ball.", "はい。わたしたちには あそぶ けんりが ある から、ボールを わけあうべき です。", "Sharing the ball! Just like at break time!", "ボールを わけあう！ やすみじかんの ときと おなじね！"],
       ["Yes! We have the right to learn, so we should help each other.", "はい！ わたしたちには まなぶ けんりが ある から、たすけあうべき です。", "Helping each other! What a nice point.", "たすけあう こと！ すてきな ポイント ね。"],
     ]),
     T("Now let's switch! You're Olive, and I'm a speaker. I'd like to talk about rights and responsibilities!", "こんどは こうたい！ きみが オリーブで、わたしが はっぴょうする ひと。けんりと せきにんに ついて はなしたいです！", [
@@ -370,20 +370,20 @@ export const WORLD_35: LessonRolePlay[] = [
 
   L(1036, "birimo", [
     T("Let's pretend I'm Mayor Hart. Hello, Children's Council! How can we make Willowford better?", "ぼくは ハート しちょうって ことに しよう。こんにちは、こども ぎかいの みなさん！ どう すれば ウィローフォードを もっと よく できますか？", [
-      ["I suggest that we plant flowers at the station.", "えきに はなを うえる ことを ていあん します。", "Flowers at the station? Interesting!", "えきに はな？ おもしろい！"],
+      ["I suggest that we plant flowers at the station.", "えきに はなを うえる ことを ていあん します。", "Flowers at the station? Interesting!", "えきに はな？ おもしろいですね！"],
       ["I suggest that we plant flowers at the station. It looks a little gray.", "えきに はなを うえる ことを ていあん します。ちょっと はいいろっぽい ので。", "Gray? Yes, it does look a little gray.", "はいいろ？ たしかに ちょっと はいいろっぽいですね。"],
     ]),
-    T("Why the station? And where should we put the flowers?", "どうして えきなの？ それに、はなは どこに おけば いい？", [
-      ["Because many people see it every day. How about putting flower pots by the ticket gate?", "まいにち たくさんの ひとが みる から。かいさつの そばに うえきばちを おくのは どう？", "By the ticket gate! People will see them every day.", "かいさつの そば！ みんなが まいにち みられますね。"],
-      ["Because the station looks gray. How about putting flower pots by the ticket gate?", "えきが はいいろっぽい から。かいさつの そばに うえきばちを おくのは どう？", "Colorful pots by the gate! I like it.", "かいさつの そばに カラフルな はちうえ！ いいですね。"],
+    T("Why the station? And where should we put the flowers?", "どうして えき なのですか？ それに、はなは どこに おけば いいですか？", [
+      ["Because many people see it every day. How about putting flower pots by the ticket gate?", "まいにち たくさんの ひとが みる から です。かいさつの そばに うえきばちを おくのは どうですか？", "By the ticket gate! People will see them every day.", "かいさつの そば！ みんなが まいにち みられますね。"],
+      ["Because the station looks gray. How about putting flower pots by the ticket gate?", "えきが はいいろっぽい から です。かいさつの そばに うえきばちを おくのは どうですか？", "Colorful pots by the gate! I like it.", "かいさつの そばに カラフルな うえきばち！ いいですね。"],
     ]),
     T("Good thinking! But flowers need water every day. Any ideas?", "いい かんがえ！ でも、はなには まいにち みずが いります。なにか アイデアは？", [
-      ["Why don't we ask the station staff to help?", "えきの ひとに てつだって もらうのは どう？", "Great idea! The staff are there all day.", "いい アイデア！ えきの ひとは いちにちじゅう いますからね。"],
-      ["Why don't we ask the station staff to help? They're there every morning.", "えきの ひとに てつだって もらうのは どう？ まいあさ いる から。", "Every morning! That would work well.", "まいあさ！ それなら うまく いきそうですね。"],
+      ["Why don't we ask the station staff to help?", "えきの ひとに てつだって もらうのは どうですか？", "Great idea! The staff are there all day.", "いい アイデア！ えきの ひとは いちにちじゅう いますからね。"],
+      ["Why don't we ask the station staff to help? They're there every morning.", "えきの ひとに てつだって もらうのは どうですか？ まいあさ いる から です。", "Every morning! That would work well.", "まいあさ！ それなら うまく いきそうですね。"],
     ]),
     T("Now let's switch! You're Mayor Hart, and I'm on the council. How about putting flower pots by the ticket gate?", "こんどは こうたい！ きみが ハート しちょうで、ぼくが ぎかいの メンバー。かいさつの そばに うえきばちを おくのは どう？", [
-      ["That's a good idea, but who will water them?", "それは いい かんがえ ですね。でも、だれが みずを あげるの？", "Oh, good question. Let me think.", "あっ、いい しつもん。かんがえて みるね。"],
-      ["That's a good idea, but who will water them? Flowers need care every day.", "それは いい かんがえ ですね。でも、だれが みずを あげるの？ はなは まいにち せわが いります。", "Every day? Oh, that's true.", "まいにち？ あっ、たしかに。"],
+      ["That's a good idea, but who will water them?", "それは いい かんがえ ですね。でも、だれが みずを あげるのですか？", "Oh, good question. Let me think.", "あっ、いい しつもん。かんがえて みるね。"],
+      ["That's a good idea, but who will water them? Flowers need care every day.", "それは いい かんがえ ですね。でも、だれが みずを あげるのですか？ はなは まいにち せわが いります。", "Every day? Oh, that's true.", "まいにち？ あっ、たしかに。"],
     ]),
     T("I know! How about asking the station staff to help?", "そうだ！ えきの ひとに てつだって もらうのは どう？", [
       ["Sure. They can water them every morning.", "いいですね。まいあさ みずを あげて もらえます。", "Hooray! The station will be so colorful.", "やったあ！ えきが とても カラフルに なるね。"],
@@ -492,7 +492,7 @@ export const WORLD_35: LessonRolePlay[] = [
       ["Should people keep wild animals as pets?", "やせいの どうぶつを ペットに するべき？", "Ooh, a big question!", "わあ、おおきな しつもん！"],
       ["Here's today's question. Should people keep wild animals as pets?", "きょうの しつもんは これ。やせいの どうぶつを ペットに するべき？", "Wild animals as pets? Let's talk!", "やせいの どうぶつを ペットに？ はなしあおう！"],
     ]),
-    T("I think they should, because baby foxes are so cute! What do you think?", "ぼくは したほうが いいと おもう。キツネの あかちゃんって すごく かわいいもん！ きみは どう おもう？", [
+    T("I think they should, because baby foxes are so cute! What do you think?", "ぼくは ペットに した ほうが いいと おもう。キツネの あかちゃんって すごく かわいいもん！ きみは どう おもう？", [
       ["I see your point, but wild animals need lots of space and special food.", "いいたい ことは わかるよ。でも、やせいの どうぶつには ひろい ばしょと とくべつな たべものが いるよ。", "Lots of space? Tell me more.", "ひろい ばしょ？ もっと おしえて。"],
       ["On the one hand, people love animals. On the other hand, wild animals need lots of space.", "いっぽうでは、ひとは どうぶつが だいすき。もういっぽうでは、やせいの どうぶつには ひろい ばしょが いる。", "You see both sides. That's fair.", "りょうほうの がわが みえてるね。こうへい だね。"],
     ]),
@@ -508,7 +508,7 @@ export const WORLD_35: LessonRolePlay[] = [
       ["Is that a fact or an opinion?", "それって じじつ？ それとも いけん？", "Ha ha! It's an opinion. You can't check it in a book!", "あはは！ いけん だね。ほんでは たしかめられないもん！"],
       ["Interesting! Is that a fact or an opinion?", "おもしろいね！ それって じじつ？ それとも いけん？", "Well, it's my opinion. But I really think so!", "えっと、ぼくの いけん だね。でも ほんとうに そう おもうんだ！"],
     ]),
-  ], ["I partly agree with you now! Maybe I can visit foxes at an animal sanctuary with an adult.", "いまは きみの いけんに ちょっと さんせい！ おとなと いっしょに どうぶつの ほごしせつで キツネに あえるかも。"]),
+  ], ["Let's switch back! I'm Amara again. I partly agree with you now! Maybe I can visit foxes at an animal sanctuary with an adult.", "また こうたい！ ぼくが アマラに もどるね。いまは きみの いけんに ちょっと さんせい！ おとなと いっしょに どうぶつの ほごしせつで キツネに あえるかも。"]),
 
   L(1042, "riko", [
     T("Let's pretend I'm Priya. I counted thirty-one plastic bottles in the recycling bin this week! What should we do?", "わたしは プリヤって ことに しよう。こんしゅう、リサイクルばこに ペットボトルが 31ぽんも あったの！ どう すれば いい？", [
@@ -536,11 +536,11 @@ export const WORLD_35: LessonRolePlay[] = [
   L(1043, "kiko", [
     T("Let's pretend I'm Leo. Let's play Opinion Ping-Pong! I want a pet monkey. I think a monkey can live in my room because it's big!", "わたしは レオって ことに しよう。オピニオン・ピンポンを しよう！ ぼく、ペットの サルが ほしいんだ。ぼくの へやは ひろいから サルも すめると おもう！", [
       ["I see your point, but I think wild animals should live in nature.", "いいたい ことは わかるよ。でも、やせいの どうぶつは しぜんの なかで くらすべきだと おもう。", "In nature? But my room is big!", "しぜんの なか？ でも ぼくの へやは ひろいよ！"],
-      ["I see your point, but I think a monkey needs more space.", "いいたい ことは わかるよ。でも、サルには もっと ひろい ばしょが いると おもう。", "More space? My room is pretty big!", "もっと ひろい ばしょ？ ぼくの へや、けっこう ひろいよ！"],
+      ["I see your point, but I think a monkey should live in nature, not in a room.", "いいたい ことは わかるよ。でも、サルは へやじゃ なくて しぜんの なかで くらすべきだと おもう。", "Not in a room? But my room is pretty big!", "へやじゃ なくて？ でも ぼくの へや、けっこう ひろいよ！"],
     ]),
     T("Wait, what do you mean by nature?", "まって、しぜんって どういう いみ？", [
       ["I mean forests, rivers and the sea.", "もりや かわや うみの こと。", "Forests, rivers and the sea. I see.", "もり、かわ、うみ。なるほど。"],
-      ["I mean forests, rivers and the sea. Monkeys live in forests.", "もりや かわや うみの こと。サルは もりに すんで いるよ。", "In forests? Not in rooms?", "もりに？ へやには すまないの？"],
+      ["I mean forests, rivers and the sea. Monkeys live in forests.", "もりや かわや うみの こと。サルは もりに すんで いるよ。", "In forests, not in rooms. I see.", "へやじゃ なくて、もり なんだ。なるほど。"],
     ]),
     T("Can you give me an example?", "れいを あげて くれる？", [
       ["Sure. Monkeys climb tall trees all day.", "うん。サルは いちにちじゅう たかい きに のぼるよ。", "My room doesn't have tall trees!", "ぼくの へやには たかい きが ない！"],
@@ -575,7 +575,7 @@ export const WORLD_35: LessonRolePlay[] = [
     ]),
     T("Let's switch back! I'm Olive again. Do you know where people can fill their bottles?", "また こうたい！ ぼくが オリーブに もどるね。ボトルに みずを いれられる ばしょ、どこか しってる？", [
       ["Yes! The water fountain is to the right of the stairs.", "うん！ みずのみばは かいだんの みぎがわ だよ。", "That's right! It's easy to find.", "そのとおり！ すぐ みつかるね。"],
-      ["Yes. The water fountain is to the right of the stairs. It's free!", "うん。みずのみばは かいだんの みぎがわ だよ。ただ だよ！", "Free water! Even better!", "ただの みず！ もっと いいね！"],
+      ["Yes. The water fountain is to the right of the stairs. It's free!", "うん。みずのみばは かいだんの みぎがわ だよ。おかねは いらないよ！", "Free water! Even better!", "むりょうの みず！ もっと いいね！"],
     ]),
   ], ["Great explaining! Graphs tell a great story!", "すばらしい せつめい！ グラフは すてきな おはなしを して くれるね！"]),
 
@@ -589,20 +589,20 @@ export const WORLD_35: LessonRolePlay[] = [
       ["I think a circle is better. In a circle, every voice matters.", "まるの ほうが いいと おもう。まるなら、みんなの こえが たいせつに される。", "Every voice matters! A circle it is.", "みんなの こえが たいせつ！ まるに しよう。"],
     ]),
     T("Good idea! Now what about the name cards?", "いい かんがえ！ じゃあ、なふだは どう する？", [
-      ["Could you put a name card on each chair?", "いすの 1つ 1つに なふだを おいて もらえる？", "Sure! I'll start right now.", "いいよ！ いますぐ はじめるね。"],
-      ["Olive, could you put a name card on each chair?", "オリーブ、いすの 1つ 1つに なふだを おいて もらえる？", "Of course! One card for each chair.", "もちろん！ いす 1つに なふだ 1まい だね。"],
+      ["Could you put a name card on each chair?", "いすの ひとつ ひとつに なふだを おいて もらえる？", "Sure! I'll start right now.", "いいよ！ いますぐ はじめるね。"],
+      ["Olive, could you put a name card on each chair?", "オリーブ、いすの ひとつ ひとつに なふだを おいて もらえる？", "Of course! One card for each chair.", "もちろん！ いす 1つに なふだ 1まい だね。"],
     ]),
     T("Oops! I can't reach the banner, so I'm standing on a chair. Is that OK?", "おっと！ たれまくに てが とどかないから、いすの うえに たって いるんだ。だいじょうぶ かな？", [
       ["No. Would you mind not standing on the chair?", "ううん。いすの うえに たたないで もらえる？", "You're right. I'm getting down now.", "そうだね。いま おりるよ。"],
-      ["Not really. Would you mind not standing on the chair? It's not safe.", "あんまり よく ないよ。いすの うえに たたないで もらえる？ あぶないよ。", "Oh, you're right! Thanks for telling me.", "あっ、そうだね！ おしえて くれて ありがとう。"],
+      ["No, not really. Would you mind not standing on the chair? It's not safe.", "ううん、あんまり よく ないよ。いすの うえに たたないで もらえる？ あぶないよ。", "Oh, you're right! Thanks for telling me.", "あっ、そうだね！ おしえて くれて ありがとう。"],
     ]),
-    T("Now let's switch! You're Olive, and I'm a helper. Could you put a name card on each chair?", "こんどは こうたい！ きみが オリーブで、ぼくが おてつだいの ひと。いすの 1つ 1つに なふだを おいて もらえる？", [
+    T("Now let's switch! You're Olive, and I'm a helper. Could you put a name card on each chair?", "こんどは こうたい！ きみが オリーブで、ぼくが おてつだいの ひと。いすの ひとつ ひとつに なふだを おいて もらえる？", [
       ["Sure, no problem.", "うん、いいよ。", "Thanks! You're so helpful.", "ありがとう！ すごく たすかるよ。"],
       ["Sure, no problem. I'll start with this row.", "うん、いいよ。この れつから はじめるね。", "Great! I'll do the other side.", "いいね！ ぼくは はんたいがわを やるよ。"],
     ]),
-    T("Hey, now you're standing on a chair! It's wobbly. How about using the ladder?", "ねえ、こんどは きみが いすの うえに たってる！ ぐらぐら してるよ。はしごを つかったら どう？", [
+    T("Hey, now you're standing on a chair! It's wobbly. How about asking Ms. Emma to help?", "ねえ、こんどは きみが いすの うえに たってる！ ぐらぐら してるよ。エマせんせいに てつだって もらったら どう？", [
       ["Oh, sorry! Good idea.", "あっ、ごめん！ いい かんがえ。", "No problem! Safety first.", "だいじょうぶ！ あんぜんが いちばん。"],
-      ["Oh, sorry! Good idea. The ladder is safer.", "あっ、ごめん！ いい かんがえ。はしごの ほうが あんぜん だね。", "Yes! I'll hold it for you.", "そう！ ぼくが ささえて おくね。"],
+      ["Oh, sorry! Good idea. That's safer.", "あっ、ごめん！ いい かんがえ。その ほうが あんぜん だね。", "Yes! I'll go and ask her.", "うん！ たのんで くるね。"],
     ]),
   ], ["Look at the Tree of Voices! A fifth golden leaf is growing!", "こえの きを みて！ 5まいめの きんの はっぱが はえて きたよ！"]),
 
@@ -613,13 +613,13 @@ export const WORLD_35: LessonRolePlay[] = [
     ]),
     T("I wrote that homework is important. Priya wrote that rest is important, too. Which do you agree with? Why?", "ぼくは しゅくだいが たいせつだって かいたんだ。プリヤは やすむ ことも たいせつだって かいたよ。きみは どちらに さんせい？ どうして？", [
       ["I agree with you because practice helps us remember.", "れんしゅうすると おぼえられるから、きみに さんせい。", "Yay! Practice really helps.", "やったあ！ れんしゅうって ほんとうに やくに たつよね。"],
-      ["I agree with Priya because rest is important, too.", "やすむ ことも たいせつだから、プリヤに さんせい。", "Rest is important? That's fair.", "やすむ ことも たいせつ。それも そうだね。"],
+      ["I agree with Priya because rest is important, too.", "やすむ ことも たいせつだから、プリヤに さんせい。", "Rest is important? That's fair.", "やすむ ことも たいせつ？ それも そうだね。"],
     ]),
     T("So, what do you think about the two pieces?", "それで、2つの いけんぶんを どう おもう？", [
-      ["Both writers give good reasons.", "どちらの かきても いい りゆうを あげて いるね。", "That's true. We both thought hard.", "そうだね。ふたりとも よく かんがえたんだ。"],
-      ["Both writers give good reasons. Maybe the best answer is somewhere in the middle.", "どちらの かきても いい りゆうを あげて いるね。いちばん いい こたえは、その あいだの どこかに あるのかも。", "In the middle? Interesting idea!", "あいだ？ おもしろい かんがえ！"],
+      ["Both writers give good reasons.", "どちらの かいた ひとも いい りゆうを あげて いるね。", "That's true. We both thought hard.", "そうだね。ふたりとも よく かんがえたんだ。"],
+      ["Both writers give good reasons. Maybe the best answer is somewhere in the middle.", "どちらの かいた ひとも いい りゆうを あげて いるね。いちばん いい こたえは、その あいだの どこかに あるのかも。", "In the middle? Interesting idea!", "あいだ？ おもしろい かんがえ！"],
     ]),
-    T("Now let's switch! You're a reader, and I'm Priya. Which writer do you agree with?", "こんどは こうたい！ きみが よむ ひとで、わたしが プリヤ。どちらの かきてに さんせい？", [
+    T("Now let's switch! You're a reader, and I'm Priya. Which writer do you agree with?", "こんどは こうたい！ きみが よむ ひとで、わたしが プリヤ。どちらの かいた ひとに さんせい？", [
       ["I agree with Leo because practice helps us remember.", "れんしゅうすると おぼえられるから、レオに さんせい。", "Practice? Well, that's a fair point.", "れんしゅう？ うん、それも もっともね。"],
       ["I agree with you because rest is important, too.", "やすむ ことも たいせつだから、きみに さんせい。", "Thank you! On free evenings, I read science books.", "ありがとう！ じゆうな よるは かがくの ほんを よむの。"],
     ]),
@@ -642,9 +642,9 @@ export const WORLD_35: LessonRolePlay[] = [
       ["I look forward to hearing from you.", "おへんじを たのしみに して います。", "What a polite ending!", "とても ていねいな おわりかた ですね！"],
       ["I look forward to hearing from you. From, The Children's Council.", "おへんじを たのしみに して います。こども ぎかい より。", "Very nice! I'll write back soon.", "とても すてき！ すぐに へんじを かきますね。"],
     ]),
-    T("Before you send it, do you have any questions?", "おくる まえに、なにか しつもんは ありますか？", [
-      ["Yes. Do I write my address?", "はい。じゅうしょは かきますか？", "Good question! Your address is private, so no.", "いい しつもん！ じゅうしょは ひみつ だから、かかなくて いいですよ。"],
-      ["Yes. Do I write my real name?", "はい。ほんとうの なまえは かきますか？", "Not in this letter. Sign it as the council.", "この てがみには かきません。ぎかいの なまえで サインしてね。"],
+    T("Now let's pretend I'm your teacher. Before you send the letter, do you have any questions?", "こんどは わたしが せんせいって ことに しよう。てがみを おくる まえに、なにか しつもんは ある？", [
+      ["Yes. Do I write my address?", "はい。じゅうしょは かきますか？", "Good question! Your address is private, so no.", "いい しつもん！ じゅうしょは ひみつ だから、かかなくて いいよ。"],
+      ["Yes. Do I write my real name?", "はい。ほんとうの なまえは かきますか？", "Not in this letter. Sign it as the council.", "この てがみには かかないよ。ぎかいの なまえで サインしてね。"],
     ]),
     T("Now let's switch! I'm writing a letter, too, and you're helping me. Do I write my address?", "こんどは こうたい！ わたしも てがみを かいて いて、きみが てつだう ひと。じゅうしょは かきますか？", [
       ["No, you don't need to. Just sign it, The Children's Council.", "ううん、かかなくて いいよ。「こども ぎかい」って サイン する だけで いいの。", "Got it! The Children's Council. Done!", "わかった！ こども ぎかい。できた！"],
@@ -658,7 +658,7 @@ export const WORLD_35: LessonRolePlay[] = [
       ["First, I'd like to say that school gardens teach us about nature. We can watch plants grow.", "まず、がっこうの はたけは しぜんに ついて おしえて くれる と いいたいです。しょくぶつが そだつのを みられます。", "Watching plants grow! Nice detail.", "しょくぶつが そだつのを みる！ いい ポイント。"],
     ]),
     T("Can you give me an example?", "れいを あげて くれる？", [
-      ["Sure. For example, we can watch bugs and seeds.", "はい。たとえば、むしや たねを かんさつ できます。", "Bugs and seeds! That's real science.", "むしと たね！ ほんものの かがく だね。"],
+      ["Sure. For example, we can watch bugs and seeds grow.", "はい。たとえば、むしや たねが そだつのを かんさつ できます。", "Bugs and seeds! That's real science.", "むしと たね！ ほんものの かがく だね。"],
       ["Sure. For example, we learn how tomatoes grow.", "はい。たとえば、トマトの そだちかたが まなべます。", "Tomatoes! And we can eat them, too.", "トマト！ しかも たべられるね。"],
     ]),
     T("OK. What's your second point?", "わかった。2つめの ポイントは？", [
@@ -666,10 +666,10 @@ export const WORLD_35: LessonRolePlay[] = [
       ["Second, the flowers in a school garden help bees. Bees need flowers!", "2つめに、がっこうの はたけの はなは ミツバチを たすけます。ミツバチには はなが ひつよう です！", "Helping bees helps everyone!", "ミツバチを たすけると みんなが たすかるね！"],
     ]),
     T("Now let's switch! You're on the No Team, and I'm on the Yes Team. Second, the flowers in a school garden help bees!", "こんどは こうたい！ きみが はんたい チームで、ぼくが さんせい チーム。2つめに、がっこうの はたけの はなは ミツバチを たすけます！", [
-      ["That's true, but who will water the plants during vacation?", "それは そう だけど、なつやすみ ちゅうは だれが みずを あげるの？", "Oh! That's a tough question.", "あっ！ むずかしい しつもん だね。"],
+      ["That's true, but who will water the plants during vacation?", "それは そう だけど、なつやすみ ちゅうは だれが みずを あげるの？", "Oh! Tough question. Maybe families can take turns during vacation.", "あっ！ むずかしい しつもん。やすみ ちゅうは かぞくで じゅんばんに できるかも。"],
       ["That's true, but some schools have no space for a garden.", "それは そう だけど、はたけの ばしょが ない がっこうも あるよ。", "No space? Then maybe a plant box in each classroom.", "ばしょが ない？ それなら、きょうしつごとに プランター かな。"],
     ]),
-    T("Let's switch back! I'm Priya again. Maybe families can take turns during vacation. Now, can you end the debate?", "また こうたい！ ぼくが プリヤに もどるね。やすみ ちゅうは かぞくで じゅんばんに できるかも。じゃあ、ディベートを しめくくって くれる？", [
+    T("Let's switch back! I'm Priya again. Good points! Now, can you end the debate?", "また こうたい！ ぼくが プリヤに もどるね。いい ポイント！ じゃあ、ディベートを しめくくって くれる？", [
       ["Sure. To sum up, both teams made good points.", "はい。まとめると、どちらの チームも いい ポイントを あげました。", "Well said! Let's shake hands!", "よく いえたね！ あくしゅ しよう！"],
       ["OK! To sum up, both teams made good points. Thank you, everyone!", "うん！ まとめると、どちらの チームも いい ポイントを あげました。みんな、ありがとう！", "Thank you! What a fair debate!", "ありがとう！ こうへいな ディベート だったね！"],
     ]),
@@ -691,7 +691,7 @@ export const WORLD_35: LessonRolePlay[] = [
     ]),
     T("Let's switch back! I'm Olive again. How do you feel about leaving the Hall of Wisdom?", "また こうたい！ ぼくが オリーブに もどるね。ちえの ぎじどうを はなれるのは どんな きもち？", [
       ["On the one hand, I'm sad to leave. On the other hand, I'm excited about our next adventure.", "いっぽうでは、はなれるのが さびしい。もういっぽうでは、つぎの ぼうけんに わくわく してる。", "Two feelings at once. I understand.", "2つの きもちが いっしょに あるんだね。わかるよ。"],
-      ["I'm a little sad, but I'm excited, too.", "ちょっと さびしい けど、わくわくも してる。", "Me too. I'll miss you all!", "ぼくも。みんなが いなく なると さびしいな！"],
+      ["I'm a little sad, but I'm excited, too.", "ちょっと さびしい けど、わくわくも してる。", "I understand. I'll miss you all!", "わかるよ。みんなが いなく なると さびしいな！"],
     ]),
     T("Why are you excited?", "どうして わくわく してるの？", [
       ["Because a new adventure is waiting for us!", "あたらしい ぼうけんが まって いる から！", "Yes! New places and new friends!", "そう！ あたらしい ばしょと あたらしい ともだち！"],
