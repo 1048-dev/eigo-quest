@@ -166,7 +166,8 @@ export function fillTemplate(template: string, sentence: string, names?: Readonl
   const parts = body.split("～");
   let re = subj ? "((?:Ms\\.\\s+|Mr\\.\\s+)?[A-Z][a-z]+|[Hh]e|[Ss]he|[Tt]hey|[Ww]e|I)" : "";
   parts.forEach((p, i) => {
-    if (i > 0) re += i === parts.length - 1 && !p.trim() ? "([A-Za-z0-9*'’][A-Za-z0-9*'’, -]*)" : "([A-Za-z0-9*'’][A-Za-z0-9*'’ -]*?)";
+    // run20: ～ の ところが "…" で はじまっても よい（～ said, "Well done!" の 目標）
+    if (i > 0) re += i === parts.length - 1 && !p.trim() ? "([\"“]?[A-Za-z0-9*'’][A-Za-z0-9*'’, -]*)" : "([\"“]?[A-Za-z0-9*'’][A-Za-z0-9*'’ -]*?)";
     const lead = /^\s/.test(p) ? "\\s+" : "";
     const trail = /\s$/.test(p) && i < parts.length - 1 ? "\\s+" : "";
     const words = p.trim() ? p.trim().split(/\s+/).map(tokenRe).join("\\s+") : "";

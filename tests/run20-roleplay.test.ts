@@ -7,7 +7,7 @@
 import { describe, expect, it } from "vitest";
 import { LESSONS, getLesson } from "@/lib/curriculum";
 import {
-  buildSuggestions, conversationMaxTurns, matchedOptionIndex, pickConversationPartner, scriptedReply, starterLine,
+  buildSuggestions, conversationMaxTurns, matchedOptionIndex, pickConversationPartner, scriptedReply, starterLine, usedTargets,
   type ConversationTurn,
 } from "@/lib/conversation/engine";
 import { implausibleAnswer, rolePlayDataIssues, simulateConversation } from "@/lib/conversation/simulate";
@@ -23,8 +23,11 @@ import { WORLD_07 } from "../scripts/roleplay/world-07";
 import { WORLD_08 } from "../scripts/roleplay/world-08";
 import { WORLD_09 } from "../scripts/roleplay/world-09";
 import { WORLD_10 } from "../scripts/roleplay/world-10";
+import { WORLD_11 } from "../scripts/roleplay/world-11";
+import { WORLD_12 } from "../scripts/roleplay/world-12";
+import { WORLD_13 } from "../scripts/roleplay/world-13";
 
-const SCRIPTED = [...WORLD_01, ...WORLD_02, ...WORLD_03, ...WORLD_04, ...WORLD_05, ...WORLD_06, ...WORLD_07, ...WORLD_08, ...WORLD_09, ...WORLD_10];
+const SCRIPTED = [...WORLD_01, ...WORLD_02, ...WORLD_03, ...WORLD_04, ...WORLD_05, ...WORLD_06, ...WORLD_07, ...WORLD_08, ...WORLD_09, ...WORLD_10, ...WORLD_11, ...WORLD_12, ...WORLD_13];
 
 const C7 = getLesson(7)!.conversation!;
 
@@ -134,13 +137,13 @@ describe("run20: ロールプレイ台本の データ チェック", () => {
 
   it("台本の ある レッスンは ぜんぶ 問題 0（データ・シミュレーション）", () => {
     const withRp = LESSONS.filter((l) => l.conversation?.rolePlay);
-    expect(withRp.length).toBeGreaterThanOrEqual(300);
+    expect(withRp.length).toBeGreaterThanOrEqual(390);
     const issues = withRp.flatMap((l) => simulateConversation(l.lessonNo, l.conversation!));
     expect(issues).toEqual([]);
   });
 
   it("world-NN.json の 台本は scripts/roleplay/world-NN.ts と おなじ（npm run roleplay:merge -- NN）", () => {
-    expect(SCRIPTED.length).toBe(300);
+    expect(SCRIPTED.length).toBe(390);
     for (const d of SCRIPTED) {
       const conv = getLesson(d.lessonNo)!.conversation!;
       expect(conv.rolePlay, `L${d.lessonNo}`).toEqual(d.rolePlay);
@@ -148,8 +151,13 @@ describe("run20: ロールプレイ台本の データ チェック", () => {
     }
   });
 
-  it("ワールド1〜10（L1〜300）は ぜんぶ 台本が あり、小1（〜L200）は 3〜4 ターン・小2 は 4〜6 ターン", () => {
-    for (let n = 1; n <= 300; n++) {
+  it("目標「～ said, ～.」は 引用の \"…\" が あっても つかった ことに なる（L308）", () => {
+    expect(usedTargets('Our teacher said, "Well done!"', ["～ said, ～."])).toEqual(["～ said, ～."]);
+    expect(usedTargets("Our teacher said, 'Well done!'", ["～ said, ～."])).toEqual(["～ said, ～."]);
+  });
+
+  it("ワールド1〜13（L1〜390）は ぜんぶ 台本が あり、小1（〜L200）は 3〜4 ターン・小2 は 4〜6 ターン", () => {
+    for (let n = 1; n <= 390; n++) {
       const rp = getLesson(n)!.conversation!.rolePlay;
       expect(rp, `L${n}`).toBeDefined();
       const [min, max] = n <= 200 ? [3, 4] : [4, 6];

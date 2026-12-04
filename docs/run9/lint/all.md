@@ -2,18 +2,18 @@
 
 - 日付: 2026-12-04
 - はんい: レッスン 1〜1200 ＋ としょかん ＋ 力だめし ＋ アプリの 文字（src・worksheets。フレーズブックだけ）（`npm run english:lint --`）
-- しらべた 文字列: 170356（1675 ユニット）
-- 結果: **error 0 / warn 468 / info 376**
+- しらべた 文字列: 173060（1675 ユニット）
+- 結果: **error 0 / warn 473 / info 408**
 
 ルールの いみは docs/english-style-guide.md §11。
 
 | rule | error | warn | info |
 |---|---:|---:|---:|
 | capitalization | 0 | 3 | 0 |
-| contraction | 0 | 0 | 86 |
+| contraction | 0 | 0 | 85 |
 | grammar-habit | 0 | 4 | 0 |
-| inconsistent-form | 0 | 22 | 0 |
-| lets-overuse | 0 | 0 | 109 |
+| inconsistent-form | 0 | 27 | 0 |
+| lets-overuse | 0 | 0 | 142 |
 | near-duplicate | 0 | 0 | 33 |
 | please-command | 0 | 0 | 17 |
 | punctuation | 0 | 325 | 0 |
@@ -137,32 +137,36 @@
   > When I'm older, I want to be a teacher.
 - **warn** sentence-length `conversation.lines[2].en` — 9 words > 8 (stage 1): "When I'm older, I want to be a teacher."  
   > When I'm older, I want to be a teacher.
-- **warn** sentence-length `conversation.aiTask.starterEn` — 9 words > 8 (stage 1): "When I'm older, I want to be a teacher."  
-  > When I'm older, I want to be a teacher. What do you want to be when you're older?
-- **warn** sentence-length `conversation.aiTask.starterEn` — 9 words > 8 (stage 1): "What do you want to be when you're older?"  
-  > When I'm older, I want to be a teacher. What do you want to be when you're older?
+- **warn** sentence-length `conversation.rolePlay.turns[1].partner.en` — 9 words > 8 (stage 1): "When you're older, what do you want to be?"  
+  > When you're older, what do you want to be?
+- **warn** sentence-length `conversation.rolePlay.turns[1].answers[0].en` — 9 words > 8 (stage 1): "When I'm older, I want to be a teacher."  
+  > When I'm older, I want to be a teacher.
+- **warn** sentence-length `conversation.rolePlay.turns[1].answers[1].en` — 9 words > 8 (stage 1): "When I'm older, I want to be a doctor."  
+  > When I'm older, I want to be a doctor.
+- **warn** sentence-length `conversation.rolePlay.turns[4].answers[0].en` — 9 words > 8 (stage 1): "When I'm older, I want to be a pilot."  
+  > When I'm older, I want to be a pilot.
+- **info** lets-overuse `(lesson)` — 7 "Let's" in one lesson (aim ≤ 3)
 
 ### L0317 — In Junior High School
 - **warn** sentence-length `conversation.lines[0].en` — 10 words > 8 (stage 1): "I want to study English hard in junior high school."  
   > I want to study English hard in junior high school.
-- **warn** sentence-length `conversation.aiTask.starterEn` — 10 words > 8 (stage 1): "In junior high school, I want to study English hard."  
-  > In junior high school, I want to study English hard. What do you want to do?
+- **warn** sentence-length `conversation.rolePlay.turns[1].partner.en` — 9 words > 8 (stage 1): "What do you want to do in junior high?"  
+  > What do you want to do in junior high?
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
 ### L0318 — The Biggest Club
 - **warn** sentence-length `conversation.lines[1].en` — 9 words > 8 (stage 1): "They practice after school, even on the hottest days!"  
   > They practice after school, even on the hottest days!
 
-### L0321 — Thank You for Your Help
-- **warn** sentence-length `conversation.aiTask.starterEn` — 9 words > 8 (stage 1): "What do you want to say thank you for?"  
-  > Let's say thank you! Thank you for your help. What do you want to say thank you for?
-
 ### L0323 — Because You Were Kind
 - **warn** sentence-length `conversation.lines[2].en` — 10 words > 8 (stage 1): "Because you were kind to me on my first day."  
   > Because you were kind to me on my first day.
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L0324 — A Message for Our Teacher
 - **warn** sentence-length `conversation.lines[2].en` — 11 words > 8 (stage 1): "I would like to see you again in junior high school."  
   > I would like to see you again in junior high school.
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
 
 ### L0329 — City of Dreams Review
 - **warn** sentence-length `conversation.lines[3].en` — 11 words > 8 (stage 1): "I want to join the art club in junior high school."  
@@ -180,6 +184,7 @@
 ### L0334 — My Friend Poster
 - **warn** sentence-length `conversation.lines[1].en` — 9 words > 8 (stage 1): "He can run fast because he practices every day."  
   > Thank you, Riko! This is Haru. He can run fast because he practices every day.
+- **info** lets-overuse `(lesson)` — 7 "Let's" in one lesson (aim ≤ 3)
 
 ### L0335 — Hello, Junior High!
 - **info** contraction `conversation.lines[1].en` — "I am" → "I'm"?
@@ -194,10 +199,7 @@
 ### L0345 — My Day Speech
 - **warn** sentence-length `conversation.lines[4].en` — 10 words > 8 (stage 1): "I eat snacks at noon, at three, and at night!"  
   > I eat snacks at noon, at three, and at night!
-
-### L0347 — I Saw a Big Tree.
-- **warn** sentence-length `conversation.aiTask.starterEn` — 9 words > 8 (stage 1): "I saw a big tree on the field trip."  
-  > I saw a big tree on the field trip. It was so tall! What did you see this year?
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L0351 — Who and What Questions
 - **info** contraction `conversation.lines[3].en` — "What is" → "what's"?
@@ -210,13 +212,12 @@
 - **warn** sentence-length `conversation.lines[3].en` — 9 words > 8 (stage 1): "Kiko said, "I want to sing at the party!""  
   > Kiko said, "I want to sing at the party!"
 - **info** contraction `conversation.lines[4].en` — "I am" → "I'm"?
+- **info** lets-overuse `(lesson)` — 8 "Let's" in one lesson (aim ≤ 3)
 
 ### L0357 — I Can Speak English!
 - **warn** sentence-length `conversation.lines[2].en` — 9 words > 8 (stage 1): "I want to talk with friends around the world!"  
   > I can speak English now. I want to talk with friends around the world!
-
-### L0358 — Memories of the Year
-- **info** contraction `conversation.aiTask.starterEn` — "What is" → "what's"?
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
 ### L0360 — World 12 Grand Finale
 - **info** contraction `conversation.lines[1].en` — "I am" → "I'm"?
@@ -2177,6 +2178,81 @@
 ### L0300 — World 10 Grand Review
 - **info** lets-overuse `(lesson)` — 8 "Let's" in one lesson (aim ≤ 3)
 
+### L0301 — What's Your Best Memory?
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0303 — We Visited Kyoto
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0304 — My Album Page
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0305 — Graduation Album
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0308 — Our Teacher Said Well Done
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0309 — There Were Many People
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0310 — Sports Day News
+- **info** lets-overuse `(lesson)` — 9 "Let's" in one lesson (aim ≤ 3)
+
+### L0313 — I Practice Every Day
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0320 — Club Posters
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L0321 — Thank You for Your Help
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0325 — Thank-You Party
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0326 — My Dream Speech
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0333 — Are You Ready?
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0336 — Do You Like Basketball?
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L0337 — I Can Use a Computer.
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0338 — I Want a New Racket.
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0340 — Club Trial Review
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0342 — Where Is the Library?
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0346 — Where Did You Go?
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0359 — Grand Finale Review
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0365 — Hello, Sunrise Harbor!
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L0372 — Sometimes I Forget
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0379 — Who Catches the Fish?
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0381 — Really? Me Too!
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0385 — Chat Time at the Harbor
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
 ### L0502 — My Own Constellation
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
@@ -2214,9 +2290,10 @@
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ## 書きかたの ゆれ（はんい ぜんたい）
-- "riko" ×79 (L0003, L0012, L0014, …) vs "r-I-K-O" ×2 (L0182, L0185)
-- "thank you" ×44 (L0007, L0010, L0019, …) vs "thank-you" ×1 (L0569)
+- "riko" ×109 (L0003, L0012, L0014, …) vs "r-I-K-O" ×2 (L0182, L0185)
+- "thank you" ×45 (L0007, L0010, L0019, …) vs "thank-you" ×1 (L0569)
 - "hmm. Yes, I do" ×1 (L0020) vs "hmm. yes, I do" ×1 (L0088)
+- "oh. There it is. Thanks" ×1 (L0060) vs "oh, there it is. Thanks" ×1 (L0371)
 - "wow, so many" ×2 (L0072, L0089) vs "wow. So many" ×1 (L0291)
 - "beep, beep" ×1 (L0104) vs "beep beep" ×1 (L0498)
 - "wow, great" ×11 (L0120, L0199, L0202, …) vs "wow. Great" ×2 (L0228, L0240)
@@ -2227,7 +2304,11 @@
 - "january, February, March, April" ×1 (L0186) vs "january, February, March, April," ×1 (chant:c-10)
 - "bow and say thank you" ×10 (L0219, L0298, L0520, …) vs "bow and say, Thank you" ×3 (L1001, L1180, L1191)
 - "bow like this" ×1 (L0221) vs "bow. Like this" ×1 (L0297)
-- "wow. I want to see it" ×2 (L0221, L0222) vs "wow, I want to see it" ×1 (L0286)
+- "wow. I want to see it" ×3 (L0221, L0222, L0303) vs "wow, I want to see it" ×1 (L0286)
+- "wow. Lucky you" ×1 (L0232) vs "wow, lucky you" ×1 (L0372)
+- "wow, early" ×3 (L0341, L0344, L0345) vs "wow. Early" ×1 (L0375)
+- "oh. Thank you" ×1 (L0371) vs "oh. thank you" ×1 (L0770)
+- "let's pretend I'm a kid from this town. Hi. I like collecting badges" ×1 (L0381) vs "let's pretend. I'm a kid from this town. Hi. I like collecting badges" ×1 (L0381)
 - "shout Bingo" ×1 (L0506) vs "shout, "Bingo" ×1 (L0700)
 - "whisper thank you" ×1 (L0537) vs "whisper, "Thank you" ×1 (L0651)
 - "rub your tummy and say yum" ×1 (L0582) vs "rub your tummy and say, Yum" ×1 (L1174)
