@@ -41,3 +41,40 @@
 ### つぎ
 - A: ワールド2 から 1 ワールドずつ `scripts/roleplay/world-NN.ts` を 書いて 3人レビュー → merge（小2 L201〜 は 4〜6 ターン）。
 - C（選択肢の 意味の かさなり）・D（小1〜2 の 画面の 漢字）は まだ。
+
+## 2026-12-04 A（ワールド2〜4・L31〜120 の ロールプレイ台本）
+
+### やった こと
+- `scripts/roleplay/world-02.ts`・`world-03.ts`・`world-04.ts` に 台本を 書き、`npm run roleplay:merge -- 2 / 3 / 4` で world-02〜04.json に 入れた（aiTask.starterEn も 台本の さいしょの セリフに）。
+  - 小1 なので 3〜4 ターン。QA で「かいわが みじかい」と いわれたので、ワールド1 より 4ターンを ふやした（ワールド2: 3ターン 10・4ターン 20／ワールド3: 13・17／ワールド4: 7・23）。
+  - 1ターン 2〜3 の こたえ、こたえ ごとに 相手の 反応。相手は いままでの 相手（goalJa の なまえ）と おなじ。日本語は ひらがな・カタカナ だけ。
+  - しつもんの 目標（What do you like? / What's your name? / What letter is this? / Who are you? など）は「Now you ask me!」の ターンで 子どもが きく。
+- **3人レビュー**（run9 の 方法・A 先生／B ESL 専門家／C 声優 を べつべつに）: 2人 いじょうの 指摘 と 客観的な まちがい だけ なおした。
+  きろくは `docs/run20/changes/world-02.md`（17 か所）・`world-03.md`（14 行・16 か所）・`world-04.md`（12 行）。
+  例: L109 みちを しって いる フクロウの「Come with me!」が ぎゃく、TTS が 1もじずつ よむ おそれの ある「Grr!」→「Roar!」、L67・69・70 の「Here's … Here you are.」の くりかえし など。
+- english:lint の phrasebook error 9（ステージ1 では「Here you go」で なく「Here you are」）を なおした（L37・L60・L92・L95・L98。子どもの 候補は「Sure! Here's M.」「OK! Here's T.」「OK! Here are the scissors.」に して ほかの 候補と かさならないように）。
+  L84 の 反応「Wow, nice!」→「Oh, nice!」（L6 の「Wow. Nice」との 書きかたの ゆれ warn）。
+- `tests/run20-roleplay.test.ts`: JSON と 台本ファイルが おなじかを ワールド1〜4（120 レッスン）で しらべ、L1〜120 が ぜんぶ 台本つき・3〜4 ターンで ある ことを たしかめる ように した。
+- `docs/phrasebook.md` を `npm run phrasebook:doc` で 作りなおした（新しい セリフが ふえたため）。
+
+### きめた こと
+- 4つの ワールドを 1つずつ べつの 作業で 同時に 書き、それぞれ チェックが 0 に なるまで なおしてから レビューした（ワールドごとに 書いて レビューする やりかたは BRIEF の まま）。
+- チェックの きまりに あわせた 書きかた:
+  - 「Where…?」の あとに「Let's go to the ～.」だけの こたえは おかない（to が ばしょの ことばに 入って いない）。
+  - 「This is my friend, Riko.」は 子どもへの よびかけと みなされるので つかわない。
+  - 「Do you…?」で はじまる セリフの あとは Yes/No で はじまる こたえに する。L80 の「Do you want a star or a heart?」は「A star or a heart?」に した。
+  - 「What's this?」の あとでは「I don't know.」「Hint, please.」が こたえと みなされないので、L101・102・105 は セリフの さいごに「Guess!」を つけた。
+  - 同じ ターンの 候補が「too」「so」の ような みじかい ことばしか ちがわないと、いっても その 候補に ならない（L34・67・79・113）ので、ことばを かえた。
+- チェックの きまり（`simulate.ts`）は 今回 かえて いない。
+
+### たしかめた こと
+- ワールド2・3・4 の シミュレーション（rolePlayDataIssues ＋ simulateScripted）: どれも 問題 0。`roleplay:merge -- N --check` も 一致。
+- check:data: 問題の ある データ 0（レッスン 1,200・問題 442,953）。english:lint: error 0／warn 458（前回と おなじ。新しい セリフの warn は L9 の かぞえる 候補 だけ）。
+- tsc: エラー 0。next build: 成功。
+- vitest: ぜんぶ 実行で 3031/3032 成功。のこりの 1つ（check:emoji の テスト）は 重い PC での 時間切れ（前回と おなじ）で、ひとつだけ 実行すると 成功した（6/6）。
+  1かいめの ぜんぶ 実行では phrasebook.md が ふるい ことも 見つかったので、作りなおして 成功（28/28）。
+- check:all の e2e・a11y・links・render（本物の DB・ブラウザ）は 今回も うごかして いない。
+
+### つぎ
+- A: ワールド5（L121〜150）から。小2 の L201〜 は 4〜6 ターン。
+- C（選択肢の 意味の かさなり）・D（小1〜2 の 画面の 漢字）は まだ。

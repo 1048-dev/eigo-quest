@@ -14,6 +14,11 @@ import { implausibleAnswer, rolePlayDataIssues, simulateConversation } from "@/l
 import { buildLessonFlow } from "@/lib/curriculum/questions";
 import type { LessonConversation } from "@/lib/domain/types";
 import { WORLD_01 } from "../scripts/roleplay/world-01";
+import { WORLD_02 } from "../scripts/roleplay/world-02";
+import { WORLD_03 } from "../scripts/roleplay/world-03";
+import { WORLD_04 } from "../scripts/roleplay/world-04";
+
+const SCRIPTED = [...WORLD_01, ...WORLD_02, ...WORLD_03, ...WORLD_04];
 
 const C7 = getLesson(7)!.conversation!;
 
@@ -123,21 +128,22 @@ describe("run20: ロールプレイ台本の データ チェック", () => {
 
   it("台本の ある レッスンは ぜんぶ 問題 0（データ・シミュレーション）", () => {
     const withRp = LESSONS.filter((l) => l.conversation?.rolePlay);
-    expect(withRp.length).toBeGreaterThanOrEqual(30);
+    expect(withRp.length).toBeGreaterThanOrEqual(120);
     const issues = withRp.flatMap((l) => simulateConversation(l.lessonNo, l.conversation!));
     expect(issues).toEqual([]);
   });
 
   it("world-NN.json の 台本は scripts/roleplay/world-NN.ts と おなじ（npm run roleplay:merge -- NN）", () => {
-    for (const d of WORLD_01) {
+    expect(SCRIPTED.length).toBe(120);
+    for (const d of SCRIPTED) {
       const conv = getLesson(d.lessonNo)!.conversation!;
       expect(conv.rolePlay, `L${d.lessonNo}`).toEqual(d.rolePlay);
       expect(conv.aiTask.starterEn).toBe(d.rolePlay.turns[0].partner.en);
     }
   });
 
-  it("ワールド1（L1〜30）は ぜんぶ 台本が あり、小1 は 3〜4 ターン", () => {
-    for (let n = 1; n <= 30; n++) {
+  it("ワールド1〜4（L1〜120）は ぜんぶ 台本が あり、小1 は 3〜4 ターン", () => {
+    for (let n = 1; n <= 120; n++) {
       const rp = getLesson(n)!.conversation!.rolePlay;
       expect(rp, `L${n}`).toBeDefined();
       expect(rp!.turns.length).toBeGreaterThanOrEqual(3);
