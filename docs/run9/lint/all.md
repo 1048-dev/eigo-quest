@@ -2,18 +2,18 @@
 
 - 日付: 2026-12-04
 - はんい: レッスン 1〜1200 ＋ としょかん ＋ 力だめし ＋ アプリの 文字（src・worksheets。フレーズブックだけ）（`npm run english:lint --`）
-- しらべた 文字列: 181018（1675 ユニット）
-- 結果: **error 0 / warn 477 / info 468**
+- しらべた 文字列: 183733（1675 ユニット）
+- 結果: **error 0 / warn 477 / info 506**
 
 ルールの いみは docs/english-style-guide.md §11。
 
 | rule | error | warn | info |
 |---|---:|---:|---:|
 | capitalization | 0 | 3 | 0 |
-| contraction | 0 | 0 | 81 |
+| contraction | 0 | 0 | 84 |
 | grammar-habit | 0 | 4 | 0 |
 | inconsistent-form | 0 | 31 | 0 |
-| lets-overuse | 0 | 0 | 204 |
+| lets-overuse | 0 | 0 | 239 |
 | near-duplicate | 0 | 0 | 33 |
 | please-command | 0 | 0 | 16 |
 | punctuation | 0 | 325 | 0 |
@@ -1035,6 +1035,7 @@
   > I See Your Point, But…
 - **warn** punctuation `teacher.segments[0].slide.items[0]` — "…" → "..."  
   > I See Your Point, But…
+- **info** lets-overuse `(lesson)` — 7 "Let's" in one lesson (aim ≤ 3)
 
 ### L0857 — So You Mean…
 - **warn** punctuation `title` — "…" → "..."  
@@ -1048,6 +1049,7 @@
 - **warn** punctuation `teacher.segments[7].slide.items[1]` — "…" → "..."  
   > Hmm, give me a second… Because the sea is very dark at night!
 - **info** contraction `conversation.lines[0].en` — "What is" → "what's"?
+- **info** contraction `conversation.aiTask.starterEn` — "What is" → "what's"?
 
 ### L0860 — Interview with Follow-Ups
 - **warn** punctuation `conversation.lines[5].en` — "…" → "..."  
@@ -1067,22 +1069,27 @@
   > In 2050…
 - **warn** punctuation `teacher.segments[0].slide.items[0]` — "…" → "..."  
   > In 2050…
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
 
 ### L0899 — City of Tomorrow Review
 - **warn** punctuation `conversation.lines[5].en` — "…" → "..."  
   > I'm playing Nova! Beep… I'm not sure. It has a big clock on it.
+- **info** contraction `conversation.aiTask.starterEn` — "What is" → "what's"?
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L0907 — It Was Invented by…
 - **warn** punctuation `title` — "…" → "..."  
   > It Was Invented by…
 - **warn** punctuation `teacher.segments[0].slide.items[0]` — "…" → "..."  
   > It Was Invented by…
+- **info** lets-overuse `(lesson)` — 7 "Let's" in one lesson (aim ≤ 3)
 
 ### L0908 — It Was Found Under the Sea
 - **info** contraction `conversation.lines[0].en` — "it is" → "it's"?
 
 ### L0912 — When She Was Ten
 - **info** contraction `conversation.lines[0].en` — "What is" → "what's"?
+- **info** contraction `conversation.aiTask.starterEn` — "What is" → "what's"?
 
 ### L0922 — I Respect Her Because…
 - **warn** punctuation `title` — "…" → "..."  
@@ -2437,17 +2444,110 @@
 ### L0664 — Measure It!
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
-### L0854 — Let's Decide
+### L0841 — The Lighthouse of Ideas
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0850 — Agree or Disagree Game
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0851 — What Do You Think?
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0852 — Let's Hear from Everyone
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L0853 — Taking Turns
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0854 — Let's Decide
+- **info** lets-overuse `(lesson)` — 11 "Let's" in one lesson (aim ≤ 3)
 
 ### L0855 — Class Meeting Role-Play
+- **info** lets-overuse `(lesson)` — 11 "Let's" in one lesson (aim ≤ 3)
+
+### L0856 — What Do You Mean?
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0861 — Fact or Opinion?
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L0863 — Is That True?
+- **info** lets-overuse `(lesson)` — 9 "Let's" in one lesson (aim ≤ 3)
+
+### L0866 — Mini Discussion: Homework
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0867 — Mini Discussion: Pets at School
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0869 — Lighthouse of Ideas Review
+- **info** lets-overuse `(lesson)` — 9 "Let's" in one lesson (aim ≤ 3)
+
+### L0871 — Welcome to the City of Tomorrow
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0879 — Who Am I?
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0881 — What's the Problem?
+- **info** lets-overuse `(lesson)` — 7 "Let's" in one lesson (aim ≤ 3)
+
+### L0882 — An Idea That Helps
+- **info** lets-overuse `(lesson)` — 9 "Let's" in one lesson (aim ≤ 3)
+
+### L0883 — How Does It Work?
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
 
 ### L0884 — Test and Improve
+- **info** lets-overuse `(lesson)` — 7 "Let's" in one lesson (aim ≤ 3)
+
+### L0887 — Screens Everywhere
+- **info** lets-overuse `(lesson)` — 7 "Let's" in one lesson (aim ≤ 3)
+
+### L0889 — AI Helpers
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L0892 — Schools in the Future
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
-### L0929 — Corridor of Time Review
+### L0893 — Homes in the Future
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0900 — World 30 Grand Review
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0901 — The Corridor of Time
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0904 — Old Toys, New Toys
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0911 — She Was Born in a Small Village
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0913 — She Became a Scientist
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0915 — A Life in Five Sentences
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0916 — Timeline Talk
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0917 — It Had Already Started
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0919 — What If?
+- **info** lets-overuse `(lesson)` — 7 "Let's" in one lesson (aim ≤ 3)
+
+### L0920 — Our Town's Timeline
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0928 — My Hero Report
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0929 — Corridor of Time Review
+- **info** lets-overuse `(lesson)` — 12 "Let's" in one lesson (aim ≤ 3)
 
 ### L0986 — A Safety Poster
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
@@ -2462,7 +2562,7 @@
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ## 書きかたの ゆれ（はんい ぜんたい）
-- "riko" ×184 (L0003, L0012, L0014, …) vs "r-I-K-O" ×2 (L0182, L0185)
+- "riko" ×207 (L0003, L0012, L0014, …) vs "r-I-K-O" ×2 (L0182, L0185)
 - "thank you" ×51 (L0007, L0010, L0019, …) vs "thank-you" ×1 (L0569)
 - "hmm. Yes, I do" ×1 (L0020) vs "hmm. yes, I do" ×1 (L0088)
 - "oh. There it is. Thanks" ×2 (L0060, L0424) vs "oh, there it is. Thanks" ×1 (L0371)

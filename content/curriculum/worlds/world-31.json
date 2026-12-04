@@ -143,12 +143,149 @@
         ],
         "aiTask": {
           "goalJa": "ハルが オールド・トックの やくを するよ。オールド・トックに Who are you? と きこう。どの とびらを あけたい？ と きかれたら Each door opens to a different time. を つかって、見たい じだいを こたえよう",
-          "starterEn": "Tick, tock! Let's pretend I'm the keeper of this corridor. Welcome to the Corridor of Time! Each door here opens to a different time. Which time would you like to visit?",
+          "starterEn": "Tick, tock! Let's pretend I'm Old Tock, a big talking clock. Ask me something!",
           "targetExpressions": [
             "Each door opens to a different time.",
             "Welcome to the Corridor of Time!",
             "Who are you? ― I'm Old Tock, the keeper of the corridor."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Tick, tock! Let's pretend I'm Old Tock, a big talking clock. Ask me something!",
+                "ja": "チク、タク！ ぼくは オールド・トック、しゃべる おおきな とけいって ことに しよう。なにか きいて！"
+              },
+              "answers": [
+                {
+                  "en": "Who are you?",
+                  "ja": "あなたは だれ？",
+                  "reply": {
+                    "en": "I'm Old Tock, the keeper of the corridor!",
+                    "ja": "ぼくは オールド・トック。この かいろうの ばんにん だよ！"
+                  }
+                },
+                {
+                  "en": "Wow, a talking clock! Who are you?",
+                  "ja": "わあ、しゃべる とけい！ あなたは だれ？",
+                  "reply": {
+                    "en": "Ha ha! I'm Old Tock. I keep this long corridor safe.",
+                    "ja": "あはは！ ぼくは オールド・トック。この ながい かいろうを まもって いるんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look down the corridor. There are so many doors! What do you think they are?",
+                "ja": "かいろうの おくを みて。とびらが たくさん あるよ！ なんだと おもう？"
+              },
+              "answers": [
+                {
+                  "en": "Each door opens to a different time.",
+                  "ja": "どの とびらも ちがう じだいに つながって いるんだね。",
+                  "reply": {
+                    "en": "That's right! One goes to an old road, and one goes to a castle.",
+                    "ja": "そのとおり！ むかしの みちに つながる とびらも、おしろに つながる とびらも あるよ。"
+                  }
+                },
+                {
+                  "en": "I think they're magic doors! Each door opens to a different time.",
+                  "ja": "まほうの とびら だと おもう！ どの とびらも ちがう じだいに つながって いるんだね。",
+                  "reply": {
+                    "en": "Yes, they're magic! You can visit the past.",
+                    "ja": "うん、まほうの とびら だよ！ むかしに いけるんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh, visitors are coming in. Can you help me welcome them?",
+                "ja": "あっ、おきゃくさんが はいって きた。いっしょに おむかえ して くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Welcome to the Corridor of Time!",
+                  "ja": "いいよ！ ときの かいろうへ ようこそ！",
+                  "reply": {
+                    "en": "Wonderful! Look, they're waving at you!",
+                    "ja": "すばらしい！ みて、きみに てを ふってるよ！"
+                  }
+                },
+                {
+                  "en": "OK! Hello, everyone! Welcome to the Corridor of Time!",
+                  "ja": "うん！ みなさん、こんにちは！ ときの かいろうへ ようこそ！",
+                  "reply": {
+                    "en": "What a big voice! They all heard you!",
+                    "ja": "おおきな こえ！ みんなに きこえたよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So, which door do you want to open first?",
+                "ja": "じゃあ、どの とびらを さいしょに あけたい？"
+              },
+              "answers": [
+                {
+                  "en": "The castle door! I want to see a real castle.",
+                  "ja": "おしろの とびら！ ほんものの おしろが みたいな。",
+                  "reply": {
+                    "en": "A castle! You can see big stone walls there.",
+                    "ja": "おしろ！ そこでは おおきな いしがきが みられるよ。"
+                  }
+                },
+                {
+                  "en": "The toy door! I want to play with old toys.",
+                  "ja": "おもちゃの とびら！ むかしの おもちゃで あそびたいな。",
+                  "reply": {
+                    "en": "Old toys! Spinning tops and kites are waiting!",
+                    "ja": "むかしの おもちゃ！ こまや たこが まってるよ！"
+                  }
+                },
+                {
+                  "en": "I want to open the door to 〇〇.",
+                  "ja": "〇〇 の とびらを あけたいな。",
+                  "reply": {
+                    "en": "Good choice! Let's find that door.",
+                    "ja": "いいね！ その とびらを さがそう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Before we go, let's switch! You're Old Tock now, and I'm a visitor. Who are you?",
+                "ja": "いく まえに、こうたい しよう！ こんどは きみが オールド・トックで、ぼくが おきゃくさん。あなたは だれ？"
+              },
+              "answers": [
+                {
+                  "en": "I'm Old Tock, the keeper of the corridor.",
+                  "ja": "わたしは オールド・トック。この かいろうの ばんにん です。",
+                  "reply": {
+                    "en": "Ha ha! You sound just like a clock!",
+                    "ja": "あはは！ ほんとうに とけい みたいな こえ！"
+                  }
+                },
+                {
+                  "en": "Tick, tock! I'm Old Tock, the keeper of the corridor.",
+                  "ja": "チク、タク！ わたしは オールド・トック。この かいろうの ばんにん です。",
+                  "reply": {
+                    "en": "Ha ha! You tick very well!",
+                    "ja": "あはは！ チクタクが とても じょうず！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "That was fun! Now let's open the first door together!",
+            "ja": "たのしかった！ さあ、いっしょに さいしょの とびらを あけよう！"
+          }
         }
       },
       "recap": {
@@ -666,12 +803,149 @@
         ],
         "aiTask": {
           "goalJa": "リコが たびびとの やくを するよ。たびびとに むかしの たびの ことを きこう。People used to ～. を つかって、むかしの 人が した ことを 1つ いって みよう",
-          "starterEn": "Hello there, young travelers! Let's pretend I'm a traveler from long ago. I'm walking to the next town. It's two days away. Did you know that people used to walk everywhere? What do you think about that?",
+          "starterEn": "Let's pretend I'm a traveler from long ago. I have a walking stick. Ask me about my trip!",
           "targetExpressions": [
             "People used to walk to faraway towns.",
             "It took many days to get there.",
             "Did people ride horses? ― Some people did, but most people walked."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm a traveler from long ago. I have a walking stick. Ask me about my trip!",
+                "ja": "わたしは むかしの たびびとって ことに しよう。つえを もって いるよ。わたしの たびの こと、きいて みて！"
+              },
+              "answers": [
+                {
+                  "en": "Hello! How do you travel?",
+                  "ja": "こんにちは！ どうやって たびを するの？",
+                  "reply": {
+                    "en": "I walk everywhere with my walking stick.",
+                    "ja": "この つえを もって、どこへでも あるいて いくの。"
+                  }
+                },
+                {
+                  "en": "Hello! Where are you going?",
+                  "ja": "こんにちは！ どこへ いくの？",
+                  "reply": {
+                    "en": "To a faraway town by the sea. I'm walking there.",
+                    "ja": "うみの そばの とおい まちだよ。そこまで あるいて いくの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh, look! A horse is coming down the road. Ask me about it!",
+                "ja": "あっ、みて！ うまが みちを やって くるよ。うまの こと、きいて みて！"
+              },
+              "answers": [
+                {
+                  "en": "Did people ride horses?",
+                  "ja": "むかしの ひとは うまに のったの？",
+                  "reply": {
+                    "en": "Only some people. Most people walked, like me.",
+                    "ja": "ほんの いちぶの ひと だけ。ほとんどの ひとは わたしみたいに あるいたの。"
+                  }
+                },
+                {
+                  "en": "Wow, a horse! Did people ride horses?",
+                  "ja": "わあ、うま！ むかしの ひとは うまに のったの？",
+                  "reply": {
+                    "en": "Only some people did. Horses cost a lot of money.",
+                    "ja": "のった ひとは いちぶ だけ。うまは とても おかねが かかったの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "My last trip to a faraway town was very long. How long did it take, do you think?",
+                "ja": "この まえの とおい まちへの たびは とても ながかったの。どのくらい かかったと おもう？"
+              },
+              "answers": [
+                {
+                  "en": "It took many days to get there.",
+                  "ja": "そこへ いくのに なんにちも かかったんだね。",
+                  "reply": {
+                    "en": "That's right! Ten days on foot!",
+                    "ja": "そのとおり！ あるいて 10にち！"
+                  }
+                },
+                {
+                  "en": "I think it took many days to get there.",
+                  "ja": "そこへ いくのに なんにちも かかったと おもう。",
+                  "reply": {
+                    "en": "You're right! My legs were so tired!",
+                    "ja": "あたり！ あしが すごく つかれたよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! I'm a kid from your time. Did people ride horses long ago?",
+                "ja": "こんどは こうたい！ わたしは きみの じだいの こども。むかしの ひとは うまに のったの？"
+              },
+              "answers": [
+                {
+                  "en": "Some people did, but most people walked.",
+                  "ja": "のった ひとも いたけど、ほとんどの ひとは あるいたよ。",
+                  "reply": {
+                    "en": "Most people walked? That's a lot of walking!",
+                    "ja": "ほとんどの ひとが あるいたの？ すごく たくさん あるいたんだね！"
+                  }
+                },
+                {
+                  "en": "Some people did, but most people walked. Horses were expensive.",
+                  "ja": "のった ひとも いたけど、ほとんどの ひとは あるいたよ。うまは たかかったの。",
+                  "reply": {
+                    "en": "Expensive? Then I would walk, too!",
+                    "ja": "たかかったの？ それなら わたしも あるくな！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So, what did people do long ago? Tell me in one sentence!",
+                "ja": "じゃあ、むかしの ひとは なにを して いたの？ 1つの ぶんで おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "People used to walk to faraway towns.",
+                  "ja": "むかしの ひとは とおくの まちまで あるいて いたんだよ。",
+                  "reply": {
+                    "en": "Wow! And they saw mountains and rivers every day.",
+                    "ja": "わあ！ それに まいにち やまや かわを みて いたんだね。"
+                  }
+                },
+                {
+                  "en": "People used to walk to faraway towns. It was slow!",
+                  "ja": "むかしの ひとは とおくの まちまで あるいて いたんだよ。ゆっくり だったの！",
+                  "reply": {
+                    "en": "Slow, but they saw beautiful rivers on the way!",
+                    "ja": "ゆっくり だけど、とちゅうで きれいな かわを みられたね！"
+                  }
+                },
+                {
+                  "en": "People used to 〇〇.",
+                  "ja": "むかしの ひとは 〇〇 して いたんだよ。",
+                  "reply": {
+                    "en": "Interesting! Life was so different then.",
+                    "ja": "おもしろい！ むかしの くらしは ぜんぜん ちがったんだね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Walking was slow, but it had good points, too!",
+            "ja": "あるくのは ゆっくり だったけど、いい ところも あったんだね！"
+          }
         }
       },
       "recap": {
@@ -1172,12 +1446,141 @@
         ],
         "aiTask": {
           "goalJa": "キコが ハナの やくを するよ。ハナに いまの くらしを おしえて あげよう。There were no phones, so ～. や It took ～. を つかって、むかしと いまの ちがいを はなそう",
-          "starterEn": "Hello! Let's pretend I'm Hana, a girl from long ago. I'm writing a letter to my grandma. In your time, how do people talk to faraway friends?",
+          "starterEn": "Let's pretend I'm Hana, a girl from long ago. This is my house. I'm writing a letter to my grandma. Do you write letters, too?",
           "targetExpressions": [
             "There were no phones, so people wrote letters.",
             "How did people talk to faraway friends? ― They wrote letters.",
             "It took a week for a letter to arrive."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Hana, a girl from long ago. This is my house. I'm writing a letter to my grandma. Do you write letters, too?",
+                "ja": "わたしは むかしの おんなのこ、ハナって ことに しよう。ここが わたしの いえ。いま、おばあちゃんに てがみを かいて いるよ。きみも てがみを かく？"
+              },
+              "answers": [
+                {
+                  "en": "No, not often. I usually send messages.",
+                  "ja": "ううん、あまり かかない。たいてい メッセージを おくるよ。",
+                  "reply": {
+                    "en": "Messages? I don't know that word!",
+                    "ja": "メッセージ？ その ことば、しらない！"
+                  }
+                },
+                {
+                  "en": "Yes, sometimes! I write to my grandma, too.",
+                  "ja": "うん、ときどき！ わたしも おばあちゃんに かくよ。",
+                  "reply": {
+                    "en": "Really? We're the same!",
+                    "ja": "ほんと？ わたしたち おなじだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "In your time, how do you talk to faraway friends?",
+                "ja": "きみの じだいでは、とおくの ともだちと どうやって はなすの？"
+              },
+              "answers": [
+                {
+                  "en": "I send messages on my phone.",
+                  "ja": "でんわで メッセージを おくるよ。",
+                  "reply": {
+                    "en": "A phone? What's that? It sounds like magic!",
+                    "ja": "でんわ？ それ なあに？ まほう みたい！"
+                  }
+                },
+                {
+                  "en": "I call them on the phone. I can hear their voices!",
+                  "ja": "でんわを かけるよ。ともだちの こえが きこえるんだ！",
+                  "reply": {
+                    "en": "Hear their voices from far away? Amazing!",
+                    "ja": "とおくから こえが きこえるの？ すごい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "My last letter to Grandma was so slow. Guess how long it took!",
+                "ja": "この まえの おばあちゃんへの てがみは すごく おそかったの。どのくらい かかったか あてて みて！"
+              },
+              "answers": [
+                {
+                  "en": "It took a week for a letter to arrive, right?",
+                  "ja": "てがみが とどくのに 1しゅうかん かかったんでしょ？",
+                  "reply": {
+                    "en": "Yes! A whole week! I waited every day.",
+                    "ja": "そう！ まるまる 1しゅうかん！ まいにち まって いたよ。"
+                  }
+                },
+                {
+                  "en": "I think it took a week for a letter to arrive.",
+                  "ja": "てがみが とどくのに 1しゅうかん かかったと おもう。",
+                  "reply": {
+                    "en": "That's right! Seven long days!",
+                    "ja": "そのとおり！ ながい ながい なのかかん！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now ask me something about my time!",
+                "ja": "こんどは わたしの じだいの こと、なにか きいて！"
+              },
+              "answers": [
+                {
+                  "en": "How did people talk to faraway friends?",
+                  "ja": "むかしの ひとは とおくの ともだちと どうやって はなしたの？",
+                  "reply": {
+                    "en": "We write letters! The mail carrier brings them.",
+                    "ja": "てがみを かくの！ ゆうびんやさんが とどけて くれるよ。"
+                  }
+                },
+                {
+                  "en": "Why do you use candles?",
+                  "ja": "どうして ろうそくを つかうの？",
+                  "reply": {
+                    "en": "Because there are no electric lights here. Candles help me see at night.",
+                    "ja": "ここには でんきの あかりが ないから。ろうそくが あれば よるも みえるの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "When you go home, what will you tell your class about my time?",
+                "ja": "きみが かえったら、クラスの みんなに わたしの じだいの こと、なんて はなす？"
+              },
+              "answers": [
+                {
+                  "en": "There were no phones, so people wrote letters.",
+                  "ja": "でんわが なかったから、みんな てがみを かいて いたって はなすよ。",
+                  "reply": {
+                    "en": "That's right! And I love writing them.",
+                    "ja": "そのとおり！ それに わたしは てがみを かくのが だいすき。"
+                  }
+                },
+                {
+                  "en": "People had no phones. They wrote letters. It took a week for a letter to arrive.",
+                  "ja": "でんわが なかったの。みんな てがみを かいたの。てがみが とどくのに 1しゅうかん かかったって。",
+                  "reply": {
+                    "en": "Yes! But waiting for a letter is exciting, too.",
+                    "ja": "うん！ でも てがみを まつのも わくわく するんだよ。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Please write me a letter someday!",
+            "ja": "いつか わたしに てがみを かいてね！"
+          }
         }
       },
       "recap": {
@@ -1680,12 +2083,149 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが オールド・トックの やくを するよ。オールド・トックに むかしの おもちゃに ついて きこう。Which do you like better? と きかれたら、りゆうを つけて こたえよう",
-          "starterEn": "Tick, tock! Let's pretend I'm Old Tock. Welcome to the toy room! Children used to play with toys like these. Which do you like better, old toys or new toys? Why?",
+          "starterEn": "Let's pretend I'm Old Tock. Tick, tock! Welcome to my toy room from long ago! What do you see?",
           "targetExpressions": [
             "Children used to play with wooden toys.",
             "They used to make their own toys.",
             "Which do you like better, old toys or new toys? ― I like both!"
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Old Tock. Tick, tock! Welcome to my toy room from long ago! What do you see?",
+                "ja": "ぼくは オールド・トックって ことに しよう。チク、タク！ むかしの おもちゃの へやへ ようこそ！ なにが みえる？"
+              },
+              "answers": [
+                {
+                  "en": "I see a spinning top! It's made of wood.",
+                  "ja": "こまが みえる！ きで できてるね。",
+                  "reply": {
+                    "en": "Yes! Children loved it. Round and round!",
+                    "ja": "そう！ こどもたちは こまが だいすき だったんだ。くるくる くるくる！"
+                  }
+                },
+                {
+                  "en": "There are no video games here!",
+                  "ja": "ここには テレビゲームが ないね！",
+                  "reply": {
+                    "en": "That's right! There were no video games long ago.",
+                    "ja": "そのとおり！ むかしは テレビゲームが なかったんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So, what did children play with long ago? Can you guess?",
+                "ja": "じゃあ、むかしの こどもは なんで あそんで いたと おもう？ あてられる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Children used to play with wooden toys.",
+                  "ja": "うん！ こどもたちは きの おもちゃで あそんで いたんだよ。",
+                  "reply": {
+                    "en": "Right! Wooden tops and wooden dolls!",
+                    "ja": "あたり！ きの こまや きの にんぎょう！"
+                  }
+                },
+                {
+                  "en": "Sure! Children used to play with wooden toys, like tops.",
+                  "ja": "いいよ！ こどもたちは こま みたいな きの おもちゃで あそんで いたんだよ。",
+                  "reply": {
+                    "en": "Right! Tops were very popular.",
+                    "ja": "あたり！ こまは とても にんきが あったんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's a fun fact. Many kids didn't buy their toys. Guess what they did!",
+                "ja": "おもしろい はなしが あるよ。おもちゃを かわない こどもが たくさん いたんだ。どう したと おもう？"
+              },
+              "answers": [
+                {
+                  "en": "They used to make their own toys.",
+                  "ja": "じぶんで おもちゃを つくって いたんだね。",
+                  "reply": {
+                    "en": "Yes! They made kites from paper and sticks.",
+                    "ja": "そう！ かみと ぼうで たこを つくったんだ。"
+                  }
+                },
+                {
+                  "en": "I think they used to make their own toys!",
+                  "ja": "じぶんで おもちゃを つくって いたんだと おもう！",
+                  "reply": {
+                    "en": "Good guess! They made kites and dolls by hand.",
+                    "ja": "いい よそう！ たこや にんぎょうを てで つくったんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I love toys, old and new. Now ask me a question!",
+                "ja": "ぼくは むかしの おもちゃも いまの おもちゃも だいすき。こんどは ぼくに しつもん して！"
+              },
+              "answers": [
+                {
+                  "en": "Which do you like better, old toys or new toys?",
+                  "ja": "むかしの おもちゃと いまの おもちゃ、どっちが すき？",
+                  "reply": {
+                    "en": "Old toys! My top spins round and round, just like my clock hands!",
+                    "ja": "むかしの おもちゃ！ ぼくの はりみたいに、こまが くるくる まわるから！"
+                  }
+                },
+                {
+                  "en": "Which is more fun, a top or a kite?",
+                  "ja": "こまと たこ、どっちが たのしい？",
+                  "reply": {
+                    "en": "A kite! It flies high in the sky!",
+                    "ja": "たこ！ そらたかく とぶからね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now it's your turn. Which do you like better, old toys or new toys?",
+                "ja": "こんどは きみの ばん。むかしの おもちゃと いまの おもちゃ、どっちが すき？"
+              },
+              "answers": [
+                {
+                  "en": "I like both! Kites are fun outside, and games are fun on rainy days.",
+                  "ja": "どっちも すき！ たこは そとで たのしいし、ゲームは あめの ひに たのしいから。",
+                  "reply": {
+                    "en": "Good answer! Every toy has its own time to play.",
+                    "ja": "いい こたえ！ どの おもちゃにも あそぶのに ぴったりの ときが あるね。"
+                  }
+                },
+                {
+                  "en": "I like old toys better because I can make them myself.",
+                  "ja": "むかしの おもちゃの ほうが すき。じぶんで つくれるから。",
+                  "reply": {
+                    "en": "Making toys is so much fun!",
+                    "ja": "おもちゃを つくるのって すごく たのしいよね！"
+                  }
+                },
+                {
+                  "en": "I like new toys better because 〇〇.",
+                  "ja": "いまの おもちゃの ほうが すき。〇〇 だから。",
+                  "reply": {
+                    "en": "I see! New toys are fun, too.",
+                    "ja": "なるほど！ いまの おもちゃも たのしいね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's make a paper kite together!",
+            "ja": "いっしょに かみの たこを つくろう！"
+          }
         }
       },
       "recap": {
@@ -2211,12 +2751,173 @@
         ],
         "aiTask": {
           "goalJa": "ハルが オールド・トックの やくを するよ。オールド・トックに むかしと いまの ちがいを はっぴょうしよう。People used to ～, but now they ～. を 2つ いって、さいごに Both have good points. で まとめよう",
-          "starterEn": "Tick, tock! Let's pretend I'm Old Tock. I'm ready for your presentation. How was life different in the past? Tell me about then and now.",
+          "starterEn": "Let's pretend I'm Old Tock. Tick, tock! Welcome to your Then and Now presentation! Are you ready?",
           "targetExpressions": [
             "People used to write letters, but now they send messages.",
             "Both have good points.",
             "What's different? ― Now, we can send a message in one second."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Old Tock. Tick, tock! Welcome to your Then and Now presentation! Are you ready?",
+                "ja": "ぼくは オールド・トックって ことに しよう。チク、タク！「むかしと いま」の はっぴょうへ ようこそ！ じゅんびは いい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I'm ready!",
+                  "ja": "うん！ じゅんび できたよ！",
+                  "reply": {
+                    "en": "Wonderful! I'm all ears.",
+                    "ja": "すばらしい！ しっかり きくよ。"
+                  }
+                },
+                {
+                  "en": "Yes! Let's start!",
+                  "ja": "うん！ はじめよう！",
+                  "reply": {
+                    "en": "OK! Go ahead.",
+                    "ja": "よし！ どうぞ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "First, tell me about travel. How did people travel then, and how do they travel now?",
+                "ja": "まず、たびの ことを おしえて。むかしは どうやって たびを して、いまは どうやって たびを するの？"
+              },
+              "answers": [
+                {
+                  "en": "People used to walk to faraway towns, but now they take trains.",
+                  "ja": "むかしの ひとは とおくの まちまで あるいて いたけど、いまは でんしゃに のるよ。",
+                  "reply": {
+                    "en": "Trains! They're so much faster.",
+                    "ja": "でんしゃ！ ずっと はやいね。"
+                  }
+                },
+                {
+                  "en": "People used to walk, but now they ride in cars.",
+                  "ja": "むかしの ひとは あるいて いたけど、いまは くるまに のるよ。",
+                  "reply": {
+                    "en": "Cars! You can go far in one day.",
+                    "ja": "くるま！ 1にちで とおくまで いけるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And how about letters?",
+                "ja": "じゃあ、てがみは どう？"
+              },
+              "answers": [
+                {
+                  "en": "People used to write letters, but now they send messages.",
+                  "ja": "むかしの ひとは てがみを かいて いたけど、いまは メッセージを おくるよ。",
+                  "reply": {
+                    "en": "That's a big change!",
+                    "ja": "それは おおきな ちがいだね！"
+                  }
+                },
+                {
+                  "en": "People used to write letters, but now they send messages. It's much faster!",
+                  "ja": "むかしの ひとは てがみを かいて いたけど、いまは メッセージを おくるよ。ずっと はやいの！",
+                  "reply": {
+                    "en": "Faster? How fast?",
+                    "ja": "はやいの？ どのくらい？"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I'm an old clock. I don't know about messages. Tell me more!",
+                "ja": "ぼくは ふるい とけい だから、メッセージの ことは しらないんだ。もっと おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "What's different? Now, we can send a message in one second.",
+                  "ja": "なにが ちがうか？ いまは 1びょうで メッセージを おくれるんだよ。",
+                  "reply": {
+                    "en": "One second? My pendulum swings slower than that!",
+                    "ja": "1びょう？ ぼくの ふりこより はやいよ！"
+                  }
+                },
+                {
+                  "en": "Now, we can send a message in one second.",
+                  "ja": "いまは 1びょうで メッセージを おくれるんだよ。",
+                  "reply": {
+                    "en": "One second? Wow! Letters took a week!",
+                    "ja": "1びょう？ わあ！ てがみは 1しゅうかん かかったのに！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "But people long ago talked face to face more. What do you think?",
+                "ja": "でも むかしの ひとは、かおを あわせて はなす ことが もっと おおかったよ。きみは どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "Both have good points.",
+                  "ja": "どっちにも いい ところが あるね。",
+                  "reply": {
+                    "en": "I agree! Old and new are both special.",
+                    "ja": "ぼくも そう おもう！ むかしも いまも どっちも すてき。"
+                  }
+                },
+                {
+                  "en": "I like fast messages, but face to face is nice, too. Both have good points.",
+                  "ja": "はやい メッセージも すきだけど、かおを あわせるのも いいね。どっちにも いい ところが あるよ。",
+                  "reply": {
+                    "en": "That's a perfect way to say it!",
+                    "ja": "それは ぴったりの いいかた だね！"
+                  }
+                },
+                {
+                  "en": "I think 〇〇.",
+                  "ja": "〇〇 だと おもう。",
+                  "reply": {
+                    "en": "Thank you for sharing your idea!",
+                    "ja": "かんがえを おしえて くれて ありがとう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What a wonderful presentation! How do you want to end it?",
+                "ja": "すてきな はっぴょう だったね！ さいごは どう しめくくる？"
+              },
+              "answers": [
+                {
+                  "en": "Thank you for listening!",
+                  "ja": "きいて くれて ありがとう！",
+                  "reply": {
+                    "en": "Tick, tock! Look! The Time Map is glowing!",
+                    "ja": "チク、タク！ みて！ ときの ちずが ひかってる！"
+                  }
+                },
+                {
+                  "en": "Thank you! Any questions?",
+                  "ja": "ありがとう！ しつもんは ありますか？",
+                  "reply": {
+                    "en": "No questions, just a big clap! Look, the Time Map is glowing!",
+                    "ja": "しつもんは なくて、おおきな はくしゅ！ みて、ときの ちずが ひかってる！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Click! The first golden gear is in the map!",
+            "ja": "カチッ！ 1つめの きんいろの ギアが ちずに はまったよ！"
+          }
         }
       },
       "recap": {
@@ -2739,12 +3440,141 @@
         ],
         "aiTask": {
           "goalJa": "リコが おしろの ガイドの やくを するよ。おしろの ガイドに When was it built? と きこう。ガイドの はなしを きいたら、This castle was built ～. で まとめて いって みよう",
-          "starterEn": "Let's pretend I'm the castle guide. Welcome to the Castle on the Hill! This castle has a long history. What would you like to know about it?",
+          "starterEn": "Let's pretend I'm the castle guide. Welcome to the castle! Ask me a question!",
           "targetExpressions": [
             "This castle was built about 400 years ago.",
             "When was it built? ― It was built in 1600.",
             "The walls were made of big stones."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm the castle guide. Welcome to the castle! Ask me a question!",
+                "ja": "わたしは おしろの ガイドって ことに しよう。おしろへ ようこそ！ なにか しつもん して！"
+              },
+              "answers": [
+                {
+                  "en": "When was it built?",
+                  "ja": "いつ たてられたの？",
+                  "reply": {
+                    "en": "It was built in 1600. Look, it says so on the sign!",
+                    "ja": "1600ねんに たてられたの。みて、かんばんに かいて あるよ！"
+                  }
+                },
+                {
+                  "en": "Wow, it's so big! When was it built?",
+                  "ja": "わあ、すごく おおきい！ いつ たてられたの？",
+                  "reply": {
+                    "en": "In 1600! That's about 400 years ago.",
+                    "ja": "1600ねん！ やく 400ねん まえだよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at the walls. What do you think they were made of?",
+                "ja": "かべを みて。なにで できて いると おもう？"
+              },
+              "answers": [
+                {
+                  "en": "The walls were made of big stones.",
+                  "ja": "かべは おおきな いしで できて いたんだね。",
+                  "reply": {
+                    "en": "Right! And they're still strong today.",
+                    "ja": "あたり！ いまでも じょうぶ なんだよ。"
+                  }
+                },
+                {
+                  "en": "I think the walls were made of big stones.",
+                  "ja": "かべは おおきな いしで できて いたと おもう。",
+                  "reply": {
+                    "en": "Yes! Some stones are bigger than a car!",
+                    "ja": "そう！ くるまより おおきい いしも あるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Hundreds of workers carried those stones. How do you think they felt?",
+                "ja": "なんびゃくにんもの ひとが その いしを はこんだの。どんな きもち だったと おもう？"
+              },
+              "answers": [
+                {
+                  "en": "I think they felt tired because the stones were heavy.",
+                  "ja": "いしが おもかったから、つかれたと おもう。",
+                  "reply": {
+                    "en": "Yes! But they worked as a team.",
+                    "ja": "そうだね！ でも みんなで ちからを あわせたの。"
+                  }
+                },
+                {
+                  "en": "I think they felt proud because the castle is beautiful.",
+                  "ja": "おしろが きれい だから、ほこらしかったと おもう。",
+                  "reply": {
+                    "en": "Me too! It's amazing teamwork.",
+                    "ja": "わたしも そう おもう！ すごい チームワーク だね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're the guide, and I'm a visitor. When was it built?",
+                "ja": "こんどは こうたい！ きみが ガイドで、わたしが おきゃくさん。いつ たてられたの？"
+              },
+              "answers": [
+                {
+                  "en": "It was built in 1600.",
+                  "ja": "1600ねんに たてられました。",
+                  "reply": {
+                    "en": "1600? That's so long ago!",
+                    "ja": "1600ねん？ すごく むかしだね！"
+                  }
+                },
+                {
+                  "en": "It was built in 1600. It says so on the sign.",
+                  "ja": "1600ねんに たてられました。かんばんに かいて ありますよ。",
+                  "reply": {
+                    "en": "Oh, I see the sign now!",
+                    "ja": "あっ、かんばんが みえた！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "My little brother wants to know, too. Can you tell him in one sentence?",
+                "ja": "おとうとも しりたいって。1つの ぶんで おしえて あげて くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! This castle was built about 400 years ago.",
+                  "ja": "いいよ！ この おしろは やく 400ねん まえに たてられたんだよ。",
+                  "reply": {
+                    "en": "Wow, 400 years! He's so surprised!",
+                    "ja": "わあ、400ねん！ おとうと、すごく びっくり してる！"
+                  }
+                },
+                {
+                  "en": "OK! This castle was built about 400 years ago, and it's still strong!",
+                  "ja": "うん！ この おしろは やく 400ねん まえに たてられて、いまでも じょうぶ なんだよ！",
+                  "reply": {
+                    "en": "Still strong after 400 years! Amazing!",
+                    "ja": "400ねん たっても じょうぶ！ すごい！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thank you for the great tour!",
+            "ja": "すてきな あんないを ありがとう！"
+          }
         }
       },
       "recap": {
@@ -3245,12 +4075,149 @@
         ],
         "aiTask": {
           "goalJa": "キコが はつめいの へやの ガイドの やくを するよ。はつめいの へやの ガイドに Who was it invented by? と きこう。こたえを きいたら ～ was invented by ～. で くりかえして みよう",
-          "starterEn": "Let's pretend I'm a guide in the Invention Room. Welcome! Here you can see light bulbs, telephones, and airplanes. Which invention would you like to learn about first?",
+          "starterEn": "Let's pretend I'm the guide of the Invention Room. Look at this light bulb! Ask me about it!",
           "targetExpressions": [
             "The light bulb was improved by many inventors.",
             "The telephone was invented by Alexander Graham Bell.",
             "Who was it invented by? ― I'm not sure. Let's read the card."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm the guide of the Invention Room. Look at this light bulb! Ask me about it!",
+                "ja": "わたしは はつめいの へやの ガイドって ことに しよう。この でんきゅうを みて！ でんきゅうの こと、きいて みて！"
+              },
+              "answers": [
+                {
+                  "en": "Who was it invented by?",
+                  "ja": "それは だれが はつめい したの？",
+                  "reply": {
+                    "en": "Good question! Many people worked on it.",
+                    "ja": "いい しつもん！ たくさんの ひとが とりくんだの。"
+                  }
+                },
+                {
+                  "en": "Wow, so bright! Who was it invented by?",
+                  "ja": "わあ、すごく あかるい！ それは だれが はつめい したの？",
+                  "reply": {
+                    "en": "Good question! It wasn't just one person.",
+                    "ja": "いい しつもん！ ひとりじゃ なかったの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Read this card. What does it say about the light bulb?",
+                "ja": "この カードを よんで。でんきゅうに ついて なんて かいて ある？"
+              },
+              "answers": [
+                {
+                  "en": "The light bulb was improved by many inventors.",
+                  "ja": "でんきゅうは たくさんの はつめいかが もっと よく したんだって。",
+                  "reply": {
+                    "en": "That's right! Lots of people made it better.",
+                    "ja": "そのとおり！ たくさんの ひとが もっと よく したの。"
+                  }
+                },
+                {
+                  "en": "It says the light bulb was improved by many inventors.",
+                  "ja": "でんきゅうは たくさんの はつめいかが もっと よく したって かいて あるよ。",
+                  "reply": {
+                    "en": "Yes! They worked on it for many years.",
+                    "ja": "そう！ なんねんも かけて とりくんだの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now I'll ask you. Look at this old phone. Who was it invented by?",
+                "ja": "こんどは わたしが きくね。この ふるい でんわを みて。だれが はつめい したの？"
+              },
+              "answers": [
+                {
+                  "en": "I'm not sure. Let's read the card.",
+                  "ja": "よく わからない。カードを よもう。",
+                  "reply": {
+                    "en": "Good idea! Reading is the best way to learn.",
+                    "ja": "いい かんがえ！ よむのが いちばん いい まなびかた だね。"
+                  }
+                },
+                {
+                  "en": "I think it was Alexander Graham Bell!",
+                  "ja": "アレクサンダー・グラハム・ベル だと おもう！",
+                  "reply": {
+                    "en": "Maybe! Let's check.",
+                    "ja": "そうかも！ たしかめよう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's the card. Can you read it out loud?",
+                "ja": "これが カードだよ。こえに だして よんで くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! The telephone was invented by Alexander Graham Bell.",
+                  "ja": "いいよ！ でんわは アレクサンダー・グラハム・ベルに よって はつめい されました。",
+                  "reply": {
+                    "en": "Ring, ring! That's right!",
+                    "ja": "リン、リン！ そのとおり！"
+                  }
+                },
+                {
+                  "en": "OK! The telephone was invented by Alexander Graham Bell in 1876.",
+                  "ja": "うん！ でんわは 1876ねんに アレクサンダー・グラハム・ベルに よって はつめい されました。",
+                  "reply": {
+                    "en": "1876! That's about 150 years ago!",
+                    "ja": "1876ねん！ やく 150ねん まえだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And look! The first airplane flight was only twelve seconds long. What do you think?",
+                "ja": "それに みて！ さいしょの ひこうきの ひこうは たった 12びょう だったの。どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "Only twelve seconds? That's so short!",
+                  "ja": "たった 12びょう？ すごく みじかいね！",
+                  "reply": {
+                    "en": "Short, but very important!",
+                    "ja": "みじかいけど、とても だいじ なの！"
+                  }
+                },
+                {
+                  "en": "Wow! The inventors never stopped trying.",
+                  "ja": "わあ！ はつめいかたちは あきらめずに ためしつづけたんだね。",
+                  "reply": {
+                    "en": "Yes! They tried again and again.",
+                    "ja": "そう！ なんども なんども ためしたの。"
+                  }
+                },
+                {
+                  "en": "I think 〇〇.",
+                  "ja": "〇〇 だと おもう。",
+                  "reply": {
+                    "en": "That's an interesting idea!",
+                    "ja": "おもしろい かんがえ だね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Inventors never stopped trying. Let's be like them!",
+            "ja": "はつめいかは あきらめずに ためしつづけたの。わたしたちも そう なろう！"
+          }
         }
       },
       "recap": {
@@ -3755,12 +4722,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが ダイバーの やくを するよ。ダイバーに ふねの ことを きこう。When was it found? や What was found inside? を つかって しつもんし、こたえを ～ was found ～. で まとめよう",
-          "starterEn": "Hi! Let's pretend I'm one of the divers who found the Silver Wave. It was a long and exciting search. What would you like to ask me about the ship?",
+          "starterEn": "Let's pretend I'm a diver. Blub, blub! Look at this old ship! Tell me about it!",
           "targetExpressions": [
             "This old ship was found under the sea.",
             "It was found by divers in the 1990s.",
             "What was found inside? ― Plates and an old compass were found."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm a diver. Blub, blub! Look at this old ship! Tell me about it!",
+                "ja": "ぼくは ダイバーって ことに しよう。ブクブク！ この ふるい ふねを みて！ ふねの こと、おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "This old ship was found under the sea.",
+                  "ja": "この ふるい ふねは うみの そこで みつかったんだね。",
+                  "reply": {
+                    "en": "Yes! Deep, deep under the sea!",
+                    "ja": "そう！ ふかい ふかい うみの そこで！"
+                  }
+                },
+                {
+                  "en": "It's so old! Part of it is missing!",
+                  "ja": "すごく ふるい！ いちぶが なくなってる！",
+                  "reply": {
+                    "en": "Yes! It was under the sea for a long time.",
+                    "ja": "そう！ ながい あいだ うみの そこに あったんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Ask me when it was found!",
+                "ja": "いつ みつかったか、きいて みて！"
+              },
+              "answers": [
+                {
+                  "en": "When was it found?",
+                  "ja": "いつ みつかったの？",
+                  "reply": {
+                    "en": "In the 1990s! My diving team found it.",
+                    "ja": "1990ねんだい！ ぼくの ダイバーの チームが みつけたんだ。"
+                  }
+                },
+                {
+                  "en": "When was this ship found?",
+                  "ja": "この ふねは いつ みつかったの？",
+                  "reply": {
+                    "en": "In the 1990s! Divers like me found it.",
+                    "ja": "1990ねんだい！ ぼくみたいな ダイバーが みつけたんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you tell the visitors! Who found it, and when?",
+                "ja": "こんどは きみが おきゃくさんに おしえて！ だれが、いつ みつけたの？"
+              },
+              "answers": [
+                {
+                  "en": "It was found by divers in the 1990s.",
+                  "ja": "1990ねんだいに ダイバーに よって みつけられました。",
+                  "reply": {
+                    "en": "That's right! Divers like me!",
+                    "ja": "そのとおり！ ぼくみたいな ダイバー！"
+                  }
+                },
+                {
+                  "en": "It was found by divers in the 1990s. That's about 30 years ago.",
+                  "ja": "1990ねんだいに ダイバーに よって みつけられました。やく 30ねん まえです。",
+                  "reply": {
+                    "en": "Yes! Time goes by so fast!",
+                    "ja": "そう！ ときが たつのは はやいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "We found some things inside the ship, too. Guess what!",
+                "ja": "ふねの なかで いろいろな ものも みつけたんだ。なんだと おもう？"
+              },
+              "answers": [
+                {
+                  "en": "What was found inside?",
+                  "ja": "なかで なにが みつかったの？",
+                  "reply": {
+                    "en": "Plates and an old compass! Blub, blub!",
+                    "ja": "おさらと ふるい コンパス！ ブクブク！"
+                  }
+                },
+                {
+                  "en": "Treasure? What was found inside?",
+                  "ja": "たから？ なかで なにが みつかったの？",
+                  "reply": {
+                    "en": "No treasure, ha ha! But we found plates and a compass.",
+                    "ja": "たからは なかったよ、あはは！ でも おさらと コンパスを みつけたんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can you tell the visitors what we found?",
+                "ja": "なにが みつかったか、おきゃくさんに おしえて くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Plates and an old compass were found.",
+                  "ja": "いいよ！ おさらと ふるい コンパスが みつかりました。",
+                  "reply": {
+                    "en": "Perfect! You're a great helper.",
+                    "ja": "ばっちり！ きみは すごい おてつだいさん だね。"
+                  }
+                },
+                {
+                  "en": "Yes! Plates and an old compass were found inside the ship.",
+                  "ja": "うん！ ふねの なかで おさらと ふるい コンパスが みつかりました。",
+                  "reply": {
+                    "en": "Everyone is looking at the compass now!",
+                    "ja": "みんな コンパスを みてるよ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Blub, blub! Let's go see the compass up close!",
+            "ja": "ブクブク！ コンパスを ちかくで みに いこう！"
+          }
         }
       },
       "recap": {
@@ -4283,12 +5379,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルが はくぶつかんの ガイドの やくを するよ。はくぶつかんの ガイドに Who was it made by? と How old is it? を きこう。きいた ことを This pot was made by ～. で まとめよう",
-          "starterEn": "Let's pretend I'm a museum guide. Welcome to the clay pot room! These pots are really old. Which pot would you like to know about? Go ahead and ask me a question.",
+          "starterEn": "Let's pretend I'm the museum guide. Welcome! Look at this clay pot. Ask me about it!",
           "targetExpressions": [
             "This pot was made by people long ago.",
             "Who was it made by? ― It was made by people who lived here long ago.",
             "How old is it? ― It's about 5,000 years old."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm the museum guide. Welcome! Look at this clay pot. Ask me about it!",
+                "ja": "ぼくは はくぶつかんの ガイドって ことに しよう。ようこそ！ この どきを みて。どきの こと、きいて みて！"
+              },
+              "answers": [
+                {
+                  "en": "Who was it made by?",
+                  "ja": "だれが つくったの？",
+                  "reply": {
+                    "en": "By people who lived here long ago. They used their hands.",
+                    "ja": "むかし ここに すんで いた ひとたちだよ。てで つくったんだ。"
+                  }
+                },
+                {
+                  "en": "It's beautiful! Who was it made by?",
+                  "ja": "きれい！ だれが つくったの？",
+                  "reply": {
+                    "en": "Thank you for asking! People who lived here long ago made it.",
+                    "ja": "きいて くれて ありがとう！ むかし ここに すんで いた ひとたちが つくったんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at the patterns. They look like ropes! Ask me another question!",
+                "ja": "もようを みて。ロープ みたいでしょ！ もう 1つ しつもん して！"
+              },
+              "answers": [
+                {
+                  "en": "How old is it?",
+                  "ja": "どのくらい むかしの もの？",
+                  "reply": {
+                    "en": "It's very old. About 5,000 years!",
+                    "ja": "すごく ふるいよ。やく 5000ねん！"
+                  }
+                },
+                {
+                  "en": "Rope patterns! How old is it?",
+                  "ja": "ロープの もよう！ どのくらい むかしの もの？",
+                  "reply": {
+                    "en": "About 5,000 years! That's so old!",
+                    "ja": "やく 5000ねん！ すごく ふるいよね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're the guide, and I'm a visitor. Who was it made by?",
+                "ja": "こんどは こうたい！ きみが ガイドで、ぼくが おきゃくさん。だれが つくったの？"
+              },
+              "answers": [
+                {
+                  "en": "It was made by people who lived here long ago.",
+                  "ja": "むかし ここに すんで いた ひとたちが つくりました。",
+                  "reply": {
+                    "en": "Long ago? Wow!",
+                    "ja": "むかし？ わあ！"
+                  }
+                },
+                {
+                  "en": "It was made by people who lived here long ago, with no machines.",
+                  "ja": "むかし ここに すんで いた ひとたちが、きかいを つかわずに つくりました。",
+                  "reply": {
+                    "en": "No machines? They were so clever!",
+                    "ja": "きかいなしで？ すごく かしこいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And how old is it?",
+                "ja": "それで、どのくらい むかしの もの？"
+              },
+              "answers": [
+                {
+                  "en": "It's about 5,000 years old.",
+                  "ja": "やく 5000ねん まえの ものです。",
+                  "reply": {
+                    "en": "5,000 years? That's older than my great-great-grandpa!",
+                    "ja": "5000ねん？ ぼくの ひいひいおじいちゃん より むかしだ！"
+                  }
+                },
+                {
+                  "en": "It's about 5,000 years old. That's really old!",
+                  "ja": "やく 5000ねん まえの ものです。すごく ふるいでしょ！",
+                  "reply": {
+                    "en": "Really old! I can't believe it!",
+                    "ja": "すごく ふるい！ しんじられない！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can you say it all in one sentence for the sign?",
+                "ja": "かんばんに かく ために、1つの ぶんで いえる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! This pot was made by people long ago.",
+                  "ja": "いいよ！ この どきは むかしの ひとたちが つくったものです。",
+                  "reply": {
+                    "en": "Perfect! I'll write that on the sign.",
+                    "ja": "ばっちり！ それを かんばんに かくね。"
+                  }
+                },
+                {
+                  "en": "Yes! This pot was made by people long ago, with clay and fire.",
+                  "ja": "うん！ この どきは むかしの ひとたちが ねんどと ひで つくったものです。",
+                  "reply": {
+                    "en": "Clay and fire! What a nice sign!",
+                    "ja": "ねんどと ひ！ すてきな かんばん！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "They used their hands, clay, and fire. They were so clever!",
+            "ja": "てと ねんどと ひを つかったんだね。すごく かしこかったんだ！"
+          }
         }
       },
       "recap": {
@@ -4793,12 +6018,165 @@
         ],
         "aiTask": {
           "goalJa": "リコが おきゃくさんの やくを するよ。おきゃくさんを はくぶつかんで あんない しよう。This was used for ～. や This was built / made / found ～. で てんじひんを せつめいし、しつもんにも こたえよう",
-          "starterEn": "Hello! Let's pretend I'm a visitor at the History Museum, and you're the guide. Can you tell me about this old clay pot? What was it used for?",
+          "starterEn": "Let's pretend I'm a visitor, and you're the guide. Hello! Is this the History Museum?",
           "targetExpressions": [
             "This was used for cooking about 5,000 years ago.",
             "Welcome to the History Museum. Please follow me.",
             "Do you have any questions? ― Yes! When was it found?"
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm a visitor, and you're the guide. Hello! Is this the History Museum?",
+                "ja": "わたしは おきゃくさんで、きみは ガイドって ことに しよう。こんにちは！ ここは れきし はくぶつかん ですか？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Welcome to the History Museum. Please follow me.",
+                  "ja": "はい！ れきし はくぶつかんへ ようこそ。ついて きて ください。",
+                  "reply": {
+                    "en": "OK! I'm right behind you.",
+                    "ja": "はい！ すぐ うしろに いますよ。"
+                  }
+                },
+                {
+                  "en": "Yes! Hello! Welcome to the History Museum. Please follow me.",
+                  "ja": "はい！ こんにちは！ れきし はくぶつかんへ ようこそ。ついて きて ください。",
+                  "reply": {
+                    "en": "Hello! What a big museum!",
+                    "ja": "こんにちは！ おおきな はくぶつかん！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh, look at this old pot! Tell me about it!",
+                "ja": "あっ、この ふるい つぼを みて！ おしえて ください！"
+              },
+              "answers": [
+                {
+                  "en": "This was used for cooking about 5,000 years ago.",
+                  "ja": "これは やく 5000ねん まえに りょうりに つかわれて いました。",
+                  "reply": {
+                    "en": "Cooking! I can imagine a warm soup in it.",
+                    "ja": "りょうり！ あたたかい スープが はいって いる ところが うかぶよ。"
+                  }
+                },
+                {
+                  "en": "It's a clay pot. This was used for cooking about 5,000 years ago.",
+                  "ja": "どきです。これは やく 5000ねん まえに りょうりに つかわれて いました。",
+                  "reply": {
+                    "en": "5,000 years! That's so old!",
+                    "ja": "5000ねん！ すごく むかしだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "That's so interesting. Now ask me something, like a real guide!",
+                "ja": "すごく おもしろい。こんどは ほんものの ガイド みたいに、わたしに なにか きいて！"
+              },
+              "answers": [
+                {
+                  "en": "Do you have any questions?",
+                  "ja": "なにか しつもんは ありますか？",
+                  "reply": {
+                    "en": "Yes, I do! I have one.",
+                    "ja": "はい、あります！ 1つ あるの。"
+                  }
+                },
+                {
+                  "en": "Do you have any questions? Please ask me anything!",
+                  "ja": "なにか しつもんは ありますか？ なんでも きいて ください！",
+                  "reply": {
+                    "en": "Yes! I have a question.",
+                    "ja": "はい！ しつもんが あります。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "When was the pot found?",
+                "ja": "その つぼは いつ みつかったの？"
+              },
+              "answers": [
+                {
+                  "en": "It was found near a river in the 20th century.",
+                  "ja": "20せいきに かわの ちかくで みつかりました。",
+                  "reply": {
+                    "en": "Near a river! Interesting.",
+                    "ja": "かわの ちかく！ おもしろいね。"
+                  }
+                },
+                {
+                  "en": "It was found near a river about 100 years ago.",
+                  "ja": "やく 100ねん まえに かわの ちかくで みつかりました。",
+                  "reply": {
+                    "en": "About 100 years ago? Not so long ago!",
+                    "ja": "やく 100ねん まえ？ そんなに むかしじゃ ないね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And what's this big picture? Is it a castle?",
+                "ja": "それに、この おおきな えは なに？ おしろ？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! This castle was built in 1600.",
+                  "ja": "はい！ この おしろは 1600ねんに たてられました。",
+                  "reply": {
+                    "en": "1600! It looks so strong.",
+                    "ja": "1600ねん！ すごく じょうぶ そう。"
+                  }
+                },
+                {
+                  "en": "Yes, it is. Please come this way!",
+                  "ja": "はい、そうです。こちらへ どうぞ！",
+                  "reply": {
+                    "en": "OK! I'm coming!",
+                    "ja": "はい！ いま いきます！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! I'm the guide. This is the old pot. Do you have any questions?",
+                "ja": "こんどは こうたい！ わたしが ガイド。これは ふるい つぼです。なにか しつもんは ありますか？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! When was it found?",
+                  "ja": "はい！ それは いつ みつかったんですか？",
+                  "reply": {
+                    "en": "It was found near a river. You're a good listener!",
+                    "ja": "かわの ちかくで みつかりました。よく きいて いたね！"
+                  }
+                },
+                {
+                  "en": "Yes! When was this castle built?",
+                  "ja": "はい！ この おしろは いつ たてられたんですか？",
+                  "reply": {
+                    "en": "It was built in 1600. You have a good memory!",
+                    "ja": "1600ねんに たてられました。よく おぼえて いるね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Listen! Old Tock is chiming. The second golden gear is in the map!",
+            "ja": "きいて！ オールド・トックが なってる。2つめの きんいろの ギアが ちずに はまったよ！"
+          }
         }
       },
       "recap": {
@@ -5309,12 +6687,149 @@
         ],
         "aiTask": {
           "goalJa": "キコが オールド・トックの やくを するよ。オールド・トックと いっしょに えほんを よもう。Where was she born? と きいたり、She was born in a small village. と こたえたり しよう",
-          "starterEn": "Tick, tock! Let's pretend I'm Old Tock. Welcome to the Biography Door. This is the story of Stella Moss. Look at the first page. Where was she born?",
+          "starterEn": "Let's pretend I'm Old Tock. Tick, tock! Look at this giant picture book! Who is the girl with the telescope?",
           "targetExpressions": [
             "She was born in a small village.",
             "Where was she born? ― She was born near the mountains.",
             "A biography is the story of a person's life."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Old Tock. Tick, tock! Look at this giant picture book! Who is the girl with the telescope?",
+                "ja": "わたしは オールド・トックって ことに しよう。チク、タク！ この おおきな えほんを みて！ ぼうえんきょうを もった おんなのこは だれ？"
+              },
+              "answers": [
+                {
+                  "en": "She's Stella Moss, an astronomer.",
+                  "ja": "てんもんがくしゃの ステラ・モス だよ。",
+                  "reply": {
+                    "en": "That's right! She loved the stars.",
+                    "ja": "そのとおり！ ほしが だいすき だったの。"
+                  }
+                },
+                {
+                  "en": "I don't know. Let's read the book!",
+                  "ja": "わからない。えほんを よもう！",
+                  "reply": {
+                    "en": "Good idea! It says she's Stella Moss, an astronomer.",
+                    "ja": "いい かんがえ！ てんもんがくしゃの ステラ・モス だって かいて あるよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "This book tells the story of her whole life. Do you know what this kind of book is called?",
+                "ja": "この ほんは ステラの いっしょうの おはなしなの。こういう ほんを なんて いうか しってる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! A biography. A biography is the story of a person's life.",
+                  "ja": "うん！ でんき だよ。でんきは ひとの いっしょうの おはなし なんだ。",
+                  "reply": {
+                    "en": "That's right! You know a lot.",
+                    "ja": "そのとおり！ よく しってるね。"
+                  }
+                },
+                {
+                  "en": "I think so! A biography is the story of a person's life.",
+                  "ja": "しってると おもう！ でんきは ひとの いっしょうの おはなし だよね。",
+                  "reply": {
+                    "en": "Yes! Stella's story is made up, but it feels real.",
+                    "ja": "うん！ ステラの おはなしは つくりばなし だけど、ほんとうの こと みたい。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Ask me a question about Stella!",
+                "ja": "ステラの こと、しつもん して！"
+              },
+              "answers": [
+                {
+                  "en": "Where was she born?",
+                  "ja": "ステラは どこで うまれたの？",
+                  "reply": {
+                    "en": "Good question! Turn the page and look.",
+                    "ja": "いい しつもん！ ページを めくって みて。"
+                  }
+                },
+                {
+                  "en": "When was she born?",
+                  "ja": "ステラは いつ うまれたの？",
+                  "reply": {
+                    "en": "The book doesn't say! But look at the next page.",
+                    "ja": "ほんには かいて ないの！ でも つぎの ページを みて。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at this page. Where was she born?",
+                "ja": "この ページを みて。ステラは どこで うまれたの？"
+              },
+              "answers": [
+                {
+                  "en": "She was born in a small village.",
+                  "ja": "ちいさな むらで うまれたんだよ。",
+                  "reply": {
+                    "en": "Yes! A small village with lots of sheep.",
+                    "ja": "そう！ ひつじが たくさん いる ちいさな むら。"
+                  }
+                },
+                {
+                  "en": "She was born near the mountains.",
+                  "ja": "やまの ちかくで うまれたんだよ。",
+                  "reply": {
+                    "en": "Yes! Her village was near the mountains.",
+                    "ja": "そう！ ステラの むらは やまの ちかくに あったの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "There were no city lights there. What do you think she saw at night?",
+                "ja": "そこには まちの あかりが なかったの。よるに なにが みえたと おもう？"
+              },
+              "answers": [
+                {
+                  "en": "So many stars! The sky was full of them.",
+                  "ja": "ほしが すごく たくさん！ そらが ほしで いっぱい だったんだね。",
+                  "reply": {
+                    "en": "Yes! Like a big sparkly blanket.",
+                    "ja": "そう！ キラキラの おおきな もうふ みたいに。"
+                  }
+                },
+                {
+                  "en": "I think she saw the moon and many stars.",
+                  "ja": "つきと たくさんの ほしが みえたと おもう。",
+                  "reply": {
+                    "en": "Yes! The moon was so bright there.",
+                    "ja": "そう！ そこでは つきが とても あかるかったの。"
+                  }
+                },
+                {
+                  "en": "I think she saw 〇〇.",
+                  "ja": "〇〇 が みえたと おもう。",
+                  "reply": {
+                    "en": "Maybe! The night sky was so beautiful.",
+                    "ja": "そうかも！ よぞらは とても きれい だったの。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Tick, tock! Let's read the next page together!",
+            "ja": "チク、タク！ いっしょに つぎの ページを よもう！"
+          }
         }
       },
       "recap": {
@@ -5792,12 +7307,149 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが オールド・トックの やくを するよ。オールド・トックに ステラの こども じだいの ことを はなそう。When she was ten, ～. を つかって、じぶんが 小さい ときに すきだった ことも いって みよう",
-          "starterEn": "Tick, tock! Let's pretend I'm Old Tock. Look at Stella on the roof. What did she love when she was ten? And what did you love when you were little?",
+          "starterEn": "Let's pretend I'm Old Tock. Tick, tock! Look, Stella is on the roof. What is she holding?",
           "targetExpressions": [
             "When she was ten, she loved looking at stars.",
             "What did she do when she was ten? ― She made a telescope.",
             "She made it from old glasses lenses."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Old Tock. Tick, tock! Look, Stella is on the roof. What is she holding?",
+                "ja": "ぼくは オールド・トックって ことに しよう。チク、タク！ みて、ステラが やねの うえに いるよ。なにを もってる？"
+              },
+              "answers": [
+                {
+                  "en": "It's a telescope!",
+                  "ja": "ぼうえんきょう だよ！",
+                  "reply": {
+                    "en": "Yes! A little paper telescope.",
+                    "ja": "そう！ ちいさな かみの ぼうえんきょう。"
+                  }
+                },
+                {
+                  "en": "I think it's a telescope.",
+                  "ja": "ぼうえんきょう だと おもう。",
+                  "reply": {
+                    "en": "Good eyes! It's a paper telescope.",
+                    "ja": "よく みてるね！ かみの ぼうえんきょう だよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Tell me about her. What did she love when she was ten?",
+                "ja": "ステラの こと おしえて。10さいの とき、なにが だいすき だったの？"
+              },
+              "answers": [
+                {
+                  "en": "When she was ten, she loved looking at stars.",
+                  "ja": "10さいの とき、ステラは ほしを みるのが だいすき だったの。",
+                  "reply": {
+                    "en": "Stars! What a beautiful hobby!",
+                    "ja": "ほし！ すてきな しゅみ だね！"
+                  }
+                },
+                {
+                  "en": "When she was ten, she loved looking at stars every night.",
+                  "ja": "10さいの とき、ステラは まいばん ほしを みるのが だいすき だったの。",
+                  "reply": {
+                    "en": "Every night? She never got tired!",
+                    "ja": "まいばん？ ぜんぜん あきなかったんだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Ask me a question about Stella!",
+                "ja": "ステラの こと、しつもん して！"
+              },
+              "answers": [
+                {
+                  "en": "What did she do when she was ten?",
+                  "ja": "10さいの とき、ステラは なにを したの？",
+                  "reply": {
+                    "en": "She did something amazing! Turn the page.",
+                    "ja": "すごい ことを したんだ！ ページを めくって。"
+                  }
+                },
+                {
+                  "en": "Did she buy the telescope?",
+                  "ja": "ステラは ぼうえんきょうを かったの？",
+                  "reply": {
+                    "en": "No, she didn't! Turn the page and see.",
+                    "ja": "ううん、かわなかったんだ！ ページを めくって みて。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at this page. What did she do?",
+                "ja": "この ページを みて。ステラは なにを したの？"
+              },
+              "answers": [
+                {
+                  "en": "She made a telescope.",
+                  "ja": "ぼうえんきょうを つくったんだ。",
+                  "reply": {
+                    "en": "Yes! All by herself!",
+                    "ja": "そう！ ぜんぶ ひとりで！"
+                  }
+                },
+                {
+                  "en": "She made a telescope. She made it from old glasses lenses.",
+                  "ja": "ぼうえんきょうを つくったんだ。ふるい めがねの レンズで つくったの。",
+                  "reply": {
+                    "en": "Yes! Old glasses became a telescope!",
+                    "ja": "そう！ ふるい めがねが ぼうえんきょうに なったんだ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "When I was a little clock, I loved ticking loudly! What did you love when you were little?",
+                "ja": "ぼくは ちいさな とけいの とき、おおきな おとで チクタク するのが だいすき だったよ！ きみは ちいさい とき、なにが だいすき だった？"
+              },
+              "answers": [
+                {
+                  "en": "When I was little, I loved drawing pictures.",
+                  "ja": "ちいさい とき、えを かくのが だいすき だったよ。",
+                  "reply": {
+                    "en": "Drawing! Maybe you'll be an artist someday.",
+                    "ja": "えを かくの！ いつか がかに なるかもね。"
+                  }
+                },
+                {
+                  "en": "When I was little, I loved playing in the park.",
+                  "ja": "ちいさい とき、こうえんで あそぶのが だいすき だったよ。",
+                  "reply": {
+                    "en": "The park! Running and jumping is so fun!",
+                    "ja": "こうえん！ はしったり とんだり するのって たのしいよね！"
+                  }
+                },
+                {
+                  "en": "When I was little, I loved 〇〇.",
+                  "ja": "ちいさい とき、〇〇 が だいすき だったよ。",
+                  "reply": {
+                    "en": "That sounds fun! Thank you for telling me.",
+                    "ja": "たのしそう！ おしえて くれて ありがとう。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Tick, tock! Little dreams can grow big, just like Stella's!",
+            "ja": "チク、タク！ ちいさな ゆめも、ステラ みたいに おおきく なるんだね！"
+          }
         }
       },
       "recap": {
@@ -6275,12 +7927,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルが オールド・トックの やくを するよ。オールド・トックに ステラが どうやって かがくしゃに なったか せつめい しよう。She studied hard and became a scientist. と so を つかって はなそう",
-          "starterEn": "Tick, tock! Let's pretend I'm Old Tock. Stella grew up fast, didn't she? How did she become a scientist? Tell me about her books and her hard work.",
+          "starterEn": "Let's pretend I'm Old Tock. Tick, tock! Look, Stella is carrying so many books! Tell me about them.",
           "targetExpressions": [
             "She studied hard and became a scientist.",
             "Her family was poor, so she borrowed books from the library.",
             "In 1920, she became an astronomer."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Old Tock. Tick, tock! Look, Stella is carrying so many books! Tell me about them.",
+                "ja": "ぼくは オールド・トックって ことに しよう。チク、タク！ みて、ステラが ほんを すごく たくさん はこんでる！ その ほんの こと、おしえて。"
+              },
+              "answers": [
+                {
+                  "en": "Her family was poor, so she borrowed books from the library.",
+                  "ja": "ステラの いえは まずしかったから、としょかんで ほんを かりたの。",
+                  "reply": {
+                    "en": "Right! The library was her favorite place.",
+                    "ja": "そのとおり！ としょかんは ステラの だいすきな ばしょ だったんだ。"
+                  }
+                },
+                {
+                  "en": "Her family was poor, so she borrowed books from the library every week.",
+                  "ja": "ステラの いえは まずしかったから、まいしゅう としょかんで ほんを かりたの。",
+                  "reply": {
+                    "en": "Every week! She loved reading.",
+                    "ja": "まいしゅう！ よむのが だいすき だったんだね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "She read so many books! What happened next?",
+                "ja": "ほんを すごく たくさん よんだんだね！ それから どう なったの？"
+              },
+              "answers": [
+                {
+                  "en": "She studied hard and became a scientist.",
+                  "ja": "いっしょうけんめい べんきょう して、かがくしゃに なったの。",
+                  "reply": {
+                    "en": "Yes! Hard work helped her dream come true.",
+                    "ja": "そう！ がんばった から ゆめが かなったんだ。"
+                  }
+                },
+                {
+                  "en": "She studied hard and became a scientist. I want to be like her!",
+                  "ja": "いっしょうけんめい べんきょう して、かがくしゃに なったの。わたしも ステラ みたいに なりたい！",
+                  "reply": {
+                    "en": "You can! Let's learn a lot together!",
+                    "ja": "なれるよ！ いっしょに たくさん まなぼう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Ask me what kind of scientist she became!",
+                "ja": "ステラが どんな かがくしゃに なったか、きいて みて！"
+              },
+              "answers": [
+                {
+                  "en": "What kind of scientist did she become?",
+                  "ja": "どんな かがくしゃに なったの？",
+                  "reply": {
+                    "en": "An astronomer! Look at the date on this page!",
+                    "ja": "てんもんがくしゃ！ この ページの ひづけを みて！"
+                  }
+                },
+                {
+                  "en": "Did she study the stars?",
+                  "ja": "ほしの けんきゅうを したの？",
+                  "reply": {
+                    "en": "Yes! She became an astronomer. Look at the date on this page!",
+                    "ja": "そう！ てんもんがくしゃに なったんだ。この ページの ひづけを みて！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What year does it say?",
+                "ja": "なんねんって かいて ある？"
+              },
+              "answers": [
+                {
+                  "en": "In 1920, she became an astronomer.",
+                  "ja": "1920ねんに、ステラは てんもんがくしゃに なったんだ。",
+                  "reply": {
+                    "en": "That's right! A big day for Stella!",
+                    "ja": "そのとおり！ ステラに とって だいじな ひ だね！"
+                  }
+                },
+                {
+                  "en": "It says 1920. In 1920, she became an astronomer.",
+                  "ja": "1920ねんって かいて ある。1920ねんに、ステラは てんもんがくしゃに なったんだ。",
+                  "reply": {
+                    "en": "Yes! Her dream came true that year.",
+                    "ja": "そう！ その としに ゆめが かなったんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "She worked at an observatory. Do you know what an observatory is?",
+                "ja": "ステラは てんもんだいで はたらいたんだ。てんもんだいって なにか しってる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! It's a building with very big telescopes.",
+                  "ja": "うん！ とても おおきな ぼうえんきょうが ある たてもの だよ。",
+                  "reply": {
+                    "en": "That's right! Scientists watch the sky from there.",
+                    "ja": "そのとおり！ かがくしゃは そこから そらを みるんだ。"
+                  }
+                },
+                {
+                  "en": "No. What is it?",
+                  "ja": "ううん。なに？",
+                  "reply": {
+                    "en": "It's a building with big telescopes. Scientists watch the sky from there.",
+                    "ja": "おおきな ぼうえんきょうが ある たてもの だよ。かがくしゃは そこから そらを みるんだ。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Tick, tock! Let's visit an observatory someday!",
+            "ja": "チク、タク！ いつか てんもんだいに いって みよう！"
+          }
         }
       },
       "recap": {
@@ -6775,12 +8556,149 @@
         ],
         "aiTask": {
           "goalJa": "リコが ステラ・モスの やくを するよ。ステラ・モスに こまった ときの はなしを きこう。What did you do? と きいて、さいごに Many people said no, but you never gave up. と つたえよう",
-          "starterEn": "Hello! Let's pretend I'm Stella Moss. My first telescope broke into pieces one windy night. I was so sad. Can you guess what I did next?",
+          "starterEn": "Let's pretend I'm Stella Moss, and you're a reporter. Ask me about my hardest days!",
           "targetExpressions": [
             "Many people said no, but she never gave up.",
             "Her first telescope broke. ― What did she do?",
             "She tried again and built a new one."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Stella Moss, and you're a reporter. Ask me about my hardest days!",
+                "ja": "わたしは ステラ・モスで、きみは きしゃって ことに しよう。わたしの いちばん つらかった ころの こと、きいて！"
+              },
+              "answers": [
+                {
+                  "en": "What was your hardest day?",
+                  "ja": "いちばん つらかった ひは いつ？",
+                  "reply": {
+                    "en": "The day my first telescope broke. I was so sad.",
+                    "ja": "さいしょの ぼうえんきょうが こわれた ひ。すごく かなしかったわ。"
+                  }
+                },
+                {
+                  "en": "Was it hard to be a scientist?",
+                  "ja": "かがくしゃに なるのは たいへん だった？",
+                  "reply": {
+                    "en": "Yes. Some people said girls can't be scientists. And my first telescope broke.",
+                    "ja": "ええ。おんなのこは かがくしゃに なれないって いう ひとも いたの。それに さいしょの ぼうえんきょうも こわれたわ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now write it for your readers. What happened to my first telescope?",
+                "ja": "じゃあ、よむ ひとの ために かいて。わたしの さいしょの ぼうえんきょうは どう なった？"
+              },
+              "answers": [
+                {
+                  "en": "Her first telescope broke.",
+                  "ja": "ステラの さいしょの ぼうえんきょうは こわれました。",
+                  "reply": {
+                    "en": "Yes. It broke into pieces.",
+                    "ja": "ええ。ばらばらに なったの。"
+                  }
+                },
+                {
+                  "en": "Her first telescope broke. What did she do?",
+                  "ja": "ステラの さいしょの ぼうえんきょうは こわれました。ステラは どう したでしょう？",
+                  "reply": {
+                    "en": "Ha ha! That's a good question for your readers.",
+                    "ja": "あはは！ よむ ひとへの いい しつもん ね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Do you want to ask me something?",
+                "ja": "わたしに なにか ききたい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! What did you do?",
+                  "ja": "うん！ あなたは どう したの？",
+                  "reply": {
+                    "en": "I tried again and built a new one. It was even better!",
+                    "ja": "もう いちど ちょうせん して、あたらしいのを つくったの。まえより もっと よかったわ！"
+                  }
+                },
+                {
+                  "en": "Yes! Were you sad?",
+                  "ja": "うん！ かなしかった？",
+                  "reply": {
+                    "en": "Yes, I was. But I tried again and built a new one!",
+                    "ja": "ええ、かなしかったわ。でも もう いちど ちょうせん して、あたらしいのを つくったの！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Write that for your readers, too. What did I do?",
+                "ja": "それも よむ ひとの ために かいて。わたしは どう した？"
+              },
+              "answers": [
+                {
+                  "en": "She tried again and built a new one.",
+                  "ja": "ステラは もう いちど ちょうせん して、あたらしいのを つくりました。",
+                  "reply": {
+                    "en": "Yes! And it was even better.",
+                    "ja": "ええ！ しかも もっと よかったの。"
+                  }
+                },
+                {
+                  "en": "She tried again and built a new one. It was even better!",
+                  "ja": "ステラは もう いちど ちょうせん して、あたらしいのを つくりました。まえより もっと よかったのです！",
+                  "reply": {
+                    "en": "That's right! I was so proud.",
+                    "ja": "そのとおり！ とても ほこらしかったわ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Many people said no to me. How will you end your story?",
+                "ja": "たくさんの ひとが わたしに だめって いったの。きじの さいごは どう する？"
+              },
+              "answers": [
+                {
+                  "en": "Many people said no, but she never gave up.",
+                  "ja": "たくさんの ひとが だめと いったけど、ステラは ぜったいに あきらめませんでした。",
+                  "reply": {
+                    "en": "I love that ending!",
+                    "ja": "その さいご、すてき！"
+                  }
+                },
+                {
+                  "en": "Many people said no, but she never gave up. She is my hero!",
+                  "ja": "たくさんの ひとが だめと いったけど、ステラは ぜったいに あきらめませんでした。ステラは わたしの ヒーローです！",
+                  "reply": {
+                    "en": "Your hero? That makes me so happy!",
+                    "ja": "あなたの ヒーロー？ すごく うれしいわ！"
+                  }
+                },
+                {
+                  "en": "Many people said no, but you never gave up!",
+                  "ja": "たくさんの ひとが だめと いったけど、あなたは ぜったいに あきらめなかったね！",
+                  "reply": {
+                    "en": "That means a lot to me!",
+                    "ja": "そう いって もらえて すごく うれしい！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Everyone has hard days. Never giving up is a kind of power!",
+            "ja": "だれにでも つらい ひは あるわ。あきらめない ことは 1つの ちからなの！"
+          }
         }
       },
       "recap": {
@@ -7281,12 +9199,173 @@
         ],
         "aiTask": {
           "goalJa": "キコが オールド・トックの やくを するよ。オールド・トックに ステラの 一生を 5つの 文で しょうかい しよう。was born・became・is famous for を つかって じゅんばんに はなそう",
-          "starterEn": "Tick, tock! Let's pretend I'm Old Tock. You read the whole picture book. Now, tell me Stella's life in five sentences. Where do you want to start?",
+          "starterEn": "Let's pretend I'm Old Tock. Tick, tock! Can you tell Stella's whole life in five sentences?",
           "targetExpressions": [
             "She was born in a small village. She became a scientist. She is famous for finding a comet.",
             "In 1931, she discovered a comet.",
             "Later, she opened a free star school for children."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Old Tock. Tick, tock! Can you tell Stella's whole life in five sentences?",
+                "ja": "わたしは オールド・トックって ことに しよう。チク、タク！ ステラの いっしょうを 5つの ぶんで しょうかい できる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I can do it.",
+                  "ja": "うん！ できるよ。",
+                  "reply": {
+                    "en": "Wonderful! Let's start.",
+                    "ja": "すばらしい！ はじめよう。"
+                  }
+                },
+                {
+                  "en": "Sure! Let's try together.",
+                  "ja": "いいよ！ いっしょに やって みよう。",
+                  "reply": {
+                    "en": "OK! I'll count the sentences.",
+                    "ja": "よし！ わたしが ぶんを かぞえるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Tell me the first three sentences!",
+                "ja": "さいしょの 3つの ぶんを いって！"
+              },
+              "answers": [
+                {
+                  "en": "She was born in a small village. She became a scientist. She is famous for finding a comet.",
+                  "ja": "ステラは ちいさな むらで うまれました。かがくしゃに なりました。すいせいを みつけた ことで ゆうめいです。",
+                  "reply": {
+                    "en": "Three sentences! Very nice.",
+                    "ja": "3つの ぶん！ とても いいね。"
+                  }
+                },
+                {
+                  "en": "She was born in a small village. She became an astronomer. She is famous for finding a comet.",
+                  "ja": "ステラは ちいさな むらで うまれました。てんもんがくしゃに なりました。すいせいを みつけた ことで ゆうめいです。",
+                  "reply": {
+                    "en": "Yes! An astronomer is a scientist, too.",
+                    "ja": "そう！ てんもんがくしゃも かがくしゃ だね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Tell me more about the comet. When did she find it?",
+                "ja": "すいせいの こと、もっと おしえて。いつ みつけたの？"
+              },
+              "answers": [
+                {
+                  "en": "In 1931, she discovered a comet.",
+                  "ja": "1931ねんに、ステラは すいせいを はっけん しました。",
+                  "reply": {
+                    "en": "Yes! People named it Moss's Comet.",
+                    "ja": "そう！ みんなは それを モスすいせいと よんだの。"
+                  }
+                },
+                {
+                  "en": "In 1931, she discovered a comet. It was named Moss's Comet.",
+                  "ja": "1931ねんに、ステラは すいせいを はっけん しました。それは モスすいせいと なづけられました。",
+                  "reply": {
+                    "en": "Right! Her name is in the sky!",
+                    "ja": "そのとおり！ ステラの なまえが そらに あるの！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now the last sentence. What did she do later? It was for children.",
+                "ja": "さいごの ぶんだよ。その あと ステラは なにを したの？ こどもの ための ことだよ。"
+              },
+              "answers": [
+                {
+                  "en": "Later, she opened a free star school for children.",
+                  "ja": "その あと、こどもの ための むりょうの ほしの がっこうを ひらきました。",
+                  "reply": {
+                    "en": "Yes! Kids came to look at the stars.",
+                    "ja": "そう！ こどもたちが ほしを みに きたの。"
+                  }
+                },
+                {
+                  "en": "Later, she opened a free star school for children. How kind!",
+                  "ja": "その あと、こどもの ための むりょうの ほしの がっこうを ひらきました。なんて やさしいんだろう！",
+                  "reply": {
+                    "en": "So kind! The kids loved it.",
+                    "ja": "ほんとうに やさしいね！ こどもたちは だいすき だったの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "That's five sentences! Which part of her life do you like the best?",
+                "ja": "これで 5つの ぶん！ ステラの いっしょうで どこが いちばん すき？"
+              },
+              "answers": [
+                {
+                  "en": "I like the star school because she helped children.",
+                  "ja": "ほしの がっこうが すき。こどもたちを たすけたから。",
+                  "reply": {
+                    "en": "Me too! She shared the stars with everyone.",
+                    "ja": "わたしも！ みんなと ほしを わかちあったんだね。"
+                  }
+                },
+                {
+                  "en": "I like the comet part because it's exciting!",
+                  "ja": "すいせいの ところが すき。わくわく するから！",
+                  "reply": {
+                    "en": "Yes! Finding a comet is so exciting!",
+                    "ja": "うん！ すいせいを みつけるなんて すごく わくわく する！"
+                  }
+                },
+                {
+                  "en": "I like 〇〇 the best.",
+                  "ja": "〇〇 が いちばん すき。",
+                  "reply": {
+                    "en": "Nice choice!",
+                    "ja": "いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Listen! Click! Something is shining in the Time Map! What is it?",
+                "ja": "きいて！ カチッ！ ときの ちずで なにかが ひかってる！ なにかな？"
+              },
+              "answers": [
+                {
+                  "en": "It's the third golden gear!",
+                  "ja": "3つめの きんいろの ギアだ！",
+                  "reply": {
+                    "en": "Yes! Three gears now!",
+                    "ja": "そう！ これで ギアが 3つ！"
+                  }
+                },
+                {
+                  "en": "The third golden gear! Look!",
+                  "ja": "3つめの きんいろの ギア！ みて！",
+                  "reply": {
+                    "en": "Yes! It's so shiny!",
+                    "ja": "うん！ すごく ピカピカ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Tick, tock! Only three more gears to find!",
+            "ja": "チク、タク！ あと ギアは 3つ だけ！"
+          }
         }
       },
       "recap": {
@@ -7784,12 +9863,149 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが ニブ先生の やくを するよ。ニブ先生に ウィロー・ヒルの ねんぴょうを せつめい しよう。First, Then, After that, Finally を つかって じゅんばんに いおう",
-          "starterEn": "Squeak! Let's pretend I'm Professor Nib. Here is the timeline of Willow Hill. Can you explain it to me in order? Start with the word First.",
+          "starterEn": "Let's pretend I'm Professor Nib. Squeak! I'm a historian. This is the timeline of Willow Hill! What do you want to know?",
           "targetExpressions": [
             "First, the bridge was built in 1900. Then, the station opened in 1920.",
             "After that, a market was built in 1950.",
             "Finally, the new park opened in 1985."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Professor Nib. Squeak! I'm a historian. This is the timeline of Willow Hill! What do you want to know?",
+                "ja": "ぼくは ニブせんせいって ことに しよう。チュー！ ぼくは れきしか。これは ウィロー・ヒルの ねんぴょう だよ！ なにが しりたい？"
+              },
+              "answers": [
+                {
+                  "en": "What's a historian?",
+                  "ja": "れきしかって なに？",
+                  "reply": {
+                    "en": "A person who studies history! Like me.",
+                    "ja": "れきしを しらべる ひと だよ！ ぼくみたいにね。"
+                  }
+                },
+                {
+                  "en": "Wow, a long scroll! What's on it?",
+                  "ja": "わあ、ながい まきもの！ なにが かいて あるの？",
+                  "reply": {
+                    "en": "Important events in Willow Hill, from old to new!",
+                    "ja": "ウィロー・ヒルの だいじな できごと。ふるい じゅんに ならんでるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can you read the first two events in order?",
+                "ja": "さいしょの 2つの できごとを じゅんばんに よめる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! First, the bridge was built in 1900. Then, the station opened in 1920.",
+                  "ja": "いいよ！ まず、1900ねんに はしが つくられました。つぎに、1920ねんに えきが できました。",
+                  "reply": {
+                    "en": "Perfect order! Squeak!",
+                    "ja": "かんぺきな じゅんばん！ チュー！"
+                  }
+                },
+                {
+                  "en": "Yes! First, the bridge was built in 1900. Then, the station opened in 1920. Easy!",
+                  "ja": "うん！ まず、1900ねんに はしが つくられました。つぎに、1920ねんに えきが できました。かんたん！",
+                  "reply": {
+                    "en": "Ha ha! You read it so well!",
+                    "ja": "あはは！ すごく じょうずに よめたね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What comes next on the scroll?",
+                "ja": "まきものの つぎは なに？"
+              },
+              "answers": [
+                {
+                  "en": "After that, a market was built in 1950.",
+                  "ja": "その あと、1950ねんに いちばが つくられました。",
+                  "reply": {
+                    "en": "Yes! People bought fish and vegetables there.",
+                    "ja": "そう！ みんな そこで さかなや やさいを かったんだ。"
+                  }
+                },
+                {
+                  "en": "After that, a market was built in 1950. People bought food there.",
+                  "ja": "その あと、1950ねんに いちばが つくられました。みんな そこで たべものを かいました。",
+                  "reply": {
+                    "en": "Right! I love the cheese there!",
+                    "ja": "そのとおり！ ぼく、そこの チーズが だいすき！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And the last one?",
+                "ja": "それで、さいごは？"
+              },
+              "answers": [
+                {
+                  "en": "Finally, the new park opened in 1985.",
+                  "ja": "さいごに、1985ねんに あたらしい こうえんが できました。",
+                  "reply": {
+                    "en": "Yes! It has a big pond!",
+                    "ja": "そう！ おおきな いけが あるんだ！"
+                  }
+                },
+                {
+                  "en": "Finally, the new park opened in 1985. It has a big pond!",
+                  "ja": "さいごに、1985ねんに あたらしい こうえんが できました。おおきな いけが あります！",
+                  "reply": {
+                    "en": "Yes! Ducks swim there every day.",
+                    "ja": "そう！ まいにち カモが およいで いるよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Which place do you want to visit in Willow Hill?",
+                "ja": "ウィロー・ヒルで どこに いって みたい？"
+              },
+              "answers": [
+                {
+                  "en": "I want to visit the market because I like food!",
+                  "ja": "いちばに いきたい。たべものが すき だから！",
+                  "reply": {
+                    "en": "Me too! Let's eat cheese there!",
+                    "ja": "ぼくも！ そこで チーズを たべよう！"
+                  }
+                },
+                {
+                  "en": "I want to visit the park because it has a big pond.",
+                  "ja": "こうえんに いきたい。おおきな いけが ある から。",
+                  "reply": {
+                    "en": "Let's feed the ducks together!",
+                    "ja": "いっしょに カモに えさを あげよう！"
+                  }
+                },
+                {
+                  "en": "I want to visit the 〇〇.",
+                  "ja": "〇〇 に いって みたい。",
+                  "reply": {
+                    "en": "Good choice! Let's go there someday.",
+                    "ja": "いいね！ いつか いって みよう。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "A timeline helps us see history step by step. Squeak!",
+            "ja": "ねんぴょうが あると、れきしが じゅんばんに よく わかるね。チュー！"
+          }
         }
       },
       "recap": {
@@ -8291,12 +10507,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルが げきじょうの あんないの ひとの やくを するよ。げきじょうの あんないの ひとに おくれた ことを あやまろう。When we arrived, the show had already started. で なにが おきて いたか せつめい しよう",
-          "starterEn": "Shh! Let's pretend I work at the Time Theater. Oh, you're late! What happened? Was the show still at the beginning when you arrived?",
+          "starterEn": "Let's pretend I'm the usher at the Time Theater. Shh! The show is on. Can I help you?",
           "targetExpressions": [
             "When we arrived, the show had already started.",
             "Sorry we're late. ― Don't worry. Come in quietly.",
             "The lights had already gone down."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm the usher at the Time Theater. Shh! The show is on. Can I help you?",
+                "ja": "ぼくは ときの げきじょうの あんないの ひとって ことに しよう。シーッ！ いま ショーの さいちゅう だよ。どう しましたか？"
+              },
+              "answers": [
+                {
+                  "en": "Sorry we're late.",
+                  "ja": "おくれて ごめんなさい。",
+                  "reply": {
+                    "en": "Don't worry. Come in quietly.",
+                    "ja": "だいじょうぶ。しずかに はいって ください。"
+                  }
+                },
+                {
+                  "en": "Sorry we're late. Can we still go in?",
+                  "ja": "おくれて ごめんなさい。まだ はいれますか？",
+                  "reply": {
+                    "en": "Yes, you can. Just come in quietly.",
+                    "ja": "はい、はいれますよ。しずかに はいって くださいね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why are you late?",
+                "ja": "どうして おくれたの？"
+              },
+              "answers": [
+                {
+                  "en": "Because we stopped at too many clocks.",
+                  "ja": "とけいの ところで なんども とまっちゃったから。",
+                  "reply": {
+                    "en": "Ha ha! There are many clocks in this corridor.",
+                    "ja": "あはは！ この かいろうには とけいが たくさん あるからね。"
+                  }
+                },
+                {
+                  "en": "I'm sorry. We got lost in the corridor.",
+                  "ja": "ごめんなさい。かいろうで まよっちゃったの。",
+                  "reply": {
+                    "en": "It's a long corridor. That happens!",
+                    "ja": "ながい かいろう だからね。よく ある ことだよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Your friend is just arriving. Tell your friend what happened!",
+                "ja": "きみの ともだちが いま ついたよ。なにが あったか ともだちに おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "When we arrived, the show had already started.",
+                  "ja": "ぼくたちが ついた とき、ショーは もう はじまって いたよ。",
+                  "reply": {
+                    "en": "That's right. The pianist is playing now.",
+                    "ja": "そのとおり。いま ピアニストが ひいて いるよ。"
+                  }
+                },
+                {
+                  "en": "When we arrived, the show had already started. Let's hurry!",
+                  "ja": "ぼくたちが ついた とき、ショーは もう はじまって いたよ。いそごう！",
+                  "reply": {
+                    "en": "Yes, but walk slowly in the theater.",
+                    "ja": "うん、でも げきじょうの なかでは ゆっくり あるいてね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "When you came in, was it bright?",
+                "ja": "きみたちが はいった とき、あかるかった？"
+              },
+              "answers": [
+                {
+                  "en": "No. The lights had already gone down.",
+                  "ja": "ううん。あかりは もう くらく なって いたよ。",
+                  "reply": {
+                    "en": "Right. Watch your step.",
+                    "ja": "そのとおり。あしもとに きを つけてね。"
+                  }
+                },
+                {
+                  "en": "No, it was dark. The lights had already gone down.",
+                  "ja": "ううん、くらかったよ。あかりは もう くらく なって いたの。",
+                  "reply": {
+                    "en": "Right. Let's tiptoe to our seats.",
+                    "ja": "そうだね。つまさきで せきまで いこう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're the usher, and I'm late. Sorry we're late!",
+                "ja": "こんどは こうたい！ きみが あんないの ひとで、ぼくが おくれた ひと。おくれて ごめんなさい！"
+              },
+              "answers": [
+                {
+                  "en": "Don't worry. Come in quietly.",
+                  "ja": "だいじょうぶ。しずかに はいって ください。",
+                  "reply": {
+                    "en": "Thank you! I'll tiptoe to my seat.",
+                    "ja": "ありがとう！ つまさきで せきまで いくね。"
+                  }
+                },
+                {
+                  "en": "Don't worry. Come in quietly. Your seat is over there.",
+                  "ja": "だいじょうぶ。しずかに はいって ください。せきは あちらです。",
+                  "reply": {
+                    "en": "Over there? Thank you! I'll tiptoe.",
+                    "ja": "あちら？ ありがとう！ つまさきで いくね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Next time, let's leave earlier!",
+            "ja": "つぎは もっと はやく でかけようね！"
+          }
         }
       },
       "recap": {
@@ -8793,12 +11138,149 @@
         ],
         "aiTask": {
           "goalJa": "リコが ニブ先生の やくを するよ。ニブ先生と てつどうの まえと あとを くらべよう。Before the train was built, ～. / After the railway opened, ～. を つかって はなそう",
-          "starterEn": "Squeak! Let's pretend I'm Professor Nib. Welcome to the railway room. Long ago, there were no trains between these towns. How was the trip before and after the railway?",
+          "starterEn": "Let's pretend I'm Professor Nib. Squeak! Welcome to the railway room! Look at this model train. Do you like trains?",
           "targetExpressions": [
             "Before the train was built, the trip took ten days.",
             "After the railway opened, the trip took only one day.",
             "Japan's first railway opened in 1872."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Professor Nib. Squeak! Welcome to the railway room! Look at this model train. Do you like trains?",
+                "ja": "わたしは ニブせんせいって ことに しよう。チュー！ てつどうの へやへ ようこそ！ この もけいの きしゃを みて。きしゃは すき？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I love steam trains!",
+                  "ja": "うん！ じょうき きかんしゃ だいすき！",
+                  "reply": {
+                    "en": "Me too! Choo, choo!",
+                    "ja": "わたしも！ シュッシュ ポッポ！"
+                  }
+                },
+                {
+                  "en": "Yes! This model is so cool!",
+                  "ja": "うん！ この もけい、すごく かっこいい！",
+                  "reply": {
+                    "en": "Thank you! I made it myself.",
+                    "ja": "ありがとう！ じぶんで つくったの。"
+                  }
+                },
+                {
+                  "en": "Not really, but this one looks fun!",
+                  "ja": "あまり。でも これは たのしそう！",
+                  "reply": {
+                    "en": "Ha ha! It's a very fun train.",
+                    "ja": "あはは！ とても たのしい きしゃ なのよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Long ago, people walked over the mountains between the two towns. How long did the trip take?",
+                "ja": "むかしは、2つの まちの あいだの やまを あるいて こえたの。たびに どのくらい かかった？"
+              },
+              "answers": [
+                {
+                  "en": "Before the train was built, the trip took ten days.",
+                  "ja": "きしゃが できる まえは、たびに 10にち かかったんだよ。",
+                  "reply": {
+                    "en": "Yes! Ten long days of walking.",
+                    "ja": "そう！ ながい ながい 10にちの あるき たび。"
+                  }
+                },
+                {
+                  "en": "I think before the train was built, the trip took ten days.",
+                  "ja": "きしゃが できる まえは、たびに 10にち かかったと おもう。",
+                  "reply": {
+                    "en": "That's right! Ten days on foot.",
+                    "ja": "そのとおり！ あるいて 10にち。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Then the railway came. What changed?",
+                "ja": "それから てつどうが できたの。なにが かわった？"
+              },
+              "answers": [
+                {
+                  "en": "After the railway opened, the trip took only one day.",
+                  "ja": "てつどうが ひらかれた あと、たびは たった 1にちに なったよ。",
+                  "reply": {
+                    "en": "Yes! What a big change!",
+                    "ja": "そう！ すごく おおきな かわりかた！"
+                  }
+                },
+                {
+                  "en": "After the railway opened, the trip took only one day. So fast!",
+                  "ja": "てつどうが ひらかれた あと、たびは たった 1にちに なったよ。すごく はやい！",
+                  "reply": {
+                    "en": "So fast! Passengers were so happy.",
+                    "ja": "ほんとうに はやいね！ じょうきゃくは とても よろこんだの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's a quiz! When did Japan's first railway open?",
+                "ja": "クイズだよ！ にほんで さいしょの てつどうは いつ ひらかれた？"
+              },
+              "answers": [
+                {
+                  "en": "Japan's first railway opened in 1872.",
+                  "ja": "にほんで さいしょの てつどうは 1872ねんに ひらかれたよ。",
+                  "reply": {
+                    "en": "Correct! Squeak, squeak!",
+                    "ja": "せいかい！ チュー、チュー！"
+                  }
+                },
+                {
+                  "en": "I think Japan's first railway opened in 1872.",
+                  "ja": "にほんで さいしょの てつどうは 1872ねんに ひらかれたと おもう。",
+                  "reply": {
+                    "en": "That's right! About 150 years ago.",
+                    "ja": "そのとおり！ やく 150ねん まえよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Walking was slow. But was it all bad?",
+                "ja": "あるくのは ゆっくり だった。でも わるい こと ばかり だったかな？"
+              },
+              "answers": [
+                {
+                  "en": "No. People could see beautiful places on the way.",
+                  "ja": "ううん。とちゅうで きれいな ばしょを みられたよ。",
+                  "reply": {
+                    "en": "Yes! Mountains, rivers, and little villages.",
+                    "ja": "そう！ やまや かわや ちいさな むら。"
+                  }
+                },
+                {
+                  "en": "Not at all! They could see mountains and rivers.",
+                  "ja": "そんな こと ないよ！ やまや かわが みられたもん。",
+                  "reply": {
+                    "en": "That's right! Every day was an adventure.",
+                    "ja": "そのとおり！ まいにちが ぼうけん だったのね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Before and after both have good points. Choo, choo!",
+            "ja": "まえも あとも、どっちにも いい ところが あるね。シュッシュ ポッポ！"
+          }
         }
       },
       "recap": {
@@ -9300,12 +11782,149 @@
         ],
         "aiTask": {
           "goalJa": "キコが ニブ先生の やくを するよ。ニブ先生と「もし でんきが なかったら？」を そうぞう しよう。If there were no electricity, we would ～. で こまる ことと たのしい ことを 1つずつ いおう",
-          "starterEn": "Squeak! Let's pretend I'm Professor Nib. I just lit a candle. Imagine a world with no electricity. What would be hard? What would be fun?",
+          "starterEn": "Let's pretend I'm Professor Nib. Squeak! It's so dark in here. Let's imagine something. Ask me a big question!",
           "targetExpressions": [
             "What if there were no electricity?",
             "If there were no electricity, we would use candles.",
             "We couldn't watch TV, but we could look at the stars."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Professor Nib. Squeak! It's so dark in here. Let's imagine something. Ask me a big question!",
+                "ja": "わたしは ニブせんせいって ことに しよう。チュー！ ここは すごく くらいね。なにか そうぞう して みよう。おおきな しつもんを して！"
+              },
+              "answers": [
+                {
+                  "en": "What if there were no electricity?",
+                  "ja": "もし でんきが なかったら どう なる？",
+                  "reply": {
+                    "en": "Good question! Let's think together.",
+                    "ja": "いい しつもん！ いっしょに かんがえよう。"
+                  }
+                },
+                {
+                  "en": "Professor, what if there were no electricity?",
+                  "ja": "せんせい、もし でんきが なかったら どう なる？",
+                  "reply": {
+                    "en": "What a big question! Let's think about it.",
+                    "ja": "おおきな しつもん！ かんがえて みよう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So, if there were no electricity, what would we use for light?",
+                "ja": "じゃあ、もし でんきが なかったら、あかりには なにを つかう？"
+              },
+              "answers": [
+                {
+                  "en": "If there were no electricity, we would use candles.",
+                  "ja": "もし でんきが なかったら、ろうそくを つかうよ。",
+                  "reply": {
+                    "en": "Yes! Like this candle here.",
+                    "ja": "そう！ ここに ある ろうそく みたいにね。"
+                  }
+                },
+                {
+                  "en": "If there were no electricity, we would use candles and fire.",
+                  "ja": "もし でんきが なかったら、ろうそくや ひを つかうよ。",
+                  "reply": {
+                    "en": "Right! But we must be careful with fire.",
+                    "ja": "そのとおり！ でも ひには きを つけないとね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What about TV and games?",
+                "ja": "テレビや ゲームは どう？"
+              },
+              "answers": [
+                {
+                  "en": "We couldn't watch TV, but we could look at the stars.",
+                  "ja": "テレビは みられないけど、ほしを みる ことは できるよ。",
+                  "reply": {
+                    "en": "That sounds nice!",
+                    "ja": "それは すてきだね！"
+                  }
+                },
+                {
+                  "en": "We couldn't play video games. That's sad!",
+                  "ja": "テレビゲームが できないね。かなしい！",
+                  "reply": {
+                    "en": "Yes, but we could play outside more!",
+                    "ja": "うん、でも そとで もっと あそべるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And the fridge wouldn't work. What would happen to ice cream?",
+                "ja": "それに れいぞうこも うごかないの。アイスクリームは どう なる？"
+              },
+              "answers": [
+                {
+                  "en": "It would melt!",
+                  "ja": "とけちゃう！",
+                  "reply": {
+                    "en": "Oh no! My poor ice cream!",
+                    "ja": "たいへん！ わたしの アイスクリームが！"
+                  }
+                },
+                {
+                  "en": "We couldn't eat ice cream. That's a big problem!",
+                  "ja": "アイスクリームが たべられないね。それは おおきな もんだい！",
+                  "reply": {
+                    "en": "A very big problem! Squeak!",
+                    "ja": "とても おおきな もんだい！ チュー！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Tell me one good thing about life with no electricity.",
+                "ja": "でんきが ない くらしの いい ところを 1つ おしえて。"
+              },
+              "answers": [
+                {
+                  "en": "Families would talk and sing together more.",
+                  "ja": "かぞくで もっと はなしたり うたったり するよ。",
+                  "reply": {
+                    "en": "That sounds warm and happy!",
+                    "ja": "あたたかくて しあわせ そう！"
+                  }
+                },
+                {
+                  "en": "If there were no electricity, we would sing together by candlelight.",
+                  "ja": "もし でんきが なかったら、ろうそくの あかりで いっしょに うたうよ。",
+                  "reply": {
+                    "en": "Singing by candlelight! How lovely!",
+                    "ja": "ろうそくの あかりで うたうの！ すてき！"
+                  }
+                },
+                {
+                  "en": "We would 〇〇 more.",
+                  "ja": "もっと 〇〇 するよ。",
+                  "reply": {
+                    "en": "That's a nice idea!",
+                    "ja": "それは いい かんがえ だね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Life then and life now both have good points. Squeak!",
+            "ja": "むかしの くらしも いまの くらしも、どっちにも いい ところが あるね。チュー！"
+          }
         }
       },
       "recap": {
@@ -9810,12 +12429,165 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが ニブ先生の やくを するよ。ニブ先生に まちの ねんぴょうを はっぴょう しよう。Our town had ～ in ～. を つかって 2つ いじょう いおう。ほんとうの なまえや ばしょは いわなくて いいよ（our town で OK）",
-          "starterEn": "Squeak! Let's pretend I'm Professor Nib. I love timelines. Can you tell me about the history of our town? What happened first? You can say our town.",
+          "starterEn": "Let's pretend I'm Professor Nib. Squeak! I heard you made a timeline of your town. Can I see it?",
           "targetExpressions": [
             "Our town had a big festival in 1950.",
             "In 1964, our town watched the Tokyo Olympics on a new TV.",
             "The new station opened in 2001."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Professor Nib. Squeak! I heard you made a timeline of your town. Can I see it?",
+                "ja": "ぼくは ニブせんせいって ことに しよう。チュー！ きみが まちの ねんぴょうを つくったって きいたよ。みせて くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Here is our town's timeline.",
+                  "ja": "いいよ！ これが わたしたちの まちの ねんぴょう だよ。",
+                  "reply": {
+                    "en": "Wonderful! Let's start from the oldest.",
+                    "ja": "すばらしい！ いちばん ふるい ところから はじめよう。"
+                  }
+                },
+                {
+                  "en": "Of course! Here it is.",
+                  "ja": "もちろん！ はい、どうぞ。",
+                  "reply": {
+                    "en": "Wow, so colorful! Let's start from the oldest.",
+                    "ja": "わあ、カラフル！ いちばん ふるい ところから はじめよう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What happened first?",
+                "ja": "さいしょに なにが あったの？"
+              },
+              "answers": [
+                {
+                  "en": "Our town had a big festival in 1950.",
+                  "ja": "1950ねんに、わたしたちの まちで おおきな おまつりが あったよ。",
+                  "reply": {
+                    "en": "A big festival! I love festivals.",
+                    "ja": "おおきな おまつり！ ぼく、おまつり だいすき。"
+                  }
+                },
+                {
+                  "en": "Our town had a big festival in 1950. There was a big parade!",
+                  "ja": "1950ねんに、わたしたちの まちで おおきな おまつりが あったよ。おおきな パレードも あったの！",
+                  "reply": {
+                    "en": "A parade! I want to see the photos!",
+                    "ja": "パレード！ しゃしんが みたいな！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What happened next?",
+                "ja": "つぎに なにが あったの？"
+              },
+              "answers": [
+                {
+                  "en": "In 1964, our town watched the Tokyo Olympics on a new TV.",
+                  "ja": "1964ねんに、わたしたちの まちは あたらしい テレビで とうきょう オリンピックを みたよ。",
+                  "reply": {
+                    "en": "A new TV! That was so exciting then.",
+                    "ja": "あたらしい テレビ！ その ころは すごく わくわく したんだね。"
+                  }
+                },
+                {
+                  "en": "In 1964, our town watched the Tokyo Olympics on a new TV. Everyone cheered!",
+                  "ja": "1964ねんに、わたしたちの まちは あたらしい テレビで とうきょう オリンピックを みたよ。みんなで おうえん したの！",
+                  "reply": {
+                    "en": "I can hear the cheering! Squeak!",
+                    "ja": "おうえんが きこえて きそう！ チュー！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And what happened after that?",
+                "ja": "それから なにが あったの？"
+              },
+              "answers": [
+                {
+                  "en": "In 1972, the library opened.",
+                  "ja": "1972ねんに、としょかんが できたよ。",
+                  "reply": {
+                    "en": "The library! I bet children lined up to borrow books.",
+                    "ja": "としょかん！ きっと こどもたちが ならんで ほんを かりたんだね。"
+                  }
+                },
+                {
+                  "en": "In 1972, the library opened. Kids lined up to borrow books!",
+                  "ja": "1972ねんに、としょかんが できたよ。こどもたちが ならんで ほんを かりたの！",
+                  "reply": {
+                    "en": "I would line up, too!",
+                    "ja": "ぼくも ならぶな！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What's the newest thing on your timeline?",
+                "ja": "ねんぴょうで いちばん あたらしい できごとは なに？"
+              },
+              "answers": [
+                {
+                  "en": "The new station opened in 2001.",
+                  "ja": "2001ねんに、あたらしい えきが できたよ。",
+                  "reply": {
+                    "en": "A new station! Trains are so useful.",
+                    "ja": "あたらしい えき！ でんしゃって とても べんり だね。"
+                  }
+                },
+                {
+                  "en": "The new station opened in 2001. I drew a big picture of it!",
+                  "ja": "2001ねんに、あたらしい えきが できたよ。その えを おおきく かいたの！",
+                  "reply": {
+                    "en": "What a big picture! I love it!",
+                    "ja": "おおきな え！ すてき！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What a wonderful timeline! How do you feel now?",
+                "ja": "すばらしい ねんぴょう！ いま どんな きもち？"
+              },
+              "answers": [
+                {
+                  "en": "I'm so happy! History is fun!",
+                  "ja": "すごく うれしい！ れきしって たのしい！",
+                  "reply": {
+                    "en": "You're a real historian now!",
+                    "ja": "きみは もう ほんものの れきしか だね！"
+                  }
+                },
+                {
+                  "en": "Great! I'm proud of our town.",
+                  "ja": "さいこう！ わたしたちの まちが じまん だよ。",
+                  "reply": {
+                    "en": "You should be! Your town has a great history.",
+                    "ja": "そうだよね！ きみの まちには すてきな れきしが あるね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Listen! Click! The fourth golden gear is shining!",
+            "ja": "きいて！ カチッ！ 4つめの きんいろの ギアが ひかってる！"
+          }
         }
       },
       "recap": {
@@ -10321,12 +13093,149 @@
         ],
         "aiTask": {
           "goalJa": "ハルが オールド・トックの やくを するよ。オールド・トックと 偉人の へやを 見て まわろう。Who is this? や What did they do? と きいて、Some people changed the world with ideas. を つかおう",
-          "starterEn": "Tick, tock! Let's pretend I'm Old Tock. Welcome to the Hall of Great People. Which painting do you want to know about? What do you think this person did?",
+          "starterEn": "Let's pretend I'm Old Tock. Tick, tock! Welcome to the Hall of Great People! Look at all the paintings! Ask me about them!",
           "targetExpressions": [
             "Some people changed the world with ideas.",
             "Who is this? ― This is Marie Curie. She was a scientist.",
             "What did they do? ― They made the first airplane flight in 1903."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Old Tock. Tick, tock! Welcome to the Hall of Great People! Look at all the paintings! Ask me about them!",
+                "ja": "ぼくは オールド・トックって ことに しよう。チク、タク！ いじんの へやへ ようこそ！ たくさんの えを みて！ えの こと、きいて みて！"
+              },
+              "answers": [
+                {
+                  "en": "Who is this? She's wearing a lab coat.",
+                  "ja": "これは だれ？ はくいを きてるね。",
+                  "reply": {
+                    "en": "This is Marie Curie. She won two Nobel Prizes!",
+                    "ja": "これは マリー・キュリー。ノーベルしょうを 2かい もらったんだ！"
+                  }
+                },
+                {
+                  "en": "Who is this?",
+                  "ja": "これは だれ？",
+                  "reply": {
+                    "en": "This is Marie Curie! She was very famous.",
+                    "ja": "これは マリー・キュリー！ とても ゆうめいな ひと だったんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're the guide, and I'm a visitor. Who is this?",
+                "ja": "こんどは こうたい！ きみが ガイドで、ぼくが おきゃくさん。これは だれ？"
+              },
+              "answers": [
+                {
+                  "en": "This is Marie Curie. She was a scientist.",
+                  "ja": "これは マリー・キュリー。かがくしゃ でした。",
+                  "reply": {
+                    "en": "A scientist! I want to be a scientist, too.",
+                    "ja": "かがくしゃ！ ぼくも かがくしゃに なりたいな。"
+                  }
+                },
+                {
+                  "en": "This is Marie Curie. She was a scientist. She won two Nobel Prizes!",
+                  "ja": "これは マリー・キュリー。かがくしゃ でした。ノーベルしょうを 2かい もらいました！",
+                  "reply": {
+                    "en": "Two! That's amazing!",
+                    "ja": "2かいも！ すごい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And these two brothers have an airplane. What did they do?",
+                "ja": "それに、この ふたりの きょうだいは ひこうきを もってるね。なにを したの？"
+              },
+              "answers": [
+                {
+                  "en": "They made the first airplane flight in 1903.",
+                  "ja": "1903ねんに、はじめて ひこうきで とびました。",
+                  "reply": {
+                    "en": "In 1903? That's over 100 years ago!",
+                    "ja": "1903ねん？ 100ねん いじょう まえだね！"
+                  }
+                },
+                {
+                  "en": "They made the first airplane flight in 1903. It was only twelve seconds long!",
+                  "ja": "1903ねんに、はじめて ひこうきで とびました。たった 12びょう だったんです！",
+                  "reply": {
+                    "en": "Only twelve seconds? But it changed the world!",
+                    "ja": "たった 12びょう？ でも せかいを かえたんだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! I'm Old Tock again. This painting shows Helen Keller and her teacher, Anne Sullivan. Now you ask me!",
+                "ja": "また こうたい！ ぼくが オールド・トックに もどるね。この えには ヘレン・ケラーと せんせいの アン・サリバンが かいて あるよ。こんどは きみが きいて！"
+              },
+              "answers": [
+                {
+                  "en": "What did they do?",
+                  "ja": "ふたりは なにを したの？",
+                  "reply": {
+                    "en": "Anne helped Helen learn words. Helen never gave up!",
+                    "ja": "アンは ヘレンが ことばを おぼえるのを てつだったんだ。ヘレンは ぜったいに あきらめなかったよ！"
+                  }
+                },
+                {
+                  "en": "Who is Anne Sullivan?",
+                  "ja": "アン・サリバンって だれ？",
+                  "reply": {
+                    "en": "She was Helen's teacher. She helped Helen learn words.",
+                    "ja": "ヘレンの せんせい だよ。ヘレンが ことばを おぼえるのを てつだったんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "All these great people changed the world. How did they do it?",
+                "ja": "ここに いる いじんたちは みんな せかいを かえたんだ。どうやって かえたのかな？"
+              },
+              "answers": [
+                {
+                  "en": "Some people changed the world with ideas.",
+                  "ja": "アイデアで せかいを かえた ひとも いるんだね。",
+                  "reply": {
+                    "en": "That's right! Ideas are powerful.",
+                    "ja": "そのとおり！ アイデアには ちからが あるね。"
+                  }
+                },
+                {
+                  "en": "They never gave up. Some people changed the world with ideas.",
+                  "ja": "みんな あきらめなかった。アイデアで せかいを かえた ひとも いるんだね。",
+                  "reply": {
+                    "en": "Yes! They worked hard and never gave up.",
+                    "ja": "そう！ みんな がんばって、あきらめなかったんだ。"
+                  }
+                },
+                {
+                  "en": "I think 〇〇.",
+                  "ja": "〇〇 だと おもう。",
+                  "reply": {
+                    "en": "Interesting! Thank you for your idea.",
+                    "ja": "おもしろい！ かんがえを おしえて くれて ありがとう。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Tick, tock! Maybe you will change the world, too!",
+            "ja": "チク、タク！ きみも いつか せかいを かえるかもね！"
+          }
         }
       },
       "recap": {
@@ -10829,12 +13738,149 @@
         ],
         "aiTask": {
           "goalJa": "リコが オールド・トックの やくを するよ。オールド・トックに、そんけいする ひとを I respect ～ because ～. で つたえよう。Why? と きかれたら りゆうを もう 1つ いおう",
-          "starterEn": "Tick, tock! Let's pretend I'm Old Tock. There are many great people in this hall. Who do you respect? Please tell me why.",
+          "starterEn": "Let's pretend I'm Old Tock. Tick, tock! I want to know about you. Who do you respect?",
           "targetExpressions": [
             "I respect her because she helped many children.",
             "Who do you respect? ― I respect Helen Keller because she never gave up.",
             "Why do you respect her? ― Because she was brave and patient."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Old Tock. Tick, tock! I want to know about you. Who do you respect?",
+                "ja": "わたしは オールド・トックって ことに しよう。チク、タク！ きみの ことが しりたいな。だれを そんけい してる？"
+              },
+              "answers": [
+                {
+                  "en": "I respect Helen Keller because she never gave up.",
+                  "ja": "ヘレン・ケラーを そんけい してる。ぜったいに あきらめなかったから。",
+                  "reply": {
+                    "en": "Helen Keller! She was so strong.",
+                    "ja": "ヘレン・ケラー！ とても つよい ひと だったね。"
+                  }
+                },
+                {
+                  "en": "I respect Stella Moss. I respect her because she helped many children.",
+                  "ja": "ステラ・モスを そんけい してる。たくさんの こどもを たすけたから。",
+                  "reply": {
+                    "en": "Her free star school! That's a great reason.",
+                    "ja": "むりょうの ほしの がっこう だね！ すてきな りゆう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why else do you respect her? Tell me one more reason.",
+                "ja": "ほかにも そんけい する りゆうは ある？ もう 1つ おしえて。"
+              },
+              "answers": [
+                {
+                  "en": "Because she was brave and patient.",
+                  "ja": "ゆうきが あって、がまんづよかったから。",
+                  "reply": {
+                    "en": "Brave and patient! Those are wonderful words.",
+                    "ja": "ゆうきが あって がまんづよい！ すてきな ことば だね。"
+                  }
+                },
+                {
+                  "en": "Because she worked hard every day.",
+                  "ja": "まいにち いっしょうけんめい がんばったから。",
+                  "reply": {
+                    "en": "Every day! That's not easy.",
+                    "ja": "まいにち！ それは かんたんじゃ ないね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now ask me the same question!",
+                "ja": "こんどは わたしに おなじ しつもんを して！"
+              },
+              "answers": [
+                {
+                  "en": "Who do you respect?",
+                  "ja": "あなたは だれを そんけい してる？",
+                  "reply": {
+                    "en": "I respect Anne Sullivan, Helen's teacher.",
+                    "ja": "わたしは ヘレンの せんせい、アン・サリバンを そんけい してるの。"
+                  }
+                },
+                {
+                  "en": "Who do you respect, Old Tock?",
+                  "ja": "オールド・トックは だれを そんけい してる？",
+                  "reply": {
+                    "en": "Tick, tock! I respect Anne Sullivan, Helen's teacher.",
+                    "ja": "チク、タク！ ヘレンの せんせい、アン・サリバンを そんけい してるの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "She was a very special teacher. Ask me why!",
+                "ja": "とても とくべつな せんせい だったの。どうしてか きいて！"
+              },
+              "answers": [
+                {
+                  "en": "Why do you respect her?",
+                  "ja": "どうして その ひとを そんけい してるの？",
+                  "reply": {
+                    "en": "She was so patient. She helped Helen learn words, one by one.",
+                    "ja": "とても がまんづよかったの。ヘレンが ことばを 1つずつ おぼえるのを てつだったのよ。"
+                  }
+                },
+                {
+                  "en": "Why? Tell me more!",
+                  "ja": "どうして？ もっと おしえて！",
+                  "reply": {
+                    "en": "She never stopped teaching. She helped Helen learn words, one by one.",
+                    "ja": "ずっと おしえつづけたの。ヘレンが ことばを 1つずつ おぼえるのを てつだったのよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Who do you respect in your life? Maybe a teacher or a friend?",
+                "ja": "きみの まわりでは だれを そんけい してる？ せんせいとか ともだちとか？"
+              },
+              "answers": [
+                {
+                  "en": "I respect my teacher because she is always kind.",
+                  "ja": "わたしの せんせいを そんけい してる。いつも やさしいから。",
+                  "reply": {
+                    "en": "A kind teacher is a treasure!",
+                    "ja": "やさしい せんせいは たからもの だね！"
+                  }
+                },
+                {
+                  "en": "I respect my grandpa because he works hard.",
+                  "ja": "おじいちゃんを そんけい してる。いっしょうけんめい はたらくから。",
+                  "reply": {
+                    "en": "Hard work is so cool!",
+                    "ja": "いっしょうけんめい はたらくのって かっこいい！"
+                  }
+                },
+                {
+                  "en": "I respect 〇〇.",
+                  "ja": "〇〇 を そんけい してる。",
+                  "reply": {
+                    "en": "Thank you for telling me!",
+                    "ja": "おしえて くれて ありがとう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Tick, tock! Great people are everywhere, even near us!",
+            "ja": "チク、タク！ すごい ひとは どこにでも いるね。わたしたちの すぐ ちかくにも！"
+          }
         }
       },
       "recap": {
@@ -11331,12 +14377,149 @@
         ],
         "aiTask": {
           "goalJa": "キコが オールド・トックの やくを するよ。オールド・トックに、みぢかな ヒーローを My ～ is my hero. で しょうかいしよう。ほんとうの なまえや ばしょは いわなくて いいよ（my grandpa・my grandma・my friend で OK）",
-          "starterEn": "Tick, tock! Let's pretend I'm Old Tock. Look at this empty frame. Think of an everyday hero, like a grandpa, a grandma, or a neighbor. Who is your hero? What does that person do?",
+          "starterEn": "Let's pretend I'm Old Tock. Tick, tock! Look! Pictures are appearing in the empty frames. Who is your hero?",
           "targetExpressions": [
             "My grandpa is my hero. He worked hard for our family.",
             "Who is your hero? ― My grandma is my hero. She taught me how to cook.",
             "My mom is a nurse. She helps people at night."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Old Tock. Tick, tock! Look! Pictures are appearing in the empty frames. Who is your hero?",
+                "ja": "わたしは オールド・トックって ことに しよう。チク、タク！ みて！ からっぽの がくぶちに えが でて きたよ。きみの ヒーローは だれ？"
+              },
+              "answers": [
+                {
+                  "en": "My grandpa is my hero. He worked hard for our family.",
+                  "ja": "おじいちゃんが わたしの ヒーロー。かぞくの ために いっしょうけんめい はたらいたの。",
+                  "reply": {
+                    "en": "What a kind grandpa!",
+                    "ja": "なんて やさしい おじいちゃん！"
+                  }
+                },
+                {
+                  "en": "My grandma is my hero. She taught me how to cook.",
+                  "ja": "おばあちゃんが わたしの ヒーロー。りょうりの しかたを おしえて くれたの。",
+                  "reply": {
+                    "en": "She sounds wonderful!",
+                    "ja": "すてきな おばあちゃん だね！"
+                  }
+                },
+                {
+                  "en": "My 〇〇 is my hero.",
+                  "ja": "わたしの 〇〇 が ヒーロー。",
+                  "reply": {
+                    "en": "That's a wonderful hero!",
+                    "ja": "すてきな ヒーロー だね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now ask me the same question!",
+                "ja": "こんどは わたしに おなじ しつもんを して！"
+              },
+              "answers": [
+                {
+                  "en": "Who is your hero?",
+                  "ja": "あなたの ヒーローは だれ？",
+                  "reply": {
+                    "en": "My hero is the clock maker who made me. He gave me my voice!",
+                    "ja": "わたしの ヒーローは わたしを つくった とけいやさん。わたしに こえを くれたの！"
+                  }
+                },
+                {
+                  "en": "Old Tock, who is your hero?",
+                  "ja": "オールド・トック、あなたの ヒーローは だれ？",
+                  "reply": {
+                    "en": "Tick, tock! The clock maker who made me. He gave me my voice!",
+                    "ja": "チク、タク！ わたしを つくった とけいやさん。わたしに こえを くれたの！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Is there a hero in your family who helps other people?",
+                "ja": "きみの かぞくに、ほかの ひとを たすける ヒーローは いる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! My mom is a nurse. She helps people at night.",
+                  "ja": "うん！ おかあさんは かんごし なの。よるに ひとを たすけて いるよ。",
+                  "reply": {
+                    "en": "At night? She's so strong!",
+                    "ja": "よるに？ すごく つよいね！"
+                  }
+                },
+                {
+                  "en": "Yes! My dad is a firefighter. He helps people every day.",
+                  "ja": "うん！ おとうさんは しょうぼうし なの。まいにち ひとを たすけて いるよ。",
+                  "reply": {
+                    "en": "A firefighter! He's so brave!",
+                    "ja": "しょうぼうし！ とても ゆうかん だね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! Your hero is in this frame now! What do you want to say to your hero?",
+                "ja": "みて！ きみの ヒーローが この がくぶちに いるよ！ ヒーローに なんて いいたい？"
+              },
+              "answers": [
+                {
+                  "en": "Thank you for everything!",
+                  "ja": "いつも ありがとう！",
+                  "reply": {
+                    "en": "That's so sweet!",
+                    "ja": "とっても やさしい ことば！"
+                  }
+                },
+                {
+                  "en": "You're my hero! I love you!",
+                  "ja": "あなたは わたしの ヒーロー！ だいすき！",
+                  "reply": {
+                    "en": "Your hero is smiling in the frame!",
+                    "ja": "がくぶちの なかで ヒーローが わらってるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Who is a hero at your school?",
+                "ja": "きみの がっこうの ヒーローは だれ？"
+              },
+              "answers": [
+                {
+                  "en": "My teacher is a hero. She helps us every day.",
+                  "ja": "せんせいが ヒーロー。まいにち わたしたちを たすけて くれるの。",
+                  "reply": {
+                    "en": "Teachers are real heroes!",
+                    "ja": "せんせいは ほんとうの ヒーロー だね！"
+                  }
+                },
+                {
+                  "en": "My friend is a hero. He always helps me.",
+                  "ja": "ともだちが ヒーロー。いつも わたしを たすけて くれるの。",
+                  "reply": {
+                    "en": "Good friends are heroes, too!",
+                    "ja": "いい ともだちも ヒーロー だね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Look! My pendulum is swinging. I'm so happy!",
+            "ja": "みて！ わたしの ふりこが ゆれてる。すごく うれしい！"
+          }
         }
       },
       "recap": {
@@ -11837,12 +15020,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが ステラ・モスの やくを するよ。ステラ・モスに インタビューしよう。When did you ～? / Why did you ～? / What was the hardest part? で しつもんし、さいごに Thank you for your time. と いおう",
-          "starterEn": "Hello! Let's pretend I'm Stella Moss. I study the stars. You can ask me anything about my life. What's your first question?",
+          "starterEn": "Let's pretend I'm Stella Moss. Hello! Ask me anything!",
           "targetExpressions": [
             "When did you see your first comet? Why did you love the stars?",
             "What was the hardest part? ― Many people said no, but I never gave up.",
             "Thank you for your time. ― You're welcome. Keep asking questions!"
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Stella Moss. Hello! Ask me anything!",
+                "ja": "ぼくは ステラ・モスって ことに しよう。こんにちは！ なんでも きいてね！"
+              },
+              "answers": [
+                {
+                  "en": "When did you see your first comet? Why did you love the stars?",
+                  "ja": "はじめて すいせいを みたのは いつ？ どうして ほしが すき だったの？",
+                  "reply": {
+                    "en": "When I was ten. I loved the stars because they made me ask big questions.",
+                    "ja": "10さいの とき。ほしを みると おおきな ぎもんが うかんだ から すき だったの。"
+                  }
+                },
+                {
+                  "en": "Hello, Ms. Moss! When did you see your first comet?",
+                  "ja": "こんにちは、モスさん！ はじめて すいせいを みたのは いつ？",
+                  "reply": {
+                    "en": "When I was ten! It was so bright.",
+                    "ja": "10さいの とき！ とても あかるかったわ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Ask me another question!",
+                "ja": "もう 1つ しつもん して！"
+              },
+              "answers": [
+                {
+                  "en": "What was the hardest part?",
+                  "ja": "いちばん たいへん だったのは なに？",
+                  "reply": {
+                    "en": "Many people said no to me. But I kept going.",
+                    "ja": "たくさんの ひとに だめって いわれたの。でも すすみつづけたわ。"
+                  }
+                },
+                {
+                  "en": "What did you do when you were ten?",
+                  "ja": "10さいの とき、なにを したの？",
+                  "reply": {
+                    "en": "I made a telescope from old glasses lenses!",
+                    "ja": "ふるい めがねの レンズで ぼうえんきょうを つくったの！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Do you have any more questions?",
+                "ja": "ほかに しつもんは ある？"
+              },
+              "answers": [
+                {
+                  "en": "No, that's all. Thank you for your time.",
+                  "ja": "ううん、それで ぜんぶ。じかんを とって くれて ありがとう。",
+                  "reply": {
+                    "en": "You're welcome. Keep asking questions!",
+                    "ja": "どういたしまして。これからも しつもんを つづけてね！"
+                  }
+                },
+                {
+                  "en": "No. Thank you for your time, Ms. Moss!",
+                  "ja": "ううん。じかんを とって くれて ありがとう、モスさん！",
+                  "reply": {
+                    "en": "You're welcome! It was fun.",
+                    "ja": "どういたしまして！ たのしかったわ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Stella Moss, and I'm the reporter. What was the hardest part?",
+                "ja": "こんどは こうたい！ きみが ステラ・モスで、ぼくが きしゃ。いちばん たいへん だったのは なに？"
+              },
+              "answers": [
+                {
+                  "en": "Many people said no, but I never gave up.",
+                  "ja": "たくさんの ひとに だめと いわれたけど、ぜったいに あきらめなかったの。",
+                  "reply": {
+                    "en": "That's so brave!",
+                    "ja": "すごく ゆうきが あるね！"
+                  }
+                },
+                {
+                  "en": "Many people said no, but I never gave up. I kept studying.",
+                  "ja": "たくさんの ひとに だめと いわれたけど、ぜったいに あきらめなかったの。べんきょうを つづけたわ。",
+                  "reply": {
+                    "en": "You kept studying? Amazing!",
+                    "ja": "べんきょうを つづけたの？ すごい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "That's all my questions. Thank you for your time!",
+                "ja": "しつもんは これで ぜんぶ。じかんを とって くれて ありがとう！"
+              },
+              "answers": [
+                {
+                  "en": "You're welcome. Keep asking questions!",
+                  "ja": "どういたしまして。これからも しつもんを つづけてね！",
+                  "reply": {
+                    "en": "I will! I have so many questions!",
+                    "ja": "うん！ しつもんが いっぱい あるんだ！"
+                  }
+                },
+                {
+                  "en": "You're welcome! Good luck with your report!",
+                  "ja": "どういたしまして！ きじ、がんばってね！",
+                  "reply": {
+                    "en": "Thanks! I'll write it tonight!",
+                    "ja": "ありがとう！ こんや かくね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "That was a great interview! Let's write it in our notebooks!",
+            "ja": "すてきな インタビュー だったね！ ノートに かこう！"
+          }
         }
       },
       "recap": {
@@ -12357,12 +15669,165 @@
         ],
         "aiTask": {
           "goalJa": "ハルが ニブ先生の まえで ヒーローの やくを するよ。ニブ先生の まえで ヒーローの はっぴょうを しよう。I'd like to talk about ～. で はじめ、First, ～. Second, ～. で りゆうを 2つ いおう。ほんとうの なまえや ばしょは いわなくて いいよ",
-          "starterEn": "Squeak! Let's pretend I'm Professor Nib. I love hero presentations. Who would you like to talk about? Please start your presentation now.",
+          "starterEn": "Let's pretend I'm Old Tock. Tick, tock! Welcome to Hero Presentation Day! Professor Nib is watching, too. Who wants to go first?",
           "targetExpressions": [
             "I'd like to talk about my hero.",
             "There are two reasons. First, he is kind. Second, he always shows us the way.",
             "Thank you for listening. ― That was a great presentation!"
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Old Tock. Tick, tock! Welcome to Hero Presentation Day! Professor Nib is watching, too. Who wants to go first?",
+                "ja": "ぼくは オールド・トックって ことに しよう。チク、タク！ ヒーロー はっぴょうかいへ ようこそ！ ニブせんせいも みて いるよ。だれから はじめる？"
+              },
+              "answers": [
+                {
+                  "en": "Me! I'd like to talk about my hero.",
+                  "ja": "わたし！ わたしの ヒーローに ついて はなしたいです。",
+                  "reply": {
+                    "en": "Wonderful! Come up to the stage.",
+                    "ja": "すばらしい！ ステージに あがって。"
+                  }
+                },
+                {
+                  "en": "I'll go first! I'd like to talk about my hero.",
+                  "ja": "わたしが さいしょに いく！ わたしの ヒーローに ついて はなしたいです。",
+                  "reply": {
+                    "en": "Thank you! The stage is yours.",
+                    "ja": "ありがとう！ ステージは きみの もの だよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So, who is your hero?",
+                "ja": "それで、きみの ヒーローは だれ？"
+              },
+              "answers": [
+                {
+                  "en": "My hero is Old Tock!",
+                  "ja": "わたしの ヒーローは オールド・トック です！",
+                  "reply": {
+                    "en": "Me? Tick, tock! I'm so happy!",
+                    "ja": "ぼく？ チク、タク！ すごく うれしい！"
+                  }
+                },
+                {
+                  "en": "It's you! You're my hero!",
+                  "ja": "あなた だよ！ あなたが わたしの ヒーロー！",
+                  "reply": {
+                    "en": "Me? Oh my, my pendulum is shaking!",
+                    "ja": "ぼく？ わあ、ふりこが ふるえちゃう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Tell everyone your reasons!",
+                "ja": "みんなに りゆうを おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "There are two reasons. First, he is kind. Second, he always shows us the way.",
+                  "ja": "りゆうは 2つ あります。1つめ、やさしい ところ。2つめ、いつも みちを おしえて くれる ところ。",
+                  "reply": {
+                    "en": "Kind, and he shows the way? Tick, tock, I'm blushing!",
+                    "ja": "やさしくて、みちを おしえる？ チク、タク、てれちゃう！"
+                  }
+                },
+                {
+                  "en": "There are two reasons. First, he is kind. Second, he always shows us the way. He's the best!",
+                  "ja": "りゆうは 2つ あります。1つめ、やさしい ところ。2つめ、いつも みちを おしえて くれる ところ。さいこう です！",
+                  "reply": {
+                    "en": "The best? Oh, my face is getting red!",
+                    "ja": "さいこう？ わあ、かおが あかく なっちゃう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "That's a wonderful speech! How do you finish it?",
+                "ja": "すばらしい スピーチ！ さいごは どう しめくくる？"
+              },
+              "answers": [
+                {
+                  "en": "Thank you for listening.",
+                  "ja": "きいて くれて ありがとう。",
+                  "reply": {
+                    "en": "Everyone is clapping! Clap, clap!",
+                    "ja": "みんな はくしゅ してる！ パチパチ！"
+                  }
+                },
+                {
+                  "en": "Thank you for listening! Any questions?",
+                  "ja": "きいて くれて ありがとう！ しつもんは ありますか？",
+                  "reply": {
+                    "en": "No questions. Just a big clap!",
+                    "ja": "しつもんは なし。おおきな はくしゅ だけ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now it's my turn! I'd like to talk about my hero, Stella Moss. She never gave up. That's my speech!",
+                "ja": "こんどは ぼくの ばん！ ぼくの ヒーロー、ステラ・モスに ついて はなしたいです。ステラは ぜったいに あきらめませんでした。これで ぼくの スピーチは おわり！"
+              },
+              "answers": [
+                {
+                  "en": "That was a great presentation!",
+                  "ja": "すばらしい はっぴょう だったよ！",
+                  "reply": {
+                    "en": "Thanks! I was a little nervous.",
+                    "ja": "ありがとう！ ちょっと きんちょう したよ。"
+                  }
+                },
+                {
+                  "en": "That was a great presentation! I like Stella, too.",
+                  "ja": "すばらしい はっぴょう だったよ！ わたしも ステラが すき。",
+                  "reply": {
+                    "en": "Stella fans! Tick, tock!",
+                    "ja": "ステラの ファン どうし！ チク、タク！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! Something is shining in the Time Map! What is it?",
+                "ja": "みて！ ときの ちずで なにかが ひかってる！ なにかな？"
+              },
+              "answers": [
+                {
+                  "en": "It's the fifth golden gear!",
+                  "ja": "5つめの きんいろの ギアだ！",
+                  "reply": {
+                    "en": "Yes! Five gears now!",
+                    "ja": "そう！ これで ギアが 5つ！"
+                  }
+                },
+                {
+                  "en": "The fifth golden gear! Hooray!",
+                  "ja": "5つめの きんいろの ギア！ やったあ！",
+                  "reply": {
+                    "en": "Hooray! It's so bright!",
+                    "ja": "やったあ！ すごく あかるい！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Tick, tock! Only one more gear to go!",
+            "ja": "チク、タク！ あと ギアは 1つ だけ！"
+          }
         }
       },
       "recap": {
@@ -12876,12 +16341,157 @@
         ],
         "aiTask": {
           "goalJa": "リコが ニブ先生の やくを するよ。ニブ先生と ステラ・モスの でんきに ついて はなそう。What was her biggest challenge? や What is the main idea? に じぶんの ことばで こたえよう",
-          "starterEn": "Squeak! Let's pretend I'm Professor Nib. You read Stella Moss's biography. Great job! What was her biggest challenge? And what do you think the main idea is?",
+          "starterEn": "Let's pretend I'm Professor Nib. Squeak! Welcome to my library. Here is Stella Moss's biography. What was her biggest challenge?",
           "targetExpressions": [
             "Read the biography. What was her biggest challenge?",
             "What was her biggest challenge? ― Many people said girls couldn't be scientists.",
             "What is the main idea? ― She never gave up on her dream."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Professor Nib. Squeak! Welcome to my library. Here is Stella Moss's biography. What was her biggest challenge?",
+                "ja": "わたしは ニブせんせいって ことに しよう。チュー！ わたしの としょしつへ ようこそ。これが ステラ・モスの でんき。ステラの いちばん おおきな こんなんは なんだった？"
+              },
+              "answers": [
+                {
+                  "en": "Many people said girls couldn't be scientists.",
+                  "ja": "おんなのこは かがくしゃに なれないって、たくさんの ひとが いったの。",
+                  "reply": {
+                    "en": "Yes. That was very unfair.",
+                    "ja": "そう。それは とても ふこうへい だったわね。"
+                  }
+                },
+                {
+                  "en": "Her family was poor, so she studied with library books.",
+                  "ja": "いえが まずしかったから、としょかんの ほんで べんきょう したの。",
+                  "reply": {
+                    "en": "That was hard, too. Many people also said girls couldn't be scientists.",
+                    "ja": "それも たいへん だったわね。おんなのこは かがくしゃに なれないって いう ひとも たくさん いたの。"
+                  }
+                },
+                {
+                  "en": "Her first telescope broke.",
+                  "ja": "さいしょの ぼうえんきょうが こわれたの。",
+                  "reply": {
+                    "en": "That was hard, too. But she built a new one!",
+                    "ja": "それも たいへん だったわね。でも あたらしいのを つくったのよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And what is the main idea of the book?",
+                "ja": "それで、この ほんで いちばん いいたい ことは なに？"
+              },
+              "answers": [
+                {
+                  "en": "She never gave up on her dream.",
+                  "ja": "ステラは ゆめを ぜったいに あきらめなかった。",
+                  "reply": {
+                    "en": "Exactly! Squeak!",
+                    "ja": "そのとおり！ チュー！"
+                  }
+                },
+                {
+                  "en": "I think she never gave up on her dream.",
+                  "ja": "ステラは ゆめを ぜったいに あきらめなかった ことだと おもう。",
+                  "reply": {
+                    "en": "I think so, too! That's the main idea.",
+                    "ja": "わたしも そう おもう！ それが いちばん いいたい ことね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're the professor, and I'm the student. What do you say first?",
+                "ja": "こんどは こうたい！ きみが せんせいで、わたしが せいと。さいしょに なんて いう？"
+              },
+              "answers": [
+                {
+                  "en": "Read the biography. What was her biggest challenge?",
+                  "ja": "でんきを よんで ください。ステラの いちばん おおきな こんなんは なんでしたか？",
+                  "reply": {
+                    "en": "OK! Let me think.",
+                    "ja": "はい！ かんがえて みます。"
+                  }
+                },
+                {
+                  "en": "Welcome! Read the biography. What was her biggest challenge?",
+                  "ja": "ようこそ！ でんきを よんで ください。ステラの いちばん おおきな こんなんは なんでしたか？",
+                  "reply": {
+                    "en": "OK! I'm reading now.",
+                    "ja": "はい！ いま よんで います。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I think her first telescope broke. That was hard! Now ask me one more question!",
+                "ja": "さいしょの ぼうえんきょうが こわれた ことだと おもいます。たいへん でした！ じゃあ、もう 1つ しつもんを して ください。"
+              },
+              "answers": [
+                {
+                  "en": "What is the main idea?",
+                  "ja": "いちばん いいたい ことは なんですか？",
+                  "reply": {
+                    "en": "She never stopped trying. She kept her dream!",
+                    "ja": "ステラは ずっと ちょうせんを つづけたの。ゆめを すてなかったのよ！"
+                  }
+                },
+                {
+                  "en": "Nice answer! What is the main idea?",
+                  "ja": "いい こたえ！ いちばん いいたい ことは なんですか？",
+                  "reply": {
+                    "en": "Thank you! She kept her dream all her life!",
+                    "ja": "ありがとう！ ステラは いっしょう ゆめを すてなかったの！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "That was fun! What did you learn from Stella's story?",
+                "ja": "たのしかった！ ステラの おはなしから なにを まなんだ？"
+              },
+              "answers": [
+                {
+                  "en": "I learned to never give up.",
+                  "ja": "ぜったいに あきらめない ことを まなんだよ。",
+                  "reply": {
+                    "en": "Me too! Let's never give up!",
+                    "ja": "わたしも！ ぜったいに あきらめないで いようね！"
+                  }
+                },
+                {
+                  "en": "I learned that dreams are important.",
+                  "ja": "ゆめは だいじ だって まなんだよ。",
+                  "reply": {
+                    "en": "Yes! Dreams give us power.",
+                    "ja": "そうね！ ゆめは ちからを くれるわ。"
+                  }
+                },
+                {
+                  "en": "I learned 〇〇.",
+                  "ja": "〇〇 を まなんだよ。",
+                  "reply": {
+                    "en": "That's a great thing to learn!",
+                    "ja": "それは すてきな まなび だね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "And later, she opened a free star school. What a life!",
+            "ja": "それに その あと、むりょうの ほしの がっこうも ひらいたのよ。すごい いっしょうね！"
+          }
         }
       },
       "recap": {
@@ -13392,12 +17002,149 @@
         ],
         "aiTask": {
           "goalJa": "キコが オールド・トックの やくを するよ。オールド・トックと れきし クイズを しよう。こたえる だけで なく、When was ～? や Who invented ～? で じぶんでも クイズを だそう",
-          "starterEn": "Tick, tock! Let's pretend I'm Old Tock. Welcome to the History Quiz Show! Here's your first question. When was the first airplane flight? After that, you can ask me a quiz question, too.",
+          "starterEn": "Let's pretend I'm Old Tock. Tick, tock! Welcome to the History Quiz Show! Are you ready?",
           "targetExpressions": [
             "When was the first airplane flight?",
             "It was in 1903. ― That's right!",
             "Who invented the telephone? ― Alexander Graham Bell did, in 1876."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Old Tock. Tick, tock! Welcome to the History Quiz Show! Are you ready?",
+                "ja": "わたしは オールド・トックって ことに しよう。チク、タク！ れきし クイズショーへ ようこそ！ じゅんびは いい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I'm ready!",
+                  "ja": "うん！ じゅんび できたよ！",
+                  "reply": {
+                    "en": "Wonderful! Put your hand on the buzzer!",
+                    "ja": "すばらしい！ はやおし ボタンに てを おいて！"
+                  }
+                },
+                {
+                  "en": "Yes! Let's play!",
+                  "ja": "うん！ やろう！",
+                  "reply": {
+                    "en": "OK! Put your hand on the buzzer!",
+                    "ja": "よし！ はやおし ボタンに てを おいて！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's the first question! When was the first airplane flight?",
+                "ja": "だい 1もん！ さいしょの ひこうきの ひこうは いつ だった？"
+              },
+              "answers": [
+                {
+                  "en": "Buzz! It was in 1903.",
+                  "ja": "ピッ！ 1903ねん です。",
+                  "reply": {
+                    "en": "Correct! One point!",
+                    "ja": "せいかい！ 1てん！"
+                  }
+                },
+                {
+                  "en": "It was in 1903!",
+                  "ja": "1903ねん です！",
+                  "reply": {
+                    "en": "Correct! One point for you!",
+                    "ja": "せいかい！ きみに 1てん！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Next question! Who invented the telephone?",
+                "ja": "つぎの もんだい！ でんわを はつめい したのは だれ？"
+              },
+              "answers": [
+                {
+                  "en": "Buzz! Alexander Graham Bell did, in 1876.",
+                  "ja": "ピッ！ アレクサンダー・グラハム・ベルです。1876ねん です。",
+                  "reply": {
+                    "en": "Correct! Two points!",
+                    "ja": "せいかい！ 2てん！"
+                  }
+                },
+                {
+                  "en": "Alexander Graham Bell did, in 1876!",
+                  "ja": "アレクサンダー・グラハム・ベルです。1876ねん です！",
+                  "reply": {
+                    "en": "Correct! You're on fire!",
+                    "ja": "せいかい！ ちょうしが いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you're the quiz master! Ask me a question!",
+                "ja": "こんどは きみが もんだいを だす ばん！ わたしに クイズを だして！"
+              },
+              "answers": [
+                {
+                  "en": "When was the first airplane flight?",
+                  "ja": "さいしょの ひこうきの ひこうは いつ だった？",
+                  "reply": {
+                    "en": "Buzz! It was in 1903!",
+                    "ja": "ピッ！ 1903ねん！"
+                  }
+                },
+                {
+                  "en": "Who invented the telephone?",
+                  "ja": "でんわを はつめい したのは だれ？",
+                  "reply": {
+                    "en": "Buzz! Alexander Graham Bell did, in 1876!",
+                    "ja": "ピッ！ アレクサンダー・グラハム・ベル。1876ねん！"
+                  }
+                },
+                {
+                  "en": "When did people first walk on the moon?",
+                  "ja": "ひとが はじめて つきを あるいたのは いつ？",
+                  "reply": {
+                    "en": "Buzz! In 1969!",
+                    "ja": "ピッ！ 1969ねん！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Am I right?",
+                "ja": "あってる？"
+              },
+              "answers": [
+                {
+                  "en": "That's right! One point for you!",
+                  "ja": "せいかい！ あなたに 1てん！",
+                  "reply": {
+                    "en": "Hooray! Tick, tock!",
+                    "ja": "やったあ！ チク、タク！"
+                  }
+                },
+                {
+                  "en": "That's right! You're so smart!",
+                  "ja": "せいかい！ すごく かしこいね！",
+                  "reply": {
+                    "en": "Ha ha! I'm a very old clock, you know!",
+                    "ja": "あはは！ だって とても ふるい とけい だからね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a great game! History is so much fun!",
+            "ja": "すてきな しょうぶ！ れきしって すごく たのしいね！"
+          }
         }
       },
       "recap": {
@@ -13911,12 +17658,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが ニブ先生の やくを するよ。ニブ先生と いっしょに ヒーロー レポートを つくろう。My hero is ～. I respect ～ because ～. For example, ～. の じゅんに いおう。ほんとうの なまえや ばしょは いわなくて いいよ",
-          "starterEn": "Squeak! Let's pretend I'm Professor Nib. We can write a hero report together. Who is your hero? You can say my grandma, my grandpa, or a famous person.",
+          "starterEn": "Let's pretend I'm Professor Nib. Squeak! Let's write hero reports. Who is your hero?",
           "targetExpressions": [
             "My hero is my grandma. She was born in 1950. I respect her because she is always kind.",
             "First, write who your hero is. Then, give two reasons.",
             "Can you check my report? ― Sure. Your reasons are clear!"
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Professor Nib. Squeak! Let's write hero reports. Who is your hero?",
+                "ja": "ぼくは ニブせんせいって ことに しよう。チュー！ ヒーロー レポートを かこう。きみの ヒーローは だれ？"
+              },
+              "answers": [
+                {
+                  "en": "My hero is my grandma. She was born in 1950. I respect her because she is always kind.",
+                  "ja": "わたしの ヒーローは おばあちゃん。1950ねんに うまれたの。いつも やさしいから そんけい してるの。",
+                  "reply": {
+                    "en": "A kind grandma! Wonderful.",
+                    "ja": "やさしい おばあちゃん！ すてき。"
+                  }
+                },
+                {
+                  "en": "My hero is my grandma. I respect her because she helps everyone.",
+                  "ja": "わたしの ヒーローは おばあちゃん。みんなを たすけるから そんけい してるの。",
+                  "reply": {
+                    "en": "She helps everyone? What a hero!",
+                    "ja": "みんなを たすけるの？ すごい ヒーロー！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can you give an example?",
+                "ja": "れいを あげられる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure. She makes soup for our neighbors when they're sick.",
+                  "ja": "うん。きんじょの ひとが びょうきの とき、スープを つくって あげるの。",
+                  "reply": {
+                    "en": "Soup for sick neighbors! So kind!",
+                    "ja": "びょうきの ひとに スープ！ やさしいね！"
+                  }
+                },
+                {
+                  "en": "Sure! She helps me with my homework every day.",
+                  "ja": "うん！ まいにち しゅくだいを てつだって くれるの。",
+                  "reply": {
+                    "en": "Every day? She's a great helper!",
+                    "ja": "まいにち？ すごく たすけて くれるんだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Good start! Do you have a question for me?",
+                "ja": "いい スタート！ ぼくに なにか しつもん ある？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Can you check my report?",
+                  "ja": "うん！ わたしの レポートを みて くれる？",
+                  "reply": {
+                    "en": "Of course! Let me see. It's very easy to read!",
+                    "ja": "もちろん！ みせて。とても よみやすいよ！"
+                  }
+                },
+                {
+                  "en": "Yes! How many reasons do I need?",
+                  "ja": "うん！ りゆうは いくつ いるの？",
+                  "reply": {
+                    "en": "Two reasons! You have one. Let's add one more!",
+                    "ja": "2つ だよ！ いまは 1つ だね。もう 1つ たそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're the professor. Tell the class how to write a hero report!",
+                "ja": "こんどは こうたい！ きみが せんせい。ヒーロー レポートの かきかたを クラスに おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "First, write who your hero is. Then, give two reasons.",
+                  "ja": "まず、ヒーローが だれかを かいて ください。つぎに、りゆうを 2つ かいて ください。",
+                  "reply": {
+                    "en": "OK! I'll start now.",
+                    "ja": "はい！ いまから かきます。"
+                  }
+                },
+                {
+                  "en": "Listen, everyone! First, write who your hero is. Then, give two reasons.",
+                  "ja": "みなさん、きいて ください！ まず、ヒーローが だれかを かいて ください。つぎに、りゆうを 2つ かいて ください。",
+                  "reply": {
+                    "en": "OK! That's easy to understand.",
+                    "ja": "はい！ わかりやすいです。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I finished! Can you check my report?",
+                "ja": "かけた！ ぼくの レポートを みて くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure. Your reasons are clear!",
+                  "ja": "いいよ。りゆうが わかりやすいね！",
+                  "reply": {
+                    "en": "Hooray! Thank you!",
+                    "ja": "やったあ！ ありがとう！"
+                  }
+                },
+                {
+                  "en": "Sure! Your report is great. Your reasons are clear!",
+                  "ja": "いいよ！ すてきな レポート だね。りゆうが わかりやすいよ！",
+                  "reply": {
+                    "en": "Really? I'm so happy! Squeak!",
+                    "ja": "ほんと？ すごく うれしい！ チュー！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Hero reports are so fun to write! Squeak!",
+            "ja": "ヒーロー レポートを かくのって すごく たのしいね！ チュー！"
+          }
         }
       },
       "recap": {
@@ -14428,12 +18304,165 @@
         ],
         "aiTask": {
           "goalJa": "ハルが オールド・トックの やくを するよ。オールド・トックと さよなら さんぽ。used to ～ / was built ～ / had already ～ を つかって、ときの回廊の おもいでを はなそう",
-          "starterEn": "Tick, tock! Let's pretend I'm Old Tock. This is our goodbye walk. Which door do you remember best? What did people use to do there?",
+          "starterEn": "Let's pretend I'm Old Tock. Tick, tock! Let's take a goodbye walk through the corridor. Are you ready?",
           "targetExpressions": [
             "People used to live in this castle. It was built long ago.",
             "This pot was made about 5,000 years ago. ― Wow, it's so old!",
             "When we arrived, the show had already started. ― Let's not be late this time!"
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Old Tock. Tick, tock! Let's take a goodbye walk through the corridor. Are you ready?",
+                "ja": "ぼくは オールド・トックって ことに しよう。チク、タク！ かいろうを さよなら さんぽ しよう。じゅんびは いい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Let's go!",
+                  "ja": "うん！ いこう！",
+                  "reply": {
+                    "en": "Tick, tock! This way!",
+                    "ja": "チク、タク！ こっちだよ！"
+                  }
+                },
+                {
+                  "en": "Yes, but I'm a little sad.",
+                  "ja": "うん、でも ちょっと さみしいな。",
+                  "reply": {
+                    "en": "Me too. But we have so many memories!",
+                    "ja": "ぼくも。でも おもいでが たくさん あるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's the castle door! What do you remember?",
+                "ja": "おしろの とびらだ！ なにを おぼえてる？"
+              },
+              "answers": [
+                {
+                  "en": "People used to live in this castle. It was built long ago.",
+                  "ja": "むかし、この おしろに ひとが すんで いたんだよね。ずっと むかしに たてられたの。",
+                  "reply": {
+                    "en": "Yes! It was built in 1600.",
+                    "ja": "そう！ 1600ねんに たてられたんだ。"
+                  }
+                },
+                {
+                  "en": "This castle was built in 1600. It has big stone walls!",
+                  "ja": "この おしろは 1600ねんに たてられたの。おおきな いしの かべが あるよ！",
+                  "reply": {
+                    "en": "Yes! The walls are still strong.",
+                    "ja": "そう！ かべは いまでも じょうぶ なんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Next, look at this clay pot. Tell me about it!",
+                "ja": "つぎは この どきを みて。どきの こと、おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "This pot was made about 5,000 years ago.",
+                  "ja": "この どきは やく 5000ねん まえに つくられたんだよ。",
+                  "reply": {
+                    "en": "That's right! Made with clay and fire.",
+                    "ja": "そのとおり！ ねんどと ひで つくられたんだ。"
+                  }
+                },
+                {
+                  "en": "This pot was made about 5,000 years ago by people who lived here.",
+                  "ja": "この どきは やく 5000ねん まえに、ここに すんで いた ひとたちが つくったんだよ。",
+                  "reply": {
+                    "en": "Yes! They made it by hand.",
+                    "ja": "そう！ てで つくったんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Guess what? This pot is even older than me!",
+                "ja": "ねえ きいて！ この どきは ぼくより もっと ふるいんだ！"
+              },
+              "answers": [
+                {
+                  "en": "Wow, it's so old!",
+                  "ja": "わあ、すごく ふるいね！",
+                  "reply": {
+                    "en": "Ha ha! Yes, and I'm old, too!",
+                    "ja": "あはは！ うん、ぼくも ふるいけどね！"
+                  }
+                },
+                {
+                  "en": "Wow, it's so old! Older than a clock!",
+                  "ja": "わあ、すごく ふるいね！ とけいより ふるい！",
+                  "reply": {
+                    "en": "Ha ha! Older than any clock!",
+                    "ja": "あはは！ どんな とけいより ふるいよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's the Time Theater. Do you remember our first visit?",
+                "ja": "ときの げきじょうだ。はじめて きた ときの こと、おぼえてる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! When we arrived, the show had already started.",
+                  "ja": "うん！ わたしたちが ついた とき、ショーは もう はじまって いたよね。",
+                  "reply": {
+                    "en": "Ha ha! You came in so quietly.",
+                    "ja": "あはは！ すごく しずかに はいって きたよね。"
+                  }
+                },
+                {
+                  "en": "Yes! We were late. The lights had already gone down.",
+                  "ja": "うん！ おくれちゃったの。あかりは もう くらく なって いたよね。",
+                  "reply": {
+                    "en": "Ha ha! We tiptoed to our seats.",
+                    "ja": "あはは！ つまさきで せきまで いったね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "The theater has one more show today. What do you want to say to your friends?",
+                "ja": "げきじょうでは きょう もう 1かい ショーが あるよ。ともだちに なんて いいたい？"
+              },
+              "answers": [
+                {
+                  "en": "Let's not be late this time!",
+                  "ja": "こんどは おくれないように しようね！",
+                  "reply": {
+                    "en": "Good idea! Let's go early!",
+                    "ja": "いい かんがえ！ はやめに いこう！"
+                  }
+                },
+                {
+                  "en": "Let's not be late this time! Let's go now!",
+                  "ja": "こんどは おくれないように しようね！ いま いこう！",
+                  "reply": {
+                    "en": "Yes! Hurry, hurry! Tick, tock!",
+                    "ja": "うん！ いそげ、いそげ！ チク、タク！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Tick, tock! I'll miss you all. Come back anytime!",
+            "ja": "チク、タク！ みんなが いないと さみしく なるよ。いつでも また きてね！"
+          }
         }
       },
       "recap": {
@@ -14948,12 +18977,181 @@
         ],
         "aiTask": {
           "goalJa": "リコが オールド・トックの やくを するよ。オールド・トックに フェスティバルの かんそうを きかれたら History is the story of people like us. を つかって こたえよう。ときの回廊で いちばん すきだった ことも used to や was built で いおう",
-          "starterEn": "Tick, tock! Let's pretend I'm Old Tock. Welcome to the History Festival! What was your favorite door in the Corridor of Time? What did you learn there?",
+          "starterEn": "Let's pretend I'm Old Tock. Tick, tock! Welcome to the History Festival! What did you bring?",
           "targetExpressions": [
             "History is the story of people like us.",
             "Congratulations! All six gears are shining!",
             "Look! The last door is opening! ― It's the Desert of the Sun!"
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Old Tock. Tick, tock! Welcome to the History Festival! What did you bring?",
+                "ja": "わたしは オールド・トックって ことに しよう。チク、タク！ れきし フェスティバルへ ようこそ！ なにを もって きたの？"
+              },
+              "answers": [
+                {
+                  "en": "Here's a picture of my grandpa's bike shop.",
+                  "ja": "これは おじいちゃんの じてんしゃやさんの しゃしん だよ。",
+                  "reply": {
+                    "en": "What a nice old shop!",
+                    "ja": "すてきな ふるい おみせ！"
+                  }
+                },
+                {
+                  "en": "Here's my report about Marie Curie.",
+                  "ja": "これは マリー・キュリーに ついての レポート だよ。",
+                  "reply": {
+                    "en": "Marie Curie! A great scientist!",
+                    "ja": "マリー・キュリー！ すごい かがくしゃ だね！"
+                  }
+                },
+                {
+                  "en": "Here's my report about 〇〇.",
+                  "ja": "これは 〇〇 に ついての レポート だよ。",
+                  "reply": {
+                    "en": "Wonderful! I want to read it!",
+                    "ja": "すばらしい！ よんで みたいな！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What did you enjoy most in the Corridor of Time?",
+                "ja": "ときの かいろうで いちばん たのしかった ことは なに？"
+              },
+              "answers": [
+                {
+                  "en": "I liked the castle. It was built in 1600!",
+                  "ja": "おしろが よかった。1600ねんに たてられたんだよ！",
+                  "reply": {
+                    "en": "Yes! Those big stone walls!",
+                    "ja": "そう！ あの おおきな いしがき！"
+                  }
+                },
+                {
+                  "en": "I liked the old toys. Children used to make their own toys!",
+                  "ja": "むかしの おもちゃが よかった。こどもたちは じぶんで おもちゃを つくって いたんだよ！",
+                  "reply": {
+                    "en": "Yes! Paper kites and wooden tops!",
+                    "ja": "そう！ かみの たこや きの こま！"
+                  }
+                },
+                {
+                  "en": "I liked 〇〇.",
+                  "ja": "〇〇 が よかった。",
+                  "reply": {
+                    "en": "Me too! That was fun.",
+                    "ja": "わたしも！ たのしかったね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So, what do you think? What is history?",
+                "ja": "じゃあ、どう おもう？ れきしって なに？"
+              },
+              "answers": [
+                {
+                  "en": "History is the story of people like us.",
+                  "ja": "れきしは わたしたち みたいな ひとたちの おはなし だよ。",
+                  "reply": {
+                    "en": "Tick, tock! That's beautiful.",
+                    "ja": "チク、タク！ すてきな ことば。"
+                  }
+                },
+                {
+                  "en": "I think history is the story of people like us.",
+                  "ja": "れきしは わたしたち みたいな ひとたちの おはなし だと おもう。",
+                  "reply": {
+                    "en": "I think so, too!",
+                    "ja": "わたしも そう おもう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at the Time Map! What do you see?",
+                "ja": "ときの ちずを みて！ なにが みえる？"
+              },
+              "answers": [
+                {
+                  "en": "Congratulations! All six gears are shining!",
+                  "ja": "おめでとう！ 6つの ギアが ぜんぶ ひかってる！",
+                  "reply": {
+                    "en": "Congratulations to you, too! You found them all.",
+                    "ja": "きみも おめでとう！ ぜんぶ みつけたね。"
+                  }
+                },
+                {
+                  "en": "Wow! Congratulations! All six gears are shining!",
+                  "ja": "わあ！ おめでとう！ 6つの ギアが ぜんぶ ひかってる！",
+                  "reply": {
+                    "en": "Thank you for finding them all!",
+                    "ja": "ぜんぶ みつけて くれて ありがとう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Listen! Click, click! Something is happening over there!",
+                "ja": "きいて！ カチッ、カチッ！ あそこで なにかが おきてる！"
+              },
+              "answers": [
+                {
+                  "en": "Look! The last door is opening!",
+                  "ja": "みて！ さいごの とびらが ひらいて いく！",
+                  "reply": {
+                    "en": "Yes! Bright light is coming in!",
+                    "ja": "そう！ まぶしい ひかりが はいって くる！"
+                  }
+                },
+                {
+                  "en": "Look! The last door is opening! It's so bright!",
+                  "ja": "みて！ さいごの とびらが ひらいて いく！ すごく まぶしい！",
+                  "reply": {
+                    "en": "Yes! I can feel the warm sun!",
+                    "ja": "うん！ あたたかい おひさまを かんじる！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Where does this door go?",
+                "ja": "この とびらは どこに つながってるの？"
+              },
+              "answers": [
+                {
+                  "en": "It's the Desert of the Sun!",
+                  "ja": "たいようの さばくだ！",
+                  "reply": {
+                    "en": "Yes! A new adventure is waiting!",
+                    "ja": "そう！ あたらしい ぼうけんが まってるよ！"
+                  }
+                },
+                {
+                  "en": "It's the Desert of the Sun! It looks so hot!",
+                  "ja": "たいようの さばくだ！ すごく あつそう！",
+                  "reply": {
+                    "en": "Yes! Bring lots of water!",
+                    "ja": "そう！ みずを たくさん もって いってね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Tick, tock! Goodbye, my friends. Have a great adventure!",
+            "ja": "チク、タク！ さようなら、みんな。すてきな ぼうけんを してね！"
+          }
         }
       },
       "recap": {

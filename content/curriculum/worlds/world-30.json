@@ -143,12 +143,157 @@
         ],
         "aiTask": {
           "goalJa": "キコが ノバの やくを するよ。ノバに What's that? と まちの ものを きこう。この まちを どう おもう？ と きかれたら I think ～ because ～. で こたえよう。Why? と きかれたら りゆうを もう 1つ",
-          "starterEn": "Beep! Let's pretend I'm Nova, your guide. Welcome to the City of Tomorrow! Cars fly and robots work here. What do you want to see first?",
+          "starterEn": "Let's pretend I'm Nova. Beep! Look, more visitors are coming. Can you welcome them?",
           "targetExpressions": [
             "Cars fly and robots work here.",
             "Welcome to the City of Tomorrow!",
             "What's that? ― It's a flying car!"
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Nova. Beep! Look, more visitors are coming. Can you welcome them?",
+                "ja": "わたしが ノバの つもりね。ピッ！ みて、また おきゃくさんが くるよ。ようこそって いって くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Welcome to the City of Tomorrow!",
+                  "ja": "いいよ！ みらいの まちへ ようこそ！",
+                  "reply": {
+                    "en": "Beep! They're waving at you!",
+                    "ja": "ピッ！ みんな きみに てを ふってるよ！"
+                  }
+                },
+                {
+                  "en": "OK! Hello, everyone! Welcome to the City of Tomorrow!",
+                  "ja": "うん！ みなさん、こんにちは！ みらいの まちへ ようこそ！",
+                  "reply": {
+                    "en": "Beep! They're saying hello, too!",
+                    "ja": "ピッ！ みんなも こんにちはって いってるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now look up! What's that in the sky?",
+                "ja": "こんどは うえを みて！ そらに ある あれは なに？"
+              },
+              "answers": [
+                {
+                  "en": "It's a flying car!",
+                  "ja": "とんでる くるま だ！",
+                  "reply": {
+                    "en": "That's right! There are no traffic jams in the sky!",
+                    "ja": "そのとおり！ そらには じゅうたいが ないんだよ！"
+                  }
+                },
+                {
+                  "en": "It's a big bird! No, wait. It's a flying car!",
+                  "ja": "おおきな とり！ あ、ちがう。とんでる くるま だ！",
+                  "reply": {
+                    "en": "Ha ha! Yes, cars fly here!",
+                    "ja": "あはは！ そう、ここでは くるまが とぶんだよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now it's your turn. Point at something and ask me!",
+                "ja": "こんどは きみの ばん。なにかを ゆびさして、わたしに きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "What's that? It's sweeping the street!",
+                  "ja": "あれは なに？ みちを はいてるよ！",
+                  "reply": {
+                    "en": "It's a cleaning robot! Robots work here, too.",
+                    "ja": "そうじ ロボット だよ！ ここでは ロボットも はたらいて いるんだ。"
+                  }
+                },
+                {
+                  "en": "What's that? It's so tall and shiny!",
+                  "ja": "あれは なに？ すごく たかくて ぴかぴか！",
+                  "reply": {
+                    "en": "It's the Sun Tower! It makes energy.",
+                    "ja": "サンタワー だよ！ エネルギーを つくって いるんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So, what do you think about this city?",
+                "ja": "それで、この まちを どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "I think it's amazing! Cars fly and robots work here.",
+                  "ja": "すごいと おもう！ ここでは くるまが とんで、ロボットが はたらいて いるんだもん。",
+                  "reply": {
+                    "en": "Beep! I'm happy you like it!",
+                    "ja": "ピッ！ きに いって くれて うれしいな！"
+                  }
+                },
+                {
+                  "en": "I think it's great because the streets are so clean.",
+                  "ja": "みちが とても きれい だから、すてきだと おもう。",
+                  "reply": {
+                    "en": "Thank you! The robots clean them every day.",
+                    "ja": "ありがとう！ ロボットが まいにち そうじ してるんだ。"
+                  }
+                },
+                {
+                  "en": "I think it's 〇〇 because the robots help people.",
+                  "ja": "ロボットが ひとを たすけて くれるから、〇〇 だと おもう。",
+                  "reply": {
+                    "en": "Yes, robots are great helpers here!",
+                    "ja": "うん、ここでは ロボットが たよりに なる おてつだいさん なんだ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why? Tell me one more reason!",
+                "ja": "どうして？ もう 1つ りゆうを おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "Because there are no traffic jams in the sky!",
+                  "ja": "そらには じゅうたいが ないから！",
+                  "reply": {
+                    "en": "Yes! Flying is fast. Beep!",
+                    "ja": "うん！ とぶと はやいんだ。ピッ！"
+                  }
+                },
+                {
+                  "en": "Because the people here look happy.",
+                  "ja": "ここの ひとたちが たのしそう だから。",
+                  "reply": {
+                    "en": "They do! Everyone is smiling.",
+                    "ja": "そうだね！ みんな にこにこ してる。"
+                  }
+                },
+                {
+                  "en": "Because the air is so fresh!",
+                  "ja": "くうきが とても きれい だから！",
+                  "reply": {
+                    "en": "Yes! The cars don't make smoke.",
+                    "ja": "うん！ くるまが けむりを ださないんだ。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's walk and look around some more!",
+            "ja": "あるいて もっと みて まわろう！"
+          }
         }
       },
       "recap": {
@@ -649,12 +794,149 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが ノバの やくを するよ。ノバに What does it do? と ロボットの しごとを きこう。This is a robot that ～. で ロボットを せつめいして、どう おもう？ と きかれたら I think ～ because ～. で こたえよう",
-          "starterEn": "Beep! Let's pretend I'm Nova again. Look at this little green robot. What do you think it does?",
+          "starterEn": "Let's pretend I'm Nova. Beep! Look at that little green robot. Ask me about it!",
           "targetExpressions": [
             "This is a robot that cleans the streets.",
             "It picks up trash and sorts it.",
             "What does it do? ― It cleans the streets at night, too."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Nova. Beep! Look at that little green robot. Ask me about it!",
+                "ja": "ぼくが ノバの つもりね。ピッ！ あの ちいさな みどりの ロボットを みて。ロボットの こと、きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "What does it do?",
+                  "ja": "あれは なにを するの？",
+                  "reply": {
+                    "en": "It cleans the streets! Beep!",
+                    "ja": "みちを そうじ するんだよ！ ピッ！"
+                  }
+                },
+                {
+                  "en": "What does it do? It's so small!",
+                  "ja": "あれは なにを するの？ すごく ちいさいね！",
+                  "reply": {
+                    "en": "Small, but it works hard! It cleans the streets.",
+                    "ja": "ちいさいけど、よく はたらくよ！ みちを そうじ するんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you're the guide. Can you tell the visitors about it?",
+                "ja": "こんどは きみが ガイドだよ。おきゃくさんに あの ロボットの こと、せつめい できる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! This is a robot that cleans the streets.",
+                  "ja": "いいよ！ これは みちを そうじ する ロボットです。",
+                  "reply": {
+                    "en": "Beep! The visitors are listening!",
+                    "ja": "ピッ！ おきゃくさんたち、きいてるよ！"
+                  }
+                },
+                {
+                  "en": "OK! This is a robot that cleans the streets. It's very busy!",
+                  "ja": "うん！ これは みちを そうじ する ロボットです。とても いそがしいんです！",
+                  "reply": {
+                    "en": "Ha ha! Yes, it never stops!",
+                    "ja": "あはは！ うん、ぜんぜん とまらないね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! What does it do with the trash?",
+                "ja": "みて！ ロボットは ごみを どう するの？"
+              },
+              "answers": [
+                {
+                  "en": "It picks up trash and sorts it.",
+                  "ja": "ごみを ひろって、わけて いるよ。",
+                  "reply": {
+                    "en": "Yes! Cans here, paper there. Beep!",
+                    "ja": "そう！ かんは こっち、かみは あっち。ピッ！"
+                  }
+                },
+                {
+                  "en": "It's putting cans and paper in different boxes!",
+                  "ja": "かんと かみを べつべつの はこに いれてる！",
+                  "reply": {
+                    "en": "Yes! It sorts the trash!",
+                    "ja": "そう！ ごみを わけて いるんだ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Does it work only in the daytime?",
+                "ja": "ひるま だけ はたらくの かな？"
+              },
+              "answers": [
+                {
+                  "en": "No! It cleans the streets at night, too.",
+                  "ja": "ううん！ よるも みちを そうじ するよ。",
+                  "reply": {
+                    "en": "That's right! It never gets sleepy. Beep!",
+                    "ja": "そのとおり！ ぜんぜん ねむく ならないんだ。ピッ！"
+                  }
+                },
+                {
+                  "en": "No, I think it works all night, too.",
+                  "ja": "ううん、よるも ずっと はたらいて いると おもう。",
+                  "reply": {
+                    "en": "You're right! It cleans all night.",
+                    "ja": "そうなんだ！ ひとばんじゅう そうじ するよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What do you think about this robot?",
+                "ja": "この ロボットを どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "I think it's a great robot because the street is so clean.",
+                  "ja": "みちが とても きれい だから、すごい ロボットだと おもう。",
+                  "reply": {
+                    "en": "I think so, too! Beep!",
+                    "ja": "ぼくも そう おもう！ ピッ！"
+                  }
+                },
+                {
+                  "en": "I think it's great, but we should still use the trash cans.",
+                  "ja": "すごいと おもう。でも ごみばこは やっぱり つかった ほうが いいね。",
+                  "reply": {
+                    "en": "Good point! Then the robot's job is easier.",
+                    "ja": "いい ところに きが ついたね！ そうすれば ロボットの しごとが らくに なるよ。"
+                  }
+                },
+                {
+                  "en": "I think it's 〇〇 because it works hard.",
+                  "ja": "よく はたらくから、〇〇 だと おもう。",
+                  "reply": {
+                    "en": "Yes, it works really hard!",
+                    "ja": "うん、ほんとうに よく はたらくよね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thank you, little robot! Beep!",
+            "ja": "ありがとう、ちいさな ロボットさん！ ピッ！"
+          }
         }
       },
       "recap": {
@@ -1155,12 +1437,149 @@
         ],
         "aiTask": {
           "goalJa": "ハルが ノバの やくを するよ。ノバに Where does this bus go? と いきさきを きこう。うんてんしゅの いない バスを どう おもう？ と きかれたら I think ～ because ～. で こたえ、Why? と きかれたら りゆうを もう 1つ",
-          "starterEn": "Beep! Let's pretend I'm Nova. Welcome aboard! This bus drives itself. Do you think a bus with no driver is a good idea?",
+          "starterEn": "Let's pretend I'm Nova. Beep! Welcome aboard! Look at the front of the bus. Can you see the driver?",
           "targetExpressions": [
             "We're riding a bus that drives itself.",
             "There's no driver. It drives itself.",
             "Where does this bus go? ― It goes to the Sun Tower."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Nova. Beep! Welcome aboard! Look at the front of the bus. Can you see the driver?",
+                "ja": "ぼくが ノバの つもりね。ピッ！ ようこそ！ バスの まえの ほうを みて。うんてんしゅさん、みえる？"
+              },
+              "answers": [
+                {
+                  "en": "No! There's no driver. It drives itself.",
+                  "ja": "ううん！ うんてんしゅさんが いない。じぶんで はしってる。",
+                  "reply": {
+                    "en": "That's right! It has cameras, so it's safe. Beep!",
+                    "ja": "そのとおり！ カメラが あるから あんぜん なんだ。ピッ！"
+                  }
+                },
+                {
+                  "en": "No, I can't! Nobody is driving!",
+                  "ja": "ううん、みえない！ だれも うんてんして いない！",
+                  "reply": {
+                    "en": "Don't worry! It drives itself. Beep!",
+                    "ja": "しんぱい しないで！ じぶんで はしるんだよ。ピッ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now put on your seat belt. What will you tell your friends about this ride?",
+                "ja": "じゃあ、シートベルトを してね。この バスの こと、ともだちに なんて はなす？"
+              },
+              "answers": [
+                {
+                  "en": "We're riding a bus that drives itself!",
+                  "ja": "じぶんで はしる バスに のってるんだよ！",
+                  "reply": {
+                    "en": "They'll be so surprised!",
+                    "ja": "きっと すごく びっくり するね！"
+                  }
+                },
+                {
+                  "en": "This bus has no driver, and it's very quiet!",
+                  "ja": "この バスには うんてんしゅさんが いなくて、とても しずか なんだよ！",
+                  "reply": {
+                    "en": "Yes! I can't hear the engine!",
+                    "ja": "うん！ エンジンの おとが きこえないね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Ask me something about this bus!",
+                "ja": "この バスの こと、なにか きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "Where does this bus go?",
+                  "ja": "この バスは どこへ いくの？",
+                  "reply": {
+                    "en": "Good question! The answer is on that screen.",
+                    "ja": "いい しつもん！ こたえは あの がめんに あるよ。"
+                  }
+                },
+                {
+                  "en": "How fast does this bus go?",
+                  "ja": "この バスは どれくらい はやいの？",
+                  "reply": {
+                    "en": "It never drives fast! And look at that screen.",
+                    "ja": "ぜったいに スピードを ださないよ！ それから、あの がめんを みて。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can you read the screen? What does it say?",
+                "ja": "がめんの もじ、よめる？ なんて かいて ある？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! It goes to the Sun Tower.",
+                  "ja": "うん！ サンタワーへ いくんだって。",
+                  "reply": {
+                    "en": "Right! The Sun Tower is next. Beep!",
+                    "ja": "そう！ つぎは サンタワーだよ。ピッ！"
+                  }
+                },
+                {
+                  "en": "Yes! The next stop is the Sun Tower!",
+                  "ja": "うん！ つぎは サンタワーだって！",
+                  "reply": {
+                    "en": "Yes! It's a tall, shiny tower. Beep!",
+                    "ja": "うん！ たかくて ぴかぴかの タワー なんだ。ピッ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh! It stopped! A cat is crossing the street. What do you think about this bus?",
+                "ja": "あっ！ とまった！ ネコが みちを わたってる。この バスを どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "I think it's safe because it stopped for the cat.",
+                  "ja": "ネコの ために とまったから、あんぜんだと おもう。",
+                  "reply": {
+                    "en": "Yes! Its cameras saw the cat.",
+                    "ja": "うん！ カメラが ネコを みたんだね。"
+                  }
+                },
+                {
+                  "en": "I think a person should drive because I'm a little scared.",
+                  "ja": "ちょっと こわいから、ひとが うんてん した ほうが いいと おもう。",
+                  "reply": {
+                    "en": "I see your point. But it never drives fast.",
+                    "ja": "その きもち、わかるよ。でも ぜったいに スピードを ださないんだ。"
+                  }
+                },
+                {
+                  "en": "I think it's 〇〇 because it has cameras.",
+                  "ja": "カメラが あるから、〇〇 だと おもう。",
+                  "reply": {
+                    "en": "Yes, its cameras are always watching.",
+                    "ja": "うん、カメラが いつも みて いるんだ。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Here's our stop! Let's go see the Sun Tower!",
+            "ja": "ついたよ！ サンタワーを みに いこう！"
+          }
         }
       },
       "recap": {
@@ -1661,12 +2080,149 @@
         ],
         "aiTask": {
           "goalJa": "リコが ノバの やくを するよ。ノバに Where does the extra energy go? と きこう。じぶんで エネルギーを つくる ビルを どう おもう？ と きかれたら I think ～ because ～. で こたえ、For example? と きかれたら れいを 1つ",
-          "starterEn": "Beep! Let's pretend I'm Nova. Welcome to the Sun Tower! This building makes its own energy. Why do you think that's a good idea?",
+          "starterEn": "Let's pretend I'm Nova. Beep! Look at that tall, shiny tower. It's the Sun Tower! What does the guidebook say about it?",
           "targetExpressions": [
             "That building makes its own energy.",
             "It's a building which makes energy from the sun.",
             "Where does the extra energy go? ― It goes to the houses."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Nova. Beep! Look at that tall, shiny tower. It's the Sun Tower! What does the guidebook say about it?",
+                "ja": "わたしが ノバの つもりね。ピッ！ あの たかくて ぴかぴかの タワーを みて。サンタワーよ！ ガイドブックには なんて かいて ある？"
+              },
+              "answers": [
+                {
+                  "en": "That building makes its own energy.",
+                  "ja": "あの ビルは じぶんで エネルギーを つくります。",
+                  "reply": {
+                    "en": "Yes! It doesn't need power from outside. Beep!",
+                    "ja": "そう！ そとから でんきを もらわなくて いいの。ピッ！"
+                  }
+                },
+                {
+                  "en": "It makes its own energy! Wow!",
+                  "ja": "じぶんで エネルギーを つくるんだって！ すごい！",
+                  "reply": {
+                    "en": "Yes! It's a very smart building. Beep!",
+                    "ja": "そう！ とても かしこい ビル なの。ピッ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How does it make energy? Look at the solar panels and the windmill!",
+                "ja": "どう やって エネルギーを つくるの かな？ ソーラーパネルと ふうしゃを みて！"
+              },
+              "answers": [
+                {
+                  "en": "It's a building which makes energy from the sun.",
+                  "ja": "たいようから エネルギーを つくる ビル なんだね。",
+                  "reply": {
+                    "en": "Yes! The solar panels catch the sunlight.",
+                    "ja": "そう！ ソーラーパネルが たいようの ひかりを あつめるの。"
+                  }
+                },
+                {
+                  "en": "It's a building which makes energy from the sun and the wind.",
+                  "ja": "たいようと かぜから エネルギーを つくる ビル なんだね。",
+                  "reply": {
+                    "en": "That's right! It uses both!",
+                    "ja": "そのとおり！ りょうほう つかうの！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you can ask me a question!",
+                "ja": "こんどは わたしに しつもん して いいよ！"
+              },
+              "answers": [
+                {
+                  "en": "Where does the extra energy go?",
+                  "ja": "あまった エネルギーは どこへ いくの？",
+                  "reply": {
+                    "en": "Ooh, good question! Beep!",
+                    "ja": "わあ、いい しつもん！ ピッ！"
+                  }
+                },
+                {
+                  "en": "How tall is this building?",
+                  "ja": "この ビルは どれくらい たかいの？",
+                  "reply": {
+                    "en": "It's one hundred meters tall! Beep!",
+                    "ja": "100メートル あるのよ！ ピッ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's a quiz. The tower makes extra energy. What happens to it?",
+                "ja": "クイズよ。タワーは エネルギーを たくさん つくるの。あまった ぶんは どう なる？"
+              },
+              "answers": [
+                {
+                  "en": "It goes to the houses.",
+                  "ja": "いえに おくられるよ。",
+                  "reply": {
+                    "en": "Right! It goes to three hundred homes today!",
+                    "ja": "せいかい！ きょうは 300けんの いえに おくられるの！"
+                  }
+                },
+                {
+                  "en": "It goes to the school!",
+                  "ja": "がっこうに おくられるよ！",
+                  "reply": {
+                    "en": "Good guess! But it goes to the houses. Three hundred homes today!",
+                    "ja": "いい よそう！ でも いえに おくられるの。きょうは 300けん！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What do you think about this building?",
+                "ja": "この ビルを どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "I think every building should have solar panels because they don't make smoke.",
+                  "ja": "けむりを ださないから、どの ビルにも ソーラーパネルが あると いいと おもう。",
+                  "reply": {
+                    "en": "I agree! Clean energy keeps the air fresh.",
+                    "ja": "さんせい！ きれいな エネルギーで くうきが きれいに なるね。"
+                  }
+                },
+                {
+                  "en": "I think it's great because it uses the sun and the wind.",
+                  "ja": "たいようと かぜを つかうから、すてきだと おもう。",
+                  "reply": {
+                    "en": "Yes! The sun and the wind are free!",
+                    "ja": "うん！ たいようも かぜも ただ だもんね！"
+                  }
+                },
+                {
+                  "en": "I think it's 〇〇 because it makes clean energy.",
+                  "ja": "きれいな エネルギーを つくるから、〇〇 だと おもう。",
+                  "reply": {
+                    "en": "Yes! Clean energy is so important.",
+                    "ja": "うん！ きれいな エネルギーって とても たいせつ。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's tell everyone about the Sun Tower!",
+            "ja": "みんなに サンタワーの こと、おしえて あげよう！"
+          }
         }
       },
       "recap": {
@@ -2168,12 +2724,181 @@
         ],
         "aiTask": {
           "goalJa": "キコが ノバの やくを するよ。ノバに ツアーガイドを しよう。Please follow me. と いい、This is a ～ that has ～. で ばしょを あんないしよう。なぜ すきなの？ と きかれたら りゆうを いおう",
-          "starterEn": "Beep! Let's pretend I'm Nova. Today you're the tour guide, and I'm a visitor. Can you show me Solar Tree Park? What can I see here?",
+          "starterEn": "Let's pretend I'm Nova. Beep! I'm a visitor today, and you're my tour guide. Can you show me around?",
           "targetExpressions": [
             "This is a park that has solar trees.",
             "Please follow me. Here we are!",
             "Do you have any questions? ― Yes! What do the solar trees do?"
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Nova. Beep! I'm a visitor today, and you're my tour guide. Can you show me around?",
+                "ja": "わたしが ノバの つもりね。ピッ！ きょう わたしは おきゃくさんで、きみが ツアーガイドよ。あんない して くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Please follow me. Here we are!",
+                  "ja": "いいよ！ ついて きて ください。つきました！",
+                  "reply": {
+                    "en": "Beep! That was fast!",
+                    "ja": "ピッ！ はやかったね！"
+                  }
+                },
+                {
+                  "en": "OK! Please follow me. This way!",
+                  "ja": "うん！ ついて きて ください。こっちです！",
+                  "reply": {
+                    "en": "Beep! I'm right behind you!",
+                    "ja": "ピッ！ すぐ うしろに いるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Wow, look at these trees! What is this place?",
+                "ja": "わあ、この きを みて！ ここは どこ？"
+              },
+              "answers": [
+                {
+                  "en": "This is a park that has solar trees.",
+                  "ja": "ここは ソーラーツリーが ある こうえんです。",
+                  "reply": {
+                    "en": "Solar trees? So cool! Beep!",
+                    "ja": "ソーラーツリー？ かっこいい！ ピッ！"
+                  }
+                },
+                {
+                  "en": "This is Solar Tree Park! The trees are made of solar panels.",
+                  "ja": "ここは ソーラーツリーこうえんです！ きが ソーラーパネルで できて いるんです。",
+                  "reply": {
+                    "en": "Wow! They look so shiny!",
+                    "ja": "わあ！ すごく ぴかぴか してる！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why do you like this park?",
+                "ja": "どうして この こうえんが すきなの？"
+              },
+              "answers": [
+                {
+                  "en": "I like it because the trees give shade.",
+                  "ja": "きが ひかげを つくって くれるから すきです。",
+                  "reply": {
+                    "en": "Shade is nice on a hot day!",
+                    "ja": "あつい ひは ひかげが うれしいね！"
+                  }
+                },
+                {
+                  "en": "I like it because you can charge bikes here.",
+                  "ja": "ここで じてんしゃを じゅうでん できるから すきです。",
+                  "reply": {
+                    "en": "Charge bikes? How smart!",
+                    "ja": "じてんしゃを じゅうでん？ かしこい！"
+                  }
+                },
+                {
+                  "en": "I like it because 〇〇.",
+                  "ja": "〇〇 だから すきです。",
+                  "reply": {
+                    "en": "That's a nice reason!",
+                    "ja": "すてきな りゆう だね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "This tour is fun! What do you say next, guide?",
+                "ja": "この ツアー、たのしい！ ガイドさん、つぎは なんて いう？"
+              },
+              "answers": [
+                {
+                  "en": "Do you have any questions?",
+                  "ja": "なにか しつもんは ありますか？",
+                  "reply": {
+                    "en": "Hmm, not now. Maybe later! Beep!",
+                    "ja": "うーん、いまは ないかな。あとで きくね！ ピッ！"
+                  }
+                },
+                {
+                  "en": "Any questions? You can ask me anything!",
+                  "ja": "しつもんは ありますか？ なんでも きいて ください！",
+                  "reply": {
+                    "en": "OK! Maybe later. Beep!",
+                    "ja": "わかった！ あとで きくね。ピッ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! I'm the guide, and I know all about solar trees. Do you have any questions?",
+                "ja": "こんどは こうたい しよう！ わたしが ガイドね。ソーラーツリーの こと、なんでも しってるよ。なにか しつもんは ありますか？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! What do the solar trees do?",
+                  "ja": "はい！ ソーラーツリーは なにを するんですか？",
+                  "reply": {
+                    "en": "They give shade, and they make electricity!",
+                    "ja": "ひかげを つくって、でんきも つくるのよ！"
+                  }
+                },
+                {
+                  "en": "Yes! How many solar trees are there?",
+                  "ja": "はい！ ソーラーツリーは なんぼん あるんですか？",
+                  "reply": {
+                    "en": "Twenty! And they all make electricity.",
+                    "ja": "20ぽん！ ぜんぶ でんきを つくるのよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Which do you like better, solar trees or real trees?",
+                "ja": "ソーラーツリーと ほんものの き、どっちが すき？"
+              },
+              "answers": [
+                {
+                  "en": "I like real trees better because birds can live in them.",
+                  "ja": "とりが すめるから、ほんものの きの ほうが すき。",
+                  "reply": {
+                    "en": "I see your point! This park has both kinds.",
+                    "ja": "その かんがえ、わかるよ！ この こうえんには りょうほう あるの。"
+                  }
+                },
+                {
+                  "en": "I like solar trees better because they make electricity.",
+                  "ja": "でんきを つくるから、ソーラーツリーの ほうが すき。",
+                  "reply": {
+                    "en": "Yes! They're very useful.",
+                    "ja": "うん！ とても やくに たつよね。"
+                  }
+                },
+                {
+                  "en": "I like both! They're both useful.",
+                  "ja": "どっちも すき！ どっちも やくに たつもん。",
+                  "reply": {
+                    "en": "Me too! This park has both kinds.",
+                    "ja": "わたしも！ この こうえんには りょうほう あるの。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thank you for the wonderful tour! Beep!",
+            "ja": "すてきな ツアーを ありがとう！ ピッ！"
+          }
         }
       },
       "recap": {
@@ -2676,12 +3401,149 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが リンさんの やくを するよ。リンさんに What does a game designer do? と しごとを きこう。どんな ゲームが たのしいと おもう？ と きかれたら I think ～ because ～. で こたえ、For example? と きかれたら れいを いおう",
-          "starterEn": "Hello! Let's pretend I'm Ms. Lin. I design games. I want to make a new game for kids. What kind of game do you think is fun?",
+          "starterEn": "Let's pretend I'm Ms. Lin. Hello! Welcome to my game studio! Can you introduce me to your friends?",
           "targetExpressions": [
             "She's a person who designs games.",
             "Her job is to make games fun and fair.",
             "What does she do? ― She designs games."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Ms. Lin. Hello! Welcome to my game studio! Can you introduce me to your friends?",
+                "ja": "ぼくが リンさんの つもりね。こんにちは！ わたしの ゲームスタジオへ ようこそ！ おともだちに わたしを しょうかい して くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! This is Ms. Lin. She's a person who designs games.",
+                  "ja": "いいよ！ こちらは リンさん。ゲームを つくる ひと だよ。",
+                  "reply": {
+                    "en": "Thank you! Nice to meet you all!",
+                    "ja": "ありがとう！ みなさん、はじめまして！"
+                  }
+                },
+                {
+                  "en": "Sure! This is Ms. Lin. She designs games.",
+                  "ja": "いいよ！ こちらは リンさん。ゲームを つくって いるんだよ。",
+                  "reply": {
+                    "en": "That's right! I make games for kids.",
+                    "ja": "そのとおり！ こどもの ための ゲームを つくって いるの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Do you have any questions about my job?",
+                "ja": "わたしの しごとに ついて、なにか しつもんは ある？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! What does a game designer do?",
+                  "ja": "うん！ ゲームデザイナーって なにを するの？",
+                  "reply": {
+                    "en": "I think of new games and make them!",
+                    "ja": "あたらしい ゲームを かんがえて、つくるのよ！"
+                  }
+                },
+                {
+                  "en": "Yes! Do you play games every day?",
+                  "ja": "うん！ まいにち ゲームを するの？",
+                  "reply": {
+                    "en": "Yes, I do! I test them every day.",
+                    "ja": "ええ、するわ！ まいにち ためして いるの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at this photo. That's my teacher, Ms. Park. Ask me about her!",
+                "ja": "この しゃしんを みて。わたしの せんせいの パクさんよ。パクさんの こと、きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "What does she do?",
+                  "ja": "その ひとは なにを して いるの？",
+                  "reply": {
+                    "en": "She designs games, too! She taught me a lot.",
+                    "ja": "パクさんも ゲームを つくって いるの！ いろいろ おしえて くれたのよ。"
+                  }
+                },
+                {
+                  "en": "Where does she work?",
+                  "ja": "その ひとは どこで はたらいて いるの？",
+                  "reply": {
+                    "en": "She works in a big studio by the sea.",
+                    "ja": "うみの そばの おおきな スタジオで はたらいて いるの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now tell your friends about my job. What's important in my job?",
+                "ja": "こんどは おともだちに わたしの しごとを せつめい してね。わたしの しごとで だいじな ことは なに？"
+              },
+              "answers": [
+                {
+                  "en": "Her job is to make games fun and fair.",
+                  "ja": "リンさんの しごとは ゲームを たのしくて ずるの ない ものに する ことだよ。",
+                  "reply": {
+                    "en": "Yes! Fun and fair. That's very important!",
+                    "ja": "そう！ たのしくて ずるが ない。それが とても だいじ なの！"
+                  }
+                },
+                {
+                  "en": "She makes games and tests them with children.",
+                  "ja": "ゲームを つくって、こどもたちと ためして いるんだよ。",
+                  "reply": {
+                    "en": "That's right! Kids help me a lot.",
+                    "ja": "そのとおり！ こどもたちが たくさん てつだって くれるの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What kind of game is fun for you?",
+                "ja": "きみには どんな ゲームが たのしい？"
+              },
+              "answers": [
+                {
+                  "en": "I think puzzle games are fun because I like thinking.",
+                  "ja": "かんがえるのが すきだから、パズルゲームが たのしいと おもう。",
+                  "reply": {
+                    "en": "Me too! Puzzles are great for your brain.",
+                    "ja": "わたしも！ パズルは あたまに いいのよ。"
+                  }
+                },
+                {
+                  "en": "I think team games are fun because we can play together.",
+                  "ja": "みんなで あそべるから、チームで する ゲームが たのしいと おもう。",
+                  "reply": {
+                    "en": "Yes! Playing together is the best.",
+                    "ja": "うん！ いっしょに あそぶのが いちばんね。"
+                  }
+                },
+                {
+                  "en": "I think 〇〇 games are fun because I can play with my friends.",
+                  "ja": "ともだちと あそべるから、〇〇 の ゲームが たのしいと おもう。",
+                  "reply": {
+                    "en": "Thanks! I'll remember that for my next game.",
+                    "ja": "ありがとう！ つぎの ゲームの ために おぼえて おくわ。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thank you for visiting! And remember, take a break when you play!",
+            "ja": "きて くれて ありがとう！ それから、あそぶ ときは やすみを とってね！"
+          }
         }
       },
       "recap": {
@@ -3182,12 +4044,149 @@
         ],
         "aiTask": {
           "goalJa": "ハルが ノバの やくを するよ。ノバと しごとの はなしを しよう。～ are people who ～. で しごとを せつめいし、どの しごとが 大切だと おもう？ と きかれたら I think ～ because ～. で こたえよう",
-          "starterEn": "Beep! Let's pretend I'm Nova. Welcome to the City Helper Center! There are many jobs here. Which job do you think is very important, and why?",
+          "starterEn": "Let's pretend I'm Nova. Beep! Welcome to the City Helper Center! What do you want to know?",
           "targetExpressions": [
             "Doctors are people who help sick people.",
             "Firefighters are people who put out fires.",
             "Who helps us when we're sick? ― Doctors and nurses do."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Nova. Beep! Welcome to the City Helper Center! What do you want to know?",
+                "ja": "ぼくが ノバの つもりね。ピッ！ まちの おしごとセンターへ ようこそ！ なにが しりたい？"
+              },
+              "answers": [
+                {
+                  "en": "Who helps us when we're sick?",
+                  "ja": "びょうきの とき、だれが たすけて くれるの？",
+                  "reply": {
+                    "en": "Doctors do! Look, there's a doctor over there.",
+                    "ja": "おいしゃさんだよ！ みて、あそこに おいしゃさんが いる。"
+                  }
+                },
+                {
+                  "en": "Who helps us when there's a fire?",
+                  "ja": "かじの とき、だれが たすけて くれるの？",
+                  "reply": {
+                    "en": "Firefighters do! Look at their red truck!",
+                    "ja": "しょうぼうしさんだよ！ あの あかい くるまを みて！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Beep! Quiz time! Who works at a hospital?",
+                "ja": "ピッ！ クイズの じかん！ びょういんで はたらくのは だれ？"
+              },
+              "answers": [
+                {
+                  "en": "Doctors and nurses do.",
+                  "ja": "おいしゃさんと かんごしさんだよ。",
+                  "reply": {
+                    "en": "Right! They take care of sick people.",
+                    "ja": "せいかい！ びょうきの ひとの せわを するんだ。"
+                  }
+                },
+                {
+                  "en": "Doctors do! Nurses work there, too.",
+                  "ja": "おいしゃさん！ かんごしさんも はたらいて いるよ。",
+                  "reply": {
+                    "en": "That's right! They work together.",
+                    "ja": "そのとおり！ いっしょに はたらいて いるんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now tell me. What do doctors do?",
+                "ja": "じゃあ おしえて。おいしゃさんは なにを するの？"
+              },
+              "answers": [
+                {
+                  "en": "Doctors are people who help sick people.",
+                  "ja": "おいしゃさんは びょうきの ひとを たすける ひとたち だよ。",
+                  "reply": {
+                    "en": "Yes! They keep us healthy.",
+                    "ja": "そう！ ぼくたちを げんきに して くれるんだ。"
+                  }
+                },
+                {
+                  "en": "They help sick people get better.",
+                  "ja": "びょうきの ひとを なおして くれるよ。",
+                  "reply": {
+                    "en": "That's right! Beep!",
+                    "ja": "そのとおり！ ピッ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And what about firefighters?",
+                "ja": "じゃあ、しょうぼうしさんは？"
+              },
+              "answers": [
+                {
+                  "en": "Firefighters are people who put out fires.",
+                  "ja": "しょうぼうしさんは ひを けす ひとたち だよ。",
+                  "reply": {
+                    "en": "Yes! Whoosh! They're so brave.",
+                    "ja": "そう！ シュー！ とても ゆうかん なんだ。"
+                  }
+                },
+                {
+                  "en": "They put out fires and save people!",
+                  "ja": "ひを けして、ひとを たすけるよ！",
+                  "reply": {
+                    "en": "Yes! They're real heroes.",
+                    "ja": "うん！ ほんものの ヒーロー だね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Which job do you think is the most important?",
+                "ja": "どの しごとが いちばん たいせつだと おもう？"
+              },
+              "answers": [
+                {
+                  "en": "I think doctors have the most important job because they keep us healthy.",
+                  "ja": "ぼくたちを げんきに して くれるから、おいしゃさんの しごとが いちばん たいせつだと おもう。",
+                  "reply": {
+                    "en": "I see your point! But every helper is important.",
+                    "ja": "その かんがえ、わかるよ！ でも どの しごとも たいせつ なんだ。"
+                  }
+                },
+                {
+                  "en": "I think firefighters have the most important job because they save lives.",
+                  "ja": "いのちを すくうから、しょうぼうしさんの しごとが いちばん たいせつだと おもう。",
+                  "reply": {
+                    "en": "They do! They're very brave.",
+                    "ja": "そうだね！ とても ゆうかん だもん。"
+                  }
+                },
+                {
+                  "en": "I think 〇〇 have the most important job because they help people.",
+                  "ja": "ひとを たすけるから、〇〇 の しごとが いちばん たいせつだと おもう。",
+                  "reply": {
+                    "en": "Good reason! Every helper is important.",
+                    "ja": "いい りゆう！ どの しごとも たいせつ なんだ。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Every helper makes our city better! Beep!",
+            "ja": "どの おしごとの ひとも、まちを よく して くれるんだね！ ピッ！"
+          }
         }
       },
       "recap": {
@@ -3689,12 +4688,157 @@
         ],
         "aiTask": {
           "goalJa": "リコが テスの やくを するよ。テスに When did you make it? と きこう。むずかしい とき どう する？ と きかれたら I ～, but I didn't give up. を つかって こたえ、Why? と きかれたら りゆうを いおう",
-          "starterEn": "Hi! Let's pretend I'm Tess, and this is my robot dog, Sprocket. I made a lot of mistakes when I built him. What do you do when something is difficult?",
+          "starterEn": "Let's pretend I'm Tess. Hi! This is my robot dog, Sprocket. Woof! Can you introduce me to your friends?",
           "targetExpressions": [
             "This is the girl who invented the robot dog.",
             "I made many mistakes, but I didn't give up.",
             "When did you make it? ― I made it when I was ten."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Tess. Hi! This is my robot dog, Sprocket. Woof! Can you introduce me to your friends?",
+                "ja": "わたしが テスの つもりね。こんにちは！ これは わたしの ロボットいぬ、スプロケットよ。ワン！ おともだちに わたしを しょうかい して くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! This is the girl who invented the robot dog.",
+                  "ja": "いいよ！ この こが ロボットいぬを はつめいした おんなのこ だよ。",
+                  "reply": {
+                    "en": "Thank you! Sprocket says hi, too!",
+                    "ja": "ありがとう！ スプロケットも こんにちはって！"
+                  }
+                },
+                {
+                  "en": "Sure! This is Tess. She invented Sprocket!",
+                  "ja": "いいよ！ こちらは テス。スプロケットを はつめいしたんだよ！",
+                  "reply": {
+                    "en": "Ha ha! Sprocket is wagging his tail!",
+                    "ja": "あはは！ スプロケットが しっぽを ふってる！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Do you want to ask me something?",
+                "ja": "わたしに なにか ききたい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! When did you make it?",
+                  "ja": "うん！ いつ つくったの？",
+                  "reply": {
+                    "en": "I built Sprocket two years ago. I was ten!",
+                    "ja": "2ねん まえに スプロケットを つくったの。10さい だったわ！"
+                  }
+                },
+                {
+                  "en": "Yes! Was it easy?",
+                  "ja": "うん！ かんたん だった？",
+                  "reply": {
+                    "en": "No, it wasn't easy at all!",
+                    "ja": "ううん、ぜんぜん かんたんじゃ なかったわ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "It was hard. Sprocket fell down a lot! What do you do when something is hard?",
+                "ja": "たいへん だったの。スプロケットは なんども ころんだのよ！ きみは むずかしい とき どう する？"
+              },
+              "answers": [
+                {
+                  "en": "I keep trying. When I learned to swim, I made many mistakes, but I didn't give up.",
+                  "ja": "やりつづけるよ。およぎを ならった とき、たくさん まちがえたけど、あきらめなかった。",
+                  "reply": {
+                    "en": "Me too! Mistakes help me learn.",
+                    "ja": "わたしも！ まちがいから まなべるのよ。"
+                  }
+                },
+                {
+                  "en": "I practice a lot. I fell off my bike many times, but I didn't give up.",
+                  "ja": "たくさん れんしゅう するよ。じてんしゃで なんども ころんだけど、あきらめなかった。",
+                  "reply": {
+                    "en": "Wow! Now you can ride well, right?",
+                    "ja": "すごい！ いまは じょうずに のれるんでしょう？"
+                  }
+                },
+                {
+                  "en": "I ask my friends for help.",
+                  "ja": "ともだちに てつだって もらうよ。",
+                  "reply": {
+                    "en": "Good idea! Friends are a big help.",
+                    "ja": "いい かんがえ！ ともだちは とても たよりに なるよね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why is it important to keep trying?",
+                "ja": "どうして やりつづける ことが たいせつ なのかな？"
+              },
+              "answers": [
+                {
+                  "en": "Because mistakes help us learn.",
+                  "ja": "まちがいから まなべる から。",
+                  "reply": {
+                    "en": "Yes! That's what I always say!",
+                    "ja": "そう！ わたしも いつも そう いってるの！"
+                  }
+                },
+                {
+                  "en": "Because I feel so happy when I finally do it!",
+                  "ja": "やっと できた とき、すごく うれしい から！",
+                  "reply": {
+                    "en": "I know that feeling! It's the best!",
+                    "ja": "その きもち、わかる！ さいこう だよね！"
+                  }
+                },
+                {
+                  "en": "I think it's important because 〇〇.",
+                  "ja": "〇〇 だから たいせつだと おもう。",
+                  "reply": {
+                    "en": "That's a good reason!",
+                    "ja": "いい りゆう だね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you're the inventor! Pretend you made a robot. When did you make it?",
+                "ja": "こんどは きみが はつめいかよ！ ロボットを つくった つもりに なってね。いつ つくったの？"
+              },
+              "answers": [
+                {
+                  "en": "I made it when I was ten.",
+                  "ja": "10さいの ときに つくったよ。",
+                  "reply": {
+                    "en": "Wow! That's just like me!",
+                    "ja": "わあ！ わたしと おなじ！"
+                  }
+                },
+                {
+                  "en": "I made it last year. It's a robot cat!",
+                  "ja": "きょねん つくったよ。ロボットの ネコ なんだ！",
+                  "reply": {
+                    "en": "A robot cat? Sprocket wants to meet it!",
+                    "ja": "ロボットの ネコ？ スプロケットが あいたいって！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Keep inventing, and never give up!",
+            "ja": "これからも はつめいを つづけてね。ぜったいに あきらめないでね！"
+          }
         }
       },
       "recap": {
@@ -4190,12 +5334,165 @@
         ],
         "aiTask": {
           "goalJa": "キコが ノバの やくを するよ。ノバと しごと当てクイズを しよう。Give me one more hint, please. で ヒントを もらい、Are you a ～? と こたえよう。つぎは I'm a person who ～. で じぶんで クイズを だそう",
-          "starterEn": "Beep! Let's pretend I'm Nova. Time for Who Am I? Here's my riddle: I'm a person who grows vegetables. Can you guess my job? Then you make a quiz for me!",
+          "starterEn": "Let's pretend I'm Nova. Beep! Let's play Who Am I? I wear a uniform, and I help people. Who am I?",
           "targetExpressions": [
             "I'm a person who works at night and keeps you safe.",
             "Are you a police officer? ― That's right!",
             "Give me one more hint, please."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Nova. Beep! Let's play Who Am I? I wear a uniform, and I help people. Who am I?",
+                "ja": "わたしが ノバの つもりね。ピッ！「わたしは だれでしょう？」を しよう！ わたしは せいふくを きて、ひとを たすけます。わたしは だれ？"
+              },
+              "answers": [
+                {
+                  "en": "Are you a police officer?",
+                  "ja": "けいさつかんですか？",
+                  "reply": {
+                    "en": "Good guess, but no! I put out fires. I'm a firefighter!",
+                    "ja": "いい よそう、でも ちがうの！ ひを けすのよ。しょうぼうしです！"
+                  }
+                },
+                {
+                  "en": "Give me one more hint, please.",
+                  "ja": "もう 1つ ヒントを ください。",
+                  "reply": {
+                    "en": "OK! I put out fires. I'm a firefighter!",
+                    "ja": "いいよ！ ひを けすのよ。しょうぼうしです！"
+                  }
+                },
+                {
+                  "en": "Are you a firefighter?",
+                  "ja": "しょうぼうしですか？",
+                  "reply": {
+                    "en": "That's right! Whoosh! Beep!",
+                    "ja": "せいかい！ シュー！ ピッ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Next one! I get up very early every day. Who am I?",
+                "ja": "つぎの もんだい！ わたしは まいにち とても はやく おきます。わたしは だれ？"
+              },
+              "answers": [
+                {
+                  "en": "Give me one more hint, please.",
+                  "ja": "もう 1つ ヒントを ください。",
+                  "reply": {
+                    "en": "OK! I make fresh bread. I'm a baker!",
+                    "ja": "いいよ！ やきたての パンを つくるの。パンやさんです！"
+                  }
+                },
+                {
+                  "en": "Are you a farmer?",
+                  "ja": "のうかの ひとですか？",
+                  "reply": {
+                    "en": "Good guess, but no! I make bread. I'm a baker!",
+                    "ja": "いい よそう、でも ちがうの！ パンを つくるのよ。パンやさんです！"
+                  }
+                },
+                {
+                  "en": "Are you a baker?",
+                  "ja": "パンやさんですか？",
+                  "reply": {
+                    "en": "That's right! Fresh bread for everyone!",
+                    "ja": "せいかい！ みんなに やきたての パンを！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now it's your turn. Give me a quiz!",
+                "ja": "こんどは きみの ばん。わたしに クイズを だして！"
+              },
+              "answers": [
+                {
+                  "en": "I'm a person who works at night and keeps you safe.",
+                  "ja": "わたしは よるに はたらいて、みんなを まもる ひとです。",
+                  "reply": {
+                    "en": "Hmm. Are you a police officer?",
+                    "ja": "うーん。けいさつかんですか？"
+                  }
+                },
+                {
+                  "en": "I'm a person who grows vegetables.",
+                  "ja": "わたしは やさいを そだてる ひとです。",
+                  "reply": {
+                    "en": "Hmm. Are you a farmer?",
+                    "ja": "うーん。のうかの ひとですか？"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Beep! Am I right?",
+                "ja": "ピッ！ あたり？"
+              },
+              "answers": [
+                {
+                  "en": "That's right!",
+                  "ja": "せいかい！",
+                  "reply": {
+                    "en": "Yay! I got it! Beep!",
+                    "ja": "やった！ あたった！ ピッ！"
+                  }
+                },
+                {
+                  "en": "That's right! You're good at this!",
+                  "ja": "せいかい！ クイズが とくい なんだね！",
+                  "reply": {
+                    "en": "Thank you! It was a fun quiz.",
+                    "ja": "ありがとう！ たのしい クイズ だったよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Which job do you think is the coolest?",
+                "ja": "どの しごとが いちばん かっこいいと おもう？"
+              },
+              "answers": [
+                {
+                  "en": "I think an astronaut is the coolest because space is so big.",
+                  "ja": "うちゅうは とても ひろいから、うちゅうひこうしが いちばん かっこいいと おもう。",
+                  "reply": {
+                    "en": "Me too! I want to see the Earth from space!",
+                    "ja": "わたしも！ うちゅうから ちきゅうを みて みたいな！"
+                  }
+                },
+                {
+                  "en": "I think a baker is the coolest because fresh bread is delicious.",
+                  "ja": "やきたての パンは おいしいから、パンやさんが いちばん かっこいいと おもう。",
+                  "reply": {
+                    "en": "Yum! I agree!",
+                    "ja": "おいしいよね！ さんせい！"
+                  }
+                },
+                {
+                  "en": "I think 〇〇 is the coolest because the job looks fun.",
+                  "ja": "しごとが たのしそう だから、〇〇 が いちばん かっこいいと おもう。",
+                  "reply": {
+                    "en": "That's a great reason! Beep!",
+                    "ja": "すてきな りゆう だね！ ピッ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Who Am I? is so much fun! Let's play again!",
+            "ja": "「わたしは だれでしょう？」って すごく たのしい！ また やろうね！"
+          }
         }
       },
       "recap": {
@@ -4698,12 +5995,189 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが ノバの やくを するよ。ノバと みらいの しごとの はなしを しよう。In the future, there will be people who ～. で よそうし、なにに なりたい？ と きかれたら I want to be ～ because ～. で こたえよう",
-          "starterEn": "Beep! Let's pretend I'm Nova. Welcome to the Future Job Fair! In the future, there will be many new jobs. What job do you want, and why?",
+          "starterEn": "Let's pretend I'm Nova. Beep! Welcome to the Future Job Fair! Look at all these posters. Which one do you like?",
           "targetExpressions": [
             "In the future, there will be people who take care of robots.",
             "I want to be a space farmer because I like plants.",
             "What do you want to be? ― I want to be an ocean cleaner."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Nova. Beep! Welcome to the Future Job Fair! Look at all these posters. Which one do you like?",
+                "ja": "ぼくが ノバの つもりね。ピッ！ みらいの しごとフェアへ ようこそ！ ポスターが いっぱい あるよ。どれが すき？"
+              },
+              "answers": [
+                {
+                  "en": "I like the ocean cleaner poster!",
+                  "ja": "うみを きれいに する ひとの ポスターが すき！",
+                  "reply": {
+                    "en": "Me too! A clean sea is so important.",
+                    "ja": "ぼくも！ きれいな うみって とても たいせつ。"
+                  }
+                },
+                {
+                  "en": "I like the space farmer poster!",
+                  "ja": "うちゅうで やさいを そだてる ひとの ポスターが すき！",
+                  "reply": {
+                    "en": "Ooh! Farming in space! Beep!",
+                    "ja": "わあ！ うちゅうで のうぎょう！ ピッ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "In the future, there will be new jobs. What kind of jobs will there be?",
+                "ja": "みらいには あたらしい しごとが できるよ。どんな しごとが あると おもう？"
+              },
+              "answers": [
+                {
+                  "en": "In the future, there will be people who take care of robots.",
+                  "ja": "みらいには ロボットの せわを する ひとが いると おもう。",
+                  "reply": {
+                    "en": "Yes! Robots will need doctors, too!",
+                    "ja": "うん！ ロボットにも おいしゃさんが いるね！"
+                  }
+                },
+                {
+                  "en": "In the future, there will be people who clean the ocean.",
+                  "ja": "みらいには うみを きれいに する ひとが いると おもう。",
+                  "reply": {
+                    "en": "Good idea! The sea will be so clean.",
+                    "ja": "いい かんがえ！ うみが とても きれいに なるね。"
+                  }
+                },
+                {
+                  "en": "In the future, there will be people who 〇〇.",
+                  "ja": "みらいには 〇〇 ひとが いると おもう。",
+                  "reply": {
+                    "en": "Interesting idea! Beep!",
+                    "ja": "おもしろい かんがえ！ ピッ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why do you think so?",
+                "ja": "どうして そう おもうの？"
+              },
+              "answers": [
+                {
+                  "en": "Because the world will change a lot.",
+                  "ja": "せかいが たくさん かわる から。",
+                  "reply": {
+                    "en": "That's true! New things need new helpers.",
+                    "ja": "そうだね！ あたらしい ものには あたらしい てつだいが いるね。"
+                  }
+                },
+                {
+                  "en": "Because we'll have new problems to solve.",
+                  "ja": "とかなきゃ いけない あたらしい もんだいが でて くる から。",
+                  "reply": {
+                    "en": "Good thinking! People are great problem solvers.",
+                    "ja": "いい かんがえ！ ひとは もんだいを とくのが とくい だもんね。"
+                  }
+                },
+                {
+                  "en": "Because 〇〇.",
+                  "ja": "〇〇 だから。",
+                  "reply": {
+                    "en": "I see! Good reason.",
+                    "ja": "なるほど！ いい りゆう だね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now ask me about my dream!",
+                "ja": "こんどは ぼくの ゆめを きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "What do you want to be?",
+                  "ja": "なにに なりたいの？",
+                  "reply": {
+                    "en": "I want to be a robot doctor! Beep!",
+                    "ja": "ロボットの おいしゃさんに なりたい！ ピッ！"
+                  }
+                },
+                {
+                  "en": "What's your dream job?",
+                  "ja": "ゆめの しごとは なに？",
+                  "reply": {
+                    "en": "A robot doctor! I want to help my robot friends!",
+                    "ja": "ロボットの おいしゃさん！ ロボットの ともだちを たすけたいんだ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you tell me. What do you want to be?",
+                "ja": "こんどは きみの ばん。なにに なりたい？"
+              },
+              "answers": [
+                {
+                  "en": "I want to be a space farmer because I like plants.",
+                  "ja": "しょくぶつが すきだから、うちゅうで やさいを そだてる ひとに なりたい。",
+                  "reply": {
+                    "en": "A space farmer! You can grow food on the moon!",
+                    "ja": "うちゅうの のうか！ つきで たべものを そだてられるね！"
+                  }
+                },
+                {
+                  "en": "I want to be an ocean cleaner. I want a clean sea.",
+                  "ja": "うみを きれいに する ひとに なりたい。きれいな うみが いいな。",
+                  "reply": {
+                    "en": "What a dream! The fish will be so happy.",
+                    "ja": "すてきな ゆめ！ さかなたちが とても よろこぶね。"
+                  }
+                },
+                {
+                  "en": "I want to be 〇〇 because it's exciting.",
+                  "ja": "わくわく するから、〇〇 に なりたい。",
+                  "reply": {
+                    "en": "That's a wonderful dream!",
+                    "ja": "すてきな ゆめ だね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Do you think your dream will come true?",
+                "ja": "きみの ゆめ、かなうと おもう？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I'll study hard.",
+                  "ja": "うん！ いっしょうけんめい べんきょう する。",
+                  "reply": {
+                    "en": "Beep! I believe in you!",
+                    "ja": "ピッ！ きみを しんじてるよ！"
+                  }
+                },
+                {
+                  "en": "I hope so! I'll do my best every day.",
+                  "ja": "そう だと いいな！ まいにち がんばる。",
+                  "reply": {
+                    "en": "You can do it! Beep!",
+                    "ja": "きみなら できるよ！ ピッ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "The future will be full of wonderful jobs! Beep!",
+            "ja": "みらいは すてきな しごとで いっぱいに なるね！ ピッ！"
+          }
         }
       },
       "recap": {
@@ -5204,12 +6678,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルが テスの やくを するよ。テスに まちで こまって いる ことを はなそう。The problem is that ～. で もんだいを いい、Why? と きかれたら りゆうを、For example? と きかれたら れいを いおう",
-          "starterEn": "Hi! Let's pretend I'm Tess. Inventors always start with a problem. Can you think of a problem in a town? What's the problem, and why is it hard?",
+          "starterEn": "Let's pretend I'm Tess. Hi! Look at Mr. Shell on Hill Street. He's stopping again. Can you ask him what's wrong?",
           "targetExpressions": [
             "The problem is that older people can't carry heavy bags.",
             "What's the problem? ― The hill is steep, and the bags are heavy.",
             "Let's find a way to help."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Tess. Hi! Look at Mr. Shell on Hill Street. He's stopping again. Can you ask him what's wrong?",
+                "ja": "ぼくが テスの つもりね。こんにちは！ ヒルどおりの シェルさんを みて。また とまってる。どう したのか きいて くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Excuse me. What's the problem?",
+                  "ja": "いいよ！ すみません。なにが こまって いるんですか？",
+                  "reply": {
+                    "en": "He's pointing at his bags and the hill.",
+                    "ja": "シェルさん、ふくろと さかを ゆびさしてる。"
+                  }
+                },
+                {
+                  "en": "OK! Excuse me, Mr. Shell. Are you OK?",
+                  "ja": "うん！ すみません、シェルさん。だいじょうぶですか？",
+                  "reply": {
+                    "en": "He says he's tired. He's pointing at his bags.",
+                    "ja": "つかれたって。ふくろを ゆびさしてるよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So, what do you think? Why does he stop so much?",
+                "ja": "それで、どう おもう？ どうして なんども とまるの かな？"
+              },
+              "answers": [
+                {
+                  "en": "Because the hill is steep, and the bags are heavy.",
+                  "ja": "さかが きゅうで、ふくろが おもい から。",
+                  "reply": {
+                    "en": "I think so, too. Poor Mr. Shell!",
+                    "ja": "ぼくも そう おもう。シェルさん、たいへん だね！"
+                  }
+                },
+                {
+                  "en": "I think the bags are the problem because he walks fine without them.",
+                  "ja": "ふくろが ないと ふつうに あるけるから、ふくろが もんだいだと おもう。",
+                  "reply": {
+                    "en": "Good point! The bags are too heavy.",
+                    "ja": "いい ところに きが ついたね！ ふくろが おもすぎるんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's think bigger. Many older people live on this hill. What's the big problem?",
+                "ja": "もっと ひろく かんがえよう。この さかには おとしよりが たくさん すんで いるよ。おおきな もんだいは なに？"
+              },
+              "answers": [
+                {
+                  "en": "The problem is that older people can't carry heavy bags.",
+                  "ja": "もんだいは、おとしよりが おもい ふくろを はこべない ことだよ。",
+                  "reply": {
+                    "en": "Yes! That's a big problem for our city.",
+                    "ja": "そう！ まちに とって おおきな もんだい だね。"
+                  }
+                },
+                {
+                  "en": "The problem is that the hill is too steep for them.",
+                  "ja": "もんだいは、さかが おとしよりには きゅう すぎる ことだよ。",
+                  "reply": {
+                    "en": "That's true. Walking up is hard for them.",
+                    "ja": "そうだね。のぼるのは たいへん だよね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can you give me an example?",
+                "ja": "れいを 1つ おしえて くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! My grandma can't carry heavy rice bags.",
+                  "ja": "いいよ！ うちの おばあちゃんは おもい おこめの ふくろが はこべないの。",
+                  "reply": {
+                    "en": "Oh, that's hard for her.",
+                    "ja": "そうか、それは たいへん だね。"
+                  }
+                },
+                {
+                  "en": "Sure! Older people stop a lot on stairs, too.",
+                  "ja": "いいよ！ おとしよりは かいだんでも よく とまるよ。",
+                  "reply": {
+                    "en": "That's true. Stairs are hard, too.",
+                    "ja": "そうだね。かいだんも たいへん だね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Inventors always start with a problem. What should we do now?",
+                "ja": "はつめいかは いつも もんだいから はじめるんだ。いまから なにを したら いい？"
+              },
+              "answers": [
+                {
+                  "en": "Let's find a way to help.",
+                  "ja": "たすける ほうほうを みつけよう。",
+                  "reply": {
+                    "en": "Yes! We can do it together.",
+                    "ja": "うん！ いっしょなら できるよ。"
+                  }
+                },
+                {
+                  "en": "Let's make an invention for Mr. Shell!",
+                  "ja": "シェルさんの ために はつめいを しよう！",
+                  "reply": {
+                    "en": "Wonderful idea! I can't wait!",
+                    "ja": "すてきな かんがえ！ まちきれない！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Come to my lab tomorrow with your ideas!",
+            "ja": "あした アイデアを もって、わたしの けんきゅうしつに きてね！"
+          }
         }
       },
       "recap": {
@@ -5728,12 +7331,141 @@
         ],
         "aiTask": {
           "goalJa": "リコが テスの やくを するよ。テスに シェルさんを たすける アイデアを つたえよう。My idea is a ～ that ～. で せつめいし、Why? と きかれたら りゆうを いおう",
-          "starterEn": "Hi! Let's pretend I'm Tess. Mr. Shell can't carry heavy bags up the hill. Do you have any ideas? Tell me your idea and why it's good.",
+          "starterEn": "Let's pretend I'm Tess. Welcome to my lab! Mr. Shell needs help with his heavy bags. Let's think together!",
           "targetExpressions": [
             "My idea is a bag that follows you.",
             "Do you have any ideas? ― How about a robot arm?",
             "That's a great idea! Let's draw it."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Tess. Welcome to my lab! Mr. Shell needs help with his heavy bags. Let's think together!",
+                "ja": "わたしが テスの つもりね。けんきゅうしつへ ようこそ！ シェルさんは おもい ふくろで こまって いるの。いっしょに かんがえよう！"
+              },
+              "answers": [
+                {
+                  "en": "OK! Do you have any ideas?",
+                  "ja": "うん！ なにか アイデアは ある？",
+                  "reply": {
+                    "en": "Hmm. How about balloons? The bags can fly up the hill!",
+                    "ja": "うーん。ふうせんは どう？ ふくろが さかの うえまで とんで いけるよ！"
+                  }
+                },
+                {
+                  "en": "Sure! What's your idea?",
+                  "ja": "いいよ！ きみの アイデアは？",
+                  "reply": {
+                    "en": "My idea? Balloons! The bags can fly up the hill!",
+                    "ja": "わたしの アイデア？ ふうせん！ ふくろが さかの うえまで とんで いけるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What do you think about my balloon idea?",
+                "ja": "わたしの ふうせんの アイデア、どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "That's fun, but balloons are a problem on windy days.",
+                  "ja": "たのしいけど、かぜが つよい ひは ふうせんが こまるね。",
+                  "reply": {
+                    "en": "Oh, you're right. The bags could fly away!",
+                    "ja": "あっ、そうね。ふくろが とんで いっちゃうかも！"
+                  }
+                },
+                {
+                  "en": "It's fun! But the bags might fall down.",
+                  "ja": "たのしい！ でも ふくろが おちちゃうかも。",
+                  "reply": {
+                    "en": "Oh no! That's dangerous.",
+                    "ja": "たいへん！ それは あぶないね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now it's your turn. Do you have any ideas?",
+                "ja": "こんどは きみの ばん。なにか アイデアは ある？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! How about a robot arm?",
+                  "ja": "うん！ ロボットの うでは どう？",
+                  "reply": {
+                    "en": "A robot arm can lift heavy bags! Nice!",
+                    "ja": "ロボットの うでなら おもい ふくろも もちあげられる！ いいね！"
+                  }
+                },
+                {
+                  "en": "Yes! How about a little cart?",
+                  "ja": "うん！ ちいさな カートは どう？",
+                  "reply": {
+                    "en": "A cart? That can help, too!",
+                    "ja": "カート？ それも やくに たつね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's a big question. How can Mr. Shell walk up the hill with nothing in his hands?",
+                "ja": "おおきな しつもん。シェルさんが てに なにも もたずに さかを のぼるには、どう したら いい？"
+              },
+              "answers": [
+                {
+                  "en": "My idea is a bag that follows you.",
+                  "ja": "わたしの アイデアは、ついて くる かばん。",
+                  "reply": {
+                    "en": "A bag that follows you? Wow!",
+                    "ja": "ついて くる かばん？ すごい！"
+                  }
+                },
+                {
+                  "en": "My idea is a bag that walks up the hill by itself.",
+                  "ja": "わたしの アイデアは、じぶんで さかを のぼる かばん。",
+                  "reply": {
+                    "en": "A walking bag? So fun!",
+                    "ja": "あるく かばん？ おもしろい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I know! Let's add a little camera to it, so it can see Mr. Shell!",
+                "ja": "そうだ！ ちいさな カメラを つけて、シェルさんが みえるように しよう！"
+              },
+              "answers": [
+                {
+                  "en": "That's a great idea! Let's draw it.",
+                  "ja": "それは いい アイデア！ えに かいて みよう。",
+                  "reply": {
+                    "en": "OK! I'll get some paper and pencils.",
+                    "ja": "うん！ かみと えんぴつを もって くるね。"
+                  }
+                },
+                {
+                  "en": "Good idea! Let's make a model, too.",
+                  "ja": "いい かんがえ！ もけいも つくろう。",
+                  "reply": {
+                    "en": "Yes! I have some boxes and wheels.",
+                    "ja": "うん！ はこと タイヤが あるよ。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Small ideas can help a lot!",
+            "ja": "ちいさな アイデアでも おおきな たすけに なるね！"
+          }
         }
       },
       "recap": {
@@ -6245,12 +7977,149 @@
         ],
         "aiTask": {
           "goalJa": "キコが ノバの やくを するよ。ノバに いえに ある きかいの しくみを せつめいしよう。It uses ～ to ～. や It has ～. を つかい、Why? と きかれたら りゆうを いおう",
-          "starterEn": "Beep! Let's pretend I'm Nova. I use sensors to see the street. Can you think of a machine at home? How does it work?",
+          "starterEn": "Let's pretend I'm Nova. Beep! Look, this is the Follow-Me Bag. Ask me about it!",
           "targetExpressions": [
             "It uses sensors to find you.",
             "How does it work? ― It has a small camera and four wheels.",
             "When you walk, it moves. When you stop, it stops."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Nova. Beep! Look, this is the Follow-Me Bag. Ask me about it!",
+                "ja": "わたしが ノバの つもりね。ピッ！ みて、これが「ついて くる かばん」よ。きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "How does it work?",
+                  "ja": "どう やって うごくの？",
+                  "reply": {
+                    "en": "Let's find out together! Look at the design card.",
+                    "ja": "いっしょに しらべよう！ せっけいの カードを みて。"
+                  }
+                },
+                {
+                  "en": "What's inside it?",
+                  "ja": "なかには なにが はいってるの？",
+                  "reply": {
+                    "en": "Let's find out! Look at the design card.",
+                    "ja": "しらべて みよう！ せっけいの カードを みて。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at the picture. What does it have?",
+                "ja": "えを みて。なにが ついてる？"
+              },
+              "answers": [
+                {
+                  "en": "It has a small camera and four wheels.",
+                  "ja": "ちいさな カメラと タイヤが 4つ ついてるよ。",
+                  "reply": {
+                    "en": "Yes! I see them! Beep!",
+                    "ja": "うん！ みえた！ ピッ！"
+                  }
+                },
+                {
+                  "en": "It has four wheels and a camera!",
+                  "ja": "タイヤが 4つと、カメラが ついてる！",
+                  "reply": {
+                    "en": "Right! The camera is very small.",
+                    "ja": "そう！ カメラは とても ちいさいの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How does it find Mr. Shell?",
+                "ja": "どう やって シェルさんを みつけるの？"
+              },
+              "answers": [
+                {
+                  "en": "It uses sensors to find you.",
+                  "ja": "センサーを つかって ひとを みつけるよ。",
+                  "reply": {
+                    "en": "Sensors! I have sensors, too! Beep!",
+                    "ja": "センサー！ わたしにも センサーが あるよ！ ピッ！"
+                  }
+                },
+                {
+                  "en": "It uses a wrist band. Mr. Shell wears it.",
+                  "ja": "てくびの バンドを つかうよ。シェルさんが つけるの。",
+                  "reply": {
+                    "en": "A wrist band! How smart!",
+                    "ja": "てくびの バンド！ かしこい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What happens when Mr. Shell walks?",
+                "ja": "シェルさんが あるくと どう なるの？"
+              },
+              "answers": [
+                {
+                  "en": "When you walk, it moves. When you stop, it stops.",
+                  "ja": "あるくと うごいて、とまると とまるよ。",
+                  "reply": {
+                    "en": "Like a puppy! Beep!",
+                    "ja": "こいぬ みたい！ ピッ！"
+                  }
+                },
+                {
+                  "en": "It follows him up the hill!",
+                  "ja": "シェルさんに ついて さかを のぼるよ！",
+                  "reply": {
+                    "en": "Wow! He doesn't have to carry anything!",
+                    "ja": "すごい！ なにも もたなくて いいんだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Beep! Is there a machine like this at your house?",
+                "ja": "ピッ！ きみの いえにも こういう きかいは ある？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! We have a robot vacuum. It uses sensors to find walls.",
+                  "ja": "うん！ ロボットそうじきが あるよ。センサーで かべを みつけるの。",
+                  "reply": {
+                    "en": "Smart! It doesn't bump into the walls!",
+                    "ja": "かしこい！ かべに ぶつからないんだね！"
+                  }
+                },
+                {
+                  "en": "Yes! Our rice cooker has a timer. It cooks rice in the morning.",
+                  "ja": "うん！ うちの すいはんきには タイマーが あるよ。あさ ごはんを たくの。",
+                  "reply": {
+                    "en": "A timer! Then breakfast is ready!",
+                    "ja": "タイマー！ それなら あさごはんが できてるね！"
+                  }
+                },
+                {
+                  "en": "No, but I want a robot that cleans my room!",
+                  "ja": "ううん、でも へやを そうじ する ロボットが ほしいな！",
+                  "reply": {
+                    "en": "Ha ha! Me too! Beep!",
+                    "ja": "あはは！ わたしも！ ピッ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's write our ideas on the design card!",
+            "ja": "せっけいの カードに アイデアを かこう！"
+          }
         }
       },
       "recap": {
@@ -6754,12 +8623,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが テスの やくを するよ。テスに しっぱいして やりなおした ことを はなそう。It didn't ～, so I ～. で せつめいし、What went wrong? と きかれたら りゆうを いおう",
-          "starterEn": "Hi! Let's pretend I'm Tess. My first robot didn't work at all. Have you ever tried something again after a mistake? What went wrong, and what did you change?",
+          "starterEn": "Let's pretend I'm Tess. Hi! I heard you tested the Follow-Me Bag on Hill Street. How was it?",
           "targetExpressions": [
             "It didn't work well, so we changed the design.",
             "What went wrong? ― It followed a cat!",
             "Let's try again. This time, it worked!"
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Tess. Hi! I heard you tested the Follow-Me Bag on Hill Street. How was it?",
+                "ja": "ぼくが テスの つもりね。こんにちは！ ヒルどおりで「ついて くる かばん」を ためしたんだって？ どう だった？"
+              },
+              "answers": [
+                {
+                  "en": "It didn't work well, so we changed the design.",
+                  "ja": "うまく いかなかったから、せっけいを かえたよ。",
+                  "reply": {
+                    "en": "Oh, really? Tell me everything!",
+                    "ja": "えっ、ほんと？ ぜんぶ きかせて！"
+                  }
+                },
+                {
+                  "en": "It was bad at first! The bag went into a garden.",
+                  "ja": "さいしょは だめ だった！ かばんが にわに はいっちゃったの。",
+                  "reply": {
+                    "en": "Into a garden? Oh no!",
+                    "ja": "にわに？ たいへん！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So, what went wrong?",
+                "ja": "それで、なにが いけなかったの？"
+              },
+              "answers": [
+                {
+                  "en": "It followed a cat!",
+                  "ja": "ネコに ついて いっちゃったの！",
+                  "reply": {
+                    "en": "A cat? Ha ha! The camera saw the cat!",
+                    "ja": "ネコ？ あはは！ カメラが ネコを みたんだね！"
+                  }
+                },
+                {
+                  "en": "The camera saw a cat, and the bag followed it!",
+                  "ja": "カメラが ネコを みて、かばんが ネコに ついて いったの！",
+                  "reply": {
+                    "en": "Oh no! Silly bag!",
+                    "ja": "あらら！ おばかな かばん！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How did you fix it?",
+                "ja": "どう やって なおしたの？"
+              },
+              "answers": [
+                {
+                  "en": "We turned off the camera and used only the wrist band.",
+                  "ja": "カメラを けして、てくびの バンド だけを つかったよ。",
+                  "reply": {
+                    "en": "Smart! The wrist band always knows where Mr. Shell is.",
+                    "ja": "かしこい！ てくびの バンドなら いつも シェルさんの ばしょが わかるね。"
+                  }
+                },
+                {
+                  "en": "We changed the design. Now it uses only the wrist band.",
+                  "ja": "せっけいを かえたの。いまは てくびの バンド だけを つかうよ。",
+                  "reply": {
+                    "en": "Good choice! No more cats!",
+                    "ja": "いい やりかた！ もう ネコは おわない！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Then what happened?",
+                "ja": "それから どう なったの？"
+              },
+              "answers": [
+                {
+                  "en": "We said, \"Let's try again.\" This time, it worked!",
+                  "ja": "「もう いちど やって みよう」って いったの。こんどは うまく いったよ！",
+                  "reply": {
+                    "en": "Hooray! You didn't give up!",
+                    "ja": "やったー！ あきらめなかったんだね！"
+                  }
+                },
+                {
+                  "en": "We tested it again, and Mr. Shell didn't stop once!",
+                  "ja": "もう いちど ためしたら、シェルさんは 1かいも とまらなかったよ！",
+                  "reply": {
+                    "en": "Wow! What teamwork!",
+                    "ja": "すごい！ すばらしい チームワーク！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "My robot dog test went wrong yesterday, too!",
+                "ja": "わたしの ロボットいぬの テストも、きのう しっぱい したの！"
+              },
+              "answers": [
+                {
+                  "en": "Oh no! What went wrong?",
+                  "ja": "えっ！ なにが いけなかったの？",
+                  "reply": {
+                    "en": "Sprocket ran after a ball! So I added a stop button.",
+                    "ja": "スプロケットが ボールを おいかけちゃったの！ だから ストップボタンを つけたよ。"
+                  }
+                },
+                {
+                  "en": "Really? Did you fix it?",
+                  "ja": "ほんと？ なおしたの？",
+                  "reply": {
+                    "en": "Yes! I added a stop button. Now he comes back!",
+                    "ja": "うん！ ストップボタンを つけたの。いまは ちゃんと もどって くるよ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Mistakes help us make things better. Let's keep testing!",
+            "ja": "しっぱいが ものを よく して くれるんだね。これからも ためして いこう！"
+          }
         }
       },
       "recap": {
@@ -7285,12 +9283,165 @@
         ],
         "aiTask": {
           "goalJa": "ハルが しんさいん ノバの やくを するよ。しんさいん ノバに じぶんの はつめいを プレゼンしよう。This is an invention that helps ～. で しょうかいし、Why? や For example? と きかれたら くわしく こたえよう",
-          "starterEn": "Hello! Let's pretend I'm Nova, a judge at the Invention Pitch. Please tell me about your invention. What does it do, and who does it help?",
+          "starterEn": "Let's pretend I'm Nova, a judge. Beep! Welcome to the Invention Pitch! Your team is next. Are you ready?",
           "targetExpressions": [
             "This is an invention that helps older people carry bags.",
             "Let me show you how it works.",
             "Thank you for listening. Do you have any questions?"
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Nova, a judge. Beep! Welcome to the Invention Pitch! Your team is next. Are you ready?",
+                "ja": "ぼくが しんさいんの ノバの つもりね。ピッ！ はつめい プレゼンたいかいへ ようこそ！ つぎは きみの チームだよ。じゅんびは いい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I'm ready!",
+                  "ja": "うん！ じゅんび できたよ！",
+                  "reply": {
+                    "en": "Wonderful! You can start now.",
+                    "ja": "すばらしい！ はじめて いいよ。"
+                  }
+                },
+                {
+                  "en": "Yes, but I'm a little nervous.",
+                  "ja": "うん、でも ちょっと きんちょう してる。",
+                  "reply": {
+                    "en": "Take a deep breath. You can do it!",
+                    "ja": "おおきく いきを すって。きみなら できるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Beep! Tell me about your invention!",
+                "ja": "ピッ！ きみの はつめいを おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "Hello, judges! This is an invention that helps older people carry bags.",
+                  "ja": "しんさいんの みなさん、こんにちは！ これは おとしよりが ふくろを はこぶのを たすける はつめいです。",
+                  "reply": {
+                    "en": "Interesting! Beep!",
+                    "ja": "おもしろい！ ピッ！"
+                  }
+                },
+                {
+                  "en": "This is the Follow-Me Bag. It follows you up the hill!",
+                  "ja": "これは「ついて くる かばん」です。さかを ついて のぼります！",
+                  "reply": {
+                    "en": "A bag that follows you? Wow!",
+                    "ja": "ついて くる かばん？ すごい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How does it work?",
+                "ja": "どう やって うごくの？"
+              },
+              "answers": [
+                {
+                  "en": "Let me show you how it works. Mr. Shell, please walk.",
+                  "ja": "うごきかたを おみせします。シェルさん、あるいて ください。",
+                  "reply": {
+                    "en": "Wow! It's following him up the hill!",
+                    "ja": "わあ！ シェルさんに ついて さかを のぼってる！"
+                  }
+                },
+                {
+                  "en": "It uses sensors to find you. When you walk, it moves.",
+                  "ja": "センサーで ひとを みつけます。あるくと うごきます。",
+                  "reply": {
+                    "en": "Very clever! Beep!",
+                    "ja": "とても かしこい！ ピッ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why is your invention important?",
+                "ja": "どうして きみの はつめいは たいせつ なの？"
+              },
+              "answers": [
+                {
+                  "en": "Because older people can't carry heavy bags up the hill.",
+                  "ja": "おとしよりは おもい ふくろを もって さかを のぼれない から。",
+                  "reply": {
+                    "en": "I see. That's a real problem.",
+                    "ja": "なるほど。それは ほんとうに こまるね。"
+                  }
+                },
+                {
+                  "en": "I think it's important because older people can go out more.",
+                  "ja": "おとしよりが もっと でかけられるから、たいせつだと おもいます。",
+                  "reply": {
+                    "en": "That's a kind idea. Beep!",
+                    "ja": "やさしい かんがえ だね。ピッ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Beep! I see. Is there anything else?",
+                "ja": "ピッ！ なるほど。ほかに なにか ある？"
+              },
+              "answers": [
+                {
+                  "en": "Thank you for listening. Do you have any questions?",
+                  "ja": "きいて くれて ありがとう ございました。なにか しつもんは ありますか？",
+                  "reply": {
+                    "en": "Yes, I have one question.",
+                    "ja": "うん、しつもんが 1つ あるよ。"
+                  }
+                },
+                {
+                  "en": "That's all. Thank you for listening!",
+                  "ja": "いじょうです。きいて くれて ありがとう ございました！",
+                  "reply": {
+                    "en": "Wonderful! Now I have one question.",
+                    "ja": "すばらしい！ じゃあ、しつもんが 1つ あるよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What happens in the rain?",
+                "ja": "あめの ひは どう なるの？"
+              },
+              "answers": [
+                {
+                  "en": "Good question. I think it's OK because the bag is waterproof.",
+                  "ja": "いい しつもんですね。かばんは みずに つよいので、だいじょうぶだと おもいます。",
+                  "reply": {
+                    "en": "Waterproof! That's smart. Beep!",
+                    "ja": "みずに つよい！ かしこいね。ピッ！"
+                  }
+                },
+                {
+                  "en": "It's OK! The bag is waterproof.",
+                  "ja": "だいじょうぶです！ かばんは みずに つよいんです。",
+                  "reply": {
+                    "en": "Perfect! It's ready for any weather.",
+                    "ja": "ばっちり！ どんな てんきでも だいじょうぶ だね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a wonderful pitch! Beep!",
+            "ja": "すばらしい プレゼン だったよ！ ピッ！"
+          }
         }
       },
       "recap": {
@@ -7814,12 +9965,157 @@
         ],
         "aiTask": {
           "goalJa": "リコが ノバの やくを するよ。ノバに ロボットに ついての かんがえを つたえよう。One good point is that ～. One problem is that ～. で くらべ、Why? と きかれたら りゆうを いおう",
-          "starterEn": "Beep! Let's pretend I'm Nova, a guide robot. Robots can do many jobs. What do you think about robots? Tell me one good point and one problem.",
+          "starterEn": "Let's pretend I'm Nova. Beep! Ask me anything about robots.",
           "targetExpressions": [
             "One good point is that robots never get tired. One problem is that they can break.",
             "What are the good points? ― They can do hard jobs for us.",
             "What do you think about robots?"
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Nova. Beep! Ask me anything about robots.",
+                "ja": "わたしが ノバの つもりね。ピッ！ ロボットの こと、なんでも きいてね。"
+              },
+              "answers": [
+                {
+                  "en": "What do you think about robots?",
+                  "ja": "ロボットの こと、どう おもう？",
+                  "reply": {
+                    "en": "I love robots! I'm a robot! Beep!",
+                    "ja": "ロボット だいすき！ わたし ロボット だもん！ ピッ！"
+                  }
+                },
+                {
+                  "en": "What are the good points?",
+                  "ja": "いい ところは なに？",
+                  "reply": {
+                    "en": "Robots are strong, and they're fast! Beep!",
+                    "ja": "ロボットは ちからもちで、はやいの！ ピッ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now I'll ask you. What are the good points of robots?",
+                "ja": "こんどは わたしが きくね。ロボットの いい ところは なに？"
+              },
+              "answers": [
+                {
+                  "en": "They can do hard jobs for us.",
+                  "ja": "わたしたちの かわりに たいへんな しごとが できるよ。",
+                  "reply": {
+                    "en": "Yes! Like carrying heavy things.",
+                    "ja": "そう！ おもい ものを はこぶ とかね。"
+                  }
+                },
+                {
+                  "en": "They can do dangerous jobs, like fighting fires.",
+                  "ja": "かじを けす みたいな、あぶない しごとが できるよ。",
+                  "reply": {
+                    "en": "That's true! Robots can be very brave.",
+                    "ja": "そうね！ ロボットは とても ゆうかんに なれるの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Robots have problems, too. What's one good point and one problem?",
+                "ja": "ロボットには しんぱいな ところも あるよね。いい ところと しんぱいな ところを 1つずつ おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "One good point is that robots never get tired. One problem is that they can break.",
+                  "ja": "いい ところは、ロボットが ぜったいに つかれない こと。しんぱいな ところは、こわれる ことが ある こと。",
+                  "reply": {
+                    "en": "That's true. Even I break sometimes!",
+                    "ja": "そうね。わたしも ときどき こわれるもん！"
+                  }
+                },
+                {
+                  "en": "One good point is that robots are strong. One problem is that they can't hug you like a friend.",
+                  "ja": "いい ところは、ロボットが ちからもちな こと。しんぱいな ところは、ともだちみたいに ぎゅっと できない こと。",
+                  "reply": {
+                    "en": "That's true. Beep! I can't give warm hugs.",
+                    "ja": "そうね。ピッ！ あったかい ハグは できないの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So, do you like robots?",
+                "ja": "それで、ロボットは すき？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I think robots are great because they help people.",
+                  "ja": "うん！ ひとを たすけて くれるから、ロボットは すごいと おもう。",
+                  "reply": {
+                    "en": "Beep! I'm so happy!",
+                    "ja": "ピッ！ すごく うれしい！"
+                  }
+                },
+                {
+                  "en": "Yes, but I think people need people, too.",
+                  "ja": "うん、でも ひとには ひとも ひつようだと おもう。",
+                  "reply": {
+                    "en": "I agree. I need my friends, too!",
+                    "ja": "わたしも そう おもう。わたしにも ともだちが ひつよう！"
+                  }
+                },
+                {
+                  "en": "Not really. I like real friends better.",
+                  "ja": "あんまり。ほんとうの ともだちの ほうが すき。",
+                  "reply": {
+                    "en": "That's OK! Friends are very special.",
+                    "ja": "だいじょうぶ！ ともだちって とても とくべつ だもんね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What should robots and people do together?",
+                "ja": "ロボットと ひとは いっしょに なにを したら いいと おもう？"
+              },
+              "answers": [
+                {
+                  "en": "They should work together and help each other.",
+                  "ja": "いっしょに はたらいて、たすけあうと いいと おもう。",
+                  "reply": {
+                    "en": "Yes! Teamwork is the best.",
+                    "ja": "そう！ チームワークが いちばん！"
+                  }
+                },
+                {
+                  "en": "Robots can do hard jobs, and people can be kind.",
+                  "ja": "ロボットは たいへんな しごとを して、ひとは やさしく できるよ。",
+                  "reply": {
+                    "en": "What a nice idea! Beep!",
+                    "ja": "すてきな かんがえ！ ピッ！"
+                  }
+                },
+                {
+                  "en": "I think they should 〇〇.",
+                  "ja": "〇〇 と いいと おもう。",
+                  "reply": {
+                    "en": "Interesting! Thank you for telling me.",
+                    "ja": "おもしろい！ おしえて くれて ありがとう。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thinking about good points and problems is smart! Beep!",
+            "ja": "いい ところと しんぱいな ところを かんがえるって かしこいね！ ピッ！"
+          }
         }
       },
       "recap": {
@@ -8339,12 +10635,157 @@
         ],
         "aiTask": {
           "goalJa": "キコが ノバの やくを するよ。ノバと がめんとの つきあいかたを はなそう。～ are useful, but we need ～. を つかい、Why? と きかれたら りゆうを いおう",
-          "starterEn": "Hi! Let's pretend I'm Nova. In this city, there are screens everywhere. Screens are useful, but what's one problem? And how can we take good breaks?",
+          "starterEn": "Let's pretend I'm Nova. Beep! Welcome to the Sky Market! There are screens everywhere! Do you like screens?",
           "targetExpressions": [
             "Screens are useful, but we need breaks.",
             "How much screen time is OK?",
             "Let's look far away and rest our eyes."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Nova. Beep! Welcome to the Sky Market! There are screens everywhere! Do you like screens?",
+                "ja": "わたしが ノバの つもりね。ピッ！ スカイマーケットへ ようこそ！ どこにでも がめんが あるよ！ がめんは すき？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I like watching videos.",
+                  "ja": "うん！ どうがを みるのが すき。",
+                  "reply": {
+                    "en": "Me too! Videos are fun!",
+                    "ja": "わたしも！ どうがって たのしいよね！"
+                  }
+                },
+                {
+                  "en": "Yes, but my eyes feel tired now.",
+                  "ja": "うん、でも いま めが つかれてる。",
+                  "reply": {
+                    "en": "Oh no! Too many screens!",
+                    "ja": "たいへん！ がめんが おおすぎるね！"
+                  }
+                },
+                {
+                  "en": "Not really. I like playing outside.",
+                  "ja": "あんまり。そとで あそぶ ほうが すき。",
+                  "reply": {
+                    "en": "Playing outside is fun, too!",
+                    "ja": "そとで あそぶのも たのしいよね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Screens are on the walls, on the bus, and even on the table! What do you think about screens?",
+                "ja": "かべにも、バスにも、テーブルにまで がめんが ある！ がめんの こと、どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "Screens are useful, but we need breaks.",
+                  "ja": "がめんは べんりだけど、やすみが ひつようだよ。",
+                  "reply": {
+                    "en": "Good point! Beep!",
+                    "ja": "いい ところに きが ついたね！ ピッ！"
+                  }
+                },
+                {
+                  "en": "Screens are fun, but they make my eyes tired.",
+                  "ja": "がめんは たのしいけど、めが つかれちゃう。",
+                  "reply": {
+                    "en": "I know! My eyes feel tired, too.",
+                    "ja": "わかる！ わたしも めが つかれてる。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why do we need breaks?",
+                "ja": "どうして やすみが ひつよう なの？"
+              },
+              "answers": [
+                {
+                  "en": "Because our eyes get tired.",
+                  "ja": "めが つかれる から。",
+                  "reply": {
+                    "en": "That's right! Our eyes need rest.",
+                    "ja": "そのとおり！ めにも やすみが いるの。"
+                  }
+                },
+                {
+                  "en": "Because we need time to play outside, too.",
+                  "ja": "そとで あそぶ じかんも ひつよう だから。",
+                  "reply": {
+                    "en": "Yes! Sunlight is good for us.",
+                    "ja": "うん！ おひさまの ひかりは からだに いいよね。"
+                  }
+                },
+                {
+                  "en": "I think we need breaks because 〇〇.",
+                  "ja": "〇〇 だから、やすみが ひつようだと おもう。",
+                  "reply": {
+                    "en": "I see! Good reason.",
+                    "ja": "なるほど！ いい りゆう だね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Do you have a question for me? I know a lot about screens!",
+                "ja": "わたしに しつもんは ある？ がめんの こと、よく しってるよ！"
+              },
+              "answers": [
+                {
+                  "en": "Yes! How much screen time is OK?",
+                  "ja": "うん！ がめんは どれくらい みて いいの？",
+                  "reply": {
+                    "en": "Not too much! And every twenty minutes, look far away. Beep!",
+                    "ja": "みすぎは だめ！ それから 20ぷん ごとに とおくを みてね。ピッ！"
+                  }
+                },
+                {
+                  "en": "Yes! Are screens bad for sleep?",
+                  "ja": "うん！ がめんは ねむりに よくないの？",
+                  "reply": {
+                    "en": "A little. Turn them off before bed. Beep!",
+                    "ja": "すこしね。ねる まえには けしてね。ピッ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "We've looked at screens for a long time. What should we do now?",
+                "ja": "ずっと がめんを みてたね。いまから なにを したら いい？"
+              },
+              "answers": [
+                {
+                  "en": "Let's look far away and rest our eyes.",
+                  "ja": "とおくを みて、めを やすめよう。",
+                  "reply": {
+                    "en": "Good idea! Look, the mountains are so far away!",
+                    "ja": "いい かんがえ！ みて、やまが あんなに とおくに みえる！"
+                  }
+                },
+                {
+                  "en": "Let's go outside and play!",
+                  "ja": "そとに でて あそぼう！",
+                  "reply": {
+                    "en": "Yes! Let's get some sunlight!",
+                    "ja": "うん！ おひさまを あびよう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "My eyes feel better now! Beep!",
+            "ja": "めが らくに なったよ！ ピッ！"
+          }
         }
       },
       "recap": {
@@ -8861,12 +11302,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが ノバの やくを するよ。ノバと ネットの きまりを はなそう。Think before you ～. や Don't share ～. を つかい、Why? と きかれたら りゆうを いおう（じぶんの じゅうしょや なまえは いわない）",
-          "starterEn": "Hi! Let's pretend I'm Nova. Today, our topic is being safe online. What's one good rule for posting? Why is it important?",
+          "starterEn": "Let's pretend I'm Nova. Beep! Look at my photo! I'm going to post it on the Kids Board!",
           "targetExpressions": [
             "Think before you post.",
             "Don't share your address or school name online.",
             "If something feels wrong, tell a grown-up."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Nova. Beep! Look at my photo! I'm going to post it on the Kids Board!",
+                "ja": "ぼくが ノバの つもりね。ピッ！ ぼくの しゃしんを みて！ キッズボードに のせるんだ！"
+              },
+              "answers": [
+                {
+                  "en": "Wait! Think before you post.",
+                  "ja": "まって！ のせる まえに よく かんがえて。",
+                  "reply": {
+                    "en": "Oh! OK, I'll stop and think.",
+                    "ja": "あっ！ わかった、とまって かんがえるね。"
+                  }
+                },
+                {
+                  "en": "Wait! Let me see it first.",
+                  "ja": "まって！ さきに みせて。",
+                  "reply": {
+                    "en": "OK! Here it is. Beep!",
+                    "ja": "いいよ！ はい、これ。ピッ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look, it's me in front of my house. Is this photo OK?",
+                "ja": "みて、ぼくの いえの まえで とったんだ。この しゃしん、だいじょうぶ？"
+              },
+              "answers": [
+                {
+                  "en": "No! I can see your house number.",
+                  "ja": "だめ！ いえの ばんごうが みえるよ。",
+                  "reply": {
+                    "en": "Oh! I didn't see that!",
+                    "ja": "あっ！ きが つかなかった！"
+                  }
+                },
+                {
+                  "en": "No. Your house number is in the photo.",
+                  "ja": "だめ。しゃしんに いえの ばんごうが うつってる。",
+                  "reply": {
+                    "en": "Oops! You're right!",
+                    "ja": "しまった！ ほんとだ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So, what's the rule?",
+                "ja": "じゃあ、きまりは なに？"
+              },
+              "answers": [
+                {
+                  "en": "Don't share your address or school name online.",
+                  "ja": "ネットで じゅうしょや がっこうの なまえを のせないでね。",
+                  "reply": {
+                    "en": "Got it! No address and no school name.",
+                    "ja": "わかった！ じゅうしょも がっこうの なまえも だめ だね。"
+                  }
+                },
+                {
+                  "en": "Don't share your house number online.",
+                  "ja": "ネットで いえの ばんごうを のせないでね。",
+                  "reply": {
+                    "en": "OK! I'll choose a different photo.",
+                    "ja": "わかった！ べつの しゃしんに するね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why is it important?",
+                "ja": "どうして それが たいせつ なの？"
+              },
+              "answers": [
+                {
+                  "en": "Because strangers can see it.",
+                  "ja": "しらない ひとも みる ことが できる から。",
+                  "reply": {
+                    "en": "Oh! That's scary. Beep!",
+                    "ja": "そうか！ それは こわいね。ピッ！"
+                  }
+                },
+                {
+                  "en": "Because we need to stay safe online.",
+                  "ja": "ネットでも あんぜんに して いないと いけない から。",
+                  "reply": {
+                    "en": "Yes! Safety comes first.",
+                    "ja": "うん！ あんぜんが いちばん だね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What should I do if something online feels strange?",
+                "ja": "ネットで なにか へんだなと おもったら、どう したら いい？"
+              },
+              "answers": [
+                {
+                  "en": "If something feels wrong, tell a grown-up.",
+                  "ja": "なにか おかしいと おもったら、おとなに いってね。",
+                  "reply": {
+                    "en": "OK! I'll tell a grown-up right away.",
+                    "ja": "わかった！ すぐ おとなに いうね。"
+                  }
+                },
+                {
+                  "en": "Stop and tell your teacher or your family.",
+                  "ja": "やめて、せんせいか おうちの ひとに いってね。",
+                  "reply": {
+                    "en": "OK! I'll stop and tell them.",
+                    "ja": "わかった！ やめて、つたえるね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Now I'm safe and smart online! Beep!",
+            "ja": "これで ネットでも あんぜんで かしこく なれたよ！ ピッ！"
+          }
         }
       },
       "recap": {
@@ -9390,12 +11960,157 @@
         ],
         "aiTask": {
           "goalJa": "ハルが ノバの やくを するよ。ノバと じょうずな つかいかたを はなそう。～ can help us, but we should ～. を つかい、For example? と きかれたら たしかめかたの れいを いおう",
-          "starterEn": "Hello! Let's pretend I'm Nova. Some people ask AI helpers for answers. How can AI help you? And why should we check the answers?",
+          "starterEn": "Let's pretend I'm Nova. Beep! I asked the AI Helper about spiders. It says spiders have six legs!",
           "targetExpressions": [
             "AI can help us, but we should check the answers.",
             "Is that answer right? Let's check it in a book.",
             "AI can make mistakes, too."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Nova. Beep! I asked the AI Helper about spiders. It says spiders have six legs!",
+                "ja": "ぼくが ノバの つもりね。ピッ！ AIヘルパーに クモの ことを きいたよ。クモの あしは 6ぽん だって！"
+              },
+              "answers": [
+                {
+                  "en": "Is that answer right? Let's check it in a book.",
+                  "ja": "その こたえ、あってる？ ほんで たしかめよう。",
+                  "reply": {
+                    "en": "Good idea! Here's a book about spiders.",
+                    "ja": "いい かんがえ！ はい、クモの ほんだよ。"
+                  }
+                },
+                {
+                  "en": "Hmm. Is that answer right?",
+                  "ja": "うーん。その こたえ、あってる？",
+                  "reply": {
+                    "en": "I'm not sure. Let's find a book.",
+                    "ja": "わからないな。ほんを さがそう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! This book says spiders have eight legs! What happened?",
+                "ja": "みて！ この ほんには クモの あしは 8ぽんって かいて ある！ どう いう こと？"
+              },
+              "answers": [
+                {
+                  "en": "AI can make mistakes, too.",
+                  "ja": "AIも まちがえる ことが あるんだよ。",
+                  "reply": {
+                    "en": "Wow! Beep! Even me!",
+                    "ja": "そうなんだ！ ピッ！ ぼくも まちがえるかも！"
+                  }
+                },
+                {
+                  "en": "The AI Helper made a mistake!",
+                  "ja": "AIヘルパーが まちがえたんだ！",
+                  "reply": {
+                    "en": "Oh no! Silly AI Helper!",
+                    "ja": "あらら！ おっちょこちょいな AIヘルパー！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So, can we still use AI?",
+                "ja": "それじゃ、AIは まだ つかって いいの かな？"
+              },
+              "answers": [
+                {
+                  "en": "AI can help us, but we should check the answers.",
+                  "ja": "AIは やくに たつけど、こたえは たしかめた ほうが いいよ。",
+                  "reply": {
+                    "en": "That's right! Check, check, check!",
+                    "ja": "そのとおり！ たしかめる、たしかめる！"
+                  }
+                },
+                {
+                  "en": "Yes, but we should look at books, too.",
+                  "ja": "うん、でも ほんも みた ほうが いいね。",
+                  "reply": {
+                    "en": "Yes! Books are very helpful.",
+                    "ja": "うん！ ほんは とても やくに たつね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "For example, how can we check an answer?",
+                "ja": "たとえば、どう やって こたえを たしかめる？"
+              },
+              "answers": [
+                {
+                  "en": "We can look in a book.",
+                  "ja": "ほんで しらべられるよ。",
+                  "reply": {
+                    "en": "Yes! Just like we did today.",
+                    "ja": "うん！ きょう やった みたいにね。"
+                  }
+                },
+                {
+                  "en": "We can ask a librarian.",
+                  "ja": "としょかんの せんせいに きけるよ。",
+                  "reply": {
+                    "en": "Good idea! Librarians know a lot.",
+                    "ja": "いい かんがえ！ としょかんの せんせいは もの しり だもんね。"
+                  }
+                },
+                {
+                  "en": "We can check two websites.",
+                  "ja": "ウェブサイトを 2つ みて たしかめられるよ。",
+                  "reply": {
+                    "en": "Smart! Two is better than one.",
+                    "ja": "かしこい！ 1つより 2つの ほうが いいね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why should we do our own thinking, too?",
+                "ja": "どうして じぶんでも かんがえた ほうが いいの？"
+              },
+              "answers": [
+                {
+                  "en": "Because our brains get stronger.",
+                  "ja": "あたまが つよく なる から。",
+                  "reply": {
+                    "en": "Yes! Thinking is good exercise for your brain.",
+                    "ja": "うん！ かんがえるのは あたまの うんどう だね。"
+                  }
+                },
+                {
+                  "en": "I think it's important because AI isn't always right.",
+                  "ja": "AIは いつも ただしい わけじゃ ないから、たいせつだと おもう。",
+                  "reply": {
+                    "en": "Right! Like the spider legs!",
+                    "ja": "そう！ クモの あしの ときみたいに！"
+                  }
+                },
+                {
+                  "en": "Because 〇〇.",
+                  "ja": "〇〇 だから。",
+                  "reply": {
+                    "en": "I see! Thank you for telling me.",
+                    "ja": "なるほど！ おしえて くれて ありがとう。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Use AI for help, and use your brain for thinking! Beep!",
+            "ja": "AIは おてつだいに、あたまは かんがえる ことに つかおう！ ピッ！"
+          }
         }
       },
       "recap": {
@@ -9916,12 +12631,165 @@
         ],
         "aiTask": {
           "goalJa": "リコが ノバの やくを するよ。ノバと テクノロジーに ついて はなそう。I think ～ because ～. However, ～. で いけんと しんぱいな ことを いい、Why? や For example? と きかれたら こたえよう",
-          "starterEn": "Hi! Let's pretend I'm Nova. It's time for a Technology Talk. Do you think technology is helpful? Tell me why. Then tell me one worry.",
+          "starterEn": "Let's pretend I'm Nova. Beep! Welcome to the Technology Talk! You're the host today. Haru and Kiko are our guests. Ask them the first question!",
           "targetExpressions": [
             "I think technology is helpful because it saves time. However, we shouldn't use it too much.",
             "What do you think about technology, Haru?",
             "Both sides have good reasons."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Nova. Beep! Welcome to the Technology Talk! You're the host today. Haru and Kiko are our guests. Ask them the first question!",
+                "ja": "わたしが ノバの つもりね。ピッ！ テクノロジー トークへ ようこそ！ きょうは きみが しかいよ。ゲストは ハルと キコ。さいしょの しつもんを して！"
+              },
+              "answers": [
+                {
+                  "en": "What do you think about technology, Haru and Kiko?",
+                  "ja": "ハル、キコ、テクノロジーの こと、どう おもう？",
+                  "reply": {
+                    "en": "Haru says it saves time. Kiko says it helps Mr. Shell!",
+                    "ja": "ハルは じかんの せつやくに なるって。キコは シェルさんの やくに たってるって！"
+                  }
+                },
+                {
+                  "en": "Hello, everyone! Today's topic is technology.",
+                  "ja": "みなさん、こんにちは！ きょうの テーマは テクノロジーです。",
+                  "reply": {
+                    "en": "Everyone is clapping! Beep!",
+                    "ja": "みんな はくしゅ してるよ！ ピッ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now I'll ask you. What do you think about technology?",
+                "ja": "こんどは わたしが きくね。テクノロジーの こと、どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "I think technology is helpful because it saves time. However, we shouldn't use it too much.",
+                  "ja": "じかんを せつやく できるから、テクノロジーは やくに たつと おもう。でも、つかいすぎない ほうが いいね。",
+                  "reply": {
+                    "en": "Good point! Beep!",
+                    "ja": "いい ところに きが ついたね！ ピッ！"
+                  }
+                },
+                {
+                  "en": "I think technology is fun because we can make new things.",
+                  "ja": "あたらしい ものが つくれるから、テクノロジーは たのしいと おもう。",
+                  "reply": {
+                    "en": "Yes! Like the Follow-Me Bag!",
+                    "ja": "うん！「ついて くる かばん」みたいにね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can you give me an example?",
+                "ja": "れいを 1つ おしえて くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! The Follow-Me Bag saves Mr. Shell a lot of time.",
+                  "ja": "いいよ！「ついて くる かばん」は シェルさんの じかんを たくさん せつやく して くれるよ。",
+                  "reply": {
+                    "en": "That's true! He's so happy now.",
+                    "ja": "そうね！ シェルさん、いま とても うれしそう。"
+                  }
+                },
+                {
+                  "en": "Sure! Robots clean the streets for us.",
+                  "ja": "いいよ！ ロボットが みちを そうじ して くれるよ。",
+                  "reply": {
+                    "en": "Yes! The streets are so clean.",
+                    "ja": "うん！ みちが とても きれい だよね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Is there a problem with technology?",
+                "ja": "テクノロジーに しんぱいな ところは ある？"
+              },
+              "answers": [
+                {
+                  "en": "Yes. We sometimes look at screens too much.",
+                  "ja": "うん。ときどき がめんを みすぎちゃう。",
+                  "reply": {
+                    "en": "That's true. Our eyes get tired.",
+                    "ja": "そうね。めが つかれちゃうね。"
+                  }
+                },
+                {
+                  "en": "Yes. Machines can break.",
+                  "ja": "うん。きかいは こわれる ことが ある。",
+                  "reply": {
+                    "en": "That's true. Even I break sometimes!",
+                    "ja": "そうね。わたしも ときどき こわれるもん！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Some people say playing outside is more fun than playing with robots. What do you think?",
+                "ja": "ロボットと あそぶより、そとで あそぶ ほうが たのしいって いう ひとも いるよ。どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "I agree. Playing outside is good for our bodies.",
+                  "ja": "さんせい。そとで あそぶと からだに いいもん。",
+                  "reply": {
+                    "en": "Good reason! Beep!",
+                    "ja": "いい りゆう！ ピッ！"
+                  }
+                },
+                {
+                  "en": "I see your point, but robot games are fun, too.",
+                  "ja": "その かんがえも わかるけど、ロボットの ゲームも たのしいよ。",
+                  "reply": {
+                    "en": "Both are fun! Beep!",
+                    "ja": "どっちも たのしいね！ ピッ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you're the host again. How do you finish the talk?",
+                "ja": "また きみが しかいよ。トークを どう しめくくる？"
+              },
+              "answers": [
+                {
+                  "en": "Both sides have good reasons. Thank you, everyone!",
+                  "ja": "どちらの いけんにも いい りゆうが ありますね。みなさん、ありがとう！",
+                  "reply": {
+                    "en": "Beep! What a wonderful talk!",
+                    "ja": "ピッ！ すばらしい トーク だったね！"
+                  }
+                },
+                {
+                  "en": "Both sides have good reasons. Let's use technology wisely!",
+                  "ja": "どちらの いけんにも いい りゆうが ありますね。テクノロジーを かしこく つかおう！",
+                  "reply": {
+                    "en": "Yes! Everyone is clapping!",
+                    "ja": "うん！ みんな はくしゅ してるよ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "That was a great Technology Talk! Beep!",
+            "ja": "すてきな テクノロジー トーク だったね！ ピッ！"
+          }
         }
       },
       "recap": {
@@ -10444,12 +13312,157 @@
         ],
         "aiTask": {
           "goalJa": "キコが ノバの やくを するよ。ノバに 2050ねんの くらしを きかれたら In 2050, people will probably ～. で こたえよう。Why do you think so? と きかれたら Because ～. で りゆうを いおう",
-          "starterEn": "Beep! Let's pretend I'm Nova. Welcome to Tomorrow Hall! What do you think life will be like in 2050? Please tell me your reason, too.",
+          "starterEn": "Let's pretend I'm Nova. Beep! Welcome to Tomorrow Hall! These screens show the year 2050. Ask me a question!",
           "targetExpressions": [
             "In 2050, people will probably live longer.",
             "Why do you think so? ― Because medicine will be better.",
             "What will life be like in 2050? ― I think we'll travel to the moon."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Nova. Beep! Welcome to Tomorrow Hall! These screens show the year 2050. Ask me a question!",
+                "ja": "わたしが ノバの つもりね。ピッ！ トゥモロー・ホールへ ようこそ！ この がめんには 2050ねんが うつって いるの。しつもん してみて！"
+              },
+              "answers": [
+                {
+                  "en": "What will life be like in 2050?",
+                  "ja": "2050ねんの くらしは どう なって いるの？",
+                  "reply": {
+                    "en": "Big question! Let's think together.",
+                    "ja": "おおきな しつもん！ いっしょに かんがえよう。"
+                  }
+                },
+                {
+                  "en": "Will there be flying cars everywhere in 2050?",
+                  "ja": "2050ねんには とぶ くるまが どこにでも あるの？",
+                  "reply": {
+                    "en": "Maybe! Let's think together.",
+                    "ja": "そうかも！ いっしょに かんがえよう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you tell me. How will people live in 2050?",
+                "ja": "じゃあ きみが おしえて。2050ねんに ひとは どんな くらしを して いるかな？"
+              },
+              "answers": [
+                {
+                  "en": "In 2050, people will probably live longer.",
+                  "ja": "2050ねんには、ひとは たぶん いまより ながいき して いるよ。",
+                  "reply": {
+                    "en": "Ooh! Interesting!",
+                    "ja": "わあ！ おもしろい！"
+                  }
+                },
+                {
+                  "en": "In 2050, people will probably have robot friends.",
+                  "ja": "2050ねんには、ひとは たぶん ロボットの ともだちが いるよ。",
+                  "reply": {
+                    "en": "Robot friends? Like me! Beep!",
+                    "ja": "ロボットの ともだち？ わたし みたいに！ ピッ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why do you think so?",
+                "ja": "どうして そう おもうの？"
+              },
+              "answers": [
+                {
+                  "en": "Because medicine will be better.",
+                  "ja": "くすりが もっと よく なる から。",
+                  "reply": {
+                    "en": "Good reason! Doctors will have new tools, too.",
+                    "ja": "いい りゆう！ おいしゃさんも あたらしい どうぐを つかうね。"
+                  }
+                },
+                {
+                  "en": "Because robots will get smarter and kinder.",
+                  "ja": "ロボットが もっと かしこく、やさしく なる から。",
+                  "reply": {
+                    "en": "That's a nice idea! Beep!",
+                    "ja": "すてきな かんがえ！ ピッ！"
+                  }
+                },
+                {
+                  "en": "Because 〇〇.",
+                  "ja": "〇〇 だから。",
+                  "reply": {
+                    "en": "I see! Thank you for your idea.",
+                    "ja": "なるほど！ かんがえを ありがとう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I have a prediction, too. In 2050, robots will cook every meal!",
+                "ja": "わたしにも よそうが あるよ。2050ねんには、ロボットが まいかい ごはんを つくるの！"
+              },
+              "answers": [
+                {
+                  "en": "Really? Why do you think so?",
+                  "ja": "ほんと？ どうして そう おもうの？",
+                  "reply": {
+                    "en": "Because robots get smarter every year! Beep!",
+                    "ja": "ロボットは まいとし かしこく なって いるから！ ピッ！"
+                  }
+                },
+                {
+                  "en": "Robots will cook? That sounds fun!",
+                  "ja": "ロボットが りょうりを するの？ たのしそう！",
+                  "reply": {
+                    "en": "Yes! Robot pancakes every morning! Beep!",
+                    "ja": "うん！ まいあさ ロボットの パンケーキ！ ピッ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Tell me one more prediction! What will life be like in 2050?",
+                "ja": "もう 1つ よそうを おしえて！ 2050ねんの くらしは どう なって いる？"
+              },
+              "answers": [
+                {
+                  "en": "I think we'll travel to the moon.",
+                  "ja": "つきへ りょこう して いると おもう。",
+                  "reply": {
+                    "en": "The moon! We can see the Earth from there!",
+                    "ja": "つき！ そこから ちきゅうが みえるね！"
+                  }
+                },
+                {
+                  "en": "I think we'll travel under the sea.",
+                  "ja": "うみの なかを りょこう して いると おもう。",
+                  "reply": {
+                    "en": "Under the sea? I want to see the fish!",
+                    "ja": "うみの なか？ さかなが みたいな！"
+                  }
+                },
+                {
+                  "en": "I think 〇〇.",
+                  "ja": "〇〇 と おもう。",
+                  "reply": {
+                    "en": "What a fun prediction! Beep!",
+                    "ja": "たのしい よそう だね！ ピッ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's write our predictions on stars! Beep!",
+            "ja": "よそうを ほしに かこう！ ピッ！"
+          }
         }
       },
       "recap": {
@@ -10952,12 +13965,157 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが ロボット先生の やくを するよ。ロボット先生に みらいの がっこうを きかれたら ～ might ～. で こたえよう。Why? と きかれたら りゆうを、For example? と きかれたら れいを いおう",
-          "starterEn": "Hello! Let's pretend I'm a robot teacher from the future. What do you think schools will be like in the future? Why?",
+          "starterEn": "Let's pretend I'm a robot teacher. Beep! Welcome to the classroom of the future! Look, there are no desks!",
           "targetExpressions": [
             "Students might learn at home with robots.",
             "That might be fun, but I'd miss my friends.",
             "What will schools be like in the future? ― Maybe classes will be outside."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm a robot teacher. Beep! Welcome to the classroom of the future! Look, there are no desks!",
+                "ja": "ぼくが ロボットの せんせいの つもりね。ピッ！ みらいの きょうしつへ ようこそ！ みて、つくえが ないよ！"
+              },
+              "answers": [
+                {
+                  "en": "Wow! It's so different!",
+                  "ja": "わあ！ ぜんぜん ちがうね！",
+                  "reply": {
+                    "en": "Yes! Everything is new here!",
+                    "ja": "そう！ ここは なにもかも あたらしいんだ！"
+                  }
+                },
+                {
+                  "en": "No desks? Where do we sit?",
+                  "ja": "つくえが ないの？ どこに すわるの？",
+                  "reply": {
+                    "en": "On soft cushions! Beep!",
+                    "ja": "ふかふかの クッションの うえだよ！ ピッ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Ask me something about future schools!",
+                "ja": "みらいの がっこうの こと、なにか きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "What will schools be like in the future?",
+                  "ja": "みらいの がっこうは どう なって いるの？",
+                  "reply": {
+                    "en": "Good question! Let's guess together.",
+                    "ja": "いい しつもん！ いっしょに よそう しよう。"
+                  }
+                },
+                {
+                  "en": "Will there be homework in the future?",
+                  "ja": "みらいにも しゅくだいは あるの？",
+                  "reply": {
+                    "en": "Maybe! Ha ha! Let's guess together.",
+                    "ja": "たぶんね！ あはは！ いっしょに よそう しよう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What's your guess?",
+                "ja": "きみの よそうは？"
+              },
+              "answers": [
+                {
+                  "en": "Students might learn at home with robots.",
+                  "ja": "せいとは いえで ロボットと べんきょう するかも しれない。",
+                  "reply": {
+                    "en": "Beep! I could be your teacher at home!",
+                    "ja": "ピッ！ ぼくが いえで きみの せんせいに なれるね！"
+                  }
+                },
+                {
+                  "en": "Maybe classes will be outside.",
+                  "ja": "たぶん じゅぎょうは そとで あるよ。",
+                  "reply": {
+                    "en": "Outside? Under the trees? Fun!",
+                    "ja": "そと？ きの したで？ たのしそう！"
+                  }
+                },
+                {
+                  "en": "Maybe lunch will be four hours long!",
+                  "ja": "たぶん きゅうしょくの じかんが 4じかん あるよ！",
+                  "reply": {
+                    "en": "Ha ha! That's a fun idea!",
+                    "ja": "あはは！ たのしい かんがえ だね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now imagine this. You learn at home with a robot every day. What do you think?",
+                "ja": "こう そうぞう してみて。まいにち いえで ロボットと べんきょう するの。どう？"
+              },
+              "answers": [
+                {
+                  "en": "That might be fun, but I'd miss my friends.",
+                  "ja": "たのしいかも しれないけど、ともだちに あえなくて さびしいな。",
+                  "reply": {
+                    "en": "I see. Friends are important.",
+                    "ja": "なるほど。ともだちは たいせつ だもんね。"
+                  }
+                },
+                {
+                  "en": "That sounds great! I can sleep longer!",
+                  "ja": "いいね！ もっと ながく ねられる！",
+                  "reply": {
+                    "en": "Ha ha! But you might miss your friends!",
+                    "ja": "あはは！ でも ともだちに あえなくて さびしいかもよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why are friends important at school?",
+                "ja": "どうして がっこうで ともだちが たいせつ なの？"
+              },
+              "answers": [
+                {
+                  "en": "Because talking with friends helps me learn.",
+                  "ja": "ともだちと はなすと まなべる から。",
+                  "reply": {
+                    "en": "Yes! You can share ideas.",
+                    "ja": "そう！ アイデアを わけあえるね。"
+                  }
+                },
+                {
+                  "en": "Because we can play together at recess.",
+                  "ja": "やすみじかんに いっしょに あそべる から。",
+                  "reply": {
+                    "en": "Recess is the best! Beep!",
+                    "ja": "やすみじかんって さいこう！ ピッ！"
+                  }
+                },
+                {
+                  "en": "Because 〇〇.",
+                  "ja": "〇〇 だから。",
+                  "reply": {
+                    "en": "I see! That's a good reason.",
+                    "ja": "なるほど！ いい りゆう だね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Beep! Friends will always be important!",
+            "ja": "ピッ！ ともだちは いつまでも たいせつ だね！"
+          }
         }
       },
       "recap": {
@@ -11460,12 +14618,165 @@
         ],
         "aiTask": {
           "goalJa": "ハルが ノバの やくを するよ。ノバに みらいの いえを きかれたら My future home will have ～. で こたえよう。Why? と きかれたら りゆうも いおう",
-          "starterEn": "Beep! Let's pretend I'm Nova. We can design a home for the future together. What will your future home have? Why do you want it?",
+          "starterEn": "Let's pretend I'm Nova. Beep! This screen is like a magic drawing table. What will your future home have?",
           "targetExpressions": [
             "My future home will have a garden on the roof.",
             "It will have windows that make energy.",
             "What will your future home have? ― It will have a slide from my bedroom!"
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Nova. Beep! This screen is like a magic drawing table. What will your future home have?",
+                "ja": "ぼくが ノバの つもりね。ピッ！ この がめんは まほうの おえかき テーブル みたい。きみの みらいの いえには なにが ある？"
+              },
+              "answers": [
+                {
+                  "en": "My future home will have a garden on the roof.",
+                  "ja": "わたしの みらいの いえには、やねの うえに にわが あるよ。",
+                  "reply": {
+                    "en": "A roof garden! You can grow vegetables!",
+                    "ja": "やねの うえの にわ！ やさいが そだてられるね！"
+                  }
+                },
+                {
+                  "en": "It will have a slide from my bedroom!",
+                  "ja": "わたしの へやから すべりおりる すべりだいが あるよ！",
+                  "reply": {
+                    "en": "A slide? So fun! Beep!",
+                    "ja": "すべりだい？ たのしい！ ピッ！"
+                  }
+                },
+                {
+                  "en": "My future home will have 〇〇.",
+                  "ja": "わたしの みらいの いえには 〇〇 が あるよ。",
+                  "reply": {
+                    "en": "Ooh! Let's draw it!",
+                    "ja": "わあ！ かいて みよう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Tell me one more thing about it!",
+                "ja": "もう 1つ おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "It will have windows that make energy.",
+                  "ja": "エネルギーを つくる まどが あるよ。",
+                  "reply": {
+                    "en": "Smart windows! Beep!",
+                    "ja": "かしこい まど！ ピッ！"
+                  }
+                },
+                {
+                  "en": "It will have a big kitchen for my family.",
+                  "ja": "かぞくの ための おおきな だいどころが あるよ。",
+                  "reply": {
+                    "en": "A big kitchen! You can cook together!",
+                    "ja": "おおきな だいどころ！ いっしょに りょうり できるね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why do you want those things?",
+                "ja": "どうして それが ほしいの？"
+              },
+              "answers": [
+                {
+                  "en": "Because I want to save energy.",
+                  "ja": "エネルギーを せつやく したい から。",
+                  "reply": {
+                    "en": "That's good for the planet!",
+                    "ja": "ちきゅうに やさしいね！"
+                  }
+                },
+                {
+                  "en": "Because I like cooking with my family.",
+                  "ja": "かぞくと りょうりを するのが すき だから。",
+                  "reply": {
+                    "en": "That sounds so fun!",
+                    "ja": "すごく たのしそう！"
+                  }
+                },
+                {
+                  "en": "Because they're fun and useful.",
+                  "ja": "たのしくて べんり だから。",
+                  "reply": {
+                    "en": "Fun and useful! Nice!",
+                    "ja": "たのしくて べんり！ いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now ask me about my future home!",
+                "ja": "こんどは ぼくの みらいの いえの こと、きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "What will your future home have?",
+                  "ja": "きみの みらいの いえには なにが あるの？",
+                  "reply": {
+                    "en": "It will have a charging room for robots! Beep!",
+                    "ja": "ロボットの じゅうでん べやが あるんだ！ ピッ！"
+                  }
+                },
+                {
+                  "en": "Is your future home big?",
+                  "ja": "きみの みらいの いえは おおきいの？",
+                  "reply": {
+                    "en": "It's small, but it has a charging room for robots!",
+                    "ja": "ちいさいけど、ロボットの じゅうでん べやが あるんだ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Which is more important, fun or useful?",
+                "ja": "たのしい のと べんりな の、どっちが たいせつ？"
+              },
+              "answers": [
+                {
+                  "en": "I think useful is more important because we can grow food.",
+                  "ja": "たべものを そだてられるから、べんりな ほうが たいせつだと おもう。",
+                  "reply": {
+                    "en": "Good reason! A garden is very useful.",
+                    "ja": "いい りゆう！ にわは とても やくに たつね。"
+                  }
+                },
+                {
+                  "en": "I think fun is more important because a home should be happy.",
+                  "ja": "いえは たのしい ばしょで あって ほしいから、たのしい ほうが たいせつだと おもう。",
+                  "reply": {
+                    "en": "I like that! A happy home is the best.",
+                    "ja": "いいね！ たのしい いえが いちばん だね。"
+                  }
+                },
+                {
+                  "en": "Both! A good home needs both.",
+                  "ja": "どっちも！ いい いえには りょうほう ひつよう。",
+                  "reply": {
+                    "en": "I agree! Fun and useful!",
+                    "ja": "さんせい！ たのしくて べんり！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's build homes that are fun and useful! Beep!",
+            "ja": "たのしくて べんりな いえを つくろう！ ピッ！"
+          }
         }
       },
       "recap": {
@@ -11969,12 +15280,141 @@
         ],
         "aiTask": {
           "goalJa": "リコが ノバの やくを するよ。ノバに エネルギーの ことを きかれたら If we use clean energy, ～. で こたえよう。Why? と きかれたら りゆうを いおう",
-          "starterEn": "Beep! Let's pretend I'm Nova. I run on sunlight. What kind of clean energy do you like best? Why?",
+          "starterEn": "Let's pretend I'm Nova. Beep! Look at these two model cities. This city has smoke, but that city has blue skies. Why?",
           "targetExpressions": [
             "If we use clean energy, the air will be cleaner.",
             "Clean energy comes from the sun, the wind, and water.",
             "What will happen if we save energy? ― We'll need less power."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Nova. Beep! Look at these two model cities. This city has smoke, but that city has blue skies. Why?",
+                "ja": "わたしが ノバの つもりね。ピッ！ この 2つの もけいの まちを みて。こっちの まちは けむりが でて いるけど、あっちの まちは そらが あおいの。どうして？"
+              },
+              "answers": [
+                {
+                  "en": "Because that city uses clean energy.",
+                  "ja": "あっちの まちは きれいな エネルギーを つかって いる から。",
+                  "reply": {
+                    "en": "That's right! Beep!",
+                    "ja": "そのとおり！ ピッ！"
+                  }
+                },
+                {
+                  "en": "I think the blue city uses the sun and the wind.",
+                  "ja": "そらが あおい まちは、たいようと かぜを つかって いると おもう。",
+                  "reply": {
+                    "en": "Good thinking! It uses clean energy.",
+                    "ja": "いい かんがえ！ きれいな エネルギーを つかって いるの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What will happen if we use clean energy?",
+                "ja": "きれいな エネルギーを つかったら どう なる？"
+              },
+              "answers": [
+                {
+                  "en": "If we use clean energy, the air will be cleaner.",
+                  "ja": "きれいな エネルギーを つかえば、くうきが もっと きれいに なるよ。",
+                  "reply": {
+                    "en": "Yes! We can breathe fresh air.",
+                    "ja": "そう！ きれいな くうきが すえるね。"
+                  }
+                },
+                {
+                  "en": "The sky will be blue, and the air will be fresh.",
+                  "ja": "そらは あおく なって、くうきは きれいに なるよ。",
+                  "reply": {
+                    "en": "Yes! Just like that city!",
+                    "ja": "そう！ あの まちと おなじね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Clean energy is amazing! Tell me more about it!",
+                "ja": "きれいな エネルギーって すごい！ もっと おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "Clean energy comes from the sun, the wind, and water.",
+                  "ja": "きれいな エネルギーは、たいようと かぜと みずから うまれるよ。",
+                  "reply": {
+                    "en": "Right! They never run out. Beep!",
+                    "ja": "せいかい！ ぜったいに なくならないの。ピッ！"
+                  }
+                },
+                {
+                  "en": "Solar panels and windmills make clean energy.",
+                  "ja": "ソーラーパネルと ふうしゃが きれいな エネルギーを つくるよ。",
+                  "reply": {
+                    "en": "Yes! I see some on the model city.",
+                    "ja": "そう！ もけいの まちにも あるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now ask me a question about energy!",
+                "ja": "こんどは エネルギーの こと、しつもん してみて！"
+              },
+              "answers": [
+                {
+                  "en": "What will happen if we save energy?",
+                  "ja": "エネルギーを せつやく したら どう なるの？",
+                  "reply": {
+                    "en": "Good question! Let's find out.",
+                    "ja": "いい しつもん！ しらべて みよう。"
+                  }
+                },
+                {
+                  "en": "Which energy is the best?",
+                  "ja": "どの エネルギーが いちばん いいの？",
+                  "reply": {
+                    "en": "I like all of them! Beep!",
+                    "ja": "ぜんぶ すき！ ピッ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Quiz time! What will happen if we turn off the lights we don't use?",
+                "ja": "クイズの じかん！ つかって いない でんきを けしたら どう なる？"
+              },
+              "answers": [
+                {
+                  "en": "We'll need less power.",
+                  "ja": "でんきが すこしで すむよ。",
+                  "reply": {
+                    "en": "Right! So please turn off that light!",
+                    "ja": "せいかい！ じゃあ、あの でんきを けしてね！"
+                  }
+                },
+                {
+                  "en": "We'll save money, too!",
+                  "ja": "おかねも せつやく できるよ！",
+                  "reply": {
+                    "en": "Yes! And we'll need less power.",
+                    "ja": "そう！ それに でんきも すこしで すむの。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Clean energy keeps our planet happy! Beep!",
+            "ja": "きれいな エネルギーで ちきゅうも にっこり！ ピッ！"
+          }
         }
       },
       "recap": {
@@ -12484,12 +15924,181 @@
         ],
         "aiTask": {
           "goalJa": "キコが ノバの やくを するよ。ノバに みらいの まちの けいかくを きかれたら In our future city, there will be ～. で こたえ、One reason is that ～. で りゆうを いおう",
-          "starterEn": "Beep! Let's pretend I'm Nova. I love city plans. What will there be in your future city? Please give me one reason.",
+          "starterEn": "Let's pretend I'm Nova. Beep! Here's a big map for your future city plan. What will there be in your future city?",
           "targetExpressions": [
             "In our future city, there will be many parks and quiet buses.",
             "One reason is that clean air is good for everyone.",
             "What will there be in your future city? ― There will be a sky library."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Nova. Beep! Here's a big map for your future city plan. What will there be in your future city?",
+                "ja": "わたしが ノバの つもりね。ピッ！ みらいの まちの けいかくの ための おおきな ちずよ。きみたちの みらいの まちには なにが ある？"
+              },
+              "answers": [
+                {
+                  "en": "In our future city, there will be many parks and quiet buses.",
+                  "ja": "わたしたちの みらいの まちには、こうえんと しずかな バスが たくさん あるよ。",
+                  "reply": {
+                    "en": "Parks and quiet buses! Very nice! Beep!",
+                    "ja": "こうえんと しずかな バス！ とても いいね！ ピッ！"
+                  }
+                },
+                {
+                  "en": "There will be a sky library.",
+                  "ja": "そらの としょかんが あるよ。",
+                  "reply": {
+                    "en": "A library in the sky? Wow!",
+                    "ja": "そらに としょかん？ すごい！"
+                  }
+                },
+                {
+                  "en": "In our future city, there will be 〇〇.",
+                  "ja": "わたしたちの みらいの まちには 〇〇 が あるよ。",
+                  "reply": {
+                    "en": "Let's put it on the map!",
+                    "ja": "ちずに かきこもう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Tell me one reason for your plan!",
+                "ja": "きみの けいかくの りゆうを 1つ おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "One reason is that clean air is good for everyone.",
+                  "ja": "りゆうの 1つは、きれいな くうきが みんなに いいから。",
+                  "reply": {
+                    "en": "That's true! Fresh air is the best.",
+                    "ja": "そうね！ きれいな くうきが いちばん。"
+                  }
+                },
+                {
+                  "en": "One reason is that kids love to read and play.",
+                  "ja": "りゆうの 1つは、こどもは よんだり あそんだり するのが だいすき だから。",
+                  "reply": {
+                    "en": "Yes! Kids will love it.",
+                    "ja": "うん！ こどもたちが きっと よろこぶね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now ask me about my future city!",
+                "ja": "こんどは わたしの みらいの まちの こと、きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "What will there be in your future city?",
+                  "ja": "きみの みらいの まちには なにが あるの？",
+                  "reply": {
+                    "en": "There will be benches and gentle hills for older people! Beep!",
+                    "ja": "おとしよりの ための ベンチと なだらかな さかが あるの！ ピッ！"
+                  }
+                },
+                {
+                  "en": "Will there be robots in your city?",
+                  "ja": "きみの まちには ロボットが いるの？",
+                  "reply": {
+                    "en": "Yes! Friendly robot helpers for older people! Beep!",
+                    "ja": "うん！ おとしよりを てつだう やさしい ロボットが いるの！ ピッ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Should everyone feel welcome in our city?",
+                "ja": "わたしたちの まちでは、みんなが きもちよく すごせると いいよね？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Everyone should feel welcome.",
+                  "ja": "うん！ みんなが きもちよく すごせるのが いいね。",
+                  "reply": {
+                    "en": "I agree! Beep!",
+                    "ja": "さんせい！ ピッ！"
+                  }
+                },
+                {
+                  "en": "Of course! Kids, older people, and robots, too!",
+                  "ja": "もちろん！ こどもも、おとしよりも、ロボットもね！",
+                  "reply": {
+                    "en": "Ha ha! Robots, too! Beep!",
+                    "ja": "あはは！ ロボットもね！ ピッ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How can we help older people in our city?",
+                "ja": "まちで おとしよりを どう やって たすけられる かな？"
+              },
+              "answers": [
+                {
+                  "en": "There will be benches on every street.",
+                  "ja": "どの みちにも ベンチを おくよ。",
+                  "reply": {
+                    "en": "Good idea! They can rest anytime.",
+                    "ja": "いい かんがえ！ いつでも やすめるね。"
+                  }
+                },
+                {
+                  "en": "There will be elevators at every station.",
+                  "ja": "どの えきにも エレベーターを つけるよ。",
+                  "reply": {
+                    "en": "Nice! No more stairs!",
+                    "ja": "いいね！ もう かいだんを のぼらなくて いい！"
+                  }
+                },
+                {
+                  "en": "There will be 〇〇.",
+                  "ja": "〇〇 を つくるよ。",
+                  "reply": {
+                    "en": "What a kind idea!",
+                    "ja": "やさしい かんがえ だね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Our plan is almost done! How will you finish the presentation?",
+                "ja": "けいかくは もう すぐ かんせい！ はっぴょうの さいごは どう する？"
+              },
+              "answers": [
+                {
+                  "en": "Thank you for listening! Please come to our city!",
+                  "ja": "きいて くれて ありがとう！ わたしたちの まちに きてね！",
+                  "reply": {
+                    "en": "Everyone is clapping! Beep!",
+                    "ja": "みんな はくしゅ してるよ！ ピッ！"
+                  }
+                },
+                {
+                  "en": "Our future city is a city for everyone!",
+                  "ja": "わたしたちの みらいの まちは、みんなの ための まちです！",
+                  "reply": {
+                    "en": "What a wonderful last line!",
+                    "ja": "すてきな さいごの ことば！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a great plan! Beep!",
+            "ja": "すばらしい けいかく だね！ ピッ！"
+          }
         }
       },
       "recap": {
@@ -12988,12 +16597,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが テスの やくを するよ。テスに くだけた ことばで はなしかけられたら、So you mean ～? で いみを たしかめよう。さいごに We say ～ with friends, but we write ～. と いおう",
-          "starterEn": "Hey! Let's pretend I'm Tess. I'm gonna build a new robot today. Do you wanna help me? What should it do?",
+          "starterEn": "Let's pretend I'm Tess. Look at my new robot arm! I'm gonna try it!",
           "targetExpressions": [
             "\"I'm gonna try it!\" means \"I'm going to try it.\"",
             "Do you wanna play? ― Sure! I'm gonna win!",
             "We say gonna with friends, but we write going to."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Tess. Look at my new robot arm! I'm gonna try it!",
+                "ja": "ぼくが テスの つもりね。わたしの あたらしい ロボットアームを みて！ アイム ゴナ トライ イット！"
+              },
+              "answers": [
+                {
+                  "en": "Gonna? So you mean going to?",
+                  "ja": "ゴナ？ ゴーイング トゥ って いう いみ？",
+                  "reply": {
+                    "en": "Yes! I'm going to try it!",
+                    "ja": "そう！ ためして みるって こと！"
+                  }
+                },
+                {
+                  "en": "Wow! Can I watch?",
+                  "ja": "わあ！ みてても いい？",
+                  "reply": {
+                    "en": "Of course! Watch this!",
+                    "ja": "もちろん！ みてて！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Gonna is a fast way to say going to. Can you explain it to your friends?",
+                "ja": "ゴナは ゴーイング トゥを はやく いう いいかた なの。おともだちに せつめい できる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! \"I'm gonna try it!\" means \"I'm going to try it.\"",
+                  "ja": "いいよ！「アイム ゴナ トライ イット」は「アイム ゴーイング トゥ トライ イット」って いう いみだよ。",
+                  "reply": {
+                    "en": "Perfect! You got it!",
+                    "ja": "ばっちり！ わかってるね！"
+                  }
+                },
+                {
+                  "en": "OK! Gonna means going to.",
+                  "ja": "うん！ ゴナは ゴーイング トゥの こと。",
+                  "reply": {
+                    "en": "Yes, that's right!",
+                    "ja": "そう、そのとおり！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I'm done with my test! Do you wanna play a robot game?",
+                "ja": "テスト おわり！ ドゥ ユー ワナ プレイ ア ロボット ゲーム？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! I'm gonna win!",
+                  "ja": "いいよ！ アイム ゴナ ウィン！",
+                  "reply": {
+                    "en": "Ha ha! We'll see!",
+                    "ja": "あはは！ どうかな！"
+                  }
+                },
+                {
+                  "en": "Yes! Wanna means want to, right?",
+                  "ja": "うん！ ワナは ウォント トゥの こと だよね？",
+                  "reply": {
+                    "en": "Right! Do you want to play? Same thing!",
+                    "ja": "そう！ あそびたい？ って いう いみ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Your turn! Ask me to play in a casual way!",
+                "ja": "きみの ばん！ くだけた いいかたで、あそぼうって さそって！"
+              },
+              "answers": [
+                {
+                  "en": "Do you wanna play?",
+                  "ja": "ドゥ ユー ワナ プレイ？",
+                  "reply": {
+                    "en": "Yeah! I'm gonna win this time!",
+                    "ja": "うん！ こんどは わたしが かつよ！"
+                  }
+                },
+                {
+                  "en": "Do you wanna build a robot?",
+                  "ja": "ドゥ ユー ワナ ビルド ア ロボット？",
+                  "reply": {
+                    "en": "Yeah! I'm gonna make a big one!",
+                    "ja": "うん！ おおきいのを つくるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Should you write gonna in your report?",
+                "ja": "レポートに ゴナって かいても いいの かな？"
+              },
+              "answers": [
+                {
+                  "en": "No. We say gonna with friends, but we write going to.",
+                  "ja": "ううん。ともだちとは ゴナって いうけど、かく ときは ゴーイング トゥって かくよ。",
+                  "reply": {
+                    "en": "Exactly! You're a word expert!",
+                    "ja": "そのとおり！ ことばの はかせ だね！"
+                  }
+                },
+                {
+                  "en": "No! I'll write going to in my report.",
+                  "ja": "ううん！ レポートには ゴーイング トゥって かくよ。",
+                  "reply": {
+                    "en": "Yes! That's the best way.",
+                    "ja": "うん！ それが いちばん いいね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "I'm gonna miss you! I mean, I'm going to miss you!",
+            "ja": "アイム ゴナ ミス ユー！ つまり、さびしく なるって こと！"
+          }
         }
       },
       "recap": {
@@ -13507,12 +17245,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルが ノバの やくを するよ。ノバと きじを よもう。What is this article about? と きかれたら This article is about ～. で こたえ、The main idea is that ～. で だいじな ところを いおう",
-          "starterEn": "Beep! Let's pretend I'm Nova. Here's today's Tomorrow Times. What's this article about? What do you think the main idea is?",
+          "starterEn": "Let's pretend I'm Nova. Beep! Look at this newspaper. It's The Tomorrow Times! Can you read this article? What's it about?",
           "targetExpressions": [
             "This article is about a robot that plants trees.",
             "The main idea is that robots can help nature.",
             "Where did the robot plant the trees? ― It planted them on a mountain."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Nova. Beep! Look at this newspaper. It's The Tomorrow Times! Can you read this article? What's it about?",
+                "ja": "ぼくが ノバの つもりね。ピッ！ この しんぶんを みて。『トゥモロー・タイムズ』だよ！ この きじ、よめる？ なんの きじ？"
+              },
+              "answers": [
+                {
+                  "en": "This article is about a robot that plants trees.",
+                  "ja": "この きじは、きを うえる ロボットの はなしだよ。",
+                  "reply": {
+                    "en": "A tree robot! Its name is Rooty. Beep!",
+                    "ja": "きを うえる ロボット！ なまえは ルーティ だよ。ピッ！"
+                  }
+                },
+                {
+                  "en": "It's about a robot named Rooty.",
+                  "ja": "ルーティって いう ロボットの はなしだよ。",
+                  "reply": {
+                    "en": "Rooty! It plants trees. Beep!",
+                    "ja": "ルーティ！ きを うえるんだ。ピッ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What's the main idea?",
+                "ja": "いちばん だいじな ことは なに？"
+              },
+              "answers": [
+                {
+                  "en": "The main idea is that robots can help nature.",
+                  "ja": "いちばん だいじな ことは、ロボットが しぜんを たすけられる ことだよ。",
+                  "reply": {
+                    "en": "Yes! That's the main idea.",
+                    "ja": "そう！ それが いちばん だいじな ことだね。"
+                  }
+                },
+                {
+                  "en": "Robots can plant trees for us.",
+                  "ja": "ロボットが ぼくたちの かわりに きを うえて くれるんだ。",
+                  "reply": {
+                    "en": "Right! Robots help nature.",
+                    "ja": "そう！ ロボットが しぜんを たすけるんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Ask me a question about the article!",
+                "ja": "きじの こと、しつもん してみて！"
+              },
+              "answers": [
+                {
+                  "en": "Where did the robot plant the trees?",
+                  "ja": "ロボットは どこに きを うえたの？",
+                  "reply": {
+                    "en": "Good question! Let's look.",
+                    "ja": "いい しつもん！ みて みよう。"
+                  }
+                },
+                {
+                  "en": "How many trees does it plant?",
+                  "ja": "きを なんぼん うえるの？",
+                  "reply": {
+                    "en": "Three hundred trees a day! Beep!",
+                    "ja": "1にちに 300ぼん！ ピッ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at the second line. Where did Rooty plant the trees?",
+                "ja": "2ぎょうめを みて。ルーティは どこに きを うえた？"
+              },
+              "answers": [
+                {
+                  "en": "It planted them on a mountain.",
+                  "ja": "やまに うえたよ。",
+                  "reply": {
+                    "en": "Right! A big, green mountain!",
+                    "ja": "せいかい！ おおきな みどりの やまだよ！"
+                  }
+                },
+                {
+                  "en": "On a mountain! Three hundred trees a day!",
+                  "ja": "やまに！ 1にちに 300ぼん！",
+                  "reply": {
+                    "en": "Yes! So many trees!",
+                    "ja": "そう！ すごく たくさんの き！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Rooty is the best robot ever! Is that a fact or an opinion?",
+                "ja": "ルーティは さいこうの ロボット！ これは じじつ？ それとも いけん？"
+              },
+              "answers": [
+                {
+                  "en": "It's an opinion.",
+                  "ja": "それは いけん だよ。",
+                  "reply": {
+                    "en": "Right! Three hundred trees a day is a fact.",
+                    "ja": "せいかい！ 1にちに 300ぼんは じじつ だね。"
+                  }
+                },
+                {
+                  "en": "It's an opinion. Some people like other robots.",
+                  "ja": "それは いけん だよ。ほかの ロボットが すきな ひとも いるもん。",
+                  "reply": {
+                    "en": "Yes! Opinions can be different.",
+                    "ja": "そう！ いけんは ひとに よって ちがうね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Now you can find facts and opinions! Beep!",
+            "ja": "これで じじつと いけんを みわけられるね！ ピッ！"
+          }
         }
       },
       "recap": {
@@ -14009,12 +17876,149 @@
         ],
         "aiTask": {
           "goalJa": "リコが テスの やくを するよ。テスに じぶんの はつめいを My invention is a ～ that ～. It will help ～. で しょうかいしよう。How does it work? や One problem? と きかれたら こたえよう",
-          "starterEn": "Hi! Let's pretend I'm Tess. The Expo is coming soon. What's your invention? How does it work, and who will it help?",
+          "starterEn": "Let's pretend I'm Tess. Welcome to my lab! Tell me about your invention!",
           "targetExpressions": [
             "My invention is a pencil that checks spelling. It will help students write better.",
             "It has a tiny light that turns red when I make a mistake.",
             "One problem is that it might be expensive. ― We can use cheap parts."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Tess. Welcome to my lab! Tell me about your invention!",
+                "ja": "わたしが テスの つもりね。けんきゅうしつへ ようこそ！ きみの はつめいを おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "My invention is a pencil that checks spelling. It will help students write better.",
+                  "ja": "わたしの はつめいは、つづりを チェックする えんぴつ。せいとが もっと じょうずに かけるように なるよ。",
+                  "reply": {
+                    "en": "A spelling pencil? I love it!",
+                    "ja": "つづりの えんぴつ？ すてき！"
+                  }
+                },
+                {
+                  "en": "My invention is a smart pencil. It checks spelling!",
+                  "ja": "わたしの はつめいは かしこい えんぴつ。つづりを チェック するの！",
+                  "reply": {
+                    "en": "A smart pencil? How cool!",
+                    "ja": "かしこい えんぴつ？ かっこいい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How does it work?",
+                "ja": "どう やって うごくの？"
+              },
+              "answers": [
+                {
+                  "en": "It has a tiny light that turns red when I make a mistake.",
+                  "ja": "まちがえると あかく なる ちいさな ライトが ついて いるの。",
+                  "reply": {
+                    "en": "A red light! Easy to see!",
+                    "ja": "あかい ライト！ わかりやすいね！"
+                  }
+                },
+                {
+                  "en": "It has a tiny speaker. It beeps when I spell a word wrong.",
+                  "ja": "ちいさな スピーカーが ついてるの。つづりを まちがえると ピッて なるよ。",
+                  "reply": {
+                    "en": "A beep! Just like a robot!",
+                    "ja": "ピッて なるの！ ロボット みたい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why is it a good idea?",
+                "ja": "どうして いい アイデア なの？"
+              },
+              "answers": [
+                {
+                  "en": "Because we can learn from our mistakes.",
+                  "ja": "まちがいから まなべる から。",
+                  "reply": {
+                    "en": "Yes! Mistakes help us learn.",
+                    "ja": "そう！ まちがいは まなびに なるね。"
+                  }
+                },
+                {
+                  "en": "I think it's good because students can check words alone.",
+                  "ja": "せいとが じぶんで ことばを たしかめられるから、いいと おもう。",
+                  "reply": {
+                    "en": "That's true! It's like a little teacher.",
+                    "ja": "そうね！ ちいさな せんせい みたい。"
+                  }
+                },
+                {
+                  "en": "Because 〇〇.",
+                  "ja": "〇〇 だから。",
+                  "reply": {
+                    "en": "I see! That's a good reason.",
+                    "ja": "なるほど！ いい りゆう だね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Every invention has a problem. Is there any problem with your pencil?",
+                "ja": "どんな はつめいにも もんだいが あるの。きみの えんぴつに もんだいは ある？"
+              },
+              "answers": [
+                {
+                  "en": "One problem is that it might be expensive.",
+                  "ja": "もんだいは、ねだんが たかいかも しれない こと。",
+                  "reply": {
+                    "en": "Good thinking. Inventors always look for problems.",
+                    "ja": "よく かんがえたね。はつめいかは いつも もんだいを さがすの。"
+                  }
+                },
+                {
+                  "en": "One problem is that it might break easily.",
+                  "ja": "もんだいは、こわれやすいかも しれない こと。",
+                  "reply": {
+                    "en": "Good point. We can use strong parts. But what about the price?",
+                    "ja": "いい ところに きが ついたね。じょうぶな ぶひんを つかえるよ。でも ねだんは どう かな？"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How can we make it cheap?",
+                "ja": "どう したら やすく できる？"
+              },
+              "answers": [
+                {
+                  "en": "We can use cheap parts.",
+                  "ja": "やすい ぶひんを つかえば いいよ。",
+                  "reply": {
+                    "en": "Smart! Then every student can have one.",
+                    "ja": "かしこい！ それなら どの せいとも もてるね。"
+                  }
+                },
+                {
+                  "en": "We can share the pencils in class.",
+                  "ja": "クラスで えんぴつを みんなで つかえば いいよ。",
+                  "reply": {
+                    "en": "Nice idea! Sharing is smart.",
+                    "ja": "いい かんがえ！ みんなで つかうのは かしこいね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "A clear problem and a smart answer. That's a strong proposal!",
+            "ja": "もんだいが はっきり して いて、こたえも かしこい。いい きかくしょ だね！"
+          }
         }
       },
       "recap": {
@@ -14509,12 +18513,173 @@
         ],
         "aiTask": {
           "goalJa": "キコが ノバの やくを するよ。ノバと さよなら ツアー。まちで 見た ものを This is a ～ that ～. で せつめいし、One good point is that ～. で いい ところも いおう",
-          "starterEn": "Beep! Let's pretend I'm Nova. This is our goodbye tour. What was your favorite thing in the City of Tomorrow? What's one good point about it?",
+          "starterEn": "Let's pretend I'm Nova. Beep! This is our goodbye tour. Look at this little green robot in the park! What is it?",
           "targetExpressions": [
             "This is a robot that waters flowers. One good point is that it saves water.",
             "Ms. Lin is a person who designs games. Tess is a girl who invents robots.",
             "What's behind that old door? ― I'm not sure. It has a big clock on it."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Nova. Beep! This is our goodbye tour. Look at this little green robot in the park! What is it?",
+                "ja": "わたしが ノバの つもりね。ピッ！ これは さよなら ツアーよ。こうえんの この ちいさな みどりの ロボットを みて！ これは なに？"
+              },
+              "answers": [
+                {
+                  "en": "This is a robot that waters flowers. One good point is that it saves water.",
+                  "ja": "これは はなに みずを やる ロボットだよ。いい ところは、みずを せつやく できる こと。",
+                  "reply": {
+                    "en": "Yes! It gives each flower just the right amount of water.",
+                    "ja": "そう！ どの はなにも ちょうど いい りょうの みずを あげるの。"
+                  }
+                },
+                {
+                  "en": "It's a robot that waters flowers!",
+                  "ja": "はなに みずを やる ロボットだよ！",
+                  "reply": {
+                    "en": "That's right! It works every morning.",
+                    "ja": "そのとおり！ まいあさ はたらいて いるの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Do you like watering flowers yourself?",
+                "ja": "きみは じぶんで はなに みずを やるのは すき？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! It's fun to water flowers myself.",
+                  "ja": "うん！ じぶんで はなに みずを やるのは たのしいよ。",
+                  "reply": {
+                    "en": "I see your point! Robots can't have that fun.",
+                    "ja": "その きもち、わかる！ ロボットには その たのしさは ないもんね。"
+                  }
+                },
+                {
+                  "en": "No, I sometimes forget. I need that robot!",
+                  "ja": "ううん、ときどき わすれちゃう。あの ロボットが ほしい！",
+                  "reply": {
+                    "en": "Ha ha! It never forgets!",
+                    "ja": "あはは！ あの ロボットは ぜったい わすれないよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "We met so many people here! Who do you remember?",
+                "ja": "ここで たくさんの ひとに あったね！ だれを おぼえてる？"
+              },
+              "answers": [
+                {
+                  "en": "Ms. Lin is a person who designs games. Tess is a girl who invents robots.",
+                  "ja": "リンさんは ゲームを つくる ひと。テスは ロボットを はつめいする おんなのこ。",
+                  "reply": {
+                    "en": "Yes! They're both so creative!",
+                    "ja": "そう！ ふたりとも アイデアが いっぱい！"
+                  }
+                },
+                {
+                  "en": "I remember Mr. Shell and his Follow-Me Bag!",
+                  "ja": "シェルさんと「ついて くる かばん」を おぼえてるよ！",
+                  "reply": {
+                    "en": "Me too! He can walk up the hill easily now.",
+                    "ja": "わたしも！ いまは らくに さかを のぼれるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Beep! Look over there. There's an old door!",
+                "ja": "ピッ！ あっちを みて。ふるい とびらが あるよ！"
+              },
+              "answers": [
+                {
+                  "en": "What's behind that old door?",
+                  "ja": "あの ふるい とびらの むこうには なにが あるの？",
+                  "reply": {
+                    "en": "Hmm, I don't know! Beep!",
+                    "ja": "うーん、わからない！ ピッ！"
+                  }
+                },
+                {
+                  "en": "Wow! It looks very old!",
+                  "ja": "わあ！ すごく ふるそう！",
+                  "reply": {
+                    "en": "It's older than the city! Beep!",
+                    "ja": "まちより ふるいのよ！ ピッ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's go closer. What do you think is behind it?",
+                "ja": "ちかくに いって みよう。むこうには なにが あると おもう？"
+              },
+              "answers": [
+                {
+                  "en": "I'm not sure. It has a big clock on it.",
+                  "ja": "わからない。とびらに おおきな とけいが ついてるね。",
+                  "reply": {
+                    "en": "A clock door! How mysterious!",
+                    "ja": "とけいの とびら！ ふしぎだね！"
+                  }
+                },
+                {
+                  "en": "I think it's a secret room!",
+                  "ja": "ひみつの へやだと おもう！",
+                  "reply": {
+                    "en": "A secret room? How exciting!",
+                    "ja": "ひみつの へや？ わくわく する！"
+                  }
+                },
+                {
+                  "en": "I think 〇〇 is behind it.",
+                  "ja": "むこうには 〇〇 が あると おもう。",
+                  "reply": {
+                    "en": "Ooh! Maybe! Beep!",
+                    "ja": "わあ！ そうかも！ ピッ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Maybe it will open at the Expo tomorrow. What will you bring?",
+                "ja": "あしたの はくらんかいで ひらくかも。なにを もって いく？"
+              },
+              "answers": [
+                {
+                  "en": "I'll bring our best ideas!",
+                  "ja": "わたしたちの いちばんの アイデアを もって いくよ！",
+                  "reply": {
+                    "en": "Yes! Our best ideas! Beep!",
+                    "ja": "うん！ いちばんの アイデア！ ピッ！"
+                  }
+                },
+                {
+                  "en": "I'll bring the Follow-Me Bag!",
+                  "ja": "「ついて くる かばん」を もって いくよ！",
+                  "reply": {
+                    "en": "Good idea! Everyone will love it!",
+                    "ja": "いい かんがえ！ みんな きっと きに いるよ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "I can't wait for the Expo! Beep!",
+            "ja": "はくらんかいが まちきれない！ ピッ！"
+          }
         }
       },
       "recap": {
@@ -15032,12 +19197,189 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが ノバの やくを するよ。ノバに はくらんかいの かんそうを きかれたら The future is something that we create together. を つかって こたえよう。Why? と きかれたら りゆうも いおう",
-          "starterEn": "Beep! Let's pretend I'm Nova. Welcome to the Invention Expo! Which invention do you like best? Why do you like it?",
+          "starterEn": "Let's pretend I'm Nova. Beep! Welcome to the Invention Expo! Look, Mr. Shell has the Follow-Me Bag. How is it working?",
           "targetExpressions": [
             "The future is something that we create together.",
             "Congratulations on 900 lessons!",
             "Look! The clock door is opening! ― It's the Corridor of Time!"
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Nova. Beep! Welcome to the Invention Expo! Look, Mr. Shell has the Follow-Me Bag. How is it working?",
+                "ja": "ぼくが ノバの つもりね。ピッ！ はつめい はくらんかいへ ようこそ！ みて、シェルさんが「ついて くる かばん」を もってるよ。ちゃんと うごいてる？"
+              },
+              "answers": [
+                {
+                  "en": "It's working perfectly!",
+                  "ja": "かんぺきに うごいてるよ！",
+                  "reply": {
+                    "en": "Hooray! Mr. Shell is smiling!",
+                    "ja": "やったー！ シェルさん、にこにこ してる！"
+                  }
+                },
+                {
+                  "en": "It's following him everywhere!",
+                  "ja": "どこにでも ついて いってるよ！",
+                  "reply": {
+                    "en": "Ha ha! Just like a puppy!",
+                    "ja": "あはは！ こいぬ みたい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at my lunch box! It sings! Which invention do you like best?",
+                "ja": "ぼくの おべんとうばこを みて！ うたうんだよ！ どの はつめいが いちばん すき？"
+              },
+              "answers": [
+                {
+                  "en": "I like your singing lunch box best!",
+                  "ja": "きみの うたう おべんとうばこが いちばん すき！",
+                  "reply": {
+                    "en": "Yay! Beep, beep!",
+                    "ja": "やったー！ ピッ、ピッ！"
+                  }
+                },
+                {
+                  "en": "I like all the inventions. They all help someone.",
+                  "ja": "どの はつめいも すき。みんな だれかの やくに たって いるもん。",
+                  "reply": {
+                    "en": "I see your point! That's true.",
+                    "ja": "その かんがえ、わかるよ！ そのとおり だね。"
+                  }
+                },
+                {
+                  "en": "I like 〇〇 best.",
+                  "ja": "〇〇 が いちばん すき。",
+                  "reply": {
+                    "en": "Good choice! Beep!",
+                    "ja": "いい えらびかた！ ピッ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Guess what? Today is our nine hundredth lesson together!",
+                "ja": "じつはね、きょうは みんなで いっしょに する 900かいめの レッスン なんだ！"
+              },
+              "answers": [
+                {
+                  "en": "Wow! Congratulations on 900 lessons!",
+                  "ja": "わあ！ 900かいの レッスン、おめでとう！",
+                  "reply": {
+                    "en": "Thank you! Congratulations to you, too! Beep!",
+                    "ja": "ありがとう！ きみも おめでとう！ ピッ！"
+                  }
+                },
+                {
+                  "en": "That's amazing! Let's clap for everyone!",
+                  "ja": "すごい！ みんなに はくしゅ しよう！",
+                  "reply": {
+                    "en": "Clap, clap! Everyone is smiling!",
+                    "ja": "パチパチ！ みんな にこにこ してる！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What did you learn in the City of Tomorrow?",
+                "ja": "みらいの まちで なにを まなんだ？"
+              },
+              "answers": [
+                {
+                  "en": "The future is something that we create together. I learned that here.",
+                  "ja": "みらいは みんなで いっしょに つくる もの。ここで それを まなんだよ。",
+                  "reply": {
+                    "en": "Beep! That's a big lesson!",
+                    "ja": "ピッ！ それは おおきな まなび だね！"
+                  }
+                },
+                {
+                  "en": "I learned that mistakes help us make things better.",
+                  "ja": "しっぱいが ものを よく して くれるって まなんだよ。",
+                  "reply": {
+                    "en": "Yes! Like the bag and the cat!",
+                    "ja": "そう！ かばんと ネコの ときみたいに！"
+                  }
+                },
+                {
+                  "en": "I learned that 〇〇.",
+                  "ja": "〇〇 って まなんだよ。",
+                  "reply": {
+                    "en": "That's a great thing to learn!",
+                    "ja": "それは すてきな まなび だね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why do you think so?",
+                "ja": "どうして そう おもうの？"
+              },
+              "answers": [
+                {
+                  "en": "Because we all worked together on the Follow-Me Bag.",
+                  "ja": "みんなで いっしょに「ついて くる かばん」を つくった から。",
+                  "reply": {
+                    "en": "Yes! Everyone helped!",
+                    "ja": "そう！ みんなが てつだったね！"
+                  }
+                },
+                {
+                  "en": "Because our first test went wrong, but the second one worked.",
+                  "ja": "さいしょの テストは しっぱい したけど、2かいめは うまく いった から。",
+                  "reply": {
+                    "en": "That's right! You didn't give up!",
+                    "ja": "そのとおり！ あきらめなかったね！"
+                  }
+                },
+                {
+                  "en": "Because 〇〇.",
+                  "ja": "〇〇 だから。",
+                  "reply": {
+                    "en": "I see! Good reason.",
+                    "ja": "なるほど！ いい りゆう だね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Beep! Listen! Tick, tock, tick, tock!",
+                "ja": "ピッ！ きいて！ チクタク、チクタク！"
+              },
+              "answers": [
+                {
+                  "en": "Look! The clock door is opening!",
+                  "ja": "みて！ とけいの とびらが ひらいて いく！",
+                  "reply": {
+                    "en": "Wow! I see a long, shiny hallway!",
+                    "ja": "わあ！ ながくて ぴかぴかの ろうかが みえる！"
+                  }
+                },
+                {
+                  "en": "The door is open! It's the Corridor of Time!",
+                  "ja": "とびらが ひらいた！ ときの ろうか だ！",
+                  "reply": {
+                    "en": "The Corridor of Time! Beep!",
+                    "ja": "ときの ろうか！ ピッ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's go in together!",
+            "ja": "いっしょに はいろう！"
+          }
         }
       },
       "recap": {

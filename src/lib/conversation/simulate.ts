@@ -236,7 +236,9 @@ export function rolePlayDataIssues(lessonNo: number, conv: LessonConversation): 
       if (JA.test(a.en.replace(NAME_SLOT, ""))) add("japanese-in-suggestion", w);
       if (/\bWorld \d+\b/.test(a.en)) add("roleplay-world-travel", w);
       const n = normalizeWords(a.en).length;
-      if (n > maxWords) add("long-suggestion", `${w}: ${n} 語`);
+      // 目標の 文 そのもの（L845 の 25語の 目標 など）は ながくても よい。目標より ながい 候補は だめ
+      const isWholeTarget = targets.some((t) => normalizeWords(t).join(" ") === normalizeWords(a.en).join(" "));
+      if (n > maxWords && !isWholeTarget) add("long-suggestion", `${w}: ${n} 語`);
       if (a.en.trim().toLowerCase() === t.partner.en.trim().toLowerCase()) add("suggestion-is-partner-line", w);
       checkJa(w, a.ja);
       checkPartnerText(`${w} reply`, a.reply.en, mid);

@@ -22,7 +22,7 @@ const WORLD_FILES = readdirSync(path.join(__dirname, "..", "scripts", "roleplay"
 const SCRIPTED_WORLDS: number[] = WORLD_FILES.map((f) => Number(f.match(/\d+/)![0]));
 const SCRIPTED: LessonRolePlay[] = (
   await Promise.all(WORLD_FILES.map(async (f) => {
-    const mod = await import(`../scripts/roleplay/${f.replace(/\.ts$/, "")}`);
+    const mod = await import(`../scripts/roleplay/world-${f.match(/\d+/)![0]}.ts`);
     return mod[`WORLD_${f.match(/\d+/)![0]}`] as LessonRolePlay[];
   }))
 ).flat();
@@ -131,6 +131,20 @@ describe("run20: ロールプレイ台本の データ チェック", () => {
   it("L1〜400 の 日本語に 漢字が あれば みつける", () => {
     const kanji: LessonConversation = { ...base, rolePlay: { ...base.rolePlay!, closing: { en: "Bye!", ja: "また 明日！" } } };
     expect(rolePlayDataIssues(7, kanji).map((i) => i.kind)).toContain("roleplay-kanji");
+  });
+
+  it("22語より ながい 候補は だめ。ただし 目標の 文 そのもの（L845 の 25語）は よい", () => {
+    const c845 = getLesson(845)!.conversation!;
+    const long = c845.aiTask.targetExpressions.find((t) => t.split(/\s+/).length > 22)!;
+    expect(long).toBeDefined();
+    expect(rolePlayDataIssues(845, c845).map((i) => i.kind)).not.toContain("long-suggestion");
+    const rp = c845.rolePlay!;
+    const t0 = rp.turns[0];
+    const longer: LessonConversation = {
+      ...c845,
+      rolePlay: { ...rp, turns: [{ ...t0, answers: [{ ...t0.answers[0], en: `Yes! ${long}` }, ...t0.answers.slice(1)] }, ...rp.turns.slice(1)] },
+    };
+    expect(rolePlayDataIssues(845, longer).map((i) => i.kind)).toContain("long-suggestion");
   });
 
   it("台本の ある レッスンは ぜんぶ 問題 0（データ・シミュレーション）", () => {

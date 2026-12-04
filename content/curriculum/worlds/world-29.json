@@ -145,12 +145,149 @@
         ],
         "aiTask": {
           "goalJa": "ハルが ペル船長の やくを するよ。ペル船長に Why is the light so weak? と りゆうを きこう。どう したら いいと おもう？ と きかれたら I think ～ because ～. で こたえよう。Why? と きかれたら りゆうを もう 1つ",
-          "starterEn": "Welcome, young friends! Let's pretend I'm Captain Pell. My light is very weak today. How do you think we can make it brighter?",
+          "starterEn": "Let's pretend I'm Captain Pell. Ahoy! You found my lighthouse! Can you read the sign on the door?",
           "targetExpressions": [
             "This light shines when people share ideas.",
             "Welcome to the Lighthouse of Ideas!",
             "Why is the light so weak? ― Nobody shares ideas now."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Captain Pell. Ahoy! You found my lighthouse! Can you read the sign on the door?",
+                "ja": "ぼくが ペルせんちょうって ことに しよう。おーい！ ぼくの とうだいを みつけたね！ ドアの かんばん、よめる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Welcome to the Lighthouse of Ideas!",
+                  "ja": "いいよ！ かんがえる とうだいへ ようこそ！",
+                  "reply": {
+                    "en": "That's right! Come in, my friend!",
+                    "ja": "そのとおり！ さあ はいって！"
+                  }
+                },
+                {
+                  "en": "Yes! It says, Welcome to the Lighthouse of Ideas!",
+                  "ja": "うん！「かんがえる とうだいへ ようこそ！」って かいて あるよ！",
+                  "reply": {
+                    "en": "Yes! Come in, come in!",
+                    "ja": "そう！ さあ どうぞ、はいって！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "There's a small sign under it, too. What does it say?",
+                "ja": "その したにも ちいさな かんばんが あるよ。なんて かいて ある？"
+              },
+              "answers": [
+                {
+                  "en": "This light shines when people share ideas.",
+                  "ja": "この ひかりは みんなが かんがえを わかちあうと かがやく。",
+                  "reply": {
+                    "en": "Right! Sharing ideas makes it shine.",
+                    "ja": "そのとおり！ かんがえを わかちあうと ひかるんだ。"
+                  }
+                },
+                {
+                  "en": "Let me read it. This light shines when people share ideas.",
+                  "ja": "よんで みるね。この ひかりは みんなが かんがえを わかちあうと かがやく。",
+                  "reply": {
+                    "en": "Nice reading! That's my favorite sign.",
+                    "ja": "じょうずに よめたね！ ぼくの おきにいりの かんばん なんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "But look up at the top. The light is very weak. Ask me about it!",
+                "ja": "でも てっぺんを みて。ひかりが とても よわいんだ。それに ついて きいて みて！"
+              },
+              "answers": [
+                {
+                  "en": "Why is the light so weak?",
+                  "ja": "どうして ひかりが そんなに よわいの？",
+                  "reply": {
+                    "en": "Good question! Look at the rocks for a clue.",
+                    "ja": "いい しつもん！ いわの ほうに ヒントが あるよ。"
+                  }
+                },
+                {
+                  "en": "Why is the light so weak? Is it broken?",
+                  "ja": "どうして ひかりが そんなに よわいの？ こわれてるの？",
+                  "reply": {
+                    "en": "No, it isn't broken. Look at the rocks for a clue.",
+                    "ja": "ううん、こわれて ないよ。いわの ほうに ヒントが あるよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "See the animals there? Some argue, and some say nothing. So, why is the light weak?",
+                "ja": "あそこの どうぶつたち、みえる？ いいあらそう こも いれば、なにも いわない こも いる。じゃあ、どうして ひかりが よわいの？"
+              },
+              "answers": [
+                {
+                  "en": "Because nobody shares ideas now.",
+                  "ja": "いまは だれも かんがえを わかちあわないから。",
+                  "reply": {
+                    "en": "Yes, that's it! The animals stopped talking kindly.",
+                    "ja": "そう、それだよ！ どうぶつたちが やさしく はなさなく なったんだ。"
+                  }
+                },
+                {
+                  "en": "I think it's weak because nobody shares ideas now.",
+                  "ja": "いまは だれも かんがえを わかちあわないから よわいんだと おもう。",
+                  "reply": {
+                    "en": "Exactly! The animals stopped sharing.",
+                    "ja": "そのとおり！ どうぶつたちが わかちあうのを やめちゃったんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh dear. What can we do? What do you think?",
+                "ja": "こまったなあ。どう したら いいかな？ きみは どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "I think we can help because we're good at listening.",
+                  "ja": "わたしたちは きくのが じょうずだから、てつだえると おもう。",
+                  "reply": {
+                    "en": "Listening! What a kind idea.",
+                    "ja": "きくこと！ やさしい かんがえ だね。"
+                  }
+                },
+                {
+                  "en": "I think we should share lots of ideas because the light needs them.",
+                  "ja": "ひかりには かんがえが ひつようだから、たくさん わかちあうと いいと おもう。",
+                  "reply": {
+                    "en": "Yes! More ideas, more light!",
+                    "ja": "そう！ かんがえが ふえれば、ひかりも ふえる！"
+                  }
+                },
+                {
+                  "en": "I think 〇〇 because it can help.",
+                  "ja": "〇〇 が いいと おもう。やくに たつから。",
+                  "reply": {
+                    "en": "Interesting! Let's try it.",
+                    "ja": "おもしろい！ やって みよう。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's make this light shine again!",
+            "ja": "この ひかりを また かがやかせよう！"
+          }
         }
       },
       "recap": {
@@ -654,12 +791,157 @@
         ],
         "aiTask": {
           "goalJa": "リコが ペル船長の やくを するよ。ペル船長に すきな ペットを きかれたら、I think ～ are great pets because ～. で こたえよう。Why? と きかれたら りゆうを もう 1つ",
-          "starterEn": "Let's pretend I'm Captain Pell. Anchor is my best friend. Which animal do you think makes a good pet?",
+          "starterEn": "Let's pretend I'm Captain Pell. Ahoy! This is my dog, Anchor. Ask me about pets!",
           "targetExpressions": [
             "I think dogs are great pets because they're loyal.",
             "Which animal makes a good pet?",
             "Why do you think so? ― Because they're friendly."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Captain Pell. Ahoy! This is my dog, Anchor. Ask me about pets!",
+                "ja": "わたしが ペルせんちょうって ことに しよう。おーい！ この こは わたしの いぬ、アンカー。ペットの こと きいて みて！"
+              },
+              "answers": [
+                {
+                  "en": "Which animal makes a good pet?",
+                  "ja": "どの どうぶつが いい ペットに なる？",
+                  "reply": {
+                    "en": "Good question! I think dogs make great pets.",
+                    "ja": "いい しつもん！ いぬは すてきな ペットに なると おもうよ。"
+                  }
+                },
+                {
+                  "en": "Is Anchor a good pet?",
+                  "ja": "アンカーは いい ペット？",
+                  "reply": {
+                    "en": "Yes, he is! I think dogs make great pets.",
+                    "ja": "うん、そうだよ！ いぬは すてきな ペットに なると おもう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at Anchor. He always stays near me. Why do you think dogs are great pets?",
+                "ja": "アンカーを みて。いつも わたしの そばに いるの。どうして いぬは すてきな ペットだと おもう？"
+              },
+              "answers": [
+                {
+                  "en": "I think dogs are great pets because they're loyal.",
+                  "ja": "いぬは ちゅうじつだから、すてきな ペットだと おもう。",
+                  "reply": {
+                    "en": "Loyal! Yes, Anchor waits for me every day.",
+                    "ja": "ちゅうじつ！ そう、アンカーは まいにち わたしを まってるの。"
+                  }
+                },
+                {
+                  "en": "Because they love to play.",
+                  "ja": "あそぶのが だいすき だから。",
+                  "reply": {
+                    "en": "That's true! Anchor plays ball all day.",
+                    "ja": "ほんとうだね！ アンカーは 1にちじゅう ボールで あそぶの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now I'll ask you. Which animal makes a good pet?",
+                "ja": "こんどは わたしが きくね。どの どうぶつが いい ペットに なる？"
+              },
+              "answers": [
+                {
+                  "en": "I think cats are great pets because they're calm.",
+                  "ja": "ねこは おちついてるから、すてきな ペットだと おもう。",
+                  "reply": {
+                    "en": "Cats! They're so calm and quiet.",
+                    "ja": "ねこ！ とても おちついてて しずかだよね。"
+                  }
+                },
+                {
+                  "en": "I think rabbits are great pets because they're gentle.",
+                  "ja": "うさぎは おだやかだから、すてきな ペットだと おもう。",
+                  "reply": {
+                    "en": "Rabbits! So soft and gentle.",
+                    "ja": "うさぎ！ ふわふわで おだやかだよね。"
+                  }
+                },
+                {
+                  "en": "I think 〇〇 are great pets because they're cute.",
+                  "ja": "〇〇 は かわいいから、すてきな ペットだと おもう。",
+                  "reply": {
+                    "en": "Oh, that's a nice choice!",
+                    "ja": "わあ、いい えらびかた！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's my secret. I think cats are great pets, too, not just dogs! Ask me why!",
+                "ja": "ひみつを おしえるね。いぬ だけじゃ なくて、ねこも すてきな ペットだと おもうの！ なぜか きいて みて！"
+              },
+              "answers": [
+                {
+                  "en": "Why do you think so?",
+                  "ja": "どうして そう おもうの？",
+                  "reply": {
+                    "en": "Because they sleep quietly next to me.",
+                    "ja": "わたしの となりで しずかに ねるから。"
+                  }
+                },
+                {
+                  "en": "Really? Why do you think so?",
+                  "ja": "ほんと？ どうして そう おもうの？",
+                  "reply": {
+                    "en": "Yes! Because they sleep quietly on my bed.",
+                    "ja": "うん！ わたしの ベッドで しずかに ねるから。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now tell me another reason about your animal. Why do you think so?",
+                "ja": "こんどは きみが えらんだ どうぶつの りゆうを もう 1つ おしえて。どうして そう おもうの？"
+              },
+              "answers": [
+                {
+                  "en": "Because they're friendly.",
+                  "ja": "ひとなつっこい から。",
+                  "reply": {
+                    "en": "Friendly pets make everyone happy.",
+                    "ja": "ひとなつっこい ペットは みんなを しあわせに するね。"
+                  }
+                },
+                {
+                  "en": "Because they're fun to play with.",
+                  "ja": "いっしょに あそぶと たのしい から。",
+                  "reply": {
+                    "en": "Playing with a pet is the best.",
+                    "ja": "ペットと あそぶのは さいこう だよね。"
+                  }
+                },
+                {
+                  "en": "Because 〇〇.",
+                  "ja": "〇〇 だから。",
+                  "reply": {
+                    "en": "That's a nice reason!",
+                    "ja": "すてきな りゆう だね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Anchor and I love talking about pets!",
+            "ja": "アンカーも わたしも ペットの はなしが だいすき！"
+          }
         }
       },
       "recap": {
@@ -1155,12 +1437,157 @@
         ],
         "aiTask": {
           "goalJa": "キコが ペル船長の やくを するよ。ペル船長に すきな どうぶつの いけんを いって、For example, ～. で れいを つけよう。For example? と きかれたら れいを もう 1つ",
-          "starterEn": "Let's pretend I'm Captain Pell. An example makes an opinion strong! Which animal do you like, and can you tell me why?",
+          "starterEn": "Let's pretend I'm Captain Pell. Ahoy! I think dogs are loyal. Do you agree?",
           "targetExpressions": [
             "For example, my dog waits for me every day.",
             "Cats are clean. For example, they wash their faces every day.",
             "That's a great example!"
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Captain Pell. Ahoy! I think dogs are loyal. Do you agree?",
+                "ja": "わたしが ペルせんちょうって ことに しよう。おーい！ いぬは ちゅうじつだと おもうの。きみも そう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! For example, my dog waits for me every day.",
+                  "ja": "うん！ たとえば、うちの いぬは まいにち わたしを まってるよ。",
+                  "reply": {
+                    "en": "Every day? What a loyal dog!",
+                    "ja": "まいにち？ なんて ちゅうじつな いぬ！"
+                  }
+                },
+                {
+                  "en": "Yes! For example, Anchor waits for you every day.",
+                  "ja": "うん！ たとえば、アンカーは まいにち あなたを まってるよ。",
+                  "reply": {
+                    "en": "That's true! He waits at the door for me.",
+                    "ja": "ほんとうだね！ ドアの ところで わたしを まってるの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's my example. Anchor sits by the door every morning. What do you think of my example?",
+                "ja": "わたしの れいは これ。アンカーは まいあさ ドアの そばに すわってるの。わたしの れい、どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "That's a great example!",
+                  "ja": "すごく いい れい だね！",
+                  "reply": {
+                    "en": "Thank you! An example makes an opinion strong.",
+                    "ja": "ありがとう！ れいが あると いけんが つよく なるの。"
+                  }
+                },
+                {
+                  "en": "That's a great example! Now I can see it.",
+                  "ja": "すごく いい れい だね！ ようすが よく わかるよ。",
+                  "reply": {
+                    "en": "Thank you! That's why I use examples.",
+                    "ja": "ありがとう！ だから れいを つかうんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now tell me your opinion about cats. And give me an example!",
+                "ja": "こんどは ねこに ついての きみの いけんを おしえて。れいも つけてね！"
+              },
+              "answers": [
+                {
+                  "en": "Cats are clean. For example, they wash their faces every day.",
+                  "ja": "ねこは きれいずき。たとえば、まいにち かおを あらうよ。",
+                  "reply": {
+                    "en": "Their faces? So clean!",
+                    "ja": "かおを？ ほんとに きれいずき！"
+                  }
+                },
+                {
+                  "en": "Cats are funny. For example, they sleep in little boxes.",
+                  "ja": "ねこは おもしろい。たとえば、ちいさな はこの なかで ねるよ。",
+                  "reply": {
+                    "en": "Ha ha! That's so cute!",
+                    "ja": "あはは！ すごく かわいい！"
+                  }
+                },
+                {
+                  "en": "I think cats are 〇〇.",
+                  "ja": "ねこは 〇〇 だと おもう。",
+                  "reply": {
+                    "en": "I see! That's an interesting opinion.",
+                    "ja": "そっか！ おもしろい いけん だね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Tell me one more good thing about cats, with an example!",
+                "ja": "ねこの いい ところを もう 1つ、れいを つけて おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "For example, they're very quiet at night.",
+                  "ja": "たとえば、よるは とても しずか だよ。",
+                  "reply": {
+                    "en": "Quiet cats! Anchor barks sometimes.",
+                    "ja": "しずかな ねこ！ アンカーは ときどき ほえるの。"
+                  }
+                },
+                {
+                  "en": "For example, they don't need a walk.",
+                  "ja": "たとえば、さんぽが いらないよ。",
+                  "reply": {
+                    "en": "That's true! Anchor needs two walks a day.",
+                    "ja": "ほんとうだね！ アンカーは 1にち 2かい さんぽが いるの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now, which do you like better, cats or dogs?",
+                "ja": "じゃあ、ねこと いぬ、どっちが すき？"
+              },
+              "answers": [
+                {
+                  "en": "I like dogs better. For example, they play ball with me.",
+                  "ja": "いぬの ほうが すき。たとえば、いっしょに ボールで あそんで くれるよ。",
+                  "reply": {
+                    "en": "Anchor will be so happy to hear that!",
+                    "ja": "アンカーが きいたら すごく よろこぶよ！"
+                  }
+                },
+                {
+                  "en": "I like cats better. For example, they sit on my lap.",
+                  "ja": "ねこの ほうが すき。たとえば、ひざの うえに すわって くれるよ。",
+                  "reply": {
+                    "en": "Aww! That sounds so warm.",
+                    "ja": "わあ！ あったかそう。"
+                  }
+                },
+                {
+                  "en": "I like both cats and dogs!",
+                  "ja": "ねこも いぬも りょうほう すき！",
+                  "reply": {
+                    "en": "Me too! Both are wonderful.",
+                    "ja": "わたしも！ どっちも すてき。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Examples make our opinions strong!",
+            "ja": "れいが あると いけんが つよく なるね！"
+          }
         }
       },
       "recap": {
@@ -1657,12 +2084,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが ペル船長の やくを するよ。ペル船長に ねこと いぬの どちらが すきか きかれたら、One reason is that ～. Another reason is that ～. で りゆうを 2つ いおう。For example? と きかれたら れいも いって みよう",
-          "starterEn": "Hello again! Let's pretend I'm Captain Pell. Cats or dogs? Which do you think are better pets? Please give me two reasons.",
+          "starterEn": "Let's pretend I'm Captain Pell. Ahoy! I like cats very much. Ask me a question!",
           "targetExpressions": [
             "One reason is that cats are quiet. Another reason is that they're easy to care for.",
             "Why do you like cats? ― I have two reasons.",
             "Dogs are great, too. One reason is that they love to play."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Captain Pell. Ahoy! I like cats very much. Ask me a question!",
+                "ja": "ぼくが ペルせんちょうって ことに しよう。おーい！ ぼくは ねこが だいすき なんだ。しつもん して みて！"
+              },
+              "answers": [
+                {
+                  "en": "Why do you like cats?",
+                  "ja": "どうして ねこが すきなの？",
+                  "reply": {
+                    "en": "Because they're so soft! Now I'll ask you.",
+                    "ja": "ふわふわ だから！ こんどは ぼくが きくね。"
+                  }
+                },
+                {
+                  "en": "Really? Why do you like cats?",
+                  "ja": "ほんと？ どうして ねこが すきなの？",
+                  "reply": {
+                    "en": "Yes! Because they purr so softly. Now I'll ask you.",
+                    "ja": "うん！ やさしく ゴロゴロ いうから。こんどは ぼくが きくね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why do you like cats?",
+                "ja": "きみは どうして ねこが すきなの？"
+              },
+              "answers": [
+                {
+                  "en": "I have two reasons.",
+                  "ja": "りゆうが 2つ あるよ。",
+                  "reply": {
+                    "en": "Two reasons? Tell me!",
+                    "ja": "2つも？ おしえて！"
+                  }
+                },
+                {
+                  "en": "Good question! I have two reasons.",
+                  "ja": "いい しつもん！ りゆうが 2つ あるよ。",
+                  "reply": {
+                    "en": "Wow, two! I'm listening.",
+                    "ja": "わあ、2つも！ きいてるよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What are your two reasons?",
+                "ja": "その 2つの りゆうは なに？"
+              },
+              "answers": [
+                {
+                  "en": "One reason is that cats are quiet. Another reason is that they're easy to care for.",
+                  "ja": "1つは、ねこは しずか だから。もう 1つは、せわが かんたん だから。",
+                  "reply": {
+                    "en": "Quiet and easy! Two strong reasons!",
+                    "ja": "しずかで かんたん！ つよい りゆうが 2つ！"
+                  }
+                },
+                {
+                  "en": "One reason is that cats are soft. Another reason is that they're fun to watch.",
+                  "ja": "1つは、ねこは ふわふわ だから。もう 1つは、みて いて たのしい から。",
+                  "reply": {
+                    "en": "Soft and fun! I agree!",
+                    "ja": "ふわふわで たのしい！ さんせい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I like dogs, too. Do you like dogs?",
+                "ja": "ぼくは いぬも すきなんだ。きみは いぬが すき？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Dogs are great, too. One reason is that they love to play.",
+                  "ja": "うん！ いぬも すてき。1つの りゆうは、あそぶのが だいすき だから。",
+                  "reply": {
+                    "en": "They do! Anchor plays ball all day.",
+                    "ja": "そうだね！ アンカーは 1にちじゅう ボールで あそぶよ。"
+                  }
+                },
+                {
+                  "en": "Yes. One reason is that dogs are smart.",
+                  "ja": "うん。1つの りゆうは、いぬは かしこい から。",
+                  "reply": {
+                    "en": "Smart! Anchor can open the door!",
+                    "ja": "かしこい！ アンカーは ドアを あけられるんだ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Do you have another reason?",
+                "ja": "ほかにも りゆうは ある？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Another reason is that dogs are loyal.",
+                  "ja": "うん！ もう 1つの りゆうは、いぬは ちゅうじつ だから。",
+                  "reply": {
+                    "en": "Loyal! Anchor waits for me every day.",
+                    "ja": "ちゅうじつ！ アンカーは まいにち ぼくを まってるよ。"
+                  }
+                },
+                {
+                  "en": "Yes! Another reason is that they're fun to walk with.",
+                  "ja": "うん！ もう 1つの りゆうは、いっしょに さんぽすると たのしい から。",
+                  "reply": {
+                    "en": "I love walking Anchor on the beach, too!",
+                    "ja": "ぼくも アンカーと はまべを さんぽするのが だいすき！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Two reasons make an opinion strong!",
+            "ja": "りゆうが 2つ あると いけんが つよく なるね！"
+          }
         }
       },
       "recap": {
@@ -2158,12 +2714,173 @@
         ],
         "aiTask": {
           "goalJa": "ハルが ペル船長の やくを するよ。ペル船長に なにが たのしいか きかれたら、I think ～. One reason is that ～. For example, ～. で こたえよう。Why? や For example? と きかれたら もう 1つ いおう",
-          "starterEn": "Let's pretend I'm Captain Pell. Each idea makes my lamp brighter! What do you think is fun? Tell me your reason, too.",
+          "starterEn": "Let's pretend I'm Captain Pell. Welcome to the lamp room! What do you think is fun?",
           "targetExpressions": [
             "I think reading is fun. One reason is that books take us to new places. For example, I visited a dragon island in a story.",
             "Thank you for sharing your idea!",
             "What do you think is fun? ― I think drawing is fun."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Captain Pell. Welcome to the lamp room! What do you think is fun?",
+                "ja": "ぼくが ペルせんちょうって ことに しよう。ランプの へやへ ようこそ！ きみは なにが たのしいと おもう？"
+              },
+              "answers": [
+                {
+                  "en": "I think reading is fun.",
+                  "ja": "よむのが たのしいと おもう。",
+                  "reply": {
+                    "en": "Reading! Me too.",
+                    "ja": "どくしょ！ ぼくも。"
+                  }
+                },
+                {
+                  "en": "I think drawing is fun.",
+                  "ja": "えを かくのが たのしいと おもう。",
+                  "reply": {
+                    "en": "Drawing! How nice.",
+                    "ja": "えを かくこと！ いいね。"
+                  }
+                },
+                {
+                  "en": "I think 〇〇 is fun.",
+                  "ja": "〇〇 が たのしいと おもう。",
+                  "reply": {
+                    "en": "Oh, that sounds fun!",
+                    "ja": "わあ、たのしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Tell me why! Give me one reason.",
+                "ja": "どうしてか おしえて！ りゆうを 1つ いってね。"
+              },
+              "answers": [
+                {
+                  "en": "One reason is that it makes me happy.",
+                  "ja": "1つの りゆうは、しあわせな きもちに なる から。",
+                  "reply": {
+                    "en": "Happy is a great reason!",
+                    "ja": "しあわせ、すてきな りゆう だね！"
+                  }
+                },
+                {
+                  "en": "One reason is that I can learn new things.",
+                  "ja": "1つの りゆうは、あたらしい ことが まなべる から。",
+                  "reply": {
+                    "en": "Learning new things is exciting!",
+                    "ja": "あたらしい ことを まなぶのは わくわく するね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "For example? Tell me an example!",
+                "ja": "たとえば？ れいを おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "For example, I do it every weekend with my friends.",
+                  "ja": "たとえば、まいしゅうまつ ともだちと やってるよ。",
+                  "reply": {
+                    "en": "With your friends! That sounds fun.",
+                    "ja": "ともだちと！ たのしそう。"
+                  }
+                },
+                {
+                  "en": "For example, I did it all day last Sunday.",
+                  "ja": "たとえば、この まえの にちようびは 1にちじゅう やったよ。",
+                  "reply": {
+                    "en": "All day? You really love it!",
+                    "ja": "1にちじゅう？ ほんとに だいすき なんだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now I'll share my idea. I think sailing is fun because I can see dolphins!",
+                "ja": "こんどは ぼくの かんがえを はなすね。ふねに のるのが たのしいと おもう。イルカが みられるから！"
+              },
+              "answers": [
+                {
+                  "en": "Thank you for sharing your idea!",
+                  "ja": "かんがえを はなして くれて ありがとう！",
+                  "reply": {
+                    "en": "You're welcome! Look, the light is getting brighter!",
+                    "ja": "どういたしまして！ みて、ひかりが あかるく なって きたよ！"
+                  }
+                },
+                {
+                  "en": "Dolphins! Thank you for sharing your idea!",
+                  "ja": "イルカ！ かんがえを はなして くれて ありがとう！",
+                  "reply": {
+                    "en": "You're welcome! Oh, look! The light is brighter!",
+                    "ja": "どういたしまして！ あっ、みて！ ひかりが あかるく なった！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Kiko wrote her opinion on this card. Read it aloud for us!",
+                "ja": "キコが この カードに いけんを かいたよ。こえに だして よんで みて！"
+              },
+              "answers": [
+                {
+                  "en": "I think reading is fun. One reason is that books take us to new places. For example, I visited a dragon island in a story.",
+                  "ja": "よむのは たのしいと おもう。1つの りゆうは、ほんが あたらしい ばしょに つれて いって くれる から。たとえば、おはなしの なかで ドラゴンの しまに いったよ。",
+                  "reply": {
+                    "en": "Wow! The first lens is shining!",
+                    "ja": "わあ！ 1つめの レンズが かがやいてる！"
+                  }
+                },
+                {
+                  "en": "I think reading is fun. One reason is that books take us to new places.",
+                  "ja": "よむのは たのしいと おもう。1つの りゆうは、ほんが あたらしい ばしょに つれて いって くれる から。",
+                  "reply": {
+                    "en": "Wow! Look, the first lens is shining!",
+                    "ja": "わあ！ みて、1つめの レンズが かがやいてる！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Great reading! Now you ask me a question!",
+                "ja": "じょうずに よめたね！ こんどは きみが ぼくに しつもん して！"
+              },
+              "answers": [
+                {
+                  "en": "What do you think is fun?",
+                  "ja": "あなたは なにが たのしいと おもう？",
+                  "reply": {
+                    "en": "Sailing, of course! And I think watching the stars is fun, too!",
+                    "ja": "もちろん ふねに のる こと！ それに、ほしを みるのも たのしいと おもう！"
+                  }
+                },
+                {
+                  "en": "Captain Pell, what do you think is fun?",
+                  "ja": "ペルせんちょう、なにが たのしいと おもう？",
+                  "reply": {
+                    "en": "Sailing, of course! I think cooking fish soup is fun, too. It smells so good!",
+                    "ja": "もちろん ふねに のる こと！ さかなの スープを つくるのも たのしいと おもう。すごく いい においが するんだ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Five more lenses to go! Let's keep sharing!",
+            "ja": "レンズは あと 5つ！ もっと わかちあおう！"
+          }
         }
       },
       "recap": {
@@ -2658,12 +3375,149 @@
         ],
         "aiTask": {
           "goalJa": "リコが ペル船長の いけんの やくを するよ。ペル船長の いけんを きいて、おなじ かんがえなら I agree with you. と いい、りゆうも つけよう。Why? と きかれたら りゆうを もう 1つ",
-          "starterEn": "Let's pretend I'm Captain Pell. Welcome to my library! I think books about the sea are the best. What kind of books do you like?",
+          "starterEn": "Let's pretend I'm Captain Pell. Welcome to my library! I think reading is fun!",
           "targetExpressions": [
             "I agree with you. Reading is fun.",
             "Do you agree with me? ― Yes, I do.",
             "Me too! I love stories about the sea."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Captain Pell. Welcome to my library! I think reading is fun!",
+                "ja": "わたしが ペルせんちょうって ことに しよう。わたしの としょしつへ ようこそ！ よむのは たのしいと おもうの！"
+              },
+              "answers": [
+                {
+                  "en": "I agree with you. Reading is fun.",
+                  "ja": "わたしも そう おもう。よむのは たのしいね。",
+                  "reply": {
+                    "en": "I'm glad you agree!",
+                    "ja": "おなじ かんがえで うれしい！"
+                  }
+                },
+                {
+                  "en": "I agree with you. I read every night.",
+                  "ja": "わたしも そう おもう。まいばん よんでるよ。",
+                  "reply": {
+                    "en": "Every night? Wonderful!",
+                    "ja": "まいばん？ すてき！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why do you think so?",
+                "ja": "どうして そう おもうの？"
+              },
+              "answers": [
+                {
+                  "en": "Because I can learn about the sea.",
+                  "ja": "うみの ことが まなべる から。",
+                  "reply": {
+                    "en": "The sea! I love sea books, too.",
+                    "ja": "うみ！ わたしも うみの ほんが すき。"
+                  }
+                },
+                {
+                  "en": "Because books take me to new places.",
+                  "ja": "ほんが あたらしい ばしょに つれて いって くれる から。",
+                  "reply": {
+                    "en": "Yes! Books are like ships.",
+                    "ja": "そう！ ほんって ふね みたいだね。"
+                  }
+                },
+                {
+                  "en": "Because 〇〇.",
+                  "ja": "〇〇 だから。",
+                  "reply": {
+                    "en": "That's a nice reason!",
+                    "ja": "すてきな りゆう だね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I think books are better at night. Do you agree with me?",
+                "ja": "ほんは よるの ほうが いいと おもうの。きみも そう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, I do. Books are cozy at night.",
+                  "ja": "うん、おもうよ。よるの ほんは ほっと するね。",
+                  "reply": {
+                    "en": "Cozy! With a warm blanket, too.",
+                    "ja": "ほっと する！ あったかい もうふも あるとね。"
+                  }
+                },
+                {
+                  "en": "Yes, I do. Books and snacks are better at night!",
+                  "ja": "うん、おもうよ。ほんも おやつも よるの ほうが いいね！",
+                  "reply": {
+                    "en": "Ha ha! Snacks make it even better.",
+                    "ja": "あはは！ おやつが あると もっと いいね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you tell me an opinion. Then ask me!",
+                "ja": "こんどは きみが いけんを いって。それから わたしに きいて！"
+              },
+              "answers": [
+                {
+                  "en": "I think stories are exciting. Do you agree with me?",
+                  "ja": "おはなしは わくわく すると おもう。あなたも そう おもう？",
+                  "reply": {
+                    "en": "Yes, I do! Stories make my heart jump.",
+                    "ja": "うん、おもう！ おはなしで むねが どきどき するの。"
+                  }
+                },
+                {
+                  "en": "I think the library is cozy. Do you agree with me?",
+                  "ja": "この としょしつは いごこちが いいと おもう。あなたも そう おもう？",
+                  "reply": {
+                    "en": "Yes, I do! I can sit here all day.",
+                    "ja": "うん、おもう！ 1にちじゅう ここに いられるよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I love stories about the sea. They're full of ships and whales!",
+                "ja": "わたしは うみの おはなしが だいすき。ふねや クジラが いっぱい でて くるの！"
+              },
+              "answers": [
+                {
+                  "en": "Me too! I love stories about the sea.",
+                  "ja": "わたしも！ うみの おはなしが だいすき。",
+                  "reply": {
+                    "en": "We agree again!",
+                    "ja": "また おなじ かんがえ だね！"
+                  }
+                },
+                {
+                  "en": "Me too! I love the whales the most.",
+                  "ja": "わたしも！ クジラが いちばん すき。",
+                  "reply": {
+                    "en": "Whales are so big and gentle!",
+                    "ja": "クジラって おおきくて やさしいよね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Reading together is the best!",
+            "ja": "いっしょに よむのが さいこう！"
+          }
         }
       },
       "recap": {
@@ -3157,12 +4011,149 @@
         ],
         "aiTask": {
           "goalJa": "キコが ガスの いけんの やくを するよ。ガスの いけんを きいて、ちがう かんがえなら I see your point, but I think ～. で ていねいに こたえよう。Why? と きかれたら りゆうを いおう",
-          "starterEn": "Hey! Let's pretend I'm Gus. I think the mountains are more fun than the beach. What do you think?",
+          "starterEn": "Let's pretend I'm Gus the seagull. The mountains are more fun! The mountains!",
           "targetExpressions": [
             "I see your point, but I think the beach is more fun.",
             "I think the mountains are more fun because we can hike.",
             "Let's listen to each other."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Gus the seagull. The mountains are more fun! The mountains!",
+                "ja": "わたしが カモメの ガスって ことに しよう。やまの ほうが たのしい！ やまだよ！"
+              },
+              "answers": [
+                {
+                  "en": "Can you give us a reason?",
+                  "ja": "りゆうを おしえて くれる？",
+                  "reply": {
+                    "en": "OK! Because the air is fresh and cool up there.",
+                    "ja": "いいよ！ うえの ほうは くうきが きれいで すずしい から。"
+                  }
+                },
+                {
+                  "en": "Why do you think so?",
+                  "ja": "どうして そう おもうの？",
+                  "reply": {
+                    "en": "Because the air is fresh and cool up there!",
+                    "ja": "うえの ほうは くうきが きれいで すずしい から！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Do you agree with me?",
+                "ja": "きみも そう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I think the mountains are more fun because we can hike.",
+                  "ja": "うん！ ハイキングが できるから、やまの ほうが たのしいと おもう。",
+                  "reply": {
+                    "en": "Hike! Yes! We agree!",
+                    "ja": "ハイキング！ そう！ おなじ かんがえ だね！"
+                  }
+                },
+                {
+                  "en": "I see your point, but I think the beach is more fun.",
+                  "ja": "いいたい ことは わかるけど、うみべの ほうが たのしいと おもう。",
+                  "reply": {
+                    "en": "Hmm, OK. That's a kind way to say it.",
+                    "ja": "うーん、わかった。やさしい いいかた だね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh, listen. Gale is shouting, Beach! Beach! What should we say?",
+                "ja": "あっ、きいて。ゲイルが「うみべ！ うみべ！」って さけんでる。なんて いったら いい？"
+              },
+              "answers": [
+                {
+                  "en": "Let's listen to each other.",
+                  "ja": "おたがいの はなしを きこう。",
+                  "reply": {
+                    "en": "You're right. I'll stop shouting, too.",
+                    "ja": "そうだね。わたしも さけぶのを やめる。"
+                  }
+                },
+                {
+                  "en": "Let's listen to each other. Then nobody gets angry.",
+                  "ja": "おたがいの はなしを きこう。そう すれば だれも おこらないよ。",
+                  "reply": {
+                    "en": "Good idea. Gale is quiet now.",
+                    "ja": "いい かんがえ。ゲイルも しずかに なったよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "OK, I'm listening. Now tell me your choice. The mountains or the beach?",
+                "ja": "よし、きいてるよ。きみは どっちに する？ やま？ それとも うみべ？"
+              },
+              "answers": [
+                {
+                  "en": "I think the beach is more fun because I love swimming.",
+                  "ja": "およぐのが だいすき だから、うみべの ほうが たのしいと おもう。",
+                  "reply": {
+                    "en": "Swimming! I see your point.",
+                    "ja": "およぐこと！ いいたい ことは わかるよ。"
+                  }
+                },
+                {
+                  "en": "I think the mountains are more fun because we can hike.",
+                  "ja": "ハイキングが できるから、やまの ほうが たのしいと おもう。",
+                  "reply": {
+                    "en": "Yes! Let's hike together!",
+                    "ja": "そう！ いっしょに ハイキング しよう！"
+                  }
+                },
+                {
+                  "en": "I like both because 〇〇.",
+                  "ja": "〇〇 だから、りょうほう すき。",
+                  "reply": {
+                    "en": "Both? That's nice, too!",
+                    "ja": "りょうほう？ それも いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why? Give me one more reason!",
+                "ja": "どうして？ りゆうを もう 1つ おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "Because we can have picnics there.",
+                  "ja": "そこで ピクニックが できる から。",
+                  "reply": {
+                    "en": "Picnics! I love picnics.",
+                    "ja": "ピクニック！ だいすき。"
+                  }
+                },
+                {
+                  "en": "Because it's fun with my family.",
+                  "ja": "かぞくと いっしょだと たのしい から。",
+                  "reply": {
+                    "en": "Family trips are the best!",
+                    "ja": "かぞくで でかけるのは さいこう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Nobody is shouting now. That feels nice!",
+            "ja": "もう だれも さけんで いないね。いい きもち！"
+          }
         }
       },
       "recap": {
@@ -3659,12 +4650,157 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが ゲイルの やくを するよ。ゲイルに どちらが いいか きかれて きめられない ときは I'm not sure about that. や It's hard to decide. と いおう。Why? と きかれたら りゆうを いおう",
-          "starterEn": "Hi! Let's pretend I'm Gale. Which is better, a rainy day or a sunny day? What do you think?",
+          "starterEn": "Let's pretend I'm Gale. Hi! The beach is more fun than the mountains, right?",
           "targetExpressions": [
             "I'm not sure about that.",
             "Which is better, cake or ice cream? ― Hmm, it's hard to decide.",
             "Both are nice. I can't choose."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Gale. Hi! The beach is more fun than the mountains, right?",
+                "ja": "ぼくが ゲイルって ことに しよう。やあ！ うみべの ほうが やまより たのしいよね？"
+              },
+              "answers": [
+                {
+                  "en": "I'm not sure about that.",
+                  "ja": "それは どうかな。",
+                  "reply": {
+                    "en": "Not sure? That's OK!",
+                    "ja": "わからない？ だいじょうぶ！"
+                  }
+                },
+                {
+                  "en": "I'm not sure about that. The mountains are fun, too.",
+                  "ja": "それは どうかな。やまも たのしいよ。",
+                  "reply": {
+                    "en": "Hmm, mountains are fun, too, I guess.",
+                    "ja": "うーん、やまも たのしい かもね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why aren't you sure?",
+                "ja": "どうして わからないの？"
+              },
+              "answers": [
+                {
+                  "en": "Because the beach and the mountains are both fun.",
+                  "ja": "うみべも やまも どっちも たのしい から。",
+                  "reply": {
+                    "en": "Both? I understand.",
+                    "ja": "どっちも？ わかるよ。"
+                  }
+                },
+                {
+                  "en": "Because I like swimming and hiking.",
+                  "ja": "およぐのも ハイキングも すき だから。",
+                  "reply": {
+                    "en": "Swimming and hiking! You like both!",
+                    "ja": "およぐのと ハイキング！ どっちも すき なんだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me a hard question!",
+                "ja": "こんどは きみが ぼくに むずかしい しつもんを して！"
+              },
+              "answers": [
+                {
+                  "en": "Which is better, cake or ice cream?",
+                  "ja": "ケーキと アイスクリーム、どっちが いい？",
+                  "reply": {
+                    "en": "Oh no! I can't pick! I love them both.",
+                    "ja": "ええっ！ えらべない！ どっちも だいすき。"
+                  }
+                },
+                {
+                  "en": "Which is better, summer or winter?",
+                  "ja": "なつと ふゆ、どっちが いい？",
+                  "reply": {
+                    "en": "Oh, that's a hard one! I like them both.",
+                    "ja": "うわあ、むずかしい！ どっちも すき。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Your turn! Which is better for you?",
+                "ja": "きみの ばん！ きみは どっちが いい？"
+              },
+              "answers": [
+                {
+                  "en": "Hmm, it's hard to decide.",
+                  "ja": "うーん、きめるのが むずかしい。",
+                  "reply": {
+                    "en": "See? It's hard for everyone!",
+                    "ja": "ね？ みんな むずかしいんだよ！"
+                  }
+                },
+                {
+                  "en": "Both are nice. I can't choose.",
+                  "ja": "どっちも いいね。えらべないよ。",
+                  "reply": {
+                    "en": "Me neither! It's OK.",
+                    "ja": "ぼくも えらべない！ だいじょうぶ。"
+                  }
+                },
+                {
+                  "en": "I like 〇〇 better.",
+                  "ja": "〇〇 の ほうが すき。",
+                  "reply": {
+                    "en": "Oh, you can choose! Nice.",
+                    "ja": "わあ、えらべるんだね！ いいね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's go back to the beach and the mountains. Can you choose now?",
+                "ja": "うみべと やまの はなしに もどろう。いまなら えらべる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I think the beach is better because I love swimming.",
+                  "ja": "うん！ およぐのが だいすき だから、うみべの ほうが いいと おもう。",
+                  "reply": {
+                    "en": "Hooray! The beach wins!",
+                    "ja": "やったー！ うみべの かち！"
+                  }
+                },
+                {
+                  "en": "Yes! I think the mountains are better because the air is cool.",
+                  "ja": "うん！ くうきが すずしい から、やまの ほうが いいと おもう。",
+                  "reply": {
+                    "en": "Hmm, Gus will be happy!",
+                    "ja": "うーん、ガスが よろこぶね！"
+                  }
+                },
+                {
+                  "en": "I can't. It's still hard to decide.",
+                  "ja": "えらべない。まだ きめるのが むずかしい。",
+                  "reply": {
+                    "en": "That's OK. Take your time.",
+                    "ja": "だいじょうぶ。ゆっくり かんがえてね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "It's OK to take your time!",
+            "ja": "じっくり かんがえて いいんだよ！"
+          }
         }
       },
       "recap": {
@@ -4159,12 +5295,165 @@
         ],
         "aiTask": {
           "goalJa": "ハルが ガスの いけんの やくを するよ。ガスの いけんに 一ぶだけ さんせいなら I partly agree. ～, but ～. と こたえよう。Why? と きかれたら りゆうを いおう",
-          "starterEn": "Hi! Let's pretend I'm Gus again. I think summer is the best season. Do you agree?",
+          "starterEn": "Let's pretend I'm Gus. Phew, it's hot! What's your favorite season?",
           "targetExpressions": [
             "I partly agree. Summer is fun, but it's too hot.",
             "Summer is the best season because we can swim.",
             "That's true, but I don't like the bugs."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Gus. Phew, it's hot! What's your favorite season?",
+                "ja": "ぼくが ガスって ことに しよう。ふう、あついね！ きみの すきな きせつは？"
+              },
+              "answers": [
+                {
+                  "en": "Summer is the best season because we can swim.",
+                  "ja": "およげるから、なつが いちばん いい きせつ。",
+                  "reply": {
+                    "en": "Swimming! I agree with you!",
+                    "ja": "およぐこと！ ぼくも おなじ！"
+                  }
+                },
+                {
+                  "en": "I like winter because I can make a snowman.",
+                  "ja": "ゆきだるまが つくれるから、ふゆが すき。",
+                  "reply": {
+                    "en": "Winter? Brr! But snowmen are fun.",
+                    "ja": "ふゆ？ ぶるぶる！ でも ゆきだるまは たのしいね。"
+                  }
+                },
+                {
+                  "en": "I like 〇〇 because it's fun.",
+                  "ja": "たのしい から、〇〇 が すき。",
+                  "reply": {
+                    "en": "Oh, nice!",
+                    "ja": "わあ、いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I think summer is the best season. We can eat ice cream every day! Do you agree?",
+                "ja": "ぼくは なつが いちばん いい きせつだと おもう。まいにち アイスが たべられる！ きみも そう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "I partly agree. Summer is fun, but it's too hot.",
+                  "ja": "すこしだけ さんせい。なつは たのしいけど、あつすぎる。",
+                  "reply": {
+                    "en": "Too hot? Well, that's true today!",
+                    "ja": "あつすぎる？ うん、きょうは ほんとに そうだね！"
+                  }
+                },
+                {
+                  "en": "Yes! I love ice cream, too.",
+                  "ja": "うん！ わたしも アイス だいすき。",
+                  "reply": {
+                    "en": "Yum! Ice cream friends!",
+                    "ja": "おいしいよね！ アイス なかま！"
+                  }
+                },
+                {
+                  "en": "No. I think spring is better.",
+                  "ja": "ううん。はるの ほうが いいと おもう。",
+                  "reply": {
+                    "en": "Spring? It's nice, too.",
+                    "ja": "はる？ それも いいね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And summer has long days and lots of festivals!",
+                "ja": "それに、なつは ひが ながくて、おまつりも たくさん ある！"
+              },
+              "answers": [
+                {
+                  "en": "That's true, but I don't like the bugs.",
+                  "ja": "それは そうだけど、むしが いやなの。",
+                  "reply": {
+                    "en": "Bugs? Oh, I see your point.",
+                    "ja": "むし？ ああ、いいたい ことは わかるよ。"
+                  }
+                },
+                {
+                  "en": "That's true. I love summer festivals!",
+                  "ja": "そうだね。なつの おまつり だいすき！",
+                  "reply": {
+                    "en": "Me too! The fireworks are so pretty!",
+                    "ja": "ぼくも！ はなびが すごく きれい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Lots of people don't like summer bugs. Why, do you think?",
+                "ja": "なつの むしが いやな ひとは おおいね。どうしてだと おもう？"
+              },
+              "answers": [
+                {
+                  "en": "Because they bite me at night.",
+                  "ja": "よるに さされる から。",
+                  "reply": {
+                    "en": "Oh, mosquitoes! That's a good point.",
+                    "ja": "ああ、カだね！ それは たしかに。"
+                  }
+                },
+                {
+                  "en": "Because I'm scared of big bugs.",
+                  "ja": "おおきな むしが こわい から。",
+                  "reply": {
+                    "en": "Big bugs? Yes, they're scary.",
+                    "ja": "おおきな むし？ うん、こわいね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Every season has good parts and hard parts. What do you like best about summer?",
+                "ja": "どの きせつにも いい ところと たいへんな ところが あるね。なつの どこが いちばん すき？"
+              },
+              "answers": [
+                {
+                  "en": "I like summer festivals the best.",
+                  "ja": "なつの おまつりが いちばん すき。",
+                  "reply": {
+                    "en": "Festivals! I love the food stands.",
+                    "ja": "おまつり！ ぼくは やたいが だいすき。"
+                  }
+                },
+                {
+                  "en": "I like swimming in the sea.",
+                  "ja": "うみで およぐのが すき。",
+                  "reply": {
+                    "en": "Swimming! That's the best part.",
+                    "ja": "およぐこと！ それが いちばんだね。"
+                  }
+                },
+                {
+                  "en": "I like 〇〇 the best.",
+                  "ja": "〇〇 が いちばん すき。",
+                  "reply": {
+                    "en": "That sounds fun!",
+                    "ja": "たのしそう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Summer is fun, but let's find some shade!",
+            "ja": "なつは たのしいけど、ひかげを さがそう！"
+          }
         }
       },
       "recap": {
@@ -4665,12 +5954,181 @@
         ],
         "aiTask": {
           "goalJa": "リコが ペル船長の 文の やくを するよ。ペル船長の 文を きいて、I agree because ～. か I disagree because ～. で こたえよう。Why? と きかれたら りゆうを もう 1つ",
-          "starterEn": "Let's pretend I'm Captain Pell. Time for the Agree or Disagree Game! Here's my sentence: Winter is the best season. Do you agree?",
+          "starterEn": "Let's pretend I'm Captain Pell. Welcome to the Agree or Disagree Game! First sentence. Summer is the best season!",
           "targetExpressions": [
             "I disagree because winter is my favorite season.",
             "I agree because summer vacation is long.",
             "Both ideas are good!"
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Captain Pell. Welcome to the Agree or Disagree Game! First sentence. Summer is the best season!",
+                "ja": "わたしが ペルせんちょうって ことに しよう。さんせい・はんたい ゲームへ ようこそ！ さいしょの ぶん。なつが いちばん いい きせつ！"
+              },
+              "answers": [
+                {
+                  "en": "I agree because summer vacation is long.",
+                  "ja": "なつやすみが ながいから さんせい。",
+                  "reply": {
+                    "en": "Long vacations are great!",
+                    "ja": "ながい おやすみは いいよね！"
+                  }
+                },
+                {
+                  "en": "I disagree because it's too hot.",
+                  "ja": "あつすぎる から はんたい。",
+                  "reply": {
+                    "en": "Too hot? That's true!",
+                    "ja": "あつすぎる？ たしかに！"
+                  }
+                },
+                {
+                  "en": "I agree because 〇〇.",
+                  "ja": "〇〇 だから さんせい。",
+                  "reply": {
+                    "en": "I see! That's a good reason.",
+                    "ja": "なるほど！ いい りゆう だね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Listen. Gus says summer, and Gale says winter. What can you say to them?",
+                "ja": "きいて。ガスは なつ、ゲイルは ふゆって いってる。ふたりに なんて いえる？"
+              },
+              "answers": [
+                {
+                  "en": "Both ideas are good!",
+                  "ja": "どっちの かんがえも いいね！",
+                  "reply": {
+                    "en": "What kind words! They're smiling now.",
+                    "ja": "やさしい ことば！ ふたりとも にっこり してる。"
+                  }
+                },
+                {
+                  "en": "Both ideas are good! Let's not fight.",
+                  "ja": "どっちの かんがえも いいね！ けんかは やめよう。",
+                  "reply": {
+                    "en": "Yes! Now they're laughing together.",
+                    "ja": "そう！ ふたりで わらってるよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Next sentence. Spring is the best season!",
+                "ja": "つぎの ぶん。はるが いちばん いい きせつ！"
+              },
+              "answers": [
+                {
+                  "en": "I agree because the flowers are pretty.",
+                  "ja": "はなが きれいだから さんせい。",
+                  "reply": {
+                    "en": "Pretty flowers! Good reason.",
+                    "ja": "きれいな はな！ いい りゆう。"
+                  }
+                },
+                {
+                  "en": "I disagree because winter is my favorite season.",
+                  "ja": "ふゆが いちばん すきな きせつ だから はんたい。",
+                  "reply": {
+                    "en": "Winter! I love skating in winter.",
+                    "ja": "ふゆ！ わたしは ふゆの スケートが だいすき。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why? Tell me one more reason!",
+                "ja": "どうして？ りゆうを もう 1つ おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "Because I have fun with my family in that season.",
+                  "ja": "その きせつは かぞくと たのしく すごせる から。",
+                  "reply": {
+                    "en": "Family fun! That's a lovely reason.",
+                    "ja": "かぞくで たのしく！ すてきな りゆう。"
+                  }
+                },
+                {
+                  "en": "Because there are fun events.",
+                  "ja": "たのしい イベントが ある から。",
+                  "reply": {
+                    "en": "Events! Like festivals and parties.",
+                    "ja": "イベント！ おまつりや パーティー だね。"
+                  }
+                },
+                {
+                  "en": "Because 〇〇.",
+                  "ja": "〇〇 だから。",
+                  "reply": {
+                    "en": "That's a new reason!",
+                    "ja": "あたらしい りゆう だね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Last sentence. Rainy days are fun!",
+                "ja": "さいごの ぶん。あめの ひは たのしい！"
+              },
+              "answers": [
+                {
+                  "en": "I agree because I can jump in puddles.",
+                  "ja": "みずたまりで ジャンプ できるから さんせい。",
+                  "reply": {
+                    "en": "Splash! That sounds fun.",
+                    "ja": "バシャッ！ たのしそう。"
+                  }
+                },
+                {
+                  "en": "I disagree because I can't play outside.",
+                  "ja": "そとで あそべないから はんたい。",
+                  "reply": {
+                    "en": "That's true. Rain can be boring.",
+                    "ja": "そうだね。あめは たいくつな ことも あるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! The second lens is shining! What made it shine, do you think?",
+                "ja": "みて！ 2つめの レンズが かがやいてる！ なにが ひからせたと おもう？"
+              },
+              "answers": [
+                {
+                  "en": "I think kind words made it shine.",
+                  "ja": "やさしい ことばが ひからせたと おもう。",
+                  "reply": {
+                    "en": "Yes! Kind words make the light shine.",
+                    "ja": "そう！ やさしい ことばが ひかりを かがやかせるの。"
+                  }
+                },
+                {
+                  "en": "I think sharing our ideas made it shine.",
+                  "ja": "かんがえを わかちあったから ひかったと おもう。",
+                  "reply": {
+                    "en": "Exactly! We shared so many ideas.",
+                    "ja": "そのとおり！ たくさん わかちあったね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a fun game! Let's play again soon.",
+            "ja": "たのしい ゲーム だったね！ また すぐ やろう。"
+          }
         }
       },
       "recap": {
@@ -5181,12 +6639,149 @@
         ],
         "aiTask": {
           "goalJa": "キコが ペル船長の やくを するよ。ペル船長に おまつりで なにを つくるか きかれたら、I think ～ because ～. で こたえて、What do you think? と ききかえそう。Why? と きかれたら りゆうを もう 1つ いおう",
-          "starterEn": "Ahoy! Let's pretend I'm Captain Pell. The island festival is coming soon. What do you think we should make for it?",
+          "starterEn": "Let's pretend I'm Captain Pell. The island festival is coming! What should we make for it?",
           "targetExpressions": [
             "What do you think, Kiko?",
             "What do you think about paper lanterns? ― I think they're beautiful.",
             "How about you, Birimo?"
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Captain Pell. The island festival is coming! What should we make for it?",
+                "ja": "わたしが ペルせんちょうって ことに しよう。しまの おまつりが ちかづいてる！ なにを つくろうか？"
+              },
+              "answers": [
+                {
+                  "en": "I think we should make paper lanterns because they shine at night.",
+                  "ja": "よるに ひかるから、ちょうちんを つくると いいと おもう。",
+                  "reply": {
+                    "en": "Paper lanterns! The harbor will be bright.",
+                    "ja": "ちょうちん！ みなとが あかるく なるね。"
+                  }
+                },
+                {
+                  "en": "I think we should make a big kite because it's fun.",
+                  "ja": "たのしい から、おおきな たこを つくると いいと おもう。",
+                  "reply": {
+                    "en": "A big kite! The wind is strong here.",
+                    "ja": "おおきな たこ！ ここは かぜが つよいからね。"
+                  }
+                },
+                {
+                  "en": "I think we should make 〇〇 because it's fun.",
+                  "ja": "たのしい から、〇〇 を つくると いいと おもう。",
+                  "reply": {
+                    "en": "Oh, that's a new idea!",
+                    "ja": "わあ、あたらしい アイデア！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Hmm. And what do you think about paper lanterns?",
+                "ja": "うーん。じゃあ、ちょうちんは どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "I think they're beautiful.",
+                  "ja": "きれいだと おもう。",
+                  "reply": {
+                    "en": "Yes, they're like little moons.",
+                    "ja": "うん、ちいさな つき みたいだね。"
+                  }
+                },
+                {
+                  "en": "I think they're great because they're bright.",
+                  "ja": "あかるいから、すてきだと おもう。",
+                  "reply": {
+                    "en": "Bright and warm! I like them, too.",
+                    "ja": "あかるくて あったかい！ わたしも すき。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now ask me my opinion!",
+                "ja": "こんどは わたしの いけんを きいて！"
+              },
+              "answers": [
+                {
+                  "en": "What do you think about paper lanterns?",
+                  "ja": "ちょうちんに ついて どう おもう？",
+                  "reply": {
+                    "en": "I think they're perfect for a lighthouse island!",
+                    "ja": "とうだいの しまに ぴったりだと おもう！"
+                  }
+                },
+                {
+                  "en": "What do you think, Captain Pell?",
+                  "ja": "ペルせんちょうは どう おもう？",
+                  "reply": {
+                    "en": "I think lanterns and a kite are both fun!",
+                    "ja": "ちょうちんも たこも どっちも たのしいと おもう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "OK, now I'm me again, not Captain Pell! Ask me, too!",
+                "ja": "よし、いまは ペルせんちょう じゃ なくて、もとの わたしに もどったよ！ わたしにも きいて！"
+              },
+              "answers": [
+                {
+                  "en": "What do you think, Kiko?",
+                  "ja": "キコは どう おもう？",
+                  "reply": {
+                    "en": "I really like lanterns. But a big kite is fun, too!",
+                    "ja": "わたしは ちょうちんが すごく すき。でも おおきな たこも たのしいよ！"
+                  }
+                },
+                {
+                  "en": "What do you think about kites, Kiko?",
+                  "ja": "キコは たこに ついて どう おもう？",
+                  "reply": {
+                    "en": "Kites are fun! But lanterns are pretty, too.",
+                    "ja": "たこは たのしい！ でも ちょうちんも きれいだよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look, Birimo and Anchor are here, too. Let's ask them!",
+                "ja": "みて、ビリモと アンカーも きてる。ふたりにも きいて みよう！"
+              },
+              "answers": [
+                {
+                  "en": "How about you, Birimo and Anchor?",
+                  "ja": "ビリモと アンカーは どう？",
+                  "reply": {
+                    "en": "Birimo wants a giant cake! And Anchor says, Woof!",
+                    "ja": "ビリモは おおきな ケーキが いいって！ アンカーは「ワン！」だって。"
+                  }
+                },
+                {
+                  "en": "How about you, Anchor?",
+                  "ja": "アンカーは どう？",
+                  "reply": {
+                    "en": "Woof! I think Anchor wants a big bone.",
+                    "ja": "ワン！ アンカーは おおきな ほねが いいみたい。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "So many good ideas! Let's think about them all.",
+            "ja": "いい アイデアが いっぱい！ ぜんぶ かんがえて みよう。"
+          }
         }
       },
       "recap": {
@@ -5694,12 +7289,149 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが ペル船長の やくを するよ。ペル船長と かいぎの しかいを しよう。Let's hear from everyone. と いって、じぶんの いけんも I think ～ because ～. で いおう。Why? と きかれたら りゆうを もう 1つ いおう",
-          "starterEn": "Ahoy! Let's pretend I'm Captain Pell. You are the chair today. What food do you think we should have at the festival?",
+          "starterEn": "Let's pretend I'm Captain Pell. We need to choose the festival food. Will you be the chair today?",
           "targetExpressions": [
             "Let's hear from everyone.",
             "Who wants to go first? ― I do!",
             "Thank you, Gus. Next, Gale, please."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Captain Pell. We need to choose the festival food. Will you be the chair today?",
+                "ja": "ぼくが ペルせんちょうって ことに しよう。おまつりの たべものを きめなくちゃ。きょうは きみが しかいを して くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Let's hear from everyone.",
+                  "ja": "いいよ！ みんなの いけんを きこう。",
+                  "reply": {
+                    "en": "Everyone, please listen to our chair!",
+                    "ja": "みんな、しかいの はなしを きいてね！"
+                  }
+                },
+                {
+                  "en": "OK! Let's hear from everyone, one by one.",
+                  "ja": "うん！ みんなの いけんを ひとりずつ きこう。",
+                  "reply": {
+                    "en": "One by one! That's fair.",
+                    "ja": "ひとりずつ！ それなら こうへい だね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What do you say next, chair?",
+                "ja": "しかいさん、つぎは なんて いう？"
+              },
+              "answers": [
+                {
+                  "en": "Who wants to go first?",
+                  "ja": "だれから いきますか？",
+                  "reply": {
+                    "en": "Gus is waving his wing! He thinks fish sandwiches are the best.",
+                    "ja": "ガスが はねを ふってる！ さかなの サンドイッチが いちばんだって。"
+                  }
+                },
+                {
+                  "en": "Who wants to go first? Raise your hand!",
+                  "ja": "だれから いきますか？ てを あげて！",
+                  "reply": {
+                    "en": "Gus raised his wing first! He wants fish sandwiches.",
+                    "ja": "ガスが さいしょに はねを あげた！ さかなの サンドイッチが いいって。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now Gale wants to talk. What do you say?",
+                "ja": "こんどは ゲイルが はなしたいって。なんて いう？"
+              },
+              "answers": [
+                {
+                  "en": "Thank you, Gus. Next, Gale, please.",
+                  "ja": "ガス、ありがとう。つぎは ゲイル、どうぞ。",
+                  "reply": {
+                    "en": "Gale says rice balls are better because they're easy to carry.",
+                    "ja": "ゲイルは はこびやすいから おにぎりの ほうが いいって。"
+                  }
+                },
+                {
+                  "en": "Thank you, Gus. Next, Gale, please. Go ahead!",
+                  "ja": "ガス、ありがとう。つぎは ゲイル、どうぞ。はなして！",
+                  "reply": {
+                    "en": "Gale thinks rice balls are better. They're easy to carry!",
+                    "ja": "ゲイルは おにぎりの ほうが いいって。はこびやすいから！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now I'll be the chair for a minute. Who wants to share an idea?",
+                "ja": "こんどは ぼくが ちょっとだけ しかいを するね。アイデアを はなしたい ひとは？"
+              },
+              "answers": [
+                {
+                  "en": "I do!",
+                  "ja": "はい！",
+                  "reply": {
+                    "en": "OK! Go ahead.",
+                    "ja": "よし！ どうぞ。"
+                  }
+                },
+                {
+                  "en": "I do! I have a good idea.",
+                  "ja": "はい！ いい アイデアが あるよ。",
+                  "reply": {
+                    "en": "A good idea? Go ahead!",
+                    "ja": "いい アイデア？ どうぞ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What do you think we should eat at the festival?",
+                "ja": "おまつりで なにを たべると いいと おもう？"
+              },
+              "answers": [
+                {
+                  "en": "I think we should make pizza because everyone loves it.",
+                  "ja": "みんな だいすき だから、ピザを つくると いいと おもう。",
+                  "reply": {
+                    "en": "Pizza! Everyone will come!",
+                    "ja": "ピザ！ みんな くるね！"
+                  }
+                },
+                {
+                  "en": "I think fish sandwiches are the best because they're tasty.",
+                  "ja": "おいしいから、さかなの サンドイッチが いちばんだと おもう。",
+                  "reply": {
+                    "en": "Gus will be so happy!",
+                    "ja": "ガスが すごく よろこぶね！"
+                  }
+                },
+                {
+                  "en": "I think we should make 〇〇 because it's tasty.",
+                  "ja": "おいしいから、〇〇 を つくると いいと おもう。",
+                  "reply": {
+                    "en": "Yum! That's a tasty idea.",
+                    "ja": "おいしそう！ いい アイデア。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "You're a great chair! Nobody is shouting.",
+            "ja": "きみは すてきな しかいさん！ だれも さけんで いないね。"
+          }
         }
       },
       "recap": {
@@ -6207,12 +7939,149 @@
         ],
         "aiTask": {
           "goalJa": "ハルが ペル船長たちの かいぎの やくを するよ。ペル船長たちの かいぎに Can I say something? で 入って、I think ～ because ～. で じぶんの アイデアを いおう。Why? と きかれたら りゆうを もう 1つ いおう",
-          "starterEn": "Ahoy! Let's pretend I'm Captain Pell. We are talking about festival decorations. I think flags are nice. What do you think?",
+          "starterEn": "Let's pretend I'm Captain Pell. Today, let's talk about decorations. I think we should put flags on the lighthouse!",
           "targetExpressions": [
             "Can I say something?",
             "Sure, go ahead.",
             "Can I add one more thing?"
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Captain Pell. Today, let's talk about decorations. I think we should put flags on the lighthouse!",
+                "ja": "ぼくが ペルせんちょうって ことに しよう。きょうは かざりの はなしを しよう。とうだいに はたを つけると いいと おもう！"
+              },
+              "answers": [
+                {
+                  "en": "Can I say something?",
+                  "ja": "ちょっと いい？",
+                  "reply": {
+                    "en": "Of course! Go ahead.",
+                    "ja": "もちろん！ どうぞ。"
+                  }
+                },
+                {
+                  "en": "Excuse me. Can I say something?",
+                  "ja": "すみません。ちょっと いい？",
+                  "reply": {
+                    "en": "Sure! Tell me.",
+                    "ja": "いいよ！ はなして。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What's your idea?",
+                "ja": "きみの アイデアは？"
+              },
+              "answers": [
+                {
+                  "en": "I think lanterns on the boats are better because they shine at night.",
+                  "ja": "よるに ひかるから、ふねに ちょうちんを つける ほうが いいと おもう。",
+                  "reply": {
+                    "en": "Lanterns on the boats! I like that.",
+                    "ja": "ふねに ちょうちん！ いいね。"
+                  }
+                },
+                {
+                  "en": "I think we should hang shells because they're pretty.",
+                  "ja": "きれいだから、かいがらを かざると いいと おもう。",
+                  "reply": {
+                    "en": "Shells! There are lots on the beach.",
+                    "ja": "かいがら！ はまに たくさん あるよ。"
+                  }
+                },
+                {
+                  "en": "I think we should 〇〇 because it's pretty.",
+                  "ja": "きれいだから、〇〇 すると いいと おもう。",
+                  "reply": {
+                    "en": "Oh, that's an interesting idea!",
+                    "ja": "わあ、おもしろい アイデア！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why? Tell me one more reason.",
+                "ja": "どうして？ りゆうを もう 1つ おしえて。"
+              },
+              "answers": [
+                {
+                  "en": "Because they look nice from the sea.",
+                  "ja": "うみから みて きれい だから。",
+                  "reply": {
+                    "en": "From the sea! The sailors will love them.",
+                    "ja": "うみから！ ふなのりさんたちが よろこぶね。"
+                  }
+                },
+                {
+                  "en": "Because everyone can see them from far away.",
+                  "ja": "とおくからでも みんなに みえる から。",
+                  "reply": {
+                    "en": "That's true! They're easy to see.",
+                    "ja": "ほんとうだね！ みつけやすいね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh, Gale is raising her wing. She says, Can I say something?",
+                "ja": "あっ、ゲイルが はねを あげてる。「ちょっと いい？」だって。"
+              },
+              "answers": [
+                {
+                  "en": "Sure, go ahead.",
+                  "ja": "いいよ、どうぞ。",
+                  "reply": {
+                    "en": "Gale says seagulls can hang lanterns on the rocks!",
+                    "ja": "ゲイルは カモメが いわに ちょうちんを かけられるって！"
+                  }
+                },
+                {
+                  "en": "Sure, go ahead, Gale.",
+                  "ja": "いいよ、ゲイル、どうぞ。",
+                  "reply": {
+                    "en": "Gale says seagulls can put lanterns on the rocks!",
+                    "ja": "ゲイルは カモメが いわに ちょうちんを おけるって！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So many ideas! Anything else?",
+                "ja": "アイデアが いっぱい！ ほかには？"
+              },
+              "answers": [
+                {
+                  "en": "Can I add one more thing? Let's do both flags and lanterns!",
+                  "ja": "もう 1つ いい？ はたも ちょうちんも りょうほう やろう！",
+                  "reply": {
+                    "en": "Both! That's a great plan.",
+                    "ja": "りょうほう！ すてきな けいかく。"
+                  }
+                },
+                {
+                  "en": "Can I add one more thing? We can make paper flags together.",
+                  "ja": "もう 1つ いい？ いっしょに かみの はたを つくれるよ。",
+                  "reply": {
+                    "en": "Together! I love that idea.",
+                    "ja": "いっしょに！ その アイデア だいすき。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Our lighthouse will look so pretty!",
+            "ja": "ぼくたちの とうだい、すごく きれいに なるね！"
+          }
         }
       },
       "recap": {
@@ -6718,12 +8587,149 @@
         ],
         "aiTask": {
           "goalJa": "リコが ペル船長の やくを するよ。ペル船長と ピクニックの ばしょを きめよう。I like ～ because ～. と いけんを いって、さいごに Let's vote. Most people chose ～. で まとめよう。Why? と きかれたら りゆうを もう 1つ いおう",
-          "starterEn": "Ahoy! Let's pretend I'm Captain Pell. Where should we have the picnic: the park, the beach, or the garden? Which do you like?",
+          "starterEn": "Let's pretend I'm Captain Pell. Let's choose a place for our picnic. Where do you want to go?",
           "targetExpressions": [
             "Let's vote. Most people chose the park.",
             "Raise your hand if you like the beach.",
             "It's decided! ― Hooray!"
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Captain Pell. Let's choose a place for our picnic. Where do you want to go?",
+                "ja": "わたしが ペルせんちょうって ことに しよう。ピクニックの ばしょを きめよう。どこに いきたい？"
+              },
+              "answers": [
+                {
+                  "en": "I want to go to the park because we can sit in the shade.",
+                  "ja": "こかげに すわれるから、こうえんに いきたい。",
+                  "reply": {
+                    "en": "The park! It has big trees.",
+                    "ja": "こうえん！ おおきな きが あるね。"
+                  }
+                },
+                {
+                  "en": "I like the beach because we can play in the sand.",
+                  "ja": "すなで あそべるから、すなはまが すき。",
+                  "reply": {
+                    "en": "The beach! Sandcastles!",
+                    "ja": "すなはま！ すなの おしろ！"
+                  }
+                },
+                {
+                  "en": "I like the garden because there are lots of flowers.",
+                  "ja": "はなが たくさん あるから、にわが すき。",
+                  "reply": {
+                    "en": "The garden! It smells so sweet.",
+                    "ja": "にわ！ あまい においが するね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "We have three ideas: the park, the beach, and the garden. How can we decide?",
+                "ja": "アイデアは 3つ。こうえん、すなはま、にわ。どう やって きめる？"
+              },
+              "answers": [
+                {
+                  "en": "Let's vote!",
+                  "ja": "たすうけつで きめよう！",
+                  "reply": {
+                    "en": "Good idea! First, the park. Six hands!",
+                    "ja": "いい かんがえ！ まず こうえん。6にん！"
+                  }
+                },
+                {
+                  "en": "Let's vote. Raise your hand if you like the park.",
+                  "ja": "たすうけつで きめよう。こうえんが いい ひとは てを あげて。",
+                  "reply": {
+                    "en": "Six hands for the park!",
+                    "ja": "こうえんは 6にん！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now ask about the beach!",
+                "ja": "こんどは すなはまに ついて きいて。"
+              },
+              "answers": [
+                {
+                  "en": "Raise your hand if you like the beach.",
+                  "ja": "すなはまが いい ひとは てを あげて。",
+                  "reply": {
+                    "en": "Three hands for the beach. And one for the garden.",
+                    "ja": "すなはまは 3にん。にわは 1にん。"
+                  }
+                },
+                {
+                  "en": "Next, raise your hand if you like the beach.",
+                  "ja": "つぎは、すなはまが いい ひとは てを あげて。",
+                  "reply": {
+                    "en": "Three for the beach, and one for the garden.",
+                    "ja": "すなはまは 3にん、にわは 1にん。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh, Anchor was sleeping! Can you tell him what happened?",
+                "ja": "あっ、アンカーが ねてたの！ なにが あったか おしえて あげて くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! We said, Let's vote. Most people chose the park.",
+                  "ja": "いいよ！「たすうけつで きめよう」って いったの。いちばん おおかったのは こうえん。",
+                  "reply": {
+                    "en": "Woof! Anchor looks happy.",
+                    "ja": "ワン！ アンカー、うれしそう。"
+                  }
+                },
+                {
+                  "en": "Sure! Most people chose the park. It's decided!",
+                  "ja": "いいよ！ いちばん おおかったのは こうえん。きまり！",
+                  "reply": {
+                    "en": "Woof! Anchor wags his tail.",
+                    "ja": "ワン！ アンカーが しっぽを ふってる。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Then the park it is! Let's pack our lunch boxes!",
+                "ja": "じゃあ、こうえんに けってい！ おべんとうを つめよう！"
+              },
+              "answers": [
+                {
+                  "en": "Hooray!",
+                  "ja": "やったー！",
+                  "reply": {
+                    "en": "I'll bring the rice balls!",
+                    "ja": "わたしは おにぎりを もって いくね！"
+                  }
+                },
+                {
+                  "en": "Hooray! I can't wait!",
+                  "ja": "やったー！ まちきれない！",
+                  "reply": {
+                    "en": "Me neither! It'll be fun.",
+                    "ja": "わたしも！ たのしく なるね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "The beach was a good idea, too. Maybe next time!",
+            "ja": "すなはまも いい アイデア だったね。また こんどね！"
+          }
         }
       },
       "recap": {
@@ -7230,12 +9236,181 @@
         ],
         "aiTask": {
           "goalJa": "キコが ペル船長の やくを するよ。ペル船長と クラス かいぎを しよう。I'd like to go to ～ because ～. で いけんを いって、Today's topic is ～. What do you think? と ききかえそう。Why? と きかれたら りゆうを もう 1つ いおう",
-          "starterEn": "Ahoy! Let's pretend I'm Captain Pell. It's time for a class meeting. Today's topic is our school trip. Where would you like to go?",
+          "starterEn": "Let's pretend I'm Captain Pell. Let's have a class meeting! What's your idea for the school trip?",
           "targetExpressions": [
             "Today's topic is our school trip. What do you think?",
             "I'd like to go to the aquarium because I love sea animals.",
             "Let's hear from Kiko. ― I think the science museum is better."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Captain Pell. Let's have a class meeting! What's your idea for the school trip?",
+                "ja": "わたしが ペルせんちょうって ことに しよう。クラス かいぎを しよう！ えんそくの いきさき、きみの アイデアは？"
+              },
+              "answers": [
+                {
+                  "en": "I'd like to go to the aquarium because I love sea animals.",
+                  "ja": "うみの いきものが だいすき だから、すいぞくかんに いきたいな。",
+                  "reply": {
+                    "en": "Sea animals! Dolphins and sharks!",
+                    "ja": "うみの いきもの！ イルカや サメ！"
+                  }
+                },
+                {
+                  "en": "I'd like to go to the farm because they have fresh ice cream.",
+                  "ja": "できたての アイスが あるから、ぼくじょうに いきたいな。",
+                  "reply": {
+                    "en": "Fresh ice cream! Yum!",
+                    "ja": "できたての アイス！ おいしそう！"
+                  }
+                },
+                {
+                  "en": "I'd like to go to 〇〇 because it's fun.",
+                  "ja": "たのしい から、〇〇 に いきたいな。",
+                  "reply": {
+                    "en": "Oh, that sounds fun!",
+                    "ja": "わあ、たのしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why? Tell me one more reason.",
+                "ja": "どうして？ りゆうを もう 1つ おしえて。"
+              },
+              "answers": [
+                {
+                  "en": "Because we can learn a lot there.",
+                  "ja": "そこで たくさん まなべる から。",
+                  "reply": {
+                    "en": "Learning is fun on a trip!",
+                    "ja": "えんそくで まなぶのは たのしいね！"
+                  }
+                },
+                {
+                  "en": "Because my friends want to go, too.",
+                  "ja": "ともだちも いきたがってる から。",
+                  "reply": {
+                    "en": "Going with friends is the best!",
+                    "ja": "ともだちと いくのが いちばん！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you can be the chair! How do you start the meeting?",
+                "ja": "こんどは きみが しかいだよ！ かいぎを どう はじめる？"
+              },
+              "answers": [
+                {
+                  "en": "Today's topic is our school trip. What do you think?",
+                  "ja": "きょうの テーマは えんそくです。みなさんは どう おもいますか？",
+                  "reply": {
+                    "en": "Nice start! Hands are going up.",
+                    "ja": "いい はじまり！ てが あがって きたよ。"
+                  }
+                },
+                {
+                  "en": "Hello, everyone! Today's topic is our school trip. What do you think?",
+                  "ja": "みなさん、こんにちは！ きょうの テーマは えんそくです。どう おもいますか？",
+                  "reply": {
+                    "en": "What a friendly start!",
+                    "ja": "すごく やさしい はじまりかた！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Many people want to talk. Who should talk next?",
+                "ja": "はなしたい ひとが たくさん いるよ。つぎは だれに する？"
+              },
+              "answers": [
+                {
+                  "en": "Let's hear from Kiko.",
+                  "ja": "キコの いけんを きこう。",
+                  "reply": {
+                    "en": "Oh, me? OK, I'll be myself for a minute! I like the science museum.",
+                    "ja": "えっ、わたし？ よし、ちょっとだけ もとの わたしに もどるね！ わたしは かがくかんが いいな。"
+                  }
+                },
+                {
+                  "en": "Let's hear from Captain Pell.",
+                  "ja": "ペルせんちょうの いけんを きこう。",
+                  "reply": {
+                    "en": "Thank you! I'd like to go to the science museum.",
+                    "ja": "ありがとう！ わたしは かがくかんに いきたいな。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "We can try experiments there. What do you think about the science museum?",
+                "ja": "そこでは じっけんが できるの。かがくかんに ついて どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "I think the science museum is better.",
+                  "ja": "かがくかんの ほうが いいと おもう。",
+                  "reply": {
+                    "en": "Great! Experiments are so exciting!",
+                    "ja": "やったね！ じっけんは すごく わくわく するよ！"
+                  }
+                },
+                {
+                  "en": "I think the aquarium is better.",
+                  "ja": "すいぞくかんの ほうが いいと おもう。",
+                  "reply": {
+                    "en": "That's OK! The aquarium is fun, too.",
+                    "ja": "だいじょうぶ！ すいぞくかんも たのしいよ。"
+                  }
+                },
+                {
+                  "en": "I think 〇〇 is better.",
+                  "ja": "〇〇 の ほうが いいと おもう。",
+                  "reply": {
+                    "en": "I see. Thank you for your opinion.",
+                    "ja": "なるほど。いけんを ありがとう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Everyone has spoken. How do we finish the meeting?",
+                "ja": "みんな はなしたね。かいぎを どう おわらせる？"
+              },
+              "answers": [
+                {
+                  "en": "Let's vote.",
+                  "ja": "たすうけつで きめよう。",
+                  "reply": {
+                    "en": "OK! Most people chose the aquarium! Look, the third lens is shining!",
+                    "ja": "よし！ いちばん おおかったのは すいぞくかん！ みて、3つめの レンズが かがやいてる！"
+                  }
+                },
+                {
+                  "en": "Thank you, everyone. Let's vote.",
+                  "ja": "みなさん、ありがとう。たすうけつで きめよう。",
+                  "reply": {
+                    "en": "Most people chose the aquarium! Look, the third lens is shining!",
+                    "ja": "いちばん おおかったのは すいぞくかん！ みて、3つめの レンズが かがやいてる！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a great meeting! Everyone shared an idea.",
+            "ja": "すてきな かいぎ だったね！ みんなが アイデアを はなしたよ。"
+          }
         }
       },
       "recap": {
@@ -7736,12 +9911,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが ペル船長の やくを するよ。ペル船長が つかう ふなのりの ことばを、What do you mean by ～? で たしかめよう。いけんを きかれたら I think ～ because ～. で こたえよう。Why? と きかれたら りゆうを もう 1つ いおう",
-          "starterEn": "Ahoy! Let's pretend I'm Captain Pell. My lighthouse is shipshape today! What do you think of my lighthouse?",
+          "starterEn": "Let's pretend I'm Captain Pell. Ahoy! The new lens is so cool!",
           "targetExpressions": [
             "What do you mean by \"cool\"?",
             "Oh, it means great! ― Right.",
             "What does galley mean? ― It means a kitchen on a ship."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Captain Pell. Ahoy! The new lens is so cool!",
+                "ja": "ぼくが ペルせんちょうって ことに しよう。おーい！ あたらしい レンズは すごく クール だね！"
+              },
+              "answers": [
+                {
+                  "en": "What do you mean by \"cool\"?",
+                  "ja": "「クール」って どういう いみ？",
+                  "reply": {
+                    "en": "Here, it means great! It's so bright.",
+                    "ja": "ここでは「すごい」って いみだよ！ とても あかるい からね。"
+                  }
+                },
+                {
+                  "en": "Cool? It's warm! What do you mean by \"cool\"?",
+                  "ja": "クール？ あったかいよ！「クール」って どういう いみ？",
+                  "reply": {
+                    "en": "Ha ha! Here, it means great, not cold.",
+                    "ja": "あはは！ ここでは「つめたい」じゃ なくて「すごい」って いみ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So, what does cool mean here?",
+                "ja": "じゃあ、ここでは クールって どういう いみ？"
+              },
+              "answers": [
+                {
+                  "en": "Oh, it means great!",
+                  "ja": "そっか、「すごい」って いみだね！",
+                  "reply": {
+                    "en": "You got it!",
+                    "ja": "そのとおり！"
+                  }
+                },
+                {
+                  "en": "Oh, it means great! I think it's great because it's bright.",
+                  "ja": "そっか、「すごい」って いみだね！ あかるいから すごいと おもう。",
+                  "reply": {
+                    "en": "Yes! Bright and cool!",
+                    "ja": "そう！ あかるくて クール！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's go down to the galley for some tea!",
+                "ja": "さあ、ギャレーに おりて おちゃを のもう！"
+              },
+              "answers": [
+                {
+                  "en": "What does galley mean?",
+                  "ja": "ギャレーって どういう いみ？",
+                  "reply": {
+                    "en": "Good question! Look inside and guess.",
+                    "ja": "いい しつもん！ なかを みて あててね。"
+                  }
+                },
+                {
+                  "en": "Galley? What do you mean by \"galley\"?",
+                  "ja": "ギャレー？「ギャレー」って どういう いみ？",
+                  "reply": {
+                    "en": "Ha ha! Look inside and guess.",
+                    "ja": "あはは！ なかを みて あててね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! There's a stove and a big teapot. So, what does galley mean?",
+                "ja": "みて！ コンロと おおきな ティーポットが あるよ。じゃあ、ギャレーって どういう いみ？"
+              },
+              "answers": [
+                {
+                  "en": "It means a kitchen on a ship.",
+                  "ja": "ふねの だいどころって いみだね。",
+                  "reply": {
+                    "en": "Correct! Sailors cook here.",
+                    "ja": "せいかい！ ふなのりは ここで りょうりを するんだ。"
+                  }
+                },
+                {
+                  "en": "I think it means a kitchen on a ship.",
+                  "ja": "ふねの だいどころって いみだと おもう。",
+                  "reply": {
+                    "en": "Yes! And maybe there's cake!",
+                    "ja": "そう！ ケーキも あるかも！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Sailors call the floor the deck. So the deck is the floor of a ship, right?",
+                "ja": "ふなのりは ゆかを デッキって よぶんだ。つまり デッキは ふねの ゆか、だよね？"
+              },
+              "answers": [
+                {
+                  "en": "Right.",
+                  "ja": "そうだね。",
+                  "reply": {
+                    "en": "Now you can talk like a sailor!",
+                    "ja": "これで ふなのり みたいに はなせるね！"
+                  }
+                },
+                {
+                  "en": "Right. I want to walk on the deck!",
+                  "ja": "そうだね。デッキを あるいて みたい！",
+                  "reply": {
+                    "en": "Let's walk on it after tea!",
+                    "ja": "おちゃの あとで あるこう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Sailor words are fun to learn!",
+            "ja": "ふなのりの ことばを おぼえるのは たのしいね！"
+          }
         }
       },
       "recap": {
@@ -8241,12 +10545,149 @@
         ],
         "aiTask": {
           "goalJa": "ハルが ペル船長の はなしの やくを するよ。ペル船長の はなしを So you mean ～? で いいかえて たしかめよう。じぶんの いけんも I think ～ because ～. で いおう。Why? と きかれたら りゆうを もう 1つ いおう",
-          "starterEn": "Ahoy! Let's pretend I'm Captain Pell. Thick fog comes after lunch tomorrow. What time do you think we should start?",
+          "starterEn": "Let's pretend I'm Captain Pell. Listen! Thick fog comes after lunch tomorrow!",
           "targetExpressions": [
             "So you mean we should start early?",
             "Yes, exactly. ― Got it!",
             "Not quite. I mean we should finish before lunch."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Captain Pell. Listen! Thick fog comes after lunch tomorrow!",
+                "ja": "ぼくが ペルせんちょうって ことに しよう。きいて！ あしたの おひるの あとに こい きりが くるんだ！"
+              },
+              "answers": [
+                {
+                  "en": "So you mean we should start early?",
+                  "ja": "つまり、はやく はじめた ほうが いいって こと？",
+                  "reply": {
+                    "en": "Exactly! We must finish before the fog.",
+                    "ja": "そのとおり！ きりの まえに おわらせなくちゃ。"
+                  }
+                },
+                {
+                  "en": "Fog? So you mean we should start early?",
+                  "ja": "きり？ つまり、はやく はじめた ほうが いいって こと？",
+                  "reply": {
+                    "en": "Yes! The fog makes it hard to see.",
+                    "ja": "そう！ きりで みえにくく なるんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What time should we start? What do you think?",
+                "ja": "なんじに はじめると いいかな？ きみは どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "I think we should start at seven because we need breakfast first.",
+                  "ja": "さきに あさごはんが いるから、7じに はじめると いいと おもう。",
+                  "reply": {
+                    "en": "Seven! Breakfast is important.",
+                    "ja": "7じ！ あさごはんは だいじ だね。"
+                  }
+                },
+                {
+                  "en": "I think we should start at six because we have lots to do.",
+                  "ja": "やる ことが たくさん あるから、6じに はじめると いいと おもう。",
+                  "reply": {
+                    "en": "Six! That's very early.",
+                    "ja": "6じ！ すごく はやいね。"
+                  }
+                },
+                {
+                  "en": "I think we should start at 〇〇.",
+                  "ja": "〇〇 に はじめると いいと おもう。",
+                  "reply": {
+                    "en": "OK! Let's think about it.",
+                    "ja": "わかった！ かんがえて みよう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And we need breakfast before we start, right?",
+                "ja": "それに、はじめる まえに あさごはんも いるよね？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, exactly.",
+                  "ja": "うん、そのとおり。",
+                  "reply": {
+                    "en": "Good! Breakfast gives us energy.",
+                    "ja": "よし！ あさごはんで げんきが でるね。"
+                  }
+                },
+                {
+                  "en": "Yes, exactly. Breakfast comes first!",
+                  "ja": "うん、そのとおり。あさごはんが さき！",
+                  "reply": {
+                    "en": "Ha ha! I agree.",
+                    "ja": "あはは！ さんせい。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Hmm. So you mean we should get up at four?",
+                "ja": "うーん。つまり、4じに おきた ほうが いいって こと？"
+              },
+              "answers": [
+                {
+                  "en": "Not quite. I mean we should finish before lunch.",
+                  "ja": "ちょっと ちがうよ。おひるの まえに おわらせた ほうが いいって こと。",
+                  "reply": {
+                    "en": "I see! Before lunch, before the fog.",
+                    "ja": "なるほど！ おひるの まえ、きりの まえ だね。"
+                  }
+                },
+                {
+                  "en": "Not quite. I mean we should start early, but not too early.",
+                  "ja": "ちょっと ちがうよ。はやく はじめた ほうが いいけど、はやすぎない ほうが いいって こと。",
+                  "reply": {
+                    "en": "Ha ha! Not too early. I understand.",
+                    "ja": "あはは！ はやすぎない、だね。わかったよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's the plan. We finish before lunch, then we can have a picnic!",
+                "ja": "けいかくは これ。おひるの まえに おわらせて、それから ピクニックが できる！"
+              },
+              "answers": [
+                {
+                  "en": "Got it!",
+                  "ja": "わかった！",
+                  "reply": {
+                    "en": "Great! The fog won't stop us.",
+                    "ja": "よし！ きりにも まけないね。"
+                  }
+                },
+                {
+                  "en": "Got it! A picnic after work!",
+                  "ja": "わかった！ しごとの あとは ピクニック！",
+                  "reply": {
+                    "en": "Yes! I'll make sandwiches.",
+                    "ja": "そう！ ぼくが サンドイッチを つくるよ。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Good plan! See you early tomorrow.",
+            "ja": "いい けいかく！ あしたの あさ はやくに あおうね。"
+          }
         }
       },
       "recap": {
@@ -8748,12 +11189,149 @@
         ],
         "aiTask": {
           "goalJa": "リコが ペル船長の やくを するよ。ペル船長に どう てつだえるか きかれたら、I can ～. For example, ～. で れいを あげて こたえよう。Could you give me an example? と ききかえしても いいよ。For example? と きかれたら れいを もう 1つ いおう",
-          "starterEn": "Ahoy! Let's pretend I'm Captain Pell. Today is festival day! I think everyone can be a good helper. How can you help?",
+          "starterEn": "Let's pretend I'm Captain Pell. It's festival morning! How can you help today?",
           "targetExpressions": [
             "Could you give me an example?",
             "Sure. For example, we can carry flags to the rocks.",
             "That's a great example. Thank you!"
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Captain Pell. It's festival morning! How can you help today?",
+                "ja": "わたしが ペルせんちょうって ことに しよう。おまつりの あさだよ！ きょうは どう てつだって くれる？"
+              },
+              "answers": [
+                {
+                  "en": "I can help with the decorations. For example, I can hang lanterns.",
+                  "ja": "かざりを てつだえるよ。たとえば、ちょうちんを かけられる。",
+                  "reply": {
+                    "en": "Lanterns! That's a big help.",
+                    "ja": "ちょうちん！ すごく たすかる。"
+                  }
+                },
+                {
+                  "en": "I can help with the food. For example, I can carry the baskets.",
+                  "ja": "たべものを てつだえるよ。たとえば、かごを はこべる。",
+                  "reply": {
+                    "en": "The baskets! They're heavy, so thanks.",
+                    "ja": "かご！ おもいから たすかる。"
+                  }
+                },
+                {
+                  "en": "I can help. For example, I can 〇〇.",
+                  "ja": "てつだえるよ。たとえば、〇〇 が できる。",
+                  "reply": {
+                    "en": "Wonderful! That will help.",
+                    "ja": "すばらしい！ たすかるよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "For example? Tell me one more example!",
+                "ja": "たとえば？ れいを もう 1つ おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "For example, I can put flags on the boats.",
+                  "ja": "たとえば、ふねに はたを つけられるよ。",
+                  "reply": {
+                    "en": "Flags on the boats! So colorful.",
+                    "ja": "ふねに はた！ カラフル だね。"
+                  }
+                },
+                {
+                  "en": "For example, I can sweep the steps.",
+                  "ja": "たとえば、かいだんを そうじ できるよ。",
+                  "reply": {
+                    "en": "All ninety-nine steps? You're so kind!",
+                    "ja": "99だん ぜんぶ？ やさしいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I think the seagulls are the best helpers!",
+                "ja": "わたしは カモメが いちばんの てつだいやさんだと おもう！"
+              },
+              "answers": [
+                {
+                  "en": "Could you give me an example?",
+                  "ja": "れいを あげて くれる？",
+                  "reply": {
+                    "en": "Sure! They can fly flags to the top of the rocks.",
+                    "ja": "いいよ！ はたを もって、いわの てっぺんまで とんで いけるの。"
+                  }
+                },
+                {
+                  "en": "Really? Could you give me an example?",
+                  "ja": "ほんと？ れいを あげて くれる？",
+                  "reply": {
+                    "en": "Yes! For example, they can watch the boats from the sky.",
+                    "ja": "うん！ たとえば、そらから ふねを みはれるの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now it's your turn. Could you give me an example of how we can help them?",
+                "ja": "こんどは きみの ばん。わたしたちが カモメを どう てつだえるか、れいを あげて くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure. For example, we can carry flags to the rocks.",
+                  "ja": "いいよ。たとえば、いわまで はたを はこべるよ。",
+                  "reply": {
+                    "en": "Flags on the rocks! The boats can see them.",
+                    "ja": "いわに はた！ ふねから みえるね。"
+                  }
+                },
+                {
+                  "en": "Sure. For example, we can give them some fish.",
+                  "ja": "いいよ。たとえば、さかなを あげられるよ。",
+                  "reply": {
+                    "en": "Ha ha! They'll love that.",
+                    "ja": "あはは！ カモメたち、よろこぶね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And Anchor helps, too. For example, he carries the lantern basket in his mouth!",
+                "ja": "アンカーも てつだうよ。たとえば、ちょうちんの かごを くちに くわえて はこぶの！"
+              },
+              "answers": [
+                {
+                  "en": "That's a great example. Thank you!",
+                  "ja": "すごく いい れい だね。ありがとう！",
+                  "reply": {
+                    "en": "You're welcome! He never drops it.",
+                    "ja": "どういたしまして！ ぜったいに おとさないの。"
+                  }
+                },
+                {
+                  "en": "Wow! Does he ever drop it?",
+                  "ja": "わあ！ おとす ことは ある？",
+                  "reply": {
+                    "en": "Never! He's very careful.",
+                    "ja": "いちども ない！ とても ていねい なの。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Every helper is special!",
+            "ja": "てつだう ひとは みんな とくべつ！"
+          }
         }
       },
       "recap": {
@@ -9255,12 +11833,149 @@
         ],
         "aiTask": {
           "goalJa": "キコが ペル船長の むずかしいの やくを するよ。ペル船長の むずかしい しつもんに That's a good question. Let me think. と いって から、I think ～ because ～. で こたえよう。Why? と きかれたら りゆうを もう 1つ いおう",
-          "starterEn": "Ahoy! Let's pretend I'm Captain Pell. Here's a card from my Question Box. Which is more fun, a festival or a picnic?",
+          "starterEn": "Let's pretend I'm Captain Pell. Here's a card from the Question Box. What is the most important thing in a meeting?",
           "targetExpressions": [
             "That's a good question. Let me think.",
             "Hmm, give me a second.",
             "I'm not sure, but I think listening is the most important."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Captain Pell. Here's a card from the Question Box. What is the most important thing in a meeting?",
+                "ja": "わたしが ペルせんちょうって ことに しよう。しつもんばこの カードだよ。かいぎで いちばん たいせつな ことは なに？"
+              },
+              "answers": [
+                {
+                  "en": "That's a good question. Let me think.",
+                  "ja": "いい しつもん だね。かんがえさせて。",
+                  "reply": {
+                    "en": "Sure. Take your time.",
+                    "ja": "うん。ゆっくりで いいよ。"
+                  }
+                },
+                {
+                  "en": "Hmm, give me a second.",
+                  "ja": "うーん、ちょっと まって。",
+                  "reply": {
+                    "en": "OK! I'll wait.",
+                    "ja": "いいよ！ まってるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So, what do you think?",
+                "ja": "それで、どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "I'm not sure, but I think listening is the most important.",
+                  "ja": "わからないけど、きくことが いちばん たいせつだと おもう。",
+                  "reply": {
+                    "en": "Listening! That's a wise answer.",
+                    "ja": "きくこと！ かしこい こたえ だね。"
+                  }
+                },
+                {
+                  "en": "I think being kind is the most important.",
+                  "ja": "やさしく する ことが いちばん たいせつだと おもう。",
+                  "reply": {
+                    "en": "Being kind! I like that answer.",
+                    "ja": "やさしく する こと！ その こたえ、すき。"
+                  }
+                },
+                {
+                  "en": "I think 〇〇 is the most important.",
+                  "ja": "〇〇 が いちばん たいせつだと おもう。",
+                  "reply": {
+                    "en": "I see. That's an interesting answer.",
+                    "ja": "なるほど。おもしろい こたえ だね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why do you think so?",
+                "ja": "どうして そう おもうの？"
+              },
+              "answers": [
+                {
+                  "en": "Because then everyone can share ideas.",
+                  "ja": "そう すれば みんなが かんがえを わかちあえる から。",
+                  "reply": {
+                    "en": "Yes! That makes the light brighter.",
+                    "ja": "そう！ それで ひかりが あかるく なるね。"
+                  }
+                },
+                {
+                  "en": "Because people feel happy and safe.",
+                  "ja": "みんなが うれしくて あんしん できる から。",
+                  "reply": {
+                    "en": "Happy and safe! Good reason.",
+                    "ja": "うれしくて あんしん！ いい りゆう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Next card! Why do boats need a lighthouse?",
+                "ja": "つぎの カード！ どうして ふねには とうだいが ひつようなの？"
+              },
+              "answers": [
+                {
+                  "en": "Hmm, give me a second. Because the sea is very dark at night!",
+                  "ja": "うーん、ちょっと まって。よるの うみは とても くらい から！",
+                  "reply": {
+                    "en": "That's right! The light shows the way.",
+                    "ja": "そのとおり！ ひかりが みちを おしえるの。"
+                  }
+                },
+                {
+                  "en": "Because they need to see the rocks.",
+                  "ja": "いわを みる ひつようが ある から。",
+                  "reply": {
+                    "en": "Yes! Rocks are dangerous for boats.",
+                    "ja": "そう！ いわは ふねに とって あぶないの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Last card! What makes a good friend?",
+                "ja": "さいごの カード！ いい ともだちって どんな ひと？"
+              },
+              "answers": [
+                {
+                  "en": "That's a good question. I think a good friend listens to you.",
+                  "ja": "いい しつもん だね。いい ともだちは はなしを きいて くれる ひとだと おもう。",
+                  "reply": {
+                    "en": "So true! Like you.",
+                    "ja": "ほんとに そうだね！ きみ みたいに。"
+                  }
+                },
+                {
+                  "en": "I'm not sure, but I think a good friend is kind.",
+                  "ja": "わからないけど、いい ともだちは やさしい ひとだと おもう。",
+                  "reply": {
+                    "en": "Kind friends are the best!",
+                    "ja": "やさしい ともだちが いちばん！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Great answers! Hard questions are fun, too.",
+            "ja": "すてきな こたえ！ むずかしい しつもんも たのしいね。"
+          }
         }
       },
       "recap": {
@@ -9774,12 +12489,189 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが ペル船長の やくを するよ。ペル船長に 灯台の くらしを インタビューしよう。こたえを きいたら Why do you think so? Can you tell me more? と ついかの しつもんを しよう。ペル船長から Why? と きかれたら じぶんの りゆうも いおう",
-          "starterEn": "Ahoy! Let's pretend I'm Captain Pell. You can interview me about lighthouse life. But first, what job do you think is the most interesting?",
+          "starterEn": "Let's pretend I'm Captain Pell. Ahoy, reporter! Ask me about my life in the lighthouse!",
           "targetExpressions": [
             "Why do you think so? Can you tell me more?",
             "What's the best part of your job? ― Seeing the boats come home safely.",
             "That's interesting! What happened next?"
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Captain Pell. Ahoy, reporter! Ask me about my life in the lighthouse!",
+                "ja": "ぼくが ペルせんちょうって ことに しよう。やあ、きしゃさん！ とうだいの くらしに ついて きいて みて！"
+              },
+              "answers": [
+                {
+                  "en": "What's the best part of your job?",
+                  "ja": "おしごとで いちばん いい ところは なに？",
+                  "reply": {
+                    "en": "Ha ha! Try to guess first!",
+                    "ja": "あはは！ まずは あてて みて！"
+                  }
+                },
+                {
+                  "en": "Captain Pell, what's the best part of your job?",
+                  "ja": "ペルせんちょう、おしごとで いちばん いい ところは なに？",
+                  "reply": {
+                    "en": "Good question! Can you guess first?",
+                    "ja": "いい しつもん！ まずは あてて みて？"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What do you think it is?",
+                "ja": "なんだと おもう？"
+              },
+              "answers": [
+                {
+                  "en": "Seeing the boats come home safely?",
+                  "ja": "ふねが ぶじに かえって くるのを みる こと？",
+                  "reply": {
+                    "en": "Yes! You got it!",
+                    "ja": "そう！ あたり！"
+                  }
+                },
+                {
+                  "en": "I think it's seeing the boats come home safely.",
+                  "ja": "ふねが ぶじに かえって くるのを みる ことだと おもう。",
+                  "reply": {
+                    "en": "That's right!",
+                    "ja": "そのとおり！"
+                  }
+                },
+                {
+                  "en": "Is it 〇〇?",
+                  "ja": "〇〇 かな？",
+                  "reply": {
+                    "en": "Good guess! But it's seeing the boats come home safely.",
+                    "ja": "いい よそう！ でも ふねが ぶじに かえって くるのを みる こと なんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I love that part the most. I think a lighthouse is a friend for boats!",
+                "ja": "そこが いちばん すきなんだ。とうだいは ふねの ともだちだと おもう！"
+              },
+              "answers": [
+                {
+                  "en": "Why do you think so? Can you tell me more?",
+                  "ja": "どうして そう おもうの？ もっと おしえて くれる？",
+                  "reply": {
+                    "en": "Because families wait for them. My light helps them come home.",
+                    "ja": "かぞくが まってる から。ぼくの ひかりで かえって こられるんだ。"
+                  }
+                },
+                {
+                  "en": "Why do you think so?",
+                  "ja": "どうして そう おもうの？",
+                  "reply": {
+                    "en": "Because my light helps them in the dark.",
+                    "ja": "くらい ときに ぼくの ひかりが たすけるから。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Once, a little boat got lost in the fog!",
+                "ja": "まえに、ちいさな ふねが きりの なかで まいごに なったんだ！"
+              },
+              "answers": [
+                {
+                  "en": "That's interesting! What happened next?",
+                  "ja": "おもしろい！ それから どう なったの？",
+                  "reply": {
+                    "en": "I turned on the big light, and the boat found the way!",
+                    "ja": "おおきな ライトを つけたら、ふねは みちが わかったんだ！"
+                  }
+                },
+                {
+                  "en": "Oh no! What happened next?",
+                  "ja": "たいへん！ それから どう なったの？",
+                  "reply": {
+                    "en": "I rang the bell and turned on the light. The boat came home!",
+                    "ja": "かねを ならして ライトを つけたんだ。ふねは かえって きたよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now I'll ask you a question. What's the best part of your day?",
+                "ja": "こんどは ぼくが しつもん するね。きみの 1にちで いちばん いい ときは？"
+              },
+              "answers": [
+                {
+                  "en": "The best part is playing with my friends.",
+                  "ja": "いちばん いいのは ともだちと あそぶ こと。",
+                  "reply": {
+                    "en": "Friends! That sounds fun.",
+                    "ja": "ともだち！ たのしそう。"
+                  }
+                },
+                {
+                  "en": "I think it's dinner time because my family talks a lot.",
+                  "ja": "かぞくが たくさん はなすから、ばんごはんの じかんだと おもう。",
+                  "reply": {
+                    "en": "Family talk at dinner! How warm.",
+                    "ja": "ばんごはんで かぞくと おしゃべり！ あったかいね。"
+                  }
+                },
+                {
+                  "en": "The best part is 〇〇.",
+                  "ja": "いちばん いいのは 〇〇。",
+                  "reply": {
+                    "en": "Oh, nice!",
+                    "ja": "わあ、いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why do you think so? Tell me more!",
+                "ja": "どうして そう おもうの？ もっと おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "Because we laugh a lot together.",
+                  "ja": "いっしょに たくさん わらう から。",
+                  "reply": {
+                    "en": "Laughing is the best!",
+                    "ja": "わらうのが いちばん！"
+                  }
+                },
+                {
+                  "en": "Because I can relax.",
+                  "ja": "のんびり できる から。",
+                  "reply": {
+                    "en": "Relaxing is important, too.",
+                    "ja": "のんびり するのも だいじ だね。"
+                  }
+                },
+                {
+                  "en": "Because 〇〇.",
+                  "ja": "〇〇 だから。",
+                  "reply": {
+                    "en": "Thank you for telling me!",
+                    "ja": "おしえて くれて ありがとう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Great questions, reporter! Look, the fourth lens is shining!",
+            "ja": "すてきな しつもん だったよ、きしゃさん！ みて、4つめの レンズが かがやいてる！"
+          }
         }
       },
       "recap": {
@@ -10281,12 +13173,149 @@
         ],
         "aiTask": {
           "goalJa": "ハルが きしゃ ピップの やくを するよ。きしゃ ピップに、すきな どうぶつの 事実と 意見を 1つずつ つたえよう。\"～\" is a fact. / \"～\" is an opinion. を つかって、Why? と きかれたら りゆうも いおう",
-          "starterEn": "Hi! Let's pretend I'm Pip from The Lighthouse News. What's your favorite animal? Can you tell me one fact and one opinion about it?",
+          "starterEn": "Let's pretend I'm Pip, the reporter. Let's sort facts and opinions for The Lighthouse News! Tell me a fact about cats!",
           "targetExpressions": [
             "\"Cats sleep a lot\" is a fact.",
             "\"Cats are the cutest animals\" is an opinion.",
             "Is this a fact or an opinion? ― It's a fact. We can check it."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Pip, the reporter. Let's sort facts and opinions for The Lighthouse News! Tell me a fact about cats!",
+                "ja": "ぼくが きしゃの ピップって ことに しよう。とうだい しんぶんの ために じじつと いけんを わけよう！ ねこの じじつを 1つ おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "\"Cats sleep a lot\" is a fact.",
+                  "ja": "「ねこは たくさん ねる」は じじつ。",
+                  "reply": {
+                    "en": "Yes! We can check that.",
+                    "ja": "そう！ たしかめられるね。"
+                  }
+                },
+                {
+                  "en": "\"Cats have whiskers\" is a fact.",
+                  "ja": "「ねこには ひげが ある」は じじつ。",
+                  "reply": {
+                    "en": "Right! Everyone can see them.",
+                    "ja": "そのとおり！ だれでも みられるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now tell me an opinion about cats!",
+                "ja": "こんどは ねこに ついての いけんを おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "\"Cats are the cutest animals\" is an opinion.",
+                  "ja": "「ねこは いちばん かわいい どうぶつ」は いけん。",
+                  "reply": {
+                    "en": "Yes! Some people think dogs are cuter.",
+                    "ja": "そう！ いぬの ほうが かわいいと おもう ひとも いるね。"
+                  }
+                },
+                {
+                  "en": "\"Cats are the best pets\" is an opinion.",
+                  "ja": "「ねこは いちばん いい ペット」は いけん。",
+                  "reply": {
+                    "en": "Right! People have different ideas.",
+                    "ja": "そのとおり！ ひとに よって かんがえが ちがうね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's a card from my notebook. Ask me about it!",
+                "ja": "これは ぼくの ノートの カード。きいて みて！"
+              },
+              "answers": [
+                {
+                  "en": "Is this a fact or an opinion?",
+                  "ja": "これは じじつ？ それとも いけん？",
+                  "reply": {
+                    "en": "Let me read it. Cake is the best food in the world! That's an opinion!",
+                    "ja": "よんで みるね。ケーキは せかいで いちばんの たべもの！ これは いけん だね！"
+                  }
+                },
+                {
+                  "en": "Is this card a fact or an opinion?",
+                  "ja": "この カードは じじつ？ それとも いけん？",
+                  "reply": {
+                    "en": "It says, Cake is the best food! Ha ha, that's an opinion!",
+                    "ja": "「ケーキは いちばんの たべもの！」だって。あはは、いけん だね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you try. Penguins can't fly. Is this a fact or an opinion?",
+                "ja": "こんどは きみが やって みて。ペンギンは とべない。これは じじつ？ それとも いけん？"
+              },
+              "answers": [
+                {
+                  "en": "It's a fact. We can check it.",
+                  "ja": "じじつ だよ。たしかめられるから。",
+                  "reply": {
+                    "en": "Correct! We can check it in a book.",
+                    "ja": "せいかい！ ほんで たしかめられるね。"
+                  }
+                },
+                {
+                  "en": "It's a fact. I saw it in a book.",
+                  "ja": "じじつ だよ。ほんで みたよ。",
+                  "reply": {
+                    "en": "Good! A book is a good way to check.",
+                    "ja": "いいね！ ほんは たしかめるのに いい ほうほう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What's your favorite animal? Tell me a fact about it, too!",
+                "ja": "きみの すきな どうぶつは？ その じじつも おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "My favorite is dogs. \"Dogs can swim\" is a fact.",
+                  "ja": "いぬが いちばん すき。「いぬは およげる」は じじつ。",
+                  "reply": {
+                    "en": "Swimming dogs! That's a fun fact.",
+                    "ja": "およぐ いぬ！ おもしろい じじつ だね。"
+                  }
+                },
+                {
+                  "en": "I like rabbits. \"Rabbits have long ears\" is a fact.",
+                  "ja": "うさぎが すき。「うさぎの みみは ながい」は じじつ。",
+                  "reply": {
+                    "en": "Long ears! Everyone can see that.",
+                    "ja": "ながい みみ！ だれでも わかるね。"
+                  }
+                },
+                {
+                  "en": "My favorite is 〇〇.",
+                  "ja": "いちばん すきなのは 〇〇。",
+                  "reply": {
+                    "en": "Nice! Let's find a fact about it.",
+                    "ja": "いいね！ その じじつを さがそう。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Facts and opinions are both important!",
+            "ja": "じじつも いけんも どっちも たいせつ！"
+          }
         }
       },
       "recap": {
@@ -10780,12 +13809,149 @@
         ],
         "aiTask": {
           "goalJa": "リコが ピップの やくを するよ。ピップに It's just my opinion, but I think ～. で すきな いろを やわらかく つたえよう。Why? と きかれたら りゆうを もう 1つ いおう",
-          "starterEn": "Hello again! Let's pretend I'm Pip. The Lighthouse News is asking readers about colors. In your opinion, what's the best color?",
+          "starterEn": "Let's pretend I'm Pip. I want to paint the newsroom door. Which color is the best?",
           "targetExpressions": [
             "It's just my opinion, but I think green is the best color.",
             "I respect your opinion. I like blue.",
             "Is that a fact? ― No, it's just my opinion."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Pip. I want to paint the newsroom door. Which color is the best?",
+                "ja": "わたしが ピップって ことに しよう。しんぶんの へやの ドアを ぬりたいの。どの いろが いちばん いい？"
+              },
+              "answers": [
+                {
+                  "en": "It's just my opinion, but I think green is the best color.",
+                  "ja": "これは わたしの いけん だけど、みどりが いちばん いい いろだと おもう。",
+                  "reply": {
+                    "en": "Green! Like the trees.",
+                    "ja": "みどり！ きの いろ みたい。"
+                  }
+                },
+                {
+                  "en": "It's just my opinion, but I think yellow is the best color.",
+                  "ja": "これは わたしの いけん だけど、きいろが いちばん いい いろだと おもう。",
+                  "reply": {
+                    "en": "Yellow! Like the sun.",
+                    "ja": "きいろ！ たいよう みたい。"
+                  }
+                },
+                {
+                  "en": "It's just my opinion, but I think 〇〇 is the best color.",
+                  "ja": "これは わたしの いけん だけど、〇〇 が いちばん いい いろだと おもう。",
+                  "reply": {
+                    "en": "Thank you for your opinion!",
+                    "ja": "いけんを ありがとう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why? Tell me your reason.",
+                "ja": "どうして？ りゆうを おしえて。"
+              },
+              "answers": [
+                {
+                  "en": "Because it makes me feel calm.",
+                  "ja": "おちついた きもちに なる から。",
+                  "reply": {
+                    "en": "Calm is nice for a newsroom.",
+                    "ja": "しんぶんの へやには おちつく いろが いいね。"
+                  }
+                },
+                {
+                  "en": "Because it looks bright and cheerful.",
+                  "ja": "あかるくて げんきに みえる から。",
+                  "reply": {
+                    "en": "Cheerful! I like that.",
+                    "ja": "げんき！ いいね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Hmm, I think red is the best color. It's so strong!",
+                "ja": "うーん、わたしは あかが いちばん いい いろだと おもう。すごく つよい かんじ！"
+              },
+              "answers": [
+                {
+                  "en": "I respect your opinion. I like blue, too.",
+                  "ja": "あなたの いけんも たいせつに するよ。わたしは あおも すき。",
+                  "reply": {
+                    "en": "Blue is nice, too. Like the sea!",
+                    "ja": "あおも いいね。うみ みたい！"
+                  }
+                },
+                {
+                  "en": "I respect your opinion. Red is nice, too.",
+                  "ja": "あなたの いけんも たいせつに するよ。あかも いいね。",
+                  "reply": {
+                    "en": "Thank you! You're very kind.",
+                    "ja": "ありがとう！ やさしいね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Birimo says, Brown is the best color, because it looks like chocolate cake!",
+                "ja": "ビリモが「ちゃいろが いちばん いい いろ。チョコレートケーキ みたい だから！」だって。"
+              },
+              "answers": [
+                {
+                  "en": "Is that a fact?",
+                  "ja": "それって じじつ？",
+                  "reply": {
+                    "en": "Ha ha! Birimo says, No, it's just for fun!",
+                    "ja": "あはは！ ビリモは「ちがうよ、ただ たのしいから いっただけ！」だって。"
+                  }
+                },
+                {
+                  "en": "Ha ha! Is that a fact?",
+                  "ja": "あはは！ それって じじつ？",
+                  "reply": {
+                    "en": "Birimo says, No! I'm just hungry.",
+                    "ja": "ビリモは「ちがうよ！ おなかが すいてる だけ。」だって。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now I'll ask you. Your color is the best. Is that a fact?",
+                "ja": "こんどは わたしが きくね。きみの いろが いちばん。それって じじつ？"
+              },
+              "answers": [
+                {
+                  "en": "No, it's just my opinion.",
+                  "ja": "ううん、わたしの いけん だよ。",
+                  "reply": {
+                    "en": "That's right! Opinions can be different.",
+                    "ja": "そのとおり！ いけんは ひとに よって ちがうね。"
+                  }
+                },
+                {
+                  "en": "No, it's just my opinion. Everyone likes different colors.",
+                  "ja": "ううん、わたしの いけん だよ。すきな いろは みんな ちがうから。",
+                  "reply": {
+                    "en": "Exactly! That's why we have a poll.",
+                    "ja": "そのとおり！ だから アンケートを とるの。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "I'll count the votes later!",
+            "ja": "あとで ひょうを かぞえるね！"
+          }
         }
       },
       "recap": {
@@ -11291,12 +14457,141 @@
         ],
         "aiTask": {
           "goalJa": "キコが ピップの やくを するよ。ピップが ふしぎな うわさを はなすよ。Is that true? Where did you read that? と たしかめて、I think ～ because ～. で じぶんの かんがえも いおう。Why? と きかれたら りゆうを もう 1つ",
-          "starterEn": "Psst! Let's pretend I'm Pip. I found a funny note. It says Anchor can fly at night! What do you think about this news?",
+          "starterEn": "Let's pretend I'm Pip. Big news! There's a giant cake under the lighthouse!",
           "targetExpressions": [
             "Is that true? Where did you read that?",
             "I read it on a note at the harbor.",
             "Let's check it together. ― Good idea!"
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Pip. Big news! There's a giant cake under the lighthouse!",
+                "ja": "わたしが ピップって ことに しよう。ビッグニュース！ とうだいの したに おおきな ケーキが あるよ！"
+              },
+              "answers": [
+                {
+                  "en": "Is that true? Where did you read that?",
+                  "ja": "それ ほんとう？ どこで よんだの？",
+                  "reply": {
+                    "en": "On a note at the harbor! Here it is.",
+                    "ja": "みなとの メモで！ これだよ。"
+                  }
+                },
+                {
+                  "en": "A giant cake? Is that true? Where did you read that?",
+                  "ja": "おおきな ケーキ？ それ ほんとう？ どこで よんだの？",
+                  "reply": {
+                    "en": "I read it on a note at the harbor. Look!",
+                    "ja": "みなとの メモで よんだの。みて！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's the note. Hmm, it's hard to read!",
+                "ja": "これが その メモ。うーん、よみにくい！"
+              },
+              "answers": [
+                {
+                  "en": "Let's check it together.",
+                  "ja": "いっしょに たしかめよう。",
+                  "reply": {
+                    "en": "OK! Oh, look! It says lake, not cake!",
+                    "ja": "うん！ あっ、みて！ ケーキ じゃ なくて みずうみ だって！"
+                  }
+                },
+                {
+                  "en": "Let's check it together. Can I see it?",
+                  "ja": "いっしょに たしかめよう。みせて くれる？",
+                  "reply": {
+                    "en": "Sure! Oh no! It says lake, not cake!",
+                    "ja": "いいよ！ あれっ！ ケーキ じゃ なくて みずうみ だって！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "A lake, not a cake! Which is better, a cake or a lake?",
+                "ja": "ケーキ じゃ なくて みずうみ！ ケーキと みずうみ、どっちが いい？"
+              },
+              "answers": [
+                {
+                  "en": "I think a lake is better because boats can sail on it.",
+                  "ja": "ふねが うかべられるから、みずうみの ほうが いいと おもう。",
+                  "reply": {
+                    "en": "Little boats on a lake! So pretty.",
+                    "ja": "みずうみに ちいさな ふね！ きれいだね。"
+                  }
+                },
+                {
+                  "en": "I think a cake is better because I can eat it!",
+                  "ja": "たべられるから、ケーキの ほうが いいと おもう！",
+                  "reply": {
+                    "en": "Ha ha! I see your point.",
+                    "ja": "あはは！ いいたい ことは わかるよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You tell me some news, and I'll check it!",
+                "ja": "こんどは こうたい しよう！ きみが ニュースを はなして、わたしが たしかめるね！"
+              },
+              "answers": [
+                {
+                  "en": "Good idea! Big news! A whale is in the harbor!",
+                  "ja": "いい かんがえ！ ビッグニュース！ みなとに クジラが いるよ！",
+                  "reply": {
+                    "en": "A whale? Really?",
+                    "ja": "クジラ？ ほんとう？"
+                  }
+                },
+                {
+                  "en": "Good idea! Big news! Anchor found a treasure box!",
+                  "ja": "いい かんがえ！ ビッグニュース！ アンカーが たからばこを みつけたよ！",
+                  "reply": {
+                    "en": "A treasure box? Really?",
+                    "ja": "たからばこ？ ほんとう？"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Hmm. Where did you read that?",
+                "ja": "うーん。どこで よんだの？"
+              },
+              "answers": [
+                {
+                  "en": "I read it on a note at the harbor.",
+                  "ja": "みなとの メモで よんだよ。",
+                  "reply": {
+                    "en": "A note again? Let's go and look at it!",
+                    "ja": "また メモ？ みに いこう！"
+                  }
+                },
+                {
+                  "en": "I saw it on a sign at the beach.",
+                  "ja": "はまべの かんばんで みたよ。",
+                  "reply": {
+                    "en": "A sign? Let's go and check it!",
+                    "ja": "かんばん？ たしかめに いこう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's always check the news before we share it!",
+            "ja": "ニュースは はなす まえに いつも たしかめようね！"
+          }
         }
       },
       "recap": {
@@ -11803,12 +15098,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが ピップの やくを するよ。ピップと いっしょに こうこくを かんがえよう。\"～\" Is it a fact? / Hmm, that's an opinion. を つかって、I think ～ because ～. で こたえよう。Why? と きかれたら りゆうを もう 1つ",
-          "starterEn": "Let's pretend I'm Pip. Look at this ad in our newspaper! It says this toy is the best toy ever. Do you believe it? Why or why not?",
+          "starterEn": "Let's pretend I'm Pip. Look at this ad in The Lighthouse News! Read the top line and ask me!",
           "targetExpressions": [
             "\"This is the best toy ever!\" Is it a fact?",
             "\"It spins for three minutes.\" We can check that with a clock.",
             "\"Everyone loves it!\" ― Hmm, that's an opinion."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Pip. Look at this ad in The Lighthouse News! Read the top line and ask me!",
+                "ja": "ぼくが ピップって ことに しよう。とうだい しんぶんの この こうこくを みて！ いちばん うえの ぎょうを よんで、ぼくに きいて！"
+              },
+              "answers": [
+                {
+                  "en": "\"This is the best toy ever!\" Is it a fact?",
+                  "ja": "「これは さいこうの おもちゃ！」それって じじつ？",
+                  "reply": {
+                    "en": "No, it's an opinion. We can't check it.",
+                    "ja": "ううん、いけん だよ。たしかめられないからね。"
+                  }
+                },
+                {
+                  "en": "It says, \"This is the best toy ever!\" Is it a fact?",
+                  "ja": "「これは さいこうの おもちゃ！」って かいて ある。それって じじつ？",
+                  "reply": {
+                    "en": "Hmm, no. It's an opinion. Nobody can check it.",
+                    "ja": "うーん、ちがうね。いけん だよ。だれも たしかめられない。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Read the next line. What do you think?",
+                "ja": "つぎの ぎょうを よんで。どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "\"It spins for three minutes.\" We can check that with a clock.",
+                  "ja": "「3ぷんかん まわります。」それは とけいで たしかめられるね。",
+                  "reply": {
+                    "en": "Yes! That's a fact.",
+                    "ja": "そう！ それは じじつ だね。"
+                  }
+                },
+                {
+                  "en": "\"It spins for three minutes.\" That's a fact.",
+                  "ja": "「3ぷんかん まわります。」それは じじつ。",
+                  "reply": {
+                    "en": "Right! We can time it.",
+                    "ja": "そのとおり！ じかんを はかれるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's the last line. Read it to me!",
+                "ja": "これが さいごの ぎょう。よんで みて！"
+              },
+              "answers": [
+                {
+                  "en": "\"Everyone loves it!\"",
+                  "ja": "「みんな だいすき！」",
+                  "reply": {
+                    "en": "Everyone? Hmm, can we check that?",
+                    "ja": "みんな？ うーん、たしかめられるかな？"
+                  }
+                },
+                {
+                  "en": "It says, \"Everyone loves it!\"",
+                  "ja": "「みんな だいすき！」って かいて あるよ。",
+                  "reply": {
+                    "en": "Everyone in the world? Wow!",
+                    "ja": "せかいじゅうの みんな？ わあ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now I'm the toy seller! It's the coolest toy in the world! Buy it now!",
+                "ja": "こんどは ぼくが おもちゃやさん！ せかいで いちばん かっこいい おもちゃ だよ！ いますぐ かって！"
+              },
+              "answers": [
+                {
+                  "en": "Hmm, that's an opinion.",
+                  "ja": "うーん、それは いけん だね。",
+                  "reply": {
+                    "en": "Oh! You're a smart shopper.",
+                    "ja": "おっと！ かしこい おきゃくさん だね。"
+                  }
+                },
+                {
+                  "en": "Hmm, that's an opinion. Show me the facts!",
+                  "ja": "うーん、それは いけん だね。じじつを みせて！",
+                  "reply": {
+                    "en": "OK, OK! It spins for three minutes.",
+                    "ja": "わかった、わかった！ 3ぷんかん まわるよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why do ads use big words, do you think?",
+                "ja": "どうして こうこくは おおげさな ことばを つかうと おもう？"
+              },
+              "answers": [
+                {
+                  "en": "I think ads use big words because they want to sell things.",
+                  "ja": "ものを うりたいから、こうこくは おおげさな ことばを つかうと おもう。",
+                  "reply": {
+                    "en": "Yes! So let's look for the facts first.",
+                    "ja": "そう！ だから まず じじつを さがそう。"
+                  }
+                },
+                {
+                  "en": "Because they want us to buy toys.",
+                  "ja": "わたしたちに おもちゃを かって ほしい から。",
+                  "reply": {
+                    "en": "Right! Big words make us want things.",
+                    "ja": "そのとおり！ おおげさな ことばで ほしく なるんだね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Facts help us decide. Smart shoppers!",
+            "ja": "じじつが あると きめやすいね。かしこい おきゃくさん！"
+          }
         }
       },
       "recap": {
@@ -12320,12 +15744,165 @@
         ],
         "aiTask": {
           "goalJa": "ハルが ピップの やくを するよ。ピップに 事実チェックの けっかを はっぴょうしよう。That's a fact. We checked it in a book. / That's an opinion, and that's OK. を つかおう。Why? や How did you check it? と きかれたら こたえよう",
-          "starterEn": "Let's pretend I'm Pip. Welcome, Fact Check Team! What did you check today? Is it a fact or an opinion, and how do you know?",
+          "starterEn": "Let's pretend I'm Pip. Welcome to the Fact Check Team presentation! What's your first sentence?",
           "targetExpressions": [
             "That's a fact. We checked it in a book.",
             "How did you check it? ― We asked Captain Pell.",
             "That's an opinion, and that's OK."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Pip. Welcome to the Fact Check Team presentation! What's your first sentence?",
+                "ja": "ぼくが ピップって ことに しよう。じじつチェックたいの はっぴょうへ ようこそ！ さいしょの ぶんは？"
+              },
+              "answers": [
+                {
+                  "en": "\"Puffins can dive under the water.\" That's a fact. We checked it in a book.",
+                  "ja": "「パフィンは みずの なかに もぐれる。」これは じじつ。ほんで たしかめたよ。",
+                  "reply": {
+                    "en": "A book! Good checking.",
+                    "ja": "ほん！ よく たしかめたね。"
+                  }
+                },
+                {
+                  "en": "\"Seagulls eat fish.\" That's a fact. We checked it in a book.",
+                  "ja": "「カモメは さかなを たべる。」これは じじつ。ほんで たしかめたよ。",
+                  "reply": {
+                    "en": "Fish! Gus would agree.",
+                    "ja": "さかな！ ガスも そうだって いうね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Next one. The lighthouse has ninety-nine steps. Is that a fact?",
+                "ja": "つぎ。とうだいの かいだんは 99だん。それは じじつ？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! That's a fact.",
+                  "ja": "うん！ それは じじつ。",
+                  "reply": {
+                    "en": "Ninety-nine! That's a big number.",
+                    "ja": "99！ おおきな かずだね。"
+                  }
+                },
+                {
+                  "en": "Yes, it is. We checked it.",
+                  "ja": "うん、そうだよ。ちゃんと たしかめたよ。",
+                  "reply": {
+                    "en": "Wow, ninety-nine! That's a lot of steps.",
+                    "ja": "わあ、99だん！ たくさん あるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How did you check it?",
+                "ja": "どうやって たしかめたの？"
+              },
+              "answers": [
+                {
+                  "en": "We asked Captain Pell.",
+                  "ja": "ペルせんちょうに きいたよ。",
+                  "reply": {
+                    "en": "Captain Pell knows his lighthouse best!",
+                    "ja": "ペルせんちょうは じぶんの とうだいを いちばん よく しってるね！"
+                  }
+                },
+                {
+                  "en": "We asked Captain Pell, and we counted them.",
+                  "ja": "ペルせんちょうに きいて、それから かぞえたよ。",
+                  "reply": {
+                    "en": "Two ways to check! Very smart.",
+                    "ja": "2つの ほうほうで たしかめた！ かしこいね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Captain Pell is the best keeper. What about this sentence?",
+                "ja": "ペルせんちょうは さいこうの とうだいもり。この ぶんは どう？"
+              },
+              "answers": [
+                {
+                  "en": "That's an opinion, and that's OK.",
+                  "ja": "それは いけん。それで いいんだよ。",
+                  "reply": {
+                    "en": "Right! Opinions are OK.",
+                    "ja": "そのとおり！ いけんでも いいんだね。"
+                  }
+                },
+                {
+                  "en": "That's an opinion, and that's OK. I think so, too!",
+                  "ja": "それは いけん。それで いいんだよ。わたしも そう おもう！",
+                  "reply": {
+                    "en": "Me too!",
+                    "ja": "ぼくも！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why do you think he's the best keeper?",
+                "ja": "どうして かれが さいこうの とうだいもりだと おもう？"
+              },
+              "answers": [
+                {
+                  "en": "I think so because he's always kind.",
+                  "ja": "いつも やさしい から、そう おもう。",
+                  "reply": {
+                    "en": "Always kind! I totally agree.",
+                    "ja": "いつも やさしい！ ほんとに そう おもう。"
+                  }
+                },
+                {
+                  "en": "Because he keeps the boats safe.",
+                  "ja": "ふねを まもって いる から。",
+                  "reply": {
+                    "en": "Yes! The boats come home safely.",
+                    "ja": "そう！ ふねが ぶじに かえって くるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now I'll share my fact. Puffins sleep on the water!",
+                "ja": "こんどは ぼくの じじつを はなすね。パフィンは みずの うえで ねるんだ！"
+              },
+              "answers": [
+                {
+                  "en": "How did you check it?",
+                  "ja": "どうやって たしかめたの？",
+                  "reply": {
+                    "en": "I watched them early in the morning! Look, the fifth lens is shining!",
+                    "ja": "あさ はやくに みて いたんだ！ みて、5つめの レンズが かがやいてる！"
+                  }
+                },
+                {
+                  "en": "Really? How did you check it?",
+                  "ja": "ほんと？ どうやって たしかめたの？",
+                  "reply": {
+                    "en": "I asked a puffin! Ha ha, just kidding. I read it in a book. Look, the fifth lens is shining!",
+                    "ja": "パフィンに きいたんだ！ あはは、じょうだん。ほんで よんだよ。みて、5つめの レンズが かがやいてる！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a great presentation, Fact Check Team!",
+            "ja": "すてきな はっぴょう だったね、じじつチェックたい！"
+          }
         }
       },
       "recap": {
@@ -12838,12 +16415,141 @@
         ],
         "aiTask": {
           "goalJa": "リコが ペル船長の やくを するよ。ペル船長と しゅうまつの しゅくだいに ついて はなそう。I think we should, because ～. / I see your point, but ～. で こたえよう。Why? や For example? と きかれたら りゆうや れいを いおう",
-          "starterEn": "Ahoy, my friend! Let's pretend I'm Captain Pell. Here is today's topic. Should we have homework on weekends? What do you think?",
+          "starterEn": "Let's pretend I'm Captain Pell. Today's topic is homework. You can ask the big question!",
           "targetExpressions": [
             "Should we have homework on weekends?",
             "I think we should, because practice makes us better.",
             "I see your point, but we need time to rest."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Captain Pell. Today's topic is homework. You can ask the big question!",
+                "ja": "わたしが ペルせんちょうって ことに しよう。きょうの テーマは しゅくだい。きみが だいじな しつもんを してね！"
+              },
+              "answers": [
+                {
+                  "en": "Should we have homework on weekends?",
+                  "ja": "しゅうまつに しゅくだいは あった ほうが いい？",
+                  "reply": {
+                    "en": "That's a big question! Let's hear from everyone.",
+                    "ja": "だいじな しつもん だね！ みんなの いけんを きこう。"
+                  }
+                },
+                {
+                  "en": "Here's the question. Should we have homework on weekends?",
+                  "ja": "しつもんです。しゅうまつに しゅくだいは あった ほうが いい？",
+                  "reply": {
+                    "en": "Good question! Let's think about it.",
+                    "ja": "いい しつもん！ かんがえて みよう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "You first. What's your opinion?",
+                "ja": "まずは きみから。きみの いけんは？"
+              },
+              "answers": [
+                {
+                  "en": "I think we should, because practice makes us better.",
+                  "ja": "あった ほうが いいと おもう。れんしゅうすると じょうずに なるから。",
+                  "reply": {
+                    "en": "Practice! That's a strong reason.",
+                    "ja": "れんしゅう！ つよい りゆう だね。"
+                  }
+                },
+                {
+                  "en": "I think we shouldn't, because we need time to play.",
+                  "ja": "ない ほうが いいと おもう。あそぶ じかんが ひつようだから。",
+                  "reply": {
+                    "en": "Time to play! I see.",
+                    "ja": "あそぶ じかん！ なるほど。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "For example? Give me an example.",
+                "ja": "たとえば？ れいを おしえて。"
+              },
+              "answers": [
+                {
+                  "en": "For example, I practice spelling on Saturdays.",
+                  "ja": "たとえば、どようびに スペルの れんしゅうを してるよ。",
+                  "reply": {
+                    "en": "Every Saturday? Wonderful!",
+                    "ja": "まいしゅう どようび？ すばらしい！"
+                  }
+                },
+                {
+                  "en": "For example, I play soccer on weekends.",
+                  "ja": "たとえば、しゅうまつは サッカーを してるよ。",
+                  "reply": {
+                    "en": "Soccer! That's fun, too.",
+                    "ja": "サッカー！ それも たのしいね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I think homework every weekend is a good idea. Practice is important!",
+                "ja": "わたしは まいしゅうまつ しゅくだいが あるのは いい かんがえだと おもう。れんしゅうは たいせつ！"
+              },
+              "answers": [
+                {
+                  "en": "I see your point, but we need time to rest.",
+                  "ja": "いいたい ことは わかるけど、やすむ じかんも ひつようだよ。",
+                  "reply": {
+                    "en": "Rest! Yes, that's important, too.",
+                    "ja": "やすむ こと！ うん、それも たいせつ だね。"
+                  }
+                },
+                {
+                  "en": "I agree. Practice makes us better.",
+                  "ja": "さんせい。れんしゅうすると じょうずに なるよ。",
+                  "reply": {
+                    "en": "We think the same way!",
+                    "ja": "おなじ かんがえ だね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How about a little homework, like ten minutes?",
+                "ja": "10ぷんくらいの すこしの しゅくだいは どう？"
+              },
+              "answers": [
+                {
+                  "en": "That's a good idea!",
+                  "ja": "それは いい かんがえ！",
+                  "reply": {
+                    "en": "Ten minutes, then playtime!",
+                    "ja": "10ぷん やったら、あそびの じかん！"
+                  }
+                },
+                {
+                  "en": "I partly agree. Ten minutes is OK, but not on Sundays.",
+                  "ja": "すこしだけ さんせい。10ぷんなら いいけど、にちようびは いや。",
+                  "reply": {
+                    "en": "No homework on Sundays! Fair enough.",
+                    "ja": "にちようびは しゅくだい なし！ それで いいね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Both ideas are good. We listened to each other well!",
+            "ja": "どっちの かんがえも いいね。おたがいの はなしを よく きけたね！"
+          }
         }
       },
       "recap": {
@@ -13359,12 +17065,141 @@
         ],
         "aiTask": {
           "goalJa": "キコが ペル船長の やくを するよ。ペル船長と クラスの ペットに ついて はなそう。I think so. ～. / I'm not sure about that. で 意見を いって、What do you mean by ～? で いみも たしかめよう。Why? と きかれたら りゆうを もう 1つ",
-          "starterEn": "Let's pretend I'm Captain Pell. Anchor is my best buddy, but caring for him is a big job. Should a school have a class pet? What do you think?",
+          "starterEn": "Let's pretend I'm Captain Pell. Today's topic is a class pet. Ask the big question!",
           "targetExpressions": [
             "Should our school have a class pet?",
             "I think so. We can learn to be responsible.",
             "What do you mean by \"hard\"? ― A pet needs care every day, even on holidays."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Captain Pell. Today's topic is a class pet. Ask the big question!",
+                "ja": "わたしが ペルせんちょうって ことに しよう。きょうの テーマは クラスの ペット。だいじな しつもんを してね！"
+              },
+              "answers": [
+                {
+                  "en": "Should our school have a class pet?",
+                  "ja": "がっこうに クラスの ペットが いた ほうが いい？",
+                  "reply": {
+                    "en": "That's a big question!",
+                    "ja": "だいじな しつもん だね！"
+                  }
+                },
+                {
+                  "en": "OK! Should our school have a class pet?",
+                  "ja": "うん！ がっこうに クラスの ペットが いた ほうが いい？",
+                  "reply": {
+                    "en": "Good! Let's talk about it.",
+                    "ja": "いいね！ はなしあおう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Tell me your opinion first!",
+                "ja": "まずは きみの いけんを おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "I think so. We can learn to be responsible.",
+                  "ja": "そう おもう。せきにんを もつ ことが まなべるよ。",
+                  "reply": {
+                    "en": "Responsible! That's a good point.",
+                    "ja": "せきにん！ いい ポイント だね。"
+                  }
+                },
+                {
+                  "en": "I'm not sure about that. Caring for a pet is hard.",
+                  "ja": "それは どうかな。ペットの おせわは たいへんだよ。",
+                  "reply": {
+                    "en": "Hard? I see.",
+                    "ja": "たいへん？ なるほど。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why? Tell me one more reason.",
+                "ja": "どうして？ りゆうを もう 1つ おしえて。"
+              },
+              "answers": [
+                {
+                  "en": "Because we can take turns and care for it together.",
+                  "ja": "じゅんばんに いっしょに おせわが できる から。",
+                  "reply": {
+                    "en": "Taking turns! That's fair.",
+                    "ja": "じゅんばん！ こうへい だね。"
+                  }
+                },
+                {
+                  "en": "Because some kids are scared of animals.",
+                  "ja": "どうぶつが こわい こも いる から。",
+                  "reply": {
+                    "en": "Oh, that's true. I didn't think of that.",
+                    "ja": "ああ、たしかに。それは かんがえて なかった。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Hmm. Anchor is a great dog, but caring for a pet is hard!",
+                "ja": "うーん。アンカーは すてきな いぬ だけど、ペットの おせわは たいへんなの！"
+              },
+              "answers": [
+                {
+                  "en": "What do you mean by \"hard\"?",
+                  "ja": "「たいへん」って どういう いみ？",
+                  "reply": {
+                    "en": "Good question! Think about summer vacation.",
+                    "ja": "いい しつもん！ なつやすみの ことを かんがえて みて。"
+                  }
+                },
+                {
+                  "en": "Hard? Can you tell me more?",
+                  "ja": "たいへん？ もっと おしえて くれる？",
+                  "reply": {
+                    "en": "Sure! Think about summer vacation.",
+                    "ja": "いいよ！ なつやすみの ことを かんがえて みて。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Who can feed it during summer vacation? Why is it hard?",
+                "ja": "なつやすみの あいだ、だれが えさを あげるの？ どうして たいへんなの？"
+              },
+              "answers": [
+                {
+                  "en": "Because a pet needs care every day, even on holidays.",
+                  "ja": "ペットは まいにち、おやすみの ひでも おせわが いる から。",
+                  "reply": {
+                    "en": "Exactly! Every single day.",
+                    "ja": "そのとおり！ まいにち かならず。"
+                  }
+                },
+                {
+                  "en": "I think it's hard because the school is closed.",
+                  "ja": "がっこうが しまってる から、たいへんだと おもう。",
+                  "reply": {
+                    "en": "Yes! Nobody is at school.",
+                    "ja": "そう！ がっこうに だれも いないもんね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Both ideas are good. Let's find more facts!",
+            "ja": "どっちの かんがえも いいね。もっと じじつを しらべよう！"
+          }
         }
       },
       "recap": {
@@ -13865,12 +17700,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが ピップの やくを するよ。ピップに 意見文を よんで きかせよう。I think we should ～. First, ～. Second, ～. So, ～! の じゅんばんで いおう。Why? や For example? と きかれたら りゆうや れいを たそう",
-          "starterEn": "Hi, writer! Let's pretend I'm Pip. I need one more opinion paragraph for the last page. What do you think we should do every day?",
+          "starterEn": "Let's pretend I'm Pip. I need opinion paragraphs for the last page! How do I write one?",
           "targetExpressions": [
             "I think we should read every day. First, it's fun. Second, we learn new words. So, let's read together!",
             "First, write your opinion. Then, give two reasons.",
             "How should I end it? ― Say your opinion again."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Pip. I need opinion paragraphs for the last page! How do I write one?",
+                "ja": "ぼくが ピップって ことに しよう。さいごの ページに のせる いけんぶんが ほしいんだ！ どう やって かくの？"
+              },
+              "answers": [
+                {
+                  "en": "First, write your opinion. Then, give two reasons.",
+                  "ja": "まず、じぶんの いけんを かいて。それから、りゆうを 2つ かいてね。",
+                  "reply": {
+                    "en": "Opinion, then two reasons. Got it!",
+                    "ja": "いけん、それから りゆう 2つ。わかった！"
+                  }
+                },
+                {
+                  "en": "It's easy! First, write your opinion. Then, give two reasons.",
+                  "ja": "かんたんだよ！ まず、じぶんの いけんを かいて。それから、りゆうを 2つ かいてね。",
+                  "reply": {
+                    "en": "Easy? Great! I'll try.",
+                    "ja": "かんたん？ よかった！ やって みる。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can you read me your paragraph?",
+                "ja": "きみの いけんぶんを よんで くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! I think we should read every day. First, it's fun. Second, we learn new words. So, let's read together!",
+                  "ja": "いいよ！ まいにち よむと いいと おもう。まず、たのしい。つぎに、あたらしい ことばを おぼえる。だから、いっしょに よもう！",
+                  "reply": {
+                    "en": "Wonderful! That's a strong paragraph.",
+                    "ja": "すばらしい！ つよい いけんぶん だね。"
+                  }
+                },
+                {
+                  "en": "Sure! I think we should play outside. First, it's fun. Second, it's healthy. So, let's play!",
+                  "ja": "いいよ！ そとで あそぶと いいと おもう。まず、たのしい。つぎに、けんこうに いい。だから、あそぼう！",
+                  "reply": {
+                    "en": "Wonderful! I want to play outside now.",
+                    "ja": "すばらしい！ いますぐ そとで あそびたく なった。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now here's mine. I think we should eat cake every day. First, it's sweet. Second, it's sweet!",
+                "ja": "こんどは ぼくの。まいにち ケーキを たべると いいと おもう。まず、あまい。つぎに、あまい！"
+              },
+              "answers": [
+                {
+                  "en": "Ha ha! I partly agree. You need a different second reason.",
+                  "ja": "あはは！ すこしだけ さんせい。2つめは ちがう りゆうが いるよ。",
+                  "reply": {
+                    "en": "Oops! Let me think again.",
+                    "ja": "おっと！ もう いちど かんがえるね。"
+                  }
+                },
+                {
+                  "en": "Cake is great, but you need a different reason.",
+                  "ja": "ケーキは いいけど、ちがう りゆうが いるよ。",
+                  "reply": {
+                    "en": "Oh, you're right! Let me think.",
+                    "ja": "あっ、そうだね！ かんがえて みる。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "OK! Second, it makes everyone smile! How should I end it?",
+                "ja": "よし！ つぎに、みんなを えがおに する！ さいごは どう しめくくれば いい？"
+              },
+              "answers": [
+                {
+                  "en": "Say your opinion again.",
+                  "ja": "もう いちど じぶんの いけんを いって。",
+                  "reply": {
+                    "en": "So, let's eat cake every day! Like that?",
+                    "ja": "だから、まいにち ケーキを たべよう！ こんな かんじ？"
+                  }
+                },
+                {
+                  "en": "Say your opinion again. It makes the paragraph strong.",
+                  "ja": "もう いちど じぶんの いけんを いって。いけんぶんが つよく なるよ。",
+                  "reply": {
+                    "en": "Strong like cake! I'll do it.",
+                    "ja": "ケーキ みたいに つよく！ そう するね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Your turn to ask me. Do you have a question about your paragraph?",
+                "ja": "こんどは きみが きく ばん。じぶんの いけんぶんに ついて しつもんは ある？"
+              },
+              "answers": [
+                {
+                  "en": "Yes. How should I end it?",
+                  "ja": "うん。さいごは どう しめくくれば いい？",
+                  "reply": {
+                    "en": "End with your opinion again, just like you told me!",
+                    "ja": "きみが おしえて くれた とおり、もう いちど いけんを いって おわろう！"
+                  }
+                },
+                {
+                  "en": "Yes. Can I add an example?",
+                  "ja": "うん。れいを たしても いい？",
+                  "reply": {
+                    "en": "Sure! An example makes it even stronger.",
+                    "ja": "もちろん！ れいが あると もっと つよく なるよ。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Our paragraphs are ready for the newspaper!",
+            "ja": "いけんぶんが しんぶんに のせられるね！"
+          }
         }
       },
       "recap": {
@@ -14383,12 +18347,173 @@
         ],
         "aiTask": {
           "goalJa": "ハルが ペル船長の やくを するよ。ペル船長と さよなら けんがくの じゅんばんを きめよう。I see your point, but I have a different idea. / So you mean ～? を つかおう。Why? と きかれたら りゆうを もう 1つ いおう",
-          "starterEn": "Let's pretend I'm Captain Pell. Welcome to your goodbye tour, my friends! Which room do you want to see first, and why?",
+          "starterEn": "Let's pretend I'm Captain Pell. Welcome to the goodbye tour! Let's go to the lamp room first!",
           "targetExpressions": [
             "I see your point, but I have a different idea.",
             "So you mean we should visit the library first? ― Yes, that's right.",
             "Thank you for the tour, Captain Pell!"
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Captain Pell. Welcome to the goodbye tour! Let's go to the lamp room first!",
+                "ja": "ぼくが ペルせんちょうって ことに しよう。さよなら けんがくへ ようこそ！ まずは ランプの へやに いこう！"
+              },
+              "answers": [
+                {
+                  "en": "I see your point, but I have a different idea.",
+                  "ja": "いいたい ことは わかるけど、ちがう アイデアが あるの。",
+                  "reply": {
+                    "en": "A different idea? Tell me!",
+                    "ja": "ちがう アイデア？ おしえて！"
+                  }
+                },
+                {
+                  "en": "Wait! Can I say something?",
+                  "ja": "まって！ ちょっと いい？",
+                  "reply": {
+                    "en": "Of course! Go ahead.",
+                    "ja": "もちろん！ どうぞ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Where should we start?",
+                "ja": "どこから はじめる？"
+              },
+              "answers": [
+                {
+                  "en": "Let's start at the library, because it's on the first floor.",
+                  "ja": "1かいに あるから、としょしつから はじめよう。",
+                  "reply": {
+                    "en": "The library! Good thinking.",
+                    "ja": "としょしつ！ いい かんがえ。"
+                  }
+                },
+                {
+                  "en": "Let's start at the library, because there are old sea maps.",
+                  "ja": "ふるい うみの ちずが あるから、としょしつから はじめよう。",
+                  "reply": {
+                    "en": "The maps! I love them, too.",
+                    "ja": "ちず！ ぼくも だいすき。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "The library is on the first floor, right?",
+                "ja": "としょしつは 1かい だよね？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, that's right.",
+                  "ja": "うん、そうだよ。",
+                  "reply": {
+                    "en": "Then we can walk up, one floor at a time.",
+                    "ja": "それなら 1かいずつ のぼって いけるね。"
+                  }
+                },
+                {
+                  "en": "Yes! It's next to the front door.",
+                  "ja": "うん！ げんかんの となりだよ。",
+                  "reply": {
+                    "en": "Right! It's easy to find.",
+                    "ja": "そうだね！ すぐ みつかるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "OK! Books first, then tea in the galley, then the lamp room!",
+                "ja": "よし！ まず ほん、それから ギャレーで おちゃ、さいごに ランプの へや！"
+              },
+              "answers": [
+                {
+                  "en": "So you mean we should visit the library first?",
+                  "ja": "つまり、としょしつを さいしょに たずねるって こと？",
+                  "reply": {
+                    "en": "Yes, that's right! Your idea was great.",
+                    "ja": "そう、そのとおり！ きみの アイデアは すてき だったよ。"
+                  }
+                },
+                {
+                  "en": "So you mean the lamp room is last?",
+                  "ja": "つまり、ランプの へやは さいご なの？",
+                  "reply": {
+                    "en": "Yes! The best view comes last.",
+                    "ja": "そう！ いちばんの ながめは さいごに ね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here we are in the library! What do you want to see?",
+                "ja": "としょしつに ついたよ！ なにが みたい？"
+              },
+              "answers": [
+                {
+                  "en": "I want to see the old maps.",
+                  "ja": "ふるい ちずが みたい。",
+                  "reply": {
+                    "en": "Here they are! This one shows the rainbow bridge.",
+                    "ja": "ここに あるよ！ これは にじの はしの ちず。"
+                  }
+                },
+                {
+                  "en": "I want to read the sea stories.",
+                  "ja": "うみの おはなしが よみたい。",
+                  "reply": {
+                    "en": "Here's my favorite one, about a brave whale.",
+                    "ja": "これが ぼくの おきにいり。ゆうかんな クジラの はなし。"
+                  }
+                },
+                {
+                  "en": "I want to see 〇〇.",
+                  "ja": "〇〇 が みたい。",
+                  "reply": {
+                    "en": "Let's look for it together!",
+                    "ja": "いっしょに さがそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now we're at the top, in the lamp room. Look at the view! This is the end of our tour!",
+                "ja": "いまは てっぺんの ランプの へや。ながめを みて！ これで けんがくは おしまい。"
+              },
+              "answers": [
+                {
+                  "en": "Thank you for the tour, Captain Pell!",
+                  "ja": "あんない して くれて ありがとう、ペルせんちょう！",
+                  "reply": {
+                    "en": "You're welcome! You disagreed kindly and decided together.",
+                    "ja": "どういたしまして！ やさしく はんたいして、いっしょに きめられたね。"
+                  }
+                },
+                {
+                  "en": "Thank you for the tour, Captain Pell! The view is amazing!",
+                  "ja": "あんない して くれて ありがとう、ペルせんちょう！ ながめが すごい！",
+                  "reply": {
+                    "en": "You're welcome! I can see the whole island from here.",
+                    "ja": "どういたしまして！ ここから しま ぜんぶが みえるよ。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a wonderful tour together!",
+            "ja": "いっしょに すてきな けんがくが できたね！"
+          }
         }
       },
       "recap": {
@@ -14906,12 +19031,181 @@
         ],
         "aiTask": {
           "goalJa": "リコが ペル船長の やくを するよ。ペル船長に かんがえる灯台で まなんだ ことを はなそう。Sharing ideas makes the light brighter! と、I think ～ because ～. で いちばん たのしかった ことを つたえよう。Why? と きかれたら りゆうを もう 1つ",
-          "starterEn": "Let's pretend I'm Captain Pell. My friends, the light is shining brightly again! Before you go, what was your favorite part of the lighthouse, and why?",
+          "starterEn": "Let's pretend I'm Captain Pell. Welcome back to my lighthouse! What did you learn here?",
           "targetExpressions": [
             "Sharing ideas makes the light brighter!",
             "Thank you, Captain Pell! Thank you, Anchor!",
             "Look! What's that city? ― It's the City of Tomorrow!"
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Captain Pell. Welcome back to my lighthouse! What did you learn here?",
+                "ja": "わたしが ペルせんちょうって ことに しよう。わたしの とうだいへ おかえり！ ここで なにを まなんだ？"
+              },
+              "answers": [
+                {
+                  "en": "Sharing ideas makes the light brighter!",
+                  "ja": "かんがえを わかちあうと ひかりが あかるく なる！",
+                  "reply": {
+                    "en": "Yes! That's the secret of this lighthouse.",
+                    "ja": "そう！ それが この とうだいの ひみつ。"
+                  }
+                },
+                {
+                  "en": "We learned to listen to each other.",
+                  "ja": "おたがいの はなしを きく ことを まなんだよ。",
+                  "reply": {
+                    "en": "Listening is so important!",
+                    "ja": "きく ことは とても たいせつ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What was the most fun for you? Tell me with a reason.",
+                "ja": "きみは なにが いちばん たのしかった？ りゆうも おしえて。"
+              },
+              "answers": [
+                {
+                  "en": "I think the Agree or Disagree Game was the most fun because everyone talked.",
+                  "ja": "みんなが はなしたから、さんせい・はんたい ゲームが いちばん たのしかったと おもう。",
+                  "reply": {
+                    "en": "Yes! Everyone shared their ideas.",
+                    "ja": "そう！ みんなが かんがえを はなしたね。"
+                  }
+                },
+                {
+                  "en": "I think the class meeting was the most fun because we voted.",
+                  "ja": "たすうけつを したから、クラス かいぎが いちばん たのしかったと おもう。",
+                  "reply": {
+                    "en": "Voting was exciting!",
+                    "ja": "たすうけつ、わくわく したね！"
+                  }
+                },
+                {
+                  "en": "I think 〇〇 was the most fun because it was exciting.",
+                  "ja": "わくわく したから、〇〇 が いちばん たのしかったと おもう。",
+                  "reply": {
+                    "en": "Oh, that was fun, too!",
+                    "ja": "わあ、それも たのしかったね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why? Tell me one more reason.",
+                "ja": "どうして？ りゆうを もう 1つ おしえて。"
+              },
+              "answers": [
+                {
+                  "en": "Because I made new friends.",
+                  "ja": "あたらしい ともだちが できた から。",
+                  "reply": {
+                    "en": "New friends! How wonderful.",
+                    "ja": "あたらしい ともだち！ すてき。"
+                  }
+                },
+                {
+                  "en": "Because I said my opinion in English.",
+                  "ja": "えいごで じぶんの いけんを いえた から。",
+                  "reply": {
+                    "en": "In English! You should be proud.",
+                    "ja": "えいごで！ じしんを もって いいよ。"
+                  }
+                },
+                {
+                  "en": "Because 〇〇.",
+                  "ja": "〇〇 だから。",
+                  "reply": {
+                    "en": "That's a nice reason!",
+                    "ja": "すてきな りゆう だね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "All six lenses are shining! The beam goes far over the sea!",
+                "ja": "6つの レンズが ぜんぶ かがやいてる！ ひかりの すじが うみの ずっと むこうまで のびてる！"
+              },
+              "answers": [
+                {
+                  "en": "Look! What's that city?",
+                  "ja": "みて！ あの まちは なに？",
+                  "reply": {
+                    "en": "A city? Hmm, I've never seen it before!",
+                    "ja": "まち？ うーん、いままで みた ことが ない！"
+                  }
+                },
+                {
+                  "en": "Wow! What's that city?",
+                  "ja": "わあ！ あの まちは なに？",
+                  "reply": {
+                    "en": "A shining city! I don't know it!",
+                    "ja": "かがやく まち！ わたしは しらないよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look, there are letters in the beam! What's its name?",
+                "ja": "みて、ひかりの なかに もじが ある！ なまえは なに？"
+              },
+              "answers": [
+                {
+                  "en": "It's the City of Tomorrow!",
+                  "ja": "あしたの まち だよ！",
+                  "reply": {
+                    "en": "The City of Tomorrow! How wonderful!",
+                    "ja": "あしたの まち！ すてき！"
+                  }
+                },
+                {
+                  "en": "I think it's the City of Tomorrow!",
+                  "ja": "あしたの まち だと おもう！",
+                  "reply": {
+                    "en": "The City of Tomorrow! It looks so bright!",
+                    "ja": "あしたの まち！ とても あかるく みえるね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Then this is goodbye, my friend. Anchor is wagging his tail!",
+                "ja": "じゃあ、これで おわかれ だね。アンカーが しっぽを ふってるよ！"
+              },
+              "answers": [
+                {
+                  "en": "Thank you, Captain Pell! Thank you, Anchor!",
+                  "ja": "ありがとう、ペルせんちょう！ ありがとう、アンカー！",
+                  "reply": {
+                    "en": "You're welcome! Keep sharing your ideas!",
+                    "ja": "どういたしまして！ これからも かんがえを わかちあってね！"
+                  }
+                },
+                {
+                  "en": "Thank you, Captain Pell! Thank you, Anchor! I'll miss you.",
+                  "ja": "ありがとう、ペルせんちょう！ ありがとう、アンカー！ さびしく なるよ。",
+                  "reply": {
+                    "en": "We'll miss you, too! Keep sharing your ideas!",
+                    "ja": "わたしたちも さびしいよ！ これからも かんがえを わかちあってね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Sharing ideas makes the light brighter. Never forget it!",
+            "ja": "かんがえを わかちあうと ひかりが あかるく なる。わすれないでね！"
+          }
         }
       },
       "recap": {
