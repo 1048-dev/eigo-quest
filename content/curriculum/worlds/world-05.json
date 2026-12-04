@@ -134,12 +134,117 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、あさ・ごご・よるの あいさつを つかいわけよう（Good morning. / Good afternoon. / Good night.）",
-          "starterEn": "Good morning! It's morning at the Tower of Time.",
+          "starterEn": "Good morning! Wow, look at the big clock!",
           "targetExpressions": [
             "Good morning.",
             "Good afternoon.",
             "Good night."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Good morning! Wow, look at the big clock!",
+                "ja": "おはよう！ わあ、おおきな とけいを みて！"
+              },
+              "answers": [
+                {
+                  "en": "Good morning.",
+                  "ja": "おはよう。",
+                  "reply": {
+                    "en": "It's morning! The sun is up!",
+                    "ja": "あさだね！ おひさまが でてるよ！"
+                  }
+                },
+                {
+                  "en": "Good morning, Haru! It's big!",
+                  "ja": "おはよう、ハル！ おおきいね！",
+                  "reply": {
+                    "en": "Yes! It's a magic clock!",
+                    "ja": "うん！ まほうの とけいだよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Click! Now the sun is high. It's afternoon! What do we say?",
+                "ja": "カチッ！ おひさまが たかいね。ごごだよ！ なんて いう？"
+              },
+              "answers": [
+                {
+                  "en": "Good afternoon.",
+                  "ja": "こんにちは。",
+                  "reply": {
+                    "en": "Yes! Good afternoon!",
+                    "ja": "そう！ こんにちは！"
+                  }
+                },
+                {
+                  "en": "Good afternoon, Haru!",
+                  "ja": "こんにちは、ハル！",
+                  "reply": {
+                    "en": "Good afternoon! Let's eat lunch!",
+                    "ja": "こんにちは！ おひるごはんを たべよう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Click! Now it's dark. Look at the moon! What do we say?",
+                "ja": "カチッ！ くらく なったよ。つきを みて！ なんて いう？"
+              },
+              "answers": [
+                {
+                  "en": "Good night.",
+                  "ja": "おやすみ。",
+                  "reply": {
+                    "en": "Right! Good night!",
+                    "ja": "そのとおり！ おやすみ！"
+                  }
+                },
+                {
+                  "en": "Good night, Haru!",
+                  "ja": "おやすみ、ハル！",
+                  "reply": {
+                    "en": "Good night! Sleep tight!",
+                    "ja": "おやすみ！ ぐっすり ねてね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Click! The sun is up again! What do we say now?",
+                "ja": "カチッ！ また おひさまが でたよ！ こんどは なんて いう？"
+              },
+              "answers": [
+                {
+                  "en": "Good morning! It's a new day!",
+                  "ja": "おはよう！ あたらしい ひだ！",
+                  "reply": {
+                    "en": "Yes! Good morning, sun!",
+                    "ja": "そう！ おはよう、おひさま！"
+                  }
+                },
+                {
+                  "en": "Good morning! I'm sleepy.",
+                  "ja": "おはよう！ ねむい。",
+                  "reply": {
+                    "en": "Ha ha! Wake up!",
+                    "ja": "あはは！ おきて！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Morning, afternoon, night! You know them all!",
+            "ja": "あさ、ごご、よる！ ぜんぶ わかったね！"
+          }
         }
       },
       "recap": {
@@ -632,12 +737,125 @@
         ],
         "aiTask": {
           "goalJa": "リコと、Hello, world! や せかいの あいさつで げんきに あいさつしよう。How are you? にも こたえてみよう",
-          "starterEn": "Jambo! Hello! How are you?",
+          "starterEn": "Hello! How are you?",
           "targetExpressions": [
             "Hello.",
             "I'm good.",
             "How are you?"
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Hello! How are you?",
+                "ja": "こんにちは！ げんき？"
+              },
+              "answers": [
+                {
+                  "en": "Hello! I'm good.",
+                  "ja": "こんにちは！ げんきだよ。",
+                  "reply": {
+                    "en": "Great! Me too!",
+                    "ja": "よかった！ わたしも！"
+                  }
+                },
+                {
+                  "en": "Hello, Riko! I'm happy.",
+                  "ja": "こんにちは、リコ！ うれしい きもち。",
+                  "reply": {
+                    "en": "Yay! I'm happy, too!",
+                    "ja": "やった！ わたしも うれしい！"
+                  }
+                },
+                {
+                  "en": "I'm sleepy.",
+                  "ja": "ねむい。",
+                  "reply": {
+                    "en": "Oh! Let's wake up with a song!",
+                    "ja": "あら！ うたって めを さまそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me!",
+                "ja": "こんどは わたしに きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "How are you?",
+                  "ja": "げんき？",
+                  "reply": {
+                    "en": "I'm good, thank you!",
+                    "ja": "げんきだよ、ありがとう！"
+                  }
+                },
+                {
+                  "en": "How are you, Riko?",
+                  "ja": "リコ、げんき？",
+                  "reply": {
+                    "en": "I'm great, thank you!",
+                    "ja": "とっても げんき、ありがとう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's spin the globe! Stop! It's Kenya. Say hello!",
+                "ja": "ちきゅうぎを まわそう！ ストップ！ ケニアだ。こんにちはって いって！"
+              },
+              "answers": [
+                {
+                  "en": "Hello.",
+                  "ja": "こんにちは。",
+                  "reply": {
+                    "en": "Hello! In Kenya, people say jambo!",
+                    "ja": "こんにちは！ ケニアでは ジャンボって いうよ！"
+                  }
+                },
+                {
+                  "en": "Hello, Kenya!",
+                  "ja": "こんにちは、ケニア！",
+                  "reply": {
+                    "en": "Jambo! That's hello in Kenya!",
+                    "ja": "ジャンボ！ ケニアの こんにちはだよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Spin again! Stop! Italy! People say ciao. Say hello to the world!",
+                "ja": "もう いちど！ ストップ！ イタリア！ チャオって いうよ。せかいに こんにちはって いって！"
+              },
+              "answers": [
+                {
+                  "en": "Hello, world!",
+                  "ja": "こんにちは、せかい！",
+                  "reply": {
+                    "en": "Ciao! Hello, world!",
+                    "ja": "チャオ！ こんにちは、せかい！"
+                  }
+                },
+                {
+                  "en": "Ciao! Hello, everyone!",
+                  "ja": "チャオ！ みんな、こんにちは！",
+                  "reply": {
+                    "en": "Ciao! So fun!",
+                    "ja": "チャオ！ たのしいね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Hello, friends all over the world!",
+            "ja": "せかいじゅうの ともだち、こんにちは！"
+          }
         }
       },
       "recap": {
@@ -1143,11 +1361,132 @@
         ],
         "aiTask": {
           "goalJa": "キコと、すきな あさごはんを I like ～. で つたえよう（パン・ごはん・たまご など）",
-          "starterEn": "Good morning! What's for breakfast? I like toast.",
+          "starterEn": "Good morning! I'm hungry. What do you like for breakfast?",
           "targetExpressions": [
             "I like ～.",
             "～, please."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Good morning! I'm hungry. What do you like for breakfast?",
+                "ja": "おはよう！ おなか すいた。あさごはん、なにが すき？"
+              },
+              "answers": [
+                {
+                  "en": "I like toast.",
+                  "ja": "トーストが すき。",
+                  "reply": {
+                    "en": "Me too! Toast is yummy!",
+                    "ja": "わたしも！ トースト おいしいよね！"
+                  }
+                },
+                {
+                  "en": "I like rice.",
+                  "ja": "ごはんが すき。",
+                  "reply": {
+                    "en": "Rice is good!",
+                    "ja": "ごはん、いいね！"
+                  }
+                },
+                {
+                  "en": "I like 〇〇.",
+                  "ja": "〇〇 が すき。",
+                  "reply": {
+                    "en": "Yum! Good choice!",
+                    "ja": "おいしいよね！ いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! Toast, rice and eggs! What do you want?",
+                "ja": "みて！ トーストと ごはんと たまご！ なにが ほしい？"
+              },
+              "answers": [
+                {
+                  "en": "Toast, please.",
+                  "ja": "トーストを ください。",
+                  "reply": {
+                    "en": "Here you are! Hot toast!",
+                    "ja": "はい、どうぞ！ あつあつの トースト！"
+                  }
+                },
+                {
+                  "en": "Rice, please.",
+                  "ja": "ごはんを ください。",
+                  "reply": {
+                    "en": "Here you are! A bowl of rice!",
+                    "ja": "はい、どうぞ！ ごはん いっぱい！"
+                  }
+                },
+                {
+                  "en": "An egg, please.",
+                  "ja": "たまごを ください。",
+                  "reply": {
+                    "en": "Here you are! A big egg!",
+                    "ja": "はい、どうぞ！ おおきな たまご！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And tortillas from Mexico! Do you like tortillas?",
+                "ja": "メキシコの トルティーヤも あるよ！ トルティーヤは すき？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I like tortillas.",
+                  "ja": "うん！ トルティーヤ すき。",
+                  "reply": {
+                    "en": "Me too! Yummy!",
+                    "ja": "わたしも！ おいしいよね！"
+                  }
+                },
+                {
+                  "en": "No. I like toast.",
+                  "ja": "ううん。トーストが すき。",
+                  "reply": {
+                    "en": "OK! More toast for you!",
+                    "ja": "わかった！ トースト もっと どうぞ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here you are. Your breakfast!",
+                "ja": "はい、どうぞ。きみの あさごはんだよ！"
+              },
+              "answers": [
+                {
+                  "en": "Thank you!",
+                  "ja": "ありがとう！",
+                  "reply": {
+                    "en": "You're welcome! Let's eat!",
+                    "ja": "どういたしまして！ たべよう！"
+                  }
+                },
+                {
+                  "en": "Thank you, Kiko! Yummy!",
+                  "ja": "ありがとう、キコ！ おいしそう！",
+                  "reply": {
+                    "en": "You're welcome! Eat up!",
+                    "ja": "どういたしまして！ いっぱい たべてね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a yummy breakfast!",
+            "ja": "おいしい あさごはんだね！"
+          }
         }
       },
       "recap": {
@@ -1639,12 +1978,117 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと、わかれの あいさつ See you later. / Have a nice day! / Goodbye. を つかおう",
-          "starterEn": "It's time to go home. Goodbye!",
+          "starterEn": "Let's play the goodbye game! I'm going home. Goodbye!",
           "targetExpressions": [
             "See you later.",
             "Have a nice day!",
             "Goodbye."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's play the goodbye game! I'm going home. Goodbye!",
+                "ja": "さよならごっこを しよう！ ぼく、おうちに かえるね。さようなら！"
+              },
+              "answers": [
+                {
+                  "en": "Goodbye.",
+                  "ja": "さようなら。",
+                  "reply": {
+                    "en": "Goodbye! Wave, wave!",
+                    "ja": "さようなら！ ふり ふり！"
+                  }
+                },
+                {
+                  "en": "Goodbye, Birimo!",
+                  "ja": "さようなら、ビリモ！",
+                  "reply": {
+                    "en": "Goodbye! See you soon!",
+                    "ja": "さようなら！ また すぐ あおうね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now I'm in Spain! People say adios. Adios! See you later!",
+                "ja": "こんどは スペイン！ アディオスって いうよ。アディオス！ またね！"
+              },
+              "answers": [
+                {
+                  "en": "See you later.",
+                  "ja": "またね。",
+                  "reply": {
+                    "en": "Adios! See you!",
+                    "ja": "アディオス！ またね！"
+                  }
+                },
+                {
+                  "en": "Adios! See you later!",
+                  "ja": "アディオス！ またね！",
+                  "reply": {
+                    "en": "Ha ha! You speak Spanish!",
+                    "ja": "あはは！ スペインごが はなせるね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now I'm going to the park!",
+                "ja": "こんどは こうえんに いくよ！"
+              },
+              "answers": [
+                {
+                  "en": "Have a nice day!",
+                  "ja": "よい いちにちを！",
+                  "reply": {
+                    "en": "Thank you! You, too!",
+                    "ja": "ありがとう！ きみもね！"
+                  }
+                },
+                {
+                  "en": "Have fun! See you later!",
+                  "ja": "たのしんでね！ またね！",
+                  "reply": {
+                    "en": "Thanks! See you later!",
+                    "ja": "ありがとう！ またね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you go home! What do you say?",
+                "ja": "こんどは きみが かえる ばん！ なんて いう？"
+              },
+              "answers": [
+                {
+                  "en": "Goodbye! Have a nice day!",
+                  "ja": "さようなら！ よい いちにちを！",
+                  "reply": {
+                    "en": "You, too! Bye!",
+                    "ja": "きみもね！ バイバイ！"
+                  }
+                },
+                {
+                  "en": "See you later, Birimo!",
+                  "ja": "またね、ビリモ！",
+                  "reply": {
+                    "en": "See you later! Come back soon!",
+                    "ja": "またね！ また きてね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Goodbye, my friend! Come back soon!",
+            "ja": "さようなら、ともだち！ また きてね！"
+          }
         }
       },
       "recap": {
@@ -2141,13 +2585,126 @@
         ],
         "aiTask": {
           "goalJa": "リコと、パーティーで あいさつ・なまえ（ニックネームでも OK）・すきな あさごはんを いって、さいごに See you later! で しめよう",
-          "starterEn": "Good morning! Welcome to the breakfast party! I'm Riko. What's for breakfast?",
+          "starterEn": "Good morning! Welcome to the breakfast party!",
           "targetExpressions": [
             "Good morning.",
             "I'm ～.",
             "I like ～.",
             "See you later."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Good morning! Welcome to the breakfast party!",
+                "ja": "おはよう！ あさごはん パーティーへ ようこそ！"
+              },
+              "answers": [
+                {
+                  "en": "Good morning.",
+                  "ja": "おはよう。",
+                  "reply": {
+                    "en": "Good morning! Come in!",
+                    "ja": "おはよう！ どうぞ はいって！"
+                  }
+                },
+                {
+                  "en": "Good morning, Riko!",
+                  "ja": "おはよう、リコ！",
+                  "reply": {
+                    "en": "Good morning! Nice to see you!",
+                    "ja": "おはよう！ あえて うれしい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I'm Riko. Who are you?",
+                "ja": "わたしは リコ。あなたは だれ？"
+              },
+              "answers": [
+                {
+                  "en": "Hello! I'm 〇〇.",
+                  "ja": "こんにちは！ 〇〇 です。",
+                  "reply": {
+                    "en": "Hello! Nice to meet you!",
+                    "ja": "こんにちは！ はじめまして！"
+                  }
+                },
+                {
+                  "en": "Hi! I'm 〇〇.",
+                  "ja": "やあ！ 〇〇 です。",
+                  "reply": {
+                    "en": "Hi! Welcome to the party!",
+                    "ja": "やあ！ パーティーへ ようこそ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I like toast and jam. What do you like?",
+                "ja": "わたしは トーストと ジャムが すき。あなたは なにが すき？"
+              },
+              "answers": [
+                {
+                  "en": "I like toast.",
+                  "ja": "トーストが すき。",
+                  "reply": {
+                    "en": "Me too! Here's some jam!",
+                    "ja": "わたしも！ ジャムを どうぞ！"
+                  }
+                },
+                {
+                  "en": "I like eggs.",
+                  "ja": "たまごが すき。",
+                  "reply": {
+                    "en": "Here you are! A yummy egg!",
+                    "ja": "はい、どうぞ！ おいしい たまご！"
+                  }
+                },
+                {
+                  "en": "I like 〇〇.",
+                  "ja": "〇〇 が すき。",
+                  "reply": {
+                    "en": "Yum! Let's eat!",
+                    "ja": "おいしそう！ たべよう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "That was fun! Bye!",
+                "ja": "たのしかった！ バイバイ！"
+              },
+              "answers": [
+                {
+                  "en": "See you later.",
+                  "ja": "またね。",
+                  "reply": {
+                    "en": "See you later! Have a nice day!",
+                    "ja": "またね！ よい いちにちを！"
+                  }
+                },
+                {
+                  "en": "Goodbye, Riko! Thank you!",
+                  "ja": "さようなら、リコ！ ありがとう！",
+                  "reply": {
+                    "en": "You're welcome! See you!",
+                    "ja": "どういたしまして！ またね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a fun party!",
+            "ja": "たのしい パーティーだったね！"
+          }
         }
       },
       "recap": {
@@ -2624,11 +3181,124 @@
         ],
         "aiTask": {
           "goalJa": "リコと、How's the weather? と きいたり、It's sunny. / It's rainy. などで こたえたり しよう",
-          "starterEn": "Good morning! How's the weather today?",
+          "starterEn": "Good morning! Let's look outside. How's the weather?",
           "targetExpressions": [
             "How's the weather?",
             "It's ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Good morning! Let's look outside. How's the weather?",
+                "ja": "おはよう！ そとを みよう。てんきは どう？"
+              },
+              "answers": [
+                {
+                  "en": "It's sunny.",
+                  "ja": "はれだよ。",
+                  "reply": {
+                    "en": "Yay! Let's play outside!",
+                    "ja": "やった！ そとで あそぼう！"
+                  }
+                },
+                {
+                  "en": "It's cloudy.",
+                  "ja": "くもりだよ。",
+                  "reply": {
+                    "en": "Hmm, gray clouds!",
+                    "ja": "うーん、はいいろの くもだね！"
+                  }
+                },
+                {
+                  "en": "It's rainy.",
+                  "ja": "あめだよ。",
+                  "reply": {
+                    "en": "Oh no! Get your umbrella!",
+                    "ja": "あらら！ かさを もってね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh, look! Whoosh! How's the weather now?",
+                "ja": "あっ、みて！ ビューッ！ こんどは どんな てんき？"
+              },
+              "answers": [
+                {
+                  "en": "It's windy!",
+                  "ja": "かぜが つよい！",
+                  "reply": {
+                    "en": "Yes! Hold your hat!",
+                    "ja": "そう！ ぼうしを おさえて！"
+                  }
+                },
+                {
+                  "en": "It's windy! My hat!",
+                  "ja": "かぜが つよい！ ぼうしが！",
+                  "reply": {
+                    "en": "Catch it! Ha ha!",
+                    "ja": "つかまえて！ あはは！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me!",
+                "ja": "こんどは わたしに きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "How's the weather?",
+                  "ja": "てんきは どう？",
+                  "reply": {
+                    "en": "It's rainy! Drip, drop!",
+                    "ja": "あめだよ！ ぽつ ぽつ！"
+                  }
+                },
+                {
+                  "en": "How's the weather, Riko?",
+                  "ja": "リコ、てんきは どう？",
+                  "reply": {
+                    "en": "It's rainy now! Open your umbrella!",
+                    "ja": "いまは あめ！ かさを ひらいて！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! Is it sunny now?",
+                "ja": "みて！ いまは はれ？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, it is! It's sunny!",
+                  "ja": "うん、そうだよ！ はれだよ！",
+                  "reply": {
+                    "en": "Yay! Look, a rainbow!",
+                    "ja": "やった！ みて、にじ！"
+                  }
+                },
+                {
+                  "en": "No, it isn't. It's cloudy.",
+                  "ja": "ううん、ちがう。くもりだよ。",
+                  "reply": {
+                    "en": "Oh, well! Let's wait!",
+                    "ja": "そっか！ まとう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's check the weather again tomorrow!",
+            "ja": "あしたも てんきを みようね！"
+          }
         }
       },
       "recap": {
@@ -3123,11 +3793,124 @@
         ],
         "aiTask": {
           "goalJa": "キコと、Let's play ～. で あそびに さそったり、Yes, let's! で こたえたり しよう",
-          "starterEn": "It's sunny today! Let's play tag.",
+          "starterEn": "It's sunny! What do you want to play?",
           "targetExpressions": [
             "Let's play ～.",
             "Yes, let's!"
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "It's sunny! What do you want to play?",
+                "ja": "はれだね！ なにを して あそびたい？"
+              },
+              "answers": [
+                {
+                  "en": "Let's play tag.",
+                  "ja": "おにごっこ しよう。",
+                  "reply": {
+                    "en": "Yes, let's! You're it!",
+                    "ja": "うん、そうしよう！ きみが おにね！"
+                  }
+                },
+                {
+                  "en": "Let's play dodgeball.",
+                  "ja": "ドッジボール しよう。",
+                  "reply": {
+                    "en": "Yes, let's! Throw the ball!",
+                    "ja": "うん、そうしよう！ ボールを なげて！"
+                  }
+                },
+                {
+                  "en": "Let's play 〇〇.",
+                  "ja": "〇〇 しよう。",
+                  "reply": {
+                    "en": "Yes, let's! Ha ha!",
+                    "ja": "うん、そうしよう！ あはは！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Ha ha! This is fun! Are you tired?",
+                "ja": "あはは！ たのしいね！ つかれた？"
+              },
+              "answers": [
+                {
+                  "en": "No, I'm not! This is fun!",
+                  "ja": "ううん、つかれてない！ たのしい！",
+                  "reply": {
+                    "en": "Me too! Ha ha!",
+                    "ja": "わたしも！ あはは！"
+                  }
+                },
+                {
+                  "en": "Yes, I am. Whew!",
+                  "ja": "うん、つかれた。ふう！",
+                  "reply": {
+                    "en": "Let's rest a little!",
+                    "ja": "ちょっと やすもう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's play jump rope!",
+                "ja": "こんどは なわとび しよう！"
+              },
+              "answers": [
+                {
+                  "en": "Yes, let's!",
+                  "ja": "うん、そうしよう！",
+                  "reply": {
+                    "en": "One, two, three, jump!",
+                    "ja": "いち、に、さん、ジャンプ！"
+                  }
+                },
+                {
+                  "en": "Yes, let's! I like jump rope.",
+                  "ja": "うん、そうしよう！ なわとび すき。",
+                  "reply": {
+                    "en": "Me too! Jump, jump!",
+                    "ja": "わたしも！ ジャンプ、ジャンプ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Your turn! Ask me to play!",
+                "ja": "きみの ばん！ あそぼうって さそって！"
+              },
+              "answers": [
+                {
+                  "en": "Let's play hide-and-seek!",
+                  "ja": "かくれんぼ しよう！",
+                  "reply": {
+                    "en": "Yes, let's! I'll hide!",
+                    "ja": "うん、そうしよう！ わたしが かくれるね！"
+                  }
+                },
+                {
+                  "en": "Let's play dodgeball!",
+                  "ja": "ドッジボール しよう！",
+                  "reply": {
+                    "en": "Yes, let's! Get the ball!",
+                    "ja": "うん、そうしよう！ ボールを もってきて！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Playing with you is fun!",
+            "ja": "きみと あそぶの、たのしい！"
+          }
         }
       },
       "recap": {
@@ -3615,11 +4398,124 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと、あめの ひに なかで する あそびを Let's play ～. で さそおう",
-          "starterEn": "It's rainy today. Let's play inside! I have cards.",
+          "starterEn": "Oh no, it's rainy. Let's play inside! What do you want to play?",
           "targetExpressions": [
             "Let's play ～.",
             "Your turn."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Oh no, it's rainy. Let's play inside! What do you want to play?",
+                "ja": "あらら、あめだ。なかで あそぼう！ なにを して あそびたい？"
+              },
+              "answers": [
+                {
+                  "en": "Let's play cards.",
+                  "ja": "カードで あそぼう。",
+                  "reply": {
+                    "en": "Yes, let's! I love cards!",
+                    "ja": "うん、そうしよう！ カード だいすき！"
+                  }
+                },
+                {
+                  "en": "Let's play with blocks.",
+                  "ja": "つみきで あそぼう。",
+                  "reply": {
+                    "en": "Yes, let's! And cards, too!",
+                    "ja": "うん、そうしよう！ カードもね！"
+                  }
+                },
+                {
+                  "en": "Let's play 〇〇.",
+                  "ja": "〇〇 で あそぼう。",
+                  "reply": {
+                    "en": "Good idea! And cards, too!",
+                    "ja": "いいね！ カードもね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Card time! I go first. Here's a heart card! Your turn.",
+                "ja": "カードの じかん！ ぼくから ね。ハートの カード！ きみの ばん。"
+              },
+              "answers": [
+                {
+                  "en": "OK! Here's a star card.",
+                  "ja": "よし！ ほしの カード。",
+                  "reply": {
+                    "en": "Wow! A star!",
+                    "ja": "わあ！ ほしだ！"
+                  }
+                },
+                {
+                  "en": "OK! Here's a moon card.",
+                  "ja": "よし！ つきの カード。",
+                  "reply": {
+                    "en": "Oh! A pretty moon!",
+                    "ja": "わあ！ きれいな つき！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Hmm... Is it my turn?",
+                "ja": "うーん… ぼくの ばん？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Your turn.",
+                  "ja": "うん！ きみの ばん。",
+                  "reply": {
+                    "en": "OK! Here's my card!",
+                    "ja": "よし！ ぼくの カード！"
+                  }
+                },
+                {
+                  "en": "Yes, it is! Your turn, Birimo.",
+                  "ja": "うん、そう！ ビリモの ばん。",
+                  "reply": {
+                    "en": "Yay! A rainbow card!",
+                    "ja": "やった！ にじの カード！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I win! Ha ha! What do you want to play next?",
+                "ja": "ぼくの かち！ あはは！ つぎは なにを して あそびたい？"
+              },
+              "answers": [
+                {
+                  "en": "Let's play cards again!",
+                  "ja": "もう いちど カードで あそぼう！",
+                  "reply": {
+                    "en": "Yes, let's! Shuffle, shuffle!",
+                    "ja": "うん、そうしよう！ シャッフル、シャッフル！"
+                  }
+                },
+                {
+                  "en": "Let's do a puzzle.",
+                  "ja": "パズルを しよう。",
+                  "reply": {
+                    "en": "Good idea! Find the corners!",
+                    "ja": "いいね！ かどを さがそう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Rainy days are fun, too!",
+            "ja": "あめの ひも たのしいね！"
+          }
         }
       },
       "recap": {
@@ -4112,12 +5008,117 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、あつい ひ・さむい ひに する あそびを It's hot. Let's ～. の かたちで いおう",
-          "starterEn": "Click! Oh, it's hot today! Let's swim!",
+          "starterEn": "Turn the weather clock! Click! Whoa, the sun! How's the weather?",
           "targetExpressions": [
             "It's hot.",
             "It's cold.",
             "Let's ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Turn the weather clock! Click! Whoa, the sun! How's the weather?",
+                "ja": "てんきどけいを まわして！ カチッ！ わあ、おひさま！ てんきは どう？"
+              },
+              "answers": [
+                {
+                  "en": "It's hot.",
+                  "ja": "あつい。",
+                  "reply": {
+                    "en": "Yes! So hot!",
+                    "ja": "そう！ すごく あつい！"
+                  }
+                },
+                {
+                  "en": "It's sunny and hot!",
+                  "ja": "はれてて あつい！",
+                  "reply": {
+                    "en": "Phew! I need water!",
+                    "ja": "ふう！ みずが ほしい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "It's hot! What do you want to do?",
+                "ja": "あついね！ なにを したい？"
+              },
+              "answers": [
+                {
+                  "en": "Let's swim!",
+                  "ja": "およごう！",
+                  "reply": {
+                    "en": "Yes, let's! Splash!",
+                    "ja": "うん、そうしよう！ バシャッ！"
+                  }
+                },
+                {
+                  "en": "Let's eat ice cream!",
+                  "ja": "アイスを たべよう！",
+                  "reply": {
+                    "en": "Yum! Good idea!",
+                    "ja": "おいしそう！ いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Click again! Whoa, snow! How's the weather now?",
+                "ja": "もう いちど カチッ！ わあ、ゆき！ こんどは どんな てんき？"
+              },
+              "answers": [
+                {
+                  "en": "It's cold.",
+                  "ja": "さむい。",
+                  "reply": {
+                    "en": "Yes! So cold!",
+                    "ja": "そう！ すごく さむい！"
+                  }
+                },
+                {
+                  "en": "It's snowy and cold!",
+                  "ja": "ゆきで さむい！",
+                  "reply": {
+                    "en": "Look! Everything is white!",
+                    "ja": "みて！ まっしろ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "It's cold! What do you want to do?",
+                "ja": "さむいね！ なにを したい？"
+              },
+              "answers": [
+                {
+                  "en": "Let's make a snowman!",
+                  "ja": "ゆきだるまを つくろう！",
+                  "reply": {
+                    "en": "Yes, let's! A big snowman!",
+                    "ja": "うん、そうしよう！ おおきな ゆきだるま！"
+                  }
+                },
+                {
+                  "en": "Let's play in the snow!",
+                  "ja": "ゆきで あそぼう！",
+                  "reply": {
+                    "en": "Yes, let's! Snowballs!",
+                    "ja": "うん、そうしよう！ ゆきがっせん！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Hot day, swim! Cold day, snowman!",
+            "ja": "あつい ひは およぐ！ さむい ひは ゆきだるま！"
+          }
         }
       },
       "recap": {
@@ -4610,12 +5611,125 @@
         ],
         "aiTask": {
           "goalJa": "リコと、てんきを きいて、それに あう あそびを Let's play ～. で ていあんしよう",
-          "starterEn": "Let's make a plan! How's the weather today?",
+          "starterEn": "Let's make a plan for today! Now you ask me!",
           "targetExpressions": [
             "How's the weather?",
             "It's ～.",
             "Let's play ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's make a plan for today! Now you ask me!",
+                "ja": "きょうの けいかくを たてよう！ わたしに きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "How's the weather?",
+                  "ja": "てんきは どう？",
+                  "reply": {
+                    "en": "It's sunny now!",
+                    "ja": "いまは はれだよ！"
+                  }
+                },
+                {
+                  "en": "How's the weather today?",
+                  "ja": "きょうの てんきは どう？",
+                  "reply": {
+                    "en": "It's sunny! Yay!",
+                    "ja": "はれだよ！ やった！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "It's sunny! What do you want to play outside?",
+                "ja": "はれだね！ そとで なにを して あそびたい？"
+              },
+              "answers": [
+                {
+                  "en": "Let's play tag!",
+                  "ja": "おにごっこ しよう！",
+                  "reply": {
+                    "en": "Yes, let's! You're it!",
+                    "ja": "うん、そうしよう！ きみが おにね！"
+                  }
+                },
+                {
+                  "en": "Let's play soccer!",
+                  "ja": "サッカー しよう！",
+                  "reply": {
+                    "en": "Yes, let's! I have a ball!",
+                    "ja": "うん、そうしよう！ ボール あるよ！"
+                  }
+                },
+                {
+                  "en": "Let's play 〇〇!",
+                  "ja": "〇〇 しよう！",
+                  "reply": {
+                    "en": "Yes, let's! Let's go outside!",
+                    "ja": "うん、そうしよう！ そとへ いこう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh, look! Clouds... drip, drop! How's the weather now?",
+                "ja": "あっ、みて！ くも… ぽつ ぽつ！ こんどは どんな てんき？"
+              },
+              "answers": [
+                {
+                  "en": "It's rainy.",
+                  "ja": "あめだよ。",
+                  "reply": {
+                    "en": "Yes! Let's go inside!",
+                    "ja": "そう！ なかに はいろう！"
+                  }
+                },
+                {
+                  "en": "It's cloudy and rainy.",
+                  "ja": "くもりで あめ。",
+                  "reply": {
+                    "en": "Oh no! We can't play outside.",
+                    "ja": "あらら！ そとで あそべないね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "It's rainy. What do you want to play inside?",
+                "ja": "あめだね。なかで なにを して あそびたい？"
+              },
+              "answers": [
+                {
+                  "en": "Let's play cards.",
+                  "ja": "カードで あそぼう。",
+                  "reply": {
+                    "en": "Yes, let's! I'll get them!",
+                    "ja": "うん、そうしよう！ もってくるね！"
+                  }
+                },
+                {
+                  "en": "Let's play with blocks.",
+                  "ja": "つみきで あそぼう。",
+                  "reply": {
+                    "en": "Yes, let's! Let's build a house!",
+                    "ja": "うん、そうしよう！ おうちを つくろう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Good plan! Sunny or rainy, we have fun!",
+            "ja": "いい けいかく！ はれでも あめでも たのしいね！"
+          }
         }
       },
       "recap": {
@@ -5094,11 +6208,116 @@
         ],
         "aiTask": {
           "goalJa": "キコと、What day is it? と きいたり、It's Monday. などで こたえたり しよう",
-          "starterEn": "Good morning! What day is it today?",
+          "starterEn": "Look! Seven doors. One for each day! Now you ask me!",
           "targetExpressions": [
             "What day is it?",
             "It's ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look! Seven doors. One for each day! Now you ask me!",
+                "ja": "みて！ ドアが 7つ。ようびごとに 1つずつ！ わたしに きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "What day is it?",
+                  "ja": "なんようび？",
+                  "reply": {
+                    "en": "It's Monday! Let's open the Monday door!",
+                    "ja": "げつようびだよ！ げつようびの ドアを あけよう！"
+                  }
+                },
+                {
+                  "en": "What day is it today?",
+                  "ja": "きょうは なんようび？",
+                  "reply": {
+                    "en": "It's Monday! Open the door!",
+                    "ja": "げつようびだよ！ ドアを あけて！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Wow, a soccer ball! Next door! What day is next?",
+                "ja": "わあ、サッカーボール！ つぎの ドア！ つぎは なんようび？"
+              },
+              "answers": [
+                {
+                  "en": "It's Tuesday.",
+                  "ja": "かようびだよ。",
+                  "reply": {
+                    "en": "Yes! The Tuesday door!",
+                    "ja": "そう！ かようびの ドア！"
+                  }
+                },
+                {
+                  "en": "Tuesday! Open it!",
+                  "ja": "かようび！ あけて！",
+                  "reply": {
+                    "en": "OK! Wow, a piano!",
+                    "ja": "よし！ わあ、ピアノ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And after Tuesday? What day is next?",
+                "ja": "かようびの つぎは？ なんようび？"
+              },
+              "answers": [
+                {
+                  "en": "It's Wednesday.",
+                  "ja": "すいようびだよ。",
+                  "reply": {
+                    "en": "Yes! The Wednesday door!",
+                    "ja": "そう！ すいようびの ドア！"
+                  }
+                },
+                {
+                  "en": "Wednesday! Let's go!",
+                  "ja": "すいようび！ いこう！",
+                  "reply": {
+                    "en": "OK! Wow, paints!",
+                    "ja": "よし！ わあ、えのぐ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "One more door! What day is after Wednesday?",
+                "ja": "もう 1つ ドアが あるよ！ すいようびの つぎは なんようび？"
+              },
+              "answers": [
+                {
+                  "en": "It's Thursday!",
+                  "ja": "もくようびだよ！",
+                  "reply": {
+                    "en": "Yes! Wow, a big cake!",
+                    "ja": "そう！ わあ、おおきな ケーキ！"
+                  }
+                },
+                {
+                  "en": "Thursday! Open the door!",
+                  "ja": "もくようび！ ドアを あけて！",
+                  "reply": {
+                    "en": "OK! Look, a cake!",
+                    "ja": "よし！ みて、ケーキ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Monday, Tuesday, Wednesday, Thursday! You know them!",
+            "ja": "げつようび、かようび、すいようび、もくようび！ よく しってるね！"
+          }
         }
       },
       "recap": {
@@ -5597,11 +6816,116 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと、7つの ようびを いって、What day is it? に It's ～. で こたえよう",
-          "starterEn": "Monday, Tuesday, Wednesday... What's next?",
+          "starterEn": "Let's sing the days song! Monday, Tuesday, Wednesday, Thursday... Your turn!",
           "targetExpressions": [
             "It's ～.",
             "What day is it?"
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's sing the days song! Monday, Tuesday, Wednesday, Thursday... Your turn!",
+                "ja": "ようびの うたを うたおう！ げつようび、かようび、すいようび、もくようび… きみの ばん！"
+              },
+              "answers": [
+                {
+                  "en": "Friday, Saturday, Sunday!",
+                  "ja": "きんようび、どようび、にちようび！",
+                  "reply": {
+                    "en": "Yes! Hooray!",
+                    "ja": "そう！ ばんざい！"
+                  }
+                },
+                {
+                  "en": "Friday, Saturday, Sunday! Seven days!",
+                  "ja": "きんようび、どようび、にちようび！ 7にち！",
+                  "reply": {
+                    "en": "Right! Seven days in a week!",
+                    "ja": "そのとおり！ 1しゅうかんは 7にち！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me!",
+                "ja": "こんどは ぼくに きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "What day is it?",
+                  "ja": "なんようび？",
+                  "reply": {
+                    "en": "It's Sunday! I can sleep in!",
+                    "ja": "にちようびだよ！ ねぼう できる！"
+                  }
+                },
+                {
+                  "en": "What day is it today?",
+                  "ja": "きょうは なんようび？",
+                  "reply": {
+                    "en": "It's Sunday! Let's sleep!",
+                    "ja": "にちようびだよ！ ねよう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Wait! Look at the calendar. Is it Sunday?",
+                "ja": "まって！ カレンダーを みて。にちようび？"
+              },
+              "answers": [
+                {
+                  "en": "No! It's Saturday!",
+                  "ja": "ちがうよ！ どようびだよ！",
+                  "reply": {
+                    "en": "Oh! No school! Yay!",
+                    "ja": "わあ！ がっこう おやすみ！ やった！"
+                  }
+                },
+                {
+                  "en": "No, it isn't. It's Friday.",
+                  "ja": "ううん、ちがう。きんようびだよ。",
+                  "reply": {
+                    "en": "Oh no! It's a school day! Hurry!",
+                    "ja": "たいへん！ がっこうの ひだ！ いそげ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Ha ha! What day is after Saturday?",
+                "ja": "あはは！ どようびの つぎは なんようび？"
+              },
+              "answers": [
+                {
+                  "en": "It's Sunday!",
+                  "ja": "にちようびだよ！",
+                  "reply": {
+                    "en": "Yes! Then Monday again!",
+                    "ja": "そう！ それから また げつようび！"
+                  }
+                },
+                {
+                  "en": "Sunday! No school!",
+                  "ja": "にちようび！ がっこう おやすみ！",
+                  "reply": {
+                    "en": "Hooray! Let's play!",
+                    "ja": "ばんざい！ あそぼう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Seven days in a week! You know them all!",
+            "ja": "1しゅうかんは 7にち！ ぜんぶ わかったね！"
+          }
         }
       },
       "recap": {
@@ -6096,6 +7420,119 @@
             "Yes, I do.",
             "No, I don't."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "I like Mondays. I play soccer on Mondays. Do you like Mondays?",
+                "ja": "ぼくは げつようびが すき。げつようびに サッカーを するんだ。きみは げつようび すき？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, I do.",
+                  "ja": "うん、すき。",
+                  "reply": {
+                    "en": "Yay! Monday friends!",
+                    "ja": "やった！ げつようび なかま！"
+                  }
+                },
+                {
+                  "en": "No, I don't.",
+                  "ja": "ううん、すきじゃない。",
+                  "reply": {
+                    "en": "Oh! That's OK!",
+                    "ja": "そっか！ いいよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What day do you like?",
+                "ja": "なんようびが すき？"
+              },
+              "answers": [
+                {
+                  "en": "I like Fridays.",
+                  "ja": "きんようびが すき。",
+                  "reply": {
+                    "en": "Fridays are fun!",
+                    "ja": "きんようび、たのしいよね！"
+                  }
+                },
+                {
+                  "en": "I like Sundays.",
+                  "ja": "にちようびが すき。",
+                  "reply": {
+                    "en": "Me too! No school!",
+                    "ja": "ぼくも！ がっこう おやすみ！"
+                  }
+                },
+                {
+                  "en": "I like 〇〇.",
+                  "ja": "〇〇 が すき。",
+                  "reply": {
+                    "en": "Oh, nice!",
+                    "ja": "いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Do you like soccer?",
+                "ja": "サッカーは すき？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, I do! I like soccer.",
+                  "ja": "うん、すき！ サッカー すき。",
+                  "reply": {
+                    "en": "Cool! Let's play on Monday!",
+                    "ja": "かっこいい！ げつようびに やろう！"
+                  }
+                },
+                {
+                  "en": "No, I don't. I like swimming.",
+                  "ja": "ううん、すきじゃない。すいえいが すき。",
+                  "reply": {
+                    "en": "Swimming is fun, too!",
+                    "ja": "すいえいも たのしいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me! Ask about Sundays!",
+                "ja": "こんどは きみが きいて！ にちようびの こと きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "Do you like Sundays?",
+                  "ja": "にちようびは すき？",
+                  "reply": {
+                    "en": "Yes, I do! I sleep a lot!",
+                    "ja": "うん、すき！ いっぱい ねるんだ！"
+                  }
+                },
+                {
+                  "en": "Do you like Sundays, Haru?",
+                  "ja": "ハル、にちようびは すき？",
+                  "reply": {
+                    "en": "Yes, I do! I play in the park!",
+                    "ja": "うん、すき！ こうえんで あそぶんだ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Every day is fun!",
+            "ja": "まいにち たのしいね！"
+          }
         }
       },
       "recap": {
@@ -6587,12 +8024,117 @@
         ],
         "aiTask": {
           "goalJa": "リコと、ようびを えらんで Let's play on ～. で あそぶ よていを きめよう",
-          "starterEn": "Hi! Let's play on Saturday!",
+          "starterEn": "Let's play on Saturday!",
           "targetExpressions": [
             "Let's play on ～.",
             "Yes, let's!",
             "Sorry."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's play on Saturday!",
+                "ja": "どようびに あそぼう！"
+              },
+              "answers": [
+                {
+                  "en": "Yes, let's!",
+                  "ja": "うん、あそぼう！",
+                  "reply": {
+                    "en": "Yay! Saturday!",
+                    "ja": "やった！ どようび！"
+                  }
+                },
+                {
+                  "en": "Sorry. I have swimming on Saturday.",
+                  "ja": "ごめんね。どようびは すいえいが あるんだ。",
+                  "reply": {
+                    "en": "Oh, OK. That's fine!",
+                    "ja": "そっか、わかった。いいよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Your turn! Ask me to play!",
+                "ja": "きみの ばん！ あそぼうって さそって！"
+              },
+              "answers": [
+                {
+                  "en": "Let's play on Monday!",
+                  "ja": "げつようびに あそぼう！",
+                  "reply": {
+                    "en": "Sorry. I have piano on Monday. Sunday is good!",
+                    "ja": "ごめんね。げつようびは ピアノが あるの。にちようびなら いいよ！"
+                  }
+                },
+                {
+                  "en": "Let's play on Sunday!",
+                  "ja": "にちようびに あそぼう！",
+                  "reply": {
+                    "en": "Yes, let's! Sunday is good!",
+                    "ja": "うん、あそぼう！ にちようびなら いいよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's play at the park! OK?",
+                "ja": "こうえんで あそぼう！ いい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, let's!",
+                  "ja": "うん、そうしよう！",
+                  "reply": {
+                    "en": "Yay! I'll bring a ball!",
+                    "ja": "やった！ ボールを もっていくね！"
+                  }
+                },
+                {
+                  "en": "Yes, let's! I like the park!",
+                  "ja": "うん、そうしよう！ こうえん すき！",
+                  "reply": {
+                    "en": "Me too! The slide is fun!",
+                    "ja": "わたしも！ すべりだいが たのしいよね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's write it on the calendar. I can't wait! See you!",
+                "ja": "カレンダーに かこう。たのしみ！ またね！"
+              },
+              "answers": [
+                {
+                  "en": "See you!",
+                  "ja": "またね！",
+                  "reply": {
+                    "en": "Bye! See you at the park!",
+                    "ja": "バイバイ！ こうえんで あおうね！"
+                  }
+                },
+                {
+                  "en": "See you, Riko!",
+                  "ja": "またね、リコ！",
+                  "reply": {
+                    "en": "Bye! Don't forget!",
+                    "ja": "バイバイ！ わすれないでね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Play day is on the calendar!",
+            "ja": "カレンダーに あそぶ ひを かいたよ！"
+          }
         }
       },
       "recap": {
@@ -7071,12 +8613,125 @@
         ],
         "aiTask": {
           "goalJa": "キコと、すきな ようびと その ひに する ことを いって、いっしょに よていひょうを つくろう",
-          "starterEn": "Let's make a schedule! I like Mondays. What day do you like?",
+          "starterEn": "Let's make our weekly schedule! What day is it today?",
           "targetExpressions": [
             "I like ～.",
             "It's ～.",
             "Let's ～ on ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's make our weekly schedule! What day is it today?",
+                "ja": "1しゅうかんの よていひょうを つくろう！ きょうは なんようび？"
+              },
+              "answers": [
+                {
+                  "en": "It's Monday.",
+                  "ja": "げつようびだよ。",
+                  "reply": {
+                    "en": "Monday! Soccer day!",
+                    "ja": "げつようび！ サッカーの ひ！"
+                  }
+                },
+                {
+                  "en": "It's Tuesday.",
+                  "ja": "かようびだよ。",
+                  "reply": {
+                    "en": "Tuesday! Music day!",
+                    "ja": "かようび！ おんがくの ひ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What day do you like?",
+                "ja": "なんようびが すき？"
+              },
+              "answers": [
+                {
+                  "en": "I like Fridays.",
+                  "ja": "きんようびが すき。",
+                  "reply": {
+                    "en": "Fridays are fun!",
+                    "ja": "きんようび、たのしいよね！"
+                  }
+                },
+                {
+                  "en": "I like Saturdays.",
+                  "ja": "どようびが すき。",
+                  "reply": {
+                    "en": "Me too! No school!",
+                    "ja": "わたしも！ がっこう おやすみ！"
+                  }
+                },
+                {
+                  "en": "I like 〇〇.",
+                  "ja": "〇〇 が すき。",
+                  "reply": {
+                    "en": "Nice! Put a star on it!",
+                    "ja": "いいね！ ほしの シールを はろう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's put a sticker on Sunday! What do we do?",
+                "ja": "にちようびに シールを はろう！ なにを する？"
+              },
+              "answers": [
+                {
+                  "en": "Let's play cards on Sunday!",
+                  "ja": "にちようびに カードで あそぼう！",
+                  "reply": {
+                    "en": "Yes, let's! A card sticker!",
+                    "ja": "うん、そうしよう！ カードの シール！"
+                  }
+                },
+                {
+                  "en": "Let's go to the park on Sunday!",
+                  "ja": "にちようびに こうえんに いこう！",
+                  "reply": {
+                    "en": "Yes, let's! A tree sticker!",
+                    "ja": "うん、そうしよう！ きの シール！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And Wednesday? Let's make a plan!",
+                "ja": "すいようびは？ けいかくを たてよう！"
+              },
+              "answers": [
+                {
+                  "en": "Let's play tag on Wednesday!",
+                  "ja": "すいようびに おにごっこ しよう！",
+                  "reply": {
+                    "en": "Yes, let's! Run, run!",
+                    "ja": "うん、そうしよう！ はしろう！"
+                  }
+                },
+                {
+                  "en": "Let's read books on Wednesday.",
+                  "ja": "すいようびに ほんを よもう。",
+                  "reply": {
+                    "en": "Good idea! A book sticker!",
+                    "ja": "いいね！ ほんの シール！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Our schedule is done!",
+            "ja": "よていひょうが できたね！"
+          }
         }
       },
       "recap": {
@@ -7551,11 +9206,124 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと、What time is it? と きいたり、It's ～ o'clock. で こたえたり しよう",
-          "starterEn": "Look at the big clock! What time is it?",
+          "starterEn": "Wow, a big clock! Now you ask me!",
           "targetExpressions": [
             "What time is it?",
             "It's ～ o'clock."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Wow, a big clock! Now you ask me!",
+                "ja": "わあ、おおきな とけい！ ぼくに きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "What time is it?",
+                  "ja": "なんじ？",
+                  "reply": {
+                    "en": "It's seven o'clock!",
+                    "ja": "7じだよ！"
+                  }
+                },
+                {
+                  "en": "What time is it, Birimo?",
+                  "ja": "ビリモ、いま なんじ？",
+                  "reply": {
+                    "en": "Let's look! It's seven o'clock!",
+                    "ja": "みてみよう！ 7じだよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Ding-dong! Ten rings! What time is it now?",
+                "ja": "ディンドン！ 10かい なったよ！ いま なんじ？"
+              },
+              "answers": [
+                {
+                  "en": "It's ten o'clock.",
+                  "ja": "10じだよ。",
+                  "reply": {
+                    "en": "Yes! Ten o'clock!",
+                    "ja": "そう！ 10じ！"
+                  }
+                },
+                {
+                  "en": "Wow! Ten o'clock!",
+                  "ja": "わあ！ 10じ！",
+                  "reply": {
+                    "en": "Right! It's a magic clock!",
+                    "ja": "そのとおり！ まほうの とけいだよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! The clock is jumping! What time is it now?",
+                "ja": "みて！ とけいが はねてる！ こんどは なんじ？"
+              },
+              "answers": [
+                {
+                  "en": "It's three o'clock.",
+                  "ja": "3じだよ。",
+                  "reply": {
+                    "en": "Yes! Three o'clock!",
+                    "ja": "そう！ 3じ！"
+                  }
+                },
+                {
+                  "en": "It's three o'clock! Snack time!",
+                  "ja": "3じ！ おやつの じかん！",
+                  "reply": {
+                    "en": "Yay! Cookies!",
+                    "ja": "やった！ クッキー！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Your turn! Move the clock. What time is it?",
+                "ja": "きみの ばん！ とけいを うごかして。なんじ？"
+              },
+              "answers": [
+                {
+                  "en": "It's eight o'clock.",
+                  "ja": "8じだよ。",
+                  "reply": {
+                    "en": "Eight o'clock! Time for school!",
+                    "ja": "8じ！ がっこうの じかん！"
+                  }
+                },
+                {
+                  "en": "It's twelve o'clock.",
+                  "ja": "12じだよ。",
+                  "reply": {
+                    "en": "Twelve o'clock! Lunchtime!",
+                    "ja": "12じ！ おひるごはんの じかん！"
+                  }
+                },
+                {
+                  "en": "It's 〇〇 o'clock.",
+                  "ja": "〇〇 じだよ。",
+                  "reply": {
+                    "en": "OK! I see it!",
+                    "ja": "わかった！ みえたよ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "You can read the clock!",
+            "ja": "とけいが よめるね！"
+          }
         }
       },
       "recap": {
@@ -8043,11 +9811,116 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、とけいの じかんを きいて It's breakfast time. のように なんの じかんか いおう",
-          "starterEn": "Ding! It's seven o'clock in the morning!",
+          "starterEn": "Ding! Look at the clock! What time is it?",
           "targetExpressions": [
             "It's ～ time.",
             "It's ～ o'clock."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Ding! Look at the clock! What time is it?",
+                "ja": "チン！ とけいを みて！ なんじ？"
+              },
+              "answers": [
+                {
+                  "en": "It's seven o'clock.",
+                  "ja": "7じだよ。",
+                  "reply": {
+                    "en": "Seven o'clock! I'm hungry!",
+                    "ja": "7じ！ おなか すいた！"
+                  }
+                },
+                {
+                  "en": "Seven o'clock! It's breakfast time!",
+                  "ja": "7じ！ あさごはんの じかん！",
+                  "reply": {
+                    "en": "Yes! Let's run to the table!",
+                    "ja": "うん！ テーブルへ はしろう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Ding! It's twelve o'clock. Is it lunchtime or bath time?",
+                "ja": "チン！ 12じだよ。おひるごはんの じかん？ おふろの じかん？"
+              },
+              "answers": [
+                {
+                  "en": "It's lunchtime!",
+                  "ja": "おひるごはんの じかん！",
+                  "reply": {
+                    "en": "Yes! Let's eat!",
+                    "ja": "そう！ たべよう！"
+                  }
+                },
+                {
+                  "en": "No bath! It's lunchtime!",
+                  "ja": "おふろじゃ ない！ おひるごはんの じかん！",
+                  "reply": {
+                    "en": "Ha ha! Right!",
+                    "ja": "あはは！ そのとおり！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Ding! The sun is going down. What time is it?",
+                "ja": "チン！ おひさまが しずんで いくよ。なんじ？"
+              },
+              "answers": [
+                {
+                  "en": "It's six o'clock.",
+                  "ja": "6じだよ。",
+                  "reply": {
+                    "en": "Six o'clock! Dinner time!",
+                    "ja": "6じ！ ばんごはんの じかん！"
+                  }
+                },
+                {
+                  "en": "It's dinner time!",
+                  "ja": "ばんごはんの じかん！",
+                  "reply": {
+                    "en": "Yes! Curry and rice!",
+                    "ja": "そう！ カレーライス！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Ding! After dinner... splash! What time is it?",
+                "ja": "チン！ ばんごはんの あとは… バシャッ！ なんの じかん？"
+              },
+              "answers": [
+                {
+                  "en": "It's bath time!",
+                  "ja": "おふろの じかん！",
+                  "reply": {
+                    "en": "Yes! Splash, splash!",
+                    "ja": "そう！ バシャ バシャ！"
+                  }
+                },
+                {
+                  "en": "It's eight o'clock. Bath time!",
+                  "ja": "8じ。おふろの じかん！",
+                  "reply": {
+                    "en": "Bubbles! Fun!",
+                    "ja": "あわ あわ！ たのしい！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Ding! You know all the times!",
+            "ja": "チン！ ぜんぶの じかんが わかったね！"
+          }
         }
       },
       "recap": {
@@ -8537,12 +10410,117 @@
         ],
         "aiTask": {
           "goalJa": "リコと、Wake up! / It's ～ o'clock. / It's bedtime. を つかって あさと よるの やりとりを しよう",
-          "starterEn": "Ring, ring! Wake up! It's seven o'clock!",
+          "starterEn": "Ring, ring! Wake up! What time is it?",
           "targetExpressions": [
             "It's ～ o'clock.",
             "Good morning.",
             "Good night."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Ring, ring! Wake up! What time is it?",
+                "ja": "リン リン！ おきて！ なんじ？"
+              },
+              "answers": [
+                {
+                  "en": "It's seven o'clock.",
+                  "ja": "7じだよ。",
+                  "reply": {
+                    "en": "Yes! Time to get up!",
+                    "ja": "そう！ おきる じかん！"
+                  }
+                },
+                {
+                  "en": "It's seven o'clock! Good morning!",
+                  "ja": "7じだ！ おはよう！",
+                  "reply": {
+                    "en": "Good morning! Time for breakfast!",
+                    "ja": "おはよう！ あさごはんの じかん！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Good morning! Did you sleep well?",
+                "ja": "おはよう！ よく ねた？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Good morning, Riko!",
+                  "ja": "うん！ おはよう、リコ！",
+                  "reply": {
+                    "en": "Great! Let's eat breakfast!",
+                    "ja": "よかった！ あさごはんを たべよう！"
+                  }
+                },
+                {
+                  "en": "No, I'm sleepy.",
+                  "ja": "ううん、ねむい。",
+                  "reply": {
+                    "en": "Oh! Wash your face!",
+                    "ja": "あら！ かおを あらって！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now it's night. Look at the clock! What time is it?",
+                "ja": "いまは よる。とけいを みて！ なんじ？"
+              },
+              "answers": [
+                {
+                  "en": "It's nine o'clock.",
+                  "ja": "9じだよ。",
+                  "reply": {
+                    "en": "Yes! It's bedtime.",
+                    "ja": "そう！ ねる じかんだね。"
+                  }
+                },
+                {
+                  "en": "It's nine o'clock! Bedtime!",
+                  "ja": "9じ！ ねる じかん！",
+                  "reply": {
+                    "en": "Brush your teeth!",
+                    "ja": "はを みがいてね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Time for bed! Good night!",
+                "ja": "ねる じかん！ おやすみ！"
+              },
+              "answers": [
+                {
+                  "en": "Good night.",
+                  "ja": "おやすみ。",
+                  "reply": {
+                    "en": "Good night! Sweet dreams!",
+                    "ja": "おやすみ！ いい ゆめを！"
+                  }
+                },
+                {
+                  "en": "Good night, Riko!",
+                  "ja": "おやすみ、リコ！",
+                  "reply": {
+                    "en": "Good night! Sleep tight!",
+                    "ja": "おやすみ！ ぐっすり ねてね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "See you in the morning!",
+            "ja": "また あさに あおうね！"
+          }
         }
       },
       "recap": {
@@ -9033,11 +11011,116 @@
         ],
         "aiTask": {
           "goalJa": "キコと、せかいの とけいを みて What time is it in ～? と きいたり こたえたり しよう",
-          "starterEn": "It's eight o'clock in Tokyo. It's morning! What time is it in London?",
+          "starterEn": "Look at the world clocks! It's eight o'clock in Tokyo. Now ask me about London!",
           "targetExpressions": [
             "What time is it?",
             "It's ～ o'clock."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look at the world clocks! It's eight o'clock in Tokyo. Now ask me about London!",
+                "ja": "せかいの とけいを みて！ とうきょうは 8じ。ロンドンの こと きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "What time is it in London?",
+                  "ja": "ロンドンは いま なんじ？",
+                  "reply": {
+                    "en": "It's eleven o'clock. It's night!",
+                    "ja": "11じ。よるだよ！"
+                  }
+                },
+                {
+                  "en": "What time is it in London, Kiko?",
+                  "ja": "キコ、ロンドンは いま なんじ？",
+                  "reply": {
+                    "en": "Let's look! Eleven o'clock at night!",
+                    "ja": "みてみよう！ よるの 11じ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now I ask you! Look at the Sydney clock. What time is it?",
+                "ja": "こんどは わたしが きくね！ シドニーの とけいを みて。なんじ？"
+              },
+              "answers": [
+                {
+                  "en": "It's ten o'clock.",
+                  "ja": "10じだよ。",
+                  "reply": {
+                    "en": "Yes! It's morning in Sydney!",
+                    "ja": "そう！ シドニーは あさだよ！"
+                  }
+                },
+                {
+                  "en": "It's ten o'clock! Good morning, Sydney!",
+                  "ja": "10じ！ おはよう、シドニー！",
+                  "reply": {
+                    "en": "Ha ha! Good morning!",
+                    "ja": "あはは！ おはよう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "In London, it's night. Is it dark?",
+                "ja": "ロンドンは よる。くらい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! It's night.",
+                  "ja": "うん！ よるだよ。",
+                  "reply": {
+                    "en": "Quiet! People are sleeping!",
+                    "ja": "しずかに！ みんな ねてるよ！"
+                  }
+                },
+                {
+                  "en": "Yes, it is! Good night, London!",
+                  "ja": "うん、くらい！ おやすみ、ロンドン！",
+                  "reply": {
+                    "en": "Ha ha! Good night!",
+                    "ja": "あはは！ おやすみ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now ask me about New York!",
+                "ja": "こんどは ニューヨークの こと きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "What time is it in New York?",
+                  "ja": "ニューヨークは いま なんじ？",
+                  "reply": {
+                    "en": "It's six o'clock. Dinner time!",
+                    "ja": "6じ。ばんごはんの じかん！"
+                  }
+                },
+                {
+                  "en": "What time is it in New York, Kiko?",
+                  "ja": "キコ、ニューヨークは いま なんじ？",
+                  "reply": {
+                    "en": "It's six o'clock! Yum, dinner!",
+                    "ja": "6じだよ！ ばんごはん、おいしそう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "The world is so big!",
+            "ja": "せかいって ひろいね！"
+          }
         }
       },
       "recap": {
@@ -9541,6 +11624,111 @@
             "It's ～ o'clock.",
             "It's ～ time."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Quiz time! Look at the clock. What time is it?",
+                "ja": "クイズの じかん！ とけいを みて。なんじ？"
+              },
+              "answers": [
+                {
+                  "en": "It's three o'clock.",
+                  "ja": "3じだよ。",
+                  "reply": {
+                    "en": "Right! One point!",
+                    "ja": "あたり！ 1てん！"
+                  }
+                },
+                {
+                  "en": "It's three o'clock! I know!",
+                  "ja": "3じ！ わかった！",
+                  "reply": {
+                    "en": "Right! You're fast!",
+                    "ja": "あたり！ はやいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Next! Is three o'clock snack time or bath time?",
+                "ja": "つぎ！ 3じは おやつの じかん？ おふろの じかん？"
+              },
+              "answers": [
+                {
+                  "en": "It's snack time!",
+                  "ja": "おやつの じかん！",
+                  "reply": {
+                    "en": "Right! Cookies!",
+                    "ja": "あたり！ クッキー！"
+                  }
+                },
+                {
+                  "en": "Snack time! I'm hungry!",
+                  "ja": "おやつの じかん！ おなか すいた！",
+                  "reply": {
+                    "en": "Me too! Let's eat!",
+                    "ja": "ぼくも！ たべよう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Next! Look at the clock. What time is it?",
+                "ja": "つぎ！ とけいを みて。なんじ？"
+              },
+              "answers": [
+                {
+                  "en": "It's twelve o'clock.",
+                  "ja": "12じだよ。",
+                  "reply": {
+                    "en": "Right! Lunchtime!",
+                    "ja": "あたり！ おひるごはんの じかん！"
+                  }
+                },
+                {
+                  "en": "It's twelve o'clock. It's lunchtime!",
+                  "ja": "12じ。おひるごはんの じかん！",
+                  "reply": {
+                    "en": "Right! Two points!",
+                    "ja": "あたり！ 2てん！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Last one! In London, it's nine at night. Is it lunchtime?",
+                "ja": "さいごの もんだい！ ロンドンは よるの 9じ。おひるごはんの じかん？"
+              },
+              "answers": [
+                {
+                  "en": "No! It's bedtime!",
+                  "ja": "ちがう！ ねる じかんだよ！",
+                  "reply": {
+                    "en": "Right! Good night, London!",
+                    "ja": "あたり！ おやすみ、ロンドン！"
+                  }
+                },
+                {
+                  "en": "No, it isn't. It's bath time!",
+                  "ja": "ううん、ちがう。おふろの じかん！",
+                  "reply": {
+                    "en": "Ha ha! Splash!",
+                    "ja": "あはは！ バシャッ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "You're a clock champion! Let's have a snack!",
+            "ja": "とけいの チャンピオンだね！ おやつに しよう！"
+          }
         }
       },
       "recap": {
@@ -10038,12 +12226,117 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、Do you have ～? で ぶんぼうぐを かりたり、Yes, I do. / No, I don't. で こたえたり しよう",
-          "starterEn": "I want to draw a picture. Do you have a pen?",
+          "starterEn": "I want to draw a rabbit. Do you have a pen?",
           "targetExpressions": [
             "Do you have ～?",
             "Yes, I do.",
             "No, I don't."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "I want to draw a rabbit. Do you have a pen?",
+                "ja": "うさぎを かきたいな。ペン もってる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, I do. Here you are.",
+                  "ja": "うん、もってる。はい、どうぞ。",
+                  "reply": {
+                    "en": "Thank you!",
+                    "ja": "ありがとう！"
+                  }
+                },
+                {
+                  "en": "No, I don't. Sorry.",
+                  "ja": "ううん、もってない。ごめんね。",
+                  "reply": {
+                    "en": "That's OK!",
+                    "ja": "だいじょうぶ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Do you have an eraser?",
+                "ja": "けしゴム もってる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, I do! A pink eraser.",
+                  "ja": "うん、もってる！ ピンクの けしゴム。",
+                  "reply": {
+                    "en": "Cute! Thank you!",
+                    "ja": "かわいい！ ありがとう！"
+                  }
+                },
+                {
+                  "en": "No, I don't. I have a pencil.",
+                  "ja": "ううん、もってない。えんぴつは あるよ。",
+                  "reply": {
+                    "en": "OK! That's fine.",
+                    "ja": "わかった！ だいじょうぶ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "You need a ruler. Now you ask me!",
+                "ja": "じょうぎが いるよね。こんどは きみが きいて！"
+              },
+              "answers": [
+                {
+                  "en": "Do you have a ruler?",
+                  "ja": "じょうぎ もってる？",
+                  "reply": {
+                    "en": "Yes, I do. Here you are.",
+                    "ja": "うん、もってる。はい、どうぞ。"
+                  }
+                },
+                {
+                  "en": "Do you have a ruler, Haru?",
+                  "ja": "ハル、じょうぎ もってる？",
+                  "reply": {
+                    "en": "No, I don't. Sorry!",
+                    "ja": "ううん、もってない。ごめんね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! My rabbit! Do you like it?",
+                "ja": "みて！ ぼくの うさぎ！ すき？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, I do! It's cute!",
+                  "ja": "うん、すき！ かわいい！",
+                  "reply": {
+                    "en": "Thank you!",
+                    "ja": "ありがとう！"
+                  }
+                },
+                {
+                  "en": "Yes, I do! Big ears!",
+                  "ja": "うん、すき！ みみが おおきい！",
+                  "reply": {
+                    "en": "Ha ha! Hop, hop!",
+                    "ja": "あはは！ ぴょん ぴょん！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thanks for helping me draw!",
+            "ja": "えを かくのを てつだって くれて ありがとう！"
+          }
         }
       },
       "recap": {
@@ -10542,11 +12835,124 @@
         ],
         "aiTask": {
           "goalJa": "リコと、I have ～. / I don't have ～. で もっている ぶんぼうぐを つたえよう",
-          "starterEn": "Let's make puppets! I have scissors. Do you have a glue stick?",
+          "starterEn": "Let's make puppets! I have scissors and glue. What do you have?",
           "targetExpressions": [
             "I have ～.",
             "I don't have ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's make puppets! I have scissors and glue. What do you have?",
+                "ja": "パペットを つくろう！ わたしは はさみと のりが あるよ。あなたは なにが ある？"
+              },
+              "answers": [
+                {
+                  "en": "I have a marker.",
+                  "ja": "マーカーが あるよ。",
+                  "reply": {
+                    "en": "Great! Let's draw faces!",
+                    "ja": "いいね！ かおを かこう！"
+                  }
+                },
+                {
+                  "en": "I have a ruler.",
+                  "ja": "じょうぎが あるよ。",
+                  "reply": {
+                    "en": "Good! Let's draw lines!",
+                    "ja": "いいね！ せんを ひこう！"
+                  }
+                },
+                {
+                  "en": "I have 〇〇.",
+                  "ja": "〇〇 が あるよ。",
+                  "reply": {
+                    "en": "OK! Let's use it!",
+                    "ja": "わかった！ つかおう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Do you have scissors?",
+                "ja": "はさみは ある？"
+              },
+              "answers": [
+                {
+                  "en": "No. I don't have scissors.",
+                  "ja": "ううん。はさみは ない。",
+                  "reply": {
+                    "en": "Let's share my scissors!",
+                    "ja": "わたしの はさみを いっしょに つかおう！"
+                  }
+                },
+                {
+                  "en": "Yes! I have scissors.",
+                  "ja": "うん！ はさみ あるよ。",
+                  "reply": {
+                    "en": "Great! Let's cut!",
+                    "ja": "いいね！ きろう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now tell me about your pencil case!",
+                "ja": "こんどは ふでばこの こと おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "I have a pencil. I don't have crayons.",
+                  "ja": "えんぴつは ある。クレヨンは ない。",
+                  "reply": {
+                    "en": "Here, use my crayons!",
+                    "ja": "はい、わたしの クレヨンを つかって！"
+                  }
+                },
+                {
+                  "en": "I have crayons. I don't have a pen.",
+                  "ja": "クレヨンは ある。ペンは ない。",
+                  "reply": {
+                    "en": "OK! Crayons are fine!",
+                    "ja": "わかった！ クレヨンで いいよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! My puppet is a rabbit! What's your puppet?",
+                "ja": "みて！ わたしの パペットは うさぎ！ あなたの パペットは？"
+              },
+              "answers": [
+                {
+                  "en": "It's a cat. Meow!",
+                  "ja": "ねこだよ。ニャー！",
+                  "reply": {
+                    "en": "Meow! So cute!",
+                    "ja": "ニャー！ かわいい！"
+                  }
+                },
+                {
+                  "en": "It's a dog. Woof!",
+                  "ja": "いぬだよ。ワン！",
+                  "reply": {
+                    "en": "Woof, woof! Hello, puppy!",
+                    "ja": "ワン ワン！ こんにちは、わんちゃん！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Our puppets are so cute!",
+            "ja": "パペット、かわいいね！"
+          }
         }
       },
       "recap": {
@@ -11042,11 +13448,132 @@
         ],
         "aiTask": {
           "goalJa": "キコと、じぶんの ふでばこ（えでも OK）を This is my pencil case. I have ～. で しょうかいしよう",
-          "starterEn": "This is my pencil case. I have a pencil and an eraser. What's in your pencil case?",
+          "starterEn": "This is my pencil case. It's a cactus! Your turn!",
           "targetExpressions": [
             "This is my ～.",
             "I have ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "This is my pencil case. It's a cactus! Your turn!",
+                "ja": "これが わたしの ふでばこ。サボテンだよ！ きみの ばん！"
+              },
+              "answers": [
+                {
+                  "en": "This is my pencil case. It's blue.",
+                  "ja": "これが ふでばこ。あおいよ。",
+                  "reply": {
+                    "en": "Nice! Blue is cool!",
+                    "ja": "いいね！ あお、かっこいい！"
+                  }
+                },
+                {
+                  "en": "This is my pencil case. It's a car!",
+                  "ja": "これが ふでばこ。くるまだよ！",
+                  "reply": {
+                    "en": "A car! Vroom!",
+                    "ja": "くるま！ ブーン！"
+                  }
+                },
+                {
+                  "en": "This is my 〇〇.",
+                  "ja": "これが 〇〇 だよ。",
+                  "reply": {
+                    "en": "Wow! Cool!",
+                    "ja": "わあ！ かっこいい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So cute! What's in your pencil case?",
+                "ja": "かわいい！ ふでばこに なにが はいってる？"
+              },
+              "answers": [
+                {
+                  "en": "I have a pencil and an eraser.",
+                  "ja": "えんぴつと けしゴムが あるよ。",
+                  "reply": {
+                    "en": "Me too!",
+                    "ja": "わたしも！"
+                  }
+                },
+                {
+                  "en": "I have crayons.",
+                  "ja": "クレヨンが あるよ。",
+                  "reply": {
+                    "en": "Wow! So many colors!",
+                    "ja": "わあ！ いろが いっぱい！"
+                  }
+                },
+                {
+                  "en": "I have 〇〇.",
+                  "ja": "〇〇 が あるよ。",
+                  "reply": {
+                    "en": "Nice!",
+                    "ja": "いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! I have a stapler. Do you have a stapler?",
+                "ja": "みて！ ホッチキスが あるよ。きみは ホッチキス もってる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, I do. I have a stapler.",
+                  "ja": "うん。ホッチキス あるよ。",
+                  "reply": {
+                    "en": "Let's staple our pictures!",
+                    "ja": "えを ホッチキスで とめよう！"
+                  }
+                },
+                {
+                  "en": "No, I don't. I have a sharpener.",
+                  "ja": "ううん。えんぴつけずりが あるよ。",
+                  "reply": {
+                    "en": "Cool! Let's use it!",
+                    "ja": "いいね！ つかおう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now show me your favorite pencil!",
+                "ja": "こんどは おきにいりの えんぴつを みせて！"
+              },
+              "answers": [
+                {
+                  "en": "This is my pencil. It's green.",
+                  "ja": "これが えんぴつ。みどりだよ。",
+                  "reply": {
+                    "en": "Pretty! Green like a frog!",
+                    "ja": "きれい！ カエルみたいな みどり！"
+                  }
+                },
+                {
+                  "en": "This is my pencil. It's short.",
+                  "ja": "これが えんぴつ。みじかいよ。",
+                  "reply": {
+                    "en": "Ha ha! You use it a lot!",
+                    "ja": "あはは！ いっぱい つかってるんだね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Showing pencil cases is fun!",
+            "ja": "ふでばこ みせっこ、たのしいね！"
+          }
         }
       },
       "recap": {
@@ -11539,11 +14066,116 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと、How many ～? と きいたり、I have ～. で かずと いっしょに こたえたり しよう（ふたつ いじょうは s を つける）",
-          "starterEn": "Let's draw pumpkins! I have three pencils. How many pencils do you have?",
+          "starterEn": "Let's draw pumpkins! How many pencils do you have?",
           "targetExpressions": [
             "I have ～.",
             "How many ～?"
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's draw pumpkins! How many pencils do you have?",
+                "ja": "かぼちゃを かこう！ えんぴつは なんぼん ある？"
+              },
+              "answers": [
+                {
+                  "en": "I have three pencils.",
+                  "ja": "えんぴつが 3ぼん あるよ。",
+                  "reply": {
+                    "en": "Three! Great!",
+                    "ja": "3ぼん！ いいね！"
+                  }
+                },
+                {
+                  "en": "I have one pencil.",
+                  "ja": "えんぴつが 1ぽん あるよ。",
+                  "reply": {
+                    "en": "Me too! Mine is in my pocket!",
+                    "ja": "ぼくも！ ポケットに あるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me about crayons!",
+                "ja": "こんどは クレヨンの こと きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "How many crayons?",
+                  "ja": "クレヨンは なんぼん？",
+                  "reply": {
+                    "en": "Twelve! Orange, yellow, green...",
+                    "ja": "12ほん！ オレンジ、きいろ、みどり…"
+                  }
+                },
+                {
+                  "en": "How many crayons do you have?",
+                  "ja": "クレヨンは なんぼん ある？",
+                  "reply": {
+                    "en": "I have twelve crayons!",
+                    "ja": "クレヨンは 12ほん あるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's draw! How many pumpkins do you have?",
+                "ja": "かこう！ かぼちゃは いくつ かいた？"
+              },
+              "answers": [
+                {
+                  "en": "I have two pumpkins.",
+                  "ja": "かぼちゃが 2こ。",
+                  "reply": {
+                    "en": "Two! Color them orange!",
+                    "ja": "2こ！ オレンジに ぬろう！"
+                  }
+                },
+                {
+                  "en": "I have five pumpkins!",
+                  "ja": "かぼちゃが 5こ！",
+                  "reply": {
+                    "en": "Five! So many!",
+                    "ja": "5こ！ いっぱい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now ask me about my pumpkins!",
+                "ja": "こんどは ぼくの かぼちゃの こと きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "How many pumpkins?",
+                  "ja": "かぼちゃは いくつ？",
+                  "reply": {
+                    "en": "I have one big pumpkin!",
+                    "ja": "おおきな かぼちゃが 1こ！"
+                  }
+                },
+                {
+                  "en": "How many pumpkins do you have?",
+                  "ja": "かぼちゃは いくつ ある？",
+                  "reply": {
+                    "en": "One! A big, big pumpkin!",
+                    "ja": "1こ！ おおきな おおきな かぼちゃ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Our pumpkin pictures are great!",
+            "ja": "かぼちゃの え、すてきだね！"
+          }
         }
       },
       "recap": {
@@ -12041,13 +14673,118 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、Do you have a red pen? のように いろと ぶんぼうぐで かしかりの やりとりを しよう",
-          "starterEn": "Let's make a poster! Do you have a red pen?",
+          "starterEn": "Let's make a picnic poster! Do you have a red pen?",
           "targetExpressions": [
             "Do you have ～?",
             "Yes, I do.",
             "No, I don't.",
             "Here you are."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's make a picnic poster! Do you have a red pen?",
+                "ja": "ピクニックの ポスターを つくろう！ あかい ペン もってる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, I do. Here you are.",
+                  "ja": "うん、もってる。はい、どうぞ。",
+                  "reply": {
+                    "en": "Thank you!",
+                    "ja": "ありがとう！"
+                  }
+                },
+                {
+                  "en": "No, I don't. Sorry.",
+                  "ja": "ううん、もってない。ごめんね。",
+                  "reply": {
+                    "en": "That's OK!",
+                    "ja": "だいじょうぶ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "You need a blue pencil. Now you ask me!",
+                "ja": "あおい えんぴつが いるよね。こんどは きみが きいて！"
+              },
+              "answers": [
+                {
+                  "en": "Do you have a blue pencil?",
+                  "ja": "あおい えんぴつ もってる？",
+                  "reply": {
+                    "en": "Yes, I do. Here you are.",
+                    "ja": "うん、もってる。はい、どうぞ。"
+                  }
+                },
+                {
+                  "en": "Do you have a blue pencil, Haru?",
+                  "ja": "ハル、あおい えんぴつ もってる？",
+                  "reply": {
+                    "en": "Yes, I do! Here you are!",
+                    "ja": "うん、もってる！ はい、どうぞ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Do you have a yellow marker?",
+                "ja": "きいろい マーカー もってる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, I do. Here's a yellow marker.",
+                  "ja": "うん、もってる。きいろい マーカー、どうぞ。",
+                  "reply": {
+                    "en": "Thank you! Let's draw the sun!",
+                    "ja": "ありがとう！ たいようを かこう！"
+                  }
+                },
+                {
+                  "en": "No, I don't. I have a magnet.",
+                  "ja": "ううん、もってない。じしゃくは あるよ。",
+                  "reply": {
+                    "en": "A magnet? Ha ha! It can hold our poster!",
+                    "ja": "じしゃく？ あはは！ ポスターを とめられるね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! Our poster! Do you like it?",
+                "ja": "みて！ ぼくたちの ポスター！ すき？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, I do!",
+                  "ja": "うん、すき！",
+                  "reply": {
+                    "en": "Yay! Let's put it on the wall!",
+                    "ja": "やった！ かべに はろう！"
+                  }
+                },
+                {
+                  "en": "Yes, I do! The sun is pretty!",
+                  "ja": "うん、すき！ たいようが きれい！",
+                  "reply": {
+                    "en": "Thank you!",
+                    "ja": "ありがとう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's have a picnic soon!",
+            "ja": "はやく ピクニック したいね！"
+          }
         }
       },
       "recap": {
@@ -12542,12 +15279,133 @@
         ],
         "aiTask": {
           "goalJa": "キコと、じぶんの あさを じこく・あいさつ・てんき・すきな あさごはんで しょうかいしよう",
-          "starterEn": "Good morning! It's seven o'clock. It's breakfast time! How's the weather?",
+          "starterEn": "Good morning! Let's make a morning video! What time is it?",
           "targetExpressions": [
             "Good morning.",
             "It's ～ o'clock.",
             "It's ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Good morning! Let's make a morning video! What time is it?",
+                "ja": "おはよう！ あさの ビデオを つくろう！ なんじ？"
+              },
+              "answers": [
+                {
+                  "en": "It's seven o'clock.",
+                  "ja": "7じだよ。",
+                  "reply": {
+                    "en": "Seven o'clock! Time to get up!",
+                    "ja": "7じ！ おきる じかん！"
+                  }
+                },
+                {
+                  "en": "Good morning! It's seven o'clock.",
+                  "ja": "おはよう！ 7じだよ。",
+                  "reply": {
+                    "en": "Good morning! Let's start the video!",
+                    "ja": "おはよう！ ビデオを はじめよう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Open the curtains! How's the weather?",
+                "ja": "カーテンを あけて！ てんきは どう？"
+              },
+              "answers": [
+                {
+                  "en": "It's sunny!",
+                  "ja": "はれ！",
+                  "reply": {
+                    "en": "Sunshine! Nice!",
+                    "ja": "おひさまだ！ いいね！"
+                  }
+                },
+                {
+                  "en": "It's cloudy.",
+                  "ja": "くもり。",
+                  "reply": {
+                    "en": "That's OK! Let's smile!",
+                    "ja": "だいじょうぶ！ にっこり しよう！"
+                  }
+                },
+                {
+                  "en": "It's rainy.",
+                  "ja": "あめ。",
+                  "reply": {
+                    "en": "Let's listen to the rain!",
+                    "ja": "あめの おとを きこう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "It's breakfast time! What do you like?",
+                "ja": "あさごはんの じかん！ なにが すき？"
+              },
+              "answers": [
+                {
+                  "en": "I like toast and juice.",
+                  "ja": "トーストと ジュースが すき。",
+                  "reply": {
+                    "en": "Yum! Me too!",
+                    "ja": "おいしいよね！ わたしも！"
+                  }
+                },
+                {
+                  "en": "I like rice and eggs.",
+                  "ja": "ごはんと たまごが すき。",
+                  "reply": {
+                    "en": "Yummy! Good breakfast!",
+                    "ja": "おいしそう！ いい あさごはん！"
+                  }
+                },
+                {
+                  "en": "I like 〇〇.",
+                  "ja": "〇〇 が すき。",
+                  "reply": {
+                    "en": "Yum!",
+                    "ja": "おいしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now say good morning to the camera!",
+                "ja": "こんどは カメラに おはようって いって！"
+              },
+              "answers": [
+                {
+                  "en": "Good morning!",
+                  "ja": "おはよう！",
+                  "reply": {
+                    "en": "Nice! Big smile!",
+                    "ja": "いいね！ にっこり！"
+                  }
+                },
+                {
+                  "en": "Good morning, everyone! It's a sunny day!",
+                  "ja": "みんな、おはよう！ いい てんきだよ！",
+                  "reply": {
+                    "en": "Great video!",
+                    "ja": "すてきな ビデオ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a nice morning video!",
+            "ja": "すてきな あさの ビデオだね！"
+          }
         }
       },
       "recap": {
@@ -13053,12 +15911,125 @@
         ],
         "aiTask": {
           "goalJa": "キコと、ごごに する ことを Good afternoon. / It's ～ o'clock. / Let's play ～. で しょうかいしよう",
-          "starterEn": "Good afternoon! It's three o'clock. It's snack time! Let's play after snack.",
+          "starterEn": "Good afternoon! Look at the clock. What time is it?",
           "targetExpressions": [
             "Good afternoon.",
             "It's ～ o'clock.",
             "Let's play ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Good afternoon! Look at the clock. What time is it?",
+                "ja": "こんにちは！ とけいを みて。なんじ？"
+              },
+              "answers": [
+                {
+                  "en": "It's three o'clock.",
+                  "ja": "3じだよ。",
+                  "reply": {
+                    "en": "Snack time! Yummy cookies!",
+                    "ja": "おやつの じかん！ おいしい クッキー！"
+                  }
+                },
+                {
+                  "en": "Good afternoon! It's three o'clock.",
+                  "ja": "こんにちは！ 3じだよ。",
+                  "reply": {
+                    "en": "Good afternoon! Cookie time!",
+                    "ja": "こんにちは！ クッキーの じかん！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Yum! Now let's play! What do you want to play?",
+                "ja": "おいしかった！ さあ あそぼう！ なにを して あそびたい？"
+              },
+              "answers": [
+                {
+                  "en": "Let's play soccer.",
+                  "ja": "サッカー しよう。",
+                  "reply": {
+                    "en": "Yes, let's! I have a ball!",
+                    "ja": "うん、そうしよう！ ボール あるよ！"
+                  }
+                },
+                {
+                  "en": "Let's play tag.",
+                  "ja": "おにごっこ しよう。",
+                  "reply": {
+                    "en": "Yes, let's! You're it!",
+                    "ja": "うん、そうしよう！ きみが おにね！"
+                  }
+                },
+                {
+                  "en": "Let's play 〇〇.",
+                  "ja": "〇〇 しよう。",
+                  "reply": {
+                    "en": "Yes, let's!",
+                    "ja": "うん、そうしよう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at the flowers in the park! What color are they?",
+                "ja": "こうえんの おはなを みて！ なにいろ？"
+              },
+              "answers": [
+                {
+                  "en": "They're yellow!",
+                  "ja": "きいろ！",
+                  "reply": {
+                    "en": "So pretty!",
+                    "ja": "きれい！"
+                  }
+                },
+                {
+                  "en": "Red and pink!",
+                  "ja": "あかと ピンク！",
+                  "reply": {
+                    "en": "Beautiful!",
+                    "ja": "すてき！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Whew! I'm tired. Let's drink water. Here you are.",
+                "ja": "ふう！ つかれた。みずを のもう。はい、どうぞ。"
+              },
+              "answers": [
+                {
+                  "en": "Thank you!",
+                  "ja": "ありがとう！",
+                  "reply": {
+                    "en": "You're welcome! Gulp, gulp!",
+                    "ja": "どういたしまして！ ごく ごく！"
+                  }
+                },
+                {
+                  "en": "Thanks, Kiko!",
+                  "ja": "ありがとう、キコ！",
+                  "reply": {
+                    "en": "You're welcome!",
+                    "ja": "どういたしまして！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a fun afternoon!",
+            "ja": "たのしい ごごだったね！"
+          }
         }
       },
       "recap": {
@@ -13560,11 +16531,132 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと、すきな ようびと その ひに する ことを I like ～. / I play ～ on ～. で つたえよう",
-          "starterEn": "This is my week. I like Saturdays. I play tennis on Saturdays. Which day do you like?",
+          "starterEn": "This is my week! I like Saturdays. What day do you like?",
           "targetExpressions": [
             "I like ～.",
             "I play ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "This is my week! I like Saturdays. What day do you like?",
+                "ja": "ぼくの 1しゅうかんだよ！ ぼくは どようびが すき。きみは なんようびが すき？"
+              },
+              "answers": [
+                {
+                  "en": "I like Saturdays, too!",
+                  "ja": "わたしも どようびが すき！",
+                  "reply": {
+                    "en": "Yay! Saturday friends!",
+                    "ja": "やった！ どようび なかま！"
+                  }
+                },
+                {
+                  "en": "I like Fridays.",
+                  "ja": "きんようびが すき。",
+                  "reply": {
+                    "en": "Fridays are fun!",
+                    "ja": "きんようび、たのしいよね！"
+                  }
+                },
+                {
+                  "en": "I like 〇〇.",
+                  "ja": "〇〇 が すき。",
+                  "reply": {
+                    "en": "Nice!",
+                    "ja": "いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I play tennis on Saturdays. Your turn!",
+                "ja": "ぼくは どようびに テニスを するよ。きみの ばん！"
+              },
+              "answers": [
+                {
+                  "en": "I play soccer on Sundays.",
+                  "ja": "にちようびに サッカーを するよ。",
+                  "reply": {
+                    "en": "Cool! Kick, kick!",
+                    "ja": "かっこいい！ キック、キック！"
+                  }
+                },
+                {
+                  "en": "I play the piano on Mondays.",
+                  "ja": "げつようびに ピアノを ひくよ。",
+                  "reply": {
+                    "en": "Wow! Play for me!",
+                    "ja": "すごい！ きかせてね！"
+                  }
+                },
+                {
+                  "en": "I play 〇〇.",
+                  "ja": "〇〇 を するよ。",
+                  "reply": {
+                    "en": "Fun!",
+                    "ja": "たのしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Do you like dance?",
+                "ja": "ダンスは すき？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, I do! I like dance.",
+                  "ja": "うん、すき！ ダンス すき。",
+                  "reply": {
+                    "en": "Me too! Let's dance!",
+                    "ja": "ぼくも！ おどろう！"
+                  }
+                },
+                {
+                  "en": "No, I don't. I like art.",
+                  "ja": "ううん、すきじゃない。ずこうが すき。",
+                  "reply": {
+                    "en": "Art is fun, too!",
+                    "ja": "ずこうも たのしいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I like every day! Do you like Mondays?",
+                "ja": "ぼくは まいにち すき！ きみは げつようび すき？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, I do! I play soccer on Mondays.",
+                  "ja": "うん、すき！ げつようびに サッカーを するよ。",
+                  "reply": {
+                    "en": "Fun!",
+                    "ja": "たのしそう！"
+                  }
+                },
+                {
+                  "en": "No, I don't. I like Sundays.",
+                  "ja": "ううん、すきじゃない。にちようびが すき。",
+                  "reply": {
+                    "en": "Ha ha! Sleepy Sundays!",
+                    "ja": "あはは！ のんびり にちようび！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a fun week!",
+            "ja": "たのしい 1しゅうかんだね！"
+          }
         }
       },
       "recap": {
@@ -14072,12 +17164,125 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、ようびと じこくを いって、Do you have ～? / I have ～. で もちものを たしかめよう",
-          "starterEn": "Good morning! It's Monday. Do you have your pencil case?",
+          "starterEn": "Good morning! It's Monday. Do you have your homework?",
           "targetExpressions": [
             "Do you have ～?",
             "I have ～.",
             "Yes, I do."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Good morning! It's Monday. Do you have your homework?",
+                "ja": "おはよう！ げつようびだよ。しゅくだい もってる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, I do.",
+                  "ja": "うん、もってる。",
+                  "reply": {
+                    "en": "Great! Put it in your bag!",
+                    "ja": "よし！ かばんに いれてね！"
+                  }
+                },
+                {
+                  "en": "Yes, I do! It's in my bag.",
+                  "ja": "うん、もってる！ かばんに あるよ。",
+                  "reply": {
+                    "en": "Good!",
+                    "ja": "いいね！"
+                  }
+                },
+                {
+                  "en": "No, I don't! Oh no!",
+                  "ja": "ううん、もってない！ たいへん！",
+                  "reply": {
+                    "en": "Look! It's on the table!",
+                    "ja": "みて！ テーブルの うえに あるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Do you have your textbook?",
+                "ja": "きょうかしょ もってる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, I do. I have my textbook.",
+                  "ja": "うん、もってる。きょうかしょ あるよ。",
+                  "reply": {
+                    "en": "Good!",
+                    "ja": "よし！"
+                  }
+                },
+                {
+                  "en": "Yes! I have my textbook and a notebook.",
+                  "ja": "うん！ きょうかしょと ノートが あるよ。",
+                  "reply": {
+                    "en": "Great! You're ready!",
+                    "ja": "いいね！ じゅんび ばっちり！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me! Ask about my pencil case.",
+                "ja": "こんどは きみが きいて！ ぼくの ふでばこの こと きいてみて。"
+              },
+              "answers": [
+                {
+                  "en": "Do you have your pencil case?",
+                  "ja": "ふでばこ もってる？",
+                  "reply": {
+                    "en": "Yes, I do! Here it is!",
+                    "ja": "うん、もってる！ ほら！"
+                  }
+                },
+                {
+                  "en": "Do you have your pencil case, Haru?",
+                  "ja": "ハル、ふでばこ もってる？",
+                  "reply": {
+                    "en": "Hmm... Yes! It's in my bag!",
+                    "ja": "うーん… あった！ かばんの なか！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "It's eight o'clock! Time for school! Are you ready?",
+                "ja": "8じだ！ がっこうの じかん！ じゅんび できた？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Let's go!",
+                  "ja": "うん！ いこう！",
+                  "reply": {
+                    "en": "Let's go!",
+                    "ja": "いこう！"
+                  }
+                },
+                {
+                  "en": "Yes! I have my bag and shoes!",
+                  "ja": "うん！ かばんと くつ、ある！",
+                  "reply": {
+                    "en": "Great! Let's go!",
+                    "ja": "よし！ いこう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's go to school!",
+            "ja": "がっこうへ いこう！"
+          }
         }
       },
       "recap": {
@@ -14578,12 +17783,141 @@
         ],
         "aiTask": {
           "goalJa": "リコと、ワールド5の ことばで「わたしの 1しゅうかん」を はっぴょうしよう（あいさつ・すきな ようび・てんき・じこく。なまえは ニックネームでも OK）",
-          "starterEn": "Good morning! It's presentation day! I'm Riko. I like Fridays. Your turn!",
+          "starterEn": "Good morning! It's presentation day! Are you ready?",
           "targetExpressions": [
             "Good morning.",
             "I like ～.",
             "It's ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Good morning! It's presentation day! Are you ready?",
+                "ja": "おはよう！ きょうは はっぴょうの ひ！ じゅんび できた？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Good morning!",
+                  "ja": "うん！ おはよう！",
+                  "reply": {
+                    "en": "Good morning! Let's start!",
+                    "ja": "おはよう！ はじめよう！"
+                  }
+                },
+                {
+                  "en": "Yes, I'm ready! Good morning, Riko!",
+                  "ja": "うん、できた！ おはよう、リコ！",
+                  "reply": {
+                    "en": "Good morning! You can do it!",
+                    "ja": "おはよう！ きみなら できる！"
+                  }
+                },
+                {
+                  "en": "I'm nervous!",
+                  "ja": "どきどきする！",
+                  "reply": {
+                    "en": "Don't worry! I'm here!",
+                    "ja": "だいじょうぶ！ わたしが いるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I like Fridays. Your turn!",
+                "ja": "わたしは きんようびが すき。きみの ばん！"
+              },
+              "answers": [
+                {
+                  "en": "I like Saturdays.",
+                  "ja": "どようびが すき。",
+                  "reply": {
+                    "en": "Saturdays are fun!",
+                    "ja": "どようび、たのしいよね！"
+                  }
+                },
+                {
+                  "en": "I like Sundays.",
+                  "ja": "にちようびが すき。",
+                  "reply": {
+                    "en": "Me too! No school!",
+                    "ja": "わたしも！ がっこう おやすみ！"
+                  }
+                },
+                {
+                  "en": "I like 〇〇.",
+                  "ja": "〇〇 が すき。",
+                  "reply": {
+                    "en": "Nice!",
+                    "ja": "いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look outside! How's the weather?",
+                "ja": "そとを みて！ てんきは どう？"
+              },
+              "answers": [
+                {
+                  "en": "It's sunny.",
+                  "ja": "はれだよ。",
+                  "reply": {
+                    "en": "Let's play tag later!",
+                    "ja": "あとで おにごっこ しよう！"
+                  }
+                },
+                {
+                  "en": "It's rainy.",
+                  "ja": "あめだよ。",
+                  "reply": {
+                    "en": "Let's play cards inside!",
+                    "ja": "なかで カードで あそぼう！"
+                  }
+                },
+                {
+                  "en": "It's cloudy.",
+                  "ja": "くもりだよ。",
+                  "reply": {
+                    "en": "That's OK! Let's play anyway!",
+                    "ja": "だいじょうぶ！ それでも あそぼう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Last question! Look at the clock. What time is it?",
+                "ja": "さいごの しつもん！ とけいを みて。なんじ？"
+              },
+              "answers": [
+                {
+                  "en": "It's ten o'clock.",
+                  "ja": "10じだよ。",
+                  "reply": {
+                    "en": "Ten o'clock! Let's play!",
+                    "ja": "10じ！ あそぼう！"
+                  }
+                },
+                {
+                  "en": "It's three o'clock. It's snack time!",
+                  "ja": "3じ。おやつの じかん！",
+                  "reply": {
+                    "en": "Yum! Let's eat!",
+                    "ja": "おいしそう！ たべよう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Great presentation! You did it!",
+            "ja": "すばらしい はっぴょう！ よく できたね！"
+          }
         }
       },
       "recap": {

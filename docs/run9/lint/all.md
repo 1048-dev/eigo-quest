@@ -2,8 +2,8 @@
 
 - 日付: 2026-12-04
 - はんい: レッスン 1〜1200 ＋ としょかん ＋ 力だめし ＋ アプリの 文字（src・worksheets。フレーズブックだけ）（`npm run english:lint --`）
-- しらべた 文字列: 165367（1675 ユニット）
-- 結果: **error 0 / warn 458 / info 305**
+- しらべた 文字列: 167549（1675 ユニット）
+- 結果: **error 0 / warn 459 / info 330**
 
 ルールの いみは docs/english-style-guide.md §11。
 
@@ -12,9 +12,9 @@
 | capitalization | 0 | 3 | 0 |
 | contraction | 0 | 0 | 85 |
 | grammar-habit | 0 | 4 | 0 |
-| inconsistent-form | 0 | 16 | 0 |
-| lets-overuse | 0 | 0 | 67 |
-| near-duplicate | 0 | 0 | 6 |
+| inconsistent-form | 0 | 17 | 0 |
+| lets-overuse | 0 | 0 | 89 |
+| near-duplicate | 0 | 0 | 9 |
 | please-command | 0 | 0 | 17 |
 | punctuation | 0 | 325 | 0 |
 | sentence-length | 0 | 36 | 0 |
@@ -1940,32 +1940,106 @@
 ### L0116 — My Poster
 - **info** lets-overuse `(lesson)` — 8 "Let's" in one lesson (aim ≤ 3)
 
+### L0122 — Hello Around the World
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0126 — How's the Weather Today?
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
 ### L0127 — Let's Play Tag!
-- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+- **info** lets-overuse `(lesson)` — 9 "Let's" in one lesson (aim ≤ 3)
 
 ### L0128 — Rainy Day Games
-- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+- **info** lets-overuse `(lesson)` — 11 "Let's" in one lesson (aim ≤ 3)
 
 ### L0129 — Hot Day, Cold Day
-- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+- **info** lets-overuse `(lesson)` — 8 "Let's" in one lesson (aim ≤ 3)
 
 ### L0130 — Rainy Day Plans
-- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+- **info** lets-overuse `(lesson)` — 14 "Let's" in one lesson (aim ≤ 3)
+
+### L0132 — Friday, Saturday, Sunday
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
 ### L0134 — Let's Play on Saturday!
-- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+- **info** lets-overuse `(lesson)` — 11 "Let's" in one lesson (aim ≤ 3)
 
 ### L0135 — Our Weekly Schedule
-- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+- **info** lets-overuse `(lesson)` — 11 "Let's" in one lesson (aim ≤ 3)
 
 ### L0142 — I Have a Ruler.
+- **info** lets-overuse `(lesson)` — 10 "Let's" in one lesson (aim ≤ 3)
+
+### L0144 — How Many Pencils?
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0145 — Sharing School Supplies
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L0146 — My Morning
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
 ### L0147 — My Afternoon
-- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L0149 — Ready for School!
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
 
 ### L0150 — World 5 Grand Review
+- **info** lets-overuse `(lesson)` — 10 "Let's" in one lesson (aim ≤ 3)
+
+### L0152 — Small Letters n to z
+- **info** near-duplicate `(lesson)` — lines differ by 1–2 letters (typo?)  
+  > Is this p or q? / Is this b or d?
+- **info** near-duplicate `(lesson)` — lines differ by 1–2 letters (typo?)  
+  > Is this p or q? / Is this m or n?
+- **info** near-duplicate `(lesson)` — lines differ by 1–2 letters (typo?)  
+  > Is this b or d? / Is this m or n?
+
+### L0153 — Look at the Sign!
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L0154 — Letters Around Town
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0155 — Town Sign Hunt
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0159 — My Dream Parfait
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0161 — This Is Our School
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0171 — First, Then
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L0177 — My School Day
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0179 — Let's Practice Together!
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0180 — World 6 Grand Review
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0181 — Hello, New Friends!
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0189 — A Birthday Wish
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0192 — What Do You Have on Monday?
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0193 — I Have Math and Art
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0205 — Town Interview
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0209 — Speech Rehearsal
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
 ### L0218 — How Much Is It?
 - **info** near-duplicate `(lesson)` — lines differ by 1–2 letters (typo?)  
@@ -2021,11 +2095,12 @@
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ## 書きかたの ゆれ（はんい ぜんたい）
-- "thank you" ×35 (L0007, L0010, L0019, …) vs "thank-you" ×1 (L0569)
+- "riko" ×57 (L0003, L0012, L0014, …) vs "r-I-K-O" ×2 (L0182, L0185)
+- "thank you" ×43 (L0007, L0010, L0019, …) vs "thank-you" ×1 (L0569)
 - "hmm. Yes, I do" ×1 (L0020) vs "hmm. yes, I do" ×1 (L0088)
 - "beep, beep" ×1 (L0104) vs "beep beep" ×1 (L0498)
 - "say thank you and bow" ×4 (L0145, L0160, L0380, …) vs "say, "Thank you!" and bow" ×1 (L0633)
-- "once upon a time" ×3 (L0174, L0654, story:s2-09) vs "once. upon. a. time" ×1 (L0778)
+- "once upon a time" ×4 (L0174, L0175, L0654, …) vs "once. upon. a. time" ×1 (L0778)
 - "make an x with your arms" ×1 (L0178) vs "make an X with your arms" ×1 (L0386)
 - "january, February, March, April" ×1 (L0186) vs "january, February, March, April," ×1 (chant:c-10)
 - "bow and say thank you" ×10 (L0219, L0298, L0520, …) vs "bow and say, Thank you" ×3 (L1001, L1180, L1191)

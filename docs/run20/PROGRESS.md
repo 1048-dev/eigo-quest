@@ -78,3 +78,41 @@
 ### つぎ
 - A: ワールド5（L121〜150）から。小2 の L201〜 は 4〜6 ターン。
 - C（選択肢の 意味の かさなり）・D（小1〜2 の 画面の 漢字）は まだ。
+
+## 2026-12-04 A（ワールド5〜7・L121〜210 の ロールプレイ台本）
+
+### やった こと
+- `scripts/roleplay/world-05.ts`・`world-06.ts`・`world-07.ts` に 台本を 書き、`npm run roleplay:merge -- 5 / 6 / 7` で world-05〜07.json に 入れた（aiTask.starterEn も 台本の さいしょの セリフに）。
+  - ターン数: ワールド5 は 4ターン 30、ワールド6 も 4ターン 30（小1 の はんい 3〜4。QA の「みじかい」を うけて ぜんぶ 4）。
+    ワールド7 は L181〜200（小1）が 4ターン 20、L201〜210（小2）が 5ターン 10（小2 の はんい 4〜6）。
+  - 1ターン 2〜3 の こたえ、こたえ ごとに 相手の 反応。相手は いままでの 相手（goalJa の なまえ）。日本語は ひらがな・カタカナ だけ（L1〜400）。
+  - L200・L210 も「おめでとう 200」「World 8 へ」などは 入れず、その ばめんの なかの かいわに した。
+- **3人レビュー**（run9 の 方法・A 先生／B ESL 専門家／C 声優 を べつべつに）: 2人 いじょうの 指摘 と 客観的な まちがい だけ なおした。
+  きろくは `docs/run20/changes/world-05.md`（9 か所 ＋ lint 2）・`world-06.md`（13 か所）・`world-07.md`（8 か所 ＋ lint 3 グループ）。
+  例: L127 ドッジボールを えらんだ 子に「Run, run! Catch me!」→「Are you tired?」、L139 TTS が よみにくい「Shh!」→「Quiet!」、L154 もじの レッスンで まぎらわしい「letter for Grandma」→「card」、L199「I think so, too!」（ステージ1 の lint error）→「Yes! So pretty!」。
+- ぜんぶ の テストで みつかった **ワールド6 の きまり**（小1 では 3人称の 動詞 has / says / likes / wants / goes / eats / does を まだ つかわない）に あわせ、ワールド6 の 台本 13 か所・ワールド5 の 2 か所（The clock says …）を なおした（changes に 追記）。
+  ワールド7 は He / She の 3人称が 目標（Where does she work? など）なので そのまま。
+- `scripts/roleplay-sim.ts`: JSON に 入れる まえに 台本ファイルを シミュレーション（`npx tsx scripts/roleplay-sim.ts N`）。問題の かずと ターン数の うちわけを 出す。
+  （さいしょ `roleplay-check.ts` と したが、`-check.ts` は 本物の DB の チェック用の 名まえで 時間制限の テストに かかるので 名まえを かえた。）
+- `tests/run20-roleplay.test.ts`: JSON と 台本ファイルの 一致を ワールド1〜7（210 レッスン）に ひろげ、L1〜200 は 3〜4・L201〜210 は 4〜6 ターンで ある ことを たしかめる。
+- `docs/phrasebook.md` を 作りなおした。
+
+### きめた こと
+- 3つの ワールドを べつの 作業で 同時に 書き、それぞれ シミュレーションが 0 に なってから 3人レビュー → merge（ワールドごとに 書いて レビューする やりかたは BRIEF の まま）。
+- チェックに あわせた 書きかた（`simulate.ts` は かえて いない）:
+  - 「Yes, I do. / No, I don't.」の 目標（L193）は 相手が 2つ つづけて きき、子どもが「Yes, I do. No, I don't.」と こたえる。
+  - 「He is a ～. / She is a ～.」の 目標は「What's his job? / What's her job?」の あとで こたえ、「Who is he?」は「Now you ask me!」の ターンで 子どもが きく。
+  - 相手が じぶんの なまえを いう ときは「I'm Haru.」（「My name is Haru.」は 3人称と みなされる）。
+  - 「A or B?」は セリフの さいごを えらぶ 形に（L157「How many desserts? One or two?」）。「Now you ask me!」は セリフの さいごに おく。
+  - かずや ようびの こたえが いる ターンでは 〇〇 の 候補を おかない。
+- english:lint の warn が 1つ ふえた（458 → 459）。L182 の「R-I-K-O」（なまえの つづりを いう レッスン）と「Riko」の 書きかたの ゆれ なので、のこした。
+
+### たしかめた こと
+- ワールド5・6・7 の シミュレーション: どれも 問題 0。`roleplay:merge -- N --check` も 一致。
+- check:data: 問題の ある データ 0（レッスン 1,200・問題 442,953）。english:lint: error 0／warn 459。
+- tsc: エラー 0。vitest: ぜんぶ 実行で 3032/3032 成功（114 ファイル）。next build: 成功。
+- check:all の e2e・a11y・links・render（本物の DB・ブラウザ）は 今回も うごかして いない。新しい セリフの 音声は ブラウザの TTS（「R-I-K-O」の よみかたは まだ 耳で たしかめて いない）。
+
+### つぎ
+- A: ワールド8（L211〜240）から。小2 なので 4〜6 ターン。
+- C（選択肢の 意味の かさなり）・D（小1〜2 の 画面の 漢字）は まだ。

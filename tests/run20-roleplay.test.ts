@@ -17,8 +17,11 @@ import { WORLD_01 } from "../scripts/roleplay/world-01";
 import { WORLD_02 } from "../scripts/roleplay/world-02";
 import { WORLD_03 } from "../scripts/roleplay/world-03";
 import { WORLD_04 } from "../scripts/roleplay/world-04";
+import { WORLD_05 } from "../scripts/roleplay/world-05";
+import { WORLD_06 } from "../scripts/roleplay/world-06";
+import { WORLD_07 } from "../scripts/roleplay/world-07";
 
-const SCRIPTED = [...WORLD_01, ...WORLD_02, ...WORLD_03, ...WORLD_04];
+const SCRIPTED = [...WORLD_01, ...WORLD_02, ...WORLD_03, ...WORLD_04, ...WORLD_05, ...WORLD_06, ...WORLD_07];
 
 const C7 = getLesson(7)!.conversation!;
 
@@ -128,13 +131,13 @@ describe("run20: ロールプレイ台本の データ チェック", () => {
 
   it("台本の ある レッスンは ぜんぶ 問題 0（データ・シミュレーション）", () => {
     const withRp = LESSONS.filter((l) => l.conversation?.rolePlay);
-    expect(withRp.length).toBeGreaterThanOrEqual(120);
+    expect(withRp.length).toBeGreaterThanOrEqual(210);
     const issues = withRp.flatMap((l) => simulateConversation(l.lessonNo, l.conversation!));
     expect(issues).toEqual([]);
   });
 
   it("world-NN.json の 台本は scripts/roleplay/world-NN.ts と おなじ（npm run roleplay:merge -- NN）", () => {
-    expect(SCRIPTED.length).toBe(120);
+    expect(SCRIPTED.length).toBe(210);
     for (const d of SCRIPTED) {
       const conv = getLesson(d.lessonNo)!.conversation!;
       expect(conv.rolePlay, `L${d.lessonNo}`).toEqual(d.rolePlay);
@@ -142,12 +145,13 @@ describe("run20: ロールプレイ台本の データ チェック", () => {
     }
   });
 
-  it("ワールド1〜4（L1〜120）は ぜんぶ 台本が あり、小1 は 3〜4 ターン", () => {
-    for (let n = 1; n <= 120; n++) {
+  it("ワールド1〜7（L1〜210）は ぜんぶ 台本が あり、小1（〜L200）は 3〜4 ターン・小2 は 4〜6 ターン", () => {
+    for (let n = 1; n <= 210; n++) {
       const rp = getLesson(n)!.conversation!.rolePlay;
       expect(rp, `L${n}`).toBeDefined();
-      expect(rp!.turns.length).toBeGreaterThanOrEqual(3);
-      expect(rp!.turns.length).toBeLessThanOrEqual(4);
+      const [min, max] = n <= 200 ? [3, 4] : [4, 6];
+      expect(rp!.turns.length).toBeGreaterThanOrEqual(min);
+      expect(rp!.turns.length).toBeLessThanOrEqual(max);
     }
   });
 });
