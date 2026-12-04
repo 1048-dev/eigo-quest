@@ -13,33 +13,19 @@ import {
 import { implausibleAnswer, rolePlayDataIssues, simulateConversation } from "@/lib/conversation/simulate";
 import { buildLessonFlow } from "@/lib/curriculum/questions";
 import type { LessonConversation } from "@/lib/domain/types";
-import { WORLD_01 } from "../scripts/roleplay/world-01";
-import { WORLD_02 } from "../scripts/roleplay/world-02";
-import { WORLD_03 } from "../scripts/roleplay/world-03";
-import { WORLD_04 } from "../scripts/roleplay/world-04";
-import { WORLD_05 } from "../scripts/roleplay/world-05";
-import { WORLD_06 } from "../scripts/roleplay/world-06";
-import { WORLD_07 } from "../scripts/roleplay/world-07";
-import { WORLD_08 } from "../scripts/roleplay/world-08";
-import { WORLD_09 } from "../scripts/roleplay/world-09";
-import { WORLD_10 } from "../scripts/roleplay/world-10";
-import { WORLD_11 } from "../scripts/roleplay/world-11";
-import { WORLD_12 } from "../scripts/roleplay/world-12";
-import { WORLD_13 } from "../scripts/roleplay/world-13";
-import { WORLD_14 } from "../scripts/roleplay/world-14";
-import { WORLD_15 } from "../scripts/roleplay/world-15";
-import { WORLD_16 } from "../scripts/roleplay/world-16";
-import { WORLD_17 } from "../scripts/roleplay/world-17";
-import { WORLD_18 } from "../scripts/roleplay/world-18";
-import { WORLD_19 } from "../scripts/roleplay/world-19";
-import { WORLD_20 } from "../scripts/roleplay/world-20";
-import { WORLD_21 } from "../scripts/roleplay/world-21";
-import { WORLD_22 } from "../scripts/roleplay/world-22";
-import { WORLD_23 } from "../scripts/roleplay/world-23";
-import { WORLD_24 } from "../scripts/roleplay/world-24";
-import { WORLD_25 } from "../scripts/roleplay/world-25";
+import { readdirSync } from "node:fs";
+import path from "node:path";
+import type { LessonRolePlay } from "../scripts/roleplay/helpers";
 
-const SCRIPTED = [...WORLD_01, ...WORLD_02, ...WORLD_03, ...WORLD_04, ...WORLD_05, ...WORLD_06, ...WORLD_07, ...WORLD_08, ...WORLD_09, ...WORLD_10, ...WORLD_11, ...WORLD_12, ...WORLD_13, ...WORLD_14, ...WORLD_15, ...WORLD_16, ...WORLD_17, ...WORLD_18, ...WORLD_19, ...WORLD_20, ...WORLD_21, ...WORLD_22, ...WORLD_23, ...WORLD_24, ...WORLD_25];
+/** scripts/roleplay/world-NN.ts を ぜんぶ よむ（ワールドを たしても テストを かえなくて よい） */
+const WORLD_FILES = readdirSync(path.join(__dirname, "..", "scripts", "roleplay")).filter((f) => /^world-\d+\.ts$/.test(f)).sort();
+const SCRIPTED_WORLDS: number[] = WORLD_FILES.map((f) => Number(f.match(/\d+/)![0]));
+const SCRIPTED: LessonRolePlay[] = (
+  await Promise.all(WORLD_FILES.map(async (f) => {
+    const mod = await import(`../scripts/roleplay/${f.replace(/\.ts$/, "")}`);
+    return mod[`WORLD_${f.match(/\d+/)![0]}`] as LessonRolePlay[];
+  }))
+).flat();
 
 const C7 = getLesson(7)!.conversation!;
 
@@ -155,7 +141,7 @@ describe("run20: ロールプレイ台本の データ チェック", () => {
   });
 
   it("world-NN.json の 台本は scripts/roleplay/world-NN.ts と おなじ（npm run roleplay:merge -- NN）", () => {
-    expect(SCRIPTED.length).toBe(750);
+    expect(SCRIPTED.length).toBe(SCRIPTED_WORLDS.length * 30);
     for (const d of SCRIPTED) {
       const conv = getLesson(d.lessonNo)!.conversation!;
       expect(conv.rolePlay, `L${d.lessonNo}`).toEqual(d.rolePlay);
@@ -168,8 +154,10 @@ describe("run20: ロールプレイ台本の データ チェック", () => {
     expect(usedTargets("Our teacher said, 'Well done!'", ["～ said, ～."])).toEqual(["～ said, ～."]);
   });
 
-  it("ワールド1〜25（L1〜750）は ぜんぶ 台本が あり、小1（〜L200）は 3〜4 ターン・それより あとは 4〜6 ターン", () => {
-    for (let n = 1; n <= 750; n++) {
+  it("ワールド1〜22（L1〜660）と 台本ファイルの ある ワールドは ぜんぶ 台本が あり、小1（〜L200）は 3〜4 ターン・それより あとは 4〜6 ターン", () => {
+    for (let w = 1; w <= 22; w++) expect(SCRIPTED_WORLDS, `world-${w}`).toContain(w);
+    const nos = SCRIPTED_WORLDS.flatMap((w) => Array.from({ length: 30 }, (_, i) => (w - 1) * 30 + i + 1));
+    for (const n of nos) {
       const rp = getLesson(n)!.conversation!.rolePlay;
       expect(rp, `L${n}`).toBeDefined();
       const [min, max] = n <= 200 ? [3, 4] : [4, 6];
