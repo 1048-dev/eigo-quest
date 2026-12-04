@@ -2,8 +2,8 @@
 
 - 日付: 2026-12-04
 - はんい: レッスン 1〜1200 ＋ としょかん ＋ 力だめし ＋ アプリの 文字（src・worksheets。フレーズブックだけ）（`npm run english:lint --`）
-- しらべた 文字列: 178331（1675 ユニット）
-- 結果: **error 0 / warn 474 / info 449**
+- しらべた 文字列: 181018（1675 ユニット）
+- 結果: **error 0 / warn 477 / info 468**
 
 ルールの いみは docs/english-style-guide.md §11。
 
@@ -12,10 +12,10 @@
 | capitalization | 0 | 3 | 0 |
 | contraction | 0 | 0 | 81 |
 | grammar-habit | 0 | 4 | 0 |
-| inconsistent-form | 0 | 28 | 0 |
-| lets-overuse | 0 | 0 | 184 |
+| inconsistent-form | 0 | 31 | 0 |
+| lets-overuse | 0 | 0 | 204 |
 | near-duplicate | 0 | 0 | 33 |
-| please-command | 0 | 0 | 17 |
+| please-command | 0 | 0 | 16 |
 | punctuation | 0 | 325 | 0 |
 | sentence-length | 0 | 40 | 0 |
 | stiff-phrase | 0 | 13 | 113 |
@@ -366,13 +366,14 @@
 - **info** uk-word `teacherScript` — "sweets" → candy (sweets is OK for 'sweet things')  
   > Hello, everyone! The island has a small festival museum. Let's learn about festivals around the world. Look at this picture. It's a color f…
 
+### L0579 — Winter Lights
+- **info** contraction `conversation.aiTask.starterEn` — "What is" → "what's"?
+
 ### L0581 — Welcome to My House
 - **info** please-command `conversation.lines[2].en` — "Please take off your shoes here." → Can you ~? / Let's ~. / plain imperative  
   > My aunt says, make yourself at home. Please take off your shoes here.
 
 ### L0582 — Would You Like Some Tea?
-- **info** please-command `conversation.aiTask.starterEn` — "Please sit down." → Can you ~? / Let's ~. / plain imperative  
-  > Hi! I'm Riko. Welcome! Please sit down. Would you like some tea? I also have cookies and fruit.
 - **info** stiff-phrase `teacher.segments[4].say` — "Very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
   > Delicious. Very, very good to eat. Yum! Delicious.
 - **info** stiff-phrase `teacher.segments[4].subtitleEn` — "Very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
@@ -393,6 +394,7 @@
   > Far away. Not near. Over the sea. Very, very far. Far away!
 - **info** stiff-phrase `teacher.segments[6].subtitleEn` — "Very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
   > Far away. Not near. Over the sea. Very, very far. Far away!
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L0623 — Best Wishes
 - **warn** punctuation `school.expressions[0].en` — missing end mark (. ! ?)  
@@ -425,9 +427,6 @@
   > Shout. Say it very, very loud. Hands around your mouth. Hey! Shout!
 - **info** stiff-phrase `teacher.segments[2].subtitleEn` — "very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
   > Shout. Say it very, very loud. Hands around your mouth. Hey! Shout!
-
-### L0656 — The Book That Won't Open
-- **info** contraction `conversation.aiTask.starterEn` — "What is" → "what's"?
 
 ### L0661 — The Green Laboratory
 - **info** contraction `conversation.lines[4].en` — "do not" → "don't"?
@@ -2378,6 +2377,63 @@
 ### L0568 — How-To Card
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
+### L0571 — Drums on the Island
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0572 — Would You Like to Come?
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L0573 — I'd Love To, But...
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L0574 — Shall We Dance?
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L0575 — Festival Invitation
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0585 — Host Family Day
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0588 — Practice, Practice!
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0589 — Why Don't We...?
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L0593 — Stage 2 Review: Future
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0596 — Memory Album
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0597 — My Five-Sentence Speech
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0599 — Festival Eve
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L0605 — Are You Free on Saturday?
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0618 — While We Were Sleeping
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0633 — Who Wrote It?
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0650 — Feelings Map
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0653 — Read It with Feeling
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0655 — Story Theater
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L0656 — The Book That Won't Open
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
 ### L0664 — Measure It!
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
@@ -2406,8 +2462,8 @@
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ## 書きかたの ゆれ（はんい ぜんたい）
-- "riko" ×163 (L0003, L0012, L0014, …) vs "r-I-K-O" ×2 (L0182, L0185)
-- "thank you" ×49 (L0007, L0010, L0019, …) vs "thank-you" ×1 (L0569)
+- "riko" ×184 (L0003, L0012, L0014, …) vs "r-I-K-O" ×2 (L0182, L0185)
+- "thank you" ×51 (L0007, L0010, L0019, …) vs "thank-you" ×1 (L0569)
 - "hmm. Yes, I do" ×1 (L0020) vs "hmm. yes, I do" ×1 (L0088)
 - "oh. There it is. Thanks" ×2 (L0060, L0424) vs "oh, there it is. Thanks" ×1 (L0371)
 - "wow, so many" ×2 (L0072, L0089) vs "wow. So many" ×1 (L0291)
@@ -2423,12 +2479,15 @@
 - "wow. I want to see it" ×3 (L0221, L0222, L0303) vs "wow, I want to see it" ×1 (L0286)
 - "wow. Lucky you" ×1 (L0232) vs "wow, lucky you" ×1 (L0372)
 - "wow, early" ×3 (L0341, L0344, L0345) vs "wow. Early" ×1 (L0375)
-- "oh. Thank you" ×1 (L0371) vs "oh. thank you" ×1 (L0770)
+- "oh. Thank you" ×1 (L0371) vs "oh, thank you" ×1 (L0611) vs "oh. thank you" ×1 (L0770)
 - "let's pretend I'm a kid from this town. Hi. I like collecting badges" ×1 (L0381) vs "let's pretend. I'm a kid from this town. Hi. I like collecting badges" ×1 (L0381)
-- "yes. I think so, too" ×2 (L0498, L0528) vs "yes, I think so, too" ×1 (L0528)
+- "yes. I think so, too" ×2 (L0498, L0528) vs "yes, I think so, too" ×2 (L0528, L0637)
 - "shout Bingo" ×1 (L0506) vs "shout, "Bingo" ×1 (L0700)
 - "whisper thank you" ×1 (L0537) vs "whisper, "Thank you" ×1 (L0651)
 - "rub your tummy and say yum" ×1 (L0582) vs "rub your tummy and say, Yum" ×1 (L1174)
+- "hello everyone welcome to our show" ×1 (L0598) vs "hello, everyone. Welcome to our show" ×1 (L0598)
+- "dear Ms. Emma, How are you" ×1 (L0621) vs "dear Ms. Emma, how are you" ×1 (L0621)
+- "this emoji means "I'm excited" ×1 (L0626) vs "this emoji means I'm excited" ×1 (L0626)
 - "shout, "Help" ×1 (L0651) vs "shout, Help" ×1 (L0762)
 - "stem" ×2 (L0682, L0938) vs "STEM" ×2 (L0889, L0898)
 - "take a deep breath. In and out" ×1 (L0773) vs "take a deep breath, in and out" ×1 (L1113)

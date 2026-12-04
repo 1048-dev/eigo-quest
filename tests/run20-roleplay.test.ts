@@ -32,8 +32,11 @@ import { WORLD_16 } from "../scripts/roleplay/world-16";
 import { WORLD_17 } from "../scripts/roleplay/world-17";
 import { WORLD_18 } from "../scripts/roleplay/world-18";
 import { WORLD_19 } from "../scripts/roleplay/world-19";
+import { WORLD_20 } from "../scripts/roleplay/world-20";
+import { WORLD_21 } from "../scripts/roleplay/world-21";
+import { WORLD_22 } from "../scripts/roleplay/world-22";
 
-const SCRIPTED = [...WORLD_01, ...WORLD_02, ...WORLD_03, ...WORLD_04, ...WORLD_05, ...WORLD_06, ...WORLD_07, ...WORLD_08, ...WORLD_09, ...WORLD_10, ...WORLD_11, ...WORLD_12, ...WORLD_13, ...WORLD_14, ...WORLD_15, ...WORLD_16, ...WORLD_17, ...WORLD_18, ...WORLD_19];
+const SCRIPTED = [...WORLD_01, ...WORLD_02, ...WORLD_03, ...WORLD_04, ...WORLD_05, ...WORLD_06, ...WORLD_07, ...WORLD_08, ...WORLD_09, ...WORLD_10, ...WORLD_11, ...WORLD_12, ...WORLD_13, ...WORLD_14, ...WORLD_15, ...WORLD_16, ...WORLD_17, ...WORLD_18, ...WORLD_19, ...WORLD_20, ...WORLD_21, ...WORLD_22];
 
 const C7 = getLesson(7)!.conversation!;
 
@@ -143,13 +146,13 @@ describe("run20: ロールプレイ台本の データ チェック", () => {
 
   it("台本の ある レッスンは ぜんぶ 問題 0（データ・シミュレーション）", () => {
     const withRp = LESSONS.filter((l) => l.conversation?.rolePlay);
-    expect(withRp.length).toBeGreaterThanOrEqual(570);
+    expect(withRp.length).toBeGreaterThanOrEqual(660);
     const issues = withRp.flatMap((l) => simulateConversation(l.lessonNo, l.conversation!));
     expect(issues).toEqual([]);
   });
 
   it("world-NN.json の 台本は scripts/roleplay/world-NN.ts と おなじ（npm run roleplay:merge -- NN）", () => {
-    expect(SCRIPTED.length).toBe(570);
+    expect(SCRIPTED.length).toBe(660);
     for (const d of SCRIPTED) {
       const conv = getLesson(d.lessonNo)!.conversation!;
       expect(conv.rolePlay, `L${d.lessonNo}`).toEqual(d.rolePlay);
@@ -162,8 +165,8 @@ describe("run20: ロールプレイ台本の データ チェック", () => {
     expect(usedTargets("Our teacher said, 'Well done!'", ["～ said, ～."])).toEqual(["～ said, ～."]);
   });
 
-  it("ワールド1〜19（L1〜570）は ぜんぶ 台本が あり、小1（〜L200）は 3〜4 ターン・それより あとは 4〜6 ターン", () => {
-    for (let n = 1; n <= 570; n++) {
+  it("ワールド1〜22（L1〜660）は ぜんぶ 台本が あり、小1（〜L200）は 3〜4 ターン・それより あとは 4〜6 ターン", () => {
+    for (let n = 1; n <= 660; n++) {
       const rp = getLesson(n)!.conversation!.rolePlay;
       expect(rp, `L${n}`).toBeDefined();
       const [min, max] = n <= 200 ? [3, 4] : [4, 6];

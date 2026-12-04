@@ -70,10 +70,10 @@ id: `greeting`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| Good morning! / Good afternoon! / Good evening! | 1+ | L3 | 367 / 164 / 58 / 48 / 48 |  | Time-of-day greetings (school textbook unit). |
+| Good morning! / Good afternoon! / Good evening! | 1+ | L3 | 367 / 164 / 62 / 48 / 48 |  | Time-of-day greetings (school textbook unit). |
 | Hi, everyone! / Good morning, everyone! | 1+ | L4 | 142 / 160 / 96 / 137 / 112 |  | Teacher opening. |
 | Welcome back! | 1+ | L71 | 26 / 13 / 13 / 9 / 5 |  | Teacher opening for a lesson that continues a story. |
-| Hi there! / Hey! | 1+ | L84 | 24 / 48 / 17 / 17 / 20 |  | Casual, between friends. |
+| Hi there! / Hey! | 1+ | L84 | 24 / 50 / 17 / 17 / 20 |  | Casual, between friends. |
 
 **Avoid**
 
@@ -172,9 +172,9 @@ id: `goodbye`
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
 | Bye-bye! | 1–2 | L2 | 258 / 194 / 0 / 0 / 0 | ✓ auto-fix | Warm with 6–8-year-olds. From Stage 3 it sounds babyish from a teacher: use See you! / Bye! |
-| See you next time! / See you tomorrow! / See you later! / See you soon! | 1+ | L2 | 149 / 56 / 46 / 17 / 2 |  |  |
-| Bye for now! / Take care! / Have a nice day! | 1+ | L1 | 84 / 42 / 62 / 2 / 6 |  |  |
-| Good night! | 1+ | L102 | 90 / 58 / 32 / 0 / 1 |  | Only when going to bed or leaving at night. |
+| See you next time! / See you tomorrow! / See you later! / See you soon! | 1+ | L2 | 149 / 56 / 51 / 17 / 2 |  |  |
+| Bye for now! / Take care! / Have a nice day! | 1+ | L1 | 84 / 42 / 68 / 2 / 6 |  |  |
+| Good night! | 1+ | L102 | 90 / 60 / 35 / 0 / 1 |  | Only when going to bed or leaving at night. |
 
 **Avoid**
 
@@ -201,8 +201,8 @@ id: `thanks`
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
 | Thank you very much! | 1+ | L29 | 5 / 2 / 0 / 2 / 1 |  |  |
-| Thank you for ～. | 1+ | L5 | 361 / 212 / 196 / 209 / 139 |  | Thank you for listening. (speeches) |
-| No problem! | 2+ | L484 | 0 / 7 / 21 / 1 / 21 | ✓ | Casual reply to thanks or to a request. |
+| Thank you for ～. | 1+ | L5 | 361 / 225 / 208 / 209 / 139 |  | Thank you for listening. (speeches) |
+| No problem! | 2+ | L484 | 0 / 7 / 25 / 1 / 21 | ✓ | Casual reply to thanks or to a request. |
 | No worries! | 3+ | - | 0 / 0 / 0 / 0 / 0 | ✓ auto-fix | Casual; Stage 1–2 use No problem! (one casual reply). |
 | My pleasure. | 4+ | L1004 | 0 / 0 / 0 / 2 / 0 | ✓ | Polite (hotel, guide). |
 
@@ -228,9 +228,9 @@ id: `apology`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| Excuse me. | 1+ | L211 | 41 / 28 / 88 / 99 / 8 |  | Bumping into someone / getting attention. |
+| Excuse me. | 1+ | L211 | 41 / 28 / 91 / 99 / 8 |  | Bumping into someone / getting attention. |
 | Don't worry about it. | 2+ | - | 0 / 0 / 0 / 0 / 0 |  |  |
-| No problem. / No worries. | 2+ | L484 | 0 / 7 / 21 / 1 / 21 |  | See Thanking. |
+| No problem. / No worries. | 2+ | L484 | 0 / 7 / 25 / 1 / 21 |  | See Thanking. |
 
 **Avoid**
 
@@ -254,8 +254,8 @@ id: `praise`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| Good job! / Nice! / Awesome! / Perfect! / Excellent! / Wonderful! / Fantastic! / Super! / Cool! | 1+ | L1 | 1335 / 781 / 568 / 559 / 323 |  |  |
-| You got it! / That's right! / Well done! / Way to go! / Nice work! / Very good! | 1+ | L6 | 213 / 152 / 95 / 130 / 52 |  |  |
+| Good job! / Nice! / Awesome! / Perfect! / Excellent! / Wonderful! / Fantastic! / Super! / Cool! | 1+ | L1 | 1335 / 802 / 606 / 559 / 323 |  |  |
+| You got it! / That's right! / Well done! / Way to go! / Nice work! / Very good! | 1+ | L6 | 213 / 153 / 104 / 130 / 52 |  |  |
 | You said "～" so clearly! | 1+ | - | 0 / 0 / 0 / 0 / 0 |  | Praise the specific thing. |
 
 **Avoid**
@@ -280,7 +280,7 @@ id: `encouragement`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| Don't give up! / Keep going! / Keep trying! / Almost! / So close! / Take your time. | 1+ | L9 | 13 / 127 / 71 / 16 / 40 |  |  |
+| Don't give up! / Keep going! / Keep trying! / Almost! / So close! / Take your time. | 1+ | L9 | 13 / 129 / 73 / 16 / 40 |  |  |
 | Break a leg! | 3+ | L773 | 0 / 0 / 35 / 0 / 0 | ✓ | Idiom before a show (L773). |
 
 **Avoid**
@@ -305,8 +305,8 @@ id: `classroom`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| Listen carefully. / Look at this! / Open your book. / Close your book. / Hands up! | 1+ | L14 | 121 / 120 / 69 / 58 / 45 |  |  |
-| Can you ～? | 1+ | L9 | 159 / 206 / 295 / 100 / 121 |  | Softer than Please + verb (style guide §4). |
+| Listen carefully. / Look at this! / Open your book. / Close your book. / Hands up! | 1+ | L14 | 121 / 124 / 77 / 58 / 45 |  |  |
+| Can you ～? | 1+ | L9 | 159 / 209 / 318 / 100 / 121 |  | Softer than Please + verb (style guide §4). |
 
 **Avoid**
 
@@ -405,9 +405,9 @@ id: `agree`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| You're right. / Good idea! / That's a good idea. | 1+ | L22 | 58 / 103 / 55 / 81 / 22 |  |  |
-| Me neither. | 2+ | L368 | 0 / 39 / 4 / 0 / 2 | ✓ | After a negative sentence. |
-| I think so, too. / I don't think so. | 2+ | L400 | 0 / 62 / 0 / 12 / 0 | ✓ | L528. |
+| You're right. / Good idea! / That's a good idea. | 1+ | L22 | 58 / 112 / 63 / 81 / 22 |  |  |
+| Me neither. | 2+ | L368 | 0 / 40 / 4 / 0 / 2 | ✓ | After a negative sentence. |
+| I think so, too. / I don't think so. | 2+ | L400 | 0 / 62 / 2 / 12 / 0 | ✓ | L528. |
 | I agree. / I disagree. / I don't agree. | 3+ | L823 | 0 / 0 / 28 / 137 / 38 | ✓ |  |
 | I see your point, but ～. | 3+ | L823 | 0 / 0 / 27 / 254 / 23 | ✓ |  |
 
@@ -435,9 +435,9 @@ id: `asking`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| I'd like ～. | 1+ | L216 | 133 / 22 / 8 / 192 / 149 |  | Ordering (school textbook: What would you like? ― I'd like ～.). |
-| Could you ～? | 1+ | L321 | 13 / 1 / 125 / 228 / 24 |  | Polite request (L328 Could you speak more slowly?). |
-| May I ～? | 2+ | L554 | 0 / 48 / 63 / 20 / 0 | ✓ | Asking permission (school textbook). |
+| I'd like ～. | 1+ | L216 | 133 / 22 / 7 / 192 / 149 |  | Ordering (school textbook: What would you like? ― I'd like ～.). |
+| Could you ～? | 1+ | L321 | 13 / 1 / 131 / 228 / 24 |  | Polite request (L328 Could you speak more slowly?). |
+| May I ～? | 2+ | L554 | 0 / 47 / 74 / 20 / 0 | ✓ | Asking permission (school textbook). |
 | Could I have ～? | 4+ | L996 | 0 / 0 / 0 / 65 / 7 | ✓ |  |
 | Would you mind ～ing? ― Not at all. | 4+ | L1002 | 0 / 0 / 0 / 101 / 0 | ✓ | L1002. |
 
@@ -463,7 +463,7 @@ id: `handing`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| Here it is. | 1+ | L149 | 36 / 7 / 5 / 5 / 0 |  |  |
+| Here it is. | 1+ | L149 | 36 / 7 / 6 / 5 / 0 |  |  |
 | Here you go. | 2+ | L392 | 0 / 80 / 4 / 4 / 2 | ✓ auto-fix | Casual. Stage 1 keeps one form. |
 
 ## Inviting and suggesting（さそう・ていあんする）
@@ -480,10 +480,10 @@ id: `inviting`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| Do you want to ～? | 2+ | L361 | 0 / 42 / 20 / 25 / 33 | ✓ |  |
-| Why don't we ～? | 2+ | L507 | 0 / 87 / 29 / 60 / 0 | ✓ |  |
-| Shall we ～? | 2+ | L466 | 0 / 47 / 0 / 0 / 0 | ✓ | School textbook form (L574). Sounds a little formal; prefer Let's ～ in casual talk. |
-| Would you like to ～? | 2+ | L426 | 0 / 61 / 1 / 3 / 12 |  | See Offering. |
+| Do you want to ～? | 2+ | L361 | 0 / 46 / 23 / 25 / 33 | ✓ |  |
+| Why don't we ～? | 2+ | L507 | 0 / 89 / 29 / 60 / 0 | ✓ |  |
+| Shall we ～? | 2+ | L466 | 0 / 51 / 0 / 0 / 0 | ✓ | School textbook form (L574). Sounds a little formal; prefer Let's ～ in casual talk. |
+| Would you like to ～? | 2+ | L426 | 0 / 71 / 1 / 3 / 12 |  | See Offering. |
 
 **Avoid**
 
@@ -506,7 +506,7 @@ id: `offering`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| Would you like ～? | 2+ | L407 | 0 / 155 / 23 / 45 / 13 | ✓ |  |
+| Would you like ～? | 2+ | L407 | 0 / 172 / 23 / 45 / 13 | ✓ |  |
 | No, thanks. | 1+ | L36 | 1 / 0 / 0 / 0 / 0 |  |  |
 
 ## Giving opinions and reasons（いけん・りゆう）
@@ -525,10 +525,10 @@ id: `opinion`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| ～ because ～. | 1+ | L312 | 145 / 290 / 403 / 634 / 596 |  | Simple reasons (I like dogs because they're cute.). |
-| I think ～. | 2+ | L386 | 0 / 377 / 294 / 594 / 204 | ✓ |  |
+| ～ because ～. | 1+ | L312 | 145 / 292 / 433 / 634 / 596 |  | Simple reasons (I like dogs because they're cute.). |
+| I think ～. | 2+ | L386 | 0 / 385 / 317 / 594 / 204 | ✓ |  |
 | In my opinion, ～. | 3+ | L822 | 0 / 0 / 37 / 5 / 0 | ✓ |  |
-| What do you think? | 1+ | L16 | 7 / 26 / 30 / 117 / 11 |  | Ms. Emma asks it from Stage 1. |
+| What do you think? | 1+ | L16 | 7 / 34 / 32 / 117 / 11 |  | Ms. Emma asks it from Stage 1. |
 | What's your opinion? | 3+ | L822 | 0 / 0 / 16 / 2 / 7 |  | L822. |
 
 **Avoid**
@@ -552,7 +552,7 @@ id: `feelings`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| I'm excited. / I'm nervous. / I'm scared. | 1+ | L58 | 22 / 4 / 113 / 18 / 20 |  |  |
+| I'm excited. / I'm nervous. / I'm scared. | 1+ | L58 | 22 / 5 / 114 / 18 / 20 |  |  |
 
 **Avoid**
 
@@ -574,7 +574,7 @@ id: `word-questions`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| What does ～ mean? | 2+ | L376 | 0 / 2 / 16 / 37 / 31 | ✓ |  |
+| What does ～ mean? | 2+ | L376 | 0 / 2 / 19 / 37 / 31 | ✓ |  |
 
 **Avoid**
 
@@ -596,7 +596,7 @@ id: `checking`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| Are you ready? / Does that make sense? | 1+ | L3 | 72 / 38 / 20 / 8 / 21 |  |  |
+| Are you ready? / Does that make sense? | 1+ | L3 | 72 / 39 / 22 / 8 / 21 |  |  |
 
 **Avoid**
 

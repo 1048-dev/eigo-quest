@@ -144,12 +144,165 @@
         ],
         "aiTask": {
           "goalJa": "キコと としょかんの はなしを しよう。This library has ～. / Where can I find ～? で としょかんの ようすを いったり きいたり しよう（ちかくの としょかんの なまえは いわなくて OK）",
-          "starterEn": "Wow, look! This library has a million books. What kind of books do you like?",
+          "starterEn": "Wow, look at this place! The walls are made of amber. What do you see?",
           "targetExpressions": [
             "This library has ～.",
             "Where can I find ～?",
             "There are ～ on every shelf."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Wow, look at this place! The walls are made of amber. What do you see?",
+                "ja": "わあ、みて！ かべが こはくで できてる。なにが みえる？"
+              },
+              "answers": [
+                {
+                  "en": "This library has so many books!",
+                  "ja": "この としょかんには ほんが すごく たくさん あるね！",
+                  "reply": {
+                    "en": "Yes! A million books!",
+                    "ja": "うん！ 100まんさつ だって！"
+                  }
+                },
+                {
+                  "en": "There are old books on every shelf.",
+                  "ja": "どの たなにも ふるい ほんが あるね。",
+                  "reply": {
+                    "en": "Yes! This one has a gold cover!",
+                    "ja": "うん！ これは きんいろの ひょうし！"
+                  }
+                },
+                {
+                  "en": "This library has tall shelves!",
+                  "ja": "この としょかんには たかい たなが あるね！",
+                  "reply": {
+                    "en": "So tall! They go up to the ceiling!",
+                    "ja": "すごく たかい！ てんじょうまで ある！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I want to find picture books. Professor Quill knows everything. Can you ask him?",
+                "ja": "えほんを さがしたいな。クイルはかせは なんでも しってるよ。きいて くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Excuse me. Where can I find picture books?",
+                  "ja": "いいよ！ すみません。えほんは どこに ありますか？",
+                  "reply": {
+                    "en": "Thanks! Look, he's pointing upstairs!",
+                    "ja": "ありがとう！ みて、うえを ゆびさしてる！"
+                  }
+                },
+                {
+                  "en": "OK! Where can I find the picture books, please?",
+                  "ja": "うん！ えほんは どこに ありますか？",
+                  "reply": {
+                    "en": "Thanks! He says they're upstairs!",
+                    "ja": "ありがとう！ うえの かいに あるって！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here we are! Wow, look at all these shelves!",
+                "ja": "ついた！ わあ、たなが こんなに いっぱい！"
+              },
+              "answers": [
+                {
+                  "en": "There are picture books on every shelf!",
+                  "ja": "どの たなにも えほんが ある！",
+                  "reply": {
+                    "en": "So many! I want to read them all!",
+                    "ja": "こんなに たくさん！ ぜんぶ よみたいな！"
+                  }
+                },
+                {
+                  "en": "There are books about animals on every shelf!",
+                  "ja": "どの たなにも どうぶつの ほんが ある！",
+                  "reply": {
+                    "en": "Animal books! I see a bear on this one!",
+                    "ja": "どうぶつの ほん！ これには クマが いるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "There's a map of the library here! Ask me something!",
+                "ja": "ここに としょかんの ちずが あるよ！ なにか きいて！"
+              },
+              "answers": [
+                {
+                  "en": "Where can I find comic books?",
+                  "ja": "マンガは どこに ある？",
+                  "reply": {
+                    "en": "Comic books are next to the stairs!",
+                    "ja": "マンガは かいだんの よこだよ！"
+                  }
+                },
+                {
+                  "en": "Where can I find books about space?",
+                  "ja": "うちゅうの ほんは どこに ある？",
+                  "reply": {
+                    "en": "Space books are by the big window!",
+                    "ja": "うちゅうの ほんは おおきな まどの そばだよ！"
+                  }
+                },
+                {
+                  "en": "Where can I find 〇〇?",
+                  "ja": "〇〇 は どこに ある？",
+                  "reply": {
+                    "en": "Let me check the map. It's over there!",
+                    "ja": "ちずを みるね。あっちだよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "This library is amazing! What will you tell your family about it?",
+                "ja": "この としょかん、すごいね！ かぞくに なんて はなす？"
+              },
+              "answers": [
+                {
+                  "en": "This library has a million books!",
+                  "ja": "この としょかんには 100まんさつの ほんが あるんだよ！",
+                  "reply": {
+                    "en": "They'll be so surprised!",
+                    "ja": "きっと すごく びっくり するね！"
+                  }
+                },
+                {
+                  "en": "This library has an owl librarian!",
+                  "ja": "この としょかんには ふくろうの としょかんいんが いるんだよ！",
+                  "reply": {
+                    "en": "Ha ha! They won't believe it!",
+                    "ja": "あはは！ しんじて くれないかも！"
+                  }
+                },
+                {
+                  "en": "This library has golden walls!",
+                  "ja": "この としょかんには きんいろの かべが あるんだよ！",
+                  "reply": {
+                    "en": "Yes! They shine like the sun!",
+                    "ja": "うん！ たいようみたいに ひかってる！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's come back here every day!",
+            "ja": "まいにち ここに こようね！"
+          }
         }
       },
       "recap": {
@@ -655,12 +808,157 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが ほんの はなしを するよ。What's it about? / What kind of book is it? と きいて、さいごに It looks interesting! と いおう。じぶんの すきな ほんの ことも It's about ～. で いって みよう",
-          "starterEn": "I'm reading a new book. It has a dragon on the cover! Do you want to know about it?",
+          "starterEn": "Look! This is the New Books Corner. Pick a book and ask me!",
           "targetExpressions": [
             "What's it about?",
             "It's about ～.",
             "What kind of book is it?"
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look! This is the New Books Corner. Pick a book and ask me!",
+                "ja": "みて！ ここは しんかんコーナー だよ。ほんを えらんで、ぼくに きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "What's it about?",
+                  "ja": "なんの おはなし？",
+                  "reply": {
+                    "en": "It's about a brave cat. She sails across the sea!",
+                    "ja": "ゆうかんな ネコの おはなし。うみを わたるんだ！"
+                  }
+                },
+                {
+                  "en": "This one has a cat on the cover. What's it about?",
+                  "ja": "これ、ひょうしに ネコが いるね。なんの おはなし？",
+                  "reply": {
+                    "en": "A brave cat! She sails across the sea!",
+                    "ja": "ゆうかんな ネコ！ うみを わたるんだよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Ask me one more question about it!",
+                "ja": "その ほんの こと、もう 1つ きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "What kind of book is it?",
+                  "ja": "どんな しゅるいの ほん？",
+                  "reply": {
+                    "en": "It's an adventure story! There's a big storm in it!",
+                    "ja": "ぼうけんの おはなし だよ！ おおきな あらしも でて くるんだ！"
+                  }
+                },
+                {
+                  "en": "Is it scary?",
+                  "ja": "こわい？",
+                  "reply": {
+                    "en": "A little! It's an adventure story with a big storm!",
+                    "ja": "ちょっとだけ！ おおきな あらしが でて くる ぼうけんの おはなし だよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "It looks interesting! Do you like adventure stories?",
+                "ja": "おもしろそう！ きみは ぼうけんの おはなしが すき？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I love adventure stories!",
+                  "ja": "うん！ ぼうけんの おはなし だいすき！",
+                  "reply": {
+                    "en": "Me too! They're so exciting!",
+                    "ja": "ぼくも！ すごく わくわく するよね！"
+                  }
+                },
+                {
+                  "en": "No. I like funny stories.",
+                  "ja": "ううん。おもしろい おはなしが すき。",
+                  "reply": {
+                    "en": "Funny stories are great, too!",
+                    "ja": "おもしろい おはなしも いいよね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's another new book. It has a robot on the cover. Guess what it's about!",
+                "ja": "これも あたらしい ほん。ひょうしに ロボットが いるよ。なんの おはなしか あててみて！"
+              },
+              "answers": [
+                {
+                  "en": "It's about a robot who cooks!",
+                  "ja": "りょうりを する ロボットの おはなし！",
+                  "reply": {
+                    "en": "Yes! But he's very bad at it!",
+                    "ja": "そう！ でも すごく へたなんだ！"
+                  }
+                },
+                {
+                  "en": "It's about a robot who goes to school!",
+                  "ja": "がっこうに いく ロボットの おはなし！",
+                  "reply": {
+                    "en": "Good guess! But he's a robot chef!",
+                    "ja": "いい よそう！ でも コックさんの ロボット なんだ！"
+                  }
+                },
+                {
+                  "en": "It's about 〇〇.",
+                  "ja": "〇〇 の おはなし。",
+                  "reply": {
+                    "en": "Nice guess! It's about a robot chef!",
+                    "ja": "いい よそう！ コックさんの ロボットの おはなし だよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now tell me about your favorite book! What's it about?",
+                "ja": "こんどは きみの すきな ほんを おしえて！ なんの おはなし？"
+              },
+              "answers": [
+                {
+                  "en": "It's about a shy dragon.",
+                  "ja": "はずかしがりの ドラゴンの おはなし。",
+                  "reply": {
+                    "en": "A shy dragon! It sounds sweet!",
+                    "ja": "はずかしがりの ドラゴン！ やさしそうな おはなし！"
+                  }
+                },
+                {
+                  "en": "It's about a lost robot!",
+                  "ja": "まいごの ロボットの おはなし！",
+                  "reply": {
+                    "en": "A lost robot? I hope he finds his home!",
+                    "ja": "まいごの ロボット？ おうちが みつかると いいな！"
+                  }
+                },
+                {
+                  "en": "It's about 〇〇.",
+                  "ja": "〇〇 の おはなし。",
+                  "reply": {
+                    "en": "Oh, it sounds interesting!",
+                    "ja": "わあ、おもしろそう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's borrow some books today!",
+            "ja": "きょう ほんを かりようね！"
+          }
         }
       },
       "recap": {
@@ -1166,12 +1464,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルと すきな ほんの さくしゃの はなしを しよう。Who wrote it? / Who drew the pictures? と きいたり、～ did. で こたえたり しよう",
-          "starterEn": "Look at this poster! A writer is coming to the library. Do you have a favorite book?",
+          "starterEn": "Look at this poster! A book signing on Saturday! The book is The Shy Dragon. Ask me about it!",
           "targetExpressions": [
             "Who wrote this book?",
             "～ did.",
             "Who drew the pictures?"
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look at this poster! A book signing on Saturday! The book is The Shy Dragon. Ask me about it!",
+                "ja": "この ポスターを みて！ どようびに サインかい だって！ ほんは『はずかしがりの ドラゴン』。ぼくに きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "Who wrote this book?",
+                  "ja": "この ほんは だれが かいたの？",
+                  "reply": {
+                    "en": "A famous writer did! Her name is Nora Bell.",
+                    "ja": "ゆうめいな さっかだよ！ ノラ・ベルって いうんだ。"
+                  }
+                },
+                {
+                  "en": "Who wrote The Shy Dragon?",
+                  "ja": "『はずかしがりの ドラゴン』は だれが かいたの？",
+                  "reply": {
+                    "en": "Nora Bell did! She's a famous writer.",
+                    "ja": "ノラ・ベルだよ！ ゆうめいな さっか なんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "There's a man in the poster, too. Ask me one more question!",
+                "ja": "ポスターには おとこの ひとも いるよ。もう 1つ きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "Who drew the pictures?",
+                  "ja": "えは だれが かいたの？",
+                  "reply": {
+                    "en": "Her brother did! He's an artist.",
+                    "ja": "おにいさんだよ！ がかなんだ。"
+                  }
+                },
+                {
+                  "en": "Who is that man?",
+                  "ja": "あの おとこの ひとは だれ？",
+                  "reply": {
+                    "en": "He's her brother! He drew the pictures!",
+                    "ja": "おにいさんだよ！ えを かいたんだ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now I'll ask you. Who wrote your favorite book?",
+                "ja": "こんどは ぼくが きくね。きみの すきな ほんは だれが かいたの？"
+              },
+              "answers": [
+                {
+                  "en": "Nora Bell did! I love The Shy Dragon.",
+                  "ja": "ノラ・ベルだよ！『はずかしがりの ドラゴン』が だいすき。",
+                  "reply": {
+                    "en": "Really? I love it, too!",
+                    "ja": "ほんと？ ぼくも だいすき！"
+                  }
+                },
+                {
+                  "en": "Tom Green did. He wrote Beep, the Lost Robot.",
+                  "ja": "トム・グリーンだよ。『まいごの ロボット ビープ』を かいたの。",
+                  "reply": {
+                    "en": "Oh, I know that book! It's exciting!",
+                    "ja": "あっ、その ほん しってる！ わくわく するよね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And who drew the pictures in your book? Do you know?",
+                "ja": "じゃあ、きみの ほんの えは だれが かいたの？ しってる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! An artist did. The name is on the cover!",
+                  "ja": "うん！ がかが かいたんだよ。ひょうしに なまえが あるよ！",
+                  "reply": {
+                    "en": "Cool! Artists are amazing!",
+                    "ja": "すごい！ がかって すてき！"
+                  }
+                },
+                {
+                  "en": "No. Let's look at the last page!",
+                  "ja": "ううん。さいごの ページを みてみよう！",
+                  "reply": {
+                    "en": "Good idea! The names are often there!",
+                    "ja": "いい かんがえ！ なまえが よく かいて あるよね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's go to the book signing on Saturday! What will you bring?",
+                "ja": "どようびの サインかいに いこう！ なにを もって いく？"
+              },
+              "answers": [
+                {
+                  "en": "I'll bring my favorite book!",
+                  "ja": "すきな ほんを もって いくよ！",
+                  "reply": {
+                    "en": "Great! Let's show it to Nora Bell!",
+                    "ja": "いいね！ ノラ・ベルに みせよう！"
+                  }
+                },
+                {
+                  "en": "I'll bring a pen and a notebook!",
+                  "ja": "ペンと ノートを もって いくよ！",
+                  "reply": {
+                    "en": "Smart! Maybe she can sign your notebook!",
+                    "ja": "かしこい！ ノートに サインして もらえるかも！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "I can't wait for Saturday!",
+            "ja": "どようびが まちきれない！"
+          }
         }
       },
       "recap": {
@@ -1684,12 +2111,157 @@
         ],
         "aiTask": {
           "goalJa": "リコに すきな ほんを すすめよう。You should read it. It's really ～. と いって、もう 1つ いい ところ（The pictures are ～, too.）も つたえよう。リコからの しつもんにも こたえてね",
-          "starterEn": "I want to read a new book this weekend. Do you know a good one?",
+          "starterEn": "I want a new book to read. Do you have a good one for me?",
           "targetExpressions": [
             "You should read it.",
             "It's really ～.",
             "The pictures are ～, too."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "I want a new book to read. Do you have a good one for me?",
+                "ja": "あたらしい ほんが よみたいな。わたしに いい ほん ある？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! The Shy Dragon. You should read it.",
+                  "ja": "うん！『はずかしがりの ドラゴン』。よんで みてね。",
+                  "reply": {
+                    "en": "The Shy Dragon? I like dragons!",
+                    "ja": "『はずかしがりの ドラゴン』？ ドラゴン すき！"
+                  }
+                },
+                {
+                  "en": "Yes! Robot Chef. You should read it!",
+                  "ja": "うん！『ロボット シェフ』。よんで みてね！",
+                  "reply": {
+                    "en": "Robot Chef? That sounds funny!",
+                    "ja": "『ロボット シェフ』？ おもしろそう！"
+                  }
+                },
+                {
+                  "en": "Yes! 〇〇. You should read it.",
+                  "ja": "うん！ 〇〇。よんで みてね。",
+                  "reply": {
+                    "en": "OK! I'll look for it!",
+                    "ja": "わかった！ さがして みるね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Tell me more! Why should I read it?",
+                "ja": "もっと おしえて！ どうして よんだ ほうが いいの？"
+              },
+              "answers": [
+                {
+                  "en": "It's really exciting!",
+                  "ja": "すごく わくわく するよ！",
+                  "reply": {
+                    "en": "Exciting books are my favorite!",
+                    "ja": "わくわく する ほん、だいすき！"
+                  }
+                },
+                {
+                  "en": "It's really funny!",
+                  "ja": "すごく おもしろいよ！",
+                  "reply": {
+                    "en": "I love funny books!",
+                    "ja": "おもしろい ほん、だいすき！"
+                  }
+                },
+                {
+                  "en": "It's really 〇〇!",
+                  "ja": "すごく 〇〇 だよ！",
+                  "reply": {
+                    "en": "Oh, it sounds great!",
+                    "ja": "わあ、よさそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Are there pictures in it?",
+                "ja": "えは ついてる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! The pictures are beautiful, too.",
+                  "ja": "うん！ えも きれいだよ。",
+                  "reply": {
+                    "en": "Beautiful pictures! Even better!",
+                    "ja": "きれいな え！ もっと いいね！"
+                  }
+                },
+                {
+                  "en": "Yes! The pictures are so cute, too!",
+                  "ja": "うん！ えも すごく かわいいよ！",
+                  "reply": {
+                    "en": "Cute pictures! I can't wait to see them!",
+                    "ja": "かわいい え！ はやく みたいな！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Is it long? I'm a slow reader.",
+                "ja": "ながい？ わたし、よむのが ゆっくり なの。"
+              },
+              "answers": [
+                {
+                  "en": "No, it's short! You can finish it in one day.",
+                  "ja": "ううん、みじかいよ！ 1にちで よめるよ。",
+                  "reply": {
+                    "en": "Great! I can read it this weekend!",
+                    "ja": "よかった！ こんどの しゅうまつに よめるね！"
+                  }
+                },
+                {
+                  "en": "Yes, a little. But it's really exciting!",
+                  "ja": "うん、ちょっと。でも すごく わくわく するよ！",
+                  "reply": {
+                    "en": "OK! I'll take my time!",
+                    "ja": "わかった！ ゆっくり よむね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "OK, I'll borrow it! Can you show me where it is?",
+                "ja": "よし、かりるね！ どこに あるか おしえて くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! It's over here.",
+                  "ja": "いいよ！ こっちだよ。",
+                  "reply": {
+                    "en": "Here it is! Thank you!",
+                    "ja": "あった！ ありがとう！"
+                  }
+                },
+                {
+                  "en": "Of course! Follow me!",
+                  "ja": "もちろん！ ついて きて！",
+                  "reply": {
+                    "en": "OK! Thanks!",
+                    "ja": "うん！ ありがとう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "I'm so excited to read it!",
+            "ja": "よむのが すごく たのしみ！"
+          }
         }
       },
       "recap": {
@@ -2200,12 +2772,181 @@
         ],
         "aiTask": {
           "goalJa": "キコの ブックトークに さんか！じぶんの すきな ほんを This book is about ～. I like it because ～. で しょうかいしよう。キコの しつもん（Who wrote it? など）にも こたえよう（ほんとうの なまえは いわなくて OK）",
-          "starterEn": "Welcome to the Book Talk Corner! Please tell me about a book you like. What's it about?",
+          "starterEn": "Welcome to the Book Talk Corner! Show us your book!",
           "targetExpressions": [
             "This book is about ～.",
             "I like it because ～.",
             "You should read it."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Welcome to the Book Talk Corner! Show us your book!",
+                "ja": "ブックトークコーナーへ ようこそ！ きみの ほんを みせて！"
+              },
+              "answers": [
+                {
+                  "en": "This book is about a shy dragon.",
+                  "ja": "この ほんは はずかしがりの ドラゴンの おはなしです。",
+                  "reply": {
+                    "en": "A shy dragon! How interesting!",
+                    "ja": "はずかしがりの ドラゴン！ おもしろそう！"
+                  }
+                },
+                {
+                  "en": "This book is about a lost robot.",
+                  "ja": "この ほんは まいごの ロボットの おはなしです。",
+                  "reply": {
+                    "en": "A lost robot! I know that one!",
+                    "ja": "まいごの ロボット！ その ほん しってる！"
+                  }
+                },
+                {
+                  "en": "This book is about 〇〇.",
+                  "ja": "この ほんは 〇〇 の おはなしです。",
+                  "reply": {
+                    "en": "Oh, that sounds fun!",
+                    "ja": "わあ、たのしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why do you like it?",
+                "ja": "どうして その ほんが すきなの？"
+              },
+              "answers": [
+                {
+                  "en": "I like it because it's exciting.",
+                  "ja": "わくわく するから すきなの。",
+                  "reply": {
+                    "en": "Exciting books are the best!",
+                    "ja": "わくわく する ほんって さいこう！"
+                  }
+                },
+                {
+                  "en": "I like it because the main character is kind.",
+                  "ja": "しゅじんこうが やさしいから すきなの。",
+                  "reply": {
+                    "en": "Kind characters are so nice!",
+                    "ja": "やさしい とうじょうじんぶつって いいよね！"
+                  }
+                },
+                {
+                  "en": "I like it because 〇〇.",
+                  "ja": "〇〇 だから すきなの。",
+                  "reply": {
+                    "en": "That's a great reason!",
+                    "ja": "すてきな りゆう だね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Who wrote it?",
+                "ja": "だれが かいたの？"
+              },
+              "answers": [
+                {
+                  "en": "A famous writer did!",
+                  "ja": "ゆうめいな さっかだよ！",
+                  "reply": {
+                    "en": "Oh, cool!",
+                    "ja": "わあ、すごい！"
+                  }
+                },
+                {
+                  "en": "I forgot! But the name is on the cover.",
+                  "ja": "わすれちゃった！ でも ひょうしに なまえが あるよ。",
+                  "reply": {
+                    "en": "That's OK! We can check it later!",
+                    "ja": "だいじょうぶ！ あとで みようね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Is it long or short?",
+                "ja": "ながい？ それとも みじかい？"
+              },
+              "answers": [
+                {
+                  "en": "It's short! You can read it in one day.",
+                  "ja": "みじかいよ！ 1にちで よめるよ。",
+                  "reply": {
+                    "en": "Short books are great for me!",
+                    "ja": "みじかい ほんは わたしに ぴったり！"
+                  }
+                },
+                {
+                  "en": "It's long, but it's really fun!",
+                  "ja": "ながいけど、すごく おもしろいよ！",
+                  "reply": {
+                    "en": "Long and fun? Perfect!",
+                    "ja": "ながくて おもしろい？ ばっちり！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why should we read it?",
+                "ja": "どうして みんなが よんだ ほうが いいの？"
+              },
+              "answers": [
+                {
+                  "en": "You should read it. It's really good!",
+                  "ja": "よんで みてね。すごく いいよ！",
+                  "reply": {
+                    "en": "OK! I want to read it now!",
+                    "ja": "わかった！ いますぐ よみたい！"
+                  }
+                },
+                {
+                  "en": "You should read it because it's funny!",
+                  "ja": "おもしろいから よんで みてね！",
+                  "reply": {
+                    "en": "Funny books make me happy!",
+                    "ja": "おもしろい ほんは しあわせな きもちに なる！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Thank you for your book talk! How do you finish?",
+                "ja": "ブックトーク ありがとう！ さいごは どう しめくくる？"
+              },
+              "answers": [
+                {
+                  "en": "Thank you for listening!",
+                  "ja": "きいて くれて ありがとう！",
+                  "reply": {
+                    "en": "Wow! Everyone is clapping!",
+                    "ja": "わあ！ みんな はくしゅ してるよ！"
+                  }
+                },
+                {
+                  "en": "Thank you for listening! Any questions?",
+                  "ja": "きいて くれて ありがとう！ しつもんは ありますか？",
+                  "reply": {
+                    "en": "Me! Can I borrow your book?",
+                    "ja": "はい！ その ほん、かして くれる？"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a great book talk!",
+            "ja": "すてきな ブックトーク だったね！"
+          }
         }
       },
       "recap": {
@@ -2715,12 +3456,149 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと ほんの しゅじんこうの はなしを しよう。The main character is ～. / His (Her) name is ～. / He (She) lives in ～. で すきな ほんの しゅじんこうを しょうかいしよう",
-          "starterEn": "I just read a great picture book. Do you want to hear about the main character?",
+          "starterEn": "This is The Shy Dragon. I want to know about it! Who's the main character?",
           "targetExpressions": [
             "The main character is ～.",
             "His name is ～.",
             "He's ～, but he's ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "This is The Shy Dragon. I want to know about it! Who's the main character?",
+                "ja": "これは『はずかしがりの ドラゴン』。どんな おはなしか しりたいな！ しゅじんこうは だれ？"
+              },
+              "answers": [
+                {
+                  "en": "The main character is a shy dragon.",
+                  "ja": "しゅじんこうは はずかしがりの ドラゴン だよ。",
+                  "reply": {
+                    "en": "A dragon! I love dragons!",
+                    "ja": "ドラゴン！ ぼく、ドラゴン だいすき！"
+                  }
+                },
+                {
+                  "en": "The main character is a dragon. He's very shy.",
+                  "ja": "しゅじんこうは ドラゴン。とても はずかしがりやなの。",
+                  "reply": {
+                    "en": "A shy dragon! Just like the title!",
+                    "ja": "はずかしがりの ドラゴン！ タイトルの とおりだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What's his name?",
+                "ja": "なまえは なんて いうの？"
+              },
+              "answers": [
+                {
+                  "en": "His name is Ember.",
+                  "ja": "なまえは エンバー だよ。",
+                  "reply": {
+                    "en": "Ember! That's a cool name!",
+                    "ja": "エンバー！ かっこいい なまえ！"
+                  }
+                },
+                {
+                  "en": "It's Ember!",
+                  "ja": "エンバー だよ！",
+                  "reply": {
+                    "en": "Ember! What a nice name!",
+                    "ja": "エンバー！ すてきな なまえ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Where does he live?",
+                "ja": "どこに すんでるの？"
+              },
+              "answers": [
+                {
+                  "en": "He lives on a mountain.",
+                  "ja": "やまに すんでるよ。",
+                  "reply": {
+                    "en": "A mountain! So high!",
+                    "ja": "やま！ すごく たかい！"
+                  }
+                },
+                {
+                  "en": "On a mountain, all alone.",
+                  "ja": "やまの うえに、ひとりぼっちで。",
+                  "reply": {
+                    "en": "All alone? Oh, poor Ember!",
+                    "ja": "ひとりぼっち？ ああ、かわいそうな エンバー！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Is he scary? Dragons are scary!",
+                "ja": "こわいの？ ドラゴンって こわいよ！"
+              },
+              "answers": [
+                {
+                  "en": "No! He's big, but he's very gentle.",
+                  "ja": "ううん！ おおきいけど、とても やさしいよ。",
+                  "reply": {
+                    "en": "Gentle? I like him already!",
+                    "ja": "やさしいの？ もう すきに なっちゃった！"
+                  }
+                },
+                {
+                  "en": "No. He's big, but he's shy.",
+                  "ja": "ううん。おおきいけど、はずかしがりやなの。",
+                  "reply": {
+                    "en": "Big and shy? That's so cute!",
+                    "ja": "おおきくて はずかしがりや？ かわいいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now tell me about your favorite main character!",
+                "ja": "こんどは きみの すきな しゅじんこうを おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "The main character is a lost robot. His name is Beep.",
+                  "ja": "しゅじんこうは まいごの ロボット。なまえは ビープ。",
+                  "reply": {
+                    "en": "Beep! A robot like me!",
+                    "ja": "ビープ！ ぼくと おなじ ロボット！"
+                  }
+                },
+                {
+                  "en": "The main character is a brave girl. She's so cool!",
+                  "ja": "しゅじんこうは ゆうかんな おんなのこ。すごく かっこいいの！",
+                  "reply": {
+                    "en": "A brave girl! I like her!",
+                    "ja": "ゆうかんな おんなのこ！ すきだな！"
+                  }
+                },
+                {
+                  "en": "The main character is 〇〇.",
+                  "ja": "しゅじんこうは 〇〇。",
+                  "reply": {
+                    "en": "Oh, I want to meet that character!",
+                    "ja": "わあ、その キャラクターに あいたいな！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Main characters are so fun to talk about!",
+            "ja": "しゅじんこうの はなしって すごく たのしいね！"
+          }
         }
       },
       "recap": {
@@ -3227,12 +4105,157 @@
         ],
         "aiTask": {
           "goalJa": "ハルと ほんの とうじょうじんぶつの せいかくを はなそう。What's ～ like? と きいたり、He's (She's) ～ and ～. / He's a little ～. で こたえたり しよう",
-          "starterEn": "I love the characters in my book. Do you know a brave character?",
+          "starterEn": "Kiko is reading The Magic Stone. The main character is a girl named Kai. Ask me about her!",
           "targetExpressions": [
             "She's brave and kind.",
             "What's ～ like?",
             "He's a little ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Kiko is reading The Magic Stone. The main character is a girl named Kai. Ask me about her!",
+                "ja": "キコは『まほうの いし』を よんでるよ。しゅじんこうは カイって いう おんなのこ。カイの こと、きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "What's Kai like?",
+                  "ja": "カイは どんな ひと？",
+                  "reply": {
+                    "en": "She's very brave! She saved an old man from the river!",
+                    "ja": "とても ゆうかん なんだ！ かわから おじいさんを たすけたんだよ！"
+                  }
+                },
+                {
+                  "en": "What's she like?",
+                  "ja": "その こは どんな ひと？",
+                  "reply": {
+                    "en": "She's small, but she's very smart!",
+                    "ja": "ちいさいけど、とても かしこいんだ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now I'll ask you. Think of a character you like. What's the character like?",
+                "ja": "こんどは ぼくが きくね。すきな とうじょうじんぶつを おもいうかべて。どんな せいかく？"
+              },
+              "answers": [
+                {
+                  "en": "She's brave and kind.",
+                  "ja": "ゆうかんで やさしいの。",
+                  "reply": {
+                    "en": "Brave and kind! A great friend!",
+                    "ja": "ゆうかんで やさしい！ すてきな ともだち だね！"
+                  }
+                },
+                {
+                  "en": "He's funny and smart.",
+                  "ja": "おもしろくて かしこいの。",
+                  "reply": {
+                    "en": "Funny and smart! I like that!",
+                    "ja": "おもしろくて かしこい！ いいね！"
+                  }
+                },
+                {
+                  "en": "She's 〇〇.",
+                  "ja": "〇〇 なの。",
+                  "reply": {
+                    "en": "Oh, I want to meet her!",
+                    "ja": "わあ、あって みたいな！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Kai has a cousin in the story. He never shares. What's he like?",
+                "ja": "カイには いとこが いるんだ。だれにも なにも わけないんだ。どんな せいかく だと おもう？"
+              },
+              "answers": [
+                {
+                  "en": "He's a little selfish.",
+                  "ja": "ちょっと じぶんかって だね。",
+                  "reply": {
+                    "en": "Yes! He keeps everything!",
+                    "ja": "そう！ なんでも ひとりじめ するんだ！"
+                  }
+                },
+                {
+                  "en": "He's a little mean.",
+                  "ja": "ちょっと いじわる だね。",
+                  "reply": {
+                    "en": "Yes. He's not very nice.",
+                    "ja": "うん。あんまり やさしく ないね。"
+                  }
+                },
+                {
+                  "en": "He's a little 〇〇.",
+                  "ja": "ちょっと 〇〇 だね。",
+                  "reply": {
+                    "en": "Yes, I think so, too!",
+                    "ja": "うん、ぼくも そう おもう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What about you? What are you like?",
+                "ja": "きみは？ きみは どんな せいかく？"
+              },
+              "answers": [
+                {
+                  "en": "I'm kind, but I'm a little shy.",
+                  "ja": "やさしいけど、ちょっと はずかしがりや。",
+                  "reply": {
+                    "en": "Me too! I'm shy sometimes.",
+                    "ja": "ぼくも！ ときどき はずかしく なるよ。"
+                  }
+                },
+                {
+                  "en": "I'm funny and a little noisy!",
+                  "ja": "おもしろくて、ちょっと にぎやか！",
+                  "reply": {
+                    "en": "Ha ha! I like noisy friends!",
+                    "ja": "あはは！ にぎやかな ともだち、すきだよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And what am I like? Tell me!",
+                "ja": "じゃあ、ぼくは どんな せいかく？ おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "You're funny and kind!",
+                  "ja": "おもしろくて やさしいよ！",
+                  "reply": {
+                    "en": "Thanks! You're so nice!",
+                    "ja": "ありがとう！ きみって やさしいね！"
+                  }
+                },
+                {
+                  "en": "You're brave and a little silly!",
+                  "ja": "ゆうかんで、ちょっと おちゃめ！",
+                  "reply": {
+                    "en": "Ha ha! That's true!",
+                    "ja": "あはは！ そのとおり！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Characters are just like real people!",
+            "ja": "とうじょうじんぶつって ほんとうの ひと みたいだね！"
+          }
         }
       },
       "recap": {
@@ -3735,12 +4758,149 @@
         ],
         "aiTask": {
           "goalJa": "リコと ぼうけんの おはなしの ヒーローと わるものに ついて はなそう。The hero is ～. / The villain wanted ～. / ～ tried to ～. を つかおう。じぶんで かんがえた ヒーローでも いいよ",
-          "starterEn": "I love adventure stories with a hero and a villain! Who's your favorite hero?",
+          "starterEn": "Let's sort the characters in The Magic Stone! Who's the hero?",
           "targetExpressions": [
             "The hero is ～.",
             "The villain wanted ～.",
             "He tried to ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's sort the characters in The Magic Stone! Who's the hero?",
+                "ja": "『まほうの いし』の とうじょうじんぶつを わけて みよう！ ヒーローは だれ？"
+              },
+              "answers": [
+                {
+                  "en": "The hero is Kai, of course!",
+                  "ja": "ヒーローは もちろん カイ！",
+                  "reply": {
+                    "en": "Yes! She's so brave!",
+                    "ja": "そう！ すごく ゆうかん だよね！"
+                  }
+                },
+                {
+                  "en": "The hero is Kai. She protected the village!",
+                  "ja": "ヒーローは カイ。むらを まもったの！",
+                  "reply": {
+                    "en": "That's right! She saved everyone!",
+                    "ja": "そのとおり！ みんなを たすけたね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Who's the villain?",
+                "ja": "わるものは だれ？"
+              },
+              "answers": [
+                {
+                  "en": "Lord Grim is the villain!",
+                  "ja": "グリムきょうが わるもの！",
+                  "reply": {
+                    "en": "Yes! He's so mean!",
+                    "ja": "そう！ すごく いじわる！"
+                  }
+                },
+                {
+                  "en": "It's Lord Grim!",
+                  "ja": "グリムきょう だよ！",
+                  "reply": {
+                    "en": "Right! He's a bad guy!",
+                    "ja": "そのとおり！ わるい やつ だよね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What did he want?",
+                "ja": "かれは なにが ほしかったの？"
+              },
+              "answers": [
+                {
+                  "en": "The villain wanted the magic stone.",
+                  "ja": "わるものは まほうの いしが ほしかったの。",
+                  "reply": {
+                    "en": "Right! It's very powerful!",
+                    "ja": "そのとおり！ とても つよい ちからが あるの！"
+                  }
+                },
+                {
+                  "en": "He wanted the stone. It's magic!",
+                  "ja": "いしが ほしかったの。まほうの いし だから！",
+                  "reply": {
+                    "en": "Yes! He wanted to control the storms!",
+                    "ja": "そう！ あらしを あやつりたかったの！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What did he do at night?",
+                "ja": "よるに なにを したの？"
+              },
+              "answers": [
+                {
+                  "en": "He tried to steal the stone.",
+                  "ja": "いしを ぬすもうと したの。",
+                  "reply": {
+                    "en": "Yes! But Kai stopped him!",
+                    "ja": "そう！ でも カイが とめたね！"
+                  }
+                },
+                {
+                  "en": "He tried to take it from Kai!",
+                  "ja": "カイから とろうと したの！",
+                  "reply": {
+                    "en": "Yes! But Kai protected it!",
+                    "ja": "そう！ でも カイが まもったね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's make our own story! Who's your hero?",
+                "ja": "こんどは じぶんたちの おはなしを つくろう！ きみの ヒーローは だれ？"
+              },
+              "answers": [
+                {
+                  "en": "The hero is a little robot!",
+                  "ja": "ヒーローは ちいさな ロボット！",
+                  "reply": {
+                    "en": "A robot hero! So cool!",
+                    "ja": "ロボットの ヒーロー！ かっこいい！"
+                  }
+                },
+                {
+                  "en": "The hero is a brave cat!",
+                  "ja": "ヒーローは ゆうかんな ネコ！",
+                  "reply": {
+                    "en": "A brave cat! I love it!",
+                    "ja": "ゆうかんな ネコ！ すてき！"
+                  }
+                },
+                {
+                  "en": "The hero is 〇〇.",
+                  "ja": "ヒーローは 〇〇。",
+                  "reply": {
+                    "en": "What a great hero!",
+                    "ja": "すてきな ヒーロー！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Every story needs a great hero!",
+            "ja": "どの おはなしにも すてきな ヒーローが ひつようだね！"
+          }
         }
       },
       "recap": {
@@ -4249,12 +5409,141 @@
         ],
         "aiTask": {
           "goalJa": "キコと すきな とうじょうじんぶつの はなしを しよう。I like ～ because ～. で りゆうを いおう。キコの こたえには Me too! / Really? で はんのうしてね",
-          "starterEn": "I'm thinking about my favorite story characters. Which character do you like the best? Why?",
+          "starterEn": "Let's talk about The Magic Stone! I like the old man because he's funny. Which character do you like?",
           "targetExpressions": [
             "I like ～ because ～.",
             "Which character do you like the best?",
             "Me too! / Really?"
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's talk about The Magic Stone! I like the old man because he's funny. Which character do you like?",
+                "ja": "『まほうの いし』の はなしを しよう！ わたしは おじいさんが すき。おもしろいから。きみは どの とうじょうじんぶつが すき？"
+              },
+              "answers": [
+                {
+                  "en": "I like the fox because he's clever.",
+                  "ja": "キツネが すき。かしこいから。",
+                  "reply": {
+                    "en": "Rusty! He tricked the guards with leaves!",
+                    "ja": "ラスティ！ はっぱで みはりを だましたよね！"
+                  }
+                },
+                {
+                  "en": "I like Kai because she never gives up.",
+                  "ja": "カイが すき。ぜったいに あきらめないから。",
+                  "reply": {
+                    "en": "Kai is so strong!",
+                    "ja": "カイって すごく つよいよね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Your turn! Ask me a question!",
+                "ja": "きみの ばん！ わたしに しつもん して！"
+              },
+              "answers": [
+                {
+                  "en": "Which character do you like the best?",
+                  "ja": "どの とうじょうじんぶつが いちばん すき？",
+                  "reply": {
+                    "en": "I like the old man the best! He's so funny!",
+                    "ja": "おじいさんが いちばん すき！ すごく おもしろいの！"
+                  }
+                },
+                {
+                  "en": "Kiko, which character do you like the best?",
+                  "ja": "キコ、どの とうじょうじんぶつが いちばん すき？",
+                  "reply": {
+                    "en": "The old man! He makes me laugh!",
+                    "ja": "おじいさん！ わらわせて くれるの！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And I like Lord Grim a little, too. He's a really cool villain!",
+                "ja": "それに、グリムきょうも ちょっと すき。すごく かっこいい わるもの なの！"
+              },
+              "answers": [
+                {
+                  "en": "Me too! Really! He's so cool!",
+                  "ja": "わたしも！ ほんとに！ すごく かっこいい！",
+                  "reply": {
+                    "en": "Ha ha! We both like villains!",
+                    "ja": "あはは！ ふたりとも わるものが すきだね！"
+                  }
+                },
+                {
+                  "en": "Really? He's so mean!",
+                  "ja": "ほんと？ すごく いじわる だよ！",
+                  "reply": {
+                    "en": "Ha ha! That's why he's a great villain!",
+                    "ja": "あはは！ だから すごい わるもの なの！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What about the old man? Do you like him?",
+                "ja": "おじいさんは どう？ すき？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I like him because he's funny.",
+                  "ja": "うん！ おもしろいから すき。",
+                  "reply": {
+                    "en": "He makes me laugh, too!",
+                    "ja": "わたしも わらっちゃう！"
+                  }
+                },
+                {
+                  "en": "Yes, but I like the fox more!",
+                  "ja": "うん、でも キツネの ほうが すき！",
+                  "reply": {
+                    "en": "The fox is great, too!",
+                    "ja": "キツネも すてき だよね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Which character do you want to meet?",
+                "ja": "どの とうじょうじんぶつに あいたい？"
+              },
+              "answers": [
+                {
+                  "en": "I want to meet Kai! She's so brave!",
+                  "ja": "カイに あいたい！ すごく ゆうかん だから！",
+                  "reply": {
+                    "en": "Me too! Let's go on an adventure with her!",
+                    "ja": "わたしも！ カイと いっしょに ぼうけんに いこう！"
+                  }
+                },
+                {
+                  "en": "I want to meet the fox! He's so clever!",
+                  "ja": "キツネに あいたい！ すごく かしこい から！",
+                  "reply": {
+                    "en": "He can teach us some tricks!",
+                    "ja": "とくいの わざを おしえて もらえるね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "I love talking about books with you!",
+            "ja": "きみと ほんの はなしを するの、だいすき！"
+          }
         }
       },
       "recap": {
@@ -4764,12 +6053,189 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと いっしょに とうじょうじんぶつカードを つくろう。This is ～. He's (She's) a ～. / He likes ～. / He's ～ and ～. で すきな キャラクターを しょうかいしてね。じぶんで かんがえた キャラクターでも OK",
-          "starterEn": "Let's make character cards together! Who's your character? Tell me about him or her.",
+          "starterEn": "Let's make character cards! Here's my card. This is Lord Grim. He's a villain! Show me your card!",
           "targetExpressions": [
             "This is ～. She's a ～.",
             "She likes ～.",
             "Her best friend is ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's make character cards! Here's my card. This is Lord Grim. He's a villain! Show me your card!",
+                "ja": "とうじょうじんぶつカードを つくろう！ これが ぼくの カード。これは グリムきょう。わるもの だよ！ きみの カードを みせて！"
+              },
+              "answers": [
+                {
+                  "en": "This is Mira. She's an inventor.",
+                  "ja": "これは ミラ。はつめいか だよ。",
+                  "reply": {
+                    "en": "An inventor! How cool!",
+                    "ja": "はつめいか！ かっこいい！"
+                  }
+                },
+                {
+                  "en": "This is Kai. She's a brave girl.",
+                  "ja": "これは カイ。ゆうかんな おんなのこ だよ。",
+                  "reply": {
+                    "en": "Kai! The hero!",
+                    "ja": "カイ！ ヒーロー だね！"
+                  }
+                },
+                {
+                  "en": "This is my own character. She's a 〇〇.",
+                  "ja": "これは わたしが かんがえた キャラクター。〇〇 だよ。",
+                  "reply": {
+                    "en": "Your own character! Wonderful!",
+                    "ja": "じぶんで かんがえた キャラクター！ すてき！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What does she like?",
+                "ja": "その こは なにが すきなの？"
+              },
+              "answers": [
+                {
+                  "en": "She likes building machines.",
+                  "ja": "きかいを つくるのが すきなの。",
+                  "reply": {
+                    "en": "Building machines! She's so smart!",
+                    "ja": "きかいを つくるの！ すごく かしこいね！"
+                  }
+                },
+                {
+                  "en": "She likes animals.",
+                  "ja": "どうぶつが すきなの。",
+                  "reply": {
+                    "en": "Animals are so cute!",
+                    "ja": "どうぶつって かわいいよね！"
+                  }
+                },
+                {
+                  "en": "She likes 〇〇.",
+                  "ja": "〇〇 が すきなの。",
+                  "reply": {
+                    "en": "Oh, that's nice!",
+                    "ja": "わあ、いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Who's her best friend?",
+                "ja": "いちばんの ともだちは だれ？"
+              },
+              "answers": [
+                {
+                  "en": "Her best friend is a robot.",
+                  "ja": "いちばんの ともだちは ロボット だよ。",
+                  "reply": {
+                    "en": "A robot? Just like me!",
+                    "ja": "ロボット？ ぼくと おなじ！"
+                  }
+                },
+                {
+                  "en": "Her best friend is a fox.",
+                  "ja": "いちばんの ともだちは キツネ だよ。",
+                  "reply": {
+                    "en": "A fox! So clever!",
+                    "ja": "キツネ！ かしこいね！"
+                  }
+                },
+                {
+                  "en": "Her best friend is 〇〇.",
+                  "ja": "いちばんの ともだちは 〇〇 だよ。",
+                  "reply": {
+                    "en": "What a nice friend!",
+                    "ja": "すてきな ともだち！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What's she like?",
+                "ja": "どんな せいかく？"
+              },
+              "answers": [
+                {
+                  "en": "She's smart and kind.",
+                  "ja": "かしこくて やさしいの。",
+                  "reply": {
+                    "en": "Smart and kind! Perfect!",
+                    "ja": "かしこくて やさしい！ ばっちり！"
+                  }
+                },
+                {
+                  "en": "She's brave and funny.",
+                  "ja": "ゆうかんで おもしろいの。",
+                  "reply": {
+                    "en": "Brave and funny! I like her!",
+                    "ja": "ゆうかんで おもしろい！ すきだな！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now look at my card again. What do you want to know about Lord Grim?",
+                "ja": "もう いちど ぼくの カードを みて。グリムきょうの なにが しりたい？"
+              },
+              "answers": [
+                {
+                  "en": "What does he like?",
+                  "ja": "かれは なにが すきなの？",
+                  "reply": {
+                    "en": "He likes storms! He's a little scary!",
+                    "ja": "あらしが すきなんだ！ ちょっと こわいよ！"
+                  }
+                },
+                {
+                  "en": "What's he like?",
+                  "ja": "かれは どんな せいかく？",
+                  "reply": {
+                    "en": "He's clever, but he's very selfish!",
+                    "ja": "かしこいけど、とても じぶんかって なんだ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Where should we put our cards?",
+                "ja": "カードは どこに はろうか？"
+              },
+              "answers": [
+                {
+                  "en": "On the library wall!",
+                  "ja": "としょかんの かべに！",
+                  "reply": {
+                    "en": "Great idea! Everyone can see them!",
+                    "ja": "いい かんがえ！ みんなが みられるね！"
+                  }
+                },
+                {
+                  "en": "Next to the door!",
+                  "ja": "ドアの よこに！",
+                  "reply": {
+                    "en": "OK! Everyone will see them there!",
+                    "ja": "いいよ！ そこなら みんなが みるね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Our cards look great together!",
+            "ja": "カードが ならぶと すてきだね！"
+          }
         }
       },
       "recap": {
@@ -5283,12 +6749,149 @@
         ],
         "aiTask": {
           "goalJa": "ハルと おはなしの はじめに ついて はなそう。At the beginning, ～. で すきな おはなしや じぶんで かんがえた おはなしの はじめを せつめいしよう",
-          "starterEn": "I'm starting a new story today! Do you know a story with a dragon? What happens at the beginning?",
+          "starterEn": "Let's read The Shy Dragon! What happened at the beginning?",
           "targetExpressions": [
             "At the beginning, ～.",
             "Every day, he ～.",
             "Nobody knew ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's read The Shy Dragon! What happened at the beginning?",
+                "ja": "『はずかしがりの ドラゴン』を よもう！ はじめに なにが おこったの？"
+              },
+              "answers": [
+                {
+                  "en": "At the beginning, the dragon was alone.",
+                  "ja": "はじめに、ドラゴンは ひとりぼっち だったの。",
+                  "reply": {
+                    "en": "Alone? Poor dragon!",
+                    "ja": "ひとりぼっち？ かわいそうな ドラゴン！"
+                  }
+                },
+                {
+                  "en": "At the beginning, Ember lived on a mountain.",
+                  "ja": "はじめに、エンバーは やまに すんで いたの。",
+                  "reply": {
+                    "en": "A big mountain! So high!",
+                    "ja": "おおきな やま！ すごく たかい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What did he do every day?",
+                "ja": "まいにち なにを して いたの？"
+              },
+              "answers": [
+                {
+                  "en": "Every day, he looked down at the village.",
+                  "ja": "まいにち、むらを みおろして いたの。",
+                  "reply": {
+                    "en": "I think he wanted to visit it!",
+                    "ja": "むらに いきたかったんだと おもう！"
+                  }
+                },
+                {
+                  "en": "Every day, he watched the people.",
+                  "ja": "まいにち、ひとびとを ながめて いたの。",
+                  "reply": {
+                    "en": "I think he wanted friends!",
+                    "ja": "ともだちが ほしかったんだと おもう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Did he go to the village?",
+                "ja": "むらに いったの？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, but people ran away.",
+                  "ja": "うん、でも ひとびとは にげちゃったの。",
+                  "reply": {
+                    "en": "Oh no! That's so sad!",
+                    "ja": "ええっ！ すごく かなしいね！"
+                  }
+                },
+                {
+                  "en": "Yes. But everyone was scared of him.",
+                  "ja": "うん。でも みんな ドラゴンを こわがったの。",
+                  "reply": {
+                    "en": "Poor Ember! He's so gentle!",
+                    "ja": "かわいそうな エンバー！ とても やさしいのに！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Did anyone know his name?",
+                "ja": "だれか かれの なまえを しってた？"
+              },
+              "answers": [
+                {
+                  "en": "No. Nobody knew his name.",
+                  "ja": "ううん。だれも かれの なまえを しらなかったの。",
+                  "reply": {
+                    "en": "So sad. His name is Ember!",
+                    "ja": "かなしいね。なまえは エンバー なのに！"
+                  }
+                },
+                {
+                  "en": "No! Nobody knew him at all.",
+                  "ja": "ううん！ だれも かれの ことを しらなかったの。",
+                  "reply": {
+                    "en": "He was so lonely!",
+                    "ja": "すごく さびしかった だろうね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now tell me the beginning of your favorite story!",
+                "ja": "こんどは きみの すきな おはなしの はじめを おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "At the beginning, a girl found a magic stone.",
+                  "ja": "はじめに、おんなのこが まほうの いしを みつけたの。",
+                  "reply": {
+                    "en": "A magic stone! Exciting!",
+                    "ja": "まほうの いし！ わくわく する！"
+                  }
+                },
+                {
+                  "en": "At the beginning, a robot was lost.",
+                  "ja": "はじめに、ロボットが まいごに なったの。",
+                  "reply": {
+                    "en": "A lost robot! What a start!",
+                    "ja": "まいごの ロボット！ すごい はじまり！"
+                  }
+                },
+                {
+                  "en": "At the beginning, 〇〇.",
+                  "ja": "はじめに、〇〇。",
+                  "reply": {
+                    "en": "Oh, I want to hear more!",
+                    "ja": "わあ、もっと ききたいな！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "I want to read the next part!",
+            "ja": "つづきが よみたいな！"
+          }
         }
       },
       "recap": {
@@ -5796,12 +7399,149 @@
         ],
         "aiTask": {
           "goalJa": "リコと おはなしの なかごろに ついて はなそう。In the middle, ～. / One day, ～. / Suddenly, ～. を つかって、なにが おこったか せつめいしよう",
-          "starterEn": "I'm reading the middle of a story. Something exciting happened! What happens in the middle of your favorite story?",
+          "starterEn": "Let's read the middle of The Shy Dragon! What happened in the middle?",
           "targetExpressions": [
             "In the middle, ～.",
             "One day, ～.",
             "Suddenly, ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's read the middle of The Shy Dragon! What happened in the middle?",
+                "ja": "『はずかしがりの ドラゴン』の なかごろを よもう！ なかごろで なにが おこったの？"
+              },
+              "answers": [
+                {
+                  "en": "In the middle, he met a little girl.",
+                  "ja": "なかごろで、ドラゴンは ちいさな おんなのこに あったの。",
+                  "reply": {
+                    "en": "A little girl! Her name is Lulu!",
+                    "ja": "ちいさな おんなのこ！ なまえは ルル！"
+                  }
+                },
+                {
+                  "en": "In the middle, Ember met a girl named Lulu.",
+                  "ja": "なかごろで、エンバーは ルルって いう おんなのこに あったの。",
+                  "reply": {
+                    "en": "Yes! Lulu is so cute!",
+                    "ja": "そう！ ルルって すごく かわいいの！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What happened to Lulu?",
+                "ja": "ルルは どう なったの？"
+              },
+              "answers": [
+                {
+                  "en": "One day, she got lost in the snow.",
+                  "ja": "あるひ、ゆきの なかで まいごに なったの。",
+                  "reply": {
+                    "en": "In the snow? She must be so cold!",
+                    "ja": "ゆきの なかで？ すごく さむい だろうね！"
+                  }
+                },
+                {
+                  "en": "One day, Lulu got lost!",
+                  "ja": "あるひ、ルルが まいごに なったの！",
+                  "reply": {
+                    "en": "Lost? Oh no!",
+                    "ja": "まいご？ たいへん！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Then what happened?",
+                "ja": "それから どう なったの？"
+              },
+              "answers": [
+                {
+                  "en": "Suddenly, Ember heard a small voice.",
+                  "ja": "とつぜん、エンバーに ちいさな こえが きこえたの。",
+                  "reply": {
+                    "en": "It was Lulu! She needed help!",
+                    "ja": "ルル だったの！ たすけが ひつよう だったんだね！"
+                  }
+                },
+                {
+                  "en": "Suddenly, Lulu called for help!",
+                  "ja": "とつぜん、ルルが たすけを よんだの！",
+                  "reply": {
+                    "en": "And Ember heard her!",
+                    "ja": "それを エンバーが きいたんだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Did Ember help her? He was so shy!",
+                "ja": "エンバーは ルルを たすけたの？ すごく はずかしがりや だったのに！"
+              },
+              "answers": [
+                {
+                  "en": "Yes! He walked out from behind a big rock.",
+                  "ja": "うん！ おおきな いわの うしろから でて きたの。",
+                  "reply": {
+                    "en": "So brave!",
+                    "ja": "すごく ゆうかん！"
+                  }
+                },
+                {
+                  "en": "Yes! He was shy, but he helped her.",
+                  "ja": "うん！ はずかしがりや だったけど、たすけたの。",
+                  "reply": {
+                    "en": "What a good dragon!",
+                    "ja": "なんて いい ドラゴン！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now make up your own story! What happens one day?",
+                "ja": "こんどは じぶんで おはなしを つくって！ あるひ なにが おこる？"
+              },
+              "answers": [
+                {
+                  "en": "One day, a cat found a treasure map!",
+                  "ja": "あるひ、ネコが たからの ちずを みつけたの！",
+                  "reply": {
+                    "en": "A treasure map! Exciting!",
+                    "ja": "たからの ちず！ わくわく する！"
+                  }
+                },
+                {
+                  "en": "Suddenly, a dragon came to my school!",
+                  "ja": "とつぜん、ドラゴンが がっこうに きたの！",
+                  "reply": {
+                    "en": "A dragon at school? Ha ha!",
+                    "ja": "がっこうに ドラゴン？ あはは！"
+                  }
+                },
+                {
+                  "en": "One day, 〇〇.",
+                  "ja": "あるひ、〇〇。",
+                  "reply": {
+                    "en": "Wow! What a fun story!",
+                    "ja": "わあ！ たのしい おはなし！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "I can't wait to read the end!",
+            "ja": "おわりを よむのが まちきれない！"
+          }
         }
       },
       "recap": {
@@ -6312,12 +8052,149 @@
         ],
         "aiTask": {
           "goalJa": "キコと おはなしの おわりに ついて はなそう。At the end, ～. / Finally, ～. / The ending was ～. で すきな おはなしの けつまつを つたえよう（さいごを しらない 人の ために、ないしょに しても OK）",
-          "starterEn": "I just finished a great book! The ending surprised me. Do you like happy endings or surprise endings?",
+          "starterEn": "I finished The Shy Dragon! Did you finish it, too?",
           "targetExpressions": [
             "At the end, ～.",
             "Finally, ～.",
             "The ending was ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "I finished The Shy Dragon! Did you finish it, too?",
+                "ja": "『はずかしがりの ドラゴン』、よみおわったよ！ きみも よみおわった？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! At the end, they became friends.",
+                  "ja": "うん！ さいごに、ふたりは ともだちに なったね。",
+                  "reply": {
+                    "en": "Yes! I was so happy!",
+                    "ja": "うん！ すごく うれしかった！"
+                  }
+                },
+                {
+                  "en": "Yes! I finished it last night!",
+                  "ja": "うん！ きのうの よるに よみおわったよ！",
+                  "reply": {
+                    "en": "Great! Now we can talk about it!",
+                    "ja": "よかった！ これで いっしょに はなせるね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Was Lulu scared of Ember?",
+                "ja": "ルルは エンバーが こわかったの？"
+              },
+              "answers": [
+                {
+                  "en": "A little. But finally, she liked him!",
+                  "ja": "ちょっとね。でも さいごには すきに なったの！",
+                  "reply": {
+                    "en": "Yes! Lulu has a big heart!",
+                    "ja": "うん！ ルルって こころが ひろいね！"
+                  }
+                },
+                {
+                  "en": "Yes, at first. But not at the end!",
+                  "ja": "うん、はじめはね。でも さいごは ちがったよ！",
+                  "reply": {
+                    "en": "Right! They became good friends!",
+                    "ja": "そうだね！ なかよしに なったね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How did Lulu get home?",
+                "ja": "ルルは どうやって いえに かえったの？"
+              },
+              "answers": [
+                {
+                  "en": "Finally, Ember took Lulu home on his back.",
+                  "ja": "さいごに、エンバーが ルルを せなかに のせて つれて かえったの。",
+                  "reply": {
+                    "en": "On his back! So fun!",
+                    "ja": "せなかに のって！ たのしそう！"
+                  }
+                },
+                {
+                  "en": "Ember flew her home!",
+                  "ja": "エンバーが とんで つれて かえったの！",
+                  "reply": {
+                    "en": "Yes! Flying on a dragon!",
+                    "ja": "そう！ ドラゴンに のって そらを とぶの！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Did the villagers run away?",
+                "ja": "むらの ひとたちは にげたの？"
+              },
+              "answers": [
+                {
+                  "en": "No! The children cheered.",
+                  "ja": "ううん！ こどもたちが よろこんで さけんだの。",
+                  "reply": {
+                    "en": "Hooray for Ember!",
+                    "ja": "エンバー、ばんざい！"
+                  }
+                },
+                {
+                  "en": "No. Everyone was happy!",
+                  "ja": "ううん。みんな よろこんだの！",
+                  "reply": {
+                    "en": "Yes! Nobody was scared!",
+                    "ja": "そう！ だれも こわがらなかったね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What did you think of the ending?",
+                "ja": "おわりかたは どう おもった？"
+              },
+              "answers": [
+                {
+                  "en": "The ending was happy!",
+                  "ja": "しあわせな おわりかた だった！",
+                  "reply": {
+                    "en": "I think so, too!",
+                    "ja": "わたしも そう おもう！"
+                  }
+                },
+                {
+                  "en": "The ending was really sweet.",
+                  "ja": "すごく あたたかい おわりかた だった。",
+                  "reply": {
+                    "en": "Yes! It made me smile!",
+                    "ja": "うん！ にっこり しちゃった！"
+                  }
+                },
+                {
+                  "en": "The ending was 〇〇.",
+                  "ja": "おわりかたは 〇〇 だった。",
+                  "reply": {
+                    "en": "I see! I loved it!",
+                    "ja": "そっか！ わたしは だいすき だったよ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Happy endings are the best!",
+            "ja": "しあわせな おわりかたって さいこう！"
+          }
         }
       },
       "recap": {
@@ -6826,12 +8703,149 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが おはなしを すこしずつ はなすよ。What happened next? / Can you tell me more? / And then? と きいて、つづきを ききだそう。さいごに じぶんの かんそうも いおう",
-          "starterEn": "Let me tell you a story. Once, a boy found a key in the sand. That's all I'll say... unless you ask me!",
+          "starterEn": "Professor Quill has a new story. Let me tell you! A boy named Tom saw a tiny door!",
           "targetExpressions": [
             "What happened next?",
             "Can you tell me more?",
             "And then?"
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Professor Quill has a new story. Let me tell you! A boy named Tom saw a tiny door!",
+                "ja": "クイルはかせの あたらしい おはなし だよ。おしえて あげる！ トムって いう おとこのこが ちいさな ドアを みつけたんだ！"
+              },
+              "answers": [
+                {
+                  "en": "What happened next?",
+                  "ja": "それから どう なったの？",
+                  "reply": {
+                    "en": "He found a golden handle on the door!",
+                    "ja": "ドアに きんいろの とってを みつけたんだ！"
+                  }
+                },
+                {
+                  "en": "A tiny door? Can you tell me more?",
+                  "ja": "ちいさな ドア？ もっと おしえて くれる？",
+                  "reply": {
+                    "en": "Sure! The door had a golden handle!",
+                    "ja": "いいよ！ ドアには きんいろの とってが ついてたんだ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "The handle was shiny! Ask me more!",
+                "ja": "とっては ピカピカ だったよ！ もっと きいて！"
+              },
+              "answers": [
+                {
+                  "en": "Can you tell me more?",
+                  "ja": "もっと おしえて くれる？",
+                  "reply": {
+                    "en": "A cat was waiting by the door!",
+                    "ja": "ドアの そばで ネコが まって いたんだ！"
+                  }
+                },
+                {
+                  "en": "And then?",
+                  "ja": "それで？",
+                  "reply": {
+                    "en": "Then, Tom saw a cat by the door!",
+                    "ja": "それから、トムは ドアの そばに ネコを みつけたんだ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "The cat looked at Tom. Then it said, \"Come in!\"",
+                "ja": "ネコは トムを みた。そして いったんだ。「はいって！」"
+              },
+              "answers": [
+                {
+                  "en": "And then?",
+                  "ja": "それで？",
+                  "reply": {
+                    "en": "Tom opened the door very slowly!",
+                    "ja": "トムは とても ゆっくり ドアを あけたんだ！"
+                  }
+                },
+                {
+                  "en": "A talking cat? What happened next?",
+                  "ja": "しゃべる ネコ？ それから どう なったの？",
+                  "reply": {
+                    "en": "Yes! And Tom opened the door slowly!",
+                    "ja": "そう！ そして トムは ゆっくり ドアを あけたんだ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Inside, there was a big library! It was full of books!",
+                "ja": "なかには、おおきな としょかんが あったんだ！ ほんで いっぱい だったよ！"
+              },
+              "answers": [
+                {
+                  "en": "Can you tell me more?",
+                  "ja": "もっと おしえて くれる？",
+                  "reply": {
+                    "en": "The books were flying like birds!",
+                    "ja": "ほんが とりみたいに とんで いたんだ！"
+                  }
+                },
+                {
+                  "en": "Wow! What happened next?",
+                  "ja": "わあ！ それから どう なったの？",
+                  "reply": {
+                    "en": "The books started to fly!",
+                    "ja": "ほんが とびはじめたんだ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Professor Quill stopped there! What do you think of the story?",
+                "ja": "クイルはかせは そこで おわりに したんだ！ この おはなし、どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "It's really exciting! I want to know more!",
+                  "ja": "すごく わくわく する！ もっと しりたい！",
+                  "reply": {
+                    "en": "Me too! I want to hear the rest!",
+                    "ja": "ぼくも！ つづきが ききたいな！"
+                  }
+                },
+                {
+                  "en": "I love it! The flying books are so cool!",
+                  "ja": "だいすき！ とぶ ほんって すごく かっこいい！",
+                  "reply": {
+                    "en": "I want a flying book, too!",
+                    "ja": "ぼくも とぶ ほんが ほしいな！"
+                  }
+                },
+                {
+                  "en": "I think it's 〇〇.",
+                  "ja": "〇〇 だと おもう。",
+                  "reply": {
+                    "en": "I see! I like it, too!",
+                    "ja": "そっか！ ぼくも すきだよ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's listen to the next part together!",
+            "ja": "つづきを いっしょに きこうね！"
+          }
         }
       },
       "recap": {
@@ -7338,12 +9352,165 @@
         ],
         "aiTask": {
           "goalJa": "ハルに すきな おはなしの あらすじを 30びょうで はなそう。First, ～. Then, ～. At the end, ～. の 3つの ステップで。ハルの しつもんにも こたえてね",
-          "starterEn": "Let's play the thirty-second story game! Choose a story you know, and tell me what happens. First, what's the story about?",
+          "starterEn": "Can you retell The Shy Dragon in thirty seconds?",
           "targetExpressions": [
             "The story is about ～.",
             "First, ～. Then, ～.",
             "At the end, ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Can you retell The Shy Dragon in thirty seconds?",
+                "ja": "『はずかしがりの ドラゴン』の あらすじを 30びょうで はなせる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I can do it!",
+                  "ja": "うん！ できるよ！",
+                  "reply": {
+                    "en": "OK! Ready, go!",
+                    "ja": "よし！ よーい、スタート！"
+                  }
+                },
+                {
+                  "en": "Sure! Let's try!",
+                  "ja": "いいよ！ やって みよう！",
+                  "reply": {
+                    "en": "Great! Ready, go!",
+                    "ja": "いいね！ よーい、スタート！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What's the story about?",
+                "ja": "なんの おはなし？"
+              },
+              "answers": [
+                {
+                  "en": "The story is about a shy dragon and a lost girl.",
+                  "ja": "はずかしがりの ドラゴンと まいごの おんなのこの おはなし。",
+                  "reply": {
+                    "en": "Good start!",
+                    "ja": "いい はじまり！"
+                  }
+                },
+                {
+                  "en": "The story is about a dragon named Ember.",
+                  "ja": "エンバーって いう ドラゴンの おはなし。",
+                  "reply": {
+                    "en": "Nice start!",
+                    "ja": "いい はじまり だね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What happens first?",
+                "ja": "さいしょに なにが おこるの？"
+              },
+              "answers": [
+                {
+                  "en": "First, the dragon was alone. Then, he met a girl in the snow.",
+                  "ja": "まず、ドラゴンは ひとりぼっち だった。それから、ゆきの なかで おんなのこに あったの。",
+                  "reply": {
+                    "en": "Good! Keep going!",
+                    "ja": "いいね！ つづけて！"
+                  }
+                },
+                {
+                  "en": "First, Ember lived on a mountain. Then, he met Lulu.",
+                  "ja": "まず、エンバーは やまに すんで いた。それから、ルルに あったの。",
+                  "reply": {
+                    "en": "Nice! Keep going!",
+                    "ja": "いいよ！ つづけて！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And at the end?",
+                "ja": "それで、さいごは？"
+              },
+              "answers": [
+                {
+                  "en": "At the end, they became friends.",
+                  "ja": "さいごに、ふたりは ともだちに なったの。",
+                  "reply": {
+                    "en": "Done! Twenty-five seconds!",
+                    "ja": "おわり！ 25びょう！"
+                  }
+                },
+                {
+                  "en": "At the end, Ember took Lulu home.",
+                  "ja": "さいごに、エンバーが ルルを いえに つれて かえったの。",
+                  "reply": {
+                    "en": "Done! Twenty-eight seconds!",
+                    "ja": "おわり！ 28びょう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "That was fast! Was it easy?",
+                "ja": "はやかったね！ かんたん だった？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! It was easy!",
+                  "ja": "うん！ かんたん だった！",
+                  "reply": {
+                    "en": "You're a great storyteller!",
+                    "ja": "きみって おはなしが じょうずだね！"
+                  }
+                },
+                {
+                  "en": "No, it was hard! But it was fun!",
+                  "ja": "ううん、むずかしかった！ でも たのしかった！",
+                  "reply": {
+                    "en": "You still did it! Amazing!",
+                    "ja": "それでも できたね！ すごい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now it's my turn! I'll retell The Magic Stone. Are you ready?",
+                "ja": "こんどは ぼくの ばん！『まほうの いし』の あらすじを はなすね。じゅんびは いい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I'm ready!",
+                  "ja": "うん！ じゅんび できた！",
+                  "reply": {
+                    "en": "OK! Start the timer!",
+                    "ja": "よし！ タイマーを スタートして！"
+                  }
+                },
+                {
+                  "en": "Yes! Go, Haru!",
+                  "ja": "うん！ がんばって、ハル！",
+                  "reply": {
+                    "en": "Here I go!",
+                    "ja": "いくよ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Retelling stories is so much fun!",
+            "ja": "あらすじを はなすのって すごく たのしいね！"
+          }
         }
       },
       "recap": {
@@ -7849,12 +10016,141 @@
         ],
         "aiTask": {
           "goalJa": "リコと おはなしの とうじょうじんぶつの きもちに ついて はなそう。Why was ～ sad? と きいたり、She was ～ because ～. / I think she felt ～ because ～. で こたえたり しよう",
-          "starterEn": "In my story, a boy cried at the end of chapter one. Can you guess why? Ask me questions!",
+          "starterEn": "Look at this picture. Kai is crying. Ask me about it!",
           "targetExpressions": [
             "She was sad because ～.",
             "Why was ～ sad?",
             "I think she felt ～ because ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look at this picture. Kai is crying. Ask me about it!",
+                "ja": "この えを みて。カイが ないてるの。きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "Why was Kai sad?",
+                  "ja": "カイは どうして かなしかったの？",
+                  "reply": {
+                    "en": "She lost her friend, Rusty the fox.",
+                    "ja": "ともだちの キツネの ラスティが いなく なったの。"
+                  }
+                },
+                {
+                  "en": "Why was she sad?",
+                  "ja": "どうして かなしかったの？",
+                  "reply": {
+                    "en": "Rusty the fox was gone!",
+                    "ja": "キツネの ラスティが いなく なったの！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What happened to Rusty? Do you remember?",
+                "ja": "ラスティに なにが あったか、おぼえてる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! There was a big storm. After that, he was gone.",
+                  "ja": "うん！ おおきな あらしが あって、その あと いなく なったの。",
+                  "reply": {
+                    "en": "Right. It was a scary storm.",
+                    "ja": "そうだね。こわい あらし だったね。"
+                  }
+                },
+                {
+                  "en": "Yes. He got lost in the storm.",
+                  "ja": "うん。あらしで まいごに なったの。",
+                  "reply": {
+                    "en": "That's right. Poor Rusty!",
+                    "ja": "そのとおり。かわいそうな ラスティ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So, why was Kai sad?",
+                "ja": "じゃあ、カイは どうして かなしかったの？"
+              },
+              "answers": [
+                {
+                  "en": "She was sad because she lost her friend.",
+                  "ja": "ともだちが いなく なったから かなしかったの。",
+                  "reply": {
+                    "en": "Yes. Rusty was her best friend.",
+                    "ja": "うん。ラスティは いちばんの ともだち だったの。"
+                  }
+                },
+                {
+                  "en": "She was sad because Rusty was gone.",
+                  "ja": "ラスティが いなく なったから かなしかったの。",
+                  "reply": {
+                    "en": "Right. She missed him so much.",
+                    "ja": "そうだね。すごく あいたかったんだね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How do you think she felt in the big forest?",
+                "ja": "おおきな もりの なかで、カイは どんな きもち だったと おもう？"
+              },
+              "answers": [
+                {
+                  "en": "I think she felt lonely because she was all alone.",
+                  "ja": "ひとりぼっち だったから、さびしかったと おもう。",
+                  "reply": {
+                    "en": "Me too. The forest was so big.",
+                    "ja": "わたしも そう おもう。もりは すごく おおきかったもんね。"
+                  }
+                },
+                {
+                  "en": "I think she felt scared because it was dark.",
+                  "ja": "くらかったから、こわかったと おもう。",
+                  "reply": {
+                    "en": "Yes. I'd be scared, too.",
+                    "ja": "うん。わたしも こわく なっちゃう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What do you think Kai should do now?",
+                "ja": "カイは これから どう したら いいと おもう？"
+              },
+              "answers": [
+                {
+                  "en": "She should look for Rusty!",
+                  "ja": "ラスティを さがした ほうが いい！",
+                  "reply": {
+                    "en": "Yes! I hope she finds him!",
+                    "ja": "うん！ みつかると いいな！"
+                  }
+                },
+                {
+                  "en": "She should ask her friends for help!",
+                  "ja": "ともだちに たすけて もらった ほうが いい！",
+                  "reply": {
+                    "en": "Good idea! Friends can help!",
+                    "ja": "いい かんがえ！ ともだちなら たすけて くれるね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's read on and find Rusty!",
+            "ja": "つづきを よんで、ラスティを さがそう！"
+          }
         }
       },
       "recap": {
@@ -8357,12 +10653,149 @@
         ],
         "aiTask": {
           "goalJa": "キコと so を つかって はなそう。キコが「きもち」を いうから、～, so ～. で その あと どう したかを つなげて こたえよう。とくに さいごの しつもんは じぶんの ことで こたえてね",
-          "starterEn": "Let's play the So Game! I'll say a feeling, and you say what happened. I was hungry, so... what did I do?",
+          "starterEn": "Look at this page. A hunter came to Ember's mountain. How did Ember feel?",
           "targetExpressions": [
             "He was scared, so he ran away.",
             "～, so ～.",
             "～ because ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look at this page. A hunter came to Ember's mountain. How did Ember feel?",
+                "ja": "この ページを みて。かりゅうどが エンバーの やまに きたの。エンバーは どんな きもち だった？"
+              },
+              "answers": [
+                {
+                  "en": "He was scared, so he ran away.",
+                  "ja": "こわかったから、にげたの。",
+                  "reply": {
+                    "en": "Yes. Poor Ember!",
+                    "ja": "うん。かわいそうな エンバー！"
+                  }
+                },
+                {
+                  "en": "He was scared because the hunter was big.",
+                  "ja": "かりゅうどが おおきかったから、こわかったの。",
+                  "reply": {
+                    "en": "Right. So he ran away!",
+                    "ja": "そうだね。だから にげたんだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Where did he go?",
+                "ja": "エンバーは どこへ いったの？"
+              },
+              "answers": [
+                {
+                  "en": "He hid in a cave.",
+                  "ja": "どうくつに かくれたの。",
+                  "reply": {
+                    "en": "Right! Nobody saw him for many days.",
+                    "ja": "そのとおり！ なんにちも だれにも みられなかったの。"
+                  }
+                },
+                {
+                  "en": "In a cave on the mountain.",
+                  "ja": "やまの どうくつの なか。",
+                  "reply": {
+                    "en": "Yes! He stayed there for many days.",
+                    "ja": "そう！ なんにちも そこに いたの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Later, Lulu was cold. What did Ember do?",
+                "ja": "その あと、ルルが さむがったの。エンバーは どう した？"
+              },
+              "answers": [
+                {
+                  "en": "Lulu was cold, so he made a fire.",
+                  "ja": "ルルが さむかった。だから、ひを おこしたの。",
+                  "reply": {
+                    "en": "Yes! So kind!",
+                    "ja": "そう！ やさしいね！"
+                  }
+                },
+                {
+                  "en": "He made a fire because she was cold.",
+                  "ja": "ルルが さむかったから、ひを おこしたの。",
+                  "reply": {
+                    "en": "Right! He was so kind to her!",
+                    "ja": "そのとおり！ ルルに とても やさしかったね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now tell me about you! When you're hungry, what do you do?",
+                "ja": "こんどは きみの こと おしえて！ おなかが すいた とき、どう する？"
+              },
+              "answers": [
+                {
+                  "en": "I'm hungry, so I eat a snack!",
+                  "ja": "おなかが すいたから、おやつを たべるよ！",
+                  "reply": {
+                    "en": "Me too! I love snacks!",
+                    "ja": "わたしも！ おやつ だいすき！"
+                  }
+                },
+                {
+                  "en": "I'm hungry, so I eat a big rice ball!",
+                  "ja": "おなかが すいたから、おおきな おにぎりを たべるよ！",
+                  "reply": {
+                    "en": "Yum! Rice balls are the best!",
+                    "ja": "おいしそう！ おにぎりって さいこう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And when you're happy, what do you do?",
+                "ja": "じゃあ、うれしい とき、どう する？"
+              },
+              "answers": [
+                {
+                  "en": "I'm happy, so I sing a song!",
+                  "ja": "うれしいから、うたを うたうよ！",
+                  "reply": {
+                    "en": "Ha ha! I want to sing with you!",
+                    "ja": "あはは！ いっしょに うたいたいな！"
+                  }
+                },
+                {
+                  "en": "I'm happy, so I dance!",
+                  "ja": "うれしいから、おどるよ！",
+                  "reply": {
+                    "en": "I want to see your dance!",
+                    "ja": "きみの ダンス、みて みたいな！"
+                  }
+                },
+                {
+                  "en": "I'm happy, so I 〇〇.",
+                  "ja": "うれしいから、〇〇。",
+                  "reply": {
+                    "en": "That sounds fun!",
+                    "ja": "たのしそう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Now I understand Ember better! Thanks!",
+            "ja": "エンバーの きもちが よく わかったよ！ ありがとう！"
+          }
         }
       },
       "recap": {
@@ -8862,12 +11295,149 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと when を つかって おはなしを つくろう。ビリモが「ふしぎな ばめん」を はなすから、When ～, ～. で つづきを たして いこう",
-          "starterEn": "Let's make a magical story together. When I opened my bedroom window, a bird flew in! What happened when it landed? You decide!",
+          "starterEn": "Listen! The library clock is ringing! Look at that wall! What happened?",
           "targetExpressions": [
             "When ～, ～.",
             "When the bell rang, ～.",
             "～ when ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Listen! The library clock is ringing! Look at that wall! What happened?",
+                "ja": "きいて！ としょかんの とけいが なってる！ あの かべを みて！ なにが おこったの？"
+              },
+              "answers": [
+                {
+                  "en": "When the bell rang, the door opened!",
+                  "ja": "かねが なった とき、ドアが ひらいたよ！",
+                  "reply": {
+                    "en": "Wow! A secret door!",
+                    "ja": "わあ！ ひみつの ドア！"
+                  }
+                },
+                {
+                  "en": "Look! A door opened when the bell rang!",
+                  "ja": "みて！ かねが なった とき、ドアが ひらいたよ！",
+                  "reply": {
+                    "en": "Yes! This library is magical!",
+                    "ja": "うん！ この としょかんは まほうの としょかん だね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's go in together! What do you see?",
+                "ja": "いっしょに はいろう！ なにが みえる？"
+              },
+              "answers": [
+                {
+                  "en": "I see a big book on a table!",
+                  "ja": "テーブルの うえに おおきな ほんが ある！",
+                  "reply": {
+                    "en": "A big book! It looks very old!",
+                    "ja": "おおきな ほん！ すごく ふるそう！"
+                  }
+                },
+                {
+                  "en": "When I looked inside, I saw a big book!",
+                  "ja": "なかを みたら、おおきな ほんが あった！",
+                  "reply": {
+                    "en": "Me too! It's on a table!",
+                    "ja": "ぼくも みえた！ テーブルの うえに あるね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "When I touched the book, it started to glow! What should we do?",
+                "ja": "ぼくが ほんに さわったら、ひかりはじめた！ どう しよう？"
+              },
+              "answers": [
+                {
+                  "en": "When it stops, let's open it!",
+                  "ja": "とまったら、あけて みよう！",
+                  "reply": {
+                    "en": "OK! We can wait and see!",
+                    "ja": "うん！ まって みようね！"
+                  }
+                },
+                {
+                  "en": "Let's ask the owl when it stops glowing.",
+                  "ja": "ひかるのが とまったら、ふくろうに きいて みよう。",
+                  "reply": {
+                    "en": "Good idea! Professor Quill knows everything!",
+                    "ja": "いい かんがえ！ クイルはかせは なんでも しってるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now we can make our own story! When the bell rang, what happened?",
+                "ja": "こんどは じぶんたちの おはなしを つくろう！ かねが なった とき、なにが おこった？"
+              },
+              "answers": [
+                {
+                  "en": "When the bell rang, a dragon came in!",
+                  "ja": "かねが なった とき、ドラゴンが はいって きた！",
+                  "reply": {
+                    "en": "A dragon? Oh my!",
+                    "ja": "ドラゴン？ たいへん！"
+                  }
+                },
+                {
+                  "en": "When the bell rang, all the books flew!",
+                  "ja": "かねが なった とき、ほんが ぜんぶ とんだ！",
+                  "reply": {
+                    "en": "Flying books! So cool!",
+                    "ja": "とぶ ほん！ かっこいい！"
+                  }
+                },
+                {
+                  "en": "When the bell rang, 〇〇.",
+                  "ja": "かねが なった とき、〇〇。",
+                  "reply": {
+                    "en": "Wow! What a story!",
+                    "ja": "わあ！ すごい おはなし！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Tell me one more! What happens when the moon comes out?",
+                "ja": "もう 1つ おしえて！ つきが でると なにが おこる？"
+              },
+              "answers": [
+                {
+                  "en": "When the moon comes out, the owl wakes up!",
+                  "ja": "つきが でると、ふくろうが めを さますよ！",
+                  "reply": {
+                    "en": "Ha ha! Professor Quill is an owl!",
+                    "ja": "あはは！ クイルはかせも ふくろう だね！"
+                  }
+                },
+                {
+                  "en": "The books sing when the moon comes out!",
+                  "ja": "つきが でると、ほんが うたうよ！",
+                  "reply": {
+                    "en": "Singing books! I love it!",
+                    "ja": "うたう ほん！ すてき！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a magical story!",
+            "ja": "まほうみたいな おはなし だね！"
+          }
         }
       },
       "recap": {
@@ -9372,12 +11942,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルと if を つかって はなそう。ハルが ふしぎな ほんの はなしを するから、If ～, we can (will) ～. で アイデアを いおう",
-          "starterEn": "I found a strange box in the library. It's locked! What can we do? Start with If we...",
+          "starterEn": "This book won't open! There's a lock on it. What can we do?",
           "targetExpressions": [
             "If we find the key, we can ～.",
             "If ～, we will ～.",
             "What will happen if ～?"
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "This book won't open! There's a lock on it. What can we do?",
+                "ja": "この ほん、ひらかない！ かぎが かかってる。どう したら いい？"
+              },
+              "answers": [
+                {
+                  "en": "If we find the key, we can open the book.",
+                  "ja": "かぎを みつけたら、ほんを ひらけるよ。",
+                  "reply": {
+                    "en": "Yes! Let's look for it!",
+                    "ja": "そうだね！ さがそう！"
+                  }
+                },
+                {
+                  "en": "If we find the key, we can read it!",
+                  "ja": "かぎを みつけたら、よめるよ！",
+                  "reply": {
+                    "en": "Good idea! I want to read it!",
+                    "ja": "いい かんがえ！ よんで みたいな！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look, there's a note. It says, \"The key is in a place full of feelings.\" What does that mean?",
+                "ja": "みて、メモが ある。「かぎは きもちで いっぱいの ばしょに ある」って かいて ある。どういう いみ？"
+              },
+              "answers": [
+                {
+                  "en": "If we look carefully, we will find a clue.",
+                  "ja": "よく みれば、ヒントが みつかるよ。",
+                  "reply": {
+                    "en": "Good thinking!",
+                    "ja": "いい かんがえ！"
+                  }
+                },
+                {
+                  "en": "If we ask Professor Quill, we will find out!",
+                  "ja": "クイルはかせに きけば、わかるよ！",
+                  "reply": {
+                    "en": "Good idea! He knows a lot!",
+                    "ja": "いい かんがえ！ はかせは ものしり だもんね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me something!",
+                "ja": "こんどは きみが なにか きいて！"
+              },
+              "answers": [
+                {
+                  "en": "What will happen if we open it?",
+                  "ja": "もし ひらいたら、どう なるの？",
+                  "reply": {
+                    "en": "Maybe a story will come alive!",
+                    "ja": "おはなしが ほんとうに なるかも！"
+                  }
+                },
+                {
+                  "en": "What will happen if we can't find the key?",
+                  "ja": "もし かぎが みつからなかったら、どう なるの？",
+                  "reply": {
+                    "en": "Then we'll look again tomorrow!",
+                    "ja": "そしたら あした また さがそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I think a dragon is inside the book! If a dragon comes out, what will you do?",
+                "ja": "ほんの なかに ドラゴンが いると おもう！ もし ドラゴンが でて きたら、どう する？"
+              },
+              "answers": [
+                {
+                  "en": "If a dragon comes out, I will say hello!",
+                  "ja": "もし ドラゴンが でて きたら、こんにちはって いうよ！",
+                  "reply": {
+                    "en": "Ha ha! I hope it's Ember!",
+                    "ja": "あはは！ エンバーだと いいな！"
+                  }
+                },
+                {
+                  "en": "I will run away fast!",
+                  "ja": "はやく にげるよ！",
+                  "reply": {
+                    "en": "Ha ha! Me too!",
+                    "ja": "あはは！ ぼくも！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "OK! Where should we look for the key?",
+                "ja": "よし！ どこで かぎを さがそうか？"
+              },
+              "answers": [
+                {
+                  "en": "Let's look in the Picture Book Room!",
+                  "ja": "えほんの へやで さがそう！",
+                  "reply": {
+                    "en": "Good idea! Picture books are full of feelings!",
+                    "ja": "いい かんがえ！ えほんは きもちで いっぱい だね！"
+                  }
+                },
+                {
+                  "en": "Under the big table!",
+                  "ja": "おおきな テーブルの した！",
+                  "reply": {
+                    "en": "OK! I'll check!",
+                    "ja": "わかった！ みて みるね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "If we work together, we will find it!",
+            "ja": "いっしょに がんばれば、きっと みつかるよ！"
+          }
         }
       },
       "recap": {
@@ -9887,12 +12586,165 @@
         ],
         "aiTask": {
           "goalJa": "リコと いっしょに きもちの ちずを つくろう。すきな おはなしの とうじょうじんぶつを えらんで、At first, he felt ～. Later, he felt ～. / His feelings changed because ～. で きもちの へんかを つたえよう",
-          "starterEn": "Let's make a Feelings Map! Choose a character from a story you know. How did the character feel at first?",
+          "starterEn": "Let's make a feelings map for Lulu! How did she feel at first?",
           "targetExpressions": [
             "At first, she felt ～.",
             "Later, she felt ～.",
             "Her feelings changed because ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's make a feelings map for Lulu! How did she feel at first?",
+                "ja": "ルルの きもちの ちずを つくろう！ はじめは どんな きもち だった？"
+              },
+              "answers": [
+                {
+                  "en": "At first, she felt lonely.",
+                  "ja": "はじめは、さびしかったの。",
+                  "reply": {
+                    "en": "Yes. She was lost in the snow.",
+                    "ja": "うん。ゆきの なかで まいごに なってたもんね。"
+                  }
+                },
+                {
+                  "en": "At first, she felt scared.",
+                  "ja": "はじめは、こわかったの。",
+                  "reply": {
+                    "en": "Right. The snow was so deep.",
+                    "ja": "そうだね。ゆきが すごく ふかかったもんね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And how did she feel later?",
+                "ja": "じゃあ、その あとは どんな きもち だった？"
+              },
+              "answers": [
+                {
+                  "en": "Later, she felt happy.",
+                  "ja": "その あと、うれしく なったの。",
+                  "reply": {
+                    "en": "Happy! I'll draw a big smile!",
+                    "ja": "うれしい！ おおきな えがおを かくね！"
+                  }
+                },
+                {
+                  "en": "Later, she felt safe and warm.",
+                  "ja": "その あと、あんしんして あたたかく なったの。",
+                  "reply": {
+                    "en": "Safe and warm! Nice!",
+                    "ja": "あんしんして あたたかい！ いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why did her feelings change?",
+                "ja": "どうして きもちが かわったの？"
+              },
+              "answers": [
+                {
+                  "en": "Her feelings changed because she found a friend.",
+                  "ja": "ともだちが できたから、きもちが かわったの。",
+                  "reply": {
+                    "en": "Yes! Ember was a great friend!",
+                    "ja": "そう！ エンバーは すてきな ともだち だったね！"
+                  }
+                },
+                {
+                  "en": "Her feelings changed because Ember helped her.",
+                  "ja": "エンバーが たすけて くれたから、きもちが かわったの。",
+                  "reply": {
+                    "en": "Right! Ember was so kind!",
+                    "ja": "そのとおり！ エンバーは とても やさしかったね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's make a map for Ember! How did he feel at first?",
+                "ja": "こんどは エンバーの ちずを つくろう！ はじめは どんな きもち だった？"
+              },
+              "answers": [
+                {
+                  "en": "At first, he felt shy and lonely.",
+                  "ja": "はじめは、はずかしくて さびしかったの。",
+                  "reply": {
+                    "en": "Yes. Nobody knew his name.",
+                    "ja": "うん。だれも なまえを しらなかったもんね。"
+                  }
+                },
+                {
+                  "en": "He felt sad.",
+                  "ja": "かなしかったの。",
+                  "reply": {
+                    "en": "Poor Ember.",
+                    "ja": "かわいそうな エンバー。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And at the end?",
+                "ja": "それで、さいごは？"
+              },
+              "answers": [
+                {
+                  "en": "At the end, he felt happy!",
+                  "ja": "さいごは、うれしく なったの！",
+                  "reply": {
+                    "en": "Yes! He had a friend!",
+                    "ja": "そう！ ともだちが できたもんね！"
+                  }
+                },
+                {
+                  "en": "He felt proud!",
+                  "ja": "ほこらしい きもち だったの！",
+                  "reply": {
+                    "en": "Proud! I like that word!",
+                    "ja": "ほこらしい！ その ことば すき！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! What's that on the back of the map? It's shiny!",
+                "ja": "みて！ ちずの うらに ある あれは なに？ ピカピカ してる！"
+              },
+              "answers": [
+                {
+                  "en": "It's a key!",
+                  "ja": "かぎ だ！",
+                  "reply": {
+                    "en": "A key! The feelings map was the place!",
+                    "ja": "かぎ！ きもちの ちずが その ばしょ だったんだ！"
+                  }
+                },
+                {
+                  "en": "A key! Let's try it on the book!",
+                  "ja": "かぎ だ！ ほんに ためして みよう！",
+                  "reply": {
+                    "en": "Yes! Come on!",
+                    "ja": "うん！ いこう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Our feelings map helped us find the key!",
+            "ja": "きもちの ちずの おかげで かぎが みつかったね！"
+          }
         }
       },
       "recap": {
@@ -10399,12 +13251,141 @@
         ],
         "aiTask": {
           "goalJa": "キコと いっしょに セリフの ある おはなしを つくろう。\"～!\" shouted ～. / \"～,\" said ～. / \"～,\" whispered ～. の かたちで、だれが どう いったかを つたえよう",
-          "starterEn": "Let's make a story with lines! A cat is stuck in a tree. What did the cat say? Tell me like this: \"Help!\" cried the cat.",
+          "starterEn": "Look at this book. A boy is in the sea! What did he shout?",
           "targetExpressions": [
             "\"Help!\" shouted the boy.",
             "\"～,\" said ～.",
             "\"～,\" whispered ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look at this book. A boy is in the sea! What did he shout?",
+                "ja": "この ほんを みて。おとこのこが うみに いるの！ なんて さけんだと おもう？"
+              },
+              "answers": [
+                {
+                  "en": "\"Help!\" shouted the boy.",
+                  "ja": "「たすけて！」と おとこのこは さけんだ。",
+                  "reply": {
+                    "en": "Yes! He was so scared!",
+                    "ja": "そう！ すごく こわかったんだね！"
+                  }
+                },
+                {
+                  "en": "He shouted, \"Help me!\"",
+                  "ja": "「たすけて！」って さけんだの。",
+                  "reply": {
+                    "en": "Yes! He needs help!",
+                    "ja": "そう！ たすけが ひつようなの！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Then, a big whale came. What did the whale say?",
+                "ja": "そこへ、おおきな クジラが きたの。クジラは なんて いった？"
+              },
+              "answers": [
+                {
+                  "en": "\"I'm here,\" said the whale.",
+                  "ja": "「ここに いるよ」と クジラは いった。",
+                  "reply": {
+                    "en": "Yes! What a kind whale!",
+                    "ja": "そう！ なんて やさしい クジラ！"
+                  }
+                },
+                {
+                  "en": "\"Don't worry,\" said the whale.",
+                  "ja": "「しんぱい しないで」と クジラは いった。",
+                  "reply": {
+                    "en": "Nice! That's kind!",
+                    "ja": "いいね！ やさしいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "The boy rode on the whale's back. Then he said thank you very quietly. How do we write that?",
+                "ja": "おとこのこは クジラの せなかに のったの。そして とても ちいさな こえで ありがとうって いったの。どう かけば いい？"
+              },
+              "answers": [
+                {
+                  "en": "\"Thank you,\" whispered the boy.",
+                  "ja": "「ありがとう」と おとこのこは ささやいた。",
+                  "reply": {
+                    "en": "Perfect! Whispering is very quiet!",
+                    "ja": "ばっちり！ ささやくって、しずかな こえの ことだね！"
+                  }
+                },
+                {
+                  "en": "\"Thank you, big whale,\" whispered the boy.",
+                  "ja": "「ありがとう、おおきな クジラさん」と おとこのこは ささやいた。",
+                  "reply": {
+                    "en": "Nice! Very quiet and kind!",
+                    "ja": "いいね！ とても しずかで やさしい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now we can make our own story! A little cat is up in a tree. What does she shout?",
+                "ja": "こんどは じぶんたちの おはなしを つくろう！ ちいさな ネコが きの うえに いるの。なんて さけぶ？"
+              },
+              "answers": [
+                {
+                  "en": "\"Help!\" shouted the cat.",
+                  "ja": "「たすけて！」と ネコは さけんだ。",
+                  "reply": {
+                    "en": "Oh no! The poor cat!",
+                    "ja": "たいへん！ かわいそうな ネコ！"
+                  }
+                },
+                {
+                  "en": "\"I can't get down!\" shouted the cat.",
+                  "ja": "「おりられない！」と ネコは さけんだ。",
+                  "reply": {
+                    "en": "Poor little cat!",
+                    "ja": "かわいそうな こねこ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Then, a bird came. What did the bird say to the cat?",
+                "ja": "そこへ、とりが きたの。とりは ネコに なんて いった？"
+              },
+              "answers": [
+                {
+                  "en": "\"Don't be scared,\" said the bird.",
+                  "ja": "「こわがらないで」と とりは いった。",
+                  "reply": {
+                    "en": "So kind!",
+                    "ja": "やさしいね！"
+                  }
+                },
+                {
+                  "en": "\"Follow me,\" whispered the bird.",
+                  "ja": "「ついて きて」と とりは ささやいた。",
+                  "reply": {
+                    "en": "A quiet bird! Nice!",
+                    "ja": "しずかな とり！ いいね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a fun story! You're a real writer!",
+            "ja": "たのしい おはなし！ ほんものの さっか みたい！"
+          }
         }
       },
       "recap": {
@@ -10892,12 +13873,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと「だれの セリフ？」ゲームを しよう。ビリモが セリフを いうから、She said, \"～.\" / ～ did. で だれの セリフか こたえよう。じぶんも Who said, \"～\"? と もんだいを だして みよう",
-          "starterEn": "Let's play Who Said It! Here's a line: \"Oh, Grandma, what big eyes you have!\" Who said it? Then you give me a line!",
+          "starterEn": "Let's play Who Said It! Here's line one. \"Thank you for saving me.\" Who said it?",
           "targetExpressions": [
             "She said, \"～.\"",
             "Who said, \"～\"?",
             "～ did."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's play Who Said It! Here's line one. \"Thank you for saving me.\" Who said it?",
+                "ja": "「だれの セリフ？」ゲームを しよう！ 1つめの セリフ だよ。「たすけて くれて ありがとう」。だれが いった？"
+              },
+              "answers": [
+                {
+                  "en": "Lulu did! She said, \"Thank you for saving me.\"",
+                  "ja": "ルルだよ！「たすけて くれて ありがとう」って いったの。",
+                  "reply": {
+                    "en": "Right! She said it to Ember!",
+                    "ja": "せいかい！ エンバーに いったんだね！"
+                  }
+                },
+                {
+                  "en": "Lulu did!",
+                  "ja": "ルルだよ！",
+                  "reply": {
+                    "en": "That's right!",
+                    "ja": "そのとおり！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Next line! \"Wow! The stone is glowing!\" Who said that?",
+                "ja": "つぎの セリフ！「わあ！ いしが ひかってる！」だれが いった？"
+              },
+              "answers": [
+                {
+                  "en": "Lord Grim did! He wanted the stone.",
+                  "ja": "グリムきょうだよ！ いしが ほしかったの。",
+                  "reply": {
+                    "en": "Yes! Great memory!",
+                    "ja": "そう！ よく おぼえてるね！"
+                  }
+                },
+                {
+                  "en": "Was it Kai?",
+                  "ja": "カイ かな？",
+                  "reply": {
+                    "en": "Good guess! But it was Lord Grim!",
+                    "ja": "いい よそう！ でも グリムきょう だったんだ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now give me a line! Ask me!",
+                "ja": "こんどは きみが セリフを だして！ きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "Who said, \"Can I be your friend?\"",
+                  "ja": "「ともだちに なって くれる？」って いったのは だれ？",
+                  "reply": {
+                    "en": "Ember did! He asked Lulu!",
+                    "ja": "エンバーだよ！ ルルに きいたんだ！"
+                  }
+                },
+                {
+                  "en": "Who said, \"I'm here\"?",
+                  "ja": "「ここに いるよ」って いったのは だれ？",
+                  "reply": {
+                    "en": "The whale did! In the sea story!",
+                    "ja": "クジラだよ！ うみの おはなしの！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "My turn again! \"Don't be scared. I'll take you home.\" Who said it?",
+                "ja": "また ぼくの ばん！「こわがらないで。いえまで つれて いって あげる」。だれが いった？"
+              },
+              "answers": [
+                {
+                  "en": "Ember did!",
+                  "ja": "エンバーだよ！",
+                  "reply": {
+                    "en": "Yes! He said it to Lulu!",
+                    "ja": "そう！ ルルに いったんだ！"
+                  }
+                },
+                {
+                  "en": "Ember did! He said, \"I'll take you home.\"",
+                  "ja": "エンバーだよ！「いえまで つれて いって あげる」って いったの。",
+                  "reply": {
+                    "en": "Perfect! You remember everything!",
+                    "ja": "ばっちり！ ぜんぶ おぼえてるね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "That was fun! Who won the game?",
+                "ja": "たのしかった！ ゲームは だれの かち？"
+              },
+              "answers": [
+                {
+                  "en": "We both did!",
+                  "ja": "ふたりとも だよ！",
+                  "reply": {
+                    "en": "Ha ha! Yes, we're both winners!",
+                    "ja": "あはは！ うん、ふたりとも かちだね！"
+                  }
+                },
+                {
+                  "en": "I did!",
+                  "ja": "わたしだよ！",
+                  "reply": {
+                    "en": "Yes! You were great!",
+                    "ja": "うん！ すごかったよ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "You're a Who Said It champion!",
+            "ja": "きみは「だれの セリフ？」の チャンピオンだね！"
+          }
         }
       },
       "recap": {
@@ -11401,12 +14511,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルと きもちを こめて セリフを よむ ゲームを しよう。ハルが「きもち」を いうから、その きもちで セリフを いって みよう。How does she feel? と ハルに きいて みてもいいよ",
-          "starterEn": "Let's read with feeling! Pick a feeling and say \"I found it!\" Then I'll guess your feeling. Ready?",
+          "starterEn": "Let's play a feelings game! I say a feeling, and you read the line. Ready?",
           "targetExpressions": [
             "Let's read it with feeling.",
             "\"Oh no!\" she cried sadly.",
             "How does she feel?"
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's play a feelings game! I say a feeling, and you read the line. Ready?",
+                "ja": "きもちの ゲームを しよう！ ぼくが きもちを いうから、きみが セリフを よんでね。いい？"
+              },
+              "answers": [
+                {
+                  "en": "Ready! Let's read it with feeling.",
+                  "ja": "いいよ！ きもちを こめて よもう。",
+                  "reply": {
+                    "en": "Great! Here we go!",
+                    "ja": "いいね！ いくよ！"
+                  }
+                },
+                {
+                  "en": "Yes! I'm ready!",
+                  "ja": "うん！ じゅんび できた！",
+                  "reply": {
+                    "en": "OK! First one!",
+                    "ja": "よし！ 1つめ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's a sad page. Lulu lost her mom in the snow. How do we read it?",
+                "ja": "これは かなしい ページ。ルルは ゆきの なかで ママと はぐれちゃったの。どう よむ？"
+              },
+              "answers": [
+                {
+                  "en": "\"Oh no!\" she cried sadly.",
+                  "ja": "「どうしよう！」と ルルは かなしそうに いった。",
+                  "reply": {
+                    "en": "Wow! I feel so sad now!",
+                    "ja": "わあ！ すごく かなしく なった！"
+                  }
+                },
+                {
+                  "en": "Oh no! Where's my mom?",
+                  "ja": "どうしよう！ ママは どこ？",
+                  "reply": {
+                    "en": "So sad! You sound just like Lulu!",
+                    "ja": "かなしい！ ほんとうに ルル みたい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Lulu sees Ember in this picture. Ask me about her!",
+                "ja": "この えでは、ルルが エンバーを みてるよ。ルルの こと、きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "How does she feel?",
+                  "ja": "ルルは どんな きもち？",
+                  "reply": {
+                    "en": "She's surprised! A dragon is here!",
+                    "ja": "びっくり してるよ！ ドラゴンが いるんだもん！"
+                  }
+                },
+                {
+                  "en": "How does Lulu feel?",
+                  "ja": "ルルは どんな きもち？",
+                  "reply": {
+                    "en": "She's a little scared! He's so big!",
+                    "ja": "ちょっと こわがってるよ！ すごく おおきいから！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now say \"Oh no!\" in surprise. A dragon is at the door!",
+                "ja": "こんどは びっくりした きもちで「どうしよう！」って いって。ドアの ところに ドラゴンが いるよ！"
+              },
+              "answers": [
+                {
+                  "en": "Oh no! A dragon is at the door!",
+                  "ja": "どうしよう！ ドアの ところに ドラゴンが いる！",
+                  "reply": {
+                    "en": "Ha ha! You sound so surprised!",
+                    "ja": "あはは！ すごく びっくり してるみたい！"
+                  }
+                },
+                {
+                  "en": "Oh no! Run, run!",
+                  "ja": "どうしよう！ にげて、にげて！",
+                  "reply": {
+                    "en": "Ha ha! Same words, but so different!",
+                    "ja": "あはは！ おなじ ことばなのに ぜんぜん ちがう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Last one! Say it happily. \"Hooray! We fixed the robot!\"",
+                "ja": "さいご！ うれしい きもちで いって。「やったー！ ロボットが なおった！」"
+              },
+              "answers": [
+                {
+                  "en": "Hooray! We fixed the robot!",
+                  "ja": "やったー！ ロボットが なおった！",
+                  "reply": {
+                    "en": "Yes! You sound so happy!",
+                    "ja": "うん！ すごく うれしそう！"
+                  }
+                },
+                {
+                  "en": "Hooray! The robot works again!",
+                  "ja": "やったー！ ロボットが また うごいた！",
+                  "reply": {
+                    "en": "I can hear your big smile!",
+                    "ja": "きみの えがおが きこえるよ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Reading with feeling is so much fun!",
+            "ja": "きもちを こめて よむのって すごく たのしいね！"
+          }
         }
       },
       "recap": {
@@ -11913,12 +15152,149 @@
         ],
         "aiTask": {
           "goalJa": "リコに えほんを よみきかせよう。Once upon a time, there was ～. ではじめて、セリフを 1つ 入れて、The end. Did you like the story? で おわろう。じぶんで かんがえた おはなしでも OK",
-          "starterEn": "Let's pretend! I'm a little bunny, and I love stories. Will you read me a story? Please start with \"Once upon a time\"!",
+          "starterEn": "The little children are here! Can you read a story to them?",
           "targetExpressions": [
             "Once upon a time, there was ～.",
             "\"Hello,\" said ～.",
             "The end. Did you like the story?"
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "The little children are here! Can you read a story to them?",
+                "ja": "ちいさい こたちが きたよ！ おはなしを よんで あげて くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Once upon a time, there was a little fox.",
+                  "ja": "いいよ！ むかしむかし、ちいさな キツネが いました。",
+                  "reply": {
+                    "en": "A little fox! They're listening!",
+                    "ja": "ちいさな キツネ！ みんな きいてるよ！"
+                  }
+                },
+                {
+                  "en": "OK! Once upon a time, there was a big bear.",
+                  "ja": "うん！ むかしむかし、おおきな クマが いました。",
+                  "reply": {
+                    "en": "A big bear! The children love bears!",
+                    "ja": "おおきな クマ！ こどもたち、クマが だいすき！"
+                  }
+                },
+                {
+                  "en": "Sure! Once upon a time, there was 〇〇.",
+                  "ja": "いいよ！ むかしむかし、〇〇 が いました。",
+                  "reply": {
+                    "en": "Oh! The children look excited!",
+                    "ja": "わあ！ こどもたち、わくわく してる！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Great start! Who came next?",
+                "ja": "いい はじまり！ つぎに だれが きたの？"
+              },
+              "answers": [
+                {
+                  "en": "The moon! \"Hello,\" said the moon.",
+                  "ja": "おつきさま！「こんにちは」と おつきさまは いいました。",
+                  "reply": {
+                    "en": "The moon! So pretty!",
+                    "ja": "おつきさま！ きれいだね！"
+                  }
+                },
+                {
+                  "en": "A little bird! \"Hello,\" said the bird.",
+                  "ja": "ことり！「こんにちは」と ことりは いいました。",
+                  "reply": {
+                    "en": "A bird! The children are smiling!",
+                    "ja": "ことり！ こどもたち、にこにこ してる！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Then what happened?",
+                "ja": "それから どう なったの？"
+              },
+              "answers": [
+                {
+                  "en": "They played together all night!",
+                  "ja": "ひとばんじゅう いっしょに あそびました！",
+                  "reply": {
+                    "en": "How fun!",
+                    "ja": "たのしそう！"
+                  }
+                },
+                {
+                  "en": "They became good friends!",
+                  "ja": "なかよしに なりました！",
+                  "reply": {
+                    "en": "That's so sweet!",
+                    "ja": "すてきだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "The children want to see the pictures! How should you hold the book?",
+                "ja": "こどもたちが えを みたいって！ ほんは どう もったら いい？"
+              },
+              "answers": [
+                {
+                  "en": "Like this! Then everyone can see.",
+                  "ja": "こう！ そうすれば みんなに みえるよ。",
+                  "reply": {
+                    "en": "Perfect! They can all see now!",
+                    "ja": "ばっちり！ これで みんな みえるね！"
+                  }
+                },
+                {
+                  "en": "I'll hold it this way!",
+                  "ja": "こっちむきに もつね！",
+                  "reply": {
+                    "en": "Great! Now everyone can see!",
+                    "ja": "いいね！ これで みんな みえるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now finish the story!",
+                "ja": "じゃあ、おはなしを おわらせて！"
+              },
+              "answers": [
+                {
+                  "en": "The end. Did you like the story?",
+                  "ja": "おしまい。おはなし、たのしかった？",
+                  "reply": {
+                    "en": "The children are clapping! They loved it!",
+                    "ja": "こどもたちが はくしゅ してる！ だいすき だって！"
+                  }
+                },
+                {
+                  "en": "And they lived happily ever after. The end!",
+                  "ja": "そして いつまでも しあわせに くらしました。おしまい！",
+                  "reply": {
+                    "en": "The children are smiling! So cute!",
+                    "ja": "こどもたち、にこにこ してる！ かわいい！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "You're a great storyteller!",
+            "ja": "きみって おはなしを よむのが じょうずだね！"
+          }
         }
       },
       "recap": {
@@ -12427,12 +15803,165 @@
         ],
         "aiTask": {
           "goalJa": "キコと いっしょに みじかい げきを しよう。キコが ナレーターを するよ。じぶんの やくを きめて（I'll be ～.）、\"Who are you?\" の ような セリフを きもちを こめて いおう",
-          "starterEn": "Welcome to Story Theater! I'll be the narrator. Which role do you want? The dragon or the lost child?",
+          "starterEn": "Let's do a play of The Shy Dragon! I'll be the narrator. Will you be Ember?",
           "targetExpressions": [
             "I'll be ～.",
             "\"Who are you?\" asked the dragon.",
             "Let's start from the beginning."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's do a play of The Shy Dragon! I'll be the narrator. Will you be Ember?",
+                "ja": "『はずかしがりの ドラゴン』の げきを しよう！ わたしは ナレーター。きみは エンバーに なって くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! I'll be Ember!",
+                  "ja": "いいよ！ エンバーに なる！",
+                  "reply": {
+                    "en": "Great! You'll be a great dragon!",
+                    "ja": "やった！ すてきな ドラゴンに なるね！"
+                  }
+                },
+                {
+                  "en": "OK! I'll be the shy dragon!",
+                  "ja": "うん！ はずかしがりの ドラゴンに なる！",
+                  "reply": {
+                    "en": "Great! A shy, gentle dragon!",
+                    "ja": "やった！ はずかしがりで やさしい ドラゴン！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Birimo will be Lulu! Are you ready?",
+                "ja": "ルルは ビリモが やるよ！ じゅんびは いい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Let's start from the beginning.",
+                  "ja": "うん！ はじめから やろう。",
+                  "reply": {
+                    "en": "OK! Here we go!",
+                    "ja": "よし！ はじめるよ！"
+                  }
+                },
+                {
+                  "en": "Yes! I'm ready!",
+                  "ja": "うん！ じゅんび できた！",
+                  "reply": {
+                    "en": "Great! Here we go!",
+                    "ja": "いいね！ はじめるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "One snowy day, Lulu was lost on the mountain. Ember saw her. What does Ember say?",
+                "ja": "ある ゆきの ひ、ルルは やまで まいごに なりました。エンバーは ルルを みつけました。エンバーは なんて いう？"
+              },
+              "answers": [
+                {
+                  "en": "\"Who are you?\" asked the dragon.",
+                  "ja": "「きみは だれ？」と ドラゴンは たずねました。",
+                  "reply": {
+                    "en": "Great line! You sound like a real dragon!",
+                    "ja": "いい セリフ！ ほんものの ドラゴン みたい！"
+                  }
+                },
+                {
+                  "en": "Who are you? Don't be scared.",
+                  "ja": "きみは だれ？ こわがらないで。",
+                  "reply": {
+                    "en": "So gentle! Nice!",
+                    "ja": "とても やさしい！ いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Then Lulu said, \"I'm lost! I want to go home!\" What does Ember say next?",
+                "ja": "すると ルルは いいました。「まいごなの！ おうちに かえりたい！」エンバーは つぎに なんて いう？"
+              },
+              "answers": [
+                {
+                  "en": "Don't worry. I'll take you home.",
+                  "ja": "しんぱい しないで。おうちまで つれて いって あげる。",
+                  "reply": {
+                    "en": "So kind! Lulu is smiling!",
+                    "ja": "やさしい！ ルルが にっこり してる！"
+                  }
+                },
+                {
+                  "en": "Get on my back! Let's fly!",
+                  "ja": "せなかに のって！ とぼう！",
+                  "reply": {
+                    "en": "Wow! You're flying!",
+                    "ja": "わあ！ とんでる！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Ember and Lulu flew to the village. The villagers are scared! What does Ember say?",
+                "ja": "エンバーと ルルは むらまで とんで きました。むらの ひとたちは こわがって います！ エンバーは なんて いう？"
+              },
+              "answers": [
+                {
+                  "en": "Don't be scared! I'm a friendly dragon!",
+                  "ja": "こわがらないで！ ぼくは やさしい ドラゴンだよ！",
+                  "reply": {
+                    "en": "The villagers are cheering!",
+                    "ja": "むらの ひとたちが よろこんでる！"
+                  }
+                },
+                {
+                  "en": "Hello, everyone! I brought Lulu home!",
+                  "ja": "みなさん、こんにちは！ ルルを つれて かえったよ！",
+                  "reply": {
+                    "en": "Everyone is so happy!",
+                    "ja": "みんな すごく うれしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "The play is over! How do you feel?",
+                "ja": "げきが おわったよ！ どんな きもち？"
+              },
+              "answers": [
+                {
+                  "en": "I'm so happy! That was fun!",
+                  "ja": "すごく うれしい！ たのしかった！",
+                  "reply": {
+                    "en": "Me too! You were a great Ember!",
+                    "ja": "わたしも！ すてきな エンバー だったよ！"
+                  }
+                },
+                {
+                  "en": "I feel great! I want to do it again!",
+                  "ja": "さいこうの きもち！ また やりたい！",
+                  "reply": {
+                    "en": "OK! Next time, we can try another story!",
+                    "ja": "いいよ！ つぎは べつの おはなしも やって みよう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Bravo! What a wonderful play!",
+            "ja": "ブラボー！ すてきな げき だったね！"
+          }
         }
       },
       "recap": {
@@ -12945,7 +16474,7 @@
         ],
         "aiTask": {
           "goalJa": "ビリモの なぞなぞに ちょうせん！ビリモが ヒントを だすから、I think the answer is ～ because ～. で りゆうを つけて こたえよう。こたえが わからない ときは Can you give me a hint? と きいてね",
-          "starterEn": "I have a riddle for you. It has pages, but it's not a tree. It has a spine, but it's not an animal. What is it?",
+          "starterEn": "The key worked! But there's another lock. Look, three empty spaces! How do we open it?",
           "targetExpressions": [
             "I think the answer is ～ because ～.",
             "We need ～ to ～.",
@@ -12954,6 +16483,135 @@
           "examples": [
             "I think the answer is courage because Kai was brave."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "The key worked! But there's another lock. Look, three empty spaces! How do we open it?",
+                "ja": "かぎが あいた！ でも もう 1つ かぎが ある。みて、あいて いる ところが 3つ！ どうやって あけるの？"
+              },
+              "answers": [
+                {
+                  "en": "We need three words to open it!",
+                  "ja": "あけるには ことばが 3つ いるんだよ！",
+                  "reply": {
+                    "en": "Right! Let's find them!",
+                    "ja": "そうだね！ さがそう！"
+                  }
+                },
+                {
+                  "en": "We need the magic words to open it!",
+                  "ja": "あけるには まほうの ことばが いるんだよ！",
+                  "reply": {
+                    "en": "Yes! Let's think hard!",
+                    "ja": "うん！ よく かんがえよう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's my first riddle! Ember and Lulu have it together. What's the first word?",
+                "ja": "1つめの なぞなぞ だよ！ エンバーと ルルが いっしょに もってる もの。1つめの ことばは なに？"
+              },
+              "answers": [
+                {
+                  "en": "I think the answer is friendship because they're friends.",
+                  "ja": "こたえは ゆうじょう だと おもう。ふたりは ともだち だから。",
+                  "reply": {
+                    "en": "That's right! Friendship!",
+                    "ja": "せいかい！ ゆうじょう！"
+                  }
+                },
+                {
+                  "en": "Can you give me a hint?",
+                  "ja": "ヒントを くれる？",
+                  "reply": {
+                    "en": "Sure! Ember and Lulu are best friends! So, it's friendship!",
+                    "ja": "いいよ！ エンバーと ルルは なかよし だよね！ だから、ゆうじょう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Riddle two! Kai had it in the storm. She wasn't scared. What's the second word?",
+                "ja": "なぞなぞ 2！ カイは あらしの なかで それを もって いた。こわがらなかったよ。2つめの ことばは なに？"
+              },
+              "answers": [
+                {
+                  "en": "I think the answer is courage because Kai was brave.",
+                  "ja": "こたえは ゆうき だと おもう。カイは ゆうかん だったから。",
+                  "reply": {
+                    "en": "Yes! Courage!",
+                    "ja": "そう！ ゆうき！"
+                  }
+                },
+                {
+                  "en": "Is it courage?",
+                  "ja": "ゆうき かな？",
+                  "reply": {
+                    "en": "Yes! Kai had so much courage!",
+                    "ja": "そう！ カイには ゆうきが たくさん あったね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Last riddle! Mira has lots of it. She has so many ideas! What's the third word?",
+                "ja": "さいごの なぞなぞ！ ミラは それを たくさん もってる。アイデアが いっぱい なんだ！ 3つめの ことばは なに？"
+              },
+              "answers": [
+                {
+                  "en": "I think the answer is imagination because Mira has many ideas.",
+                  "ja": "こたえは そうぞうりょく だと おもう。ミラは アイデアが いっぱい だから。",
+                  "reply": {
+                    "en": "Correct! Imagination!",
+                    "ja": "せいかい！ そうぞうりょく！"
+                  }
+                },
+                {
+                  "en": "Is it imagination?",
+                  "ja": "そうぞうりょく かな？",
+                  "reply": {
+                    "en": "Yes! Great thinking!",
+                    "ja": "そう！ よく かんがえたね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now say them together! Ready?",
+                "ja": "さあ、いっしょに いって！ いい？"
+              },
+              "answers": [
+                {
+                  "en": "Friendship! Courage! Imagination!",
+                  "ja": "ゆうじょう！ ゆうき！ そうぞうりょく！",
+                  "reply": {
+                    "en": "Look! The book is opening!",
+                    "ja": "みて！ ほんが ひらいて いく！"
+                  }
+                },
+                {
+                  "en": "Ready! Friendship, courage, imagination!",
+                  "ja": "いいよ！ ゆうじょう、ゆうき、そうぞうりょく！",
+                  "reply": {
+                    "en": "It's opening! We did it!",
+                    "ja": "ひらいた！ やったね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "You solved the riddles! Hooray!",
+            "ja": "なぞなぞが とけたね！ ばんざい！"
+          }
         }
       },
       "recap": {
@@ -13465,12 +17123,149 @@
         ],
         "aiTask": {
           "goalJa": "ハルと おはなしの つづきを かんがえよう。ハルが おはなしの はじめを はなすから、In my ending, ～. / Maybe ～. / I think ～ will ～. で じぶんの おわりかたを つたえよう",
-          "starterEn": "Here's a story with no ending. A little girl found a door at the bottom of the sea. She opened it and... What's your ending?",
+          "starterEn": "Here's a story with no ending! A little dragon named Sparky got lost in a forest. He made a wish. What happens next?",
           "targetExpressions": [
             "In my ending, ～.",
             "Maybe ～.",
             "What's your ending?"
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Here's a story with no ending! A little dragon named Sparky got lost in a forest. He made a wish. What happens next?",
+                "ja": "おわりの ない おはなし だよ！ スパーキーって いう ちいさな ドラゴンが もりで まいごに なったの。ねがいごとを したんだ。それから どう なる？"
+              },
+              "answers": [
+                {
+                  "en": "In my ending, the stars show him the way home.",
+                  "ja": "わたしの おわりかたでは、ほしが おうちへの みちを おしえて くれるの。",
+                  "reply": {
+                    "en": "The stars! What a beautiful idea!",
+                    "ja": "ほし！ すてきな アイデア！"
+                  }
+                },
+                {
+                  "en": "In my ending, a friendly giant carries him home.",
+                  "ja": "わたしの おわりかたでは、やさしい きょじんが おうちまで はこんで くれるの。",
+                  "reply": {
+                    "en": "A giant! That's fun!",
+                    "ja": "きょじん！ たのしいね！"
+                  }
+                },
+                {
+                  "en": "In my ending, 〇〇.",
+                  "ja": "わたしの おわりかたでは、〇〇。",
+                  "reply": {
+                    "en": "Oh, I like your ending!",
+                    "ja": "わあ、その おわりかた すき！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Who is waiting for Sparky at home?",
+                "ja": "おうちで スパーキーを まって いるのは だれ？"
+              },
+              "answers": [
+                {
+                  "en": "Maybe his mother is waiting for him.",
+                  "ja": "たぶん おかあさんが まって いるよ。",
+                  "reply": {
+                    "en": "Yes! She misses him so much!",
+                    "ja": "そう！ すごく あいたがって いるね！"
+                  }
+                },
+                {
+                  "en": "Maybe his friends are waiting!",
+                  "ja": "たぶん ともだちが まって いるよ！",
+                  "reply": {
+                    "en": "I hope so!",
+                    "ja": "そうだと いいな！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me!",
+                "ja": "こんどは きみが きいて！"
+              },
+              "answers": [
+                {
+                  "en": "What's your ending?",
+                  "ja": "きみの おわりかたは？",
+                  "reply": {
+                    "en": "In my ending, Sparky makes new friends in the forest!",
+                    "ja": "ぼくの おわりかたでは、スパーキーは もりで あたらしい ともだちを つくるんだ！"
+                  }
+                },
+                {
+                  "en": "Haru, what's your ending?",
+                  "ja": "ハル、きみの おわりかたは？",
+                  "reply": {
+                    "en": "In my ending, Ember comes and helps him!",
+                    "ja": "ぼくの おわりかたでは、エンバーが たすけに きて くれるんだ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Do you think Sparky will be happy?",
+                "ja": "スパーキーは しあわせに なると おもう？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Maybe he will have a party!",
+                  "ja": "うん！ たぶん パーティーを するよ！",
+                  "reply": {
+                    "en": "A party! Yay!",
+                    "ja": "パーティー！ やったー！"
+                  }
+                },
+                {
+                  "en": "Yes! Maybe he will hug his mom!",
+                  "ja": "うん！ たぶん ママを ぎゅっと するよ！",
+                  "reply": {
+                    "en": "That's so sweet!",
+                    "ja": "すてきだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Which ending do you like the best?",
+                "ja": "どの おわりかたが いちばん すき？"
+              },
+              "answers": [
+                {
+                  "en": "I like my ending the best!",
+                  "ja": "じぶんの おわりかたが いちばん すき！",
+                  "reply": {
+                    "en": "Ha ha! Every ending is special!",
+                    "ja": "あはは！ どの おわりかたも とくべつ だね！"
+                  }
+                },
+                {
+                  "en": "I like Haru's ending the best!",
+                  "ja": "ハルの おわりかたが いちばん すき！",
+                  "reply": {
+                    "en": "Thanks! Endings are so fun!",
+                    "ja": "ありがとう！ おわりかたって たのしいね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's write our endings in a book!",
+            "ja": "みんなの おわりかたを ほんに かこう！"
+          }
         }
       },
       "recap": {
@@ -13985,12 +17780,165 @@
         ],
         "aiTask": {
           "goalJa": "リコに すきな ほんを しょうかいしよう。Title: ～. / It's about ～. / The main character is ～. / You should read it because ～. の じゅんばんで はなしてね。リコの しつもん（すきな ところ など）にも こたえよう",
-          "starterEn": "I'm looking for a good book to read. Can you recommend one? What's the title?",
+          "starterEn": "Let's make a book card! What's the title of your book?",
           "targetExpressions": [
             "Title: ～.",
             "It's about ～.",
             "You should read it because ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's make a book card! What's the title of your book?",
+                "ja": "ほんの しょうかいカードを つくろう！ きみの ほんの タイトルは？"
+              },
+              "answers": [
+                {
+                  "en": "Title: The Shy Dragon.",
+                  "ja": "タイトル：『はずかしがりの ドラゴン』。",
+                  "reply": {
+                    "en": "Great book!",
+                    "ja": "いい ほん だよね！"
+                  }
+                },
+                {
+                  "en": "Title: Beep, the Lost Robot.",
+                  "ja": "タイトル：『まいごの ロボット ビープ』。",
+                  "reply": {
+                    "en": "Oh, I know that one!",
+                    "ja": "あっ、その ほん しってる！"
+                  }
+                },
+                {
+                  "en": "Title: 〇〇.",
+                  "ja": "タイトル：〇〇。",
+                  "reply": {
+                    "en": "Nice! Write it big!",
+                    "ja": "いいね！ おおきく かいてね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What's it about?",
+                "ja": "なんの おはなし？"
+              },
+              "answers": [
+                {
+                  "en": "It's about friendship.",
+                  "ja": "ゆうじょうの おはなし。",
+                  "reply": {
+                    "en": "Friendship! I love stories about friends!",
+                    "ja": "ゆうじょう！ ともだちの おはなし、だいすき！"
+                  }
+                },
+                {
+                  "en": "It's about a big adventure!",
+                  "ja": "おおきな ぼうけんの おはなし！",
+                  "reply": {
+                    "en": "An adventure! Exciting!",
+                    "ja": "ぼうけん！ わくわく する！"
+                  }
+                },
+                {
+                  "en": "It's about 〇〇.",
+                  "ja": "〇〇 の おはなし。",
+                  "reply": {
+                    "en": "Oh, that sounds good!",
+                    "ja": "わあ、よさそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What's your favorite part?",
+                "ja": "すきな ところは どこ？"
+              },
+              "answers": [
+                {
+                  "en": "My favorite part is the ending!",
+                  "ja": "いちばん すきな ところは おわりかた！",
+                  "reply": {
+                    "en": "Endings are the best part!",
+                    "ja": "おわりかたって いちばん いい ところ だよね！"
+                  }
+                },
+                {
+                  "en": "My favorite part is the middle. It's so exciting!",
+                  "ja": "いちばん すきな ところは なかごろ。すごく わくわく するの！",
+                  "reply": {
+                    "en": "I want to read it now!",
+                    "ja": "いますぐ よみたく なった！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How many stars do you give it?",
+                "ja": "ほしは いくつ つける？"
+              },
+              "answers": [
+                {
+                  "en": "Five stars, of course!",
+                  "ja": "もちろん ほし 5つ！",
+                  "reply": {
+                    "en": "Wow, five stars!",
+                    "ja": "わあ、ほし 5つ！"
+                  }
+                },
+                {
+                  "en": "Four stars! It's really good!",
+                  "ja": "ほし 4つ！ すごく いいよ！",
+                  "reply": {
+                    "en": "Four stars! Nice!",
+                    "ja": "ほし 4つ！ いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Last line! Why should I read it?",
+                "ja": "さいごの 1ぎょう！ どうして わたしが よんだ ほうが いいの？"
+              },
+              "answers": [
+                {
+                  "en": "You should read it because it's exciting.",
+                  "ja": "わくわく するから よんで みてね。",
+                  "reply": {
+                    "en": "OK! I'll borrow it today!",
+                    "ja": "わかった！ きょう かりるね！"
+                  }
+                },
+                {
+                  "en": "You should read it because the ending is happy.",
+                  "ja": "おわりかたが しあわせ だから よんで みてね。",
+                  "reply": {
+                    "en": "I love happy endings!",
+                    "ja": "しあわせな おわりかた、だいすき！"
+                  }
+                },
+                {
+                  "en": "You should read it because 〇〇.",
+                  "ja": "〇〇 だから よんで みてね。",
+                  "reply": {
+                    "en": "OK! I'll read it soon!",
+                    "ja": "わかった！ すぐ よむね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Your book card looks great!",
+            "ja": "きみの しょうかいカード、すてきだね！"
+          }
         }
       },
       "recap": {
@@ -14506,7 +18454,7 @@
         ],
         "aiTask": {
           "goalJa": "キコと ワールド22 の ふりかえりを しよう。キコの しつもんに、What's it about? / The main character is ～. / At the end, ～. / I think she felt ～ because ～. を つかって こたえよう",
-          "starterEn": "Let's remember the Amber Library! Which story did you like the best? What's it about?",
+          "starterEn": "This is the New Books Corner. Remember the cat book? What's it about?",
           "targetExpressions": [
             "It's about ～.",
             "At the end, ～.",
@@ -14515,6 +18463,159 @@
           "examples": [
             "I think she felt happy because she found a friend."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "This is the New Books Corner. Remember the cat book? What's it about?",
+                "ja": "ここは しんかんコーナー。ネコの ほん、おぼえてる？ なんの おはなし だった？"
+              },
+              "answers": [
+                {
+                  "en": "It's about a brave cat. She sails across the sea.",
+                  "ja": "ゆうかんな ネコの おはなし。うみを わたるの。",
+                  "reply": {
+                    "en": "Yes! What a great memory!",
+                    "ja": "そう！ よく おぼえてるね！"
+                  }
+                },
+                {
+                  "en": "It's about a cat on a big adventure!",
+                  "ja": "おおきな ぼうけんを する ネコの おはなし！",
+                  "reply": {
+                    "en": "Right! There was a big storm, too!",
+                    "ja": "そのとおり！ おおきな あらしも あったね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And here's the Picture Book Room! Who's the main character of The Shy Dragon?",
+                "ja": "そして ここが えほんの へや！『はずかしがりの ドラゴン』の しゅじんこうは だれ？"
+              },
+              "answers": [
+                {
+                  "en": "The main character is Ember.",
+                  "ja": "しゅじんこうは エンバー。",
+                  "reply": {
+                    "en": "Yes! The shy dragon!",
+                    "ja": "そう！ はずかしがりの ドラゴン！"
+                  }
+                },
+                {
+                  "en": "It's a shy dragon named Ember.",
+                  "ja": "エンバーって いう はずかしがりの ドラゴン。",
+                  "reply": {
+                    "en": "That's right!",
+                    "ja": "そのとおり！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What happened at the end?",
+                "ja": "さいごは どう なった？"
+              },
+              "answers": [
+                {
+                  "en": "At the end, Ember and Lulu became friends.",
+                  "ja": "さいごに、エンバーと ルルは ともだちに なったの。",
+                  "reply": {
+                    "en": "Yes! I love that ending!",
+                    "ja": "そう！ あの おわりかた だいすき！"
+                  }
+                },
+                {
+                  "en": "At the end, Ember took Lulu home.",
+                  "ja": "さいごに、エンバーが ルルを いえに つれて かえったの。",
+                  "reply": {
+                    "en": "On his back! So cute!",
+                    "ja": "せなかに のせてね！ かわいい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look, here's The Magic Stone! How did Kai feel after the storm?",
+                "ja": "みて、『まほうの いし』が ある！ あらしの あと、カイは どんな きもち だった？"
+              },
+              "answers": [
+                {
+                  "en": "I think she felt lonely because Rusty was gone.",
+                  "ja": "ラスティが いなく なったから、さびしかったと おもう。",
+                  "reply": {
+                    "en": "Yes. Poor Kai.",
+                    "ja": "うん。かわいそうな カイ。"
+                  }
+                },
+                {
+                  "en": "I think she felt sad because she lost her friend.",
+                  "ja": "ともだちが いなく なったから、かなしかったと おもう。",
+                  "reply": {
+                    "en": "Right. But she never gave up!",
+                    "ja": "そうだね。でも ぜったいに あきらめなかったね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Which place in the library do you like the best?",
+                "ja": "としょかんの なかで どこが いちばん すき？"
+              },
+              "answers": [
+                {
+                  "en": "I like the secret room the best!",
+                  "ja": "ひみつの へやが いちばん すき！",
+                  "reply": {
+                    "en": "Me too! It was so exciting!",
+                    "ja": "わたしも！ すごく わくわく したね！"
+                  }
+                },
+                {
+                  "en": "I like the Picture Book Room!",
+                  "ja": "えほんの へやが すき！",
+                  "reply": {
+                    "en": "It's so cozy there!",
+                    "ja": "あそこは すごく いごこちが いいよね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now it's time to say goodbye to Professor Quill. What do you want to say?",
+                "ja": "そろそろ クイルはかせに さよならを いう じかん。なんて いいたい？"
+              },
+              "answers": [
+                {
+                  "en": "Thank you for everything, Professor Quill!",
+                  "ja": "クイルはかせ、いろいろ ありがとう！",
+                  "reply": {
+                    "en": "Look! He's waving his wings!",
+                    "ja": "みて！ はねを ふってるよ！"
+                  }
+                },
+                {
+                  "en": "Thank you! We'll come back to read more!",
+                  "ja": "ありがとう！ また ほんを よみに くるね！",
+                  "reply": {
+                    "en": "Look! He's nodding and smiling!",
+                    "ja": "みて！ うなずいて にっこり してるよ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Goodbye, Amber Library!",
+            "ja": "さようなら、こはくの としょかん！"
+          }
         }
       },
       "recap": {
@@ -15035,7 +19136,7 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが しかいしゃの やくを するよ。ブックフェスティバルで しかいしゃと はなそう。すきな おはなしを It's about ～. / The main character is ～. / At the end, ～. で しょうかいして、さいごに This story is about ～. I loved it! で しめくくろう（ほんとうの なまえは いわなくて OK・ニックネームで いいよ）",
-          "starterEn": "Welcome to the Book Festival! I'm the host. What story will you talk about today?",
+          "starterEn": "Welcome to the Book Festival! I'm your host today! Which story will you talk about?",
           "targetExpressions": [
             "This story is about ～. I loved it!",
             "The main character is ～.",
@@ -15044,6 +19145,159 @@
           "examples": [
             "The main character is Ember."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Welcome to the Book Festival! I'm your host today! Which story will you talk about?",
+                "ja": "ブックフェスティバルへ ようこそ！ きょうの しかいは ぼくだよ！ どの おはなしを しょうかいする？"
+              },
+              "answers": [
+                {
+                  "en": "I'll talk about The Magic Stone!",
+                  "ja": "『まほうの いし』を しょうかいするよ！",
+                  "reply": {
+                    "en": "Great choice!",
+                    "ja": "いい えらびかた！"
+                  }
+                },
+                {
+                  "en": "The Magic Stone! It's my favorite!",
+                  "ja": "『まほうの いし』！ いちばん すきな おはなし！",
+                  "reply": {
+                    "en": "Mine too! I can't wait to hear about it!",
+                    "ja": "ぼくも！ はなしを きくのが たのしみ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What's the story about?",
+                "ja": "なんの おはなし？"
+              },
+              "answers": [
+                {
+                  "en": "It's about a brave girl and a clever fox.",
+                  "ja": "ゆうかんな おんなのこと かしこい キツネの おはなし。",
+                  "reply": {
+                    "en": "Sounds exciting!",
+                    "ja": "わくわく するね！"
+                  }
+                },
+                {
+                  "en": "It's about a magic stone and a big storm!",
+                  "ja": "まほうの いしと おおきな あらしの おはなし！",
+                  "reply": {
+                    "en": "A storm! How exciting!",
+                    "ja": "あらし！ わくわく する！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Who's the main character?",
+                "ja": "しゅじんこうは だれ？"
+              },
+              "answers": [
+                {
+                  "en": "The main character is Kai. She's brave and kind.",
+                  "ja": "しゅじんこうは カイ。ゆうかんで やさしいの。",
+                  "reply": {
+                    "en": "Kai! Everyone loves her!",
+                    "ja": "カイ！ みんな カイが だいすき！"
+                  }
+                },
+                {
+                  "en": "The main character is a girl named Kai.",
+                  "ja": "しゅじんこうは カイって いう おんなのこ。",
+                  "reply": {
+                    "en": "Kai! What a hero!",
+                    "ja": "カイ！ すごい ヒーロー！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Is there a villain?",
+                "ja": "わるものは いる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Lord Grim. He tried to steal the stone.",
+                  "ja": "うん！ グリムきょう。いしを ぬすもうと したの。",
+                  "reply": {
+                    "en": "Oh no! What a bad guy!",
+                    "ja": "ええっ！ わるい やつ！"
+                  }
+                },
+                {
+                  "en": "Yes! Lord Grim wanted the magic stone.",
+                  "ja": "うん！ グリムきょうは まほうの いしが ほしかったの。",
+                  "reply": {
+                    "en": "He's so greedy!",
+                    "ja": "すごく よくばり だね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What happened at the end? Don't tell everything!",
+                "ja": "さいごは どう なったの？ ぜんぶは いわないでね！"
+              },
+              "answers": [
+                {
+                  "en": "At the end, Kai protected the stone!",
+                  "ja": "さいごに、カイが いしを まもったの！",
+                  "reply": {
+                    "en": "Hooray for Kai!",
+                    "ja": "カイ、ばんざい！"
+                  }
+                },
+                {
+                  "en": "It's a secret! You should read it!",
+                  "ja": "ひみつ！ よんで みてね！",
+                  "reply": {
+                    "en": "Ha ha! Now everyone wants to read it!",
+                    "ja": "あはは！ みんな よみたく なったよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Wonderful! Now finish your talk with a great last line!",
+                "ja": "すばらしい！ さいごの ひとことで しめくくって！"
+              },
+              "answers": [
+                {
+                  "en": "This story is about courage. I loved it!",
+                  "ja": "これは ゆうきの おはなしです。だいすきです！",
+                  "reply": {
+                    "en": "Everyone is clapping! Great talk!",
+                    "ja": "みんな はくしゅ してるよ！ すてきな はっぴょう！"
+                  }
+                },
+                {
+                  "en": "This story is about friendship. I loved it!",
+                  "ja": "これは ゆうじょうの おはなしです。だいすきです！",
+                  "reply": {
+                    "en": "What a great talk! Everyone loved it!",
+                    "ja": "すてきな はっぴょう！ みんな だいすき だって！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thank you for coming to the Book Festival!",
+            "ja": "ブックフェスティバルに きて くれて ありがとう！"
+          }
         }
       },
       "recap": {
