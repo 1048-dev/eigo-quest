@@ -143,12 +143,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルが オリーブの やくを するよ。オリーブに ちえの議事堂の かんそうを つたえよう。オリーブが Why? と きくので、I think ～ because ～. で 理由も 言おう。ほんとうの なまえや じゅうしょは いわなくて いいよ（ものがたりの なまえで いいよ）",
-          "starterEn": "Let's pretend I'm Olive, the chairperson of the Children's Council. Ding! Welcome to the Hall of Wisdom! Children from many places meet here to talk. What do you think of our round meeting hall? Why?",
+          "starterEn": "Let's pretend I'm Olive, the chairperson. Ding! Welcome to the Hall of Wisdom!",
           "targetExpressions": [
             "Children from many places meet here to talk.",
             "Welcome to the Hall of Wisdom! ― Thank you for inviting us!",
             "Every voice matters! Raise your hand when you want to speak."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Olive, the chairperson. Ding! Welcome to the Hall of Wisdom!",
+                "ja": "ぼくは ぎちょうの オリーブって ことに しよう。チーン！ ちえの ぎじどうへ ようこそ！"
+              },
+              "answers": [
+                {
+                  "en": "Thank you for inviting us!",
+                  "ja": "まねいて くれて ありがとう！",
+                  "reply": {
+                    "en": "You're very welcome! Come on in.",
+                    "ja": "どういたしまして！ さあ、はいって。"
+                  }
+                },
+                {
+                  "en": "Thank you for inviting us! What a big round hall!",
+                  "ja": "まねいて くれて ありがとう！ おおきくて まるい ホール だね！",
+                  "reply": {
+                    "en": "Yes! This is our meeting hall.",
+                    "ja": "そう！ ここが かいぎの ホールだよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at the seats. Why do you think they're in a circle?",
+                "ja": "せきを みて。どうして まるく ならんで いると おもう？"
+              },
+              "answers": [
+                {
+                  "en": "I think everyone can see each other.",
+                  "ja": "みんなが おたがいの かおを みられるから だと おもう。",
+                  "reply": {
+                    "en": "That's right! Nobody is hiding.",
+                    "ja": "そのとおり！ だれも かくれて いないんだ。"
+                  }
+                },
+                {
+                  "en": "Because nobody has to sit at the back.",
+                  "ja": "だれも うしろに すわらなくて いいから。",
+                  "reply": {
+                    "en": "Exactly! Everyone is in the front row.",
+                    "ja": "そうなんだ！ みんなが いちばん まえの れつ なんだよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So, what do you think of the Hall of Wisdom? Why?",
+                "ja": "それで、ちえの ぎじどうを どう おもう？ どうして？"
+              },
+              "answers": [
+                {
+                  "en": "I think it's wonderful because the seats are in a circle.",
+                  "ja": "せきが まるく ならんで いるから、すてきだと おもう。",
+                  "reply": {
+                    "en": "Thank you! We chose a circle on purpose.",
+                    "ja": "ありがとう！ わざと まるに したんだよ。"
+                  }
+                },
+                {
+                  "en": "I think it's great because it's so bright and big.",
+                  "ja": "とても あかるくて ひろいから、すごく いいと おもう。",
+                  "reply": {
+                    "en": "I'm so glad! The big windows let in lots of light.",
+                    "ja": "うれしいな！ おおきな まどから ひかりが たくさん はいるんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Olive, and I'm a new visitor. Hello! Who meets in this hall?",
+                "ja": "こんどは こうたい！ きみが オリーブで、ぼくが あたらしい おきゃくさん。こんにちは！ この ホールでは だれが あつまるの？"
+              },
+              "answers": [
+                {
+                  "en": "Children from many places meet here to talk.",
+                  "ja": "いろんな ところの こどもたちが ここに あつまって はなしあうの。",
+                  "reply": {
+                    "en": "Children from many places? How exciting!",
+                    "ja": "いろんな ところの こどもたち？ わくわく するね！"
+                  }
+                },
+                {
+                  "en": "Welcome to the Hall of Wisdom! Children from many places meet here to talk.",
+                  "ja": "ちえの ぎじどうへ ようこそ！ いろんな ところの こどもたちが ここに あつまって はなしあうの。",
+                  "reply": {
+                    "en": "Wow! I want to join the talk, too!",
+                    "ja": "わあ！ ぼくも はなしあいに くわわりたいな！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "But I'm a little nervous about speaking. What should I do?",
+                "ja": "でも、はなすのが ちょっと ドキドキ するんだ。どう すれば いい？"
+              },
+              "answers": [
+                {
+                  "en": "Every voice matters! Raise your hand when you want to speak.",
+                  "ja": "みんなの こえが たいせつ！ はなしたい ときは てを あげてね。",
+                  "reply": {
+                    "en": "Raise my hand? OK, I'll try!",
+                    "ja": "てを あげれば いいんだね？ よし、やって みる！"
+                  }
+                },
+                {
+                  "en": "Take a deep breath. Every voice matters! Raise your hand when you want to speak.",
+                  "ja": "しんこきゅう してね。みんなの こえが たいせつ！ はなしたい ときは てを あげてね。",
+                  "reply": {
+                    "en": "A deep breath. OK! I feel better now.",
+                    "ja": "しんこきゅう。よし！ おちついて きた。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "You were a great Olive! Let's start our first meeting!",
+            "ja": "すてきな オリーブ だったよ！ さいしょの かいぎを はじめよう！"
+          }
         }
       },
       "recap": {
@@ -651,12 +780,141 @@
         ],
         "aiTask": {
           "goalJa": "リコが プリヤの やくを するよ。プリヤ（せいふくの ない 学校）と せいふくに ついて 話そう。プリヤが Why? や Can you give me an example? と きくので、I think ～ because ～. で 理由と れいを 言おう。ちがう 意見なら I see your point, but ～. で ていねいに",
-          "starterEn": "Let's pretend I'm Priya. At my school, we choose our own clothes. Should students wear uniforms? What do you think? Why?",
+          "starterEn": "Let's pretend I'm Priya. My school has no uniforms. What's the council's first question?",
           "targetExpressions": [
             "Should students wear uniforms?",
             "I think uniforms are good because we feel like one team.",
             "I see your point, but I like choosing my own clothes."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Priya. My school has no uniforms. What's the council's first question?",
+                "ja": "わたしは プリヤって ことに しよう。わたしの がっこうには せいふくが ないの。こども ぎかいの さいしょの しつもんは なに？"
+              },
+              "answers": [
+                {
+                  "en": "Should students wear uniforms?",
+                  "ja": "せいとは せいふくを きるべき？",
+                  "reply": {
+                    "en": "Ooh, that's a big question!",
+                    "ja": "わあ、おおきな しつもんね！"
+                  }
+                },
+                {
+                  "en": "Here's the first question. Should students wear uniforms?",
+                  "ja": "さいしょの しつもんは これ。せいとは せいふくを きるべき？",
+                  "reply": {
+                    "en": "Uniforms! I'm so curious about them.",
+                    "ja": "せいふく！ すごく きに なるわ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What do you think? Why?",
+                "ja": "きみは どう おもう？ どうして？"
+              },
+              "answers": [
+                {
+                  "en": "I think uniforms are good because we feel like one team.",
+                  "ja": "みんなが 1つの チームみたいに かんじるから、せいふくは いいと おもう。",
+                  "reply": {
+                    "en": "One team! That's a nice reason.",
+                    "ja": "1つの チーム！ すてきな りゆうね。"
+                  }
+                },
+                {
+                  "en": "I think uniforms are good because mornings are quick and easy.",
+                  "ja": "あさが はやくて らくだから、せいふくは いいと おもう。",
+                  "reply": {
+                    "en": "Quick mornings! I never thought of that.",
+                    "ja": "あさが はやい！ それは かんがえた ことが なかったわ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Interesting! Can you give me an example?",
+                "ja": "おもしろい！ れいを あげて くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure. On sports day, we all wear the same color and cheer together.",
+                  "ja": "うん。うんどうかいでは、みんな おなじ いろを きて いっしょに おうえん するの。",
+                  "reply": {
+                    "en": "Wow, that sounds like a real team!",
+                    "ja": "わあ、ほんとうの チームみたい！"
+                  }
+                },
+                {
+                  "en": "Sure. I don't have to choose my clothes every morning.",
+                  "ja": "うん。まいあさ ふくを えらばなくて いいの。",
+                  "reply": {
+                    "en": "I see. That saves a lot of time!",
+                    "ja": "なるほど。じかんが すごく せつやく できるね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Well, at my school, I wear my favorite T-shirt every day. I think choosing clothes is more fun!",
+                "ja": "でも、わたしの がっこうでは まいにち おきにいりの Tシャツを きて いるの。ふくを えらぶ ほうが たのしいと おもう！"
+              },
+              "answers": [
+                {
+                  "en": "I see your point, but uniforms can be comfortable, too.",
+                  "ja": "いいたい ことは わかるよ。でも、せいふくも きごこちが いい ことが あるよ。",
+                  "reply": {
+                    "en": "Comfortable? Maybe with summer uniforms!",
+                    "ja": "きごこちが いい？ なつの せいふくなら そうかもね！"
+                  }
+                },
+                {
+                  "en": "I see your point, but I still think uniforms are good.",
+                  "ja": "いいたい ことは わかるよ。でも、やっぱり せいふくは いいと おもう。",
+                  "reply": {
+                    "en": "That's OK. We can have different opinions.",
+                    "ja": "だいじょうぶ。ちがう いけんが あって いいのよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Priya, and I'm a student with a uniform. I think uniforms are good because we feel like one team!",
+                "ja": "こんどは こうたい！ きみが プリヤで、わたしが せいふくの ある がっこうの こ。みんなが 1つの チームみたいに かんじるから、せいふくは いいと おもう！"
+              },
+              "answers": [
+                {
+                  "en": "I see your point, but I like choosing my own clothes.",
+                  "ja": "いいたい ことは わかるよ。でも、わたしは じぶんで ふくを えらぶのが すき。",
+                  "reply": {
+                    "en": "That's fair. Choosing clothes can be fun!",
+                    "ja": "それも そうね。ふくを えらぶのも たのしいよね！"
+                  }
+                },
+                {
+                  "en": "I see your point, but I like choosing my own clothes. It shows my personality.",
+                  "ja": "いいたい ことは わかるよ。でも、わたしは じぶんで ふくを えらぶのが すき。わたしらしさが でるから。",
+                  "reply": {
+                    "en": "Your personality! What a good reason.",
+                    "ja": "きみらしさ！ いい りゆうね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Both sides have good reasons! You listened so well.",
+            "ja": "どちらの がわにも いい りゆうが あるね！ とても よく きいて いたよ。"
+          }
         }
       },
       "recap": {
@@ -1162,12 +1420,141 @@
         ],
         "aiTask": {
           "goalJa": "キコが アマラの やくを するよ。アマラと 休み時間に ついて 話そう。アマラが Why? や Can you give me an example? と きくので、I think we should ～ because ～. For example, ～. で こたえよう。べつの 見かたも I partly agree. But ～. で 言って みよう",
-          "starterEn": "Let's pretend I'm Amara. At my school, break time is only ten minutes. Do you think we should have longer breaks? Why?",
+          "starterEn": "Let's pretend I'm Amara. Our break time is only ten minutes. What do you think?",
           "targetExpressions": [
             "I think we should have longer breaks because we need time to relax.",
             "For example, we can play outside and talk with our friends.",
             "I partly agree. But then school will finish later."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Amara. Our break time is only ten minutes. What do you think?",
+                "ja": "わたしは アマラって ことに しよう。わたしたちの やすみじかんは たった 10ぷん なの。きみは どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "I think we should have longer breaks because we need time to relax.",
+                  "ja": "のんびり する じかんが ひつよう だから、やすみじかんを ながく するべきだと おもう。",
+                  "reply": {
+                    "en": "Time to relax! I agree with that.",
+                    "ja": "のんびり する じかん！ それは さんせい。"
+                  }
+                },
+                {
+                  "en": "Ten minutes is too short! I think we need longer breaks.",
+                  "ja": "10ぷんは みじかすぎる！ やすみじかんは もっと ながい ほうが いいと おもう。",
+                  "reply": {
+                    "en": "Too short? I think so, too!",
+                    "ja": "みじかすぎる？ わたしも そう おもう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can you give me an example?",
+                "ja": "れいを あげて くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure. For example, we can play outside and talk with our friends.",
+                  "ja": "うん。たとえば、そとで あそんだり、ともだちと はなしたり できるよ。",
+                  "reply": {
+                    "en": "Playing outside is the best!",
+                    "ja": "そとで あそぶのって さいこう！"
+                  }
+                },
+                {
+                  "en": "Sure. For example, we can read books in the library.",
+                  "ja": "うん。たとえば、としょしつで ほんを よめるよ。",
+                  "reply": {
+                    "en": "Reading is a great way to relax.",
+                    "ja": "どくしょは のんびり するのに ぴったりね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why is relaxing important?",
+                "ja": "どうして のんびり するのが たいせつ なの？"
+              },
+              "answers": [
+                {
+                  "en": "Because we can concentrate better after a break.",
+                  "ja": "やすんだ あとの ほうが しゅうちゅう できるから。",
+                  "reply": {
+                    "en": "That's true! A rest helps our brains.",
+                    "ja": "ほんとうね！ やすむと あたまが すっきり するもの。"
+                  }
+                },
+                {
+                  "en": "I think a tired brain can't learn well.",
+                  "ja": "つかれた あたまでは よく まなべないと おもう。",
+                  "reply": {
+                    "en": "Good point! I feel that way, too.",
+                    "ja": "いい ところに きが ついたね！ わたしも そう かんじる。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Amara, and I'm a student. I think we should have a very long break, like one hour!",
+                "ja": "こんどは こうたい！ きみが アマラで、わたしが せいと。やすみじかんは すごく ながく、1じかん くらいに するべきだと おもう！"
+              },
+              "answers": [
+                {
+                  "en": "I partly agree. But then school will finish later.",
+                  "ja": "ぶぶんてきには さんせい。でも、それだと がっこうが おわるのが おそく なるよ。",
+                  "reply": {
+                    "en": "Oh no! I have piano lessons after school.",
+                    "ja": "あらら！ わたし、ほうかごに ピアノの レッスンが あるの。"
+                  }
+                },
+                {
+                  "en": "I partly agree. But then school will finish later. That's a problem!",
+                  "ja": "ぶぶんてきには さんせい。でも、それだと がっこうが おわるのが おそく なるよ。それは こまる！",
+                  "reply": {
+                    "en": "You're right. I didn't think about that.",
+                    "ja": "たしかに。それは かんがえて いなかったわ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I see. So what can we do?",
+                "ja": "なるほど。じゃあ どう すれば いい？"
+              },
+              "answers": [
+                {
+                  "en": "Why don't we make the lunch break longer?",
+                  "ja": "おひるやすみを ながく するのは どう？",
+                  "reply": {
+                    "en": "Only the lunch break? That's a smart idea!",
+                    "ja": "おひるやすみ だけ？ かしこい アイデア！"
+                  }
+                },
+                {
+                  "en": "How about making the lunch break longer and the short breaks the same?",
+                  "ja": "おひるやすみを ながく して、みじかい やすみは そのままに するのは どう？",
+                  "reply": {
+                    "en": "That sounds fair for everyone!",
+                    "ja": "それなら みんなに とって こうへいね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "You listened to each other very well! What a thoughtful talk!",
+            "ja": "おたがいに よく きけたね！ よく かんがえた はなしあい だったよ！"
+          }
         }
       },
       "recap": {
@@ -1670,12 +2057,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが プリヤの やくを するよ。プリヤと アンケートの 結果に ついて 話そう。Most students want to ～. / Twelve out of twenty. で 結果を つたえ、プリヤに Why? と きかれたら 理由を 言おう。ほんとうの なまえや じゅうしょは いわなくて いいよ（ものがたりの なまえで いいよ）",
-          "starterEn": "Let's pretend I'm Priya. Here are my survey results. Fifteen out of twenty children want to choose their own seats. Do you think that's a good rule? Why?",
+          "starterEn": "Let's pretend I'm Priya. Here are my survey results! What do most students want?",
           "targetExpressions": [
             "Most students want to choose their own seats.",
             "How many students want longer breaks? ― Twelve out of twenty.",
             "Only a few students want more homework."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Priya. Here are my survey results! What do most students want?",
+                "ja": "ぼくは プリヤって ことに しよう。これが ぼくの アンケートの けっかだよ！ ほとんどの せいとは なにを したいって？"
+              },
+              "answers": [
+                {
+                  "en": "Most students want to choose their own seats.",
+                  "ja": "ほとんどの せいとは じぶんで せきを えらびたいんだね。",
+                  "reply": {
+                    "en": "Yes! That was the top answer.",
+                    "ja": "そう！ それが いちばん おおい こたえ だったんだ。"
+                  }
+                },
+                {
+                  "en": "Let me see. Most students want to choose their own seats.",
+                  "ja": "どれどれ。ほとんどの せいとは じぶんで せきを えらびたいんだね。",
+                  "reply": {
+                    "en": "That's right! You read it well.",
+                    "ja": "そのとおり！ よく よめたね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Do you have a question about the results?",
+                "ja": "けっかに ついて しつもんは ある？"
+              },
+              "answers": [
+                {
+                  "en": "Yes. How many students want longer breaks?",
+                  "ja": "うん。やすみじかんを ながく したい せいとは なんにん？",
+                  "reply": {
+                    "en": "Let me check. Twelve out of twenty students do. That's more than half!",
+                    "ja": "しらべて みるね。20にん ちゅう 12にん だよ。はんぶんより おおいね！"
+                  }
+                },
+                {
+                  "en": "Yes! How many students want more homework?",
+                  "ja": "うん！ しゅくだいを ふやしたい せいとは なんにん？",
+                  "reply": {
+                    "en": "Only three! Most kids don't want more homework.",
+                    "ja": "たった 3にん！ ほとんどの こは しゅくだいを ふやしたく ないんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at the homework bar. What does it show?",
+                "ja": "しゅくだいの ぼうを みて。なにが わかる？"
+              },
+              "answers": [
+                {
+                  "en": "Only a few students want more homework.",
+                  "ja": "しゅくだいを ふやしたい せいとは ほんの すこし だけ。",
+                  "reply": {
+                    "en": "Right! It's a very short bar.",
+                    "ja": "そう！ とても みじかい ぼうだね。"
+                  }
+                },
+                {
+                  "en": "Only a few students want more homework. That's not a surprise!",
+                  "ja": "しゅくだいを ふやしたい せいとは ほんの すこし だけ。それは おどろかないね！",
+                  "reply": {
+                    "en": "Ha ha! I'm not surprised, either.",
+                    "ja": "あはは！ ぼくも おどろかないよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Priya, and I'm a reporter. How many students want longer breaks?",
+                "ja": "こんどは こうたい！ きみが プリヤで、ぼくが きしゃ。やすみじかんを ながく したい せいとは なんにん？"
+              },
+              "answers": [
+                {
+                  "en": "Twelve out of twenty.",
+                  "ja": "20にん ちゅう 12にん です。",
+                  "reply": {
+                    "en": "Twelve out of twenty. Got it!",
+                    "ja": "20にん ちゅう 12にん。わかりました！"
+                  }
+                },
+                {
+                  "en": "Twelve out of twenty. That's more than half!",
+                  "ja": "20にん ちゅう 12にん です。はんぶんより おおいです！",
+                  "reply": {
+                    "en": "More than half? That's a lot!",
+                    "ja": "はんぶんより おおい？ たくさんだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And why do most students want to choose their seats?",
+                "ja": "それから、どうして ほとんどの せいとが せきを えらびたいの？"
+              },
+              "answers": [
+                {
+                  "en": "Because they can sit with their friends.",
+                  "ja": "ともだちと いっしょに すわれるから です。",
+                  "reply": {
+                    "en": "That makes sense! Thank you, Priya.",
+                    "ja": "なるほど！ ありがとう、プリヤ。"
+                  }
+                },
+                {
+                  "en": "I think they want to sit somewhere new.",
+                  "ja": "あたらしい ばしょに すわって みたいんだと おもいます。",
+                  "reply": {
+                    "en": "Somewhere new! That sounds fun.",
+                    "ja": "あたらしい ばしょ！ たのしそう。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Great reporting! Surveys help us hear everyone's voice.",
+            "ja": "すてきな ほうこく だったね！ アンケートで みんなの こえが きけるんだ。"
+          }
         }
       },
       "recap": {
@@ -2180,12 +2696,173 @@
         ],
         "aiTask": {
           "goalJa": "ハルが オリーブの やくを するよ。オリーブと 学校の ルール（せいふく・休み時間・せき）に ついて 話そう。On the one hand, ～. On the other hand, ～. で 両方の 見かたを 言い、オリーブに Why? と きかれたら じぶんの 意見と 理由を 言おう",
-          "starterEn": "Let's pretend I'm Olive. Ding! Welcome to our school rules discussion! Pick one rule: uniforms, longer breaks, or choosing seats. Can you tell me both sides? Then tell me your own opinion and why.",
+          "starterEn": "Let's pretend I'm Olive. Ding! Let's look at both sides of uniforms. Who can try?",
           "targetExpressions": [
             "On the one hand, uniforms save time. On the other hand, students can't choose their clothes.",
             "On the one hand, longer breaks help us relax. On the other hand, school will finish later.",
             "What do you mean by that? ― I mean we don't have to choose clothes every morning."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Olive. Ding! Let's look at both sides of uniforms. Who can try?",
+                "ja": "ぼくは オリーブって ことに しよう。チーン！ せいふくの りょうほうの みかたを かんがえよう。だれか やって みる？"
+              },
+              "answers": [
+                {
+                  "en": "I can! On the one hand, uniforms save time. On the other hand, students can't choose their clothes.",
+                  "ja": "わたし！ いっぽうでは、せいふくは じかんの せつやくに なる。もういっぽうでは、せいとが ふくを えらべない。",
+                  "reply": {
+                    "en": "Wonderful! You looked at both sides.",
+                    "ja": "すばらしい！ りょうほうの がわから みたね。"
+                  }
+                },
+                {
+                  "en": "On the one hand, uniforms save time. On the other hand, students can't choose their clothes.",
+                  "ja": "いっぽうでは、せいふくは じかんの せつやくに なる。もういっぽうでは、せいとが ふくを えらべない。",
+                  "reply": {
+                    "en": "Great! Both sides, clearly explained.",
+                    "ja": "いいね！ りょうほうが わかりやすい。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Uniforms save time? What do you mean by that?",
+                "ja": "せいふくで じかんの せつやく？ それって どういう いみ？"
+              },
+              "answers": [
+                {
+                  "en": "I mean we don't have to choose clothes every morning.",
+                  "ja": "まいあさ ふくを えらばなくて いいって いう いみ。",
+                  "reply": {
+                    "en": "Oh, I see! Mornings are faster.",
+                    "ja": "ああ、なるほど！ あさが はやく なるんだね。"
+                  }
+                },
+                {
+                  "en": "I mean mornings are quick. We just put on our uniforms.",
+                  "ja": "あさが はやいって いう いみ。せいふくを きる だけ だから。",
+                  "reply": {
+                    "en": "That's clear! Now I understand.",
+                    "ja": "わかりやすい！ これで わかったよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now, what about break time? Can you look at both sides?",
+                "ja": "じゃあ、やすみじかんは？ りょうほうの みかたで かんがえられる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure. On the one hand, longer breaks help us relax. On the other hand, school will finish later.",
+                  "ja": "うん。いっぽうでは、ながい やすみじかんで のんびり できる。もういっぽうでは、がっこうが おわるのが おそく なる。",
+                  "reply": {
+                    "en": "Very fair! You thought about both.",
+                    "ja": "とても こうへい！ りょうほうを かんがえたね。"
+                  }
+                },
+                {
+                  "en": "Sure. On the one hand, longer breaks are fun. On the other hand, we'll have less class time.",
+                  "ja": "うん。いっぽうでは、ながい やすみじかんは たのしい。もういっぽうでは、じゅぎょうの じかんが へる。",
+                  "reply": {
+                    "en": "Good thinking! Both sides are important.",
+                    "ja": "よく かんがえたね！ どちらの がわも たいせつだね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's go back to uniforms. Which side do you think is more important? Why?",
+                "ja": "せいふくの はなしに もどろう。きみは どちらの がわが たいせつだと おもう？ どうして？"
+              },
+              "answers": [
+                {
+                  "en": "I think saving time is more important because my mornings are always busy.",
+                  "ja": "わたしは あさが いつも いそがしいから、じかんの せつやくの ほうが たいせつだと おもう。",
+                  "reply": {
+                    "en": "Busy mornings! I understand.",
+                    "ja": "いそがしい あさ！ わかるよ。"
+                  }
+                },
+                {
+                  "en": "I think choosing clothes is more important because it makes me happy.",
+                  "ja": "ふくを えらぶと うれしいから、ふくを えらぶ ほうが たいせつだと おもう。",
+                  "reply": {
+                    "en": "That's a strong reason!",
+                    "ja": "しっかりした りゆう だね！"
+                  }
+                },
+                {
+                  "en": "I think 〇〇 is more important.",
+                  "ja": "〇〇 の ほうが たいせつだと おもう。",
+                  "reply": {
+                    "en": "Thank you for sharing your opinion!",
+                    "ja": "いけんを おしえて くれて ありがとう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Olive, and I'm a council member. Uniforms save time!",
+                "ja": "こんどは こうたい！ きみが オリーブで、ぼくが ぎかいの メンバー。せいふくは じかんの せつやくに なるよ！"
+              },
+              "answers": [
+                {
+                  "en": "What do you mean by that?",
+                  "ja": "それって どういう いみ？",
+                  "reply": {
+                    "en": "I mean we don't have to choose clothes every morning.",
+                    "ja": "まいあさ ふくを えらばなくて いいって いう いみ だよ。"
+                  }
+                },
+                {
+                  "en": "Interesting! What do you mean by that?",
+                  "ja": "おもしろいね！ それって どういう いみ？",
+                  "reply": {
+                    "en": "I mean mornings are quick and easy.",
+                    "ja": "あさが はやくて らくって いう いみ だよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! I'm Olive again. Look at the Tree of Voices! What's happening?",
+                "ja": "また こうたい！ ぼくが オリーブに もどるね。こえの きを みて！ なにが おきてる？"
+              },
+              "answers": [
+                {
+                  "en": "A golden leaf is growing!",
+                  "ja": "きんの はっぱが はえて きてる！",
+                  "reply": {
+                    "en": "Yes! It's our first golden leaf!",
+                    "ja": "そう！ 1まいめの きんの はっぱだよ！"
+                  }
+                },
+                {
+                  "en": "Wow! A golden leaf is growing!",
+                  "ja": "わあ！ きんの はっぱが はえて きてる！",
+                  "reply": {
+                    "en": "It's shining! The tree heard your voices.",
+                    "ja": "ひかってる！ きが きみたちの こえを きいたんだね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "One golden leaf! You talked about both sides so well!",
+            "ja": "きんの はっぱが 1まい！ りょうほうの がわを とても よく はなせたね！"
+          }
         }
       },
       "recap": {
@@ -2692,12 +3369,141 @@
         ],
         "aiTask": {
           "goalJa": "リコが アマラの やくを するよ。アマラと 休み時間の ボールの もんだいに ついて 話そう。It's not fair if ～. で 意見を 言い、アマラが Why? と きいたら 理由を 言おう。上の 学年の 子たちの 気もちも Maybe they ～. で 考えて みよう",
-          "starterEn": "Let's pretend I'm Amara. At my school, some older students take the only ball every day. Is that fair? Why or why not?",
+          "starterEn": "Let's pretend I'm Amara. Some older students take the ball every day. The younger children just watch. Is that fair?",
           "targetExpressions": [
             "It's not fair if only some people can play.",
             "Is that fair? ― No, I don't think so.",
             "Maybe they don't know that other children want to play."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Amara. Some older students take the ball every day. The younger children just watch. Is that fair?",
+                "ja": "わたしは アマラって ことに しよう。うえの がくねんの こたちが まいにち ボールを とって いくの。したの こたちは みて いる だけ。それって こうへい？"
+              },
+              "answers": [
+                {
+                  "en": "No, I don't think so.",
+                  "ja": "ううん、そうは おもわない。",
+                  "reply": {
+                    "en": "I don't think so, either.",
+                    "ja": "わたしも そう おもわないわ。"
+                  }
+                },
+                {
+                  "en": "No, I don't think so. The ball is for everyone.",
+                  "ja": "ううん、そうは おもわない。ボールは みんなの もの だよ。",
+                  "reply": {
+                    "en": "Yes! It's the school's ball.",
+                    "ja": "そう！ がっこうの ボール だものね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why not?",
+                "ja": "どうして そう おもうの？"
+              },
+              "answers": [
+                {
+                  "en": "Because it's not fair if only some people can play.",
+                  "ja": "いちぶの ひとしか あそべないのは こうへいじゃ ないから。",
+                  "reply": {
+                    "en": "I agree. Everyone should get a chance.",
+                    "ja": "さんせい。みんなに チャンスが あるべきよね。"
+                  }
+                },
+                {
+                  "en": "It's not fair if only some people can play. Everyone wants a turn.",
+                  "ja": "いちぶの ひとしか あそべないのは こうへいじゃ ないよ。みんな じゅんばんが ほしいもの。",
+                  "reply": {
+                    "en": "That's true. The little kids want to play, too.",
+                    "ja": "ほんとうね。ちいさい こたちも あそびたいもの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "But the older students got there first. Isn't that OK?",
+                "ja": "でも、うえの がくねんの こたちが さきに きたのよ。それなら いいんじゃない？"
+              },
+              "answers": [
+                {
+                  "en": "I see your point, but the ball is for the whole school.",
+                  "ja": "いいたい ことは わかるよ。でも、ボールは がっこう みんなの もの だよ。",
+                  "reply": {
+                    "en": "You're right. The whole school shares it.",
+                    "ja": "そうね。がっこう みんなで つかう ものね。"
+                  }
+                },
+                {
+                  "en": "I partly agree. But they shouldn't take it every day.",
+                  "ja": "ぶぶんてきには さんせい。でも、まいにち とるのは よくないよ。",
+                  "reply": {
+                    "en": "Every day is too much. I agree.",
+                    "ja": "まいにちは やりすぎよね。さんせい。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why do you think the older students keep the ball?",
+                "ja": "うえの がくねんの こたちは どうして ボールを ひとりじめ すると おもう？"
+              },
+              "answers": [
+                {
+                  "en": "I think maybe they don't know that other children want to play.",
+                  "ja": "たぶん、ほかの こたちも あそびたいって しらないんだと おもう。",
+                  "reply": {
+                    "en": "Oh! Maybe nobody told them.",
+                    "ja": "あっ！ だれも つたえて いないのかも。"
+                  }
+                },
+                {
+                  "en": "Maybe they don't know that other children want to play. I think we should tell them.",
+                  "ja": "たぶん、ほかの こたちも あそびたいって しらないんだよ。つたえた ほうが いいと おもう。",
+                  "reply": {
+                    "en": "Telling them kindly is a great first step.",
+                    "ja": "やさしく つたえるのは すてきな さいしょの いっぽね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Amara. Tell me about the ball problem!",
+                "ja": "こんどは こうたい！ きみが アマラ。ボールの もんだいを おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "Some older students take the ball every day. Is that fair?",
+                  "ja": "うえの がくねんの こたちが まいにち ボールを とって いくの。それって こうへい？",
+                  "reply": {
+                    "en": "No, I don't think so. Let's talk to them.",
+                    "ja": "ううん、そうは おもわない。はなしに いこう。"
+                  }
+                },
+                {
+                  "en": "The younger children just watch. Is that fair?",
+                  "ja": "したの こたちは みて いる だけ なの。それって こうへい？",
+                  "reply": {
+                    "en": "Not at all! They want to play, too.",
+                    "ja": "ぜんぜん！ あの こたちも あそびたいよね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "You thought about everyone's feelings. That's how a council works!",
+            "ja": "みんなの きもちを かんがえたね。それが こども ぎかいの やりかただよ！"
+          }
         }
       },
       "recap": {
@@ -3203,12 +4009,141 @@
         ],
         "aiTask": {
           "goalJa": "キコが レオの やくを するよ。レオと 休み時間を 公平に する アイデアを 話しあおう。How about ～ing? / Why don't we ～? で ていあん して、レオに Why? と きかれたら Everyone should have a chance to ～. を つかって 理由を 言おう",
-          "starterEn": "Let's pretend I'm Leo. I love soccer, but some kids never get the ball. How can we make break time fair? Tell me your idea, and I'll ask you why!",
+          "starterEn": "Let's pretend I'm Leo. I love soccer! How can we make break time fair?",
           "targetExpressions": [
             "Everyone should have a chance to try.",
             "How about taking turns? ― That's a good idea.",
             "Why don't we make mixed teams?"
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Leo. I love soccer! How can we make break time fair?",
+                "ja": "わたしは レオって ことに しよう。サッカーが だいすき！ どう すれば やすみじかんを こうへいに できる？"
+              },
+              "answers": [
+                {
+                  "en": "How about taking turns?",
+                  "ja": "じゅんばんこに するのは どう？",
+                  "reply": {
+                    "en": "Taking turns? Tell me more!",
+                    "ja": "じゅんばんこ？ もっと おしえて！"
+                  }
+                },
+                {
+                  "en": "How about taking turns? Younger kids on Monday, older kids on Tuesday.",
+                  "ja": "じゅんばんこに するのは どう？ げつようびは したの こ、かようびは うえの こ。",
+                  "reply": {
+                    "en": "Monday and Tuesday! That's easy to follow.",
+                    "ja": "げつようびと かようび！ わかりやすいね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why is taking turns a good idea?",
+                "ja": "どうして じゅんばんこが いい かんがえ なの？"
+              },
+              "answers": [
+                {
+                  "en": "Because everyone should have a chance to try.",
+                  "ja": "みんなに やって みる チャンスが あるべき だから。",
+                  "reply": {
+                    "en": "A chance to try! I like that.",
+                    "ja": "やって みる チャンス！ いいね。"
+                  }
+                },
+                {
+                  "en": "I think everyone should have a chance to try.",
+                  "ja": "みんなに やって みる チャンスが あるべきだと おもう。",
+                  "reply": {
+                    "en": "You're right. Soccer is more fun with everyone.",
+                    "ja": "そうだね。サッカーは みんなで やる ほうが たのしい。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Any other ideas?",
+                "ja": "ほかに アイデアは ある？"
+              },
+              "answers": [
+                {
+                  "en": "Why don't we make mixed teams?",
+                  "ja": "まぜこぜの チームを つくるのは どう？",
+                  "reply": {
+                    "en": "Mixed teams? That sounds fun!",
+                    "ja": "まぜこぜの チーム？ たのしそう！"
+                  }
+                },
+                {
+                  "en": "Why don't we make mixed teams? Big and small kids can play together.",
+                  "ja": "まぜこぜの チームを つくるのは どう？ おおきい こも ちいさい こも いっしょに あそべるよ。",
+                  "reply": {
+                    "en": "Big and small together! I love it.",
+                    "ja": "おおきい こと ちいさい こが いっしょ！ だいすき。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "But the small kids might get nervous with big kids. What do you think?",
+                "ja": "でも、ちいさい こは おおきい こと いっしょだと きんちょう するかも。どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "I partly agree. So the older kids should be gentle.",
+                  "ja": "ぶぶんてきには さんせい。だから、うえの こは やさしく するべきだよ。",
+                  "reply": {
+                    "en": "Good point! I'll play gently.",
+                    "ja": "いい ところに きが ついたね！ やさしく プレーするよ。"
+                  }
+                },
+                {
+                  "en": "Then the older kids can teach them gently.",
+                  "ja": "それなら、うえの こが やさしく おしえて あげれば いいよ。",
+                  "reply": {
+                    "en": "Great! I can teach them how to kick.",
+                    "ja": "いいね！ ボールの けりかたを おしえて あげられる。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Leo, and I'm on the council. How about taking turns?",
+                "ja": "こんどは こうたい！ きみが レオで、わたしが ぎかいの メンバー。じゅんばんこに するのは どう？"
+              },
+              "answers": [
+                {
+                  "en": "That's a good idea.",
+                  "ja": "それは いい かんがえ だね。",
+                  "reply": {
+                    "en": "Thanks! Let's make a sign-up sheet.",
+                    "ja": "ありがとう！ もうしこみひょうを つくろう。"
+                  }
+                },
+                {
+                  "en": "That's a good idea. Everyone should have a chance to try.",
+                  "ja": "それは いい かんがえ だね。みんなに やって みる チャンスが あるべき だもの。",
+                  "reply": {
+                    "en": "Exactly! Nobody will feel left out.",
+                    "ja": "そのとおり！ だれも なかまはずれに ならないね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Now break time is fair for everyone! Great job, everyone!",
+            "ja": "これで やすみじかんは みんなに こうへい！ みんな、よく がんばったね！"
+          }
         }
       },
       "recap": {
@@ -3714,12 +4649,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが オリーブの やくを するよ。オリーブに「友だちが からかわれて いたら どう する？」と きかれるよ。Stop it. That's not kind. / Are you OK? I'll stay with you. / Let's tell a teacher right away. を つかって こたえよう。オリーブが Why? と きいたら 理由も 言おう",
-          "starterEn": "Let's pretend I'm Olive. Ding! We can think about this together. Imagine you see someone teasing your friend at break time. What can you say and do? Why?",
+          "starterEn": "Let's pretend I'm Olive. Ding! In this picture book, some kids are teasing a boy. What can you say to them?",
           "targetExpressions": [
             "Stop it. That's not kind.",
             "Are you OK? I'll stay with you.",
             "Let's tell a teacher right away."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Olive. Ding! In this picture book, some kids are teasing a boy. What can you say to them?",
+                "ja": "ぼくは オリーブって ことに しよう。チーン！ この えほんでは、なんにんかの こが おとこの こを からかって いるんだ。その こたちに なんて いえる？"
+              },
+              "answers": [
+                {
+                  "en": "Stop it. That's not kind.",
+                  "ja": "やめて。それは やさしく ないよ。",
+                  "reply": {
+                    "en": "Good. You said it calmly.",
+                    "ja": "いいね。おちついて いえたね。"
+                  }
+                },
+                {
+                  "en": "Stop it. That's not kind. Let's be nice.",
+                  "ja": "やめて。それは やさしく ないよ。なかよく しよう。",
+                  "reply": {
+                    "en": "Calm words are strong words!",
+                    "ja": "おちついた ことばは つよい ことば なんだ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "The boy looks sad. What can you say to him?",
+                "ja": "おとこの こは かなしそう。その こに なんて いえる？"
+              },
+              "answers": [
+                {
+                  "en": "Are you OK? I'll stay with you.",
+                  "ja": "だいじょうぶ？ そばに いるよ。",
+                  "reply": {
+                    "en": "That will help him feel better.",
+                    "ja": "それで きっと きもちが らくに なるよ。"
+                  }
+                },
+                {
+                  "en": "Are you OK? I'll stay with you. You're not alone.",
+                  "ja": "だいじょうぶ？ そばに いるよ。ひとりじゃ ないよ。",
+                  "reply": {
+                    "en": "What warm words!",
+                    "ja": "なんて あたたかい ことば！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why is it important to stay with him?",
+                "ja": "どうして そばに いる ことが たいせつ なの？"
+              },
+              "answers": [
+                {
+                  "en": "Because he won't feel scared.",
+                  "ja": "こわい おもいを しなくて すむから。",
+                  "reply": {
+                    "en": "Yes. A friend makes you feel safe.",
+                    "ja": "そう。ともだちが いると あんしん できるね。"
+                  }
+                },
+                {
+                  "en": "I think he will feel safe with a friend.",
+                  "ja": "ともだちが いれば あんしん できると おもう。",
+                  "reply": {
+                    "en": "I think so, too. Being there really helps.",
+                    "ja": "ぼくも そう おもう。そばに いるだけで ほんとうに たすかるんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What else can you do?",
+                "ja": "ほかに なにが できる？"
+              },
+              "answers": [
+                {
+                  "en": "Let's tell a teacher right away.",
+                  "ja": "すぐに せんせいに つたえよう。",
+                  "reply": {
+                    "en": "Yes! Adults can really help.",
+                    "ja": "そう！ おとなは ほんとうに たすけて くれるよ。"
+                  }
+                },
+                {
+                  "en": "Let's tell a teacher right away, together.",
+                  "ja": "すぐに、いっしょに せんせいに つたえよう。",
+                  "reply": {
+                    "en": "Together is even better!",
+                    "ja": "いっしょなら もっと いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Should you fight the kids who are teasing?",
+                "ja": "からかって いる こたちと けんか するべき？"
+              },
+              "answers": [
+                {
+                  "en": "No. We should never fight.",
+                  "ja": "ううん。ぜったいに けんかは しない。",
+                  "reply": {
+                    "en": "That's right. Never fight.",
+                    "ja": "そのとおり。けんかは ぜったいに しない。"
+                  }
+                },
+                {
+                  "en": "No, never. Calm words and a trusted adult are better.",
+                  "ja": "ううん、ぜったいに しない。おちついた ことばと しんらい できる おとなの ほうが いい。",
+                  "reply": {
+                    "en": "Perfect. Calm words, a kind friend, and a trusted adult.",
+                    "ja": "かんぺき。おちついた ことば、やさしい ともだち、しんらい できる おとな。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "You know how to stand up for a friend safely. I'm proud of you!",
+            "ja": "あんぜんに ともだちを まもる ほうほうが わかったね。すごいよ！"
+          }
         }
       },
       "recap": {
@@ -4226,12 +5290,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルが ケンの やくを するよ。ケン（あたらしい こども議会の 子）を Do you want to join us? で あそびに さそおう。ケンが Why? と きいたら 理由を 言おう。ケンが まよって いたら It's OK if ～. Maybe next time! で 気もちを たいせつに しよう",
-          "starterEn": "Let's pretend I'm Ken, the new boy. Oh, hi. I'm new here, so I don't know many people yet. What are you all doing?",
+          "starterEn": "Let's pretend I'm Ken. I'm new to the council, and I'm sitting on the bench alone. Oh, hi!",
           "targetExpressions": [
             "Do you want to join us?",
             "Sure! Thank you for asking.",
             "It's OK if you want some quiet time. Maybe next time!"
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Ken. I'm new to the council, and I'm sitting on the bench alone. Oh, hi!",
+                "ja": "ぼくは ケンって ことに しよう。こども ぎかいに はいった ばかりで、ベンチに ひとりで すわって いるんだ。あっ、こんにちは！"
+              },
+              "answers": [
+                {
+                  "en": "Hi, Ken! Do you want to join us?",
+                  "ja": "こんにちは、ケン！ いっしょに あそばない？",
+                  "reply": {
+                    "en": "Me? Really?",
+                    "ja": "ぼく？ ほんとうに？"
+                  }
+                },
+                {
+                  "en": "Hi! We're playing tag. Do you want to join us?",
+                  "ja": "こんにちは！ おにごっこを してるの。いっしょに あそばない？",
+                  "reply": {
+                    "en": "Tag? Oh, that sounds fun.",
+                    "ja": "おにごっこ？ あっ、たのしそう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "But why do you want me to join?",
+                "ja": "でも、どうして ぼくを さそって くれるの？"
+              },
+              "answers": [
+                {
+                  "en": "Because nobody likes to feel left out.",
+                  "ja": "なかまはずれの きもちは だれでも いやだから。",
+                  "reply": {
+                    "en": "That's very kind of you.",
+                    "ja": "とても やさしいね。"
+                  }
+                },
+                {
+                  "en": "I think it's more fun with more friends.",
+                  "ja": "ともだちが おおい ほうが たのしいと おもうから。",
+                  "reply": {
+                    "en": "More friends, more fun! I like that.",
+                    "ja": "ともだちが おおいほど たのしい！ いいね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Well, I'm a little tired today. Is that OK?",
+                "ja": "えっと、きょうは ちょっと つかれて いるんだ。それでも いい？"
+              },
+              "answers": [
+                {
+                  "en": "It's OK if you want some quiet time. Maybe next time!",
+                  "ja": "しずかに すごしたいなら それで いいよ。また こんどね！",
+                  "reply": {
+                    "en": "Thank you for understanding.",
+                    "ja": "わかって くれて ありがとう。"
+                  }
+                },
+                {
+                  "en": "Yes! It's OK if you want some quiet time. Maybe next time!",
+                  "ja": "うん！ しずかに すごしたいなら それで いいよ。また こんどね！",
+                  "reply": {
+                    "en": "Thanks. That makes me happy.",
+                    "ja": "ありがとう。うれしいな。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Then can I join you tomorrow?",
+                "ja": "じゃあ、あした いっしょに あそんでも いい？"
+              },
+              "answers": [
+                {
+                  "en": "Of course! We play here every day.",
+                  "ja": "もちろん！ まいにち ここで あそんで いるよ。",
+                  "reply": {
+                    "en": "Great! I'll come tomorrow.",
+                    "ja": "やった！ あした くるね。"
+                  }
+                },
+                {
+                  "en": "Sure! You can be on my team.",
+                  "ja": "いいよ！ わたしの チームに はいってね。",
+                  "reply": {
+                    "en": "Your team? Yay!",
+                    "ja": "きみの チーム？ やったあ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Ken, and I'm on the council. Hi! Do you want to join us?",
+                "ja": "こんどは こうたい！ きみが ケンで、ぼくが ぎかいの メンバー。こんにちは！ いっしょに あそばない？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Thank you for asking.",
+                  "ja": "うん！ さそって くれて ありがとう。",
+                  "reply": {
+                    "en": "Come on! Let's play together.",
+                    "ja": "おいでよ！ いっしょに あそぼう。"
+                  }
+                },
+                {
+                  "en": "Sure! Thank you for asking. What are you playing?",
+                  "ja": "うん！ さそって くれて ありがとう。なにを して あそんで いるの？",
+                  "reply": {
+                    "en": "We're playing tag! You can be it first.",
+                    "ja": "おにごっこ だよ！ さいしょの おにを やって いいよ。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "You asked kindly and listened. That's what including everyone means!",
+            "ja": "やさしく さそって、ちゃんと きいたね。それが みんなを なかまに いれる って いう ことだよ！"
+          }
         }
       },
       "recap": {
@@ -4741,12 +5934,165 @@
         ],
         "aiTask": {
           "goalJa": "リコが オリーブの やくを するよ。オリーブに やさしさキャンペーンの 発表を しよう。Let's make our school a kind place. / First, ～. Second, ～. Finally, ～. で アイデアを ならべ、オリーブが Why? や Can you give me an example? と きいたら こたえよう",
-          "starterEn": "Let's pretend I'm Olive. Ding! I'm so excited to hear about your Kindness Campaign. What are your ideas? Please tell me, and I'll ask you some questions afterward!",
+          "starterEn": "Let's pretend I'm Olive. Ding! It's your turn to present. What's your campaign?",
           "targetExpressions": [
             "Let's make our school a kind place.",
             "First, say hello to everyone. Second, take turns. Finally, invite people to play.",
             "Thank you for listening. Do you have any questions?"
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Olive. Ding! It's your turn to present. What's your campaign?",
+                "ja": "わたしは オリーブって ことに しよう。チーン！ きみたちの はっぴょうの ばんよ。どんな キャンペーン？"
+              },
+              "answers": [
+                {
+                  "en": "This is our Kindness Campaign. Let's make our school a kind place.",
+                  "ja": "これが わたしたちの やさしさキャンペーン です。がっこうを やさしい ばしょに しよう。",
+                  "reply": {
+                    "en": "A kind place! What a great goal.",
+                    "ja": "やさしい ばしょ！ すてきな めあてね。"
+                  }
+                },
+                {
+                  "en": "Hello, everyone. Let's make our school a kind place.",
+                  "ja": "みなさん、こんにちは。がっこうを やさしい ばしょに しよう。",
+                  "reply": {
+                    "en": "Hello! I'm excited to hear more.",
+                    "ja": "こんにちは！ もっと ききたいわ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Wonderful! What are your ideas?",
+                "ja": "すばらしい！ どんな アイデア？"
+              },
+              "answers": [
+                {
+                  "en": "First, say hello to everyone. Second, take turns. Finally, invite people to play.",
+                  "ja": "1つめ、みんなに あいさつ する。2つめ、じゅんばんこに する。さいごに、あそびに さそう。",
+                  "reply": {
+                    "en": "Three clear ideas! Easy to remember.",
+                    "ja": "わかりやすい 3つの アイデア！ おぼえやすいね。"
+                  }
+                },
+                {
+                  "en": "We have three ideas. First, say hello to everyone. Second, take turns. Finally, invite people to play.",
+                  "ja": "アイデアは 3つ あります。1つめ、みんなに あいさつ する。2つめ、じゅんばんこに する。さいごに、あそびに さそう。",
+                  "reply": {
+                    "en": "Great order! First, second, finally.",
+                    "ja": "じゅんばんが ばっちり！ 1つめ、2つめ、さいごに。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Is that the end of your presentation?",
+                "ja": "はっぴょうは それで おわり？"
+              },
+              "answers": [
+                {
+                  "en": "Yes. Thank you for listening. Do you have any questions?",
+                  "ja": "はい。きいて くれて ありがとう。なにか しつもんは ありますか？",
+                  "reply": {
+                    "en": "What a polite ending!",
+                    "ja": "とても ていねいな おわりかたね！"
+                  }
+                },
+                {
+                  "en": "Yes! Thank you for listening.",
+                  "ja": "はい！ きいて くれて ありがとう。",
+                  "reply": {
+                    "en": "Thank you for presenting!",
+                    "ja": "はっぴょう して くれて ありがとう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I have a question. Which idea is the most important? Why?",
+                "ja": "しつもんが あるの。どの アイデアが いちばん たいせつ？ どうして？"
+              },
+              "answers": [
+                {
+                  "en": "I think inviting people is the most important because nobody feels left out.",
+                  "ja": "だれも なかまはずれに ならないから、さそう ことが いちばん たいせつだと おもう。",
+                  "reply": {
+                    "en": "Nobody left out. That's a strong reason.",
+                    "ja": "だれも なかまはずれに ならない。しっかりした りゆうね。"
+                  }
+                },
+                {
+                  "en": "I think saying hello is the most important because it's easy to start.",
+                  "ja": "かんたんに はじめられるから、あいさつが いちばん たいせつだと おもう。",
+                  "reply": {
+                    "en": "True! It only takes a second.",
+                    "ja": "ほんとうね！ ほんの いっしゅんで できるもの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can you give me an example?",
+                "ja": "れいを あげて くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure. For example, we can invite a new student to play tag.",
+                  "ja": "うん。たとえば、てんこうせいを おにごっこに さそえるよ。",
+                  "reply": {
+                    "en": "That would make the new student so happy!",
+                    "ja": "てんこうせいは きっと すごく よろこぶわ！"
+                  }
+                },
+                {
+                  "en": "Sure. For example, we can say hello to the bus driver every morning.",
+                  "ja": "うん。たとえば、まいあさ バスの うんてんしゅさんに あいさつ できるよ。",
+                  "reply": {
+                    "en": "The bus driver will smile every morning!",
+                    "ja": "うんてんしゅさんが まいあさ にっこり するわね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! The Tree of Voices is shining! What do you see?",
+                "ja": "みて！ こえの きが ひかってる！ なにが みえる？"
+              },
+              "answers": [
+                {
+                  "en": "A second golden leaf!",
+                  "ja": "2まいめの きんの はっぱ！",
+                  "reply": {
+                    "en": "Yes! Your campaign made it grow.",
+                    "ja": "そう！ きみたちの キャンペーンで はえたのよ。"
+                  }
+                },
+                {
+                  "en": "Wow! A second golden leaf is growing!",
+                  "ja": "わあ！ 2まいめの きんの はっぱが はえて きてる！",
+                  "reply": {
+                    "en": "It's so bright! Your voices reached the tree.",
+                    "ja": "すごく ぴかぴか！ きみたちの こえが きに とどいたのね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Two golden leaves now! Let's keep making our school kind!",
+            "ja": "これで きんの はっぱは 2まい！ これからも がっこうを やさしい ばしょに して いこう！"
+          }
         }
       },
       "recap": {
@@ -5258,12 +6604,149 @@
         ],
         "aiTask": {
           "goalJa": "キコが オリーブの やくを するよ。オリーブに Children have the right to ～. で 子どもの けんりを つたえよう。いちばん たいせつな けんりを 1つ えらんで、Why? と きかれたら りゆうを 言おう",
-          "starterEn": "Let's pretend I'm Olive. Ding! Welcome to the Children's Council. Which right do you think is the most important for children? Why?",
+          "starterEn": "Let's pretend I'm Olive. Ding! Look at this poster about children's rights. What does it say?",
           "targetExpressions": [
             "Children have the right to learn and play.",
             "Which right is the most important to you? ― The right to be safe, because everyone needs to feel safe.",
             "What do you mean by responsibilities? ― Things we should do, like listening to others."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Olive. Ding! Look at this poster about children's rights. What does it say?",
+                "ja": "わたしは オリーブって ことに しよう。チーン！ こどもの けんりの ポスターを みて。なんて かいて ある？"
+              },
+              "answers": [
+                {
+                  "en": "Children have the right to learn and play.",
+                  "ja": "こどもには まなぶ けんりと あそぶ けんりが ある。",
+                  "reply": {
+                    "en": "That's right! Learning and playing are both important.",
+                    "ja": "そのとおり！ まなぶ ことも あそぶ ことも たいせつなの。"
+                  }
+                },
+                {
+                  "en": "It says, Children have the right to learn and play.",
+                  "ja": "「こどもには まなぶ けんりと あそぶ けんりが ある」って かいて あるよ。",
+                  "reply": {
+                    "en": "Yes! You read it clearly.",
+                    "ja": "そう！ はっきり よめたね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Which right is the most important to you? Why?",
+                "ja": "きみに とって いちばん たいせつな けんりは どれ？ どうして？"
+              },
+              "answers": [
+                {
+                  "en": "The right to be safe, because everyone needs to feel safe.",
+                  "ja": "あんぜんで いる けんり。だれでも あんしん したい から。",
+                  "reply": {
+                    "en": "Feeling safe comes first. Good point.",
+                    "ja": "あんしん できる ことが いちばん。いい ところに きが ついたね。"
+                  }
+                },
+                {
+                  "en": "The right to play, because playing makes us happy and healthy.",
+                  "ja": "あそぶ けんり。あそぶと げんきで しあわせに なれる から。",
+                  "reply": {
+                    "en": "Happy and healthy! I love that.",
+                    "ja": "げんきで しあわせ！ すてき。"
+                  }
+                },
+                {
+                  "en": "I think the right to 〇〇 is the most important.",
+                  "ja": "〇〇 けんりが いちばん たいせつだと おもう。",
+                  "reply": {
+                    "en": "Thank you for sharing your idea!",
+                    "ja": "かんがえを おしえて くれて ありがとう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "The poster also talks about responsibilities. Can you ask me about that word?",
+                "ja": "ポスターには「せきにん」の ことも かいて あるの。その ことばに ついて きいて くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure. What do you mean by responsibilities?",
+                  "ja": "うん。せきにんって どういう いみ？",
+                  "reply": {
+                    "en": "They're things we should do. For example, helping at home.",
+                    "ja": "しなければ ならない こと だよ。たとえば、いえの おてつだい。"
+                  }
+                },
+                {
+                  "en": "Sure. What are responsibilities?",
+                  "ja": "うん。せきにんって なに？",
+                  "reply": {
+                    "en": "Good question! They're things we should do for others.",
+                    "ja": "いい しつもん！ ほかの ひとの ために するべき こと だよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Olive, and I'm a new member. What do you mean by responsibilities?",
+                "ja": "こんどは こうたい！ きみが オリーブで、わたしが あたらしい メンバー。せきにんって どういう いみ？"
+              },
+              "answers": [
+                {
+                  "en": "Things we should do, like listening to others.",
+                  "ja": "するべき こと。たとえば、ほかの ひとの はなしを きく こと。",
+                  "reply": {
+                    "en": "Listening to others! Now I understand.",
+                    "ja": "ほかの ひとの はなしを きく こと！ これで わかった。"
+                  }
+                },
+                {
+                  "en": "Things we should do, like listening to others and sharing.",
+                  "ja": "するべき こと。たとえば、ほかの ひとの はなしを きく ことや、わけあう こと。",
+                  "reply": {
+                    "en": "Listening and sharing! That makes sense.",
+                    "ja": "きく ことと わけあう こと！ なるほど。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Thanks! Now ask the council a question!",
+                "ja": "ありがとう！ こんどは ぎかいの みんなに しつもん して みて！"
+              },
+              "answers": [
+                {
+                  "en": "Which right is the most important to you?",
+                  "ja": "あなたに とって いちばん たいせつな けんりは どれ？",
+                  "reply": {
+                    "en": "The right to learn, because I love reading books!",
+                    "ja": "まなぶ けんり。ほんを よむのが だいすき だから！"
+                  }
+                },
+                {
+                  "en": "Here's my question. Which right is the most important to you?",
+                  "ja": "わたしの しつもんは これ。あなたに とって いちばん たいせつな けんりは どれ？",
+                  "reply": {
+                    "en": "The right to be healthy. Health is everything!",
+                    "ja": "けんこうで いる けんり。けんこうが いちばん！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "You all listened to each other. Every voice matters!",
+            "ja": "みんな、おたがいの はなしを よく きけたね。みんなの こえが たいせつ！"
+          }
         }
       },
       "recap": {
@@ -5769,12 +7252,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが アマラの やくを するよ。アマラに We are responsible for ～ing. を つかって ペットの せわで たいせつな ことを つたえよう。Why? や Can you give me an example? と きかれたら れいを 言おう",
-          "starterEn": "Let's pretend I'm Amara. I have a dog named Biscuit and a cat named Pepper. What should pet owners do every day? Can you give me an example?",
+          "starterEn": "Let's pretend I'm Amara. This is Biscuit, my dog, and this is Pepper, my cat. What do pet owners need to do?",
           "targetExpressions": [
             "We are responsible for taking care of our pets.",
             "Who is responsible for feeding the cat? ― Amara is. She feeds her every evening.",
             "Should children walk the dog every day? ― I think so, but an adult should come, too."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Amara. This is Biscuit, my dog, and this is Pepper, my cat. What do pet owners need to do?",
+                "ja": "ぼくは アマラって ことに しよう。これが いぬの ビスケットで、これが ねこの ペッパー。ペットの かいぬしは なにを しなきゃ いけない？"
+              },
+              "answers": [
+                {
+                  "en": "We are responsible for taking care of our pets.",
+                  "ja": "わたしたちには ペットの せわを する せきにんが ある。",
+                  "reply": {
+                    "en": "Yes! That's a big job.",
+                    "ja": "そう！ たいせつな しごと だよね。"
+                  }
+                },
+                {
+                  "en": "We are responsible for taking care of our pets. They need food and water.",
+                  "ja": "わたしたちには ペットの せわを する せきにんが ある。ごはんと みずが ひつようだもの。",
+                  "reply": {
+                    "en": "Right! Food and water every day.",
+                    "ja": "そのとおり！ まいにち ごはんと みず。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at my pet care chart. Ask me a question about it!",
+                "ja": "ぼくの ペットの おせわひょうを みて。それに ついて しつもん して！"
+              },
+              "answers": [
+                {
+                  "en": "Who is responsible for feeding the cat?",
+                  "ja": "ねこに ごはんを あげる かかりは だれ？",
+                  "reply": {
+                    "en": "I am! I feed Pepper every evening.",
+                    "ja": "ぼく だよ！ まいばん ペッパーに ごはんを あげて いるんだ。"
+                  }
+                },
+                {
+                  "en": "Who is responsible for walking the dog?",
+                  "ja": "いぬの さんぽの かかりは だれ？",
+                  "reply": {
+                    "en": "My dad and I! We walk Biscuit every morning.",
+                    "ja": "おとうさんと ぼく！ まいあさ ビスケットを さんぽに つれて いくよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now here's a council question. Should children walk the dog every day?",
+                "ja": "こんどは ぎかいの しつもん。こどもは まいにち いぬの さんぽを するべき？"
+              },
+              "answers": [
+                {
+                  "en": "I think so, but an adult should come, too.",
+                  "ja": "そう おもう。でも、おとなも いっしょに くるべき だよ。",
+                  "reply": {
+                    "en": "An adult, too? Good idea. The roads can be busy.",
+                    "ja": "おとなも？ いい かんがえ。どうろは くるまが おおい ことが あるもんね。"
+                  }
+                },
+                {
+                  "en": "Yes, I think so, because dogs need exercise.",
+                  "ja": "うん、そう おもう。いぬには うんどうが ひつよう だから。",
+                  "reply": {
+                    "en": "Exercise is important for dogs. Biscuit loves his walks!",
+                    "ja": "いぬに うんどうは たいせつ だね。ビスケットは さんぽが だいすき！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Amara, and I'm a council member. Ask me the council question!",
+                "ja": "こんどは こうたい！ きみが アマラで、ぼくが ぎかいの メンバー。ぎかいの しつもんを ぼくに して！"
+              },
+              "answers": [
+                {
+                  "en": "Should children walk the dog every day?",
+                  "ja": "こどもは まいにち いぬの さんぽを するべき？",
+                  "reply": {
+                    "en": "Yes, I think so, because dogs need exercise!",
+                    "ja": "うん、そう おもう。いぬには うんどうが ひつよう だから！"
+                  }
+                },
+                {
+                  "en": "Here's the question. Should children walk the dog every day?",
+                  "ja": "しつもんは これ。こどもは まいにち いぬの さんぽを するべき？",
+                  "reply": {
+                    "en": "I think so. But I'll go with my mom. It's safer!",
+                    "ja": "そう おもう。でも おかあさんと いっしょに いくよ。その ほうが あんぜん！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch again! You're a council member, and I'm a new member. Look at Amara's chart. Who is responsible for feeding the cat?",
+                "ja": "また こうたい！ きみが ぎかいの メンバーで、ぼくが あたらしい メンバー。アマラの おせわひょうを みて。ねこに ごはんを あげる かかりは だれ？"
+              },
+              "answers": [
+                {
+                  "en": "Amara is. She feeds her every evening.",
+                  "ja": "アマラ だよ。まいばん ペッパーに ごはんを あげて いるの。",
+                  "reply": {
+                    "en": "Every evening! Amara is very responsible.",
+                    "ja": "まいばん！ アマラは とても せきにんかんが あるね。"
+                  }
+                },
+                {
+                  "en": "Amara is. She feeds Pepper every evening, and the water bowl is always full.",
+                  "ja": "アマラ だよ。まいばん ペッパーに ごはんを あげて いて、みずの おさらも いつも いっぱい なの。",
+                  "reply": {
+                    "en": "Wow! Pepper is a lucky cat.",
+                    "ja": "わあ！ ペッパーは しあわせな ねこ だね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a responsible council! Biscuit and Pepper say thank you!",
+            "ja": "せきにんかんの ある ぎかい だね！ ビスケットと ペッパーも ありがとうって いってるよ！"
+          }
         }
       },
       "recap": {
@@ -6278,12 +7890,149 @@
         ],
         "aiTask": {
           "goalJa": "ハルが プリヤの やくを するよ。プリヤに I'm responsible for ～ing. で いえでの じぶんの 係を つたえよう。Why? と きかれたら、その しごとが たいせつな りゆうも 言おう",
-          "starterEn": "Let's pretend I'm Priya. In my family, we have a chore chart. What chores do you do at home? Why are they important?",
+          "starterEn": "Let's pretend I'm Priya. Let's talk about chores! What are you responsible for at home?",
           "targetExpressions": [
             "I'm responsible for washing the dishes.",
             "What are you responsible for at home? ― I'm responsible for folding the laundry.",
             "Should children help at home every day? ― I partly agree. Small jobs are enough on busy days."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Priya. Let's talk about chores! What are you responsible for at home?",
+                "ja": "ぼくは プリヤって ことに しよう。おてつだいの はなしを しよう！ きみは いえで なんの かかり？"
+              },
+              "answers": [
+                {
+                  "en": "I'm responsible for washing the dishes.",
+                  "ja": "わたしは おさらあらいの かかり。",
+                  "reply": {
+                    "en": "Washing the dishes! That's a big help.",
+                    "ja": "おさらあらい！ すごく たすかるね。"
+                  }
+                },
+                {
+                  "en": "I'm responsible for folding the laundry.",
+                  "ja": "わたしは せんたくものを たたむ かかり。",
+                  "reply": {
+                    "en": "Folding the laundry! You must be good at it.",
+                    "ja": "せんたくものを たたむ！ きっと じょうず なんだね。"
+                  }
+                },
+                {
+                  "en": "I'm responsible for 〇〇.",
+                  "ja": "わたしは 〇〇 の かかり。",
+                  "reply": {
+                    "en": "That's an important job!",
+                    "ja": "たいせつな しごと だね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why is that job important?",
+                "ja": "どうして その しごとが たいせつ なの？"
+              },
+              "answers": [
+                {
+                  "en": "Because my family is a team.",
+                  "ja": "かぞくは チーム だから。",
+                  "reply": {
+                    "en": "A family is a team. I like that!",
+                    "ja": "かぞくは チーム。いいね！"
+                  }
+                },
+                {
+                  "en": "I think it helps my mom and dad a lot.",
+                  "ja": "おかあさんと おとうさんが すごく たすかると おもう。",
+                  "reply": {
+                    "en": "I'm sure they're very happy!",
+                    "ja": "きっと すごく よろこんで いるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me!",
+                "ja": "こんどは きみが きいて！"
+              },
+              "answers": [
+                {
+                  "en": "What are you responsible for at home?",
+                  "ja": "あなたは いえで なんの かかり？",
+                  "reply": {
+                    "en": "I'm responsible for taking out the trash bags!",
+                    "ja": "ぼくは ゴミぶくろを だす かかり だよ！"
+                  }
+                },
+                {
+                  "en": "Priya, what are you responsible for at home?",
+                  "ja": "プリヤ、あなたは いえで なんの かかり？",
+                  "reply": {
+                    "en": "I water the plants every morning!",
+                    "ja": "まいあさ しょくぶつに みずを あげて いるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Some people say children should help at home every day. What do you think?",
+                "ja": "こどもは まいにち いえの おてつだいを するべきだと いう ひとも いるよ。きみは どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "I partly agree. Small jobs are enough on busy days.",
+                  "ja": "ぶぶんてきには さんせい。いそがしい ひは ちいさな しごとで じゅうぶん。",
+                  "reply": {
+                    "en": "Small jobs on busy days. That's fair.",
+                    "ja": "いそがしい ひは ちいさな しごと。こうへい だね。"
+                  }
+                },
+                {
+                  "en": "I agree. A family is a team, so everyone should help.",
+                  "ja": "さんせい。かぞくは チーム だから、みんなで てつだうべき だよ。",
+                  "reply": {
+                    "en": "Teamwork at home! Good thinking.",
+                    "ja": "いえでも チームワーク！ よく かんがえたね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Priya, and I'm a council member. Ask me a question!",
+                "ja": "こんどは こうたい！ きみが プリヤで、ぼくが ぎかいの メンバー。しつもん して！"
+              },
+              "answers": [
+                {
+                  "en": "Should children help at home every day?",
+                  "ja": "こどもは まいにち いえの おてつだいを するべき？",
+                  "reply": {
+                    "en": "Yes, I think so. A small job every day is still teamwork.",
+                    "ja": "うん、そう おもう。まいにち ちいさな しごとでも チームワーク だよ。"
+                  }
+                },
+                {
+                  "en": "What are you responsible for at home?",
+                  "ja": "あなたは いえで なんの かかり？",
+                  "reply": {
+                    "en": "I'm responsible for feeding our fish!",
+                    "ja": "ぼくは さかなに えさを あげる かかり だよ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Everyone helps at home in their own way. Great teamwork!",
+            "ja": "みんな それぞれの やりかたで いえを てつだって いるね。すてきな チームワーク！"
+          }
         }
       },
       "recap": {
@@ -6785,12 +8534,141 @@
         ],
         "aiTask": {
           "goalJa": "リコが 図書館の 人の やくを するよ。図書館の 人（司書）に What can children do for our community? の こたえを つたえよう。Can you give me an example? と きかれたら れいを 1つ 言おう",
-          "starterEn": "Let's pretend I'm the librarian at Willowford Library. Hello, and welcome! What can children do to help our town? Can you give me an example?",
+          "starterEn": "Let's pretend I'm the librarian in Willowford. Hello! What's the council talking about today?",
           "targetExpressions": [
             "What can children do for our community?",
             "We can say hello to our neighbors. ― That's easy, and it makes people smile.",
             "Why don't we join the park clean-up? ― Good idea, but let's go with the adults."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm the librarian in Willowford. Hello! What's the council talking about today?",
+                "ja": "わたしは ウィローフォードの としょかんの ししょって ことに しよう。こんにちは！ きょう こども ぎかいは なにを はなしあって いるの？"
+              },
+              "answers": [
+                {
+                  "en": "What can children do for our community?",
+                  "ja": "こどもは まちの ために なにが できる？",
+                  "reply": {
+                    "en": "What a great question!",
+                    "ja": "なんて すてきな しつもん！"
+                  }
+                },
+                {
+                  "en": "Our question is this. What can children do for our community?",
+                  "ja": "わたしたちの しつもんは これ。こどもは まちの ために なにが できる？",
+                  "reply": {
+                    "en": "Wonderful! I want to hear your answers.",
+                    "ja": "すばらしい！ こたえを ききたいわ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So, what's your answer? Can you give me an example?",
+                "ja": "それで、きみの こたえは？ れいを あげて くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure. We can say hello to our neighbors.",
+                  "ja": "うん。きんじょの ひとに あいさつ できるよ。",
+                  "reply": {
+                    "en": "Hello is a great start!",
+                    "ja": "あいさつは すてきな はじまりね！"
+                  }
+                },
+                {
+                  "en": "Sure. We can help at the library. Books are for everyone!",
+                  "ja": "うん。としょかんで おてつだい できるよ。ほんは みんなの もの だから！",
+                  "reply": {
+                    "en": "Oh, thank you! I'd love some help here.",
+                    "ja": "まあ、ありがとう！ ここで てつだって もらえたら うれしいわ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're the librarian, and I'm a council member. We can say hello to our neighbors!",
+                "ja": "こんどは こうたい！ きみが ししょで、わたしが ぎかいの メンバー。きんじょの ひとに あいさつ できるよ！"
+              },
+              "answers": [
+                {
+                  "en": "That's easy, and it makes people smile.",
+                  "ja": "それは かんたんで、みんなを えがおに するね。",
+                  "reply": {
+                    "en": "Yes! A smile is the best gift.",
+                    "ja": "そう！ えがおは さいこうの プレゼント！"
+                  }
+                },
+                {
+                  "en": "Good idea! That's easy, and it makes people smile.",
+                  "ja": "いい かんがえ！ それは かんたんで、みんなを えがおに するね。",
+                  "reply": {
+                    "en": "Thanks! I'll say hello every morning.",
+                    "ja": "ありがとう！ まいあさ あいさつ するね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! I'm the librarian again. Look at this notice. There's a park clean-up on Saturday. How about joining it?",
+                "ja": "また こうたい！ わたしが ししょに もどるね。この おしらせを みて。どようびに こうえんの そうじが あるの。さんか するのは どう？"
+              },
+              "answers": [
+                {
+                  "en": "Good idea, but let's go with the adults.",
+                  "ja": "いい かんがえ。でも、おとなと いっしょに いこう。",
+                  "reply": {
+                    "en": "You're right. The notice says children must come with an adult.",
+                    "ja": "そうね。おしらせにも こどもは おとなと くるように って かいて あるわ。"
+                  }
+                },
+                {
+                  "en": "Good idea, but let's go with the adults. It's safer.",
+                  "ja": "いい かんがえ。でも、おとなと いっしょに いこう。その ほうが あんぜん。",
+                  "reply": {
+                    "en": "Safety first! Ask your family to come.",
+                    "ja": "あんぜんが いちばん！ おうちの ひとと きてね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So, what will you say to your friends at school?",
+                "ja": "それで、がっこうの ともだちに なんて いう？"
+              },
+              "answers": [
+                {
+                  "en": "Why don't we join the park clean-up?",
+                  "ja": "こうえんの そうじに さんか しない？",
+                  "reply": {
+                    "en": "Great idea! Bring an adult with you.",
+                    "ja": "いい かんがえ！ おとなと いっしょに きてね。"
+                  }
+                },
+                {
+                  "en": "Why don't we join the park clean-up with our families?",
+                  "ja": "かぞくと いっしょに こうえんの そうじに さんか しない？",
+                  "reply": {
+                    "en": "With your families! That's perfect.",
+                    "ja": "かぞくと いっしょ！ ぴったりね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "One step at a time, you can make Willowford better!",
+            "ja": "すこしずつ、ウィローフォードを もっと よく できるね！"
+          }
         }
       },
       "recap": {
@@ -7295,12 +9173,165 @@
         ],
         "aiTask": {
           "goalJa": "キコが オリーブの まえでの やくを するよ。オリーブの まえで We have the right to ～, and we should ～. を つかって 短い 発表を しよう。Can you give me an example? と きかれたら れいを 言おう",
-          "starterEn": "Let's pretend I'm Olive. Ding! Welcome to the stage. You have the right to speak, and we are all listening. What would you like to tell us about rights and responsibilities?",
+          "starterEn": "Let's pretend I'm Olive. Ding! Who wants to speak next?",
           "targetExpressions": [
             "We have the right to speak, and we should listen to others.",
             "I'd like to talk about rights and responsibilities. ― Go ahead. We're listening.",
             "We have the right to play, so we should share the ball."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Olive. Ding! Who wants to speak next?",
+                "ja": "わたしは オリーブって ことに しよう。チーン！ つぎに はなしたい ひとは だれ？"
+              },
+              "answers": [
+                {
+                  "en": "I'd like to talk about rights and responsibilities.",
+                  "ja": "けんりと せきにんに ついて はなしたいです。",
+                  "reply": {
+                    "en": "Wonderful! We're all ears.",
+                    "ja": "すばらしい！ みんな きいてるわ。"
+                  }
+                },
+                {
+                  "en": "I'm ready! I'd like to talk about rights and responsibilities.",
+                  "ja": "じゅんび できました！ けんりと せきにんに ついて はなしたいです。",
+                  "reply": {
+                    "en": "Great! The floor is yours.",
+                    "ja": "いいわね！ どうぞ、はなして。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What's your first point?",
+                "ja": "1つめの ポイントは なに？"
+              },
+              "answers": [
+                {
+                  "en": "We have the right to speak, and we should listen to others.",
+                  "ja": "わたしたちには はなす けんりが あって、ほかの ひとの はなしを きくべき です。",
+                  "reply": {
+                    "en": "Speaking and listening! Both matter.",
+                    "ja": "はなす ことと きく こと！ どちらも たいせつね。"
+                  }
+                },
+                {
+                  "en": "We have the right to speak, and we should listen to others. Every voice matters!",
+                  "ja": "わたしたちには はなす けんりが あって、ほかの ひとの はなしを きくべき です。みんなの こえが たいせつ！",
+                  "reply": {
+                    "en": "That's our motto! Well said.",
+                    "ja": "それは わたしたちの あいことば！ よく いえたね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can you give me an example?",
+                "ja": "れいを あげて くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure. For example, in a meeting, we raise our hands and wait.",
+                  "ja": "はい。たとえば、かいぎでは てを あげて まちます。",
+                  "reply": {
+                    "en": "Yes! That helps everyone feel heard.",
+                    "ja": "そう！ それで みんなが きいて もらえたと かんじるのね。"
+                  }
+                },
+                {
+                  "en": "Sure. For example, we don't talk when someone is speaking.",
+                  "ja": "はい。たとえば、だれかが はなして いる ときは しゃべりません。",
+                  "reply": {
+                    "en": "That's a kind way to listen.",
+                    "ja": "それは やさしい ききかた ね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Great! Do you have a second point?",
+                "ja": "いいね！ 2つめの ポイントは ある？"
+              },
+              "answers": [
+                {
+                  "en": "Yes. We have the right to play, so we should share the ball.",
+                  "ja": "はい。わたしたちには あそぶ けんりが ある から、ボールを わけあうべき です。",
+                  "reply": {
+                    "en": "Sharing the ball! Just like at break time!",
+                    "ja": "ボールを わけあう！ やすみじかんの ときと おなじね！"
+                  }
+                },
+                {
+                  "en": "Yes! We have the right to learn, so we should help each other.",
+                  "ja": "はい！ わたしたちには まなぶ けんりが ある から、たすけあうべき です。",
+                  "reply": {
+                    "en": "Helping each other! What a nice point.",
+                    "ja": "たすけあう こと！ すてきな ポイント ね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Olive, and I'm a speaker. I'd like to talk about rights and responsibilities!",
+                "ja": "こんどは こうたい！ きみが オリーブで、わたしが はっぴょうする ひと。けんりと せきにんに ついて はなしたいです！"
+              },
+              "answers": [
+                {
+                  "en": "Go ahead. We're listening.",
+                  "ja": "どうぞ。みんな きいて いますよ。",
+                  "reply": {
+                    "en": "Thank you! Here I go.",
+                    "ja": "ありがとう！ はじめるね。"
+                  }
+                },
+                {
+                  "en": "Go ahead. We're listening. Take your time.",
+                  "ja": "どうぞ。みんな きいて いますよ。ゆっくりで いいですよ。",
+                  "reply": {
+                    "en": "Thanks! Now I feel calm.",
+                    "ja": "ありがとう！ おちついて きたわ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! I'm Olive again. Oh, look at the Tree of Voices! What's happening?",
+                "ja": "また こうたい！ わたしが オリーブに もどるね。あっ、こえの きを みて！ なにが おきてる？"
+              },
+              "answers": [
+                {
+                  "en": "A third golden leaf is growing!",
+                  "ja": "3まいめの きんの はっぱが はえて きてる！",
+                  "reply": {
+                    "en": "Hooray! Your talk made it grow.",
+                    "ja": "やったあ！ きみの はっぴょうで はえたのね。"
+                  }
+                },
+                {
+                  "en": "It's glowing! A third golden leaf is growing!",
+                  "ja": "ひかってる！ 3まいめの きんの はっぱが はえて きてる！",
+                  "reply": {
+                    "en": "Three golden leaves! How beautiful!",
+                    "ja": "きんの はっぱが 3まい！ なんて きれい！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Rights and responsibilities go together. What a great talk!",
+            "ja": "けんりと せきにんは いつも いっしょ。すばらしい はっぴょう だったね！"
+          }
         }
       },
       "recap": {
@@ -7796,12 +9827,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが ハート市長の やくを するよ。ハート市長に I suggest that we ～. で まちを よく する 提案を しよう。Why? と きかれたら りゆうを 言い、How about ～ing? / Why don't we ～? も つかって みよう",
-          "starterEn": "Let's pretend I'm Mayor Hart. Hello! I'd love to hear your ideas. How can we make Willowford better? Why do you think so?",
+          "starterEn": "Let's pretend I'm Mayor Hart. Hello, Children's Council! How can we make Willowford better?",
           "targetExpressions": [
             "I suggest that we plant flowers at the station.",
             "How about putting flower pots by the ticket gate? ― That's a good idea, but who will water them?",
             "Why don't we ask the station staff to help? ― Sure. They can water them every morning."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Mayor Hart. Hello, Children's Council! How can we make Willowford better?",
+                "ja": "ぼくは ハート しちょうって ことに しよう。こんにちは、こども ぎかいの みなさん！ どう すれば ウィローフォードを もっと よく できますか？"
+              },
+              "answers": [
+                {
+                  "en": "I suggest that we plant flowers at the station.",
+                  "ja": "えきに はなを うえる ことを ていあん します。",
+                  "reply": {
+                    "en": "Flowers at the station? Interesting!",
+                    "ja": "えきに はな？ おもしろいですね！"
+                  }
+                },
+                {
+                  "en": "I suggest that we plant flowers at the station. It looks a little gray.",
+                  "ja": "えきに はなを うえる ことを ていあん します。ちょっと はいいろっぽい ので。",
+                  "reply": {
+                    "en": "Gray? Yes, it does look a little gray.",
+                    "ja": "はいいろ？ たしかに ちょっと はいいろっぽいですね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why the station? And where should we put the flowers?",
+                "ja": "どうして えき なのですか？ それに、はなは どこに おけば いいですか？"
+              },
+              "answers": [
+                {
+                  "en": "Because many people see it every day. How about putting flower pots by the ticket gate?",
+                  "ja": "まいにち たくさんの ひとが みる から です。かいさつの そばに うえきばちを おくのは どうですか？",
+                  "reply": {
+                    "en": "By the ticket gate! People will see them every day.",
+                    "ja": "かいさつの そば！ みんなが まいにち みられますね。"
+                  }
+                },
+                {
+                  "en": "Because the station looks gray. How about putting flower pots by the ticket gate?",
+                  "ja": "えきが はいいろっぽい から です。かいさつの そばに うえきばちを おくのは どうですか？",
+                  "reply": {
+                    "en": "Colorful pots by the gate! I like it.",
+                    "ja": "かいさつの そばに カラフルな うえきばち！ いいですね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Good thinking! But flowers need water every day. Any ideas?",
+                "ja": "いい かんがえ！ でも、はなには まいにち みずが いります。なにか アイデアは？"
+              },
+              "answers": [
+                {
+                  "en": "Why don't we ask the station staff to help?",
+                  "ja": "えきの ひとに てつだって もらうのは どうですか？",
+                  "reply": {
+                    "en": "Great idea! The staff are there all day.",
+                    "ja": "いい アイデア！ えきの ひとは いちにちじゅう いますからね。"
+                  }
+                },
+                {
+                  "en": "Why don't we ask the station staff to help? They're there every morning.",
+                  "ja": "えきの ひとに てつだって もらうのは どうですか？ まいあさ いる から です。",
+                  "reply": {
+                    "en": "Every morning! That would work well.",
+                    "ja": "まいあさ！ それなら うまく いきそうですね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Mayor Hart, and I'm on the council. How about putting flower pots by the ticket gate?",
+                "ja": "こんどは こうたい！ きみが ハート しちょうで、ぼくが ぎかいの メンバー。かいさつの そばに うえきばちを おくのは どう？"
+              },
+              "answers": [
+                {
+                  "en": "That's a good idea, but who will water them?",
+                  "ja": "それは いい かんがえ ですね。でも、だれが みずを あげるのですか？",
+                  "reply": {
+                    "en": "Oh, good question. Let me think.",
+                    "ja": "あっ、いい しつもん。かんがえて みるね。"
+                  }
+                },
+                {
+                  "en": "That's a good idea, but who will water them? Flowers need care every day.",
+                  "ja": "それは いい かんがえ ですね。でも、だれが みずを あげるのですか？ はなは まいにち せわが いります。",
+                  "reply": {
+                    "en": "Every day? Oh, that's true.",
+                    "ja": "まいにち？ あっ、たしかに。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I know! How about asking the station staff to help?",
+                "ja": "そうだ！ えきの ひとに てつだって もらうのは どう？"
+              },
+              "answers": [
+                {
+                  "en": "Sure. They can water them every morning.",
+                  "ja": "いいですね。まいあさ みずを あげて もらえます。",
+                  "reply": {
+                    "en": "Hooray! The station will be so colorful.",
+                    "ja": "やったあ！ えきが とても カラフルに なるね。"
+                  }
+                },
+                {
+                  "en": "Sure. They can water them every morning. Thank you for your suggestions!",
+                  "ja": "いいですね。まいあさ みずを あげて もらえます。ていあん ありがとう！",
+                  "reply": {
+                    "en": "You're welcome, Mayor! This was fun.",
+                    "ja": "どういたしまして、しちょうさん！ たのしかった。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a great plan! Flowers will make our station bright!",
+            "ja": "すてきな けいかく！ はなで えきが あかるく なるね！"
+          }
         }
       },
       "recap": {
@@ -8298,12 +10458,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルが プリヤの やくを するよ。プリヤと アイデアを 出しあおう。How about ～ing? で 提案し、Why? と きかれたら りゆうを 言おう。地図に のせたい ばしょも 言おう",
-          "starterEn": "Let's pretend I'm Priya. Time to brainstorm! What can we make for people who visit Willowford for the first time? Why is it a good idea?",
+          "starterEn": "Let's pretend I'm Priya. My teacher and I got a little lost at the station. Do you have any ideas?",
           "targetExpressions": [
             "How about making a map for visitors?",
             "What should we put on the map? ― Let's put the library and the park on it.",
             "I think a paper map is better because everyone can use it. ― I partly agree."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Priya. My teacher and I got a little lost at the station. Do you have any ideas?",
+                "ja": "ぼくは プリヤって ことに しよう。せんせいと ぼく、えきで ちょっと まよっちゃったんだ。なにか アイデアは ある？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! How about making a map for visitors?",
+                  "ja": "うん！ おとずれる ひとの ための ちずを つくるのは どう？",
+                  "reply": {
+                    "en": "A map! That would really help.",
+                    "ja": "ちず！ それは ほんとうに たすかる。"
+                  }
+                },
+                {
+                  "en": "Yes. How about making a map for visitors? Many people get lost.",
+                  "ja": "うん。おとずれる ひとの ための ちずを つくるのは どう？ まよう ひとが おおいから。",
+                  "reply": {
+                    "en": "That's true. I'm not the only one!",
+                    "ja": "ほんとうだね。まよったのは ぼく だけじゃ ないんだ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Great idea! Now, ask the council a question about the map!",
+                "ja": "いい アイデア！ じゃあ、ぎかいの みんなに ちずの ことで しつもん して！"
+              },
+              "answers": [
+                {
+                  "en": "What should we put on the map?",
+                  "ja": "ちずには なにを のせたら いい？",
+                  "reply": {
+                    "en": "Good question! Let's brainstorm.",
+                    "ja": "いい しつもん！ アイデアを たくさん だそう。"
+                  }
+                },
+                {
+                  "en": "Everyone, what should we put on the map?",
+                  "ja": "みんな、ちずには なにを のせたら いい？",
+                  "reply": {
+                    "en": "Let's write ideas on sticky notes!",
+                    "ja": "ふせんに アイデアを かこう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's a sticky note. What do you want to put on the map?",
+                "ja": "はい、ふせん。ちずに なにを のせたい？"
+              },
+              "answers": [
+                {
+                  "en": "Let's put the library and the park on it.",
+                  "ja": "としょかんと こうえんを のせよう。",
+                  "reply": {
+                    "en": "The library and the park! Good landmarks.",
+                    "ja": "としょかんと こうえん！ いい めじるし だね。"
+                  }
+                },
+                {
+                  "en": "Let's put the library and the park on it. They are important landmarks.",
+                  "ja": "としょかんと こうえんを のせよう。たいせつな めじるし だから。",
+                  "reply": {
+                    "en": "Important landmarks! Visitors will find them easily.",
+                    "ja": "たいせつな めじるし！ おとずれる ひとも すぐ みつけられるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Should we make a paper map or a big map board? Why?",
+                "ja": "かみの ちずと おおきな ちずの かんばん、どっちに する？ どうして？"
+              },
+              "answers": [
+                {
+                  "en": "I think a paper map is better because everyone can use it.",
+                  "ja": "みんなが つかえるから、かみの ちずの ほうが いいと おもう。",
+                  "reply": {
+                    "en": "Everyone can use it. Good reason!",
+                    "ja": "みんなが つかえる。いい りゆう！"
+                  }
+                },
+                {
+                  "en": "I think a map board is better because many people can see it at once.",
+                  "ja": "たくさんの ひとが いちどに みられるから、ちずの かんばんの ほうが いいと おもう。",
+                  "reply": {
+                    "en": "At once! That's a smart point.",
+                    "ja": "いちどに！ かしこい ポイント だね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Priya, and I'm on the council. I think a paper map is better because everyone can use it!",
+                "ja": "こんどは こうたい！ きみが プリヤで、ぼくが ぎかいの メンバー。みんなが つかえるから、かみの ちずの ほうが いいと おもう！"
+              },
+              "answers": [
+                {
+                  "en": "I partly agree. A big map board is good, too.",
+                  "ja": "ぶぶんてきには さんせい。おおきな ちずの かんばんも いいよ。",
+                  "reply": {
+                    "en": "Then let's put both ideas on the board!",
+                    "ja": "じゃあ、りょうほうの アイデアを ボードに はろう！"
+                  }
+                },
+                {
+                  "en": "I partly agree. Visitors can take it with them, but a map board is good, too.",
+                  "ja": "ぶぶんてきには さんせい。もって あるけるけど、ちずの かんばんも いいよ。",
+                  "reply": {
+                    "en": "You see both sides! Let's use both ideas.",
+                    "ja": "りょうほうの がわが みえてるね！ どちらの アイデアも つかおう。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a great brainstorm! Our visitor map is coming together!",
+            "ja": "すてきな アイデアだし だったね！ ちずが だんだん できて きたよ！"
+          }
         }
       },
       "recap": {
@@ -8805,12 +11094,141 @@
         ],
         "aiTask": {
           "goalJa": "リコが レオの やくを するよ。レオと アマラの 意見が わかれて いるよ。両方の りゆうを きいて Let's find a compromise. / What if we ～? で だきょうあんを 出そう。Why? と きかれたら りゆうも 言おう",
-          "starterEn": "Let's pretend I'm Leo. I want a playground on the empty lot, but Amara wants a flower garden. We can't agree! What do you think we should do? Why?",
+          "starterEn": "Let's pretend I'm Leo. Amara and I want different things for the empty lot. Can you listen to both of us?",
           "targetExpressions": [
             "Let's find a compromise.",
             "What if we make a flower garden with a small playground? ― That sounds fair.",
             "I see your point, but children need a place to run."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Leo. Amara and I want different things for the empty lot. Can you listen to both of us?",
+                "ja": "わたしは レオって ことに しよう。あきちを どう するかで、アマラと ぼくの いけんが ちがうんだ。ふたりの はなしを きいて くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Tell me your ideas.",
+                  "ja": "いいよ！ ふたりの かんがえを おしえて。",
+                  "reply": {
+                    "en": "Thanks! Here's what we think.",
+                    "ja": "ありがとう！ ぼくたちの かんがえは こう だよ。"
+                  }
+                },
+                {
+                  "en": "Of course. What do you want, Leo?",
+                  "ja": "もちろん。レオは どう したいの？",
+                  "reply": {
+                    "en": "I'll tell you. And Amara's idea, too.",
+                    "ja": "おしえるね。アマラの かんがえも。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I want a playground, because kids love to play soccer. Amara wants a flower garden, because flowers make people happy. What should we do?",
+                "ja": "ぼくは あそびばが いい。こどもは サッカーが だいすき だから。アマラは はなだんが いいって。はなは みんなを しあわせに する から。どう すれば いい？"
+              },
+              "answers": [
+                {
+                  "en": "You both have good reasons. Let's find a compromise.",
+                  "ja": "ふたりとも いい りゆうが あるね。だきょうあんを みつけよう。",
+                  "reply": {
+                    "en": "A compromise? I'm listening.",
+                    "ja": "だきょうあん？ きかせて。"
+                  }
+                },
+                {
+                  "en": "Both ideas are good. Let's find a compromise.",
+                  "ja": "どちらの アイデアも いいね。だきょうあんを みつけよう。",
+                  "reply": {
+                    "en": "OK! What's your idea?",
+                    "ja": "わかった！ どんな アイデア？"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So, what's your compromise?",
+                "ja": "それで、どんな だきょうあん？"
+              },
+              "answers": [
+                {
+                  "en": "What if we make a flower garden with a small playground?",
+                  "ja": "はなだんと ちいさな あそびばを いっしょに つくるのは どう？",
+                  "reply": {
+                    "en": "Both in one place! Interesting!",
+                    "ja": "1つの ばしょに りょうほう！ おもしろい！"
+                  }
+                },
+                {
+                  "en": "What if we make a garden on one side and a playground on the other?",
+                  "ja": "かたがわを はなだんに して、もう かたがわを あそびばに するのは どう？",
+                  "reply": {
+                    "en": "Two sides! That could work.",
+                    "ja": "かたがわ ずつ！ うまく いくかも。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Leo, and I'm Amara. A flower garden is better, because bees need flowers, too!",
+                "ja": "こんどは こうたい！ きみが レオで、わたしが アマラ。はなだんの ほうが いいよ。ミツバチにも はなが ひつよう だもの！"
+              },
+              "answers": [
+                {
+                  "en": "I see your point, but children need a place to run.",
+                  "ja": "いいたい ことは わかるよ。でも、こどもには はしる ばしょが ひつよう なんだ。",
+                  "reply": {
+                    "en": "A place to run. That's fair.",
+                    "ja": "はしる ばしょ。それも そうね。"
+                  }
+                },
+                {
+                  "en": "I see your point, but children need a place to run and play soccer.",
+                  "ja": "いいたい ことは わかるよ。でも、こどもには はしったり サッカーを したり する ばしょが ひつよう なんだ。",
+                  "reply": {
+                    "en": "Soccer is important to you. I understand.",
+                    "ja": "きみには サッカーが たいせつ なのね。わかるわ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Well then, what if we make a flower garden with a small playground?",
+                "ja": "それなら、はなだんと ちいさな あそびばを いっしょに つくるのは どう？"
+              },
+              "answers": [
+                {
+                  "en": "That sounds fair.",
+                  "ja": "それは こうへい だね。",
+                  "reply": {
+                    "en": "Great! Let's add benches for families, too.",
+                    "ja": "よかった！ かぞくの ための ベンチも おこう。"
+                  }
+                },
+                {
+                  "en": "That sounds fair. I love it!",
+                  "ja": "それは こうへい だね。すごく いい！",
+                  "reply": {
+                    "en": "Me too! Everyone wins.",
+                    "ja": "わたしも！ みんなが うれしいね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "A garden and a playground! You found a great compromise!",
+            "ja": "はなだんと あそびば！ すてきな だきょうあんが みつかったね！"
+          }
         }
       },
       "recap": {
@@ -9311,12 +11729,141 @@
         ],
         "aiTask": {
           "goalJa": "キコが レオの やくを するよ。レオに とうひょうの 結果を ほうこく しよう。～ people voted for ～. / The majority ～. を つかい、Why? と きかれたら じぶんが えらんだ 案の りゆうも 言おう",
-          "starterEn": "Let's pretend I'm Leo. I was outside, so I missed the vote. What were the results? Which idea did you vote for, and why?",
+          "starterEn": "Let's pretend I'm Leo. I missed the vote! What were the results?",
           "targetExpressions": [
             "Twelve people voted for the idea.",
             "How many people voted for the station flowers? ― Five people did.",
             "The majority voted for the visitor map. ― That means more than half."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Leo. I missed the vote! What were the results?",
+                "ja": "わたしは レオって ことに しよう。とうひょうに まにあわなかったんだ！ けっかは どう だった？"
+              },
+              "answers": [
+                {
+                  "en": "Twelve people voted for the idea of a visitor map.",
+                  "ja": "12にんが おとずれる ひとの ための ちずの アイデアに とうひょう したよ。",
+                  "reply": {
+                    "en": "Twelve! That's a lot of votes.",
+                    "ja": "12にん！ たくさんの ひょうだね。"
+                  }
+                },
+                {
+                  "en": "Twelve people voted for the idea of a visitor map. That's the most!",
+                  "ja": "12にんが おとずれる ひとの ための ちずの アイデアに とうひょう したよ。いちばん おおいの！",
+                  "reply": {
+                    "en": "The most? Wow!",
+                    "ja": "いちばん おおい？ すごい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How many people voted for the station flowers?",
+                "ja": "えきの はなには なんにんが とうひょう したの？"
+              },
+              "answers": [
+                {
+                  "en": "Five people did.",
+                  "ja": "5にん だよ。",
+                  "reply": {
+                    "en": "Five. That's not bad!",
+                    "ja": "5にん。わるく ないね！"
+                  }
+                },
+                {
+                  "en": "Five people did. And three people voted for a new bench.",
+                  "ja": "5にん だよ。それから、3にんが あたらしい ベンチに とうひょう したよ。",
+                  "reply": {
+                    "en": "So twelve, five, and three. Twenty votes in all!",
+                    "ja": "12、5、3。ぜんぶで 20ぴょう だね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So which idea won? And which did you vote for?",
+                "ja": "それで、どの アイデアが かったの？ きみは どれに とうひょう したの？"
+              },
+              "answers": [
+                {
+                  "en": "The majority voted for the visitor map. I voted for it, too, because visitors won't get lost.",
+                  "ja": "かはんすうが ちずに とうひょう したよ。わたしも、まよう ひとが いなく なるから ちずに いれたの。",
+                  "reply": {
+                    "en": "A great reason! The map won.",
+                    "ja": "いい りゆう！ ちずが かったんだね。"
+                  }
+                },
+                {
+                  "en": "The majority voted for the visitor map. I voted for the flowers, because the station looks gray.",
+                  "ja": "かはんすうが ちずに とうひょう したよ。わたしは、えきが はいいろっぽい から はなに いれたの。",
+                  "reply": {
+                    "en": "That's OK! Maybe we can suggest flowers next time.",
+                    "ja": "だいじょうぶ！ はなは こんど ていあん できるかもね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Leo, and I'm a reporter. Ask me about the flowers!",
+                "ja": "こんどは こうたい！ きみが レオで、わたしが きしゃ。はなの ことを きいて！"
+              },
+              "answers": [
+                {
+                  "en": "How many people voted for the station flowers?",
+                  "ja": "えきの はなには なんにんが とうひょう したの？",
+                  "reply": {
+                    "en": "Five votes. Flowers are still a great idea!",
+                    "ja": "5ひょう。はなも やっぱり いい アイデアよ！"
+                  }
+                },
+                {
+                  "en": "I love flowers! How many people voted for the station flowers?",
+                  "ja": "はなが だいすき！ えきの はなには なんにんが とうひょう したの？",
+                  "reply": {
+                    "en": "Five people. Not the most, but a good start!",
+                    "ja": "5にん。いちばん じゃ ないけど、いい スタートね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And the majority voted for the visitor map. Do you know what majority means?",
+                "ja": "それから、かはんすうが ちずに とうひょう したの。かはんすうって どういう いみか しってる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! That means more than half.",
+                  "ja": "うん！ はんぶんより おおいって いう いみ。",
+                  "reply": {
+                    "en": "That's right! Twelve out of twenty.",
+                    "ja": "そのとおり！ 20にん ちゅう 12にん！"
+                  }
+                },
+                {
+                  "en": "Yes. That means more than half. Twelve is more than ten!",
+                  "ja": "うん。はんぶんより おおいって いう いみ。12は 10より おおいね！",
+                  "reply": {
+                    "en": "Perfect math! You really get it.",
+                    "ja": "けいさんも かんぺき！ よく わかってるね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Great reporting! Let's work on the map together!",
+            "ja": "すてきな ほうこく！ いっしょに ちずを つくろう！"
+          }
         }
       },
       "recap": {
@@ -9825,12 +12372,165 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが ハート市長の やくを するよ。ハート市長に Our proposal is to ～. It will help ～. で 提案を 発表しよう。Why? や Can you give me an example? と きかれたら りゆうと れいで こたえよう",
-          "starterEn": "Let's pretend I'm Mayor Hart. Hello again, Children's Council! I'm so excited to hear your proposal. What is your idea for Willowford, and why will it help?",
+          "starterEn": "Let's pretend I'm Mayor Hart. Hello, Children's Council! What is your proposal?",
           "targetExpressions": [
             "Our proposal is to make a map for visitors. It will help people find their way.",
             "Why do you think visitors need a map? ― Because many people get lost at the station.",
             "Why not use a phone instead? ― I see your point, but not everyone has a phone."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Mayor Hart. Hello, Children's Council! What is your proposal?",
+                "ja": "ぼくは ハート しちょうって ことに しよう。こんにちは、こども ぎかいの みなさん！ ていあんは なんですか？"
+              },
+              "answers": [
+                {
+                  "en": "Thank you for coming. Our proposal is to make a map for visitors. It will help people find their way.",
+                  "ja": "きて くださって ありがとう ございます。わたしたちの ていあんは、おとずれる ひとの ための ちずを つくる ことです。みちが わかる ように なります。",
+                  "reply": {
+                    "en": "A map for visitors! Tell me more.",
+                    "ja": "おとずれる ひとの ための ちず！ もっと きかせて ください。"
+                  }
+                },
+                {
+                  "en": "Our proposal is to make a map for visitors. It will help people find their way.",
+                  "ja": "わたしたちの ていあんは、おとずれる ひとの ための ちずを つくる ことです。みちが わかる ように なります。",
+                  "reply": {
+                    "en": "Very clear! I'm listening.",
+                    "ja": "とても わかりやすい！ きいて いますよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why do you think visitors need a map?",
+                "ja": "どうして おとずれる ひとに ちずが いると おもうの ですか？"
+              },
+              "answers": [
+                {
+                  "en": "Because many people get lost at the station.",
+                  "ja": "えきで まよう ひとが たくさん いる からです。",
+                  "reply": {
+                    "en": "I see. The station is a little confusing.",
+                    "ja": "なるほど。えきは ちょっと わかりにくい ですね。"
+                  }
+                },
+                {
+                  "en": "Because many people get lost at the station. It happens every day.",
+                  "ja": "えきで まよう ひとが たくさん いる からです。まいにち ある ことです。",
+                  "reply": {
+                    "en": "Every day? That's a real problem.",
+                    "ja": "まいにち？ それは ほんとうに こまりますね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can you give me an example?",
+                "ja": "れいを あげて くれますか？"
+              },
+              "answers": [
+                {
+                  "en": "Sure. Priya and her teacher couldn't find the Hall of Wisdom.",
+                  "ja": "はい。プリヤと せんせいが ちえの ぎじどうを みつけられません でした。",
+                  "reply": {
+                    "en": "Oh no! That's a good example.",
+                    "ja": "あらら！ それは いい れい ですね。"
+                  }
+                },
+                {
+                  "en": "Sure. Some visitors can't find the library.",
+                  "ja": "はい。としょかんを みつけられない ひとも います。",
+                  "reply": {
+                    "en": "The library? That's too bad.",
+                    "ja": "としょかん？ それは ざんねん ですね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I see. But why not use a phone instead?",
+                "ja": "なるほど。でも、かわりに スマートフォンを つかえば いいのでは？"
+              },
+              "answers": [
+                {
+                  "en": "I see your point, but not everyone has a phone.",
+                  "ja": "いいたい ことは わかります。でも、みんなが スマートフォンを もって いる わけでは ありません。",
+                  "reply": {
+                    "en": "That's a very good answer.",
+                    "ja": "とても いい こたえ ですね。"
+                  }
+                },
+                {
+                  "en": "I see your point, but not everyone has a phone. A paper map is easy for everyone.",
+                  "ja": "いいたい ことは わかります。でも、みんなが スマートフォンを もって いる わけでは ありません。かみの ちずなら だれでも かんたん です。",
+                  "reply": {
+                    "en": "Easy for everyone. I agree!",
+                    "ja": "だれでも かんたん。さんせい です！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Mayor Hart, and I'm on the council. Our proposal is to make a map for visitors!",
+                "ja": "こんどは こうたい！ きみが ハート しちょうで、ぼくが ぎかいの メンバー。ぼくたちの ていあんは、おとずれる ひとの ための ちずを つくる ことです！"
+              },
+              "answers": [
+                {
+                  "en": "Why do you think visitors need a map?",
+                  "ja": "どうして おとずれる ひとに ちずが いると おもうの ですか？",
+                  "reply": {
+                    "en": "Because many people get lost at the station!",
+                    "ja": "えきで まよう ひとが たくさん いる からです！"
+                  }
+                },
+                {
+                  "en": "Why not use a phone instead?",
+                  "ja": "かわりに スマートフォンを つかえば いいのでは？",
+                  "reply": {
+                    "en": "I see your point, but not everyone has a phone!",
+                    "ja": "いいたい ことは わかります。でも、みんなが もって いる わけでは ありません！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! I'm Mayor Hart again. Yes! We will make your map! Oh, look at the Tree of Voices!",
+                "ja": "また こうたい！ ぼくが ハート しちょうに もどるね。よし！ きみたちの ちずを つくりましょう！ あっ、こえの きを みて！"
+              },
+              "answers": [
+                {
+                  "en": "A fourth golden leaf! Every voice matters!",
+                  "ja": "4まいめの きんの はっぱ！ みんなの こえが たいせつ！",
+                  "reply": {
+                    "en": "Yes! Your voices changed the town.",
+                    "ja": "そう！ きみたちの こえが まちを かえたんだね。"
+                  }
+                },
+                {
+                  "en": "Wow! It's glowing! A fourth golden leaf!",
+                  "ja": "わあ！ ひかってる！ 4まいめの きんの はっぱ！",
+                  "reply": {
+                    "en": "Four golden leaves! How wonderful!",
+                    "ja": "きんの はっぱが 4まい！ すばらしい！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Your proposal was a big success! I'm so proud of you!",
+            "ja": "きみたちの ていあんは だいせいこう！ ほんとうに すごいよ！"
+          }
         }
       },
       "recap": {
@@ -10333,12 +13033,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルが アマラの やくを するよ。アマラと「野生の どうぶつを ペットに する？」に ついて 話そう。アマラが Why? と きいたら 理由を 言おう。On the one hand, ～. On the other hand, ～. で りょうほうの 意見も みとめよう",
-          "starterEn": "Let's pretend I'm Amara. I love animals so much. Sometimes I dream about having a baby fox as a pet. Should people keep wild animals as pets? What do you think? Why?",
+          "starterEn": "Let's pretend I'm Amara. I love animals! What's today's council question?",
           "targetExpressions": [
             "Should people keep wild animals as pets?",
             "On the one hand, people love animals. On the other hand, wild animals need lots of space.",
             "Is that a fact or an opinion? ― It's a fact. Many places have laws that protect wild animals."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Amara. I love animals! What's today's council question?",
+                "ja": "ぼくは アマラって ことに しよう。どうぶつが だいすき！ きょうの ぎかいの しつもんは なに？"
+              },
+              "answers": [
+                {
+                  "en": "Should people keep wild animals as pets?",
+                  "ja": "やせいの どうぶつを ペットに するべき？",
+                  "reply": {
+                    "en": "Ooh, a big question!",
+                    "ja": "わあ、おおきな しつもん！"
+                  }
+                },
+                {
+                  "en": "Here's today's question. Should people keep wild animals as pets?",
+                  "ja": "きょうの しつもんは これ。やせいの どうぶつを ペットに するべき？",
+                  "reply": {
+                    "en": "Wild animals as pets? Let's talk!",
+                    "ja": "やせいの どうぶつを ペットに？ はなしあおう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I think they should, because baby foxes are so cute! What do you think?",
+                "ja": "ぼくは ペットに した ほうが いいと おもう。キツネの あかちゃんって すごく かわいいもん！ きみは どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "I see your point, but wild animals need lots of space and special food.",
+                  "ja": "いいたい ことは わかるよ。でも、やせいの どうぶつには ひろい ばしょと とくべつな たべものが いるよ。",
+                  "reply": {
+                    "en": "Lots of space? Tell me more.",
+                    "ja": "ひろい ばしょ？ もっと おしえて。"
+                  }
+                },
+                {
+                  "en": "On the one hand, people love animals. On the other hand, wild animals need lots of space.",
+                  "ja": "いっぽうでは、ひとは どうぶつが だいすき。もういっぽうでは、やせいの どうぶつには ひろい ばしょが いる。",
+                  "reply": {
+                    "en": "You see both sides. That's fair.",
+                    "ja": "りょうほうの がわが みえてるね。こうへい だね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why do they need so much space?",
+                "ja": "どうして そんなに ひろい ばしょが いるの？"
+              },
+              "answers": [
+                {
+                  "en": "Because they run and climb all day in nature.",
+                  "ja": "しぜんの なかで いちにちじゅう はしったり のぼったり する から。",
+                  "reply": {
+                    "en": "All day? Wow, they're busy!",
+                    "ja": "いちにちじゅう？ わあ、いそがしいんだね！"
+                  }
+                },
+                {
+                  "en": "I think a house is too small for a fox.",
+                  "ja": "いえは キツネには せますぎると おもう。",
+                  "reply": {
+                    "en": "Too small? I didn't think of that.",
+                    "ja": "せますぎる？ それは かんがえて いなかった。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I read that many places have special laws for wild animals. Is that a fact or an opinion?",
+                "ja": "おおくの ばしょに やせいの どうぶつの ための とくべつな ほうりつが あるって よんだよ。それって じじつ？ それとも いけん？"
+              },
+              "answers": [
+                {
+                  "en": "It's a fact. Many places have laws that protect wild animals.",
+                  "ja": "じじつ だよ。おおくの ばしょに やせいの どうぶつを まもる ほうりつが ある。",
+                  "reply": {
+                    "en": "A fact! I can check it in a book.",
+                    "ja": "じじつ！ ほんで たしかめられるね。"
+                  }
+                },
+                {
+                  "en": "It's a fact. You can check it in a book.",
+                  "ja": "じじつ だよ。ほんで たしかめられるもの。",
+                  "reply": {
+                    "en": "That's right! Facts can be checked.",
+                    "ja": "そのとおり！ じじつは たしかめられるんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Amara, and I'm on the council. Baby foxes are the cutest animals in the world!",
+                "ja": "こんどは こうたい！ きみが アマラで、ぼくが ぎかいの メンバー。キツネの あかちゃんは せかいで いちばん かわいい どうぶつ だよ！"
+              },
+              "answers": [
+                {
+                  "en": "Is that a fact or an opinion?",
+                  "ja": "それって じじつ？ それとも いけん？",
+                  "reply": {
+                    "en": "Ha ha! It's an opinion. You can't check it in a book!",
+                    "ja": "あはは！ いけん だね。ほんでは たしかめられないもん！"
+                  }
+                },
+                {
+                  "en": "Interesting! Is that a fact or an opinion?",
+                  "ja": "おもしろいね！ それって じじつ？ それとも いけん？",
+                  "reply": {
+                    "en": "Well, it's my opinion. But I really think so!",
+                    "ja": "えっと、ぼくの いけん だね。でも ほんとうに そう おもうんだ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's switch back! I'm Amara again. I partly agree with you now! Maybe I can visit foxes at an animal sanctuary with an adult.",
+            "ja": "また こうたい！ ぼくが アマラに もどるね。いまは きみの いけんに ちょっと さんせい！ おとなと いっしょに どうぶつの ほごしせつで キツネに あえるかも。"
+          }
         }
       },
       "recap": {
@@ -10845,12 +13674,141 @@
         ],
         "aiTask": {
           "goalJa": "リコが プリヤの やくを するよ。プリヤに プラスチックを へらす アイデアを 提案しよう。I suggest that we ～. を つかい、プリヤが Why? と きいたら 理由を 言おう",
-          "starterEn": "Let's pretend I'm Priya. I counted thirty-one plastic bottles in the recycling bin this week! What can the Children's Council do about it? Do you have a suggestion? Tell me why, too!",
+          "starterEn": "Let's pretend I'm Priya. I counted thirty-one plastic bottles in the recycling bin this week! What should we do?",
           "targetExpressions": [
             "I suggest that we bring our own bottles.",
             "How about using reusable bags? ― That's a good idea, because they last a long time.",
             "Plastic can take hundreds of years to break down."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Priya. I counted thirty-one plastic bottles in the recycling bin this week! What should we do?",
+                "ja": "わたしは プリヤって ことに しよう。こんしゅう、リサイクルばこに ペットボトルが 31ぽんも あったの！ どう すれば いい？"
+              },
+              "answers": [
+                {
+                  "en": "That's too many! I suggest that we bring our own bottles.",
+                  "ja": "おおすぎる！ じぶんの ボトルを もって くる ことを ていあん します。",
+                  "reply": {
+                    "en": "Our own bottles! Good idea.",
+                    "ja": "じぶんの ボトル！ いい かんがえ。"
+                  }
+                },
+                {
+                  "en": "I suggest that we bring our own bottles.",
+                  "ja": "じぶんの ボトルを もって くる ことを ていあん します。",
+                  "reply": {
+                    "en": "Reusable bottles! I like that.",
+                    "ja": "くりかえし つかえる ボトル！ いいわね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why is that a good idea?",
+                "ja": "どうして それが いい かんがえ なの？"
+              },
+              "answers": [
+                {
+                  "en": "Because plastic can take hundreds of years to break down.",
+                  "ja": "プラスチックは ぶんかい されるまでに なんびゃくねんも かかる ことが ある から。",
+                  "reply": {
+                    "en": "Hundreds of years? That's so long!",
+                    "ja": "なんびゃくねんも？ すごく ながいね！"
+                  }
+                },
+                {
+                  "en": "I think we can use them again and again.",
+                  "ja": "なんども なんども つかえると おもう から。",
+                  "reply": {
+                    "en": "Again and again! Less waste.",
+                    "ja": "なんども なんども！ ゴミが へるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "But sometimes I forget my bottle. Any ideas?",
+                "ja": "でも、ときどき ボトルを わすれちゃうの。なにか アイデアは ある？"
+              },
+              "answers": [
+                {
+                  "en": "Why don't we put a bottle sticker on the door?",
+                  "ja": "ドアに ボトルの シールを はるのは どう？",
+                  "reply": {
+                    "en": "A reminder on the door! Smart.",
+                    "ja": "ドアに おもいだす しるし！ かしこい。"
+                  }
+                },
+                {
+                  "en": "How about putting your bottle in your bag at night?",
+                  "ja": "よるの うちに ボトルを かばんに いれて おくのは どう？",
+                  "reply": {
+                    "en": "At night! Then I won't forget.",
+                    "ja": "よるの うちに！ それなら わすれないね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Good idea! What else can we do?",
+                "ja": "いい かんがえ！ ほかに なにが できる？"
+              },
+              "answers": [
+                {
+                  "en": "How about using reusable bags?",
+                  "ja": "くりかえし つかえる ふくろを つかうのは どう？",
+                  "reply": {
+                    "en": "Reusable bags! I have a cute one.",
+                    "ja": "くりかえし つかえる ふくろ！ かわいいのを もってるわ。"
+                  }
+                },
+                {
+                  "en": "How about using reusable bags at the store?",
+                  "ja": "おみせで くりかえし つかえる ふくろを つかうのは どう？",
+                  "reply": {
+                    "en": "At the store! No more plastic bags.",
+                    "ja": "おみせで！ もう ビニールぶくろは いらないね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Priya, and I'm on the council. How about using reusable bags?",
+                "ja": "こんどは こうたい！ きみが プリヤで、わたしが ぎかいの メンバー。くりかえし つかえる ふくろを つかうのは どう？"
+              },
+              "answers": [
+                {
+                  "en": "That's a good idea, because they last a long time.",
+                  "ja": "いい かんがえ だね。ながく つかえる から。",
+                  "reply": {
+                    "en": "Yes! One bag for many years.",
+                    "ja": "そう！ 1つの ふくろを なんねんも！"
+                  }
+                },
+                {
+                  "en": "That's a good idea, because they last a long time. Less plastic!",
+                  "ja": "いい かんがえ だね。ながく つかえる から。プラスチックが へるね！",
+                  "reply": {
+                    "en": "Less plastic, happier Earth!",
+                    "ja": "プラスチックが へれば、ちきゅうも にっこり！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "OK, I'm in! My bottle is going in my bag tonight!",
+            "ja": "よし、わたしも やる！ こんや ボトルを かばんに いれて おくね！"
+          }
         }
       },
       "recap": {
@@ -11359,12 +14317,141 @@
         ],
         "aiTask": {
           "goalJa": "キコが レオの やくを するよ。レオと オピニオン・ピンポンを しよう。I see your point, but ～. で ていねいに ちがう 意見を 言い、レオが Can you give me an example? と きいたら れいを 言おう",
-          "starterEn": "Let's pretend I'm Leo. Time for Opinion Ping-Pong! Here's my opinion. I think a pet penguin would be fun, because it can swim in my bathtub! What do you think? Can you give me an example?",
+          "starterEn": "Let's pretend I'm Leo. Let's play Opinion Ping-Pong! I want a pet monkey. I think a monkey can live in my room because it's big!",
           "targetExpressions": [
             "I see your point, but I think wild animals should live in nature.",
             "What do you mean by nature? ― I mean forests, rivers and the sea.",
             "I think so, too. For example, a monkey needs tall trees and its family."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Leo. Let's play Opinion Ping-Pong! I want a pet monkey. I think a monkey can live in my room because it's big!",
+                "ja": "わたしは レオって ことに しよう。オピニオン・ピンポンを しよう！ ぼく、ペットの サルが ほしいんだ。ぼくの へやは ひろいから サルも すめると おもう！"
+              },
+              "answers": [
+                {
+                  "en": "I see your point, but I think wild animals should live in nature.",
+                  "ja": "いいたい ことは わかるよ。でも、やせいの どうぶつは しぜんの なかで くらすべきだと おもう。",
+                  "reply": {
+                    "en": "In nature? But my room is big!",
+                    "ja": "しぜんの なか？ でも ぼくの へやは ひろいよ！"
+                  }
+                },
+                {
+                  "en": "I see your point, but I think a monkey should live in nature, not in a room.",
+                  "ja": "いいたい ことは わかるよ。でも、サルは へやじゃ なくて しぜんの なかで くらすべきだと おもう。",
+                  "reply": {
+                    "en": "Not in a room? But my room is pretty big!",
+                    "ja": "へやじゃ なくて？ でも ぼくの へや、けっこう ひろいよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Wait, what do you mean by nature?",
+                "ja": "まって、しぜんって どういう いみ？"
+              },
+              "answers": [
+                {
+                  "en": "I mean forests, rivers and the sea.",
+                  "ja": "もりや かわや うみの こと。",
+                  "reply": {
+                    "en": "Forests, rivers and the sea. I see.",
+                    "ja": "もり、かわ、うみ。なるほど。"
+                  }
+                },
+                {
+                  "en": "I mean forests, rivers and the sea. Monkeys live in forests.",
+                  "ja": "もりや かわや うみの こと。サルは もりに すんで いるよ。",
+                  "reply": {
+                    "en": "In forests, not in rooms. I see.",
+                    "ja": "へやじゃ なくて、もり なんだ。なるほど。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can you give me an example?",
+                "ja": "れいを あげて くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure. Monkeys climb tall trees all day.",
+                  "ja": "うん。サルは いちにちじゅう たかい きに のぼるよ。",
+                  "reply": {
+                    "en": "My room doesn't have tall trees!",
+                    "ja": "ぼくの へやには たかい きが ない！"
+                  }
+                },
+                {
+                  "en": "Sure. A monkey wants to be with its family.",
+                  "ja": "うん。サルは かぞくと いっしょに いたいんだよ。",
+                  "reply": {
+                    "en": "Its family? Oh, I didn't think of that.",
+                    "ja": "かぞく？ あっ、それは かんがえて いなかった。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Leo, and I'm on the council. I see your point, but I think wild animals should live in nature!",
+                "ja": "こんどは こうたい！ きみが レオで、わたしが ぎかいの メンバー。いいたい ことは わかるよ。でも、やせいの どうぶつは しぜんの なかで くらすべきだと おもう！"
+              },
+              "answers": [
+                {
+                  "en": "What do you mean by nature?",
+                  "ja": "しぜんって どういう いみ？",
+                  "reply": {
+                    "en": "I mean forests, rivers and the sea.",
+                    "ja": "もりや かわや うみの ことよ。"
+                  }
+                },
+                {
+                  "en": "Interesting! What do you mean by nature?",
+                  "ja": "おもしろいね！ しぜんって どういう いみ？",
+                  "reply": {
+                    "en": "Places like forests, rivers and the sea.",
+                    "ja": "もりや かわや うみの ような ばしょよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! I'm Leo again. OK, you got me! Maybe a monkey should live in the forest!",
+                "ja": "また こうたい！ わたしが レオに もどるね。わかった、まいった！ サルは もりで くらす ほうが いいのかも！"
+              },
+              "answers": [
+                {
+                  "en": "I think so, too. For example, a monkey needs tall trees and its family.",
+                  "ja": "わたしも そう おもう。たとえば、サルには たかい きと かぞくが ひつよう なんだ。",
+                  "reply": {
+                    "en": "Tall trees and its family. You're right.",
+                    "ja": "たかい きと かぞく。きみの いうとおり だね。"
+                  }
+                },
+                {
+                  "en": "I think so, too. Maybe a hamster is a better pet for your room.",
+                  "ja": "わたしも そう おもう。きみの へやには ハムスターの ほうが いい ペットかも。",
+                  "reply": {
+                    "en": "A hamster! That's a great idea!",
+                    "ja": "ハムスター！ それは いい かんがえ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a great game of Opinion Ping-Pong! You disagreed so politely!",
+            "ja": "すてきな オピニオン・ピンポン だったね！ とても ていねいに はんたいの いけんが いえたよ！"
+          }
         }
       },
       "recap": {
@@ -11870,12 +14957,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが オリーブの やくを するよ。オリーブに ぼうグラフを せつめいしよう。The graph shows that ～. や It went down from ～ to ～. を つかい、オリーブが Why? と きいたら 理由を 言おう",
-          "starterEn": "Let's pretend I'm Olive. Hoo-hoo! What a great bar graph! Could you explain it to me? What does it show? Why do you think it changed?",
+          "starterEn": "Let's pretend I'm Olive. Ding! Look at this bar graph on the big screen. What does it show?",
           "targetExpressions": [
             "The graph shows that our class used less plastic this month.",
             "It went down from one hundred twenty to forty. ― That's a big difference!",
             "The water fountain is to the right of the stairs."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Olive. Ding! Look at this bar graph on the big screen. What does it show?",
+                "ja": "ぼくは オリーブって ことに しよう。チーン！ おおきな スクリーンの ぼうグラフを みて。なにが わかる？"
+              },
+              "answers": [
+                {
+                  "en": "The graph shows that our class used less plastic this month.",
+                  "ja": "グラフを みると、こんげつは クラスで つかった プラスチックが へった ことが わかるよ。",
+                  "reply": {
+                    "en": "That's right! Great news!",
+                    "ja": "そのとおり！ うれしい ニュースだね！"
+                  }
+                },
+                {
+                  "en": "The graph shows that our class used less plastic this month. Hooray!",
+                  "ja": "グラフを みると、こんげつは クラスで つかった プラスチックが へった ことが わかるよ。やったあ！",
+                  "reply": {
+                    "en": "Hooray! Everyone worked hard.",
+                    "ja": "やったあ！ みんな がんばったね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How many bottles did the class use?",
+                "ja": "クラスで ペットボトルを なんぼん つかった？"
+              },
+              "answers": [
+                {
+                  "en": "It went down from one hundred twenty to forty.",
+                  "ja": "120ぽんから 40ぽんに へったよ。",
+                  "reply": {
+                    "en": "Only forty now? Wow!",
+                    "ja": "いまは たった 40ぽん？ すごい！"
+                  }
+                },
+                {
+                  "en": "Last month, one hundred twenty. This month, only forty!",
+                  "ja": "せんげつは 120ぽん。こんげつは たった 40ぽん！",
+                  "reply": {
+                    "en": "From one hundred twenty to forty! Amazing!",
+                    "ja": "120ぽんから 40ぽん！ すごい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why did it go down?",
+                "ja": "どうして へったの？"
+              },
+              "answers": [
+                {
+                  "en": "I think the bottle sticker helped, because we see it every morning.",
+                  "ja": "まいあさ みるから、ボトルの シールが やくに たったと おもう。",
+                  "reply": {
+                    "en": "The sticker on the door! Good thinking.",
+                    "ja": "ドアの シール！ よく かんがえたね。"
+                  }
+                },
+                {
+                  "en": "Because Priya's poster helped everyone remember.",
+                  "ja": "プリヤの ポスターで みんなが おもいだせた から。",
+                  "reply": {
+                    "en": "The poster! That's a good reason, too.",
+                    "ja": "ポスター！ それも いい りゆう だね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Olive, and I'm on the council. It went down from one hundred twenty to forty!",
+                "ja": "こんどは こうたい！ きみが オリーブで、ぼくが ぎかいの メンバー。120ぽんから 40ぽんに へったよ！"
+              },
+              "answers": [
+                {
+                  "en": "That's a big difference!",
+                  "ja": "それは おおきな ちがい だね！",
+                  "reply": {
+                    "en": "Yes! Eighty fewer bottles!",
+                    "ja": "そう！ 80ぽんも へったんだ！"
+                  }
+                },
+                {
+                  "en": "Wow! That's a big difference!",
+                  "ja": "わあ！ それは おおきな ちがい だね！",
+                  "reply": {
+                    "en": "I know! I'm so proud of our class.",
+                    "ja": "でしょ！ ぼくたちの クラスが ほこらしいよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! I'm Olive again. Do you know where people can fill their bottles?",
+                "ja": "また こうたい！ ぼくが オリーブに もどるね。ボトルに みずを いれられる ばしょ、どこか しってる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! The water fountain is to the right of the stairs.",
+                  "ja": "うん！ みずのみばは かいだんの みぎがわ だよ。",
+                  "reply": {
+                    "en": "That's right! It's easy to find.",
+                    "ja": "そのとおり！ すぐ みつかるね。"
+                  }
+                },
+                {
+                  "en": "Yes. The water fountain is to the right of the stairs. It's free!",
+                  "ja": "うん。みずのみばは かいだんの みぎがわ だよ。おかねは いらないよ！",
+                  "reply": {
+                    "en": "Free water! Even better!",
+                    "ja": "むりょうの みず！ もっと いいね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Great explaining! Graphs tell a great story!",
+            "ja": "すばらしい せつめい！ グラフは すてきな おはなしを して くれるね！"
+          }
         }
       },
       "recap": {
@@ -12385,12 +15601,165 @@
         ],
         "aiTask": {
           "goalJa": "ハルが オリーブの やくを するよ。オリーブと 大会議の じゅんびを しよう。Would you mind ～ing? や Could you ～? で ていねいに おねがいしよう。オリーブが Why? と きいたら 理由も 言おう",
-          "starterEn": "Let's pretend I'm Olive. Hoo-hoo! The big council meeting is coming soon, and there is so much to do! How can I help you get ready? Tell me why, too!",
+          "starterEn": "Let's pretend I'm Olive. Ding! The big council meeting is tomorrow. Wow, forty chairs! What should we do?",
           "targetExpressions": [
             "Would you mind helping us set up the chairs?",
             "Could you put a name card on each chair? ― Sure, no problem.",
             "Would you mind not standing on the chair? ― Oh, sorry! Good idea."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Olive. Ding! The big council meeting is tomorrow. Wow, forty chairs! What should we do?",
+                "ja": "ぼくは オリーブって ことに しよう。チーン！ おおきな かいぎは あしただよ。わあ、いすが 40きゃく！ どう しよう？"
+              },
+              "answers": [
+                {
+                  "en": "Would you mind helping us set up the chairs?",
+                  "ja": "いすを ならべるのを てつだって もらえる？",
+                  "reply": {
+                    "en": "Not at all! I'm happy to help.",
+                    "ja": "もちろん！ よろこんで てつだうよ。"
+                  }
+                },
+                {
+                  "en": "Olive, would you mind helping us set up the chairs?",
+                  "ja": "オリーブ、いすを ならべるのを てつだって もらえる？",
+                  "reply": {
+                    "en": "Not at all! Let's do it together.",
+                    "ja": "もちろん！ いっしょに やろう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Should we put them in rows or a circle? Why?",
+                "ja": "いすは れつに ならべる？ それとも まるく する？ どうして？"
+              },
+              "answers": [
+                {
+                  "en": "I think a circle is better, because everyone can see each other's faces.",
+                  "ja": "みんなが おたがいの かおを みられるから、まるの ほうが いいと おもう。",
+                  "reply": {
+                    "en": "Faces! That's important in a meeting.",
+                    "ja": "かお！ かいぎでは たいせつ だね。"
+                  }
+                },
+                {
+                  "en": "I think a circle is better. In a circle, every voice matters.",
+                  "ja": "まるの ほうが いいと おもう。まるなら、みんなの こえが たいせつに される。",
+                  "reply": {
+                    "en": "Every voice matters! A circle it is.",
+                    "ja": "みんなの こえが たいせつ！ まるに しよう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Good idea! Now what about the name cards?",
+                "ja": "いい かんがえ！ じゃあ、なふだは どう する？"
+              },
+              "answers": [
+                {
+                  "en": "Could you put a name card on each chair?",
+                  "ja": "いすの ひとつ ひとつに なふだを おいて もらえる？",
+                  "reply": {
+                    "en": "Sure! I'll start right now.",
+                    "ja": "いいよ！ いますぐ はじめるね。"
+                  }
+                },
+                {
+                  "en": "Olive, could you put a name card on each chair?",
+                  "ja": "オリーブ、いすの ひとつ ひとつに なふだを おいて もらえる？",
+                  "reply": {
+                    "en": "Of course! One card for each chair.",
+                    "ja": "もちろん！ いす 1つに なふだ 1まい だね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oops! I can't reach the banner, so I'm standing on a chair. Is that OK?",
+                "ja": "おっと！ たれまくに てが とどかないから、いすの うえに たって いるんだ。だいじょうぶ かな？"
+              },
+              "answers": [
+                {
+                  "en": "No. Would you mind not standing on the chair?",
+                  "ja": "ううん。いすの うえに たたないで もらえる？",
+                  "reply": {
+                    "en": "You're right. I'm getting down now.",
+                    "ja": "そうだね。いま おりるよ。"
+                  }
+                },
+                {
+                  "en": "No, not really. Would you mind not standing on the chair? It's not safe.",
+                  "ja": "ううん、あんまり よく ないよ。いすの うえに たたないで もらえる？ あぶないよ。",
+                  "reply": {
+                    "en": "Oh, you're right! Thanks for telling me.",
+                    "ja": "あっ、そうだね！ おしえて くれて ありがとう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Olive, and I'm a helper. Could you put a name card on each chair?",
+                "ja": "こんどは こうたい！ きみが オリーブで、ぼくが おてつだいの ひと。いすの ひとつ ひとつに なふだを おいて もらえる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure, no problem.",
+                  "ja": "うん、いいよ。",
+                  "reply": {
+                    "en": "Thanks! You're so helpful.",
+                    "ja": "ありがとう！ すごく たすかるよ。"
+                  }
+                },
+                {
+                  "en": "Sure, no problem. I'll start with this row.",
+                  "ja": "うん、いいよ。この れつから はじめるね。",
+                  "reply": {
+                    "en": "Great! I'll do the other side.",
+                    "ja": "いいね！ ぼくは はんたいがわを やるよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Hey, now you're standing on a chair! It's wobbly. How about asking Ms. Emma to help?",
+                "ja": "ねえ、こんどは きみが いすの うえに たってる！ ぐらぐら してるよ。エマせんせいに てつだって もらったら どう？"
+              },
+              "answers": [
+                {
+                  "en": "Oh, sorry! Good idea.",
+                  "ja": "あっ、ごめん！ いい かんがえ。",
+                  "reply": {
+                    "en": "No problem! Safety first.",
+                    "ja": "だいじょうぶ！ あんぜんが いちばん。"
+                  }
+                },
+                {
+                  "en": "Oh, sorry! Good idea. That's safer.",
+                  "ja": "あっ、ごめん！ いい かんがえ。その ほうが あんぜん だね。",
+                  "reply": {
+                    "en": "Yes! I'll go and ask her.",
+                    "ja": "うん！ たのんで くるね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Look at the Tree of Voices! A fifth golden leaf is growing!",
+            "ja": "こえの きを みて！ 5まいめの きんの はっぱが はえて きたよ！"
+          }
         }
       },
       "recap": {
@@ -12900,12 +16269,141 @@
         ],
         "aiTask": {
           "goalJa": "リコが レオの やくを するよ。レオと しゅくだいの 2つの 意見に ついて 話そう。どちらに さんせいか 理由を つけて 言おう。レオが Can you give me an example? と きいたら れいを 言おう",
-          "starterEn": "Let's pretend I'm Leo. Did you read my opinion piece and Priya's? I think homework every day helps us remember. Which opinion do you agree with? Can you give me an example?",
+          "starterEn": "Let's pretend I'm Leo. My opinion piece is in the council newsletter, next to Priya's! Can you ask everyone a question about them?",
           "targetExpressions": [
             "Read two opinions. Which do you agree with?",
             "I agree with Leo because practice helps us remember. ― I see your point, but rest is important, too.",
             "Both writers give good reasons. ― Maybe the best answer is somewhere in the middle."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Leo. My opinion piece is in the council newsletter, next to Priya's! Can you ask everyone a question about them?",
+                "ja": "わたしは レオって ことに しよう。ぼくの いけんぶんが ぎかいの かいほうに のってるんだ。プリヤのと ならんで！ みんなに しつもん して くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure. Read two opinions. Which do you agree with?",
+                  "ja": "いいよ。2つの いけんを よんでね。どちらに さんせい？",
+                  "reply": {
+                    "en": "Ooh, I can't wait to hear!",
+                    "ja": "わあ、きくのが たのしみ！"
+                  }
+                },
+                {
+                  "en": "Sure! Everyone, read two opinions. Which do you agree with?",
+                  "ja": "いいよ！ みんな、2つの いけんを よんでね。どちらに さんせい？",
+                  "reply": {
+                    "en": "Great question! Everyone is reading now.",
+                    "ja": "いい しつもん！ みんな いま よんでるよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I wrote that homework is important. Priya wrote that rest is important, too. Which do you agree with? Why?",
+                "ja": "ぼくは しゅくだいが たいせつだって かいたんだ。プリヤは やすむ ことも たいせつだって かいたよ。きみは どちらに さんせい？ どうして？"
+              },
+              "answers": [
+                {
+                  "en": "I agree with you because practice helps us remember.",
+                  "ja": "れんしゅうすると おぼえられるから、きみに さんせい。",
+                  "reply": {
+                    "en": "Yay! Practice really helps.",
+                    "ja": "やったあ！ れんしゅうって ほんとうに やくに たつよね。"
+                  }
+                },
+                {
+                  "en": "I agree with Priya because rest is important, too.",
+                  "ja": "やすむ ことも たいせつだから、プリヤに さんせい。",
+                  "reply": {
+                    "en": "Rest is important? That's fair.",
+                    "ja": "やすむ ことも たいせつ？ それも そうだね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So, what do you think about the two pieces?",
+                "ja": "それで、2つの いけんぶんを どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "Both writers give good reasons.",
+                  "ja": "どちらの かいた ひとも いい りゆうを あげて いるね。",
+                  "reply": {
+                    "en": "That's true. We both thought hard.",
+                    "ja": "そうだね。ふたりとも よく かんがえたんだ。"
+                  }
+                },
+                {
+                  "en": "Both writers give good reasons. Maybe the best answer is somewhere in the middle.",
+                  "ja": "どちらの かいた ひとも いい りゆうを あげて いるね。いちばん いい こたえは、その あいだの どこかに あるのかも。",
+                  "reply": {
+                    "en": "In the middle? Interesting idea!",
+                    "ja": "あいだ？ おもしろい かんがえ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're a reader, and I'm Priya. Which writer do you agree with?",
+                "ja": "こんどは こうたい！ きみが よむ ひとで、わたしが プリヤ。どちらの かいた ひとに さんせい？"
+              },
+              "answers": [
+                {
+                  "en": "I agree with Leo because practice helps us remember.",
+                  "ja": "れんしゅうすると おぼえられるから、レオに さんせい。",
+                  "reply": {
+                    "en": "Practice? Well, that's a fair point.",
+                    "ja": "れんしゅう？ うん、それも もっともね。"
+                  }
+                },
+                {
+                  "en": "I agree with you because rest is important, too.",
+                  "ja": "やすむ ことも たいせつだから、きみに さんせい。",
+                  "reply": {
+                    "en": "Thank you! On free evenings, I read science books.",
+                    "ja": "ありがとう！ じゆうな よるは かがくの ほんを よむの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch again! You're Priya, and I'm a reader. I agree with Leo because practice helps us remember!",
+                "ja": "また こうたい！ きみが プリヤで、わたしが よむ ひと。れんしゅうすると おぼえられるから、レオに さんせい！"
+              },
+              "answers": [
+                {
+                  "en": "I see your point, but rest is important, too.",
+                  "ja": "いいたい ことは わかるよ。でも、やすむ ことも たいせつ。",
+                  "reply": {
+                    "en": "Rest and practice. Both matter!",
+                    "ja": "やすむ ことと れんしゅう。どちらも たいせつ！"
+                  }
+                },
+                {
+                  "en": "I see your point, but rest is important, too. Maybe the best answer is somewhere in the middle.",
+                  "ja": "いいたい ことは わかるよ。でも、やすむ ことも たいせつ。いちばん いい こたえは、その あいだの どこかに あるのかも。",
+                  "reply": {
+                    "en": "Short homework on most days, and some free days? Sounds good!",
+                    "ja": "たいていの ひは みじかい しゅくだいで、やすみの ひも ある？ いいね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "You read both sides so carefully! Great discussion!",
+            "ja": "りょうほうの いけんを とても ていねいに よめたね！ すてきな はなしあい！"
+          }
         }
       },
       "recap": {
@@ -13417,12 +16915,141 @@
         ],
         "aiTask": {
           "goalJa": "キコが ハート市長の やくを するよ。ハート市長に 提案の 手紙を 読んで きかせよう。Dear Mayor, I suggest that ～. で はじめ、市長が Why? と きいたら 理由を 言おう。ほんとうの なまえや じゅうしょは いわなくて いいよ（ものがたりの なまえで いいよ）",
-          "starterEn": "Let's pretend I'm Mayor Hart. Hello, Children's Council! I heard you wrote me a letter. I'd love to hear it! What do you suggest for Willowford, and why?",
+          "starterEn": "Let's pretend I'm Mayor Hart. I hear you wrote me a letter! Can you read it to me?",
           "targetExpressions": [
             "Dear Mayor, I suggest that we put more benches in the park.",
             "Do I write my address? ― No, you don't need to. Just sign it, The Children's Council.",
             "I look forward to hearing from you."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Mayor Hart. I hear you wrote me a letter! Can you read it to me?",
+                "ja": "わたしは ハート しちょうって ことに しよう。わたしに てがみを かいて くれたんですって？ よんで くれますか？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Dear Mayor, I suggest that we put more benches in the park.",
+                  "ja": "はい！ しちょうさまへ。こうえんに ベンチを もっと おく ことを ていあん します。",
+                  "reply": {
+                    "en": "More benches! I'm listening.",
+                    "ja": "ベンチを もっと！ きいて いますよ。"
+                  }
+                },
+                {
+                  "en": "Of course. Dear Mayor, I suggest that we put more benches in the park. Many families go there.",
+                  "ja": "もちろん。しちょうさまへ。こうえんに ベンチを もっと おく ことを ていあん します。たくさんの かぞくが いく ばしょ です。",
+                  "reply": {
+                    "en": "Many families! That's true.",
+                    "ja": "たくさんの かぞく！ そうですね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "More benches? Why?",
+                "ja": "ベンチを もっと？ どうして？"
+              },
+              "answers": [
+                {
+                  "en": "Because parents need a place to sit near the playground.",
+                  "ja": "あそびばの ちかくに、おうちの ひとが すわる ばしょが ひつよう だからです。",
+                  "reply": {
+                    "en": "Near the playground. I see.",
+                    "ja": "あそびばの ちかく。なるほど。"
+                  }
+                },
+                {
+                  "en": "I think benches under the big trees are nice, because it's cooler in summer.",
+                  "ja": "なつは すずしい ので、おおきな きの したの ベンチが いいと おもいます。",
+                  "reply": {
+                    "en": "Cool shade in summer! Good idea.",
+                    "ja": "なつに すずしい こかげ！ いい かんがえ ですね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How does your letter end?",
+                "ja": "てがみは どう おわるの ですか？"
+              },
+              "answers": [
+                {
+                  "en": "I look forward to hearing from you.",
+                  "ja": "おへんじを たのしみに して います。",
+                  "reply": {
+                    "en": "What a polite ending!",
+                    "ja": "とても ていねいな おわりかた ですね！"
+                  }
+                },
+                {
+                  "en": "I look forward to hearing from you. From, The Children's Council.",
+                  "ja": "おへんじを たのしみに して います。こども ぎかい より。",
+                  "reply": {
+                    "en": "Very nice! I'll write back soon.",
+                    "ja": "とても すてき！ すぐに へんじを かきますね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's pretend I'm your teacher. Before you send the letter, do you have any questions?",
+                "ja": "こんどは わたしが せんせいって ことに しよう。てがみを おくる まえに、なにか しつもんは ある？"
+              },
+              "answers": [
+                {
+                  "en": "Yes. Do I write my address?",
+                  "ja": "はい。じゅうしょは かきますか？",
+                  "reply": {
+                    "en": "Good question! Your address is private, so no.",
+                    "ja": "いい しつもん！ じゅうしょは ひみつ だから、かかなくて いいよ。"
+                  }
+                },
+                {
+                  "en": "Yes. Do I write my real name?",
+                  "ja": "はい。ほんとうの なまえは かきますか？",
+                  "reply": {
+                    "en": "Not in this letter. Sign it as the council.",
+                    "ja": "この てがみには かかないよ。ぎかいの なまえで サインしてね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! I'm writing a letter, too, and you're helping me. Do I write my address?",
+                "ja": "こんどは こうたい！ わたしも てがみを かいて いて、きみが てつだう ひと。じゅうしょは かきますか？"
+              },
+              "answers": [
+                {
+                  "en": "No, you don't need to. Just sign it, The Children's Council.",
+                  "ja": "ううん、かかなくて いいよ。「こども ぎかい」って サイン する だけで いいの。",
+                  "reply": {
+                    "en": "Got it! The Children's Council. Done!",
+                    "ja": "わかった！ こども ぎかい。できた！"
+                  }
+                },
+                {
+                  "en": "No, you don't need to. Just sign it, The Children's Council. That's safer.",
+                  "ja": "ううん、かかなくて いいよ。「こども ぎかい」って サイン する だけで いいの。その ほうが あんぜん。",
+                  "reply": {
+                    "en": "Safer! Thank you for helping me.",
+                    "ja": "あんぜん！ てつだって くれて ありがとう。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a wonderful letter! I hope the mayor says yes!",
+            "ja": "すてきな てがみ！ しちょうさんが さんせい して くれると いいね！"
+          }
         }
       },
       "recap": {
@@ -13935,12 +17562,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが プリヤの やくを するよ。プリヤと ディベートの 練習を しよう。First, I'd like to say that ～. で 意見を はじめよう。プリヤが Why? や Can you give me an example? と きいたら こたえ、あいての 意見も みとめよう",
-          "starterEn": "Let's pretend I'm Priya. Time to practice our debate! The question is, Should every school have a school garden? You can choose your team. Please start with your first point, and I'll ask you why.",
+          "starterEn": "Let's pretend I'm Priya. Debate practice! Should every school have a school garden? You're on the Yes Team. Ready? Go!",
           "targetExpressions": [
             "First, I'd like to say that school gardens teach us about nature.",
             "Second, the flowers in a school garden help bees. ― That's true, but who will water the plants during vacation?",
             "To sum up, both teams made good points."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Priya. Debate practice! Should every school have a school garden? You're on the Yes Team. Ready? Go!",
+                "ja": "ぼくは プリヤって ことに しよう。ディベートの れんしゅう！ どの がっこうにも がっこうの はたけが あるべき？ きみは さんせい チーム。じゅんびは いい？ はじめ！"
+              },
+              "answers": [
+                {
+                  "en": "First, I'd like to say that school gardens teach us about nature.",
+                  "ja": "まず、がっこうの はたけは しぜんに ついて おしえて くれる と いいたいです。",
+                  "reply": {
+                    "en": "A strong start!",
+                    "ja": "つよい はじまり だね！"
+                  }
+                },
+                {
+                  "en": "First, I'd like to say that school gardens teach us about nature. We can watch plants grow.",
+                  "ja": "まず、がっこうの はたけは しぜんに ついて おしえて くれる と いいたいです。しょくぶつが そだつのを みられます。",
+                  "reply": {
+                    "en": "Watching plants grow! Nice detail.",
+                    "ja": "しょくぶつが そだつのを みる！ いい ポイント。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can you give me an example?",
+                "ja": "れいを あげて くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure. For example, we can watch bugs and seeds grow.",
+                  "ja": "はい。たとえば、むしや たねが そだつのを かんさつ できます。",
+                  "reply": {
+                    "en": "Bugs and seeds! That's real science.",
+                    "ja": "むしと たね！ ほんものの かがく だね。"
+                  }
+                },
+                {
+                  "en": "Sure. For example, we learn how tomatoes grow.",
+                  "ja": "はい。たとえば、トマトの そだちかたが まなべます。",
+                  "reply": {
+                    "en": "Tomatoes! And we can eat them, too.",
+                    "ja": "トマト！ しかも たべられるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "OK. What's your second point?",
+                "ja": "わかった。2つめの ポイントは？"
+              },
+              "answers": [
+                {
+                  "en": "Second, the flowers in a school garden help bees.",
+                  "ja": "2つめに、がっこうの はたけの はなは ミツバチを たすけます。",
+                  "reply": {
+                    "en": "Bees! That's a good point.",
+                    "ja": "ミツバチ！ いい ポイント だね。"
+                  }
+                },
+                {
+                  "en": "Second, the flowers in a school garden help bees. Bees need flowers!",
+                  "ja": "2つめに、がっこうの はたけの はなは ミツバチを たすけます。ミツバチには はなが ひつよう です！",
+                  "reply": {
+                    "en": "Helping bees helps everyone!",
+                    "ja": "ミツバチを たすけると みんなが たすかるね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're on the No Team, and I'm on the Yes Team. Second, the flowers in a school garden help bees!",
+                "ja": "こんどは こうたい！ きみが はんたい チームで、ぼくが さんせい チーム。2つめに、がっこうの はたけの はなは ミツバチを たすけます！"
+              },
+              "answers": [
+                {
+                  "en": "That's true, but who will water the plants during vacation?",
+                  "ja": "それは そう だけど、なつやすみ ちゅうは だれが みずを あげるの？",
+                  "reply": {
+                    "en": "Oh! Tough question. Maybe families can take turns during vacation.",
+                    "ja": "あっ！ むずかしい しつもん。やすみ ちゅうは かぞくで じゅんばんに できるかも。"
+                  }
+                },
+                {
+                  "en": "That's true, but some schools have no space for a garden.",
+                  "ja": "それは そう だけど、はたけの ばしょが ない がっこうも あるよ。",
+                  "reply": {
+                    "en": "No space? Then maybe a plant box in each classroom.",
+                    "ja": "ばしょが ない？ それなら、きょうしつごとに プランター かな。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! I'm Priya again. Good points! Now, can you end the debate?",
+                "ja": "また こうたい！ ぼくが プリヤに もどるね。いい ポイント！ じゃあ、ディベートを しめくくって くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure. To sum up, both teams made good points.",
+                  "ja": "はい。まとめると、どちらの チームも いい ポイントを あげました。",
+                  "reply": {
+                    "en": "Well said! Let's shake hands!",
+                    "ja": "よく いえたね！ あくしゅ しよう！"
+                  }
+                },
+                {
+                  "en": "OK! To sum up, both teams made good points. Thank you, everyone!",
+                  "ja": "うん！ まとめると、どちらの チームも いい ポイントを あげました。みんな、ありがとう！",
+                  "reply": {
+                    "en": "Thank you! What a fair debate!",
+                    "ja": "ありがとう！ こうへいな ディベート だったね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Great debating! You listened and answered so well!",
+            "ja": "すばらしい ディベート！ よく きいて、よく こたえられたね！"
+          }
         }
       },
       "recap": {
@@ -14452,12 +18208,173 @@
         ],
         "aiTask": {
           "goalJa": "ハルが オリーブの やくを するよ。オリーブと 議事堂での おもいでを 話そう。On the one hand, ～. On the other hand, ～. で 2つの きもちを 言い、オリーブが Why? と きいたら 理由を 言おう",
-          "starterEn": "Let's pretend I'm Olive. Hoo-hoo! Our time together is almost over. Which day at the Hall of Wisdom was your favorite? How do you feel now, and why?",
+          "starterEn": "Let's pretend I'm Olive. Ding! Let's sit under the Tree of Voices. What was your favorite part of our time here?",
           "targetExpressions": [
             "On the one hand, I'm sad to leave. On the other hand, I'm excited about our next adventure.",
             "We learned to listen to both sides. ― And we learned to find a compromise.",
             "Look at this old map! ― It goes down, down to the bottom of the sea!"
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Olive. Ding! Let's sit under the Tree of Voices. What was your favorite part of our time here?",
+                "ja": "ぼくは オリーブって ことに しよう。チーン！ こえの きの したに すわろう。ここで いちばん たのしかった ことは なに？"
+              },
+              "answers": [
+                {
+                  "en": "I think the debate was the best part, because it was so much fun.",
+                  "ja": "すごく たのしかったから、ディベートが いちばん よかったと おもう。",
+                  "reply": {
+                    "en": "The debate! You were great at it.",
+                    "ja": "ディベート！ とても じょうず だったね。"
+                  }
+                },
+                {
+                  "en": "The letter was the best, because it can really change the park.",
+                  "ja": "ほんとうに こうえんを かえられるから、てがみが いちばん よかった。",
+                  "reply": {
+                    "en": "Yes! The letter can make a real change.",
+                    "ja": "そう！ てがみで ほんとうに かわるかも しれないね。"
+                  }
+                },
+                {
+                  "en": "My favorite part was 〇〇.",
+                  "ja": "いちばん たのしかったのは 〇〇。",
+                  "reply": {
+                    "en": "What a nice memory!",
+                    "ja": "すてきな おもいで だね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What did we learn here?",
+                "ja": "ここで なにを まなんだ？"
+              },
+              "answers": [
+                {
+                  "en": "We learned to listen to both sides.",
+                  "ja": "りょうほうの いけんを きく ことを まなんだよ。",
+                  "reply": {
+                    "en": "Yes! Both sides matter.",
+                    "ja": "そう！ どちらの がわも たいせつ。"
+                  }
+                },
+                {
+                  "en": "We learned to listen to both sides. And we learned to find a compromise.",
+                  "ja": "りょうほうの いけんを きく ことを まなんだよ。それに、だきょうあんを みつける ことも まなんだ。",
+                  "reply": {
+                    "en": "Two great lessons! I'm proud of you.",
+                    "ja": "2つの すてきな まなび！ ほこらしいよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Olive, and I'm a council member. We learned to listen to both sides!",
+                "ja": "こんどは こうたい！ きみが オリーブで、ぼくが ぎかいの メンバー。りょうほうの いけんを きく ことを まなんだよ！"
+              },
+              "answers": [
+                {
+                  "en": "And we learned to find a compromise.",
+                  "ja": "それに、だきょうあんを みつける ことも まなんだね。",
+                  "reply": {
+                    "en": "Like the garden and the playground!",
+                    "ja": "はなだんと あそびばの ときみたいに！"
+                  }
+                },
+                {
+                  "en": "That's right! And we learned to find a compromise.",
+                  "ja": "そのとおり！ それに、だきょうあんを みつける ことも まなんだね。",
+                  "reply": {
+                    "en": "Yes! Everyone can win with a compromise.",
+                    "ja": "うん！ だきょうあんなら みんなが うれしい。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! I'm Olive again. How do you feel about leaving the Hall of Wisdom?",
+                "ja": "また こうたい！ ぼくが オリーブに もどるね。ちえの ぎじどうを はなれるのは どんな きもち？"
+              },
+              "answers": [
+                {
+                  "en": "On the one hand, I'm sad to leave. On the other hand, I'm excited about our next adventure.",
+                  "ja": "いっぽうでは、はなれるのが さびしい。もういっぽうでは、つぎの ぼうけんに わくわく してる。",
+                  "reply": {
+                    "en": "Two feelings at once. I understand.",
+                    "ja": "2つの きもちが いっしょに あるんだね。わかるよ。"
+                  }
+                },
+                {
+                  "en": "I'm a little sad, but I'm excited, too.",
+                  "ja": "ちょっと さびしい けど、わくわくも してる。",
+                  "reply": {
+                    "en": "I understand. I'll miss you all!",
+                    "ja": "わかるよ。みんなが いなく なると さびしいな！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why are you excited?",
+                "ja": "どうして わくわく してるの？"
+              },
+              "answers": [
+                {
+                  "en": "Because a new adventure is waiting for us!",
+                  "ja": "あたらしい ぼうけんが まって いる から！",
+                  "reply": {
+                    "en": "Yes! New places and new friends!",
+                    "ja": "そう！ あたらしい ばしょと あたらしい ともだち！"
+                  }
+                },
+                {
+                  "en": "I think we will meet new friends.",
+                  "ja": "あたらしい ともだちに あえると おもう から。",
+                  "reply": {
+                    "en": "I'm sure you will!",
+                    "ja": "きっと あえるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Hey, look at that old bookshelf in the library! What do you see?",
+                "ja": "ねえ、としょしつの ふるい ほんだなを みて！ なにが みえる？"
+              },
+              "answers": [
+                {
+                  "en": "Look at this old map!",
+                  "ja": "この ふるい ちずを みて！",
+                  "reply": {
+                    "en": "Wow! It goes down, down to the bottom of the sea!",
+                    "ja": "わあ！ ふかく ふかく、うみの そこまで つづいてる！"
+                  }
+                },
+                {
+                  "en": "Look at this old map! It goes down, down to the bottom of the sea!",
+                  "ja": "この ふるい ちずを みて！ ふかく ふかく、うみの そこまで つづいてる！",
+                  "reply": {
+                    "en": "There are tiny shining domes. It says, Deep Sea City!",
+                    "ja": "ちいさな ひかる ドームが ある。「しんかいの まち」って かいて あるよ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a mystery! I can't wait to find out where this map leads!",
+            "ja": "ふしぎだね！ この ちずが どこへ つづくのか、はやく しりたいな！"
+          }
         }
       },
       "recap": {
@@ -14975,12 +18892,173 @@
         ],
         "aiTask": {
           "goalJa": "リコが ハート市長の やくを するよ。ハート市長に ステージ4 で 学んだ ことを 話そう。Children's voices can change the world. を つかい、市長が Can you give me an example? と きいたら れいを 言おう",
-          "starterEn": "Let's pretend I'm Mayor Hart. What a wonderful Children's Council! I'm so proud of you all. What is the most important thing you learned here? Can you give me an example?",
+          "starterEn": "Let's pretend I'm Mayor Hart. Welcome to the Grand Finale! What did you learn at the Hall of Wisdom?",
           "targetExpressions": [
             "Children's voices can change the world.",
             "Every voice matters, and good listeners make good speakers!",
             "Look! The map is glowing blue! ― Our next adventure is under the sea!"
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Mayor Hart. Welcome to the Grand Finale! What did you learn at the Hall of Wisdom?",
+                "ja": "わたしは ハート しちょうって ことに しよう。グランドフィナーレへ ようこそ！ ちえの ぎじどうで なにを まなびましたか？"
+              },
+              "answers": [
+                {
+                  "en": "I learned that listening is very important.",
+                  "ja": "きく ことが とても たいせつだと まなびました。",
+                  "reply": {
+                    "en": "Listening! That's the heart of a council.",
+                    "ja": "きく こと！ それが ぎかいの いちばん たいせつな ところ ですね。"
+                  }
+                },
+                {
+                  "en": "Every voice matters, and good listeners make good speakers!",
+                  "ja": "みんなの こえが たいせつ。そして、よく きく ひとは よく はなせる ひと！",
+                  "reply": {
+                    "en": "What a wonderful message!",
+                    "ja": "なんて すてきな メッセージ！"
+                  }
+                },
+                {
+                  "en": "I learned to 〇〇.",
+                  "ja": "〇〇 ことを まなびました。",
+                  "reply": {
+                    "en": "Thank you! That's a great thing to learn.",
+                    "ja": "ありがとう！ すてきな まなび ですね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can you give me an example?",
+                "ja": "れいを あげて くれますか？"
+              },
+              "answers": [
+                {
+                  "en": "Sure. Our letter got four new benches for the park!",
+                  "ja": "はい。わたしたちの てがみで、こうえんに あたらしい ベンチが 4つ ふえました！",
+                  "reply": {
+                    "en": "Yes! I loved your letter.",
+                    "ja": "そう！ あなたたちの てがみ、とても よかったです。"
+                  }
+                },
+                {
+                  "en": "Sure. We made a map for visitors together.",
+                  "ja": "はい。みんなで おとずれる ひとの ための ちずを つくりました。",
+                  "reply": {
+                    "en": "The map is helping many visitors now!",
+                    "ja": "いま その ちずが たくさんの ひとの やくに たって いますよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Wonderful! What is your message for the town?",
+                "ja": "すばらしい！ まちへの メッセージは なんですか？"
+              },
+              "answers": [
+                {
+                  "en": "Children's voices can change the world.",
+                  "ja": "こどもの こえは せかいを かえられる。",
+                  "reply": {
+                    "en": "I believe that, too!",
+                    "ja": "わたしも そう しんじて います！"
+                  }
+                },
+                {
+                  "en": "Our message is this. Children's voices can change the world.",
+                  "ja": "わたしたちの メッセージは これ です。こどもの こえは せかいを かえられる。",
+                  "reply": {
+                    "en": "What a powerful message!",
+                    "ja": "なんて ちからづよい メッセージ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why do you think so?",
+                "ja": "どうして そう おもうの ですか？"
+              },
+              "answers": [
+                {
+                  "en": "Because our ideas made Willowford better.",
+                  "ja": "わたしたちの アイデアで ウィローフォードが よく なった から です。",
+                  "reply": {
+                    "en": "That's true! The whole town thanks you.",
+                    "ja": "ほんとうに！ まちじゅうが かんしゃ して いますよ。"
+                  }
+                },
+                {
+                  "en": "I think adults listen when children speak kindly.",
+                  "ja": "こどもが やさしく はなすと、おとなは きいて くれると おもいます。",
+                  "reply": {
+                    "en": "Yes, I listened to you!",
+                    "ja": "そう、わたしも ちゃんと ききましたよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at the Tree of Voices! What's happening?",
+                "ja": "こえの きを みて！ なにが おきて いますか？"
+              },
+              "answers": [
+                {
+                  "en": "The sixth golden leaf! And it's full of white flowers!",
+                  "ja": "6まいめの きんの はっぱ！ それに しろい はなで いっぱい！",
+                  "reply": {
+                    "en": "How beautiful! The tree is blooming!",
+                    "ja": "なんて きれい！ きが はなを さかせて いますね！"
+                  }
+                },
+                {
+                  "en": "Wow! The tree is full of white flowers!",
+                  "ja": "わあ！ きが しろい はなで いっぱい！",
+                  "reply": {
+                    "en": "And look, the sixth golden leaf!",
+                    "ja": "それに みて、6まいめの きんの はっぱ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh! Something is shining in your bag! Take a look!",
+                "ja": "あら！ かばんの なかで なにかが ひかって いますよ！ みて みて！"
+              },
+              "answers": [
+                {
+                  "en": "Look! The map is glowing blue!",
+                  "ja": "みて！ ちずが あおく ひかってる！",
+                  "reply": {
+                    "en": "Blue like the sea! Maybe your next adventure is under the sea!",
+                    "ja": "うみみたいな あお！ つぎの ぼうけんは うみの なか かも！"
+                  }
+                },
+                {
+                  "en": "Look! The map is glowing blue! Our next adventure is under the sea!",
+                  "ja": "みて！ ちずが あおく ひかってる！ つぎの ぼうけんは うみの なか だ！",
+                  "reply": {
+                    "en": "Under the sea? How exciting! Good luck, everyone!",
+                    "ja": "うみの なか？ わくわく しますね！ みんな、がんばって！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a grand finale! Children's voices really can change the world!",
+            "ja": "すばらしい グランドフィナーレ！ こどもの こえは ほんとうに せかいを かえられるね！"
+          }
         }
       },
       "recap": {

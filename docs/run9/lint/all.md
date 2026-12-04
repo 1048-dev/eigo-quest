@@ -2,24 +2,24 @@
 
 - 日付: 2026-12-04
 - はんい: レッスン 1〜1200 ＋ としょかん ＋ 力だめし ＋ アプリの 文字（src・worksheets。フレーズブックだけ）（`npm run english:lint --`）
-- しらべた 文字列: 186349（1675 ユニット）
-- 結果: **error 0 / warn 477 / info 555**
+- しらべた 文字列: 188967（1675 ユニット）
+- 結果: **error 0 / warn 484 / info 587**
 
 ルールの いみは docs/english-style-guide.md §11。
 
 | rule | error | warn | info |
 |---|---:|---:|---:|
 | capitalization | 0 | 3 | 0 |
-| contraction | 0 | 0 | 84 |
+| contraction | 0 | 0 | 82 |
 | grammar-habit | 0 | 4 | 0 |
-| inconsistent-form | 0 | 31 | 0 |
-| lets-overuse | 0 | 0 | 288 |
+| inconsistent-form | 0 | 32 | 0 |
+| lets-overuse | 0 | 0 | 321 |
 | near-duplicate | 0 | 0 | 33 |
 | please-command | 0 | 0 | 16 |
 | punctuation | 0 | 325 | 0 |
-| sentence-length | 0 | 40 | 0 |
-| stiff-phrase | 0 | 13 | 113 |
-| uk-word | 0 | 59 | 21 |
+| sentence-length | 0 | 41 | 0 |
+| stiff-phrase | 0 | 14 | 114 |
+| uk-word | 0 | 63 | 21 |
 | wasei-eigo | 0 | 2 | 0 |
 
 ## ユニットごと
@@ -1218,7 +1218,15 @@
 - **warn** uk-word `conversation.lines[5].en` — "Biscuit" → cookie(s)  
   > I see your point. Amara walks Biscuit with her dad, right?
 - **warn** uk-word `conversation.aiTask.starterEn` — "Biscuit" → cookie(s)  
-  > Let's pretend I'm Amara. I have a dog named Biscuit and a cat named Pepper. What should pet owners do every day? Can you give me an example?
+  > Let's pretend I'm Amara. This is Biscuit, my dog, and this is Pepper, my cat. What do pet owners need to do?
+- **warn** uk-word `conversation.rolePlay.turns[0].partner.en` — "Biscuit" → cookie(s)  
+  > Let's pretend I'm Amara. This is Biscuit, my dog, and this is Pepper, my cat. What do pet owners need to do?
+- **warn** uk-word `conversation.rolePlay.turns[1].answers[1].reply.en` — "Biscuit" → cookie(s)  
+  > My dad and I! We walk Biscuit every morning.
+- **warn** uk-word `conversation.rolePlay.turns[2].answers[1].reply.en` — "Biscuit" → cookie(s)  
+  > Exercise is important for dogs. Biscuit loves his walks!
+- **warn** uk-word `conversation.rolePlay.closing.en` — "Biscuit" → cookie(s)  
+  > What a responsible council! Biscuit and Pepper say thank you!
 - **warn** punctuation `teacher.segments[0].slide.items[0]` — "…" → "..."  
   > We Are Responsible For…
 - **warn** uk-word `teacher.segments[6].say` — "Biscuit" → cookie(s)  
@@ -1233,6 +1241,7 @@
   > Hi, team! Last time, we took care of Biscuit and Pepper. Today, Olive asks a new question. What jobs do you do at home?
 - **warn** uk-word `teacher.segments[0].subtitleEn` — "Biscuit" → cookie(s)  
   > Hi, team! Last time, we took care of Biscuit and Pepper. Today, Olive asks a new question. What jobs do you do at home?
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L1036 — I Suggest That We…
 - **warn** punctuation `title` — "…" → "..."  
@@ -1243,11 +1252,9 @@
 ### L1040 — Children's Proposal
 - **info** contraction `conversation.aiTask.starterEn` — "What is" → "what's"?
 
-### L1050 — World 35 Grand Review
-- **info** contraction `conversation.aiTask.starterEn` — "What is" → "what's"?
-
 ### L1051 — Down to Deep Sea City
 - **info** contraction `conversation.lines[1].en` — "it is" → "it's"?
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L1054 — Life Under Pressure
 - **info** stiff-phrase `teacherScript` — "very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
@@ -1258,6 +1265,7 @@
   > Whiteboard. A big white board you write on with a marker. Squeak, squeak! Whiteboard!
 - **warn** wasei-eigo `teacher.segments[5].subtitleEn` — "white board" → whiteboard  
   > Whiteboard. A big white board you write on with a marker. Squeak, squeak! Whiteboard!
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
 
 ### L1062 — The Main Point Is…
 - **warn** punctuation `title` — "…" → "..."  
@@ -1277,9 +1285,11 @@
   > Today, I'd Like to Talk About…
 - **warn** punctuation `teacher.segments[0].slide.items[0]` — "…" → "..."  
   > Today, I'd Like to Talk About…
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
 ### L1067 — First, Second, Finally
 - **info** contraction `conversation.lines[5].en` — "it is" → "it's"?
+- **info** lets-overuse `(lesson)` — 9 "Let's" in one lesson (aim ≤ 3)
 
 ### L1070 — Practice Presentation
 - **info** stiff-phrase `teacherScript` — "very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
@@ -1291,6 +1301,7 @@
   > I'm Not Sure, But…
 - **warn** punctuation `teacher.segments[0].slide.items[0]` — "…" → "..."  
   > I'm Not Sure, But…
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
 
 ### L1073 — Asking Good Questions
 - **info** stiff-phrase `teacher.segments[4].say` — "Very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
@@ -1313,10 +1324,13 @@
   > At the Coral Library, Mr. Oswin puts three sources on the table, very, very slowly. Haru reads. Source A says the squid was twelve meters l…
 - **info** stiff-phrase `teacher.segments[6].subtitleEn` — "very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
   > At the Coral Library, Mr. Oswin puts three sources on the table, very, very slowly. Haru reads. Source A says the squid was twelve meters l…
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
 ### L1078 — My Presentation Script
 - **warn** stiff-phrase `conversation.lines[2].en` — "very, very, very" → really ~ / super ~ / so ~  
   > Next, lanternfish are very, very, very cute!
+- **warn** stiff-phrase `conversation.rolePlay.turns[1].partner.en` — "very, very, very" → really ~ / super ~ / so ~  
+  > Here's my next line. Lanternfish are very, very, very cute! What do you think?
 - **warn** stiff-phrase `teacher.segments[7].say` — "very, very, very" → really ~ / super ~ / so ~  
   > Birimo adds, Next, lanternfish are very, very, very cute! Kiko laughs. That's not a fact, Birimo. How can we make it better?
 - **warn** stiff-phrase `teacher.segments[7].subtitleEn` — "very, very, very" → really ~ / super ~ / so ~  
@@ -1331,6 +1345,8 @@
   > Hello, everyone! Last time, we said, We need to protect the places where these animals live. Today, it's time to write our presentation scr…
 - **info** stiff-phrase `conversation.lines[2].en` — "very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
   > Next, lanternfish are very, very, very cute!
+- **info** stiff-phrase `conversation.rolePlay.turns[1].partner.en` — "very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
+  > Here's my next line. Lanternfish are very, very, very cute! What do you think?
 - **info** stiff-phrase `teacher.segments[7].say` — "very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
   > Birimo adds, Next, lanternfish are very, very, very cute! Kiko laughs. That's not a fact, Birimo. How can we make it better?
 - **info** stiff-phrase `teacher.segments[7].subtitleEn` — "very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
@@ -1341,25 +1357,28 @@
   > Quiz time! Which is better for a script? A, Lanternfish are very, very, very cute! B, Many lanternfish swim up toward the surface at night …
 - **info** stiff-phrase `teacher.segments[19].subtitleEn` — "very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
   > Quiz time! Which is better for a script? A, Lanternfish are very, very, very cute! B, Many lanternfish swim up toward the surface at night …
-- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+- **info** lets-overuse `(lesson)` — 11 "Let's" in one lesson (aim ≤ 3)
 
 ### L1081 — The Labyrinth of Tales
 - **info** stiff-phrase `teacher.segments[8].say` — "very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
   > Sound time! Stories use strong verbs that show how. Whisper. Speak very, very quietly. It starts with w-h, but it sounds like w. Whisper.
 - **info** stiff-phrase `teacher.segments[8].subtitleEn` — "very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
   > Sound time! Stories use strong verbs that show how. Whisper. Speak very, very quietly. It starts with w-h, but it sounds like w. Whisper.
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L1082 — The Clever Rabbit
 - **info** stiff-phrase `teacher.segments[9].say` — "very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
   > Glance. Look very, very quickly. Much faster than look! Glance left. Glance right. Your turn! Gasp. Stumble. Glance.
 - **info** stiff-phrase `teacher.segments[9].subtitleEn` — "very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
   > Glance. Look very, very quickly. Much faster than look! Glance left. Glance right. Your turn! Gasp. Stumble. Glance.
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
 ### L1085 — What's the Lesson?
 - **info** stiff-phrase `teacher.segments[9].say` — "Very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
   > Sound time! Let's review. Whisper. Very, very quiet. W-h sounds like w. Gasp. Oh! A quick breath, because you're surprised.
 - **info** stiff-phrase `teacher.segments[9].subtitleEn` — "Very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
   > Sound time! Let's review. Whisper. Very, very quiet. W-h sounds like w. Gasp. Oh! A quick breath, because you're surprised.
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L1091 — If I Were a Dragon
 - **warn** punctuation `teacher.segments[9].subtitleEn` — "…" → "..."  
@@ -1403,6 +1422,7 @@
   > came …
 - **warn** punctuation `teacher.segments[10].slide.items[1]` — "…" → "..."  
   > sat …
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L1094 — She Had Never Seen the Sea
 - **warn** punctuation `teacher.segments[9].subtitleEn` — "…" → "..."  
@@ -1421,6 +1441,8 @@
   > If I had three wishes, I would ask for a flying bike, a library in my room and a sunny day for everyone.
 - **warn** sentence-length `conversation.lines[1].en` — 23 words > 22 (stage 5): "If I had three wishes, I would ask for a flying bike, a library in my room and …"  
   > If I had three wishes, I would ask for a flying bike, a library in my room and a sunny day for everyone.
+- **warn** sentence-length `conversation.rolePlay.turns[0].answers[0].en` — 23 words > 22 (stage 5): "If I had three wishes, I would ask for a flying bike, a library in my room and …"  
+  > If I had three wishes, I would ask for a flying bike, a library in my room and a sunny day for everyone.
 - **warn** punctuation `teacher.segments[9].subtitleEn` — "…" → "..."  
   > Sound review! The story pause. Small and slow, then big! Inside was … a tiny dragon!
 - **warn** punctuation `teacher.segments[9].slide.items[0]` — "…" → "..."  
@@ -1430,7 +1452,7 @@
 ### L1100 — Lesson 1100 Story Party
 - **warn** punctuation `teacher.segments[9].subtitleEn` — "…" → "..."  
   > Sound review! Bravely. Brave plus l y. Now the story pause. At the bottom of the well, she found … a golden key! Small and slow, then big!
-- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+- **info** lets-overuse `(lesson)` — 9 "Let's" in one lesson (aim ≤ 3)
 
 ### L1101 — Telling a Story Aloud
 - **warn** punctuation `teacher.segments[17].subtitleEn` — "…" → "..."  
@@ -1457,7 +1479,6 @@
 ### L1108 — My Final Story
 - **warn** punctuation `teacher.segments[10].subtitleEn` — "…" → "..."  
   > Story pause! He reached into his pocket and pulled out… a glowing stone! Your turn! Grin. Drip. Proudly. Sleep like a log.
-- **info** contraction `conversation.aiTask.starterEn` — "What is" → "what's"?
 
 ### L1109 — Labyrinth of Tales Review
 - **warn** punctuation `teacher.segments[10].subtitleEn` — "…" → "..."  
@@ -2674,14 +2695,80 @@
 ### L1020 — World 34 Grand Review
 - **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
+### L1025 — School Rules Discussion
+- **info** lets-overuse `(lesson)` — 7 "Let's" in one lesson (aim ≤ 3)
+
+### L1028 — Standing Up for a Friend
+- **info** lets-overuse `(lesson)` — 7 "Let's" in one lesson (aim ≤ 3)
+
+### L1030 — Kindness Campaign
+- **info** lets-overuse `(lesson)` — 7 "Let's" in one lesson (aim ≤ 3)
+
 ### L1037 — How About Making a Map?
+- **info** lets-overuse `(lesson)` — 10 "Let's" in one lesson (aim ≤ 3)
+
+### L1038 — Let's Find a Compromise
+- **info** lets-overuse `(lesson)` — 7 "Let's" in one lesson (aim ≤ 3)
+
+### L1039 — Vote and Report
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L1041 — Animals and Us
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L1043 — Stage 4 Review: Opinions
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L1047 — My Proposal Letter
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L1048 — Final Debate Practice
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L1049 — Hall of Wisdom Review
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L1059 — Is This Website Reliable?
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L1064 — Notes, Not Sentences
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L1069 — In Conclusion
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L1075 — Q&A Session
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L1077 — Protecting the Deep Sea
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L1079 — Deep Sea City Review
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L1083 — Why the Moon Changes
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L1084 — Tales from Many Lands
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L1088 — As Brave as a Lion
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L1089 — Crash! Splash! Creak!
+- **info** lets-overuse `(lesson)` — 8 "Let's" in one lesson (aim ≤ 3)
+
+### L1096 — Planning My Story
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L1098 — The Turning Point
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
 ### L1168 — A Message to the World
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ## 書きかたの ゆれ（はんい ぜんたい）
-- "riko" ×229 (L0003, L0012, L0014, …) vs "r-I-K-O" ×2 (L0182, L0185)
+- "riko" ×252 (L0003, L0012, L0014, …) vs "r-I-K-O" ×2 (L0182, L0185)
 - "thank you" ×54 (L0007, L0010, L0019, …) vs "thank-you" ×1 (L0569)
 - "hmm. Yes, I do" ×1 (L0020) vs "hmm. yes, I do" ×1 (L0088)
 - "oh. There it is. Thanks" ×2 (L0060, L0424) vs "oh, there it is. Thanks" ×1 (L0371)
@@ -2711,4 +2798,5 @@
 - "stem" ×2 (L0682, L0938) vs "STEM" ×2 (L0889, L0898)
 - "take a deep breath. In and out" ×1 (L0773) vs "take a deep breath, in and out" ×1 (L1113)
 - "sure. Go ahead" ×1 (L0833) vs "sure, go ahead" ×1 (L0853)
+- "yes. Thank you" ×1 (L0998) vs "yes, thank you" ×1 (L1071)
 - "put your hand on your heart and say thank you" ×2 (L1112, L1169) vs "put your hand on your heart and say, Thank you" ×1 (L1010)

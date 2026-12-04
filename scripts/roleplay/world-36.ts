@@ -182,7 +182,7 @@ export const WORLD_36: LessonRolePlay[] = [
   ], ["What a great interview! Now let's go find those squid books!", "すてきな インタビュー だったね！ さあ、イカの ほんを さがしに いこう！"]),
 
   L(1058, "riko", [
-    T("Let's pretend I'm Mr. Oswin. Hello, young one! Did you find something interesting in my library?", "わたしは オズウィンさんって ことに しよう。やあ、わかいの！ わしの としょかんで なにか おもしろい ものは みつかったかな？", [
+    T("Let's pretend I'm Mr. Oswin. Hello, young one! What did you find in my library today?", "わたしは オズウィンさんって ことに しよう。やあ、わかいの！ きょうは わしの としょかんで なにを みつけたかな？", [
       ["Yes! According to this book, lanternfish swim up at night to eat.", "うん！ この ほんに よると、ハダカイワシは よるに えさを たべに うえへ およいで いくんだって。", "Ho ho! That's a wonderful fact.", "ほっほっ！ すばらしい はなしじゃ。"],
       ["Yes! According to this book, lanternfish swim up at night to eat. Isn't that cool?", "うん！ この ほんに よると、ハダカイワシは よるに えさを たべに うえへ およいで いくんだって。すごいでしょ？", "Very cool! They swim a long way.", "とても すごいね！ ながい みちのりを およぐんじゃ。"],
     ]),

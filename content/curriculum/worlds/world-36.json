@@ -148,12 +148,173 @@
         ],
         "aiTask": {
           "goalJa": "キコが ルミの やくを するよ。ルミと しんかいの都で はじめて 話そう。This is the place where ～. で 見た 場所を せつめい しよう。ルミが「What did you see there?」と きいたら くわしく こたえよう。6 かい いじょう やりとり しよう。ほんとうの なまえや じゅうしょは いわなくて いいよ（ものがたりの なまえで いいよ）",
-          "starterEn": "Let's pretend I'm Lumi. Welcome to Deep Sea City! What did you see through the porthole on your way down? Which place in our city do you want to visit first?",
+          "starterEn": "Let's pretend I'm Lumi, a little lanternfish. I'm swimming next to your submarine! Hi! What can you see through the porthole?",
           "targetExpressions": [
             "This is the place where light never reaches.",
             "What can you see through the porthole? ― Everything is getting darker!",
             "Welcome to Deep Sea City! ― Wow, it's like a city of glass!"
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Lumi, a little lanternfish. I'm swimming next to your submarine! Hi! What can you see through the porthole?",
+                "ja": "わたしは ちいさな ハダカイワシの ルミって ことに しよう。きみたちの せんすいていの よこを およいで いるの！ やあ！ まるい まどから なにが みえる？"
+              },
+              "answers": [
+                {
+                  "en": "Everything is getting darker!",
+                  "ja": "どんどん くらく なって いくよ！",
+                  "reply": {
+                    "en": "That's right. We're going deeper and deeper.",
+                    "ja": "そうなの。どんどん ふかく もぐって いるのよ。"
+                  }
+                },
+                {
+                  "en": "Hi, Lumi! Everything is getting darker! I can see you, too!",
+                  "ja": "やあ、ルミ！ どんどん くらく なって いくよ！ きみも みえるよ！",
+                  "reply": {
+                    "en": "Ha ha! My blue spots are easy to see in the dark.",
+                    "ja": "あはは！ わたしの あおい てんは くらやみで よく みえるでしょ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Do you know why it's so dark down here?",
+                "ja": "ここが どうして こんなに くらいか しってる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! This is the place where light never reaches.",
+                  "ja": "うん！ ここは ひかりが けっして とどかない ばしょ なんだ。",
+                  "reply": {
+                    "en": "Exactly! Below about 1,000 meters, it's completely dark.",
+                    "ja": "そのとおり！ 1000メートルより ふかい ところは まっくらなの。"
+                  }
+                },
+                {
+                  "en": "Yes. Sunlight can't reach this deep. This is the place where light never reaches.",
+                  "ja": "うん。ひの ひかりは こんなに ふかくまで とどかない。ここは ひかりが けっして とどかない ばしょ なんだ。",
+                  "reply": {
+                    "en": "You know a lot! There's no sunlight at all down here.",
+                    "ja": "よく しってるね！ ここには ひの ひかりが まったく ないの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look down! Can you see the soft blue lights? We're here! Welcome to Deep Sea City!",
+                "ja": "したを みて！ やさしい あおい ひかりが みえる？ ついたよ！ しんかいの みやこへ ようこそ！"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Wow, it's like a city of glass!",
+                  "ja": "うん！ わあ、ガラスの まち みたい！",
+                  "reply": {
+                    "en": "Yes! The domes are full of air, so you can breathe inside.",
+                    "ja": "そう！ ドームの なかは くうきで いっぱい だから、いきが できるのよ。"
+                  }
+                },
+                {
+                  "en": "Yes, I can! Thank you! It's like a city of glass!",
+                  "ja": "うん、みえる！ ありがとう！ ガラスの まち みたい！",
+                  "reply": {
+                    "en": "You're welcome! You can breathe inside the domes, too.",
+                    "ja": "どういたしまして！ ドームの なかでは いきも できるのよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "You came all the way from the surface! What did you see there?",
+                "ja": "うみの うえから ずっと きたのね！ そこで なにを みたの？"
+              },
+              "answers": [
+                {
+                  "en": "I saw blue water and lots of little fish.",
+                  "ja": "あおい みずと ちいさな さかなを たくさん みたよ。",
+                  "reply": {
+                    "en": "The sunny sea! I've never seen it. Lucky you!",
+                    "ja": "ひの あたる うみ！ わたし、みた ことが ないの。いいなあ！"
+                  }
+                },
+                {
+                  "en": "I saw a big sea turtle. It was swimming near the surface!",
+                  "ja": "おおきな ウミガメを みたよ。うみの うえの ほうを およいで いたの！",
+                  "reply": {
+                    "en": "A sea turtle! Mr. Oswin is a turtle, too. You'll meet him soon!",
+                    "ja": "ウミガメ！ オズウィンさんも カメなの。もうすぐ あえるわよ！"
+                  }
+                },
+                {
+                  "en": "I saw 〇〇.",
+                  "ja": "〇〇 を みたよ。",
+                  "reply": {
+                    "en": "Wow! What a fun trip!",
+                    "ja": "わあ！ たのしい たび だったのね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Lumi, and I'm a visitor in a submarine. Hello! I'm going down, down, down!",
+                "ja": "こんどは こうたい！ きみが ルミで、わたしが せんすいていに のった おきゃくさん。こんにちは！ どんどん もぐって いくよ！"
+              },
+              "answers": [
+                {
+                  "en": "Hello! What can you see through the porthole?",
+                  "ja": "こんにちは！ まるい まどから なにが みえる？",
+                  "reply": {
+                    "en": "Everything is getting darker! Oh, I can see you!",
+                    "ja": "どんどん くらく なって いくよ！ あっ、きみが みえる！"
+                  }
+                },
+                {
+                  "en": "Hi! I'm swimming next to you! What can you see through the porthole?",
+                  "ja": "やあ！ きみの よこを およいで いるよ！ まるい まどから なにが みえる？",
+                  "reply": {
+                    "en": "Everything is getting darker! But I can see your blue spots!",
+                    "ja": "どんどん くらく なって いくよ！ でも きみの あおい てんが みえる！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "The submarine just stopped! Wow, look at those domes!",
+                "ja": "せんすいていが とまった！ わあ、あの ドームを みて！"
+              },
+              "answers": [
+                {
+                  "en": "Welcome to Deep Sea City!",
+                  "ja": "しんかいの みやこへ ようこそ！",
+                  "reply": {
+                    "en": "Thank you! Wow, it's like a city of glass!",
+                    "ja": "ありがとう！ わあ、ガラスの まち みたい！"
+                  }
+                },
+                {
+                  "en": "Welcome to Deep Sea City! This is the place where light never reaches.",
+                  "ja": "しんかいの みやこへ ようこそ！ ここは ひかりが けっして とどかない ばしょ なの。",
+                  "reply": {
+                    "en": "No light at all? But the domes are glowing! It's so beautiful!",
+                    "ja": "ひかりが ぜんぜん ないの？ でも ドームが ひかってる！ すごく きれい！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thank you, Lumi! Let's explore Deep Sea City together!",
+            "ja": "ありがとう、ルミ！ いっしょに しんかいの みやこを たんけん しよう！"
+          }
         }
       },
       "recap": {
@@ -641,12 +802,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが ルミの やくを するよ。ルミと 水族館の まどを 見ながら 話そう。Some deep-sea fish make their own light. を つかい、ルミが「Why do they glow?」と きいたら to ～ で 理由を 言おう。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm Lumi. Welcome to the aquarium hall! Look at all these tiny lights in the dark. Which glowing creature do you like best? Why do you think it glows?",
+          "starterEn": "Let's pretend I'm Lumi. Welcome to the aquarium hall! Look through the big windows. What can you see?",
           "targetExpressions": [
             "Some deep-sea fish make their own light.",
             "Why do they glow? ― To find food, to hide, and to talk to each other.",
             "Look at that fish! ― No way! It has a glowing lure on its head!"
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Lumi. Welcome to the aquarium hall! Look through the big windows. What can you see?",
+                "ja": "ぼくは ルミって ことに しよう。すいぞくかんの ホールへ ようこそ！ おおきな まどから のぞいて みて。なにが みえる？"
+              },
+              "answers": [
+                {
+                  "en": "Wow! Some deep-sea fish make their own light.",
+                  "ja": "わあ！ しんかいの さかなには じぶんで ひかりを つくる ものが いるんだ。",
+                  "reply": {
+                    "en": "That's right! My blue spots glow, too. Blink, blink!",
+                    "ja": "そのとおり！ ぼくの あおい てんも ひかるよ。ピカッ、ピカッ！"
+                  }
+                },
+                {
+                  "en": "So many glowing fish! Some deep-sea fish make their own light.",
+                  "ja": "ひかる さかなが いっぱい！ しんかいの さかなには じぶんで ひかりを つくる ものが いるんだ。",
+                  "reply": {
+                    "en": "Yes! They're like tiny stars in the dark.",
+                    "ja": "そう！ くらやみの なかの ちいさな ほし みたいでしょ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why do they glow? Just to look pretty?",
+                "ja": "どうして ひかるの？ きれいに みせる ため だけ？"
+              },
+              "answers": [
+                {
+                  "en": "Not only that. They glow to find food, to hide, and to talk to each other.",
+                  "ja": "それ だけじゃ ないよ。えさを みつける ため、かくれる ため、それから おたがいに はなす ために ひかるんだ。",
+                  "reply": {
+                    "en": "To talk? Wow, I didn't know that!",
+                    "ja": "はなす ため？ わあ、しらなかった！"
+                  }
+                },
+                {
+                  "en": "No! To find food, to hide, and to talk to each other. The sign says so.",
+                  "ja": "ちがうよ！ えさを みつける ため、かくれる ため、おたがいに はなす ため。かんばんに そう かいて あるよ。",
+                  "reply": {
+                    "en": "Good reading! So the lights have jobs!",
+                    "ja": "よく よんだね！ ひかりには しごとが あるんだ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Lumi, and I'm a visitor. Look at all these glowing fish! Ask me a question!",
+                "ja": "こんどは こうたい！ きみが ルミで、ぼくが おきゃくさん。ひかる さかなが いっぱい！ ぼくに しつもん して！"
+              },
+              "answers": [
+                {
+                  "en": "Why do they glow?",
+                  "ja": "どうして ひかるの？",
+                  "reply": {
+                    "en": "To find food, to hide, and to talk to each other!",
+                    "ja": "えさを みつける ため、かくれる ため、おたがいに はなす ため！"
+                  }
+                },
+                {
+                  "en": "Look at all the lights! Why do they glow?",
+                  "ja": "ひかりが いっぱい！ どうして ひかるの？",
+                  "reply": {
+                    "en": "Let me think. To find food, to hide, and to talk to each other!",
+                    "ja": "えーと。えさを みつける ため、かくれる ため、おたがいに はなす ため！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! I'm Lumi again. Now look over there, near the rocks!",
+                "ja": "また こうたい！ ぼくが ルミに もどるね。こんどは あそこ、いわの ちかくを みて！"
+              },
+              "answers": [
+                {
+                  "en": "Look at that fish!",
+                  "ja": "あの さかなを みて！",
+                  "reply": {
+                    "en": "Oh, that's an anglerfish!",
+                    "ja": "あっ、あれは チョウチンアンコウ だよ！"
+                  }
+                },
+                {
+                  "en": "Look at that fish! It's so big!",
+                  "ja": "あの さかなを みて！ すごく おおきい！",
+                  "reply": {
+                    "en": "Yes! That's an anglerfish!",
+                    "ja": "そう！ あれは チョウチンアンコウ だよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look closely at its head!",
+                "ja": "あたまを よく みて！"
+              },
+              "answers": [
+                {
+                  "en": "No way! It has a glowing lure on its head!",
+                  "ja": "ええっ！ あたまに ひかる ルアーが ついてる！",
+                  "reply": {
+                    "en": "Yes! The light attracts small fish. So clever!",
+                    "ja": "そう！ その ひかりで ちいさな さかなを よせるんだ。かしこいね！"
+                  }
+                },
+                {
+                  "en": "No way! It has a glowing lure on its head! It's like a fishing rod!",
+                  "ja": "ええっ！ あたまに ひかる ルアーが ついてる！ つりざお みたい！",
+                  "reply": {
+                    "en": "Exactly! It uses light like a fishing rod.",
+                    "ja": "そのとおり！ ひかりを つりざお みたいに つかうんだ。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Blink, blink! That means thank you! Come back to the aquarium hall soon!",
+            "ja": "ピカッ、ピカッ！ ありがとうって いみ だよ！ また すいぞくかんの ホールに きてね！"
+          }
         }
       },
       "recap": {
@@ -1134,12 +1424,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルが ヴェイル博士の やくを するよ。ヴェイル博士と 深さの 表を 見ながら 話そう。The reason why ～ is that ～. で 理由を せつめい しよう。博士が「How do you know?」と きいたら どこで 知ったか（表・かんばん など）こたえよう。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm Dr. Vale. Look at this tall depth chart. Near the surface, the water is bright blue, but outside our window it's black. Why do you think it's so dark down here?",
+          "starterEn": "Let's pretend I'm Dr. Vale. Welcome to the observation room! Look out the window. Why is it so dark outside?",
           "targetExpressions": [
             "The reason why it's dark is that sunlight can't reach this deep.",
             "How far does sunlight reach? ― Bright sunlight reaches only the top 200 meters.",
             "What's it like below 1,000 meters? ― It's completely dark and very cold."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Dr. Vale. Welcome to the observation room! Look out the window. Why is it so dark outside?",
+                "ja": "ぼくは ヴェイルはかせって ことに しよう。みはらしの へやへ ようこそ！ まどの そとを みて。そとは どうして こんなに くらいのかな？"
+              },
+              "answers": [
+                {
+                  "en": "The reason why it's dark is that sunlight can't reach this deep.",
+                  "ja": "くらい りゆうは、ひの ひかりが こんなに ふかくまで とどかない から です。",
+                  "reply": {
+                    "en": "Excellent! That's the right reason.",
+                    "ja": "すばらしい！ ただしい りゆう ですね。"
+                  }
+                },
+                {
+                  "en": "I think the reason why it's dark is that sunlight can't reach this deep.",
+                  "ja": "くらい りゆうは、ひの ひかりが こんなに ふかくまで とどかない から だと おもいます。",
+                  "reply": {
+                    "en": "Great thinking! You're right.",
+                    "ja": "よく かんがえたね！ そのとおり。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How do you know?",
+                "ja": "どうして わかったの？"
+              },
+              "answers": [
+                {
+                  "en": "The depth chart says so.",
+                  "ja": "ふかさの ひょうに そう かいて ある から です。",
+                  "reply": {
+                    "en": "Good! Charts are great sources.",
+                    "ja": "いいね！ ひょうは いい じょうほうげん だよ。"
+                  }
+                },
+                {
+                  "en": "I read it on a sign in the hall.",
+                  "ja": "ホールの かんばんで よみました。",
+                  "reply": {
+                    "en": "Nice! Signs can teach us a lot.",
+                    "ja": "いいね！ かんばんからも たくさん まなべるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's read the chart together. How far does sunlight reach?",
+                "ja": "じゃあ、いっしょに ひょうを よもう。ひの ひかりは どこまで とどくのかな？"
+              },
+              "answers": [
+                {
+                  "en": "Bright sunlight reaches only the top 200 meters.",
+                  "ja": "あかるい ひの ひかりが とどくのは、うえの 200メートル だけ です。",
+                  "reply": {
+                    "en": "Right! And we're at 3,800 meters.",
+                    "ja": "そのとおり！ そして ここは 3800メートル。"
+                  }
+                },
+                {
+                  "en": "Let me see. Bright sunlight reaches only the top 200 meters.",
+                  "ja": "えーと。あかるい ひの ひかりが とどくのは、うえの 200メートル だけ です。",
+                  "reply": {
+                    "en": "Good reading! We're much deeper than that.",
+                    "ja": "よく よめたね！ ここは それより ずっと ふかいんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So what's it like below 1,000 meters?",
+                "ja": "じゃあ、1000メートルより ふかい ところは どんな ようす？"
+              },
+              "answers": [
+                {
+                  "en": "It's completely dark and very cold.",
+                  "ja": "まっくらで、とても つめたい です。",
+                  "reply": {
+                    "en": "Yes! The water is about 2 to 4 degrees.",
+                    "ja": "そう！ みずは 2どから 4どくらい なんだ。"
+                  }
+                },
+                {
+                  "en": "It's completely dark and very cold. I'm glad we're inside!",
+                  "ja": "まっくらで、とても つめたい です。なかに いて よかった！",
+                  "reply": {
+                    "en": "Ha ha! Yes, the domes are warm inside.",
+                    "ja": "あはは！ そうだね、ドームの なかは あたたかいよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now it's your turn. Ask me about the chart!",
+                "ja": "こんどは きみの ばん。ひょうの ことを ぼくに きいて！"
+              },
+              "answers": [
+                {
+                  "en": "How far does sunlight reach?",
+                  "ja": "ひの ひかりは どこまで とどくの？",
+                  "reply": {
+                    "en": "Bright sunlight reaches only the top 200 meters. Great question!",
+                    "ja": "あかるい ひの ひかりは うえの 200メートル だけ。いい しつもん！"
+                  }
+                },
+                {
+                  "en": "What's it like below 1,000 meters?",
+                  "ja": "1000メートルより ふかい ところは どんな ようす？",
+                  "reply": {
+                    "en": "It's completely dark and very cold. Great question!",
+                    "ja": "まっくらで、とても つめたいんだ。いい しつもん！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "You read the chart like a real scientist! The deep sea is full of secrets.",
+            "ja": "ほんものの かがくしゃ みたいに ひょうが よめたね！ しんかいは ひみつで いっぱい だよ。"
+          }
         }
       },
       "recap": {
@@ -1643,12 +2062,141 @@
         ],
         "aiTask": {
           "goalJa": "リコが ヴェイル博士の やくを するよ。ヴェイル博士と 水圧の ふしぎに ついて 話そう。Deep-sea animals have special bodies. を つかい、博士が「Why don't they get crushed?」と きいたら Because ～. で こたえよう。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm Dr. Vale. Down here, the water pushes very hard on everything. But look, that little fish is swimming happily! How do you think deep-sea animals live under so much pressure?",
+          "starterEn": "Let's pretend I'm Dr. Vale. Here's my research card about pressure. What does pressure do?",
           "targetExpressions": [
             "Deep-sea animals have special bodies.",
             "What does pressure do? ― The water pushes harder and harder as you go deeper.",
             "Why don't they get crushed? ― Because many of them have soft bodies and no air sacs."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Dr. Vale. Here's my research card about pressure. What does pressure do?",
+                "ja": "わたしは ヴェイルはかせって ことに しよう。これが すいあつの けんきゅう カードよ。すいあつって どう はたらくの？"
+              },
+              "answers": [
+                {
+                  "en": "The water pushes harder and harder as you go deeper.",
+                  "ja": "ふかく もぐるほど、みずが どんどん つよく おすんです。",
+                  "reply": {
+                    "en": "Right! At 4,000 meters, it pushes about 400 times harder than at the surface.",
+                    "ja": "そのとおり！ 4000メートルでは、うみの ひょうめんより やく 400ばいも つよく おすの。"
+                  }
+                },
+                {
+                  "en": "It means the water pushes harder and harder as you go deeper.",
+                  "ja": "ふかく もぐるほど、みずが どんどん つよく おすって ことです。",
+                  "reply": {
+                    "en": "Exactly! It pushes about 400 times harder at 4,000 meters.",
+                    "ja": "そのとおり！ 4000メートルでは やく 400ばいよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So how do fish live out there?",
+                "ja": "じゃあ、さかなは そとで どうやって くらして いるのかしら？"
+              },
+              "answers": [
+                {
+                  "en": "Deep-sea animals have special bodies.",
+                  "ja": "しんかいの いきものは とくべつな からだを して いるんです。",
+                  "reply": {
+                    "en": "That's right! Let's look at the card.",
+                    "ja": "そのとおり！ カードを みて みましょう。"
+                  }
+                },
+                {
+                  "en": "I know! Deep-sea animals have special bodies.",
+                  "ja": "しってる！ しんかいの いきものは とくべつな からだを して いるんだ。",
+                  "reply": {
+                    "en": "Wonderful! You know a lot.",
+                    "ja": "すばらしい！ よく しってるわね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why don't they get crushed?",
+                "ja": "どうして つぶれないの？"
+              },
+              "answers": [
+                {
+                  "en": "Because many of them have soft bodies and no air sacs.",
+                  "ja": "おおくは からだが やわらかくて、くうきの ふくろが ない から です。",
+                  "reply": {
+                    "en": "Excellent! So the pressure doesn't crush them.",
+                    "ja": "すばらしい！ だから すいあつで つぶれないのね。"
+                  }
+                },
+                {
+                  "en": "Because many of them have soft bodies and no air sacs. The card says so.",
+                  "ja": "おおくは からだが やわらかくて、くうきの ふくろが ない から です。カードに そう かいて あります。",
+                  "reply": {
+                    "en": "Good reading! The card is a great source.",
+                    "ja": "よく よめたわね！ カードは いい じょうほうげんよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Some of them have really big eyes. Why do you think they have big eyes?",
+                "ja": "なかには とても おおきな めを もつ ものも いるの。どうして だと おもう？"
+              },
+              "answers": [
+                {
+                  "en": "I think big eyes help them catch tiny bits of light.",
+                  "ja": "おおきな めは、ちいさな ひかりを とらえるのに やくだつと おもう。",
+                  "reply": {
+                    "en": "Great thinking! It's so dark down here.",
+                    "ja": "よく かんがえたわね！ ここは とても くらいもの。"
+                  }
+                },
+                {
+                  "en": "Because it's so dark down here.",
+                  "ja": "ここは とても くらい から。",
+                  "reply": {
+                    "en": "Yes! Big eyes catch tiny bits of light.",
+                    "ja": "そう！ おおきな めは ちいさな ひかりを とらえるの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Dr. Vale, and I'm your student. Give me a quiz!",
+                "ja": "こんどは こうたい！ きみが ヴェイルはかせで、わたしが せいと。わたしに クイズを だして！"
+              },
+              "answers": [
+                {
+                  "en": "What does pressure do?",
+                  "ja": "すいあつって どう はたらくの？",
+                  "reply": {
+                    "en": "The water pushes harder and harder as you go deeper!",
+                    "ja": "ふかく もぐるほど、みずが どんどん つよく おすの！"
+                  }
+                },
+                {
+                  "en": "Why don't they get crushed?",
+                  "ja": "どうして つぶれないの？",
+                  "reply": {
+                    "en": "Because many of them have soft bodies and no air sacs!",
+                    "ja": "おおくは からだが やわらかくて、くうきの ふくろが ない から！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a great quiz! Now let's go see the dumbo octopus. Flap, flap!",
+            "ja": "すてきな クイズ だった！ さあ、ダンボ・オクトパスを みに いこう。パタパタ！"
+          }
         }
       },
       "recap": {
@@ -2163,12 +2711,165 @@
         ],
         "aiTask": {
           "goalJa": "キコが ルミの やくを するよ。ルミに 深海の おどろきの 事実を しょうかい しよう。One amazing fact is that ～. を つかい、ルミが「Where did you find that?」と きいたら どこで 知ったか こたえよう。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm Lumi. Welcome to the Wonder Talk! I love amazing facts about the deep sea. Can you tell me one? And where did you find it?",
+          "starterEn": "Let's pretend I'm Lumi. Welcome to the Deep Sea Wonder Talk in the garden dome! Do you have an amazing fact for me?",
           "targetExpressions": [
             "One amazing fact is that giant squid have eyes as big as plates.",
             "Another amazing fact is that some fish make their own light. ― That's so cool!",
             "Where did you find that? ― I read it on a sign in the aquarium hall."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Lumi. Welcome to the Deep Sea Wonder Talk in the garden dome! Do you have an amazing fact for me?",
+                "ja": "わたしは ルミって ことに しよう。にわの ドームの しんかい ふしぎ トークへ ようこそ！ わたしに おどろきの はなしを おしえて くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! One amazing fact is that giant squid have eyes as big as plates.",
+                  "ja": "うん！ おどろきの はなしの 1つは、ダイオウイカの めが おさらくらい おおきい ことだよ。",
+                  "reply": {
+                    "en": "As big as plates? Wow!",
+                    "ja": "おさらくらい？ わあ！"
+                  }
+                },
+                {
+                  "en": "Yes! One amazing fact is that giant squid have eyes as big as plates. They're about 27 centimeters across!",
+                  "ja": "うん！ おどろきの はなしの 1つは、ダイオウイカの めが おさらくらい おおきい ことだよ。やく 27センチも あるんだ！",
+                  "reply": {
+                    "en": "Twenty-seven centimeters? That's bigger than my whole body!",
+                    "ja": "27センチ？ わたしの からだ ぜんぶより おおきい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Where did you find that?",
+                "ja": "それ、どこで しったの？"
+              },
+              "answers": [
+                {
+                  "en": "I read it on a sign in the aquarium hall.",
+                  "ja": "すいぞくかんの ホールの かんばんで よんだんだ。",
+                  "reply": {
+                    "en": "The aquarium hall! My cousins live there.",
+                    "ja": "すいぞくかんの ホール！ わたしの いとこたちが すんで いるの。"
+                  }
+                },
+                {
+                  "en": "I read it on a sign in the aquarium hall. It had a picture, too.",
+                  "ja": "すいぞくかんの ホールの かんばんで よんだんだ。えも あったよ。",
+                  "reply": {
+                    "en": "A picture! Then it's easy to remember.",
+                    "ja": "えが あったの！ それなら おぼえやすいね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Do you have another fact?",
+                "ja": "ほかにも はなしは ある？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Another amazing fact is that some fish make their own light.",
+                  "ja": "うん！ もう 1つの おどろきの はなしは、じぶんで ひかりを つくる さかなが いる ことだよ。",
+                  "reply": {
+                    "en": "Just like me! Blink, blink!",
+                    "ja": "わたしと おなじ！ ピカッ、ピカッ！"
+                  }
+                },
+                {
+                  "en": "Sure! Another amazing fact is that some fish make their own light, like you!",
+                  "ja": "いいよ！ もう 1つの おどろきの はなしは、きみ みたいに じぶんで ひかりを つくる さかなが いる ことだよ！",
+                  "reply": {
+                    "en": "Ha ha! Yes, my blue spots make light.",
+                    "ja": "あはは！ そう、わたしの あおい てんは ひかるのよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Lumi, and I'll share a fact. Another amazing fact is that tube worms live near hot springs on the seafloor!",
+                "ja": "こんどは こうたい！ きみが ルミで、わたしが はなしを する ばん。もう 1つの おどろきの はなしは、チューブワームが うみの そこの おんせんの ちかくに すんで いる ことよ！"
+              },
+              "answers": [
+                {
+                  "en": "That's so cool!",
+                  "ja": "すごく かっこいい！",
+                  "reply": {
+                    "en": "Right? They live without any sunlight!",
+                    "ja": "でしょ？ ひの ひかりが まったく なくても いきて いるの！"
+                  }
+                },
+                {
+                  "en": "That's so cool! Where did you find that?",
+                  "ja": "すごく かっこいい！ それ、どこで しったの？",
+                  "reply": {
+                    "en": "I found it in Mr. Oswin's book.",
+                    "ja": "オズウィンさんの ほんで みつけたの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's one more! Vampire squid have a scary name, but they eat marine snow, not blood!",
+                "ja": "もう 1つ！ コウモリダコは なまえは こわそう だけど、ちじゃ なくて マリンスノーを たべるの！"
+              },
+              "answers": [
+                {
+                  "en": "No way! Where did you find that?",
+                  "ja": "ええっ！ それ、どこで しったの？",
+                  "reply": {
+                    "en": "I read it on a sign in the aquarium hall!",
+                    "ja": "すいぞくかんの ホールの かんばんで よんだの！"
+                  }
+                },
+                {
+                  "en": "Ha ha! So they're not real vampires! Where did you find that?",
+                  "ja": "あはは！ ほんものの きゅうけつき じゃ ないんだ！ それ、どこで しったの？",
+                  "reply": {
+                    "en": "In an article from the Coral Library!",
+                    "ja": "サンゴとしょかんの きじで よんだの！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! I'm Lumi again. Oh, look at the Lamp of Knowledge! What can you see?",
+                "ja": "また こうたい！ わたしが ルミに もどるね。あっ、ちしきの ランプを みて！ なにが みえる？"
+              },
+              "answers": [
+                {
+                  "en": "A glowing pearl!",
+                  "ja": "ひかる しんじゅ！",
+                  "reply": {
+                    "en": "Yes! It's your first pearl!",
+                    "ja": "そう！ きみたちの さいしょの しんじゅよ！"
+                  }
+                },
+                {
+                  "en": "Wow! A glowing pearl! It's our first pearl!",
+                  "ja": "わあ！ ひかる しんじゅ！ わたしたちの さいしょの しんじゅ だ！",
+                  "reply": {
+                    "en": "Your amazing facts made it glow!",
+                    "ja": "きみたちの おどろきの はなしで ひかったのよ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a wonderful Wonder Talk! The deep sea is full of amazing facts!",
+            "ja": "すてきな ふしぎ トーク だったね！ しんかいは おどろきで いっぱい！"
+          }
         }
       },
       "recap": {
@@ -2664,12 +3365,149 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが ヴェイル博士の やくを するよ。ヴェイル博士に 研究の 問いを つたえよう。My research question is: ～? で 調べたい ことを 言い、博士が「Why do you want to know that?」と きいたら 理由を 言おう。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm Dr. Vale. Welcome to the Research Center! Every good research project starts with a question. What do you want to find out about the deep sea? Why are you curious about it?",
+          "starterEn": "Let's pretend I'm Dr. Vale. Welcome to the Research Center! Do you have a research question for me?",
           "targetExpressions": [
             "My research question is: How do deep-sea fish find food?",
             "What do you want to find out? ― I want to find out how big giant squid can grow.",
             "Do deep-sea animals sleep? ― Scientists are still finding out!"
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Dr. Vale. Welcome to the Research Center! Do you have a research question for me?",
+                "ja": "ぼくは ヴェイルはかせって ことに しよう。けんきゅう センターへ ようこそ！ けんきゅうの といは ある？"
+              },
+              "answers": [
+                {
+                  "en": "Yes. My research question is: How do deep-sea fish find food?",
+                  "ja": "うん。わたしの けんきゅうの といは「しんかいの さかなは どうやって えさを みつけるの？」です。",
+                  "reply": {
+                    "en": "Good one! That's a great research question.",
+                    "ja": "いい とい だね！ すばらしい けんきゅうの といだ。"
+                  }
+                },
+                {
+                  "en": "Yes! My research question is: How do deep-sea fish find food? It's so dark here!",
+                  "ja": "うん！ わたしの けんきゅうの といは「しんかいの さかなは どうやって えさを みつけるの？」です。ここは とても くらいから！",
+                  "reply": {
+                    "en": "Yes, it's very dark! Finding food must be hard.",
+                    "ja": "うん、とても くらいね！ えさを みつけるのは たいへん そうだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why do you want to know that?",
+                "ja": "どうして それが しりたいの？"
+              },
+              "answers": [
+                {
+                  "en": "Because it's so dark down here. Finding food must be really hard.",
+                  "ja": "ここは とても くらい から。えさを みつけるのは すごく たいへん だと おもう。",
+                  "reply": {
+                    "en": "Good reason! Let's find out together.",
+                    "ja": "いい りゆう だね！ いっしょに しらべよう。"
+                  }
+                },
+                {
+                  "en": "Because I'm curious. Deep-sea fish can't see much!",
+                  "ja": "しりたい から。しんかいの さかなは あまり みえないもん！",
+                  "reply": {
+                    "en": "Being curious is good! Researchers are curious.",
+                    "ja": "しりたい きもちは だいじ！ けんきゅうしゃは みんな そうだよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What else do you want to find out?",
+                "ja": "ほかに なにを しらべたい？"
+              },
+              "answers": [
+                {
+                  "en": "I want to find out how big giant squid can grow.",
+                  "ja": "ダイオウイカが どのくらい おおきく なるか しらべたい。",
+                  "reply": {
+                    "en": "What a big question! Giant squid are huge.",
+                    "ja": "おおきな しつもん だね！ ダイオウイカは とても おおきいよ。"
+                  }
+                },
+                {
+                  "en": "I want to find out why some animals glow.",
+                  "ja": "どうして ひかる いきものが いるのか しらべたい。",
+                  "reply": {
+                    "en": "Good one! The lights in the aquarium hall are so beautiful.",
+                    "ja": "いいね！ すいぞくかんの ホールの ひかりは とても きれい だもんね。"
+                  }
+                },
+                {
+                  "en": "I want to find out about 〇〇.",
+                  "ja": "〇〇 に ついて しらべたい。",
+                  "reply": {
+                    "en": "How interesting! I'm curious, too.",
+                    "ja": "おもしろいね！ ぼくも しりたいな。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Any more questions? Ask me anything!",
+                "ja": "ほかに しつもんは？ なんでも きいて！"
+              },
+              "answers": [
+                {
+                  "en": "Do deep-sea animals sleep?",
+                  "ja": "しんかいの いきものは ねむるの？",
+                  "reply": {
+                    "en": "What a sleepy question! Let's find out!",
+                    "ja": "ねむたそうな しつもん だね！ しらべて みよう！"
+                  }
+                },
+                {
+                  "en": "I have one! Do deep-sea animals sleep?",
+                  "ja": "あるよ！ しんかいの いきものは ねむるの？",
+                  "reply": {
+                    "en": "Ha ha! I'm curious, too.",
+                    "ja": "あはは！ ぼくも しりたいな。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Dr. Vale, and I'm a student. Do deep-sea animals sleep?",
+                "ja": "こんどは こうたい！ きみが ヴェイルはかせで、ぼくが せいと。しんかいの いきものは ねむるの？"
+              },
+              "answers": [
+                {
+                  "en": "Scientists are still finding out!",
+                  "ja": "かがくしゃも まだ しらべて いる ところ なんだ！",
+                  "reply": {
+                    "en": "Wait, really? Nobody knows yet? Then let's find out!",
+                    "ja": "えっ、ほんとう？ まだ だれも しらないの？ じゃあ しらべよう！"
+                  }
+                },
+                {
+                  "en": "Scientists are still finding out! What do you want to find out?",
+                  "ja": "かがくしゃも まだ しらべて いる ところ なんだ！ きみは なにを しらべたい？",
+                  "reply": {
+                    "en": "I want to find out if they dream, too!",
+                    "ja": "ゆめを みるのかも しらべたいな！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What great research questions! Let's start finding out!",
+            "ja": "すてきな けんきゅうの とい ばかり！ さあ、しらべ はじめよう！"
+          }
         }
       },
       "recap": {
@@ -3182,12 +4020,149 @@
         ],
         "aiTask": {
           "goalJa": "ハルが オズウィンさんの やくを するよ。オズウィンさん（サンゴ図書館の カメ）と 話そう。We can use books, websites and interviews. で 情報の 集めかたを 言おう。オズウィンさんが「Which one is best, and why?」と きいたら 理由を 言おう。6 かい いじょう やりとり しよう。ほんとうの なまえや じゅうしょは いわなくて いいよ（ものがたりの なまえで いいよ）",
-          "starterEn": "Let's pretend I'm Mr. Oswin, the old sea turtle. Wel... come... to the Coral Library, young researcher. What would you like to find out? And where will you look for information?",
+          "starterEn": "Let's pretend I'm Mr. Oswin, the turtle of the Coral Library. Hello, young one! How can I help you?",
           "targetExpressions": [
             "We can use books, websites and interviews.",
             "Where can I find books about squid? ― Try the Coral Library. Mr. Oswin can help you.",
             "Can I interview you for my research? ― Of course! What would you like to know?"
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Mr. Oswin, the turtle of the Coral Library. Hello, young one! How can I help you?",
+                "ja": "ぼくは サンゴとしょかんの カメの オズウィンさんって ことに しよう。やあ、わかいの！ どんな ごようかな？"
+              },
+              "answers": [
+                {
+                  "en": "Where can I find books about squid?",
+                  "ja": "イカの ほんは どこに ありますか？",
+                  "reply": {
+                    "en": "Squid books? They're on the blue shelf, right this way!",
+                    "ja": "イカの ほん？ あおい たなに あるよ。こっちじゃ！"
+                  }
+                },
+                {
+                  "en": "Can I interview you for my research?",
+                  "ja": "けんきゅうの ために インタビュー しても いいですか？",
+                  "reply": {
+                    "en": "An interview with an old turtle? Ho ho, of course! But first, let's talk about sources.",
+                    "ja": "としよりの カメに インタビュー？ ほっほっ、もちろんじゃ！ でも まずは じょうほうげんの はなしを しよう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "There are many ways to learn. How can we find information?",
+                "ja": "まなぶ ほうほうは いろいろ ある。じょうほうは どうやって あつめられるかな？"
+              },
+              "answers": [
+                {
+                  "en": "We can use books, websites and interviews.",
+                  "ja": "ほんや ウェブサイト、インタビューが つかえます。",
+                  "reply": {
+                    "en": "That's right! Three kinds of sources.",
+                    "ja": "そのとおり！ 3しゅるいの じょうほうげん じゃ。"
+                  }
+                },
+                {
+                  "en": "We can use books, websites and interviews. There are so many ways!",
+                  "ja": "ほんや ウェブサイト、インタビューが つかえます。いろんな ほうほうが あるね！",
+                  "reply": {
+                    "en": "Yes! Each one is a different source.",
+                    "ja": "そう！ どれも ちがう じょうほうげん じゃよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Which one is best, and why?",
+                "ja": "どれが いちばん いいかな？ それは どうして？"
+              },
+              "answers": [
+                {
+                  "en": "Books, because they're checked carefully.",
+                  "ja": "ほん。ちゃんと たしかめて ある から。",
+                  "reply": {
+                    "en": "Good thinking! My books are all checked.",
+                    "ja": "よく かんがえたね！ わしの ほんは ぜんぶ たしかめて あるよ。"
+                  }
+                },
+                {
+                  "en": "Interviews, because I can ask a real scientist.",
+                  "ja": "インタビュー。ほんものの かがくしゃに きける から。",
+                  "reply": {
+                    "en": "Smart! Write your questions before the interview.",
+                    "ja": "かしこい！ インタビューの まえに しつもんを かいて おくと いいよ。"
+                  }
+                },
+                {
+                  "en": "I think websites are fast, but anyone can make a website.",
+                  "ja": "ウェブサイトは はやいけど、だれでも つくれる と おもう。",
+                  "reply": {
+                    "en": "That's true! Always ask who wrote it.",
+                    "ja": "そのとおり！ だれが かいたか いつも たしかめるんじゃ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Your friend is still at the Research Center. He wants books about squid, too. What will you tell him?",
+                "ja": "きみの ともだちは まだ けんきゅう センターに いるんじゃ。その こも イカの ほんが ほしいそうじゃ。なんて おしえて あげる？"
+              },
+              "answers": [
+                {
+                  "en": "Try the Coral Library. Mr. Oswin can help you.",
+                  "ja": "サンゴとしょかんに いって みて。オズウィンさんが てつだって くれるよ。",
+                  "reply": {
+                    "en": "Ho ho! Yes, I'll help him, too.",
+                    "ja": "ほっほっ！ そうじゃ、その こも てつだうよ。"
+                  }
+                },
+                {
+                  "en": "Try the Coral Library. Mr. Oswin can help you. He's a wise old turtle!",
+                  "ja": "サンゴとしょかんに いって みて。オズウィンさんが てつだって くれるよ。かしこい カメ なんだ！",
+                  "reply": {
+                    "en": "A wise old turtle? Thank you, young one!",
+                    "ja": "かしこい カメ？ ありがとう、わかいの！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Mr. Oswin, and I'm a student. Can I interview you for my research?",
+                "ja": "こんどは こうたい！ きみが オズウィンさんで、ぼくが せいと。けんきゅうの ために インタビュー しても いいですか？"
+              },
+              "answers": [
+                {
+                  "en": "Of course! What would you like to know?",
+                  "ja": "もちろん！ なにが しりたいのかな？",
+                  "reply": {
+                    "en": "Thank you! I wrote my questions before the interview.",
+                    "ja": "ありがとう ございます！ インタビューの まえに しつもんを かいて きました。"
+                  }
+                },
+                {
+                  "en": "Of course! What would you like to know? Ask me anything!",
+                  "ja": "もちろん！ なにが しりたいのかな？ なんでも きいて！",
+                  "reply": {
+                    "en": "Thank you, Mr. Oswin! I have three questions ready.",
+                    "ja": "ありがとう ございます、オズウィンさん！ しつもんを 3つ よういして きました。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a great interview! Now let's go find those squid books!",
+            "ja": "すてきな インタビュー だったね！ さあ、イカの ほんを さがしに いこう！"
+          }
         }
       },
       "recap": {
@@ -3685,12 +4660,141 @@
         ],
         "aiTask": {
           "goalJa": "リコが オズウィンさんの やくを するよ。オズウィンさんに 本で 読んだ ことを つたえよう。According to this book, ～. で 情報源を つけて 話そう。オズウィンさんが「Where did you find that?」と きいたら 本の なまえや しょうを こたえよう。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm Mr. Oswin. Ah... you found a book about the deep sea. Wonderful. Tell me one thing you learned from it. Where exactly did you find it?",
+          "starterEn": "Let's pretend I'm Mr. Oswin. Hello, young one! What did you find in my library today?",
           "targetExpressions": [
             "According to this book, lanternfish swim up at night to eat.",
             "Where did you find that? ― I found it in a book called Lights of the Deep.",
             "Do they stay up there? ― No. According to the book, they go back down during the day."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Mr. Oswin. Hello, young one! What did you find in my library today?",
+                "ja": "わたしは オズウィンさんって ことに しよう。やあ、わかいの！ きょうは わしの としょかんで なにを みつけたかな？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! According to this book, lanternfish swim up at night to eat.",
+                  "ja": "うん！ この ほんに よると、ハダカイワシは よるに えさを たべに うえへ およいで いくんだって。",
+                  "reply": {
+                    "en": "Ho ho! That's a wonderful fact.",
+                    "ja": "ほっほっ！ すばらしい はなしじゃ。"
+                  }
+                },
+                {
+                  "en": "Yes! According to this book, lanternfish swim up at night to eat. Isn't that cool?",
+                  "ja": "うん！ この ほんに よると、ハダカイワシは よるに えさを たべに うえへ およいで いくんだって。すごいでしょ？",
+                  "reply": {
+                    "en": "Very cool! They swim a long way.",
+                    "ja": "とても すごいね！ ながい みちのりを およぐんじゃ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Where did you find that?",
+                "ja": "それは どこで みつけたのかな？"
+              },
+              "answers": [
+                {
+                  "en": "I found it in a book called Lights of the Deep.",
+                  "ja": "「しんかいの ひかり」と いう ほんで みつけたよ。",
+                  "reply": {
+                    "en": "Ah, Lights of the Deep! That's one of my favorite books.",
+                    "ja": "おお、「しんかいの ひかり」！ わしの だいすきな ほんの 1つじゃ。"
+                  }
+                },
+                {
+                  "en": "I found it in a book called Lights of the Deep, in chapter 3.",
+                  "ja": "「しんかいの ひかり」と いう ほんの、3しょうで みつけたよ。",
+                  "reply": {
+                    "en": "Chapter 3! Now everyone can check it, too.",
+                    "ja": "3しょう！ これで みんなも たしかめられるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Do they stay up there?",
+                "ja": "ハダカイワシは そのまま うえに いるのかな？"
+              },
+              "answers": [
+                {
+                  "en": "No. According to the book, they go back down during the day.",
+                  "ja": "ううん。ほんに よると、ひるまは また したへ もどるんだって。",
+                  "reply": {
+                    "en": "That's right! They're busy every night.",
+                    "ja": "そのとおり！ まいばん いそがしいんじゃ。"
+                  }
+                },
+                {
+                  "en": "No. According to the book, they go back down during the day. They're busy fish!",
+                  "ja": "ううん。ほんに よると、ひるまは また したへ もどるんだって。いそがしい さかな だね！",
+                  "reply": {
+                    "en": "Ho ho! Very busy, just like my library.",
+                    "ja": "ほっほっ！ とても いそがしい。わしの としょかんと おなじじゃ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Mr. Oswin, and I'm a student. Lanternfish swim up at night to eat!",
+                "ja": "こんどは こうたい！ きみが オズウィンさんで、わたしが せいと。ハダカイワシは よるに えさを たべに うえへ およいで いくのよ！"
+              },
+              "answers": [
+                {
+                  "en": "Where did you find that?",
+                  "ja": "それは どこで みつけたのかな？",
+                  "reply": {
+                    "en": "I found it in a book called Lights of the Deep!",
+                    "ja": "「しんかいの ひかり」と いう ほんで みつけたの！"
+                  }
+                },
+                {
+                  "en": "Interesting! Where did you find that?",
+                  "ja": "おもしろいね！ それは どこで みつけたのかな？",
+                  "reply": {
+                    "en": "In chapter 3 of Lights of the Deep!",
+                    "ja": "「しんかいの ひかり」の 3しょうよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Ask me one more question!",
+                "ja": "もう 1つ しつもん して！"
+              },
+              "answers": [
+                {
+                  "en": "Do they stay up there?",
+                  "ja": "ハダカイワシは そのまま うえに いるの？",
+                  "reply": {
+                    "en": "No. According to the book, they go back down during the day.",
+                    "ja": "ううん。ほんに よると、ひるまは また したへ もどるの。"
+                  }
+                },
+                {
+                  "en": "Good fact! Do they stay up there?",
+                  "ja": "いい はなしだね！ そのまま うえに いるのかな？",
+                  "reply": {
+                    "en": "No. They go back down during the day. I checked my source!",
+                    "ja": "ううん。ひるまは また したへ もどるの。じょうほうげんも たしかめたわ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "You shared your sources so well! Now we can all check them.",
+            "ja": "じょうほうげんを じょうずに つたえられたね！ これで みんなも たしかめられるよ。"
+          }
         }
       },
       "recap": {
@@ -4168,12 +5272,141 @@
         ],
         "aiTask": {
           "goalJa": "キコが ルミの やくを するよ。ルミが へんな ウェブページを 見つけて しんじて いるよ。Who wrote it? When was it written? で たしかめよう。ルミが「But it says so on the website!」と いったら 理由を つけて 反対しよう。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm Lumi. Look, look! I found a web page that says giant squid can fly over the waves like birds! That's amazing, right? Should we put it in our research?",
+          "starterEn": "Let's pretend I'm Lumi. Look at this website! It says anglerfish are as big as buses! Isn't that amazing?",
           "targetExpressions": [
             "Who wrote it? When was it written?",
             "Does it show its sources? ― No, it doesn't. Let's check a book, too.",
             "Is this website reliable? ― I don't think so, because it doesn't say who wrote it."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Lumi. Look at this website! It says anglerfish are as big as buses! Isn't that amazing?",
+                "ja": "わたしは ルミって ことに しよう。この ウェブサイトを みて！ チョウチンアンコウは バスくらい おおきいんだって！ すごくない？"
+              },
+              "answers": [
+                {
+                  "en": "Wait! Who wrote it? When was it written?",
+                  "ja": "まって！ だれが かいたの？ いつ かかれたの？",
+                  "reply": {
+                    "en": "Let me see. It doesn't say. There's no name and no date.",
+                    "ja": "えーと。かいて ないの。なまえも ひづけも ないわ。"
+                  }
+                },
+                {
+                  "en": "As big as buses? No way! Who wrote it? When was it written?",
+                  "ja": "バスくらい？ まさか！ だれが かいたの？ いつ かかれたの？",
+                  "reply": {
+                    "en": "Oh! It doesn't say. There's no name and no date.",
+                    "ja": "あれっ！ かいて ないの。なまえも ひづけも ないわ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here, you look. Does it show its sources?",
+                "ja": "はい、きみも みて。じょうほうげんは のって いる？"
+              },
+              "answers": [
+                {
+                  "en": "No, it doesn't. Let's check a book, too.",
+                  "ja": "ううん、のって いない。ほんでも たしかめよう。",
+                  "reply": {
+                    "en": "A book? But websites are faster!",
+                    "ja": "ほん？ でも ウェブサイトの ほうが はやいよ！"
+                  }
+                },
+                {
+                  "en": "No, it doesn't. It just says, Click here for more crazy facts! Let's check a book, too.",
+                  "ja": "ううん、のって いない。「もっと びっくりな はなしは ここを クリック！」って かいて あるだけ。ほんでも たしかめよう。",
+                  "reply": {
+                    "en": "Crazy facts? But they're so fun!",
+                    "ja": "びっくりな はなし？ でも たのしいよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "But it says so on the website!",
+                "ja": "でも ウェブサイトに そう かいて あるもん！"
+              },
+              "answers": [
+                {
+                  "en": "But anyone can make a website. Books are checked carefully.",
+                  "ja": "でも ウェブサイトは だれでも つくれるよ。ほんは ちゃんと たしかめて あるんだ。",
+                  "reply": {
+                    "en": "Anyone? Oh, I didn't know that.",
+                    "ja": "だれでも？ えっ、しらなかった。"
+                  }
+                },
+                {
+                  "en": "That doesn't make it true. There's no name and no date!",
+                  "ja": "だからって ほんとう とは かぎらないよ。なまえも ひづけも ないもん！",
+                  "reply": {
+                    "en": "Oh, you're right. That's a little strange.",
+                    "ja": "あっ、そうね。ちょっと へんだわ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Then is this website reliable?",
+                "ja": "じゃあ、この ウェブサイトは しんらい できる？"
+              },
+              "answers": [
+                {
+                  "en": "No. I don't think so, because it doesn't say who wrote it.",
+                  "ja": "ううん。だれが かいたか かいて ない から、しんらい できないと おもう。",
+                  "reply": {
+                    "en": "Oh no! I almost believed it.",
+                    "ja": "あらら！ もう すこしで しんじる ところ だった。"
+                  }
+                },
+                {
+                  "en": "No. I don't think so, because it doesn't say who wrote it. Mr. Oswin's books don't say that.",
+                  "ja": "ううん。だれが かいたか かいて ない から、しんらい できないと おもう。オズウィンさんの ほんにも そんな ことは かいて ないよ。",
+                  "reply": {
+                    "en": "You're right. Thank you for checking!",
+                    "ja": "そうね。たしかめて くれて ありがとう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look, I found another website! It says vampire squid drink blood!",
+                "ja": "みて、べつの ウェブサイトを みつけたの！ コウモリダコは ちを のむんだって！"
+              },
+              "answers": [
+                {
+                  "en": "Is this website reliable? Does it show its sources?",
+                  "ja": "この ウェブサイトは しんらい できる？ じょうほうげんは のって いる？",
+                  "reply": {
+                    "en": "No, it doesn't. I'll check a book this time!",
+                    "ja": "ううん、のって いない。こんどは ほんで たしかめるわ！"
+                  }
+                },
+                {
+                  "en": "Who wrote it? When was it written? Is this website reliable?",
+                  "ja": "だれが かいたの？ いつ かかれたの？ この ウェブサイトは しんらい できる？",
+                  "reply": {
+                    "en": "No name and no date! I'll check a book. Oh, they eat marine snow, not blood!",
+                    "ja": "なまえも ひづけも ない！ ほんで たしかめるわ。あっ、ちじゃ なくて マリンスノーを たべるのね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Good thinking! From now on, I'll check my sources!",
+            "ja": "よく かんがえたね！ これからは じょうほうげんを たしかめるわ！"
+          }
         }
       },
       "recap": {
@@ -4679,12 +5912,165 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが ヴェイル博士の やくを するよ。ヴェイル博士に 調べ学習の 計画を つたえよう。First, ～. Then, ～. Finally, ～. で じゅんばんに 言おう。博士が「Why do you want to do that first?」と きいたら 理由を 言おう。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm Dr. Vale. Great work so far, researchers! Before we start, we need a plan. What will you do first, and what will you do next? Why?",
+          "starterEn": "Let's pretend I'm Dr. Vale. Welcome, researchers! What's your research plan?",
           "targetExpressions": [
             "First, we'll read books. Then, we'll interview a scientist.",
             "What will we do after that? ― Finally, we'll compare our sources and share what we found.",
             "How long will it take? ― It will take about three weeks."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Dr. Vale. Welcome, researchers! What's your research plan?",
+                "ja": "ぼくは ヴェイルはかせって ことに しよう。ようこそ、けんきゅうしゃの みなさん！ しらべ がくしゅうの けいかくは どんな もの？"
+              },
+              "answers": [
+                {
+                  "en": "First, we'll read books. Then, we'll interview a scientist.",
+                  "ja": "まず、ほんを よみます。それから、かがくしゃに インタビュー します。",
+                  "reply": {
+                    "en": "Wonderful! Books first.",
+                    "ja": "すばらしい！ まずは ほん だね。"
+                  }
+                },
+                {
+                  "en": "Here's our plan! First, we'll read books. Then, we'll interview a scientist.",
+                  "ja": "これが わたしたちの けいかく です！ まず、ほんを よみます。それから、かがくしゃに インタビュー します。",
+                  "reply": {
+                    "en": "Great! I can't wait for the interview.",
+                    "ja": "いいね！ インタビューが たのしみ だな。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why do you want to read books first?",
+                "ja": "どうして さいしょに ほんを よみたいの？"
+              },
+              "answers": [
+                {
+                  "en": "Because the books in the Coral Library are checked carefully.",
+                  "ja": "サンゴとしょかんの ほんは ちゃんと たしかめて ある から です。",
+                  "reply": {
+                    "en": "Good reason! Mr. Oswin checks them all.",
+                    "ja": "いい りゆう だね！ オズウィンさんが ぜんぶ たしかめて いるんだ。"
+                  }
+                },
+                {
+                  "en": "Because books give us good facts first. Then we can ask better questions.",
+                  "ja": "ほんで さきに ただしい ことを しれる から です。そうすれば もっと いい しつもんが できます。",
+                  "reply": {
+                    "en": "Smart! Good facts make good questions.",
+                    "ja": "かしこい！ ただしい ことを しると いい しつもんが できるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And what will you do after that?",
+                "ja": "それで、その あとは なにを するの？"
+              },
+              "answers": [
+                {
+                  "en": "Finally, we'll compare our sources and share what we found.",
+                  "ja": "さいごに、じょうほうげんを くらべて、わかった ことを はっぴょう します。",
+                  "reply": {
+                    "en": "Comparing sources is so important!",
+                    "ja": "じょうほうげんを くらべるのは とても だいじ だね！"
+                  }
+                },
+                {
+                  "en": "After that, we'll check websites. Finally, we'll compare our sources and share what we found.",
+                  "ja": "その あと、ウェブサイトを しらべます。さいごに、じょうほうげんを くらべて、わかった ことを はっぴょう します。",
+                  "reply": {
+                    "en": "Great order! Websites after books.",
+                    "ja": "いい じゅんばん だね！ ほんの あとに ウェブサイト。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How long will it take?",
+                "ja": "どのくらい かかる？"
+              },
+              "answers": [
+                {
+                  "en": "It will take about three weeks.",
+                  "ja": "やく 3しゅうかん かかります。",
+                  "reply": {
+                    "en": "Three weeks! That's a good plan.",
+                    "ja": "3しゅうかん！ いい けいかく だね。"
+                  }
+                },
+                {
+                  "en": "It will take about three weeks, so we'll be ready for the Research Festival.",
+                  "ja": "やく 3しゅうかん かかるので、けんきゅう はっぴょうかいに まにあいます。",
+                  "reply": {
+                    "en": "Perfect timing for the festival!",
+                    "ja": "はっぴょうかいに ぴったり だね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! I'm the team leader, and you're on my team. First, we'll read books. Then, we'll interview a scientist!",
+                "ja": "こんどは こうたい！ ぼくが チームの リーダーで、きみは チームの なかま。まず、ほんを よもう。それから、かがくしゃに インタビュー しよう！"
+              },
+              "answers": [
+                {
+                  "en": "What will we do after that?",
+                  "ja": "その あとは なにを するの？",
+                  "reply": {
+                    "en": "Finally, we'll compare our sources and share what we found!",
+                    "ja": "さいごに、じょうほうげんを くらべて、わかった ことを はっぴょう するよ！"
+                  }
+                },
+                {
+                  "en": "Sounds good! What will we do after that?",
+                  "ja": "いいね！ その あとは なにを するの？",
+                  "reply": {
+                    "en": "Finally, we'll compare our sources and share what we found. Easy!",
+                    "ja": "さいごに、じょうほうげんを くらべて、わかった ことを はっぴょう するよ。かんたん でしょ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Do you have any other questions?",
+                "ja": "ほかに しつもんは ある？"
+              },
+              "answers": [
+                {
+                  "en": "Yes. How long will it take?",
+                  "ja": "うん。どのくらい かかるの？",
+                  "reply": {
+                    "en": "It will take about three weeks.",
+                    "ja": "やく 3しゅうかん かかるよ。"
+                  }
+                },
+                {
+                  "en": "Yes! How long will it take? Will we be ready for the festival?",
+                  "ja": "うん！ どのくらい かかるの？ はっぴょうかいに まにあう？",
+                  "reply": {
+                    "en": "Yes! It will take about three weeks, so we'll be ready.",
+                    "ja": "うん！ やく 3しゅうかん だから、まにあうよ。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Look! The Lamp of Knowledge is glowing again! It's the second pearl!",
+            "ja": "みて！ ちしきの ランプが また ひかってる！ 2つめの しんじゅ だよ！"
+          }
         }
       },
       "recap": {
@@ -5200,12 +6586,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルが ルミの やくを するよ。ルミが ながい せつめいを するよ。In short, ～. で 1 文に まとめよう。ルミが「Where did you find that?」と きいたら 情報源を こたえよう。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm Lumi. Here's a long fact. Anglerfish live in the dark, and they wait very still. Some have a glowing lure on their head, and small fish swim toward it. Phew! Can you say it in one sentence?",
+          "starterEn": "Let's pretend I'm Lumi. I read a long page about anglerfish! They live in the dark, they have a light, they stay very still, and they wait and wait!",
           "targetExpressions": [
             "In short, anglerfish use light to catch food.",
             "What's the most important part? ― They use a glowing lure.",
             "That's too long. Can you say it in one sentence?"
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Lumi. I read a long page about anglerfish! They live in the dark, they have a light, they stay very still, and they wait and wait!",
+                "ja": "ぼくは ルミって ことに しよう。チョウチンアンコウの ながい ページを よんだの！ くらい ところに すんでて、ひかりが あって、じっと して いて、それで ずっと ずっと まつの！"
+              },
+              "answers": [
+                {
+                  "en": "That's too long. Can you say it in one sentence?",
+                  "ja": "ながすぎるよ。1つの ぶんで いえる？",
+                  "reply": {
+                    "en": "Oops! One sentence? That's hard!",
+                    "ja": "おっと！ 1つの ぶん？ むずかしいな！"
+                  }
+                },
+                {
+                  "en": "Wait! That's too long. Can you say it in one sentence?",
+                  "ja": "まって！ ながすぎるよ。1つの ぶんで いえる？",
+                  "reply": {
+                    "en": "One sentence? Oh no, I need help!",
+                    "ja": "1つの ぶん？ うーん、てつだって ほしいな！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can you help me? What's the most important part?",
+                "ja": "てつだって くれる？ いちばん だいじな ところは どこ？"
+              },
+              "answers": [
+                {
+                  "en": "They use a glowing lure.",
+                  "ja": "ひかる ルアーを つかう ところ。",
+                  "reply": {
+                    "en": "A glowing lure! Yes, that's the key.",
+                    "ja": "ひかる ルアー！ そう、それが だいじ なんだ。"
+                  }
+                },
+                {
+                  "en": "They use a glowing lure. Small fish think it's food.",
+                  "ja": "ひかる ルアーを つかう ところ。ちいさな さかなは それを えさだと おもうんだ。",
+                  "reply": {
+                    "en": "Oh, I see! The light is a trick.",
+                    "ja": "なるほど！ ひかりは しかけ なんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So can you say it in one sentence?",
+                "ja": "じゃあ、1つの ぶんで いえる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! In short, anglerfish use light to catch food.",
+                  "ja": "いいよ！ つまり、チョウチンアンコウは ひかりを つかって えさを つかまえるんだ。",
+                  "reply": {
+                    "en": "That's so clear! Thank you!",
+                    "ja": "すごく わかりやすい！ ありがとう！"
+                  }
+                },
+                {
+                  "en": "In short, anglerfish use light to catch food. That's all!",
+                  "ja": "つまり、チョウチンアンコウは ひかりを つかって えさを つかまえる。それだけ！",
+                  "reply": {
+                    "en": "Wow, just one sentence! Perfect!",
+                    "ja": "わあ、たった 1つの ぶん！ ばっちり！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "My page had no name on it. Did you read about anglerfish, too? Where did you find that?",
+                "ja": "ぼくの ページには なまえが なかったの。きみも チョウチンアンコウの ことを よんだ？ それ、どこで しったの？"
+              },
+              "answers": [
+                {
+                  "en": "In Mr. Oswin's book from the Coral Library.",
+                  "ja": "サンゴとしょかんの オズウィンさんの ほんで。",
+                  "reply": {
+                    "en": "Mr. Oswin's book! He always says, Check your sources!",
+                    "ja": "オズウィンさんの ほん！ オズウィンさんって いつも「じょうほうげんを たしかめよう！」って いうよね！"
+                  }
+                },
+                {
+                  "en": "I found it in a book at the Coral Library.",
+                  "ja": "サンゴとしょかんの ほんで みつけたよ。",
+                  "reply": {
+                    "en": "Great! A good source makes a good summary.",
+                    "ja": "いいね！ いい じょうほうげんから いい まとめが できるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "One more time! Here's another long page. Vampire squid have a scary name, they live very deep, they eat marine snow, and they're really gentle!",
+                "ja": "もう 1かい！ べつの ながい ページだよ。コウモリダコは こわそうな なまえで、とても ふかい ところに すんでて、マリンスノーを たべて、ほんとうは とても おとなしいの！"
+              },
+              "answers": [
+                {
+                  "en": "That's too long. What's the most important part?",
+                  "ja": "ながすぎるよ。いちばん だいじな ところは どこ？",
+                  "reply": {
+                    "en": "They eat marine snow, not blood! In short, they're gentle.",
+                    "ja": "ちじゃ なくて マリンスノーを たべる ところ！ つまり、おとなしいんだ。"
+                  }
+                },
+                {
+                  "en": "What's the most important part?",
+                  "ja": "いちばん だいじな ところは どこ？",
+                  "reply": {
+                    "en": "In short, vampire squid aren't scary at all!",
+                    "ja": "つまり、コウモリダコは ぜんぜん こわく ないんだ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "You're great at summaries! Short and clear is the best.",
+            "ja": "まとめるのが じょうずだね！ みじかくて わかりやすいのが いちばん！"
+          }
         }
       },
       "recap": {
@@ -5715,12 +7230,141 @@
         ],
         "aiTask": {
           "goalJa": "リコが ヴェイル博士の 記事の やくを するよ。ヴェイル博士の 記事に ついて 話そう。The main point is that ～. で 要点を いい、博士が「Is that a main point or a detail?」と きいたら こたえよう。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm Dr. Vale. Thank you for reading my article! There are a lot of facts in it. What do you think the main point is? And which parts are just details?",
+          "starterEn": "Let's pretend I'm Dr. Vale. Here's my article! Read the headline. What's the main point of this article?",
           "targetExpressions": [
             "The main point is that the ocean needs protecting.",
             "What's the main point of this article? ― It's that the deep sea needs our help.",
             "Is that a main point or a detail? ― It's a detail."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Dr. Vale. Here's my article! Read the headline. What's the main point of this article?",
+                "ja": "わたしは ヴェイルはかせって ことに しよう。これが わたしの きじよ！ みだしを よんで。この きじの いちばん たいせつな ことは なに？"
+              },
+              "answers": [
+                {
+                  "en": "It's that the deep sea needs our help.",
+                  "ja": "しんかいには わたしたちの たすけが ひつよう だって ことです。",
+                  "reply": {
+                    "en": "Yes! That's what the headline says.",
+                    "ja": "そう！ みだしに そう かいて あるわね。"
+                  }
+                },
+                {
+                  "en": "Let me see. It's that the deep sea needs our help.",
+                  "ja": "えーと。しんかいには わたしたちの たすけが ひつよう だって ことです。",
+                  "reply": {
+                    "en": "Good reading! The headline tells us a lot.",
+                    "ja": "よく よめたわね！ みだしは たくさん おしえて くれるの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can you say it another way?",
+                "ja": "べつの いいかたで いえる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure. The main point is that the ocean needs protecting.",
+                  "ja": "いいよ。いちばん たいせつな ことは、うみを まもる ひつようが ある ことです。",
+                  "reply": {
+                    "en": "Excellent! That's the main point.",
+                    "ja": "すばらしい！ それが ようてんよ。"
+                  }
+                },
+                {
+                  "en": "Yes! The main point is that the ocean needs protecting. We need to help it.",
+                  "ja": "うん！ いちばん たいせつな ことは、うみを まもる ひつようが ある ことです。わたしたちが たすけないと。",
+                  "reply": {
+                    "en": "Right! You understood my article.",
+                    "ja": "そのとおり！ わたしの きじを よく わかって くれたわね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "My article also talks about an octopus with fins like big ears. Is that a main point or a detail?",
+                "ja": "わたしの きじには、おおきな みみ みたいな ひれの タコの はなしも あるの。それは ようてん？ それとも こまかい こと？"
+              },
+              "answers": [
+                {
+                  "en": "It's a detail.",
+                  "ja": "こまかい こと です。",
+                  "reply": {
+                    "en": "That's right! It's cool, but it's a detail.",
+                    "ja": "そのとおり！ かっこいい けど、こまかい ことね。"
+                  }
+                },
+                {
+                  "en": "It's a detail. It's cool, but it's not the main point.",
+                  "ja": "こまかい こと です。かっこいい けど、ようてんじゃ ないです。",
+                  "reply": {
+                    "en": "Perfect! You know the difference.",
+                    "ja": "かんぺき！ ちがいが わかって いるわね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why does the deep sea need help? It's so far away!",
+                "ja": "どうして しんかいに たすけが いるの？ あんなに とおいのに！"
+              },
+              "answers": [
+                {
+                  "en": "Because scientists found plastic even in the deepest trench.",
+                  "ja": "いちばん ふかい かいこうでも プラスチックが みつかった から です。",
+                  "reply": {
+                    "en": "That's right. Even all the way down there.",
+                    "ja": "そうなの。あんなに ふかい ところでも。"
+                  }
+                },
+                {
+                  "en": "According to the article, scientists have found plastic even in the deepest trench. I was so surprised!",
+                  "ja": "きじに よると、いちばん ふかい かいこうでも プラスチックが みつかったんです。とても びっくり しました！",
+                  "reply": {
+                    "en": "Yes. That's why the ocean needs our help.",
+                    "ja": "そう。だから うみには わたしたちの たすけが いるの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Dr. Vale, and I'm a reader. I love the octopus with fins like big ears!",
+                "ja": "こんどは こうたい！ きみが ヴェイルはかせで、わたしが よむ ひと。おおきな みみ みたいな ひれの タコ、だいすき！"
+              },
+              "answers": [
+                {
+                  "en": "What's the main point of this article?",
+                  "ja": "この きじの いちばん たいせつな ことは なに？",
+                  "reply": {
+                    "en": "It's that the deep sea needs our help!",
+                    "ja": "しんかいには わたしたちの たすけが ひつよう だって こと！"
+                  }
+                },
+                {
+                  "en": "Me too! But is that a main point or a detail?",
+                  "ja": "わたしも！ でも それは ようてん？ それとも こまかい こと？",
+                  "reply": {
+                    "en": "Oh! It's a detail. The main point is that the ocean needs protecting.",
+                    "ja": "あっ！ こまかい ことね。ようてんは、うみを まもる ひつようが ある こと。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "You read my article like a real scientist! Let's use less plastic!",
+            "ja": "ほんものの かがくしゃ みたいに きじが よめたわね！ プラスチックを へらそう！"
+          }
         }
       },
       "recap": {
@@ -6234,12 +7878,141 @@
         ],
         "aiTask": {
           "goalJa": "キコが オズウィンさんの やくを するよ。オズウィンさんに 記事を 3 文で 要約して つたえよう（This article is about ～. It says that ～. It shows ～.）。オズウィンさんが「Where did you find that?」や「Why is it important?」と きいたら こたえよう。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm Mr. Oswin. Hello, young researcher. Did you finish the article about marine snow? Please tell me about it in three sentences. Not more, not less!",
+          "starterEn": "Let's pretend I'm Mr. Oswin. Look out the window, young one! What's falling outside?",
           "targetExpressions": [
             "This article is about marine snow. It says that tiny bits of food fall like snow. It shows how deep-sea animals get food.",
             "What does it say? ― Marine snow falls slowly.",
             "Who eats marine snow? ― Many deep-sea animals do, even vampire squid."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Mr. Oswin. Look out the window, young one! What's falling outside?",
+                "ja": "わたしは オズウィンさんって ことに しよう。まどの そとを みて ごらん、わかいの！ なにが ふって いるかな？"
+              },
+              "answers": [
+                {
+                  "en": "It's marine snow!",
+                  "ja": "マリンスノー だ！",
+                  "reply": {
+                    "en": "Ho ho! Yes, marine snow. Here's an article about it.",
+                    "ja": "ほっほっ！ そう、マリンスノーじゃ。これは それに ついての きじじゃよ。"
+                  }
+                },
+                {
+                  "en": "Is it snowing? No, it's marine snow!",
+                  "ja": "ゆきが ふってる？ ちがう、マリンスノー だ！",
+                  "reply": {
+                    "en": "Ho ho! Right, it's not real snow. Here's an article about it.",
+                    "ja": "ほっほっ！ そう、ほんとうの ゆき では ないんじゃ。これは それに ついての きじじゃよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Read it with me. What does it say?",
+                "ja": "いっしょに よもう。なんて かいて あるかな？"
+              },
+              "answers": [
+                {
+                  "en": "Marine snow falls slowly.",
+                  "ja": "マリンスノーは ゆっくり ふって くる。",
+                  "reply": {
+                    "en": "Yes, very slowly, like real snowflakes.",
+                    "ja": "そう、ほんとうの ゆきの ように、とても ゆっくり じゃ。"
+                  }
+                },
+                {
+                  "en": "Marine snow falls slowly, like real snowflakes.",
+                  "ja": "マリンスノーは ほんとうの ゆきの ように ゆっくり ふって くる。",
+                  "reply": {
+                    "en": "Good reading! It drifts down and down.",
+                    "ja": "よく よめたね！ ゆらゆらと したへ したへ ふって いくんじゃ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now tell me about the whole article in three sentences!",
+                "ja": "では、きじ ぜんぶを 3つの ぶんで おしえて おくれ！"
+              },
+              "answers": [
+                {
+                  "en": "This article is about marine snow. It says that tiny bits of food fall like snow. It shows how deep-sea animals get food.",
+                  "ja": "この きじは マリンスノーに ついて です。ちいさな たべものの つぶが ゆきの ように ふる と かいて あります。しんかいの いきものが どうやって たべものを えるかが わかります。",
+                  "reply": {
+                    "en": "Wonderful summary! Three clear sentences.",
+                    "ja": "すばらしい まとめじゃ！ わかりやすい 3つの ぶん じゃな。"
+                  }
+                },
+                {
+                  "en": "This article is about marine snow. It says that it falls slowly. It shows what deep-sea animals eat.",
+                  "ja": "この きじは マリンスノーに ついて です。ゆっくり ふる と かいて あります。しんかいの いきものが なにを たべるかが わかります。",
+                  "reply": {
+                    "en": "Very good! Short and clear.",
+                    "ja": "とても いいね！ みじかくて わかりやすい。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Ho ho! And who eats marine snow? Show me where you found it!",
+                "ja": "ほっほっ！ では、マリンスノーを たべるのは だれかな？ どこに かいて あったか みせて おくれ！"
+              },
+              "answers": [
+                {
+                  "en": "Many deep-sea animals do, even vampire squid. It's here in the article.",
+                  "ja": "おおくの しんかいの いきものが たべるよ。コウモリダコも。きじの ここに かいて ある。",
+                  "reply": {
+                    "en": "Ho ho! A vampire squid that eats snow!",
+                    "ja": "ほっほっ！ ゆきを たべる コウモリダコ じゃな！"
+                  }
+                },
+                {
+                  "en": "Many deep-sea animals do, even vampire squid. I found it in the last part.",
+                  "ja": "おおくの しんかいの いきものが たべるよ。コウモリダコも。さいごの ところで みつけたよ。",
+                  "reply": {
+                    "en": "Good! You know exactly where it is.",
+                    "ja": "いいね！ どこに あるか ちゃんと わかって おるな。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Mr. Oswin, and I'm the student. Quiz me about marine snow!",
+                "ja": "こんどは こうたい！ きみが オズウィンさんで、わたしが せいと。マリンスノーの クイズを だして！"
+              },
+              "answers": [
+                {
+                  "en": "Who eats marine snow?",
+                  "ja": "マリンスノーを たべるのは だれ？",
+                  "reply": {
+                    "en": "Many deep-sea animals do, even vampire squid!",
+                    "ja": "おおくの しんかいの いきものよ。コウモリダコも！"
+                  }
+                },
+                {
+                  "en": "What does it say about marine snow?",
+                  "ja": "マリンスノーに ついて なんて かいて ある？",
+                  "reply": {
+                    "en": "It falls slowly, like real snowflakes!",
+                    "ja": "ほんとうの ゆきの ように ゆっくり ふるの！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a great summary! I'll never forget marine snow!",
+            "ja": "すてきな まとめ だったね！ マリンスノーの こと、ぜったい わすれないわ！"
+          }
         }
       },
       "recap": {
@@ -6746,12 +8519,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが ヴェイル博士の やくを するよ。ヴェイル博士が ひかる 生きものの 話を するよ。キーワードだけ メモして（Take notes: ～.）、メモを 見ながら 話そう。博士が「Which keyword is the most important? Why?」と きいたら りゆうも いおう。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm Dr. Vale. Ready? Get your notes! Many deep-sea animals make their own light. Some glow to find food, some glow to hide, and some flash to scare enemies away. What keywords did you write?",
+          "starterEn": "Let's pretend I'm Dr. Vale. Today's talk is about glowing animals. I talk very fast! Are you ready to take notes?",
           "targetExpressions": [
             "Take notes: glow, food, dark.",
             "Do I need to write every word? ― No, just the keywords.",
             "Let's highlight the most important word. ― I think it's glow."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Dr. Vale. Today's talk is about glowing animals. I talk very fast! Are you ready to take notes?",
+                "ja": "ぼくは ヴェイルはかせって ことに しよう。きょうの おはなしは ひかる いきものに ついて。ぼくは とても はやく はなすよ！ メモを とる じゅんびは いい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Do I need to write every word?",
+                  "ja": "うん！ ぜんぶの ことばを かかないと だめ？",
+                  "reply": {
+                    "en": "Good question! Just listen for the important words.",
+                    "ja": "いい しつもん！ だいじな ことばを よく きいてね。"
+                  }
+                },
+                {
+                  "en": "Yes, I have my notebook! But do I need to write every word?",
+                  "ja": "うん、ノートを もって きたよ！ でも ぜんぶの ことばを かかないと だめ？",
+                  "reply": {
+                    "en": "Not every word! Just the important ones.",
+                    "ja": "ぜんぶ じゃ なくて いいよ！ だいじな ことば だけ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Listen! Some animals glow to find food in the dark. What will you write?",
+                "ja": "きいて！ くらやみで えさを みつける ために ひかる いきものも いるんだ。なにを メモ する？"
+              },
+              "answers": [
+                {
+                  "en": "Take notes: glow, food, dark.",
+                  "ja": "メモ、ひかる、えさ、くらい。",
+                  "reply": {
+                    "en": "So fast! Those are good keywords.",
+                    "ja": "はやい！ いい キーワード だね。"
+                  }
+                },
+                {
+                  "en": "Just the keywords. Take notes: glow, food, dark.",
+                  "ja": "キーワード だけ。メモ、ひかる、えさ、くらい。",
+                  "reply": {
+                    "en": "Perfect! Short and easy to read.",
+                    "ja": "ばっちり！ みじかくて よみやすいね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And some animals flash to scare enemies away. Flash! What does that mean?",
+                "ja": "それに、てきを おいはらう ために ピカッと ひかる いきものも いるよ。ピカッ！ それは どういう いみ？"
+              },
+              "answers": [
+                {
+                  "en": "A light can mean, Go away!",
+                  "ja": "ひかりが「あっちへ いけ！」って いみに なるんだ！",
+                  "reply": {
+                    "en": "Exactly! A light can be a warning.",
+                    "ja": "そのとおり！ ひかりは けいこくにも なるんだ。"
+                  }
+                },
+                {
+                  "en": "It means, Go away! I'll write scare.",
+                  "ja": "「あっちへ いけ！」って いみ。「おどかす」って メモ するね。",
+                  "reply": {
+                    "en": "Good! Scare is a great keyword.",
+                    "ja": "いいね！「おどかす」は いい キーワード だよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Which keyword is the most important? Why?",
+                "ja": "どの キーワードが いちばん だいじ？ どうして？"
+              },
+              "answers": [
+                {
+                  "en": "Let's highlight the most important word. I think it's glow.",
+                  "ja": "いちばん だいじな ことばに けいこうペンで いろを ぬろう。ひかる だと おもう。",
+                  "reply": {
+                    "en": "Great choice! Glow is in every part of my talk.",
+                    "ja": "いい えらび！ ひかるは ぼくの はなしの ぜんぶに でて くるね。"
+                  }
+                },
+                {
+                  "en": "I think it's glow, because all these animals glow.",
+                  "ja": "ひかる だと おもう。ここの いきものは みんな ひかる から。",
+                  "reply": {
+                    "en": "That's a great reason! Color it with your highlighter.",
+                    "ja": "すばらしい りゆう！ けいこうペンで いろを ぬってね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Dr. Vale, and I'm a student. Oh no, you talk so fast! Do I need to write every word?",
+                "ja": "こんどは こうたい！ きみが ヴェイルはかせで、ぼくが せいと。わあ、はなすのが はやい！ ぜんぶの ことばを かかないと だめ？"
+              },
+              "answers": [
+                {
+                  "en": "No, just the keywords.",
+                  "ja": "ううん、キーワード だけで いいよ。",
+                  "reply": {
+                    "en": "Just the keywords? That's so much faster!",
+                    "ja": "キーワード だけ？ それなら ずっと はやいね！"
+                  }
+                },
+                {
+                  "en": "No, just the keywords. Like glow, food and dark.",
+                  "ja": "ううん、キーワード だけで いいよ。ひかる、えさ、くらい みたいに。",
+                  "reply": {
+                    "en": "Glow, food, dark. Got it! Thank you!",
+                    "ja": "ひかる、えさ、くらい。わかった！ ありがとう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "You're great at taking notes! Keywords make everything easier.",
+            "ja": "メモを とるのが じょうずだね！ キーワードで ぜんぶ らくに なるよ。"
+          }
         }
       },
       "recap": {
@@ -7266,12 +9168,165 @@
         ],
         "aiTask": {
           "goalJa": "ハルが ルミの 30の やくを するよ。ルミの 30 秒 まとめチャレンジ！ しらべた ことを In short, ～. / The main point is that ～. で みじかく まとめよう。ルミが「Where did you find that?」と きいたら 情報源を こたえよう。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm Lumi. It's the Summary Challenge! Pick a deep-sea animal you learned about. Can you summarize it in 30 seconds? Ready? Go!",
+          "starterEn": "Let's pretend I'm Lumi. Welcome to the Summary Challenge! Here's a sand timer. Are you ready?",
           "targetExpressions": [
             "Can you summarize it in 30 seconds?",
             "Are you ready? ― Ready! Turn over the sand timer!",
             "Time's up! ― That was a great summary."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Lumi. Welcome to the Summary Challenge! Here's a sand timer. Are you ready?",
+                "ja": "ぼくは ルミって ことに しよう。まとめチャレンジへ ようこそ！ これが すなどけい。じゅんびは いい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Ready! Turn over the sand timer!",
+                  "ja": "うん！ じゅんび オーケー！ すなどけいを ひっくりかえして！",
+                  "reply": {
+                    "en": "Here we go! Thirty seconds start now!",
+                    "ja": "いくよ！ 30びょう、スタート！"
+                  }
+                },
+                {
+                  "en": "Yes! Ready! Turn over the sand timer! I'll talk about anglerfish.",
+                  "ja": "うん！ じゅんび オーケー！ すなどけいを ひっくりかえして！ チョウチンアンコウの はなしを するよ。",
+                  "reply": {
+                    "en": "Anglerfish! Thirty seconds start now!",
+                    "ja": "チョウチンアンコウ！ 30びょう、スタート！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Go! Tell me about anglerfish. Keep it short!",
+                "ja": "どうぞ！ チョウチンアンコウの ことを おしえて。みじかくね！"
+              },
+              "answers": [
+                {
+                  "en": "In short, anglerfish use light to catch food.",
+                  "ja": "つまり、チョウチンアンコウは ひかりを つかって えさを つかまえるんだ。",
+                  "reply": {
+                    "en": "Ding! Just in time! Wonderful!",
+                    "ja": "チーン！ ちょうど まにあった！ すばらしい！"
+                  }
+                },
+                {
+                  "en": "In short, anglerfish use light to catch food. They stay still and wait.",
+                  "ja": "つまり、チョウチンアンコウは ひかりを つかって えさを つかまえるんだ。じっと して まって いるの。",
+                  "reply": {
+                    "en": "Ding! Short and clear! Wonderful!",
+                    "ja": "チーン！ みじかくて わかりやすい！ すばらしい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Where did you find that?",
+                "ja": "それ、どこで しったの？"
+              },
+              "answers": [
+                {
+                  "en": "In Mr. Oswin's book from the Coral Library.",
+                  "ja": "サンゴとしょかんの オズウィンさんの ほんで。",
+                  "reply": {
+                    "en": "A good source! Mr. Oswin checks all his books.",
+                    "ja": "いい じょうほうげん！ オズウィンさんは ほんを ぜんぶ たしかめて いるもんね。"
+                  }
+                },
+                {
+                  "en": "I found it in a book at the Coral Library.",
+                  "ja": "サンゴとしょかんの ほんで みつけたよ。",
+                  "reply": {
+                    "en": "Great! You remembered your source.",
+                    "ja": "いいね！ じょうほうげんを おぼえて いたね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Lumi, and I'm the player. My topic is giant squid!",
+                "ja": "こんどは こうたい！ きみが ルミで、ぼくが チャレンジする ひと。ぼくの テーマは ダイオウイカ！"
+              },
+              "answers": [
+                {
+                  "en": "Can you summarize it in 30 seconds?",
+                  "ja": "30びょうで まとめられる？",
+                  "reply": {
+                    "en": "Sure! Turn over the sand timer!",
+                    "ja": "もちろん！ すなどけいを ひっくりかえして！"
+                  }
+                },
+                {
+                  "en": "Giant squid! Are you ready?",
+                  "ja": "ダイオウイカ！ じゅんびは いい？",
+                  "reply": {
+                    "en": "Ready! Turn over the sand timer!",
+                    "ja": "じゅんび オーケー！ すなどけいを ひっくりかえして！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "The main point is that giant squid are really big. The biggest ones are about 12 to 13 meters long!",
+                "ja": "いちばん だいじな ことは、ダイオウイカが とても おおきい ことです。いちばん おおきい ものは 12から 13メートルくらい！"
+              },
+              "answers": [
+                {
+                  "en": "Time's up! That was a great summary.",
+                  "ja": "しゅうりょう！ すばらしい まとめ だったよ。",
+                  "reply": {
+                    "en": "Thank you! I did it in time!",
+                    "ja": "ありがとう！ まにあった！"
+                  }
+                },
+                {
+                  "en": "Time's up! That was a great summary. Where did you find that?",
+                  "ja": "しゅうりょう！ すばらしい まとめ だったよ。それ、どこで しったの？",
+                  "reply": {
+                    "en": "Thanks! I found it in Mr. Oswin's book.",
+                    "ja": "ありがとう！ オズウィンさんの ほんで みつけたんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! I'm Lumi again. Look, the Lamp of Knowledge is glowing! What do you see?",
+                "ja": "また こうたい！ ぼくが ルミに もどるね。みて、ちしきの ランプが ひかってる！ なにが みえる？"
+              },
+              "answers": [
+                {
+                  "en": "A third pearl!",
+                  "ja": "3つめの しんじゅ！",
+                  "reply": {
+                    "en": "Yes! Your summaries made it glow!",
+                    "ja": "そう！ きみたちの まとめで ひかったんだ！"
+                  }
+                },
+                {
+                  "en": "Wow! A third pearl! We learned how to summarize!",
+                  "ja": "わあ！ 3つめの しんじゅ！ まとめかたを まなんだね！",
+                  "reply": {
+                    "en": "You sure did! Short and clear!",
+                    "ja": "ほんとうに そうだね！ みじかくて わかりやすく！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a great challenge! You can summarize anything now!",
+            "ja": "すてきな チャレンジ だったね！ もう なんでも まとめられるね！"
+          }
         }
       },
       "recap": {
@@ -7784,12 +9839,141 @@
         ],
         "aiTask": {
           "goalJa": "リコが ヴェイル博士の まえでの やくを するよ。ヴェイル博士の まえで 発表の はじめを 練習しよう。あいさつ → しつもん → Today, I'd like to talk about ～. の じゅんで いおう。博士が「Why did you choose that topic?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm Dr. Vale. Welcome to the Great Dome! Imagine all these seats are full. Time to practice the start of your talk. How will you say hello, and what's your topic?",
+          "starterEn": "Let's pretend I'm Dr. Vale. Welcome to the stage of the Great Dome! Let's practice your opening. How will you start?",
           "targetExpressions": [
             "Today, I'd like to talk about the deep sea.",
             "Good morning, everyone. Have you ever seen a fish that glows?",
             "Did you know that giant squid have eyes as big as dinner plates? ― No way! Tell us more!"
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Dr. Vale. Welcome to the stage of the Great Dome! Let's practice your opening. How will you start?",
+                "ja": "わたしは ヴェイルはかせって ことに しよう。だいドームの ステージへ ようこそ！ はっぴょうの はじめを れんしゅう しましょう。どう やって はじめる？"
+              },
+              "answers": [
+                {
+                  "en": "Good morning, everyone. Have you ever seen a fish that glows?",
+                  "ja": "みなさん、おはよう ございます。ひかる さかなを みた ことは ありますか？",
+                  "reply": {
+                    "en": "Yes, in the aquarium hall! Tell us more!",
+                    "ja": "ええ、すいぞくかんの ホールで！ もっと きかせて！"
+                  }
+                },
+                {
+                  "en": "Good morning, everyone. Have you ever seen a fish that glows? I saw one in the aquarium hall!",
+                  "ja": "みなさん、おはよう ございます。ひかる さかなを みた ことは ありますか？ わたしは すいぞくかんの ホールで みました！",
+                  "reply": {
+                    "en": "Me too! What a fun start!",
+                    "ja": "わたしも！ たのしい はじまりね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now, what's your topic?",
+                "ja": "では、テーマは なに？"
+              },
+              "answers": [
+                {
+                  "en": "Today, I'd like to talk about the deep sea.",
+                  "ja": "きょうは しんかいに ついて はなしたいと おもいます。",
+                  "reply": {
+                    "en": "The deep sea! Wonderful.",
+                    "ja": "しんかい！ すてきね。"
+                  }
+                },
+                {
+                  "en": "Today, I'd like to talk about the deep sea. Many animals there make their own light.",
+                  "ja": "きょうは しんかいに ついて はなしたいと おもいます。そこには じぶんで ひかりを つくる いきものが たくさん います。",
+                  "reply": {
+                    "en": "What a great topic!",
+                    "ja": "すばらしい テーマね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why did you choose that topic?",
+                "ja": "どうして その テーマを えらんだの？"
+              },
+              "answers": [
+                {
+                  "en": "Because the deep sea is full of mysteries.",
+                  "ja": "しんかいは なぞで いっぱい だから です。",
+                  "reply": {
+                    "en": "I agree! There's so much to learn.",
+                    "ja": "そうね！ まなぶ ことが たくさん あるわ。"
+                  }
+                },
+                {
+                  "en": "Because I loved the glowing fish in the aquarium hall.",
+                  "ja": "すいぞくかんの ホールの ひかる さかなが だいすき だった から です。",
+                  "reply": {
+                    "en": "They're so beautiful! I love them, too.",
+                    "ja": "とても きれい だもの！ わたしも だいすき。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Great! Can you try another opening question?",
+                "ja": "いいわね！ べつの はじめの しつもんも ためして みる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Did you know that giant squid have eyes as big as dinner plates?",
+                  "ja": "いいよ！ ダイオウイカの めは おおきな おさらくらい ある って しって いましたか？",
+                  "reply": {
+                    "en": "Wow! That gets everyone's attention!",
+                    "ja": "わあ！ みんな ききたく なるわ！"
+                  }
+                },
+                {
+                  "en": "OK! Did you know that giant squid have eyes as big as dinner plates? It's true!",
+                  "ja": "うん！ ダイオウイカの めは おおきな おさらくらい ある って しって いましたか？ ほんとう ですよ！",
+                  "reply": {
+                    "en": "Really? Now I want to hear more!",
+                    "ja": "ほんとう？ もっと ききたく なったわ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Dr. Vale, and I'll give my opening. Did you know that giant squid have eyes as big as dinner plates?",
+                "ja": "こんどは こうたい！ きみが ヴェイルはかせで、わたしが はじめの ことばを いうわ。ダイオウイカの めは おおきな おさらくらい ある って しって いましたか？"
+              },
+              "answers": [
+                {
+                  "en": "No way! Tell us more!",
+                  "ja": "ええっ！ もっと きかせて！",
+                  "reply": {
+                    "en": "They're about 27 centimeters across!",
+                    "ja": "やく 27センチも あるのよ！"
+                  }
+                },
+                {
+                  "en": "No way! Tell us more! How big are they?",
+                  "ja": "ええっ！ もっと きかせて！ どのくらい おおきいの？",
+                  "reply": {
+                    "en": "About 27 centimeters! Bigger than your face!",
+                    "ja": "やく 27センチ！ かおより おおきいの！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What great openings! Everyone will want to hear your talk!",
+            "ja": "すてきな はじめかた！ みんな きみの はっぴょうを ききたく なるわ！"
+          }
         }
       },
       "recap": {
@@ -8301,12 +10485,141 @@
         ],
         "aiTask": {
           "goalJa": "キコが ヴェイル博士の やくを するよ。ヴェイル博士に 発表の 組み立てを 見せよう。First, ～. Second, ～. Finally, ～. で 3 つの ポイントを ならべて いおう。博士が「Why did you put that point first?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm Dr. Vale. Can I see your note cards? How many points do you have? Please tell me your points in order.",
+          "starterEn": "Let's pretend I'm Dr. Vale. Let's look at your note cards. How many points do you have?",
           "targetExpressions": [
             "First, the deep sea is dark. Second, it is cold. Finally, the pressure is strong.",
             "How many points do you have? ― I have three points.",
             "Which point should come first? ― Let's start with the easiest one."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Dr. Vale. Let's look at your note cards. How many points do you have?",
+                "ja": "わたしは ヴェイルはかせって ことに しよう。メモカードを みせて。ポイントは いくつ ある？"
+              },
+              "answers": [
+                {
+                  "en": "I have three points.",
+                  "ja": "ポイントは 3つ あります。",
+                  "reply": {
+                    "en": "Three is perfect! Dark, cold and pressure, right?",
+                    "ja": "3つ なら ちょうど いいわ！ くらい、つめたい、すいあつ ね？"
+                  }
+                },
+                {
+                  "en": "I have three points: dark, cold and pressure.",
+                  "ja": "ポイントは 3つ。くらい、つめたい、すいあつ です。",
+                  "reply": {
+                    "en": "Dark, cold and pressure. Great choices!",
+                    "ja": "くらい、つめたい、すいあつ。いい えらびね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Which point should come first?",
+                "ja": "どの ポイントを さいしょに する？"
+              },
+              "answers": [
+                {
+                  "en": "Let's start with the easiest one.",
+                  "ja": "いちばん かんたんな ものから はじめよう。",
+                  "reply": {
+                    "en": "Good idea! Dark is the easiest one.",
+                    "ja": "いい かんがえ！ くらい が いちばん かんたんね。"
+                  }
+                },
+                {
+                  "en": "Let's start with the easiest one. Dark!",
+                  "ja": "いちばん かんたんな ものから はじめよう。くらい！",
+                  "reply": {
+                    "en": "Dark! Everyone can understand that.",
+                    "ja": "くらい！ それなら みんな わかるわね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now say all three points in order!",
+                "ja": "では、3つの ポイントを じゅんばんに いって！"
+              },
+              "answers": [
+                {
+                  "en": "First, the deep sea is dark. Second, it is cold. Finally, the pressure is strong.",
+                  "ja": "まず、しんかいは くらい。つぎに、つめたい。さいごに、すいあつが つよい。",
+                  "reply": {
+                    "en": "That's so easy to follow!",
+                    "ja": "とても わかりやすい！"
+                  }
+                },
+                {
+                  "en": "OK! First, the deep sea is dark. Second, it is cold. Finally, the pressure is strong.",
+                  "ja": "うん！ まず、しんかいは くらい。つぎに、つめたい。さいごに、すいあつが つよい。",
+                  "reply": {
+                    "en": "Wonderful order! Clear and simple.",
+                    "ja": "すばらしい じゅんばん！ わかりやすくて シンプル！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why did you put that point first?",
+                "ja": "どうして その ポイントを さいしょに したの？"
+              },
+              "answers": [
+                {
+                  "en": "Because it's the easiest one.",
+                  "ja": "いちばん かんたん だから。",
+                  "reply": {
+                    "en": "Smart! Easy points help listeners start.",
+                    "ja": "かしこい！ かんたんな ポイントだと きく ひとも はいりやすいわ。"
+                  }
+                },
+                {
+                  "en": "Because everyone can see that it's dark.",
+                  "ja": "くらいのは みんな みて わかる から。",
+                  "reply": {
+                    "en": "Yes! Look outside the window!",
+                    "ja": "そう！ まどの そとを みれば わかるわね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Dr. Vale, and I'm the speaker. Look, I have my note cards!",
+                "ja": "こんどは こうたい！ きみが ヴェイルはかせで、わたしが はっぴょうする ひと。みて、メモカードが あるの！"
+              },
+              "answers": [
+                {
+                  "en": "How many points do you have?",
+                  "ja": "ポイントは いくつ ある？",
+                  "reply": {
+                    "en": "I have three points: dark, cold and pressure!",
+                    "ja": "ポイントは 3つ。くらい、つめたい、すいあつ！"
+                  }
+                },
+                {
+                  "en": "Let me see. Which point should come first?",
+                  "ja": "みせて。どの ポイントを さいしょに する？",
+                  "reply": {
+                    "en": "Let's start with the easiest one. Dark!",
+                    "ja": "いちばん かんたんな ものから はじめよう。くらい！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a clear outline! Three points are just right.",
+            "ja": "とても わかりやすい くみたて！ ポイントは 3つが ちょうど いいわ。"
+          }
         }
       },
       "recap": {
@@ -8818,12 +11131,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが ヴェイル博士の やくを するよ。ヴェイル博士に しゃしんや グラフを せつめい しよう。As you can see in this picture, ～. / Look at this graph. It shows that ～. を つかおう。博士が「What does the line show?」と きいたら こたえよう。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm Dr. Vale. Imagine I'm sitting in the back row. Show me your picture or your graph. What can we see in it, and why is it important?",
+          "starterEn": "Let's pretend I'm Dr. Vale. I'm sitting in the back row. Your slide is on the big screen. What do you say first?",
           "targetExpressions": [
             "As you can see in this picture, the anglerfish has a glowing light.",
             "Look at this graph. ― It shows that light gets weaker as we go deeper.",
             "Can everyone see the slide? ― Yes! It's big and clear."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Dr. Vale. I'm sitting in the back row. Your slide is on the big screen. What do you say first?",
+                "ja": "ぼくは ヴェイルはかせって ことに しよう。ぼくは うしろの れつに すわって いるよ。きみの スライドは おおきな スクリーンに うつって いる。さいしょに なんて いう？"
+              },
+              "answers": [
+                {
+                  "en": "Can everyone see the slide?",
+                  "ja": "みなさん、スライドは みえますか？",
+                  "reply": {
+                    "en": "Not really! The graph is too small.",
+                    "ja": "あんまり みえない！ グラフが ちいさすぎるよ。"
+                  }
+                },
+                {
+                  "en": "Hello, everyone! Can everyone see the slide?",
+                  "ja": "みなさん、こんにちは！ スライドは みえますか？",
+                  "reply": {
+                    "en": "Hello! Not really. It's too small.",
+                    "ja": "こんにちは！ あんまり みえない。ちいさすぎるよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh, now it's bigger! Tell me about your picture!",
+                "ja": "あっ、おおきく なった！ しゃしんの ことを おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "As you can see in this picture, the anglerfish has a glowing light.",
+                  "ja": "この しゃしんで わかるように、チョウチンアンコウには ひかる ライトが あります。",
+                  "reply": {
+                    "en": "I see it! It's on its head.",
+                    "ja": "みえた！ あたまの うえに あるね。"
+                  }
+                },
+                {
+                  "en": "Sure! As you can see in this picture, the anglerfish has a glowing light on its head.",
+                  "ja": "いいよ！ この しゃしんで わかるように、チョウチンアンコウの あたまには ひかる ライトが あります。",
+                  "reply": {
+                    "en": "So cool! It's like a little lamp.",
+                    "ja": "かっこいい！ ちいさな ランプ みたい。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "But why does it need a light?",
+                "ja": "でも、どうして ライトが いるの？"
+              },
+              "answers": [
+                {
+                  "en": "Look at this graph. Light gets weaker as we go deeper, so it's dark.",
+                  "ja": "この グラフを みて ください。ふかく なるほど ひかりが よわく なるので、くらいんです。",
+                  "reply": {
+                    "en": "I see! It needs its own light.",
+                    "ja": "なるほど！ じぶんの ライトが ひつよう なんだね。"
+                  }
+                },
+                {
+                  "en": "Because it's completely dark below about 1,000 meters.",
+                  "ja": "1000メートルより ふかい ところは まっくら だから です。",
+                  "reply": {
+                    "en": "Right! So it uses its own light to find food.",
+                    "ja": "そのとおり！ だから じぶんの ひかりで えさを みつけるんだね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What does the line show?",
+                "ja": "この せんは なにを あらわして いるの？"
+              },
+              "answers": [
+                {
+                  "en": "It shows that light gets weaker as we go deeper.",
+                  "ja": "ふかく なるほど ひかりが よわく なる ことを あらわして います。",
+                  "reply": {
+                    "en": "Clear! The line goes down and down.",
+                    "ja": "わかりやすい！ せんが どんどん さがって いくね。"
+                  }
+                },
+                {
+                  "en": "It shows that light gets weaker as we go deeper. Below about 1,000 meters, it's completely dark.",
+                  "ja": "ふかく なるほど ひかりが よわく なる ことを あらわして います。1000メートルより ふかい ところは まっくら です。",
+                  "reply": {
+                    "en": "Great explanation! Now I really understand.",
+                    "ja": "すばらしい せつめい！ よく わかったよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Dr. Vale, and I'm the speaker. Can everyone see the slide?",
+                "ja": "こんどは こうたい！ きみが ヴェイルはかせで、ぼくが はっぴょうする ひと。みなさん、スライドは みえますか？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! It's big and clear.",
+                  "ja": "うん！ おおきくて はっきり みえるよ。",
+                  "reply": {
+                    "en": "Great! Then let's start.",
+                    "ja": "よかった！ じゃあ はじめよう。"
+                  }
+                },
+                {
+                  "en": "Yes! It's big and clear. I can see the graph.",
+                  "ja": "うん！ おおきくて はっきり みえるよ。グラフも みえる。",
+                  "reply": {
+                    "en": "Thank you! I'll use the pointer, too.",
+                    "ja": "ありがとう！ ポインターも つかうね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Great teamwork! Remember to use the pointer and stand to the side.",
+            "ja": "すばらしい チームワーク！ ポインターを つかって、スクリーンの よこに たつのを わすれないでね。"
+          }
         }
       },
       "recap": {
@@ -9335,12 +11777,165 @@
         ],
         "aiTask": {
           "goalJa": "ハルが ルミの やくを するよ。ルミに 発表の おわりを きいて もらおう。In conclusion, ～. で いちばん 大切な ことを もう いちど いい、メッセージを そえよう。ルミが「Why do you think so?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm Lumi. How will your talk end? What's the most important thing you want your listeners to remember? Try your ending with In conclusion.",
+          "starterEn": "Let's pretend I'm Lumi. I heard your talk! But the ending was a bit sudden. What do you want your listeners to remember?",
           "targetExpressions": [
             "In conclusion, the deep sea is full of surprises.",
             "What do you want your listeners to remember? ― That light is very important in the dark.",
             "How should I end my talk? ― Say your main point again and add a message."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Lumi. I heard your talk! But the ending was a bit sudden. What do you want your listeners to remember?",
+                "ja": "ぼくは ルミって ことに しよう。はっぴょう きいたよ！ でも おわりかたが ちょっと とつぜん だったね。きく ひとに なにを おぼえて いて ほしい？"
+              },
+              "answers": [
+                {
+                  "en": "That light is very important in the dark.",
+                  "ja": "くらやみでは ひかりが とても たいせつ だって こと。",
+                  "reply": {
+                    "en": "Yes! That's a great message.",
+                    "ja": "そう！ すてきな メッセージ だね。"
+                  }
+                },
+                {
+                  "en": "That light is very important in the dark. And that the deep sea is amazing.",
+                  "ja": "くらやみでは ひかりが とても たいせつ だって こと。それから、しんかいは すごい ところ だって こと。",
+                  "reply": {
+                    "en": "Two great ideas!",
+                    "ja": "すてきな かんがえが 2つ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Do you have a question for me?",
+                "ja": "ぼくに なにか しつもんは ある？"
+              },
+              "answers": [
+                {
+                  "en": "Yes. How should I end my talk?",
+                  "ja": "うん。はっぴょうは どう やって おわれば いい？",
+                  "reply": {
+                    "en": "Say your main point again and add a message.",
+                    "ja": "いちばん だいじな ことを もう いちど いって、メッセージを そえるんだよ。"
+                  }
+                },
+                {
+                  "en": "Yes! How should I end my talk? I want a better ending.",
+                  "ja": "うん！ はっぴょうは どう やって おわれば いい？ もっと いい おわりかたに したいんだ。",
+                  "reply": {
+                    "en": "Easy! Say your main point again and add a message.",
+                    "ja": "かんたん！ いちばん だいじな ことを もう いちど いって、メッセージを そえるんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Try it now! How will you end your talk?",
+                "ja": "いま やって みて！ どう やって おわる？"
+              },
+              "answers": [
+                {
+                  "en": "In conclusion, the deep sea is full of surprises. Let's keep exploring!",
+                  "ja": "さいごに まとめると、しんかいは おどろきで いっぱい です。これからも たんけんを つづけよう！",
+                  "reply": {
+                    "en": "That's much better!",
+                    "ja": "ずっと よく なったね！"
+                  }
+                },
+                {
+                  "en": "In conclusion, the deep sea is full of surprises. Thank you for listening!",
+                  "ja": "さいごに まとめると、しんかいは おどろきで いっぱい です。きいて くれて ありがとう！",
+                  "reply": {
+                    "en": "What a nice ending!",
+                    "ja": "すてきな おわりかた！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "But why do you think it's full of surprises?",
+                "ja": "でも、どうして おどろきで いっぱい だと おもうの？"
+              },
+              "answers": [
+                {
+                  "en": "Because much of the deep sea has never been explored.",
+                  "ja": "しんかいの おおくは まだ だれも しらべた ことが ない から。",
+                  "reply": {
+                    "en": "Wow, that's true! There's so much to find.",
+                    "ja": "わあ、ほんとうだ！ みつける ものが たくさん あるね。"
+                  }
+                },
+                {
+                  "en": "Because there may be more glowing animals out there!",
+                  "ja": "まだ しらない ひかる いきものが いるかも しれない から！",
+                  "reply": {
+                    "en": "Maybe! I want to meet them, too.",
+                    "ja": "そうかもね！ ぼくも あって みたいな。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Lumi, and I'm a speaker. I just finished my talk. Ask me a question!",
+                "ja": "こんどは こうたい！ きみが ルミで、ぼくが はっぴょうした ひと。いま はっぴょうが おわったよ。ぼくに しつもん して！"
+              },
+              "answers": [
+                {
+                  "en": "What do you want your listeners to remember?",
+                  "ja": "きく ひとに なにを おぼえて いて ほしい？",
+                  "reply": {
+                    "en": "That light is very important in the dark!",
+                    "ja": "くらやみでは ひかりが とても たいせつ だって こと！"
+                  }
+                },
+                {
+                  "en": "Nice talk! What do you want your listeners to remember?",
+                  "ja": "いい はっぴょう だったね！ きく ひとに なにを おぼえて いて ほしい？",
+                  "reply": {
+                    "en": "Thanks! That the deep sea is full of surprises!",
+                    "ja": "ありがとう！ しんかいは おどろきで いっぱい だって こと！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "But my ending was a bit sudden. How should I end my talk?",
+                "ja": "でも おわりかたが ちょっと とつぜん だったんだ。はっぴょうは どう やって おわれば いい？"
+              },
+              "answers": [
+                {
+                  "en": "Say your main point again and add a message.",
+                  "ja": "いちばん だいじな ことを もう いちど いって、メッセージを そえてね。",
+                  "reply": {
+                    "en": "Got it! Main point, then a message.",
+                    "ja": "わかった！ だいじな こと、それから メッセージ だね。"
+                  }
+                },
+                {
+                  "en": "Say your main point again and add a message. You can do it!",
+                  "ja": "いちばん だいじな ことを もう いちど いって、メッセージを そえてね。きみなら できるよ！",
+                  "reply": {
+                    "en": "Thanks! I'll try it right now.",
+                    "ja": "ありがとう！ いますぐ やって みるね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a great ending! Your listeners will remember it.",
+            "ja": "すてきな おわりかた！ きく ひとも きっと おぼえて いるよ。"
+          }
         }
       },
       "recap": {
@@ -9863,12 +12458,165 @@
         ],
         "aiTask": {
           "goalJa": "リコが オズウィンさんの まえでの やくを するよ。オズウィンさんの まえで 発表の 練習を しよう。Speak slowly. Pause after each point. を まもって 話し、オズウィンさんが「How can you make it better?」と きいたら くふうを こたえよう。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm Mr. Oswin. Hello, young researcher. I'm in no hurry, so take your time. Please give me the first part of your talk. Then tell me, what will you do to make it even better?",
+          "starterEn": "Let's pretend I'm Mr. Oswin. It's rehearsal day, young one! What's your plan for a good talk?",
           "targetExpressions": [
             "Speak slowly. Pause after each point.",
             "Look at the audience and smile. ― Like this?",
             "How was my talk? ― You spoke clearly, but try to speak a little louder."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Mr. Oswin. It's rehearsal day, young one! What's your plan for a good talk?",
+                "ja": "わたしは オズウィンさんって ことに しよう。きょうは リハーサルの ひ じゃよ、わかいの！ いい はっぴょうに する ための さくせんは？"
+              },
+              "answers": [
+                {
+                  "en": "Speak slowly. Pause after each point.",
+                  "ja": "ゆっくり はなす。ポイントごとに ひと やすみ する。",
+                  "reply": {
+                    "en": "Ho ho! Slow and steady, just like a turtle!",
+                    "ja": "ほっほっ！ ゆっくり じっくり、カメと おなじじゃ！"
+                  }
+                },
+                {
+                  "en": "Speak slowly. Pause after each point. Then everyone can follow me.",
+                  "ja": "ゆっくり はなす。ポイントごとに ひと やすみ する。そうすれば みんな ついて こられる。",
+                  "reply": {
+                    "en": "Wise words! Slow and steady wins.",
+                    "ja": "かしこい ことばじゃ！ ゆっくり じっくりが いちばん。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Good. Now give the start of your talk!",
+                "ja": "よろしい。では、はっぴょうの はじめを やって ごらん！"
+              },
+              "answers": [
+                {
+                  "en": "First, the deep sea is dark. Second, it is cold. Finally, the pressure is strong.",
+                  "ja": "まず、しんかいは くらい。つぎに、つめたい。さいごに、すいあつが つよい。",
+                  "reply": {
+                    "en": "Nice and slow! Much better.",
+                    "ja": "ゆっくりで いいね！ ずっと よく なった。"
+                  }
+                },
+                {
+                  "en": "Today, I'd like to talk about the deep sea. It's dark and cold.",
+                  "ja": "きょうは しんかいに ついて はなしたいと おもいます。くらくて つめたい ところ です。",
+                  "reply": {
+                    "en": "Good pauses! I can follow you.",
+                    "ja": "いい ま じゃ！ よく わかるよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now look at the audience and smile!",
+                "ja": "では、きいて いる ひとを みて、にっこり わらって ごらん！"
+              },
+              "answers": [
+                {
+                  "en": "Like this?",
+                  "ja": "こんな かんじ？",
+                  "reply": {
+                    "en": "Perfect, young one! What a big smile!",
+                    "ja": "かんぺきじゃ、わかいの！ すてきな えがお！"
+                  }
+                },
+                {
+                  "en": "Like this? I'm smiling!",
+                  "ja": "こんな かんじ？ にっこり！",
+                  "reply": {
+                    "en": "Ho ho! Your smile makes everyone happy.",
+                    "ja": "ほっほっ！ きみの えがおで みんな うれしく なるよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Do you have any questions for me?",
+                "ja": "わしに なにか しつもんは あるかな？"
+              },
+              "answers": [
+                {
+                  "en": "Yes. How was my talk?",
+                  "ja": "うん。わたしの はっぴょう、どう だった？",
+                  "reply": {
+                    "en": "You spoke clearly, but try to speak a little louder.",
+                    "ja": "はっきり はなせて いたが、もう すこし おおきな こえで はなして ごらん。"
+                  }
+                },
+                {
+                  "en": "Yes! How was my talk? Was it too fast?",
+                  "ja": "うん！ わたしの はっぴょう、どう だった？ はやすぎた？",
+                  "reply": {
+                    "en": "Not too fast. You spoke clearly, but try to speak a little louder.",
+                    "ja": "はやすぎ ないよ。はっきり はなせて いたが、もう すこし おおきな こえで はなして ごらん。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How can you make it better?",
+                "ja": "どう すれば もっと よく なるかな？"
+              },
+              "answers": [
+                {
+                  "en": "I'll speak a little louder.",
+                  "ja": "もう すこし おおきな こえで はなすね。",
+                  "reply": {
+                    "en": "Good! The back row needs to hear you, too.",
+                    "ja": "よろしい！ うしろの れつの ひとにも きこえる ように な。"
+                  }
+                },
+                {
+                  "en": "I'll speak louder, so the back row can hear me.",
+                  "ja": "うしろの れつの ひとにも きこえる ように、おおきな こえで はなすね。",
+                  "reply": {
+                    "en": "Wise thinking! Everyone will hear you.",
+                    "ja": "かしこい かんがえじゃ！ みんなに きこえるよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Mr. Oswin, and I'm the speaker. How was my talk?",
+                "ja": "こんどは こうたい！ きみが オズウィンさんで、わたしが はっぴょうする ひと。わたしの はっぴょう、どう だった？"
+              },
+              "answers": [
+                {
+                  "en": "You spoke clearly, but try to speak a little louder.",
+                  "ja": "はっきり はなせて いたけど、もう すこし おおきな こえで はなして みて。",
+                  "reply": {
+                    "en": "Louder? OK, I'll try!",
+                    "ja": "おおきな こえ？ わかった、やって みる！"
+                  }
+                },
+                {
+                  "en": "You spoke clearly, but try to speak a little louder. And look at the audience and smile.",
+                  "ja": "はっきり はなせて いたけど、もう すこし おおきな こえで はなして みて。それから、きいて いる ひとを みて、にっこり わらってね。",
+                  "reply": {
+                    "en": "Thank you! Louder, and a big smile!",
+                    "ja": "ありがとう！ おおきな こえと、にっこり えがおね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Look! The Lamp of Knowledge is glowing! It's the fourth pearl!",
+            "ja": "みて！ ちしきの ランプが ひかってる！ 4つめの しんじゅよ！"
+          }
         }
       },
       "recap": {
@@ -10381,12 +13129,165 @@
         ],
         "aiTask": {
           "goalJa": "キコが ルミの やくを するよ。ルミが 発表を きいて しつもんするよ。That's a great question. Let me explain. で こたえて、りゆうも 言おう。ルミが「Where did you find that?」と きいたら 情報源を こたえよう。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm Lumi. I loved your talk about the deep sea. I have a question. Why is it so dark down here? And where did you find that?",
+          "starterEn": "Let's pretend I'm Lumi. I listened to your talk! I have a question. Why is it so dark here?",
           "targetExpressions": [
             "That's a great question. Let me explain.",
             "Why is it so dark here? ― That's because sunlight only reaches about 200 meters.",
             "Does that answer your question? ― Yes, thank you!"
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Lumi. I listened to your talk! I have a question. Why is it so dark here?",
+                "ja": "わたしは ルミって ことに しよう。はっぴょう きいたよ！ しつもんが あるの。ここは どうして こんなに くらいの？"
+              },
+              "answers": [
+                {
+                  "en": "That's a great question. Let me explain. That's because sunlight only reaches about 200 meters.",
+                  "ja": "いい しつもん だね。せつめい するね。ひの ひかりは 200メートルくらい までしか とどかない から だよ。",
+                  "reply": {
+                    "en": "Only 200 meters? Wow, we're much deeper than that!",
+                    "ja": "200メートル だけ？ わあ、ここは もっと ずっと ふかいね！"
+                  }
+                },
+                {
+                  "en": "That's because sunlight only reaches about 200 meters.",
+                  "ja": "ひの ひかりは 200メートルくらい までしか とどかない から だよ。",
+                  "reply": {
+                    "en": "I see! That's not very deep.",
+                    "ja": "なるほど！ それって あまり ふかく ないね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How deep are we now?",
+                "ja": "いま どのくらいの ふかさに いるの？"
+              },
+              "answers": [
+                {
+                  "en": "We're at 3,800 meters.",
+                  "ja": "3800メートルの ところに いるよ。",
+                  "reply": {
+                    "en": "Wow! That's so deep!",
+                    "ja": "わあ！ すごく ふかい！"
+                  }
+                },
+                {
+                  "en": "We're at 3,800 meters, so it's completely dark.",
+                  "ja": "3800メートルの ところに いるから、まっくら なんだ。",
+                  "reply": {
+                    "en": "No wonder I need my lights!",
+                    "ja": "だから わたしには ライトが いるのね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Where did you find that?",
+                "ja": "それ、どこで しったの？"
+              },
+              "answers": [
+                {
+                  "en": "I found it in Dr. Vale's book.",
+                  "ja": "ヴェイルはかせの ほんで みつけたよ。",
+                  "reply": {
+                    "en": "A great source! She's an expert.",
+                    "ja": "いい じょうほうげん！ はかせは せんもんか だもんね。"
+                  }
+                },
+                {
+                  "en": "In a book at the Coral Library.",
+                  "ja": "サンゴとしょかんの ほんで。",
+                  "reply": {
+                    "en": "Good! You remembered your source.",
+                    "ja": "いいね！ じょうほうげんを おぼえて いたね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So is there no sunlight at all down here?",
+                "ja": "じゃあ、ここには ひの ひかりが ぜんぜん ないの？"
+              },
+              "answers": [
+                {
+                  "en": "No, there isn't. Below about 1,000 meters, it's completely dark. Does that answer your question?",
+                  "ja": "うん、ないよ。1000メートルより ふかい ところは まっくら なんだ。いまので しつもんの こたえに なった？",
+                  "reply": {
+                    "en": "Yes, thank you! That's why I glow.",
+                    "ja": "うん、ありがとう！ だから わたしは ひかるのね。"
+                  }
+                },
+                {
+                  "en": "No, none at all. That's why many animals here make their own light.",
+                  "ja": "うん、ぜんぜん ない。だから ここの いきものの おおくは じぶんで ひかりを つくるんだ。",
+                  "reply": {
+                    "en": "Like me! My blue spots are my own light.",
+                    "ja": "わたし みたいに！ わたしの あおい てんは じぶんの ひかり なの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Lumi, and I'm the speaker. Does anyone have a question?",
+                "ja": "こんどは こうたい！ きみが ルミで、わたしが はっぴょうする ひと。だれか しつもんは ありますか？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Why is it so dark here?",
+                  "ja": "はい！ ここは どうして こんなに くらいの？",
+                  "reply": {
+                    "en": "That's a great question. Most sunlight stops at about 200 meters.",
+                    "ja": "いい しつもんね。ひの ひかりは ほとんど 200メートルくらいで とまって しまうの。"
+                  }
+                },
+                {
+                  "en": "Yes, me! I can't see anything outside. Why is it so dark here?",
+                  "ja": "はい、わたし！ そとが なにも みえないよ。ここは どうして こんなに くらいの？",
+                  "reply": {
+                    "en": "That's a great question. Let me explain. Sunlight can't reach this deep.",
+                    "ja": "いい しつもんね。せつめい するわ。ひの ひかりは こんなに ふかくまで とどかないの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Does that answer your question?",
+                "ja": "いまので しつもんの こたえに なった？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, thank you!",
+                  "ja": "うん、ありがとう！",
+                  "reply": {
+                    "en": "You're welcome! Thanks for asking.",
+                    "ja": "どういたしまして！ しつもん して くれて ありがとう。"
+                  }
+                },
+                {
+                  "en": "Yes, thank you! That was a really clear answer.",
+                  "ja": "うん、ありがとう！ とても わかりやすい こたえ だったよ。",
+                  "reply": {
+                    "en": "I'm glad! Questions help everyone learn.",
+                    "ja": "よかった！ しつもんは みんなの まなびに なるね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Great answers! You explained it so clearly.",
+            "ja": "すてきな こたえ！ とても わかりやすく せつめい できたね。"
+          }
         }
       },
       "recap": {
@@ -10894,12 +13795,165 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが ヴェイル博士の やくを するよ。ヴェイル博士が 深海の ことを しつもんするよ。わからない ときは I'm not sure, but I think ～. で 正直に 考えを 言おう。博士が「Why do you think so?」と きいたら りゆうも 言おう。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm Dr. Vale. Hello, young researcher! Here's a tricky one. How cold do you think the water is outside our dome? It's OK if you're not sure. Why do you think so?",
+          "starterEn": "Let's pretend I'm Dr. Vale. I have a question for you. How cold is the water outside the dome?",
           "targetExpressions": [
             "I'm not sure, but I think the water is about four degrees.",
             "How cold is the water outside the dome? ― It's very cold, about 2 to 4 degrees.",
             "Can you check that for us? ― Sure. Let's ask Dr. Vale."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Dr. Vale. I have a question for you. How cold is the water outside the dome?",
+                "ja": "ぼくは ヴェイルはかせって ことに しよう。きみに しつもんが あるの。ドームの そとの みずは どのくらい つめたい？"
+              },
+              "answers": [
+                {
+                  "en": "I'm not sure, but I think the water is about four degrees.",
+                  "ja": "よく わからないけど、みずは 4どくらい だと おもう。",
+                  "reply": {
+                    "en": "Good guess! Being honest is important.",
+                    "ja": "いい よそう！ しょうじきに いうのは たいせつ だよ。"
+                  }
+                },
+                {
+                  "en": "Hmm, I'm not sure, but I think the water is about four degrees. It's very cold!",
+                  "ja": "うーん、よく わからないけど、みずは 4どくらい だと おもう。すごく つめたいよ！",
+                  "reply": {
+                    "en": "Thank you for being honest!",
+                    "ja": "しょうじきに いって くれて ありがとう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why do you think so?",
+                "ja": "どうして そう おもうの？"
+              },
+              "answers": [
+                {
+                  "en": "Because sunlight can't reach this deep, nothing warms the water.",
+                  "ja": "ひの ひかりが こんなに ふかくまで とどかないから、みずを あたためる ものが ないんだ。",
+                  "reply": {
+                    "en": "That makes sense!",
+                    "ja": "なるほどね！"
+                  }
+                },
+                {
+                  "en": "Because the sun can't warm the water down here.",
+                  "ja": "ここでは たいようが みずを あたためられない から。",
+                  "reply": {
+                    "en": "Good thinking!",
+                    "ja": "いい かんがえ だね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Should we check your guess?",
+                "ja": "きみの よそうを たしかめて みる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes. Can you check that for us?",
+                  "ja": "うん。それ、たしかめて もらえる？",
+                  "reply": {
+                    "en": "Sure. Let me look at my notes.",
+                    "ja": "もちろん。ぼくの ノートを みて みるね。"
+                  }
+                },
+                {
+                  "en": "Yes, please! Can you check that for us?",
+                  "ja": "うん、おねがい！ それ、たしかめて もらえる？",
+                  "reply": {
+                    "en": "Of course! One moment, please.",
+                    "ja": "もちろん！ ちょっと まってね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I checked. Deep water is very cold, about 2 to 4 degrees. So how cold is the water outside the dome?",
+                "ja": "たしかめたよ。ふかい うみの みずは とても つめたくて、2どから 4どくらい。じゃあ、ドームの そとの みずは どのくらい つめたい？"
+              },
+              "answers": [
+                {
+                  "en": "It's very cold, about 2 to 4 degrees.",
+                  "ja": "とても つめたくて、2どから 4どくらい。",
+                  "reply": {
+                    "en": "Correct! So your guess was right!",
+                    "ja": "せいかい！ きみの よそうは あたって いたね！"
+                  }
+                },
+                {
+                  "en": "It's very cold, about 2 to 4 degrees. My guess was right!",
+                  "ja": "とても つめたくて、2どから 4どくらい。よそう、あたってた！",
+                  "reply": {
+                    "en": "Yes! Nice job!",
+                    "ja": "そう！ よく できました！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! I'm Birimo again, and I'm a visitor. You're my guide. Ask me a question!",
+                "ja": "こんどは こうたい！ ぼくは ビリモに もどって、けんがくに きた ひと。きみが あんない する ひと。ぼくに しつもん して！"
+              },
+              "answers": [
+                {
+                  "en": "How cold is the water outside the dome?",
+                  "ja": "ドームの そとの みずは どのくらい つめたい？",
+                  "reply": {
+                    "en": "Well, I'm not sure, but I think it's very cold.",
+                    "ja": "えっと、よく わからないけど、すごく つめたいと おもう。"
+                  }
+                },
+                {
+                  "en": "Here's a question. How cold is the water outside the dome?",
+                  "ja": "しつもん です。ドームの そとの みずは どのくらい つめたい？",
+                  "reply": {
+                    "en": "Oh, it's cold! I'm not sure, but I think it's about four degrees.",
+                    "ja": "うう、さむい！ よく わからないけど、4どくらい だと おもう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can you check that for us?",
+                "ja": "それ、たしかめて もらえる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure. Let's ask Dr. Vale.",
+                  "ja": "いいよ。ヴェイルはかせに きいて みよう。",
+                  "reply": {
+                    "en": "Good idea! She knows a lot about the deep sea.",
+                    "ja": "いい かんがえ！ はかせは しんかいの ことを よく しってるもんね。"
+                  }
+                },
+                {
+                  "en": "Sure. Let's ask Dr. Vale. Then I'll add the fact to my notes.",
+                  "ja": "いいよ。ヴェイルはかせに きいて みよう。それから その じじつを ノートに かきたすね。",
+                  "reply": {
+                    "en": "Great! And write down where you found it!",
+                    "ja": "いいね！ どこで しったかも かいておいてね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "You were honest, and you checked your facts. Wonderful!",
+            "ja": "しょうじきに いえて、じじつも たしかめられたね。すばらしい！"
+          }
         }
       },
       "recap": {
@@ -11408,12 +14462,165 @@
         ],
         "aiTask": {
           "goalJa": "ハルが ルミの やくを するよ。ルミが ダイオウイカの 発表を したよ。I have a question about ～. で しつもんしよう。こたえを きいたら、もう 1つ ふかい しつもん（follow-up question）も しよう。ルミが「What else do you want to know?」と きいたら つぎの しつもんを しよう。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm Lumi. That's the end of my talk about giant squid. Do you have a question for me? What else do you want to know?",
+          "starterEn": "Let's pretend I'm Lumi. That's the end of my talk about giant squid. Does anyone want to ask something?",
           "targetExpressions": [
             "I have a question about the giant squid.",
             "How big are its eyes? ― They're as big as dinner plates, about 27 centimeters.",
             "Which are bigger, males or females? ― Females are bigger."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Lumi. That's the end of my talk about giant squid. Does anyone want to ask something?",
+                "ja": "ぼくは ルミって ことに しよう。ダイオウイカの はっぴょうは これで おしまい。だれか しつもん したい ひと いる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I have a question about the giant squid.",
+                  "ja": "はい！ ダイオウイカに ついて しつもんが あります。",
+                  "reply": {
+                    "en": "Sure! I'm listening.",
+                    "ja": "どうぞ！ きいてるよ。"
+                  }
+                },
+                {
+                  "en": "Yes! I have a question about the giant squid. It's about its eyes.",
+                  "ja": "はい！ ダイオウイカに ついて しつもんが あります。めの ことです。",
+                  "reply": {
+                    "en": "The eyes! OK.",
+                    "ja": "め だね！ いいよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What would you like to ask?",
+                "ja": "なにを ききたい？"
+              },
+              "answers": [
+                {
+                  "en": "How big are its eyes?",
+                  "ja": "めは どのくらい おおきいの？",
+                  "reply": {
+                    "en": "They're as big as dinner plates, about 27 centimeters.",
+                    "ja": "おおきな おさらくらい。やく 27センチ だよ。"
+                  }
+                },
+                {
+                  "en": "How big are the giant squid's eyes?",
+                  "ja": "ダイオウイカの めは どのくらい おおきいの？",
+                  "reply": {
+                    "en": "As big as dinner plates! About 27 centimeters.",
+                    "ja": "おおきな おさらくらい！ やく 27センチ だよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What else do you want to know?",
+                "ja": "ほかに なにを しりたい？"
+              },
+              "answers": [
+                {
+                  "en": "I have a follow-up question. Which are bigger, males or females?",
+                  "ja": "もう 1つ しつもんが あります。オスと メス、どちらが おおきいの？",
+                  "reply": {
+                    "en": "Females are bigger!",
+                    "ja": "メスの ほうが おおきいよ！"
+                  }
+                },
+                {
+                  "en": "Which are bigger, males or females?",
+                  "ja": "オスと メス、どちらが おおきいの？",
+                  "reply": {
+                    "en": "Females are bigger. They can be about 12 to 13 meters long!",
+                    "ja": "メスの ほうが おおきいよ。12から 13メートルくらいに なる ことも あるんだ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why do you think its eyes are so big?",
+                "ja": "どうして めが そんなに おおきいと おもう？"
+              },
+              "answers": [
+                {
+                  "en": "I think big eyes help it catch tiny bits of light in the dark.",
+                  "ja": "おおきな めだと、くらやみの なかの ちいさな ひかりを とらえやすいと おもう。",
+                  "reply": {
+                    "en": "Great idea! Light is very important down here.",
+                    "ja": "いい かんがえ！ ここでは ひかりが とても たいせつ だもんね。"
+                  }
+                },
+                {
+                  "en": "Because it's very dark, and big eyes can catch more light.",
+                  "ja": "とても くらいから、おおきな めの ほうが ひかりを たくさん とらえられる から。",
+                  "reply": {
+                    "en": "That makes sense!",
+                    "ja": "なるほど！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Lumi, and I'll ask. How big are its eyes?",
+                "ja": "こんどは こうたい！ きみが ルミで、ぼくが しつもん するね。めは どのくらい おおきいの？"
+              },
+              "answers": [
+                {
+                  "en": "They're as big as dinner plates, about 27 centimeters.",
+                  "ja": "おおきな おさらくらい。やく 27センチ だよ。",
+                  "reply": {
+                    "en": "Wow! Bigger than my face!",
+                    "ja": "わあ！ ぼくの かおより おおきい！"
+                  }
+                },
+                {
+                  "en": "They're as big as dinner plates, about 27 centimeters. That's huge!",
+                  "ja": "おおきな おさらくらい。やく 27センチ だよ。すごく おおきいよね！",
+                  "reply": {
+                    "en": "Huge! I can't believe it!",
+                    "ja": "すごく おおきい！ しんじられない！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I have a follow-up question. Which are bigger, males or females?",
+                "ja": "もう 1つ しつもん。オスと メス、どちらが おおきいの？"
+              },
+              "answers": [
+                {
+                  "en": "Females are bigger.",
+                  "ja": "メスの ほうが おおきいよ。",
+                  "reply": {
+                    "en": "Wow! I didn't know that.",
+                    "ja": "わあ！ しらなかった。"
+                  }
+                },
+                {
+                  "en": "Females are bigger. The biggest ones are about 12 to 13 meters long.",
+                  "ja": "メスの ほうが おおきいよ。いちばん おおきい ものは 12から 13メートルくらい。",
+                  "reply": {
+                    "en": "That's as long as a bus!",
+                    "ja": "バスと おなじくらいの ながさ だね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Great questions! Follow-up questions make talks more fun.",
+            "ja": "すてきな しつもん！ もう 1つ ふかく きくと はっぴょうが もっと たのしく なるね。"
+          }
         }
       },
       "recap": {
@@ -11942,12 +15149,173 @@
         ],
         "aiTask": {
           "goalJa": "リコが オズウィンさんの やくを するよ。オズウィンさんが むずかしい しつもんを するよ。わからない ときは I'll look it up and tell you later. と こたえよう。オズウィンさんが「Where will you look?」と きいたら どこで 調べるか（本・ウェブサイト・インタビュー）と りゆうを 言おう。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm Mr. Oswin. Hello there, young one. Here is a hard question for you. Do lanternfish ever sleep? If you don't know, that's fine. Where will you look?",
+          "starterEn": "Let's pretend I'm Mr. Oswin. Here's a hard question, young one. Do lanternfish sleep, too?",
           "targetExpressions": [
             "I'll look it up and tell you later.",
             "Do lanternfish sleep, too? ― I don't know yet.",
             "I looked it up! ― Really? What did you find out?"
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Mr. Oswin. Here's a hard question, young one. Do lanternfish sleep, too?",
+                "ja": "わたしは オズウィンさんって ことに しよう。むずかしい しつもん じゃよ、わかいの。ハダカイワシも ねむるのかな？"
+              },
+              "answers": [
+                {
+                  "en": "I don't know yet. I'll look it up and tell you later.",
+                  "ja": "まだ わからない。しらべて あとで おしえるね。",
+                  "reply": {
+                    "en": "Ho ho! An honest answer. Good!",
+                    "ja": "ほっほっ！ しょうじきな こたえじゃ。よろしい！"
+                  }
+                },
+                {
+                  "en": "Well, I don't know yet. But I'll find out!",
+                  "ja": "えっと、まだ わからない。でも しらべて みる！",
+                  "reply": {
+                    "en": "Ho ho! That's the spirit!",
+                    "ja": "ほっほっ！ その いきじゃ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Where will you look?",
+                "ja": "どこで しらべるのかな？"
+              },
+              "answers": [
+                {
+                  "en": "In the encyclopedia at the Coral Library.",
+                  "ja": "サンゴとしょかんの ひゃっかじてんで。",
+                  "reply": {
+                    "en": "A good choice! It's full of facts.",
+                    "ja": "いい えらびじゃ！ じじつが いっぱい のって おる。"
+                  }
+                },
+                {
+                  "en": "I'll look in a book at the Coral Library, because good books are checked carefully.",
+                  "ja": "サンゴとしょかんの ほんで しらべるよ。いい ほんは しっかり たしかめて ある から。",
+                  "reply": {
+                    "en": "Wise! Good books are good sources.",
+                    "ja": "かしこい！ いい ほんは いい じょうほうげんじゃ。"
+                  }
+                },
+                {
+                  "en": "I'll ask Dr. Vale in an interview, because she's an expert.",
+                  "ja": "インタビューで ヴェイルはかせに きくよ。せんもんか だから。",
+                  "reply": {
+                    "en": "An expert! Good idea.",
+                    "ja": "せんもんかに きくのか！ いい かんがえじゃ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Good. Go and look it up! Oh, you're done already!",
+                "ja": "よろしい。しらべて おいで！ おや、もう おわったのか！"
+              },
+              "answers": [
+                {
+                  "en": "I looked it up! Scientists are still finding out.",
+                  "ja": "しらべたよ！ かがくしゃも まだ しらべて いる ところ なんだって。",
+                  "reply": {
+                    "en": "Really? So it's still a mystery!",
+                    "ja": "ほんとうかい？ では まだ なぞ なんじゃな！"
+                  }
+                },
+                {
+                  "en": "I looked it up! According to the encyclopedia, scientists are still finding out.",
+                  "ja": "しらべたよ！ ひゃっかじてんに よると、かがくしゃも まだ しらべて いる ところ なんだって。",
+                  "reply": {
+                    "en": "Ho ho! You checked a good source.",
+                    "ja": "ほっほっ！ いい じょうほうげんを しらべたな。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What else did you find out?",
+                "ja": "ほかに なにが わかったかな？"
+              },
+              "answers": [
+                {
+                  "en": "Many lanternfish swim up toward the surface at night to eat.",
+                  "ja": "ハダカイワシの おおくは よるに えさを たべに うみの うえの ほうへ およいで いくんだ。",
+                  "reply": {
+                    "en": "So they're busy at night!",
+                    "ja": "よるは いそがしい んじゃな！"
+                  }
+                },
+                {
+                  "en": "They swim up at night to eat, and then they go back down.",
+                  "ja": "よるに えさを たべに うえへ およいで いって、それから また したへ もどるんだ。",
+                  "reply": {
+                    "en": "Up and down every night! Amazing!",
+                    "ja": "まいばん のぼったり おりたり！ すごいのう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Mr. Oswin, and I'm the researcher. Ask me a hard question!",
+                "ja": "こんどは こうたい！ きみが オズウィンさんで、わたしが しらべる ひと。むずかしい しつもんを して！"
+              },
+              "answers": [
+                {
+                  "en": "Do lanternfish sleep, too?",
+                  "ja": "ハダカイワシも ねむるの？",
+                  "reply": {
+                    "en": "Well, I don't know yet. I'll look it up and tell you later.",
+                    "ja": "えっと、まだ わからない。しらべて あとで おしえるね。"
+                  }
+                },
+                {
+                  "en": "Here's a hard question, young one. Do lanternfish sleep, too?",
+                  "ja": "むずかしい しつもん じゃよ、わかいの。ハダカイワシも ねむるのかな？",
+                  "reply": {
+                    "en": "I don't know yet. I'll look in your encyclopedia!",
+                    "ja": "まだ わからない。オズウィンさんの ひゃっかじてんで しらべるね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I'm back! I looked it up!",
+                "ja": "もどったよ！ しらべたよ！"
+              },
+              "answers": [
+                {
+                  "en": "Really? What did you find out?",
+                  "ja": "ほんとう？ なにが わかったの？",
+                  "reply": {
+                    "en": "Scientists are still finding out! But they swim up at night to eat.",
+                    "ja": "かがくしゃも まだ しらべて いる ところ なの！ でも よるに えさを たべに うえへ およいで いくのよ。"
+                  }
+                },
+                {
+                  "en": "Really? What did you find out? Tell me!",
+                  "ja": "ほんとう？ なにが わかったの？ おしえて！",
+                  "reply": {
+                    "en": "Scientists are still finding out if they sleep!",
+                    "ja": "ねむるか どうかは、かがくしゃも まだ しらべて いる ところ なの！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Ho ho! You kept your promise. That's a true researcher!",
+            "ja": "ほっほっ！ やくそくを まもったな。それでこそ ほんものの けんきゅうしゃじゃ！"
+          }
         }
       },
       "recap": {
@@ -12469,12 +15837,165 @@
         ],
         "aiTask": {
           "goalJa": "キコが ルミの やくを するよ。ルミが 発表を おえたよ。あなたが 司会。Does anyone have any questions? / Go ahead. / We have time for one more question. を つかって しつもんタイムを すすめよう。ルミが「What did you think of my talk?」と きいたら かんそうと りゆうを 言おう。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm Lumi. That's the end of my talk about glowing fish. You're the host today! What should we do now? And what did you think of my talk?",
+          "starterEn": "Let's pretend I'm Lumi. I just finished my talk about giant squid! You're the host. What do you say now?",
           "targetExpressions": [
             "Does anyone have any questions?",
             "Yes, Kiko. Go ahead. ― Thank you. I have a question about the eyes.",
             "We have time for one more question. ― Me, please!"
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Lumi. I just finished my talk about giant squid! You're the host. What do you say now?",
+                "ja": "わたしは ルミって ことに しよう。ダイオウイカの はっぴょうが おわった ところ！ きみが しかいよ。なんて いう？"
+              },
+              "answers": [
+                {
+                  "en": "Thank you, Lumi! Does anyone have any questions?",
+                  "ja": "ルミ、ありがとう！ なにか しつもんは ありますか？",
+                  "reply": {
+                    "en": "Oh, look! Lots of hands are up!",
+                    "ja": "あっ、みて！ たくさん てが あがってる！"
+                  }
+                },
+                {
+                  "en": "Does anyone have any questions?",
+                  "ja": "なにか しつもんは ありますか？",
+                  "reply": {
+                    "en": "Wow, so many hands!",
+                    "ja": "わあ、てが いっぱい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now I'm Kiko again, in the audience. I'd like to ask something. Me, please!",
+                "ja": "ここからは キコに もどって、きく がわね。ききたい ことが あるの。はい、わたし！"
+              },
+              "answers": [
+                {
+                  "en": "Yes, Kiko. Go ahead.",
+                  "ja": "はい、キコ。どうぞ。",
+                  "reply": {
+                    "en": "Thank you. I have a question about the eyes.",
+                    "ja": "ありがとう。めに ついて しつもんが あります。"
+                  }
+                },
+                {
+                  "en": "OK, Kiko. Go ahead. What's your question?",
+                  "ja": "では、キコ。どうぞ。しつもんは なんですか？",
+                  "reply": {
+                    "en": "Thank you. Why are the eyes so big?",
+                    "ja": "ありがとう。どうして めは あんなに おおきいの？"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "The speaker answered my question. Big eyes catch tiny bits of light! What do you say next, host?",
+                "ja": "はっぴょうした ひとが こたえて くれたわ。おおきな めは ちいさな ひかりを とらえるんだって！ しかいさん、つぎは なんて いう？"
+              },
+              "answers": [
+                {
+                  "en": "We have time for one more question.",
+                  "ja": "あと 1つ しつもんを うける じかんが あります。",
+                  "reply": {
+                    "en": "Me, please! I have one more!",
+                    "ja": "はい、わたし！ もう 1つ あるの！"
+                  }
+                },
+                {
+                  "en": "Great answer! We have time for one more question.",
+                  "ja": "すてきな こたえ！ あと 1つ しつもんを うける じかんが あります。",
+                  "reply": {
+                    "en": "Me, please! Me!",
+                    "ja": "はい、わたし！ わたし！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's pretend I'm Lumi again. Thank you for hosting! What did you think of my talk?",
+                "ja": "また ルミって ことに しよう。しかいを して くれて ありがとう！ わたしの はっぴょう、どう だった？"
+              },
+              "answers": [
+                {
+                  "en": "It was great because the facts were so surprising.",
+                  "ja": "じじつが すごく おどろく ことばかり だったから、すばらしかったよ。",
+                  "reply": {
+                    "en": "Thank you! I worked hard on those facts.",
+                    "ja": "ありがとう！ がんばって しらべたの。"
+                  }
+                },
+                {
+                  "en": "I loved it because I learned about the giant squid's eyes.",
+                  "ja": "ダイオウイカの めの ことが わかったから、だいすき だったよ。",
+                  "reply": {
+                    "en": "I'm so happy! The eyes are my favorite part, too.",
+                    "ja": "うれしい！ めの ところは わたしも いちばん すきなの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're in the audience, and I'm the host. We have time for one more question. Raise your hand!",
+                "ja": "こんどは こうたい！ きみが きく がわで、わたしが しかい。あと 1つ しつもんを うける じかんが あります。てを あげてね！"
+              },
+              "answers": [
+                {
+                  "en": "Me, please!",
+                  "ja": "はい、わたし！",
+                  "reply": {
+                    "en": "I see your hand!",
+                    "ja": "てが みえたわ！"
+                  }
+                },
+                {
+                  "en": "Me, please! I'd like to ask something.",
+                  "ja": "はい、わたし！ ききたい ことが あります。",
+                  "reply": {
+                    "en": "OK! I see your hand!",
+                    "ja": "わかった！ てが みえたわ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Yes, you in the front! Go ahead.",
+                "ja": "はい、まえの きみ！ どうぞ。"
+              },
+              "answers": [
+                {
+                  "en": "Thank you. I have a question about the eyes.",
+                  "ja": "ありがとう。めに ついて しつもんが あります。",
+                  "reply": {
+                    "en": "Good question! Let's hear the answer.",
+                    "ja": "いい しつもん！ こたえを きいて みよう。"
+                  }
+                },
+                {
+                  "en": "Thank you. I have a question about the eyes. Why are they so big?",
+                  "ja": "ありがとう。めに ついて しつもんが あります。どうして あんなに おおきいの？",
+                  "reply": {
+                    "en": "Great question! Let's ask the speaker.",
+                    "ja": "いい しつもん！ はっぴょうした ひとに きいて みよう。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Wonderful hosting! Look, Lumi's lamp is glowing. A fifth pearl! Only one more to go!",
+            "ja": "すばらしい しかい！ みて、ルミの ランプが ひかってる。5つめの しんじゅ！ あと 1つ だけ！"
+          }
         }
       },
       "recap": {
@@ -13004,12 +16525,165 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが オズウィンさんの やくを するよ。オズウィンさんと 2 つの 資料を くらべよう。Source A says ～, but source B says ～. で ちがいを 言おう。オズウィンさんが「Which one should we believe, and why?」と きいたら Let's check more sources. と りゆうを 言おう。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm Mr. Oswin. Hello, young researcher. One book says a giant squid was 12 meters long. Another says 13 meters. Can you compare them for me? Which one should we believe, and why?",
+          "starterEn": "Let's pretend I'm Mr. Oswin. Here are two sources about giant squid, young one. What do they say?",
           "targetExpressions": [
             "Source A says the squid was 12 meters long, but source B says it was 13 meters long.",
             "Which one is right? ― Sources can disagree, so let's check more sources.",
             "What does source C say? ― It says scientists are still finding out."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Mr. Oswin. Here are two sources about giant squid, young one. What do they say?",
+                "ja": "ぼくは オズウィンさんって ことに しよう。ダイオウイカに ついての しりょうが 2つ あるぞ、わかいの。なんと かいて あるかな？"
+              },
+              "answers": [
+                {
+                  "en": "Source A says the squid was 12 meters long, but source B says it was 13 meters long.",
+                  "ja": "しりょう A には イカは 12メートル、でも しりょう B には 13メートル って かいて あるよ。",
+                  "reply": {
+                    "en": "Oh my! They don't agree, do they?",
+                    "ja": "おや！ くいちがって おるのう。"
+                  }
+                },
+                {
+                  "en": "They're different. Source A says the squid was 12 meters long, but source B says it was 13 meters long.",
+                  "ja": "ちがうよ。しりょう A には イカは 12メートル、でも しりょう B には 13メートル って かいて ある。",
+                  "reply": {
+                    "en": "Good eyes, young one! They disagree.",
+                    "ja": "よく きづいたな、わかいの！ くいちがって おる。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Which one should we believe, and why?",
+                "ja": "どちらを しんじれば いいかな？ それは どうしてかな？"
+              },
+              "answers": [
+                {
+                  "en": "I'm not sure. Sources can disagree, so let's check more sources.",
+                  "ja": "よく わからない。しりょうは くいちがう ことが あるから、もっと しりょうを しらべよう。",
+                  "reply": {
+                    "en": "Wise! One source is not enough.",
+                    "ja": "かしこい！ しりょう 1つ だけでは たりんのじゃ。"
+                  }
+                },
+                {
+                  "en": "Maybe both, because they might be about two different squid.",
+                  "ja": "どっちも かも。ちがう 2ひきの イカの ことかも しれない から。",
+                  "reply": {
+                    "en": "Ho ho! Good thinking!",
+                    "ja": "ほっほっ！ いい かんがえじゃ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here is source C. What does source C say?",
+                "ja": "これが しりょう C じゃ。しりょう C には なんと かいて あるかな？"
+              },
+              "answers": [
+                {
+                  "en": "It says scientists are still finding out.",
+                  "ja": "かがくしゃも まだ しらべて いる ところ だって。",
+                  "reply": {
+                    "en": "Right! Not everything is known yet.",
+                    "ja": "そのとおり！ まだ ぜんぶは わかって おらんのじゃ。"
+                  }
+                },
+                {
+                  "en": "It says scientists are still finding out. Most big ones are about 10 to 13 meters long.",
+                  "ja": "かがくしゃも まだ しらべて いる ところ だって。おおきい ものは たいてい 10から 13メートルくらい。",
+                  "reply": {
+                    "en": "Good reading, young one!",
+                    "ja": "よく よめたな、わかいの！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So what should good researchers do?",
+                "ja": "では、いい けんきゅうしゃは どう すれば いいかな？"
+              },
+              "answers": [
+                {
+                  "en": "We should check more sources and write down where each number came from.",
+                  "ja": "もっと しりょうを しらべて、それぞれの かずが どこから きたか かいておく べきだよ。",
+                  "reply": {
+                    "en": "Ho ho! You sound just like me!",
+                    "ja": "ほっほっ！ まるで わしの ようじゃ！"
+                  }
+                },
+                {
+                  "en": "We should check more sources.",
+                  "ja": "もっと しりょうを しらべる べきだよ。",
+                  "reply": {
+                    "en": "Exactly, young one!",
+                    "ja": "そのとおりじゃ、わかいの！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Mr. Oswin, and I'm the reader. Source A says 12 meters, but source B says 13 meters!",
+                "ja": "こんどは こうたい！ きみが オズウィンさんで、ぼくが よむ ひと。しりょう A は 12メートル、でも しりょう B は 13メートル！"
+              },
+              "answers": [
+                {
+                  "en": "Well! Which one is right?",
+                  "ja": "ふむ！ どちらが ただしいのかな？",
+                  "reply": {
+                    "en": "Maybe both! Let's check more sources.",
+                    "ja": "どっちも かも！ もっと しりょうを しらべよう。"
+                  }
+                },
+                {
+                  "en": "Which one is right? Let's check more sources, young one!",
+                  "ja": "どちらが ただしいのかな？ もっと しりょうを しらべるのじゃ、わかいの！",
+                  "reply": {
+                    "en": "Ha ha! You sound just like Mr. Oswin!",
+                    "ja": "あはは！ ほんとうに オズウィンさん みたい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! Here's source C!",
+                "ja": "みて！ しりょう C だよ！"
+              },
+              "answers": [
+                {
+                  "en": "What does source C say?",
+                  "ja": "しりょう C には なんと かいて あるかな？",
+                  "reply": {
+                    "en": "It says scientists are still finding out!",
+                    "ja": "かがくしゃも まだ しらべて いる ところ だって！"
+                  }
+                },
+                {
+                  "en": "Good job! What does source C say?",
+                  "ja": "よく やった！ しりょう C には なんと かいて あるかな？",
+                  "reply": {
+                    "en": "Most big ones are about 10 to 13 meters long!",
+                    "ja": "おおきい ものは たいてい 10から 13メートルくらい だって！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "You checked your sources like true researchers! Mr. Oswin would be proud.",
+            "ja": "ほんものの けんきゅうしゃ みたいに しりょうを たしかめたね！ オズウィンさんも きっと よろこぶよ。"
+          }
         }
       },
       "recap": {
@@ -13523,12 +17197,173 @@
         ],
         "aiTask": {
           "goalJa": "ハルが ヴェイル博士の やくを するよ。ヴェイル博士と 深海を まもる 方法を 話そう。We need to protect ～. を つかおう。博士が「Why is that important?」と きいたら りゆうを、「What else can we do?」と きいたら べつの アイデアを 言おう。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm Dr. Vale. Scientists have found plastic even in the deepest trench. That makes me sad. What do you think kids can do to help? Why is that important?",
+          "starterEn": "Let's pretend I'm Dr. Vale. Look at this photo. There's a plastic bag at the bottom of the trench! What do you think?",
           "targetExpressions": [
             "We need to protect the places where these animals live.",
             "What can kids do? ― We can use less plastic and bring our own bottles.",
             "Let's share what we learned with our families. ― That's a great idea!"
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Dr. Vale. Look at this photo. There's a plastic bag at the bottom of the trench! What do you think?",
+                "ja": "ぼくは ヴェイルはかせって ことに しよう。この しゃしんを みて。かいこうの そこに ビニールぶくろが あるの！ どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "That's so sad. We need to protect the places where these animals live.",
+                  "ja": "すごく かなしい。この いきものたちが すむ ばしょを まもらなきゃ。",
+                  "reply": {
+                    "en": "I agree. The deep sea is their home.",
+                    "ja": "そうね。しんかいは いきものたちの いえ だもの。"
+                  }
+                },
+                {
+                  "en": "No way! We need to protect the places where these animals live.",
+                  "ja": "うそ！ この いきものたちが すむ ばしょを まもらなきゃ。",
+                  "reply": {
+                    "en": "Yes. Plastic can travel a long way in the ocean.",
+                    "ja": "ええ。プラスチックは うみの なかを とおくまで ながれて いくのよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why is that important?",
+                "ja": "それは どうして たいせつ なの？"
+              },
+              "answers": [
+                {
+                  "en": "Because the animals can't live in a dirty ocean.",
+                  "ja": "うみが よごれると いきものが すめなく なる から。",
+                  "reply": {
+                    "en": "That's right.",
+                    "ja": "そのとおりね。"
+                  }
+                },
+                {
+                  "en": "Because plastic can hurt the animals in the deep sea.",
+                  "ja": "プラスチックは しんかいの いきものを きずつける ことが ある から。",
+                  "reply": {
+                    "en": "Yes, sadly it can.",
+                    "ja": "ええ、ざんねん だけど そうなの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "But the deep sea is so far away. Do you have a question for me?",
+                "ja": "でも、しんかいは とても とおいわ。わたしに なにか しつもんは ある？"
+              },
+              "answers": [
+                {
+                  "en": "Yes. What can kids do?",
+                  "ja": "うん。こどもには なにが できる？",
+                  "reply": {
+                    "en": "Lots of things! For example, we can use less plastic.",
+                    "ja": "たくさん あるわ！ たとえば、プラスチックを へらせるわね。"
+                  }
+                },
+                {
+                  "en": "Yes! It's so far away. What can kids do?",
+                  "ja": "うん！ とても とおいよね。こどもには なにが できる？",
+                  "reply": {
+                    "en": "Good question! For example, we can use less plastic.",
+                    "ja": "いい しつもん！ たとえば、プラスチックを へらせるわ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What else can we do?",
+                "ja": "ほかに なにが できる？"
+              },
+              "answers": [
+                {
+                  "en": "Let's share what we learned with our families.",
+                  "ja": "まなんだ ことを かぞくに つたえよう。",
+                  "reply": {
+                    "en": "Yes! Then more people will care.",
+                    "ja": "そう！ そう すれば たいせつに おもう ひとが ふえるわ。"
+                  }
+                },
+                {
+                  "en": "We can pick up trash at the beach.",
+                  "ja": "うみべで ごみを ひろえるよ。",
+                  "reply": {
+                    "en": "Yes! Trash on the beach can go into the sea.",
+                    "ja": "そう！ うみべの ごみは うみに ながれて しまう ことが あるの。"
+                  }
+                },
+                {
+                  "en": "We can 〇〇.",
+                  "ja": "〇〇 が できるよ。",
+                  "reply": {
+                    "en": "Great idea! Every little thing helps.",
+                    "ja": "いい かんがえ！ ちいさな ことが みんな やくに たつわ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Dr. Vale, and I'm a student. The deep sea is so far away. What can kids do?",
+                "ja": "こんどは こうたい！ きみが ヴェイルはかせで、ぼくが せいと。しんかいは とても とおいよね。こどもには なにが できる？"
+              },
+              "answers": [
+                {
+                  "en": "We can use less plastic and bring our own bottles.",
+                  "ja": "プラスチックを へらして、じぶんの すいとうを もって いけるよ。",
+                  "reply": {
+                    "en": "OK! I'll take my water bottle to school.",
+                    "ja": "わかった！ がっこうに すいとうを もって いくね。"
+                  }
+                },
+                {
+                  "en": "We can bring our own bottles. For example, I always take my water bottle on trips.",
+                  "ja": "じぶんの すいとうを もって いけるよ。たとえば、わたしは りょこうに いつも すいとうを もって いくんだ。",
+                  "reply": {
+                    "en": "Me too! I'll bring mine on trips.",
+                    "ja": "ぼくも！ りょこうに もって いくよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I have one more idea. Let's share what we learned with our families!",
+                "ja": "もう 1つ アイデアが あるよ。まなんだ ことを かぞくに つたえよう！"
+              },
+              "answers": [
+                {
+                  "en": "That's a great idea!",
+                  "ja": "それは すてきな かんがえ だね！",
+                  "reply": {
+                    "en": "Thanks! I'll tell my family tonight.",
+                    "ja": "ありがとう！ こんや かぞくに はなすよ。"
+                  }
+                },
+                {
+                  "en": "That's a great idea! Your family will be happy to learn.",
+                  "ja": "それは すてきな かんがえ だね！ かぞくも しれて よろこぶよ。",
+                  "reply": {
+                    "en": "I hope so! I'll tell them about Lumi, too.",
+                    "ja": "そうだと いいな！ ルミの ことも はなすよ。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thank you for caring about the deep sea! Lumi will be so happy.",
+            "ja": "しんかいを たいせつに おもって くれて ありがとう！ ルミも きっと よろこぶよ。"
+          }
         }
       },
       "recap": {
@@ -14064,12 +17899,141 @@
         ],
         "aiTask": {
           "goalJa": "リコが ルミの やくを するよ。ルミと いっしょに 発表げんこうを 考えよう。Today, I'd like to talk about ～. で はじめて In conclusion, ～. で おわろう。ルミが「Where did you find that?」と きいたら 情報源を こたえよう。ほんとうの なまえや じゅうしょは いわなくて いいよ（ものがたりの なまえで いいよ）。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm Lumi. Time to write a great script! Which deep-sea animal do you want to talk about? How will you start your talk, and where did you find your facts?",
+          "starterEn": "Let's pretend I'm Lumi. Let's write a script about lanternfish together! How should we start?",
           "targetExpressions": [
             "Today, I'd like to talk about lanternfish. In conclusion, they are small but very important.",
             "How can we make it better? ― Let's cut the extra words and add a fact.",
             "Where did you find that? ― I found it in a book at the Coral Library."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Lumi. Let's write a script about lanternfish together! How should we start?",
+                "ja": "わたしは ルミって ことに しよう。いっしょに ハダカイワシの はっぴょうげんこうを かこう！ どう やって はじめる？"
+              },
+              "answers": [
+                {
+                  "en": "Today, I'd like to talk about lanternfish.",
+                  "ja": "きょうは ハダカイワシに ついて はなしたいと おもいます。",
+                  "reply": {
+                    "en": "A great start! Short and clear.",
+                    "ja": "すてきな はじまり！ みじかくて わかりやすい。"
+                  }
+                },
+                {
+                  "en": "Let's start like this. Today, I'd like to talk about lanternfish.",
+                  "ja": "こんな ふうに はじめよう。きょうは ハダカイワシに ついて はなしたいと おもいます。",
+                  "reply": {
+                    "en": "Perfect! Everyone will know the topic.",
+                    "ja": "かんぺき！ みんな テーマが わかるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's my next line. Lanternfish are very, very, very cute! What do you think?",
+                "ja": "つぎの ぶんは これ。ハダカイワシは とっても とっても とっても かわいい！ どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "Ha ha! That's not a fact. How can we make it better?",
+                  "ja": "あはは！ それは じじつ じゃ ないよ。どう すれば もっと よく なる？",
+                  "reply": {
+                    "en": "OK! Let's cut the extra words!",
+                    "ja": "よし！ よけいな ことばを けそう！"
+                  }
+                },
+                {
+                  "en": "Let's cut the extra words and add a fact.",
+                  "ja": "よけいな ことばを けして、じじつを たそう。",
+                  "reply": {
+                    "en": "Good idea! But I really am cute!",
+                    "ja": "いい かんがえ！ でも わたし、ほんとうに かわいいのに！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "OK! Here's a fact. Many lanternfish swim up toward the surface at night to eat!",
+                "ja": "わかった！ じじつは これ。ハダカイワシの おおくは よるに えさを たべに うみの うえの ほうへ およいで いくの！"
+              },
+              "answers": [
+                {
+                  "en": "Great fact! Where did you find that?",
+                  "ja": "いい じじつ！ それ、どこで しったの？",
+                  "reply": {
+                    "en": "In Mr. Oswin's encyclopedia at the Coral Library.",
+                    "ja": "サンゴとしょかんの オズウィンさんの ひゃっかじてんで。"
+                  }
+                },
+                {
+                  "en": "I know that, too! I found it in a book at the Coral Library.",
+                  "ja": "わたしも しってる！ サンゴとしょかんの ほんで みつけたよ。",
+                  "reply": {
+                    "en": "A good source! Let's write it down.",
+                    "ja": "いい じょうほうげん！ かいて おこう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How should we end the script?",
+                "ja": "げんこうは どう やって おわる？"
+              },
+              "answers": [
+                {
+                  "en": "In conclusion, they are small but very important.",
+                  "ja": "さいごに まとめると、ハダカイワシは ちいさい けれど とても たいせつ です。",
+                  "reply": {
+                    "en": "I love it! Small but important, just like me!",
+                    "ja": "すてき！ ちいさい けど たいせつ。わたし みたい！"
+                  }
+                },
+                {
+                  "en": "In conclusion, they are small but very important. Thank you for listening!",
+                  "ja": "さいごに まとめると、ハダカイワシは ちいさい けれど とても たいせつ です。きいて くれて ありがとう！",
+                  "reply": {
+                    "en": "What a nice ending!",
+                    "ja": "すてきな おわりかた！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now read the start and the end together!",
+                "ja": "では、はじめと おわりを つづけて よんで！"
+              },
+              "answers": [
+                {
+                  "en": "Today, I'd like to talk about lanternfish. In conclusion, they are small but very important.",
+                  "ja": "きょうは ハダカイワシに ついて はなしたいと おもいます。さいごに まとめると、ハダカイワシは ちいさい けれど とても たいせつ です。",
+                  "reply": {
+                    "en": "Wonderful! It starts and ends well.",
+                    "ja": "すばらしい！ はじめも おわりも ばっちり。"
+                  }
+                },
+                {
+                  "en": "Sure! Today, I'd like to talk about lanternfish. In conclusion, they are small but very important. Thank you!",
+                  "ja": "いいよ！ きょうは ハダカイワシに ついて はなしたいと おもいます。さいごに まとめると、ハダカイワシは ちいさい けれど とても たいせつ です。ありがとう！",
+                  "reply": {
+                    "en": "Great! Now let's add more facts in the middle.",
+                    "ja": "いいね！ つぎは まんなかに じじつを たそう。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a great script! You can write a talk about anything now.",
+            "ja": "すてきな げんこう！ もう どんな はっぴょうでも かけるね。"
+          }
         }
       },
       "recap": {
@@ -14602,12 +18566,165 @@
         ],
         "aiTask": {
           "goalJa": "キコが ルミの やくを するよ。ルミと しんかいの都の おもいでを 話そう。In short, we learned how to ～. で まとめよう。ルミが「What was your favorite part, and why?」と きいたら りゆうを 言おう。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm Lumi. I can't believe your time here is almost over! What did you learn in Deep Sea City? In short, please! And what was your favorite part, and why?",
+          "starterEn": "Let's pretend I'm Lumi. This is your last tour of Deep Sea City. What did you learn here?",
           "targetExpressions": [
             "In short, we learned how to research, summarize and present.",
             "What was your favorite place? ― I loved the Coral Library because Mr. Oswin helped us.",
             "Look at this old door! ― It's locked. Where does it go?"
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Lumi. This is your last tour of Deep Sea City. What did you learn here?",
+                "ja": "わたしは ルミって ことに しよう。しんかいの みやこの さいごの ツアーね。ここで なにを まなんだ？"
+              },
+              "answers": [
+                {
+                  "en": "In short, we learned how to research, summarize and present.",
+                  "ja": "ひとことで いうと、しらべかた、まとめかた、はっぴょうの しかたを まなんだよ。",
+                  "reply": {
+                    "en": "That's a lot! You worked so hard.",
+                    "ja": "たくさんね！ ほんとうに がんばったね。"
+                  }
+                },
+                {
+                  "en": "We learned so much! In short, we learned how to research, summarize and present.",
+                  "ja": "たくさん まなんだよ！ ひとことで いうと、しらべかた、まとめかた、はっぴょうの しかたを まなんだ。",
+                  "reply": {
+                    "en": "Wow! You're real researchers now.",
+                    "ja": "わあ！ もう ほんものの けんきゅうしゃ だね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What was your favorite place?",
+                "ja": "いちばん すきな ばしょは どこ だった？"
+              },
+              "answers": [
+                {
+                  "en": "I loved the Coral Library because Mr. Oswin helped us.",
+                  "ja": "サンゴとしょかんが だいすき だった。オズウィンさんが たすけて くれた から。",
+                  "reply": {
+                    "en": "He's so wise! He'll miss you.",
+                    "ja": "オズウィンさんは かしこい もんね！ きっと さみしがるわ。"
+                  }
+                },
+                {
+                  "en": "I loved the aquarium hall, because the glowing fish looked like tiny stars!",
+                  "ja": "すいぞくかんの ホールが だいすき だった。ひかる さかなが ちいさな ほし みたい だった から！",
+                  "reply": {
+                    "en": "My friends live there! They'll be happy to hear that.",
+                    "ja": "わたしの ともだちが すんで いるの！ きいたら よろこぶわ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now ask me the same question!",
+                "ja": "こんどは わたしに おなじ しつもんを して！"
+              },
+              "answers": [
+                {
+                  "en": "What was your favorite place?",
+                  "ja": "いちばん すきな ばしょは どこ だった？",
+                  "reply": {
+                    "en": "The aquarium hall! The glowing fish are my friends.",
+                    "ja": "すいぞくかんの ホール！ ひかる さかなは わたしの ともだち なの。"
+                  }
+                },
+                {
+                  "en": "What was your favorite place, Lumi?",
+                  "ja": "ルミ、いちばん すきな ばしょは どこ だった？",
+                  "reply": {
+                    "en": "The Great Dome, because I heard all your talks there!",
+                    "ja": "だいドーム！ そこで みんなの はっぴょうを きいた から！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Wait, look over here!",
+                "ja": "まって、こっちを みて！"
+              },
+              "answers": [
+                {
+                  "en": "Look at this old door!",
+                  "ja": "この ふるい とびらを みて！",
+                  "reply": {
+                    "en": "Wow! It has dragons, castles, rabbits and stars on it!",
+                    "ja": "わあ！ ドラゴンと おしろと ウサギと ほしが ほって ある！"
+                  }
+                },
+                {
+                  "en": "Look at this old door! It has dragons and castles on it.",
+                  "ja": "この ふるい とびらを みて！ ドラゴンと おしろが ほって あるよ。",
+                  "reply": {
+                    "en": "And rabbits and stars, too!",
+                    "ja": "ウサギと ほしも ある！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's try to open it. Oh no, it won't open!",
+                "ja": "あけて みよう。あれ、あかない！"
+              },
+              "answers": [
+                {
+                  "en": "It's locked. Where does it go?",
+                  "ja": "かぎが かかってる。どこに つながって いるの？",
+                  "reply": {
+                    "en": "Nobody knows where it goes.",
+                    "ja": "どこに つながって いるか、だれも しらないの。"
+                  }
+                },
+                {
+                  "en": "Oh, it's locked. Where does it go, Lumi?",
+                  "ja": "あれ、かぎが かかってる。ルミ、どこに つながって いるの？",
+                  "reply": {
+                    "en": "Nobody knows! It's a mystery.",
+                    "ja": "だれも しらないの！ なぞ なのよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Do you think we'll find out?",
+                "ja": "いつか わかると おもう？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Maybe we'll find out someday!",
+                  "ja": "うん！ いつか わかるかもね！",
+                  "reply": {
+                    "en": "I hope so!",
+                    "ja": "そうだと いいな！"
+                  }
+                },
+                {
+                  "en": "Yes, I think so. Let's come back and try again.",
+                  "ja": "うん、そう おもう。また きて ためして みよう。",
+                  "reply": {
+                    "en": "Good idea! I'll wait for you.",
+                    "ja": "いい かんがえ！ まってるね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thank you for visiting Deep Sea City! I'll always remember you.",
+            "ja": "しんかいの みやこに きて くれて ありがとう！ ずっと わすれないよ。"
+          }
         }
       },
       "recap": {
@@ -15131,12 +19248,165 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが ルミの やくを するよ。ルミが 研究発表会の しつもんタイムで しつもんするよ。みじかい 発表を して Thank you for listening. Are there any questions? で しめくくろう。ルミが「Where did you find that?」と きいたら 情報源を、わからない ときは I'm not sure, but ～. で こたえよう。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm Lumi. Welcome to the Research Festival! It's your turn. Please tell us what you found out about the deep sea. When you finish, I'll ask a question. Where did you find your facts?",
+          "starterEn": "Let's pretend I'm Lumi. Welcome to the Research Festival! You're first. Please start your talk!",
           "targetExpressions": [
             "Thank you for listening. Are there any questions?",
             "Every good answer begins with a good question!",
             "Look! The old door is opening! ― I can hear someone telling a story!"
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Lumi. Welcome to the Research Festival! You're first. Please start your talk!",
+                "ja": "ぼくは ルミって ことに しよう。けんきゅう はっぴょうかいへ ようこそ！ きみが さいしょ。はっぴょうを はじめてね！"
+              },
+              "answers": [
+                {
+                  "en": "Today, I'd like to talk about giant squid.",
+                  "ja": "きょうは ダイオウイカに ついて はなしたいと おもいます。",
+                  "reply": {
+                    "en": "Giant squid! I'm listening.",
+                    "ja": "ダイオウイカ！ きいてるよ。"
+                  }
+                },
+                {
+                  "en": "Good morning, everyone. Today, I'd like to talk about giant squid.",
+                  "ja": "みなさん、おはよう ございます。きょうは ダイオウイカに ついて はなしたいと おもいます。",
+                  "reply": {
+                    "en": "Good morning! I'm so excited!",
+                    "ja": "おはよう！ わくわく するよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Tell us your main point!",
+                "ja": "いちばん だいじな ことを おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "The biggest giant squid are about 12 to 13 meters long.",
+                  "ja": "いちばん おおきい ダイオウイカは 12から 13メートルくらい です。",
+                  "reply": {
+                    "en": "Wow, that's so long!",
+                    "ja": "わあ、すごく ながい！"
+                  }
+                },
+                {
+                  "en": "In conclusion, the biggest giant squid are about 12 to 13 meters long.",
+                  "ja": "さいごに まとめると、いちばん おおきい ダイオウイカは 12から 13メートルくらい です。",
+                  "reply": {
+                    "en": "As long as a bus! Amazing!",
+                    "ja": "バスくらい ながい！ すごい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Is that the end of your talk?",
+                "ja": "はっぴょうは これで おわり？"
+              },
+              "answers": [
+                {
+                  "en": "Yes. Thank you for listening. Are there any questions?",
+                  "ja": "はい。きいて くれて ありがとう。なにか しつもんは ありますか？",
+                  "reply": {
+                    "en": "Me! I have a question!",
+                    "ja": "はい、ぼく！ しつもんが ある！"
+                  }
+                },
+                {
+                  "en": "Yes. They are really huge! Thank you for listening. Are there any questions?",
+                  "ja": "はい。ほんとうに おおきい です！ きいて くれて ありがとう。なにか しつもんは ありますか？",
+                  "reply": {
+                    "en": "Great talk! I have a question!",
+                    "ja": "すてきな はっぴょう！ しつもんが あるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Where did you find that?",
+                "ja": "それ、どこで しったの？"
+              },
+              "answers": [
+                {
+                  "en": "I found it in Mr. Oswin's book at the Coral Library.",
+                  "ja": "サンゴとしょかんの オズウィンさんの ほんで みつけたよ。",
+                  "reply": {
+                    "en": "A good source!",
+                    "ja": "いい じょうほうげん！"
+                  }
+                },
+                {
+                  "en": "In a book at the Coral Library.",
+                  "ja": "サンゴとしょかんの ほんで。",
+                  "reply": {
+                    "en": "Great! You remembered your source.",
+                    "ja": "いいね！ じょうほうげんを おぼえて いたね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "One more question. Do giant squid sleep?",
+                "ja": "もう 1つ しつもん。ダイオウイカは ねむるの？"
+              },
+              "answers": [
+                {
+                  "en": "I'm not sure, but scientists are still finding out.",
+                  "ja": "よく わからないけど、かがくしゃも まだ しらべて いる ところ です。",
+                  "reply": {
+                    "en": "Just like lanternfish!",
+                    "ja": "ハダカイワシと おなじ だね！"
+                  }
+                },
+                {
+                  "en": "I'm not sure. Scientists are still finding out. Every good answer begins with a good question!",
+                  "ja": "よく わかりません。かがくしゃも まだ しらべて いる ところ です。いい こたえは いい しつもんから はじまる！",
+                  "reply": {
+                    "en": "Ha ha! That's so true!",
+                    "ja": "あはは！ ほんとうに そうだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Listen! Everyone is clapping! Oh, look over there! What's happening?",
+                "ja": "きいて！ みんな はくしゅ してる！ あっ、あっちを みて！ なにが おきてるの？"
+              },
+              "answers": [
+                {
+                  "en": "Look! The old door is opening!",
+                  "ja": "みて！ ふるい とびらが ひらいて いく！",
+                  "reply": {
+                    "en": "I can hear someone telling a story!",
+                    "ja": "だれかが おはなしを して いる こえが きこえる！"
+                  }
+                },
+                {
+                  "en": "Look! The old door is opening! I can hear someone telling a story!",
+                  "ja": "みて！ ふるい とびらが ひらいて いく！ だれかが おはなしを して いる こえが きこえる！",
+                  "reply": {
+                    "en": "Me too! And there's a path of glowing pages!",
+                    "ja": "ぼくも！ それに ひかる ページの みちが ある！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a wonderful festival! Look, the sixth pearl! The Lamp of Knowledge is shining bright!",
+            "ja": "すてきな はっぴょうかい だったね！ みて、6つめの しんじゅ！ ちしきの ランプが きらきら かがやいてる！"
+          }
         }
       },
       "recap": {

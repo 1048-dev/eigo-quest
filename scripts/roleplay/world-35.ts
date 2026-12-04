@@ -548,7 +548,7 @@ export const WORLD_35: LessonRolePlay[] = [
     ]),
     T("Now let's switch! You're Leo, and I'm on the council. I see your point, but I think wild animals should live in nature!", "こんどは こうたい！ きみが レオで、わたしが ぎかいの メンバー。いいたい ことは わかるよ。でも、やせいの どうぶつは しぜんの なかで くらすべきだと おもう！", [
       ["What do you mean by nature?", "しぜんって どういう いみ？", "I mean forests, rivers and the sea.", "もりや かわや うみの ことよ。"],
-      ["Wait. What do you mean by nature?", "まって。しぜんって どういう いみ？", "Places like forests, rivers and the sea.", "もりや かわや うみの ような ばしょよ。"],
+      ["Interesting! What do you mean by nature?", "おもしろいね！ しぜんって どういう いみ？", "Places like forests, rivers and the sea.", "もりや かわや うみの ような ばしょよ。"],
     ]),
     T("Let's switch back! I'm Leo again. OK, you got me! Maybe a monkey should live in the forest!", "また こうたい！ わたしが レオに もどるね。わかった、まいった！ サルは もりで くらす ほうが いいのかも！", [
       ["I think so, too. For example, a monkey needs tall trees and its family.", "わたしも そう おもう。たとえば、サルには たかい きと かぞくが ひつよう なんだ。", "Tall trees and its family. You're right.", "たかい きと かぞく。きみの いうとおり だね。"],
