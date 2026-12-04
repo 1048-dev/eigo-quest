@@ -141,12 +141,149 @@
         ],
         "aiTask": {
           "goalJa": "キコが フェンの やくを するよ。フェンに 砂漠の ことを きこう。How often does it rain here? と きいて、It hardly ever rains here. の ように hardly ever を つかって こたえて みよう",
-          "starterEn": "Hi there! Let's pretend I'm Fen, a fennec fox. Welcome to the Desert of the Sun! Look around. What do you see? What do you think the weather is like here?",
+          "starterEn": "Let's pretend I'm Fen, a little desert fox. Hi there! Welcome! Ask me something!",
           "targetExpressions": [
             "It hardly ever rains here.",
             "Where are we? ― We're in the Desert of the Sun.",
             "How often does it rain here? ― Hardly ever. Maybe two or three times a year."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Fen, a little desert fox. Hi there! Welcome! Ask me something!",
+                "ja": "わたしは さばくの ちいさな キツネ、フェンって ことに しよう。やあ！ ようこそ！ なにか きいて！"
+              },
+              "answers": [
+                {
+                  "en": "Hi, Fen! Where are we?",
+                  "ja": "やあ、フェン！ ここは どこ？",
+                  "reply": {
+                    "en": "We're in the Desert of the Sun! It's my home.",
+                    "ja": "ここは たいようの さばくだよ！ わたしの ふるさと なの。"
+                  }
+                },
+                {
+                  "en": "Wow, it's so bright! Where are we?",
+                  "ja": "わあ、すごく まぶしい！ ここは どこ？",
+                  "reply": {
+                    "en": "We're in the Desert of the Sun. The sun is very strong here!",
+                    "ja": "ここは たいようの さばくだよ。ここの おひさまは とても つよいの！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Your friends just came through the door, too. Can you tell them where we are?",
+                "ja": "きみの ともだちも いま とびらから でて きたよ。ここが どこか おしえて あげて くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! We're in the Desert of the Sun.",
+                  "ja": "いいよ！ ここは たいようの さばくだよ。",
+                  "reply": {
+                    "en": "Look, they're so excited!",
+                    "ja": "みて、みんな わくわく してる！"
+                  }
+                },
+                {
+                  "en": "OK! Everyone, we're in the Desert of the Sun!",
+                  "ja": "うん！ みんな、ここは たいようの さばくだよ！",
+                  "reply": {
+                    "en": "What a big voice! They all heard you.",
+                    "ja": "おおきな こえ！ みんなに きこえたよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look up at the sky. There are no clouds at all! Ask me about the rain!",
+                "ja": "そらを みて。くもが ぜんぜん ないよ！ あめの こと、きいて みて！"
+              },
+              "answers": [
+                {
+                  "en": "How often does it rain here?",
+                  "ja": "ここでは どのくらい あめが ふるの？",
+                  "reply": {
+                    "en": "Hardly ever! Maybe two or three times a year.",
+                    "ja": "ほとんど ふらないの！ 1ねんに 2、3かい くらいかな。"
+                  }
+                },
+                {
+                  "en": "No clouds? How often does it rain here?",
+                  "ja": "くもが ないの？ ここでは どのくらい あめが ふるの？",
+                  "reply": {
+                    "en": "Hardly ever. Only two or three times a year!",
+                    "ja": "ほとんど ふらないの。1ねんに たった 2、3かい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Fen, and I'm a visitor. How often does it rain here?",
+                "ja": "こんどは こうたい！ きみが フェンで、わたしが おきゃくさん。ここでは どのくらい あめが ふるの？"
+              },
+              "answers": [
+                {
+                  "en": "Hardly ever. Maybe two or three times a year.",
+                  "ja": "ほとんど ふらないよ。1ねんに 2、3かい くらいかな。",
+                  "reply": {
+                    "en": "Only two or three times? Wow!",
+                    "ja": "たった 2、3かい？ わあ！"
+                  }
+                },
+                {
+                  "en": "It hardly ever rains here. Maybe two or three times a year.",
+                  "ja": "ここでは あめが ほとんど ふらないの。1ねんに 2、3かい くらいかな。",
+                  "reply": {
+                    "en": "Really? Then the plants must be very strong!",
+                    "ja": "ほんと？ じゃあ ここの しょくぶつは とても つよいんだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Then we need lots of water. What should we bring on our walk?",
+                "ja": "それなら みずが たくさん いるね。さんぽに なにを もって いけば いい？"
+              },
+              "answers": [
+                {
+                  "en": "Lots of water! It hardly ever rains here.",
+                  "ja": "みずを たくさん！ ここでは あめが ほとんど ふらないから。",
+                  "reply": {
+                    "en": "Good thinking! Water is the most important thing.",
+                    "ja": "いい かんがえ！ みずが いちばん だいじ だね。"
+                  }
+                },
+                {
+                  "en": "A hat and lots of water!",
+                  "ja": "ぼうしと、みずを たくさん！",
+                  "reply": {
+                    "en": "Yes! The sun is very strong here.",
+                    "ja": "そうだね！ ここの おひさまは とても つよいもん。"
+                  }
+                },
+                {
+                  "en": "Let's bring 〇〇.",
+                  "ja": "〇〇 を もって いこう。",
+                  "reply": {
+                    "en": "Good idea! Let's pack it.",
+                    "ja": "いい かんがえ！ にもつに いれよう。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's fill our bottles and explore the desert!",
+            "ja": "すいとうに みずを いれて、さばくを たんけん しよう！"
+          }
         }
       },
       "recap": {
@@ -645,12 +782,149 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが フェンの やくを するよ。フェンと 砂漠の キャンプで はなそう。It's very hot during the day, but cold at night. を つかって、ひると よるの ちがいと その りゆうを つたえて みよう",
-          "starterEn": "Brr! Let's pretend I'm Fen. The sun is gone, and the desert is getting cold. This afternoon was so hot! What was the day like for you? What's the night like?",
+          "starterEn": "Let's pretend I'm Fen. Welcome to my desert camp! It's a really hot afternoon. Ask me about the heat!",
           "targetExpressions": [
             "It's very hot during the day, but cold at night.",
             "How hot is it? ― It's over forty degrees!",
             "Why is it so cold at night? ― Because the dry air doesn't keep the heat in."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Fen. Welcome to my desert camp! It's a really hot afternoon. Ask me about the heat!",
+                "ja": "ぼくは フェンって ことに しよう。ぼくの さばくの キャンプへ ようこそ！ きょうの ひるは ほんとうに あついよ。あつさの こと、きいて みて！"
+              },
+              "answers": [
+                {
+                  "en": "How hot is it?",
+                  "ja": "どのくらい あついの？",
+                  "reply": {
+                    "en": "It's over forty degrees! Let's stay in the shade.",
+                    "ja": "40ど いじょう だよ！ ひかげに いよう。"
+                  }
+                },
+                {
+                  "en": "I'm melting! How hot is it?",
+                  "ja": "とけちゃいそう！ どのくらい あついの？",
+                  "reply": {
+                    "en": "Ha ha! It's over forty degrees today!",
+                    "ja": "あはは！ きょうは 40ど いじょう だよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "A new camper just arrived. She wants to know, too. How hot is it?",
+                "ja": "あたらしい キャンプの なかまが きたよ。その こも しりたいって。どのくらい あついの？"
+              },
+              "answers": [
+                {
+                  "en": "It's over forty degrees! Let's stay in the shade.",
+                  "ja": "40ど いじょう だよ！ ひかげに いよう。",
+                  "reply": {
+                    "en": "Good idea! The shade is much cooler.",
+                    "ja": "いい かんがえ！ ひかげは ずっと すずしいね。"
+                  }
+                },
+                {
+                  "en": "It's over forty degrees! Drink lots of water.",
+                  "ja": "40ど いじょう だよ！ みずを たくさん のんでね。",
+                  "reply": {
+                    "en": "Good advice! She's drinking some now.",
+                    "ja": "いい アドバイス！ いま のんでるよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look, the sun is going down. Brr! Now I'm shivering. What do you notice?",
+                "ja": "みて、ひが しずんで いくよ。ブルブル！ こんどは さむくて ふるえちゃう。なにに きが ついた？"
+              },
+              "answers": [
+                {
+                  "en": "It's very hot during the day, but cold at night.",
+                  "ja": "ひるは とても あついけど、よるは さむいんだね。",
+                  "reply": {
+                    "en": "That's right! The desert is full of surprises.",
+                    "ja": "そのとおり！ さばくは びっくりする ことが いっぱい。"
+                  }
+                },
+                {
+                  "en": "Brr! It's very hot during the day, but cold at night.",
+                  "ja": "ブルブル！ ひるは とても あついけど、よるは さむいんだね。",
+                  "reply": {
+                    "en": "Yes! Let's put on our jackets.",
+                    "ja": "そう！ ジャケットを きよう。"
+                  }
+                },
+                {
+                  "en": "It's getting cold! I need a blanket.",
+                  "ja": "さむく なって きた！ もうふが ほしいな。",
+                  "reply": {
+                    "en": "Here's a warm blanket for you.",
+                    "ja": "はい、あたたかい もうふ だよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I know a secret about desert nights. Ask me a question!",
+                "ja": "ぼく、さばくの よるの ひみつを しってるんだ。しつもん して みて！"
+              },
+              "answers": [
+                {
+                  "en": "Why is it so cold at night?",
+                  "ja": "どうして よるは こんなに さむいの？",
+                  "reply": {
+                    "en": "Dry air can't hold the heat. So the heat goes away fast!",
+                    "ja": "かわいた くうきは ねつを ためられないの。だから ねつが すぐ にげちゃうんだ！"
+                  }
+                },
+                {
+                  "en": "Brr! Why is it so cold at night?",
+                  "ja": "ブルブル！ どうして よるは こんなに さむいの？",
+                  "reply": {
+                    "en": "Dry air can't hold the heat. And there are no clouds!",
+                    "ja": "かわいた くうきは ねつを ためられないの。それに くもも ないんだ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Fen, and I'm a camper. Why is it so cold at night?",
+                "ja": "こんどは こうたい！ きみが フェンで、ぼくが キャンプの おきゃくさん。どうして よるは こんなに さむいの？"
+              },
+              "answers": [
+                {
+                  "en": "Because the dry air doesn't keep the heat in.",
+                  "ja": "かわいた くうきは ねつを ためて おけないから だよ。",
+                  "reply": {
+                    "en": "Oh, I see! No wonder I'm shivering.",
+                    "ja": "なるほど！ だから こんなに ふるえちゃうんだね。"
+                  }
+                },
+                {
+                  "en": "Because the dry air doesn't keep the heat in. There are no clouds, either.",
+                  "ja": "かわいた くうきは ねつを ためて おけないから。くもも ないしね。",
+                  "reply": {
+                    "en": "No clouds? That's why we can see so many stars!",
+                    "ja": "くもが ないの？ だから ほしが こんなに みえるんだね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Look at all those stars! Let's watch them under our blankets.",
+            "ja": "ほしが いっぱい！ もうふに くるまって ながめよう。"
+          }
         }
       },
       "recap": {
@@ -1150,12 +1424,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルが オアシスの ガイドの やくを するよ。オアシスの ガイドに しつもんしよう。Where does the water come from? と きいて、An oasis is a place where ～. の かたちで オアシスを せつめい して みよう",
-          "starterEn": "Let's pretend I'm the guide at the oasis. Welcome, tired travelers! Sit under the palm trees and rest. Do you know what an oasis is? Can you explain it to me?",
+          "starterEn": "Let's pretend I'm the oasis guide. Welcome to the desert! Feel the ground under your feet. Ask me about it!",
           "targetExpressions": [
             "An oasis is a place where water comes out.",
             "Is the desert all sand? ― No. Most of the Sahara is rock and gravel.",
             "Where does the water come from? ― It comes from under the ground."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm the oasis guide. Welcome to the desert! Feel the ground under your feet. Ask me about it!",
+                "ja": "ぼくは オアシスの ガイドって ことに しよう。さばくへ ようこそ！ あしの したの じめんを かんじて みて。じめんの こと、きいて みて！"
+              },
+              "answers": [
+                {
+                  "en": "Is the desert all sand?",
+                  "ja": "さばくって ぜんぶ すななの？",
+                  "reply": {
+                    "en": "Good question! Look around and guess.",
+                    "ja": "いい しつもん！ まわりを みて、あてて みて。"
+                  }
+                },
+                {
+                  "en": "It's so hard! Is the desert all sand?",
+                  "ja": "すごく かたい！ さばくって ぜんぶ すななの？",
+                  "reply": {
+                    "en": "Hard, right? Look around and guess.",
+                    "ja": "かたいでしょ？ まわりを みて、あてて みて。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "See all those rocks and small stones? So, is the desert all sand?",
+                "ja": "いわや ちいさい いしが たくさん みえる？ じゃあ、さばくは ぜんぶ すな かな？"
+              },
+              "answers": [
+                {
+                  "en": "No. Most of the Sahara is rock and gravel.",
+                  "ja": "ううん。サハラさばくは ほとんどが いわと じゃり なんだ。",
+                  "reply": {
+                    "en": "That's right! Gravel means lots of small stones.",
+                    "ja": "そのとおり！ じゃりは ちいさな いしが たくさん ある ことだよ。"
+                  }
+                },
+                {
+                  "en": "No! Most of the Sahara is rock and gravel, not sand.",
+                  "ja": "ううん！ サハラさばくは ほとんどが すなじゃ なくて、いわと じゃり なんだ。",
+                  "reply": {
+                    "en": "Right! Sand dunes are only one part.",
+                    "ja": "あたり！ すなの おかは ほんの いちぶ なんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look over there! Palm trees and a pond! Do you know what this place is?",
+                "ja": "あそこを みて！ ヤシの きと いけ！ ここが どんな ばしょか しってる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! It's an oasis. An oasis is a place where water comes out.",
+                  "ja": "うん！ オアシスだよ。オアシスは みずが わいて くる ばしょ なんだ。",
+                  "reply": {
+                    "en": "Great! You know a lot about the desert.",
+                    "ja": "すごい！ さばくの こと、よく しってるね。"
+                  }
+                },
+                {
+                  "en": "Yes! An oasis is a place where water comes out.",
+                  "ja": "うん！ オアシスは みずが わいて くる ばしょ だよ。",
+                  "reply": {
+                    "en": "That's right! Let's go and see it.",
+                    "ja": "そのとおり！ みに いこう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "But it hardly ever rains here. Ask me a question about the water!",
+                "ja": "でも ここでは あめが ほとんど ふらないんだ。みずの こと、しつもん して！"
+              },
+              "answers": [
+                {
+                  "en": "Where does the water come from?",
+                  "ja": "みずは どこから くるの？",
+                  "reply": {
+                    "en": "From deep under the ground. Every drop is a gift!",
+                    "ja": "じめんの ずっと したから だよ。1てき 1てきが おくりもの なんだ！"
+                  }
+                },
+                {
+                  "en": "Then where does the water come from?",
+                  "ja": "じゃあ、みずは どこから くるの？",
+                  "reply": {
+                    "en": "Good question! From under the ground.",
+                    "ja": "いい しつもん！ じめんの したから だよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're the guide, and I'm a visitor. Where does the water come from?",
+                "ja": "こんどは こうたい！ きみが ガイドで、ぼくが おきゃくさん。みずは どこから くるの？"
+              },
+              "answers": [
+                {
+                  "en": "It comes from under the ground.",
+                  "ja": "じめんの したから くるんだよ。",
+                  "reply": {
+                    "en": "Under the ground? Wow, every drop is a gift!",
+                    "ja": "じめんの した？ わあ、1てき 1てきが おくりもの だね！"
+                  }
+                },
+                {
+                  "en": "It comes from under the ground. Every drop is a gift!",
+                  "ja": "じめんの したから くるんだよ。1てき 1てきが おくりもの なの！",
+                  "reply": {
+                    "en": "A gift! Let's keep the water clean.",
+                    "ja": "おくりもの！ みずを きれいに しておこう。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's drink a little and keep the water clean!",
+            "ja": "すこし のんで、みずを きれいに しておこうね！"
+          }
         }
       },
       "recap": {
@@ -1656,12 +2059,149 @@
         ],
         "aiTask": {
           "goalJa": "リコが フェンの やくを するよ。フェンと きこう マップを 見よう。What's the weather like in ～? と きいたり、Some places are ～ all year. を つかって すきな きこうを えらんで みよう",
-          "starterEn": "Let's pretend I'm Fen. Welcome to my tent! Look at my climate map. It has many colors. Which color do you want to know about? I can tell you what the weather is like there.",
+          "starterEn": "Let's pretend I'm Fen. Come into my tent! This dark green part of my map is the rainforest. Ask me about it!",
           "targetExpressions": [
             "Some places are rainy all year.",
             "What's the weather like in the rainforest? ― It's hot and rainy all year.",
             "Some places have four seasons, like Japan."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Fen. Come into my tent! This dark green part of my map is the rainforest. Ask me about it!",
+                "ja": "わたしは フェンって ことに しよう。テントに はいって！ わたしの ちずの この こい みどりの ところは ねったいうりん だよ。きいて みて！"
+              },
+              "answers": [
+                {
+                  "en": "What's the weather like in the rainforest?",
+                  "ja": "ねったいうりんは どんな てんき なの？",
+                  "reply": {
+                    "en": "It's hot and rainy all year.",
+                    "ja": "1ねんじゅう あつくて、あめが おおいの。"
+                  }
+                },
+                {
+                  "en": "Wow, it's so big! What's the weather like in the rainforest?",
+                  "ja": "わあ、すごく ひろい！ ねったいうりんは どんな てんき なの？",
+                  "reply": {
+                    "en": "It's hot and rainy all year. Lots of animals live there!",
+                    "ja": "1ねんじゅう あつくて、あめが おおいの。どうぶつが たくさん すんで いるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And the yellow part is the desert, like here. What do you notice about the map?",
+                "ja": "それから きいろの ところは ここみたいな さばく。ちずを みて、なにに きが ついた？"
+              },
+              "answers": [
+                {
+                  "en": "Some places are rainy all year.",
+                  "ja": "1ねんじゅう あめが おおい ところも あるんだね。",
+                  "reply": {
+                    "en": "Yes! And some places are dry all year.",
+                    "ja": "そう！ それに 1ねんじゅう かわいて いる ところも あるの。"
+                  }
+                },
+                {
+                  "en": "Some places are rainy all year, and some places are dry all year.",
+                  "ja": "1ねんじゅう あめが おおい ところも、1ねんじゅう かわいて いる ところも あるんだね。",
+                  "reply": {
+                    "en": "That's right! Like the rainforest and the desert.",
+                    "ja": "そのとおり！ ねったいうりんと さばく みたいにね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here comes a new visitor. Can you tell him about the weather in the rainforest?",
+                "ja": "あたらしい おきゃくさんが きたよ。ねったいうりんの てんきを おしえて あげて くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! It's hot and rainy all year.",
+                  "ja": "いいよ！ 1ねんじゅう あつくて、あめが おおいんだよ。",
+                  "reply": {
+                    "en": "Thanks! Now he wants to visit!",
+                    "ja": "ありがとう！ その ひと、いって みたく なったって！"
+                  }
+                },
+                {
+                  "en": "OK! It's hot and rainy all year. Bring an umbrella!",
+                  "ja": "うん！ 1ねんじゅう あつくて、あめが おおいんだよ。かさを もって いってね！",
+                  "reply": {
+                    "en": "Ha ha! Good advice!",
+                    "ja": "あはは！ いい アドバイス！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now, where's Japan? Oh, here! It's light green. What's special about it?",
+                "ja": "さて、にほんは どこ？ あっ、ここだ！ うすい みどり だね。にほんの とくべつな ところは なに？"
+              },
+              "answers": [
+                {
+                  "en": "Some places have four seasons, like Japan.",
+                  "ja": "にほん みたいに、きせつが 4つ ある ところも あるんだよ。",
+                  "reply": {
+                    "en": "Yes! Spring, summer, fall, and winter.",
+                    "ja": "そう！ はる、なつ、あき、ふゆ。"
+                  }
+                },
+                {
+                  "en": "Some places have four seasons, like Japan. I love fall!",
+                  "ja": "にほん みたいに、きせつが 4つ ある ところも あるんだよ。あきが だいすき！",
+                  "reply": {
+                    "en": "Fall is nice! The leaves turn red.",
+                    "ja": "あきは いいよね！ はっぱが あかく なるし。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And the white part is cold all year. Brr! Which climate do you want to live in?",
+                "ja": "それから しろい ところは 1ねんじゅう さむいの。ブルブル！ どの きこうの ところに すみたい？"
+              },
+              "answers": [
+                {
+                  "en": "A place with four seasons, like Japan!",
+                  "ja": "にほん みたいに、きせつが 4つ ある ところ！",
+                  "reply": {
+                    "en": "Me too! Every season is different.",
+                    "ja": "わたしも！ きせつ ごとに ちがって たのしいよね。"
+                  }
+                },
+                {
+                  "en": "The rainforest! I like hot weather.",
+                  "ja": "ねったいうりん！ あつい てんきが すきなの。",
+                  "reply": {
+                    "en": "You'll see lots of colorful birds there!",
+                    "ja": "そこでは カラフルな とりが たくさん みられるよ！"
+                  }
+                },
+                {
+                  "en": "I like 〇〇 weather.",
+                  "ja": "〇〇 てんきが すき。",
+                  "reply": {
+                    "en": "Nice! Every climate has good points.",
+                    "ja": "いいね！ どの きこうにも いい ところが あるよ。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Every place has its own weather. Great map reading!",
+            "ja": "どの ばしょにも その ばしょの てんきが あるんだね。ちずを よむのが じょうず！"
+          }
         }
       },
       "recap": {
@@ -2156,12 +2696,165 @@
         ],
         "aiTask": {
           "goalJa": "キコが フェンの やくを するよ。フェンに 砂漠の きこう レポートを しよう。～ is located in ～. It's ～ and ～. の かたちで、砂漠を 2つ しょうかい して みよう",
-          "starterEn": "Let's pretend I'm Fen. My ears are ready! Can you give me your climate report? Which desert do you want to talk about? Where is it, and what's the weather like?",
+          "starterEn": "Let's pretend I'm Fen. Welcome to Climate Report Day! Are you ready?",
           "targetExpressions": [
             "The Sahara is located in North Africa. It's hot and dry.",
             "Antarctica is the largest desert. It's cold and dry.",
             "Where is the Gobi Desert located? ― It's located in Asia, in Mongolia and China."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Fen. Welcome to Climate Report Day! Are you ready?",
+                "ja": "わたしは フェンって ことに しよう。きこう レポートの はっぴょうの ひへ ようこそ！ じゅんびは いい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I'm ready!",
+                  "ja": "うん！ じゅんび できたよ！",
+                  "reply": {
+                    "en": "Wonderful! I'm all ears.",
+                    "ja": "すばらしい！ しっかり きくよ。"
+                  }
+                },
+                {
+                  "en": "Yes! I have two deserts to talk about.",
+                  "ja": "うん！ さばくを 2つ しょうかい するよ。",
+                  "reply": {
+                    "en": "Two deserts! I can't wait.",
+                    "ja": "さばくを 2つ！ たのしみ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Tell me about your first desert! Where is it, and what's it like?",
+                "ja": "1つめの さばくを おしえて！ どこに あって、どんな ところ？"
+              },
+              "answers": [
+                {
+                  "en": "The Sahara is located in North Africa. It's hot and dry.",
+                  "ja": "サハラさばくは きたアフリカに あります。あつくて かわいて います。",
+                  "reply": {
+                    "en": "Hot and dry! That's like my home.",
+                    "ja": "あつくて かわいてる！ わたしの ふるさと みたい。"
+                  }
+                },
+                {
+                  "en": "My first desert is the Sahara. The Sahara is located in North Africa. It's hot and dry.",
+                  "ja": "1つめは サハラさばく です。サハラさばくは きたアフリカに あります。あつくて かわいて います。",
+                  "reply": {
+                    "en": "Great start! It's the largest hot desert.",
+                    "ja": "いい スタート！ いちばん おおきな あつい さばく だね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now your second desert! Is it hot, too?",
+                "ja": "つぎは 2つめの さばく！ そこも あついの？"
+              },
+              "answers": [
+                {
+                  "en": "No! Antarctica is the largest desert. It's cold and dry.",
+                  "ja": "ううん！ なんきょくは いちばん おおきな さばく です。さむくて かわいて います。",
+                  "reply": {
+                    "en": "A cold desert? That's so cool!",
+                    "ja": "さむい さばく？ すごく おもしろい！"
+                  }
+                },
+                {
+                  "en": "No, it isn't! Antarctica is the largest desert. It's cold and dry.",
+                  "ja": "ううん、あつくないよ！ なんきょくは いちばん おおきな さばく です。さむくて かわいて います。",
+                  "reply": {
+                    "en": "Antarctica is a desert? Wow!",
+                    "ja": "なんきょくが さばく なの？ わあ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Great report! Now ask me about another desert!",
+                "ja": "すてきな レポート！ こんどは べつの さばくの こと、わたしに きいて！"
+              },
+              "answers": [
+                {
+                  "en": "Where is the Gobi Desert located?",
+                  "ja": "ゴビさばくは どこに あるの？",
+                  "reply": {
+                    "en": "It's in Asia, in Mongolia and China.",
+                    "ja": "アジアの、モンゴルと ちゅうごくに あるよ。"
+                  }
+                },
+                {
+                  "en": "I have a question. Where is the Gobi Desert located?",
+                  "ja": "しつもんが あるよ。ゴビさばくは どこに あるの？",
+                  "reply": {
+                    "en": "Good question! It's in Asia, in Mongolia and China.",
+                    "ja": "いい しつもん！ アジアの、モンゴルと ちゅうごくに あるの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's check your memory! Where is the Gobi Desert located?",
+                "ja": "おぼえて いるか たしかめよう！ ゴビさばくは どこに ある？"
+              },
+              "answers": [
+                {
+                  "en": "It's located in Asia, in Mongolia and China.",
+                  "ja": "アジアの、モンゴルと ちゅうごくに あります。",
+                  "reply": {
+                    "en": "Perfect! You were listening carefully.",
+                    "ja": "ばっちり！ よく きいて いたね。"
+                  }
+                },
+                {
+                  "en": "It's located in Asia, in Mongolia and China. It has very cold winters.",
+                  "ja": "アジアの、モンゴルと ちゅうごくに あります。ふゆは とても さむいです。",
+                  "reply": {
+                    "en": "Cold winters in a desert? Amazing!",
+                    "ja": "さばくなのに ふゆが さむいの？ すごい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Hey, the Sun Compass is getting warm! What do you see?",
+                "ja": "ねえ、たいようの コンパスが あたたかく なって きたよ！ なにが みえる？"
+              },
+              "answers": [
+                {
+                  "en": "Look! The first sun crystal is in!",
+                  "ja": "みて！ 1つめの たいようの クリスタルが はまった！",
+                  "reply": {
+                    "en": "Click! Your reports did it!",
+                    "ja": "カチッ！ きみの レポートの おかげだね！"
+                  }
+                },
+                {
+                  "en": "It's shining! The first sun crystal is in!",
+                  "ja": "ひかってる！ 1つめの たいようの クリスタルが はまった！",
+                  "reply": {
+                    "en": "Hooray! What wonderful reports!",
+                    "ja": "やったあ！ すてきな レポート だったね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "One crystal down, five to go!",
+            "ja": "クリスタルは 1つめ。あと 5つ だよ！"
+          }
         }
       },
       "recap": {
@@ -2662,12 +3355,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが ハンフリーの やくを するよ。ハンフリーに ラクダの ことを きこう。Camels can go many days without water. や Their humps store fat, not water. を つかって、ラクダの すごい ところを いって みよう",
-          "starterEn": "Hello, little travelers! Let's pretend I'm Humphrey, the leader of this caravan. Hop on my back! Do you have any questions about camels?",
+          "starterEn": "Let's pretend I'm Humphrey, a camel in the caravan. Hop on my back! We've walked for hours. Ask me something!",
           "targetExpressions": [
             "Camels can go many days without water.",
             "Their humps store fat, not water.",
             "How much water can a camel drink? ― About 100 liters at one time!"
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Humphrey, a camel in the caravan. Hop on my back! We've walked for hours. Ask me something!",
+                "ja": "ぼくは キャラバンの ラクダ、ハンフリーって ことに しよう。せなかに のって！ もう なんじかんも あるいたよ。なにか きいて！"
+              },
+              "answers": [
+                {
+                  "en": "Aren't you thirsty?",
+                  "ja": "のどは かわいて ないの？",
+                  "reply": {
+                    "en": "Not yet! Camels can go many days without water.",
+                    "ja": "まだ だいじょうぶ！ ラクダは みずが なくても なんにちも すごせるんだ。"
+                  }
+                },
+                {
+                  "en": "You walked so far! Aren't you thirsty?",
+                  "ja": "すごく とおくまで あるいたね！ のどは かわいて ないの？",
+                  "reply": {
+                    "en": "Not yet. I can walk for days without a drink!",
+                    "ja": "まだ だいじょうぶ。ぼくは なにも のまなくても なんにちも あるけるんだ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "The other riders are surprised. Why am I not thirsty? Tell them!",
+                "ja": "ほかの のって いる ひとたちが びっくり してるよ。どうして ぼくは のどが かわかないの？ おしえて あげて！"
+              },
+              "answers": [
+                {
+                  "en": "Because camels can go many days without water.",
+                  "ja": "ラクダは みずが なくても なんにちも すごせるから だよ。",
+                  "reply": {
+                    "en": "That's right! I'm a strong camel.",
+                    "ja": "そのとおり！ ぼくは つよい ラクダ なんだ。"
+                  }
+                },
+                {
+                  "en": "Because camels can go many days without water. Amazing!",
+                  "ja": "ラクダは みずが なくても なんにちも すごせるから だよ。すごいよね！",
+                  "reply": {
+                    "en": "Ha ha! Thank you!",
+                    "ja": "あはは！ ありがとう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at my big hump! What do you think is inside?",
+                "ja": "ぼくの おおきな こぶを みて！ なかに なにが はいって いると おもう？"
+              },
+              "answers": [
+                {
+                  "en": "I read about camels! Their humps store fat, not water.",
+                  "ja": "ラクダの ほんを よんだよ！ こぶには みずじゃ なくて、しぼうが はいって いるんだ。",
+                  "reply": {
+                    "en": "That's right! You read a good book.",
+                    "ja": "そのとおり！ いい ほんを よんだね。"
+                  }
+                },
+                {
+                  "en": "I know! Their humps store fat, not water.",
+                  "ja": "しってる！ こぶには みずじゃ なくて、しぼうが はいって いるんだよね。",
+                  "reply": {
+                    "en": "Yes! Many people think it's water. That's a famous mistake!",
+                    "ja": "そう！ みずだと おもう ひとが おおいんだ。よく ある まちがい だよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's the oasis! I'm thirsty now. Ask me a question!",
+                "ja": "オアシスに ついた！ こんどは のどが かわいたよ。しつもん して！"
+              },
+              "answers": [
+                {
+                  "en": "How much water can a camel drink?",
+                  "ja": "ラクダは どのくらい みずを のめるの？",
+                  "reply": {
+                    "en": "Watch me and see! Gulp, gulp, gulp!",
+                    "ja": "みてて！ ゴクゴク ゴクゴク！"
+                  }
+                },
+                {
+                  "en": "How much water can you drink?",
+                  "ja": "あなたは どのくらい みずを のめるの？",
+                  "reply": {
+                    "en": "Let's see! Gulp, gulp, gulp!",
+                    "ja": "みてて！ ゴクゴク ゴクゴク！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Ahh, I feel great now! How much did I drink, do you think?",
+                "ja": "ああ、げんきが でた！ ぼく、どのくらい のんだと おもう？"
+              },
+              "answers": [
+                {
+                  "en": "About 100 liters at one time!",
+                  "ja": "いちどに やく 100リットル！",
+                  "reply": {
+                    "en": "That's right! That's about half a bathtub!",
+                    "ja": "そのとおり！ おふろの はんぶん くらい だよ！"
+                  }
+                },
+                {
+                  "en": "I think about 100 liters at one time!",
+                  "ja": "いちどに やく 100リットル だと おもう！",
+                  "reply": {
+                    "en": "Good guess! That's about half a bathtub!",
+                    "ja": "いい よそう！ おふろの はんぶん くらい だよ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Now I can walk for many more days. Let's go!",
+            "ja": "これで また なんにちも あるけるよ。しゅっぱつ！"
+          }
         }
       },
       "recap": {
@@ -3167,12 +3989,149 @@
         ],
         "aiTask": {
           "goalJa": "ハルが フェンの やくを するよ。フェンに からだの ひみつを きこう。Why do ～? と きいて、～ so that they can ～. で こたえて みよう",
-          "starterEn": "Shh! Let's pretend I'm Fen. Look at that little lizard. Every desert animal has a secret for staying alive here. Do you want to know my secrets? Ask me about my ears or my feet!",
+          "starterEn": "Let's pretend I'm Fen. Shh! We're hiding behind the rocks. Look at my big ears! Ask me about them!",
           "targetExpressions": [
             "Desert foxes have big ears so that they can stay cool.",
             "Why do fennec foxes have furry feet? ― So that they can walk on hot sand.",
             "They sleep in burrows during the day and hunt at night."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Fen. Shh! We're hiding behind the rocks. Look at my big ears! Ask me about them!",
+                "ja": "ぼくは フェンって ことに しよう。しーっ！ いわの かげに かくれて いるよ。ぼくの おおきな みみを みて！ みみの こと、きいて みて！"
+              },
+              "answers": [
+                {
+                  "en": "Why are your ears so big?",
+                  "ja": "どうして みみが そんなに おおきいの？",
+                  "reply": {
+                    "en": "So that I can stay cool! Big ears let the heat out.",
+                    "ja": "すずしく いられる ように だよ！ おおきな みみは ねつを にがすんだ。"
+                  }
+                },
+                {
+                  "en": "Wow, your ears are huge! Why are they so big?",
+                  "ja": "わあ、みみが すごく おおきい！ どうして そんなに おおきいの？",
+                  "reply": {
+                    "en": "To stay cool! Big ears let the heat out.",
+                    "ja": "すずしく いる ため！ おおきな みみは ねつを にがすんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can you explain my ears to the other kids?",
+                "ja": "ほかの こたちに ぼくの みみの こと、せつめい して くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Desert foxes have big ears so that they can stay cool.",
+                  "ja": "いいよ！ さばくの キツネは すずしく いられる ように、おおきな みみを して いるんだよ。",
+                  "reply": {
+                    "en": "Perfect! They all understand now.",
+                    "ja": "ばっちり！ みんな わかったって。"
+                  }
+                },
+                {
+                  "en": "OK! Desert foxes have big ears so that they can stay cool. Their ears let heat out.",
+                  "ja": "うん！ さばくの キツネは すずしく いられる ように、おおきな みみを して いるんだよ。みみから ねつを にがすの。",
+                  "reply": {
+                    "en": "Great explaining! You sound like a scientist.",
+                    "ja": "せつめいが じょうず！ かがくしゃ みたい。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now look at my feet. They're furry! Ask me about them!",
+                "ja": "こんどは ぼくの あしを みて。けが ふさふさ でしょ！ あしの こと、きいて みて！"
+              },
+              "answers": [
+                {
+                  "en": "Why do fennec foxes have furry feet?",
+                  "ja": "どうして フェネックの あしは ふさふさ なの？",
+                  "reply": {
+                    "en": "So that they can walk on hot sand. No burned toes!",
+                    "ja": "あつい すなの うえを あるける ように だよ。やけどしないんだ！"
+                  }
+                },
+                {
+                  "en": "So fluffy! Why do fennec foxes have furry feet?",
+                  "ja": "ふわふわ！ どうして フェネックの あしは ふさふさ なの？",
+                  "reply": {
+                    "en": "So that we can walk on hot sand!",
+                    "ja": "あつい すなの うえを あるける ように だよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's check! Why do fennec foxes have furry feet?",
+                "ja": "たしかめよう！ どうして フェネックの あしは ふさふさ なの？"
+              },
+              "answers": [
+                {
+                  "en": "I remember! So that they can walk on hot sand.",
+                  "ja": "おぼえてる！ あつい すなの うえを あるける ように だよ。",
+                  "reply": {
+                    "en": "That's right! You have a great memory.",
+                    "ja": "そのとおり！ よく おぼえて いるね。"
+                  }
+                },
+                {
+                  "en": "So that they can walk on hot sand. It's like wearing shoes!",
+                  "ja": "あつい すなの うえを あるける ように だよ。くつを はいて いる みたいだね！",
+                  "reply": {
+                    "en": "Ha ha! Yes, fluffy shoes!",
+                    "ja": "あはは！ そう、ふわふわの くつ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "One more secret! You never see me hunting in the afternoon. Why, do you think?",
+                "ja": "もう 1つ ひみつ！ ひるに ぼくが かりを して いる ところは みないでしょ。どうしてだと おもう？"
+              },
+              "answers": [
+                {
+                  "en": "I think they sleep in burrows during the day and hunt at night.",
+                  "ja": "ひるは すあなで ねて、よるに かりを するんだと おもう。",
+                  "reply": {
+                    "en": "That's right! It's much cooler at night.",
+                    "ja": "そのとおり！ よるは ずっと すずしいからね。"
+                  }
+                },
+                {
+                  "en": "Because they sleep in burrows during the day and hunt at night.",
+                  "ja": "ひるは すあなで ねて、よるに かりを するから だよ。",
+                  "reply": {
+                    "en": "Yes! My burrow is nice and cool.",
+                    "ja": "そう！ ぼくの すあなは すずしくて きもちいいんだ。"
+                  }
+                },
+                {
+                  "en": "I think it's too hot in the afternoon.",
+                  "ja": "ひるは あつすぎるんだと おもう。",
+                  "reply": {
+                    "en": "Right! So we sleep in burrows and hunt at night.",
+                    "ja": "あたり！ だから すあなで ねて、よるに かりを するんだ。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Every part of me helps me live in the desert!",
+            "ja": "ぼくの からだは どこも、さばくで くらす ために やくに たって いるんだ！"
+          }
         }
       },
       "recap": {
@@ -3672,12 +4631,141 @@
         ],
         "aiTask": {
           "goalJa": "リコが サボテンの にわの ガイドの やくを するよ。サボテンの にわの ガイドに しつもんしよう。A cactus stores water in its thick stem. を つかい、Why does a cactus have spines? の こたえを To ～. で いって みよう",
-          "starterEn": "Let's pretend I'm a guide in the cactus garden. Welcome! Please don't touch the spines. Look at this giant saguaro. It's very old! What would you like to know about cactus plants?",
+          "starterEn": "Let's pretend I'm the guide of the cactus garden. Welcome! Careful, the spines are sharp! Ask me something!",
           "targetExpressions": [
             "A cactus stores water in its thick stem.",
             "Its spines are special leaves.",
             "Why does a cactus have spines? ― To lose less water and to keep animals away."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm the guide of the cactus garden. Welcome! Careful, the spines are sharp! Ask me something!",
+                "ja": "わたしは サボテンの にわの ガイドって ことに しよう。ようこそ！ きを つけて、トゲが するどいよ！ なにか きいて！"
+              },
+              "answers": [
+                {
+                  "en": "This cactus is so tall! Where are its leaves?",
+                  "ja": "この サボテン、すごく たかい！ はっぱは どこ？",
+                  "reply": {
+                    "en": "Good question! Look closely at the spines.",
+                    "ja": "いい しつもん！ トゲを よく みて。"
+                  }
+                },
+                {
+                  "en": "Where are its leaves?",
+                  "ja": "はっぱは どこに あるの？",
+                  "reply": {
+                    "en": "Look closely at the spines. They're a hint!",
+                    "ja": "トゲを よく みて。それが ヒント だよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So, what do you think the spines are?",
+                "ja": "じゃあ、トゲは なんだと おもう？"
+              },
+              "answers": [
+                {
+                  "en": "Its spines are special leaves!",
+                  "ja": "トゲは とくべつな はっぱ なんだ！",
+                  "reply": {
+                    "en": "That's right! They're leaves, but very sharp.",
+                    "ja": "そのとおり！ はっぱ だけど、とても するどいの。"
+                  }
+                },
+                {
+                  "en": "I think its spines are special leaves.",
+                  "ja": "トゲは とくべつな はっぱ だと おもう。",
+                  "reply": {
+                    "en": "Good guess! You're right.",
+                    "ja": "いい よそう！ あたり だよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now ask me about the spines!",
+                "ja": "こんどは トゲの こと、きいて みて！"
+              },
+              "answers": [
+                {
+                  "en": "Why does a cactus have spines?",
+                  "ja": "どうして サボテンには トゲが あるの？",
+                  "reply": {
+                    "en": "They help a cactus lose less water. And they keep animals away!",
+                    "ja": "トゲの おかげで サボテンの みずが へりにくいの。それに どうぶつも ちかづけないんだよ！"
+                  }
+                },
+                {
+                  "en": "They're so sharp! Why does a cactus have spines?",
+                  "ja": "すごく するどい！ どうして サボテンには トゲが あるの？",
+                  "reply": {
+                    "en": "They save water and keep animals away. Ouch!",
+                    "ja": "みずを へらさないし、どうぶつも ちかづけないの。いたっ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're the guide, and I'm a visitor. Ouch! I touched a spine! What are these spines for?",
+                "ja": "こんどは こうたい！ きみが ガイドで、わたしが おきゃくさん。いたっ！ トゲを さわっちゃった！ この トゲは なんの ため？"
+              },
+              "answers": [
+                {
+                  "en": "To lose less water and to keep animals away.",
+                  "ja": "みずを へらさない ためと、どうぶつを ちかづけない ため です。",
+                  "reply": {
+                    "en": "Oh! So they keep me away, too. Ha ha!",
+                    "ja": "そっか！ だから わたしも ちかづけないんだ。あはは！"
+                  }
+                },
+                {
+                  "en": "Are you OK? They're there to lose less water and to keep animals away.",
+                  "ja": "だいじょうぶ？ みずを へらさない ためと、どうぶつを ちかづけない ために あるんです。",
+                  "reply": {
+                    "en": "I'm OK! Now I know why.",
+                    "ja": "だいじょうぶ！ これで わけが わかったよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I have one more question. Why is the stem so thick?",
+                "ja": "もう 1つ しつもん。どうして くきは こんなに ふといの？"
+              },
+              "answers": [
+                {
+                  "en": "Because a cactus stores water in its thick stem.",
+                  "ja": "サボテンは ふとい くきに みずを ためて いるから です。",
+                  "reply": {
+                    "en": "I see! Like a water bottle with spines!",
+                    "ja": "なるほど！ トゲの ついた すいとう みたい！"
+                  }
+                },
+                {
+                  "en": "A cactus stores water in its thick stem. It's like a water bottle!",
+                  "ja": "サボテンは ふとい くきに みずを ためて いるんです。すいとう みたい でしょ！",
+                  "reply": {
+                    "en": "Ha ha! A water bottle with spines!",
+                    "ja": "あはは！ トゲの ついた すいとう だね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thank you for the great tour, guide!",
+            "ja": "すてきな あんないを ありがとう、ガイドさん！"
+          }
         }
       },
       "recap": {
@@ -4175,12 +5263,149 @@
         ],
         "aiTask": {
           "goalJa": "キコが フェンの やくを するよ。フェンと さむい ところの どうぶつを くらべよう。～ have ～ to keep warm. や in order to ～ を つかって、ペンギンや ホッキョクグマの ひみつを いって みよう",
-          "starterEn": "Let's pretend I'm Fen. Wow, look at the picture from the Sun Compass! It's so cold there. I live in the hot desert, so I want to learn. How do animals stay warm in icy places?",
+          "starterEn": "Let's pretend I'm Fen. Brr! The Sun Compass is showing snow and ice! Look at those penguins. How do they stay warm?",
           "targetExpressions": [
             "Penguins have thick feathers to keep warm.",
             "Emperor penguins huddle together in order to keep warm.",
             "What about the Arctic fox? ― It has small ears and thick fur to keep heat in."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Fen. Brr! The Sun Compass is showing snow and ice! Look at those penguins. How do they stay warm?",
+                "ja": "わたしは フェンって ことに しよう。ブルブル！ たいようの コンパスに ゆきと こおりが うつってる！ あの ペンギンを みて。どうやって あたたかく して いるの？"
+              },
+              "answers": [
+                {
+                  "en": "Penguins have thick feathers to keep warm.",
+                  "ja": "ペンギンは あたたかく いる ために、ぶあつい はねが あるんだよ。",
+                  "reply": {
+                    "en": "That's right! Their feathers are like a warm coat.",
+                    "ja": "そのとおり！ はねが あたたかい コート みたいなの。"
+                  }
+                },
+                {
+                  "en": "I know! Penguins have thick feathers to keep warm.",
+                  "ja": "しってる！ ペンギンは あたたかく いる ために、ぶあつい はねが あるんだよ。",
+                  "reply": {
+                    "en": "Yes! I want some feathers, too. Brr!",
+                    "ja": "そう！ わたしも はねが ほしいな。ブルブル！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! They're standing so close together. Why, do you think?",
+                "ja": "みて！ くっついて ならんで いるよ。どうしてだと おもう？"
+              },
+              "answers": [
+                {
+                  "en": "I think emperor penguins huddle together in order to keep warm.",
+                  "ja": "コウテイペンギンは あたたかく いる ために、みんなで よりそうんだと おもう。",
+                  "reply": {
+                    "en": "Yes! It's like a big group hug.",
+                    "ja": "そう！ みんなで ぎゅっと だきあって いる みたい。"
+                  }
+                },
+                {
+                  "en": "Because emperor penguins huddle together in order to keep warm.",
+                  "ja": "コウテイペンギンは あたたかく いる ために、みんなで よりそうから だよ。",
+                  "reply": {
+                    "en": "That's right! They take turns in the middle.",
+                    "ja": "そのとおり！ じゅんばんに まんなかに はいるの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now look at that white fox! Its ears are tiny. Ask me about it!",
+                "ja": "こんどは あの しろい キツネを みて！ みみが ちいさいね。きいて みて！"
+              },
+              "answers": [
+                {
+                  "en": "What about the Arctic fox?",
+                  "ja": "ホッキョクギツネは どう なの？",
+                  "reply": {
+                    "en": "It has small ears and thick fur to keep heat in.",
+                    "ja": "ねつを にがさない ように、ちいさな みみと ぶあつい けが あるの。"
+                  }
+                },
+                {
+                  "en": "Your ears are big. What about the Arctic fox?",
+                  "ja": "あなたの みみは おおきいね。ホッキョクギツネは どう なの？",
+                  "reply": {
+                    "en": "It has small ears to keep heat in. My big ears let heat out!",
+                    "ja": "ねつを にがさない ように、みみが ちいさいの。わたしの おおきな みみは ねつを にがすんだよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "My friend can't see the picture. Can you tell her about the Arctic fox?",
+                "ja": "わたしの ともだちには えが みえないの。ホッキョクギツネの こと、おしえて あげて くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! It has small ears and thick fur to keep heat in.",
+                  "ja": "いいよ！ ねつを にがさない ように、ちいさな みみと ぶあつい けが あるんだよ。",
+                  "reply": {
+                    "en": "Thank you! Now she can imagine it.",
+                    "ja": "ありがとう！ これで あたまに うかぶって。"
+                  }
+                },
+                {
+                  "en": "OK! It has small ears and thick fur to keep heat in. Its ears are tiny!",
+                  "ja": "うん！ ねつを にがさない ように、ちいさな みみと ぶあつい けが あるんだよ。みみが すごく ちいさいの！",
+                  "reply": {
+                    "en": "Tiny ears! She's smiling.",
+                    "ja": "ちいさな みみ！ わらって いるよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Opposite homes, opposite ears! Which animal do you like best?",
+                "ja": "はんたいの すみか、はんたいの みみ！ どの どうぶつが いちばん すき？"
+              },
+              "answers": [
+                {
+                  "en": "I like penguins. They huddle together to keep warm!",
+                  "ja": "ペンギンが すき。みんなで よりそって あたたまるんだもん！",
+                  "reply": {
+                    "en": "Me too! They're so cute.",
+                    "ja": "わたしも！ すごく かわいいよね。"
+                  }
+                },
+                {
+                  "en": "I like the Arctic fox. Its thick fur looks so soft.",
+                  "ja": "ホッキョクギツネが すき。ぶあつい けが すごく やわらかそう。",
+                  "reply": {
+                    "en": "It does! I want to touch it.",
+                    "ja": "そうだね！ さわって みたいな。"
+                  }
+                },
+                {
+                  "en": "I like 〇〇 best.",
+                  "ja": "〇〇 が いちばん すき。",
+                  "reply": {
+                    "en": "Nice! Every animal has its own secrets.",
+                    "ja": "いいね！ どの どうぶつにも ひみつが あるよね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Cold places and hot places both have amazing animals!",
+            "ja": "さむい ところにも あつい ところにも、すごい どうぶつが いるね！"
+          }
         }
       },
       "recap": {
@@ -4678,12 +5903,165 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと どうぶつ あてクイズを しよう。This animal has ～ so that it can ～. の かたちで ヒントを 2つ だして、ビリモに あてて もらおう",
-          "starterEn": "Welcome to the Adaptation Fair! I love quizzes. Please think of an animal, and give me some hints. What does it have, and what can it do with it?",
+          "starterEn": "Welcome to the Adaptation Fair! Let's play an animal quiz. I'll go first! This animal has big ears so that it can stay cool. Ask me a question!",
           "targetExpressions": [
             "This animal has wide feet so that it can walk on soft sand.",
             "What animal is it? ― Is it a camel?",
             "These special body parts are called adaptations."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Welcome to the Adaptation Fair! Let's play an animal quiz. I'll go first! This animal has big ears so that it can stay cool. Ask me a question!",
+                "ja": "どうぶつの くふう フェアへ ようこそ！ どうぶつ あてクイズを しよう。ぼくから いくね！ この どうぶつは すずしく いられる ように、おおきな みみを して いるよ。しつもん して！"
+              },
+              "answers": [
+                {
+                  "en": "What animal is it?",
+                  "ja": "それは なんの どうぶつ？",
+                  "reply": {
+                    "en": "Here's another hint. It sleeps in a burrow during the day.",
+                    "ja": "もう 1つ ヒント。ひるは すあなで ねて いるよ。"
+                  }
+                },
+                {
+                  "en": "Big ears? What animal is it?",
+                  "ja": "おおきな みみ？ それは なんの どうぶつ？",
+                  "reply": {
+                    "en": "One more hint. It hunts at night.",
+                    "ja": "もう 1つ ヒント。よるに かりを するよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can you guess the animal now?",
+                "ja": "もう どうぶつが わかった？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Is it a camel?",
+                  "ja": "うん！ ラクダ？",
+                  "reply": {
+                    "en": "No! Camels have small ears. It's a fennec fox, like Fen!",
+                    "ja": "ちがうよ！ ラクダの みみは ちいさいんだ。フェンと おなじ フェネック だよ！"
+                  }
+                },
+                {
+                  "en": "Yes! Is it a fennec fox?",
+                  "ja": "うん！ フェネック？",
+                  "reply": {
+                    "en": "That's right! It's a fennec fox, like Fen!",
+                    "ja": "そのとおり！ フェンと おなじ フェネック だよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now it's your turn. Give me a hint about your animal!",
+                "ja": "こんどは きみの ばん。きみの どうぶつの ヒントを ちょうだい！"
+              },
+              "answers": [
+                {
+                  "en": "This animal has wide feet so that it can walk on soft sand.",
+                  "ja": "この どうぶつは やわらかい すなの うえを あるける ように、ひろい あしを して います。",
+                  "reply": {
+                    "en": "Wide feet? I need one more hint!",
+                    "ja": "ひろい あし？ もう 1つ ヒントが ほしいな！"
+                  }
+                },
+                {
+                  "en": "Here's my hint! This animal has wide feet so that it can walk on soft sand.",
+                  "ja": "ヒントだよ！ この どうぶつは やわらかい すなの うえを あるける ように、ひろい あしを して います。",
+                  "reply": {
+                    "en": "Soft sand? Give me one more hint!",
+                    "ja": "やわらかい すな？ もう 1つ ヒントを ちょうだい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can you give me another hint?",
+                "ja": "もう 1つ ヒントを くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Its hump stores fat, not water.",
+                  "ja": "いいよ！ こぶには みずじゃ なくて、しぼうが はいって います。",
+                  "reply": {
+                    "en": "A hump! I think I know!",
+                    "ja": "こぶ！ わかった きが する！"
+                  }
+                },
+                {
+                  "en": "OK! It can go many days without water.",
+                  "ja": "うん！ みずが なくても なんにちも すごせます。",
+                  "reply": {
+                    "en": "Many days? I think I know!",
+                    "ja": "なんにちも？ わかった きが する！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Is it a camel?",
+                "ja": "ラクダ かな？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! It's a camel!",
+                  "ja": "うん！ ラクダ だよ！",
+                  "reply": {
+                    "en": "Hooray! I got it! What a wonderful poster!",
+                    "ja": "やったあ！ あたった！ すてきな ポスター だね！"
+                  }
+                },
+                {
+                  "en": "Yes, it is! You got it!",
+                  "ja": "うん、そうだよ！ あたり！",
+                  "reply": {
+                    "en": "Yay! Your hints were so good!",
+                    "ja": "わーい！ きみの ヒント、すごく よかったよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Wide feet and humps have a special name. Do you know it?",
+                "ja": "ひろい あしや こぶには とくべつな よびかたが あるんだ。しってる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! These special body parts are called adaptations.",
+                  "ja": "うん！ こういう とくべつな からだの ぶぶんは てきおう って いうんだよ。",
+                  "reply": {
+                    "en": "Adaptations! What a big word! Look, the second crystal is shining!",
+                    "ja": "てきおう！ むずかしい ことば！ みて、2つめの クリスタルが ひかってる！"
+                  }
+                },
+                {
+                  "en": "Yes! They're called adaptations.",
+                  "ja": "うん！ てきおう って いうんだよ。",
+                  "reply": {
+                    "en": "That's right! Look, the second sun crystal is shining!",
+                    "ja": "そのとおり！ みて、2つめの たいようの クリスタルが ひかってる！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a fun quiz! Let's make another one next time!",
+            "ja": "たのしい クイズ だったね！ また こんど べつの クイズを つくろう！"
+          }
         }
       },
       "recap": {
@@ -5182,12 +6560,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルが フェンの やくを するよ。フェンと いっしょに ちずを 見よう。The oasis is to the east of the camp. のように、～ is to the east / west / north / south of ～. で ばしょを 2つ いって みよう",
-          "starterEn": "Hi, explorer! Let's pretend I'm Fen. Here's my camp map. The needle on the Sun Compass points north. Can you tell me where the oasis is? And what's to the south of the camp?",
+          "starterEn": "Let's pretend I'm Fen. Here's my map of the desert camp. And here's a compass. Ask me something!",
           "targetExpressions": [
             "The oasis is to the east of the camp.",
             "Which way is north? ― The needle points north.",
             "The sun rises in the east and sets in the west."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Fen. Here's my map of the desert camp. And here's a compass. Ask me something!",
+                "ja": "ぼくは フェンって ことに しよう。これが さばくの キャンプの ちず。それから これが コンパス。なにか きいて！"
+              },
+              "answers": [
+                {
+                  "en": "Which way is north?",
+                  "ja": "きたは どっち？",
+                  "reply": {
+                    "en": "Look at the compass needle!",
+                    "ja": "コンパスの はりを みて！"
+                  }
+                },
+                {
+                  "en": "Cool compass! Which way is north?",
+                  "ja": "かっこいい コンパス！ きたは どっち？",
+                  "reply": {
+                    "en": "Watch the needle. It's moving!",
+                    "ja": "はりを みてて。うごいてるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So, which way is north? Look at the compass!",
+                "ja": "じゃあ、きたは どっち？ コンパスを みて！"
+              },
+              "answers": [
+                {
+                  "en": "The needle points north. It's this way!",
+                  "ja": "はりは きたを さすんだよ。こっちだ！",
+                  "reply": {
+                    "en": "That's right! And north is at the top of the map.",
+                    "ja": "そのとおり！ それに ちずでは きたが うえ なんだ。"
+                  }
+                },
+                {
+                  "en": "The needle points north. So north is over there!",
+                  "ja": "はりは きたを さすんだよ。だから きたは あっちだね！",
+                  "reply": {
+                    "en": "Yes! And on the map, north is at the top.",
+                    "ja": "そう！ それに ちずでは、きたが うえ なんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now find the oasis on the map. Where is it?",
+                "ja": "こんどは ちずで オアシスを さがして。どこに ある？"
+              },
+              "answers": [
+                {
+                  "en": "Here it is! The oasis is to the east of the camp.",
+                  "ja": "ここだ！ オアシスは キャンプの ひがしに あるよ。",
+                  "reply": {
+                    "en": "Great! You found it fast.",
+                    "ja": "すごい！ はやく みつけたね。"
+                  }
+                },
+                {
+                  "en": "It's right there. The oasis is to the east of the camp.",
+                  "ja": "そこだよ。オアシスは キャンプの ひがしに あるよ。",
+                  "reply": {
+                    "en": "Yes! Not too far from here.",
+                    "ja": "そう！ ここから あまり とおくないね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "East? That's where the sun comes up in the morning! Do you know where it goes down?",
+                "ja": "ひがし？ あさ おひさまが のぼって くる ほうだ！ どこに しずむか しってる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! The sun rises in the east and sets in the west.",
+                  "ja": "うん！ おひさまは ひがしから のぼって、にしに しずむんだよ。",
+                  "reply": {
+                    "en": "That's right! So the sun can be your compass, too.",
+                    "ja": "そのとおり！ だから おひさまも コンパスに なるんだ。"
+                  }
+                },
+                {
+                  "en": "I think in the west. The sun rises in the east and sets in the west.",
+                  "ja": "にしだと おもう。おひさまは ひがしから のぼって、にしに しずむんだよ。",
+                  "reply": {
+                    "en": "Yes! Now you can use the sun like a compass.",
+                    "ja": "そう！ これで おひさまを コンパスの ように つかえるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Fen, and I'm lost. I want to go to the oasis. Which way should I go?",
+                "ja": "こんどは こうたい！ きみが フェンで、ぼくは みちに まよった ひと。オアシスに いきたいんだ。どっちへ いけば いい？"
+              },
+              "answers": [
+                {
+                  "en": "Go east! The oasis is to the east of the camp.",
+                  "ja": "ひがしへ いって！ オアシスは キャンプの ひがしに あるよ。",
+                  "reply": {
+                    "en": "East! I'll walk toward the sunrise. Thanks!",
+                    "ja": "ひがし！ ひのでの ほうへ あるくね。ありがとう！"
+                  }
+                },
+                {
+                  "en": "Walk toward the sunrise. The oasis is to the east of the camp.",
+                  "ja": "ひのでの ほうへ あるいて。オアシスは キャンプの ひがしに あるよ。",
+                  "reply": {
+                    "en": "Toward the sunrise! Thank you!",
+                    "ja": "ひのでの ほうへ！ ありがとう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Now we can find our way with the needle and the sun!",
+            "ja": "これで はりと おひさまで みちが わかるね！"
+          }
         }
       },
       "recap": {
@@ -5694,12 +7201,141 @@
         ],
         "aiTask": {
           "goalJa": "リコが フェンの やくを するよ。フェンに さばくの くにの ちずを せつめいしよう。～ are located in the north. や ～ are in the southwest. を つかって、山・川・すなの おかの ばしょを いおう",
-          "starterEn": "Hi, geographer! Let's pretend I'm Fen. This is a map of my desert country. I can see mountains, a river, and lots of sand. Can you tell me where these places are located?",
+          "starterEn": "Let's pretend I'm Fen. Wow, my map covers the whole floor! Can you explain it to me?",
           "targetExpressions": [
             "The mountains are located in the north.",
             "Where is the river? ― It's located in the eastern part of the country.",
             "The biggest sand dunes are in the southwest."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Fen. Wow, my map covers the whole floor! Can you explain it to me?",
+                "ja": "わたしは フェンって ことに しよう。わあ、わたしの ちず、ゆか いっぱいに ひろがってる！ わたしに せつめい して くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Look at the top. The mountains are located in the north.",
+                  "ja": "いいよ！ うえを みて。やまは きたに あるんだよ。",
+                  "reply": {
+                    "en": "In the north! They look so tall.",
+                    "ja": "きたに あるんだ！ すごく たかそう。"
+                  }
+                },
+                {
+                  "en": "Sure! The mountains are located in the north.",
+                  "ja": "いいよ！ やまは きたに あるんだよ。",
+                  "reply": {
+                    "en": "Great! The mountains are at the top.",
+                    "ja": "いいね！ やまは うえの ほう だね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I hid the river on my map. Ask me where it is!",
+                "ja": "ちずの どこかに かわを かくしたの。どこに あるか きいて みて！"
+              },
+              "answers": [
+                {
+                  "en": "Where is the river?",
+                  "ja": "かわは どこ？",
+                  "reply": {
+                    "en": "It's in the eastern part of the country. Look, there!",
+                    "ja": "くにの ひがしの ほうに あるの。ほら、そこ！"
+                  }
+                },
+                {
+                  "en": "OK! Where is the river?",
+                  "ja": "わかった！ かわは どこ？",
+                  "reply": {
+                    "en": "Look here! It's in the eastern part of the country.",
+                    "ja": "ここを みて！ くにの ひがしの ほうに あるよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's check! Now you tell me. Where is the river?",
+                "ja": "たしかめよう！ こんどは きみが おしえて。かわは どこ？"
+              },
+              "answers": [
+                {
+                  "en": "It's located in the eastern part of the country.",
+                  "ja": "くにの ひがしの ほうに あるよ。",
+                  "reply": {
+                    "en": "That's right! I see it now.",
+                    "ja": "そのとおり！ いま みえたよ。"
+                  }
+                },
+                {
+                  "en": "It's located in the eastern part of the country. It's long and blue!",
+                  "ja": "くにの ひがしの ほうに あるよ。ながくて あおいの！",
+                  "reply": {
+                    "en": "Long and blue! I see it.",
+                    "ja": "ながくて あおい！ みえたよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What about these yellow waves? Are they sand dunes?",
+                "ja": "この きいろい なみみたいな ものは なに？ すなの おか かな？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! The biggest sand dunes are in the southwest.",
+                  "ja": "うん！ いちばん おおきな すなの おかは なんせいに あるんだよ。",
+                  "reply": {
+                    "en": "The southwest! They look like waves.",
+                    "ja": "なんせい！ なみ みたい だね。"
+                  }
+                },
+                {
+                  "en": "Yes, they are! The biggest sand dunes are in the southwest.",
+                  "ja": "うん、そうだよ！ いちばん おおきな すなの おかは なんせいに あるんだよ。",
+                  "reply": {
+                    "en": "Wow! Let's slide down them someday!",
+                    "ja": "わあ！ いつか すべりおりて みよう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Great map reading! Wait, do we say west-south or southwest?",
+                "ja": "ちずを よむのが じょうず！ まって、「ウエストサウス」と「サウスウエスト」、どっちで いうんだっけ？"
+              },
+              "answers": [
+                {
+                  "en": "We say southwest, not west-south!",
+                  "ja": "サウスウエスト って いうんだよ。ウエストサウス じゃ ないよ！",
+                  "reply": {
+                    "en": "That's right! Southwest, southeast, northwest, northeast.",
+                    "ja": "そのとおり！ なんせい、なんとう、ほくせい、ほくとう。"
+                  }
+                },
+                {
+                  "en": "Southwest! The dunes are in the southwest.",
+                  "ja": "サウスウエスト！ すなの おかは なんせいに あるの。",
+                  "reply": {
+                    "en": "Yes! You remembered.",
+                    "ja": "そう！ よく おぼえて いたね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Now I can explain my map to everyone. Thanks!",
+            "ja": "これで みんなに ちずを せつめい できるよ。ありがとう！"
+          }
         }
       },
       "recap": {
@@ -6204,12 +7840,149 @@
         ],
         "aiTask": {
           "goalJa": "キコが フェンの やくを するよ。フェンと ちきゅうぎを まわそう。There are seven continents. や Asia is the largest continent. を つかって、たいりくと 大きな うみに ついて はなそう",
-          "starterEn": "Let's pretend I'm Fen. Time to spin my giant globe! Whoosh! Can you name some continents? How many continents are there?",
+          "starterEn": "Let's pretend I'm Fen. Spin, spin, stop! These big pieces of land are continents. How many are there?",
           "targetExpressions": [
             "There are seven continents.",
             "Asia is the largest continent.",
             "How many oceans are there? ― There are five. The Pacific is the largest."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Fen. Spin, spin, stop! These big pieces of land are continents. How many are there?",
+                "ja": "わたしは フェンって ことに しよう。くるくる、ストップ！ この おおきな りくの かたまりが たいりく だよ。いくつ ある？"
+              },
+              "answers": [
+                {
+                  "en": "Let me count. There are seven continents.",
+                  "ja": "かぞえて みるね。たいりくは 7つ あるよ。",
+                  "reply": {
+                    "en": "That's right! Seven!",
+                    "ja": "そのとおり！ 7つ！"
+                  }
+                },
+                {
+                  "en": "There are seven continents!",
+                  "ja": "たいりくは 7つ あるよ！",
+                  "reply": {
+                    "en": "Yes! You counted fast.",
+                    "ja": "そう！ かぞえるのが はやいね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Which continent is the biggest, do you think?",
+                "ja": "いちばん おおきい たいりくは どれだと おもう？"
+              },
+              "answers": [
+                {
+                  "en": "Asia is the largest continent.",
+                  "ja": "アジアが いちばん おおきい たいりく だよ。",
+                  "reply": {
+                    "en": "That's right! And Japan is in Asia.",
+                    "ja": "そのとおり！ それに にほんは アジアに あるの。"
+                  }
+                },
+                {
+                  "en": "I think Asia is the largest continent.",
+                  "ja": "アジアが いちばん おおきい たいりく だと おもう。",
+                  "reply": {
+                    "en": "Yes! Japan is right here, in East Asia.",
+                    "ja": "そう！ にほんは ここ、ひがしアジアに あるよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at all the blue parts! Ask me about them!",
+                "ja": "あおい ところを ぜんぶ みて！ きいて みて！"
+              },
+              "answers": [
+                {
+                  "en": "How many oceans are there?",
+                  "ja": "おおきな うみは いくつ あるの？",
+                  "reply": {
+                    "en": "There are five. The Pacific is the largest.",
+                    "ja": "5つ あるの。たいへいようが いちばん おおきいよ。"
+                  }
+                },
+                {
+                  "en": "So much water! How many oceans are there?",
+                  "ja": "みずが いっぱい！ おおきな うみは いくつ あるの？",
+                  "reply": {
+                    "en": "There are five! The Pacific is the biggest one.",
+                    "ja": "5つ だよ！ たいへいようが いちばん おおきいの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Quiz time! How many oceans are there?",
+                "ja": "クイズ だよ！ おおきな うみは いくつ ある？"
+              },
+              "answers": [
+                {
+                  "en": "There are five. The Pacific is the largest.",
+                  "ja": "5つ あるよ。たいへいようが いちばん おおきいの。",
+                  "reply": {
+                    "en": "Correct! You were listening.",
+                    "ja": "せいかい！ よく きいて いたね。"
+                  }
+                },
+                {
+                  "en": "There are five. The Pacific is the largest. It's bigger than all the land!",
+                  "ja": "5つ あるよ。たいへいようが いちばん おおきいの。りくを ぜんぶ あわせた より おおきいんだよ！",
+                  "reply": {
+                    "en": "Bigger than all the land? Wow!",
+                    "ja": "りくを ぜんぶ あわせた より おおきいの？ わあ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you spin the globe! Spin, spin, stop! Where did it stop?",
+                "ja": "こんどは きみが ちきゅうぎを まわして！ くるくる、ストップ！ どこで とまった？"
+              },
+              "answers": [
+                {
+                  "en": "It stopped in Africa!",
+                  "ja": "アフリカで とまった！",
+                  "reply": {
+                    "en": "Africa! The Sahara is there.",
+                    "ja": "アフリカ！ サハラさばくが あるね。"
+                  }
+                },
+                {
+                  "en": "It stopped in the Pacific Ocean!",
+                  "ja": "たいへいようで とまった！",
+                  "reply": {
+                    "en": "Splash! Lots of water there!",
+                    "ja": "ザブーン！ みずが いっぱい！"
+                  }
+                },
+                {
+                  "en": "It stopped in 〇〇!",
+                  "ja": "〇〇 で とまった！",
+                  "reply": {
+                    "en": "Great! Let's learn about that place.",
+                    "ja": "いいね！ その ばしょの こと、しらべよう。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Seven continents and five oceans. What a big world!",
+            "ja": "たいりくが 7つと、おおきな うみが 5つ。せかいって ひろいね！"
+          }
         }
       },
       "recap": {
@@ -6714,12 +8487,165 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが フェンの やくを するよ。フェンと くにあて クイズを しよう。It's a country in South America. のように ヒントを だしたり、Is it ～? と きいたり しよう。ほんとうの なまえや すんで いる ところは いわなくて いい よ",
-          "starterEn": "Ding, ding! Let's pretend I'm Fen. Welcome to Where in the World? Here's your first hint: It's a country in South America, and it has the Amazon rainforest. Can you guess the country?",
+          "starterEn": "Let's pretend I'm Fen. Ding, ding! Welcome to my quiz show! First, a warm-up. Ask me about any country!",
           "targetExpressions": [
             "It's a country in South America.",
             "Is it Brazil? ― Yes! It has the Amazon rainforest.",
             "Where is Egypt? ― It's in Africa. The Nile flows through it."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Fen. Ding, ding! Welcome to my quiz show! First, a warm-up. Ask me about any country!",
+                "ja": "ぼくは フェンって ことに しよう。ピンポーン！ ぼくの クイズショーへ ようこそ！ まずは れんしゅう もんだい。どこの くにの ことでも きいて！"
+              },
+              "answers": [
+                {
+                  "en": "Where is Egypt?",
+                  "ja": "エジプトは どこ？",
+                  "reply": {
+                    "en": "It's in Africa. The Nile flows through it.",
+                    "ja": "アフリカに あるよ。ナイルがわが ながれて いるんだ。"
+                  }
+                },
+                {
+                  "en": "I have a question. Where is Egypt?",
+                  "ja": "しつもんが あるよ。エジプトは どこ？",
+                  "reply": {
+                    "en": "Good question! It's in Africa. The Nile flows through it.",
+                    "ja": "いい しつもん！ アフリカに あるよ。ナイルがわが ながれて いるんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now tell the audience! Where is Egypt?",
+                "ja": "こんどは おきゃくさんに おしえて！ エジプトは どこ？"
+              },
+              "answers": [
+                {
+                  "en": "It's in Africa. The Nile flows through it.",
+                  "ja": "アフリカに あるよ。ナイルがわが ながれて いるの。",
+                  "reply": {
+                    "en": "Correct! Everyone is clapping.",
+                    "ja": "せいかい！ みんな はくしゅ してるよ。"
+                  }
+                },
+                {
+                  "en": "It's in Africa. The Nile flows through it. It has pyramids, too!",
+                  "ja": "アフリカに あるよ。ナイルがわが ながれて いるの。ピラミッドも あるよ！",
+                  "reply": {
+                    "en": "Pyramids! Great extra fact!",
+                    "ja": "ピラミッド！ すてきな おまけの じょうほう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Quiz one! It's the largest country on its continent. Ask me a question!",
+                "ja": "だい 1もん！ その たいりくで いちばん おおきな くに だよ。しつもん して！"
+              },
+              "answers": [
+                {
+                  "en": "Is it in Africa?",
+                  "ja": "アフリカに あるの？",
+                  "reply": {
+                    "en": "No, it isn't. It's in South America.",
+                    "ja": "ちがうよ。みなみアメリカに あるんだ。"
+                  }
+                },
+                {
+                  "en": "Is it in Asia?",
+                  "ja": "アジアに あるの？",
+                  "reply": {
+                    "en": "No, it isn't. It's in South America.",
+                    "ja": "ちがうよ。みなみアメリカに あるんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can you guess the country?",
+                "ja": "どこの くにか わかる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Is it Brazil?",
+                  "ja": "うん！ ブラジル？",
+                  "reply": {
+                    "en": "Ding, ding! That's right!",
+                    "ja": "ピンポーン！ せいかい！"
+                  }
+                },
+                {
+                  "en": "Of course! Is it Brazil?",
+                  "ja": "もちろん！ ブラジル？",
+                  "reply": {
+                    "en": "Correct! You're so quick!",
+                    "ja": "せいかい！ すごく はやいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're the host. Give me a hint about Brazil. I'll pretend I don't know!",
+                "ja": "こんどは こうたい！ きみが しかいしゃ。ブラジルの ヒントを ちょうだい。ぼくは しらない ふりを するね！"
+              },
+              "answers": [
+                {
+                  "en": "It's a country in South America.",
+                  "ja": "みなみアメリカに ある くに です。",
+                  "reply": {
+                    "en": "South America? Is it Brazil?",
+                    "ja": "みなみアメリカ？ ブラジル かな？"
+                  }
+                },
+                {
+                  "en": "Here's a hint! It's a country in South America.",
+                  "ja": "ヒント です！ みなみアメリカに ある くに です。",
+                  "reply": {
+                    "en": "I think I know! Is it Brazil?",
+                    "ja": "わかった きが する！ ブラジル かな？"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Am I right?",
+                "ja": "あってる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! It has the Amazon rainforest.",
+                  "ja": "うん！ アマゾンの ねったいうりんが あるんだよ。",
+                  "reply": {
+                    "en": "Ding, ding! I got a point!",
+                    "ja": "ピンポーン！ 1てん もらった！"
+                  }
+                },
+                {
+                  "en": "That's right! It has the Amazon rainforest.",
+                  "ja": "あたり！ アマゾンの ねったいうりんが あるんだよ。",
+                  "reply": {
+                    "en": "Hooray! Thank you, host!",
+                    "ja": "やったあ！ ありがとう、しかいしゃさん！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a great quiz! You know so much about the world!",
+            "ja": "すてきな クイズ だったね！ せかいの こと、よく しってるね！"
+          }
         }
       },
       "recap": {
@@ -7233,12 +9159,165 @@
         ],
         "aiTask": {
           "goalJa": "ハルが フェンの やくを するよ。フェンを ちずで あんないしよう。Go north for ～ kilometers. You'll see ～. や Turn north at ～. を つかって、ふるい いどまでの みちを つたえよう",
-          "starterEn": "Let's pretend I'm Fen. I have the treasure map, but I'm a little lost! I'm standing at the three palm trees. How do I get to the old well? Please guide me!",
+          "starterEn": "Let's pretend I'm Fen. Here's the treasure map. We're at the three palm trees. Ask me about the map!",
           "targetExpressions": [
             "Go north for two kilometers. You'll see the well.",
             "Turn north at the big red rock.",
             "Where is the well? ― It's two kilometers to the north of the big red rock."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Fen. Here's the treasure map. We're at the three palm trees. Ask me about the map!",
+                "ja": "ぼくは フェンって ことに しよう。これが たからの ちず。いま 3ぼんの ヤシの きの ところに いるよ。ちずの こと、きいて みて！"
+              },
+              "answers": [
+                {
+                  "en": "Where is the well?",
+                  "ja": "いどは どこ？",
+                  "reply": {
+                    "en": "Look! It's north of the big red rock. You be my guide!",
+                    "ja": "みて！ おおきな あかい いわの きたに あるよ。きみが あんない してね！"
+                  }
+                },
+                {
+                  "en": "Wow, a treasure map! Where is the well?",
+                  "ja": "わあ、たからの ちず！ いどは どこ？",
+                  "reply": {
+                    "en": "Here, north of the big red rock. Lead the way!",
+                    "ja": "ここ、おおきな あかい いわの きた だよ。あんない してね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Which way do we go first?",
+                "ja": "まず どっちへ いく？"
+              },
+              "answers": [
+                {
+                  "en": "Walk westward until you reach a big red rock.",
+                  "ja": "おおきな あかい いわに つくまで、にしへ あるいて。",
+                  "reply": {
+                    "en": "West! Let's go!",
+                    "ja": "にし！ いこう！"
+                  }
+                },
+                {
+                  "en": "Go west until you reach a big red rock.",
+                  "ja": "おおきな あかい いわに つくまで、にしへ いって。",
+                  "reply": {
+                    "en": "OK! I'll follow you.",
+                    "ja": "わかった！ ついて いくね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "There it is! It looks like a sleeping camel! What now?",
+                "ja": "あった！ ねて いる ラクダ みたい！ つぎは どう する？"
+              },
+              "answers": [
+                {
+                  "en": "Turn north at the big red rock.",
+                  "ja": "おおきな あかい いわで きたへ まがって。",
+                  "reply": {
+                    "en": "North! Got it.",
+                    "ja": "きた！ わかった。"
+                  }
+                },
+                {
+                  "en": "Turn north at the big red rock. Then keep walking!",
+                  "ja": "おおきな あかい いわで きたへ まがって。それから まっすぐ あるいて！",
+                  "reply": {
+                    "en": "OK! Turning north now.",
+                    "ja": "わかった！ いま きたへ まがるよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How far do I walk?",
+                "ja": "どのくらい あるけば いい？"
+              },
+              "answers": [
+                {
+                  "en": "Go north for two kilometers. You'll see the well.",
+                  "ja": "きたへ 2キロメートル すすんで。いどが みえるよ。",
+                  "reply": {
+                    "en": "Two kilometers! That's a long walk.",
+                    "ja": "2キロメートル！ ながい みちのり だね。"
+                  }
+                },
+                {
+                  "en": "Go north for two kilometers. You'll see the well. It's near two small hills.",
+                  "ja": "きたへ 2キロメートル すすんで。いどが みえるよ。2つの ちいさな おかの ちかくだよ。",
+                  "reply": {
+                    "en": "Two small hills! I'll look for them.",
+                    "ja": "2つの ちいさな おか！ さがして みるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I see two small hills, but no well. Where is the well?",
+                "ja": "ちいさな おかが 2つ みえるけど、いどが ない。いどは どこ？"
+              },
+              "answers": [
+                {
+                  "en": "It's right here, between the hills!",
+                  "ja": "ここだよ、おかと おかの あいだ！",
+                  "reply": {
+                    "en": "Between the hills! There it is!",
+                    "ja": "おかの あいだ！ あった！"
+                  }
+                },
+                {
+                  "en": "It's two kilometers to the north of the big red rock. Look between the hills!",
+                  "ja": "おおきな あかい いわから きたへ 2キロメートルの ところ だよ。おかの あいだを みて！",
+                  "reply": {
+                    "en": "Between the hills! I found it!",
+                    "ja": "おかの あいだ！ みつけた！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! The compass is shining! What do you see?",
+                "ja": "みて！ コンパスが ひかってる！ なにが みえる？"
+              },
+              "answers": [
+                {
+                  "en": "The third sun crystal is shining!",
+                  "ja": "3つめの たいようの クリスタルが ひかってる！",
+                  "reply": {
+                    "en": "Hooray! Great guiding!",
+                    "ja": "やったあ！ あんないが じょうず！"
+                  }
+                },
+                {
+                  "en": "Wow! The third sun crystal is in the compass!",
+                  "ja": "わあ！ 3つめの たいようの クリスタルが コンパスに はまった！",
+                  "reply": {
+                    "en": "We found it together!",
+                    "ja": "いっしょに みつけたね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thank you for guiding me. You read maps so well!",
+            "ja": "あんない して くれて ありがとう。ちずを よむのが すごく じょうずだね！"
+          }
         }
       },
       "recap": {
@@ -7750,12 +9829,149 @@
         ],
         "aiTask": {
           "goalJa": "リコが ミラはかせの やくを するよ。ミラはかせと きおんの グラフを 見よう。The graph shows ～. で グラフが なにを あらわして いるか いい、いちばん たかい きおんも きいて みよう",
-          "starterEn": "Let's pretend I'm Dr. Mira. Welcome to my weather station! I love graphs. Here's my red line graph. What does the graph show? Can you find the hottest day?",
+          "starterEn": "Let's pretend I'm Dr. Mira, a desert weather scientist. Welcome to my weather station! I love graphs. What does this one show?",
           "targetExpressions": [
             "The graph shows the temperature in July.",
             "What was the highest temperature? ― It was forty-six degrees.",
             "Look at the red line. It goes up and down like sand dunes."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Dr. Mira, a desert weather scientist. Welcome to my weather station! I love graphs. What does this one show?",
+                "ja": "わたしは さばくの てんきを しらべる かがくしゃ、ミラはかせって ことに しよう。わたしの かんそくじょへ ようこそ！ わたし、グラフが だいすきなの。この グラフは なにを あらわして いる？"
+              },
+              "answers": [
+                {
+                  "en": "The graph shows the temperature in July.",
+                  "ja": "この グラフは 7がつの きおんを あらわして います。",
+                  "reply": {
+                    "en": "That's right! July is very hot here.",
+                    "ja": "そのとおり！ ここの 7がつは とても あついの。"
+                  }
+                },
+                {
+                  "en": "It says July. The graph shows the temperature in July.",
+                  "ja": "7がつって かいて ある。この グラフは 7がつの きおんを あらわして います。",
+                  "reply": {
+                    "en": "Good reading! You found the title.",
+                    "ja": "よく よめたね！ だいめいを みつけたね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now find the line on the graph. What do you see?",
+                "ja": "こんどは グラフの せんを さがして。なにが みえる？"
+              },
+              "answers": [
+                {
+                  "en": "Look at the red line. It goes up and down like sand dunes.",
+                  "ja": "あかい せんを みて。すなの おか みたいに あがったり さがったり してる。",
+                  "reply": {
+                    "en": "Ha ha! Yes, just like sand dunes!",
+                    "ja": "あはは！ ほんとうに すなの おか みたい！"
+                  }
+                },
+                {
+                  "en": "Look at the red line. It goes up and down like sand dunes. So fun!",
+                  "ja": "あかい せんを みて。すなの おか みたいに あがったり さがったり してる。おもしろい！",
+                  "reply": {
+                    "en": "Graphs are fun, right?",
+                    "ja": "グラフって おもしろい でしょ？"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Ask me a question about the graph!",
+                "ja": "グラフの こと、しつもん して！"
+              },
+              "answers": [
+                {
+                  "en": "What was the highest temperature?",
+                  "ja": "いちばん たかい きおんは なんど だったの？",
+                  "reply": {
+                    "en": "It was forty-six degrees! Even the lizards stayed in the shade.",
+                    "ja": "46ど だったの！ トカゲも ひかげに いたのよ。"
+                  }
+                },
+                {
+                  "en": "What was the highest temperature in July?",
+                  "ja": "7がつで いちばん たかい きおんは なんど だったの？",
+                  "reply": {
+                    "en": "Forty-six degrees! Even the lizards stayed in the shade.",
+                    "ja": "46ど！ トカゲも ひかげに いたのよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Your friend just came in. Can you tell her the highest temperature?",
+                "ja": "きみの ともだちが はいって きたよ。いちばん たかい きおんを おしえて あげて くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! It was forty-six degrees.",
+                  "ja": "いいよ！ 46ど だったんだよ。",
+                  "reply": {
+                    "en": "Wow, she's so surprised!",
+                    "ja": "わあ、すごく びっくり してる！"
+                  }
+                },
+                {
+                  "en": "OK! It was forty-six degrees. Even the lizards stayed in the shade!",
+                  "ja": "うん！ 46ど だったんだよ。トカゲも ひかげに いたんだって！",
+                  "reply": {
+                    "en": "Ha ha! She loves that part.",
+                    "ja": "あはは！ その はなし、きにいった みたい。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What do you think about the hot weather here?",
+                "ja": "ここの あつい てんきを どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "I think it's too hot for me!",
+                  "ja": "わたしには あつすぎると おもう！",
+                  "reply": {
+                    "en": "Ha ha! Drink lots of water.",
+                    "ja": "あはは！ みずを たくさん のんでね。"
+                  }
+                },
+                {
+                  "en": "I think the lizards are smart to stay in the shade!",
+                  "ja": "ひかげに いる トカゲは かしこいと おもう！",
+                  "reply": {
+                    "en": "Ha ha! They know how to stay cool.",
+                    "ja": "あはは！ すずしく いる ほうほうを しって いるのね。"
+                  }
+                },
+                {
+                  "en": "I think 〇〇.",
+                  "ja": "〇〇 だと おもう。",
+                  "reply": {
+                    "en": "Thanks for sharing your idea!",
+                    "ja": "かんがえを おしえて くれて ありがとう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thank you for reading my graph, young scientist!",
+            "ja": "わたしの グラフを よんで くれて ありがとう、わかい かがくしゃさん！"
+          }
         }
       },
       "recap": {
@@ -8265,12 +10481,149 @@
         ],
         "aiTask": {
           "goalJa": "キコが ミラはかせの やくを するよ。ミラはかせと ぼうグラフを 見よう。The number of visitors increased. や It stayed the same. を つかって、かずが ふえたか へったかを せつめいしよう",
-          "starterEn": "Let's pretend I'm Dr. Mira. Here's my bar graph of visitors to Sunrise Desert Park. Ten years ago, two hundred fifty thousand people came. Last year, one million came! What happened to the number of visitors?",
+          "starterEn": "Let's pretend I'm Dr. Mira. Welcome to Sunrise Desert Park! Look at this bar graph. The bars get taller and taller. What does that mean?",
           "targetExpressions": [
             "The number of visitors increased.",
             "The number of camels stayed the same.",
             "Did it go up or down? ― It decreased a little in the stormy year."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Dr. Mira. Welcome to Sunrise Desert Park! Look at this bar graph. The bars get taller and taller. What does that mean?",
+                "ja": "わたしは ミラはかせって ことに しよう。サンライズ さばく こうえんへ ようこそ！ この ぼうグラフを みて。ぼうが どんどん たかく なって いるね。どういう ことかな？"
+              },
+              "answers": [
+                {
+                  "en": "The number of visitors increased.",
+                  "ja": "おとずれた ひとの かずが ふえたんだね。",
+                  "reply": {
+                    "en": "That's right! More and more people came.",
+                    "ja": "そのとおり！ どんどん ふえて いったの。"
+                  }
+                },
+                {
+                  "en": "I think the number of visitors increased.",
+                  "ja": "おとずれた ひとの かずが ふえたんだと おもう。",
+                  "reply": {
+                    "en": "Yes! The park is getting popular.",
+                    "ja": "そう！ こうえんの にんきが でて きたの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "But look at this bar. It's shorter. Ask me about it!",
+                "ja": "でも この ぼうを みて。みじかいでしょ。きいて みて！"
+              },
+              "answers": [
+                {
+                  "en": "Did it go up or down?",
+                  "ja": "ふえたの？ へったの？",
+                  "reply": {
+                    "en": "It went down. It decreased a little in the stormy year.",
+                    "ja": "へったの。あらしの おおい としに すこし へったのよ。"
+                  }
+                },
+                {
+                  "en": "It's shorter! Did it go up or down?",
+                  "ja": "みじかい！ ふえたの？ へったの？",
+                  "reply": {
+                    "en": "Down! It decreased a little in the stormy year.",
+                    "ja": "へったの！ あらしの おおい としに すこし へったのよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here comes a reporter with the same question. Did it go up or down?",
+                "ja": "きしゃさんが おなじ しつもんを しに きたよ。ふえたの？ へったの？"
+              },
+              "answers": [
+                {
+                  "en": "It went down. It decreased a little in the stormy year.",
+                  "ja": "へったよ。あらしの おおい としに すこし へったんだ。",
+                  "reply": {
+                    "en": "A stormy year! That makes sense.",
+                    "ja": "あらしの とし！ なるほど。"
+                  }
+                },
+                {
+                  "en": "Down. It decreased a little in the stormy year.",
+                  "ja": "へったよ。あらしの おおい としに すこし へったの。",
+                  "reply": {
+                    "en": "Oh! People stayed home because of the storms.",
+                    "ja": "そっか！ あらしで みんな いえに いたのね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now look at the camels. Every bar is about fifty. What can you say?",
+                "ja": "こんどは ラクダを みて。どの ぼうも だいたい 50。なんて いえる？"
+              },
+              "answers": [
+                {
+                  "en": "The number of camels stayed the same.",
+                  "ja": "ラクダの かずは かわらなかったんだね。",
+                  "reply": {
+                    "en": "That's right! About fifty every year.",
+                    "ja": "そのとおり！ まいとし だいたい 50とう。"
+                  }
+                },
+                {
+                  "en": "The number of camels stayed the same. About fifty every year!",
+                  "ja": "ラクダの かずは かわらなかったんだね。まいとし だいたい 50とう！",
+                  "reply": {
+                    "en": "Yes! The camels like it here.",
+                    "ja": "そう！ ラクダたちは ここが すきなのね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you can talk about almost any graph! What graph do you want to make?",
+                "ja": "これで たいていの グラフの はなしが できるね！ どんな グラフを つくって みたい？"
+              },
+              "answers": [
+                {
+                  "en": "A graph about my favorite foods!",
+                  "ja": "すきな たべものの グラフ！",
+                  "reply": {
+                    "en": "Yum! That sounds fun.",
+                    "ja": "おいしそう！ たのしそうだね。"
+                  }
+                },
+                {
+                  "en": "A graph about the weather in my town!",
+                  "ja": "わたしの まちの てんきの グラフ！",
+                  "reply": {
+                    "en": "Great idea! You can be a scientist, too.",
+                    "ja": "いい かんがえ！ きみも かがくしゃに なれるね。"
+                  }
+                },
+                {
+                  "en": "I want to make a graph about 〇〇.",
+                  "ja": "〇〇 の グラフを つくりたいな。",
+                  "reply": {
+                    "en": "Wonderful! I can't wait to see it.",
+                    "ja": "すてき！ みるのが たのしみ。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Increased, decreased, and stayed the same. You're a graph expert now!",
+            "ja": "ふえた、へった、かわらない。もう グラフの はかせ だね！"
+          }
         }
       },
       "recap": {
@@ -8776,12 +11129,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが ミラはかせの やくを するよ。ミラはかせと どうぶつの ひょうを 見よう。There are twice as many ～ as ～. や Half of ～. を つかって、かずを くらべよう",
-          "starterEn": "Hi! Let's pretend I'm Dr. Mira. I counted the animals at the oasis today: sixty goats, forty camels, and twenty horses. Can you compare the numbers for me?",
+          "starterEn": "Let's pretend I'm Dr. Mira. Here's my animal table. Goats, sixty. Camels, forty. Horses, twenty. What can you see?",
           "targetExpressions": [
             "There are twice as many camels as horses.",
             "Half of the animals are goats.",
             "How many of the camels are babies? ― One quarter of them."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Dr. Mira. Here's my animal table. Goats, sixty. Camels, forty. Horses, twenty. What can you see?",
+                "ja": "わたしは ミラはかせって ことに しよう。これが どうぶつの ひょう だよ。ヤギ 60、ラクダ 40、ウマ 20。なにが わかる？"
+              },
+              "answers": [
+                {
+                  "en": "There are twice as many camels as horses.",
+                  "ja": "ラクダは ウマの 2ばい いるね。",
+                  "reply": {
+                    "en": "That's right! Forty is two times twenty.",
+                    "ja": "そのとおり！ 40は 20の 2ばい だね。"
+                  }
+                },
+                {
+                  "en": "Forty is two times twenty. There are twice as many camels as horses.",
+                  "ja": "40は 20の 2ばい。ラクダは ウマの 2ばい いるね。",
+                  "reply": {
+                    "en": "Great math!",
+                    "ja": "けいさんが じょうず！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And how many animals are there in all?",
+                "ja": "それで、どうぶつは ぜんぶで なんとう いる？"
+              },
+              "answers": [
+                {
+                  "en": "One hundred twenty! Half of the animals are goats.",
+                  "ja": "120とう！ どうぶつの はんぶんが ヤギ だね。",
+                  "reply": {
+                    "en": "Yes! Sixty goats out of one hundred twenty.",
+                    "ja": "そう！ 120とうの うち 60とうが ヤギ。"
+                  }
+                },
+                {
+                  "en": "There are one hundred twenty. Half of the animals are goats.",
+                  "ja": "120とう いるよ。どうぶつの はんぶんが ヤギ だね。",
+                  "reply": {
+                    "en": "Perfect! You're so fast.",
+                    "ja": "ばっちり！ すごく はやいね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Some of the camels are babies. Ask me about them!",
+                "ja": "ラクダの なかには あかちゃんも いるの。きいて みて！"
+              },
+              "answers": [
+                {
+                  "en": "How many of the camels are babies?",
+                  "ja": "ラクダの うち、あかちゃんは どのくらい？",
+                  "reply": {
+                    "en": "Ten of them! That's one quarter of all the camels.",
+                    "ja": "10とうよ！ ラクダ ぜんぶの 4ぶんの 1ね。"
+                  }
+                },
+                {
+                  "en": "Baby camels! How many of the camels are babies?",
+                  "ja": "ラクダの あかちゃん！ ラクダの うち、あかちゃんは どのくらい？",
+                  "reply": {
+                    "en": "One quarter of them! Ten cute babies.",
+                    "ja": "4ぶんの 1！ かわいい あかちゃんが 10とう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's check! How many of the camels are babies?",
+                "ja": "たしかめよう！ ラクダの うち、あかちゃんは どのくらい？"
+              },
+              "answers": [
+                {
+                  "en": "One quarter of them.",
+                  "ja": "4ぶんの 1 だよ。",
+                  "reply": {
+                    "en": "Yes! Ten little camels.",
+                    "ja": "そう！ ちいさな ラクダが 10とう。"
+                  }
+                },
+                {
+                  "en": "One quarter of them. That's ten baby camels!",
+                  "ja": "4ぶんの 1 だよ。ラクダの あかちゃんが 10とう！",
+                  "reply": {
+                    "en": "Right! So cute!",
+                    "ja": "あたり！ かわいいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What else can you find in my table?",
+                "ja": "ひょうから ほかに なにが わかる？"
+              },
+              "answers": [
+                {
+                  "en": "There are three times as many goats as horses!",
+                  "ja": "ヤギは ウマの 3ばい いる！",
+                  "reply": {
+                    "en": "That's right! Sixty is three times twenty.",
+                    "ja": "そのとおり！ 60は 20の 3ばい だね。"
+                  }
+                },
+                {
+                  "en": "There are more goats than camels!",
+                  "ja": "ヤギは ラクダより おおいね！",
+                  "reply": {
+                    "en": "Yes! Twenty more goats.",
+                    "ja": "そう！ ヤギの ほうが 20とう おおいの。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Twice as many, half, and one quarter. You're great with numbers!",
+            "ja": "2ばい、はんぶん、4ぶんの 1。かずが とくい だね！"
+          }
         }
       },
       "recap": {
@@ -9305,12 +11787,149 @@
         ],
         "aiTask": {
           "goalJa": "ハルが ミラはかせの やくを するよ。ミラはかせと えんグラフを 見よう。About thirty percent of the land is desert. のように percent を つかって、わりあいを いって みよう",
-          "starterEn": "Let's pretend I'm Dr. Mira. Look at my pie chart! The whole circle is all the land on Earth. The big yellow slice shows the deserts. How much of the land is desert?",
+          "starterEn": "Let's pretend I'm Dr. Mira. Look at this pie chart! The whole circle is all the land on Earth. Ask me about it!",
           "targetExpressions": [
             "About thirty percent of the land is desert.",
             "About seventy percent of Earth's surface is water.",
             "What does the yellow part show? ― It shows the deserts."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Dr. Mira. Look at this pie chart! The whole circle is all the land on Earth. Ask me about it!",
+                "ja": "わたしは ミラはかせって ことに しよう。この えんグラフを みて！ まる ぜんたいが ちきゅうの りく ぜんぶ なの。きいて みて！"
+              },
+              "answers": [
+                {
+                  "en": "What does the yellow part show?",
+                  "ja": "きいろい ところは なにを あらわして いるの？",
+                  "reply": {
+                    "en": "Good question! Read the label and see.",
+                    "ja": "いい しつもん！ ラベルを よんで みて。"
+                  }
+                },
+                {
+                  "en": "It looks like a pizza! What does the yellow part show?",
+                  "ja": "ピザ みたい！ きいろい ところは なにを あらわして いるの？",
+                  "reply": {
+                    "en": "Ha ha! Read the label and see.",
+                    "ja": "あはは！ ラベルを よんで みて。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's the label. What does the yellow part show?",
+                "ja": "これが ラベルよ。きいろい ところは なにを あらわして いる？"
+              },
+              "answers": [
+                {
+                  "en": "It shows the deserts.",
+                  "ja": "さばくを あらわして いるよ。",
+                  "reply": {
+                    "en": "That's right!",
+                    "ja": "そのとおり！"
+                  }
+                },
+                {
+                  "en": "It shows the deserts. Look, it's a big part!",
+                  "ja": "さばくを あらわして いるよ。みて、おおきい ぶぶん だね！",
+                  "reply": {
+                    "en": "Yes! A big part of the land.",
+                    "ja": "そう！ りくの おおきな ぶぶん なの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How big is the yellow part? Read the number!",
+                "ja": "きいろい ところは どのくらい？ すうじを よんで！"
+              },
+              "answers": [
+                {
+                  "en": "About thirty percent of the land is desert.",
+                  "ja": "りくの やく 30パーセントが さばく です。",
+                  "reply": {
+                    "en": "That's right! That's almost one third!",
+                    "ja": "そのとおり！ ほぼ 3ぶんの 1 ね！"
+                  }
+                },
+                {
+                  "en": "Wow! About thirty percent of the land is desert.",
+                  "ja": "わあ！ りくの やく 30パーセントが さばく です。",
+                  "reply": {
+                    "en": "Yes! There are deserts all over the world.",
+                    "ja": "そう！ さばくは せかいじゅうに あるの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now look at this blue circle. The blue part shows water. Can you read the number?",
+                "ja": "こんどは この あおい えんグラフを みて。あおい ところは みずよ。すうじを よめる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! About seventy percent of Earth's surface is water.",
+                  "ja": "いいよ！ ちきゅうの ひょうめんの やく 70パーセントが みず です。",
+                  "reply": {
+                    "en": "That's right! So much water!",
+                    "ja": "そのとおり！ みずが いっぱい！"
+                  }
+                },
+                {
+                  "en": "Yes! About seventy percent of Earth's surface is water. That's a lot!",
+                  "ja": "うん！ ちきゅうの ひょうめんの やく 70パーセントが みず です。すごく おおいね！",
+                  "reply": {
+                    "en": "It is! Earth is a blue planet.",
+                    "ja": "そうね！ ちきゅうは あおい ほし なの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "But only about three percent of Earth's water is fresh water. What do you think?",
+                "ja": "でも ちきゅうの みずの うち、まみずは やく 3パーセント だけ なの。どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "We should never waste it!",
+                  "ja": "ぜったいに むだに しちゃ いけないね！",
+                  "reply": {
+                    "en": "That's right! Every drop counts.",
+                    "ja": "そのとおり！ 1てき 1てきが たいせつ なの。"
+                  }
+                },
+                {
+                  "en": "Only three percent? That's so little!",
+                  "ja": "たった 3パーセント？ すごく すくないね！",
+                  "reply": {
+                    "en": "Yes! So let's take care of it.",
+                    "ja": "そう！ だから たいせつに しようね。"
+                  }
+                },
+                {
+                  "en": "I think 〇〇.",
+                  "ja": "〇〇 だと おもう。",
+                  "reply": {
+                    "en": "Thanks for sharing your idea!",
+                    "ja": "かんがえを おしえて くれて ありがとう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's never waste fresh water. Great chart reading!",
+            "ja": "まみずを むだに しないようにね。グラフを よむのが じょうず！"
+          }
         }
       },
       "recap": {
@@ -9840,12 +12459,165 @@
         ],
         "aiTask": {
           "goalJa": "リコが ミラはかせの やくを するよ。ミラはかせに グラフの はっぴょうを しよう。This graph shows ～. As you can see, ～. を つかって、さいごに Do you have any questions? と きいて みよう",
-          "starterEn": "Let's pretend I'm Dr. Mira. It's Graph Presentation Day! I'm so excited. Can you show me your graph? What does it show, and what can we see?",
+          "starterEn": "Let's pretend I'm Dr. Mira. Welcome to Graph Presentation Day! Are you ready?",
           "targetExpressions": [
             "This graph shows the rain in our desert town. As you can see, it hardly ever rains in summer.",
             "Each bar shows one month. ― The tallest bar is January.",
             "Thank you for listening. Do you have any questions?"
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Dr. Mira. Welcome to Graph Presentation Day! Are you ready?",
+                "ja": "わたしは ミラはかせって ことに しよう。グラフの はっぴょうかいへ ようこそ！ じゅんびは いい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I'm ready!",
+                  "ja": "うん！ じゅんび できたよ！",
+                  "reply": {
+                    "en": "Wonderful! Go ahead.",
+                    "ja": "すばらしい！ どうぞ。"
+                  }
+                },
+                {
+                  "en": "Yes! I made a rain graph.",
+                  "ja": "うん！ あめの グラフを つくったよ。",
+                  "reply": {
+                    "en": "A rain graph! I can't wait.",
+                    "ja": "あめの グラフ！ たのしみ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Start whenever you're ready!",
+                "ja": "じゅんびが できたら はじめてね！"
+              },
+              "answers": [
+                {
+                  "en": "This graph shows the rain in our desert town. As you can see, it hardly ever rains in summer.",
+                  "ja": "この グラフは わたしたちの さばくの まちの あめを あらわして います。みて わかる ように、なつは あめが ほとんど ふりません。",
+                  "reply": {
+                    "en": "Very clear! Summer is so dry here.",
+                    "ja": "とても わかりやすい！ ここの なつは すごく かわいて いるのね。"
+                  }
+                },
+                {
+                  "en": "Hello, everyone! This graph shows the rain in our desert town.",
+                  "ja": "みなさん、こんにちは！ この グラフは わたしたちの さばくの まちの あめを あらわして います。",
+                  "reply": {
+                    "en": "Great start!",
+                    "ja": "いい スタート！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I have a question. What does each bar show?",
+                "ja": "しつもんが あります。それぞれの ぼうは なにを あらわして いるの？"
+              },
+              "answers": [
+                {
+                  "en": "Each bar shows one month.",
+                  "ja": "ぼう 1ぽんが 1かげつ です。",
+                  "reply": {
+                    "en": "Oh, I see! Twelve bars, twelve months.",
+                    "ja": "なるほど！ ぼうが 12ほんで、12かげつ ね。"
+                  }
+                },
+                {
+                  "en": "Each bar shows one month. There are twelve bars.",
+                  "ja": "ぼう 1ぽんが 1かげつ です。ぼうは 12ほん あります。",
+                  "reply": {
+                    "en": "Twelve months! Thank you.",
+                    "ja": "12かげつ！ ありがとう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Which bar is the tallest?",
+                "ja": "いちばん たかい ぼうは どれ？"
+              },
+              "answers": [
+                {
+                  "en": "The tallest bar is January.",
+                  "ja": "いちばん たかい ぼうは 1がつ です。",
+                  "reply": {
+                    "en": "January! So it rains in winter.",
+                    "ja": "1がつ！ じゃあ ふゆに あめが ふるのね。"
+                  }
+                },
+                {
+                  "en": "The tallest bar is January. It rains the most in winter.",
+                  "ja": "いちばん たかい ぼうは 1がつ です。ふゆに いちばん あめが ふります。",
+                  "reply": {
+                    "en": "Interesting! Winter is the rainy season here.",
+                    "ja": "おもしろい！ ここでは ふゆが あめの きせつ なのね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Your presentation is almost finished. How do you want to end it?",
+                "ja": "はっぴょうは もうすぐ おわりね。さいごは どう しめくくる？"
+              },
+              "answers": [
+                {
+                  "en": "Thank you for listening. Do you have any questions?",
+                  "ja": "きいて くれて ありがとう ございました。なにか しつもんは ありますか？",
+                  "reply": {
+                    "en": "No more questions. What a great ending!",
+                    "ja": "もう しつもんは ないわ。すてきな しめくくり！"
+                  }
+                },
+                {
+                  "en": "That's all. Thank you for listening. Do you have any questions?",
+                  "ja": "いじょう です。きいて くれて ありがとう ございました。なにか しつもんは ありますか？",
+                  "reply": {
+                    "en": "No questions. Just a big clap!",
+                    "ja": "しつもんは なくて、おおきな はくしゅ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! The Sun Compass is glowing! What happened?",
+                "ja": "みて！ たいようの コンパスが ひかってる！ なにが おきたの？"
+              },
+              "answers": [
+                {
+                  "en": "The fourth sun crystal is in!",
+                  "ja": "4つめの たいようの クリスタルが はまった！",
+                  "reply": {
+                    "en": "Hooray! Your presentation did it!",
+                    "ja": "やったあ！ きみの はっぴょうの おかげね！"
+                  }
+                },
+                {
+                  "en": "Wow! The fourth sun crystal is shining!",
+                  "ja": "わあ！ 4つめの たいようの クリスタルが ひかってる！",
+                  "reply": {
+                    "en": "Wonderful! It's so bright!",
+                    "ja": "すばらしい！ すごく あかるい！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a wonderful presentation, young scientist!",
+            "ja": "すばらしい はっぴょう だったわ、わかい かがくしゃさん！"
+          }
         }
       },
       "recap": {
@@ -10359,12 +13131,141 @@
         ],
         "aiTask": {
           "goalJa": "キコが フェンの やくを するよ。フェンと パームむらの いどを 見に いこう。Water is precious in the desert. と いって、Why is water so precious? と きかれたら りゆうを いおう",
-          "starterEn": "Hi, friend! Let's pretend I'm Fen. This is the well in Palm Village. Look how carefully everyone carries the water. Why do you think they never waste a drop?",
+          "starterEn": "Let's pretend I'm Fen. This is the old well in Palm Village. Look at the long line of people with buckets! What do you think?",
           "targetExpressions": [
             "Water is precious in the desert.",
             "Why is water so precious? ― It hardly ever rains here.",
             "Let's not waste a single drop."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Fen. This is the old well in Palm Village. Look at the long line of people with buckets! What do you think?",
+                "ja": "わたしは フェンって ことに しよう。これが パームむらの ふるい いど だよ。バケツを もった ひとの ながい れつを みて！ どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "Wow! Water is precious in the desert.",
+                  "ja": "わあ！ さばくでは みずが とても たいせつ なんだね。",
+                  "reply": {
+                    "en": "That's right! Every drop counts here.",
+                    "ja": "そのとおり！ ここでは 1てき 1てきが たいせつ なの。"
+                  }
+                },
+                {
+                  "en": "So many buckets! Water is precious in the desert.",
+                  "ja": "バケツが いっぱい！ さばくでは みずが とても たいせつ なんだね。",
+                  "reply": {
+                    "en": "Yes! People walk a long way for it.",
+                    "ja": "そう！ みんな とおくから あるいて くるの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Ask me a question about the water!",
+                "ja": "みずの こと、しつもん して！"
+              },
+              "answers": [
+                {
+                  "en": "Why is water so precious?",
+                  "ja": "どうして みずは そんなに たいせつ なの？",
+                  "reply": {
+                    "en": "Good question! It hardly ever rains here. The water comes from deep under the ground.",
+                    "ja": "いい しつもん！ ここでは あめが ほとんど ふらないの。みずは じめんの ずっと ふかい ところから くるの。"
+                  }
+                },
+                {
+                  "en": "Why is water so precious here?",
+                  "ja": "どうして ここでは みずが そんなに たいせつ なの？",
+                  "reply": {
+                    "en": "Because there's very little of it. It comes from deep under the ground.",
+                    "ja": "ほんの すこししか ないから。じめんの ずっと ふかい ところから くるの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Fen, and I'm a thirsty traveler. Why is water so precious?",
+                "ja": "こんどは こうたい！ きみが フェンで、わたしは のどが かわいた たびびと。どうして みずは そんなに たいせつ なの？"
+              },
+              "answers": [
+                {
+                  "en": "Because it hardly ever rains here.",
+                  "ja": "ここでは あめが ほとんど ふらないから だよ。",
+                  "reply": {
+                    "en": "Oh, I see! No rain, no water.",
+                    "ja": "なるほど！ あめが なければ みずも ないのね。"
+                  }
+                },
+                {
+                  "en": "Because it hardly ever rains here. The water comes from deep under the ground.",
+                  "ja": "ここでは あめが ほとんど ふらないから。みずは じめんの ずっと ふかい ところから くるんだよ。",
+                  "reply": {
+                    "en": "Deep under the ground? Wow!",
+                    "ja": "じめんの ずっと ふかい ところ？ わあ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I see. Then what should we do with the water?",
+                "ja": "わかった。じゃあ、みずを どう つかえば いい？"
+              },
+              "answers": [
+                {
+                  "en": "Let's not waste a single drop.",
+                  "ja": "1てきも むだに しないように しよう。",
+                  "reply": {
+                    "en": "Good idea! I'll be careful.",
+                    "ja": "いい かんがえ！ きを つけるね。"
+                  }
+                },
+                {
+                  "en": "Let's not waste a single drop. Take only what you need.",
+                  "ja": "1てきも むだに しないように しよう。ひつような ぶん だけ くんでね。",
+                  "reply": {
+                    "en": "Only what I need. I will!",
+                    "ja": "ひつような ぶん だけ ね。そう するよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh no, someone left the lid open! What do you say?",
+                "ja": "あっ、だれかが ふたを あけっぱなしに してる！ なんて いう？"
+              },
+              "answers": [
+                {
+                  "en": "Let's close the lid!",
+                  "ja": "ふたを しめよう！",
+                  "reply": {
+                    "en": "Thank you! Now the water stays clean.",
+                    "ja": "ありがとう！ これで みずが きれいな ままだね。"
+                  }
+                },
+                {
+                  "en": "Oh no! I'll close it.",
+                  "ja": "たいへん！ わたしが しめるね。",
+                  "reply": {
+                    "en": "You're a great water helper!",
+                    "ja": "きみは すてきな みずの おてつだいさん だね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Every drop counts. Thank you for helping the village!",
+            "ja": "1てき 1てきが たいせつ。むらを てつだって くれて ありがとう！"
+          }
         }
       },
       "recap": {
@@ -10868,12 +13769,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが ミラ はかせの やくを するよ。ミラ はかせと ミラーこを しらべよう。Because of the heat, the lake became smaller. で りゆうを いい、Why? と きかれたら Because ～. で もう 1つ りゆうを いおう",
-          "starterEn": "Hello again, scientist! Let's pretend I'm Dr. Mira. Look at Mirror Lake. Ten years ago, the water came up to that big rock. Why do you think the lake became smaller?",
+          "starterEn": "Let's pretend I'm Dr. Mira. Look at this old photo of Mirror Lake. Now the water is far from the shore. Why did the lake shrink?",
           "targetExpressions": [
             "Because of the heat, the lake became smaller.",
             "Why did the lake get smaller? ― Because it hardly ever rained this year.",
             "Because of the dry weather, the plants turned brown."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Dr. Mira. Look at this old photo of Mirror Lake. Now the water is far from the shore. Why did the lake shrink?",
+                "ja": "わたしは ミラはかせって ことに しよう。この ミラーこの むかしの しゃしんを みて。いまは みずが きしから とおく はなれて いるね。どうして みずうみは ちいさく なったの？"
+              },
+              "answers": [
+                {
+                  "en": "Because of the heat, the lake became smaller.",
+                  "ja": "あつさの せいで、みずうみが ちいさく なったんだよ。",
+                  "reply": {
+                    "en": "That's right! My graph shows the heat.",
+                    "ja": "そのとおり！ わたしの グラフにも あつさが でて いるの。"
+                  }
+                },
+                {
+                  "en": "I think because of the heat, the lake became smaller.",
+                  "ja": "あつさの せいで、みずうみが ちいさく なったんだと おもう。",
+                  "reply": {
+                    "en": "Good thinking! It was very hot this year.",
+                    "ja": "いい かんがえ！ ことしは とても あつかったの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Good! There's another reason, too. Ask me!",
+                "ja": "いいね！ ほかにも りゆうが あるの。きいて みて！"
+              },
+              "answers": [
+                {
+                  "en": "What's the other reason? Why did the lake get smaller?",
+                  "ja": "もう 1つの りゆうは なに？ どうして みずうみは ちいさく なったの？",
+                  "reply": {
+                    "en": "It hardly ever rained this year.",
+                    "ja": "ことしは あめが ほとんど ふらなかったの。"
+                  }
+                },
+                {
+                  "en": "Another reason? Why did the lake get smaller?",
+                  "ja": "ほかの りゆう？ どうして みずうみは ちいさく なったの？",
+                  "reply": {
+                    "en": "There was almost no rain this year. Look at my rain graph.",
+                    "ja": "ことしは あめが ほとんど なかったの。わたしの あめの グラフを みて。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's write it in our notebook. Why did the lake get smaller?",
+                "ja": "ノートに かいて おこう。どうして みずうみは ちいさく なったの？"
+              },
+              "answers": [
+                {
+                  "en": "Because it hardly ever rained this year.",
+                  "ja": "ことしは あめが ほとんど ふらなかったから。",
+                  "reply": {
+                    "en": "Good! That's one big reason.",
+                    "ja": "いいね！ それが おおきな りゆうの 1つ。"
+                  }
+                },
+                {
+                  "en": "Because of the heat, and because it hardly ever rained this year.",
+                  "ja": "あつさの せいと、ことしは あめが ほとんど ふらなかったから。",
+                  "reply": {
+                    "en": "Two reasons! Perfect notes.",
+                    "ja": "りゆうが 2つ！ かんぺきな ノート。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at the plants by the shore, too. What color are they?",
+                "ja": "きしの そばの しょくぶつも みて。なにいろ？"
+              },
+              "answers": [
+                {
+                  "en": "Brown! Because of the dry weather, the plants turned brown.",
+                  "ja": "ちゃいろ！ かわいた てんきの せいで、しょくぶつが ちゃいろに なったんだ。",
+                  "reply": {
+                    "en": "That's right! They need rain.",
+                    "ja": "そのとおり！ しょくぶつには あめが ひつよう なの。"
+                  }
+                },
+                {
+                  "en": "They're brown. Because of the dry weather, the plants turned brown.",
+                  "ja": "ちゃいろ だよ。かわいた てんきの せいで、しょくぶつが ちゃいろに なったんだね。",
+                  "reply": {
+                    "en": "Yes! Poor plants.",
+                    "ja": "そう！ かわいそうな しょくぶつ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Poor fish and birds, too! How do you feel?",
+                "ja": "さかなや とりも かわいそう！ どんな きもち？"
+              },
+              "answers": [
+                {
+                  "en": "I'm sad. I hope the rain comes back soon.",
+                  "ja": "かなしい。はやく あめが また ふると いいな。",
+                  "reply": {
+                    "en": "Me too. Let's keep checking the lake.",
+                    "ja": "わたしも。これからも みずうみを しらべつづけよう。"
+                  }
+                },
+                {
+                  "en": "I'm worried about the fish and birds.",
+                  "ja": "さかなや とりが しんぱい。",
+                  "reply": {
+                    "en": "Me too. Scientists are watching them carefully.",
+                    "ja": "わたしも。かがくしゃたちが ちゃんと みまもって いるよ。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's come back and measure the lake again next month!",
+            "ja": "らいげつ また きて、みずうみを はかろうね！"
+          }
         }
       },
       "recap": {
@@ -11376,12 +14406,149 @@
         ],
         "aiTask": {
           "goalJa": "ハルが フェンの やくを するよ。フェンと みどりの たにの おはなしを しよう。People planted trees. As a result, ～. の ように「したこと」と「その けっか」を じゅんばんに いおう",
-          "starterEn": "Let's pretend I'm Fen. Look down there! That's Green Valley. Forty years ago, it was brown and dusty. Can you guess what the people did? And what happened as a result?",
+          "starterEn": "Let's pretend I'm Fen. Look down from this sand dune! There's a green valley. Forty years ago, it was brown and dusty. Guess what people did!",
           "targetExpressions": [
             "People planted trees. As a result, the village became green again.",
             "What happened next? ― As a result, the birds came back.",
             "Trees stop the wind, so the sand stays in place."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Fen. Look down from this sand dune! There's a green valley. Forty years ago, it was brown and dusty. Guess what people did!",
+                "ja": "ぼくは フェンって ことに しよう。この すなの おかから したを みて！ みどりの たにが あるよ。40ねん まえ、ここは ちゃいろくて ほこりっぽかったんだ。ひとびとが なにを したか あてて みて！"
+              },
+              "answers": [
+                {
+                  "en": "People planted trees. As a result, the village became green again.",
+                  "ja": "ひとびとが きを うえたんだよ。その けっか、むらは また みどりに なったんだ。",
+                  "reply": {
+                    "en": "That's right! You know the story!",
+                    "ja": "そのとおり！ おはなしを しってるんだね！"
+                  }
+                },
+                {
+                  "en": "I think people planted trees. As a result, the village became green again.",
+                  "ja": "ひとびとが きを うえたんだと おもう。その けっか、むらは また みどりに なったんだ。",
+                  "reply": {
+                    "en": "Yes! Good guess!",
+                    "ja": "そう！ いい よそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "But why do trees help? The wind blows the sand, you know. Why, do you think?",
+                "ja": "でも どうして きが やくに たつの？ かぜが すなを とばすでしょ。どうしてだと おもう？"
+              },
+              "answers": [
+                {
+                  "en": "Because trees stop the wind, so the sand stays in place.",
+                  "ja": "きが かぜを とめるから、すなが とばされないんだよ。",
+                  "reply": {
+                    "en": "That's right! Trees are like a wall.",
+                    "ja": "そのとおり！ きは かべ みたい なんだ。"
+                  }
+                },
+                {
+                  "en": "I know! Trees stop the wind, so the sand stays in place.",
+                  "ja": "しってる！ きが かぜを とめるから、すなが とばされないんだよ。",
+                  "reply": {
+                    "en": "Great! You think like a scientist.",
+                    "ja": "すごい！ かがくしゃ みたいに かんがえるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Then the trees grew and grew. Ask me about the story!",
+                "ja": "それから きは どんどん そだったんだ。おはなしの こと、きいて みて！"
+              },
+              "answers": [
+                {
+                  "en": "What happened next?",
+                  "ja": "それから どう なったの？",
+                  "reply": {
+                    "en": "Lots of birds came back to the valley. Listen!",
+                    "ja": "とりが たくさん たにに もどって きたんだ。きいて！"
+                  }
+                },
+                {
+                  "en": "Wow! What happened next?",
+                  "ja": "わあ！ それから どう なったの？",
+                  "reply": {
+                    "en": "The birds came back! Listen!",
+                    "ja": "とりが もどって きたんだ！ きいて！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now tell the story to the other kids. The trees grew. What happened next?",
+                "ja": "こんどは ほかの こたちに おはなしを して あげて。きが そだった。それから どう なった？"
+              },
+              "answers": [
+                {
+                  "en": "As a result, the birds came back.",
+                  "ja": "その けっか、とりが もどって きたんだよ。",
+                  "reply": {
+                    "en": "The birds! I can hear them singing.",
+                    "ja": "とり！ うたって いるのが きこえるよ。"
+                  }
+                },
+                {
+                  "en": "As a result, the birds came back. Listen! They're singing.",
+                  "ja": "その けっか、とりが もどって きたんだよ。きいて！ うたってる。",
+                  "reply": {
+                    "en": "Tweet, tweet! What a happy valley!",
+                    "ja": "ピーピー！ しあわせな たにだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What do you want to plant in your town?",
+                "ja": "きみの まちには なにを うえたい？"
+              },
+              "answers": [
+                {
+                  "en": "I want to plant flowers!",
+                  "ja": "はなを うえたい！",
+                  "reply": {
+                    "en": "Flowers! The bees will come, too.",
+                    "ja": "はな！ ハチも くるね。"
+                  }
+                },
+                {
+                  "en": "I want to plant trees, like the people here.",
+                  "ja": "ここの ひとたち みたいに、きを うえたいな。",
+                  "reply": {
+                    "en": "Wonderful! Your town will be green, too.",
+                    "ja": "すてき！ きみの まちも みどりに なるね。"
+                  }
+                },
+                {
+                  "en": "I want to plant 〇〇.",
+                  "ja": "〇〇 を うえたいな。",
+                  "reply": {
+                    "en": "That's a great idea!",
+                    "ja": "すてきな かんがえ だね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Small actions can make a big change!",
+            "ja": "ちいさな ことでも、おおきな かわりに なるんだね！"
+          }
         }
       },
       "recap": {
@@ -11881,12 +15048,149 @@
         ],
         "aiTask": {
           "goalJa": "リコが ミラ はかせの やくを するよ。ミラ はかせと、あさ おきてから ねるまでに つかう 水を いっしょに かぞえよう。We use about ～ liters ～. で こたえよう（ほんとうの なまえや すんで いる ところは いわなくて いい）",
-          "starterEn": "Hello! Let's pretend I'm Dr. Mira. Time to be water detectives! Think about your morning. When do you use water? We can count the liters together!",
+          "starterEn": "Let's pretend I'm Dr. Mira. Let's count the water we use at home. How much water do we use in one day, do you think?",
           "targetExpressions": [
             "We use about 200 liters of water a day.",
             "How much water does a shower use? ― About 12 liters a minute.",
             "Leaving the tap running for 30 seconds wastes about 6 liters."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Dr. Mira. Let's count the water we use at home. How much water do we use in one day, do you think?",
+                "ja": "わたしは ミラはかせって ことに しよう。いえで つかう みずを かぞえよう。1にちに どのくらい みずを つかうと おもう？"
+              },
+              "answers": [
+                {
+                  "en": "We use about 200 liters of water a day.",
+                  "ja": "1にちに やく 200リットルの みずを つかうよ。",
+                  "reply": {
+                    "en": "That's right! That's a hundred big bottles!",
+                    "ja": "そのとおり！ おおきな ペットボトル 100ぽんぶん よ！"
+                  }
+                },
+                {
+                  "en": "I think we use about 200 liters of water a day.",
+                  "ja": "1にちに やく 200リットルの みずを つかうと おもう。",
+                  "reply": {
+                    "en": "Yes! That's a lot of water!",
+                    "ja": "そう！ すごく たくさんの みずね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "In the morning, you brush your teeth. Do you turn off the tap?",
+                "ja": "あさ、はを みがくよね。じゃぐちの みずは とめる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, I do! Leaving the tap running for 30 seconds wastes about 6 liters.",
+                  "ja": "うん、とめるよ！ じゃぐちを 30びょう だしっぱなしに すると、やく 6リットル むだに なるんだ。",
+                  "reply": {
+                    "en": "Wow. You know a lot!",
+                    "ja": "わあ、よく しってるね！"
+                  }
+                },
+                {
+                  "en": "No, sometimes I forget.",
+                  "ja": "ううん、ときどき わすれちゃう。",
+                  "reply": {
+                    "en": "Leaving the tap running for 30 seconds wastes about 6 liters. Let's turn it off!",
+                    "ja": "じゃぐちを 30びょう だしっぱなしに すると、やく 6リットル むだに なるの。とめようね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now it's bath time. Ask me about the shower!",
+                "ja": "こんどは おふろの じかん。シャワーの こと、きいて みて！"
+              },
+              "answers": [
+                {
+                  "en": "How much water does a shower use?",
+                  "ja": "シャワーは どのくらい みずを つかうの？",
+                  "reply": {
+                    "en": "About 12 liters every minute.",
+                    "ja": "1ぷんごとに やく 12リットルよ。"
+                  }
+                },
+                {
+                  "en": "I love showers! How much water does a shower use?",
+                  "ja": "シャワー だいすき！ シャワーは どのくらい みずを つかうの？",
+                  "reply": {
+                    "en": "About 12 liters a minute! That's a lot.",
+                    "ja": "1ぷんで やく 12リットル！ たくさんね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's check! How much water does a shower use?",
+                "ja": "たしかめよう！ シャワーは どのくらい みずを つかう？"
+              },
+              "answers": [
+                {
+                  "en": "About 12 liters a minute.",
+                  "ja": "1ぷんで やく 12リットル。",
+                  "reply": {
+                    "en": "Right! So a ten-minute shower uses about 120 liters.",
+                    "ja": "あたり！ だから 10ぷんの シャワーで やく 120リットル つかうの。"
+                  }
+                },
+                {
+                  "en": "About 12 liters a minute. I'll take shorter showers!",
+                  "ja": "1ぷんで やく 12リットル。シャワーを みじかく するね！",
+                  "reply": {
+                    "en": "Great idea! Every minute counts.",
+                    "ja": "いい かんがえ！ 1ぷん 1ぷんが たいせつ よ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's keep a water diary this week! What will you write first?",
+                "ja": "こんしゅうは みずの にっきを つけよう！ さいしょに なにを かく？"
+              },
+              "answers": [
+                {
+                  "en": "I'll write how long my shower is.",
+                  "ja": "シャワーの じかんを かくよ。",
+                  "reply": {
+                    "en": "Good! Let's use a timer.",
+                    "ja": "いいね！ タイマーを つかおう。"
+                  }
+                },
+                {
+                  "en": "I'll write when I turn off the tap.",
+                  "ja": "じゃぐちを とめた ときの ことを かくよ。",
+                  "reply": {
+                    "en": "Nice! Little things add up.",
+                    "ja": "いいね！ ちいさな ことが つみかさなるの。"
+                  }
+                },
+                {
+                  "en": "I'll write about 〇〇.",
+                  "ja": "〇〇 の ことを かくよ。",
+                  "reply": {
+                    "en": "Great! I can't wait to read it.",
+                    "ja": "いいね！ よむのが たのしみ。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's count our water together this week!",
+            "ja": "こんしゅうは いっしょに みずを かぞえようね！"
+          }
         }
       },
       "recap": {
@@ -12383,12 +15687,165 @@
         ],
         "aiTask": {
           "goalJa": "キコが フェンの やくを するよ。フェンに「水を まもろう キャンペーン」を はっぴょうしよう。We can save water by ～ing. を 2つ いって、さいごに Every drop counts! で しめくくろう",
-          "starterEn": "Yip, yip! Let's pretend I'm Fen. The whole village is here to listen. How can we save water? Tell us your best ideas!",
+          "starterEn": "Let's pretend I'm Fen. Everyone is gathering in the village square. Are you ready to start?",
           "targetExpressions": [
             "We can save water by turning off the tap.",
             "How else can we save water? ― We can take shorter showers.",
             "Every drop counts! Let's do it together."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Fen. Everyone is gathering in the village square. Are you ready to start?",
+                "ja": "わたしは フェンって ことに しよう。むらの ひろばに みんなが あつまって きたよ。はじめる じゅんびは いい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Welcome to our Save Water Campaign!",
+                  "ja": "うん！「みずを まもろう キャンペーン」へ ようこそ！",
+                  "reply": {
+                    "en": "Yay! I'm so excited!",
+                    "ja": "わーい！ わくわく する！"
+                  }
+                },
+                {
+                  "en": "Yes! Hello, everyone! Welcome to our Save Water Campaign!",
+                  "ja": "うん！ みなさん、こんにちは！「みずを まもろう キャンペーン」へ ようこそ！",
+                  "reply": {
+                    "en": "What a big voice! Everyone is listening.",
+                    "ja": "おおきな こえ！ みんな きいてるよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How can we save water? Tell me your first idea!",
+                "ja": "どう したら みずを せつやく できる？ 1つめの アイデアを おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "We can save water by turning off the tap.",
+                  "ja": "じゃぐちを しめる ことで、みずを せつやく できます。",
+                  "reply": {
+                    "en": "Turning off the tap! That's easy.",
+                    "ja": "じゃぐちを しめる！ かんたん だね。"
+                  }
+                },
+                {
+                  "en": "We can save water by turning off the tap when we brush our teeth.",
+                  "ja": "はを みがく ときに じゃぐちを しめる ことで、みずを せつやく できます。",
+                  "reply": {
+                    "en": "Great! Everyone can do that.",
+                    "ja": "いいね！ だれでも できるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I have an idea, too! Ask me!",
+                "ja": "わたしにも アイデアが あるの！ きいて みて！"
+              },
+              "answers": [
+                {
+                  "en": "How else can we save water?",
+                  "ja": "ほかには どう やって みずを せつやく できる？",
+                  "reply": {
+                    "en": "We can take shorter showers. One minute less saves about 12 liters!",
+                    "ja": "シャワーを みじかく する こと。1ぷん へらすと やく 12リットル せつやく できるの！"
+                  }
+                },
+                {
+                  "en": "Really? How else can we save water?",
+                  "ja": "ほんと？ ほかには どう やって みずを せつやく できる？",
+                  "reply": {
+                    "en": "We can take shorter showers!",
+                    "ja": "シャワーを みじかく する ことだよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can you tell the audience my idea?",
+                "ja": "わたしの アイデアを みんなに つたえて くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! We can take shorter showers.",
+                  "ja": "いいよ！ シャワーを みじかく する ことも できます。",
+                  "reply": {
+                    "en": "Thank you! They're all nodding.",
+                    "ja": "ありがとう！ みんな うなずいてる。"
+                  }
+                },
+                {
+                  "en": "Sure! We can take shorter showers. One minute less saves about 12 liters!",
+                  "ja": "いいよ！ シャワーを みじかく する ことも できます。1ぷん へらすと やく 12リットル せつやく できます！",
+                  "reply": {
+                    "en": "Wow. Everyone is clapping!",
+                    "ja": "わあ、みんな はくしゅ してる！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now finish your campaign with a big message!",
+                "ja": "さいごに おおきな メッセージで キャンペーンを しめくくって！"
+              },
+              "answers": [
+                {
+                  "en": "Every drop counts! Let's do it together.",
+                  "ja": "1てき 1てきが たいせつ！ いっしょに やろう。",
+                  "reply": {
+                    "en": "Yes! Let's do it!",
+                    "ja": "うん！ やろう！"
+                  }
+                },
+                {
+                  "en": "Thank you, everyone! Every drop counts! Let's do it together.",
+                  "ja": "みなさん、ありがとう！ 1てき 1てきが たいせつ！ いっしょに やろう。",
+                  "reply": {
+                    "en": "Hooray! Everyone is cheering!",
+                    "ja": "やったあ！ みんな かんせいを あげてる！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! The Sun Compass is glowing! What happened?",
+                "ja": "みて！ たいようの コンパスが ひかってる！ なにが おきたの？"
+              },
+              "answers": [
+                {
+                  "en": "The fifth sun crystal is in!",
+                  "ja": "5つめの たいようの クリスタルが はまった！",
+                  "reply": {
+                    "en": "Click! Great campaign!",
+                    "ja": "カチッ！ すてきな キャンペーン だったね！"
+                  }
+                },
+                {
+                  "en": "Wow! The fifth sun crystal is shining!",
+                  "ja": "わあ！ 5つめの たいようの クリスタルが ひかってる！",
+                  "reply": {
+                    "en": "Only one more to go!",
+                    "ja": "あと 1つ だけ だね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Every drop really counts. Thank you for a wonderful campaign!",
+            "ja": "ほんとうに 1てき 1てきが たいせつ だね。すてきな キャンペーンを ありがとう！"
+          }
         }
       },
       "recap": {
@@ -12904,12 +16361,149 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが フェンの やくを するよ。フェンと リナの おはなしに ついて はなそう。Why did Lina think there was water? や What is the lesson of the story? に じぶんの ことばで こたえよう",
-          "starterEn": "Yip! Let's pretend I'm Fen. Did you like Lina's story? Why do you think she was so sure there was water under the ground?",
+          "starterEn": "Let's pretend I'm Fen. The campfire is so warm. I have a book about a girl who found water. What should we do?",
           "targetExpressions": [
             "Read the story of a girl who found water.",
             "Why did Lina think there was water? ― Because she saw green plants and birds.",
             "What is the lesson of the story? ― Look carefully, and you can find answers."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Fen. The campfire is so warm. I have a book about a girl who found water. What should we do?",
+                "ja": "ぼくは フェンって ことに しよう。たきびが あったかいね。みずを みつけた おんなのこの ほんを もって いるよ。なにを しよう？"
+              },
+              "answers": [
+                {
+                  "en": "Let's read the story of a girl who found water!",
+                  "ja": "みずを みつけた おんなのこの おはなしを よもう！",
+                  "reply": {
+                    "en": "Good idea! Her name is Lina.",
+                    "ja": "いい かんがえ！ その こは リナって いうんだ。"
+                  }
+                },
+                {
+                  "en": "I want to read the story of a girl who found water!",
+                  "ja": "みずを みつけた おんなのこの おはなしを よみたい！",
+                  "reply": {
+                    "en": "OK! Her name is Lina. Let's open the book.",
+                    "ja": "いいよ！ その こは リナ。ほんを ひらこう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Lina saw green plants and birds by a dry riverbed. She was sure there was water! Ask me a question!",
+                "ja": "リナは みずの ない かわぞこの そばで、みどりの しょくぶつと とりを みたんだ。そして、きっと みずが あるって おもったんだよ！ しつもん して！"
+              },
+              "answers": [
+                {
+                  "en": "Why did Lina think there was water?",
+                  "ja": "どうして リナは みずが あると おもったの？",
+                  "reply": {
+                    "en": "Here's a clue. Plants and birds need water.",
+                    "ja": "ヒント だよ。しょくぶつや とりには みずが いるんだ。"
+                  }
+                },
+                {
+                  "en": "Wow! Why did Lina think there was water?",
+                  "ja": "わあ！ どうして リナは みずが あると おもったの？",
+                  "reply": {
+                    "en": "Think about the plants and birds!",
+                    "ja": "しょくぶつと とりの ことを かんがえて みて！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So, why did Lina think there was water?",
+                "ja": "じゃあ、どうして リナは みずが あると おもったの？"
+              },
+              "answers": [
+                {
+                  "en": "Because she saw green plants and birds.",
+                  "ja": "みどりの しょくぶつと とりを みたから だよ。",
+                  "reply": {
+                    "en": "That's right! Plants need water.",
+                    "ja": "そのとおり！ しょくぶつには みずが いるもんね。"
+                  }
+                },
+                {
+                  "en": "Because she saw green plants and birds. They need water!",
+                  "ja": "みどりの しょくぶつと とりを みたから だよ。みずが ないと いきられないもん！",
+                  "reply": {
+                    "en": "Yes! Lina was so smart.",
+                    "ja": "そう！ リナは すごく かしこいね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "The villagers dug and found water. Hooray! Now ask me a big question about the story!",
+                "ja": "むらの ひとたちが ほって、みずを みつけたんだ。やったあ！ こんどは おはなしに ついて おおきな しつもんを して！"
+              },
+              "answers": [
+                {
+                  "en": "What is the lesson of the story?",
+                  "ja": "この おはなしから なにを まなべるの？",
+                  "reply": {
+                    "en": "Great question! You tell me first.",
+                    "ja": "いい しつもん！ まず きみの かんがえを きかせて。"
+                  }
+                },
+                {
+                  "en": "I have a question. What is the lesson of the story?",
+                  "ja": "しつもんが あるよ。この おはなしから なにを まなべるの？",
+                  "reply": {
+                    "en": "A big question! Let's think together. You go first.",
+                    "ja": "おおきな しつもん！ いっしょに かんがえよう。きみから どうぞ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What is the lesson, do you think?",
+                "ja": "なにを まなべると おもう？"
+              },
+              "answers": [
+                {
+                  "en": "Look carefully, and you can find answers.",
+                  "ja": "よく みれば、こたえは みつかる。",
+                  "reply": {
+                    "en": "Yes! Lina looked carefully and found water.",
+                    "ja": "そう！ リナは よく みて、みずを みつけたんだ。"
+                  }
+                },
+                {
+                  "en": "I think the lesson is, look carefully, and you can find answers.",
+                  "ja": "よく みれば こたえは みつかる、って ことだと おもう。",
+                  "reply": {
+                    "en": "Wonderful! That's just what Lina did.",
+                    "ja": "すばらしい！ リナが したのと おなじ だね。"
+                  }
+                },
+                {
+                  "en": "I think the lesson is 〇〇.",
+                  "ja": "〇〇 って ことだと おもう。",
+                  "reply": {
+                    "en": "That's a nice idea!",
+                    "ja": "すてきな かんがえ だね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's look carefully, just like Lina!",
+            "ja": "リナ みたいに、よく みて みようね！"
+          }
         }
       },
       "recap": {
@@ -13426,12 +17020,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルが フェンの やくを するよ。フェンと ちりの クイズを だしあおう。Which is the largest ～? で クイズを だし、まちがえたら Is it ～? ― No, it's ～. の ように やりとり しよう",
-          "starterEn": "Yip, yip! Let's pretend I'm Fen. Welcome to station one! Here's my quiz: Which is the largest desert? Then it's your turn to give me a quiz!",
+          "starterEn": "Let's pretend I'm Fen. Station one of the Geography Quiz Rally! Here's a question. Which is the largest desert?",
           "targetExpressions": [
             "Which is the largest desert?",
             "Is it the Sahara? ― No, it's Antarctica. It's a cold desert.",
             "Which is the largest hot desert? ― The Sahara. It's almost as big as the United States."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Fen. Station one of the Geography Quiz Rally! Here's a question. Which is the largest desert?",
+                "ja": "ぼくは フェンって ことに しよう。ちりの クイズラリー、だい 1チェックポイント！ もんだい だよ。いちばん おおきい さばくは どれ？"
+              },
+              "answers": [
+                {
+                  "en": "Easy! Is it the Sahara?",
+                  "ja": "かんたん！ サハラさばく？",
+                  "reply": {
+                    "en": "No, it's Antarctica. It's a cold desert!",
+                    "ja": "ちがうよ、なんきょく なんだ。さむい さばく だよ！"
+                  }
+                },
+                {
+                  "en": "Is it Antarctica?",
+                  "ja": "なんきょく？",
+                  "reply": {
+                    "en": "Yes! It's a cold desert. Great job remembering!",
+                    "ja": "そう！ さむい さばく だよ。よく おぼえて いたね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're the quiz master. Ask me the same question!",
+                "ja": "こんどは こうたい！ きみが もんだいを だす ばん。おなじ もんだいを ぼくに だして！"
+              },
+              "answers": [
+                {
+                  "en": "Which is the largest desert?",
+                  "ja": "いちばん おおきい さばくは どれ？",
+                  "reply": {
+                    "en": "Let me think. Is it the Sahara?",
+                    "ja": "ええと。サハラさばく かな？"
+                  }
+                },
+                {
+                  "en": "OK! Which is the largest desert?",
+                  "ja": "いいよ！ いちばん おおきい さばくは どれ？",
+                  "reply": {
+                    "en": "That's a hard one! Is it the Sahara?",
+                    "ja": "むずかしいな！ サハラさばく かな？"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Am I right?",
+                "ja": "あってる？"
+              },
+              "answers": [
+                {
+                  "en": "No, it's Antarctica. It's a cold desert.",
+                  "ja": "ちがうよ、なんきょく だよ。さむい さばく なんだ。",
+                  "reply": {
+                    "en": "Antarctica? Oh, I forgot!",
+                    "ja": "なんきょく？ あっ、わすれてた！"
+                  }
+                },
+                {
+                  "en": "No, it's Antarctica. It's a cold desert. It's covered in ice!",
+                  "ja": "ちがうよ、なんきょく だよ。さむい さばく なんだ。こおりで おおわれて いるの！",
+                  "reply": {
+                    "en": "A desert with ice? Amazing!",
+                    "ja": "こおりの さばく？ すごい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Station two! Now ask me a question about hot deserts!",
+                "ja": "だい 2チェックポイント！ こんどは あつい さばくの もんだいを ぼくに だして！"
+              },
+              "answers": [
+                {
+                  "en": "Which is the largest hot desert?",
+                  "ja": "いちばん おおきい あつい さばくは どれ？",
+                  "reply": {
+                    "en": "I know this one! The Sahara!",
+                    "ja": "これは わかる！ サハラさばく！"
+                  }
+                },
+                {
+                  "en": "Then which is the largest hot desert?",
+                  "ja": "じゃあ、いちばん おおきい あつい さばくは どれ？",
+                  "reply": {
+                    "en": "The Sahara, of course!",
+                    "ja": "もちろん サハラさばく！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Am I right? Tell me one fact about it, too!",
+                "ja": "あってる？ サハラさばくの ことも 1つ おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "Yes! The Sahara. It's almost as big as the United States.",
+                  "ja": "うん！ サハラさばく。アメリカがっしゅうこくと ほぼ おなじ おおきさ なんだよ。",
+                  "reply": {
+                    "en": "That big? Wow, I didn't know that!",
+                    "ja": "そんなに おおきいの？ わあ、しらなかった！"
+                  }
+                },
+                {
+                  "en": "That's right! The Sahara. It's almost as big as the United States. Most of it is rock and gravel.",
+                  "ja": "あたり！ サハラさばく。アメリカがっしゅうこくと ほぼ おなじ おおきさで、ほとんどが いわと じゃり なんだよ。",
+                  "reply": {
+                    "en": "Two facts! You're a geography star!",
+                    "ja": "2つも！ ちりの スターだね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Great quiz! Let's run to the next station!",
+            "ja": "すてきな クイズ！ つぎの チェックポイントへ はしろう！"
+          }
         }
       },
       "recap": {
@@ -13948,12 +17671,149 @@
         ],
         "aiTask": {
           "goalJa": "リコが ミラ はかせの やくを するよ。ミラ はかせに じぶんで えらんだ グラフの レポートを よんで きかせよう。The graph shows ～. It increased from ～ to ～. で はじめて、りゆうと じぶんの いけんも いおう（ほんとうの なまえや すんで いる ところは いわなくて いい）",
-          "starterEn": "Hello, young scientist! Let's pretend I'm Dr. Mira. I'm ready for your graph report. What does your graph show? How did the numbers change?",
+          "starterEn": "Let's pretend I'm Dr. Mira. Welcome to my weather station! Let's write graph reports. Ask me a question about this graph!",
           "targetExpressions": [
             "The graph shows the number of trees in the village. It increased from 100 to 900.",
             "What does the graph show? ― It shows the number of trees in Green Valley.",
             "Because of the trees, the wind is weaker. As a result, more birds live there."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Dr. Mira. Welcome to my weather station! Let's write graph reports. Ask me a question about this graph!",
+                "ja": "わたしは ミラはかせって ことに しよう。わたしの かんそくじょへ ようこそ！ グラフの レポートを かこう。この グラフの こと、しつもん して！"
+              },
+              "answers": [
+                {
+                  "en": "What does the graph show?",
+                  "ja": "この グラフは なにを あらわして いるの？",
+                  "reply": {
+                    "en": "It shows how many trees are in Green Valley.",
+                    "ja": "みどりの たにに きが なんぼん あるかを あらわして いるの。"
+                  }
+                },
+                {
+                  "en": "I have a question. What does the graph show?",
+                  "ja": "しつもんが あるよ。この グラフは なにを あらわして いるの？",
+                  "reply": {
+                    "en": "Good question! It shows how many trees grow in Green Valley.",
+                    "ja": "いい しつもん！ みどりの たにに きが なんぼん あるかを あらわして いるの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's check! What does the graph show?",
+                "ja": "たしかめよう！ この グラフは なにを あらわして いる？"
+              },
+              "answers": [
+                {
+                  "en": "It shows the number of trees in Green Valley.",
+                  "ja": "みどりの たにの きの かずを あらわして います。",
+                  "reply": {
+                    "en": "That's right!",
+                    "ja": "そのとおり！"
+                  }
+                },
+                {
+                  "en": "It shows the number of trees in Green Valley. There are so many now!",
+                  "ja": "みどりの たにの きの かずを あらわして います。いまは すごく たくさん あります！",
+                  "reply": {
+                    "en": "Yes! The valley is full of trees.",
+                    "ja": "そう！ たにが きで いっぱい なの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now read the first part of your report!",
+                "ja": "では、きみの レポートの さいしょの ところを よんで！"
+              },
+              "answers": [
+                {
+                  "en": "The graph shows the number of trees in the village. It increased from 100 to 900.",
+                  "ja": "この グラフは むらの きの かずを あらわして います。100ぽんから 900ぽんに ふえました。",
+                  "reply": {
+                    "en": "From 100 to 900! That's a big change.",
+                    "ja": "100ぽんから 900ぽん！ おおきな かわりかた ね。"
+                  }
+                },
+                {
+                  "en": "Here it is! The graph shows the number of trees in the village.",
+                  "ja": "どうぞ！ この グラフは むらの きの かずを あらわして います。",
+                  "reply": {
+                    "en": "Great start! Very clear.",
+                    "ja": "いい スタート！ とても わかりやすい。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What happened because of the trees? Add the reason and the result!",
+                "ja": "きの おかげで なにが おきた？ りゆうと けっかを たして！"
+              },
+              "answers": [
+                {
+                  "en": "Because of the trees, the wind is weaker. As a result, more birds live there.",
+                  "ja": "きの おかげで、かぜが よわく なりました。その けっか、とりが たくさん すむ ように なりました。",
+                  "reply": {
+                    "en": "Perfect! Reason and result!",
+                    "ja": "かんぺき！ りゆうと けっか！"
+                  }
+                },
+                {
+                  "en": "Because of the trees, the wind is weaker.",
+                  "ja": "きの おかげで、かぜが よわく なりました。",
+                  "reply": {
+                    "en": "Good! The trees protect the valley.",
+                    "ja": "いいね！ きが たにを まもって いるのね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Wonderful! What's your opinion? Add it at the end.",
+                "ja": "すばらしい！ きみの いけんは？ さいごに たしてね。"
+              },
+              "answers": [
+                {
+                  "en": "I think planting trees is a great idea!",
+                  "ja": "きを うえるのは すばらしい かんがえ だと おもいます！",
+                  "reply": {
+                    "en": "Me too! Trees help everyone.",
+                    "ja": "わたしも！ きは みんなを たすけて くれるの。"
+                  }
+                },
+                {
+                  "en": "I think we should plant more trees!",
+                  "ja": "もっと きを うえた ほうが いいと おもいます！",
+                  "reply": {
+                    "en": "Great opinion! Let's plant some together.",
+                    "ja": "すてきな いけん！ いっしょに うえよう。"
+                  }
+                },
+                {
+                  "en": "I think 〇〇.",
+                  "ja": "〇〇 だと おもいます。",
+                  "reply": {
+                    "en": "Thank you! That's a nice opinion.",
+                    "ja": "ありがとう！ すてきな いけん ね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Wonderful! You wrote a real scientist's report.",
+            "ja": "すばらしい！ ほんものの かがくしゃの レポートが かけたね。"
+          }
         }
       },
       "recap": {
@@ -14483,12 +18343,165 @@
         ],
         "aiTask": {
           "goalJa": "キコが ハンフリーの やくを するよ。ハンフリーと さばくを さよなら たび。so that ～ / The graph shows ～ / because of ～ / As a result, ～ を つかって、たいようの砂漠の おもいでを はなそう",
-          "starterEn": "Hello, little traveler! Let's pretend I'm Humphrey. This is our last ride together. What do you remember best about the Desert of the Sun?",
+          "starterEn": "Let's pretend I'm Humphrey. Hop on! This is our goodbye caravan through the desert. Are you ready?",
           "targetExpressions": [
             "Camels have humps so that they can go a long time without food. The graph shows how hot it is.",
             "Do camels store water in their humps? ― No, they store fat.",
             "Water is precious, so let's save every drop."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Humphrey. Hop on! This is our goodbye caravan through the desert. Are you ready?",
+                "ja": "わたしは ハンフリーって ことに しよう。のって！ これは さばくの さよなら キャラバン だよ。じゅんびは いい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Let's go!",
+                  "ja": "うん！ いこう！",
+                  "reply": {
+                    "en": "Here we go! Step, step, step.",
+                    "ja": "しゅっぱつ！ ザッ、ザッ、ザッ。"
+                  }
+                },
+                {
+                  "en": "Yes, but I'm a little sad.",
+                  "ja": "うん、でも ちょっと さみしいな。",
+                  "reply": {
+                    "en": "Me too. But we made so many memories!",
+                    "ja": "わたしも。でも たくさん おもいでが できたね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's a quiz from me. Do camels store water in their humps?",
+                "ja": "わたしから クイズ だよ。ラクダは こぶに みずを ためて いる？"
+              },
+              "answers": [
+                {
+                  "en": "No, they store fat.",
+                  "ja": "ううん、しぼうを ためて いるんだよ。",
+                  "reply": {
+                    "en": "That's right! Fat helps us keep going.",
+                    "ja": "そのとおり！ しぼうの おかげで あるきつづけられるの。"
+                  }
+                },
+                {
+                  "en": "No, they store fat. That helps them keep going when there's no food.",
+                  "ja": "ううん、しぼうを ためて いるんだよ。たべものが ない ときも、それで あるきつづけられるの。",
+                  "reply": {
+                    "en": "Perfect! You remembered.",
+                    "ja": "ばっちり！ よく おぼえて いたね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you give me a quiz! Ask me something about camels!",
+                "ja": "こんどは きみが クイズを だして！ ラクダの こと、なにか きいて！"
+              },
+              "answers": [
+                {
+                  "en": "Do camels store water in their humps?",
+                  "ja": "ラクダは こぶに みずを ためて いる？",
+                  "reply": {
+                    "en": "No, no! We store fat. That's a famous mistake!",
+                    "ja": "ちがう ちがう！ しぼうを ためて いるの。よく ある まちがい だよ！"
+                  }
+                },
+                {
+                  "en": "Here's my quiz! Do camels store water in their humps?",
+                  "ja": "わたしの クイズ だよ！ ラクダは こぶに みずを ためて いる？",
+                  "reply": {
+                    "en": "Ha ha! No, they store fat!",
+                    "ja": "あはは！ ちがうよ、しぼうを ためて いるの！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look, there's Dr. Mira's weather station! Let's say our review sentences. You go first!",
+                "ja": "みて、ミラはかせの かんそくじょ だよ！ ふりかえりの ぶんを いおう。きみから どうぞ！"
+              },
+              "answers": [
+                {
+                  "en": "Camels have humps so that they can go a long time without food. The graph shows how hot it is.",
+                  "ja": "ラクダは たべものが なくても ながい あいだ すごせる ように、こぶが あります。グラフは どのくらい あついかを あらわして います。",
+                  "reply": {
+                    "en": "Wonderful! Two sentences, perfect!",
+                    "ja": "すばらしい！ 2つの ぶん、かんぺき！"
+                  }
+                },
+                {
+                  "en": "Camels have humps so that they can go a long time without food.",
+                  "ja": "ラクダは たべものが なくても ながい あいだ すごせる ように、こぶが あります。",
+                  "reply": {
+                    "en": "Great! That's so true.",
+                    "ja": "いいね！ ほんとうに そう なの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Forty degrees today! I'm so thirsty. What should we remember?",
+                "ja": "きょうは 40ど！ のどが からから。なにを わすれちゃ いけない？"
+              },
+              "answers": [
+                {
+                  "en": "Water is precious, so let's save every drop.",
+                  "ja": "みずは たいせつ だから、1てきも むだに しないように しよう。",
+                  "reply": {
+                    "en": "Yes! Just a little sip for me, then.",
+                    "ja": "そうだね！ じゃあ、わたしは すこし だけ のむね。"
+                  }
+                },
+                {
+                  "en": "Water is precious, so let's save every drop. Let's share!",
+                  "ja": "みずは たいせつ だから、1てきも むだに しないように しよう。わけあおう！",
+                  "reply": {
+                    "en": "Good idea! Sharing is caring.",
+                    "ja": "いい かんがえ！ わけあうのは やさしさ だね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! Fen gave me a present. It's a geode! What's inside?",
+                "ja": "みて！ フェンが プレゼントを くれたの。ジオード だよ！ なかには なにが ある？"
+              },
+              "answers": [
+                {
+                  "en": "It's full of crystals!",
+                  "ja": "すいしょうが いっぱい！",
+                  "reply": {
+                    "en": "So shiny! It's a gift to remember the desert.",
+                    "ja": "きらきら！ さばくの おもいでの プレゼント だね。"
+                  }
+                },
+                {
+                  "en": "Wow, crystals! It's so beautiful!",
+                  "ja": "わあ、すいしょう！ すごく きれい！",
+                  "reply": {
+                    "en": "I'll keep it forever!",
+                    "ja": "ずっと たいせつに するよ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thank you for riding with me. I'll miss you!",
+            "ja": "いっしょに たびを して くれて ありがとう。さみしく なるよ！"
+          }
         }
       },
       "recap": {
@@ -15022,12 +19035,181 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが フェンの やくを するよ。フェンに フェスティバルの かんそうを きかれたら Every place on Earth has its own amazing story. を つかって こたえよう。たいようの砂漠で いちばん すきだった ことも so that や because of で いおう",
-          "starterEn": "Yip, yip! Let's pretend I'm Fen. Welcome to the Earth Festival! What was your favorite place in the Desert of the Sun? What did you learn there?",
+          "starterEn": "Let's pretend I'm Fen. Yip, yip! Welcome to the Earth Festival at the oasis! What did you bring?",
           "targetExpressions": [
             "Every place on Earth has its own amazing story.",
             "Congratulations! All six sun crystals are shining!",
             "Look! The needle is pointing to the sea! ― I can see smoke from a volcano!"
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Fen. Yip, yip! Welcome to the Earth Festival at the oasis! What did you bring?",
+                "ja": "ぼくは フェンって ことに しよう。キャン、キャン！ オアシスの ちきゅう フェスティバルへ ようこそ！ なにを もって きたの？"
+              },
+              "answers": [
+                {
+                  "en": "Here's my climate map. Some places are rainy all year!",
+                  "ja": "これは わたしの きこう マップ。1ねんじゅう あめが おおい ところも あるんだよ！",
+                  "reply": {
+                    "en": "What a colorful map!",
+                    "ja": "カラフルな ちず だね！"
+                  }
+                },
+                {
+                  "en": "Here's my graph report about the trees in Green Valley.",
+                  "ja": "これは みどりの たにの きに ついての グラフ レポート だよ。",
+                  "reply": {
+                    "en": "Great report! The valley is so green now.",
+                    "ja": "すてきな レポート！ たには いま すごく みどり だね。"
+                  }
+                },
+                {
+                  "en": "Here's my poster about 〇〇.",
+                  "ja": "これは 〇〇 に ついての ポスター だよ。",
+                  "reply": {
+                    "en": "Wow! I want to see it!",
+                    "ja": "わあ！ みて みたいな！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What did you enjoy most in the Desert of the Sun?",
+                "ja": "たいようの さばくで いちばん たのしかった ことは なに？"
+              },
+              "answers": [
+                {
+                  "en": "I liked the camels. They have humps so that they can go without food.",
+                  "ja": "ラクダが よかった。たべものが なくても すごせる ように こぶが あるんだよ。",
+                  "reply": {
+                    "en": "Humphrey will be so happy to hear that!",
+                    "ja": "それを きいたら ハンフリーが すごく よろこぶよ！"
+                  }
+                },
+                {
+                  "en": "I liked Green Valley. Because of the trees, more birds live there.",
+                  "ja": "みどりの たにが よかった。きの おかげで、とりが たくさん すむ ように なったんだよ。",
+                  "reply": {
+                    "en": "Yes! Tweet, tweet!",
+                    "ja": "そう！ ピーピー！"
+                  }
+                },
+                {
+                  "en": "I liked 〇〇.",
+                  "ja": "〇〇 が よかった。",
+                  "reply": {
+                    "en": "Me too! That was fun.",
+                    "ja": "ぼくも！ たのしかったね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So, how was the festival? Tell me what you think!",
+                "ja": "それで、フェスティバルは どう だった？ かんそうを きかせて！"
+              },
+              "answers": [
+                {
+                  "en": "Every place on Earth has its own amazing story.",
+                  "ja": "ちきゅうの どの ばしょにも、すてきな ものがたりが あるんだね。",
+                  "reply": {
+                    "en": "Yip, yip! That's beautiful!",
+                    "ja": "キャン、キャン！ すてきな ことば！"
+                  }
+                },
+                {
+                  "en": "I think every place on Earth has its own amazing story.",
+                  "ja": "ちきゅうの どの ばしょにも、すてきな ものがたりが あると おもう。",
+                  "reply": {
+                    "en": "I think so, too!",
+                    "ja": "ぼくも そう おもう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at the Sun Compass! What do you see?",
+                "ja": "たいようの コンパスを みて！ なにが みえる？"
+              },
+              "answers": [
+                {
+                  "en": "Congratulations! All six sun crystals are shining!",
+                  "ja": "おめでとう！ 6つの たいようの クリスタルが ぜんぶ ひかってる！",
+                  "reply": {
+                    "en": "Congratulations to you, too! You found them all.",
+                    "ja": "きみも おめでとう！ ぜんぶ みつけたね。"
+                  }
+                },
+                {
+                  "en": "Wow! Congratulations! All six sun crystals are shining!",
+                  "ja": "わあ！ おめでとう！ 6つの たいようの クリスタルが ぜんぶ ひかってる！",
+                  "reply": {
+                    "en": "Thank you for finding them all!",
+                    "ja": "ぜんぶ みつけて くれて ありがとう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Listen! The compass is clicking. Something is happening!",
+                "ja": "きいて！ コンパスが カチカチ いってる。なにかが おきてる！"
+              },
+              "answers": [
+                {
+                  "en": "Look! The needle is pointing to the sea!",
+                  "ja": "みて！ はりが うみの ほうを さしてる！",
+                  "reply": {
+                    "en": "To the sea? It wants to show us something!",
+                    "ja": "うみの ほう？ なにかを おしえたいんだね！"
+                  }
+                },
+                {
+                  "en": "Look! The needle is pointing to the sea! It's moving!",
+                  "ja": "みて！ はりが うみの ほうを さしてる！ うごいてる！",
+                  "reply": {
+                    "en": "It's moving! It wants to show us something!",
+                    "ja": "うごいてる！ なにかを おしえたいんだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look far across the water. What can you see?",
+                "ja": "うみの ずっと むこうを みて。なにが みえる？"
+              },
+              "answers": [
+                {
+                  "en": "I can see smoke from a volcano!",
+                  "ja": "かざんの けむりが みえる！",
+                  "reply": {
+                    "en": "A volcano! It's the Island of Fire!",
+                    "ja": "かざん！ ひの しまだ！"
+                  }
+                },
+                {
+                  "en": "I can see an island! I can see smoke from a volcano!",
+                  "ja": "しまが みえる！ かざんの けむりが みえる！",
+                  "reply": {
+                    "en": "Yes! It's the Island of Fire!",
+                    "ja": "そう！ ひの しまだ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Yip, yip! A new adventure is waiting. Let's go!",
+            "ja": "キャン、キャン！ あたらしい ぼうけんが まってるよ。いこう！"
+          }
         }
       },
       "recap": {

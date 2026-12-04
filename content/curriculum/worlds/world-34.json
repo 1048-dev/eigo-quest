@@ -150,12 +150,149 @@
         ],
         "aiTask": {
           "goalJa": "キコが スカイの やくを するよ。スカイに くうこうを あんない して もらおう。Planes leave for every corner of the world. を つかって、いつか いって みたい ところを はなそう",
-          "starterEn": "Let's pretend I'm Skye, the junior guide of the Airport of Wings. Every trip is a story! Look out the big window. What can you see? Where would you like to fly someday?",
+          "starterEn": "Let's pretend I'm Skye. Hello, friends! Welcome to the Airport of Wings!",
           "targetExpressions": [
             "Planes leave for every corner of the world.",
             "Welcome to the Airport of Wings! ― Thank you! It's beautiful!",
             "What's this? ― It's the Wing Stamp Book."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Skye. Hello, friends! Welcome to the Airport of Wings!",
+                "ja": "わたしは スカイって ことに しよう。こんにちは、みんな！ つばさの くうこうへ ようこそ！"
+              },
+              "answers": [
+                {
+                  "en": "Thank you! It's beautiful!",
+                  "ja": "ありがとう！ すごく きれい！",
+                  "reply": {
+                    "en": "I'm so glad you like it!",
+                    "ja": "きに いって くれて うれしいわ！"
+                  }
+                },
+                {
+                  "en": "Thank you! It's beautiful! Look at the roof!",
+                  "ja": "ありがとう！ すごく きれい！ やねを みて！",
+                  "reply": {
+                    "en": "Yes! The roof looks like two big wings!",
+                    "ja": "そう！ やねが 2まいの おおきな つばさ みたいでしょ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at the big board. Planes go to so many places! Can you read the sign?",
+                "ja": "おおきな あんないばんを みて。ひこうきは いろんな ところへ いくの！ かんばんを よめる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Planes leave for every corner of the world.",
+                  "ja": "いいよ！ ひこうきは せかいの すみずみまで とびたつんだって。",
+                  "reply": {
+                    "en": "That's right! North, south, east, and west!",
+                    "ja": "そのとおり！ きたへも みなみへも、ひがしへも にしへも！"
+                  }
+                },
+                {
+                  "en": "Yes! Planes leave for every corner of the world. Wow!",
+                  "ja": "うん！ ひこうきは せかいの すみずみまで とびたつんだって。すごい！",
+                  "reply": {
+                    "en": "Wow is right! Hundreds of planes fly every day.",
+                    "ja": "ほんとに すごいの！ まいにち なんびゃくも の ひこうきが とぶのよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So, which place would you like to visit someday?",
+                "ja": "じゃあ、いつか どこに いって みたい？"
+              },
+              "answers": [
+                {
+                  "en": "I'd like to visit Canada. I want to see the snowy mountains.",
+                  "ja": "カナダに いって みたいな。ゆきの やまが みたいの。",
+                  "reply": {
+                    "en": "Canada! Planes fly there every day.",
+                    "ja": "カナダ！ まいにち ひこうきが とんで いるわ。"
+                  }
+                },
+                {
+                  "en": "I'd like to visit Egypt. I want to see the pyramids.",
+                  "ja": "エジプトに いって みたいな。ピラミッドが みたいの。",
+                  "reply": {
+                    "en": "The pyramids! What a big dream!",
+                    "ja": "ピラミッド！ おおきな ゆめね！"
+                  }
+                },
+                {
+                  "en": "I'd like to visit 〇〇.",
+                  "ja": "〇〇 に いって みたいな。",
+                  "reply": {
+                    "en": "Great! A plane from here can take you there.",
+                    "ja": "すてき！ ここから ひこうきで いけるわよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh, here's a gift for you. It's a little blue book. Look at the cover. Do you know what it is?",
+                "ja": "あっ、きみに プレゼントが あるの。ちいさな あおい ほんよ。ひょうしを みて。なんだか わかる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! It's the Wing Stamp Book.",
+                  "ja": "うん！ つばさの スタンプちょう だね。",
+                  "reply": {
+                    "en": "That's right! It has six empty pages.",
+                    "ja": "そのとおり！ からっぽの ページが 6まい あるの。"
+                  }
+                },
+                {
+                  "en": "No. What's this?",
+                  "ja": "ううん。これ なあに？",
+                  "reply": {
+                    "en": "It's the Wing Stamp Book! It has six empty pages.",
+                    "ja": "つばさの スタンプちょうよ！ からっぽの ページが 6まい あるの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Skye, and I'm a new traveler. Hello! I just arrived!",
+                "ja": "こんどは こうたい！ きみが スカイで、わたしが あたらしい りょこうしゃ。こんにちは！ いま ついたの！"
+              },
+              "answers": [
+                {
+                  "en": "Welcome to the Airport of Wings!",
+                  "ja": "つばさの くうこうへ ようこそ！",
+                  "reply": {
+                    "en": "Thank you! It's beautiful!",
+                    "ja": "ありがとう！ すごく きれい！"
+                  }
+                },
+                {
+                  "en": "Hello! Welcome to the Airport of Wings!",
+                  "ja": "こんにちは！ つばさの くうこうへ ようこそ！",
+                  "reply": {
+                    "en": "Hello! What a friendly welcome!",
+                    "ja": "こんにちは！ やさしい おむかえ ありがとう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's fill the Wing Stamp Book together! Our plane is waiting!",
+            "ja": "いっしょに つばさの スタンプちょうを うめようね！ ひこうきが まってるわ！"
+          }
         }
       },
       "recap": {
@@ -660,12 +797,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが チェックインの かかりの 人の やくを するよ。チェックインの かかりの 人に I'd like to check in, please. と いって チェックイン しよう。パスポートを 見せて、あずける にもつの かずも いおう",
-          "starterEn": "Let's pretend I'm your check-in clerk. Good morning, and welcome to the Airport of Wings! How can I help you?",
+          "starterEn": "Let's pretend I'm the check-in clerk. Good morning! How can I help you?",
           "targetExpressions": [
             "I'd like to check in, please.",
             "May I see your passports, please? ― Here you are.",
             "How many bags are you checking? ― Two bags, please."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm the check-in clerk. Good morning! How can I help you?",
+                "ja": "ぼくは チェックインの かかりの ひとって ことに しよう。おはようございます！ ごようけんを どうぞ。"
+              },
+              "answers": [
+                {
+                  "en": "Good morning. I'd like to check in, please.",
+                  "ja": "おはようございます。チェックインを おねがいします。",
+                  "reply": {
+                    "en": "Good morning! Of course. I can help you.",
+                    "ja": "おはようございます！ もちろん。おてつだい しますね。"
+                  }
+                },
+                {
+                  "en": "I'd like to check in, please.",
+                  "ja": "チェックインを おねがいします。",
+                  "reply": {
+                    "en": "Sure! Flight 205 to Skyport. Let me check.",
+                    "ja": "かしこまりました！ スカイポートゆきの 205びんですね。おしらべ します。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "May I see your passports, please?",
+                "ja": "パスポートを みせて いただけますか？"
+              },
+              "answers": [
+                {
+                  "en": "Here you are.",
+                  "ja": "はい、どうぞ。",
+                  "reply": {
+                    "en": "Thank you. Everything looks good!",
+                    "ja": "ありがとう ございます。もんだい ありません！"
+                  }
+                },
+                {
+                  "en": "Sure. Here you are.",
+                  "ja": "はい。どうぞ。",
+                  "reply": {
+                    "en": "Thank you. Oh, nice photo!",
+                    "ja": "ありがとう ございます。わあ、すてきな しゃしん！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How many bags are you checking?",
+                "ja": "あずける にもつは いくつ ですか？"
+              },
+              "answers": [
+                {
+                  "en": "Two bags, please.",
+                  "ja": "2こ おねがいします。",
+                  "reply": {
+                    "en": "Two bags. Please put them on the scale.",
+                    "ja": "2こですね。はかりに のせて ください。"
+                  }
+                },
+                {
+                  "en": "Two bags, please. They're a little heavy.",
+                  "ja": "2こ おねがいします。ちょっと おもいです。",
+                  "reply": {
+                    "en": "Let's see. Please put them on the scale.",
+                    "ja": "どれどれ。はかりに のせて ください。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Great, they're not too heavy. Here are your baggage tags. Now wave to your bags. Bye, bags!",
+                "ja": "よし、おもすぎ ないね。これが にもつの タグだよ。さあ、にもつに てを ふって。バイバイ、にもつ！"
+              },
+              "answers": [
+                {
+                  "en": "Bye, bags! See you later!",
+                  "ja": "バイバイ、にもつ！ また あとでね！",
+                  "reply": {
+                    "en": "Ha ha! Your bags will be fine.",
+                    "ja": "あはは！ にもつは だいじょうぶ だよ。"
+                  }
+                },
+                {
+                  "en": "Bye, bags! Have a nice trip!",
+                  "ja": "バイバイ、にもつ！ よい たびを！",
+                  "reply": {
+                    "en": "Ha ha! They'll have a nice trip, too.",
+                    "ja": "あはは！ にもつも いい たびに なるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're the clerk, and my family is checking in. Here are our tickets!",
+                "ja": "こんどは こうたい！ きみが かかりの ひとで、ぼくの かぞくが チェックイン するよ。これが ぼくたちの チケット！"
+              },
+              "answers": [
+                {
+                  "en": "Thank you. May I see your passports, please?",
+                  "ja": "ありがとう ございます。パスポートを みせて いただけますか？",
+                  "reply": {
+                    "en": "Here you are! Three passports.",
+                    "ja": "はい、どうぞ！ パスポート 3さつ です。"
+                  }
+                },
+                {
+                  "en": "Thank you. How many bags are you checking?",
+                  "ja": "ありがとう ございます。あずける にもつは いくつ ですか？",
+                  "reply": {
+                    "en": "Three bags, please! You're a great clerk.",
+                    "ja": "3こ おねがいします！ きみは すてきな かかりの ひと だね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Check-in is all done! Now let's go to the gate!",
+            "ja": "チェックインは ぜんぶ おわり！ さあ、ゲートへ いこう！"
+          }
         }
       },
       "recap": {
@@ -1172,12 +1438,149 @@
         ],
         "aiTask": {
           "goalJa": "ハルが チェックインの かかりの 人の やくを するよ。チェックインの かかりの 人に Would you like a window seat or an aisle seat? と きかれたら、すきな せきと その りゆうを いおう",
-          "starterEn": "Let's pretend I'm your check-in clerk. Thank you for waiting! Now it's time to choose your seat. Would you like a window seat or an aisle seat?",
+          "starterEn": "Let's pretend I'm the check-in clerk. Hello! Which seat would you like? Window or aisle?",
           "targetExpressions": [
             "Would you like a window seat or an aisle seat?",
             "A window seat, please. ― Sure. Your seat is 14A.",
             "Can we sit together? ― Of course. You're all in rows 14 and 15."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm the check-in clerk. Hello! Which seat would you like? Window or aisle?",
+                "ja": "ぼくは チェックインの かかりの ひとって ことに しよう。こんにちは！ どの せきに なさいますか？ まどがわと つうろがわ、どちらが よろしいですか？"
+              },
+              "answers": [
+                {
+                  "en": "A window seat, please. I want to see the clouds!",
+                  "ja": "まどがわの せきを おねがいします。くもが みたいの！",
+                  "reply": {
+                    "en": "Sure. Your seat is 14A. The clouds look great from there!",
+                    "ja": "かしこまりました。せきは 14A です。そこから くもが よく みえますよ！"
+                  }
+                },
+                {
+                  "en": "An aisle seat, please. Then I can stretch my legs.",
+                  "ja": "つうろがわの せきを おねがいします。そうすれば あしを のばせるから。",
+                  "reply": {
+                    "en": "Sure. Your seat is 14C, next to the aisle.",
+                    "ja": "かしこまりました。せきは つうろがわの 14C です。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I can see your friends behind you. Is there anything else?",
+                "ja": "うしろに おともだちが いるね。ほかに なにか ありますか？"
+              },
+              "answers": [
+                {
+                  "en": "Can we sit together?",
+                  "ja": "いっしょに すわれますか？",
+                  "reply": {
+                    "en": "Of course. You're all in rows 14 and 15.",
+                    "ja": "もちろん。みなさん 14れつと 15れつ です。"
+                  }
+                },
+                {
+                  "en": "Yes. Can we sit together, please?",
+                  "ja": "はい。いっしょに すわれますか？",
+                  "reply": {
+                    "en": "Sure! You're all in rows 14 and 15, close together.",
+                    "ja": "はい！ みなさん 14れつと 15れつで、ちかくに すわれますよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here are your boarding passes. What do you want to do on the plane?",
+                "ja": "これが とうじょうけん です。ひこうきの なかで なにを したい？"
+              },
+              "answers": [
+                {
+                  "en": "I want to read a book.",
+                  "ja": "ほんを よみたいな。",
+                  "reply": {
+                    "en": "Nice! A long flight is perfect for reading.",
+                    "ja": "いいね！ ながい フライトは ほんを よむのに ぴったり だよ。"
+                  }
+                },
+                {
+                  "en": "I want to sleep a little.",
+                  "ja": "すこし ねたいな。",
+                  "reply": {
+                    "en": "Good idea! You can ask for a blanket.",
+                    "ja": "いい かんがえ！ もうふを たのめるよ。"
+                  }
+                },
+                {
+                  "en": "I want to 〇〇.",
+                  "ja": "〇〇 したいな。",
+                  "reply": {
+                    "en": "That sounds fun! Enjoy your flight.",
+                    "ja": "たのしそう！ フライトを たのしんでね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're the clerk, and I'm the traveler. Ask me about my seat!",
+                "ja": "こんどは こうたい！ きみが かかりの ひとで、ぼくが りょこうしゃ。ぼくに せきの ことを きいて！"
+              },
+              "answers": [
+                {
+                  "en": "Would you like a window seat or an aisle seat?",
+                  "ja": "まどがわの せきと つうろがわの せき、どちらが よろしいですか？",
+                  "reply": {
+                    "en": "A window seat, please!",
+                    "ja": "まどがわの せきを おねがいします！"
+                  }
+                },
+                {
+                  "en": "Hello! Would you like a window seat or an aisle seat?",
+                  "ja": "こんにちは！ まどがわの せきと つうろがわの せき、どちらが よろしいですか？",
+                  "reply": {
+                    "en": "Hello! A window seat, please. I love the view!",
+                    "ja": "こんにちは！ まどがわの せきを おねがいします。けしきが だいすき なんだ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh, and my family is here, too. Can we sit together?",
+                "ja": "あっ、それから ぼくの かぞくも いるんだ。いっしょに すわれますか？"
+              },
+              "answers": [
+                {
+                  "en": "Of course. You're all in rows 14 and 15.",
+                  "ja": "もちろん。みなさん 14れつと 15れつ です。",
+                  "reply": {
+                    "en": "Wonderful! Thank you so much.",
+                    "ja": "よかった！ ほんとうに ありがとう。"
+                  }
+                },
+                {
+                  "en": "Sure. Your seat is 14A. Your family is in rows 14 and 15.",
+                  "ja": "はい。おきゃくさまの せきは 14A です。ごかぞくは 14れつと 15れつ です。",
+                  "reply": {
+                    "en": "14A, by the window! Thank you!",
+                    "ja": "まどがわの 14A！ ありがとう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "You were a great clerk! Let's go to the gate!",
+            "ja": "すてきな かかりの ひと だったよ！ ゲートへ いこう！"
+          }
         }
       },
       "recap": {
@@ -1687,12 +2090,141 @@
         ],
         "aiTask": {
           "goalJa": "リコが くうこうの アナウンサーの ほうそうの やくを するよ。くうこうの アナウンサーの ほうそうを きいて、Flight 205 is now boarding at gate 23B. の ように じぶんの びんと ゲートを いいなおそう",
-          "starterEn": "Let's pretend I'm the airport announcer. Good morning, passengers! Flight 205 is now boarding at gate 23B. Can you tell me which flight is boarding and where?",
+          "starterEn": "Let's pretend I'm the airport announcer. Ding, dong! Good morning, everyone! I make all the announcements here. Do you have a question?",
           "targetExpressions": [
             "Flight 205 is now boarding at gate 23B.",
             "What time does our flight leave? ― It leaves at 10:45.",
             "Did you hear that? ― Yes! That's our flight!"
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm the airport announcer. Ding, dong! Good morning, everyone! I make all the announcements here. Do you have a question?",
+                "ja": "わたしは くうこうの アナウンサーって ことに しよう。ピンポーン！ みなさん、おはようございます！ ここの ほうそうは ぜんぶ わたしが して いるの。なにか しつもんは ある？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! We're on Flight 205. What time does our flight leave?",
+                  "ja": "うん！ わたしたち 205びんに のるの。わたしたちの びんは なんじに でるの？",
+                  "reply": {
+                    "en": "Flight 205 leaves at 10:45. Listen carefully!",
+                    "ja": "205びんは 10じ45ふんに でるよ。よく きいててね！"
+                  }
+                },
+                {
+                  "en": "Yes! What time does Flight 205 leave?",
+                  "ja": "うん！ 205びんは なんじに でるの？",
+                  "reply": {
+                    "en": "It leaves at 10:45. Listen for the gate number!",
+                    "ja": "10じ45ふんに でるよ。ゲートの ばんごうを よく きいててね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Ding, dong! Flight 318 is now boarding at gate 41C. Is that your flight?",
+                "ja": "ピンポーン！ 318びんは ただいま 41Cばん ゲートで とうじょう ちゅう です。きみの びん？"
+              },
+              "answers": [
+                {
+                  "en": "No, it isn't. We're on Flight 205.",
+                  "ja": "ううん、ちがうよ。わたしたちは 205びん。",
+                  "reply": {
+                    "en": "OK! Then wait a little longer.",
+                    "ja": "わかった！ じゃあ もう すこし まってね。"
+                  }
+                },
+                {
+                  "en": "No! Ours is Flight 205.",
+                  "ja": "ちがう！ わたしたちのは 205びん。",
+                  "reply": {
+                    "en": "Right! Keep listening.",
+                    "ja": "そうだね！ きいてて ね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Ding, dong! Flight 205 is now boarding at gate 23B. Did you hear that?",
+                "ja": "ピンポーン！ 205びんは ただいま 23Bばん ゲートで とうじょう ちゅう です。いまの、きこえた？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! That's our flight!",
+                  "ja": "うん！ わたしたちの びんだ！",
+                  "reply": {
+                    "en": "Then hurry to the gate!",
+                    "ja": "じゃあ いそいで ゲートへ！"
+                  }
+                },
+                {
+                  "en": "Yes! That's our flight! Gate 23B!",
+                  "ja": "うん！ わたしたちの びんだ！ 23Bばん ゲート！",
+                  "reply": {
+                    "en": "That's right! Gate 23B!",
+                    "ja": "そのとおり！ 23Bばん ゲート！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh no, your friends were talking. They didn't hear it! Tell them!",
+                "ja": "あらら、おともだちは おしゃべり してて きこえなかったみたい！ おしえて あげて！"
+              },
+              "answers": [
+                {
+                  "en": "Did you hear that? Flight 205 is now boarding at gate 23B.",
+                  "ja": "いまの きこえた？ 205びんは いま 23Bばん ゲートで とうじょう ちゅう だって。",
+                  "reply": {
+                    "en": "Perfect! Now they're all running to the gate!",
+                    "ja": "ばっちり！ みんな ゲートへ はしって いくよ！"
+                  }
+                },
+                {
+                  "en": "Did you hear that? That's our flight! Let's go!",
+                  "ja": "いまの きこえた？ わたしたちの びんだよ！ いこう！",
+                  "reply": {
+                    "en": "Great! Everyone is grabbing their bags!",
+                    "ja": "いいね！ みんな にもつを もったよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're the announcer, and I'm a traveler. Excuse me, what time does Flight 205 leave?",
+                "ja": "こんどは こうたい！ きみが アナウンサーで、わたしが りょこうしゃ。すみません、205びんは なんじに でますか？"
+              },
+              "answers": [
+                {
+                  "en": "It leaves at 10:45.",
+                  "ja": "10じ45ふんに でます。",
+                  "reply": {
+                    "en": "10:45. Thank you!",
+                    "ja": "10じ45ふん ですね。ありがとう！"
+                  }
+                },
+                {
+                  "en": "It leaves at 10:45. Flight 205 is now boarding at gate 23B.",
+                  "ja": "10じ45ふんに でます。205びんは ただいま 23Bばん ゲートで とうじょう ちゅう です。",
+                  "reply": {
+                    "en": "Now? Thank you! I'll hurry!",
+                    "ja": "いま？ ありがとう！ いそぐね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Gate 23B, here we come! Let's go!",
+            "ja": "23Bばん ゲートへ しゅっぱつ！ いこう！"
+          }
         }
       },
       "recap": {
@@ -2185,12 +2717,165 @@
         ],
         "aiTask": {
           "goalJa": "キコが くうこうの スタッフの やくを するよ。くうこうの スタッフに Excuse me. Do you know where gate 23B is? と ていねいに きいて、おしえて もらったら お礼を いおう",
-          "starterEn": "Let's pretend I work at the airport. Hello there! You look a little lost. Can I help you find something?",
+          "starterEn": "Let's pretend I'm a staff member at the airport. Hello! Can I help you?",
           "targetExpressions": [
             "Excuse me. Do you know where gate 23B is?",
             "Go up the stairs and turn left. ― Thank you so much!",
             "Goodbye, Skye! ― Have a great flight! I'll fly to meet you!"
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm a staff member at the airport. Hello! Can I help you?",
+                "ja": "わたしは くうこうの スタッフって ことに しよう。こんにちは！ なにか おこまり ですか？"
+              },
+              "answers": [
+                {
+                  "en": "Excuse me. Do you know where gate 23B is?",
+                  "ja": "すみません。23Bばん ゲートが どこか しって いますか？",
+                  "reply": {
+                    "en": "Yes! Go up the stairs and turn left.",
+                    "ja": "はい！ かいだんを あがって、ひだりに まがって ください。"
+                  }
+                },
+                {
+                  "en": "Hello! Excuse me. Do you know where gate 23B is?",
+                  "ja": "こんにちは！ すみません。23Bばん ゲートが どこか しって いますか？",
+                  "reply": {
+                    "en": "Of course! Go up the stairs and turn left.",
+                    "ja": "もちろん！ かいだんを あがって、ひだりに まがって ください。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can you say it back to me?",
+                "ja": "もう いちど いって みて くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure. Go up the stairs and turn left.",
+                  "ja": "うん。かいだんを あがって、ひだりに まがる。",
+                  "reply": {
+                    "en": "That's right! You listened well.",
+                    "ja": "そのとおり！ よく きいて いたね。"
+                  }
+                },
+                {
+                  "en": "OK! Go up the stairs and turn left. Thank you so much!",
+                  "ja": "うん！ かいだんを あがって、ひだりに まがる。ほんとうに ありがとう！",
+                  "reply": {
+                    "en": "You're welcome! You listened well.",
+                    "ja": "どういたしまして！ よく きいて いたね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "There are two signs here. Can you find the stairs sign?",
+                "ja": "ここには かんばんが 2つ あるの。かいだんの かんばんを みつけられる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! It's this one. It says Stairs.",
+                  "ja": "うん！ これだよ。かいだんって かいて ある。",
+                  "reply": {
+                    "en": "Great eyes! Up you go!",
+                    "ja": "よく みつけたね！ さあ、あがって！"
+                  }
+                },
+                {
+                  "en": "Yes! There it is, on the left.",
+                  "ja": "うん！ あった、ひだりがわに。",
+                  "reply": {
+                    "en": "Yes, that's it! Up you go!",
+                    "ja": "そう、それよ！ さあ、あがって！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're the staff member, and I'm a traveler. Excuse me. Do you know where gate 23B is?",
+                "ja": "こんどは こうたい！ きみが スタッフで、わたしが りょこうしゃ。すみません。23Bばん ゲートが どこか しって いますか？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Go up the stairs and turn left.",
+                  "ja": "はい！ かいだんを あがって、ひだりに まがって ください。",
+                  "reply": {
+                    "en": "Thank you so much! Up the stairs, then left.",
+                    "ja": "ほんとうに ありがとう！ かいだんを あがって、ひだりね。"
+                  }
+                },
+                {
+                  "en": "Sure! Go up the stairs and turn left. You can't miss it!",
+                  "ja": "はい！ かいだんを あがって、ひだりに まがって ください。すぐ わかりますよ！",
+                  "reply": {
+                    "en": "Thank you so much! You're very kind.",
+                    "ja": "ほんとうに ありがとう！ とても しんせつね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch again! I'm Skye. Here's your first stamp. Goodbye, my friends!",
+                "ja": "また こうたい！ わたしは スカイ。はい、1つめの スタンプよ。さようなら、みんな！"
+              },
+              "answers": [
+                {
+                  "en": "Goodbye, Skye! Thank you for the stamp!",
+                  "ja": "さようなら、スカイ！ スタンプ ありがとう！",
+                  "reply": {
+                    "en": "Have a great flight! I'll fly to meet you!",
+                    "ja": "よい フライトを！ わたしも とんで あいに いくね！"
+                  }
+                },
+                {
+                  "en": "Goodbye, Skye! See you next time!",
+                  "ja": "さようなら、スカイ！ また あおうね！",
+                  "reply": {
+                    "en": "See you soon! I'll fly to meet you!",
+                    "ja": "また すぐにね！ とんで あいに いくわ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "One more switch! You're Skye, and I'm the traveler. Goodbye, Skye!",
+                "ja": "もう 1かい こうたい！ きみが スカイで、わたしが りょこうしゃ。さようなら、スカイ！"
+              },
+              "answers": [
+                {
+                  "en": "Goodbye! Have a great flight! I'll fly to meet you!",
+                  "ja": "さようなら！ よい フライトを！ とんで あいに いくね！",
+                  "reply": {
+                    "en": "Bye, Skye! See you soon!",
+                    "ja": "バイバイ、スカイ！ また すぐにね！"
+                  }
+                },
+                {
+                  "en": "Bye, friends! Have a great flight! I'll fly to meet you!",
+                  "ja": "バイバイ、みんな！ よい フライトを！ とんで あいに いくね！",
+                  "reply": {
+                    "en": "Thank you, Skye! See you soon!",
+                    "ja": "ありがとう、スカイ！ また すぐにね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Our first stamp! Now let's go up the stairs to gate 23B!",
+            "ja": "1つめの スタンプ！ さあ、かいだんを あがって 23Bばん ゲートへ いこう！"
+          }
         }
       },
       "recap": {
@@ -2679,12 +3364,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが きゃくしつじょうむいんさんの やくを するよ。きゃくしつじょうむいんさんに Could I have some water, please? の ように、ほしい ものを ていねいに たのもう。もうふや ジュースも たのんで みよう",
-          "starterEn": "Let's pretend I'm a flight attendant. Hello! Welcome aboard Flight 205. Is there anything I can get for you?",
+          "starterEn": "Let's pretend I'm the flight attendant. Welcome aboard Flight 205! Would you like something to drink?",
           "targetExpressions": [
             "Could I have some water, please?",
             "Could I have a blanket, please? ― Of course. Here you are.",
             "My ears feel strange. ― Try yawning or chewing."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm the flight attendant. Welcome aboard Flight 205! Would you like something to drink?",
+                "ja": "ぼくは きゃくしつじょうむいんって ことに しよう。205びんへ ようこそ！ なにか おのみものは いかがですか？"
+              },
+              "answers": [
+                {
+                  "en": "Yes. Could I have some water, please?",
+                  "ja": "はい。おみずを いただけますか？",
+                  "reply": {
+                    "en": "Of course. Here you are.",
+                    "ja": "もちろん。どうぞ。"
+                  }
+                },
+                {
+                  "en": "Yes. Could I have some apple juice, please?",
+                  "ja": "はい。りんごジュースを いただけますか？",
+                  "reply": {
+                    "en": "Of course. Here's your apple juice.",
+                    "ja": "もちろん。りんごジュースを どうぞ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Is everything all right? Are you warm enough?",
+                "ja": "だいじょうぶ ですか？ さむく ないですか？"
+              },
+              "answers": [
+                {
+                  "en": "No, it's a little cold. Could I have a blanket, please?",
+                  "ja": "ううん、ちょっと さむいです。もうふを いただけますか？",
+                  "reply": {
+                    "en": "Of course. Here's a warm blanket.",
+                    "ja": "もちろん。あたたかい もうふを どうぞ。"
+                  }
+                },
+                {
+                  "en": "Not really. Could I have a blanket, please?",
+                  "ja": "あんまり あたたかく ないです。もうふを いただけますか？",
+                  "reply": {
+                    "en": "Sure! Here's a soft blue blanket.",
+                    "ja": "はい！ ふわふわの あおい もうふを どうぞ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh, the plane is going up. Is everything OK now?",
+                "ja": "あっ、ひこうきが のぼって いくよ。いまは だいじょうぶ？"
+              },
+              "answers": [
+                {
+                  "en": "My ears feel strange.",
+                  "ja": "みみが へんな かんじ。",
+                  "reply": {
+                    "en": "Oh no! That often happens when a plane goes up.",
+                    "ja": "あらら！ ひこうきが のぼる とき、よく そう なるんだ。"
+                  }
+                },
+                {
+                  "en": "Not really. My ears feel strange.",
+                  "ja": "あんまり だいじょうぶ じゃ ない。みみが へんな かんじ。",
+                  "reply": {
+                    "en": "Poor you! It happens to me, too.",
+                    "ja": "かわいそうに！ ぼくも そう なるよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're the flight attendant, and I'm a passenger. Oh, my ears feel strange!",
+                "ja": "こんどは こうたい！ きみが きゃくしつじょうむいんで、ぼくが おきゃくさん。あれっ、みみが へんな かんじ！"
+              },
+              "answers": [
+                {
+                  "en": "Try yawning or chewing.",
+                  "ja": "あくびを したり、なにかを かんだり して みて ください。",
+                  "reply": {
+                    "en": "Yawn! Oh, that's better. Thank you!",
+                    "ja": "ふあ〜！ あっ、らくに なった。ありがとう！"
+                  }
+                },
+                {
+                  "en": "Oh no! Try yawning or chewing.",
+                  "ja": "あらら！ あくびを したり、なにかを かんだり して みて ください。",
+                  "reply": {
+                    "en": "Chew, chew! Yes, it works!",
+                    "ja": "もぐもぐ！ うん、きいた！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "That's better! But it's a little cold. Could I have a blanket, please?",
+                "ja": "らくに なった！ でも ちょっと さむいな。もうふを いただけますか？"
+              },
+              "answers": [
+                {
+                  "en": "Of course. Here you are.",
+                  "ja": "もちろん。どうぞ。",
+                  "reply": {
+                    "en": "Thank you! Now I'm cozy.",
+                    "ja": "ありがとう！ これで ぽかぽか。"
+                  }
+                },
+                {
+                  "en": "Of course. Here you are. It's nice and warm.",
+                  "ja": "もちろん。どうぞ。あたたかいですよ。",
+                  "reply": {
+                    "en": "Thank you! Wow, so soft!",
+                    "ja": "ありがとう！ わあ、ふわふわ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Look, the clouds are below us! Enjoy the flight!",
+            "ja": "みて、くもが したに あるよ！ そらの たびを たのしもう！"
+          }
         }
       },
       "recap": {
@@ -3169,12 +3983,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルが にゅうこくの やくを するよ。にゅうこく しんさかんの しつもんに What's the purpose of your visit? Sightseeing. の ように こたえよう。なんにち いるかと、どこに とまるかも いおう。ほんとうの なまえや じゅうしょは いわなくて いいよ（ものがたりの なまえで いいよ）",
-          "starterEn": "Let's pretend I'm an immigration officer. Hello, and welcome to Skyport International Airport! I just have a few simple questions. What's the purpose of your visit?",
+          "starterEn": "Let's pretend I'm the immigration officer. Hello! Welcome to Skyport. May I see your passport, please?",
           "targetExpressions": [
             "What's the purpose of your visit? Sightseeing.",
             "How long will you stay? ― For five days.",
             "Where are you staying? ― At the Seagull Hotel in Brightwater."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm the immigration officer. Hello! Welcome to Skyport. May I see your passport, please?",
+                "ja": "ぼくは にゅうこく しんさかんって ことに しよう。こんにちは！ スカイポートへ ようこそ。パスポートを みせて いただけますか？"
+              },
+              "answers": [
+                {
+                  "en": "Here you are.",
+                  "ja": "はい、どうぞ。",
+                  "reply": {
+                    "en": "Thank you.",
+                    "ja": "ありがとう ございます。"
+                  }
+                },
+                {
+                  "en": "Here you are. We're traveling together.",
+                  "ja": "はい、どうぞ。みんなで いっしょに りょこう して います。",
+                  "reply": {
+                    "en": "Thank you. I see your group.",
+                    "ja": "ありがとう ございます。グループ ですね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What's the purpose of your visit?",
+                "ja": "にゅうこくの もくてきは なんですか？"
+              },
+              "answers": [
+                {
+                  "en": "Sightseeing.",
+                  "ja": "かんこう です。",
+                  "reply": {
+                    "en": "Sightseeing. Nice!",
+                    "ja": "かんこう ですね。いいですね！"
+                  }
+                },
+                {
+                  "en": "Sightseeing. I want to see the Clock Tower.",
+                  "ja": "かんこう です。とけいだいが みたいです。",
+                  "reply": {
+                    "en": "The Clock Tower is beautiful!",
+                    "ja": "とけいだいは とても きれい ですよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How long will you stay?",
+                "ja": "どのくらい たいざい しますか？"
+              },
+              "answers": [
+                {
+                  "en": "For five days.",
+                  "ja": "いつかかん です。",
+                  "reply": {
+                    "en": "Five days. That's a good trip.",
+                    "ja": "いつかかん ですね。いい りょこう ですね。"
+                  }
+                },
+                {
+                  "en": "For five days. I can't wait!",
+                  "ja": "いつかかん です。たのしみ です！",
+                  "reply": {
+                    "en": "Ha ha! I can see you're excited.",
+                    "ja": "あはは！ わくわく して いるのが わかりますよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And where are you staying?",
+                "ja": "それから、どこに とまりますか？"
+              },
+              "answers": [
+                {
+                  "en": "At the Seagull Hotel in Brightwater.",
+                  "ja": "ブライトウォーターの シーガル・ホテル です。",
+                  "reply": {
+                    "en": "Brightwater is a lovely town. Enjoy your stay!",
+                    "ja": "ブライトウォーターは すてきな まち ですよ。たのしんで ください！"
+                  }
+                },
+                {
+                  "en": "We're staying at the Seagull Hotel in Brightwater.",
+                  "ja": "ブライトウォーターの シーガル・ホテルに とまります。",
+                  "reply": {
+                    "en": "Good choice! You can see the sea from there.",
+                    "ja": "いい ところ ですね！ そこから うみが みえますよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're the officer, and I'm the traveler. Here's my passport!",
+                "ja": "こんどは こうたい！ きみが しんさかんで、ぼくが りょこうしゃ。はい、パスポート！"
+              },
+              "answers": [
+                {
+                  "en": "Thank you. What's the purpose of your visit? Sightseeing?",
+                  "ja": "ありがとう ございます。にゅうこくの もくてきは なんですか？ かんこう ですか？",
+                  "reply": {
+                    "en": "Yes, sightseeing! I love old castles.",
+                    "ja": "はい、かんこう です！ ふるい おしろが だいすき なんです。"
+                  }
+                },
+                {
+                  "en": "Welcome! How long will you stay? Where are you staying?",
+                  "ja": "ようこそ！ どのくらい たいざい しますか？ どこに とまりますか？",
+                  "reply": {
+                    "en": "For five days, at the Seagull Hotel!",
+                    "ja": "いつかかん、シーガル・ホテルに とまります！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "You were a great officer! Let's find our next flight!",
+            "ja": "すてきな しんさかん だったよ！ つぎの ひこうきを さがそう！"
+          }
         }
       },
       "recap": {
@@ -3661,12 +4604,141 @@
         ],
         "aiTask": {
           "goalJa": "リコが のりつぎ カウンターの やくを するよ。のりつぎ カウンターの 人に How do I transfer to my next flight? と きいて、ブライトウォーター行きの びんの ゲートと じかんを たしかめよう",
-          "starterEn": "Let's pretend I work at the transfer desk at Skyport. Hello! You look like you have a connecting flight. How can I help you?",
+          "starterEn": "Let's pretend I'm the clerk at the transfer desk. Hello! Can I help you?",
           "targetExpressions": [
             "How do I transfer to my next flight?",
             "Follow the Connecting Flights signs. ― Thank you!",
             "Where does Flight 1120 leave from? ― It leaves from gate 41C."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm the clerk at the transfer desk. Hello! Can I help you?",
+                "ja": "わたしは のりつぎ カウンターの かかりの ひとって ことに しよう。こんにちは！ なにか おこまり ですか？"
+              },
+              "answers": [
+                {
+                  "en": "Excuse me. How do I transfer to my next flight?",
+                  "ja": "すみません。つぎの ひこうきには どうやって のりつげば いいですか？",
+                  "reply": {
+                    "en": "Follow the Connecting Flights signs. They're green.",
+                    "ja": "のりつぎびんの かんばんに そって いって ください。みどりいろ ですよ。"
+                  }
+                },
+                {
+                  "en": "Yes, please. How do I transfer to my next flight?",
+                  "ja": "はい、おねがいします。つぎの ひこうきには どうやって のりつげば いいですか？",
+                  "reply": {
+                    "en": "Just follow the Connecting Flights signs. They're green!",
+                    "ja": "のりつぎびんの かんばんに そって いけば いいですよ。みどりいろ です！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look over there. Can you see the green signs?",
+                "ja": "あそこを みて。みどりの かんばんが みえる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Thank you!",
+                  "ja": "うん！ ありがとう！",
+                  "reply": {
+                    "en": "You're welcome! Follow them all the way.",
+                    "ja": "どういたしまして！ さいごまで そって いってね。"
+                  }
+                },
+                {
+                  "en": "Yes, I can! Thank you so much!",
+                  "ja": "うん、みえる！ ほんとうに ありがとう！",
+                  "reply": {
+                    "en": "My pleasure! They'll take you to the right place.",
+                    "ja": "どういたしまして！ ただしい ばしょに つれて いって くれるよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Your flight to Brightwater is Flight 1120. What do you want to know?",
+                "ja": "ブライトウォーターゆきの びんは 1120びん です。なにが しりたい？"
+              },
+              "answers": [
+                {
+                  "en": "Where does Flight 1120 leave from?",
+                  "ja": "1120びんは どこから でますか？",
+                  "reply": {
+                    "en": "It leaves from gate 41C, at 4:20.",
+                    "ja": "41Cばん ゲートから、4じ20ぷんに でます。"
+                  }
+                },
+                {
+                  "en": "What time does Flight 1120 leave?",
+                  "ja": "1120びんは なんじに でますか？",
+                  "reply": {
+                    "en": "It leaves at 4:20, from gate 41C.",
+                    "ja": "4じ20ぷんに、41Cばん ゲートから でます。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're the clerk, and I'm a traveler. How do I transfer to my next flight?",
+                "ja": "こんどは こうたい！ きみが かかりの ひとで、わたしが りょこうしゃ。つぎの ひこうきには どうやって のりつげば いいですか？"
+              },
+              "answers": [
+                {
+                  "en": "Follow the Connecting Flights signs.",
+                  "ja": "のりつぎびんの かんばんに そって いって ください。",
+                  "reply": {
+                    "en": "Thank you! Oh, I see them!",
+                    "ja": "ありがとう！ あっ、みえた！"
+                  }
+                },
+                {
+                  "en": "Follow the Connecting Flights signs. They're green!",
+                  "ja": "のりつぎびんの かんばんに そって いって ください。みどりいろ です！",
+                  "reply": {
+                    "en": "Green signs! Thank you!",
+                    "ja": "みどりの かんばん ですね！ ありがとう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And where does Flight 1120 leave from?",
+                "ja": "それから、1120びんは どこから でますか？"
+              },
+              "answers": [
+                {
+                  "en": "It leaves from gate 41C, at 4:20.",
+                  "ja": "41Cばん ゲートから、4じ20ぷんに でます。",
+                  "reply": {
+                    "en": "Gate 41C at 4:20. Thank you so much!",
+                    "ja": "41Cばん ゲートで 4じ20ぷん ですね。ほんとうに ありがとう！"
+                  }
+                },
+                {
+                  "en": "It leaves from gate 41C. It's that way!",
+                  "ja": "41Cばん ゲートから でます。あちら ですよ！",
+                  "reply": {
+                    "en": "That way? Thank you! I'll hurry.",
+                    "ja": "あっち ですね？ ありがとう！ いそぎます。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Green signs, this way! Let's go to gate 41C together!",
+            "ja": "みどりの かんばんは こっち！ いっしょに 41Cばん ゲートへ いこう！"
+          }
         }
       },
       "recap": {
@@ -4149,12 +5221,141 @@
         ],
         "aiTask": {
           "goalJa": "キコが りょうがえじょの 人の やくを するよ。りょうがえじょの 人に I'd like to change some yen, please. と いって りょうがえ しよう。コインも たのんで、さいごに いっしょに かぞえよう",
-          "starterEn": "Let's pretend I work at the currency exchange counter. Hello! Today's rate is on the board above me. How can I help you?",
+          "starterEn": "Let's pretend I'm the clerk at the currency exchange. Hello! How can I help you?",
           "targetExpressions": [
             "I'd like to change some yen, please.",
             "Could we have some coins, too? ― Certainly. Here you are.",
             "Let's count it together. ― Ten, twenty, thirty dollars!"
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm the clerk at the currency exchange. Hello! How can I help you?",
+                "ja": "わたしは りょうがえじょの かかりの ひとって ことに しよう。こんにちは！ ごようけんを どうぞ。"
+              },
+              "answers": [
+                {
+                  "en": "Hello. I'd like to change some yen, please.",
+                  "ja": "こんにちは。えんを りょうがえ したいです。",
+                  "reply": {
+                    "en": "Sure. Here are your dollars.",
+                    "ja": "かしこまりました。はい、ドル です。"
+                  }
+                },
+                {
+                  "en": "I'd like to change some yen to dollars, please.",
+                  "ja": "えんを ドルに りょうがえ したいです。",
+                  "reply": {
+                    "en": "Sure! Here are your dollars.",
+                    "ja": "かしこまりました！ はい、ドル です。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Is there anything else?",
+                "ja": "ほかに なにか ありますか？"
+              },
+              "answers": [
+                {
+                  "en": "Yes. Could we have some coins, too?",
+                  "ja": "はい。コインも もらえますか？",
+                  "reply": {
+                    "en": "Certainly. Here you are.",
+                    "ja": "かしこまりました。どうぞ。"
+                  }
+                },
+                {
+                  "en": "Could we have some coins, too? They're good for the bus.",
+                  "ja": "コインも もらえますか？ バスに のる とき べんり だから。",
+                  "reply": {
+                    "en": "Good idea! Here are some coins.",
+                    "ja": "いい かんがえ ですね！ はい、コイン です。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's your money. Let's count it together!",
+                "ja": "はい、おかね です。いっしょに かぞえましょう！"
+              },
+              "answers": [
+                {
+                  "en": "Ten, twenty, thirty dollars!",
+                  "ja": "10、20、30ドル！",
+                  "reply": {
+                    "en": "Perfect counting!",
+                    "ja": "かんぺきな かぞえかた！"
+                  }
+                },
+                {
+                  "en": "OK! Ten, twenty, thirty dollars! It's all here.",
+                  "ja": "うん！ 10、20、30ドル！ ぜんぶ ある。",
+                  "reply": {
+                    "en": "That's right! It's all here.",
+                    "ja": "そのとおり！ ぜんぶ ありますね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're the clerk, and I'm the traveler. I'd like to change some yen, please!",
+                "ja": "こんどは こうたい！ きみが かかりの ひとで、わたしが りょこうしゃ。えんを りょうがえ したいです！"
+              },
+              "answers": [
+                {
+                  "en": "Certainly. Here you are.",
+                  "ja": "かしこまりました。どうぞ。",
+                  "reply": {
+                    "en": "Thank you!",
+                    "ja": "ありがとう！"
+                  }
+                },
+                {
+                  "en": "Certainly. Here you are. Here are your dollars.",
+                  "ja": "かしこまりました。どうぞ。はい、ドル です。",
+                  "reply": {
+                    "en": "Thank you! Dollars, at last!",
+                    "ja": "ありがとう！ やっと ドルだ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Hmm, I'm not sure. Is it all here?",
+                "ja": "うーん、わからないな。ぜんぶ あるかな？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Let's count it together.",
+                  "ja": "はい！ いっしょに かぞえましょう。",
+                  "reply": {
+                    "en": "Ten, twenty, thirty dollars! It's all here.",
+                    "ja": "10、20、30ドル！ ぜんぶ ある。"
+                  }
+                },
+                {
+                  "en": "I'm sure it is! Let's count it together.",
+                  "ja": "きっと ありますよ！ いっしょに かぞえましょう。",
+                  "reply": {
+                    "en": "OK! Ten, twenty, thirty! Yes, it's all here.",
+                    "ja": "うん！ 10、20、30！ よかった、ぜんぶ ある。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Ten, twenty, thirty dollars! Now we're ready for Brightwater!",
+            "ja": "10、20、30ドル！ これで ブライトウォーターへ いく じゅんびは ばっちり！"
+          }
         }
       },
       "recap": {
@@ -4646,12 +5847,173 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが スカイの やくを するよ。スカイと 1,000かいめを おいわい しよう。We've arrived! This is our 1,000th lesson! と いって、くうこうで いちばん たのしかった ことも はなそう",
-          "starterEn": "Let's pretend I'm Skye. Welcome to Brightwater! Congratulations on your 1,000th lesson! I flew all the way here to see you. How was your trip? What was the best part?",
+          "starterEn": "Let's pretend I'm Skye. Hello, my friends! Welcome to Brightwater!",
           "targetExpressions": [
             "We've arrived! This is our 1,000th lesson!",
             "Welcome to Brightwater! ― Skye! You're here!",
             "Congratulations! Here's your second stamp. ― Thank you, Skye!"
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Skye. Hello, my friends! Welcome to Brightwater!",
+                "ja": "ぼくは スカイって ことに しよう。こんにちは、みんな！ ブライトウォーターへ ようこそ！"
+              },
+              "answers": [
+                {
+                  "en": "Skye! You're here!",
+                  "ja": "スカイ！ きて くれたんだ！",
+                  "reply": {
+                    "en": "Of course! I flew all the way here to meet you.",
+                    "ja": "もちろん！ みんなに あいたくて、ここまで ずっと とんで きたの。"
+                  }
+                },
+                {
+                  "en": "Skye! You're here! Thank you for coming!",
+                  "ja": "スカイ！ きて くれたんだ！ きて くれて ありがとう！",
+                  "reply": {
+                    "en": "My pleasure! I flew all the way here.",
+                    "ja": "どういたしまして！ ここまで ずっと とんで きたの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "You're finally here! Tell me your big news!",
+                "ja": "やっと ついたね！ おおきな ニュースを おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "We've arrived! This is our 1,000th lesson!",
+                  "ja": "ついたよ！ きょうは 1000かいめの レッスン なんだ！",
+                  "reply": {
+                    "en": "One thousand lessons? Wow!",
+                    "ja": "1000かい？ すごい！"
+                  }
+                },
+                {
+                  "en": "Guess what? This is our 1,000th lesson!",
+                  "ja": "ねえ きいて！ きょうは 1000かいめの レッスン なんだ！",
+                  "reply": {
+                    "en": "Wow! That's amazing!",
+                    "ja": "わあ！ すごいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at the arrivals gate! What do you see?",
+                "ja": "とうちゃく ロビーの でぐちを みて！ なにが みえる？"
+              },
+              "answers": [
+                {
+                  "en": "There's a big 1,000 balloon!",
+                  "ja": "おおきな 1000の ふうせんが ある！",
+                  "reply": {
+                    "en": "Yes! It's for you!",
+                    "ja": "そう！ みんなの ための ふうせんだよ！"
+                  }
+                },
+                {
+                  "en": "I see a big balloon! It says 1,000!",
+                  "ja": "おおきな ふうせんが みえる！ 1000って かいて ある！",
+                  "reply": {
+                    "en": "That's right! It's a celebration balloon!",
+                    "ja": "そのとおり！ おいわいの ふうせんだよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Congratulations! Here's your second stamp.",
+                "ja": "おめでとう！ はい、2つめの スタンプよ。"
+              },
+              "answers": [
+                {
+                  "en": "Thank you, Skye!",
+                  "ja": "ありがとう、スカイ！",
+                  "reply": {
+                    "en": "You're welcome! You earned it.",
+                    "ja": "どういたしまして！ みんなが がんばった からよ。"
+                  }
+                },
+                {
+                  "en": "Thank you, Skye! It's a golden balloon!",
+                  "ja": "ありがとう、スカイ！ きんいろの ふうせんだ！",
+                  "reply": {
+                    "en": "Yes! A golden balloon for 1,000 lessons!",
+                    "ja": "そう！ 1000かいの きんいろの ふうせん！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What was the most fun at the airport?",
+                "ja": "くうこうで いちばん たのしかった ことは なに？"
+              },
+              "answers": [
+                {
+                  "en": "The check-in role-play was the most fun!",
+                  "ja": "チェックインの ロールプレイが いちばん たのしかった！",
+                  "reply": {
+                    "en": "Ha ha! You were a great clerk!",
+                    "ja": "あはは！ すてきな かかりの ひと だったね！"
+                  }
+                },
+                {
+                  "en": "Flying above the clouds was the most fun!",
+                  "ja": "くもの うえを とんだのが いちばん たのしかった！",
+                  "reply": {
+                    "en": "I love flying above the clouds, too!",
+                    "ja": "わたしも くもの うえを とぶのが だいすき！"
+                  }
+                },
+                {
+                  "en": "I think 〇〇 was the most fun!",
+                  "ja": "〇〇 が いちばん たのしかったと おもう！",
+                  "reply": {
+                    "en": "That sounds fun! What a great trip!",
+                    "ja": "たのしそう！ すてきな たびだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Skye, and I'm a traveler. Hello! I just landed in Brightwater!",
+                "ja": "こんどは こうたい！ きみが スカイで、ぼくが りょこうしゃ。こんにちは！ いま ブライトウォーターに ついたよ！"
+              },
+              "answers": [
+                {
+                  "en": "Welcome to Brightwater!",
+                  "ja": "ブライトウォーターへ ようこそ！",
+                  "reply": {
+                    "en": "Thank you! What a beautiful town!",
+                    "ja": "ありがとう！ なんて きれいな まち！"
+                  }
+                },
+                {
+                  "en": "Welcome to Brightwater! Congratulations! Here's your second stamp.",
+                  "ja": "ブライトウォーターへ ようこそ！ おめでとう！ はい、2つめの スタンプ。",
+                  "reply": {
+                    "en": "Thank you, Skye! A golden balloon stamp!",
+                    "ja": "ありがとう、スカイ！ きんいろの ふうせんの スタンプだ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "One thousand lessons! Let's keep going, everyone!",
+            "ja": "1000かい！ みんな、これからも がんばろう！"
+          }
         }
       },
       "recap": {
@@ -5139,12 +6501,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルが リーさんの やくを するよ。リーさん（ホテルの フロントの 人）に I have a reservation under the name Haru. と いって チェックイン しよう。ほんとうの なまえや じゅうしょは いわなくて いいよ（ものがたりの なまえで いいよ）",
-          "starterEn": "Let's pretend I'm Mr. Lee at the front desk. Good evening, and welcome to the Seagull Hotel! Do you have a reservation with us tonight?",
+          "starterEn": "Let's pretend I'm Mr. Lee at the front desk. Good evening. Welcome to the Seagull Hotel!",
           "targetExpressions": [
             "I have a reservation under the name Haru.",
             "How many nights are you staying? ― Four nights.",
             "Here's your room key. Breakfast is from seven to ten."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Mr. Lee at the front desk. Good evening. Welcome to the Seagull Hotel!",
+                "ja": "ぼくは フロントの リーさんって ことに しよう。こんばんは。シーガル・ホテルへ ようこそ！"
+              },
+              "answers": [
+                {
+                  "en": "Good evening. I have a reservation under the name Haru.",
+                  "ja": "こんばんは。ハルの なまえで よやく して います。",
+                  "reply": {
+                    "en": "Let me check. Yes, five guests.",
+                    "ja": "おしらべ します。はい、5めいさま ですね。"
+                  }
+                },
+                {
+                  "en": "Hello! I have a reservation under the name Haru.",
+                  "ja": "こんにちは！ ハルの なまえで よやく して います。",
+                  "reply": {
+                    "en": "Let me check. Yes, here it is. Five guests.",
+                    "ja": "おしらべ します。はい、ありました。5めいさま ですね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How many nights are you staying?",
+                "ja": "なんぱく されますか？"
+              },
+              "answers": [
+                {
+                  "en": "Four nights, please.",
+                  "ja": "よんぱく おねがいします。",
+                  "reply": {
+                    "en": "Four nights. Very good.",
+                    "ja": "よんぱく ですね。かしこまりました。"
+                  }
+                },
+                {
+                  "en": "Four nights. We can't wait to see the town!",
+                  "ja": "よんぱく です。まちを みるのが たのしみ です！",
+                  "reply": {
+                    "en": "Four nights. There's so much to see here!",
+                    "ja": "よんぱく ですね。ここには みる ところが たくさん ありますよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's your room key. You're in Room 512!",
+                "ja": "へやの かぎ です。512ごうしつ ですよ！"
+              },
+              "answers": [
+                {
+                  "en": "Thank you! Room 512.",
+                  "ja": "ありがとう！ 512ごうしつ ですね。",
+                  "reply": {
+                    "en": "That's right. The elevator is over there.",
+                    "ja": "そうです。エレベーターは あちら です。"
+                  }
+                },
+                {
+                  "en": "Thank you! Is it on the fifth floor?",
+                  "ja": "ありがとう！ 5かい ですか？",
+                  "reply": {
+                    "en": "Yes, it is. The elevator is over there.",
+                    "ja": "はい、そうです。エレベーターは あちら です。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Breakfast is from seven to ten. What time will you come?",
+                "ja": "ちょうしょくは 7じから 10じまで です。なんじに きますか？"
+              },
+              "answers": [
+                {
+                  "en": "At seven! I want to be the first one there.",
+                  "ja": "7じに！ いちばんのりが したいです。",
+                  "reply": {
+                    "en": "Ha ha! I'll have the pancakes ready for you!",
+                    "ja": "あはは！ パンケーキを よういして おきますね！"
+                  }
+                },
+                {
+                  "en": "At eight. I want to sleep a little longer.",
+                  "ja": "8じに。もう すこし ねたいです。",
+                  "reply": {
+                    "en": "Good idea. Sleep well after your long trip!",
+                    "ja": "いい かんがえ ですね。ながい たびの あとは ゆっくり ねて ください！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Mr. Lee, and I'm the guest. Good evening!",
+                "ja": "こんどは こうたい！ きみが リーさんで、ぼくが おきゃくさん。こんばんは！"
+              },
+              "answers": [
+                {
+                  "en": "Good evening! How many nights are you staying?",
+                  "ja": "こんばんは！ なんぱく されますか？",
+                  "reply": {
+                    "en": "Four nights, please!",
+                    "ja": "よんぱく おねがいします！"
+                  }
+                },
+                {
+                  "en": "Good evening. Here's your room key. Breakfast is from seven to ten.",
+                  "ja": "こんばんは。へやの かぎ です。ちょうしょくは 7じから 10じまで です。",
+                  "reply": {
+                    "en": "Seven to ten? I'll be the first one there!",
+                    "ja": "7じから 10じ？ いちばんのり するぞ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Room 512, here we come! Let's go up!",
+            "ja": "512ごうしつへ しゅっぱつ！ うえに いこう！"
+          }
         }
       },
       "recap": {
@@ -5636,12 +7127,141 @@
         ],
         "aiTask": {
           "goalJa": "リコが リーさんの やくを するよ。リーさんに でんわで ていねいに たのもう。Would you mind ～ing? と Could I have ～, please? を つかって、へやで ほしい ものや して ほしい ことを つたえよう",
-          "starterEn": "Let's pretend I'm Mr. Lee. Hello, this is the front desk. How is your room? Is there anything I can do for you?",
+          "starterEn": "Let's pretend I'm Mr. Lee at the front desk. Ring, ring! Hello, front desk. How can I help you?",
           "targetExpressions": [
             "Would you mind opening the window?",
             "Would you mind closing the curtains? ― Not at all.",
             "Could I have an extra pillow, please?"
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Mr. Lee at the front desk. Ring, ring! Hello, front desk. How can I help you?",
+                "ja": "わたしは フロントの リーさんって ことに しよう。リン、リン！ はい、フロント です。どう なさいましたか？"
+              },
+              "answers": [
+                {
+                  "en": "Hello. Could I have an extra pillow, please?",
+                  "ja": "もしもし。まくらを もう 1つ いただけますか？",
+                  "reply": {
+                    "en": "Of course. I'll bring one right away.",
+                    "ja": "もちろん。すぐに おもち します。"
+                  }
+                },
+                {
+                  "en": "Hi! This is Room 512. Could I have an extra pillow, please?",
+                  "ja": "もしもし！ 512ごうしつ です。まくらを もう 1つ いただけますか？",
+                  "reply": {
+                    "en": "Room 512? Of course! I'll bring one right away.",
+                    "ja": "512ごうしつ ですね？ もちろん！ すぐに おもち します。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Is there anything else?",
+                "ja": "ほかに なにか ありますか？"
+              },
+              "answers": [
+                {
+                  "en": "Yes. Could I have two more towels, please?",
+                  "ja": "はい。タオルを あと 2まい いただけますか？",
+                  "reply": {
+                    "en": "Sure! I'll bring them with the pillow.",
+                    "ja": "かしこまりました！ まくらと いっしょに おもち しますね。"
+                  }
+                },
+                {
+                  "en": "No, thank you. That's all.",
+                  "ja": "いいえ、だいじょうぶ です。それだけ です。",
+                  "reply": {
+                    "en": "All right. I'll be there soon.",
+                    "ja": "かしこまりました。すぐに うかがいます。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Knock, knock! I'm here with your pillow. Is everything OK in your room?",
+                "ja": "コン、コン！ まくらを おもち しました。おへやは だいじょうぶ ですか？"
+              },
+              "answers": [
+                {
+                  "en": "It's a little hot. Would you mind opening the window?",
+                  "ja": "ちょっと あついです。まどを あけて もらえますか？",
+                  "reply": {
+                    "en": "Not at all. There you go! Now you can smell the sea.",
+                    "ja": "もちろん。どうぞ！ これで うみの においが しますよ。"
+                  }
+                },
+                {
+                  "en": "Would you mind opening the window? I can't open it.",
+                  "ja": "まどを あけて もらえますか？ あけられ ないんです。",
+                  "reply": {
+                    "en": "Not at all. It's a little stiff. There you go!",
+                    "ja": "もちろん。ちょっと かたい ですね。はい、どうぞ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh, the sun is very bright now. What else can I do?",
+                "ja": "あら、ひざしが とても まぶしく なりましたね。ほかに なにを しましょうか？"
+              },
+              "answers": [
+                {
+                  "en": "Would you mind closing the curtains?",
+                  "ja": "カーテンを しめて もらえますか？",
+                  "reply": {
+                    "en": "Not at all. There you go.",
+                    "ja": "もちろん。どうぞ。"
+                  }
+                },
+                {
+                  "en": "Would you mind closing the curtains? The sun is in my eyes.",
+                  "ja": "カーテンを しめて もらえますか？ ひが めに はいるんです。",
+                  "reply": {
+                    "en": "Not at all. Is that better?",
+                    "ja": "もちろん。これで どうですか？"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Mr. Lee, and I'm the guest. Would you mind opening the window?",
+                "ja": "こんどは こうたい！ きみが リーさんで、わたしが おきゃくさん。まどを あけて もらえますか？"
+              },
+              "answers": [
+                {
+                  "en": "No, not at all. There you go.",
+                  "ja": "ええ、もちろん。どうぞ。",
+                  "reply": {
+                    "en": "Thank you! Ah, fresh air!",
+                    "ja": "ありがとう！ ああ、きもちいい くうき！"
+                  }
+                },
+                {
+                  "en": "No, not at all. Can you smell the sea?",
+                  "ja": "ええ、もちろん。うみの においが しますか？",
+                  "reply": {
+                    "en": "Yes! I love the smell of the sea!",
+                    "ja": "うん！ うみの においって だいすき！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Very polite requests! Have a nice stay in Room 512!",
+            "ja": "とても ていねいな たのみかた！ 512ごうしつで ゆっくり してね！"
+          }
         }
       },
       "recap": {
@@ -6131,12 +7751,141 @@
         ],
         "aiTask": {
           "goalJa": "キコが リーさんの やくを するよ。リーさんに Do you know where ～ is? や Could you tell me how to ～? で ていねいに みちを きこう。いきかたを きいたら、ききとった ことを くりかえして たしかめよう",
-          "starterEn": "Let's pretend I'm Mr. Lee. Good morning! Did you enjoy your breakfast? Where would you like to go today? I'm happy to help you find the way.",
+          "starterEn": "Let's pretend I'm Mr. Lee at the front desk. Good morning! How can I help you?",
           "targetExpressions": [
             "Do you know where the nearest station is?",
             "Could you tell me how to get there? ― It's a five-minute walk.",
             "Go straight and turn right at the bakery."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Mr. Lee at the front desk. Good morning! How can I help you?",
+                "ja": "わたしは フロントの リーさんって ことに しよう。おはようございます！ どう なさいましたか？"
+              },
+              "answers": [
+                {
+                  "en": "Excuse me. Do you know where the nearest station is?",
+                  "ja": "すみません。いちばん ちかい えきが どこか しって いますか？",
+                  "reply": {
+                    "en": "Yes! It's Clock Tower Station.",
+                    "ja": "はい！ とけいだい えき です。"
+                  }
+                },
+                {
+                  "en": "Good morning! Do you know where the nearest station is?",
+                  "ja": "おはようございます！ いちばん ちかい えきが どこか しって いますか？",
+                  "reply": {
+                    "en": "Good morning! Yes, it's Clock Tower Station.",
+                    "ja": "おはようございます！ はい、とけいだい えき です。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "It's not far from here. Anything else?",
+                "ja": "ここから とおく ないですよ。ほかには？"
+              },
+              "answers": [
+                {
+                  "en": "Could you tell me how to get there?",
+                  "ja": "そこへの いきかたを おしえて もらえますか？",
+                  "reply": {
+                    "en": "Sure. It's a five-minute walk. Go straight and turn right at the bakery.",
+                    "ja": "はい。あるいて 5ふん です。まっすぐ いって、パンやさんの かどを みぎに まがって ください。"
+                  }
+                },
+                {
+                  "en": "Thank you! Could you tell me how to get there?",
+                  "ja": "ありがとう！ そこへの いきかたを おしえて もらえますか？",
+                  "reply": {
+                    "en": "Of course. It's a five-minute walk. Go straight and turn right at the bakery.",
+                    "ja": "もちろん。あるいて 5ふん です。まっすぐ いって、パンやさんの かどを みぎに まがって ください。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can you say it back to me?",
+                "ja": "もう いちど いって みて もらえますか？"
+              },
+              "answers": [
+                {
+                  "en": "Sure. Go straight and turn right at the bakery.",
+                  "ja": "はい。まっすぐ いって、パンやさんの かどを みぎ。",
+                  "reply": {
+                    "en": "That's right! You listened well.",
+                    "ja": "そのとおり！ よく きいて いましたね。"
+                  }
+                },
+                {
+                  "en": "OK. Go straight and turn right at the bakery. It's a five-minute walk.",
+                  "ja": "はい。まっすぐ いって、パンやさんの かどを みぎ。あるいて 5ふん ですね。",
+                  "reply": {
+                    "en": "Perfect! You won't get lost.",
+                    "ja": "かんぺき！ これなら まよいませんね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "By the way, that bakery has great cinnamon rolls. Do you like sweet bread?",
+                "ja": "ところで、その パンやさんの シナモンロールは とても おいしいんですよ。あまい パンは すき？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Let's buy some on the way.",
+                  "ja": "うん！ とちゅうで かおう。",
+                  "reply": {
+                    "en": "Good idea! They're still warm in the morning.",
+                    "ja": "いい かんがえ！ あさは まだ あたたかいですよ。"
+                  }
+                },
+                {
+                  "en": "Not really. I like salty bread better.",
+                  "ja": "あまり。しょっぱい パンの ほうが すき。",
+                  "reply": {
+                    "en": "Then try the cheese bread! It's very popular.",
+                    "ja": "じゃあ チーズパンを ためして みて！ とても にんきが あるの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Mr. Lee, and I'm a guest. How far is the station?",
+                "ja": "こんどは こうたい！ きみが リーさんで、わたしが おきゃくさん。えきまで どのくらい ですか？"
+              },
+              "answers": [
+                {
+                  "en": "It's a five-minute walk.",
+                  "ja": "あるいて 5ふん です。",
+                  "reply": {
+                    "en": "Only five minutes? Thank you!",
+                    "ja": "たった 5ふん？ ありがとう！"
+                  }
+                },
+                {
+                  "en": "It's a five-minute walk. Go straight and turn right at the bakery.",
+                  "ja": "あるいて 5ふん です。まっすぐ いって、パンやさんの かどを みぎに まがって ください。",
+                  "reply": {
+                    "en": "Turn right at the bakery. Got it! Thank you!",
+                    "ja": "パンやさんの かどを みぎ ですね。わかりました！ ありがとう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's go to Clock Tower Station! Stay close, everyone!",
+            "ja": "とけいだい えきへ いこう！ みんな、はなれないでね！"
+          }
         }
       },
       "recap": {
@@ -6628,12 +8377,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが リーさんの やくを するよ。リーさんに Could you recommend ～? で おすすめを きこう。すきな たべものを つたえて、How about ～? と いわれたら かんそうや しつもんを かえそう",
-          "starterEn": "Let's pretend I'm Mr. Lee. Good evening! You look hungry after your day in the city. Are you looking for a place to eat? I know many good places in Brightwater.",
+          "starterEn": "Let's pretend I'm Mr. Lee at the front desk. Hello! Are you going out today?",
           "targetExpressions": [
             "Could you recommend a good restaurant?",
             "What kind of food do you like? ― We love fish.",
             "How about the fish restaurant by the river?"
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Mr. Lee at the front desk. Hello! Are you going out today?",
+                "ja": "ぼくは フロントの リーさんって ことに しよう。こんにちは！ きょうは おでかけ ですか？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Could you recommend a good restaurant?",
+                  "ja": "はい！ いい レストランを おすすめ して もらえますか？",
+                  "reply": {
+                    "en": "Of course. What kind of food do you like?",
+                    "ja": "もちろん。どんな たべものが すき ですか？"
+                  }
+                },
+                {
+                  "en": "Yes. We're hungry! Could you recommend a good restaurant?",
+                  "ja": "はい。おなかが すきました！ いい レストランを おすすめ して もらえますか？",
+                  "reply": {
+                    "en": "Hungry? Then let me help! What kind of food do you like?",
+                    "ja": "おなかが すいたの？ じゃあ まかせて！ どんな たべものが すき ですか？"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Meat, noodles, or fish? Tell me!",
+                "ja": "おにく、めん、それとも おさかな？ おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "We love fish.",
+                  "ja": "わたしたちは おさかなが だいすき です。",
+                  "reply": {
+                    "en": "Fish! I know a great place.",
+                    "ja": "おさかな！ すてきな おみせを しってますよ。"
+                  }
+                },
+                {
+                  "en": "We love fish. Do you know a good place?",
+                  "ja": "わたしたちは おさかなが だいすき です。いい おみせを しって いますか？",
+                  "reply": {
+                    "en": "Yes, I do! A really good one.",
+                    "ja": "ええ、しってますよ！ とても いい おみせ です。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How about the fish restaurant by the river? The fish soup is excellent!",
+                "ja": "かわぞいの おさかな レストランは どうですか？ フィッシュスープが さいこう ですよ！"
+              },
+              "answers": [
+                {
+                  "en": "That sounds great! Is there a children's menu?",
+                  "ja": "よさそう！ こどもの メニューは ありますか？",
+                  "reply": {
+                    "en": "Yes! Fish and chips and fruit juice.",
+                    "ja": "はい！ フィッシュ・アンド・チップスと フルーツジュース です。"
+                  }
+                },
+                {
+                  "en": "Sounds good! What time does it open?",
+                  "ja": "いいですね！ なんじに あきますか？",
+                  "reply": {
+                    "en": "It opens at eleven. You can go for lunch!",
+                    "ja": "11じに あきますよ。おひるごはんに いけますね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's the guidebook. You can see the restaurant on this map. Can you find it?",
+                "ja": "これが ガイドブック です。この ちずに レストランが のって いますよ。みつけられますか？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! It's right by the river.",
+                  "ja": "はい！ かわの すぐ そば です。",
+                  "reply": {
+                    "en": "That's it! It's a short walk from here.",
+                    "ja": "それ です！ ここから すこし あるけば つきますよ。"
+                  }
+                },
+                {
+                  "en": "Yes! It's next to the bridge.",
+                  "ja": "はい！ はしの となり です。",
+                  "reply": {
+                    "en": "Great eyes! The bridge is easy to find.",
+                    "ja": "よく みつけましたね！ はしは すぐ わかりますよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Mr. Lee, and I'm a hungry guest. Could you recommend a good restaurant?",
+                "ja": "こんどは こうたい！ きみが リーさんで、ぼくが おなかぺこぺこの おきゃくさん。いい レストランを おすすめ して もらえますか？"
+              },
+              "answers": [
+                {
+                  "en": "Of course! What kind of food do you like?",
+                  "ja": "もちろん！ どんな たべものが すき ですか？",
+                  "reply": {
+                    "en": "I love fish! And snacks, too!",
+                    "ja": "おさかなが だいすき！ それに おやつも！"
+                  }
+                },
+                {
+                  "en": "Sure! How about the fish restaurant by the river?",
+                  "ja": "はい！ かわぞいの おさかな レストランは どうですか？",
+                  "reply": {
+                    "en": "Fish soup? Yum! Let's go!",
+                    "ja": "フィッシュスープ？ おいしそう！ いこう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Fish soup, here we come! I'm so hungry!",
+            "ja": "フィッシュスープ、いま いくよ！ おなか ぺこぺこ！"
+          }
         }
       },
       "recap": {
@@ -7128,12 +9006,165 @@
         ],
         "aiTask": {
           "goalJa": "ハルが リーさんの やくを するよ。リーさんと ホテルの ロールプレイを しよう。I'd like to borrow ～. Could you lend me one? で かさを かりて、Would you mind ～ing? と いわれたら Not at all. で こたえよう",
-          "starterEn": "Let's pretend I'm Mr. Lee. Oh dear, look at that rain! Welcome back. Are you going out this afternoon? How can I help you?",
+          "starterEn": "Let's pretend I'm Mr. Lee. Welcome back to the Seagull Hotel! Oh, it's raining outside!",
           "targetExpressions": [
             "I'd like to borrow an umbrella. Could you lend me one?",
             "Of course. Please bring it back before you check out.",
             "Would you mind waiting a moment? ― Not at all."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Mr. Lee. Welcome back to the Seagull Hotel! Oh, it's raining outside!",
+                "ja": "ぼくは リーさんって ことに しよう。シーガル・ホテルへ おかえりなさい！ あっ、そとは あめ ですね！"
+              },
+              "answers": [
+                {
+                  "en": "Hello! It's raining. I'd like to borrow an umbrella. Could you lend me one?",
+                  "ja": "こんにちは！ あめが ふって います。かさを かりたいです。1ぽん かして もらえますか？",
+                  "reply": {
+                    "en": "Sure! Let me look.",
+                    "ja": "かしこまりました！ さがして みますね。"
+                  }
+                },
+                {
+                  "en": "Yes! I'd like to borrow an umbrella. Could you lend me one?",
+                  "ja": "はい！ かさを かりたいです。1ぽん かして もらえますか？",
+                  "reply": {
+                    "en": "Of course! Let me look in the back.",
+                    "ja": "もちろん！ おくを さがして みますね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Would you mind waiting a moment?",
+                "ja": "すこし おまち いただけますか？"
+              },
+              "answers": [
+                {
+                  "en": "No, not at all.",
+                  "ja": "はい、だいじょうぶ です。",
+                  "reply": {
+                    "en": "Thank you!",
+                    "ja": "ありがとう ございます！"
+                  }
+                },
+                {
+                  "en": "No, not at all. Take your time.",
+                  "ja": "はい、だいじょうぶ です。ごゆっくり。",
+                  "reply": {
+                    "en": "Thank you! I'll be right back.",
+                    "ja": "ありがとう ございます！ すぐ もどりますね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here you are, a yellow one. Please bring it back before you check out.",
+                "ja": "はい、きいろい かさ です。チェックアウトの まえに かえして くださいね。"
+              },
+              "answers": [
+                {
+                  "en": "Thank you! I'll bring it back.",
+                  "ja": "ありがとう！ ちゃんと かえします。",
+                  "reply": {
+                    "en": "Thank you. Stay dry!",
+                    "ja": "ありがとう ございます。ぬれないように ね！"
+                  }
+                },
+                {
+                  "en": "OK! Thank you so much. I love yellow!",
+                  "ja": "わかりました！ ほんとうに ありがとう。きいろ だいすき！",
+                  "reply": {
+                    "en": "Ha ha! It's a happy color for a rainy day.",
+                    "ja": "あはは！ あめの ひに ぴったりの げんきな いろ ですね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Where are you going in the rain?",
+                "ja": "あめの なか、どこへ いくんですか？"
+              },
+              "answers": [
+                {
+                  "en": "To the City Museum. It's near the river.",
+                  "ja": "シティ・ミュージアム です。かわの ちかく なんです。",
+                  "reply": {
+                    "en": "The museum! It's a great place on a rainy day.",
+                    "ja": "はくぶつかん！ あめの ひに ぴったりの ところ ですね。"
+                  }
+                },
+                {
+                  "en": "To the bakery near the station!",
+                  "ja": "えきの ちかくの パンやさん です！",
+                  "reply": {
+                    "en": "Yum! Their cinnamon rolls are the best.",
+                    "ja": "おいしそう！ あそこの シナモンロールは さいこう ですよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Mr. Lee, and I'm the guest. I'd like to borrow an umbrella. Could you lend me one?",
+                "ja": "こんどは こうたい！ きみが リーさんで、ぼくが おきゃくさん。かさを かりたいです。1ぽん かして もらえますか？"
+              },
+              "answers": [
+                {
+                  "en": "Of course. Please bring it back before you check out.",
+                  "ja": "もちろん。チェックアウトの まえに かえして くださいね。",
+                  "reply": {
+                    "en": "I will! Thank you!",
+                    "ja": "はい！ ありがとう！"
+                  }
+                },
+                {
+                  "en": "Sure! Would you mind waiting a moment?",
+                  "ja": "はい！ すこし おまち いただけますか？",
+                  "reply": {
+                    "en": "No, not at all. I'll wait here.",
+                    "ja": "はい、だいじょうぶ です。ここで まって いますね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! Skye is here with the Wing Stamp Book! What do you say?",
+                "ja": "みて！ スカイが つばさの スタンプちょうを もって きたよ！ なんて いう？"
+              },
+              "answers": [
+                {
+                  "en": "Wow! Our third stamp! Hooray!",
+                  "ja": "わあ！ 3つめの スタンプ！ やったあ！",
+                  "reply": {
+                    "en": "Stamp! It's a little yellow umbrella!",
+                    "ja": "ポン！ ちいさな きいろい かさの スタンプだ！"
+                  }
+                },
+                {
+                  "en": "Skye came all the way here! How nice!",
+                  "ja": "スカイが ここまで きて くれた！ うれしい！",
+                  "reply": {
+                    "en": "She says, Great job with your hotel English!",
+                    "ja": "スカイが「ホテルの えいご、よく できたね！」って いってるよ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Three stamps now! Let's go out with our yellow umbrella!",
+            "ja": "これで スタンプは 3つ！ きいろい かさを もって でかけよう！"
+          }
         }
       },
       "recap": {
@@ -7621,12 +9652,141 @@
         ],
         "aiTask": {
           "goalJa": "リコが 手荷物サービスの スタッフの やくを するよ。手荷物サービスの スタッフに My suitcase didn't arrive. と おちついて つたえよう。What does it look like? と きかれたら、いろや 大きさや しるしを せつめい しよう",
-          "starterEn": "Let's pretend I work at the Baggage Service desk. Hello! I'm sorry you had to come here. Is something wrong with your bag?",
+          "starterEn": "Let's pretend I'm the Baggage Service staff. Hello. How can I help you?",
           "targetExpressions": [
             "My suitcase didn't arrive.",
             "What does it look like? ― It's big and blue, with a yellow ribbon on the handle.",
             "Could you fill out this form, please?"
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm the Baggage Service staff. Hello. How can I help you?",
+                "ja": "わたしは てにもつ サービスの スタッフって ことに しよう。こんにちは。どう なさいましたか？"
+              },
+              "answers": [
+                {
+                  "en": "Hello. My suitcase didn't arrive.",
+                  "ja": "こんにちは。スーツケースが とどかなかったんです。",
+                  "reply": {
+                    "en": "I'm very sorry. Let's find it together.",
+                    "ja": "たいへん もうしわけ ありません。いっしょに さがしましょう。"
+                  }
+                },
+                {
+                  "en": "My suitcase didn't arrive. I was on Flight 1120 from Skyport.",
+                  "ja": "スーツケースが とどかなかったんです。スカイポートからの 1120びんに のって いました。",
+                  "reply": {
+                    "en": "Flight 1120. I'm very sorry. Let's find it.",
+                    "ja": "1120びん ですね。たいへん もうしわけ ありません。さがしましょう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What does it look like?",
+                "ja": "どんな スーツケース ですか？"
+              },
+              "answers": [
+                {
+                  "en": "It's big and blue, with a yellow ribbon on the handle.",
+                  "ja": "おおきくて あおくて、とってに きいろい リボンが ついて います。",
+                  "reply": {
+                    "en": "A yellow ribbon. That helps a lot!",
+                    "ja": "きいろい リボン ですね。とても たすかります！"
+                  }
+                },
+                {
+                  "en": "It's big and blue. It has a yellow ribbon.",
+                  "ja": "おおきくて あおい です。きいろい リボンが ついて います。",
+                  "reply": {
+                    "en": "Big and blue, with a yellow ribbon. Got it.",
+                    "ja": "おおきくて あおくて、きいろい リボン。わかりました。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Could you fill out this form, please?",
+                "ja": "この ようしに きにゅう して いただけますか？"
+              },
+              "answers": [
+                {
+                  "en": "Sure. Do you have a pen?",
+                  "ja": "はい。ペンは ありますか？",
+                  "reply": {
+                    "en": "Yes. Here's a pen.",
+                    "ja": "はい。ペンを どうぞ。"
+                  }
+                },
+                {
+                  "en": "Of course. I'll write it now.",
+                  "ja": "もちろん。いま かきます。",
+                  "reply": {
+                    "en": "Thank you. Take your time.",
+                    "ja": "ありがとう ございます。ゆっくりで いいですよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Write your hotel name here. Where are you staying?",
+                "ja": "ここに ホテルの なまえを かいて ください。どこに とまって いますか？"
+              },
+              "answers": [
+                {
+                  "en": "At the Seagull Hotel in Brightwater.",
+                  "ja": "ブライトウォーターの シーガル・ホテル です。",
+                  "reply": {
+                    "en": "Thank you. We'll send your suitcase there.",
+                    "ja": "ありがとう ございます。スーツケースは そこへ おとどけ します。"
+                  }
+                },
+                {
+                  "en": "We're at the Seagull Hotel, near the Clock Tower.",
+                  "ja": "とけいだいの ちかくの シーガル・ホテル です。",
+                  "reply": {
+                    "en": "I know it! We'll bring your suitcase there.",
+                    "ja": "しって います！ スーツケースを そこへ おとどけ しますね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're the staff, and I'm the traveler. Oh no, my suitcase didn't arrive!",
+                "ja": "こんどは こうたい！ きみが スタッフで、わたしが りょこうしゃ。たいへん、スーツケースが とどかなかったの！"
+              },
+              "answers": [
+                {
+                  "en": "I'm very sorry. What does it look like?",
+                  "ja": "たいへん もうしわけ ありません。どんな スーツケース ですか？",
+                  "reply": {
+                    "en": "It's small and red, with a cat sticker.",
+                    "ja": "ちいさくて あかくて、ねこの シールが はって あるの。"
+                  }
+                },
+                {
+                  "en": "Oh no! What does it look like? Could you fill out this form, please?",
+                  "ja": "たいへん！ どんな スーツケース ですか？ この ようしに きにゅう して いただけますか？",
+                  "reply": {
+                    "en": "Sure! It's small and red. I'll write it here.",
+                    "ja": "はい！ ちいさくて あかい の。ここに かきますね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "You stayed so calm! The suitcase will come soon.",
+            "ja": "とても おちついて いたね！ スーツケースは すぐ とどくよ。"
+          }
         }
       },
       "recap": {
@@ -8110,12 +10270,141 @@
         ],
         "aiTask": {
           "goalJa": "キコが リーさんの やくを するよ。リーさんに でんわで I'm afraid ～ is broken. と へやの こまった ことを ていねいに つたえよう。どう なって いるか せつめい して、Could you ～? で たのもう",
-          "starterEn": "Let's pretend I'm Mr. Lee. Hello, this is the front desk. Is everything all right with your room this afternoon?",
+          "starterEn": "Let's pretend I'm Mr. Lee at the front desk. Ring, ring! Front desk. How can I help you?",
           "targetExpressions": [
             "I'm afraid the air conditioner is broken.",
             "It's making a strange noise. ― I'm sorry. We'll send someone right away.",
             "Could you check it for us, please?"
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Mr. Lee at the front desk. Ring, ring! Front desk. How can I help you?",
+                "ja": "わたしは フロントの リーさんって ことに しよう。リン、リン！ フロント です。どう なさいましたか？"
+              },
+              "answers": [
+                {
+                  "en": "Hello, this is Room 512. I'm afraid the air conditioner is broken.",
+                  "ja": "もしもし、512ごうしつ です。ざんねん ですが、エアコンが こわれて いるようです。",
+                  "reply": {
+                    "en": "Room 512? Oh no! I'm sorry to hear that.",
+                    "ja": "512ごうしつ ですね？ あら！ それは たいへん です。"
+                  }
+                },
+                {
+                  "en": "Hello. I'm afraid the air conditioner is broken.",
+                  "ja": "もしもし。ざんねん ですが、エアコンが こわれて いるようです。",
+                  "reply": {
+                    "en": "Oh no! I'm sorry to hear that.",
+                    "ja": "あら！ それは たいへん です。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What's the problem?",
+                "ja": "どう なって いますか？"
+              },
+              "answers": [
+                {
+                  "en": "It's making a strange noise.",
+                  "ja": "へんな おとが して います。",
+                  "reply": {
+                    "en": "A strange noise? That's not good.",
+                    "ja": "へんな おと？ それは よく ないですね。"
+                  }
+                },
+                {
+                  "en": "It's making a strange noise. It's very loud!",
+                  "ja": "へんな おとが して います。とても うるさいんです！",
+                  "reply": {
+                    "en": "A loud noise? Oh dear!",
+                    "ja": "おおきな おと？ たいへん！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Is the room very hot?",
+                "ja": "おへやは とても あつい ですか？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, it's very hot. Could you check it for us, please?",
+                  "ja": "はい、とても あつい です。みに きて もらえますか？",
+                  "reply": {
+                    "en": "Of course.",
+                    "ja": "もちろん です。"
+                  }
+                },
+                {
+                  "en": "Yes. Could you check it for us, please?",
+                  "ja": "はい。みに きて もらえますか？",
+                  "reply": {
+                    "en": "Certainly.",
+                    "ja": "かしこまりました。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I'm sorry. We'll send someone right away!",
+                "ja": "もうしわけ ありません。すぐに だれかを むかわせます！"
+              },
+              "answers": [
+                {
+                  "en": "Thank you so much!",
+                  "ja": "ほんとうに ありがとう ございます！",
+                  "reply": {
+                    "en": "You're welcome. Please wait a moment.",
+                    "ja": "どういたしまして。すこし おまち ください。"
+                  }
+                },
+                {
+                  "en": "Thank you! We'll wait in the room.",
+                  "ja": "ありがとう！ へやで まって います。",
+                  "reply": {
+                    "en": "Thank you. Help is on the way!",
+                    "ja": "ありがとう ございます。いま むかって いますよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Mr. Lee, and I'm the guest. Hello? The air conditioner is making a strange noise!",
+                "ja": "こんどは こうたい！ きみが リーさんで、わたしが おきゃくさん。もしもし？ エアコンから へんな おとが するの！"
+              },
+              "answers": [
+                {
+                  "en": "I'm sorry. We'll send someone right away.",
+                  "ja": "もうしわけ ありません。すぐに だれかを むかわせます。",
+                  "reply": {
+                    "en": "Thank you! That's very kind.",
+                    "ja": "ありがとう！ とても しんせつ ですね。"
+                  }
+                },
+                {
+                  "en": "Oh no! I'm sorry. We'll send someone right away.",
+                  "ja": "たいへん！ もうしわけ ありません。すぐに だれかを むかわせます。",
+                  "reply": {
+                    "en": "Thank you so much!",
+                    "ja": "ほんとうに ありがとう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Phew! Help is coming. Let's drink some cold water!",
+            "ja": "ふう！ たすけが くるよ。つめたい おみずを のもう！"
+          }
         }
       },
       "recap": {
@@ -8602,12 +10891,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが リーさんの やくを するよ。リーさんに Could you ～ instead? で かわりの あんを ていねいに たのもう。Would you like ～? と いわれたら、That sounds great! や No, thank you. で こたえよう",
-          "starterEn": "Let's pretend I'm Mr. Lee. I'm so sorry. Sam says the air conditioner in your room can't be fixed until tomorrow. What would you like us to do?",
+          "starterEn": "Let's pretend I'm Sam, the repair person. I looked at your air conditioner. I'm sorry, but we can't fix it until tomorrow.",
           "targetExpressions": [
             "Could you give us a different room instead?",
             "I'm sorry, but we can't fix it until tomorrow.",
             "Would you like a room with a view of the Clock Tower? ― That sounds great!"
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Sam, the repair person. I looked at your air conditioner. I'm sorry, but we can't fix it until tomorrow.",
+                "ja": "ぼくは しゅうりの ひと、サムって ことに しよう。エアコンを みたよ。もうしわけ ないけど、あしたまで なおせないんだ。"
+              },
+              "answers": [
+                {
+                  "en": "That's OK. Could you give us a different room instead?",
+                  "ja": "だいじょうぶ です。かわりに ちがう へやに して もらえますか？",
+                  "reply": {
+                    "en": "Good idea! Let's ask Mr. Lee at the front desk.",
+                    "ja": "いい かんがえ！ フロントの リーさんに たのもう。"
+                  }
+                },
+                {
+                  "en": "That's OK. But it's going to be a hot night.",
+                  "ja": "だいじょうぶ です。でも、あつい よるに なりそう。",
+                  "reply": {
+                    "en": "I know. Let's ask Mr. Lee for help.",
+                    "ja": "そうだよね。リーさんに そうだん しよう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now I'm playing Mr. Lee! Good evening. How can I help you?",
+                "ja": "こんどは ぼくが リーさんの やく！ こんばんは。どう なさいましたか？"
+              },
+              "answers": [
+                {
+                  "en": "Could you give us a different room instead?",
+                  "ja": "かわりに ちがう へやに して もらえますか？",
+                  "reply": {
+                    "en": "Of course.",
+                    "ja": "もちろん です。"
+                  }
+                },
+                {
+                  "en": "The air conditioner is broken. Could you give us a different room instead?",
+                  "ja": "エアコンが こわれて いるんです。かわりに ちがう へやに して もらえますか？",
+                  "reply": {
+                    "en": "I'm so sorry about that. Of course!",
+                    "ja": "それは もうしわけ ありません。もちろん です！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Would you like a room with a view of the Clock Tower?",
+                "ja": "とけいだいが みえる へやは いかがですか？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! That sounds great!",
+                  "ja": "はい！ すてき です！",
+                  "reply": {
+                    "en": "Wonderful! The tower lights up in gold at night!",
+                    "ja": "よかった！ よるは とけいだいが きんいろに ひかるんですよ！"
+                  }
+                },
+                {
+                  "en": "Sure! Is it on a high floor?",
+                  "ja": "はい！ たかい かい ですか？",
+                  "reply": {
+                    "en": "Yes, it is! The view is amazing!",
+                    "ja": "はい、そうです！ ながめが すばらしい ですよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Sam, and I'm the guest. Can you fix the air conditioner today?",
+                "ja": "こんどは こうたい！ きみが サムで、ぼくが おきゃくさん。エアコンは きょう なおせますか？"
+              },
+              "answers": [
+                {
+                  "en": "No. I'm sorry, but we can't fix it until tomorrow.",
+                  "ja": "いいえ。もうしわけ ないけど、あしたまで なおせないんです。",
+                  "reply": {
+                    "en": "Oh no! It's going to be a hot night.",
+                    "ja": "そんなあ！ あつい よるに なりそう。"
+                  }
+                },
+                {
+                  "en": "No, I'm sorry, but we can't fix it until tomorrow. It needs a new part.",
+                  "ja": "いいえ、もうしわけ ないけど、あしたまで なおせないんです。あたらしい ぶひんが いるんです。",
+                  "reply": {
+                    "en": "A new part? Oh no!",
+                    "ja": "あたらしい ぶひん？ そんなあ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you're Mr. Lee! Could you give us a different room instead?",
+                "ja": "こんどは きみが リーさん！ かわりに ちがう へやに して もらえますか？"
+              },
+              "answers": [
+                {
+                  "en": "Of course. Would you like a room with a view of the Clock Tower?",
+                  "ja": "もちろん。とけいだいが みえる へやは いかがですか？",
+                  "reply": {
+                    "en": "That sounds great! Thank you so much.",
+                    "ja": "すてき！ ほんとうに ありがとう。"
+                  }
+                },
+                {
+                  "en": "Sure! Would you like a room with a view of the Clock Tower? It lights up at night.",
+                  "ja": "はい！ とけいだいが みえる へやは いかがですか？ よるは ひかるんですよ。",
+                  "reply": {
+                    "en": "Wow! That sounds great!",
+                    "ja": "わあ！ すてき！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thank you for changing rooms so quickly! Let's watch the tower tonight!",
+            "ja": "すぐに へやを かえて くれて ありがとう！ こんやは とけいだいを ながめよう！"
+          }
         }
       },
       "recap": {
@@ -9091,12 +11509,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルが リーさんの やくを するよ。リーさんに I lost my ～. What should I do? と そうだん しよう（ものがたりの エマ先生の パスポートの はなしだよ）。ほんとうの なまえや じゅうしょは いわなくて いいよ（ものがたりの なまえで いいよ）",
-          "starterEn": "Let's pretend I'm Mr. Lee. Good morning! You look a little worried. Is everything OK? Please tell me what happened, and we'll figure it out together.",
+          "starterEn": "Let's pretend I'm Mr. Lee, and you're Ms. Emma. Oh, you look worried. What's wrong?",
           "targetExpressions": [
             "I lost my passport. What should I do?",
             "Let's stay calm and check our bags.",
             "Could you call the airport for us, please? ― Certainly."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Mr. Lee, and you're Ms. Emma. Oh, you look worried. What's wrong?",
+                "ja": "ぼくは リーさんで、きみは エマせんせいって ことに しよう。あれ、しんぱい そうな かお ですね。どう しましたか？"
+              },
+              "answers": [
+                {
+                  "en": "Excuse me, Mr. Lee. I lost my passport. What should I do?",
+                  "ja": "すみません、リーさん。パスポートを なくしました。どう したら いいですか？",
+                  "reply": {
+                    "en": "Don't worry. We'll find it together.",
+                    "ja": "しんぱい いりませんよ。いっしょに さがしましょう。"
+                  }
+                },
+                {
+                  "en": "I lost my passport. What should I do?",
+                  "ja": "パスポートを なくしました。どう したら いいですか？",
+                  "reply": {
+                    "en": "Oh no! Don't worry. I'll help you.",
+                    "ja": "それは たいへん！ しんぱい いりません。おてつだい しますね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "First, did you check your bags?",
+                "ja": "まず、かばんは しらべましたか？"
+              },
+              "answers": [
+                {
+                  "en": "No, not yet. Let's stay calm and check our bags.",
+                  "ja": "いいえ、まだ です。おちついて、かばんを しらべましょう。",
+                  "reply": {
+                    "en": "Good idea. Take your time.",
+                    "ja": "いい かんがえ です。ゆっくりで いいですよ。"
+                  }
+                },
+                {
+                  "en": "Yes. It's not in my bag.",
+                  "ja": "はい。かばんには ありません。",
+                  "reply": {
+                    "en": "OK. Then let's think together.",
+                    "ja": "わかりました。じゃあ いっしょに かんがえましょう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Where did you last use it?",
+                "ja": "さいごに パスポートを つかったのは どこ ですか？"
+              },
+              "answers": [
+                {
+                  "en": "At the Baggage Service desk!",
+                  "ja": "てにもつ サービスの まどぐち です！",
+                  "reply": {
+                    "en": "The Baggage Service desk at the airport! Good thinking.",
+                    "ja": "くうこうの てにもつ サービスの まどぐち ですね！ よく おもいだしました。"
+                  }
+                },
+                {
+                  "en": "I think it was at the airport.",
+                  "ja": "くうこう だったと おもいます。",
+                  "reply": {
+                    "en": "At the airport. Maybe they have it!",
+                    "ja": "くうこう ですね。むこうに あるかも しれません！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What would you like me to do?",
+                "ja": "わたしは なにを しましょうか？"
+              },
+              "answers": [
+                {
+                  "en": "Could you call the airport for us, please?",
+                  "ja": "くうこうに でんわして もらえますか？",
+                  "reply": {
+                    "en": "Certainly. Let me call now.",
+                    "ja": "かしこまりました。いま でんわ しますね。"
+                  }
+                },
+                {
+                  "en": "Could you call the Baggage Service desk for us, please?",
+                  "ja": "てにもつ サービスの まどぐちに でんわして もらえますか？",
+                  "reply": {
+                    "en": "Certainly. I'll call them right now.",
+                    "ja": "かしこまりました。すぐ でんわ しますね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Mr. Lee, and I'm the guest. My passport is lost. Please call the airport for me!",
+                "ja": "こんどは こうたい！ きみが リーさんで、ぼくが おきゃくさん。パスポートが ないんです。くうこうに でんわして ください！"
+              },
+              "answers": [
+                {
+                  "en": "Certainly. Let me call them now.",
+                  "ja": "かしこまりました。いま でんわ しますね。",
+                  "reply": {
+                    "en": "Thank you so much!",
+                    "ja": "ほんとうに ありがとう！"
+                  }
+                },
+                {
+                  "en": "Certainly. Good news! They have it, and it's safe.",
+                  "ja": "かしこまりました。よい しらせ です！ むこうに あって、ぶじ ですよ。",
+                  "reply": {
+                    "en": "Oh, what a relief! Thank you!",
+                    "ja": "ああ、よかった！ ありがとう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Good news! The passport is safe. Let's go get it!",
+            "ja": "よかった！ パスポートは ぶじ だって。とりに いこう！"
+          }
         }
       },
       "recap": {
@@ -9595,12 +12142,165 @@
         ],
         "aiTask": {
           "goalJa": "リコが リーさんの やくを するよ。リーさんに こころを こめて おれいを いおう。Thank you for ～. That's very kind of you. を つかって、なにが うれしかったか くわしく つたえよう",
-          "starterEn": "Let's pretend I'm Mr. Lee. Hello there! I heard you made something special in the lobby today. Is there anything you'd like to tell me?",
+          "starterEn": "Let's pretend I'm Mr. Lee. Ring, ring! Front desk. How can I help you?",
           "targetExpressions": [
             "Thank you for your help. That's very kind of you.",
             "Thank you for finding my passport. ― You're welcome. It was my pleasure.",
             "I'm afraid the shower is broken. ― I'm so sorry. We'll fix it right away."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Mr. Lee. Ring, ring! Front desk. How can I help you?",
+                "ja": "わたしは リーさんって ことに しよう。リン、リン！ フロント です。どう なさいましたか？"
+              },
+              "answers": [
+                {
+                  "en": "Hello. I'm afraid the shower is broken.",
+                  "ja": "もしもし。ざんねん ですが、シャワーが こわれて いるようです。",
+                  "reply": {
+                    "en": "I'm so sorry. We'll fix it right away.",
+                    "ja": "たいへん もうしわけ ありません。すぐに なおします。"
+                  }
+                },
+                {
+                  "en": "Hi, I'm calling from our new room. I'm afraid the shower is broken.",
+                  "ja": "もしもし、あたらしい へやから です。ざんねん ですが、シャワーが こわれて いるようです。",
+                  "reply": {
+                    "en": "Your new room? I'm so sorry. We'll fix it right away.",
+                    "ja": "あたらしい おへや ですね？ たいへん もうしわけ ありません。すぐに なおします。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "The shower works again now. Is there anything else?",
+                "ja": "シャワーは もう なおりました。ほかに なにか ありますか？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! This card is for you.",
+                  "ja": "はい！ この カード、リーさんに どうぞ。",
+                  "reply": {
+                    "en": "For me? How lovely!",
+                    "ja": "わたしに？ うれしい！"
+                  }
+                },
+                {
+                  "en": "Yes. We made a thank-you card for you!",
+                  "ja": "はい。おれいの カードを つくったんです！",
+                  "reply": {
+                    "en": "A thank-you card? How lovely!",
+                    "ja": "おれいの カード？ うれしい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What does your card say?",
+                "ja": "カードには なんて かいて あるの？"
+              },
+              "answers": [
+                {
+                  "en": "Thank you for your help. That's very kind of you.",
+                  "ja": "たすけて くれて ありがとう。とても しんせつ ですね。",
+                  "reply": {
+                    "en": "Oh, thank you! That makes me so happy.",
+                    "ja": "まあ、ありがとう！ とても うれしいわ。"
+                  }
+                },
+                {
+                  "en": "It's from Ms. Emma. Thank you for finding my passport.",
+                  "ja": "エマせんせい からです。「パスポートを みつけて くれて ありがとう。」",
+                  "reply": {
+                    "en": "You're welcome. It was my pleasure.",
+                    "ja": "どういたしまして。おやくに たてて うれしいわ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Mr. Lee, and I'm the guest. Thank you for finding my passport!",
+                "ja": "こんどは こうたい！ きみが リーさんで、わたしが おきゃくさん。パスポートを みつけて くれて ありがとう！"
+              },
+              "answers": [
+                {
+                  "en": "You're welcome. It was my pleasure.",
+                  "ja": "どういたしまして。おやくに たてて うれしい です。",
+                  "reply": {
+                    "en": "You're the best!",
+                    "ja": "さいこう！"
+                  }
+                },
+                {
+                  "en": "You're welcome. It was my pleasure. Have a safe trip!",
+                  "ja": "どういたしまして。おやくに たてて うれしい です。きを つけて たびを してね！",
+                  "reply": {
+                    "en": "Thank you! I will!",
+                    "ja": "ありがとう！ そうするね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Ring, ring! Hello, front desk? I'm afraid the shower is broken again!",
+                "ja": "リン、リン！ もしもし、フロント ですか？ ざんねん ですが、また シャワーが こわれた みたい！"
+              },
+              "answers": [
+                {
+                  "en": "I'm so sorry. We'll fix it right away.",
+                  "ja": "たいへん もうしわけ ありません。すぐに なおします。",
+                  "reply": {
+                    "en": "Thank you! Problem solved!",
+                    "ja": "ありがとう！ これで かいけつ！"
+                  }
+                },
+                {
+                  "en": "Oh no! I'm so sorry. We'll fix it right away.",
+                  "ja": "たいへん！ もうしわけ ありません。すぐに なおします。",
+                  "reply": {
+                    "en": "Thank you so much! You're a great Mr. Lee.",
+                    "ja": "ほんとうに ありがとう！ すてきな リーさん だね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! Skye is here with our fourth stamp! How do you feel?",
+                "ja": "みて！ スカイが 4つめの スタンプを もって きたよ！ どんな きもち？"
+              },
+              "answers": [
+                {
+                  "en": "I'm so happy! Four stamps now!",
+                  "ja": "すごく うれしい！ これで スタンプが 4つ！",
+                  "reply": {
+                    "en": "Me too! Only two more to go!",
+                    "ja": "わたしも！ あと 2つ だけ！"
+                  }
+                },
+                {
+                  "en": "Great! Only two more stamps to go!",
+                  "ja": "さいこう！ スタンプは あと 2つ だけ！",
+                  "reply": {
+                    "en": "Yes! We're almost there!",
+                    "ja": "うん！ もう すこしだね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Problem solved, and four stamps! What a great day!",
+            "ja": "もんだいも かいけつ して、スタンプも 4つ！ すてきな 1にち だね！"
+          }
         }
       },
       "recap": {
@@ -10095,12 +12795,141 @@
         ],
         "aiTask": {
           "goalJa": "キコが かんこうきゃくの やくを するよ。かんこうきゃくに Excuse me. Could you take our picture? で 写真を たのもう。とって もらったら Thank you so much! で お礼を 言おう（エマ先生が そばに いる つもりで）",
-          "starterEn": "Let's pretend I'm a tourist by the Clock Tower. Hello there! What a beautiful day. Do you need some help?",
+          "starterEn": "Let's pretend I'm a tourist in Clock Tower Square. What a beautiful day! Oh, do you need help?",
           "targetExpressions": [
             "Excuse me. Could you take our picture?",
             "Sure. Which button do I press? ― Just press this button, please.",
             "Thank you so much! Could you take one more, please?"
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm a tourist in Clock Tower Square. What a beautiful day! Oh, do you need help?",
+                "ja": "わたしは とけいだいの ひろばに いる かんこうきゃくって ことに しよう。いい おてんき！ あら、なにか おこまり？"
+              },
+              "answers": [
+                {
+                  "en": "Yes. Excuse me. Could you take our picture?",
+                  "ja": "はい。すみません。しゃしんを とって もらえますか？",
+                  "reply": {
+                    "en": "Sure! I'd love to.",
+                    "ja": "いいわよ！ よろこんで。"
+                  }
+                },
+                {
+                  "en": "Yes, please! Excuse me. Could you take our picture with the Clock Tower?",
+                  "ja": "はい、おねがいします！ すみません。とけいだいと いっしょに しゃしんを とって もらえますか？",
+                  "reply": {
+                    "en": "Of course! The tower looks great today.",
+                    "ja": "もちろん！ きょうの とけいだいは とても すてきね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Which button do I press?",
+                "ja": "どの ボタンを おせば いいの？"
+              },
+              "answers": [
+                {
+                  "en": "Just press this button, please.",
+                  "ja": "この ボタンを おす だけ です。",
+                  "reply": {
+                    "en": "OK! Everyone, say cheese! Click!",
+                    "ja": "わかった！ みんな、はい チーズ！ カシャ！"
+                  }
+                },
+                {
+                  "en": "Just press this button, please. It's the big one.",
+                  "ja": "この ボタンを おす だけ です。おおきい ボタン です。",
+                  "reply": {
+                    "en": "The big one. Got it! Say cheese! Click!",
+                    "ja": "おおきい ボタンね。わかった！ はい チーズ！ カシャ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's your camera. How does it look?",
+                "ja": "はい、カメラ。どう かしら？"
+              },
+              "answers": [
+                {
+                  "en": "Thank you so much! Could you take one more, please?",
+                  "ja": "ほんとうに ありがとう！ もう 1まい とって もらえますか？",
+                  "reply": {
+                    "en": "Of course! Say cheese! Click!",
+                    "ja": "もちろん！ はい チーズ！ カシャ！"
+                  }
+                },
+                {
+                  "en": "It looks great! Thank you so much!",
+                  "ja": "すごく いい かんじ！ ほんとうに ありがとう！",
+                  "reply": {
+                    "en": "You're welcome! You all look so happy.",
+                    "ja": "どういたしまして！ みんな とても たのしそう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're the tourist, and I'm the traveler. Excuse me. Could you take our picture?",
+                "ja": "こんどは こうたい！ きみが かんこうきゃくで、わたしが りょこうしゃ。すみません。しゃしんを とって もらえますか？"
+              },
+              "answers": [
+                {
+                  "en": "Sure. Which button do I press?",
+                  "ja": "いいですよ。どの ボタンを おせば いいですか？",
+                  "reply": {
+                    "en": "Just press this button, please.",
+                    "ja": "この ボタンを おす だけ です。"
+                  }
+                },
+                {
+                  "en": "Sure! Which button do I press? This one?",
+                  "ja": "いいですよ！ どの ボタンを おせば いいですか？ これ？",
+                  "reply": {
+                    "en": "Yes, that one. Thank you!",
+                    "ja": "はい、それ です。ありがとう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Ready? We're all smiling!",
+                "ja": "じゅんび できた？ みんな にっこり してるよ！"
+              },
+              "answers": [
+                {
+                  "en": "Say cheese! Click!",
+                  "ja": "はい チーズ！ カシャ！",
+                  "reply": {
+                    "en": "Thank you so much! Let me see.",
+                    "ja": "ほんとうに ありがとう！ みせて。"
+                  }
+                },
+                {
+                  "en": "OK! One, two, three, cheese! Click!",
+                  "ja": "うん！ いち、に、さん、チーズ！ カシャ！",
+                  "reply": {
+                    "en": "Ha ha! What a fun photographer!",
+                    "ja": "あはは！ たのしい カメラマンさん！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a nice picture with the Clock Tower! Let's keep it forever!",
+            "ja": "とけいだいと すてきな しゃしんが とれたね！ ずっと たいせつに しよう！"
+          }
         }
       },
       "recap": {
@@ -10592,12 +13421,149 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが ウェイターの やくを するよ。ウェイターに Could we have the menu, please? で メニューを たのみ、I'd like ～, please. で ちゅうもん しよう。さいごに Could we have the check, please? で おかんじょうを たのもう",
-          "starterEn": "Let's pretend I'm your waiter. Good afternoon, and welcome to the River Fish Restaurant! Here's some water for you. How can I help you today?",
+          "starterEn": "Let's pretend I'm the waiter. Hello! Welcome to the fish restaurant. Here's your table by the window!",
           "targetExpressions": [
             "Could we have the menu, please?",
             "What would you like? ― I'd like the fish and chips, please.",
             "Could we have the check, please?"
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm the waiter. Hello! Welcome to the fish restaurant. Here's your table by the window!",
+                "ja": "ぼくは ウェイターって ことに しよう。こんにちは！ おさかな レストランへ ようこそ。まどぎわの おせき です！"
+              },
+              "answers": [
+                {
+                  "en": "Thank you. Could we have the menu, please?",
+                  "ja": "ありがとう。メニューを もらえますか？",
+                  "reply": {
+                    "en": "Of course. Here you are.",
+                    "ja": "もちろん。どうぞ。"
+                  }
+                },
+                {
+                  "en": "Wow, a river view! Could we have the menu, please?",
+                  "ja": "わあ、かわが みえる！ メニューを もらえますか？",
+                  "reply": {
+                    "en": "Sure! Here you are. Enjoy the view!",
+                    "ja": "はい！ どうぞ。けしきも たのしんで ください！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What would you like?",
+                "ja": "なにに なさいますか？"
+              },
+              "answers": [
+                {
+                  "en": "I'd like the fish and chips, please.",
+                  "ja": "フィッシュ・アンド・チップスを おねがいします。",
+                  "reply": {
+                    "en": "Great choice! Our fish and chips are nice and crispy.",
+                    "ja": "いい えらび！ うちの フィッシュ・アンド・チップスは カリカリ ですよ。"
+                  }
+                },
+                {
+                  "en": "I'd like the fish soup, please.",
+                  "ja": "フィッシュスープを おねがいします。",
+                  "reply": {
+                    "en": "Our fish soup is the best in town!",
+                    "ja": "うちの フィッシュスープは まちで いちばん ですよ！"
+                  }
+                },
+                {
+                  "en": "I'd like 〇〇, please.",
+                  "ja": "〇〇 を おねがいします。",
+                  "reply": {
+                    "en": "Coming right up!",
+                    "ja": "すぐに おもち します！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Would you like something to drink?",
+                "ja": "おのみものは いかがですか？"
+              },
+              "answers": [
+                {
+                  "en": "Yes. Orange juice, please.",
+                  "ja": "はい。オレンジジュースを おねがいします。",
+                  "reply": {
+                    "en": "One orange juice. Coming right up!",
+                    "ja": "オレンジジュースを 1つ。すぐ おもち します！"
+                  }
+                },
+                {
+                  "en": "No, thank you. Water is fine.",
+                  "ja": "いいえ、けっこう です。おみずで だいじょうぶ です。",
+                  "reply": {
+                    "en": "Sure. Here's some cold water.",
+                    "ja": "かしこまりました。つめたい おみずを どうぞ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're the waiter, and I'm the customer. I'm ready to order!",
+                "ja": "こんどは こうたい！ きみが ウェイターで、ぼくが おきゃくさん。ちゅうもん したいな！"
+              },
+              "answers": [
+                {
+                  "en": "What would you like?",
+                  "ja": "なにに なさいますか？",
+                  "reply": {
+                    "en": "I'd like the fish and chips and a big cookie, please!",
+                    "ja": "フィッシュ・アンド・チップスと おおきい クッキーを おねがいします！"
+                  }
+                },
+                {
+                  "en": "Hello! What would you like?",
+                  "ja": "こんにちは！ なにに なさいますか？",
+                  "reply": {
+                    "en": "I'd like the children's plate, please! With a cookie!",
+                    "ja": "こどもの プレートを おねがいします！ クッキーも つけて！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! I'm the waiter again. Did you enjoy your meal?",
+                "ja": "また こうたい！ ぼくが ウェイターに もどるね。おしょくじは いかが でしたか？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Could we have the check, please?",
+                  "ja": "はい！ おかんじょうを おねがい できますか？",
+                  "reply": {
+                    "en": "Of course. Here you are.",
+                    "ja": "もちろん。どうぞ。"
+                  }
+                },
+                {
+                  "en": "Yes, it was delicious! Could we have the check, please?",
+                  "ja": "はい、とても おいしかった です！ おかんじょうを おねがい できますか？",
+                  "reply": {
+                    "en": "Thank you! I'll bring it right away.",
+                    "ja": "ありがとう ございます！ すぐに おもち します。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thank you for coming! Please come again!",
+            "ja": "ごらいてん ありがとう ございました！ また きてね！"
+          }
         }
       },
       "recap": {
@@ -11104,12 +14070,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルが グリーンさんの やくを するよ。グリーンさん（ホテルに とまって いる りょこうしゃ）と エレベーターに のろう。Which floor are you going to? と きかれたら The fifth floor, please. で こたえて、こんどは じぶんから Which floor are you going to? と たずねて みよう",
-          "starterEn": "Let's pretend I'm Mr. Green, a traveler at the Seagull Hotel. Ding! Here's the elevator. Hello there! Which floor are you going to?",
+          "starterEn": "Let's pretend I'm Mr. Green, a traveler at the hotel. Ding! Here's the elevator. Which floor are you going to?",
           "targetExpressions": [
             "Which floor are you going to?",
             "The fifth floor, please. ― Sure. I'll press it for you.",
             "Could you hold the door, please? ― Of course. After you."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Mr. Green, a traveler at the hotel. Ding! Here's the elevator. Which floor are you going to?",
+                "ja": "ぼくは ホテルに とまって いる りょこうしゃの グリーンさんって ことに しよう。チン！ エレベーターが きたよ。なんがいに いきますか？"
+              },
+              "answers": [
+                {
+                  "en": "The fifth floor, please.",
+                  "ja": "5かいを おねがいします。",
+                  "reply": {
+                    "en": "Sure. I'll press it for you. Beep!",
+                    "ja": "いいですよ。おして あげますね。ピッ！"
+                  }
+                },
+                {
+                  "en": "The fifth floor, please. Thank you!",
+                  "ja": "5かいを おねがいします。ありがとう！",
+                  "reply": {
+                    "en": "You're welcome. Beep!",
+                    "ja": "どういたしまして。ピッ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh, someone is coming. It's Mrs. Brown with a big bag!",
+                "ja": "あっ、だれか くるよ。おおきな かばんを もった ブラウンさんだ！"
+              },
+              "answers": [
+                {
+                  "en": "Could you hold the door, please?",
+                  "ja": "ドアを おさえて もらえますか？",
+                  "reply": {
+                    "en": "Of course. After you, Mrs. Brown!",
+                    "ja": "もちろん。おさきに どうぞ、ブラウンさん！"
+                  }
+                },
+                {
+                  "en": "Wait! Could you hold the door, please?",
+                  "ja": "まって！ ドアを おさえて もらえますか？",
+                  "reply": {
+                    "en": "Sure! There, the door is open.",
+                    "ja": "いいですよ！ ほら、ドアは あいて います。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Mrs. Brown is in, too. Can you ask her where she's going?",
+                "ja": "ブラウンさんも のったね。どこへ いくか きいて くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Which floor are you going to?",
+                  "ja": "いいよ！ なんがいに いきますか？",
+                  "reply": {
+                    "en": "She says, The seventh floor, please.",
+                    "ja": "ブラウンさんは「7かいを おねがいします」だって。"
+                  }
+                },
+                {
+                  "en": "OK! Excuse me, which floor are you going to?",
+                  "ja": "うん！ すみません、なんがいに いきますか？",
+                  "reply": {
+                    "en": "She says, The seventh floor. Thank you!",
+                    "ja": "ブラウンさんは「7かいです。ありがとう！」だって。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Mr. Green, and I'm a new traveler. The fifth floor, please!",
+                "ja": "こんどは こうたい！ きみが グリーンさんで、ぼくが あたらしい りょこうしゃ。5かいを おねがいします！"
+              },
+              "answers": [
+                {
+                  "en": "Sure. I'll press it for you.",
+                  "ja": "いいですよ。おして あげますね。",
+                  "reply": {
+                    "en": "Thank you so much!",
+                    "ja": "ほんとうに ありがとう！"
+                  }
+                },
+                {
+                  "en": "Sure. I'll press it for you. Beep!",
+                  "ja": "いいですよ。おして あげますね。ピッ！",
+                  "reply": {
+                    "en": "Ha ha! Beep! Thank you!",
+                    "ja": "あはは！ ピッ！ ありがとう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh, a man with a luggage cart is coming. Could you hold the door, please?",
+                "ja": "あっ、にもつの カートを おした ひとが くるよ。ドアを おさえて もらえますか？"
+              },
+              "answers": [
+                {
+                  "en": "Of course. After you!",
+                  "ja": "もちろん。おさきに どうぞ！",
+                  "reply": {
+                    "en": "How kind! He's smiling at you.",
+                    "ja": "やさしいね！ その ひと、きみに にっこり してるよ。"
+                  }
+                },
+                {
+                  "en": "Of course. After you! Take your time.",
+                  "ja": "もちろん。おさきに どうぞ！ ゆっくりで いいですよ。",
+                  "reply": {
+                    "en": "He says, Thank you! You're very kind.",
+                    "ja": "その ひとは「ありがとう！ とても しんせつ ですね」だって。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Ding! Here's the fifth floor. Have a nice day!",
+            "ja": "チン！ 5かいに ついたよ。いい 1にちを！"
+          }
         }
       },
       "recap": {
@@ -11618,12 +14713,141 @@
         ],
         "aiTask": {
           "goalJa": "リコが はくぶつかんの スタッフの やくを するよ。はくぶつかんの スタッフに One adult and four children, please. Is there a family discount? で チケットを 買おう。見たい ものの ばしょも Where can we see ～? で たずねよう",
-          "starterEn": "Let's pretend I work at the City Museum. Good morning, and welcome! How many tickets would you like today?",
+          "starterEn": "Let's pretend I'm the museum staff at the ticket office. Hello! Welcome to the City Museum! How many tickets would you like?",
           "targetExpressions": [
             "One adult and four children, please. Is there a family discount?",
             "Yes, there is. A family ticket is thirty dollars.",
             "Where can we see the dinosaur? ― It's in the Science Center, on the second floor."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm the museum staff at the ticket office. Hello! Welcome to the City Museum! How many tickets would you like?",
+                "ja": "わたしは チケット うりばの はくぶつかんの スタッフって ことに しよう。こんにちは！ シティ・ミュージアムへ ようこそ！ チケットは なんまい ですか？"
+              },
+              "answers": [
+                {
+                  "en": "One adult and four children, please. Is there a family discount?",
+                  "ja": "おとな 1まいと こども 4まい おねがいします。かぞくの わりびきは ありますか？",
+                  "reply": {
+                    "en": "Yes, there is. A family ticket is thirty dollars.",
+                    "ja": "はい、あります。かぞく チケットは 30ドル です。"
+                  }
+                },
+                {
+                  "en": "One adult and four children, please.",
+                  "ja": "おとな 1まいと こども 4まい おねがいします。",
+                  "reply": {
+                    "en": "OK! We have a family ticket. It's thirty dollars.",
+                    "ja": "はい！ かぞく チケットが ありますよ。30ドル です。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Is a family ticket OK for you?",
+                "ja": "かぞく チケットで よろしい ですか？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, please! Here's thirty dollars.",
+                  "ja": "はい、おねがいします！ 30ドル です。",
+                  "reply": {
+                    "en": "Thank you! Here are your tickets.",
+                    "ja": "ありがとう ございます！ チケットを どうぞ。"
+                  }
+                },
+                {
+                  "en": "Yes! Here you are.",
+                  "ja": "はい！ どうぞ。",
+                  "reply": {
+                    "en": "Thank you! Here are your tickets. Have fun!",
+                    "ja": "ありがとう ございます！ チケットを どうぞ。たのしんで ください！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Do you have any questions?",
+                "ja": "なにか しつもんは ありますか？"
+              },
+              "answers": [
+                {
+                  "en": "Yes. Where can we see the dinosaur?",
+                  "ja": "はい。きょうりゅうは どこで みられますか？",
+                  "reply": {
+                    "en": "It's in the Science Center, on the second floor.",
+                    "ja": "かがくセンターの 2かい です。"
+                  }
+                },
+                {
+                  "en": "Yes! Where can we see the paintings?",
+                  "ja": "はい！ えは どこで みられますか？",
+                  "reply": {
+                    "en": "They're in the Art Room, on the first floor.",
+                    "ja": "1かいの びじゅつの へや です。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're the museum staff, and I'm a visitor. One adult and four children, please. Is there a family discount?",
+                "ja": "こんどは こうたい！ きみが はくぶつかんの スタッフで、わたしが おきゃくさん。おとな 1まいと こども 4まい おねがいします。かぞくの わりびきは ありますか？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, there is. A family ticket is thirty dollars.",
+                  "ja": "はい、あります。かぞく チケットは 30ドル です。",
+                  "reply": {
+                    "en": "Thirty dollars? That's perfect for us!",
+                    "ja": "30ドル？ わたしたちに ぴったり！"
+                  }
+                },
+                {
+                  "en": "Yes, there is. A family ticket is thirty dollars. Have fun!",
+                  "ja": "はい、あります。かぞく チケットは 30ドル です。たのしんで ください！",
+                  "reply": {
+                    "en": "Thank you! We will!",
+                    "ja": "ありがとう！ たのしみます！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Thank you! Where can we see the dinosaur?",
+                "ja": "ありがとう！ きょうりゅうは どこで みられますか？"
+              },
+              "answers": [
+                {
+                  "en": "It's in the Science Center, on the second floor.",
+                  "ja": "かがくセンターの 2かい です。",
+                  "reply": {
+                    "en": "The second floor! Let's go!",
+                    "ja": "2かい ですね！ いこう！"
+                  }
+                },
+                {
+                  "en": "It's in the Science Center, on the second floor. Enjoy!",
+                  "ja": "かがくセンターの 2かい です。たのしんで ください！",
+                  "reply": {
+                    "en": "Thank you! I can't wait to see it!",
+                    "ja": "ありがとう！ みるのが まちきれない！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's go see the dinosaur! Second floor, here we come!",
+            "ja": "きょうりゅうを みに いこう！ 2かいへ しゅっぱつ！"
+          }
         }
       },
       "recap": {
@@ -12116,12 +15340,173 @@
         ],
         "aiTask": {
           "goalJa": "キコが スカイの やくを するよ。スカイに まちでの 1日を 話そう。We visited ～. Then, we ～. After that, ～. Finally, ～. の じゅんばんで 4つ いじょう 話そう",
-          "starterEn": "Let's pretend I'm Skye. Every trip is a story! I flew over the city all day. What did you do in Brightwater today? Tell me in order!",
+          "starterEn": "Let's pretend I'm Skye. Every trip is a story! Tell me about your day!",
           "targetExpressions": [
             "We visited the Clock Tower. Then, we took a boat on the river.",
             "What did you do after that? ― After that, we had lunch by the river.",
             "Finally, we went to the City Museum. It was a wonderful day!"
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Skye. Every trip is a story! Tell me about your day!",
+                "ja": "わたしは スカイって ことに しよう。たびは どれも 1つの ものがたり！ きょうの こと、おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "We visited the Clock Tower. Then, we took a boat on the river.",
+                  "ja": "とけいだいに いったよ。それから、かわで ボートに のったの。",
+                  "reply": {
+                    "en": "A boat on the river! How fun!",
+                    "ja": "かわで ボート！ たのしそう！"
+                  }
+                },
+                {
+                  "en": "First, we visited the Clock Tower. Then, we took a boat on the river.",
+                  "ja": "まず、とけいだいに いったよ。それから、かわで ボートに のったの。",
+                  "reply": {
+                    "en": "The Clock Tower and a boat! Wonderful!",
+                    "ja": "とけいだいと ボート！ すてき！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What did you do after that?",
+                "ja": "その あとは なにを したの？"
+              },
+              "answers": [
+                {
+                  "en": "After that, we had lunch by the river.",
+                  "ja": "その あと、かわの そばで おひるごはんを たべたよ。",
+                  "reply": {
+                    "en": "Lunch by the river! That sounds lovely.",
+                    "ja": "かわの そばで おひるごはん！ すてきね。"
+                  }
+                },
+                {
+                  "en": "After that, we had lunch by the river. The fish and chips were great!",
+                  "ja": "その あと、かわの そばで おひるごはんを たべたよ。フィッシュ・アンド・チップスが おいしかった！",
+                  "reply": {
+                    "en": "Yum! I love fish and chips, too.",
+                    "ja": "おいしそう！ わたしも フィッシュ・アンド・チップスが すき。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And what did you do after lunch?",
+                "ja": "それで、おひるごはんの あとは なにを したの？"
+              },
+              "answers": [
+                {
+                  "en": "Finally, we went to the City Museum. It was a wonderful day!",
+                  "ja": "さいごに、シティ・ミュージアムに いったよ。すてきな 1にち だった！",
+                  "reply": {
+                    "en": "What a wonderful day!",
+                    "ja": "ほんとうに すてきな 1にち！"
+                  }
+                },
+                {
+                  "en": "Finally, we went to the City Museum. We saw a big dinosaur!",
+                  "ja": "さいごに、シティ・ミュージアムに いったよ。おおきな きょうりゅうを みたの！",
+                  "reply": {
+                    "en": "A dinosaur? How exciting!",
+                    "ja": "きょうりゅう？ わくわく するね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What was your favorite part of the day?",
+                "ja": "きょう いちばん すきだった ところは どこ？"
+              },
+              "answers": [
+                {
+                  "en": "The boat ride was my favorite.",
+                  "ja": "ボートに のったのが いちばん すきだった。",
+                  "reply": {
+                    "en": "I love boats, too! The river is so pretty.",
+                    "ja": "わたしも ボートが すき！ かわが とても きれい だもの。"
+                  }
+                },
+                {
+                  "en": "The dinosaur was my favorite!",
+                  "ja": "きょうりゅうが いちばん すきだった！",
+                  "reply": {
+                    "en": "Dinosaurs are so cool!",
+                    "ja": "きょうりゅうって かっこいいよね！"
+                  }
+                },
+                {
+                  "en": "My favorite part was 〇〇.",
+                  "ja": "いちばん すきだったのは 〇〇。",
+                  "reply": {
+                    "en": "Nice! Thank you for telling me.",
+                    "ja": "いいね！ おしえて くれて ありがとう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Skye, and I'm the traveler. We visited the Clock Tower and took a boat!",
+                "ja": "こんどは こうたい！ きみが スカイで、わたしが りょこうしゃ。とけいだいに いって、ボートに のったの！"
+              },
+              "answers": [
+                {
+                  "en": "Wow! What did you do after that?",
+                  "ja": "わあ！ その あとは なにを したの？",
+                  "reply": {
+                    "en": "After that, we had lunch by the river!",
+                    "ja": "その あと、かわの そばで おひるごはんを たべたの！"
+                  }
+                },
+                {
+                  "en": "How fun! What did you do after that?",
+                  "ja": "たのしそう！ その あとは なにを したの？",
+                  "reply": {
+                    "en": "We had fish and chips by the river!",
+                    "ja": "かわの そばで フィッシュ・アンド・チップスを たべたの！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! I'm Skye again. Here is your fifth stamp!",
+                "ja": "また こうたい！ わたしが スカイに もどるね。はい、5つめの スタンプよ！"
+              },
+              "answers": [
+                {
+                  "en": "Thank you! It was a wonderful day!",
+                  "ja": "ありがとう！ すてきな 1にち だった！",
+                  "reply": {
+                    "en": "Stamp! Every trip is a story!",
+                    "ja": "ポン！ たびは どれも 1つの ものがたり！"
+                  }
+                },
+                {
+                  "en": "Yay! Our fifth stamp! Thank you!",
+                  "ja": "やったあ！ 5つめの スタンプ！ ありがとう！",
+                  "reply": {
+                    "en": "You're welcome! Only one more to go!",
+                    "ja": "どういたしまして！ あと 1つ だけね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "You told your day in order. First, then, after that, finally. Wonderful!",
+            "ja": "じゅんばんどおりに はなせたね。まず、それから、その あと、さいごに。すばらしい！"
+          }
         }
       },
       "recap": {
@@ -12614,12 +15999,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが リーさんの やくを するよ。リーさん（フロント）に メールの つもりで はなしかけよう。I'm writing to ask about the airport bus. で はじめて、バスの じかんを たずねよう。ほんとうの なまえや じゅうしょは いわなくて いいよ（ものがたりの なまえで いいよ）",
-          "starterEn": "Let's pretend I'm Mr. Lee at the front desk of the Seagull Hotel. Hello! I just got your message. How can I help you?",
+          "starterEn": "Let's pretend I'm Mr. Lee at the front desk. Ding! A new email! Can you read it to me?",
           "targetExpressions": [
             "I'm writing to ask about the airport bus.",
             "Could you tell me what time the bus leaves?",
             "We look forward to hearing from you."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Mr. Lee at the front desk. Ding! A new email! Can you read it to me?",
+                "ja": "ぼくは フロントの リーさんって ことに しよう。ピロン！ あたらしい メールだ！ よんで くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Dear Front Desk, I'm writing to ask about the airport bus.",
+                  "ja": "いいよ！ フロントの みなさまへ。くうこうバスに ついて おききしたくて メールを かいて います。",
+                  "reply": {
+                    "en": "The airport bus. I see!",
+                    "ja": "くうこうバス ですね。なるほど！"
+                  }
+                },
+                {
+                  "en": "OK! Dear Mr. Lee, I'm writing to ask about the airport bus.",
+                  "ja": "うん！ リーさまへ。くうこうバスに ついて おききしたくて メールを かいて います。",
+                  "reply": {
+                    "en": "Oh, it's for me! The airport bus. I see.",
+                    "ja": "あっ、ぼくあて だね！ くうこうバス ですね。なるほど。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What would you like to know about the bus?",
+                "ja": "バスの なにが しりたい ですか？"
+              },
+              "answers": [
+                {
+                  "en": "Could you tell me what time the bus leaves?",
+                  "ja": "バスが なんじに でるか おしえて いただけますか？",
+                  "reply": {
+                    "en": "Good question! Let me check the schedule.",
+                    "ja": "いい しつもん！ じこくひょうを みて みますね。"
+                  }
+                },
+                {
+                  "en": "Could you tell me what time the bus leaves? We're in the Clock Tower room.",
+                  "ja": "バスが なんじに でるか おしえて いただけますか？ とけいだいが みえる へや です。",
+                  "reply": {
+                    "en": "The Clock Tower room. Got it! Let me check.",
+                    "ja": "とけいだいが みえる おへや ですね。わかりました！ しらべますね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Is that the end of your email?",
+                "ja": "メールは それで おわり ですか？"
+              },
+              "answers": [
+                {
+                  "en": "No. We look forward to hearing from you.",
+                  "ja": "いいえ。おへんじを たのしみに して います。",
+                  "reply": {
+                    "en": "What a polite ending!",
+                    "ja": "とても ていねいな おわりかた！"
+                  }
+                },
+                {
+                  "en": "Not yet! We look forward to hearing from you. Thank you!",
+                  "ja": "まだ です！ おへんじを たのしみに して います。よろしく おねがいします！",
+                  "reply": {
+                    "en": "Very polite! I'll reply soon.",
+                    "ja": "とても ていねい！ すぐに おへんじ しますね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Ding! Here's my reply. The bus leaves at seven fifteen. Can you read it back?",
+                "ja": "ピロン！ ぼくの へんじ だよ。バスは 7じ15ふんに でます。よみあげて くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure. The bus leaves at seven fifteen.",
+                  "ja": "いいよ。バスは 7じ15ふんに でます。",
+                  "reply": {
+                    "en": "That's right! Don't be late.",
+                    "ja": "そのとおり！ おくれないでね。"
+                  }
+                },
+                {
+                  "en": "Yes! The bus leaves at seven fifteen in the morning.",
+                  "ja": "うん！ バスは あさの 7じ15ふんに でます。",
+                  "reply": {
+                    "en": "Yes, in the morning! Set your alarm.",
+                    "ja": "そう、あさ だよ！ めざましを かけてね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Your email has no home address in it. Is that OK?",
+                "ja": "きみの メールには いえの じゅうしょが ないね。それで だいじょうぶ？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, it's OK. Our room number is enough.",
+                  "ja": "うん、だいじょうぶ。へやの ばんごうで じゅうぶん だよ。",
+                  "reply": {
+                    "en": "That's right! Stay safe with your emails.",
+                    "ja": "そのとおり！ メールでは あんぜんに きを つけてね。"
+                  }
+                },
+                {
+                  "en": "Yes! We don't need to write it.",
+                  "ja": "うん！ かく ひつようは ないよ。",
+                  "reply": {
+                    "en": "Exactly! Your room number is all I need.",
+                    "ja": "そのとおり！ へやの ばんごう だけで じゅうぶん だよ。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Seven fifteen! Don't be late for the airport bus!",
+            "ja": "7じ15ふん！ くうこうバスに おくれないでね！"
+          }
         }
       },
       "recap": {
@@ -13132,12 +16646,149 @@
         ],
         "aiTask": {
           "goalJa": "ハルが ツアー ガイドの やくを するよ。ツアー ガイドに パンフレットの ツアーに ついて きかれたら、I'd choose ～ because ～. で えらんだ ツアーと りゆうを 言おう",
-          "starterEn": "Let's pretend I'm a tour guide. Hello, visitors! Here's our brochure with three afternoon tours. Which one sounds fun to you, and why?",
+          "starterEn": "Let's pretend I'm the tour guide. Welcome! Here's our brochure. We have three tours. Which tour would you choose?",
           "targetExpressions": [
             "Read the brochure. Which tour would you choose?",
             "I'd choose the River Boat Tour because I love boats.",
             "How long is the Castle Walk? ― It takes about two hours."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm the tour guide. Welcome! Here's our brochure. We have three tours. Which tour would you choose?",
+                "ja": "ぼくは ツアー ガイドって ことに しよう。ようこそ！ これが パンフレット です。ツアーは 3つ あります。どの ツアーを えらぶ？"
+              },
+              "answers": [
+                {
+                  "en": "I'd choose the River Boat Tour because I love boats.",
+                  "ja": "ボートが だいすき だから、かわの ボート ツアーを えらぶよ。",
+                  "reply": {
+                    "en": "Great choice! You can see the whole town from the river.",
+                    "ja": "いい えらび！ かわから まちじゅうが みえるよ。"
+                  }
+                },
+                {
+                  "en": "I'd choose the Castle Walk because I love castles.",
+                  "ja": "おしろが だいすき だから、おしろ ウォークを えらぶよ。",
+                  "reply": {
+                    "en": "Nice! The castle is on top of the hill.",
+                    "ja": "いいね！ おしろは おかの うえに あるんだ。"
+                  }
+                },
+                {
+                  "en": "I'd choose the Market Food Tour because I love fish soup.",
+                  "ja": "フィッシュスープが だいすき だから、いちばの たべもの ツアーを えらぶよ。",
+                  "reply": {
+                    "en": "Yum! The food stalls are so much fun.",
+                    "ja": "おいしそう！ やたいは すごく たのしいよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Do you have any questions about the tours?",
+                "ja": "ツアーに ついて しつもんは ある？"
+              },
+              "answers": [
+                {
+                  "en": "Yes. How long is the Castle Walk?",
+                  "ja": "うん。おしろ ウォークは どのくらい かかるの？",
+                  "reply": {
+                    "en": "It takes about two hours. The view from the top is the best in town!",
+                    "ja": "やく 2じかん だよ。てっぺんからの ながめは まちで いちばん！"
+                  }
+                },
+                {
+                  "en": "Yes! How long is the River Boat Tour?",
+                  "ja": "うん！ かわの ボート ツアーは どのくらい かかるの？",
+                  "reply": {
+                    "en": "It takes about one hour. You can see the whole city!",
+                    "ja": "やく 1じかん だよ。まちじゅうが みえるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's a fun fact. At the top of the castle, there's a great viewpoint. Do you like high places?",
+                "ja": "おもしろい はなしが あるよ。おしろの てっぺんには けしきが よく みえる ばしょが あるんだ。たかい ところは すき？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I love high places.",
+                  "ja": "うん！ たかい ところ だいすき。",
+                  "reply": {
+                    "en": "Then you'll love the view!",
+                    "ja": "それなら きっと ながめが きに いるよ！"
+                  }
+                },
+                {
+                  "en": "Not really. They're a little scary.",
+                  "ja": "あまり。ちょっと こわいんだ。",
+                  "reply": {
+                    "en": "That's OK. There are walls, so it's safe.",
+                    "ja": "だいじょうぶ。かべが あるから あんぜん だよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're the tour guide, and I'm the traveler. Hello! What do you say first?",
+                "ja": "こんどは こうたい！ きみが ツアー ガイドで、ぼくが りょこうしゃ。こんにちは！ さいしょに なんて いう？"
+              },
+              "answers": [
+                {
+                  "en": "Welcome! Read the brochure. Which tour would you choose?",
+                  "ja": "ようこそ！ パンフレットを よんで ください。どの ツアーを えらびますか？",
+                  "reply": {
+                    "en": "Let me see. I'd choose the Market Food Tour because I love food!",
+                    "ja": "えーと。たべものが だいすき だから、いちばの たべもの ツアーに する！"
+                  }
+                },
+                {
+                  "en": "Hello! Read the brochure. Which tour would you choose?",
+                  "ja": "こんにちは！ パンフレットを よんで ください。どの ツアーを えらびますか？",
+                  "reply": {
+                    "en": "I'd choose the Castle Walk because I love old castles.",
+                    "ja": "ふるい おしろが だいすき だから、おしろ ウォークに する。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Wait, how long is the Castle Walk?",
+                "ja": "まって、おしろ ウォークは どのくらい かかるの？"
+              },
+              "answers": [
+                {
+                  "en": "It takes about two hours.",
+                  "ja": "やく 2じかん です。",
+                  "reply": {
+                    "en": "Two hours? That's a long walk! Thank you!",
+                    "ja": "2じかん？ ながい さんぽ だね！ ありがとう！"
+                  }
+                },
+                {
+                  "en": "It takes about two hours. The view from the top is great!",
+                  "ja": "やく 2じかん です。てっぺんからの ながめが すばらしい ですよ！",
+                  "reply": {
+                    "en": "A great view? I can't wait!",
+                    "ja": "すばらしい ながめ？ まちきれない！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Great guiding! Let's vote on our tour together!",
+            "ja": "すてきな ガイド だったよ！ みんなで ツアーを きめよう！"
+          }
         }
       },
       "recap": {
@@ -13650,12 +17301,157 @@
         ],
         "aiTask": {
           "goalJa": "リコが スカイの やくを するよ。スカイに りょこうきを 読んで きかせよう。On the first day, ～. The best part was ～. の かたちで 話そう。ほんとうの なまえや じゅうしょは いわなくて いいよ（ものがたりの なまえで いいよ）",
-          "starterEn": "Let's pretend I'm Skye. Every trip is a story! I love reading travel journals. What did you write on your first page?",
+          "starterEn": "Let's pretend I'm Skye. I love travel journals! Will you read yours to me?",
           "targetExpressions": [
             "On the first day, we visited the market. The best part was the boat ride.",
             "On the second day, we went to the museum. I was surprised by the dinosaur.",
             "Next time, I want to visit the castle again."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Skye. I love travel journals! Will you read yours to me?",
+                "ja": "わたしは スカイって ことに しよう。りょこうきって だいすき！ きみのを よんで くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! On the first day, we visited the market. The best part was the boat ride.",
+                  "ja": "いいよ！ 1にちめは いちばに いったよ。いちばん よかったのは ボートに のった こと。",
+                  "reply": {
+                    "en": "The boat ride! I love boats, too.",
+                    "ja": "ボート！ わたしも ボートが だいすき。"
+                  }
+                },
+                {
+                  "en": "Of course! On the first day, we visited the market. The fish smelled so good!",
+                  "ja": "もちろん！ 1にちめは いちばに いったよ。おさかなが すごく いい におい だったの！",
+                  "reply": {
+                    "en": "Yum! Markets are so much fun.",
+                    "ja": "おいしそう！ いちばって すごく たのしいよね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What happened on the second day?",
+                "ja": "ふつかめは どう だったの？"
+              },
+              "answers": [
+                {
+                  "en": "On the second day, we went to the museum. I was surprised by the dinosaur.",
+                  "ja": "ふつかめは はくぶつかんに いったよ。きょうりゅうに びっくり したの。",
+                  "reply": {
+                    "en": "Surprised? It must be really big!",
+                    "ja": "びっくり したの？ きっと すごく おおきいのね！"
+                  }
+                },
+                {
+                  "en": "On the second day, we went to the museum. The dinosaur was so big!",
+                  "ja": "ふつかめは はくぶつかんに いったよ。きょうりゅうが すごく おおきかった！",
+                  "reply": {
+                    "en": "So big? I want to see it, too!",
+                    "ja": "そんなに おおきいの？ わたしも みたい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Did you draw pictures in your journal, too?",
+                "ja": "りょこうきに えも かいたの？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I drew the dinosaur.",
+                  "ja": "うん！ きょうりゅうを かいたよ。",
+                  "reply": {
+                    "en": "Wow! What a cool drawing!",
+                    "ja": "わあ！ かっこいい え！"
+                  }
+                },
+                {
+                  "en": "Yes, and I put stickers in it.",
+                  "ja": "うん、それに シールも はったよ。",
+                  "reply": {
+                    "en": "Stickers make journals so colorful!",
+                    "ja": "シールが あると りょこうきが カラフルに なるね！"
+                  }
+                },
+                {
+                  "en": "No, but I wrote a lot.",
+                  "ja": "ううん、でも たくさん かいたよ。",
+                  "reply": {
+                    "en": "Writing a lot is great, too!",
+                    "ja": "たくさん かくのも すてき！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What do you want to do next time?",
+                "ja": "つぎは なにを したい？"
+              },
+              "answers": [
+                {
+                  "en": "Next time, I want to visit the castle again.",
+                  "ja": "つぎは、また おしろに いきたいな。",
+                  "reply": {
+                    "en": "The castle again! The view is amazing.",
+                    "ja": "また おしろ！ ながめが すばらしい もんね。"
+                  }
+                },
+                {
+                  "en": "Next time, I want to ride the river boat again.",
+                  "ja": "つぎは、また かわの ボートに のりたいな。",
+                  "reply": {
+                    "en": "Me too! Let's ride it together.",
+                    "ja": "わたしも！ いっしょに のろうね。"
+                  }
+                },
+                {
+                  "en": "Next time, I want to 〇〇.",
+                  "ja": "つぎは、〇〇 したいな。",
+                  "reply": {
+                    "en": "That sounds fun! I hope you can.",
+                    "ja": "たのしそう！ できると いいね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Do you write your home address in your journal, too?",
+                "ja": "りょこうきには いえの じゅうしょも かくの？"
+              },
+              "answers": [
+                {
+                  "en": "No. I just write what I did and how I felt.",
+                  "ja": "ううん。した ことと かんじた ことだけ かくよ。",
+                  "reply": {
+                    "en": "That's right! Your feelings are the best part.",
+                    "ja": "そのとおり！ きもちが いちばん だいじな ところ だね。"
+                  }
+                },
+                {
+                  "en": "No, I don't need to.",
+                  "ja": "ううん、かかなくて いいの。",
+                  "reply": {
+                    "en": "Right! Just write about your trip.",
+                    "ja": "そうね！ たびの ことだけ かけば いいの。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a wonderful journal! Read it again at home!",
+            "ja": "すてきな りょこうき！ おうちで また よんでね！"
+          }
         }
       },
       "recap": {
@@ -14166,12 +17962,173 @@
         ],
         "aiTask": {
           "goalJa": "キコが 空港の スタッフの やくを するよ。空港の スタッフに Would you mind helping us? Do you know where the check-in counter is? で たのもう。この ワールドで ならった たのみかた（Could I ～? / Could you ～? など）を できるだけ たくさん つかおう",
-          "starterEn": "Let's pretend I work at Brightwater Airport. Good morning, and welcome! It's a busy day today. Can I help you with something?",
+          "starterEn": "Let's pretend I'm the airport staff. Hello! Can I help you?",
           "targetExpressions": [
             "Would you mind helping us? Do you know where the check-in counter is?",
             "Not at all. It's next to the gift shop.",
             "Could I have a window seat, please? ― Certainly."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm the airport staff. Hello! Can I help you?",
+                "ja": "わたしは くうこうの スタッフって ことに しよう。こんにちは！ なにか おこまり ですか？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, please. Would you mind helping us? Do you know where the check-in counter is?",
+                  "ja": "はい、おねがいします。てつだって いただけますか？ チェックイン カウンターが どこか しって いますか？",
+                  "reply": {
+                    "en": "Not at all. It's next to the gift shop.",
+                    "ja": "もちろん。おみやげやさんの となり ですよ。"
+                  }
+                },
+                {
+                  "en": "Excuse me. Would you mind helping us? Do you know where the check-in counter is?",
+                  "ja": "すみません。てつだって いただけますか？ チェックイン カウンターが どこか しって いますか？",
+                  "reply": {
+                    "en": "Not at all! It's next to the gift shop, over there.",
+                    "ja": "もちろん！ あそこの おみやげやさんの となり ですよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can you see the gift shop?",
+                "ja": "おみやげやさんが みえる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! It's over there.",
+                  "ja": "うん！ あそこ だね。",
+                  "reply": {
+                    "en": "That's right! The counter is next to it.",
+                    "ja": "そのとおり！ カウンターは その となりよ。"
+                  }
+                },
+                {
+                  "en": "Yes, I see it! Thank you so much!",
+                  "ja": "うん、みえた！ ほんとうに ありがとう！",
+                  "reply": {
+                    "en": "You're welcome! Have a safe trip.",
+                    "ja": "どういたしまして！ きを つけてね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're the staff, and I'm a traveler. Would you mind helping me? Where's the check-in counter?",
+                "ja": "こんどは こうたい！ きみが スタッフで、わたしが りょこうしゃ。てつだって いただけますか？ チェックイン カウンターは どこ ですか？"
+              },
+              "answers": [
+                {
+                  "en": "Not at all. It's next to the gift shop.",
+                  "ja": "もちろん。おみやげやさんの となり です。",
+                  "reply": {
+                    "en": "Thank you so much!",
+                    "ja": "ほんとうに ありがとう！"
+                  }
+                },
+                {
+                  "en": "Not at all. It's next to the gift shop. Have a nice trip!",
+                  "ja": "もちろん。おみやげやさんの となり です。よい たびを！",
+                  "reply": {
+                    "en": "Thank you! You're very kind.",
+                    "ja": "ありがとう！ とても しんせつ ですね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! Now I'm the check-in clerk. Good morning! Do you have a seat request?",
+                "ja": "また こうたい！ こんどは わたしが チェックインの かかりの ひと。おはようございます！ せきの ごきぼうは ありますか？"
+              },
+              "answers": [
+                {
+                  "en": "Yes. Could I have a window seat, please?",
+                  "ja": "はい。まどがわの せきに して もらえますか？",
+                  "reply": {
+                    "en": "Certainly. Here you are.",
+                    "ja": "かしこまりました。どうぞ。"
+                  }
+                },
+                {
+                  "en": "Yes! Could I have a window seat, please? I want to see Brightwater from the sky.",
+                  "ja": "はい！ まどがわの せきに して もらえますか？ そらから ブライトウォーターを みたいんです。",
+                  "reply": {
+                    "en": "Certainly. Here's your boarding pass. Enjoy the view!",
+                    "ja": "かしこまりました。とうじょうけん です。けしきを たのしんで ください！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you're the clerk! Could I have a window seat, please?",
+                "ja": "こんどは きみが かかりの ひと！ まどがわの せきに して もらえますか？"
+              },
+              "answers": [
+                {
+                  "en": "Certainly. Here you are.",
+                  "ja": "かしこまりました。どうぞ。",
+                  "reply": {
+                    "en": "Thank you! A window seat!",
+                    "ja": "ありがとう！ まどがわの せき！"
+                  }
+                },
+                {
+                  "en": "Certainly. Here's your boarding pass.",
+                  "ja": "かしこまりました。とうじょうけん です。",
+                  "reply": {
+                    "en": "Thank you! I'll wave to Brightwater from the window.",
+                    "ja": "ありがとう！ まどから ブライトウォーターに てを ふるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "We still have some time. Let's buy a souvenir for Skye! What should we buy?",
+                "ja": "まだ じかんが あるね。スカイに おみやげを かおう！ なにを かう？"
+              },
+              "answers": [
+                {
+                  "en": "Let's buy a postcard for Skye.",
+                  "ja": "スカイに えはがきを かおう。",
+                  "reply": {
+                    "en": "Great idea! She can put it on her wall.",
+                    "ja": "いい かんがえ！ かべに かざれるね。"
+                  }
+                },
+                {
+                  "en": "Let's buy a keychain with wings!",
+                  "ja": "つばさの キーホルダーを かおう！",
+                  "reply": {
+                    "en": "Wings for Skye! She'll love it!",
+                    "ja": "スカイに つばさ！ きっと よろこぶよ！"
+                  }
+                },
+                {
+                  "en": "Let's buy 〇〇.",
+                  "ja": "〇〇 を かおう。",
+                  "reply": {
+                    "en": "Nice! Skye will be so happy.",
+                    "ja": "いいね！ スカイ、すごく よろこぶよ。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a great trip! Let's go home and tell everyone!",
+            "ja": "すてきな たびだったね！ かえって みんなに はなそう！"
+          }
         }
       },
       "recap": {
@@ -14689,12 +18646,173 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが スカイの やくを するよ。スカイに たびの かんそうを きかれたら Traveling is the best way to learn! を つかって こたえよう。たびで いちばん やくに たった ていねいな たのみかたも 1つ 言おう",
-          "starterEn": "Let's pretend I'm Skye. Every trip is a story! Welcome home to the Airport of Wings! What was your favorite part of the trip? What did you learn?",
+          "starterEn": "Let's pretend I'm Skye. Welcome to the Travel Talk Show on the observation deck! Are you ready?",
           "targetExpressions": [
             "Traveling is the best way to learn!",
             "Congratulations! Here is your sixth stamp!",
             "Look! The stamps make a picture of a big building! ― It has a round roof!"
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Skye. Welcome to the Travel Talk Show on the observation deck! Are you ready?",
+                "ja": "ぼくは スカイって ことに しよう。てんぼう デッキの たびの トークショーへ ようこそ！ じゅんびは いい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I'm ready!",
+                  "ja": "うん！ じゅんび できたよ！",
+                  "reply": {
+                    "en": "Wonderful! Here's the microphone.",
+                    "ja": "すばらしい！ はい、マイク。"
+                  }
+                },
+                {
+                  "en": "Yes! Let's start the show!",
+                  "ja": "うん！ ショーを はじめよう！",
+                  "reply": {
+                    "en": "OK! Here's the microphone.",
+                    "ja": "よし！ はい、マイク。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Every trip is a story! What do you think about traveling?",
+                "ja": "たびは どれも 1つの ものがたり！ たびの こと、どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "Traveling is the best way to learn!",
+                  "ja": "たびは いちばん いい まなびかた だよ！",
+                  "reply": {
+                    "en": "I think so, too! You learn something new every day.",
+                    "ja": "わたしも そう おもう！ まいにち あたらしい ことを まなべるね。"
+                  }
+                },
+                {
+                  "en": "I think traveling is the best way to learn!",
+                  "ja": "たびは いちばん いい まなびかた だと おもう！",
+                  "reply": {
+                    "en": "Me too! Every trip teaches us something.",
+                    "ja": "わたしも！ どの たびも なにかを おしえて くれるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Which polite request helped you the most on our trip?",
+                "ja": "たびで いちばん やくに たった ていねいな たのみかたは どれ？"
+              },
+              "answers": [
+                {
+                  "en": "Could you take our picture? We got a great photo!",
+                  "ja": "「しゃしんを とって もらえますか？」 すてきな しゃしんが とれたよ！",
+                  "reply": {
+                    "en": "Yes! The Clock Tower picture is my favorite.",
+                    "ja": "そう！ とけいだいの しゃしんは わたしの おきにいり！"
+                  }
+                },
+                {
+                  "en": "Could we have the menu, please? I used it at lunch.",
+                  "ja": "「メニューを もらえますか？」 おひるごはんの ときに つかったよ。",
+                  "reply": {
+                    "en": "The fish restaurant! That was delicious.",
+                    "ja": "おさかな レストラン！ おいしかったね。"
+                  }
+                },
+                {
+                  "en": "Could you give us a different room instead? It helped on a hot night.",
+                  "ja": "「かわりに ちがう へやに して もらえますか？」 あつい よるに たすかったよ。",
+                  "reply": {
+                    "en": "Yes! And we got a view of the Clock Tower!",
+                    "ja": "そう！ それに とけいだいが みえる へやに なったね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Skye, and I'm the traveler. I'm ready for my last stamp!",
+                "ja": "こんどは こうたい！ きみが スカイで、ぼくが りょこうしゃ。さいごの スタンプ、まってるよ！"
+              },
+              "answers": [
+                {
+                  "en": "Congratulations! Here is your sixth stamp!",
+                  "ja": "おめでとう！ はい、6つめの スタンプ！",
+                  "reply": {
+                    "en": "Thank you, Skye! Six stamps!",
+                    "ja": "ありがとう、スカイ！ スタンプ 6つ！"
+                  }
+                },
+                {
+                  "en": "Congratulations! Here is your sixth stamp! You did it!",
+                  "ja": "おめでとう！ はい、6つめの スタンプ！ やったね！",
+                  "reply": {
+                    "en": "Hooray! Thank you, Skye!",
+                    "ja": "やったあ！ ありがとう、スカイ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at all six stamps together. What do you see?",
+                "ja": "6つの スタンプを ならべて みて。なにが みえる？"
+              },
+              "answers": [
+                {
+                  "en": "Look! The stamps make a picture of a big building!",
+                  "ja": "みて！ スタンプが おおきな たてものの えに なってる！",
+                  "reply": {
+                    "en": "Yes! A big, beautiful building!",
+                    "ja": "そう！ おおきくて きれいな たてもの！"
+                  }
+                },
+                {
+                  "en": "Wow! Look! The stamps make a picture of a big building!",
+                  "ja": "わあ！ みて！ スタンプが おおきな たてものの えに なってる！",
+                  "reply": {
+                    "en": "Wow, you're right! What a surprise!",
+                    "ja": "わあ、ほんとだ！ びっくり！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What does its roof look like?",
+                "ja": "やねは どんな かたち？"
+              },
+              "answers": [
+                {
+                  "en": "It has a round roof!",
+                  "ja": "まるい やねが ある！",
+                  "reply": {
+                    "en": "That's right! It's the Hall of Wisdom!",
+                    "ja": "そのとおり！ ちえの やかただよ！"
+                  }
+                },
+                {
+                  "en": "It has a round roof! Is it the Hall of Wisdom?",
+                  "ja": "まるい やねが ある！ ちえの やかた かな？",
+                  "reply": {
+                    "en": "Yes, it is! The Hall of Wisdom is waiting for you!",
+                    "ja": "そう！ ちえの やかたが みんなを まってるよ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Traveling is the best way to learn! Let's go to the Hall of Wisdom together!",
+            "ja": "たびは いちばん いい まなびかた！ いっしょに ちえの やかたへ いこう！"
+          }
         }
       },
       "recap": {

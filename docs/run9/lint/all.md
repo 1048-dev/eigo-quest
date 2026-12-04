@@ -2,8 +2,8 @@
 
 - 日付: 2026-12-04
 - はんい: レッスン 1〜1200 ＋ としょかん ＋ 力だめし ＋ アプリの 文字（src・worksheets。フレーズブックだけ）（`npm run english:lint --`）
-- しらべた 文字列: 183733（1675 ユニット）
-- 結果: **error 0 / warn 477 / info 506**
+- しらべた 文字列: 186349（1675 ユニット）
+- 結果: **error 0 / warn 477 / info 555**
 
 ルールの いみは docs/english-style-guide.md §11。
 
@@ -13,7 +13,7 @@
 | contraction | 0 | 0 | 84 |
 | grammar-habit | 0 | 4 | 0 |
 | inconsistent-form | 0 | 31 | 0 |
-| lets-overuse | 0 | 0 | 239 |
+| lets-overuse | 0 | 0 | 288 |
 | near-duplicate | 0 | 0 | 33 |
 | please-command | 0 | 0 | 16 |
 | punctuation | 0 | 325 | 0 |
@@ -1105,6 +1105,7 @@
   > Desert. A very, very dry place. Lots of sun, very little rain. Desert!
 - **info** stiff-phrase `teacher.segments[2].subtitleEn` — "very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
   > Desert. A very, very dry place. Lots of sun, very little rain. Desert!
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
 ### L0938 — Cactus Secrets
 - **warn** grammar-habit `teacherScript` — "a rain" → uncountable: no a/an (some ~ / a piece of ~) (teacher script: intentional?)  
@@ -1125,6 +1126,7 @@
 ### L0949 — Half, a Quarter, Thirty Percent
 - **info** stiff-phrase `teacherScript` — "very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
   > Hello, everyone! Last time, we said, There are twice as many camels as horses. Today, Dr. Mira draws a big circle on the whiteboard and cut…
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L0954 — How Much Water Do We Use?
 - **info** uk-word `teacherScript` — "toilet" → bathroom / restroom  
@@ -1133,15 +1135,19 @@
   > Flush. Push the button, and the toilet water goes whoosh! Flush!
 - **info** uk-word `teacher.segments[5].subtitleEn` — "toilet" → bathroom / restroom  
   > Flush. Push the button, and the toilet water goes whoosh! Flush!
+- **info** lets-overuse `(lesson)` — 10 "Let's" in one lesson (aim ≤ 3)
 
 ### L0956 — A Desert Story
 - **info** contraction `conversation.lines[6].en` — "What is" → "what's"?
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
 
 ### L0962 — Inside the Earth
 - **info** contraction `conversation.lines[2].en` — "What is" → "what's"?
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L0963 — When a Volcano Erupts
 - **info** contraction `conversation.lines[2].en` — "What is" → "what's"?
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L0965 — Earth Science Show
 - **info** stiff-phrase `teacherScript` — "very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
@@ -1150,31 +1156,38 @@
   > It's B! Very, very slowly. Only a few centimeters a year. Bravo!
 - **info** stiff-phrase `teacher.segments[19].subtitleEn` — "Very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
   > It's B! Very, very slowly. Only a few centimeters a year. Bravo!
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L0968 — Tsunami Warnings
 - **info** contraction `conversation.lines[0].en` — "what is" → "what's"?
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
 ### L0972 — Make Sure You…
 - **warn** punctuation `title` — "…" → "..."  
   > Make Sure You…
 - **warn** punctuation `teacher.segments[0].slide.items[0]` — "…" → "..."  
   > Make Sure You…
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
 
 ### L0973 — A Family Meeting Place
 - **info** contraction `conversation.lines[1].en` — "that is" → "that's"?
+- **info** lets-overuse `(lesson)` — 9 "Let's" in one lesson (aim ≤ 3)
 
 ### L0980 — Evacuation Drill
 - **info** please-command `conversation.lines[1].en` — "Please listen carefully." → Can you ~? / Let's ~. / plain imperative  
   > Good morning, everyone. This is a drill. Please listen carefully.
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L0983 — Helping People Who Don't Speak Japanese
 - **info** contraction `conversation.lines[0].en` — "What is" → "what's"?
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
 
 ### L1000 — Lesson 1000 Welcome!
 - **info** stiff-phrase `teacher.segments[0].say` — "very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
   > Hello, everyone! Last time, we said, I'd like to change some yen, please. Today is a very, very special day. Lesson one thousand! Flight el…
 - **info** stiff-phrase `teacher.segments[0].subtitleEn` — "very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
   > Hello, everyone! Last time, we said, I'd like to change some yen, please. Today is a very, very special day. Lesson one thousand! Flight el…
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L1002 — Would You Mind…?
 - **warn** punctuation `title` — "…" → "..."  
@@ -1187,6 +1200,7 @@
   > Do You Know Where…?
 - **warn** punctuation `teacher.segments[0].slide.items[0]` — "…" → "..."  
   > Do You Know Where…?
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
 ### L1004 — Could You Recommend…?
 - **warn** punctuation `title` — "…" → "..."  
@@ -2549,11 +2563,116 @@
 ### L0929 — Corridor of Time Review
 - **info** lets-overuse `(lesson)` — 12 "Let's" in one lesson (aim ≤ 3)
 
-### L0986 — A Safety Poster
+### L0932 — Hot Days, Cold Nights
+- **info** lets-overuse `(lesson)` — 7 "Let's" in one lesson (aim ≤ 3)
+
+### L0933 — Sand, Rocks and Oases
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L0936 — Camels Are Amazing
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
-### L1009 — I Lost My Passport
+### L0942 — It's Located in the North
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0951 — Water Is Precious
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L0952 — Because of the Heat
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0955 — Save Water Campaign
+- **info** lets-overuse `(lesson)` — 7 "Let's" in one lesson (aim ≤ 3)
+
+### L0957 — Geography Quiz Rally
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0958 — My Graph Report
+- **info** lets-overuse `(lesson)` — 7 "Let's" in one lesson (aim ≤ 3)
+
+### L0959 — Desert of the Sun Review
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L0960 — World 32 Grand Review
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0961 — The Island of Fire
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L0964 — Hot Springs and Islands
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0966 — Why Do Earthquakes Happen?
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0971 — Our Emergency Kit
+- **info** lets-overuse `(lesson)` — 10 "Let's" in one lesson (aim ≤ 3)
+
+### L0974 — Waterproof and Fireproof
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0977 — Stay Calm
+- **info** lets-overuse `(lesson)` — 10 "Let's" in one lesson (aim ≤ 3)
+
+### L0978 — As Soon As the Shaking Stops
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0981 — Helping Each Other
+- **info** lets-overuse `(lesson)` — 8 "Let's" in one lesson (aim ≤ 3)
+
+### L0982 — Kind Words for Neighbors
+- **info** lets-overuse `(lesson)` — 8 "Let's" in one lesson (aim ≤ 3)
+
+### L0986 — A Safety Poster
+- **info** lets-overuse `(lesson)` — 13 "Let's" in one lesson (aim ≤ 3)
+
+### L0988 — My Safety Promise
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0990 — World 33 Grand Review
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0994 — Gate 23B
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0998 — Transfer to Another Flight
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0999 — Changing Money
+- **info** lets-overuse `(lesson)` — 7 "Let's" in one lesson (aim ≤ 3)
+
+### L1006 — My Suitcase Didn't Arrive
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L1008 — Could You Change It Instead?
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L1009 — I Lost My Passport
+- **info** lets-overuse `(lesson)` — 7 "Let's" in one lesson (aim ≤ 3)
+
+### L1011 — Exploring the City
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L1012 — At the Restaurant
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L1013 — Which Floor?
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L1014 — Museum Tickets
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L1017 — Travel Brochure
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L1018 — My Travel Journal
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L1019 — Airport of Wings Review
+- **info** lets-overuse `(lesson)` — 8 "Let's" in one lesson (aim ≤ 3)
+
+### L1020 — World 34 Grand Review
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
 ### L1037 — How About Making a Map?
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
@@ -2562,8 +2681,8 @@
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ## 書きかたの ゆれ（はんい ぜんたい）
-- "riko" ×207 (L0003, L0012, L0014, …) vs "r-I-K-O" ×2 (L0182, L0185)
-- "thank you" ×51 (L0007, L0010, L0019, …) vs "thank-you" ×1 (L0569)
+- "riko" ×229 (L0003, L0012, L0014, …) vs "r-I-K-O" ×2 (L0182, L0185)
+- "thank you" ×54 (L0007, L0010, L0019, …) vs "thank-you" ×1 (L0569)
 - "hmm. Yes, I do" ×1 (L0020) vs "hmm. yes, I do" ×1 (L0088)
 - "oh. There it is. Thanks" ×2 (L0060, L0424) vs "oh, there it is. Thanks" ×1 (L0371)
 - "wow, so many" ×2 (L0072, L0089) vs "wow. So many" ×1 (L0291)
@@ -2576,7 +2695,7 @@
 - "january, February, March, April" ×1 (L0186) vs "january, February, March, April," ×1 (chant:c-10)
 - "bow and say thank you" ×10 (L0219, L0298, L0520, …) vs "bow and say, Thank you" ×3 (L1001, L1180, L1191)
 - "bow like this" ×1 (L0221) vs "bow. Like this" ×1 (L0297)
-- "wow. I want to see it" ×3 (L0221, L0222, L0303) vs "wow, I want to see it" ×1 (L0286)
+- "wow. I want to see it" ×4 (L0221, L0222, L0303, …) vs "wow, I want to see it" ×1 (L0286)
 - "wow. Lucky you" ×1 (L0232) vs "wow, lucky you" ×1 (L0372)
 - "wow, early" ×3 (L0341, L0344, L0345) vs "wow. Early" ×1 (L0375)
 - "oh. Thank you" ×1 (L0371) vs "oh, thank you" ×1 (L0611) vs "oh. thank you" ×1 (L0770)

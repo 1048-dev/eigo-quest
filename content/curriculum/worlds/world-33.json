@@ -143,12 +143,149 @@
         ],
         "aiTask": {
           "goalJa": "ハルが エンバーの やくを するよ。エンバーに しまの かざんの ことを きこう。That mountain is a volcano. や What's that white smoke? を つかって はなして みよう",
-          "starterEn": "Let's pretend I'm Ember, the junior safety ranger. Welcome to the Island of Fire! Can you see the big mountain behind the town? Ask me anything about it!",
+          "starterEn": "Let's pretend I'm Ember, a little salamander. Welcome to Harbor Town! Look at that tall mountain. Do you know what it is?",
           "targetExpressions": [
             "That mountain is a volcano.",
             "What's that white smoke? ― It's just steam from the top.",
             "Its last eruption was about 300 years ago."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Ember, a little salamander. Welcome to Harbor Town! Look at that tall mountain. Do you know what it is?",
+                "ja": "ぼくは ちいさな サンショウウオの エンバーって ことに しよう。ハーバータウンへ ようこそ！ あの たかい やまを みて。なんの やまか しってる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! That mountain is a volcano.",
+                  "ja": "うん！ あの やまは かざん だよ。",
+                  "reply": {
+                    "en": "That's right! Its name is Mount Cinder.",
+                    "ja": "そのとおり！ なまえは マウント・シンダー だよ。"
+                  }
+                },
+                {
+                  "en": "I think that mountain is a volcano.",
+                  "ja": "あの やまは かざん だと おもう。",
+                  "reply": {
+                    "en": "Good guess! It's a volcano called Mount Cinder.",
+                    "ja": "いい よそう！ マウント・シンダーって いう かざん だよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at the top of Mount Cinder. Ask me about it!",
+                "ja": "マウント・シンダーの てっぺんを みて。てっぺんの こと、きいて みて！"
+              },
+              "answers": [
+                {
+                  "en": "What's that white smoke?",
+                  "ja": "あの しろい けむりは なに？",
+                  "reply": {
+                    "en": "Good question! It's only steam. Don't worry.",
+                    "ja": "いい しつもん！ ただの ゆげ だよ。しんぱい しないで。"
+                  }
+                },
+                {
+                  "en": "Wow! What's that white smoke? Is it fire?",
+                  "ja": "わあ！ あの しろい けむりは なに？ ひ なの？",
+                  "reply": {
+                    "en": "No, it's not fire. It's only steam. Don't worry.",
+                    "ja": "ううん、ひ じゃ ないよ。ただの ゆげ だよ。しんぱい しないで。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're the island guide, and I'm a visitor. What's that white smoke?",
+                "ja": "こんどは こうたい！ きみが しまの ガイドで、ぼくが おきゃくさん。あの しろい けむりは なに？"
+              },
+              "answers": [
+                {
+                  "en": "It's just steam from the top.",
+                  "ja": "てっぺんから でて いる ただの ゆげ ですよ。",
+                  "reply": {
+                    "en": "Just steam? Phew! I was a little scared.",
+                    "ja": "ただの ゆげ？ ほっと した！ ちょっと こわかったんだ。"
+                  }
+                },
+                {
+                  "en": "Don't worry. It's just steam from the top.",
+                  "ja": "しんぱい しないで。てっぺんから でて いる ただの ゆげ ですよ。",
+                  "reply": {
+                    "en": "Thank you! Now I feel safe.",
+                    "ja": "ありがとう！ これで あんしん。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Is this volcano dangerous? When was the last eruption?",
+                "ja": "この かざんは あぶないの？ さいごの ふんかは いつ？"
+              },
+              "answers": [
+                {
+                  "en": "Its last eruption was about 300 years ago.",
+                  "ja": "さいごの ふんかは やく 300ねん まえ ですよ。",
+                  "reply": {
+                    "en": "300 years ago? That's a long time!",
+                    "ja": "300ねん まえ？ ずいぶん むかしだね！"
+                  }
+                },
+                {
+                  "en": "Its last eruption was about 300 years ago. Scientists watch it every day.",
+                  "ja": "さいごの ふんかは やく 300ねん まえ です。かがくしゃが まいにち みはって いますよ。",
+                  "reply": {
+                    "en": "Every day? That makes me feel safe.",
+                    "ja": "まいにち？ それなら あんしん だね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! I'm Ember again. So, what do you want to see on the island?",
+                "ja": "もとに もどろう！ ぼくは また エンバー。じゃあ、しまで なにが みたい？"
+              },
+              "answers": [
+                {
+                  "en": "I want to see the hot springs!",
+                  "ja": "おんせんが みたい！",
+                  "reply": {
+                    "en": "Great idea! The water is warm and nice.",
+                    "ja": "いい かんがえ！ おゆが あたたかくて きもち いいよ。"
+                  }
+                },
+                {
+                  "en": "I want to climb Mount Cinder!",
+                  "ja": "マウント・シンダーに のぼりたい！",
+                  "reply": {
+                    "en": "We can walk up a little way. It's calm today!",
+                    "ja": "すこし だけなら のぼれるよ。きょうは おだやか だからね！"
+                  }
+                },
+                {
+                  "en": "I want to see 〇〇.",
+                  "ja": "〇〇 が みたい。",
+                  "reply": {
+                    "en": "Sounds fun! Let's go together.",
+                    "ja": "たのしそう！ いっしょに いこう。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Welcome to the Island of Fire! Let's light up the Safety Lantern together!",
+            "ja": "ほのおの かざんとうへ ようこそ！ いっしょに セーフティ・ランタンを ひからせよう！"
+          }
         }
       },
       "recap": {
@@ -665,12 +802,141 @@
         ],
         "aiTask": {
           "goalJa": "リコが モリ はかせの やくを するよ。モリ はかせに ちきゅうの そうの ことを きこう。The earth is made of layers. を つかって、いちばん うすい そうや まんなかの そうを たずねよう",
-          "starterEn": "Let's pretend I'm Dr. Mori. Welcome to the Earth Science Museum! Look at this giant model of the earth. What do you see inside? Ask me about any layer!",
+          "starterEn": "Let's pretend I'm Dr. Mori. Look at this model of the earth. It's cut open! What do you see?",
           "targetExpressions": [
             "The earth is made of layers.",
             "What is the thinnest layer? ― The crust. It's like the skin of an apple.",
             "The inner core is about as hot as the surface of the sun."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Dr. Mori. Look at this model of the earth. It's cut open! What do you see?",
+                "ja": "わたしは モリ はかせって ことに しよう。この ちきゅうの もけいを みて。きって あるの！ なにが みえる？"
+              },
+              "answers": [
+                {
+                  "en": "I see stripes! The earth is made of layers.",
+                  "ja": "しまもようが みえる！ ちきゅうは そうで できて いるんだね。",
+                  "reply": {
+                    "en": "Yes! There are four layers.",
+                    "ja": "そう！ そうは 4つ あるの。"
+                  }
+                },
+                {
+                  "en": "Wow! The earth is made of layers, like a cake!",
+                  "ja": "わあ！ ちきゅうは ケーキ みたいに そうで できて いるんだね！",
+                  "reply": {
+                    "en": "Ha ha! Yes, like a big round cake.",
+                    "ja": "あはは！ そう、おおきな まるい ケーキ みたい。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Ask me a question about the layers!",
+                "ja": "そうに ついて しつもん して！"
+              },
+              "answers": [
+                {
+                  "en": "What is the thinnest layer?",
+                  "ja": "いちばん うすい そうは どれ？",
+                  "reply": {
+                    "en": "Good question! It's the crust, like the skin of an apple.",
+                    "ja": "いい しつもん！ ちかく だよ。りんごの かわ みたいなの。"
+                  }
+                },
+                {
+                  "en": "Which layer do we live on?",
+                  "ja": "わたしたちは どの そうの うえに すんで いるの？",
+                  "reply": {
+                    "en": "We live on the crust. It's the thinnest layer.",
+                    "ja": "ちかくの うえに すんで いるの。いちばん うすい そう だよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Dr. Mori, and I'm a student. What is the thinnest layer?",
+                "ja": "こんどは こうたい！ きみが モリ はかせで、わたしが せいと。いちばん うすい そうは どれ？"
+              },
+              "answers": [
+                {
+                  "en": "The crust. It's like the skin of an apple.",
+                  "ja": "ちかく です。りんごの かわ みたいな ものです。",
+                  "reply": {
+                    "en": "The skin of an apple? That's so thin!",
+                    "ja": "りんごの かわ？ すごく うすいね！"
+                  }
+                },
+                {
+                  "en": "The crust. It's like the skin of an apple. We live on it!",
+                  "ja": "ちかく です。りんごの かわ みたいな ものです。わたしたちは その うえに すんで いるんですよ！",
+                  "reply": {
+                    "en": "We live on it? Wow, I'm standing on the crust now!",
+                    "ja": "その うえに すんで いるの？ わあ、いま ちかくの うえに たって いるんだ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And what's in the very center?",
+                "ja": "それに、まんなかには なにが あるの？"
+              },
+              "answers": [
+                {
+                  "en": "It's the inner core! It's about as hot as the surface of the sun.",
+                  "ja": "ないかく です！ たいようの ひょうめんと おなじ くらい あついんです。",
+                  "reply": {
+                    "en": "As hot as the sun? That's amazing!",
+                    "ja": "たいようと おなじ くらい？ すごい！"
+                  }
+                },
+                {
+                  "en": "I know! The inner core is about as hot as the surface of the sun.",
+                  "ja": "しってます！ ないかくは たいようの ひょうめんと おなじ くらい あついんです。",
+                  "reply": {
+                    "en": "You know a lot! I'm glad we live on the crust.",
+                    "ja": "よく しってるね！ ちかくの うえに すんで いて よかった。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! I'm Dr. Mori again. Can you name all four layers?",
+                "ja": "もとに もどろう！ わたしは また モリ はかせ。4つの そうの なまえを ぜんぶ いえる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! The crust, the mantle, the outer core, and the inner core.",
+                  "ja": "いいよ！ ちかく、マントル、がいかく、それから ないかく。",
+                  "reply": {
+                    "en": "Perfect! You're a real earth scientist!",
+                    "ja": "かんぺき！ ほんものの ちきゅう かがくしゃ だね！"
+                  }
+                },
+                {
+                  "en": "Yes! Crust, mantle, outer core, inner core!",
+                  "ja": "うん！ ちかく、マントル、がいかく、ないかく！",
+                  "reply": {
+                    "en": "Great! From the outside to the center!",
+                    "ja": "すばらしい！ そとがわから まんなかまで！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thank you for visiting my lab! The earth is full of surprises.",
+            "ja": "わたしの けんきゅうしつに きて くれて ありがとう！ ちきゅうは びっくりで いっぱい ね。"
+          }
         }
       },
       "recap": {
@@ -1171,12 +1437,141 @@
         ],
         "aiTask": {
           "goalJa": "キコが モリ はかせの やくを するよ。モリ はかせと かざんの もけいの じっけんを しよう。When a volcano erupts, ～. で かざんの しくみを せつめいして みよう",
-          "starterEn": "Let's pretend I'm Dr. Mori. Welcome to the science room! Today we'll make a model volcano with baking soda and vinegar. But first, can you tell me what happens when a real volcano erupts?",
+          "starterEn": "Let's pretend I'm Dr. Mori. Welcome to the science room! Here's our model volcano. What do you want to know?",
           "targetExpressions": [
             "When a volcano erupts, hot lava comes out.",
             "What is magma? ― It's melted rock under the ground.",
             "Volcanoes can also send out ash, rocks, and gas."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Dr. Mori. Welcome to the science room! Here's our model volcano. What do you want to know?",
+                "ja": "わたしは モリ はかせって ことに しよう。じっけんしつへ ようこそ！ これが もけいの かざん だよ。なにが しりたい？"
+              },
+              "answers": [
+                {
+                  "en": "What's inside a real volcano?",
+                  "ja": "ほんものの かざんの なかには なにが あるの？",
+                  "reply": {
+                    "en": "There's magma deep under the ground.",
+                    "ja": "じめんの ふかい ところに マグマが あるの。"
+                  }
+                },
+                {
+                  "en": "What is magma?",
+                  "ja": "マグマって なに？",
+                  "reply": {
+                    "en": "Good question! Magma is melted rock. It's very hot!",
+                    "ja": "いい しつもん！ マグマは とけた いわ なの。すごく あついよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Dr. Mori, and I'm a student. What is magma?",
+                "ja": "こんどは こうたい！ きみが モリ はかせで、わたしが せいと。マグマって なに？"
+              },
+              "answers": [
+                {
+                  "en": "It's melted rock under the ground.",
+                  "ja": "じめんの したの とけた いわ です。",
+                  "reply": {
+                    "en": "Melted rock? It must be so hot!",
+                    "ja": "とけた いわ？ すごく あつい はずだね！"
+                  }
+                },
+                {
+                  "en": "Magma? It's melted rock under the ground. It's very hot.",
+                  "ja": "マグマ？ じめんの したの とけた いわ です。とても あついんですよ。",
+                  "reply": {
+                    "en": "Very hot! I don't want to touch it!",
+                    "ja": "とても あついの！ さわりたく ない！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What happens when a volcano erupts?",
+                "ja": "かざんが ふんか すると どう なるの？"
+              },
+              "answers": [
+                {
+                  "en": "When a volcano erupts, hot lava comes out.",
+                  "ja": "かざんが ふんか すると、あつい ようがんが でて きます。",
+                  "reply": {
+                    "en": "Hot lava! Like a red river!",
+                    "ja": "あつい ようがん！ あかい かわ みたい！"
+                  }
+                },
+                {
+                  "en": "When a volcano erupts, hot lava comes out. It flows down the mountain.",
+                  "ja": "かざんが ふんか すると、あつい ようがんが でて きます。やまを ながれおちるんです。",
+                  "reply": {
+                    "en": "Down the mountain? I want to see that from far away!",
+                    "ja": "やまを ながれおちるの？ とおくから みて みたい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Does only lava come out?",
+                "ja": "でて くるのは ようがん だけ？"
+              },
+              "answers": [
+                {
+                  "en": "No. Volcanoes can also send out ash, rocks, and gas.",
+                  "ja": "ううん。かざんは かざんばいや いわや ガスも だすんです。",
+                  "reply": {
+                    "en": "Ash, rocks, and gas? That sounds scary!",
+                    "ja": "かざんばいと いわと ガス？ こわそう！"
+                  }
+                },
+                {
+                  "en": "Not only lava! Volcanoes can also send out ash, rocks, and gas.",
+                  "ja": "ようがん だけじゃ ないよ！ かざんは かざんばいや いわや ガスも だすんです。",
+                  "reply": {
+                    "en": "Wow, so many things come out!",
+                    "ja": "わあ、いろいろな ものが でて くるんだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! I'm Dr. Mori again. Now, pour in the vinegar slowly and step back! What happens?",
+                "ja": "もとに もどろう！ わたしは また モリ はかせ。さあ、すを ゆっくり いれて、うしろに さがって！ どう なった？"
+              },
+              "answers": [
+                {
+                  "en": "Whoa! Our volcano is erupting!",
+                  "ja": "わあっ！ わたしたちの かざんが ふんか してる！",
+                  "reply": {
+                    "en": "Yes! Look at the red foam!",
+                    "ja": "そう！ あかい あわを みて！"
+                  }
+                },
+                {
+                  "en": "The red foam is flowing down like lava!",
+                  "ja": "あかい あわが ようがん みたいに ながれおちてる！",
+                  "reply": {
+                    "en": "Just like real lava! What a great experiment!",
+                    "ja": "ほんものの ようがん みたい！ すてきな じっけん！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Science is so exciting! Let's clean up together.",
+            "ja": "かがくって すごく わくわく するね！ いっしょに かたづけよう。"
+          }
         }
       },
       "recap": {
@@ -1676,12 +2071,149 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが エンバーの やくを するよ。エンバーと おんせんで はなそう。Volcanoes make hot springs and new islands. を つかって、かざんの めぐみを 2つ いって みよう",
-          "starterEn": "Ahh! Let's pretend I'm Ember. The hot spring feels great today! Did you know that our volcano gives us lots of gifts? Can you tell me one of them?",
+          "starterEn": "Let's pretend I'm Ember. Welcome to the island hot spring! How does the water feel?",
           "targetExpressions": [
             "Volcanoes make hot springs and new islands.",
             "Why is the water hot? ― It's heated deep underground.",
             "Old ash makes the soil rich, so vegetables grow well."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Ember. Welcome to the island hot spring! How does the water feel?",
+                "ja": "ぼくは エンバーって ことに しよう。しまの おんせんへ ようこそ！ おゆは どんな かんじ？"
+              },
+              "answers": [
+                {
+                  "en": "It's so warm! Why is the water hot?",
+                  "ja": "すごく あたたかい！ どうして おゆが あついの？",
+                  "reply": {
+                    "en": "Good question! The volcano heats it.",
+                    "ja": "いい しつもん！ かざんが あたためて いるんだ。"
+                  }
+                },
+                {
+                  "en": "Ahh, nice and warm! Why is the water hot?",
+                  "ja": "ああ、あたたかくて きもち いい！ どうして おゆが あついの？",
+                  "reply": {
+                    "en": "Good question! The volcano warms it up.",
+                    "ja": "いい しつもん！ かざんが あたためて くれるんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Ember, and I'm a visitor. Why is the water hot?",
+                "ja": "こんどは こうたい！ きみが エンバーで、ぼくが おきゃくさん。どうして おゆが あついの？"
+              },
+              "answers": [
+                {
+                  "en": "It's heated deep underground.",
+                  "ja": "ちかの ふかい ところで あたためられて いるんだよ。",
+                  "reply": {
+                    "en": "Underground? I see! Thank you, volcano!",
+                    "ja": "ちかで？ なるほど！ かざんさん、ありがとう！"
+                  }
+                },
+                {
+                  "en": "Because it's heated deep underground by the volcano.",
+                  "ja": "ちかの ふかい ところで、かざんに あたためられて いるからだよ。",
+                  "reply": {
+                    "en": "By the volcano? Volcanoes are amazing!",
+                    "ja": "かざんに？ かざんって すごい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! I'm Ember again. Volcanoes give us gifts, too. Can you name two?",
+                "ja": "もとに もどろう！ ぼくは また エンバー。かざんは おくりものも くれるんだ。2つ いえる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Volcanoes make hot springs and new islands.",
+                  "ja": "いいよ！ かざんは おんせんと あたらしい しまを つくるんだ。",
+                  "reply": {
+                    "en": "That's right! Some islands were made by volcanoes!",
+                    "ja": "そのとおり！ かざんが つくった しまも あるんだよ！"
+                  }
+                },
+                {
+                  "en": "Yes! Volcanoes make hot springs and new islands. Thank you, volcano!",
+                  "ja": "うん！ かざんは おんせんと あたらしい しまを つくるんだ。かざんさん、ありがとう！",
+                  "reply": {
+                    "en": "Ha ha! The volcano is happy now!",
+                    "ja": "あはは！ かざんも よろこんでるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at those big vegetables in the field over there! Tell me about them!",
+                "ja": "あそこの はたけの おおきな やさいを みて！ やさいの こと、おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "Old ash makes the soil rich, so vegetables grow well.",
+                  "ja": "ふるい かざんばいが つちを ゆたかに するから、やさいが よく そだつんだ。",
+                  "reply": {
+                    "en": "Yes! Big carrots and big cabbages!",
+                    "ja": "そう！ おおきな にんじんに おおきな キャベツ！"
+                  }
+                },
+                {
+                  "en": "I know! Old ash makes the soil rich, so vegetables grow well.",
+                  "ja": "しってる！ ふるい かざんばいが つちを ゆたかに するから、やさいが よく そだつんだ。",
+                  "reply": {
+                    "en": "You know a lot! The farmers love the volcano.",
+                    "ja": "よく しってるね！ のうかの ひとたちは かざんが だいすき なんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Volcanoes give us so many gifts. Which gift do you like best?",
+                "ja": "かざんは たくさんの おくりものを くれるね。どの おくりものが いちばん すき？"
+              },
+              "answers": [
+                {
+                  "en": "I like the hot springs best. They're so relaxing.",
+                  "ja": "おんせんが いちばん すき。とても ほっと するから。",
+                  "reply": {
+                    "en": "Me too! Ahh, so warm.",
+                    "ja": "ぼくも！ ああ、あったかい。"
+                  }
+                },
+                {
+                  "en": "I like the big vegetables best. They look yummy!",
+                  "ja": "おおきな やさいが いちばん すき。おいしそう だから！",
+                  "reply": {
+                    "en": "Ha ha! Let's eat some for dinner!",
+                    "ja": "あはは！ ばんごはんに たべよう！"
+                  }
+                },
+                {
+                  "en": "I like 〇〇 best.",
+                  "ja": "〇〇 が いちばん すき。",
+                  "reply": {
+                    "en": "Good choice! Thank you, volcano!",
+                    "ja": "いいね！ かざんさん、ありがとう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Ahh, the hot spring is the best! Volcanoes help us in many ways.",
+            "ja": "ああ、おんせんは さいこう！ かざんは いろいろな ところで たすけて くれるね。"
+          }
         }
       },
       "recap": {
@@ -2182,12 +2714,165 @@
         ],
         "aiTask": {
           "goalJa": "ハルが モリ はかせの やくを するよ。モリ はかせに はっぴょうを きいて もらおう。The earth's crust moves slowly. で プレートの はなしを して、しつもんにも こたえよう",
-          "starterEn": "Let's pretend I'm Dr. Mori. Welcome to the Earth Science Show! I'm so excited to hear your presentation. What will you tell us about the earth today?",
+          "starterEn": "Let's pretend I'm Dr. Mori. Welcome to the Earth Science Show! Are you ready to start?",
           "targetExpressions": [
             "The earth's crust moves slowly.",
             "How fast do plates move? ― About as fast as your fingernails grow.",
             "Japan is where four plates meet, so it has many volcanoes."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Dr. Mori. Welcome to the Earth Science Show! Are you ready to start?",
+                "ja": "ぼくは モリ はかせって ことに しよう。ちきゅうの しくみ はっぴょうかいへ ようこそ！ はじめる じゅんびは いい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Hello, everyone! Today I'll talk about plates.",
+                  "ja": "うん！ みなさん、こんにちは！ きょうは プレートの はなしを します。",
+                  "reply": {
+                    "en": "Plates? Like dinner plates? Ha ha!",
+                    "ja": "プレート？ ごはんの おさら？ あはは！"
+                  }
+                },
+                {
+                  "en": "Yes! I'm ready. Today I'll talk about plates.",
+                  "ja": "うん！ じゅんび できたよ。きょうは プレートの はなしを します。",
+                  "reply": {
+                    "en": "Wonderful! I'm all ears.",
+                    "ja": "すばらしい！ しっかり きくよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So, what are plates?",
+                "ja": "じゃあ、プレートって なに？"
+              },
+              "answers": [
+                {
+                  "en": "They're huge pieces of the crust. The earth's crust moves slowly.",
+                  "ja": "ちかくの とても おおきな かけら です。ちきゅうの ちかくは ゆっくり うごいて います。",
+                  "reply": {
+                    "en": "It moves? I can't feel it at all!",
+                    "ja": "うごいてるの？ ぜんぜん かんじないよ！"
+                  }
+                },
+                {
+                  "en": "The earth's crust moves slowly. Plates are huge pieces of the crust.",
+                  "ja": "ちきゅうの ちかくは ゆっくり うごいて います。プレートは ちかくの とても おおきな かけら です。",
+                  "reply": {
+                    "en": "Huge pieces! So the ground is like a big puzzle.",
+                    "ja": "おおきな かけら！ じめんは おおきな パズル みたい なんだね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Do you have a question for me? I'm an earth scientist!",
+                "ja": "ぼくに なにか しつもん ある？ ぼくは ちきゅうの かがくしゃ だよ！"
+              },
+              "answers": [
+                {
+                  "en": "Yes! How fast do plates move?",
+                  "ja": "うん！ プレートは どのくらいの はやさで うごくの？",
+                  "reply": {
+                    "en": "Very slowly! As slowly as your fingernails grow.",
+                    "ja": "とても ゆっくり！ つめが のびるのと おなじ くらい。"
+                  }
+                },
+                {
+                  "en": "Yes! How fast do plates move? Can we feel it?",
+                  "ja": "うん！ プレートは どのくらいの はやさで うごくの？ かんじられる？",
+                  "reply": {
+                    "en": "No, we can't! They're very slow, like growing fingernails.",
+                    "ja": "ううん、かんじられないよ！ のびる つめ みたいに とても ゆっくり なんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! I'm a kid in the audience. How fast do plates move?",
+                "ja": "こんどは こうたい！ ぼくは かんきゃくの こども。プレートは どのくらいの はやさで うごくの？"
+              },
+              "answers": [
+                {
+                  "en": "About as fast as your fingernails grow.",
+                  "ja": "つめが のびるのと おなじ くらいの はやさ です。",
+                  "reply": {
+                    "en": "That's so slow! I can't see my nails grow!",
+                    "ja": "すごく ゆっくり！ つめが のびるのは みえないよ！"
+                  }
+                },
+                {
+                  "en": "Look at your hands. About as fast as your fingernails grow.",
+                  "ja": "てを みて ください。つめが のびるのと おなじ くらいの はやさ です。",
+                  "reply": {
+                    "en": "My fingernails? Wow, that's very slow!",
+                    "ja": "ぼくの つめ？ わあ、とても ゆっくり だね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And what about Japan?",
+                "ja": "それで、にほんは どう なの？"
+              },
+              "answers": [
+                {
+                  "en": "Japan is where four plates meet, so it has many volcanoes.",
+                  "ja": "にほんは 4つの プレートが あつまる ところ なので、かざんが たくさん あります。",
+                  "reply": {
+                    "en": "Four plates meet there? I didn't know that!",
+                    "ja": "4つの プレートが あつまるの？ しらなかった！"
+                  }
+                },
+                {
+                  "en": "Japan is where four plates meet, so it has many volcanoes and hot springs.",
+                  "ja": "にほんは 4つの プレートが あつまる ところ なので、かざんや おんせんが たくさん あります。",
+                  "reply": {
+                    "en": "Hot springs, too! Plates are so important.",
+                    "ja": "おんせんも！ プレートって とても だいじ なんだね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! I'm Dr. Mori again. What a great presentation! How do you want to end it?",
+                "ja": "もとに もどろう！ ぼくは また モリ はかせ。すてきな はっぴょう だったね！ さいごは どう しめくくる？"
+              },
+              "answers": [
+                {
+                  "en": "Thank you for listening!",
+                  "ja": "きいて くれて ありがとう！",
+                  "reply": {
+                    "en": "Clap, clap! Look, the first window of the Safety Lantern is shining!",
+                    "ja": "パチパチ！ みて、セーフティ・ランタンの 1つめの まどが ひかってる！"
+                  }
+                },
+                {
+                  "en": "Thank you! Any questions?",
+                  "ja": "ありがとう！ しつもんは ありますか？",
+                  "reply": {
+                    "en": "No questions, just a big clap! Look, the first window of the lantern is shining!",
+                    "ja": "しつもんは なくて、おおきな はくしゅ！ みて、ランタンの 1つめの まどが ひかってる！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "One window is shining! Let's light up the other five, too!",
+            "ja": "まどが 1つ ひかったね！ ほかの 5つも ひからせよう！"
+          }
         }
       },
       "recap": {
@@ -2693,12 +3378,141 @@
         ],
         "aiTask": {
           "goalJa": "リコが モリ はかせの やくを するよ。モリ はかせに じしんの しくみを きこう。An earthquake happens when the ground moves. を つかって、じしんが おきる わけを せつめいして みよう",
-          "starterEn": "Let's pretend I'm Dr. Mori. Welcome to the earthquake corner! Try pushing these two wooden blocks together. What happens? Can you explain why earthquakes happen?",
+          "starterEn": "Let's pretend I'm Dr. Mori. Welcome to the earthquake corner! Do you have a question?",
           "targetExpressions": [
             "An earthquake happens when the ground moves.",
             "Why do earthquakes happen? ― Because plates push against each other.",
             "During the shaking, stay away from windows and tall shelves."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Dr. Mori. Welcome to the earthquake corner! Do you have a question?",
+                "ja": "わたしは モリ はかせって ことに しよう。じしん コーナーへ ようこそ！ なにか しつもん ある？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Why do earthquakes happen?",
+                  "ja": "うん！ じしんは どうして おきるの？",
+                  "reply": {
+                    "en": "Good question! It's about the plates under the ground.",
+                    "ja": "いい しつもん！ じめんの したの プレートが かんけい して いるの。"
+                  }
+                },
+                {
+                  "en": "Yes! I want to know. Why do earthquakes happen?",
+                  "ja": "うん！ しりたいな。じしんは どうして おきるの？",
+                  "reply": {
+                    "en": "Let's find out! Plates are pushing under the ground.",
+                    "ja": "しらべて みよう！ じめんの したで プレートが おしあって いるの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Dr. Mori, and I'm a visitor. Why do earthquakes happen?",
+                "ja": "こんどは こうたい！ きみが モリ はかせで、わたしが おきゃくさん。じしんは どうして おきるの？"
+              },
+              "answers": [
+                {
+                  "en": "Because plates push against each other.",
+                  "ja": "プレートが おしあう からです。",
+                  "reply": {
+                    "en": "Plates push? Like this? Push, push!",
+                    "ja": "プレートが おしあうの？ こんな かんじ？ ぎゅっ、ぎゅっ！"
+                  }
+                },
+                {
+                  "en": "Because plates push against each other. Then the rocks break and move suddenly.",
+                  "ja": "プレートが おしあう からです。それで いわが われて、きゅうに うごくんです。",
+                  "reply": {
+                    "en": "Suddenly? That sounds scary!",
+                    "ja": "きゅうに？ こわそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So, what is an earthquake?",
+                "ja": "じゃあ、じしんって なに？"
+              },
+              "answers": [
+                {
+                  "en": "An earthquake happens when the ground moves.",
+                  "ja": "じしんは じめんが うごく ときに おきるんです。",
+                  "reply": {
+                    "en": "When the ground moves! Now I understand.",
+                    "ja": "じめんが うごく とき！ これで わかった。"
+                  }
+                },
+                {
+                  "en": "An earthquake happens when the ground moves suddenly.",
+                  "ja": "じしんは じめんが きゅうに うごく ときに おきるんです。",
+                  "reply": {
+                    "en": "Suddenly! That's why it's so surprising.",
+                    "ja": "きゅうに！ だから びっくり するんだね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What should we do during the shaking?",
+                "ja": "ゆれて いる あいだは どう すれば いいの？"
+              },
+              "answers": [
+                {
+                  "en": "Protect your head. During the shaking, stay away from windows and tall shelves.",
+                  "ja": "あたまを まもって ください。ゆれて いる あいだは、まどや たかい たなから はなれて ください。",
+                  "reply": {
+                    "en": "Got it! Things might fall from tall shelves.",
+                    "ja": "わかった！ たかい たなから ものが おちて くるかも しれないね。"
+                  }
+                },
+                {
+                  "en": "During the shaking, stay away from windows and tall shelves.",
+                  "ja": "ゆれて いる あいだは、まどや たかい たなから はなれて ください。",
+                  "reply": {
+                    "en": "Windows and shelves. I'll remember that!",
+                    "ja": "まどと たな。おぼえて おくね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! I'm Dr. Mori again. Look at this room. Where is a safe place?",
+                "ja": "もとに もどろう！ わたしは また モリ はかせ。この へやを みて。あんぜんな ばしょは どこ？"
+              },
+              "answers": [
+                {
+                  "en": "Under that big table, away from the windows.",
+                  "ja": "まどから はなれた、あの おおきな テーブルの した。",
+                  "reply": {
+                    "en": "Good choice! Nothing can fall on you there.",
+                    "ja": "いい えらびかた！ そこなら なにも おちて こないね。"
+                  }
+                },
+                {
+                  "en": "In the middle of the room, away from the shelves.",
+                  "ja": "たなから はなれた、へやの まんなか。",
+                  "reply": {
+                    "en": "Yes! Far from the tall shelves is safer.",
+                    "ja": "そう！ たかい たなから はなれた ほうが あんぜん だね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Now you know how to stay safe. Great listening!",
+            "ja": "これで あんぜんに すごす ほうほうが わかったね。よく きいて くれたね！"
+          }
         }
       },
       "recap": {
@@ -3204,12 +4018,149 @@
         ],
         "aiTask": {
           "goalJa": "キコが モリ はかせの やくを するよ。モリ はかせと てんきの モニターを 見よう。A typhoon brings strong wind and heavy rain. を つかって、たいふうの ときに どう すれば いいかも いって みよう",
-          "starterEn": "Let's pretend I'm Dr. Mori. Look at this big screen. Do you see that white swirl of clouds far out at sea? Do you know what it is?",
+          "starterEn": "Let's pretend I'm Dr. Mori. Look at the weather monitor. There's a white swirl on the screen! Ask me about it!",
           "targetExpressions": [
             "A typhoon brings strong wind and heavy rain.",
             "Where do typhoons form? ― Over warm ocean water.",
             "Heavy rain can cause floods and landslides."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Dr. Mori. Look at the weather monitor. There's a white swirl on the screen! Ask me about it!",
+                "ja": "わたしは モリ はかせって ことに しよう。てんきの モニターを みて。がめんに しろい うずまきが あるよ！ うずまきの こと、きいて みて！"
+              },
+              "answers": [
+                {
+                  "en": "What's that white swirl?",
+                  "ja": "あの しろい うずまきは なに？",
+                  "reply": {
+                    "en": "It's a typhoon, far out at sea.",
+                    "ja": "たいふう だよ。ずっと とおくの うみの うえに あるの。"
+                  }
+                },
+                {
+                  "en": "Is that a typhoon?",
+                  "ja": "あれは たいふう？",
+                  "reply": {
+                    "en": "Yes, it is! It's far out at sea.",
+                    "ja": "うん、そうだよ！ ずっと とおくの うみの うえに あるの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Ask me another question about typhoons!",
+                "ja": "たいふうに ついて もう 1つ しつもん して！"
+              },
+              "answers": [
+                {
+                  "en": "Where do typhoons form?",
+                  "ja": "たいふうは どこで できるの？",
+                  "reply": {
+                    "en": "Good question! Typhoons need warm water.",
+                    "ja": "いい しつもん！ たいふうには あたたかい みずが いるの。"
+                  }
+                },
+                {
+                  "en": "Where do typhoons form? In cold water?",
+                  "ja": "たいふうは どこで できるの？ つめたい みずの うえ？",
+                  "reply": {
+                    "en": "Not cold water! They need warm water.",
+                    "ja": "つめたい みずじゃ ないよ！ あたたかい みずが いるの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Dr. Mori, and I'm a student. Where do typhoons form?",
+                "ja": "こんどは こうたい！ きみが モリ はかせで、わたしが せいと。たいふうは どこで できるの？"
+              },
+              "answers": [
+                {
+                  "en": "Over warm ocean water.",
+                  "ja": "あたたかい うみの うえ です。",
+                  "reply": {
+                    "en": "Warm water! Not cold water!",
+                    "ja": "あたたかい みず！ つめたい みずじゃ ないんだ！"
+                  }
+                },
+                {
+                  "en": "Over warm ocean water, far out at sea.",
+                  "ja": "ずっと とおくの、あたたかい うみの うえ です。",
+                  "reply": {
+                    "en": "Far out at sea! I see.",
+                    "ja": "とおくの うみの うえ！ なるほど。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What does a typhoon bring?",
+                "ja": "たいふうは なにを つれて くるの？"
+              },
+              "answers": [
+                {
+                  "en": "A typhoon brings strong wind and heavy rain.",
+                  "ja": "たいふうは つよい かぜと おおあめを つれて きます。",
+                  "reply": {
+                    "en": "Strong wind and heavy rain! That sounds scary.",
+                    "ja": "つよい かぜと おおあめ！ こわそう。"
+                  }
+                },
+                {
+                  "en": "A typhoon brings strong wind and heavy rain. Heavy rain can cause floods and landslides.",
+                  "ja": "たいふうは つよい かぜと おおあめを つれて きます。おおあめは こうずいや どしゃくずれを おこす ことが あります。",
+                  "reply": {
+                    "en": "Floods and landslides? Oh no!",
+                    "ja": "こうずいや どしゃくずれ？ たいへん！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! I'm Dr. Mori again. So, what should we do during a typhoon?",
+                "ja": "もとに もどろう！ わたしは また モリ はかせ。じゃあ、たいふうの ときは どう すれば いい？"
+              },
+              "answers": [
+                {
+                  "en": "We stay inside, away from the windows.",
+                  "ja": "いえの なかで、まどから はなれて いる。",
+                  "reply": {
+                    "en": "That's right! And never go near rivers or the sea.",
+                    "ja": "そのとおり！ それに かわや うみには ぜったいに ちかづかないでね。"
+                  }
+                },
+                {
+                  "en": "Heavy rain can cause floods and landslides, so we never go near rivers.",
+                  "ja": "おおあめは こうずいや どしゃくずれを おこす ことが あるから、かわには ぜったいに ちかづかない。",
+                  "reply": {
+                    "en": "Exactly! Rivers can rise very fast.",
+                    "ja": "そのとおり！ かわは すぐに みずが ふえるの。"
+                  }
+                },
+                {
+                  "en": "We stay inside and never go near rivers or the sea.",
+                  "ja": "いえの なかに いて、かわや うみには ぜったいに ちかづかない。",
+                  "reply": {
+                    "en": "Perfect! You're ready for a typhoon.",
+                    "ja": "かんぺき！ たいふうへの そなえは ばっちり だね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Typhoons are strong, but we can be ready!",
+            "ja": "たいふうは つよいけど、わたしたちは そなえられるよ！"
+          }
         }
       },
       "recap": {
@@ -3713,12 +4664,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが エンバーの やくを するよ。エンバーと ヒルトップ・パークまで あるこう。If you hear a warning, go to high ground. を つかって、つなみの ときの やくそくを いって みよう",
-          "starterEn": "Let's pretend I'm Ember. See this green sign with an arrow? It shows the way to high ground. We can walk up to Hilltop Park together! Do you know why this path is important?",
+          "starterEn": "Let's pretend I'm Ember. Let's walk from Harbor Town up to Hilltop Park! Do you have any questions?",
           "targetExpressions": [
             "If you hear a warning, go to high ground.",
             "What is a tsunami? ― It's a series of huge waves.",
             "Stay on high ground until the warning is over."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Ember. Let's walk from Harbor Town up to Hilltop Park! Do you have any questions?",
+                "ja": "ぼくは エンバーって ことに しよう。ハーバータウンから ヒルトップ・パークまで あるこう！ なにか しつもん ある？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! What is a tsunami?",
+                  "ja": "うん！ つなみって なに？",
+                  "reply": {
+                    "en": "Good question! It's not just one wave. Many waves come.",
+                    "ja": "いい しつもん！ なみ 1つ だけじゃ ないんだ。なみが いくつも くるんだよ。"
+                  }
+                },
+                {
+                  "en": "Yes! What is a tsunami? Is it one big wave?",
+                  "ja": "うん！ つなみって なに？ おおきな なみ 1つ なの？",
+                  "reply": {
+                    "en": "No! Many huge waves come, one after another.",
+                    "ja": "ううん！ おおきな なみが つぎつぎに くるんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Ember, and I'm a visitor. What is a tsunami?",
+                "ja": "こんどは こうたい！ きみが エンバーで、ぼくが おきゃくさん。つなみって なに？"
+              },
+              "answers": [
+                {
+                  "en": "It's a series of huge waves.",
+                  "ja": "とても おおきな なみが つづけて くる ものだよ。",
+                  "reply": {
+                    "en": "Huge waves? That's scary!",
+                    "ja": "とても おおきな なみ？ こわい！"
+                  }
+                },
+                {
+                  "en": "It's a series of huge waves, not just one.",
+                  "ja": "とても おおきな なみが つづけて くる もの。1つ だけじゃ ないよ。",
+                  "reply": {
+                    "en": "Not just one? Wow!",
+                    "ja": "1つ だけじゃ ないの？ わあ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What should I do if there's a tsunami warning?",
+                "ja": "つなみ けいほうが でたら、どう すれば いいの？"
+              },
+              "answers": [
+                {
+                  "en": "If you hear a warning, go to high ground.",
+                  "ja": "けいほうが きこえたら、たかい ところへ いってね。",
+                  "reply": {
+                    "en": "High ground! Like Hilltop Park?",
+                    "ja": "たかい ところ！ ヒルトップ・パーク みたいな？"
+                  }
+                },
+                {
+                  "en": "If you hear a warning, go to high ground. Follow the green signs!",
+                  "ja": "けいほうが きこえたら、たかい ところへ いってね。みどりの かんばんに ついて いって！",
+                  "reply": {
+                    "en": "Green signs! I see one over there!",
+                    "ja": "みどりの かんばん！ あそこに 1つ みえる！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can I go to the beach to watch the waves?",
+                "ja": "うみべに なみを みに いっても いい？"
+              },
+              "answers": [
+                {
+                  "en": "No, never. Stay on high ground until the warning is over.",
+                  "ja": "だめ、ぜったいに。けいほうが おわるまで たかい ところに いてね。",
+                  "reply": {
+                    "en": "OK! I'll stay here until it's over.",
+                    "ja": "わかった！ おわるまで ここに いるね。"
+                  }
+                },
+                {
+                  "en": "No! Stay on high ground until the warning is over.",
+                  "ja": "だめ！ けいほうが おわるまで たかい ところに いてね。",
+                  "reply": {
+                    "en": "Got it. The beach is too dangerous.",
+                    "ja": "わかった。うみべは あぶなすぎるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! I'm Ember again. Look, a big tree! Where are we?",
+                "ja": "もとに もどろう！ ぼくは また エンバー。みて、おおきな き！ ここは どこ？"
+              },
+              "answers": [
+                {
+                  "en": "We're at Hilltop Park! I see the big camphor tree.",
+                  "ja": "ヒルトップ・パークに ついた！ おおきな クスノキが みえる。",
+                  "reply": {
+                    "en": "Yes! We made it to high ground.",
+                    "ja": "そう！ たかい ところに ついたね。"
+                  }
+                },
+                {
+                  "en": "We're at Hilltop Park. It's really high!",
+                  "ja": "ヒルトップ・パークに ついた。すごく たかい！",
+                  "reply": {
+                    "en": "Yes! Look at the harbor down there!",
+                    "ja": "そう！ したの みなとを みて！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "We're safe up here. Remember the green signs!",
+            "ja": "ここなら あんぜん だね。みどりの かんばんを おぼえて おいてね！"
+          }
         }
       },
       "recap": {
@@ -4222,12 +5302,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルが エンバーの やくを するよ。エンバーが ほうそうの れんしゅうを するよ。よく きいて、The announcement said to ～. で ないようを つたえよう",
-          "starterEn": "Let's pretend I'm Ember. Ding-dong! This is a drill. Listen carefully: a strong typhoon is coming tonight, so please stay inside and close your windows. Now, what did the announcement say?",
+          "starterEn": "Let's pretend I'm Ember. Listen to the loudspeaker! Ding-dong. This is a drill. Please stay inside your house. What did you hear?",
           "targetExpressions": [
             "The announcement said to stay inside.",
             "What did the announcement say? ― It said to close the windows.",
             "This is a drill. I'll say it again."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Ember. Listen to the loudspeaker! Ding-dong. This is a drill. Please stay inside your house. What did you hear?",
+                "ja": "ぼくは エンバーって ことに しよう。スピーカーを きいて！ ピンポーン。これは くんれん です。いえの なかに いて ください。なんて きこえた？"
+              },
+              "answers": [
+                {
+                  "en": "The announcement said to stay inside.",
+                  "ja": "ほうそうは いえの なかに いてって いったよ。",
+                  "reply": {
+                    "en": "That's right! Good listening.",
+                    "ja": "そのとおり！ よく きけたね。"
+                  }
+                },
+                {
+                  "en": "It's a drill! The announcement said to stay inside.",
+                  "ja": "くんれん だよ！ ほうそうは いえの なかに いてって いったよ。",
+                  "reply": {
+                    "en": "Yes! It's only practice.",
+                    "ja": "そう！ れんしゅう だけ だよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Ding-dong. Please close the windows. Don't go near rivers or the sea. Ask me about it!",
+                "ja": "ピンポーン。まどを しめて ください。かわや うみに ちかづかないで ください。ほうそうの こと、きいて みて！"
+              },
+              "answers": [
+                {
+                  "en": "What did the announcement say?",
+                  "ja": "ほうそうは なんて いったの？",
+                  "reply": {
+                    "en": "Listen again! Windows, rivers, and the sea.",
+                    "ja": "もう いちど きいて！ まど、かわ、それから うみ。"
+                  }
+                },
+                {
+                  "en": "I couldn't hear the end. What did the announcement say?",
+                  "ja": "さいごが きこえなかった。ほうそうは なんて いったの？",
+                  "reply": {
+                    "en": "Good thing you asked! Windows, rivers, and the sea.",
+                    "ja": "きいて くれて よかった！ まど、かわ、それから うみ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! I'm your friend, and I couldn't hear it. What did the announcement say?",
+                "ja": "こんどは こうたい！ ぼくは きみの ともだちで、ほうそうが きこえなかったの。ほうそうは なんて いったの？"
+              },
+              "answers": [
+                {
+                  "en": "It said to close the windows.",
+                  "ja": "まどを しめてって いったよ。",
+                  "reply": {
+                    "en": "Close the windows. Got it! Was there more?",
+                    "ja": "まどを しめる。わかった！ ほかにも あった？"
+                  }
+                },
+                {
+                  "en": "It said to close the windows and not to go near rivers or the sea.",
+                  "ja": "まどを しめて、かわや うみに ちかづかないでって いったよ。",
+                  "reply": {
+                    "en": "Not near rivers or the sea... Wait, what was the first part?",
+                    "ja": "かわや うみに ちかづかない… あれ、さいしょは なんだっけ？"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Hmm, I still didn't catch it all. Can you say it one more time?",
+                "ja": "うーん、まだ ぜんぶ ききとれなかった。もう いちど いって くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! This is a drill. I'll say it again.",
+                  "ja": "いいよ！ これは くんれん です。もう いちど いいます。",
+                  "reply": {
+                    "en": "Thank you! This time, I'll write down the important words.",
+                    "ja": "ありがとう！ こんどは だいじな ことばを かきとるね。"
+                  }
+                },
+                {
+                  "en": "OK! This is a drill. I'll say it again. Please stay inside your house.",
+                  "ja": "うん！ これは くんれん です。もう いちど いいます。いえの なかに いて ください。",
+                  "reply": {
+                    "en": "Stay inside your house. Now I've got it!",
+                    "ja": "いえの なかに いる。これで わかった！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! I'm Ember again. Why is it important to listen to announcements?",
+                "ja": "もとに もどろう！ ぼくは また エンバー。どうして ほうそうを きくのが だいじ なの？"
+              },
+              "answers": [
+                {
+                  "en": "Because they tell us how to stay safe.",
+                  "ja": "あんぜんに すごす ほうほうを おしえて くれる からだよ。",
+                  "reply": {
+                    "en": "Exactly! Listen carefully every time.",
+                    "ja": "そのとおり！ いつも よく きいてね。"
+                  }
+                },
+                {
+                  "en": "I think it's important because we can stay safe.",
+                  "ja": "あんぜんに すごせる から だいじ だと おもう。",
+                  "reply": {
+                    "en": "Yes! And we can help our families, too.",
+                    "ja": "そう！ それに かぞくも たすけられるね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Ding-dong! That's the end of the drill. Good listening!",
+            "ja": "ピンポーン！ これで くんれんは おわり。よく きけたね！"
+          }
         }
       },
       "recap": {
@@ -4741,12 +5950,173 @@
         ],
         "aiTask": {
           "goalJa": "リコが モリ はかせの やくを するよ。モリ はかせの ぼうさい クイズに こたえよう。What should you do during a typhoon? の ような しつもんを して、You should ～. で こたえて みよう",
-          "starterEn": "Let's pretend I'm Dr. Mori, the quiz master. Welcome to the Disaster Science Quiz! Are you ready? Here's the first question: What should you do during a typhoon?",
+          "starterEn": "Let's pretend I'm Dr. Mori. Welcome to the Disaster Science Quiz! Are you ready?",
           "targetExpressions": [
             "What should you do during a typhoon?",
             "You should stay inside and keep away from windows.",
             "True or false? A tsunami is only one big wave. ― False! More than one wave can come."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Dr. Mori. Welcome to the Disaster Science Quiz! Are you ready?",
+                "ja": "わたしは モリ はかせって ことに しよう。ぼうさい サイエンス クイズへ ようこそ！ じゅんびは いい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I'm ready!",
+                  "ja": "うん！ じゅんび できたよ！",
+                  "reply": {
+                    "en": "Wonderful! Put your hand on the buzzer!",
+                    "ja": "すばらしい！ はやおし ボタンに てを おいて！"
+                  }
+                },
+                {
+                  "en": "Yes! Let's play!",
+                  "ja": "うん！ やろう！",
+                  "reply": {
+                    "en": "OK! Put your hand on the buzzer!",
+                    "ja": "よし！ はやおし ボタンに てを おいて！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Question one! What should you do during a typhoon?",
+                "ja": "だい 1もん！ たいふうの ときは どう すれば いい？"
+              },
+              "answers": [
+                {
+                  "en": "Beep! You should stay inside and keep away from windows.",
+                  "ja": "ピッ！ いえの なかに いて、まどから はなれて いる べき です。",
+                  "reply": {
+                    "en": "Correct! One point!",
+                    "ja": "せいかい！ 1てん！"
+                  }
+                },
+                {
+                  "en": "You should stay inside and keep away from windows!",
+                  "ja": "いえの なかに いて、まどから はなれて いる べき です！",
+                  "reply": {
+                    "en": "Correct! One point for you!",
+                    "ja": "せいかい！ きみに 1てん！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Question two! True or false? A tsunami is only one big wave.",
+                "ja": "だい 2もん！ まるか ばつか？ つなみは おおきな なみ 1つ だけ。"
+              },
+              "answers": [
+                {
+                  "en": "Beep! False! More than one wave can come.",
+                  "ja": "ピッ！ ばつ！ なみは なんども くる ことが あります。",
+                  "reply": {
+                    "en": "Correct! Two points!",
+                    "ja": "せいかい！ 2てん！"
+                  }
+                },
+                {
+                  "en": "False! More than one wave can come.",
+                  "ja": "ばつ！ なみは なんども くる ことが あります。",
+                  "reply": {
+                    "en": "Correct! You're on fire!",
+                    "ja": "せいかい！ ちょうしが いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you're the quiz master! Ask me a question!",
+                "ja": "こんどは きみが もんだいを だす ばん！ わたしに クイズを だして！"
+              },
+              "answers": [
+                {
+                  "en": "What should you do during a typhoon?",
+                  "ja": "たいふうの ときは どう すれば いい？",
+                  "reply": {
+                    "en": "Beep! You should stay inside and keep away from windows!",
+                    "ja": "ピッ！ いえの なかに いて、まどから はなれて いる べき！"
+                  }
+                },
+                {
+                  "en": "True or false? A tsunami is only one big wave.",
+                  "ja": "まるか ばつか？ つなみは おおきな なみ 1つ だけ。",
+                  "reply": {
+                    "en": "Beep! False! More than one wave can come!",
+                    "ja": "ピッ！ ばつ！ なみは なんども くる ことが あるの！"
+                  }
+                },
+                {
+                  "en": "What should you do during an earthquake?",
+                  "ja": "じしんの ときは どう すれば いい？",
+                  "reply": {
+                    "en": "Beep! Get under a desk and hold on!",
+                    "ja": "ピッ！ つくえの したに はいって、しっかり つかまる！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Am I right?",
+                "ja": "あってる？"
+              },
+              "answers": [
+                {
+                  "en": "That's right! One point for you!",
+                  "ja": "せいかい！ あなたに 1てん！",
+                  "reply": {
+                    "en": "Hooray! I have one point now!",
+                    "ja": "やったあ！ これで わたしも 1てん！"
+                  }
+                },
+                {
+                  "en": "Yes! You're right!",
+                  "ja": "うん！ あってるよ！",
+                  "reply": {
+                    "en": "Thank you! But you're still winning!",
+                    "ja": "ありがとう！ でも まだ きみの ほうが かってるね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh! Something is shining. Look at the Safety Lantern!",
+                "ja": "あっ！ なにかが ひかってる。セーフティ・ランタンを みて！"
+              },
+              "answers": [
+                {
+                  "en": "Look! The second window of the Safety Lantern is shining!",
+                  "ja": "みて！ セーフティ・ランタンの 2つめの まどが ひかってる！",
+                  "reply": {
+                    "en": "Yes! Two windows now!",
+                    "ja": "そう！ これで まどが 2つ！"
+                  }
+                },
+                {
+                  "en": "The second window is shining! Hooray!",
+                  "ja": "2つめの まどが ひかってる！ やったあ！",
+                  "reply": {
+                    "en": "Hooray! It's so bright!",
+                    "ja": "やったあ！ すごく あかるい！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a great quiz! You know how to stay safe.",
+            "ja": "すてきな クイズ だったね！ きみは あんぜんに すごす ほうほうを しってるね。"
+          }
         }
       },
       "recap": {
@@ -5247,12 +6617,149 @@
         ],
         "aiTask": {
           "goalJa": "キコが エンバーの やくを するよ。エンバーと いっしょに ひじょう もちだし ぶくろを つくろう。An emergency kit has ～, ～, and ～. で 入れる ものを ならべて いって みよう",
-          "starterEn": "Safety first, fun always! Let's pretend I'm Ember. Here's an empty backpack. We can make an emergency kit together. What should we put in it first?",
+          "starterEn": "Let's pretend I'm Ember. Let's pack an emergency kit together! What goes in it?",
           "targetExpressions": [
             "An emergency kit has water, food, and a flashlight.",
             "How much water do we need? ― About three liters a day for each person.",
             "Don't forget the batteries for the flashlight."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Ember. Let's pack an emergency kit together! What goes in it?",
+                "ja": "わたしは エンバーって ことに しよう。いっしょに ひじょう もちだし ぶくろを つくろう！ なにを いれる？"
+              },
+              "answers": [
+                {
+                  "en": "An emergency kit has water, food, and a flashlight.",
+                  "ja": "ひじょう もちだし ぶくろには、みずと たべものと かいちゅうでんとうが はいって いるよ。",
+                  "reply": {
+                    "en": "That's right! Let's start with water.",
+                    "ja": "そのとおり！ みずから はじめよう。"
+                  }
+                },
+                {
+                  "en": "I know! An emergency kit has water, food, and a flashlight.",
+                  "ja": "しってる！ ひじょう もちだし ぶくろには、みずと たべものと かいちゅうでんとうが はいって いるよ。",
+                  "reply": {
+                    "en": "You know a lot! Let's start with water.",
+                    "ja": "よく しってるね！ みずから はじめよう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's the water. Wow, it's so heavy! Ask me about it!",
+                "ja": "はい、みず だよ。わあ、すごく おもい！ みずの こと、きいて みて！"
+              },
+              "answers": [
+                {
+                  "en": "How much water do we need?",
+                  "ja": "みずは どのくらい いるの？",
+                  "reply": {
+                    "en": "Three liters a day for each person!",
+                    "ja": "ひとり 1にち 3リットル！"
+                  }
+                },
+                {
+                  "en": "This water is so heavy! How much water do we need?",
+                  "ja": "この みず、すごく おもい！ みずは どのくらい いるの？",
+                  "reply": {
+                    "en": "Lots! Three liters a day for each person. Keep enough for three days!",
+                    "ja": "たくさん！ ひとり 1にち 3リットル。3にちぶん よういしてね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Ember, and I'm a helper. How much water do we need?",
+                "ja": "こんどは こうたい！ きみが エンバーで、わたしが おてつだいさん。みずは どのくらい いるの？"
+              },
+              "answers": [
+                {
+                  "en": "About three liters a day for each person.",
+                  "ja": "ひとり 1にち やく 3リットル だよ。",
+                  "reply": {
+                    "en": "Three liters a day? That's a lot!",
+                    "ja": "1にち 3リットル？ たくさん だね！"
+                  }
+                },
+                {
+                  "en": "About three liters a day for each person. Keep enough for three days!",
+                  "ja": "ひとり 1にち やく 3リットル だよ。3にちぶん よういしてね！",
+                  "reply": {
+                    "en": "Three days? Then we need lots of bottles!",
+                    "ja": "3にちぶん？ それなら ペットボトルが たくさん いるね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! I'm Ember again. Here's the flashlight. Is that everything?",
+                "ja": "もとに もどろう！ わたしは また エンバー。はい、かいちゅうでんとう。これで ぜんぶ？"
+              },
+              "answers": [
+                {
+                  "en": "Not yet! Don't forget the batteries for the flashlight.",
+                  "ja": "まだ だよ！ かいちゅうでんとうの でんちを わすれないで。",
+                  "reply": {
+                    "en": "Oh, right! A flashlight needs batteries.",
+                    "ja": "あっ、そうだ！ かいちゅうでんとうには でんちが いるね。"
+                  }
+                },
+                {
+                  "en": "No! Don't forget the batteries for the flashlight.",
+                  "ja": "ううん！ かいちゅうでんとうの でんちを わすれないで。",
+                  "reply": {
+                    "en": "Oops! Thank you for reminding me.",
+                    "ja": "おっと！ おしえて くれて ありがとう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What else can we put in the kit?",
+                "ja": "ほかに なにを いれられる？"
+              },
+              "answers": [
+                {
+                  "en": "Let's put in a first-aid kit, too.",
+                  "ja": "きゅうきゅうばこも いれよう。",
+                  "reply": {
+                    "en": "Good idea! Just in case someone gets hurt.",
+                    "ja": "いい かんがえ！ だれかが けがを した ときの ために ね。"
+                  }
+                },
+                {
+                  "en": "Let's put copies of our papers in a waterproof bag.",
+                  "ja": "だいじな かみの コピーを ぼうすいの ふくろに いれよう。",
+                  "reply": {
+                    "en": "Smart! Then they won't get wet.",
+                    "ja": "かしこい！ それなら ぬれないね。"
+                  }
+                },
+                {
+                  "en": "Let's put in 〇〇, too.",
+                  "ja": "〇〇 も いれよう。",
+                  "reply": {
+                    "en": "Nice idea! Let's add it.",
+                    "ja": "いい かんがえ！ いれよう。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Our emergency kit is ready! Great teamwork!",
+            "ja": "ひじょう もちだし ぶくろが できた！ すてきな チームワーク！"
+          }
         }
       },
       "recap": {
@@ -5768,12 +7275,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが エンバーの やくを するよ。エンバーと セーフティ・ハウスの あんぜん チェックを しよう。Make sure ～. を つかって たしかめる ことを いおう。ほんとうの じゅうしょや ばしょは いわなくて いいよ",
-          "starterEn": "Let's pretend I'm Ember. Welcome to the Safety House, detectives! We can check this home together. What should we make sure of first? Look around and tell me!",
+          "starterEn": "Let's pretend I'm Ember. Welcome to the Safety House, safety detectives! What should we check first?",
           "targetExpressions": [
             "Make sure you know where the exits are.",
             "Fix tall furniture to the wall so that it won't fall over.",
             "Where is the flashlight? ― It's next to the bed."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Ember. Welcome to the Safety House, safety detectives! What should we check first?",
+                "ja": "ぼくは エンバーって ことに しよう。セーフティ・ハウスへ ようこそ、あんぜん たんていさん！ さいしょに なにを たしかめる？"
+              },
+              "answers": [
+                {
+                  "en": "Make sure you know where the exits are.",
+                  "ja": "でぐちが どこに あるか、かならず たしかめよう。",
+                  "reply": {
+                    "en": "Good! There's a front door and a back door.",
+                    "ja": "いいね！ まえの ドアと うしろの ドアが あるよ。"
+                  }
+                },
+                {
+                  "en": "First, make sure you know where the exits are.",
+                  "ja": "まず、でぐちが どこに あるか、かならず たしかめよう。",
+                  "reply": {
+                    "en": "Yes! Let's find the front door and the back door.",
+                    "ja": "うん！ まえの ドアと うしろの ドアを さがそう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh, look! There's a toy box in front of the back door! What should we do?",
+                "ja": "あっ、みて！ うしろの ドアの まえに おもちゃばこが ある！ どう する？"
+              },
+              "answers": [
+                {
+                  "en": "Let's move it out of the way.",
+                  "ja": "じゃまに ならない ところに うごかそう。",
+                  "reply": {
+                    "en": "Good idea! Now the exit is clear.",
+                    "ja": "いい かんがえ！ これで でぐちが すっきり。"
+                  }
+                },
+                {
+                  "en": "Move it! The exit must be clear.",
+                  "ja": "うごかそう！ でぐちは あけて おかないと。",
+                  "reply": {
+                    "en": "You're right! Now we can get out fast.",
+                    "ja": "そのとおり！ これで すぐに そとに でられるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now look at this tall bookshelf. Is it safe?",
+                "ja": "こんどは この たかい ほんだなを みて。あんぜん かな？"
+              },
+              "answers": [
+                {
+                  "en": "No. Fix tall furniture to the wall so that it won't fall over.",
+                  "ja": "ううん。たおれない ように、たかい かぐは かべに とめよう。",
+                  "reply": {
+                    "en": "Good thinking! Let's use a strap.",
+                    "ja": "よく かんがえたね！ ベルトを つかおう。"
+                  }
+                },
+                {
+                  "en": "Not yet! Fix tall furniture to the wall so that it won't fall over.",
+                  "ja": "まだ だめ！ たおれない ように、たかい かぐは かべに とめよう。",
+                  "reply": {
+                    "en": "Right! A strap can hold it.",
+                    "ja": "そのとおり！ ベルトで とめられるよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Next, the flashlight. Ask me where it is!",
+                "ja": "つぎは かいちゅうでんとう。どこに あるか きいて みて！"
+              },
+              "answers": [
+                {
+                  "en": "Where is the flashlight?",
+                  "ja": "かいちゅうでんとうは どこ？",
+                  "reply": {
+                    "en": "Look! Next to the bed!",
+                    "ja": "みて！ ベッドの となり！"
+                  }
+                },
+                {
+                  "en": "Where is the flashlight? Is it in the kitchen?",
+                  "ja": "かいちゅうでんとうは どこ？ だいどころ？",
+                  "reply": {
+                    "en": "No, it's by the bed!",
+                    "ja": "ううん、ベッドの そばだよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Ember, and I'm a new detective. Where is the flashlight?",
+                "ja": "こんどは こうたい！ きみが エンバーで、ぼくが あたらしい たんてい。かいちゅうでんとうは どこ？"
+              },
+              "answers": [
+                {
+                  "en": "It's next to the bed.",
+                  "ja": "ベッドの となりに あるよ。",
+                  "reply": {
+                    "en": "Next to the bed! Easy to find in the dark.",
+                    "ja": "ベッドの となり！ くらくても すぐ みつかるね。"
+                  }
+                },
+                {
+                  "en": "It's next to the bed. And the batteries work!",
+                  "ja": "ベッドの となりに あるよ。それに でんちも ちゃんと つかえるよ！",
+                  "reply": {
+                    "en": "Great! Click! It's bright!",
+                    "ja": "いいね！ カチッ！ あかるい！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Safety check complete! This house is ready.",
+            "ja": "あんぜん チェック かんりょう！ この いえは じゅんび ばっちり。"
+          }
         }
       },
       "recap": {
@@ -6287,12 +7923,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルが エンバーの やくを するよ。エンバーと おはなしの かぞくの あつまる ばしょを きめよう。Our family meeting place is ～. や By ～. で ばしょを いおう。ほんとうの じゅうしょや ばしょは いわなくて いいよ",
-          "starterEn": "Let's pretend I'm Ember. Here we are at Hilltop Park! Time to make a plan for a pretend family. Where should our story family meet? Look around the park and choose a spot!",
+          "starterEn": "Let's pretend I'm Ember. We made it to Hilltop Park! Every family needs a meeting place. What kind of place is good?",
           "targetExpressions": [
             "Our family meeting place is the park.",
             "Where will we meet? ― By the big camphor tree at the gate.",
             "Let's choose a place that is easy to find."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Ember. We made it to Hilltop Park! Every family needs a meeting place. What kind of place is good?",
+                "ja": "ぼくは エンバーって ことに しよう。ヒルトップ・パークに ついたね！ どの かぞくにも あつまる ばしょが ひつよう だよ。どんな ばしょが いいかな？"
+              },
+              "answers": [
+                {
+                  "en": "Let's choose a place that is easy to find.",
+                  "ja": "みつけやすい ばしょを えらぼう。",
+                  "reply": {
+                    "en": "Good idea! Everyone must know it.",
+                    "ja": "いい かんがえ！ みんなが しって いないとね。"
+                  }
+                },
+                {
+                  "en": "A big place! Let's choose a place that is easy to find.",
+                  "ja": "ひろい ばしょ！ みつけやすい ばしょを えらぼう。",
+                  "reply": {
+                    "en": "Yes! Big and easy to find.",
+                    "ja": "うん！ ひろくて みつけやすい ところ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's make a plan for a pretend family. What's your family meeting place?",
+                "ja": "おはなしの かぞくの けいかくを つくろう。きみの かぞくの あつまる ばしょは どこ？"
+              },
+              "answers": [
+                {
+                  "en": "Our family meeting place is the park.",
+                  "ja": "わたしたちの かぞくの あつまる ばしょは こうえん だよ。",
+                  "reply": {
+                    "en": "The park! Good choice.",
+                    "ja": "こうえん！ いい えらびかた。"
+                  }
+                },
+                {
+                  "en": "Our family meeting place is the park. It's close to our house.",
+                  "ja": "わたしたちの かぞくの あつまる ばしょは こうえん だよ。いえから ちかいの。",
+                  "reply": {
+                    "en": "Close is good! You can get there fast.",
+                    "ja": "ちかいのは いいね！ すぐ いけるよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "But the park is so big! What should you ask your family?",
+                "ja": "でも こうえんは すごく ひろいよ！ かぞくに なんて きけば いい？"
+              },
+              "answers": [
+                {
+                  "en": "Where will we meet?",
+                  "ja": "どこで あう？",
+                  "reply": {
+                    "en": "Good question! Let's find a special spot.",
+                    "ja": "いい しつもん！ とくべつな ばしょを きめよう。"
+                  }
+                },
+                {
+                  "en": "The park is big. Where will we meet?",
+                  "ja": "こうえんは ひろいね。どこで あう？",
+                  "reply": {
+                    "en": "Yes! We need one special spot.",
+                    "ja": "そう！ とくべつな ばしょが 1つ いるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Ember, and I'm a family member. Where will we meet?",
+                "ja": "こんどは こうたい！ きみが エンバーで、ぼくが かぞくの ひとり。どこで あう？"
+              },
+              "answers": [
+                {
+                  "en": "By the big camphor tree at the gate.",
+                  "ja": "もんの ところの おおきな クスノキの そば。",
+                  "reply": {
+                    "en": "The camphor tree! Everyone knows it.",
+                    "ja": "クスノキ！ みんな しってるね。"
+                  }
+                },
+                {
+                  "en": "By the big camphor tree at the gate. Everyone knows it!",
+                  "ja": "もんの ところの おおきな クスノキの そば。みんな しってるよ！",
+                  "reply": {
+                    "en": "Yes! It's easy to find.",
+                    "ja": "うん！ みつけやすいね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! I'm Ember again. Your family is at the tree, but your brother isn't there yet. What will you do?",
+                "ja": "もとに もどろう！ ぼくは また エンバー。かぞくは きの ところに いるけど、きょうだいが まだ きて いない。どう する？"
+              },
+              "answers": [
+                {
+                  "en": "We will wait there for each other.",
+                  "ja": "そこで おたがいを まつよ。",
+                  "reply": {
+                    "en": "Good! Waiting for each other is important.",
+                    "ja": "いいね！ おたがいを まつのは だいじ だよ。"
+                  }
+                },
+                {
+                  "en": "We will stay by the tree and wait for him.",
+                  "ja": "きの そばに いて、きょうだいを まつよ。",
+                  "reply": {
+                    "en": "Right! Don't go looking for him alone.",
+                    "ja": "そのとおり！ ひとりで さがしに いかないでね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Great plan! Talk about a meeting place with your family, too.",
+            "ja": "すてきな けいかく！ おうちの ひとと あつまる ばしょを はなしあって みてね。"
+          }
         }
       },
       "recap": {
@@ -6791,12 +8556,149 @@
         ],
         "aiTask": {
           "goalJa": "リコが モリ博士の やくを するよ。モリ博士と そなえの どうぐを くらべよう。Keep ～ in a waterproof bag. や Which is better for ～? を つかって、どうぐの いい ところを いおう",
-          "starterEn": "Let's pretend I'm Dr. Mori. Welcome to the museum shop! I have a waterproof bag, a fireproof box, and a big flashlight here. Which one would you put in your emergency kit? Why?",
+          "starterEn": "Let's pretend I'm Dr. Mori. Welcome to the museum shop! Look, this paper bag is wet, but this bag is dry inside. What do you think?",
           "targetExpressions": [
             "Keep your papers in a waterproof bag.",
             "Which is better for an emergency kit, the bag or the box? ― The bag, because it's light.",
             "This fireproof box is heavier than the waterproof bag."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Dr. Mori. Welcome to the museum shop! Look, this paper bag is wet, but this bag is dry inside. What do you think?",
+                "ja": "わたしは モリ はかせって ことに しよう。かがくかんの ショップへ ようこそ！ みて、この かみぶくろは ぬれて いるけど、この ふくろは なかが かわいて いるの。どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "That's a waterproof bag! Keep your papers in a waterproof bag.",
+                  "ja": "それは ぼうすいの ふくろ だね！ だいじな かみは ぼうすいの ふくろに いれて おこう。",
+                  "reply": {
+                    "en": "That's right! Water can't get in.",
+                    "ja": "そのとおり！ みずが はいれないの。"
+                  }
+                },
+                {
+                  "en": "Wow, it's dry! Keep your papers in a waterproof bag.",
+                  "ja": "わあ、かわいてる！ だいじな かみは ぼうすいの ふくろに いれて おこう。",
+                  "reply": {
+                    "en": "Yes! Then your papers stay safe in the rain.",
+                    "ja": "そう！ そう すれば あめでも かみが ぶじ なの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now look at this metal box. It's fireproof! Can you lift it?",
+                "ja": "こんどは この きんぞくの はこを みて。もえない はこ なの！ もちあげられる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Oof! This fireproof box is heavier than the waterproof bag.",
+                  "ja": "うん！ うっ！ この もえない はこは ぼうすいの ふくろより おもいね。",
+                  "reply": {
+                    "en": "Ha ha! It's made of metal, so it's heavy.",
+                    "ja": "あはは！ きんぞくで できて いるから おもいの。"
+                  }
+                },
+                {
+                  "en": "OK! Wow! This fireproof box is heavier than the waterproof bag.",
+                  "ja": "うん！ わあ！ この もえない はこは ぼうすいの ふくろより おもいね。",
+                  "reply": {
+                    "en": "Yes! But fire can't get inside.",
+                    "ja": "そう！ でも ひは なかに はいれないの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Ask me a question about the bag and the box!",
+                "ja": "ふくろと はこに ついて、しつもん して！"
+              },
+              "answers": [
+                {
+                  "en": "Which is better for an emergency kit, the bag or the box?",
+                  "ja": "ひじょう もちだし ぶくろには、ふくろと はこの どっちが いい？",
+                  "reply": {
+                    "en": "Good question! Let's think about it together.",
+                    "ja": "いい しつもん！ いっしょに かんがえよう。"
+                  }
+                },
+                {
+                  "en": "Which is lighter, the bag or the box?",
+                  "ja": "ふくろと はこ、どっちが かるい？",
+                  "reply": {
+                    "en": "The bag! It's much lighter.",
+                    "ja": "ふくろ！ ずっと かるいよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Dr. Mori, and I'm a shopper. Which is better for an emergency kit, the bag or the box?",
+                "ja": "こんどは こうたい！ きみが モリ はかせで、わたしが おきゃくさん。ひじょう もちだし ぶくろには、ふくろと はこの どっちが いい？"
+              },
+              "answers": [
+                {
+                  "en": "The bag, because it's light.",
+                  "ja": "ふくろ です。かるい からです。",
+                  "reply": {
+                    "en": "Light is good! I may need to carry it far.",
+                    "ja": "かるいのは いいね！ とおくまで はこぶ かも しれないし。"
+                  }
+                },
+                {
+                  "en": "The bag, because it's light. The box can stay at home.",
+                  "ja": "ふくろ です。かるい からです。はこは いえに おいて おけば いいんです。",
+                  "reply": {
+                    "en": "Good idea! The box stays at home.",
+                    "ja": "いい かんがえ！ はこは いえに おいて おくのね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! I'm Dr. Mori again. So, what will you keep in the fireproof box at home?",
+                "ja": "もとに もどろう！ わたしは また モリ はかせ。じゃあ、いえの もえない はこには なにを いれる？"
+              },
+              "answers": [
+                {
+                  "en": "I'll keep important papers in it.",
+                  "ja": "だいじな かみを いれるよ。",
+                  "reply": {
+                    "en": "Smart! They'll be safe from fire.",
+                    "ja": "かしこい！ ひから まもられるね。"
+                  }
+                },
+                {
+                  "en": "I'll keep family photos in it.",
+                  "ja": "かぞくの しゃしんを いれるよ。",
+                  "reply": {
+                    "en": "Good idea! Photos are special.",
+                    "ja": "いい かんがえ！ しゃしんは たいせつ だもんね。"
+                  }
+                },
+                {
+                  "en": "I'll keep 〇〇 in it.",
+                  "ja": "〇〇 を いれるよ。",
+                  "reply": {
+                    "en": "Good idea! It will be safe there.",
+                    "ja": "いい かんがえ！ そこなら ぶじ だね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "A bag for your kit, and a box for home. Now you're ready!",
+            "ja": "ふくろは もちだし ぶくろに、はこは おうちに。これで じゅんび ばっちり！"
+          }
         }
       },
       "recap": {
@@ -7317,12 +9219,173 @@
         ],
         "aiTask": {
           "goalJa": "キコが エンバーの やくを するよ。エンバーに おはなしの かぞくの あんぜん けいかくを はっぴょうしよう。If there's an earthquake, we will ～. Our meeting place is ～. を つかおう。ほんとうの じゅうしょや ばしょは いわなくて いいよ",
-          "starterEn": "Let's pretend I'm Ember. It's Safety Plan Day! I can't wait to hear your plan. Tell me about a pretend family. If there's an earthquake, where will they go?",
+          "starterEn": "Let's pretend I'm Ember. Welcome to Safety Plan Day! Please share your family safety plan.",
           "targetExpressions": [
             "If there's an earthquake, we will go to Hilltop Park. Our meeting place is the big tree.",
             "Our emergency kit is by the front door. It has water, food, and a radio.",
             "What number do you call for an ambulance? ― You call 119."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Ember. Welcome to Safety Plan Day! Please share your family safety plan.",
+                "ja": "わたしは エンバーって ことに しよう。あんぜん けいかく はっぴょうかいへ ようこそ！ きみの かぞくの あんぜん けいかくを おしえて ください。"
+              },
+              "answers": [
+                {
+                  "en": "Sure! If there's an earthquake, we will go to Hilltop Park. Our meeting place is the big tree.",
+                  "ja": "いいよ！ じしんが おきたら、ヒルトップ・パークへ いきます。あつまる ばしょは おおきな き です。",
+                  "reply": {
+                    "en": "Hilltop Park is high and safe. Great choice!",
+                    "ja": "ヒルトップ・パークは たかくて あんぜん。いい えらびかた！"
+                  }
+                },
+                {
+                  "en": "OK! If there's an earthquake, we will go to Hilltop Park. Our meeting place is the big tree.",
+                  "ja": "うん！ じしんが おきたら、ヒルトップ・パークへ いきます。あつまる ばしょは おおきな き です。",
+                  "reply": {
+                    "en": "The big tree! It's easy to find.",
+                    "ja": "おおきな き！ みつけやすいね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Where is your emergency kit?",
+                "ja": "ひじょう もちだし ぶくろは どこに あるの？"
+              },
+              "answers": [
+                {
+                  "en": "Our emergency kit is by the front door. It has water, food, and a radio.",
+                  "ja": "ひじょう もちだし ぶくろは げんかんの そばに あります。みずと たべものと ラジオが はいって います。",
+                  "reply": {
+                    "en": "A radio! Then you can hear the news.",
+                    "ja": "ラジオ！ それなら ニュースが きけるね。"
+                  }
+                },
+                {
+                  "en": "Our emergency kit is by the front door.",
+                  "ja": "ひじょう もちだし ぶくろは げんかんの そばに あります。",
+                  "reply": {
+                    "en": "By the door! You can grab it fast.",
+                    "ja": "ドアの そば！ すぐ もって いけるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What else is in your kit? Tell me more!",
+                "ja": "ほかに なにが はいってるの？ もっと おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "It has a flashlight and batteries, too.",
+                  "ja": "かいちゅうでんとうと でんちも はいって います。",
+                  "reply": {
+                    "en": "Don't forget to check the batteries!",
+                    "ja": "でんちの チェックを わすれないでね！"
+                  }
+                },
+                {
+                  "en": "It has a first-aid kit, too.",
+                  "ja": "きゅうきゅうばこも はいって います。",
+                  "reply": {
+                    "en": "Good! Just in case someone gets hurt.",
+                    "ja": "いいね！ だれかが けがを した ときの ために ね。"
+                  }
+                },
+                {
+                  "en": "It has 〇〇, too.",
+                  "ja": "〇〇 も はいって います。",
+                  "reply": {
+                    "en": "Nice! Your kit is full of good things.",
+                    "ja": "いいね！ いい ものが いっぱい はいってるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Great plans! Quiz time. What number do you call for an ambulance?",
+                "ja": "すばらしい けいかく！ クイズの じかん。きゅうきゅうしゃを よぶには なんばんに でんわ する？"
+              },
+              "answers": [
+                {
+                  "en": "You call 119.",
+                  "ja": "119ばん です。",
+                  "reply": {
+                    "en": "Correct! One, one, nine!",
+                    "ja": "せいかい！ いち、いち、きゅう！"
+                  }
+                },
+                {
+                  "en": "You call 119. It's for fire trucks, too.",
+                  "ja": "119ばん です。しょうぼうしゃも その ばんごう です。",
+                  "reply": {
+                    "en": "Correct! Fire trucks and ambulances!",
+                    "ja": "せいかい！ しょうぼうしゃも きゅうきゅうしゃも！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're the quiz master. Ask me!",
+                "ja": "こんどは こうたい！ きみが クイズを だす ばん。わたしに きいて！"
+              },
+              "answers": [
+                {
+                  "en": "What number do you call for an ambulance?",
+                  "ja": "きゅうきゅうしゃを よぶには なんばんに でんわ する？",
+                  "reply": {
+                    "en": "I know! You call 119!",
+                    "ja": "わかった！ 119ばん！"
+                  }
+                },
+                {
+                  "en": "Quiz time! What number do you call for an ambulance?",
+                  "ja": "クイズの じかん！ きゅうきゅうしゃを よぶには なんばんに でんわ する？",
+                  "reply": {
+                    "en": "That's easy! You call 119!",
+                    "ja": "かんたん！ 119ばん！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at the Safety Lantern! What do you see?",
+                "ja": "セーフティ・ランタンを みて！ なにが みえる？"
+              },
+              "answers": [
+                {
+                  "en": "The third window is shining!",
+                  "ja": "3つめの まどが ひかってる！",
+                  "reply": {
+                    "en": "Yes! Your clear plans made it shine.",
+                    "ja": "そう！ きみの わかりやすい けいかくで ひかったの。"
+                  }
+                },
+                {
+                  "en": "Look! The third window is shining! Hooray!",
+                  "ja": "みて！ 3つめの まどが ひかってる！ やったあ！",
+                  "reply": {
+                    "en": "Hooray! Three windows now!",
+                    "ja": "やったあ！ これで まどが 3つ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Well done! Your plan was so clear.",
+            "ja": "よく できたね！ とても わかりやすい けいかく だったよ。"
+          }
         }
       },
       "recap": {
@@ -7830,12 +9893,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが エンバーの やくを するよ。エンバーと ひなん くんれんを しよう。Get under a desk and hold on. を つかって、じしんの ときの うごきかたを せつめい しよう",
-          "starterEn": "Let's pretend I'm Ember. This is a drill! Imagine the ground is shaking right now. What do you do first? Tell me step by step!",
+          "starterEn": "Let's pretend I'm Ember. Ring, ring! The bell is ringing! Is this a drill?",
           "targetExpressions": [
             "Get under a desk and hold on.",
             "What should we do if there's no desk? ― Cover your head with your bag.",
             "Stay where you are until the shaking stops."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Ember. Ring, ring! The bell is ringing! Is this a drill?",
+                "ja": "ぼくは エンバーって ことに しよう。リン、リン！ ベルが なってる！ これは くんれん？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, this is a drill. Get under a desk and hold on.",
+                  "ja": "うん、これは くんれん だよ。つくえの したに はいって、しっかり つかまって。",
+                  "reply": {
+                    "en": "OK! Let me find a desk!",
+                    "ja": "わかった！ つくえを さがすね！"
+                  }
+                },
+                {
+                  "en": "Yes! Get under a desk and hold on.",
+                  "ja": "うん！ つくえの したに はいって、しっかり つかまって。",
+                  "reply": {
+                    "en": "Got it! Where's a desk?",
+                    "ja": "わかった！ つくえは どこ？"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh no! All the desks are taken! I don't know what to do!",
+                "ja": "たいへん！ つくえが ぜんぶ ふさがってる！ どう すれば いいか わからない！"
+              },
+              "answers": [
+                {
+                  "en": "Cover your head with your bag.",
+                  "ja": "かばんで あたまを まもって。",
+                  "reply": {
+                    "en": "Like this? OK, my head is safe!",
+                    "ja": "こう？ よし、あたまは だいじょうぶ！"
+                  }
+                },
+                {
+                  "en": "Don't worry! Cover your head with your bag.",
+                  "ja": "しんぱい しないで！ かばんで あたまを まもって。",
+                  "reply": {
+                    "en": "Thank you! My bag is like a helmet!",
+                    "ja": "ありがとう！ かばんが ヘルメット みたい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's make a quiz for the little kids. You ask, and I'll answer!",
+                "ja": "ちいさい こたちの ために クイズを つくろう。きみが きいて、ぼくが こたえるね！"
+              },
+              "answers": [
+                {
+                  "en": "What should we do if there's no desk?",
+                  "ja": "つくえが なかったら どう すれば いい？",
+                  "reply": {
+                    "en": "Cover your head with your bag!",
+                    "ja": "かばんで あたまを まもる！"
+                  }
+                },
+                {
+                  "en": "Here's a quiz. What should we do if there's no desk?",
+                  "ja": "クイズ だよ。つくえが なかったら どう すれば いい？",
+                  "reply": {
+                    "en": "I know! Cover your head with your bag!",
+                    "ja": "わかった！ かばんで あたまを まもる！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "The room is still shaking! How are you holding on?",
+                "ja": "へやが まだ ゆれてる！ どうやって つかまってる？"
+              },
+              "answers": [
+                {
+                  "en": "I'm holding the desk legs tightly.",
+                  "ja": "つくえの あしを しっかり つかんでるよ。",
+                  "reply": {
+                    "en": "Good! Then the desk can't move away.",
+                    "ja": "いいね！ それなら つくえが うごいて いかないね。"
+                  }
+                },
+                {
+                  "en": "I'm holding on with both hands.",
+                  "ja": "りょうてで つかまってるよ。",
+                  "reply": {
+                    "en": "Both hands! That's strong.",
+                    "ja": "りょうて！ しっかり してるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Is it over? Can we go now?",
+                "ja": "おわった？ もう いっても いい？"
+              },
+              "answers": [
+                {
+                  "en": "Not yet. Stay where you are until the shaking stops.",
+                  "ja": "まだ だよ。ゆれが おさまるまで その ばしょに いて。",
+                  "reply": {
+                    "en": "OK. I'll wait.",
+                    "ja": "わかった。まつね。"
+                  }
+                },
+                {
+                  "en": "No! Stay where you are until the shaking stops.",
+                  "ja": "だめ！ ゆれが おさまるまで その ばしょに いて。",
+                  "reply": {
+                    "en": "Oops! I'll stay right here.",
+                    "ja": "おっと！ ここに いるね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "The shaking stopped. That was a great drill!",
+            "ja": "ゆれが おさまった。すばらしい くんれん だったね！"
+          }
         }
       },
       "recap": {
@@ -8346,12 +10538,149 @@
         ],
         "aiTask": {
           "goalJa": "ハルが エンバーの やくを するよ。エンバーと おちついて うごく れんしゅうを しよう。Stay calm. Follow your teacher. や おはしもの やくそく（Don't push, don't run, ～）を いおう",
-          "starterEn": "Let's pretend I'm Ember. The shaking has stopped, and it's time to go outside. Oh, I want to run! What should I do? Can you help me remember the rules?",
+          "starterEn": "Let's pretend I'm Ember. The shaking stopped! Let's run outside!",
           "targetExpressions": [
             "Stay calm. Follow your teacher.",
             "Why shouldn't we talk? ― Because we need to hear the teacher.",
             "Don't push, don't run, don't talk, and don't go back."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Ember. The shaking stopped! Let's run outside!",
+                "ja": "ぼくは エンバーって ことに しよう。ゆれが おさまった！ そとへ はしろう！"
+              },
+              "answers": [
+                {
+                  "en": "Wait! Stay calm. Follow your teacher.",
+                  "ja": "まって！ おちついて。せんせいに ついて いこう。",
+                  "reply": {
+                    "en": "Oops! You're right. I'll follow the teacher.",
+                    "ja": "おっと！ そうだね。せんせいに ついて いくよ。"
+                  }
+                },
+                {
+                  "en": "Stay calm. Follow your teacher.",
+                  "ja": "おちついて。せんせいに ついて いこう。",
+                  "reply": {
+                    "en": "OK. I'm calm now.",
+                    "ja": "わかった。もう おちついたよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Are there any rules for moving?",
+                "ja": "うごく ときの やくそくって ある？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Don't push, don't run, don't talk, and don't go back.",
+                  "ja": "うん！ おさない、はしらない、しゃべらない、もどらない。",
+                  "reply": {
+                    "en": "Four rules! I'll remember them.",
+                    "ja": "やくそくは 4つ！ おぼえて おくね。"
+                  }
+                },
+                {
+                  "en": "There are four rules. Don't push, don't run, don't talk, and don't go back.",
+                  "ja": "やくそくは 4つ だよ。おさない、はしらない、しゃべらない、もどらない。",
+                  "reply": {
+                    "en": "Four rules! Let's say them together.",
+                    "ja": "4つの やくそく！ いっしょに いおう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I know running and pushing are dangerous. But why shouldn't we talk?",
+                "ja": "はしったり おしたり するのが あぶないのは わかるよ。でも どうして しゃべっちゃ だめなの？"
+              },
+              "answers": [
+                {
+                  "en": "Because we need to hear the teacher.",
+                  "ja": "せんせいの こえを きく ひつようが あるから。",
+                  "reply": {
+                    "en": "Oh, I see! The teacher tells us what to do.",
+                    "ja": "そうか！ せんせいが どう するか おしえて くれるんだね。"
+                  }
+                },
+                {
+                  "en": "Because we need to hear the teacher. The teacher tells us where to go.",
+                  "ja": "せんせいの こえを きく ひつようが あるから。せんせいが どこへ いくか おしえて くれるの。",
+                  "reply": {
+                    "en": "That makes sense! I'll be quiet.",
+                    "ja": "なるほど！ しずかに するね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now quiz me! Let's see if I remember.",
+                "ja": "こんどは ぼくに クイズを だして！ おぼえて いるか ためして みて。"
+              },
+              "answers": [
+                {
+                  "en": "Why shouldn't we talk?",
+                  "ja": "どうして しゃべっちゃ だめなの？",
+                  "reply": {
+                    "en": "Because we need to hear the teacher! I remember!",
+                    "ja": "せんせいの こえを きく ひつようが あるから！ おぼえてるよ！"
+                  }
+                },
+                {
+                  "en": "Why shouldn't we run?",
+                  "ja": "どうして はしっちゃ だめなの？",
+                  "reply": {
+                    "en": "Because we might fall down!",
+                    "ja": "ころぶ かも しれない から！"
+                  }
+                },
+                {
+                  "en": "Why shouldn't we go back?",
+                  "ja": "どうして もどっちゃ だめなの？",
+                  "reply": {
+                    "en": "Because it's not safe inside!",
+                    "ja": "なかは あんぜん じゃ ない から！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Is the exit on the left or on the right?",
+                "ja": "でぐちは ひだり？ それとも みぎ？"
+              },
+              "answers": [
+                {
+                  "en": "On the right! Let's walk there quietly.",
+                  "ja": "みぎ だよ！ しずかに あるいて いこう。",
+                  "reply": {
+                    "en": "OK. Quietly, one by one.",
+                    "ja": "わかった。しずかに、ひとりずつ。"
+                  }
+                },
+                {
+                  "en": "It's on the right. Let's walk, not run.",
+                  "ja": "みぎ だよ。はしらないで、あるこう。",
+                  "reply": {
+                    "en": "Right! Walking is safer.",
+                    "ja": "そうだね！ あるく ほうが あんぜん。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "We're all outside safely. You stayed so calm!",
+            "ja": "みんな ぶじに そとに でたよ。とても おちついて いたね！"
+          }
         }
       },
       "recap": {
@@ -8846,12 +11175,141 @@
         ],
         "aiTask": {
           "goalJa": "リコが エンバーの やくを するよ。エンバーと ゆれが おさまった あとの 手じゅんを たしかめよう。First, ～. Then, ～. As soon as ～, ～. で じゅんばんに いって みよう",
-          "starterEn": "Let's pretend I'm Ember. Oh no, my step cards are all mixed up! Can you help me put them in order? What do we do first when the ground shakes?",
+          "starterEn": "Let's pretend I'm Ember. Let's put these step cards in order! This card says, Get under your desk. Which step is it?",
           "targetExpressions": [
             "As soon as the shaking stops, go outside carefully.",
             "First, get under your desk. Then, wait until the shaking stops.",
             "So, first we hide, and then we wait, right? ― That's right!"
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Ember. Let's put these step cards in order! This card says, Get under your desk. Which step is it?",
+                "ja": "わたしは エンバーって ことに しよう。てじゅんの カードを じゅんばんに ならべよう！ この カードには「つくえの したに はいる」って かいて あるよ。なんばんめの てじゅん？"
+              },
+              "answers": [
+                {
+                  "en": "It's the first step!",
+                  "ja": "1ばんめの てじゅん だよ！",
+                  "reply": {
+                    "en": "Right! Hiding comes first.",
+                    "ja": "そのとおり！ かくれるのが さいしょ。"
+                  }
+                },
+                {
+                  "en": "That's the first step. Then, we wait.",
+                  "ja": "それが 1ばんめ。つぎは まつんだよ。",
+                  "reply": {
+                    "en": "Good! Waiting comes next.",
+                    "ja": "いいね！ つぎは まつ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can you say the first two steps in order?",
+                "ja": "さいしょの 2つの てじゅんを じゅんばんに いえる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! First, get under your desk. Then, wait until the shaking stops.",
+                  "ja": "いいよ！ まず、つくえの したに はいる。つぎに、ゆれが おさまるまで まつ。",
+                  "reply": {
+                    "en": "Perfect order!",
+                    "ja": "かんぺきな じゅんばん！"
+                  }
+                },
+                {
+                  "en": "Yes! First, get under your desk. Then, wait until the shaking stops. Hold on tight!",
+                  "ja": "うん！ まず、つくえの したに はいる。つぎに、ゆれが おさまるまで まつ。しっかり つかまってね！",
+                  "reply": {
+                    "en": "Hold on tight! Good tip.",
+                    "ja": "しっかり つかまる！ いい アドバイス。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And then? Can we go out right away?",
+                "ja": "それから？ すぐに そとに でても いい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! As soon as the shaking stops, go outside carefully.",
+                  "ja": "うん！ ゆれが おさまったら すぐに、きを つけて そとに でよう。",
+                  "reply": {
+                    "en": "Carefully! Not too fast.",
+                    "ja": "きを つけて！ いそぎすぎないでね。"
+                  }
+                },
+                {
+                  "en": "As soon as the shaking stops, go outside carefully.",
+                  "ja": "ゆれが おさまったら すぐに、きを つけて そとに でよう。",
+                  "reply": {
+                    "en": "I see! But we don't run.",
+                    "ja": "なるほど！ でも はしらないんだね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "That's a lot of steps! Now, say the first two in a short way!",
+                "ja": "てじゅんが たくさん！ じゃあ、さいしょの 2つを みじかく いって みて！"
+              },
+              "answers": [
+                {
+                  "en": "So, first we hide, and then we wait, right?",
+                  "ja": "つまり、まず かくれて、それから まつ、だよね？",
+                  "reply": {
+                    "en": "That's right! Short and easy.",
+                    "ja": "そのとおり！ みじかくて かんたん。"
+                  }
+                },
+                {
+                  "en": "So, first we hide, and then we wait, right? Then we go outside.",
+                  "ja": "つまり、まず かくれて、それから まつ、だよね？ そのあと そとに でる。",
+                  "reply": {
+                    "en": "That's right! You remember all the steps.",
+                    "ja": "そのとおり！ てじゅんを ぜんぶ おぼえてるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "My turn! First, we hide. Then, we wait. Then, we go down the stairs. Am I right?",
+                "ja": "わたしの ばん！ まず、かくれる。つぎに、まつ。それから、かいだんを おりる。あってる？"
+              },
+              "answers": [
+                {
+                  "en": "That's right! And no elevators!",
+                  "ja": "そのとおり！ エレベーターは だめ！",
+                  "reply": {
+                    "en": "No elevators! Only stairs.",
+                    "ja": "エレベーターは だめ！ かいだん だけ。"
+                  }
+                },
+                {
+                  "en": "That's right! Follow the teacher down the stairs.",
+                  "ja": "そのとおり！ せんせいに ついて かいだんを おりよう。",
+                  "reply": {
+                    "en": "Yes! One step at a time.",
+                    "ja": "うん！ いちだんずつ ね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "All the cards are in order! Now we know the steps.",
+            "ja": "カードが ぜんぶ ならんだ！ これで てじゅんが わかったね。"
+          }
         }
       },
       "recap": {
@@ -9350,12 +11808,141 @@
         ],
         "aiTask": {
           "goalJa": "キコが エンバーの やくを するよ。エンバーが「もどって いい？」と きいて きたら、Don't go back inside unless an adult says it's safe. を つかって やさしく とめよう",
-          "starterEn": "Let's pretend I'm Ember. The drill is over, and we're all on the playground. Oh! I left my helmet in the classroom. Can I run back and get it?",
+          "starterEn": "Let's pretend I'm Ember. We're on the playground after the drill. Oh no! My lunch box is still in the classroom! Can I go back and get it?",
           "targetExpressions": [
             "Don't go back inside unless an adult says it's safe.",
             "Can I go back and get my lunch box? ― Not now. It can wait.",
             "Our things can wait, but our safety comes first."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Ember. We're on the playground after the drill. Oh no! My lunch box is still in the classroom! Can I go back and get it?",
+                "ja": "わたしは エンバーって ことに しよう。くんれんの あと、こうていに いるよ。あっ、たいへん！ おべんとうばこが まだ きょうしつに ある！ もどって とって きても いい？"
+              },
+              "answers": [
+                {
+                  "en": "Not now. It can wait.",
+                  "ja": "いまは だめ。あとで いいよ。",
+                  "reply": {
+                    "en": "But my rice balls are in there!",
+                    "ja": "でも おにぎりが はいってるのに！"
+                  }
+                },
+                {
+                  "en": "Wait! The building isn't safe yet.",
+                  "ja": "まって！ たてものは まだ あんぜん じゃ ないよ。",
+                  "reply": {
+                    "en": "Not safe? But I'm so hungry!",
+                    "ja": "あんぜん じゃ ないの？ でも すごく おなかが すいたよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why can't I go now?",
+                "ja": "どうして いま いっちゃ だめなの？"
+              },
+              "answers": [
+                {
+                  "en": "Because the building needs a safety check first.",
+                  "ja": "さきに たてものの あんぜん チェックが いる からだよ。",
+                  "reply": {
+                    "en": "A safety check? OK, I see.",
+                    "ja": "あんぜん チェック？ うん、わかった。"
+                  }
+                },
+                {
+                  "en": "Don't go back inside unless an adult says it's safe.",
+                  "ja": "おとなが あんぜん だと いうまで、なかに もどらないで。",
+                  "reply": {
+                    "en": "OK. I'll wait for an adult.",
+                    "ja": "わかった。おとなの ひとを まつね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "But my lunch box is important, too. What do you think?",
+                "ja": "でも おべんとうばこも だいじ だよ。きみは どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "Our things can wait, but our safety comes first.",
+                  "ja": "ものは あとでも いいけど、あんぜんが いちばん。",
+                  "reply": {
+                    "en": "You're right. Safety first!",
+                    "ja": "そうだね。あんぜんが いちばん！"
+                  }
+                },
+                {
+                  "en": "Lunch can wait! Our things can wait, but our safety comes first.",
+                  "ja": "おひるは まてるよ！ ものは あとでも いいけど、あんぜんが いちばん。",
+                  "reply": {
+                    "en": "Ha ha! OK, my lunch can wait.",
+                    "ja": "あはは！ わかった、おひるは まてるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You left something in the classroom, and I'm your friend. What will you ask me?",
+                "ja": "こんどは こうたい！ きみが きょうしつに わすれものを して、わたしが ともだち。わたしに なんて きく？"
+              },
+              "answers": [
+                {
+                  "en": "Can I go back and get my lunch box?",
+                  "ja": "もどって おべんとうばこを とって きても いい？",
+                  "reply": {
+                    "en": "Not now. It can wait.",
+                    "ja": "いまは だめ。あとで いいよ。"
+                  }
+                },
+                {
+                  "en": "Oh no! Can I go back and get my lunch box?",
+                  "ja": "たいへん！ もどって おべんとうばこを とって きても いい？",
+                  "reply": {
+                    "en": "Not now. It can wait. Safety comes first!",
+                    "ja": "いまは だめ。あとで いいよ。あんぜんが いちばん！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! I'm Ember again. Later, do we go back by the stairs or the elevator?",
+                "ja": "もとに もどろう！ わたしは また エンバー。あとで もどる ときは、かいだん？ それとも エレベーター？"
+              },
+              "answers": [
+                {
+                  "en": "The stairs! And only when an adult says it's safe.",
+                  "ja": "かいだん！ それに、おとなが あんぜん だと いった とき だけ。",
+                  "reply": {
+                    "en": "Got it! The stairs, and only with an adult's OK.",
+                    "ja": "わかった！ かいだんで、おとなが いいと いった とき だけね。"
+                  }
+                },
+                {
+                  "en": "The stairs. Never use the elevator.",
+                  "ja": "かいだん。エレベーターは ぜったいに つかわない。",
+                  "reply": {
+                    "en": "Right! The elevator might stop.",
+                    "ja": "そうだね！ エレベーターは とまる かも しれないもんね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "My lunch box can wait. Thank you for stopping me!",
+            "ja": "おべんとうばこは あとで いいね。とめて くれて ありがとう！"
+          }
         }
       },
       "recap": {
@@ -9863,12 +12450,165 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが エンバーの やくを するよ。エンバーと いっしょに ひなん くんれんの しかいを しよう。First, ～. As soon as ～, ～. で 手じゅんを じゅんばんに アナウンス しよう",
-          "starterEn": "Let's pretend I'm Ember. You are today's hosts! Here's the microphone. The drill starts in one minute. What will you say first? Time to practice!",
+          "starterEn": "Let's pretend I'm Ember. We're the hosts of the drill today! Are you ready?",
           "targetExpressions": [
             "First, get under your desk. As soon as the shaking stops, line up at the door.",
             "This is a drill. Please listen carefully.",
             "Is everyone here? ― Yes, everyone is here!"
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Ember. We're the hosts of the drill today! Are you ready?",
+                "ja": "ぼくは エンバーって ことに しよう。きょうは ぼくたちが くんれんの しかい だよ！ じゅんびは いい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I'm ready.",
+                  "ja": "うん！ じゅんび できたよ。",
+                  "reply": {
+                    "en": "Great! Here's the microphone.",
+                    "ja": "よし！ はい、マイク。"
+                  }
+                },
+                {
+                  "en": "Yes! Let's do it together.",
+                  "ja": "うん！ いっしょに やろう。",
+                  "reply": {
+                    "en": "OK! Here's the microphone.",
+                    "ja": "うん！ はい、マイク。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "The drill starts now. What will you say first?",
+                "ja": "くんれんが はじまるよ。さいしょに なんて いう？"
+              },
+              "answers": [
+                {
+                  "en": "Good morning, everyone. This is a drill. Please listen carefully.",
+                  "ja": "みなさん、おはよう ございます。これは くんれん です。よく きいて ください。",
+                  "reply": {
+                    "en": "Nice and clear! Everyone is listening.",
+                    "ja": "はっきり きこえたよ！ みんな きいてる。"
+                  }
+                },
+                {
+                  "en": "This is a drill. Please listen carefully.",
+                  "ja": "これは くんれん です。よく きいて ください。",
+                  "reply": {
+                    "en": "Great! Everyone is quiet now.",
+                    "ja": "いいね！ みんな しずかに なったよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now tell everyone the steps!",
+                "ja": "こんどは みんなに てじゅんを つたえて！"
+              },
+              "answers": [
+                {
+                  "en": "First, get under your desk. As soon as the shaking stops, line up at the door.",
+                  "ja": "まず、つくえの したに はいって ください。ゆれが おさまったら すぐに、ドアの ところに ならんで ください。",
+                  "reply": {
+                    "en": "Look! Everyone is under the desks.",
+                    "ja": "みて！ みんな つくえの したに いるよ。"
+                  }
+                },
+                {
+                  "en": "OK! First, get under your desk. As soon as the shaking stops, line up at the door.",
+                  "ja": "はい！ まず、つくえの したに はいって ください。ゆれが おさまったら すぐに、ドアの ところに ならんで ください。",
+                  "reply": {
+                    "en": "Everyone is hiding! You sound like a real host.",
+                    "ja": "みんな かくれてる！ ほんものの しかい みたい。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "The shaking stopped. Some kids look worried. Do we walk or run?",
+                "ja": "ゆれが おさまったよ。しんぱい そうな こも いる。あるく？ それとも はしる？"
+              },
+              "answers": [
+                {
+                  "en": "We walk! Stay calm, everybody.",
+                  "ja": "あるくよ！ みんな、おちついて。",
+                  "reply": {
+                    "en": "I'm a slow, quiet turtle!",
+                    "ja": "ぼくは ゆっくり しずかな カメ だよ！"
+                  }
+                },
+                {
+                  "en": "We walk. Don't run, and don't push.",
+                  "ja": "あるくよ。はしらないで、おさないで。",
+                  "reply": {
+                    "en": "Slow and quiet, like a turtle!",
+                    "ja": "カメ みたいに ゆっくり しずかに！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Every class is on the playground now. What should we ask the teachers?",
+                "ja": "どの クラスも こうていに でたよ。せんせいたちに なんて きく？"
+              },
+              "answers": [
+                {
+                  "en": "Is everyone here?",
+                  "ja": "みんな いますか？",
+                  "reply": {
+                    "en": "The teachers are counting now.",
+                    "ja": "せんせいたちが いま かぞえてるよ。"
+                  }
+                },
+                {
+                  "en": "Teachers, is everyone here?",
+                  "ja": "せんせいたち、みんな いますか？",
+                  "reply": {
+                    "en": "Let's wait for their answer.",
+                    "ja": "こたえを まとう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're a teacher, and I'm the host. Is everyone here?",
+                "ja": "こんどは こうたい！ きみが せんせいで、ぼくが しかい。みんな いますか？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, everyone is here!",
+                  "ja": "はい、みんな います！",
+                  "reply": {
+                    "en": "Wonderful! Look, the fourth window of the Safety Lantern is shining!",
+                    "ja": "すばらしい！ みて、セーフティ・ランタンの 4つめの まどが ひかってる！"
+                  }
+                },
+                {
+                  "en": "Yes, everyone is here! All thirty kids!",
+                  "ja": "はい、みんな います！ 30にん ぜんいん！",
+                  "reply": {
+                    "en": "All thirty! Look, the fourth window of the lantern is shining!",
+                    "ja": "30にん ぜんいん！ みて、ランタンの 4つめの まどが ひかってる！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "The drill is over. You were a great host!",
+            "ja": "くんれんは おわり。きみは すてきな しかい だったよ！"
+          }
         }
       },
       "recap": {
@@ -10369,12 +13109,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルが トモおばあちゃんの やくを するよ。トモおばあちゃんに How can we help? と きいて、We can ～. で できる ことを つたえよう。What can I do? とも きいて みよう",
-          "starterEn": "Let's pretend I'm Grandma Tomo. Hello, dear! Welcome to the volunteer center. We have so many jobs today. There's water to carry and blankets to fold. Would you like to help?",
+          "starterEn": "Let's pretend I'm Grandma Tomo. Welcome to the volunteer center! There's so much work today!",
           "targetExpressions": [
             "How can we help? We can carry water.",
             "What can I do? ― You can fold the blankets.",
             "This box is heavy. Let's lift it together."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Grandma Tomo. Welcome to the volunteer center! There's so much work today!",
+                "ja": "わたしは トモおばあちゃんって ことに しよう。ボランティアセンターへ ようこそ！ きょうは しごとが たくさん あるのよ！"
+              },
+              "answers": [
+                {
+                  "en": "How can we help? We can carry water.",
+                  "ja": "なにを てつだえば いい？ みずを はこべるよ。",
+                  "reply": {
+                    "en": "Thank you! Please carry the bottles to the school gym.",
+                    "ja": "ありがとう！ ペットボトルを がっこうの たいいくかんへ はこんで ちょうだい。"
+                  }
+                },
+                {
+                  "en": "Hello! How can we help? We can carry water.",
+                  "ja": "こんにちは！ なにを てつだえば いい？ みずを はこべるよ。",
+                  "reply": {
+                    "en": "Oh, thank you! Please take the bottles to the school gym.",
+                    "ja": "まあ、ありがとう！ ペットボトルを がっこうの たいいくかんへ もって いって ちょうだい。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Wonderful! All the bottles are in the gym now. Do you want another job?",
+                "ja": "すばらしい！ ペットボトルは ぜんぶ たいいくかんに とどいたわ。ほかの しごとも する？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! What can I do?",
+                  "ja": "うん！ わたしは なにが できる？",
+                  "reply": {
+                    "en": "Let's see. The blankets need folding.",
+                    "ja": "そうねえ。もうふを たたまないと いけないの。"
+                  }
+                },
+                {
+                  "en": "Sure! What can I do next?",
+                  "ja": "いいよ！ つぎは なにが できる？",
+                  "reply": {
+                    "en": "Next? Please help me with the blankets.",
+                    "ja": "つぎ？ もうふの しごとを てつだって ちょうだい。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Grandma Tomo, and I'm a volunteer. What can I do?",
+                "ja": "こんどは こうたい！ きみが トモおばあちゃんで、ぼくが ボランティア。なにが できる？"
+              },
+              "answers": [
+                {
+                  "en": "You can fold the blankets.",
+                  "ja": "もうふを たたんで ちょうだい。",
+                  "reply": {
+                    "en": "OK! I'm good at folding.",
+                    "ja": "はい！ たたむのは とくい です。"
+                  }
+                },
+                {
+                  "en": "You can fold the blankets and put them in the blue boxes.",
+                  "ja": "もうふを たたんで、あおい はこに いれて ちょうだい。",
+                  "reply": {
+                    "en": "The blue boxes! Got it.",
+                    "ja": "あおい はこ ですね！ わかりました。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! I'm Grandma Tomo again. Oh dear, this box of blankets is full. Can you carry it to the truck?",
+                "ja": "もとに もどろう！ わたしは また トモおばあちゃん。あらあら、もうふの はこが いっぱいに なったわ。トラックまで はこべる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Oof! This box is heavy. Let's lift it together.",
+                  "ja": "いいよ！ うっ！ この はこ、おもい。いっしょに もちあげよう。",
+                  "reply": {
+                    "en": "Thank you! One, two, three, lift!",
+                    "ja": "ありがとう！ いち、に、さん、よいしょ！"
+                  }
+                },
+                {
+                  "en": "OK! This box is heavy. Let's lift it together.",
+                  "ja": "うん！ この はこ、おもい。いっしょに もちあげよう。",
+                  "reply": {
+                    "en": "Good idea! Teamwork makes it easy.",
+                    "ja": "いい かんがえ！ ちからを あわせれば かんたんね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Helping each other makes everyone stronger. How do you feel?",
+                "ja": "たすけあうと みんな つよく なれるのよ。いま どんな きもち？"
+              },
+              "answers": [
+                {
+                  "en": "I feel happy because I helped.",
+                  "ja": "てつだえたから うれしい きもち。",
+                  "reply": {
+                    "en": "Me too! Helping feels good.",
+                    "ja": "わたしも！ てつだうって きもちが いいわね。"
+                  }
+                },
+                {
+                  "en": "I'm tired, but I'm happy!",
+                  "ja": "つかれたけど、うれしい！",
+                  "reply": {
+                    "en": "Ha ha! Have some tea and rest.",
+                    "ja": "あはは！ おちゃを のんで やすんでね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thank you for your help today. You're wonderful volunteers!",
+            "ja": "きょうは てつだって くれて ありがとう。すてきな ボランティアさん たちね！"
+          }
         }
       },
       "recap": {
@@ -10875,12 +13744,141 @@
         ],
         "aiTask": {
           "goalJa": "リコが きんじょの おじいさんの やくを するよ。きんじょの おじいさんに Are you OK? Do you need anything? と こえを かけよう。Can I help you ～? で てつだいも もうしでて みよう",
-          "starterEn": "Let's pretend I'm an old man who lives next door. Oh, hello there! It was very windy last night. I'm fine, but my garden chairs fell over, and I have a heavy bag of oranges.",
+          "starterEn": "Let's pretend I'm an old man on a bench in Harbor Town. Oh dear, oh dear!",
           "targetExpressions": [
             "Are you OK? Do you need anything?",
             "Can I help you carry that? ― Thank you. That's very kind.",
             "Let's check on the family next door, too."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm an old man on a bench in Harbor Town. Oh dear, oh dear!",
+                "ja": "わたしは ハーバータウンの ベンチに すわって いる おじいさんって ことに しよう。やれやれ、こまったなあ！"
+              },
+              "answers": [
+                {
+                  "en": "Good morning! Are you OK? Do you need anything?",
+                  "ja": "おはよう ございます！ だいじょうぶ ですか？ なにか ひつような ものは ありますか？",
+                  "reply": {
+                    "en": "I'm fine, but this bag of oranges is a little heavy.",
+                    "ja": "げんき だけど、この オレンジの ふくろが ちょっと おもくてね。"
+                  }
+                },
+                {
+                  "en": "Are you OK? Do you need anything?",
+                  "ja": "だいじょうぶ ですか？ なにか ひつような ものは ありますか？",
+                  "reply": {
+                    "en": "Thank you for asking. This bag of oranges is a little heavy.",
+                    "ja": "きいて くれて ありがとう。この オレンジの ふくろが ちょっと おもくてね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I live just up the hill. Hmm, how can I carry these oranges?",
+                "ja": "すぐ そこの さかの うえに すんで いるんだ。うーん、この オレンジ、どう やって はこぼうかな？"
+              },
+              "answers": [
+                {
+                  "en": "Can I help you carry that?",
+                  "ja": "それを はこぶのを てつだいましょうか？",
+                  "reply": {
+                    "en": "Oh, thank you! You're so kind.",
+                    "ja": "おお、ありがとう！ やさしいね。"
+                  }
+                },
+                {
+                  "en": "Don't worry. Can I help you carry that?",
+                  "ja": "しんぱい しないで。それを はこぶのを てつだいましょうか？",
+                  "reply": {
+                    "en": "Really? Thank you very much!",
+                    "ja": "ほんとうかい？ どうも ありがとう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! I'm the kind kid, and you're the old man. Can I help you carry that?",
+                "ja": "こんどは こうたい！ わたしが しんせつな こどもで、きみが おじいさん。それを はこぶのを てつだいましょうか？"
+              },
+              "answers": [
+                {
+                  "en": "Thank you. That's very kind.",
+                  "ja": "ありがとう。とても しんせつ だね。",
+                  "reply": {
+                    "en": "You're welcome! Let's go together.",
+                    "ja": "どういたしまして！ いっしょに いきましょう。"
+                  }
+                },
+                {
+                  "en": "Oh, thank you. That's very kind. My legs are tired today.",
+                  "ja": "おお、ありがとう。とても しんせつ だね。きょうは あしが つかれて いてね。",
+                  "reply": {
+                    "en": "Then let's walk slowly.",
+                    "ja": "じゃあ、ゆっくり あるきましょう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! I'm the old man again. Here's my house. The family next door has a little baby!",
+                "ja": "もとに もどろう！ わたしは また おじいさん。ここが わたしの いえ。となりの いえには ちいさな あかちゃんが いるんだよ！"
+              },
+              "answers": [
+                {
+                  "en": "Let's check on the family next door, too.",
+                  "ja": "となりの いえの ひとたちの ようすも みに いこう。",
+                  "reply": {
+                    "en": "Good idea! They will be so happy.",
+                    "ja": "いい かんがえ！ きっと とても よろこぶよ。"
+                  }
+                },
+                {
+                  "en": "A baby! Let's check on the family next door, too.",
+                  "ja": "あかちゃん！ となりの いえの ひとたちの ようすも みに いこう。",
+                  "reply": {
+                    "en": "Yes! Maybe they need some help.",
+                    "ja": "そうだね！ てつだいが ひつよう かも しれない。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Thank you for your kind words. How can I thank you?",
+                "ja": "やさしい ことばを ありがとう。どう おれいを したら いいかな？"
+              },
+              "answers": [
+                {
+                  "en": "You're welcome! Have a nice day!",
+                  "ja": "どういたしまして！ いい いちにちを！",
+                  "reply": {
+                    "en": "You too! Here, take an orange.",
+                    "ja": "きみもね！ ほら、オレンジを 1つ どうぞ。"
+                  }
+                },
+                {
+                  "en": "No problem! See you next time!",
+                  "ja": "いいんですよ！ また ね！",
+                  "reply": {
+                    "en": "Thank you! Here, take an orange.",
+                    "ja": "ありがとう！ ほら、オレンジを 1つ どうぞ。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Kind words make a town warm. Have a good day!",
+            "ja": "やさしい ことばで まちが あたたかく なるね。いい いちにちを！"
+          }
         }
       },
       "recap": {
@@ -11380,12 +14378,141 @@
         ],
         "aiTask": {
           "goalJa": "キコが りょこうしゃの やくを するよ。りょこうしゃに、これは くんれん（drill）だと つたえて、This way, please. The shelter is over there. で ひなんじょへ やさしく あんないしよう",
-          "starterEn": "Let's pretend I'm a traveler. Excuse me! I just got off the ferry. I heard an announcement, but I don't understand Japanese. What's happening? Where should I go?",
+          "starterEn": "Let's pretend I'm a traveler at the harbor. I just got off the ferry. Excuse me!",
           "targetExpressions": [
             "This way, please. The shelter is over there.",
             "Do you speak English? ― Yes, a little.",
             "Follow me. Let's walk together."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm a traveler at the harbor. I just got off the ferry. Excuse me!",
+                "ja": "わたしは みなとに いる りょこうしゃって ことに しよう。フェリーを おりた ところ。すみません！"
+              },
+              "answers": [
+                {
+                  "en": "Hello! Do you speak English?",
+                  "ja": "こんにちは！ えいごを はなしますか？",
+                  "reply": {
+                    "en": "Yes, a little.",
+                    "ja": "はい、すこし。"
+                  }
+                },
+                {
+                  "en": "Hi! Can I help you? Do you speak English?",
+                  "ja": "こんにちは！ おてつだい しましょうか？ えいごを はなしますか？",
+                  "reply": {
+                    "en": "Yes, a little. Thank you!",
+                    "ja": "はい、すこし。ありがとう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What is that announcement?",
+                "ja": "あの ほうそうは なに？"
+              },
+              "answers": [
+                {
+                  "en": "Don't worry. It's a drill.",
+                  "ja": "しんぱい しないで。くんれん です。",
+                  "reply": {
+                    "en": "A drill? Phew! But I don't know where to go.",
+                    "ja": "くんれん？ よかった！ でも どこへ いけば いいか わからないの。"
+                  }
+                },
+                {
+                  "en": "It's a drill. Everyone is going to the shelter.",
+                  "ja": "くんれん です。みんな ひなんじょへ いきます。",
+                  "reply": {
+                    "en": "The shelter? I don't know where it is.",
+                    "ja": "ひなんじょ？ どこに あるか わからないの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can you help me? Where is the shelter?",
+                "ja": "たすけて くれる？ ひなんじょは どこ？"
+              },
+              "answers": [
+                {
+                  "en": "This way, please. The shelter is over there.",
+                  "ja": "こちらへ どうぞ。ひなんじょは あそこ です。",
+                  "reply": {
+                    "en": "Over there? Oh, I see the sign!",
+                    "ja": "あそこ？ あっ、かんばんが みえた！"
+                  }
+                },
+                {
+                  "en": "Yes! This way, please. The shelter is over there.",
+                  "ja": "はい！ こちらへ どうぞ。ひなんじょは あそこ です。",
+                  "reply": {
+                    "en": "Thank you! It's not far.",
+                    "ja": "ありがとう！ とおく ないのね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I'm a little scared. There are so many people!",
+                "ja": "ちょっと こわいな。ひとが すごく おおい！"
+              },
+              "answers": [
+                {
+                  "en": "Follow me. Let's walk together.",
+                  "ja": "ついて きて ください。いっしょに あるきましょう。",
+                  "reply": {
+                    "en": "Thank you. I feel better now.",
+                    "ja": "ありがとう。すこし あんしん した。"
+                  }
+                },
+                {
+                  "en": "Don't worry. Follow me. Let's walk together.",
+                  "ja": "しんぱい しないで。ついて きて ください。いっしょに あるきましょう。",
+                  "reply": {
+                    "en": "OK! Walking together is nice.",
+                    "ja": "うん！ いっしょに あるくと いいね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're the traveler, and I'm the helper. Do you speak English?",
+                "ja": "こんどは こうたい！ きみが りょこうしゃで、わたしが おてつだいの ひと。えいごを はなしますか？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, a little.",
+                  "ja": "はい、すこし。",
+                  "reply": {
+                    "en": "Great! Don't worry. I'll help you.",
+                    "ja": "よかった！ しんぱい しないで。たすけますね。"
+                  }
+                },
+                {
+                  "en": "Yes, a little. Thank you for helping me.",
+                  "ja": "はい、すこし。たすけて くれて ありがとう。",
+                  "reply": {
+                    "en": "You're welcome! The shelter is this way.",
+                    "ja": "どういたしまして！ ひなんじょは こっち です。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Great practice! A smile and short words help a lot.",
+            "ja": "いい れんしゅう だったね！ えがおと みじかい ことばは とても やくに たつよ。"
+          }
         }
       },
       "recap": {
@@ -11887,12 +15014,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが トモおばあちゃんの やくを するよ。トモおばあちゃんに むかしの おはなしを きこう。What happened after ～? と きいて、～ were rebuilt by ～. を つかって まとめて みよう",
-          "starterEn": "Let's pretend I'm Grandma Tomo. Come and sit down, dear. Would you like to hear an old story about our island? It's a made-up story, but it's full of kind people. Ask me anything!",
+          "starterEn": "Let's pretend I'm Grandma Tomo. Here's a made-up story about the island. Fifty years ago, a big typhoon came to the island!",
           "targetExpressions": [
             "Many houses were rebuilt by volunteers.",
             "Everyone went to the shelter early, so everyone was safe.",
             "What happened after the typhoon? ― People from all over Japan came to help."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Grandma Tomo. Here's a made-up story about the island. Fifty years ago, a big typhoon came to the island!",
+                "ja": "わたしは トモおばあちゃんって ことに しよう。しまの つくりばなしを するわね。50ねん まえ、おおきな たいふうが しまに きたの！"
+              },
+              "answers": [
+                {
+                  "en": "Oh no! Was everyone OK?",
+                  "ja": "たいへん！ みんな ぶじ だった？",
+                  "reply": {
+                    "en": "Yes. Everyone went to the shelter early, so everyone was safe.",
+                    "ja": "ええ。みんな はやめに ひなんじょへ いったから、みんな ぶじ だったのよ。"
+                  }
+                },
+                {
+                  "en": "A big typhoon? Was everyone OK?",
+                  "ja": "おおきな たいふう？ みんな ぶじ だった？",
+                  "reply": {
+                    "en": "Yes, everyone was safe. They went to the shelter early.",
+                    "ja": "ええ、みんな ぶじ だったわ。はやめに ひなんじょへ いったの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you tell that part of the story. Can you do it?",
+                "ja": "こんどは きみが その ところを おはなし して。できる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Everyone went to the shelter early, so everyone was safe.",
+                  "ja": "いいよ！ みんな はやめに ひなんじょへ いったから、みんな ぶじ だったんだ。",
+                  "reply": {
+                    "en": "Perfect! Going early is so important.",
+                    "ja": "かんぺき！ はやめに いくのは とても だいじ なのよ。"
+                  }
+                },
+                {
+                  "en": "OK! Everyone went to the shelter early, so everyone was safe. Smart!",
+                  "ja": "うん！ みんな はやめに ひなんじょへ いったから、みんな ぶじ だったんだ。かしこい！",
+                  "reply": {
+                    "en": "Yes! They were very smart.",
+                    "ja": "そうね！ みんな とても かしこかったわ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "But the strong wind broke many houses. Ask me a question!",
+                "ja": "でも つよい かぜで たくさんの いえが こわれたの。しつもん して！"
+              },
+              "answers": [
+                {
+                  "en": "What happened after the typhoon?",
+                  "ja": "たいふうの あと、どう なったの？",
+                  "reply": {
+                    "en": "Many kind people came to help!",
+                    "ja": "しんせつな ひとが たくさん てつだいに きたのよ！"
+                  }
+                },
+                {
+                  "en": "Oh no! What happened after the typhoon?",
+                  "ja": "たいへん！ たいふうの あと、どう なったの？",
+                  "reply": {
+                    "en": "Don't worry! Lots of people came to help.",
+                    "ja": "しんぱい しないで！ たくさんの ひとが てつだいに きたのよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Grandma Tomo, and I'm a child. What happened after the typhoon?",
+                "ja": "こんどは こうたい！ きみが トモおばあちゃんで、ぼくが こども。たいふうの あと、どう なったの？"
+              },
+              "answers": [
+                {
+                  "en": "People from all over Japan came to help.",
+                  "ja": "にほんじゅうから ひとが てつだいに きたのよ。",
+                  "reply": {
+                    "en": "From all over Japan? How nice!",
+                    "ja": "にほんじゅうから？ すてき！"
+                  }
+                },
+                {
+                  "en": "People from all over Japan came to help. Many houses were rebuilt by volunteers.",
+                  "ja": "にほんじゅうから ひとが てつだいに きたのよ。たくさんの いえが ボランティアの ひとたちに よって たてなおされたの。",
+                  "reply": {
+                    "en": "Volunteers rebuilt the houses? Wow!",
+                    "ja": "ボランティアが いえを たてなおしたの？ すごい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! I'm Grandma Tomo again. So, what did the volunteers do?",
+                "ja": "もとに もどろう！ わたしは また トモおばあちゃん。じゃあ、ボランティアの ひとたちは なにを したの？"
+              },
+              "answers": [
+                {
+                  "en": "Many houses were rebuilt by volunteers.",
+                  "ja": "たくさんの いえが ボランティアの ひとたちに よって たてなおされたんだ。",
+                  "reply": {
+                    "en": "Yes! And they built a strong seawall, too.",
+                    "ja": "そう！ それに じょうぶな ぼうはていも つくったのよ。"
+                  }
+                },
+                {
+                  "en": "Many houses were rebuilt by volunteers. That's why there's a volunteer center now!",
+                  "ja": "たくさんの いえが ボランティアの ひとたちに よって たてなおされたんだ。だから いま ボランティアセンターが あるんだね！",
+                  "reply": {
+                    "en": "That's right! It's a made-up story, but the lesson is true.",
+                    "ja": "そのとおり！ つくった おはなし だけど、だいじな ことは ほんとうよ。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Helping each other makes a place stronger. Remember that!",
+            "ja": "たすけあうと、まちは もっと つよく なるの。おぼえて おいてね！"
+          }
         }
       },
       "recap": {
@@ -12399,12 +15655,165 @@
         ],
         "aiTask": {
           "goalJa": "ハルが まいごの りょこうしゃの やくを するよ。まいごの りょこうしゃを Don't worry. I'll show you the way. で あんしん させよう。Are you OK? と きいて、ひなんじょまで あんないしよう",
-          "starterEn": "Let's pretend I'm a traveler. Hello! I'm sorry, I'm a little lost. I heard the drill announcement, but I don't know where the shelter is. Can you help me?",
+          "starterEn": "Let's pretend I'm a lost traveler at the volunteer center. Excuse me! Can you help me?",
           "targetExpressions": [
             "Don't worry. I'll show you the way.",
             "Are you OK? ― I'm a little lost.",
             "How can we help? ― Please pack socks, gloves, and a warm hat."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm a lost traveler at the volunteer center. Excuse me! Can you help me?",
+                "ja": "ぼくは ボランティアセンターで まいごに なった りょこうしゃって ことに しよう。すみません！ たすけて くれますか？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Are you OK?",
+                  "ja": "いいよ！ だいじょうぶ？",
+                  "reply": {
+                    "en": "I'm a little lost. And I don't speak Japanese.",
+                    "ja": "ちょっと みちに まよったの。それに にほんごが はなせないんだ。"
+                  }
+                },
+                {
+                  "en": "Of course! Are you OK?",
+                  "ja": "もちろん！ だいじょうぶ？",
+                  "reply": {
+                    "en": "Not really. I'm a little lost.",
+                    "ja": "あまり だいじょうぶ じゃ ないんだ。ちょっと みちに まよったの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I need to go to the shelter, but I don't know the way!",
+                "ja": "ひなんじょへ いきたいけど、みちが わからないんだ！"
+              },
+              "answers": [
+                {
+                  "en": "Don't worry. I'll show you the way.",
+                  "ja": "しんぱい しないで。みちを あんない するよ。",
+                  "reply": {
+                    "en": "Oh, thank you! You're so kind.",
+                    "ja": "わあ、ありがとう！ やさしいね。"
+                  }
+                },
+                {
+                  "en": "Don't worry. I'll show you the way. It's near the school.",
+                  "ja": "しんぱい しないで。みちを あんない するよ。がっこうの ちかく だよ。",
+                  "reply": {
+                    "en": "Near the school? Thank you!",
+                    "ja": "がっこうの ちかく？ ありがとう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're the lost traveler, and I'm the helper. Are you OK?",
+                "ja": "こんどは こうたい！ きみが まいごの りょこうしゃで、ぼくが おてつだいの ひと。だいじょうぶ？"
+              },
+              "answers": [
+                {
+                  "en": "I'm a little lost.",
+                  "ja": "ちょっと みちに まよったの。",
+                  "reply": {
+                    "en": "Don't worry. I'll take you there.",
+                    "ja": "しんぱい しないで。つれて いって あげる。"
+                  }
+                },
+                {
+                  "en": "I'm a little lost. Where is the shelter?",
+                  "ja": "ちょっと みちに まよったの。ひなんじょは どこ？",
+                  "reply": {
+                    "en": "It's near the school. Follow me!",
+                    "ja": "がっこうの ちかく だよ。ついて きて！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Good practice! Now let's go to Station Three. What should we ask the volunteers there?",
+                "ja": "いい れんしゅう！ じゃあ、コーナー 3へ いこう。そこの ボランティアの ひとに なんて きく？"
+              },
+              "answers": [
+                {
+                  "en": "How can we help?",
+                  "ja": "なにを てつだえば いいですか？",
+                  "reply": {
+                    "en": "Good! That's the perfect question.",
+                    "ja": "いいね！ ぴったりの しつもん だよ。"
+                  }
+                },
+                {
+                  "en": "Hello! How can we help?",
+                  "ja": "こんにちは！ なにを てつだえば いいですか？",
+                  "reply": {
+                    "en": "Nice and friendly!",
+                    "ja": "あかるくて いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're the leader of Station Three. How can we help?",
+                "ja": "こんどは こうたい！ きみが コーナー 3の リーダー。なにを てつだえば いいですか？"
+              },
+              "answers": [
+                {
+                  "en": "Please pack socks, gloves, and a warm hat.",
+                  "ja": "くつしたと てぶくろと あたたかい ぼうしを つめて ください。",
+                  "reply": {
+                    "en": "Socks, gloves, and a hat. Got it!",
+                    "ja": "くつした、てぶくろ、ぼうし。わかった！"
+                  }
+                },
+                {
+                  "en": "Please pack socks, gloves, and a warm hat. It's cold at night.",
+                  "ja": "くつしたと てぶくろと あたたかい ぼうしを つめて ください。よるは さむいんです。",
+                  "reply": {
+                    "en": "Cold at night? Then let's pack lots!",
+                    "ja": "よるは さむいの？ じゃあ たくさん つめよう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! The fifth window of the lantern is shining! How many windows are still dark?",
+                "ja": "みて！ ランタンの 5つめの まどが ひかってる！ まだ くらい まどは いくつ？"
+              },
+              "answers": [
+                {
+                  "en": "Only one window is still dark!",
+                  "ja": "くらい まどは あと 1つ だけ！",
+                  "reply": {
+                    "en": "Just one more! We can do it!",
+                    "ja": "あと 1つ！ ぼくたちなら できる！"
+                  }
+                },
+                {
+                  "en": "One! Only one window is dark now.",
+                  "ja": "1つ！ くらい まどは もう 1つ だけ。",
+                  "reply": {
+                    "en": "Yes! We're almost there!",
+                    "ja": "うん！ もう すこし だね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Helping people makes the lantern shine. Great work!",
+            "ja": "ひとを たすけると ランタンが ひかるんだね。すばらしい！"
+          }
         }
       },
       "recap": {
@@ -12914,12 +16323,149 @@
         ],
         "aiTask": {
           "goalJa": "リコが エンバーの やくを するよ。エンバーと いっしょに ぼうさい ポスターを かんがえよう。Be ready! Know your exits! の ような みじかい よびかけを つくって、Make sure ～. で アドバイスも しよう",
-          "starterEn": "Let's pretend I'm Ember. Hi, poster makers! Safety first, fun always! I'm making a poster for the festival, too. What should I write on it? What should I draw?",
+          "starterEn": "Let's pretend I'm Ember. Let's make safety posters for the festival! Do you have a question?",
           "targetExpressions": [
             "Be ready! Know your exits!",
             "What should we put on the poster? ― Let's draw an emergency kit.",
             "Make sure the letters are big and easy to read."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Ember. Let's make safety posters for the festival! Do you have a question?",
+                "ja": "わたしは エンバーって ことに しよう。フェスティバルの ぼうさい ポスターを つくろう！ なにか しつもん ある？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! What should we put on the poster?",
+                  "ja": "うん！ ポスターに なにを のせたら いい？",
+                  "reply": {
+                    "en": "Good question! Let's think together.",
+                    "ja": "いい しつもん！ いっしょに かんがえよう。"
+                  }
+                },
+                {
+                  "en": "Yes! What should we put on the poster first?",
+                  "ja": "うん！ ポスターに さいしょに なにを のせたら いい？",
+                  "reply": {
+                    "en": "Good question! A picture is a good start.",
+                    "ja": "いい しつもん！ えから はじめると いいね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! I'll ask you. What should we put on the poster?",
+                "ja": "こんどは こうたい！ わたしが きくね。ポスターに なにを のせたら いい？"
+              },
+              "answers": [
+                {
+                  "en": "Let's draw an emergency kit.",
+                  "ja": "ひじょう もちだし ぶくろを かこう。",
+                  "reply": {
+                    "en": "Great idea! Water, food, and a flashlight!",
+                    "ja": "いい かんがえ！ みずと たべものと かいちゅうでんとう！"
+                  }
+                },
+                {
+                  "en": "Let's draw an emergency kit with a flashlight.",
+                  "ja": "かいちゅうでんとうの はいった ひじょう もちだし ぶくろを かこう。",
+                  "reply": {
+                    "en": "A flashlight! Everyone will understand.",
+                    "ja": "かいちゅうでんとう！ みんな わかるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "We need a big title, too. Any ideas?",
+                "ja": "おおきな タイトルも いるね。なにか いい かんがえ ある？"
+              },
+              "answers": [
+                {
+                  "en": "Be ready! Know your exits!",
+                  "ja": "そなえよう！ でぐちを しって おこう！",
+                  "reply": {
+                    "en": "Short and strong! I love it.",
+                    "ja": "みじかくて つよい！ すてき。"
+                  }
+                },
+                {
+                  "en": "How about this? Be ready! Know your exits!",
+                  "ja": "これは どう？ そなえよう！ でぐちを しって おこう！",
+                  "reply": {
+                    "en": "Perfect! It's easy to remember.",
+                    "ja": "かんぺき！ おぼえやすいね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "My letters are so small. Can you give me some advice?",
+                "ja": "わたしの もじ、すごく ちいさいの。なにか アドバイス くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Make sure the letters are big and easy to read.",
+                  "ja": "いいよ！ もじは かならず おおきく、よみやすく してね。",
+                  "reply": {
+                    "en": "Big letters! OK, I'll try again.",
+                    "ja": "おおきな もじ！ よし、もう いちど かくね。"
+                  }
+                },
+                {
+                  "en": "Yes! Make sure the letters are big and easy to read. Use a red marker!",
+                  "ja": "うん！ もじは かならず おおきく、よみやすく してね。あかい マーカーを つかって！",
+                  "reply": {
+                    "en": "A red marker! Great idea.",
+                    "ja": "あかい マーカー！ いい かんがえ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What else can we add to the poster?",
+                "ja": "ポスターに ほかに なにを たせる？"
+              },
+              "answers": [
+                {
+                  "en": "Let's add Drop, Cover, Hold On, too.",
+                  "ja": "「ひくく、まもって、じっと して」も たそう。",
+                  "reply": {
+                    "en": "Yes! Everyone needs to know that.",
+                    "ja": "うん！ みんなが しって おかないとね。"
+                  }
+                },
+                {
+                  "en": "Let's add some stickers!",
+                  "ja": "シールを はろう！",
+                  "reply": {
+                    "en": "Fun! Stickers make it colorful.",
+                    "ja": "たのしい！ シールで カラフルに なるね。"
+                  }
+                },
+                {
+                  "en": "Let's add 〇〇, too.",
+                  "ja": "〇〇 も たそう。",
+                  "reply": {
+                    "en": "Nice idea! Let's add it.",
+                    "ja": "いい かんがえ！ たそう。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Wonderful posters! Everyone at the festival will understand them.",
+            "ja": "すてきな ポスター！ フェスティバルの みんなが わかって くれるよ。"
+          }
         }
       },
       "recap": {
@@ -13431,12 +16977,141 @@
         ],
         "aiTask": {
           "goalJa": "キコが やどの スタッフの やくを するよ。やどの スタッフに ひなんカードの てじゅんを せつめいしよう。First, ～. Then, ～. で じゅんばんを いって、Let me check. で たしかめよう",
-          "starterEn": "Let's pretend I work at this inn. Welcome! Before you go to your room, please look at the safety card on the door. If the alarm rings, what should you do first?",
+          "starterEn": "Let's pretend I'm a new staff member at the inn. Can you help me practice the evacuation card?",
           "targetExpressions": [
             "Read the instructions. What should you do first?",
             "First, stay calm and listen. Then, follow the arrows.",
             "Let me check. So, first we listen, and then we use the stairs, right?"
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm a new staff member at the inn. Can you help me practice the evacuation card?",
+                "ja": "わたしは やどの あたらしい スタッフって ことに しよう。ひなんカードの れんしゅうを てつだって くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Read the instructions. What should you do first?",
+                  "ja": "いいよ！ てじゅんを よんで ください。さいしょに なにを しますか？",
+                  "reply": {
+                    "en": "Hmm, let me read. Stay calm?",
+                    "ja": "うーん、よんで みるね。おちつく？"
+                  }
+                },
+                {
+                  "en": "OK! Let's practice. Read the instructions. What should you do first?",
+                  "ja": "うん！ れんしゅう しよう。てじゅんを よんで ください。さいしょに なにを しますか？",
+                  "reply": {
+                    "en": "Hmm, I think I should stay calm?",
+                    "ja": "うーん、おちつく ことかな？"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Am I right? Can you read the first two steps for me?",
+                "ja": "あってる？ さいしょの 2つの てじゅんを よんで くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! First, stay calm and listen. Then, follow the arrows.",
+                  "ja": "うん！ まず、おちついて きく。つぎに、やじるしに ついて いく。",
+                  "reply": {
+                    "en": "Follow the arrows! I see them on the floor plan.",
+                    "ja": "やじるしに ついて いく！ フロアの ちずに あるね。"
+                  }
+                },
+                {
+                  "en": "Sure! First, stay calm and listen. Then, follow the arrows to the exit.",
+                  "ja": "いいよ！ まず、おちついて きく。つぎに、やじるしに ついて でぐちへ いく。",
+                  "reply": {
+                    "en": "To the exit! Thank you.",
+                    "ja": "でぐちへ！ ありがとう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "A guest asks me, do we use the stairs or the elevator? What should I say?",
+                "ja": "おきゃくさんに「かいだんと エレベーター、どっちを つかうの？」って きかれたら、なんて いえば いい？"
+              },
+              "answers": [
+                {
+                  "en": "The stairs. Never use the elevator during an evacuation.",
+                  "ja": "かいだん です。ひなんの ときは ぜったいに エレベーターを つかわないで。",
+                  "reply": {
+                    "en": "Never the elevator! Got it.",
+                    "ja": "エレベーターは ぜったい だめ！ わかった。"
+                  }
+                },
+                {
+                  "en": "Use the stairs. The elevator might stop.",
+                  "ja": "かいだんを つかって。エレベーターは とまる かも しれないから。",
+                  "reply": {
+                    "en": "It might stop? Stairs only, then!",
+                    "ja": "とまる かも しれないの？ じゃあ かいだん だけね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "OK. I'll tell the guests. First, listen to the staff. Then, take the stairs. Please check it!",
+                "ja": "わかった。おきゃくさんに つたえるね。まず、スタッフの はなしを きく。それから、かいだんを つかう。たしかめて！"
+              },
+              "answers": [
+                {
+                  "en": "Let me check. So, first we listen, and then we use the stairs, right?",
+                  "ja": "たしかめさせて。つまり、まず きいて、それから かいだんを つかう、だよね？",
+                  "reply": {
+                    "en": "Yes, that's right! Thank you for checking.",
+                    "ja": "うん、そのとおり！ たしかめて くれて ありがとう。"
+                  }
+                },
+                {
+                  "en": "OK! Let me check. So, first we listen, and then we use the stairs, right?",
+                  "ja": "うん！ たしかめさせて。つまり、まず きいて、それから かいだんを つかう、だよね？",
+                  "reply": {
+                    "en": "Yes! You're a careful checker.",
+                    "ja": "うん！ きみは しっかり たしかめるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "One more thing. How should we move on the stairs?",
+                "ja": "あと 1つ。かいだんでは どう うごけば いい？"
+              },
+              "answers": [
+                {
+                  "en": "We walk. No running, no pushing.",
+                  "ja": "あるきます。はしらない、おさない。",
+                  "reply": {
+                    "en": "Got it! Slow and safe.",
+                    "ja": "わかった！ ゆっくり あんぜんに ね。"
+                  }
+                },
+                {
+                  "en": "We walk slowly and hold the handrail.",
+                  "ja": "ゆっくり あるいて、てすりを もちます。",
+                  "reply": {
+                    "en": "The handrail! Good idea.",
+                    "ja": "てすり！ いい かんがえ。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thank you! When we read the instructions first, we feel ready.",
+            "ja": "ありがとう！ さきに てじゅんを よんで おくと、あんしん だね。"
+          }
         }
       },
       "recap": {
@@ -13947,12 +17622,157 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが トモおばあちゃんの やくを するよ。トモおばあちゃんに I promise to ～. で ぼうさいの やくそくを つたえよう。ほんとうの じゅうしょや ばしょは いわなくて いいよ",
-          "starterEn": "Let's pretend I'm Grandma Tomo. Hello, dear! I'm writing my safety promise today. I promise to check my flashlight every month. What's your safety promise?",
+          "starterEn": "Let's pretend I'm Grandma Tomo. Let's share our safety promises. What's your safety promise?",
           "targetExpressions": [
             "I promise to check my emergency kit every month.",
             "What's your safety promise? ― I promise to keep a whistle in my backpack.",
             "I'll check the water, the food, and the flashlight."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Grandma Tomo. Let's share our safety promises. What's your safety promise?",
+                "ja": "わたしは トモおばあちゃんって ことに しよう。ぼうさいの やくそくを はっぴょう しましょう。きみの ぼうさいの やくそくは なあに？"
+              },
+              "answers": [
+                {
+                  "en": "I promise to check my emergency kit every month.",
+                  "ja": "まいつき ひじょう もちだし ぶくろを チェック する ことを やくそく します。",
+                  "reply": {
+                    "en": "Every month! That's a great habit.",
+                    "ja": "まいつき！ すてきな しゅうかん ね。"
+                  }
+                },
+                {
+                  "en": "I promise to check my emergency kit every month. I'll put it on my calendar.",
+                  "ja": "まいつき ひじょう もちだし ぶくろを チェック する ことを やくそく します。カレンダーに かいて おくよ。",
+                  "reply": {
+                    "en": "A calendar! Then you won't forget.",
+                    "ja": "カレンダー！ それなら わすれないわね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What will you check?",
+                "ja": "なにを チェック するの？"
+              },
+              "answers": [
+                {
+                  "en": "I'll check the water, the food, and the flashlight.",
+                  "ja": "みずと たべものと かいちゅうでんとうを チェック するよ。",
+                  "reply": {
+                    "en": "Good! Don't forget the batteries, too.",
+                    "ja": "いいわね！ でんちも わすれないでね。"
+                  }
+                },
+                {
+                  "en": "I'll check the water, the food, and the flashlight batteries.",
+                  "ja": "みずと たべものと かいちゅうでんとうの でんちを チェック するよ。",
+                  "reply": {
+                    "en": "The batteries! Smart!",
+                    "ja": "でんち！ かしこいわ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now ask me about my promise!",
+                "ja": "こんどは わたしの やくそくを きいて！"
+              },
+              "answers": [
+                {
+                  "en": "What's your safety promise?",
+                  "ja": "おばあちゃんの ぼうさいの やくそくは なに？",
+                  "reply": {
+                    "en": "My promise? I'll always keep a whistle in my bag!",
+                    "ja": "わたしの やくそく？ いつも かばんに ふえを いれて おくわ！"
+                  }
+                },
+                {
+                  "en": "Grandma Tomo, what's your safety promise?",
+                  "ja": "トモおばあちゃん、ぼうさいの やくそくは なに？",
+                  "reply": {
+                    "en": "I'll always keep a whistle in my bag. It's very loud!",
+                    "ja": "いつも かばんに ふえを いれて おくわ。とても おおきな おとが でるのよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now I'll ask you again. Do you have another promise?",
+                "ja": "もう いちど きくわね。ほかにも やくそくは ある？"
+              },
+              "answers": [
+                {
+                  "en": "I promise to keep a whistle in my backpack.",
+                  "ja": "リュックに ふえを いれて おく ことを やくそく します。",
+                  "reply": {
+                    "en": "A whistle, like me! People can hear it from far away.",
+                    "ja": "わたしと おなじ ふえ！ とおくまで きこえるわ。"
+                  }
+                },
+                {
+                  "en": "I promise to stay calm and help my friends.",
+                  "ja": "おちついて、ともだちを たすける ことを やくそく します。",
+                  "reply": {
+                    "en": "That's a kind promise!",
+                    "ja": "やさしい やくそく ね！"
+                  }
+                },
+                {
+                  "en": "I promise to 〇〇.",
+                  "ja": "〇〇 ことを やくそく します。",
+                  "reply": {
+                    "en": "That's a wonderful promise!",
+                    "ja": "すてきな やくそく ね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Small steps every month make us strong. How will you remember your promises?",
+                "ja": "まいつきの ちいさな いっぽが わたしたちを つよく するの。やくそくを どう やって おぼえて おく？"
+              },
+              "answers": [
+                {
+                  "en": "I'll write them on my calendar.",
+                  "ja": "カレンダーに かいて おくよ。",
+                  "reply": {
+                    "en": "Good idea! Then you'll see them every day.",
+                    "ja": "いい かんがえ！ それなら まいにち みられるわね。"
+                  }
+                },
+                {
+                  "en": "I'll put a note on my kit.",
+                  "ja": "もちだし ぶくろに メモを はって おくよ。",
+                  "reply": {
+                    "en": "A note! Very smart.",
+                    "ja": "メモ！ とても かしこいわ。"
+                  }
+                },
+                {
+                  "en": "I'll tell my family about them.",
+                  "ja": "かぞくに はなして おくよ。",
+                  "reply": {
+                    "en": "Wonderful! Your family can help, too.",
+                    "ja": "すてき！ かぞくも てつだって くれるわね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Wonderful promises! Small steps make us strong.",
+            "ja": "すてきな やくそく！ ちいさな いっぽが わたしたちを つよく するのよ。"
+          }
         }
       },
       "recap": {
@@ -14463,12 +18283,165 @@
         ],
         "aiTask": {
           "goalJa": "ハルが モリ はかせの やくを するよ。モリ はかせに 島で まなんだ ことを つたえよう。When ～, ～. / If ～, ～. / Make sure ～. を つかって まとめて、さいごに おれいも いおう",
-          "starterEn": "Let's pretend I'm Dr. Mori. Hello again! Mount Cinder is calm today. Before you leave the island, please tell me: What did you learn here? What will you do when the ground shakes?",
+          "starterEn": "Let's pretend I'm Dr. Mori. This is our goodbye tour of the Island of Fire. What did you learn on the island?",
           "targetExpressions": [
             "When the ground shakes, get under a desk. If you hear a warning, go to high ground. Make sure your kit is ready.",
             "What did you learn on the island? ― I learned that volcanoes make hot springs.",
             "Thank you for everything, Dr. Mori!"
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Dr. Mori. This is our goodbye tour of the Island of Fire. What did you learn on the island?",
+                "ja": "ぼくは モリ はかせって ことに しよう。ほのおの かざんとうの さよなら けんがく だよ。しまで なにを まなんだ？"
+              },
+              "answers": [
+                {
+                  "en": "I learned that volcanoes make hot springs.",
+                  "ja": "かざんが おんせんを つくるって まなんだよ。",
+                  "reply": {
+                    "en": "Yes! And they make new islands, too.",
+                    "ja": "そう！ それに あたらしい しまも つくるんだ。"
+                  }
+                },
+                {
+                  "en": "I learned that volcanoes make hot springs and rich soil.",
+                  "ja": "かざんが おんせんと ゆたかな つちを つくるって まなんだよ。",
+                  "reply": {
+                    "en": "Right! Big vegetables grow in the rich soil.",
+                    "ja": "そのとおり！ ゆたかな つちで おおきな やさいが そだつんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What did you learn about staying safe? Tell me three things!",
+                "ja": "あんぜんに すごす ことでは なにを まなんだ？ 3つ おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "When the ground shakes, get under a desk. If you hear a warning, go to high ground. Make sure your kit is ready.",
+                  "ja": "じめんが ゆれたら、つくえの したに はいる。けいほうが きこえたら、たかい ところへ いく。もちだし ぶくろの じゅんびを かならず して おく。",
+                  "reply": {
+                    "en": "Wonderful! You remembered everything.",
+                    "ja": "すばらしい！ ぜんぶ おぼえて いるね。"
+                  }
+                },
+                {
+                  "en": "When the ground shakes, get under a desk. If you hear a warning, go to high ground.",
+                  "ja": "じめんが ゆれたら、つくえの したに はいる。けいほうが きこえたら、たかい ところへ いく。",
+                  "reply": {
+                    "en": "Great! And make sure your kit is ready, too.",
+                    "ja": "すばらしい！ それと、もちだし ぶくろの じゅんびも かならず してね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Dr. Mori, and I'm a student. Ask me!",
+                "ja": "こんどは こうたい！ きみが モリ はかせで、ぼくが せいと。ぼくに きいて！"
+              },
+              "answers": [
+                {
+                  "en": "What did you learn on the island?",
+                  "ja": "しまで なにを まなんだ？",
+                  "reply": {
+                    "en": "I learned that the earth is made of layers!",
+                    "ja": "ちきゅうは そうで できて いるって まなんだよ！"
+                  }
+                },
+                {
+                  "en": "Tell me. What did you learn on the island?",
+                  "ja": "おしえて。しまで なにを まなんだ？",
+                  "reply": {
+                    "en": "I learned that typhoons form over warm ocean water!",
+                    "ja": "たいふうは あたたかい うみの うえで できるって まなんだよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! I'm Dr. Mori again. Look at the screen! It shows Mount Cinder. What do you remember about it?",
+                "ja": "もとに もどろう！ ぼくは また モリ はかせ。がめんを みて！ マウント・シンダーが うつってる。なにを おぼえてる？"
+              },
+              "answers": [
+                {
+                  "en": "Its last eruption was about 300 years ago.",
+                  "ja": "さいごの ふんかは やく 300ねん まえ。",
+                  "reply": {
+                    "en": "Great memory! It's calm today.",
+                    "ja": "よく おぼえてるね！ きょうは おだやか だよ。"
+                  }
+                },
+                {
+                  "en": "That white smoke is just steam from the top.",
+                  "ja": "あの しろい けむりは てっぺんから でて いる ただの ゆげ。",
+                  "reply": {
+                    "en": "Yes! There's no need to worry.",
+                    "ja": "そう！ しんぱい いらないよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's a souvenir for you. It's a little salamander toy! Do you like it?",
+                "ja": "きみに おみやげ だよ。ちいさな サンショウウオの おもちゃ！ きに いった？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I love it. It looks like Ember!",
+                  "ja": "うん！ だいすき。エンバーに にてる！",
+                  "reply": {
+                    "en": "Ha ha! Ember will be so happy.",
+                    "ja": "あはは！ エンバーも きっと よろこぶよ。"
+                  }
+                },
+                {
+                  "en": "Yes! Thank you so much!",
+                  "ja": "うん！ ほんとうに ありがとう！",
+                  "reply": {
+                    "en": "You're welcome! Keep it in your bag.",
+                    "ja": "どういたしまして！ かばんに いれて おいてね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "It's time to say goodbye. What do you want to say?",
+                "ja": "さよならの じかん だよ。なんて いいたい？"
+              },
+              "answers": [
+                {
+                  "en": "Thank you for everything, Dr. Mori!",
+                  "ja": "モリ はかせ、いろいろ ありがとう！",
+                  "reply": {
+                    "en": "You're welcome! Come back anytime.",
+                    "ja": "どういたしまして！ いつでも また きてね。"
+                  }
+                },
+                {
+                  "en": "Thank you for everything, Dr. Mori! I'll miss you.",
+                  "ja": "モリ はかせ、いろいろ ありがとう！ さみしく なるよ。",
+                  "reply": {
+                    "en": "I'll miss you, too! Stay safe!",
+                    "ja": "ぼくも さみしいよ！ きを つけてね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Goodbye, my friends! Safety first, fun always!",
+            "ja": "さようなら、みんな！ あんぜん だいいち、いつも たのしく！"
+          }
         }
       },
       "recap": {
@@ -14981,12 +18954,181 @@
         ],
         "aiTask": {
           "goalJa": "リコが エンバーの やくを するよ。エンバーに フェスティバルの かんそうを きかれたら Know it, prepare for it, and help each other. を つかって こたえよう。ほのおの火山島で いちばん こころに のこった ことも make sure や as soon as で いおう",
-          "starterEn": "Let's pretend I'm Ember. Safety first, fun always! Welcome to the Safety Festival! What was your favorite part of the Island of Fire? What did you learn here?",
+          "starterEn": "Let's pretend I'm Ember. Welcome to the Safety Festival in the island square! What did you bring?",
           "targetExpressions": [
             "Know it, prepare for it, and help each other.",
             "Congratulations! All six windows are shining!",
             "Look! The light is pointing to the airport! ― I can see a plane!"
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Ember. Welcome to the Safety Festival in the island square! What did you bring?",
+                "ja": "わたしは エンバーって ことに しよう。しまの ひろばの ぼうさい フェスティバルへ ようこそ！ なにを もって きたの？"
+              },
+              "answers": [
+                {
+                  "en": "Here's our kit stand. We need water, food, and a flashlight!",
+                  "ja": "これが もちだし ぶくろの コーナー だよ。みずと たべものと かいちゅうでんとうが いるよ！",
+                  "reply": {
+                    "en": "A great kit! Everyone is looking.",
+                    "ja": "すてきな もちだし ぶくろ！ みんな みてるよ。"
+                  }
+                },
+                {
+                  "en": "Here's my safety poster. Be ready! Know your exits!",
+                  "ja": "これは わたしの ぼうさい ポスター。そなえよう！ でぐちを しって おこう！",
+                  "reply": {
+                    "en": "Big, easy letters! I love it.",
+                    "ja": "おおきくて よみやすい もじ！ すてき。"
+                  }
+                },
+                {
+                  "en": "Here's my 〇〇.",
+                  "ja": "これは わたしの 〇〇 だよ。",
+                  "reply": {
+                    "en": "Wonderful! Thank you for bringing it.",
+                    "ja": "すばらしい！ もって きて くれて ありがとう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What will you tell everyone at the festival? Say it in one short sentence!",
+                "ja": "フェスティバルの みんなに なんて つたえる？ みじかい 1つの ぶんで いって！"
+              },
+              "answers": [
+                {
+                  "en": "Know it, prepare for it, and help each other.",
+                  "ja": "しって、そなえて、たすけあおう。",
+                  "reply": {
+                    "en": "Safety first, fun always! That's perfect.",
+                    "ja": "あんぜん だいいち、いつも たのしく！ ぴったり だね。"
+                  }
+                },
+                {
+                  "en": "I'll say this. Know it, prepare for it, and help each other.",
+                  "ja": "こう いうよ。しって、そなえて、たすけあおう。",
+                  "reply": {
+                    "en": "Yes! Those are the three big ideas.",
+                    "ja": "そう！ それが 3つの だいじな こと だね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What do you remember most about the Island of Fire?",
+                "ja": "ほのおの かざんとうで いちばん こころに のこった ことは なに？"
+              },
+              "answers": [
+                {
+                  "en": "Make sure your emergency kit is ready.",
+                  "ja": "もちだし ぶくろの じゅんびを かならず して おく こと。",
+                  "reply": {
+                    "en": "Yes! Check it every month.",
+                    "ja": "そう！ まいつき チェック してね。"
+                  }
+                },
+                {
+                  "en": "As soon as the shaking stops, go outside carefully.",
+                  "ja": "ゆれが おさまったら すぐに、きを つけて そとに でる こと。",
+                  "reply": {
+                    "en": "Yes! Carefully, not in a hurry.",
+                    "ja": "そう！ あわてないで、きを つけてね。"
+                  }
+                },
+                {
+                  "en": "I remember 〇〇 the most.",
+                  "ja": "〇〇 が いちばん こころに のこってるよ。",
+                  "reply": {
+                    "en": "That's a great memory!",
+                    "ja": "すてきな おもいで だね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at the Safety Lantern! What do you see?",
+                "ja": "セーフティ・ランタンを みて！ なにが みえる？"
+              },
+              "answers": [
+                {
+                  "en": "Congratulations! All six windows are shining!",
+                  "ja": "おめでとう！ 6つの まどが ぜんぶ ひかってる！",
+                  "reply": {
+                    "en": "Congratulations to you, too! You lit them all.",
+                    "ja": "きみも おめでとう！ ぜんぶ ひからせたね。"
+                  }
+                },
+                {
+                  "en": "Wow! Congratulations! All six windows are shining!",
+                  "ja": "わあ！ おめでとう！ 6つの まどが ぜんぶ ひかってる！",
+                  "reply": {
+                    "en": "Thank you for helping light them all!",
+                    "ja": "ぜんぶ ひからせるのを てつだって くれて ありがとう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Wait! The light is moving! What's happening?",
+                "ja": "まって！ ひかりが うごいてる！ なにが おきてるの？"
+              },
+              "answers": [
+                {
+                  "en": "Look! The light is pointing to the airport!",
+                  "ja": "みて！ ひかりが くうこうを さしてる！",
+                  "reply": {
+                    "en": "The airport? I wonder why!",
+                    "ja": "くうこう？ どうして だろう！"
+                  }
+                },
+                {
+                  "en": "Look! The light is pointing to the airport! Let's go see!",
+                  "ja": "みて！ ひかりが くうこうを さしてる！ みに いこう！",
+                  "reply": {
+                    "en": "Yes! Let's hurry!",
+                    "ja": "うん！ いそごう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look over there, near the airport! What can you see?",
+                "ja": "あそこ、くうこうの ちかくを みて！ なにが みえる？"
+              },
+              "answers": [
+                {
+                  "en": "I can see a plane!",
+                  "ja": "ひこうきが みえる！",
+                  "reply": {
+                    "en": "Yes! It's going to the Airport of Wings!",
+                    "ja": "そう！ つばさの くうこうへ いくんだよ！"
+                  }
+                },
+                {
+                  "en": "I can see a plane! It's so big!",
+                  "ja": "ひこうきが みえる！ すごく おおきい！",
+                  "reply": {
+                    "en": "It's going to the Airport of Wings! A new adventure!",
+                    "ja": "つばさの くうこうへ いくんだよ！ あたらしい ぼうけん！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Goodbye, Island of Fire! A new adventure is waiting!",
+            "ja": "さようなら、ほのおの かざんとう！ あたらしい ぼうけんが まってるよ！"
+          }
         }
       },
       "recap": {
