@@ -26,8 +26,11 @@ import { WORLD_10 } from "../scripts/roleplay/world-10";
 import { WORLD_11 } from "../scripts/roleplay/world-11";
 import { WORLD_12 } from "../scripts/roleplay/world-12";
 import { WORLD_13 } from "../scripts/roleplay/world-13";
+import { WORLD_14 } from "../scripts/roleplay/world-14";
+import { WORLD_15 } from "../scripts/roleplay/world-15";
+import { WORLD_16 } from "../scripts/roleplay/world-16";
 
-const SCRIPTED = [...WORLD_01, ...WORLD_02, ...WORLD_03, ...WORLD_04, ...WORLD_05, ...WORLD_06, ...WORLD_07, ...WORLD_08, ...WORLD_09, ...WORLD_10, ...WORLD_11, ...WORLD_12, ...WORLD_13];
+const SCRIPTED = [...WORLD_01, ...WORLD_02, ...WORLD_03, ...WORLD_04, ...WORLD_05, ...WORLD_06, ...WORLD_07, ...WORLD_08, ...WORLD_09, ...WORLD_10, ...WORLD_11, ...WORLD_12, ...WORLD_13, ...WORLD_14, ...WORLD_15, ...WORLD_16];
 
 const C7 = getLesson(7)!.conversation!;
 
@@ -137,13 +140,13 @@ describe("run20: ロールプレイ台本の データ チェック", () => {
 
   it("台本の ある レッスンは ぜんぶ 問題 0（データ・シミュレーション）", () => {
     const withRp = LESSONS.filter((l) => l.conversation?.rolePlay);
-    expect(withRp.length).toBeGreaterThanOrEqual(390);
+    expect(withRp.length).toBeGreaterThanOrEqual(480);
     const issues = withRp.flatMap((l) => simulateConversation(l.lessonNo, l.conversation!));
     expect(issues).toEqual([]);
   });
 
   it("world-NN.json の 台本は scripts/roleplay/world-NN.ts と おなじ（npm run roleplay:merge -- NN）", () => {
-    expect(SCRIPTED.length).toBe(390);
+    expect(SCRIPTED.length).toBe(480);
     for (const d of SCRIPTED) {
       const conv = getLesson(d.lessonNo)!.conversation!;
       expect(conv.rolePlay, `L${d.lessonNo}`).toEqual(d.rolePlay);
@@ -156,8 +159,8 @@ describe("run20: ロールプレイ台本の データ チェック", () => {
     expect(usedTargets("Our teacher said, 'Well done!'", ["～ said, ～."])).toEqual(["～ said, ～."]);
   });
 
-  it("ワールド1〜13（L1〜390）は ぜんぶ 台本が あり、小1（〜L200）は 3〜4 ターン・小2 は 4〜6 ターン", () => {
-    for (let n = 1; n <= 390; n++) {
+  it("ワールド1〜16（L1〜480）は ぜんぶ 台本が あり、小1（〜L200）は 3〜4 ターン・それより あとは 4〜6 ターン", () => {
+    for (let n = 1; n <= 480; n++) {
       const rp = getLesson(n)!.conversation!.rolePlay;
       expect(rp, `L${n}`).toBeDefined();
       const [min, max] = n <= 200 ? [3, 4] : [4, 6];

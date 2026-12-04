@@ -2,24 +2,24 @@
 
 - 日付: 2026-12-04
 - はんい: レッスン 1〜1200 ＋ としょかん ＋ 力だめし ＋ アプリの 文字（src・worksheets。フレーズブックだけ）（`npm run english:lint --`）
-- しらべた 文字列: 173060（1675 ユニット）
-- 結果: **error 0 / warn 473 / info 408**
+- しらべた 文字列: 175698（1675 ユニット）
+- 結果: **error 0 / warn 473 / info 424**
 
 ルールの いみは docs/english-style-guide.md §11。
 
 | rule | error | warn | info |
 |---|---:|---:|---:|
 | capitalization | 0 | 3 | 0 |
-| contraction | 0 | 0 | 85 |
+| contraction | 0 | 0 | 82 |
 | grammar-habit | 0 | 4 | 0 |
 | inconsistent-form | 0 | 27 | 0 |
-| lets-overuse | 0 | 0 | 142 |
+| lets-overuse | 0 | 0 | 159 |
 | near-duplicate | 0 | 0 | 33 |
 | please-command | 0 | 0 | 17 |
 | punctuation | 0 | 325 | 0 |
 | sentence-length | 0 | 40 | 0 |
-| stiff-phrase | 0 | 13 | 111 |
-| uk-word | 0 | 59 | 20 |
+| stiff-phrase | 0 | 13 | 112 |
+| uk-word | 0 | 59 | 21 |
 | wasei-eigo | 0 | 2 | 0 |
 
 ## ユニットごと
@@ -251,6 +251,8 @@
   > Hello, everyone! Tomorrow there's a lunch box contest at the market. Let's make a healthy lunch box! Healthy food helps your body grow. Tod…
 - **info** uk-word `conversation.lines[4].en` — "sweets" → candy (sweets is OK for 'sweet things')  
   > Good ideas. You can have a little cake. Don't eat too many sweets.
+- **info** uk-word `conversation.rolePlay.turns[4].answers[0].en` — "sweets" → candy (sweets is OK for 'sweet things')  
+  > Yes, just a little. Don't eat too many sweets!
 - **info** uk-word `teacher.segments[1].say` — "sweets" → candy (sweets is OK for 'sweet things')  
   > Today's goal. Say why food is good for you. Vegetables are good for you. Rice gives you energy. And a kind tip, Don't eat too many sweets.
 - **info** uk-word `teacher.segments[1].subtitleEn` — "sweets" → candy (sweets is OK for 'sweet things')  
@@ -267,6 +269,7 @@
   > Don't eat too many sweets.
 - **info** uk-word `teacher.segments[16].slide.items[0]` — "sweets" → candy (sweets is OK for 'sweet things')  
   > Don't eat too many sweets.
+- **info** lets-overuse `(lesson)` — 8 "Let's" in one lesson (aim ≤ 3)
 
 ### L0415 — Lunch Box Contest
 - **info** please-command `conversation.lines[4].en` — "Please try it!" → Can you ~? / Let's ~. / plain imperative  
@@ -274,17 +277,17 @@
 
 ### L0416 — Market Riddles
 - **info** contraction `conversation.lines[1].en` — "What is" → "what's"?
-- **info** contraction `conversation.aiTask.starterEn` — "What is" → "what's"?
-
-### L0423 — Look! She's Running!
-- **info** contraction `conversation.aiTask.starterEn` — "What is" → "what's"?
 
 ### L0429 — What Is the Dog Doing?
 - **info** contraction `conversation.lines[0].en` — "What is" → "what's"?
-- **info** contraction `conversation.aiTask.starterEn` — "What is" → "what's"?
 
-### L0439 — Spot the Difference
+### L0443 — Sunflower Field
+- **info** stiff-phrase `conversation.rolePlay.turns[2].answers[1].en` — "very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
+  > They're very, very tall!
+
+### L0462 — I Thought It Was a Ghost!
 - **info** contraction `conversation.aiTask.starterEn` — "What is" → "what's"?
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L0466 — Once Upon a Time
 - **warn** sentence-length `conversation.lines[3].en` — 13 words > 12 (stage 2): "He had a big castle and lots of gold, but he was lonely."  
@@ -2253,6 +2256,51 @@
 ### L0385 — Chat Time at the Harbor
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
+### L0391 — Welcome to the Market!
+- **info** lets-overuse `(lesson)` — 7 "Let's" in one lesson (aim ≤ 3)
+
+### L0395 — Shopping List Game
+- **info** lets-overuse `(lesson)` — 13 "Let's" in one lesson (aim ≤ 3)
+
+### L0397 — Fifty, Sixty, a Hundred
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0403 — Mix It Well
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0405 — Our Market Recipe
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L0418 — A Recipe Card
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0421 — The Wind Is Blowing!
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0441 — A Rainy Afternoon
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0450 — World 15 Grand Review
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0455 — Ruins Diary, Day One
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0459 — Where Did You Go Last Weekend?
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0460 — Weekend Talk
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0474 — My Best Day Ever
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0475 — Memory Interview
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0478 — My Diary Page
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
 ### L0502 — My Own Constellation
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
@@ -2290,10 +2338,10 @@
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ## 書きかたの ゆれ（はんい ぜんたい）
-- "riko" ×109 (L0003, L0012, L0014, …) vs "r-I-K-O" ×2 (L0182, L0185)
-- "thank you" ×45 (L0007, L0010, L0019, …) vs "thank-you" ×1 (L0569)
+- "riko" ×138 (L0003, L0012, L0014, …) vs "r-I-K-O" ×2 (L0182, L0185)
+- "thank you" ×48 (L0007, L0010, L0019, …) vs "thank-you" ×1 (L0569)
 - "hmm. Yes, I do" ×1 (L0020) vs "hmm. yes, I do" ×1 (L0088)
-- "oh. There it is. Thanks" ×1 (L0060) vs "oh, there it is. Thanks" ×1 (L0371)
+- "oh. There it is. Thanks" ×2 (L0060, L0424) vs "oh, there it is. Thanks" ×1 (L0371)
 - "wow, so many" ×2 (L0072, L0089) vs "wow. So many" ×1 (L0291)
 - "beep, beep" ×1 (L0104) vs "beep beep" ×1 (L0498)
 - "wow, great" ×11 (L0120, L0199, L0202, …) vs "wow. Great" ×2 (L0228, L0240)

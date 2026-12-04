@@ -133,11 +133,156 @@
         ],
         "aiTask": {
           "goalJa": "リコと、いちばで みえる ものを There is ～. / There are ～. で 3つ いってみよう",
-          "starterEn": "Hi! I'm Riko. This market is so big! What can you see? There are many shops!",
+          "starterEn": "Wow! This is the Bustling Market! What do you see?",
           "targetExpressions": [
             "There is a ～.",
             "There are many ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Wow! This is the Bustling Market! What do you see?",
+                "ja": "わあ！ ここが にぎわいの いちば！ なにが みえる？"
+              },
+              "answers": [
+                {
+                  "en": "There are many shops!",
+                  "ja": "おみせが たくさん ある！",
+                  "reply": {
+                    "en": "Yes! So many shops!",
+                    "ja": "そう！ おみせが いっぱい！"
+                  }
+                },
+                {
+                  "en": "There are many people.",
+                  "ja": "ひとが たくさん いる。",
+                  "reply": {
+                    "en": "Yes! It's so crowded!",
+                    "ja": "そう！ とても こんでるね！"
+                  }
+                },
+                {
+                  "en": "There is a big fountain.",
+                  "ja": "おおきな ふんすいが ある。",
+                  "reply": {
+                    "en": "I see it! Let's meet there later.",
+                    "ja": "みえた！ あとで あそこで あおう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look over there! What's in those boxes?",
+                "ja": "あそこを みて！ あの はこには なにが はいってる？"
+              },
+              "answers": [
+                {
+                  "en": "There are many apples!",
+                  "ja": "りんごが たくさん ある！",
+                  "reply": {
+                    "en": "Red apples! They look sweet!",
+                    "ja": "あかい りんご！ あまそう！"
+                  }
+                },
+                {
+                  "en": "There are many oranges.",
+                  "ja": "オレンジが たくさん ある。",
+                  "reply": {
+                    "en": "Oranges! I love oranges!",
+                    "ja": "オレンジ！ だいすき！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I can smell fish! Can you smell it?",
+                "ja": "さかなの においが する！ きみも わかる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! There is a fish shop over there.",
+                  "ja": "うん！ あそこに さかなやさんが あるよ。",
+                  "reply": {
+                    "en": "Kiko will be so happy!",
+                    "ja": "キコが よろこぶね！"
+                  }
+                },
+                {
+                  "en": "No. I smell bread!",
+                  "ja": "ううん。パンの においが する！",
+                  "reply": {
+                    "en": "Oh, yes! Fresh bread!",
+                    "ja": "ほんとうだ！ やきたての パン！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "The map says, find the golden apple! What else do you see?",
+                "ja": "ちずに、きんの りんごを さがせって かいて あるよ！ ほかに なにが みえる？"
+              },
+              "answers": [
+                {
+                  "en": "There is a toy store.",
+                  "ja": "おもちゃやさんが ある。",
+                  "reply": {
+                    "en": "Fun! Let's go there later!",
+                    "ja": "たのしそう！ あとで いこう！"
+                  }
+                },
+                {
+                  "en": "There are many flowers.",
+                  "ja": "おはなが たくさん ある。",
+                  "reply": {
+                    "en": "So pretty! Red, yellow and pink!",
+                    "ja": "きれい！ あか、きいろ、ピンク！"
+                  }
+                },
+                {
+                  "en": "There is a 〇〇.",
+                  "ja": "〇〇 が ある。",
+                  "reply": {
+                    "en": "Oh, really? Let's go and see!",
+                    "ja": "へえ、そうなの？ みに いこう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "It's very crowded! What can we do?",
+                "ja": "とても こんでるね！ どう しようか？"
+              },
+              "answers": [
+                {
+                  "en": "Let's stay together!",
+                  "ja": "いっしょに いよう！",
+                  "reply": {
+                    "en": "Good idea! Hold my hand!",
+                    "ja": "いい かんがえ！ てを つなごう！"
+                  }
+                },
+                {
+                  "en": "Let's take a basket!",
+                  "ja": "かごを もとう！",
+                  "reply": {
+                    "en": "OK! Here's a basket for you.",
+                    "ja": "うん！ はい、きみの かご。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's find the golden apple together!",
+            "ja": "いっしょに きんの りんごを さがそう！"
+          }
         }
       },
       "recap": {
@@ -637,12 +782,141 @@
         ],
         "aiTask": {
           "goalJa": "キコと、くだものやさんで Do you have any ～? と きいてみよう。あれば some、なければ any で こたえが くるよ",
-          "starterEn": "Hello! Welcome to my fruit shop. I'm Kiko. What are you looking for?",
+          "starterEn": "Let's play fruit shop! I'm the fruit seller. Hello! Fresh fruit here!",
           "targetExpressions": [
             "Do you have any ～?",
             "Yes, we have some.",
             "Sorry, we don't have any."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's play fruit shop! I'm the fruit seller. Hello! Fresh fruit here!",
+                "ja": "くだものやさんごっこを しよう！ わたしは くだものやさん。いらっしゃい！ しんせんな くだものだよ！"
+              },
+              "answers": [
+                {
+                  "en": "Hello! Do you have any peaches?",
+                  "ja": "こんにちは！ ももは ありますか？",
+                  "reply": {
+                    "en": "Yes, we have some. They're very sweet!",
+                    "ja": "はい、ありますよ。とても あまいです！"
+                  }
+                },
+                {
+                  "en": "Hi! Do you have any bananas?",
+                  "ja": "こんにちは！ バナナは ありますか？",
+                  "reply": {
+                    "en": "Yes, we have some. Here they are!",
+                    "ja": "はい、ありますよ。こちらです！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What else do you want?",
+                "ja": "ほかに なにが ほしい？"
+              },
+              "answers": [
+                {
+                  "en": "Do you have any cherries?",
+                  "ja": "さくらんぼは ありますか？",
+                  "reply": {
+                    "en": "Sorry, we don't have any cherries today.",
+                    "ja": "ごめんね、きょうは さくらんぼが ないの。"
+                  }
+                },
+                {
+                  "en": "Do you have any grapes?",
+                  "ja": "ぶどうは ありますか？",
+                  "reply": {
+                    "en": "Yes, we have some. Purple grapes!",
+                    "ja": "はい、ありますよ。むらさきの ぶどう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How about some pears? They look great!",
+                "ja": "なしは どう？ おいしそうでしょ！"
+              },
+              "answers": [
+                {
+                  "en": "Pears! Yes, please.",
+                  "ja": "なし！ はい、ください。",
+                  "reply": {
+                    "en": "Here you go!",
+                    "ja": "はい、どうぞ！"
+                  }
+                },
+                {
+                  "en": "No, thank you.",
+                  "ja": "いいえ、けっこうです。",
+                  "reply": {
+                    "en": "OK! Maybe next time.",
+                    "ja": "わかった！ また こんどね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're the seller. Do you have any melons?",
+                "ja": "こんどは こうたい！ きみが おみせの ひと。メロンは ありますか？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, we have some.",
+                  "ja": "はい、ありますよ。",
+                  "reply": {
+                    "en": "Yay! One melon, please!",
+                    "ja": "やった！ メロンを 1こ ください！"
+                  }
+                },
+                {
+                  "en": "No. Sorry, we don't have any.",
+                  "ja": "いいえ。ごめんなさい、ないんです。",
+                  "reply": {
+                    "en": "That's OK!",
+                    "ja": "だいじょうぶ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I want some strawberries, please!",
+                "ja": "いちごが ほしいです！"
+              },
+              "answers": [
+                {
+                  "en": "Sorry, we don't have any strawberries.",
+                  "ja": "ごめんなさい、いちごは ないんです。",
+                  "reply": {
+                    "en": "Oh no! Then apples, please!",
+                    "ja": "ざんねん！ じゃあ、りんごを ください！"
+                  }
+                },
+                {
+                  "en": "Here you go! Strawberries!",
+                  "ja": "はい、どうぞ！ いちごです！",
+                  "reply": {
+                    "en": "Thank you! They smell so sweet!",
+                    "ja": "ありがとう！ とても あまい におい！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "That was fun! You're a great fruit seller!",
+            "ja": "たのしかったね！ きみは すてきな くだものやさんだよ！"
+          }
         }
       },
       "recap": {
@@ -1144,12 +1418,149 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと、パンやさんで Can I have some ～? と たのんでみよう。わたされたら Thank you! と いってね",
-          "starterEn": "Good morning! Welcome to the market bakery. I'm Birimo, and I'm the baker today! What would you like?",
+          "starterEn": "Let's play bakery! I'm the baker. Good morning! What would you like?",
           "targetExpressions": [
             "Can I have some ～?",
             "Here you go.",
             "Thank you!"
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's play bakery! I'm the baker. Good morning! What would you like?",
+                "ja": "パンやさんごっこを しよう！ ぼくは パンやさん。おはよう！ なにに する？"
+              },
+              "answers": [
+                {
+                  "en": "Can I have some bread, please?",
+                  "ja": "パンを ください。",
+                  "reply": {
+                    "en": "Sure! Coming right up!",
+                    "ja": "いいよ！ すぐ だすね！"
+                  }
+                },
+                {
+                  "en": "Can I have some rolls, please?",
+                  "ja": "ロールパンを ください。",
+                  "reply": {
+                    "en": "Sure! Two rolls!",
+                    "ja": "いいよ！ ロールパン 2こ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here you go. Fresh and warm!",
+                "ja": "はい、どうぞ。やきたてで あたたかいよ！"
+              },
+              "answers": [
+                {
+                  "en": "Thank you!",
+                  "ja": "ありがとう！",
+                  "reply": {
+                    "en": "You're welcome!",
+                    "ja": "どういたしまして！"
+                  }
+                },
+                {
+                  "en": "Thank you! It smells good!",
+                  "ja": "ありがとう！ いい におい！",
+                  "reply": {
+                    "en": "I baked it this morning!",
+                    "ja": "けさ やいたんだ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Do you want some butter, too?",
+                "ja": "バターも いる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, please!",
+                  "ja": "うん、おねがい！",
+                  "reply": {
+                    "en": "Here's some butter!",
+                    "ja": "はい、バター！"
+                  }
+                },
+                {
+                  "en": "No, thank you.",
+                  "ja": "ううん、だいじょうぶ。",
+                  "reply": {
+                    "en": "OK! It's yummy just like that!",
+                    "ja": "わかった！ そのままでも おいしいよ！"
+                  }
+                },
+                {
+                  "en": "Yes! Can I have some jam, too?",
+                  "ja": "うん！ ジャムも もらえる？",
+                  "reply": {
+                    "en": "Sure! Strawberry jam!",
+                    "ja": "いいよ！ いちごジャム！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you're the baker! I'm hungry. Can I have some bread, please?",
+                "ja": "こんどは きみが パンやさん！ ぼく、おなかが すいた。パンを ください。"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Here you go.",
+                  "ja": "いいよ！ はい、どうぞ。",
+                  "reply": {
+                    "en": "Thank you! Yum!",
+                    "ja": "ありがとう！ おいしい！"
+                  }
+                },
+                {
+                  "en": "Here you go. It's warm!",
+                  "ja": "はい、どうぞ。あたたかいよ！",
+                  "reply": {
+                    "en": "Thank you! It's so soft!",
+                    "ja": "ありがとう！ ふわふわ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can I have two rolls for my friends, too?",
+                "ja": "ともだちに ロールパンも 2こ もらえる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Here you go. Two rolls!",
+                  "ja": "いいよ！ はい、どうぞ。ロールパン 2こ！",
+                  "reply": {
+                    "en": "Thanks! My friends will love them!",
+                    "ja": "ありがとう！ ともだちも よろこぶよ！"
+                  }
+                },
+                {
+                  "en": "Of course! Here you go.",
+                  "ja": "もちろん！ はい、どうぞ。",
+                  "reply": {
+                    "en": "Thank you! You're a great baker!",
+                    "ja": "ありがとう！ きみは すごい パンやさんだね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's eat bread with our friends!",
+            "ja": "みんなで パンを たべよう！"
+          }
         }
       },
       "recap": {
@@ -1648,12 +2059,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと、ジューススタンドで A glass of ～, please. / A cup of ～, please. と たのもう。2はいなら two glasses of ～",
-          "starterEn": "Hi! I'm Birimo, the juice seller. We have orange, apple and tomato juice. What would you like?",
+          "starterEn": "I'm the juice seller! Orange, apple and tomato! What would you like?",
           "targetExpressions": [
             "A glass of ～, please.",
             "A cup of ～, please.",
             "Two glasses of ～, please."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "I'm the juice seller! Orange, apple and tomato! What would you like?",
+                "ja": "ぼくは ジュースやさん！ オレンジ、りんご、トマト！ なにに する？"
+              },
+              "answers": [
+                {
+                  "en": "A glass of orange juice, please.",
+                  "ja": "オレンジジュースを 1ぱい ください。",
+                  "reply": {
+                    "en": "Sure! Fresh orange juice!",
+                    "ja": "いいよ！ しんせんな オレンジジュース！"
+                  }
+                },
+                {
+                  "en": "A glass of apple juice, please.",
+                  "ja": "りんごジュースを 1ぱい ください。",
+                  "reply": {
+                    "en": "OK! Sweet apple juice!",
+                    "ja": "いいよ！ あまい りんごジュース！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here you go! How is it?",
+                "ja": "はい、どうぞ！ どう？"
+              },
+              "answers": [
+                {
+                  "en": "It's yummy! Thank you!",
+                  "ja": "おいしい！ ありがとう！",
+                  "reply": {
+                    "en": "Yay! I'm so happy!",
+                    "ja": "やった！ うれしい！"
+                  }
+                },
+                {
+                  "en": "It's so cold and sweet!",
+                  "ja": "つめたくて あまい！",
+                  "reply": {
+                    "en": "Fresh fruit makes great juice!",
+                    "ja": "しんせんな くだものは おいしい ジュースに なるんだ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Your friends are thirsty, too. What do they want?",
+                "ja": "ともだちも のどが かわいてるよ。なにが いいかな？"
+              },
+              "answers": [
+                {
+                  "en": "Two glasses of apple juice, please.",
+                  "ja": "りんごジュースを 2はい ください。",
+                  "reply": {
+                    "en": "OK! One, two. Here you go!",
+                    "ja": "いいよ！ 1、2。はい、どうぞ！"
+                  }
+                },
+                {
+                  "en": "Two glasses of orange juice, please.",
+                  "ja": "オレンジジュースを 2はい ください。",
+                  "reply": {
+                    "en": "Sure! Two orange juices!",
+                    "ja": "いいよ！ オレンジジュース 2はい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Our teacher wants a hot drink. What can I make?",
+                "ja": "せんせいは あたたかい のみものが ほしいって。なにを つくろうか？"
+              },
+              "answers": [
+                {
+                  "en": "A cup of tea, please.",
+                  "ja": "こうちゃを 1ぱい ください。",
+                  "reply": {
+                    "en": "Sure! A hot cup of tea!",
+                    "ja": "いいよ！ あつい こうちゃ！"
+                  }
+                },
+                {
+                  "en": "A cup of hot milk, please.",
+                  "ja": "ホットミルクを 1ぱい ください。",
+                  "reply": {
+                    "en": "OK! Warm milk is nice!",
+                    "ja": "いいよ！ あたたかい ミルクって いいよね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How about tomato juice? Try a glass!",
+                "ja": "トマトジュースは どう？ 1ぱい のんでみて！"
+              },
+              "answers": [
+                {
+                  "en": "OK! A glass of tomato juice, please.",
+                  "ja": "いいよ！ トマトジュースを 1ぱい ください。",
+                  "reply": {
+                    "en": "Here you go! Tomato juice is healthy!",
+                    "ja": "はい、どうぞ！ トマトジュースは からだに いいよ！"
+                  }
+                },
+                {
+                  "en": "No, thank you. I'm full!",
+                  "ja": "ううん、もう いいよ。おなか いっぱい！",
+                  "reply": {
+                    "en": "Ha ha! That's OK!",
+                    "ja": "あはは！ だいじょうぶ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thanks for coming to my juice stand!",
+            "ja": "ジューススタンドに きて くれて ありがとう！"
+          }
         }
       },
       "recap": {
@@ -2157,12 +2697,165 @@
         ],
         "aiTask": {
           "goalJa": "リコと、かいものリストを いっしょに つくろう。We need some ～. / Do we have any ～? で きいたり こたえたり しよう",
-          "starterEn": "Hi! I'm Riko. We're making a shopping list for dinner. Do we have any eggs?",
+          "starterEn": "Here's the shopping list from the inn! Let's check it. What do we need?",
           "targetExpressions": [
             "We need some ～.",
             "Do we have any ～?",
             "No, we don't."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Here's the shopping list from the inn! Let's check it. What do we need?",
+                "ja": "やどの かいものリストだよ！ みて みよう。なにが いる？"
+              },
+              "answers": [
+                {
+                  "en": "We need some eggs.",
+                  "ja": "たまごが いるね。",
+                  "reply": {
+                    "en": "Yes! Eggs are on the list!",
+                    "ja": "そう！ たまごが リストに あるね！"
+                  }
+                },
+                {
+                  "en": "We need some bread.",
+                  "ja": "パンが いるね。",
+                  "reply": {
+                    "en": "Right! Bread for breakfast!",
+                    "ja": "そのとおり！ あさごはんの パン！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's check the kitchen. Ask me about the food!",
+                "ja": "こんどは だいどころを しらべよう。たべものの ことを きいて！"
+              },
+              "answers": [
+                {
+                  "en": "Do we have any milk?",
+                  "ja": "ぎゅうにゅうは ある？",
+                  "reply": {
+                    "en": "No, we don't. Let's buy some!",
+                    "ja": "ううん、ないよ。かおう！"
+                  }
+                },
+                {
+                  "en": "Do we have any butter?",
+                  "ja": "バターは ある？",
+                  "reply": {
+                    "en": "Yes, we do! Lots of butter.",
+                    "ja": "うん、あるよ！ たくさん。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now I'll ask you. Do we have any tomatoes?",
+                "ja": "こんどは わたしが きくね。トマトは ある？"
+              },
+              "answers": [
+                {
+                  "en": "No, we don't.",
+                  "ja": "ううん、ないよ。",
+                  "reply": {
+                    "en": "OK! Let's write tomatoes on the list.",
+                    "ja": "わかった！ リストに トマトって かこう。"
+                  }
+                },
+                {
+                  "en": "No, we don't. We need some tomatoes.",
+                  "ja": "ううん、ないよ。トマトが いるね。",
+                  "reply": {
+                    "en": "Right! Three tomatoes!",
+                    "ja": "そうだね！ トマト 3こ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "It's a game! Let's hurry! What do we get first?",
+                "ja": "これは ゲームだよ！ いそごう！ まず なにを かう？"
+              },
+              "answers": [
+                {
+                  "en": "We need some eggs first!",
+                  "ja": "まず たまごが いる！",
+                  "reply": {
+                    "en": "OK! Eggs, check!",
+                    "ja": "わかった！ たまご、よし！"
+                  }
+                },
+                {
+                  "en": "Let's buy tomatoes first!",
+                  "ja": "まず トマトを かおう！",
+                  "reply": {
+                    "en": "OK! Three tomatoes, check!",
+                    "ja": "わかった！ トマト 3こ、よし！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! Kiko's team is fast! What should we do?",
+                "ja": "みて！ キコの チームが はやい！ どう しよう？"
+              },
+              "answers": [
+                {
+                  "en": "Let's run! We need some milk!",
+                  "ja": "はしろう！ ぎゅうにゅうが いる！",
+                  "reply": {
+                    "en": "Milk, check! Go, go!",
+                    "ja": "ぎゅうにゅう、よし！ いけ、いけ！"
+                  }
+                },
+                {
+                  "en": "Let's go to the bakery!",
+                  "ja": "パンやさんに いこう！",
+                  "reply": {
+                    "en": "Bread, check! Almost done!",
+                    "ja": "パン、よし！ もう すこし！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's look at the list again. Do we have everything?",
+                "ja": "もう いちど リストを みよう。ぜんぶ ある？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! We have everything!",
+                  "ja": "うん！ ぜんぶ ある！",
+                  "reply": {
+                    "en": "Hooray! We did it!",
+                    "ja": "やったー！ できたね！"
+                  }
+                },
+                {
+                  "en": "No, we don't. We need some cheese!",
+                  "ja": "ううん、ない。チーズが いる！",
+                  "reply": {
+                    "en": "Oh! Let's get cheese, quick!",
+                    "ja": "あっ！ いそいで チーズを かおう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "We're a great shopping team!",
+            "ja": "わたしたち、すごい かいもの チームだね！"
+          }
         }
       },
       "recap": {
@@ -2664,12 +3357,141 @@
         ],
         "aiTask": {
           "goalJa": "キコと、ざっかやさんで How much is ～? / How much are ～? と ねだんを きこう",
-          "starterEn": "Hello! I'm Kiko, and I work at this shop today. We have hats, socks and bags. What are you looking for?",
+          "starterEn": "Look at this hat! It has cherries on it! Let's play shop. I'm the clerk!",
           "targetExpressions": [
             "How much is ～?",
             "How much are ～?",
             "It's ～ yen."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look at this hat! It has cherries on it! Let's play shop. I'm the clerk!",
+                "ja": "この ぼうしを みて！ さくらんぼが ついてる！ おみせやさんごっこを しよう。わたしが おみせの ひと！"
+              },
+              "answers": [
+                {
+                  "en": "Excuse me. How much is this hat?",
+                  "ja": "すみません。この ぼうしは いくらですか？",
+                  "reply": {
+                    "en": "It's five hundred yen. Please try it on!",
+                    "ja": "500えんです。かぶって みてね！"
+                  }
+                },
+                {
+                  "en": "It's so cute! How much is it?",
+                  "ja": "とても かわいい！ いくら？",
+                  "reply": {
+                    "en": "It's five hundred yen. Try it on!",
+                    "ja": "500えんです。かぶって みて！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "It looks good on you! Do you want it?",
+                "ja": "にあってるよ！ ほしい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, please!",
+                  "ja": "うん、ください！",
+                  "reply": {
+                    "en": "Thank you! Here you go.",
+                    "ja": "ありがとう！ はい、どうぞ。"
+                  }
+                },
+                {
+                  "en": "No, thank you. It's too big.",
+                  "ja": "ううん、いいです。おおきすぎる。",
+                  "reply": {
+                    "en": "OK! Maybe next time.",
+                    "ja": "わかった！ また こんどね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at these socks, too. They're soft and warm! Ask me the price!",
+                "ja": "この くつしたも みて。やわらかくて あたたかいよ！ ねだんを きいて！"
+              },
+              "answers": [
+                {
+                  "en": "How much are these socks?",
+                  "ja": "この くつしたは いくら？",
+                  "reply": {
+                    "en": "They're two hundred yen.",
+                    "ja": "200えんです。"
+                  }
+                },
+                {
+                  "en": "How much are they?",
+                  "ja": "いくらですか？",
+                  "reply": {
+                    "en": "Only two hundred yen!",
+                    "ja": "たった 200えん！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you're the clerk! How much is this bag?",
+                "ja": "こんどは きみが おみせの ひと！ この かばんは いくら？"
+              },
+              "answers": [
+                {
+                  "en": "It's three hundred yen.",
+                  "ja": "300えんです。",
+                  "reply": {
+                    "en": "OK! I'll take it.",
+                    "ja": "わかった！ これに する。"
+                  }
+                },
+                {
+                  "en": "It's eight hundred yen.",
+                  "ja": "800えんです。",
+                  "reply": {
+                    "en": "Wow, OK! It's a nice bag.",
+                    "ja": "わあ、いいよ！ すてきな かばんだもん。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How much is this pencil?",
+                "ja": "この えんぴつは いくら？"
+              },
+              "answers": [
+                {
+                  "en": "It's fifty yen.",
+                  "ja": "50えんです。",
+                  "reply": {
+                    "en": "Cheap! Here's fifty yen.",
+                    "ja": "やすい！ はい、50えん。"
+                  }
+                },
+                {
+                  "en": "It's a hundred yen.",
+                  "ja": "100えんです。",
+                  "reply": {
+                    "en": "OK! Here's a hundred yen.",
+                    "ja": "わかった！ はい、100えん。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Shopping is fun! Thank you!",
+            "ja": "かいもの たのしいね！ ありがとう！"
+          }
         }
       },
       "recap": {
@@ -3173,12 +3995,141 @@
         ],
         "aiTask": {
           "goalJa": "リコと、ふるほんやさんで ほんの かずや ねだんを きこう。How many ～? / How much is ～? おおきな かずで こたえてね",
-          "starterEn": "Welcome to my old bookstore! I'm Riko. There are so many books here. Can you guess how many?",
+          "starterEn": "Let's pretend. I'm the owner of this old bookstore. Welcome!",
           "targetExpressions": [
             "How many ～ are there?",
             "It's a hundred yen.",
             "fifty / sixty / a thousand"
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend. I'm the owner of this old bookstore. Welcome!",
+                "ja": "ごっこあそびを しよう。わたしは この ふるい ほんやさんの てんちょう。いらっしゃい！"
+              },
+              "answers": [
+                {
+                  "en": "Wow! How many books are there?",
+                  "ja": "わあ！ ほんは なんさつ あるの？",
+                  "reply": {
+                    "en": "It's a secret! Let's find out!",
+                    "ja": "ひみつ！ しらべて みよう！"
+                  }
+                },
+                {
+                  "en": "So many books! How many shelves are there?",
+                  "ja": "ほんが いっぱい！ たなは いくつ あるの？",
+                  "reply": {
+                    "en": "There are twenty big shelves!",
+                    "ja": "おおきな たなが 20こ あるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's count the books on this shelf. Ready? Go!",
+                "ja": "この たなの ほんを かぞえよう。いい？ スタート！"
+              },
+              "answers": [
+                {
+                  "en": "Ready! Ten, twenty, thirty, forty, fifty!",
+                  "ja": "いいよ！ 10、20、30、40、50！",
+                  "reply": {
+                    "en": "Fifty! You count fast!",
+                    "ja": "50！ かぞえるの はやいね！"
+                  }
+                },
+                {
+                  "en": "Ten, twenty, thirty, forty, fifty, sixty!",
+                  "ja": "10、20、30、40、50、60！",
+                  "reply": {
+                    "en": "Sixty books on one shelf!",
+                    "ja": "1つの たなに 60さつ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now guess the number of books in my store!",
+                "ja": "じゃあ、この おみせの ほんの かずを あててみて！"
+              },
+              "answers": [
+                {
+                  "en": "A thousand books!",
+                  "ja": "1000さつ！",
+                  "reply": {
+                    "en": "That's right! About a thousand!",
+                    "ja": "あたり！ だいたい 1000さつ！"
+                  }
+                },
+                {
+                  "en": "Sixty books!",
+                  "ja": "60さつ！",
+                  "reply": {
+                    "en": "More! About a thousand!",
+                    "ja": "もっと！ だいたい 1000さつ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you're the owner! I like this picture book. How much is it?",
+                "ja": "こんどは きみが てんちょう！ この えほんが すき。いくら？"
+              },
+              "answers": [
+                {
+                  "en": "It's a hundred yen.",
+                  "ja": "100えんです。",
+                  "reply": {
+                    "en": "Only a hundred yen? Great!",
+                    "ja": "たった 100えん？ いいね！"
+                  }
+                },
+                {
+                  "en": "It's a hundred yen. The story is great!",
+                  "ja": "100えんです。おはなしが すてきですよ！",
+                  "reply": {
+                    "en": "Then I'll buy it!",
+                    "ja": "じゃあ、かう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's a hundred yen. Thank you!",
+                "ja": "はい、100えん。ありがとう！"
+              },
+              "answers": [
+                {
+                  "en": "You're welcome! Enjoy the story!",
+                  "ja": "どういたしまして！ おはなしを たのしんでね！",
+                  "reply": {
+                    "en": "I will! I love old books!",
+                    "ja": "うん！ ふるい ほん だいすき！"
+                  }
+                },
+                {
+                  "en": "You're welcome! Come again!",
+                  "ja": "どういたしまして！ また きてね！",
+                  "reply": {
+                    "en": "Thanks! I'll come back soon!",
+                    "ja": "ありがとう！ また すぐ くるね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a wonderful old bookstore!",
+            "ja": "すてきな ふるい ほんやさんだね！"
+          }
         }
       },
       "recap": {
@@ -3682,12 +4633,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと、おもちゃやさんで That's too expensive. / Do you have a cheaper one? と いって、やすい ものを さがそう",
-          "starterEn": "Welcome to the toy store! I'm Birimo. This big teddy bear is only ten thousand yen!",
+          "starterEn": "Let's play toy store! I'm the toy seller. Look at this robot! It can dance!",
           "targetExpressions": [
             "That's too expensive.",
             "Do you have a cheaper one?",
             "I'll take it!"
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's play toy store! I'm the toy seller. Look at this robot! It can dance!",
+                "ja": "おもちゃやさんごっこを しよう！ ぼくは おもちゃやさん。この ロボットを みて！ おどれるんだよ！"
+              },
+              "answers": [
+                {
+                  "en": "Cool! How much is it?",
+                  "ja": "かっこいい！ いくら？",
+                  "reply": {
+                    "en": "It's five thousand yen.",
+                    "ja": "5000えんだよ。"
+                  }
+                },
+                {
+                  "en": "Wow! It's dancing! How much is it?",
+                  "ja": "わあ！ おどってる！ いくら？",
+                  "reply": {
+                    "en": "It's five thousand yen!",
+                    "ja": "5000えんだよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What do you think?",
+                "ja": "どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "That's too expensive.",
+                  "ja": "それは たかすぎるよ。",
+                  "reply": {
+                    "en": "Oh no! It's a very good robot!",
+                    "ja": "ええっ！ とても いい ロボットなのに！"
+                  }
+                },
+                {
+                  "en": "Five thousand? That's too expensive!",
+                  "ja": "5000えん？ たかすぎるよ！",
+                  "reply": {
+                    "en": "Oh no! Sorry!",
+                    "ja": "あらら！ ごめんね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Do you want a different robot?",
+                "ja": "ほかの ロボットが いい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes. Do you have a cheaper one?",
+                  "ja": "うん。もっと やすいのは ある？",
+                  "reply": {
+                    "en": "Yes! Look at this little robot!",
+                    "ja": "あるよ！ この ちいさい ロボットを みて！"
+                  }
+                },
+                {
+                  "en": "Yes! Do you have a small one?",
+                  "ja": "うん！ ちいさいのは ある？",
+                  "reply": {
+                    "en": "Yes! This little one!",
+                    "ja": "あるよ！ この ちいさいの！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "It's only three hundred yen!",
+                "ja": "たった 300えん！"
+              },
+              "answers": [
+                {
+                  "en": "It's cute! I'll take it!",
+                  "ja": "かわいい！ これに する！",
+                  "reply": {
+                    "en": "Thank you! Here you go!",
+                    "ja": "ありがとう！ はい、どうぞ！"
+                  }
+                },
+                {
+                  "en": "Three hundred yen? I'll take it!",
+                  "ja": "300えん？ これに する！",
+                  "reply": {
+                    "en": "Great! Here you go!",
+                    "ja": "やった！ はい、どうぞ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! It dances just like me! Do you like it?",
+                "ja": "みて！ ぼくと おなじように おどるよ！ きにいった？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! It's so cool!",
+                  "ja": "うん！ とても かっこいい！",
+                  "reply": {
+                    "en": "Yay! Let's dance together!",
+                    "ja": "やった！ いっしょに おどろう！"
+                  }
+                },
+                {
+                  "en": "Yes! It's so funny!",
+                  "ja": "うん！ とても おもしろい！",
+                  "reply": {
+                    "en": "Ha ha! Dance, dance!",
+                    "ja": "あはは！ おどれ、おどれ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Have fun with your new robot!",
+            "ja": "あたらしい ロボットで たのしく あそんでね！"
+          }
         }
       },
       "recap": {
@@ -4196,12 +5276,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと、おみせばんを してみよう。ねだんを いって、おつりを わたすよ。Here's your change. Thank you!",
-          "starterEn": "Hi! I'm Birimo, and I want to buy this pencil. How much is it?",
+          "starterEn": "Today is Market Day! Kids can take care of the shops. You're the cashier!",
           "targetExpressions": [
             "That's ～ yen, please.",
             "Here's your change.",
             "Have a nice day!"
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Today is Market Day! Kids can take care of the shops. You're the cashier!",
+                "ja": "きょうは マーケットデー！ こどもが おみせばんを するんだ。きみは レジの かかり！"
+              },
+              "answers": [
+                {
+                  "en": "OK! Hello! What would you like?",
+                  "ja": "うん！ いらっしゃいませ！ なにに しますか？",
+                  "reply": {
+                    "en": "I'd like some strawberries, please.",
+                    "ja": "いちごを ください。"
+                  }
+                },
+                {
+                  "en": "Hello! Welcome!",
+                  "ja": "いらっしゃいませ！",
+                  "reply": {
+                    "en": "Hi! I'd like some strawberries.",
+                    "ja": "こんにちは！ いちごが ほしいです。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And this toy, too. How much is it all?",
+                "ja": "それと、この おもちゃも。ぜんぶで いくら？"
+              },
+              "answers": [
+                {
+                  "en": "That's three hundred and fifty yen, please.",
+                  "ja": "350えんです。",
+                  "reply": {
+                    "en": "Three hundred and fifty? OK!",
+                    "ja": "350えん？ わかった！"
+                  }
+                },
+                {
+                  "en": "Let me see. That's three hundred and fifty yen.",
+                  "ja": "えっと。350えんです。",
+                  "reply": {
+                    "en": "OK! I have my wallet!",
+                    "ja": "うん！ おさいふ あるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's five hundred yen.",
+                "ja": "はい、500えん。"
+              },
+              "answers": [
+                {
+                  "en": "Thank you! Here's your change.",
+                  "ja": "ありがとう！ おつりです。",
+                  "reply": {
+                    "en": "Thanks! A hundred and fifty yen!",
+                    "ja": "ありがとう！ 150えんだね！"
+                  }
+                },
+                {
+                  "en": "Here's your change. A hundred and fifty yen.",
+                  "ja": "おつりです。150えんです。",
+                  "reply": {
+                    "en": "Thank you! That's right!",
+                    "ja": "ありがとう！ あってるね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can I have a bag, please?",
+                "ja": "ふくろを もらえる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Here you go.",
+                  "ja": "いいよ！ はい、どうぞ。",
+                  "reply": {
+                    "en": "Thank you so much!",
+                    "ja": "どうも ありがとう！"
+                  }
+                },
+                {
+                  "en": "Of course! Here's a bag.",
+                  "ja": "もちろん！ はい、ふくろ。",
+                  "reply": {
+                    "en": "Thanks! It's a nice bag!",
+                    "ja": "ありがとう！ すてきな ふくろ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "OK, I'm done shopping! Bye!",
+                "ja": "よし、かいもの おしまい！ バイバイ！"
+              },
+              "answers": [
+                {
+                  "en": "Bye! Have a nice day!",
+                  "ja": "バイバイ！ よい 1にちを！",
+                  "reply": {
+                    "en": "Thanks! Bye!",
+                    "ja": "ありがとう！ バイバイ！"
+                  }
+                },
+                {
+                  "en": "Thank you! See you! Have a nice day!",
+                  "ja": "ありがとう！ またね！ よい 1にちを！",
+                  "reply": {
+                    "en": "Thanks! See you!",
+                    "ja": "ありがとう！ またね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "You're a great cashier!",
+            "ja": "きみは すてきな レジの かかりだね！"
+          }
         }
       },
       "recap": {
@@ -4711,7 +5920,7 @@
         ],
         "aiTask": {
           "goalJa": "キコと、400かい きねん！おみせやさんごっこ。うりて なら Welcome! What would you like? かいて なら Can I have ～? / How much ～? を つかおう",
-          "starterEn": "Congratulations on four hundred lessons! I'm Kiko. Welcome to our shop! What would you like?",
+          "starterEn": "Our own shop is open! I'm the first customer. Hello!",
           "targetExpressions": [
             "Welcome! What would you like?",
             "Can I have ～?",
@@ -4721,6 +5930,159 @@
           "examples": [
             "How much is this cookie?"
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Our own shop is open! I'm the first customer. Hello!",
+                "ja": "わたしたちの おみせが オープン！ わたしが さいしょの おきゃくさん。こんにちは！"
+              },
+              "answers": [
+                {
+                  "en": "Welcome! What would you like?",
+                  "ja": "いらっしゃいませ！ なにに しますか？",
+                  "reply": {
+                    "en": "Everything looks yummy!",
+                    "ja": "ぜんぶ おいしそう！"
+                  }
+                },
+                {
+                  "en": "Hi! We have fruit and cookies!",
+                  "ja": "こんにちは！ くだものと クッキーが あります！",
+                  "reply": {
+                    "en": "Wow! Everything looks yummy!",
+                    "ja": "わあ！ ぜんぶ おいしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can I have two peaches, please?",
+                "ja": "もも 2こ ください。"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Here you go!",
+                  "ja": "いいよ！ はい、どうぞ！",
+                  "reply": {
+                    "en": "Thank you! They smell sweet!",
+                    "ja": "ありがとう！ あまい におい！"
+                  }
+                },
+                {
+                  "en": "Of course! Here you go! Two peaches!",
+                  "ja": "もちろん！ はい、どうぞ！ もも 2こ！",
+                  "reply": {
+                    "en": "Thanks! They look great!",
+                    "ja": "ありがとう！ おいしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How much are they?",
+                "ja": "いくらですか？"
+              },
+              "answers": [
+                {
+                  "en": "That's two hundred yen.",
+                  "ja": "200えんです。",
+                  "reply": {
+                    "en": "OK! Here's two hundred yen!",
+                    "ja": "わかった！ はい、200えん！"
+                  }
+                },
+                {
+                  "en": "Two hundred yen, please.",
+                  "ja": "200えん おねがいします。",
+                  "reply": {
+                    "en": "OK! Here you are.",
+                    "ja": "わかった！ はい、どうぞ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now I'm the seller! Welcome! What would you like?",
+                "ja": "こんどは わたしが おみせの ひと！ いらっしゃいませ！ なにに しますか？"
+              },
+              "answers": [
+                {
+                  "en": "Can I have some cookies, please?",
+                  "ja": "クッキーを ください。",
+                  "reply": {
+                    "en": "Sure! Here you go!",
+                    "ja": "いいよ！ はい、どうぞ！"
+                  }
+                },
+                {
+                  "en": "Can I have some cherries?",
+                  "ja": "さくらんぼを ください。",
+                  "reply": {
+                    "en": "Of course! They're the best in the market!",
+                    "ja": "もちろん！ いちばで いちばん おいしいよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now ask me the price!",
+                "ja": "じゃあ、ねだんを きいて！"
+              },
+              "answers": [
+                {
+                  "en": "How much are they?",
+                  "ja": "いくらですか？",
+                  "reply": {
+                    "en": "They're only a hundred yen!",
+                    "ja": "たった 100えん！"
+                  }
+                },
+                {
+                  "en": "How much is it all together?",
+                  "ja": "ぜんぶで いくら？",
+                  "reply": {
+                    "en": "It's eighty yen!",
+                    "ja": "80えんだよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Thanks for coming! Our shop is so busy! Is it fun?",
+                "ja": "きて くれて ありがとう！ おみせ、おおいそがし！ たのしい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Shops are so fun!",
+                  "ja": "うん！ おみせって とても たのしい！",
+                  "reply": {
+                    "en": "I think so, too!",
+                    "ja": "わたしも そう おもう！"
+                  }
+                },
+                {
+                  "en": "Yes! Let's play again!",
+                  "ja": "うん！ また やろう！",
+                  "reply": {
+                    "en": "OK! Let's open the shop again!",
+                    "ja": "いいよ！ また おみせを ひらこう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Our market shop is the best!",
+            "ja": "わたしたちの おみせ、さいこう！"
+          }
         }
       },
       "recap": {
@@ -5224,12 +6586,149 @@
         ],
         "aiTask": {
           "goalJa": "キコと、スープや カレーに なにが はいってるか、What's in ～? / There are ～. で はなそう",
-          "starterEn": "Hi! I'm Kiko. I made some soup! Guess what's in the soup!",
+          "starterEn": "Here's today's special soup! It smells good! Ask me about it!",
           "targetExpressions": [
             "What's in the soup?",
             "There are ～.",
             "There is some ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Here's today's special soup! It smells good! Ask me about it!",
+                "ja": "きょうの とくべつな スープだよ！ いい におい！ スープの ことを きいて！"
+              },
+              "answers": [
+                {
+                  "en": "What's in the soup?",
+                  "ja": "スープには なにが はいってるの？",
+                  "reply": {
+                    "en": "Guess! Look closely.",
+                    "ja": "あててみて！ よく みてね。"
+                  }
+                },
+                {
+                  "en": "It looks yummy! What's in the soup?",
+                  "ja": "おいしそう！ スープには なにが はいってるの？",
+                  "reply": {
+                    "en": "Thanks! Guess! Look closely.",
+                    "ja": "ありがとう！ あててみて！ よく みてね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What can you see?",
+                "ja": "なにが みえる？"
+              },
+              "answers": [
+                {
+                  "en": "There are carrots! I can see orange.",
+                  "ja": "にんじんが はいってる！ オレンジいろが みえる。",
+                  "reply": {
+                    "en": "Yes! Lots of carrots!",
+                    "ja": "そう！ にんじん たっぷり！"
+                  }
+                },
+                {
+                  "en": "There are onions.",
+                  "ja": "たまねぎが はいってる。",
+                  "reply": {
+                    "en": "Right! Onions make it sweet.",
+                    "ja": "そのとおり！ たまねぎで あまく なるの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What else? Taste it!",
+                "ja": "ほかには？ あじみ してみて！"
+              },
+              "answers": [
+                {
+                  "en": "There is some cheese!",
+                  "ja": "チーズが はいってる！",
+                  "reply": {
+                    "en": "Yes! It's creamy!",
+                    "ja": "そう！ クリーミーでしょ！"
+                  }
+                },
+                {
+                  "en": "There are potatoes, too.",
+                  "ja": "じゃがいもも はいってる。",
+                  "reply": {
+                    "en": "That's right!",
+                    "ja": "そのとおり！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I hope there is some fish! Is there any fish?",
+                "ja": "さかなが はいってると いいな！ さかなは はいってる？"
+              },
+              "answers": [
+                {
+                  "en": "No. There isn't any fish.",
+                  "ja": "ううん。さかなは はいって ないよ。",
+                  "reply": {
+                    "en": "Oh no! I love fish!",
+                    "ja": "ええっ！ さかな だいすきなのに！"
+                  }
+                },
+                {
+                  "en": "No fish. Sorry!",
+                  "ja": "さかなは なし。ごめんね！",
+                  "reply": {
+                    "en": "Oh no! Fish soup next time!",
+                    "ja": "ざんねん！ つぎは さかなの スープね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's make our own soup! What's in your soup?",
+                "ja": "じぶんの スープを つくろう！ きみの スープには なにが はいってる？"
+              },
+              "answers": [
+                {
+                  "en": "There are tomatoes and beans.",
+                  "ja": "トマトと まめが はいってる。",
+                  "reply": {
+                    "en": "Yum! Red soup!",
+                    "ja": "おいしそう！ あかい スープ！"
+                  }
+                },
+                {
+                  "en": "There is some chicken.",
+                  "ja": "とりにくが はいってる。",
+                  "reply": {
+                    "en": "Nice! Chicken soup is warm.",
+                    "ja": "いいね！ チキンスープは あたたまるよ。"
+                  }
+                },
+                {
+                  "en": "There is some 〇〇.",
+                  "ja": "〇〇 が はいってる。",
+                  "reply": {
+                    "en": "Sounds yummy!",
+                    "ja": "おいしそう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Soup makes everyone happy!",
+            "ja": "スープって みんなを しあわせに するね！"
+          }
         }
       },
       "recap": {
@@ -5733,12 +7232,141 @@
         ],
         "aiTask": {
           "goalJa": "リコと、りょうりの せんせいに なって、First, ～. Next, ～. で てじゅんを いってみよう",
-          "starterEn": "Hi! I'm Riko. I want to make vegetable soup. What do I do first?",
+          "starterEn": "Let's play cooking class! You're the teacher. What do I do first?",
           "targetExpressions": [
             "First, ～.",
             "Next, ～.",
             "Be careful!"
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's play cooking class! You're the teacher. What do I do first?",
+                "ja": "りょうりきょうしつごっこを しよう！ きみが せんせい。まず なにを する？"
+              },
+              "answers": [
+                {
+                  "en": "First, wash your hands.",
+                  "ja": "まず、てを あらってね。",
+                  "reply": {
+                    "en": "OK! Done! My hands are clean.",
+                    "ja": "はい！ できた！ てが きれいに なったよ。"
+                  }
+                },
+                {
+                  "en": "First, put on an apron.",
+                  "ja": "まず、エプロンを つけてね。",
+                  "reply": {
+                    "en": "OK! I'm ready!",
+                    "ja": "はい！ じゅんび できた！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What's next?",
+                "ja": "つぎは？"
+              },
+              "answers": [
+                {
+                  "en": "Next, cut the carrots.",
+                  "ja": "つぎに、にんじんを きってね。",
+                  "reply": {
+                    "en": "OK! I have a knife.",
+                    "ja": "はい！ ほうちょうを もったよ。"
+                  }
+                },
+                {
+                  "en": "Next, wash the potatoes.",
+                  "ja": "つぎに、じゃがいもを あらってね。",
+                  "reply": {
+                    "en": "OK! Scrub, scrub!",
+                    "ja": "はい！ ゴシゴシ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now I'm cutting with a big knife!",
+                "ja": "いま おおきな ほうちょうで きってるよ！"
+              },
+              "answers": [
+                {
+                  "en": "Be careful!",
+                  "ja": "きを つけて！",
+                  "reply": {
+                    "en": "OK! Slowly, slowly.",
+                    "ja": "うん！ ゆっくり、ゆっくり。"
+                  }
+                },
+                {
+                  "en": "Be careful! Go slowly.",
+                  "ja": "きを つけて！ ゆっくりね。",
+                  "reply": {
+                    "en": "Thanks! I'll be careful.",
+                    "ja": "ありがとう！ きを つけるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Done! What do we do now?",
+                "ja": "できた！ つぎは どう する？"
+              },
+              "answers": [
+                {
+                  "en": "Next, cut the onions.",
+                  "ja": "つぎに、たまねぎを きってね。",
+                  "reply": {
+                    "en": "Oh! The onions make me cry! Into the pot!",
+                    "ja": "わっ！ たまねぎで なみだが でる！ おなべに いれよう！"
+                  }
+                },
+                {
+                  "en": "Next, put them in a pot.",
+                  "ja": "つぎに、おなべに いれてね。",
+                  "reply": {
+                    "en": "OK! In they go!",
+                    "ja": "はい！ ポイッ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Ouch! The pot is hot!",
+                "ja": "あちっ！ おなべが あつい！"
+              },
+              "answers": [
+                {
+                  "en": "Be careful! Are you OK?",
+                  "ja": "きを つけて！ だいじょうぶ？",
+                  "reply": {
+                    "en": "I'm OK. Thank you!",
+                    "ja": "だいじょうぶ。ありがとう！"
+                  }
+                },
+                {
+                  "en": "Oh no! Be careful with the pot!",
+                  "ja": "たいへん！ おなべに きを つけて！",
+                  "reply": {
+                    "en": "Thanks! I won't touch it again!",
+                    "ja": "ありがとう！ もう さわらないよ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Cooking class is fun! You're a great teacher!",
+            "ja": "りょうりきょうしつ たのしい！ きみは すてきな せんせいだね！"
+          }
         }
       },
       "recap": {
@@ -6242,12 +7870,149 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、パンケーキの つくりかたを、Put in ～. / Mix it well. / Then add ～. で じゅんばんに いおう",
-          "starterEn": "Hi! I'm Haru. I want to make pancakes, but I don't know how. Can you help me? What do I put in first?",
+          "starterEn": "Let's make pancakes! What do we do first?",
           "targetExpressions": [
             "Put in ～.",
             "Mix it well.",
             "Then add ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's make pancakes! What do we do first?",
+                "ja": "パンケーキを つくろう！ まず なにを する？"
+              },
+              "answers": [
+                {
+                  "en": "Put in two eggs.",
+                  "ja": "たまごを 2こ いれて。",
+                  "reply": {
+                    "en": "OK! One, two!",
+                    "ja": "わかった！ 1、2！"
+                  }
+                },
+                {
+                  "en": "Put in a cup of milk.",
+                  "ja": "ぎゅうにゅうを 1カップ いれて。",
+                  "reply": {
+                    "en": "OK! Splash!",
+                    "ja": "わかった！ ジャー！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now the flour is in, too. What's next?",
+                "ja": "こむぎこも いれたよ。つぎは？"
+              },
+              "answers": [
+                {
+                  "en": "Mix it well.",
+                  "ja": "よく まぜて。",
+                  "reply": {
+                    "en": "OK! Round and round!",
+                    "ja": "わかった！ ぐるぐる！"
+                  }
+                },
+                {
+                  "en": "Mix it well with a spoon.",
+                  "ja": "スプーンで よく まぜて。",
+                  "reply": {
+                    "en": "OK! Mix, mix, mix!",
+                    "ja": "わかった！ まぜ、まぜ、まぜ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Then what?",
+                "ja": "それから？"
+              },
+              "answers": [
+                {
+                  "en": "Then add some salt. Just a little.",
+                  "ja": "それから、しおを すこし くわえて。",
+                  "reply": {
+                    "en": "Salt? In pancakes? OK!",
+                    "ja": "しお？ パンケーキに？ わかった！"
+                  }
+                },
+                {
+                  "en": "Then add some sugar.",
+                  "ja": "それから、さとうを くわえて。",
+                  "reply": {
+                    "en": "Yum! Sweet pancakes!",
+                    "ja": "おいしそう！ あまい パンケーキ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "My arm is tired! Can I stop?",
+                "ja": "うでが つかれた！ やめても いい？"
+              },
+              "answers": [
+                {
+                  "en": "Not yet! Mix it well!",
+                  "ja": "まだ！ よく まぜて！",
+                  "reply": {
+                    "en": "OK, OK! I'll keep mixing!",
+                    "ja": "わかった、わかった！ まぜつづけるよ！"
+                  }
+                },
+                {
+                  "en": "Let's take turns. I'll mix!",
+                  "ja": "こうたいしよう。わたしが まぜる！",
+                  "reply": {
+                    "en": "Thanks! You're a good friend!",
+                    "ja": "ありがとう！ やさしいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "It's all mixed! What else can we add?",
+                "ja": "まぜおわった！ ほかに なにを いれようか？"
+              },
+              "answers": [
+                {
+                  "en": "Then add some chocolate chips!",
+                  "ja": "それから、チョコチップを くわえて！",
+                  "reply": {
+                    "en": "Yum! Chocolate pancakes!",
+                    "ja": "おいしそう！ チョコの パンケーキ！"
+                  }
+                },
+                {
+                  "en": "Put in some blueberries!",
+                  "ja": "ブルーベリーを いれて！",
+                  "reply": {
+                    "en": "Great idea! Berry pancakes!",
+                    "ja": "いい かんがえ！ ベリーの パンケーキ！"
+                  }
+                },
+                {
+                  "en": "Then add some 〇〇!",
+                  "ja": "それから、〇〇 を くわえて！",
+                  "reply": {
+                    "en": "Sounds yummy!",
+                    "ja": "おいしそう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's cook them now! I can't wait!",
+            "ja": "さあ、やこう！ まちきれない！"
+          }
         }
       },
       "recap": {
@@ -6749,12 +8514,141 @@
         ],
         "aiTask": {
           "goalJa": "キコと、たべものの かんそうを It smells ～. / It tastes ～. / It looks ～. で いおう",
-          "starterEn": "Hi! I'm Kiko. I made cookies! Here, try one. How does it taste?",
+          "starterEn": "The pancakes are ready! Come and smell them!",
           "targetExpressions": [
             "It smells good!",
             "It tastes ～.",
             "It looks delicious."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "The pancakes are ready! Come and smell them!",
+                "ja": "パンケーキが できたよ！ においを かいでみて！"
+              },
+              "answers": [
+                {
+                  "en": "It smells good!",
+                  "ja": "いい においが する！",
+                  "reply": {
+                    "en": "Yes! Sweet and warm!",
+                    "ja": "そう！ あまくて あたたかい！"
+                  }
+                },
+                {
+                  "en": "Wow! It smells so good!",
+                  "ja": "わあ！ とても いい におい！",
+                  "reply": {
+                    "en": "I know! I'm so hungry!",
+                    "ja": "でしょ！ おなか ペコペコ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at them! How do they look?",
+                "ja": "みて！ どう みえる？"
+              },
+              "answers": [
+                {
+                  "en": "It looks delicious.",
+                  "ja": "おいしそう。",
+                  "reply": {
+                    "en": "They're golden and fluffy!",
+                    "ja": "きつねいろで ふわふわ！"
+                  }
+                },
+                {
+                  "en": "They look so yummy!",
+                  "ja": "とても おいしそう！",
+                  "reply": {
+                    "en": "Yes! Golden and fluffy!",
+                    "ja": "うん！ きつねいろで ふわふわ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's try them! How do they taste?",
+                "ja": "たべてみよう！ どんな あじ？"
+              },
+              "answers": [
+                {
+                  "en": "It tastes sweet!",
+                  "ja": "あまい！",
+                  "reply": {
+                    "en": "Yes! Sweet and soft!",
+                    "ja": "そう！ あまくて やわらかい！"
+                  }
+                },
+                {
+                  "en": "It tastes great! I love it!",
+                  "ja": "とても おいしい！ だいすき！",
+                  "reply": {
+                    "en": "Me too!",
+                    "ja": "わたしも！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "There's some salt in it. Does it taste salty?",
+                "ja": "しおが すこし はいってるよ。しょっぱい？"
+              },
+              "answers": [
+                {
+                  "en": "No, it doesn't. It tastes sweet.",
+                  "ja": "ううん、しょっぱく ない。あまいよ。",
+                  "reply": {
+                    "en": "Right! Just a little salt.",
+                    "ja": "そうだね！ しおは ほんの すこし。"
+                  }
+                },
+                {
+                  "en": "A little. But it tastes good!",
+                  "ja": "すこし。でも おいしい！",
+                  "reply": {
+                    "en": "Yes! Salt makes it better.",
+                    "ja": "そう！ しおで もっと おいしく なるの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now try it with my honey! How is it?",
+                "ja": "こんどは わたしの はちみつを かけて たべてみて！ どう？"
+              },
+              "answers": [
+                {
+                  "en": "It tastes sweet and yummy!",
+                  "ja": "あまくて おいしい！",
+                  "reply": {
+                    "en": "I'm so happy!",
+                    "ja": "うれしい！"
+                  }
+                },
+                {
+                  "en": "It tastes so good with honey!",
+                  "ja": "はちみつで とても おいしい！",
+                  "reply": {
+                    "en": "Yay! Let's share!",
+                    "ja": "やった！ わけっこ しよう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "We're real cooks now!",
+            "ja": "わたしたち、もう ほんものの コックさんだね！"
+          }
         }
       },
       "recap": {
@@ -7261,7 +9155,7 @@
         ],
         "aiTask": {
           "goalJa": "リコと、すきな たべものの レシピを First / Next / Then / Finally で はっぴょうしよう",
-          "starterEn": "Hi! I'm Riko. I'm making a recipe book. What's your favorite easy food? How do you make it?",
+          "starterEn": "It's recipe time! What should we make?",
           "targetExpressions": [
             "Let's make ～.",
             "First, ～.",
@@ -7269,6 +9163,167 @@
             "Then ～.",
             "Finally, ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "It's recipe time! What should we make?",
+                "ja": "レシピの じかんだよ！ なにを つくろうか？"
+              },
+              "answers": [
+                {
+                  "en": "Let's make fruit salad!",
+                  "ja": "フルーツサラダを つくろう！",
+                  "reply": {
+                    "en": "Yum! Good idea!",
+                    "ja": "おいしそう！ いい かんがえ！"
+                  }
+                },
+                {
+                  "en": "Let's make sandwiches!",
+                  "ja": "サンドイッチを つくろう！",
+                  "reply": {
+                    "en": "Yes! Easy and yummy!",
+                    "ja": "うん！ かんたんで おいしい！"
+                  }
+                },
+                {
+                  "en": "Let's make 〇〇!",
+                  "ja": "〇〇 を つくろう！",
+                  "reply": {
+                    "en": "Sounds fun!",
+                    "ja": "たのしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "OK! Let's tell everyone. What's the first step?",
+                "ja": "よし！ みんなに はっぴょうしよう。さいしょは なにを する？"
+              },
+              "answers": [
+                {
+                  "en": "First, wash the fruit.",
+                  "ja": "まず、くだものを あらう。",
+                  "reply": {
+                    "en": "Yes! Clean and shiny!",
+                    "ja": "そう！ ピカピカに ね！"
+                  }
+                },
+                {
+                  "en": "First, wash your hands.",
+                  "ja": "まず、てを あらう。",
+                  "reply": {
+                    "en": "Good! Clean hands first!",
+                    "ja": "いいね！ まずは きれいな て！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And next?",
+                "ja": "その つぎは？"
+              },
+              "answers": [
+                {
+                  "en": "Next, cut it into small pieces.",
+                  "ja": "つぎに、ちいさく きる。",
+                  "reply": {
+                    "en": "Be careful with the knife!",
+                    "ja": "ほうちょうに きを つけてね！"
+                  }
+                },
+                {
+                  "en": "Next, cut the bread.",
+                  "ja": "つぎに、パンを きる。",
+                  "reply": {
+                    "en": "OK! Little squares!",
+                    "ja": "わかった！ ちいさな しかく！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Then what?",
+                "ja": "それから？"
+              },
+              "answers": [
+                {
+                  "en": "Then mix it with yogurt.",
+                  "ja": "それから、ヨーグルトと まぜる。",
+                  "reply": {
+                    "en": "Yum! Creamy!",
+                    "ja": "おいしそう！ クリーミー！"
+                  }
+                },
+                {
+                  "en": "Then put ham and cheese on it.",
+                  "ja": "それから、ハムと チーズを のせる。",
+                  "reply": {
+                    "en": "Yum! My favorite!",
+                    "ja": "おいしそう！ わたしの だいすきな もの！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What's the last step?",
+                "ja": "さいごは なに？"
+              },
+              "answers": [
+                {
+                  "en": "Finally, enjoy!",
+                  "ja": "さいごに、めしあがれ！",
+                  "reply": {
+                    "en": "Ha ha! That's the best step!",
+                    "ja": "あはは！ いちばん いい ステップだね！"
+                  }
+                },
+                {
+                  "en": "Finally, put it on a plate.",
+                  "ja": "さいごに、おさらに のせる。",
+                  "reply": {
+                    "en": "Pretty! It looks delicious!",
+                    "ja": "きれい！ おいしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Our teacher is here! Let's give her some. What can we say?",
+                "ja": "せんせいが きたよ！ すこし あげよう。なんて いう？"
+              },
+              "answers": [
+                {
+                  "en": "Do you want to try some?",
+                  "ja": "すこし たべて みますか？",
+                  "reply": {
+                    "en": "Look! She says yes!",
+                    "ja": "みて！ たべるって！"
+                  }
+                },
+                {
+                  "en": "Please try it!",
+                  "ja": "たべて みてください！",
+                  "reply": {
+                    "en": "She tried it! She loves it!",
+                    "ja": "たべたよ！ だいすきだって！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Our recipe was a big hit!",
+            "ja": "わたしたちの レシピ、だいせいこう！"
+          }
         }
       },
       "recap": {
@@ -7775,12 +9830,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、ししょくの コーナーで、Try this! / Do you want to try some? で たべものを すすめよう。すすめられたら Sure! Thanks.",
-          "starterEn": "Hi! I'm Haru. Look at all these samples! What food do you want to try?",
+          "starterEn": "Look! Free samples! What's this?",
           "targetExpressions": [
             "Try this! It's delicious.",
             "Do you want to try some?",
             "Sure! Thanks."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look! Free samples! What's this?",
+                "ja": "みて！ ししょくだ！ これ なに？"
+              },
+              "answers": [
+                {
+                  "en": "It's cheese with honey.",
+                  "ja": "はちみつの かかった チーズだよ。",
+                  "reply": {
+                    "en": "Cheese and honey? Interesting!",
+                    "ja": "チーズと はちみつ？ おもしろい！"
+                  }
+                },
+                {
+                  "en": "It's bread! It looks soft.",
+                  "ja": "パンだよ！ やわらかそう。",
+                  "reply": {
+                    "en": "Yes! It's still warm!",
+                    "ja": "うん！ まだ あたたかいよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I'm hungry! What should I try?",
+                "ja": "おなか すいた！ なにを たべて みようかな？"
+              },
+              "answers": [
+                {
+                  "en": "Try this! It's delicious.",
+                  "ja": "これ たべてみて！ おいしいよ。",
+                  "reply": {
+                    "en": "Thanks! Wow, so good!",
+                    "ja": "ありがとう！ わあ、おいしい！"
+                  }
+                },
+                {
+                  "en": "Try this bread! It's soft and warm.",
+                  "ja": "この パン たべてみて！ やわらかくて あたたかいよ。",
+                  "reply": {
+                    "en": "Thanks! You're right!",
+                    "ja": "ありがとう！ ほんとうだ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I have some rice crackers. Do you want to try some?",
+                "ja": "おせんべいが あるよ。すこし たべてみる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Thanks.",
+                  "ja": "うん！ ありがとう。",
+                  "reply": {
+                    "en": "Here you go! They're crunchy!",
+                    "ja": "はい、どうぞ！ パリパリだよ！"
+                  }
+                },
+                {
+                  "en": "Yes, please!",
+                  "ja": "うん、おねがい！",
+                  "reply": {
+                    "en": "Here you go!",
+                    "ja": "はい、どうぞ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Our teacher is coming! Let's give her a sample. What can you say?",
+                "ja": "せんせいが くるよ！ ししょくを あげよう。なんて いう？"
+              },
+              "answers": [
+                {
+                  "en": "Do you want to try some?",
+                  "ja": "すこし たべて みますか？",
+                  "reply": {
+                    "en": "She's smiling! She likes it!",
+                    "ja": "わらってる！ きにいったみたい！"
+                  }
+                },
+                {
+                  "en": "Try this! It's so yummy!",
+                  "ja": "これ たべてみて！ とても おいしいよ！",
+                  "reply": {
+                    "en": "She tried it! She loves it!",
+                    "ja": "たべたよ！ だいすきだって！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "The last one is a sweet cake! Do you want to try some?",
+                "ja": "さいごは あまい ケーキ！ すこし たべてみる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Thanks. I love cake!",
+                  "ja": "うん！ ありがとう。ケーキ だいすき！",
+                  "reply": {
+                    "en": "Here you go! Enjoy!",
+                    "ja": "はい、どうぞ！ めしあがれ！"
+                  }
+                },
+                {
+                  "en": "Yes, please! Just a little.",
+                  "ja": "うん、おねがい！ すこしだけ。",
+                  "reply": {
+                    "en": "OK! A small piece for you!",
+                    "ja": "わかった！ ちいさい ひときれね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Samples are so fun! Let's come back tomorrow!",
+            "ja": "ししょくって たのしいね！ あしたも こよう！"
+          }
         }
       },
       "recap": {
@@ -8285,12 +10469,149 @@
         ],
         "aiTask": {
           "goalJa": "キコと、やたいで すすめられたら、No, thank you. I'm full. か Yes, please. Just a little. で こたえよう",
-          "starterEn": "Welcome to my food stall! I'm Kiko. Here are some noodles. Would you like some more?",
+          "starterEn": "Let's pretend. I'm the noodle cook tonight! Here are your noodles!",
           "targetExpressions": [
             "No, thank you. I'm full.",
             "Yes, please. Just a little.",
             "It was delicious!"
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend. I'm the noodle cook tonight! Here are your noodles!",
+                "ja": "ごっこあそびを しよう。こんやは わたしが ラーメンやさん！ はい、ラーメン！"
+              },
+              "answers": [
+                {
+                  "en": "Thank you! They smell good!",
+                  "ja": "ありがとう！ いい におい！",
+                  "reply": {
+                    "en": "Enjoy!",
+                    "ja": "めしあがれ！"
+                  }
+                },
+                {
+                  "en": "Wow! Thanks!",
+                  "ja": "わあ！ ありがとう！",
+                  "reply": {
+                    "en": "You're welcome! Eat them while they're hot!",
+                    "ja": "どういたしまして！ あついうちに たべてね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "You ate them all! How was it?",
+                "ja": "ぜんぶ たべたね！ どうだった？"
+              },
+              "answers": [
+                {
+                  "en": "It was delicious!",
+                  "ja": "おいしかった！",
+                  "reply": {
+                    "en": "Thank you! I'm so happy!",
+                    "ja": "ありがとう！ うれしい！"
+                  }
+                },
+                {
+                  "en": "So yummy! I love noodles!",
+                  "ja": "とても おいしい！ めんが だいすき！",
+                  "reply": {
+                    "en": "Me too!",
+                    "ja": "わたしも！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Would you like some more noodles?",
+                "ja": "ラーメン、おかわり する？"
+              },
+              "answers": [
+                {
+                  "en": "No, thank you. I'm full.",
+                  "ja": "ううん、もう いいよ。おなか いっぱい。",
+                  "reply": {
+                    "en": "OK! You ate a lot!",
+                    "ja": "わかった！ たくさん たべたね！"
+                  }
+                },
+                {
+                  "en": "Yes, please. Just a little.",
+                  "ja": "うん、おねがい。すこしだけ。",
+                  "reply": {
+                    "en": "OK! Here's a small bowl.",
+                    "ja": "わかった！ ちいさい おわんだよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Would you like some dessert?",
+                "ja": "デザートは いる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, please! I love dessert!",
+                  "ja": "うん、おねがい！ デザート だいすき！",
+                  "reply": {
+                    "en": "Here's some ice cream!",
+                    "ja": "はい、アイスクリーム！"
+                  }
+                },
+                {
+                  "en": "Yes, please. Just a little.",
+                  "ja": "うん、おねがい。すこしだけ。",
+                  "reply": {
+                    "en": "Here's a little ice cream!",
+                    "ja": "はい、アイスクリームを すこし！"
+                  }
+                },
+                {
+                  "en": "No, thank you. I'm full.",
+                  "ja": "ううん、もう いいよ。おなか いっぱい。",
+                  "reply": {
+                    "en": "OK! Maybe next time.",
+                    "ja": "わかった！ また こんどね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! Birimo wants his fourth bowl! Are you full, too?",
+                "ja": "みて！ ビリモが 4はいめを ほしがってる！ きみも おなか いっぱい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I'm full. It was delicious!",
+                  "ja": "うん！ おなか いっぱい。おいしかった！",
+                  "reply": {
+                    "en": "Ha ha! Me too!",
+                    "ja": "あはは！ わたしも！"
+                  }
+                },
+                {
+                  "en": "Yes, I'm full. Thank you!",
+                  "ja": "うん、おなか いっぱい。ありがとう！",
+                  "reply": {
+                    "en": "You're welcome! Come again!",
+                    "ja": "どういたしまして！ また きてね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a yummy night at the food stalls!",
+            "ja": "やたいで おいしい よるだったね！"
+          }
         }
       },
       "recap": {
@@ -8799,7 +11120,7 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、レストランで たべられない もの（ほんとうでも ごっこでも OK）を I can't eat ～. で つたえて、Does it have ～ in it? と きこう",
-          "starterEn": "Hello! I'm Haru, your waiter today. Here's the menu. What would you like?",
+          "starterEn": "Let's play restaurant! I'm your waiter. Here's the menu!",
           "targetExpressions": [
             "I can't eat ～.",
             "Does it have ～ in it?",
@@ -8808,6 +11129,151 @@
           "examples": [
             "Does it have eggs in it?"
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's play restaurant! I'm your waiter. Here's the menu!",
+                "ja": "レストランごっこを しよう！ ぼくが ウエイター。はい、メニュー！"
+              },
+              "answers": [
+                {
+                  "en": "Thank you!",
+                  "ja": "ありがとう！",
+                  "reply": {
+                    "en": "You're welcome! Take your time.",
+                    "ja": "どういたしまして！ ゆっくり えらんでね。"
+                  }
+                },
+                {
+                  "en": "Thanks! Everything looks good!",
+                  "ja": "ありがとう！ ぜんぶ おいしそう！",
+                  "reply": {
+                    "en": "The cake is very popular!",
+                    "ja": "ケーキが とても にんきだよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What would you like to eat?",
+                "ja": "なにを たべたい？"
+              },
+              "answers": [
+                {
+                  "en": "Excuse me. I can't eat eggs.",
+                  "ja": "すみません。たまごが たべられないの。",
+                  "reply": {
+                    "en": "Oh, OK. Thanks for telling me.",
+                    "ja": "そうなんだ。おしえて くれて ありがとう。"
+                  }
+                },
+                {
+                  "en": "I can't eat shrimp.",
+                  "ja": "えびが たべられないの。",
+                  "reply": {
+                    "en": "OK! No shrimp for you.",
+                    "ja": "わかった！ えびは なしね。"
+                  }
+                },
+                {
+                  "en": "I can't eat 〇〇.",
+                  "ja": "〇〇 が たべられないの。",
+                  "reply": {
+                    "en": "OK! Thanks for telling me.",
+                    "ja": "わかった！ おしえて くれて ありがとう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How about the chocolate cake?",
+                "ja": "チョコレートケーキは どう？"
+              },
+              "answers": [
+                {
+                  "en": "Does it have eggs in it?",
+                  "ja": "たまごは はいってる？",
+                  "reply": {
+                    "en": "Let me check. Yes, it does. Sorry.",
+                    "ja": "しらべるね。うん、はいってる。ごめんね。"
+                  }
+                },
+                {
+                  "en": "Does it have nuts in it?",
+                  "ja": "ナッツは はいってる？",
+                  "reply": {
+                    "en": "Let me check. Yes, it does. Sorry.",
+                    "ja": "しらべるね。うん、はいってる。ごめんね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How about the fruit jelly? It's just fruit!",
+                "ja": "フルーツゼリーは どう？ くだもの だけだよ！"
+              },
+              "answers": [
+                {
+                  "en": "Great! A fruit jelly, please.",
+                  "ja": "よかった！ フルーツゼリーを ください。",
+                  "reply": {
+                    "en": "Sure! One fruit jelly!",
+                    "ja": "かしこまりました！ フルーツゼリー 1つ！"
+                  }
+                },
+                {
+                  "en": "Does it have milk in it?",
+                  "ja": "ぎゅうにゅうは はいってる？",
+                  "reply": {
+                    "en": "No, it doesn't!",
+                    "ja": "ううん、はいって ないよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And what would you like to drink?",
+                "ja": "のみものは なにに する？"
+              },
+              "answers": [
+                {
+                  "en": "Orange juice, please.",
+                  "ja": "オレンジジュースを ください。",
+                  "reply": {
+                    "en": "OK! Coming right up!",
+                    "ja": "かしこまりました！ すぐ もって くるね！"
+                  }
+                },
+                {
+                  "en": "Water, please.",
+                  "ja": "おみずを ください。",
+                  "reply": {
+                    "en": "Sure! Coming right up!",
+                    "ja": "いいよ！ すぐ もって くるね！"
+                  }
+                },
+                {
+                  "en": "I'd like 〇〇, please.",
+                  "ja": "〇〇 を ください。",
+                  "reply": {
+                    "en": "OK! Coming right up!",
+                    "ja": "かしこまりました！ すぐ もって くるね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Here's your food! Enjoy!",
+            "ja": "おまたせ しました！ めしあがれ！"
+          }
         }
       },
       "recap": {
@@ -9312,13 +11778,158 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと、せかいの やたいで Is it spicy / sour / salty? と あじを きいて、こたえよう",
-          "starterEn": "Welcome to the world food street! I'm Birimo. This is my famous chili soup. Do you want to try it?",
+          "starterEn": "Welcome to the world food street! Look at this curry!",
           "targetExpressions": [
             "Is it spicy?",
             "A little.",
             "Yes, very.",
             "No, not at all."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Welcome to the world food street! Look at this curry!",
+                "ja": "せかいの たべもの ストリートへ ようこそ！ この カレーを みて！"
+              },
+              "answers": [
+                {
+                  "en": "It looks good! Is it spicy?",
+                  "ja": "おいしそう！ からい？",
+                  "reply": {
+                    "en": "A little. But it's really good!",
+                    "ja": "すこし。でも とても おいしいよ！"
+                  }
+                },
+                {
+                  "en": "Wow! Is it spicy?",
+                  "ja": "わあ！ からい？",
+                  "reply": {
+                    "en": "A little! Try some!",
+                    "ja": "すこし！ たべてみて！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's a spoon! How is it?",
+                "ja": "はい、スプーン！ どう？"
+              },
+              "answers": [
+                {
+                  "en": "Spicy, spicy! Water, please!",
+                  "ja": "からい、からい！ おみず ちょうだい！",
+                  "reply": {
+                    "en": "Ha ha! Here's some water!",
+                    "ja": "あはは！ はい、おみず！"
+                  }
+                },
+                {
+                  "en": "It's a little spicy. I like it!",
+                  "ja": "すこし からい。すきだよ！",
+                  "reply": {
+                    "en": "Me too!",
+                    "ja": "ぼくも！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now I'll ask you! Here's a lemon drink. Is it sour?",
+                "ja": "こんどは ぼくが きくね！ レモンの のみものだよ。すっぱい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, very.",
+                  "ja": "うん、とても。",
+                  "reply": {
+                    "en": "Ha ha! Your face is funny!",
+                    "ja": "あはは！ おもしろい かお！"
+                  }
+                },
+                {
+                  "en": "Yes, a little.",
+                  "ja": "うん、すこし。",
+                  "reply": {
+                    "en": "Just a little? You're strong!",
+                    "ja": "すこし だけ？ つよいね！"
+                  }
+                },
+                {
+                  "en": "No, not at all.",
+                  "ja": "ううん、ぜんぜん。",
+                  "reply": {
+                    "en": "Really? Wow!",
+                    "ja": "ほんとう？ すごい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's some corn soup. Is it salty?",
+                "ja": "コーンスープだよ。しょっぱい？"
+              },
+              "answers": [
+                {
+                  "en": "No, not at all. It's sweet.",
+                  "ja": "ううん、ぜんぜん。あまいよ。",
+                  "reply": {
+                    "en": "Right! It's sweet corn soup!",
+                    "ja": "そのとおり！ あまい コーンスープ！"
+                  }
+                },
+                {
+                  "en": "Yes, a little.",
+                  "ja": "うん、すこし。",
+                  "reply": {
+                    "en": "Just a little salt! It's yummy.",
+                    "ja": "しおが すこし だけ！ おいしいよね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's a dumpling. Ask me about it!",
+                "ja": "ぎょうざだよ。この ぎょうざの ことを きいて！"
+              },
+              "answers": [
+                {
+                  "en": "Is it spicy?",
+                  "ja": "からい？",
+                  "reply": {
+                    "en": "No, not at all! It's yummy!",
+                    "ja": "ううん、ぜんぜん！ おいしいよ！"
+                  }
+                },
+                {
+                  "en": "Is it salty?",
+                  "ja": "しょっぱい？",
+                  "reply": {
+                    "en": "Yes, a little.",
+                    "ja": "うん、すこし。"
+                  }
+                },
+                {
+                  "en": "Is it sweet?",
+                  "ja": "あまい？",
+                  "reply": {
+                    "en": "No! It has meat in it.",
+                    "ja": "ううん！ おにくが はいってるよ。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Spicy, sour, salty! What a fun food street!",
+            "ja": "からい、すっぱい、しょっぱい！ たのしい ストリートだね！"
+          }
         }
       },
       "recap": {
@@ -9833,13 +12444,166 @@
         ],
         "aiTask": {
           "goalJa": "リコと、やたいの おみせの ひとに なって、おきゃくさんを もてなそう。Try this! / Would you like some more? を つかってね",
-          "starterEn": "Hello! I'm Riko, and I'm hungry. What do you have at your food stand?",
+          "starterEn": "Let's pretend. I'm a guest at your food stand. Hello!",
           "targetExpressions": [
             "Try this!",
             "Would you like some more?",
             "Here's some water.",
             "Is it spicy?"
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend. I'm a guest at your food stand. Hello!",
+                "ja": "ごっこあそびを しよう。わたしは きみの やたいの おきゃくさん。こんにちは！"
+              },
+              "answers": [
+                {
+                  "en": "Welcome! Please sit down.",
+                  "ja": "いらっしゃいませ！ どうぞ すわって ください。",
+                  "reply": {
+                    "en": "Thank you! It smells good!",
+                    "ja": "ありがとう！ いい におい！"
+                  }
+                },
+                {
+                  "en": "Hello! Welcome to our food stand!",
+                  "ja": "こんにちは！ わたしたちの やたいへ ようこそ！",
+                  "reply": {
+                    "en": "Thank you! I'm so hungry!",
+                    "ja": "ありがとう！ おなか ペコペコ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What's good today?",
+                "ja": "きょうの おすすめは？"
+              },
+              "answers": [
+                {
+                  "en": "Try this! It's curry and rice.",
+                  "ja": "これ たべてみて！ カレーライスだよ。",
+                  "reply": {
+                    "en": "Curry! I love curry!",
+                    "ja": "カレー！ だいすき！"
+                  }
+                },
+                {
+                  "en": "Try this fish soup!",
+                  "ja": "この さかなの スープ たべてみて！",
+                  "reply": {
+                    "en": "Fish soup! It looks yummy!",
+                    "ja": "さかなの スープ！ おいしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Wow! It's hot! Hot, hot!",
+                "ja": "わあ！ あつい！ あつい、あつい！"
+              },
+              "answers": [
+                {
+                  "en": "Is it spicy? Here's some water.",
+                  "ja": "からい？ おみずを どうぞ。",
+                  "reply": {
+                    "en": "Thank you! It's a little spicy.",
+                    "ja": "ありがとう！ すこし からい。"
+                  }
+                },
+                {
+                  "en": "Here's some water.",
+                  "ja": "おみずを どうぞ。",
+                  "reply": {
+                    "en": "Thank you! That's better!",
+                    "ja": "ありがとう！ らくに なった！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "It's so good! I ate it all!",
+                "ja": "とても おいしい！ ぜんぶ たべちゃった！"
+              },
+              "answers": [
+                {
+                  "en": "Would you like some more?",
+                  "ja": "おかわりは いかが？",
+                  "reply": {
+                    "en": "Yes, please! Just a little.",
+                    "ja": "うん、おねがい！ すこしだけ。"
+                  }
+                },
+                {
+                  "en": "Yay! Would you like some dessert?",
+                  "ja": "やった！ デザートは いかが？",
+                  "reply": {
+                    "en": "Yes, please! I love dessert!",
+                    "ja": "うん、おねがい！ デザート だいすき！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What dessert do you have?",
+                "ja": "どんな デザートが あるの？"
+              },
+              "answers": [
+                {
+                  "en": "Try these sheep cookies!",
+                  "ja": "この ひつじの クッキー たべてみて！",
+                  "reply": {
+                    "en": "So cute! Thank you!",
+                    "ja": "かわいい！ ありがとう！"
+                  }
+                },
+                {
+                  "en": "Try this fruit jelly!",
+                  "ja": "この フルーツゼリー たべてみて！",
+                  "reply": {
+                    "en": "Yum! I love jelly!",
+                    "ja": "おいしそう！ ゼリー だいすき！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Thank you! I'm full now. Bye!",
+                "ja": "ありがとう！ もう おなか いっぱい。バイバイ！"
+              },
+              "answers": [
+                {
+                  "en": "Thank you! Bye!",
+                  "ja": "ありがとう！ バイバイ！",
+                  "reply": {
+                    "en": "Bye! I'll come again!",
+                    "ja": "バイバイ！ また くるね！"
+                  }
+                },
+                {
+                  "en": "Thanks for coming! See you!",
+                  "ja": "きて くれて ありがとう！ またね！",
+                  "reply": {
+                    "en": "See you! It was so good!",
+                    "ja": "またね！ とても おいしかった！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Your food stand is the best!",
+            "ja": "きみの やたい、さいこう！"
+          }
         }
       },
       "recap": {
@@ -10343,11 +13107,148 @@
         ],
         "aiTask": {
           "goalJa": "リコと、せかいの たべものに ついて People in ～ eat a lot of ～. で はなそう。しっている 国を 1つ えらんでね",
-          "starterEn": "Hi! I'm Riko. I love learning about food from other countries. Do you know any food from Italy?",
+          "starterEn": "This corner has food from around the world! Look at this pasta!",
           "targetExpressions": [
             "People in ～ eat a lot of ～.",
             "a lot of ～"
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "This corner has food from around the world! Look at this pasta!",
+                "ja": "この コーナーには せかいの たべものが あるよ！ この パスタを みて！"
+              },
+              "answers": [
+                {
+                  "en": "People in Italy eat a lot of pasta.",
+                  "ja": "イタリアの ひとは パスタを たくさん たべるよ。",
+                  "reply": {
+                    "en": "That's right! Pasta is from Italy.",
+                    "ja": "そのとおり！ パスタは イタリアから きたの。"
+                  }
+                },
+                {
+                  "en": "I love pasta!",
+                  "ja": "パスタ だいすき！",
+                  "reply": {
+                    "en": "Me too! It's yummy!",
+                    "ja": "わたしも！ おいしいよね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What about tacos?",
+                "ja": "タコスは？"
+              },
+              "answers": [
+                {
+                  "en": "People in Mexico eat a lot of tacos.",
+                  "ja": "メキシコの ひとは タコスを たくさん たべるよ。",
+                  "reply": {
+                    "en": "Yes! Tacos are yummy!",
+                    "ja": "そう！ タコスは おいしい！"
+                  }
+                },
+                {
+                  "en": "Tacos are from Mexico, right?",
+                  "ja": "タコスは メキシコの たべもの だよね？",
+                  "reply": {
+                    "en": "That's right!",
+                    "ja": "そのとおり！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And look, curry! Which country?",
+                "ja": "それに、カレー！ どこの くに？"
+              },
+              "answers": [
+                {
+                  "en": "People in India eat a lot of curry.",
+                  "ja": "インドの ひとは カレーを たくさん たべるよ。",
+                  "reply": {
+                    "en": "Yes! Lots of spicy curry!",
+                    "ja": "そう！ からい カレーが いっぱい！"
+                  }
+                },
+                {
+                  "en": "India! People eat a lot of curry there.",
+                  "ja": "インド！ あそこでは カレーを たくさん たべるよ。",
+                  "reply": {
+                    "en": "Right!",
+                    "ja": "そうだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Who eats a lot of fish?",
+                "ja": "さかなを たくさん たべるのは だれ？"
+              },
+              "answers": [
+                {
+                  "en": "People in Japan eat a lot of fish!",
+                  "ja": "にほんの ひとは さかなを たくさん たべるよ！",
+                  "reply": {
+                    "en": "Yes! Kiko does, too!",
+                    "ja": "そう！ キコもね！"
+                  }
+                },
+                {
+                  "en": "Kiko eats a lot of fish!",
+                  "ja": "キコは さかなを たくさん たべるよ！",
+                  "reply": {
+                    "en": "Ha ha! That's true!",
+                    "ja": "あはは！ ほんとうだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What food do you eat a lot of?",
+                "ja": "きみは なにを たくさん たべる？"
+              },
+              "answers": [
+                {
+                  "en": "I eat a lot of rice.",
+                  "ja": "ごはんを たくさん たべるよ。",
+                  "reply": {
+                    "en": "Me too! Rice is the best!",
+                    "ja": "わたしも！ ごはん さいこう！"
+                  }
+                },
+                {
+                  "en": "I eat a lot of noodles.",
+                  "ja": "めんを たくさん たべるよ。",
+                  "reply": {
+                    "en": "Yum! Noodles are fun to eat!",
+                    "ja": "おいしいよね！ めんって たべるのが たのしい！"
+                  }
+                },
+                {
+                  "en": "I eat a lot of 〇〇.",
+                  "ja": "〇〇 を たくさん たべるよ。",
+                  "reply": {
+                    "en": "Oh, nice!",
+                    "ja": "いいね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Food around the world is so fun!",
+            "ja": "せかいの たべものって たのしいね！"
+          }
         }
       },
       "recap": {
@@ -10830,12 +13731,149 @@
         ],
         "aiTask": {
           "goalJa": "キコと、あさごはんに ついて What do you usually eat for breakfast? と きいたり こたえたり しよう",
-          "starterEn": "Good morning! I'm Kiko. I always eat fish for breakfast. What do you usually eat for breakfast?",
+          "starterEn": "I met a traveler. In her country, people eat bread and cheese for breakfast! What about Japan?",
           "targetExpressions": [
             "What do you usually eat for breakfast?",
             "I usually have ～.",
             "In Japan, many people eat ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "I met a traveler. In her country, people eat bread and cheese for breakfast! What about Japan?",
+                "ja": "たびの ひとに あったの。その ひとの くにでは、あさごはんに パンと チーズを たべるんだって！ にほんは？"
+              },
+              "answers": [
+                {
+                  "en": "In Japan, many people eat rice for breakfast.",
+                  "ja": "にほんでは、おおくの ひとが あさごはんに ごはんを たべるよ。",
+                  "reply": {
+                    "en": "Yes! Rice and miso soup!",
+                    "ja": "そう！ ごはんと おみそしる！"
+                  }
+                },
+                {
+                  "en": "In Japan, many people eat bread, too.",
+                  "ja": "にほんでも、おおくの ひとが パンを たべるよ。",
+                  "reply": {
+                    "en": "Oh, really? Bread is popular!",
+                    "ja": "へえ、そうなの？ パンは にんきなんだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What do you usually eat for breakfast?",
+                "ja": "きみは あさごはんに ふだん なにを たべる？"
+              },
+              "answers": [
+                {
+                  "en": "I usually have toast and milk.",
+                  "ja": "たいてい トーストと ぎゅうにゅう。",
+                  "reply": {
+                    "en": "Toast is yummy!",
+                    "ja": "トースト おいしいよね！"
+                  }
+                },
+                {
+                  "en": "I usually have rice and eggs.",
+                  "ja": "たいてい ごはんと たまご。",
+                  "reply": {
+                    "en": "That's a good breakfast!",
+                    "ja": "いい あさごはんだね！"
+                  }
+                },
+                {
+                  "en": "I usually have 〇〇.",
+                  "ja": "たいてい 〇〇。",
+                  "reply": {
+                    "en": "Sounds good!",
+                    "ja": "いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me!",
+                "ja": "こんどは きみが きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "What do you usually eat for breakfast?",
+                  "ja": "ふだん あさごはんに なにを たべるの？",
+                  "reply": {
+                    "en": "Fish! I eat fish every morning!",
+                    "ja": "さかな！ まいあさ さかなを たべるの！"
+                  }
+                },
+                {
+                  "en": "What do you eat for breakfast, Kiko?",
+                  "ja": "キコは あさごはんに なにを たべるの？",
+                  "reply": {
+                    "en": "Fish, of course!",
+                    "ja": "もちろん、さかな！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Do you eat fish for breakfast, too?",
+                "ja": "きみも あさごはんに さかなを たべる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I usually have fish on Sundays.",
+                  "ja": "うん！ にちようびは たいてい さかな。",
+                  "reply": {
+                    "en": "Yay! Fish friends!",
+                    "ja": "やった！ さかな なかま！"
+                  }
+                },
+                {
+                  "en": "No. I usually have bread.",
+                  "ja": "ううん。たいてい パン。",
+                  "reply": {
+                    "en": "Bread is nice, too!",
+                    "ja": "パンも いいよね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What's the best breakfast?",
+                "ja": "いちばん いい あさごはんは なに？"
+              },
+              "answers": [
+                {
+                  "en": "I think rice is the best!",
+                  "ja": "ごはんが いちばんだと おもう！",
+                  "reply": {
+                    "en": "Rice gives you energy!",
+                    "ja": "ごはんは げんきが でるよね！"
+                  }
+                },
+                {
+                  "en": "Pancakes are the best!",
+                  "ja": "パンケーキが いちばん！",
+                  "reply": {
+                    "en": "Yum! Sweet breakfast!",
+                    "ja": "おいしそう！ あまい あさごはん！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Breakfast is the most important meal of the day!",
+            "ja": "あさごはんは 1にちで いちばん だいじな ごはんだね！"
+          }
         }
       },
       "recap": {
@@ -11335,12 +14373,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、たべものの ふるさとを Where does ～ come from? / It comes from ～. で きいたり こたえたり しよう",
-          "starterEn": "Hi! I'm Haru. I'm checking the boxes in the warehouse. Look, oranges! Where do you think they come from?",
+          "starterEn": "Look at all these boxes! Ask me about them!",
           "targetExpressions": [
             "Where does ～ come from?",
             "It comes from ～.",
             "～ come from warm places."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look at all these boxes! Ask me about them!",
+                "ja": "この はこを みて！ はこの ことを きいて！"
+              },
+              "answers": [
+                {
+                  "en": "Where does this cheese come from?",
+                  "ja": "この チーズは どこから きたの？",
+                  "reply": {
+                    "en": "It comes from a farm in the mountains.",
+                    "ja": "やまの ぼくじょうから きたんだ。"
+                  }
+                },
+                {
+                  "en": "Where does this milk come from?",
+                  "ja": "この ぎゅうにゅうは どこから きたの？",
+                  "reply": {
+                    "en": "It comes from a farm near here.",
+                    "ja": "この ちかくの ぼくじょうから きたんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now I'll ask you. Where does this fish come from?",
+                "ja": "こんどは ぼくが きくね。この さかなは どこから きたの？"
+              },
+              "answers": [
+                {
+                  "en": "It comes from the sea over there.",
+                  "ja": "あそこの うみから きたんだよ。",
+                  "reply": {
+                    "en": "Yes! The sea is so close!",
+                    "ja": "そう！ うみが すぐ ちかくだもんね！"
+                  }
+                },
+                {
+                  "en": "It comes from a harbor in the north.",
+                  "ja": "きたの みなとから きたんだよ。",
+                  "reply": {
+                    "en": "Wow! It came a long way!",
+                    "ja": "わあ！ とおくから きたんだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "These bananas came by ship. Why?",
+                "ja": "この バナナは ふねで きたんだ。どうして？"
+              },
+              "answers": [
+                {
+                  "en": "Because bananas come from warm places.",
+                  "ja": "バナナは あたたかい ところから くるから。",
+                  "reply": {
+                    "en": "That's right! It's cold here.",
+                    "ja": "そのとおり！ ここは さむいもんね。"
+                  }
+                },
+                {
+                  "en": "Because they come from warm places.",
+                  "ja": "あたたかい ところから くるから。",
+                  "reply": {
+                    "en": "Yes! They grow in the sun.",
+                    "ja": "そう！ たいようの したで そだつんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's check more boxes. Ask me again!",
+                "ja": "もっと はこを しらべよう。また きいて！"
+              },
+              "answers": [
+                {
+                  "en": "Where does this rice come from?",
+                  "ja": "この おこめは どこから きたの？",
+                  "reply": {
+                    "en": "It comes from a farm in the north.",
+                    "ja": "きたの のうじょうから きたんだ。"
+                  }
+                },
+                {
+                  "en": "Where do these oranges come from?",
+                  "ja": "この オレンジは どこから きたの？",
+                  "reply": {
+                    "en": "They come from warm places, too!",
+                    "ja": "あたたかい ところから きたんだよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How many boxes are there? Thirteen or thirty?",
+                "ja": "はこは いくつ ある？ 13？ それとも 30？"
+              },
+              "answers": [
+                {
+                  "en": "Thirty! I counted them all.",
+                  "ja": "30！ ぜんぶ かぞえたよ。",
+                  "reply": {
+                    "en": "Wow! Thirty boxes!",
+                    "ja": "わあ！ 30はこ！"
+                  }
+                },
+                {
+                  "en": "Thirteen boxes!",
+                  "ja": "13はこ！",
+                  "reply": {
+                    "en": "Close! There are thirty!",
+                    "ja": "おしい！ 30はこ だよ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Food comes from all over the world!",
+            "ja": "たべものは せかいじゅうから くるんだね！"
+          }
         }
       },
       "recap": {
@@ -11849,12 +15016,149 @@
         ],
         "aiTask": {
           "goalJa": "リコと、けんこうな おべんとうを かんがえよう。～ are good for you. / ～ gives you energy. で りゆうも いってね",
-          "starterEn": "Hi! I'm Riko. I'm making a healthy lunch box for the contest. What should I put in it?",
+          "starterEn": "Tomorrow is the lunch box contest! What should we put in?",
           "targetExpressions": [
             "～ are good for you.",
             "～ gives you energy.",
             "Let's put in some ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Tomorrow is the lunch box contest! What should we put in?",
+                "ja": "あしたは おべんとう コンテスト！ なにを いれようか？"
+              },
+              "answers": [
+                {
+                  "en": "Let's put in some broccoli.",
+                  "ja": "ブロッコリーを いれよう。",
+                  "reply": {
+                    "en": "Good idea! It's green and healthy.",
+                    "ja": "いい かんがえ！ みどりで からだに いいね。"
+                  }
+                },
+                {
+                  "en": "Let's put in some rice balls.",
+                  "ja": "おにぎりを いれよう。",
+                  "reply": {
+                    "en": "Yes! I love rice balls!",
+                    "ja": "うん！ おにぎり だいすき！"
+                  }
+                },
+                {
+                  "en": "Let's put in some 〇〇.",
+                  "ja": "〇〇 を いれよう。",
+                  "reply": {
+                    "en": "OK! Let's think about it!",
+                    "ja": "いいね！ かんがえて みよう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why are vegetables important?",
+                "ja": "どうして やさいは だいじなの？"
+              },
+              "answers": [
+                {
+                  "en": "Because vegetables are good for you.",
+                  "ja": "やさいは からだに いいから。",
+                  "reply": {
+                    "en": "That's right!",
+                    "ja": "そのとおり！"
+                  }
+                },
+                {
+                  "en": "I think vegetables are good for you.",
+                  "ja": "やさいは からだに いいと おもう。",
+                  "reply": {
+                    "en": "Me too!",
+                    "ja": "わたしも！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Haru wants fried chicken and cake! What do you think?",
+                "ja": "ハルは からあげと ケーキが いいって！ どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "Rice gives you energy. Let's put in rice!",
+                  "ja": "ごはんは げんきが でるよ。ごはんを いれよう！",
+                  "reply": {
+                    "en": "Yes! Rice is a good idea!",
+                    "ja": "うん！ ごはんは いいね！"
+                  }
+                },
+                {
+                  "en": "Let's put in some vegetables, too!",
+                  "ja": "やさいも いれよう！",
+                  "reply": {
+                    "en": "Right! Colorful and healthy!",
+                    "ja": "そうだね！ カラフルで けんこう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What makes you strong?",
+                "ja": "なにを たべると つよく なる？"
+              },
+              "answers": [
+                {
+                  "en": "Fish makes you strong!",
+                  "ja": "さかなで つよく なるよ！",
+                  "reply": {
+                    "en": "Yes! Kiko will be happy!",
+                    "ja": "そう！ キコが よろこぶね！"
+                  }
+                },
+                {
+                  "en": "Eggs are good for you!",
+                  "ja": "たまごは からだに いいよ！",
+                  "reply": {
+                    "en": "Yes! Eggs are yummy, too.",
+                    "ja": "そう！ たまごも おいしいよね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can we put in some cake?",
+                "ja": "ケーキも いれて いい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, just a little. Don't eat too many sweets!",
+                  "ja": "うん、すこしだけね。あまい ものを たべすぎないで！",
+                  "reply": {
+                    "en": "OK! One small piece!",
+                    "ja": "わかった！ ちいさいのを 1つ！"
+                  }
+                },
+                {
+                  "en": "Let's put in some fruit. It's sweet, too!",
+                  "ja": "くだものを いれよう。あまいよ！",
+                  "reply": {
+                    "en": "Good idea! Strawberries!",
+                    "ja": "いい かんがえ！ いちご！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Our lunch box is healthy and yummy!",
+            "ja": "わたしたちの おべんとう、けんこうで おいしい！"
+          }
         }
       },
       "recap": {
@@ -12358,12 +15662,173 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと、じぶんの おべんとう（ゆめの おべんとうでも OK）を My lunch box has ～. で 3文 いじょう せつめいしよう",
-          "starterEn": "Welcome to the lunch box contest! I'm Birimo, the judge. Please tell me about your lunch box!",
+          "starterEn": "Let's play contest! I'm the judge today. Please tell me about your lunch box.",
           "targetExpressions": [
             "My lunch box has ～.",
             "It's colorful and healthy.",
             "Please try it!"
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's play contest! I'm the judge today. Please tell me about your lunch box.",
+                "ja": "コンテストごっこを しよう！ きょうは ぼくが しんさいん。きみの おべんとうの ことを おしえて。"
+              },
+              "answers": [
+                {
+                  "en": "My lunch box has rice, eggs and broccoli.",
+                  "ja": "わたしの おべんとうには ごはん、たまご、ブロッコリーが はいってるよ。",
+                  "reply": {
+                    "en": "Wow! That sounds great!",
+                    "ja": "わあ！ すてきだね！"
+                  }
+                },
+                {
+                  "en": "My lunch box has rice balls and tomatoes.",
+                  "ja": "わたしの おべんとうには おにぎりと トマトが はいってるよ。",
+                  "reply": {
+                    "en": "Yum! I love rice balls!",
+                    "ja": "おいしそう！ おにぎり だいすき！"
+                  }
+                },
+                {
+                  "en": "My lunch box has 〇〇.",
+                  "ja": "わたしの おべんとうには 〇〇 が はいってるよ。",
+                  "reply": {
+                    "en": "Oh, nice!",
+                    "ja": "いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What else does it have?",
+                "ja": "ほかには なにが はいってる？"
+              },
+              "answers": [
+                {
+                  "en": "It has fish and cucumbers, too.",
+                  "ja": "さかなと きゅうりも はいってる。",
+                  "reply": {
+                    "en": "Fish! Very healthy!",
+                    "ja": "さかな！ とても けんこう！"
+                  }
+                },
+                {
+                  "en": "My lunch box has strawberries, too!",
+                  "ja": "わたしの おべんとうには いちごも はいってる！",
+                  "reply": {
+                    "en": "Sweet! I love strawberries!",
+                    "ja": "あまいね！ いちご だいすき！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What does it look like?",
+                "ja": "どんな みため？"
+              },
+              "answers": [
+                {
+                  "en": "It's colorful and healthy.",
+                  "ja": "カラフルで けんこうだよ。",
+                  "reply": {
+                    "en": "Yes! It looks so pretty!",
+                    "ja": "うん！ とても きれい！"
+                  }
+                },
+                {
+                  "en": "It's red, green and yellow!",
+                  "ja": "あか、みどり、きいろ！",
+                  "reply": {
+                    "en": "So colorful!",
+                    "ja": "とても カラフル！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why is it healthy?",
+                "ja": "どうして けんこうなの？"
+              },
+              "answers": [
+                {
+                  "en": "Because vegetables are good for you.",
+                  "ja": "やさいは からだに いいから。",
+                  "reply": {
+                    "en": "That's right!",
+                    "ja": "そのとおり！"
+                  }
+                },
+                {
+                  "en": "Because it has fish and vegetables.",
+                  "ja": "さかなと やさいが はいってるから。",
+                  "reply": {
+                    "en": "Good reason!",
+                    "ja": "いい りゆう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "It looks so good! Can I try it?",
+                "ja": "とても おいしそう！ たべても いい？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Please try it!",
+                  "ja": "いいよ！ たべてみて！",
+                  "reply": {
+                    "en": "Yum! So good!",
+                    "ja": "おいしい！ さいこう！"
+                  }
+                },
+                {
+                  "en": "Yes! Here you go.",
+                  "ja": "うん！ はい、どうぞ。",
+                  "reply": {
+                    "en": "Thank you! Yum!",
+                    "ja": "ありがとう！ おいしい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now look at my lunch box! One sandwich and fifteen cookies!",
+                "ja": "こんどは ぼくの おべんとうを みて！ サンドイッチ 1つと クッキー 15まい！"
+              },
+              "answers": [
+                {
+                  "en": "Too many cookies!",
+                  "ja": "クッキーが おおすぎる！",
+                  "reply": {
+                    "en": "Ha ha! But I love cookies!",
+                    "ja": "あはは！ でも クッキー だいすきなんだ！"
+                  }
+                },
+                {
+                  "en": "Wow! Please try some vegetables!",
+                  "ja": "わあ！ やさいも たべてみて！",
+                  "reply": {
+                    "en": "OK, OK! I'll try broccoli!",
+                    "ja": "わかった、わかった！ ブロッコリーを たべてみる！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Everyone wins! Your lunch box is great!",
+            "ja": "みんな ゆうしょう！ きみの おべんとう、すてき！"
+          }
         }
       },
       "recap": {
@@ -12875,13 +16340,150 @@
         ],
         "aiTask": {
           "goalJa": "キコと、たべものの なぞなぞを だしあおう。いろ・かたち・いつ たべるかを ヒントに してね",
-          "starterEn": "Hi! I'm Kiko. Let's do riddles! Here's mine. It's orange and long. Rabbits love it. What is it?",
+          "starterEn": "Welcome to the riddle contest! It's red and round. You eat it in summer. Guess!",
           "targetExpressions": [
             "It's ～ and ～.",
             "You eat it ～.",
             "What is it?",
             "Is it a ～?"
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Welcome to the riddle contest! It's red and round. You eat it in summer. Guess!",
+                "ja": "なぞなぞ コンテストへ ようこそ！ あかくて まるい。なつに たべるよ。あててみて！"
+              },
+              "answers": [
+                {
+                  "en": "Is it a watermelon?",
+                  "ja": "すいか？",
+                  "reply": {
+                    "en": "No! A watermelon is green outside. It's a tomato!",
+                    "ja": "ちがう！ すいかの そとは みどりだよ。こたえは トマト！"
+                  }
+                },
+                {
+                  "en": "Is it a tomato?",
+                  "ja": "トマト？",
+                  "reply": {
+                    "en": "Yes! You got it!",
+                    "ja": "あたり！ よく わかったね！"
+                  }
+                },
+                {
+                  "en": "Is it a cherry?",
+                  "ja": "さくらんぼ？",
+                  "reply": {
+                    "en": "Close! But it's bigger. It's a tomato!",
+                    "ja": "おしい！ もっと おおきいよ。こたえは トマト！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's another one. It's long and yellow. Monkeys love it. What is it?",
+                "ja": "もう 1つ。ながくて きいろい。サルが だいすき。なーんだ？"
+              },
+              "answers": [
+                {
+                  "en": "It's a banana!",
+                  "ja": "バナナ！",
+                  "reply": {
+                    "en": "That's right! Easy one!",
+                    "ja": "あたり！ かんたんだったね！"
+                  }
+                },
+                {
+                  "en": "A banana!",
+                  "ja": "バナナだ！",
+                  "reply": {
+                    "en": "Yes! Monkeys love bananas!",
+                    "ja": "そう！ サルは バナナが だいすき！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you make a riddle!",
+                "ja": "こんどは きみが なぞなぞを だして！"
+              },
+              "answers": [
+                {
+                  "en": "It's yellow and sour. What is it?",
+                  "ja": "きいろくて すっぱい。なーんだ？",
+                  "reply": {
+                    "en": "I know! It's a lemon!",
+                    "ja": "わかった！ レモン！"
+                  }
+                },
+                {
+                  "en": "It's white and round. You eat it with soy sauce.",
+                  "ja": "しろくて まるい。おしょうゆで たべるよ。",
+                  "reply": {
+                    "en": "An egg! I know it!",
+                    "ja": "たまご！ わかったよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Good one! One more! It's orange and long. Rabbits love it. Guess!",
+                "ja": "いい なぞなぞ！ もう 1つ！ オレンジいろで ながい。ウサギが だいすき。あててみて！"
+              },
+              "answers": [
+                {
+                  "en": "Is it a carrot?",
+                  "ja": "にんじん？",
+                  "reply": {
+                    "en": "Yes! Good guess!",
+                    "ja": "うん！ よく わかったね！"
+                  }
+                },
+                {
+                  "en": "It's a carrot!",
+                  "ja": "にんじんだ！",
+                  "reply": {
+                    "en": "Yes! You're so good!",
+                    "ja": "そう！ すごいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Your turn again! Give me a food riddle!",
+                "ja": "また きみの ばん！ たべものの なぞなぞを だして！"
+              },
+              "answers": [
+                {
+                  "en": "It's brown and sweet. Kids love it. What is it?",
+                  "ja": "ちゃいろくて あまい。こどもが だいすき。なーんだ？",
+                  "reply": {
+                    "en": "Chocolate! I love chocolate!",
+                    "ja": "チョコレート！ だいすき！"
+                  }
+                },
+                {
+                  "en": "It's green and long. You eat it in salads. What is it?",
+                  "ja": "みどりで ながい。サラダで たべるよ。なーんだ？",
+                  "reply": {
+                    "en": "A cucumber!",
+                    "ja": "きゅうり！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "You're a riddle master!",
+            "ja": "きみは なぞなぞ めいじんだね！"
+          }
         }
       },
       "recap": {
@@ -13389,12 +16991,157 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、すきな たべものの おはなしを しよう。だれが つくる？ いつ？ どんな あじ？（かぞくの なまえは いわなくて OK）",
-          "starterEn": "Hi! I'm Haru. My favorite food is curry. My dad makes it on Sundays. What's your favorite food?",
+          "starterEn": "Let's share food stories! What's your favorite food?",
           "targetExpressions": [
             "I love ～.",
             "My ～ makes it on ～.",
             "It's a little ～, but I love it."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's share food stories! What's your favorite food?",
+                "ja": "たべものの おはなしを しよう！ きみの いちばん すきな たべものは？"
+              },
+              "answers": [
+                {
+                  "en": "I love curry.",
+                  "ja": "カレーが だいすき。",
+                  "reply": {
+                    "en": "Me too! Curry is the best!",
+                    "ja": "ぼくも！ カレー さいこう！"
+                  }
+                },
+                {
+                  "en": "I love fried rice.",
+                  "ja": "チャーハンが だいすき。",
+                  "reply": {
+                    "en": "Yum! Fried rice is so good!",
+                    "ja": "おいしいよね！ チャーハン！"
+                  }
+                },
+                {
+                  "en": "I love 〇〇.",
+                  "ja": "〇〇 が だいすき。",
+                  "reply": {
+                    "en": "Oh, nice!",
+                    "ja": "いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Who makes it at home?",
+                "ja": "いえで だれが つくるの？"
+              },
+              "answers": [
+                {
+                  "en": "My dad makes it on Sundays.",
+                  "ja": "パパが にちようびに つくるよ。",
+                  "reply": {
+                    "en": "Just like my dad! He cooks on Sundays, too!",
+                    "ja": "ぼくの パパと おなじ！ パパも にちようびに つくるんだ！"
+                  }
+                },
+                {
+                  "en": "My mom makes it on Saturdays.",
+                  "ja": "ママが どようびに つくるよ。",
+                  "reply": {
+                    "en": "Saturday dinner! How nice!",
+                    "ja": "どようびの ばんごはん！ いいね！"
+                  }
+                },
+                {
+                  "en": "My grandma makes it on weekends.",
+                  "ja": "おばあちゃんが しゅうまつに つくるよ。",
+                  "reply": {
+                    "en": "Grandma's cooking is the best!",
+                    "ja": "おばあちゃんの りょうりって さいこうだよね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How does it taste?",
+                "ja": "どんな あじ？"
+              },
+              "answers": [
+                {
+                  "en": "It's a little spicy, but I love it.",
+                  "ja": "すこし からいけど、だいすき。",
+                  "reply": {
+                    "en": "I love spicy food, too!",
+                    "ja": "ぼくも からい たべもの だいすき！"
+                  }
+                },
+                {
+                  "en": "It's a little sweet. I love it!",
+                  "ja": "すこし あまい。だいすき！",
+                  "reply": {
+                    "en": "Sweet and yummy!",
+                    "ja": "あまくて おいしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "My dad puts in lots of vegetables. What's in your favorite food?",
+                "ja": "ぼくの パパは やさいを たくさん いれるんだ。きみの すきな たべものには なにが はいってる？"
+              },
+              "answers": [
+                {
+                  "en": "There are carrots and potatoes.",
+                  "ja": "にんじんと じゃがいもが はいってる。",
+                  "reply": {
+                    "en": "Yum! Just like my dad's curry!",
+                    "ja": "おいしそう！ ぼくの パパの カレーと おなじ！"
+                  }
+                },
+                {
+                  "en": "It has eggs and onions.",
+                  "ja": "たまごと たまねぎが はいってる。",
+                  "reply": {
+                    "en": "Sounds yummy!",
+                    "ja": "おいしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Do you help cook it?",
+                "ja": "きみも つくるのを てつだう？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I cut the vegetables.",
+                  "ja": "うん！ やさいを きるよ。",
+                  "reply": {
+                    "en": "Wow! You're a good cook!",
+                    "ja": "わあ！ りょうり じょうずだね！"
+                  }
+                },
+                {
+                  "en": "No, but I love eating it!",
+                  "ja": "ううん、でも たべるのは だいすき！",
+                  "reply": {
+                    "en": "Ha ha! Me too!",
+                    "ja": "あはは！ ぼくも！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Food stories make me hungry!",
+            "ja": "たべものの おはなしで おなかが すいて きた！"
+          }
         }
       },
       "recap": {
@@ -13896,13 +17643,150 @@
         ],
         "aiTask": {
           "goalJa": "リコと、かんたんな レシピカードを いっしょに つくろう。いる もの（You need ～.）と てじゅん（Wash ～. Cut ～. Put ～.）を いってね",
-          "starterEn": "Hi! I'm Riko. I'm writing a recipe card for a sandwich. What do we need?",
+          "starterEn": "Let's make a recipe card! My recipe is strawberries and cream. What do I need?",
           "targetExpressions": [
             "You need ～.",
             "Wash ～.",
             "Cut them in half.",
             "Put them on ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's make a recipe card! My recipe is strawberries and cream. What do I need?",
+                "ja": "レシピカードを つくろう！ わたしの レシピは いちごと クリーム。なにが いる？"
+              },
+              "answers": [
+                {
+                  "en": "You need ten strawberries.",
+                  "ja": "いちごが 10こ いるよ。",
+                  "reply": {
+                    "en": "Yes! And some cream!",
+                    "ja": "そう！ それと クリーム！"
+                  }
+                },
+                {
+                  "en": "You need some cream.",
+                  "ja": "クリームが いるよ。",
+                  "reply": {
+                    "en": "Right! I have cream here.",
+                    "ja": "そうだね！ クリームは ここに あるよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What's the first step?",
+                "ja": "さいしょの てじゅんは？"
+              },
+              "answers": [
+                {
+                  "en": "Wash the strawberries.",
+                  "ja": "いちごを あらう。",
+                  "reply": {
+                    "en": "OK! Wash, wash!",
+                    "ja": "わかった！ あらって、あらって！"
+                  }
+                },
+                {
+                  "en": "First, wash them.",
+                  "ja": "まず、あらう。",
+                  "reply": {
+                    "en": "OK! Clean strawberries!",
+                    "ja": "わかった！ きれいな いちご！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Next?",
+                "ja": "つぎは？"
+              },
+              "answers": [
+                {
+                  "en": "Cut them in half.",
+                  "ja": "はんぶんに きる。",
+                  "reply": {
+                    "en": "OK! Little halves!",
+                    "ja": "わかった！ はんぶんに なった！"
+                  }
+                },
+                {
+                  "en": "Cut them in half. Be careful!",
+                  "ja": "はんぶんに きる。きを つけて！",
+                  "reply": {
+                    "en": "OK! Slowly, slowly.",
+                    "ja": "うん！ ゆっくり、ゆっくり。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And then?",
+                "ja": "それから？"
+              },
+              "answers": [
+                {
+                  "en": "Put them on a plate.",
+                  "ja": "おさらに のせる。",
+                  "reply": {
+                    "en": "OK! So pretty!",
+                    "ja": "わかった！ きれい！"
+                  }
+                },
+                {
+                  "en": "Put them on a plate with some cream.",
+                  "ja": "クリームと いっしょに おさらに のせる。",
+                  "reply": {
+                    "en": "Yum! It looks delicious!",
+                    "ja": "おいしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's make your recipe card! What's your recipe?",
+                "ja": "こんどは きみの レシピカードを つくろう！ きみの レシピは なに？"
+              },
+              "answers": [
+                {
+                  "en": "My recipe is banana pancakes.",
+                  "ja": "わたしの レシピは バナナパンケーキ。",
+                  "reply": {
+                    "en": "Yum! Let's make it next time!",
+                    "ja": "おいしそう！ こんど つくろう！"
+                  }
+                },
+                {
+                  "en": "My recipe is fruit yogurt. You need yogurt and fruit.",
+                  "ja": "わたしの レシピは フルーツヨーグルト。ヨーグルトと くだものが いるよ。",
+                  "reply": {
+                    "en": "Easy and healthy!",
+                    "ja": "かんたんで けんこう！"
+                  }
+                },
+                {
+                  "en": "My recipe is 〇〇.",
+                  "ja": "わたしの レシピは 〇〇。",
+                  "reply": {
+                    "en": "Sounds yummy!",
+                    "ja": "おいしそう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's cook at home with our cards!",
+            "ja": "カードを みて、いえでも つくろうね！"
+          }
         }
       },
       "recap": {
@@ -14416,13 +18300,166 @@
         ],
         "aiTask": {
           "goalJa": "キコと、市場で さいごの かいもの。How much ～? / Can I have ～? / That's too expensive. を つかって おみやげを かおう",
-          "starterEn": "Hello! I'm Kiko, and this is my souvenir shop. We have cookies, cups and key chains. What would you like?",
+          "starterEn": "It's our last day at the market! Let's play shop one more time. I'm the seller!",
           "targetExpressions": [
             "How much are these ～?",
             "Can I have ～, please?",
             "That's too expensive.",
             "Thank you!"
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "It's our last day at the market! Let's play shop one more time. I'm the seller!",
+                "ja": "いちばの さいごの ひ！ もう いちど おみせやさんごっこを しよう。わたしが おみせの ひと！"
+              },
+              "answers": [
+                {
+                  "en": "Excuse me. How much are these apples?",
+                  "ja": "すみません。この りんごは いくらですか？",
+                  "reply": {
+                    "en": "They're eighty yen each.",
+                    "ja": "1こ 80えんです。"
+                  }
+                },
+                {
+                  "en": "How much are these peaches?",
+                  "ja": "この ももは いくら？",
+                  "reply": {
+                    "en": "They're a hundred yen each.",
+                    "ja": "1こ 100えんです。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "They're fresh and sweet! How many do you want?",
+                "ja": "しんせんで あまいよ！ いくつ ほしい？"
+              },
+              "answers": [
+                {
+                  "en": "Can I have five, please?",
+                  "ja": "5こ ください。",
+                  "reply": {
+                    "en": "Sure! Five for you!",
+                    "ja": "いいよ！ 5こね！"
+                  }
+                },
+                {
+                  "en": "Can I have two, please?",
+                  "ja": "2こ ください。",
+                  "reply": {
+                    "en": "Of course! Two for you!",
+                    "ja": "もちろん！ 2こね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here you go!",
+                "ja": "はい、どうぞ！"
+              },
+              "answers": [
+                {
+                  "en": "Thank you!",
+                  "ja": "ありがとう！",
+                  "reply": {
+                    "en": "You're welcome!",
+                    "ja": "どういたしまして！"
+                  }
+                },
+                {
+                  "en": "Thank you! They look great!",
+                  "ja": "ありがとう！ おいしそう！",
+                  "reply": {
+                    "en": "They're the best in the market!",
+                    "ja": "いちばで いちばん おいしいよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Do you want this golden basket, too? It's ten thousand yen!",
+                "ja": "この きんの かごも いる？ 10000えんだよ！"
+              },
+              "answers": [
+                {
+                  "en": "No! That's too expensive.",
+                  "ja": "いらない！ それは たかすぎるよ。",
+                  "reply": {
+                    "en": "Ha ha! I know!",
+                    "ja": "あはは！ だよね！"
+                  }
+                },
+                {
+                  "en": "No, thank you. That's too expensive!",
+                  "ja": "ううん、いいです。たかすぎる！",
+                  "reply": {
+                    "en": "OK! Maybe next time.",
+                    "ja": "わかった！ また こんどね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Wait! What's that behind my stand?",
+                "ja": "まって！ わたしの おみせの うしろの あれは なに？"
+              },
+              "answers": [
+                {
+                  "en": "It's a golden apple!",
+                  "ja": "きんの りんごだ！",
+                  "reply": {
+                    "en": "A golden apple! I can't believe it!",
+                    "ja": "きんの りんご！ しんじられない！"
+                  }
+                },
+                {
+                  "en": "Wow! It's shiny and gold!",
+                  "ja": "わあ！ キラキラの きんいろ！",
+                  "reply": {
+                    "en": "It's the golden apple!",
+                    "ja": "きんの りんごだよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "The map was right! We found it! How do you feel?",
+                "ja": "ちずの とおりだった！ みつけたね！ どんな きもち？"
+              },
+              "answers": [
+                {
+                  "en": "I'm so happy!",
+                  "ja": "とても うれしい！",
+                  "reply": {
+                    "en": "Me too! Hooray!",
+                    "ja": "わたしも！ やったー！"
+                  }
+                },
+                {
+                  "en": "I'm so excited!",
+                  "ja": "すごく わくわくする！",
+                  "reply": {
+                    "en": "Me too! What an adventure!",
+                    "ja": "わたしも！ すごい ぼうけん！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thank you, Bustling Market!",
+            "ja": "ありがとう、にぎわいの いちば！"
+          }
         }
       },
       "recap": {
@@ -14941,13 +18978,174 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、じぶんの おみせを ひらいて しょうかいしよう。Welcome! / Try ～! / First, ～. Then ～. / ねだん の 4文で（おみせの なまえは じぶんで つくって OK。ほんとうの なまえは いわなくて OK）",
-          "starterEn": "Welcome to the World 14 market show! I'm Haru. Please tell us about your shop. What do you sell?",
+          "starterEn": "The market show is starting! Is your shop ready?",
           "targetExpressions": [
             "Welcome to our shop!",
             "Try our ～!",
             "First, ～. Then ～.",
             "It's only ～ yen!"
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "The market show is starting! Is your shop ready?",
+                "ja": "マーケットショーが はじまるよ！ きみの おみせは じゅんび できた？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Welcome to our shop!",
+                  "ja": "うん！ わたしたちの おみせへ ようこそ！",
+                  "reply": {
+                    "en": "Wow! It looks great!",
+                    "ja": "わあ！ すてきな おみせ！"
+                  }
+                },
+                {
+                  "en": "Welcome to our shop! Come in!",
+                  "ja": "わたしたちの おみせへ ようこそ！ どうぞ！",
+                  "reply": {
+                    "en": "Thanks! It's so colorful!",
+                    "ja": "ありがとう！ とても カラフル！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "It smells good! What's good here?",
+                "ja": "いい におい！ なにが おすすめ？"
+              },
+              "answers": [
+                {
+                  "en": "Try our fruit salad!",
+                  "ja": "わたしたちの フルーツサラダを たべてみて！",
+                  "reply": {
+                    "en": "Fruit salad! Yum!",
+                    "ja": "フルーツサラダ！ おいしそう！"
+                  }
+                },
+                {
+                  "en": "Try our pancakes!",
+                  "ja": "わたしたちの パンケーキを たべてみて！",
+                  "reply": {
+                    "en": "Pancakes! I love them!",
+                    "ja": "パンケーキ！ だいすき！"
+                  }
+                },
+                {
+                  "en": "Try our 〇〇!",
+                  "ja": "わたしたちの 〇〇 を たべてみて！",
+                  "reply": {
+                    "en": "Sounds yummy!",
+                    "ja": "おいしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How do you make it?",
+                "ja": "どうやって つくるの？"
+              },
+              "answers": [
+                {
+                  "en": "First, we cut the fruit. Then we add honey.",
+                  "ja": "まず、くだものを きる。それから はちみつを くわえる。",
+                  "reply": {
+                    "en": "Sweet and fresh!",
+                    "ja": "あまくて さわやか！"
+                  }
+                },
+                {
+                  "en": "First, we mix eggs and milk. Then we cook it.",
+                  "ja": "まず、たまごと ぎゅうにゅうを まぜる。それから やく。",
+                  "reply": {
+                    "en": "Warm and fluffy!",
+                    "ja": "あたたかくて ふわふわ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How much is it?",
+                "ja": "いくら？"
+              },
+              "answers": [
+                {
+                  "en": "It's only a hundred yen!",
+                  "ja": "たった 100えん！",
+                  "reply": {
+                    "en": "Only a hundred yen? Great!",
+                    "ja": "たった 100えん？ いいね！"
+                  }
+                },
+                {
+                  "en": "It's only fifty yen!",
+                  "ja": "たった 50えん！",
+                  "reply": {
+                    "en": "Fifty yen? So cheap!",
+                    "ja": "50えん？ とても やすい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can I have two, please?",
+                "ja": "2つ ください。"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Here you go!",
+                  "ja": "いいよ！ はい、どうぞ！",
+                  "reply": {
+                    "en": "Thank you! It's delicious!",
+                    "ja": "ありがとう！ おいしい！"
+                  }
+                },
+                {
+                  "en": "Of course! Enjoy!",
+                  "ja": "もちろん！ めしあがれ！",
+                  "reply": {
+                    "en": "Thanks! It's so good!",
+                    "ja": "ありがとう！ とても おいしい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! The golden apple is opening! What's inside?",
+                "ja": "みて！ きんの りんごが ひらいてる！ なかに なにが ある？"
+              },
+              "answers": [
+                {
+                  "en": "It's a new map!",
+                  "ja": "あたらしい ちずだ！",
+                  "reply": {
+                    "en": "A new map! Wide green fields!",
+                    "ja": "あたらしい ちず！ ひろい みどりの のはら！"
+                  }
+                },
+                {
+                  "en": "A map! Let's look at it!",
+                  "ja": "ちずだ！ みて みよう！",
+                  "reply": {
+                    "en": "Wow! I can see green fields!",
+                    "ja": "わあ！ みどりの のはらが みえる！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a great market show! I'll never forget it!",
+            "ja": "すてきな マーケットショー だったね！ ぜったい わすれないよ！"
+          }
         }
       },
       "recap": {
