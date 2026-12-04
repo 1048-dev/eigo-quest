@@ -19,7 +19,7 @@ export const WORLD_27: LessonRolePlay[] = [
     ]),
     T("Here, try it! Does it feel nice?", "さあ、さわって みて！ きもちいい？", [
       ["Yes. It feels nice.", "うん。きもちいい。", "I'm so glad!", "よかったわ！"],
-      ["Yes! It's like a warm bath!", "うん！ あったかい おふろ みたい！", "Ha ha! Many visitors say that.", "あはは！ おきゃくさんは みんな そう いうのよ。"],
+      ["Yes! It's like a warm bath!", "うん！ あったかい おふろ みたい！", "Ha ha! Many visitors say that.", "あはは！ そう いう おきゃくさんが おおいのよ。"],
     ]),
     T("Our spring water is famous. What will you tell your friends about it?", "さとの いずみの みずは ゆうめいなの。ともだちに どんな ふうに はなす？", [
       ["The spring water here is warm.", "ここの いずみの みずは あたたかいよって。", "Yes! It's warm all year long.", "そう！ 1ねんじゅう あたたかいのよ。"],
@@ -42,7 +42,7 @@ export const WORLD_27: LessonRolePlay[] = [
       ["I'm a little better. Thank you.", "すこし よく なったよ。ありがとう。", "Good! Drink it slowly.", "よかった！ ゆっくり のんでね。"],
       ["I'm still tired.", "まだ つかれてる。", "Then rest in your room for a while.", "じゃあ、しばらく へやで やすんでね。"],
     ]),
-    T("Now let's switch! Now I'm the one who feels sick. Ask me how I am!", "こんどは こうたい しよう！ こんどは わたしが ぐあいの わるい ほう。わたしに ぐあいを きいて！", [
+    T("Now let's switch! This time, I'm the one who feels sick. Ask me how I am!", "こんどは こうたい しよう！ いまから わたしが ぐあいの わるい ほう。わたしに ぐあいを きいて！", [
       ["What's wrong?", "どう したの？", "I have a headache. I cooked all day.", "あたまが いたいの。1にちじゅう りょうりを したから。"],
       ["Are you feeling sick?", "ぐあいが わるいの？", "Yes. I have a headache. I made soup all day.", "ええ。あたまが いたいの。1にちじゅう スープを つくって いたから。"],
     ]),
@@ -75,7 +75,7 @@ export const WORLD_27: LessonRolePlay[] = [
     ]),
     T("We both ate too much! What should we do next time?", "ふたりとも たべすぎちゃったね！ つぎは どう したら いい？", [
       ["Let's eat slowly next time.", "つぎは ゆっくり たべよう。", "Yes! Slowly, slowly.", "うん！ ゆっくり、ゆっくり。"],
-      ["Let's stop when we feel full.", "おなかが いっぱいに なったら やめよう。", "Good idea! No more sixth rice ball.", "いい かんがえ！ もう 6こめの おにぎりは なし。"],
+      ["Let's stop when we feel full.", "おなかが いっぱいに なったら やめよう。", "Good idea! No sixth rice ball next time.", "いい かんがえ！ つぎは 6こめの おにぎりは なしね。"],
     ]),
   ], ["OK! No more food today. Let's rest!", "よし！ きょうは もう たべない。やすもう！"]),
 
@@ -84,7 +84,7 @@ export const WORLD_27: LessonRolePlay[] = [
       ["I'm sick. I have a cough and a sore throat.", "ぐあいが わるいです。せきが でて、のどが いたいです。", "Oh dear. Let me take a look.", "おや、それは たいへん。みて みましょう。"],
       ["I'm hot and tired. I think I have a fever.", "あつくて つかれて います。ねつが あると おもいます。", "Oh dear. Let me check.", "おや、それは たいへん。しらべて みましょう。"],
     ]),
-    T("You feel warm.How long have you had a fever?", "からだが あついですね。いつから ねつが ありますか？", [
+    T("You feel warm. How long have you had a fever?", "からだが あついですね。いつから ねつが ありますか？", [
       ["Since yesterday.", "きのうから です。", "I see. Only one day.", "なるほど。まだ 1にち ですね。"],
       ["Since this morning.", "けさから です。", "Just this morning? I see.", "けさから？ なるほど。"],
     ]),
@@ -215,8 +215,8 @@ export const WORLD_27: LessonRolePlay[] = [
       ["What do you watch on your tablet?", "タブレットで なにを みてるの？", "Funny animal videos!", "おもしろい どうぶつの どうが！"],
     ]),
     T("How about you? How much screen time do you have?", "きみは？ どのくらい がめんを みる？", [
-      ["I play video games for one hour a day.", "1にち 1じかん テレビゲームを するよ。", "One hour. Just like me!", "1じかん。ぼくと おなじだ！"],
-      ["I watch videos for thirty minutes a day.", "1にち 30ぷん どうがを みるよ。", "Thirty minutes. That's not much!", "30ぷん。それほど ながく ないね！"],
+      ["I play video games for one hour a day.", "1にち 1じかん テレビゲームを するよ。", "One hour. I have about one hour a day, too!", "1じかん。ぼくも 1にち だいたい 1じかん だよ！"],
+      ["I watch videos for one hour on Sundays.", "にちようびに 1じかん どうがを みるよ。", "Only on Sundays? Not bad!", "にちようび だけ？ いいね！"],
     ]),
     T("What do you do after that?", "その あとは なにを するの？", [
       ["After one hour, I take a break and go outside.", "1じかん たったら、きゅうけいして そとに でるよ。", "Me too! Fresh air is the best.", "ぼくも！ そとの くうきは さいこう。"],
@@ -306,7 +306,7 @@ export const WORLD_27: LessonRolePlay[] = [
       ["OK! I've done karate since I was seven.", "うん！ 7さいの ときから からてを して います。", "Strong and clear! Great.", "げんきで はっきり！ いいわね。"],
       ["Sure! I've done 〇〇 since I was six.", "いいよ！ 6さいの ときから 〇〇 を して います。", "Very nice! I can't wait to see it.", "とても いいわ！ みるのが たのしみ。"],
     ]),
-  ], ["Wonderful! I can't wait for the show tonight.", "すばらしい！ こんやの ショーが まちきれないわ。"]),
+  ], ["Wonderful! See you at the show tonight.", "すばらしい！ こんやの ショーで あいましょう。"]),
 
   L(793, "haru", [
     T("Let's pretend I'm Toto. Look, Riko is over there by the foot spring! Ask me about her!", "ぼくが トトって ことに しよう。みて、あしゆの そばに リコが いるよ！ リコの こと、きいて みて！", [
@@ -352,7 +352,7 @@ export const WORLD_27: LessonRolePlay[] = [
     ]),
     T("Please write something in the guest book. What will you write?", "ゲストブックに なにか かいてね。なんて かく？", [
       ["We've stayed here for five days, and we love it!", "ここに 5かかん とまって、だいすきに なったよ！", "What a lovely message!", "なんて すてきな メッセージ！"],
-      ["Thank you for the warm springs and cookies!", "あたたかい いずみと クッキーを ありがとう！", "You're welcome, dear!", "どう いたしまして！"],
+      ["Thank you for the warm springs and cookies!", "あたたかい いずみと クッキーを ありがとう！", "Oh, how sweet!", "まあ、うれしいわ！"],
     ]),
   ], ["Thank you, dear. I'll keep it forever.", "ありがとう。ずっと だいじに するわね。"]),
 
@@ -425,7 +425,7 @@ export const WORLD_27: LessonRolePlay[] = [
     ]),
     T("Last night, I played games until midnight. Was that OK?", "きのうの よる、まよなかまで ゲームを して いたんだ。それって よかった？", [
       ["No. You shouldn't stay up late.", "ううん。よふかし しちゃ だめだよ。", "You're right. That's why I got up late.", "そうだね。だから ねぼうしたんだ。"],
-      ["No! You need lots of sleep.", "だめ！ たくさん ねなきゃ。", "You're right. I only slept six hours.", "そうだね。6じかんしか ねて いないんだ。"],
+      ["No! You need lots of sleep.", "だめ！ たくさん ねなきゃ。", "You're right. I didn't get enough sleep.", "そうだね。ねむりが たりなかったんだ。"],
     ]),
     T("So, what should I do tomorrow?", "じゃあ、あしたは どう したら いい？", [
       ["Go to bed early and eat breakfast!", "はやく ねて、あさごはんを たべてね！", "OK! I'll try it.", "わかった！ やって みるね。"],
@@ -472,7 +472,7 @@ export const WORLD_27: LessonRolePlay[] = [
       ["You should 〇〇.", "〇〇 すると いいよ。", "I'll try that tonight!", "こんばん やって みる！"],
     ]),
     T("Thank you! What time should I go to bed?", "ありがとう！ なんじに ねたら いい？", [
-      ["At nine o'clock!", "9じ！", "Nine o'clock. I'll set my clock.", "9じね。とけいを あわせて おくね。"],
+      ["At nine o'clock!", "9じ！", "Nine o'clock. I'll remember that!", "9じね。おぼえて おくね！"],
       ["You should go to bed at eight thirty.", "8じはんに ねると いいよ。", "Eight thirty. That's early, but OK!", "8じはん。はやいけど、わかった！"],
     ]),
     T("Birimo says a big snack in bed is a good idea. Is that good advice?", "ビリモは ベッドで おやつを たくさん たべると いいって いうの。それって いい アドバイス？", [
@@ -577,18 +577,18 @@ export const WORLD_27: LessonRolePlay[] = [
       ["You can call her on the phone.", "でんわ できるよ。", "A phone call? Good idea!", "でんわ？ いい かんがえ！"],
       ["You can 〇〇.", "〇〇 できるよ。", "Oh, I didn't think of that!", "わあ、それは おもいつかなかった！"],
     ]),
-    T("That's a nice idea! Will you help me?", "それ、いいね！ てつだって くれる？", [
+    T("I'll do that! Will you help me?", "そう する！ てつだって くれる？", [
       ["Sure! I can help you.", "いいよ！ てつだうよ。", "Thank you! You're a good friend.", "ありがとう！ きみは いい ともだちだね。"],
       ["Of course! Let's do it together.", "もちろん！ いっしょに やろう。", "Yay! Thank you so much.", "やった！ ほんとうに ありがとう。"],
     ]),
-  ], ["Thank you. I feel a little better now.", "ありがとう。すこし げんきに なったよ。"]),
+  ], ["I feel a little better now. Let's start!", "すこし げんきに なったよ。さっそく はじめよう！"]),
 
   L(804, "birimo", [
     T("Let's pretend I'm Toto. I'm practicing my speech. Oh no! I forgot the next line. I can't do it!", "ぼくが トトって ことに しよう。スピーチの れんしゅうを してるんだ。あっ！ つぎの ことばを わすれちゃった。もう むり！", [
       ["Don't give up. You can do it!", "あきらめないで。きみなら できるよ！", "OK. I'll try again.", "わかった。もう いちど やって みる。"],
       ["It's OK. Take a deep breath.", "だいじょうぶ。しんこきゅう して。", "OK. In and out. I'll try again.", "うん。すって、はいて。もう いちど やって みる。"],
     ]),
-    T("I said it from the start to the end. There! I did it!", "さいしょから さいごまで いえた。ほら！ できた！", [
+    T("I said the whole speech! There! I did it!", "スピーチを ぜんぶ いえた！ ほら！ できた！", [
       ["You did your best. I'm proud of you.", "せいいっぱい やったね。きみを ほこりに おもうよ。", "Really? Thank you!", "ほんとう？ ありがとう！"],
       ["Wow! That was great!", "わあ！ すごかったよ！", "Really? Thank you!", "ほんとう？ ありがとう！"],
     ]),
@@ -654,7 +654,7 @@ export const WORLD_27: LessonRolePlay[] = [
       ["What are you going to do next week?", "らいしゅうは なにを するの？", "I'm going to cook a big pot of vegetable soup on Sunday!", "にちようびに おおきな おなべで やさいスープを つくるの！"],
     ]),
     T("Do you want some of my soup?", "わたしの スープ、すこし ほしい？", [
-      ["Yes, please! I'll walk to your inn!", "うん、ほしい！ やどまで あるいて いくね！", "Ha ha! Healthy legs and a healthy tummy!", "あはは！ あしも おなかも けんこうね！"],
+      ["Yes, please! I'll bring a big bowl!", "うん、ほしい！ おおきな おわんを もって いくね！", "Ha ha! A big bowl for a healthy tummy!", "あはは！ けんこうな おなかに おおきな おわんね！"],
       ["Yes! I love vegetable soup.", "うん！ やさいスープ だいすき。", "Then I'll make a bowl for you.", "じゃあ あなたの ぶんも つくるわね。"],
     ]),
   ], ["Wonderful! A healthy week starts with a good plan.", "すばらしい！ けんこうな 1しゅうかんは いい プランから はじまるのよ。"]),
@@ -683,9 +683,9 @@ export const WORLD_27: LessonRolePlay[] = [
   ], ["Great quiz! Let's do it again at the festival.", "いい クイズ だったね！ おまつりでも やろう。"]),
 
   L(808, "birimo", [
-    T("Let's pretend I'm a pen pal far away. I feel sleepy every morning. Kiko wants to write me a letter. What's the first line?", "ぼくが とおくに すむ ペンパルって ことに しよう。まいあさ ねむいんだ。キコが ぼくに てがみを かきたいって。さいしょの ぎょうは なんて かく？", [
-      ["Dear friend, you should try a morning walk.", "しんあいなる ともだちへ、あさの さんぽを して みると いいよ。", "A morning walk? Sounds nice!", "あさの さんぽ？ よさそう！"],
-      ["Dear friend, you should go to bed early.", "しんあいなる ともだちへ、はやく ねると いいよ。", "Early to bed? OK!", "はやく ねる？ わかった！"],
+    T("Let's pretend I'm a pen pal far away, and you're helping Kiko write to me. I feel sleepy every morning. What's the first line?", "ぼくが とおくに すむ ペンパルで、きみは キコの てがみを てつだうって ことに しよう。まいあさ ねむいんだ。さいしょの ぎょうは なんて かく？", [
+      ["Dear friend, you should try a morning walk.", "ともだちへ、あさの さんぽを して みると いいよ。", "A morning walk? Sounds nice!", "あさの さんぽ？ よさそう！"],
+      ["Dear friend, you should go to bed early.", "ともだちへ、はやく ねると いいよ。", "Early to bed? OK!", "はやく ねる？ わかった！"],
     ]),
     T("Why is that good for me?", "どうして それが ぼくに いいの？", [
       ["It's good for your body and your mind.", "からだにも こころにも いいから。", "My body and my mind! Both!", "からだも こころも！ りょうほう！"],
@@ -729,7 +729,7 @@ export const WORLD_27: LessonRolePlay[] = [
     ]),
     T("People say a rainbow is a bridge to faraway friends. Where do you think it goes?", "にじは とおくの ともだちへの はしだって いわれて いるの。どこへ つづいて いると おもう？", [
       ["I think it goes over the mountains.", "やまの むこうへ つづいて いると おもう。", "Maybe! Over the mountains and far away.", "そうかも！ やまを こえて、ずっと とおくへ。"],
-      ["Maybe it goes to the Rainbow Bridge over there!", "あそこの にじの はしまで つづいて いるのかも！", "What a fun idea!", "たのしい かんがえね！"],
+      ["Maybe it goes to the Rainbow Bridge over there!", "あそこの にじの かけはしまで つづいて いるのかも！", "What a fun idea!", "たのしい かんがえね！"],
     ]),
   ], ["What a wonderful goodbye present! Come back again, dear.", "なんて すてきな おわかれの プレゼント！ また きてね。"]),
 

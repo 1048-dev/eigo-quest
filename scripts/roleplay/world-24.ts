@@ -51,7 +51,7 @@ export const WORLD_24: LessonRolePlay[] = [
     ]),
     T("Now let's switch! You're the clerk. How much is a ticket to Star Station?", "こんどは こうたい しよう！ きみが えきいんさん。スター・ステーションまで いくら ですか？", [
       ["It's eight coins.", "コイン 8まい です。", "Eight coins? But I'm a child!", "8まい？ でも ぼく、こども だよ！"],
-      ["Adults pay eight. Children pay four.", "おとなは 8まい。こどもは 4まい です。", "I'm a child! So four coins.", "ぼくは こども！ だから 4まい だね。"],
+      ["Adults pay eight. Children pay four.", "おとなは 8まい。こどもは 4まい です。", "I'm a child! So I pay half.", "ぼくは こども！ だから はんぶん だね。"],
     ]),
     T("Here are four coins! Can I have my ticket?", "はい、コイン 4まい！ きっぷを もらえますか？", [
       ["Thank you! Here you are. Have a nice trip!", "ありがとう ございます！ はい、どうぞ。よい たびを！", "Thanks! I'm so excited!", "ありがとう！ すごく わくわく する！"],
@@ -78,7 +78,7 @@ export const WORLD_24: LessonRolePlay[] = [
     ]),
     T("Let's switch back! I'm the clerk again. Your whole group is here now. How many tickets do you need?", "また こうたい！ ぼくが えきいんさんに もどるね。グループの みんなが きたね。きっぷは なんまい いりますか？", [
       ["Five one-way tickets to Star Station, please.", "スター・ステーションまで かたみちの きっぷを 5まい ください。", "Five tickets. Here you are!", "5まい ですね。はい、どうぞ！"],
-      ["Two round-trip tickets to Moon Lake, please.", "ムーン・レイクまで おうふくの きっぷを 2まい ください。", "Two tickets. Here you are!", "2まい ですね。はい、どうぞ！"],
+      ["Five round-trip tickets to Moon Lake, please.", "ムーン・レイクまで おうふくの きっぷを 5まい ください。", "Five round trips. Here you are!", "おうふくで 5まい ですね。はい、どうぞ！"],
     ]),
   ], ["Thank you! Have a great trip!", "ありがとう ございました！ よい たびを！"]),
 
@@ -91,7 +91,7 @@ export const WORLD_24: LessonRolePlay[] = [
       ["Which platform does the train leave from?", "その れっしゃは なんばんせんから でますか？", "The Cloud Express leaves from platform 3.", "クラウド・エクスプレスは 3ばんせんから でます。"],
       ["Where is the Cloud Express?", "クラウド・エクスプレスは どこ ですか？", "The Cloud Express leaves from platform 3.", "クラウド・エクスプレスは 3ばんせんから でます。"],
     ]),
-    T("Platform 3 is up the stairs!", "3ばんせんは かいだんを のぼった ところ です！", [
+    T("It's up the stairs!", "かいだんを のぼった ところ です！", [
       ["It leaves from platform 3. Thank you!", "3ばんせんから でるんですね。ありがとう！", "You're welcome!", "どういたしまして！"],
       ["Up the stairs. Got it!", "かいだんを のぼるんですね。わかりました！", "Yes, that's right!", "はい、そのとおり です！"],
     ]),
@@ -141,9 +141,9 @@ export const WORLD_24: LessonRolePlay[] = [
       ["No, I haven't. I want to see it!", "ううん、ない。みて みたい！", "Me too! Let's watch out the window!", "ぼくも！ まどの そとを みて いよう！"],
       ["Yes, I have. I saw it ten years ago.", "うん、あるよ。10ねん まえに みたの。", "Ten years ago? You were a baby then!", "10ねん まえ？ その ころは あかちゃん だよね！"],
     ]),
-    T("Have you ever seen a real rainbow in the sky?", "そらに でる ほんものの にじを みた ことは ある？", [
-      ["Yes, I have! I saw one last summer.", "うん、あるよ！ この まえの なつに みたの。", "Last summer! How lucky!", "この まえの なつ！ ラッキー だね！"],
-      ["No, I haven't. I want to see it!", "ううん、ない。みて みたい！", "I hope you see one soon!", "はやく みられると いいね！"],
+    T("Have you ever seen Mount Fuji?", "ふじさんを みた ことは ある？", [
+      ["Yes, I have! I saw it last summer.", "うん、あるよ！ この まえの なつに みたの。", "Last summer! How lucky!", "この まえの なつ！ ラッキー だね！"],
+      ["No, I haven't. I want to see it!", "ううん、ない。みて みたい！", "I hope you see it soon!", "はやく みられると いいね！"],
     ]),
     T("Now ask me about something else!", "こんどは ほかの ことを ぼくに きいて！", [
       ["Have you ever seen a shooting star?", "ながれぼしを みた ことが ある？", "Yes, I have! It was so pretty!", "うん、あるよ！ すごく きれい だった！"],
@@ -185,7 +185,7 @@ export const WORLD_24: LessonRolePlay[] = [
       ["What's this? It looks like a little cloud.", "これ なに？ ちいさな くもみたい。", "It's a cloud bun! It's soft and sweet.", "くもパン だよ！ ふわふわで あまいの。"],
       ["What's this? It's so round!", "これ なに？ すごく まるい！", "It's a cloud bun! It's soft and sweet.", "くもパン だよ！ ふわふわで あまいの。"],
     ]),
-    T("Have you ever eaten a cloud bun?", "くもパンを たべた ことは ある？", [
+    T("Have you ever eaten one?", "たべた ことは ある？", [
       ["I've never eaten it. Is it good?", "たべた ことが ないよ。おいしい？", "Yes! It's delicious!", "うん！ とっても おいしいよ！"],
       ["No, I haven't. Is it sweet?", "ううん、ない。あまいの？", "Yes! Very sweet!", "うん！ とっても あまいよ！"],
     ]),
@@ -199,7 +199,7 @@ export const WORLD_24: LessonRolePlay[] = [
     ]),
     T("Now let's switch! You're the seller. I'm a traveler. What's this?", "こんどは こうたい しよう！ きみが うりこさん。わたしは りょこうしゃ。これ なに？", [
       ["It's a cloud bun. It's soft and sweet.", "くもパン です。ふわふわで あまいですよ。", "I've never eaten it. I'll try one!", "たべた ことが ないの。1つ ためして みる！"],
-      ["It's a bag of thunder chips!", "かみなりチップスの ふくろ です！", "Chips! They look good!", "チップス！ おいしそう！"],
+      ["It's a cloud cookie! It's crunchy.", "くもクッキー です！ サクサク ですよ。", "Cookies! They look good!", "クッキー！ おいしそう！"],
     ]),
     T("What else do you have?", "ほかには なにが ある？", [
       ["Have you ever tried thunder chips?", "かみなりチップスを たべて みた ことは ありますか？", "No, never! I'll try them, too!", "ううん、いちども ない！ それも ためして みる！"],
@@ -316,7 +316,7 @@ export const WORLD_24: LessonRolePlay[] = [
       ["I was in car 4.", "4ごうしゃ でした。", "Car 4. I'll call the train now.", "4ごうしゃ ですね。いま れっしゃに でんわ します。"],
       ["I sat near the door. It was the fourth car.", "ドアの ちかくに すわって いました。4ばんめの しゃりょう です。", "The fourth car. I'll call the train now.", "4ばんめの しゃりょう ですね。いま れっしゃに でんわ します。"],
     ]),
-    T("Now let's switch! I'm the traveler. Oh no! I left my hat on the train!", "こんどは こうたい しよう！ わたしが りょこうしゃ。たいへん！ れっしゃに ぼうしを わすれちゃった！", [
+    T("Now let's switch! I'm a traveler, and you're my friend. Oh no! I left my hat on the train!", "こんどは こうたい しよう！ わたしが りょこうしゃで、きみは わたしの ともだち。たいへん！ れっしゃに ぼうしを わすれちゃった！", [
       ["Don't worry. Let's go to the lost and found.", "だいじょうぶ。わすれもの センターに いこう。", "OK! Thank you!", "うん！ ありがとう！"],
       ["Oh no! Which train were you on?", "たいへん！ どの れっしゃに のって いたの？", "The 11:20 train to Rainbow Falls!", "11じ20ぷんの レインボー・フォールズいきの れっしゃ！"],
     ]),
@@ -362,7 +362,7 @@ export const WORLD_24: LessonRolePlay[] = [
       ["Let's look in your bag.", "かばんの なかを みて みよう。", "It's not in my bag!", "かばんの なかには ない！"],
       ["Is it in your pocket?", "ポケットの なかに ある？", "It's not in my pocket!", "ポケットには ない！"],
     ]),
-    T("It's not there! What can we do now?", "そこにも ない！ どう しよう？", [
+    T("Oh no! What can we do now?", "ああ、どう しよう？", [
       ["Let's ask the station staff together.", "いっしょに えきいんさんに きこう。", "Good idea! Thank you!", "いい かんがえ！ ありがとう！"],
       ["Let's go to the information desk together.", "いっしょに あんないじょに いこう。", "OK! Thank you!", "うん！ ありがとう！"],
     ]),
@@ -426,15 +426,15 @@ export const WORLD_24: LessonRolePlay[] = [
 
   L(708, "birimo", [
     T("Let's pretend I'm a passenger on a crowded train. There's an empty seat next to me! Ask me!", "ぼくが こんだ れっしゃの じょうきゃくって ことに しよう。ぼくの となりの せきが あいてるよ！ きいて みて！", [
-      ["Excuse me. Is this seat taken?", "すみません。この せき、あいて いますか？", "No, it isn't. Please sit down.", "いいえ、あいて いますよ。どうぞ すわって ください。"],
+      ["Excuse me. Is this seat taken?", "すみません。この せき、だれか すわって いますか？", "No, it isn't. Please sit down.", "いいえ、だれも すわって いませんよ。どうぞ すわって ください。"],
       ["Excuse me. Can I sit here?", "すみません。ここに すわっても いいですか？", "Sure! Go ahead.", "もちろん！ どうぞ。"],
     ]),
     T("Oh, you have a big bag. Where will you put it?", "あ、おおきな かばんを もってるね。どこに おく？", [
       ["Can I put my bag up there?", "かばんを あそこの うえに おいても いいですか？", "Sure. Here, let me help.", "いいですよ。ほら、てつだいますね。"],
       ["I'll put it under the seat.", "せきの したに おきます。", "OK! There's space under the seat.", "うん！ せきの したに すきまが あるね。"],
     ]),
-    T("Now let's switch! You're sitting, and I'm the new passenger. Excuse me. Is this seat taken?", "こんどは こうたい しよう！ きみが すわって いて、ぼくが あとから きた じょうきゃく。すみません。この せき、あいて いますか？", [
-      ["No, it isn't. Please sit down.", "いいえ、あいて いますよ。どうぞ すわって ください。", "Thank you!", "ありがとう ございます！"],
+    T("Now let's switch! You're sitting, and I'm the new passenger. Excuse me. Is this seat taken?", "こんどは こうたい しよう！ きみが すわって いて、ぼくが あとから きた じょうきゃく。すみません。この せき、だれか すわって いますか？", [
+      ["No, it isn't. Please sit down.", "いいえ、だれも すわって いませんよ。どうぞ すわって ください。", "Thank you!", "ありがとう ございます！"],
       ["No, it's free. Go ahead!", "いいえ、あいて いますよ。どうぞ！", "Thanks a lot!", "どうも ありがとう！"],
     ]),
     T("Can I put my bag up there?", "かばんを あそこの うえに おいても いいですか？", [
@@ -483,7 +483,7 @@ export const WORLD_24: LessonRolePlay[] = [
       ["Have you ever caught a big fish?", "おおきな さかなを つった ことは ありますか？", "Yes, I have! Last year, I caught a fish as big as me!", "ええ、あるわよ！ きょねん、わたしと おなじくらい おおきな さかなを つったの！"],
       ["Why do you like fishing?", "どうして つりが すき なんですか？", "Because the sea is so beautiful!", "うみが とても きれい だから！"],
     ]),
-    T("Oh, my stop is next! I have to go soon!", "あ、つぎで おりるの！ もうすぐ いかなくちゃ！", [
+    T("Oh, my stop is next! I can't wait to go fishing!", "あ、つぎで おりるの！ つりが たのしみ！", [
       ["That sounds fun! Have a nice trip!", "たのしそう！ よい たびを！", "Thank you! You too!", "ありがとう！ あなたもね！"],
       ["Good luck with your fishing! Bye!", "つり、がんばってね！ さようなら！", "Thanks! Bye!", "ありがとう！ さようなら！"],
     ]),
@@ -492,7 +492,7 @@ export const WORLD_24: LessonRolePlay[] = [
       ["I'm going to the mountains. I love hiking there!", "やまに いくの。そこで ハイキングを するのが だいすき！", "The mountains! That's so cool!", "やま！ すごく いいね！"],
     ]),
     T("Have you ever been there before?", "まえにも そこへ いった ことは ありますか？", [
-      ["Yes, I have! I go every summer.", "ええ、あるわよ！ まいとし なつに いくの。", "Every summer! Lucky you!", "まいとし なつに！ いいなあ！"],
+      ["Yes, I have! I go every summer.", "うん、あるよ！ まいとし なつに いくの。", "Every summer! Lucky you!", "まいとし なつに！ いいなあ！"],
       ["No, this is my first time!", "ううん、こんかいが はじめて！", "Your first time! How exciting!", "はじめて！ わくわく するね！"],
     ]),
     T("That sounds really fun! Have a nice trip!", "すごく たのしそう！ よい たびを！", [
@@ -519,7 +519,7 @@ export const WORLD_24: LessonRolePlay[] = [
       ["About thirty minutes by bus, I think.", "バスで だいたい 30ぷん だと おもう。", "Only thirty minutes! That's short!", "たった 30ぷん！ みじかいね！"],
     ]),
     T("Now you ask me! Pick a place on the map!", "こんどは きみが きいて！ ちずで ばしょを えらんでね！", [
-      ["How long does it take to the Ice Palace?", "アイス・パレスまで どのくらい かかる？", "It takes ten minutes on foot!", "あるいて 10ぷん だよ！"],
+      ["How long does it take to the Ice Palace?", "アイス・パレスまで どのくらい かかる？", "From Crystal City, it takes ten minutes on foot!", "クリスタル・シティから あるいて 10ぷん だよ！"],
       ["How long does it take to Rainbow Falls?", "レインボー・フォールズまで どのくらい かかる？", "It takes about one hour!", "だいたい 1じかん かかるよ！"],
     ]),
   ], ["Our trip plan is ready! I can't wait!", "たびの けいかくが できた！ たのしみ！"]),
@@ -678,7 +678,7 @@ export const WORLD_24: LessonRolePlay[] = [
       ["No, I haven't been abroad yet.", "いいえ、まだ がいこくには いった ことが ありません。", "That's OK! You have lots of time!", "だいじょうぶ！ じかんは たくさん ありますよ！"],
     ]),
     T("Ask me more about my trips!", "わたしの たびの こと、もっと きいて ください！", [
-      ["When did you go to Japan first?", "はじめて にほんに きたのは いつ ですか？", "Ten years ago! I loved it!", "10ねん まえ です！ だいすきに なりました！"],
+      ["When did you first come to Japan?", "はじめて にほんに きたのは いつ ですか？", "Ten years ago! I loved it!", "10ねん まえ です！ だいすきに なりました！"],
       ["How was Japan?", "にほんは どう でしたか？", "It was amazing! The food is so good!", "すばらしかった です！ たべものが とても おいしい！"],
     ]),
     T("Which country do you want to visit someday?", "いつか どの くにに いって みたい ですか？", [
@@ -688,7 +688,7 @@ export const WORLD_24: LessonRolePlay[] = [
     ]),
     T("Your turn! Ask me the same question!", "あなたの ばん です！ おなじ しつもんを して ください！", [
       ["Which country do you want to visit someday?", "いつか どの くにに いって みたい ですか？", "I want to visit Canada! I've never been there.", "カナダに いって みたい です！ いった ことが ないので。"],
-      ["Where do you want to go next?", "つぎは どこに いきたい ですか？", "Canada! I want to see the mountains there.", "カナダ！ そこの やまを みたい です。"],
+      ["And you? Which country do you want to go to?", "あなたは？ どの くにに いきたい ですか？", "Canada! I want to see the mountains there.", "カナダ！ そこの やまを みたい です。"],
     ]),
   ], ["Thank you! It was so nice talking with you!", "ありがとう！ おはなし できて とても たのしかった です！"]),
 
@@ -712,7 +712,7 @@ export const WORLD_24: LessonRolePlay[] = [
     ]),
     T("I miss home a little. Ask me about the trip home!", "ちょっと おうちが こいしいな。かえりの たびの こと、きいて！", [
       ["How long does it take to go home?", "おうちに かえるのに どのくらい かかるの？", "Good question! I'm not sure.", "いい しつもん！ わからないな。"],
-      ["When do we go home?", "いつ おうちに かえるの？", "Tomorrow morning! I'm so excited!", "あしたの あさ！ すごく わくわく する！"],
+      ["When do we go home?", "いつ おうちに かえるの？", "I don't know yet! Let's look at the map.", "まだ わからない！ ちずを みて みよう。"],
     ]),
     T("Here's the map. Can you guess how long it takes to go home?", "ちずが あるよ。おうちに かえるのに どのくらい かかるか あてられる？", [
       ["Yes! It takes one day.", "うん！ 1にち かかるよ。", "Yes! Just one day!", "そう！ たった 1にち！"],

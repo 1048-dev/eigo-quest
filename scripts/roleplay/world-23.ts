@@ -14,7 +14,7 @@ export const WORLD_23: LessonRolePlay[] = [
     ]),
     T("Look, there's Dr. Moss, the head scientist. What should we ask?", "みて、いちばん えらい かがくしゃの モスはかせが いるよ。なにを きこうか？", [
       ["What do scientists do here?", "かがくしゃは ここで なにを するの？", "Good question! Let's listen.", "いい しつもん！ きいて みよう。"],
-      ["What's in that glass box?", "あの ガラスの はこには なにが はいってるの？", "Good question! Let's listen.", "いい しつもん！ きいて みよう。"],
+      ["What's in that glass box?", "あの ガラスの はこには なにが はいってるの？", "Good question! Let's ask about it later.", "いい しつもん！ あとで きいて みよう。"],
     ]),
     T("Oh no, Dr. Moss talks so fast! I missed the first part. What do scientists do here?", "あれっ、モスはかせ はやくちだね！ さいしょを ききのがしちゃった。かがくしゃは ここで なにを するの？", [
       ["Scientists study plants here.", "かがくしゃは ここで しょくぶつを けんきゅうするんだって。", "Plants! That's why it's so green!", "しょくぶつ！ だから こんなに みどりなんだね！"],
@@ -24,7 +24,7 @@ export const WORLD_23: LessonRolePlay[] = [
       ["It says, Please do not touch the Sleeping Seed.", "「ねむる たねに さわらないで ください」って かいて ある。", "A sleeping seed? How strange!", "ねむる たね？ ふしぎだね！"],
       ["Don't touch! It's the Sleeping Seed.", "さわっちゃ だめ！ ねむる たね だって。", "The Sleeping Seed? How strange!", "ねむる たね？ ふしぎだね！"],
     ]),
-    T("A sleeping seed! So mysterious. Now you ask me something!", "ねむる たね！ なぞだらけ だね。こんどは きみが なにか きいて！", [
+    T("So mysterious! Now you ask me something!", "なぞだらけ だね！ こんどは きみが なにか きいて！", [
       ["What do you want to study here?", "ここで なにを けんきゅう したい？", "I want to study the Sleeping Seed!", "ぼくは ねむる たねを けんきゅう したい！"],
       ["Do you like plants?", "しょくぶつは すき？", "Yes, I do! I love green plants.", "うん、すきだよ！ みどりの しょくぶつ だいすき。"],
     ]),
@@ -107,7 +107,7 @@ export const WORLD_23: LessonRolePlay[] = [
     ]),
     T("What did you use?", "なにを つかったの？", [
       ["I used a microscope and a ruler.", "けんびきょうと じょうぎを つかったよ。", "Me too! They're so useful.", "ぼくも！ とても べんりだよね。"],
-      ["I used a magnifying glass!", "むしめがねを つかったよ！", "Good tool! It makes things look big.", "いい どうぐだね！ ものが おおきく みえるよね。"],
+      ["I used a magnifying glass and a ruler!", "むしめがねと じょうぎを つかったよ！", "Good tools! The ruler is great for measuring.", "いい どうぐだね！ じょうぎは はかるのに ぴったり。"],
     ]),
     T("How long was it?", "ながさは どのくらい だった？", [
       ["It was 15 centimeters long.", "15センチメートル だったよ。", "That's a long leaf!", "ながい はっぱ だね！"],
@@ -169,7 +169,7 @@ export const WORLD_23: LessonRolePlay[] = [
     ]),
     T("Oh no, Birimo is drinking his soda in the lab! What do we tell him?", "たいへん、ビリモが けんきゅうじょで じぶんの ソーダを のんでる！ なんて いう？", [
       ["No drinks in the lab!", "けんきゅうじょでは のみものは だめ！", "Right! He's putting it away.", "そうだね！ しまってるよ。"],
-      ["Stop! Never taste anything in the lab.", "まって！ けんきゅうじょでは なにも なめちゃ だめ。", "Right! He's putting it away.", "そうだね！ しまってるよ。"],
+      ["Stop! Never taste anything in the lab.", "やめて！ けんきゅうじょでは なにも なめちゃ だめ。", "Right! He's putting it away.", "そうだね！ しまってるよ。"],
     ]),
   ], ["Let's write it all in our notebooks!", "ぜんぶ ノートに かいて おこう！"]),
 
@@ -225,7 +225,7 @@ export const WORLD_23: LessonRolePlay[] = [
       ["Our experiment was about an egg in salt water.", "わたしたちの じっけんは しおみずの なかの たまごに ついて です。", "An egg in salt water! Go on.", "しおみずの なかの たまご！ つづけて。"],
     ]),
     T("What did you predict?", "どう よそうしたの？", [
-      ["We predicted the egg would sink. The result was different.", "たまごは しずむと よそうしました。けっかは ちがいました。", "Different? What happened?", "ちがったの？ どう なったの？"],
+      ["We predicted the egg would sink. The result was different.", "たまごは しずむと よそうしました。けっかは ちがいました。", "Different? So the egg floated!", "ちがったの？ じゃあ たまごは ういたんだね！"],
       ["We predicted the egg would sink. But it floated!", "たまごは しずむと よそうしました。でも ういたんです！", "It floated? Surprising!", "ういたの？ びっくり！"],
     ]),
     T("Why did it float?", "どうして ういたの？", [
@@ -286,9 +286,9 @@ export const WORLD_23: LessonRolePlay[] = [
       ["When snow melts, it turns into water.", "ゆきは とけると みずに なるよ。", "Oh no! No more snowmen!", "えー！ ゆきだるまが いなく なっちゃう！"],
       ["It turns into water, too!", "それも みずに なるよ！", "Oh no! My snowman!", "えー！ ぼくの ゆきだるまが！"],
     ]),
-    T("Tell me one more fact with when!", "「〜すると」を つかって もう 1つ おしえて！", [
+    T("Use the word \"when\"! Tell me one more fact!", "「〜すると」を つかって もう 1つ おしえて！", [
       ["When it rains, the ground gets wet.", "あめが ふると、じめんが ぬれる。", "That's true! Muddy puddles!", "ほんとだね！ どろの みずたまり！"],
-      ["When it's cold, water turns into ice.", "さむいと、みずは こおりに なる。", "That's true! I love skating!", "ほんとだね！ スケート だいすき！"],
+      ["When it's very cold, water turns into ice.", "すごく さむいと、みずは こおりに なる。", "That's true! I love skating!", "ほんとだね！ スケート だいすき！"],
     ]),
   ], ["Freezing and melting are so cool!", "こおるのも とけるのも おもしろいね！"]),
 
@@ -311,7 +311,7 @@ export const WORLD_23: LessonRolePlay[] = [
     ]),
     T("Oh no! Birimo mixed all the colors! What color is it now?", "たいへん！ ビリモが ぜんぶの いろを まぜちゃった！ いま なにいろ？", [
       ["It's brown, like mud!", "ちゃいろ、どろ みたい！", "Ha ha! That's a result, too!", "あはは！ それも けっか だね！"],
-      ["Oh no! It turns brown!", "えー！ ちゃいろに なる！", "Ha ha! Let's write that down, too!", "あはは！ それも かいて おこう！"],
+      ["Oh no! It turned brown!", "えー！ ちゃいろに なっちゃった！", "Ha ha! Let's write that down, too!", "あはは！ それも かいて おこう！"],
     ]),
   ], ["Mixing colors is like magic!", "いろを まぜるのって まほう みたい！"]),
 
@@ -329,12 +329,12 @@ export const WORLD_23: LessonRolePlay[] = [
       ["I think the coin isn't made of iron.", "コインは てつで できて いないんだと おもう。", "Yes! That's the reason.", "そう！ それが りゆうだよ。"],
     ]),
     T("Does a magnet stick to a nail?", "じしゃくは くぎに くっつく？", [
-      ["Yes! Magnets stick to iron, but not to paper.", "うん！ じしゃくは てつに くっつくけど、かみには くっつかない。", "Right! Nails are made of iron.", "そのとおり！ くぎは てつで できてるね。"],
+      ["Yes! Magnets stick to iron.", "うん！ じしゃくは てつに くっつくよ。", "Right! Nails are made of iron.", "そのとおり！ くぎは てつで できてるね。"],
       ["Yes, it does! Nails are iron.", "うん、くっつく！ くぎは てつだもん。", "Right! Click!", "そのとおり！ カチッ！"],
     ]),
-    T("Look! It sticks to my lunch box! Why?", "みて！ わたしの おべんとうばこに くっついた！ どうして？", [
+    T("Look! It sticks to my lunch box, but not to my paper bag! Why?", "みて！ わたしの おべんとうばこには くっつくけど、かみぶくろには くっつかない！ どうして？", [
       ["Because your lunch box has iron in it.", "きみの おべんとうばこには てつが はいって いるから。", "Oh! I didn't know that!", "へえ！ しらなかった！"],
-      ["It's made of iron!", "てつで できてるんだよ！", "Oh! I didn't know that!", "へえ！ しらなかった！"],
+      ["Because magnets stick to iron, but not to paper.", "じしゃくは てつに くっつくけど、かみには くっつかないから。", "Oh! So my lunch box has iron in it!", "そうか！ おべんとうばこには てつが はいって いるんだね！"],
     ]),
   ], ["Let's keep magnets away from phones!", "じしゃくは でんわから はなして おこうね！"]),
 
@@ -521,7 +521,7 @@ export const WORLD_23: LessonRolePlay[] = [
       ["The root grows down, and the stem grows up.", "ねは したに、くきは うえに のびるよ。", "Even upside down! Cool!", "さかさまでも！ すごい！"],
       ["It still grows down! The stem goes up.", "それでも したに のびるよ！ くきは うえに いく。", "Even upside down! Cool!", "さかさまでも！ すごい！"],
     ]),
-    T("And what happens finally?", "それで、さいごは どう なるの？", [
+    T("And what happens at the end?", "それで、さいごは どう なるの？", [
       ["Finally, the plant gets big and tall.", "さいごに、しょくぶつは おおきく たかく なる。", "Taller than me, maybe!", "わたしより たかく なるかも！"],
       ["Finally, it has flowers.", "さいごに、はなが さく。", "Flowers! I can't wait!", "はな！ たのしみ！"],
     ]),
@@ -567,7 +567,7 @@ export const WORLD_23: LessonRolePlay[] = [
       ["No. We gave both plants the same water.", "ううん。どちらの しょくぶつにも おなじ みずを あげたよ。", "Oh! So the only difference was the light.", "そうか！ じゃあ ちがいは ひかり だけ だね。"],
       ["No, we gave them the same water.", "ううん、おなじ みずを あげたよ。", "Oh! So it was the light.", "そうか！ じゃあ ひかりの せい だね。"],
     ]),
-    T("So what do plants need?", "じゃあ、しょくぶつには なにが ひつよう？", [
+    T("Then what do plants need?", "じゃあ、しょくぶつには なにが ひつよう？", [
       ["Plants need sunlight to grow.", "しょくぶつが そだつには ひかりが ひつよう。", "Sunlight! Now I understand.", "ひかり！ やっと わかった。"],
       ["They need sunlight and water to grow.", "そだつには ひかりと みずが ひつよう。", "Sunlight and water! Now I understand.", "ひかりと みず！ やっと わかった。"],
     ]),
@@ -660,8 +660,8 @@ export const WORLD_23: LessonRolePlay[] = [
       ["The purpose of our experiment was to test music and plants.", "じっけんの もくてきは、おんがくと しょくぶつを ためす こと だったよ。", "A great purpose!", "すてきな もくてき！"],
     ]),
     T("What did you predict?", "どう よそうしたの？", [
-      ["We predicted the music plant would grow taller.", "おんがくの しょくぶつの ほうが たかく なると よそうしたよ。", "Me too! I predicted that, too.", "ぼくも！ おなじ よそう だった。"],
-      ["We predicted plants like music.", "しょくぶつは おんがくが すきだと よそうしたよ。", "Me too! I predicted that, too.", "ぼくも！ おなじ よそう だった。"],
+      ["We predicted the music plant would grow taller.", "おんがくの しょくぶつの ほうが たかく なると よそうしたよ。", "I predicted that, too!", "ぼくも おなじ よそう だった！"],
+      ["We predicted plants like music.", "しょくぶつは おんがくが すきだと よそうしたよ。", "I predicted that, too!", "ぼくも おなじ よそう だった！"],
     ]),
     T("And the result?", "それで、けっかは？", [
       ["The music plant was one centimeter taller.", "おんがくの しょくぶつが 1センチメートル たかかったよ。", "One centimeter taller!", "1センチ たかい！"],
@@ -687,7 +687,7 @@ export const WORLD_23: LessonRolePlay[] = [
       ["Wood, I think! It's so dusty.", "き だと おもう！ すごく ほこりっぽい。", "Yes! There's something inside.", "そう！ なかに なにか あるよ。"],
     ]),
     T("Look! An old notebook! It says the seed needs a cold winter. What should we do?", "みて！ ふるい ノート！ たねには さむい ふゆが ひつようって かいて ある。どう しよう？", [
-      ["Let's put it in the fridge!", "れいぞうこに いれよう！", "Good idea! Seeds need cold, not ice!", "いい かんがえ！ たねに いるのは さむさ。こおりじゃ ないよ！"],
+      ["Let's put the seed in the fridge!", "たねを れいぞうこに いれよう！", "Good idea! Seeds need cold, not ice!", "いい かんがえ！ たねに いるのは さむさ。こおりじゃ ないよ！"],
       ["Let's keep it somewhere cold.", "どこか さむい ところに おこう。", "Good idea! The fridge is perfect.", "いい かんがえ！ れいぞうこが ぴったり。"],
     ]),
     T("What do you predict?", "どう よそうする？", [
@@ -711,7 +711,7 @@ export const WORLD_23: LessonRolePlay[] = [
     ]),
     T("What did you predict?", "どう よそうしたの？", [
       ["We predicted it needed a cold winter.", "さむい ふゆが ひつようだと よそうしました。", "Because of the old notebook!", "ふるい ノートの おかげ だね！"],
-      ["We predicted it would wake up after the fridge.", "れいぞうこの あとで めを さますと よそうしました。", "The fridge! What a fun idea!", "れいぞうこ！ おもしろい アイデア！"],
+      ["We predicted it would wake up after two weeks in the fridge.", "れいぞうこに 2しゅうかん いれたら めを さますと よそうしました。", "The fridge! What a fun idea!", "れいぞうこ！ おもしろい アイデア！"],
     ]),
     T("So what did the seed need?", "それで、たねには なにが ひつよう だったの？", [
       ["The seed needed a cold winter, water and warm air.", "たねには さむい ふゆと、みずと、あたたかい くうきが ひつよう でした。", "So that's the secret!", "それが ひみつ だったんだね！"],
@@ -722,8 +722,8 @@ export const WORLD_23: LessonRolePlay[] = [
       ["We found out something amazing! It's waking up!", "すごい ことが わかったね！ めを さましてる！", "Yes! It's awake at last!", "うん！ やっと めを さましたね！"],
     ]),
     T("Wait, there's something on the first leaf. What is it?", "まって、さいしょの はっぱに なにか ついてる。なにかな？", [
-      ["It's a silver ticket!", "ぎんいろの きっぷだ！", "A silver ticket! It says Cloudtop Railway!", "ぎんいろの きっぷ！「くものうえ てつどう」って かいて ある！"],
-      ["It's a ticket! It says Cloudtop Railway.", "きっぷだ！「くものうえ てつどう」って かいて ある。", "Cloudtop Railway! The station is on the roof!", "くものうえ てつどう！ えきは やねの うえ だって！"],
+      ["It's a silver ticket!", "ぎんいろの きっぷだ！", "A silver ticket! It says Cloudtop Railway!", "ぎんいろの きっぷ！「くもの うえの てつどう」って かいて ある！"],
+      ["It's a ticket! It says Cloudtop Railway.", "きっぷだ！「くもの うえの てつどう」って かいて ある。", "Cloudtop Railway! The station is on the roof!", "くもの うえの てつどう！ えきは やねの うえ だって！"],
     ]),
   ], ["This was the best science fair ever!", "さいこうの かがくフェア だったね！"]),
 ];

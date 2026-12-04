@@ -23,7 +23,7 @@ export const WORLD_25: LessonRolePlay[] = [
     ]),
     T("Shine your light on the walls. What can you see?", "かべを てらして みて。なにが みえる？", [
       ["I can see big rocks!", "おおきな いわが みえる！", "Big rocks! Be careful!", "おおきな いわ！ きを つけてね！"],
-      ["I can see an old painting!", "ふるい えが みえる！", "A painting? It looks very old!", "え？ すごく ふるそう！"],
+      ["I can see an old painting!", "ふるい えが みえる！", "A painting? It looks very old!", "えが あるの？ すごく ふるそう！"],
       ["I can see 〇〇!", "〇〇 が みえる！", "Wow! This cave is full of surprises!", "わあ！ この どうくつは びっくりが いっぱい！"],
     ]),
     T("Oh no! My flashlight is getting weak. What should we do?", "あっ、たいへん！ ぼくの かいちゅうでんとうが くらく なって きた。どう しよう？", [
@@ -108,11 +108,11 @@ export const WORLD_25: LessonRolePlay[] = [
       ["There are two tunnels near the entrance.", "いりぐちの ちかくに トンネルが 2つ あるよ。", "Two tunnels. I'm drawing them now.", "トンネルが 2つ。いま かいてるよ。"],
       ["There are two tunnels. One is on the left!", "トンネルが 2つ あるよ。1つは ひだりに ある！", "Two tunnels. I'm drawing them now.", "トンネルが 2つ。いま かいてるよ。"],
     ]),
-    T("Which tunnel goes to the Great Hall?", "どっちの トンネルが ひろまに つづいてる？", [
+    T("Which tunnel goes to the lake?", "どっちの トンネルが みずうみに つづいてる？", [
       ["The left one, I think.", "ひだりの ほう だと おもう。", "The left one. Got it!", "ひだりの ほう だね。わかった！"],
       ["Take the left one!", "ひだりの ほうに すすんで！", "The left one. OK!", "ひだりの ほう だね。よし！"],
     ]),
-    T("Then how do we get to the Great Hall?", "それから、ひろまには どう いけば いい？", [
+    T("Then how do we get to the lake?", "それから、みずうみには どう いけば いい？", [
       ["Go straight, and turn left at the big rock.", "まっすぐ すすんで、おおきな いわの ところで ひだりに まがって。", "Straight, then left at the big rock. OK!", "まっすぐ、それから おおきな いわで ひだり。わかった！"],
       ["Go straight. Then turn left at the big rock.", "まっすぐ すすんで。それから おおきな いわの ところで ひだりに まがって。", "Left at the big rock. Got it!", "おおきな いわで ひだり だね。わかった！"],
     ]),
@@ -149,7 +149,7 @@ export const WORLD_25: LessonRolePlay[] = [
     ]),
     T("One more! Drip, drip, drip. What's that sound? Guess!", "もう 1つ！ ポタ、ポタ、ポタ。あれは なんの おと？ あてて みて！", [
       ["It might be water. It's dripping from the ceiling.", "みず かもしれない。てんじょうから たれてるんだ。", "I think so, too! Look, the rocks are wet.", "わたしも そう おもう！ みて、いわが ぬれてる。"],
-      ["It might be rain. It's raining outside!", "あめ かもしれない。そとで あめが ふってるんだ！", "Maybe! Look, the rocks are wet.", "そうかも！ みて、いわが ぬれてる。"],
+      ["It might be rain. Maybe it's raining outside!", "あめ かもしれない。そとで あめが ふってるのかも！", "Maybe! Look, the rocks are wet.", "そうかも！ みて、いわが ぬれてる。"],
     ]),
   ], ["You're a great sound detective! Let's listen for more sounds.", "きみは すごい おとの たんていだね！ もっと おとを さがそう。"]),
 
@@ -162,7 +162,7 @@ export const WORLD_25: LessonRolePlay[] = [
       ["Why do you think so?", "どうして そう おもうの？", "Good question! Let's look at it closely first.", "いい しつもん！ まず よく みて みよう。"],
       ["Me too! It looks like a key.", "わたしも！ かぎみたいに みえる。", "Let's look at it closely.", "よく みて みよう。"],
     ]),
-    T("Look closely. Why do you think it's a key?", "よく みて。どうして かぎ だと おもう？", [
+    T("Why do you think it's a key?", "どうして かぎ だと おもう？", [
       ["Because it has a round top and little teeth.", "うえが まるくて、ちいさな ギザギザが あるから。", "Yes, those little teeth! Keys have teeth like that.", "うん、その ちいさな ギザギザ！ かぎには そういう ギザギザが あるよね。"],
       ["Because it looks like my house key!", "うちの かぎに にてるから！", "Your house key? It does look like one!", "きみの いえの かぎ？ ほんとに にてるね！"],
     ]),
@@ -255,11 +255,11 @@ export const WORLD_25: LessonRolePlay[] = [
       ["Look at these footprints. Someone was here.", "この あしあとを みて。だれかが ここに いたんだ。", "Footprints! And they're wet.", "あしあと！ それに ぬれてる。"],
       ["Look! There are footprints on the floor!", "みて！ ゆかに あしあとが ある！", "Footprints! And they're wet.", "あしあと！ それに ぬれてる。"],
     ]),
-    T("They're wet, so they're new. Ask me a question about them!", "ぬれてるから、あたらしい あしあとだね。あしあとの こと、なにか きいて！", [
+    T("So they're new! Ask me a question about them!", "だから、あたらしい あしあとだね。あしあとの こと、なにか きいて！", [
       ["Whose footprints are they?", "これは だれの あしあと？", "Good question! Let's think.", "いい しつもん！ かんがえて みよう。"],
       ["Are they big or small?", "おおきい？ ちいさい？", "Look! They're tiny!", "みて！ とても ちいさいよ！"],
     ]),
-    T("There's fresh dirt next to them. Who do you think it was?", "その よこに ほったばかりの つちが あるよ。だれ だと おもう？", [
+    T("There's fresh dirt next to them. Whose footprints do you think they are?", "その よこに ほったばかりの つちが あるよ。だれの あしあと だと おもう？", [
       ["They might be Mr. Mole's.", "モグラさんの かもしれない。", "Maybe! Or somebody else's.", "そうかも！ それとも ほかの だれかの かな。"],
       ["They might be Mr. Mole's. He loves digging!", "モグラさんの かもしれない。あなほりが だいすき だもん！", "Maybe! Or somebody else's.", "そうかも！ それとも ほかの だれかの かな。"],
     ]),
@@ -333,7 +333,7 @@ export const WORLD_25: LessonRolePlay[] = [
       ["What did you see?", "なにを みたの？", "A black bird! It had something shiny.", "くろい とり！ なにか ぴかぴかの ものを もってた。"],
       ["Really? What was it?", "ほんと？ なんだったの？", "A black bird! It had something shiny.", "くろい とり！ なにか ぴかぴかの ものを もってた。"],
     ]),
-    T("Black birds are crows. Ask me one more question!", "くろい とりは カラスだよ。もう 1つ しつもんして！", [
+    T("That black bird might be a crow! Ask me one more question!", "その くろい とりは カラス かもしれないね！ もう 1つ しつもんして！", [
       ["Do you know where Cora is?", "コーラが どこに いるか しってる？", "Sorry, I don't know. Maybe she's by the lake.", "ごめんね、しらないの。みずうみの そばかも。"],
       ["Do you know where the crow is?", "その カラスが どこに いるか しってる？", "Sorry, I don't know. Maybe she's by the lake.", "ごめんね、しらないの。みずうみの そばかも。"],
     ]),
@@ -389,7 +389,7 @@ export const WORLD_25: LessonRolePlay[] = [
     ]),
     T("Am I right? Tell me!", "あたり？ おしえて！", [
       ["Yes! That's right!", "うん！ あたり！", "Yay! I'm so happy!", "やった！ すごく うれしい！"],
-      ["No! Try again!", "ちがう！ もう いちど！", "Oh no! OK, I give up.", "えー！ わかった、こうさん。"],
+      ["Yes! You're so smart!", "うん！ すごく かしこいね！", "Yay! I'm so happy!", "やった！ すごく うれしい！"],
     ]),
     T("I love riddles! Do you want to make more riddles with me?", "なぞなぞ だいすき！ ぼくと もっと なぞなぞを つくらない？", [
       ["Yes! Let's make lots of riddles!", "うん！ なぞなぞを たくさん つくろう！", "Hooray! Let's write them down!", "やったー！ かいて おこう！"],
@@ -449,8 +449,8 @@ export const WORLD_25: LessonRolePlay[] = [
       ["It's yellow. You peel it, and you eat it.", "きいろいよ。かわを むいて たべるよ。", "Yellow? Is it a lemon?", "きいろい？ レモン かな？"],
     ]),
     T("Am I right? What is it?", "あたり？ なに？", [
-      ["No! It's a banana!", "ちがう！ バナナ だよ！", "A banana! Oh, that was easy!", "バナナ！ あ、かんたん だったね！"],
-      ["Good try! But it's a banana.", "おしい！ でも バナナ だよ。", "A banana! Oh, that was easy!", "バナナ！ あ、かんたん だったね！"],
+      ["No! It's a banana!", "ちがう！ バナナ だよ！", "A banana! Oh, of course!", "バナナ！ あ、そうか！"],
+      ["Good try! But it's a banana.", "おしい！ でも バナナ だよ。", "A banana! Oh, of course!", "バナナ！ あ、そうか！"],
     ]),
     T("Easy riddles are fun, but contest riddles must be hard. How can we make one?", "かんたんな なぞなぞも たのしいけど、たいかいの なぞなぞは むずかしく なくちゃ。どう やって つくる？", [
       ["First, think of an answer. Then, write three hints.", "まず、こたえを きめる。それから、ヒントを 3つ かく。", "Good idea! Let's try it.", "いい かんがえ！ やって みよう。"],
@@ -621,7 +621,7 @@ export const WORLD_25: LessonRolePlay[] = [
       ["No. It can't be Ken.", "ちがう。ケンの はずが ない。", "Right! What about the cat?", "そうだね！ ネコは どう？"],
       ["No, it isn't. He was painting!", "ちがうよ。えを かいてたんだ！", "Right! What about the cat?", "そうだね！ ネコは どう？"],
     ]),
-    T("The cat was asleep all day. Was it the cat?", "ネコは 1にちじゅう ねむってたよ。ネコ だった？", [
+    T("It was asleep all day. Was it the cat?", "1にちじゅう ねむってたよ。ネコ だった？", [
       ["No. It can't be the cat, either.", "ちがう。ネコの はずも ない。", "Right! So, who is left?", "そうだね！ じゃあ、のこってるのは だれ？"],
       ["No, it wasn't. It was sleeping!", "ちがうよ。ねむってたもん！", "Right! So, who is left?", "そうだね！ じゃあ、のこってるのは だれ？"],
     ]),
@@ -656,7 +656,7 @@ export const WORLD_25: LessonRolePlay[] = [
       ["She has two left shoes!", "ひだりの くつを 2つ はいてる！", "Yes! That's four strange things!", "そう！ これで へんな ところ 4つ！"],
       ["Her shoes are the same! Two left shoes!", "くつが おなじ！ どっちも ひだりの くつ！", "Yes! That's four strange things!", "そう！ これで へんな ところ 4つ！"],
     ]),
-  ], ["You said where and what. You're a great picture detective!", "どこに なにが あるか いえたね。きみは すごい え の たんていだね！"]),
+  ], ["You said where and what. You're a great picture detective!", "どこに なにが あるか いえたね。きみは すごい えの たんていだね！"]),
 
   L(748, "haru", [
     T("Let's make a mystery story together! How does it start?", "いっしょに ミステリーの おはなしを つくろう！ どう はじまる？", [
