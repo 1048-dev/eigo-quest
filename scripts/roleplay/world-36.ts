@@ -1,8 +1,8 @@
 /**
  * run20 A: ワールド36（L1051〜1080・しんかいの みやこ）の ロールプレイ台本。
- * 小6（4〜6 ターン）。ほとんど 5 ターン、
- * ふりかえり・はっぴょう・ワールドの おわりの L1055・L1060・L1065・L1070・L1075・L1079・L1080 と、
- * 目標の「A ― B」を 2くみ こうたいで いう L1051 は 6 ターン。
+ * 小6（4〜6 ターン）。5 ターン 15・6 ターン 15。
+ * ふりかえり・はっぴょう・ワールドの おわりの レッスンと、L1066〜1080 の しつもん・はっぴょうの レッスン
+ * （目標の「A ― B」の りょうほうを 子どもが いう ため「Now let's switch!」を はさむ）は 6 ターン。
  * 相手の セリフの あとに 子どもが こたえ、相手は その こたえに 反応する。
  * 日本語は ひらがな・カタカナ だけ（ワールド1〜22 と そろえる）。
  */
@@ -19,8 +19,8 @@ export const WORLD_36: LessonRolePlay[] = [
       ["Yes. Sunlight can't reach this deep. This is the place where light never reaches.", "うん。ひの ひかりは こんなに ふかくまで とどかない。ここは ひかりが けっして とどかない ばしょ なんだ。", "You know a lot! There's no sunlight at all down here.", "よく しってるね！ ここには ひの ひかりが まったく ないの。"],
     ]),
     T("Look down! Can you see the soft blue lights? We're here! Welcome to Deep Sea City!", "したを みて！ やさしい あおい ひかりが みえる？ ついたよ！ しんかいの みやこへ ようこそ！", [
-      ["Wow, it's like a city of glass!", "わあ、ガラスの まち みたい！", "Yes! The domes are full of air, so you can breathe inside.", "そう！ ドームの なかは くうきで いっぱい だから、いきが できるのよ。"],
-      ["Thank you! Wow, it's like a city of glass!", "ありがとう！ わあ、ガラスの まち みたい！", "You're welcome! You can breathe inside the domes, too.", "どういたしまして！ ドームの なかでは いきも できるのよ。"],
+      ["Yes! Wow, it's like a city of glass!", "うん！ わあ、ガラスの まち みたい！", "Yes! The domes are full of air, so you can breathe inside.", "そう！ ドームの なかは くうきで いっぱい だから、いきが できるのよ。"],
+      ["Yes, I can! Thank you! It's like a city of glass!", "うん、みえる！ ありがとう！ ガラスの まち みたい！", "You're welcome! You can breathe inside the domes, too.", "どういたしまして！ ドームの なかでは いきも できるのよ。"],
     ]),
     T("You came all the way from the surface! What did you see there?", "うみの うえから ずっと きたのね！ そこで なにを みたの？", [
       ["I saw blue water and lots of little fish.", "あおい みずと ちいさな さかなを たくさん みたよ。", "The sunny sea! I've never seen it. Lucky you!", "ひの あたる うみ！ わたし、みた ことが ないの。いいなあ！"],
@@ -376,7 +376,7 @@ export const WORLD_36: LessonRolePlay[] = [
   L(1066, "riko", [
     T("Let's pretend I'm Dr. Vale. Welcome to the stage of the Great Dome! Let's practice your opening. How will you start?", "わたしは ヴェイルはかせって ことに しよう。だいドームの ステージへ ようこそ！ はっぴょうの はじめを れんしゅう しましょう。どう やって はじめる？", [
       ["Good morning, everyone. Have you ever seen a fish that glows?", "みなさん、おはよう ございます。ひかる さかなを みた ことは ありますか？", "Yes, in the aquarium hall! Tell us more!", "ええ、すいぞくかんの ホールで！ もっと きかせて！"],
-      ["Good morning, everyone. Have you ever seen a fish that glows? I have!", "みなさん、おはよう ございます。ひかる さかなを みた ことは ありますか？ わたしは あります！", "Me too! What a fun start!", "わたしも！ たのしい はじまりね！"],
+      ["Good morning, everyone. Have you ever seen a fish that glows? I saw one in the aquarium hall!", "みなさん、おはよう ございます。ひかる さかなを みた ことは ありますか？ わたしは すいぞくかんの ホールで みました！", "Me too! What a fun start!", "わたしも！ たのしい はじまりね！"],
     ]),
     T("Now, what's your topic?", "では、テーマは なに？", [
       ["Today, I'd like to talk about the deep sea.", "きょうは しんかいに ついて はなしたいと おもいます。", "The deep sea! Wonderful.", "しんかい！ すてきね。"],
@@ -459,11 +459,15 @@ export const WORLD_36: LessonRolePlay[] = [
       ["Because much of the deep sea has never been explored.", "しんかいの おおくは まだ だれも しらべた ことが ない から。", "Wow, that's true! There's so much to find.", "わあ、ほんとうだ！ みつける ものが たくさん あるね。"],
       ["Because there may be more glowing animals out there!", "まだ しらない ひかる いきものが いるかも しれない から！", "Maybe! I want to meet them, too.", "そうかもね！ ぼくも あって みたいな。"],
     ]),
-    T("Now let's switch! You're Lumi, and I'm a speaker. How should I end my talk?", "こんどは こうたい！ きみが ルミで、ぼくが はっぴょうする ひと。はっぴょうは どう やって おわれば いい？", [
+    T("Now let's switch! You're Lumi, and I'm a speaker. I just finished my talk. Ask me a question!", "こんどは こうたい！ きみが ルミで、ぼくが はっぴょうした ひと。いま はっぴょうが おわったよ。ぼくに しつもん して！", [
+      ["What do you want your listeners to remember?", "きく ひとに なにを おぼえて いて ほしい？", "That light is very important in the dark!", "くらやみでは ひかりが とても たいせつ だって こと！"],
+      ["Nice talk! What do you want your listeners to remember?", "いい はっぴょう だったね！ きく ひとに なにを おぼえて いて ほしい？", "Thanks! That the deep sea is full of surprises!", "ありがとう！ しんかいは おどろきで いっぱい だって こと！"],
+    ]),
+    T("But my ending was a bit sudden. How should I end my talk?", "でも おわりかたが ちょっと とつぜん だったんだ。はっぴょうは どう やって おわれば いい？", [
       ["Say your main point again and add a message.", "いちばん だいじな ことを もう いちど いって、メッセージを そえてね。", "Got it! Main point, then a message.", "わかった！ だいじな こと、それから メッセージ だね。"],
       ["Say your main point again and add a message. You can do it!", "いちばん だいじな ことを もう いちど いって、メッセージを そえてね。きみなら できるよ！", "Thanks! I'll try it right now.", "ありがとう！ いますぐ やって みるね。"],
     ]),
-  ], ["What a great ending! Your listeners will remember it.", "すてきな おわりかた！ きく ひとも きっと おぼえて いるよ。"]),
+  ],["What a great ending! Your listeners will remember it.", "すてきな おわりかた！ きく ひとも きっと おぼえて いるよ。"]),
 
   L(1070, "riko", [
     T("Let's pretend I'm Mr. Oswin. It's rehearsal day, young one! What's your plan for a good talk?", "わたしは オズウィンさんって ことに しよう。きょうは リハーサルの ひ じゃよ、わかいの！ いい はっぴょうに する ための さくせんは？", [
@@ -491,5 +495,272 @@ export const WORLD_36: LessonRolePlay[] = [
       ["You spoke clearly, but try to speak a little louder. And look at the audience and smile.", "はっきり はなせて いたけど、もう すこし おおきな こえで はなして みて。それから、きいて いる ひとを みて、にっこり わらってね。", "Thank you! Louder, and a big smile!", "ありがとう！ おおきな こえと、にっこり えがおね！"],
     ]),
   ], ["Look! The Lamp of Knowledge is glowing! It's the fourth pearl!", "みて！ ちしきの ランプが ひかってる！ 4つめの しんじゅよ！"]),
-// PART3
+
+  L(1071, "kiko", [
+    T("Let's pretend I'm Lumi. I listened to your talk! I have a question. Why is it so dark here?", "わたしは ルミって ことに しよう。はっぴょう きいたよ！ しつもんが あるの。ここは どうして こんなに くらいの？", [
+      ["That's a great question. Let me explain. That's because sunlight only reaches about 200 meters.", "いい しつもん だね。せつめい するね。ひの ひかりは 200メートルくらい までしか とどかない から だよ。", "Only 200 meters? Wow, we're much deeper than that!", "200メートル だけ？ わあ、ここは もっと ずっと ふかいね！"],
+      ["That's because sunlight only reaches about 200 meters.", "ひの ひかりは 200メートルくらい までしか とどかない から だよ。", "I see! That's not very deep.", "なるほど！ それって あまり ふかく ないね。"],
+    ]),
+    T("How deep are we now?", "いま どのくらいの ふかさに いるの？", [
+      ["We're at 3,800 meters.", "3800メートルの ところに いるよ。", "Wow! That's so deep!", "わあ！ すごく ふかい！"],
+      ["We're at 3,800 meters, so it's completely dark.", "3800メートルの ところに いるから、まっくら なんだ。", "No wonder I need my lights!", "だから わたしには ライトが いるのね！"],
+    ]),
+    T("Where did you find that?", "それ、どこで しったの？", [
+      ["I found it in Dr. Vale's book.", "ヴェイルはかせの ほんで みつけたよ。", "A great source! She's an expert.", "いい じょうほうげん！ はかせは せんもんか だもんね。"],
+      ["In a book at the Coral Library.", "サンゴとしょかんの ほんで。", "Good! You remembered your source.", "いいね！ じょうほうげんを おぼえて いたね。"],
+    ]),
+    T("So is there no sunlight at all down here?", "じゃあ、ここには ひの ひかりが ぜんぜん ないの？", [
+      ["No, there isn't. Below about 1,000 meters, it's completely dark. Does that answer your question?", "うん、ないよ。1000メートルより ふかい ところは まっくら なんだ。いまので しつもんの こたえに なった？", "Yes, thank you! That's why I glow.", "うん、ありがとう！ だから わたしは ひかるのね。"],
+      ["No, none at all. That's why many animals here make their own light.", "うん、ぜんぜん ない。だから ここの いきものの おおくは じぶんで ひかりを つくるんだ。", "Like me! My blue spots are my own light.", "わたし みたいに！ わたしの あおい てんは じぶんの ひかり なの。"],
+    ]),
+    T("Now let's switch! You're Lumi, and I'm the speaker. Does anyone have a question?", "こんどは こうたい！ きみが ルミで、わたしが はっぴょうする ひと。だれか しつもんは ありますか？", [
+      ["Yes! Why is it so dark here?", "はい！ ここは どうして こんなに くらいの？", "That's a great question. Most sunlight stops at about 200 meters.", "いい しつもんね。ひの ひかりは ほとんど 200メートルくらいで とまって しまうの。"],
+      ["Yes, me! I can't see anything outside. Why is it so dark here?", "はい、わたし！ そとが なにも みえないよ。ここは どうして こんなに くらいの？", "That's a great question. Let me explain. Sunlight can't reach this deep.", "いい しつもんね。せつめい するわ。ひの ひかりは こんなに ふかくまで とどかないの。"],
+    ]),
+    T("Does that answer your question?", "いまので しつもんの こたえに なった？", [
+      ["Yes, thank you!", "うん、ありがとう！", "You're welcome! Thanks for asking.", "どういたしまして！ しつもん して くれて ありがとう。"],
+      ["Yes, thank you! That was a really clear answer.", "うん、ありがとう！ とても わかりやすい こたえ だったよ。", "I'm glad! Questions help everyone learn.", "よかった！ しつもんは みんなの まなびに なるね。"],
+    ]),
+  ], ["Great answers! You explained it so clearly.", "すてきな こたえ！ とても わかりやすく せつめい できたね。"]),
+
+  L(1072, "birimo", [
+    T("Let's pretend I'm Dr. Vale. I have a question for you. How cold is the water outside the dome?", "ぼくは ヴェイルはかせって ことに しよう。きみに しつもんが あるの。ドームの そとの みずは どのくらい つめたい？", [
+      ["I'm not sure, but I think the water is about four degrees.", "よく わからないけど、みずは 4どくらい だと おもう。", "Good guess! Being honest is important.", "いい よそう！ しょうじきに いうのは たいせつよ。"],
+      ["Hmm, I'm not sure, but I think the water is about four degrees. It's very cold!", "うーん、よく わからないけど、みずは 4どくらい だと おもう。すごく つめたいよ！", "Thank you for being honest!", "しょうじきに いって くれて ありがとう！"],
+    ]),
+    T("Why do you think so?", "どうして そう おもうの？", [
+      ["Because sunlight can't reach this deep, so nothing warms the water.", "ひの ひかりが こんなに ふかくまで とどかないから、みずを あたためる ものが ないんだ。", "That makes sense!", "なるほどね！"],
+      ["Because the sun can't warm the water down here.", "ここでは たいようが みずを あたためられない から。", "Good thinking!", "いい かんがえね！"],
+    ]),
+    T("Should we check your guess?", "きみの よそうを たしかめて みる？", [
+      ["Yes. Can you check that for us?", "うん。それ、たしかめて もらえる？", "Sure. Let me look at my notes.", "もちろん。わたしの ノートを みて みるわね。"],
+      ["Yes, please! Can you check that for us?", "うん、おねがい！ それ、たしかめて もらえる？", "Of course! One moment, please.", "もちろん！ ちょっと まってね。"],
+    ]),
+    T("I checked. Deep water is very cold, about 2 to 4 degrees. So how cold is the water outside the dome?", "たしかめたわ。ふかい うみの みずは とても つめたくて、2どから 4どくらい。じゃあ、ドームの そとの みずは どのくらい つめたい？", [
+      ["It's very cold, about 2 to 4 degrees.", "とても つめたくて、2どから 4どくらい。", "Correct! So your guess was right!", "せいかい！ きみの よそうは あたって いたわね！"],
+      ["It's very cold, about 2 to 4 degrees. My guess was right!", "とても つめたくて、2どから 4どくらい。ぼくの よそう、あたってた！", "Yes! Nice job!", "そう！ よく できました！"],
+    ]),
+    T("Now let's switch! I'm Birimo again, and I'm a visitor. You're my guide. Ask me a question!", "こんどは こうたい！ ぼくは ビリモに もどって、けんがくに きた ひと。きみが あんない する ひと。ぼくに しつもん して！", [
+      ["How cold is the water outside the dome?", "ドームの そとの みずは どのくらい つめたい？", "Hmm, I'm not sure, but I think it's very cold.", "うーん、よく わからないけど、すごく つめたいと おもう。"],
+      ["Here's a question. How cold is the water outside the dome?", "しつもん です。ドームの そとの みずは どのくらい つめたい？", "Brrr! I'm not sure, but I think it's about four degrees.", "ぶるぶる！ よく わからないけど、4どくらい だと おもう。"],
+    ]),
+    T("Can you check that for us?", "それ、たしかめて もらえる？", [
+      ["Sure. Let's ask Dr. Vale.", "いいよ。ヴェイルはかせに きいて みよう。", "Good idea! She knows a lot about the deep sea.", "いい かんがえ！ はかせは しんかいの ことを よく しってるもんね。"],
+      ["Sure. Let's ask Dr. Vale. Then I'll add the fact to my notes.", "いいよ。ヴェイルはかせに きいて みよう。それから その じじつを ノートに かきたすね。", "Great! And write down where you found it!", "いいね！ どこで しったかも かいておいてね！"],
+    ]),
+  ], ["You were honest, and you checked your facts. Wonderful!", "しょうじきに いえて、じじつも たしかめられたね。すばらしい！"]),
+
+  L(1073, "haru", [
+    T("Let's pretend I'm Lumi. That's the end of my talk about giant squid. Does anyone want to ask something?", "ぼくは ルミって ことに しよう。ダイオウイカの はっぴょうは これで おしまい。だれか しつもん したい ひと いる？", [
+      ["Yes! I have a question about the giant squid.", "はい！ ダイオウイカに ついて しつもんが あります。", "Sure! What's your question?", "どうぞ！ しつもんは なに？"],
+      ["Yes! I have a question about the giant squid. It's about its eyes.", "はい！ ダイオウイカに ついて しつもんが あります。めの ことです。", "The eyes! Go ahead.", "め だね！ どうぞ。"],
+    ]),
+    T("What would you like to ask?", "なにを ききたい？", [
+      ["How big are its eyes?", "めは どのくらい おおきいの？", "They're as big as dinner plates, about 27 centimeters.", "おおきな おさらくらい。やく 27センチ だよ。"],
+      ["How big are the giant squid's eyes?", "ダイオウイカの めは どのくらい おおきいの？", "As big as dinner plates! About 27 centimeters.", "おおきな おさらくらい！ やく 27センチ だよ。"],
+    ]),
+    T("What else do you want to know?", "ほかに なにを しりたい？", [
+      ["I have a follow-up question. Which are bigger, males or females?", "もう 1つ しつもんが あります。オスと メス、どちらが おおきいの？", "Females are bigger!", "メスの ほうが おおきいよ！"],
+      ["Which are bigger, males or females?", "オスと メス、どちらが おおきいの？", "Females are bigger. They can be about 12 to 13 meters long!", "メスの ほうが おおきいよ。12から 13メートルくらいに なる ことも あるんだ！"],
+    ]),
+    T("Why do you think its eyes are so big?", "どうして めが そんなに おおきいと おもう？", [
+      ["I think big eyes help it catch tiny bits of light in the dark.", "おおきな めだと、くらやみの なかの ちいさな ひかりを とらえやすいと おもう。", "Great idea! Light is very important down here.", "いい かんがえ！ ここでは ひかりが とても たいせつ だもんね。"],
+      ["Because it's very dark, and big eyes can catch more light.", "とても くらいから、おおきな めの ほうが ひかりを たくさん とらえられる から。", "That makes sense!", "なるほど！"],
+    ]),
+    T("Now let's switch! You're Lumi, and I'll ask. How big are its eyes?", "こんどは こうたい！ きみが ルミで、ぼくが しつもん するね。めは どのくらい おおきいの？", [
+      ["They're as big as dinner plates, about 27 centimeters.", "おおきな おさらくらい。やく 27センチ だよ。", "Wow! Bigger than my face!", "わあ！ ぼくの かおより おおきい！"],
+      ["They're as big as dinner plates, about 27 centimeters. That's huge!", "おおきな おさらくらい。やく 27センチ だよ。すごく おおきいよね！", "Huge! I can't believe it!", "すごく おおきい！ しんじられない！"],
+    ]),
+    T("I have a follow-up question. Which are bigger, males or females?", "もう 1つ しつもん。オスと メス、どちらが おおきいの？", [
+      ["Females are bigger.", "メスの ほうが おおきいよ。", "Wow! I didn't know that.", "わあ！ しらなかった。"],
+      ["Females are bigger. The biggest ones are about 12 to 13 meters long.", "メスの ほうが おおきいよ。いちばん おおきい ものは 12から 13メートルくらい。", "That's as long as a bus!", "バスと おなじくらいの ながさ だね！"],
+    ]),
+  ], ["Great questions! Follow-up questions make talks more fun.", "すてきな しつもん！ もう 1つ ふかく きくと はっぴょうが もっと たのしく なるね。"]),
+
+  L(1074, "riko", [
+    T("Let's pretend I'm Mr. Oswin. Here's a hard question, young one. Do lanternfish sleep, too?", "わたしは オズウィンさんって ことに しよう。むずかしい しつもん じゃよ、わかいの。ハダカイワシも ねむるのかな？", [
+      ["I don't know yet. I'll look it up and tell you later.", "まだ わからない。しらべて あとで おしえるね。", "Ho ho! An honest answer. Good!", "ほっほっ！ しょうじきな こたえじゃ。よろしい！"],
+      ["Hmm, I don't know yet. But I'll find out!", "うーん、まだ わからない。でも しらべて みる！", "Ho ho! That's the spirit!", "ほっほっ！ その いきじゃ！"],
+    ]),
+    T("Where will you look?", "どこで しらべるのかな？", [
+      ["In the encyclopedia at the Coral Library.", "サンゴとしょかんの ひゃっかじてんで。", "A good choice! It's full of facts.", "いい えらびじゃ！ じじつが いっぱい のって おる。"],
+      ["I'll look in a book at the Coral Library, because good books are checked carefully.", "サンゴとしょかんの ほんで しらべるよ。いい ほんは しっかり たしかめて ある から。", "Wise! Good books are good sources.", "かしこい！ いい ほんは いい じょうほうげんじゃ。"],
+      ["I'll ask Dr. Vale in an interview, because she's an expert.", "インタビューで ヴェイルはかせに きくよ。せんもんか だから。", "An expert! Good idea.", "せんもんかか！ いい かんがえじゃ。"],
+    ]),
+    T("Good. Off you go! ... Oh, you're back already!", "よろしい。いって おいで！ ……おや、もう もどって きたのか！", [
+      ["I looked it up! Scientists are still finding out.", "しらべたよ！ かがくしゃも まだ しらべて いる ところ なんだって。", "Really? So it's still a mystery!", "ほんとうかい？ では まだ なぞ なんじゃな！"],
+      ["I looked it up! According to the encyclopedia, scientists are still finding out.", "しらべたよ！ ひゃっかじてんに よると、かがくしゃも まだ しらべて いる ところ なんだって。", "Ho ho! You checked a good source.", "ほっほっ！ いい じょうほうげんを しらべたな。"],
+    ]),
+    T("What else did you find out?", "ほかに なにが わかったかな？", [
+      ["Many lanternfish swim up toward the surface at night to eat.", "ハダカイワシの おおくは よるに えさを たべに うみの うえの ほうへ およいで いくんだ。", "So they're busy at night!", "よるは いそがしい んじゃな！"],
+      ["They swim up at night to eat, and then they go back down.", "よるに えさを たべに うえへ およいで いって、それから また したへ もどるんだ。", "Up and down every night! Amazing!", "まいばん のぼったり おりたり！ すごいのう！"],
+    ]),
+    T("Now let's switch! You're Mr. Oswin, and I'm the researcher. Ask me a hard question!", "こんどは こうたい！ きみが オズウィンさんで、わたしが しらべる ひと。むずかしい しつもんを して！", [
+      ["Do lanternfish sleep, too?", "ハダカイワシも ねむるの？", "Hmm, I don't know yet. I'll look it up and tell you later.", "うーん、まだ わからない。しらべて あとで おしえるね。"],
+      ["Here's a hard one, young one. Do lanternfish sleep, too?", "むずかしいぞ、わかいの。ハダカイワシも ねむるのかな？", "I don't know yet. I'll go to the Coral Library!", "まだ わからない。サンゴとしょかんに いって くるね！"],
+    ]),
+    T("I'm back! I looked it up!", "もどったよ！ しらべたよ！", [
+      ["Really? What did you find out?", "ほんとう？ なにが わかったの？", "Lanternfish swim up at night to eat!", "ハダカイワシは よるに えさを たべに うえへ およいで いくの！"],
+      ["Really? What did you find out? Tell me!", "ほんとう？ なにが わかったの？ おしえて！", "Scientists are still finding out if they sleep!", "ねむるか どうかは、かがくしゃも まだ しらべて いる ところ なの！"],
+    ]),
+  ], ["Ho ho! You kept your promise. That's a true researcher!", "ほっほっ！ やくそくを まもったな。それでこそ ほんものの けんきゅうしゃじゃ！"]),
+
+  L(1075, "kiko", [
+    T("Let's pretend I'm Lumi. I just finished my talk about giant squid! You're the host. What do you say now?", "わたしは ルミって ことに しよう。ダイオウイカの はっぴょうが おわった ところ！ きみが しかいよ。なんて いう？", [
+      ["Thank you, Lumi! Does anyone have any questions?", "ルミ、ありがとう！ なにか しつもんは ありますか？", "Oh, look! Lots of hands are up!", "あっ、みて！ たくさん てが あがってる！"],
+      ["Does anyone have any questions?", "なにか しつもんは ありますか？", "Wow, so many hands!", "わあ、てが いっぱい！"],
+    ]),
+    T("Now I'm Kiko again, in the audience. I'd like to ask something. Me, please!", "ここからは キコに もどって、きく がわね。ききたい ことが あるの。はい、わたし！", [
+      ["Yes, Kiko. Go ahead.", "はい、キコ。どうぞ。", "Thank you. I have a question about the eyes.", "ありがとう。めに ついて しつもんが あります。"],
+      ["OK, Kiko. Go ahead. What's your question?", "では、キコ。どうぞ。しつもんは なんですか？", "Thank you. Why are the eyes so big?", "ありがとう。どうして めは あんなに おおきいの？"],
+    ]),
+    T("Lumi answered my question. Big eyes catch tiny bits of light! What do you say next, host?", "ルミが こたえて くれたわ。おおきな めは ちいさな ひかりを とらえるんだって！ しかいさん、つぎは なんて いう？", [
+      ["We have time for one more question.", "あと 1つ しつもんを うける じかんが あります。", "Me, please! I have one more!", "はい、わたし！ もう 1つ あるの！"],
+      ["Great answer! We have time for one more question.", "すてきな こたえ！ あと 1つ しつもんを うける じかんが あります。", "Me, please! Me!", "はい、わたし！ わたし！"],
+    ]),
+    T("Let's pretend I'm Lumi again. Thank you for hosting! What did you think of my talk?", "また ルミって ことに しよう。しかいを して くれて ありがとう！ わたしの はっぴょう、どう だった？", [
+      ["It was great because the facts were so surprising.", "じじつが すごく おどろく ことばかり だったから、すばらしかったよ。", "Thank you! I worked hard on those facts.", "ありがとう！ がんばって しらべたの。"],
+      ["I loved it because I learned about the giant squid's eyes.", "ダイオウイカの めの ことが わかったから、だいすき だったよ。", "I'm so happy! The eyes are my favorite part, too.", "うれしい！ めの ところは わたしも いちばん すきなの。"],
+    ]),
+    T("Now let's switch! You're in the audience, and I'm the host. We have time for one more question. Raise your hand!", "こんどは こうたい！ きみが きく がわで、わたしが しかい。あと 1つ しつもんを うける じかんが あります。てを あげてね！", [
+      ["Me, please!", "はい、わたし！", "I see your hand!", "てが みえたわ！"],
+      ["Me, please! I'd like to ask something.", "はい、わたし！ ききたい ことが あります。", "OK! I see your hand!", "わかった！ てが みえたわ！"],
+    ]),
+    T("Yes, you in the front! Go ahead.", "はい、まえの きみ！ どうぞ。", [
+      ["Thank you. I have a question about the eyes.", "ありがとう。めに ついて しつもんが あります。", "Good! Lumi, the eyes are your favorite part!", "いいわね！ ルミ、めの ところは あなたの いちばん すきな ところね！"],
+      ["Thank you. I have a question about the eyes. Why are they so big?", "ありがとう。めに ついて しつもんが あります。どうして あんなに おおきいの？", "Great question! Big eyes catch tiny bits of light.", "いい しつもん！ おおきな めは ちいさな ひかりを とらえるのよ。"],
+    ]),
+  ], ["Wonderful hosting! Look, Lumi's lamp is glowing. A fifth pearl! Only one more to go!", "すばらしい しかい！ みて、ルミの ランプが ひかってる。5つめの しんじゅ！ あと 1つ だけ！"]),
+
+  L(1076, "birimo", [
+    T("Let's pretend I'm Mr. Oswin. Here are two sources about giant squid, young one. What do they say?", "ぼくは オズウィンさんって ことに しよう。ダイオウイカに ついての しりょうが 2つ あるぞ、わかいの。なんと かいて あるかな？", [
+      ["Source A says the squid was 12 meters long, but source B says it was 13 meters long.", "しりょう A には イカは 12メートル、でも しりょう B には 13メートル って かいて あるよ。", "Hmm! They don't agree, do they?", "ふむ！ くいちがって おるのう。"],
+      ["They're different. Source A says the squid was 12 meters long, but source B says it was 13 meters long.", "ちがうよ。しりょう A には イカは 12メートル、でも しりょう B には 13メートル って かいて ある。", "Good eyes, young one! They disagree.", "よく きづいたな、わかいの！ くいちがって おる。"],
+    ]),
+    T("Which one should we believe, and why?", "どちらを しんじれば いいかな？ それは どうしてかな？", [
+      ["I'm not sure. Sources can disagree, so let's check more sources.", "よく わからない。しりょうは くいちがう ことが あるから、もっと しりょうを しらべよう。", "Wise! One source is not enough.", "かしこい！ しりょう 1つ だけでは たりんのじゃ。"],
+      ["Maybe both, because they might be about two different squid.", "どっちも かも。ちがう 2ひきの イカの ことかも しれない から。", "Ho ho! Good thinking!", "ほっほっ！ いい かんがえじゃ！"],
+    ]),
+    T("Here is source C. What does source C say?", "これが しりょう C じゃ。しりょう C には なんと かいて あるかな？", [
+      ["It says scientists are still finding out.", "かがくしゃも まだ しらべて いる ところ だって。", "Right! Not everything is known yet.", "そのとおり！ まだ ぜんぶは わかって おらんのじゃ。"],
+      ["It says scientists are still finding out. Most big ones are about 10 to 13 meters long.", "かがくしゃも まだ しらべて いる ところ だって。おおきい ものは たいてい 10から 13メートルくらい。", "Good reading, young one!", "よく よめたな、わかいの！"],
+    ]),
+    T("So what should good researchers do?", "では、いい けんきゅうしゃは どう すれば いいかな？", [
+      ["We should check more sources and write down where each number came from.", "もっと しりょうを しらべて、それぞれの かずが どこから きたか かいておく べきだよ。", "Ho ho! You sound just like me!", "ほっほっ！ まるで わしの ようじゃ！"],
+      ["We should check more sources.", "もっと しりょうを しらべる べきだよ。", "Exactly, young one!", "そのとおりじゃ、わかいの！"],
+    ]),
+    T("Now let's switch! You're Mr. Oswin, and I'm the reader. Source A says 12 meters, but source B says 13 meters!", "こんどは こうたい！ きみが オズウィンさんで、ぼくが よむ ひと。しりょう A は 12メートル、でも しりょう B は 13メートル！", [
+      ["Hmm! Which one is right?", "ふむ！ どちらが ただしいのかな？", "Maybe both! Let's check more sources.", "どっちも かも！ もっと しりょうを しらべよう。"],
+      ["Which one is right? Let's check more sources, young one!", "どちらが ただしいのかな？ もっと しりょうを しらべるのじゃ、わかいの！", "Ha ha! You sound just like Mr. Oswin!", "あはは！ ほんとうに オズウィンさん みたい！"],
+    ]),
+    T("Look! I found source C!", "みて！ しりょう C を みつけたよ！", [
+      ["What does source C say?", "しりょう C には なんと かいて あるかな？", "It says scientists are still finding out!", "かがくしゃも まだ しらべて いる ところ だって！"],
+      ["Good job! What does source C say?", "よく やった！ しりょう C には なんと かいて あるかな？", "Most big ones are about 10 to 13 meters long!", "おおきい ものは たいてい 10から 13メートルくらい だって！"],
+    ]),
+  ], ["Check your sources, young ones! You did it like true researchers.", "しりょうを たしかめるのじゃ、わかいの！ ほんものの けんきゅうしゃ みたいに できたね。"]),
+
+  L(1077, "haru", [
+    T("Let's pretend I'm Dr. Vale. Look at this photo. There's a plastic bag at the bottom of the trench! What do you think?", "ぼくは ヴェイルはかせって ことに しよう。この しゃしんを みて。かいこうの そこに ビニールぶくろが あるの！ どう おもう？", [
+      ["That's so sad. We need to protect the places where these animals live.", "すごく かなしい。この いきものたちが すむ ばしょを まもらなきゃ。", "I agree. The deep sea is their home.", "そうね。しんかいは かれらの いえ だもの。"],
+      ["No way! We need to protect the places where these animals live.", "うそ！ この いきものたちが すむ ばしょを まもらなきゃ。", "Yes. Plastic can travel a long way in the ocean.", "ええ。プラスチックは うみの なかを とおくまで ながれて いくのよ。"],
+    ]),
+    T("Why is that important?", "それは どうして たいせつ なの？", [
+      ["Because the animals can't live in a dirty ocean.", "うみが よごれると いきものが すめなく なる から。", "That's right.", "そのとおりね。"],
+      ["Because plastic can hurt the animals in the deep sea.", "プラスチックは しんかいの いきものを きずつける ことが ある から。", "Yes, sadly it can.", "ええ、ざんねん だけど そうなの。"],
+    ]),
+    T("But the deep sea is so far away. Do you have a question for me?", "でも、しんかいは とても とおいわ。わたしに なにか しつもんは ある？", [
+      ["Yes. What can kids do?", "うん。こどもには なにが できる？", "Lots of things! For example, we can use less plastic.", "たくさん あるわ！ たとえば、プラスチックを へらせるわね。"],
+      ["Yes! It's so far away. What can kids do?", "うん！ とても とおいよね。こどもには なにが できる？", "Good question! Small things can help.", "いい しつもん！ ちいさな ことでも やくに たつのよ。"],
+    ]),
+    T("What else can we do?", "ほかに なにが できる？", [
+      ["Let's share what we learned with our families.", "まなんだ ことを かぞくに つたえよう。", "Yes! Then more people will care.", "そう！ そう すれば たいせつに おもう ひとが ふえるわ。"],
+      ["We can pick up trash at the beach.", "うみべで ごみを ひろえるよ。", "Yes! Trash on the beach can go into the sea.", "そう！ うみべの ごみは うみに ながれて しまう ことが あるの。"],
+      ["We can 〇〇.", "〇〇 が できるよ。", "Great idea! Every little thing helps.", "いい かんがえ！ ちいさな ことが みんな やくに たつわ。"],
+    ]),
+    T("Now let's switch! You're Dr. Vale, and I'm a student. The deep sea is so far away. What can kids do?", "こんどは こうたい！ きみが ヴェイルはかせで、ぼくが せいと。しんかいは とても とおいよね。こどもには なにが できる？", [
+      ["We can use less plastic and bring our own bottles.", "プラスチックを へらして、じぶんの すいとうを もって いけるわ。", "OK! I'll take my water bottle to school.", "わかった！ がっこうに すいとうを もって いくね。"],
+      ["We can bring our own bottles. For example, I always take my water bottle on trips.", "じぶんの すいとうを もって いけるわ。たとえば、わたしは りょこうに いつも すいとうを もって いくの。", "Me too! I'll bring mine on trips.", "ぼくも！ りょこうに もって いくよ。"],
+    ]),
+    T("I have one more idea. Let's share what we learned with our families!", "もう 1つ アイデアが あるよ。まなんだ ことを かぞくに つたえよう！", [
+      ["That's a great idea!", "それは すてきな かんがえね！", "Thanks! I'll tell my family tonight.", "ありがとう！ こんや かぞくに はなすよ。"],
+      ["That's a great idea! Your family will be happy to learn.", "それは すてきな かんがえね！ かぞくも しれて よろこぶわ。", "I hope so! I'll tell them about Lumi, too.", "そうだと いいな！ ルミの ことも はなすよ。"],
+    ]),
+  ], ["Thank you for caring about the deep sea! Lumi will be so happy.", "しんかいを たいせつに おもって くれて ありがとう！ ルミも きっと よろこぶわ。"]),
+
+  L(1078, "riko", [
+    T("Let's pretend I'm Lumi. Let's write a script about lanternfish together! How should we start?", "わたしは ルミって ことに しよう。いっしょに ハダカイワシの はっぴょうげんこうを かこう！ どう やって はじめる？", [
+      ["Today, I'd like to talk about lanternfish.", "きょうは ハダカイワシに ついて はなしたいと おもいます。", "A great start! Short and clear.", "すてきな はじまり！ みじかくて わかりやすい。"],
+      ["Let's start like this. Today, I'd like to talk about lanternfish.", "こんな ふうに はじめよう。きょうは ハダカイワシに ついて はなしたいと おもいます。", "Perfect! Everyone will know the topic.", "かんぺき！ みんな テーマが わかるね。"],
+    ]),
+    T("Here's my next line. Lanternfish are very, very, very cute! What do you think?", "つぎの ぶんは これ。ハダカイワシは とっても とっても とっても かわいい！ どう おもう？", [
+      ["Ha ha! That's not a fact. How can we make it better?", "あはは！ それは じじつ じゃ ないよ。どう すれば もっと よく なる？", "Hmm... Let's cut the extra words!", "うーん…… よけいな ことばを けそう！"],
+      ["Let's cut the extra words and add a fact.", "よけいな ことばを けして、じじつを たそう。", "Good idea! But I really am cute!", "いい かんがえ！ でも わたし、ほんとうに かわいいのに！"],
+    ]),
+    T("OK! Here's a fact. Many lanternfish swim up toward the surface at night to eat!", "わかった！ じじつは これ。ハダカイワシの おおくは よるに えさを たべに うみの うえの ほうへ およいで いくの！", [
+      ["Great fact! Where did you find that?", "いい じじつ！ それ、どこで しったの？", "In Mr. Oswin's encyclopedia at the Coral Library.", "サンゴとしょかんの オズウィンさんの ひゃっかじてんで。"],
+      ["I know that, too! I found it in a book at the Coral Library.", "わたしも しってる！ サンゴとしょかんの ほんで みつけたよ。", "A good source! Let's write it down.", "いい じょうほうげん！ かいて おこう。"],
+    ]),
+    T("How should we end the script?", "げんこうは どう やって おわる？", [
+      ["In conclusion, they are small but very important.", "さいごに まとめると、ハダカイワシは ちいさい けれど とても たいせつ です。", "I love it! Small but important, just like me!", "すてき！ ちいさい けど たいせつ。わたし みたい！"],
+      ["In conclusion, they are small but very important. Thank you for listening!", "さいごに まとめると、ハダカイワシは ちいさい けれど とても たいせつ です。きいて くれて ありがとう！", "What a nice ending!", "すてきな おわりかた！"],
+    ]),
+    T("Now read the start and the end together!", "では、はじめと おわりを つづけて よんで！", [
+      ["Today, I'd like to talk about lanternfish. In conclusion, they are small but very important.", "きょうは ハダカイワシに ついて はなしたいと おもいます。さいごに まとめると、ハダカイワシは ちいさい けれど とても たいせつ です。", "Wonderful! It starts and ends well.", "すばらしい！ はじめも おわりも ばっちり。"],
+      ["Sure! Today, I'd like to talk about lanternfish. In conclusion, they are small but very important. Thank you!", "いいよ！ きょうは ハダカイワシに ついて はなしたいと おもいます。さいごに まとめると、ハダカイワシは ちいさい けれど とても たいせつ です。ありがとう！", "Great! And now it's about 120 words.", "いいね！ これで 120ごくらいに なったよ。"],
+    ]),
+  ], ["What a great script! You can write a talk about anything now.", "すてきな げんこう！ もう どんな はっぴょうでも かけるね。"]),
+
+  L(1079, "kiko", [
+    T("Let's pretend I'm Lumi. This is your last tour of Deep Sea City. What did you learn here?", "わたしは ルミって ことに しよう。しんかいの みやこの さいごの ツアーね。ここで なにを まなんだ？", [
+      ["In short, we learned how to research, summarize and present.", "ひとことで いうと、しらべかた、まとめかた、はっぴょうの しかたを まなんだよ。", "That's a lot! You worked so hard.", "たくさんね！ ほんとうに がんばったね。"],
+      ["We learned so much! In short, we learned how to research, summarize and present.", "たくさん まなんだよ！ ひとことで いうと、しらべかた、まとめかた、はっぴょうの しかたを まなんだ。", "Wow! You're real researchers now.", "わあ！ もう ほんものの けんきゅうしゃ だね。"],
+    ]),
+    T("What was your favorite place?", "いちばん すきな ばしょは どこ だった？", [
+      ["I loved the Coral Library because Mr. Oswin helped us.", "サンゴとしょかんが だいすき だった。オズウィンさんが たすけて くれた から。", "He's so wise! He'll miss you.", "オズウィンさんは かしこい もんね！ きっと さみしがるわ。"],
+      ["I loved the aquarium hall, because the glowing fish looked like tiny stars!", "すいぞくかんの ホールが だいすき だった。ひかる さかなが ちいさな ほし みたい だった から！", "My friends live there! They'll be happy to hear that.", "わたしの ともだちが すんで いるの！ きいたら よろこぶわ。"],
+    ]),
+    T("Now ask me the same question!", "こんどは わたしに おなじ しつもんを して！", [
+      ["What was your favorite place?", "いちばん すきな ばしょは どこ だった？", "The aquarium hall! The glowing fish are my friends.", "すいぞくかんの ホール！ ひかる さかなは わたしの ともだち なの。"],
+      ["What was your favorite place, Lumi?", "ルミ、いちばん すきな ばしょは どこ だった？", "The Great Dome, because I heard all your talks there!", "だいドーム！ そこで みんなの はっぴょうを きいた から！"],
+    ]),
+    T("Wait, look over there!", "まって、あっちを みて！", [
+      ["Look at this old door!", "この ふるい とびらを みて！", "Wow! It has dragons, castles, rabbits and stars on it!", "わあ！ ドラゴンと おしろと ウサギと ほしが ほって ある！"],
+      ["Look at this old door! It has dragons and castles on it.", "この ふるい とびらを みて！ ドラゴンと おしろが ほって あるよ。", "And rabbits and stars, too!", "ウサギと ほしも ある！"],
+    ]),
+    T("Let's try to open it. Oh no, it won't open!", "あけて みよう。あれ、あかない！", [
+      ["It's locked. Where does it go?", "かぎが かかってる。どこに つながって いるの？", "Nobody knows where it goes.", "どこに つながって いるか、だれも しらないの。"],
+      ["Hmm, it's locked. Where does it go, Lumi?", "うーん、かぎが かかってる。ルミ、どこに つながって いるの？", "Nobody knows! It's a mystery.", "だれも しらないの！ なぞ なのよ。"],
+    ]),
+    T("Do you think we'll find out?", "いつか わかると おもう？", [
+      ["Yes! Maybe we'll find out someday!", "うん！ いつか わかるかもね！", "I hope so!", "そうだと いいな！"],
+      ["Yes, I think so. Let's come back and try again.", "うん、そう おもう。また きて ためして みよう。", "Good idea! I'll wait for you.", "いい かんがえ！ まってるね。"],
+    ]),
+  ], ["Thank you for visiting Deep Sea City! I'll always remember you.", "しんかいの みやこに きて くれて ありがとう！ ずっと わすれないよ。"]),
+
+  L(1080, "birimo", [
+    T("Let's pretend I'm Lumi. Welcome to the Research Festival! You're first. Please start your talk!", "ぼくは ルミって ことに しよう。けんきゅう はっぴょうかいへ ようこそ！ きみが いちばん。はっぴょうを はじめてね！", [
+      ["Today, I'd like to talk about giant squid.", "きょうは ダイオウイカに ついて はなしたいと おもいます。", "Giant squid! I'm listening.", "ダイオウイカ！ きいてるよ。"],
+      ["Good morning, everyone. Today, I'd like to talk about giant squid.", "みなさん、おはよう ございます。きょうは ダイオウイカに ついて はなしたいと おもいます。", "Good morning! I'm so excited!", "おはよう！ わくわく するよ！"],
+    ]),
+    T("Tell us your main point!", "いちばん だいじな ことを おしえて！", [
+      ["The biggest giant squid are about 12 to 13 meters long.", "いちばん おおきい ダイオウイカは 12から 13メートルくらい です。", "Wow, that's so long!", "わあ、すごく ながい！"],
+      ["In conclusion, the biggest giant squid are about 12 to 13 meters long.", "さいごに まとめると、いちばん おおきい ダイオウイカは 12から 13メートルくらい です。", "Longer than a bus! Amazing!", "バスより ながい！ すごい！"],
+    ]),
+    T("Is that the end of your talk?", "はっぴょうは これで おわり？", [
+      ["Yes. Thank you for listening. Are there any questions?", "はい。きいて くれて ありがとう。なにか しつもんは ありますか？", "Me! I have a question!", "はい、ぼく！ しつもんが ある！"],
+      ["Yes. In conclusion, they are huge! Thank you for listening. Are there any questions?", "はい。まとめると、とても おおきい です！ きいて くれて ありがとう。なにか しつもんは ありますか？", "Great talk! I have a question!", "すてきな はっぴょう！ しつもんが あるよ！"],
+    ]),
+    T("Where did you find that?", "それ、どこで しったの？", [
+      ["I found it in Mr. Oswin's book at the Coral Library.", "サンゴとしょかんの オズウィンさんの ほんで みつけたよ。", "A good source!", "いい じょうほうげん！"],
+      ["In a book at the Coral Library.", "サンゴとしょかんの ほんで。", "Great! You remembered your source.", "いいね！ じょうほうげんを おぼえて いたね。"],
+    ]),
+    T("One more question. Do giant squid sleep?", "もう 1つ しつもん。ダイオウイカは ねむるの？", [
+      ["I'm not sure, but scientists are still finding out.", "よく わからないけど、かがくしゃも まだ しらべて いる ところ です。", "Just like lanternfish!", "ハダカイワシと おなじ だね！"],
+      ["I'm not sure. But every good answer begins with a good question!", "よく わかりません。でも、いい こたえは いい しつもんから はじまる！", "Ha ha! That's so true!", "あはは！ ほんとうに そうだね！"],
+    ]),
+    T("Listen! Everyone is clapping! Oh, look over there! What's happening?", "きいて！ みんな はくしゅ してる！ あっ、あっちを みて！ なにが おきてるの？", [
+      ["Look! The old door is opening!", "みて！ ふるい とびらが ひらいて いく！", "I can hear someone telling a story!", "だれかが おはなしを して いる こえが きこえる！"],
+      ["Look! The old door is opening! I can hear someone telling a story!", "みて！ ふるい とびらが ひらいて いく！ だれかが おはなしを して いる こえが きこえる！", "Me too! And there's a path of glowing pages!", "ぼくも！ それに ひかる ページの みちが ある！"],
+    ]),
+  ], ["What a wonderful festival! The Lamp of Knowledge is shining bright!", "すてきな はっぴょうかい だったね！ ちしきの ランプが きらきら かがやいてる！"]),
 ];
