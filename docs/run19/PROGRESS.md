@@ -444,3 +444,33 @@
 - のこって いない 音声だけ つくった（public/tts・クォータの 見つもり 100,000 文字の 90% まで）: **1,788 こ・89,909 文字・失敗 0**。
 - 音声が そろった レッスン: L1〜L46 → **L1〜L88**（manifest 3,815 文）。L1〜46 の 音声は ぜんぶ のこって いた（run19 の 変更で 言いなおしが ひつような 文は なかった）。
 - のこり 43,404 文。来月 また `npm run tts:generate` で つづきから（本番に 出すには `npx --yes vercel@latest deploy --prod --yes`。public/tts は git に 入れない）。
+
+## run19 本番へ デプロイ ・ 本番で たしかめた（2026-12-04）
+
+### デプロイ（`npx --yes vercel@latest deploy --prod --yes`）
+- 1 回目: 失敗。デプロイの アップロード中に `scripts/lib/e2eRobot.ts` を なおして いて、なおしかけの ファイルが 送られた（next build の 型チェックで エラー）。なおし おわってから やりなおし。
+- 2 回目: 失敗「No more than 12 Serverless Functions can be added to a Deployment on the Hobby plan」。
+  **げんいん**: サーバーレスの 関数に `public/tts/audio`（音声 3,815 こ・72 MB。きょうの tts:generate で 2 ばいに）・`public/art`・ワールドの JSON が
+  まるごと 入って いた（関数 1 つ 119 MB → 音声が ふえて さらに 大きく）。大きいと Vercel が 関数を 細かく わけるので 12 こを こえた。
+  これらは しずかな ファイル（CDN）で くばる もので、サーバーは 読まない（ワールドの JSON は webpack の チャンクの 中）。
+- なおした こと: `next.config.ts` に `outputFileTracingExcludes: { "/**": ["public/tts/**", "public/art/**", "content/curriculum/worlds/**"] }`。
+  ワークブック（public/workbooks）は 毎月の LINE（monthlyDeliveryService）が 読むので のこした。
+  - 注意: キーは ルートの glob（"*" は「/」を こえない）。また Windows の ローカル ビルドでは Next が `path.join` で「\」の パターンを つくるので
+    excludes が きかない（ローカルの .nft.json は 245 MB の まま）。Vercel（Linux）では きく。
+  - 再発ふせぎ: `tests/trace-excludes.test.ts`（7 件）。Next と おなじ picomatch・Linux の パスで「音声・絵・ワールドの JSON は 入れない／
+    ワークブック・フォント・法的文書は のこす」を たしかめる。
+- 3 回目: **成功**。関数 1 つ **32.97 MB**（まえ 119 MB）。本番 URL: eigo-quest-orpkyswfi（エイリアスも 更新）。
+
+### 本番の 確認（`npx tsx scripts/run19-prod-verify.ts`・スマホ 390×844・おためし・合い言葉は 画面で 入力（値は 出さない））
+- **13/13 OK（41 秒）**。けっかは `docs/run19/prod-verify.md`。
+- 合い言葉 なしは 401・/api/health ok（DB つながる）・合い言葉で 入る・おためし → マップ。
+- **レッスン1 を さいごまで**: 9/9 ステップ（先生の 授業 30/30・カード 8・TPR 8・フォニックス 4・書きとり 0（1年生は タイプなし）・発音 4・クイズ 8・スピードリスニング 12・かいわ）、
+  ⭕ 20・❌ 0・時間切れ 0、「Lesson 1 クリア！」🪙 +15。画面の エラー・5xx なし。
+- **レッスン1 の かいわ**（台本の エンジン・API キーなし）: 相手は Haru だけ・めあて「ハルと、Hello! と あいさつして、I'm ～. で なまえを いおう」（「AI」なし）。
+  Haru「Hello! I'm Haru. What's your name?」→ 子ども「I'm 〇〇. Nice to meet you.」（〇〇 は じぶんの なまえ）→ Haru「Nice to meet you, too. That was fun! See you next time!」。
+  ほかの なまえを 名のらない・子どもに Haru と 名のらせない・2人の セリフを つながない・さよならは さいごだけ。
+- **まとめテスト mini-1-5 を「書けない・よめない 子」で**（スペルと、🔊 の ない 英語の 文字を よむ 問題は まちがえる）: 15 問（listen_choose 5・meaning_choose 3・expression_choose 7）、
+  スペル 0・よむ 問題 0 → **ごうかく（100%・ライン 80%）・Lesson 6 が ひらいた**。
+- 本番の しずかな ファイル: 音声 mp3（manifest 3,815 文の さいしょと さいご）・絵・ワークブックの PDF は 200（関数から はずしても くばられて いる）。
+- ロボット: `scripts/lib/e2eRobot.ts` の playLesson が かいわの 相手・めあて・ふきだし・候補を きろく する ように した（本番の 確認で 筋を 見る ため）。
+- tsc（アプリ・scripts）0・vitest 113 ファイル 3,019 件 PASS・next build PASS。

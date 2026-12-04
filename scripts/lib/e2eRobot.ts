@@ -100,7 +100,9 @@ export interface LessonOracle {
 }
 
 export interface StepLog { kind: string; detail: string; ms: number }
-export interface LessonPlay { steps: StepLog[]; resultTitle: string; coinsText: string; quizFlashes: { ok: number; ng: number; late: number; wrong: string[] }; conversationTurns: number; teacherSegments: number; notes: string[] }
+export interface LessonPlay { steps: StepLog[]; resultTitle: string; coinsText: string; quizFlashes: { ok: number; ng: number; late: number; wrong: string[] }; conversationTurns: number; teacherSegments: number; notes: string[];
+  /** かいわの あいて・めあて・ふきだし（PARTNER:/CHILD:）・ターンごとの 「こんなふうに いえるよ」 */
+  conversationPartner?: string; conversationGoal?: string; conversationLog?: string[]; conversationSuggestions?: string[][] }
 
 /** Playwright の エラーから 1 行目と「なぜ まったか」の 行だけ */
 export function callLog(e: unknown): string {
@@ -304,6 +306,9 @@ export async function playLesson(page: Page, lessonNo: number, kinds: string[], 
       detail = `${n} 問（3 ラウンド）`;
     } else if (kind === "conversation") {
       await waitText(page, /と おはなし しよう！/);
+      out.conversationPartner = ((await page.getByText(/と おはなし しよう！/).first().textContent()) ?? "").replace(/^💬\s*/, "").replace(/と おはなし しよう！.*$/, "").trim();
+      out.conversationGoal = ((await page.getByText(/^🎯/).first().textContent().catch(() => "")) ?? "").trim();
+      const suggestionsSeen: string[][] = [];
       const startBtn = btn(page, "▶ はじめる", true);
       try {
         await startBtn.click({ timeout: 15_000 });
@@ -320,6 +325,7 @@ export async function playLesson(page: Page, lessonNo: number, kinds: string[], 
         await sugg.or(clear).first().waitFor({ timeout: T });
         if (await clear.isVisible().catch(() => false)) break;
         const text = ((await sugg.textContent()) ?? "").trim();
+        suggestionsSeen.push(((await page.locator("div:has(> p:text('こんなふうに いえるよ（タップ）')) button").allTextContents()).map((s) => s.trim())));
         const before = await page.locator("ul[aria-live] li p").count();
         if (turns === 0) {
           // 1 回目は 🎤（にせものの マイクが その ことばを きく）
@@ -333,6 +339,14 @@ export async function playLesson(page: Page, lessonNo: number, kinds: string[], 
       }
       await clear.waitFor({ timeout: T });
       out.conversationTurns = turns;
+      // かいわの きろく（本番の 確認で 筋が とおって いるか 見る）。AI の ふきだしは button、子どもは p
+      out.conversationLog = (await page.locator("ul[aria-live] > li").evaluateAll((lis) => lis.map((li) => {
+        const b = li.querySelector("button span.block");
+        if (b) return `PARTNER: ${(b.firstChild?.textContent ?? "").trim()}`;
+        const p = li.querySelector("p");
+        return p ? `CHILD: ${(p.textContent ?? "").trim()}` : "";
+      }).filter(Boolean))) as string[];
+      out.conversationSuggestions = suggestionsSeen;
       detail = `${turns} ターン`;
       await clear.click();
     } else {

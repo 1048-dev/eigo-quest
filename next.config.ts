@@ -55,6 +55,14 @@ const nextConfig: NextConfig = {
   },
   // run16 A: 学習レポートは ダウンロードの リンクを ひらいた ときに 作る（/d/<token>/report）。
   // line-monthly の 2 つは dry-run の outbox（手元）で 作る ことが ある ので のこす
+  // run19 デプロイ: public/ の 音声・絵は しずかな ファイルとして くばる ので サーバーレスの 関数には 入れない。
+  // 入れて いた とき 関数 1 つが 178 MB（tts 72 MB）に なり、Vercel が 関数を 細かく わけて Hobby の 上限（12）を こえた。
+  // ワールドの JSON は webpack の チャンクに 入って いる（サーバーは ファイルを 読まない）。
+  // ワークブック（public/workbooks）は 毎月の LINE（monthlyDeliveryService）が 読む ので のこす
+  outputFileTracingExcludes: {
+    // キーは ルートの パスの glob（"*" は「/」を こえない ので "/**"）
+    "/**": ["public/tts/**", "public/art/**", "content/curriculum/worlds/**"],
+  },
   outputFileTracingIncludes: {
     "/d/[token]/[file]": REPORT_FONT_FILES,
     "/api/parent/line-monthly": REPORT_FONT_FILES,
