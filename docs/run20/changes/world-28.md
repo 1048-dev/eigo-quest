@@ -33,3 +33,6 @@ L813 おわり・L823 turn3・turn4 の「〜 says, …」の いんようふ（
 L817 turn3 反応2 日本語「あたまが いい」（B）・turn4 反応2 の サイザル（A）、L821 turn3 の「Why do you like your season?」の くりかえし（A）、L824 の キリン（A）、L825 turn3 相手「your reasons」（A）、
 L831 turn2 反応1・L839 turn6 反応2・L840 turn1 反応2 の 1語 だけの かさなりや くりかえし（too・wonderful・It's so beautiful。C）、L833 turn3「what's that new word?」（A）、L836 turn4「with a smiley face」（A）、
 L838 turn2「What is special in your town?」（A）、L840 turn6「close」（C）。
+
+merge の あとの テストで なおした もの: L813 turn1 相手「Tell me about your school!」→「Tell me about schools in Japan!」（「きみの がっこう」→「にほんの がっこう」）。
+ワールド28 の あんぜんの テスト（AI 会話の さいしょの ひとことで your school / your name などを きかない）に かかった ため。こたえ（にほんの がっこうの 1ねんは 4がつから）は そのまま つながる。

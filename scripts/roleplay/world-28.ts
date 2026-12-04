@@ -60,7 +60,7 @@ export const WORLD_28: LessonRolePlay[] = [
   ], ["Every family is different. That's what makes it fun!", "どの かぞくも ちがう。だから たのしいんだね！"]),
 
   L(813, "haru", [
-    T("Let's pretend I'm Amara. Jambo! I'm from Kenya. Tell me about your school!", "ぼくが アマラって ことに しよう。ジャンボ！ ケニアから きたよ。きみの がっこうの こと、おしえて！", [
+    T("Let's pretend I'm Amara. Jambo! I'm from Kenya. Tell me about schools in Japan!", "ぼくが アマラって ことに しよう。ジャンボ！ ケニアから きたよ。にほんの がっこうの こと、おしえて！", [
       ["In Japan, the school year starts in April. How about in your country?", "にほんでは、がっこうの 1ねんは 4がつに はじまるよ。きみの くにでは？", "In April? At my school, the school year starts in January!", "4がつ？ ぼくの がっこうでは、1ねんは 1がつに はじまるよ！"],
       ["Our school year starts in April. How about in your country?", "わたしたちの がっこうの 1ねんは 4がつに はじまるの。きみの くにでは？", "April? At my school, it starts in January!", "4がつ？ ぼくの がっこうでは 1がつに はじまるよ！"],
     ]),
