@@ -57,7 +57,8 @@ export function rolePlayFromData(conv: LessonConversation): RolePlay | null {
   return {
     partner,
     partnerName: CHARACTER_NAME[partner],
-    acting: null,
+    // 台本の さいしょの「Let's pretend I'm Celeste.」の 役（L1200 など）。AI の プロンプト・チェックで つかう
+    acting: actingRole(d.turns[0].partner.en),
     scripted: true,
     steps: d.turns.map((t) => ({
       partner: { en: t.partner.en, ja: t.partner.ja },
