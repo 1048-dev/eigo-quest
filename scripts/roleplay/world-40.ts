@@ -3,8 +3,8 @@
  * 小6（ステージ4・4〜6 ターン）。5 ターン 9・6 ターン 21。
  * ふりかえり・はっぴょう・ワールドの おわりの L1175・L1180・L1185・L1190・L1195・L1199・L1200 は 6 ターン。
  * ほかの 6 ターンは、目標の「A ― B」で こどもが A と B の りょうほうを いう ため「Now let's switch!」や「Now you ask me」を はさんだ レッスン。
- * L1172 の 目標「I'm Haru.」は「I’m」（まがった アポストロフィ）、L1176 の「World 37」は「World 37」（NBSP）に した。
- *   ふつうに 書くと シミュレーションの「キャラの なまえを 名のる」「World N」の チェックに かかる ため（目標の 文としては 一致する）。
+ * L1172 の 目標「…We said, Hello! I'm Haru.」・L1176 の「…I wrote in World 37.」は 目標の 文の なかの 引用なので、シミュレーションの
+ *   「キャラの なまえを 名のる」「World N」の チェックから はずした（simulate.ts）。
  * L1192 は 相手（ビリモ）が はじめに クラスメート、turn4 から せんせいの やく（サプライズの 相談 → カードを わたす）。
  * 相手の セリフの あとに こどもが こたえ、相手は その こたえに 反応する。
  * 日本語は ひらがな・カタカナ だけ（ワールド1〜22 と そろえる）。
@@ -42,7 +42,7 @@ export const WORLD_40: LessonRolePlay[] = [
 
   L(1172, "birimo", [
     T("Let's pretend I'm Celeste. Look into the pool of starlight! It's showing a green forest and a little boy under a tree. What do you see?", "ぼくは セレストって ことに しよう。ほしの ひかりの いずみを のぞいて みて！ みどりの もりと、きの したの ちいさな おとこのこが うつって いるよ。なにが みえる？", [
-      ["It's the Forest of Beginnings! Do you remember our first lesson? We said, Hello! I’m Haru.", "はじまりの もりだ！ さいしょの レッスン、おぼえてる？ わたしたち「Hello! I'm Haru.」って いったんだよ。", "I remember! That little boy is Haru, and he's waving hello.", "おぼえて いるよ！ あの ちいさな おとこのこは ハル。てを ふって あいさつ してるね。"],
+      ["It's the Forest of Beginnings! Do you remember our first lesson? We said, Hello! I'm Haru.", "はじまりの もりだ！ さいしょの レッスン、おぼえてる？ わたしたち「Hello! I'm Haru.」って いったんだよ。", "I remember! That little boy is Haru, and he's waving hello.", "おぼえて いるよ！ あの ちいさな おとこのこは ハル。てを ふって あいさつ してるね。"],
       ["It's the Forest of Beginnings! That's Haru. He looks so small!", "はじまりの もりだ！ あれは ハルだよ。すごく ちいさい！", "He does! That was your very first lesson.", "ほんとだね！ あれが みんなの いちばん さいしょの レッスン だよ。"],
     ]),
     T("The pool remembers everything. Ask me a question about that day!", "いずみは なんでも おぼえて いるんだ。あの ひの ことを ぼくに きいて みて！", [
@@ -156,7 +156,7 @@ export const WORLD_40: LessonRolePlay[] = [
       ["There are drawings, tests and my first English notebook.", "え、テスト、それに さいしょの えいごの ノートが はいってるよ。", "Your first notebook! What a treasure.", "さいしょの ノート！ たからものだね。"],
     ]),
     T("Now choose your best work. What is it?", "じゃあ いちばんの さくひんを えらんで。それは なに？", [
-      ["This is the story I wrote in World 37.", "これは、ワールド37で かいた おはなしだよ。", "A story! I love stories.", "おはなし！ ぼく、おはなしが だいすき。"],
+      ["This is the story I wrote in World 37.", "これは、ワールド37で かいた おはなしだよ。", "A story! I love stories.", "おはなし！ ぼく、おはなしが だいすき。"],
       ["This is the poster I made about my town.", "これは、じぶんの まちに ついて つくった ポスターだよ。", "So colorful! I want to visit your town.", "カラフルだね！ あなたの まちに いって みたいな。"],
       ["This is the 〇〇 I made.", "これは、わたしが つくった 〇〇 だよ。", "Wow, you made that yourself!", "わあ、じぶんで つくったんだね！"],
     ]),

@@ -62,12 +62,14 @@ function checkReply(lessonNo: number, partnerName: string, acting: string | null
   return issues;
 }
 
-function checkSuggestions(lessonNo: number, partnerName: string, partnerLines: Set<string>, suggestions: string[], who: string, maxWords: number): ConversationIssue[] {
+function checkSuggestions(lessonNo: number, partnerName: string, partnerLines: Set<string>, suggestions: string[], who: string, maxWords: number, targets: string[] = []): ConversationIssue[] {
   const issues: ConversationIssue[] = [];
   const add = (kind: string, detail: string) => issues.push({ lessonNo, kind, detail: `${who}: ${detail}` });
   for (const s of suggestions) {
     if (!s.trim()) add("empty-suggestion", "からっぽの 候補");
-    for (const n of claimedNames(s)) add(n === partnerName ? "child-told-partner-name" : "child-told-character-name", `候補「${s}」`);
+    // 目標の 文の なかの 引用（L1172「We said, Hello! I'm Haru.」）の なまえは かぞえない
+    const outsideTargets = targets.reduce((x, tg) => (tg.trim() ? x.split(tg.trim()).join(" ") : x), s);
+    for (const n of claimedNames(outsideTargets)) add(n === partnerName ? "child-told-partner-name" : "child-told-character-name", `候補「${s}」`);
     if (/[―—]/.test(s)) add("two-speaker-suggestion", `候補「${s}」`);
     // 相手が いった ばかりの 文（4語 いじょう）を そのまま いわせない
     if (s.split(/\s+/).length >= 4 && partnerLines.has(s.toLowerCase())) add("suggestion-is-partner-line", `候補「${s}」`);
@@ -230,11 +232,13 @@ export function rolePlayDataIssues(lessonNo: number, conv: LessonConversation): 
       const w = `${at}「${a.en}」`;
       const why = implausibleAnswer(t.partner.en, a.en);
       if (why) add("roleplay-implausible-answer", `${w}: ${why}`);
-      for (const n of claimedNames(a.en)) add(n === pn ? "child-told-partner-name" : "child-told-character-name", w);
+      // 目標の 文 そのものに ある なまえ・「World 37」（L1172「We said, Hello! I'm Haru.」・L1176「…I wrote in World 37.」）は 引用なので かぞえない
+      const outsideTargets = targets.reduce((s, tg) => (tg.trim() ? s.split(tg.trim()).join(" ") : s), a.en);
+      for (const n of claimedNames(outsideTargets)) add(n === pn ? "child-told-partner-name" : "child-told-character-name", w);
       for (const n of vocatives(a.en)) if (n !== pn) add("child-addresses-other-character", `${w}: 相手は ${pn} なのに ${n} に よびかけ`);
       if (/[―—]/.test(a.en)) add("two-speaker-suggestion", w);
       if (JA.test(a.en.replace(NAME_SLOT, ""))) add("japanese-in-suggestion", w);
-      if (/\bWorld \d+\b/.test(a.en)) add("roleplay-world-travel", w);
+      if (/\bWorld \d+\b/.test(outsideTargets)) add("roleplay-world-travel", w);
       const n = normalizeWords(a.en).length;
       // 目標の 文 そのもの（L845 の 25語の 目標 など）は ながくても よい。目標より ながい 候補は だめ
       const isWholeTarget = targets.some((t) => normalizeWords(t).join(" ") === normalizeWords(a.en).join(" "));
@@ -270,11 +274,11 @@ export function simulateConversation(lessonNo: number, conv: LessonConversation,
   const issues: ConversationIssue[] = [...goalIssues(lessonNo, conv, partner)];
   const starter = starterLine(conv, partner, lessonNo);
   issues.push(...checkReply(lessonNo, pn, rp.acting, starter, false, "starter"));
-  issues.push(...checkSuggestions(lessonNo, pn, new Set([starter, ...splitSentences(starter)].map((x) => x.toLowerCase())), rp.steps[0].child, "start", maxWords));
+  issues.push(...checkSuggestions(lessonNo, pn, new Set([starter, ...splitSentences(starter)].map((x) => x.toLowerCase())), rp.steps[0].child, "start", maxWords, targets));
   // ロールプレイの どの ステップでも、子どもの セリフに 相手の セリフ（その ステップで 相手が いう 文）を まぜない
   rp.steps.forEach((s, k) => {
     const said = new Set([s.partner.en, ...splitSentences(s.partner.en)].map((x) => x.toLowerCase()));
-    issues.push(...checkSuggestions(lessonNo, pn, said, s.child, `step${k}`, maxWords));
+    issues.push(...checkSuggestions(lessonNo, pn, said, s.child, `step${k}`, maxWords, targets));
   });
 
   for (const [who, child] of Object.entries(CHILDREN)) {
@@ -295,7 +299,7 @@ export function simulateConversation(lessonNo: number, conv: LessonConversation,
       if (!r.done && r.suggestions.length === 0) issues.push({ lessonNo, kind: "no-suggestions", detail: tag });
       // 相手が いま いった 文を そのまま いわせて いないか
       const justSaid = new Set([r.replyEn, ...splitSentences(r.replyEn)].map((x) => x.toLowerCase()));
-      issues.push(...checkSuggestions(lessonNo, pn, justSaid, r.suggestions, tag, maxWords));
+      issues.push(...checkSuggestions(lessonNo, pn, justSaid, r.suggestions, tag, maxWords, targets));
       history.push({ role: "child", text: said }, { role: "ai", text: r.replyEn });
       suggestions = r.suggestions;
       done = r.done;
@@ -314,6 +318,7 @@ function simulateScripted(lessonNo: number, conv: LessonConversation, rp: RolePl
   const issues: ConversationIssue[] = [];
   const pn = rp.partnerName;
   const maxWords = lessonNo <= 400 ? 12 : lessonNo <= 800 ? 16 : 22;
+  const targets = conv.aiTask.targetExpressions.flatMap(splitPairedTarget);
   // 候補を いうと その 候補だと わかる（反応が いれかわらない）
   rp.steps.forEach((s, k) => {
     s.child.forEach((c, i) => {
@@ -351,7 +356,7 @@ function simulateScripted(lessonNo: number, conv: LessonConversation, rp: RolePl
         issues.push({ lessonNo, kind: "roleplay-wrong-reaction", detail: `${tag}「${r.replyEn}」（反応は「${cur.replies[idx].en}」の はず）` });
       }
       const justSaid = new Set([r.replyEn, ...splitSentences(r.replyEn)].map((x) => x.toLowerCase()));
-      issues.push(...checkSuggestions(lessonNo, pn, justSaid, r.suggestions, tag, maxWords));
+      issues.push(...checkSuggestions(lessonNo, pn, justSaid, r.suggestions, tag, maxWords, targets));
       history.push({ role: "child", text: said }, { role: "ai", text: r.replyEn });
       if (r.suggestions !== suggestions || r.done) step = r.done ? step : rp.steps.findIndex((s) => s.child === r.suggestions);
       suggestions = r.suggestions;
