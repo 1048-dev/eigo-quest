@@ -2,23 +2,23 @@
 
 - 日付: 2026-12-04
 - はんい: レッスン 1〜1200 ＋ としょかん ＋ 力だめし ＋ アプリの 文字（src・worksheets。フレーズブックだけ）（`npm run english:lint --`）
-- しらべた 文字列: 175698（1675 ユニット）
-- 結果: **error 0 / warn 473 / info 424**
+- しらべた 文字列: 178331（1675 ユニット）
+- 結果: **error 0 / warn 474 / info 449**
 
 ルールの いみは docs/english-style-guide.md §11。
 
 | rule | error | warn | info |
 |---|---:|---:|---:|
 | capitalization | 0 | 3 | 0 |
-| contraction | 0 | 0 | 82 |
+| contraction | 0 | 0 | 81 |
 | grammar-habit | 0 | 4 | 0 |
-| inconsistent-form | 0 | 27 | 0 |
-| lets-overuse | 0 | 0 | 159 |
+| inconsistent-form | 0 | 28 | 0 |
+| lets-overuse | 0 | 0 | 184 |
 | near-duplicate | 0 | 0 | 33 |
 | please-command | 0 | 0 | 17 |
 | punctuation | 0 | 325 | 0 |
 | sentence-length | 0 | 40 | 0 |
-| stiff-phrase | 0 | 13 | 112 |
+| stiff-phrase | 0 | 13 | 113 |
 | uk-word | 0 | 59 | 21 |
 | wasei-eigo | 0 | 2 | 0 |
 
@@ -297,9 +297,13 @@
 - **info** please-command `conversation.lines[0].en` — "Please read more!" → Can you ~? / Let's ~. / plain imperative  
   > What happened next? Please read more!
 
+### L0481 — The Observatory on the Hill
+- **info** contraction `conversation.aiTask.starterEn` — "What is" → "what's"?
+
 ### L0485 — Our Plan for Tonight
 - **warn** sentence-length `conversation.lines[2].en` — 13 words > 12 (stage 2): "Then, we're going to put on our jackets and go to the roof."  
   > Then, we're going to put on our jackets and go to the roof.
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
 ### L0503 — A Message to Space
 - **info** please-command `conversation.lines[4].en` — "Please write back to us!" → Can you ~? / Let's ~. / plain imperative  
@@ -308,6 +312,7 @@
 ### L0513 — The Longest River
 - **info** stiff-phrase `teacherScript` — "very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
   > Hello, everyone! Listen. Can you hear the water? We're walking along the river. This river is very, very long. It's the longest river in th…
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
 
 ### L0515 — Valley Record Book
 - **info** stiff-phrase `teacher.segments[4].say` — "very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
@@ -323,11 +328,12 @@
 - **info** stiff-phrase `teacher.segments[3].subtitleEn` — "Very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
   > Beautiful. Very, very pretty. Wow, so beautiful! Beautiful!
 
-### L0517 — The Most Popular Animal
-- **info** contraction `conversation.aiTask.starterEn` — "What is" → "what's"?
-
 ### L0522 — Not as Fast as a Horse
 - **info** contraction `conversation.lines[4].en` — "is not" → "isn't"?
+
+### L0532 — Which Is Older?
+- **info** stiff-phrase `conversation.rolePlay.turns[0].answers[0].reply.en` — "very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
+  > Right! It's very, very old.
 
 ### L0535 — Echo Valley Quiz Show
 - **info** contraction `conversation.lines[0].en` — "What is" → "what's"?
@@ -341,15 +347,14 @@
 - **info** stiff-phrase `teacher.segments[12].subtitleEn` — "Very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
   > Whisper thank you. Very, very softly. Now, wave goodbye. Big waves!
 
-### L0539 — Echo Valley Review
-- **info** contraction `conversation.aiTask.starterEn` — "What is" → "what's"?
-
 ### L0541 — Tick, Tock, Click!
 - **info** please-command `conversation.lines[5].en` — "Please use my tools and make something wonderful." → Can you ~? / Let's ~. / plain imperative  
   > Here's a note. "Welcome to my workshop! Please use my tools and make something wonderful. — The Inventor"
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L0545 — Tool Quiz
 - **info** contraction `conversation.aiTask.starterEn` — "What is" → "what's"?
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L0552 — You Must Not Touch It
 - **info** stiff-phrase `teacher.segments[2].say` — "Very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
@@ -2301,14 +2306,77 @@
 ### L0478 — My Diary Page
 - **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
 
-### L0502 — My Own Constellation
+### L0483 — I'm Going to Visit My Grandma
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L0484 — Are You Going to Join Us?
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0488 — It Won't Be Cold
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0500 — Lesson 500 Star Party
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L0502 — My Own Constellation
+- **info** lets-overuse `(lesson)` — 10 "Let's" in one lesson (aim ≤ 3)
+
+### L0508 — A Note to Future Me
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L0509 — Starfall Observatory Review
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0511 — Hello! Hello! Hello!
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0518 — Better and Best
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0520 — Group Ranking Survey
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0526 — The Unhappy Echo
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0528 — I Think So, Too
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0536 — The Biggest Echo
+- **info** lets-overuse `(lesson)` — 8 "Let's" in one lesson (aim ≤ 3)
+
+### L0538 — Valley Guidebook
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0544 — Like This?
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L0547 — Next, Cut Along the Line
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
 ### L0549 — Let's Try Again
-- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+- **info** lets-overuse `(lesson)` — 10 "Let's" in one lesson (aim ≤ 3)
+
+### L0555 — Workshop Rules Poster
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0558 — It's Your Turn
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
 ### L0559 — That's Not Fair!
+- **info** lets-overuse `(lesson)` — 13 "Let's" in one lesson (aim ≤ 3)
+
+### L0560 — Our Original Game
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0564 — Reuse and Remake
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0567 — It's Broken!
 - **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L0568 — How-To Card
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L0664 — Measure It!
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
@@ -2338,8 +2406,8 @@
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ## 書きかたの ゆれ（はんい ぜんたい）
-- "riko" ×138 (L0003, L0012, L0014, …) vs "r-I-K-O" ×2 (L0182, L0185)
-- "thank you" ×48 (L0007, L0010, L0019, …) vs "thank-you" ×1 (L0569)
+- "riko" ×163 (L0003, L0012, L0014, …) vs "r-I-K-O" ×2 (L0182, L0185)
+- "thank you" ×49 (L0007, L0010, L0019, …) vs "thank-you" ×1 (L0569)
 - "hmm. Yes, I do" ×1 (L0020) vs "hmm. yes, I do" ×1 (L0088)
 - "oh. There it is. Thanks" ×2 (L0060, L0424) vs "oh, there it is. Thanks" ×1 (L0371)
 - "wow, so many" ×2 (L0072, L0089) vs "wow. So many" ×1 (L0291)
@@ -2357,6 +2425,7 @@
 - "wow, early" ×3 (L0341, L0344, L0345) vs "wow. Early" ×1 (L0375)
 - "oh. Thank you" ×1 (L0371) vs "oh. thank you" ×1 (L0770)
 - "let's pretend I'm a kid from this town. Hi. I like collecting badges" ×1 (L0381) vs "let's pretend. I'm a kid from this town. Hi. I like collecting badges" ×1 (L0381)
+- "yes. I think so, too" ×2 (L0498, L0528) vs "yes, I think so, too" ×1 (L0528)
 - "shout Bingo" ×1 (L0506) vs "shout, "Bingo" ×1 (L0700)
 - "whisper thank you" ×1 (L0537) vs "whisper, "Thank you" ×1 (L0651)
 - "rub your tummy and say yum" ×1 (L0582) vs "rub your tummy and say, Yum" ×1 (L1174)

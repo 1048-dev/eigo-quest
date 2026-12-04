@@ -143,12 +143,157 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、工房の きかいを みて、This machine makes ～. / What does it do? で はたらきを いいあおう",
-          "starterEn": "Hi! I'm Haru. Look at this funny machine! What do you think it makes?",
+          "starterEn": "Look at all these machines! Tick, tock, click! What does this one make?",
           "targetExpressions": [
             "This machine makes ～.",
             "What does it do?",
             "It makes ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look at all these machines! Tick, tock, click! What does this one make?",
+                "ja": "みて、きかいが いっぱい！ チク、タク、カチッ！ これは なにを つくるのかな？"
+              },
+              "answers": [
+                {
+                  "en": "This machine makes toys!",
+                  "ja": "この きかいは おもちゃを つくるよ！",
+                  "reply": {
+                    "en": "Yes! Look, a little wooden bird!",
+                    "ja": "そう！ みて、ちいさな きの とり！"
+                  }
+                },
+                {
+                  "en": "This machine makes cookies!",
+                  "ja": "この きかいは クッキーを つくるよ！",
+                  "reply": {
+                    "en": "Cookies? Yum! I can smell them!",
+                    "ja": "クッキー？ おいしそう！ いい においが する！"
+                  }
+                },
+                {
+                  "en": "This machine makes 〇〇.",
+                  "ja": "この きかいは 〇〇 を つくるよ。",
+                  "reply": {
+                    "en": "Wow! What a fun machine!",
+                    "ja": "わあ！ たのしい きかい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Listen! Ding, dong! What do you think that big machine does?",
+                "ja": "きいて！ ディン、ドン！ あの おおきな きかいは なにを すると おもう？"
+              },
+              "answers": [
+                {
+                  "en": "It makes music!",
+                  "ja": "おんがくを ならすんだよ！",
+                  "reply": {
+                    "en": "Yes! What a happy song!",
+                    "ja": "そう！ たのしい うた！"
+                  }
+                },
+                {
+                  "en": "It makes the bells ring!",
+                  "ja": "かねを ならすんだよ！",
+                  "reply": {
+                    "en": "Yes! The bells are so loud!",
+                    "ja": "そう！ かねの おとが すごく おおきい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "This next one is my favorite. Now you ask me!",
+                "ja": "つぎの これが ぼくの おきにいり。こんどは きみが きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "What does it do?",
+                  "ja": "これは なにを するの？",
+                  "reply": {
+                    "en": "It makes paper planes! Look, one is flying!",
+                    "ja": "かみひこうきを つくるんだ！ みて、1つ とんでる！"
+                  }
+                },
+                {
+                  "en": "Haru, what does it do?",
+                  "ja": "ハル、これは なにを するの？",
+                  "reply": {
+                    "en": "It makes paper planes! They fly out the top!",
+                    "ja": "かみひこうきを つくるんだ！ うえから とびだして くるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh! This little machine is moving! Can you guess what it does?",
+                "ja": "あっ！ この ちいさな きかいが うごいてる！ なにを するか あてられる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! It makes ice cream!",
+                  "ja": "うん！ アイスクリームを つくるんだよ！",
+                  "reply": {
+                    "en": "Ice cream? Yum! I want some!",
+                    "ja": "アイスクリーム？ おいしそう！ たべたいな！"
+                  }
+                },
+                {
+                  "en": "OK! It makes bubbles!",
+                  "ja": "いいよ！ シャボンだまを つくるんだよ！",
+                  "reply": {
+                    "en": "Bubbles? Wow, here they come!",
+                    "ja": "シャボンだま？ わあ、でて きた！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's draw our own machines! Tell me about yours!",
+                "ja": "じぶんの きかいを かこう！ きみのを おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "This machine makes pancakes!",
+                  "ja": "この きかいは パンケーキを つくるよ！",
+                  "reply": {
+                    "en": "Pancakes! I'm hungry now!",
+                    "ja": "パンケーキ！ おなかが すいちゃった！"
+                  }
+                },
+                {
+                  "en": "This machine makes toy cars!",
+                  "ja": "この きかいは おもちゃの くるまを つくるよ！",
+                  "reply": {
+                    "en": "Toy cars! Let's race them!",
+                    "ja": "おもちゃの くるま！ きょうそう させよう！"
+                  }
+                },
+                {
+                  "en": "This machine makes 〇〇.",
+                  "ja": "この きかいは 〇〇 を つくるよ。",
+                  "reply": {
+                    "en": "What a great idea!",
+                    "ja": "すごい アイデア！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's make something wonderful together!",
+            "ja": "いっしょに すてきな ものを つくろう！"
+          }
         }
       },
       "recap": {
@@ -654,12 +799,149 @@
         ],
         "aiTask": {
           "goalJa": "リコと、工房の どうぐを ゆびさして、What's this tool? / It's used for ～ing. で つかいみちを せつめいしよう",
-          "starterEn": "Hi! I'm Riko. Look at this tool shelf. Pick one tool and tell me what it's used for!",
+          "starterEn": "Look at this tool shelf! Here's a saw. Do you know what it's used for?",
           "targetExpressions": [
             "What's this tool?",
             "It's used for ～ing.",
             "What's it used for?"
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look at this tool shelf! Here's a saw. Do you know what it's used for?",
+                "ja": "この どうぐだなを みて！ これは のこぎり。なにに つかうか しってる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! It's used for cutting wood.",
+                  "ja": "うん！ きを きるのに つかうよ。",
+                  "reply": {
+                    "en": "That's right! It's very sharp!",
+                    "ja": "そのとおり！ とても するどいの！"
+                  }
+                },
+                {
+                  "en": "I think it's used for cutting trees.",
+                  "ja": "きを きるのに つかうと おもう。",
+                  "reply": {
+                    "en": "Yes! Trees and big logs!",
+                    "ja": "そう！ きや おおきな まるた！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now point to a tool and ask me!",
+                "ja": "こんどは どうぐを ゆびさして、わたしに きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "What's this tool?",
+                  "ja": "これは なんの どうぐ？",
+                  "reply": {
+                    "en": "It's a screwdriver! It's used for turning screws.",
+                    "ja": "ドライバーだよ！ ネジを まわすのに つかうの。"
+                  }
+                },
+                {
+                  "en": "What's it used for?",
+                  "ja": "それは なにに つかうの？",
+                  "reply": {
+                    "en": "It's used for turning screws! It's a screwdriver.",
+                    "ja": "ネジを まわすのに つかうの！ ドライバーだよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's a big one. It's a hammer! What do you think it's used for?",
+                "ja": "これは おおきいね。かなづちだよ！ なにに つかうと おもう？"
+              },
+              "answers": [
+                {
+                  "en": "It's used for hitting nails.",
+                  "ja": "くぎを うつのに つかうよ。",
+                  "reply": {
+                    "en": "Yes! Bang, bang! Be careful!",
+                    "ja": "そう！ トン、トン！ きを つけてね！"
+                  }
+                },
+                {
+                  "en": "It's used for fixing chairs.",
+                  "ja": "いすを なおすのに つかうよ。",
+                  "reply": {
+                    "en": "Yes! It can fix chairs and tables!",
+                    "ja": "そう！ いすや テーブルを なおせるね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "This one is tricky. It's long and flat, and it has numbers. Guess!",
+                "ja": "これは むずかしいよ。ながくて ひらたくて、すうじが ついてる。あててみて！"
+              },
+              "answers": [
+                {
+                  "en": "It's a ruler! It's used for drawing lines.",
+                  "ja": "じょうぎだ！ せんを ひくのに つかうよ。",
+                  "reply": {
+                    "en": "Right! It's great for straight lines!",
+                    "ja": "そのとおり！ まっすぐな せんに ぴったり！"
+                  }
+                },
+                {
+                  "en": "A ruler? It's used for measuring.",
+                  "ja": "じょうぎ？ ながさを はかるのに つかうよ。",
+                  "reply": {
+                    "en": "Yes! It's a ruler!",
+                    "ja": "そう！ じょうぎだよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Which tool do you want to use first?",
+                "ja": "どの どうぐを さいしょに つかいたい？"
+              },
+              "answers": [
+                {
+                  "en": "I want the brush. It's used for painting.",
+                  "ja": "ふでが いい。いろを ぬるのに つかうの。",
+                  "reply": {
+                    "en": "Painting! Let's make something pretty!",
+                    "ja": "いろぬり！ きれいな ものを つくろう！"
+                  }
+                },
+                {
+                  "en": "I want the saw. It's used for cutting wood.",
+                  "ja": "のこぎりが いい。きを きるのに つかうの。",
+                  "reply": {
+                    "en": "OK! But we need gloves first!",
+                    "ja": "いいよ！ でも まず てぶくろが いるね！"
+                  }
+                },
+                {
+                  "en": "I want 〇〇.",
+                  "ja": "〇〇 が いい。",
+                  "reply": {
+                    "en": "Good choice! Let's get it!",
+                    "ja": "いい えらびかた！ とって こよう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Tools are so useful!",
+            "ja": "どうぐって とても べんりだね！"
+          }
         }
       },
       "recap": {
@@ -1167,13 +1449,142 @@
         ],
         "aiTask": {
           "goalJa": "キコと、きかいの つかいかたを きかれたら、Push ～. Then, ～. で 2つの ステップで こたえよう",
-          "starterEn": "Hi! I'm Kiko. I have a new music box. But I don't know how to use it. Can you help me? How do you use it?",
+          "starterEn": "I have a new music box. But I don't know how to use it. Can you help me?",
           "targetExpressions": [
             "How do you use it?",
             "Push this button.",
             "Then, turn it.",
             "Pull this lever."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "I have a new music box. But I don't know how to use it. Can you help me?",
+                "ja": "あたらしい オルゴールが あるの。でも つかいかたが わからない。てつだって くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Push this button.",
+                  "ja": "いいよ！ この ボタンを おして。",
+                  "reply": {
+                    "en": "OK! Push... Oh, it clicked!",
+                    "ja": "よし！ おして… あっ、カチッて なった！"
+                  }
+                },
+                {
+                  "en": "Yes! First, push this button.",
+                  "ja": "うん！ まず、この ボタンを おして。",
+                  "reply": {
+                    "en": "OK! Push... Click!",
+                    "ja": "よし！ おして… カチッ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What do I do next?",
+                "ja": "つぎは どう するの？"
+              },
+              "answers": [
+                {
+                  "en": "Then, turn it.",
+                  "ja": "それから、まわして。",
+                  "reply": {
+                    "en": "Wow! It's playing a song!",
+                    "ja": "わあ！ うたが ながれてる！"
+                  }
+                },
+                {
+                  "en": "Then, turn the handle.",
+                  "ja": "それから、ハンドルを まわして。",
+                  "reply": {
+                    "en": "Wow! Listen to the music!",
+                    "ja": "わあ！ おんがくを きいて！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So pretty! Look, there's a lever here, too. How do I use it?",
+                "ja": "すごく きれい！ みて、レバーも あるよ。どう つかうの？"
+              },
+              "answers": [
+                {
+                  "en": "Pull this lever.",
+                  "ja": "この レバーを ひいて。",
+                  "reply": {
+                    "en": "A little bird came out! It's singing!",
+                    "ja": "ちいさな とりが でて きた！ うたってる！"
+                  }
+                },
+                {
+                  "en": "Just pull this lever!",
+                  "ja": "この レバーを ひく だけ！",
+                  "reply": {
+                    "en": "Oh! A little bird! It's singing!",
+                    "ja": "あっ！ ちいさな とり！ うたってる！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's my other machine. Now you ask me!",
+                "ja": "これは わたしの もう 1つの きかい。こんどは きみが きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "How do you use it?",
+                  "ja": "どうやって つかうの？",
+                  "reply": {
+                    "en": "Push the red button. Then, a ball comes out!",
+                    "ja": "あかい ボタンを おすの。そうすると、ボールが でて くるよ！"
+                  }
+                },
+                {
+                  "en": "Kiko, how do you use it?",
+                  "ja": "キコ、どうやって つかうの？",
+                  "reply": {
+                    "en": "Push the red button! Look, a ball!",
+                    "ja": "あかい ボタンを おすの！ みて、ボール！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can you show Birimo how to use the music box?",
+                "ja": "ビリモに オルゴールの つかいかたを おしえて くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Push this button. Then, turn it.",
+                  "ja": "いいよ！ この ボタンを おして。それから、まわして。",
+                  "reply": {
+                    "en": "Birimo is dancing to the music!",
+                    "ja": "ビリモが おんがくに あわせて おどってる！"
+                  }
+                },
+                {
+                  "en": "OK! Push this button. Then, pull this lever.",
+                  "ja": "いいよ！ この ボタンを おして。それから、この レバーを ひいて。",
+                  "reply": {
+                    "en": "Look! The bird is singing for Birimo!",
+                    "ja": "みて！ とりが ビリモの ために うたってる！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thank you! Now I can use my music box!",
+            "ja": "ありがとう！ これで オルゴールが つかえる！"
+          }
         }
       },
       "recap": {
@@ -1683,13 +2094,142 @@
         ],
         "aiTask": {
           "goalJa": "リコと、ネジを しめる とき、Like this? / Is this right? と たしかめながら すすめよう",
-          "starterEn": "Hi! I'm Riko. Let's fix this toy car together. First, hold the screw. Show me. Can you do it?",
+          "starterEn": "Let's fix the wheel of this toy car! First, hold the screw. Show me!",
           "targetExpressions": [
             "Like this?",
             "Is this right?",
             "Yes, that's right!",
             "Not quite."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's fix the wheel of this toy car! First, hold the screw. Show me!",
+                "ja": "この おもちゃの くるまの タイヤを なおそう！ まず、ネジを もって。みせて！"
+              },
+              "answers": [
+                {
+                  "en": "Like this?",
+                  "ja": "こんな かんじ？",
+                  "reply": {
+                    "en": "Yes, that's it! Hold it tight.",
+                    "ja": "うん、それ！ しっかり もってね。"
+                  }
+                },
+                {
+                  "en": "OK! Like this?",
+                  "ja": "いいよ！ こんな かんじ？",
+                  "reply": {
+                    "en": "Yes! Hold it tight.",
+                    "ja": "うん！ しっかり もってね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now turn the screwdriver this way. Try it!",
+                "ja": "こんどは ドライバーを こっちに まわして。やってみて！"
+              },
+              "answers": [
+                {
+                  "en": "Is this right?",
+                  "ja": "これで あってる？",
+                  "reply": {
+                    "en": "Not quite. Turn it the other way.",
+                    "ja": "ちょっと ちがう。はんたいに まわして。"
+                  }
+                },
+                {
+                  "en": "Like this? Is this right?",
+                  "ja": "こう？ これで あってる？",
+                  "reply": {
+                    "en": "Oh, not quite. Try the other way.",
+                    "ja": "あ、ちょっと ちがう。はんたいに まわして みて。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Try one more time!",
+                "ja": "もう いちど やってみて！"
+              },
+              "answers": [
+                {
+                  "en": "Is this right now?",
+                  "ja": "これで あってる？",
+                  "reply": {
+                    "en": "Yes, that's right! It's tight now!",
+                    "ja": "うん、あってる！ しっかり しまったよ！"
+                  }
+                },
+                {
+                  "en": "OK! How about this?",
+                  "ja": "いいよ！ これは どう？",
+                  "reply": {
+                    "en": "Perfect! It's tight now!",
+                    "ja": "ばっちり！ しっかり しまったよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "My turn! I'll fix the other wheel. Like this?",
+                "ja": "わたしの ばん！ もう 1つの タイヤを なおすね。こんな かんじ？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, that's right!",
+                  "ja": "うん、あってるよ！",
+                  "reply": {
+                    "en": "Thanks! The wheel is on now!",
+                    "ja": "ありがとう！ タイヤが ついたよ！"
+                  }
+                },
+                {
+                  "en": "Not quite. Turn it the other way.",
+                  "ja": "ちょっと ちがう。はんたいに まわして。",
+                  "reply": {
+                    "en": "Oops! OK, the other way. Got it!",
+                    "ja": "おっと！ はんたいね。できた！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "All done! Let's test our car. Ready?",
+                "ja": "ぜんぶ できた！ くるまを ためして みよう。いい？"
+              },
+              "answers": [
+                {
+                  "en": "Ready! Go, car, go!",
+                  "ja": "いいよ！ いけ、くるま、いけ！",
+                  "reply": {
+                    "en": "It's zooming! We did it!",
+                    "ja": "ビューンって はしってる！ やったね！"
+                  }
+                },
+                {
+                  "en": "Yes! Let's push it!",
+                  "ja": "うん！ おして みよう！",
+                  "reply": {
+                    "en": "Wow! It's so fast!",
+                    "ja": "わあ！ すごく はやい！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Great teamwork! Our car is fixed!",
+            "ja": "すてきな チームワーク！ くるまが なおったね！"
+          }
         }
       },
       "recap": {
@@ -2201,12 +2741,173 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、どうぐ あてクイズ。It's used for ～ing. で ヒントを だしたり、Is it used for ～ing? と きいたり しよう",
-          "starterEn": "Hi! I'm Haru. Let's play a tool quiz! Here's my hint. It's used for cutting paper. What is it? Then you give me a quiz!",
+          "starterEn": "Let's play a tool quiz! Here's my hint. It's used for opening cans. What is it?",
           "targetExpressions": [
             "It's used for ～ing.",
             "Is it used for ～ing?",
             "A can opener!"
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's play a tool quiz! Here's my hint. It's used for opening cans. What is it?",
+                "ja": "どうぐ あてクイズを しよう！ ヒントだよ。かんを あけるのに つかうよ。なーんだ？"
+              },
+              "answers": [
+                {
+                  "en": "A can opener!",
+                  "ja": "かんきり！",
+                  "reply": {
+                    "en": "That's right! You're quick!",
+                    "ja": "せいかい！ はやいね！"
+                  }
+                },
+                {
+                  "en": "It's a can opener!",
+                  "ja": "かんきり だよ！",
+                  "reply": {
+                    "en": "Yes! Great guess!",
+                    "ja": "そう！ よく わかったね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you give me a quiz! Give me a hint.",
+                "ja": "こんどは きみが クイズを だして！ ヒントを ちょうだい。"
+              },
+              "answers": [
+                {
+                  "en": "It's used for cutting paper.",
+                  "ja": "かみを きるのに つかうよ。",
+                  "reply": {
+                    "en": "Easy! It's scissors!",
+                    "ja": "かんたん！ はさみ だね！"
+                  }
+                },
+                {
+                  "en": "It's used for drawing lines.",
+                  "ja": "せんを ひくのに つかうよ。",
+                  "reply": {
+                    "en": "I know! It's a ruler!",
+                    "ja": "わかった！ じょうぎ だね！"
+                  }
+                },
+                {
+                  "en": "It's used for 〇〇.",
+                  "ja": "〇〇 に つかうよ。",
+                  "reply": {
+                    "en": "Oh! That's a tricky one!",
+                    "ja": "わあ！ むずかしいな！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's my next quiz. It's long and thin. Ask me a question!",
+                "ja": "つぎの クイズだよ。ながくて ほそいよ。しつもんして みて！"
+              },
+              "answers": [
+                {
+                  "en": "Is it used for cutting?",
+                  "ja": "きるのに つかうの？",
+                  "reply": {
+                    "en": "No, it isn't! Here's another hint. It's used for writing.",
+                    "ja": "ううん、ちがうよ！ もう 1つ ヒント。かくのに つかうよ。"
+                  }
+                },
+                {
+                  "en": "Is it used for writing?",
+                  "ja": "かくのに つかうの？",
+                  "reply": {
+                    "en": "Yes, it is! It's yellow, too!",
+                    "ja": "うん、そうだよ！ きいろいよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So, what's my tool? Guess!",
+                "ja": "じゃあ、ぼくの どうぐは なに？ あてて！"
+              },
+              "answers": [
+                {
+                  "en": "It's a pencil!",
+                  "ja": "えんぴつ だよ！",
+                  "reply": {
+                    "en": "Right! You're a quiz master!",
+                    "ja": "せいかい！ クイズ めいじん だね！"
+                  }
+                },
+                {
+                  "en": "A pencil!",
+                  "ja": "えんぴつ！",
+                  "reply": {
+                    "en": "That's right! Well done!",
+                    "ja": "せいかい！ よく できたね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Your turn again! Give me a really hard one!",
+                "ja": "また きみの ばん！ すごく むずかしいのを ちょうだい！"
+              },
+              "answers": [
+                {
+                  "en": "It's used for cooking eggs.",
+                  "ja": "たまごを りょうりするのに つかうよ。",
+                  "reply": {
+                    "en": "Easy! A frying pan!",
+                    "ja": "かんたん！ フライパン！"
+                  }
+                },
+                {
+                  "en": "It's used for washing dishes.",
+                  "ja": "おさらを あらうのに つかうよ。",
+                  "reply": {
+                    "en": "A sponge! I use it at home!",
+                    "ja": "スポンジ！ いえで つかってるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "That was fun! Do you want to play again?",
+                "ja": "たのしかった！ もう いちど やりたい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! One more time!",
+                  "ja": "うん！ もう 1かい！",
+                  "reply": {
+                    "en": "Great! Let's play after lunch!",
+                    "ja": "いいね！ おひるの あとに やろう！"
+                  }
+                },
+                {
+                  "en": "Yes! Let's play again!",
+                  "ja": "うん！ また やろう！",
+                  "reply": {
+                    "en": "OK! I'll think of a new quiz!",
+                    "ja": "よし！ あたらしい クイズを かんがえるね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Tool quizzes are so much fun!",
+            "ja": "どうぐ クイズって すごく たのしいね！"
+          }
         }
       },
       "recap": {
@@ -2715,12 +3416,141 @@
         ],
         "aiTask": {
           "goalJa": "リコと、かみひこうきの つくりかたを First, ～. / Then, ～. で じゅんばんに せつめいしよう",
-          "starterEn": "Hi! I'm Riko. I want to make a paper plane, but I forgot how. Can you tell me the steps? What do I do first?",
+          "starterEn": "I want to make a paper plane, but I forgot how. What do I do first?",
           "targetExpressions": [
             "First, fold the paper in half.",
             "Then, fold the corners down.",
             "Throw it gently."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "I want to make a paper plane, but I forgot how. What do I do first?",
+                "ja": "かみひこうきを つくりたいけど、つくりかたを わすれちゃった。まず なにを するの？"
+              },
+              "answers": [
+                {
+                  "en": "First, fold the paper in half.",
+                  "ja": "まず、かみを はんぶんに おって。",
+                  "reply": {
+                    "en": "OK! Fold... Done!",
+                    "ja": "よし！ おって… できた！"
+                  }
+                },
+                {
+                  "en": "First, fold it in half like a book.",
+                  "ja": "まず、ほんみたいに はんぶんに おって。",
+                  "reply": {
+                    "en": "Like a book! Done!",
+                    "ja": "ほん みたいに！ できた！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What do I do next?",
+                "ja": "つぎは どう するの？"
+              },
+              "answers": [
+                {
+                  "en": "Then, fold the corners down.",
+                  "ja": "それから、かどを おりさげて。",
+                  "reply": {
+                    "en": "OK! Now it looks pointy!",
+                    "ja": "よし！ さきが とがったよ！"
+                  }
+                },
+                {
+                  "en": "Next, fold the corners to the middle.",
+                  "ja": "つぎに、かどを まんなかに むけて おって。",
+                  "reply": {
+                    "en": "OK! Now it has a point!",
+                    "ja": "よし！ さきが とがったね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Then, I fold the wings. Like this?",
+                "ja": "それから、はねを おるね。こんな かんじ？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, that's right!",
+                  "ja": "うん、あってるよ！",
+                  "reply": {
+                    "en": "Yay! My plane is ready!",
+                    "ja": "やった！ ひこうきが できた！"
+                  }
+                },
+                {
+                  "en": "Yes! Nice wings!",
+                  "ja": "うん！ いい はね！",
+                  "reply": {
+                    "en": "Thanks! It's ready!",
+                    "ja": "ありがとう！ できたよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How do I throw it?",
+                "ja": "どうやって なげるの？"
+              },
+              "answers": [
+                {
+                  "en": "Throw it gently.",
+                  "ja": "やさしく なげてね。",
+                  "reply": {
+                    "en": "OK! Gently... It's flying!",
+                    "ja": "よし！ やさしく… とんでる！"
+                  }
+                },
+                {
+                  "en": "Hold it here and push it slowly.",
+                  "ja": "ここを もって、ゆっくり おしだしてね。",
+                  "reply": {
+                    "en": "OK! Slowly... It's flying!",
+                    "ja": "よし！ ゆっくり… とんでる！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "It flew to the window! Let's make one more. What color paper do you want?",
+                "ja": "まどまで とんだよ！ もう 1つ つくろう。なにいろの かみが いい？"
+              },
+              "answers": [
+                {
+                  "en": "Red, please! Let's race!",
+                  "ja": "あかが いい！ きょうそう しよう！",
+                  "reply": {
+                    "en": "Here's a red one!",
+                    "ja": "はい、あかい かみ！"
+                  }
+                },
+                {
+                  "en": "Blue! I want a fast plane!",
+                  "ja": "あお！ はやい ひこうきが いい！",
+                  "reply": {
+                    "en": "Here's a blue one!",
+                    "ja": "はい、あおい かみ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "One, two, three, throw!",
+            "ja": "いち、に、さん、なげて！"
+          }
         }
       },
       "recap": {
@@ -3231,12 +4061,141 @@
         ],
         "aiTask": {
           "goalJa": "キコと、ペーパークラフトの つくりかたを First, ～. / Next, ～. / Then, ～. で せつめいしよう",
-          "starterEn": "Hi! I'm Kiko. Let's make a paper crown! I have paper, scissors and glue. What do we do first? And next?",
+          "starterEn": "Let's make a paper crown! I have paper, a ruler, scissors and glue. What do we do first?",
           "targetExpressions": [
             "First, ～.",
             "Next, cut along the line.",
             "Then, glue the parts together."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's make a paper crown! I have paper, a ruler, scissors and glue. What do we do first?",
+                "ja": "かみの かんむりを つくろう！ かみと じょうぎと はさみと のりが あるよ。まず なにを する？"
+              },
+              "answers": [
+                {
+                  "en": "First, draw a line with a ruler.",
+                  "ja": "まず、じょうぎで せんを ひいて。",
+                  "reply": {
+                    "en": "OK! A nice straight line!",
+                    "ja": "よし！ きれいな まっすぐの せん！"
+                  }
+                },
+                {
+                  "en": "First, draw a zigzag line.",
+                  "ja": "まず、ギザギザの せんを ひいて。",
+                  "reply": {
+                    "en": "A zigzag! It looks like a crown!",
+                    "ja": "ギザギザ！ かんむり みたい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Done! What's next?",
+                "ja": "できた！ つぎは？"
+              },
+              "answers": [
+                {
+                  "en": "Next, cut along the line.",
+                  "ja": "つぎに、せんに そって きって。",
+                  "reply": {
+                    "en": "OK! I'm cutting it now!",
+                    "ja": "よし！ いま きってるよ！"
+                  }
+                },
+                {
+                  "en": "Next, cut it with the scissors.",
+                  "ja": "つぎに、はさみで きって。",
+                  "reply": {
+                    "en": "OK! Snip, snip!",
+                    "ja": "よし！ チョキ、チョキ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oops! I cut too fast. It's not neat! What should I do?",
+                "ja": "あっ！ はやく きりすぎた。きれいに きれて ない！ どう したら いい？"
+              },
+              "answers": [
+                {
+                  "en": "That's OK! Here's another piece.",
+                  "ja": "だいじょうぶ！ もう 1まい あるよ。",
+                  "reply": {
+                    "en": "Thank you! I'll try again.",
+                    "ja": "ありがとう！ もう いちど やって みる。"
+                  }
+                },
+                {
+                  "en": "Don't worry! Cut slowly this time.",
+                  "ja": "しんぱい ないよ！ こんどは ゆっくり きって。",
+                  "reply": {
+                    "en": "OK! Slowly this time.",
+                    "ja": "うん！ こんどは ゆっくりね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now I have two long parts. What do we do then?",
+                "ja": "これで ながい パーツが 2つ。それから どう するの？"
+              },
+              "answers": [
+                {
+                  "en": "Then, glue the parts together.",
+                  "ja": "それから、パーツを のりで くっつけて。",
+                  "reply": {
+                    "en": "OK! Now it's a circle!",
+                    "ja": "よし！ まるく なった！"
+                  }
+                },
+                {
+                  "en": "Then, glue the two ends together.",
+                  "ja": "それから、りょうはしを のりで くっつけて。",
+                  "reply": {
+                    "en": "OK! Now it's round!",
+                    "ja": "よし！ まるく なったね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "It's a crown! Let's decorate it. What can we put on it?",
+                "ja": "かんむりだ！ かざりを つけよう。なにを つけようか？"
+              },
+              "answers": [
+                {
+                  "en": "First, put on some stars!",
+                  "ja": "まず、ほしを つけよう！",
+                  "reply": {
+                    "en": "Stars! It's so shiny!",
+                    "ja": "ほし！ すごく キラキラ！"
+                  }
+                },
+                {
+                  "en": "First, draw a big jewel!",
+                  "ja": "まず、おおきな ほうせきを かこう！",
+                  "reply": {
+                    "en": "A jewel! Like a real king's crown!",
+                    "ja": "ほうせき！ ほんものの おうさまの かんむり みたい！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Our crown is so pretty! Let's wear it!",
+            "ja": "かんむり、すごく きれい！ かぶって みよう！"
+          }
         }
       },
       "recap": {
@@ -3746,12 +4705,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと、からくり人形の しあげを First / Next / Then / Finally で せつめいして、うごいたら Finally, it works! と いおう",
-          "starterEn": "Hi! I'm Birimo. Our karakuri doll needs the last steps. Can you tell me the steps in order? What's the last step?",
+          "starterEn": "Our karakuri doll is almost ready! What's the first step?",
           "targetExpressions": [
             "First, put the gears in.",
             "Then, wind it up.",
             "Finally, it works!"
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Our karakuri doll is almost ready! What's the first step?",
+                "ja": "ぼくたちの からくり にんぎょう、もうすぐ できるよ！ さいしょの ステップは？"
+              },
+              "answers": [
+                {
+                  "en": "First, put the gears in.",
+                  "ja": "まず、はぐるまを いれて。",
+                  "reply": {
+                    "en": "OK! Click, click! The gears are in!",
+                    "ja": "よし！ カチッ、カチッ！ はぐるまが はいった！"
+                  }
+                },
+                {
+                  "en": "First, put the gears in here.",
+                  "ja": "まず、ここに はぐるまを いれて。",
+                  "reply": {
+                    "en": "OK! Right here! Click!",
+                    "ja": "よし！ ここだね！ カチッ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Next, I put the spring in. What do we do then?",
+                "ja": "つぎに、ばねを いれたよ。それから どう する？"
+              },
+              "answers": [
+                {
+                  "en": "Then, wind it up.",
+                  "ja": "それから、ねじを まいて。",
+                  "reply": {
+                    "en": "OK! Turn, turn, turn...",
+                    "ja": "よし！ まわして、まわして、まわして…"
+                  }
+                },
+                {
+                  "en": "Then, turn the key three times!",
+                  "ja": "それから、かぎを 3かい まわして！",
+                  "reply": {
+                    "en": "OK! One, two, three!",
+                    "ja": "よし！ 1、2、3！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "It's ready! What's the last step?",
+                "ja": "じゅんび できた！ さいごの ステップは？"
+              },
+              "answers": [
+                {
+                  "en": "Finally, let go!",
+                  "ja": "さいごに、てを はなして！",
+                  "reply": {
+                    "en": "OK! I'm letting go!",
+                    "ja": "よし！ てを はなすよ！"
+                  }
+                },
+                {
+                  "en": "Finally, put it down and let go!",
+                  "ja": "さいごに、したに おいて てを はなして！",
+                  "reply": {
+                    "en": "OK! On the floor... let go!",
+                    "ja": "よし！ ゆかに おいて… はなすよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! It's walking! It's carrying the tea! What do you say?",
+                "ja": "みて！ あるいてる！ おちゃを はこんでる！ なんて いう？"
+              },
+              "answers": [
+                {
+                  "en": "Finally, it works!",
+                  "ja": "ついに、うごいた！",
+                  "reply": {
+                    "en": "Yes! We did it!",
+                    "ja": "うん！ やったね！"
+                  }
+                },
+                {
+                  "en": "Hooray! It's walking!",
+                  "ja": "やったー！ あるいてる！",
+                  "reply": {
+                    "en": "Yes! It's so cute!",
+                    "ja": "うん！ すごく かわいい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Our doll is bringing you tea! Do you want some?",
+                "ja": "にんぎょうが おちゃを もって きたよ！ のむ？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, please! Thank you!",
+                  "ja": "うん、おねがい！ ありがとう！",
+                  "reply": {
+                    "en": "Careful, it's hot!",
+                    "ja": "きを つけて、あついよ！"
+                  }
+                },
+                {
+                  "en": "Yes! Thank you, little doll!",
+                  "ja": "うん！ ありがとう、にんぎょうさん！",
+                  "reply": {
+                    "en": "Look! It's bowing to you! So polite!",
+                    "ja": "みて！ きみに おじぎ してる！ れいぎ ただしい！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Great teamwork! Our doll works!",
+            "ja": "すてきな チームワーク！ にんぎょうが うごいたね！"
+          }
         }
       },
       "recap": {
@@ -4264,13 +5352,142 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、うまく いかなかった ことを It didn't work. で つたえて、What went wrong? / Let's try again. で もう いちど ちょうせんしよう",
-          "starterEn": "Hi! I'm Haru. Oh no, my paper boat sank in the water! It didn't work. What should I do?",
+          "starterEn": "I turned the key on my car and let it go. But it's not moving! What happened?",
           "targetExpressions": [
             "It didn't work.",
             "What went wrong?",
             "Let's remake it.",
             "Don't give up!"
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "I turned the key on my car and let it go. But it's not moving! What happened?",
+                "ja": "くるまの ねじを まいて てを はなしたんだ。でも うごかない！ どう なったの？"
+              },
+              "answers": [
+                {
+                  "en": "It didn't work.",
+                  "ja": "うまく いかなかったね。",
+                  "reply": {
+                    "en": "Yeah... I'm so sad.",
+                    "ja": "うん… すごく かなしい。"
+                  }
+                },
+                {
+                  "en": "Oh no! The car is stuck!",
+                  "ja": "あらら！ くるまが うごかないね！",
+                  "reply": {
+                    "en": "Yes, it's stuck. I'm sad.",
+                    "ja": "うん、うごかない。かなしいな。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's find out. Ask me something!",
+                "ja": "しらべよう。なにか きいて！"
+              },
+              "answers": [
+                {
+                  "en": "What went wrong?",
+                  "ja": "なにが いけなかったの？",
+                  "reply": {
+                    "en": "Well, I'm not sure.",
+                    "ja": "えーと、よく わからない。"
+                  }
+                },
+                {
+                  "en": "Haru, what went wrong?",
+                  "ja": "ハル、なにが いけなかったの？",
+                  "reply": {
+                    "en": "I don't know. Let's check!",
+                    "ja": "わからない。しらべて みよう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at the wheels. Are they OK?",
+                "ja": "タイヤを みて。だいじょうぶ？"
+              },
+              "answers": [
+                {
+                  "en": "No. The wheels are too tight.",
+                  "ja": "ううん。タイヤが きつすぎるよ。",
+                  "reply": {
+                    "en": "Oh, you're right! That's the problem!",
+                    "ja": "あっ、ほんとだ！ それが げんいん だ！"
+                  }
+                },
+                {
+                  "en": "No, they're too tight!",
+                  "ja": "ううん、きつすぎる！",
+                  "reply": {
+                    "en": "Oh! You're right!",
+                    "ja": "あっ！ そのとおり！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh no. I'm not good at this. I want to stop!",
+                "ja": "あーあ。ぼく、こういうの にがて なんだ。もう やめたい！"
+              },
+              "answers": [
+                {
+                  "en": "Don't give up!",
+                  "ja": "あきらめないで！",
+                  "reply": {
+                    "en": "Thanks! OK, I won't give up!",
+                    "ja": "ありがとう！ よし、あきらめない！"
+                  }
+                },
+                {
+                  "en": "It's OK! Let's try again!",
+                  "ja": "だいじょうぶ！ もう いちど やろう！",
+                  "reply": {
+                    "en": "Thanks! You're right!",
+                    "ja": "ありがとう！ そうだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So, what should we do now?",
+                "ja": "じゃあ、いま なにを したら いい？"
+              },
+              "answers": [
+                {
+                  "en": "Let's remake it.",
+                  "ja": "つくりなおそう。",
+                  "reply": {
+                    "en": "Yes! Let's loosen the wheels!",
+                    "ja": "うん！ タイヤを ゆるめよう！"
+                  }
+                },
+                {
+                  "en": "Let's remake it together!",
+                  "ja": "いっしょに つくりなおそう！",
+                  "reply": {
+                    "en": "Yes! Together is better!",
+                    "ja": "うん！ いっしょの ほうが いいね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Look! It's moving now! Thanks for helping me!",
+            "ja": "みて！ うごいたよ！ てつだって くれて ありがとう！"
+          }
         }
       },
       "recap": {
@@ -4783,13 +6000,174 @@
         ],
         "aiTask": {
           "goalJa": "リコと、かんたんな ものの つくりかたを First / Next / Then / Finally の 4つの ステップで はっぴょうしよう。ほんとうの なまえは いわなくて OK",
-          "starterEn": "Hi! I'm Riko. Welcome to the How-To Show! What will you show us today? Please tell us the steps.",
+          "starterEn": "Welcome to the How-To Show! What will you show us today?",
           "targetExpressions": [
             "Today, I'll show you how to make ～.",
             "First, ～. Next, ～.",
             "Then, ～. Finally, ～.",
             "Thank you for watching!"
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Welcome to the How-To Show! What will you show us today?",
+                "ja": "つくりかた はっぴょうかいへ ようこそ！ きょうは なにを みせて くれるの？"
+              },
+              "answers": [
+                {
+                  "en": "Today, I'll show you how to make a paper plane.",
+                  "ja": "きょうは、かみひこうきの つくりかたを みせるね。",
+                  "reply": {
+                    "en": "A paper plane! How fun!",
+                    "ja": "かみひこうき！ たのしそう！"
+                  }
+                },
+                {
+                  "en": "Today, I'll show you how to make a paper cup.",
+                  "ja": "きょうは、かみコップの つくりかたを みせるね。",
+                  "reply": {
+                    "en": "A paper cup! Great idea!",
+                    "ja": "かみコップ！ いい アイデア！"
+                  }
+                },
+                {
+                  "en": "Today, I'll show you how to make 〇〇.",
+                  "ja": "きょうは、〇〇 の つくりかたを みせるね。",
+                  "reply": {
+                    "en": "Oh, how exciting!",
+                    "ja": "わあ、わくわくする！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Please tell us the first steps!",
+                "ja": "さいしょの ステップを おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "First, get some paper. Next, fold it in half.",
+                  "ja": "まず、かみを よういして。つぎに、はんぶんに おって。",
+                  "reply": {
+                    "en": "Got it! Paper, then fold!",
+                    "ja": "わかった！ かみ、それから おる！"
+                  }
+                },
+                {
+                  "en": "First, cut a square. Next, fold it in half.",
+                  "ja": "まず、しかくを きって。つぎに、はんぶんに おって。",
+                  "reply": {
+                    "en": "Got it! A square, then fold!",
+                    "ja": "わかった！ しかく、それから おる！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What do we do then?",
+                "ja": "それから どう するの？"
+              },
+              "answers": [
+                {
+                  "en": "Then, fold the corners. Finally, open it up!",
+                  "ja": "それから、かどを おって。さいごに、ひらいて！",
+                  "reply": {
+                    "en": "Wow! That's so easy!",
+                    "ja": "わあ！ すごく かんたん！"
+                  }
+                },
+                {
+                  "en": "Then, fold it again. Finally, it's done!",
+                  "ja": "それから、もう いちど おって。さいごに、できあがり！",
+                  "reply": {
+                    "en": "Wow! You make it look easy!",
+                    "ja": "わあ！ かんたんそうに みえるね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can I try it, too?",
+                "ja": "わたしも やって いい？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Here's some paper.",
+                  "ja": "いいよ！ はい、かみ。",
+                  "reply": {
+                    "en": "Thanks! Look, I made one!",
+                    "ja": "ありがとう！ みて、できたよ！"
+                  }
+                },
+                {
+                  "en": "Of course! Let's do it together.",
+                  "ja": "もちろん！ いっしょに やろう。",
+                  "reply": {
+                    "en": "Yay! Look, we made two!",
+                    "ja": "やった！ みて、2つ できた！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "That was a great show! What do you say at the end?",
+                "ja": "すてきな はっぴょう だったね！ さいごに なんて いう？"
+              },
+              "answers": [
+                {
+                  "en": "Thank you for watching!",
+                  "ja": "みて くれて ありがとう！",
+                  "reply": {
+                    "en": "Listen! Everyone is clapping!",
+                    "ja": "きいて！ みんな はくしゅ してるよ！"
+                  }
+                },
+                {
+                  "en": "That's all! Thank you for watching!",
+                  "ja": "これで おわり！ みて くれて ありがとう！",
+                  "reply": {
+                    "en": "Yes! Everyone loved it!",
+                    "ja": "うん！ みんな だいすき だって！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Next, it's my turn! I'll show you how to make a pinwheel. Are you ready?",
+                "ja": "つぎは わたしの ばん！ かざぐるまの つくりかたを みせるね。じゅんびは いい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I'm ready!",
+                  "ja": "うん！ じゅんび できた！",
+                  "reply": {
+                    "en": "Great! Let's start!",
+                    "ja": "よし！ はじめよう！"
+                  }
+                },
+                {
+                  "en": "Yes! I love pinwheels!",
+                  "ja": "うん！ かざぐるま だいすき！",
+                  "reply": {
+                    "en": "Me too! They spin so fast!",
+                    "ja": "わたしも！ くるくる まわるよね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thank you for coming to the How-To Show!",
+            "ja": "つくりかた はっぴょうかいに きて くれて ありがとう！"
+          }
         }
       },
       "recap": {
@@ -5281,13 +6659,142 @@
         ],
         "aiTask": {
           "goalJa": "リコと、工房の あんぜんの きまりを You have to ～. で つたえよう。Do I have to ～? と きかれたら Yes, you do. で こたえよう",
-          "starterEn": "Hi! I'm Riko. Let's pretend I'm new here. What do I have to do first?",
+          "starterEn": "Let's pretend I'm new here. What do I have to do first?",
           "targetExpressions": [
             "You have to wear goggles.",
             "You have to wear gloves.",
             "Do I have to ～?",
             "Yes, you do."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm new here. What do I have to do first?",
+                "ja": "わたしが ここに きたばかりの ふりを するね。まず なにを しなきゃ いけない？"
+              },
+              "answers": [
+                {
+                  "en": "You have to wear goggles.",
+                  "ja": "ゴーグルを つけなきゃ いけないよ。",
+                  "reply": {
+                    "en": "Goggles? OK! I'm putting them on.",
+                    "ja": "ゴーグル？ わかった！ いま つけるね。"
+                  }
+                },
+                {
+                  "en": "You have to wear goggles. They keep your eyes safe.",
+                  "ja": "ゴーグルを つけなきゃ いけないよ。めを まもって くれるの。",
+                  "reply": {
+                    "en": "Oh, I see! OK, goggles on!",
+                    "ja": "なるほど！ よし、ゴーグル つけた！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Got them on! What else?",
+                "ja": "つけたよ！ ほかには？"
+              },
+              "answers": [
+                {
+                  "en": "You have to wear gloves.",
+                  "ja": "てぶくろを つけなきゃ いけないよ。",
+                  "reply": {
+                    "en": "Gloves! OK, done!",
+                    "ja": "てぶくろ！ よし、できた！"
+                  }
+                },
+                {
+                  "en": "You have to tie back long hair.",
+                  "ja": "ながい かみは むすばなきゃ いけないよ。",
+                  "reply": {
+                    "en": "OK! My hair is tied back now.",
+                    "ja": "わかった！ かみを むすんだよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you're the master, and I'll ask you. Do I have to wear goggles all the time?",
+                "ja": "こんどは きみが おやかた。わたしが きくね。ゴーグルは ずっと つけなきゃ いけない？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, you do.",
+                  "ja": "うん、そうだよ。",
+                  "reply": {
+                    "en": "OK! I'll keep them on!",
+                    "ja": "わかった！ ずっと つけて おくね！"
+                  }
+                },
+                {
+                  "en": "Yes! They protect your eyes.",
+                  "ja": "うん！ めを まもって くれるよ。",
+                  "reply": {
+                    "en": "OK! My eyes are safe!",
+                    "ja": "わかった！ めは あんぜん！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now I'm the master again. Ask me something!",
+                "ja": "こんどは また わたしが おやかた。なにか きいて！"
+              },
+              "answers": [
+                {
+                  "en": "Do I have to wear gloves, too?",
+                  "ja": "てぶくろも つけなきゃ いけない？",
+                  "reply": {
+                    "en": "Yes, you do! Gloves keep your hands safe.",
+                    "ja": "うん、そうだよ！ てぶくろは てを まもって くれるの。"
+                  }
+                },
+                {
+                  "en": "Do I have to clean up?",
+                  "ja": "かたづけを しなきゃ いけない？",
+                  "reply": {
+                    "en": "Yes, you do! A clean workshop is safe.",
+                    "ja": "うん、そうだよ！ きれいな こうぼうは あんぜん なの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! Birimo is a robot. Does he have to wear goggles?",
+                "ja": "みて！ ビリモは ロボット だよ。ゴーグルを つけなきゃ いけない？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, he does! Everyone has to.",
+                  "ja": "うん、つけなきゃ！ みんな そうだよ。",
+                  "reply": {
+                    "en": "Ha ha! He looks so funny!",
+                    "ja": "あはは！ すごく おもしろい かお！"
+                  }
+                },
+                {
+                  "en": "Yes! Everyone has to wear goggles.",
+                  "ja": "うん！ みんな ゴーグルを つけなきゃ いけないよ。",
+                  "reply": {
+                    "en": "That's right! Safety first!",
+                    "ja": "そのとおり！ あんぜん だいいち！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Now we're ready to work safely!",
+            "ja": "これで あんぜんに さぎょう できるね！"
+          }
         }
       },
       "recap": {
@@ -5794,12 +7301,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと、あぶない ものの まえで、You must not ～. / You must ～. で ともだちに ちゅういしよう",
-          "starterEn": "Hi! I'm Birimo. Oh, look! There's a hot iron on the table. A little boy wants to touch it. What should I tell him?",
+          "starterEn": "Oh, look! There's a hot machine on the table. A little boy wants to touch it. What should I tell him?",
           "targetExpressions": [
             "You must not touch it.",
             "It's hot.",
             "You must wait."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Oh, look! There's a hot machine on the table. A little boy wants to touch it. What should I tell him?",
+                "ja": "あっ、みて！ テーブルに あつい きかいが ある。ちいさな おとこのこが さわりたがってる。なんて いえば いい？"
+              },
+              "answers": [
+                {
+                  "en": "You must not touch it.",
+                  "ja": "さわっては いけないよ。",
+                  "reply": {
+                    "en": "OK! I'll tell him. Stop!",
+                    "ja": "わかった！ いって くるね。ストップ！"
+                  }
+                },
+                {
+                  "en": "Stop! You must not touch it!",
+                  "ja": "ストップ！ さわっては いけないよ！",
+                  "reply": {
+                    "en": "Good! He pulled his hand back.",
+                    "ja": "よかった！ てを ひっこめたよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "He asks why. What do I say?",
+                "ja": "どうしてって きいてるよ。なんて いう？"
+              },
+              "answers": [
+                {
+                  "en": "It's hot.",
+                  "ja": "あついからだよ。",
+                  "reply": {
+                    "en": "Right! It's very hot!",
+                    "ja": "そうだね！ とても あついよね！"
+                  }
+                },
+                {
+                  "en": "It's hot. You can get hurt.",
+                  "ja": "あついよ。けがを するよ。",
+                  "reply": {
+                    "en": "Right! He understands now.",
+                    "ja": "そうだね！ わかって くれたよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now he wants to use the hot parts. When can he use them?",
+                "ja": "こんどは あつい パーツを つかいたいって。いつ つかえるの？"
+              },
+              "answers": [
+                {
+                  "en": "You must wait.",
+                  "ja": "まって いなくちゃ いけないよ。",
+                  "reply": {
+                    "en": "OK! Let's wait together!",
+                    "ja": "わかった！ いっしょに まとう！"
+                  }
+                },
+                {
+                  "en": "Wait until they cool down.",
+                  "ja": "さめるまで まってね。",
+                  "reply": {
+                    "en": "OK! He'll wait.",
+                    "ja": "わかった！ まつって。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at this sign. It says, Danger! Hot! What must we do?",
+                "ja": "この かんばんを みて。きけん！ あつい！って かいて あるよ。どう しなきゃ いけない？"
+              },
+              "answers": [
+                {
+                  "en": "We must not touch it.",
+                  "ja": "さわっては いけないね。",
+                  "reply": {
+                    "en": "Right! Hands away!",
+                    "ja": "そうだね！ てを はなして！"
+                  }
+                },
+                {
+                  "en": "We must be careful.",
+                  "ja": "きを つけなきゃ いけないね。",
+                  "reply": {
+                    "en": "Right! Very careful!",
+                    "ja": "そうだね！ よく きを つけよう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oops! Riko is running in the workshop! What do we tell her?",
+                "ja": "あっ！ リコが こうぼうで はしってる！ なんて いおう？"
+              },
+              "answers": [
+                {
+                  "en": "You must not run!",
+                  "ja": "はしっては いけないよ！",
+                  "reply": {
+                    "en": "Good! She stopped running.",
+                    "ja": "よかった！ はしるのを やめたよ。"
+                  }
+                },
+                {
+                  "en": "You must walk!",
+                  "ja": "あるかなくちゃ だめだよ！",
+                  "reply": {
+                    "en": "Good! She's walking now.",
+                    "ja": "よかった！ いまは あるいてるよ。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Safety first! Thanks for helping me!",
+            "ja": "あんぜん だいいち！ てつだって くれて ありがとう！"
+          }
         }
       },
       "recap": {
@@ -6305,12 +7941,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、あせっている ともだちに You don't have to hurry. / Take your time. と やさしく こえを かけよう",
-          "starterEn": "Hi! I'm Haru. I'm making a birthday card, but it's taking so long! I'm worried. What do you think?",
+          "starterEn": "I'm making a birthday card, but it's taking so long! I'm so worried!",
           "targetExpressions": [
             "You don't have to hurry.",
             "Take your time.",
             "You don't have to be perfect."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "I'm making a birthday card, but it's taking so long! I'm so worried!",
+                "ja": "たんじょうびカードを つくってるけど、すごく じかんが かかるんだ！ しんぱいだよ！"
+              },
+              "answers": [
+                {
+                  "en": "You don't have to hurry.",
+                  "ja": "いそがなくて いいよ。",
+                  "reply": {
+                    "en": "Really? Thanks. I feel better.",
+                    "ja": "ほんと？ ありがとう。ほっと した。"
+                  }
+                },
+                {
+                  "en": "It's OK. Take your time.",
+                  "ja": "だいじょうぶ。ゆっくりで いいよ。",
+                  "reply": {
+                    "en": "Thanks. OK, I'll go slowly.",
+                    "ja": "ありがとう。よし、ゆっくり やるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "But look. This line isn't straight!",
+                "ja": "でも みて。この せん、まっすぐじゃ ない！"
+              },
+              "answers": [
+                {
+                  "en": "You don't have to be perfect.",
+                  "ja": "かんぺきじゃ なくて いいよ。",
+                  "reply": {
+                    "en": "Really? Thanks!",
+                    "ja": "ほんと？ ありがとう！"
+                  }
+                },
+                {
+                  "en": "That's OK! It looks really nice.",
+                  "ja": "だいじょうぶ！ すごく すてきだよ。",
+                  "reply": {
+                    "en": "Thanks! You're kind.",
+                    "ja": "ありがとう！ やさしいね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "This card is for my mom. Do you make cards, too?",
+                "ja": "この カードは ママに あげるんだ。きみも カードを つくる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I made a card for my dad.",
+                  "ja": "うん！ パパに カードを つくったよ。",
+                  "reply": {
+                    "en": "Nice! Handmade cards are special!",
+                    "ja": "いいね！ てづくりの カードは とくべつ だよね！"
+                  }
+                },
+                {
+                  "en": "No, but I want to try!",
+                  "ja": "ううん、でも やって みたい！",
+                  "reply": {
+                    "en": "Let's make one together someday!",
+                    "ja": "いつか いっしょに つくろう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh no, everyone is finished! I'm still working!",
+                "ja": "あーあ、みんな おわってる！ ぼくは まだ やってる！"
+              },
+              "answers": [
+                {
+                  "en": "Take your time.",
+                  "ja": "ゆっくりで いいよ。",
+                  "reply": {
+                    "en": "Thanks! You're a good friend.",
+                    "ja": "ありがとう！ いい ともだち だね。"
+                  }
+                },
+                {
+                  "en": "You don't have to hurry. We can wait.",
+                  "ja": "いそがなくて いいよ。まってるよ。",
+                  "reply": {
+                    "en": "Thanks! I'll finish soon.",
+                    "ja": "ありがとう！ もうすぐ おわるよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Done! Look! What do you think?",
+                "ja": "できた！ みて！ どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "It's beautiful! Your mom will love it!",
+                  "ja": "きれい！ ママ、きっと よろこぶよ！",
+                  "reply": {
+                    "en": "Thank you! I'm so happy!",
+                    "ja": "ありがとう！ すごく うれしい！"
+                  }
+                },
+                {
+                  "en": "Wow! It looks great!",
+                  "ja": "わあ！ すごく いいね！",
+                  "reply": {
+                    "en": "Thanks! I worked hard!",
+                    "ja": "ありがとう！ がんばったんだ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thanks for being so kind to me!",
+            "ja": "やさしく して くれて ありがとう！"
+          }
         }
       },
       "recap": {
@@ -6818,12 +8583,149 @@
         ],
         "aiTask": {
           "goalJa": "リコと、工房の おやかたに May I use ～? と ていねいに きいて、どうぐを かりよう。かりたら Thank you! と いおう",
-          "starterEn": "Hi! I'm Riko. Let's pretend I'm the workshop master. These are my tools. Do you need anything?",
+          "starterEn": "Let's pretend I'm the workshop master. These are my tools. Do you need anything?",
           "targetExpressions": [
             "May I use this ～?",
             "Sure. Here you are.",
             "Thank you!"
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm the workshop master. These are my tools. Do you need anything?",
+                "ja": "わたしが こうぼうの おやかたの ふりを するね。これは わたしの どうぐ。なにか いる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! May I use this hammer?",
+                  "ja": "うん！ この かなづちを つかっても いいですか？",
+                  "reply": {
+                    "en": "Sure!",
+                    "ja": "いいよ！"
+                  }
+                },
+                {
+                  "en": "Yes, please. May I use this saw?",
+                  "ja": "うん、おねがい。この のこぎりを つかっても いいですか？",
+                  "reply": {
+                    "en": "Of course!",
+                    "ja": "もちろん！"
+                  }
+                },
+                {
+                  "en": "Yes! May I use this 〇〇?",
+                  "ja": "うん！ この 〇〇 を つかっても いいですか？",
+                  "reply": {
+                    "en": "OK!",
+                    "ja": "いいよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Be careful with it. Here you are.",
+                "ja": "きを つけてね。はい、どうぞ。"
+              },
+              "answers": [
+                {
+                  "en": "Thank you!",
+                  "ja": "ありがとう！",
+                  "reply": {
+                    "en": "You're welcome!",
+                    "ja": "どういたしまして！"
+                  }
+                },
+                {
+                  "en": "Thank you! I'll be careful.",
+                  "ja": "ありがとう！ きを つけるね。",
+                  "reply": {
+                    "en": "Good! Safety first!",
+                    "ja": "いいね！ あんぜん だいいち！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now I'm making a box. I need some glue. You have glue! May I use it?",
+                "ja": "いま はこを つくってるの。のりが いるな。きみ、のりを もってるね！ つかっても いい？"
+              },
+              "answers": [
+                {
+                  "en": "Sure. Here you are.",
+                  "ja": "いいよ。はい、どうぞ。",
+                  "reply": {
+                    "en": "Thank you so much!",
+                    "ja": "ほんとうに ありがとう！"
+                  }
+                },
+                {
+                  "en": "Of course! Here's the glue.",
+                  "ja": "もちろん！ はい、のり。",
+                  "reply": {
+                    "en": "Thanks! You're kind!",
+                    "ja": "ありがとう！ やさしいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh, look. This whistle is fun! Ask me!",
+                "ja": "あっ、みて。この ふえ、おもしろいよ！ きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "May I use this whistle?",
+                  "ja": "この ふえを つかっても いいですか？",
+                  "reply": {
+                    "en": "Sure. But not too loud!",
+                    "ja": "いいよ。でも おおきな おとは だめ！"
+                  }
+                },
+                {
+                  "en": "May I blow the whistle?",
+                  "ja": "ふえを ふいても いいですか？",
+                  "reply": {
+                    "en": "OK! But just one time!",
+                    "ja": "いいよ！ でも 1かい だけね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh, you're looking at my scissors! I'm using them now. You can use them after me. Sorry!",
+                "ja": "あっ、わたしの はさみを みてるね！ いま わたしが つかってるの。わたしの あとで つかってね。ごめんね！"
+              },
+              "answers": [
+                {
+                  "en": "That's OK. Thanks!",
+                  "ja": "だいじょうぶ。ありがとう！",
+                  "reply": {
+                    "en": "Thanks for waiting!",
+                    "ja": "まって くれて ありがとう！"
+                  }
+                },
+                {
+                  "en": "It's OK. I can wait.",
+                  "ja": "だいじょうぶ。まてるよ。",
+                  "reply": {
+                    "en": "Thanks! Here they are now.",
+                    "ja": "ありがとう！ はい、どうぞ。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "You asked so nicely! Thank you!",
+            "ja": "とても ていねいに きけたね！ ありがとう！"
+          }
         }
       },
       "recap": {
@@ -7339,13 +9241,174 @@
         ],
         "aiTask": {
           "goalJa": "キコと、工房や きょうしつの きまりを We must ～. / We have to ～. / We should ～. で 3つ かんがえよう",
-          "starterEn": "Hi! I'm Kiko. Let's make a rules poster for our classroom. What's rule number one?",
+          "starterEn": "Let's make a rules poster for the workshop! What's rule number one?",
           "targetExpressions": [
             "We must ～.",
             "We have to ～.",
             "We should ～.",
             "Rule number one: ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's make a rules poster for the workshop! What's rule number one?",
+                "ja": "こうぼうの きまりポスターを つくろう！ きまり その1は？"
+              },
+              "answers": [
+                {
+                  "en": "Rule number one: We must wear goggles.",
+                  "ja": "きまり その1：ゴーグルを つけなければ ならない。",
+                  "reply": {
+                    "en": "Good one! I'll write it big!",
+                    "ja": "いいね！ おおきく かくね！"
+                  }
+                },
+                {
+                  "en": "Rule number one: We must clean up.",
+                  "ja": "きまり その1：かたづけを しなければ ならない。",
+                  "reply": {
+                    "en": "Yes! A clean room is nice!",
+                    "ja": "そう！ きれいな へやは いいよね！"
+                  }
+                },
+                {
+                  "en": "Rule number one: We must 〇〇.",
+                  "ja": "きまり その1：〇〇 しなければ ならない。",
+                  "reply": {
+                    "en": "Good idea! I'll write it down!",
+                    "ja": "いい かんがえ！ かいて おくね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What's rule number two?",
+                "ja": "きまり その2は？"
+              },
+              "answers": [
+                {
+                  "en": "Rule number two: We have to share tools.",
+                  "ja": "きまり その2：どうぐを かしあわなければ ならない。",
+                  "reply": {
+                    "en": "Yes! Sharing is important!",
+                    "ja": "そう！ かしあうのは だいじ！"
+                  }
+                },
+                {
+                  "en": "Rule number two: We have to be quiet.",
+                  "ja": "きまり その2：しずかに しなければ ならない。",
+                  "reply": {
+                    "en": "Yes! Then we can think!",
+                    "ja": "そう！ そうすれば よく かんがえられるね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And rule number three?",
+                "ja": "じゃあ、きまり その3は？"
+              },
+              "answers": [
+                {
+                  "en": "We should help each other!",
+                  "ja": "たすけあう ほうが いいよ！",
+                  "reply": {
+                    "en": "I love that one!",
+                    "ja": "それ だいすき！"
+                  }
+                },
+                {
+                  "en": "We should say thank you.",
+                  "ja": "ありがとうを いう ほうが いいよ。",
+                  "reply": {
+                    "en": "Yes! Thank you is a magic word!",
+                    "ja": "そう！ ありがとうは まほうの ことば！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can we run in the workshop?",
+                "ja": "こうぼうで はしっても いい？"
+              },
+              "answers": [
+                {
+                  "en": "No! We must not run.",
+                  "ja": "だめ！ はしっては いけないよ。",
+                  "reply": {
+                    "en": "Right! Let's add that, too!",
+                    "ja": "そうだね！ それも かこう！"
+                  }
+                },
+                {
+                  "en": "No. We have to walk.",
+                  "ja": "ううん。あるかなくちゃ いけないよ。",
+                  "reply": {
+                    "en": "Right! Walking is safe!",
+                    "ja": "そうだね！ あるくのが あんぜん！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I'll draw the pictures! What should I draw?",
+                "ja": "わたしが えを かくね！ なにを かこうか？"
+              },
+              "answers": [
+                {
+                  "en": "Goggles and a big broom!",
+                  "ja": "ゴーグルと おおきな ほうき！",
+                  "reply": {
+                    "en": "OK! Goggles and a broom!",
+                    "ja": "よし！ ゴーグルと ほうき！"
+                  }
+                },
+                {
+                  "en": "Some friends helping each other!",
+                  "ja": "たすけあう ともだち！",
+                  "reply": {
+                    "en": "OK! Happy friends!",
+                    "ja": "よし！ たのしそうな ともだち！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "The poster is done! Where should we put it?",
+                "ja": "ポスターが できた！ どこに はろうか？"
+              },
+              "answers": [
+                {
+                  "en": "On the door!",
+                  "ja": "ドアに！",
+                  "reply": {
+                    "en": "Good idea! Everyone can see it!",
+                    "ja": "いい かんがえ！ みんなが みられるね！"
+                  }
+                },
+                {
+                  "en": "Next to the window!",
+                  "ja": "まどの よこに！",
+                  "reply": {
+                    "en": "Nice! It's easy to see there!",
+                    "ja": "いいね！ そこなら よく みえる！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Our poster looks great! Let's follow the rules!",
+            "ja": "ポスター、すてき！ きまりを まもろうね！"
+          }
         }
       },
       "recap": {
@@ -7856,13 +9919,142 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと、つかれた ともだちや かぜを ひいた ともだちに You should ～. / You shouldn't ～. で アドバイスしよう",
-          "starterEn": "Hi! I'm Birimo. I worked all day, and now my head feels heavy. I'm so tired. What should I do?",
+          "starterEn": "I worked all day. Now my head feels heavy. How do I look?",
           "targetExpressions": [
             "You look tired.",
             "You should rest.",
             "You should drink some water.",
             "You shouldn't ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "I worked all day. Now my head feels heavy. How do I look?",
+                "ja": "1にちじゅう はたらいたんだ。いま あたまが おもいの。ぼく、どう みえる？"
+              },
+              "answers": [
+                {
+                  "en": "You look tired.",
+                  "ja": "つかれてる みたい。",
+                  "reply": {
+                    "en": "Yes, I'm so tired.",
+                    "ja": "うん、すごく つかれたよ。"
+                  }
+                },
+                {
+                  "en": "You look tired, Birimo.",
+                  "ja": "ビリモ、つかれてる みたい。",
+                  "reply": {
+                    "en": "Yes, I'm very tired.",
+                    "ja": "うん、とても つかれた。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What should I do?",
+                "ja": "どう したら いい？"
+              },
+              "answers": [
+                {
+                  "en": "You should rest.",
+                  "ja": "やすんだ ほうが いいよ。",
+                  "reply": {
+                    "en": "OK, I'll lie down.",
+                    "ja": "わかった、よこに なるね。"
+                  }
+                },
+                {
+                  "en": "You should sleep a little.",
+                  "ja": "すこし ねた ほうが いいよ。",
+                  "reply": {
+                    "en": "A little nap! Good idea!",
+                    "ja": "ちょっと おひるね！ いい かんがえ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "But I want to finish my toy tonight!",
+                "ja": "でも こんや おもちゃを しあげたいんだ！"
+              },
+              "answers": [
+                {
+                  "en": "You shouldn't work too late.",
+                  "ja": "おそくまで はたらかない ほうが いいよ。",
+                  "reply": {
+                    "en": "OK, you're right. I can finish it tomorrow.",
+                    "ja": "うん、そうだね。あした しあげれば いいね。"
+                  }
+                },
+                {
+                  "en": "You shouldn't stay up late.",
+                  "ja": "よふかし しない ほうが いいよ。",
+                  "reply": {
+                    "en": "OK. I'll finish it tomorrow.",
+                    "ja": "わかった。あした しあげるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "My throat is dry, too!",
+                "ja": "のども からからだよ！"
+              },
+              "answers": [
+                {
+                  "en": "You should drink some water.",
+                  "ja": "みずを のんだ ほうが いいよ。",
+                  "reply": {
+                    "en": "Thanks! The water is so cold!",
+                    "ja": "ありがとう！ みず、すごく つめたい！"
+                  }
+                },
+                {
+                  "en": "Here's some water. Drink it slowly.",
+                  "ja": "はい、みず。ゆっくり のんでね。",
+                  "reply": {
+                    "en": "Thanks! That's much better!",
+                    "ja": "ありがとう！ ずっと らくに なった！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I feel a little better. Can I play a game now?",
+                "ja": "すこし よく なったよ。いま ゲームを しても いい？"
+              },
+              "answers": [
+                {
+                  "en": "You should rest first.",
+                  "ja": "まず やすんだ ほうが いいよ。",
+                  "reply": {
+                    "en": "OK, OK! I'll go to bed.",
+                    "ja": "わかった、わかった！ ねるね。"
+                  }
+                },
+                {
+                  "en": "You shouldn't play now. Go to bed!",
+                  "ja": "いまは あそばない ほうが いいよ。ねてね！",
+                  "reply": {
+                    "en": "You're right! Bed first!",
+                    "ja": "そうだね！ まずは ねる！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thanks for taking care of me! Good night!",
+            "ja": "やさしく して くれて ありがとう！ おやすみ！"
+          }
         }
       },
       "recap": {
@@ -8370,12 +10562,149 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、すきな ゲームの ルールを First, you have to ～. / Then, you can ～. / You must not ～. で せつめいしよう",
-          "starterEn": "Hi! I'm Haru. I want to play your favorite game. But I don't know the rules. Can you teach me? What do I have to do first?",
+          "starterEn": "I want to play your favorite game. But I don't know the rules. What do I have to do first?",
           "targetExpressions": [
             "First, you have to ～.",
             "Then, you can ～.",
             "You must not ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "I want to play your favorite game. But I don't know the rules. What do I have to do first?",
+                "ja": "きみの すきな ゲームを したいな。でも ルールを しらないんだ。まず なにを しなきゃ いけない？"
+              },
+              "answers": [
+                {
+                  "en": "First, you have to roll the dice.",
+                  "ja": "まず、サイコロを ふらなきゃ いけないよ。",
+                  "reply": {
+                    "en": "OK! Roll the dice. Got it!",
+                    "ja": "よし！ サイコロを ふるんだね。わかった！"
+                  }
+                },
+                {
+                  "en": "First, you have to pick a card.",
+                  "ja": "まず、カードを 1まい ひかなきゃ いけないよ。",
+                  "reply": {
+                    "en": "OK! Pick a card. Easy!",
+                    "ja": "よし！ カードを ひくんだね。かんたん！"
+                  }
+                },
+                {
+                  "en": "First, you have to 〇〇.",
+                  "ja": "まず、〇〇 しなきゃ いけないよ。",
+                  "reply": {
+                    "en": "OK! That sounds easy!",
+                    "ja": "よし！ かんたんそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What can I do then?",
+                "ja": "それから なにが できるの？"
+              },
+              "answers": [
+                {
+                  "en": "Then, you can move your piece.",
+                  "ja": "それから、コマを すすめられるよ。",
+                  "reply": {
+                    "en": "Great! Here I go!",
+                    "ja": "やった！ いくよ！"
+                  }
+                },
+                {
+                  "en": "Then, you can take a star.",
+                  "ja": "それから、ほしを 1つ もらえるよ。",
+                  "reply": {
+                    "en": "A star! I want lots of stars!",
+                    "ja": "ほし！ たくさん ほしいな！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can I look at the cards first?",
+                "ja": "さきに カードを みても いい？"
+              },
+              "answers": [
+                {
+                  "en": "No! You must not look at the cards.",
+                  "ja": "だめ！ カードを みては いけないよ。",
+                  "reply": {
+                    "en": "Oops! Sorry!",
+                    "ja": "おっと！ ごめん！"
+                  }
+                },
+                {
+                  "en": "No. You must not peek!",
+                  "ja": "ううん。のぞいては いけないよ！",
+                  "reply": {
+                    "en": "OK, no peeking!",
+                    "ja": "わかった、のぞかない！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How do you win?",
+                "ja": "どうやったら かてるの？"
+              },
+              "answers": [
+                {
+                  "en": "The first player at the goal wins!",
+                  "ja": "さいしょに ゴールした ひとの かち！",
+                  "reply": {
+                    "en": "OK! I'll try hard!",
+                    "ja": "よし！ がんばるぞ！"
+                  }
+                },
+                {
+                  "en": "You have to get five stars.",
+                  "ja": "ほしを 5つ あつめなきゃ いけないよ。",
+                  "reply": {
+                    "en": "Five stars! I can do it!",
+                    "ja": "ほし 5つ！ できるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can I go first?",
+                "ja": "ぼくが さきに やっても いい？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! You can go first.",
+                  "ja": "いいよ！ さきに やって いいよ。",
+                  "reply": {
+                    "en": "Yay! Let's play!",
+                    "ja": "やった！ あそぼう！"
+                  }
+                },
+                {
+                  "en": "OK! Here's the dice.",
+                  "ja": "いいよ！ はい、サイコロ。",
+                  "reply": {
+                    "en": "Thanks! Here I go!",
+                    "ja": "ありがとう！ いくよ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "This game is so fun already!",
+            "ja": "この ゲーム、もう たのしい！"
+          }
         }
       },
       "recap": {
@@ -8883,13 +11212,142 @@
         ],
         "aiTask": {
           "goalJa": "リコと、すごろくで あそびながら It's your turn. / Whose turn is it? / You can move ～ spaces. と いいあおう",
-          "starterEn": "Hi! I'm Riko. Let's play a board game! I rolled a four. One, two, three, four. Now, whose turn is it?",
+          "starterEn": "Let's play a board game! I rolled a four. One, two, three, four. Now, whose turn is it?",
           "targetExpressions": [
             "It's your turn.",
             "Whose turn is it?",
             "You can move ～ spaces.",
             "Go back ～ spaces."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's play a board game! I rolled a four. One, two, three, four. Now, whose turn is it?",
+                "ja": "ボードゲームを しよう！ 4が でたよ。1、2、3、4。さて、だれの ばん？"
+              },
+              "answers": [
+                {
+                  "en": "It's my turn!",
+                  "ja": "わたしの ばん！",
+                  "reply": {
+                    "en": "Go ahead! Roll the dice!",
+                    "ja": "どうぞ！ サイコロを ふって！"
+                  }
+                },
+                {
+                  "en": "Me! Let me roll!",
+                  "ja": "わたし！ ふらせて！",
+                  "reply": {
+                    "en": "OK! Roll it!",
+                    "ja": "いいよ！ ふって！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "You rolled a five! Count the spaces!",
+                "ja": "5が でたね！ マスを かぞえて！"
+              },
+              "answers": [
+                {
+                  "en": "One, two, three, four, five!",
+                  "ja": "1、2、3、4、5！",
+                  "reply": {
+                    "en": "Oh! It's a squid square!",
+                    "ja": "あっ！ イカの マス だ！"
+                  }
+                },
+                {
+                  "en": "OK! Five spaces!",
+                  "ja": "よし！ 5マス！",
+                  "reply": {
+                    "en": "Oh! You're on a squid square!",
+                    "ja": "あっ！ イカの マスに とまったね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What does the squid square say?",
+                "ja": "イカの マスには なんて かいて ある？"
+              },
+              "answers": [
+                {
+                  "en": "Go back two spaces.",
+                  "ja": "2マス もどる。",
+                  "reply": {
+                    "en": "Oops! Bad luck!",
+                    "ja": "あーあ！ ざんねん！"
+                  }
+                },
+                {
+                  "en": "It says, go back two spaces.",
+                  "ja": "2マス もどるって かいて あるよ。",
+                  "reply": {
+                    "en": "Oh no! Bad luck!",
+                    "ja": "あらら！ ざんねん！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now, who's next? I forgot!",
+                "ja": "さて、つぎは だれ？ わすれちゃった！"
+              },
+              "answers": [
+                {
+                  "en": "It's your turn!",
+                  "ja": "きみの ばん だよ！",
+                  "reply": {
+                    "en": "Oh, it's my turn! Thanks!",
+                    "ja": "あっ、わたしの ばんか！ ありがとう！"
+                  }
+                },
+                {
+                  "en": "Whose turn is it? Let's check!",
+                  "ja": "だれの ばん かな？ たしかめよう！",
+                  "reply": {
+                    "en": "Let's see... It's my turn!",
+                    "ja": "えーと… わたしの ばん だ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I rolled a six! How many spaces can I move?",
+                "ja": "6が でた！ なんマス すすめる？"
+              },
+              "answers": [
+                {
+                  "en": "You can move six spaces!",
+                  "ja": "6マス すすめるよ！",
+                  "reply": {
+                    "en": "One, two... six! I'm on the star!",
+                    "ja": "1、2… 6！ ほしの マスに ついた！"
+                  }
+                },
+                {
+                  "en": "Six spaces! Go, go!",
+                  "ja": "6マス！ いけ、いけ！",
+                  "reply": {
+                    "en": "Yay! I'm on the star!",
+                    "ja": "やった！ ほしの マスだ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "That was fun! Let's play again!",
+            "ja": "たのしかった！ また やろうね！"
+          }
         }
       },
       "recap": {
@@ -9402,12 +11860,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、ゲームで ずるいと おもったとき、That's not fair! / Let's check the rules. と おだやかに はなしあおう。あやまられたら It's OK. と いおう",
-          "starterEn": "Hi! I'm Haru. Let's play cards. Oh, look, I took three cards, but the rule says two! Hehe. What do you say?",
+          "starterEn": "Let's play cards. Oh, look, I took three cards! What do you say?",
           "targetExpressions": [
             "That's not fair!",
             "Let's check the rules.",
             "It's OK. It's just a game."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's play cards. Oh, look, I took three cards! What do you say?",
+                "ja": "トランプを しよう。あっ、みて、カードを 3まい とっちゃった！ なんて いう？"
+              },
+              "answers": [
+                {
+                  "en": "That's not fair!",
+                  "ja": "それは ずるいよ！",
+                  "reply": {
+                    "en": "Oops! Really?",
+                    "ja": "おっと！ そう？"
+                  }
+                },
+                {
+                  "en": "Wait! You took three!",
+                  "ja": "まって！ 3まい とったよ！",
+                  "reply": {
+                    "en": "Oops! I did!",
+                    "ja": "おっと！ ほんとだ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "But I think three is OK. So, what should we do?",
+                "ja": "でも 3まいでも いいと おもうんだけど。じゃあ、どう しよう？"
+              },
+              "answers": [
+                {
+                  "en": "Let's check the rules.",
+                  "ja": "ルールを たしかめよう。",
+                  "reply": {
+                    "en": "OK. Oh, it says two cards.",
+                    "ja": "うん。あっ、2まいって かいて ある。"
+                  }
+                },
+                {
+                  "en": "Let's read the rules together.",
+                  "ja": "いっしょに ルールを よもう。",
+                  "reply": {
+                    "en": "OK. Look, it says two.",
+                    "ja": "うん。みて、2まいって。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "You're right. Sorry!",
+                "ja": "きみの いうとおり だね。ごめんね！"
+              },
+              "answers": [
+                {
+                  "en": "It's OK. It's just a game.",
+                  "ja": "いいよ。ただの ゲーム だもん。",
+                  "reply": {
+                    "en": "Thanks! You're so nice.",
+                    "ja": "ありがとう！ やさしいね。"
+                  }
+                },
+                {
+                  "en": "That's OK! Let's play again.",
+                  "ja": "だいじょうぶ！ もう いちど やろう。",
+                  "reply": {
+                    "en": "Yes! Let's start again!",
+                    "ja": "うん！ さいしょから やろう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh no, Birimo is hiding a card! What do we say?",
+                "ja": "あっ、ビリモが カードを かくしてる！ なんて いおう？"
+              },
+              "answers": [
+                {
+                  "en": "That's not fair! Give it back!",
+                  "ja": "それは ずるいよ！ かえして！",
+                  "reply": {
+                    "en": "Ha ha! He's giving it back!",
+                    "ja": "あはは！ かえして くれるって！"
+                  }
+                },
+                {
+                  "en": "No hiding cards!",
+                  "ja": "カードを かくしちゃ だめ！",
+                  "reply": {
+                    "en": "Ha ha! He said sorry!",
+                    "ja": "あはは！ ごめんねって いったよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "OK, everyone. Let's have fun! Are you ready?",
+                "ja": "よし、みんな。たのしもう！ じゅんびは いい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Let's play!",
+                  "ja": "うん！ あそぼう！",
+                  "reply": {
+                    "en": "Here we go! Shuffle, shuffle!",
+                    "ja": "いくよ！ シャッフル、シャッフル！"
+                  }
+                },
+                {
+                  "en": "Yes! I'm ready!",
+                  "ja": "うん！ じゅんび できた！",
+                  "reply": {
+                    "en": "OK! I'll give out the cards!",
+                    "ja": "よし！ カードを くばるね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Playing fair is more fun!",
+            "ja": "ずるを しない ほうが たのしいね！"
+          }
         }
       },
       "recap": {
@@ -9920,13 +12507,166 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと、じぶんで かんがえた ゲームを In our game, you have to ～. / The first player ～ wins. で しょうかいしよう。ほんとうの なまえは いわなくて OK",
-          "starterEn": "Hi! I'm Birimo. I heard you made an original game! What's it called? What do players have to do?",
+          "starterEn": "I heard you made a new game! What's it called?",
           "targetExpressions": [
             "In our game, you have to ～.",
             "You don't have to ～.",
             "The first player with ～ wins.",
             "Any questions?"
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "I heard you made a new game! What's it called?",
+                "ja": "あたらしい ゲームを つくったんだって！ なんて いう なまえ？"
+              },
+              "answers": [
+                {
+                  "en": "It's called Star Quest!",
+                  "ja": "スタークエスト って いうの！",
+                  "reply": {
+                    "en": "Star Quest! Cool name!",
+                    "ja": "スタークエスト！ かっこいい なまえ！"
+                  }
+                },
+                {
+                  "en": "It's called Treasure Hunt!",
+                  "ja": "たからさがし って いうの！",
+                  "reply": {
+                    "en": "Treasure Hunt! Exciting!",
+                    "ja": "たからさがし！ わくわくする！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What do players have to do?",
+                "ja": "プレイヤーは なにを しなきゃ いけないの？"
+              },
+              "answers": [
+                {
+                  "en": "In our game, you have to answer quizzes.",
+                  "ja": "わたしたちの ゲームでは、クイズに こたえなきゃ いけないの。",
+                  "reply": {
+                    "en": "Quizzes! I love quizzes!",
+                    "ja": "クイズ！ ぼく、クイズ だいすき！"
+                  }
+                },
+                {
+                  "en": "In our game, you have to collect stars.",
+                  "ja": "わたしたちの ゲームでは、ほしを あつめなきゃ いけないの。",
+                  "reply": {
+                    "en": "Stars! So shiny!",
+                    "ja": "ほし！ キラキラだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Do I have to be fast?",
+                "ja": "はやく なくちゃ いけない？"
+              },
+              "answers": [
+                {
+                  "en": "No. You don't have to be fast.",
+                  "ja": "ううん。はやく なくても いいよ。",
+                  "reply": {
+                    "en": "Good! I'm a slow robot!",
+                    "ja": "よかった！ ぼく、ゆっくりな ロボット だから！"
+                  }
+                },
+                {
+                  "en": "No! You don't have to run.",
+                  "ja": "ううん！ はしらなくて いいよ。",
+                  "reply": {
+                    "en": "Good! I can't run fast!",
+                    "ja": "よかった！ はやく はしれないんだ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How do you win?",
+                "ja": "どうやったら かてるの？"
+              },
+              "answers": [
+                {
+                  "en": "The first player with five stars wins!",
+                  "ja": "さいしょに ほしを 5つ あつめた ひとの かち！",
+                  "reply": {
+                    "en": "Five stars! I'll try!",
+                    "ja": "ほし 5つ！ がんばる！"
+                  }
+                },
+                {
+                  "en": "The first player with ten points wins!",
+                  "ja": "さいしょに 10てん とった ひとの かち！",
+                  "reply": {
+                    "en": "Ten points! I can do it!",
+                    "ja": "10てん！ できるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Wow, it sounds fun! Now ask everyone. Ask if they have questions!",
+                "ja": "わあ、たのしそう！ こんどは みんなに きいて。しつもんが あるか きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "Any questions?",
+                  "ja": "しつもんは ありますか？",
+                  "reply": {
+                    "en": "Me! I have a question!",
+                    "ja": "はい！ しつもんが あるよ！"
+                  }
+                },
+                {
+                  "en": "OK! Any questions?",
+                  "ja": "はい！ しつもんは ありますか？",
+                  "reply": {
+                    "en": "Me, me! I have one!",
+                    "ja": "はい、はい！ 1つ あるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can four friends play together?",
+                "ja": "ともだち 4にんで いっしょに あそべる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Four friends can play.",
+                  "ja": "うん！ 4にんで あそべるよ。",
+                  "reply": {
+                    "en": "Yay! Let's play right now!",
+                    "ja": "やった！ いますぐ あそぼう！"
+                  }
+                },
+                {
+                  "en": "Yes, they can! Let's all play!",
+                  "ja": "うん、あそべるよ！ みんなで あそぼう！",
+                  "reply": {
+                    "en": "Great! Let's ask our friends!",
+                    "ja": "いいね！ ともだちを よぼう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a fun game! Let's play it after the show!",
+            "ja": "たのしい ゲーム！ はっぴょうの あとで あそぼうね！"
+          }
         }
       },
       "recap": {
@@ -10435,7 +13175,7 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、すきな はつめいを えらんで、～ helps people ～. で なにに やくだつか せつめいしよう",
-          "starterEn": "Hi! I'm Haru. I think inventions are amazing. What's your favorite invention? How does it help people?",
+          "starterEn": "I think inventions are amazing. What's your favorite invention?",
           "targetExpressions": [
             "The ～ helps people ～.",
             "It lights up ～.",
@@ -10445,6 +13185,135 @@
             "It lights up dark rooms.",
             "It makes our lives easier."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "I think inventions are amazing. What's your favorite invention?",
+                "ja": "はつめいって すごいと おもうんだ。きみの いちばん すきな はつめいは？"
+              },
+              "answers": [
+                {
+                  "en": "My favorite is the telephone.",
+                  "ja": "いちばん すきなのは でんわ。",
+                  "reply": {
+                    "en": "The telephone! Good choice!",
+                    "ja": "でんわ！ いい えらびかた！"
+                  }
+                },
+                {
+                  "en": "I like the light bulb.",
+                  "ja": "でんきゅうが すき。",
+                  "reply": {
+                    "en": "The light bulb! So useful!",
+                    "ja": "でんきゅう！ とても べんり！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why do you like it? How does it help people?",
+                "ja": "どうして すきなの？ どう やくに たつの？"
+              },
+              "answers": [
+                {
+                  "en": "The telephone helps people talk.",
+                  "ja": "でんわは ひとが はなすのを たすけて くれるの。",
+                  "reply": {
+                    "en": "Yes! Even people far away!",
+                    "ja": "そう！ とおくの ひととも！"
+                  }
+                },
+                {
+                  "en": "The light bulb helps people see at night.",
+                  "ja": "でんきゅうは よるでも ものが みえるように して くれるの。",
+                  "reply": {
+                    "en": "Yes! I can read at night!",
+                    "ja": "そう！ よるでも ほんが よめる！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at this round thing. It's a wheel! What does it do?",
+                "ja": "この まるい ものを みて。しゃりん だよ！ なにを するの？"
+              },
+              "answers": [
+                {
+                  "en": "The wheel helps people carry heavy things.",
+                  "ja": "しゃりんは ひとが おもい ものを はこぶのを たすけて くれるの。",
+                  "reply": {
+                    "en": "Yes! Wheels are everywhere!",
+                    "ja": "そう！ しゃりんは どこにでも あるね！"
+                  }
+                },
+                {
+                  "en": "It makes carrying things easier.",
+                  "ja": "ものを はこぶのを らくに して くれるの。",
+                  "reply": {
+                    "en": "Right! Bikes and cars have wheels!",
+                    "ja": "そのとおり！ じてんしゃも くるまも しゃりんが あるね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And this one? It's a lamp. Guess what it does!",
+                "ja": "これは？ ランプ だよ。なにを するか あてて！"
+              },
+              "answers": [
+                {
+                  "en": "It lights up dark rooms.",
+                  "ja": "くらい へやを あかるく するよ。",
+                  "reply": {
+                    "en": "Right! No more dark rooms!",
+                    "ja": "そのとおり！ もう くらい へやは ない！"
+                  }
+                },
+                {
+                  "en": "It lights up the desk.",
+                  "ja": "つくえを あかるく するよ。",
+                  "reply": {
+                    "en": "Right! Now I can do my homework!",
+                    "ja": "そのとおり！ これで しゅくだいが できる！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me! Ask about my favorite.",
+                "ja": "こんどは きみが きいてみて！ ぼくの いちばん すきな ものを きいて。"
+              },
+              "answers": [
+                {
+                  "en": "What's your favorite invention?",
+                  "ja": "いちばん すきな はつめいは なに？",
+                  "reply": {
+                    "en": "The bike! It makes going to school easier!",
+                    "ja": "じてんしゃ！ がっこうに いくのが らくに なるよ！"
+                  }
+                },
+                {
+                  "en": "Haru, what's your favorite invention?",
+                  "ja": "ハル、いちばん すきな はつめいは なに？",
+                  "reply": {
+                    "en": "The bike! It makes trips easier!",
+                    "ja": "じてんしゃ！ おでかけが らくに なるよ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Inventions make life better! I want to make one, too!",
+            "ja": "はつめいで くらしが よく なるね！ ぼくも つくりたい！"
+          }
         }
       },
       "recap": {
@@ -10952,12 +13821,149 @@
         ],
         "aiTask": {
           "goalJa": "リコと、じぶんの ゆめの きかいを My machine can ～. / It has ～. / It can also ～. で せつめいしよう。ほんとうの なまえは いわなくて OK",
-          "starterEn": "Hi! I'm Riko. If you could make any machine, what would it be? Tell me about your dream machine!",
+          "starterEn": "If you could make any machine, what would it be? Tell me about your dream machine!",
           "targetExpressions": [
             "My machine can ～.",
             "It has ～.",
             "It can also ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "If you could make any machine, what would it be? Tell me about your dream machine!",
+                "ja": "どんな きかいでも つくれるなら、なにに する？ きみの ゆめの きかいを おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "My machine can clean my room.",
+                  "ja": "わたしの きかいは へやを そうじ できるよ。",
+                  "reply": {
+                    "en": "A cleaning machine! I need one!",
+                    "ja": "そうじの きかい！ わたしも ほしい！"
+                  }
+                },
+                {
+                  "en": "My machine can cook dinner.",
+                  "ja": "わたしの きかいは ばんごはんを つくれるよ。",
+                  "reply": {
+                    "en": "A cooking machine! Yum!",
+                    "ja": "りょうりの きかい！ おいしそう！"
+                  }
+                },
+                {
+                  "en": "My machine can 〇〇.",
+                  "ja": "わたしの きかいは 〇〇 が できるよ。",
+                  "reply": {
+                    "en": "Wow! What a great idea!",
+                    "ja": "わあ！ すごい アイデア！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What does it look like?",
+                "ja": "どんな みため なの？"
+              },
+              "answers": [
+                {
+                  "en": "It has two long arms.",
+                  "ja": "ながい うでが 2ほん あるよ。",
+                  "reply": {
+                    "en": "Two long arms! So strong!",
+                    "ja": "ながい うでが 2ほん！ つよそう！"
+                  }
+                },
+                {
+                  "en": "It has big wheels and a light.",
+                  "ja": "おおきな タイヤと ライトが あるよ。",
+                  "reply": {
+                    "en": "Wheels! It can move fast!",
+                    "ja": "タイヤ！ はやく うごけるね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What else can it do?",
+                "ja": "ほかに なにが できるの？"
+              },
+              "answers": [
+                {
+                  "en": "It can also fold my clothes!",
+                  "ja": "ふくを たたむ ことも できるよ！",
+                  "reply": {
+                    "en": "Wow! So helpful!",
+                    "ja": "わあ！ すごく たすかる！"
+                  }
+                },
+                {
+                  "en": "It can also sing songs!",
+                  "ja": "うたを うたう ことも できるよ！",
+                  "reply": {
+                    "en": "Ha ha! A singing machine!",
+                    "ja": "あはは！ うたう きかい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Mine can paint pictures in the sky. Now you ask me!",
+                "ja": "わたしのは そらに えを かけるの。こんどは きみが きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "What else can it do?",
+                  "ja": "ほかに なにが できるの？",
+                  "reply": {
+                    "en": "It can play music, too!",
+                    "ja": "おんがくも ならせるよ！"
+                  }
+                },
+                {
+                  "en": "Does it have wings?",
+                  "ja": "はねは あるの？",
+                  "reply": {
+                    "en": "Yes! It has big rainbow wings!",
+                    "ja": "うん！ おおきな にじいろの はねが あるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's put our machines together! What can our big machine do?",
+                "ja": "わたしたちの きかいを あわせよう！ おおきな きかいは なにが できる？"
+              },
+              "answers": [
+                {
+                  "en": "It can paint. It can also cook!",
+                  "ja": "えを かけるよ。りょうりも できるよ！",
+                  "reply": {
+                    "en": "Wow! The best machine ever!",
+                    "ja": "わあ！ さいこうの きかい！"
+                  }
+                },
+                {
+                  "en": "It can clean. It can also fly!",
+                  "ja": "そうじが できるよ。とぶ ことも できるよ！",
+                  "reply": {
+                    "en": "Wow! Let's build it!",
+                    "ja": "わあ！ つくろう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Dream machines are so fun to think about!",
+            "ja": "ゆめの きかいを かんがえるのって たのしいね！"
+          }
         }
       },
       "recap": {
@@ -11468,12 +14474,141 @@
         ],
         "aiTask": {
           "goalJa": "キコと、きかいの つかいかたを You can ～ by ～ing. で せつめいしよう",
-          "starterEn": "Hi! I'm Kiko. Wow, what a cool machine! I want to try it. How can I start it? How can I stop it?",
+          "starterEn": "Wow, what a cool machine! I want to try it. How can I start it?",
           "targetExpressions": [
             "You can start it by ～ing.",
             "You can stop it by ～ing.",
             "by pushing this button"
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Wow, what a cool machine! I want to try it. How can I start it?",
+                "ja": "わあ、かっこいい きかい！ ためして みたい。どうやって うごかすの？"
+              },
+              "answers": [
+                {
+                  "en": "You can start it by pushing this button.",
+                  "ja": "この ボタンを おせば うごかせるよ。",
+                  "reply": {
+                    "en": "Push... It's moving!",
+                    "ja": "おして… うごいた！"
+                  }
+                },
+                {
+                  "en": "You can start it by turning this handle.",
+                  "ja": "この ハンドルを まわせば うごかせるよ。",
+                  "reply": {
+                    "en": "Turn... It's moving!",
+                    "ja": "まわして… うごいた！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And this dial? What does it do?",
+                "ja": "この ダイヤルは？ なにを するの？"
+              },
+              "answers": [
+                {
+                  "en": "You can make it faster by turning it.",
+                  "ja": "まわすと はやく できるよ。",
+                  "reply": {
+                    "en": "Faster, faster! Wow!",
+                    "ja": "はやく、はやく！ わあ！"
+                  }
+                },
+                {
+                  "en": "It makes the machine faster.",
+                  "ja": "きかいを はやく するんだよ。",
+                  "reply": {
+                    "en": "Oh! It's going faster!",
+                    "ja": "あっ！ はやく なってる！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh no, it's too fast! How do I stop it?",
+                "ja": "たいへん、はやすぎる！ どうやって とめるの？"
+              },
+              "answers": [
+                {
+                  "en": "You can stop it by pulling this lever.",
+                  "ja": "この レバーを ひけば とめられるよ。",
+                  "reply": {
+                    "en": "Pull... It stopped! Thank you!",
+                    "ja": "ひいて… とまった！ ありがとう！"
+                  }
+                },
+                {
+                  "en": "You can stop it by pushing the red button.",
+                  "ja": "あかい ボタンを おせば とめられるよ。",
+                  "reply": {
+                    "en": "Push... It stopped! Thanks!",
+                    "ja": "おして… とまった！ ありがとう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "That was close! Can I try again?",
+                "ja": "あぶなかった！ もう いちど やっても いい？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Start it again.",
+                  "ja": "いいよ！ もう いちど うごかしてね。",
+                  "reply": {
+                    "en": "OK! Here I go!",
+                    "ja": "よし！ いくよ！"
+                  }
+                },
+                {
+                  "en": "Sure! But go slowly this time.",
+                  "ja": "いいよ！ でも こんどは ゆっくりね。",
+                  "reply": {
+                    "en": "OK! Slow and easy!",
+                    "ja": "わかった！ ゆっくり、ていねいに！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "This machine makes cookies, too! How do I get the cookies?",
+                "ja": "この きかい、クッキーも つくれるの！ どうやって クッキーを とるの？"
+              },
+              "answers": [
+                {
+                  "en": "You can get them by opening this door.",
+                  "ja": "この とびらを あければ とれるよ。",
+                  "reply": {
+                    "en": "Yum! Fresh cookies!",
+                    "ja": "おいしそう！ やきたての クッキー！"
+                  }
+                },
+                {
+                  "en": "By pushing this button!",
+                  "ja": "この ボタンを おせば とれるよ！",
+                  "reply": {
+                    "en": "Click! Here come the cookies!",
+                    "ja": "カチッ！ クッキーが でて きた！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thanks! I can use this machine now!",
+            "ja": "ありがとう！ これで この きかいが つかえる！"
+          }
         }
       },
       "recap": {
@@ -11979,13 +15114,142 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと、いえに ある ものを えらんで、We can reuse ～. / We can remake it into ～. で リサイクルの アイデアを いおう",
-          "starterEn": "Hi! I'm Birimo. I have an empty milk carton and some old newspapers. I want to throw them away. Do you have a better idea?",
+          "starterEn": "I have an old milk carton. It's empty. I want to throw it away!",
           "targetExpressions": [
             "We can reuse ～.",
             "Don't throw it away.",
             "We can remake it into ～.",
             "～ can be ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "I have an old milk carton. It's empty. I want to throw it away!",
+                "ja": "ふるい ぎゅうにゅうパックが あるんだ。からっぽ だよ。すてたいな！"
+              },
+              "answers": [
+                {
+                  "en": "Wait! Don't throw it away.",
+                  "ja": "まって！ すてないで。",
+                  "reply": {
+                    "en": "Oh! OK, I won't!",
+                    "ja": "えっ！ わかった、すてない！"
+                  }
+                },
+                {
+                  "en": "No! We can reuse it!",
+                  "ja": "だめ！ もう いちど つかえるよ！",
+                  "reply": {
+                    "en": "Reuse it? OK!",
+                    "ja": "もう いちど つかう？ わかった！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What can we make with it?",
+                "ja": "それで なにが つくれる？"
+              },
+              "answers": [
+                {
+                  "en": "We can reuse it as a pencil case.",
+                  "ja": "ふでばこと して つかえるよ。",
+                  "reply": {
+                    "en": "A pencil case! Smart!",
+                    "ja": "ふでばこ！ かしこい！"
+                  }
+                },
+                {
+                  "en": "We can remake it into a boat.",
+                  "ja": "ふねに つくりかえられるよ。",
+                  "reply": {
+                    "en": "A boat! Let's float it!",
+                    "ja": "ふね！ うかべて みよう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And look, old newspapers! What about these?",
+                "ja": "それに みて、ふるい しんぶん！ これは どう する？"
+              },
+              "answers": [
+                {
+                  "en": "We can make paper hats with them!",
+                  "ja": "しんぶんで ぼうしが つくれるよ！",
+                  "reply": {
+                    "en": "Paper hats! I want one!",
+                    "ja": "かみの ぼうし！ ぼく ほしい！"
+                  }
+                },
+                {
+                  "en": "We can wrap presents in them.",
+                  "ja": "しんぶんで プレゼントを つつめるよ。",
+                  "reply": {
+                    "en": "Good idea! Pretty presents!",
+                    "ja": "いい かんがえ！ すてきな プレゼント！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look, bottle caps! What can they be?",
+                "ja": "みて、ペットボトルの キャップ！ なにに なるかな？"
+              },
+              "answers": [
+                {
+                  "en": "They can be wheels!",
+                  "ja": "タイヤに なるよ！",
+                  "reply": {
+                    "en": "Wheels! For a toy car!",
+                    "ja": "タイヤ！ おもちゃの くるまに！"
+                  }
+                },
+                {
+                  "en": "Bottle caps can be eyes!",
+                  "ja": "キャップは めに なるよ！",
+                  "reply": {
+                    "en": "Eyes! For a robot!",
+                    "ja": "め！ ロボットに！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I thought it was trash. But it's treasure! What should we make first?",
+                "ja": "ゴミだと おもってた。でも たからもの だね！ まず なにを つくろう？"
+              },
+              "answers": [
+                {
+                  "en": "We can remake it into a toy car!",
+                  "ja": "おもちゃの くるまに つくりかえられるよ！",
+                  "reply": {
+                    "en": "Yes! Vroom, vroom!",
+                    "ja": "うん！ ブーン、ブーン！"
+                  }
+                },
+                {
+                  "en": "Let's make a robot! This box can be the body.",
+                  "ja": "ロボットを つくろう！ この はこが からだに なるよ。",
+                  "reply": {
+                    "en": "Yes! A recycled robot!",
+                    "ja": "うん！ リサイクル ロボット！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Reuse and remake! That's so cool!",
+            "ja": "もう いちど つかって、つくりなおす！ すごく いいね！"
+          }
         }
       },
       "recap": {
@@ -12497,13 +15761,174 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、じぶんの はつめいを This is my invention. It's used for ～ing. / You can use it by ～ing. で はっぴょうし、しつもんに こたえよう。ほんとうの なまえは いわなくて OK",
-          "starterEn": "Hi! I'm Haru. Welcome to the Invention Fair! What did you invent? Please tell me about it!",
+          "starterEn": "Welcome to the Invention Fair! What did you invent? Please tell me about it!",
           "targetExpressions": [
             "This is my invention.",
             "It's used for ～ing.",
             "You can use it by ～ing.",
             "Any questions?"
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Welcome to the Invention Fair! What did you invent? Please tell me about it!",
+                "ja": "はつめい フェアへ ようこそ！ なにを はつめいしたの？ おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "This is my invention. It's a water robot.",
+                  "ja": "これが わたしの はつめい。みずやり ロボット だよ。",
+                  "reply": {
+                    "en": "A water robot! Cool!",
+                    "ja": "みずやり ロボット！ かっこいい！"
+                  }
+                },
+                {
+                  "en": "This is my invention. It's a magic umbrella.",
+                  "ja": "これが わたしの はつめい。まほうの かさ だよ。",
+                  "reply": {
+                    "en": "A magic umbrella! Wow!",
+                    "ja": "まほうの かさ！ わあ！"
+                  }
+                },
+                {
+                  "en": "This is my invention. It's a 〇〇.",
+                  "ja": "これが わたしの はつめい。〇〇 だよ。",
+                  "reply": {
+                    "en": "Wow! It looks great!",
+                    "ja": "わあ！ すてき！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What's it used for?",
+                "ja": "なにに つかうの？"
+              },
+              "answers": [
+                {
+                  "en": "It's used for watering plants.",
+                  "ja": "しょくぶつに みずを やるのに つかうよ。",
+                  "reply": {
+                    "en": "Plants love water! Nice!",
+                    "ja": "しょくぶつは みずが だいすき！ いいね！"
+                  }
+                },
+                {
+                  "en": "It's used for keeping you dry.",
+                  "ja": "ぬれないように するのに つかうよ。",
+                  "reply": {
+                    "en": "No more wet clothes!",
+                    "ja": "もう ふくが ぬれない！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How do I use it?",
+                "ja": "どうやって つかうの？"
+              },
+              "answers": [
+                {
+                  "en": "You can use it by pulling this string.",
+                  "ja": "この ひもを ひけば つかえるよ。",
+                  "reply": {
+                    "en": "Pull... Wow, it works!",
+                    "ja": "ひいて… わあ、うごいた！"
+                  }
+                },
+                {
+                  "en": "You can use it by pushing this button.",
+                  "ja": "この ボタンを おせば つかえるよ。",
+                  "reply": {
+                    "en": "Push... Wow, it works!",
+                    "ja": "おして… わあ、うごいた！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Is it heavy?",
+                "ja": "おもい？"
+              },
+              "answers": [
+                {
+                  "en": "No, it isn't. It's made of an old bottle.",
+                  "ja": "ううん、おもく ないよ。ふるい ボトルで できてるの。",
+                  "reply": {
+                    "en": "Great! It's easy to carry!",
+                    "ja": "いいね！ はこびやすい！"
+                  }
+                },
+                {
+                  "en": "No! It's very light.",
+                  "ja": "ううん！ とても かるいよ。",
+                  "reply": {
+                    "en": "Great! Kids can use it!",
+                    "ja": "いいね！ こどもでも つかえる！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Wonderful! Now finish your talk. Ask everyone!",
+                "ja": "すばらしい！ じゃあ はっぴょうを おわらせて。みんなに きいて！"
+              },
+              "answers": [
+                {
+                  "en": "Any questions?",
+                  "ja": "しつもんは ありますか？",
+                  "reply": {
+                    "en": "Me! I have one!",
+                    "ja": "はい！ 1つ あるよ！"
+                  }
+                },
+                {
+                  "en": "Thank you! Any questions?",
+                  "ja": "ありがとう！ しつもんは ありますか？",
+                  "reply": {
+                    "en": "Yes! I have a question!",
+                    "ja": "はい！ しつもんが あるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can I try it again?",
+                "ja": "もう いちど ためして いい？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Here you are.",
+                  "ja": "いいよ！ はい、どうぞ。",
+                  "reply": {
+                    "en": "Thank you! Wow, it works!",
+                    "ja": "ありがとう！ わあ、うごいた！"
+                  }
+                },
+                {
+                  "en": "Of course! Be careful!",
+                  "ja": "もちろん！ きを つけてね！",
+                  "reply": {
+                    "en": "Thanks! It's so fun!",
+                    "ja": "ありがとう！ すごく たのしい！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a wonderful invention! Thanks for showing me!",
+            "ja": "すてきな はつめい！ みせて くれて ありがとう！"
+          }
         }
       },
       "recap": {
@@ -13025,13 +16450,142 @@
         ],
         "aiTask": {
           "goalJa": "リコと、なぞときの はこを あける てじゅんを Squeeze it. / Turn it. / Pull it. で つたえ、こまったら What should we do next? と そうだんしよう",
-          "starterEn": "Hi! I'm Riko. I have a puzzle box, but I can't open it. Here's the hint: squeeze, turn, pull. Can you tell me what to do?",
+          "starterEn": "I have a puzzle box, but I can't open it. Here's the hint: squeeze, turn, pull. What do I do first?",
           "targetExpressions": [
             "Squeeze it.",
             "Turn it.",
             "Pull it.",
             "What should we do next?"
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "I have a puzzle box, but I can't open it. Here's the hint: squeeze, turn, pull. What do I do first?",
+                "ja": "なぞときの はこが あるけど、あけられないの。ヒントは、にぎって、まわして、ひっぱって。まず なにを する？"
+              },
+              "answers": [
+                {
+                  "en": "Squeeze it.",
+                  "ja": "にぎって。",
+                  "reply": {
+                    "en": "OK! I'm squeezing it!",
+                    "ja": "よし！ にぎってるよ！"
+                  }
+                },
+                {
+                  "en": "Squeeze it first!",
+                  "ja": "まず にぎって！",
+                  "reply": {
+                    "en": "OK! Squeeze, squeeze!",
+                    "ja": "よし！ ぎゅっ、ぎゅっ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What's next?",
+                "ja": "つぎは？"
+              },
+              "answers": [
+                {
+                  "en": "Turn it.",
+                  "ja": "まわして。",
+                  "reply": {
+                    "en": "OK! Turn, turn...",
+                    "ja": "よし！ くるくる…"
+                  }
+                },
+                {
+                  "en": "Turn the top.",
+                  "ja": "うえを まわして。",
+                  "reply": {
+                    "en": "OK! I'm turning the top!",
+                    "ja": "よし！ うえを まわしてるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And then?",
+                "ja": "それから？"
+              },
+              "answers": [
+                {
+                  "en": "Pull it.",
+                  "ja": "ひっぱって。",
+                  "reply": {
+                    "en": "Pull... Nothing happened!",
+                    "ja": "ひっぱって… なにも おきない！"
+                  }
+                },
+                {
+                  "en": "Pull it hard!",
+                  "ja": "つよく ひっぱって！",
+                  "reply": {
+                    "en": "Pull... Oh no, nothing!",
+                    "ja": "ひっぱって… あれ、なにも おきない！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "It's still closed! Let's think together!",
+                "ja": "まだ しまってる！ いっしょに かんがえよう！"
+              },
+              "answers": [
+                {
+                  "en": "What should we do next?",
+                  "ja": "つぎは どう したら いい？",
+                  "reply": {
+                    "en": "Good question! Look at the hint card.",
+                    "ja": "いい しつもん！ ヒントカードを みて。"
+                  }
+                },
+                {
+                  "en": "Let's read the hint again!",
+                  "ja": "ヒントを もう いちど よもう！",
+                  "reply": {
+                    "en": "Good idea! Look, there's small writing!",
+                    "ja": "いい かんがえ！ みて、ちいさな もじが ある！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "It says, squeeze the sides first. Can you try?",
+                "ja": "まず よこを にぎるって かいて ある。やって みて くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Squeeze the sides. Turn the top. Pull it!",
+                  "ja": "いいよ！ よこを にぎって。うえを まわして。ひっぱって！",
+                  "reply": {
+                    "en": "It's open! There's a paper inside!",
+                    "ja": "あいた！ なかに かみが ある！"
+                  }
+                },
+                {
+                  "en": "OK! Squeeze, turn, pull!",
+                  "ja": "いいよ！ にぎって、まわして、ひっぱって！",
+                  "reply": {
+                    "en": "It's open! You did it!",
+                    "ja": "あいた！ やったね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Look! It's a plan for a big machine!",
+            "ja": "みて！ おおきな きかいの せっけいず だよ！"
+          }
         }
       },
       "recap": {
@@ -13551,13 +17105,142 @@
         ],
         "aiTask": {
           "goalJa": "キコと、こわれた ものを みて、What should we do? と きいたり、We should ～. / We have to ～. で アイデアを だしたり しよう",
-          "starterEn": "Hi! I'm Kiko. Oh no, my old music box stopped working. It's broken. What should we do?",
+          "starterEn": "Oh no, my old music box stopped working. Can you look at it?",
           "targetExpressions": [
             "It's broken.",
             "What should we do?",
             "We should ～.",
             "We have to ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Oh no, my old music box stopped working. Can you look at it?",
+                "ja": "あーあ、ふるい オルゴールが うごかなく なっちゃった。みて くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Let's see... It's broken.",
+                  "ja": "いいよ！ えーと… こわれてるね。",
+                  "reply": {
+                    "en": "Oh no! I love this music box.",
+                    "ja": "そんな！ この オルゴール だいすき なのに。"
+                  }
+                },
+                {
+                  "en": "OK. Oh, it's broken.",
+                  "ja": "いいよ。あっ、こわれてる。",
+                  "reply": {
+                    "en": "Really? Oh no!",
+                    "ja": "ほんと？ そんな！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "My grandma gave it to me. I'm so sad!",
+                "ja": "おばあちゃんが くれたの。すごく かなしい！"
+              },
+              "answers": [
+                {
+                  "en": "Don't be sad. We can fix it!",
+                  "ja": "かなしまないで。なおせるよ！",
+                  "reply": {
+                    "en": "Thank you! You're so kind.",
+                    "ja": "ありがとう！ やさしいね。"
+                  }
+                },
+                {
+                  "en": "Let's think. What should we do?",
+                  "ja": "かんがえよう。どう したら いい？",
+                  "reply": {
+                    "en": "OK! Let's look at it closely.",
+                    "ja": "うん！ よく みて みよう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What should we check first?",
+                "ja": "まず なにを しらべたら いい？"
+              },
+              "answers": [
+                {
+                  "en": "We should check the motor first.",
+                  "ja": "まず モーターを しらべた ほうが いいよ。",
+                  "reply": {
+                    "en": "OK! The motor looks fine.",
+                    "ja": "よし！ モーターは だいじょうぶ そう。"
+                  }
+                },
+                {
+                  "en": "We should open the box first.",
+                  "ja": "まず はこを あけた ほうが いいよ。",
+                  "reply": {
+                    "en": "OK! Let's look inside.",
+                    "ja": "よし！ なかを みて みよう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! This little spring is broken. What do we need?",
+                "ja": "みて！ この ちいさな ばねが こわれてる。なにが いる？"
+              },
+              "answers": [
+                {
+                  "en": "We have to find a new spring.",
+                  "ja": "あたらしい ばねを さがさなきゃ いけないね。",
+                  "reply": {
+                    "en": "Yes! There are springs in the recycling corner!",
+                    "ja": "うん！ リサイクル コーナーに ばねが あるよ！"
+                  }
+                },
+                {
+                  "en": "We have to get a new one.",
+                  "ja": "あたらしいのを てに いれなきゃ いけないね。",
+                  "reply": {
+                    "en": "Right! Let's look in the recycling corner!",
+                    "ja": "そうだね！ リサイクル コーナーを さがそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I found one! Now what?",
+                "ja": "みつけた！ つぎは？"
+              },
+              "answers": [
+                {
+                  "en": "We should put it in carefully.",
+                  "ja": "ていねいに いれた ほうが いいよ。",
+                  "reply": {
+                    "en": "OK! Slowly... It's in!",
+                    "ja": "よし！ ゆっくり… はいった！"
+                  }
+                },
+                {
+                  "en": "We should ask for help.",
+                  "ja": "てつだって もらった ほうが いいよ。",
+                  "reply": {
+                    "en": "Good idea! Haru is good at this!",
+                    "ja": "いい かんがえ！ ハルは これが とくい なの！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Listen! The music is back! Thank you!",
+            "ja": "きいて！ おんがくが もどった！ ありがとう！"
+          }
         }
       },
       "recap": {
@@ -14078,13 +17761,150 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと、かんたんな ものの つくりかたを How to make ～: First, ～. Next, ～. Then, ～. Finally, ～. の カードに しよう",
-          "starterEn": "Hi! I'm Birimo. I want to make something fun, but I need a how-to card. What can you teach me? What's the title?",
+          "starterEn": "I want to make something fun, but I need a how-to card. What's the title?",
           "targetExpressions": [
             "How to make ～:",
             "First, ～.",
             "Next, ～.",
             "Finally, ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "I want to make something fun, but I need a how-to card. What's the title?",
+                "ja": "たのしい ものを つくりたいけど、つくりかたカードが いるんだ。タイトルは なに？"
+              },
+              "answers": [
+                {
+                  "en": "How to make a paper cup.",
+                  "ja": "かみコップの つくりかた。",
+                  "reply": {
+                    "en": "A paper cup! I'm thirsty!",
+                    "ja": "かみコップ！ のどが かわいた！"
+                  }
+                },
+                {
+                  "en": "How to make a paper boat.",
+                  "ja": "かみの ふねの つくりかた。",
+                  "reply": {
+                    "en": "A boat! Let's float it!",
+                    "ja": "ふね！ うかべて みよう！"
+                  }
+                },
+                {
+                  "en": "How to make 〇〇.",
+                  "ja": "〇〇 の つくりかた。",
+                  "reply": {
+                    "en": "Fun! Let's write it!",
+                    "ja": "たのしそう！ かこう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Great title! What's the first step?",
+                "ja": "いい タイトル！ さいしょの ステップは？"
+              },
+              "answers": [
+                {
+                  "en": "First, fold the paper in half.",
+                  "ja": "まず、かみを はんぶんに おる。",
+                  "reply": {
+                    "en": "Got it! I'll write that.",
+                    "ja": "わかった！ そう かくね。"
+                  }
+                },
+                {
+                  "en": "First, get a square piece of paper.",
+                  "ja": "まず、しかくい かみを 1まい よういする。",
+                  "reply": {
+                    "en": "Got it! A square!",
+                    "ja": "わかった！ しかく だね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What comes next?",
+                "ja": "つぎは なに？"
+              },
+              "answers": [
+                {
+                  "en": "Next, fold the corners.",
+                  "ja": "つぎに、かどを おる。",
+                  "reply": {
+                    "en": "OK! I'm folding the corners!",
+                    "ja": "よし！ かどを おってるよ！"
+                  }
+                },
+                {
+                  "en": "Next, fold it again.",
+                  "ja": "つぎに、もう いちど おる。",
+                  "reply": {
+                    "en": "OK! I'm folding it again!",
+                    "ja": "よし！ もう いちど おってるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And the last step?",
+                "ja": "じゃあ、さいごの ステップは？"
+              },
+              "answers": [
+                {
+                  "en": "Finally, open it up!",
+                  "ja": "さいごに、ひらく！",
+                  "reply": {
+                    "en": "Done! Let me try it!",
+                    "ja": "できた！ ためして みるね！"
+                  }
+                },
+                {
+                  "en": "Finally, it's ready!",
+                  "ja": "さいごに、できあがり！",
+                  "reply": {
+                    "en": "Hooray! Let me try it!",
+                    "ja": "やったー！ ためして みるね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "It works! Should we draw pictures on the card?",
+                "ja": "うまく いった！ カードに えも かこうか？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Let's draw each step.",
+                  "ja": "うん！ ステップごとに えを かこう。",
+                  "reply": {
+                    "en": "Good idea! I'll draw step one!",
+                    "ja": "いい かんがえ！ ぼくが ステップ1を かくね！"
+                  }
+                },
+                {
+                  "en": "Yes! Pictures help people.",
+                  "ja": "うん！ えが あると わかりやすいよ。",
+                  "reply": {
+                    "en": "You're right! It's easy to follow!",
+                    "ja": "そうだね！ わかりやすい！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Our card is clear and easy! Well done, team!",
+            "ja": "わかりやすい カード！ よく できたね、チーム！"
+          }
         }
       },
       "recap": {
@@ -14612,13 +18432,166 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、かたづけの てじゅんを First / Next / Finally で いい、have to / must / should / don't have to を つかいわけよう",
-          "starterEn": "Hi! I'm Haru. Our room is so messy after craft time! What do we have to do? What should we do first?",
+          "starterEn": "Our room is so messy after craft time! What should we do first?",
           "targetExpressions": [
             "First, we have to ～.",
             "We must ～.",
             "We should ～.",
             "You don't have to ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Our room is so messy after craft time! What should we do first?",
+                "ja": "こうさくの あと、へやが ちらかってる！ まず なにを したら いい？"
+              },
+              "answers": [
+                {
+                  "en": "First, we have to clean up.",
+                  "ja": "まず、かたづけを しなきゃ いけないね。",
+                  "reply": {
+                    "en": "OK! Let's start!",
+                    "ja": "よし！ はじめよう！"
+                  }
+                },
+                {
+                  "en": "First, we have to pick up the paper.",
+                  "ja": "まず、かみを ひろわなきゃ いけないね。",
+                  "reply": {
+                    "en": "OK! There's paper everywhere!",
+                    "ja": "よし！ かみが あちこちに ある！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What about the tools?",
+                "ja": "どうぐは どう する？"
+              },
+              "answers": [
+                {
+                  "en": "We must put the tools back.",
+                  "ja": "どうぐを もとに もどさなければ ならないよ。",
+                  "reply": {
+                    "en": "Yes! The wrench goes here.",
+                    "ja": "そう！ スパナは ここ。"
+                  }
+                },
+                {
+                  "en": "We must put them on the shelf.",
+                  "ja": "たなに おかなければ ならないよ。",
+                  "reply": {
+                    "en": "Yes! Back on the shelf!",
+                    "ja": "そう！ たなに もどそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "This box is heavy. I can't carry it!",
+                "ja": "この はこ、おもい。はこべないよ！"
+              },
+              "answers": [
+                {
+                  "en": "You don't have to carry it alone.",
+                  "ja": "ひとりで はこばなくて いいよ。",
+                  "reply": {
+                    "en": "Thanks! Let's carry it together.",
+                    "ja": "ありがとう！ いっしょに はこぼう。"
+                  }
+                },
+                {
+                  "en": "You don't have to do it alone. I'll help!",
+                  "ja": "ひとりで やらなくて いいよ。てつだうね！",
+                  "reply": {
+                    "en": "Thanks! You're strong!",
+                    "ja": "ありがとう！ ちからもち だね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What else should we do?",
+                "ja": "ほかに なにを したら いい？"
+              },
+              "answers": [
+                {
+                  "en": "We should say thank you.",
+                  "ja": "ありがとうを いった ほうが いいね。",
+                  "reply": {
+                    "en": "Yes! To the inventor!",
+                    "ja": "うん！ はつめいかに！"
+                  }
+                },
+                {
+                  "en": "We should write a thank-you note.",
+                  "ja": "おれいの てがみを かいた ほうが いいね。",
+                  "reply": {
+                    "en": "Good idea! To the inventor!",
+                    "ja": "いい かんがえ！ はつめいかに！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's write a thank-you note! How should it start?",
+                "ja": "おれいの てがみを かこう！ どう はじめようか？"
+              },
+              "answers": [
+                {
+                  "en": "Dear Inventor, thank you for your wonderful workshop!",
+                  "ja": "はつめいかさんへ、すてきな こうぼうを ありがとう！",
+                  "reply": {
+                    "en": "Perfect start!",
+                    "ja": "ばっちりな はじまり！"
+                  }
+                },
+                {
+                  "en": "Dear Inventor, thank you for everything!",
+                  "ja": "はつめいかさんへ、いろいろ ありがとう！",
+                  "reply": {
+                    "en": "Short and sweet!",
+                    "ja": "みじかくて すてき！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look, the room is clean! How do you feel?",
+                "ja": "みて、へやが きれいに なった！ どんな きもち？"
+              },
+              "answers": [
+                {
+                  "en": "I'm happy! It looks great!",
+                  "ja": "うれしい！ すごく きれい！",
+                  "reply": {
+                    "en": "Me too! Great teamwork!",
+                    "ja": "ぼくも！ すてきな チームワーク！"
+                  }
+                },
+                {
+                  "en": "I feel great! We did it!",
+                  "ja": "さいこうの きもち！ やったね！",
+                  "reply": {
+                    "en": "Yes! We did it together!",
+                    "ja": "うん！ みんなで やったね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Goodbye, workshop! Thank you!",
+            "ja": "さようなら、こうぼう！ ありがとう！"
+          }
         }
       },
       "recap": {
@@ -15145,13 +19118,166 @@
         ],
         "aiTask": {
           "goalJa": "リコと、ワールド19 で ならった いいかた（It's used for ～ing. / You can ～ by ～ing. / First, ～.）で、ゆめの きかいを はっぴょうしよう。ほんとうの なまえは いわなくて OK",
-          "starterEn": "Hi! I'm Riko. Welcome to the invention show! Please tell me about your dream machine. What's it used for? How do you use it?",
+          "starterEn": "Welcome to the invention show! Please tell me about your machine!",
           "targetExpressions": [
             "We made ～ together!",
             "It's used for ～ing.",
             "You can start it by ～ing.",
             "First, ～. Then, ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Welcome to the invention show! Please tell me about your machine!",
+                "ja": "はつめい ショーへ ようこそ！ きみの きかいの ことを おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "We made a dream machine together!",
+                  "ja": "みんなで ゆめの きかいを つくったよ！",
+                  "reply": {
+                    "en": "A dream machine! Amazing!",
+                    "ja": "ゆめの きかい！ すごい！"
+                  }
+                },
+                {
+                  "en": "We made a music robot together!",
+                  "ja": "みんなで おんがく ロボットを つくったよ！",
+                  "reply": {
+                    "en": "A music robot! So cool!",
+                    "ja": "おんがく ロボット！ かっこいい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What's it used for?",
+                "ja": "なにに つかうの？"
+              },
+              "answers": [
+                {
+                  "en": "It's used for making people smile.",
+                  "ja": "みんなを えがおに するのに つかうよ。",
+                  "reply": {
+                    "en": "Making people smile! I love that!",
+                    "ja": "みんなを えがおに！ すてき！"
+                  }
+                },
+                {
+                  "en": "It's used for painting rainbows.",
+                  "ja": "にじを かくのに つかうよ。",
+                  "reply": {
+                    "en": "Rainbows! How pretty!",
+                    "ja": "にじ！ きれい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What parts does it have?",
+                "ja": "どんな パーツが あるの？"
+              },
+              "answers": [
+                {
+                  "en": "It has two long arms and a music box.",
+                  "ja": "ながい うでが 2ほんと、オルゴールが あるよ。",
+                  "reply": {
+                    "en": "Two arms! It can hug people!",
+                    "ja": "うでが 2ほん！ ひとを ぎゅっと できるね！"
+                  }
+                },
+                {
+                  "en": "It has a big paintbrush.",
+                  "ja": "おおきな ふでが あるよ。",
+                  "reply": {
+                    "en": "A paintbrush! Let's paint!",
+                    "ja": "ふで！ えを かこう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How do you start it?",
+                "ja": "どうやって うごかすの？"
+              },
+              "answers": [
+                {
+                  "en": "You can start it by turning this handle.",
+                  "ja": "この ハンドルを まわせば うごかせるよ。",
+                  "reply": {
+                    "en": "Turn... It's moving!",
+                    "ja": "まわして… うごいた！"
+                  }
+                },
+                {
+                  "en": "You can start it by pushing this button.",
+                  "ja": "この ボタンを おせば うごかせるよ。",
+                  "reply": {
+                    "en": "Push... It's moving!",
+                    "ja": "おして… うごいた！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can you tell us the steps?",
+                "ja": "てじゅんを おしえて くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! First, turn it on. Then, pull the lever.",
+                  "ja": "いいよ！ まず、スイッチを いれる。それから、レバーを ひく。",
+                  "reply": {
+                    "en": "Look! It's painting a rainbow!",
+                    "ja": "みて！ にじを かいてる！"
+                  }
+                },
+                {
+                  "en": "OK! First, turn it on. Then, wait a little.",
+                  "ja": "いいよ！ まず、スイッチを いれる。それから、すこし まつ。",
+                  "reply": {
+                    "en": "Look! It's playing music!",
+                    "ja": "みて！ おんがくを ならしてる！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Everyone is smiling! What do you want to say to them?",
+                "ja": "みんな にこにこ してる！ みんなに なんて いいたい？"
+              },
+              "answers": [
+                {
+                  "en": "Thank you for watching!",
+                  "ja": "みて くれて ありがとう！",
+                  "reply": {
+                    "en": "Listen! Everyone is clapping!",
+                    "ja": "きいて！ みんな はくしゅ してるよ！"
+                  }
+                },
+                {
+                  "en": "Thank you, everyone! We did it!",
+                  "ja": "みんな、ありがとう！ やったね！",
+                  "reply": {
+                    "en": "Yes! Great teamwork!",
+                    "ja": "うん！ すてきな チームワーク！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a wonderful show! I'm so proud of our team!",
+            "ja": "すてきな ショー だったね！ わたしたちの チーム、ほこらしいな！"
+          }
         }
       },
       "recap": {

@@ -143,12 +143,149 @@
         ],
         "aiTask": {
           "goalJa": "リコと、We're going to ～. で こんやの よていを いおう",
-          "starterEn": "Hi! I'm Riko. We're at the observatory! We're going to see the stars tonight. What are you going to do tonight?",
+          "starterEn": "Look! A white building with a round roof! What is it?",
           "targetExpressions": [
             "We're going to ～.",
             "I'm going to ～.",
             "What are you going to do tonight?"
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look! A white building with a round roof! What is it?",
+                "ja": "みて！ まるい やねの しろい たてもの！ あれは なに？"
+              },
+              "answers": [
+                {
+                  "en": "It's an observatory!",
+                  "ja": "てんもんだい だよ！",
+                  "reply": {
+                    "en": "Yes! People look at the stars here.",
+                    "ja": "そう！ ここで ほしを みるんだよ。"
+                  }
+                },
+                {
+                  "en": "It's a big dome!",
+                  "ja": "おおきな ドーム だよ！",
+                  "reply": {
+                    "en": "Yes! It's an observatory. People look at stars here.",
+                    "ja": "そう！ てんもんだい だよ。ここで ほしを みるの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "We're going to stay here tonight! What are we going to do?",
+                "ja": "こんやは ここに とまるよ！ わたしたち、なにを するの？"
+              },
+              "answers": [
+                {
+                  "en": "We're going to see the stars!",
+                  "ja": "ほしを みるんだよ！",
+                  "reply": {
+                    "en": "Yes! I can't wait!",
+                    "ja": "そう！ まちきれない！"
+                  }
+                },
+                {
+                  "en": "We're going to look through a telescope!",
+                  "ja": "ぼうえんきょうを のぞくんだよ！",
+                  "reply": {
+                    "en": "Yes! A really big telescope!",
+                    "ja": "そう！ すごく おおきな ぼうえんきょう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What are you going to do first?",
+                "ja": "きみは さいしょに なにを するの？"
+              },
+              "answers": [
+                {
+                  "en": "I'm going to find the brightest star!",
+                  "ja": "いちばん あかるい ほしを みつけるよ！",
+                  "reply": {
+                    "en": "Good idea! Let's find it together!",
+                    "ja": "いい かんがえ！ いっしょに さがそう！"
+                  }
+                },
+                {
+                  "en": "I'm going to look at the moon.",
+                  "ja": "つきを みるよ。",
+                  "reply": {
+                    "en": "Nice! The moon is so bright tonight!",
+                    "ja": "いいね！ こんやは つきが とても あかるいよ！"
+                  }
+                },
+                {
+                  "en": "I'm going to 〇〇.",
+                  "ja": "〇〇 を するよ。",
+                  "reply": {
+                    "en": "Oh, that sounds fun!",
+                    "ja": "へえ、たのしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Ask me about my plan!",
+                "ja": "わたしの よていを きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "What are you going to do tonight?",
+                  "ja": "こんや なにを するの？",
+                  "reply": {
+                    "en": "I'm going to draw the stars in my notebook!",
+                    "ja": "ノートに ほしの えを かくの！"
+                  }
+                },
+                {
+                  "en": "Riko, what are you going to do tonight?",
+                  "ja": "リコ、こんや なにを するの？",
+                  "reply": {
+                    "en": "I'm going to count the stars! One, two, three!",
+                    "ja": "ほしを かぞえるの！ いち、に、さん！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "It's getting dark. Are you ready for tonight?",
+                "ja": "くらく なって きたね。こんやの じゅんびは いい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I'm so excited!",
+                  "ja": "うん！ すごく わくわく する！",
+                  "reply": {
+                    "en": "Me too! Let's go inside!",
+                    "ja": "わたしも！ なかに はいろう！"
+                  }
+                },
+                {
+                  "en": "Yes! Let's go!",
+                  "ja": "うん！ いこう！",
+                  "reply": {
+                    "en": "OK! Follow me!",
+                    "ja": "よし！ ついて きて！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Tonight is going to be amazing!",
+            "ja": "こんやは すごい よるに なるね！"
+          }
         }
       },
       "recap": {
@@ -640,12 +777,149 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、What are you going to do this weekend? と きかれたら、I'm going to ～. と こたえて、How about you? と ききかえそう",
-          "starterEn": "Hi! I'm Haru. I'm going to clean the big telescope this weekend. What are you going to do this weekend?",
+          "starterEn": "This cafeteria is nice! What are you going to do this weekend?",
           "targetExpressions": [
             "What are you going to do this weekend?",
             "I'm going to ～.",
             "How about you?"
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "This cafeteria is nice! What are you going to do this weekend?",
+                "ja": "この しょくどう、いいね！ しゅうまつは なにを するの？"
+              },
+              "answers": [
+                {
+                  "en": "I'm going to play soccer.",
+                  "ja": "サッカーを するよ。",
+                  "reply": {
+                    "en": "Soccer! That sounds fun!",
+                    "ja": "サッカー！ たのしそう！"
+                  }
+                },
+                {
+                  "en": "I'm going to read a book.",
+                  "ja": "ほんを よむよ。",
+                  "reply": {
+                    "en": "Nice! Books are great!",
+                    "ja": "いいね！ ほんって いいよね！"
+                  }
+                },
+                {
+                  "en": "I'm going to 〇〇.",
+                  "ja": "〇〇 を するよ。",
+                  "reply": {
+                    "en": "Oh, that sounds nice!",
+                    "ja": "へえ、いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me!",
+                "ja": "こんどは きみが きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "What are you going to do this weekend?",
+                  "ja": "しゅうまつは なにを するの？",
+                  "reply": {
+                    "en": "I'm going to clean the big telescope!",
+                    "ja": "おおきな ぼうえんきょうを そうじ するんだ！"
+                  }
+                },
+                {
+                  "en": "How about you?",
+                  "ja": "きみは？",
+                  "reply": {
+                    "en": "Me? I'm going to help the staff here!",
+                    "ja": "ぼく？ ここの スタッフさんを てつだうんだ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Kiko is going to draw the dome. Do you like drawing?",
+                "ja": "キコは ドームの えを かくんだって。きみは えを かくの すき？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, I do! I'm going to draw, too!",
+                  "ja": "うん、すき！ わたしも かくよ！",
+                  "reply": {
+                    "en": "Cool! Let's draw with Kiko!",
+                    "ja": "いいね！ キコと いっしょに かこう！"
+                  }
+                },
+                {
+                  "en": "No, I don't. I like sports.",
+                  "ja": "ううん。スポーツが すき。",
+                  "reply": {
+                    "en": "OK! Sports are fun, too!",
+                    "ja": "そっか！ スポーツも たのしいよね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Birimo is going to bake star cookies! Do you want one?",
+                "ja": "ビリモが ほしの クッキーを やくんだって！ ひとつ ほしい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, please! I love cookies!",
+                  "ja": "うん、ちょうだい！ クッキー だいすき！",
+                  "reply": {
+                    "en": "Me too! Let's ask him for two!",
+                    "ja": "ぼくも！ 2まい たのもう！"
+                  }
+                },
+                {
+                  "en": "No, thank you. I'm full.",
+                  "ja": "ううん、だいじょうぶ。おなか いっぱい。",
+                  "reply": {
+                    "en": "OK! More for me, then!",
+                    "ja": "そっか！ じゃあ ぼくが たくさん もらうね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What are you going to do tomorrow morning?",
+                "ja": "あしたの あさは なにを するの？"
+              },
+              "answers": [
+                {
+                  "en": "I'm going to get up early.",
+                  "ja": "はやく おきるよ。",
+                  "reply": {
+                    "en": "Me too! Let's eat breakfast together!",
+                    "ja": "ぼくも！ いっしょに あさごはんを たべよう！"
+                  }
+                },
+                {
+                  "en": "I'm going to see the sunrise. How about you?",
+                  "ja": "ひのでを みるよ。きみは？",
+                  "reply": {
+                    "en": "I'm going to sleep a lot! Ha ha!",
+                    "ja": "ぼくは たくさん ねるよ！ あはは！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "This weekend is going to be fun!",
+            "ja": "こんどの しゅうまつは たのしく なるね！"
+          }
         }
       },
       "recap": {
@@ -1137,12 +1411,157 @@
         ],
         "aiTask": {
           "goalJa": "キコと、おみやげを えらんで、I'm going to ～. This is for ～. と いおう（ほんとうの なまえは いわなくて OK）",
-          "starterEn": "Hi! I'm Kiko. I'm going to visit my grandma. This keychain is for her. Who are you going to give a present to?",
+          "starterEn": "I'm going to visit my grandma next month. Are you going to visit someone?",
           "targetExpressions": [
             "I'm going to visit ～.",
             "I'm going to give ～.",
             "This is for ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "I'm going to visit my grandma next month. Are you going to visit someone?",
+                "ja": "わたし、らいげつ おばあちゃんに あいに いくの。きみも だれかに あいに いく？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I'm going to visit my uncle.",
+                  "ja": "うん！ おじさんに あいに いくよ。",
+                  "reply": {
+                    "en": "How nice! A fun trip!",
+                    "ja": "いいね！ たのしい おでかけ！"
+                  }
+                },
+                {
+                  "en": "Yes! I'm going to visit my grandpa.",
+                  "ja": "うん！ おじいちゃんに あいに いくよ。",
+                  "reply": {
+                    "en": "Nice! He'll be so happy!",
+                    "ja": "いいね！ きっと すごく よろこぶよ！"
+                  }
+                },
+                {
+                  "en": "No, I'm not. But I want to buy a present!",
+                  "ja": "ううん。でも おみやげを かいたい！",
+                  "reply": {
+                    "en": "Ha ha! Let's look together!",
+                    "ja": "あはは！ いっしょに みよう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's find a present! What are you going to give?",
+                "ja": "おみやげを さがそう！ なにを あげるの？"
+              },
+              "answers": [
+                {
+                  "en": "I'm going to give a keychain.",
+                  "ja": "キーホルダーを あげるよ。",
+                  "reply": {
+                    "en": "Good choice! It's so shiny!",
+                    "ja": "いいね！ キラキラ してる！"
+                  }
+                },
+                {
+                  "en": "I'm going to give a moon postcard.",
+                  "ja": "つきの えはがきを あげるよ。",
+                  "reply": {
+                    "en": "Nice! The moon is so pretty!",
+                    "ja": "いいね！ つきって とても きれい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at this planet sticker! Who is it for?",
+                "ja": "この わくせいの シールを みて！ だれに あげるの？"
+              },
+              "answers": [
+                {
+                  "en": "This is for my brother!",
+                  "ja": "これは おにいちゃんに！",
+                  "reply": {
+                    "en": "He'll love it!",
+                    "ja": "きっと よろこぶよ！"
+                  }
+                },
+                {
+                  "en": "This is for my mom!",
+                  "ja": "これは ママに！",
+                  "reply": {
+                    "en": "Your mom will smile!",
+                    "ja": "ママ、にっこり するね！"
+                  }
+                },
+                {
+                  "en": "This is for 〇〇.",
+                  "ja": "これは 〇〇 に。",
+                  "reply": {
+                    "en": "Oh, how nice!",
+                    "ja": "へえ、すてき！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! A Saturn magnet with shiny rings! Do you like it?",
+                "ja": "みて！ キラキラの わが ついた どせいの マグネット！ すき？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! This is for me!",
+                  "ja": "うん！ これは じぶんに！",
+                  "reply": {
+                    "en": "Ha ha! A present for you!",
+                    "ja": "あはは！ じぶんへの プレゼント！"
+                  }
+                },
+                {
+                  "en": "Yes! I'm going to give it to my dad.",
+                  "ja": "うん！ パパに あげるよ。",
+                  "reply": {
+                    "en": "Your dad will be so happy!",
+                    "ja": "パパ、すごく よろこぶね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's pay at the counter! Do you have your money?",
+                "ja": "レジで おかねを はらおう！ おかね もってる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, I do! Let's go!",
+                  "ja": "うん、もってる！ いこう！",
+                  "reply": {
+                    "en": "OK! Follow me!",
+                    "ja": "よし！ ついて きて！"
+                  }
+                },
+                {
+                  "en": "Yes! It's in my bag.",
+                  "ja": "うん！ かばんに はいってる。",
+                  "reply": {
+                    "en": "Great! Let's line up!",
+                    "ja": "よかった！ ならぼう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Our families will love these presents!",
+            "ja": "かぞく、この おみやげを きっと よろこぶね！"
+          }
         }
       },
       "recap": {
@@ -1633,13 +2052,150 @@
         ],
         "aiTask": {
           "goalJa": "リコと、Are you going to join us? と さそったり、Yes, I am. / No, I'm not. I'm going to ～. と こたえたり しよう",
-          "starterEn": "Hi! I'm Riko. We're going to have a star party tonight. Are you going to join us?",
+          "starterEn": "Look at this poster! Star Party Tonight! Are you going to join us?",
           "targetExpressions": [
             "Are you going to join us?",
             "Yes, I am.",
             "No, I'm not. I'm going to ～.",
             "Maybe next time!"
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look at this poster! Star Party Tonight! Are you going to join us?",
+                "ja": "この ポスターを みて！ こんや ほしの パーティー！ きみも くる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, I am.",
+                  "ja": "うん、いくよ。",
+                  "reply": {
+                    "en": "Yay! It's going to be so fun!",
+                    "ja": "やった！ すごく たのしく なるよ！"
+                  }
+                },
+                {
+                  "en": "Yes! I love stars!",
+                  "ja": "うん！ ほし だいすき！",
+                  "reply": {
+                    "en": "Great! The sky is so clear tonight!",
+                    "ja": "よかった！ こんやは そらが すごく はれてるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What are you going to bring?",
+                "ja": "なにを もって いくの？"
+              },
+              "answers": [
+                {
+                  "en": "I'm going to bring a blanket.",
+                  "ja": "もうふを もって いくよ。",
+                  "reply": {
+                    "en": "Good idea! Nice and cozy!",
+                    "ja": "いい かんがえ！ ぽかぽかだね！"
+                  }
+                },
+                {
+                  "en": "I'm going to bring snacks!",
+                  "ja": "おかしを もって いくよ！",
+                  "reply": {
+                    "en": "Yum! Everyone will love that!",
+                    "ja": "おいしそう！ みんな よろこぶよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "There's a morning walk tomorrow, too. Are you going to join us?",
+                "ja": "あしたは あさの さんぽも あるの。きみも くる？"
+              },
+              "answers": [
+                {
+                  "en": "No, I'm not. I'm going to sleep late.",
+                  "ja": "ううん、いかない。おそくまで ねるんだ。",
+                  "reply": {
+                    "en": "Ha ha! OK, you need sleep!",
+                    "ja": "あはは！ そうだね、ねるのも だいじ！"
+                  }
+                },
+                {
+                  "en": "Yes, I am! I like walking.",
+                  "ja": "うん、いく！ さんぽ すき。",
+                  "reply": {
+                    "en": "Great! Let's walk together!",
+                    "ja": "よかった！ いっしょに あるこう！"
+                  }
+                },
+                {
+                  "en": "Maybe next time!",
+                  "ja": "また こんど ね！",
+                  "reply": {
+                    "en": "OK! No problem!",
+                    "ja": "うん！ だいじょうぶ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you invite me to something!",
+                "ja": "こんどは きみが わたしを なにかに さそって！"
+              },
+              "answers": [
+                {
+                  "en": "Are you going to join us for soccer?",
+                  "ja": "サッカー、いっしょに やる？",
+                  "reply": {
+                    "en": "Yes, I am! I love soccer!",
+                    "ja": "うん、やる！ サッカー だいすき！"
+                  }
+                },
+                {
+                  "en": "Are you going to join us for lunch?",
+                  "ja": "おひるごはん、いっしょに たべる？",
+                  "reply": {
+                    "en": "Yes, I am! I'm so hungry!",
+                    "ja": "うん、たべる！ おなか ぺこぺこ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Haru is going to sleep early. But there's hot cocoa at the party! Let's tell him!",
+                "ja": "ハルは はやく ねるんだって。でも パーティーには あたたかい ココアが あるよ！ おしえて あげよう！"
+              },
+              "answers": [
+                {
+                  "en": "I think he's going to come!",
+                  "ja": "きっと くると おもう！",
+                  "reply": {
+                    "en": "Me too! He loves hot cocoa!",
+                    "ja": "わたしも そう おもう！ ハルは ココアが だいすき だもん！"
+                  }
+                },
+                {
+                  "en": "Good idea! Let's go!",
+                  "ja": "いい かんがえ！ いこう！",
+                  "reply": {
+                    "en": "OK! Let's find him!",
+                    "ja": "よし！ ハルを さがそう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Tonight's star party is going to be great!",
+            "ja": "こんやの ほしの パーティー、たのしみ だね！"
+          }
         }
       },
       "recap": {
@@ -2125,7 +2681,7 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと、First, ～. Then, ～. After that, ～. Finally, ～. と、じぶんの こんやの けいかくを 4つの ぶんで はっぴょうしよう",
-          "starterEn": "Hi! I'm Birimo. Let's share our plans for tonight! First, I'm going to eat dinner. What about you? Tell me your plan!",
+          "starterEn": "Let's make a plan for tonight! Are you ready?",
           "targetExpressions": [
             "First, I'm going to ～.",
             "Then, I'm going to ～.",
@@ -2136,6 +2692,159 @@
             "First, I'm going to eat dinner.",
             "Then, I'm going to watch the stars."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's make a plan for tonight! Are you ready?",
+                "ja": "こんやの けいかくを たてよう！ じゅんびは いい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I'm ready!",
+                  "ja": "うん！ じゅんび できた！",
+                  "reply": {
+                    "en": "Great! Let's start!",
+                    "ja": "よし！ はじめよう！"
+                  }
+                },
+                {
+                  "en": "Yes! Let's make a plan!",
+                  "ja": "うん！ けいかくを たてよう！",
+                  "reply": {
+                    "en": "OK! Here we go!",
+                    "ja": "うん！ いくよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What are you going to do first?",
+                "ja": "さいしょに なにを するの？"
+              },
+              "answers": [
+                {
+                  "en": "First, I'm going to eat dinner.",
+                  "ja": "まず、ばんごはんを たべるよ。",
+                  "reply": {
+                    "en": "Yum! Dinner first!",
+                    "ja": "おいしそう！ まずは ごはん！"
+                  }
+                },
+                {
+                  "en": "First, I'm going to take a bath.",
+                  "ja": "まず、おふろに はいるよ。",
+                  "reply": {
+                    "en": "Good! A warm bath!",
+                    "ja": "いいね！ あたたかい おふろ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And then?",
+                "ja": "それから？"
+              },
+              "answers": [
+                {
+                  "en": "Then, I'm going to put on my jacket.",
+                  "ja": "それから、ジャケットを きるよ。",
+                  "reply": {
+                    "en": "Good idea! It's cool at night.",
+                    "ja": "いい かんがえ！ よるは すずしいもんね。"
+                  }
+                },
+                {
+                  "en": "Then, I'm going to go to the roof.",
+                  "ja": "それから、おくじょうに いくよ。",
+                  "reply": {
+                    "en": "Yes! The sky is so big there!",
+                    "ja": "うん！ そこは そらが すごく ひろいよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What about after that?",
+                "ja": "その あとは？"
+              },
+              "answers": [
+                {
+                  "en": "After that, I'm going to watch the stars.",
+                  "ja": "その あと、ほしを みるよ。",
+                  "reply": {
+                    "en": "Wonderful! So many stars!",
+                    "ja": "すてき！ ほしが いっぱい！"
+                  }
+                },
+                {
+                  "en": "After that, I'm going to drink hot cocoa.",
+                  "ja": "その あと、あたたかい ココアを のむよ。",
+                  "reply": {
+                    "en": "Yum! Hot and sweet!",
+                    "ja": "おいしそう！ あつくて あまい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And finally?",
+                "ja": "そして さいごは？"
+              },
+              "answers": [
+                {
+                  "en": "Finally, I'm going to go to bed.",
+                  "ja": "さいごに、ねるよ。",
+                  "reply": {
+                    "en": "Yes! Sleep is important!",
+                    "ja": "そう！ ねるのは だいじ！"
+                  }
+                },
+                {
+                  "en": "Finally, I'm going to write in my diary.",
+                  "ja": "さいごに、にっきを かくよ。",
+                  "reply": {
+                    "en": "Nice! What a good idea!",
+                    "ja": "いいね！ すてきな かんがえ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now say your whole plan! First, then, after that, finally!",
+                "ja": "こんどは けいかくを ぜんぶ いって！ まず、それから、その あと、さいごに！"
+              },
+              "answers": [
+                {
+                  "en": "First, I'm going to eat dinner. Finally, I'm going to go to bed.",
+                  "ja": "まず、ばんごはんを たべる。さいごに、ねる。",
+                  "reply": {
+                    "en": "Perfect! What a great plan!",
+                    "ja": "かんぺき！ すごく いい けいかく！"
+                  }
+                },
+                {
+                  "en": "First, I'm going to take a bath. Finally, I'm going to write in my diary.",
+                  "ja": "まず、おふろに はいる。さいごに、にっきを かく。",
+                  "reply": {
+                    "en": "Wonderful! I like your plan!",
+                    "ja": "すてき！ その けいかく、いいね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "It's going to be a wonderful night!",
+            "ja": "すてきな よるに なるね！"
+          }
         }
       },
       "recap": {
@@ -2640,12 +3349,141 @@
         ],
         "aiTask": {
           "goalJa": "キコと、Will it rain tomorrow? と きいて、I think it will. / I don't think so. と よそうしよう（すんでいる まちの なまえは いわなくて OK）",
-          "starterEn": "Hi! I'm Kiko. I'm in the weather room. Look at the clouds! Will it rain tomorrow? What do you think?",
+          "starterEn": "Look at all these screens! It's the weather room! What do you see?",
           "targetExpressions": [
             "Will it rain tomorrow?",
             "I think it will.",
             "I don't think so."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look at all these screens! It's the weather room! What do you see?",
+                "ja": "がめんが いっぱい！ てんきの へや だよ！ なにが みえる？"
+              },
+              "answers": [
+                {
+                  "en": "I see a weather map!",
+                  "ja": "てんきの ちずが みえる！",
+                  "reply": {
+                    "en": "Yes! There are lots of clouds on it!",
+                    "ja": "そう！ くもが いっぱい かいて ある！"
+                  }
+                },
+                {
+                  "en": "I see lots of clouds!",
+                  "ja": "くもが いっぱい みえる！",
+                  "reply": {
+                    "en": "Yes! Big gray clouds!",
+                    "ja": "そう！ おおきな はいいろの くも！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Will it rain tomorrow?",
+                "ja": "あした あめ ふるかな？"
+              },
+              "answers": [
+                {
+                  "en": "I think it will. The clouds are dark.",
+                  "ja": "ふると おもう。くもが くろいもん。",
+                  "reply": {
+                    "en": "Oh no! I hope not!",
+                    "ja": "えー！ ふらないと いいな！"
+                  }
+                },
+                {
+                  "en": "I don't think so. The wind is strong.",
+                  "ja": "ふらないと おもう。かぜが つよいもん。",
+                  "reply": {
+                    "en": "I hope you're right!",
+                    "ja": "そう だと いいな！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me!",
+                "ja": "こんどは きみが きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "Will it rain tomorrow?",
+                  "ja": "あした あめ ふるかな？",
+                  "reply": {
+                    "en": "I think it will. Look, so many clouds!",
+                    "ja": "ふると おもう。みて、くもが いっぱい！"
+                  }
+                },
+                {
+                  "en": "Kiko, will it rain tomorrow?",
+                  "ja": "キコ、あした あめ ふるかな？",
+                  "reply": {
+                    "en": "I don't think so. It's windy!",
+                    "ja": "ふらないと おもう。かぜが つよいもん！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Will it snow tomorrow?",
+                "ja": "あした ゆきは ふるかな？"
+              },
+              "answers": [
+                {
+                  "en": "I don't think so. It's not cold.",
+                  "ja": "ふらないと おもう。さむく ないもん。",
+                  "reply": {
+                    "en": "You're right! It's warm.",
+                    "ja": "そうだね！ あたたかいもんね。"
+                  }
+                },
+                {
+                  "en": "No! It's not winter!",
+                  "ja": "ふらないよ！ ふゆじゃ ないもん！",
+                  "reply": {
+                    "en": "Ha ha! That's true!",
+                    "ja": "あはは！ そのとおり！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "We want to see the stars tomorrow night. Will it be clear?",
+                "ja": "あしたの よる、ほしを みたいね。はれるかな？"
+              },
+              "answers": [
+                {
+                  "en": "I think it will!",
+                  "ja": "はれると おもう！",
+                  "reply": {
+                    "en": "Yay! I hope so!",
+                    "ja": "やった！ そう だと いいな！"
+                  }
+                },
+                {
+                  "en": "I don't think so. Sorry!",
+                  "ja": "はれないと おもう。ごめんね！",
+                  "reply": {
+                    "en": "That's OK! Let's hope for the best!",
+                    "ja": "いいよ！ はれるのを いのろう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's check the weather again tomorrow!",
+            "ja": "あした また てんきを みようね！"
+          }
         }
       },
       "recap": {
@@ -3151,12 +3989,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、てんきよほうの キャスターに なって、It will be ～. It will rain. で あしたの てんきを つたえよう",
-          "starterEn": "Good evening! I'm Haru, the weather reporter. It will be sunny tomorrow morning. Now it's your turn. What will the weather be like?",
+          "starterEn": "Let's play weather reporters! Good evening! Here is tomorrow's weather!",
           "targetExpressions": [
             "It will be sunny.",
             "It will rain.",
             "Don't forget your umbrella!"
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's play weather reporters! Good evening! Here is tomorrow's weather!",
+                "ja": "てんきよほうの キャスターごっこを しよう！ こんばんは！ あしたの てんきです！"
+              },
+              "answers": [
+                {
+                  "en": "It will be sunny.",
+                  "ja": "はれるでしょう。",
+                  "reply": {
+                    "en": "Sunny! Great news!",
+                    "ja": "はれ！ いい ニュース！"
+                  }
+                },
+                {
+                  "en": "It will rain.",
+                  "ja": "あめが ふるでしょう。",
+                  "reply": {
+                    "en": "Rain! That's too bad.",
+                    "ja": "あめ！ ざんねん。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What about the afternoon?",
+                "ja": "ごごは どう？"
+              },
+              "answers": [
+                {
+                  "en": "It will be cloudy in the afternoon.",
+                  "ja": "ごごは くもりでしょう。",
+                  "reply": {
+                    "en": "Cloudy! Gray skies!",
+                    "ja": "くもり！ はいいろの そら！"
+                  }
+                },
+                {
+                  "en": "It will be sunny in the afternoon!",
+                  "ja": "ごごは はれるでしょう！",
+                  "reply": {
+                    "en": "Hooray! Sunny skies!",
+                    "ja": "やった！ はれ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "My turn! It will rain at night. What do you tell people?",
+                "ja": "ぼくの ばん！ よるは あめが ふるでしょう。みんなに なんて いう？"
+              },
+              "answers": [
+                {
+                  "en": "Don't forget your umbrella!",
+                  "ja": "かさを わすれないでね！",
+                  "reply": {
+                    "en": "Yes! Good advice!",
+                    "ja": "そう！ いい アドバイス！"
+                  }
+                },
+                {
+                  "en": "Wear your rain boots!",
+                  "ja": "ながぐつを はいてね！",
+                  "reply": {
+                    "en": "Yes! Keep your feet dry!",
+                    "ja": "そう！ あしが ぬれないように！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What about the day after tomorrow? Will it be clear?",
+                "ja": "あさっては どう？ はれるかな？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! It will be clear at night.",
+                  "ja": "うん！ よるは はれるでしょう。",
+                  "reply": {
+                    "en": "Great! We can see the stars!",
+                    "ja": "やった！ ほしが みられる！"
+                  }
+                },
+                {
+                  "en": "No. It will be cloudy.",
+                  "ja": "ううん。くもりでしょう。",
+                  "reply": {
+                    "en": "Oh no! No stars that day!",
+                    "ja": "えー！ その ひは ほしが みえない！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "That's our weather report! How was it?",
+                "ja": "これで てんきよほうは おしまい！ どうだった？"
+              },
+              "answers": [
+                {
+                  "en": "It was fun!",
+                  "ja": "たのしかった！",
+                  "reply": {
+                    "en": "Yes! You sound like a real reporter!",
+                    "ja": "うん！ ほんものの キャスター みたい！"
+                  }
+                },
+                {
+                  "en": "We were great!",
+                  "ja": "わたしたち、じょうず だった！",
+                  "reply": {
+                    "en": "Yes! Let's do it again tomorrow!",
+                    "ja": "うん！ あしたも やろう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thank you for watching!",
+            "ja": "みて くれて ありがとう！"
+          }
         }
       },
       "recap": {
@@ -3659,12 +4626,141 @@
         ],
         "aiTask": {
           "goalJa": "しんぱいしている キコに、It won't be ～. Don't worry. と やさしく いって あんしん させよう",
-          "starterEn": "Hi! I'm Kiko. I'm going to watch the stars tonight, but I'm worried. Will it be cold? Will it rain?",
+          "starterEn": "Will it be cold on the roof tonight? I'm a little worried.",
           "targetExpressions": [
             "It won't be cold.",
             "No, it won't.",
             "Don't worry."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Will it be cold on the roof tonight? I'm a little worried.",
+                "ja": "こんや おくじょうは さむいかな？ ちょっと しんぱい。"
+              },
+              "answers": [
+                {
+                  "en": "It won't be cold. Don't worry.",
+                  "ja": "さむく ないよ。しんぱい しないで。",
+                  "reply": {
+                    "en": "Really? That's good!",
+                    "ja": "ほんとう？ よかった！"
+                  }
+                },
+                {
+                  "en": "Don't worry. It will be warm tonight.",
+                  "ja": "しんぱい しないで。こんやは あたたかいよ。",
+                  "reply": {
+                    "en": "Warm? Oh, good!",
+                    "ja": "あたたかい？ よかった！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Will it be windy?",
+                "ja": "かぜは つよいかな？"
+              },
+              "answers": [
+                {
+                  "en": "No, it won't.",
+                  "ja": "ううん、つよく ないよ。",
+                  "reply": {
+                    "en": "Good! I don't like wind.",
+                    "ja": "よかった！ かぜは にがて。"
+                  }
+                },
+                {
+                  "en": "I don't think so. Look at the trees.",
+                  "ja": "つよく ないと おもう。きを みて。",
+                  "reply": {
+                    "en": "You're right! They aren't moving.",
+                    "ja": "ほんとうだ！ うごいて ない。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Will it rain?",
+                "ja": "あめは ふるかな？"
+              },
+              "answers": [
+                {
+                  "en": "No, it won't. The sky is clear.",
+                  "ja": "ううん、ふらないよ。そらが はれてるもん。",
+                  "reply": {
+                    "en": "Good! No clouds!",
+                    "ja": "よかった！ くもが ない！"
+                  }
+                },
+                {
+                  "en": "Don't worry. It won't rain.",
+                  "ja": "しんぱい しないで。あめは ふらないよ。",
+                  "reply": {
+                    "en": "OK! That's good news!",
+                    "ja": "うん！ いい しらせ だね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "But it's dark on the roof. I'm a little scared!",
+                "ja": "でも おくじょうは くらいよね。ちょっと こわい！"
+              },
+              "answers": [
+                {
+                  "en": "Don't worry. I'll stay with you.",
+                  "ja": "しんぱい しないで。そばに いるよ。",
+                  "reply": {
+                    "en": "Thank you! You're so kind.",
+                    "ja": "ありがとう！ やさしいね。"
+                  }
+                },
+                {
+                  "en": "Don't worry. Let's bring a flashlight!",
+                  "ja": "しんぱい しないで。かいちゅうでんとうを もって いこう！",
+                  "reply": {
+                    "en": "Good idea! Then it won't be so dark.",
+                    "ja": "いい かんがえ！ それなら くらく ないね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Should I bring a blanket, just in case?",
+                "ja": "ねんのため、もうふを もって いこうかな？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Let's bring one.",
+                  "ja": "いいね！ もって いこう。",
+                  "reply": {
+                    "en": "OK! A warm blanket!",
+                    "ja": "うん！ あたたかい もうふ！"
+                  }
+                },
+                {
+                  "en": "Yes! It won't be cold, but it's cozy!",
+                  "ja": "うん！ さむく ないけど、ぽかぽかだよ！",
+                  "reply": {
+                    "en": "Ha ha! Cozy is nice!",
+                    "ja": "あはは！ ぽかぽかは いいね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thanks! I feel much better now!",
+            "ja": "ありがとう！ すごく あんしん した！"
+          }
         }
       },
       "recap": {
@@ -4157,13 +5253,142 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、こまっている ひとに I'll help you. / I'll carry it. と もうしでよう。たすけて もらったら Thanks! と いおう",
-          "starterEn": "Hi! I'm Haru. Oh no, this box of star maps is so heavy. And the door is closed. Can anyone help me?",
+          "starterEn": "We need to take the telescope to the roof. But this box is so heavy!",
           "targetExpressions": [
             "I'll help you.",
             "I'll carry it.",
             "I'll open the door.",
             "Thanks!"
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "We need to take the telescope to the roof. But this box is so heavy!",
+                "ja": "ぼうえんきょうを おくじょうに はこばなきゃ。でも この はこ、すごく おもい！"
+              },
+              "answers": [
+                {
+                  "en": "I'll help you.",
+                  "ja": "てつだうよ。",
+                  "reply": {
+                    "en": "Thanks! Let's lift it together!",
+                    "ja": "ありがとう！ いっしょに もちあげよう！"
+                  }
+                },
+                {
+                  "en": "I'll carry it with you!",
+                  "ja": "いっしょに はこぶよ！",
+                  "reply": {
+                    "en": "Thanks! One, two, three, lift!",
+                    "ja": "ありがとう！ いち、に、さん、よいしょ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh no! The door is closed. My hands are full!",
+                "ja": "あっ！ ドアが しまってる。りょうてが ふさがってるよ！"
+              },
+              "answers": [
+                {
+                  "en": "I'll open the door.",
+                  "ja": "ドアを あけるよ。",
+                  "reply": {
+                    "en": "Thank you! That's a big help!",
+                    "ja": "ありがとう！ すごく たすかる！"
+                  }
+                },
+                {
+                  "en": "Wait! I'll get it!",
+                  "ja": "まって！ あけて あげる！",
+                  "reply": {
+                    "en": "Thanks! You're so quick!",
+                    "ja": "ありがとう！ はやいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "It's dark on the stairs. What can we do?",
+                "ja": "かいだんが くらいね。どう しよう？"
+              },
+              "answers": [
+                {
+                  "en": "I'll get a flashlight.",
+                  "ja": "かいちゅうでんとうを とって くるよ。",
+                  "reply": {
+                    "en": "Great idea! Now I can see!",
+                    "ja": "いい かんがえ！ これで みえる！"
+                  }
+                },
+                {
+                  "en": "Let's walk slowly.",
+                  "ja": "ゆっくり あるこう。",
+                  "reply": {
+                    "en": "Good idea! Step by step!",
+                    "ja": "いい かんがえ！ 1だんずつ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "We made it to the roof! I'll help you with the blankets!",
+                "ja": "おくじょうに ついた！ もうふは ぼくが てつだうよ！"
+              },
+              "answers": [
+                {
+                  "en": "Thanks!",
+                  "ja": "ありがとう！",
+                  "reply": {
+                    "en": "You're welcome!",
+                    "ja": "どういたしまして！"
+                  }
+                },
+                {
+                  "en": "Thanks! I'll carry this one.",
+                  "ja": "ありがとう！ これは わたしが はこぶね。",
+                  "reply": {
+                    "en": "OK! You're a great helper!",
+                    "ja": "うん！ すごく たよりに なるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Wow! Look at the sky! Can you see the stars?",
+                "ja": "わあ！ そらを みて！ ほし、みえる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I can see so many!",
+                  "ja": "うん！ たくさん みえる！",
+                  "reply": {
+                    "en": "Me too! It's beautiful!",
+                    "ja": "ぼくも！ きれい だね！"
+                  }
+                },
+                {
+                  "en": "Yes! That one is so bright!",
+                  "ja": "うん！ あの ほし、すごく あかるい！",
+                  "reply": {
+                    "en": "Wow, it's sparkling!",
+                    "ja": "わあ、キラキラ してる！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a great team! Thanks for your help!",
+            "ja": "すごい チーム！ てつだって くれて ありがとう！"
+          }
         }
       },
       "recap": {
@@ -4675,13 +5900,166 @@
         ],
         "aiTask": {
           "goalJa": "リコと、てんきよほうの ばんぐみを つくろう。in the morning / in the afternoon と It will be ～. It won't ～. で つたえて、さいごの あいさつも いおう",
-          "starterEn": "Three, two, one, action! Hi! I'm Riko. Welcome to the weather show. Today, you're the reporter. What will the weather be like tomorrow?",
+          "starterEn": "Let's make a weather show! Three, two, one, action! This is the Starfall Weather Show!",
           "targetExpressions": [
             "Tomorrow, it will be ～ in the morning.",
             "In the afternoon, it will ～.",
             "It won't ～.",
             "That's all for today's weather."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's make a weather show! Three, two, one, action! This is the Starfall Weather Show!",
+                "ja": "てんきよほうの ばんぐみを つくろう！ 3、2、1、アクション！ スターフォール てんきショー です！"
+              },
+              "answers": [
+                {
+                  "en": "Hello, everyone!",
+                  "ja": "みなさん、こんにちは！",
+                  "reply": {
+                    "en": "Nice and loud!",
+                    "ja": "おおきな こえで いいね！"
+                  }
+                },
+                {
+                  "en": "Hi! Welcome to the show!",
+                  "ja": "こんにちは！ ショーへ ようこそ！",
+                  "reply": {
+                    "en": "Great voice!",
+                    "ja": "いい こえ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What's the weather tomorrow morning?",
+                "ja": "あしたの あさの てんきは？"
+              },
+              "answers": [
+                {
+                  "en": "Tomorrow, it will be cloudy in the morning.",
+                  "ja": "あしたの あさは くもりでしょう。",
+                  "reply": {
+                    "en": "Cloudy! Gray clouds in the sky!",
+                    "ja": "くもり！ そらに はいいろの くも！"
+                  }
+                },
+                {
+                  "en": "Tomorrow, it will be sunny in the morning.",
+                  "ja": "あしたの あさは はれるでしょう。",
+                  "reply": {
+                    "en": "Sunny! What a nice morning!",
+                    "ja": "はれ！ きもちの いい あさ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And in the afternoon?",
+                "ja": "ごごは？"
+              },
+              "answers": [
+                {
+                  "en": "In the afternoon, it will rain.",
+                  "ja": "ごごは あめが ふるでしょう。",
+                  "reply": {
+                    "en": "Oh! Bring your umbrella!",
+                    "ja": "あっ！ かさを もってね！"
+                  }
+                },
+                {
+                  "en": "In the afternoon, it will be windy.",
+                  "ja": "ごごは かぜが つよいでしょう。",
+                  "reply": {
+                    "en": "Hold on to your hat!",
+                    "ja": "ぼうしを しっかり おさえてね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Will it snow?",
+                "ja": "ゆきは ふる？"
+              },
+              "answers": [
+                {
+                  "en": "No. It won't snow.",
+                  "ja": "いいえ。ゆきは ふらないでしょう。",
+                  "reply": {
+                    "en": "Good! It's too warm for snow.",
+                    "ja": "よかった！ ゆきには あたたかすぎるね。"
+                  }
+                },
+                {
+                  "en": "No! It won't be cold.",
+                  "ja": "いいえ！ さむく ならないでしょう。",
+                  "reply": {
+                    "en": "Good! No big coats!",
+                    "ja": "よかった！ ぶあつい コートは いらない！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What about tomorrow night?",
+                "ja": "あしたの よるは？"
+              },
+              "answers": [
+                {
+                  "en": "At night, it will be clear.",
+                  "ja": "よるは はれるでしょう。",
+                  "reply": {
+                    "en": "A good night for stars!",
+                    "ja": "ほしを みるのに ぴったりの よる！"
+                  }
+                },
+                {
+                  "en": "It will be cloudy at night.",
+                  "ja": "よるは くもりでしょう。",
+                  "reply": {
+                    "en": "Oh no! No stars!",
+                    "ja": "えー！ ほしが みえない！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's end the show! What do you say?",
+                "ja": "さあ、ショーを おわりに しよう！ なんて いう？"
+              },
+              "answers": [
+                {
+                  "en": "That's all for today's weather.",
+                  "ja": "きょうの てんきは いじょう です。",
+                  "reply": {
+                    "en": "Have a nice day, everyone! Great show!",
+                    "ja": "みなさん、よい 1にちを！ いい ショー だったね！"
+                  }
+                },
+                {
+                  "en": "Thank you for watching!",
+                  "ja": "みて くれて ありがとう！",
+                  "reply": {
+                    "en": "What a great show!",
+                    "ja": "すてきな ショー だったね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Cut! You're a real weather reporter!",
+            "ja": "カット！ ほんものの キャスター みたい！"
+          }
         }
       },
       "recap": {
@@ -5192,12 +6570,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと、The moon goes around the Earth. の ように、うちゅうの ことを 1つ おしえて あげよう。How long does it take? と きかれたら It takes about ～. で こたえよう",
-          "starterEn": "Hi! I'm Birimo. We're in the planetarium. The moon goes around the Earth. Do you know something about space? Tell me!",
+          "starterEn": "Wow, the ceiling is full of stars! Look! What's this big blue ball?",
           "targetExpressions": [
             "The moon goes around the Earth.",
             "The Earth goes around the sun.",
             "It takes about ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Wow, the ceiling is full of stars! Look! What's this big blue ball?",
+                "ja": "わあ、てんじょうが ほしで いっぱい！ みて！ この おおきな あおい たまは なに？"
+              },
+              "answers": [
+                {
+                  "en": "It's the Earth!",
+                  "ja": "ちきゅう だよ！",
+                  "reply": {
+                    "en": "Yes! That's our home!",
+                    "ja": "そう！ ぼくたちの いえ だね！"
+                  }
+                },
+                {
+                  "en": "The Earth! Our home!",
+                  "ja": "ちきゅう！ わたしたちの いえ！",
+                  "reply": {
+                    "en": "That's right! It's so blue!",
+                    "ja": "そのとおり！ とても あおいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And this small one is the moon. How does it move?",
+                "ja": "そして この ちいさいのが つき。どう うごくの？"
+              },
+              "answers": [
+                {
+                  "en": "The moon goes around the Earth.",
+                  "ja": "つきは ちきゅうの まわりを まわるよ。",
+                  "reply": {
+                    "en": "That's right! Round and round!",
+                    "ja": "そのとおり！ ぐるぐる！"
+                  }
+                },
+                {
+                  "en": "It goes around and around!",
+                  "ja": "ぐるぐる まわるよ！",
+                  "reply": {
+                    "en": "Yes! It goes around the Earth!",
+                    "ja": "そう！ ちきゅうの まわりを まわるんだ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How long does it take? Do you know?",
+                "ja": "1しゅう どれくらい かかるの？ しってる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! It takes about one month.",
+                  "ja": "うん！ やく 1かげつ かかるよ。",
+                  "reply": {
+                    "en": "Right! About one month!",
+                    "ja": "せいかい！ やく 1かげつ！"
+                  }
+                },
+                {
+                  "en": "No. How long?",
+                  "ja": "ううん。どれくらい？",
+                  "reply": {
+                    "en": "It takes about one month!",
+                    "ja": "やく 1かげつ かかるんだよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And what goes around the sun?",
+                "ja": "じゃあ、たいようの まわりを まわるのは？"
+              },
+              "answers": [
+                {
+                  "en": "The Earth goes around the sun.",
+                  "ja": "ちきゅうは たいようの まわりを まわるよ。",
+                  "reply": {
+                    "en": "Yes! We're going around right now!",
+                    "ja": "そう！ いまも まわってるんだ！"
+                  }
+                },
+                {
+                  "en": "The Earth does!",
+                  "ja": "ちきゅう だよ！",
+                  "reply": {
+                    "en": "Right! It's moving right now!",
+                    "ja": "せいかい！ いまも うごいてるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "One trip around the sun is one year. So one trip is one birthday! How old are you?",
+                "ja": "たいようを 1しゅう すると 1ねん。だから 1しゅうで 1かい たんじょうび！ きみは なんさい？"
+              },
+              "answers": [
+                {
+                  "en": "I'm eight. That's eight trips!",
+                  "ja": "8さい。8しゅう だね！",
+                  "reply": {
+                    "en": "Wow! Eight trips around the sun!",
+                    "ja": "すごい！ たいようを 8しゅう！"
+                  }
+                },
+                {
+                  "en": "I'm nine. Nine trips!",
+                  "ja": "9さい。9しゅう！",
+                  "reply": {
+                    "en": "Wow! You're a great space traveler!",
+                    "ja": "すごい！ りっぱな うちゅう りょこうしゃ だね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Space is amazing! Let's tell our families!",
+            "ja": "うちゅうって すごい！ かぞくに おしえよう！"
+          }
         }
       },
       "recap": {
@@ -5700,7 +7207,7 @@
         ],
         "aiTask": {
           "goalJa": "キコと、すきな わくせいを えらんで、～ is red / big. ～ has rings. の ように せつめい しよう",
-          "starterEn": "Hi! I'm Kiko. My favorite planet is Saturn. It has beautiful rings. What's your favorite planet? Tell me about it!",
+          "starterEn": "Look at these planet models! Which one is Mars?",
           "targetExpressions": [
             "Mars is red.",
             "Jupiter is very big.",
@@ -5710,6 +7217,143 @@
           "examples": [
             "My favorite planet is Saturn."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look at these planet models! Which one is Mars?",
+                "ja": "わくせいの もけいを みて！ かせいは どれ？"
+              },
+              "answers": [
+                {
+                  "en": "That one! Mars is red.",
+                  "ja": "あれ！ かせいは あかいよ。",
+                  "reply": {
+                    "en": "Yes! It's so red!",
+                    "ja": "そう！ すごく あかいね！"
+                  }
+                },
+                {
+                  "en": "This one, I think!",
+                  "ja": "これ だと おもう！",
+                  "reply": {
+                    "en": "Yes! It's red, like an apple!",
+                    "ja": "そう！ りんご みたいに あかいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And this one is so big! What is it?",
+                "ja": "それに これ、すごく おおきい！ なに？"
+              },
+              "answers": [
+                {
+                  "en": "It's Jupiter! Jupiter is very big.",
+                  "ja": "もくせい だよ！ もくせいは とても おおきいんだ。",
+                  "reply": {
+                    "en": "Yes! Much bigger than the Earth!",
+                    "ja": "そう！ ちきゅうより ずっと おおきい！"
+                  }
+                },
+                {
+                  "en": "Jupiter! It's huge!",
+                  "ja": "もくせい！ すごく おおきい！",
+                  "reply": {
+                    "en": "Right! The biggest planet!",
+                    "ja": "せいかい！ いちばん おおきい わくせい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at this one! It has beautiful rings! Do you know it?",
+                "ja": "これを みて！ きれいな わが ある！ しってる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! It's Saturn. Saturn has rings.",
+                  "ja": "うん！ どせい だよ。どせいには わが あるんだ。",
+                  "reply": {
+                    "en": "That's right! So pretty!",
+                    "ja": "そのとおり！ とても きれい！"
+                  }
+                },
+                {
+                  "en": "No. What is it?",
+                  "ja": "ううん。なに？",
+                  "reply": {
+                    "en": "It's Saturn! Look at the rings!",
+                    "ja": "どせい だよ！ わを みて！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "My favorite planet is Saturn. What's your favorite planet?",
+                "ja": "わたしの いちばん すきな わくせいは どせい。きみの いちばん すきな わくせいは？"
+              },
+              "answers": [
+                {
+                  "en": "My favorite planet is Mars.",
+                  "ja": "わたしの いちばん すきな わくせいは かせい。",
+                  "reply": {
+                    "en": "Mars! The red planet!",
+                    "ja": "かせい！ あかい わくせい！"
+                  }
+                },
+                {
+                  "en": "My favorite planet is Jupiter.",
+                  "ja": "わたしの いちばん すきな わくせいは もくせい。",
+                  "reply": {
+                    "en": "Jupiter! Big and strong!",
+                    "ja": "もくせい！ おおきくて つよそう！"
+                  }
+                },
+                {
+                  "en": "My favorite planet is 〇〇.",
+                  "ja": "わたしの いちばん すきな わくせいは 〇〇。",
+                  "reply": {
+                    "en": "Oh, nice choice!",
+                    "ja": "へえ、いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's take a picture of the models! Ready?",
+                "ja": "もけいの しゃしんを とろう！ いい？"
+              },
+              "answers": [
+                {
+                  "en": "Ready! Say cheese!",
+                  "ja": "いいよ！ はい、チーズ！",
+                  "reply": {
+                    "en": "Cheese! What a nice picture!",
+                    "ja": "チーズ！ いい しゃしん！"
+                  }
+                },
+                {
+                  "en": "Yes! Smile!",
+                  "ja": "うん！ にっこり！",
+                  "reply": {
+                    "en": "Click! Great picture!",
+                    "ja": "カシャ！ いい しゃしん！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Planets are so cool! Let's learn more!",
+            "ja": "わくせいって かっこいい！ もっと しろう！"
+          }
         }
       },
       "recap": {
@@ -6217,12 +7861,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、うちゅうの くらしで しりたい ことを きいたり、Astronauts ～. で せつめい したり しよう",
-          "starterEn": "Hi! I'm Haru. I'm at the space station model. Astronauts sleep in sleeping bags! What do you want to know about life in space?",
+          "starterEn": "Look! There are sleeping bags on the wall! Who sleeps in them?",
           "targetExpressions": [
             "Astronauts sleep in sleeping bags.",
             "They float.",
             "They can't take a bath."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look! There are sleeping bags on the wall! Who sleeps in them?",
+                "ja": "みて！ かべに ねぶくろが ある！ だれが ねるの？"
+              },
+              "answers": [
+                {
+                  "en": "Astronauts sleep in sleeping bags.",
+                  "ja": "うちゅうひこうしは ねぶくろで ねるんだよ。",
+                  "reply": {
+                    "en": "Yes! On the wall! So funny!",
+                    "ja": "そう！ かべで！ おもしろいね！"
+                  }
+                },
+                {
+                  "en": "Astronauts do!",
+                  "ja": "うちゅうひこうし だよ！",
+                  "reply": {
+                    "en": "Right! They sleep on the wall!",
+                    "ja": "そのとおり！ かべで ねるんだ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "But why?",
+                "ja": "でも どうして？"
+              },
+              "answers": [
+                {
+                  "en": "Because they float in space!",
+                  "ja": "うちゅうでは ういちゃうから！",
+                  "reply": {
+                    "en": "Yes! Everything floats!",
+                    "ja": "そう！ なんでも うくんだ！"
+                  }
+                },
+                {
+                  "en": "I think they float!",
+                  "ja": "ういちゃう からだと おもう！",
+                  "reply": {
+                    "en": "That's right! Everything floats up there!",
+                    "ja": "そのとおり！ あそこでは なんでも うくんだ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Do astronauts take baths?",
+                "ja": "うちゅうひこうしは おふろに はいるの？"
+              },
+              "answers": [
+                {
+                  "en": "No. They can't take a bath.",
+                  "ja": "ううん。おふろには はいれないよ。",
+                  "reply": {
+                    "en": "Right! They use wet towels!",
+                    "ja": "そのとおり！ ぬれた タオルを つかうんだ！"
+                  }
+                },
+                {
+                  "en": "No! The water floats!",
+                  "ja": "ううん！ みずが うくから！",
+                  "reply": {
+                    "en": "Yes! Water balls everywhere!",
+                    "ja": "そう！ みずの たまが あちこちに！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "No baths! Could you live there?",
+                "ja": "おふろ なし！ きみは そこで くらせる？"
+              },
+              "answers": [
+                {
+                  "en": "No! I love baths!",
+                  "ja": "むり！ おふろ だいすき！",
+                  "reply": {
+                    "en": "Me too! Bath time is the best!",
+                    "ja": "ぼくも！ おふろの じかんは さいこう！"
+                  }
+                },
+                {
+                  "en": "Yes! Floating is fun!",
+                  "ja": "うん！ うくのは たのしい！",
+                  "reply": {
+                    "en": "Ha ha! You're a real astronaut!",
+                    "ja": "あはは！ ほんものの うちゅうひこうし だね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me something about space!",
+                "ja": "こんどは きみが うちゅうの ことを きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "What do astronauts eat?",
+                  "ja": "うちゅうひこうしは なにを たべるの？",
+                  "reply": {
+                    "en": "They eat space food from bags!",
+                    "ja": "ふくろに はいった うちゅう しょくを たべるんだ！"
+                  }
+                },
+                {
+                  "en": "Do astronauts float all day?",
+                  "ja": "うちゅうひこうしは 1にちじゅう ういてるの？",
+                  "reply": {
+                    "en": "Yes! They float all day long!",
+                    "ja": "うん！ 1にちじゅう ういてるよ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "I want to visit a space station someday!",
+            "ja": "いつか うちゅう ステーションに いって みたいな！"
+          }
         }
       },
       "recap": {
@@ -6732,13 +8505,150 @@
         ],
         "aiTask": {
           "goalJa": "リコと、ながれぼしを みつけたら Look! A shooting star! Make a wish! と いおう。ねがいごとを きかれても It's a secret! で OK",
-          "starterEn": "Look! Look! A shooting star! Make a wish! I'm Riko. Did you make a wish? What did you wish for?",
+          "starterEn": "We're on the roof! Keep your eyes on the sky!",
           "targetExpressions": [
             "Look! A shooting star!",
             "Make a wish!",
             "What did you wish for?",
             "It's a secret!"
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "We're on the roof! Keep your eyes on the sky!",
+                "ja": "おくじょうに ついたよ！ そらを よく みててね！"
+              },
+              "answers": [
+                {
+                  "en": "Look! A shooting star!",
+                  "ja": "みて！ ながれぼし！",
+                  "reply": {
+                    "en": "Wow! I see it, too!",
+                    "ja": "わあ！ わたしも みえた！"
+                  }
+                },
+                {
+                  "en": "OK! I'm looking!",
+                  "ja": "うん！ みてるよ！",
+                  "reply": {
+                    "en": "Me too! Oh! A shooting star!",
+                    "ja": "わたしも！ あっ！ ながれぼし！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Quick! What do we do?",
+                "ja": "はやく！ どう するんだっけ？"
+              },
+              "answers": [
+                {
+                  "en": "Make a wish!",
+                  "ja": "おねがい しよう！",
+                  "reply": {
+                    "en": "Yes! Close your eyes!",
+                    "ja": "そう！ めを とじて！"
+                  }
+                },
+                {
+                  "en": "Let's close our eyes and wish!",
+                  "ja": "めを とじて おねがい しよう！",
+                  "reply": {
+                    "en": "Yes! Quick, quick!",
+                    "ja": "そう！ はやく はやく！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I made a wish! Did you make a wish?",
+                "ja": "わたしは おねがい したよ！ きみは した？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, I did!",
+                  "ja": "うん、したよ！",
+                  "reply": {
+                    "en": "Yay! Good for you!",
+                    "ja": "やったね！"
+                  }
+                },
+                {
+                  "en": "No. It was too fast!",
+                  "ja": "ううん。はやすぎた！",
+                  "reply": {
+                    "en": "Don't worry! There will be more!",
+                    "ja": "だいじょうぶ！ また ながれるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me!",
+                "ja": "こんどは きみが きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "What did you wish for?",
+                  "ja": "なにを おねがい したの？",
+                  "reply": {
+                    "en": "It's a secret! Ha ha!",
+                    "ja": "ひみつ！ あはは！"
+                  }
+                },
+                {
+                  "en": "Riko, what did you wish for?",
+                  "ja": "リコ、なにを おねがい したの？",
+                  "reply": {
+                    "en": "That's a secret! Sorry!",
+                    "ja": "それは ひみつ！ ごめんね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! Another one! I hope you made a wish. What did you wish for?",
+                "ja": "みて！ また ながれた！ おねがい できたかな。なにを おねがい したの？"
+              },
+              "answers": [
+                {
+                  "en": "It's a secret!",
+                  "ja": "ひみつ！",
+                  "reply": {
+                    "en": "Ha ha! OK, I won't ask again!",
+                    "ja": "あはは！ わかった、もう きかない！"
+                  }
+                },
+                {
+                  "en": "I wished for a puppy!",
+                  "ja": "こいぬが ほしいって おねがい したよ！",
+                  "reply": {
+                    "en": "A puppy! I hope you get one!",
+                    "ja": "こいぬ！ かえると いいね！"
+                  }
+                },
+                {
+                  "en": "I wished for 〇〇.",
+                  "ja": "〇〇 を おねがい したよ。",
+                  "reply": {
+                    "en": "Oh, I hope it comes true!",
+                    "ja": "へえ、かなうと いいね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's watch for more shooting stars!",
+            "ja": "もっと ながれぼしを さがそう！"
+          }
         }
       },
       "recap": {
@@ -7254,13 +9164,166 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと、うちゅうクイズを だしあおう。Which planet is ～? と きいて、I think it's ～. で こたえよう。あいてが まちがえたら Good try! と いおう",
-          "starterEn": "Welcome to Space Quiz Night! I'm Birimo, the quiz master. Question one. Which planet is red? What do you think?",
+          "starterEn": "Welcome to Space Quiz Night! Question one! Which planet is the biggest?",
           "targetExpressions": [
             "Which planet is ～?",
             "I think it's ～.",
             "That's right!",
             "Good try!"
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Welcome to Space Quiz Night! Question one! Which planet is the biggest?",
+                "ja": "うちゅうクイズ ナイトへ ようこそ！ だい1もん！ いちばん おおきい わくせいは どれ？"
+              },
+              "answers": [
+                {
+                  "en": "I think it's Jupiter!",
+                  "ja": "もくせい だと おもう！",
+                  "reply": {
+                    "en": "That's right! One point!",
+                    "ja": "せいかい！ 1てん！"
+                  }
+                },
+                {
+                  "en": "I think it's Saturn!",
+                  "ja": "どせい だと おもう！",
+                  "reply": {
+                    "en": "Good try! It's Jupiter!",
+                    "ja": "おしい！ もくせい だよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Question two! Which planet is red?",
+                "ja": "だい2もん！ あかい わくせいは どれ？"
+              },
+              "answers": [
+                {
+                  "en": "I think it's Mars!",
+                  "ja": "かせい だと おもう！",
+                  "reply": {
+                    "en": "That's right! Great!",
+                    "ja": "せいかい！ すごい！"
+                  }
+                },
+                {
+                  "en": "I think it's Venus!",
+                  "ja": "きんせい だと おもう！",
+                  "reply": {
+                    "en": "Good try! The answer is Mars!",
+                    "ja": "おしい！ こたえは かせい だよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me a question!",
+                "ja": "こんどは きみが もんだいを だして！"
+              },
+              "answers": [
+                {
+                  "en": "Which planet is the hottest?",
+                  "ja": "いちばん あつい わくせいは どれ？",
+                  "reply": {
+                    "en": "Let me think. I think it's Venus!",
+                    "ja": "えっと… きんせい だと おもう！"
+                  }
+                },
+                {
+                  "en": "Which planet is very big?",
+                  "ja": "とても おおきい わくせいは どれ？",
+                  "reply": {
+                    "en": "I think it's Jupiter!",
+                    "ja": "もくせい だと おもう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Did I get it right?",
+                "ja": "ぼく、あたった？"
+              },
+              "answers": [
+                {
+                  "en": "That's right!",
+                  "ja": "せいかい！",
+                  "reply": {
+                    "en": "Yay! One point for me!",
+                    "ja": "やった！ ぼくに 1てん！"
+                  }
+                },
+                {
+                  "en": "Yes! You got it!",
+                  "ja": "うん！ あたり！",
+                  "reply": {
+                    "en": "Yay! I'm so happy!",
+                    "ja": "やった！ すごく うれしい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "One more for me! Which planet do we live on? I think it's the moon!",
+                "ja": "ぼくに もう 1もん！ ぼくたちが すんでる わくせいは？ つき だと おもう！"
+              },
+              "answers": [
+                {
+                  "en": "Good try! The moon isn't a planet!",
+                  "ja": "おしい！ つきは わくせいじゃ ないよ！",
+                  "reply": {
+                    "en": "Oops! You're right! Ha ha!",
+                    "ja": "あっ！ そうだった！ あはは！"
+                  }
+                },
+                {
+                  "en": "Good try! We live on the Earth!",
+                  "ja": "おしい！ わたしたちは ちきゅうに すんでるよ！",
+                  "reply": {
+                    "en": "Oh, of course! The Earth!",
+                    "ja": "あ、そうか！ ちきゅう だね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "That was fun! Do you like space quizzes?",
+                "ja": "たのしかった！ うちゅうクイズ すき？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, I do! Let's play again!",
+                  "ja": "うん、すき！ また やろう！",
+                  "reply": {
+                    "en": "Yes! Let's play next week!",
+                    "ja": "うん！ らいしゅう やろう！"
+                  }
+                },
+                {
+                  "en": "Yes! I love quizzes!",
+                  "ja": "うん！ クイズ だいすき！",
+                  "reply": {
+                    "en": "Me too! You're a quiz star!",
+                    "ja": "ぼくも！ きみは クイズの スター だね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thanks for playing Space Quiz Night!",
+            "ja": "うちゅうクイズ ナイトに さんか して くれて ありがとう！"
+          }
         }
       },
       "recap": {
@@ -7765,12 +9828,157 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、Someday I will ～. で じぶんの ゆめを いおう（うちゅう いがいの ゆめでも OK）",
-          "starterEn": "Hi! I'm Haru. Someday I will go to space! I will see the Earth from a rocket. What's your dream? What will you do someday?",
+          "starterEn": "Look at this photo! The astronaut is smiling in space! Do you like it?",
           "targetExpressions": [
             "Someday I will ～.",
             "I will be ～.",
             "My dream is ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look at this photo! The astronaut is smiling in space! Do you like it?",
+                "ja": "この しゃしんを みて！ うちゅうひこうしが うちゅうで わらってる！ すき？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! It's so cool!",
+                  "ja": "うん！ すごく かっこいい！",
+                  "reply": {
+                    "en": "I know! I want to go there!",
+                    "ja": "だよね！ ぼくも いきたい！"
+                  }
+                },
+                {
+                  "en": "Yes! Space looks fun!",
+                  "ja": "うん！ うちゅうって たのしそう！",
+                  "reply": {
+                    "en": "Yes! Floating looks fun!",
+                    "ja": "うん！ うくのって たのしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What will you be someday?",
+                "ja": "きみは いつか なにに なるの？"
+              },
+              "answers": [
+                {
+                  "en": "I will be a teacher.",
+                  "ja": "せんせいに なるよ。",
+                  "reply": {
+                    "en": "Nice! You'll be a kind teacher!",
+                    "ja": "いいね！ やさしい せんせいに なるね！"
+                  }
+                },
+                {
+                  "en": "I will be a soccer player.",
+                  "ja": "サッカー せんしゅに なるよ。",
+                  "reply": {
+                    "en": "Cool! I can see you scoring goals!",
+                    "ja": "かっこいい！ ゴールを きめる すがたが みえるよ！"
+                  }
+                },
+                {
+                  "en": "I will be a 〇〇.",
+                  "ja": "〇〇 に なるよ。",
+                  "reply": {
+                    "en": "What a great dream!",
+                    "ja": "すてきな ゆめ だね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Wow! Why?",
+                "ja": "わあ！ どうして？"
+              },
+              "answers": [
+                {
+                  "en": "Because it's fun!",
+                  "ja": "たのしい から！",
+                  "reply": {
+                    "en": "Yes! Fun is important!",
+                    "ja": "そう！ たのしいって だいじ！"
+                  }
+                },
+                {
+                  "en": "Because I want to help people.",
+                  "ja": "ひとを たすけたい から。",
+                  "reply": {
+                    "en": "That's so kind!",
+                    "ja": "とても やさしいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Someday I will go to the moon. Your turn!",
+                "ja": "ぼくは いつか つきに いくよ。きみの ばん！"
+              },
+              "answers": [
+                {
+                  "en": "Someday I will visit Paris!",
+                  "ja": "いつか パリに いくよ！",
+                  "reply": {
+                    "en": "Paris! So beautiful!",
+                    "ja": "パリ！ とても きれい！"
+                  }
+                },
+                {
+                  "en": "Someday I will have a big dog!",
+                  "ja": "いつか おおきな いぬを かうよ！",
+                  "reply": {
+                    "en": "A big dog! So fun!",
+                    "ja": "おおきな いぬ！ たのしそう！"
+                  }
+                },
+                {
+                  "en": "Someday I will 〇〇.",
+                  "ja": "いつか 〇〇 するよ。",
+                  "reply": {
+                    "en": "That's a great plan!",
+                    "ja": "すてきな けいかく だね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "My dream is to go to space. What's your biggest dream?",
+                "ja": "ぼくの ゆめは うちゅうに いく こと。きみの いちばん おおきな ゆめは？"
+              },
+              "answers": [
+                {
+                  "en": "My dream is to be happy!",
+                  "ja": "わたしの ゆめは しあわせに なる こと！",
+                  "reply": {
+                    "en": "That's the best dream!",
+                    "ja": "それは さいこうの ゆめ だね！"
+                  }
+                },
+                {
+                  "en": "My dream is to make many friends.",
+                  "ja": "わたしの ゆめは ともだちを たくさん つくる こと。",
+                  "reply": {
+                    "en": "Me too! Let's be friends forever!",
+                    "ja": "ぼくも！ ずっと ともだち でいようね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's make our dreams come true!",
+            "ja": "ゆめを かなえようね！"
+          }
         }
       },
       "recap": {
@@ -8273,13 +10481,158 @@
         ],
         "aiTask": {
           "goalJa": "リコと、What will you be in twenty years? と きかれたら、I think I'll be ～. I like ～. と りゆうも いおう（まだ きまって いなくても OK）",
-          "starterEn": "Hi! I'm Riko. Let's imagine. It's twenty years from now. I think I'll be a doctor. What will you be in twenty years?",
+          "starterEn": "Close your eyes. It's twenty years from now! What will you be in twenty years?",
           "targetExpressions": [
             "What will you be in twenty years?",
             "I'll be ～.",
             "I think I'll be ～.",
             "I like ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Close your eyes. It's twenty years from now! What will you be in twenty years?",
+                "ja": "めを とじて。いまから 20ねんご！ 20ねんごの きみは なにに なってる？"
+              },
+              "answers": [
+                {
+                  "en": "I think I'll be a doctor. I like helping people.",
+                  "ja": "いしゃに なってると おもう。ひとを たすけるのが すき。",
+                  "reply": {
+                    "en": "A doctor! You're so kind!",
+                    "ja": "おいしゃさん！ やさしいね！"
+                  }
+                },
+                {
+                  "en": "I'll be a pilot! I like airplanes.",
+                  "ja": "パイロットに なってる！ ひこうきが すき。",
+                  "reply": {
+                    "en": "A pilot! Fly me around the world!",
+                    "ja": "パイロット！ せかいじゅうに つれて いってね！"
+                  }
+                },
+                {
+                  "en": "I think I'll be a 〇〇.",
+                  "ja": "〇〇 に なってると おもう。",
+                  "reply": {
+                    "en": "Oh, wonderful!",
+                    "ja": "へえ、すてき！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And what about me? Now you ask me!",
+                "ja": "じゃあ、わたしは どうかな？ こんどは きみが きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "What will you be in twenty years?",
+                  "ja": "20ねんごは なにに なってる？",
+                  "reply": {
+                    "en": "I think I'll be a scientist. I like the stars!",
+                    "ja": "かがくしゃに なってると おもう。ほしが すきなの！"
+                  }
+                },
+                {
+                  "en": "Riko, what will you be in twenty years?",
+                  "ja": "リコ、20ねんごは なにに なってる？",
+                  "reply": {
+                    "en": "I'll be a scientist! I'll study the stars!",
+                    "ja": "かがくしゃに なる！ ほしの けんきゅうを するの！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Where will you live?",
+                "ja": "どこに すんでる？"
+              },
+              "answers": [
+                {
+                  "en": "I'll live in a big city.",
+                  "ja": "おおきな まちに すんでる。",
+                  "reply": {
+                    "en": "A big city! So exciting!",
+                    "ja": "おおきな まち！ わくわく するね！"
+                  }
+                },
+                {
+                  "en": "I'll live by the sea.",
+                  "ja": "うみの そばに すんでる。",
+                  "reply": {
+                    "en": "By the sea! How nice!",
+                    "ja": "うみの そば！ すてき！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What do you like now?",
+                "ja": "いまは なにが すき？"
+              },
+              "answers": [
+                {
+                  "en": "I like drawing.",
+                  "ja": "えを かくのが すき。",
+                  "reply": {
+                    "en": "You can draw lots of pictures!",
+                    "ja": "えを たくさん かけるね！"
+                  }
+                },
+                {
+                  "en": "I like animals.",
+                  "ja": "どうぶつが すき。",
+                  "reply": {
+                    "en": "Animals are so cute!",
+                    "ja": "どうぶつって かわいいよね！"
+                  }
+                },
+                {
+                  "en": "I like 〇〇.",
+                  "ja": "〇〇 が すき。",
+                  "reply": {
+                    "en": "Oh, nice!",
+                    "ja": "へえ、いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Birimo will be a chef! Will you visit his restaurant?",
+                "ja": "ビリモは コックさんに なるんだって！ ビリモの レストランに いく？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I'll eat star cookies!",
+                  "ja": "うん！ ほしの クッキーを たべる！",
+                  "reply": {
+                    "en": "Me too! Every day!",
+                    "ja": "わたしも！ まいにち！"
+                  }
+                },
+                {
+                  "en": "Sure! Let's go together!",
+                  "ja": "もちろん！ いっしょに いこう！",
+                  "reply": {
+                    "en": "Yes! It's a promise!",
+                    "ja": "うん！ やくそく だよ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Our future is going to be bright!",
+            "ja": "わたしたちの みらいは きっと あかるいね！"
+          }
         }
       },
       "recap": {
@@ -8791,12 +11144,149 @@
         ],
         "aiTask": {
           "goalJa": "リコと、I think ～ will ～. で みらいの くらしを よそうしよう。いけんが ちがったら Really? Why? と きいてみよう",
-          "starterEn": "Hi! I'm Riko. I'm in the Future Life room. I think robots will help us at home. What do you think the future will be like?",
+          "starterEn": "Look! That robot is folding laundry! What do you think?",
           "targetExpressions": [
             "I think ～ will ～.",
             "I don't think so.",
             "Really? Why?"
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look! That robot is folding laundry! What do you think?",
+                "ja": "みて！ あの ロボット、せんたくものを たたんでる！ どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "I think robots will help us at home.",
+                  "ja": "ロボットは いえで てつだって くれると おもう。",
+                  "reply": {
+                    "en": "Me too! No more chores!",
+                    "ja": "わたしも！ おてつだいが いらなく なるね！"
+                  }
+                },
+                {
+                  "en": "I think robots will cook dinner!",
+                  "ja": "ロボットが ばんごはんを つくると おもう！",
+                  "reply": {
+                    "en": "Yum! Robot curry!",
+                    "ja": "おいしそう！ ロボットの カレー！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And I think cars will fly in the sky!",
+                "ja": "それに、くるまは そらを とぶと おもう！"
+              },
+              "answers": [
+                {
+                  "en": "I don't think so.",
+                  "ja": "そうは おもわないな。",
+                  "reply": {
+                    "en": "I see! Everyone has different ideas!",
+                    "ja": "そっか！ みんな かんがえが ちがうね！"
+                  }
+                },
+                {
+                  "en": "Me too! That's so cool!",
+                  "ja": "わたしも！ かっこいい！",
+                  "reply": {
+                    "en": "Yes! Zoom, zoom!",
+                    "ja": "そう！ ビューン！"
+                  }
+                },
+                {
+                  "en": "Really? Why?",
+                  "ja": "ほんとう？ どうして？",
+                  "reply": {
+                    "en": "Because the roads are so busy!",
+                    "ja": "みちが すごく こんでる から！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now it's your turn! Tell me your idea!",
+                "ja": "こんどは きみの ばん！ きみの かんがえを おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "I think kids will go to school on the moon!",
+                  "ja": "こどもは つきの がっこうに いくと おもう！",
+                  "reply": {
+                    "en": "Wow! That's a fun idea!",
+                    "ja": "わあ！ おもしろい かんがえ！"
+                  }
+                },
+                {
+                  "en": "I think trains will go very fast!",
+                  "ja": "でんしゃが すごく はやく なると おもう！",
+                  "reply": {
+                    "en": "Yes! Faster and faster!",
+                    "ja": "うん！ どんどん はやく！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Birimo thinks people will live under the sea. Do you think so?",
+                "ja": "ビリモは ひとが うみの なかに すむと おもってるんだって。きみも そう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "I don't think so. It's too cold.",
+                  "ja": "そうは おもわないな。つめたすぎるもん。",
+                  "reply": {
+                    "en": "Ha ha! Maybe you're right!",
+                    "ja": "あはは！ そうかもね！"
+                  }
+                },
+                {
+                  "en": "Yes! I think we will!",
+                  "ja": "うん！ すむと おもう！",
+                  "reply": {
+                    "en": "Me too! An underwater house!",
+                    "ja": "わたしも！ うみの なかの いえ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I think robots will be our friends!",
+                "ja": "ロボットは わたしたちの ともだちに なると おもう！"
+              },
+              "answers": [
+                {
+                  "en": "Really? Why?",
+                  "ja": "ほんとう？ どうして？",
+                  "reply": {
+                    "en": "Because they'll play games with us!",
+                    "ja": "いっしょに ゲームを して くれる から！"
+                  }
+                },
+                {
+                  "en": "Yes! I think so, too!",
+                  "ja": "うん！ わたしも そう おもう！",
+                  "reply": {
+                    "en": "Yay! Robot friends!",
+                    "ja": "やった！ ロボットの ともだち！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "The future is going to be so exciting!",
+            "ja": "みらいって すごく わくわく するね！"
+          }
         }
       },
       "recap": {
@@ -9311,12 +11801,149 @@
         ],
         "aiTask": {
           "goalJa": "キコと、I want to go to ～ because ～. で いきたい ばしょと りゆうを いおう。Why? と きかれたら Because ～. で こたえよう",
-          "starterEn": "Hi! I'm Kiko. I want to go to Saturn because the rings are pretty. Where do you want to go? Why?",
+          "starterEn": "Imagine we have a rocket! Which planet do you want to go to?",
           "targetExpressions": [
             "I want to go to ～ because ～.",
             "Why?",
             "Because ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Imagine we have a rocket! Which planet do you want to go to?",
+                "ja": "ロケットが あると したら！ どの わくせいに いきたい？"
+              },
+              "answers": [
+                {
+                  "en": "I want to go to Mars because it's exciting.",
+                  "ja": "わくわく するから かせいに いきたい。",
+                  "reply": {
+                    "en": "Wow! It's an adventure!",
+                    "ja": "わあ！ ぼうけん だね！"
+                  }
+                },
+                {
+                  "en": "I want to go to Saturn because the rings are pretty.",
+                  "ja": "わが きれい だから どせいに いきたい。",
+                  "reply": {
+                    "en": "Yes! They're so pretty!",
+                    "ja": "そう！ とても きれいだよね！"
+                  }
+                },
+                {
+                  "en": "I want to go to 〇〇 because it's cool.",
+                  "ja": "かっこいい から 〇〇 に いきたい。",
+                  "reply": {
+                    "en": "Oh, nice choice!",
+                    "ja": "へえ、いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I want to go to the moon. Ask me why!",
+                "ja": "わたしは つきに いきたいな。どうしてか きいて！"
+              },
+              "answers": [
+                {
+                  "en": "Why?",
+                  "ja": "どうして？",
+                  "reply": {
+                    "en": "Because it's close! I can come home for dinner!",
+                    "ja": "ちかい から！ ばんごはんに かえって こられるもん！"
+                  }
+                },
+                {
+                  "en": "The moon? How come?",
+                  "ja": "つき？ なんで？",
+                  "reply": {
+                    "en": "It's close! I can come home for dinner!",
+                    "ja": "ちかいの！ ばんごはんに かえって こられるもん！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why do you want to go to space?",
+                "ja": "きみは どうして うちゅうに いきたいの？"
+              },
+              "answers": [
+                {
+                  "en": "Because I want to see the stars.",
+                  "ja": "ほしを みたい から。",
+                  "reply": {
+                    "en": "Wow! So many stars in space!",
+                    "ja": "わあ！ うちゅうには ほしが いっぱい！"
+                  }
+                },
+                {
+                  "en": "Because it's an adventure!",
+                  "ja": "ぼうけん だから！",
+                  "reply": {
+                    "en": "Yes! A big adventure!",
+                    "ja": "そう！ おおきな ぼうけん！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What will you take on the rocket?",
+                "ja": "ロケットに なにを もって いく？"
+              },
+              "answers": [
+                {
+                  "en": "I'll take my teddy bear.",
+                  "ja": "くまの ぬいぐるみを もって いくよ。",
+                  "reply": {
+                    "en": "Cute! He can float with you!",
+                    "ja": "かわいい！ いっしょに うかべるね！"
+                  }
+                },
+                {
+                  "en": "I'll take snacks!",
+                  "ja": "おかしを もって いくよ！",
+                  "reply": {
+                    "en": "Good idea! Space snacks!",
+                    "ja": "いい かんがえ！ うちゅうの おやつ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Haru wants to go to the sun! Is that a good idea?",
+                "ja": "ハルは たいように いきたいんだって！ それって いい かんがえ？"
+              },
+              "answers": [
+                {
+                  "en": "No! Because it's too hot!",
+                  "ja": "ううん！ あつすぎる から！",
+                  "reply": {
+                    "en": "Ha ha! You're right!",
+                    "ja": "あはは！ そのとおり！"
+                  }
+                },
+                {
+                  "en": "No way! He'll melt!",
+                  "ja": "むりだよ！ とけちゃう！",
+                  "reply": {
+                    "en": "Ha ha! Way too hot!",
+                    "ja": "あはは！ あつすぎるよね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's fly our rocket together someday!",
+            "ja": "いつか いっしょに ロケットで とぼうね！"
+          }
         }
       },
       "recap": {
@@ -9828,13 +12455,174 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと、500かいの おいわい！Congratulations! と いって、We will keep going! と これからの ことを いおう",
-          "starterEn": "Congratulations! This is Lesson 500! I'm Birimo. Let's celebrate! What do you want to do in the next lessons?",
+          "starterEn": "Everyone, look at this big cake! It's a party for us! We learned so much together!",
           "targetExpressions": [
             "Congratulations!",
             "Let's celebrate!",
             "We will keep going!",
             "Thank you!"
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Everyone, look at this big cake! It's a party for us! We learned so much together!",
+                "ja": "みんな、この おおきな ケーキを みて！ ぼくたちの パーティー だよ！ いっしょに たくさん まなんだね！"
+              },
+              "answers": [
+                {
+                  "en": "Congratulations!",
+                  "ja": "おめでとう！",
+                  "reply": {
+                    "en": "Congratulations to you, too!",
+                    "ja": "きみも おめでとう！"
+                  }
+                },
+                {
+                  "en": "Wow! What a big cake!",
+                  "ja": "わあ！ おおきな ケーキ！",
+                  "reply": {
+                    "en": "Yes! It has stars on top!",
+                    "ja": "うん！ うえに ほしが のってるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What should we do now?",
+                "ja": "これから なにを しようか？"
+              },
+              "answers": [
+                {
+                  "en": "Let's celebrate!",
+                  "ja": "おいわい しよう！",
+                  "reply": {
+                    "en": "Yes! Party time!",
+                    "ja": "うん！ パーティーの じかん！"
+                  }
+                },
+                {
+                  "en": "Let's eat the cake!",
+                  "ja": "ケーキを たべよう！",
+                  "reply": {
+                    "en": "Yum! I'll cut it!",
+                    "ja": "おいしそう！ ぼくが きるね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "You studied so hard. You're amazing!",
+                "ja": "きみは すごく がんばったね。すごいよ！"
+              },
+              "answers": [
+                {
+                  "en": "Thank you!",
+                  "ja": "ありがとう！",
+                  "reply": {
+                    "en": "It's true! You never gave up!",
+                    "ja": "ほんとうだよ！ いちども あきらめなかったね！"
+                  }
+                },
+                {
+                  "en": "Thanks! You too, Birimo!",
+                  "ja": "ありがとう！ ビリモもね！",
+                  "reply": {
+                    "en": "Thanks! We're a great team!",
+                    "ja": "ありがとう！ ぼくたち、いい チーム だね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Do you remember our first day? We said, Look! Stop! Come here!",
+                "ja": "さいしょの ひを おぼえてる？ Look! Stop! Come here! って いったね！"
+              },
+              "answers": [
+                {
+                  "en": "Yes, I do! It was fun!",
+                  "ja": "うん、おぼえてる！ たのしかった！",
+                  "reply": {
+                    "en": "Ha ha! Now we can say so much more!",
+                    "ja": "あはは！ いまは もっと たくさん いえるね！"
+                  }
+                },
+                {
+                  "en": "Yes! Look! Stop! Come here!",
+                  "ja": "うん！ Look! Stop! Come here!",
+                  "reply": {
+                    "en": "Ha ha! That's it!",
+                    "ja": "あはは！ それ それ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What do you like about English now?",
+                "ja": "いま、えいごの どんな ところが すき？"
+              },
+              "answers": [
+                {
+                  "en": "I like talking with you!",
+                  "ja": "きみと はなすのが すき！",
+                  "reply": {
+                    "en": "Aww, me too!",
+                    "ja": "わあ、ぼくも！"
+                  }
+                },
+                {
+                  "en": "I like reading stories.",
+                  "ja": "おはなしを よむのが すき。",
+                  "reply": {
+                    "en": "Stories are the best!",
+                    "ja": "おはなしって さいこう！"
+                  }
+                },
+                {
+                  "en": "I like 〇〇.",
+                  "ja": "〇〇 が すき。",
+                  "reply": {
+                    "en": "Oh, nice!",
+                    "ja": "へえ、いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So what do we do next?",
+                "ja": "じゃあ、つぎは どう する？"
+              },
+              "answers": [
+                {
+                  "en": "We will keep going!",
+                  "ja": "これからも つづけるよ！",
+                  "reply": {
+                    "en": "Yes! Many more adventures!",
+                    "ja": "うん！ ぼうけんは まだまだ つづく！"
+                  }
+                },
+                {
+                  "en": "Let's learn more!",
+                  "ja": "もっと まなぼう！",
+                  "reply": {
+                    "en": "Yes! More and more!",
+                    "ja": "うん！ もっと もっと！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's keep going together! Cake time!",
+            "ja": "これからも いっしょに がんばろう！ ケーキの じかん だよ！"
+          }
         }
       },
       "recap": {
@@ -10358,12 +13146,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、ねむい くまの おはなしを きいて、Long ago, ～. で つづきや じぶんの おはなしを かたろう",
-          "starterEn": "Hi! I'm Haru. Long ago, people saw pictures in the stars. A little bear lived in the north. Can you tell me what happened next?",
+          "starterEn": "Ms. Emma told us a story about the stars. Do you remember it?",
           "targetExpressions": [
             "Long ago, ～.",
             "They called it ～.",
             "What happened next?"
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Ms. Emma told us a story about the stars. Do you remember it?",
+                "ja": "エマせんせいが ほしの おはなしを して くれたね。おぼえてる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Long ago, a little bear lived in the north.",
+                  "ja": "うん！ むかし、きたに ちいさな くまが すんで いたんだ。",
+                  "reply": {
+                    "en": "Yes! It looked up at the sky every night!",
+                    "ja": "そう！ まいばん そらを みあげて いたんだよね！"
+                  }
+                },
+                {
+                  "en": "Yes! It was about a sleepy bear!",
+                  "ja": "うん！ ねむい くまの おはなし！",
+                  "reply": {
+                    "en": "Right! A little bear in the north!",
+                    "ja": "そう！ きたに すむ ちいさな くま！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "One night, the stars said something to the bear!",
+                "ja": "ある よる、ほしが くまに なにかを いったんだ！"
+              },
+              "answers": [
+                {
+                  "en": "What happened next?",
+                  "ja": "それから どう なったの？",
+                  "reply": {
+                    "en": "They said, Come up and sleep with us!",
+                    "ja": "ほしは「のぼって きて、いっしょに ねよう！」って いったんだ！"
+                  }
+                },
+                {
+                  "en": "What did they say?",
+                  "ja": "なんて いったの？",
+                  "reply": {
+                    "en": "Come up and sleep with us!",
+                    "ja": "「のぼって きて、いっしょに ねよう！」"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So the bear climbed up to the sky. Then?",
+                "ja": "それで くまは そらに のぼったよ。それから？"
+              },
+              "answers": [
+                {
+                  "en": "It fell asleep in the sky!",
+                  "ja": "そらで ねむっちゃった！",
+                  "reply": {
+                    "en": "Yes! A sleepy bear in the stars!",
+                    "ja": "そう！ ほしの なかの ねむい くま！"
+                  }
+                },
+                {
+                  "en": "It slept with the stars!",
+                  "ja": "ほしと いっしょに ねたんだ！",
+                  "reply": {
+                    "en": "Yes! Good night, little bear!",
+                    "ja": "そう！ おやすみ、くまさん！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "People connected the stars. What did they call it?",
+                "ja": "ひとびとは ほしを つないだよ。なんて よんだ？"
+              },
+              "answers": [
+                {
+                  "en": "They called it the Sleepy Bear.",
+                  "ja": "ねむい くま って よんだんだ。",
+                  "reply": {
+                    "en": "That's right! What a cute name!",
+                    "ja": "そのとおり！ かわいい なまえ！"
+                  }
+                },
+                {
+                  "en": "The Sleepy Bear!",
+                  "ja": "ねむい くま！",
+                  "reply": {
+                    "en": "Yes! I love that name!",
+                    "ja": "そう！ その なまえ だいすき！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you tell me a story! Start with long ago!",
+                "ja": "こんどは きみが おはなしを して！「むかし」で はじめてね！"
+              },
+              "answers": [
+                {
+                  "en": "Long ago, a cat lived on the moon.",
+                  "ja": "むかし、つきに ネコが すんで いたの。",
+                  "reply": {
+                    "en": "A cat on the moon! I love it!",
+                    "ja": "つきの ネコ！ いいね！"
+                  }
+                },
+                {
+                  "en": "Long ago, a dragon flew in the sky.",
+                  "ja": "むかし、ドラゴンが そらを とんで いたの。",
+                  "reply": {
+                    "en": "A dragon! So exciting!",
+                    "ja": "ドラゴン！ わくわく する！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's find the Sleepy Bear tonight!",
+            "ja": "こんや ねむい くまを さがそう！"
+          }
         }
       },
       "recap": {
@@ -10866,12 +13783,157 @@
         ],
         "aiTask": {
           "goalJa": "キコと、てんを つないで じぶんの せいざを つくろう。These stars look like ～. Let's call it ～. と いおう",
-          "starterEn": "Hi! I'm Kiko. I made a constellation. These stars look like a cat. Let's call it the Happy Cat! What does your constellation look like?",
+          "starterEn": "Let's make our own constellations! Look at these stars. What do they look like?",
           "targetExpressions": [
             "These stars look like ～.",
             "Let's call it ～.",
             "What does it look like?"
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's make our own constellations! Look at these stars. What do they look like?",
+                "ja": "じぶんの せいざを つくろう！ この ほしを みて。なにに みえる？"
+              },
+              "answers": [
+                {
+                  "en": "These stars look like a fish!",
+                  "ja": "この ほしは さかなに みえる！",
+                  "reply": {
+                    "en": "A fish! I see it!",
+                    "ja": "さかな！ みえる みえる！"
+                  }
+                },
+                {
+                  "en": "These stars look like a cake!",
+                  "ja": "この ほしは ケーキに みえる！",
+                  "reply": {
+                    "en": "A cake! Yum!",
+                    "ja": "ケーキ！ おいしそう！"
+                  }
+                },
+                {
+                  "en": "These stars look like a 〇〇.",
+                  "ja": "この ほしは 〇〇 に みえる。",
+                  "reply": {
+                    "en": "Oh, I can see it!",
+                    "ja": "へえ、みえるね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now give it a name!",
+                "ja": "こんどは なまえを つけて！"
+              },
+              "answers": [
+                {
+                  "en": "Let's call it the Happy Stars!",
+                  "ja": "にこにこ ぼし って よぼう！",
+                  "reply": {
+                    "en": "The Happy Stars! So cute!",
+                    "ja": "にこにこ ぼし！ かわいい！"
+                  }
+                },
+                {
+                  "en": "Let's call it the Night Friend!",
+                  "ja": "よるの ともだち って よぼう！",
+                  "reply": {
+                    "en": "The Night Friend! I like it!",
+                    "ja": "よるの ともだち！ いいね！"
+                  }
+                },
+                {
+                  "en": "Let's call it 〇〇.",
+                  "ja": "〇〇 って よぼう。",
+                  "reply": {
+                    "en": "What a nice name!",
+                    "ja": "すてきな なまえ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I connected these five stars. Ask me about it!",
+                "ja": "わたしは この 5つの ほしを つないだよ。きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "What does it look like?",
+                  "ja": "なにに みえるの？",
+                  "reply": {
+                    "en": "It looks like a cat! A happy cat!",
+                    "ja": "ネコに みえるの！ にこにこの ネコ！"
+                  }
+                },
+                {
+                  "en": "Is it an animal?",
+                  "ja": "どうぶつ？",
+                  "reply": {
+                    "en": "Yes! It's a cat! A happy cat!",
+                    "ja": "うん！ ネコ だよ！ にこにこの ネコ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What should I call it?",
+                "ja": "なんて なまえに しよう？"
+              },
+              "answers": [
+                {
+                  "en": "Let's call it the Happy Cat!",
+                  "ja": "にこにこ ネコ って よぼう！",
+                  "reply": {
+                    "en": "Yes! I love that name!",
+                    "ja": "うん！ その なまえ だいすき！"
+                  }
+                },
+                {
+                  "en": "The Star Cat!",
+                  "ja": "ほし ネコ！",
+                  "reply": {
+                    "en": "Cute! Good idea!",
+                    "ja": "かわいい！ いい かんがえ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's make one more! These stars look like a guitar. Do you see it?",
+                "ja": "もう 1つ つくろう！ この ほしは ギターに みえる。きみにも みえる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I see it!",
+                  "ja": "うん！ みえる！",
+                  "reply": {
+                    "en": "Yay! Let's call it the Star Guitar!",
+                    "ja": "やった！ ほしの ギター って よぼう！"
+                  }
+                },
+                {
+                  "en": "No. These stars look like a boat!",
+                  "ja": "ううん。この ほしは ふねに みえる！",
+                  "reply": {
+                    "en": "A boat? Ha ha! You're right!",
+                    "ja": "ふね？ あはは！ ほんとうだ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Our sky is full of new friends!",
+            "ja": "わたしたちの そらは あたらしい ともだちで いっぱい！"
+          }
         }
       },
       "recap": {
@@ -11378,13 +14440,150 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと、うちゅうへの メッセージを つくろう。We live on Earth. We like ～. We have ～. で ちきゅうを しょうかいしよう（ほんとうの なまえや じゅうしょは かかなくて OK）",
-          "starterEn": "Hi! I'm Birimo. We're writing a message to space! We live on Earth. We like music. What do you want to tell them about Earth?",
+          "starterEn": "We're going to send a message into space! How should we start?",
           "targetExpressions": [
             "Hello! We live on Earth.",
             "We like ～.",
             "We have ～.",
             "Please write back to us!"
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "We're going to send a message into space! How should we start?",
+                "ja": "うちゅうへ メッセージを おくるよ！ どう はじめよう？"
+              },
+              "answers": [
+                {
+                  "en": "Hello! We live on Earth.",
+                  "ja": "こんにちは！ わたしたちは ちきゅうに すんで います。",
+                  "reply": {
+                    "en": "Perfect! Short and friendly!",
+                    "ja": "ばっちり！ みじかくて やさしい！"
+                  }
+                },
+                {
+                  "en": "Hello, space friends!",
+                  "ja": "こんにちは、うちゅうの ともだち！",
+                  "reply": {
+                    "en": "Ha ha! I like it!",
+                    "ja": "あはは！ いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What do we like on Earth?",
+                "ja": "ちきゅうの ぼくたちは なにが すき？"
+              },
+              "answers": [
+                {
+                  "en": "We like music and soccer.",
+                  "ja": "わたしたちは おんがくと サッカーが すき。",
+                  "reply": {
+                    "en": "Yes! Music is great!",
+                    "ja": "うん！ おんがくって いいよね！"
+                  }
+                },
+                {
+                  "en": "We like ice cream!",
+                  "ja": "わたしたちは アイスクリームが すき！",
+                  "reply": {
+                    "en": "Yum! Space friends will want some!",
+                    "ja": "おいしそう！ うちゅうの ともだちも ほしがるね！"
+                  }
+                },
+                {
+                  "en": "We like 〇〇.",
+                  "ja": "わたしたちは 〇〇 が すき。",
+                  "reply": {
+                    "en": "Nice! Let's write that!",
+                    "ja": "いいね！ それを かこう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What do we have on Earth?",
+                "ja": "ちきゅうには なにが ある？"
+              },
+              "answers": [
+                {
+                  "en": "We have oceans and forests.",
+                  "ja": "うみと もりが あります。",
+                  "reply": {
+                    "en": "Yes! Big blue oceans!",
+                    "ja": "うん！ おおきな あおい うみ！"
+                  }
+                },
+                {
+                  "en": "We have many animals.",
+                  "ja": "どうぶつが たくさん います。",
+                  "reply": {
+                    "en": "Yes! Dogs, cats, and elephants!",
+                    "ja": "うん！ いぬ、ネコ、ゾウ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How should we end the message?",
+                "ja": "メッセージは どう おわらせよう？"
+              },
+              "answers": [
+                {
+                  "en": "Please write back to us!",
+                  "ja": "おへんじを ください！",
+                  "reply": {
+                    "en": "Yes! I hope they write back!",
+                    "ja": "うん！ おへんじ くると いいな！"
+                  }
+                },
+                {
+                  "en": "Let's say, Be our friends!",
+                  "ja": "「ともだちに なってね！」って かこう！",
+                  "reply": {
+                    "en": "Ha ha! That's so nice!",
+                    "ja": "あはは！ すてき！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Should we write our names and address?",
+                "ja": "なまえと じゅうしょも かく？"
+              },
+              "answers": [
+                {
+                  "en": "No. From the children of Earth!",
+                  "ja": "ううん。ちきゅうの こどもたち より！",
+                  "reply": {
+                    "en": "Perfect! That's a nice ending!",
+                    "ja": "ばっちり！ すてきな おわり！"
+                  }
+                },
+                {
+                  "en": "No! Let's keep it a secret!",
+                  "ja": "ううん！ ひみつに しよう！",
+                  "reply": {
+                    "en": "Good idea! It's safer!",
+                    "ja": "いい かんがえ！ その ほうが あんぜん！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Off you go, little message! Fly to the stars!",
+            "ja": "いってらっしゃい、メッセージ！ ほしまで とんで いけ！"
+          }
         }
       },
       "recap": {
@@ -11893,13 +15092,142 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと やくそくを しよう。I'll call you tomorrow. I promise. と いって、What time? と じかんも きめよう（じゅうしょや でんわばんごうは いわなくて OK）",
-          "starterEn": "Hi! I'm Birimo. Let's make a promise, like Luka! I'll call you tomorrow. What time is good for you?",
+          "starterEn": "Tomorrow I'm going to visit a friend in the next town. Can we talk tomorrow?",
           "targetExpressions": [
             "I'll call you tomorrow.",
             "I promise.",
             "Don't forget!",
             "I won't!"
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Tomorrow I'm going to visit a friend in the next town. Can we talk tomorrow?",
+                "ja": "あしたは となりまちの ともだちに あいに いくんだ。あした おはなし できる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! I'll call you tomorrow.",
+                  "ja": "いいよ！ あした でんわ するね。",
+                  "reply": {
+                    "en": "Yay! A video call!",
+                    "ja": "やった！ テレビでんわ だね！"
+                  }
+                },
+                {
+                  "en": "OK! Let's have a video call!",
+                  "ja": "いいよ！ テレビでんわ しよう！",
+                  "reply": {
+                    "en": "Yay! That sounds fun!",
+                    "ja": "やった！ たのしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Do you promise?",
+                "ja": "やくそく する？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I promise.",
+                  "ja": "うん！ やくそく する。",
+                  "reply": {
+                    "en": "Thank you! Hooray!",
+                    "ja": "ありがとう！ やったー！"
+                  }
+                },
+                {
+                  "en": "I promise! Pinky promise!",
+                  "ja": "やくそく！ ゆびきり！",
+                  "reply": {
+                    "en": "Ha ha! Pinky promise!",
+                    "ja": "あはは！ ゆびきり！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What time?",
+                "ja": "なんじに する？"
+              },
+              "answers": [
+                {
+                  "en": "At four o'clock.",
+                  "ja": "4じ。",
+                  "reply": {
+                    "en": "Four o'clock! Got it!",
+                    "ja": "4じ！ わかった！"
+                  }
+                },
+                {
+                  "en": "At five o'clock.",
+                  "ja": "5じ。",
+                  "reply": {
+                    "en": "Five o'clock! OK!",
+                    "ja": "5じ！ オッケー！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I'll be by the screen. I'll wait for your call!",
+                "ja": "がめんの まえに いるね。でんわ まってるよ！"
+              },
+              "answers": [
+                {
+                  "en": "Don't forget!",
+                  "ja": "わすれないでね！",
+                  "reply": {
+                    "en": "I won't! I'll put it on my calendar!",
+                    "ja": "わすれないよ！ カレンダーに かいて おくね！"
+                  }
+                },
+                {
+                  "en": "Great! I can't wait!",
+                  "ja": "よかった！ たのしみ！",
+                  "reply": {
+                    "en": "Me too! It's going to be fun!",
+                    "ja": "ぼくも！ たのしく なるね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And don't you forget, OK?",
+                "ja": "きみも わすれないでね、いい？"
+              },
+              "answers": [
+                {
+                  "en": "I won't!",
+                  "ja": "わすれないよ！",
+                  "reply": {
+                    "en": "Ha ha! Good!",
+                    "ja": "あはは！ よかった！"
+                  }
+                },
+                {
+                  "en": "Don't worry! I'll remember!",
+                  "ja": "しんぱい しないで！ おぼえて おくよ！",
+                  "reply": {
+                    "en": "Great! I trust you!",
+                    "ja": "よかった！ しんじてるよ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Talk to you tomorrow on the screen!",
+            "ja": "また あした がめんで はなそうね！"
+          }
         }
       },
       "recap": {
@@ -12408,13 +15736,182 @@
         ],
         "aiTask": {
           "goalJa": "リコと、みらい フェアで はっぴょう しよう。In the future, I'm going to ～ because ～. と いって、Any questions? と しつもんを うけよう（ほんとうの なまえは いわなくて OK）",
-          "starterEn": "Welcome to my booth at the Future Fair! I'm Riko. In the future, I'm going to be a scientist. What are you going to do in the future?",
+          "starterEn": "Welcome to the Future Fair! Can you start?",
           "targetExpressions": [
             "In the future, I'm going to ～.",
             "because ～.",
             "Thank you for listening.",
             "Any questions?"
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Welcome to the Future Fair! Can you start?",
+                "ja": "みらい フェアへ ようこそ！ さきに はっぴょう して くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! In the future, I'm going to be a vet.",
+                  "ja": "いいよ！ しょうらい、じゅういさんに なります。",
+                  "reply": {
+                    "en": "A vet! Nice!",
+                    "ja": "じゅういさん！ いいね！"
+                  }
+                },
+                {
+                  "en": "OK! In the future, I'm going to be a baker.",
+                  "ja": "いいよ！ しょうらい、パンやさんに なります。",
+                  "reply": {
+                    "en": "A baker! Yum!",
+                    "ja": "パンやさん！ おいしそう！"
+                  }
+                },
+                {
+                  "en": "Sure! In the future, I'm going to be a 〇〇.",
+                  "ja": "いいよ！ しょうらい、〇〇 に なります。",
+                  "reply": {
+                    "en": "Wonderful!",
+                    "ja": "すてき！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why?",
+                "ja": "どうして？"
+              },
+              "answers": [
+                {
+                  "en": "Because it's my dream!",
+                  "ja": "それが ゆめ だから！",
+                  "reply": {
+                    "en": "What a nice reason!",
+                    "ja": "すてきな りゆう！"
+                  }
+                },
+                {
+                  "en": "Because I like helping people.",
+                  "ja": "ひとを たすけるのが すき だから。",
+                  "reply": {
+                    "en": "That's so kind!",
+                    "ja": "とても やさしいね！"
+                  }
+                },
+                {
+                  "en": "Because it's fun!",
+                  "ja": "たのしい から！",
+                  "reply": {
+                    "en": "Fun is important!",
+                    "ja": "たのしいって だいじ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now finish your talk! What do you say at the end?",
+                "ja": "さあ、はっぴょうを おわらせよう！ さいごに なんて いう？"
+              },
+              "answers": [
+                {
+                  "en": "Thank you for listening.",
+                  "ja": "きいて くれて ありがとう ございました。",
+                  "reply": {
+                    "en": "Great! Everyone is clapping!",
+                    "ja": "いいね！ みんな はくしゅ してるよ！"
+                  }
+                },
+                {
+                  "en": "Thank you, everyone!",
+                  "ja": "みなさん、ありがとう！",
+                  "reply": {
+                    "en": "Great! Big clap!",
+                    "ja": "いいね！ おおきな はくしゅ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now ask everyone for questions!",
+                "ja": "こんどは みんなに しつもんを きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "Any questions?",
+                  "ja": "しつもんは ありますか？",
+                  "reply": {
+                    "en": "Yes! I have one!",
+                    "ja": "はい！ 1つ あります！"
+                  }
+                },
+                {
+                  "en": "Ask me anything!",
+                  "ja": "なんでも きいてね！",
+                  "reply": {
+                    "en": "OK! I have one!",
+                    "ja": "うん！ 1つ あるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Where are you going to work?",
+                "ja": "どこで はたらくの？"
+              },
+              "answers": [
+                {
+                  "en": "I'm going to work in a big city.",
+                  "ja": "おおきな まちで はたらきます。",
+                  "reply": {
+                    "en": "A big city! Exciting!",
+                    "ja": "おおきな まち！ わくわく するね！"
+                  }
+                },
+                {
+                  "en": "I'm going to work near my home.",
+                  "ja": "いえの ちかくで はたらきます。",
+                  "reply": {
+                    "en": "Near your home! How nice!",
+                    "ja": "いえの ちかく！ すてき！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Thank you! Now it's my turn. Ask me a question!",
+                "ja": "ありがとう！ こんどは わたしの ばん。わたしに しつもん して！"
+              },
+              "answers": [
+                {
+                  "en": "What are you going to be?",
+                  "ja": "なにに なるの？",
+                  "reply": {
+                    "en": "I'm going to be a scientist because the stars are beautiful!",
+                    "ja": "かがくしゃに なるの。ほしが きれい だから！"
+                  }
+                },
+                {
+                  "en": "Riko, what's your dream?",
+                  "ja": "リコ、ゆめは なに？",
+                  "reply": {
+                    "en": "I'm going to study the stars! They're so beautiful!",
+                    "ja": "ほしの けんきゅうを するの！ とても きれい だから！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a great Future Fair!",
+            "ja": "すてきな みらい フェア だったね！"
+          }
         }
       },
       "recap": {
@@ -12929,13 +16426,150 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、ビンゴの しつもんで What are you going to ～? / Are you going to ～? と ききあおう",
-          "starterEn": "Let's play Going-to Bingo! I'm Haru. Here's my first question. What are you going to eat tonight?",
+          "starterEn": "Let's play bingo! I'll ask first. What are you going to eat tonight?",
           "targetExpressions": [
             "What are you going to ～?",
             "Are you going to ～?",
             "I'm going to ～.",
             "Bingo!"
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's play bingo! I'll ask first. What are you going to eat tonight?",
+                "ja": "ビンゴを しよう！ ぼくから きくね。こんや なにを たべるの？"
+              },
+              "answers": [
+                {
+                  "en": "I'm going to eat curry and rice.",
+                  "ja": "カレーライスを たべるよ。",
+                  "reply": {
+                    "en": "Curry! I'll mark this box!",
+                    "ja": "カレー！ この ますに しるしを つけるね！"
+                  }
+                },
+                {
+                  "en": "I'm going to eat pizza.",
+                  "ja": "ピザを たべるよ。",
+                  "reply": {
+                    "en": "Pizza! Yum! That's on my card!",
+                    "ja": "ピザ！ おいしそう！ ぼくの カードに あるよ！"
+                  }
+                },
+                {
+                  "en": "I'm going to eat 〇〇.",
+                  "ja": "〇〇 を たべるよ。",
+                  "reply": {
+                    "en": "Yum! Let me check my card!",
+                    "ja": "おいしそう！ カードを みて みるね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me! Look at your card!",
+                "ja": "こんどは きみが きいて！ カードを みてね！"
+              },
+              "answers": [
+                {
+                  "en": "What are you going to do after dinner?",
+                  "ja": "ばんごはんの あと なにを するの？",
+                  "reply": {
+                    "en": "I'm going to watch the stars!",
+                    "ja": "ほしを みるよ！"
+                  }
+                },
+                {
+                  "en": "Are you going to take a bath tonight?",
+                  "ja": "こんや おふろに はいる？",
+                  "reply": {
+                    "en": "Yes, I am! A nice warm bath!",
+                    "ja": "うん、はいるよ！ あたたかい おふろ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Are you going to watch TV tonight?",
+                "ja": "こんや テレビを みる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, I am.",
+                  "ja": "うん、みるよ。",
+                  "reply": {
+                    "en": "OK! I'll mark it!",
+                    "ja": "よし！ しるしを つけるね！"
+                  }
+                },
+                {
+                  "en": "No, I'm not. I'm going to read.",
+                  "ja": "ううん、みない。ほんを よむよ。",
+                  "reply": {
+                    "en": "Reading! That's on my card, too!",
+                    "ja": "どくしょ！ それも カードに ある！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now ask me one more!",
+                "ja": "もう 1つ きいて！"
+              },
+              "answers": [
+                {
+                  "en": "Are you going to go to bed early?",
+                  "ja": "はやく ねる？",
+                  "reply": {
+                    "en": "No, I'm not! I'm going to look at the moon!",
+                    "ja": "ううん、ねない！ つきを みるんだ！"
+                  }
+                },
+                {
+                  "en": "What are you going to do tomorrow?",
+                  "ja": "あしたは なにを するの？",
+                  "reply": {
+                    "en": "I'm going to go hiking!",
+                    "ja": "ハイキングに いくよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at your card! Do you have a line?",
+                "ja": "カードを みて！ 1れつ そろった？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Bingo!",
+                  "ja": "うん！ ビンゴ！",
+                  "reply": {
+                    "en": "Wow, you got a line!",
+                    "ja": "すごい！ 1れつ そろったね！"
+                  }
+                },
+                {
+                  "en": "No, not yet!",
+                  "ja": "ううん、まだ！",
+                  "reply": {
+                    "en": "So close! Next time!",
+                    "ja": "おしい！ つぎこそ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Bingo is so fun! Let's play again!",
+            "ja": "ビンゴって たのしい！ また やろう！"
+          }
         }
       },
       "recap": {
@@ -13448,12 +17082,149 @@
         ],
         "aiTask": {
           "goalJa": "キコと、I'm going to ～. How about you? と しゅうまつの けいかくを はなして、Why don't we ～ together? と さそってみよう",
-          "starterEn": "Hi! I'm Kiko. This weekend, I'm going to draw pictures in the park. How about you? What are you going to do?",
+          "starterEn": "What are you going to do this weekend?",
           "targetExpressions": [
             "I'm going to ～. How about you?",
             "Why don't we ～ together?",
             "Great idea! We'll have fun."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "What are you going to do this weekend?",
+                "ja": "しゅうまつは なにを するの？"
+              },
+              "answers": [
+                {
+                  "en": "I'm going to go hiking. How about you?",
+                  "ja": "ハイキングに いくよ。キコは？",
+                  "reply": {
+                    "en": "I'm going to draw pictures of nature!",
+                    "ja": "わたしは しぜんの えを かくの！"
+                  }
+                },
+                {
+                  "en": "I'm going to go to the park. How about you?",
+                  "ja": "こうえんに いくよ。キコは？",
+                  "reply": {
+                    "en": "I'm going to draw some flowers!",
+                    "ja": "わたしは はなの えを かくの！"
+                  }
+                },
+                {
+                  "en": "I'm going to 〇〇. How about you?",
+                  "ja": "〇〇 を するよ。キコは？",
+                  "reply": {
+                    "en": "I'm going to draw pictures!",
+                    "ja": "わたしは えを かくの！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I want to go somewhere fun, too!",
+                "ja": "わたしも どこか たのしい ところに いきたいな！"
+              },
+              "answers": [
+                {
+                  "en": "Why don't we go hiking together?",
+                  "ja": "いっしょに ハイキングに いかない？",
+                  "reply": {
+                    "en": "Yes! I can draw on the hill!",
+                    "ja": "うん！ おかの うえで えが かける！"
+                  }
+                },
+                {
+                  "en": "Why don't we go to the park together?",
+                  "ja": "いっしょに こうえんに いかない？",
+                  "reply": {
+                    "en": "Yes! I can draw the flowers!",
+                    "ja": "うん！ はなの えが かける！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And let's take a picnic lunch!",
+                "ja": "それに ピクニックの おべんとうも もって いこう！"
+              },
+              "answers": [
+                {
+                  "en": "Great idea! We'll have fun.",
+                  "ja": "いい かんがえ！ たのしく なるね。",
+                  "reply": {
+                    "en": "Yay! I'll make sandwiches!",
+                    "ja": "やった！ サンドイッチを つくるね！"
+                  }
+                },
+                {
+                  "en": "Sure! I'll bring juice.",
+                  "ja": "いいよ！ ジュースを もって いくね。",
+                  "reply": {
+                    "en": "Thanks! Picnic time!",
+                    "ja": "ありがとう！ ピクニックの じかん！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Riko wants to come, too! Is that OK?",
+                "ja": "リコも きたいって！ いい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Of course!",
+                  "ja": "うん！ もちろん！",
+                  "reply": {
+                    "en": "Yay! Three friends!",
+                    "ja": "やった！ ともだち 3にん！"
+                  }
+                },
+                {
+                  "en": "Yes! Let's all go!",
+                  "ja": "うん！ みんなで いこう！",
+                  "reply": {
+                    "en": "Great! It will be so fun!",
+                    "ja": "よかった！ すごく たのしく なるね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What time should we meet?",
+                "ja": "なんじに あう？"
+              },
+              "answers": [
+                {
+                  "en": "At nine o'clock.",
+                  "ja": "9じ。",
+                  "reply": {
+                    "en": "Nine! Don't be late!",
+                    "ja": "9じ！ おくれないでね！"
+                  }
+                },
+                {
+                  "en": "At ten o'clock.",
+                  "ja": "10じ。",
+                  "reply": {
+                    "en": "Ten! OK!",
+                    "ja": "10じ！ わかった！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "This weekend is going to be so much fun!",
+            "ja": "こんどの しゅうまつは すごく たのしく なるね！"
+          }
         }
       },
       "recap": {
@@ -13960,13 +17731,150 @@
         ],
         "aiTask": {
           "goalJa": "キコと、Dear future me, I will ～. I hope ～. で みらいの じぶんへの メモを つくって よもう（ほんとうの なまえや じゅうしょは かかなくて OK）",
-          "starterEn": "Hi! I'm Kiko. I wrote a note to future me. Dear future me, I will keep drawing pictures. What will you write to your future self?",
+          "starterEn": "Let's write notes to our future selves! How do we start?",
           "targetExpressions": [
             "Dear future me,",
             "I will ～.",
             "I hope ～.",
             "Are you still ～?"
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's write notes to our future selves! How do we start?",
+                "ja": "みらいの じぶんに メモを かこう！ どう はじめる？"
+              },
+              "answers": [
+                {
+                  "en": "Dear future me, hello!",
+                  "ja": "みらいの わたしへ、こんにちは！",
+                  "reply": {
+                    "en": "Perfect! A great start!",
+                    "ja": "ばっちり！ いい はじまり！"
+                  }
+                },
+                {
+                  "en": "Dear future me, how are you?",
+                  "ja": "みらいの わたしへ、げんき？",
+                  "reply": {
+                    "en": "Ha ha! Very friendly!",
+                    "ja": "あはは！ なかよし みたい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What will you do from now on?",
+                "ja": "これから なにを する？"
+              },
+              "answers": [
+                {
+                  "en": "I will keep studying English.",
+                  "ja": "えいごの べんきょうを つづけます。",
+                  "reply": {
+                    "en": "Great! You can do it!",
+                    "ja": "いいね！ きみなら できる！"
+                  }
+                },
+                {
+                  "en": "I will play soccer every day.",
+                  "ja": "まいにち サッカーを します。",
+                  "reply": {
+                    "en": "Wow! You'll be so strong!",
+                    "ja": "わあ！ すごく つよく なるね！"
+                  }
+                },
+                {
+                  "en": "I will 〇〇.",
+                  "ja": "〇〇 します。",
+                  "reply": {
+                    "en": "What a great promise!",
+                    "ja": "すてきな やくそく！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What do you hope for future you?",
+                "ja": "みらいの じぶんに どんな ことを ねがう？"
+              },
+              "answers": [
+                {
+                  "en": "I hope you are happy.",
+                  "ja": "あなたが しあわせ だと いいな。",
+                  "reply": {
+                    "en": "That's so sweet!",
+                    "ja": "とても やさしいね！"
+                  }
+                },
+                {
+                  "en": "I hope you have a dog.",
+                  "ja": "あなたが いぬを かって いると いいな。",
+                  "reply": {
+                    "en": "Ha ha! A cute dog!",
+                    "ja": "あはは！ かわいい いぬ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now ask future you a question!",
+                "ja": "こんどは みらいの じぶんに しつもん して！"
+              },
+              "answers": [
+                {
+                  "en": "Are you still drawing?",
+                  "ja": "まだ えを かいてる？",
+                  "reply": {
+                    "en": "Good question! Future you will know!",
+                    "ja": "いい しつもん！ みらいの きみが しってるね！"
+                  }
+                },
+                {
+                  "en": "Are you still playing soccer?",
+                  "ja": "まだ サッカーを してる？",
+                  "reply": {
+                    "en": "Ha ha! Let's find out someday!",
+                    "ja": "あはは！ いつか わかるね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's my note. Dear future me, I will keep drawing. Are you a picture book artist now? What do you think?",
+                "ja": "わたしの メモ だよ。みらいの わたしへ、えを かきつづけます。いまは えほん さっか ですか？ どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "I think you are!",
+                  "ja": "きっと そう だよ！",
+                  "reply": {
+                    "en": "Thank you! I hope so!",
+                    "ja": "ありがとう！ そう だと いいな！"
+                  }
+                },
+                {
+                  "en": "Yes! I'm sure!",
+                  "ja": "うん！ ぜったい！",
+                  "reply": {
+                    "en": "Yay! Thanks!",
+                    "ja": "やった！ ありがとう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's put our notes in the time capsule!",
+            "ja": "メモを タイムカプセルに いれよう！"
+          }
         }
       },
       "recap": {
@@ -14484,13 +18392,174 @@
         ],
         "aiTask": {
           "goalJa": "リコと、さよなら観察会で、Will it ～? I'm going to ～. I'll ～. を つかって ワールド17 の おもいでを はなそう",
-          "starterEn": "Good evening! I'm Riko. It's our last night at the observatory. Will it be clear tonight? What's your favorite memory here?",
+          "starterEn": "This is our last night here. Ask me about the sky!",
           "targetExpressions": [
             "Will it ～?",
             "I'm going to ～.",
             "I'll ～.",
             "I'll miss ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "This is our last night here. Ask me about the sky!",
+                "ja": "ここで すごす さいごの よる だね。そらの ことを きいて！"
+              },
+              "answers": [
+                {
+                  "en": "Will it be clear tonight?",
+                  "ja": "こんや はれるかな？",
+                  "reply": {
+                    "en": "I think it will! There are no clouds!",
+                    "ja": "はれると おもう！ くもが ないもん！"
+                  }
+                },
+                {
+                  "en": "Will it rain tonight?",
+                  "ja": "こんや あめ ふるかな？",
+                  "reply": {
+                    "en": "I don't think so! The sky is clear!",
+                    "ja": "ふらないと おもう！ そらが はれてるもん！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What are you going to do tonight?",
+                "ja": "こんや なにを するの？"
+              },
+              "answers": [
+                {
+                  "en": "I'm going to find the Sleepy Bear!",
+                  "ja": "ねむい くまを さがすよ！",
+                  "reply": {
+                    "en": "Good idea! Let's find it together!",
+                    "ja": "いい かんがえ！ いっしょに さがそう！"
+                  }
+                },
+                {
+                  "en": "I'm going to look for shooting stars!",
+                  "ja": "ながれぼしを さがすよ！",
+                  "reply": {
+                    "en": "Me too! Let's make wishes!",
+                    "ja": "わたしも！ おねがい しようね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! There's the Sleepy Bear! Can you see it?",
+                "ja": "みて！ ねむい くまが いる！ みえる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I can see it!",
+                  "ja": "うん！ みえる！",
+                  "reply": {
+                    "en": "Yay! It's sleeping so well!",
+                    "ja": "やった！ ぐっすり ねてるね！"
+                  }
+                },
+                {
+                  "en": "Yes! It's in the north!",
+                  "ja": "うん！ きたに いる！",
+                  "reply": {
+                    "en": "Yes! Right there, sleeping!",
+                    "ja": "そう！ あそこで ねてるね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "We're going to leave soon. What will you miss?",
+                "ja": "もうすぐ ここを はなれるね。なにが さびしく なる？"
+              },
+              "answers": [
+                {
+                  "en": "I'll miss the observatory.",
+                  "ja": "てんもんだいと おわかれ するのが さびしいな。",
+                  "reply": {
+                    "en": "Me too. It's a special place.",
+                    "ja": "わたしも。とくべつな ばしょ だもんね。"
+                  }
+                },
+                {
+                  "en": "I'll miss the stars here.",
+                  "ja": "ここの ほしと おわかれ するのが さびしいな。",
+                  "reply": {
+                    "en": "Me too. They're so bright here.",
+                    "ja": "わたしも。ここの ほしは とても あかるいもんね。"
+                  }
+                },
+                {
+                  "en": "I'll miss 〇〇.",
+                  "ja": "〇〇 と おわかれ するのが さびしいな。",
+                  "reply": {
+                    "en": "I understand.",
+                    "ja": "わかるよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's take a picture together! Will you smile?",
+                "ja": "いっしょに しゃしんを とろう！ わらって くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I'll smile big!",
+                  "ja": "うん！ にっこり わらうよ！",
+                  "reply": {
+                    "en": "Click! What a nice picture!",
+                    "ja": "カシャ！ いい しゃしん！"
+                  }
+                },
+                {
+                  "en": "Sure! I'll make a funny face!",
+                  "ja": "いいよ！ おもしろい かおを するね！",
+                  "reply": {
+                    "en": "Ha ha! Click!",
+                    "ja": "あはは！ カシャ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's remember this place forever. Are you going to come back someday?",
+                "ja": "この ばしょを ずっと おぼえて いようね。いつか また くる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I'll come back someday!",
+                  "ja": "うん！ いつか また くるよ！",
+                  "reply": {
+                    "en": "Me too! Let's come together!",
+                    "ja": "わたしも！ いっしょに こようね！"
+                  }
+                },
+                {
+                  "en": "Yes, I am! I'm going to bring my family.",
+                  "ja": "うん、くるよ！ かぞくを つれて くるね。",
+                  "reply": {
+                    "en": "Wow! They'll love it!",
+                    "ja": "わあ！ きっと よろこぶよ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Good night, stars! We'll never forget you!",
+            "ja": "おやすみ、ほしたち！ ずっと わすれないよ！"
+          }
         }
       },
       "recap": {
@@ -15013,7 +19082,7 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと、ワールド17 ほしぞらショー。Someday we will ～. Tonight, we're going to ～. I think ～ will ～. で ゆめと よていを はっぴょう しよう（ほんとうの なまえは いわなくて OK）",
-          "starterEn": "Welcome to the World 17 star show! I'm Birimo. Someday we will travel to the stars! What will you do someday? Tell us your dream!",
+          "starterEn": "Welcome to our star show! Can you say hello to everyone?",
           "targetExpressions": [
             "Someday we will ～.",
             "We're going to ～.",
@@ -15023,6 +19092,159 @@
           "examples": [
             "I like the Happy Cat because it's cute."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Welcome to our star show! Can you say hello to everyone?",
+                "ja": "ほしぞら ショーへ ようこそ！ みんなに あいさつ して くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Hello, everyone!",
+                  "ja": "いいよ！ みなさん、こんにちは！",
+                  "reply": {
+                    "en": "Great! Nice and loud!",
+                    "ja": "いいね！ おおきな こえ！"
+                  }
+                },
+                {
+                  "en": "OK! Welcome to our show!",
+                  "ja": "いいよ！ わたしたちの ショーへ ようこそ！",
+                  "reply": {
+                    "en": "Great! Everyone is smiling!",
+                    "ja": "いいね！ みんな にこにこ してる！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What are we going to show them tonight?",
+                "ja": "こんや みんなに なにを みせるの？"
+              },
+              "answers": [
+                {
+                  "en": "We're going to show you the night sky.",
+                  "ja": "よぞらを おみせ します。",
+                  "reply": {
+                    "en": "Yes! Look up, everyone!",
+                    "ja": "そう！ みんな、うえを みて！"
+                  }
+                },
+                {
+                  "en": "We're going to show you our constellations!",
+                  "ja": "わたしたちの せいざを おみせ します！",
+                  "reply": {
+                    "en": "Yes! Kiko's star cat, too!",
+                    "ja": "そう！ キコの ネコの せいざも！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's the Sleepy Bear! Can you tell its story?",
+                "ja": "ねむい くま だよ！ おはなしを して くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Long ago, a little bear climbed up to the sky.",
+                  "ja": "いいよ！ むかし、ちいさな くまが そらに のぼりました。",
+                  "reply": {
+                    "en": "Yes! And it fell asleep up there!",
+                    "ja": "そう！ そして そこで ねむっちゃったんだ！"
+                  }
+                },
+                {
+                  "en": "OK! A little bear fell asleep in the sky.",
+                  "ja": "いいよ！ ちいさな くまが そらで ねむりました。",
+                  "reply": {
+                    "en": "Yes! That's why it's the Sleepy Bear!",
+                    "ja": "そう！ だから ねむい くま なんだ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What will happen in the future? What do you think?",
+                "ja": "みらいは どう なるかな？ どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "I think robots will help us.",
+                  "ja": "ロボットが てつだって くれると おもう。",
+                  "reply": {
+                    "en": "Me too! Robot friends!",
+                    "ja": "ぼくも！ ロボットの ともだち！"
+                  }
+                },
+                {
+                  "en": "I think people will live on Mars.",
+                  "ja": "ひとが かせいに すむと おもう。",
+                  "reply": {
+                    "en": "Wow! A house on Mars!",
+                    "ja": "わあ！ かせいの いえ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why do you think so?",
+                "ja": "どうして そう おもうの？"
+              },
+              "answers": [
+                {
+                  "en": "Because science is amazing!",
+                  "ja": "かがくは すごい から！",
+                  "reply": {
+                    "en": "Yes! It really is!",
+                    "ja": "うん！ ほんとうに すごい！"
+                  }
+                },
+                {
+                  "en": "Because people are smart!",
+                  "ja": "ひとは かしこい から！",
+                  "reply": {
+                    "en": "Ha ha! That's true!",
+                    "ja": "あはは！ そのとおり！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's end the show together! What's our big dream?",
+                "ja": "さあ、いっしょに ショーを おわろう！ ぼくたちの おおきな ゆめは？"
+              },
+              "answers": [
+                {
+                  "en": "Someday we will travel to the stars!",
+                  "ja": "いつか ほしへ たびを するよ！",
+                  "reply": {
+                    "en": "Yes! To the stars!",
+                    "ja": "そう！ ほしへ！"
+                  }
+                },
+                {
+                  "en": "Someday we will go to the moon!",
+                  "ja": "いつか つきへ いくよ！",
+                  "reply": {
+                    "en": "Yes! Let's go together!",
+                    "ja": "そう！ いっしょに いこう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Hooray! What a wonderful star show!",
+            "ja": "やったー！ すばらしい ほしぞら ショー！"
+          }
         }
       },
       "recap": {

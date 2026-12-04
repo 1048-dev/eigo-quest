@@ -145,13 +145,142 @@
         ],
         "aiTask": {
           "goalJa": "キコと、こだまの谷で みつけた ものを ～er than で くらべよう（The mountain is taller than the tree.）",
-          "starterEn": "Hi! I'm Kiko. Welcome to Echo Valley! Look around. What can you see? Is the valley bigger than your park?",
+          "starterEn": "Welcome to Echo Valley! Let's shout hello together. Ready?",
           "targetExpressions": [
             "bigger than",
             "taller than",
             "longer than",
             "Hello!"
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Welcome to Echo Valley! Let's shout hello together. Ready?",
+                "ja": "こだまの たにへ ようこそ！ いっしょに ハローって さけぼう。いい？"
+              },
+              "answers": [
+                {
+                  "en": "Hello! Hello! Hello!",
+                  "ja": "ハロー！ ハロー！ ハロー！",
+                  "reply": {
+                    "en": "Listen! Hello... hello... It's the echo!",
+                    "ja": "きいて！ ハロー…ハロー… こだまだ！"
+                  }
+                },
+                {
+                  "en": "Yes! Hello, Echo Valley!",
+                  "ja": "うん！ ハロー、こだまの たに！",
+                  "reply": {
+                    "en": "Wow! The echo said it back!",
+                    "ja": "わあ！ こだまが いいかえしたよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at the valley! Is it bigger than your park?",
+                "ja": "たにを みて！ きみの こうえんより ひろい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! The valley is bigger than my park.",
+                  "ja": "うん！ たには わたしの こうえんより ひろいよ。",
+                  "reply": {
+                    "en": "Yes! It's so wide!",
+                    "ja": "そう！ すごく ひろいね！"
+                  }
+                },
+                {
+                  "en": "Yes! It's much bigger than my park!",
+                  "ja": "うん！ わたしの こうえんより ずっと ひろい！",
+                  "reply": {
+                    "en": "Right! We can run all day here!",
+                    "ja": "そうだね！ ここなら 1にちじゅう はしれるね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now look up at the mountains and the trees. What can you say?",
+                "ja": "こんどは やまと きを みあげて。なんて いえる？"
+              },
+              "answers": [
+                {
+                  "en": "The mountains are taller than the trees.",
+                  "ja": "やまは きより たかい。",
+                  "reply": {
+                    "en": "Yes! They touch the clouds!",
+                    "ja": "そう！ くもに とどいてる！"
+                  }
+                },
+                {
+                  "en": "The trees are tall, but the mountains are taller!",
+                  "ja": "きも たかいけど、やまの ほうが たかい！",
+                  "reply": {
+                    "en": "That's right! So, so tall!",
+                    "ja": "そのとおり！ すごく すごく たかい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at the river and the road. Which is longer?",
+                "ja": "かわと みちを みて。どっちが ながい？"
+              },
+              "answers": [
+                {
+                  "en": "The river is longer than the road.",
+                  "ja": "かわは みちより ながい。",
+                  "reply": {
+                    "en": "Yes! The river goes far, far away!",
+                    "ja": "そう！ かわは ずっと とおくまで つづいてる！"
+                  }
+                },
+                {
+                  "en": "The road is short. The river is longer!",
+                  "ja": "みちは みじかい。かわの ほうが ながい！",
+                  "reply": {
+                    "en": "Right! It goes all the way to the mountains!",
+                    "ja": "そうだね！ やままで ずっと つづいてるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's shout one more time! What do you want to say?",
+                "ja": "もう いちど さけぼう！ なんて いいたい？"
+              },
+              "answers": [
+                {
+                  "en": "Hello, Echo Valley!",
+                  "ja": "ハロー、こだまの たに！",
+                  "reply": {
+                    "en": "Hello... hello... It's saying hello back!",
+                    "ja": "ハロー…ハロー… ハローって かえして くれてる！"
+                  }
+                },
+                {
+                  "en": "Hello! I'm here!",
+                  "ja": "ハロー！ ここに いるよ！",
+                  "reply": {
+                    "en": "Listen! The echo says hi to you!",
+                    "ja": "きいて！ こだまが きみに あいさつ してる！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Echo Valley is so much fun!",
+            "ja": "こだまの たにって すごく たのしいね！"
+          }
         }
       },
       "recap": {
@@ -646,12 +775,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと、木や たてものの たかさを taller / shorter than で くらべよう",
-          "starterEn": "Hi! I'm Birimo. There are so many trees in this forest! Look at the two big ones. Which tree is taller, do you think?",
+          "starterEn": "Look at these two big trees! Which tree is taller, do you think?",
           "targetExpressions": [
             "This tree is taller than that tree.",
             "That one is shorter.",
             "Which is taller?"
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look at these two big trees! Which tree is taller, do you think?",
+                "ja": "この 2ほんの おおきな きを みて！ どっちの きが たかいと おもう？"
+              },
+              "answers": [
+                {
+                  "en": "This tree is taller than that tree.",
+                  "ja": "この きは あの きより たかい。",
+                  "reply": {
+                    "en": "Good guess! Let me fly up and check.",
+                    "ja": "いい よそう！ とんで いって たしかめるね。"
+                  }
+                },
+                {
+                  "en": "I think this one is taller!",
+                  "ja": "こっちの ほうが たかいと おもう！",
+                  "reply": {
+                    "en": "Me too! Let me fly up and check.",
+                    "ja": "ぼくも！ とんで いって たしかめるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I'm at the top! This tree is very tall. Is that tree tall, too?",
+                "ja": "てっぺんに ついた！ この きは とても たかい。あの きも たかい？"
+              },
+              "answers": [
+                {
+                  "en": "No. That one is shorter.",
+                  "ja": "ううん。あっちは ひくいよ。",
+                  "reply": {
+                    "en": "You're right! It's a little shorter.",
+                    "ja": "そのとおり！ ちょっと ひくいね。"
+                  }
+                },
+                {
+                  "en": "Yes, but that one is shorter.",
+                  "ja": "うん、でも あっちの ほうが ひくい。",
+                  "reply": {
+                    "en": "Yes! Just a little shorter.",
+                    "ja": "そう！ ほんの ちょっと ひくいね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at the old tower and this tree. Now you ask me!",
+                "ja": "ふるい とうと この きを みて。こんどは きみが きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "Which is taller?",
+                  "ja": "どっちが たかい？",
+                  "reply": {
+                    "en": "The tower is taller! It's very old, too.",
+                    "ja": "とうの ほうが たかい！ とても ふるいんだよ。"
+                  }
+                },
+                {
+                  "en": "Birimo, which is taller?",
+                  "ja": "ビリモ、どっちが たかい？",
+                  "reply": {
+                    "en": "The tower! It's taller than the tree.",
+                    "ja": "とう！ きより たかいよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at the flowers. This flower is tall. What about that one?",
+                "ja": "はなを みて。この はなは せが たかい。あっちは どう？"
+              },
+              "answers": [
+                {
+                  "en": "That one is shorter.",
+                  "ja": "あっちは ひくいよ。",
+                  "reply": {
+                    "en": "Yes! It's tiny!",
+                    "ja": "そう！ すごく ちいさい！"
+                  }
+                },
+                {
+                  "en": "It's shorter, but it's pretty!",
+                  "ja": "ひくいけど、きれい！",
+                  "reply": {
+                    "en": "Yes! Small and pretty!",
+                    "ja": "そう！ ちいさくて きれい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I like tall trees. They're good for naps! Which do you like?",
+                "ja": "ぼくは たかい きが すき。おひるねに ぴったり！ きみは どっちが すき？"
+              },
+              "answers": [
+                {
+                  "en": "I like tall trees, too!",
+                  "ja": "わたしも たかい きが すき！",
+                  "reply": {
+                    "en": "Let's take a nap up there!",
+                    "ja": "あそこで いっしょに おひるね しよう！"
+                  }
+                },
+                {
+                  "en": "I like short trees. I can climb them!",
+                  "ja": "ひくい きが すき。のぼれるもん！",
+                  "reply": {
+                    "en": "Good idea! Climbing is fun!",
+                    "ja": "いいね！ きのぼりって たのしいよね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thanks for helping me check the trees!",
+            "ja": "きを しらべるのを てつだって くれて ありがとう！"
+          }
         }
       },
       "recap": {
@@ -1144,13 +1402,142 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、谷の 川で みつけた ものを the ～est で しょうかい しよう（the biggest rock / the longest river）",
-          "starterEn": "Hi! I'm Haru. We're walking along the river. Look at all the rocks! Which one is the biggest rock, do you think?",
+          "starterEn": "We're walking along the river. It's so long! Is it the longest river here?",
           "targetExpressions": [
             "the longest river",
             "the biggest rock",
             "the deepest part",
             "Be careful!"
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "We're walking along the river. It's so long! Is it the longest river here?",
+                "ja": "かわに そって あるいて いるよ。すごく ながい！ ここで いちばん ながい かわ かな？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! It's the longest river in the valley.",
+                  "ja": "うん！ たにで いちばん ながい かわだよ。",
+                  "reply": {
+                    "en": "Wow! It goes so far!",
+                    "ja": "わあ！ すごく とおくまで つづいてる！"
+                  }
+                },
+                {
+                  "en": "Yes, I think it's the longest river!",
+                  "ja": "うん、いちばん ながい かわだと おもう！",
+                  "reply": {
+                    "en": "Me too! It never ends!",
+                    "ja": "ぼくも そう おもう！ どこまでも つづいてる！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at all the rocks! Which one is the biggest rock?",
+                "ja": "いわが いっぱい！ どれが いちばん おおきい いわ？"
+              },
+              "answers": [
+                {
+                  "en": "The one in the water is the biggest rock!",
+                  "ja": "みずの なかの いわが いちばん おおきい！",
+                  "reply": {
+                    "en": "Yes! It's huge!",
+                    "ja": "そう！ すごく おおきい！"
+                  }
+                },
+                {
+                  "en": "The gray one is the biggest rock.",
+                  "ja": "はいいろの いわが いちばん おおきい。",
+                  "reply": {
+                    "en": "Yes! It's so big and round!",
+                    "ja": "そう！ おおきくて まるいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's stand on it! I'll jump on now!",
+                "ja": "その うえに たとう！ いま とびのるよ！"
+              },
+              "answers": [
+                {
+                  "en": "Be careful! It's wet.",
+                  "ja": "きを つけて！ ぬれてるよ。",
+                  "reply": {
+                    "en": "Oops! You're right. It's slippery!",
+                    "ja": "おっと！ そうだね。すべりやすい！"
+                  }
+                },
+                {
+                  "en": "Wait! Be careful!",
+                  "ja": "まって！ きを つけて！",
+                  "reply": {
+                    "en": "OK, OK! I'll go slowly.",
+                    "ja": "わかった、わかった！ ゆっくり いくね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "The water looks dark here. Is this the deepest part?",
+                "ja": "ここは みずが くらく みえる。ここが いちばん ふかい ところ？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! This is the deepest part.",
+                  "ja": "うん！ ここが いちばん ふかい ところだよ。",
+                  "reply": {
+                    "en": "Wow! I can't see the bottom!",
+                    "ja": "わあ！ みずの そこが みえない！"
+                  }
+                },
+                {
+                  "en": "Maybe. It looks very deep!",
+                  "ja": "たぶん。とても ふかそう！",
+                  "reply": {
+                    "en": "Yes! Let's stay out of the water!",
+                    "ja": "うん！ みずには はいらないで おこう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "There's a bridge over there. How should we cross the river?",
+                "ja": "あそこに はしが あるよ。どうやって かわを わたろうか？"
+              },
+              "answers": [
+                {
+                  "en": "Let's walk on the bridge!",
+                  "ja": "はしの うえを あるこう！",
+                  "reply": {
+                    "en": "Good idea! The bridge is the safest way.",
+                    "ja": "いい かんがえ！ はしが いちばん あんぜんだね。"
+                  }
+                },
+                {
+                  "en": "Let's walk slowly and be careful.",
+                  "ja": "ゆっくり、きを つけて あるこう。",
+                  "reply": {
+                    "en": "OK! Slowly, slowly!",
+                    "ja": "よし！ ゆっくり、ゆっくり！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a fun river walk!",
+            "ja": "たのしい かわの さんぽ だったね！"
+          }
         }
       },
       "recap": {
@@ -1647,12 +2034,141 @@
         ],
         "aiTask": {
           "goalJa": "リコと、どうぶつの おもさを heavier / lighter than で くらべよう",
-          "starterEn": "Hi! I'm Riko. Welcome to the museum! Here are pictures of a horse, a dog and a hippo. Which is heavier, a horse or a dog?",
+          "starterEn": "Welcome to the museum! Look at the horse and the dog. Which is heavier, a horse or a dog?",
           "targetExpressions": [
             "heavier than",
             "lighter than",
             "Which is heavier?"
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Welcome to the museum! Look at the horse and the dog. Which is heavier, a horse or a dog?",
+                "ja": "はくぶつかんへ ようこそ！ うまと いぬを みて。うまと いぬ、どっちが おもい？"
+              },
+              "answers": [
+                {
+                  "en": "A horse is heavier than a dog.",
+                  "ja": "うまは いぬより おもい。",
+                  "reply": {
+                    "en": "Right! A horse is very big.",
+                    "ja": "そうだね！ うまは とても おおきいもんね。"
+                  }
+                },
+                {
+                  "en": "The horse! It's heavier.",
+                  "ja": "うま！ うまの ほうが おもい。",
+                  "reply": {
+                    "en": "That's right! A horse is so big!",
+                    "ja": "そのとおり！ うまは すごく おおきいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now look at the hippo! Is a hippo heavier than a horse?",
+                "ja": "こんどは カバを みて！ カバは うまより おもい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! A hippo is heavier than a horse.",
+                  "ja": "うん！ カバは うまより おもいよ。",
+                  "reply": {
+                    "en": "That's right! Hippos are so heavy!",
+                    "ja": "そのとおり！ カバって すごく おもいの！"
+                  }
+                },
+                {
+                  "en": "Yes! A horse is lighter than a hippo.",
+                  "ja": "うん！ うまは カバより かるいよ。",
+                  "reply": {
+                    "en": "Right! Hippos are super heavy!",
+                    "ja": "そうだね！ カバは とっても おもいの！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's a picture of a cat and a mouse. Now you ask me!",
+                "ja": "ネコと ネズミの えだよ。こんどは きみが きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "Which is heavier?",
+                  "ja": "どっちが おもい？",
+                  "reply": {
+                    "en": "The cat! A mouse is so tiny.",
+                    "ja": "ネコ！ ネズミは すごく ちいさいもん。"
+                  }
+                },
+                {
+                  "en": "Riko, which is heavier?",
+                  "ja": "リコ、どっちが おもい？",
+                  "reply": {
+                    "en": "The cat is heavier! The mouse is very light.",
+                    "ja": "ネコの ほうが おもい！ ネズミは とても かるいの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Birimo is little. Is he lighter than a cat?",
+                "ja": "ビリモは ちいさいよね。ネコより かるい かな？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! He's lighter than a cat.",
+                  "ja": "うん！ ネコより かるいよ。",
+                  "reply": {
+                    "en": "Ha ha! He can sit on my head!",
+                    "ja": "あはは！ わたしの あたまに のれちゃうね！"
+                  }
+                },
+                {
+                  "en": "Maybe! He's very small.",
+                  "ja": "たぶん！ とても ちいさいもん。",
+                  "reply": {
+                    "en": "I think so! He's so light!",
+                    "ja": "わたしも そう おもう！ すごく かるいの！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! The biggest picture! It's a blue whale. What do you think?",
+                "ja": "みて！ いちばん おおきな え！ シロナガスクジラだよ。どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "It's heavier than an elephant!",
+                  "ja": "ゾウより おもいよ！",
+                  "reply": {
+                    "en": "Yes! It's the heaviest animal!",
+                    "ja": "そう！ いちばん おもい どうぶつ なの！"
+                  }
+                },
+                {
+                  "en": "Wow! It's so big and heavy!",
+                  "ja": "わあ！ すごく おおきくて おもそう！",
+                  "reply": {
+                    "en": "Yes! It's heavier than many elephants!",
+                    "ja": "そう！ ゾウ なんとう ぶんよりも おもいの！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "The museum is so much fun!",
+            "ja": "はくぶつかんって すごく たのしいね！"
+          }
         }
       },
       "recap": {
@@ -2141,13 +2657,174 @@
         ],
         "aiTask": {
           "goalJa": "キコと、すきな どうぶつの きろくを The ～ is the ～est ～. で 発表しよう",
-          "starterEn": "Hi! I'm Kiko. I love the record book! Do you know the fastest land animal? Which animal do you want to tell me about?",
+          "starterEn": "I love the record book! Do you know the fastest land animal?",
           "targetExpressions": [
             "the fastest",
             "the tallest",
             "the biggest",
             "faster than"
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "I love the record book! Do you know the fastest land animal?",
+                "ja": "きろくの ほん、だいすき！ りくで いちばん はやい どうぶつ、しってる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! The cheetah is the fastest.",
+                  "ja": "うん！ チーターが いちばん はやいよ。",
+                  "reply": {
+                    "en": "That's right! It runs so fast!",
+                    "ja": "そのとおり！ すごく はやく はしるの！"
+                  }
+                },
+                {
+                  "en": "Yes! It's the cheetah!",
+                  "ja": "うん！ チーターだよ！",
+                  "reply": {
+                    "en": "Correct! Zoom!",
+                    "ja": "せいかい！ ビューン！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Is a cheetah faster than a horse?",
+                "ja": "チーターは うまより はやい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! A cheetah is faster than a horse.",
+                  "ja": "うん！ チーターは うまより はやいよ。",
+                  "reply": {
+                    "en": "Right! It's super fast!",
+                    "ja": "そうだね！ ものすごく はやいね！"
+                  }
+                },
+                {
+                  "en": "Yes, it's much faster!",
+                  "ja": "うん、ずっと はやいよ！",
+                  "reply": {
+                    "en": "Right! A horse can't catch it!",
+                    "ja": "そうだね！ うまでも おいつけない！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's make your record card. Which animal do you want to tell me about?",
+                "ja": "こんどは きみの きろくカードを つくろう。どの どうぶつの ことを おしえて くれる？"
+              },
+              "answers": [
+                {
+                  "en": "The giraffe. It's the tallest animal.",
+                  "ja": "キリン。いちばん せが たかい どうぶつだよ。",
+                  "reply": {
+                    "en": "Great choice! Its neck is so long!",
+                    "ja": "いい えらびかた！ くびが すごく ながいよね！"
+                  }
+                },
+                {
+                  "en": "The blue whale. It's the biggest animal.",
+                  "ja": "シロナガスクジラ。いちばん おおきい どうぶつだよ。",
+                  "reply": {
+                    "en": "Great choice! It's huge!",
+                    "ja": "いい えらびかた！ すごく おおきいよね！"
+                  }
+                },
+                {
+                  "en": "My card is about 〇〇.",
+                  "ja": "わたしの カードは 〇〇 の こと。",
+                  "reply": {
+                    "en": "Oh, nice choice!",
+                    "ja": "へえ、いい えらびかた！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now listen to my card! The ostrich is the biggest bird. It can't fly, but it runs fast! What do you think?",
+                "ja": "わたしの カードも きいて！ ダチョウは いちばん おおきい とり。とべないけど、はやく はしるの！ どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "Wow! It's faster than me!",
+                  "ja": "わあ！ わたしより はやい！",
+                  "reply": {
+                    "en": "Ha ha! Faster than all of us!",
+                    "ja": "あはは！ みんなより はやいね！"
+                  }
+                },
+                {
+                  "en": "Wow! I didn't know that!",
+                  "ja": "わあ！ しらなかった！",
+                  "reply": {
+                    "en": "Its eggs are huge, too!",
+                    "ja": "たまごも すごく おおきいんだよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Which is taller, a giraffe or an elephant?",
+                "ja": "キリンと ゾウ、どっちが せが たかい？"
+              },
+              "answers": [
+                {
+                  "en": "The giraffe! It's the tallest animal!",
+                  "ja": "キリン！ いちばん せが たかい どうぶつだよ！",
+                  "reply": {
+                    "en": "Right! It can eat leaves from tall trees!",
+                    "ja": "そうだね！ たかい きの はっぱも たべられるの！"
+                  }
+                },
+                {
+                  "en": "A giraffe! It's taller than an elephant.",
+                  "ja": "キリン！ ゾウより せが たかいよ。",
+                  "reply": {
+                    "en": "Yes! Much taller!",
+                    "ja": "そう！ ずっと たかいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "You're a great reporter! Which card do you like the best?",
+                "ja": "きみは すごい レポーターだね！ どの カードが いちばん すき？"
+              },
+              "answers": [
+                {
+                  "en": "I like your ostrich card the best!",
+                  "ja": "きみの ダチョウの カードが いちばん すき！",
+                  "reply": {
+                    "en": "Thanks! Ostriches are so cool!",
+                    "ja": "ありがとう！ ダチョウって かっこいいよね！"
+                  }
+                },
+                {
+                  "en": "I like my card the best!",
+                  "ja": "じぶんの カードが いちばん すき！",
+                  "reply": {
+                    "en": "Ha ha! Your card is great!",
+                    "ja": "あはは！ きみの カード、すてきだもんね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a fun record book!",
+            "ja": "たのしい きろくの ほん だったね！"
+          }
         }
       },
       "recap": {
@@ -2639,12 +3316,149 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと、花や けしきを more beautiful で くらべよう。どれが すきかも いってみよう",
-          "starterEn": "Hi! I'm Birimo. Look at the red flower and the white flower. Which flower is more beautiful, do you think?",
+          "starterEn": "Look at the red flower and the white flower. Which flower is more beautiful, do you think?",
           "targetExpressions": [
             "more beautiful",
             "more beautiful than",
             "I think this one is."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look at the red flower and the white flower. Which flower is more beautiful, do you think?",
+                "ja": "あかい はなと しろい はなを みて。どっちの はなが きれいだと おもう？"
+              },
+              "answers": [
+                {
+                  "en": "I think this one is. The red one!",
+                  "ja": "こっちだと おもう。あかい ほう！",
+                  "reply": {
+                    "en": "The red one! It's so bright!",
+                    "ja": "あかい ほう！ すごく あざやか！"
+                  }
+                },
+                {
+                  "en": "The white flower is more beautiful.",
+                  "ja": "しろい はなの ほうが きれい。",
+                  "reply": {
+                    "en": "Yes! It looks soft and pretty!",
+                    "ja": "そう！ やわらかくて きれいだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now look at the blue flower. Is it more beautiful than the red one?",
+                "ja": "こんどは あおい はなを みて。あかい はなより きれい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! It's more beautiful than the red one.",
+                  "ja": "うん！ あかい はなより きれい。",
+                  "reply": {
+                    "en": "I like blue, too!",
+                    "ja": "ぼくも あおが すき！"
+                  }
+                },
+                {
+                  "en": "No. The red one is more beautiful.",
+                  "ja": "ううん。あかい ほうが きれい。",
+                  "reply": {
+                    "en": "OK! Red is so pretty!",
+                    "ja": "そっか！ あかって すごく きれいだよね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at the yellow flower and the pink flower. Now you ask me!",
+                "ja": "きいろい はなと ピンクの はなを みて。こんどは きみが きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "Which flower is more beautiful?",
+                  "ja": "どっちの はなが きれい？",
+                  "reply": {
+                    "en": "The yellow one! It's big and bright!",
+                    "ja": "きいろい はな！ おおきくて あかるいんだ！"
+                  }
+                },
+                {
+                  "en": "Birimo, which one is more beautiful?",
+                  "ja": "ビリモ、どっちが きれいだと おもう？",
+                  "reply": {
+                    "en": "I think the yellow one is!",
+                    "ja": "きいろい はなだと おもう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! A butterfly! Is it more beautiful than the flowers?",
+                "ja": "みて！ ちょうちょ！ はなより きれい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! It's more beautiful than all the flowers!",
+                  "ja": "うん！ どの はなよりも きれい！",
+                  "reply": {
+                    "en": "Look at its pretty wings!",
+                    "ja": "きれいな はねを みて！"
+                  }
+                },
+                {
+                  "en": "No! The flowers are more beautiful.",
+                  "ja": "ううん！ はなの ほうが きれい。",
+                  "reply": {
+                    "en": "Ha ha! They're both pretty!",
+                    "ja": "あはは！ どっちも きれいだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's pick one flower for Riko! Which one do you like?",
+                "ja": "リコに はなを 1ぽん つもう！ どれが すき？"
+              },
+              "answers": [
+                {
+                  "en": "I like the blue one!",
+                  "ja": "あおい はなが すき！",
+                  "reply": {
+                    "en": "Good choice! Riko loves blue!",
+                    "ja": "いい えらびかた！ リコは あおが だいすき！"
+                  }
+                },
+                {
+                  "en": "I like the white one. It's so pretty!",
+                  "ja": "しろい はなが すき。すごく きれい！",
+                  "reply": {
+                    "en": "Riko will love it!",
+                    "ja": "リコ、きっと よろこぶよ！"
+                  }
+                },
+                {
+                  "en": "I like the 〇〇 one.",
+                  "ja": "〇〇 の はなが すき。",
+                  "reply": {
+                    "en": "Nice! Riko will smile!",
+                    "ja": "いいね！ リコが にっこり するよ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Flowers make everyone happy!",
+            "ja": "はなって みんなを しあわせに するね！"
+          }
         }
       },
       "recap": {
@@ -3135,7 +3949,7 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、すきな どうぶつを こたえて、the most popular で いちばん 人気の ものを いおう",
-          "starterEn": "Hi! I'm Haru. I'm asking everyone at the zoo. What is your favorite animal? Do you think pandas are the most popular?",
+          "starterEn": "I'm asking everyone at the zoo. What's your favorite animal?",
           "targetExpressions": [
             "the most popular",
             "My favorite animal is ～.",
@@ -3144,6 +3958,143 @@
           "examples": [
             "My favorite animal is the panda."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "I'm asking everyone at the zoo. What's your favorite animal?",
+                "ja": "どうぶつえんで みんなに きいて いるんだ。きみの すきな どうぶつは なに？"
+              },
+              "answers": [
+                {
+                  "en": "My favorite animal is the panda.",
+                  "ja": "わたしの すきな どうぶつは パンダ。",
+                  "reply": {
+                    "en": "Pandas! So cute!",
+                    "ja": "パンダ！ かわいいよね！"
+                  }
+                },
+                {
+                  "en": "My favorite animal is the lion.",
+                  "ja": "わたしの すきな どうぶつは ライオン。",
+                  "reply": {
+                    "en": "Lions! So cool!",
+                    "ja": "ライオン！ かっこいいよね！"
+                  }
+                },
+                {
+                  "en": "My favorite animal is 〇〇.",
+                  "ja": "わたしの すきな どうぶつは 〇〇。",
+                  "reply": {
+                    "en": "Oh, nice! Thank you!",
+                    "ja": "へえ、いいね！ ありがとう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here are the survey results. Ten people chose pandas! Five chose koalas. Which animal is the most popular?",
+                "ja": "アンケートの けっかだよ。10にんが パンダを えらんだ！ 5にんが コアラ。いちばん にんきの どうぶつは どれ？"
+              },
+              "answers": [
+                {
+                  "en": "Pandas are the most popular.",
+                  "ja": "パンダが いちばん にんき。",
+                  "reply": {
+                    "en": "That's right! Pandas are the winner!",
+                    "ja": "そのとおり！ パンダの かち！"
+                  }
+                },
+                {
+                  "en": "The panda! It's the most popular animal.",
+                  "ja": "パンダ！ いちばん にんきの どうぶつだよ。",
+                  "reply": {
+                    "en": "Yes! Ten votes!",
+                    "ja": "そう！ 10ぴょう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me!",
+                "ja": "こんどは きみが きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "What's your favorite animal?",
+                  "ja": "すきな どうぶつは なに？",
+                  "reply": {
+                    "en": "My favorite animal is the koala! It sleeps a lot.",
+                    "ja": "ぼくの すきな どうぶつは コアラ！ たくさん ねるんだ。"
+                  }
+                },
+                {
+                  "en": "Haru, what's your favorite animal?",
+                  "ja": "ハル、すきな どうぶつは なに？",
+                  "reply": {
+                    "en": "The koala! It's so sleepy and cute.",
+                    "ja": "コアラ！ ねむそうで かわいいんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Koalas sleep about twenty hours a day! Do you like sleeping, too?",
+                "ja": "コアラは 1にち 20じかんぐらい ねるんだって！ きみも ねるの すき？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I like sleeping a lot!",
+                  "ja": "うん！ ねるの だいすき！",
+                  "reply": {
+                    "en": "Ha ha! Me too!",
+                    "ja": "あはは！ ぼくも！"
+                  }
+                },
+                {
+                  "en": "No. I like playing better!",
+                  "ja": "ううん。あそぶ ほうが すき！",
+                  "reply": {
+                    "en": "Playing is fun, too!",
+                    "ja": "あそぶのも たのしいよね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's make a sign for the zoo! What can we write?",
+                "ja": "どうぶつえんの かんばんを つくろう！ なんて かこうか？"
+              },
+              "answers": [
+                {
+                  "en": "The panda is the most popular animal!",
+                  "ja": "パンダは いちばん にんきの どうぶつ！",
+                  "reply": {
+                    "en": "Perfect! Let's draw a panda, too!",
+                    "ja": "ばっちり！ パンダの えも かこう！"
+                  }
+                },
+                {
+                  "en": "Come and see the most popular animal!",
+                  "ja": "いちばん にんきの どうぶつを みに きてね！",
+                  "reply": {
+                    "en": "Great! Everyone will come!",
+                    "ja": "いいね！ みんな きて くれるよ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thanks for helping with the survey!",
+            "ja": "アンケートを てつだって くれて ありがとう！"
+          }
         }
       },
       "recap": {
@@ -3635,13 +4586,150 @@
         ],
         "aiTask": {
           "goalJa": "リコと、すきな くだものを I like A better than B. / I like ～ the best. で いおう",
-          "starterEn": "Hi! I'm Riko. Look at all this fruit! There are apples, oranges, grapes and peaches. Which do you like better, apples or oranges?",
+          "starterEn": "Look at all this fruit! Which do you like better, apples or oranges?",
           "targetExpressions": [
             "I like ～ better than ～.",
             "I like ～ the best.",
             "better",
             "best"
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look at all this fruit! Which do you like better, apples or oranges?",
+                "ja": "くだものが いっぱい！ りんごと オレンジ、どっちが すき？"
+              },
+              "answers": [
+                {
+                  "en": "I like apples better than oranges.",
+                  "ja": "オレンジより りんごの ほうが すき。",
+                  "reply": {
+                    "en": "Me too! Apples are crunchy!",
+                    "ja": "わたしも！ りんごは シャキシャキ！"
+                  }
+                },
+                {
+                  "en": "I like oranges better. They're juicy!",
+                  "ja": "オレンジの ほうが すき。みずみずしいもん！",
+                  "reply": {
+                    "en": "Juicy oranges are so good!",
+                    "ja": "みずみずしい オレンジ、おいしいよね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "There are grapes and peaches, too. Which fruit do you like the best?",
+                "ja": "ぶどうと ももも あるよ。どの くだものが いちばん すき？"
+              },
+              "answers": [
+                {
+                  "en": "I like peaches the best!",
+                  "ja": "ももが いちばん すき！",
+                  "reply": {
+                    "en": "Peaches! So soft and sweet!",
+                    "ja": "もも！ やわらかくて あまいよね！"
+                  }
+                },
+                {
+                  "en": "I like grapes the best.",
+                  "ja": "ぶどうが いちばん すき。",
+                  "reply": {
+                    "en": "Grapes! Small and sweet!",
+                    "ja": "ぶどう！ ちいさくて あまいね！"
+                  }
+                },
+                {
+                  "en": "I like 〇〇 the best.",
+                  "ja": "〇〇 が いちばん すき。",
+                  "reply": {
+                    "en": "Oh, good choice!",
+                    "ja": "へえ、いい えらびかた！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me!",
+                "ja": "こんどは きみが きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "Which fruit do you like the best?",
+                  "ja": "どの くだものが いちばん すき？",
+                  "reply": {
+                    "en": "I like peaches the best! They smell so good.",
+                    "ja": "わたしは ももが いちばん すき！ いい においが するの。"
+                  }
+                },
+                {
+                  "en": "Riko, which fruit do you like the best?",
+                  "ja": "リコ、どの くだものが いちばん すき？",
+                  "reply": {
+                    "en": "Peaches! I love their sweet smell.",
+                    "ja": "もも！ あまい においが だいすき。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's pick the best apple! This one or that one?",
+                "ja": "いちばん いい りんごを とろう！ これ？ それとも あれ？"
+              },
+              "answers": [
+                {
+                  "en": "That one! It looks better.",
+                  "ja": "あれ！ あっちの ほうが よさそう。",
+                  "reply": {
+                    "en": "Yes! It's so red and shiny!",
+                    "ja": "そう！ まっかで ピカピカ！"
+                  }
+                },
+                {
+                  "en": "This one is the best!",
+                  "ja": "これが いちばん！",
+                  "reply": {
+                    "en": "OK! Let's pick it!",
+                    "ja": "よし！ これを とろう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's eat it together! How is it?",
+                "ja": "いっしょに たべよう！ どう？"
+              },
+              "answers": [
+                {
+                  "en": "It's the best apple ever!",
+                  "ja": "いままでで いちばん おいしい りんご！",
+                  "reply": {
+                    "en": "Yes! So sweet!",
+                    "ja": "うん！ すごく あまい！"
+                  }
+                },
+                {
+                  "en": "It's crunchy and sweet!",
+                  "ja": "シャキシャキで あまい！",
+                  "reply": {
+                    "en": "I love crunchy apples!",
+                    "ja": "シャキシャキの りんご、だいすき！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Fruit picking is so fun!",
+            "ja": "くだものがりって すごく たのしいね！"
+          }
         }
       },
       "recap": {
@@ -4136,12 +5224,149 @@
         ],
         "aiTask": {
           "goalJa": "キコと、Which do you like better, A or B? と きいたり、I like A better. ＋ りゆうで こたえたり しよう",
-          "starterEn": "Hi! I'm Kiko. Let's talk over dinner. Which do you like better, summer or winter? Why?",
+          "starterEn": "Let's talk over dinner. Which do you like better, summer or winter?",
           "targetExpressions": [
             "Which do you like better, ～ or ～?",
             "I like ～ better.",
             "How about you?"
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's talk over dinner. Which do you like better, summer or winter?",
+                "ja": "ばんごはんを たべながら はなそう。なつと ふゆ、どっちが すき？"
+              },
+              "answers": [
+                {
+                  "en": "I like summer better. I can swim!",
+                  "ja": "なつの ほうが すき。およげるもん！",
+                  "reply": {
+                    "en": "Swimming is so fun!",
+                    "ja": "すいえいって すごく たのしいよね！"
+                  }
+                },
+                {
+                  "en": "I like winter better. Snow is pretty!",
+                  "ja": "ふゆの ほうが すき。ゆきが きれい！",
+                  "reply": {
+                    "en": "I love snow, too!",
+                    "ja": "わたしも ゆき だいすき！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's talk about food. Which do you like better, rice or bread?",
+                "ja": "こんどは たべものの はなし。ごはんと パン、どっちが すき？"
+              },
+              "answers": [
+                {
+                  "en": "I like rice better. How about you?",
+                  "ja": "ごはんの ほうが すき。きみは？",
+                  "reply": {
+                    "en": "I like rice, too! It's warm and soft.",
+                    "ja": "わたしも ごはん！ あったかくて やわらかいもん。"
+                  }
+                },
+                {
+                  "en": "I like bread better. How about you?",
+                  "ja": "パンの ほうが すき。きみは？",
+                  "reply": {
+                    "en": "I like rice better! But bread is good, too.",
+                    "ja": "わたしは ごはんの ほうが すき！ でも パンも おいしいね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me! Ask me about dogs and cats.",
+                "ja": "こんどは きみが きいてみて！ いぬと ネコの ことを きいて。"
+              },
+              "answers": [
+                {
+                  "en": "Which do you like better, dogs or cats?",
+                  "ja": "いぬと ネコ、どっちが すき？",
+                  "reply": {
+                    "en": "I like cats better. They're so soft!",
+                    "ja": "ネコの ほうが すき。すごく ふわふわ なの！"
+                  }
+                },
+                {
+                  "en": "Kiko, which do you like better, dogs or cats?",
+                  "ja": "キコ、いぬと ネコ、どっちが すき？",
+                  "reply": {
+                    "en": "Cats! They're so soft and quiet.",
+                    "ja": "ネコ！ ふわふわで しずか なの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Birimo likes soup better. He had three bowls! How about you? Soup or salad?",
+                "ja": "ビリモは スープの ほうが すきで、3ばいも のんだの！ きみは？ スープと サラダ、どっち？"
+              },
+              "answers": [
+                {
+                  "en": "Soup! I like soup better.",
+                  "ja": "スープ！ スープの ほうが すき。",
+                  "reply": {
+                    "en": "Ha ha! Just like Birimo!",
+                    "ja": "あはは！ ビリモと おなじだね！"
+                  }
+                },
+                {
+                  "en": "Salad! I like salad better.",
+                  "ja": "サラダ！ サラダの ほうが すき。",
+                  "reply": {
+                    "en": "Salad is so fresh and crunchy!",
+                    "ja": "サラダって シャキシャキで おいしいよね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Which season do you like the best?",
+                "ja": "どの きせつが いちばん すき？"
+              },
+              "answers": [
+                {
+                  "en": "I like spring the best. Flowers!",
+                  "ja": "はるが いちばん すき。はなが さくから！",
+                  "reply": {
+                    "en": "Spring is so pretty!",
+                    "ja": "はるって すごく きれいだよね！"
+                  }
+                },
+                {
+                  "en": "I like fall the best.",
+                  "ja": "あきが いちばん すき。",
+                  "reply": {
+                    "en": "Fall is nice! Red leaves!",
+                    "ja": "あき、いいね！ あかい はっぱ！"
+                  }
+                },
+                {
+                  "en": "I like 〇〇 the best.",
+                  "ja": "〇〇 が いちばん すき。",
+                  "reply": {
+                    "en": "Oh, nice!",
+                    "ja": "へえ、いいね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thanks for the fun dinner talk!",
+            "ja": "たのしい ばんごはんトーク、ありがとう！"
+          }
         }
       },
       "recap": {
@@ -4635,12 +5860,181 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと、What ～ do you like the best? と きいて、けっかを ～ is the most popular. で 発表しよう",
-          "starterEn": "Hi! I'm Birimo. I'm making a ranking of favorite sports. What sport do you like the best?",
+          "starterEn": "I'm making a ranking of favorite sports. What sport do you like the best?",
           "targetExpressions": [
             "What sport do you like the best?",
             "I like ～ the best.",
             "～ is the most popular."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "I'm making a ranking of favorite sports. What sport do you like the best?",
+                "ja": "すきな スポーツの ランキングを つくって いるんだ。どの スポーツが いちばん すき？"
+              },
+              "answers": [
+                {
+                  "en": "I like soccer the best!",
+                  "ja": "サッカーが いちばん すき！",
+                  "reply": {
+                    "en": "Soccer! One vote for soccer!",
+                    "ja": "サッカー！ サッカーに 1ぴょう！"
+                  }
+                },
+                {
+                  "en": "I like swimming the best.",
+                  "ja": "すいえいが いちばん すき。",
+                  "reply": {
+                    "en": "Swimming! Me too!",
+                    "ja": "すいえい！ ぼくも！"
+                  }
+                },
+                {
+                  "en": "I like 〇〇 the best.",
+                  "ja": "〇〇 が いちばん すき。",
+                  "reply": {
+                    "en": "Great! One vote!",
+                    "ja": "いいね！ 1ぴょう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me!",
+                "ja": "こんどは きみが きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "What sport do you like the best?",
+                  "ja": "どの スポーツが いちばん すき？",
+                  "reply": {
+                    "en": "I like swimming the best! I can float!",
+                    "ja": "ぼくは すいえいが いちばん すき！ うかべるんだ！"
+                  }
+                },
+                {
+                  "en": "Birimo, what sport do you like the best?",
+                  "ja": "ビリモ、どの スポーツが いちばん すき？",
+                  "reply": {
+                    "en": "Swimming! Look, I can float!",
+                    "ja": "すいえい！ みて、うかべるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's ask Haru, Riko and Kiko, too! Can you ask them?",
+                "ja": "ハルと リコと キコにも きこう！ きいて くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! What sport do you like the best?",
+                  "ja": "いいよ！ どの スポーツが いちばん すき？",
+                  "reply": {
+                    "en": "Great question! They all said soccer!",
+                    "ja": "いい しつもん！ 3にんとも サッカーだって！"
+                  }
+                },
+                {
+                  "en": "OK! Let's ask them together!",
+                  "ja": "いいよ！ いっしょに きこう！",
+                  "reply": {
+                    "en": "They all said soccer! Wow!",
+                    "ja": "3にんとも サッカーだって！ わあ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So, which sport is the most popular?",
+                "ja": "じゃあ、いちばん にんきの スポーツは どれ？"
+              },
+              "answers": [
+                {
+                  "en": "Soccer is the most popular.",
+                  "ja": "サッカーが いちばん にんき。",
+                  "reply": {
+                    "en": "Yes! Soccer is number one!",
+                    "ja": "そう！ サッカーが 1い！"
+                  }
+                },
+                {
+                  "en": "Soccer! It's the most popular sport.",
+                  "ja": "サッカー！ いちばん にんきの スポーツだよ。",
+                  "reply": {
+                    "en": "That's right! Number one!",
+                    "ja": "そのとおり！ 1い！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's tell everyone the result! Can you say it loudly?",
+                "ja": "みんなに けっかを はっぴょう しよう！ おおきな こえで いえる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Soccer is the most popular sport in our group!",
+                  "ja": "いいよ！ わたしたちの グループで いちばん にんきの スポーツは サッカー！",
+                  "reply": {
+                    "en": "Clap, clap! Well done!",
+                    "ja": "パチパチ！ よく できました！"
+                  }
+                },
+                {
+                  "en": "OK! Soccer is number one!",
+                  "ja": "いいよ！ サッカーが 1い！",
+                  "reply": {
+                    "en": "Yay! Soccer wins!",
+                    "ja": "やった！ サッカーの かち！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Next, let's make a food ranking! What food do you like the best?",
+                "ja": "つぎは たべものの ランキングを つくろう！ どの たべものが いちばん すき？"
+              },
+              "answers": [
+                {
+                  "en": "I like curry the best!",
+                  "ja": "カレーが いちばん すき！",
+                  "reply": {
+                    "en": "Curry! Yum!",
+                    "ja": "カレー！ おいしいよね！"
+                  }
+                },
+                {
+                  "en": "I like sushi the best!",
+                  "ja": "おすしが いちばん すき！",
+                  "reply": {
+                    "en": "Sushi! I love it, too!",
+                    "ja": "おすし！ ぼくも だいすき！"
+                  }
+                },
+                {
+                  "en": "I like 〇〇 the best.",
+                  "ja": "〇〇 が いちばん すき。",
+                  "reply": {
+                    "en": "Oh, yummy!",
+                    "ja": "へえ、おいしそう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Rankings are so fun!",
+            "ja": "ランキングって たのしいね！"
+          }
         }
       },
       "recap": {
@@ -5144,12 +6538,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、きょうりゅうの おおきさを as ～ as で つたえよう（as big as a bus / as long as a banana）",
-          "starterEn": "Hi! I'm Haru. Look at this fossil! This dinosaur was very big. Was it as big as a car? Was it as big as a bus?",
+          "starterEn": "Look at this fossil! This dinosaur was very big. Was it as big as a car?",
           "targetExpressions": [
             "as big as",
             "as long as",
             "as tall as"
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look at this fossil! This dinosaur was very big. Was it as big as a car?",
+                "ja": "この かせきを みて！ この きょうりゅうは とても おおきかったんだ。くるまと おなじくらい おおきかった？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! It was as big as a bus!",
+                  "ja": "うん！ バスと おなじくらい おおきかったよ！",
+                  "reply": {
+                    "en": "A bus? Wow! That's huge!",
+                    "ja": "バス？ わあ！ すごく おおきい！"
+                  }
+                },
+                {
+                  "en": "Yes! Maybe as big as a house!",
+                  "ja": "うん！ いえぐらい おおきかった かも！",
+                  "reply": {
+                    "en": "A house? Wow! It was really big!",
+                    "ja": "いえ？ わあ！ ほんとうに おおきかったんだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now look at this tooth. How long is it?",
+                "ja": "こんどは この はを みて。どのくらい ながい？"
+              },
+              "answers": [
+                {
+                  "en": "It's as long as a banana!",
+                  "ja": "バナナと おなじくらい ながいよ！",
+                  "reply": {
+                    "en": "Yes! A banana tooth!",
+                    "ja": "そう！ バナナみたいな は！"
+                  }
+                },
+                {
+                  "en": "It's as long as my hand!",
+                  "ja": "わたしの てと おなじくらい ながいよ！",
+                  "reply": {
+                    "en": "Wow! So long!",
+                    "ja": "わあ！ すごく ながい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Was the dinosaur as tall as a giraffe?",
+                "ja": "その きょうりゅうは キリンと おなじくらい せが たかかった？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! It was as tall as a giraffe.",
+                  "ja": "うん！ キリンと おなじくらい たかかったよ。",
+                  "reply": {
+                    "en": "Wow! It could eat from the treetops!",
+                    "ja": "わあ！ きの てっぺんの はっぱも たべられたね！"
+                  }
+                },
+                {
+                  "en": "No, it wasn't. But it was very long!",
+                  "ja": "ううん。でも とても ながかったよ！",
+                  "reply": {
+                    "en": "Right! Its tail was so long!",
+                    "ja": "そうだね！ しっぽが すごく ながかった！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at this little dinosaur. Now you ask me!",
+                "ja": "この ちいさな きょうりゅうを みて。こんどは きみが きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "Was it as big as a cat?",
+                  "ja": "ネコと おなじくらいの おおきさ だった？",
+                  "reply": {
+                    "en": "Yes! It was so small!",
+                    "ja": "うん！ すごく ちいさかったんだ！"
+                  }
+                },
+                {
+                  "en": "Haru, was it as tall as me?",
+                  "ja": "ハル、わたしと おなじくらいの せの たかさ だった？",
+                  "reply": {
+                    "en": "No! It was shorter than you!",
+                    "ja": "ううん！ きみより ひくかったよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's brush the fossil slowly. What do you want to find next?",
+                "ja": "かせきを ゆっくり ブラシで はらおう。つぎは なにを みつけたい？"
+              },
+              "answers": [
+                {
+                  "en": "A tooth as long as a pencil!",
+                  "ja": "えんぴつと おなじくらい ながい は！",
+                  "reply": {
+                    "en": "Cool! Let's look!",
+                    "ja": "いいね！ さがそう！"
+                  }
+                },
+                {
+                  "en": "A big dinosaur egg!",
+                  "ja": "おおきな きょうりゅうの たまご！",
+                  "reply": {
+                    "en": "That would be amazing!",
+                    "ja": "それは すごいね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "I'll be as careful as a scientist!",
+            "ja": "ぼく、かがくしゃみたいに ていねいに やるよ！"
+          }
         }
       },
       "recap": {
@@ -5650,12 +7173,149 @@
         ],
         "aiTask": {
           "goalJa": "リコと、じぶんと どうぶつを not as ～ as で くらべよう（I'm not as fast as a horse.）",
-          "starterEn": "Hi! I'm Riko. That race was fun! Are you as fast as a horse? Are you as strong as a gorilla?",
+          "starterEn": "That race was fun! Are you as fast as a horse?",
           "targetExpressions": [
             "I'm not as ～ as ～.",
             "faster than",
             "stronger than"
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "That race was fun! Are you as fast as a horse?",
+                "ja": "かけっこ、たのしかった！ きみは うまと おなじくらい はやい？"
+              },
+              "answers": [
+                {
+                  "en": "No! I'm not as fast as a horse.",
+                  "ja": "ううん！ うまほど はやく ないよ。",
+                  "reply": {
+                    "en": "Me neither! Horses are so fast!",
+                    "ja": "わたしも！ うまって すごく はやいね！"
+                  }
+                },
+                {
+                  "en": "No way! A horse is faster than me.",
+                  "ja": "むりむり！ うまは わたしより はやいよ。",
+                  "reply": {
+                    "en": "Ha ha! That's true!",
+                    "ja": "あはは！ そうだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Are you as strong as a gorilla?",
+                "ja": "ゴリラと おなじくらい ちからもち？"
+              },
+              "answers": [
+                {
+                  "en": "No. I'm not as strong as a gorilla.",
+                  "ja": "ううん。ゴリラほど つよく ないよ。",
+                  "reply": {
+                    "en": "Gorillas are super strong!",
+                    "ja": "ゴリラって ものすごく つよいもんね！"
+                  }
+                },
+                {
+                  "en": "No! A gorilla is stronger than me.",
+                  "ja": "ううん！ ゴリラは わたしより つよいよ。",
+                  "reply": {
+                    "en": "Yes! Gorillas are so strong!",
+                    "ja": "そう！ ゴリラって すごく つよいの！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "But look at that turtle. Are you faster than a turtle?",
+                "ja": "でも あの カメを みて。きみは カメより はやい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I'm faster than a turtle.",
+                  "ja": "うん！ カメより はやいよ。",
+                  "reply": {
+                    "en": "Ha ha! Yes, you are!",
+                    "ja": "あはは！ そうだね！"
+                  }
+                },
+                {
+                  "en": "Yes, I am! Turtles are slow.",
+                  "ja": "うん、はやいよ！ カメは ゆっくりだもん。",
+                  "reply": {
+                    "en": "Right! They walk so slowly!",
+                    "ja": "そうだね！ すごく ゆっくり あるくもんね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me!",
+                "ja": "こんどは きみが きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "Are you stronger than Birimo?",
+                  "ja": "ビリモより ちからもち？",
+                  "reply": {
+                    "en": "Ha ha! Yes! He's so little!",
+                    "ja": "あはは！ うん！ ビリモは ちいさいもん！"
+                  }
+                },
+                {
+                  "en": "Riko, are you faster than a turtle?",
+                  "ja": "リコ、カメより はやい？",
+                  "reply": {
+                    "en": "Yes! But the turtle never gives up!",
+                    "ja": "うん！ でも カメは ぜったい あきらめないの！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "We all have a special power. What can you do well?",
+                "ja": "みんな とくべつな ちからを もってるよ。きみは なにが とくい？"
+              },
+              "answers": [
+                {
+                  "en": "I'm not as fast as a horse, but I can swim!",
+                  "ja": "うまほど はやく ないけど、およげるよ！",
+                  "reply": {
+                    "en": "Swimming is a great power!",
+                    "ja": "およげるって すごい ちからだね！"
+                  }
+                },
+                {
+                  "en": "I can draw well!",
+                  "ja": "えを かくのが とくい！",
+                  "reply": {
+                    "en": "That's a great power, too!",
+                    "ja": "それも すてきな ちからだね！"
+                  }
+                },
+                {
+                  "en": "I can 〇〇.",
+                  "ja": "〇〇 が できるよ。",
+                  "reply": {
+                    "en": "Wow! That's your power!",
+                    "ja": "わあ！ それが きみの ちからだね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's do our best, like the turtle!",
+            "ja": "カメみたいに がんばろうね！"
+          }
         }
       },
       "recap": {
@@ -6159,12 +7819,141 @@
         ],
         "aiTask": {
           "goalJa": "キコと、観察小屋の ルールを Walk quietly. / Open the window slowly. の ように ～ly で いおう",
-          "starterEn": "Hi! I'm Kiko. Shh, we're in the bird hut. The birds are sleeping. How should we walk? How should we talk?",
+          "starterEn": "We're in the bird hut. The birds are sleeping. How should we walk?",
           "targetExpressions": [
             "Walk quietly.",
             "Speak softly.",
             "Open the window slowly."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "We're in the bird hut. The birds are sleeping. How should we walk?",
+                "ja": "とりの かんさつごやに いるよ。とりたちが ねてるの。どうやって あるいたら いい？"
+              },
+              "answers": [
+                {
+                  "en": "Walk quietly.",
+                  "ja": "しずかに あるこう。",
+                  "reply": {
+                    "en": "Yes! Tiptoe, tiptoe.",
+                    "ja": "そう！ そーっと、そーっと。"
+                  }
+                },
+                {
+                  "en": "OK! Slowly and quietly.",
+                  "ja": "うん！ ゆっくり しずかに。",
+                  "reply": {
+                    "en": "Yes! Like a cat.",
+                    "ja": "そう！ ネコみたいに。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How should we talk?",
+                "ja": "どうやって はなしたら いい？"
+              },
+              "answers": [
+                {
+                  "en": "Speak softly.",
+                  "ja": "そっと はなそう。",
+                  "reply": {
+                    "en": "Yes. Like a little mouse.",
+                    "ja": "うん。ちいさな ネズミみたいに。"
+                  }
+                },
+                {
+                  "en": "Use a small voice.",
+                  "ja": "ちいさな こえで。",
+                  "reply": {
+                    "en": "Yes. A tiny, tiny voice.",
+                    "ja": "うん。ちいさな、ちいさな こえ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "It's hot in here. Can you open the window?",
+                "ja": "ここ、あついね。まどを あけて くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! I'll open the window slowly.",
+                  "ja": "いいよ！ まどを ゆっくり あけるね。",
+                  "reply": {
+                    "en": "Thanks! Nice and quiet!",
+                    "ja": "ありがとう！ しずかで いいね！"
+                  }
+                },
+                {
+                  "en": "OK! But slowly.",
+                  "ja": "いいよ！ でも ゆっくりね。",
+                  "reply": {
+                    "en": "Yes! Slowly, slowly.",
+                    "ja": "そう！ ゆっくり、ゆっくり。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! There's a nest in that tree! Now you tell me the rules!",
+                "ja": "みて！ あの きに すが ある！ こんどは きみが ルールを いって！"
+              },
+              "answers": [
+                {
+                  "en": "Walk quietly and speak softly.",
+                  "ja": "しずかに あるいて、そっと はなす。",
+                  "reply": {
+                    "en": "Perfect! The birds are still sleeping.",
+                    "ja": "ばっちり！ とりたちは まだ ねてるよ。"
+                  }
+                },
+                {
+                  "en": "Don't run. Walk quietly.",
+                  "ja": "はしらない。しずかに あるく。",
+                  "reply": {
+                    "en": "Yes! Good rules!",
+                    "ja": "そう！ いい ルール！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Birimo wants to take a picture. What should he do?",
+                "ja": "ビリモが しゃしんを とりたいって。どう したら いい？"
+              },
+              "answers": [
+                {
+                  "en": "Take it quickly and quietly.",
+                  "ja": "すばやく しずかに とってね。",
+                  "reply": {
+                    "en": "Yes! Click! Got it!",
+                    "ja": "そう！ カシャ！ とれた！"
+                  }
+                },
+                {
+                  "en": "Don't make a sound!",
+                  "ja": "おとを たてないで！",
+                  "reply": {
+                    "en": "Right! Quiet as a mouse!",
+                    "ja": "そうだね！ ネズミみたいに しずかに！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "The birds look so happy and peaceful.",
+            "ja": "とりたち、とても しあわせそうで おだやかだね。"
+          }
         }
       },
       "recap": {
@@ -6671,12 +8460,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと、2わの とりを more colorful than this one / bigger than this one で くらべよう",
-          "starterEn": "Hi! I'm Birimo. Look at the pictures. One bird is red and yellow. One bird is gray. Which bird is more colorful?",
+          "starterEn": "Look at these two birds! One is red and yellow. One is gray. Which bird is more colorful?",
           "targetExpressions": [
             "more colorful than this one",
             "That one is.",
             "bigger than"
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look at these two birds! One is red and yellow. One is gray. Which bird is more colorful?",
+                "ja": "この 2わの とりを みて！ 1わは あかと きいろ。1わは はいいろ。どっちが カラフル？"
+              },
+              "answers": [
+                {
+                  "en": "That one is. The red and yellow one!",
+                  "ja": "あっちだよ。あかと きいろの とり！",
+                  "reply": {
+                    "en": "Yes! So bright!",
+                    "ja": "そう！ すごく あざやか！"
+                  }
+                },
+                {
+                  "en": "The red and yellow bird is more colorful.",
+                  "ja": "あかと きいろの とりの ほうが カラフル。",
+                  "reply": {
+                    "en": "Yes! It looks like a rainbow!",
+                    "ja": "そう！ にじ みたい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at the gray bird. Which bird is bigger?",
+                "ja": "はいいろの とりを みて。どっちの とりが おおきい？"
+              },
+              "answers": [
+                {
+                  "en": "The gray bird is bigger than the red one.",
+                  "ja": "はいいろの とりは あかい とりより おおきい。",
+                  "reply": {
+                    "en": "Yes! It's big and round!",
+                    "ja": "そう！ おおきくて まるいね！"
+                  }
+                },
+                {
+                  "en": "The gray one! It's bigger.",
+                  "ja": "はいいろの ほう！ おおきいよ。",
+                  "reply": {
+                    "en": "Right! It has big wings!",
+                    "ja": "そうだね！ おおきな はねが あるね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's a new bird. It's red, blue and green! Compare it with the gray bird!",
+                "ja": "あたらしい とりだよ。あかと あおと みどり！ はいいろの とりと くらべて みて！"
+              },
+              "answers": [
+                {
+                  "en": "That bird is more colorful than this one.",
+                  "ja": "あの とりは この とりより カラフル。",
+                  "reply": {
+                    "en": "Yes! It has three colors!",
+                    "ja": "そう！ 3しょくも あるね！"
+                  }
+                },
+                {
+                  "en": "Wow! It's more colorful than this one!",
+                  "ja": "わあ！ この とりより カラフル！",
+                  "reply": {
+                    "en": "Yes! Red, blue and green!",
+                    "ja": "そう！ あかと あおと みどり！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me!",
+                "ja": "こんどは きみが きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "Which bird is bigger?",
+                  "ja": "どっちの とりが おおきい？",
+                  "reply": {
+                    "en": "The gray one is! Its wings are longer, too.",
+                    "ja": "はいいろの ほう！ はねも ながいんだ。"
+                  }
+                },
+                {
+                  "en": "Birimo, which bird is more colorful?",
+                  "ja": "ビリモ、どっちの とりが カラフル？",
+                  "reply": {
+                    "en": "The new one! Three colors!",
+                    "ja": "あたらしい とり！ 3しょく！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's draw them! Which bird do you want to draw?",
+                "ja": "とりの えを かこう！ どの とりを かきたい？"
+              },
+              "answers": [
+                {
+                  "en": "That one! It's so colorful.",
+                  "ja": "あれ！ すごく カラフル だから。",
+                  "reply": {
+                    "en": "Great! Use lots of colors!",
+                    "ja": "いいね！ いろを たくさん つかおう！"
+                  }
+                },
+                {
+                  "en": "The gray one. It's bigger than the others.",
+                  "ja": "はいいろの とり。ほかの とりより おおきいから。",
+                  "reply": {
+                    "en": "Nice! Big and fluffy!",
+                    "ja": "いいね！ おおきくて ふわふわ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Birds are so much fun to watch!",
+            "ja": "とりを みるのって すごく たのしいね！"
+          }
         }
       },
       "recap": {
@@ -7179,7 +9097,7 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、すきな どうぶつの レポートを ～ly や one of the ～est を つかって 3文で 発表しよう",
-          "starterEn": "Hi! I'm Haru. You're a nature detective today! What animal did you watch? How does it move?",
+          "starterEn": "You're a nature detective today! What animal did you watch?",
           "targetExpressions": [
             "It moves ～ly.",
             "It's one of the ～est ～s.",
@@ -7188,6 +9106,183 @@
           "examples": [
             "It moves quietly."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "You're a nature detective today! What animal did you watch?",
+                "ja": "きょうは きみが しぜんたんていだ！ どんな どうぶつを かんさつ した？"
+              },
+              "answers": [
+                {
+                  "en": "I watched an owl.",
+                  "ja": "フクロウを かんさつ したよ。",
+                  "reply": {
+                    "en": "An owl! Cool!",
+                    "ja": "フクロウ！ かっこいい！"
+                  }
+                },
+                {
+                  "en": "I watched a rabbit.",
+                  "ja": "ウサギを かんさつ したよ。",
+                  "reply": {
+                    "en": "A rabbit! Cute!",
+                    "ja": "ウサギ！ かわいい！"
+                  }
+                },
+                {
+                  "en": "I watched 〇〇.",
+                  "ja": "〇〇 を かんさつ したよ。",
+                  "reply": {
+                    "en": "Oh, interesting!",
+                    "ja": "へえ、おもしろいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How does it move?",
+                "ja": "どんなふうに うごく？"
+              },
+              "answers": [
+                {
+                  "en": "It moves quietly.",
+                  "ja": "しずかに うごくよ。",
+                  "reply": {
+                    "en": "Quietly! Like a ninja!",
+                    "ja": "しずかに！ にんじゃ みたい！"
+                  }
+                },
+                {
+                  "en": "It moves quickly!",
+                  "ja": "すばやく うごくよ！",
+                  "reply": {
+                    "en": "Quickly! Zoom!",
+                    "ja": "すばやく！ ビューン！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What can it do?",
+                "ja": "なにが できる？"
+              },
+              "answers": [
+                {
+                  "en": "It can see well at night.",
+                  "ja": "よるでも よく みえるよ。",
+                  "reply": {
+                    "en": "Wow! Great eyes!",
+                    "ja": "わあ！ すごい め！"
+                  }
+                },
+                {
+                  "en": "It can jump high.",
+                  "ja": "たかく とべるよ。",
+                  "reply": {
+                    "en": "Wow! So high!",
+                    "ja": "わあ！ すごく たかい！"
+                  }
+                },
+                {
+                  "en": "It can 〇〇.",
+                  "ja": "〇〇 が できるよ。",
+                  "reply": {
+                    "en": "Wow! Amazing!",
+                    "ja": "わあ！ すごい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Is it a special animal?",
+                "ja": "とくべつな どうぶつ？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! It's one of the best hunters.",
+                  "ja": "うん！ かりが とても じょうずな どうぶつの 1つだよ。",
+                  "reply": {
+                    "en": "Wow! A super hunter!",
+                    "ja": "わあ！ スーパー ハンター！"
+                  }
+                },
+                {
+                  "en": "Yes! It's one of the cutest animals.",
+                  "ja": "うん！ とても かわいい どうぶつの 1つだよ。",
+                  "reply": {
+                    "en": "Yes! So cute!",
+                    "ja": "うん！ かわいいよね！"
+                  }
+                },
+                {
+                  "en": "Yes! It's one of the fastest animals.",
+                  "ja": "うん！ とても はやい どうぶつの 1つだよ。",
+                  "reply": {
+                    "en": "Wow! A speedy animal!",
+                    "ja": "わあ！ はやい どうぶつ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Great! Now say your report in three sentences!",
+                "ja": "いいね！ じゃあ レポートを 3つの ぶんで いって みて！"
+              },
+              "answers": [
+                {
+                  "en": "It's an owl. It moves quietly. It's one of the best hunters.",
+                  "ja": "フクロウです。しずかに うごきます。かりが とても じょうずな どうぶつの 1つです。",
+                  "reply": {
+                    "en": "Wonderful report!",
+                    "ja": "すばらしい レポート！"
+                  }
+                },
+                {
+                  "en": "It's a rabbit. It moves quickly. It can jump high.",
+                  "ja": "ウサギです。すばやく うごきます。たかく とべます。",
+                  "reply": {
+                    "en": "Great report! Hop, hop!",
+                    "ja": "いい レポート！ ぴょん、ぴょん！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now listen to my report! I watched a woodpecker. It's one of the loudest birds! Ask me a question!",
+                "ja": "ぼくの レポートも きいて！ キツツキを かんさつ したよ。とても おとが おおきい とりの 1つなんだ！ しつもん してみて！"
+              },
+              "answers": [
+                {
+                  "en": "How does it move?",
+                  "ja": "どんなふうに うごくの？",
+                  "reply": {
+                    "en": "It moves quickly up the tree!",
+                    "ja": "きを すばやく のぼって いくんだ！"
+                  }
+                },
+                {
+                  "en": "What can it do?",
+                  "ja": "なにが できるの？",
+                  "reply": {
+                    "en": "It can make holes in trees! Knock, knock!",
+                    "ja": "きに あなを あけられるんだ！ コン、コン！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "You're a great nature detective!",
+            "ja": "きみは すごい しぜんたんていだね！"
+          }
         }
       },
       "recap": {
@@ -7695,13 +9790,142 @@
         ],
         "aiTask": {
           "goalJa": "リコと、げんきの ない こだまに What's wrong? と きいて、やさしく はげまそう",
-          "starterEn": "Hi! I'm Riko. Listen... the echo sounds so quiet today. I think it's unhappy. What can we say to it?",
+          "starterEn": "Listen... the echo is so quiet today. What can we say to it?",
           "targetExpressions": [
             "What's wrong?",
             "You sound unhappy.",
             "Don't worry.",
             "We'll be your friends."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Listen... the echo is so quiet today. What can we say to it?",
+                "ja": "きいて… きょうは こだまが すごく しずか。なんて いって あげようか？"
+              },
+              "answers": [
+                {
+                  "en": "What's wrong, Echo?",
+                  "ja": "どうしたの、こだまさん？",
+                  "reply": {
+                    "en": "Listen! It says, \"I'm lonely.\"",
+                    "ja": "きいて！「さびしいの」って いってる。"
+                  }
+                },
+                {
+                  "en": "Hello, Echo! What's wrong?",
+                  "ja": "こんにちは、こだまさん！ どうしたの？",
+                  "reply": {
+                    "en": "Listen! It's saying, \"I'm lonely.\"",
+                    "ja": "きいて！「さびしいの」って いってるよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Poor echo. Let's talk to it kindly. What can you say?",
+                "ja": "かわいそうな こだま。やさしく はなしかけよう。なんて いえる？"
+              },
+              "answers": [
+                {
+                  "en": "You sound unhappy, Echo.",
+                  "ja": "こだまさん、かなしそうな こえだね。",
+                  "reply": {
+                    "en": "Yes. Its voice is so small.",
+                    "ja": "うん。こえが すごく ちいさいね。"
+                  }
+                },
+                {
+                  "en": "Are you OK? You sound unhappy.",
+                  "ja": "だいじょうぶ？ かなしそうな こえだね。",
+                  "reply": {
+                    "en": "Yes. It sounds so sad.",
+                    "ja": "うん。すごく かなしそう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Nobody comes to the valley now. That's why it's lonely. How can we cheer it up?",
+                "ja": "いまは だれも たにに こないの。だから さびしいんだね。どうやって げんきに しようか？"
+              },
+              "answers": [
+                {
+                  "en": "Don't worry. We're here!",
+                  "ja": "しんぱい しないで。わたしたちが いるよ！",
+                  "reply": {
+                    "en": "Yes! Listen, the echo is a little louder!",
+                    "ja": "そう！ きいて、こだまが すこし おおきく なった！"
+                  }
+                },
+                {
+                  "en": "Don't worry. We'll be your friends!",
+                  "ja": "しんぱい しないで。わたしたちが ともだちに なるよ！",
+                  "reply": {
+                    "en": "Listen! The echo said, \"Friends!\"",
+                    "ja": "きいて！ こだまが「ともだち！」って いった！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's say it all together! Ready?",
+                "ja": "みんなで いっしょに いおう！ いい？"
+              },
+              "answers": [
+                {
+                  "en": "We'll be your friends!",
+                  "ja": "わたしたちが ともだちに なるよ！",
+                  "reply": {
+                    "en": "Friends... friends... It's getting louder!",
+                    "ja": "ともだち…ともだち… こえが おおきく なって きた！"
+                  }
+                },
+                {
+                  "en": "Don't worry, Echo! We're your friends!",
+                  "ja": "しんぱい しないで、こだまさん！ わたしたちは ともだちだよ！",
+                  "reply": {
+                    "en": "Yes! Listen to that!",
+                    "ja": "そう！ きいて みて！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "The echo sounds a little happier now! How do you feel?",
+                "ja": "こだまが すこし げんきに なったみたい！ きみは どんな きもち？"
+              },
+              "answers": [
+                {
+                  "en": "I'm happy! The echo is happier.",
+                  "ja": "うれしい！ こだまが げんきに なったから。",
+                  "reply": {
+                    "en": "Me too! Let's play with it again!",
+                    "ja": "わたしも！ また いっしょに あそぼうね！"
+                  }
+                },
+                {
+                  "en": "I'm still a little worried.",
+                  "ja": "まだ ちょっと しんぱい。",
+                  "reply": {
+                    "en": "Don't worry. We'll come every day!",
+                    "ja": "だいじょうぶ。まいにち こようね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's cheer up the echo together!",
+            "ja": "みんなで こだまを げんきに しようね！"
+          }
         }
       },
       "recap": {
@@ -8213,13 +10437,142 @@
         ],
         "aiTask": {
           "goalJa": "キコと、つり橋を わたる ともだちに Be careful! / Don't ～. / Walk slowly. と ちゅういしよう",
-          "starterEn": "Hi! I'm Kiko. We're going to cross the rope bridge now. It's a little scary! What should we remember?",
+          "starterEn": "We're going to cross the rope bridge now. It's a little scary! What should we remember?",
           "targetExpressions": [
             "Be careful!",
             "Don't be careless.",
             "Hold the rope.",
             "Walk slowly."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "We're going to cross the rope bridge now. It's a little scary! What should we remember?",
+                "ja": "これから つりばしを わたるよ。ちょっと こわい！ なにに きを つけたら いい？"
+              },
+              "answers": [
+                {
+                  "en": "Be careful! Hold the rope.",
+                  "ja": "きを つけて！ ロープを もってね。",
+                  "reply": {
+                    "en": "Yes! With both hands!",
+                    "ja": "そう！ りょうてでね！"
+                  }
+                },
+                {
+                  "en": "Walk slowly!",
+                  "ja": "ゆっくり あるこう！",
+                  "reply": {
+                    "en": "Right! Step by step.",
+                    "ja": "そうだね！ 1ぽずつ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Birimo wants to run on the bridge! What can you tell him?",
+                "ja": "ビリモが はしの うえを はしりたいって！ なんて いって あげる？"
+              },
+              "answers": [
+                {
+                  "en": "Don't run! Walk slowly.",
+                  "ja": "はしらないで！ ゆっくり あるいて。",
+                  "reply": {
+                    "en": "Good! He's walking now.",
+                    "ja": "いいね！ いまは あるいてるよ。"
+                  }
+                },
+                {
+                  "en": "Don't be careless! Be careful!",
+                  "ja": "ゆだん しないで！ きを つけて！",
+                  "reply": {
+                    "en": "Yes! He's listening now.",
+                    "ja": "そう！ ちゃんと きいてるよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Whoa! The bridge is moving! What should I do?",
+                "ja": "わっ！ はしが ゆれてる！ どう したら いい？"
+              },
+              "answers": [
+                {
+                  "en": "Hold the rope with both hands!",
+                  "ja": "りょうてで ロープを もって！",
+                  "reply": {
+                    "en": "OK! I've got it!",
+                    "ja": "わかった！ もったよ！"
+                  }
+                },
+                {
+                  "en": "Don't look down. Look at me!",
+                  "ja": "したを みないで。わたしを みて！",
+                  "reply": {
+                    "en": "OK! I'm looking at you!",
+                    "ja": "わかった！ きみを みてるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now it's my turn to help you! You're in the middle. Ready?",
+                "ja": "こんどは わたしが たすける ばん！ きみは まんなかに いるよ。いい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I'll walk slowly.",
+                  "ja": "うん！ ゆっくり あるくね。",
+                  "reply": {
+                    "en": "Good! Slow and steady!",
+                    "ja": "いいね！ ゆっくり、しっかり！"
+                  }
+                },
+                {
+                  "en": "OK! I'm holding the rope.",
+                  "ja": "いいよ！ ロープを もってるよ。",
+                  "reply": {
+                    "en": "Great! You're doing well!",
+                    "ja": "いいね！ じょうずだよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "We made it! How do you feel?",
+                "ja": "わたれた！ どんな きもち？"
+              },
+              "answers": [
+                {
+                  "en": "I'm happy! We did it!",
+                  "ja": "うれしい！ やったね！",
+                  "reply": {
+                    "en": "Yay! High five!",
+                    "ja": "やった！ ハイタッチ！"
+                  }
+                },
+                {
+                  "en": "I was scared, but I'm OK now!",
+                  "ja": "こわかったけど、もう だいじょうぶ！",
+                  "reply": {
+                    "en": "You were so brave!",
+                    "ja": "すごく ゆうきが あったね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Being careful is so important!",
+            "ja": "きを つけるって とても だいじだね！"
+          }
         }
       },
       "recap": {
@@ -8726,12 +11079,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと、2つの おみやげを えらぶ とき、I think so, too. / I don't think so. で いけんを いおう",
-          "starterEn": "Hi! I'm Birimo. I want to buy a souvenir. I think this keychain is better than the postcard. Do you think so, too?",
+          "starterEn": "I want to buy a souvenir. I think this keychain is better than the postcard. Do you think so, too?",
           "targetExpressions": [
             "I think so, too.",
             "I don't think so.",
             "I think this one is better."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "I want to buy a souvenir. I think this keychain is better than the postcard. Do you think so, too?",
+                "ja": "おみやげを かいたいな。ぼくは えはがきより この キーホルダーが いいと おもう。きみも そう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I think so, too.",
+                  "ja": "うん！ わたしも そう おもう。",
+                  "reply": {
+                    "en": "Yay! It's an echo bird!",
+                    "ja": "やった！ こだまの とりだよ！"
+                  }
+                },
+                {
+                  "en": "No, I don't think so.",
+                  "ja": "ううん、そうは おもわない。",
+                  "reply": {
+                    "en": "Really? OK, let's look again!",
+                    "ja": "ほんと？ じゃあ もう いちど みて みよう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at the postcard. It has a pretty picture. What do you think?",
+                "ja": "えはがきを みて。きれいな えが ついてるよ。どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "I think this one is better.",
+                  "ja": "こっちの ほうが いいと おもう。",
+                  "reply": {
+                    "en": "The postcard? OK! We can write a message on it!",
+                    "ja": "えはがき？ いいね！ メッセージが かけるね！"
+                  }
+                },
+                {
+                  "en": "It's pretty, but the keychain is cuter.",
+                  "ja": "きれいだけど、キーホルダーの ほうが かわいい。",
+                  "reply": {
+                    "en": "Ha ha! The keychain is so cute!",
+                    "ja": "あはは！ キーホルダー、すごく かわいいもんね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Riko says, \"Let's buy both!\" Do you think so, too?",
+                "ja": "リコが「りょうほう かおう！」って。きみも そう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, I think so, too!",
+                  "ja": "うん、わたしも そう おもう！",
+                  "reply": {
+                    "en": "Great! One keychain and one postcard!",
+                    "ja": "やった！ キーホルダー 1つと えはがき 1まい！"
+                  }
+                },
+                {
+                  "en": "No, I don't think so. One is enough.",
+                  "ja": "ううん、そうは おもわない。1つで じゅうぶん。",
+                  "reply": {
+                    "en": "OK! Let's choose one, then.",
+                    "ja": "わかった！ じゃあ 1つ えらぼう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's find a present for our teacher, too. I think this cup is nice. Do you think so, too?",
+                "ja": "せんせいにも プレゼントを さがそう。ぼくは この カップが いいと おもう。きみも そう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "I think so, too! It's very pretty.",
+                  "ja": "わたしも そう おもう！ とても きれい。",
+                  "reply": {
+                    "en": "Great! Let's buy it!",
+                    "ja": "よし！ これを かおう！"
+                  }
+                },
+                {
+                  "en": "I don't think so. This hat is better.",
+                  "ja": "そうは おもわない。この ぼうしの ほうが いい。",
+                  "reply": {
+                    "en": "A hat! Good idea!",
+                    "ja": "ぼうし！ いい かんがえ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's pay! What do we say to the shop owner?",
+                "ja": "おかねを はらおう！ おみせの ひとに なんて いう？"
+              },
+              "answers": [
+                {
+                  "en": "Thank you very much!",
+                  "ja": "どうも ありがとう！",
+                  "reply": {
+                    "en": "The shop owner is smiling!",
+                    "ja": "おみせの ひとが にこにこ してるよ！"
+                  }
+                },
+                {
+                  "en": "We'll take these, please!",
+                  "ja": "これを ください！",
+                  "reply": {
+                    "en": "Perfect! So polite!",
+                    "ja": "ばっちり！ ていねいだね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "I love our souvenirs!",
+            "ja": "ぼくたちの おみやげ、だいすき！"
+          }
         }
       },
       "recap": {
@@ -9244,12 +11726,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、2つの うち すきな ほうを I like ～ better because ～. で りゆうと いっしょに いおう",
-          "starterEn": "Hi! I'm Haru. Look at these two caps. One is red and one is blue. Which one do you like better? Why?",
+          "starterEn": "Look at these two caps. One is red and one is blue. Which one do you like better?",
           "targetExpressions": [
             "I like ～ better because ～.",
             "Why?",
             "Because it's ～er."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look at these two caps. One is red and one is blue. Which one do you like better?",
+                "ja": "この 2つの ぼうしを みて。あかと あお。どっちが すき？"
+              },
+              "answers": [
+                {
+                  "en": "I like the red one better because it's brighter.",
+                  "ja": "あかい ほうが すき。もっと あざやか だから。",
+                  "reply": {
+                    "en": "Good reason! Red looks great on you!",
+                    "ja": "いい りゆう！ あか、にあうよ！"
+                  }
+                },
+                {
+                  "en": "I like the blue one better because it's cooler.",
+                  "ja": "あおい ほうが すき。もっと かっこいい から。",
+                  "reply": {
+                    "en": "Good reason! Blue is so cool!",
+                    "ja": "いい りゆう！ あおって かっこいいよね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I like the blue one better. Ask me why!",
+                "ja": "ぼくは あおい ほうが すき。なんでか きいて！"
+              },
+              "answers": [
+                {
+                  "en": "Why?",
+                  "ja": "どうして？",
+                  "reply": {
+                    "en": "Because it's bigger! It fits my head.",
+                    "ja": "もっと おおきい から！ ぼくの あたまに ぴったり。"
+                  }
+                },
+                {
+                  "en": "Why do you like it better?",
+                  "ja": "どうして そっちが すきなの？",
+                  "reply": {
+                    "en": "Because it's softer! Feel it!",
+                    "ja": "もっと やわらかい から！ さわって みて！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now look at these stuffed animals. A bear and a rabbit! Which one do you like better? Why?",
+                "ja": "こんどは この ぬいぐるみを みて。クマと ウサギ！ どっちが すき？ どうして？"
+              },
+              "answers": [
+                {
+                  "en": "I like the bear better because it's bigger.",
+                  "ja": "クマの ほうが すき。もっと おおきい から。",
+                  "reply": {
+                    "en": "Big bears are great for hugs!",
+                    "ja": "おおきな クマは ぎゅって するのに ぴったり！"
+                  }
+                },
+                {
+                  "en": "I like the rabbit better because it's cuter.",
+                  "ja": "ウサギの ほうが すき。もっと かわいい から。",
+                  "reply": {
+                    "en": "Yes! Look at its long ears!",
+                    "ja": "そう！ ながい みみを みて！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Kiko likes the rabbit. Birimo likes the rabbit, too. Why do they like it, do you think?",
+                "ja": "キコは ウサギが すき。ビリモも ウサギが すき。どうして すきだと おもう？"
+              },
+              "answers": [
+                {
+                  "en": "Because it's softer!",
+                  "ja": "もっと やわらかい から！",
+                  "reply": {
+                    "en": "Maybe! It's really soft!",
+                    "ja": "そう かも！ ほんとうに やわらかいね！"
+                  }
+                },
+                {
+                  "en": "Because its ears are longer!",
+                  "ja": "みみが もっと ながい から！",
+                  "reply": {
+                    "en": "Ha ha! Birimo loves long ears!",
+                    "ja": "あはは！ ビリモは ながい みみが だいすき！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Last one! Here's a green bag and a yellow bag. Which one do you like better?",
+                "ja": "さいごだよ！ みどりの かばんと きいろの かばん。どっちが すき？"
+              },
+              "answers": [
+                {
+                  "en": "I like the green one better because it's bigger.",
+                  "ja": "みどりの ほうが すき。もっと おおきい から。",
+                  "reply": {
+                    "en": "Good reason! It holds lots of things!",
+                    "ja": "いい りゆう！ たくさん はいるね！"
+                  }
+                },
+                {
+                  "en": "I like the yellow one better because it's brighter.",
+                  "ja": "きいろの ほうが すき。もっと あかるい から。",
+                  "reply": {
+                    "en": "Nice! It's like the sun!",
+                    "ja": "いいね！ たいようみたい！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "You give great reasons!",
+            "ja": "きみは りゆうを いうのが じょうずだね！"
+          }
         }
       },
       "recap": {
@@ -9761,12 +12372,181 @@
         ],
         "aiTask": {
           "goalJa": "リコと、いぬと ねこ どっちが すきか、I like ～ better because they're ～. で いおう。ペットが いなくても OK",
-          "starterEn": "Hi! I'm Riko. Let's have a mini discussion. Dogs or cats? Which do you like better, and why?",
+          "starterEn": "Let's have a mini discussion. Dogs or cats? Which do you like better?",
           "targetExpressions": [
             "I like ～ better because they're ～.",
             "That's a good point.",
             "I think so, too."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's have a mini discussion. Dogs or cats? Which do you like better?",
+                "ja": "ミニはなしあいを しよう。いぬと ネコ、どっちが すき？"
+              },
+              "answers": [
+                {
+                  "en": "I like dogs better because they're friendly.",
+                  "ja": "いぬの ほうが すき。ひとなつっこい から。",
+                  "reply": {
+                    "en": "Good reason! Dogs love to play.",
+                    "ja": "いい りゆう！ いぬは あそぶのが だいすき。"
+                  }
+                },
+                {
+                  "en": "I like cats better because they're soft.",
+                  "ja": "ネコの ほうが すき。ふわふわ だから。",
+                  "reply": {
+                    "en": "Cats are so soft and cute!",
+                    "ja": "ネコって ふわふわで かわいいよね！"
+                  }
+                },
+                {
+                  "en": "I like both!",
+                  "ja": "どっちも すき！",
+                  "reply": {
+                    "en": "Both? They're both cute!",
+                    "ja": "どっちも？ どっちも かわいいよね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I like cats better because they're quiet. What do you think?",
+                "ja": "わたしは ネコの ほうが すき。しずか だから。どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "That's a good point.",
+                  "ja": "なるほど、そうだね。",
+                  "reply": {
+                    "en": "Thanks! Cats are quiet and soft.",
+                    "ja": "ありがとう！ ネコは しずかで ふわふわなの。"
+                  }
+                },
+                {
+                  "en": "I think so, too. Cats are quiet.",
+                  "ja": "わたしも そう おもう。ネコは しずか。",
+                  "reply": {
+                    "en": "Yes! They don't bark!",
+                    "ja": "そう！ ほえないもんね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Haru says, \"Dogs are better because they play with you.\" What do you think?",
+                "ja": "ハルは「いぬの ほうが いい。いっしょに あそんで くれる から」って。どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "That's a good point. Dogs are fun!",
+                  "ja": "なるほど。いぬは たのしいね！",
+                  "reply": {
+                    "en": "Yes! Dogs love to run and play.",
+                    "ja": "そう！ いぬは はしったり あそんだり するのが だいすき。"
+                  }
+                },
+                {
+                  "en": "I think so, too!",
+                  "ja": "わたしも そう おもう！",
+                  "reply": {
+                    "en": "Yes! Playing with dogs is fun!",
+                    "ja": "そう！ いぬと あそぶのは たのしい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Do you have a pet?",
+                "ja": "ペット かってる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I have a dog.",
+                  "ja": "うん！ いぬを かってるよ。",
+                  "reply": {
+                    "en": "Lucky you!",
+                    "ja": "いいなあ！"
+                  }
+                },
+                {
+                  "en": "No, I don't. But I want a cat!",
+                  "ja": "ううん。でも ネコが ほしい！",
+                  "reply": {
+                    "en": "Cats are great pets!",
+                    "ja": "ネコは すてきな ペットだよ！"
+                  }
+                },
+                {
+                  "en": "Yes! I have a 〇〇.",
+                  "ja": "うん！ 〇〇 を かってるよ。",
+                  "reply": {
+                    "en": "Oh, nice!",
+                    "ja": "へえ、いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Kiko says dogs are more playful, but cats are quieter. What do you think?",
+                "ja": "キコは、いぬは もっと あそびずきで、ネコは もっと しずかだって。どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "That's a good point!",
+                  "ja": "なるほど！",
+                  "reply": {
+                    "en": "Kiko is so smart!",
+                    "ja": "キコって あたまが いいね！"
+                  }
+                },
+                {
+                  "en": "I think so, too. I like both!",
+                  "ja": "わたしも そう おもう。どっちも すき！",
+                  "reply": {
+                    "en": "Yes! Both are great!",
+                    "ja": "そう！ どっちも すてき！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Birimo likes birds the best! Which do you like better, birds or fish?",
+                "ja": "ビリモは とりが いちばん すき！ とりと さかな、どっちが すき？"
+              },
+              "answers": [
+                {
+                  "en": "I like birds better because they're colorful.",
+                  "ja": "とりの ほうが すき。カラフル だから。",
+                  "reply": {
+                    "en": "Birimo will be happy!",
+                    "ja": "ビリモが よろこぶよ！"
+                  }
+                },
+                {
+                  "en": "I like fish better because they're pretty.",
+                  "ja": "さかなの ほうが すき。きれい だから。",
+                  "reply": {
+                    "en": "Fish are fun to watch!",
+                    "ja": "さかなって みて いて たのしいよね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a great discussion! Thanks for your ideas!",
+            "ja": "すてきな はなしあい だったね！ かんがえを おしえて くれて ありがとう！"
+          }
         }
       },
       "recap": {
@@ -10271,13 +13051,142 @@
         ],
         "aiTask": {
           "goalJa": "キコと、どうぶつの すごい力を can ～er than で しょうかい しよう（A kangaroo can jump higher than a car!）",
-          "starterEn": "Hi! I'm Kiko. Welcome to the superpower quiz! Which can swim faster, a penguin or a duck? What do you think?",
+          "starterEn": "Welcome to the superpower quiz! Which can swim faster, a penguin or a duck? What do you think?",
           "targetExpressions": [
             "can jump farther than",
             "can swim faster than",
             "can jump higher than",
             "Which can ～ faster?"
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Welcome to the superpower quiz! Which can swim faster, a penguin or a duck? What do you think?",
+                "ja": "スーパーパワー クイズへ ようこそ！ ペンギンと アヒル、どっちが はやく およげる？ どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "A penguin can swim faster than a duck.",
+                  "ja": "ペンギンは アヒルより はやく およげるよ。",
+                  "reply": {
+                    "en": "Correct! Penguins are great swimmers!",
+                    "ja": "せいかい！ ペンギンは およぐのが じょうず！"
+                  }
+                },
+                {
+                  "en": "I think a penguin can!",
+                  "ja": "ペンギンだと おもう！",
+                  "reply": {
+                    "en": "Correct! Penguins swim so fast!",
+                    "ja": "せいかい！ ペンギンは すごく はやく およぐの！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Next question! Look at this little frog. Can it jump far?",
+                "ja": "つぎの もんだい！ この ちいさな カエルを みて。とおくまで とべる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! A frog can jump farther than you think!",
+                  "ja": "うん！ カエルは おもったより とおくまで とべるよ！",
+                  "reply": {
+                    "en": "That's right! Frogs have strong legs!",
+                    "ja": "そのとおり！ カエルは あしが つよいの！"
+                  }
+                },
+                {
+                  "en": "No, it's too small.",
+                  "ja": "ううん、ちいさすぎるよ。",
+                  "reply": {
+                    "en": "Surprise! It can jump really far!",
+                    "ja": "びっくり！ ほんとうに とおくまで とべるの！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "A kangaroo can jump very high! Can it jump higher than a car?",
+                "ja": "カンガルーは とても たかく とべるの！ くるまより たかく とべる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! A kangaroo can jump higher than a car!",
+                  "ja": "うん！ カンガルーは くるまより たかく とべるよ！",
+                  "reply": {
+                    "en": "Correct! What a jump!",
+                    "ja": "せいかい！ すごい ジャンプ！"
+                  }
+                },
+                {
+                  "en": "No way!",
+                  "ja": "まさか！",
+                  "reply": {
+                    "en": "It's true! It can jump so high!",
+                    "ja": "ほんとうだよ！ すごく たかく とべるの！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me a quiz question!",
+                "ja": "こんどは きみが クイズを だして！"
+              },
+              "answers": [
+                {
+                  "en": "Which can run faster, a cheetah or a horse?",
+                  "ja": "チーターと うま、どっちが はやく はしれる？",
+                  "reply": {
+                    "en": "A cheetah! It's the fastest!",
+                    "ja": "チーター！ いちばん はやいもん！"
+                  }
+                },
+                {
+                  "en": "Which can fly faster, a bird or a bee?",
+                  "ja": "とりと ハチ、どっちが はやく とべる？",
+                  "reply": {
+                    "en": "A bird, I think! Bees are tiny!",
+                    "ja": "とりだと おもう！ ハチは ちいさいもん！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "You're a quiz master! Which superpower do you want?",
+                "ja": "きみは クイズの たつじんだね！ どの スーパーパワーが ほしい？"
+              },
+              "answers": [
+                {
+                  "en": "I want to jump higher than a kangaroo!",
+                  "ja": "カンガルーより たかく とびたい！",
+                  "reply": {
+                    "en": "Ha ha! That's so high!",
+                    "ja": "あはは！ すごく たかいね！"
+                  }
+                },
+                {
+                  "en": "I want to swim faster than a penguin!",
+                  "ja": "ペンギンより はやく およぎたい！",
+                  "reply": {
+                    "en": "Wow! Super swimmer!",
+                    "ja": "わあ！ スーパー スイマー！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Animals have amazing superpowers!",
+            "ja": "どうぶつって すごい ちからを もってるね！"
+          }
         }
       },
       "recap": {
@@ -10763,12 +13672,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと、Which is ～er, A or B? で しつもんを つくって、こたえよう",
-          "starterEn": "Hi! I'm Birimo. Here is a picture of an old castle and a new school. Which is older, the castle or the school?",
+          "starterEn": "Here is a picture of an old castle and a new school. Which is older, the castle or the school?",
           "targetExpressions": [
             "Which is older, ～ or ～?",
             "～ is older.",
             "Which is taller?"
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Here is a picture of an old castle and a new school. Which is older, the castle or the school?",
+                "ja": "ふるい おしろと あたらしい がっこうの えだよ。おしろと がっこう、どっちが ふるい？"
+              },
+              "answers": [
+                {
+                  "en": "The castle is older.",
+                  "ja": "おしろの ほうが ふるい。",
+                  "reply": {
+                    "en": "Right! It's very, very old.",
+                    "ja": "そうだね！ とっても ふるいんだ。"
+                  }
+                },
+                {
+                  "en": "The castle! It's so old.",
+                  "ja": "おしろ！ すごく ふるいよ。",
+                  "reply": {
+                    "en": "That's right! The school is new.",
+                    "ja": "そのとおり！ がっこうは あたらしいね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at that stone bridge and the tower. Now you ask me!",
+                "ja": "あの いしの はしと とうを みて。こんどは きみが きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "Which is older, the bridge or the tower?",
+                  "ja": "はしと とう、どっちが ふるい？",
+                  "reply": {
+                    "en": "The tower is older! It's three hundred years old.",
+                    "ja": "とうの ほうが ふるい！ 300ねんまえの ものなんだ。"
+                  }
+                },
+                {
+                  "en": "Birimo, which is older, the bridge or the tower?",
+                  "ja": "ビリモ、はしと とう、どっちが ふるい？",
+                  "reply": {
+                    "en": "Good question! The tower is older.",
+                    "ja": "いい しつもん！ とうの ほうが ふるいよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Which is taller, the tower or that tree?",
+                "ja": "とうと あの き、どっちが たかい？"
+              },
+              "answers": [
+                {
+                  "en": "The tower is taller!",
+                  "ja": "とうの ほうが たかい！",
+                  "reply": {
+                    "en": "Good guess! Let me fly up and check.",
+                    "ja": "いい よそう！ とんで いって たしかめるね。"
+                  }
+                },
+                {
+                  "en": "The tree is taller!",
+                  "ja": "きの ほうが たかい！",
+                  "reply": {
+                    "en": "Maybe! Let me fly up and check.",
+                    "ja": "そう かも！ とんで いって たしかめるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I'm back! The tower is taller. Look at the old clock and the old door. Ask me a question!",
+                "ja": "もどったよ！ とうの ほうが たかかった。ふるい とけいと ふるい ドアを みて。しつもん してみて！"
+              },
+              "answers": [
+                {
+                  "en": "Which is older, the clock or the door?",
+                  "ja": "とけいと ドア、どっちが ふるい？",
+                  "reply": {
+                    "en": "The door is older! Look, it's very dusty.",
+                    "ja": "ドアの ほうが ふるい！ みて、ほこりだらけ。"
+                  }
+                },
+                {
+                  "en": "Which is taller?",
+                  "ja": "どっちが たかい？",
+                  "reply": {
+                    "en": "The door! It's taller than me!",
+                    "ja": "ドア！ ぼくより ずっと たかいよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's the key! Let's open the old door. Are you ready?",
+                "ja": "かぎが あるよ！ ふるい ドアを あけよう。じゅんびは いい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Let's go inside!",
+                  "ja": "うん！ なかに はいろう！",
+                  "reply": {
+                    "en": "Here we go! It's opening!",
+                    "ja": "いくよ！ ひらいて いく！"
+                  }
+                },
+                {
+                  "en": "Yes, but I'm a little scared.",
+                  "ja": "うん、でも ちょっと こわい。",
+                  "reply": {
+                    "en": "Don't worry. I'm with you!",
+                    "ja": "だいじょうぶ。ぼくが いっしょだよ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Old places are full of stories!",
+            "ja": "ふるい ばしょって おはなしが いっぱいだね！"
+          }
         }
       },
       "recap": {
@@ -11258,12 +14296,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、2まいの えの ちがいを In picture A, ～. In picture B, ～. で 説明しよう",
-          "starterEn": "Hi! I'm Haru. Imagine two pictures of a park. In picture A, the slide is small. What's different in picture B? Let's talk about it!",
+          "starterEn": "Here are two pictures of a park. Can you find a difference?",
           "targetExpressions": [
             "In picture A, ～.",
             "In picture B, ～.",
             "I found a difference!"
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Here are two pictures of a park. Can you find a difference?",
+                "ja": "こうえんの えが 2まい あるよ。ちがいを みつけられる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I found a difference!",
+                  "ja": "うん！ ちがいを みつけた！",
+                  "reply": {
+                    "en": "Great! Let's look closely.",
+                    "ja": "すごい！ よく みて みよう。"
+                  }
+                },
+                {
+                  "en": "Yes! I found one!",
+                  "ja": "うん！ 1つ みつけた！",
+                  "reply": {
+                    "en": "Nice! Let's look closely.",
+                    "ja": "いいね！ よく みて みよう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at the slide. In picture A, it's small. What about picture B?",
+                "ja": "すべりだいを みて。Aの えでは ちいさい。Bの えは どう？"
+              },
+              "answers": [
+                {
+                  "en": "In picture B, the slide is big.",
+                  "ja": "Bの えでは、すべりだいが おおきい。",
+                  "reply": {
+                    "en": "Yes! That's one difference!",
+                    "ja": "そう！ それで 1つめの ちがい！"
+                  }
+                },
+                {
+                  "en": "In picture B, it's bigger!",
+                  "ja": "Bの えでは、もっと おおきい！",
+                  "reply": {
+                    "en": "Right! One difference!",
+                    "ja": "そうだね！ 1つめの ちがい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now look at the dog. What's different?",
+                "ja": "こんどは いぬを みて。なにが ちがう？"
+              },
+              "answers": [
+                {
+                  "en": "In picture A, the dog is bigger.",
+                  "ja": "Aの えでは、いぬが もっと おおきい。",
+                  "reply": {
+                    "en": "Yes! That's two!",
+                    "ja": "そう！ これで 2つ！"
+                  }
+                },
+                {
+                  "en": "In picture B, the dog is sleeping.",
+                  "ja": "Bの えでは、いぬが ねてる。",
+                  "reply": {
+                    "en": "Good eyes! That's two!",
+                    "ja": "よく みてるね！ これで 2つ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at the tree and the house in picture B. Your turn!",
+                "ja": "Bの えの きと いえを みて。きみの ばん！"
+              },
+              "answers": [
+                {
+                  "en": "In picture B, the tree is taller than the house.",
+                  "ja": "Bの えでは、きが いえより たかい。",
+                  "reply": {
+                    "en": "Yes! Three differences!",
+                    "ja": "そう！ ちがいが 3つ！"
+                  }
+                },
+                {
+                  "en": "I found a difference! The tree is taller.",
+                  "ja": "ちがいを みつけた！ きの ほうが たかい。",
+                  "reply": {
+                    "en": "Great! That's three!",
+                    "ja": "すごい！ これで 3つ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look, there are shoes everywhere in picture B. Who left them, do you think?",
+                "ja": "みて、Bの えには くつが あちこちに ある。だれが おいたと おもう？"
+              },
+              "answers": [
+                {
+                  "en": "Maybe it was Birimo!",
+                  "ja": "たぶん ビリモだよ！",
+                  "reply": {
+                    "en": "Ha ha! Maybe!",
+                    "ja": "あはは！ そう かも！"
+                  }
+                },
+                {
+                  "en": "I don't know. A cat?",
+                  "ja": "わからない。ネコ？",
+                  "reply": {
+                    "en": "Ha ha! A cat with shoes!",
+                    "ja": "あはは！ くつを はいた ネコ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "You're a great difference detective!",
+            "ja": "きみは すごい ちがいさがしの たんていだね！"
+          }
         }
       },
       "recap": {
@@ -11756,7 +14923,7 @@
         ],
         "aiTask": {
           "goalJa": "リコと、みのまわりの ものを くらべる ぶんを 3つ いおう（ものを くらべよう。ともだちの からだは くらべない）",
-          "starterEn": "Hi! I'm Riko. Look at the things on your desk. Can you make a comparison sentence? For example, my book is bigger than my notebook.",
+          "starterEn": "Look at the things on your desk. Can you make a comparison sentence?",
           "targetExpressions": [
             "～ is bigger than ～.",
             "～ is heavier than ～.",
@@ -11765,6 +14932,135 @@
           "examples": [
             "My bag is more colorful than Haru's bag."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look at the things on your desk. Can you make a comparison sentence?",
+                "ja": "つくえの うえの ものを みて。くらべる ぶんを つくれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! My book is bigger than my notebook.",
+                  "ja": "いいよ！ わたしの ほんは ノートより おおきい。",
+                  "reply": {
+                    "en": "Great sentence!",
+                    "ja": "すてきな ぶん！"
+                  }
+                },
+                {
+                  "en": "Yes! My pencil case is bigger than my eraser.",
+                  "ja": "うん！ わたしの ふでばこは けしゴムより おおきい。",
+                  "reply": {
+                    "en": "Nice! Erasers are so small!",
+                    "ja": "いいね！ けしゴムって すごく ちいさいもんね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now hold your bag and your pencil case. Which is heavier?",
+                "ja": "こんどは かばんと ふでばこを もって みて。どっちが おもい？"
+              },
+              "answers": [
+                {
+                  "en": "My bag is heavier than my pencil case.",
+                  "ja": "わたしの かばんは ふでばこより おもい。",
+                  "reply": {
+                    "en": "Of course! It has books in it!",
+                    "ja": "そうだよね！ ほんが はいってるもん！"
+                  }
+                },
+                {
+                  "en": "My bag is heavier. It has five books!",
+                  "ja": "かばんの ほうが おもい。ほんが 5さつ はいってる！",
+                  "reply": {
+                    "en": "Five books! So heavy!",
+                    "ja": "5さつ！ すごく おもいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now look at your pencil case and your notebook. Which is more colorful?",
+                "ja": "こんどは ふでばこと ノートを みて。どっちが カラフル？"
+              },
+              "answers": [
+                {
+                  "en": "My pencil case is more colorful than my notebook.",
+                  "ja": "わたしの ふでばこは ノートより カラフル。",
+                  "reply": {
+                    "en": "Nice! I love colorful things!",
+                    "ja": "いいね！ カラフルな もの だいすき！"
+                  }
+                },
+                {
+                  "en": "My notebook is more colorful. It has stars!",
+                  "ja": "ノートの ほうが カラフル。ほしが ついてる！",
+                  "reply": {
+                    "en": "Cool! Stars are so cute!",
+                    "ja": "いいね！ ほしって かわいい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's my sentence. My bag is lighter than Haru's bag. Now you ask me!",
+                "ja": "わたしの ぶんだよ。わたしの かばんは ハルの かばんより かるい。こんどは きみが きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "Is your bag more colorful than his bag?",
+                  "ja": "きみの かばんは ハルの かばんより カラフル？",
+                  "reply": {
+                    "en": "Yes! My bag has stars and hearts!",
+                    "ja": "うん！ わたしの かばんには ほしと ハートが ついてるの！"
+                  }
+                },
+                {
+                  "en": "Riko, what's in your bag?",
+                  "ja": "リコ、かばんに なにが はいってるの？",
+                  "reply": {
+                    "en": "A book, a pencil case and a snack!",
+                    "ja": "ほん、ふでばこ、それに おやつ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's read our sentences to everyone! Can you read one?",
+                "ja": "みんなに ぶんを よもう！ 1つ よんで くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! My water bottle is heavier than my lunch box.",
+                  "ja": "いいよ！ わたしの すいとうは おべんとうばこより おもい。",
+                  "reply": {
+                    "en": "Clap, clap! Wonderful!",
+                    "ja": "パチパチ！ すばらしい！"
+                  }
+                },
+                {
+                  "en": "OK! My cap is more colorful than my shoes.",
+                  "ja": "いいよ！ わたしの ぼうしは くつより カラフル。",
+                  "reply": {
+                    "en": "Wonderful! What a fun sentence!",
+                    "ja": "すばらしい！ たのしい ぶんだね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Comparison sentences are so fun!",
+            "ja": "くらべる ぶんって すごく たのしいね！"
+          }
         }
       },
       "recap": {
@@ -12255,12 +15551,165 @@
         ],
         "aiTask": {
           "goalJa": "キコと、What is the ～est ～? で クイズを だしたり こたえたり しよう",
-          "starterEn": "Hi! I'm Kiko, your quiz host! Here's a question for you. What is the biggest animal in the sea?",
+          "starterEn": "I'm your quiz host! Here's a question. What is the biggest animal in the sea?",
           "targetExpressions": [
             "What is the ～est ～?",
             "It's ～!",
             "Correct!"
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "I'm your quiz host! Here's a question. What is the biggest animal in the sea?",
+                "ja": "わたしが クイズの しかいだよ！ もんだい。うみで いちばん おおきい どうぶつは なに？"
+              },
+              "answers": [
+                {
+                  "en": "It's the blue whale!",
+                  "ja": "シロナガスクジラ！",
+                  "reply": {
+                    "en": "Correct! It's huge!",
+                    "ja": "せいかい！ すごく おおきいの！"
+                  }
+                },
+                {
+                  "en": "It's a shark!",
+                  "ja": "サメ！",
+                  "reply": {
+                    "en": "Good try! It's the blue whale!",
+                    "ja": "おしい！ シロナガスクジラ だよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Next question! What is the tallest animal?",
+                "ja": "つぎの もんだい！ いちばん せが たかい どうぶつは なに？"
+              },
+              "answers": [
+                {
+                  "en": "It's the giraffe!",
+                  "ja": "キリン！",
+                  "reply": {
+                    "en": "Correct! Its neck is so long!",
+                    "ja": "せいかい！ くびが すごく ながいの！"
+                  }
+                },
+                {
+                  "en": "It's the elephant!",
+                  "ja": "ゾウ！",
+                  "reply": {
+                    "en": "Nice try! It's the giraffe!",
+                    "ja": "おしい！ キリン だよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Last question! What is the fastest land animal?",
+                "ja": "さいごの もんだい！ りくで いちばん はやい どうぶつは なに？"
+              },
+              "answers": [
+                {
+                  "en": "It's the cheetah!",
+                  "ja": "チーター！",
+                  "reply": {
+                    "en": "Correct! You're a champion!",
+                    "ja": "せいかい！ きみは チャンピオン！"
+                  }
+                },
+                {
+                  "en": "It's the horse!",
+                  "ja": "うま！",
+                  "reply": {
+                    "en": "Good guess, but it's the cheetah!",
+                    "ja": "いい よそう だけど、チーター だよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you're the quiz host! Ask me a question!",
+                "ja": "こんどは きみが しかいだよ！ もんだいを だして！"
+              },
+              "answers": [
+                {
+                  "en": "What is the biggest planet?",
+                  "ja": "いちばん おおきい わくせいは なに？",
+                  "reply": {
+                    "en": "It's Jupiter! We saw it at the observatory!",
+                    "ja": "もくせい！ てんもんだいで みたよね！"
+                  }
+                },
+                {
+                  "en": "What is the longest river in the world?",
+                  "ja": "せかいで いちばん ながい かわは なに？",
+                  "reply": {
+                    "en": "It's the Nile River, I think!",
+                    "ja": "ナイルがわ だと おもう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Am I right? Tell me!",
+                "ja": "あってる？ おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "Correct! Great job!",
+                  "ja": "せいかい！ よく できました！",
+                  "reply": {
+                    "en": "Yay! I got it!",
+                    "ja": "やった！ あたった！"
+                  }
+                },
+                {
+                  "en": "Correct! You're so smart!",
+                  "ja": "せいかい！ あたまが いいね！",
+                  "reply": {
+                    "en": "Thank you! Your quiz was fun!",
+                    "ja": "ありがとう！ きみの クイズ、たのしかった！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "One more! What is the smallest bird?",
+                "ja": "もう 1もん！ いちばん ちいさい とりは なに？"
+              },
+              "answers": [
+                {
+                  "en": "It's the hummingbird!",
+                  "ja": "ハチドリ！",
+                  "reply": {
+                    "en": "Correct! It's as small as a bee!",
+                    "ja": "せいかい！ ハチぐらい ちいさいの！"
+                  }
+                },
+                {
+                  "en": "I don't know. Tell me!",
+                  "ja": "わからない。おしえて！",
+                  "reply": {
+                    "en": "It's the hummingbird! It's so tiny!",
+                    "ja": "ハチドリ だよ！ すごく ちいさいの！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a fun quiz show! You're a quiz champion!",
+            "ja": "たのしい クイズショー だったね！ きみは クイズの チャンピオン！"
+          }
         }
       },
       "recap": {
@@ -12759,13 +16208,142 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと、こだまを げんきに する アイデアを Let's ～. / Why don't we ～? で だしあおう",
-          "starterEn": "Hi! I'm Birimo. The echo spirit is still unhappy. We need a plan! What can we do to cheer it up?",
+          "starterEn": "The echo spirit is still unhappy. We need a plan! What can we do?",
           "targetExpressions": [
             "Let's ～.",
             "Why don't we ～?",
             "Good idea!",
             "the biggest echo ever"
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "The echo spirit is still unhappy. We need a plan! What can we do?",
+                "ja": "こだまの せいは まだ げんきが ないんだ。さくせんが いるね！ なにが できる？"
+              },
+              "answers": [
+                {
+                  "en": "Let's make the biggest echo ever!",
+                  "ja": "いままでで いちばん おおきな こだまを つくろう！",
+                  "reply": {
+                    "en": "Yes! A super big echo!",
+                    "ja": "いいね！ ものすごく おおきな こだま！"
+                  }
+                },
+                {
+                  "en": "Why don't we sing a song?",
+                  "ja": "うたを うたうのは どう？",
+                  "reply": {
+                    "en": "Singing! Yes! And a big echo, too!",
+                    "ja": "うた！ いいね！ おおきな こだまも つくろう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How can we make a big echo?",
+                "ja": "どうやったら おおきな こだまが できる？"
+              },
+              "answers": [
+                {
+                  "en": "Why don't we shout together?",
+                  "ja": "みんなで いっしょに さけぶのは どう？",
+                  "reply": {
+                    "en": "Yes! Our voices will be louder!",
+                    "ja": "そう！ こえが もっと おおきく なるね！"
+                  }
+                },
+                {
+                  "en": "Why don't we shout from the big rock?",
+                  "ja": "おおきな いわの うえから さけぶのは どう？",
+                  "reply": {
+                    "en": "Yes! Our voices will go far!",
+                    "ja": "そう！ こえが とおくまで とどくね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And let's shout kind words, not just hello!",
+                "ja": "それに、ハロー だけじゃ なくて、やさしい ことばも さけぼう！"
+              },
+              "answers": [
+                {
+                  "en": "Good idea!",
+                  "ja": "いい かんがえ！",
+                  "reply": {
+                    "en": "Thanks! Let's think of some.",
+                    "ja": "ありがとう！ かんがえて みよう。"
+                  }
+                },
+                {
+                  "en": "Yes! Let's say thank you!",
+                  "ja": "うん！ ありがとうって いおう！",
+                  "reply": {
+                    "en": "Yes! The echo will love that!",
+                    "ja": "うん！ こだま、きっと よろこぶよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why don't we invite the animals, too? What do you think?",
+                "ja": "どうぶつたちも よぼうか？ どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "Good idea! Let's invite the birds!",
+                  "ja": "いい かんがえ！ とりたちを よぼう！",
+                  "reply": {
+                    "en": "Yes! Birds have loud voices!",
+                    "ja": "そう！ とりは こえが おおきいもんね！"
+                  }
+                },
+                {
+                  "en": "Good idea! Why don't we invite the frogs, too?",
+                  "ja": "いい かんがえ！ カエルも よぶのは どう？",
+                  "reply": {
+                    "en": "Yes! Frogs are so loud!",
+                    "ja": "そう！ カエルって こえが すごく おおきいもんね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Everyone is here! Ready? Let's shout together!",
+                "ja": "みんな そろったよ！ いい？ いっしょに さけぼう！"
+              },
+              "answers": [
+                {
+                  "en": "Thank you, Echo! You're our friend!",
+                  "ja": "ありがとう、こだまさん！ きみは ともだちだよ！",
+                  "reply": {
+                    "en": "Listen! The echo is getting louder!",
+                    "ja": "きいて！ こだまが おおきく なって きた！"
+                  }
+                },
+                {
+                  "en": "Hello, Echo! We love you!",
+                  "ja": "ハロー、こだまさん！ だいすきだよ！",
+                  "reply": {
+                    "en": "Listen! The echo is happier now!",
+                    "ja": "きいて！ こだまが げんきに なったよ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "That was the biggest echo ever!",
+            "ja": "いままでで いちばん おおきな こだま だったね！"
+          }
         }
       },
       "recap": {
@@ -13263,12 +16841,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、だれかに Thank you for ～ing. / You're the best ～. で おれいを いおう",
-          "starterEn": "Hi! I'm Haru. The echo is happy again! Let's say thank you. What do you want to tell the echo?",
+          "starterEn": "The echo is happy again! Let's say thank you. What do you want to tell the echo?",
           "targetExpressions": [
             "Thank you for ～ing.",
             "You're the best friend.",
             "We'll come back again."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "The echo is happy again! Let's say thank you. What do you want to tell the echo?",
+                "ja": "こだまが また げんきに なった！ ありがとうを いおう。こだまに なんて いいたい？"
+              },
+              "answers": [
+                {
+                  "en": "Thank you for playing with us!",
+                  "ja": "いっしょに あそんで くれて ありがとう！",
+                  "reply": {
+                    "en": "Listen! The echo said it back!",
+                    "ja": "きいて！ こだまが いいかえしたよ！"
+                  }
+                },
+                {
+                  "en": "Thank you for helping us, Echo!",
+                  "ja": "たすけて くれて ありがとう、こだまさん！",
+                  "reply": {
+                    "en": "Listen! It sounds so happy!",
+                    "ja": "きいて！ すごく うれしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "The echo is our best friend now. What else can you say?",
+                "ja": "こだまは もう ぼくたちの なかよしだね。ほかに なんて いえる？"
+              },
+              "answers": [
+                {
+                  "en": "You're the best friend ever!",
+                  "ja": "きみは さいこうの ともだち！",
+                  "reply": {
+                    "en": "Yes! The echo heard you!",
+                    "ja": "そう！ こだまに きこえたよ！"
+                  }
+                },
+                {
+                  "en": "Thank you for being our friend!",
+                  "ja": "ともだちに なって くれて ありがとう！",
+                  "reply": {
+                    "en": "Listen! It's singing!",
+                    "ja": "きいて！ うたってる！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! The echo gave us a present. It's a shiny stone!",
+                "ja": "みて！ こだまが プレゼントを くれたよ。ピカピカの いし！"
+              },
+              "answers": [
+                {
+                  "en": "Thank you for the stone!",
+                  "ja": "いしを ありがとう！",
+                  "reply": {
+                    "en": "It's so pretty!",
+                    "ja": "すごく きれい！"
+                  }
+                },
+                {
+                  "en": "Wow! Thank you so much!",
+                  "ja": "わあ！ ほんとうに ありがとう！",
+                  "reply": {
+                    "en": "It's sparkling!",
+                    "ja": "キラキラ してる！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "It's time to go. What can we say to the echo?",
+                "ja": "もう いく じかんだ。こだまに なんて いおうか？"
+              },
+              "answers": [
+                {
+                  "en": "We'll come back again!",
+                  "ja": "また くるね！",
+                  "reply": {
+                    "en": "Yes! We promise!",
+                    "ja": "うん！ やくそく！"
+                  }
+                },
+                {
+                  "en": "See you soon, Echo!",
+                  "ja": "またね、こだまさん！",
+                  "reply": {
+                    "en": "The echo says, \"Come back soon!\"",
+                    "ja": "こだまが「また きてね！」って いってる！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I'll miss the echo. How do you feel?",
+                "ja": "こだまと はなれるの、さびしいな。きみは どんな きもち？"
+              },
+              "answers": [
+                {
+                  "en": "I'm a little sad.",
+                  "ja": "ちょっと さびしい。",
+                  "reply": {
+                    "en": "Me too. But we'll come back!",
+                    "ja": "ぼくも。でも また くるもんね！"
+                  }
+                },
+                {
+                  "en": "I'm happy! The echo is happy now.",
+                  "ja": "うれしい！ こだまが げんきに なったから。",
+                  "reply": {
+                    "en": "Yes! That makes me happy, too!",
+                    "ja": "そう！ ぼくも うれしいよ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Goodbye, Echo! You're the best!",
+            "ja": "さようなら、こだま！ きみは さいこう！"
+          }
         }
       },
       "recap": {
@@ -13776,12 +17483,157 @@
         ],
         "aiTask": {
           "goalJa": "リコと、すきな ばしょを This is the most ～ place. You can ～ here. で しょうかい しよう。ほんとうの なまえは いわなくて OK",
-          "starterEn": "Hi! I'm Riko. I'm writing a guidebook. What's your favorite place? What can people do there?",
+          "starterEn": "I'm writing a guidebook for the valley. What's your favorite place?",
           "targetExpressions": [
             "This is the most ～ place in ～.",
             "You can ～ here.",
             "It's ～er in the morning."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "I'm writing a guidebook for the valley. What's your favorite place?",
+                "ja": "たにの ガイドブックを かいて いるの。きみの すきな ばしょは どこ？"
+              },
+              "answers": [
+                {
+                  "en": "My favorite place is the flower field.",
+                  "ja": "わたしの すきな ばしょは はなばたけ。",
+                  "reply": {
+                    "en": "The flower field! So pretty!",
+                    "ja": "はなばたけ！ すごく きれいだよね！"
+                  }
+                },
+                {
+                  "en": "I like the river the best.",
+                  "ja": "かわが いちばん すき。",
+                  "reply": {
+                    "en": "The river! Good choice!",
+                    "ja": "かわ！ いい えらびかた！"
+                  }
+                },
+                {
+                  "en": "I like the bird hut.",
+                  "ja": "とりの かんさつごやが すき。",
+                  "reply": {
+                    "en": "The bird hut! So peaceful!",
+                    "ja": "かんさつごや！ とても おだやかだよね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How can we tell people about it?",
+                "ja": "みんなに どうやって しょうかい しようか？"
+              },
+              "answers": [
+                {
+                  "en": "This is the most beautiful place in the valley.",
+                  "ja": "ここは たにで いちばん きれいな ばしょです。",
+                  "reply": {
+                    "en": "Perfect! I'll write that!",
+                    "ja": "ばっちり！ それを かくね！"
+                  }
+                },
+                {
+                  "en": "This is the most fun place in the valley.",
+                  "ja": "ここは たにで いちばん たのしい ばしょです。",
+                  "reply": {
+                    "en": "Great! I'll write that down!",
+                    "ja": "いいね！ それを かいて おくね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What can people do there?",
+                "ja": "そこで なにが できる？"
+              },
+              "answers": [
+                {
+                  "en": "You can see pretty flowers here.",
+                  "ja": "ここでは きれいな はなが みられます。",
+                  "reply": {
+                    "en": "Nice! Everyone loves flowers!",
+                    "ja": "いいね！ みんな はなが だいすき！"
+                  }
+                },
+                {
+                  "en": "You can see the biggest rock here!",
+                  "ja": "ここでは いちばん おおきな いわが みられます！",
+                  "reply": {
+                    "en": "Wow! People will love it!",
+                    "ja": "わあ！ みんな よろこぶよ！"
+                  }
+                },
+                {
+                  "en": "You can 〇〇 here.",
+                  "ja": "ここでは 〇〇 が できます。",
+                  "reply": {
+                    "en": "Great idea!",
+                    "ja": "いい かんがえ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "When is the best time to go?",
+                "ja": "いつ いくのが いちばん いい？"
+              },
+              "answers": [
+                {
+                  "en": "It's quieter in the morning.",
+                  "ja": "あさの ほうが しずかです。",
+                  "reply": {
+                    "en": "Good tip! Morning is nice!",
+                    "ja": "いい アドバイス！ あさって いいよね！"
+                  }
+                },
+                {
+                  "en": "It's cooler in the morning.",
+                  "ja": "あさの ほうが すずしいです。",
+                  "reply": {
+                    "en": "Good tip! Let's go early!",
+                    "ja": "いい アドバイス！ はやく いこう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's draw a picture for the page! What should we draw?",
+                "ja": "ページに えを かこう！ なにを かこうか？"
+              },
+              "answers": [
+                {
+                  "en": "Let's draw the flowers!",
+                  "ja": "はなを かこう！",
+                  "reply": {
+                    "en": "Yes! Lots of colors!",
+                    "ja": "うん！ いろが いっぱい！"
+                  }
+                },
+                {
+                  "en": "Let's draw the echo bird!",
+                  "ja": "こだまの とりを かこう！",
+                  "reply": {
+                    "en": "Cute! Visitors will smile!",
+                    "ja": "かわいい！ くる ひとが にっこり するね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "More visitors will come to the valley now!",
+            "ja": "これで たにに くる ひとが ふえるね！"
+          }
         }
       },
       "recap": {
@@ -14279,13 +18131,166 @@
         ],
         "aiTask": {
           "goalJa": "キコと、ハイキングで みた ものを taller / the tallest / more / better / as ～ as で くらべて はなそう",
-          "starterEn": "Hi! I'm Kiko. What a beautiful hike! Look at the mountains and the lake. What is the most beautiful thing you can see?",
+          "starterEn": "What a beautiful hike! Look at the mountains. Which one is the tallest?",
           "targetExpressions": [
             "the tallest",
             "as ～ as",
             "better than",
             "more beautiful"
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "What a beautiful hike! Look at the mountains. Which one is the tallest?",
+                "ja": "きれいな ハイキングだね！ やまを みて。どれが いちばん たかい？"
+              },
+              "answers": [
+                {
+                  "en": "That big one is the tallest!",
+                  "ja": "あの おおきな やまが いちばん たかい！",
+                  "reply": {
+                    "en": "Yes! It has snow on top!",
+                    "ja": "そう！ てっぺんに ゆきが あるね！"
+                  }
+                },
+                {
+                  "en": "The one with snow is the tallest.",
+                  "ja": "ゆきの ある やまが いちばん たかい。",
+                  "reply": {
+                    "en": "Yes! It touches the clouds!",
+                    "ja": "そう！ くもに とどいてる！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now look at the lake. What color is it?",
+                "ja": "こんどは みずうみを みて。なにいろ？"
+              },
+              "answers": [
+                {
+                  "en": "It's blue. It's as blue as the sky!",
+                  "ja": "あお。そらと おなじくらい あおい！",
+                  "reply": {
+                    "en": "Yes! So pretty!",
+                    "ja": "そう！ すごく きれい！"
+                  }
+                },
+                {
+                  "en": "It's green and blue!",
+                  "ja": "みどりと あお！",
+                  "reply": {
+                    "en": "Yes! It's sparkling!",
+                    "ja": "そう！ キラキラ してる！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Which path is better, the river path or the forest path?",
+                "ja": "かわの みちと もりの みち、どっちが いい？"
+              },
+              "answers": [
+                {
+                  "en": "I like the river path better. It's more beautiful.",
+                  "ja": "かわの みちの ほうが すき。もっと きれい だから。",
+                  "reply": {
+                    "en": "Me too! I love the water sounds!",
+                    "ja": "わたしも！ みずの おとが だいすき！"
+                  }
+                },
+                {
+                  "en": "The forest path is better than the river path.",
+                  "ja": "もりの みちの ほうが かわの みちより いい。",
+                  "reply": {
+                    "en": "OK! The trees are so pretty!",
+                    "ja": "そっか！ きが すごく きれいだもんね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's eat lunch by the lake! How is your sandwich?",
+                "ja": "みずうみの そばで おひるに しよう！ サンドイッチは どう？"
+              },
+              "answers": [
+                {
+                  "en": "It's better than my lunch at home!",
+                  "ja": "いえの おひるより おいしい！",
+                  "reply": {
+                    "en": "Ha ha! Food is yummy outside!",
+                    "ja": "あはは！ そとで たべると おいしいよね！"
+                  }
+                },
+                {
+                  "en": "It's as big as my face!",
+                  "ja": "わたしの かおと おなじくらい おおきい！",
+                  "reply": {
+                    "en": "Ha ha! A giant sandwich!",
+                    "ja": "あはは！ きょだい サンドイッチ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me!",
+                "ja": "こんどは きみが きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "What was the most beautiful thing today?",
+                  "ja": "きょう いちばん きれいだった ものは なに？",
+                  "reply": {
+                    "en": "The lake! It's so clear!",
+                    "ja": "みずうみ！ すごく すきとおってるの！"
+                  }
+                },
+                {
+                  "en": "Kiko, what was your favorite thing today?",
+                  "ja": "キコ、きょう いちばん すきだった ものは なに？",
+                  "reply": {
+                    "en": "The tall mountain! It's the tallest in the valley!",
+                    "ja": "たかい やま！ たにで いちばん たかいの！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I'll miss the valley. What did you like the best?",
+                "ja": "たにと おわかれ するの、さびしいな。きみは なにが いちばん よかった？"
+              },
+              "answers": [
+                {
+                  "en": "I liked the echo the best!",
+                  "ja": "こだまが いちばん よかった！",
+                  "reply": {
+                    "en": "Me too! The echo is our friend!",
+                    "ja": "わたしも！ こだまは ともだちだもんね！"
+                  }
+                },
+                {
+                  "en": "The flower field! It's more beautiful than a picture!",
+                  "ja": "はなばたけ！ えよりも きれい！",
+                  "reply": {
+                    "en": "Yes! So colorful!",
+                    "ja": "そう！ すごく カラフル！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Today is my favorite day in the valley!",
+            "ja": "きょうは たにで いちばん すきな 1にち！"
+          }
         }
       },
       "recap": {
@@ -14790,13 +18795,166 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと、ワールド18 で ならった くらべる いいかたで、すきな ばしょや どうぶつを 発表しよう。ほんとうの なまえは いわなくて OK",
-          "starterEn": "Hi! I'm Birimo. Welcome to the comparison show! Tell me about your favorite place or animal. Why do you like it the best?",
+          "starterEn": "Welcome to the comparison show! What's your favorite place in the valley?",
           "targetExpressions": [
             "the most wonderful",
             "I like ～ the best because ～.",
             "～er than",
             "as ～ as"
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Welcome to the comparison show! What's your favorite place in the valley?",
+                "ja": "くらべっこショーへ ようこそ！ たにで すきな ばしょは どこ？"
+              },
+              "answers": [
+                {
+                  "en": "I like the river the best because it's long.",
+                  "ja": "かわが いちばん すき。ながい から。",
+                  "reply": {
+                    "en": "Great reason! It's the longest river!",
+                    "ja": "いい りゆう！ いちばん ながい かわだもんね！"
+                  }
+                },
+                {
+                  "en": "I like the flower field the best because it's pretty.",
+                  "ja": "はなばたけが いちばん すき。きれい だから。",
+                  "reply": {
+                    "en": "Yes! So many colors!",
+                    "ja": "そう！ いろが いっぱい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now tell me about your favorite animal!",
+                "ja": "こんどは すきな どうぶつの ことを おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "I like cheetahs the best because they're faster than horses!",
+                  "ja": "チーターが いちばん すき。うまより はやい から！",
+                  "reply": {
+                    "en": "Zoom! Cheetahs are so fast!",
+                    "ja": "ビューン！ チーターって すごく はやいね！"
+                  }
+                },
+                {
+                  "en": "I like giraffes the best because they're taller than elephants!",
+                  "ja": "キリンが いちばん すき。ゾウより せが たかい から！",
+                  "reply": {
+                    "en": "Wow! Giraffes are super tall!",
+                    "ja": "わあ！ キリンって すごく せが たかいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Can you compare yourself with an animal?",
+                "ja": "じぶんと どうぶつを くらべられる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! I'm not as fast as a horse.",
+                  "ja": "いいよ！ わたしは うまほど はやく ない。",
+                  "reply": {
+                    "en": "Me neither! But I can fly!",
+                    "ja": "ぼくも！ でも ぼくは とべるよ！"
+                  }
+                },
+                {
+                  "en": "Yes! I'm taller than a cat.",
+                  "ja": "うん！ わたしは ネコより せが たかい。",
+                  "reply": {
+                    "en": "Ha ha! Yes, you are!",
+                    "ja": "あはは！ そうだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now ask me about my favorite place!",
+                "ja": "こんどは ぼくの すきな ばしょを きいて！"
+              },
+              "answers": [
+                {
+                  "en": "What's your favorite place?",
+                  "ja": "すきな ばしょは どこ？",
+                  "reply": {
+                    "en": "I like the bird hut the best! The birds sing so beautifully.",
+                    "ja": "ぼくは かんさつごやが いちばん すき！ とりが とても きれいに うたうんだ。"
+                  }
+                },
+                {
+                  "en": "Birimo, what's your favorite place?",
+                  "ja": "ビリモ、すきな ばしょは どこ？",
+                  "reply": {
+                    "en": "The bird hut! It's quieter than the river!",
+                    "ja": "かんさつごや！ かわより しずか なんだ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What do you think of Echo Valley?",
+                "ja": "こだまの たにの こと、どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "Echo Valley is the most wonderful place!",
+                  "ja": "こだまの たには いちばん すてきな ばしょ！",
+                  "reply": {
+                    "en": "I think so, too!",
+                    "ja": "ぼくも そう おもう！"
+                  }
+                },
+                {
+                  "en": "It's the most wonderful valley ever!",
+                  "ja": "いままでで いちばん すてきな たに！",
+                  "reply": {
+                    "en": "Yes! I love it here!",
+                    "ja": "うん！ ここ だいすき！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Thanks for your great show! What do you want to say to the echo?",
+                "ja": "すてきな はっぴょう ありがとう！ こだまに なんて いいたい？"
+              },
+              "answers": [
+                {
+                  "en": "Thank you, Echo! You're the best!",
+                  "ja": "ありがとう、こだまさん！ きみは さいこう！",
+                  "reply": {
+                    "en": "Listen! It's saying thank you, too!",
+                    "ja": "きいて！ こだまも ありがとうって いってる！"
+                  }
+                },
+                {
+                  "en": "We'll come back again!",
+                  "ja": "また くるね！",
+                  "reply": {
+                    "en": "Yes! We promise!",
+                    "ja": "うん！ やくそく！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a wonderful comparison show! Thank you!",
+            "ja": "すてきな くらべっこショー だったね！ ありがとう！"
+          }
         }
       },
       "recap": {
