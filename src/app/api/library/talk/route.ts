@@ -34,5 +34,5 @@ export const POST = withApi("library-talk", async (req) => {
     console.error("[api:library-talk] could not check unlock; using scripted reply", e);
   }
   const r = verified ? await converse(args).catch(() => scriptedReply(args)) : scriptedReply(args);
-  return jsonOk({ success: true, ...r } satisfies ConversationResponse);
+  return jsonOk({ success: true, ...r, suggestionsJa: r.suggestionsJa ?? [] } satisfies ConversationResponse);
 });

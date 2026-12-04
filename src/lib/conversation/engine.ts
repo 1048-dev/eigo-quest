@@ -9,9 +9,17 @@
  * - 子どもの名前などの個人情報は くりかえさない（オウム返ししない）。
  */
 import type { LessonConversation } from "@/lib/domain/types";
-import { CLOSING_DEFAULT, NAME_SLOT, buildRolePlay, splitPairedTarget, type RolePlay } from "./roleplay";
+import { CLOSING_DEFAULT, NAME_SLOT, OTHER_DEFAULT, buildRolePlay, splitPairedTarget, type RolePlay, type RolePlayLine } from "./roleplay";
 
 export const MAX_CONVERSATION_TURNS = 6;
+/** run20: ロールプレイ台本（4〜6 ターン）の ときの さいだい（だまった ときの お手本の ぶん 2 ターン よゆう） */
+export const MAX_ROLEPLAY_TURNS = 8;
+
+/** その かいわの さいだい ターン（ロールプレイ台本が あれば ターン数 + 2、なければ 6） */
+export function conversationMaxTurns(conv: LessonConversation | null | undefined): number {
+  const n = conv?.rolePlay?.turns.length ?? 0;
+  return n > 0 ? Math.min(MAX_ROLEPLAY_TURNS, Math.max(MAX_CONVERSATION_TURNS, n + 2)) : MAX_CONVERSATION_TURNS;
+}
 
 export type ConversationCharacter = "haru" | "riko" | "kiko" | "birimo";
 export const CONVERSATION_CHARACTERS: readonly ConversationCharacter[] = ["haru", "riko", "kiko", "birimo"];
@@ -32,6 +40,8 @@ export function pickConversationPartner(lessonNo: number, conv: LessonConversati
   const n = Number.isInteger(lessonNo) && lessonNo > 0 ? lessonNo : 1;
   const turn = CONVERSATION_CHARACTERS[(n - 1) % CONVERSATION_CHARACTERS.length];
   if (!conv) return turn;
+  // run20 B: ロールプレイ台本が あれば その 相手
+  if (conv.rolePlay?.partner) return conv.rolePlay.partner;
   const starter = conv.aiTask?.starterEn ?? "";
   const self = /\bI'?m ([A-Z][a-z]+)\b/.exec(starter);
   const selfChar = self ? byName(self[1]) : undefined;
@@ -61,6 +71,8 @@ export interface ConversationReply {
   replyJa: string;
   /** 子どもが つぎに 言えそうな ことば（タップで えらべる） */
   suggestions: string[];
+  /** run20: suggestions の 日本語（ロールプレイ台本の とき だけ） */
+  suggestionsJa?: string[];
   /** 子どもの ことばに 目標表現が入っていた */
   usedTarget: boolean;
   /** これで かいわ おしまい */
@@ -303,6 +315,52 @@ export function matchesChildLine(text: string, options: string[], targets: strin
   });
 }
 
+/**
+ * run20: 子どもの ことばが どの 候補に あたるか（なければ -1）。相手の 反応（reply）を えらぶのに つかう。
+ *  - 「I like 〇〇.」を そのまま タップ → その 候補
+ *  - ふつうの 候補: 内容語の 半分 いじょうが あい、ほかの 候補と ちがう ことば（red / blue）が 1つ いじょう あう
+ *  - それが なければ 〇〇 の 候補（〇〇 の まえの ことば ＋ なにか）
+ */
+export function matchedOptionIndex(text: string, options: string[]): number {
+  const t = text.trim();
+  if (t.includes(NAME_SLOT)) return options.findIndex((o) => o.trim() === t);
+  const said = normalizeWords(t);
+  const saidContent = new Set(contentWords(t));
+  // 〇〇 の 候補の ことば（I like 〇〇. の like）も「ほかの 候補に ある ことば」に 入れる（I like green. を I like white. に しない）
+  const contents = options.map((o) => contentWords(o.replace(NAME_SLOT, " ")));
+  let best = -1;
+  let bestScore = 0;
+  let bestHits = 0;
+  options.forEach((o, i) => {
+    if (o.includes(NAME_SLOT)) return;
+    const ow = contents[i];
+    if (ow.length === 0) {
+      const all = normalizeWords(o);
+      if (all.length > 0 && all.every((w) => said.includes(w)) && (bestScore < 1 || (bestScore === 1 && bestHits < all.length))) { best = i; bestScore = 1; bestHits = all.length; }
+      return;
+    }
+    const others = contents.filter((_, j) => j !== i);
+    const distinct = ow.filter((w) => !others.some((c) => c.includes(w)));
+    if (distinct.length > 0 && !distinct.some((w) => saidContent.has(w))) return;
+    const hits = ow.filter((w) => saidContent.has(w)).length;
+    const score = hits / ow.length;
+    // おなじ わりあいなら あった ことばが おおい ほう（"How are you?" より "How are you, Riko?"）
+    if (score >= 0.5 && (score > bestScore || (score === bestScore && hits > bestHits))) { best = i; bestScore = score; bestHits = hits; }
+  });
+  if (best >= 0) return best;
+  const hasPrefix = (pre: string[]) => {
+    if (pre.length === 0) return false;
+    for (let i = 0; i + pre.length < said.length; i++) if (pre.every((w, j) => said[i + j] === w)) return true;
+    return false;
+  };
+  const prefixes = options.map((o) => (o.includes(NAME_SLOT) ? normalizeWords(o.split(NAME_SLOT)[0] ?? "") : null));
+  // まず 〇〇 の まえが ぜんぶ あう 候補（「Hi! I'm Ken.」→「Hi! I'm 〇〇.」）
+  const full = prefixes.findIndex((p) => p !== null && hasPrefix(p));
+  if (full >= 0) return full;
+  // つぎに はじめの あいさつを のぞいて（「I'm Ken.」→「Hello! I'm 〇〇.」）
+  return prefixes.findIndex((p) => p !== null && hasPrefix(p.filter((w, k) => !(k < p.length - 1 && /^(hello|hi|hey|oh|ok|okay|yes|well)$/.test(w)))));
+}
+
 export interface RolePlayProgress {
   /** いま 子どもが こたえる ステップ */
   step: number;
@@ -314,8 +372,16 @@ type TurnOutcome = "match" | "off" | "silent";
 function judge(rp: RolePlay, step: number, text: string, targets: string[]): TurnOutcome {
   const t = redactPersonalInfo(text ?? "").trim();
   if (normalizeWords(t).length === 0) return "silent";
-  return matchesChildLine(t, rp.steps[step]?.child ?? [], targets) ? "match" : "off";
+  const options = rp.steps[step]?.child ?? [];
+  if (rp.scripted) return matchedOptionIndex(t, options) >= 0 || usedTargets(t, targets.flatMap(splitPairedTarget)).length > 0 ? "match" : "off";
+  return matchesChildLine(t, options, targets) ? "match" : "off";
 }
+
+/**
+ * つぎの ステップへ すすむか。ロールプレイ台本（run20）は なにか いえば すすむ（候補と ちがえば やさしい ひとことで つなぐ）。
+ * だまった ときだけ 1かい お手本を 見せる。台本から くみたてた もの（run19）は 候補と ちがえば 1かい お手本。
+ */
+const advances = (rp: RolePlay, o: TurnOutcome, retried: boolean) => retried || (rp.scripted ? o !== "silent" : o === "match");
 
 /** 履歴（子どもの ことば）を ロールプレイに あてはめて、いま どこか（サーバーは 状態を もたない） */
 export function rolePlayProgress(rp: RolePlay, history: ConversationTurn[], targets: string[]): RolePlayProgress {
@@ -324,7 +390,7 @@ export function rolePlayProgress(rp: RolePlay, history: ConversationTurn[], targ
   for (const t of history) {
     if (t.role !== "child" || step >= rp.steps.length) continue;
     const o = judge(rp, step, t.text, targets);
-    if (o === "match" || retried) { step++; retried = false; } else retried = true;
+    if (advances(rp, o, retried)) { step++; retried = false; } else retried = true;
   }
   return { step, retried };
 }
@@ -366,7 +432,8 @@ const joinJa = (a: string | null, b: string) => (a ? `${REACT_JA[a] ?? ""} ${b}`
 
 export function scriptedReply(input: ScriptedInput): ConversationReply {
   const { conversation: conv, history } = input;
-  const maxTurns = Math.max(1, Math.min(MAX_CONVERSATION_TURNS, input.maxTurns ?? MAX_CONVERSATION_TURNS));
+  const cap = conv.rolePlay ? MAX_ROLEPLAY_TURNS : MAX_CONVERSATION_TURNS;
+  const maxTurns = Math.max(1, Math.min(cap, input.maxTurns ?? conversationMaxTurns(conv)));
   const childText = redactPersonalInfo(input.childText ?? "").trim();
   const turn = history.filter((t) => t.role === "child").length + 1;
   const targets = conv.aiTask.targetExpressions;
@@ -374,9 +441,11 @@ export function scriptedReply(input: ScriptedInput): ConversationReply {
   const rp = buildRolePlay(input.lessonNo ?? 0, conv, input.character);
   const { step, retried } = rolePlayProgress(rp, history, targets);
   const outcome = step < rp.steps.length ? judge(rp, step, childText, targets) : "match";
-  const advance = outcome === "match" || retried;
+  const advance = step >= rp.steps.length || advances(rp, outcome, retried);
   const nextStep = advance ? step + 1 : step;
   const base = { usedTarget, turn, maxTurns, source: "script" as const };
+
+  if (rp.scripted) return scriptedRolePlayReply(rp, step, outcome, advance, childText, base);
 
   // おわり（さいだい ターン・ロールプレイの さいご）
   if (turn >= maxTurns || (advance && nextStep >= rp.steps.length)) {
@@ -401,6 +470,40 @@ export function scriptedReply(input: ScriptedInput): ConversationReply {
   const line = outcome === "match" ? next.partner : withoutLeadingPraise(next.partner);
   const r = reactionTo(childText, outcome === "match", line.en, turn);
   return { ...base, replyEn: joinLine(r, line.en), replyJa: joinJa(r, line.ja), suggestions: next.child, done: false };
+}
+
+/**
+ * run20 B: ロールプレイ台本（conversation.rolePlay）の 返事。
+ *  - 候補に あたった → その 候補の reply（相手の 反応）＋ つぎの ターンの 相手の セリフ
+ *  - ちがう ことを いった → その ターンの other（やさしい ひとこと）＋ つぎの セリフ
+ *  - だまった → 1かいだけ お手本（2かいめは つぎへ）
+ *  - さいごの ターンの あと・さいだい ターン → 反応 ＋ closing
+ */
+function scriptedRolePlayReply(
+  rp: RolePlay, step: number, outcome: TurnOutcome, advance: boolean, childText: string,
+  base: { usedTarget: boolean; turn: number; maxTurns: number; source: "script" },
+): ConversationReply {
+  const cur = rp.steps[step];
+  const join = (a: RolePlayLine | null, b: RolePlayLine): RolePlayLine => (a ? { en: `${a.en} ${b.en}`, ja: `${a.ja} ${b.ja}`.trim() } : b);
+  if (cur && !advance) {
+    const model = cur.child[0] ?? "Hello!";
+    const opts = { suggestions: cur.child, suggestionsJa: cur.childJa, done: false };
+    if (model.includes(NAME_SLOT)) return { ...base, ...opts, replyEn: `${ENCOURAGE.en} ${ASK_NAME.en}`, replyJa: `${ENCOURAGE.ja} ${ASK_NAME.ja}` };
+    return { ...base, ...opts, replyEn: `${ENCOURAGE.en} Say, "${model}"`, replyJa: `${ENCOURAGE.ja}「${model}」` };
+  }
+  let reaction: RolePlayLine | null = null;
+  if (cur && outcome !== "silent") {
+    const idx = matchedOptionIndex(childText, cur.child);
+    reaction = idx >= 0 && cur.replies?.[idx] ? cur.replies[idx] : cur.other ?? OTHER_DEFAULT;
+  }
+  const nextStep = step + 1;
+  if (nextStep >= rp.steps.length || base.turn >= base.maxTurns) {
+    const line = join(reaction, rp.closing);
+    return { ...base, replyEn: line.en, replyJa: line.ja, suggestions: [], done: true };
+  }
+  const next = rp.steps[nextStep];
+  const line = join(reaction, next.partner);
+  return { ...base, replyEn: line.en, replyJa: line.ja, suggestions: next.child, suggestionsJa: next.childJa, done: false };
 }
 
 /** conversation データが無いレッスン用（旧データ）。あいさつだけの短い かいわ */

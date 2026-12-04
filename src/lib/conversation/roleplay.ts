@@ -26,6 +26,12 @@ export interface RolePlayStep {
   child: string[];
   /** （作る とちゅう だけ）こうたいで 子どもが 相手の しつもんを きく ステップ */
   swap?: boolean;
+  /** run20: 台本データ（conversation.rolePlay）から 作った とき — child[i] の 日本語 */
+  childJa?: string[];
+  /** run20: child[i] を いった ときの 相手の 反応 */
+  replies?: RolePlayLine[];
+  /** run20: 候補と ちがう ことを いった ときの ひとこと */
+  other?: RolePlayLine;
 }
 
 export interface RolePlay {
@@ -36,6 +42,32 @@ export interface RolePlay {
   steps: RolePlayStep[];
   /** さいごの ひとこと */
   closing: RolePlayLine;
+  /** run20: 台本データ（conversation.rolePlay）から 作った（反応は データの reply を つかう・ちがう ことを いっても すすむ） */
+  scripted?: boolean;
+}
+
+/** run20: 候補と ちがう ことを いった ときの きまった ひとこと（ほめことば では ない） */
+export const OTHER_DEFAULT: RolePlayLine = { en: "Oh, I see!", ja: "そっか！" };
+
+/** run20 B: conversation.rolePlay（手で 書いた ロールプレイ台本）を エンジンの 形に */
+export function rolePlayFromData(conv: LessonConversation): RolePlay | null {
+  const d = conv.rolePlay;
+  if (!d || d.turns.length === 0) return null;
+  const partner = d.partner;
+  return {
+    partner,
+    partnerName: CHARACTER_NAME[partner],
+    acting: null,
+    scripted: true,
+    steps: d.turns.map((t) => ({
+      partner: { en: t.partner.en, ja: t.partner.ja },
+      child: t.answers.map((a) => a.en),
+      childJa: t.answers.map((a) => a.ja),
+      replies: t.answers.map((a) => ({ en: a.reply.en, ja: a.reply.ja })),
+      other: t.other ?? OTHER_DEFAULT,
+    })),
+    closing: { en: d.closing.en, ja: d.closing.ja },
+  };
 }
 
 const MAIN = ["Haru", "Riko", "Kiko", "Birimo"] as const;
@@ -245,6 +277,9 @@ const BRIDGE_THINK: RolePlayLine = { en: "Good question! What do you think?", ja
 export const BRIDGES: readonly RolePlayLine[] = [...BRIDGE_TELLS, ...BRIDGE_ASKS, BRIDGE_THINK];
 
 export function buildRolePlay(lessonNo: number, conv: LessonConversation, character?: ConversationCharacter, maxSteps = 6): RolePlay {
+  // run20 B: 手で 書いた ロールプレイ台本が あれば それを つかう（相手も 台本の 相手）
+  const scripted = rolePlayFromData(conv);
+  if (scripted) return scripted;
   const partner = character ?? pickConversationPartner(lessonNo, conv);
   const partnerName = CHARACTER_NAME[partner];
   const starterRaw = conv.aiTask.starterEn?.trim() || `Hello! I'm ${partnerName}. Let's talk!`;

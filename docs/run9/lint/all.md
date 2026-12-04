@@ -1,9 +1,9 @@
 # English lint: all
 
-- 日付: 2026-12-03
+- 日付: 2026-12-04
 - はんい: レッスン 1〜1200 ＋ としょかん ＋ 力だめし ＋ アプリの 文字（src・worksheets。フレーズブックだけ）（`npm run english:lint --`）
-- しらべた 文字列: 162738（1675 ユニット）
-- 結果: **error 0 / warn 456 / info 270**
+- しらべた 文字列: 163380（1675 ユニット）
+- 結果: **error 0 / warn 458 / info 276**
 
 ルールの いみは docs/english-style-guide.md §11。
 
@@ -13,16 +13,26 @@
 | contraction | 0 | 0 | 85 |
 | grammar-habit | 0 | 4 | 0 |
 | inconsistent-form | 0 | 15 | 0 |
-| lets-overuse | 0 | 0 | 37 |
+| lets-overuse | 0 | 0 | 43 |
 | near-duplicate | 0 | 0 | 3 |
 | please-command | 0 | 0 | 17 |
 | punctuation | 0 | 325 | 0 |
-| sentence-length | 0 | 35 | 0 |
-| stiff-phrase | 0 | 13 | 109 |
+| sentence-length | 0 | 36 | 0 |
+| stiff-phrase | 0 | 14 | 109 |
 | uk-word | 0 | 59 | 19 |
 | wasei-eigo | 0 | 2 | 0 |
 
 ## ユニットごと
+
+### L0003 — How are you?
+- **warn** stiff-phrase `conversation.rolePlay.turns[1].answers[1].reply.en` — "I'm fine, thank you" → I'm good! / Great, thanks!  
+  > I'm fine, thank you!
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0009 — Let's Count to Ten!
+- **warn** sentence-length `conversation.rolePlay.turns[2].answers[0].en` — 10 words > 8 (stage 1): "One, two, three, four, five, six, seven, eight, nine, ten!"  
+  > One, two, three, four, five, six, seven, eight, nine, ten!
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
 ### L0070 — At the Nurse's Office (Review)
 - **info** stiff-phrase `teacher.segments[12].say` — "Very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
@@ -1814,11 +1824,23 @@
 - **info** contraction `listening[17].audio[3].en` — "are not" → "aren't"?
 - **info** contraction `listening[20].audio[1].en` — "it is" → "it's"?
 
-### L0024 — Let's Play!
+### L0011 — Head, Shoulders, Knees and Toes
 - **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
-### L0025 — Family Day at the Park (Review)
+### L0020 — Picnic Day (Review)
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L0021 — How's the Weather?
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0022 — Put On Your Hat!
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0024 — Let's Play!
+- **info** lets-overuse `(lesson)` — 10 "Let's" in one lesson (aim ≤ 3)
+
+### L0025 — Family Day at the Park (Review)
+- **info** lets-overuse `(lesson)` — 7 "Let's" in one lesson (aim ≤ 3)
 
 ### L0032 — Let's Be Friends!
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
@@ -1919,7 +1941,7 @@
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ## 書きかたの ゆれ（はんい ぜんたい）
-- "thank you" ×12 (L0010, L0019, L0028, …) vs "thank-you" ×1 (L0569)
+- "thank you" ×15 (L0007, L0010, L0019, …) vs "thank-you" ×1 (L0569)
 - "beep, beep" ×1 (L0104) vs "beep beep" ×1 (L0498)
 - "say thank you and bow" ×4 (L0145, L0160, L0380, …) vs "say, "Thank you!" and bow" ×1 (L0633)
 - "once upon a time" ×3 (L0174, L0654, story:s2-09) vs "once. upon. a. time" ×1 (L0778)

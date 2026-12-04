@@ -33,8 +33,10 @@ const { POST } = await import("@/app/api/conversation/route");
 const { conversationLogs } = await import("@/components/lesson/ConversationStep");
 
 const L1 = getLesson(1)!;
-const C1 = L1.conversation!;
-const C6 = getLesson(6)!.conversation!;
+// run20: L1・L6 には ロールプレイ台本（rolePlay）が ある。この ファイルは 台本が ない ときの くみたて（run19 の 道）を しらべるので はずす
+// （ロールプレイ台本の 道は tests/run20-roleplay.test.ts）
+const C1 = { ...L1.conversation!, rolePlay: undefined };
+const C6 = { ...getLesson(6)!.conversation!, rolePlay: undefined };
 
 // ---------------------------------------------------------------------------
 describe("台本エンジン: 目標表現の判定", () => {
@@ -141,7 +143,8 @@ describe("台本エンジン: 返事", () => {
         expect(r.replyEn).not.toMatch(/undefined|NaN/);
       }
     }
-  });
+    // run20: 1,200 レッスン × 6 とおり。ひとつだけなら 16 秒だが、ぜんぶの テストと いっしょだと 30 秒を こえる ことが あった
+  }, 120_000);
 
   it("目標表現を言ったら EXPRESSION 項目に SPEAKING のログ（同じ項目は1回だけ）", () => {
     const logs = conversationLogs(["Nice to meet you!", "nice to meet you"], C1.aiTask.targetExpressions, itemsOfLesson(L1));
@@ -267,7 +270,8 @@ describe("契約: ConversationRequest / ConversationResponse", () => {
     expect(ConversationRequestSchema.parse({})).toEqual({ lessonNo: 1, character: "haru", history: [], childText: "" });
     const v = ConversationRequestSchema.parse({ lessonNo: "3", history: Array.from({ length: 30 }, () => ({ role: "child", text: "hi" })), childText: "x".repeat(400) });
     expect(v.lessonNo).toBe(3);
-    expect(v.history).toHaveLength(12);
+    // run20: ロールプレイ台本は さいだい 8 ターン → 履歴は 20 まで
+    expect(v.history).toHaveLength(20);
     expect(v.childText).toHaveLength(200);
   });
 

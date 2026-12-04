@@ -346,7 +346,8 @@ export const ConversationTurnSchema = z.object({
 export const ConversationRequestSchema = z.object({
   lessonNo: z.coerce.number().int().min(1).catch(1),
   character: z.enum(["haru", "riko", "kiko", "birimo"]).catch("haru"),
-  history: safeArray(ConversationTurnSchema).transform((h) => h.slice(-12)),
+  // run20: ロールプレイ台本は さいだい 8 ターン（1 + 2×8 = 17）。履歴から いまの ターンを きめるので 20 まで のこす
+  history: safeArray(ConversationTurnSchema).transform((h) => h.slice(-20)),
   childText: z.string().catch("").transform((s) => s.slice(0, 200)),
 });
 export type ConversationRequest = z.input<typeof ConversationRequestSchema>;
@@ -355,6 +356,8 @@ export const ConversationResponseSchema = z.object({
   replyEn: str("Great job! Let's talk again!"),
   replyJa: str("よく できたね！ また おはなししよう！"),
   suggestions: safeArray(z.string()),
+  /** run20: suggestions の 日本語（ロールプレイ台本の とき） */
+  suggestionsJa: safeArray(z.string()),
   usedTarget: bool(false),
   done: bool(false),
   turn: num(0),

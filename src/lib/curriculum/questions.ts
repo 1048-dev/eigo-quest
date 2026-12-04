@@ -4,7 +4,7 @@
  */
 import type { AssessmentDef, LearningItemDef, LessonDef, MemoryState, Skill } from "@/lib/domain/types";
 import { pickArenaItems, type ArenaMode } from "@/lib/domain/arena";
-import { MAX_CONVERSATION_TURNS, pickConversationPartner } from "@/lib/conversation/engine";
+import { conversationMaxTurns, pickConversationPartner } from "@/lib/conversation/engine";
 import { teacherVideoUrl } from "@/lib/teacherVideo/manifest";
 import { getLesson, itemsInRange, itemsOfLesson } from "./index";
 import { shuffle } from "./shuffle";
@@ -898,7 +898,7 @@ export function buildLessonFlow(lesson: LessonDef, seed = lesson.lessonNo): Less
     },
     // さいごに AIキャラと かいわ（相手は レッスンごとに Haru → Riko → Kiko → Birimo。その回の 台本で 話す キャラから）。会話データのある レッスンだけ
     ...(lesson.conversation
-      ? [{ kind: "conversation" as const, minutes: 3, character: pickConversationPartner(lesson.lessonNo, lesson.conversation), maxTurns: MAX_CONVERSATION_TURNS }]
+      ? [{ kind: "conversation" as const, minutes: 3, character: pickConversationPartner(lesson.lessonNo, lesson.conversation), maxTurns: conversationMaxTurns(lesson.conversation) }]
       : []),
   ];
 }

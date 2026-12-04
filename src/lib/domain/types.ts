@@ -89,6 +89,33 @@ export interface LessonConversation {
      */
     examples?: string[];
   };
+  /** run20 B: 子どもと 相手の ロールプレイ台本（あれば 台本エンジンは これを つかう。なければ lines から くみたてる） */
+  rolePlay?: ConversationRolePlay;
+}
+
+/** run20: ロールプレイの 1つの セリフ（英語と 子ども向けの 日本語。L1〜400 は ひらがな・カタカナ だけ） */
+export interface RolePlayText { en: string; ja: string }
+
+/** run20: 子どもの こたえの 1つ（タップの 候補）。reply = この こたえを いった ときの 相手の 反応 */
+export interface RolePlayAnswer extends RolePlayText {
+  reply: RolePlayText;
+}
+
+/** run20: ロールプレイの 1ターン。相手が partner を いい、子どもが answers の どれかで こたえる */
+export interface RolePlayTurn {
+  partner: RolePlayText;
+  /** 2〜3こ。〇〇 は 子どもが じぶんの ことばを 入れる ところ（I'm 〇〇. / I like 〇〇.） */
+  answers: RolePlayAnswer[];
+  /** 候補と ちがう ことを いった ときの やさしい ひとこと（ない ときは きまった ひとこと） */
+  other?: RolePlayText;
+}
+
+export interface ConversationRolePlay {
+  /** かいわの 相手（goalJa の なまえと そろえる） */
+  partner: "haru" | "riko" | "kiko" | "birimo";
+  turns: RolePlayTurn[];
+  /** さいごの ひとこと（さいごの こたえへの 反応の あとに いう） */
+  closing: RolePlayText;
 }
 
 export interface LearningItemDef {

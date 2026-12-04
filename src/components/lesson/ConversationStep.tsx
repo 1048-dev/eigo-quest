@@ -15,7 +15,7 @@ import {
   CHARACTER_NAME, GENERIC_CONVERSATION, buildSuggestions, normalizeWords, scriptedReply, starterLine, targetStem, usedTargets,
   type ConversationCharacter, type ConversationTurn,
 } from "@/lib/conversation/engine";
-import { NAME_SLOT } from "@/lib/conversation/roleplay";
+import { NAME_SLOT, buildRolePlay } from "@/lib/conversation/roleplay";
 import { speak, stopSpeech } from "@/lib/speech/tts";
 import { isSpeechRecognitionSupported, listenForTarget } from "@/lib/speech/recognition";
 import { matchSpeech } from "@/lib/speech/speechMatch";
@@ -82,6 +82,7 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
   const [started, setStarted] = useState(initial?.started ?? false);
   const [bubbles, setBubbles] = useState<Bubble[]>(initial?.bubbles ?? []);
   const [suggestions, setSuggestions] = useState<string[]>(initial?.suggestions ?? []);
+  const [suggestionsJa, setSuggestionsJa] = useState<string[]>([]);
   const [text, setText] = useState("");
   const [busy, setBusy] = useState(initial?.busy ?? false);
   const [talking, setTalking] = useState(false);
@@ -109,9 +110,12 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
 
   const start = () => {
     const first = starterLine(conv, character, lessonNo);
+    // run20: ロールプレイ台本には 最初の ひとことと 候補の 日本語が ある
+    const rp = conv.rolePlay ? buildRolePlay(lessonNo, conv, character) : null;
     setStarted(true);
-    setBubbles([{ role: "ai", text: first }]);
+    setBubbles([{ role: "ai", text: first, ja: rp?.steps[0].partner.ja || undefined }]);
     setSuggestions(buildSuggestions(conv, [], 3, character, lessonNo));
+    setSuggestionsJa(rp?.steps[0].childJa ?? []);
     void say(first);
   };
 
@@ -128,9 +132,13 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
     const r = await apiPost(endpoint.url, ConversationResponseSchema, { ...endpoint.body, history, childText: said });
     const reply: ConversationResponse = r.ok
       ? r.data
-      : { success: true, ...scriptedReply({ conversation: conv, history, childText: said, maxTurns, character, lessonNo }) };
+      : (() => {
+          const s = scriptedReply({ conversation: conv, history, childText: said, maxTurns, character, lessonNo });
+          return { success: true, ...s, suggestionsJa: s.suggestionsJa ?? [] };
+        })();
     setBubbles((b) => [...b, { role: "ai", text: reply.replyEn, ja: reply.replyJa }]);
     setSuggestions(reply.suggestions);
+    setSuggestionsJa(reply.suggestionsJa ?? []);
     if (reply.usedTarget) setStars((s) => s + 1);
     // サーバーが done を返さなくても、さいだいターンで おわり
     const finished = reply.done || childTurns + 1 >= maxTurns;
@@ -178,7 +186,8 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
     setHeardNothing(true);
     if (tryNo < MAX_SPEAK_TRIES && opts[0]) {
       setTalking(true);
-      await speak(opts[0]);
+      // run20: 「I like 〇〇.」の 〇〇 は 読まない
+      await speak(opts[0].replace(NAME_SLOT, "").replace(/\s+([.!?,])/g, "$1"));
       if (!alive.current) return;
       setTalking(false);
       void mic(tryNo + 1);
@@ -263,11 +272,16 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
             <div>
               <p className="text-xs font-bold text-[var(--ink-2)]">こんなふうに いえるよ（タップ）</p>
               {suggestions.some((s) => s.includes(NAME_SLOT)) && (
-                <p className="text-xs text-[var(--ink-2)]">{NAME_SLOT} は きみの なまえ（ニックネームで いいよ）。{micOk ? "🎤 で なまえを いれて いってね。" : "タップしても いいよ。"}</p>
+                suggestions.some((s) => /\b(?:I'm|I am|My name is|Call me)\s+〇〇/.test(s))
+                  ? <p className="text-xs text-[var(--ink-2)]">{NAME_SLOT} は きみの なまえ（ニックネームで いいよ）。{micOk ? "🎤 で なまえを いれて いってね。" : "タップしても いいよ。"}</p>
+                  : <p className="text-xs text-[var(--ink-2)]">{NAME_SLOT} には きみの こたえを いれてね。{micOk ? "🎤 で いってね。" : "タップしても いいよ。"}</p>
               )}
               <div className="mt-1 flex flex-wrap gap-2">
-                {suggestions.map((s) => (
-                  <button key={s} className="btn bg-[var(--surface)] px-3 py-1 text-base" onClick={() => void send(s)} disabled={busy}>{s}</button>
+                {suggestions.map((s, i) => (
+                  <button key={s} className="btn flex-col bg-[var(--surface)] px-3 py-1 text-base" onClick={() => void send(s)} disabled={busy}>
+                    <span>{s}</span>
+                    {suggestionsJa[i] && <span className="block text-xs font-normal text-[var(--ink-2)]">{suggestionsJa[i]}</span>}
+                  </button>
                 ))}
               </div>
             </div>

@@ -26,7 +26,7 @@ import { unspokenItems } from "../../src/lib/teacher/listenFirst";
 import { RECAP_TIMING, buildRecapScript, introducedCharacter, recapSpeakerIssues } from "../../src/lib/recap/script";
 import { simulateConversation } from "../../src/lib/conversation/simulate";
 import {
-  CONVERSATION_CHARACTERS, GENERIC_CONVERSATION, MAX_CONVERSATION_TURNS, concreteTarget, pickConversationPartner, scriptedReply, starterLine, usedTargets,
+  CONVERSATION_CHARACTERS, GENERIC_CONVERSATION, conversationMaxTurns, concreteTarget, pickConversationPartner, scriptedReply, starterLine, usedTargets,
   type ConversationCharacter, type ConversationTurn,
 } from "../../src/lib/conversation/engine";
 import { worksheetKey } from "../../src/lib/report/storage";
@@ -461,7 +461,7 @@ export function conversationProblems(conv: LessonConversation, where: string, le
   for (const [label, say] of plans) {
     const history: ConversationTurn[] = [{ role: "ai", text: starter }];
     let done = false;
-    for (let k = 0; k < MAX_CONVERSATION_TURNS + 1 && !done; k++) {
+    for (let k = 0; k < conversationMaxTurns(conv) + 1 && !done; k++) {
       const childText = say(k);
       const r = scriptedReply({ conversation: conv, history, childText, character: char, lessonNo });
       replies++;
@@ -475,7 +475,7 @@ export function conversationProblems(conv: LessonConversation, where: string, le
       history.push({ role: "child", text: childText }, { role: "ai", text: r.replyEn });
       done = r.done;
     }
-    if (!done) out.push(`${where} ${label}: ${MAX_CONVERSATION_TURNS} 回で おわらない`);
+    if (!done) out.push(`${where} ${label}: ${conversationMaxTurns(conv)} 回で おわらない`);
   }
   return { problems: out, replies };
 }
@@ -824,9 +824,13 @@ export async function runDataChecks(opts: DataCheckOptions = {}): Promise<Sectio
   await section("conversation", async (s) => {
     let replies = 0;
     let lessons = 0;
+    let rolePlays = 0;
+    let rolePlayTurns = 0;
     for (const l of LESSONS) {
       if (!l.conversation) { s.problems.push(`L${l.lessonNo}: かいわの データが ない`); continue; }
       lessons++;
+      // run20 B: ロールプレイ台本（conversation.rolePlay）の ある レッスン（ある ものは simulateConversation が 台本の チェックを する）
+      if (l.conversation.rolePlay) { rolePlays++; rolePlayTurns += l.conversation.rolePlay.turns.length; }
       const r = conversationProblems(l.conversation, `L${l.lessonNo} かいわ`, l.lessonNo);
       s.problems.push(...r.problems);
       replies += r.replies;
@@ -840,7 +844,7 @@ export async function runDataChecks(opts: DataCheckOptions = {}): Promise<Sectio
       s.problems.push(...r.problems);
       replies += r.replies;
     }
-    s.counts = { レッスン: lessons, フリートーク: talks.length, 返事: replies };
+    s.counts = { レッスン: lessons, ロールプレイ台本: rolePlays, "台本ターン(合計)": rolePlayTurns, フリートーク: talks.length, 返事: replies };
   });
 
   await section("worksheets", (s) => {

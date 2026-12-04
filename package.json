@@ -56,7 +56,8 @@
     "phrasebook:doc": "tsx scripts/phrasebook-doc.ts",
     "phrasebook:fix": "tsx scripts/phrasebook-fix.ts",
     "tts:generate": "tsx scripts/tts-generate.ts",
-    "art:generate": "tsx scripts/art-generate.ts"
+    "art:generate": "tsx scripts/art-generate.ts",
+    "roleplay:merge": "tsx scripts/roleplay-merge.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "latest",
