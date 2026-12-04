@@ -52,7 +52,7 @@ export const WORLD_39: LessonRolePlay[] = [
       ["Because I can finish it all.", "ぜんぶ たべきれる から。", "Right! Then nothing goes to waste.", "そうね！ そう すれば なにも むだに ならないわ。"],
       ["Because I can get more later if I'm still hungry.", "まだ おなかが すいて いたら、あとで おかわり できる から。", "Exactly! Seconds are always OK.", "そのとおり！ おかわりは いつでも だいじょうぶ。"],
     ]),
-    T("Now let's switch! You're the lunch helper, and I'm a hungry kid. Can I have a smaller serving, please?", "こんどは こうたい！ きみが きゅうしょくの かかりで、わたしが おなかの すいた こ。すくなめに して もらえますか？", [
+    T("Now let's switch! You're the lunch helper, and I'm a kid in line. Can I have a smaller serving, please?", "こんどは こうたい！ きみが きゅうしょくの かかりで、わたしが ならんで いる こ。すくなめに して もらえますか？", [
       ["Sure. You can come back for more.", "いいよ。おかわりに また きてね。", "Thanks! I'll finish every bite.", "ありがとう！ ひとくちも のこさないね。"],
       ["Of course! Here you go. Enjoy your lunch.", "もちろん！ はい どうぞ。ランチを たのしんでね。", "Thanks! This is just right for me.", "ありがとう！ わたしに ちょうど いい りょうだわ。"],
     ]),
@@ -81,7 +81,7 @@ export const WORLD_39: LessonRolePlay[] = [
     ]),
     T("Now let's switch! You're Amina, and I'm a visitor. I heard your mom walked for water as a girl. How far did she walk?", "こんどは こうたい！ きみが アミナで、わたしが おきゃくさん。おかあさんは こどもの ころ、みずを くみに あるいて いたんだってね。どのくらい とおくまで あるいたの？", [
       ["She walked a long way every morning.", "まいあさ とても とおくまで あるいたの。", "Every morning? Wow, she was so strong!", "まいあさ？ わあ、とても つよい ひと だったのね！"],
-      ["Very far! She carried a heavy bucket for hours.", "とても とおく！ おもい バケツを なんじかんも はこんだの。", "A heavy bucket? That must be hard!", "おもい バケツ？ たいへん だったでしょうね！"],
+      ["Very far! She carried a heavy bucket for hours.", "とても とおく！ おもい バケツを なんじかんも はこんだの。", "A heavy bucket? That must have been hard!", "おもい バケツ？ たいへん だったでしょうね！"],
     ]),
     T("And what about now? What changed?", "それで、いまは どう？ なにが かわったの？", [
       ["Now the water is close to our homes.", "いまは みずが わたしたちの いえの ちかくに あるの。", "That's wonderful! Life must be so much easier.", "すてき！ くらしが ずっと らくに なったでしょうね。"],
@@ -103,7 +103,7 @@ export const WORLD_39: LessonRolePlay[] = [
       ["Yes. Do they want to go to school?", "うん。その こたちは がっこうに いきたいの？", "Yes, they really do! But it's hard for them.", "うん、とっても いきたいんだ！ でも むずかしいんだよ。"],
     ]),
     T("Now let's switch! You're Priya, and I'm a visitor. I want to know why some children can't go to school. Tell me!", "こんどは こうたい！ きみが プリヤで、ぼくが おきゃくさん。どうして がっこうに いけない こどもが いるのか しりたいな。おしえて！", [
-      ["Some live too far away. The walk to school takes hours.", "とおくに すみすぎて いる こが いるの。がっこうまで あるいて なんじかんも かかるんだ。", "Hours? So the bus brings the books to them!", "なんじかんも？ だから バスが ほんを とどけるんだね！"],
+      ["Some live too far away. The walk to school takes hours.", "がっこうから とおすぎる ところに すんで いる こが いるの。がっこうまで あるいて なんじかんも かかるんだ。", "Hours? So the bus brings the books to them!", "なんじかんも？ だから バスが ほんを とどけるんだね！"],
       ["Some have to help their families at home.", "いえで かぞくの てつだいを しなければ ならない こが いるの。", "That's hard. They want to learn, too.", "たいへんだね。その こたちも まなびたいのに。"],
     ]),
     T("Let's switch back! I'm Priya again. Do you think it's fair that some kids can't go to school?", "また こうたい！ ぼくは また プリヤ。がっこうに いけない こが いるのって こうへい だと おもう？", [
@@ -128,7 +128,7 @@ export const WORLD_39: LessonRolePlay[] = [
     ]),
     T("And what do the green and yellow pins show?", "それじゃあ、みどりと きいろの ピンは なにを あらわして いるの？", [
       ["Green pins show food, and yellow pins show learning.", "みどりの ピンは たべもの、きいろの ピンは まなび だよ。", "Food and learning. That's very clear!", "たべものと まなび。とても わかりやすいね！"],
-      ["Green is for food. Yellow is for school, like Priya's library bus.", "みどりは たべもの。きいろは プリヤの としょかんバス みたいな がっこうの こと だよ。", "Good! I can see the tiny bus on your map.", "いいね！ ちずの うえに ちいさな バスが みえるよ。"],
+      ["Green is for food. Yellow is for learning, like Priya's library bus.", "みどりは たべもの。きいろは まなび。プリヤの としょかんバス みたいにね。", "Good! I can see the tiny bus on your map.", "いいね！ ちずの うえに ちいさな バスが みえるよ。"],
     ]),
     T("Look at the green pins. They're everywhere! What can you say about that?", "みどりの ピンを みて。どこにでも あるね！ それに ついて なにが いえる？", [
       ["This challenge affects many countries.", "この かだいは たくさんの くにに えいきょう して いるんだ。", "Exactly! Food is a challenge all over the world.", "そのとおり！ たべものは せかいじゅうの かだい なんだ。"],
@@ -201,7 +201,7 @@ export const WORLD_39: LessonRolePlay[] = [
       ["Plastic is useful. However, it can harm the sea.", "プラスチックは べんり。でも、うみを いためる ことも あるんだ。", "Good point. You talked about both sides!", "いい ところに きが ついたね。りょうほうの めんを はなせたね！"],
       ["It's handy. It's light and cheap!", "べんりだよ。かるくて やすいもん！", "Yes! It keeps food fresh, too.", "そう！ たべものを しんせんに たもつ ことも できるよ。"],
     ]),
-    T("Look at this photo of my beach. My class did a beach clean-up last month. Ask me about it!", "ぼくの はまべの この しゃしんを みて。せんげつ クラスで かいがん そうじを したんだ。それに ついて きいて みて！", [
+    T("Look at this photo of my beach. We're all wearing gloves! My class did a beach clean-up last month. Ask me about it!", "ぼくの はまべの この しゃしんを みて。みんな てぶくろを して いるよ！ せんげつ クラスで かいがん そうじを したんだ。それに ついて きいて みて！", [
       ["What did you find on the beach?", "はまべで なにを みつけたの？", "Lots of plastic. It was everywhere!", "プラスチックが いっぱい。どこにでも あったんだ！"],
       ["Why did you wear gloves?", "どうして てぶくろを したの？", "Our teachers gave them to us. It was important!", "せんせいたちが くれたんだ。だいじな ことだったんだよ！"],
     ]),
@@ -228,7 +228,7 @@ export const WORLD_39: LessonRolePlay[] = [
       ["Thirty people said yes.", "30にんが「はい」と こたえたよ。", "Thirty out of forty. That's a lot!", "40にん ちゅう 30にん。たくさんだね！"],
       ["Thirty! And ten people said no.", "30にん！ それに 10にんが「いいえ」と こたえたよ。", "Good counting!", "よく かぞえたね！"],
     ]),
-    T("So does everyone recycle?", "じゃあ、みんな リサイクル して いるの？", [
+    T("So does everyone recycle more now?", "じゃあ、みんな まえより リサイクル して いるの？", [
       ["No. It seems that more people are recycling.", "ううん。リサイクル する ひとが ふえて いる みたい。", "Good. You didn't say everyone.", "いいね。「みんな」とは いわなかったね。"],
       ["No, not everyone. Ten people said no.", "ううん、みんなでは ないよ。10にんが「いいえ」と こたえたもの。", "Right. We have to be careful with our words.", "そうだね。ことばには きを つけないとね。"],
     ]),
@@ -237,10 +237,10 @@ export const WORLD_39: LessonRolePlay[] = [
       ["Is that a lot?", "それって おおいの？", "Not really. It's only half of the people.", "そうでも ないよ。ひとの はんぶん だけ なんだ。"],
     ]),
     T("Half of the people leave the water running. What do you think this result means?", "はんぶんの ひとが みずを だしっぱなしに して いるんだ。この けっかは どういう いみだと おもう？", [
-      ["This might mean that we can save more water.", "もっと みずを せつやく できるって いう ことかも しれない。", "Yes! Might is a nice, careful word.", "そう！「かも しれない」は ていねいで いい いいかた だね。"],
-      ["It seems that many people forget to turn off the water.", "みずを とめるのを わすれる ひとが おおい みたい。", "Good. That's a careful way to say it.", "いいね。ていねいな いいかた だよ。"],
+      ["This might mean that we can save more water.", "もっと みずを せつやく できるって いう ことかも しれない。", "Yes! Might is a nice, careful word.", "そう！「かも しれない」は いいきらない、いい いいかた だね。"],
+      ["It seems that many people forget to turn off the water.", "みずを とめるのを わすれる ひとが おおい みたい。", "Good. That's a careful way to say it.", "いいね。いいきらない いいかた だよ。"],
     ]),
-  ], ["You talked about the results so carefully. Great job!", "けっかに ついて とても ていねいに はなせたね。よく できました！"]),
+  ], ["You talked about the results so carefully. Great job!", "けっかに ついて いいきらずに、よく かんがえて はなせたね。よく できました！"]),
 
   L(1150, "riko", [
     T("Let's pretend I'm Orbit. Welcome to your presentation! I see four posters. Let's start with the first one. What's the farmer's point of view?", "わたしは オービットって ことに しよう。きみの はっぴょうへ ようこそ！ ポスターが 4まい あるわね。1まいめから はじめましょう。のうかの ひとの たちばは どう？", [
@@ -285,7 +285,7 @@ export const WORLD_39: LessonRolePlay[] = [
       ["Got it.", "わかった。", "Great! Be kind to people, but tough on ideas.", "いいわね！ ひとには やさしく、いけんには きびしくね。"],
       ["I see. That sounds fair.", "なるほど。こうへい だね。", "Yes! Everyone feels safe that way.", "そう！ そう すれば みんなが あんしん できるの。"],
     ]),
-    T("Now let's switch! You're Orbit, and I'm a new member. What's the most important rule? Why is it important?", "こんどは こうたい！ きみが オービットで、わたしが あたらしい メンバー。いちばん たいせつな ルールは なに？ どうして たいせつ なの？", [
+    T("Now let's switch! You're Orbit, and I'm a new member. Tell me one important rule. Why is it important?", "こんどは こうたい！ きみが オービットで、わたしが あたらしい メンバー。たいせつな ルールを 1つ おしえて。 どうして たいせつ なの？", [
       ["Disagree with ideas, not people. It's important because we're all friends.", "ひとでは なく、いけんに はんたい しよう。みんな ともだち だから たいせつ なんだよ。", "Got it! I'll be kind to people.", "わかった！ ひとには やさしく するね。"],
       ["Always give a reason, because that makes your opinion strong.", "かならず りゆうを いう こと。そう すれば いけんが つよく なる から。", "Got it! I'll think of good reasons.", "わかった！ いい りゆうを かんがえるね。"],
     ]),
@@ -400,7 +400,7 @@ export const WORLD_39: LessonRolePlay[] = [
     ]),
     T("My sharing fridge is at the community center. But some people have a worry. What if the food goes bad?", "ぼくの わけあい れいぞうこは こうみんかんに あるんだ。でも しんぱいして いる ひとも いるよ。たべものが わるく なったら どう する？", [
       ["Grown-ups can check it every day.", "おとなが まいにち チェック できるよ。", "That's what we do! It keeps everyone safe.", "ぼくたちも そう して いるよ！ それで みんな あんしん なんだ。"],
-      ["We can write the date on each food.", "それぞれの たべものに ひづけを かけば いいよ。", "Good idea! Then everyone knows how old it is.", "いい かんがえ！ それなら いつの ものか みんな わかるね。"],
+      ["We can write the date on all the food.", "ぜんぶの たべものに ひづけを かけば いいよ。", "Good idea! Then everyone knows how old it is.", "いい かんがえ！ それなら いつの ものか みんな わかるね。"],
     ]),
     T("Now let's pretend you're a visitor at my fridge. Do you have a worry?", "こんどは きみが ぼくの れいぞうこに きた おきゃくさんって ことに しよう。なにか しんぱいな ことは ある？", [
       ["Yes. What if the food goes bad?", "うん。たべものが わるく なったら どう するの？", "Don't worry! Grown-ups look at the food every morning.", "だいじょうぶ！ まいあさ おとなが たべものを みて いるよ。"],
@@ -429,7 +429,7 @@ export const WORLD_39: LessonRolePlay[] = [
       ["What would happen if everyone unplugged their chargers?", "もし みんなが じゅうでんきを コンセントから ぬいたら どう なる？", "Good question! Chargers use a little energy even when no phone is on them.", "いい しつもん！ じゅうでんきは でんわを つないで いなくても すこし エネルギーを つかうんだ。"],
       ["What would happen if everyone walked to school?", "もし みんなが あるいて がっこうに いったら どう なる？", "We would have cleaner air!", "くうきが きれいに なるね！"],
     ]),
-    T("So, what would happen if everyone unplugged their chargers?", "それで、もし みんなが じゅうでんきを ぬいたら どう なる？", [
+    T("Now you tell me. What would happen if everyone unplugged their chargers?", "こんどは きみが おしえて。もし みんなが じゅうでんきを ぬいたら どう なる？", [
       ["We would save even more energy!", "もっと たくさん エネルギーを せつやく できるよ！", "Yes! Small things add up.", "そう！ ちいさな ことが つみかさなるんだ。"],
       ["If everyone did it, we would use less electricity.", "もし みんなが やったら、でんきを つかう りょうが へるよ。", "That's right! Every plug counts.", "そのとおり！ プラグ 1つ 1つが たいせつ なんだ。"],
     ]),
@@ -445,13 +445,13 @@ export const WORLD_39: LessonRolePlay[] = [
       ["You can turn off the tap when you brush your teeth.", "はを みがく ときに じゃぐちを しめれば いいよ。", "That's easy! I'll try it tonight.", "かんたん だね！ こんや やって みる。"],
       ["You can bring your own water bottle.", "じぶんの すいとうを もって いけば いいよ。", "Good idea! I already have one.", "いい かんがえ！ もう もって いるよ。"],
     ]),
-    T("Now let's switch! You're Liam, and I'm a friend. Ask me for an idea!", "こんどは こうたい！ きみが リアムで、わたしが ともだち。アイデアを きいて みて！", [
+    T("Now let's switch! You're Liam, and I'm a friend. Ask me a question!", "こんどは こうたい！ きみが リアムで、わたしが ともだち。しつもん して みて！", [
       ["What can I do?", "わたしに なにが できる？", "You can use scrap paper for notes.", "メモには うらがみを つかえるよ。"],
       ["Do small things really help?", "ちいさな ことって ほんとうに やくに たつの？", "Of course! Every little bit counts.", "もちろん！ どんなに ちいさくても たいせつ なんだよ。"],
     ]),
     T("Let's switch back! I'm Liam again. But do small things really help?", "また こうたい！ わたしは また リアム。でも ちいさな ことって ほんとうに やくに たつの？", [
       ["Yes, they add up.", "うん、つみかさなるんだよ。", "They add up? Oh, I see!", "つみかさなる？ あっ、なるほど！"],
-      ["Yes! If our whole class does it, that's twenty taps.", "うん！ クラス みんなで やれば、じゃぐち 20こぶん だよ。", "Twenty taps! That's a lot of water.", "じゃぐち 20こぶん！ たくさんの みずだね。"],
+      ["Yes! If our whole class turns off the tap, that's twenty taps.", "うん！ クラス みんなで じゃぐちを しめれば、じゃぐち 20こぶん だよ。", "Twenty taps! That's a lot of water.", "じゃぐち 20こぶん！ たくさんの みずだね。"],
     ]),
     T("So what's one small thing you'll do this week?", "それじゃあ、こんしゅう きみが する ちいさな ことを 1つ おしえて。", [
       ["I'll turn off the tap when I brush my teeth.", "はを みがく ときに じゃぐちを しめるよ。", "Great! Your tap will save so much water.", "いいね！ たくさんの みずが せつやく できるよ。"],
@@ -543,7 +543,7 @@ export const WORLD_39: LessonRolePlay[] = [
       ["Hello, everyone! Thank you for coming from every corner of the world.", "みなさん、こんにちは！ せかいの すみずみから きて くれて ありがとう。", "What a warm welcome!", "なんて あたたかい あいさつ！"],
     ]),
     T("Why is food waste an important topic?", "どうして たべものの むだは たいせつな テーマ なの？", [
-      ["Because about one third of food is wasted.", "たべものの およそ 3ぶんの 1が むだに なって いる から。", "That's a big number. People will remember it.", "おおきな かずね。みんな おぼえて いるわ。"],
+      ["Because about one third of food is wasted.", "たべものの およそ 3ぶんの 1が むだに なって いる から。", "That's a big number. People will remember it.", "おおきな かずね。みんな おぼえて くれるわ。"],
       ["Because many people don't have enough food.", "じゅうぶんな たべものが ない ひとが たくさん いる から。", "That's true. Sharing can help.", "そうね。わけあう ことが たすけに なるわ。"],
     ]),
     T("Now let's switch! You're Orbit, and I'm the speaker. Ask me if I'm ready!", "こんどは こうたい！ きみが オービットで、わたしが はなす ひと。じゅんびが できたか きいて みて！", [
@@ -551,7 +551,7 @@ export const WORLD_39: LessonRolePlay[] = [
       ["How are you feeling?", "いまの きもちは どう？", "A little nervous, but I'm OK.", "ちょっと きんちょう して いるけど、だいじょうぶ。"],
     ]),
     T("Now you're a delegate, and I'm the host. I'll say, Thank you for coming from every corner of the world. How will you answer?", "こんどは きみが だいひょうで、わたしが しゅさいしゃ。わたしが「せかいの すみずみから きて くれて ありがとう」って いうわね。きみは なんて こたえる？", [
-      ["It's our pleasure.", "こちらこそ、よろこんで。", "Wonderful! Have a seat, everyone.", "すてき！ みなさん、すわって ください。"],
+      ["It's our pleasure.", "こちらこそ、こられて うれしいです。", "Wonderful! Have a seat, everyone.", "すてき！ みなさん、すわって ください。"],
       ["Thank you for having us!", "まねいて くれて ありがとう！", "You're very welcome!", "どう いたしまして！"],
     ]),
     T("Let's switch back! I'm Orbit again. Listen to all that applause! How do you feel now?", "また こうたい！ わたしは また オービット。あの はくしゅを きいて！ いまの きもちは？", [
@@ -596,7 +596,7 @@ export const WORLD_39: LessonRolePlay[] = [
       ["Yes. What happens on Friday?", "うん。きんようびは どう なるの？", "Good question! The food can't stay all weekend.", "いい しつもん！ たべものを しゅうまつ ずっと おいて おけないもんね。"],
       ["Yes. What if the helpers forget?", "うん。かかりが わすれたら どう するの？", "We'll put a helper chart next to the shelf!", "たなの となりに とうばんひょうを はるよ！"],
     ]),
-    T("Let's switch back! I'm Amina again. So, what happens on Friday?", "また こうたい！ ぼくは また アミナ。それで、きんようびは どう なるの？", [
+    T("Let's switch back! I'm Amina again. Now tell me, what happens to the food on Friday?", "また こうたい！ ぼくは また アミナ。じゃあ おしえて、きんようびに たべものは どう なるの？", [
       ["The helpers give the food to the school kitchen.", "かかりが たべものを がっこうの きゅうしょくしつに わたすよ。", "So almost nothing goes to waste. Great!", "それなら ほとんど なにも むだに ならないね。すごい！"],
       ["The helpers take the extra food to the community center.", "かかりが あまった たべものを こうみんかんに もって いくよ。", "Nice! Someone there can use it.", "いいね！ そこで だれかが つかえるね。"],
     ]),
@@ -611,7 +611,7 @@ export const WORLD_39: LessonRolePlay[] = [
       ["Yes. No food should go to waste.", "うん。たべものは 1つも むだに しては いけない。", "Good idea! Let's check with everyone.", "いい かんがえ！ みんなに きいて みよう。"],
       ["Yes! We all agree that pancakes are delicious!", "うん！ パンケーキが おいしいって ことには みんな さんせい！", "Ha ha! Nice try, but let's think bigger.", "あはは！ おしいけど、もっと おおきく かんがえよう。"],
     ]),
-    T("Let's ask the whole table. Say it as a sentence for everyone!", "テーブルの みんなに きいて みよう。みんなの ための ぶんに して いって！", [
+    T("Now find one idea for the whole table. Say it as a sentence for everyone!", "こんどは テーブルの みんなの ための アイデアを 1つ みつけて。みんなの ための ぶんに して いって！", [
       ["We all agree that no food should go to waste.", "たべものを むだに しては いけないと いう ことに、みんな さんせい します。", "Look! Amina and Liam are nodding.", "みて！ アミナと リアムが うなずいて いるよ。"],
       ["We all agree that every child needs clean water.", "どの こどもにも きれいな みずが ひつようだと いう ことに、みんな さんせい します。", "Yes! Everyone is nodding.", "そう！ みんな うなずいて いるよ。"],
     ]),
@@ -619,11 +619,11 @@ export const WORLD_39: LessonRolePlay[] = [
       ["That's a great point. However, we can buy wonky veggie boxes.", "それは いい ポイント だね。でも、ふぞろい やさいの はこを かう ことが できるよ。", "Good answer! The farmers would like that.", "いい こたえ！ のうかの ひとも よろこぶね。"],
       ["That's a great point. However, funny-shaped carrots taste just as sweet.", "それは いい ポイント だね。でも、へんな かたちの にんじんも おなじ くらい あまいよ。", "True! The farmers will be glad to hear that.", "そうだね！ のうかの ひとが きいたら よろこぶよ。"],
     ]),
-    T("Now let's switch! You're Orbit, and I'm a delegate. Ask me the big question!", "こんどは こうたい！ きみが オービットで、ぼくが だいひょう。だいじな しつもんを して みて！", [
+    T("Now let's switch! You're Orbit, and I'm a delegate. Look, we wrote our idea on a scroll. It's the Round Table Promise! Ask me the big question!", "こんどは こうたい！ きみが オービットで、ぼくが だいひょう。みて、ぼくたちの かんがえを まきものに かいたよ。「えんたくの やくそく」だよ！ だいじな しつもんを して みて！", [
       ["Is there one thing we can all agree on?", "みんなが さんせい できる ことは 1つ ある？", "Yes! Food is precious, so let's not waste it.", "うん！ たべものは たいせつ だから、むだに しないように しよう。"],
       ["Will you sign the promise?", "やくそくに サインして くれる？", "Sure! I'll write my name right here.", "もちろん！ ここに なまえを かくね。"],
     ]),
-    T("Let's switch back! I'm Orbit again. We wrote it on the scroll. It's called the Round Table Promise. Will you sign the promise?", "また こうたい！ ぼくは また オービット。まきものに かいたよ。「えんたくの やくそく」って いうんだ。やくそくに サインして くれる？", [
+    T("Let's switch back! I'm Orbit again. Here's the Round Table Promise. Will you sign the promise?", "また こうたい！ ぼくは また オービット。これが「えんたくの やくそく」だよ。やくそくに サインして くれる？", [
       ["Of course! Here's my signature.", "もちろん！ はい、わたしの サイン。", "Wonderful! It looks great on the scroll.", "すてき！ まきものに よく にあって いるよ。"],
       ["Sure! I'll draw a big smiley face, too.", "いいよ！ おおきな にこにこ マークも かくね。", "Ha ha! That's a happy promise.", "あはは！ たのしい やくそく だね。"],
     ]),
@@ -641,7 +641,7 @@ export const WORLD_39: LessonRolePlay[] = [
     T("Do you have a question about the articles?", "きじに ついて しつもんは ある？", [
       ["Yes. What does article A say?", "うん。きじ A には なんて かいて あるの？", "Good question! Let's find out.", "いい しつもん！ しらべて みよう。"],
       ["Yes. Who wrote them?", "うん。だれが かいたの？", "Two people from my town. Both care about it a lot.", "わたしの まちの ふたりよ。どちらも まちを とても たいせつに おもって いるの。"],
-      ["Yes. Which article do you agree with?", "うん。あなたは どっちの きじに さんせい？", "Good question! I'll tell you at the end.", "いい しつもん！ さいごに おしえるわね。"],
+      ["Yes. Which article do you agree with?", "うん。あなたは どっちの きじに さんせい？", "Good question! Let's read them first. Then you can tell me yours.", "いい しつもん！ まず いっしょに よもう。それから きみの いけんを きかせてね。"],
     ]),
     T("Here's article A. Read it with me. What does it say?", "これが きじ A。いっしょに よんで。なんて かいて ある？", [
       ["It says we should turn off some street lights.", "がいとうを いくつか けす べきだって かいて あるよ。", "Right. After midnight, to save energy and money.", "そう。よなかの 12じ すぎに、エネルギーと おかねを せつやく する ためにね。"],
@@ -679,7 +679,7 @@ export const WORLD_39: LessonRolePlay[] = [
       ["I think safety comes first. But sensor lights can keep us safe, too.", "あんぜんが いちばん だと おもう。でも センサーライトでも あんぜんに できるよ。", "You thought about both sides. Nice!", "りょうほうの たちばを かんがえたね。いいね！"],
       ["I think we can turn some lights off, because it saves energy.", "いくつかの あかりは けせると おもう。エネルギーの せつやくに なる から。", "Good! You gave a clear reason.", "いいね！ はっきりした りゆう だね。"],
     ]),
-  ], ["Two different opinions, and both essays are fair. That's what good writers do!", "ちがう いけんでも、どちらの いけんぶんも こうへい。それが いい かきての する ことだよ！"]),
+  ], ["Showing both sides makes an essay fair. That's what good writers do!", "りょうほうの たちばに ふれると、いけんぶんが こうへいに なる。それが いい かきての する ことだよ！"]),
 
   L(1168, "birimo", [
     T("Let's pretend I'm Priya. Let's write a message from the Round Table to the whole world. Do you have a question?", "ぼくは プリヤって ことに しよう。えんたくから せかいじゅうへの メッセージを かこう。なにか しつもんは ある？", [
@@ -706,7 +706,7 @@ export const WORLD_39: LessonRolePlay[] = [
 
   L(1169, "haru", [
     T("Let's pretend I'm Mateo. This is our goodbye walk. Look, there's the world map of challenges! What did you learn here?", "ぼくは マテオって ことに しよう。これは さよならの さんぽ だよ。ほら、せかいの かだいマップが ある！ ここで なにを まなんだ？", [
-      ["I learned that different ideas make a plan better.", "ちがう アイデアが けいかくを もっと よく するって ことを まなんだよ。", "Me too. Our fridge plan got better with every idea.", "ぼくも。れいぞうこの けいかくは アイデアが ふえる たびに よく なったね。"],
+      ["I learned that different ideas make a plan better.", "ちがう アイデアが けいかくを もっと よく するって ことを まなんだよ。", "Me too. Your fridge plan got better with every idea.", "ぼくも。きみたちの れいぞうこの けいかくは アイデアが ふえる たびに よく なったね。"],
       ["I learned about water, food and school around the world.", "せかいの みずや たべものや がっこうの ことを まなんだよ。", "So did I. The map shows so much.", "ぼくも。この ちずには いろんな ことが のって いるね。"],
     ]),
     T("What was the hardest part? Why?", "いちばん むずかしかったのは なに？ どうして？", [
@@ -722,7 +722,7 @@ export const WORLD_39: LessonRolePlay[] = [
       ["We believe that kids can make a difference.", "こどもでも せかいを かえられると、わたしたちは かんがえて いるよ。", "Yes! Small actions add up.", "そう！ ちいさな こうどうが つみかさなるんだ。"],
     ]),
     T("Now let's switch! You're Mateo, and I'm a visitor. Thank you for sharing your story. It was really amazing!", "こんどは こうたい！ きみが マテオで、ぼくが おきゃくさん。おはなしを きかせて くれて ありがとう。ほんとうに すばらしかったよ！", [
-      ["It was a pleasure.", "こちらこそ、よろこんで。", "I'll never forget your story.", "きみの おはなし、ぜったい わすれないよ。"],
+      ["It was a pleasure.", "こちらこそ、たのしかったよ。", "I'll never forget your story.", "きみの おはなし、ぜったい わすれないよ。"],
       ["Thanks for listening! Come visit my town someday.", "きいて くれて ありがとう！ いつか まちに あそびに きてね。", "I'd love to!", "ぜひ いきたい！"],
     ]),
     T("Let's switch back! I'm Mateo again. I'm going home tomorrow. Do you want to ask me or tell me anything?", "また こうたい！ ぼくは また マテオ。あした いえに かえるんだ。ぼくに ききたい ことや いいたい ことは ある？", [
