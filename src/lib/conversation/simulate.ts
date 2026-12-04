@@ -268,6 +268,13 @@ export function simulateConversation(lessonNo: number, conv: LessonConversation,
   const partner = character ?? pickConversationPartner(lessonNo, conv);
   const rp = buildRolePlay(lessonNo, conv, partner);
   if (conv.rolePlay) return [...rolePlayDataIssues(lessonNo, conv), ...simulateScripted(lessonNo, conv, rp, maxTurns)];
+  // run20 B: 1,200 レッスン ぜんぶに 台本（rolePlay）が いる。ない レッスンは それだけで 問題（下の くみたての チェックも つづける）
+  const missing: ConversationIssue = { lessonNo, kind: "roleplay-missing", detail: "conversation.rolePlay（ロールプレイ台本）が ない" };
+  return [missing, ...simulateFallback(lessonNo, conv, partner, rp, maxTurns)];
+}
+
+/** 台本の ない ときの くみたて（run19 の フォールバック）の シミュレーション */
+function simulateFallback(lessonNo: number, conv: LessonConversation, partner: ConversationCharacter, rp: RolePlay, maxTurns: number): ConversationIssue[] {
   const pn = rp.partnerName;
   const maxWords = lessonNo <= 400 ? 12 : lessonNo <= 800 ? 16 : 22;
   const targets = conv.aiTask.targetExpressions.flatMap(splitPairedTarget);
