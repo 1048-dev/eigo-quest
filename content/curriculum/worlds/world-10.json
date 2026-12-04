@@ -132,11 +132,148 @@
         ],
         "aiTask": {
           "goalJa": "キコと、Where do ～ live? と They live in ～. で いきものの すみかを はなそう",
-          "starterEn": "Hi! I like sea turtles. Where do sea turtles live?",
+          "starterEn": "Welcome to the aquarium! Look at this sea turtle. Where do sea turtles live?",
           "targetExpressions": [
             "Where do ～ live?",
             "They live in ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Welcome to the aquarium! Look at this sea turtle. Where do sea turtles live?",
+                "ja": "すいぞくかんへ ようこそ！ この ウミガメを みて。ウミガメは どこに すんでいる？"
+              },
+              "answers": [
+                {
+                  "en": "They live in the sea.",
+                  "ja": "うみに すんでいるよ。",
+                  "reply": {
+                    "en": "That's right! They swim very far!",
+                    "ja": "そのとおり！ とても とおくまで およぐんだよ！"
+                  }
+                },
+                {
+                  "en": "They live in warm seas.",
+                  "ja": "あたたかい うみに すんでいるよ。",
+                  "reply": {
+                    "en": "Yes! They like warm water!",
+                    "ja": "そう！ あたたかい みずが すきなの！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Sea turtles eat jellyfish! Now look at the penguins. Where do penguins live?",
+                "ja": "ウミガメは クラゲを たべるよ！ こんどは ペンギンを みて。ペンギンは どこに すんでいる？"
+              },
+              "answers": [
+                {
+                  "en": "They live in cold places.",
+                  "ja": "さむい ところに すんでいるよ。",
+                  "reply": {
+                    "en": "Yes! They love the cold!",
+                    "ja": "そう！ さむいのが だいすきなの！"
+                  }
+                },
+                {
+                  "en": "They live on the ice!",
+                  "ja": "こおりの うえに すんでいるよ！",
+                  "reply": {
+                    "en": "Yes! So cold!",
+                    "ja": "そう！ さむいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at the big tank! Now you ask me!",
+                "ja": "おおきな すいそうを みて！ こんどは きみが きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "Where do sharks live?",
+                  "ja": "サメは どこに すんでいる？",
+                  "reply": {
+                    "en": "They live in the sea. They're big and fast!",
+                    "ja": "うみに すんでいるよ。おおきくて はやいの！"
+                  }
+                },
+                {
+                  "en": "Where do crabs live?",
+                  "ja": "カニは どこに すんでいる？",
+                  "reply": {
+                    "en": "They live in the sea and on beaches!",
+                    "ja": "うみと すなはまに すんでいるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's think about land animals. Where do monkeys live?",
+                "ja": "こんどは りくの どうぶつを かんがえよう。サルは どこに すんでいる？"
+              },
+              "answers": [
+                {
+                  "en": "They live in the forest.",
+                  "ja": "もりに すんでいるよ。",
+                  "reply": {
+                    "en": "Yes! They jump from tree to tree!",
+                    "ja": "そう！ きから きへ ジャンプするの！"
+                  }
+                },
+                {
+                  "en": "They live in trees.",
+                  "ja": "きの うえに すんでいるよ。",
+                  "reply": {
+                    "en": "Yes! They're good at climbing!",
+                    "ja": "そう！ きのぼりが じょうずなの！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Which animal do you like?",
+                "ja": "どの どうぶつが すき？"
+              },
+              "answers": [
+                {
+                  "en": "I like sea turtles. They live in the sea.",
+                  "ja": "ウミガメが すき。うみに すんでいるよ。",
+                  "reply": {
+                    "en": "Me too! They're so cool!",
+                    "ja": "わたしも！ かっこいいよね！"
+                  }
+                },
+                {
+                  "en": "I like koalas. They live in trees.",
+                  "ja": "コアラが すき。きの うえに すんでいるよ。",
+                  "reply": {
+                    "en": "Koalas are so cute!",
+                    "ja": "コアラ、かわいいよね！"
+                  }
+                },
+                {
+                  "en": "I like 〇〇.",
+                  "ja": "〇〇 が すき。",
+                  "reply": {
+                    "en": "Oh, nice!",
+                    "ja": "いいね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "The aquarium is so fun! Let's come again!",
+            "ja": "すいぞくかん、すごく たのしい！ また こようね！"
+          }
         }
       },
       "recap": {
@@ -621,11 +758,148 @@
         ],
         "aiTask": {
           "goalJa": "リコと、～ live in ～. で すきな いきものの すみかを つたえよう",
-          "starterEn": "Penguins live in cold places. What animal do you like? Where do they live?",
+          "starterEn": "Let's make a home map! Penguins live in cold places. Where do koalas live?",
           "targetExpressions": [
             "～ live in ～.",
             "Where do ～ live?"
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's make a home map! Penguins live in cold places. Where do koalas live?",
+                "ja": "すみかマップを つくろう！ ペンギンは さむい ところに すんでいるよ。コアラは どこに すんでいる？"
+              },
+              "answers": [
+                {
+                  "en": "Koalas live in trees.",
+                  "ja": "コアラは きの うえに すんでいるよ。",
+                  "reply": {
+                    "en": "Yes! They sleep in trees a lot!",
+                    "ja": "そう！ きの うえで たくさん ねるの！"
+                  }
+                },
+                {
+                  "en": "They live in Australia.",
+                  "ja": "オーストラリアに すんでいるよ。",
+                  "reply": {
+                    "en": "Yes! I'll put them on the map!",
+                    "ja": "そう！ ちずに はるね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Next, camels! Where do camels live?",
+                "ja": "つぎは ラクダ！ ラクダは どこに すんでいる？"
+              },
+              "answers": [
+                {
+                  "en": "Camels live in the desert.",
+                  "ja": "ラクダは さばくに すんでいるよ。",
+                  "reply": {
+                    "en": "Right! It's very hot there!",
+                    "ja": "そのとおり！ そこは とても あついの！"
+                  }
+                },
+                {
+                  "en": "They live in hot, sandy places.",
+                  "ja": "あつくて すなの おおい ところに すんでいるよ。",
+                  "reply": {
+                    "en": "Yes! They can walk a long way!",
+                    "ja": "そう！ ながい みちを あるけるの！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me!",
+                "ja": "こんどは きみが きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "Where do polar bears live?",
+                  "ja": "ホッキョクグマは どこに すんでいる？",
+                  "reply": {
+                    "en": "They live in very cold places!",
+                    "ja": "とても さむい ところに すんでいるよ！"
+                  }
+                },
+                {
+                  "en": "Where do frogs live?",
+                  "ja": "カエルは どこに すんでいる？",
+                  "reply": {
+                    "en": "They live near ponds and rivers!",
+                    "ja": "いけや かわの ちかくに すんでいるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at this lion! Where do lions live?",
+                "ja": "この ライオンを みて！ ライオンは どこに すんでいる？"
+              },
+              "answers": [
+                {
+                  "en": "Lions live in Africa.",
+                  "ja": "ライオンは アフリカに すんでいるよ。",
+                  "reply": {
+                    "en": "Yes! I'll put it here!",
+                    "ja": "そう！ ここに はるね！"
+                  }
+                },
+                {
+                  "en": "They live in the zoo, too!",
+                  "ja": "どうぶつえんにも すんでいるよ！",
+                  "reply": {
+                    "en": "Ha ha! Yes, some live in zoos!",
+                    "ja": "あはは！ そうだね、どうぶつえんにも いるね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What animal do you like? Where do they live?",
+                "ja": "きみは どんな どうぶつが すき？ どこに すんでいる？"
+              },
+              "answers": [
+                {
+                  "en": "I like dolphins. They live in the sea.",
+                  "ja": "イルカが すき。うみに すんでいるよ。",
+                  "reply": {
+                    "en": "Splash! I'll put them in the sea!",
+                    "ja": "ザブーン！ うみに はるね！"
+                  }
+                },
+                {
+                  "en": "I like pandas. They live in China.",
+                  "ja": "パンダが すき。ちゅうごくに すんでいるよ。",
+                  "reply": {
+                    "en": "Pandas are so cute!",
+                    "ja": "パンダ、かわいいね！"
+                  }
+                },
+                {
+                  "en": "I like owls. They live in the forest.",
+                  "ja": "フクロウが すき。もりに すんでいるよ。",
+                  "reply": {
+                    "en": "Hoot, hoot! Nice!",
+                    "ja": "ホー ホー！ いいね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Our home map is done! It looks great!",
+            "ja": "すみかマップの できあがり！ すてきだね！"
+          }
         }
       },
       "recap": {
@@ -1115,11 +1389,156 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、What do ～ eat? で いきものの たべものを たずねよう",
-          "starterEn": "Look at the whale! Whales eat small fish. What do pandas eat?",
+          "starterEn": "It's feeding time! Look at that big whale! What do whales eat?",
           "targetExpressions": [
             "What do ～ eat?",
             "They eat ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "It's feeding time! Look at that big whale! What do whales eat?",
+                "ja": "えさの じかんだ！ あの おおきな クジラを みて！ クジラは なにを たべる？"
+              },
+              "answers": [
+                {
+                  "en": "They eat small fish.",
+                  "ja": "ちいさな さかなを たべるよ。",
+                  "reply": {
+                    "en": "Yes! They eat a lot of fish!",
+                    "ja": "そう！ さかなを たくさん たべるんだ！"
+                  }
+                },
+                {
+                  "en": "They eat tiny shrimp.",
+                  "ja": "ちいさな エビを たべるよ。",
+                  "reply": {
+                    "en": "Yes! Some whales eat tiny shrimp!",
+                    "ja": "そう！ ちいさな エビを たべる クジラも いるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at the seals! What do seals eat?",
+                "ja": "アザラシを みて！ アザラシは なにを たべる？"
+              },
+              "answers": [
+                {
+                  "en": "They eat fish.",
+                  "ja": "さかなを たべるよ。",
+                  "reply": {
+                    "en": "Yes! Here comes the fish bucket!",
+                    "ja": "そう！ さかなの バケツが きたよ！"
+                  }
+                },
+                {
+                  "en": "They eat squid.",
+                  "ja": "イカを たべるよ。",
+                  "reply": {
+                    "en": "Right! They eat fish and squid!",
+                    "ja": "そのとおり！ さかなも イカも たべるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me!",
+                "ja": "こんどは きみが きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "What do pandas eat?",
+                  "ja": "パンダは なにを たべる？",
+                  "reply": {
+                    "en": "They eat bamboo! They eat all day!",
+                    "ja": "ささを たべるよ！ いちにちじゅう たべてるんだ！"
+                  }
+                },
+                {
+                  "en": "What do penguins eat?",
+                  "ja": "ペンギンは なにを たべる？",
+                  "reply": {
+                    "en": "They eat fish! Yum!",
+                    "ja": "さかなを たべるよ！ おいしそう！"
+                  }
+                },
+                {
+                  "en": "What do sharks eat?",
+                  "ja": "サメは なにを たべる？",
+                  "reply": {
+                    "en": "They eat fish. Some eat seals!",
+                    "ja": "さかなを たべるよ。アザラシを たべる サメも いるんだ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at the koala! What do koalas eat?",
+                "ja": "コアラを みて！ コアラは なにを たべる？"
+              },
+              "answers": [
+                {
+                  "en": "They eat leaves.",
+                  "ja": "はっぱを たべるよ。",
+                  "reply": {
+                    "en": "Right! They eat a lot of leaves!",
+                    "ja": "そのとおり！ はっぱを たくさん たべるんだ！"
+                  }
+                },
+                {
+                  "en": "They eat bamboo?",
+                  "ja": "ささを たべる？",
+                  "reply": {
+                    "en": "Good try! That's pandas. Koalas eat leaves!",
+                    "ja": "おしい！ それは パンダ。コアラは はっぱを たべるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I'm hungry now! What do you like to eat?",
+                "ja": "ぼく、おなかが すいちゃった！ きみは なにを たべるのが すき？"
+              },
+              "answers": [
+                {
+                  "en": "I like rice balls.",
+                  "ja": "おにぎりが すき。",
+                  "reply": {
+                    "en": "Me too! Rice balls are the best!",
+                    "ja": "ぼくも！ おにぎり、さいこう！"
+                  }
+                },
+                {
+                  "en": "I like curry and rice.",
+                  "ja": "カレーライスが すき。",
+                  "reply": {
+                    "en": "Yum! I love curry!",
+                    "ja": "おいしいよね！ カレー だいすき！"
+                  }
+                },
+                {
+                  "en": "I like 〇〇.",
+                  "ja": "〇〇 が すき。",
+                  "reply": {
+                    "en": "Oh, nice!",
+                    "ja": "いいね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Feeding time is so fun! Let's eat lunch, too!",
+            "ja": "えさの じかん、たのしいね！ ぼくたちも おひるに しよう！"
+          }
         }
       },
       "recap": {
@@ -1608,11 +2027,148 @@
         ],
         "aiTask": {
           "goalJa": "リコと、～ are in danger. で しっている いきものの ききを つたえよう",
-          "starterEn": "Sea turtles are in danger. Plastic bags are bad for them. What do you think?",
+          "starterEn": "Look at this poster. Sea turtles are in danger. Do you know why?",
           "targetExpressions": [
             "～ are in danger.",
             "～ are bad for ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look at this poster. Sea turtles are in danger. Do you know why?",
+                "ja": "この ポスターを みて。ウミガメが あぶないの。どうしてか しってる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Plastic bags are bad for them.",
+                  "ja": "うん！ ビニールぶくろが よくないんだ。",
+                  "reply": {
+                    "en": "Yes! Turtles think the bags are jellyfish.",
+                    "ja": "そう！ ふくろを クラゲだと おもっちゃうの。"
+                  }
+                },
+                {
+                  "en": "No. Why?",
+                  "ja": "ううん。どうして？",
+                  "reply": {
+                    "en": "Turtles eat plastic bags. They think they're jellyfish!",
+                    "ja": "ウミガメは ビニールぶくろを たべちゃうの。クラゲだと おもうのよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh no! What else is bad for sea animals?",
+                "ja": "たいへん！ ほかに うみの いきものに よくない ものは なに？"
+              },
+              "answers": [
+                {
+                  "en": "Plastic bottles are bad for sea animals.",
+                  "ja": "ペットボトルは うみの いきものに よくないよ。",
+                  "reply": {
+                    "en": "Right. Bottles stay in the sea for years.",
+                    "ja": "そうね。ボトルは なんねんも うみに のこるの。"
+                  }
+                },
+                {
+                  "en": "Plastic straws are bad for them, too.",
+                  "ja": "プラスチックの ストローも よくないよ。",
+                  "reply": {
+                    "en": "Yes. Straws are small, but they're bad.",
+                    "ja": "そう。ストローは ちいさいけど、よくないの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at this picture. It's a polar bear. Are polar bears in danger, too?",
+                "ja": "この しゃしんを みて。ホッキョクグマよ。ホッキョクグマも あぶないの？"
+              },
+              "answers": [
+                {
+                  "en": "Yes. Polar bears are in danger, too.",
+                  "ja": "うん。ホッキョクグマも あぶないよ。",
+                  "reply": {
+                    "en": "Yes. Their ice is getting smaller.",
+                    "ja": "そう。こおりが ちいさく なって いるの。"
+                  }
+                },
+                {
+                  "en": "Yes. They need ice.",
+                  "ja": "うん。こおりが ひつようなんだ。",
+                  "reply": {
+                    "en": "Right. The ice is getting smaller.",
+                    "ja": "そのとおり。こおりが ちいさく なって いるの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "We need clean seas. What can we do?",
+                "ja": "きれいな うみが ひつようね。わたしたちに なにが できる？"
+              },
+              "answers": [
+                {
+                  "en": "We can pick up trash.",
+                  "ja": "ゴミを ひろえるよ。",
+                  "reply": {
+                    "en": "Great idea! Let's do it!",
+                    "ja": "いい かんがえ！ やろう！"
+                  }
+                },
+                {
+                  "en": "We can use eco bags.",
+                  "ja": "エコバッグを つかえるよ。",
+                  "reply": {
+                    "en": "Yes! No plastic bags!",
+                    "ja": "そう！ ビニールぶくろは つかわない！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's make our own poster! What animal is in danger?",
+                "ja": "わたしたちの ポスターを つくろう！ どの いきものが あぶない？"
+              },
+              "answers": [
+                {
+                  "en": "Sea turtles are in danger.",
+                  "ja": "ウミガメが あぶないよ。",
+                  "reply": {
+                    "en": "OK! I'll draw a big turtle!",
+                    "ja": "わかった！ おおきな カメを かくね！"
+                  }
+                },
+                {
+                  "en": "Elephants are in danger, too.",
+                  "ja": "ゾウも あぶないよ。",
+                  "reply": {
+                    "en": "Yes! Let's draw an elephant!",
+                    "ja": "そう！ ゾウを かこう！"
+                  }
+                },
+                {
+                  "en": "Tigers are in danger.",
+                  "ja": "トラが あぶないよ。",
+                  "reply": {
+                    "en": "Yes! I'll draw a tiger!",
+                    "ja": "そう！ トラを かくね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's help the animals together!",
+            "ja": "いっしょに いきものを たすけようね！"
+          }
         }
       },
       "recap": {
@@ -2107,11 +2663,140 @@
         ],
         "aiTask": {
           "goalJa": "キコと、Where do ～ live? と What do ～ eat? で うみの いきもの クイズを しよう",
-          "starterEn": "Let's do a quiz! They live in the sea. They eat fish. They can jump. What animal is it?",
+          "starterEn": "Quiz time! They live in the sea. They can jump. What animal is it?",
           "targetExpressions": [
             "They live in ～.",
             "They eat ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Quiz time! They live in the sea. They can jump. What animal is it?",
+                "ja": "クイズの じかん！ うみに すんでいるよ。ジャンプが できるよ。なんの どうぶつ？"
+              },
+              "answers": [
+                {
+                  "en": "It's a dolphin! They eat fish.",
+                  "ja": "イルカだ！ さかなを たべるよ。",
+                  "reply": {
+                    "en": "That's right! One point!",
+                    "ja": "あたり！ 1てん！"
+                  }
+                },
+                {
+                  "en": "Is it a crab?",
+                  "ja": "カニ かな？",
+                  "reply": {
+                    "en": "Good try! It's a dolphin!",
+                    "ja": "おしい！ イルカだよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Next one! They have eight legs. They live in the sea. Guess!",
+                "ja": "つぎ！ あしが 8ほん。うみに すんでいるよ。あててね！"
+              },
+              "answers": [
+                {
+                  "en": "It's an octopus! They eat crabs.",
+                  "ja": "タコだ！ カニを たべるよ。",
+                  "reply": {
+                    "en": "That's right! Two points!",
+                    "ja": "あたり！ 2てん！"
+                  }
+                },
+                {
+                  "en": "Is it a squid?",
+                  "ja": "イカ かな？",
+                  "reply": {
+                    "en": "Good try! Squid have ten legs. It's an octopus!",
+                    "ja": "おしい！ イカは 10ぽん。これは タコだよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Your turn! Give me a quiz!",
+                "ja": "きみの ばん！ クイズを だして！"
+              },
+              "answers": [
+                {
+                  "en": "They live in the sea. They eat jellyfish.",
+                  "ja": "うみに すんでいるよ。クラゲを たべるよ。",
+                  "reply": {
+                    "en": "I know! It's a sea turtle!",
+                    "ja": "わかった！ ウミガメだ！"
+                  }
+                },
+                {
+                  "en": "They live in China. They eat bamboo.",
+                  "ja": "ちゅうごくに すんでいるよ。ささを たべるよ。",
+                  "reply": {
+                    "en": "Easy! It's a panda!",
+                    "ja": "かんたん！ パンダだ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "My turn again! They live in Australia. They hop. Guess!",
+                "ja": "また わたしの ばん！ オーストラリアに すんでいるよ。ぴょんぴょん はねるよ。あててね！"
+              },
+              "answers": [
+                {
+                  "en": "It's a kangaroo! They eat grass.",
+                  "ja": "カンガルーだ！ くさを たべるよ。",
+                  "reply": {
+                    "en": "That's right! Three points!",
+                    "ja": "あたり！ 3てん！"
+                  }
+                },
+                {
+                  "en": "Is it a koala?",
+                  "ja": "コアラ かな？",
+                  "reply": {
+                    "en": "Good try! Koalas don't hop. It's a kangaroo!",
+                    "ja": "おしい！ コアラは はねないよ。カンガルーだよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "One more from you!",
+                "ja": "もう ひとつ だして！"
+              },
+              "answers": [
+                {
+                  "en": "They live in cold places. They eat fish.",
+                  "ja": "さむい ところに すんでいるよ。さかなを たべるよ。",
+                  "reply": {
+                    "en": "I know! It's a penguin!",
+                    "ja": "わかった！ ペンギンだ！"
+                  }
+                },
+                {
+                  "en": "They eat leaves. They have long necks.",
+                  "ja": "はっぱを たべるよ。くびが ながいよ。",
+                  "reply": {
+                    "en": "Easy! It's a giraffe!",
+                    "ja": "かんたん！ キリンだ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "That was a fun quiz! You know so many animals!",
+            "ja": "たのしい クイズだったね！ どうぶつを たくさん しってるね！"
+          }
         }
       },
       "recap": {
@@ -2599,11 +3284,148 @@
         ],
         "aiTask": {
           "goalJa": "キコと、Where is ～ from? と It's from ～. で たべものが どこから きたか はなそう",
-          "starterEn": "I have a banana. Where is this banana from? Let's look at the sticker!",
+          "starterEn": "Welcome to the market! I have a banana. Where is this banana from?",
           "targetExpressions": [
             "Where is ～ from?",
             "It's from ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Welcome to the market! I have a banana. Where is this banana from?",
+                "ja": "いちばへ ようこそ！ バナナが あるよ。この バナナは どこから きたの？"
+              },
+              "answers": [
+                {
+                  "en": "It's from the Philippines.",
+                  "ja": "フィリピンから だよ。",
+                  "reply": {
+                    "en": "Yes! It came by ship!",
+                    "ja": "そう！ ふねで きたんだよ！"
+                  }
+                },
+                {
+                  "en": "It's from Ecuador.",
+                  "ja": "エクアドルから だよ。",
+                  "reply": {
+                    "en": "Wow! That's far away!",
+                    "ja": "わあ！ とおいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at this chocolate! Now you ask me!",
+                "ja": "この チョコレートを みて！ こんどは きみが きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "Where is this chocolate from?",
+                  "ja": "この チョコレートは どこから きたの？",
+                  "reply": {
+                    "en": "It's from Ghana! Ghana is in Africa.",
+                    "ja": "ガーナから だよ！ ガーナは アフリカに あるの。"
+                  }
+                },
+                {
+                  "en": "Is this chocolate from Ghana?",
+                  "ja": "この チョコレートは ガーナから？",
+                  "reply": {
+                    "en": "Yes! You know a lot!",
+                    "ja": "そう！ よく しってるね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's a kiwi! Where is it from? Guess!",
+                "ja": "キウイが あるよ！ どこから きたと おもう？ あててね！"
+              },
+              "answers": [
+                {
+                  "en": "It's from New Zealand.",
+                  "ja": "ニュージーランドから だよ。",
+                  "reply": {
+                    "en": "That's right! New Zealand has lots of kiwis!",
+                    "ja": "あたり！ ニュージーランドには キウイが いっぱい！"
+                  }
+                },
+                {
+                  "en": "It's from Australia?",
+                  "ja": "オーストラリアから？",
+                  "reply": {
+                    "en": "Close! It's from New Zealand. It's near Australia!",
+                    "ja": "おしい！ ニュージーランドから だよ。オーストラリアの ちかくなの！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's find the countries on the map! Where is Ghana?",
+                "ja": "ちずで くにを さがそう！ ガーナは どこ？"
+              },
+              "answers": [
+                {
+                  "en": "It's in Africa.",
+                  "ja": "アフリカに あるよ。",
+                  "reply": {
+                    "en": "Yes! It's far from Japan.",
+                    "ja": "そう！ にほんから とおいね。"
+                  }
+                },
+                {
+                  "en": "It's here!",
+                  "ja": "ここだよ！",
+                  "reply": {
+                    "en": "Good! You found it!",
+                    "ja": "いいね！ みつけたね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's buy some food! What do you want?",
+                "ja": "たべものを かおう！ なにが ほしい？"
+              },
+              "answers": [
+                {
+                  "en": "I want this mango. Where is it from?",
+                  "ja": "この マンゴーが ほしい。どこから きたの？",
+                  "reply": {
+                    "en": "It's from Mexico! It's so sweet!",
+                    "ja": "メキシコから だよ！ とても あまいの！"
+                  }
+                },
+                {
+                  "en": "I want these cherries. Where are they from?",
+                  "ja": "この さくらんぼが ほしい。どこから きたの？",
+                  "reply": {
+                    "en": "They're from America!",
+                    "ja": "アメリカから だよ！"
+                  }
+                },
+                {
+                  "en": "I want 〇〇.",
+                  "ja": "〇〇 が ほしい。",
+                  "reply": {
+                    "en": "Good choice!",
+                    "ja": "いいね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Our food comes from far away!",
+            "ja": "たべものは とおくから くるんだね！"
+          }
         }
       },
       "recap": {
@@ -3088,7 +3910,7 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、～ is from ～. で すきな たべものの さんちを つたえよう",
-          "starterEn": "This milk is from Hokkaido. Do you know where your food is from?",
+          "starterEn": "Look! This milk is from Hokkaido. It's my favorite! Do you like milk?",
           "targetExpressions": [
             "～ is from ～.",
             "Where is ～ from?"
@@ -3096,6 +3918,143 @@
           "examples": [
             "Where is this milk from?"
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look! This milk is from Hokkaido. It's my favorite! Do you like milk?",
+                "ja": "みて！ この ぎゅうにゅうは ほっかいどうから。ぼくの だいすきな もの！ きみは ぎゅうにゅう すき？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, I do! I drink it every day.",
+                  "ja": "うん、すき！ まいにち のむよ。",
+                  "reply": {
+                    "en": "Me too! It makes us strong!",
+                    "ja": "ぼくも！ からだが じょうぶに なるね！"
+                  }
+                },
+                {
+                  "en": "No, I don't. I like juice.",
+                  "ja": "ううん。ジュースが すき。",
+                  "reply": {
+                    "en": "Juice is yummy, too!",
+                    "ja": "ジュースも おいしいよね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at these apples! They're huge! Now you ask me!",
+                "ja": "この りんごを みて！ すごく おおきい！ こんどは きみが きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "Where is this apple from?",
+                  "ja": "この りんごは どこから きたの？",
+                  "reply": {
+                    "en": "It's from Aomori! Aomori has lots of apples.",
+                    "ja": "あおもりから だよ！ あおもりには りんごが いっぱい。"
+                  }
+                },
+                {
+                  "en": "Is this apple from Aomori?",
+                  "ja": "この りんごは あおもりから？",
+                  "reply": {
+                    "en": "Yes! You know a lot!",
+                    "ja": "そう！ よく しってるね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's an orange. Where is this orange from?",
+                "ja": "みかんが あるよ。この みかんは どこから きたの？"
+              },
+              "answers": [
+                {
+                  "en": "It's from Ehime.",
+                  "ja": "えひめから だよ。",
+                  "reply": {
+                    "en": "Yes! Many oranges grow there.",
+                    "ja": "そう！ みかんが たくさん そだつんだ。"
+                  }
+                },
+                {
+                  "en": "It's from Wakayama.",
+                  "ja": "わかやまから だよ。",
+                  "reply": {
+                    "en": "Yes! Wakayama has many oranges, too!",
+                    "ja": "そう！ わかやまにも みかんが いっぱい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's some green tea. Guess the place!",
+                "ja": "おちゃが あるよ。どこから きたか あててね！"
+              },
+              "answers": [
+                {
+                  "en": "This tea is from Shizuoka!",
+                  "ja": "この おちゃは しずおかから！",
+                  "reply": {
+                    "en": "That's right! Shizuoka has lots of tea fields.",
+                    "ja": "あたり！ しずおかには ちゃばたけが いっぱい。"
+                  }
+                },
+                {
+                  "en": "This tea is from Kyoto!",
+                  "ja": "この おちゃは きょうとから！",
+                  "reply": {
+                    "en": "Good guess! This one is from Shizuoka.",
+                    "ja": "いい よそう！ これは しずおかから だよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What food do you like?",
+                "ja": "どんな たべものが すき？"
+              },
+              "answers": [
+                {
+                  "en": "I like rice. This rice is from Niigata.",
+                  "ja": "ごはんが すき。この おこめは にいがたから。",
+                  "reply": {
+                    "en": "Yes! Niigata rice is so good!",
+                    "ja": "そう！ にいがたの おこめ、おいしいよね！"
+                  }
+                },
+                {
+                  "en": "I like melons. This melon is from Hokkaido.",
+                  "ja": "メロンが すき。この メロンは ほっかいどうから。",
+                  "reply": {
+                    "en": "Yum! Hokkaido melons are sweet!",
+                    "ja": "おいしそう！ ほっかいどうの メロンは あまいね！"
+                  }
+                },
+                {
+                  "en": "I like 〇〇.",
+                  "ja": "〇〇 が すき。",
+                  "reply": {
+                    "en": "Oh, nice!",
+                    "ja": "いいね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Our Japan food map looks yummy!",
+            "ja": "にほんの たべものマップ、おいしそう！"
+          }
         }
       },
       "recap": {
@@ -3581,11 +4540,156 @@
         ],
         "aiTask": {
           "goalJa": "リコと、What's in ～? と ～ is from ～. で きゅうしょくの ざいりょうを はなそう",
-          "starterEn": "Today's lunch is curry and rice. What's in the curry?",
+          "starterEn": "Today's lunch is curry and rice! Now you ask me!",
           "targetExpressions": [
             "What's in ～?",
             "～ is from ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Today's lunch is curry and rice! Now you ask me!",
+                "ja": "きょうの きゅうしょくは カレーライス！ こんどは きみが きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "What's in the curry?",
+                  "ja": "カレーには なにが はいってる？",
+                  "reply": {
+                    "en": "Carrots, onions and potatoes!",
+                    "ja": "にんじん、たまねぎ、じゃがいも！"
+                  }
+                },
+                {
+                  "en": "What's in the salad?",
+                  "ja": "サラダには なにが はいってる？",
+                  "reply": {
+                    "en": "Cabbage and corn!",
+                    "ja": "キャベツと コーン！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at the menu! Is the rice from Niigata or Akita?",
+                "ja": "こんだてひょうを みて！ おこめは にいがたから？ あきたから？"
+              },
+              "answers": [
+                {
+                  "en": "The rice is from Niigata.",
+                  "ja": "おこめは にいがたから。",
+                  "reply": {
+                    "en": "Right! Niigata rice is so good!",
+                    "ja": "そのとおり！ にいがたの おこめ、おいしいね！"
+                  }
+                },
+                {
+                  "en": "It's from Niigata! I can read it.",
+                  "ja": "にいがたから だよ！ よめるよ。",
+                  "reply": {
+                    "en": "Great reading!",
+                    "ja": "じょうずに よめたね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And look at dessert! It's fruit jelly. Now you ask me!",
+                "ja": "デザートも みて！ フルーツゼリーよ。こんどは きみが きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "What's in the jelly?",
+                  "ja": "ゼリーには なにが はいってる？",
+                  "reply": {
+                    "en": "Oranges and apples!",
+                    "ja": "みかんと りんご！"
+                  }
+                },
+                {
+                  "en": "Yum! Is it orange jelly?",
+                  "ja": "おいしそう！ みかんの ゼリー？",
+                  "reply": {
+                    "en": "Yes! The oranges are from Ehime.",
+                    "ja": "そう！ みかんは えひめから だよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Curry gives us energy! Do you like curry?",
+                "ja": "カレーは げんきが でるね！ きみは カレー すき？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I love curry!",
+                  "ja": "うん！ カレー だいすき！",
+                  "reply": {
+                    "en": "Me too! Yum!",
+                    "ja": "わたしも！ おいしいよね！"
+                  }
+                },
+                {
+                  "en": "Yes, but it's a little spicy.",
+                  "ja": "うん、でも ちょっと からい。",
+                  "reply": {
+                    "en": "This one is mild. Don't worry!",
+                    "ja": "これは あまくちよ。だいじょうぶ！"
+                  }
+                },
+                {
+                  "en": "No. I like rice balls.",
+                  "ja": "ううん。おにぎりが すき。",
+                  "reply": {
+                    "en": "Rice balls are yummy, too!",
+                    "ja": "おにぎりも おいしいよね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What's your favorite school lunch?",
+                "ja": "いちばん すきな きゅうしょくは？"
+              },
+              "answers": [
+                {
+                  "en": "My favorite is fried chicken.",
+                  "ja": "いちばん すきなのは からあげ。",
+                  "reply": {
+                    "en": "Me too! It's so crunchy!",
+                    "ja": "わたしも！ サクサクよね！"
+                  }
+                },
+                {
+                  "en": "My favorite is spaghetti.",
+                  "ja": "いちばん すきなのは スパゲッティ。",
+                  "reply": {
+                    "en": "Yum! I love spaghetti!",
+                    "ja": "おいしいよね！ スパゲッティ だいすき！"
+                  }
+                },
+                {
+                  "en": "My favorite is 〇〇.",
+                  "ja": "いちばん すきなのは 〇〇。",
+                  "reply": {
+                    "en": "Oh, nice!",
+                    "ja": "いいね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Lunch is ready! Let's eat!",
+            "ja": "きゅうしょくの じゅんび できた！ たべよう！"
+          }
         }
       },
       "recap": {
@@ -4070,11 +5174,148 @@
         ],
         "aiTask": {
           "goalJa": "キコと、～ eat ～. で たべものの つながりを つたえよう",
-          "starterEn": "Let's make a food chain! Rabbits eat grass. Who eats rabbits?",
+          "starterEn": "Let's draw a food chain in the sand! Here's some grass. Who eats grass?",
           "targetExpressions": [
             "～ eat ～.",
             "～ is food for ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's draw a food chain in the sand! Here's some grass. Who eats grass?",
+                "ja": "すなに たべものの つながりを かこう！ くさが あるよ。くさを たべるのは だれ？"
+              },
+              "answers": [
+                {
+                  "en": "Rabbits eat grass.",
+                  "ja": "ウサギが くさを たべるよ。",
+                  "reply": {
+                    "en": "Yes! I'll draw a rabbit.",
+                    "ja": "そう！ ウサギを かくね。"
+                  }
+                },
+                {
+                  "en": "Cows eat grass.",
+                  "ja": "ウシが くさを たべるよ。",
+                  "reply": {
+                    "en": "Yes! But let's draw a rabbit here.",
+                    "ja": "そう！ でも ここには ウサギを かこう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Rabbits eat grass. Who eats rabbits?",
+                "ja": "ウサギは くさを たべる。ウサギを たべるのは だれ？"
+              },
+              "answers": [
+                {
+                  "en": "Foxes eat rabbits!",
+                  "ja": "キツネが ウサギを たべるよ！",
+                  "reply": {
+                    "en": "Yes! I'll draw a fox.",
+                    "ja": "そう！ キツネを かくね。"
+                  }
+                },
+                {
+                  "en": "Eagles eat rabbits!",
+                  "ja": "ワシが ウサギを たべるよ！",
+                  "reply": {
+                    "en": "Yes! Eagles fly down fast!",
+                    "ja": "そう！ ワシは すごい はやさで おりてくるの！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at our food chain! Tell me about the grass.",
+                "ja": "わたしたちの たべものの つながりを みて！ くさの ことを おしえて。"
+              },
+              "answers": [
+                {
+                  "en": "Grass is food for rabbits.",
+                  "ja": "くさは ウサギの たべもの。",
+                  "reply": {
+                    "en": "That's right!",
+                    "ja": "そのとおり！"
+                  }
+                },
+                {
+                  "en": "Grass is food for cows, too.",
+                  "ja": "くさは ウシの たべものでも あるよ。",
+                  "reply": {
+                    "en": "Yes! Many animals eat grass.",
+                    "ja": "そう！ たくさんの どうぶつが くさを たべるの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now the sea! Small fish eat tiny plants. Who eats small fish?",
+                "ja": "こんどは うみ！ ちいさな さかなは ちいさな しょくぶつを たべる。ちいさな さかなを たべるのは だれ？"
+              },
+              "answers": [
+                {
+                  "en": "Big fish eat small fish.",
+                  "ja": "おおきな さかなが ちいさな さかなを たべるよ。",
+                  "reply": {
+                    "en": "Yes! Gulp!",
+                    "ja": "そう！ パクッ！"
+                  }
+                },
+                {
+                  "en": "Penguins eat small fish.",
+                  "ja": "ペンギンが ちいさな さかなを たべるよ。",
+                  "reply": {
+                    "en": "Yes! Penguins are fast swimmers!",
+                    "ja": "そう！ ペンギンは およぐのが はやいの！"
+                  }
+                },
+                {
+                  "en": "Seals eat small fish.",
+                  "ja": "アザラシが ちいさな さかなを たべるよ。",
+                  "reply": {
+                    "en": "Yes! Seals love fish!",
+                    "ja": "そう！ アザラシは さかなが だいすき！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And who eats big fish?",
+                "ja": "じゃあ、おおきな さかなを たべるのは だれ？"
+              },
+              "answers": [
+                {
+                  "en": "Sharks eat big fish.",
+                  "ja": "サメが おおきな さかなを たべるよ。",
+                  "reply": {
+                    "en": "Yes! Sharks are at the top!",
+                    "ja": "そう！ サメは いちばん うえ！"
+                  }
+                },
+                {
+                  "en": "We eat fish, too!",
+                  "ja": "わたしたちも さかなを たべるよ！",
+                  "reply": {
+                    "en": "That's right! People are in the food chain, too!",
+                    "ja": "そのとおり！ ひとも たべものの つながりの なかに いるの！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Our food chain is so long! Nice drawing!",
+            "ja": "たべものの つながり、ながーいね！ じょうずに かけたね！"
+          }
         }
       },
       "recap": {
@@ -4565,7 +5806,7 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと、Where is ～ from? で きゅうしょくの ざいりょうの ふるさとを はなそう（がっこうの なまえは いわなくて OK）",
-          "starterEn": "I'm a school lunch detective! The beef is from Australia. Where is the fish from?",
+          "starterEn": "I'm a school lunch detective! The beef is from Australia. Now you ask me!",
           "targetExpressions": [
             "Where is ～ from?",
             "～ is from ～."
@@ -4573,6 +5814,135 @@
           "examples": [
             "The fish is from Hokkaido."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "I'm a school lunch detective! The beef is from Australia. Now you ask me!",
+                "ja": "ぼくは きゅうしょく たんてい！ ぎゅうにくは オーストラリアから。こんどは きみが きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "Where is the fish from?",
+                  "ja": "さかなは どこから きたの？",
+                  "reply": {
+                    "en": "It's from the sea near Shizuoka!",
+                    "ja": "しずおかの ちかくの うみから だよ！"
+                  }
+                },
+                {
+                  "en": "Where is the milk from?",
+                  "ja": "ぎゅうにゅうは どこから きたの？",
+                  "reply": {
+                    "en": "It's from Hokkaido! Moo!",
+                    "ja": "ほっかいどうから だよ！ モー！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Your turn, detective! Show me your notes. What did you find?",
+                "ja": "きみも たんてい！ メモを みせて。なにが わかった？"
+              },
+              "answers": [
+                {
+                  "en": "This carrot is from Chiba.",
+                  "ja": "この にんじんは ちばから。",
+                  "reply": {
+                    "en": "Wow! Great work, detective!",
+                    "ja": "わあ！ すごいね、たんていさん！"
+                  }
+                },
+                {
+                  "en": "This onion is from Hokkaido.",
+                  "ja": "この たまねぎは ほっかいどうから。",
+                  "reply": {
+                    "en": "Super detective!",
+                    "ja": "すごい たんてい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now the dessert! It's a strawberry. Ask me!",
+                "ja": "こんどは デザート！ いちごだよ。きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "Where is the strawberry from?",
+                  "ja": "いちごは どこから きたの？",
+                  "reply": {
+                    "en": "It's from Shizuoka! They grow many strawberries there.",
+                    "ja": "しずおかから だよ！ しずおかでは いちごが たくさん とれるんだ。"
+                  }
+                },
+                {
+                  "en": "Where is it from? Is it from Japan?",
+                  "ja": "どこから きたの？ にほんから？",
+                  "reply": {
+                    "en": "Yes! It's from Shizuoka, in Japan!",
+                    "ja": "そう！ にほんの しずおかから だよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Our lunch comes from many places! Who helps us?",
+                "ja": "きゅうしょくは いろんな ところから くるね！ だれが たすけて くれてる？"
+              },
+              "answers": [
+                {
+                  "en": "Farmers and fishers! Thank you!",
+                  "ja": "のうかの ひとと りょうしさん！ ありがとう！",
+                  "reply": {
+                    "en": "Yes! Thank you, farmers and fishers!",
+                    "ja": "そう！ のうかの みなさん、りょうしの みなさん、ありがとう！"
+                  }
+                },
+                {
+                  "en": "The lunch cooks! Thank you!",
+                  "ja": "きゅうしょくを つくる ひと！ ありがとう！",
+                  "reply": {
+                    "en": "Yes! They cook for us every day!",
+                    "ja": "そう！ まいにち つくって くれるね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's practice for the presentation! Tell me about the beef or the fish!",
+                "ja": "はっぴょうの れんしゅうを しよう！ ぎゅうにくか さかなの ことを おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "The beef is from Australia.",
+                  "ja": "ぎゅうにくは オーストラリアから。",
+                  "reply": {
+                    "en": "Nice and clear!",
+                    "ja": "はっきり いえたね！"
+                  }
+                },
+                {
+                  "en": "The fish is from the sea near Shizuoka.",
+                  "ja": "さかなは しずおかの ちかくの うみから。",
+                  "reply": {
+                    "en": "Great! Big voice!",
+                    "ja": "いいね！ おおきな こえ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Great detective work! Our lunch is amazing!",
+            "ja": "すばらしい たんていだったね！ きゅうしょくって すごい！"
+          }
         }
       },
       "recap": {
@@ -5059,10 +6429,163 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、In ～, people ～. で しっている くにの くらしを つたえよう",
-          "starterEn": "In India, people eat curry. Do you know other countries?",
+          "starterEn": "Welcome to the world food fair! In India, people eat curry. Do you like curry?",
           "targetExpressions": [
             "In ～, people ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Welcome to the world food fair! In India, people eat curry. Do you like curry?",
+                "ja": "せかいの たべもの まつりへ ようこそ！ インドでは カレーを たべるよ。きみは カレー すき？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I love curry!",
+                  "ja": "うん！ カレー だいすき！",
+                  "reply": {
+                    "en": "Me too! Let's try this one!",
+                    "ja": "ぼくも！ これ たべてみよう！"
+                  }
+                },
+                {
+                  "en": "Yes, but it's spicy!",
+                  "ja": "うん、でも からい！",
+                  "reply": {
+                    "en": "Ha ha! Drink some water!",
+                    "ja": "あはは！ みずを のんで！"
+                  }
+                },
+                {
+                  "en": "No. I like pasta.",
+                  "ja": "ううん。パスタが すき。",
+                  "reply": {
+                    "en": "Pasta is over there!",
+                    "ja": "パスタは あっちに あるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at this pasta! Where do people eat a lot of pasta?",
+                "ja": "この パスタを みて！ どこで パスタを たくさん たべる？"
+              },
+              "answers": [
+                {
+                  "en": "In Italy, people eat pasta.",
+                  "ja": "イタリアでは パスタを たべるよ。",
+                  "reply": {
+                    "en": "That's right! So yummy!",
+                    "ja": "そのとおり！ とても おいしい！"
+                  }
+                },
+                {
+                  "en": "In Italy! I love pasta!",
+                  "ja": "イタリア！ パスタ だいすき！",
+                  "reply": {
+                    "en": "Me too! Let's eat!",
+                    "ja": "ぼくも！ たべよう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And these are tacos! Now you tell me!",
+                "ja": "それから これは タコス！ こんどは きみが おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "In Mexico, people eat tacos.",
+                  "ja": "メキシコでは タコスを たべるよ。",
+                  "reply": {
+                    "en": "Yes! They look yummy!",
+                    "ja": "そう！ おいしそう！"
+                  }
+                },
+                {
+                  "en": "Tacos are from Mexico!",
+                  "ja": "タコスは メキシコから！",
+                  "reply": {
+                    "en": "Right! In Mexico, people love tacos!",
+                    "ja": "そのとおり！ メキシコの ひとは タコスが だいすき！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What food from Japan can we show?",
+                "ja": "にほんの どんな たべものを しょうかいできる？"
+              },
+              "answers": [
+                {
+                  "en": "In Japan, people eat sushi.",
+                  "ja": "にほんでは すしを たべるよ。",
+                  "reply": {
+                    "en": "Yes! Sushi is famous!",
+                    "ja": "そう！ すしは ゆうめいだね！"
+                  }
+                },
+                {
+                  "en": "In Japan, people eat rice balls.",
+                  "ja": "にほんでは おにぎりを たべるよ。",
+                  "reply": {
+                    "en": "Yes! Easy to carry!",
+                    "ja": "そう！ もちはこびも かんたん！"
+                  }
+                },
+                {
+                  "en": "In Japan, people eat ramen.",
+                  "ja": "にほんでは ラーメンを たべるよ。",
+                  "reply": {
+                    "en": "Yes! Slurp, slurp!",
+                    "ja": "そう！ ズルズル！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Which food do you want?",
+                "ja": "どの たべものが ほしい？"
+              },
+              "answers": [
+                {
+                  "en": "I want tacos!",
+                  "ja": "タコスが ほしい！",
+                  "reply": {
+                    "en": "Good choice! Here you are!",
+                    "ja": "いいね！ はい、どうぞ！"
+                  }
+                },
+                {
+                  "en": "I want curry!",
+                  "ja": "カレーが ほしい！",
+                  "reply": {
+                    "en": "Good choice! It smells good!",
+                    "ja": "いいね！ いい におい！"
+                  }
+                },
+                {
+                  "en": "I want 〇〇.",
+                  "ja": "〇〇 が ほしい。",
+                  "reply": {
+                    "en": "OK! Let's get it!",
+                    "ja": "わかった！ もらいに いこう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "The food fair is so yummy! I'm full!",
+            "ja": "せかいの たべもの まつり、おいしかった！ おなか いっぱい！"
+          }
         }
       },
       "recap": {
@@ -5537,10 +7060,147 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと、In ～, ～ is in ～. で くにの きせつの ちがいを はなそう",
-          "starterEn": "In Australia, Christmas is in summer! When is Christmas in Japan?",
+          "starterEn": "Guess what! In Australia, Christmas is in summer! When is Christmas in Japan?",
           "targetExpressions": [
             "In ～, ～ is in ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Guess what! In Australia, Christmas is in summer! When is Christmas in Japan?",
+                "ja": "ねえ きいて！ オーストラリアでは クリスマスは なつなんだ！ にほんでは クリスマスは いつ？"
+              },
+              "answers": [
+                {
+                  "en": "In Japan, Christmas is in winter.",
+                  "ja": "にほんでは クリスマスは ふゆ だよ。",
+                  "reply": {
+                    "en": "Right! Sometimes it snows!",
+                    "ja": "そのとおり！ ゆきが ふる ことも あるね！"
+                  }
+                },
+                {
+                  "en": "It's in December. It's cold!",
+                  "ja": "12がつ だよ。さむいよ！",
+                  "reply": {
+                    "en": "Yes! Cold and snowy!",
+                    "ja": "そう！ さむくて ゆきも ふるね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "My friend Lily lives in Australia. She goes to the beach at Christmas! What do you do at Christmas?",
+                "ja": "ともだちの リリーは オーストラリアに すんでいるよ。クリスマスには うみに いくんだって！ きみは クリスマスに なにを する？"
+              },
+              "answers": [
+                {
+                  "en": "I eat cake!",
+                  "ja": "ケーキを たべるよ！",
+                  "reply": {
+                    "en": "Yum! Cake is the best!",
+                    "ja": "おいしそう！ ケーキ さいこう！"
+                  }
+                },
+                {
+                  "en": "I get presents!",
+                  "ja": "プレゼントを もらうよ！",
+                  "reply": {
+                    "en": "Yay! Presents are fun!",
+                    "ja": "やった！ プレゼント、たのしいね！"
+                  }
+                },
+                {
+                  "en": "I sing songs.",
+                  "ja": "うたを うたうよ。",
+                  "reply": {
+                    "en": "Jingle bells! Nice!",
+                    "ja": "ジングルベル！ いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "It's sunny and hot there! Do you want a summer Christmas?",
+                "ja": "そこは はれて あついんだ！ なつの クリスマス、したい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I want to swim at Christmas!",
+                  "ja": "うん！ クリスマスに およぎたい！",
+                  "reply": {
+                    "en": "Me too! Santa in shorts!",
+                    "ja": "ぼくも！ はんズボンの サンタさん！"
+                  }
+                },
+                {
+                  "en": "No! I like snow at Christmas.",
+                  "ja": "ううん！ クリスマスは ゆきが いい。",
+                  "reply": {
+                    "en": "Snow is pretty, too!",
+                    "ja": "ゆきも きれいだよね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Lily wants to know about Japan. When is summer in Japan?",
+                "ja": "リリーが にほんの ことを しりたいって。にほんの なつは いつ？"
+              },
+              "answers": [
+                {
+                  "en": "In Japan, summer is in August. It's hot!",
+                  "ja": "にほんでは なつは 8がつ。あついよ！",
+                  "reply": {
+                    "en": "OK! In Australia, summer is in December!",
+                    "ja": "わかった！ オーストラリアの なつは 12がつ だよ！"
+                  }
+                },
+                {
+                  "en": "In Japan, summer is in July.",
+                  "ja": "にほんでは なつは 7がつ。",
+                  "reply": {
+                    "en": "Wow! In Australia, July is winter!",
+                    "ja": "わあ！ オーストラリアでは 7がつは ふゆ なんだ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's send Lily a message! What do you want to say?",
+                "ja": "リリーに メッセージを おくろう！ なんて いいたい？"
+              },
+              "answers": [
+                {
+                  "en": "Merry Christmas, Lily!",
+                  "ja": "メリークリスマス、リリー！",
+                  "reply": {
+                    "en": "She will love it!",
+                    "ja": "きっと よろこぶよ！"
+                  }
+                },
+                {
+                  "en": "In Japan, it snows in winter!",
+                  "ja": "にほんでは ふゆに ゆきが ふるよ！",
+                  "reply": {
+                    "en": "Good one! She wants to see snow!",
+                    "ja": "いいね！ リリーは ゆきを みたいって！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Lily will love your message!",
+            "ja": "リリー、きっと よろこぶよ！"
+          }
         }
       },
       "recap": {
@@ -6027,10 +7687,147 @@
         ],
         "aiTask": {
           "goalJa": "キコと、In ～, people ～. で せかいの あいさつを つたえよう",
-          "starterEn": "In Japan, people bow. Do you know other greetings?",
+          "starterEn": "Visitors are coming to the port! In Japan, people bow. Can you bow?",
           "targetExpressions": [
             "In ～, people ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Visitors are coming to the port! In Japan, people bow. Can you bow?",
+                "ja": "みなとに おきゃくさんが くるよ！ にほんでは おじぎを するね。おじぎ できる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Like this!",
+                  "ja": "うん！ こう だよ！",
+                  "reply": {
+                    "en": "Nice bow!",
+                    "ja": "すてきな おじぎ！"
+                  }
+                },
+                {
+                  "en": "Sure! I can bow.",
+                  "ja": "もちろん！ おじぎ できるよ。",
+                  "reply": {
+                    "en": "Great! Slow and nice!",
+                    "ja": "いいね！ ゆっくりで すてき！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Visitors from America are here! How do people say hello in America?",
+                "ja": "アメリカから おきゃくさんが きたよ！ アメリカでは どうやって あいさつする？"
+              },
+              "answers": [
+                {
+                  "en": "In America, people shake hands.",
+                  "ja": "アメリカでは あくしゅを するよ。",
+                  "reply": {
+                    "en": "Let's try! Shake, shake!",
+                    "ja": "やってみよう！ ぎゅっ ぎゅっ！"
+                  }
+                },
+                {
+                  "en": "In America, people wave and say hi.",
+                  "ja": "アメリカでは てを ふって ハイって いうよ。",
+                  "reply": {
+                    "en": "Hi! Let's wave!",
+                    "ja": "ハイ！ てを ふろう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now visitors from France! Do you know the French greeting?",
+                "ja": "こんどは フランスからの おきゃくさん！ フランスの あいさつ、しってる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! In France, people kiss on the cheek.",
+                  "ja": "うん！ フランスでは ほっぺに キスを するよ。",
+                  "reply": {
+                    "en": "Right! I'm shy!",
+                    "ja": "そのとおり！ はずかしい！"
+                  }
+                },
+                {
+                  "en": "No. What is it?",
+                  "ja": "ううん。なに？",
+                  "reply": {
+                    "en": "In France, people kiss on the cheek! I'm shy!",
+                    "ja": "フランスでは ほっぺに キスを するの！ はずかしい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! A visitor from Thailand! In Thailand, people put their hands together. Let's try!",
+                "ja": "みて！ タイからの おきゃくさん！ タイでは てを あわせるの。やってみよう！"
+              },
+              "answers": [
+                {
+                  "en": "OK! Like this?",
+                  "ja": "うん！ こう？",
+                  "reply": {
+                    "en": "Yes! Very nice!",
+                    "ja": "そう！ とても じょうず！"
+                  }
+                },
+                {
+                  "en": "Hands together! In Thailand, people do this.",
+                  "ja": "てを あわせる！ タイでは こう するんだね。",
+                  "reply": {
+                    "en": "That's right! You learn fast!",
+                    "ja": "そのとおり！ おぼえるのが はやいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What greeting do you like?",
+                "ja": "どの あいさつが すき？"
+              },
+              "answers": [
+                {
+                  "en": "I like bowing. In Japan, people bow.",
+                  "ja": "おじぎが すき。にほんでは おじぎを するよ。",
+                  "reply": {
+                    "en": "Me too! It's polite!",
+                    "ja": "わたしも！ ていねいだよね！"
+                  }
+                },
+                {
+                  "en": "I like shaking hands.",
+                  "ja": "あくしゅが すき。",
+                  "reply": {
+                    "en": "Me too! Let's shake hands!",
+                    "ja": "わたしも！ あくしゅしよう！"
+                  }
+                },
+                {
+                  "en": "I like waving!",
+                  "ja": "てを ふるのが すき！",
+                  "reply": {
+                    "en": "Me too! Hi, hi!",
+                    "ja": "わたしも！ ハイ、ハイ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Now we can say hello to the world!",
+            "ja": "これで せかいの ひとに あいさつ できるね！"
+          }
         }
       },
       "recap": {
@@ -6518,10 +8315,155 @@
         ],
         "aiTask": {
           "goalJa": "リコと、In ～, people ～. で せかいの いえや のりものを はなそう",
-          "starterEn": "In Venice, people go by boat. What do you think is interesting?",
+          "starterEn": "Look at this photo of Venice! The streets are rivers! How do people go places?",
           "targetExpressions": [
             "In ～, people ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look at this photo of Venice! The streets are rivers! How do people go places?",
+                "ja": "ベネチアの しゃしんを みて！ みちが かわなの！ ひとは どうやって いどうする？"
+              },
+              "answers": [
+                {
+                  "en": "In Venice, people go by boat.",
+                  "ja": "ベネチアでは ふねで いくよ。",
+                  "reply": {
+                    "en": "That's right! Boats are like buses there!",
+                    "ja": "そのとおり！ そこでは ふねが バスみたいなの！"
+                  }
+                },
+                {
+                  "en": "By boat! So cool!",
+                  "ja": "ふね！ かっこいい！",
+                  "reply": {
+                    "en": "Yes! I want to ride one!",
+                    "ja": "そう！ のって みたいな！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Next photo! These are round tents in Mongolia. Now you tell me!",
+                "ja": "つぎの しゃしん！ これは モンゴルの まるい テント。こんどは きみが おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "In Mongolia, some people live in round tents.",
+                  "ja": "モンゴルでは まるい テントに すむ ひとが いるよ。",
+                  "reply": {
+                    "en": "Yes! They can move the tents!",
+                    "ja": "そう！ テントを うごかせるの！"
+                  }
+                },
+                {
+                  "en": "In Mongolia, people ride horses.",
+                  "ja": "モンゴルでは うまに のるよ。",
+                  "reply": {
+                    "en": "Yes! Kids can ride horses, too!",
+                    "ja": "そう！ こどもも うまに のれるの！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at these red houses! They're in Norway. Do you like them?",
+                "ja": "この あかい いえを みて！ ノルウェーに あるの。すき？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! In Norway, many houses are red.",
+                  "ja": "うん！ ノルウェーでは あかい いえが おおいね。",
+                  "reply": {
+                    "en": "Yes! So cute!",
+                    "ja": "そう！ かわいいね！"
+                  }
+                },
+                {
+                  "en": "Yes! They're so pretty!",
+                  "ja": "うん！ とても きれい！",
+                  "reply": {
+                    "en": "I love them, too!",
+                    "ja": "わたしも だいすき！"
+                  }
+                },
+                {
+                  "en": "No. I like blue houses.",
+                  "ja": "ううん。あおい いえが すき。",
+                  "reply": {
+                    "en": "Blue is nice, too!",
+                    "ja": "あおも すてきね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What about Japan? Tell me about homes in Japan!",
+                "ja": "にほんは どう？ にほんの いえの ことを おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "In Japan, people take off their shoes.",
+                  "ja": "にほんでは くつを ぬぐよ。",
+                  "reply": {
+                    "en": "Yes! No shoes in the house!",
+                    "ja": "そう！ いえの なかでは くつを はかないね！"
+                  }
+                },
+                {
+                  "en": "In Japan, people sit on the floor.",
+                  "ja": "にほんでは ゆかに すわるよ。",
+                  "reply": {
+                    "en": "Yes! On soft tatami mats!",
+                    "ja": "そう！ やわらかい たたみの うえにね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Which home do you like?",
+                "ja": "どの いえが すき？"
+              },
+              "answers": [
+                {
+                  "en": "I like the round tents!",
+                  "ja": "まるい テントが すき！",
+                  "reply": {
+                    "en": "Me too! Like camping!",
+                    "ja": "わたしも！ キャンプみたい！"
+                  }
+                },
+                {
+                  "en": "I like the boat town!",
+                  "ja": "ふねの まちが すき！",
+                  "reply": {
+                    "en": "Me too! Boats everywhere!",
+                    "ja": "わたしも！ どこでも ふね！"
+                  }
+                },
+                {
+                  "en": "I like the red houses.",
+                  "ja": "あかい いえが すき。",
+                  "reply": {
+                    "en": "They're so cute!",
+                    "ja": "とても かわいいよね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Homes around the world are so fun!",
+            "ja": "せかいの いえって おもしろいね！"
+          }
         }
       },
       "recap": {
@@ -6992,10 +8934,139 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、In ～, children ～. で せかいの こどもの くらしを はっぴょうしよう",
-          "starterEn": "In Japan, children clean the classroom. What do children do in other countries?",
+          "starterEn": "Let's talk about kids around the world! In Japan, children clean the classroom. Do you clean your classroom?",
           "targetExpressions": [
             "In ～, children ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's talk about kids around the world! In Japan, children clean the classroom. Do you clean your classroom?",
+                "ja": "せかいの こどもの はなしを しよう！ にほんでは こどもが きょうしつを そうじするね。きみも そうじする？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I clean every day.",
+                  "ja": "うん！ まいにち そうじするよ。",
+                  "reply": {
+                    "en": "Me too! It's fun with friends!",
+                    "ja": "ぼくも！ ともだちと やると たのしいね！"
+                  }
+                },
+                {
+                  "en": "Yes! I sweep the floor.",
+                  "ja": "うん！ ゆかを はくよ。",
+                  "reply": {
+                    "en": "Cool! I wipe the desks!",
+                    "ja": "いいね！ ぼくは つくえを ふくよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at this card. It says Finland and seven. Now you tell me!",
+                "ja": "この カードを みて。フィンランドと 7って かいて あるよ。こんどは きみが おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "In Finland, children start school at seven.",
+                  "ja": "フィンランドでは こどもは 7さいで がっこうに はいるよ。",
+                  "reply": {
+                    "en": "Yes! In Japan, we start at six.",
+                    "ja": "そう！ にほんでは 6さいだね。"
+                  }
+                },
+                {
+                  "en": "Seven! In Finland, children start school late.",
+                  "ja": "7さい！ フィンランドでは がっこうが おそく はじまるんだ。",
+                  "reply": {
+                    "en": "Yes! One year later than Japan!",
+                    "ja": "そう！ にほんより 1ねん おそいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's a picture from Australia. The kids have big hats! Why?",
+                "ja": "オーストラリアの しゃしんだよ。こどもたちが おおきな ぼうしを かぶってる！ どうして？"
+              },
+              "answers": [
+                {
+                  "en": "Because the sun is strong.",
+                  "ja": "ひざしが つよいから。",
+                  "reply": {
+                    "en": "Yes! The sun is very strong there.",
+                    "ja": "そう！ そこは ひざしが とても つよいんだ。"
+                  }
+                },
+                {
+                  "en": "It's very sunny there.",
+                  "ja": "そこは とても はれて いるから。",
+                  "reply": {
+                    "en": "Right! Hats keep them safe.",
+                    "ja": "そのとおり！ ぼうしで まもるんだね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now make a card about Australia!",
+                "ja": "こんどは オーストラリアの カードを つくって！"
+              },
+              "answers": [
+                {
+                  "en": "In Australia, children wear hats at school.",
+                  "ja": "オーストラリアでは こどもは がっこうで ぼうしを かぶるよ。",
+                  "reply": {
+                    "en": "Great card!",
+                    "ja": "すてきな カード！"
+                  }
+                },
+                {
+                  "en": "In Australia, children wear big hats outside.",
+                  "ja": "オーストラリアでは こどもは そとで おおきな ぼうしを かぶるよ。",
+                  "reply": {
+                    "en": "Nice! I'll draw a hat!",
+                    "ja": "いいね！ ぼうしを かくね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What do children in Japan do at lunchtime?",
+                "ja": "にほんの こどもは きゅうしょくの じかんに なにを する？"
+              },
+              "answers": [
+                {
+                  "en": "In Japan, children serve lunch.",
+                  "ja": "にほんでは こどもが きゅうしょくを くばるよ。",
+                  "reply": {
+                    "en": "Yes! I wear a white hat!",
+                    "ja": "そう！ ぼくは しろい ぼうしを かぶるよ！"
+                  }
+                },
+                {
+                  "en": "In Japan, children eat lunch in the classroom.",
+                  "ja": "にほんでは こどもは きょうしつで きゅうしょくを たべるよ。",
+                  "reply": {
+                    "en": "Yes! With all our friends!",
+                    "ja": "そう！ みんなと いっしょに！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Kids around the world are different. But we all love to play!",
+            "ja": "せかいの こどもは みんな ちがう。でも みんな あそぶのが だいすき！"
+          }
         }
       },
       "recap": {
@@ -7473,11 +9544,156 @@
         ],
         "aiTask": {
           "goalJa": "リコと、I recommend ～. It's ～. で すきな ほんを すすめよう",
-          "starterEn": "I recommend this book. It's exciting. What do you recommend?",
+          "starterEn": "Welcome to the island library! I recommend this book. It's exciting!",
           "targetExpressions": [
             "I recommend ～.",
             "It's ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Welcome to the island library! I recommend this book. It's exciting!",
+                "ja": "しまの としょかんへ ようこそ！ この ほんが おすすめ。わくわくするの！"
+              },
+              "answers": [
+                {
+                  "en": "What's it about?",
+                  "ja": "なんの おはなし？",
+                  "reply": {
+                    "en": "It's about a little turtle. It travels the world!",
+                    "ja": "ちいさな カメの おはなし。せかいを たびするの！"
+                  }
+                },
+                {
+                  "en": "Can I read it?",
+                  "ja": "よんでも いい？",
+                  "reply": {
+                    "en": "Sure! Here you are.",
+                    "ja": "もちろん！ はい、どうぞ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you! What do you recommend?",
+                "ja": "こんどは きみ！ なにが おすすめ？"
+              },
+              "answers": [
+                {
+                  "en": "I recommend this picture book. It's beautiful.",
+                  "ja": "この えほんが おすすめ。きれいなんだ。",
+                  "reply": {
+                    "en": "Wow, I want to see it!",
+                    "ja": "わあ、みて みたい！"
+                  }
+                },
+                {
+                  "en": "I recommend this comic book. It's funny.",
+                  "ja": "この まんがが おすすめ。おもしろいよ。",
+                  "reply": {
+                    "en": "Ha ha! I like funny books!",
+                    "ja": "あはは！ おもしろい ほん すき！"
+                  }
+                },
+                {
+                  "en": "I recommend 〇〇.",
+                  "ja": "〇〇 が おすすめ。",
+                  "reply": {
+                    "en": "I'll read it!",
+                    "ja": "よんで みるね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What's your book about?",
+                "ja": "きみの ほんは なんの おはなし？"
+              },
+              "answers": [
+                {
+                  "en": "It's about a dog.",
+                  "ja": "いぬの おはなし。",
+                  "reply": {
+                    "en": "I love dog stories!",
+                    "ja": "いぬの おはなし だいすき！"
+                  }
+                },
+                {
+                  "en": "It's about space!",
+                  "ja": "うちゅうの おはなし！",
+                  "reply": {
+                    "en": "Wow! Stars and rockets!",
+                    "ja": "わあ！ ほしと ロケット！"
+                  }
+                },
+                {
+                  "en": "It's about a princess.",
+                  "ja": "おひめさまの おはなし。",
+                  "reply": {
+                    "en": "How nice!",
+                    "ja": "すてきね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Is it long or short?",
+                "ja": "ながい ほん？ みじかい ほん？"
+              },
+              "answers": [
+                {
+                  "en": "It's short. It's easy to read.",
+                  "ja": "みじかいよ。よみやすいよ。",
+                  "reply": {
+                    "en": "Good! I can read it today!",
+                    "ja": "いいね！ きょう よめるね！"
+                  }
+                },
+                {
+                  "en": "It's long, but it's fun!",
+                  "ja": "ながいけど、たのしいよ！",
+                  "reply": {
+                    "en": "OK! I'll read a little every day!",
+                    "ja": "わかった！ まいにち すこしずつ よむね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I have one more book. Ask me!",
+                "ja": "もう 1さつ あるの。きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "What do you recommend?",
+                  "ja": "なにが おすすめ？",
+                  "reply": {
+                    "en": "I recommend this dinosaur book! It's so cool!",
+                    "ja": "この きょうりゅうの ほんが おすすめ！ すごく かっこいいの！"
+                  }
+                },
+                {
+                  "en": "Is it funny?",
+                  "ja": "おもしろい？",
+                  "reply": {
+                    "en": "Yes! It's very funny!",
+                    "ja": "うん！ とっても おもしろいよ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's read together!",
+            "ja": "いっしょに よもうね！"
+          }
         }
       },
       "recap": {
@@ -7966,11 +10182,164 @@
         ],
         "aiTask": {
           "goalJa": "キコと、I recommend ～. It's ～. で おすすめの たべものを つたえよう",
-          "starterEn": "I recommend apple pie. It's sweet. What food do you recommend?",
+          "starterEn": "Let's make a cafe menu! I recommend apple pie. It's sweet. What do you recommend?",
           "targetExpressions": [
             "I recommend ～.",
             "It's ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's make a cafe menu! I recommend apple pie. It's sweet. What do you recommend?",
+                "ja": "カフェの メニューを つくろう！ アップルパイが おすすめ。あまいよ。きみの おすすめは？"
+              },
+              "answers": [
+                {
+                  "en": "I recommend this ramen. It's delicious.",
+                  "ja": "この ラーメンが おすすめ。とても おいしいよ。",
+                  "reply": {
+                    "en": "Yum! Let's put it on the menu!",
+                    "ja": "おいしそう！ メニューに いれよう！"
+                  }
+                },
+                {
+                  "en": "I recommend curry. It's a little spicy.",
+                  "ja": "カレーが おすすめ。ちょっと からいよ。",
+                  "reply": {
+                    "en": "Nice! Spicy curry!",
+                    "ja": "いいね！ ピリッと カレー！"
+                  }
+                },
+                {
+                  "en": "I recommend 〇〇.",
+                  "ja": "〇〇 が おすすめ。",
+                  "reply": {
+                    "en": "Good idea!",
+                    "ja": "いい かんがえ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Yum! What drink do you recommend?",
+                "ja": "おいしそう！ のみものは なにが おすすめ？"
+              },
+              "answers": [
+                {
+                  "en": "I recommend orange juice. It's fresh!",
+                  "ja": "オレンジジュースが おすすめ。しんせんだよ！",
+                  "reply": {
+                    "en": "Yes! Fresh and sweet!",
+                    "ja": "そう！ しんせんで あまい！"
+                  }
+                },
+                {
+                  "en": "I recommend hot cocoa. It's warm.",
+                  "ja": "ホットココアが おすすめ。あたたかいよ。",
+                  "reply": {
+                    "en": "Yes! Good for winter!",
+                    "ja": "そう！ ふゆに ぴったり！"
+                  }
+                },
+                {
+                  "en": "I recommend green tea.",
+                  "ja": "おちゃが おすすめ。",
+                  "reply": {
+                    "en": "Nice! It's good with sweets!",
+                    "ja": "いいね！ おかしに あうよね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What dessert do you like?",
+                "ja": "どんな デザートが すき？"
+              },
+              "answers": [
+                {
+                  "en": "I like ice cream.",
+                  "ja": "アイスクリームが すき。",
+                  "reply": {
+                    "en": "Me too! Cold and sweet!",
+                    "ja": "わたしも！ つめたくて あまい！"
+                  }
+                },
+                {
+                  "en": "I like pancakes!",
+                  "ja": "パンケーキが すき！",
+                  "reply": {
+                    "en": "Yum! With honey!",
+                    "ja": "おいしそう！ はちみつを かけて！"
+                  }
+                },
+                {
+                  "en": "I like 〇〇.",
+                  "ja": "〇〇 が すき。",
+                  "reply": {
+                    "en": "Oh, nice!",
+                    "ja": "いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's put it on the menu! Is it sweet?",
+                "ja": "メニューに いれよう！ それは あまい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! It's very sweet.",
+                  "ja": "うん！ とても あまいよ。",
+                  "reply": {
+                    "en": "Kids will love it!",
+                    "ja": "こどもたちが よろこぶね！"
+                  }
+                },
+                {
+                  "en": "Yes! It's sweet and soft.",
+                  "ja": "うん！ あまくて やわらかいよ。",
+                  "reply": {
+                    "en": "Yum! I want some now!",
+                    "ja": "おいしそう！ いま たべたい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now I'm a customer! What do you recommend?",
+                "ja": "こんどは わたしが おきゃくさん！ なにが おすすめ？"
+              },
+              "answers": [
+                {
+                  "en": "I recommend apple pie. Try it!",
+                  "ja": "アップルパイが おすすめ。たべてみて！",
+                  "reply": {
+                    "en": "OK! One apple pie, please!",
+                    "ja": "じゃあ、アップルパイを ひとつ ください！"
+                  }
+                },
+                {
+                  "en": "I recommend the ramen. It's delicious!",
+                  "ja": "ラーメンが おすすめ。とても おいしいよ！",
+                  "reply": {
+                    "en": "OK! One ramen, please!",
+                    "ja": "じゃあ、ラーメンを ひとつ ください！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Our cafe menu is ready! Let's open the cafe!",
+            "ja": "カフェの メニュー、できあがり！ おみせを ひらこう！"
+          }
         }
       },
       "recap": {
@@ -8458,11 +10827,156 @@
         ],
         "aiTask": {
           "goalJa": "キコと、I recommend ～. You can ～. で まちの おすすめの ばしょを つたえよう（ほんとうの まちの なまえや ばしょの なまえは いわなくて OK）",
-          "starterEn": "I recommend the park. It's beautiful. What place do you recommend?",
+          "starterEn": "Let's make a town guide for visitors! What place do you recommend?",
           "targetExpressions": [
             "I recommend ～.",
             "You can ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's make a town guide for visitors! What place do you recommend?",
+                "ja": "おきゃくさんむけの まちの ガイドを つくろう！ どの ばしょが おすすめ？"
+              },
+              "answers": [
+                {
+                  "en": "I recommend the library. You can read many books.",
+                  "ja": "としょかんが おすすめ。ほんが たくさん よめるよ。",
+                  "reply": {
+                    "en": "Nice! It's quiet and fun!",
+                    "ja": "いいね！ しずかで たのしい！"
+                  }
+                },
+                {
+                  "en": "I recommend the beach. You can swim.",
+                  "ja": "うみが おすすめ。およげるよ。",
+                  "reply": {
+                    "en": "Yes! The sea is beautiful!",
+                    "ja": "そう！ うみが きれい！"
+                  }
+                },
+                {
+                  "en": "I recommend the zoo. You can see lions.",
+                  "ja": "どうぶつえんが おすすめ。ライオンが みられるよ。",
+                  "reply": {
+                    "en": "Roar! Great idea!",
+                    "ja": "ガオー！ いい かんがえ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I recommend the park. What can visitors do there?",
+                "ja": "わたしは こうえんが おすすめ。おきゃくさんは そこで なにが できる？"
+              },
+              "answers": [
+                {
+                  "en": "You can see many flowers.",
+                  "ja": "おはなが たくさん みられるよ。",
+                  "reply": {
+                    "en": "Yes! It's beautiful in spring!",
+                    "ja": "そう！ はるは とても きれい！"
+                  }
+                },
+                {
+                  "en": "You can play soccer.",
+                  "ja": "サッカーが できるよ。",
+                  "reply": {
+                    "en": "Yes! The field is big!",
+                    "ja": "そう！ ひろばが ひろいの！"
+                  }
+                },
+                {
+                  "en": "You can have a picnic.",
+                  "ja": "ピクニックが できるよ。",
+                  "reply": {
+                    "en": "Yummy! Good idea!",
+                    "ja": "おいしそう！ いい かんがえ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I have one more place. Ask me!",
+                "ja": "もう ひとつ ばしょが あるの。きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "What do you recommend?",
+                  "ja": "なにが おすすめ？",
+                  "reply": {
+                    "en": "I recommend the museum. You can see dinosaurs!",
+                    "ja": "はくぶつかんが おすすめ。きょうりゅうが みられるよ！"
+                  }
+                },
+                {
+                  "en": "Is it the museum?",
+                  "ja": "はくぶつかん？",
+                  "reply": {
+                    "en": "Yes! You can see dinosaurs there!",
+                    "ja": "そう！ そこで きょうりゅうが みられるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What place is good in summer?",
+                "ja": "なつは どの ばしょが いい？"
+              },
+              "answers": [
+                {
+                  "en": "I recommend the pool. You can swim!",
+                  "ja": "プールが おすすめ。およげるよ！",
+                  "reply": {
+                    "en": "Splash! So cool!",
+                    "ja": "ザブーン！ すずしいね！"
+                  }
+                },
+                {
+                  "en": "I recommend the river. You can catch fish.",
+                  "ja": "かわが おすすめ。さかなが つれるよ。",
+                  "reply": {
+                    "en": "Fun! Let's try!",
+                    "ja": "たのしそう！ やってみよう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What about food? What can visitors eat?",
+                "ja": "たべものは どう？ おきゃくさんは なにが たべられる？"
+              },
+              "answers": [
+                {
+                  "en": "You can eat yummy ramen.",
+                  "ja": "おいしい ラーメンが たべられるよ。",
+                  "reply": {
+                    "en": "Yum! I'll write it down!",
+                    "ja": "おいしそう！ かいて おくね！"
+                  }
+                },
+                {
+                  "en": "You can eat ice cream at the park.",
+                  "ja": "こうえんで アイスクリームが たべられるよ。",
+                  "reply": {
+                    "en": "Nice! A cold treat!",
+                    "ja": "いいね！ つめたい おやつ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Visitors will love our town guide!",
+            "ja": "おきゃくさん、まちの ガイドを きっと きにいるね！"
+          }
         }
       },
       "recap": {
@@ -8937,11 +11451,164 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、I recommend ～. と You can ～. で おすすめと りゆうを つたえよう（ばしょの なまえは いわなくて OK）",
-          "starterEn": "I recommend the zoo. You can see pandas. What do you recommend? Why?",
+          "starterEn": "Let's talk about weekend trips! I recommend the zoo. You can see pandas! What do you recommend?",
           "targetExpressions": [
             "I recommend ～.",
             "You can ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's talk about weekend trips! I recommend the zoo. You can see pandas! What do you recommend?",
+                "ja": "しゅうまつの おでかけの はなしを しよう！ ぼくは どうぶつえんが おすすめ。パンダが みられるよ！ きみの おすすめは？"
+              },
+              "answers": [
+                {
+                  "en": "I recommend the aquarium. You can see sea turtles.",
+                  "ja": "すいぞくかんが おすすめ。ウミガメが みられるよ。",
+                  "reply": {
+                    "en": "Cool! I love sea turtles!",
+                    "ja": "いいね！ ウミガメ だいすき！"
+                  }
+                },
+                {
+                  "en": "I recommend the park. You can ride bikes.",
+                  "ja": "こうえんが おすすめ。じてんしゃに のれるよ。",
+                  "reply": {
+                    "en": "Fun! Let's ride together!",
+                    "ja": "たのしそう！ いっしょに のろう！"
+                  }
+                },
+                {
+                  "en": "I recommend the mountains. You can climb.",
+                  "ja": "やまが おすすめ。のぼれるよ。",
+                  "reply": {
+                    "en": "Wow! Good exercise!",
+                    "ja": "わあ！ いい うんどうに なるね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why do you recommend it?",
+                "ja": "どうして おすすめなの？"
+              },
+              "answers": [
+                {
+                  "en": "It's fun for children.",
+                  "ja": "こどもに とって たのしいから。",
+                  "reply": {
+                    "en": "Great reason!",
+                    "ja": "いい りゆう！"
+                  }
+                },
+                {
+                  "en": "Because it's big and fun!",
+                  "ja": "ひろくて たのしいから！",
+                  "reply": {
+                    "en": "Sounds great!",
+                    "ja": "よさそう！"
+                  }
+                },
+                {
+                  "en": "Because it's beautiful!",
+                  "ja": "きれいだから！",
+                  "reply": {
+                    "en": "Sounds pretty!",
+                    "ja": "きれいそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me!",
+                "ja": "こんどは きみが きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "Why do you recommend the zoo?",
+                  "ja": "どうして どうぶつえんが おすすめなの？",
+                  "reply": {
+                    "en": "It's fun! My uncle took me there.",
+                    "ja": "たのしいから！ おじさんが つれて いって くれたんだ。"
+                  }
+                },
+                {
+                  "en": "Can you see lions there?",
+                  "ja": "そこで ライオンも みられる？",
+                  "reply": {
+                    "en": "Yes! You can see lions and giraffes!",
+                    "ja": "うん！ ライオンも キリンも みられるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh no, it's rainy! What's good on a rainy day?",
+                "ja": "あれっ、あめだ！ あめの ひは なにが いい？"
+              },
+              "answers": [
+                {
+                  "en": "I recommend the museum. You can see dinosaurs.",
+                  "ja": "はくぶつかんが おすすめ。きょうりゅうが みられるよ。",
+                  "reply": {
+                    "en": "Good idea! Dinosaurs are cool!",
+                    "ja": "いい かんがえ！ きょうりゅう、かっこいい！"
+                  }
+                },
+                {
+                  "en": "I recommend the library. You can read books.",
+                  "ja": "としょかんが おすすめ。ほんが よめるよ。",
+                  "reply": {
+                    "en": "Nice! Quiet and cozy!",
+                    "ja": "いいね！ しずかで おちつくね！"
+                  }
+                },
+                {
+                  "en": "I recommend the movies. You can eat popcorn!",
+                  "ja": "えいがかんが おすすめ。ポップコーンが たべられるよ！",
+                  "reply": {
+                    "en": "Yum! I love popcorn!",
+                    "ja": "おいしそう！ ポップコーン だいすき！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And on a sunny day?",
+                "ja": "じゃあ、はれの ひは？"
+              },
+              "answers": [
+                {
+                  "en": "I recommend the beach. You can swim!",
+                  "ja": "うみが おすすめ。およげるよ！",
+                  "reply": {
+                    "en": "Splash! Let's go!",
+                    "ja": "ザブーン！ いこう！"
+                  }
+                },
+                {
+                  "en": "I recommend the park. You can play tag.",
+                  "ja": "こうえんが おすすめ。おにごっこが できるよ。",
+                  "reply": {
+                    "en": "Fun! I'm fast!",
+                    "ja": "たのしそう！ ぼく はやいよ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "I want to go to all of them!",
+            "ja": "ぜんぶ いって みたいな！"
+          }
         }
       },
       "recap": {
@@ -9437,12 +12104,157 @@
         ],
         "aiTask": {
           "goalJa": "リコと、I recommend ～. It's ～. You can ～. で おすすめずかんの 1ページを はっぴょうしよう",
-          "starterEn": "Let's make a recommendation book! I recommend sea turtles. They are cute. What do you recommend?",
+          "starterEn": "Let's make our recommendation book! I recommend sea turtles. They're cute. What do you recommend?",
           "targetExpressions": [
             "I recommend ～.",
             "It's ～.",
             "You can ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's make our recommendation book! I recommend sea turtles. They're cute. What do you recommend?",
+                "ja": "おすすめ ずかんを つくろう！ わたしは ウミガメが おすすめ。かわいいの。きみの おすすめは？"
+              },
+              "answers": [
+                {
+                  "en": "I recommend penguins. You can see them at the zoo.",
+                  "ja": "ペンギンが おすすめ。どうぶつえんで みられるよ。",
+                  "reply": {
+                    "en": "Nice! Penguins are so cute!",
+                    "ja": "いいね！ ペンギン、かわいい！"
+                  }
+                },
+                {
+                  "en": "I recommend apple pie. It's sweet.",
+                  "ja": "アップルパイが おすすめ。あまいよ。",
+                  "reply": {
+                    "en": "Yum! A food page!",
+                    "ja": "おいしそう！ たべものの ページね！"
+                  }
+                },
+                {
+                  "en": "I recommend 〇〇.",
+                  "ja": "〇〇 が おすすめ。",
+                  "reply": {
+                    "en": "Good idea!",
+                    "ja": "いい かんがえ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's draw the cover! What color do you want?",
+                "ja": "ひょうしを かこう！ なにいろに する？"
+              },
+              "answers": [
+                {
+                  "en": "Blue, like the sea!",
+                  "ja": "うみみたいな あお！",
+                  "reply": {
+                    "en": "Beautiful! I love blue!",
+                    "ja": "きれい！ あお だいすき！"
+                  }
+                },
+                {
+                  "en": "Green and yellow!",
+                  "ja": "みどりと きいろ！",
+                  "reply": {
+                    "en": "So bright! Nice!",
+                    "ja": "あかるいね！ いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now the first page! Tell me about your favorite animal.",
+                "ja": "さいしょの ページ！ すきな どうぶつの ことを おしえて。"
+              },
+              "answers": [
+                {
+                  "en": "I recommend koalas. You can see them in Australia.",
+                  "ja": "コアラが おすすめ。オーストラリアで みられるよ。",
+                  "reply": {
+                    "en": "Cute! I'll draw a koala!",
+                    "ja": "かわいい！ コアラを かくね！"
+                  }
+                },
+                {
+                  "en": "I recommend pandas. They eat bamboo.",
+                  "ja": "パンダが おすすめ。ささを たべるよ。",
+                  "reply": {
+                    "en": "Nice! Munch, munch!",
+                    "ja": "いいね！ モグモグ！"
+                  }
+                },
+                {
+                  "en": "I recommend owls. You can see them at night.",
+                  "ja": "フクロウが おすすめ。よるに みられるよ。",
+                  "reply": {
+                    "en": "Hoot, hoot! Cool!",
+                    "ja": "ホー ホー！ かっこいい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Next page! What food do you recommend?",
+                "ja": "つぎの ページ！ どんな たべものが おすすめ？"
+              },
+              "answers": [
+                {
+                  "en": "I recommend curry. It's spicy and yummy.",
+                  "ja": "カレーが おすすめ。からくて おいしいよ。",
+                  "reply": {
+                    "en": "Yum! I'll write that!",
+                    "ja": "おいしそう！ かいて おくね！"
+                  }
+                },
+                {
+                  "en": "I recommend cookies. You can make them at home.",
+                  "ja": "クッキーが おすすめ。いえで つくれるよ。",
+                  "reply": {
+                    "en": "Fun! Let's bake some!",
+                    "ja": "たのしそう！ やいて みよう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Our book is done! What do we say to everyone?",
+                "ja": "ずかんが できたね！ みんなに なんて いう？"
+              },
+              "answers": [
+                {
+                  "en": "Please read our book!",
+                  "ja": "わたしたちの ほんを よんでね！",
+                  "reply": {
+                    "en": "Yes! I hope everyone reads it!",
+                    "ja": "そう！ みんなが よんで くれると いいね！"
+                  }
+                },
+                {
+                  "en": "Our book is fun! Read it, everyone!",
+                  "ja": "たのしい ほんだよ！ みんな よんでね！",
+                  "reply": {
+                    "en": "Yes! Read it, everyone!",
+                    "ja": "そう！ みんな、よんでね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a wonderful book!",
+            "ja": "すてきな ずかんだね！"
+          }
         }
       },
       "recap": {
@@ -9929,11 +12741,140 @@
         ],
         "aiTask": {
           "goalJa": "キコと、We can ～. と Let's ～. で うみを まもる アイデアを つたえよう",
-          "starterEn": "The beach is dirty. We can pick up trash. What can we do?",
+          "starterEn": "Look at the beach. There's a lot of trash! What can we do?",
           "targetExpressions": [
             "We can ～.",
             "Let's ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look at the beach. There's a lot of trash! What can we do?",
+                "ja": "すなはまを みて。ゴミが いっぱい！ わたしたちに なにが できる？"
+              },
+              "answers": [
+                {
+                  "en": "We can pick up trash.",
+                  "ja": "ゴミを ひろえるよ。",
+                  "reply": {
+                    "en": "Yes! Here's a bag!",
+                    "ja": "そう！ ふくろを どうぞ！"
+                  }
+                },
+                {
+                  "en": "Let's clean the beach!",
+                  "ja": "すなはまを そうじしよう！",
+                  "reply": {
+                    "en": "Good idea! Let's start!",
+                    "ja": "いい かんがえ！ はじめよう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! A plastic straw. It's bad for sea animals. What can we use?",
+                "ja": "みて！ プラスチックの ストロー。うみの いきものに よくないの。なにを つかえる？"
+              },
+              "answers": [
+                {
+                  "en": "We can use paper straws.",
+                  "ja": "かみの ストローを つかえるよ。",
+                  "reply": {
+                    "en": "Yes! Paper straws are better!",
+                    "ja": "そう！ かみの ストローの ほうが いいね！"
+                  }
+                },
+                {
+                  "en": "We can drink without straws.",
+                  "ja": "ストロー なしで のめるよ。",
+                  "reply": {
+                    "en": "Good idea! Easy!",
+                    "ja": "いい かんがえ！ かんたん！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What about plastic bottles?",
+                "ja": "ペットボトルは どう する？"
+              },
+              "answers": [
+                {
+                  "en": "We can put them in the recycling bin.",
+                  "ja": "リサイクルの ゴミばこに いれられるよ。",
+                  "reply": {
+                    "en": "Yes! They can become new things!",
+                    "ja": "そう！ あたらしい ものに なれるの！"
+                  }
+                },
+                {
+                  "en": "Let's take them home!",
+                  "ja": "いえに もって かえろう！",
+                  "reply": {
+                    "en": "Good! No trash on the beach!",
+                    "ja": "いいね！ すなはまに ゴミを のこさない！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "This bag is full! How many bottles?",
+                "ja": "ふくろが いっぱい！ ボトルは いくつ？"
+              },
+              "answers": [
+                {
+                  "en": "Ten bottles!",
+                  "ja": "10ぽん！",
+                  "reply": {
+                    "en": "Wow! That's a lot!",
+                    "ja": "わあ！ たくさんだね！"
+                  }
+                },
+                {
+                  "en": "Twelve bottles!",
+                  "ja": "12ほん！",
+                  "reply": {
+                    "en": "Wow! So many!",
+                    "ja": "わあ！ そんなに！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "We did it! The beach is clean. What can we do next time?",
+                "ja": "できたね！ すなはまが きれいに なった。つぎは なにが できる？"
+              },
+              "answers": [
+                {
+                  "en": "Let's come again next month!",
+                  "ja": "らいげつ また こよう！",
+                  "reply": {
+                    "en": "Yes! Let's do it!",
+                    "ja": "そう！ そうしよう！"
+                  }
+                },
+                {
+                  "en": "We can tell our friends.",
+                  "ja": "ともだちに おしえられるよ。",
+                  "reply": {
+                    "en": "Great! More friends, more help!",
+                    "ja": "いいね！ なかまが ふえるね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thank you for helping the sea!",
+            "ja": "うみを たすけて くれて ありがとう！"
+          }
         }
       },
       "recap": {
@@ -10418,11 +13359,148 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、We can ～. と Let's ～. で みずを まもる アイデアを つたえよう",
-          "starterEn": "Let's save water! We can turn off the water. What else can we do?",
+          "starterEn": "Oops! I left the water on. What can I do?",
           "targetExpressions": [
             "We can ～.",
             "Let's ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Oops! I left the water on. What can I do?",
+                "ja": "あっ！ みずを だしっぱなしに しちゃった。どう すれば いい？"
+              },
+              "answers": [
+                {
+                  "en": "Turn off the water!",
+                  "ja": "みずを とめて！",
+                  "reply": {
+                    "en": "Oh! Thanks!",
+                    "ja": "あっ！ ありがとう！"
+                  }
+                },
+                {
+                  "en": "Don't leave the water on!",
+                  "ja": "だしっぱなしに しないで！",
+                  "reply": {
+                    "en": "Sorry! I'll turn it off!",
+                    "ja": "ごめん！ とめるね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "We brush our teeth every day. How can we save water?",
+                "ja": "ぼくたちは まいにち はを みがくね。どうやって みずを たいせつに できる？"
+              },
+              "answers": [
+                {
+                  "en": "We can turn off the water.",
+                  "ja": "みずを とめられるよ。",
+                  "reply": {
+                    "en": "Yes! Turn it off when you brush!",
+                    "ja": "そう！ みがく ときは とめよう！"
+                  }
+                },
+                {
+                  "en": "We can use a cup.",
+                  "ja": "コップを つかえるよ。",
+                  "reply": {
+                    "en": "Good idea! Just one cup!",
+                    "ja": "いい かんがえ！ コップ 1ぱい だけ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What about showers?",
+                "ja": "シャワーは どう？"
+              },
+              "answers": [
+                {
+                  "en": "We can take short showers.",
+                  "ja": "シャワーを みじかく できるよ。",
+                  "reply": {
+                    "en": "Yes! Quick, quick!",
+                    "ja": "そう！ はやく、はやく！"
+                  }
+                },
+                {
+                  "en": "Let's be fast in the shower!",
+                  "ja": "シャワーは はやく しよう！",
+                  "reply": {
+                    "en": "OK! Five minutes!",
+                    "ja": "うん！ 5ふん！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Water is important for all living things. Let's make a poster! What can we write?",
+                "ja": "みずは すべての いきものに だいじ。ポスターを つくろう！ なんて かく？"
+              },
+              "answers": [
+                {
+                  "en": "Let's save water!",
+                  "ja": "みずを たいせつに しよう！",
+                  "reply": {
+                    "en": "Great words! I'll write it big!",
+                    "ja": "いい ことば！ おおきく かくね！"
+                  }
+                },
+                {
+                  "en": "Turn it off! Save water!",
+                  "ja": "とめよう！ みずを たいせつに！",
+                  "reply": {
+                    "en": "Short and strong! Nice!",
+                    "ja": "みじかくて つよい！ いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What can you do at home?",
+                "ja": "いえでは なにが できる？"
+              },
+              "answers": [
+                {
+                  "en": "I can turn off the water.",
+                  "ja": "みずを とめられるよ。",
+                  "reply": {
+                    "en": "Great! Every drop helps!",
+                    "ja": "いいね！ ひとしずくでも たすけに なるよ！"
+                  }
+                },
+                {
+                  "en": "I can tell my family.",
+                  "ja": "かぞくに おしえられるよ。",
+                  "reply": {
+                    "en": "Nice! Your family can help, too!",
+                    "ja": "いいね！ かぞくも てつだって くれるね！"
+                  }
+                },
+                {
+                  "en": "I can 〇〇.",
+                  "ja": "〇〇 が できるよ。",
+                  "reply": {
+                    "en": "Wow, great!",
+                    "ja": "わあ、すごい！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's save water every day!",
+            "ja": "まいにち みずを たいせつに しようね！"
+          }
         }
       },
       "recap": {
@@ -10911,11 +13989,140 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、We can ～. と Let's ～. で 3つの R の アイデアを つたえよう",
-          "starterEn": "Reduce, reuse, recycle! We can use our own bags. What can you do?",
+          "starterEn": "Welcome to the recycling center! Reduce, reuse, recycle! What can we do?",
           "targetExpressions": [
             "We can ～.",
             "Let's ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Welcome to the recycling center! Reduce, reuse, recycle! What can we do?",
+                "ja": "リサイクルセンターへ ようこそ！ へらす、くりかえし つかう、リサイクル！ ぼくたちに なにが できる？"
+              },
+              "answers": [
+                {
+                  "en": "We can use our own bags.",
+                  "ja": "じぶんの ふくろを つかえるよ。",
+                  "reply": {
+                    "en": "Yes! Eco bags are great!",
+                    "ja": "そう！ エコバッグ、いいね！"
+                  }
+                },
+                {
+                  "en": "Let's recycle cans and bottles.",
+                  "ja": "かんと ボトルを リサイクルしよう。",
+                  "reply": {
+                    "en": "Yes! They can become new things!",
+                    "ja": "そう！ あたらしい ものに なれるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at this can. Where does it go?",
+                "ja": "この かんを みて。どこに いれる？"
+              },
+              "answers": [
+                {
+                  "en": "It goes in the blue box.",
+                  "ja": "あおい はこに いれるよ。",
+                  "reply": {
+                    "en": "That's right!",
+                    "ja": "そのとおり！"
+                  }
+                },
+                {
+                  "en": "Put it here!",
+                  "ja": "ここに いれて！",
+                  "reply": {
+                    "en": "OK! Drop it in!",
+                    "ja": "わかった！ ポンと いれよう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How can we reuse paper?",
+                "ja": "かみを どうやって また つかえる？"
+              },
+              "answers": [
+                {
+                  "en": "We can draw on the back.",
+                  "ja": "うらに えを かけるよ。",
+                  "reply": {
+                    "en": "Yes! I do it, too!",
+                    "ja": "そう！ ぼくも やってるよ！"
+                  }
+                },
+                {
+                  "en": "We can make paper planes!",
+                  "ja": "かみひこうきが つくれるよ！",
+                  "reply": {
+                    "en": "Fun! Let's fly them!",
+                    "ja": "たのしい！ とばそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at this old box. What can we make?",
+                "ja": "この ふるい はこを みて。なにが つくれる？"
+              },
+              "answers": [
+                {
+                  "en": "We can make a robot!",
+                  "ja": "ロボットが つくれるよ！",
+                  "reply": {
+                    "en": "Cool! Beep, beep!",
+                    "ja": "かっこいい！ ピピッ！"
+                  }
+                },
+                {
+                  "en": "We can make a house for Birimo!",
+                  "ja": "ビリモの いえが つくれるよ！",
+                  "reply": {
+                    "en": "Ha ha! Birimo will love it!",
+                    "ja": "あはは！ ビリモ、よろこぶね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I have an eco bag. Do you have one?",
+                "ja": "ぼくは エコバッグを もってるよ。きみは もってる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I use it for shopping.",
+                  "ja": "うん！ かいものに つかうよ。",
+                  "reply": {
+                    "en": "Great! Me too!",
+                    "ja": "いいね！ ぼくも！"
+                  }
+                },
+                {
+                  "en": "No. Let's make one!",
+                  "ja": "ううん。つくろう！",
+                  "reply": {
+                    "en": "Good idea! We can use an old shirt!",
+                    "ja": "いい かんがえ！ ふるい シャツで つくれるよ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Reduce, reuse, recycle! We can do it!",
+            "ja": "へらす、くりかえし つかう、リサイクル！ ぼくたちなら できる！"
+          }
         }
       },
       "recap": {
@@ -11403,11 +14610,148 @@
         ],
         "aiTask": {
           "goalJa": "リコと、We can ～. と Let's ～. で エネルギーを たいせつにする アイデアを つたえよう",
-          "starterEn": "Let's save energy! We can turn off the lights. What can you do?",
+          "starterEn": "Nobody is in this room. But the lights are on!",
           "targetExpressions": [
             "We can ～.",
             "Let's ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Nobody is in this room. But the lights are on!",
+                "ja": "この へやには だれも いない。でも でんきが ついてる！"
+              },
+              "answers": [
+                {
+                  "en": "Let's turn off the lights!",
+                  "ja": "でんきを けそう！",
+                  "reply": {
+                    "en": "Yes! Click!",
+                    "ja": "そう！ パチッ！"
+                  }
+                },
+                {
+                  "en": "We can turn off the TV, too.",
+                  "ja": "テレビも けせるよ。",
+                  "reply": {
+                    "en": "Good eyes! Let's turn it off!",
+                    "ja": "よく みてるね！ けそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Cars use a lot of energy. How can we go to the park?",
+                "ja": "くるまは エネルギーを たくさん つかうの。どうやって こうえんに いく？"
+              },
+              "answers": [
+                {
+                  "en": "We can walk.",
+                  "ja": "あるいて いけるよ。",
+                  "reply": {
+                    "en": "Yes! Walking is good for us!",
+                    "ja": "そう！ あるくのは からだに いいね！"
+                  }
+                },
+                {
+                  "en": "We can ride a bike.",
+                  "ja": "じてんしゃで いけるよ。",
+                  "reply": {
+                    "en": "Yes! Bikes are fast and fun!",
+                    "ja": "そう！ じてんしゃは はやくて たのしい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "It's cold in winter! How can we stay warm and save energy?",
+                "ja": "ふゆは さむいね！ エネルギーを たいせつに して あたたかく するには？"
+              },
+              "answers": [
+                {
+                  "en": "We can wear a sweater.",
+                  "ja": "セーターを きられるよ。",
+                  "reply": {
+                    "en": "Yes! Warm and cozy!",
+                    "ja": "そう！ あたたかくて ほっこり！"
+                  }
+                },
+                {
+                  "en": "Let's wear warm socks!",
+                  "ja": "あたたかい くつしたを はこう！",
+                  "reply": {
+                    "en": "Good idea! My feet are cold!",
+                    "ja": "いい かんがえ！ あしが つめたいの！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What about summer? It's so hot!",
+                "ja": "なつは どう？ とても あつい！"
+              },
+              "answers": [
+                {
+                  "en": "We can use a fan.",
+                  "ja": "せんぷうきを つかえるよ。",
+                  "reply": {
+                    "en": "Yes! It uses less energy!",
+                    "ja": "そう！ エネルギーが すくなくて すむね！"
+                  }
+                },
+                {
+                  "en": "Let's wear a hat and drink water!",
+                  "ja": "ぼうしを かぶって みずを のもう！",
+                  "reply": {
+                    "en": "Yes! Stay cool!",
+                    "ja": "そう！ すずしく しよう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Small things can help the earth! What can you do today?",
+                "ja": "ちいさな ことでも ちきゅうを たすけられる！ きょう なにが できる？"
+              },
+              "answers": [
+                {
+                  "en": "I can turn off the lights.",
+                  "ja": "でんきを けせるよ。",
+                  "reply": {
+                    "en": "Great! Every light counts!",
+                    "ja": "いいね！ ひとつでも だいじ！"
+                  }
+                },
+                {
+                  "en": "I can walk to school.",
+                  "ja": "がっこうまで あるけるよ。",
+                  "reply": {
+                    "en": "Nice! Good for you and the earth!",
+                    "ja": "いいね！ きみにも ちきゅうにも いいね！"
+                  }
+                },
+                {
+                  "en": "I can 〇〇.",
+                  "ja": "〇〇 が できるよ。",
+                  "reply": {
+                    "en": "Wow, great!",
+                    "ja": "わあ、すごい！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's save energy together!",
+            "ja": "いっしょに エネルギーを たいせつに しよう！"
+          }
         }
       },
       "recap": {
@@ -11905,11 +15249,156 @@
         ],
         "aiTask": {
           "goalJa": "キコと、We can ～. と Let's ～. で ちきゅうを まもる アイデアを だそう",
-          "starterEn": "Let's have an idea meeting! Let's use our own bottles. What's your idea?",
+          "starterEn": "Welcome to our idea meeting! How can we save the earth?",
           "targetExpressions": [
             "We can ～.",
             "Let's ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Welcome to our idea meeting! How can we save the earth?",
+                "ja": "アイデア かいぎへ ようこそ！ どうやって ちきゅうを まもれる？"
+              },
+              "answers": [
+                {
+                  "en": "Let's use our own bottles.",
+                  "ja": "じぶんの すいとうを つかおう。",
+                  "reply": {
+                    "en": "Yes! No more plastic bottles!",
+                    "ja": "うん！ もう ペットボトルは いらないね！"
+                  }
+                },
+                {
+                  "en": "We can save energy.",
+                  "ja": "エネルギーを たいせつに できるよ。",
+                  "reply": {
+                    "en": "Yes! Let's turn off the lights!",
+                    "ja": "そう！ でんきを けそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I have an idea, too. We can clean the beach every month!",
+                "ja": "わたしにも アイデアが あるよ。まいつき すなはまを そうじ できる！"
+              },
+              "answers": [
+                {
+                  "en": "That's a good idea!",
+                  "ja": "それは いい かんがえ！",
+                  "reply": {
+                    "en": "Thank you!",
+                    "ja": "ありがとう！"
+                  }
+                },
+                {
+                  "en": "Let's do it together!",
+                  "ja": "いっしょに やろう！",
+                  "reply": {
+                    "en": "Yes! Together is more fun!",
+                    "ja": "そう！ いっしょなら もっと たのしい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What can we do at school?",
+                "ja": "がっこうでは なにが できる？"
+              },
+              "answers": [
+                {
+                  "en": "We can turn off the lights.",
+                  "ja": "でんきを けせるよ。",
+                  "reply": {
+                    "en": "Yes! In empty rooms!",
+                    "ja": "そう！ だれも いない へやでね！"
+                  }
+                },
+                {
+                  "en": "We can recycle paper.",
+                  "ja": "かみを リサイクル できるよ。",
+                  "reply": {
+                    "en": "Yes! Paper can be new paper!",
+                    "ja": "そう！ かみは また かみに なるの！"
+                  }
+                },
+                {
+                  "en": "Let's grow flowers!",
+                  "ja": "おはなを そだてよう！",
+                  "reply": {
+                    "en": "Pretty! Bees will come!",
+                    "ja": "きれい！ ハチも くるね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And at home?",
+                "ja": "じゃあ、いえでは？"
+              },
+              "answers": [
+                {
+                  "en": "We can save water.",
+                  "ja": "みずを たいせつに できるよ。",
+                  "reply": {
+                    "en": "Yes! Turn off the water!",
+                    "ja": "そう！ みずを とめよう！"
+                  }
+                },
+                {
+                  "en": "We can eat all our food.",
+                  "ja": "ごはんを のこさず たべられるよ。",
+                  "reply": {
+                    "en": "Yes! No food in the trash!",
+                    "ja": "そう！ たべものを すてない！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's pick our best idea! Which one do you like?",
+                "ja": "いちばんの アイデアを えらぼう！ どれが すき？"
+              },
+              "answers": [
+                {
+                  "en": "I like the beach idea!",
+                  "ja": "すなはまの アイデアが すき！",
+                  "reply": {
+                    "en": "Me too! See you at the beach!",
+                    "ja": "わたしも！ すなはまで あおうね！"
+                  }
+                },
+                {
+                  "en": "I like the bottle idea!",
+                  "ja": "すいとうの アイデアが すき！",
+                  "reply": {
+                    "en": "Me too! It's easy to do!",
+                    "ja": "わたしも！ かんたんに できるね！"
+                  }
+                },
+                {
+                  "en": "I like all the ideas!",
+                  "ja": "ぜんぶの アイデアが すき！",
+                  "reply": {
+                    "en": "Me too! Let's try them all!",
+                    "ja": "わたしも！ ぜんぶ やって みよう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Great meeting! We can save the earth together!",
+            "ja": "すてきな かいぎ！ いっしょに ちきゅうを まもろうね！"
+          }
         }
       },
       "recap": {
@@ -12399,11 +15888,140 @@
         ],
         "aiTask": {
           "goalJa": "リコと、もんだい → We can ～. → Let's ～. の じゅんで みじかい ていあんを つたえよう",
-          "starterEn": "Let's make a speech! Sea turtles are in danger. We can use eco bags. What's your idea?",
+          "starterEn": "Let's write a speech! First, the problem. What animal is in danger?",
           "targetExpressions": [
             "We can ～.",
             "Let's ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's write a speech! First, the problem. What animal is in danger?",
+                "ja": "スピーチを かこう！ まずは もんだい。どの いきものが あぶない？"
+              },
+              "answers": [
+                {
+                  "en": "Sea turtles are in danger.",
+                  "ja": "ウミガメが あぶないよ。",
+                  "reply": {
+                    "en": "Yes. Let's write that first.",
+                    "ja": "そうね。それを さいしょに かこう。"
+                  }
+                },
+                {
+                  "en": "Whales are in danger.",
+                  "ja": "クジラが あぶないよ。",
+                  "reply": {
+                    "en": "Yes. Let's write that first.",
+                    "ja": "そうね。それを さいしょに かこう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why are they in danger?",
+                "ja": "どうして あぶないの？"
+              },
+              "answers": [
+                {
+                  "en": "Because of trash in the sea.",
+                  "ja": "うみの ゴミの せいだよ。",
+                  "reply": {
+                    "en": "Oh no. That's sad.",
+                    "ja": "たいへん。かなしいね。"
+                  }
+                },
+                {
+                  "en": "Because their homes are getting dirty.",
+                  "ja": "すみかが よごれて いるから。",
+                  "reply": {
+                    "en": "Yes. We need to help.",
+                    "ja": "そうね。たすけなきゃ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Next, what can we do?",
+                "ja": "つぎは、わたしたちに なにが できる？"
+              },
+              "answers": [
+                {
+                  "en": "We can use eco bags.",
+                  "ja": "エコバッグを つかえるよ。",
+                  "reply": {
+                    "en": "Good! Easy for everyone!",
+                    "ja": "いいね！ だれでも できる！"
+                  }
+                },
+                {
+                  "en": "We can pick up trash.",
+                  "ja": "ゴミを ひろえるよ。",
+                  "reply": {
+                    "en": "Good! Let's write it!",
+                    "ja": "いいね！ かこう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Last, ask everyone to help!",
+                "ja": "さいごに、みんなに たすけてって よびかけて！"
+              },
+              "answers": [
+                {
+                  "en": "Let's save the sea animals!",
+                  "ja": "うみの いきものを まもろう！",
+                  "reply": {
+                    "en": "Strong words! Nice!",
+                    "ja": "つよい ことば！ いいね！"
+                  }
+                },
+                {
+                  "en": "Let's help the animals together!",
+                  "ja": "いっしょに いきものを たすけよう！",
+                  "reply": {
+                    "en": "Yes! Everyone can help!",
+                    "ja": "そう！ みんなで たすけられる！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now say the whole speech! Ready?",
+                "ja": "こんどは スピーチを ぜんぶ いって！ いい？"
+              },
+              "answers": [
+                {
+                  "en": "Sea turtles are in danger. We can use eco bags.",
+                  "ja": "ウミガメが あぶない。エコバッグを つかえるよ。",
+                  "reply": {
+                    "en": "Wonderful speech!",
+                    "ja": "すばらしい スピーチ！"
+                  }
+                },
+                {
+                  "en": "We can pick up trash. Let's save the animals!",
+                  "ja": "ゴミを ひろえる。いきものを まもろう！",
+                  "reply": {
+                    "en": "Great! Clear and strong!",
+                    "ja": "いいね！ はっきりで つよい！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Your speech is great! Let's show everyone!",
+            "ja": "すてきな スピーチ！ みんなに きいて もらおう！"
+          }
         }
       },
       "recap": {
@@ -12903,12 +16521,165 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、ワールド10の ひょうげんで クイズを だそう・こたえよう",
-          "starterEn": "Welcome to the quiz show! Where do sea turtles live?",
+          "starterEn": "Welcome to the Earth Quiz Show! Question one. Where do sea turtles live?",
           "targetExpressions": [
             "Where do ～ live?",
             "Where is ～ from?",
             "In ～, people ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Welcome to the Earth Quiz Show! Question one. Where do sea turtles live?",
+                "ja": "ちきゅう クイズショーへ ようこそ！ だい1もん。ウミガメは どこに すんでいる？"
+              },
+              "answers": [
+                {
+                  "en": "They live in warm seas.",
+                  "ja": "あたたかい うみに すんでいるよ。",
+                  "reply": {
+                    "en": "Correct! One point!",
+                    "ja": "せいかい！ 1てん！"
+                  }
+                },
+                {
+                  "en": "In the sea!",
+                  "ja": "うみ！",
+                  "reply": {
+                    "en": "That's right! One point!",
+                    "ja": "そのとおり！ 1てん！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Question two. Where is this chocolate from? Ghana or Canada?",
+                "ja": "だい2もん。この チョコレートは どこから？ ガーナ？ カナダ？"
+              },
+              "answers": [
+                {
+                  "en": "It's from Ghana!",
+                  "ja": "ガーナから！",
+                  "reply": {
+                    "en": "Correct! Two points!",
+                    "ja": "せいかい！ 2てん！"
+                  }
+                },
+                {
+                  "en": "Is it Canada?",
+                  "ja": "カナダ かな？",
+                  "reply": {
+                    "en": "Good try! It's from Ghana.",
+                    "ja": "おしい！ ガーナから だよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Question three. How do people say hello in Japan?",
+                "ja": "だい3もん。にほんでは どうやって あいさつする？"
+              },
+              "answers": [
+                {
+                  "en": "In Japan, people bow.",
+                  "ja": "にほんでは おじぎを するよ。",
+                  "reply": {
+                    "en": "Correct! Three points!",
+                    "ja": "せいかい！ 3てん！"
+                  }
+                },
+                {
+                  "en": "Bow! Like this!",
+                  "ja": "おじぎ！ こう だよ！",
+                  "reply": {
+                    "en": "That's right! Nice bow!",
+                    "ja": "そのとおり！ すてきな おじぎ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you're the quiz master! Ask me a question!",
+                "ja": "こんどは きみが クイズの しかいしゃ！ ぼくに もんだいを だして！"
+              },
+              "answers": [
+                {
+                  "en": "Where do penguins live?",
+                  "ja": "ペンギンは どこに すんでいる？",
+                  "reply": {
+                    "en": "I know! They live in cold places!",
+                    "ja": "わかった！ さむい ところに すんでいる！"
+                  }
+                },
+                {
+                  "en": "Where is this banana from?",
+                  "ja": "この バナナは どこから？",
+                  "reply": {
+                    "en": "I know! It's from the Philippines!",
+                    "ja": "わかった！ フィリピンから！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "One more question from you!",
+                "ja": "もう 1もん だして！"
+              },
+              "answers": [
+                {
+                  "en": "What do people eat in Italy?",
+                  "ja": "イタリアでは なにを たべる？",
+                  "reply": {
+                    "en": "Pasta! In Italy, people eat pasta!",
+                    "ja": "パスタ！ イタリアでは パスタを たべる！"
+                  }
+                },
+                {
+                  "en": "Where do koalas live?",
+                  "ja": "コアラは どこに すんでいる？",
+                  "reply": {
+                    "en": "In trees in Australia!",
+                    "ja": "オーストラリアの きの うえ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Final question! What food do people eat in India?",
+                "ja": "さいごの もんだい！ インドでは なにを よく たべる？"
+              },
+              "answers": [
+                {
+                  "en": "In India, people eat curry.",
+                  "ja": "インドでは カレーを たべるよ。",
+                  "reply": {
+                    "en": "Correct! Ten points! You win!",
+                    "ja": "せいかい！ 10てん！ きみの かち！"
+                  }
+                },
+                {
+                  "en": "Curry! I love it!",
+                  "ja": "カレー！ だいすき！",
+                  "reply": {
+                    "en": "Yes! Ten points!",
+                    "ja": "そう！ 10てん！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "You're the quiz champion!",
+            "ja": "クイズの チャンピオンだ！"
+          }
         }
       },
       "recap": {
@@ -13403,11 +17174,140 @@
         ],
         "aiTask": {
           "goalJa": "リコと、Look at this picture. ではじめて、Thank you for listening. で おわる みじかい スピーチを しよう",
-          "starterEn": "Let's practice! Look at this picture. Thank you for listening. Now you try!",
+          "starterEn": "The show is almost here! Let's practice. What do you say first?",
           "targetExpressions": [
             "Look at this picture.",
             "Thank you for listening."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "The show is almost here! Let's practice. What do you say first?",
+                "ja": "もうすぐ はっぴょうかい！ れんしゅうしよう。さいしょに なんて いう？"
+              },
+              "answers": [
+                {
+                  "en": "Look at this picture.",
+                  "ja": "この えを みて ください。",
+                  "reply": {
+                    "en": "Good start!",
+                    "ja": "いい はじまり！"
+                  }
+                },
+                {
+                  "en": "Hello, everyone! Look at this picture.",
+                  "ja": "みなさん、こんにちは！ この えを みて ください。",
+                  "reply": {
+                    "en": "Great! Nice and loud!",
+                    "ja": "いいね！ おおきな こえ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Good! Now hold up the picture. What is it?",
+                "ja": "いいね！ こんどは えを みせて。それは なに？"
+              },
+              "answers": [
+                {
+                  "en": "This is a sea turtle.",
+                  "ja": "これは ウミガメ です。",
+                  "reply": {
+                    "en": "Nice! Everyone can see it.",
+                    "ja": "いいね！ みんなに みえるよ。"
+                  }
+                },
+                {
+                  "en": "It's a dirty beach.",
+                  "ja": "よごれた すなはま です。",
+                  "reply": {
+                    "en": "Oh no! That's a strong picture.",
+                    "ja": "たいへん！ つたわる えね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Good! Next, the problem and your idea!",
+                "ja": "いいね！ つぎは もんだいと きみの アイデア！"
+              },
+              "answers": [
+                {
+                  "en": "Sea turtles are in danger. We can pick up trash.",
+                  "ja": "ウミガメが あぶない。ゴミを ひろえるよ。",
+                  "reply": {
+                    "en": "Clear and strong!",
+                    "ja": "はっきりで つよい！"
+                  }
+                },
+                {
+                  "en": "Trash is bad for the sea. Let's clean the beach!",
+                  "ja": "ゴミは うみに よくない。すなはまを そうじしよう！",
+                  "reply": {
+                    "en": "Great idea!",
+                    "ja": "いい かんがえ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Great! How do you end it?",
+                "ja": "いいね！ おわりは どう する？"
+              },
+              "answers": [
+                {
+                  "en": "Please help the earth. Thank you for listening.",
+                  "ja": "ちきゅうを たすけて ください。きいて くれて ありがとう。",
+                  "reply": {
+                    "en": "Perfect! Clap, clap!",
+                    "ja": "かんぺき！ パチ パチ！"
+                  }
+                },
+                {
+                  "en": "Thank you for listening.",
+                  "ja": "きいて くれて ありがとう。",
+                  "reply": {
+                    "en": "Wonderful! Your voice was clear!",
+                    "ja": "すばらしい！ こえが はっきり してたよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's do it one more time! Go!",
+                "ja": "もう いっかい やろう！ どうぞ！"
+              },
+              "answers": [
+                {
+                  "en": "Look at this picture. Let's save turtles! Thank you for listening.",
+                  "ja": "この えを みて ください。カメを まもろう！ きいて くれて ありがとう。",
+                  "reply": {
+                    "en": "Amazing! You're ready!",
+                    "ja": "すごい！ じゅんび ばっちり！"
+                  }
+                },
+                {
+                  "en": "Look at this picture. We can help! Thank you for listening.",
+                  "ja": "この えを みて ください。わたしたちは たすけられる！ きいて くれて ありがとう。",
+                  "reply": {
+                    "en": "Super! Great voice!",
+                    "ja": "すごい！ いい こえ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "You're ready for the show! Great voice!",
+            "ja": "はっぴょうの じゅんび ばっちり！ いい こえ！"
+          }
         }
       },
       "recap": {
@@ -13899,12 +17799,189 @@
         ],
         "aiTask": {
           "goalJa": "キコと、ワールド10の ひょうげん（In ～, people ～. / I recommend ～. / We can ～.）を つなげて はなそう",
-          "starterEn": "Let's look back! In Japan, people eat fish. What do you recommend?",
+          "starterEn": "Let's walk around the island! Look, fishing boats! Do you like fish?",
           "targetExpressions": [
             "In ～, people ～.",
             "I recommend ～.",
             "We can ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's walk around the island! Look, fishing boats! Do you like fish?",
+                "ja": "しまを さんぽしよう！ みて、りょうせん！ きみは さかな すき？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! In Japan, people eat a lot of fish.",
+                  "ja": "うん！ にほんでは さかなを たくさん たべるよ。",
+                  "reply": {
+                    "en": "That's right! Sushi, yum!",
+                    "ja": "そのとおり！ すし、おいしい！"
+                  }
+                },
+                {
+                  "en": "No. I like meat.",
+                  "ja": "ううん。おにくが すき。",
+                  "reply": {
+                    "en": "Meat is yummy, too!",
+                    "ja": "おにくも おいしいよね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at the beach! It's clean now. How can we keep it clean?",
+                "ja": "すなはまを みて！ いまは きれい。どうやって きれいな ままに できる？"
+              },
+              "answers": [
+                {
+                  "en": "We can pick up trash.",
+                  "ja": "ゴミを ひろえるよ。",
+                  "reply": {
+                    "en": "Yes! Every time we come!",
+                    "ja": "そう！ くる たびにね！"
+                  }
+                },
+                {
+                  "en": "Let's keep the sea clean!",
+                  "ja": "うみを きれいに しよう！",
+                  "reply": {
+                    "en": "Yes! Let's keep it clean!",
+                    "ja": "そう！ きれいに しよう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's the aquarium! What do you recommend here?",
+                "ja": "すいぞくかんだよ！ ここで なにが おすすめ？"
+              },
+              "answers": [
+                {
+                  "en": "I recommend the sea turtles. They're cute!",
+                  "ja": "ウミガメが おすすめ。かわいいよ！",
+                  "reply": {
+                    "en": "Yes! I love them, too!",
+                    "ja": "そう！ わたしも だいすき！"
+                  }
+                },
+                {
+                  "en": "I recommend the dolphin show!",
+                  "ja": "イルカショーが おすすめ！",
+                  "reply": {
+                    "en": "Fun! They jump so high!",
+                    "ja": "たのしい！ とても たかく とぶよね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now the island cafe! What food do you recommend?",
+                "ja": "こんどは しまの カフェ！ どんな たべものが おすすめ？"
+              },
+              "answers": [
+                {
+                  "en": "I recommend apple pie. It's sweet.",
+                  "ja": "アップルパイが おすすめ。あまいよ。",
+                  "reply": {
+                    "en": "Yum! Let's get some!",
+                    "ja": "おいしそう！ たべよう！"
+                  }
+                },
+                {
+                  "en": "I recommend curry. It's spicy!",
+                  "ja": "カレーが おすすめ。からいよ！",
+                  "reply": {
+                    "en": "Spicy! I need water!",
+                    "ja": "からい！ みずが ほしい！"
+                  }
+                },
+                {
+                  "en": "I recommend 〇〇.",
+                  "ja": "〇〇 が おすすめ。",
+                  "reply": {
+                    "en": "Good idea!",
+                    "ja": "いい かんがえ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What other countries do you remember?",
+                "ja": "ほかに どんな くにを おぼえてる？"
+              },
+              "answers": [
+                {
+                  "en": "In Italy, people eat pasta.",
+                  "ja": "イタリアでは パスタを たべるよ。",
+                  "reply": {
+                    "en": "Yes! Yummy pasta!",
+                    "ja": "そう！ おいしい パスタ！"
+                  }
+                },
+                {
+                  "en": "In America, people shake hands.",
+                  "ja": "アメリカでは あくしゅを するよ。",
+                  "reply": {
+                    "en": "Yes! Let's shake hands!",
+                    "ja": "そう！ あくしゅしよう！"
+                  }
+                },
+                {
+                  "en": "In Mongolia, people ride horses.",
+                  "ja": "モンゴルでは うまに のるよ。",
+                  "reply": {
+                    "en": "Yes! Kids ride horses, too!",
+                    "ja": "そう！ こどもも うまに のるのよね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "The sun is going down. What can we do for the island?",
+                "ja": "おひさまが しずんで いくね。しまの ために なにが できる？"
+              },
+              "answers": [
+                {
+                  "en": "We can save water.",
+                  "ja": "みずを たいせつに できるよ。",
+                  "reply": {
+                    "en": "Yes! Water is important!",
+                    "ja": "そう！ みずは だいじ！"
+                  }
+                },
+                {
+                  "en": "We can use eco bags.",
+                  "ja": "エコバッグを つかえるよ。",
+                  "reply": {
+                    "en": "Yes! No plastic bags!",
+                    "ja": "そう！ ビニールぶくろは つかわない！"
+                  }
+                },
+                {
+                  "en": "Let's come back and clean again!",
+                  "ja": "また きて そうじしよう！",
+                  "reply": {
+                    "en": "Yes! Let's come back soon!",
+                    "ja": "そう！ また すぐ こようね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "I love this island! Thank you for the walk!",
+            "ja": "この しま、だいすき！ いっしょに あるいて くれて ありがとう！"
+          }
         }
       },
       "recap": {
@@ -14413,12 +18490,181 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと、ワールド10の ことばで ていあんスピーチを しよう（いきもの・せかい・おすすめ・できる こと。ほんとうの なまえや ばしょの なまえは いわなくて OK）",
-          "starterEn": "Welcome to the show! We can save the sea. Let's start today! Tell me your idea!",
+          "starterEn": "Welcome to the show! I'm so excited! Are you ready?",
           "targetExpressions": [
             "We can ～.",
             "Let's ～.",
             "I recommend ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Welcome to the show! I'm so excited! Are you ready?",
+                "ja": "はっぴょうかいへ ようこそ！ ぼく、わくわく してる！ じゅんび いい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I'm ready!",
+                  "ja": "うん！ じゅんび できた！",
+                  "reply": {
+                    "en": "Me too! Let's have fun!",
+                    "ja": "ぼくも！ たのしもう！"
+                  }
+                },
+                {
+                  "en": "Yes, but I'm a little nervous.",
+                  "ja": "うん、でも ちょっと どきどき する。",
+                  "reply": {
+                    "en": "That's OK! You can do it!",
+                    "ja": "だいじょうぶ！ きみなら できる！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "First, animals! Tell me about sea turtles.",
+                "ja": "まずは いきもの！ ウミガメの ことを おしえて。"
+              },
+              "answers": [
+                {
+                  "en": "Sea turtles live in the sea.",
+                  "ja": "ウミガメは うみに すんでいるよ。",
+                  "reply": {
+                    "en": "Yes! They swim so far!",
+                    "ja": "そう！ とても とおくまで およぐね！"
+                  }
+                },
+                {
+                  "en": "Sea turtles are in danger.",
+                  "ja": "ウミガメは あぶないんだ。",
+                  "reply": {
+                    "en": "Yes. We need to help them.",
+                    "ja": "そうだね。たすけなきゃ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Next, the world! What do people do in other countries?",
+                "ja": "つぎは せかい！ ほかの くにでは ひとは なにを する？"
+              },
+              "answers": [
+                {
+                  "en": "In India, people eat curry.",
+                  "ja": "インドでは カレーを たべるよ。",
+                  "reply": {
+                    "en": "Yum! I love curry!",
+                    "ja": "おいしそう！ カレー だいすき！"
+                  }
+                },
+                {
+                  "en": "In France, people kiss on the cheek.",
+                  "ja": "フランスでは ほっぺに キスを するよ。",
+                  "reply": {
+                    "en": "Oh! I'm shy!",
+                    "ja": "わあ！ はずかしい！"
+                  }
+                },
+                {
+                  "en": "In Australia, Christmas is in summer.",
+                  "ja": "オーストラリアでは クリスマスは なつ。",
+                  "reply": {
+                    "en": "Santa in shorts! Ha ha!",
+                    "ja": "はんズボンの サンタさん！ あはは！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now, your favorite thing! What do you recommend?",
+                "ja": "こんどは きみの すきな もの！ なにが おすすめ？"
+              },
+              "answers": [
+                {
+                  "en": "I recommend this book. It's exciting.",
+                  "ja": "この ほんが おすすめ。わくわく するよ。",
+                  "reply": {
+                    "en": "I want to read it!",
+                    "ja": "よんで みたい！"
+                  }
+                },
+                {
+                  "en": "I recommend the aquarium. You can see dolphins.",
+                  "ja": "すいぞくかんが おすすめ。イルカが みられるよ。",
+                  "reply": {
+                    "en": "Wow! Dolphins jump high!",
+                    "ja": "わあ！ イルカは たかく とぶね！"
+                  }
+                },
+                {
+                  "en": "I recommend 〇〇.",
+                  "ja": "〇〇 が おすすめ。",
+                  "reply": {
+                    "en": "Good idea!",
+                    "ja": "いい かんがえ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Last, your proposal! What can we do for the sea?",
+                "ja": "さいごに きみの ていあん！ うみの ために なにが できる？"
+              },
+              "answers": [
+                {
+                  "en": "We can pick up trash. Let's start today!",
+                  "ja": "ゴミを ひろえる。きょうから はじめよう！",
+                  "reply": {
+                    "en": "Great idea! Today!",
+                    "ja": "いい かんがえ！ きょうから！"
+                  }
+                },
+                {
+                  "en": "We can use eco bags. Let's save the sea!",
+                  "ja": "エコバッグを つかえる。うみを まもろう！",
+                  "reply": {
+                    "en": "Yes! Strong words!",
+                    "ja": "そう！ つよい ことば！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Wow! Now say it to everyone with me! Ready?",
+                "ja": "わあ！ さあ、ぼくと いっしょに みんなに いおう！ いい？"
+              },
+              "answers": [
+                {
+                  "en": "Let's save the sea together!",
+                  "ja": "いっしょに うみを まもろう！",
+                  "reply": {
+                    "en": "Yay! Everyone is clapping!",
+                    "ja": "やった！ みんな はくしゅ してる！"
+                  }
+                },
+                {
+                  "en": "We can do it! Let's start today!",
+                  "ja": "わたしたちなら できる！ きょうから はじめよう！",
+                  "reply": {
+                    "en": "Yay! What a big voice!",
+                    "ja": "やった！ おおきな こえ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a great show! Thank you, everyone!",
+            "ja": "すばらしい はっぴょうかい！ みんな、ありがとう！"
+          }
         }
       },
       "recap": {

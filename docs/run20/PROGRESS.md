@@ -116,3 +116,43 @@
 ### つぎ
 - A: ワールド8（L211〜240）から。小2 なので 4〜6 ターン。
 - C（選択肢の 意味の かさなり）・D（小1〜2 の 画面の 漢字）は まだ。
+
+## 2026-12-04 A（ワールド8〜10・L211〜300 の ロールプレイ台本）
+
+### やった こと
+- `scripts/roleplay/world-08.ts`・`world-09.ts`・`world-10.ts` に 台本を 書き、`npm run roleplay:merge -- 8 / 9 / 10` で world-08〜10.json に 入れた（aiTask.starterEn も 台本の さいしょの セリフに）。
+  - 小2 なので 4〜6 ターン。ワールド8: 5ターン 27・6ターン 3（L220・L235・L240）／ワールド9: 5ターン 25・6ターン 5（L245・L260・L265・L269・L270）／
+    ワールド10: 5ターン 27・6ターン 3（L297・L299・L300）。ふくしゅう・はっぴょうの レッスンを 6ターンに した。
+  - 1ターン 2〜3 の こたえ、こたえ ごとに 相手の 反応。相手は いままでの 相手（goalJa の なまえ）。日本語は ひらがな・カタカナ だけ（L1〜400。くにや けんの なまえも かな）。
+  - L240・L270・L300（ワールドの おわり）も「Let's go to World 9/10/11!」は 入れず、はっぴょうかいの なかの かいわに した。
+  - ほんとうの なまえ・まちの なまえを いわなくて よい レッスン（L231〜236・L280・L288・L289 など）は、〇〇 を なまえや ばしょの なまえに しない（すきな もの・とくいな こと だけ）。
+- **3人レビュー**（run9 の 方法・A 先生／B ESL 専門家／C 声優 を べつべつの エージェントで）: 2人 いじょうの 指摘 と 客観的な まちがい だけ なおした。
+  きろくは `docs/run20/changes/world-08.md`（20 か所）・`world-09.md`（15 か所）・`world-10.md`（24 か所）。
+  例: L212・L215 の つぎの セリフが 1つめの こたえの あと でしか つながらない、L238 の クイズの てんすうが 3てんを とばす、L267 の「だれが どこへ いった？」を 2人から えらぶ 形に、
+  L254 フランスパンは soft → crunchy、L275 イカは「ten arms」→「ten legs」、L300 すいぞくかんの クジラ → イルカ、「Brr」「Mmm」「Eek」など TTS が よみにくい ことばを けした。
+- merge の あとの english:lint で なおした もの: L277 の「Tochigi」（辞書に ない spelling error）→「Shizuoka」、1文が 8語を こえる 相手の セリフ（L212・L223・L252・L271・L274・L283）を みじかく、
+  L248 の「film」（uk-word）→「record」。それぞれの changes に 追記。
+- `tests/run20-roleplay.test.ts`: JSON と 台本ファイルの 一致を ワールド1〜10（300 レッスン）に ひろげ、L1〜300 が ぜんぶ 台本つき・ターン数が はんいに ある ことを たしかめる。
+- `docs/phrasebook.md` を 作りなおした。
+
+### きめた こと
+- 3つの ワールドを べつの エージェントで 同時に 書いた。エージェントは シェルが つかえなかった ので、シミュレーションは メインで うごかして 結果を つたえた（ワールドごとに 書いて レビューする やりかたは BRIEF の まま）。
+- チェックに あわせた 書きかた（`simulate.ts` は かえて いない）:
+  - 「Where…?」の あとは in / at / there / it's などが いる ので、「Go straight.」だけ・「I want to go to Italy.」・「I went to the sea.」は おかない。
+    みちあんないは「…Can you help me?」で おわらせて「Sure! Go straight.」、いきたい くには「Which country do you want to visit?」、なつやすみは「What did you do in summer?」と きく。
+  - 「～ is from ～.」の 目標は「Where is ～ from?」の あと（It's from ～. は OK）か、「Ask me!」の ターンで 子どもが きく。
+  - 「What can you do?」の こたえは I can だけ なので、We can の 目標は「What can we do?」「How can we ～?」で きく。
+  - 「Now you ask me!」「Your turn!」の まえに「I like / I want / I'm ～.」の 文を おかない（子どもが おなじ 形で こたえる きまりに なる）。L233 だけ わざと「I want ～. Your turn!」。
+  - 相手の 反応の 文（4語 いじょう）を つぎの ターンの 候補と おなじに しない（L234・L295 で 見つかった）。
+- english:lint の warn が 459 → 468 に ふえた。のこりは 目標の 文 そのもの（L232「We have a park, but we don't have a zoo.」10語、L250「In Japan, we take off our shoes at school.」9語）など、
+  ステージ1 の 1文 8語を こえる sentence-length warn なので のこした。
+
+### たしかめた こと
+- ワールド8・9・10 の シミュレーション（`npx tsx scripts/roleplay-sim.ts N`）: どれも 問題 0。
+- check:data: 問題の ある データ 0（レッスン 1,200・問題 442,953）。english:lint: error 0／warn 468。
+- tsc: エラー 0。vitest: ぜんぶ 実行で 3032/3032 成功（114 ファイル）。next build: 成功。
+- check:all の e2e・a11y・links・render（本物の DB・ブラウザ）は 今回も うごかして いない。新しい セリフの 音声は ブラウザの TTS（けんの なまえ Ehime・Niigata などの よみかたは まだ 耳で たしかめて いない）。
+
+### つぎ
+- A: ワールド11（L301〜330）から。小2（〜L400）は 4〜6 ターン・日本語は かな だけ。
+- C（選択肢の 意味の かさなり）・D（小1〜2 の 画面の 漢字）は まだ。

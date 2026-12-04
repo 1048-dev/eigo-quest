@@ -2,24 +2,24 @@
 
 - 日付: 2026-12-04
 - はんい: レッスン 1〜1200 ＋ としょかん ＋ 力だめし ＋ アプリの 文字（src・worksheets。フレーズブックだけ）（`npm run english:lint --`）
-- しらべた 文字列: 167549（1675 ユニット）
-- 結果: **error 0 / warn 459 / info 330**
+- しらべた 文字列: 170356（1675 ユニット）
+- 結果: **error 0 / warn 468 / info 376**
 
 ルールの いみは docs/english-style-guide.md §11。
 
 | rule | error | warn | info |
 |---|---:|---:|---:|
 | capitalization | 0 | 3 | 0 |
-| contraction | 0 | 0 | 85 |
+| contraction | 0 | 0 | 86 |
 | grammar-habit | 0 | 4 | 0 |
-| inconsistent-form | 0 | 17 | 0 |
-| lets-overuse | 0 | 0 | 89 |
-| near-duplicate | 0 | 0 | 9 |
+| inconsistent-form | 0 | 22 | 0 |
+| lets-overuse | 0 | 0 | 109 |
+| near-duplicate | 0 | 0 | 33 |
 | please-command | 0 | 0 | 17 |
 | punctuation | 0 | 325 | 0 |
-| sentence-length | 0 | 36 | 0 |
+| sentence-length | 0 | 40 | 0 |
 | stiff-phrase | 0 | 13 | 111 |
-| uk-word | 0 | 59 | 19 |
+| uk-word | 0 | 59 | 20 |
 | wasei-eigo | 0 | 2 | 0 |
 
 ## ユニットごと
@@ -66,6 +66,7 @@
   > Delicious. Very, very yummy! Rub your tummy. delicious は おいしい。Delicious!
 - **info** stiff-phrase `teacher.segments[2].subtitleEn` — "Very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
   > Delicious. Very, very yummy! Rub your tummy. Delicious!
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L0232 — We Don't Have a Zoo
 - **warn** sentence-length `school.expressions[2].en` — 10 words > 8 (stage 1): "We have a station, but we don't have an airport."  
@@ -74,6 +75,14 @@
   > We have a station, but we don't have an airport.
 - **warn** sentence-length `conversation.aiTask.starterEn` — 10 words > 8 (stage 1): "We have a station, but we don't have an airport."  
   > We have a station, but we don't have an airport. Do you have an aquarium in your town?
+- **warn** sentence-length `conversation.rolePlay.turns[0].partner.en` — 10 words > 8 (stage 1): "We have a station, but we don't have an airport."  
+  > We have a station, but we don't have an airport. Do you have an aquarium in your town?
+- **warn** sentence-length `conversation.rolePlay.turns[4].partner.en` — 10 words > 8 (stage 1): "We have a station, but we don't have an airport."  
+  > We have a station, but we don't have an airport. Say it like me!
+- **warn** sentence-length `conversation.rolePlay.turns[4].answers[0].en` — 10 words > 8 (stage 1): "We have a park, but we don't have a zoo."  
+  > We have a park, but we don't have a zoo.
+- **warn** sentence-length `conversation.rolePlay.turns[4].answers[1].en` — 10 words > 8 (stage 1): "We have a school, but we don't have a pool."  
+  > We have a school, but we don't have a pool.
 
 ### L0235 — Town Guidebook
 - **warn** sentence-length `school.expressions[1].en` — 10 words > 8 (stage 1): "We don't have a zoo, but we have a farm."  
@@ -85,13 +94,17 @@
 - **warn** sentence-length `conversation.lines[2].en` — 9 words > 8 (stage 1): "I sometimes read books in the library after lunch."  
   > I sometimes read books in the library after lunch.
 
+### L0250 — Schools Around the World
+- **warn** sentence-length `conversation.rolePlay.turns[4].answers[0].en` — 9 words > 8 (stage 1): "In Japan, we take off our shoes at school."  
+  > In Japan, we take off our shoes at school.
+
 ### L0252 — I Want to See the Pyramids
 - **warn** sentence-length `conversation.lines[0].en` — 9 words > 8 (stage 1): "Why do you want to go to Egypt, Haru?"  
   > Why do you want to go to Egypt, Haru?
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
-### L0264 — What Did You Do on Sunday?
-- **warn** sentence-length `conversation.aiTask.starterEn` — 10 words > 8 (stage 1): "I played with the cows on the farm on Sunday."  
-  > I played with the cows on the farm on Sunday. What did you do on Sunday?
+### L0254 — It's a Beautiful Country
+- **info** contraction `conversation.aiTask.starterEn` — "What is" → "what's"?
 
 ### L0266 — My Memory Speech
 - **warn** sentence-length `conversation.lines[0].en` — 9 words > 8 (stage 1): "Start with: Let me tell you about my summer."  
@@ -101,13 +114,20 @@
 - **info** stiff-phrase `teacher.segments[3].subtitleEn` — "Very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
   > Wonderful. Very, very good! Sparkle your fingers. Wonderful!
 
+### L0287 — My Recommended Food
+- **info** uk-word `conversation.rolePlay.turns[1].answers[2].reply.en` — "sweets" → candy (sweets is OK for 'sweet things')  
+  > Nice! It's good with sweets!
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
 ### L0290 — Our Recommendation Book
 - **info** please-command `conversation.lines[4].en` — "Please read our book, everyone." → Can you ~? / Let's ~. / plain imperative  
   > What a wonderful book! Please read our book, everyone.
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
 ### L0292 — Let's Save Water
 - **warn** sentence-length `conversation.lines[1].en` — 11 words > 8 (stage 1): "We can turn off the water when we brush our teeth."  
   > Oops! We can turn off the water when we brush our teeth.
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
 
 ### L0297 — Earth Quiz Show
 - **info** contraction `conversation.lines[4].en` — "What is" → "what's"?
@@ -2041,22 +2061,121 @@
 ### L0209 — Speech Rehearsal
 - **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
+### L0211 — Where Is the Station?
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
 ### L0218 — How Much Is It?
 - **info** near-duplicate `(lesson)` — lines differ by 1–2 letters (typo?)  
   > It's 500 yen. / It's 800 yen.
 - **info** near-duplicate `(lesson)` — lines differ by 1–2 letters (typo?)  
   > It's 500 yen. / It's 300 yen.
 - **info** near-duplicate `(lesson)` — lines differ by 1–2 letters (typo?)  
+  > It's 500 yen. / It's 300 yen!
+- **info** near-duplicate `(lesson)` — lines differ by 1–2 letters (typo?)  
+  > It's 500 yen. / It's 800 yen!
+- **info** near-duplicate `(lesson)` — lines differ by 1–2 letters (typo?)  
+  > It's 500 yen. / It's 200 yen.
+- **info** near-duplicate `(lesson)` — lines differ by 1–2 letters (typo?)  
+  > It's 500 yen. / It's 100 yen!
+- **info** near-duplicate `(lesson)` — lines differ by 1–2 letters (typo?)  
   > It's 800 yen. / It's 300 yen.
+- **info** near-duplicate `(lesson)` — lines differ by 1–2 letters (typo?)  
+  > It's 800 yen. / It's 300 yen!
+- **info** near-duplicate `(lesson)` — lines differ by 1–2 letters (typo?)  
+  > It's 800 yen. / It's 200 yen.
+- **info** near-duplicate `(lesson)` — lines differ by 1–2 letters (typo?)  
+  > It's 800 yen. / It's 100 yen!
+- **info** near-duplicate `(lesson)` — lines differ by 1–2 letters (typo?)  
+  > It's 300 yen. / It's 800 yen!
+- **info** near-duplicate `(lesson)` — lines differ by 1–2 letters (typo?)  
+  > It's 300 yen. / It's 200 yen.
+- **info** near-duplicate `(lesson)` — lines differ by 1–2 letters (typo?)  
+  > It's 300 yen. / It's 100 yen!
+- **info** near-duplicate `(lesson)` — lines differ by 1–2 letters (typo?)  
+  > It's 300 yen! / It's 800 yen!
+- **info** near-duplicate `(lesson)` — lines differ by 1–2 letters (typo?)  
+  > It's 300 yen! / It's 200 yen.
+- **info** near-duplicate `(lesson)` — lines differ by 1–2 letters (typo?)  
+  > It's 300 yen! / It's 150 yen!
+- **info** near-duplicate `(lesson)` — lines differ by 1–2 letters (typo?)  
+  > It's 300 yen! / It's 100 yen!
+- **info** near-duplicate `(lesson)` — lines differ by 1–2 letters (typo?)  
+  > It's 800 yen! / It's 200 yen.
+- **info** near-duplicate `(lesson)` — lines differ by 1–2 letters (typo?)  
+  > It's 800 yen! / It's 150 yen!
+- **info** near-duplicate `(lesson)` — lines differ by 1–2 letters (typo?)  
+  > It's 800 yen! / It's 100 yen!
+- **info** near-duplicate `(lesson)` — lines differ by 1–2 letters (typo?)  
+  > It's 200 yen. / It's 100 yen!
+- **info** near-duplicate `(lesson)` — lines differ by 1–2 letters (typo?)  
+  > It's 150 yen! / It's 100 yen!
 
-### L0295 — Save the Earth Idea Meeting
+### L0219 — Here You Are
+- **info** near-duplicate `(lesson)` — lines differ by 1–2 letters (typo?)  
+  > Here you are. 500 yen! / Here you are. 600 yen!
+
+### L0220 — Restaurant Role-Play
+- **info** near-duplicate `(lesson)` — lines differ by 1–2 letters (typo?)  
+  > It's 700 yen. / It's 600 yen.
+- **info** near-duplicate `(lesson)` — lines differ by 1–2 letters (typo?)  
+  > It's 700 yen. / It's 900 yen.
+- **info** near-duplicate `(lesson)` — lines differ by 1–2 letters (typo?)  
+  > It's 600 yen. / It's 900 yen.
+
+### L0222 — You Can See Mount Fuji
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0231 — Our Town
+- **info** lets-overuse `(lesson)` — 7 "Let's" in one lesson (aim ≤ 3)
+
+### L0233 — I Want a Pool in Our Town
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0237 — Treasure Hunt
 - **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
-### L0296 — My Proposal Speech
+### L0238 — Road Cafe Quiz Show
+- **info** near-duplicate `(lesson)` — lines differ by 1–2 letters (typo?)  
+  > It's 400 yen! / It's 300 yen!
+
+### L0241 — This Is Me!
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
-### L0300 — World 10 Grand Review
+### L0255 — Travel Agency Role-Play
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0274 — Animals in Danger
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0283 — Bow or Shake Hands?
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0289 — Why Do You Recommend It?
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0291 — We Can Save the Sea
+- **info** lets-overuse `(lesson)` — 7 "Let's" in one lesson (aim ≤ 3)
+
+### L0293 — Reduce, Reuse, Recycle
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0294 — Save Energy
+- **info** lets-overuse `(lesson)` — 7 "Let's" in one lesson (aim ≤ 3)
+
+### L0295 — Save the Earth Idea Meeting
+- **info** lets-overuse `(lesson)` — 9 "Let's" in one lesson (aim ≤ 3)
+
+### L0296 — My Proposal Speech
+- **info** lets-overuse `(lesson)` — 12 "Let's" in one lesson (aim ≤ 3)
+
+### L0298 — Proposal Speech Rehearsal
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L0299 — Ocean of Life Review
+- **info** lets-overuse `(lesson)` — 10 "Let's" in one lesson (aim ≤ 3)
+
+### L0300 — World 10 Grand Review
+- **info** lets-overuse `(lesson)` — 8 "Let's" in one lesson (aim ≤ 3)
 
 ### L0502 — My Own Constellation
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
@@ -2095,15 +2214,20 @@
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ## 書きかたの ゆれ（はんい ぜんたい）
-- "riko" ×57 (L0003, L0012, L0014, …) vs "r-I-K-O" ×2 (L0182, L0185)
-- "thank you" ×43 (L0007, L0010, L0019, …) vs "thank-you" ×1 (L0569)
+- "riko" ×79 (L0003, L0012, L0014, …) vs "r-I-K-O" ×2 (L0182, L0185)
+- "thank you" ×44 (L0007, L0010, L0019, …) vs "thank-you" ×1 (L0569)
 - "hmm. Yes, I do" ×1 (L0020) vs "hmm. yes, I do" ×1 (L0088)
+- "wow, so many" ×2 (L0072, L0089) vs "wow. So many" ×1 (L0291)
 - "beep, beep" ×1 (L0104) vs "beep beep" ×1 (L0498)
+- "wow, great" ×11 (L0120, L0199, L0202, …) vs "wow. Great" ×2 (L0228, L0240)
 - "say thank you and bow" ×4 (L0145, L0160, L0380, …) vs "say, "Thank you!" and bow" ×1 (L0633)
 - "once upon a time" ×4 (L0174, L0175, L0654, …) vs "once. upon. a. time" ×1 (L0778)
 - "make an x with your arms" ×1 (L0178) vs "make an X with your arms" ×1 (L0386)
+- "blue like the sea" ×1 (L0184) vs "blue, like the sea" ×1 (L0290)
 - "january, February, March, April" ×1 (L0186) vs "january, February, March, April," ×1 (chant:c-10)
 - "bow and say thank you" ×10 (L0219, L0298, L0520, …) vs "bow and say, Thank you" ×3 (L1001, L1180, L1191)
+- "bow like this" ×1 (L0221) vs "bow. Like this" ×1 (L0297)
+- "wow. I want to see it" ×2 (L0221, L0222) vs "wow, I want to see it" ×1 (L0286)
 - "shout Bingo" ×1 (L0506) vs "shout, "Bingo" ×1 (L0700)
 - "whisper thank you" ×1 (L0537) vs "whisper, "Thank you" ×1 (L0651)
 - "rub your tummy and say yum" ×1 (L0582) vs "rub your tummy and say, Yum" ×1 (L1174)

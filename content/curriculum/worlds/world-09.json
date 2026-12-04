@@ -132,10 +132,155 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、I'm good at ～. で じぶんの とくいな ことを つたえよう（なまえは ニックネームで OK）",
-          "starterEn": "Hi! I'm Haru. I'm good at running. What are you good at?",
+          "starterEn": "Hi! I'm Haru. Let's make our cards! What are you good at?",
           "targetExpressions": [
             "I'm good at ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Hi! I'm Haru. Let's make our cards! What are you good at?",
+                "ja": "やあ！ ぼくは ハル。カードを つくろう！ きみは なにが とくい？"
+              },
+              "answers": [
+                {
+                  "en": "I'm good at drawing.",
+                  "ja": "えを かくのが とくいだよ。",
+                  "reply": {
+                    "en": "Cool! Draw a star on your card!",
+                    "ja": "すごい！ カードに ほしを かいて！"
+                  }
+                },
+                {
+                  "en": "I'm good at running.",
+                  "ja": "はしるのが とくいだよ。",
+                  "reply": {
+                    "en": "Me too! We can race later!",
+                    "ja": "ぼくも！ あとで きょうそうしよう！"
+                  }
+                },
+                {
+                  "en": "I'm good at 〇〇.",
+                  "ja": "〇〇 が とくいだよ。",
+                  "reply": {
+                    "en": "Wow, great! Write it on your card!",
+                    "ja": "わあ、すごい！ カードに かいてね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Good! Now you ask me!",
+                "ja": "いいね！ こんどは きみが きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "What are you good at, Haru?",
+                  "ja": "ハルは なにが とくい？",
+                  "reply": {
+                    "en": "I'm good at running! I'm very fast!",
+                    "ja": "はしるのが とくい！ すごく はやいよ！"
+                  }
+                },
+                {
+                  "en": "What are you good at?",
+                  "ja": "なにが とくい？",
+                  "reply": {
+                    "en": "I'm good at running! Zoom, zoom!",
+                    "ja": "はしるのが とくい！ ビューン ビューン！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I'm good at soccer, too. Are you good at soccer?",
+                "ja": "サッカーも とくいなんだ。きみは サッカー とくい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I'm good at soccer, too.",
+                  "ja": "うん！ わたしも サッカーが とくいだよ。",
+                  "reply": {
+                    "en": "Great! Let's play after school!",
+                    "ja": "やったね！ ほうかごに あそぼう！"
+                  }
+                },
+                {
+                  "en": "No, but I'm good at swimming.",
+                  "ja": "ううん。でも およぐのが とくいだよ。",
+                  "reply": {
+                    "en": "Swimming is cool! Splash!",
+                    "ja": "およぐの、かっこいい！ ザブーン！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now draw on your card. What will you draw?",
+                "ja": "カードに えを かいてね。なにを かく？"
+              },
+              "answers": [
+                {
+                  "en": "A big star!",
+                  "ja": "おおきな ほし！",
+                  "reply": {
+                    "en": "Nice! Make it shiny!",
+                    "ja": "いいね！ キラキラに してね！"
+                  }
+                },
+                {
+                  "en": "I'm good at drawing. I'll draw a rainbow!",
+                  "ja": "えが とくいだよ。にじを かくね！",
+                  "reply": {
+                    "en": "A rainbow! So pretty!",
+                    "ja": "にじ！ きれい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Your card looks great! What else are you good at?",
+                "ja": "すてきな カード！ ほかに なにが とくい？"
+              },
+              "answers": [
+                {
+                  "en": "I'm good at singing, too.",
+                  "ja": "うたも とくいだよ。",
+                  "reply": {
+                    "en": "Sing for me later!",
+                    "ja": "あとで うたってね！"
+                  }
+                },
+                {
+                  "en": "I'm good at cooking.",
+                  "ja": "りょうりが とくいだよ。",
+                  "reply": {
+                    "en": "Wow! You're a chef!",
+                    "ja": "わあ！ シェフだね！"
+                  }
+                },
+                {
+                  "en": "I'm good at 〇〇, too.",
+                  "ja": "〇〇 も とくいだよ。",
+                  "reply": {
+                    "en": "You're good at so many things!",
+                    "ja": "とくいな こと、いっぱいだね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Your This Is Me card is awesome!",
+            "ja": "きみの じこしょうかいカード、すごく いいね！"
+          }
         }
       },
       "recap": {
@@ -623,10 +768,171 @@
         ],
         "aiTask": {
           "goalJa": "リコと、My favorite ～ is ～. で じぶんの おきにいりを つたえよう",
-          "starterEn": "My favorite food is curry. What's your favorite food?",
+          "starterEn": "Welcome to the sky garden! My favorite food is curry. What's your favorite food?",
           "targetExpressions": [
             "My favorite ～ is ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Welcome to the sky garden! My favorite food is curry. What's your favorite food?",
+                "ja": "そらの にわへ ようこそ！ わたしの すきな たべものは カレー。きみの いちばん すきな たべものは？"
+              },
+              "answers": [
+                {
+                  "en": "My favorite food is sushi.",
+                  "ja": "いちばん すきな たべものは すし。",
+                  "reply": {
+                    "en": "Sushi! Yum!",
+                    "ja": "すし！ おいしいよね！"
+                  }
+                },
+                {
+                  "en": "My favorite food is curry, too!",
+                  "ja": "わたしも カレーが いちばん すき！",
+                  "reply": {
+                    "en": "Curry friends! High five!",
+                    "ja": "カレー なかま！ ハイタッチ！"
+                  }
+                },
+                {
+                  "en": "My favorite food is 〇〇.",
+                  "ja": "いちばん すきな たべものは 〇〇。",
+                  "reply": {
+                    "en": "Sounds yummy!",
+                    "ja": "おいしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at the green grass! What's your favorite color?",
+                "ja": "みどりの くさを みて！ いちばん すきな いろは？"
+              },
+              "answers": [
+                {
+                  "en": "My favorite color is green.",
+                  "ja": "いちばん すきな いろは みどり。",
+                  "reply": {
+                    "en": "Like the grass!",
+                    "ja": "くさと おなじだね！"
+                  }
+                },
+                {
+                  "en": "My favorite color is blue. Like the sky!",
+                  "ja": "いちばん すきな いろは あお。そらみたいに！",
+                  "reply": {
+                    "en": "The sky is so blue here!",
+                    "ja": "ここの そらは とても あおいね！"
+                  }
+                },
+                {
+                  "en": "My favorite color is 〇〇.",
+                  "ja": "いちばん すきな いろは 〇〇。",
+                  "reply": {
+                    "en": "Nice color!",
+                    "ja": "いい いろ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What's your favorite sport?",
+                "ja": "いちばん すきな スポーツは？"
+              },
+              "answers": [
+                {
+                  "en": "My favorite sport is soccer.",
+                  "ja": "いちばん すきな スポーツは サッカー。",
+                  "reply": {
+                    "en": "Soccer is fun! I like it, too!",
+                    "ja": "サッカー、たのしいよね！ わたしも すき！"
+                  }
+                },
+                {
+                  "en": "My favorite sport is swimming.",
+                  "ja": "いちばん すきな スポーツは すいえい。",
+                  "reply": {
+                    "en": "Swimming! Cool!",
+                    "ja": "すいえい！ かっこいい！"
+                  }
+                },
+                {
+                  "en": "My favorite sport is 〇〇.",
+                  "ja": "いちばん すきな スポーツは 〇〇。",
+                  "reply": {
+                    "en": "Oh, nice!",
+                    "ja": "いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "OK, now you ask me!",
+                "ja": "じゃあ、こんどは きみが きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "What's your favorite animal?",
+                  "ja": "いちばん すきな どうぶつは？",
+                  "reply": {
+                    "en": "My favorite animal is the rabbit! So fluffy!",
+                    "ja": "いちばん すきな どうぶつは うさぎ！ ふわふわ！"
+                  }
+                },
+                {
+                  "en": "What's your favorite fruit?",
+                  "ja": "いちばん すきな くだものは？",
+                  "reply": {
+                    "en": "My favorite fruit is strawberries!",
+                    "ja": "いちばん すきな くだものは いちご！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look, the stars are coming out! What's your favorite season?",
+                "ja": "みて、ほしが でてきた！ いちばん すきな きせつは？"
+              },
+              "answers": [
+                {
+                  "en": "My favorite season is summer.",
+                  "ja": "いちばん すきな きせつは なつ。",
+                  "reply": {
+                    "en": "Summer! Hot and fun!",
+                    "ja": "なつ！ あつくて たのしいね！"
+                  }
+                },
+                {
+                  "en": "My favorite season is winter. I like snow!",
+                  "ja": "いちばん すきな きせつは ふゆ。ゆきが すき！",
+                  "reply": {
+                    "en": "Snow is fun!",
+                    "ja": "ゆき、たのしいよね！"
+                  }
+                },
+                {
+                  "en": "My favorite season is 〇〇.",
+                  "ja": "いちばん すきな きせつは 〇〇。",
+                  "reply": {
+                    "en": "Great season!",
+                    "ja": "いい きせつだね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "I like your favorite things!",
+            "ja": "きみの おきにいり、すてきだね！"
+          }
         }
       },
       "recap": {
@@ -1118,6 +1424,143 @@
           "targetExpressions": [
             "Please call me ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Hi! I'm Kiko. Please call me Kiki. What can I call you?",
+                "ja": "こんにちは！ わたしは キコ。キキって よんでね。きみは なんて よべば いい？"
+              },
+              "answers": [
+                {
+                  "en": "Hi, Kiki! Please call me 〇〇.",
+                  "ja": "こんにちは、キキ！ 〇〇 って よんでね。",
+                  "reply": {
+                    "en": "OK! Nice to meet you!",
+                    "ja": "うん！ よろしくね！"
+                  }
+                },
+                {
+                  "en": "Please call me 〇〇.",
+                  "ja": "〇〇 って よんでね。",
+                  "reply": {
+                    "en": "Got it! Nice to meet you!",
+                    "ja": "わかった！ よろしくね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "My birthday is June second. When is your birthday?",
+                "ja": "わたしの たんじょうびは 6がつ ふつか。きみの たんじょうびは いつ？"
+              },
+              "answers": [
+                {
+                  "en": "My birthday is May 5th.",
+                  "ja": "たんじょうびは 5がつ いつか。",
+                  "reply": {
+                    "en": "Children's Day! Nice!",
+                    "ja": "こどもの ひ！ いいね！"
+                  }
+                },
+                {
+                  "en": "My birthday is in winter.",
+                  "ja": "たんじょうびは ふゆだよ。",
+                  "reply": {
+                    "en": "A winter birthday! Cool!",
+                    "ja": "ふゆの たんじょうび！ すてき！"
+                  }
+                },
+                {
+                  "en": "It's a secret!",
+                  "ja": "ひみつ！",
+                  "reply": {
+                    "en": "OK! That's fine!",
+                    "ja": "うん！ だいじょうぶ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I'm from Japan. Are you from Japan, too?",
+                "ja": "わたしは にほん しゅっしん。きみも にほん？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I'm from Japan, too.",
+                  "ja": "うん！ わたしも にほん しゅっしん。",
+                  "reply": {
+                    "en": "Same! Nice!",
+                    "ja": "おなじだね！ いいね！"
+                  }
+                },
+                {
+                  "en": "Yes! I live in Japan.",
+                  "ja": "うん！ にほんに すんでるよ。",
+                  "reply": {
+                    "en": "Me too!",
+                    "ja": "わたしも！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oops! I wrote your nickname wrong! What can I call you again?",
+                "ja": "あっ！ ニックネームを まちがえて かいちゃった！ もう いちど おしえて？"
+              },
+              "answers": [
+                {
+                  "en": "That's OK! Please call me 〇〇.",
+                  "ja": "だいじょうぶ！ 〇〇 って よんでね。",
+                  "reply": {
+                    "en": "Thank you! I'll fix it!",
+                    "ja": "ありがとう！ なおすね！"
+                  }
+                },
+                {
+                  "en": "Please call me 〇〇.",
+                  "ja": "〇〇 って よんでね。",
+                  "reply": {
+                    "en": "Sorry! Here's your new name tag!",
+                    "ja": "ごめんね！ あたらしい なふだだよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's say our nicknames to everyone! You go first!",
+                "ja": "みんなに ニックネームを いおう！ きみから どうぞ！"
+              },
+              "answers": [
+                {
+                  "en": "Hello! Please call me 〇〇.",
+                  "ja": "こんにちは！ 〇〇 って よんでね。",
+                  "reply": {
+                    "en": "Great voice!",
+                    "ja": "いい こえ！"
+                  }
+                },
+                {
+                  "en": "Hi, everyone! Please call me 〇〇.",
+                  "ja": "みんな、こんにちは！ 〇〇 って よんでね。",
+                  "reply": {
+                    "en": "Nice and loud!",
+                    "ja": "おおきな こえ！ いいね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Nice to meet you! Let's be friends!",
+            "ja": "よろしくね！ ともだちに なろう！"
+          }
         }
       },
       "recap": {
@@ -1609,11 +2052,164 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと、What's your favorite ～? で ともだちの おきにいりを きいて、こたえよう",
-          "starterEn": "My favorite season is spring. What's your favorite animal?",
+          "starterEn": "Welcome to the sky market! My favorite season is spring. What's your favorite season?",
           "targetExpressions": [
             "What's your favorite ～?",
             "My favorite ～ is ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Welcome to the sky market! My favorite season is spring. What's your favorite season?",
+                "ja": "そらの いちばへ ようこそ！ ぼくの すきな きせつは はる。きみの いちばん すきな きせつは？"
+              },
+              "answers": [
+                {
+                  "en": "My favorite season is spring, too!",
+                  "ja": "わたしも はるが いちばん すき！",
+                  "reply": {
+                    "en": "Yay! Spring friends!",
+                    "ja": "やった！ はる なかま！"
+                  }
+                },
+                {
+                  "en": "My favorite season is summer.",
+                  "ja": "いちばん すきな きせつは なつ。",
+                  "reply": {
+                    "en": "Summer! Hot and sunny!",
+                    "ja": "なつ！ あつくて はれてるね！"
+                  }
+                },
+                {
+                  "en": "My favorite season is 〇〇.",
+                  "ja": "いちばん すきな きせつは 〇〇。",
+                  "reply": {
+                    "en": "Great season!",
+                    "ja": "いい きせつだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me! Ask about animals!",
+                "ja": "こんどは きみが きいて！ どうぶつの ことを きいて！"
+              },
+              "answers": [
+                {
+                  "en": "What's your favorite animal?",
+                  "ja": "いちばん すきな どうぶつは？",
+                  "reply": {
+                    "en": "My favorite animal is the panda! So cute!",
+                    "ja": "いちばん すきな どうぶつは パンダ！ かわいい！"
+                  }
+                },
+                {
+                  "en": "What's your favorite animal, Birimo?",
+                  "ja": "ビリモの いちばん すきな どうぶつは？",
+                  "reply": {
+                    "en": "The panda! Black and white!",
+                    "ja": "パンダ！ しろと くろ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And what's your favorite animal?",
+                "ja": "じゃあ、きみの いちばん すきな どうぶつは？"
+              },
+              "answers": [
+                {
+                  "en": "My favorite animal is the panda, too!",
+                  "ja": "わたしも パンダが いちばん すき！",
+                  "reply": {
+                    "en": "Me too! Panda friends!",
+                    "ja": "ぼくも！ パンダ なかま！"
+                  }
+                },
+                {
+                  "en": "My favorite animal is the dog.",
+                  "ja": "いちばん すきな どうぶつは いぬ。",
+                  "reply": {
+                    "en": "Dogs are so friendly!",
+                    "ja": "いぬって やさしいよね！"
+                  }
+                },
+                {
+                  "en": "My favorite animal is 〇〇.",
+                  "ja": "いちばん すきな どうぶつは 〇〇。",
+                  "reply": {
+                    "en": "Great choice!",
+                    "ja": "いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Next quiz! What's your favorite fruit?",
+                "ja": "つぎの クイズ！ いちばん すきな くだものは？"
+              },
+              "answers": [
+                {
+                  "en": "My favorite fruit is apples.",
+                  "ja": "いちばん すきな くだものは りんご。",
+                  "reply": {
+                    "en": "Apples! Crunch, crunch!",
+                    "ja": "りんご！ シャリ シャリ！"
+                  }
+                },
+                {
+                  "en": "My favorite fruit is bananas.",
+                  "ja": "いちばん すきな くだものは バナナ。",
+                  "reply": {
+                    "en": "Bananas! Yum!",
+                    "ja": "バナナ！ おいしいよね！"
+                  }
+                },
+                {
+                  "en": "My favorite fruit is 〇〇.",
+                  "ja": "いちばん すきな くだものは 〇〇。",
+                  "reply": {
+                    "en": "Sounds yummy!",
+                    "ja": "おいしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Ask me one more!",
+                "ja": "もう ひとつ きいて！"
+              },
+              "answers": [
+                {
+                  "en": "What's your favorite color?",
+                  "ja": "いちばん すきな いろは？",
+                  "reply": {
+                    "en": "My favorite color is sky blue!",
+                    "ja": "いちばん すきな いろは そらいろ！"
+                  }
+                },
+                {
+                  "en": "What's your favorite food?",
+                  "ja": "いちばん すきな たべものは？",
+                  "reply": {
+                    "en": "My favorite food is cotton candy! It's fluffy!",
+                    "ja": "いちばん すきな たべものは わたあめ！ ふわふわ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "That was a fun quiz!",
+            "ja": "たのしい クイズだったね！"
+          }
         }
       },
       "recap": {
@@ -2100,12 +2696,181 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、よびかた・とくいな こと・おきにいりを つなげて じこしょうかいしよう（なまえは ニックネームで OK）",
-          "starterEn": "Hi! I'm Haru. I'm good at running. My favorite food is ramen. Tell me about you!",
+          "starterEn": "Hi! I'm Haru. Let's trade cards! What can I call you?",
           "targetExpressions": [
             "Please call me ～.",
             "I'm good at ～.",
             "My favorite ～ is ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Hi! I'm Haru. Let's trade cards! What can I call you?",
+                "ja": "やあ！ ぼくは ハル。カードを こうかんしよう！ なんて よべば いい？"
+              },
+              "answers": [
+                {
+                  "en": "Hi, Haru! Please call me 〇〇.",
+                  "ja": "こんにちは、ハル！ 〇〇 って よんでね。",
+                  "reply": {
+                    "en": "OK! Nice to meet you!",
+                    "ja": "うん！ よろしくね！"
+                  }
+                },
+                {
+                  "en": "Please call me 〇〇.",
+                  "ja": "〇〇 って よんでね。",
+                  "reply": {
+                    "en": "Got it! Nice to meet you!",
+                    "ja": "わかった！ よろしくね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What are you good at?",
+                "ja": "なにが とくい？"
+              },
+              "answers": [
+                {
+                  "en": "I'm good at swimming.",
+                  "ja": "およぐのが とくいだよ。",
+                  "reply": {
+                    "en": "Cool! You're like a fish!",
+                    "ja": "すごい！ さかなみたい！"
+                  }
+                },
+                {
+                  "en": "I'm good at drawing.",
+                  "ja": "えを かくのが とくいだよ。",
+                  "reply": {
+                    "en": "Your card looks great!",
+                    "ja": "きみの カード、すてき！"
+                  }
+                },
+                {
+                  "en": "I'm good at 〇〇.",
+                  "ja": "〇〇 が とくいだよ。",
+                  "reply": {
+                    "en": "Wow, great!",
+                    "ja": "わあ、すごい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! I drew a shoe on my card. Why? Guess!",
+                "ja": "みて！ カードに くつを かいたよ。なんでだと おもう？ あててね！"
+              },
+              "answers": [
+                {
+                  "en": "Because you're good at running!",
+                  "ja": "はしるのが とくいだから！",
+                  "reply": {
+                    "en": "That's right! I'm very fast!",
+                    "ja": "あたり！ ぼく、すごく はやいんだ！"
+                  }
+                },
+                {
+                  "en": "Because you like shoes?",
+                  "ja": "くつが すきだから？",
+                  "reply": {
+                    "en": "Ha ha! No! I'm good at running!",
+                    "ja": "あはは！ ちがうよ！ はしるのが とくいなんだ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "My favorite food is ramen. What's your favorite food?",
+                "ja": "ぼくの すきな たべものは ラーメン。きみの いちばん すきな たべものは？"
+              },
+              "answers": [
+                {
+                  "en": "My favorite food is pizza.",
+                  "ja": "いちばん すきな たべものは ピザ。",
+                  "reply": {
+                    "en": "Pizza! Yum!",
+                    "ja": "ピザ！ おいしいよね！"
+                  }
+                },
+                {
+                  "en": "My favorite food is ramen, too!",
+                  "ja": "わたしも ラーメンが いちばん すき！",
+                  "reply": {
+                    "en": "Ramen friends! Slurp!",
+                    "ja": "ラーメン なかま！ ズルズル！"
+                  }
+                },
+                {
+                  "en": "My favorite food is 〇〇.",
+                  "ja": "いちばん すきな たべものは 〇〇。",
+                  "reply": {
+                    "en": "Sounds yummy!",
+                    "ja": "おいしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "This is my card! Can I have yours?",
+                "ja": "これが ぼくの カード！ きみのを もらっても いい？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Here you are.",
+                  "ja": "いいよ！ はい、どうぞ。",
+                  "reply": {
+                    "en": "Thank you! I love it!",
+                    "ja": "ありがとう！ すてき！"
+                  }
+                },
+                {
+                  "en": "Here is my card.",
+                  "ja": "これが わたしの カードだよ。",
+                  "reply": {
+                    "en": "Thanks! Wow, nice drawing!",
+                    "ja": "ありがとう！ わあ、じょうずな え！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Read your card to me!",
+                "ja": "きみの カードを よんで きかせて！"
+              },
+              "answers": [
+                {
+                  "en": "Please call me 〇〇. I'm good at swimming.",
+                  "ja": "〇〇 って よんでね。およぐのが とくいだよ。",
+                  "reply": {
+                    "en": "What a great card!",
+                    "ja": "すてきな カードだね！"
+                  }
+                },
+                {
+                  "en": "I'm good at drawing. My favorite color is green.",
+                  "ja": "えを かくのが とくい。いちばん すきな いろは みどり。",
+                  "reply": {
+                    "en": "Green! Like the grass!",
+                    "ja": "みどり！ くさみたい！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thanks for the card! Let's be friends!",
+            "ja": "カード、ありがとう！ ともだちに なろう！"
+          }
         }
       },
       "recap": {
@@ -2592,10 +3357,139 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと、What time do you get up? ― I get up at ～. で おきる じかんを つたえよう（ほんとうの じかんで なくても OK）",
-          "starterEn": "I get up at five. I like the morning sky! What time do you get up?",
+          "starterEn": "Good morning! I get up at five. I like the morning sky! What time do you get up?",
           "targetExpressions": [
             "I get up at ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Good morning! I get up at five. I like the morning sky! What time do you get up?",
+                "ja": "おはよう！ ぼくは 5じに おきるよ。あさの そらが すき！ きみは なんじに おきる？"
+              },
+              "answers": [
+                {
+                  "en": "I get up at six thirty.",
+                  "ja": "6じ30ぷんに おきるよ。",
+                  "reply": {
+                    "en": "Nice and early!",
+                    "ja": "はやおきだね！"
+                  }
+                },
+                {
+                  "en": "I get up at seven.",
+                  "ja": "7じに おきるよ。",
+                  "reply": {
+                    "en": "Seven! Just right!",
+                    "ja": "7じ！ ちょうど いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Five is very early! Are you sleepy in the morning?",
+                "ja": "5じは すごく はやいよね！ きみは あさ ねむい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I'm always sleepy.",
+                  "ja": "うん！ いつも ねむい。",
+                  "reply": {
+                    "en": "Me too! I'm so sleepy!",
+                    "ja": "ぼくも！ すごく ねむい！"
+                  }
+                },
+                {
+                  "en": "No! I'm happy in the morning.",
+                  "ja": "ううん！ あさは げんき！",
+                  "reply": {
+                    "en": "Great! Morning is fun!",
+                    "ja": "いいね！ あさは たのしいよね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What time do you get up on Sunday?",
+                "ja": "にちようびは なんじに おきる？"
+              },
+              "answers": [
+                {
+                  "en": "I get up at eight on Sunday.",
+                  "ja": "にちようびは 8じに おきるよ。",
+                  "reply": {
+                    "en": "Sleepy Sunday!",
+                    "ja": "のんびり にちようびだね！"
+                  }
+                },
+                {
+                  "en": "I get up at nine. I love Sunday!",
+                  "ja": "9じに おきるよ。にちようび だいすき！",
+                  "reply": {
+                    "en": "Nine! Lucky you!",
+                    "ja": "9じ！ いいなあ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me!",
+                "ja": "こんどは きみが きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "What time do you go to bed?",
+                  "ja": "なんじに ねるの？",
+                  "reply": {
+                    "en": "I go to bed at eight. I'm an early bird!",
+                    "ja": "8じに ねるよ。はやねなんだ！"
+                  }
+                },
+                {
+                  "en": "What time do you eat breakfast?",
+                  "ja": "なんじに あさごはんを たべるの？",
+                  "reply": {
+                    "en": "I eat breakfast at six! Yum!",
+                    "ja": "6じに あさごはんを たべるよ！ おいしい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Kiko gets up at seven. Do you get up before seven?",
+                "ja": "キコは 7じに おきるよ。きみは 7じより まえに おきる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I get up at six thirty.",
+                  "ja": "うん！ 6じ30ぷんに おきるよ。",
+                  "reply": {
+                    "en": "Wow! An early bird, too!",
+                    "ja": "わあ！ きみも はやおきだね！"
+                  }
+                },
+                {
+                  "en": "No. I get up at seven thirty.",
+                  "ja": "ううん。7じ30ぷんに おきるよ。",
+                  "reply": {
+                    "en": "Oh, I see! A little later!",
+                    "ja": "そうなんだ！ ちょっと おそいね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "See you in the morning sky!",
+            "ja": "あさの そらで あおうね！"
+          }
         }
       },
       "recap": {
@@ -3084,6 +3978,159 @@
           "targetExpressions": [
             "I usually ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "I usually walk to school. How do you go to school?",
+                "ja": "わたしは たいてい あるいて がっこうへ いくよ。きみは どうやって いく？"
+              },
+              "answers": [
+                {
+                  "en": "I usually walk to school, too.",
+                  "ja": "わたしも たいてい あるいて いくよ。",
+                  "reply": {
+                    "en": "Walking is fun!",
+                    "ja": "あるくの、たのしいよね！"
+                  }
+                },
+                {
+                  "en": "I usually go by bus.",
+                  "ja": "たいてい バスで いくよ。",
+                  "reply": {
+                    "en": "The bus is fast!",
+                    "ja": "バスは はやいね！"
+                  }
+                },
+                {
+                  "en": "I usually ride my bike.",
+                  "ja": "たいてい じてんしゃで いくよ。",
+                  "reply": {
+                    "en": "Cool! Be careful!",
+                    "ja": "かっこいい！ きを つけてね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I go with my brother. Who do you go to school with?",
+                "ja": "わたしは おにいちゃんと いくよ。きみは だれと いく？"
+              },
+              "answers": [
+                {
+                  "en": "I usually go with my friends.",
+                  "ja": "たいてい ともだちと いくよ。",
+                  "reply": {
+                    "en": "That sounds fun!",
+                    "ja": "たのしそう！"
+                  }
+                },
+                {
+                  "en": "I usually go with my sister.",
+                  "ja": "たいてい おねえちゃんと いくよ。",
+                  "reply": {
+                    "en": "Just like me!",
+                    "ja": "わたしと にてるね！"
+                  }
+                },
+                {
+                  "en": "I usually go with 〇〇.",
+                  "ja": "たいてい 〇〇 と いくよ。",
+                  "reply": {
+                    "en": "Oh, nice!",
+                    "ja": "いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What do you usually eat for breakfast?",
+                "ja": "あさごはんは たいてい なにを たべる？"
+              },
+              "answers": [
+                {
+                  "en": "I usually eat rice for breakfast.",
+                  "ja": "あさごはんは たいてい ごはん。",
+                  "reply": {
+                    "en": "Rice gives you power!",
+                    "ja": "ごはんで げんき もりもり！"
+                  }
+                },
+                {
+                  "en": "I usually eat bread and eggs.",
+                  "ja": "たいてい パンと たまご。",
+                  "reply": {
+                    "en": "Yum! Me too!",
+                    "ja": "おいしいよね！ わたしも！"
+                  }
+                },
+                {
+                  "en": "I usually eat 〇〇.",
+                  "ja": "たいてい 〇〇 を たべるよ。",
+                  "reply": {
+                    "en": "Sounds yummy!",
+                    "ja": "おいしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me!",
+                "ja": "こんどは きみが きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "How do you go to school?",
+                  "ja": "どうやって がっこうへ いくの？",
+                  "reply": {
+                    "en": "I usually walk. On rainy days, I take the bus.",
+                    "ja": "たいてい あるくよ。あめの ひは バス。"
+                  }
+                },
+                {
+                  "en": "What do you usually eat for breakfast?",
+                  "ja": "あさごはんは たいてい なにを たべるの？",
+                  "reply": {
+                    "en": "I usually eat toast and milk!",
+                    "ja": "たいてい トーストと ぎゅうにゅう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What time do you usually leave the house?",
+                "ja": "たいてい なんじに いえを でる？"
+              },
+              "answers": [
+                {
+                  "en": "I usually leave at seven thirty.",
+                  "ja": "たいてい 7じ30ぷんに でるよ。",
+                  "reply": {
+                    "en": "Same as me!",
+                    "ja": "わたしと おなじ！"
+                  }
+                },
+                {
+                  "en": "I usually leave at eight.",
+                  "ja": "たいてい 8じに でるよ。",
+                  "reply": {
+                    "en": "Don't be late!",
+                    "ja": "おくれないでね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "See you on the sky road!",
+            "ja": "そらの みちで あおうね！"
+          }
         }
       },
       "recap": {
@@ -3574,11 +4621,156 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと、I always ～. / I sometimes ～. で がっこうの 1にちを つたえよう（がっこうの なまえは いわなくて OK）",
-          "starterEn": "I always eat lunch with my friends. What do you do at lunchtime?",
+          "starterEn": "Let's make a school day video! I always eat lunch with my friends. What do you do at lunchtime?",
           "targetExpressions": [
             "I always ～.",
             "I sometimes ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's make a school day video! I always eat lunch with my friends. What do you do at lunchtime?",
+                "ja": "がっこうの 1にちの ビデオを つくろう！ ぼくは いつも ともだちと おひるを たべるよ。きみは おひるの じかんに なにを する？"
+              },
+              "answers": [
+                {
+                  "en": "I always eat lunch with my friends, too.",
+                  "ja": "わたしも いつも ともだちと おひるを たべるよ。",
+                  "reply": {
+                    "en": "Lunch with friends is the best!",
+                    "ja": "ともだちと たべる おひるは さいこう！"
+                  }
+                },
+                {
+                  "en": "I always eat lunch in my classroom.",
+                  "ja": "いつも きょうしつで おひるを たべるよ。",
+                  "reply": {
+                    "en": "Nice! I'll record it!",
+                    "ja": "いいね！ とるね！"
+                  }
+                },
+                {
+                  "en": "I sometimes play outside after lunch.",
+                  "ja": "おひるの あと ときどき そとで あそぶよ。",
+                  "reply": {
+                    "en": "Outside is fun!",
+                    "ja": "そとは たのしいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Do you go to the library?",
+                "ja": "としょしつへ いく？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I sometimes read books there.",
+                  "ja": "うん！ ときどき そこで ほんを よむよ。",
+                  "reply": {
+                    "en": "Books are great!",
+                    "ja": "ほんって いいよね！"
+                  }
+                },
+                {
+                  "en": "Yes, I always go on Fridays.",
+                  "ja": "うん、きんようびは いつも いくよ。",
+                  "reply": {
+                    "en": "Every Friday! Cool!",
+                    "ja": "まいしゅう きんようび！ すごい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Do you ever forget your homework?",
+                "ja": "しゅくだいを わすれる ことは ある？"
+              },
+              "answers": [
+                {
+                  "en": "No! I never forget my homework.",
+                  "ja": "ううん！ しゅくだいは ぜったい わすれないよ。",
+                  "reply": {
+                    "en": "Wow! You're great!",
+                    "ja": "わあ！ すごいね！"
+                  }
+                },
+                {
+                  "en": "I sometimes forget it. Oops!",
+                  "ja": "ときどき わすれちゃう。あっ！",
+                  "reply": {
+                    "en": "Ha ha! Me too! I sometimes forget it!",
+                    "ja": "あはは！ ぼくも！ ときどき わすれちゃう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me! Ask about my school day!",
+                "ja": "こんどは きみが きいて！ ぼくの がっこうの 1にちの ことを きいて！"
+              },
+              "answers": [
+                {
+                  "en": "What do you do after lunch?",
+                  "ja": "おひるの あとは なにを するの？",
+                  "reply": {
+                    "en": "I sometimes take a nap on a cloud!",
+                    "ja": "ときどき くもの うえで おひるねするよ！"
+                  }
+                },
+                {
+                  "en": "Do you always eat lunch with friends?",
+                  "ja": "いつも ともだちと おひるを たべるの？",
+                  "reply": {
+                    "en": "Yes, I always do! We share our snacks!",
+                    "ja": "うん、いつもだよ！ おやつを わけっこするんだ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What do you always do in the morning?",
+                "ja": "あさは いつも なにを する？"
+              },
+              "answers": [
+                {
+                  "en": "I always say good morning to my teacher.",
+                  "ja": "いつも せんせいに おはようって いうよ。",
+                  "reply": {
+                    "en": "That's so nice!",
+                    "ja": "とっても すてき！"
+                  }
+                },
+                {
+                  "en": "I always brush my teeth.",
+                  "ja": "いつも はを みがくよ。",
+                  "reply": {
+                    "en": "Clean teeth! Shiny!",
+                    "ja": "きれいな は！ ピカピカ！"
+                  }
+                },
+                {
+                  "en": "I always 〇〇.",
+                  "ja": "いつも 〇〇。",
+                  "reply": {
+                    "en": "Oh, I see!",
+                    "ja": "そうなんだ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Our school day video is done!",
+            "ja": "がっこうの 1にちの ビデオ、できたね！"
+          }
         }
       },
       "recap": {
@@ -4066,11 +5258,156 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、What do you do after school? ― I usually ～. で ほうかごの ことを つたえよう",
-          "starterEn": "I usually play soccer after school. What do you do after school?",
+          "starterEn": "School is over! I usually play soccer after school. What do you do after school?",
           "targetExpressions": [
             "What do you do after school?",
             "I usually ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "School is over! I usually play soccer after school. What do you do after school?",
+                "ja": "がっこう おわり！ ぼくは ほうかご たいてい サッカーを するよ。きみは ほうかご なにを する？"
+              },
+              "answers": [
+                {
+                  "en": "I usually practice the piano.",
+                  "ja": "たいてい ピアノの れんしゅうを するよ。",
+                  "reply": {
+                    "en": "Cool! Play for me someday!",
+                    "ja": "すごい！ いつか ひいてね！"
+                  }
+                },
+                {
+                  "en": "I usually go to the park.",
+                  "ja": "たいてい こうえんに いくよ。",
+                  "reply": {
+                    "en": "The park is fun!",
+                    "ja": "こうえん、たのしいよね！"
+                  }
+                },
+                {
+                  "en": "I usually 〇〇.",
+                  "ja": "たいてい 〇〇。",
+                  "reply": {
+                    "en": "Sounds fun!",
+                    "ja": "たのしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Do you have any lessons after school?",
+                "ja": "ほうかごに ならいごとは ある？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I have swimming lessons.",
+                  "ja": "うん！ すいえいを ならってるよ。",
+                  "reply": {
+                    "en": "Swimming! Cool!",
+                    "ja": "すいえい！ かっこいい！"
+                  }
+                },
+                {
+                  "en": "No. I usually play at home.",
+                  "ja": "ううん。たいてい いえで あそぶよ。",
+                  "reply": {
+                    "en": "Playing at home is fun, too!",
+                    "ja": "いえで あそぶのも たのしいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me!",
+                "ja": "こんどは きみが きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "What do you do after school?",
+                  "ja": "ほうかごは なにを するの？",
+                  "reply": {
+                    "en": "I usually play soccer. Then I do my homework.",
+                    "ja": "たいてい サッカー。そのあと しゅくだいを するよ。"
+                  }
+                },
+                {
+                  "en": "What do you do after school, Haru?",
+                  "ja": "ハルは ほうかご なにを するの？",
+                  "reply": {
+                    "en": "I usually play soccer with my friends!",
+                    "ja": "たいてい ともだちと サッカーを するよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What do you do on rainy days?",
+                "ja": "あめの ひは なにを する？"
+              },
+              "answers": [
+                {
+                  "en": "I usually read books.",
+                  "ja": "たいてい ほんを よむよ。",
+                  "reply": {
+                    "en": "Reading is nice!",
+                    "ja": "どくしょ、いいね！"
+                  }
+                },
+                {
+                  "en": "I usually play video games.",
+                  "ja": "たいてい ゲームを するよ。",
+                  "reply": {
+                    "en": "Fun! Me too!",
+                    "ja": "たのしいよね！ ぼくも！"
+                  }
+                },
+                {
+                  "en": "I usually watch TV.",
+                  "ja": "たいてい テレビを みるよ。",
+                  "reply": {
+                    "en": "Oh, nice!",
+                    "ja": "いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "When do you do your homework?",
+                "ja": "しゅくだいは いつ する？"
+              },
+              "answers": [
+                {
+                  "en": "I usually do it after dinner.",
+                  "ja": "たいてい ばんごはんの あとに するよ。",
+                  "reply": {
+                    "en": "Me too!",
+                    "ja": "ぼくも！"
+                  }
+                },
+                {
+                  "en": "I usually do it before dinner.",
+                  "ja": "たいてい ばんごはんの まえに するよ。",
+                  "reply": {
+                    "en": "Smart! Then you can relax!",
+                    "ja": "かしこい！ あとで ゆっくり できるね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "See you tomorrow at school!",
+            "ja": "また あした がっこうでね！"
+          }
         }
       },
       "recap": {
@@ -4563,7 +5900,7 @@
         ],
         "aiTask": {
           "goalJa": "リコと、In Japan, we ～. / I usually ～. で じぶんの がっこうの ことを しょうかいしよう（がっこうの なまえは いわなくて OK）",
-          "starterEn": "In Australia, students wear hats at school. What do you do at your school?",
+          "starterEn": "Look at the world map! In Australia, students wear hats at school. What do you do at your school?",
           "targetExpressions": [
             "In Japan, we ～.",
             "I usually ～."
@@ -4571,6 +5908,143 @@
           "examples": [
             "I usually eat lunch in our classroom."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look at the world map! In Australia, students wear hats at school. What do you do at your school?",
+                "ja": "せかいちずを みて！ オーストラリアでは がっこうで ぼうしを かぶるよ。きみの がっこうでは なにを する？"
+              },
+              "answers": [
+                {
+                  "en": "In Japan, we clean our classroom.",
+                  "ja": "にほんでは きょうしつを そうじするよ。",
+                  "reply": {
+                    "en": "Yes! We clean every day!",
+                    "ja": "そう！ まいにち そうじするね！"
+                  }
+                },
+                {
+                  "en": "In Japan, we eat lunch in our classroom.",
+                  "ja": "にほんでは きょうしつで きゅうしょくを たべるよ。",
+                  "reply": {
+                    "en": "Right! Lunch at our desks!",
+                    "ja": "そう！ じぶんの つくえで たべるね！"
+                  }
+                },
+                {
+                  "en": "In Japan, we wear indoor shoes.",
+                  "ja": "にほんでは うわばきを はくよ。",
+                  "reply": {
+                    "en": "Yes! Indoor shoes are comfy!",
+                    "ja": "そう！ うわばきは らくだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "In America, kids eat in a lunchroom. Where do you eat lunch?",
+                "ja": "アメリカでは しょくどうで たべるよ。きみは どこで おひるを たべる？"
+              },
+              "answers": [
+                {
+                  "en": "We eat lunch in our classroom.",
+                  "ja": "きょうしつで おひるを たべるよ。",
+                  "reply": {
+                    "en": "Fun! With all your friends!",
+                    "ja": "たのしいね！ みんなと いっしょ！"
+                  }
+                },
+                {
+                  "en": "I usually eat in my classroom.",
+                  "ja": "たいてい きょうしつで たべるよ。",
+                  "reply": {
+                    "en": "Me too!",
+                    "ja": "わたしも！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What time does school start?",
+                "ja": "がっこうは なんじに はじまる？"
+              },
+              "answers": [
+                {
+                  "en": "It starts at eight thirty.",
+                  "ja": "8じ30ぷんに はじまるよ。",
+                  "reply": {
+                    "en": "Eight thirty! OK!",
+                    "ja": "8じ30ぷん！ なるほど！"
+                  }
+                },
+                {
+                  "en": "It starts at eight.",
+                  "ja": "8じに はじまるよ。",
+                  "reply": {
+                    "en": "Nice and early!",
+                    "ja": "はやいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "In Australia, school starts around nine. How do you go to school?",
+                "ja": "オーストラリアでは 9じごろに はじまるよ。きみは どうやって がっこうへ いく？"
+              },
+              "answers": [
+                {
+                  "en": "I usually walk to school.",
+                  "ja": "たいてい あるいて いくよ。",
+                  "reply": {
+                    "en": "Walking is good for you!",
+                    "ja": "あるくのは からだに いいね！"
+                  }
+                },
+                {
+                  "en": "I usually go by bus.",
+                  "ja": "たいてい バスで いくよ。",
+                  "reply": {
+                    "en": "The bus is fun!",
+                    "ja": "バス、たのしいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now tell me one more thing about Japan!",
+                "ja": "にほんの こと、もう ひとつ おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "In Japan, we take off our shoes at school.",
+                  "ja": "にほんでは がっこうで くつを ぬぐよ。",
+                  "reply": {
+                    "en": "That's so interesting!",
+                    "ja": "おもしろいね！"
+                  }
+                },
+                {
+                  "en": "In Japan, we walk to school in groups.",
+                  "ja": "にほんでは みんなで あつまって がっこうへ いくよ。",
+                  "reply": {
+                    "en": "In groups? How fun!",
+                    "ja": "みんなで？ たのしそう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Schools are different and fun!",
+            "ja": "がっこうって いろいろで おもしろいね！"
+          }
         }
       },
       "recap": {
@@ -5066,10 +6540,155 @@
         ],
         "aiTask": {
           "goalJa": "キコと、Where do you want to go? ― I want to go to ～. で いきたい くにを つたえよう",
-          "starterEn": "I want to go to Australia. I want to see koalas. Where do you want to go?",
+          "starterEn": "Look at this big world map! Which country do you want to visit?",
           "targetExpressions": [
             "I want to go to ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look at this big world map! Which country do you want to visit?",
+                "ja": "この おおきな せかいちずを みて！ どの くにに いきたい？"
+              },
+              "answers": [
+                {
+                  "en": "I want to go to Italy.",
+                  "ja": "イタリアに いきたい。",
+                  "reply": {
+                    "en": "Italy! Yummy pizza!",
+                    "ja": "イタリア！ おいしい ピザ！"
+                  }
+                },
+                {
+                  "en": "I want to go to Egypt.",
+                  "ja": "エジプトに いきたい。",
+                  "reply": {
+                    "en": "Egypt! The pyramids!",
+                    "ja": "エジプト！ ピラミッド！"
+                  }
+                },
+                {
+                  "en": "I want to go to 〇〇.",
+                  "ja": "〇〇 に いきたい。",
+                  "reply": {
+                    "en": "Sounds fun!",
+                    "ja": "たのしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me!",
+                "ja": "こんどは きみが きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "Where do you want to go?",
+                  "ja": "どこへ いきたい？",
+                  "reply": {
+                    "en": "I want to go to Australia. I want to see koalas!",
+                    "ja": "オーストラリアに いきたい。コアラが みたい！"
+                  }
+                },
+                {
+                  "en": "Which country do you want to visit?",
+                  "ja": "どの くにに いきたい？",
+                  "reply": {
+                    "en": "Australia! Koalas are so cute!",
+                    "ja": "オーストラリア！ コアラ、かわいいよね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Koalas are so cute! Do you like koalas?",
+                "ja": "コアラって かわいいよね！ コアラは すき？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I want to go to Australia, too!",
+                  "ja": "うん！ わたしも オーストラリアに いきたい！",
+                  "reply": {
+                    "en": "Let's go together someday!",
+                    "ja": "いつか いっしょに いこう！"
+                  }
+                },
+                {
+                  "en": "Yes, but I want to go to Egypt.",
+                  "ja": "うん、でも エジプトに いきたいな。",
+                  "reply": {
+                    "en": "Egypt is cool, too!",
+                    "ja": "エジプトも すてきだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Name one more country! Which one?",
+                "ja": "もう ひとつ くにを いって！ どこ？"
+              },
+              "answers": [
+                {
+                  "en": "I want to go to Canada, too.",
+                  "ja": "カナダにも いきたい。",
+                  "reply": {
+                    "en": "Canada! Big mountains!",
+                    "ja": "カナダ！ おおきな やま！"
+                  }
+                },
+                {
+                  "en": "I want to go to China. I like pandas.",
+                  "ja": "ちゅうごくに いきたい。パンダが すき。",
+                  "reply": {
+                    "en": "Pandas! So cute!",
+                    "ja": "パンダ！ かわいい！"
+                  }
+                },
+                {
+                  "en": "I want to go to 〇〇, too.",
+                  "ja": "〇〇 にも いきたい。",
+                  "reply": {
+                    "en": "Nice choice!",
+                    "ja": "いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's play airport! I'm the clerk. Which country, please?",
+                "ja": "くうこうごっこを しよう！ わたしは かかりの ひと。どの くにへ？"
+              },
+              "answers": [
+                {
+                  "en": "One ticket to Italy, please!",
+                  "ja": "イタリアまで 1まい ください！",
+                  "reply": {
+                    "en": "Here's your ticket!",
+                    "ja": "はい、きっぷです！"
+                  }
+                },
+                {
+                  "en": "Two tickets to Egypt, please!",
+                  "ja": "エジプトまで 2まい ください！",
+                  "reply": {
+                    "en": "Two tickets! Here you are!",
+                    "ja": "2まいね！ はい、どうぞ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Have a nice trip!",
+            "ja": "いい たびを！"
+          }
         }
       },
       "recap": {
@@ -5556,11 +7175,164 @@
         ],
         "aiTask": {
           "goalJa": "キコと、I want to see ～. / I want to eat ～. で その くにで したい ことを つたえよう",
-          "starterEn": "I want to see colorful birds in Australia. What do you want to see?",
+          "starterEn": "Let's talk about dream trips! I want to see colorful birds in Australia. What do you want to see?",
           "targetExpressions": [
             "I want to see ～.",
             "I want to eat ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's talk about dream trips! I want to see colorful birds in Australia. What do you want to see?",
+                "ja": "ゆめの たびの はなしを しよう！ わたしは オーストラリアで カラフルな とりが みたい。きみは なにが みたい？"
+              },
+              "answers": [
+                {
+                  "en": "I want to see the pyramids.",
+                  "ja": "ピラミッドが みたい。",
+                  "reply": {
+                    "en": "Wow! They're so big!",
+                    "ja": "わあ！ すごく おおきいよね！"
+                  }
+                },
+                {
+                  "en": "I want to see big castles.",
+                  "ja": "おおきな おしろが みたい。",
+                  "reply": {
+                    "en": "Castles! Like a story!",
+                    "ja": "おしろ！ おはなしみたい！"
+                  }
+                },
+                {
+                  "en": "I want to see 〇〇.",
+                  "ja": "〇〇 が みたい。",
+                  "reply": {
+                    "en": "Sounds fun!",
+                    "ja": "たのしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Haru wants to go to Egypt. Why? Guess!",
+                "ja": "ハルは エジプトに いきたいんだって。なんでだと おもう？ あててね！"
+              },
+              "answers": [
+                {
+                  "en": "Because he wants to see the pyramids!",
+                  "ja": "ピラミッドが みたいから！",
+                  "reply": {
+                    "en": "That's right!",
+                    "ja": "あたり！"
+                  }
+                },
+                {
+                  "en": "I know! He wants to ride a camel!",
+                  "ja": "わかった！ ラクダに のりたいんだ！",
+                  "reply": {
+                    "en": "Good guess! He wants to see the pyramids, too!",
+                    "ja": "いい こたえ！ ピラミッドも みたいんだって！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What do you want to eat there?",
+                "ja": "そこで なにを たべたい？"
+              },
+              "answers": [
+                {
+                  "en": "I want to eat pizza in Italy.",
+                  "ja": "イタリアで ピザが たべたい。",
+                  "reply": {
+                    "en": "Pizza in Italy! Yum!",
+                    "ja": "イタリアで ピザ！ おいしそう！"
+                  }
+                },
+                {
+                  "en": "I want to eat pasta in Italy.",
+                  "ja": "イタリアで パスタが たべたい。",
+                  "reply": {
+                    "en": "Pasta! I love pasta!",
+                    "ja": "パスタ！ わたしも だいすき！"
+                  }
+                },
+                {
+                  "en": "I want to eat 〇〇.",
+                  "ja": "〇〇 が たべたい。",
+                  "reply": {
+                    "en": "Sounds yummy!",
+                    "ja": "おいしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me! Ask about food!",
+                "ja": "こんどは きみが きいて！ たべものの ことを きいて！"
+              },
+              "answers": [
+                {
+                  "en": "What do you want to eat?",
+                  "ja": "なにを たべたい？",
+                  "reply": {
+                    "en": "I want to eat meat pies in Australia!",
+                    "ja": "オーストラリアで ミートパイが たべたい！"
+                  }
+                },
+                {
+                  "en": "What do you want to eat in Australia?",
+                  "ja": "オーストラリアで なにを たべたい？",
+                  "reply": {
+                    "en": "Meat pies! They're hot and yummy!",
+                    "ja": "ミートパイ！ あつあつで おいしいよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's dream big! What else do you want to see?",
+                "ja": "ゆめは おおきく！ ほかに なにが みたい？"
+              },
+              "answers": [
+                {
+                  "en": "I want to see snow in Canada.",
+                  "ja": "カナダで ゆきが みたい。",
+                  "reply": {
+                    "en": "Snow! Let's make a snowman!",
+                    "ja": "ゆき！ ゆきだるまを つくろう！"
+                  }
+                },
+                {
+                  "en": "I want to see the sea in Okinawa.",
+                  "ja": "おきなわで うみが みたい。",
+                  "reply": {
+                    "en": "The sea is so blue there!",
+                    "ja": "あそこの うみは とても あおいよ！"
+                  }
+                },
+                {
+                  "en": "I want to see 〇〇, too.",
+                  "ja": "〇〇 も みたい。",
+                  "reply": {
+                    "en": "Nice dream!",
+                    "ja": "すてきな ゆめ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Our dream trips are so fun!",
+            "ja": "ゆめの たび、たのしいね！"
+          }
         }
       },
       "recap": {
@@ -6048,10 +7820,155 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、You can ～ in ～. で その くにで できる ことを しょうかいしよう",
-          "starterEn": "You can visit old castles in Germany. What can you do in your favorite country?",
+          "starterEn": "Let's make travel posters! You can visit old castles in Germany. What's fun in Italy?",
           "targetExpressions": [
             "You can ～ in ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's make travel posters! You can visit old castles in Germany. What's fun in Italy?",
+                "ja": "りょこうポスターを つくろう！ ドイツでは ふるい おしろに いけるよ。イタリアでは なにが たのしい？"
+              },
+              "answers": [
+                {
+                  "en": "You can eat pizza in Italy.",
+                  "ja": "イタリアでは ピザが たべられるよ。",
+                  "reply": {
+                    "en": "Yes! Let's draw a big pizza!",
+                    "ja": "そう！ おおきな ピザを かこう！"
+                  }
+                },
+                {
+                  "en": "You can see old buildings in Italy.",
+                  "ja": "イタリアでは ふるい たてものが みられるよ。",
+                  "reply": {
+                    "en": "Cool! I'll write that!",
+                    "ja": "いいね！ それを かくね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now Australia! Tell me about Australia!",
+                "ja": "つぎは オーストラリア！ オーストラリアの ことを おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "You can see kangaroos in Australia.",
+                  "ja": "オーストラリアでは カンガルーが みられるよ。",
+                  "reply": {
+                    "en": "Hop, hop! Kangaroos!",
+                    "ja": "ぴょん ぴょん！ カンガルー！"
+                  }
+                },
+                {
+                  "en": "You can see koalas in Australia.",
+                  "ja": "オーストラリアでは コアラが みられるよ。",
+                  "reply": {
+                    "en": "Koalas are so cute!",
+                    "ja": "コアラ、かわいいね！"
+                  }
+                },
+                {
+                  "en": "You can swim in the sea in Australia.",
+                  "ja": "オーストラリアでは うみで およげるよ。",
+                  "reply": {
+                    "en": "Splash! Fun!",
+                    "ja": "ザブーン！ たのしい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Cool poster! What should we draw on it?",
+                "ja": "いい ポスター！ なにを かこうか？"
+              },
+              "answers": [
+                {
+                  "en": "A big kangaroo!",
+                  "ja": "おおきな カンガルー！",
+                  "reply": {
+                    "en": "Yes! I'll draw it!",
+                    "ja": "いいね！ かくよ！"
+                  }
+                },
+                {
+                  "en": "The sun and the sea!",
+                  "ja": "たいようと うみ！",
+                  "reply": {
+                    "en": "Nice! Blue and yellow!",
+                    "ja": "いいね！ あおと きいろ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now your own poster! Which country is it about?",
+                "ja": "こんどは きみの ポスター！ どの くにの ポスター？"
+              },
+              "answers": [
+                {
+                  "en": "Egypt! You can see the pyramids in Egypt.",
+                  "ja": "エジプト！ エジプトでは ピラミッドが みられるよ。",
+                  "reply": {
+                    "en": "Great poster!",
+                    "ja": "すてきな ポスター！"
+                  }
+                },
+                {
+                  "en": "Canada! You can see big mountains in Canada.",
+                  "ja": "カナダ！ カナダでは おおきな やまが みられるよ。",
+                  "reply": {
+                    "en": "Wow! I want to go!",
+                    "ja": "わあ！ いきたい！"
+                  }
+                },
+                {
+                  "en": "My poster is about 〇〇.",
+                  "ja": "わたしの ポスターは 〇〇。",
+                  "reply": {
+                    "en": "Sounds great!",
+                    "ja": "よさそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Ask me about my poster!",
+                "ja": "ぼくの ポスターの ことを きいて！"
+              },
+              "answers": [
+                {
+                  "en": "What can you do in Germany?",
+                  "ja": "ドイツでは なにが できるの？",
+                  "reply": {
+                    "en": "You can visit old castles in Germany! So cool!",
+                    "ja": "ドイツでは ふるい おしろに いけるよ！ かっこいい！"
+                  }
+                },
+                {
+                  "en": "What's on your poster?",
+                  "ja": "ポスターには なにが あるの？",
+                  "reply": {
+                    "en": "A big castle! It's in Germany!",
+                    "ja": "おおきな おしろ！ ドイツに あるんだ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Our posters look awesome!",
+            "ja": "ぼくたちの ポスター、すごく いいね！"
+          }
         }
       },
       "recap": {
@@ -6543,11 +8460,164 @@
         ],
         "aiTask": {
           "goalJa": "キコと、It's a beautiful country. / ～ is famous for ～. で いきたい くにの ようすを つたえよう",
-          "starterEn": "Canada is a beautiful country. It's famous for maple syrup. Tell me about your favorite country!",
+          "starterEn": "Quiz time! This country is famous for maple syrup. What is it?",
           "targetExpressions": [
             "It's a beautiful country.",
             "～ is famous for ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Quiz time! This country is famous for maple syrup. What is it?",
+                "ja": "クイズの じかん！ この くには メープルシロップで ゆうめい。どこでしょう？"
+              },
+              "answers": [
+                {
+                  "en": "It's Canada!",
+                  "ja": "カナダ！",
+                  "reply": {
+                    "en": "That's right!",
+                    "ja": "あたり！"
+                  }
+                },
+                {
+                  "en": "It's Canada! It's a beautiful country.",
+                  "ja": "カナダ！ うつくしい くにだよ。",
+                  "reply": {
+                    "en": "Yes! Big mountains and lakes!",
+                    "ja": "そう！ おおきな やまと みずうみ！"
+                  }
+                },
+                {
+                  "en": "It's America!",
+                  "ja": "アメリカ！",
+                  "reply": {
+                    "en": "Good try! It's Canada!",
+                    "ja": "おしい！ カナダだよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Next! This country is famous for pizza. What is it?",
+                "ja": "つぎ！ この くには ピザで ゆうめい。どこでしょう？"
+              },
+              "answers": [
+                {
+                  "en": "It's Italy!",
+                  "ja": "イタリア！",
+                  "reply": {
+                    "en": "Correct!",
+                    "ja": "せいかい！"
+                  }
+                },
+                {
+                  "en": "It's Italy! I want to eat pizza there.",
+                  "ja": "イタリア！ そこで ピザが たべたい。",
+                  "reply": {
+                    "en": "Me too! Yum!",
+                    "ja": "わたしも！ おいしそう！"
+                  }
+                },
+                {
+                  "en": "It's France!",
+                  "ja": "フランス！",
+                  "reply": {
+                    "en": "Good try! It's Italy!",
+                    "ja": "おしい！ イタリアだよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Your turn! Give me a quiz!",
+                "ja": "きみの ばん！ クイズを だして！"
+              },
+              "answers": [
+                {
+                  "en": "This country is famous for the pyramids.",
+                  "ja": "この くには ピラミッドで ゆうめい。",
+                  "reply": {
+                    "en": "Egypt! Easy!",
+                    "ja": "エジプト！ かんたん！"
+                  }
+                },
+                {
+                  "en": "This country is famous for kangaroos.",
+                  "ja": "この くには カンガルーで ゆうめい。",
+                  "reply": {
+                    "en": "Australia!",
+                    "ja": "オーストラリア！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Which country do you want to visit?",
+                "ja": "どの くにに いきたい？"
+              },
+              "answers": [
+                {
+                  "en": "I want to go to Canada. It's a beautiful country.",
+                  "ja": "カナダに いきたい。うつくしい くにだよ。",
+                  "reply": {
+                    "en": "Yes! It's so pretty!",
+                    "ja": "そう！ とても きれい！"
+                  }
+                },
+                {
+                  "en": "I want to go to Italy. Italy is famous for pizza!",
+                  "ja": "イタリアに いきたい。イタリアは ピザで ゆうめい！",
+                  "reply": {
+                    "en": "Pizza! Yum!",
+                    "ja": "ピザ！ おいしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Tell me about your favorite country!",
+                "ja": "きみの すきな くにの ことを おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "Japan is famous for sushi. It's a beautiful country.",
+                  "ja": "にほんは すしで ゆうめい。うつくしい くにだよ。",
+                  "reply": {
+                    "en": "I love Japan, too!",
+                    "ja": "わたしも にほんが だいすき！"
+                  }
+                },
+                {
+                  "en": "France is famous for bread.",
+                  "ja": "フランスは パンで ゆうめい。",
+                  "reply": {
+                    "en": "Yum! Crunchy bread!",
+                    "ja": "おいしそう！ パリパリの パン！"
+                  }
+                },
+                {
+                  "en": "My favorite country is 〇〇.",
+                  "ja": "わたしの すきな くには 〇〇。",
+                  "reply": {
+                    "en": "Nice choice!",
+                    "ja": "いいね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "You're a travel quiz star!",
+            "ja": "りょこう クイズの スターだね！"
+          }
         }
       },
       "recap": {
@@ -7046,6 +9116,143 @@
             "Let's go to ～.",
             "You can ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Hello! I want to go on a trip. Where can I go?",
+                "ja": "こんにちは！ たびに いきたいんです。どこへ いけますか？"
+              },
+              "answers": [
+                {
+                  "en": "Let's go to Italy! You can eat pizza there.",
+                  "ja": "イタリアに いきましょう！ そこでは ピザが たべられます。",
+                  "reply": {
+                    "en": "Pizza sounds yummy!",
+                    "ja": "ピザ、おいしそう！"
+                  }
+                },
+                {
+                  "en": "Let's go to Canada! You can see mountains there.",
+                  "ja": "カナダに いきましょう！ そこでは やまが みられます。",
+                  "reply": {
+                    "en": "Mountains! Nice!",
+                    "ja": "やま！ いいね！"
+                  }
+                },
+                {
+                  "en": "How about Egypt? You can see the pyramids there.",
+                  "ja": "エジプトは どうですか？ そこでは ピラミッドが みられます。",
+                  "reply": {
+                    "en": "The pyramids! Wow!",
+                    "ja": "ピラミッド！ わあ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I love animals! Where can I see animals?",
+                "ja": "どうぶつが だいすきなの！ どこで どうぶつが みられる？"
+              },
+              "answers": [
+                {
+                  "en": "You can see kangaroos in Australia.",
+                  "ja": "オーストラリアで カンガルーが みられますよ。",
+                  "reply": {
+                    "en": "Kangaroos! So fun!",
+                    "ja": "カンガルー！ たのしそう！"
+                  }
+                },
+                {
+                  "en": "Let's go to Africa! You can see lions there.",
+                  "ja": "アフリカに いきましょう！ そこでは ライオンが みられます。",
+                  "reply": {
+                    "en": "Lions! Big and strong!",
+                    "ja": "ライオン！ おおきくて つよい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I want to see big mountains, too. Any ideas?",
+                "ja": "おおきな やまも みたいな。いい ところ ある？"
+              },
+              "answers": [
+                {
+                  "en": "How about Canada? You can see beautiful mountains.",
+                  "ja": "カナダは どうですか？ うつくしい やまが みられます。",
+                  "reply": {
+                    "en": "That sounds fun!",
+                    "ja": "たのしそう！"
+                  }
+                },
+                {
+                  "en": "Let's go to Switzerland! You can ski there.",
+                  "ja": "スイスに いきましょう！ そこで スキーが できます。",
+                  "reply": {
+                    "en": "Skiing! Wow!",
+                    "ja": "スキー！ わあ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Great! How do I get there?",
+                "ja": "いいね！ どうやって いくの？"
+              },
+              "answers": [
+                {
+                  "en": "You can go by plane.",
+                  "ja": "ひこうきで いけますよ。",
+                  "reply": {
+                    "en": "A plane! Exciting!",
+                    "ja": "ひこうき！ わくわく！"
+                  }
+                },
+                {
+                  "en": "You can take a big ship!",
+                  "ja": "おおきな ふねで いけますよ！",
+                  "reply": {
+                    "en": "A ship! I love the sea!",
+                    "ja": "ふね！ うみ、だいすき！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Great! One ticket, please!",
+                "ja": "いいね！ きっぷを 1まい ください！"
+              },
+              "answers": [
+                {
+                  "en": "Here you are. Have a nice trip!",
+                  "ja": "はい、どうぞ。いい たびを！",
+                  "reply": {
+                    "en": "Thank you! I'm so excited!",
+                    "ja": "ありがとう！ すごく わくわくする！"
+                  }
+                },
+                {
+                  "en": "Here's your ticket! Have fun!",
+                  "ja": "きっぷです！ たのしんで きてね！",
+                  "reply": {
+                    "en": "Thanks! I can't wait!",
+                    "ja": "ありがとう！ まちきれない！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thank you! You're a great travel agent!",
+            "ja": "ありがとう！ すてきな りょこうがいしゃの ひとだね！"
+          }
         }
       },
       "recap": {
@@ -7535,10 +9742,171 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと、I went to ～. で なつやすみに いった ところを つたえよう（ほんとうの ばしょの なまえは いわなくて OK）",
-          "starterEn": "I went to a summer fair. Where did you go in summer?",
+          "starterEn": "Welcome back! I went to a summer fair. What did you do in summer?",
           "targetExpressions": [
             "I went to ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Welcome back! I went to a summer fair. What did you do in summer?",
+                "ja": "おかえり！ ぼくは なつまつりに いったよ。きみは なつに なにを した？"
+              },
+              "answers": [
+                {
+                  "en": "I went to the sea.",
+                  "ja": "うみへ いったよ。",
+                  "reply": {
+                    "en": "The sea! So nice!",
+                    "ja": "うみ！ いいね！"
+                  }
+                },
+                {
+                  "en": "I went to my grandma's house.",
+                  "ja": "おばあちゃんの いえに いったよ。",
+                  "reply": {
+                    "en": "Grandma's house! Nice!",
+                    "ja": "おばあちゃんの いえ！ いいね！"
+                  }
+                },
+                {
+                  "en": "I went to 〇〇.",
+                  "ja": "〇〇 に いったよ。",
+                  "reply": {
+                    "en": "Sounds fun!",
+                    "ja": "たのしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What did you do there?",
+                "ja": "そこで なにを したの？"
+              },
+              "answers": [
+                {
+                  "en": "I swam a lot.",
+                  "ja": "いっぱい およいだよ。",
+                  "reply": {
+                    "en": "Splash, splash!",
+                    "ja": "ザブーン、ザブーン！"
+                  }
+                },
+                {
+                  "en": "I ate watermelon.",
+                  "ja": "すいかを たべたよ。",
+                  "reply": {
+                    "en": "Yum! Summer fruit!",
+                    "ja": "おいしそう！ なつの くだもの！"
+                  }
+                },
+                {
+                  "en": "I played with my cousins.",
+                  "ja": "いとこと あそんだよ。",
+                  "reply": {
+                    "en": "How fun!",
+                    "ja": "たのしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Next question! Did you go to a summer fair?",
+                "ja": "つぎの しつもん！ なつまつりに いった？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I went to a summer fair, too.",
+                  "ja": "うん！ わたしも なつまつりに いったよ。",
+                  "reply": {
+                    "en": "Yay! Fair friends!",
+                    "ja": "やった！ おまつり なかま！"
+                  }
+                },
+                {
+                  "en": "No. I went to the pool.",
+                  "ja": "ううん。プールに いったよ。",
+                  "reply": {
+                    "en": "The pool! Cool!",
+                    "ja": "プール！ いいね！"
+                  }
+                },
+                {
+                  "en": "No, but I went to a fireworks show.",
+                  "ja": "ううん、でも はなびたいかいに いったよ。",
+                  "reply": {
+                    "en": "Boom! Fireworks!",
+                    "ja": "ドーン！ はなび！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me!",
+                "ja": "こんどは きみが きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "What did you do in summer?",
+                  "ja": "なつに なにを したの？",
+                  "reply": {
+                    "en": "I went to a summer fair! I ate cotton candy!",
+                    "ja": "なつまつりに いったよ！ わたあめを たべた！"
+                  }
+                },
+                {
+                  "en": "What did you eat at the fair?",
+                  "ja": "おまつりで なにを たべたの？",
+                  "reply": {
+                    "en": "Cotton candy! It was so fluffy!",
+                    "ja": "わたあめ！ ふわふわだった！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "One more! Did you go to the mountains?",
+                "ja": "もう ひとつ！ やまに いった？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I went to the mountains with my dad.",
+                  "ja": "うん！ おとうさんと やまに いったよ。",
+                  "reply": {
+                    "en": "The mountains! Fresh air!",
+                    "ja": "やま！ くうきが おいしいね！"
+                  }
+                },
+                {
+                  "en": "No, I didn't. I went to the park.",
+                  "ja": "ううん、いってない。こうえんに いったよ。",
+                  "reply": {
+                    "en": "The park is fun, too!",
+                    "ja": "こうえんも たのしいね！"
+                  }
+                },
+                {
+                  "en": "I went camping in the mountains!",
+                  "ja": "やまで キャンプしたよ！",
+                  "reply": {
+                    "en": "Camping! So fun!",
+                    "ja": "キャンプ！ たのしそう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a fun summer!",
+            "ja": "たのしい なつだったね！"
+          }
         }
       },
       "recap": {
@@ -8023,10 +10391,155 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、It was fun. / It was ～. で なつやすみの かんそうを つたえよう",
-          "starterEn": "I went to the sea. It was fun! What was your summer like?",
+          "starterEn": "Look at my photo! I went to the sea. It was fun! What did you do in summer?",
           "targetExpressions": [
             "It was ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look at my photo! I went to the sea. It was fun! What did you do in summer?",
+                "ja": "ぼくの しゃしんを みて！ うみへ いったよ。たのしかった！ きみは なつに なにを した？"
+              },
+              "answers": [
+                {
+                  "en": "I went to a festival. It was fun!",
+                  "ja": "おまつりに いったよ。たのしかった！",
+                  "reply": {
+                    "en": "Festivals are the best!",
+                    "ja": "おまつりって さいこう！"
+                  }
+                },
+                {
+                  "en": "I went to the mountains. It was hot!",
+                  "ja": "やまに いったよ。あつかった！",
+                  "reply": {
+                    "en": "Hot? Oh no!",
+                    "ja": "あつかった？ たいへん！"
+                  }
+                },
+                {
+                  "en": "I went to 〇〇. It was fun!",
+                  "ja": "〇〇 に いったよ。たのしかった！",
+                  "reply": {
+                    "en": "Sounds fun!",
+                    "ja": "たのしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How was the weather?",
+                "ja": "てんきは どうだった？"
+              },
+              "answers": [
+                {
+                  "en": "It was sunny and hot.",
+                  "ja": "はれて あつかったよ。",
+                  "reply": {
+                    "en": "Summer sun!",
+                    "ja": "なつの たいよう！"
+                  }
+                },
+                {
+                  "en": "It was rainy. But it was fun!",
+                  "ja": "あめだった。でも たのしかった！",
+                  "reply": {
+                    "en": "Rain can be fun, too!",
+                    "ja": "あめも たのしいよね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Did you see fireworks?",
+                "ja": "はなびを みた？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! The fireworks were beautiful.",
+                  "ja": "うん！ はなびが きれいだった。",
+                  "reply": {
+                    "en": "I love fireworks!",
+                    "ja": "はなび、だいすき！"
+                  }
+                },
+                {
+                  "en": "Yes! It was exciting!",
+                  "ja": "うん！ わくわくした！",
+                  "reply": {
+                    "en": "Boom, boom!",
+                    "ja": "ドーン、ドーン！"
+                  }
+                },
+                {
+                  "en": "No, but I saw a rainbow.",
+                  "ja": "ううん、でも にじを みたよ。",
+                  "reply": {
+                    "en": "A rainbow! Lucky you!",
+                    "ja": "にじ！ いいなあ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me about my summer!",
+                "ja": "こんどは ぼくの なつやすみの ことを きいて！"
+              },
+              "answers": [
+                {
+                  "en": "How was your summer?",
+                  "ja": "なつやすみは どうだった？",
+                  "reply": {
+                    "en": "It was great! I swam in the sea!",
+                    "ja": "さいこうだった！ うみで およいだよ！"
+                  }
+                },
+                {
+                  "en": "What did you do in summer?",
+                  "ja": "なつに なにを したの？",
+                  "reply": {
+                    "en": "I went to the sea! It was fun!",
+                    "ja": "うみへ いったよ！ たのしかった！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at this photo! A big watermelon! What did you eat in summer?",
+                "ja": "この しゃしんを みて！ おおきな すいか！ きみは なつに なにを たべた？"
+              },
+              "answers": [
+                {
+                  "en": "I ate shaved ice. It was cold!",
+                  "ja": "かきごおりを たべたよ。つめたかった！",
+                  "reply": {
+                    "en": "Ooh, cold! And yummy!",
+                    "ja": "わあ、つめたい！ それに おいしいね！"
+                  }
+                },
+                {
+                  "en": "I ate watermelon. It was sweet!",
+                  "ja": "すいかを たべたよ。あまかった！",
+                  "reply": {
+                    "en": "Sweet and juicy!",
+                    "ja": "あまくて みずみずしいね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "You had a great summer!",
+            "ja": "すてきな なつやすみだったね！"
+          }
         }
       },
       "recap": {
@@ -8522,6 +11035,167 @@
             "How was your summer?",
             "It was ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Welcome back! How was your summer?",
+                "ja": "おかえり！ なつやすみは どうだった？"
+              },
+              "answers": [
+                {
+                  "en": "It was great!",
+                  "ja": "さいこうだった！",
+                  "reply": {
+                    "en": "Great! I'm happy to hear that!",
+                    "ja": "よかった！ うれしいな！"
+                  }
+                },
+                {
+                  "en": "It was fun! I went to the sea.",
+                  "ja": "たのしかった！ うみへ いったよ。",
+                  "reply": {
+                    "en": "The sea! Nice!",
+                    "ja": "うみ！ いいね！"
+                  }
+                },
+                {
+                  "en": "It was hot!",
+                  "ja": "あつかった！",
+                  "reply": {
+                    "en": "So hot! I know!",
+                    "ja": "すごく あつかったよね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Did you go anywhere?",
+                "ja": "どこかへ いった？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I went to the zoo.",
+                  "ja": "うん！ どうぶつえんに いったよ。",
+                  "reply": {
+                    "en": "The zoo! Fun!",
+                    "ja": "どうぶつえん！ たのしいね！"
+                  }
+                },
+                {
+                  "en": "No. I stayed home. It was fun!",
+                  "ja": "ううん。いえに いたよ。たのしかった！",
+                  "reply": {
+                    "en": "Home is nice, too!",
+                    "ja": "おうちも いいよね！"
+                  }
+                },
+                {
+                  "en": "Yes! I went to my grandpa's house.",
+                  "ja": "うん！ おじいちゃんの いえに いったよ。",
+                  "reply": {
+                    "en": "Grandpa's house! Nice!",
+                    "ja": "おじいちゃんの いえ！ いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How was it?",
+                "ja": "どうだった？"
+              },
+              "answers": [
+                {
+                  "en": "It was exciting!",
+                  "ja": "わくわくした！",
+                  "reply": {
+                    "en": "Wow!",
+                    "ja": "わあ！"
+                  }
+                },
+                {
+                  "en": "It was so much fun!",
+                  "ja": "とっても たのしかった！",
+                  "reply": {
+                    "en": "I'm glad!",
+                    "ja": "よかった！"
+                  }
+                },
+                {
+                  "en": "It was a little hot.",
+                  "ja": "ちょっと あつかった。",
+                  "reply": {
+                    "en": "Summer is hot!",
+                    "ja": "なつは あついよね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me!",
+                "ja": "こんどは きみが きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "How was your summer?",
+                  "ja": "なつやすみは どうだった？",
+                  "reply": {
+                    "en": "It was great! I went to the mountains.",
+                    "ja": "さいこうだった！ やまに いったよ。"
+                  }
+                },
+                {
+                  "en": "Did you go anywhere?",
+                  "ja": "どこかへ いった？",
+                  "reply": {
+                    "en": "Yes! I went to the mountains!",
+                    "ja": "うん！ やまに いったよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I saw a deer in the mountains! What did you see in summer?",
+                "ja": "やまで しかを みたよ！ きみは なつに なにを みた？"
+              },
+              "answers": [
+                {
+                  "en": "I saw fireworks. They were beautiful!",
+                  "ja": "はなびを みたよ。きれいだった！",
+                  "reply": {
+                    "en": "Fireworks! So pretty!",
+                    "ja": "はなび！ きれいだね！"
+                  }
+                },
+                {
+                  "en": "I saw a big fish. It was cool!",
+                  "ja": "おおきな さかなを みたよ。かっこよかった！",
+                  "reply": {
+                    "en": "A big fish! Wow!",
+                    "ja": "おおきな さかな！ わあ！"
+                  }
+                },
+                {
+                  "en": "I saw a rainbow!",
+                  "ja": "にじを みたよ！",
+                  "reply": {
+                    "en": "Lucky you!",
+                    "ja": "いいなあ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "I'm so happy to see you again!",
+            "ja": "また あえて すごく うれしい！"
+          }
         }
       },
       "recap": {
@@ -9011,6 +11685,159 @@
           "targetExpressions": [
             "I went to ～ with ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "I went camping with my family. Where did you go in summer? Who did you go with?",
+                "ja": "わたしは かぞくと キャンプに いったよ。きみは なつに どこへ いった？ だれと いった？"
+              },
+              "answers": [
+                {
+                  "en": "I went to Okinawa with my family.",
+                  "ja": "かぞくと おきなわに いったよ。",
+                  "reply": {
+                    "en": "Okinawa! Lucky you!",
+                    "ja": "おきなわ！ いいなあ！"
+                  }
+                },
+                {
+                  "en": "I went to the sea with my dad.",
+                  "ja": "おとうさんと うみへ いったよ。",
+                  "reply": {
+                    "en": "The sea with your dad! Nice!",
+                    "ja": "おとうさんと うみ！ いいね！"
+                  }
+                },
+                {
+                  "en": "I went to 〇〇 with my family.",
+                  "ja": "かぞくと 〇〇 に いったよ。",
+                  "reply": {
+                    "en": "Sounds fun!",
+                    "ja": "たのしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How did you get there?",
+                "ja": "どうやって いったの？"
+              },
+              "answers": [
+                {
+                  "en": "I went there by plane.",
+                  "ja": "ひこうきで いったよ。",
+                  "reply": {
+                    "en": "A plane! Exciting!",
+                    "ja": "ひこうき！ わくわくするね！"
+                  }
+                },
+                {
+                  "en": "We went there by car.",
+                  "ja": "くるまで いったよ。",
+                  "reply": {
+                    "en": "A long drive!",
+                    "ja": "ながい ドライブだね！"
+                  }
+                },
+                {
+                  "en": "We went by train!",
+                  "ja": "でんしゃで いったよ！",
+                  "reply": {
+                    "en": "Trains are fun!",
+                    "ja": "でんしゃ、たのしいよね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Did you go anywhere else?",
+                "ja": "ほかにも どこかへ いった？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I went to the zoo with my friends.",
+                  "ja": "うん！ ともだちと どうぶつえんに いったよ。",
+                  "reply": {
+                    "en": "The zoo! Fun!",
+                    "ja": "どうぶつえん！ たのしいね！"
+                  }
+                },
+                {
+                  "en": "Yes! I went to the river with my grandpa.",
+                  "ja": "うん！ おじいちゃんと かわに いったよ。",
+                  "reply": {
+                    "en": "The river! So cool!",
+                    "ja": "かわ！ すずしいね！"
+                  }
+                },
+                {
+                  "en": "No, that's all!",
+                  "ja": "ううん、それだけ！",
+                  "reply": {
+                    "en": "That's OK!",
+                    "ja": "だいじょうぶ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me!",
+                "ja": "こんどは きみが きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "Where did you go in summer?",
+                  "ja": "なつに どこへ いったの？",
+                  "reply": {
+                    "en": "I went camping with my family! We saw many stars.",
+                    "ja": "かぞくと キャンプに いったよ！ ほしが いっぱい みえた。"
+                  }
+                },
+                {
+                  "en": "Who did you go with?",
+                  "ja": "だれと いったの？",
+                  "reply": {
+                    "en": "My family! We went camping in the mountains.",
+                    "ja": "かぞくと！ やまで キャンプしたよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What was your favorite part?",
+                "ja": "いちばん よかった ところは？"
+              },
+              "answers": [
+                {
+                  "en": "The sea was clear and blue!",
+                  "ja": "うみが すきとおって あおかった！",
+                  "reply": {
+                    "en": "So beautiful!",
+                    "ja": "とても きれい！"
+                  }
+                },
+                {
+                  "en": "I went to the beach with my cousins. It was the best!",
+                  "ja": "いとこと ビーチに いったよ。さいこうだった！",
+                  "reply": {
+                    "en": "Cousins are fun!",
+                    "ja": "いとこって たのしいよね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thanks for the summer stories!",
+            "ja": "なつの はなし、ありがとう！"
+          }
         }
       },
       "recap": {
@@ -9503,6 +12330,183 @@
             "I went to ～.",
             "It was ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Welcome to the summer talk show! How was your summer vacation?",
+                "ja": "なつやすみ トークショーへ ようこそ！ なつやすみは どうだった？"
+              },
+              "answers": [
+                {
+                  "en": "It was fun! I went to the sea.",
+                  "ja": "たのしかった！ うみへ いったよ。",
+                  "reply": {
+                    "en": "That's nice!",
+                    "ja": "いいね！"
+                  }
+                },
+                {
+                  "en": "It was great! I went to a summer fair.",
+                  "ja": "さいこうだった！ なつまつりに いったよ。",
+                  "reply": {
+                    "en": "A summer fair! Me too!",
+                    "ja": "なつまつり！ ぼくも！"
+                  }
+                },
+                {
+                  "en": "I went to 〇〇. It was fun!",
+                  "ja": "〇〇 に いったよ。たのしかった！",
+                  "reply": {
+                    "en": "Sounds fun!",
+                    "ja": "たのしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Wow! What did you do there?",
+                "ja": "わあ！ そこで なにを したの？"
+              },
+              "answers": [
+                {
+                  "en": "I swam with my brother.",
+                  "ja": "おにいちゃんと およいだよ。",
+                  "reply": {
+                    "en": "Swimming! Splash!",
+                    "ja": "すいえい！ ザブーン！"
+                  }
+                },
+                {
+                  "en": "I ate shaved ice. It was cold!",
+                  "ja": "かきごおりを たべたよ。つめたかった！",
+                  "reply": {
+                    "en": "Cold and sweet!",
+                    "ja": "つめたくて あまいね！"
+                  }
+                },
+                {
+                  "en": "I watched fireworks. They were beautiful!",
+                  "ja": "はなびを みたよ。きれいだった！",
+                  "reply": {
+                    "en": "Boom! So pretty!",
+                    "ja": "ドーン！ きれい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Did you take any photos?",
+                "ja": "しゃしんは とった？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Look! This is the sea.",
+                  "ja": "うん！ みて！ これが うみだよ。",
+                  "reply": {
+                    "en": "Wow! So blue!",
+                    "ja": "わあ！ とても あおい！"
+                  }
+                },
+                {
+                  "en": "Yes! This is my family at the fair.",
+                  "ja": "うん！ これは おまつりで とった かぞくの しゃしんだよ。",
+                  "reply": {
+                    "en": "Great photo!",
+                    "ja": "いい しゃしん！"
+                  }
+                },
+                {
+                  "en": "No, but I drew a picture!",
+                  "ja": "ううん、でも えを かいたよ！",
+                  "reply": {
+                    "en": "Show me later!",
+                    "ja": "あとで みせてね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me!",
+                "ja": "こんどは きみが きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "How was your summer vacation?",
+                  "ja": "なつやすみは どうだった？",
+                  "reply": {
+                    "en": "It was exciting! I went to a summer fair!",
+                    "ja": "わくわくした！ なつまつりに いったよ！"
+                  }
+                },
+                {
+                  "en": "What did you do in summer?",
+                  "ja": "なつに なにを したの？",
+                  "reply": {
+                    "en": "I went to a summer fair! I ate three hot dogs!",
+                    "ja": "なつまつりに いったよ！ ホットドッグを 3ぼん たべた！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What was your best memory?",
+                "ja": "いちばんの おもいでは なに？"
+              },
+              "answers": [
+                {
+                  "en": "I went to the beach. It was the best!",
+                  "ja": "ビーチに いったこと。さいこうだった！",
+                  "reply": {
+                    "en": "The beach! Lucky you!",
+                    "ja": "ビーチ！ いいなあ！"
+                  }
+                },
+                {
+                  "en": "I saw fireworks. It was exciting!",
+                  "ja": "はなびを みたこと。わくわくした！",
+                  "reply": {
+                    "en": "Fireworks are the best!",
+                    "ja": "はなびって さいこう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Last question! Was your summer fun?",
+                "ja": "さいごの しつもん！ なつやすみ、たのしかった？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! It was the best summer!",
+                  "ja": "うん！ さいこうの なつだった！",
+                  "reply": {
+                    "en": "Yay! Give it up for our guest!",
+                    "ja": "やった！ ゲストに はくしゅ！"
+                  }
+                },
+                {
+                  "en": "It was a little hot, but fun!",
+                  "ja": "ちょっと あつかったけど、たのしかった！",
+                  "reply": {
+                    "en": "Ha ha! Summer is hot!",
+                    "ja": "あはは！ なつは あついよね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thanks for coming to the talk show!",
+            "ja": "トークショーに きてくれて ありがとう！"
+          }
         }
       },
       "recap": {
@@ -9990,10 +12994,155 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、I saw ～. で みた ものを つたえよう",
-          "starterEn": "I saw a big fish at the aquarium. What did you see?",
+          "starterEn": "Let's write our picture diaries! I saw a big fish at the aquarium. What did you see?",
           "targetExpressions": [
             "I saw ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's write our picture diaries! I saw a big fish at the aquarium. What did you see?",
+                "ja": "えにっきを かこう！ ぼくは すいぞくかんで おおきな さかなを みたよ。きみは なにを みた？"
+              },
+              "answers": [
+                {
+                  "en": "I saw a rainbow.",
+                  "ja": "にじを みたよ。",
+                  "reply": {
+                    "en": "A rainbow! Lucky you!",
+                    "ja": "にじ！ いいなあ！"
+                  }
+                },
+                {
+                  "en": "I saw fireworks.",
+                  "ja": "はなびを みたよ。",
+                  "reply": {
+                    "en": "Fireworks! So pretty!",
+                    "ja": "はなび！ きれいだね！"
+                  }
+                },
+                {
+                  "en": "I saw 〇〇.",
+                  "ja": "〇〇 を みたよ。",
+                  "reply": {
+                    "en": "Cool! Draw it!",
+                    "ja": "いいね！ かいてみて！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Nice! Where did you see it?",
+                "ja": "いいね！ どこで みたの？"
+              },
+              "answers": [
+                {
+                  "en": "I saw it at the park.",
+                  "ja": "こうえんで みたよ。",
+                  "reply": {
+                    "en": "The park! Nice!",
+                    "ja": "こうえん！ いいね！"
+                  }
+                },
+                {
+                  "en": "I saw it near my house.",
+                  "ja": "いえの ちかくで みたよ。",
+                  "reply": {
+                    "en": "So close! Lucky!",
+                    "ja": "ちかいね！ いいなあ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I want to draw it! What color was it?",
+                "ja": "かいてみたい！ なにいろだった？"
+              },
+              "answers": [
+                {
+                  "en": "It was red and yellow.",
+                  "ja": "あかと きいろだったよ。",
+                  "reply": {
+                    "en": "Red and yellow! Got it!",
+                    "ja": "あかと きいろ！ わかった！"
+                  }
+                },
+                {
+                  "en": "It was blue and green.",
+                  "ja": "あおと みどりだったよ。",
+                  "reply": {
+                    "en": "Blue and green! Pretty!",
+                    "ja": "あおと みどり！ きれい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me!",
+                "ja": "こんどは きみが きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "What did you see?",
+                  "ja": "なにを みたの？",
+                  "reply": {
+                    "en": "I saw a big fish at the aquarium! It was huge!",
+                    "ja": "すいぞくかんで おおきな さかなを みたよ！ すごく おおきかった！"
+                  }
+                },
+                {
+                  "en": "What did you see at the aquarium?",
+                  "ja": "すいぞくかんで なにを みたの？",
+                  "reply": {
+                    "en": "I saw a shark! It was scary!",
+                    "ja": "サメを みたよ！ こわかった！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Did you see any animals in summer?",
+                "ja": "なつに どうぶつを みた？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I saw a deer in the mountains.",
+                  "ja": "うん！ やまで しかを みたよ。",
+                  "reply": {
+                    "en": "A deer! So cute!",
+                    "ja": "しか！ かわいい！"
+                  }
+                },
+                {
+                  "en": "Yes! I saw a turtle at the beach.",
+                  "ja": "うん！ ビーチで カメを みたよ。",
+                  "reply": {
+                    "en": "A turtle! Wow!",
+                    "ja": "カメ！ わあ！"
+                  }
+                },
+                {
+                  "en": "No, but I saw a big bug!",
+                  "ja": "ううん、でも おおきな むしを みたよ！",
+                  "reply": {
+                    "en": "A big bug? Oh no!",
+                    "ja": "おおきな むし？ わあ、たいへん！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Our picture diaries look great!",
+            "ja": "ぼくたちの えにっき、すてきだね！"
+          }
         }
       },
       "recap": {
@@ -10482,10 +13631,163 @@
         ],
         "aiTask": {
           "goalJa": "リコと、I ate ～. It was ～. で たべた ものと あじを つたえよう",
-          "starterEn": "I ate corn at a summer festival. It was hot and sweet. What did you eat?",
+          "starterEn": "Look at the food stands! What did you eat in summer?",
           "targetExpressions": [
             "I ate ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Look at the food stands! What did you eat in summer?",
+                "ja": "やたいを みて！ なつに なにを たべた？"
+              },
+              "answers": [
+                {
+                  "en": "I ate shaved ice.",
+                  "ja": "かきごおりを たべたよ。",
+                  "reply": {
+                    "en": "Shaved ice! I love it!",
+                    "ja": "かきごおり！ だいすき！"
+                  }
+                },
+                {
+                  "en": "I ate watermelon.",
+                  "ja": "すいかを たべたよ。",
+                  "reply": {
+                    "en": "Watermelon! Juicy!",
+                    "ja": "すいか！ みずみずしい！"
+                  }
+                },
+                {
+                  "en": "I ate 〇〇.",
+                  "ja": "〇〇 を たべたよ。",
+                  "reply": {
+                    "en": "Sounds yummy!",
+                    "ja": "おいしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How did it taste?",
+                "ja": "どんな あじだった？"
+              },
+              "answers": [
+                {
+                  "en": "It was cold and sweet.",
+                  "ja": "つめたくて あまかったよ。",
+                  "reply": {
+                    "en": "Perfect for summer!",
+                    "ja": "なつに ぴったり！"
+                  }
+                },
+                {
+                  "en": "It was so juicy!",
+                  "ja": "とても みずみずしかった！",
+                  "reply": {
+                    "en": "Yum!",
+                    "ja": "おいしそう！"
+                  }
+                },
+                {
+                  "en": "It was yummy!",
+                  "ja": "おいしかった！",
+                  "reply": {
+                    "en": "I'm hungry now!",
+                    "ja": "おなかが すいてきた！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me!",
+                "ja": "こんどは きみが きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "What did you eat in summer?",
+                  "ja": "なつに なにを たべたの？",
+                  "reply": {
+                    "en": "I ate corn at a festival. It was hot and sweet!",
+                    "ja": "おまつりで とうもろこしを たべたよ。あつくて あまかった！"
+                  }
+                },
+                {
+                  "en": "What did you eat at the festival?",
+                  "ja": "おまつりで なにを たべたの？",
+                  "reply": {
+                    "en": "I ate fried noodles! Yum!",
+                    "ja": "やきそばを たべたよ！ おいしかった！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Did you eat ice cream?",
+                "ja": "アイスクリームを たべた？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I ate chocolate ice cream.",
+                  "ja": "うん！ チョコの アイスクリームを たべたよ。",
+                  "reply": {
+                    "en": "Chocolate! My favorite!",
+                    "ja": "チョコ！ わたしの いちばん すきな あじ！"
+                  }
+                },
+                {
+                  "en": "No, but I ate an ice pop.",
+                  "ja": "ううん、でも アイスキャンディーを たべたよ。",
+                  "reply": {
+                    "en": "Ice pops are cool!",
+                    "ja": "アイスキャンディー、つめたいよね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "One more! What did you eat for lunch today?",
+                "ja": "もう ひとつ！ きょうの おひるは なにを たべた？"
+              },
+              "answers": [
+                {
+                  "en": "I ate curry and rice.",
+                  "ja": "カレーライスを たべたよ。",
+                  "reply": {
+                    "en": "Curry! Yum!",
+                    "ja": "カレー！ おいしそう！"
+                  }
+                },
+                {
+                  "en": "I ate sandwiches.",
+                  "ja": "サンドイッチを たべたよ。",
+                  "reply": {
+                    "en": "Sandwiches are nice!",
+                    "ja": "サンドイッチ、いいね！"
+                  }
+                },
+                {
+                  "en": "I ate 〇〇.",
+                  "ja": "〇〇 を たべたよ。",
+                  "reply": {
+                    "en": "Sounds good!",
+                    "ja": "おいしそう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Summer food is the best!",
+            "ja": "なつの たべものって さいこう！"
+          }
         }
       },
       "recap": {
@@ -10973,10 +14275,155 @@
         ],
         "aiTask": {
           "goalJa": "キコと、I enjoyed ～. で たのしんだ ことを つたえよう",
-          "starterEn": "I enjoyed the fireworks at the festival. What did you enjoy?",
+          "starterEn": "Let's practice our picture diaries! I enjoyed the fireworks at the festival. What did you enjoy?",
           "targetExpressions": [
             "I enjoyed ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's practice our picture diaries! I enjoyed the fireworks at the festival. What did you enjoy?",
+                "ja": "えにっきの れんしゅうを しよう！ わたしは おまつりで はなびを たのしんだよ。きみは なにを たのしんだ？"
+              },
+              "answers": [
+                {
+                  "en": "I enjoyed swimming.",
+                  "ja": "およぐのを たのしんだよ。",
+                  "reply": {
+                    "en": "Swimming is fun!",
+                    "ja": "すいえい、たのしいね！"
+                  }
+                },
+                {
+                  "en": "I enjoyed the fireworks, too.",
+                  "ja": "わたしも はなびを たのしんだよ。",
+                  "reply": {
+                    "en": "They were big and loud!",
+                    "ja": "おおきくて おとが すごかったね！"
+                  }
+                },
+                {
+                  "en": "I enjoyed 〇〇.",
+                  "ja": "〇〇 を たのしんだよ。",
+                  "reply": {
+                    "en": "Sounds fun!",
+                    "ja": "たのしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Who did you go with?",
+                "ja": "だれと いったの？"
+              },
+              "answers": [
+                {
+                  "en": "I went with my family.",
+                  "ja": "かぞくと いったよ。",
+                  "reply": {
+                    "en": "Family time! Nice!",
+                    "ja": "かぞくの じかん！ いいね！"
+                  }
+                },
+                {
+                  "en": "I went with my friends.",
+                  "ja": "ともだちと いったよ。",
+                  "reply": {
+                    "en": "How fun!",
+                    "ja": "たのしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What else did you enjoy?",
+                "ja": "ほかに なにを たのしんだ？"
+              },
+              "answers": [
+                {
+                  "en": "We enjoyed a barbecue.",
+                  "ja": "バーベキューを たのしんだよ。",
+                  "reply": {
+                    "en": "Barbecue! Yum!",
+                    "ja": "バーベキュー！ おいしそう！"
+                  }
+                },
+                {
+                  "en": "I enjoyed reading books.",
+                  "ja": "ほんを よむのを たのしんだよ。",
+                  "reply": {
+                    "en": "Books are great!",
+                    "ja": "ほんって いいよね！"
+                  }
+                },
+                {
+                  "en": "I enjoyed camping.",
+                  "ja": "キャンプを たのしんだよ。",
+                  "reply": {
+                    "en": "Camping under the stars!",
+                    "ja": "ほしの したで キャンプ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me!",
+                "ja": "こんどは きみが きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "What did you enjoy?",
+                  "ja": "なにを たのしんだの？",
+                  "reply": {
+                    "en": "I enjoyed the fireworks! They were big and loud!",
+                    "ja": "はなびを たのしんだよ！ おおきくて おとが すごかった！"
+                  }
+                },
+                {
+                  "en": "What did you enjoy in summer?",
+                  "ja": "なつに なにを たのしんだの？",
+                  "reply": {
+                    "en": "I enjoyed the summer festival!",
+                    "ja": "なつまつりを たのしんだよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now draw a picture! What will you draw?",
+                "ja": "えを かこう！ なにを かく？"
+              },
+              "answers": [
+                {
+                  "en": "I'll draw the sea. I enjoyed swimming there.",
+                  "ja": "うみを かくよ。そこで およぐのを たのしんだんだ。",
+                  "reply": {
+                    "en": "Blue, blue sea!",
+                    "ja": "あおい あおい うみ！"
+                  }
+                },
+                {
+                  "en": "I'll draw fireworks!",
+                  "ja": "はなびを かくよ！",
+                  "reply": {
+                    "en": "Use lots of colors!",
+                    "ja": "いろを いっぱい つかってね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Our diaries are going to be great!",
+            "ja": "すてきな えにっきに なりそう！"
+          }
         }
       },
       "recap": {
@@ -11464,11 +14911,156 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと、What did you do on Sunday? ― I played ～. / I watched ～. で しゅうまつの ことを ききあおう",
-          "starterEn": "I played with the cows on the farm on Sunday. What did you do on Sunday?",
+          "starterEn": "Good morning! It's Monday. What did you do on Sunday?",
           "targetExpressions": [
             "What did you do on Sunday?",
             "I played ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Good morning! It's Monday. What did you do on Sunday?",
+                "ja": "おはよう！ きょうは げつようび。にちようびは なにを した？"
+              },
+              "answers": [
+                {
+                  "en": "I played soccer in the park.",
+                  "ja": "こうえんで サッカーを したよ。",
+                  "reply": {
+                    "en": "Soccer! Kick!",
+                    "ja": "サッカー！ キック！"
+                  }
+                },
+                {
+                  "en": "I watched a movie at home.",
+                  "ja": "いえで えいがを みたよ。",
+                  "reply": {
+                    "en": "A movie! Fun!",
+                    "ja": "えいが！ たのしいね！"
+                  }
+                },
+                {
+                  "en": "I played 〇〇.",
+                  "ja": "〇〇 を したよ。",
+                  "reply": {
+                    "en": "Sounds fun!",
+                    "ja": "たのしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Was it fun?",
+                "ja": "たのしかった？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! It was so fun!",
+                  "ja": "うん！ とても たのしかった！",
+                  "reply": {
+                    "en": "Yay!",
+                    "ja": "やった！"
+                  }
+                },
+                {
+                  "en": "Yes! I was very happy!",
+                  "ja": "うん！ すごく うれしかった！",
+                  "reply": {
+                    "en": "I'm happy, too!",
+                    "ja": "ぼくも うれしい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me!",
+                "ja": "こんどは きみが きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "What did you do on Sunday?",
+                  "ja": "にちようびは なにを したの？",
+                  "reply": {
+                    "en": "I played with the cows on the farm!",
+                    "ja": "ぼくじょうで うしと あそんだよ！"
+                  }
+                },
+                {
+                  "en": "What did you do on Sunday, Birimo?",
+                  "ja": "ビリモは にちようび なにを したの？",
+                  "reply": {
+                    "en": "I played tag with the cows! Moo!",
+                    "ja": "うしと おにごっこを したよ！ モー！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Did you play any games?",
+                "ja": "なにか ゲームを した？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I played cards with my sister.",
+                  "ja": "うん！ おねえちゃんと トランプを したよ。",
+                  "reply": {
+                    "en": "Cards! Fun!",
+                    "ja": "トランプ！ たのしいね！"
+                  }
+                },
+                {
+                  "en": "Yes! I played video games.",
+                  "ja": "うん！ テレビゲームを したよ。",
+                  "reply": {
+                    "en": "Cool!",
+                    "ja": "いいね！"
+                  }
+                },
+                {
+                  "en": "No. I read a book.",
+                  "ja": "ううん。ほんを よんだよ。",
+                  "reply": {
+                    "en": "Reading is nice, too!",
+                    "ja": "どくしょも いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What do you want to do next Sunday?",
+                "ja": "つぎの にちようびは なにを したい？"
+              },
+              "answers": [
+                {
+                  "en": "I want to play baseball.",
+                  "ja": "やきゅうを したいな。",
+                  "reply": {
+                    "en": "Baseball! Batter up!",
+                    "ja": "やきゅう！ よし、うつぞ！"
+                  }
+                },
+                {
+                  "en": "I want to go to the zoo.",
+                  "ja": "どうぶつえんに いきたいな。",
+                  "reply": {
+                    "en": "The zoo! Say hi to the lions!",
+                    "ja": "どうぶつえん！ ライオンに よろしくね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Have a great week!",
+            "ja": "すてきな 1しゅうかんを！"
+          }
         }
       },
       "recap": {
@@ -11956,12 +15548,189 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、I went to ～. I saw ～. I ate ～. を つなげて えにっきを はっぴょうしよう",
-          "starterEn": "This is my picture diary. I went to the park. I ate ice cream. It was delicious. Tell me about your day!",
+          "starterEn": "It's diary time! Tell me about your day!",
           "targetExpressions": [
             "I went to ～.",
             "I saw ～.",
             "I ate ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "It's diary time! Tell me about your day!",
+                "ja": "えにっきの じかん！ きみの 1にちを おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "I went to the zoo.",
+                  "ja": "どうぶつえんに いったよ。",
+                  "reply": {
+                    "en": "The zoo! Fun!",
+                    "ja": "どうぶつえん！ たのしいね！"
+                  }
+                },
+                {
+                  "en": "I went to the park.",
+                  "ja": "こうえんに いったよ。",
+                  "reply": {
+                    "en": "The park! Me too!",
+                    "ja": "こうえん！ ぼくも！"
+                  }
+                },
+                {
+                  "en": "I went to 〇〇.",
+                  "ja": "〇〇 に いったよ。",
+                  "reply": {
+                    "en": "Sounds fun!",
+                    "ja": "たのしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What did you see?",
+                "ja": "なにを みたの？"
+              },
+              "answers": [
+                {
+                  "en": "I saw a baby panda.",
+                  "ja": "パンダの あかちゃんを みたよ。",
+                  "reply": {
+                    "en": "So cute!",
+                    "ja": "かわいい！"
+                  }
+                },
+                {
+                  "en": "I saw a big elephant.",
+                  "ja": "おおきな ぞうを みたよ。",
+                  "reply": {
+                    "en": "Wow! So big!",
+                    "ja": "わあ！ おおきい！"
+                  }
+                },
+                {
+                  "en": "I saw 〇〇.",
+                  "ja": "〇〇 を みたよ。",
+                  "reply": {
+                    "en": "Cool!",
+                    "ja": "すごい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What did you eat?",
+                "ja": "なにを たべたの？"
+              },
+              "answers": [
+                {
+                  "en": "I ate ice cream.",
+                  "ja": "アイスクリームを たべたよ。",
+                  "reply": {
+                    "en": "Yum! Me too!",
+                    "ja": "おいしいよね！ ぼくも！"
+                  }
+                },
+                {
+                  "en": "I ate a hot dog.",
+                  "ja": "ホットドッグを たべたよ。",
+                  "reply": {
+                    "en": "A hot dog! Yum!",
+                    "ja": "ホットドッグ！ おいしそう！"
+                  }
+                },
+                {
+                  "en": "I ate 〇〇.",
+                  "ja": "〇〇 を たべたよ。",
+                  "reply": {
+                    "en": "Sounds yummy!",
+                    "ja": "おいしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How was it?",
+                "ja": "どうだった？"
+              },
+              "answers": [
+                {
+                  "en": "It was delicious!",
+                  "ja": "とても おいしかった！",
+                  "reply": {
+                    "en": "Great!",
+                    "ja": "よかったね！"
+                  }
+                },
+                {
+                  "en": "It was cold and sweet!",
+                  "ja": "つめたくて あまかった！",
+                  "reply": {
+                    "en": "Perfect!",
+                    "ja": "ばっちり！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me!",
+                "ja": "こんどは きみが きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "What did you see?",
+                  "ja": "なにを みたの？",
+                  "reply": {
+                    "en": "I saw a big dog at the park!",
+                    "ja": "こうえんで おおきな いぬを みたよ！"
+                  }
+                },
+                {
+                  "en": "What did you eat?",
+                  "ja": "なにを たべたの？",
+                  "reply": {
+                    "en": "I ate ice cream. It was delicious!",
+                    "ja": "アイスクリームを たべたよ。おいしかった！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Great diary! How do you finish it?",
+                "ja": "いい えにっき！ さいごは なんて かく？"
+              },
+              "answers": [
+                {
+                  "en": "I enjoyed the day.",
+                  "ja": "たのしい 1にちだった。",
+                  "reply": {
+                    "en": "Perfect ending!",
+                    "ja": "かんぺきな おわり！"
+                  }
+                },
+                {
+                  "en": "It was a fun day!",
+                  "ja": "たのしい ひだった！",
+                  "reply": {
+                    "en": "Nice!",
+                    "ja": "いいね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What great diaries!",
+            "ja": "すてきな えにっきだね！"
+          }
         }
       },
       "recap": {
@@ -12458,11 +16227,156 @@
         ],
         "aiTask": {
           "goalJa": "リコと、Let me tell you about my summer. First, ～. で おもいで スピーチの はじめを つくろう",
-          "starterEn": "Let me tell you about my summer. First, I went to the mountains. What did you do first?",
+          "starterEn": "Let's make memory speeches! How do we start?",
           "targetExpressions": [
             "Let me tell you about my summer.",
             "First, I went to ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's make memory speeches! How do we start?",
+                "ja": "おもいで スピーチを つくろう！ はじめは なんて いう？"
+              },
+              "answers": [
+                {
+                  "en": "Let me tell you about my summer.",
+                  "ja": "わたしの なつやすみの ことを はなします。",
+                  "reply": {
+                    "en": "Perfect start!",
+                    "ja": "かんぺきな はじまり！"
+                  }
+                },
+                {
+                  "en": "Hello, everyone! Let me tell you about my summer.",
+                  "ja": "みなさん、こんにちは！ わたしの なつやすみの ことを はなします。",
+                  "reply": {
+                    "en": "Great! Nice and friendly!",
+                    "ja": "いいね！ やさしい かんじ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Good! What comes next?",
+                "ja": "いいね！ つぎは？"
+              },
+              "answers": [
+                {
+                  "en": "First, I went to the sea.",
+                  "ja": "まず、うみへ いきました。",
+                  "reply": {
+                    "en": "The sea! Nice!",
+                    "ja": "うみ！ いいね！"
+                  }
+                },
+                {
+                  "en": "First, I went to my grandma's house.",
+                  "ja": "まず、おばあちゃんの いえに いきました。",
+                  "reply": {
+                    "en": "Grandma's house! Nice!",
+                    "ja": "おばあちゃんの いえ！ いいね！"
+                  }
+                },
+                {
+                  "en": "First, I went to 〇〇.",
+                  "ja": "まず、〇〇 に いきました。",
+                  "reply": {
+                    "en": "Sounds fun!",
+                    "ja": "たのしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Nice! What did you do then?",
+                "ja": "いいね！ それから なにを した？"
+              },
+              "answers": [
+                {
+                  "en": "Then, I saw a starfish.",
+                  "ja": "それから、ヒトデを みました。",
+                  "reply": {
+                    "en": "A starfish! Cute!",
+                    "ja": "ヒトデ！ かわいい！"
+                  }
+                },
+                {
+                  "en": "Then, I ate watermelon.",
+                  "ja": "それから、すいかを たべました。",
+                  "reply": {
+                    "en": "Yum!",
+                    "ja": "おいしそう！"
+                  }
+                },
+                {
+                  "en": "Then, I played on the beach.",
+                  "ja": "それから、すなはまで あそびました。",
+                  "reply": {
+                    "en": "Fun!",
+                    "ja": "たのしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How do you end it?",
+                "ja": "おわりは なんて いう？"
+              },
+              "answers": [
+                {
+                  "en": "It was a wonderful summer.",
+                  "ja": "すばらしい なつでした。",
+                  "reply": {
+                    "en": "Beautiful ending!",
+                    "ja": "すてきな おわり！"
+                  }
+                },
+                {
+                  "en": "It was a wonderful summer. Thank you!",
+                  "ja": "すばらしい なつでした。ありがとう！",
+                  "reply": {
+                    "en": "Perfect! Clap, clap!",
+                    "ja": "かんぺき！ パチ パチ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now say the start again! Nice and loud!",
+                "ja": "はじめを もう いちど いって！ おおきな こえで！"
+              },
+              "answers": [
+                {
+                  "en": "Let me tell you about my summer. First, I went camping.",
+                  "ja": "わたしの なつやすみの ことを はなします。まず、キャンプに いきました。",
+                  "reply": {
+                    "en": "Great voice!",
+                    "ja": "いい こえ！"
+                  }
+                },
+                {
+                  "en": "Let me tell you about my summer. First, I went to 〇〇.",
+                  "ja": "わたしの なつやすみの ことを はなします。まず、〇〇 に いきました。",
+                  "reply": {
+                    "en": "Wonderful!",
+                    "ja": "すばらしい！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Your speech is wonderful!",
+            "ja": "きみの スピーチ、すばらしいね！"
+          }
         }
       },
       "recap": {
@@ -12956,10 +16870,147 @@
         ],
         "aiTask": {
           "goalJa": "キコと、～ went to ～. で ともだちの おもいでを クイズに しよう",
-          "starterEn": "Quiz time! Haru went to Okinawa. Where did you go?",
+          "starterEn": "Welcome to the memory quiz show! Who went to Okinawa? Haru or Riko?",
           "targetExpressions": [
             "～ went to ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Welcome to the memory quiz show! Who went to Okinawa? Haru or Riko?",
+                "ja": "おもいで クイズショーへ ようこそ！ おきなわに いったのは だれ？ ハルかな、リコかな？"
+              },
+              "answers": [
+                {
+                  "en": "Haru went to Okinawa!",
+                  "ja": "ハルが おきなわに いったよ！",
+                  "reply": {
+                    "en": "Correct! One point!",
+                    "ja": "せいかい！ 1てん！"
+                  }
+                },
+                {
+                  "en": "Riko went to Okinawa!",
+                  "ja": "リコが おきなわに いったよ！",
+                  "reply": {
+                    "en": "Good try! It was Haru!",
+                    "ja": "おしい！ ハルだよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Next question! Who went to the zoo? Riko or Birimo?",
+                "ja": "つぎの もんだい！ どうぶつえんに いったのは だれ？ リコかな、ビリモかな？"
+              },
+              "answers": [
+                {
+                  "en": "Riko did!",
+                  "ja": "リコ！",
+                  "reply": {
+                    "en": "Correct! She saw a baby panda!",
+                    "ja": "せいかい！ パンダの あかちゃんを みたんだって！"
+                  }
+                },
+                {
+                  "en": "Birimo went to the zoo!",
+                  "ja": "ビリモが どうぶつえんに いったよ！",
+                  "reply": {
+                    "en": "Good try! It was Riko!",
+                    "ja": "おしい！ リコだよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now tell me about a friend's summer!",
+                "ja": "こんどは ともだちの なつやすみの ことを おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "My friend went to the pool.",
+                  "ja": "ともだちは プールに いったよ。",
+                  "reply": {
+                    "en": "The pool! Fun!",
+                    "ja": "プール！ たのしいね！"
+                  }
+                },
+                {
+                  "en": "My brother went to the mountains.",
+                  "ja": "おにいちゃんは やまに いったよ。",
+                  "reply": {
+                    "en": "The mountains! Cool!",
+                    "ja": "やま！ いいね！"
+                  }
+                },
+                {
+                  "en": "My friend went to 〇〇.",
+                  "ja": "ともだちは 〇〇 に いったよ。",
+                  "reply": {
+                    "en": "Sounds fun!",
+                    "ja": "たのしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Quiz! I went camping. Who went camping?",
+                "ja": "クイズ！ わたしは キャンプに いったよ。キャンプに いったのは だれ？"
+              },
+              "answers": [
+                {
+                  "en": "You did!",
+                  "ja": "きみ！",
+                  "reply": {
+                    "en": "Yes! Easy one!",
+                    "ja": "そう！ かんたんだったね！"
+                  }
+                },
+                {
+                  "en": "Birimo did?",
+                  "ja": "ビリモ？",
+                  "reply": {
+                    "en": "No! I did! Ha ha!",
+                    "ja": "ちがうよ！ わたし！ あはは！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Last question! Who went to the mountains? Riko or Birimo?",
+                "ja": "さいごの もんだい！ やまに いったのは だれ？ リコかな、ビリモかな？"
+              },
+              "answers": [
+                {
+                  "en": "Riko went to the mountains!",
+                  "ja": "リコが やまに いったよ！",
+                  "reply": {
+                    "en": "Correct! You win!",
+                    "ja": "せいかい！ きみの かち！"
+                  }
+                },
+                {
+                  "en": "Birimo went to the mountains!",
+                  "ja": "ビリモが やまに いったよ！",
+                  "reply": {
+                    "en": "Good try! It was Riko!",
+                    "ja": "おしい！ リコだよ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "You got lots of points! What a quiz!",
+            "ja": "てんすう いっぱい！ すごい クイズだったね！"
+          }
         }
       },
       "recap": {
@@ -13457,7 +17508,7 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと、Let me tell you about my summer. から はじめて、おおきな こえで おもいでを はなそう",
-          "starterEn": "Let me tell you about my summer. I went to a summer fair. What about you?",
+          "starterEn": "Let's practice our speeches! Speak loudly and slowly. You go first!",
           "targetExpressions": [
             "Let me tell you about my summer.",
             "I went to ～."
@@ -13465,6 +17516,151 @@
           "examples": [
             "I went to the mountains."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's practice our speeches! Speak loudly and slowly. You go first!",
+                "ja": "スピーチの れんしゅうを しよう！ おおきな こえで、ゆっくり はなしてね。きみから どうぞ！"
+              },
+              "answers": [
+                {
+                  "en": "Let me tell you about my summer.",
+                  "ja": "わたしの なつやすみの ことを はなします。",
+                  "reply": {
+                    "en": "Nice and loud!",
+                    "ja": "おおきな こえ！ いいね！"
+                  }
+                },
+                {
+                  "en": "Hello, everyone! Let me tell you about my summer.",
+                  "ja": "みなさん、こんにちは！ わたしの なつやすみの ことを はなします。",
+                  "reply": {
+                    "en": "Great start!",
+                    "ja": "いい はじまり！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Great voice! What's next?",
+                "ja": "いい こえ！ つぎは？"
+              },
+              "answers": [
+                {
+                  "en": "I went to the sea.",
+                  "ja": "うみへ いきました。",
+                  "reply": {
+                    "en": "The sea! Nice!",
+                    "ja": "うみ！ いいね！"
+                  }
+                },
+                {
+                  "en": "I went to my grandma's house.",
+                  "ja": "おばあちゃんの いえに いきました。",
+                  "reply": {
+                    "en": "Grandma's house! Nice!",
+                    "ja": "おばあちゃんの いえ！ いいね！"
+                  }
+                },
+                {
+                  "en": "I went to 〇〇.",
+                  "ja": "〇〇 に いきました。",
+                  "reply": {
+                    "en": "Sounds fun!",
+                    "ja": "たのしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at your friends when you speak! What did you do there?",
+                "ja": "はなす ときは ともだちを みてね！ そこで なにを した？"
+              },
+              "answers": [
+                {
+                  "en": "I swam in the sea. It was fun!",
+                  "ja": "うみで およぎました。たのしかった！",
+                  "reply": {
+                    "en": "Great! Your eyes are on me!",
+                    "ja": "いいね！ ちゃんと ぼくを みてる！"
+                  }
+                },
+                {
+                  "en": "I ate watermelon with my grandma.",
+                  "ja": "おばあちゃんと すいかを たべました。",
+                  "reply": {
+                    "en": "Yum! Nice and slow!",
+                    "ja": "おいしそう！ ゆっくりで いいね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "My turn! Let me tell you about my summer. I went to a summer fair!",
+                "ja": "ぼくの ばん！ ぼくの なつやすみの ことを はなします。なつまつりに いきました！"
+              },
+              "answers": [
+                {
+                  "en": "Good job, Birimo!",
+                  "ja": "ビリモ、じょうず！",
+                  "reply": {
+                    "en": "Thank you! I was so nervous!",
+                    "ja": "ありがとう！ すごく どきどきした！"
+                  }
+                },
+                {
+                  "en": "Your voice is so clear!",
+                  "ja": "こえが とても はっきりしてる！",
+                  "reply": {
+                    "en": "Thanks! I spoke slowly!",
+                    "ja": "ありがとう！ ゆっくり はなしたよ！"
+                  }
+                },
+                {
+                  "en": "A little slower, please!",
+                  "ja": "もう すこし ゆっくり！",
+                  "reply": {
+                    "en": "Oops! OK! Thank you!",
+                    "ja": "おっと！ わかった！ ありがとう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's do your speech one more time! Ready?",
+                "ja": "じゃあ きみの スピーチを もう いっかい！ じゅんび いい？"
+              },
+              "answers": [
+                {
+                  "en": "Let me tell you about my summer. I went to the sea.",
+                  "ja": "わたしの なつやすみの ことを はなします。うみへ いきました。",
+                  "reply": {
+                    "en": "Wonderful! Loud and slow!",
+                    "ja": "すばらしい！ おおきな こえで ゆっくり！"
+                  }
+                },
+                {
+                  "en": "Let me tell you about my summer. I went to 〇〇.",
+                  "ja": "わたしの なつやすみの ことを はなします。〇〇 に いきました。",
+                  "reply": {
+                    "en": "Great speech!",
+                    "ja": "すてきな スピーチ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Your speech was great! Everyone will love it!",
+            "ja": "すてきな スピーチ！ みんな きっと よろこぶよ！"
+          }
         }
       },
       "recap": {
@@ -13968,11 +18164,188 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、I'm good at ～. I want to go to ～. で じこしょうかいと いきたい くにを つなげよう",
-          "starterEn": "I'm good at running. I want to go to Egypt. What are you good at?",
+          "starterEn": "Let's take a review walk! I'm good at running. What are you good at?",
           "targetExpressions": [
             "I'm good at ～.",
             "I want to go to ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's take a review walk! I'm good at running. What are you good at?",
+                "ja": "ふりかえり さんぽを しよう！ ぼくは はしるのが とくい。きみは なにが とくい？"
+              },
+              "answers": [
+                {
+                  "en": "I'm good at drawing.",
+                  "ja": "えを かくのが とくいだよ。",
+                  "reply": {
+                    "en": "Cool! You're an artist!",
+                    "ja": "すごい！ がかさんだね！"
+                  }
+                },
+                {
+                  "en": "I'm good at singing.",
+                  "ja": "うたが とくいだよ。",
+                  "reply": {
+                    "en": "Sing for me!",
+                    "ja": "うたって！"
+                  }
+                },
+                {
+                  "en": "I'm good at 〇〇.",
+                  "ja": "〇〇 が とくいだよ。",
+                  "reply": {
+                    "en": "Wow, great!",
+                    "ja": "わあ、すごい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Which country do you want to visit?",
+                "ja": "どの くにに いきたい？"
+              },
+              "answers": [
+                {
+                  "en": "I want to go to France.",
+                  "ja": "フランスに いきたい。",
+                  "reply": {
+                    "en": "France! Nice!",
+                    "ja": "フランス！ いいね！"
+                  }
+                },
+                {
+                  "en": "I want to go to Egypt.",
+                  "ja": "エジプトに いきたい。",
+                  "reply": {
+                    "en": "Me too!",
+                    "ja": "ぼくも！"
+                  }
+                },
+                {
+                  "en": "I want to go to 〇〇.",
+                  "ja": "〇〇 に いきたい。",
+                  "reply": {
+                    "en": "Sounds fun!",
+                    "ja": "たのしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why do you want to go there?",
+                "ja": "どうして そこに いきたいの？"
+              },
+              "answers": [
+                {
+                  "en": "Because you can see famous paintings.",
+                  "ja": "ゆうめいな えが みられるから。",
+                  "reply": {
+                    "en": "Paintings! You're an artist!",
+                    "ja": "え！ さすが がかさん！"
+                  }
+                },
+                {
+                  "en": "I want to see the pyramids.",
+                  "ja": "ピラミッドが みたいから。",
+                  "reply": {
+                    "en": "Me too! They're so big!",
+                    "ja": "ぼくも！ すごく おおきいよね！"
+                  }
+                },
+                {
+                  "en": "I want to eat yummy food there.",
+                  "ja": "そこで おいしい ものが たべたいから。",
+                  "reply": {
+                    "en": "Yum! Good reason!",
+                    "ja": "おいしそう！ いい りゆう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you ask me!",
+                "ja": "こんどは きみが きいてみて！"
+              },
+              "answers": [
+                {
+                  "en": "What are you good at?",
+                  "ja": "なにが とくい？",
+                  "reply": {
+                    "en": "I'm good at running! I can run very fast!",
+                    "ja": "はしるのが とくい！ すごく はやく はしれるよ！"
+                  }
+                },
+                {
+                  "en": "Where do you want to go?",
+                  "ja": "どこへ いきたい？",
+                  "reply": {
+                    "en": "I want to go to Egypt! I want to ride a camel!",
+                    "ja": "エジプトに いきたい！ ラクダに のりたい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What time do you usually get up?",
+                "ja": "たいてい なんじに おきる？"
+              },
+              "answers": [
+                {
+                  "en": "I usually get up at seven.",
+                  "ja": "たいてい 7じに おきるよ。",
+                  "reply": {
+                    "en": "Same as Kiko!",
+                    "ja": "キコと おなじ！"
+                  }
+                },
+                {
+                  "en": "I usually get up at six thirty.",
+                  "ja": "たいてい 6じ30ぷんに おきるよ。",
+                  "reply": {
+                    "en": "Nice and early!",
+                    "ja": "はやおきだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "The big show is soon! Say two things about you!",
+                "ja": "もうすぐ はっぴょうかい！ じぶんの ことを 2つ いって！"
+              },
+              "answers": [
+                {
+                  "en": "I'm good at drawing. I want to go to France.",
+                  "ja": "えを かくのが とくい。フランスに いきたい。",
+                  "reply": {
+                    "en": "Perfect! You're ready!",
+                    "ja": "かんぺき！ じゅんび OK！"
+                  }
+                },
+                {
+                  "en": "I'm good at 〇〇. I want to go to Italy.",
+                  "ja": "〇〇 が とくい。イタリアに いきたい。",
+                  "reply": {
+                    "en": "Great! You're ready!",
+                    "ja": "いいね！ じゅんび OK！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "You're ready for the big show!",
+            "ja": "はっぴょうかいの じゅんび、ばっちりだね！"
+          }
         }
       },
       "recap": {
@@ -14484,12 +18857,189 @@
         ],
         "aiTask": {
           "goalJa": "リコと、ワールド9の ことばで はっぴょうしよう（じこしょうかい・いきたい くに・なつの おもいで。ほんとうの なまえや ばしょの なまえは いわなくて OK）",
-          "starterEn": "Welcome to the Grade 6 show! I went to the mountains with my family. It was fun. Tell me about you!",
+          "starterEn": "Welcome to the big show! Tell us about you!",
           "targetExpressions": [
             "I'm good at ～.",
             "I want to go to ～.",
             "I went to ～."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Welcome to the big show! Tell us about you!",
+                "ja": "はっぴょうかいへ ようこそ！ きみの ことを おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "Hello, everyone! Please call me 〇〇.",
+                  "ja": "みなさん、こんにちは！ 〇〇 って よんでね。",
+                  "reply": {
+                    "en": "Welcome to the stage!",
+                    "ja": "ステージへ ようこそ！"
+                  }
+                },
+                {
+                  "en": "Please call me 〇〇.",
+                  "ja": "〇〇 って よんでね。",
+                  "reply": {
+                    "en": "Great voice!",
+                    "ja": "いい こえ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What are you good at?",
+                "ja": "なにが とくい？"
+              },
+              "answers": [
+                {
+                  "en": "I'm good at drawing.",
+                  "ja": "えを かくのが とくいだよ。",
+                  "reply": {
+                    "en": "Wow! An artist!",
+                    "ja": "わあ！ がかさんだね！"
+                  }
+                },
+                {
+                  "en": "I'm good at swimming.",
+                  "ja": "およぐのが とくいだよ。",
+                  "reply": {
+                    "en": "Like a fish!",
+                    "ja": "さかなみたい！"
+                  }
+                },
+                {
+                  "en": "I'm good at 〇〇.",
+                  "ja": "〇〇 が とくいだよ。",
+                  "reply": {
+                    "en": "Wow, great!",
+                    "ja": "わあ、すごい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Which country do you want to visit?",
+                "ja": "どの くにに いきたい？"
+              },
+              "answers": [
+                {
+                  "en": "I want to go to Australia. You can see koalas.",
+                  "ja": "オーストラリアに いきたい。コアラが みられるよ。",
+                  "reply": {
+                    "en": "Koalas! So cute!",
+                    "ja": "コアラ！ かわいい！"
+                  }
+                },
+                {
+                  "en": "I want to go to Italy. You can eat pizza.",
+                  "ja": "イタリアに いきたい。ピザが たべられるよ。",
+                  "reply": {
+                    "en": "Pizza! Yum!",
+                    "ja": "ピザ！ おいしそう！"
+                  }
+                },
+                {
+                  "en": "I want to go to 〇〇.",
+                  "ja": "〇〇 に いきたい。",
+                  "reply": {
+                    "en": "Sounds fun!",
+                    "ja": "たのしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now, tell us about your summer!",
+                "ja": "こんどは なつやすみの ことを おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "I went to the sea with my family. It was fun.",
+                  "ja": "かぞくと うみへ いったよ。たのしかった。",
+                  "reply": {
+                    "en": "How nice!",
+                    "ja": "すてき！"
+                  }
+                },
+                {
+                  "en": "I went to the mountains. It was exciting!",
+                  "ja": "やまに いったよ。わくわくした！",
+                  "reply": {
+                    "en": "The mountains! Cool!",
+                    "ja": "やま！ いいね！"
+                  }
+                },
+                {
+                  "en": "I went to 〇〇. It was fun!",
+                  "ja": "〇〇 に いったよ。たのしかった！",
+                  "reply": {
+                    "en": "Sounds fun!",
+                    "ja": "たのしそう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What do you always do at school?",
+                "ja": "がっこうで いつも なにを する？"
+              },
+              "answers": [
+                {
+                  "en": "I always eat lunch with my friends.",
+                  "ja": "いつも ともだちと おひるを たべるよ。",
+                  "reply": {
+                    "en": "Lunch with friends is the best!",
+                    "ja": "ともだちと たべる おひるは さいこう！"
+                  }
+                },
+                {
+                  "en": "I always read books in the library.",
+                  "ja": "いつも としょしつで ほんを よむよ。",
+                  "reply": {
+                    "en": "You love books!",
+                    "ja": "ほんが だいすきなんだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Last part! How do we finish?",
+                "ja": "さいごだよ！ おわりは なんて いう？"
+              },
+              "answers": [
+                {
+                  "en": "Thank you for listening!",
+                  "ja": "きいてくれて ありがとう！",
+                  "reply": {
+                    "en": "Perfect! Clap, clap!",
+                    "ja": "かんぺき！ パチ パチ！"
+                  }
+                },
+                {
+                  "en": "Thank you, everyone!",
+                  "ja": "みんな、ありがとう！",
+                  "reply": {
+                    "en": "Wonderful! Big hand!",
+                    "ja": "すばらしい！ はくしゅ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a great show! I'm so proud of you!",
+            "ja": "すばらしい はっぴょうかい！ とても ほこらしいよ！"
+          }
         }
       },
       "recap": {
