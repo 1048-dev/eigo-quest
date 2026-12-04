@@ -2,24 +2,24 @@
 
 - 日付: 2026-12-04
 - はんい: レッスン 1〜1200 ＋ としょかん ＋ 力だめし ＋ アプリの 文字（src・worksheets。フレーズブックだけ）（`npm run english:lint --`）
-- しらべた 文字列: 188967（1675 ユニット）
-- 結果: **error 0 / warn 484 / info 587**
+- しらべた 文字列: 191734（1675 ユニット）
+- 結果: **error 0 / warn 497 / info 632**
 
 ルールの いみは docs/english-style-guide.md §11。
 
 | rule | error | warn | info |
 |---|---:|---:|---:|
 | capitalization | 0 | 3 | 0 |
-| contraction | 0 | 0 | 82 |
+| contraction | 0 | 0 | 80 |
 | grammar-habit | 0 | 4 | 0 |
-| inconsistent-form | 0 | 32 | 0 |
-| lets-overuse | 0 | 0 | 321 |
+| inconsistent-form | 0 | 34 | 0 |
+| lets-overuse | 0 | 0 | 365 |
 | near-duplicate | 0 | 0 | 33 |
-| please-command | 0 | 0 | 16 |
+| please-command | 0 | 0 | 19 |
 | punctuation | 0 | 325 | 0 |
 | sentence-length | 0 | 41 | 0 |
 | stiff-phrase | 0 | 14 | 114 |
-| uk-word | 0 | 63 | 21 |
+| uk-word | 0 | 74 | 21 |
 | wasei-eigo | 0 | 2 | 0 |
 
 ## ユニットごと
@@ -1497,6 +1497,7 @@
   > Sheepdog. A smart dog that helps with the sheep. Woof! This is Biscuit. Sheepdog!
 - **warn** uk-word `teacher.segments[4].subtitleEn` — "Biscuit" → cookie(s)  
   > Sheepdog. A smart dog that helps with the sheep. Woof! This is Biscuit. Sheepdog!
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
 ### L1112 — Not Just "Happy"
 - **warn** uk-word `teacherScript` — "Biscuit" → cookie(s)  
@@ -1522,7 +1523,13 @@
 - **warn** uk-word `conversation.lines[6].en` — "Biscuit" → cookie(s)  
   > Because Biscuit is wagging his tail and looking at me with those big eyes. I can't stay grumpy!
 - **warn** uk-word `conversation.aiTask.starterEn` — "Biscuit" → cookie(s)  
-  > Let's pretend I'm Puff. Oh dear, Biscuit took your sock and ran across the whole field! Now it's wet and muddy. How are you really feeling?…
+  > Let's pretend I'm Puff. Oh no! Biscuit the sheepdog just ran off with your sock! How are you really feeling?
+- **warn** uk-word `conversation.rolePlay.turns[0].partner.en` — "Biscuit" → cookie(s)  
+  > Let's pretend I'm Puff. Oh no! Biscuit the sheepdog just ran off with your sock! How are you really feeling?
+- **warn** uk-word `conversation.rolePlay.turns[2].partner.en` — "Biscuit" → cookie(s)  
+  > Look! Biscuit is wagging his tail and looking at you with big eyes. Is the number going down?
+- **warn** uk-word `conversation.rolePlay.turns[4].partner.en` — "Biscuit" → cookie(s)  
+  > Now let's switch! You're Puff, and I'm a traveler. Biscuit just took my hat! Ask me about it!
 - **warn** uk-word `teacher.segments[0].say` — "Biscuit" → cookie(s)  
   > Hi, everyone! Last time, we said, I'm not just happy. I'm over the moon! But today, oh no! Biscuit has Birimo's sock!
 - **warn** uk-word `teacher.segments[0].subtitleEn` — "Biscuit" → cookie(s)  
@@ -1543,6 +1550,7 @@
 ### L1115 — Feelings Weather Report
 - **warn** uk-word `teacherScript` — "Biscuit" → cookie(s)  
   > Hello, everyone! Last time, we said, I was so embarrassed, but then I felt relieved. Today, Grandma Rowan has an idea. Every evening, she l…
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L1118 — Just Listening
 - **warn** punctuation `teacher.segments[12].subtitleEn` — "…" → "..."  
@@ -1563,6 +1571,10 @@
   > I painted the purple heather and left it outside to dry. Then Biscuit ran right across it!
 - **warn** uk-word `conversation.lines[9].en` — "Biscuit" → cookie(s)  
   > Orange returned to the rainbow! Biscuit, you helped too, with your muddy paws!
+- **warn** uk-word `conversation.rolePlay.turns[1].partner.en` — "Biscuit" → cookie(s)  
+  > Then guess what? Biscuit ran right across it!
+- **warn** uk-word `conversation.rolePlay.turns[3].answers[0].en` — "Biscuit" → cookie(s)  
+  > I think so, too! Now it's a painting by you and Biscuit.
 - **warn** uk-word `teacher.segments[7].say` — "Biscuit" → cookie(s)  
   > Biscuit ran right across it! Kiko asks, Then what happened? My painting got muddy. There are paw prints all over my hills!
 - **warn** uk-word `teacher.segments[7].subtitleEn` — "Biscuit" → cookie(s)  
@@ -1579,12 +1591,14 @@
   > Idiom time! Over the moon. You're so happy, you jump over the moon! It means very, very happy.
 - **info** stiff-phrase `teacher.segments[9].subtitleEn` — "very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
   > Idiom time! Over the moon. You're so happy, you jump over the moon! It means very, very happy.
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L1129 — Saying No Politely
 - **info** stiff-phrase `teacher.segments[2].say` — "very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
   > Gooseberry. A small green berry. It's very, very sour! Gooseberry.
 - **info** stiff-phrase `teacher.segments[2].subtitleEn` — "very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
   > Gooseberry. A small green berry. It's very, very sour! Gooseberry.
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
 ### L1130 — Persuasion Challenge
 - **warn** uk-word `teacherScript` — "Biscuit" → cookie(s)  
@@ -1601,8 +1615,7 @@
 ### L1133 — Interview a Grandparent
 - **warn** uk-word `teacherScript` — "Biscuit" → cookie(s)  
   > Hello, everyone! Last time, we said, How did you feel at that moment? Today, Mr. Bram finally tells us the name of our guest for the Interv…
-- **warn** uk-word `conversation.aiTask.starterEn` — "Biscuit" → cookie(s)  
-  > Let's pretend I'm Grandma Rowan. Come in, come in! Biscuit and I are ready for your questions. I warn you, my stories are very old ones. Wh…
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L1134 — Writing an Interview Article
 - **warn** uk-word `teacherScript` — "Biscuit" → cookie(s)  
@@ -1611,11 +1624,12 @@
   > Sound time! Play plus f, u, l is playful, full of fun, like Biscuit chasing his tail. Attentive is from attention, plus i, v, e. You notice…
 - **warn** uk-word `teacher.segments[9].subtitleEn` — "Biscuit" → cookie(s)  
   > Sound time! Play plus f, u, l is playful, full of fun, like Biscuit chasing his tail. Attentive is from attention, plus i, v, e. You notice…
-- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+- **info** lets-overuse `(lesson)` — 11 "Let's" in one lesson (aim ≤ 3)
 
 ### L1135 — Interview Show
 - **warn** uk-word `teacherScript` — "Biscuit" → cookie(s)  
   > Hello, everyone! Last time, we said, 'I never gave up,' she told me. Tonight is the Interview Show! The village hall is full. Families sit …
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L1136 — Idioms of the Heart
 - **info** stiff-phrase `teacherScript` — "very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
@@ -1636,6 +1650,20 @@
   > Let's take one last picture with Biscuit and Grandma Rowan.
 - **warn** uk-word `conversation.aiTask.targetExpressions[2]` — "Biscuit" → cookie(s)  
   > Is everything OK? ― Not really. I'm going to miss Biscuit.
+- **warn** uk-word `conversation.rolePlay.turns[1].answers[0].reply.en` — "Biscuit" → cookie(s)  
+  > Playing with Biscuit every morning!
+- **warn** uk-word `conversation.rolePlay.turns[1].answers[1].reply.en` — "Biscuit" → cookie(s)  
+  > Biscuit's big brown eyes.
+- **warn** uk-word `conversation.rolePlay.turns[2].answers[0].reply.en` — "Biscuit" → cookie(s)  
+  > Not really. I'm going to miss Biscuit so much.
+- **warn** uk-word `conversation.rolePlay.turns[2].answers[1].reply.en` — "Biscuit" → cookie(s)  
+  > I am. I'm going to miss Biscuit.
+- **warn** uk-word `conversation.rolePlay.turns[4].answers[0].en` — "Biscuit" → cookie(s)  
+  > Not really. I'm going to miss Biscuit.
+- **warn** uk-word `conversation.rolePlay.turns[5].answers[1].reply.en` — "Biscuit" → cookie(s)  
+  > Even Biscuit was dancing!
+- **warn** uk-word `conversation.rolePlay.closing.en` — "Biscuit" → cookie(s)  
+  > What a wonderful trip. The whole sky is clear! Let's take one last picture with Biscuit!
 - **warn** uk-word `teacher.segments[1].slide.items[2]` — "Biscuit" → cookie(s)  
   > Is everything OK? ― Not really. I'm going to miss Biscuit.
 - **warn** uk-word `teacher.segments[7].say` — "Biscuit" → cookie(s)  
@@ -1666,19 +1694,21 @@
   > However…
 - **warn** punctuation `teacher.segments[0].slide.items[0]` — "…" → "..."  
   > However…
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L1149 — It Seems That…
 - **warn** punctuation `title` — "…" → "..."  
   > It Seems That…
 - **warn** punctuation `teacher.segments[0].slide.items[0]` — "…" → "..."  
   > It Seems That…
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L1152 — We Believe That…
 - **warn** punctuation `title` — "…" → "..."  
   > We Believe That…
 - **warn** punctuation `teacher.segments[0].slide.items[0]` — "…" → "..."  
   > We Believe That…
-- **info** contraction `conversation.aiTask.starterEn` — "what is" → "what's"?
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L1153 — Our First Point Is…
 - **warn** punctuation `title` — "…" → "..."  
@@ -1692,6 +1722,7 @@
 - **warn** punctuation `teacher.segments[0].slide.items[0]` — "…" → "..."  
   > We Disagree Because…
 - **info** contraction `conversation.lines[1].en` — "what is" → "what's"?
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L1156 — One Solution Is…
 - **warn** punctuation `title` — "…" → "..."  
@@ -1722,6 +1753,7 @@
   > Finally,…
 - **warn** punctuation `teacher.segments[8].slide.items[2]` — "…" → "..."  
   > because of THIS,…
+- **info** lets-overuse `(lesson)` — 7 "Let's" in one lesson (aim ≤ 3)
 
 ### L1160 — Action Plan
 - **warn** punctuation `teacher.segments[8].slide.items[0]` — "…" → "..."  
@@ -1736,13 +1768,14 @@
 ### L1166 — Reading Different Views
 - **info** please-command `conversation.lines[4].en` — "Please turn off the lights." → Can you ~? / Let's ~. / plain imperative  
   > I'm playing an owl! Hoo! Please turn off the lights. I'm trying to find my dinner!
-
-### L1176 — My Best Work
-- **info** contraction `conversation.aiTask.starterEn` — "What is" → "what's"?
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L1181 — Interview Practice 1
 - **info** please-command `conversation.lines[0].en` — "Please sit down." → Can you ~? / Let's ~. / plain imperative  
   > Good morning. Please sit down.
+- **info** please-command `conversation.aiTask.starterEn` — "Please sit down." → Can you ~? / Let's ~. / plain imperative  
+  > Let's pretend I'm the examiner. Good morning. Please sit down.
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L1182 — Interview Practice 2
 - **info** contraction `conversation.lines[0].en` — "What is" → "what's"?
@@ -1765,6 +1798,10 @@
 ### L1185 — Mock Interview
 - **info** stiff-phrase `teacherScript` — "do your best" → You can do it! (Do your best is OK)  
   > Hello, everyone! Last time, we said, Could you say that again, please? We've practiced every part of the interview: the self-introduction, …
+- **info** please-command `conversation.aiTask.starterEn` — "Please sit down." → Can you ~? / Let's ~. / plain imperative  
+  > Let's pretend I'm the examiner. Good morning. Please sit down. Please read this passage aloud.
+- **info** please-command `conversation.aiTask.starterEn` — "Please read this passage aloud." → Can you ~? / Let's ~. / plain imperative  
+  > Let's pretend I'm the examiner. Good morning. Please sit down. Please read this passage aloud.
 
 ### L1186 — I Hope to…
 - **warn** punctuation `title` — "…" → "..."  
@@ -1801,6 +1838,7 @@
   > looking BACK…
 - **warn** punctuation `teacher.segments[10].slide.items[0]` — "…" → "..."  
   > Together…
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
 ### L1190 — Future Dreams Fair
 - **warn** punctuation `teacher.segments[10].slide.items[0]` — "…" → "..."  
@@ -1813,11 +1851,12 @@
 ### L1195 — Birimo's Secret
 - **warn** punctuation `teacher.segments[11].slide.items[1]` — "…" → "..."  
   > thanks to YOU…
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L1196 — Grand Review: Talk About Anything
 - **warn** punctuation `teacher.segments[11].slide.items[1]` — "…" → "..."  
   > at FIRST…
-- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+- **info** lets-overuse `(lesson)` — 8 "Let's" in one lesson (aim ≤ 3)
 
 ### L1197 — Grand Review: Tell a Story
 - **warn** punctuation `teacher.segments[10].slide.items[1]` — "…" → "..."  
@@ -1835,6 +1874,7 @@
 - **warn** punctuation `teacher.segments[10].slide.items[1]` — "…" → "..."  
   > Together…
 - **info** contraction `conversation.lines[7].en` — "is not" → "isn't"?
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
 ### chant:c-13 — What Are You Doing?
 - **info** contraction `lines[1].en` — "What is" → "what's"?
@@ -2764,13 +2804,98 @@
 ### L1098 — The Turning Point
 - **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
 
+### L1121 — We Had a Fight
+- **info** lets-overuse `(lesson)` — 9 "Let's" in one lesson (aim ≤ 3)
+
+### L1122 — I Didn't Mean to Hurt You
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L1123 — I Should Have Listened
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L1124 — Let's Make Up
+- **info** lets-overuse `(lesson)` — 8 "Let's" in one lesson (aim ≤ 3)
+
+### L1127 — Trust Me
+- **info** lets-overuse `(lesson)` — 7 "Let's" in one lesson (aim ≤ 3)
+
+### L1128 — Persuade with Reasons
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L1132 — Deep Interview Questions
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L1137 — A Letter to a Friend
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L1138 — Kindness Chain
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L1141 — The World Round Table
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L1142 — Food Waste
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L1144 — Every Child Can Learn
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L1145 — Our World Map of Challenges
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L1146 — From the Farmer's Point of View
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L1147 — From the Shop's Point of View
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L1150 — Many Points of View
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L1155 — Mini Debate
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L1161 — Preparing for the Conference
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L1165 — Reaching an Agreement
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L1167 — My Global Opinion Essay
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
 ### L1168 — A Message to the World
+- **info** lets-overuse `(lesson)` — 12 "Let's" in one lesson (aim ≤ 3)
+
+### L1169 — World Round Table Review
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L1170 — World 39 Grand Review
+- **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L1172 — Back to the Forest
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
+
+### L1173 — I've Learned So Much
+- **info** lets-overuse `(lesson)` — 8 "Let's" in one lesson (aim ≤ 3)
+
+### L1176 — My Best Work
+- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L1191 — Thank You, Everyone
+- **info** lets-overuse `(lesson)` — 7 "Let's" in one lesson (aim ≤ 3)
+
+### L1192 — Thank You, Ms. Emma
+- **info** lets-overuse `(lesson)` — 7 "Let's" in one lesson (aim ≤ 3)
+
+### L1194 — Final Speech Rehearsal
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ## 書きかたの ゆれ（はんい ぜんたい）
-- "riko" ×252 (L0003, L0012, L0014, …) vs "r-I-K-O" ×2 (L0182, L0185)
-- "thank you" ×54 (L0007, L0010, L0019, …) vs "thank-you" ×1 (L0569)
+- "riko" ×272 (L0003, L0012, L0014, …) vs "r-I-K-O" ×2 (L0182, L0185)
+- "thank you" ×55 (L0007, L0010, L0019, …) vs "thank-you" ×1 (L0569)
 - "hmm. Yes, I do" ×1 (L0020) vs "hmm. yes, I do" ×1 (L0088)
+- "OK. Here I go" ×6 (L0035, L0074, L0180, …) vs "OK, here I go" ×1 (L1119)
 - "oh. There it is. Thanks" ×2 (L0060, L0424) vs "oh, there it is. Thanks" ×1 (L0371)
 - "wow, so many" ×2 (L0072, L0089) vs "wow. So many" ×1 (L0291)
 - "beep, beep" ×1 (L0104) vs "beep beep" ×1 (L0498)
@@ -2797,6 +2922,7 @@
 - "shout, "Help" ×1 (L0651) vs "shout, Help" ×1 (L0762)
 - "stem" ×2 (L0682, L0938) vs "STEM" ×2 (L0889, L0898)
 - "take a deep breath. In and out" ×1 (L0773) vs "take a deep breath, in and out" ×1 (L1113)
-- "sure. Go ahead" ×1 (L0833) vs "sure, go ahead" ×1 (L0853)
+- "sure. Go ahead" ×2 (L0833, L1119) vs "sure, go ahead" ×1 (L0853)
 - "yes. Thank you" ×1 (L0998) vs "yes, thank you" ×1 (L1071)
 - "put your hand on your heart and say thank you" ×2 (L1112, L1169) vs "put your hand on your heart and say, Thank you" ×1 (L1010)
+- "six years ago. I didn't know any English. How was that" ×1 (L1194) vs "six years ago, I didn't know any English. How was that" ×1 (L1194)

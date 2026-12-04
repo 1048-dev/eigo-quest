@@ -357,7 +357,7 @@ export const WORLD_40: LessonRolePlay[] = [
   ], ["Let's switch back! I'm the examiner again. You gave a clear opinion and two reasons. Well done!", "また こうたい！ わたしは また めんせつかん。いけんが はっきり して いて、りゆうも 2つ いえましたね。よく できました！"]),
 
   L(1184, "birimo", [
-    T("Let's pretend I'm the examiner. Oops, my mouth is full of pancake! Wuz yer fuh-vrit season?", "ぼくは めんせつかんって ことに しよう。おっと、くちの なかが パンケーキで いっぱい！ いひばん ふきな きへつは？", [
+    T("Let's pretend I'm the examiner. Oops, my mouth is full of pancake! What's your mumble mumble season?", "ぼくは めんせつかんって ことに しよう。おっと、くちの なかが パンケーキで いっぱい！ いひばん ふきな きへつは？", [
       ["Sorry. Could you say that again, please?", "ごめんね。もう いちど いって くれる？", "Oops! Let me swallow first.", "おっと！ まず のみこむね。"],
       ["Pardon? I couldn't hear you.", "え？ よく きこえなかった。", "Sorry! Let me swallow first.", "ごめんね！ まず のみこむね。"],
     ]),

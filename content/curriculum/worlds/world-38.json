@@ -156,12 +156,165 @@
         ],
         "aiTask": {
           "goalJa": "キコが パフの やくを するよ。パフが こころの高原を あんない するよ。How are you really feeling? と きかれたら、いまの 気持ちと りゆうを 話そう。パフが「Why?」と きいたら りゆうを いおう。ほんとうの なまえや じゅうしょは いわなくて いいよ。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm Puff, a little cloud. Welcome to the Highlands of the Heart! Look, the hills are green and the sheep are saying hello. How are you really feeling right now?",
+          "starterEn": "Let's pretend I'm Puff. I'm floating right next to you. Hello there!",
           "targetExpressions": [
             "The weather here changes with your feelings.",
             "Who are you? ― I'm Puff, a little cloud.",
             "Why is the rainbow white? ― Because people stopped sharing their feelings."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Puff. I'm floating right next to you. Hello there!",
+                "ja": "わたしは パフって ことに しよう。きみの すぐ よこに ふわふわ うかんで いるよ。こんにちは！"
+              },
+              "answers": [
+                {
+                  "en": "Hello! Who are you?",
+                  "ja": "こんにちは！ あなたは だれ？",
+                  "reply": {
+                    "en": "I'm Puff, the little cloud of these hills. Welcome!",
+                    "ja": "わたしは パフ。この おかの ちいさな くもよ。ようこそ！"
+                  }
+                },
+                {
+                  "en": "Wow, a talking cloud! Who are you?",
+                  "ja": "わあ、しゃべる くもだ！ あなたは だれ？",
+                  "reply": {
+                    "en": "Ha ha! I'm Puff, and I live here in the highlands. Welcome!",
+                    "ja": "あはは！ わたしは パフ。この こうげんに すんで いるの。ようこそ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at the green hills and all the sheep! Now look up. A bit of sunshine just came out above you. Do you know why?",
+                "ja": "みどりの おかと たくさんの ひつじを みて！ こんどは うえを みて。きみの うえに おひさまが すこし でて きたわ。どうしてか わかる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! The weather here changes with your feelings.",
+                  "ja": "うん！ ここの てんきは きもちで かわるんだよね。",
+                  "reply": {
+                    "en": "That's right! You must be feeling good.",
+                    "ja": "そのとおり！ きみは きっと いい きもち なのね。"
+                  }
+                },
+                {
+                  "en": "No. Is it because I'm smiling?",
+                  "ja": "ううん。わたしが わらって いるから？",
+                  "reply": {
+                    "en": "Good guess! Here, the sky follows your heart.",
+                    "ja": "いい よそう！ ここでは そらが こころに あわせて かわるの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So, how are you really feeling? Why?",
+                "ja": "それで、ほんとうは どんな きもち？ どうして？"
+              },
+              "answers": [
+                {
+                  "en": "I'm excited, but a little nervous, because everything here is new.",
+                  "ja": "わくわく してるけど、ちょっと どきどき してる。ここは ぜんぶ はじめて だから。",
+                  "reply": {
+                    "en": "That makes sense. New places can feel like that.",
+                    "ja": "わかるわ。はじめての ところでは そう なるよね。"
+                  }
+                },
+                {
+                  "en": "I'm happy because I'm with my friends.",
+                  "ja": "ともだちと いっしょ だから うれしい。",
+                  "reply": {
+                    "en": "That's why the sunshine is so bright!",
+                    "ja": "だから おひさまが こんなに あかるいのね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now look over there. There's a rainbow, but it has no colors at all. Do you have a question?",
+                "ja": "こんどは あっちを みて。にじが あるけど、いろが ぜんぜん ないの。なにか しつもんは ある？"
+              },
+              "answers": [
+                {
+                  "en": "Yes. Why is the rainbow white?",
+                  "ja": "うん。どうして にじは しろいの？",
+                  "reply": {
+                    "en": "It's sad. People here stopped talking about their feelings, so the colors faded.",
+                    "ja": "かなしい はなしよ。ここの ひとたちが きもちを はなさなく なって、いろが きえて しまったの。"
+                  }
+                },
+                {
+                  "en": "Yes. What happened to the colors?",
+                  "ja": "うん。いろは どう なったの？",
+                  "reply": {
+                    "en": "They faded away. People here stopped talking about their feelings.",
+                    "ja": "きえて しまったの。ここの ひとたちが きもちを はなさなく なったから。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Puff, and I'm a new traveler. Hello, little cloud! Who are you? And why is the rainbow white?",
+                "ja": "こんどは こうたい！ きみが パフで、わたしが あたらしい りょこうしゃ。こんにちは、ちいさな くもさん！ あなたは だれ？ それに、どうして にじは しろいの？"
+              },
+              "answers": [
+                {
+                  "en": "I'm Puff, a little cloud. Because people stopped sharing their feelings.",
+                  "ja": "わたしは パフ、ちいさな くもだよ。みんなが きもちを わけあわなく なったからなの。",
+                  "reply": {
+                    "en": "Oh, that's so sad. Then let's share ours!",
+                    "ja": "まあ、かなしいわね。じゃあ わたしたちの きもちを はなそう！"
+                  }
+                },
+                {
+                  "en": "Hello! I'm Puff, a little cloud. People stopped sharing their feelings, so the colors faded.",
+                  "ja": "こんにちは！ わたしは パフ、ちいさな くもだよ。みんなが きもちを わけあわなく なって、いろが きえたの。",
+                  "reply": {
+                    "en": "Oh no! Then I'll tell you how I feel right now.",
+                    "ja": "たいへん！ じゃあ いまの わたしの きもちを はなすね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! I'm Puff again. Will you help me bring the colors back?",
+                "ja": "また こうたい！ わたしは また パフ。いろを とりもどすのを てつだって くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! Let's share our feelings and bring the colors back.",
+                  "ja": "うん！ きもちを はなして、いろを とりもどそう。",
+                  "reply": {
+                    "en": "Hooray! I can feel the sun getting warmer.",
+                    "ja": "やった！ おひさまが あたたかく なって きたわ。"
+                  }
+                },
+                {
+                  "en": "Sure! I'm in. I'll tell you how I feel every day.",
+                  "ja": "いいよ！ まかせて。まいにち きもちを はなすね。",
+                  "reply": {
+                    "en": "That's the best promise ever!",
+                    "ja": "さいこうの やくそくね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Look, a little sunshine above us! Let's go meet Grandma Rowan at her farmhouse!",
+            "ja": "みて、わたしたちの うえに おひさまが すこし！ ローワンおばあさんの のうかへ あいに いこう！"
+          }
         }
       },
       "recap": {
@@ -688,12 +841,165 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが ローワンおばあさんの やくを するよ。ローワンおばあさんが 朝ごはんを 出して くれるよ。happy だけで なく over the moon・thrilled・grateful など くわしい ことばで 気持ちを つたえよう。おばあさんが「Why?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm Grandma Rowan. Good morning, dear! Here are some warm pancakes with syrup and berries. Puff tells me you know some new feeling words. So, how do you feel this morning?",
+          "starterEn": "Let's pretend I'm Grandma Rowan. Good morning, dear! Here are some warm pancakes, and here's the syrup. How do you feel about the pancakes?",
           "targetExpressions": [
             "I'm not just happy. I'm over the moon!",
             "How do you feel about the pancakes? ― I'm thrilled!",
             "I'm grateful for your kindness, Grandma Rowan."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Grandma Rowan. Good morning, dear! Here are some warm pancakes, and here's the syrup. How do you feel about the pancakes?",
+                "ja": "ぼくは ローワンおばあさんって ことに しよう。おはよう！ あたたかい パンケーキと シロップ だよ。パンケーキは どう だい？"
+              },
+              "answers": [
+                {
+                  "en": "I'm thrilled! They smell so good.",
+                  "ja": "すごく わくわく する！ とても いい におい。",
+                  "reply": {
+                    "en": "Oh, I'm so glad! Eat them while they're warm.",
+                    "ja": "おや、うれしいね！ あたたかい うちに おたべ。"
+                  }
+                },
+                {
+                  "en": "I'm not just happy. I'm over the moon!",
+                  "ja": "うれしい だけ じゃ ないよ。てんにも のぼる きもち！",
+                  "reply": {
+                    "en": "Over the moon! Ho ho, that's wonderful.",
+                    "ja": "てんにも のぼる きもち！ ほっほっ、すばらしいね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why do you feel that way, dear?",
+                "ja": "どうして そんな きもち なんだい？"
+              },
+              "answers": [
+                {
+                  "en": "Because pancakes are my favorite breakfast.",
+                  "ja": "パンケーキが いちばん すきな あさごはん だから。",
+                  "reply": {
+                    "en": "Then you can have as many as you like!",
+                    "ja": "それなら すきな だけ おたべ！"
+                  }
+                },
+                {
+                  "en": "Because I was so hungry after our long walk.",
+                  "ja": "ながい さんぽの あとで、おなかが ぺこぺこ だったから。",
+                  "reply": {
+                    "en": "Of course! These hills make everyone hungry.",
+                    "ja": "そうだろうね！ この おかを あるくと だれでも おなかが すくよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I made them with eggs from my own hens. Try some with the syrup!",
+                "ja": "うちの にわとりの たまごで つくったんだよ。シロップを かけて たべて ごらん！"
+              },
+              "answers": [
+                {
+                  "en": "Wow, they're so soft and sweet!",
+                  "ja": "わあ、ふわふわで あまい！",
+                  "reply": {
+                    "en": "Ho ho! My mother taught me this recipe.",
+                    "ja": "ほっほっ！ わたしの おかあさんが おしえて くれた つくりかた なんだよ。"
+                  }
+                },
+                {
+                  "en": "Yum! They're even better with syrup!",
+                  "ja": "おいしい！ シロップを かけると もっと おいしい！",
+                  "reply": {
+                    "en": "I knew you'd like that!",
+                    "ja": "きっと きに いると おもったよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Everyone in this village is happy you came. How do you feel about staying here?",
+                "ja": "この むらの みんなが きみが きて くれて よろこんで いるよ。ここに いるのは どんな きもち だい？"
+              },
+              "answers": [
+                {
+                  "en": "I'm grateful for your kindness, Grandma Rowan.",
+                  "ja": "ローワンおばあさん、やさしく して くれて ありがとう。",
+                  "reply": {
+                    "en": "Oh my, what kind words!",
+                    "ja": "おやまあ、なんて やさしい ことば だろう！"
+                  }
+                },
+                {
+                  "en": "I'm so happy here. Everyone is so nice to us.",
+                  "ja": "ここに いられて とても うれしい。みんな とても やさしいから。",
+                  "reply": {
+                    "en": "That warms my old heart.",
+                    "ja": "わたしの こころが ぽかぽか するよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Grandma Rowan, and I'm a hungry guest. Here I am at your table!",
+                "ja": "こんどは こうたい！ きみが ローワンおばあさんで、ぼくが おなかを すかせた おきゃくさん。テーブルに すわったよ！"
+              },
+              "answers": [
+                {
+                  "en": "Good morning! Here are some pancakes. How do you feel about the pancakes?",
+                  "ja": "おはよう！ パンケーキを どうぞ。パンケーキは どう？",
+                  "reply": {
+                    "en": "I'm thrilled! I want to eat ten of them!",
+                    "ja": "すごく わくわく する！ 10まい たべたい！"
+                  }
+                },
+                {
+                  "en": "Welcome, dear! How do you feel about the pancakes?",
+                  "ja": "いらっしゃい！ パンケーキは どう？",
+                  "reply": {
+                    "en": "I'm over the moon! They look perfect.",
+                    "ja": "てんにも のぼる きもち！ とっても おいしそう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! I'm Grandma Rowan again. Would you like another pancake, dear?",
+                "ja": "また こうたい！ ぼくは また ローワンおばあさん。パンケーキを もう 1まい どう だい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, please! I'm thrilled about these pancakes.",
+                  "ja": "うん、おねがい！ この パンケーキ、ほんとうに さいこう。",
+                  "reply": {
+                    "en": "Here you go. Eat as much as you like!",
+                    "ja": "はい どうぞ。たくさん おたべ！"
+                  }
+                },
+                {
+                  "en": "No, thank you. I'm full, but I'm so happy.",
+                  "ja": "ううん、だいじょうぶ。おなかいっぱい。でも とても しあわせ。",
+                  "reply": {
+                    "en": "That's OK, dear. I'll save one for later.",
+                    "ja": "いいんだよ。あとで たべられる ように 1まい とって おくね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Look, the whole kitchen is full of sunshine now!",
+            "ja": "みて、だいどころ じゅうが おひさまで いっぱいだよ！"
+          }
         }
       },
       "recap": {
@@ -1218,12 +1524,149 @@
         ],
         "aiTask": {
           "goalJa": "ハルが パフの やくを するよ。パフが こまった ばめんを 出して「How are you really feeling?」と きくよ。a little annoyed・angry・furious など つよさを えらんで こたえよう。パフが「How annoyed are you?」と きいたら 温度計の 数字と りゆうで こたえよう。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm Puff. Oh dear, Biscuit took your sock and ran across the whole field! Now it's wet and muddy. How are you really feeling? Are you angry, or just a little annoyed?",
+          "starterEn": "Let's pretend I'm Puff. Oh no! Biscuit the sheepdog just ran off with your sock! How are you really feeling?",
           "targetExpressions": [
             "I'm a little annoyed, not angry.",
             "How annoyed are you? ― About a three on the thermometer.",
             "When I feel angry, I take a deep breath."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Puff. Oh no! Biscuit the sheepdog just ran off with your sock! How are you really feeling?",
+                "ja": "ぼくは パフって ことに しよう。たいへん！ ひつじいぬの ビスケットが きみの くつしたを もって いっちゃった！ ほんとうは どんな きもち？"
+              },
+              "answers": [
+                {
+                  "en": "I'm a little annoyed, not angry.",
+                  "ja": "ちょっと イライラ してる。おこっては いないよ。",
+                  "reply": {
+                    "en": "I see. He thinks it's a game!",
+                    "ja": "そうか。ビスケットは あそびだと おもって いるんだね！"
+                  }
+                },
+                {
+                  "en": "I'm angry! That's my favorite sock!",
+                  "ja": "おこってる！ いちばん すきな くつした なのに！",
+                  "reply": {
+                    "en": "Oh dear. Look, a little cloud is rumbling over you!",
+                    "ja": "あらら。みて、きみの うえで ちいさな くもが ゴロゴロ いってる！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How annoyed are you? Show me on the thermometer!",
+                "ja": "どのくらい イライラ してる？ おんどけいで おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "About a three on the thermometer.",
+                  "ja": "おんどけいで だいたい 3 くらい。",
+                  "reply": {
+                    "en": "Only a three. That's not so bad.",
+                    "ja": "3 だけ なんだね。そんなに わるく ないね。"
+                  }
+                },
+                {
+                  "en": "About a seven. I'm really upset!",
+                  "ja": "だいたい 7。ほんとうに むかむか する！",
+                  "reply": {
+                    "en": "A seven! That's pretty high.",
+                    "ja": "7！ けっこう たかいね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! Biscuit is wagging his tail and looking at you with big eyes. Is the number going down?",
+                "ja": "みて！ ビスケットが しっぽを ふって、おおきな めで きみを みて いるよ。かずは さがって きた？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! I can't stay grumpy with him.",
+                  "ja": "うん！ ビスケットには ずっと おこって いられない。",
+                  "reply": {
+                    "en": "Ha ha! Those eyes work every time.",
+                    "ja": "あはは！ あの めには だれも かなわないね。"
+                  }
+                },
+                {
+                  "en": "Yes, a little. But my sock is all wet now.",
+                  "ja": "うん、すこし。でも くつしたが びしょびしょ。",
+                  "reply": {
+                    "en": "Oh no, a wet sock! That's no fun.",
+                    "ja": "ああ、ぬれた くつした！ それは いやだね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Everyone gets angry sometimes. What do you do when you feel angry?",
+                "ja": "だれでも おこる ことは あるよ。きみは おこった とき どう する？"
+              },
+              "answers": [
+                {
+                  "en": "When I feel angry, I take a deep breath.",
+                  "ja": "おこった ときは、しんこきゅう するよ。",
+                  "reply": {
+                    "en": "That's a great idea. It helps me, too.",
+                    "ja": "いい かんがえ だね。ぼくにも きくよ。"
+                  }
+                },
+                {
+                  "en": "When I feel angry, I count to ten slowly.",
+                  "ja": "おこった ときは、ゆっくり 10 まで かぞえるよ。",
+                  "reply": {
+                    "en": "Counting is a smart way to calm down.",
+                    "ja": "かぞえるのは おちつく ための かしこい やりかた だね。"
+                  }
+                },
+                {
+                  "en": "I go for a walk and drink some water.",
+                  "ja": "さんぽを して、みずを のむよ。",
+                  "reply": {
+                    "en": "A walk can clear your head.",
+                    "ja": "さんぽを すると あたまが すっきり するよね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Puff, and I'm a traveler. Biscuit just took my hat! Ask me about it!",
+                "ja": "こんどは こうたい！ きみが パフで、ぼくが りょこうしゃ。ビスケットが ぼくの ぼうしを もって いっちゃった！ きいて みて！"
+              },
+              "answers": [
+                {
+                  "en": "How annoyed are you?",
+                  "ja": "どのくらい イライラ してる？",
+                  "reply": {
+                    "en": "About a two. He's so cute, I can't stay mad!",
+                    "ja": "2 くらい かな。かわいいから ずっと おこって いられないよ！"
+                  }
+                },
+                {
+                  "en": "Are you OK? How do you really feel?",
+                  "ja": "だいじょうぶ？ ほんとうは どんな きもち？",
+                  "reply": {
+                    "en": "I'm a little annoyed, but I'm OK.",
+                    "ja": "ちょっと イライラ してるけど、だいじょうぶ。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's switch back! I'm Puff again. You noticed your feelings so well today!",
+            "ja": "また こうたい！ ぼくは また パフ。きょうは じぶんの きもちに よく きが ついたね！"
+          }
         }
       },
       "recap": {
@@ -1749,12 +2192,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルが パフの やくを するよ。パフが きょう あった ことを きくよ。At first I was ～, but then ～. や I was so embarrassed, but then I felt relieved. で 気持ちの へんかを 話そう。パフが「How did you feel when ～?」と きいたら 気持ちと りゆうを くわしく いおう。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm Puff. Now imagine you slipped into that muddy puddle on the village green, just like Riko. Splat! How did you feel at first, and how did you feel later?",
+          "starterEn": "Let's pretend I'm Puff. Oh no, you slipped into that muddy puddle! Are you OK?",
           "targetExpressions": [
             "I was so embarrassed, but then I felt relieved.",
             "At first I was nervous, but then I had fun.",
             "How did you feel when everyone laughed? ― I felt better, because they were kind."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Puff. Oh no, you slipped into that muddy puddle! Are you OK?",
+                "ja": "ぼくは パフって ことに しよう。たいへん、どろの みずたまりで すべっちゃったね！ だいじょうぶ？"
+              },
+              "answers": [
+                {
+                  "en": "I'm fine. But my face is so hot!",
+                  "ja": "だいじょうぶ。でも かおが ほてってる！",
+                  "reply": {
+                    "en": "Look, there's pink mist all around you!",
+                    "ja": "みて、きみの まわりに ピンクの もやが でてるよ！"
+                  }
+                },
+                {
+                  "en": "Yes, I'm OK. But my pants are all muddy!",
+                  "ja": "うん、へいき。でも ズボンが どろだらけ！",
+                  "reply": {
+                    "en": "Oh dear! Mud everywhere! And look, there's pink mist all around you!",
+                    "ja": "あらら！ どろだらけ だね！ それに みて、きみの まわりに ピンクの もやが でてるよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Everyone on the village green laughed. How did you feel when everyone laughed?",
+                "ja": "むらの ひろばの みんなが わらったね。みんなが わらった とき どんな きもち だった？"
+              },
+              "answers": [
+                {
+                  "en": "I felt better, because they were kind.",
+                  "ja": "きもちが らくに なったよ。みんな やさしかったから。",
+                  "reply": {
+                    "en": "Kind laughs are the best. They laughed with you, not at you.",
+                    "ja": "やさしい わらいは いいね。きみを ばかに したんじゃ なくて、いっしょに わらったんだ。"
+                  }
+                },
+                {
+                  "en": "At first I felt shy, but a boy helped me up.",
+                  "ja": "さいしょは はずかしかったけど、おとこのこが おこして くれたの。",
+                  "reply": {
+                    "en": "How nice! He said that puddle catches everybody.",
+                    "ja": "やさしいね！ あの みずたまりでは だれでも すべるって いってたよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So, how would you describe your feelings today?",
+                "ja": "それで、きょうの きもちを ことばに すると どう なる？"
+              },
+              "answers": [
+                {
+                  "en": "I was so embarrassed, but then I felt relieved.",
+                  "ja": "すごく はずかしかったけど、そのあと ほっと したよ。",
+                  "reply": {
+                    "en": "Relieved! Look, the sun is coming out again.",
+                    "ja": "ほっと した！ みて、また おひさまが でて きたよ。"
+                  }
+                },
+                {
+                  "en": "I was so embarrassed! My face turned pink.",
+                  "ja": "すごく はずかしかった！ かおが ピンクに なったよ。",
+                  "reply": {
+                    "en": "That's why the mist was pink!",
+                    "ja": "だから もやが ピンク だったんだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Have you ever felt nervous about something new? What happened?",
+                "ja": "あたらしい ことで どきどき した ことは ある？ どう なった？"
+              },
+              "answers": [
+                {
+                  "en": "At first I was nervous, but then I had fun.",
+                  "ja": "さいしょは どきどき したけど、そのあと たのしく なったよ。",
+                  "reply": {
+                    "en": "That happens a lot with new things!",
+                    "ja": "あたらしい ことって よく そう なるよね！"
+                  }
+                },
+                {
+                  "en": "At my first swimming lesson, I was scared. But I made a friend.",
+                  "ja": "はじめての すいえいの レッスンで こわかった。でも ともだちが できたよ。",
+                  "reply": {
+                    "en": "A new friend! That's a happy ending.",
+                    "ja": "あたらしい ともだち！ しあわせな おわりかた だね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Puff, and I just slipped in the mud. Everyone laughed. Ask me about it!",
+                "ja": "こんどは こうたい！ きみが パフで、ぼくが どろで すべった ところ。みんなが わらったよ。きいて みて！"
+              },
+              "answers": [
+                {
+                  "en": "How did you feel when everyone laughed?",
+                  "ja": "みんなが わらった とき どんな きもち だった？",
+                  "reply": {
+                    "en": "I felt embarrassed, but they helped me up. So I laughed, too!",
+                    "ja": "はずかしかったけど、みんなが おこして くれたんだ。だから ぼくも わらったよ！"
+                  }
+                },
+                {
+                  "en": "Are you OK? Did you get hurt?",
+                  "ja": "だいじょうぶ？ けがは しなかった？",
+                  "reply": {
+                    "en": "No, I'm fine! Just a little muddy.",
+                    "ja": "ううん、へいき！ ちょっと どろが ついた だけ。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's switch back! I'm Puff again. The sun is out, and the pink mist is gone!",
+            "ja": "また こうたい！ ぼくは また パフ。おひさまが でて、ピンクの もやは きえたよ！"
+          }
         }
       },
       "recap": {
@@ -2288,12 +2860,165 @@
         ],
         "aiTask": {
           "goalJa": "キコが パフの やくを するよ。パフと 気持ちの 天気予報ばんぐみを するよ。Today, my feelings are ～. で きょうの 気持ちを 天気に たとえて、because で りゆうも いおう。パフが「Why?」と きいたら りゆうを くわしく いおう。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm Puff. Good evening, and welcome to the Feelings Weather Report! I'm your host. Our next reporter is you! What's the weather like in your heart today?",
+          "starterEn": "Let's pretend I'm Puff. Welcome to tonight's feelings weather report! You're our first guest. What's the forecast for your feelings?",
           "targetExpressions": [
             "Today, my feelings are cloudy with some sunshine.",
             "How's your weather today? ― It's sunny, because I made new friends.",
             "Look! The red stripe came back! ― Red returned to the rainbow!"
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Puff. Welcome to tonight's feelings weather report! You're our first guest. What's the forecast for your feelings?",
+                "ja": "わたしは パフって ことに しよう。こんやの きもちの てんきよほうへ ようこそ！ きみが さいしょの ゲストよ。きみの きもちの よほうは？"
+              },
+              "answers": [
+                {
+                  "en": "Today, my feelings are cloudy with some sunshine.",
+                  "ja": "きょうの わたしの きもちは、くもり ときどき はれ。",
+                  "reply": {
+                    "en": "Cloudy with some sunshine! A little bit of both.",
+                    "ja": "くもり ときどき はれ！ りょうほう すこしずつ なのね。"
+                  }
+                },
+                {
+                  "en": "Today, my feelings are sunny and warm!",
+                  "ja": "きょうの わたしの きもちは、はれて ぽかぽか！",
+                  "reply": {
+                    "en": "Sunny and warm! I love that forecast.",
+                    "ja": "はれて ぽかぽか！ すてきな よほうね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why do you feel that way?",
+                "ja": "どうして そんな きもち なの？"
+              },
+              "answers": [
+                {
+                  "en": "Because I'm with my friends, and everyone here is kind.",
+                  "ja": "ともだちと いっしょで、ここの みんなが やさしいから。",
+                  "reply": {
+                    "en": "Friends make the sky brighter.",
+                    "ja": "ともだちが いると そらが あかるく なるわね。"
+                  }
+                },
+                {
+                  "en": "Because a little thing worried me, but now I feel better.",
+                  "ja": "ちいさな ことが しんぱい だったけど、いまは らくに なったから。",
+                  "reply": {
+                    "en": "I'm glad the clouds are moving away.",
+                    "ja": "くもが はなれて いって よかったわ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're the host, and I'm the guest. Ask me about my weather!",
+                "ja": "こんどは こうたい！ きみが しかいで、わたしが ゲスト。わたしの てんきを きいて！"
+              },
+              "answers": [
+                {
+                  "en": "How's your weather today?",
+                  "ja": "きょうの あなたの てんきは どう？",
+                  "reply": {
+                    "en": "A little rainy. I'm nervous about the party on Saturday.",
+                    "ja": "すこし あめ。どようびの パーティーで どきどき して いるの。"
+                  }
+                },
+                {
+                  "en": "Good evening! What's the forecast for your feelings?",
+                  "ja": "こんばんは！ あなたの きもちの よほうは？",
+                  "reply": {
+                    "en": "Cloudy, but the sun is coming out!",
+                    "ja": "くもり。でも おひさまが でて きたわ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! I'm Puff again. You met so many people in the highlands. How's your weather now?",
+                "ja": "また こうたい！ わたしは また パフ。こうげんで たくさんの ひとに あったね。いまの きみの てんきは？"
+              },
+              "answers": [
+                {
+                  "en": "It's sunny, because I made new friends.",
+                  "ja": "はれ。あたらしい ともだちが できたから。",
+                  "reply": {
+                    "en": "Sunny! I can feel the warm sunshine.",
+                    "ja": "はれ！ あたたかい ひざしを かんじるわ。"
+                  }
+                },
+                {
+                  "en": "It's warm and bright, because everyone is so kind.",
+                  "ja": "ぽかぽかで あかるいよ。みんな とても やさしいから。",
+                  "reply": {
+                    "en": "Warm and bright! What a lovely forecast.",
+                    "ja": "ぽかぽかで あかるい！ すてきな よほうね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Wait! Look over at the rainbow! What do you see?",
+                "ja": "まって！ にじの ほうを みて！ なにが みえる？"
+              },
+              "answers": [
+                {
+                  "en": "Look! The red stripe came back!",
+                  "ja": "みて！ あかい しまが もどって きた！",
+                  "reply": {
+                    "en": "It did! It's so bright!",
+                    "ja": "ほんとう！ とても あざやか！"
+                  }
+                },
+                {
+                  "en": "Red returned to the rainbow!",
+                  "ja": "にじに あかが もどった！",
+                  "reply": {
+                    "en": "Yes! The first color is here again!",
+                    "ja": "そう！ 1つめの いろが また みえるわ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Only five colors to go! How do you feel now?",
+                "ja": "のこりの いろは あと 5つ！ いまは どんな きもち？"
+              },
+              "answers": [
+                {
+                  "en": "I'm so happy! Let's find the other colors together.",
+                  "ja": "すごく うれしい！ ほかの いろも いっしょに さがそう。",
+                  "reply": {
+                    "en": "Yes, let's! We make a great team.",
+                    "ja": "うん、そうしよう！ わたしたち いい チームね。"
+                  }
+                },
+                {
+                  "en": "I'm proud, because we named our feelings so well.",
+                  "ja": "じまんに おもう。みんな きもちを じょうずに ことばに できたから。",
+                  "reply": {
+                    "en": "You should be proud. Your words brought the red back!",
+                    "ja": "じまんして いいのよ。きみの ことばが あかを とりもどしたの！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a wonderful weather report! Sleep well!",
+            "ja": "すてきな てんきよほう だったね！ ぐっすり ねてね！"
+          }
         }
       },
       "recap": {
@@ -2806,12 +3531,165 @@
         ],
         "aiTask": {
           "goalJa": "キコが フルートの ことで おちこんで いるよ。What's wrong? と きいて、That must be hard. I'm sorry to hear that. で 気持ちに よりそおう。アドバイスより まず きこう。キコが「I want to give up.」と いったら、Do you want to talk about it? と きいて つづきを きこう。6 かい いじょう やりとり しよう。ほんとうに つらい ことは おうちの 人や 先生に 話そう",
-          "starterEn": "Squeak! Oh no, there it goes again. Even Birimo covered his ears! Sorry, I just need to sit down for a minute. My flute keeps making squeaky sounds today.",
+          "starterEn": "There's a little rain cloud over my head. Can you see it?",
           "targetExpressions": [
             "That must be hard. I'm sorry to hear that.",
             "What's wrong? ― My flute keeps squeaking.",
             "Do you want to talk about it? ― Yes, I'd like that."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "There's a little rain cloud over my head. Can you see it?",
+                "ja": "わたしの あたまの うえに ちいさな あまぐもが あるの。みえる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, I can. What's wrong?",
+                  "ja": "うん、みえるよ。どう したの？",
+                  "reply": {
+                    "en": "My flute keeps squeaking. The party is on Saturday!",
+                    "ja": "フルートが ピーッて なっちゃうの。パーティーは どようび なのに！"
+                  }
+                },
+                {
+                  "en": "Yes. You look sad. Are you OK?",
+                  "ja": "うん。かなしそう。だいじょうぶ？",
+                  "reply": {
+                    "en": "Not really. My flute keeps making strange sounds.",
+                    "ja": "あんまり。フルートが へんな おとを だして しまうの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I practice every day, but the high notes still sound terrible!",
+                "ja": "まいにち れんしゅう してるのに、たかい おとが まだ ひどいの！"
+              },
+              "answers": [
+                {
+                  "en": "That must be hard. I'm sorry to hear that.",
+                  "ja": "それは たいへんだね。それを きいて わたしも かなしいよ。",
+                  "reply": {
+                    "en": "Thanks. It really is hard.",
+                    "ja": "ありがとう。ほんとうに たいへん なの。"
+                  }
+                },
+                {
+                  "en": "Oh no. That sounds really frustrating.",
+                  "ja": "そんな。それは すごく くやしいね。",
+                  "reply": {
+                    "en": "It is. I feel like crying.",
+                    "ja": "うん。なきたく なっちゃう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I feel like I'm getting worse. Sometimes I want to give up!",
+                "ja": "どんどん へたに なって いる きが するの。ときどき やめたく なっちゃう！"
+              },
+              "answers": [
+                {
+                  "en": "Do you want to talk about it?",
+                  "ja": "その こと、はなして みる？",
+                  "reply": {
+                    "en": "Yes. My fingers get stiff when I'm worried.",
+                    "ja": "うん。しんぱいに なると ゆびが かたく なっちゃうの。"
+                  }
+                },
+                {
+                  "en": "I'm listening. Tell me more.",
+                  "ja": "きいてるよ。もっと おしえて。",
+                  "reply": {
+                    "en": "Thanks. My fingers get stiff when I'm nervous.",
+                    "ja": "ありがとう。きんちょう すると ゆびが かたく なるの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And I have to play in front of the whole village. What should I do?",
+                "ja": "それに むらの みんなの まえで ふかなきゃ いけないの。どう したら いい？"
+              },
+              "answers": [
+                {
+                  "en": "Let's practice together. I'll listen to you.",
+                  "ja": "いっしょに れんしゅう しよう。わたしが きいて いるよ。",
+                  "reply": {
+                    "en": "Really? That would help so much.",
+                    "ja": "ほんとう？ すごく たすかるわ。"
+                  }
+                },
+                {
+                  "en": "Take a deep breath before you play.",
+                  "ja": "ふく まえに しんこきゅう して みて。",
+                  "reply": {
+                    "en": "A deep breath. OK, I'll try it.",
+                    "ja": "しんこきゅう ね。うん、やって みる。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're me, and I'm your friend. There's a rain cloud over your head. What's wrong?",
+                "ja": "こんどは こうたい！ きみが わたしで、わたしが きみの ともだち。きみの あたまの うえに あまぐもが あるよ。どう したの？"
+              },
+              "answers": [
+                {
+                  "en": "My flute keeps squeaking.",
+                  "ja": "フルートが ピーッて なっちゃうの。",
+                  "reply": {
+                    "en": "Oh no. That must be hard.",
+                    "ja": "そんな。それは たいへんだね。"
+                  }
+                },
+                {
+                  "en": "The high notes on my flute sound terrible.",
+                  "ja": "フルートの たかい おとが ひどいの。",
+                  "reply": {
+                    "en": "Oh, I'm sorry. You practice so hard.",
+                    "ja": "ああ、つらいね。あんなに れんしゅう してるのに。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Do you want to talk about it?",
+                "ja": "その こと、はなして みる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, I'd like that.",
+                  "ja": "うん、はなしたい。",
+                  "reply": {
+                    "en": "OK. I'm right here. Take your time.",
+                    "ja": "うん。ここに いるよ。ゆっくりで いいからね。"
+                  }
+                },
+                {
+                  "en": "Yes, please. I feel a little better already.",
+                  "ja": "うん、おねがい。もう すこし らくに なったよ。",
+                  "reply": {
+                    "en": "I'm glad. I'm all ears.",
+                    "ja": "よかった。しっかり きいてるよ。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's switch back! I'm Kiko again. Thanks for listening. Look, my rain cloud is getting lighter!",
+            "ja": "また こうたい！ わたしは また キコ。きいて くれて ありがとう。みて、あまぐもが うすく なって きた！"
+          }
         }
       },
       "recap": {
@@ -3340,12 +4218,149 @@
         ],
         "aiTask": {
           "goalJa": "キコが パーティーで フルートを ふくのが しんぱいだと 話すよ。I know how you feel. I had the same problem. で 共感して、自分の にた 経験（きんちょう した ことや しっぱい した こと）を 話そう。キコが「What did you do?」と きいたら どう したかを くわしく いおう。6 かい いじょう やりとり しよう",
-          "starterEn": "The welcome party is on Saturday, and I'm so nervous. Haru and Riko say I'll be fine, but what if I play the wrong notes in front of everyone? Have you ever felt like this?",
+          "starterEn": "I'm so worried about Saturday. What if my hands start shaking?",
           "targetExpressions": [
             "I know how you feel. I had the same problem.",
             "At my first piano recital, my hands were shaking.",
             "What did you do? ― I practiced slowly and kept going."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "I'm so worried about Saturday. What if my hands start shaking?",
+                "ja": "どようびが すごく しんぱい。もし てが ふるえだしたら どう しよう？"
+              },
+              "answers": [
+                {
+                  "en": "I know how you feel. I had the same problem.",
+                  "ja": "その きもち、わかるよ。わたしも おなじ ことで こまったの。",
+                  "reply": {
+                    "en": "Really? I didn't know that!",
+                    "ja": "ほんとう？ しらなかった！"
+                  }
+                },
+                {
+                  "en": "Don't worry. Lots of people get nervous.",
+                  "ja": "しんぱい しないで。きんちょう する ひとは たくさん いるよ。",
+                  "reply": {
+                    "en": "I guess so. But I'm still scared.",
+                    "ja": "そう かもね。でも やっぱり こわいの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Tell me about a time you were nervous!",
+                "ja": "きみが きんちょう した ときの こと、おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "At my first piano recital, my hands were shaking.",
+                  "ja": "はじめての ピアノの はっぴょうかいで、てが ふるえて いたの。",
+                  "reply": {
+                    "en": "Your hands were shaking? That's exactly what I'm scared of!",
+                    "ja": "てが ふるえて いたの？ わたしが こわいのも それ なの！"
+                  }
+                },
+                {
+                  "en": "At my first swimming race, my legs were shaking.",
+                  "ja": "はじめての すいえいの レースで、あしが ふるえて いたの。",
+                  "reply": {
+                    "en": "A swimming race! That sounds scary.",
+                    "ja": "すいえいの レース！ こわそう。"
+                  }
+                },
+                {
+                  "en": "At my first 〇〇 game, I was so nervous.",
+                  "ja": "はじめての 〇〇 の しあいで、すごく きんちょう したの。",
+                  "reply": {
+                    "en": "I know that feeling, too!",
+                    "ja": "その きもち、わたしも わかるわ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How did you feel at that moment?",
+                "ja": "その とき、どんな きもち だった？"
+              },
+              "answers": [
+                {
+                  "en": "Terrible at first. I wanted to run away.",
+                  "ja": "さいしょは さいあく。にげだしたかった。",
+                  "reply": {
+                    "en": "Me too! That's how I feel now.",
+                    "ja": "わたしも！ いまの わたしが そう なの。"
+                  }
+                },
+                {
+                  "en": "I felt scared, and my face got hot.",
+                  "ja": "こわくて、かおが ほてったよ。",
+                  "reply": {
+                    "en": "Oh, I get that, too.",
+                    "ja": "ああ、わたしも そう なるわ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So what did you do?",
+                "ja": "それで、どう したの？"
+              },
+              "answers": [
+                {
+                  "en": "I practiced slowly and kept going.",
+                  "ja": "ゆっくり れんしゅう して、つづけたよ。",
+                  "reply": {
+                    "en": "Slowly? That's a good idea. I always rush.",
+                    "ja": "ゆっくり？ いい かんがえ。わたし いつも あせっちゃうの。"
+                  }
+                },
+                {
+                  "en": "I took a deep breath and smiled at my family.",
+                  "ja": "しんこきゅう して、かぞくに にっこり したよ。",
+                  "reply": {
+                    "en": "Smiling at someone! I'll try that.",
+                    "ja": "だれかに にっこり する！ やって みるわ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now it's my turn to share a story. At my first flute lesson, my fingers got stuck, and I wanted to cry. Ask me about it!",
+                "ja": "こんどは わたしが はなす ばん。はじめての フルートの レッスンで、ゆびが うごかなく なって、なきたく なったの。きいて みて！"
+              },
+              "answers": [
+                {
+                  "en": "What did you do?",
+                  "ja": "どう したの？",
+                  "reply": {
+                    "en": "I asked my teacher for help, and I practiced every day.",
+                    "ja": "せんせいに たすけて もらって、まいにち れんしゅう したの。"
+                  }
+                },
+                {
+                  "en": "How did you feel?",
+                  "ja": "どんな きもち だった？",
+                  "reply": {
+                    "en": "Embarrassed! But my teacher said everyone starts that way.",
+                    "ja": "はずかしかった！ でも せんせいが みんな そこから はじまるって いって くれたの。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Your story really helped. Look, my rain cloud is getting smaller!",
+            "ja": "きみの はなしで ほんとうに げんきが でたわ。みて、あまぐもが ちいさく なって きた！"
+          }
         }
       },
       "recap": {
@@ -3873,12 +4888,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが あみものが うまく いかなくて くやしがって いるよ。Do you want advice, or do you just want me to listen? と きいて みよう。ビリモが「Just listen.」と いったら うなずいて きいて、つづきを たずねよう。「Advice, please.」と いったら やさしく アイデアを 1つ いおう。6 かい いじょう やりとり しよう。ほんとうに つらい ことは おうちの 人や 先生に 話そう",
-          "starterEn": "Oh, this yarn! My scarf for Puff fell apart again. Grandma Rowan makes it look so easy, and Riko and Kiko keep cheering me on! I've been knitting all morning, and look, it's just one big tangle. I'm so frustrated!",
+          "starterEn": "Oh no! My scarf fell apart again. It looks like a fishing net!",
           "targetExpressions": [
             "Do you want advice, or do you just want me to listen?",
             "I just want you to listen, please. ― Sure. I'm listening.",
             "I'm frustrated because my knitting keeps coming apart."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Oh no! My scarf fell apart again. It looks like a fishing net!",
+                "ja": "ああ、もう！ マフラーが また ほどけちゃった。さかなを とる あみ みたい！"
+              },
+              "answers": [
+                {
+                  "en": "Oh no! Do you want advice, or do you just want me to listen?",
+                  "ja": "あらら！ アドバイスが ほしい？ それとも きいて ほしい だけ？",
+                  "reply": {
+                    "en": "Just listening would be nice.",
+                    "ja": "きいて くれるだけで うれしいな。"
+                  }
+                },
+                {
+                  "en": "Are you OK? What happened?",
+                  "ja": "だいじょうぶ？ なにが あったの？",
+                  "reply": {
+                    "en": "No! My yarn got all tangled again!",
+                    "ja": "だいじょうぶ じゃ ない！ けいとが また からまっちゃった！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Will you hear me out for a minute?",
+                "ja": "ちょっとだけ ぼくの はなしを きいて くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure. I'm listening.",
+                  "ja": "いいよ。きいてるよ。",
+                  "reply": {
+                    "en": "Thanks. My yarn gets tangled every time.",
+                    "ja": "ありがとう。けいとが まいかい からまるんだ。"
+                  }
+                },
+                {
+                  "en": "Of course. Take your time.",
+                  "ja": "もちろん。ゆっくりで いいよ。",
+                  "reply": {
+                    "en": "Thanks. Every time I knit, the yarn gets tangled.",
+                    "ja": "ありがとう。あむ たびに けいとが からまるんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Grandma Rowan makes it look so easy. But my stitches keep sliding off the needles!",
+                "ja": "ローワンおばあさんは かんたんそうに あむのに。ぼくの あみめは ぼうから すべって おちちゃう！"
+              },
+              "answers": [
+                {
+                  "en": "That sounds really frustrating. Which part is the hardest?",
+                  "ja": "それは すごく くやしいね。どこが いちばん むずかしい？",
+                  "reply": {
+                    "en": "Starting each new row. I always drop a stitch!",
+                    "ja": "あたらしい だんを はじめる ところ。いつも あみめを おとしちゃう！"
+                  }
+                },
+                {
+                  "en": "I see. Then what happened?",
+                  "ja": "そうなんだ。それから どう なったの？",
+                  "reply": {
+                    "en": "Then the whole scarf came apart!",
+                    "ja": "そうしたら マフラーが ぜんぶ ほどけちゃった！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Thanks for listening. I feel better already. Now let's switch! You're the knitter, and I'm your friend. Oh no! What's wrong?",
+                "ja": "きいて くれて ありがとう。もう らくに なったよ。こんどは こうたい！ きみが あみものを する ひとで、ぼくが ともだち。あれ！ どう したの？"
+              },
+              "answers": [
+                {
+                  "en": "I'm frustrated because my knitting keeps coming apart.",
+                  "ja": "あみものが なんども ほどけて くやしいの。",
+                  "reply": {
+                    "en": "Oh no. That sounds hard.",
+                    "ja": "そんな。それは たいへんだね。"
+                  }
+                },
+                {
+                  "en": "My scarf fell apart again! It looks like a net!",
+                  "ja": "マフラーが また ほどけちゃった！ あみ みたい！",
+                  "reply": {
+                    "en": "Oh dear. What a mess!",
+                    "ja": "あらら。たいへんな ことに なったね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Do you want advice, or do you just want me to listen?",
+                "ja": "アドバイスが ほしい？ それとも きいて ほしい だけ？"
+              },
+              "answers": [
+                {
+                  "en": "I just want you to listen, please.",
+                  "ja": "きいて ほしい だけ。おねがい。",
+                  "reply": {
+                    "en": "OK. I'm right here. Tell me everything.",
+                    "ja": "わかった。ここに いるよ。ぜんぶ はなして。"
+                  }
+                },
+                {
+                  "en": "I'd like some advice, please.",
+                  "ja": "アドバイスが ほしいな。おねがい。",
+                  "reply": {
+                    "en": "OK! Try knitting more slowly, and count your stitches.",
+                    "ja": "いいよ！ もっと ゆっくり あんで、あみめを かぞえて みて。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's switch back! I'm Birimo again. Now I'd like some advice, too! Maybe Puff's scarf will be ready by winter.",
+            "ja": "また こうたい！ ぼくは また ビリモ。こんどは ぼくも アドバイスが ほしいな！ ふゆまでに パフの マフラーが できるかも。"
+          }
         }
       },
       "recap": {
@@ -4407,12 +5551,173 @@
         ],
         "aiTask": {
           "goalJa": "キコが パーティーの まえに しっぱいして しょんぼり して いるよ。Cheer up! You'll do better next time. や You can do it! で はげまそう。キコが「But what if ～?」と しんぱいを いったら、べつの ことばで もう いちど はげまそう。6 かい いじょう やりとり しよう",
-          "starterEn": "The last note squeaked again, and the party starts in one hour. I'm starting to think I can't do this. What should I do?",
+          "starterEn": "Oh no, the last note squeaked again. Maybe I shouldn't play tonight. What do you think?",
           "targetExpressions": [
             "Cheer up! You'll do better next time.",
             "You can do it! We're right here. ― Thanks. That helps a lot.",
             "How did it go? ― It went really well!"
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Oh no, the last note squeaked again. Maybe I shouldn't play tonight. What do you think?",
+                "ja": "ああ、さいごの おとが また ピーッて なった。こんや ふくのは やめた ほうが いいかも。どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "Cheer up! You'll do better next time.",
+                  "ja": "げんき だして！ つぎは もっと うまく いくよ。",
+                  "reply": {
+                    "en": "But next time is tonight! The whole village will be there.",
+                    "ja": "でも つぎって こんや なのよ！ むらの みんなが くるの。"
+                  }
+                },
+                {
+                  "en": "I think you should play. Your music is beautiful.",
+                  "ja": "ふいた ほうが いいと おもう。きみの おんがくは きれい だもん。",
+                  "reply": {
+                    "en": "Really? But I'm so nervous.",
+                    "ja": "ほんとう？ でも すごく きんちょう してるの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What if I squeak in front of everyone?",
+                "ja": "もし みんなの まえで ピーッて なったら どう しよう？"
+              },
+              "answers": [
+                {
+                  "en": "You can do it! We're right here.",
+                  "ja": "きみなら できる！ わたしたちが そばに いるよ。",
+                  "reply": {
+                    "en": "Thanks. Knowing that makes me feel braver.",
+                    "ja": "ありがとう。そう きくと ゆうきが でるわ。"
+                  }
+                },
+                {
+                  "en": "Then just keep going. Nobody minds a little squeak.",
+                  "ja": "そしたら そのまま つづけて。ちょっと ピーッて なっても だれも きに しないよ。",
+                  "reply": {
+                    "en": "Keep going. OK, I can do that.",
+                    "ja": "つづける。うん、それなら できそう。"
+                  }
+                },
+                {
+                  "en": "Then we'll all squeak with you!",
+                  "ja": "そしたら みんなで いっしょに ピーッて いうよ！",
+                  "reply": {
+                    "en": "Ha ha! A squeaky band!",
+                    "ja": "あはは！ ピーピー バンド ね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "OK, I'll try. I really want to play this tune for everyone. Can you listen one more time?",
+                "ja": "うん、やって みる。この きょくを みんなに きいて ほしいの。もう いちど きいて くれる？"
+              },
+              "answers": [
+                {
+                  "en": "Sure! Go ahead.",
+                  "ja": "いいよ！ どうぞ。",
+                  "reply": {
+                    "en": "OK, here I go!",
+                    "ja": "よし、いくわよ！"
+                  }
+                },
+                {
+                  "en": "Of course! I'll clap for you.",
+                  "ja": "もちろん！ はくしゅ するね。",
+                  "reply": {
+                    "en": "That makes me smile already!",
+                    "ja": "それだけで もう にこにこ しちゃう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "The party's over, and I'm back! Ask me about my performance!",
+                "ja": "パーティーが おわって もどって きたわ！ わたしの えんそうの こと、きいて！"
+              },
+              "answers": [
+                {
+                  "en": "How did it go?",
+                  "ja": "どう だった？",
+                  "reply": {
+                    "en": "There was one tiny squeak, but I kept going, and everyone danced!",
+                    "ja": "ちいさく 1かい ピーッて なったけど、つづけたら みんな おどったの！"
+                  }
+                },
+                {
+                  "en": "You were amazing! Were you nervous?",
+                  "ja": "すごかったよ！ きんちょう した？",
+                  "reply": {
+                    "en": "Yes, at first! But then everyone started dancing.",
+                    "ja": "うん、さいしょは！ でも そのあと みんなが おどりだしたの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You played the flute at a party, and I'm your friend. I couldn't come, but I'm so curious! How did it go?",
+                "ja": "こんどは こうたい！ きみが パーティーで フルートを ふいて、わたしが ともだち。わたしは いけなかったけど、きに なるの！ どう だった？"
+              },
+              "answers": [
+                {
+                  "en": "It went really well!",
+                  "ja": "すごく うまく いったよ！",
+                  "reply": {
+                    "en": "I'm so happy for you! I wish I could have heard it.",
+                    "ja": "よかったね！ わたしも ききたかったな。"
+                  }
+                },
+                {
+                  "en": "There was one tiny squeak, but everyone danced!",
+                  "ja": "ちいさく 1かい ピーッて なったけど、みんな おどったよ！",
+                  "reply": {
+                    "en": "A tiny squeak is nothing! Everyone must have loved it.",
+                    "ja": "ちいさな ピーッなんて へいき！ みんな よろこんで いたのね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Next week you'll play again, right? You can do it! We're right here!",
+                "ja": "らいしゅうも また ふくんでしょ？ きみなら できる！ わたしたちが そばに いるよ！"
+              },
+              "answers": [
+                {
+                  "en": "Thanks. That helps a lot.",
+                  "ja": "ありがとう。すごく たすかる。",
+                  "reply": {
+                    "en": "Anytime! We'll be in the front row.",
+                    "ja": "いつでも！ いちばん まえの せきに いるね。"
+                  }
+                },
+                {
+                  "en": "Thanks! I'll practice every day.",
+                  "ja": "ありがとう！ まいにち れんしゅう するね。",
+                  "reply": {
+                    "en": "That's the spirit!",
+                    "ja": "その ちょうし！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's switch back! I'm Kiko again. You cheered me up so much!",
+            "ja": "また こうたい！ わたしは また キコ。きみの おかげで すごく げんきが でたわ！"
+          }
         }
       },
       "recap": {
@@ -4947,12 +6252,165 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが 小さな こまった ことを 話すよ（絵が どろだらけ・のみものを こぼした など）。あなたは きき手。Tell me what happened. で 話を うながし、とちゅうで わりこまずに きこう。ビリモが 話したら Then what happened? や How do you feel now? で つづけて きこう。6 かい いじょう やりとり しよう。ほんとうに つらい ことは おうちの 人や 先生に 話そう",
-          "starterEn": "Oh, hi. Can I talk to you for a minute? Something happened this morning, and I'm feeling a bit upset.",
+          "starterEn": "Oh, I'm so upset. Something happened to my painting!",
           "targetExpressions": [
             "Tell me what happened.",
             "Then what happened? ― My painting got muddy.",
             "How do you feel now? ― I feel calmer. Thanks for listening."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Oh, I'm so upset. Something happened to my painting!",
+                "ja": "ああ、すごく おちこんでる。ぼくの えが たいへんな ことに なったんだ！"
+              },
+              "answers": [
+                {
+                  "en": "Oh no. Tell me what happened.",
+                  "ja": "そんな。なにが あったか おしえて。",
+                  "reply": {
+                    "en": "I painted the purple heather and left it outside to dry.",
+                    "ja": "むらさきの ヒースを かいて、そとで かわかして いたんだ。"
+                  }
+                },
+                {
+                  "en": "Oh no! Are you OK?",
+                  "ja": "えっ！ だいじょうぶ？",
+                  "reply": {
+                    "en": "Not really. I painted the purple heather and left it outside to dry.",
+                    "ja": "あんまり。むらさきの ヒースを かいて、そとで かわかして いたんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Then guess what? Biscuit ran right across it!",
+                "ja": "そうしたら なんと、ビスケットが その うえを はしって いったんだ！"
+              },
+              "answers": [
+                {
+                  "en": "Then what happened?",
+                  "ja": "それから どう なったの？",
+                  "reply": {
+                    "en": "My painting got muddy. There are paw prints all over my hills!",
+                    "ja": "えが どろだらけに なったんだ。ぼくの おかの えに あしあとが いっぱい！"
+                  }
+                },
+                {
+                  "en": "Oh no! Was it ruined?",
+                  "ja": "ええっ！ だめに なっちゃった？",
+                  "reply": {
+                    "en": "Yes! It's covered in muddy paw prints!",
+                    "ja": "うん！ どろの あしあとだらけ なんだ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I worked on it for so long. And now it's a mess!",
+                "ja": "あんなに ながい じかん かけたのに。もう めちゃくちゃ だよ！"
+              },
+              "answers": [
+                {
+                  "en": "That must be hard. How do you feel now?",
+                  "ja": "それは つらいね。いまは どんな きもち？",
+                  "reply": {
+                    "en": "A little better. You didn't interrupt me once.",
+                    "ja": "すこし らくに なった。きみは いちども はなしを さえぎらなかったね。"
+                  }
+                },
+                {
+                  "en": "I'm sorry. You worked so hard on it.",
+                  "ja": "ざんねん だったね。いっしょうけんめい かいたのに。",
+                  "reply": {
+                    "en": "It helps to say it out loud.",
+                    "ja": "こえに だして いうと たすかるよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now that I look again, the paw prints are kind of cute. What do you think?",
+                "ja": "もう いちど みたら、あしあとって ちょっと かわいいかも。きみは どう おもう？"
+              },
+              "answers": [
+                {
+                  "en": "I think so, too! Now it's a painting by you and Biscuit.",
+                  "ja": "わたしも そう おもう！ きみと ビスケットの えに なったね。",
+                  "reply": {
+                    "en": "Ha ha! My first painting with a partner!",
+                    "ja": "あはは！ はじめての ふたりの さくひん だ！"
+                  }
+                },
+                {
+                  "en": "They look like little flowers on the hills!",
+                  "ja": "おかに さいた ちいさな はな みたい！",
+                  "reply": {
+                    "en": "Flowers! I love that idea.",
+                    "ja": "はな！ その かんがえ、だいすき。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're the one with the problem, and I'm the listener. Oh no, you look upset. Tell me what happened!",
+                "ja": "こんどは こうたい！ きみが こまって いる ひとで、ぼくが きく ひと。あれ、おちこんでる みたい。なにが あったか おしえて！"
+              },
+              "answers": [
+                {
+                  "en": "My painting got muddy.",
+                  "ja": "えが どろだらけに なっちゃったの。",
+                  "reply": {
+                    "en": "Oh no! That must be hard.",
+                    "ja": "そんな！ それは つらいね。"
+                  }
+                },
+                {
+                  "en": "I spilled juice on my homework!",
+                  "ja": "しゅくだいに ジュースを こぼしちゃった！",
+                  "reply": {
+                    "en": "Oh no! Sticky homework!",
+                    "ja": "ええっ！ べたべたの しゅくだい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I'm right here, and I'm listening. Feeling any better?",
+                "ja": "ぼくは ここに いるよ。ちゃんと きいてる。すこしは らくに なった？"
+              },
+              "answers": [
+                {
+                  "en": "I feel calmer. Thanks for listening.",
+                  "ja": "おちついて きたよ。きいて くれて ありがとう。",
+                  "reply": {
+                    "en": "Anytime. That's what friends are for.",
+                    "ja": "いつでも どうぞ。ともだち だもん。"
+                  }
+                },
+                {
+                  "en": "Yes, a little. You're a good listener.",
+                  "ja": "うん、すこし。きみは ききじょうず だね。",
+                  "reply": {
+                    "en": "Thanks! I didn't interrupt once!",
+                    "ja": "ありがとう！ いちども さえぎらなかったよ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's switch back! I'm Birimo again. Hey, look at the rainbow! Orange returned to the rainbow!",
+            "ja": "また こうたい！ ぼくは また ビリモ。ねえ、にじを みて！ にじに オレンジが もどったよ！"
+          }
         }
       },
       "recap": {
@@ -5465,12 +6923,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルが パフの やくを するよ。パフが きりの 中で 話を きいて くれるよ。Haru and Riko had a fight about the map. の ように なにが あったか せつめいしよう。パフが「Which way did you want to go? Why?」と きいたら りゆうを いおう。「How are you really feeling?」と きいたら 気持ちを くわしく いおう。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm Puff. Oh dear, this fog is so thick! I heard loud voices a moment ago. What happened on the path? And how are you really feeling?",
+          "starterEn": "Let's pretend I'm Puff. Oh, it's so foggy here! I turned all gray. What happened?",
           "targetExpressions": [
             "Haru and Riko had a fight about the map.",
             "Which way should we go? ― I think we should go right, because it's safer.",
             "The fog is getting thicker. ― Let's stop and stay together."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Puff. Oh, it's so foggy here! I turned all gray. What happened?",
+                "ja": "ぼくは パフって ことに しよう。うわあ、すごい きりだ！ ぼく、はいいろに なっちゃった。なにが あったの？"
+              },
+              "answers": [
+                {
+                  "en": "Haru and Riko had a fight about the map.",
+                  "ja": "ハルと リコが ちずの ことで けんか したの。",
+                  "reply": {
+                    "en": "A fight? Oh no. That's why I turned gray.",
+                    "ja": "けんか？ そんな。だから ぼくが はいいろに なったんだね。"
+                  }
+                },
+                {
+                  "en": "Two friends had an argument at the fork in the path.",
+                  "ja": "ふたりの ともだちが みちの わかれめで いいあいに なったの。",
+                  "reply": {
+                    "en": "Oh dear. Big feelings make big fog.",
+                    "ja": "あらら。おおきな きもちは おおきな きりに なるんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Which way do you think we should go? Why?",
+                "ja": "きみは どっちへ いく べきだと おもう？ どうして？"
+              },
+              "answers": [
+                {
+                  "en": "I think we should go right, because it's safer.",
+                  "ja": "みぎへ いく べきだと おもう。その ほうが あんぜん だから。",
+                  "reply": {
+                    "en": "Safer is smart, especially in fog.",
+                    "ja": "あんぜんが いちばん。とくに きりの なかではね。"
+                  }
+                },
+                {
+                  "en": "I think we should go left, because it's shorter.",
+                  "ja": "ひだりへ いく べきだと おもう。その ほうが ちかいから。",
+                  "reply": {
+                    "en": "Shorter is nice. But fog makes every path tricky.",
+                    "ja": "ちかいのは いいね。でも きりの なかでは どの みちも あぶないよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look! I can't even see my own feet now. What should we do?",
+                "ja": "みて！ もう じぶんの あしも みえないよ。どう したら いい？"
+              },
+              "answers": [
+                {
+                  "en": "The fog is getting thicker. Let's stop and stay together.",
+                  "ja": "きりが こく なって きた。とまって、みんなで いっしょに いよう。",
+                  "reply": {
+                    "en": "Good idea. Nobody should wander off.",
+                    "ja": "いい かんがえ。だれも はぐれない ように しよう。"
+                  }
+                },
+                {
+                  "en": "Let's hold hands and wait right here.",
+                  "ja": "てを つないで、ここで まとう。",
+                  "reply": {
+                    "en": "Yes! Holding hands keeps us safe.",
+                    "ja": "うん！ てを つなげば あんしん だね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's all take a slow, deep breath. How are you really feeling right now?",
+                "ja": "みんなで ゆっくり しんこきゅう しよう。いま ほんとうは どんな きもち？"
+              },
+              "answers": [
+                {
+                  "en": "I'm a little scared, and I feel bad about the fight.",
+                  "ja": "ちょっと こわいし、けんかの ことで いやな きもち。",
+                  "reply": {
+                    "en": "Thank you for telling me. Your feelings matter.",
+                    "ja": "おしえて くれて ありがとう。きみの きもちは たいせつ だよ。"
+                  }
+                },
+                {
+                  "en": "I'm upset, because nobody listened to me.",
+                  "ja": "むかむか してる。だれも きいて くれなかったから。",
+                  "reply": {
+                    "en": "That hurts. It's hard when nobody listens.",
+                    "ja": "それは つらいね。きいて もらえないのは たいへん だよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Puff, and I'm a lost traveler. The fog is everywhere! Ask me something!",
+                "ja": "こんどは こうたい！ きみが パフで、ぼくが まいごの りょこうしゃ。どこも きりだらけ！ なにか きいて！"
+              },
+              "answers": [
+                {
+                  "en": "Which way should we go?",
+                  "ja": "どっちへ いけば いい？",
+                  "reply": {
+                    "en": "I don't know! I can't see a thing!",
+                    "ja": "わからないよ！ なにも みえないんだ！"
+                  }
+                },
+                {
+                  "en": "How are you really feeling?",
+                  "ja": "ほんとうは どんな きもち？",
+                  "reply": {
+                    "en": "I'm scared. I can't see anything!",
+                    "ja": "こわいよ。なにも みえないんだ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's switch back! I'm Puff again. Let's stay together and wait for the fog to thin.",
+            "ja": "また こうたい！ ぼくは また パフ。みんなで いっしょに、きりが うすく なるのを まとう。"
+          }
         }
       },
       "recap": {
@@ -5972,12 +7559,141 @@
         ],
         "aiTask": {
           "goalJa": "リコが 友だちの やくを するよ。友だちが「サッカーで ぼくに パスして くれなくて さびしかった」と いうよ（ごっこ だよ）。I'm sorry. I didn't mean to ～. で あやまろう。リコが「Why didn't you pass to me?」と きいたら りゆうを いって、つぎは どう するか いっしょに 考えよう。6 かい いじょう やりとり しよう",
-          "starterEn": "Hey, can I tell you something? In the soccer game today, you never passed the ball to me. I felt left out. Why didn't you pass to me?",
+          "starterEn": "Let's pretend I'm your friend. Today at soccer, you didn't pass to me even once. I felt lonely!",
           "targetExpressions": [
             "I'm sorry. I didn't mean to hurt you.",
             "I didn't mean to shout at you. ― It's OK. I shouted too.",
             "Are you OK now? ― Better. We're getting there."
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm your friend. Today at soccer, you didn't pass to me even once. I felt lonely!",
+                "ja": "わたしは きみの ともだちって ことに しよう。きょうの サッカーで、きみは わたしに いちども パスして くれなかった。さびしかったよ！"
+              },
+              "answers": [
+                {
+                  "en": "I'm sorry. I didn't mean to hurt you.",
+                  "ja": "ごめんね。きずつける つもりは なかったの。",
+                  "reply": {
+                    "en": "Thanks for saying that.",
+                    "ja": "そう いって くれて ありがとう。"
+                  }
+                },
+                {
+                  "en": "Oh no. I'm really sorry. I didn't know you felt that way.",
+                  "ja": "そんな。ほんとうに ごめん。そんな きもち だって しらなかった。",
+                  "reply": {
+                    "en": "Thanks for listening to me.",
+                    "ja": "きいて くれて ありがとう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why didn't you pass to me?",
+                "ja": "どうして パスして くれなかったの？"
+              },
+              "answers": [
+                {
+                  "en": "Because I wanted to score a goal so much.",
+                  "ja": "どうしても ゴールを きめたかったから。",
+                  "reply": {
+                    "en": "I see. You were really excited.",
+                    "ja": "そうなんだ。すごく はりきって いたのね。"
+                  }
+                },
+                {
+                  "en": "I didn't see you behind me. I was looking at the goal.",
+                  "ja": "うしろに いるのが みえなかったの。ゴールばかり みて いたから。",
+                  "reply": {
+                    "en": "Oh, so it wasn't on purpose.",
+                    "ja": "そっか、わざと じゃ なかったのね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I got angry and shouted at you. I'm sorry.",
+                "ja": "わたし、おこって きみに どなっちゃった。ごめんね。"
+              },
+              "answers": [
+                {
+                  "en": "It's OK. I shouted too.",
+                  "ja": "いいよ。わたしも どなったし。",
+                  "reply": {
+                    "en": "Then let's start again.",
+                    "ja": "じゃあ もう いちど やりなおそう。"
+                  }
+                },
+                {
+                  "en": "It's OK. I didn't mean to shout at you, either.",
+                  "ja": "いいよ。わたしも どなる つもりは なかったの。",
+                  "reply": {
+                    "en": "Thanks. We both got upset.",
+                    "ja": "ありがとう。ふたりとも かっと なっちゃったね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Next time, what can we do?",
+                "ja": "つぎは どう したら いいかな？"
+              },
+              "answers": [
+                {
+                  "en": "Next time, I'll look for you and pass the ball.",
+                  "ja": "つぎは きみを さがして、ボールを パスするね。",
+                  "reply": {
+                    "en": "Yay! I'll call your name, too.",
+                    "ja": "やった！ わたしも きみの なまえを よぶね。"
+                  }
+                },
+                {
+                  "en": "Let's practice passing together after school.",
+                  "ja": "ほうかごに いっしょに パスの れんしゅうを しよう。",
+                  "reply": {
+                    "en": "Great idea! We'll be a great team.",
+                    "ja": "いい かんがえ！ いい チームに なれるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "That sounds good. Feeling better now?",
+                "ja": "いいね。すこしは らくに なった？"
+              },
+              "answers": [
+                {
+                  "en": "Better. We're getting there.",
+                  "ja": "だいぶ ましに なったよ。もう すこしだね。",
+                  "reply": {
+                    "en": "Me too. Little by little.",
+                    "ja": "わたしも。すこしずつ ね。"
+                  }
+                },
+                {
+                  "en": "Yes, much better! Are you OK now?",
+                  "ja": "うん、ずっと らくに なった！ きみは もう だいじょうぶ？",
+                  "reply": {
+                    "en": "Yes! I'm happy we talked.",
+                    "ja": "うん！ はなせて よかった。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thanks for saying sorry. Let's play soccer together again tomorrow!",
+            "ja": "あやまって くれて ありがとう。あしたも いっしょに サッカー しよう！"
+          }
         }
       },
       "recap": {
@@ -6474,12 +8190,165 @@
         ],
         "aiTask": {
           "goalJa": "キコが パフの やくを するよ。パフと ふりかえり カードを やるよ（ごっこ だよ）。ゲームの ことで 友だちと ちいさな 言いあいを した ことに して、I should have ～. / I could have ～. で ふりかえろう。パフが「How did you feel?」と きいたら 気持ちを、「Why?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm Puff. Here's a Think-Back Card. Imagine you had a small argument with a friend about a game. First question: what happened? Then tell me what you should have done.",
+          "starterEn": "Let's pretend I'm Puff. Yesterday I had a little argument with the wind. Here's my Think-Back Card. Ask me the first question!",
           "targetExpressions": [
             "I should have listened to you.",
             "I could have explained it more calmly. ― Thanks for saying that.",
             "What could you have done differently? ― I could have asked first."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Puff. Yesterday I had a little argument with the wind. Here's my Think-Back Card. Ask me the first question!",
+                "ja": "わたしは パフって ことに しよう。きのう、かぜと ちょっと いいあいを したの。これが わたしの ふりかえり カード。さいしょの しつもんを して！"
+              },
+              "answers": [
+                {
+                  "en": "What could you have done differently?",
+                  "ja": "ちがう やりかたで できた ことは ある？",
+                  "reply": {
+                    "en": "I could have listened to the wind. It was trying to help me!",
+                    "ja": "かぜの はなしを きけば よかった。わたしを たすけようと して いたの！"
+                  }
+                },
+                {
+                  "en": "What happened between you and the wind?",
+                  "ja": "かぜと なにが あったの？",
+                  "reply": {
+                    "en": "The wind pushed me, and I got grumpy. But it was trying to help me!",
+                    "ja": "かぜが わたしを おして、ふきげんに なったの。でも たすけようと して くれて いたのよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now it's your turn. Let's pretend you and a friend argued about a game. What happened?",
+                "ja": "こんどは きみの ばん。きみと ともだちが ゲームの ことで いいあいを した ことに しよう。なにが あったの？"
+              },
+              "answers": [
+                {
+                  "en": "We both wanted to go first, and we got upset.",
+                  "ja": "ふたりとも さいしょに やりたくて、おこっちゃったの。",
+                  "reply": {
+                    "en": "Ah, going first. That happens a lot.",
+                    "ja": "ああ、じゅんばんね。よく ある ことよ。"
+                  }
+                },
+                {
+                  "en": "My friend changed the rules, and I got angry.",
+                  "ja": "ともだちが ルールを かえて、わたしが おこったの。",
+                  "reply": {
+                    "en": "Changing the rules can feel unfair.",
+                    "ja": "ルールを かえられると ずるいって かんじるよね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How did you feel?",
+                "ja": "どんな きもち だった？"
+              },
+              "answers": [
+                {
+                  "en": "I felt angry at first, but then I felt bad.",
+                  "ja": "さいしょは おこって いたけど、そのあと いやな きもちに なった。",
+                  "reply": {
+                    "en": "That's honest. Thank you for sharing.",
+                    "ja": "すなおね。はなして くれて ありがとう。"
+                  }
+                },
+                {
+                  "en": "I was upset, because it didn't feel fair.",
+                  "ja": "むかむか した。ずるいって かんじたから。",
+                  "reply": {
+                    "en": "I understand. Fair play matters.",
+                    "ja": "わかるわ。ルールを まもるのは たいせつ だもの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Look at the card again. What could you have done differently?",
+                "ja": "もう いちど カードを みて。ちがう やりかたで できた ことは ある？"
+              },
+              "answers": [
+                {
+                  "en": "I could have asked first.",
+                  "ja": "さきに きけば よかった。",
+                  "reply": {
+                    "en": "Asking first is a great idea.",
+                    "ja": "さきに きくのは いい かんがえね。"
+                  }
+                },
+                {
+                  "en": "I could have taken a deep breath.",
+                  "ja": "しんこきゅう すれば よかった。",
+                  "reply": {
+                    "en": "Yes! A deep breath helps a lot.",
+                    "ja": "そう！ しんこきゅうは とても きくわ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's pretend I'm your friend. What do you want to say to me?",
+                "ja": "こんどは わたしが きみの ともだちって ことに しよう。わたしに なんて いいたい？"
+              },
+              "answers": [
+                {
+                  "en": "I should have listened to you.",
+                  "ja": "きみの はなしを きけば よかった。",
+                  "reply": {
+                    "en": "Oh, I'm glad you said that.",
+                    "ja": "まあ、そう いって くれて うれしい。"
+                  }
+                },
+                {
+                  "en": "I could have explained it more calmly.",
+                  "ja": "もっと おちついて せつめい できたら よかった。",
+                  "reply": {
+                    "en": "That means a lot to me.",
+                    "ja": "そう いって もらえて すごく うれしい。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I'm sorry, too. I got upset too fast!",
+                "ja": "わたしも ごめんね。すぐに おこっちゃった！"
+              },
+              "answers": [
+                {
+                  "en": "Thanks for saying that.",
+                  "ja": "そう いって くれて ありがとう。",
+                  "reply": {
+                    "en": "Let's play together again tomorrow.",
+                    "ja": "あしたも また いっしょに あそぼう。"
+                  }
+                },
+                {
+                  "en": "It's OK. Let's talk calmly next time.",
+                  "ja": "いいよ。つぎは おちついて はなそう。",
+                  "reply": {
+                    "en": "Deal! Talking calmly is much better.",
+                    "ja": "きまり！ おちついて はなす ほうが ずっと いいね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Now I'm Puff again. Thinking back helps friends grow closer!",
+            "ja": "いまは また パフに もどったよ。ふりかえると ともだちと もっと なかよく なれるね！"
+          }
         }
       },
       "recap": {
@@ -6979,12 +8848,165 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが 友だちの やくを するよ。友だちと 言いあいを した あとの ごっこ だよ。I'm sorry. の あと Let's make up. Friends? で なかなおりを よびかけよう。ビリモが「Are you still upset?」と きいたら 今の 気持ちを りゆうと いっしょに いおう。How about we ～ together? で いっしょに する ことも ていあんしよう。6 かい いじょう やりとり しよう",
-          "starterEn": "Um... hi. I'm still a little sad about our argument this morning. I didn't like how we left things. Can we talk?",
+          "starterEn": "Let's pretend I'm your friend. We argued this morning, and I still feel a little upset. What do you want to say?",
           "targetExpressions": [
             "Let's make up. Friends?",
             "How about we read the map together? ― Good idea!",
             "Did it hurt? ― Just a little. I'm fine!"
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm your friend. We argued this morning, and I still feel a little upset. What do you want to say?",
+                "ja": "ぼくは きみの ともだちって ことに しよう。けさ いいあいを して、まだ ちょっと もやもや してるんだ。なんて いいたい？"
+              },
+              "answers": [
+                {
+                  "en": "I'm sorry. Let's make up. Friends?",
+                  "ja": "ごめんね。なかなおり しよう。ともだち？",
+                  "reply": {
+                    "en": "Friends! I missed talking to you.",
+                    "ja": "ともだち！ はなせなくて さびしかったよ。"
+                  }
+                },
+                {
+                  "en": "I'm sorry I didn't listen to you.",
+                  "ja": "きみの はなしを きかなくて ごめんね。",
+                  "reply": {
+                    "en": "Thanks. That means a lot.",
+                    "ja": "ありがとう。すごく うれしいよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Are you still upset?",
+                "ja": "きみは まだ おこってる？"
+              },
+              "answers": [
+                {
+                  "en": "No, I feel better now, because we talked.",
+                  "ja": "ううん、はなしたから もう らくに なったよ。",
+                  "reply": {
+                    "en": "Me too. Talking really helps.",
+                    "ja": "ぼくも。はなすって だいじ だね。"
+                  }
+                },
+                {
+                  "en": "Not anymore. I just want to be friends again.",
+                  "ja": "もう おこって ないよ。また ともだちに なりたい だけ。",
+                  "reply": {
+                    "en": "Me too. Let's be friends again.",
+                    "ja": "ぼくも。また ともだちに なろう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So, which path should we take today?",
+                "ja": "じゃあ、きょうは どの みちを いこうか？"
+              },
+              "answers": [
+                {
+                  "en": "How about we read the map together?",
+                  "ja": "いっしょに ちずを みて きめるのは どう？",
+                  "reply": {
+                    "en": "Sure! Two heads are better than one.",
+                    "ja": "いいね！ ふたりで かんがえる ほうが いいよ。"
+                  }
+                },
+                {
+                  "en": "How about we follow the stream together?",
+                  "ja": "いっしょに おがわに そって いくのは どう？",
+                  "reply": {
+                    "en": "Sure! The water sounds so nice.",
+                    "ja": "いいね！ みずの おとが きもち いいね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And how about we share a snack at the top?",
+                "ja": "それと、てっぺんで おやつを わけあうのは どう？"
+              },
+              "answers": [
+                {
+                  "en": "Good idea! I'll bring cookies.",
+                  "ja": "いい かんがえ！ クッキーを もって いくね。",
+                  "reply": {
+                    "en": "Yay! I'll bring apples.",
+                    "ja": "やった！ ぼくは りんごを もって いく。"
+                  }
+                },
+                {
+                  "en": "Yes! Let's have a picnic together.",
+                  "ja": "うん！ いっしょに ピクニック しよう。",
+                  "reply": {
+                    "en": "A picnic with my friend. The best!",
+                    "ja": "ともだちと ピクニック。さいこう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's go! Whoa! Oops! I slipped on a wet stone!",
+                "ja": "しゅっぱつ！ わあっ！ おっと！ ぬれた いしで すべっちゃった！"
+              },
+              "answers": [
+                {
+                  "en": "Oh no! Did it hurt?",
+                  "ja": "たいへん！ いたかった？",
+                  "reply": {
+                    "en": "Just a little. But now my bottom is wet!",
+                    "ja": "ちょっとだけ。でも おしりが びしょびしょ！"
+                  }
+                },
+                {
+                  "en": "Are you OK? Here, take my hand!",
+                  "ja": "だいじょうぶ？ ほら、てを つかまって！",
+                  "reply": {
+                    "en": "Thanks! Ha ha, now my bottom is wet.",
+                    "ja": "ありがとう！ あはは、おしりが びしょびしょ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Uh-oh! Now you slipped, too! Does your knee hurt?",
+                "ja": "あらら！ こんどは きみも すべった！ ひざは いたい？"
+              },
+              "answers": [
+                {
+                  "en": "Just a little. I'm fine!",
+                  "ja": "ちょっとだけ。へいき！",
+                  "reply": {
+                    "en": "Ha ha! We're both wet now!",
+                    "ja": "あはは！ ふたりとも びしょびしょ だね！"
+                  }
+                },
+                {
+                  "en": "No, but my shoes are all wet!",
+                  "ja": "ううん、でも くつが びしょびしょ！",
+                  "reply": {
+                    "en": "Ha ha! We match now!",
+                    "ja": "あはは！ ぼくたち おそろい だね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Look, the fog is lifting! The best way to end a fight is laughing together.",
+            "ja": "みて、きりが はれて きた！ けんかの いちばんの おわりかたは、いっしょに わらう こと だね。"
+          }
         }
       },
       "recap": {
@@ -7508,12 +9530,165 @@
         ],
         "aiTask": {
           "goalJa": "ハルは 村の 学校の 子ども だよ。友だちと 言いあいを した 話を するので、Calm down. Listen. Say how you feel. Find a solution. の 4 つの ステップを つかって アドバイス しよう。ハルが「But what if my friend doesn't listen?」と きいたら べつの アイデアも いおう。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm a child at the village school. Hi! I saw your poster. Yesterday, my friend and I argued about who should go first on the swing. We're still not talking. What should I do first?",
+          "starterEn": "Let's pretend I'm a kid at the village school. I had a fight with my friend yesterday. What should I do?",
           "targetExpressions": [
             "Calm down. Listen. Say how you feel. Find a solution.",
             "What should you do first? ― Take three deep breaths and calm down.",
             "We had a fight and made up. ― That's great!"
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm a kid at the village school. I had a fight with my friend yesterday. What should I do?",
+                "ja": "ぼくは むらの がっこうの こどもって ことに しよう。きのう ともだちと けんか しちゃった。どう したら いい？"
+              },
+              "answers": [
+                {
+                  "en": "Calm down. Listen. Say how you feel. Find a solution.",
+                  "ja": "おちつく。きく。きもちを いう。かいけつほうを みつける。",
+                  "reply": {
+                    "en": "Four steps! I like that.",
+                    "ja": "4つの ステップ！ いいね。"
+                  }
+                },
+                {
+                  "en": "First, calm down. Then talk to your friend.",
+                  "ja": "まず おちついて。それから ともだちと はなして。",
+                  "reply": {
+                    "en": "Calm down first. OK, I'll try.",
+                    "ja": "まず おちつく。うん、やって みる。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How can I calm down?",
+                "ja": "どう やったら おちつける？"
+              },
+              "answers": [
+                {
+                  "en": "Take three deep breaths and calm down.",
+                  "ja": "しんこきゅうを 3かい して、おちついて。",
+                  "reply": {
+                    "en": "Three deep breaths. That's easy to remember.",
+                    "ja": "しんこきゅう 3かい。おぼえやすいね。"
+                  }
+                },
+                {
+                  "en": "Count to ten slowly and calm down.",
+                  "ja": "ゆっくり 10 まで かぞえて、おちついて。",
+                  "reply": {
+                    "en": "Count to ten. I can do that.",
+                    "ja": "10 まで かぞえる。それなら できる。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "But what if my friend doesn't listen?",
+                "ja": "でも、ともだちが きいて くれなかったら？"
+              },
+              "answers": [
+                {
+                  "en": "Then try again later, when you both feel calm.",
+                  "ja": "そしたら ふたりとも おちついた あとで、もう いちど はなして みて。",
+                  "reply": {
+                    "en": "Later, when we're calm. Good idea.",
+                    "ja": "おちついた あとで。いい かんがえ。"
+                  }
+                },
+                {
+                  "en": "Then ask a teacher to help you talk.",
+                  "ja": "そしたら せんせいに はなしあいを てつだって もらって。",
+                  "reply": {
+                    "en": "A teacher can help. I didn't think of that.",
+                    "ja": "せんせいに たすけて もらう。おもいつかなかった。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How do you know these steps work?",
+                "ja": "どうして その ステップが きくって わかるの？"
+              },
+              "answers": [
+                {
+                  "en": "Because we had a fight and made up.",
+                  "ja": "わたしたちも けんか して、なかなおり したから。",
+                  "reply": {
+                    "en": "You did? Then I believe you!",
+                    "ja": "そうなの？ じゃあ しんじる！"
+                  }
+                },
+                {
+                  "en": "Because my friend and I tried them, and they worked.",
+                  "ja": "わたしと ともだちで ためしたら、うまく いったから。",
+                  "reply": {
+                    "en": "Wow, you tried them yourselves!",
+                    "ja": "わあ、じぶんたちで ためしたんだね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You give the quiz, and I'll answer. Ask me!",
+                "ja": "こんどは こうたい！ きみが クイズを だして、ぼくが こたえる。きいて！"
+              },
+              "answers": [
+                {
+                  "en": "What should you do first?",
+                  "ja": "さいしょに なにを すれば いい？",
+                  "reply": {
+                    "en": "Take three deep breaths and calm down!",
+                    "ja": "しんこきゅうを 3かい して、おちつく！"
+                  }
+                },
+                {
+                  "en": "What's step three?",
+                  "ja": "3つめの ステップは なに？",
+                  "reply": {
+                    "en": "Say how you feel!",
+                    "ja": "きもちを いう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! I'm a village kid again. Guess what? My friend and I talked today, and we made up!",
+                "ja": "また こうたい！ ぼくは また むらの こども。きいて！ きょう ともだちと はなして、なかなおり できたんだ！"
+              },
+              "answers": [
+                {
+                  "en": "That's great! The steps worked!",
+                  "ja": "よかったね！ ステップが きいたんだ！",
+                  "reply": {
+                    "en": "Yes! Step three helped the most.",
+                    "ja": "うん！ 3つめの ステップが いちばん きいたよ。"
+                  }
+                },
+                {
+                  "en": "Wow, I'm so happy for you!",
+                  "ja": "わあ、ほんとうに よかったね！",
+                  "reply": {
+                    "en": "Me too! I'll tell everyone about the four steps.",
+                    "ja": "ぼくも うれしい！ みんなに 4つの ステップを おしえるね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thanks for your help! You're a great friend.",
+            "ja": "たすけて くれて ありがとう！ きみは いい ともだち だね。"
+          }
         }
       },
       "recap": {
@@ -8010,12 +10185,165 @@
         ],
         "aiTask": {
           "goalJa": "リコは ねぼう したい 友だちだよ。Wouldn't it be better if we left early? で 早く 出かけようと せっとくしよう。リコが「But I'm sleepy.」や「No.」と いったら べつの りゆうで せっとくしよう。さいごの こたえが No でも にっこり うけとめよう。6 かい いじょう やりとり しよう",
-          "starterEn": "Tomorrow morning? I really want to sleep late. Why should we get up so early? Give me a good reason!",
+          "starterEn": "Let's pretend I'm your sleepy friend. Tomorrow we're climbing Heart Hill. I want to sleep late and go in the afternoon!",
           "targetExpressions": [
             "Wouldn't it be better if we left early?",
             "Why do you think so? ― Because we can see the sunrise from Heart Hill.",
             "OK, you've persuaded me! ― Yay! Thank you!"
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm your sleepy friend. Tomorrow we're climbing Heart Hill. I want to sleep late and go in the afternoon!",
+                "ja": "わたしは ねぼすけの ともだちって ことに しよう。あしたは ハートの おかに のぼるのよね。わたしは ゆっくり ねて、ごごに いきたいな！"
+              },
+              "answers": [
+                {
+                  "en": "Wouldn't it be better if we left early?",
+                  "ja": "はやく でかけた ほうが よくない？",
+                  "reply": {
+                    "en": "Early? But I love sleeping!",
+                    "ja": "はやく？ でも ねるのが だいすき なのに！"
+                  }
+                },
+                {
+                  "en": "But the afternoon will be too warm. Let's go in the morning!",
+                  "ja": "でも ごごは あたたかく なりすぎるよ。あさ いこう！",
+                  "reply": {
+                    "en": "The morning? But I love sleeping!",
+                    "ja": "あさ？ でも ねるのが だいすき なのに！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why is the morning better?",
+                "ja": "どうして あさの ほうが いいの？"
+              },
+              "answers": [
+                {
+                  "en": "Because we can see the sunrise from Heart Hill.",
+                  "ja": "ハートの おかから ひのでが みられるから。",
+                  "reply": {
+                    "en": "The sunrise? That does sound nice.",
+                    "ja": "ひので？ それは すてきかも。"
+                  }
+                },
+                {
+                  "en": "Because the air is cool, and the view is beautiful.",
+                  "ja": "くうきが すずしくて、けしきが きれい だから。",
+                  "reply": {
+                    "en": "Cool air and a beautiful view. That's tempting.",
+                    "ja": "すずしい くうきと きれいな けしき。ちょっと いいかも。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "But I'm so sleepy in the morning!",
+                "ja": "でも わたし、あさは すごく ねむいの！"
+              },
+              "answers": [
+                {
+                  "en": "We can take pancakes and have a picnic on the hilltop!",
+                  "ja": "パンケーキを もって いって、おかの てっぺんで ピクニック できるよ！",
+                  "reply": {
+                    "en": "A pancake picnic? Now you're talking!",
+                    "ja": "パンケーキ ピクニック？ それ いいわね！"
+                  }
+                },
+                {
+                  "en": "Go to bed early tonight. I'll wake you up!",
+                  "ja": "こんやは はやく ねて。わたしが おこして あげる！",
+                  "reply": {
+                    "en": "You'll wake me up? That helps.",
+                    "ja": "おこして くれるの？ たすかるわ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "OK, you've persuaded me! I'll set my alarm clock!",
+                "ja": "わかった、まけたわ！ めざましどけいを セット するね！"
+              },
+              "answers": [
+                {
+                  "en": "Yay! Thank you!",
+                  "ja": "やった！ ありがとう！",
+                  "reply": {
+                    "en": "You're welcome! I'll be ready at dawn.",
+                    "ja": "どういたしまして！ よあけまでに じゅんび して おくね。"
+                  }
+                },
+                {
+                  "en": "Great! You won't be sorry.",
+                  "ja": "よかった！ ぜったい こうかい しないよ。",
+                  "reply": {
+                    "en": "I hope so! See you at dawn.",
+                    "ja": "そう だと いいな！ よあけに あおう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're the sleepy one, and I'll persuade you. Wouldn't it be better if we left early?",
+                "ja": "こんどは こうたい！ きみが ねぼすけで、わたしが せっとく する。はやく でかけた ほうが よくない？"
+              },
+              "answers": [
+                {
+                  "en": "Why do you think so?",
+                  "ja": "どうして そう おもうの？",
+                  "reply": {
+                    "en": "Because we can watch the sunrise, and the air is cool!",
+                    "ja": "ひのでが みられて、くうきも すずしいから！"
+                  }
+                },
+                {
+                  "en": "No way! I want to sleep late!",
+                  "ja": "いやだ！ ゆっくり ねたい！",
+                  "reply": {
+                    "en": "But then we'll miss the sunrise!",
+                    "ja": "でも それだと ひのでを みのがしちゃう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "And we can have a pancake picnic on the hilltop. Please come!",
+                "ja": "それに おかの てっぺんで パンケーキ ピクニックも できるよ。いっしょに いこう！"
+              },
+              "answers": [
+                {
+                  "en": "OK, you've persuaded me!",
+                  "ja": "わかった、まけたよ！",
+                  "reply": {
+                    "en": "Yay! Thank you! See you at half past four!",
+                    "ja": "やった！ ありがとう！ 4じはんに あおうね！"
+                  }
+                },
+                {
+                  "en": "Pancakes? OK, I'll come!",
+                  "ja": "パンケーキ？ じゃあ いく！",
+                  "reply": {
+                    "en": "Ha ha! Pancakes work every time!",
+                    "ja": "あはは！ パンケーキは いつでも きくわね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's switch back! I'm your sleepy friend again. Half past four, here I come!",
+            "ja": "また こうたい！ わたしは また ねぼすけの ともだち。4じはんに ちゃんと いくからね！"
+          }
         }
       },
       "recap": {
@@ -8515,12 +10843,165 @@
         ],
         "aiTask": {
           "goalJa": "キコは あるくのが ちょっと にがての 友だちだよ。とおまわりの みちで すてきな けしきを 見ようと Trust me. It'll be worth it. で せっとくしよう。キコが「Are you sure?」や「Why?」と きいたら りゆうを いって 安心させよう。6 かい いじょう やりとり しよう",
-          "starterEn": "The long path? Hmm, my legs are already tired, and the short path is right here. Why should we go the long way?",
+          "starterEn": "Let's pretend I'm your friend. I'm tired already. Let's take the shortcut!",
           "targetExpressions": [
             "Trust me. It'll be worth it.",
             "Are you sure? ― Yes. Grandma Rowan told me about it.",
             "Was it worth it? ― Totally! I'm on cloud nine."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm your friend. I'm tired already. Let's take the shortcut!",
+                "ja": "わたしは きみの ともだちって ことに しよう。もう つかれちゃった。ちかみちで いこう！"
+              },
+              "answers": [
+                {
+                  "en": "Let's take the long path along the ridge. Trust me. It'll be worth it.",
+                  "ja": "おねの ながい みちで いこう。しんじて。きっと いく かちが あるよ。",
+                  "reply": {
+                    "en": "The long path? Really?",
+                    "ja": "ながい みち？ ほんとうに？"
+                  }
+                },
+                {
+                  "en": "The ridge path has an amazing view. Trust me!",
+                  "ja": "おねの みちは けしきが すごいんだ。しんじて！",
+                  "reply": {
+                    "en": "An amazing view? Really?",
+                    "ja": "すごい けしき？ ほんとうに？"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Are you sure?",
+                "ja": "それ、たしか なの？"
+              },
+              "answers": [
+                {
+                  "en": "Yes. Grandma Rowan told me about it.",
+                  "ja": "うん。ローワンおばあさんが おしえて くれたの。",
+                  "reply": {
+                    "en": "Grandma Rowan? Then it must be special.",
+                    "ja": "ローワンおばあさんが？ それなら とくべつ なのね。"
+                  }
+                },
+                {
+                  "en": "Yes! You can see a sea of clouds from up there.",
+                  "ja": "うん！ そこから くもの うみが みえるんだよ。",
+                  "reply": {
+                    "en": "A sea of clouds? That sounds magical.",
+                    "ja": "くもの うみ？ まほう みたい。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "But it's longer, and I don't want to miss the sunrise. Why should I go?",
+                "ja": "でも ながいし、ひのでを みのがしたく ないの。どうして いく べきなの？"
+              },
+              "answers": [
+                {
+                  "en": "Because it's only twenty minutes longer. We'll have time.",
+                  "ja": "20ぷん ながい だけ だから。まにあうよ。",
+                  "reply": {
+                    "en": "Only twenty minutes? OK, that's not so bad.",
+                    "ja": "20ぷん だけ？ それなら いいかも。"
+                  }
+                },
+                {
+                  "en": "Because the view is magical. I'll walk with you.",
+                  "ja": "けしきが まほう みたい だから。いっしょに あるくよ。",
+                  "reply": {
+                    "en": "You'll walk with me? OK, I'll try.",
+                    "ja": "いっしょに あるいて くれるの？ じゃあ がんばる。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "We made it! Wow, look down! The valleys are full of clouds! So, was the long walk worth it?",
+                "ja": "ついた！ わあ、したを みて！ たにが くもで いっぱい！ それで、ながい みちは いく かちが あった？"
+              },
+              "answers": [
+                {
+                  "en": "Totally! I'm on cloud nine.",
+                  "ja": "もちろん！ さいこうの きぶん。",
+                  "reply": {
+                    "en": "Me too! The clouds are turning pink!",
+                    "ja": "わたしも！ くもが ピンクに なって きた！"
+                  }
+                },
+                {
+                  "en": "Yes! It really looks like a sea!",
+                  "ja": "うん！ ほんとうに うみ みたい！",
+                  "reply": {
+                    "en": "It does! The clouds are turning pink!",
+                    "ja": "ほんとうね！ くもが ピンクに なって きた！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're the tired one, and I'll persuade you. Trust me. It'll be worth it!",
+                "ja": "こんどは こうたい！ きみが つかれた ひとで、わたしが せっとく する。しんじて。きっと いく かちが あるよ！"
+              },
+              "answers": [
+                {
+                  "en": "Are you sure?",
+                  "ja": "それ、たしか なの？",
+                  "reply": {
+                    "en": "Yes! I saw it with my own eyes.",
+                    "ja": "うん！ じぶんの めで みたもの。"
+                  }
+                },
+                {
+                  "en": "But I'm so tired. Is it far?",
+                  "ja": "でも すごく つかれてる。とおいの？",
+                  "reply": {
+                    "en": "Only twenty minutes more. You can do it!",
+                    "ja": "あと 20ぷん だけ。きみなら できる！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! I'm your tired friend again. Look at the pink clouds! Ask me about the walk!",
+                "ja": "また こうたい！ わたしは また つかれた ともだち。ピンクの くもを みて！ みちの こと、きいて みて！"
+              },
+              "answers": [
+                {
+                  "en": "Was it worth it?",
+                  "ja": "いく かち、あった？",
+                  "reply": {
+                    "en": "Yes! I'm so glad you persuaded me.",
+                    "ja": "うん！ せっとく して くれて ほんとうに よかった。"
+                  }
+                },
+                {
+                  "en": "Are you still tired?",
+                  "ja": "まだ つかれてる？",
+                  "reply": {
+                    "en": "Not at all! The view woke me up.",
+                    "ja": "ぜんぜん！ けしきで めが さめちゃった。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Thanks for persuading me, and for walking with me. What a view!",
+            "ja": "せっとく して くれて、いっしょに あるいて くれて ありがとう。すごい けしき！"
+          }
         }
       },
       "recap": {
@@ -9018,12 +11499,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが ブラムさんの やくを するよ。ブラムさんに なかよし ベンチを 提案しよう。If we do this, everyone will benefit. と りゆうを いくつか いおう。ブラムさんが「But it takes money.」や「Why?」と きいたら べつの りゆうや アイデアで こたえよう。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm Mr. Bram. Good morning, young friends. Grandma Rowan says you have an idea for the village. A bench, is it? Tell me more. Why does Heatherbrook need it?",
+          "starterEn": "Let's pretend I'm Mr. Bram. Hello there! I hear you have an idea for the village green. Tell me your idea!",
           "targetExpressions": [
             "If we do this, everyone will benefit.",
             "What's a buddy bench? ― It's a bench where you sit when you want someone to play with.",
             "Who will paint it? ― We will help paint it!"
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Mr. Bram. Hello there! I hear you have an idea for the village green. Tell me your idea!",
+                "ja": "ぼくは ブラムさんって ことに しよう。やあ！ むらの ひろばの ために アイデアが あるんだって？ きかせて ごらん！"
+              },
+              "answers": [
+                {
+                  "en": "We'd like a buddy bench on the village green.",
+                  "ja": "むらの ひろばに なかよし ベンチが ほしいです。",
+                  "reply": {
+                    "en": "A buddy bench? I've never heard of that.",
+                    "ja": "なかよし ベンチ？ きいた ことが ないな。"
+                  }
+                },
+                {
+                  "en": "We want a buddy bench for shy kids.",
+                  "ja": "はずかしがりの こどもの ための なかよし ベンチが ほしいです。",
+                  "reply": {
+                    "en": "A buddy bench for shy kids? I've never heard of that.",
+                    "ja": "はずかしがりの こどもの ための なかよし ベンチ？ きいた ことが ないな。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Tell me more. What's a buddy bench, exactly?",
+                "ja": "もっと おしえて。なかよし ベンチって いったい なんだい？"
+              },
+              "answers": [
+                {
+                  "en": "It's a bench where you sit when you want someone to play with.",
+                  "ja": "いっしょに あそぶ ひとが ほしい ときに すわる ベンチ です。",
+                  "reply": {
+                    "en": "I see. Then other kids come and ask you to play.",
+                    "ja": "なるほど。そう すると ほかの こが あそぼうって きて くれるんだね。"
+                  }
+                },
+                {
+                  "en": "It's a bench for kids who need a friend.",
+                  "ja": "ともだちが ほしい こどもの ための ベンチ です。",
+                  "reply": {
+                    "en": "Oh, a bench for making friends. I see.",
+                    "ja": "ほう、ともだちを つくる ための ベンチか。なるほど。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "But benches take money and work. Who will paint it?",
+                "ja": "でも ベンチには おかねも てまも かかるよ。だれが ペンキを ぬるんだい？"
+              },
+              "answers": [
+                {
+                  "en": "We will help paint it!",
+                  "ja": "わたしたちが ぬるのを てつだいます！",
+                  "reply": {
+                    "en": "You'll paint it yourselves? That's very kind.",
+                    "ja": "じぶんたちで ぬるのかい？ それは ありがたい。"
+                  }
+                },
+                {
+                  "en": "My friends and I will paint it after school.",
+                  "ja": "ほうかごに ともだちと わたしで ぬります。",
+                  "reply": {
+                    "en": "After school? You're hard workers!",
+                    "ja": "ほうかごに？ よく はたらく こたちだ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why is it a good idea for the village?",
+                "ja": "どうして むらの ために いい アイデア なんだい？"
+              },
+              "answers": [
+                {
+                  "en": "Because if we do this, everyone will benefit.",
+                  "ja": "これを すれば みんなの ためになる からです。",
+                  "reply": {
+                    "en": "Everyone? Now that's a strong reason.",
+                    "ja": "みんな？ それは つよい りゆう だね。"
+                  }
+                },
+                {
+                  "en": "Because shy kids and new kids can find friends more easily.",
+                  "ja": "はずかしがりの こや あたらしい こが、ともだちを みつけやすく なるから です。",
+                  "reply": {
+                    "en": "That's a kind reason.",
+                    "ja": "やさしい りゆう だね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Mr. Bram, and I'm a kid with an idea. Mr. Bram, we want a buddy bench!",
+                "ja": "こんどは こうたい！ きみが ブラムさんで、ぼくが アイデアを もった こども。ブラムさん、なかよし ベンチが ほしいです！"
+              },
+              "answers": [
+                {
+                  "en": "What's a buddy bench?",
+                  "ja": "なかよし ベンチって なに？",
+                  "reply": {
+                    "en": "It's a bench where you sit when you want a friend!",
+                    "ja": "ともだちが ほしい ときに すわる ベンチ です！"
+                  }
+                },
+                {
+                  "en": "Who will paint it?",
+                  "ja": "だれが ペンキを ぬるの？",
+                  "reply": {
+                    "en": "We will! My friends and I love painting.",
+                    "ja": "ぼくたちです！ ともだちも ぼくも ぬるのが だいすき です。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's switch back! I'm Mr. Bram again. Those are good reasons. You've almost persuaded me!",
+            "ja": "また こうたい！ ぼくは また ブラムさん。いい りゆう ばかりだ。もう すこしで せっとく されそう だよ！"
+          }
         }
       },
       "recap": {
@@ -9487,12 +12097,165 @@
         ],
         "aiTask": {
           "goalJa": "ハルが いろいろな ことに さそって くるよ（ごっこ だよ）。やりたく ない ときは Thanks for asking, but I'd rather not. で ていねいに ことわろう。ハルが「Why not?」と きいたら みじかい りゆうを いって、かわりの アイデアも いって みよう。6 かい いじょう やりとり しよう",
-          "starterEn": "Hey! My dad is taking us for a quick swim in the icy lake. It's super cold, but it's fun! Do you want to come?",
+          "starterEn": "Let's pretend I'm a village kid. Let's swim in the icy lake! Come on!",
           "targetExpressions": [
             "Thanks for asking, but I'd rather not.",
             "Would you like to try some juice? ― Maybe just a tiny sip.",
             "No, thank you. ― That's OK. No problem!"
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm a village kid. Let's swim in the icy lake! Come on!",
+                "ja": "ぼくは むらの こどもって ことに しよう。つめたい みずうみで およごうよ！ ほら！"
+              },
+              "answers": [
+                {
+                  "en": "Thanks for asking, but I'd rather not.",
+                  "ja": "さそって くれて ありがとう。でも えんりょ しとくね。",
+                  "reply": {
+                    "en": "Oh, OK. That's fine!",
+                    "ja": "そっか、わかった。いいよ！"
+                  }
+                },
+                {
+                  "en": "No, thank you. Maybe another time!",
+                  "ja": "ううん、やめとく。また こんどね！",
+                  "reply": {
+                    "en": "Oh, OK!",
+                    "ja": "そっか、わかった！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "But I'm curious. Why not?",
+                "ja": "でも きに なるな。どうして？"
+              },
+              "answers": [
+                {
+                  "en": "Because I don't like cold water.",
+                  "ja": "つめたい みずが にがて だから。",
+                  "reply": {
+                    "en": "That's OK. Lots of people don't.",
+                    "ja": "いいよ。にがての ひとは たくさん いるよ。"
+                  }
+                },
+                {
+                  "en": "I get cold so easily. How about a walk instead?",
+                  "ja": "すぐ さむく なっちゃうの。かわりに さんぽは どう？",
+                  "reply": {
+                    "en": "A walk? Sure, that sounds fun.",
+                    "ja": "さんぽ？ うん、たのしそう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's pretend I'm Grandma Rowan. Here's some gooseberry juice, dear. Try some!",
+                "ja": "こんどは ぼくが ローワンおばあさんって ことに しよう。グーズベリーの ジュース だよ。のんで ごらん！"
+              },
+              "answers": [
+                {
+                  "en": "Maybe just a tiny sip.",
+                  "ja": "ほんの ひとくち だけ。",
+                  "reply": {
+                    "en": "Here you go, dear. Just a tiny sip.",
+                    "ja": "はい どうぞ。ほんの ひとくち ね。"
+                  }
+                },
+                {
+                  "en": "OK! Whoa, that's super sour!",
+                  "ja": "うん！ わあ、すっごく すっぱい！",
+                  "reply": {
+                    "en": "Ho ho! Gooseberries surprise everyone.",
+                    "ja": "ほっほっ！ グーズベリーには みんな びっくり するんだよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "They're quite sour, aren't they? Would you like some more, dear?",
+                "ja": "なかなか すっぱい だろう？ もう すこし どう だい？"
+              },
+              "answers": [
+                {
+                  "en": "No, thank you. It's a bit sour for me.",
+                  "ja": "ううん、いいです。わたしには ちょっと すっぱいの。",
+                  "reply": {
+                    "en": "That's OK. No problem at all.",
+                    "ja": "いいんだよ。ぜんぜん かまわないよ。"
+                  }
+                },
+                {
+                  "en": "No, thanks. Could I have some water instead?",
+                  "ja": "ううん、だいじょうぶ。かわりに おみずを もらえる？",
+                  "reply": {
+                    "en": "Of course, dear. Here's some water.",
+                    "ja": "もちろん。はい、おみず だよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Grandma Rowan, and I'm a guest. Offer me some juice!",
+                "ja": "こんどは こうたい！ きみが ローワンおばあさんで、ぼくが おきゃくさん。ジュースを すすめて みて！"
+              },
+              "answers": [
+                {
+                  "en": "Would you like to try some juice?",
+                  "ja": "ジュースを のんで みる？",
+                  "reply": {
+                    "en": "Well, it looks a little sour.",
+                    "ja": "えっと、ちょっと すっぱそう。"
+                  }
+                },
+                {
+                  "en": "Here's some juice, dear. Try some!",
+                  "ja": "ジュースを どうぞ。のんで ごらん！",
+                  "reply": {
+                    "en": "Oh, it smells a little sour.",
+                    "ja": "あっ、ちょっと すっぱい においが する。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I don't really like sour things. I'm sorry!",
+                "ja": "すっぱい ものは あまり すきじゃ ないんです。ごめんなさい！"
+              },
+              "answers": [
+                {
+                  "en": "That's OK. No problem!",
+                  "ja": "いいのよ。きに しないで！",
+                  "reply": {
+                    "en": "Thank you for understanding!",
+                    "ja": "わかって くれて ありがとう！"
+                  }
+                },
+                {
+                  "en": "Don't worry. More for me!",
+                  "ja": "きに しないで。わたしが のんじゃう！",
+                  "reply": {
+                    "en": "Ha ha! Enjoy it!",
+                    "ja": "あはは！ めしあがれ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's switch back! I'm Grandma Rowan again. You said no so kindly, dear!",
+            "ja": "また こうたい！ ぼくは また ローワンおばあさん。とても やさしく ことわれたね！"
+          }
         }
       },
       "recap": {
@@ -10017,12 +12780,173 @@
         ],
         "aiTask": {
           "goalJa": "リコが ブラムさんの やくを するよ。ブラムさんに、村の ための アイデアを ひとつ 考えて スピーチで せっとくしよう（れい: 花だん、小さな 本だな）。Let me tell you why this is a great idea. で はじめて、First, Second, Third で りゆうを いおう。ブラムさんが「Hmm, I'm not sure.」や「No.」と いったら べつの りゆうで せっとくしよう。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm Mr. Bram. Welcome to the village hall, everyone. Our next speaker has an idea for Heatherbrook. Please come up and tell us. Why is your idea a good one?",
+          "starterEn": "Let's pretend I'm Mr. Bram. Welcome to the village hall! You're giving a speech today. Are you OK?",
           "targetExpressions": [
             "Let me tell you why this is a great idea.",
             "Are you OK? ― I'm nervous, but I'm ready.",
             "The answer is yes! ― I'm over the moon!"
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Mr. Bram. Welcome to the village hall! You're giving a speech today. Are you OK?",
+                "ja": "わたしは ブラムさんって ことに しよう。むらの しゅうかいじょへ ようこそ！ きょうは きみが スピーチを するんだね。だいじょうぶ かい？"
+              },
+              "answers": [
+                {
+                  "en": "I'm nervous, but I'm ready.",
+                  "ja": "きんちょう してるけど、じゅんびは できてます。",
+                  "reply": {
+                    "en": "Good. Take your time.",
+                    "ja": "よし。あわてなくて いいからね。"
+                  }
+                },
+                {
+                  "en": "Yes! I practiced my speech five times.",
+                  "ja": "はい！ スピーチを 5かい れんしゅう しました。",
+                  "reply": {
+                    "en": "Five times! You must be ready.",
+                    "ja": "5かいも！ じゅんび ばんたん だね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "So, what's your idea for the village?",
+                "ja": "それで、むらの ための アイデアは なんだい？"
+              },
+              "answers": [
+                {
+                  "en": "A flower garden by the village hall.",
+                  "ja": "しゅうかいじょの そばの はなばたけ です。",
+                  "reply": {
+                    "en": "A flower garden? Interesting.",
+                    "ja": "はなばたけ？ おもしろいね。"
+                  }
+                },
+                {
+                  "en": "A little bookshelf on the village green.",
+                  "ja": "むらの ひろばの ちいさな ほんだな です。",
+                  "reply": {
+                    "en": "A bookshelf outside? Interesting.",
+                    "ja": "そとに ほんだな？ おもしろいね。"
+                  }
+                },
+                {
+                  "en": "We'd like 〇〇 for the village.",
+                  "ja": "むらに 〇〇 が ほしいです。",
+                  "reply": {
+                    "en": "Oh, that's a new idea.",
+                    "ja": "おや、あたらしい アイデア だね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why should we do it?",
+                "ja": "どうして それを やる べき なんだい？"
+              },
+              "answers": [
+                {
+                  "en": "Let me tell you why this is a great idea. First, it's good for everyone.",
+                  "ja": "これが いい アイデアの りゆうを おはなし します。まず、みんなの ためになります。",
+                  "reply": {
+                    "en": "Everyone? Go on.",
+                    "ja": "みんなの？ つづけて。"
+                  }
+                },
+                {
+                  "en": "First, it's a great way for people to meet each other.",
+                  "ja": "まず、ひとと ひとが であう きっかけに なります。",
+                  "reply": {
+                    "en": "Meeting each other is important.",
+                    "ja": "であう ことは たいせつ だね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Well, I'm not sure. It takes time and money. Any more reasons?",
+                "ja": "でも、どうかな。じかんも おかねも かかるよ。ほかに りゆうは あるかい？"
+              },
+              "answers": [
+                {
+                  "en": "Second, kids can help. Third, it's fun for visitors, too.",
+                  "ja": "2つめ、こどもも てつだえます。3つめ、おきゃくさんにも たのしい です。",
+                  "reply": {
+                    "en": "Kids can help? That saves money.",
+                    "ja": "こどもが てつだう？ それなら おかねが うくね。"
+                  }
+                },
+                {
+                  "en": "We can ask the carpenter to help us.",
+                  "ja": "だいくさんに てつだって もらえます。",
+                  "reply": {
+                    "en": "The carpenter? Good thinking.",
+                    "ja": "だいくさん？ よく かんがえたね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Mr. Bram, and I'm the speaker. Everyone voted, but my hands are shaking!",
+                "ja": "こんどは こうたい！ きみが ブラムさんで、わたしが スピーチを した ひと。みんなが とうひょう したけど、てが ふるえてる！"
+              },
+              "answers": [
+                {
+                  "en": "Are you OK? The answer is yes!",
+                  "ja": "だいじょうぶ？ こたえは イエス だよ！",
+                  "reply": {
+                    "en": "Yay! I can't believe it!",
+                    "ja": "やった！ しんじられない！"
+                  }
+                },
+                {
+                  "en": "Don't worry. Everyone raised their hands. So, it's a yes!",
+                  "ja": "しんぱい しないで。みんなが てを あげたよ。だから、イエス！",
+                  "reply": {
+                    "en": "Hooray! Thank you so much!",
+                    "ja": "ばんざい！ ほんとうに ありがとう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! I'm Mr. Bram again. The village voted, and the answer is yes! How do you feel?",
+                "ja": "また こうたい！ わたしは また ブラムさん。むらの みんなが とうひょう して、こたえは イエス だよ！ どんな きもち かい？"
+              },
+              "answers": [
+                {
+                  "en": "I'm over the moon!",
+                  "ja": "てんにも のぼる きもち！",
+                  "reply": {
+                    "en": "I'm happy for you. You earned it.",
+                    "ja": "よかったね。きみの がんばりの おかげ だよ。"
+                  }
+                },
+                {
+                  "en": "I'm so proud! It was worth it.",
+                  "ja": "すごく じまんに おもう！ がんばった かいが あった。",
+                  "reply": {
+                    "en": "It was. Your speech was wonderful.",
+                    "ja": "そうだね。きみの スピーチは すばらしかった。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Look out the window! The green stripe came back to the rainbow!",
+            "ja": "まどの そとを みて！ にじに みどりの しまが もどって きたよ！"
+          }
         }
       },
       "recap": {
@@ -10546,12 +13470,157 @@
         ],
         "aiTask": {
           "goalJa": "キコが ローワンおばあさんの やくを するよ。ローワンおばあさんが「Who do you look up to?」と きくよ。I look up to ～ because ～. で あこがれの 人と りゆうを 話そう。ほんとうの なまえや じゅうしょは いわなくて いいよ（my aunt・my coach の ように いおう）。おばあさんが「Why?」や「What do you like about that person?」と きいたら りゆうを くわしく いおう。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm Grandma Rowan. Come and sit by the warm stove, dear. Here's a question I love to ask. Who do you look up to, and what makes that person special?",
+          "starterEn": "Let's pretend I'm Grandma Rowan. Here's a big question for you, dear. Who do you look up to?",
           "targetExpressions": [
             "I look up to my aunt because she's so patient.",
             "Who do you look up to? ― I look up to my grandpa.",
             "What do you like about him? ― He's really creative and generous."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Grandma Rowan. Here's a big question for you, dear. Who do you look up to?",
+                "ja": "わたしは ローワンおばあさんって ことに しよう。おおきな しつもんを するよ。きみが あこがれて いる ひとは だれ だい？"
+              },
+              "answers": [
+                {
+                  "en": "I look up to my aunt because she's so patient.",
+                  "ja": "わたしは おばさんに あこがれてる。とても がまんづよいから。",
+                  "reply": {
+                    "en": "Patient people are a treasure.",
+                    "ja": "がまんづよい ひとは たからものだね。"
+                  }
+                },
+                {
+                  "en": "I look up to my grandpa.",
+                  "ja": "わたしは おじいちゃんに あこがれてる。",
+                  "reply": {
+                    "en": "A grandpa! How lovely.",
+                    "ja": "おじいちゃん！ すてきだね。"
+                  }
+                },
+                {
+                  "en": "I look up to my coach.",
+                  "ja": "わたしは コーチに あこがれてる。",
+                  "reply": {
+                    "en": "A coach! How lovely.",
+                    "ja": "コーチ！ すてきだね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Tell me more. What does that person do?",
+                "ja": "もっと おしえて。その ひとは どんな ことを するんだい？"
+              },
+              "answers": [
+                {
+                  "en": "My aunt taught me to ride a bike. She never got annoyed.",
+                  "ja": "おばさんは じてんしゃの のりかたを おしえて くれたの。いちども イライラ しなかった。",
+                  "reply": {
+                    "en": "She sounds wonderful.",
+                    "ja": "すばらしい ひと だね。"
+                  }
+                },
+                {
+                  "en": "My grandpa builds birdhouses and gives them to the neighbors.",
+                  "ja": "おじいちゃんは とりの いえを つくって、きんじょの ひとに あげるの。",
+                  "reply": {
+                    "en": "What a kind grandpa!",
+                    "ja": "なんて やさしい おじいちゃん だろう！"
+                  }
+                },
+                {
+                  "en": "My coach helps every player, even the slow ones.",
+                  "ja": "コーチは どの せんしゅも たすけるの。おそい こも。",
+                  "reply": {
+                    "en": "That's a good coach.",
+                    "ja": "いい コーチ だね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why do you look up to that person?",
+                "ja": "どうして その ひとに あこがれて いるんだい？"
+              },
+              "answers": [
+                {
+                  "en": "Because he's really creative and generous.",
+                  "ja": "とても そうぞうりょくが あって、きまえが いいから。",
+                  "reply": {
+                    "en": "Creative and generous! What a great mix.",
+                    "ja": "そうぞうりょくが あって きまえが いい！ すてきな くみあわせ だね。"
+                  }
+                },
+                {
+                  "en": "Because she's kind to everyone.",
+                  "ja": "だれにでも やさしいから。",
+                  "reply": {
+                    "en": "Kindness is the best gift.",
+                    "ja": "やさしさは いちばんの おくりもの だよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Grandma Rowan, and I'm a young guest. Ask me the big question!",
+                "ja": "こんどは こうたい！ きみが ローワンおばあさんで、わたしが わかい おきゃくさん。おおきな しつもんを して！"
+              },
+              "answers": [
+                {
+                  "en": "Who do you look up to?",
+                  "ja": "あこがれて いる ひとは だれ？",
+                  "reply": {
+                    "en": "I look up to my grandpa. He fixes everything!",
+                    "ja": "わたしは おじいちゃんに あこがれてる。なんでも なおして くれるの！"
+                  }
+                },
+                {
+                  "en": "Who is your role model, dear?",
+                  "ja": "あなたの おてほんに なる ひとは だれ？",
+                  "reply": {
+                    "en": "My grandpa! He's always making things.",
+                    "ja": "おじいちゃん！ いつも なにかを つくって いるの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "He even made a bird feeder out of an old teapot! Ask me more!",
+                "ja": "ふるい ティーポットで とりの えさばまで つくったのよ！ もっと きいて！"
+              },
+              "answers": [
+                {
+                  "en": "What do you like about him?",
+                  "ja": "おじいちゃんの どんな ところが すき？",
+                  "reply": {
+                    "en": "He's so patient. He never gets upset when I break things.",
+                    "ja": "とても がまんづよいの。わたしが ものを こわしても ぜったい おこらないの。"
+                  }
+                },
+                {
+                  "en": "Wow! What else did he make?",
+                  "ja": "わあ！ ほかに なにを つくったの？",
+                  "reply": {
+                    "en": "A tiny boat for my bath!",
+                    "ja": "わたしの おふろ ようの ちいさな ふね！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's switch back! I'm Grandma Rowan again. Everyone needs someone to look up to, dear.",
+            "ja": "また こうたい！ わたしは また ローワンおばあさん。だれにでも あこがれの ひとが ひつよう なんだよ。"
+          }
         }
       },
       "recap": {
@@ -11071,12 +14140,165 @@
         ],
         "aiTask": {
           "goalJa": "キコに インタビュー しよう。Why? や How did you feel at that moment? や What did you learn? で ふかく きこう。キコが こたえたら、もう ひとつ 質問（follow-up question）を しよう。キコが「What about you? Have you ever felt that way?」と きいたら 自分の 気持ちも 話そう。6 かい いじょう やりとり しよう",
-          "starterEn": "Hi! I'm ready to be your interview guest. You can ask me about the welcome party, when I played my flute again. Haru and Birimo were in the front row! What's your first question?",
+          "starterEn": "Let's pretend you're the interviewer, and I'm the guest. I played my flute at the welcome party. Ask me about it!",
           "targetExpressions": [
             "How did you feel at that moment?",
             "Why did you decide to try again? ― Because my friends believed in me.",
             "What did you learn? ― I learned not to give up."
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend you're the interviewer, and I'm the guest. I played my flute at the welcome party. Ask me about it!",
+                "ja": "きみが インタビューする ひとで、わたしが ゲストって ことに しよう。わたしは かんげいかいで フルートを ふいたの。きいて みて！"
+              },
+              "answers": [
+                {
+                  "en": "What happened at the welcome party?",
+                  "ja": "かんげいかいで なにが あったの？",
+                  "reply": {
+                    "en": "My hands were shaking before I started.",
+                    "ja": "ふきはじめる まえ、てが ふるえて いたの。"
+                  }
+                },
+                {
+                  "en": "Were you nervous before you played?",
+                  "ja": "ふく まえ、きんちょう した？",
+                  "reply": {
+                    "en": "Yes! My hands were shaking.",
+                    "ja": "うん！ てが ふるえて いたわ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "But then I played the first note, and it was clear!",
+                "ja": "でも さいしょの おとを ふいたら、きれいな おとが でたの！"
+              },
+              "answers": [
+                {
+                  "en": "How did you feel at that moment?",
+                  "ja": "その しゅんかん、どんな きもち だった？",
+                  "reply": {
+                    "en": "At first I was scared, but then I felt so proud.",
+                    "ja": "さいしょは こわかったけど、そのあと すごく ほこらしく なったの。"
+                  }
+                },
+                {
+                  "en": "Wow! Did everyone clap?",
+                  "ja": "わあ！ みんな はくしゅ した？",
+                  "reply": {
+                    "en": "Yes, and some people even danced!",
+                    "ja": "うん、おどりだす ひとまで いたのよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I almost didn't play after all those squeaks. Ask me a follow-up question!",
+                "ja": "ピーッて なって ばかりで、ふくのを やめる ところ だったの。もう ひとつ ふかい しつもんを して！"
+              },
+              "answers": [
+                {
+                  "en": "Why did you decide to try again?",
+                  "ja": "どうして もう いちど やって みようと おもったの？",
+                  "reply": {
+                    "en": "My friends cheered for me, and that made me brave.",
+                    "ja": "ともだちが おうえん して くれて、ゆうきが でたの。"
+                  }
+                },
+                {
+                  "en": "What made you change your mind?",
+                  "ja": "どうして きもちが かわったの？",
+                  "reply": {
+                    "en": "My friends said they'd be right there.",
+                    "ja": "ともだちが そばに いるって いって くれたの。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "One more question, please!",
+                "ja": "もう ひとつ しつもんを どうぞ！"
+              },
+              "answers": [
+                {
+                  "en": "What did you learn?",
+                  "ja": "なにを まなんだ？",
+                  "reply": {
+                    "en": "I learned not to give up after one squeaky note.",
+                    "ja": "1かい ピーッて なっても あきらめない ことを まなんだわ。"
+                  }
+                },
+                {
+                  "en": "What will you play next time?",
+                  "ja": "つぎは なにを ふくの？",
+                  "reply": {
+                    "en": "A happy tune for Grandma Rowan!",
+                    "ja": "ローワンおばあさんの ために たのしい きょくを！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! I'm the interviewer, and you're the guest. Have you ever tried something again after a mistake? Why did you decide to try again?",
+                "ja": "こんどは こうたい！ わたしが インタビューする ひとで、きみが ゲスト。しっぱい した あと、もう いちど やって みた ことは ある？ どうして もう いちど やろうと おもったの？"
+              },
+              "answers": [
+                {
+                  "en": "Because my friends believed in me.",
+                  "ja": "ともだちが わたしを しんじて くれたから。",
+                  "reply": {
+                    "en": "Friends make us brave.",
+                    "ja": "ともだちは ゆうきを くれるわね。"
+                  }
+                },
+                {
+                  "en": "Because I really wanted to do it.",
+                  "ja": "どうしても やりたかったから。",
+                  "reply": {
+                    "en": "That's a strong reason.",
+                    "ja": "つよい りゆう ね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What did you learn?",
+                "ja": "なにを まなんだ？"
+              },
+              "answers": [
+                {
+                  "en": "I learned not to give up.",
+                  "ja": "あきらめない ことを まなんだよ。",
+                  "reply": {
+                    "en": "That's a great lesson.",
+                    "ja": "すてきな まなび ね。"
+                  }
+                },
+                {
+                  "en": "I learned that practice really helps.",
+                  "ja": "れんしゅうは ほんとうに だいじだって まなんだよ。",
+                  "reply": {
+                    "en": "Practice always pays off.",
+                    "ja": "れんしゅうは かならず むくわれるわ。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's switch back! You're the interviewer again. You asked such deep questions today!",
+            "ja": "また こうたい！ きみは また インタビューする ひと。きょうは とても ふかい しつもんが できたわね！"
+          }
         }
       },
       "recap": {
@@ -11593,12 +14815,141 @@
         ],
         "aiTask": {
           "goalJa": "ハルが ローワンおばあさんの やくを するよ。ローワンおばあさんに こどもの ころの インタビューを しよう。What was your childhood like? から はじめて、Why? や How did you feel? で ふかく きこう。おばあさんが「What about you? What do you love doing?」と きいたら 自分の ことも 話そう（ほんとうの なまえや じゅうしょは いわなくて いいよ）。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm Grandma Rowan. Come in, come in! Biscuit and I are ready for your questions. I warn you, my stories are very old ones. Where shall we start?",
+          "starterEn": "Let's pretend I'm Grandma Rowan. Ask me anything, dear!",
           "targetExpressions": [
             "What was your childhood like?",
             "Did you have a dream back then? ― I wanted to be an animal doctor.",
             "What was school like? ― It was far away, over three hills."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Grandma Rowan. Ask me anything, dear!",
+                "ja": "ぼくは ローワンおばあさんって ことに しよう。なんでも きいて おくれ！"
+              },
+              "answers": [
+                {
+                  "en": "What was your childhood like?",
+                  "ja": "こどもの ころは どんな かんじ でしたか？",
+                  "reply": {
+                    "en": "I grew up on a farm right here, with sheep and an old pony.",
+                    "ja": "この のうかで そだったんだよ。ひつじと としとった ポニーと いっしょに。"
+                  }
+                },
+                {
+                  "en": "Where did you grow up?",
+                  "ja": "どこで そだったん ですか？",
+                  "reply": {
+                    "en": "Right here on this farm, with sheep and an old pony!",
+                    "ja": "この のうかで だよ。ひつじと としとった ポニーと いっしょに！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh, those were happy days! What else would you like to know?",
+                "ja": "ああ、たのしい まいにち だったよ！ ほかに なにを ききたい？"
+              },
+              "answers": [
+                {
+                  "en": "Did you have a dream back then?",
+                  "ja": "その ころ ゆめは ありましたか？",
+                  "reply": {
+                    "en": "Yes. I wanted to help sick animals.",
+                    "ja": "あったよ。びょうきの どうぶつを たすけたかったんだ。"
+                  }
+                },
+                {
+                  "en": "What was school like?",
+                  "ja": "がっこうは どんな かんじ でしたか？",
+                  "reply": {
+                    "en": "I walked over three hills every day!",
+                    "ja": "まいにち おかを 3つ こえて あるいたんだよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Once, I failed a big exam. Ask me about it!",
+                "ja": "いちど、だいじな しけんに おちた ことが あるんだよ。きいて ごらん！"
+              },
+              "answers": [
+                {
+                  "en": "How did you feel at that moment?",
+                  "ja": "その とき、どんな きもち でしたか？",
+                  "reply": {
+                    "en": "Very disappointed. I cried all the way home.",
+                    "ja": "とても がっかり したよ。いえまで ずっと ないて いたんだ。"
+                  }
+                },
+                {
+                  "en": "Oh no! What did you do?",
+                  "ja": "そんな！ どう したん ですか？",
+                  "reply": {
+                    "en": "My teacher helped me, so I tried again and passed!",
+                    "ja": "せんせいが たすけて くれて、もう いちど うけて ごうかく したんだよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Grandma Rowan, and I'm the interviewer. Did you have a dream back then?",
+                "ja": "こんどは こうたい！ きみが ローワンおばあさんで、ぼくが インタビューする ひと。その ころ ゆめは ありましたか？"
+              },
+              "answers": [
+                {
+                  "en": "Yes. I wanted to be an animal doctor.",
+                  "ja": "あったよ。どうぶつの おいしゃさんに なりたかったんだ。",
+                  "reply": {
+                    "en": "An animal doctor! What a kind dream.",
+                    "ja": "どうぶつの おいしゃさん！ やさしい ゆめ ですね。"
+                  }
+                },
+                {
+                  "en": "Yes! I wanted to help sick sheep and ponies.",
+                  "ja": "あったよ！ びょうきの ひつじや ポニーを たすけたかったんだ。",
+                  "reply": {
+                    "en": "Sheep and ponies! What a kind dream.",
+                    "ja": "ひつじや ポニー！ やさしい ゆめ ですね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Thank you for sharing. What was school like?",
+                "ja": "おはなし して くれて うれしいです。がっこうは どんな かんじ でしたか？"
+              },
+              "answers": [
+                {
+                  "en": "It was far away, over three hills.",
+                  "ja": "とおかったよ。おかを 3つ こえた ところ。",
+                  "reply": {
+                    "en": "Over three hills? Every day? Wow!",
+                    "ja": "おかを 3つも？ まいにち？ すごい！"
+                  }
+                },
+                {
+                  "en": "It was tiny. There were only ten kids!",
+                  "ja": "とても ちいさかったよ。こどもは 10にん だけ！",
+                  "reply": {
+                    "en": "Only ten kids! You all knew each other.",
+                    "ja": "10にん だけ！ みんな なかよし だったんですね。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's switch back! I'm Grandma Rowan again. It was fun to share my old stories with you, dear.",
+            "ja": "また こうたい！ ぼくは また ローワンおばあさん。むかしの はなしを きいて もらえて たのしかったよ。"
+          }
         }
       },
       "recap": {
@@ -12109,12 +15460,165 @@
         ],
         "aiTask": {
           "goalJa": "リコが ブラムさんの やくを するよ。ブラムさんは 村の 新聞の へんしゅう長。いっしょに ローワンおばあさんの インタビュー記事を 書こう。'～,' she told me. の かたちで ことばを 引用しよう。ブラムさんが「Why is that quote important?」と きいたら りゆうを いおう。見出しの アイデアに「Hmm, I'm not sure.」と いったら べつの 案を 出そう。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm Mr. Bram, the editor of the village newspaper. Welcome to the Heatherbrook Village News! I hear you interviewed Grandma Rowan. Which of her words should we put in our article, and why?",
+          "starterEn": "Let's pretend I'm Mr. Bram, the editor of the village newspaper. Our article about Grandma Rowan needs a strong quote. Which quote should we use?",
           "targetExpressions": [
             "'I never gave up,' she told me.",
             "Which quote should we use? ― Let's use the one about her exam.",
             "What's a good headline? ― How about From Lambs to Legends?"
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Mr. Bram, the editor of the village newspaper. Our article about Grandma Rowan needs a strong quote. Which quote should we use?",
+                "ja": "わたしは むらの しんぶんの へんしゅうちょう、ブラムさんって ことに しよう。ローワンおばあさんの きじには つよい いんようが ひつようだ。どの ことばを つかおうか？"
+              },
+              "answers": [
+                {
+                  "en": "Let's use the one about her exam.",
+                  "ja": "しけんの ときの ことばを つかおう。",
+                  "reply": {
+                    "en": "Good choice. She failed, but she tried again.",
+                    "ja": "いい えらびかた だ。おちたけど、もう いちど がんばったんだね。"
+                  }
+                },
+                {
+                  "en": "Let's use the one about her long walk to school.",
+                  "ja": "がっこうまでの ながい みちの ことばを つかおう。",
+                  "reply": {
+                    "en": "That one is fun, too. But the exam one is stronger. Let's use that!",
+                    "ja": "それも おもしろいね。でも しけんの ことばの ほうが つよい。そっちを つかおう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How should we write her words in the article?",
+                "ja": "きじには おばあさんの ことばを どう かこうか？"
+              },
+              "answers": [
+                {
+                  "en": "'I never gave up,' she told me.",
+                  "ja": "「わたしは けっして あきらめなかった」と おばあさんは わたしに いった。",
+                  "reply": {
+                    "en": "Perfect! Those quotation marks make it strong.",
+                    "ja": "かんぺき！ いんようふで つよく なるね。"
+                  }
+                },
+                {
+                  "en": "We can put her words inside quotation marks.",
+                  "ja": "おばあさんの ことばを いんようふの なかに いれれば いいよ。",
+                  "reply": {
+                    "en": "Right. Her own words are the strongest.",
+                    "ja": "そのとおり。ほんにんの ことばが いちばん つよい。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why is that quote important?",
+                "ja": "どうして その いんようが だいじ なんだい？"
+              },
+              "answers": [
+                {
+                  "en": "Because it shows how strong she is.",
+                  "ja": "おばあさんが どれだけ つよいか わかるから。",
+                  "reply": {
+                    "en": "Yes. Readers will feel that.",
+                    "ja": "そうだね。よむ ひとにも つたわるよ。"
+                  }
+                },
+                {
+                  "en": "I think it can help kids keep trying.",
+                  "ja": "こどもたちが がんばりつづける たすけに なると おもう。",
+                  "reply": {
+                    "en": "That's a wonderful point.",
+                    "ja": "すばらしい ところに きが ついたね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now we need a headline. How about Grandma Rowan, Queen of the Sheep?",
+                "ja": "こんどは みだしが ひつようだ。「ひつじの じょおう ローワンおばあさん」は どう かな？"
+              },
+              "answers": [
+                {
+                  "en": "That's funny, but it's a bit too silly.",
+                  "ja": "おもしろいけど、ちょっと ふざけすぎ かな。",
+                  "reply": {
+                    "en": "Ha ha! Maybe you're right.",
+                    "ja": "あはは！ そうかも しれないね。"
+                  }
+                },
+                {
+                  "en": "Ha ha! I like it, but let's think of another one.",
+                  "ja": "あはは！ すきだけど、ほかのも かんがえよう。",
+                  "reply": {
+                    "en": "OK. Let's keep thinking.",
+                    "ja": "わかった。もっと かんがえよう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're the editor, and I'm the writer. Ask me a question about the article!",
+                "ja": "こんどは こうたい！ きみが へんしゅうちょうで、わたしが きしゃ。きじに ついて しつもん して！"
+              },
+              "answers": [
+                {
+                  "en": "Which quote should we use?",
+                  "ja": "どの ことばを つかう？",
+                  "reply": {
+                    "en": "The one about her exam! It's so strong.",
+                    "ja": "しけんの ときの ことば！ とても つよいもの。"
+                  }
+                },
+                {
+                  "en": "What's a good headline?",
+                  "ja": "いい みだしは なに？",
+                  "reply": {
+                    "en": "I'm not sure yet. Let's think of one together!",
+                    "ja": "まだ わからない。いっしょに かんがえよう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! I'm Mr. Bram again. Do you have a headline idea?",
+                "ja": "また こうたい！ わたしは また ブラムさん。みだしの アイデアは あるかい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes! How about From Lambs to Legends?",
+                  "ja": "うん！「こひつじから でんせつへ」は どう？",
+                  "reply": {
+                    "en": "From Lambs to Legends! That's catchy.",
+                    "ja": "「こひつじから でんせつへ」！ おぼえやすいね。"
+                  }
+                },
+                {
+                  "en": "Yes. How about The Girl Who Never Gave Up?",
+                  "ja": "うん。「あきらめなかった おんなのこ」は どう？",
+                  "reply": {
+                    "en": "I like that. It matches the quote.",
+                    "ja": "いいね。いんようと ぴったり だ。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Great work! Our article is ready for the village newspaper.",
+            "ja": "よく できた！ むらの しんぶんに のせる きじが できたよ。"
+          }
         }
       },
       "recap": {
@@ -12640,12 +16144,165 @@
         ],
         "aiTask": {
           "goalJa": "キコが ローワンおばあさんの やくを するよ。インタビュー番組の 司会に なろう。Our guest today is ～. で ローワンおばあさんを しょうかいして、質問しよう。おばあさんが こたえたら、How did you feel at that moment? や Why? で もう ひとつ きこう。おばあさんが「Oh, that's a hard question!」と いったら べつの いいかたで きこう。さいごは Please give our guest a big hand! で しめくくろう。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm Grandma Rowan. Oh my, look at all these people! I'm a little nervous, dear, but I'm ready. Please introduce me and ask your first question.",
+          "starterEn": "Let's pretend I'm Grandma Rowan. You're the host of the Interview Show. The microphone is yours. Start the show!",
           "targetExpressions": [
             "Our guest today is Grandma Rowan.",
             "What was it like on rainy days? ― Wet! But I sang songs to keep going.",
             "Please give our guest a big hand! ― Thank you so much!"
           ]
+        },
+        "rolePlay": {
+          "partner": "kiko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Grandma Rowan. You're the host of the Interview Show. The microphone is yours. Start the show!",
+                "ja": "わたしは ローワンおばあさんって ことに しよう。きみは インタビュー ばんぐみの しかいしゃ。マイクは きみの ものよ。ばんぐみを はじめて！"
+              },
+              "answers": [
+                {
+                  "en": "Good evening, everyone! Our guest today is Grandma Rowan.",
+                  "ja": "みなさん、こんばんは！ きょうの ゲストは ローワンおばあさん です。",
+                  "reply": {
+                    "en": "Oh my, what a big crowd! Hello, everyone!",
+                    "ja": "おやまあ、たくさんの ひと！ みなさん、こんばんは！"
+                  }
+                },
+                {
+                  "en": "Welcome to the Interview Show! Please meet our special guest.",
+                  "ja": "インタビュー ばんぐみへ ようこそ！ とくべつな ゲストを ごしょうかい します。",
+                  "reply": {
+                    "en": "Oh my, hello! I'm so happy to be here.",
+                    "ja": "おやまあ、こんばんは！ よんで もらえて うれしいよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Go ahead, dear. Ask me your first question!",
+                "ja": "さあ、どうぞ。さいしょの しつもんを して！"
+              },
+              "answers": [
+                {
+                  "en": "What was it like on rainy days?",
+                  "ja": "あめの ひは どう でしたか？",
+                  "reply": {
+                    "en": "Wet! Very wet! I sang songs on the way.",
+                    "ja": "びしょぬれ！ とっても びしょぬれ！ みちで うたを うたったよ。"
+                  }
+                },
+                {
+                  "en": "What was your childhood like?",
+                  "ja": "こどもの ころは どう でしたか？",
+                  "reply": {
+                    "en": "I grew up right here, with sheep and an old pony.",
+                    "ja": "この ばしょで そだったんだよ。ひつじと としとった ポニーと いっしょに。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Oh, those were happy days. Ask me a follow-up question!",
+                "ja": "ああ、たのしい まいにち だったよ。もう ひとつ ふかい しつもんを して！"
+              },
+              "answers": [
+                {
+                  "en": "How did you feel when you passed the exam?",
+                  "ja": "しけんに ごうかく した とき、どんな きもち でしたか？",
+                  "reply": {
+                    "en": "I was over the moon! I ran all the way home.",
+                    "ja": "てんにも のぼる きもち だったよ！ いえまで ずっと はしって かえったんだ。"
+                  }
+                },
+                {
+                  "en": "Who helped you when things were hard?",
+                  "ja": "たいへんな とき、だれが たすけて くれましたか？",
+                  "reply": {
+                    "en": "My friends. I was never alone.",
+                    "ja": "ともだち だよ。ひとりぼっちに なった ことは なかったね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "The show is almost over. How will you end it?",
+                "ja": "ばんぐみは もう すぐ おわりよ。どう やって しめくくる？"
+              },
+              "answers": [
+                {
+                  "en": "Please give our guest a big hand!",
+                  "ja": "ゲストに おおきな はくしゅを おねがい します！",
+                  "reply": {
+                    "en": "Oh my, listen to that clapping!",
+                    "ja": "おやまあ、すごい はくしゅ！"
+                  }
+                },
+                {
+                  "en": "Thank you for coming, Grandma Rowan!",
+                  "ja": "きて くれて ありがとう、ローワンおばあさん！",
+                  "reply": {
+                    "en": "It was my pleasure, dear.",
+                    "ja": "こちらこそ、たのしかったよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Grandma Rowan, and I'm the host. Tell us, what was it like on rainy days?",
+                "ja": "こんどは こうたい！ きみが ローワンおばあさんで、わたしが しかいしゃ。おしえて ください。あめの ひは どう でしたか？"
+              },
+              "answers": [
+                {
+                  "en": "Wet! But I sang songs to keep going.",
+                  "ja": "びしょぬれ！ でも うたを うたって がんばったよ。",
+                  "reply": {
+                    "en": "Singing in the rain! How lovely.",
+                    "ja": "あめの なかで うた！ すてき ですね。"
+                  }
+                },
+                {
+                  "en": "It was cold and muddy, but I loved the rain.",
+                  "ja": "さむくて どろどろ だったけど、あめは すき だったよ。",
+                  "reply": {
+                    "en": "You loved the rain? How wonderful.",
+                    "ja": "あめが すき だったんですか？ すてき ですね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What a wonderful story! Please give our guest a big hand!",
+                "ja": "すばらしい おはなし でした！ ゲストに おおきな はくしゅを おねがい します！"
+              },
+              "answers": [
+                {
+                  "en": "Thank you so much!",
+                  "ja": "ほんとうに ありがとう！",
+                  "reply": {
+                    "en": "Thank you for being our guest!",
+                    "ja": "ゲストに きて くれて ありがとう ございました！"
+                  }
+                },
+                {
+                  "en": "Oh my, thank you, everyone!",
+                  "ja": "おやまあ、みなさん ありがとう！",
+                  "reply": {
+                    "en": "Everyone loved your stories!",
+                    "ja": "みんな おはなしが だいすき でしたよ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's switch back! I'm Grandma Rowan again. You were a wonderful host, dear!",
+            "ja": "また こうたい！ わたしは また ローワンおばあさん。すばらしい しかい だったよ！"
+          }
         }
       },
       "recap": {
@@ -13165,12 +16822,141 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが ローワンおばあさんの 慣用句クイズの やくを するよ。ローワンおばあさんの 慣用句クイズに こたえよう。It means ～. で いみを いおう。おばあさんが「When do you feel that way?」と きいたら、自分の 場面で その 慣用句を つかって みよう。まちがえても「Good try!」で もう いちど ちょうせん。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm Grandma Rowan. Welcome to the Heart Idiom Quiz! Ding, ding! First question: if your friend is over the moon, how does your friend feel?",
+          "starterEn": "Let's pretend I'm Grandma Rowan. Welcome to my Heart Idiom Quiz! First question. What does feel blue mean?",
           "targetExpressions": [
             "Learning English is a piece of cake now? Not yet!",
             "What does feel blue mean? ― It means feel sad.",
             "Do you have butterflies in your stomach? ― Yes, I'm so nervous!"
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Grandma Rowan. Welcome to my Heart Idiom Quiz! First question. What does feel blue mean?",
+                "ja": "ぼくは ローワンおばあさんって ことに しよう。こころの かんようく クイズへ ようこそ！ だい1もん。feel blue って どういう いみ だい？"
+              },
+              "answers": [
+                {
+                  "en": "It means feel sad.",
+                  "ja": "かなしい きもちに なるって いみ。",
+                  "reply": {
+                    "en": "Correct! Ding, ding!",
+                    "ja": "せいかい！ ピンポーン！"
+                  }
+                },
+                {
+                  "en": "It means feel cold?",
+                  "ja": "さむく かんじるって いみ？",
+                  "reply": {
+                    "en": "Good try! It means feel sad.",
+                    "ja": "おしい！ かなしい きもちに なるって いみ だよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "When do you feel blue?",
+                "ja": "きみは どんな とき かなしく なる？"
+              },
+              "answers": [
+                {
+                  "en": "I feel blue when it rains all day.",
+                  "ja": "いちにちじゅう あめの とき、かなしく なる。",
+                  "reply": {
+                    "en": "Rainy days can be gloomy.",
+                    "ja": "あめの ひは きもちが しずむ ことも あるね。"
+                  }
+                },
+                {
+                  "en": "I feel blue when my friend is away.",
+                  "ja": "ともだちが いない とき、かなしく なる。",
+                  "reply": {
+                    "en": "Missing a friend is hard.",
+                    "ja": "ともだちに あえないのは つらいね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Next question! You have a big test tomorrow. Do you have butterflies in your stomach?",
+                "ja": "つぎの もんだい！ あしたは だいじな テスト。おなかに ちょうちょが いるかい？"
+              },
+              "answers": [
+                {
+                  "en": "Yes, I'm so nervous!",
+                  "ja": "うん、すごく どきどき してる！",
+                  "reply": {
+                    "en": "Correct! That's what it means.",
+                    "ja": "せいかい！ そういう いみ だよ。"
+                  }
+                },
+                {
+                  "en": "No, I feel calm. I studied a lot.",
+                  "ja": "ううん、おちついてる。たくさん べんきょう したから。",
+                  "reply": {
+                    "en": "Ho ho! You're well prepared.",
+                    "ja": "ほっほっ！ じゅんび ばんたん だね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Here's a tricky one. Is learning English a piece of cake now?",
+                "ja": "むずかしい もんだい だよ。えいごの べんきょうは もう かんたん かい？"
+              },
+              "answers": [
+                {
+                  "en": "Learning English is a piece of cake now? Not yet!",
+                  "ja": "えいごは もう かんたん？ まだまだ！",
+                  "reply": {
+                    "en": "Ha ha! But you're getting better every day.",
+                    "ja": "あはは！ でも まいにち じょうずに なって いるよ。"
+                  }
+                },
+                {
+                  "en": "Not yet, but it's getting easier.",
+                  "ja": "まだ だけど、だんだん かんたんに なって きた。",
+                  "reply": {
+                    "en": "That's the spirit!",
+                    "ja": "その ちょうし！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Grandma Rowan, and I'm the player. Quiz me!",
+                "ja": "こんどは こうたい！ きみが ローワンおばあさんで、ぼくが かいとうしゃ。クイズを だして！"
+              },
+              "answers": [
+                {
+                  "en": "What does feel blue mean?",
+                  "ja": "feel blue って どういう いみ？",
+                  "reply": {
+                    "en": "Ding! It means feel sad.",
+                    "ja": "ピンポン！ かなしい きもちに なるって いみ！"
+                  }
+                },
+                {
+                  "en": "Do you have butterflies in your stomach?",
+                  "ja": "おなかに ちょうちょが いる？",
+                  "reply": {
+                    "en": "Yes! I always do before a quiz!",
+                    "ja": "うん！ クイズの まえは いつも そう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's switch back! I'm Grandma Rowan again. Have a scone, dear. You earned it!",
+            "ja": "また こうたい！ ぼくは また ローワンおばあさん。スコーンを おたべ。よく がんばったね！"
+          }
         }
       },
       "recap": {
@@ -13685,12 +17471,165 @@
         ],
         "aiTask": {
           "goalJa": "ハルが パフの やくを するよ。パフと いっしょに、だいじな 人への 手紙を 考えよう（ほんとうの なまえや じゅうしょは いわなくて いいよ。my friend や my grandma で だいじょうぶ）。I wanted to tell you how much you mean to me. を つかおう。パフが「Why is this person special to you?」と きいたら りゆうを くわしく いおう。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm Puff. How are you really feeling? We can write a letter together! Think of someone special, like a friend or someone in your family. What would you like to tell them?",
+          "starterEn": "Let's pretend I'm Puff. Here's some writing paper and an envelope. Who is your letter for?",
           "targetExpressions": [
             "I wanted to tell you how much you mean to me.",
             "Who are you writing to? ― My friend who moved away.",
             "Please write back soon! ― I promise I will."
           ]
+        },
+        "rolePlay": {
+          "partner": "haru",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Puff. Here's some writing paper and an envelope. Who is your letter for?",
+                "ja": "ぼくは パフって ことに しよう。びんせんと ふうとう だよ。だれに てがみを かくの？"
+              },
+              "answers": [
+                {
+                  "en": "My friend who moved away.",
+                  "ja": "ひっこした ともだち。",
+                  "reply": {
+                    "en": "Oh, you must miss your friend.",
+                    "ja": "ああ、その ともだちに あいたい だろうね。"
+                  }
+                },
+                {
+                  "en": "My grandma. She lives far away.",
+                  "ja": "おばあちゃん。とおくに すんでるの。",
+                  "reply": {
+                    "en": "Oh, you must miss her.",
+                    "ja": "ああ、あいたい だろうね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why is this person special to you?",
+                "ja": "その ひとは どうして きみに とって とくべつ なの？"
+              },
+              "answers": [
+                {
+                  "en": "Because we always laughed together.",
+                  "ja": "いつも いっしょに わらって いたから。",
+                  "reply": {
+                    "en": "Laughing together makes a strong bond.",
+                    "ja": "いっしょに わらうと きずなが つよく なるね。"
+                  }
+                },
+                {
+                  "en": "Because I can tell this person anything.",
+                  "ja": "なんでも はなせる ひと だから。",
+                  "reply": {
+                    "en": "That's a very special person.",
+                    "ja": "とても とくべつな ひと だね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What do you want to say in your letter?",
+                "ja": "てがみで なんて いいたい？"
+              },
+              "answers": [
+                {
+                  "en": "I wanted to tell you how much you mean to me.",
+                  "ja": "あなたが どれだけ たいせつか つたえたかったの。",
+                  "reply": {
+                    "en": "That's beautiful. Those words come from the heart.",
+                    "ja": "すてきだね。こころからの ことば だね。"
+                  }
+                },
+                {
+                  "en": "I want to say thank you for everything.",
+                  "ja": "いろいろ ありがとうって いいたい。",
+                  "reply": {
+                    "en": "A thank-you letter! So sweet.",
+                    "ja": "ありがとうの てがみ！ すてきだね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How do you want to end your letter?",
+                "ja": "てがみの さいごは どう する？"
+              },
+              "answers": [
+                {
+                  "en": "Please write back soon!",
+                  "ja": "すぐに おへんじ ちょうだいね！",
+                  "reply": {
+                    "en": "Great ending! Now they'll want to write back.",
+                    "ja": "いい おわりかた！ きっと へんじを かきたく なるよ。"
+                  }
+                },
+                {
+                  "en": "I miss you. Let's meet again someday!",
+                  "ja": "あいたいな。いつか また あおうね！",
+                  "reply": {
+                    "en": "Warm words to end with.",
+                    "ja": "あたたかい しめくくり だね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Puff, and I'm writing a letter. Ask me about it!",
+                "ja": "こんどは こうたい！ きみが パフで、ぼくが てがみを かいて いる ひと。きいて みて！"
+              },
+              "answers": [
+                {
+                  "en": "Who are you writing to?",
+                  "ja": "だれに かいて いるの？",
+                  "reply": {
+                    "en": "My grandpa. He taught me to fish.",
+                    "ja": "おじいちゃん。つりを おしえて くれたんだ。"
+                  }
+                },
+                {
+                  "en": "What do you want to say?",
+                  "ja": "なんて いいたいの？",
+                  "reply": {
+                    "en": "Thank you for everything!",
+                    "ja": "いろいろ ありがとう！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! I'm Puff again. Imagine a letter comes back. It says, Please write back soon! What will you say?",
+                "ja": "また こうたい！ ぼくは また パフ。へんじが きたと そうぞう してね。「すぐに おへんじ ちょうだいね！」って かいて あるよ。なんて こたえる？"
+              },
+              "answers": [
+                {
+                  "en": "I promise I will.",
+                  "ja": "かならず かくよ。やくそく する。",
+                  "reply": {
+                    "en": "A promise! That's so sweet.",
+                    "ja": "やくそく！ すてきだね。"
+                  }
+                },
+                {
+                  "en": "I'll write back right away!",
+                  "ja": "すぐに へんじを かくよ！",
+                  "reply": {
+                    "en": "Right away! They'll be so happy.",
+                    "ja": "すぐに！ きっと よろこぶよ。"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Your letter will make someone smile. Let's mail it tomorrow!",
+            "ja": "きみの てがみで だれかが にっこり するよ。あした だしに いこう！"
+          }
         }
       },
       "recap": {
@@ -14209,12 +18148,165 @@
         ],
         "aiTask": {
           "goalJa": "リコが 村の 人の やくを するよ。やさしさの リレーを しよう。村の 人に やさしい ひとことを いったり、てつだいを もうしでたり しよう。リコが「Why are you so kind to me?」と きいたら りゆうを いおう。リコが「Thank you!」と いったら Pass it on! と いって つないで もらおう。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm a farmer from the village. Oh, hello there! I've been carrying these heavy baskets of apples all morning, and I'm a little tired. What brings you to the village green today?",
+          "starterEn": "Let's pretend I'm the baker in the village. Oh dear, I dropped all my bread rolls!",
           "targetExpressions": [
             "One kind word can change someone's day.",
             "Thank you for your help! ― You're welcome. Pass it on!",
             "Do you want to play? ― Really? Yes, please!"
           ]
+        },
+        "rolePlay": {
+          "partner": "riko",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm the baker in the village. Oh dear, I dropped all my bread rolls!",
+                "ja": "わたしは むらの パンやさんって ことに しよう。たいへん、ロールパンを ぜんぶ おとしちゃった！"
+              },
+              "answers": [
+                {
+                  "en": "Let me help you pick them up!",
+                  "ja": "ひろうのを てつだうね！",
+                  "reply": {
+                    "en": "Oh, you're so kind!",
+                    "ja": "まあ、なんて やさしいの！"
+                  }
+                },
+                {
+                  "en": "Are you OK? I'll help you.",
+                  "ja": "だいじょうぶ？ てつだうよ。",
+                  "reply": {
+                    "en": "Oh, what a kind kid!",
+                    "ja": "まあ、やさしい こね！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Thank you for your help!",
+                "ja": "てつだって くれて ありがとう！"
+              },
+              "answers": [
+                {
+                  "en": "You're welcome. Pass it on!",
+                  "ja": "どういたしまして。つぎの ひとにも つないでね！",
+                  "reply": {
+                    "en": "Pass it on? I'll be kind to someone, too!",
+                    "ja": "つないで？ わたしも だれかに やさしく するわね！"
+                  }
+                },
+                {
+                  "en": "No problem! I'm happy to help.",
+                  "ja": "どう いたしまして！ てつだえて うれしい。",
+                  "reply": {
+                    "en": "You made my morning!",
+                    "ja": "おかげで すてきな あさに なったわ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why are you so kind to me?",
+                "ja": "どうして そんなに やさしく して くれるの？"
+              },
+              "answers": [
+                {
+                  "en": "Because one kind word can change someone's day.",
+                  "ja": "やさしい ひとことで だれかの いちにちが かわるから。",
+                  "reply": {
+                    "en": "That's so true.",
+                    "ja": "ほんとうに そうね。"
+                  }
+                },
+                {
+                  "en": "Because I like helping people.",
+                  "ja": "ひとを たすけるのが すき だから。",
+                  "reply": {
+                    "en": "The village needs more people like you.",
+                    "ja": "むらには きみ みたいな ひとが もっと ひつようね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're the baker, and I'm a kid passing by. Here, I picked up all your rolls!",
+                "ja": "こんどは こうたい！ きみが パンやさんで、わたしが とおりかかった こ。はい、ロールパンを ぜんぶ ひろったよ！"
+              },
+              "answers": [
+                {
+                  "en": "Thank you for your help!",
+                  "ja": "てつだって くれて ありがとう！",
+                  "reply": {
+                    "en": "You're welcome. Pass it on!",
+                    "ja": "どういたしまして。つぎの ひとにも つないでね！"
+                  }
+                },
+                {
+                  "en": "Wow, thanks! You're so kind.",
+                  "ja": "わあ、ありがとう！ やさしいね。",
+                  "reply": {
+                    "en": "It was nothing. I'm glad I could help.",
+                    "ja": "なんでも ないよ。てつだえて よかった。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now you're you again, and I'm a shy kid on the buddy bench. I'm sitting here all alone. Say hi!",
+                "ja": "こんどは きみは きみに もどって、わたしが なかよし ベンチの はずかしがりの こ。ひとりで すわって いるの。こえを かけて！"
+              },
+              "answers": [
+                {
+                  "en": "Hi! Do you want to play?",
+                  "ja": "やあ！ いっしょに あそばない？",
+                  "reply": {
+                    "en": "Really? I'd love to!",
+                    "ja": "ほんとう？ あそびたい！"
+                  }
+                },
+                {
+                  "en": "Hi! Can I sit with you?",
+                  "ja": "やあ！ となりに すわっても いい？",
+                  "reply": {
+                    "en": "Sure! I'd like that.",
+                    "ja": "うん！ うれしい。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're the shy kid, and I'm a friendly kid. Let's play together!",
+                "ja": "こんどは こうたい！ きみが はずかしがりの こで、わたしが げんきな こ。いっしょに あそぼう！"
+              },
+              "answers": [
+                {
+                  "en": "Really? Yes, please!",
+                  "ja": "ほんとう？ うん、あそびたい！",
+                  "reply": {
+                    "en": "Yay! Come on, let's go!",
+                    "ja": "やった！ さあ、いこう！"
+                  }
+                },
+                {
+                  "en": "Thank you! I was feeling lonely.",
+                  "ja": "ありがとう！ さびしかったの。",
+                  "reply": {
+                    "en": "Not anymore! Come on!",
+                    "ja": "もう だいじょうぶ！ いこう！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's switch back! I'm the shy kid again. You made my day! Let's keep the kindness chain going!",
+            "ja": "また こうたい！ わたしは また はずかしがりの こ。おかげで すてきな いちにちに なった！ やさしさの リレーを つづけよう！"
+          }
         }
       },
       "recap": {
@@ -14733,12 +18825,173 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと さよならの さんぽを しよう。ワールド38 で いちばん すきな 場面を りゆうと いっしょに 話そう。ビリモが「I'm going to miss everyone.」と いったら That must be hard for you. で 気持ちに よりそおう。ビリモが「What was your favorite moment? Why?」と きいたら りゆうも いおう。6 かい いじょう やりとり しよう",
-          "starterEn": "Look, there's the village hall and the buddy bench. Haru, Riko and Kiko are walking way ahead of us! I can't believe this is our last walk! What was your favorite moment in the highlands, and why?",
+          "starterEn": "This is our last walk in the highlands. What was your favorite moment? Why?",
           "targetExpressions": [
             "That must be hard for you. I should have noticed sooner.",
             "What was your favorite moment? ― The welcome party, because I played my flute again.",
             "Is everything OK? ― Not really. I'm going to miss Biscuit."
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "This is our last walk in the highlands. What was your favorite moment? Why?",
+                "ja": "こうげんで さいごの さんぽ だね。いちばん すきだった ばめんは？ どうして？"
+              },
+              "answers": [
+                {
+                  "en": "When the fog cleared, because my friends made up.",
+                  "ja": "きりが はれた とき。ともだちが なかなおり したから。",
+                  "reply": {
+                    "en": "That was a sunny moment.",
+                    "ja": "あれは あかるい しゅんかん だったね。"
+                  }
+                },
+                {
+                  "en": "The pancake breakfast, because Grandma Rowan was so kind.",
+                  "ja": "パンケーキの あさごはん。ローワンおばあさんが とても やさしかったから。",
+                  "reply": {
+                    "en": "Yum! Those pancakes were the best.",
+                    "ja": "おいしかった！ あの パンケーキは さいこう だったね。"
+                  }
+                },
+                {
+                  "en": "The buddy bench, because Finn found a friend.",
+                  "ja": "なかよし ベンチ。フィンに ともだちが できたから。",
+                  "reply": {
+                    "en": "That made my heart warm.",
+                    "ja": "こころが あたたかく なったよ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Those were great times. Ask me about mine!",
+                "ja": "どれも すてきな じかん だったね。ぼくのも きいて！"
+              },
+              "answers": [
+                {
+                  "en": "What was your favorite moment?",
+                  "ja": "いちばん すきだった ばめんは？",
+                  "reply": {
+                    "en": "Playing with Biscuit every morning!",
+                    "ja": "まいあさ ビスケットと あそんだ こと！"
+                  }
+                },
+                {
+                  "en": "What will you remember most?",
+                  "ja": "いちばん おぼえて いそうな ことは？",
+                  "reply": {
+                    "en": "Biscuit's big brown eyes.",
+                    "ja": "ビスケットの おおきな ちゃいろい め。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "I'm a little quiet today. Can you tell?",
+                "ja": "きょうの ぼく、ちょっと しずか でしょ。わかる？"
+              },
+              "answers": [
+                {
+                  "en": "Yes. Is everything OK?",
+                  "ja": "うん。だいじょうぶ？",
+                  "reply": {
+                    "en": "Not really. I'm going to miss Biscuit so much.",
+                    "ja": "あんまり。ビスケットと わかれるのが すごく さみしいんだ。"
+                  }
+                },
+                {
+                  "en": "Yes. You look a little sad.",
+                  "ja": "うん。ちょっと さみしそう。",
+                  "reply": {
+                    "en": "I am. I'm going to miss Biscuit.",
+                    "ja": "そうなんだ。ビスケットと わかれるのが さみしいんだ。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "He's my best dog friend!",
+                "ja": "ビスケットは ぼくの いちばんの いぬの ともだち なんだ！"
+              },
+              "answers": [
+                {
+                  "en": "That must be hard for you. I should have noticed sooner.",
+                  "ja": "それは つらいね。もっと はやく きづけば よかった。",
+                  "reply": {
+                    "en": "Thanks. I feel better now that I've said it.",
+                    "ja": "ありがとう。いったら らくに なったよ。"
+                  }
+                },
+                {
+                  "en": "I'm sorry. You two are best friends.",
+                  "ja": "さみしいね。ふたりは なかよし だもんね。",
+                  "reply": {
+                    "en": "Thanks for understanding.",
+                    "ja": "わかって くれて ありがとう。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're the quiet one, and I'm your friend. You look sad. Is everything OK?",
+                "ja": "こんどは こうたい！ きみが しずかな ひとで、ぼくが ともだち。さみしそう だね。だいじょうぶ？"
+              },
+              "answers": [
+                {
+                  "en": "Not really. I'm going to miss Biscuit.",
+                  "ja": "あんまり。ビスケットと わかれるのが さみしいの。",
+                  "reply": {
+                    "en": "Oh, I understand. He's so sweet.",
+                    "ja": "ああ、わかるよ。かわいい もんね。"
+                  }
+                },
+                {
+                  "en": "Not really. I'll miss everyone here.",
+                  "ja": "あんまり。ここの みんなと わかれるのが さみしいの。",
+                  "reply": {
+                    "en": "Oh, I understand. Everyone here is so nice.",
+                    "ja": "ああ、わかるよ。ここの みんなは やさしい もんね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Let's switch back! I'm Birimo again. Now pretend you played the flute at the party. What was your favorite moment?",
+                "ja": "また こうたい！ ぼくは また ビリモ。こんどは きみが パーティーで フルートを ふいた ことに してね。いちばん すきだった ばめんは？"
+              },
+              "answers": [
+                {
+                  "en": "The welcome party, because I played my flute again.",
+                  "ja": "かんげいかい。もう いちど フルートを ふいたから。",
+                  "reply": {
+                    "en": "You were so brave that night!",
+                    "ja": "あの よるの きみは ゆうかん だったよ！"
+                  }
+                },
+                {
+                  "en": "The moment everyone danced to my tune!",
+                  "ja": "みんなが わたしの きょくで おどった しゅんかん！",
+                  "reply": {
+                    "en": "Even Biscuit was dancing!",
+                    "ja": "ビスケットまで おどって いたよ！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "What a wonderful trip. The whole sky is clear! Let's take one last picture with Biscuit!",
+            "ja": "すてきな たび だったね。そらが すっかり はれたよ！ さいごに ビスケットと しゃしんを とろう！"
+          }
         }
       },
       "recap": {
@@ -15249,12 +19502,165 @@
         ],
         "aiTask": {
           "goalJa": "ビリモが パフの やくを するよ。パフと ハートの丘の フェスティバルで ワールド38 を ふりかえろう。気持ちの ことば・きく こと・あやまる こと・せっとく・インタビューの なかから、いちばん だいじだと 思う ことを りゆうと いっしょに 話そう。パフが「How are you really feeling?」と きいたら 気持ちを くわしく いおう。パフが「Why?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm Puff. Welcome to the Heart Festival! The whole village is here, and the Great Rainbow is waiting. What did you learn in the Highlands of the Heart?",
+          "starterEn": "Let's pretend I'm Puff. Welcome to the Heart Festival on Heart Hill! Who wants to share what they learned?",
           "targetExpressions": [
             "Words can heal hearts.",
             "Who wants to share what they learned? ― I do! I learned to say sorry.",
             "Look! The purple stripe is back! ― The rainbow is complete!"
           ]
+        },
+        "rolePlay": {
+          "partner": "birimo",
+          "turns": [
+            {
+              "partner": {
+                "en": "Let's pretend I'm Puff. Welcome to the Heart Festival on Heart Hill! Who wants to share what they learned?",
+                "ja": "ぼくは パフって ことに しよう。ハートの おかの こころの フェスティバルへ ようこそ！ まなんだ ことを はなしたい ひとは？"
+              },
+              "answers": [
+                {
+                  "en": "I do! I learned to say sorry.",
+                  "ja": "はい！ わたしは あやまる ことを まなんだよ。",
+                  "reply": {
+                    "en": "Saying sorry takes courage.",
+                    "ja": "あやまるには ゆうきが いるよね。"
+                  }
+                },
+                {
+                  "en": "I do! I learned to listen first.",
+                  "ja": "はい！ わたしは まず きく ことを まなんだよ。",
+                  "reply": {
+                    "en": "Listening first is a gift.",
+                    "ja": "まず きくって すてきな ことだね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Why is that important?",
+                "ja": "どうして それが だいじ なの？"
+              },
+              "answers": [
+                {
+                  "en": "Because it helps friends make up.",
+                  "ja": "ともだちと なかなおり できるから。",
+                  "reply": {
+                    "en": "Yes. It cleared the fog, too!",
+                    "ja": "そう。きりも はれたもんね！"
+                  }
+                },
+                {
+                  "en": "I think it helps people feel understood.",
+                  "ja": "わかって もらえたって かんじられるから だと おもう。",
+                  "reply": {
+                    "en": "Feeling understood makes hearts warm.",
+                    "ja": "わかって もらえると こころが あたたかく なるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "What's the most important thing you learned here?",
+                "ja": "ここで まなんだ いちばん だいじな ことは なに？"
+              },
+              "answers": [
+                {
+                  "en": "Words can heal hearts.",
+                  "ja": "ことばは こころを いやせる。",
+                  "reply": {
+                    "en": "Yes! Kind words are like sunshine.",
+                    "ja": "そう！ やさしい ことばは おひさま みたいだね。"
+                  }
+                },
+                {
+                  "en": "I think listening is the most important.",
+                  "ja": "きく ことが いちばん だいじだと おもう。",
+                  "reply": {
+                    "en": "Good listeners make good friends.",
+                    "ja": "ききじょうずな ひとは いい ともだちに なれるね。"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "How are you really feeling right now?",
+                "ja": "いま、ほんとうは どんな きもち？"
+              },
+              "answers": [
+                {
+                  "en": "I'm happy, but a little sad because we're leaving.",
+                  "ja": "うれしいけど、もう すぐ おわかれ だから ちょっと さみしい。",
+                  "reply": {
+                    "en": "Happy and sad together. That's OK.",
+                    "ja": "うれしいと さみしいが いっしょ。それで いいんだよ。"
+                  }
+                },
+                {
+                  "en": "I'm proud, because we helped bring the colors back.",
+                  "ja": "じまんに おもう。いろを とりもどす てつだいが できたから。",
+                  "reply": {
+                    "en": "You should be proud!",
+                    "ja": "じまんして いいんだよ！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Wait! Look up at the rainbow! What do you see?",
+                "ja": "まって！ にじを みあげて！ なにが みえる？"
+              },
+              "answers": [
+                {
+                  "en": "Look! The purple stripe is back!",
+                  "ja": "みて！ むらさきの しまが もどった！",
+                  "reply": {
+                    "en": "Red, orange, yellow, green, blue and purple!",
+                    "ja": "あか、オレンジ、きいろ、みどり、あお、むらさき！"
+                  }
+                },
+                {
+                  "en": "The rainbow is complete!",
+                  "ja": "にじが かんせい した！",
+                  "reply": {
+                    "en": "Six colors! It's so beautiful!",
+                    "ja": "6しょく！ とても きれい！"
+                  }
+                }
+              ]
+            },
+            {
+              "partner": {
+                "en": "Now let's switch! You're Puff, and I'm a festival guest. Ask everyone the big question!",
+                "ja": "こんどは こうたい！ きみが パフで、ぼくが フェスティバルの おきゃくさん。みんなに だいじな しつもんを して！"
+              },
+              "answers": [
+                {
+                  "en": "Who wants to share what they learned?",
+                  "ja": "まなんだ ことを はなしたい ひとは？",
+                  "reply": {
+                    "en": "I do! I learned that feelings are like weather.",
+                    "ja": "はい！ きもちは てんきに にて いるって まなんだよ。"
+                  }
+                },
+                {
+                  "en": "How are you really feeling?",
+                  "ja": "ほんとうは どんな きもち？",
+                  "reply": {
+                    "en": "I'm over the moon! The rainbow is back!",
+                    "ja": "てんにも のぼる きもち！ にじが もどったから！"
+                  }
+                }
+              ]
+            }
+          ],
+          "closing": {
+            "en": "Let's switch back! I'm Puff again. Look, a huge hall above the clouds! I think a new adventure is calling you!",
+            "ja": "また こうたい！ ぼくは また パフ。みて、くもの うえに おおきな ホールが！ あたらしい ぼうけんが よんで いるみたい！"
+          }
         }
       },
       "recap": {

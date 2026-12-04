@@ -147,6 +147,18 @@ describe("run20: ロールプレイ台本の データ チェック", () => {
     expect(rolePlayDataIssues(845, longer).map((i) => i.kind)).toContain("long-suggestion");
   });
 
+  it("目標の 文の なかの 引用（L1172「We said, Hello! I'm Haru.」）は 名のりと しない。目標の そとで 名のれば みつける", () => {
+    const c = getLesson(1172)!.conversation!;
+    expect(simulateConversation(1172, c)).toEqual([]);
+    const rp = c.rolePlay!;
+    const t0 = rp.turns[0];
+    const claims: LessonConversation = {
+      ...c,
+      rolePlay: { ...rp, turns: [{ ...t0, answers: [{ ...t0.answers[0], en: "Hello! I'm Haru. Nice to meet you." }, ...t0.answers.slice(1)] }, ...rp.turns.slice(1)] },
+    };
+    expect(rolePlayDataIssues(1172, claims).map((i) => i.kind)).toContain("child-told-character-name");
+  });
+
   it("台本の ある レッスンは ぜんぶ 問題 0（データ・シミュレーション）", () => {
     const withRp = LESSONS.filter((l) => l.conversation?.rolePlay);
     expect(withRp.length).toBeGreaterThanOrEqual(660);
