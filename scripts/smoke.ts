@@ -463,14 +463,21 @@ setTimeout(() => {
 async function main() {
   mkdirSync(OUT, { recursive: true });
   console.log(`スモークテスト: ${BASE}`);
-  const browser = await chromium.launch();
+  // run20: PC が 重い ときに ブラウザ（chromium）ごと おちる ことが あった → おちたら たてなおして その 画面から やりなおす（1 回だけ）
+  let browser = await chromium.launch();
+  const live = async () => { if (!browser.isConnected()) { console.log("  （ブラウザが おちたので たてなおした）"); browser = await chromium.launch(); } return browser; };
+  const retryOnCrash = async (fn: (b: Browser) => Promise<unknown>) => {
+    const before = problems.length;
+    try { await fn(await live()); } catch (e) { if (browser.isConnected()) throw e; }
+    if (!browser.isConnected()) { problems.splice(before); await fn(await live()); }
+  };
   try {
-    for (const p of PAGES) await visit(browser, p);
-    await offlineFlow(browser);
-    await teacherFlow(browser);
-    await accountOfflineFlow(browser);
+    for (const p of PAGES) await retryOnCrash((b) => visit(b, p));
+    await retryOnCrash(offlineFlow);
+    await retryOnCrash(teacherFlow);
+    await retryOnCrash(accountOfflineFlow);
   } finally {
-    await browser.close();
+    await browser.close().catch(() => undefined);
   }
   if (problems.length > 0) {
     console.error(`\n✗ ${problems.length} この 問題:`);

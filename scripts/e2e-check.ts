@@ -106,7 +106,21 @@ async function flow(section: string, label: string, page: Page | null, fn: () =>
 interface Tab { ctx: BrowserContext; page: Page; errors: string[]; crashed: () => boolean }
 const ACCOUNT_API = /\/api\/(auth|children|parent)\//;
 
-async function newTab(browser: Browser, opts: { viewport?: { width: number; height: number }; allowAccount503?: boolean; offlineOk?: () => boolean } = {}): Promise<Tab> {
+/** run20: わたされた ブラウザが おちて いたら（PC が 重い・ほかの プロセスに とめられた）かわりの ブラウザを つかう */
+let spareBrowser: Browser | null = null;
+let spareLaunch: Promise<Browser> | null = null;
+async function usableBrowser(b: Browser): Promise<Browser> {
+  if (b.isConnected()) return b;
+  if (spareBrowser?.isConnected()) return spareBrowser;
+  if (!spareLaunch) {
+    sec("build").notes.push("ブラウザが おちたので たてなおした");
+    spareLaunch = chromium.launch().then((x) => { spareBrowser = x; spareLaunch = null; return x; });
+  }
+  return spareLaunch;
+}
+
+async function newTab(browserIn: Browser, opts: { viewport?: { width: number; height: number }; allowAccount503?: boolean; offlineOk?: () => boolean } = {}): Promise<Tab> {
+  const browser = await usableBrowser(browserIn);
   const ctx = await browser.newContext({ viewport: opts.viewport ?? PHONE, locale: "ja-JP", timezoneId: "Asia/Tokyo", acceptDownloads: true });
   ctx.setDefaultTimeout(30_000);
   ctx.setDefaultNavigationTimeout(60_000);
@@ -883,6 +897,7 @@ async function main() {
   } finally {
     await browser.close().catch(() => undefined);
     await worldsBrowser?.close().catch(() => undefined);
+    await spareBrowser?.close().catch(() => undefined);
     stopServer(server);
     server = null;
     await db.$disconnect();
