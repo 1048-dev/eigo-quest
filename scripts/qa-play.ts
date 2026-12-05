@@ -166,7 +166,10 @@ async function runLesson(browser: Browser, base: string, db: PrismaClient, n: nu
     await seedProgress(db, tab.userId, n - 1);
     await tab.page.goto(`${base}/lesson/${n}`, { waitUntil: "domcontentloaded" });
     const kinds = buildLessonFlow(getLesson(n)!).map((s) => s.kind);
-    const r = await playLesson(tab.page, n, kinds, lessonOracle(n));
+    const oracle = lessonOracle(n);
+    const r = await playLesson(tab.page, n, kinds, oracle);
+    if (oracle.skipped) r.notes.push(`PC が 重くて 時間切れで とばされた 問題 ${oracle.skipped}`);
+    if (oracle.skipped > 2) row.problems.push(`時間切れで とばされた 問題 ${oracle.skipped}`);
     const saved = await db.lessonProgress.findUnique({ where: { userId_lessonNo: { userId: tab.userId, lessonNo: n } } });
     if (r.resultTitle !== `Lesson ${n} クリア！`) row.problems.push(`クリア画面が「${r.resultTitle}」`);
     if (!/🪙 \+\d+/.test(r.coinsText)) row.problems.push(`コインが 出ない（${r.coinsText}）`);

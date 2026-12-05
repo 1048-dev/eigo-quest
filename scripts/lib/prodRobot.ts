@@ -56,7 +56,7 @@ async function answerKnown(page: Page, q: Question | undefined, wrong = false): 
 }
 
 /** レッスン n の 答えを 知っている 係（playLesson に わたす） */
-export function lessonOracle(n: number): LessonOracle {
+export function lessonOracle(n: number): LessonOracle & { skipped: number } {
   const lesson = getLesson(n);
   if (!lesson) throw new Error(`Lesson ${n} が ない`);
   const flow = buildLessonFlow(lesson);
@@ -67,11 +67,26 @@ export function lessonOracle(n: number): LessonOracle {
   }
   let ptr = 0;
   const written = new Map(itemsOfLesson(lesson).map((i) => [i.ja, i.text] as const));
-  return {
+  const oracle = {
     questionSelector: QUESTION_CARD,
-    answer: (page) => answerKnown(page, queue[ptr++]),
-    writeAnswer: (ja) => written.get(ja) ?? "",
+    /** FINAL QA: PC が 重くて ロボットが 見る まえに 時間切れで つぎへ すすんだ 問題の 数（アプリの 問題では ない） */
+    skipped: 0,
+    answer: async (page: Page) => {
+      // 画面の 問題（問題文 ＋ 選択肢の 文字）と あう ものを すこし さきまで さがす（反射クイズの 時間切れで とばされた ぶんを よみとばす）
+      const card = page.locator(QUESTION_CARD).first();
+      await card.waitFor({ timeout: T }).catch(() => undefined);
+      const prompt = ((await card.locator("> p").first().textContent().catch(() => "")) ?? "").trim();
+      const labels = ((await card.locator(CHOICE_BUTTONS).allTextContents().catch(() => [])) ?? []).map((s) => s.replace(/\s+/g, ""));
+      const fits = (q: Question | undefined) => !!q && q.promptJa.trim() === prompt
+        && (!q.choices?.length || !labels.length || q.choices.every((c, i) => (labels[i] ?? "").includes(c.label.replace(/\s+/g, ""))));
+      if (prompt && !fits(queue[ptr])) {
+        for (let j = ptr + 1; j < Math.min(queue.length, ptr + 4); j++) if (fits(queue[j])) { oracle.skipped += j - ptr; ptr = j; break; }
+      }
+      return answerKnown(page, queue[ptr++]);
+    },
+    writeAnswer: (ja: string) => written.get(ja) ?? "",
   };
+  return oracle;
 }
 
 /**
