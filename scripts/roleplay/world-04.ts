@@ -60,7 +60,7 @@ export const WORLD_04: LessonRolePlay[] = [
       ["Stop!", "ストップ！", "Right! We stop here.", "そのとおり！ ここで とまるよ。"],
     ]),
     T("OK, let's go! What else do you see?", "よし、いこう！ ほかに なにが みえる？", [
-      ["I see a station.", "えきが みえる。", "The ropeway station! Let's go!", "ロープウェイの えきだ！ いこう！"],
+      ["I see a station.", "えきが みえる。", "The cable car station! Let's go!", "ロープウェイの えきだ！ いこう！"],
       ["I see a shop.", "おみせが みえる。", "A candy shop! Yum!", "おかしやさんだ！ おいしそう！"],
     ]),
   ], ["You can read the signs! Cool!", "かんばんが よめるね！ すごい！"]),
@@ -189,7 +189,7 @@ export const WORLD_04: LessonRolePlay[] = [
     ]),
     T("Glue it on. Who is the card for?", "のりで はって。だれへの カード？", [
       ["It's for Ms. Emma.", "エマせんせいへ。", "Great idea! She's so nice!", "いいね！ エマせんせい、やさしいもんね！"],
-      ["It's for the school nurse.", "ほけんの せんせいへ。", "Nice! She helps us a lot!", "いいね！ いつも たすけて くれるね！"],
+      ["It's for the school nurse.", "ほけんの せんせいへ。", "Nice! The nurse helps us a lot!", "いいね！ いつも たすけて くれるね！"],
     ]),
     T("Look! Here she comes. Give her the card!", "みて！ せんせいが きたよ。カードを わたして！", [
       ["This is for you. It's a thank-you card.", "これ、どうぞ。ありがとうカードです。", "Look! She's smiling!", "みて！ にこにこ してる！"],
@@ -212,7 +212,7 @@ export const WORLD_04: LessonRolePlay[] = [
       ["It's a spider!", "クモ！", "No! It's a crab! Look!", "ちがう！ カニだよ！ ほら！"],
       ["I don't know.", "わからない。", "It's a crab! Look!", "カニだよ！ ほら！"],
     ]),
-    T("Now look! What's this? It's soft and small.", "こんどは みて！ これ なあに？ やわらかくて ちいさいよ。", [
+    T("Now touch this! What's this? It's soft and small.", "こんどは これを さわって！ これ なあに？ やわらかくて ちいさいよ。", [
       ["It's a mouse!", "ねずみ！", "Yes! A little toy mouse!", "あたり！ ちいさな ねずみの おもちゃ！"],
       ["It's a ball!", "ボール！", "No! It's a toy mouse! Squeak!", "ちがう！ ねずみの おもちゃ！ チュー！"],
     ]),
@@ -498,7 +498,7 @@ export const WORLD_04: LessonRolePlay[] = [
       ["This is my treasure. It's a rock.", "これが たからもの。いしだよ。", "A cool rock!", "かっこいい いし！"],
       ["This is my treasure. It's a 〇〇.", "これが たからもの。〇〇 だよ。", "Wow! Nice treasure!", "わあ！ すてきな たからもの！"],
     ]),
-    T("Look! Here's my other treasure. What's this?", "みて！ ぼくの もう ひとつの たからもの。これ なあに？", [
+    T("Look! Here's Kiko's treasure. What's this?", "みて！ キコの たからもの。これ なあに？", [
       ["It's a rock!", "いし！", "Yes! A heart rock!", "そう！ ハートの いし！"],
       ["It's a heart!", "ハート！", "Yes! It's a heart rock!", "そう！ ハートの いしだよ！"],
     ]),

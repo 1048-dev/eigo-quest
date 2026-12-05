@@ -99,7 +99,7 @@
           "emoji": "🅰️"
         }
       ],
-      "teacherScript": "Hello! ワールド4 なぞなぞ山へ ようこそ！きょうは アルファベットの 大文字。ABCの うたを うたいながら A から M まで みてみよう。「What letter is this?」と きかれたら「It's A.」だよ。",
+      "teacherScript": "Hello! ワールド4 なぞなぞやまへ ようこそ！きょうは アルファベットの おおもじ。ABCの うたを うたいながら A から M まで みてみよう。「What letter is this?」と きかれたら「It's A.」だよ。",
       "conversation": {
         "scene": "A big stone gate with letters at the foot of Riddle Mountain",
         "sceneJa": "なぞなぞやまの ふもと、もじが ほってある いしの もん",
@@ -257,7 +257,7 @@
           {
             "kind": "greet",
             "lang": "mix",
-            "say": "Hello, everyone! Welcome to Riddle Mountain! ワールド4 なぞなぞ山へ ようこそ！ おおきな いしの もんが あるよ。よく みると、もじが ほってある！",
+            "say": "Hello, everyone! Welcome to Riddle Mountain! ワールド4 なぞなぞやまへ ようこそ！ おおきな いしの もんが あるよ。よく みると、もじが ほってある！",
             "subtitleJa": "みんな、こんにちは！ ワールド4 なぞなぞやまへ ようこそ！ おおきな いしの もん。よく みると もじが ほってあるよ。",
             "subtitleEn": "Hello, everyone! Welcome to Riddle Mountain!",
             "gesture": "wave",
@@ -1308,7 +1308,7 @@
           "emoji": "🚉"
         }
       ],
-      "teacherScript": "まちには 大文字が いっぱい！STOP、BUS、TAXI… みつけたら「I see a T.」と いってみよう。",
+      "teacherScript": "まちには おおもじが いっぱい！STOP、BUS、TAXI… みつけたら「I see a T.」と いってみよう。",
       "conversation": {
         "scene": "Riding a cable car to the mountain village and reading signs",
         "sceneJa": "ロープウェイで やまの むらへ。かんばんの もじを さがす",
@@ -1439,7 +1439,7 @@
                   "en": "I see a station.",
                   "ja": "えきが みえる。",
                   "reply": {
-                    "en": "The ropeway station! Let's go!",
+                    "en": "The cable car station! Let's go!",
                     "ja": "ロープウェイの えきだ！ いこう！"
                   }
                 },
@@ -5627,7 +5627,7 @@
           {
             "speaker": "Ms. Emma",
             "en": "Oh, a flag and a heart! Thank you. I like it!",
-            "ja": "まあ、はたと ハート！ありがとう。きにいったわ！"
+            "ja": "わあ、はたと ハート！ありがとう。きにいったよ！"
           },
           {
             "speaker": "Birimo",
@@ -5688,7 +5688,7 @@
                   "en": "It's for the school nurse.",
                   "ja": "ほけんの せんせいへ。",
                   "reply": {
-                    "en": "Nice! She helps us a lot!",
+                    "en": "Nice! The nurse helps us a lot!",
                     "ja": "いいね！ いつも たすけて くれるね！"
                   }
                 }
@@ -5873,7 +5873,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Then Kiko comes to me. Ms. Emma! This is for you. It's a thank-you card. Oh, a flag and a heart! Thank you. I like it! わあ、せんせい とっても うれしい！",
-            "subtitleJa": "キコ「エマせんせい！ これ どうぞ。ありがとうカードだよ。」せんせい「まあ、はたと ハート！ ありがとう。きにいったわ！」とっても うれしい！",
+            "subtitleJa": "キコ「エマせんせい！ これ どうぞ。ありがとうカードだよ。」せんせい「わあ、はたと ハート！ ありがとう。きにいったよ！」とっても うれしい！",
             "subtitleEn": "Ms. Emma! This is for you. It's a thank-you card. / Oh, a flag and a heart! Thank you. I like it!",
             "gesture": "open_hands",
             "slide": {
@@ -6213,7 +6213,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "なぞなぞ山の クイズが はじまるよ！「What's this?」（これ なあに？）と きかれたら「It's a ～.」。わからなければ「I don't know.」で だいじょうぶ。",
+      "teacherScript": "なぞなぞやまの クイズが はじまるよ！「What's this?」（これ なあに？）と きかれたら「It's a ～.」。わからなければ「I don't know.」で だいじょうぶ。",
       "conversation": {
         "scene": "A mystery box quiz in the riddle cave",
         "sceneJa": "なぞなぞの どうくつで はこの なかみ あて",
@@ -6321,8 +6321,8 @@
             },
             {
               "partner": {
-                "en": "Now look! What's this? It's soft and small.",
-                "ja": "こんどは みて！ これ なあに？ やわらかくて ちいさいよ。"
+                "en": "Now touch this! What's this? It's soft and small.",
+                "ja": "こんどは これを さわって！ これ なあに？ やわらかくて ちいさいよ。"
               },
               "answers": [
                 {
@@ -6363,9 +6363,9 @@
           {
             "kind": "greet",
             "lang": "mix",
-            "say": "Hello, everyone! Welcome to Riddle Mountain! きょうから なぞなぞ山の たんけん だよ。くらい どうくつの なかに、ふしぎな はこが ひとつ。なにが はいってるのかな？ ドキドキ するね。",
-            "subtitleJa": "みんな、こんにちは！ なぞなぞやまへ ようこそ！ くらい どうくつに、ふしぎな はこが ひとつ。なにが はいってるかな？",
-            "subtitleEn": "Hello, everyone! Welcome to Riddle Mountain!",
+            "say": "Hello, everyone! Welcome to the riddle cave! きょうは なぞなぞやまの どうくつを たんけん だよ。くらい どうくつの なかに、ふしぎな はこが ひとつ。なにが はいってるのかな？ ドキドキ するね。",
+            "subtitleJa": "みんな、こんにちは！ なぞなぞの どうくつへ ようこそ！ くらい どうくつに、ふしぎな はこが ひとつ。なにが はいってるかな？",
+            "subtitleEn": "Hello, everyone! Welcome to the riddle cave!",
             "gesture": "wave",
             "slide": {
               "title": "はこの なかみ クイズ",
@@ -7111,7 +7111,7 @@
           {
             "kind": "phonics",
             "lang": "mix",
-            "say": "Sound time! dr は d と r を くっつけて、「ジュル」に ちかい おと。Dr, dr, dr. Like a drum!",
+            "say": "Sound time! dr は d と r を くっつけて、「ジュル」に ちかい おと。Drip, drop, drum! Like a drum!",
             "subtitleJa": "おとの じかん！ dr は d と r で「ジュル」に ちかい おと。たいこみたい！",
             "subtitleEn": "Sound time! Dr, dr, dr. Like a drum!",
             "gesture": "mime",
@@ -7686,7 +7686,7 @@
           {
             "kind": "phonics",
             "lang": "mix",
-            "say": "Sound time! fr は「フル」、gr は「グル」。fr は うえの はで したくちびるに かるく さわって、フッ。Fr, fr. Gr, gr.",
+            "say": "Sound time! fr は「フル」、gr は「グル」。fr は うえの はで したくちびるに かるく さわって、フッ。Frog, from. Grab, grin.",
             "subtitleJa": "おとの じかん！ fr は「フル」、gr は「グル」。fr は うえの はを したくちびるに かるく あてるよ。",
             "subtitleEn": "Sound time! Fr, fr. Gr, gr.",
             "gesture": "mime",
@@ -7824,8 +7824,8 @@
           {
             "kind": "repeat",
             "lang": "mix",
-            "say": "Your turn! すきな どうぶつを ひとつ おもいうかべて。Is it a... で、おうちの ひとに きいてみよう。",
-            "subtitleJa": "あなたの ばん！ すきな どうぶつを おもいうかべて、Is it a ～? で きいてみよう。",
+            "say": "Your turn! おうちの ひとに、どうぶつを ひとつ おもいうかべて もらってね。Is it a... で きいて、あててみよう。",
+            "subtitleJa": "あなたの ばん！ おうちの ひとが おもいうかべた どうぶつを、Is it a ～? で きいて あててみよう。",
             "subtitleEn": "Your turn! Is it a ～?",
             "gesture": "open_hands",
             "slide": {
@@ -8229,7 +8229,7 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Look at the shadow. What's this? エマ先生が クイズを だすよ。Is it a train? ハルくん、ざんねん。Good try! It's big. It's on the road. おおきくて、どうろに いるよ。",
+            "say": "Look at the shadow. What's this? エマせんせいが クイズを だすよ。Is it a train? ハルくん、ざんねん。Good try! It's big. It's on the road. おおきくて、どうろに いるよ。",
             "subtitleJa": "エマせんせい「かげを みて。これ なあに？」 ハルくん「でんしゃ？」 エマせんせい「おしい！ おおきいよ。どうろに いるよ。」",
             "subtitleEn": "Look at the shadow. What's this? / Is it a train? / Good try! It's big. It's on the road.",
             "gesture": "open_hands",
@@ -8586,7 +8586,7 @@
           "emoji": "🔴"
         }
       ],
-      "teacherScript": "ヒントクイズ大会！ボタンを おして こたえよう。「What's this?」「Hint, please.」「Is it a crab?」「That's right!」ぜんぶ つかってね。",
+      "teacherScript": "ヒントクイズ たいかい！ボタンを おして こたえよう。「What's this?」「Hint, please.」「Is it a crab?」「That's right!」ぜんぶ つかってね。",
       "conversation": {
         "scene": "The Riddle Mountain hint quiz show on a stage",
         "sceneJa": "なぞなぞやまの ヒントクイズたいかい（ステージ）",
@@ -8744,7 +8744,7 @@
           {
             "kind": "greet",
             "lang": "mix",
-            "say": "Boys and girls! Welcome to the big show! きょうは なぞなぞ山の ステージで、ヒントクイズ たいかい！ ライトが キラキラ。みんな、じゅんびは いいかな？",
+            "say": "Boys and girls! Welcome to the big show! きょうは なぞなぞやまの ステージで、ヒントクイズ たいかい！ ライトが キラキラ。みんな、じゅんびは いいかな？",
             "subtitleJa": "みんな！ おおきな ショーへ ようこそ！ きょうは なぞなぞやまの ステージで ヒントクイズ たいかい！ じゅんびは いい？",
             "subtitleEn": "Boys and girls! Welcome to the big show!",
             "gesture": "wave",
@@ -8932,9 +8932,9 @@
           {
             "kind": "tpr",
             "lang": "mix",
-            "say": "Oops, wrong answer! Try again. ゆびを いっぽん たてて、もう いっかい。Cheer for the winner. りょうてを あげて、おうえん！",
-            "subtitleJa": "あっ、ちがった！ もう いちど やって。かった ひとを おうえん しよう！",
-            "subtitleEn": "Oops, wrong answer! Try again. Cheer for the winner.",
+            "say": "Oops! Try again. ゆびを いっぽん たてて、もう いっかい。Cheer for the winner. りょうてを あげて、おうえん！",
+            "subtitleJa": "あっ、おしい！ もう いちど やって。かった ひとを おうえん しよう！",
+            "subtitleEn": "Oops! Try again. Cheer for the winner.",
             "gesture": "mime",
             "slide": {
               "title": "からだで やってみよう",
@@ -9416,7 +9416,7 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Let's read a picture book. Turn the page. エマ先生が よみはじめるよ。Rustle, rustle... Who are you? くさむらで ガサガサ。リコちゃんが きいたよ。",
+            "say": "Let's read a picture book. Turn the page. エマせんせいが よみはじめるよ。Rustle, rustle... Who are you? くさむらで ガサガサ。リコちゃんが きいたよ。",
             "subtitleJa": "エマせんせい「えほんを よもう。ページを めくって。」 リコちゃん「ガサガサ… あなたは だれ？」",
             "subtitleEn": "Let's read a picture book. Turn the page. / Rustle, rustle... Who are you?",
             "gesture": "open_hands",
@@ -10024,7 +10024,7 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Squeak! Are you a mouse, Birimo? Yes, I am! Squeak, squeak! ビリモは ねずみ。さいごに エマ先生。Are you a cat, Haru? Yes, I am. Meow!",
+            "say": "Squeak! Are you a mouse, Birimo? Yes, I am! Squeak, squeak! ビリモは ねずみ。さいごに エマせんせい。Are you a cat, Haru? Yes, I am. Meow!",
             "subtitleJa": "リコちゃん「チュー！ ビリモは ねずみ？」 ビリモ「うん、そうだよ！」 エマせんせい「ハルは ねこ？」 ハルくん「うん、そうだよ。ニャー！」",
             "subtitleEn": "Squeak! Are you a mouse, Birimo? / Yes, I am! Squeak, squeak! / Are you a cat, Haru? / Yes, I am. Meow!",
             "gesture": "open_hands",
@@ -10507,7 +10507,7 @@
           {
             "kind": "greet",
             "lang": "mix",
-            "say": "Quack, quack! Guess who! ふふ、エマ先生 だよ。きょうは カーテンの うしろから、どうぶつの なきごえクイズ！ だれの こえか、よーく きいてね。",
+            "say": "Quack, quack! Guess who! ふふ、エマせんせい だよ。きょうは カーテンの うしろから、どうぶつの なきごえクイズ！ だれの こえか、よーく きいてね。",
             "subtitleJa": "ガーガー！ だれでしょう？ ふふ、エマせんせいだよ。きょうは カーテンの うしろから なきごえクイズ！ よく きいてね。",
             "subtitleEn": "Quack, quack! Guess who!",
             "gesture": "wave",
@@ -11116,7 +11116,7 @@
           {
             "kind": "greet",
             "lang": "mix",
-            "say": "Story time! Come and sit with me, everyone. きょうは エマ先生の よみきかせ。おはなしは、ちいさな ねずみの もりの たび。さあ、はじまり はじまり。",
+            "say": "Story time! Come and sit with me, everyone. きょうは エマせんせいの よみきかせ。おはなしは、ちいさな ねずみの もりの たび。さあ、はじまり はじまり。",
             "subtitleJa": "おはなしの じかん！ みんな、すわってね。きょうは よみきかせ「ちいさな ねずみの もりの たび」。はじまり はじまり。",
             "subtitleEn": "Story time! Come and sit with me, everyone.",
             "gesture": "wave",
@@ -11260,7 +11260,7 @@
           {
             "kind": "phonics",
             "lang": "mix",
-            "say": "Sound time! きょうは 3つの おとの ブレンドに チャレンジ。s-t-r で str、s-p-r で spr、s-c-r で scr。Str, spr, scr.",
+            "say": "Sound time! きょうは 3つの おとの ブレンドに チャレンジ。s と t と r、s と p と r、s と c と r を くっつけるよ。",
             "subtitleJa": "おとの じかん！ 3つの おとの ブレンド。s-t-r で str、s-p-r で spr、s-c-r で scr。",
             "subtitleEn": "Sound time! s-t-r, s-p-r, s-c-r. Str, spr, scr.",
             "gesture": "mime",
@@ -11480,7 +11480,7 @@
         "expressions": [
           {
             "en": "Hello! I'm a frog.",
-            "ja": "こんにちは！ぼくは かえる。",
+            "ja": "こんにちは！かえるだよ。",
             "core": true
           },
           {
@@ -11853,7 +11853,7 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Let's go together! The end! ビリモが さいごの セリフ。Wonderful play! Take a bow. エマ先生も おおきな はくしゅ！",
+            "say": "Let's go together! The end! ビリモが さいごの セリフ。Wonderful play! Take a bow. エマせんせいも おおきな はくしゅ！",
             "subtitleJa": "ビリモ「いっしょに いこう！ おしまい！」 エマせんせい「すてきな げき！ おじぎを して。」",
             "subtitleEn": "Let's go together! The end! / Wonderful play! Take a bow.",
             "gesture": "clap",
@@ -11886,7 +11886,7 @@
           {
             "kind": "phonics",
             "lang": "mix",
-            "say": "Sound time! ワールド4の ブレンドを まぜて よむよ。st, sw, cl, fr, tw, str. 2つ、3つの おとを くっつけてね。",
+            "say": "Sound time! ワールド4の ブレンドを まぜて よむよ。2つ、3つの おとを くっつけてね。",
             "subtitleJa": "おとの じかん！ ワールド4の ブレンドを まぜて よもう。2つ、3つの おとを くっつけてね。",
             "subtitleEn": "Sound time! st, sw, cl, fr, tw, str.",
             "gesture": "point",
@@ -11982,7 +11982,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Repeat after me. Hello! I'm a frog.",
-            "subtitleJa": "まねして いってね。「こんにちは！ ぼくは かえる。」",
+            "subtitleJa": "まねして いってね。「こんにちは！ かえるだよ。」",
             "subtitleEn": "Repeat after me. Hello! I'm a frog.",
             "gesture": "wave",
             "slide": {
@@ -12353,7 +12353,7 @@
           {
             "kind": "greet",
             "lang": "mix",
-            "say": "Hello, everyone! Welcome to the Riddle Mountain Zoo! みんな、こんにちは！ きょうは なぞなぞ山どうぶつえんを キコちゃんたちと おさんぽ するよ。どんな どうぶつに あえるかな？",
+            "say": "Hello, everyone! Welcome to the Riddle Mountain Zoo! みんな、こんにちは！ きょうは なぞなぞやまどうぶつえんを キコちゃんたちと おさんぽ するよ。どんな どうぶつに あえるかな？",
             "subtitleJa": "みんな、こんにちは！ なぞなぞやまどうぶつえんへ ようこそ。きょうは キコちゃんたちと おさんぽ。どんな どうぶつに あえるかな？",
             "subtitleEn": "Hello, everyone! Welcome to the Riddle Mountain Zoo!",
             "gesture": "wave",
@@ -12479,7 +12479,7 @@
           {
             "kind": "phonics",
             "lang": "mix",
-            "say": "Sound time! s の ブレンドの ふりかえり だよ。s と つぎの おとを ぴったり くっつけて よもう。St, sn, sw, sk.",
+            "say": "Sound time! s の ブレンドの ふりかえり だよ。s と つぎの おとを ぴったり くっつけて よもう。",
             "subtitleJa": "おとの じかん！ s の ブレンドの ふりかえり。s と つぎの おとを くっつけて よもう。",
             "subtitleEn": "Sound time! St, sn, sw, sk.",
             "gesture": "mime",
@@ -13660,7 +13660,7 @@
           {
             "kind": "phonics",
             "lang": "mix",
-            "say": "Sound time! r の ブレンドの ふりかえり。くちびるを まるく して、したは どこにも つけないで r。Cr, dr, tr, fr.",
+            "say": "Sound time! r の ブレンドの ふりかえり。くちびるを まるく して、したは どこにも つけないで r。",
             "subtitleJa": "おとの じかん！ r の ブレンド。くちびるを まるく、したは どこにも つけないよ。",
             "subtitleEn": "Sound time! Cr, dr, tr, fr.",
             "gesture": "mime",
@@ -14255,7 +14255,7 @@
           {
             "kind": "phonics",
             "lang": "mix",
-            "say": "Sound time! いろいろな ブレンドを しわけよう。さいしょの 2つの おとを くっつけるよ。St, bl, tr, tw.",
+            "say": "Sound time! いろいろな ブレンドを しわけよう。さいしょの 2つの おとを くっつけるよ。",
             "subtitleJa": "おとの じかん！ いろいろな ブレンド。さいしょの 2つの おとを くっつけるよ。",
             "subtitleEn": "Sound time! St, bl, tr, tw.",
             "gesture": "mime",
@@ -15163,7 +15163,7 @@
           "emoji": "🌭"
         }
       ],
-      "teacherScript": "小3の まとめが はじまるよ。さいごは はっぴょうかい！まずは じこしょうかいポスター。「I'm ～. I like ～. I can ～.」を かこう。",
+      "teacherScript": "ワールド4の まとめが はじまるよ。さいごは はっぴょうかい！まずは じこしょうかいポスター。「I'm ～. I like ～. I can ～.」を かこう。",
       "conversation": {
         "scene": "Making self-introduction posters as the sun sets over the mountain",
         "sceneJa": "やまに ゆうひが しずむころ、じこしょうかいポスターづくり",
@@ -15839,8 +15839,8 @@
             },
             {
               "partner": {
-                "en": "Look! Here's my other treasure. What's this?",
-                "ja": "みて！ ぼくの もう ひとつの たからもの。これ なあに？"
+                "en": "Look! Here's Kiko's treasure. What's this?",
+                "ja": "みて！ キコの たからもの。これ なあに？"
               },
               "answers": [
                 {
@@ -17437,7 +17437,7 @@
             "kind": "wrap",
             "lang": "mix",
             "say": "Great questions! Do you like frogs? What color do you like? しつもんも こたえも できたね。このあと ハルくんの はっぴょうを きいて、しつもん してみてね。Bye-bye!",
-            "subtitleJa": "いい しつもん！ しつもんも こたえも できたね。このあと ハルくんと おはなし してみてね。バイバイ！",
+            "subtitleJa": "いい しつもん！ しつもんも こたえも できたね。このあと ハルくんの はっぴょうを きいて、しつもん してみてね。バイバイ！",
             "subtitleEn": "Great questions! Do you like frogs? What color do you like? Bye-bye!",
             "gesture": "clap",
             "slide": {
@@ -17463,7 +17463,7 @@
       "titleJa": "ワールド4 そうふくしゅう",
       "school": {
         "grade": "小3",
-        "topic": "まとめ：3ねんせい はっぴょうかい（ワールド4 ぜんぶ）",
+        "topic": "まとめ：はっぴょうかい（ワールド4 ぜんぶ）",
         "grammar": "I'm ～. I like ～. / What do you want? / This is for you. / What's this? / Who are you? / It's big.",
         "expressions": [
           {
@@ -17557,10 +17557,10 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Congratulations! ワールド4 さいごの レッスン！まずは スピード TPR。そのあと 小3の はっぴょうかい。じこしょうかいと すきなものを いって、なぞなぞも だそう！あしたは ボスせんだよ。",
+      "teacherScript": "Congratulations! ワールド4 さいごの レッスン！まずは スピード チャレンジ。そのあと はっぴょうかい。じこしょうかいと すきなものを いって、なぞなぞも だそう！つぎは ボスせんだよ。",
       "conversation": {
-        "scene": "The Grade 3 presentation at the top of Riddle Mountain",
-        "sceneJa": "なぞなぞやまの ちょうじょうで 3ねんせい はっぴょうかい",
+        "scene": "The World 4 presentation at the top of Riddle Mountain",
+        "sceneJa": "なぞなぞやまの ちょうじょうで はっぴょうかい",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -17729,7 +17729,7 @@
       },
       "recap": {
         "highlightsJa": [
-          "スピード TPR で ワールド4の めいれいを ふくしゅう",
+          "スピード チャレンジで ワールド4の めいれいを ふくしゅう",
           "じこしょうかい・クイズ・どうぶつの ようすを ぜんぶ つかえたね",
           "st cl fr tw の ブレンドと sun-set を よめたよ。ワールド5では ことばの おわりの ブレンド（-st -nd など）を ならうよ！"
         ]
@@ -17740,12 +17740,12 @@
           {
             "kind": "greet",
             "lang": "mix",
-            "say": "Welcome to the presentation! We made it to the top of Riddle Mountain! なぞなぞ山の ちょうじょうに ついたよ。きょうは ワールド4の そうふくしゅう、小3 はっぴょうかい！",
+            "say": "Welcome to the presentation! We made it to the top of Riddle Mountain! なぞなぞやまの ちょうじょうに ついたよ。きょうは ワールド4の そうふくしゅう、はっぴょうかい！",
             "subtitleJa": "はっぴょうかいへ ようこそ！ なぞなぞやまの ちょうじょうに ついたよ。きょうは ワールド4の そうふくしゅう、はっぴょうかい！",
             "subtitleEn": "Welcome to the presentation! We made it to the top of Riddle Mountain!",
             "gesture": "wave",
             "slide": {
-              "title": "3ねんせい はっぴょうかい",
+              "title": "ワールド4 はっぴょうかい",
               "items": [
                 "World 4 Grand Review",
                 "Welcome to the presentation! Who's first?"
@@ -17867,7 +17867,7 @@
           {
             "kind": "phonics",
             "lang": "mix",
-            "say": "Sound time! ワールド4の おとの そうまとめ。さいしょの ブレンド、st, cl, fr, tw. Stop. Clap. Frog. Twin.",
+            "say": "Sound time! ワールド4の おとの そうまとめ。さいしょの ブレンドから。Stop. Clap. Frog. Twin.",
             "subtitleJa": "おとの じかん！ ワールド4の そうまとめ。さいしょの ブレンドから。",
             "subtitleEn": "Sound time! St, cl, fr, tw. Stop. Clap. Frog. Twin.",
             "gesture": "mime",
