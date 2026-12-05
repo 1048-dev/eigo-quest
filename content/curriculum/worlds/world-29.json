@@ -144,7 +144,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ハルが ペル船長の やくを するよ。ペル船長に Why is the light so weak? と りゆうを きこう。どう したら いいと おもう？ と きかれたら I think ～ because ～. で こたえよう。Why? と きかれたら りゆうを もう 1つ",
+          "goalJa": "ハルが ペル船長の やくを するよ。ペル船長に Why is the light so weak? と りゆうを きこう。どう したら いいと おもう？ と きかれたら I think ～ because ～. で こたえよう。Why? と きかれたら りゆうを もう 1つ いおう",
           "starterEn": "Let's pretend I'm Captain Pell. Ahoy! You found my lighthouse! Can you read the sign on the door?",
           "targetExpressions": [
             "This light shines when people share ideas.",
@@ -790,7 +790,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "リコが ペル船長の やくを するよ。ペル船長に すきな ペットを きかれたら、I think ～ are great pets because ～. で こたえよう。Why? と きかれたら りゆうを もう 1つ",
+          "goalJa": "リコが ペル船長の やくを するよ。ペル船長に すきな ペットを きかれたら、I think ～ are great pets because ～. で こたえよう。Why? と きかれたら りゆうを もう 1つ いおう",
           "starterEn": "Let's pretend I'm Captain Pell. Ahoy! This is my dog, Anchor. Ask me about pets!",
           "targetExpressions": [
             "I think dogs are great pets because they're loyal.",
@@ -1436,7 +1436,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "キコが ペル船長の やくを するよ。ペル船長に すきな どうぶつの いけんを いって、For example, ～. で れいを つけよう。For example? と きかれたら れいを もう 1つ",
+          "goalJa": "キコが ペル船長の やくを するよ。ペル船長に すきな どうぶつの いけんを いって、For example, ～. で れいを つけよう。For example? と きかれたら れいを もう 1つ いおう",
           "starterEn": "Let's pretend I'm Captain Pell. Ahoy! I think dogs are loyal. Do you agree?",
           "targetExpressions": [
             "For example, my dog waits for me every day.",
@@ -1916,9 +1916,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A! For example tells us something real. Excellent!",
-            "subtitleJa": "こたえは A！ For example は ほんとうの ことを おしえて くれるよ。すばらしい！",
-            "subtitleEn": "It's A! For example tells us something real. Excellent!",
+            "say": "It's A! For example shows what you mean. Excellent!",
+            "subtitleJa": "こたえは A！ For example は いいたい ことを わかりやすく して くれるよ。すばらしい！",
+            "subtitleEn": "It's A! For example shows what you mean. Excellent!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -3374,7 +3374,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "リコが ペル船長の いけんの やくを するよ。ペル船長の いけんを きいて、おなじ かんがえなら I agree with you. と いい、りゆうも つけよう。Why? と きかれたら りゆうを もう 1つ",
+          "goalJa": "リコが ペル船長の やくを するよ。ペル船長の いけんを きいて、おなじ かんがえなら I agree with you. と いい、りゆうも つけよう。Why? と きかれたら りゆうを もう 1つ いおう",
           "starterEn": "Let's pretend I'm Captain Pell. Welcome to my library! I think reading is fun!",
           "targetExpressions": [
             "I agree with you. Reading is fun.",
@@ -3973,7 +3973,7 @@
           "emoji": "⛰️"
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, I agree with you. Reading is fun. Today, we hear loud voices outside. Two seagull brothers are on the rocks. Their names are Gus and Gale. Gus shouts, The mountains are more fun! Gale shouts, No! The beach is more fun! They don't listen to each other. Oh no! The light gets weaker. Captain Pell sighs. I say, Let's try a kind way to answer. First, show you heard your friend. Then, give your own idea. Gus tries first. He says, I think the mountains are more fun because we can hike. Gale takes a deep breath. He says, I see your point, but I think the beach is more fun. Say it with me. I see your point, but I think the beach is more fun. Wonderful! Gus is surprised. He says, Oh. Thank you for listening. Captain Pell smiles and says, Let's listen to each other. Let's read Gus and Gale's notes on the lighthouse board. \"Gus: I think the mountains are more fun because we can hike and see beautiful views. The air is cool and fresh, too. Gale: I see your point, but I think the beach is more fun. We can swim, build sandcastles, and play in the waves. The sound of the sea is relaxing, and the sand feels warm under our feet. Captain Pell: Both ideas are good. Mountains and beaches are both special places. Thank you for writing kindly!\" Why does Gus like the mountains? Because he can hike and see beautiful views. What can Gale do at the beach? Swim, build sandcastles, and play in the waves. Now, phonics. Dict means say. Prediction. A guess about the future. My prediction is rain tomorrow. Dictation. Your teacher says words, and you write them down. Verdict. The final decision. Let's listen first and speak kindly!",
+      "teacherScript": "Hello, everyone! Last time, we said, I agree with you. Reading is fun. Today, we hear loud voices outside. Two seagull brothers are on the rocks. Their names are Gus and Gale. Gus shouts, The mountains are more fun! Gale shouts, No! The beach is more fun! They don't listen to each other. Oh no! The light gets weaker. Captain Pell sighs. He says, Let's try a kind way to answer. First, show you heard your friend. Then, give your own idea. Gus tries first. He says, I think the mountains are more fun because we can hike. Gale takes a deep breath. He says, I see your point, but I think the beach is more fun. Say it with me. I see your point, but I think the beach is more fun. Wonderful! Gus is surprised. He says, Oh. Thank you for listening. Captain Pell smiles and says, Let's listen to each other. Let's read Gus and Gale's notes on the lighthouse board. \"Gus: I think the mountains are more fun because we can hike and see beautiful views. The air is cool and fresh, too. Gale: I see your point, but I think the beach is more fun. We can swim, build sandcastles, and play in the waves. The sound of the sea is relaxing, and the sand feels warm under our feet. Captain Pell: Both ideas are good. Mountains and beaches are both special places. Thank you for writing kindly!\" Why does Gus like the mountains? Because he can hike and see beautiful views. What can Gale do at the beach? Swim, build sandcastles, and play in the waves. Now, phonics. Dict means say. Prediction. A guess about the future. My prediction is rain tomorrow. Dictation. Your teacher says words, and you write them down. Verdict. The final decision. Let's listen first and speak kindly!",
       "conversation": {
         "scene": "Gus and Gale argue about the mountains and the beach",
         "sceneJa": "ガスと ゲイルが 山と うみべで いいあい",
@@ -4010,7 +4010,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "キコが ガスの いけんの やくを するよ。ガスの いけんを きいて、ちがう かんがえなら I see your point, but I think ～. で ていねいに こたえよう。Why? と きかれたら りゆうを いおう",
+          "goalJa": "キコが ガスの やくを するよ。ガスの いけんを きいて、ちがう かんがえなら I see your point, but I think ～. で ていねいに こたえよう。Why? と きかれたら りゆうを いおう",
           "starterEn": "Let's pretend I'm Gus the seagull. The mountains are more fun! The mountains!",
           "targetExpressions": [
             "I see your point, but I think the beach is more fun.",
@@ -5230,7 +5230,7 @@
           "dictionaries",
           "predicted"
         ],
-        "tipJa": "contradiction は contradict（はんたいの ことを いう）＋ ion で「むじゅん」。dictionaries は dictionary の y を i に かえて es、じしょ 2さつ いじょう。predicted は predict の かこ「よそうした」で、-ed は「ティッド」と よむよ。"
+        "tipJa": "contradiction は contradict（はんたいの ことを いう）＋ ion で「むじゅん」。dictionaries は dictionary の y を i に かえて es、じしょ 2さつ いじょう。predicted は predict の すぎた かたち「よそうした」で、-ed は「ティッド」と よむよ。"
       },
       "vocab": [
         {
@@ -5294,7 +5294,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ハルが ガスの いけんの やくを するよ。ガスの いけんに 一ぶだけ さんせいなら I partly agree. ～, but ～. と こたえよう。Why? と きかれたら りゆうを いおう",
+          "goalJa": "ハルが ガスの やくを するよ。ガスの いけんに 一ぶだけ さんせいなら I partly agree. ～, but ～. と こたえよう。Why? と きかれたら りゆうを いおう",
           "starterEn": "Let's pretend I'm Gus. Phew, it's hot! What's your favorite season?",
           "targetExpressions": [
             "I partly agree. Summer is fun, but it's too hot.",
@@ -5395,7 +5395,7 @@
             },
             {
               "partner": {
-                "en": "Lots of people don't like summer bugs. Why, do you think?",
+                "en": "Lots of people don't like summer bugs. Why do you think that is?",
                 "ja": "なつの むしが いやな ひとは おおいね。どうしてだと おもう？"
               },
               "answers": [
@@ -5953,7 +5953,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "リコが ペル船長の 文の やくを するよ。ペル船長の 文を きいて、I agree because ～. か I disagree because ～. で こたえよう。Why? と きかれたら りゆうを もう 1つ",
+          "goalJa": "リコが ペル船長の やくを するよ。ペル船長が いう 文を きいて、I agree because ～. か I disagree because ～. で こたえよう。Why? と きかれたら りゆうを もう 1つ いおう",
           "starterEn": "Let's pretend I'm Captain Pell. Welcome to the Agree or Disagree Game! First sentence. Summer is the best season!",
           "targetExpressions": [
             "I disagree because winter is my favorite season.",
@@ -7938,7 +7938,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ハルが ペル船長たちの かいぎの やくを するよ。ペル船長たちの かいぎに Can I say something? で 入って、I think ～ because ～. で じぶんの アイデアを いおう。Why? と きかれたら りゆうを もう 1つ いおう",
+          "goalJa": "ハルが ペル船長の やくを するよ。ペル船長たちの かいぎに Can I say something? で 入って、I think ～ because ～. で じぶんの アイデアを いおう。Why? と きかれたら りゆうを もう 1つ いおう",
           "starterEn": "Let's pretend I'm Captain Pell. Today, let's talk about decorations. I think we should put flags on the lighthouse!",
           "targetExpressions": [
             "Can I say something?",
@@ -8031,7 +8031,7 @@
             },
             {
               "partner": {
-                "en": "Oh, Gale is raising her wing. She says, Can I say something?",
+                "en": "Oh, Gale is raising his wing. He says, Can I say something?",
                 "ja": "あっ、ゲイルが はねを あげてる。「ちょっと いい？」だって。"
               },
               "answers": [
@@ -10077,7 +10077,7 @@
             "kind": "goal",
             "lang": "en",
             "say": "Today's goal. Check what a word means. What do you mean by \"cool\"? What does galley mean? And answer, It means a kitchen on a ship.",
-            "subtitleJa": "きょうの ゴール。ことばの いみを たしかめよう。「「cool」って どういう いみ？」「galley って どういう いみ？」 こたえは「ふねの 台どころの ことだよ。」",
+            "subtitleJa": "きょうの ゴール。ことばの いみを たしかめよう。「『cool』って どういう いみ？」「galley って どういう いみ？」 こたえは「ふねの 台どころの ことだよ。」",
             "gesture": "point",
             "slide": {
               "title": "Goal",
@@ -10157,7 +10157,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Birimo says, Cool? I touched it. It's warm, not cold! Kiko asks, What do you mean by \"cool\"? Riko says, Here, it means great. Birimo says, Oh, it means great!",
-            "subtitleJa": "ビリモ「cool？ さわったけど、あったかいよ。つめたく ないよ！」 キコちゃん「「cool」って どういう いみ？」 リコちゃん「ここでは『すごい』って いみ。」 ビリモ「ああ、『すごい』って いみなんだ！」",
+            "subtitleJa": "ビリモ「cool？ さわったけど、あったかいよ。つめたく ないよ！」 キコちゃん「『cool』って どういう いみ？」 リコちゃん「ここでは『すごい』って いみ。」 ビリモ「ああ、『すごい』って いみなんだ！」",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
@@ -10294,7 +10294,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Repeat after me. What do you mean by \"cool\"?",
-            "subtitleJa": "まねして いってね。「「cool」って どういう いみ？」",
+            "subtitleJa": "まねして いってね。「『cool』って どういう いみ？」",
             "gesture": "nod",
             "slide": {
               "title": "Say it!",
@@ -10544,7 +10544,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ハルが ペル船長の はなしの やくを するよ。ペル船長の はなしを So you mean ～? で いいかえて たしかめよう。じぶんの いけんも I think ～ because ～. で いおう。Why? と きかれたら りゆうを もう 1つ いおう",
+          "goalJa": "ハルが ペル船長の やくを するよ。ペル船長の はなしを So you mean ～? で いいかえて たしかめよう。じぶんの いけんも I think ～ because ～. で いおう。Why? と きかれたら りゆうを もう 1つ いおう",
           "starterEn": "Let's pretend I'm Captain Pell. Listen! Thick fog comes after lunch tomorrow!",
           "targetExpressions": [
             "So you mean we should start early?",
@@ -10661,8 +10661,8 @@
             },
             {
               "partner": {
-                "en": "Here's the plan. We finish before lunch, then we can have a picnic!",
-                "ja": "けいかくは これ。おひるの まえに おわらせて、それから ピクニックが できる！"
+                "en": "Here's the plan. We finish before lunch, then we can have a picnic inside!",
+                "ja": "けいかくは これ。おひるの まえに おわらせて、それから なかで ピクニックが できる！"
               },
               "answers": [
                 {
@@ -11832,7 +11832,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "キコが ペル船長の むずかしいの やくを するよ。ペル船長の むずかしい しつもんに That's a good question. Let me think. と いって から、I think ～ because ～. で こたえよう。Why? と きかれたら りゆうを もう 1つ いおう",
+          "goalJa": "キコが ペル船長の やくを するよ。ペル船長の むずかしい しつもんに That's a good question. Let me think. と いって から、I think ～ because ～. で こたえよう。Why? と きかれたら りゆうを もう 1つ いおう",
           "starterEn": "Let's pretend I'm Captain Pell. Here's a card from the Question Box. What is the most important thing in a meeting?",
           "targetExpressions": [
             "That's a good question. Let me think.",
@@ -13882,8 +13882,8 @@
               },
               "answers": [
                 {
-                  "en": "I respect your opinion. I like blue, too.",
-                  "ja": "あなたの いけんも たいせつに するよ。わたしは あおも すき。",
+                  "en": "I respect your opinion. I like blue.",
+                  "ja": "あなたの いけんを たいせつに するよ。わたしは あおが すき。",
                   "reply": {
                     "en": "Blue is nice, too. Like the sea!",
                     "ja": "あおも いいね。うみ みたい！"
@@ -14456,7 +14456,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "キコが ピップの やくを するよ。ピップが ふしぎな うわさを はなすよ。Is that true? Where did you read that? と たしかめて、I think ～ because ～. で じぶんの かんがえも いおう。Why? と きかれたら りゆうを もう 1つ",
+          "goalJa": "キコが ピップの やくを するよ。ピップが ふしぎな うわさを はなすよ。Is that true? Where did you read that? と たしかめて、I think ～ because ～. で じぶんの かんがえも いおう。Why? と きかれたら りゆうを もう 1つ いおう",
           "starterEn": "Let's pretend I'm Pip. Big news! There's a giant cake under the lighthouse!",
           "targetExpressions": [
             "Is that true? Where did you read that?",
@@ -15093,11 +15093,11 @@
           {
             "speaker": "Ms. Emma",
             "en": "Smart shoppers! Facts help you decide.",
-            "ja": "かしこい おかいものね！ 事実が きめる ときの たすけに なるわ。"
+            "ja": "かしこい おきゃくさんね！ 事実が きめる ときの たすけに なるわ。"
           }
         ],
         "aiTask": {
-          "goalJa": "ビリモが ピップの やくを するよ。ピップと いっしょに こうこくを かんがえよう。\"～\" Is it a fact? / Hmm, that's an opinion. を つかって、I think ～ because ～. で こたえよう。Why? と きかれたら りゆうを もう 1つ",
+          "goalJa": "ビリモが ピップの やくを するよ。ピップと いっしょに こうこくを かんがえよう。\"～\" Is it a fact? / Hmm, that's an opinion. を つかって、I think ～ because ～. で こたえよう。Why? と きかれたら りゆうを もう 1つ いおう",
           "starterEn": "Let's pretend I'm Pip. Look at this ad in The Lighthouse News! Read the top line and ask me!",
           "targetExpressions": [
             "\"This is the best toy ever!\" Is it a fact?",
@@ -15549,7 +15549,7 @@
             "kind": "check",
             "lang": "en",
             "say": "Quiz time! Which one can we check? A, It comes in five colors. B, You will be happy all day long. Think!",
-            "subtitleJa": "クイズ！ たしかめられるのは どっち？ A、5しょくの いろが ある。B、1日じゅう しあわせに なれる。かんがえて！",
+            "subtitleJa": "クイズ！ たしかめられるのは どっち？ A、いろが 5しょく ある。B、1日じゅう しあわせに なれる。かんがえて！",
             "subtitleEn": "Quiz time! Which one can we check? A, It comes in five colors. B, You will be happy all day long. Think!",
             "gesture": "think",
             "slide": {
@@ -17030,7 +17030,7 @@
           {
             "speaker": "Haru",
             "en": "Today's topic is a class pet. Should our school have a class pet? What do you think, Riko?",
-            "ja": "きょうの テーマは クラスの ペット。わたしたちの 学校で ペットを かった ほうが いいかな？ リコは どう おもう？"
+            "ja": "きょうの テーマは クラスの ペット。ぼくたちの 学校で ペットを かった ほうが いいかな？ リコは どう おもう？"
           },
           {
             "speaker": "Riko",
@@ -17064,7 +17064,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "キコが ペル船長の やくを するよ。ペル船長と クラスの ペットに ついて はなそう。I think so. ～. / I'm not sure about that. で 意見を いって、What do you mean by ～? で いみも たしかめよう。Why? と きかれたら りゆうを もう 1つ",
+          "goalJa": "キコが ペル船長の やくを するよ。ペル船長と クラスの ペットに ついて はなそう。I think so. ～. / I'm not sure about that. で 意見を いって、What do you mean by ～? で いみも たしかめよう。Why? と きかれたら りゆうを もう 1つ いおう",
           "starterEn": "Let's pretend I'm Captain Pell. Today's topic is a class pet. Ask the big question!",
           "targetExpressions": [
             "Should our school have a class pet?",
@@ -17312,7 +17312,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Haru asks, Should our school have a class pet? Riko says, I think so. We can learn to be responsible. Kiko says, I'm not sure about that. Caring for a pet is hard.",
-            "subtitleJa": "ハルくん「わたしたちの 学校で ペットを かった ほうが いいかな？」 リコちゃん「そう おもう。せきにんを もつ ことを まなべるから。」 キコちゃん「それは どうかな。ペットの おせわは たいへんだよ。」",
+            "subtitleJa": "ハルくん「ぼくたちの 学校で ペットを かった ほうが いいかな？」 リコちゃん「そう おもう。せきにんを もつ ことを まなべるから。」 キコちゃん「それは どうかな。ペットの おせわは たいへんだよ。」",
             "subtitleEn": "Haru asks, Should our school have a class pet? Riko says, I think so. We can learn to be responsible. Kiko says, I'm not sure about that. Caring for a pet is hard.",
             "gesture": "open_hands",
             "slide": {
@@ -17865,9 +17865,9 @@
           {
             "kind": "goal",
             "lang": "en",
-            "say": "Today's goal. Write an opinion paragraph. Your opinion, reason one, reason two, and your opinion again.",
-            "subtitleJa": "きょうの ゴール。意見文を かこう。じぶんの 意見、りゆう 1つめ、りゆう 2つめ、そして もう いちど 意見。",
-            "subtitleEn": "Today's goal. Write an opinion paragraph. Your opinion, reason one, reason two, and your opinion again.",
+            "say": "Today's goal. Make an opinion paragraph and say it. Your opinion, reason one, reason two, and your opinion again.",
+            "subtitleJa": "きょうの ゴール。意見文を つくって いって みよう。じぶんの 意見、りゆう 1つめ、りゆう 2つめ、そして もう いちど 意見。",
+            "subtitleEn": "Today's goal. Make an opinion paragraph and say it. Your opinion, reason one, reason two, and your opinion again.",
             "gesture": "point",
             "slide": {
               "title": "Goal",
@@ -18180,9 +18180,9 @@
           {
             "kind": "wrap",
             "lang": "en",
-            "say": "Fantastic writing! You can give your opinion, two reasons with First and Second, and end with So. Next, go and talk with Birimo! See you!",
-            "subtitleJa": "すばらしい 文！ 意見と、First と Second で りゆうを 2つ いって、So で おわれるね。このあと ビリモと おはなし してね！ バイバイ！",
-            "subtitleEn": "Fantastic writing! You can give your opinion, two reasons with First and Second, and end with So. Next, go and talk with Birimo! See you!",
+            "say": "Fantastic job! You can give your opinion, two reasons with First and Second, and end with So. Next, go and talk with Birimo! See you!",
+            "subtitleJa": "すばらしい！ 意見と、First と Second で りゆうを 2つ いって、So で おわれるね。このあと ビリモと おはなし してね！ バイバイ！",
+            "subtitleEn": "Fantastic job! You can give your opinion, two reasons with First and Second, and end with So. Next, go and talk with Birimo! See you!",
             "gesture": "clap",
             "slide": {
               "title": "Today's wrap-up",
@@ -19030,7 +19030,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "リコが ペル船長の やくを するよ。ペル船長に かんがえる灯台で まなんだ ことを はなそう。Sharing ideas makes the light brighter! と、I think ～ because ～. で いちばん たのしかった ことを つたえよう。Why? と きかれたら りゆうを もう 1つ",
+          "goalJa": "リコが ペル船長の やくを するよ。ペル船長に かんがえる灯台で まなんだ ことを はなそう。Sharing ideas makes the light brighter! と、I think ～ because ～. で いちばん たのしかった ことを つたえよう。Why? と きかれたら りゆうを もう 1つ いおう",
           "starterEn": "Let's pretend I'm Captain Pell. Welcome back to my lighthouse! What did you learn here?",
           "targetExpressions": [
             "Sharing ideas makes the light brighter!",
@@ -19161,18 +19161,18 @@
               "answers": [
                 {
                   "en": "It's the City of Tomorrow!",
-                  "ja": "あしたの まち だよ！",
+                  "ja": "みらい都市だよ！",
                   "reply": {
                     "en": "The City of Tomorrow! How wonderful!",
-                    "ja": "あしたの まち！ すてき！"
+                    "ja": "みらい都市！ すてき！"
                   }
                 },
                 {
                   "en": "I think it's the City of Tomorrow!",
-                  "ja": "あしたの まち だと おもう！",
+                  "ja": "みらい都市だと おもう！",
                   "reply": {
                     "en": "The City of Tomorrow! It looks so bright!",
-                    "ja": "あしたの まち！ とても あかるく みえるね！"
+                    "ja": "みらい都市！ とても あかるく みえるね！"
                   }
                 }
               ]

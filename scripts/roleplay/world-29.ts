@@ -220,7 +220,7 @@ export const WORLD_29: LessonRolePlay[] = [
       ["That's true, but I don't like the bugs.", "それは そうだけど、むしが いやなの。", "Bugs? Oh, I see your point.", "むし？ ああ、いいたい ことは わかるよ。"],
       ["That's true. I love summer festivals!", "そうだね。なつの おまつり だいすき！", "Me too! The fireworks are so pretty!", "ぼくも！ はなびが すごく きれい！"],
     ]),
-    T("Lots of people don't like summer bugs. Why, do you think?", "なつの むしが いやな ひとは おおいね。どうしてだと おもう？", [
+    T("Lots of people don't like summer bugs. Why do you think that is?", "なつの むしが いやな ひとは おおいね。どうしてだと おもう？", [
       ["Because they bite me at night.", "よるに さされる から。", "Oh, mosquitoes! That's a good point.", "ああ、カだね！ それは たしかに。"],
       ["Because I'm scared of big bugs.", "おおきな むしが こわい から。", "Big bugs? Yes, they're scary.", "おおきな むし？ うん、こわいね。"],
     ]),
@@ -322,7 +322,7 @@ export const WORLD_29: LessonRolePlay[] = [
       ["Because they look nice from the sea.", "うみから みて きれい だから。", "From the sea! The sailors will love them.", "うみから！ ふなのりさんたちが よろこぶね。"],
       ["Because everyone can see them from far away.", "とおくからでも みんなに みえる から。", "That's true! They're easy to see.", "ほんとうだね！ みつけやすいね。"],
     ]),
-    T("Oh, Gale is raising her wing. She says, Can I say something?", "あっ、ゲイルが はねを あげてる。「ちょっと いい？」だって。", [
+    T("Oh, Gale is raising his wing. He says, Can I say something?", "あっ、ゲイルが はねを あげてる。「ちょっと いい？」だって。", [
       ["Sure, go ahead.", "いいよ、どうぞ。", "Gale says seagulls can hang lanterns on the rocks!", "ゲイルは カモメが いわに ちょうちんを かけられるって！"],
       ["Sure, go ahead, Gale.", "いいよ、ゲイル、どうぞ。", "Gale says seagulls can put lanterns on the rocks!", "ゲイルは カモメが いわに ちょうちんを おけるって！"],
     ]),
@@ -426,7 +426,7 @@ export const WORLD_29: LessonRolePlay[] = [
       ["Not quite. I mean we should finish before lunch.", "ちょっと ちがうよ。おひるの まえに おわらせた ほうが いいって こと。", "I see! Before lunch, before the fog.", "なるほど！ おひるの まえ、きりの まえ だね。"],
       ["Not quite. I mean we should start early, but not too early.", "ちょっと ちがうよ。はやく はじめた ほうが いいけど、はやすぎない ほうが いいって こと。", "Ha ha! Not too early. I understand.", "あはは！ はやすぎない、だね。わかったよ。"],
     ]),
-    T("Here's the plan. We finish before lunch, then we can have a picnic!", "けいかくは これ。おひるの まえに おわらせて、それから ピクニックが できる！", [
+    T("Here's the plan. We finish before lunch, then we can have a picnic inside!", "けいかくは これ。おひるの まえに おわらせて、それから なかで ピクニックが できる！", [
       ["Got it!", "わかった！", "Great! The fog won't stop us.", "よし！ きりにも まけないね。"],
       ["Got it! A picnic after work!", "わかった！ しごとの あとは ピクニック！", "Yes! I'll make sandwiches.", "そう！ ぼくが サンドイッチを つくるよ。"],
     ]),
@@ -545,7 +545,7 @@ export const WORLD_29: LessonRolePlay[] = [
       ["Because it looks bright and cheerful.", "あかるくて げんきに みえる から。", "Cheerful! I like that.", "げんき！ いいね。"],
     ]),
     T("Hmm, I think red is the best color. It's so strong!", "うーん、わたしは あかが いちばん いい いろだと おもう。すごく つよい かんじ！", [
-      ["I respect your opinion. I like blue, too.", "あなたの いけんも たいせつに するよ。わたしは あおも すき。", "Blue is nice, too. Like the sea!", "あおも いいね。うみ みたい！"],
+      ["I respect your opinion. I like blue.", "あなたの いけんを たいせつに するよ。わたしは あおが すき。", "Blue is nice, too. Like the sea!", "あおも いいね。うみ みたい！"],
       ["I respect your opinion. Red is nice, too.", "あなたの いけんも たいせつに するよ。あかも いいね。", "Thank you! You're very kind.", "ありがとう！ やさしいね。"],
     ]),
     T("Birimo says, Brown is the best color, because it looks like chocolate cake!", "ビリモが「ちゃいろが いちばん いい いろ。チョコレートケーキ みたい だから！」だって。", [
@@ -748,8 +748,8 @@ export const WORLD_29: LessonRolePlay[] = [
       ["Wow! What's that city?", "わあ！ あの まちは なに？", "A shining city! I don't know it!", "かがやく まち！ わたしは しらないよ！"],
     ]),
     T("Look, there are letters in the beam! What's its name?", "みて、ひかりの なかに もじが ある！ なまえは なに？", [
-      ["It's the City of Tomorrow!", "あしたの まち だよ！", "The City of Tomorrow! How wonderful!", "あしたの まち！ すてき！"],
-      ["I think it's the City of Tomorrow!", "あしたの まち だと おもう！", "The City of Tomorrow! It looks so bright!", "あしたの まち！ とても あかるく みえるね！"],
+      ["It's the City of Tomorrow!", "みらい都市だよ！", "The City of Tomorrow! How wonderful!", "みらい都市！ すてき！"],
+      ["I think it's the City of Tomorrow!", "みらい都市だと おもう！", "The City of Tomorrow! It looks so bright!", "みらい都市！ とても あかるく みえるね！"],
     ]),
     T("Then this is goodbye, my friend. Anchor is wagging his tail!", "じゃあ、これで おわかれ だね。アンカーが しっぽを ふってるよ！", [
       ["Thank you, Captain Pell! Thank you, Anchor!", "ありがとう、ペルせんちょう！ ありがとう、アンカー！", "You're welcome! Keep sharing your ideas!", "どういたしまして！ これからも かんがえを わかちあってね！"],
