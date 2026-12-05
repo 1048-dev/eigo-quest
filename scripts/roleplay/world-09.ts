@@ -63,7 +63,7 @@ export const WORLD_09: LessonRolePlay[] = [
       ["Hi, Kiki! Please call me 〇〇.", "こんにちは、キキ！ 〇〇 って よんでね。", "OK! Nice to meet you!", "うん！ よろしくね！"],
       ["Please call me 〇〇.", "〇〇 って よんでね。", "Got it! Nice to meet you!", "わかった！ よろしくね！"],
     ]),
-    T("My birthday is June second. When is your birthday?", "わたしの たんじょうびは 6がつ ふつか。きみの たんじょうびは いつ？", [
+    T("My birthday is March third. When is your birthday?", "わたしの たんじょうびは 3がつ みっか。きみの たんじょうびは いつ？", [
       ["My birthday is May 5th.", "たんじょうびは 5がつ いつか。", "Children's Day! Nice!", "こどもの ひ！ いいね！"],
       ["My birthday is in winter.", "たんじょうびは ふゆだよ。", "A winter birthday! Cool!", "ふゆの たんじょうび！ すてき！"],
       ["It's a secret!", "ひみつ！", "OK! That's fine!", "うん！ だいじょうぶ！"],
@@ -143,7 +143,7 @@ export const WORLD_09: LessonRolePlay[] = [
       ["I get up at seven.", "7じに おきるよ。", "Seven! Just right!", "7じ！ ちょうど いいね！"],
     ]),
     T("Five is very early! Are you sleepy in the morning?", "5じは すごく はやいよね！ きみは あさ ねむい？", [
-      ["Yes! I'm always sleepy.", "うん！ いつも ねむい。", "Me too! I'm so sleepy!", "ぼくも！ すごく ねむい！"],
+      ["Yes! I'm always sleepy.", "うん！ いつも ねむい。", "Oh no! Let's stretch and wake up!", "あらら！ のびを して めを さまそう！"],
       ["No! I'm happy in the morning.", "ううん！ あさは げんき！", "Great! Morning is fun!", "いいね！ あさは たのしいよね！"],
     ]),
     T("What time do you get up on Sunday?", "にちようびは なんじに おきる？", [
@@ -280,7 +280,7 @@ export const WORLD_09: LessonRolePlay[] = [
       ["I want to go to 〇〇, too.", "〇〇 にも いきたい。", "Nice choice!", "いいね！"],
     ]),
     T("Let's play airport! I'm the clerk. Which country, please?", "くうこうごっこを しよう！ わたしは かかりの ひと。どの くにへ？", [
-      ["One ticket to Italy, please!", "イタリアまで 1まい ください！", "Here's your ticket!", "はい、きっぷです！"],
+      ["One ticket to Italy, please!", "イタリアまで 1まい ください！", "Here's your ticket!", "はい、チケットです！"],
       ["Two tickets to Egypt, please!", "エジプトまで 2まい ください！", "Two tickets! Here you are!", "2まいね！ はい、どうぞ！"],
     ]),
   ], ["Have a nice trip!", "いい たびを！"]),
@@ -370,7 +370,7 @@ export const WORLD_09: LessonRolePlay[] = [
     ]),
     T("I love animals! Where can I see animals?", "どうぶつが だいすきなの！ どこで どうぶつが みられる？", [
       ["You can see kangaroos in Australia.", "オーストラリアで カンガルーが みられますよ。", "Kangaroos! So fun!", "カンガルー！ たのしそう！"],
-      ["Let's go to Africa! You can see lions there.", "アフリカに いきましょう！ そこでは ライオンが みられます。", "Lions! Big and strong!", "ライオン！ おおきくて つよい！"],
+      ["Let's go to Kenya! You can see lions there.", "ケニアに いきましょう！ そこでは ライオンが みられます。", "Lions! Big and strong!", "ライオン！ おおきくて つよい！"],
     ]),
     T("I want to see big mountains, too. Any ideas?", "おおきな やまも みたいな。いい ところ ある？", [
       ["How about Canada? You can see beautiful mountains.", "カナダは どうですか？ うつくしい やまが みられます。", "That sounds fun!", "たのしそう！"],
@@ -380,9 +380,9 @@ export const WORLD_09: LessonRolePlay[] = [
       ["You can go by plane.", "ひこうきで いけますよ。", "A plane! Exciting!", "ひこうき！ わくわく！"],
       ["You can take a big ship!", "おおきな ふねで いけますよ！", "A ship! I love the sea!", "ふね！ うみ、だいすき！"],
     ]),
-    T("Great! One ticket, please!", "いいね！ きっぷを 1まい ください！", [
+    T("Great! One ticket, please!", "いいね！ チケットを 1まい ください！", [
       ["Here you are. Have a nice trip!", "はい、どうぞ。いい たびを！", "Thank you! I'm so excited!", "ありがとう！ すごく わくわくする！"],
-      ["Here's your ticket! Have fun!", "きっぷです！ たのしんで きてね！", "Thanks! I can't wait!", "ありがとう！ まちきれない！"],
+      ["Here's your ticket! Have fun!", "チケットです！ たのしんで きてね！", "Thanks! I can't wait!", "ありがとう！ まちきれない！"],
     ]),
   ], ["Thank you! You're a great travel agent!", "ありがとう！ すてきな りょこうがいしゃの ひとだね！"]),
 
@@ -608,7 +608,7 @@ export const WORLD_09: LessonRolePlay[] = [
       ["Yes! I was very happy!", "うん！ すごく うれしかった！", "I'm happy, too!", "ぼくも うれしい！"],
     ]),
     T("Now you ask me!", "こんどは きみが きいてみて！", [
-      ["What did you do on Sunday?", "にちようびは なにを したの？", "I played with the cows on the farm!", "ぼくじょうで うしと あそんだよ！"],
+      ["What did you do on Sunday?", "にちようびは なにを したの？", "I played with the cows on the farm!", "のうじょうで うしと あそんだよ！"],
       ["What did you do on Sunday, Birimo?", "ビリモは にちようび なにを したの？", "I played tag with the cows! Moo!", "うしと おにごっこを したよ！ モー！"],
     ]),
     T("Did you play any games?", "なにか ゲームを した？", [

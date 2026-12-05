@@ -99,7 +99,7 @@
           "emoji": "🌏"
         }
       ],
-      "teacherScript": "ワールド10 いのちの海へ ようこそ！「Where do sea turtles live?」で すんでいる ところを きこう。c は e・i・y の まえで「ス」！",
+      "teacherScript": "ワールド10 いのちのうみへ ようこそ！「Where do sea turtles live?」で すんでいる ところを きこう。c は e・i・y の まえで「ス」！",
       "conversation": {
         "scene": "The first day at the Ocean of Life aquarium",
         "sceneJa": "いのちのうみの すいぞくかんの はじめての ひ",
@@ -1496,8 +1496,8 @@
                   "en": "They eat bamboo?",
                   "ja": "ささを たべる？",
                   "reply": {
-                    "en": "Good try! That's pandas. Koalas eat leaves!",
-                    "ja": "おしい！ それは パンダ。コアラは はっぱを たべるよ！"
+                    "en": "Good try! Pandas eat bamboo. Koalas eat leaves!",
+                    "ja": "おしい！ パンダは ささを たべるよ。コアラは はっぱを たべるよ！"
                   }
                 }
               ]
@@ -2123,8 +2123,8 @@
                   }
                 },
                 {
-                  "en": "We can use eco bags.",
-                  "ja": "エコバッグを つかえるよ。",
+                  "en": "We can use our own bags.",
+                  "ja": "じぶんの ふくろを つかえるよ。",
                   "reply": {
                     "en": "Yes! No plastic bags!",
                     "ja": "そう！ ビニールぶくろは つかわない！"
@@ -2699,7 +2699,7 @@
             {
               "partner": {
                 "en": "Next one! They have eight legs. They live in the sea. Guess!",
-                "ja": "つぎ！ あしが 8ほん。うみに すんでいるよ。あててね！"
+                "ja": "つぎ！ あしが 8ぽん。うみに すんでいるよ。あててね！"
               },
               "answers": [
                 {
@@ -4588,11 +4588,11 @@
                   }
                 },
                 {
-                  "en": "It's from Niigata! I can read it.",
-                  "ja": "にいがたから だよ！ よめるよ。",
+                  "en": "It's from Niigata! It's on the menu.",
+                  "ja": "にいがたから だよ！ こんだてひょうに かいてあるよ。",
                   "reply": {
-                    "en": "Great reading!",
-                    "ja": "じょうずに よめたね！"
+                    "en": "Great job! You found it!",
+                    "ja": "よく みつけたね！"
                   }
                 }
               ]
@@ -5362,7 +5362,7 @@
             "kind": "words",
             "lang": "mix",
             "say": "Food chain. Who eats what, link by link. Hold hands like a chain! food chain は たべものの つながり。Food chain!",
-            "subtitleJa": "food chain。だれが なにを たべるか、わの ように つながって いるよ。くさりみたいに てを つないで！ food chain は「たべものの つながり」。food chain！",
+            "subtitleJa": "food chain。だれが なにを たべるか、くさりの ように つながって いるよ。くさりみたいに てを つないで！ food chain は「たべものの つながり」。food chain！",
             "subtitleEn": "Food chain. Who eats what, link by link. Hold hands like a chain! Food chain!",
             "gesture": "mime",
             "slide": {
@@ -6036,9 +6036,9 @@
           {
             "kind": "words",
             "lang": "mix",
-            "say": "Menu. The list of today's food. Read it! menu は こんだて。Menu!",
-            "subtitleJa": "menu。きょうの たべものの リスト。よんでみて！ menu は「こんだて」。menu！",
-            "subtitleEn": "Menu. The list of today's food. Read it! Menu!",
+            "say": "Menu. The list of today's food. Let's look! menu は こんだて。Menu!",
+            "subtitleJa": "menu。きょうの たべものの リスト。みてみよう！ menu は「こんだて」。menu！",
+            "subtitleEn": "Menu. The list of today's food. Let's look! Menu!",
             "gesture": "point",
             "slide": {
               "title": "ことば",
@@ -7094,8 +7094,8 @@
             },
             {
               "partner": {
-                "en": "My friend Lily lives in Australia. She goes to the beach at Christmas! What do you do at Christmas?",
-                "ja": "ともだちの リリーは オーストラリアに すんでいるよ。クリスマスには うみに いくんだって！ きみは クリスマスに なにを する？"
+                "en": "Ms. Emma's niece Lily lives in Australia. She goes to the beach at Christmas! What do you do at Christmas?",
+                "ja": "エマせんせいの めいっこの リリーは オーストラリアに すんでいるよ。クリスマスには うみに いくんだって！ きみは クリスマスに なにを する？"
               },
               "answers": [
                 {
@@ -8906,7 +8906,7 @@
           "emoji": "7️⃣"
         }
       ],
-      "teacherScript": "せかいの こどもの 1日を はっぴょうしよう！「In Finland, children start school at seven.」 おわりの y の「イー」と「アイ」も ふりかえるよ。",
+      "teacherScript": "せかいの こどもの 1にちを はっぴょうしよう！「In Finland, children start school at seven.」 おわりの y の「イー」と「アイ」も ふりかえるよ。",
       "conversation": {
         "scene": "A presentation about children's days around the world",
         "sceneJa": "せかいの こどもの 1にち はっぴょうかい",
@@ -13950,7 +13950,7 @@
           "emoji": "📄"
         },
         {
-          "en": "eco bag",
+          "en": "reusable bag",
           "ja": "エコバッグ",
           "emoji": "👜",
           "abstract": true
@@ -13968,7 +13968,7 @@
           },
           {
             "speaker": "Riko",
-            "en": "We can use our own bags. I have an eco bag.",
+            "en": "We can use our own bags. I have a reusable bag.",
             "ja": "じぶんの ふくろを つかえるよ。わたし エコバッグを もってる。"
           },
           {
@@ -14008,7 +14008,7 @@
                   "en": "We can use our own bags.",
                   "ja": "じぶんの ふくろを つかえるよ。",
                   "reply": {
-                    "en": "Yes! Eco bags are great!",
+                    "en": "Yes! Reusable bags are great!",
                     "ja": "そう！ エコバッグ、いいね！"
                   }
                 },
@@ -14096,7 +14096,7 @@
             },
             {
               "partner": {
-                "en": "I have an eco bag. Do you have one?",
+                "en": "I have a reusable bag. Do you have one?",
                 "ja": "ぼくは エコバッグを もってるよ。きみは もってる？"
               },
               "answers": [
@@ -14216,14 +14216,14 @@
           {
             "kind": "words",
             "lang": "mix",
-            "say": "Eco bag. Your own bag for shopping. Eco bag! なんども つかえる ふくろ。",
-            "subtitleJa": "eco bag。かいものに つかう じぶんの ふくろ。eco bag は「なんども つかえる ふくろ」。",
-            "subtitleEn": "Eco bag. Your own bag for shopping. Eco bag!",
+            "say": "Reusable bag. Your own bag for shopping. Reusable bag! なんども つかえる ふくろ。",
+            "subtitleJa": "reusable bag。かいものに つかう じぶんの ふくろ。reusable bag は「なんども つかえる ふくろ」。",
+            "subtitleEn": "Reusable bag. Your own bag for shopping. Reusable bag!",
             "gesture": "mime",
             "slide": {
               "title": "ことば",
               "items": [
-                "eco bag"
+                "reusable bag"
               ],
               "emoji": "👜"
             },
@@ -14232,15 +14232,15 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "I ask, Reduce, reuse, recycle! What can we do? Riko holds up her bag. We can use our own bags. I have an eco bag. かわいい ふくろ！",
+            "say": "I ask, Reduce, reuse, recycle! What can we do? Riko holds up her bag. We can use our own bags. I have a reusable bag. かわいい ふくろ！",
             "subtitleJa": "わたし「へらす、もう いちど つかう、リサイクル！ なにが できる？」 リコちゃんが ふくろを みせる。「じぶんの ふくろを つかえるよ。わたし エコバッグを もってる。」 かわいい ふくろ！",
-            "subtitleEn": "I ask, Reduce, reuse, recycle! What can we do? Riko holds up her bag. We can use our own bags. I have an eco bag.",
+            "subtitleEn": "I ask, Reduce, reuse, recycle! What can we do? Riko holds up her bag. We can use our own bags. I have a reusable bag.",
             "gesture": "open_hands",
             "slide": {
               "title": "かいわ",
               "items": [
                 "Reduce, reuse, recycle! What can we do?",
-                "We can use our own bags. I have an eco bag."
+                "We can use our own bags. I have a reusable bag."
               ],
               "emoji": "👜"
             }
@@ -15781,8 +15781,8 @@
             "ja": "ウミガメは きけんな めに あっています。"
           },
           {
-            "en": "We can use eco bags.",
-            "ja": "エコバッグを つかえます。"
+            "en": "We can use our own bags.",
+            "ja": "じぶんの ふくろを つかえます。"
           }
         ],
         "testPoints": [
@@ -15877,8 +15877,8 @@
           },
           {
             "speaker": "Haru",
-            "en": "Next, what can we do? We can use eco bags.",
-            "ja": "つぎは なにが できるか。エコバッグを つかえるよ。"
+            "en": "Next, what can we do? We can use our own bags.",
+            "ja": "つぎは なにが できるか。じぶんの ふくろを つかえるよ。"
           },
           {
             "speaker": "Riko",
@@ -15952,8 +15952,8 @@
               },
               "answers": [
                 {
-                  "en": "We can use eco bags.",
-                  "ja": "エコバッグを つかえるよ。",
+                  "en": "We can use our own bags.",
+                  "ja": "じぶんの ふくろを つかえるよ。",
                   "reply": {
                     "en": "Good! Easy for everyone!",
                     "ja": "いいね！ だれでも できる！"
@@ -15995,13 +15995,13 @@
             },
             {
               "partner": {
-                "en": "Now say the whole speech! Ready?",
-                "ja": "こんどは スピーチを ぜんぶ いって！ いい？"
+                "en": "Now say your speech! Ready?",
+                "ja": "こんどは スピーチを いって みて！ いい？"
               },
               "answers": [
                 {
-                  "en": "Sea turtles are in danger. We can use eco bags.",
-                  "ja": "ウミガメが あぶない。エコバッグを つかえるよ。",
+                  "en": "Sea turtles are in danger. We can use our own bags.",
+                  "ja": "ウミガメが あぶない。じぶんの ふくろを つかえるよ。",
                   "reply": {
                     "en": "Wonderful speech!",
                     "ja": "すばらしい スピーチ！"
@@ -16052,9 +16052,9 @@
           {
             "kind": "goal",
             "lang": "mix",
-            "say": "Today's goal. Make a speech in three steps. Sea turtles are in danger. We can use eco bags. Let's save the sea turtles. もんだい、できる こと、よびかけ。",
-            "subtitleJa": "きょうの ゴール。3つの ステップで スピーチを つくろう。「ウミガメが あぶない。」「エコバッグを つかえる。」「ウミガメを まもろう。」 もんだい、できる こと、よびかけ。",
-            "subtitleEn": "Today's goal. Make a speech in three steps. Sea turtles are in danger. We can use eco bags. Let's save the sea turtles.",
+            "say": "Today's goal. Make a speech in three steps. Sea turtles are in danger. We can use our own bags. Let's save the sea turtles. もんだい、できる こと、よびかけ。",
+            "subtitleJa": "きょうの ゴール。3つの ステップで スピーチを つくろう。「ウミガメが あぶない。」「じぶんの ふくろを つかえる。」「ウミガメを まもろう。」 もんだい、できる こと、よびかけ。",
+            "subtitleEn": "Today's goal. Make a speech in three steps. Sea turtles are in danger. We can use our own bags. Let's save the sea turtles.",
             "gesture": "point",
             "slide": {
               "title": "きょうの ゴール",
@@ -16147,14 +16147,14 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Haru says, Next, what can we do? We can use eco bags. Riko finishes. Last, ask everyone to help. Let's save the sea turtles! さいごは よびかけ だね。",
-            "subtitleJa": "ハルくん「つぎは なにが できるか。エコバッグを つかえるよ。」 リコちゃんが しめくくる。「さいごに みんなに よびかける。ウミガメを まもろう！」 さいごは よびかけ だね。",
-            "subtitleEn": "Haru says, Next, what can we do? We can use eco bags. Riko finishes. Last, ask everyone to help. Let's save the sea turtles!",
+            "say": "Haru says, Next, what can we do? We can use our own bags. Riko finishes. Last, ask everyone to help. Let's save the sea turtles! さいごは よびかけ だね。",
+            "subtitleJa": "ハルくん「つぎは なにが できるか。じぶんの ふくろを つかえるよ。」 リコちゃんが しめくくる。「さいごに みんなに よびかける。ウミガメを まもろう！」 さいごは よびかけ だね。",
+            "subtitleEn": "Haru says, Next, what can we do? We can use our own bags. Riko finishes. Last, ask everyone to help. Let's save the sea turtles!",
             "gesture": "open_hands",
             "slide": {
               "title": "かいわ",
               "items": [
-                "Next, what can we do? We can use eco bags.",
+                "Next, what can we do? We can use our own bags.",
                 "Last, ask everyone to help. Let's save the sea turtles!"
               ],
               "emoji": "👜"
@@ -16171,7 +16171,7 @@
               "title": "つかいかた",
               "items": [
                 "Sea turtles are in danger.",
-                "We can use eco bags.",
+                "We can use our own bags.",
                 "Let's save the sea turtles."
               ],
               "emoji": "💡"
@@ -16285,14 +16285,14 @@
           {
             "kind": "repeat",
             "lang": "en",
-            "say": "We can use eco bags.",
-            "subtitleJa": "「エコバッグを つかえます。」",
-            "subtitleEn": "We can use eco bags.",
+            "say": "We can use our own bags.",
+            "subtitleJa": "「じぶんの ふくろを つかえます。」",
+            "subtitleEn": "We can use our own bags.",
             "gesture": "nod",
             "slide": {
               "title": "いってみよう",
               "items": [
-                "We can use eco bags."
+                "We can use our own bags."
               ],
               "emoji": "🎤"
             },
@@ -16373,7 +16373,7 @@
               "title": "きょうの まとめ",
               "items": [
                 "Sea turtles are in danger.",
-                "We can use eco bags.",
+                "We can use our own bags.",
                 "Let's save the sea turtles."
               ],
               "emoji": "🌟"
@@ -16790,7 +16790,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Birimo says, Welcome to the Earth Quiz Show! Question one. Where do sea turtles live? Bzzz! Haru buzzes in. Sea turtles live in warm seas! Correct!",
-            "subtitleJa": "ビリモ「ちきゅう クイズショーへ ようこそ！ だい1もん。ウミガメは どこに すんでいる？」 ブー！ ハルくんが ボタンを おす。「ウミガメは あたたかい うみに すんでいる！」 せいかい！",
+            "subtitleJa": "ビリモ「ちきゅう クイズショーへ ようこそ！ だい1もん。ウミガメは どこに すんでいる？」 ピコーン！ ハルくんが ボタンを おす。「ウミガメは あたたかい うみに すんでいる！」 せいかい！",
             "subtitleEn": "Birimo says, Welcome to the Earth Quiz Show! Question one. Where do sea turtles live? Bzzz! Haru buzzes in. Sea turtles live in warm seas! Correct!",
             "gesture": "open_hands",
             "slide": {
@@ -16876,7 +16876,7 @@
             "kind": "tpr",
             "lang": "mix",
             "say": "Quiz moves! Think hard. Hmm... Now, press the buzzer. Bzzz! はやく おして！",
-            "subtitleJa": "クイズの うごき！ よく かんがえて。うーん… つぎは ボタンを おして。ブー！ はやく おして！",
+            "subtitleJa": "クイズの うごき！ よく かんがえて。うーん… つぎは ボタンを おして。ピコーン！ はやく おして！",
             "subtitleEn": "Quiz moves! Think hard. Hmm... Now, press the buzzer. Bzzz!",
             "gesture": "mime",
             "slide": {
@@ -17771,7 +17771,7 @@
           "emoji": "🏝️"
         }
       ],
-      "teacherScript": "いのちの海 ふりかえり さんぽ！いきもの・せかいの くらし・おすすめ・できる ことを つなげよう。「In Japan, people eat fish. Let's keep the sea clean.」",
+      "teacherScript": "いのちのうみ ふりかえり さんぽ！いきもの・せかいの くらし・おすすめ・できる ことを つなげよう。「In Japan, people eat fish. Let's keep the sea clean.」",
       "conversation": {
         "scene": "A review walk around the Ocean of Life island",
         "sceneJa": "いのちのうみの しま ふりかえり さんぽ",
@@ -17788,8 +17788,8 @@
           },
           {
             "speaker": "Riko",
-            "en": "We can save water. We can use eco bags, too.",
-            "ja": "みずを たいせつに できるね。エコバッグも つかえる。"
+            "en": "We can save water. We can use our own bags, too.",
+            "ja": "みずを たいせつに できるね。じぶんの ふくろも つかえる。"
           },
           {
             "speaker": "Birimo",
@@ -17960,8 +17960,8 @@
                   }
                 },
                 {
-                  "en": "We can use eco bags.",
-                  "ja": "エコバッグを つかえるよ。",
+                  "en": "We can use our own bags.",
+                  "ja": "じぶんの ふくろを つかえるよ。",
                   "reply": {
                     "en": "Yes! No plastic bags!",
                     "ja": "そう！ ビニールぶくろは つかわない！"
@@ -18107,14 +18107,14 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Riko says, We can save water. We can use eco bags, too. And Birimo spins around. This island is my favorite place! ビリモ、うれしそう！",
-            "subtitleJa": "リコちゃん「みずを たいせつに できるね。エコバッグも つかえる。」 そして ビリモが くるくる まわる。「この しまは ぼくの おきにいりの ばしょ！」 ビリモ、うれしそう！",
-            "subtitleEn": "Riko says, We can save water. We can use eco bags, too. And Birimo spins around. This island is my favorite place!",
+            "say": "Riko says, We can save water. We can use our own bags, too. And Birimo spins around. This island is my favorite place! ビリモ、うれしそう！",
+            "subtitleJa": "リコちゃん「みずを たいせつに できるね。じぶんの ふくろも つかえる。」 そして ビリモが くるくる まわる。「この しまは ぼくの おきにいりの ばしょ！」 ビリモ、うれしそう！",
+            "subtitleEn": "Riko says, We can save water. We can use our own bags, too. And Birimo spins around. This island is my favorite place!",
             "gesture": "open_hands",
             "slide": {
               "title": "かいわ",
               "items": [
-                "We can save water. We can use eco bags, too.",
+                "We can save water. We can use our own bags, too.",
                 "This island is my favorite place!"
               ],
               "emoji": "🏝️"
@@ -18351,7 +18351,7 @@
       "titleJa": "ワールド10 そうふくしゅう",
       "school": {
         "grade": "小6",
-        "topic": "まとめ：6ねんせいちゅうばん はっぴょうかい（ワールド10 ぜんぶ）",
+        "topic": "まとめ：はっぴょうかい（ワールド10 ぜんぶ）",
         "grammar": "Where do ～ live? / ～ is from ～. / In ～, people ～. / I recommend ～. / We can ～. Let's ～.",
         "expressions": [
           {
@@ -18457,15 +18457,15 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Congratulations! ワールド10 さいごの レッスン！まずは スピード TPR。そのあと 小6中盤 はっぴょうかい。いきもの・たべもの・せかい・おすすめ・できる こと、ぜんぶ つかおう！つぎは ボスせんだよ。",
+      "teacherScript": "Congratulations! ワールド10 さいごの レッスン！まずは スピード TPR。そのあと ワールド10 はっぴょうかい。いきもの・たべもの・せかい・おすすめ・できる こと、ぜんぶ つかおう！つぎは ボスせんだよ。",
       "conversation": {
-        "scene": "The Grade 6 mid-year show on the Ocean of Life stage",
-        "sceneJa": "いのちのうみの ステージで 6ねんせいちゅうばん はっぴょうかい",
+        "scene": "The World 10 show on the Ocean of Life stage",
+        "sceneJa": "いのちのうみの ステージで ワールド10 はっぴょうかい",
         "lines": [
           {
             "speaker": "Ms. Emma",
-            "en": "Welcome to the Grade 6 mid-year show!",
-            "ja": "6ねんせいちゅうばん はっぴょうかいへ ようこそ！"
+            "en": "Welcome to our big show!",
+            "ja": "おおきな はっぴょうかいへ ようこそ！"
           },
           {
             "speaker": "Kiko",
@@ -18627,8 +18627,8 @@
                   }
                 },
                 {
-                  "en": "We can use eco bags. Let's save the sea!",
-                  "ja": "エコバッグを つかえる。うみを まもろう！",
+                  "en": "We can use our own bags. Let's save the sea!",
+                  "ja": "じぶんの ふくろを つかえる。うみを まもろう！",
                   "reply": {
                     "en": "Yes! Strong words!",
                     "ja": "そう！ つよい ことば！"
@@ -18680,9 +18680,9 @@
           {
             "kind": "greet",
             "lang": "mix",
-            "say": "Welcome, everyone, to the Grade 6 mid-year show! It's the very last lesson of World 10! ワールド10 さいごの はっぴょうかい！",
-            "subtitleJa": "みなさん、6ねんせいちゅうばん はっぴょうかいへ ようこそ！ ワールド10の ほんとうに さいごの レッスン！ ワールド10 さいごの はっぴょうかい！",
-            "subtitleEn": "Welcome, everyone, to the Grade 6 mid-year show! It's the very last lesson of World 10!",
+            "say": "Welcome, everyone, to our big show! It's the very last lesson of World 10! ワールド10 さいごの はっぴょうかい！",
+            "subtitleJa": "みなさん、おおきな はっぴょうかいへ ようこそ！ ワールド10の ほんとうに さいごの レッスン！ ワールド10 さいごの はっぴょうかい！",
+            "subtitleEn": "Welcome, everyone, to our big show! It's the very last lesson of World 10!",
             "gesture": "wave",
             "slide": {
               "title": "ワールド10 そうふくしゅう",
@@ -18774,14 +18774,14 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "I say, Welcome to the Grade 6 mid-year show! Kiko is first. Sea turtles live in the sea. They are in danger. But we can help! だいじょうぶ。",
-            "subtitleJa": "わたし「6ねんせいちゅうばん はっぴょうかいへ ようこそ！」 トップバッターは キコちゃん。「ウミガメは うみに すんでいます。あぶない めに あっています。」 でも わたしたちに できる ことが ある！ だいじょうぶ。",
-            "subtitleEn": "I say, Welcome to the Grade 6 mid-year show! Kiko is first. Sea turtles live in the sea. They are in danger. But we can help!",
+            "say": "I say, Welcome to our big show! Kiko is first. Sea turtles live in the sea. They are in danger. But we can help! だいじょうぶ。",
+            "subtitleJa": "わたし「おおきな はっぴょうかいへ ようこそ！」 トップバッターは キコちゃん。「ウミガメは うみに すんでいます。あぶない めに あっています。」 でも わたしたちに できる ことが ある！ だいじょうぶ。",
+            "subtitleEn": "I say, Welcome to our big show! Kiko is first. Sea turtles live in the sea. They are in danger. But we can help!",
             "gesture": "open_hands",
             "slide": {
               "title": "かいわ",
               "items": [
-                "Welcome to the Grade 6 mid-year show!",
+                "Welcome to our big show!",
                 "Sea turtles live in the sea. They are in danger."
               ],
               "emoji": "🐢"

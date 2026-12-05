@@ -46,6 +46,11 @@ export function fixDateReading(s: string): string {
 }
 
 const SKIP_PATHS = new Set(["school.grade"]);
+
+// テストから fixDateReading を よむ ときは うごかさない
+if (/content-kana-sweep/.test(process.argv[1] ?? "")) main();
+
+function main() {
 const [fromArg, toArg, outFile] = process.argv.slice(2);
 const from = Number(fromArg);
 const to = Number(toArg);
@@ -74,3 +79,4 @@ for (let w = from; w <= to; w++) {
 writeFileSync(outFile, `${JSON.stringify(patches, null, 1)}\n`);
 console.log(`パッチ ${patches.length}`);
 if (left.length) console.error(`のこった 漢字 ${left.length}:\n${left.join("\n")}`);
+}

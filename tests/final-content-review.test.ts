@@ -1,6 +1,9 @@
+import { readFileSync } from "node:fs";
+import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { getLesson, itemsOfLesson } from "@/lib/curriculum";
-import { letterTip, makeQuestion, seededRng } from "@/lib/curriculum/questions";
+import { letterTip, magicEReading, makeQuestion, seededRng } from "@/lib/curriculum/questions";
+import { fixDateReading } from "../scripts/content-kana-sweep";
 
 const phonicsItems = (n: number) => itemsOfLesson(getLesson(n)!).filter((i) => i.kind === "PHONICS");
 
@@ -33,5 +36,57 @@ describe("FINAL 3: フォニックスの「さいしょ／さいごの おと」
   it("k は「c と k は …」の コツを つかう（L141 kitten）", () => {
     const kitten = phonicsItems(141).find((i) => i.text === "kitten")!;
     expect(letterTip(kitten, "k")).toMatch(/^c と k は /);
+  });
+});
+
+describe("FINAL 3（ワールド6〜10）: マジック e の クイズ", () => {
+  it("u_e は ことばで「ユー」か「ウー」（rule・June は ウー、cute・use は ユー）", () => {
+    expect(magicEReading("rule", "u")).toContain("ながい「ウー」");
+    expect(magicEReading("June", "u")).toContain("ながい「ウー」");
+    expect(magicEReading("flute", "u")).toContain("ながい「ウー」");
+    expect(magicEReading("cute", "u")).toContain("なまえの「ユー」");
+    expect(magicEReading("cubes", "u")).toContain("なまえの「ユー」");
+    expect(magicEReading("use", "u")).toContain("なまえの「ユー」");
+    expect(magicEReading("cake", "a")).toContain("なまえの「エイ」");
+  });
+
+  it("もんだいは「a i u e o」と いわない（こたえが a_e の ことも ある）", () => {
+    for (const it of phonicsItems(151)) {
+      const q = makeQuestion(it, "phonics_sound", itemsOfLesson(getLesson(151)!), seededRng(3), 0);
+      expect(q.promptJa).not.toContain("a i u e o");
+    }
+  });
+});
+
+describe("FINAL 3（ワールド6〜10）: 子どもに みせる 文", () => {
+  /** L151〜300 の 文字（school.grade は もともと 小1 などを みせる ので のぞく） */
+  const texts: { L: number; path: string; s: string }[] = [];
+  const walk = (v: unknown, p: string, L: number) => {
+    if (typeof v === "string") { if (p !== "school.grade") texts.push({ L, path: p, s: v }); }
+    else if (Array.isArray(v)) v.forEach((x, i) => walk(x, `${p}[${i}]`, L));
+    else if (v && typeof v === "object") for (const [k, x] of Object.entries(v)) walk(x, p ? `${p}.${k}` : k, L);
+  };
+  for (let w = 6; w <= 10; w++) {
+    const data = JSON.parse(readFileSync(path.join("content/curriculum/worlds", `world-${String(w).padStart(2, "0")}.json`), "utf8")) as { lessons: Record<string, unknown>[] };
+    for (const l of data.lessons) walk(l, "", l.lessonNo as number);
+  }
+
+  it("漢字が ない（1・2年生）", () => {
+    expect(texts.filter((t) => /[一-鿿々]/u.test(t.s)).map((t) => `L${t.L} ${t.path}`)).toEqual([]);
+  });
+
+  it("「4ねんせい」「Grade 6」などの 学年を いわない（L201〜 は 2年生。grade の ことば L270 は 2ねんせい）", () => {
+    const bad = texts.filter((t) => /[3-6]\s?ねんせい|Grade [3-6]|(third|fourth|fifth|sixth)[- ]grade/i.test(t.s));
+    expect(bad.map((t) => `L${t.L} ${t.path}: ${t.s.slice(0, 40)}`)).toEqual([]);
+  });
+
+  it("ひづけは とくべつな よみ（5がつ いつか）", () => {
+    expect(fixDateReading("たんじょうびは 5がつ 5にち。")).toBe("たんじょうびは 5がつ いつか。");
+    expect(fixDateReading("2がつ 29にち")).toBe("2がつ 29にち");
+    expect(texts.filter((t) => /がつ\s?(10|[1-9]|14|20|24)にち/.test(t.s)).map((t) => `L${t.L} ${t.path}`)).toEqual([]);
+  });
+
+  it("eco bag（和製英語）を つかわない", () => {
+    expect(texts.filter((t) => /eco bag/i.test(t.s)).map((t) => `L${t.L} ${t.path}`)).toEqual([]);
   });
 });

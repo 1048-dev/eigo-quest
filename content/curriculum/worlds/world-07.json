@@ -100,7 +100,7 @@
           "emoji": "🏝️"
         }
       ],
-      "teacherScript": "ワールド7「ひかりの島」へ ようこそ！ここからは あたらしい テーマ。まずは じこしょうかい。「My name is ～.」で なまえを いおう。あいてには「Nice to meet you.」",
+      "teacherScript": "ワールド7「ひかりのしま」へ ようこそ！ここからは あたらしい テーマ。まずは じこしょうかい。「My name is ～.」で なまえを いおう。あいてには「Nice to meet you.」",
       "conversation": {
         "scene": "The first day in a new class on the Island of Light",
         "sceneJa": "ひかりのしまの あたらしい クラスの はじめての ひ",
@@ -2534,7 +2534,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "まとめの 日！ なまえカードを つかって じこしょうかい。「My name is Kiko. I like cats.」 つづりも きいてみよう。",
+      "teacherScript": "まとめの ひ！ なまえカードを つかって じこしょうかい。「My name is Kiko. I like cats.」 つづりも きいてみよう。",
       "conversation": {
         "scene": "Swapping name cards on the beach",
         "sceneJa": "はまべで なまえカード こうかん",
@@ -2696,7 +2696,7 @@
           {
             "kind": "greet",
             "lang": "mix",
-            "say": "Hello, beach friends! Listen. Splash, splash! The waves are singing. きょうは はまべで まとめの 日。 Let's swap name cards!",
+            "say": "Hello, beach friends! Listen. Splash, splash! The waves are singing. きょうは はまべで まとめの ひ。 Let's swap name cards!",
             "subtitleJa": "はまべの みんな、こんにちは！ きいて。ザブン、ザブン！ なみが うたってる。きょうは はまべで まとめの ひ。なまえカードを こうかんしよう！",
             "subtitleEn": "Hello, beach friends! Listen. Splash, splash! The waves are singing. Let's swap name cards!",
             "gesture": "wave",
@@ -3671,7 +3671,7 @@
           },
           {
             "en": "My birthday is May 5th.",
-            "ja": "たんじょうびは 5がつ 5にち。"
+            "ja": "たんじょうびは 5がつ いつか。"
           },
           {
             "en": "Happy birthday!",
@@ -3762,12 +3762,12 @@
           {
             "speaker": "Haru",
             "en": "My birthday is May 5th.",
-            "ja": "5がつ 5にち です。"
+            "ja": "5がつ いつか です。"
           },
           {
             "speaker": "Riko",
             "en": "My birthday is June 2nd. When is your birthday, Birimo?",
-            "ja": "わたしは 6がつ 2にち。ビリモの たんじょうびは いつ？"
+            "ja": "わたしは 6がつ ふつか。ビリモの たんじょうびは いつ？"
           },
           {
             "speaker": "Birimo",
@@ -3931,7 +3931,7 @@
             "kind": "goal",
             "lang": "mix",
             "say": "Today's goal: When is your birthday? My birthday is May 5th. 5th は fifth と よむよ。",
-            "subtitleJa": "きょうの ゴール：「たんじょうびは いつ？」「たんじょうびは 5がつ 5にち。」 5th は fifth と よむよ。",
+            "subtitleJa": "きょうの ゴール：「たんじょうびは いつ？」「たんじょうびは 5がつ いつか。」 5th は fifth と よむよ。",
             "subtitleEn": "Today's goal: When is your birthday? My birthday is May 5th.",
             "gesture": "point",
             "slide": {
@@ -4010,7 +4010,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Interview time! Haru, when is your birthday? Haru grins. My birthday is May 5th. Riko says, My birthday is June 2nd. When is your birthday, Birimo? 2nd は second と よむよ。",
-            "subtitleJa": "インタビューの じかん！「ハル、たんじょうびは いつ？」 ハルくんが にこっ。「5がつ 5にち です。」 リコちゃん「わたしは 6がつ 2にち。ビリモの たんじょうびは いつ？」 2nd は second と よむよ。",
+            "subtitleJa": "インタビューの じかん！「ハル、たんじょうびは いつ？」 ハルくんが にこっ。「5がつ いつか です。」 リコちゃん「わたしは 6がつ ふつか。ビリモの たんじょうびは いつ？」 2nd は second と よむよ。",
             "subtitleEn": "Interview time! Haru, when is your birthday? Haru grins. My birthday is May 5th. Riko says, My birthday is June 2nd. When is your birthday, Birimo?",
             "gesture": "open_hands",
             "slide": {
@@ -4034,7 +4034,7 @@
               "title": "かいわ",
               "items": [
                 "My birthday is February 29th! It's a special day.",
-                "Wow! Happy birthday, everyone!"
+                "Wow! Birthdays are fun!"
               ],
               "emoji": "🎉"
             }
@@ -4165,7 +4165,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "My birthday is May 5th.",
-            "subtitleJa": "「たんじょうびは 5がつ 5にち。」",
+            "subtitleJa": "「たんじょうびは 5がつ いつか。」",
             "subtitleEn": "My birthday is May 5th.",
             "gesture": "nod",
             "slide": {
@@ -4196,7 +4196,7 @@
           {
             "kind": "repeat",
             "lang": "mix",
-            "say": "Your turn! My birthday is... ほんとうの 日でなくても いいよ。 すきな 日で いってね。",
+            "say": "Your turn! My birthday is... ほんとうの ひで なくても いいよ。 すきな ひで いってね。",
             "subtitleJa": "あなたの ばん！ My birthday is の あとに ひにちを いってね。ほんとうの ひでなくても いいよ。すきな ひで いってね。",
             "subtitleEn": "Your turn! My birthday is...",
             "gesture": "open_hands",
@@ -4275,7 +4275,7 @@
         "expressions": [
           {
             "en": "My birthday is July 3rd.",
-            "ja": "たんじょうびは 7がつ 3にち。",
+            "ja": "たんじょうびは 7がつ みっか。",
             "core": true
           },
           {
@@ -4366,17 +4366,17 @@
           {
             "speaker": "Kiko",
             "en": "My birthday is July 3rd.",
-            "ja": "わたしの たんじょうびは 7がつ 3にち。"
+            "ja": "わたしの たんじょうびは 7がつ みっか。"
           },
           {
             "speaker": "Haru",
             "en": "July 3rd? My birthday is May 5th. I'm first!",
-            "ja": "7がつ 3にち？ぼくは 5がつ 5にち。ぼくが さき！"
+            "ja": "7がつ みっか？ぼくは 5がつ いつか。ぼくが さき！"
           },
           {
             "speaker": "Riko",
             "en": "My birthday is June 2nd. I'm second.",
-            "ja": "わたしは 6がつ 2にち。2ばんめ。"
+            "ja": "わたしは 6がつ ふつか。2ばんめ。"
           },
           {
             "speaker": "Kiko",
@@ -4535,7 +4535,7 @@
             "kind": "goal",
             "lang": "mix",
             "say": "Today's goal: dates! First, second, third, fourth, fifth. My birthday is July 3rd. ひづけの いいかたを おぼえよう。",
-            "subtitleJa": "きょうの ゴール：ひづけ！ ついたち、ふつか、みっか、よっか、いつか。「たんじょうびは 7がつ 3にち。」 ひづけの いいかたを おぼえよう。",
+            "subtitleJa": "きょうの ゴール：ひづけ！ ついたち、ふつか、みっか、よっか、いつか。「たんじょうびは 7がつ みっか。」 ひづけの いいかたを おぼえよう。",
             "subtitleEn": "Today's goal: dates! First, second, third, fourth, fifth. My birthday is July 3rd.",
             "gesture": "point",
             "slide": {
@@ -4614,7 +4614,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "The game starts! Kiko says, My birthday is July 3rd. Haru says, July 3rd? My birthday is May 5th. I'm first! 5がつは 7がつより さき だね。",
-            "subtitleJa": "ゲーム スタート！ キコちゃん「わたしの たんじょうびは 7がつ 3にち。」 ハルくん「7がつ 3にち？ぼくは 5がつ 5にち。ぼくが さき！」 5がつは 7がつより さき だね。",
+            "subtitleJa": "ゲーム スタート！ キコちゃん「わたしの たんじょうびは 7がつ みっか。」 ハルくん「7がつ みっか？ぼくは 5がつ いつか。ぼくが さき！」 5がつは 7がつより さき だね。",
             "subtitleEn": "The game starts! Kiko says, My birthday is July 3rd. Haru says, July 3rd? My birthday is May 5th. I'm first!",
             "gesture": "open_hands",
             "slide": {
@@ -4630,7 +4630,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Riko says, My birthday is June 2nd. I'm second. Kiko laughs. And I'm third! じゅんばんに ならべたね。",
-            "subtitleJa": "リコちゃん「わたしは 6がつ 2にち。2ばんめ。」 キコちゃんが わらう。「じゃあ わたしは 3ばんめ！」 じゅんばんに ならべたね。",
+            "subtitleJa": "リコちゃん「わたしは 6がつ ふつか。2ばんめ。」 キコちゃんが わらう。「じゃあ わたしは 3ばんめ！」 じゅんばんに ならべたね。",
             "subtitleEn": "Riko says, My birthday is June 2nd. I'm second. Kiko laughs. And I'm third!",
             "gesture": "clap",
             "slide": {
@@ -4754,7 +4754,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Repeat after me. My birthday is July 3rd.",
-            "subtitleJa": "まねして いってね。「たんじょうびは 7がつ 3にち。」",
+            "subtitleJa": "まねして いってね。「たんじょうびは 7がつ みっか。」",
             "subtitleEn": "Repeat after me. My birthday is July 3rd.",
             "gesture": "nod",
             "slide": {
@@ -4801,7 +4801,7 @@
           {
             "kind": "repeat",
             "lang": "mix",
-            "say": "Your turn! My birthday is, the month, then the date. ほんとうの 日でなくても いいよ。",
+            "say": "Your turn! My birthday is, the month, then the date. ほんとうの ひで なくても いいよ。",
             "subtitleJa": "あなたの ばん！ My birthday is の あとに つき、それから ひにち。ほんとうの ひでなくても いいよ。",
             "subtitleEn": "Your turn! My birthday is, the month, then the date.",
             "gesture": "open_hands",
@@ -5498,12 +5498,12 @@
         "expressions": [
           {
             "en": "My birthday is October 10th.",
-            "ja": "たんじょうびは 10がつ 10にち。",
+            "ja": "たんじょうびは 10がつ とおか。",
             "core": true
           },
           {
             "en": "When is your birthday? ― My birthday is June 2nd.",
-            "ja": "たんじょうびは いつ？ ― 6がつ 2にち。"
+            "ja": "たんじょうびは いつ？ ― 6がつ ふつか。"
           },
           {
             "en": "Your birthday is in summer!",
@@ -5595,7 +5595,7 @@
           {
             "speaker": "Ms. Emma",
             "en": "Let's make a birthday calendar! My birthday is October 10th.",
-            "ja": "たんじょうび カレンダーを つくろう！せんせいは 10がつ 10にち。"
+            "ja": "たんじょうび カレンダーを つくろう！せんせいは 10がつ とおか。"
           },
           {
             "speaker": "Riko",
@@ -5605,12 +5605,12 @@
           {
             "speaker": "Haru",
             "en": "My birthday is May 5th. It's Children's Day!",
-            "ja": "5がつ 5にち。こどもの ひ！"
+            "ja": "5がつ いつか。こどもの ひ！"
           },
           {
             "speaker": "Kiko",
             "en": "My birthday is December 8th. It's in winter.",
-            "ja": "わたしは 12がつ 8にち。ふゆだよ。"
+            "ja": "わたしは 12がつ ようか。ふゆだよ。"
           },
           {
             "speaker": "Birimo",
@@ -5761,7 +5761,7 @@
             "kind": "goal",
             "lang": "mix",
             "say": "Today's goal: ask and answer. When is your birthday? My birthday is October 10th. ききあって、カレンダーを うめよう。",
-            "subtitleJa": "きょうの ゴール：きいて こたえる。「たんじょうびは いつ？」「たんじょうびは 10がつ 10にち。」 ききあって、カレンダーを うめよう。",
+            "subtitleJa": "きょうの ゴール：きいて こたえる。「たんじょうびは いつ？」「たんじょうびは 10がつ とおか。」 ききあって、カレンダーを うめよう。",
             "subtitleEn": "Today's goal: ask and answer. When is your birthday? My birthday is October 10th.",
             "gesture": "point",
             "slide": {
@@ -5839,8 +5839,8 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "I'll go first. Let's make a birthday calendar! My birthday is October 10th. Riko asks, When is your birthday, Haru? My birthday is May 5th. It's Children's Day! こどもの日 だね。",
-            "subtitleJa": "せんせいから。「たんじょうび カレンダーを つくろう！せんせいは 10がつ 10にち。」 リコちゃん「ハルの たんじょうびは いつ？」「5がつ 5にち。こどもの ひ！」 こどもの ひ だね。",
+            "say": "I'll go first. Let's make a birthday calendar! My birthday is October 10th. Riko asks, When is your birthday, Haru? My birthday is May 5th. It's Children's Day! こどもの ひ だね。",
+            "subtitleJa": "せんせいから。「たんじょうび カレンダーを つくろう！せんせいは 10がつ とおか。」 リコちゃん「ハルの たんじょうびは いつ？」「5がつ いつか。こどもの ひ！」 こどもの ひ だね。",
             "subtitleEn": "I'll go first. Let's make a birthday calendar! My birthday is October 10th. Riko asks, When is your birthday, Haru? My birthday is May 5th. It's Children's Day!",
             "gesture": "open_hands",
             "slide": {
@@ -5857,7 +5857,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Kiko says, My birthday is December 8th. It's in winter. Birimo puts up the last star. Look! Our calendar is finished! みんなの たんじょうびが そろったね。",
-            "subtitleJa": "キコちゃん「わたしは 12がつ 8にち。ふゆだよ。」 ビリモが さいごの ほしを はる。「みて！カレンダーが できた！」 みんなの たんじょうびが そろったね。",
+            "subtitleJa": "キコちゃん「わたしは 12がつ ようか。ふゆだよ。」 ビリモが さいごの ほしを はる。「みて！カレンダーが できた！」 みんなの たんじょうびが そろったね。",
             "subtitleEn": "Kiko says, My birthday is December 8th. It's in winter. Birimo puts up the last star. Look! Our calendar is finished!",
             "gesture": "clap",
             "slide": {
@@ -5873,7 +5873,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Here's a bonus. Riko's birthday is June 2nd. Tell her, Your birthday is in summer! in summer は なつに という いみ だよ。",
-            "subtitleJa": "おまけの ポイント：リコちゃんの たんじょうびは 6がつ 2にち。リコちゃんに いおう。「たんじょうびは なつだね！」 in summer は「なつに」という いみ だよ。",
+            "subtitleJa": "おまけの ポイント：リコちゃんの たんじょうびは 6がつ ふつか。リコちゃんに いおう。「たんじょうびは なつだね！」 in summer は「なつに」という いみ だよ。",
             "subtitleEn": "Here's a bonus. Riko's birthday is June 2nd. Tell her, Your birthday is in summer!",
             "gesture": "nod",
             "slide": {
@@ -5995,7 +5995,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "My birthday is October 10th.",
-            "subtitleJa": "「たんじょうびは 10がつ 10にち。」",
+            "subtitleJa": "「たんじょうびは 10がつ とおか。」",
             "subtitleEn": "My birthday is October 10th.",
             "gesture": "nod",
             "slide": {
@@ -6026,7 +6026,7 @@
           {
             "kind": "repeat",
             "lang": "mix",
-            "say": "Your turn! My birthday is... ほんとうの 日でなくても いいよ。",
+            "say": "Your turn! My birthday is... ほんとうの ひで なくても いいよ。",
             "subtitleJa": "あなたの ばん！ My birthday is の あとに ひにちを いってね。ほんとうの ひでなくても いいよ。",
             "subtitleEn": "Your turn! My birthday is...",
             "gesture": "open_hands",
@@ -7390,7 +7390,7 @@
           "emoji": "🤸"
         }
       ],
-      "teacherScript": "1日の じかんわりを いってみよう。「I have math and art on Wednesday.」 きくときは「Do you have music on Thursday?」",
+      "teacherScript": "1にちの じかんわりを いってみよう。「I have math and art on Wednesday.」 きくときは「Do you have music on Thursday?」",
       "conversation": {
         "scene": "Comparing schedules with an online friend",
         "sceneJa": "オンラインの ともだちと じかんわり くらべ",
@@ -13097,7 +13097,7 @@
           {
             "kind": "greet",
             "lang": "mix",
-            "say": "Good morning, everyone! Sniff, sniff. Mmm, can you smell that? Fresh bread! Let's visit the island bakery. 島の パンやさんへ いこう！ いい におい！",
+            "say": "Good morning, everyone! Sniff, sniff. Mmm, can you smell that? Fresh bread! Let's visit the island bakery. しまの パンやさんへ いこう！ いい におい！",
             "subtitleJa": "みんな、おはよう！ くんくん。いい におい、わかる？ やきたての パン！ しまの パンやさんへ いこう！ いい におい！",
             "subtitleEn": "Good morning, everyone! Sniff, sniff. Mmm, can you smell that? Fresh bread! Let's visit the island bakery.",
             "gesture": "wave",
@@ -15336,7 +15336,7 @@
         "expressions": [
           {
             "en": "My name is Riko. My birthday is June 2nd.",
-            "ja": "わたしの なまえは リコ。たんじょうびは 6がつ 2にち。",
+            "ja": "わたしの なまえは リコ。たんじょうびは 6がつ ふつか。",
             "core": true
           },
           {
@@ -15436,12 +15436,12 @@
           {
             "speaker": "Riko",
             "en": "My name is Riko. My birthday is June 2nd. I like music. I can play the piano.",
-            "ja": "わたしは リコ。たんじょうびは 6がつ 2にち。おんがくが すき。ピアノが ひけるよ。"
+            "ja": "わたしは リコ。たんじょうびは 6がつ ふつか。おんがくが すき。ピアノが ひけるよ。"
           },
           {
             "speaker": "Haru",
             "en": "My name is Haru. My birthday is May 5th. I can run fast. Thank you for listening!",
-            "ja": "ぼくは ハル。たんじょうびは 5がつ 5にち。はやく はしれる。きいてくれて ありがとう！"
+            "ja": "ぼくは ハル。たんじょうびは 5がつ いつか。はやく はしれる。きいてくれて ありがとう！"
           },
           {
             "speaker": "Birimo",
@@ -15712,7 +15712,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Riko goes first. My name is Riko. My birthday is June 2nd. I like music. I can play the piano. 4つ ぜんぶ はいってるね。",
-            "subtitleJa": "リコちゃんから。「わたしは リコ。たんじょうびは 6がつ 2にち。おんがくが すき。ピアノが ひけるよ。」4つ ぜんぶ はいってるね。",
+            "subtitleJa": "リコちゃんから。「わたしは リコ。たんじょうびは 6がつ ふつか。おんがくが すき。ピアノが ひけるよ。」4つ ぜんぶ はいってるね。",
             "subtitleEn": "Riko goes first. My name is Riko. My birthday is June 2nd. I like music. I can play the piano.",
             "gesture": "open_hands",
             "slide": {
@@ -15727,7 +15727,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Then Haru. My name is Haru. My birthday is May 5th. I can run fast. Thank you for listening! Birimo claps. Great speeches! Now it's my turn! さいごの ひとことも だいじ だね。",
-            "subtitleJa": "つぎは ハルくん。「ぼくは ハル。たんじょうびは 5がつ 5にち。はやく はしれる。きいてくれて ありがとう！」ビリモが はくしゅ「すてきな スピーチ！ つぎは ぼくの ばん！」さいごの ひとことも だいじ だね。",
+            "subtitleJa": "つぎは ハルくん。「ぼくは ハル。たんじょうびは 5がつ いつか。はやく はしれる。きいてくれて ありがとう！」ビリモが はくしゅ「すてきな スピーチ！ つぎは ぼくの ばん！」さいごの ひとことも だいじ だね。",
             "subtitleEn": "Then Haru. My name is Haru. My birthday is May 5th. I can run fast. Thank you for listening! Birimo claps. Great speeches! Now it's my turn!",
             "gesture": "open_hands",
             "slide": {
@@ -15849,7 +15849,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Repeat after me. My name is Riko. My birthday is June 2nd.",
-            "subtitleJa": "まねして いってね。「わたしの なまえは リコ。たんじょうびは 6がつ 2にち。」",
+            "subtitleJa": "まねして いってね。「わたしの なまえは リコ。たんじょうびは 6がつ ふつか。」",
             "subtitleEn": "Repeat after me. My name is Riko. My birthday is June 2nd.",
             "gesture": "nod",
             "slide": {
@@ -15896,7 +15896,7 @@
           {
             "kind": "repeat",
             "lang": "mix",
-            "say": "Your turn! Make your own speech. My name is... My birthday is... I can... ニックネームでも、ごっこの 日でも いいよ。",
+            "say": "Your turn! Make your own speech. My name is... My birthday is... I can... ニックネームでも、ごっこの ひでも いいよ。",
             "subtitleJa": "あなたの ばん！ じぶんの スピーチを つくろう。My name is ～. My birthday is ～. I can ～. ニックネームでも、ごっこの ひでも いいよ。",
             "subtitleEn": "Your turn! Make your own speech. My name is... My birthday is... I can...",
             "gesture": "open_hands",
@@ -16632,7 +16632,7 @@
           },
           {
             "en": "Her birthday is October 10th.",
-            "ja": "かのじょの たんじょうびは 10がつ 10にち。"
+            "ja": "かのじょの たんじょうびは 10がつ とおか。"
           }
         ],
         "testPoints": [
@@ -16733,7 +16733,7 @@
           {
             "speaker": "Birimo",
             "en": "Her birthday is October 10th.",
-            "ja": "かのじょの たんじょうびは 10がつ 10にち。"
+            "ja": "かのじょの たんじょうびは 10がつ とおか。"
           },
           {
             "speaker": "Haru",
@@ -16898,7 +16898,7 @@
           {
             "kind": "greet",
             "lang": "mix",
-            "say": "Lights, camera, action! Welcome to the Island of Light quiz show! ひかりの島 クイズショーの はじまり だよ！",
+            "say": "Lights, camera, action! Welcome to the Island of Light quiz show! ひかりのしま クイズショーの はじまり だよ！",
             "subtitleJa": "ライト、カメラ、アクション！ ひかりのしま クイズショーへ ようこそ！ クイズショーの はじまり だよ！",
             "subtitleEn": "Lights, camera, action! Welcome to the Island of Light quiz show!",
             "gesture": "wave",
@@ -17009,7 +17009,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Her birthday is October 10th. Haru presses the buzzer. I know! This is Ms. Emma! That's right! Good job, Haru! あたり！ わたしの こと だったね。",
-            "subtitleJa": "「かのじょの たんじょうびは 10がつ 10にち。」ハルくんが ボタンを おした！「わかった！ エマせんせいだ！」「せいかい！ ハル、よく できました！」あたり！ わたしの こと だったね。",
+            "subtitleJa": "「かのじょの たんじょうびは 10がつ とおか。」ハルくんが ボタンを おした！「わかった！ エマせんせいだ！」「せいかい！ ハル、よく できました！」あたり！ わたしの こと だったね。",
             "subtitleEn": "Her birthday is October 10th. Haru presses the buzzer. I know! This is Ms. Emma! That's right! Good job, Haru!",
             "gesture": "clap",
             "slide": {
@@ -17164,7 +17164,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Her birthday is October 10th.",
-            "subtitleJa": "「かのじょの たんじょうびは 10がつ 10にち。」",
+            "subtitleJa": "「かのじょの たんじょうびは 10がつ とおか。」",
             "subtitleEn": "Her birthday is October 10th.",
             "gesture": "nod",
             "slide": {
@@ -17364,7 +17364,7 @@
           {
             "speaker": "Kiko",
             "en": "My name is Kiko. My birthday is December 8th...",
-            "ja": "わたしは キコ。たんじょうびは 12がつ 8にち…"
+            "ja": "わたしは キコ。たんじょうびは 12がつ ようか…"
           },
           {
             "speaker": "Haru",
@@ -17645,7 +17645,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "I say, Let's practice our speeches. Kiko, you're first. Kiko speaks very softly. My name is Kiko. My birthday is December 8th... ちいさな こえ だね。",
-            "subtitleJa": "せんせい「スピーチを れんしゅうしよう。キコから。」キコちゃんは とても ちいさな こえ。「わたしは キコ。たんじょうびは 12がつ 8にち…」ちいさな こえ だね。",
+            "subtitleJa": "せんせい「スピーチを れんしゅうしよう。キコから。」キコちゃんは とても ちいさな こえ。「わたしは キコ。たんじょうびは 12がつ ようか…」ちいさな こえ だね。",
             "subtitleEn": "I say, Let's practice our speeches. Kiko, you're first. Kiko speaks very softly. My name is Kiko. My birthday is December 8th...",
             "gesture": "open_hands",
             "slide": {
@@ -17910,7 +17910,7 @@
         "expressions": [
           {
             "en": "Hello! My name is Haru. My birthday is May 5th.",
-            "ja": "こんにちは！ぼくの なまえは ハル。たんじょうびは 5がつ 5にち。",
+            "ja": "こんにちは！ぼくの なまえは ハル。たんじょうびは 5がつ いつか。",
             "core": true
           },
           {
@@ -18020,7 +18020,7 @@
           {
             "speaker": "Haru",
             "en": "Hello! My name is Haru. H-A-R-U. My birthday is May 5th. I can run fast.",
-            "ja": "こんにちは！ぼくは ハル。エイチ・エイ・アール・ユー。たんじょうびは 5がつ 5にち。はやく はしれる。"
+            "ja": "こんにちは！ぼくは ハル。エイチ・エイ・アール・ユー。たんじょうびは 5がつ いつか。はやく はしれる。"
           },
           {
             "speaker": "Riko",
@@ -18198,7 +18198,7 @@
           {
             "kind": "greet",
             "lang": "mix",
-            "say": "Welcome, everyone! It's showtime! The last lesson of World 7! ひかりの島の とうだいで、さいごの はっぴょうかい だよ！",
+            "say": "Welcome, everyone! It's showtime! The last lesson of World 7! ひかりのしまの とうだいで、さいごの はっぴょうかい だよ！",
             "subtitleJa": "みなさん ようこそ！ はっぴょうかいの はじまり！ ワールド7 さいごの レッスン！ ひかりのしまの とうだいで、さいごの はっぴょうかい だよ！",
             "subtitleEn": "Welcome, everyone! It's showtime! The last lesson of World 7!",
             "gesture": "wave",
@@ -18293,7 +18293,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Haru is first. Hello! My name is Haru. H, A, R, U. My birthday is May 5th. I can run fast. なまえの つづりも いえたね。",
-            "subtitleJa": "トップバッターは ハルくん。「こんにちは！ ぼくは ハル。エイチ・エイ・アール・ユー。たんじょうびは 5がつ 5にち。はやく はしれる。」なまえの つづりも いえたね。",
+            "subtitleJa": "トップバッターは ハルくん。「こんにちは！ ぼくは ハル。エイチ・エイ・アール・ユー。たんじょうびは 5がつ いつか。はやく はしれる。」なまえの つづりも いえたね。",
             "subtitleEn": "Haru is first. Hello! My name is Haru. H, A, R, U. My birthday is May 5th. I can run fast.",
             "gesture": "open_hands",
             "slide": {
@@ -18431,7 +18431,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Repeat after me. Hello! My name is Haru. My birthday is May 5th.",
-            "subtitleJa": "まねして いってね。「こんにちは！ ぼくの なまえは ハル。たんじょうびは 5がつ 5にち。」",
+            "subtitleJa": "まねして いってね。「こんにちは！ ぼくの なまえは ハル。たんじょうびは 5がつ いつか。」",
             "subtitleEn": "Repeat after me. Hello! My name is Haru. My birthday is May 5th.",
             "gesture": "nod",
             "slide": {

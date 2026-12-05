@@ -71,7 +71,7 @@ export const WORLD_10: LessonRolePlay[] = [
     ]),
     T("Look at the koala! What do koalas eat?", "コアラを みて！ コアラは なにを たべる？", [
       ["They eat leaves.", "はっぱを たべるよ。", "Right! They eat a lot of leaves!", "そのとおり！ はっぱを たくさん たべるんだ！"],
-      ["They eat bamboo?", "ささを たべる？", "Good try! That's pandas. Koalas eat leaves!", "おしい！ それは パンダ。コアラは はっぱを たべるよ！"],
+      ["They eat bamboo?", "ささを たべる？", "Good try! Pandas eat bamboo. Koalas eat leaves!", "おしい！ パンダは ささを たべるよ。コアラは はっぱを たべるよ！"],
     ]),
     T("I'm hungry now! What do you like to eat?", "ぼく、おなかが すいちゃった！ きみは なにを たべるのが すき？", [
       ["I like rice balls.", "おにぎりが すき。", "Me too! Rice balls are the best!", "ぼくも！ おにぎり、さいこう！"],
@@ -95,7 +95,7 @@ export const WORLD_10: LessonRolePlay[] = [
     ]),
     T("We need clean seas. What can we do?", "きれいな うみが ひつようね。わたしたちに なにが できる？", [
       ["We can pick up trash.", "ゴミを ひろえるよ。", "Great idea! Let's do it!", "いい かんがえ！ やろう！"],
-      ["We can use eco bags.", "エコバッグを つかえるよ。", "Yes! No plastic bags!", "そう！ ビニールぶくろは つかわない！"],
+      ["We can use our own bags.", "じぶんの ふくろを つかえるよ。", "Yes! No plastic bags!", "そう！ ビニールぶくろは つかわない！"],
     ]),
     T("Let's make our own poster! What animal is in danger?", "わたしたちの ポスターを つくろう！ どの いきものが あぶない？", [
       ["Sea turtles are in danger.", "ウミガメが あぶないよ。", "OK! I'll draw a big turtle!", "わかった！ おおきな カメを かくね！"],
@@ -109,7 +109,7 @@ export const WORLD_10: LessonRolePlay[] = [
       ["It's a dolphin! They eat fish.", "イルカだ！ さかなを たべるよ。", "That's right! One point!", "あたり！ 1てん！"],
       ["Is it a crab?", "カニ かな？", "Good try! It's a dolphin!", "おしい！ イルカだよ！"],
     ]),
-    T("Next one! They have eight legs. They live in the sea. Guess!", "つぎ！ あしが 8ほん。うみに すんでいるよ。あててね！", [
+    T("Next one! They have eight legs. They live in the sea. Guess!", "つぎ！ あしが 8ぽん。うみに すんでいるよ。あててね！", [
       ["It's an octopus! They eat crabs.", "タコだ！ カニを たべるよ。", "That's right! Two points!", "あたり！ 2てん！"],
       ["Is it a squid?", "イカ かな？", "Good try! Squid have ten legs. It's an octopus!", "おしい！ イカは 10ぽん。これは タコだよ！"],
     ]),
@@ -182,7 +182,7 @@ export const WORLD_10: LessonRolePlay[] = [
     ]),
     T("Look at the menu! Is the rice from Niigata or Akita?", "こんだてひょうを みて！ おこめは にいがたから？ あきたから？", [
       ["The rice is from Niigata.", "おこめは にいがたから。", "Right! Niigata rice is so good!", "そのとおり！ にいがたの おこめ、おいしいね！"],
-      ["It's from Niigata! I can read it.", "にいがたから だよ！ よめるよ。", "Great reading!", "じょうずに よめたね！"],
+      ["It's from Niigata! It's on the menu.", "にいがたから だよ！ こんだてひょうに かいてあるよ。", "Great job! You found it!", "よく みつけたね！"],
     ]),
     T("And look at dessert! It's fruit jelly. Now you ask me!", "デザートも みて！ フルーツゼリーよ。こんどは きみが きいてみて！", [
       ["What's in the jelly?", "ゼリーには なにが はいってる？", "Oranges and apples!", "みかんと りんご！"],
@@ -278,7 +278,7 @@ export const WORLD_10: LessonRolePlay[] = [
       ["In Japan, Christmas is in winter.", "にほんでは クリスマスは ふゆ だよ。", "Right! Sometimes it snows!", "そのとおり！ ゆきが ふる ことも あるね！"],
       ["It's in December. It's cold!", "12がつ だよ。さむいよ！", "Yes! Cold and snowy!", "そう！ さむくて ゆきも ふるね！"],
     ]),
-    T("My friend Lily lives in Australia. She goes to the beach at Christmas! What do you do at Christmas?", "ともだちの リリーは オーストラリアに すんでいるよ。クリスマスには うみに いくんだって！ きみは クリスマスに なにを する？", [
+    T("Ms. Emma's niece Lily lives in Australia. She goes to the beach at Christmas! What do you do at Christmas?", "エマせんせいの めいっこの リリーは オーストラリアに すんでいるよ。クリスマスには うみに いくんだって！ きみは クリスマスに なにを する？", [
       ["I eat cake!", "ケーキを たべるよ！", "Yum! Cake is the best!", "おいしそう！ ケーキ さいこう！"],
       ["I get presents!", "プレゼントを もらうよ！", "Yay! Presents are fun!", "やった！ プレゼント、たのしいね！"],
       ["I sing songs.", "うたを うたうよ。", "Jingle bells! Nice!", "ジングルベル！ いいね！"],
@@ -545,7 +545,7 @@ export const WORLD_10: LessonRolePlay[] = [
 
   L(293, "haru", [
     T("Welcome to the recycling center! Reduce, reuse, recycle! What can we do?", "リサイクルセンターへ ようこそ！ へらす、くりかえし つかう、リサイクル！ ぼくたちに なにが できる？", [
-      ["We can use our own bags.", "じぶんの ふくろを つかえるよ。", "Yes! Eco bags are great!", "そう！ エコバッグ、いいね！"],
+      ["We can use our own bags.", "じぶんの ふくろを つかえるよ。", "Yes! Reusable bags are great!", "そう！ エコバッグ、いいね！"],
       ["Let's recycle cans and bottles.", "かんと ボトルを リサイクルしよう。", "Yes! They can become new things!", "そう！ あたらしい ものに なれるよ！"],
     ]),
     T("Look at this can. Where does it go?", "この かんを みて。どこに いれる？", [
@@ -560,7 +560,7 @@ export const WORLD_10: LessonRolePlay[] = [
       ["We can make a robot!", "ロボットが つくれるよ！", "Cool! Beep, beep!", "かっこいい！ ピピッ！"],
       ["We can make a house for Birimo!", "ビリモの いえが つくれるよ！", "Ha ha! Birimo will love it!", "あはは！ ビリモ、よろこぶね！"],
     ]),
-    T("I have an eco bag. Do you have one?", "ぼくは エコバッグを もってるよ。きみは もってる？", [
+    T("I have a reusable bag. Do you have one?", "ぼくは エコバッグを もってるよ。きみは もってる？", [
       ["Yes! I use it for shopping.", "うん！ かいものに つかうよ。", "Great! Me too!", "いいね！ ぼくも！"],
       ["No. Let's make one!", "ううん。つくろう！", "Good idea! We can use an old shirt!", "いい かんがえ！ ふるい シャツで つくれるよ！"],
     ]),
@@ -625,15 +625,15 @@ export const WORLD_10: LessonRolePlay[] = [
       ["Because their homes are getting dirty.", "すみかが よごれて いるから。", "Yes. We need to help.", "そうね。たすけなきゃ。"],
     ]),
     T("Next, what can we do?", "つぎは、わたしたちに なにが できる？", [
-      ["We can use eco bags.", "エコバッグを つかえるよ。", "Good! Easy for everyone!", "いいね！ だれでも できる！"],
+      ["We can use our own bags.", "じぶんの ふくろを つかえるよ。", "Good! Easy for everyone!", "いいね！ だれでも できる！"],
       ["We can pick up trash.", "ゴミを ひろえるよ。", "Good! Let's write it!", "いいね！ かこう！"],
     ]),
     T("Last, ask everyone to help!", "さいごに、みんなに たすけてって よびかけて！", [
       ["Let's save the sea animals!", "うみの いきものを まもろう！", "Strong words! Nice!", "つよい ことば！ いいね！"],
       ["Let's help the animals together!", "いっしょに いきものを たすけよう！", "Yes! Everyone can help!", "そう！ みんなで たすけられる！"],
     ]),
-    T("Now say the whole speech! Ready?", "こんどは スピーチを ぜんぶ いって！ いい？", [
-      ["Sea turtles are in danger. We can use eco bags.", "ウミガメが あぶない。エコバッグを つかえるよ。", "Wonderful speech!", "すばらしい スピーチ！"],
+    T("Now say your speech! Ready?", "こんどは スピーチを いって みて！ いい？", [
+      ["Sea turtles are in danger. We can use our own bags.", "ウミガメが あぶない。じぶんの ふくろを つかえるよ。", "Wonderful speech!", "すばらしい スピーチ！"],
       ["We can pick up trash. Let's save the animals!", "ゴミを ひろえる。いきものを まもろう！", "Great! Clear and strong!", "いいね！ はっきりで つよい！"],
     ]),
   ], ["Your speech is great! Let's show everyone!", "すてきな スピーチ！ みんなに きいて もらおう！"]),
@@ -713,7 +713,7 @@ export const WORLD_10: LessonRolePlay[] = [
     ]),
     T("The sun is going down. What can we do for the island?", "おひさまが しずんで いくね。しまの ために なにが できる？", [
       ["We can save water.", "みずを たいせつに できるよ。", "Yes! Water is important!", "そう！ みずは だいじ！"],
-      ["We can use eco bags.", "エコバッグを つかえるよ。", "Yes! No plastic bags!", "そう！ ビニールぶくろは つかわない！"],
+      ["We can use our own bags.", "じぶんの ふくろを つかえるよ。", "Yes! No plastic bags!", "そう！ ビニールぶくろは つかわない！"],
       ["Let's come back and clean again!", "また きて そうじしよう！", "Yes! Let's come back soon!", "そう！ また すぐ こようね！"],
     ]),
   ], ["I love this island! Thank you for the walk!", "この しま、だいすき！ いっしょに あるいて くれて ありがとう！"]),
@@ -739,7 +739,7 @@ export const WORLD_10: LessonRolePlay[] = [
     ]),
     T("Last, your proposal! What can we do for the sea?", "さいごに きみの ていあん！ うみの ために なにが できる？", [
       ["We can pick up trash. Let's start today!", "ゴミを ひろえる。きょうから はじめよう！", "Great idea! Today!", "いい かんがえ！ きょうから！"],
-      ["We can use eco bags. Let's save the sea!", "エコバッグを つかえる。うみを まもろう！", "Yes! Strong words!", "そう！ つよい ことば！"],
+      ["We can use our own bags. Let's save the sea!", "じぶんの ふくろを つかえる。うみを まもろう！", "Yes! Strong words!", "そう！ つよい ことば！"],
     ]),
     T("Wow! Now say it to everyone with me! Ready?", "わあ！ さあ、ぼくと いっしょに みんなに いおう！ いい？", [
       ["Let's save the sea together!", "いっしょに うみを まもろう！", "Yay! Everyone is clapping!", "やった！ みんな はくしゅ してる！"],
