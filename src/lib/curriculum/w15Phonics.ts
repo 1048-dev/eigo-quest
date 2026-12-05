@@ -67,7 +67,7 @@ export function ingSpelling(word: string): IngSpelling | null {
 
 export const ING_WHY: Record<IngKind, (base: string) => string> = {
   "drop-e": (b) => `${b} は e で おわるので、e を とって ing を つけるよ。`,
-  double: (b) => `${b} は「みじかい 母音＋子音 1つ」で おわるので、さいごの ${b.slice(-1)} を 2つに して ing を つけるよ。`,
+  double: (b) => `${b} は みじかい おとの あとに ${b.slice(-1)} が 1つで おわるので、さいごの ${b.slice(-1)} を 2つに して ing を つけるよ。`,
   plain: (b) => `${b} は そのまま ing を つけるよ。`,
 };
 
@@ -168,6 +168,6 @@ export function y3Sound(word: string): Y3Sound | null {
 
 export const Y3_WHY: Record<Y3Sound, string> = {
   "イェ": "ことばの はじめの y は「イェ」（yes の y）。",
-  "イー": "2はく いじょうの ことばの おわりの y は「イー」（happy の y）。",
-  "アイ": "1はくの ことばの おわりの y は「アイ」（fly の y）。",
+  "イー": "happy の ように、y の ほかにも a・i・u・e・o が ある ことばの おわりの y は「イー」。",
+  "アイ": "fly の ように、y の ほかに a・i・u・e・o が ない ことばの おわりの y は「アイ」。",
 };

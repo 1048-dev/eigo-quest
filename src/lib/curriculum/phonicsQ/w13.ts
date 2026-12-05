@@ -28,9 +28,9 @@ export function w13Question(item: LearningItemDef, rng: () => number): Pick<Ques
       const s = sSound(w);
       if (!s) continue;
       const opts: SSound[] = item.lessonNo >= W13_IZ_START || s === "iz" ? ["s", "z", "iz"] : ["s", "z"];
-      const why = s === "iz" ? "s・x・ch・sh の あとは es を つけて「イズ」と よむよ。"
-        : s === "s" ? "p・t・k・f のような いきだけの おとの あとの s は「ス」と よむよ。"
-        : "こえの でる おと（n・m・l・d・y や ぼいん）の あとの s は「ズ」と よむよ。";
+      const why = s === "iz" ? "s・x・ch・sh や ce・ge で おわる ことばの おわりの s は「イズ」と いうよ。"
+        : s === "s" ? "p・t・k・f のような いきだけの おとの あとの s は「ス」と いうよ。"
+        : "こえの でる おと（n・m・l・d・y や ぼいん）の あとの s は「ズ」と いうよ。";
       return { promptJa: "この ことばの おわりの s は どの おと？", display: item.text,
         choices: shuffle(opts, rng).map((x) => ({ id: x, label: S_LABEL[x] })), answer: s,
         explanationJa: `${item.text} の おわりは「${S_KANA[s]}」。${why}` };

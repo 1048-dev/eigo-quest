@@ -90,3 +90,51 @@ describe("FINAL 3（ワールド6〜10）: 子どもに みせる 文", () => {
     expect(texts.filter((t) => /eco bag/i.test(t.s)).map((t) => `L${t.L} ${t.path}`)).toEqual([]);
   });
 });
+
+describe("FINAL 3（ワールド11〜15）: 子どもに みせる 文", () => {
+  const texts: { L: number; path: string; s: string }[] = [];
+  const walk = (v: unknown, p: string, L: number) => {
+    if (typeof v === "string") { if (p !== "school.grade") texts.push({ L, path: p, s: v }); }
+    else if (Array.isArray(v)) v.forEach((x, i) => walk(x, `${p}[${i}]`, L));
+    else if (v && typeof v === "object") for (const [k, x] of Object.entries(v)) walk(x, p ? `${p}.${k}` : k, L);
+  };
+  for (let w = 11; w <= 15; w++) {
+    const data = JSON.parse(readFileSync(path.join("content/curriculum/worlds", `world-${String(w).padStart(2, "0")}.json`), "utf8")) as { lessons: Record<string, unknown>[] };
+    for (const l of data.lessons) walk(l, "", l.lessonNo as number);
+  }
+  const grade2 = texts.filter((t) => t.L <= 400);
+
+  it("L301〜400（2年生）に 漢字が ない", () => {
+    expect(grade2.filter((t) => /[一-鿿々]/u.test(t.s)).map((t) => `L${t.L} ${t.path}`)).toEqual([]);
+  });
+
+  it("子どもを 6年生・そつぎょう まぢか に しない（小6・Grade 6 show・しゅうがくりょこう）", () => {
+    const bad = texts.filter((t) => /小6|6ねんせい|Grade 6|sixth grade|しゅうがくりょこう|graduation album/i.test(t.s));
+    expect(bad.map((t) => `L${t.L} ${t.path}: ${t.s.slice(0, 40)}`)).toEqual([]);
+  });
+
+  it("3年生の 子に むずかしい 漢字を みせない（L401〜450 の 字幕・かいわ・タイトル など）", () => {
+    const hard = /報告|実況|運動会|説明|発表|短縮形|複合語|子音|母音|観察|牧場|料理|屋台|弁当|命令文/;
+    const childPaths = /^(titleJa|teacher\.segments\[\d+\]\.(say|subtitleJa)|conversation\.|recap\.|vocab\[\d+\]\.ja|phonics\.tipJa)/;
+    const bad = texts.filter((t) => t.L > 400 && childPaths.test(t.path) && hard.test(t.s));
+    expect(bad.map((t) => `L${t.L} ${t.path}: ${t.s.slice(0, 40)}`)).toEqual([]);
+  });
+});
+
+describe("FINAL 3（ワールド11〜15）: クイズの 解説", () => {
+  it("サイトワードは「よめるように」では なく きいて まねする（2年生）", () => {
+    for (const n of [321, 351, 354]) {
+      for (const it of itemsOfLesson(getLesson(n)!).filter((i) => i.kind === "PHONICS")) {
+        const q = makeQuestion(it, "phonics_sound", itemsOfLesson(getLesson(n)!), seededRng(5), 0);
+        expect(q.explanationJa).not.toContain("よめるように");
+      }
+    }
+  });
+
+  it("ing・y の 解説に 母音・子音・はく の ことばを つかわない", async () => {
+    const { ING_WHY, Y3_WHY } = await import("@/lib/curriculum/w15Phonics");
+    const all = [ING_WHY.double("run"), ING_WHY["drop-e"]("make"), ...Object.values(Y3_WHY)].join(" ");
+    expect(all).not.toMatch(/母音|子音|はく/);
+    expect(ING_WHY.double("run")).toContain("n を 2つに");
+  });
+});

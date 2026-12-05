@@ -397,7 +397,7 @@ export function w11Question(item: LearningItemDef, rng: () => number): Pick<Ques
     const learned = W11_SIGHT_WORDS.filter((x) => W11_INTRO_MAP[x] <= item.lessonNo && x !== w && !fromLesson.includes(x));
     const others = [...shuffle(fromLesson, rng), ...shuffle(learned, rng)].slice(0, 3);
     return { promptJa: "きこえた ことばは どれ？", choices: pick([w, ...others]), answer: w,
-      explanationJa: `${SIGHT_TIP[w] ?? `${item.text} は サイトワード。`}もじを みたら すぐ よめるように しよう。` };
+      explanationJa: `${SIGHT_TIP[w] ?? `${item.text} は サイトワード。`}🔊で なんども きいて、まねして いってみよう。` };
   }
   return null;
 }
@@ -440,7 +440,7 @@ export function w12Question(item: LearningItemDef, rng: () => number): Pick<Ques
   const learned = allSight.filter((x) => introOf(x) <= item.lessonNo && x !== w && !fromLesson.includes(x));
   const others = [...shuffle(fromLesson, rng), ...shuffle(learned, rng)].slice(0, 3);
   return { promptJa: "きこえた ことばは どれ？", choices: pick([w, ...others]), answer: w,
-    explanationJa: `${W12_SIGHT_TIP[w] ?? SIGHT_TIP[w] ?? `${item.text} は サイトワード。`}もじを みたら すぐ よめるように しよう。` };
+    explanationJa: `${W12_SIGHT_TIP[w] ?? SIGHT_TIP[w] ?? `${item.text} は サイトワード。`}🔊で なんども きいて、まねして いってみよう。` };
 }
 
 /**

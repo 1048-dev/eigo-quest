@@ -40,9 +40,9 @@ export const ER_MORE_WORDS = new Set(["taller", "faster", "bigger", "older", "sm
 export const SIGHT_TIP: Record<string, string> = {
   was: "was は「ワズ」。a が「オ」に ちかい おと。saw と もじが ぎゃくだよ。",
   saw: "saw は「ソー」（aw は「オー」）。was と もじが ぎゃくだよ。",
-  what: "what は「ワット」。w の あとの a は「オ」に ちかい おと。",
+  what: "what は「ワット」。w の あとの a は「ア」に ちかい おと（want の「オ」とは ちがう）。",
   want: "want は「ウォント」。w の あとの a は「オ」に ちかい おと。",
-  were: "were は「ワー」。e が 2つ あるけど みじかく よむよ。where とは ちがう おと。",
+  were: "were は「ワー」。where（ウェア）とは ちがう おとだよ。",
   we: "we は「ウィー」。",
   her: "her は「ハー」（er は「ア～」）。",
   where: "where は「ウェア」。there と おなじ おわりの おと。",
