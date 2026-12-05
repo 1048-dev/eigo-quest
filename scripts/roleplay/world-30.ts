@@ -85,7 +85,7 @@ export const WORLD_30: LessonRolePlay[] = [
       ["That building makes its own energy.", "あの ビルは じぶんで エネルギーを つくります。", "Yes! It doesn't need power from outside. Beep!", "そう！ そとから でんきを もらわなくて いいの。ピッ！"],
       ["It makes its own energy! Wow!", "じぶんで エネルギーを つくるんだって！ すごい！", "Yes! It's a very smart building. Beep!", "そう！ とても かしこい ビル なの。ピッ！"],
     ]),
-    T("How does it make energy? Look at the solar panels and the windmill!", "どう やって エネルギーを つくるの かな？ ソーラーパネルと ふうしゃを みて！", [
+    T("How does it make energy? Look at the solar panels and the wind turbines!", "どう やって エネルギーを つくるの かな？ ソーラーパネルと ふうしゃを みて！", [
       ["It's a building which makes energy from the sun.", "たいようから エネルギーを つくる ビル なんだね。", "Yes! The solar panels catch the sunlight.", "そう！ ソーラーパネルが たいようの ひかりを あつめるの。"],
       ["It's a building which makes energy from the sun and the wind.", "たいようと かぜから エネルギーを つくる ビル なんだね。", "That's right! It uses both!", "そのとおり！ りょうほう つかうの！"],
     ]),
@@ -187,7 +187,7 @@ export const WORLD_30: LessonRolePlay[] = [
       ["Sure! This is Tess. She invented Sprocket!", "いいよ！ こちらは テス。スプロケットを はつめいしたんだよ！", "Ha ha! Sprocket is wagging his tail!", "あはは！ スプロケットが しっぽを ふってる！"],
     ]),
     T("Do you want to ask me something?", "わたしに なにか ききたい？", [
-      ["Yes! When did you make it?", "うん！ いつ つくったの？", "I built Sprocket two years ago. I was ten!", "2ねん まえに スプロケットを つくったの。10さい だったわ！"],
+      ["Yes! When did you make it?", "うん！ いつ つくったの？", "I built Sprocket last year. I was ten!", "きょねん スプロケットを つくったの。10さい だったわ！"],
       ["Yes! Was it easy?", "うん！ かんたん だった？", "No, it wasn't easy at all!", "ううん、ぜんぜん かんたんじゃ なかったわ！"],
     ]),
     T("It was hard. Sprocket fell down a lot! What do you do when something is hard?", "たいへん だったの。スプロケットは なんども ころんだのよ！ きみは むずかしい とき どう する？", [
@@ -446,7 +446,7 @@ export const WORLD_30: LessonRolePlay[] = [
       ["Don't share your house number online.", "ネットで いえの ばんごうを のせないでね。", "OK! I'll choose a different photo.", "わかった！ べつの しゃしんに するね。"],
     ]),
     T("Why is it important?", "どうして それが たいせつ なの？", [
-      ["Because strangers can see it.", "しらない ひとも みる ことが できる から。", "Oh! That's scary. Beep!", "そうか！ それは こわいね。ピッ！"],
+      ["Because strangers can see it.", "しらない ひとも みる ことが できる から。", "Oh! Then we need to be careful. Beep!", "そうか！ それは きを つけないとね。ピッ！"],
       ["Because we need to stay safe online.", "ネットでも あんぜんに して いないと いけない から。", "Yes! Safety comes first.", "うん！ あんぜんが いちばん だね。"],
     ]),
     T("What should I do if something online feels strange?", "ネットで なにか へんだなと おもったら、どう したら いい？", [
@@ -738,8 +738,8 @@ export const WORLD_30: LessonRolePlay[] = [
       ["It's working perfectly!", "かんぺきに うごいてるよ！", "Hooray! Mr. Shell is smiling!", "やったー！ シェルさん、にこにこ してる！"],
       ["It's following him everywhere!", "どこにでも ついて いってるよ！", "Ha ha! Just like a puppy!", "あはは！ こいぬ みたい！"],
     ]),
-    T("Look at my lunch box! It sings! Which invention do you like best?", "ぼくの おべんとうばこを みて！ うたうんだよ！ どの はつめいが いちばん すき？", [
-      ["I like your singing lunch box best!", "きみの うたう おべんとうばこが いちばん すき！", "Yay! Beep, beep!", "やったー！ ピッ、ピッ！"],
+    T("Look at that lunch box! It sings! Which invention do you like best?", "あの おべんとうばこを みて！ うたうんだよ！ どの はつめいが いちばん すき？", [
+      ["I like the singing lunch box best!", "うたう おべんとうばこが いちばん すき！", "Yay! Beep, beep!", "やったー！ ピッ、ピッ！"],
       ["I like all the inventions. They all help someone.", "どの はつめいも すき。みんな だれかの やくに たって いるもん。", "I see your point! That's true.", "その かんがえ、わかるよ！ そのとおり だね。"],
       ["I like 〇〇 best.", "〇〇 が いちばん すき。", "Good choice! Beep!", "いい えらびかた！ ピッ！"],
     ]),
@@ -759,7 +759,7 @@ export const WORLD_30: LessonRolePlay[] = [
     ]),
     T("Beep! Listen! Tick, tock, tick, tock!", "ピッ！ きいて！ チクタク、チクタク！", [
       ["Look! The clock door is opening!", "みて！ とけいの とびらが ひらいて いく！", "Wow! I see a long, shiny hallway!", "わあ！ ながくて ぴかぴかの ろうかが みえる！"],
-      ["The door is open! It's the Corridor of Time!", "とびらが ひらいた！ ときの ろうか だ！", "The Corridor of Time! Beep!", "ときの ろうか！ ピッ！"],
+      ["The door is open! It's the Corridor of Time!", "とびらが ひらいた！ ときの かいろうだ！", "The Corridor of Time! Beep!", "ときの かいろう！ ピッ！"],
     ]),
   ], ["Let's go in together!", "いっしょに はいろう！"]),
 ];

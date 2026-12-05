@@ -142,7 +142,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "キコが ノバの やくを するよ。ノバに What's that? と まちの ものを きこう。この まちを どう おもう？ と きかれたら I think ～ because ～. で こたえよう。Why? と きかれたら りゆうを もう 1つ",
+          "goalJa": "キコが ノバの やくを するよ。ノバに What's that? と まちの ものを きこう。この まちを どう おもう？ と きかれたら I think ～ because ～. で こたえよう。Why? と きかれたら りゆうを もう 1つ いおう",
           "starterEn": "Let's pretend I'm Nova. Beep! Look, more visitors are coming. Can you welcome them?",
           "targetExpressions": [
             "Cars fly and robots work here.",
@@ -1436,7 +1436,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ハルが ノバの やくを するよ。ノバに Where does this bus go? と いきさきを きこう。うんてんしゅの いない バスを どう おもう？ と きかれたら I think ～ because ～. で こたえ、Why? と きかれたら りゆうを もう 1つ",
+          "goalJa": "ハルが ノバの やくを するよ。ノバに Where does this bus go? と いきさきを きこう。うんてんしゅの いない バスを どう おもう？ と きかれたら I think ～ because ～. で こたえ、Why? と きかれたら りゆうを もう 1つ いおう",
           "starterEn": "Let's pretend I'm Nova. Beep! Welcome aboard! Look at the front of the bus. Can you see the driver?",
           "targetExpressions": [
             "We're riding a bus that drives itself.",
@@ -2010,7 +2010,7 @@
           "autonomous",
           "automaton"
         ],
-        "tipJa": "automatically は 自動で（-ally で「〜に」）、autonomous は じぶんで きめて うごける、automaton は じぶんで うごく からくり人形。ワールド19 の からくり工房を おもいだそう。"
+        "tipJa": "automatically は 自動で（-ally で「〜に」）、autonomous は じぶんで きめて うごける、automaton は じぶんで うごく からくり人形。ワールド19 の からくりこうぼうを おもいだそう。"
       },
       "vocab": [
         {
@@ -2079,7 +2079,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "リコが ノバの やくを するよ。ノバに Where does the extra energy go? と きこう。じぶんで エネルギーを つくる ビルを どう おもう？ と きかれたら I think ～ because ～. で こたえ、For example? と きかれたら れいを 1つ",
+          "goalJa": "リコが ノバの やくを するよ。ノバに Where does the extra energy go? と きこう。じぶんで エネルギーを つくる ビルを どう おもう？ と きかれたら I think ～ because ～. で こたえ、For example? と きかれたら れいを 1つ いおう",
           "starterEn": "Let's pretend I'm Nova. Beep! Look at that tall, shiny tower. It's the Sun Tower! What does the guidebook say about it?",
           "targetExpressions": [
             "That building makes its own energy.",
@@ -2116,7 +2116,7 @@
             },
             {
               "partner": {
-                "en": "How does it make energy? Look at the solar panels and the windmill!",
+                "en": "How does it make energy? Look at the solar panels and the wind turbines!",
                 "ja": "どう やって エネルギーを つくるの かな？ ソーラーパネルと ふうしゃを みて！"
               },
               "answers": [
@@ -2723,7 +2723,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "キコが ノバの やくを するよ。ノバに ツアーガイドを しよう。Please follow me. と いい、This is a ～ that has ～. で ばしょを あんないしよう。なぜ すきなの？ と きかれたら りゆうを いおう",
+          "goalJa": "キコが ノバの やくを するよ。ツアーガイドに なって ノバを あんないしよう。Please follow me. と いい、This is a ～ that has ～. で ばしょを あんないしよう。なぜ すきなの？ と きかれたら りゆうを いおう",
           "starterEn": "Let's pretend I'm Nova. Beep! I'm a visitor today, and you're my tour guide. Can you show me around?",
           "targetExpressions": [
             "This is a park that has solar trees.",
@@ -4732,8 +4732,8 @@
                   "en": "Yes! When did you make it?",
                   "ja": "うん！ いつ つくったの？",
                   "reply": {
-                    "en": "I built Sprocket two years ago. I was ten!",
-                    "ja": "2ねん まえに スプロケットを つくったの。10さい だったわ！"
+                    "en": "I built Sprocket last year. I was ten!",
+                    "ja": "きょねん スプロケットを つくったの。10さい だったわ！"
                   }
                 },
                 {
@@ -5329,7 +5329,7 @@
           {
             "speaker": "Riko",
             "en": "I agree, but I want to be a baker. Fresh bread is delicious!",
-            "ja": "わかるけど、わたしは パンやさんに なりたいな。やきたての パンは おいしいもん！"
+            "ja": "そうだね。でも わたしは パンやさんに なりたいな。やきたての パンは おいしいもん！"
           }
         ],
         "aiTask": {
@@ -7658,7 +7658,7 @@
             "kind": "phonics",
             "lang": "en",
             "say": "Long words, same rule! Energetic. Futuristic. Your turn. Magnetic. Electronic. Energetic. Futuristic.",
-            "subtitleJa": "ながい ことばでも きまりは おなじ！ energetic（en・er・「jet」・ic）。energetic！ futuristic（fu・tur・「is」・tic）。futuristic！ あなたの ばん。magnetic。electronic。energetic。futuristic。",
+            "subtitleJa": "ながい ことばでも きまりは おなじ！ energetic（en・er・「get」・ic）。energetic！ futuristic（fu・tur・「is」・tic）。futuristic！ あなたの ばん。magnetic。electronic。energetic。futuristic。",
             "subtitleEn": "Long words, same rule! Energetic. Futuristic. Your turn. Magnetic. Electronic. Energetic. Futuristic.",
             "gesture": "mime",
             "slide": {
@@ -9585,7 +9585,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Birimo beeps. Now I'm playing Nova! What happens in the rain? Riko says, The bag is waterproof. We win the Best Helper Prize!",
-            "subtitleJa": "ビリモが ピッ。「こんどは ノバの やく！ 雨の 日は どう なるの？」 リコちゃん「かばんは みずに つよいんです。」 ベスト ヘルパー賞を もらったよ！",
+            "subtitleJa": "ビリモが ピッ。「こんどは ノバの やく！ 雨の 日は どう なるの？」 リコちゃん「かばんは みずに つよいんです。」 ベスト ヘルパーしょうを もらったよ！",
             "subtitleEn": "Birimo beeps. Now I'm playing Nova! What happens in the rain? Riko says, The bag is waterproof. We win the Best Helper Prize!",
             "gesture": "open_hands",
             "slide": {
@@ -11394,8 +11394,8 @@
                   "en": "Because strangers can see it.",
                   "ja": "しらない ひとも みる ことが できる から。",
                   "reply": {
-                    "en": "Oh! That's scary. Beep!",
-                    "ja": "そうか！ それは こわいね。ピッ！"
+                    "en": "Oh! Then we need to be careful. Beep!",
+                    "ja": "そうか！ それは きを つけないとね。ピッ！"
                   }
                 },
                 {
@@ -11563,9 +11563,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Haru says, Think before you post. Keep your personal information private. Birimo says, Oops! I didn't think about that. I'll choose a different photo.",
-            "subtitleJa": "ハルくん「のせる まえに よく かんがえて。じぶんの ことは ないしょに して おこう。」 ビリモ「おっと！ そこまで かんがえて なかった。べつの しゃしんに するね。」",
-            "subtitleEn": "Haru says, Think before you post. Keep your personal information private. Birimo says, Oops! I didn't think about that. I'll choose a different photo.",
+            "say": "Haru says, Think before you post. Don't share your address or school name online. Birimo says, Oops! I didn't think about that. I'll choose a different photo.",
+            "subtitleJa": "ハルくん「のせる まえに よく かんがえて。じゅうしょや がっこうの なまえを ネットで おしえないで。」 ビリモ「おっと！ そこまで かんがえて なかった。べつの しゃしんに するね。」",
+            "subtitleEn": "Haru says, Think before you post. Don't share your address or school name online. Birimo says, Oops! I didn't think about that. I'll choose a different photo.",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
@@ -11959,7 +11959,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ハルが ノバの やくを するよ。ノバと じょうずな つかいかたを はなそう。～ can help us, but we should ～. を つかい、For example? と きかれたら たしかめかたの れいを いおう",
+          "goalJa": "ハルが ノバの やくを するよ。ノバと AIの じょうずな つかいかたを はなそう。～ can help us, but we should ～. を つかい、For example? と きかれたら たしかめかたの れいを いおう",
           "starterEn": "Let's pretend I'm Nova. Beep! I asked the AI Helper about spiders. It says spiders have six legs!",
           "targetExpressions": [
             "AI can help us, but we should check the answers.",
@@ -12221,9 +12221,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Kiko does spider homework. I asked the AI Helper. It says spiders have six legs. Haru says, Is that answer right? Let's check it in a book.",
+            "say": "Kiko is doing homework about spiders. She says, I asked the AI Helper. It says spiders have six legs. Haru says, Is that answer right? Let's check it in a book.",
             "subtitleJa": "キコちゃんは クモの しゅくだい。「AI ヘルパーに きいたら、クモの あしは 6本だって。」 ハルくん「その こたえ、あって いる？ 本で たしかめよう。」",
-            "subtitleEn": "Kiko does spider homework. I asked the AI Helper. It says spiders have six legs. Haru says, Is that answer right? Let's check it in a book.",
+            "subtitleEn": "Kiko is doing homework about spiders. She says, I asked the AI Helper. It says spiders have six legs. Haru says, Is that answer right? Let's check it in a book.",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
@@ -12967,9 +12967,9 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Trans means across. A translator changes words into another language. Auto means self. Automate, machines do jobs by themselves. Your turn! AI. 3D. Robotic. Translator. Automate.",
+            "say": "Trans means across. A translator changes words into another language. Auto means self. Automate means machines do jobs by themselves. Your turn! AI. 3D. Robotic. Translator. Automate.",
             "subtitleJa": "trans は「むこうへ」。translator は ことばを べつの ことばに かえる ひと。auto は「じぶんで」。automate は きかいが じぶんで しごとを する こと。あなたの ばん！ AI。3D。robotic。translator。automate。",
-            "subtitleEn": "Trans means across. A translator changes words into another language. Auto means self. Automate, machines do jobs by themselves. Your turn! AI. 3D. Robotic. Translator. Automate.",
+            "subtitleEn": "Trans means across. A translator changes words into another language. Auto means self. Automate means machines do jobs by themselves. Your turn! AI. 3D. Robotic. Translator. Automate.",
             "gesture": "mime",
             "slide": {
               "title": "Sounds",
@@ -14498,7 +14498,7 @@
           },
           {
             "en": "What will your future home have? ― It will have a slide from my bedroom!",
-            "ja": "あなたの みらいの いえには なにが ある？ ― へやから すべりだいが あるよ！"
+            "ja": "あなたの みらいの いえには なにが ある？ ― へやから すべりおりる すべりだいが あるよ！"
           }
         ],
         "testPoints": [
@@ -15494,7 +15494,7 @@
             "kind": "words",
             "lang": "en",
             "say": "Smoke. Gray air from a fire. Cough, cough! Smoke!",
-            "subtitleJa": "smoke。ひから 出る はいいろの くうき。ゴホッ、ゴホッ！ smoke！",
+            "subtitleJa": "smoke。火から 出る はいいろの くうき。ゴホッ、ゴホッ！ smoke！",
             "subtitleEn": "Smoke. Gray air from a fire. Cough, cough! Smoke!",
             "gesture": "mime",
             "slide": {
@@ -15742,9 +15742,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! Smoke makes the air dirty. Sun, wind, and water keep it clean. Great job!",
-            "subtitleJa": "こたえは B！ けむりは くうきを よごすね。たいよう、かぜ、みずは くうきを きれいに たもつよ。すばらしい！",
-            "subtitleEn": "It's B! Smoke makes the air dirty. Sun, wind, and water keep it clean. Great job!",
+            "say": "It's B! Smoke makes the air dirty. Sun, wind, and water don't make smoke. Great job!",
+            "subtitleJa": "こたえは B！ けむりは くうきを よごすね。たいよう、かぜ、みずの エネルギーは けむりを 出さないよ。すばらしい！",
+            "subtitleEn": "It's B! Smoke makes the air dirty. Sun, wind, and water don't make smoke. Great job!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -16562,12 +16562,12 @@
           {
             "speaker": "Birimo",
             "en": "I'm playing Tess! I'm gonna try it!",
-            "ja": "ぼくが テスの やく！ アイム ガナ トライ イット！"
+            "ja": "ぼくが テスの やく！ アイム ゴナ トライ イット！"
           },
           {
             "speaker": "Haru",
             "en": "Gonna? What do you mean by gonna?",
-            "ja": "ガナ？ gonna って どういう いみ？"
+            "ja": "ゴナ？ gonna って どういう いみ？"
           },
           {
             "speaker": "Kiko",
@@ -16843,7 +16843,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Birimo says, I'm playing Tess! I'm gonna try it! Haru looks confused. Gonna? What do you mean by gonna? Kiko smiles. I'm gonna try it means I'm going to try it.",
-            "subtitleJa": "ビリモ「ぼくが テスの やく！ アイム ガナ トライ イット！」 ハルくんは きょとん。「ガナ？ gonna って どういう いみ？」 キコちゃんが にっこり。「I'm gonna try it は I'm going to try it と いう いみだよ。」",
+            "subtitleJa": "ビリモ「ぼくが テスの やく！ アイム ゴナ トライ イット！」 ハルくんは きょとん。「ゴナ？ gonna って どういう いみ？」 キコちゃんが にっこり。「I'm gonna try it は I'm going to try it と いう いみだよ。」",
             "subtitleEn": "Birimo says, I'm playing Tess! I'm gonna try it! Haru looks confused. Gonna? What do you mean by gonna? Kiko smiles. I'm gonna try it means I'm going to try it.",
             "gesture": "open_hands",
             "slide": {
@@ -17833,10 +17833,10 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, This article is about a robot that plants trees. Today, we write invention proposals for the Expo. Tess says, A good proposal tells the name, what it does, how it works, who it helps, and one problem. Kiko has an idea. My invention is a pencil that checks spelling. It will help students write better. Say it with me. My invention is a pencil that checks spelling. It will help students write better. Super! Let's read Kiko's proposal. \"Invention Proposal: The Spell Pencil. My invention is a pencil that checks spelling. It will help students write better. It has a tiny light that turns red when I make a mistake. A small computer inside the pencil knows many words. It does not fix the mistake for you. You think and fix it yourself, so you learn. One problem is that it might be expensive. We can use cheap parts and share the pencils in class.\" Who will the Spell Pencil help? Students. When does the light turn red? When you make a mistake. Why doesn't it fix mistakes? Because you learn more when you fix them yourself. Haru wants to make a shoe that cleans the floor. Birimo wants a lunch box that sings! Now it's your turn. Write about eighty words. Tell the name, the job, how it works, who it helps, and one problem. Now, phonics. It's kinda cool. Kinda means kind of. STEM. We say it like one word, STEM. It means science, technology, engineering, and math. Energetic. Say energetic. Translation. Trans means across, from one language to another. Autocorrect. Auto means self. Happy writing, inventors!",
+      "teacherScript": "Hello, everyone! Last time, we said, This article is about a robot that plants trees. Today, we make invention proposals for the Expo. Tess says, A good proposal tells the name, what it does, how it works, who it helps, and one problem. Kiko has an idea. My invention is a pencil that checks spelling. It will help students write better. Say it with me. My invention is a pencil that checks spelling. It will help students write better. Super! Let's read Kiko's proposal. \"Invention Proposal: The Spell Pencil. My invention is a pencil that checks spelling. It will help students write better. It has a tiny light that turns red when I make a mistake. A small computer inside the pencil knows many words. It does not fix the mistake for you. You think and fix it yourself, so you learn. One problem is that it might be expensive. We can use cheap parts and share the pencils in class.\" Who will the Spell Pencil help? Students. When does the light turn red? When you make a mistake. Why doesn't it fix mistakes? Because you learn more when you fix them yourself. Haru wants to make a shoe that cleans the floor. Birimo wants a lunch box that sings! Now it's your turn. Tell us about your invention. Say the name, the job, how it works, who it helps, and one problem. Now, phonics. It's kinda cool. Kinda means kind of. STEM. We say it like one word, STEM. It means science, technology, engineering, and math. Energetic. Say energetic. Translation. Trans means across, from one language to another. Autocorrect. Auto means self. Happy inventing!",
       "conversation": {
-        "scene": "Writing invention proposals in Tess's lab",
-        "sceneJa": "テスの ラボで はつめいの きかくしょを かく",
+        "scene": "Making invention proposals in Tess's lab",
+        "sceneJa": "テスの ラボで はつめいの きかくしょを つくる",
         "lines": [
           {
             "speaker": "Kiko",
@@ -18034,9 +18034,9 @@
           {
             "kind": "greet",
             "lang": "en",
-            "say": "Hi, inventors! Last time, we read an article about a robot that plants trees. The Expo is coming, so let's write invention proposals!",
-            "subtitleJa": "やあ、はつめいかの みんな！ まえの かいは 木を うえる ロボットの きじを よんだね。はくらんかいが ちかいから、はつめいの きかくしょを かこう！",
-            "subtitleEn": "Hi, inventors! Last time, we read an article about a robot that plants trees. The Expo is coming, so let's write invention proposals!",
+            "say": "Hi, inventors! Last time, we read an article about a robot that plants trees. The Expo is coming, so let's make invention proposals!",
+            "subtitleJa": "やあ、はつめいかの みんな！ まえの かいは 木を うえる ロボットの きじを よんだね。はくらんかいが ちかいから、はつめいの きかくしょを つくろう！",
+            "subtitleEn": "Hi, inventors! Last time, we read an article about a robot that plants trees. The Expo is coming, so let's make invention proposals!",
             "gesture": "wave",
             "slide": {
               "title": "Welcome!",
@@ -19063,7 +19063,7 @@
           },
           {
             "en": "Look! The clock door is opening! ― It's the Corridor of Time!",
-            "ja": "見て！ とけいの とびらが ひらいて いる！ ― ときの回廊だ！"
+            "ja": "見て！ とけいの とびらが ひらいて いる！ ― ときの かいろうだ！"
           }
         ],
         "testPoints": [
@@ -19149,7 +19149,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, This is a robot that waters flowers. One good point is that it saves water. Today is the big day. It's the World 30 Invention Expo! It's also our nine hundredth lesson! The city square is full of tables and lights. Mr. Shell shows the Follow-Me Bag. Kiko shows the Spell Pencil. Haru shows his floor-cleaning shoe, and Birimo shows a lunch box that sings. Tess and Sprocket cheer for everyone. Nova says, Congratulations on nine hundred lessons! Then she says, The future is something that we create together. Say it with me. The future is something that we create together. Fantastic! Suddenly, the sixth star badge on our Expo Passes begins to shine. All six badges are shining! Let's read the Expo poster. \"Welcome to the World 30 Invention Expo! Today, young inventors share ideas that help people and nature. Some inventions are big, and some are small. Some worked the first time, and some needed many tests. Every inventor asked good questions, listened to friends, and never gave up. Thank you for visiting the City of Tomorrow. The future is not something we just wait for. We build it together, one idea at a time.\" What did every inventor do? They asked good questions, listened to friends, and never gave up. Is this a fact or an opinion? The future is something we build together. It's an opinion, and a good one! Look! Under the square, the clock door is opening! Tick, tock! It's the Corridor of Time! Now, phonics. Gimme five! Gimme means give me. AI. We say A, I. Futuristic. Say futuristic. Transportation. Trans means across. Automaton. Auto means self. See you in the Corridor of Time!",
+      "teacherScript": "Hello, everyone! Last time, we said, This is a robot that waters flowers. One good point is that it saves water. Today is the big day. It's the World 30 Invention Expo! It's also our nine hundredth lesson! The city square is full of tables and lights. Mr. Shell shows the Follow-Me Bag. Kiko shows the Spell Pencil. Haru shows his floor-cleaning shoe, and Birimo shows a lunch box that sings. Tess and Sprocket cheer for everyone. I say, Congratulations on nine hundred lessons! The future is something that we create together. Say it with me. The future is something that we create together. Fantastic! Suddenly, the sixth star badge on our Expo Passes begins to shine. All six badges are shining! Let's read the Expo poster. \"Welcome to the World 30 Invention Expo! Today, young inventors share ideas that help people and nature. Some inventions are big, and some are small. Some worked the first time, and some needed many tests. Every inventor asked good questions, listened to friends, and never gave up. Thank you for visiting the City of Tomorrow. The future is not something we just wait for. We build it together, one idea at a time.\" What did every inventor do? They asked good questions, listened to friends, and never gave up. Is this a fact or an opinion? The future is something we build together. It's an opinion, and a good one! Look! Under the square, the clock door is opening! Tick, tock! It's the Corridor of Time! Now, phonics. Gimme five! Gimme means give me. AI. We say A, I. Futuristic. Say futuristic. Transportation. Trans means across. Automaton. Auto means self. See you in the Corridor of Time!",
       "conversation": {
         "scene": "The World 30 Invention Expo",
         "sceneJa": "ワールド30 はつめい はくらんかい（900かい きねん）",
@@ -19162,7 +19162,7 @@
           {
             "speaker": "Haru",
             "en": "Look! Mr. Shell has the Follow-Me Bag. It's working perfectly!",
-            "ja": "見て！ シェルさんが フォロー・ミー・バッグを もってる。かんぺきに うごいて いるよ！"
+            "ja": "見て！ シェルさんが「ついて くる かばん」を もってる。かんぺきに うごいて いるよ！"
           },
           {
             "speaker": "Birimo",
@@ -19192,7 +19192,7 @@
           {
             "speaker": "Riko",
             "en": "It's the Corridor of Time! Let's go!",
-            "ja": "ときの回廊だ！ いこう！"
+            "ja": "ときの かいろうだ！ いこう！"
           }
         ],
         "aiTask": {
@@ -19233,13 +19233,13 @@
             },
             {
               "partner": {
-                "en": "Look at my lunch box! It sings! Which invention do you like best?",
-                "ja": "ぼくの おべんとうばこを みて！ うたうんだよ！ どの はつめいが いちばん すき？"
+                "en": "Look at that lunch box! It sings! Which invention do you like best?",
+                "ja": "あの おべんとうばこを みて！ うたうんだよ！ どの はつめいが いちばん すき？"
               },
               "answers": [
                 {
-                  "en": "I like your singing lunch box best!",
-                  "ja": "きみの うたう おべんとうばこが いちばん すき！",
+                  "en": "I like the singing lunch box best!",
+                  "ja": "うたう おべんとうばこが いちばん すき！",
                   "reply": {
                     "en": "Yay! Beep, beep!",
                     "ja": "やったー！ ピッ、ピッ！"
@@ -19367,10 +19367,10 @@
                 },
                 {
                   "en": "The door is open! It's the Corridor of Time!",
-                  "ja": "とびらが ひらいた！ ときの ろうか だ！",
+                  "ja": "とびらが ひらいた！ ときの かいろうだ！",
                   "reply": {
                     "en": "The Corridor of Time! Beep!",
-                    "ja": "ときの ろうか！ ピッ！"
+                    "ja": "ときの かいろう！ ピッ！"
                   }
                 }
               ]
@@ -19491,7 +19491,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Haru says, Look! Mr. Shell has the Follow-Me Bag. Birimo says, And my lunch box sings! I think it's the best invention here. Riko says, I see your point, but I like all the inventions. They all help someone.",
-            "subtitleJa": "ハルくん「見て！ シェルさんが フォロー・ミー・バッグを もってる。」 ビリモ「それに ぼくの おべんとうばこは うたうよ！ ここで いちばんの はつめいだと おもう。」 リコちゃん「いいたい ことは わかるけど、わたしは ぜんぶの はつめいが すき。どれも だれかを たすけて いるもん。」",
+            "subtitleJa": "ハルくん「見て！ シェルさんが「ついて くる かばん」を もってる。」 ビリモ「それに ぼくの おべんとうばこは うたうよ！ ここで いちばんの はつめいだと おもう。」 リコちゃん「いいたい ことは わかるけど、わたしは ぜんぶの はつめいが すき。どれも だれかを たすけて いるもん。」",
             "subtitleEn": "Haru says, Look! Mr. Shell has the Follow-Me Bag. Birimo says, And my lunch box sings! I think it's the best invention here. Riko says, I see your point, but I like all the inventions. They all help someone.",
             "gesture": "open_hands",
             "slide": {
@@ -19507,9 +19507,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Nova says, Congratulations on nine hundred lessons! Kiko shouts, Look! All six badges are shining! Haru says, Look! The clock door is opening! Riko says, It's the Corridor of Time!",
-            "subtitleJa": "ノバ「900かいの レッスン、おめでとう！」 キコちゃん「見て！ 6つの バッジが ぜんぶ ひかって いる！」 ハルくん「見て！ とけいの とびらが ひらいて いる！」 リコちゃん「ときの回廊だ！」",
-            "subtitleEn": "Nova says, Congratulations on nine hundred lessons! Kiko shouts, Look! All six badges are shining! Haru says, Look! The clock door is opening! Riko says, It's the Corridor of Time!",
+            "say": "Congratulations on nine hundred lessons! Kiko shouts, Look! All six badges are shining! Haru says, Look! The clock door is opening! Riko says, It's the Corridor of Time!",
+            "subtitleJa": "900かいの レッスン、おめでとう！ キコちゃん「見て！ 6つの バッジが ぜんぶ ひかって いる！」 ハルくん「見て！ とけいの とびらが ひらいて いる！」 リコちゃん「ときの かいろうだ！」",
+            "subtitleEn": "Congratulations on nine hundred lessons! Kiko shouts, Look! All six badges are shining! Haru says, Look! The clock door is opening! Riko says, It's the Corridor of Time!",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
@@ -19722,7 +19722,7 @@
             "kind": "wrap",
             "lang": "en",
             "say": "Nine hundred lessons! You can share inventions, give good points and problems, and make predictions. Next, go and talk with Birimo! Then it's on to World thirty-one, the Corridor of Time! See you!",
-            "subtitleJa": "900かいの レッスン！ はつめいを しょうかいして、いい ところと もんだいを いって、よそうも できるね。このあと ビリモと おはなし してね！ それから ワールド31、ときの回廊へ！ バイバイ！",
+            "subtitleJa": "900かいの レッスン！ はつめいを しょうかいして、いい ところと もんだいを いって、よそうも できるね。このあと ビリモと おはなし してね！ それから ワールド31、ときの かいろうへ！ バイバイ！",
             "subtitleEn": "Nine hundred lessons! You can share inventions, give good points and problems, and make predictions. Next, go and talk with Birimo! Then it's on to World thirty-one, the Corridor of Time! See you!",
             "gesture": "clap",
             "slide": {
