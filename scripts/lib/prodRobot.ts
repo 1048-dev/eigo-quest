@@ -8,7 +8,7 @@
  */
 import type { Page, Response } from "playwright";
 import { getAssessment, getLesson, itemsOfLesson } from "../../src/lib/curriculum";
-import { buildLessonFlow, buildTestQuestions, type Question } from "../../src/lib/curriculum/questions";
+import { buildLessonFlow, buildTestQuestions, type BuildTestOptions, type Question } from "../../src/lib/curriculum/questions";
 import type { ArenaMode } from "../../src/lib/domain/arena";
 import { setSay, type LessonOracle } from "./e2eRobot";
 
@@ -78,7 +78,7 @@ export function lessonOracle(n: number): LessonOracle {
  * テストの ページ（/test/...）を ひらく 操作 open() を して、出題の seed から 正解を 作り、ぜんぶ こたえて 結果まで。
  * wrongFirst: はじめの なん問を わざと まちがえるか
  */
-export async function playTestProd(page: Page, open: () => Promise<unknown>, opts: { wrongFirst?: number; arenaMode?: ArenaMode; wrongIf?: (q: Question) => boolean } = {}) {
+export async function playTestProd(page: Page, open: () => Promise<unknown>, opts: { wrongFirst?: number; arenaMode?: ArenaMode; wrongIf?: (q: Question) => boolean; memories?: BuildTestOptions["memories"] } = {}) {
   const started = page.waitForResponse((r: Response) => /\/api\/tests\/[^/]+\/start$/.test(new URL(r.url()).pathname) && r.request().method() === "POST", { timeout: 60_000 });
   started.catch(() => undefined); // open() が 失敗した ときに「処理されない reject」で 止まらない ように
   await open();
@@ -86,7 +86,8 @@ export async function playTestProd(page: Page, open: () => Promise<unknown>, opt
   const body = (await res.json()) as { seed: number; assessment: { id: string } | null; questions: { id: string; promptJa: string }[]; offline?: boolean };
   const a = body.assessment ? getAssessment(body.assessment.id) : undefined;
   if (!a) throw new Error(`テストが わからない: ${JSON.stringify(body).slice(0, 200)}`);
-  const local = buildTestQuestions(a, { seed: body.seed, arenaMode: opts.arenaMode });
+  // アリーナは サーバーが 学習者の 記憶（itemMemory）で 出題を えらぶ → おなじ 記憶を わたす（qa-play: きろくの ない 子は 空の Map）
+  const local = buildTestQuestions(a, { seed: body.seed, arenaMode: opts.arenaMode, memories: a.kind === "ARENA" ? opts.memories : undefined });
   const same = local.length === body.questions.length && local.every((q, i) => q.id === body.questions[i].id && q.promptJa === body.questions[i].promptJa);
   if (!same) throw new Error(`seed から 作った 問題が サーバーと ちがう（${local.length} / ${body.questions.length}）`);
   const counter = page.getByText(/^\d+ \/ \d+$/).first();

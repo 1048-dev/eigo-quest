@@ -36,8 +36,12 @@ import { buildLessonFlow, type Question } from "../src/lib/curriculum/questions"
 import { CURRICULUM_RULES } from "../src/lib/domain/config";
 
 const ROOT = path.resolve(__dirname, "..");
-const WORK = path.join(ROOT, ".tmp", "qa-play");
-const DOC = path.join(ROOT, "docs", "run19", "QA.md");
+// FINAL 1: --all ＝ 1,200 レッスン ぜんぶ ＋ ぜんぶの テスト（まとめ・ボス・アリーナ（ミックス）・ふくしゅうクエスト）。
+//   けっかは docs/final/QA.md と .tmp/qa-final/。--max-minutes N: N 分を すぎたら あたらしい ものを はじめずに おわる（--resume で つづき）
+const ALL = process.argv.includes("--all");
+const WORK = path.join(ROOT, ".tmp", ALL ? "qa-final" : "qa-play");
+const DOC = ALL ? path.join(ROOT, "docs", "final", "QA.md") : path.join(ROOT, "docs", "run19", "QA.md");
+const MAX_MS = Number(argOf("max-minutes", "0")) * 60_000;
 const PHONE = { width: 390, height: 844 };
 const WORKERS = Math.max(1, Number(argOf("workers", "3")));
 const ONLY = argOf("only");
@@ -58,6 +62,7 @@ const gradeOf = (n: number) => Math.min(6, Math.floor((n - 1) / 200) + 1);
 function lessonTargets(): number[] {
   const list = argOf("lessons");
   if (list) return list.split(",").map(Number).filter((n) => getLesson(n));
+  if (ALL) return Array.from({ length: TOTAL_LESSONS }, (_, i) => i + 1).filter((n) => getLesson(n));
   const set = new Set<number>();
   for (let n = 1; n <= 30; n++) set.add(n);
   for (let w = 0; w * PER_WORLD < TOTAL_LESSONS; w++) for (const k of [1, 10, 20, 30]) set.add(w * PER_WORLD + k);
@@ -66,6 +71,9 @@ function lessonTargets(): number[] {
 function testTargets(): string[] {
   const list = argOf("tests");
   if (list) return list.split(",").filter((id) => getAssessment(id));
+  // --all: ゲート（まとめ・ボス）→ アリーナ → ふくしゅうクエスト の じゅん
+  const order: Record<string, number> = { MINI: 0, BOSS: 0, ARENA: 1, DAILY_CHECK: 2 };
+  if (ALL) return [...ASSESSMENTS].sort((a, b) => order[a.kind] - order[b.kind] || a.rangeEnd - b.rangeEnd || a.rangeStart - b.rangeStart).map((a) => a.id);
   return ASSESSMENTS.filter((a) => a.kind === "MINI" || a.kind === "BOSS").sort((a, b) => a.rangeEnd - b.rangeEnd).map((a) => a.id);
 }
 
@@ -195,15 +203,17 @@ async function runTest(browser: Browser, base: string, db: PrismaClient, id: str
     // ゲートの テストは「その 範囲の さいごの レッスンを クリア」して いれば ひらく（その ゲートは まだ 合格して いない）
     await db.testAttempt.deleteMany({ where: { userId: tab.userId, assessmentId: id } });
     const page = tab.page;
-    const r = await playTestProd(page, () => page.goto(`${base}/test/${id}`, { waitUntil: "domcontentloaded" }), { wrongIf: cannotDo(grade) });
+    const arena = a.kind === "ARENA";
+    const memories = arena ? new Map((await db.itemMemory.findMany({ where: { userId: tab.userId } })).map((m) => [m.itemId, { ...m }])) : undefined;
+    const r = await playTestProd(page, () => page.goto(`${base}/test/${id}${arena ? "?mode=MIXED" : ""}`, { waitUntil: "domcontentloaded" }), { wrongIf: cannotDo(grade), arenaMode: arena ? "MIXED" : undefined, memories });
     const spell = r.questions.filter((q) => q.type === "spell").length;
     const missed = r.questions.filter(cannotDo(grade)).length;
-    if (grade <= 2 && spell > 0) row.problems.push(`1・2年の ゲートに スペル ${spell} 問`);
+    if (grade <= 2 && spell > 0) row.problems.push(`1・2年の テストに スペル ${spell} 問`);
     if (r.title !== "ごうかく！") row.problems.push(`書けない 子が 合格できない（${r.rate}）`);
     if (r.offline) row.problems.push("サーバーで なく オフラインの 出題");
     if (a.unlocksLesson && !r.unlock.includes(`Lesson ${a.unlocksLesson}`)) row.problems.push(`Lesson ${a.unlocksLesson} が ひらかない（${r.unlock || "表示なし"}）`);
-    const passed = await db.testAttempt.findFirst({ where: { userId: tab.userId, assessmentId: id, passed: true } });
-    if (!passed) row.problems.push("DB に 合格が のこらない");
+    const passed = await db.testAttempt.findFirst({ where: { userId: tab.userId, assessmentId: id, ...(arena ? { source: "ARENA" as const } : { passed: true }) } });
+    if (!passed) row.problems.push(arena ? "DB に アリーナの きろくが のこらない" : "DB に 合格が のこらない");
     if (tab.errors.length) row.problems.push(...tab.errors.slice(0, 3));
     row.result = `${r.title} ${r.rate}`;
     row.detail = `${r.answered} 問（${Object.entries(r.types).map(([k, v]) => `${k} ${v}`).join("・")}）${missed ? `・できない 問題 ${missed}（まちがえた）` : ""}${r.unlock ? `・${r.unlock}` : ""}`;
@@ -222,6 +232,7 @@ async function runTest(browser: Browser, base: string, db: PrismaClient, id: str
 // ---------------------------------------------------------------------------
 // ひょう
 // ---------------------------------------------------------------------------
+const KIND_JA: Record<string, string> = { BOSS: "ボス", MINI: "まとめ", ARENA: "アリーナ", DAILY_CHECK: "ふくしゅう" };
 const cell = (s: string) => s.replace(/\|/g, "／").replace(/\r?\n/g, " ");
 function writeDoc(startedAt: Date, sec: number) {
   const sorted = [...rows].sort((x, y) => (x.kind === y.kind ? 0 : x.kind === "lesson" ? -1 : 1) || (x.kind === "lesson" ? Number(x.target.slice(1)) - Number(y.target.slice(1)) : (getAssessment(x.target)!.rangeEnd - getAssessment(y.target)!.rangeEnd)));
@@ -229,18 +240,19 @@ function writeDoc(startedAt: Date, sec: number) {
   const lessons = rows.filter((r) => r.kind === "lesson");
   const tests = rows.filter((r) => r.kind === "test");
   const lines = [
-    "# run19 QA: スマホで さいごまで あそぶ（scripts/qa-play.ts）",
+    ALL ? "# FINAL QA: 1,200 レッスン ぜんぶ と ぜんぶの テストを スマホで さいごまで あそぶ（scripts/qa-play.ts --all）" : "# run19 QA: スマホで さいごまで あそぶ（scripts/qa-play.ts）",
     "",
     `- 日時: ${startedAt.toISOString()}（${Math.round(sec / 60)} 分・ブラウザ ${WORKERS} つ）${resumed ? `・--resume（おなじ ビルドの まえの 回の PASS ${resumed} こを のこし、のこりを この 回で あそんだ）` : ""}`,
     "- ビルド: ふつうの next build（E2E なし・正解の しかけ なし）／ next start ／ 確認用 DB（5544）／ ANTHROPIC_API_KEY なし（かいわは 台本の エンジン）",
     `- 画面: ${PHONE.width}×${PHONE.height}（スマホ・タッチ）／ おためしモード（レッスン・テスト ごとに あたらしい おためし学習者。それまでの きろくは DB に 入れる）`,
     "- ロボット: scripts/lib/e2eRobot.ts の playLesson ＋ scripts/lib/prodRobot.ts の lessonOracle / playTestProd。下の メニューは ロボットの ときだけ pointer-events: none",
     "- テストの 子: 1・2年は 書けない（スペルは まちがえる・1・2年の ゲートに スペルが あれば 失敗）／ 3・4年も スペルは まちがえる（ゲートを スペルで きめない）／ 5・6年は ぜんぶ できる",
+    ...(ALL ? ["- テスト: まとめ・ボス（ゲート）・アリーナ（ミックス。ごうかく と DB の ARENA きろく）・ふくしゅうクエスト（DAILY_CHECK）。--resume の ときは まえの 回の PASS も のこる"] : []),
     `- けっか: **${ng.length === 0 ? "ぜんぶ PASS" : `${ng.length} こ FAIL`}**（レッスン ${lessons.filter((r) => r.ok).length}/${lessons.length}・テスト ${tests.filter((r) => r.ok).length}/${tests.length}）`,
     "",
     "| しゅるい | もの | 学年 | けっか | 画面の けっか | くわしく | 秒 |",
     "|---|---|---|---|---|---|---|",
-    ...sorted.map((r) => `| ${r.kind === "lesson" ? "レッスン" : getAssessment(r.target)!.kind === "BOSS" ? "ボス" : "まとめ"} | ${r.target} | ${r.grade} | ${r.ok ? "PASS" : "**FAIL**"} | ${cell(r.result)} | ${cell([...r.problems.map((p) => `❗${p}`), r.detail].filter(Boolean).join(" ").slice(0, 900))} | ${r.sec} |`),
+    ...sorted.map((r) => `| ${r.kind === "lesson" ? "レッスン" : KIND_JA[getAssessment(r.target)!.kind]} | ${r.target} | ${r.grade} | ${r.ok ? "PASS" : "**FAIL**"} | ${cell(r.result)} | ${cell([...r.problems.map((p) => `❗${p}`), r.detail].filter(Boolean).join(" ").slice(0, 900))} | ${r.sec} |`),
     "",
   ];
   mkdirSync(path.dirname(DOC), { recursive: true });
@@ -275,6 +287,7 @@ async function main() {
   const jobs: { target: string; run: Job }[] = [];
   if (ONLY !== "tests") for (const n of lessonTargets()) jobs.push({ target: `L${n}`, run: (b) => runLesson(b, server.base, db, n) });
   if (ONLY !== "lessons") for (const id of testTargets()) jobs.push({ target: id, run: (b) => runTest(b, server.base, db, id) });
+  let stopped = false;
   const todo = jobs.filter((j) => !have.has(j.target));
   console.log(`▶ qa-play: ${todo.length} こ（ぜんぶで ${jobs.length}・ブラウザ ${WORKERS}）`);
   try {
@@ -286,6 +299,7 @@ async function main() {
       let used = 0;
       try {
         while (next < todo.length) {
+          if (MAX_MS && Date.now() - startedAt.getTime() > MAX_MS) { stopped = true; break; }
           const job = todo[next++];
           if (!browser || used >= 30 || !browser.isConnected()) {
             await browser?.close().catch(() => undefined);
@@ -309,6 +323,7 @@ async function main() {
   }
   writeDoc(startedAt, (Date.now() - startedAt.getTime()) / 1000);
   const ng = rows.filter((r) => !r.ok);
+  if (stopped) console.log(`\n⏸ --max-minutes で とめた: のこり ${jobs.length - rows.length} こ（--resume で つづき）`);
   console.log(`\nCHECK-SUMMARY: qa-play ${ng.length === 0 ? "OK" : "NG"} ${rows.length - ng.length}/${rows.length}`);
   for (const r of ng) console.log(`  ✖ ${r.target}: ${r.problems.join(" / ").slice(0, 300)}`);
   process.exitCode = ng.length === 0 ? 0 : 1;
