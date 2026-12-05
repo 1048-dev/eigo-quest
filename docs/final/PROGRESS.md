@@ -124,3 +124,35 @@
 ### つづけかた（とちゅうで きれた とき）
 - `npx tsx scripts/qa-play.ts --all --skip-build --resume --workers 2 --max-minutes 110`（アプリを なおしたら `--skip-build` を とる）。
 - バックグラウンドの bash を とめても qa-play の node は のこる ことが ある → `.tmp/qa-final/STOP` を おく か、`stop-check-servers.ts` で サーバーを とめる。
+
+## 2026-12-06 Work list 2: ちがう ブラウザ（WebKit ＝ iPhone の Safari の エンジン・Firefox）
+
+### やった こと
+- `npx playwright install webkit firefox`（WebKit 27.2・Firefox 159）。
+- あたらしい 確認 `scripts/cross-browser-check.ts`（`npm run check:xbrowser`）。WebKit は iPhone 13 の エミュレーション、Firefox・chromium は 390x844。
+  場面: レッスン1（にせものの 声・マイク）／レッスン1（その ブラウザの ほんものの 声・マイク。マイクが なければ「いえたよ！」）／まとめテスト mini-1-5／まとめ /recap/1（▶ で すすむか）／
+  マップ（ステージ・L13 を タップ → レッスン）／ガチャ（しょうかん で コインが へる）／保護者（とうろく → 子ども追加・入力欄の 文字の 大きさ）。
+  どの 画面も ページの エラー・console.error・500・横の はみだし・タブの crash を しらべ、スクリーンショットを `docs/final/cross-browser/` に のこす。けっかは `docs/final/cross-browser.md`。
+  エンジンを 1 つずつ うごかしても（`--engines webkit` など。PC の メモリが 8GB の ため）レポートは 3 つ まとめて 書く。`--only <場面>` で えらんだ 場面だけ やりなおせる。
+- check:all に「ちがう ブラウザ（WebKit・Firefox）」の ステップを たした（chromium は e2e が ある ので はずした）。
+
+### みつけて なおした アプリの 問題
+1. **WebKit で 読み上げの 例外**: speechSynthesis が あっても SpeechSynthesisUtterance が ない ブラウザで「Can't find variable: SpeechSynthesisUtterance」（処理されない Promise の 例外）。
+   → `browserSynth()`（`src/lib/speech/voice.ts`）で 両方 ある ときだけ 読み上げる。tts.ts・先生の 授業（useTeacherPlayer）・力だめし（ChoiceQuestion）で つかう。
+2. **ブラウザの 読み上げが おわらない と とまる**: `speak()` の ブラウザ読み上げ に 安全の 時間切れが なかった（onend も onerror も 来ない iPhone の Safari・声の ない 端末で、
+   ほめる 声の あとの「つぎへ」が 出ない おそれ）→ 見つもりの 2.5 倍＋4 秒で おわりに する（`browserSpeakSafetyMs`・テスト つき）。
+3. **iPhone で 入力欄を タップすると ズームする**: 保護者の「1日のレッスン回数」が 14px。→ その 欄を 16px に し、スマホ（640px いか）では input・select・textarea を 16px いじょうに（globals.css）。
+4. （確認の ための 変更）WebKit は http の localhost に Secure の cookie を おくらない ので、おためし・ログインが つながらなかった。`src/lib/cookieSecure.ts` を つくり、
+   `EQ_INSECURE_COOKIES=1` の ときだけ Secure を はずす（確認の サーバーだけ。本番・Vercel には 入れない。本番は https なので 問題 なし）。
+
+### きめた こと
+- Windows の Playwright WebKit には speechSynthesis・AudioContext・マイクが ない（ほんものの iPhone の Safari には ある）。なので WebKit の native は「声も マイクも ない 端末」の 確認に した。
+  ほんものの iPhone の 音・マイクは 実機で しか たしかめられない（OWNER-TODO に のせる こうほ）。
+- WebKit が ページを うつる ときに 出す「… due to access control checks.」は、とちゅうで やめた 読みこみの ブラウザの おしらせ（アプリの fetch は ぜんぶ catch ずみ）なので エラーに かぞえない（数は レポートに のこす）。
+- ロボット（`scripts/lib/e2eRobot.ts`・`prodRobot.ts`）は マイクが ない ときの「いえたよ！」「つぎへ」・🎤 ボタンが ない かいわ に 対応（いままでの 確認には かげきょう なし）。
+- 1 回 WebKit の タブが まっしろに なって とまった（PC の メモリが すくない とき）。やりなおすと 成功。タブの crash を きろくし、ブラウザが おちたら つぎの 場面の まえに たてなおす ように した。
+
+### たしかめた こと
+- cross-browser: chromium 7/7・WebKit 7/7・Firefox 7/7（21 場面 ぜんぶ ✅）。先生の 授業は ほんものの 声で 1 つめの パートが じぶんで おわる（WebKit 16 秒）。まとめは ▶ で すすむ（3 エンジン とも 12 秒で 1%→10%）。
+- tsc 0 エラー。vitest 3061/3061。next build 成功。
+- デプロイは して いない（check:all ぜんぶを とおして いない ため）。

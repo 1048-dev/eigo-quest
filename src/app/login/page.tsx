@@ -1,7 +1,8 @@
 "use client";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useEffect, useState, type FormEvent } from "react";
+import { useEffect, useRef, useState, type FormEvent } from "react";
+import { useAdoptTyped } from "@/components/account/useAdoptTyped";
 import { AccountHeader, FormMessage, PasswordField, TextField } from "@/components/account/Form";
 import { LineLoginButton } from "@/components/account/LineLoginButton";
 import { AuthResultResponseSchema } from "@/lib/api/contracts";
@@ -19,6 +20,9 @@ export default function LoginPage() {
   const [busy, setBusy] = useState(false);
   const [lineAvailable, setLineAvailable] = useState(false);
   const [notice, setNotice] = useState<string | null>(null);
+  const formRef = useRef<HTMLFormElement>(null);
+  // FINAL 2: JS が うごく まえに 入った 文字（パスワードの 自動入力など）を すてない
+  useAdoptTyped(formRef, [setEmail, setPassword]);
 
   useEffect(() => {
     // LINE から戻ってきたときのメッセージ（?line=...）
@@ -48,7 +52,7 @@ export default function LoginPage() {
   return (
     <div className="pb-6">
       <AccountHeader title="おうちの方のログイン" back={{ href: "/welcome", label: "スタート画面へ" }} />
-      <form onSubmit={submit} noValidate className="card rpg-rivets space-y-4 p-5" aria-label="保護者のログイン">
+      <form ref={formRef} onSubmit={submit} noValidate className="card rpg-rivets space-y-4 p-5" aria-label="保護者のログイン">
         <FormMessage error={error} ok={notice} />
         {lineAvailable && (
           <div className="space-y-3">

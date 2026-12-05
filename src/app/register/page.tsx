@@ -1,7 +1,8 @@
 "use client";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useEffect, useState, type FormEvent } from "react";
+import { useEffect, useRef, useState, type FormEvent } from "react";
+import { useAdoptTyped } from "@/components/account/useAdoptTyped";
 import { AccountHeader, FormMessage, PasswordField, PinField, TextField } from "@/components/account/Form";
 import { LineLoginButton } from "@/components/account/LineLoginButton";
 import { LegalConsentNote } from "@/components/legal/LegalLinks";
@@ -22,6 +23,9 @@ export default function RegisterPage() {
   const [formError, setFormError] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
   const [lineAvailable, setLineAvailable] = useState(false);
+  const formRef = useRef<HTMLFormElement>(null);
+  // FINAL 2: JS が うごく まえに 入った 文字を すてない（メール・パスワード・確認・暗証番号・確認 の じゅん）
+  useAdoptTyped(formRef, [setEmail, setPassword, setPassword2, (v) => setPin(v.replace(/\D/g, "").slice(0, 4)), (v) => setPin2(v.replace(/\D/g, "").slice(0, 4))]);
 
   useEffect(() => {
     void fetchMe().then((r) => setLineAvailable(r.ok && r.data.lineLoginAvailable));
@@ -61,7 +65,7 @@ export default function RegisterPage() {
   return (
     <div className="pb-6">
       <AccountHeader title="おうちの方の登録" sub="保護者の方が入力してください。お子さまの本名は必要ありません。" back={{ href: "/welcome", label: "スタート画面へ" }} />
-      <form onSubmit={submit} noValidate className="card rpg-rivets space-y-4 p-5" aria-label="保護者の登録">
+      <form ref={formRef} onSubmit={submit} noValidate className="card rpg-rivets space-y-4 p-5" aria-label="保護者の登録">
         <FormMessage error={formError} />
         {lineAvailable && (
           <div className="space-y-3">

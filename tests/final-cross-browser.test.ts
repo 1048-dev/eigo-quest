@@ -29,6 +29,23 @@ describe("ブラウザの 読み上げの 安全の 時間切れ", () => {
   });
 });
 
+describe("JS の まえに 入った 文字を すてない（とうろく・ログイン）", () => {
+  it("register・login は useAdoptTyped で フォームの 入力欄を とりこむ", () => {
+    const reg = src("src/app/register/page.tsx");
+    expect(reg).toMatch(/useAdoptTyped\(formRef, \[setEmail, setPassword, setPassword2,/);
+    expect(reg).toMatch(/<form ref=\{formRef\}/);
+    const login = src("src/app/login/page.tsx");
+    expect(login).toMatch(/useAdoptTyped\(formRef, \[setEmail, setPassword\]\)/);
+    expect(login).toMatch(/<form ref=\{formRef\}/);
+  });
+  it("typedValues は 入力欄を じゅんばん どおり よむ（hidden・checkbox は とばす）", async () => {
+    const { typedValues } = await import("@/components/account/useAdoptTyped");
+    const fake = { querySelectorAll: (sel: string) => { expect(sel).toContain(':not([type="hidden"])'); return [{ value: "a@b.jp" }, { value: "" }, { value: "pw1234ab" }]; } };
+    expect(typedValues(fake as unknown as ParentNode)).toEqual(["a@b.jp", "", "pw1234ab"]);
+    expect(typedValues(null)).toEqual([]);
+  });
+});
+
 describe("cross-browser-check", () => {
   it("WebKit は iPhone 13・Firefox も しらべる", () => {
     const s = src("scripts/cross-browser-check.ts");

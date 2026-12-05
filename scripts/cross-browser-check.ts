@@ -34,6 +34,8 @@ const SHOTS = path.resolve(argOf("screens", "docs/final/cross-browser")!);
 const TIMEOUT_SEC = timeoutArg(2400);
 const ENGINES = (argOf("engines", "chromium,webkit,firefox") ?? "").split(",").map((s) => s.trim()).filter(Boolean) as EngineName[];
 type EngineName = "chromium" | "webkit" | "firefox";
+/** --only lesson1-native,map: えらんだ 場面だけ（レポートの その エンジンの ぶんは この 場面だけに なる） */
+const ONLY = argOf("only", "") ? argOf("only", "")!.split(",").map((s) => s.trim()) : null;
 
 /** ロボットの ときだけ: 下の メニューを おせなく する（qa-play と おなじ） */
 const NAV_OFF = `(() => {
@@ -87,6 +89,7 @@ async function openTab(browser: Browser, engine: EngineName, opts: { fake: boole
     if (/^Failed to load resource|Failed to fetch RSC payload/.test(t)) return;
     errors.push(`console.error: ${t.slice(0, 200)}`);
   });
+  page.on("crash", () => errors.push("ページが おちた（ブラウザの タブの crash）"));
   page.on("response", (r) => { if (r.status() >= 500) errors.push(`${r.status()} ${r.request().method()} ${new URL(r.url()).pathname}`); });
   return { ctx, page, errors };
 }
@@ -235,6 +238,7 @@ async function runEngine(engine: EngineName, base: string, db: PrismaClient) {
     const kinds1 = buildLessonFlow(getLesson(1)!).map((s) => s.kind);
     // PC の メモリが たりない ときに ブラウザが おちる ことが ある → つぎの 場面の まえに たてなおす（その ことは 表に のこす）
     const run = async (name: string, fn: (s: Scenario) => Promise<Tab | null>) => {
+      if (ONLY && !ONLY.includes(name)) return;
       if (!browser.isConnected()) {
         console.log(`  ⚠ ${engine} が おちて いたので たてなおす`);
         relaunched.push(`${engine}（${name} の まえ）`);
@@ -382,8 +386,18 @@ async function runEngine(engine: EngineName, base: string, db: PrismaClient) {
         await tab.page.getByLabel("パスワード（確認）", { exact: true }).fill(pw);
         await tab.page.getByLabel("暗証番号", { exact: true }).fill("2580");
         await tab.page.getByLabel("暗証番号（確認）", { exact: true }).fill("2580");
+        // とうろくの API の こたえ（おそい・エラーの ときに わけを のこす）
+        const t0 = Date.now();
+        const reg = tab.page.waitForResponse((r) => /\/api\/auth\/register/.test(r.url()) && r.request().method() === "POST", { timeout: 60_000 })
+          .then((r) => `${r.status()}（${Math.round((Date.now() - t0) / 1000)}秒）`).catch(() => "こたえ なし");
         await tab.page.locator('form button[type="submit"]').click();
-        await tab.page.waitForURL(/\/parent/, { timeout: 60_000 });
+        const went = await tab.page.waitForURL(/\/parent/, { timeout: 60_000, waitUntil: "commit" }).then(() => true).catch(() => false);
+        s.notes.push(`とうろく API ${await reg}`);
+        if (!went) {
+          const alert = ((await tab.page.locator('[role="alert"], .text-\\[var\\(--ng\\)\\]').allTextContents().catch(() => [])) ?? []).join(" / ").slice(0, 200);
+          await tab.page.screenshot({ path: path.join(SHOTS, `${engine}-parent-fail-full.png`), fullPage: true }).catch(() => undefined);
+          throw new Error(`とうろく → /parent に いかない（${alert || "メッセージ なし"}）`);
+        }
         const form = tab.page.getByRole("form", { name: "お子さまを追加" });
         const add = tab.page.getByRole("button", { name: "＋ お子さまを追加" });
         await form.or(add).first().waitFor();
@@ -484,7 +498,13 @@ async function main() {
       const re0 = relaunched.length;
       await runEngine(e, srv.base, db);
       // エンジンごとに のこす（PC が 重いので エンジンを 1 つずつ うごかしても レポートは 3 つ まとめて 書く）
-      const st: EngineState = { at: new Date().toISOString(), features: features[e] ?? {}, results: results.slice(from), aborted: abortedNav.n - ab0, relaunched: relaunched.slice(re0) };
+      let mine = results.slice(from);
+      // --only の ときは まえの けっかの おなじ 場面だけ いれかえる
+      if (ONLY) {
+        const prev = loadStates()[e]?.results ?? [];
+        mine = [...prev.map((p) => mine.find((m) => m.name === p.name) ?? p), ...mine.filter((m) => !prev.some((p) => p.name === m.name))];
+      }
+      const st: EngineState = { at: new Date().toISOString(), features: features[e] ?? {}, results: mine, aborted: abortedNav.n - ab0, relaunched: relaunched.slice(re0) };
       writeFileSync(path.join(STATE_DIR, `${e}.json`), JSON.stringify(st, null, 2));
     }
     mkdirSync(path.dirname(OUT), { recursive: true });

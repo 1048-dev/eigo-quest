@@ -80,7 +80,8 @@ async function ensureServerWithDb(c: Ctx) {
   await ensureDb(c);
   if (c.base || !c.db) return;
   const port = await freePort(3700);
-  const env = checkServerEnv(c.db.url, port, path.join(ROOT, ".tmp", "check-all"));
+  // FINAL 2: WebKit は http の localhost に Secure の cookie を おくらない → 確認の サーバーだけ はずす（src/lib/cookieSecure.ts）
+  const env = { ...checkServerEnv(c.db.url, port, path.join(ROOT, ".tmp", "check-all")), EQ_INSECURE_COOKIES: "1" };
   c.server = startServer(port, env);
   try {
     await waitForServer(c.server, `http://localhost:${port}`, 90);
@@ -134,6 +135,14 @@ export const STEPS: Step[] = [
     skip: (c) => needBuild(c) ?? (c.base ? null : `サーバーなし: ${c.dbError ?? "?"}`),
     before: async (c) => { if (c.buildOk) await ensureServerWithDb(c); },
     cmd: (c) => tsx("scripts/kana-ui-check.ts", "--base", c.base!, "--db", c.db!.url, "--out", path.join(REPORT_DIR, "kana-ui.md")),
+    count: countOf, extraFail: needSummary,
+  },
+  {
+    // FINAL 2: iPhone の Safari と おなじ エンジン（WebKit・iPhone 13）と Firefox で レッスン・テスト・まとめ・マップ・ガチャ・保護者
+    name: "xbrowser", title: "ちがう ブラウザ（WebKit・Firefox）", timeoutSec: 1800,
+    skip: (c) => needScript("check:xbrowser", "FINAL 2")() ?? needBuild(c) ?? (c.base ? null : `サーバーなし: ${c.dbError ?? "?"}`),
+    before: async (c) => { if (c.buildOk) await ensureServerWithDb(c); },
+    cmd: (c) => tsx("scripts/cross-browser-check.ts", "--engines", "webkit,firefox", "--base", c.base!, "--db", c.db!.url, "--out", path.join(REPORT_DIR, "cross-browser.md"), "--screens", path.join(ROOT, ".tmp", "check-all", "cross-browser")),
     count: countOf, extraFail: needSummary,
   },
   {
@@ -273,6 +282,7 @@ async function main() {
     "- 英語チェック: [english-lint.md](english-lint.md)",
     "- アクセシビリティ: [a11y.md](a11y.md)",
     "- 小1〜2 の 画面の 漢字: [kana-ui.md](kana-ui.md)",
+    "- ちがう ブラウザ（WebKit・Firefox）: [cross-browser.md](cross-browser.md)",
     "- 内部リンク: [links.md](links.md)",
   ].join("\n");
   const command = `npm run check:all${process.argv.slice(2).length ? ` -- ${process.argv.slice(2).join(" ")}` : ""}`;
