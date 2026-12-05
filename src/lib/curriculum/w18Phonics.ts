@@ -102,7 +102,7 @@ export function compareSpelling(word: string): CompareSpelling | null {
 export const COMPARE_WHY: Record<CompareKind, (c: CompareSpelling) => string> = {
   add: (c) => `${c.base} は そのまま ${c.suffix} を つけて ${c.answer}。`,
   e: (c) => `${c.base} は e で おわるので、${c.suffix === "er" ? "r" : "st"} だけ つけて ${c.answer}。`,
-  double: (c) => `${c.base} は みじかい 母音 ＋ 子音 1つ。さいごの ${c.base.slice(-1)} を 重ねて ${c.answer}。`,
+  double: (c) => `${c.base} は みじかい おとの あとに ${c.base.slice(-1)} が 1つ。さいごの ${c.base.slice(-1)} を かさねて ${c.answer}。`,
   y: (c) => `${c.base} は さいごの y を i に かえて ${c.suffix}。${c.answer} だよ。`,
 };
 
@@ -197,7 +197,7 @@ const FUL_LESS: Record<string, { stem: string; meaning: string }> = {
   careful: { stem: "care", meaning: "ちゅういぶかい" }, playful: { stem: "play", meaning: "あそびずきな" }, peaceful: { stem: "peace", meaning: "おだやかな" },
   thankful: { stem: "thank", meaning: "かんしゃ している" }, cheerful: { stem: "cheer", meaning: "げんきな・あかるい" }, useful: { stem: "use", meaning: "べんりな" },
   careless: { stem: "care", meaning: "ふちゅういな" }, useless: { stem: "use", meaning: "やくに たたない" }, endless: { stem: "end", meaning: "おわりの ない" },
-  fearless: { stem: "fear", meaning: "こわいものしらずの" }, harmless: { stem: "harm", meaning: "がいの ない" }, spotless: { stem: "spot", meaning: "しみ ひとつ ない" },
+  fearless: { stem: "fear", meaning: "こわいものしらずの" }, harmless: { stem: "harm", meaning: "あぶなくない" }, spotless: { stem: "spot", meaning: "しみ ひとつ ない" },
   sleepless: { stem: "sleep", meaning: "ねむれない" }, wireless: { stem: "wire", meaning: "コードの ない" }, helpless: { stem: "help", meaning: "じぶんでは なにも できない" },
 };
 

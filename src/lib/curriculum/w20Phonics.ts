@@ -81,7 +81,7 @@ const EAR: Record<string, { sound: EarSound; meaning: string }> = {
   // ear ＝ エア
   bear: { sound: "エア", meaning: "くま" }, pear: { sound: "エア", meaning: "なし（くだもの）" }, wear: { sound: "エア", meaning: "きる・みに つける" },
   // ear ＝ アー
-  learn: { sound: "アー", meaning: "まなぶ" }, earth: { sound: "アー", meaning: "ちきゅう" }, early: { sound: "アー", meaning: "はやく" }, heard: { sound: "アー", meaning: "きいた（hear の 過去形）" },
+  learn: { sound: "アー", meaning: "まなぶ" }, earth: { sound: "アー", meaning: "ちきゅう" }, early: { sound: "アー", meaning: "はやく" }, heard: { sound: "アー", meaning: "きいた（hear の すぎた かたち）" },
 };
 
 /** 「イア」の ＿ に はいる つづりの 選択肢 */

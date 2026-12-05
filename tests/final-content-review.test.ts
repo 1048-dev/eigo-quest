@@ -138,3 +138,48 @@ describe("FINAL 3（ワールド11〜15）: クイズの 解説", () => {
     expect(ING_WHY.double("run")).toContain("n を 2つに");
   });
 });
+
+describe("FINAL 3（ワールド16〜20）: 3年生の ことば・クイズの 解説・にて いる 絵", () => {
+  const texts: { L: number; path: string; s: string }[] = [];
+  const walk = (v: unknown, p: string, L: number) => {
+    if (typeof v === "string") { if (p !== "school.grade") texts.push({ L, path: p, s: v }); }
+    else if (Array.isArray(v)) v.forEach((x, i) => walk(x, `${p}[${i}]`, L));
+    else if (v && typeof v === "object") for (const [k, x] of Object.entries(v)) walk(x, p ? `${p}.${k}` : k, L);
+  };
+  for (let w = 16; w <= 20; w++) {
+    const data = JSON.parse(readFileSync(path.join("content/curriculum/worlds", `world-${w}.json`), "utf8")) as { lessons: Record<string, unknown>[] };
+    for (const l of data.lessons) walk(l, "", l.lessonNo as number);
+  }
+
+  it("こどもの 欄に 1・2年 いがいの むずかしい 漢字・文法の ことばを みせない（L451〜600）", () => {
+    const hard = /遺跡|工房|港町|宇宙|博物館|過去形|進行形|比較級|最上級|3単現|子音|母音|重ね|発表|説明|観察|報告/;
+    const childPaths = /^(titleJa|teacher\.segments\[\d+\]\.(say|subtitleJa)|conversation\.(lines|rolePlay|sceneJa|aiTask\.goalJa)|recap\.|vocab\[\d+\]\.ja|phonics\.tipJa)/;
+    const bad = texts.filter((t) => childPaths.test(t.path) && hard.test(t.s));
+    expect(bad.map((t) => `L${t.L} ${t.path}: ${t.s.slice(0, 40)}`)).toEqual([]);
+  });
+
+  it("L491: つきは ちきゅうの まわりを まわる", () => {
+    expect(texts.filter((t) => t.L === 491 && /around your sun/i.test(t.s))).toEqual([]);
+  });
+
+  it("-ed・er・est・かさねる の 解説に 母音・子音・重ねる・過去形 を つかわない", async () => {
+    const { ED_WHY } = await import("@/lib/curriculum/w16Phonics");
+    const { COMPARE_WHY } = await import("@/lib/curriculum/w18Phonics");
+    const { TOOL_WHY } = await import("@/lib/curriculum/w19Phonics");
+    const all = [
+      ED_WHY.double("stop"), ED_WHY["y-i"]("cry"), ED_WHY.plain("walk"),
+      COMPARE_WHY.double({ base: "big", answer: "bigger", suffix: "er" } as never),
+      TOOL_WHY.double({ base: "scan", word: "scanner" } as never),
+    ].join(" ");
+    expect(all).not.toMatch(/母音|子音|重ね|過去形/);
+    expect(ED_WHY.double("stop")).toContain("p を 2つに");
+  });
+
+  it("にて いる 絵（🌳／🌲 など）は おなじ 絵 として いっしょに 出さない", async () => {
+    const { emojiKey, meaningClash } = await import("@/lib/curriculum/choiceMeaning");
+    expect(emojiKey("🌳")).toBe(emojiKey("🌲"));
+    expect(emojiKey("🧑‍🍳")).toBe(emojiKey("🍳"));
+    expect(emojiKey("🌳")).not.toBe(emojiKey("🌿"));
+    expect(meaningClash("🌳", "🌲")).not.toBeNull();
+  });
+});

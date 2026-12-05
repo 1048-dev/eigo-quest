@@ -1463,7 +1463,8 @@ describe("カリキュラム: ワールド16 の決まりごと（きおくの�
     for (const n of [455, 475, 478, 480]) expect(at(n)!.conversation!.aiTask.goalJa, `L${n}`).toMatch(/なまえ.*(いわなくて|かかなくて) OK/);
     expect(at(457)!.conversation!.aiTask.goalJa).toMatch(/じゅうしょは いわなくて OK/);
     expect(at(457)!.teacherScript).toMatch(/never share your address/);
-    for (const n of [455, 478]) expect(at(n)!.teacherScript, `L${n}`).toMatch(/don't need to write your real name or address/);
+    // FINAL 3: L478 の にっきは「いう」かだいに した（3年生）ので say も よい
+    for (const n of [455, 478]) expect(at(n)!.teacherScript, `L${n}`).toMatch(/don't need to (write|say) your real name or address/);
   });
 });
 

@@ -92,7 +92,7 @@ describe("ワールド19の フォニックス問題", () => {
     expect(ids(a).sort()).toEqual(["ar", "er", "or"]);
     expect(q(548, "calculator").answer).toBe("or");
     expect(q(548, "calculator").explanationJa).toContain("ator");
-    expect(q(547, "cutter").explanationJa).toContain("重ねて");
+    expect(q(547, "cutter").explanationJa).toContain("かさねて");
   });
 
   it.skipIf(!hasW19)("だまっている もじ: ワールド14 の 問題では なく ワールド19 の 選択肢で 問う", () => {

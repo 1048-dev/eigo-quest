@@ -57,9 +57,23 @@ function segments(label: string): string[] {
 
 const GRAPHEMES = new Intl.Segmenter("en", { granularity: "grapheme" });
 
-/** 絵文字の くらべる 形（男女・はだの いろ・異体字セレクタを とる。🏃‍♀️ と 🏃 は おなじ 絵） */
+/**
+ * FINAL 3: 子どもには おなじ ものに みえる 絵（内容レビューの 指摘）。おなじ 絵 として あつかい、いっしょに 出さない。
+ * 🌳 と 🌲（tree／forest、ワールド18）、🧪 と 🔬（science）、🍨 と 🍦、🍳 と 👩‍🍳（cooking／cook、ワールド6〜10）。
+ */
+const LOOKALIKE_GROUPS: readonly (readonly string[])[] = [
+  ["🌳", "🌲"],
+  ["🧪", "🔬"],
+  ["🍨", "🍦"],
+  ["🍳", "👩‍🍳", "🧑‍🍳", "👨‍🍳"],
+];
+const LOOKALIKE = new Map<string, string>();
+LOOKALIKE_GROUPS.forEach((g) => g.forEach((e) => LOOKALIKE.set(e, g[0])));
+
+/** 絵文字の くらべる 形（男女・はだの いろ・異体字セレクタを とる。🏃‍♀️ と 🏃 は おなじ 絵。にて いる 絵は 1つに まとめる） */
 export function emojiKey(emoji: string | undefined): string | undefined {
-  return emoji?.replace(/‍[♀♂]️?|[\u{1F3FB}-\u{1F3FF}]|️/gu, "");
+  const k = emoji?.replace(/‍[♀♂]️?|[\u{1F3FB}-\u{1F3FF}]|️/gu, "");
+  return k !== undefined ? (LOOKALIKE.get(k) ?? k) : k;
 }
 
 /** さいしょの 絵文字（🧑‍🏫 と 🧑‍⚕️ は ちがう。🦸‍♂️ と 🦸 は 男女・はだの いろ だけ ちがう おなじ 絵） */

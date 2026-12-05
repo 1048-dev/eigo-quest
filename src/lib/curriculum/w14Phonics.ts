@@ -71,7 +71,7 @@ export const SILENT_CHOICES: Record<SilentFamily, readonly string[]> = {
 };
 
 export const SILENT_WHY: Record<SilentFamily, string> = {
-  kn: "kn の k は よまない（だまっている もじ）。「ン」の おとだけ だよ。",
+  kn: "kn の k は よまない（だまっている もじ）。n の おとだけ だよ。",
   wr: "wr の w は よまない（だまっている もじ）。r の おとだけ だよ。",
   mb: "mb の b は よまない（だまっている もじ）。m の おとだけ だよ。",
   ph: "ph は 2もじで f と おなじ「フ」の おと だよ。",

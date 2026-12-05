@@ -101,7 +101,7 @@ export function toolEnding(word: string): ToolEnding | null {
 export const TOOL_WHY: Record<ToolKind, (t: ToolEnding) => string> = {
   add: (t) => `${t.base} する もの → ${t.word}。どうぐや きかいの おわりは er が いちばん おおいよ。`,
   e: (t) => `${t.base} は e で おわるので r だけ つけて ${t.word}。`,
-  double: (t) => `${t.base} は みじかい 母音 ＋ 子音 1つ。${t.base.slice(-1)} を 重ねて er で ${t.word}。`,
+  double: (t) => `${t.base} は みじかい おとの あとに ${t.base.slice(-1)} が 1つ。${t.base.slice(-1)} を かさねて er で ${t.word}。`,
   or: (t) => t.base.endsWith("ate")
     ? `${t.word} の おわりは or。ate で おわる ことば（${t.base}）は ator に なるよ。`
     : `${t.word} の おわりは or。er と おなじ おとだけど、つづりで おぼえよう。`,
@@ -220,7 +220,7 @@ const OUGH: Record<string, { sound: OughSound; meaning: string }> = {
   through: { sound: "ウー", meaning: "〜を とおって" },
   enough: { sound: "アフ", meaning: "じゅうぶんな" }, rough: { sound: "アフ", meaning: "ざらざらの" }, tough: { sound: "アフ", meaning: "かたい・たいへんな" },
   though: { sound: "オウ", meaning: "〜だけど" }, dough: { sound: "オウ", meaning: "パンの きじ" },
-  thought: { sound: "オー", meaning: "かんがえた（think の 過去形）" }, brought: { sound: "オー", meaning: "もってきた（bring の 過去形）" },
+  thought: { sound: "オー", meaning: "かんがえた（think の すぎた かたち）" }, brought: { sound: "オー", meaning: "もってきた（bring の すぎた かたち）" },
 };
 
 export const OU_EXAMPLE: Record<OuSound, string> = { アウ: "house", ア: "touch", ウー: "soup" };
