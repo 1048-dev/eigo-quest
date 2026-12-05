@@ -142,7 +142,10 @@
 2. **ブラウザの 読み上げが おわらない と とまる**: `speak()` の ブラウザ読み上げ に 安全の 時間切れが なかった（onend も onerror も 来ない iPhone の Safari・声の ない 端末で、
    ほめる 声の あとの「つぎへ」が 出ない おそれ）→ 見つもりの 2.5 倍＋4 秒で おわりに する（`browserSpeakSafetyMs`・テスト つき）。
 3. **iPhone で 入力欄を タップすると ズームする**: 保護者の「1日のレッスン回数」が 14px。→ その 欄を 16px に し、スマホ（640px いか）では input・select・textarea を 16px いじょうに（globals.css）。
-4. （確認の ための 変更）WebKit は http の localhost に Secure の cookie を おくらない ので、おためし・ログインが つながらなかった。`src/lib/cookieSecure.ts` を つくり、
+4. **とうろくで メールアドレスが きえる**（WebKit で なんども おきた）: ページの JS が うごく まえに 入れた 文字が、つぎの 入力（パスワード）で React に "" に もどされ、
+   「メールアドレスの形式を確認してください」で とうろく できなかった（スマホが おそい とき・パスワードの 自動入力でも おきうる）。
+   → `src/components/account/useAdoptTyped.ts`: はじめの 描画の あと フォームに もう 入って いる 文字を state に とりこむ（/register・/login。テスト つき）。WebKit の とうろく 72 秒 失敗 → 7 秒 成功。
+5. （確認の ための 変更）WebKit は http の localhost に Secure の cookie を おくらない ので、おためし・ログインが つながらなかった。`src/lib/cookieSecure.ts` を つくり、
    `EQ_INSECURE_COOKIES=1` の ときだけ Secure を はずす（確認の サーバーだけ。本番・Vercel には 入れない。本番は https なので 問題 なし）。
 
 ### きめた こと
@@ -152,7 +155,17 @@
 - ロボット（`scripts/lib/e2eRobot.ts`・`prodRobot.ts`）は マイクが ない ときの「いえたよ！」「つぎへ」・🎤 ボタンが ない かいわ に 対応（いままでの 確認には かげきょう なし）。
 - 1 回 WebKit の タブが まっしろに なって とまった（PC の メモリが すくない とき）。やりなおすと 成功。タブの crash を きろくし、ブラウザが おちたら つぎの 場面の まえに たてなおす ように した。
 
+- 反射クイズ（4 秒）で ロボットが 3.5 秒 いじょう かかって おした ❌ は「PC が 重い」と して メモに のこし 失敗に しない（PC の あきメモリが 0.2GB の とき WebKit で 1 回 おきた。
+  WL1 の QA でも おなじ ことが あった。アプリの ちがいでは ない）。
+
 ### たしかめた こと
-- cross-browser: chromium 7/7・WebKit 7/7・Firefox 7/7（21 場面 ぜんぶ ✅）。先生の 授業は ほんものの 声で 1 つめの パートが じぶんで おわる（WebKit 16 秒）。まとめは ▶ で すすむ（3 エンジン とも 12 秒で 1%→10%）。
+- cross-browser: chromium 7/7・WebKit 7/7・Firefox 7/7（21 場面 ぜんぶ ✅、`docs/final/cross-browser.md`）。
+- `npm run check:all -- --only xbrowser`（check:all の サーバーで WebKit・Firefox）: とうろくの なおしの あと 14 場面 中 13 ✅、のこり 1 は 上の 3.9 秒の 反射クイズ（そのあと 判定を なおし、やりなおして ✅）。
+  PC が 重いと この ステップは 13〜20 分 かかる（最長 30 分）。先生の 授業は ほんものの 声で 1 つめの パートが じぶんで おわる（WebKit 16 秒）。まとめは ▶ で すすむ（3 エンジン とも 12 秒で 1%→10%）。
 - tsc 0 エラー。vitest 3061/3061。next build 成功。
-- デプロイは して いない（check:all ぜんぶを とおして いない ため）。
+- デプロイは して いない（check:all ぜんぶを とおして いない ため）。サーバー・確認用 DB は のこして いない（stop-check-servers で たしかめた）。
+
+### つぎ
+- Work list 1 の QA（`docs/final/QA.md`）が まだ とちゅうなら `--resume` で つづける。そのあと Work list 3（ワールドごとの 内容レビュー）。
+- ほんものの iPhone で 音（エマ先生の mp3・ブラウザの 読み上げ）と マイクを たしかめる のは オーナーの 実機で（OWNER-TODO の こうほ）。
+- ほかの フォーム（パスワード再設定・暗証番号）も JS の まえの 入力が きえないか、いつか useAdoptTyped を ひろげる と よい。

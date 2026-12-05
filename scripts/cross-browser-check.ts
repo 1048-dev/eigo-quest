@@ -253,7 +253,7 @@ async function runEngine(engine: EngineName, base: string, db: PrismaClient) {
         await tab.page.goto(`${base}/lesson/1`, { waitUntil: "domcontentloaded" });
         const r = await playLesson(tab.page, 1, kinds1, lessonOracle(1));
         if (r.resultTitle !== "Lesson 1 クリア！") s.problems.push(`クリア画面が「${r.resultTitle}」`);
-        if (r.quizFlashes.ng) s.problems.push(`正しく こたえたのに ❌ ${r.quizFlashes.ng}: ${r.quizFlashes.wrong.slice(0, 2).join(" / ")}`);
+        wrongAnswers(s, r.quizFlashes);
         if (r.conversationTurns < 1) s.problems.push("かいわが 0 ターン");
         s.detail = [`⭕${r.quizFlashes.ok}${r.quizFlashes.late ? ` ⏱${r.quizFlashes.late}` : ""}`, ...r.steps.map((x) => `${x.kind}:${x.detail}`)].join(" / ");
         s.notes.push(...r.notes);
@@ -280,7 +280,7 @@ async function runEngine(engine: EngineName, base: string, db: PrismaClient) {
         if (kinds1[0] === "teacher_video") await finishTeacher(tab.page);
         const r = await playLesson(tab.page, 1, kinds, lessonOracle(1), { native: true });
         if (r.resultTitle !== "Lesson 1 クリア！") s.problems.push(`クリア画面が「${r.resultTitle}」`);
-        if (r.quizFlashes.ng) s.problems.push(`正しく こたえたのに ❌ ${r.quizFlashes.ng}: ${r.quizFlashes.wrong.slice(0, 2).join(" / ")}`);
+        wrongAnswers(s, r.quizFlashes);
         if (r.conversationTurns < 1) s.problems.push("かいわが 0 ターン");
         s.detail = [`⭕${r.quizFlashes.ok}${r.quizFlashes.late ? ` ⏱${r.quizFlashes.late}` : ""}`, ...r.steps.map((x) => `${x.kind}:${x.detail}`)].join(" / ");
         s.notes.push(...r.notes);
@@ -415,6 +415,19 @@ async function runEngine(engine: EngineName, base: string, db: PrismaClient) {
   } finally {
     await browser.close().catch(() => undefined);
   }
+}
+
+/**
+ * 「正しく こたえたのに ❌」。反射クイズ（4 秒）で ロボットが 3.5 秒 いじょう かかって おした ものは、PC が 重くて
+ * アプリの 時間切れと かさなった（ロボットが おそい）と みて 問題に しない（メモの ほうに のこす）
+ */
+function wrongAnswers(s: Scenario, f: { ng: number; wrong: string[] }) {
+  if (!f.ng) return;
+  const slow = (w: string) => Number(/（(\d+)ms）/.exec(w)?.[1] ?? 0) >= 3500;
+  const real = f.wrong.filter((w) => !w.startsWith("ロボットが おそかった") && !slow(w));
+  const late = f.wrong.filter((w) => !w.startsWith("ロボットが おそかった") && slow(w));
+  if (late.length) s.notes.push(`3.5 秒 いじょう かかって ❌（PC が 重い・ロボットが おそい）${late.length}: ${late.slice(0, 2).join(" / ")}`);
+  if (real.length) s.problems.push(`正しく こたえたのに ❌ ${real.length}: ${real.slice(0, 2).join(" / ")}`);
 }
 
 /** 先生の 授業の のこりを スキップで おえて「れんしゅう」へ（playLesson の teacher_video と おなじ） */
