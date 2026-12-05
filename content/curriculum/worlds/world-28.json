@@ -21,7 +21,7 @@
           },
           {
             "en": "Welcome to the Rainbow Bridge!",
-            "ja": "にじの架け橋へ ようこそ！"
+            "ja": "にじの かけはしへ ようこそ！"
           },
           {
             "en": "Why are the colors so pale? ― Not many friends visit now.",
@@ -120,7 +120,7 @@
           {
             "speaker": "Birimo",
             "en": "I'm playing Iris! Welcome to the Rainbow Bridge!",
-            "ja": "ぼくが イリスの やくね！ にじの架け橋へ ようこそ！"
+            "ja": "ぼくが イリスの やくね！ にじの かけはしへ ようこそ！"
           },
           {
             "speaker": "Haru",
@@ -1116,9 +1116,9 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Sound time! Camera. In English, it's camera. The first part is strong. Camera. And video.",
-            "subtitleJa": "おとの じかん！ camera。えいごでは camera（「cam」・er・a）。さいしょが つよいよ。camera（「cam」・er・a）。それから video。video（「vid」・e・o）！",
-            "subtitleEn": "Sound time! Camera. In English, it's camera. The first part is strong. Camera. And video.",
+            "say": "Sound time! Camera. Not ka-me-ra. In English, it's camera. The first part is strong. Camera. And video.",
+            "subtitleJa": "おとの じかん！ camera。カメラ じゃ ないよ。えいごでは camera（「cam」・er・a）。さいしょが つよいよ。camera（「cam」・er・a）。それから video。video（「vid」・e・o）！",
+            "subtitleEn": "Sound time! Camera. Not ka-me-ra. In English, it's camera. The first part is strong. Camera. And video.",
             "gesture": "point",
             "slide": {
               "title": "Sounds",
@@ -1466,7 +1466,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ハルが アマラの はなしの やくを するよ。アマラの はなしを きいて、How about in your country? と きかれたら In Japan, we ～. と 日本の がっこうの ことを つたえよう",
+          "goalJa": "ハルが アマラの やくを するよ。アマラの はなしを きいて、How about in your country? と きかれたら In Japan, we ～. と 日本の がっこうの ことを つたえよう",
           "starterEn": "Let's pretend I'm Amara. Jambo! I'm from Kenya. Tell me about schools in Japan!",
           "targetExpressions": [
             "How about in your country?",
@@ -1567,8 +1567,8 @@
                   "en": "What time does your school start?",
                   "ja": "がっこうは なんじに はじまるの？",
                   "reply": {
-                    "en": "It starts at eight thirty.",
-                    "ja": "8じはんに はじまるよ。"
+                    "en": "It starts at eight.",
+                    "ja": "8じに はじまるよ。"
                   }
                 }
               ]
@@ -2104,7 +2104,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "リコが マテオの はなしの やくを するよ。マテオの はなしに That's interesting! We do it differently. と こたえて、日本の たべかたを つたえよう",
+          "goalJa": "リコが マテオの やくを するよ。マテオの はなしに That's interesting! We do it differently. と こたえて、日本の たべかたを つたえよう",
           "starterEn": "Let's pretend I'm Mateo. Hola! In Mexico, I eat tortillas with my hands!",
           "targetExpressions": [
             "That's interesting! We do it differently.",
@@ -2853,11 +2853,11 @@
                   }
                 },
                 {
-                  "en": "Both countries have a big party for New Year.",
-                  "ja": "どっちの くにも おしょうがつに おおきな パーティーを するね。",
+                  "en": "Both countries have fun at New Year.",
+                  "ja": "どっちの くにも おしょうがつを たのしむね。",
                   "reply": {
-                    "en": "Yes! A party for everyone.",
-                    "ja": "そう！ みんなの パーティー。"
+                    "en": "Yes! Fun for everyone.",
+                    "ja": "そう！ みんなで たのしむの。"
                   }
                 }
               ]
@@ -5957,7 +5957,7 @@
       "vocab": [
         {
           "en": "guide",
-          "ja": "あんない",
+          "ja": "あんないする ひと",
           "emoji": "🗺️",
           "core": true,
           "abstract": true
@@ -7973,7 +7973,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "キコが アイノの いけんの やくを するよ。アイノの いけんを きいて、Yes, I agree. や I'm not sure. I see your point, but ～. で こたえ、Do you agree? と きいて みよう",
+          "goalJa": "キコが アイノの やくを するよ。アイノの いけんを きいて、Yes, I agree. や I'm not sure. I see your point, but ～. で こたえ、Do you agree? と きいて みよう",
           "starterEn": "Let's pretend I'm Aino. Moi! I think snow is the best. Snowball fights are so fun! Do you agree?",
           "targetExpressions": [
             "Do you agree?",
@@ -9268,7 +9268,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ハルが イリスの まえでの やくを するよ。イリスの まえで、I think ～. First, ～. Second, ～. で いけんを はっぴょうして、Do you agree? と きこう",
+          "goalJa": "ハルが イリスの やくを するよ。イリスの まえで、I think ～. First, ～. Second, ～. で いけんを はっぴょうして、Do you agree? と きこう",
           "starterEn": "Let's pretend I'm Iris. Welcome to Opinion Corner! You're first. Please start!",
           "targetExpressions": [
             "I think picnics are the best. First, the food is tasty. Second, we can play outside.",
@@ -9359,7 +9359,7 @@
               "answers": [
                 {
                   "en": "That's a good point!",
-                  "ja": "それは いい ところだね！",
+                  "ja": "それは いい ポイントだね！",
                   "reply": {
                     "en": "I'm glad you think so!",
                     "ja": "そう いって くれて うれしい！"
@@ -10507,7 +10507,7 @@
           "put it on",
           "keep in touch"
         ],
-        "tipJa": "a kind of は「アカインダヴ」、made of は「メイダヴ」、put it on は「プティトン」、keep in touch は「キーピンタッチ」。しいんで おわる ことばの あとに ぼいんが くると つながるよ。"
+        "tipJa": "a kind of は「アカインダヴ」、made of は「メイダヴ」、put it on は「プティトン」、keep in touch は「キーピンタッチ」。まえの ことばの さいごの おとと、つぎの ことばの はじめの「ア・イ・ウ・エ・オ」の おとが つながるよ。"
       },
       "vocab": [
         {
@@ -10687,7 +10687,7 @@
             {
               "partner": {
                 "en": "I'll put your crane on my desk. Where will you keep my bracelet?",
-                "ja": "あなたの つるは つくえの うえに かざるね。わたしの ブレスレットは どこに しまう？"
+                "ja": "あなたの つるは つくえの うえに かざるね。わたしの ブレスレットは どう する？"
               },
               "answers": [
                 {
@@ -11008,7 +11008,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Your turn! Think of a gift you can make. A drawing? A card? Say, I've made this for you, and tell what it is.",
-            "subtitleJa": "あなたの ばん！ じぶんで つくれる おくりものを かんがえて。え？ カード？ I've made this for you と いって、なにか おしえてね。",
+            "subtitleJa": "あなたの ばん！ じぶんで つくれる おくりものを かんがえて。絵？ カード？ I've made this for you と いって、なにを つくったか おしえてね。",
             "subtitleEn": "Your turn! Think of a gift you can make. A drawing? A card? Say, I've made this for you, and tell what it is.",
             "gesture": "open_hands",
             "slide": {
@@ -11175,7 +11175,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, I've made this for you. It's a paper crane. Today, there is a mystery on the bridge! Aino says, My scarf is gone! Where did it go? Do you remember the Cave of Riddles? We are good detectives now. First, Riko finds a clue. It's a blue thread on the railing. Then, everyone is quiet. Suddenly, they hear a noise. Peep, peep! Haru says, First, we found a clue. Suddenly, we heard a noise. It must be a bird! Say it with me. First, we found a clue. Suddenly, we heard a noise. It must be a bird! Excellent! Kiko looks up and says, Look! A baby bird is sleeping in it. The scarf is a warm nest! Let's read Riko's detective notes. \"The Case of the Missing Scarf. Clue one: a blue thread on the railing. Clue two: small feathers near the lamp. Clue three: a peep peep sound from above. Answer: a mother bird took the scarf. Now her baby is warm and happy. Aino says the bird can keep it. Case closed!\" What was clue two? Small feathers near the lamp. Who took the scarf? A mother bird. Now, phonics. Bus stop. Say the s sound only once. Take care. One k sound. Good day. One d sound. Hot tea. One t sound. Great detective work, everyone!",
+      "teacherScript": "Hello, everyone! Last time, we said, I've made this for you. It's a paper crane. Today, there is a mystery on the bridge! Aino says, My scarf is gone! Where did it go? Do you remember the Cave of Riddles? We are good detectives now. First, Riko finds a clue. It's a blue thread on the railing. Then, everyone is quiet. Suddenly, they hear a noise. Peep, peep! Kiko says, First, we found a clue. Suddenly, we heard a noise. It must be a bird! Say it with me. First, we found a clue. Suddenly, we heard a noise. It must be a bird! Excellent! Riko looks up and says, Look! A baby bird is sleeping in it. The scarf is a warm nest! Let's read Riko's detective notes. \"The Case of the Missing Scarf. Clue one: a blue thread on the railing. Clue two: small feathers near the lamp. Clue three: a peep peep sound from above. Answer: a mother bird took the scarf. Now her baby is warm and happy. Aino says the bird can keep it. Case closed!\" What was clue two? Small feathers near the lamp. Who took the scarf? A mother bird. Now, phonics. Bus stop. Say the s sound only once. Take care. One k sound. Good day. One d sound. Hot tea. One t sound. Great detective work, everyone!",
       "conversation": {
         "scene": "A small mystery on the bridge: Aino's scarf is missing",
         "sceneJa": "はしの 上の なぞとき：アイノの マフラーが きえた",
@@ -11967,7 +11967,7 @@
             },
             {
               "partner": {
-                "en": "What have you done for a long time?",
+                "en": "What's something you've done for a long time?",
                 "ja": "きみが ながい あいだ ずっと つづけて いる ことは なに？"
               },
               "answers": [
@@ -12628,10 +12628,10 @@
                 },
                 {
                   "en": "It's a kendama! You catch the ball on it.",
-                  "ja": "けんだまだよ！ ボールを この うえに のせるの。",
+                  "ja": "けんだまだよ！ これで ボールを うけるの。",
                   "reply": {
                     "en": "Catch the ball? I want to play!",
-                    "ja": "ボールを のせるの？ やって みたい！"
+                    "ja": "ボールを うけるの？ やって みたい！"
                   }
                 }
               ]
@@ -13102,7 +13102,7 @@
           },
           {
             "en": "Which place was your favorite? ― I liked the Theater of Echoes the best.",
-            "ja": "どの ばしょが いちばん すきだった？ ― ひびきの劇場が いちばん よかった。"
+            "ja": "どの ばしょが いちばん すきだった？ ― ひびきの げきじょうが いちばん よかった。"
           }
         ],
         "testPoints": [
@@ -13204,7 +13204,7 @@
           {
             "speaker": "Riko",
             "en": "I liked the Theater of Echoes the best. I loved our play.",
-            "ja": "ひびきの劇場が いちばん よかった。わたしたちの げき、だいすき。"
+            "ja": "ひびきの げきじょうが いちばん よかった。わたしたちの げき、だいすき。"
           },
           {
             "speaker": "Birimo",
@@ -13214,7 +13214,7 @@
           {
             "speaker": "Ms. Emma",
             "en": "What a journey! And now we're on the Rainbow Bridge.",
-            "ja": "すごい たびね！ そして いまは にじの架け橋の 上よ。"
+            "ja": "すごい たびね！ そして いまは にじの かけはしの 上よ。"
           }
         ],
         "aiTask": {
@@ -13309,7 +13309,7 @@
               "answers": [
                 {
                   "en": "I liked the Theater of Echoes the best.",
-                  "ja": "こだまの げきじょうが いちばん すきだった。",
+                  "ja": "ひびきの げきじょうが いちばん すきだった。",
                   "reply": {
                     "en": "The theater! I love plays.",
                     "ja": "げきじょう！ わたし、げきが だいすき。"
@@ -14786,9 +14786,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Kiko says, My friend Amara taught me Swahili. Jambo means hello! Birimo says, Jambo! Does it mean jam? Ha ha, no! Kindness is the best language.",
-            "subtitleJa": "キコちゃん「ともだちの アマラが スワヒリ語を おしえて くれたよ。ジャンボは こんにちはって いみ！」 ビリモ「ジャンボ！ ジャムって いみ？」 あはは、ちがうよ！ やさしさは いちばんの ことば だね。",
-            "subtitleEn": "Kiko says, My friend Amara taught me Swahili. Jambo means hello! Birimo says, Jambo! Does it mean jam? Ha ha, no! Kindness is the best language.",
+            "say": "Kiko says, My friend Amara taught me Swahili. Jambo means hello! Birimo says, Jambo! Does it mean jam? Ha ha, not quite! Kindness is the best language.",
+            "subtitleJa": "キコちゃん「ともだちの アマラが スワヒリ語を おしえて くれたよ。ジャンボは こんにちはって いみ！」 ビリモ「ジャンボ！ ジャムって いみ？」 あはは、ちょっと ちがうね！ やさしさは いちばんの ことば だね。",
+            "subtitleEn": "Kiko says, My friend Amara taught me Swahili. Jambo means hello! Birimo says, Jambo! Does it mean jam? Ha ha, not quite! Kindness is the best language.",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
@@ -15118,7 +15118,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, Friends can be different, but we can learn from each other. Today is rehearsal day on the bridge. There is a small stage in Friendship Plaza. Kiko goes first. She reads her speech very fast, and she only looks at her paper. I give her some tips. Speak clearly. Smile at the audience. Say it with me. Speak clearly. Smile at the audience. Great! Then I say, Look up from your paper. Kiko says, OK, I'll try. Remember the theater and the springs? Take a deep breath. Don't hurry. Take your time. Iris hangs a list of speech tips next to the stage. Let's read it. \"Five Speech Tips. One, speak clearly and slowly. Two, look up from your paper. Three, smile at the audience. Four, stand up straight. Five, if you make a mistake, don't worry. Just take a breath and go on. Your friends are here to help you. Enjoy your speech!\" What is tip number two? Look up from your paper. What do you do after a mistake? Take a breath and go on. Now, phonics. Excitement. Excite plus ment. Keep the e. Argument. Argue, drop the e, plus ment. Enjoyment. Enjoy plus ment. Amazement. Amaze plus ment. Keep the e again. Kiko, you can do it!",
+      "teacherScript": "Hello, everyone! Last time, we said, Friends can be different, but we can learn from each other. Today is rehearsal day on the bridge. There is a small stage in Friendship Plaza. Kiko goes first. She reads her speech very fast, and she only looks at her paper. I give her some tips. Speak clearly. Smile at the audience. Say it with me. Speak clearly. Smile at the audience. Great! Then Haru says, Look up from your paper. Kiko says, OK, I'll try. Remember the theater and the springs? Take a deep breath. Don't hurry. Take your time. Iris hangs a list of speech tips next to the stage. Let's read it. \"Five Speech Tips. One, speak clearly and slowly. Two, look up from your paper. Three, smile at the audience. Four, stand up straight. Five, if you make a mistake, don't worry. Just take a breath and go on. Your friends are here to help you. Enjoy your speech!\" What is tip number two? Look up from your paper. What do you do after a mistake? Take a breath and go on. Now, phonics. Excitement. Excite plus ment. Keep the e. Argument. Argue, drop the e, plus ment. Enjoyment. Enjoy plus ment. Amazement. Amaze plus ment. Keep the e again. Kiko, you can do it!",
       "conversation": {
         "scene": "Practicing speeches on the bridge stage",
         "sceneJa": "はしの 上の ステージで スピーチの れんしゅう",
@@ -15789,7 +15789,7 @@
       "teacherScript": "Hello, everyone! Last time, we said, Speak clearly. Smile at the audience. Today is the big day. It's the Friendship Festival on the Rainbow Bridge! Children from many countries are here. Iris opens the festival. She says, Welcome to the friendship festival! Say it with me. Welcome to the friendship festival! Fantastic! Then Haru says, Let's share our songs, games, and food! Kiko gives her speech. She speaks clearly and smiles. Everyone claps. Mateo brings a piñata. Aino teaches a dance. Amara sings a song in Swahili. Birimo shares onigiri, but first, he eats three! Let's read the festival program. \"Friendship Festival Program. At one, opening words from Iris. At half past one, friendship speeches. At two, songs from many countries. At half past two, games, like the piñata and the paper crane contest. At three, food from around the world. Please share, smile, and make new friends!\" What time are the speeches? At half past one. What happens at three? Food from around the world. Look up! The bridge is shining blue and indigo now. Now, phonics. Disagreement. Dis plus agree plus ment. Meet you. Meet-chu! Can I ask a question? Can is small and quick. Haiku. A short Japanese poem. What a wonderful festival!",
       "conversation": {
         "scene": "The Friendship Festival on the Rainbow Bridge",
-        "sceneJa": "にじの架け橋の 上の ゆうじょうフェスティバル",
+        "sceneJa": "にじの かけはしの 上の ゆうじょうフェスティバル",
         "lines": [
           {
             "speaker": "Birimo",
@@ -16649,9 +16649,9 @@
           {
             "kind": "greet",
             "lang": "en",
-            "say": "Hello, dear friends! The festival is over, but our new friends are still in our hearts. So today, let's write them letters!",
-            "subtitleJa": "こんにちは、みんな！ フェスティバルは おわったけど、あたらしい ともだちは まだ こころの なかに いるね。だから きょうは てがみを かこう！",
-            "subtitleEn": "Hello, dear friends! The festival is over, but our new friends are still in our hearts. So today, let's write them letters!",
+            "say": "Hello, dear friends! The festival is over, but our new friends are still in our hearts. So today, let's practice thank-you letters for them!",
+            "subtitleJa": "こんにちは、みんな！ フェスティバルは おわったけど、あたらしい ともだちは まだ こころの なかに いるね。だから きょうは おれいの てがみの ことばを れんしゅう しよう！",
+            "subtitleEn": "Hello, dear friends! The festival is over, but our new friends are still in our hearts. So today, let's practice thank-you letters for them!",
             "gesture": "wave",
             "slide": {
               "title": "Welcome!",
@@ -16664,9 +16664,9 @@
           {
             "kind": "goal",
             "lang": "en",
-            "say": "Today's goal. Write a thank-you letter. Dear friend, thank you for sharing your culture with me. And end it with, Please write back soon.",
-            "subtitleJa": "きょうの ゴール。おれいの てがみを かこう。「ともだちへ。あなたの くにの ぶんかを おしえて くれて ありがとう。」 さいごは「また すぐ へんじを ちょうだいね。」",
-            "subtitleEn": "Today's goal. Write a thank-you letter. Dear friend, thank you for sharing your culture with me. And end it with, Please write back soon.",
+            "say": "Today's goal. Say the words of a thank-you letter. Dear friend, thank you for sharing your culture with me. And end it with, Please write back soon.",
+            "subtitleJa": "きょうの ゴール。おれいの てがみの ことばを いって みよう。「ともだちへ。あなたの くにの ぶんかを おしえて くれて ありがとう。」 さいごは「また すぐ へんじを ちょうだいね。」",
+            "subtitleEn": "Today's goal. Say the words of a thank-you letter. Dear friend, thank you for sharing your culture with me. And end it with, Please write back soon.",
             "gesture": "point",
             "slide": {
               "title": "Goal",
@@ -17971,9 +17971,9 @@
           {
             "kind": "greet",
             "lang": "en",
-            "say": "Hello, everyone! Our friends asked us, What is Japan like? So today, we're writing a Japan introduction. Pencils ready?",
-            "subtitleJa": "みんな、こんにちは！ ともだちに「日本って どんな ところ？」って きかれたよ。だから きょうは 日本の しょうかい文を かくよ。えんぴつは いい？",
-            "subtitleEn": "Hello, everyone! Our friends asked us, What is Japan like? So today, we're writing a Japan introduction. Pencils ready?",
+            "say": "Hello, everyone! Our friends asked us, What is Japan like? So today, let's make a Japan introduction and say it. Ready?",
+            "subtitleJa": "みんな、こんにちは！ ともだちに「日本って どんな ところ？」って きかれたよ。だから きょうは 日本の しょうかいを かんがえて、いって みよう。じゅんびは いい？",
+            "subtitleEn": "Hello, everyone! Our friends asked us, What is Japan like? So today, let's make a Japan introduction and say it. Ready?",
             "gesture": "wave",
             "slide": {
               "title": "Welcome!",
@@ -18115,9 +18115,9 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Sound review! Hamburger. Judo. In We eat lunch at school, at is weak and quick. Made of sounds like may-dov.",
+            "say": "Sound review! Hamburger. Judo. In We eat lunch at school, at is weak and quick. Made of sounds like may-duv.",
             "subtitleJa": "おとの ふりかえり！ hamburger は 「ham」・bur・ger。judo は 「ju」・do。We eat lunch at school の at は よわく みじかく。made of は「メイダヴ」みたいに きこえるよ。",
-            "subtitleEn": "Sound review! Hamburger. Judo. In We eat lunch at school, at is weak and quick. Made of sounds like may-dov.",
+            "subtitleEn": "Sound review! Hamburger. Judo. In We eat lunch at school, at is weak and quick. Made of sounds like may-duv.",
             "gesture": "point",
             "slide": {
               "title": "Sounds",
@@ -18302,9 +18302,9 @@
           {
             "kind": "wrap",
             "lang": "en",
-            "say": "Wonderful writing! Now you can introduce Japan. You can tell about your town. And you can explain a word with It means. Next, go and talk with Riko! See you!",
+            "say": "Wonderful job! Now you can introduce Japan. You can tell about your town. And you can explain a word with It means. Next, go and talk with Riko! See you!",
             "subtitleJa": "すてきな しょうかい文！ 日本を しょうかい できるね。じぶんの まちの ことを いえるね。It means で ことばの いみも せつめい できるね。このあと リコちゃんと おはなし してね！ またね！",
-            "subtitleEn": "Wonderful writing! Now you can introduce Japan. You can tell about your town. And you can explain a word with It means. Next, go and talk with Riko! See you!",
+            "subtitleEn": "Wonderful job! Now you can introduce Japan. You can tell about your town. And you can explain a word with It means. Next, go and talk with Riko! See you!",
             "gesture": "clap",
             "slide": {
               "title": "Today's wrap-up",
@@ -18428,7 +18428,7 @@
       "teacherScript": "Hello, everyone! Last time, we said, Japan has four seasons. Today is our goodbye walk on the Rainbow Bridge. Kiko gives Amara a little box of mochi. She explains, Mochi is a kind of rice cake. I think you'll love it because it's soft and sweet. Say it with me. Mochi is a kind of rice cake. I think you'll love it because it's soft and sweet. Great! Haru adds, We eat it to celebrate New Year. Amara says, Asante! That means thank you. Then Birimo stops and points far away. Look! What's that light over there? Riko says, It must be a lighthouse! Iris smiles and says, Yes. That is the Lighthouse of Ideas. Let's read Iris's goodbye card. \"Dear friends, Thank you for visiting the Rainbow Bridge. You shared your food, your games, and your kind words. Now six colors are bright again. Tomorrow, the last color will come back. Far away, you can see a light. It shines from a lighthouse by the sea. Follow the light, and keep sharing your ideas. Love, Iris\" How many colors are bright now? Six. Where does the light come from? A lighthouse by the sea. Now, phonics. Pajamas. Manga. A Japanese word in English. What do you think of my idea? Of is small and quick. All over. All-over, the words hold hands. Disrespectful. Dis plus respect plus ful. What a beautiful goodbye walk!",
       "conversation": {
         "scene": "A goodbye walk on the Rainbow Bridge",
-        "sceneJa": "にじの架け橋の さよなら さんぽ",
+        "sceneJa": "にじの かけはしの さよなら さんぽ",
         "lines": [
           {
             "speaker": "Kiko",
@@ -18462,7 +18462,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "キコが イリスの やくを するよ。イリスに すきな 日本の たべものを せつめいしよう。～ is a kind of ～. / I think you'll love it because ～. / It's used for ～. を つかおう",
+          "goalJa": "キコが イリスの やくを するよ。イリスに すきな 日本の たべものを せつめいしよう。～ is a kind of ～. / I think you'll love it because ～. / We eat it to ～. を つかおう",
           "starterEn": "Let's pretend I'm Iris. Hello! What's that in the box?",
           "targetExpressions": [
             "Mochi is a kind of rice cake. I think you'll love it because it's soft and sweet.",
@@ -19104,7 +19104,7 @@
       "teacherScript": "Hello, everyone! Last time, we said, Mochi is a kind of rice cake. I think you'll love it because it's soft and sweet. Today is the grand finale on the Rainbow Bridge. All our friends stand together. Aino says Moi, Amara says Jambo, and Mateo says Hola. They are different words, but they all mean hello. Haru says, Our languages are different, but our hearts are the same. Say it with me. Our languages are different, but our hearts are the same. Fantastic! Suddenly, the last color comes back. Violet! Now the bridge shines in all seven colors. Iris gives us a special badge. Let's read it. \"Rainbow Bridge Friendship Badge. This badge is for Haru, Riko, Kiko, and Birimo. You explained Japan, shared your opinions, and listened to new friends. You made the bridge shine again. Congratulations! You finished Stage 3. Keep in touch with your friends, and keep your hearts open. From Iris\" What color came back last? Violet. What did they finish? Stage 3. We say, Thank you, Iris! Thank you, everyone! Then we look at the light far away. Next stop, the Lighthouse of Ideas! Now, phonics. Volunteer. Karaoke. A Japanese word in English. I like summer and winter. And is small and quick. Keep in touch. Keep-in-touch. Unkindness. Un plus kind plus ness. Friendliness. Friendly, change the y to i, plus ness. See you at the lighthouse!",
       "conversation": {
         "scene": "The grand finale on the Rainbow Bridge",
-        "sceneJa": "にじの架け橋の 上で ステージ3 の グランドフィナーレ",
+        "sceneJa": "にじの かけはしの 上で ステージ3 の グランドフィナーレ",
         "lines": [
           {
             "speaker": "Haru",
@@ -19138,7 +19138,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ビリモが イリスの やくを するよ。イリスに にじの架け橋で まなんだ ことを はなそう。Our languages are different, but our hearts are the same. と、おれいの ことばを つたえよう",
+          "goalJa": "ビリモが イリスの やくを するよ。イリスに にじの かけはしで まなんだ ことを はなそう。Our languages are different, but our hearts are the same. と、おれいの ことばを つたえよう",
           "starterEn": "Let's pretend I'm Iris. Look! The last color is back. Violet!",
           "targetExpressions": [
             "Our languages are different, but our hearts are the same.",
@@ -19651,9 +19651,9 @@
           {
             "kind": "wrap",
             "lang": "en",
-            "say": "I'm so proud of you! You can share cultures, give speeches, and write letters in English. Keep in touch with your new friends. Next is World 29, the Lighthouse of Ideas! Now, go and talk with Birimo! See you!",
-            "subtitleJa": "ほんとうに ほこらしいよ！ 英語で ぶんかを つたえあって、スピーチを して、てがみも かけるね。あたらしい ともだちと れんらくを とりあってね。つぎは ワールド29、かんがえる とうだい！ では、ビリモと おはなし してね！ またね！",
-            "subtitleEn": "I'm so proud of you! You can share cultures, give speeches, and write letters in English. Keep in touch with your new friends. Next is World 29, the Lighthouse of Ideas! Now, go and talk with Birimo! See you!",
+            "say": "I'm so proud of you! You can share cultures, give speeches, and say thank you to friends in English. Keep in touch with your new friends. Next is World 29, the Lighthouse of Ideas! Now, go and talk with Birimo! See you!",
+            "subtitleJa": "ほんとうに ほこらしいよ！ 英語で ぶんかを つたえあって、スピーチを して、ともだちに おれいも いえるね。あたらしい ともだちと れんらくを とりあってね。つぎは ワールド29、かんがえる とうだい！ では、ビリモと おはなし してね！ またね！",
+            "subtitleEn": "I'm so proud of you! You can share cultures, give speeches, and say thank you to friends in English. Keep in touch with your new friends. Next is World 29, the Lighthouse of Ideas! Now, go and talk with Birimo! See you!",
             "gesture": "clap",
             "slide": {
               "title": "Today's wrap-up",
