@@ -63,7 +63,7 @@ export const WORLD_17: LessonRolePlay[] = [
     ]),
     T("Let's find a present! What are you going to give?", "おみやげを さがそう！ なにを あげるの？", [
       ["I'm going to give a keychain.", "キーホルダーを あげるよ。", "Good choice! It's so shiny!", "いいね！ キラキラ してる！"],
-      ["I'm going to give a moon postcard.", "つきの えはがきを あげるよ。", "Nice! The moon is so pretty!", "いいね！ つきって とても きれい！"],
+      ["I'm going to give a moon postcard.", "つきの ポストカードを あげるよ。", "Nice! The moon is so pretty!", "いいね！ つきって とても きれい！"],
     ]),
     T("Look at this planet sticker! Who is it for?", "この わくせいの シールを みて！ だれに あげるの？", [
       ["This is for my brother!", "これは おにいちゃんに！", "He'll love it!", "きっと よろこぶよ！"],
@@ -78,7 +78,7 @@ export const WORLD_17: LessonRolePlay[] = [
       ["Yes, I do! Let's go!", "うん、もってる！ いこう！", "OK! Follow me!", "よし！ ついて きて！"],
       ["Yes! It's in my bag.", "うん！ かばんに はいってる。", "Great! Let's line up!", "よかった！ ならぼう！"],
     ]),
-  ], ["Our families will love these presents!", "かぞく、この おみやげを きっと よろこぶね！"]),
+  ], ["Our families will love these presents!", "かぞくは この おみやげを きっと よろこぶね！"]),
 
   L(484, "riko", [
     T("Look at this poster! Star Party Tonight! Are you going to join us?", "この ポスターを みて！ こんや ほしの パーティー！ きみも くる？", [
@@ -125,7 +125,7 @@ export const WORLD_17: LessonRolePlay[] = [
       ["Finally, I'm going to go to bed.", "さいごに、ねるよ。", "Yes! Sleep is important!", "そう！ ねるのは だいじ！"],
       ["Finally, I'm going to write in my diary.", "さいごに、にっきを かくよ。", "Nice! What a good idea!", "いいね！ すてきな かんがえ！"],
     ]),
-    T("Now say your whole plan! First, then, after that, finally!", "こんどは けいかくを ぜんぶ いって！ まず、それから、その あと、さいごに！", [
+    T("Now say your plan! Start with first, and end with finally!", "こんどは けいかくを いって！ First で はじめて、Finally で おわってね！", [
       ["First, I'm going to eat dinner. Finally, I'm going to go to bed.", "まず、ばんごはんを たべる。さいごに、ねる。", "Perfect! What a great plan!", "かんぺき！ すごく いい けいかく！"],
       ["First, I'm going to take a bath. Finally, I'm going to write in my diary.", "まず、おふろに はいる。さいごに、にっきを かく。", "Wonderful! I like your plan!", "すてき！ その けいかく、いいね！"],
     ]),
@@ -224,7 +224,7 @@ export const WORLD_17: LessonRolePlay[] = [
   ], ["What a great team! Thanks for your help!", "すごい チーム！ てつだって くれて ありがとう！"]),
 
   L(490, "riko", [
-    T("Let's make a weather show! Three, two, one, action! This is the Starfall Weather Show!", "てんきよほうの ばんぐみを つくろう！ 3、2、1、アクション！ スターフォール てんきショー です！", [
+    T("Let's make a weather show! Three, two, one, action! This is the Starfall Weather Show!", "てんきよほうの ばんぐみを つくろう！ 3、2、1、アクション！ ほしふる てんきよほう です！", [
       ["Hello, everyone!", "みなさん、こんにちは！", "Nice and loud!", "おおきな こえで いいね！"],
       ["Hi! Welcome to the show!", "こんにちは！ ショーへ ようこそ！", "Great voice!", "いい こえ！"],
     ]),
@@ -304,7 +304,7 @@ export const WORLD_17: LessonRolePlay[] = [
     ]),
     T("But why?", "でも どうして？", [
       ["Because they float in space!", "うちゅうでは ういちゃうから！", "Yes! Everything floats!", "そう！ なんでも うくんだ！"],
-      ["I think they float!", "ういちゃう からだと おもう！", "That's right! Everything floats up there!", "そのとおり！ あそこでは なんでも うくんだ！"],
+      ["I think they float!", "ういちゃうから だと おもう！", "That's right! Everything floats up there!", "そのとおり！ あそこでは なんでも うくんだ！"],
     ]),
     T("Do astronauts take baths?", "うちゅうひこうしは おふろに はいるの？", [
       ["No. They can't take a bath.", "ううん。おふろには はいれないよ。", "Right! They use wet towels!", "そのとおり！ ぬれた タオルを つかうんだ！"],
@@ -403,8 +403,8 @@ export const WORLD_17: LessonRolePlay[] = [
       ["I think I'll be a 〇〇.", "〇〇 に なってると おもう。", "Oh, wonderful!", "へえ、すてき！"],
     ]),
     T("And what about me? Now you ask me!", "じゃあ、わたしは どうかな？ こんどは きみが きいてみて！", [
-      ["What will you be in twenty years?", "20ねんごは なにに なってる？", "I think I'll be a scientist. I like the stars!", "かがくしゃに なってると おもう。ほしが すきなの！"],
-      ["Riko, what will you be in twenty years?", "リコ、20ねんごは なにに なってる？", "I'll be a scientist! I'll study the stars!", "かがくしゃに なる！ ほしの けんきゅうを するの！"],
+      ["What will you be in twenty years?", "20ねんごは なにに なってる？", "I think I'll be a doctor. I like helping people!", "おいしゃさんに なってると おもう。ひとを たすけるのが すきなの！"],
+      ["Riko, what will you be in twenty years?", "リコ、20ねんごは なにに なってる？", "I'll be a doctor! I'll help sick people!", "おいしゃさんに なる！ びょうきの ひとを たすけるの！"],
     ]),
     T("Where will you live?", "どこに すんでる？", [
       ["I'll live in a big city.", "おおきな まちに すんでる。", "A big city! So exciting!", "おおきな まち！ わくわく するね！"],
@@ -415,7 +415,7 @@ export const WORLD_17: LessonRolePlay[] = [
       ["I like animals.", "どうぶつが すき。", "Animals are so cute!", "どうぶつって かわいいよね！"],
       ["I like 〇〇.", "〇〇 が すき。", "Oh, nice!", "へえ、いいね！"],
     ]),
-    T("Birimo will be a chef! Will you visit his restaurant?", "ビリモは コックさんに なるんだって！ ビリモの レストランに いく？", [
+    T("Birimo will be a chef! Will you visit his restaurant?", "ビリモは シェフに なるんだって！ ビリモの レストランに いく？", [
       ["Yes! I'll eat star cookies!", "うん！ ほしの クッキーを たべる！", "Me too! Every day!", "わたしも！ まいにち！"],
       ["Sure! Let's go together!", "もちろん！ いっしょに いこう！", "Yes! It's a promise!", "うん！ やくそく だよ！"],
     ]),
@@ -536,7 +536,7 @@ export const WORLD_17: LessonRolePlay[] = [
       ["Is it an animal?", "どうぶつ？", "Yes! It's a cat! A happy cat!", "うん！ ネコ だよ！ にこにこの ネコ！"],
     ]),
     T("What should I call it?", "なんて なまえに しよう？", [
-      ["Let's call it the Happy Cat!", "にこにこ ネコ って よぼう！", "Yes! I love that name!", "うん！ その なまえ だいすき！"],
+      ["Let's call it the Happy Cat!", "しあわせ ねこ って よぼう！", "Yes! I love that name!", "うん！ その なまえ だいすき！"],
       ["The Star Cat!", "ほし ネコ！", "Cute! Good idea!", "かわいい！ いい かんがえ！"],
     ]),
     T("Let's make one more! These stars look like a guitar. Do you see it?", "もう 1つ つくろう！ この ほしは ギターに みえる。きみにも みえる？", [
@@ -571,8 +571,8 @@ export const WORLD_17: LessonRolePlay[] = [
 
   L(504, "birimo", [
     T("Tomorrow I'm going to visit a friend in the next town. Can we talk tomorrow?", "あしたは となりまちの ともだちに あいに いくんだ。あした おはなし できる？", [
-      ["Sure! I'll call you tomorrow.", "いいよ！ あした でんわ するね。", "Yay! A video call!", "やった！ テレビでんわ だね！"],
-      ["OK! Let's have a video call!", "いいよ！ テレビでんわ しよう！", "Yay! That sounds fun!", "やった！ たのしそう！"],
+      ["Sure! I'll call you tomorrow.", "いいよ！ あした でんわ するね。", "Yay! A video call!", "やった！ ビデオつうわ だね！"],
+      ["OK! Let's have a video call!", "いいよ！ ビデオつうわ しよう！", "Yay! That sounds fun!", "やった！ たのしそう！"],
     ]),
     T("Do you promise?", "やくそく する？", [
       ["Yes! I promise.", "うん！ やくそく する。", "Thank you! Hooray!", "ありがとう！ やったー！"],
