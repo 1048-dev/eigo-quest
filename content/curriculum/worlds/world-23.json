@@ -769,7 +769,7 @@
           {
             "speaker": "Ms. Emma",
             "en": "Good. We need to wash our hands after the experiment, too.",
-            "ja": "よろしい。じっけんの あとは てを あらう ことも わすれずにね。"
+            "ja": "いいわね。じっけんの あとは てを あらう ことも わすれずにね。"
           }
         ],
         "aiTask": {
@@ -2697,8 +2697,8 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ハルに「けんきゅうノート」を よみあげよう。ハルが「きょう なにを かんさつした？」と きくから、Today, I observed ～. I used ～. It was ～. の 3 文で こたえよう",
-          "starterEn": "Let's read our lab notebooks! You go first. What did you observe today?",
+          "goalJa": "ハルに「けんきゅうノート」の ことを はなそう。ハルが「きょう なにを かんさつした？」と きくから、Today, I observed ～. I used ～. It was ～. の 3 文で こたえよう",
+          "starterEn": "Let's talk about our lab notebooks! You go first. What did you observe today?",
           "targetExpressions": [
             "Today, I observed a leaf.",
             "I used a microscope and a ruler.",
@@ -2710,8 +2710,8 @@
           "turns": [
             {
               "partner": {
-                "en": "Let's read our lab notebooks! You go first. What did you observe today?",
-                "ja": "けんきゅうノートを よもう！ きみから どうぞ。きょうは なにを かんさつした？"
+                "en": "Let's talk about our lab notebooks! You go first. What did you observe today?",
+                "ja": "けんきゅうノートの ことを はなそう！ きみから どうぞ。きょうは なにを かんさつした？"
               },
               "answers": [
                 {
@@ -2830,8 +2830,8 @@
             },
             {
               "partner": {
-                "en": "Now read your notebook to me from the start!",
-                "ja": "じゃあ、ノートを さいしょから よんで きかせて！"
+                "en": "Now tell me about your notebook from the start!",
+                "ja": "じゃあ、ノートの ことを さいしょから おしえて！"
               },
               "answers": [
                 {
@@ -2887,9 +2887,9 @@
           {
             "kind": "goal",
             "lang": "en",
-            "say": "Today's goal. Write about what you did. Today, I observed a leaf. I used a microscope and a ruler. It was fifteen centimeters long.",
-            "subtitleJa": "きょうの ゴール。じぶんが した ことを かこう。「きょう、はっぱを かんさつしました。けんびきょうと じょうぎを つかいました。15 センチメートルの ながさでした。」",
-            "subtitleEn": "Today's goal. Write about what you did. Today, I observed a leaf. I used a microscope and a ruler. It was fifteen centimeters long.",
+            "say": "Today's goal. Tell about what you did. Today, I observed a leaf. I used a microscope and a ruler. It was fifteen centimeters long.",
+            "subtitleJa": "きょうの ゴール。じぶんが した ことを はなそう。「きょう、はっぱを かんさつしました。けんびきょうと じょうぎを つかいました。15 センチメートルの ながさでした。」",
+            "subtitleEn": "Today's goal. Tell about what you did. Today, I observed a leaf. I used a microscope and a ruler. It was fifteen centimeters long.",
             "gesture": "point",
             "slide": {
               "title": "Goal",
@@ -3204,9 +3204,9 @@
           {
             "kind": "wrap",
             "lang": "en",
-            "say": "Great notebook work! You can write, Today, I observed a leaf. You can write what you used and what you saw. Next, go and talk with Haru! See you!",
-            "subtitleJa": "ノート、よく かけたね！ Today, I observed a leaf. と かけるね。つかった ものや みた ものも かけるね。このあと ハルくんと おはなし してね！ バイバイ！",
-            "subtitleEn": "Great notebook work! You can write, Today, I observed a leaf. You can write what you used and what you saw. Next, go and talk with Haru! See you!",
+            "say": "Great notebook work! You can say, Today, I observed a leaf. You can tell what you used and what you saw. Next, go and talk with Haru! See you!",
+            "subtitleJa": "ノート、よく できたね！ Today, I observed a leaf. と いえるね。つかった ものや みた ものも いえるね。このあと ハルくんと おはなし してね！ バイバイ！",
+            "subtitleEn": "Great notebook work! You can say, Today, I observed a leaf. You can tell what you used and what you saw. Next, go and talk with Haru! See you!",
             "gesture": "clap",
             "slide": {
               "title": "Today's wrap-up",
@@ -3923,7 +3923,7 @@
           "amazement",
           "basement"
         ],
-        "tipJa": "measure → measurement（はかった あたい）、arrange → arrangement（ならべかた）、amaze → amazement（おどろき）、base → basement（ちかしつ）。e で おわる ことばでも、ment は しいんで はじまるので e は とらずに のこすよ。"
+        "tipJa": "measure → measurement（はかった あたい）、arrange → arrangement（ならべかた）、amaze → amazement（おどろき）、base → basement（ちかしつ）。e で おわる ことばでも、ment を つける ときは e を とらずに のこすよ。"
       },
       "vocab": [
         {
@@ -4561,7 +4561,7 @@
           "environment",
           "experiment"
         ],
-        "tipJa": "equip → equipment（せつび・どうぐ）、develop → development（そだつ こと）は おわりの しいんを かさねない。environment（かんきょう）は まんなかの n を わすれやすいので en・vi・ron・ment と はくで わけて かこう。"
+        "tipJa": "equip → equipment（せつび・どうぐ）、develop → development（そだつ こと）は おわりの もじを かさねない。environment（かんきょう）は まんなかの n を わすれやすいので en・vi・ron・ment と はくで わけて かこう。"
       },
       "vocab": [
         {
@@ -4626,7 +4626,7 @@
         ],
         "aiTask": {
           "goalJa": "ビリモに じっけんの けっかを ほうこくしよう。ビリモが「どう なった？」と きくから、At first, ～. After ～, ～. The result was ～. の じゅんで こたえよう",
-          "starterEn": "I missed the experiment! I was eating a snack. What happened at first?",
+          "starterEn": "I was so busy stirring, I missed it! What happened at first?",
           "targetExpressions": [
             "The result was surprising. The egg floated!",
             "At first, the egg sank to the bottom.",
@@ -4638,8 +4638,8 @@
           "turns": [
             {
               "partner": {
-                "en": "I missed the experiment! I was eating a snack. What happened at first?",
-                "ja": "じっけん みのがしちゃった！ おやつを たべてたんだ。さいしょは どう なったの？"
+                "en": "I was so busy stirring, I missed it! What happened at first?",
+                "ja": "まぜるのに むちゅうで、みのがしちゃった！さいしょは どう なったの？"
               },
               "answers": [
                 {
@@ -5247,7 +5247,7 @@
           {
             "speaker": "Kiko",
             "en": "So it happened because salt water is heavier!",
-            "ja": "だから しおみずの ほうが おもいから ういたんだね！"
+            "ja": "そうか、しおみずの ほうが おもいから ういたんだね！"
           },
           {
             "speaker": "Birimo",
@@ -5524,7 +5524,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Kiko smiles. So it happened because salt water is heavier! Birimo asks, Can I float in the bath with salt? Ha ha. You need a lot of salt, Birimo!",
-            "subtitleJa": "キコちゃんが にっこり。「だから しおみずの ほうが おもいから ういたんだね！」 ビリモ「おふろに しおを いれたら、ぼくも うける？」 ふふ。すごく たくさんの しおが いるわよ、ビリモ！",
+            "subtitleJa": "キコちゃんが にっこり。「そうか、しおみずの ほうが おもいから ういたんだね！」 ビリモ「おふろに しおを いれたら、ぼくも うける？」 ふふ。すごく たくさんの しおが いるわよ、ビリモ！",
             "subtitleEn": "Kiko smiles. So it happened because salt water is heavier! Birimo asks, Can I float in the bath with salt? Ha ha. You need a lot of salt, Birimo!",
             "gesture": "open_hands",
             "slide": {
@@ -6537,7 +6537,7 @@
           {
             "speaker": "Ms. Emma",
             "en": "Watch the ice in the pan. What's happening?",
-            "ja": "フライパンの こおりを みて。なにが おきてる？"
+            "ja": "なべの こおりを みて。なにが おきてる？"
           },
           {
             "speaker": "Kiko",
@@ -6814,7 +6814,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "A grown-up heats the pan, and we stand back. I ask, What's happening? Kiko says, It's getting smaller. If you heat ice, it melts.",
-            "subtitleJa": "おとなの ひとが フライパンを あたためて、わたしたちは はなれて みるの。わたし「なにが おきてる？」 キコちゃん「ちいさく なってる。こおりを あたためると とけるんだね。」",
+            "subtitleJa": "おとなの ひとが なべを あたためて、わたしたちは はなれて みるの。わたし「なにが おきてる？」 キコちゃん「ちいさく なってる。こおりを あたためると とけるんだね。」",
             "subtitleEn": "A grown-up heats the pan, and we stand back. I ask, What's happening? Kiko says, It's getting smaller. If you heat ice, it melts.",
             "gesture": "open_hands",
             "slide": {
@@ -9079,7 +9079,7 @@
           "electricity",
           "magnetic"
         ],
-        "tipJa": "強勢の 移動の ふりかえり: pho・TOG・ra・phy、sci・en・TIF・ic、e・lec・TRIC・i・ty、mag・NET・ic。ことばが ながく なると、つよい ところが うしろへ うごく ことが おおいよ。"
+        "tipJa": "つよく よむ ところの ふりかえり: pho・TOG・ra・phy、sci・en・TIF・ic、e・lec・TRIC・i・ty、mag・NET・ic。ことばが ながく なると、つよい ところが うしろへ うごく ことが おおいよ。"
       },
       "vocab": [
         {
@@ -10572,7 +10572,7 @@
                   "ja": "ボトルや かんも リサイクル できるよ。",
                   "reply": {
                     "en": "Good idea! Let's sort them.",
-                    "ja": "いい かんがえ！ わけて すてよう。"
+                    "ja": "いい かんがえ！ わけて だそう。"
                   }
                 },
                 {
@@ -11025,7 +11025,7 @@
           "spotty",
           "starry"
         ],
-        "tipJa": "sun → sunny（はれた）、mud → muddy（どろだらけの）、spot → spotty（てんてんの）、star → starry（ほしの いっぱいの）。ぼいん 1つ ＋ しいん 1つで おわる みじかい ことばは、さいごの しいんを かさねてから y を つける。"
+        "tipJa": "sun → sunny（はれた）、mud → muddy（どろだらけの）、spot → spotty（てんてんの）、star → starry（ほしの いっぱいの）。a・i・u・e・o の もじ 1つ ＋ ほかの もじ 1つで おわる みじかい ことばは、さいごの もじを かさねてから y を つける。"
       },
       "vocab": [
         {
@@ -11395,7 +11395,7 @@
             "kind": "phonics",
             "lang": "en",
             "say": "Sound time! Short words like sun end in one vowel and one consonant. Double the last letter, then add y. Sun, sunny. Mud, muddy. Spot, spotty. Star, starry.",
-            "subtitleJa": "おとの じかん！ sun の ように ぼいん 1つと しいん 1つで おわる みじかい ことばは、さいごの もじを 2つに してから y を つけるよ。sun → sunny。mud → muddy。spot → spotty。star → starry。",
+            "subtitleJa": "おとの じかん！ sun の ように a・i・u・e・o の もじ 1つと ほかの もじ 1つで おわる みじかい ことばは、さいごの もじを 2つに してから y を つけるよ。sun → sunny。mud → muddy。spot → spotty。star → starry。",
             "subtitleEn": "Sound time! Short words like sun end in one vowel and one consonant. Double the last letter, then add y. Sun, sunny. Mud, muddy. Spot, spotty. Star, starry.",
             "gesture": "point",
             "slide": {
@@ -11670,7 +11670,7 @@
           "shiny",
           "sunny"
         ],
-        "tipJa": "-y の まとめ: cloud → cloudy（そのまま y）・salt → salty（そのまま y）・shine → shiny（e を とる）・sun → sunny（しいんを かさねる）。3つの きまりを くらべよう。"
+        "tipJa": "-y の まとめ: cloud → cloudy（そのまま y）・salt → salty（そのまま y）・shine → shiny（e を とる）・sun → sunny（さいごの もじを かさねる）。3つの きまりを くらべよう。"
       },
       "vocab": [
         {
@@ -11730,7 +11730,7 @@
           {
             "speaker": "Ms. Emma",
             "en": "Great detective work! Check the labels at home, too.",
-            "ja": "すばらしい たんていの しごとね！いえでも ラベルを しらべて みてね。"
+            "ja": "めいたんていね！いえでも ラベルを しらべて みてね。"
           }
         ],
         "aiTask": {
@@ -11999,7 +11999,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Kiko picks up a banana. Look at this banana label. Where are these bananas grown? Haru says, They're grown in the Philippines. It's sunny there. I say, Great detective work!",
-            "subtitleJa": "キコちゃんが バナナを もつ。「この バナナの ラベルを みて。この バナナは どこで そだてられて いるの？」 ハルくん「フィリピンで そだてられて いるよ。あっちは はれの ひが おおいんだ。」 わたし「すばらしい たんていの しごとね！」",
+            "subtitleJa": "キコちゃんが バナナを もつ。「この バナナの ラベルを みて。この バナナは どこで そだてられて いるの？」 ハルくん「フィリピンで そだてられて いるよ。あっちは はれの ひが おおいんだ。」 わたし「めいたんていね！」",
             "subtitleEn": "Kiko picks up a banana. Look at this banana label. Where are these bananas grown? Haru says, They're grown in the Philippines. It's sunny there. I say, Great detective work!",
             "gesture": "open_hands",
             "slide": {
@@ -12682,9 +12682,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Birimo says, My turn! It's soft and sweet, and it's made from milk and sugar. Ice cream? Yes! Here's the point. Ask about materials, then guess!",
-            "subtitleJa": "ビリモ「ぼくの ばん！ やわらかくて あまくて、ぎゅうにゅうと さとうから できて いるよ。」 アイスクリーム？ せいかい！ ポイント。ざいりょうを きいてから、あてよう！",
-            "subtitleEn": "Birimo says, My turn! It's soft and sweet, and it's made from milk and sugar. Ice cream? Yes! Here's the point. Ask about materials, then guess!",
+            "say": "Birimo says, My turn! It's soft and sweet, and it's made from milk and sugar. Pudding? Yes! Here's the point. Ask about materials, then guess!",
+            "subtitleJa": "ビリモ「ぼくの ばん！ やわらかくて あまくて、ぎゅうにゅうと さとうから できて いるよ。」 プリン？ せいかい！ ポイント。ざいりょうを きいてから、あてよう！",
+            "subtitleEn": "Birimo says, My turn! It's soft and sweet, and it's made from milk and sugar. Pudding? Yes! Here's the point. Ask about materials, then guess!",
             "gesture": "nod",
             "slide": {
               "title": "Point",
@@ -14153,9 +14153,9 @@
           {
             "kind": "wrap",
             "lang": "en",
-            "say": "Great observation, everyone! You can tell how a plant grows, use first, then and next, and spell tion words. Next, go and talk with Riko! Bye, little sprouts!",
-            "subtitleJa": "すばらしい かんさつ だったね！ しょくぶつの そだちかたを せつめいできて、first・then・next を つかえて、tion の ことばも かけるね。このあと リコちゃんと おはなし してね。ばいばい、ちいさな めたち！",
-            "subtitleEn": "Great observation, everyone! You can tell how a plant grows, use first, then and next, and spell tion words. Next, go and talk with Riko! Bye, little sprouts!",
+            "say": "Great observation, everyone! You can tell how a plant grows, use first, then and next, and say tion words. Next, go and talk with Riko! Bye, little sprouts!",
+            "subtitleJa": "すばらしい かんさつ だったね！ しょくぶつの そだちかたを せつめいできて、first・then・next を つかえて、tion の ことばも いえるね。このあと リコちゃんと おはなし してね。ばいばい、ちいさな めたち！",
+            "subtitleEn": "Great observation, everyone! You can tell how a plant grows, use first, then and next, and say tion words. Next, go and talk with Riko! Bye, little sprouts!",
             "gesture": "clap",
             "slide": {
               "title": "Today's wrap-up",
@@ -14754,7 +14754,7 @@
             "kind": "check",
             "lang": "en",
             "say": "Quiz! What does the caterpillar make? A, a nest. B, a chrysalis. Think!",
-            "subtitleJa": "クイズ！ いもむしは なにに なる？ A は す。B は さなぎ。かんがえて！",
+            "subtitleJa": "クイズ！ いもむしは なにを つくる？ A、す。B、さなぎ。かんがえて！",
             "subtitleEn": "Quiz! What does the caterpillar make? A, a nest. B, a chrysalis. Think!",
             "gesture": "think",
             "slide": {
@@ -14967,11 +14967,11 @@
                   }
                 },
                 {
-                  "en": "The plant by the window was very tall.",
-                  "ja": "まどの そばの しょくぶつは とても たかかったよ。",
+                  "en": "The plant by the window had big green leaves.",
+                  "ja": "まどの そばの しょくぶつは みどりの おおきな はっぱが あったよ。",
                   "reply": {
-                    "en": "Very tall! Taller than me!",
-                    "ja": "とても たかい！ ぼくより たかい！"
+                    "en": "Big green leaves! So healthy!",
+                    "ja": "みどりの おおきな はっぱ！ げんきだね！"
                   }
                 }
               ]
@@ -15880,9 +15880,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Birimo says, On day fourteen, my bean had a flower! Really, Birimo? Oops. That's Dr. Moss's flower pot! Silly Birimo!",
-            "subtitleJa": "ビリモ「14 にちめに、ぼくの まめに はなが さいたよ！」 ほんとう、ビリモ？「おっと。それは モスはかせの うえきばちだった！」 もう、ビリモったら！",
-            "subtitleEn": "Birimo says, On day fourteen, my bean had a flower! Really, Birimo? Oops. That's Dr. Moss's flower pot! Silly Birimo!",
+            "say": "Birimo says, On day fourteen, my bean had a flower! Really, Birimo? Birimo says, Oops. That's Dr. Moss's flower pot! Silly Birimo!",
+            "subtitleJa": "ビリモ「14 にちめに、ぼくの まめに はなが さいたよ！」 ほんとう、ビリモ？ ビリモ「おっと。それは モスはかせの うえきばちだった！」 もう、ビリモったら！",
+            "subtitleEn": "Birimo says, On day fourteen, my bean had a flower! Really, Birimo? Birimo says, Oops. That's Dr. Moss's flower pot! Silly Birimo!",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
@@ -16163,7 +16163,7 @@
         },
         {
           "en": "Vote for your favorite idea.",
-          "ja": "すきな アイデアに いれて。",
+          "ja": "すきな アイデアに 1ぴょう いれて。",
           "action": "ゆびを 1ぽん たてる",
           "emoji": "🗳️"
         },
@@ -16617,7 +16617,7 @@
             "kind": "tpr",
             "lang": "en",
             "say": "Vote for your favorite idea. This one! Now, shake hands with your team. Let's do it!",
-            "subtitleJa": "すきな アイデアに いれて。これ！ つぎは チームの みんなと あくしゅ。がんばろう！",
+            "subtitleJa": "すきな アイデアに 1ぴょう いれて。これ！ つぎは チームの みんなと あくしゅ。がんばろう！",
             "subtitleEn": "Vote for your favorite idea. This one! Now, shake hands with your team. Let's do it!",
             "gesture": "mime",
             "slide": {
@@ -16634,7 +16634,7 @@
             "kind": "tpr",
             "lang": "en",
             "say": "Speed challenge! Shake hands with your team! Raise your hand! Vote for your favorite idea! Write your question on a card!",
-            "subtitleJa": "スピード チャレンジ！ あくしゅ！ てを あげて！ すきな アイデアに いれて！ カードに かいて！",
+            "subtitleJa": "スピード チャレンジ！ あくしゅ！ てを あげて！ すきな アイデアに 1ぴょう いれて！ カードに かいて！",
             "subtitleEn": "Speed challenge! Shake hands with your team! Raise your hand! Vote for your favorite idea! Write your question on a card!",
             "gesture": "mime",
             "slide": {
@@ -17448,7 +17448,7 @@
           }
         ],
         "testPoints": [
-          "Purpose, prediction, result, conclusion の じゅんで じっけん レポートを かける",
+          "Purpose, prediction, result, conclusion の じゅんで じっけん レポートを はっぴょうできる",
           "ワールド23 の ふりかえり（telescope・equipment・photography・shiny・observation）"
         ]
       },
@@ -17717,9 +17717,9 @@
           {
             "kind": "greet",
             "lang": "en",
-            "say": "Hello, everyone! Today we write our lab reports. Get your pencils ready!",
-            "subtitleJa": "こんにちは、みんな！ きょうは じっけん レポートを かくよ。えんぴつを じゅんび してね！",
-            "subtitleEn": "Hello, everyone! Today we write our lab reports. Get your pencils ready!",
+            "say": "Hello, everyone! Today we present our lab reports. Get your notes ready!",
+            "subtitleJa": "こんにちは、みんな！ きょうは じっけん レポートを はっぴょうするよ。メモを じゅんび してね！",
+            "subtitleEn": "Hello, everyone! Today we present our lab reports. Get your notes ready!",
             "gesture": "wave",
             "slide": {
               "title": "Welcome!",
@@ -17732,9 +17732,9 @@
           {
             "kind": "goal",
             "lang": "en",
-            "say": "Today's goal. Write a report in four parts. Our report has four parts: purpose, prediction, result and conclusion.",
-            "subtitleJa": "きょうの ゴール。4つの ぶぶんで レポートを かこう。「わたしたちの レポートには 4つの ぶぶんが あります。もくてき・よそう・けっか・けつろんです。」",
-            "subtitleEn": "Today's goal. Write a report in four parts. Our report has four parts: purpose, prediction, result and conclusion.",
+            "say": "Today's goal. Present a report in four parts. Our report has four parts: purpose, prediction, result and conclusion.",
+            "subtitleJa": "きょうの ゴール。4つの ぶぶんで レポートを はっぴょうしよう。「わたしたちの レポートには 4つの ぶぶんが あります。もくてき・よそう・けっか・けつろんです。」",
+            "subtitleEn": "Today's goal. Present a report in four parts. Our report has four parts: purpose, prediction, result and conclusion.",
             "gesture": "point",
             "slide": {
               "title": "Goal",
@@ -18370,7 +18370,7 @@
           ],
           "closing": {
             "en": "Thank you, Dr. Moss! We'll miss this place!",
-            "ja": "モスはかせ、ありがとう！ ここが なつかしく なるよ！"
+            "ja": "モスはかせ、ありがとう！ ここを はなれるのは さびしいな！"
           }
         }
       },
@@ -18763,7 +18763,7 @@
         ],
         "testPoints": [
           "We found out something amazing! で じっけんで わかった ことを はっぴょうできる",
-          "ワールド23 の 総まとめ（microwave・pedometer・development・scientific・cloudy・celebration）"
+          "ワールド23 の そうまとめ（microwave・pedometer・development・scientific・cloudy・celebration）"
         ]
       },
       "tpr": [

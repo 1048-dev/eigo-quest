@@ -101,7 +101,7 @@ export const WORLD_23: LessonRolePlay[] = [
   ], ["Measuring is fun! Let's do more!", "はかるのって たのしい！ もっと やろう！"]),
 
   L(665, "haru", [
-    T("Let's read our lab notebooks! You go first. What did you observe today?", "けんきゅうノートを よもう！ きみから どうぞ。きょうは なにを かんさつした？", [
+    T("Let's talk about our lab notebooks! You go first. What did you observe today?", "けんきゅうノートの ことを はなそう！ きみから どうぞ。きょうは なにを かんさつした？", [
       ["Today, I observed a leaf.", "きょうは はっぱを かんさつしたよ。", "A leaf! Nice picture, too!", "はっぱ！ えも じょうずだね！"],
       ["Today, I observed a big green leaf.", "きょうは おおきな みどりの はっぱを かんさつしたよ。", "Wow! Nice picture, too!", "わあ！ えも じょうずだね！"],
     ]),
@@ -121,7 +121,7 @@ export const WORLD_23: LessonRolePlay[] = [
       ["Yes. Why are leaves green?", "うん。どうして はっぱは みどりなの？", "Interesting! Let's find out together.", "おもしろい！ いっしょに しらべよう。"],
       ["No, not yet. I'll think of one.", "ううん、まだ。かんがえて みる。", "OK! Take your time.", "うん！ ゆっくりで いいよ。"],
     ]),
-    T("Now read your notebook to me from the start!", "じゃあ、ノートを さいしょから よんで きかせて！", [
+    T("Now tell me about your notebook from the start!", "じゃあ、ノートの ことを さいしょから おしえて！", [
       ["Today, I observed a leaf. I used a microscope and a ruler.", "きょうは はっぱを かんさつした。けんびきょうと じょうぎを つかった。", "Clear and easy to understand!", "はっきりして いて わかりやすい！"],
       ["I observed a leaf. It was 15 centimeters long.", "はっぱを かんさつした。15センチメートル だった。", "Short and clear!", "みじかくて わかりやすい！"],
     ]),
@@ -174,7 +174,7 @@ export const WORLD_23: LessonRolePlay[] = [
   ], ["Let's write it all in our notebooks!", "ぜんぶ ノートに かいて おこう！"]),
 
   L(668, "birimo", [
-    T("I missed the experiment! I was eating a snack. What happened at first?", "じっけん みのがしちゃった！ おやつを たべてたんだ。さいしょは どう なったの？", [
+    T("I was so busy stirring, I missed it! What happened at first?", "まぜるのに むちゅうで、みのがしちゃった！さいしょは どう なったの？", [
       ["At first, the egg sank to the bottom.", "さいしょ、たまごは そこに しずんだよ。", "Oh, it sank!", "へえ、しずんだんだ！"],
       ["At first, it sank. It went down to the bottom.", "さいしょ、しずんだよ。そこまで いったの。", "Oh, all the way down!", "へえ、いちばん したまで！"],
     ]),
@@ -406,7 +406,7 @@ export const WORLD_23: LessonRolePlay[] = [
       ["We can recycle it and make new paper.", "リサイクルして、あたらしい かみに できるよ。", "Yes! Let's collect our old notebooks.", "そう！ ふるい ノートを あつめよう。"],
     ]),
     T("What else can we recycle?", "ほかに なにが リサイクル できる？", [
-      ["We can recycle bottles and cans.", "ボトルや かんも リサイクル できるよ。", "Good idea! Let's sort them.", "いい かんがえ！ わけて すてよう。"],
+      ["We can recycle bottles and cans.", "ボトルや かんも リサイクル できるよ。", "Good idea! Let's sort them.", "いい かんがえ！ わけて だそう。"],
       ["We can recycle 〇〇, too.", "〇〇 も リサイクル できるよ。", "Good idea! Let's try it.", "いい かんがえ！ やって みよう。"],
     ]),
   ], ["Let's recycle more at home, too!", "うちでも もっと リサイクル しよう！"]),
@@ -557,7 +557,7 @@ export const WORLD_23: LessonRolePlay[] = [
   L(684, "birimo", [
     T("Let's look at our notes on the two bean plants. How was the plant by the window?", "2つの まめの しょくぶつの メモを みよう。まどの そばの しょくぶつは どう だった？", [
       ["It was green and strong.", "みどりで げんき だったよ。", "Green and strong! Like me!", "みどりで げんき！ ぼくみたい！"],
-      ["The plant by the window was very tall.", "まどの そばの しょくぶつは とても たかかったよ。", "Very tall! Taller than me!", "とても たかい！ ぼくより たかい！"],
+      ["The plant by the window had big green leaves.", "まどの そばの しょくぶつは みどりの おおきな はっぱが あったよ。", "Big green leaves! So healthy!", "みどりの おおきな はっぱ！ げんきだね！"],
     ]),
     T("And the plant in the shade?", "じゃあ、ひかげの しょくぶつは？", [
       ["The plant in the shade was pale and thin.", "ひかげの しょくぶつは いろが うすくて ほそかったよ。", "Oh no! Poor thing!", "えー！ かわいそう！"],
@@ -698,7 +698,7 @@ export const WORLD_23: LessonRolePlay[] = [
       ["I'm a little sad. We learned a lot in the Green Laboratory.", "ちょっと さびしい。みどりの けんきゅうじょで たくさん まなんだね。", "Me too. It was a great place.", "ぼくも。すてきな ところ だったね。"],
       ["I'm happy! We learned a lot in the Green Laboratory.", "うれしい！ みどりの けんきゅうじょで たくさん まなんだね。", "Me too! So many experiments!", "ぼくも！ じっけんが いっぱい だったね！"],
     ]),
-  ], ["Thank you, Dr. Moss! We'll miss this place!", "モスはかせ、ありがとう！ ここが なつかしく なるよ！"]),
+  ], ["Thank you, Dr. Moss! We'll miss this place!", "モスはかせ、ありがとう！ ここを はなれるのは さびしいな！"]),
 
   L(690, "riko", [
     T("The science fair is starting! You're the host. Please start the show!", "かがくフェアが はじまるよ！ きみが しかいしゃ。はじめて！", [
