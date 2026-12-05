@@ -26,6 +26,7 @@ import path from "node:path";
 import { PrismaClient } from "@prisma/client";
 import { PDFDocument } from "pdf-lib";
 import { chromium, type Browser, type BrowserContext, type Page } from "playwright";
+import { LAUNCH_OPTS } from "./lib/browserLaunch";
 import { clearRateLimits, isWin, run, startServer, stopServer, timeoutArg, waitForServer } from "./lib/checkKit";
 import { assertSafeDbUrl, prepareCheckDb, startCheckDb, type CheckDb } from "./lib/checkDb";
 import { argOf, checkServerEnv, freePort } from "./lib/checkServer";
@@ -50,11 +51,6 @@ const ONLY = (argOf("only") ?? "worlds,progress,extras,parent,offline").split(",
 const WORLDS = parseRange(argOf("worlds") ?? "1-40", 40);
 // run20: メモリが すくない（ほかの 作業と PC を わけあって いる）ときは 同時に うごかす ワールドを へらす（タブが「Page crashed」で おちた）
 const WORKERS = Math.max(1, Math.min(8, Number(argOf("workers", process.env.EQ_E2E_WORKERS ?? (freemem() < 3 * 2 ** 30 ? "2" : "3")))));
-/**
- * run20: ふつうの chromium（headless）で うごかす。check:all の とちゅうで chrome-headless-shell が なんども そとから とめられた
- * （ほかの 作業と PC を わけあって いた とき）。EQ_PW_CHANNEL=chromium-headless-shell で もとに もどせる
- */
-const LAUNCH_OPTS = { channel: process.env.EQ_PW_CHANNEL ?? "chromium" };
 const PHONE = { width: 390, height: 844 };
 const TABLET = { width: 1024, height: 768 };
 const CRON_SECRET = randomBytes(24).toString("base64url");

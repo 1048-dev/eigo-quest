@@ -21,6 +21,7 @@
 import { mkdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { chromium, type Browser, type BrowserContext, type Page } from "playwright";
+import { LAUNCH_OPTS } from "./lib/browserLaunch";
 
 const BASE = (process.argv[2] ?? process.env.SMOKE_URL ?? "http://localhost:3000").replace(/\/$/, "");
 /** 保存先（2つめの 引数 か SMOKE_OUT で かえられる。さいごの 確認は docs/night2/screens/final） */
@@ -464,8 +465,8 @@ async function main() {
   mkdirSync(OUT, { recursive: true });
   console.log(`スモークテスト: ${BASE}`);
   // run20: PC が 重い ときに ブラウザ（chromium）ごと おちる ことが あった → おちたら たてなおして その 画面から やりなおす（1 回だけ）
-  let browser = await chromium.launch();
-  const live = async () => { if (!browser.isConnected()) { console.log("  （ブラウザが おちたので たてなおした）"); browser = await chromium.launch(); } return browser; };
+  let browser = await chromium.launch(LAUNCH_OPTS);
+  const live = async () => { if (!browser.isConnected()) { console.log("  （ブラウザが おちたので たてなおした）"); browser = await chromium.launch(LAUNCH_OPTS); } return browser; };
   const retryOnCrash = async (fn: (b: Browser) => Promise<unknown>) => {
     const before = problems.length;
     try { await fn(await live()); } catch (e) { if (browser.isConnected()) throw e; }

@@ -14,6 +14,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import AxeBuilder from "@axe-core/playwright";
 import { chromium, type Browser, type BrowserContext, type Page } from "playwright";
+import { LAUNCH_OPTS } from "./lib/browserLaunch";
 import { installDeadline, timeoutArg } from "./lib/checkKit";
 import { argOf, ensureServer } from "./lib/checkServer";
 
@@ -171,7 +172,7 @@ async function main() {
   let code = 1;
   let browser: Browser | null = null;
   try {
-    browser = await chromium.launch();
+    browser = await chromium.launch(LAUNCH_OPTS);
     const log = (s: string) => console.log(s);
     console.log(`a11y: ${srv.base}（${A11Y_PAGES.length} 画面${srv.db ? " ＋ ログイン後の 保護者の 画面" : ""}）`);
     const results: PageResult[] = [];

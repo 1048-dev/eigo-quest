@@ -15,6 +15,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { PrismaClient } from "@prisma/client";
 import { chromium, type Browser, type BrowserContext, type Page } from "playwright";
+import { LAUNCH_OPTS } from "./lib/browserLaunch";
 import { clearRateLimits, installDeadline, timeoutArg } from "./lib/checkKit";
 import { assertSafeDbUrl } from "./lib/checkDb";
 import { argOf, ensureServer } from "./lib/checkServer";
@@ -307,7 +308,7 @@ async function main() {
     dbRef = db;
     await clearRateLimits(db);
     if (SCREENS_DIR) mkdirSync(SCREENS_DIR, { recursive: true });
-    browser = await chromium.launch();
+    browser = await chromium.launch(LAUNCH_OPTS);
     const log = (s: string) => console.log(s);
     console.log(`kana-ui: ${srv.base}`);
     const ctx = await newCtx(browser);

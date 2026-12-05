@@ -12,6 +12,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { chromium, type Browser } from "playwright";
+import { LAUNCH_OPTS } from "./lib/browserLaunch";
 import { ASSESSMENTS, LESSONS } from "../src/lib/curriculum";
 import { LIBRARY_INDEX } from "../src/lib/library/catalog";
 import { installDeadline, timeoutArg } from "./lib/checkKit";
@@ -142,7 +143,7 @@ async function main() {
   let code = 1;
   let browser: Browser | null = null;
   try {
-    browser = await chromium.launch();
+    browser = await chromium.launch(LAUNCH_OPTS);
     console.log(`links: ${srv.base}`);
     const found = new Map<string, Found>();
     const crawlErrors: string[] = [];
