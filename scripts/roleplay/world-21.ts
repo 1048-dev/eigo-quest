@@ -353,7 +353,7 @@ export const WORLD_21: LessonRolePlay[] = [
     ]),
     T("Who's it from?", "だれから？", [
       ["Riko called. She said the meeting was at four.", "リコから でんわが あったよ。かいぎは 4じ だって。", "Four? Oh no, it's almost four now!", "4じ？ たいへん、もうすぐ 4じ だ！"],
-      ["Your mom called. She said dinner is at six.", "おかあさんから でんわが あったよ。ばんごはんは 6じ だって。", "Dinner at six. Got it!", "ばんごはんは 6じ。わかった！"],
+      ["Your mom called. She said dinner was at six.", "おかあさんから でんわが あったよ。ばんごはんは 6じ だって。", "Dinner at six. Got it!", "ばんごはんは 6じ。わかった！"],
     ]),
     T("Anything else?", "ほかには？", [
       ["Yes. Birimo called. He said he dropped some letters.", "うん。ビリモから でんわ。てがみを いくつか おとしたって。", "Oh no! Not again!", "あらら！ また？"],
@@ -529,7 +529,7 @@ export const WORLD_21: LessonRolePlay[] = [
       ["That sounds like fun!", "たのしそう！", "It was! The water was so cold!", "たのしかったよ！ みずが すごく つめたかった！"],
       ["Wow! That sounds amazing!", "わあ！ すごそう！", "Yes! I took lots of pictures!", "うん！ しゃしんを たくさん とったよ！"],
     ]),
-    T("Now write your reply! How do you start your email?", "じゃあ、おへんじを かいて！ メールは どう はじめる？", [
+    T("Now reply to me! How do you start your email?", "じゃあ、おへんじ して！ メールは どう はじめる？", [
       ["Thanks for your email. I was happy to hear from you.", "メール ありがとう。れんらく もらえて うれしかったよ。", "That's a perfect start!", "かんぺきな はじまり！"],
       ["Dear Riko, thanks for your email.", "リコへ、メール ありがとう。", "Nice! That's very polite!", "いいね！ とても ていねい！"],
     ]),
@@ -662,8 +662,8 @@ export const WORLD_21: LessonRolePlay[] = [
       ["No, it's slow. But it's exciting!", "ううん、おそいよ。でも わくわく する！", "Yes! That's why Birimo loves it!", "そう！ だから ビリモは だいすき なのね！"],
     ]),
     T("Now ask me what I like!", "こんどは わたしに、なにが すきか きいて！", [
-      ["Which do you like?", "きみは どれが すき？", "I like video calls because I can see my grandma's smile!", "わたしは ビデオつうわが すき。おばあちゃんの えがおが みられる から！"],
-      ["Kiko, what do you like best?", "キコは なにが いちばん すき？", "Video calls! I can see my grandma's smile!", "ビデオつうわ！ おばあちゃんの えがおが みられるの！"],
+      ["Which do you like?", "きみは どれが すき？", "I think email is better for long messages. I can read it again later!", "わたしは、ながい メッセージには メールが いいと おもう。あとで よみなおせる から！"],
+      ["Kiko, what do you like best?", "キコは なにが いちばん すき？", "Email! I can read it again later!", "メール！ あとで よみなおせるの！"],
     ]),
   ], ["Everyone has a different reason! That's cool!", "みんな りゆうが ちがうね！ おもしろい！"]),
 
