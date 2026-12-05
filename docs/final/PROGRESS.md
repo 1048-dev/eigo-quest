@@ -107,3 +107,20 @@
 
 ### つぎ
 - PLAN.md の Work list 1（ぜんぶの レッスンの QA）。check:all を いちど とおしてから デプロイ。
+
+## 2026-12-05 Work list 1: ぜんぶの レッスン と テストの QA（とちゅうの きろく）
+
+### やった こと（ここまで）
+- `scripts/qa-play.ts` に `--all` を たした: 1,200 レッスン ぜんぶ ＋ テスト ぜんぶ（まとめ 200・ボス 40・アリーナ 79（ミックス）・ふくしゅうクエスト 1,200）＝ 2,719 こ。
+  けっかは `docs/final/QA.md`（表）と `.tmp/qa-final/results.json`。`--max-minutes N` で N 分ごとに くぎって、`--resume` で つづきから（PASS は のこし、FAIL と のこりを あそぶ）。
+  `.tmp/qa-final/STOP` ファイルを おくと あたらしい ものを はじめずに おわる。
+- アリーナは サーバーが 学習者の 記憶（itemMemory）で 出題を えらぶ ので、ロボットにも おなじ 記憶を わたす ように した（さいしょは「seed から 作った 問題が ちがう」で おちた。アプリの 問題では ない）。
+- ブラウザは ふつうの chromium（headless-shell は そとから とめられた）。ブラウザが おちたら たてなおして 2 回まで やりなおし、それでも だめなら きろくせず --resume へ。
+- PC の メモリが 8GB で、ほかの プロジェクト（npm test・bizcheck の Playwright）も うごいて いる ため、ブラウザ 3 つでは メモリが 0.05GB まで へり、
+  レッスンが 170 秒かかって 反射クイズが 時間切れ → 「正しく こたえたのに ❌」が 出た（L308〜313）。ブラウザ 2 つに へらした。
+- ロボット: 時間切れで とばされた 問題を よみとばして あわせる（L102 の「問題の じゅんばんが ちがう」）。とばされた 数は 表に のこる。
+- 道具: `npx tsx scripts/pc-health.ts [--node]`（メモリ と プロセス）、`npx tsx scripts/stop-check-servers.ts [--orphans|--orphans-only]`（のこった 確認用 サーバー・eq-check-db・tail・headless-shell を とめる。5432 は さわらない）。
+
+### つづけかた（とちゅうで きれた とき）
+- `npx tsx scripts/qa-play.ts --all --skip-build --resume --workers 2 --max-minutes 110`（アプリを なおしたら `--skip-build` を とる）。
+- バックグラウンドの bash を とめても qa-play の node は のこる ことが ある → `.tmp/qa-final/STOP` を おく か、`stop-check-servers.ts` で サーバーを とめる。
