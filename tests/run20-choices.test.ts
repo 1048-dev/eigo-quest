@@ -42,6 +42,22 @@ describe("run20 C: 意味の かさなりの 見かた", () => {
     expect(s.clashes("Thank you!")).toBe(true);
     expect(s.clashes("おはよう")).toBe(false);
   });
+
+  it("ひろい さがしで みつけた かさなり（end／ending・メモ・語尾 だけ）", () => {
+    expect(meaningClash("おわり", "おわりかた・けつまつ")).not.toBeNull();
+    expect(meaningClash("📝 メモを かいて。", "🗒️ メモを とって。")).not.toBeNull();
+    expect(meaningClash("かにだよ。", "かに？")).not.toBeNull();
+    // 「Yes.」で はじまる ちがう こたえ・語尾が ない ことばの 一部は かさならない
+    expect(meaningClash("Yes. He wants a cake.", "Yes. He wants to fly.")).toBeNull();
+    expect(meaningClash("はい、すきです。", "うん、いきたい。")).toBeNull();
+    expect(meaningClash("ふね", "ふく")).toBeNull();
+    const s = new MeaningSet();
+    s.add("おわりかた・けつまつ");
+    s.add("かに？");
+    expect(s.clashes("おわり")).toBe(true);
+    expect(s.clashes("かにだよ。")).toBe(true);
+    expect(s.clashes("はじまり")).toBe(false);
+  });
 });
 
 describe("run20 C: 問題を 作る ところ", () => {

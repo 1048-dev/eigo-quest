@@ -26,7 +26,14 @@ const SYNONYM_GROUPS: readonly (readonly string[])[] = [
   ["no", "nope"],
   ["big", "large"],
   ["small", "little"],
+  // 追加（ひろい さがしで みつけた もの）: end／ending の おわり／けつまつ、take notes／write a note
+  ["おわり", "おわりかた", "けつまつ"],
+  ["めもをかいて", "めもをとって"],
 ];
+
+/** 文の おわりの ことば（「かにだよ。」と「かに？」は 語尾 だけ ちがう おなじ ことば） */
+const JA_ENDING = /(だよ|です|だね|だ|よ|ね)$/;
+const JA_CHAR = /[ぁ-ゖ一-龯]/;
 
 const EMOJI = /\p{Extended_Pictographic}/u;
 
@@ -80,7 +87,9 @@ export function meaningClash(a: string, b: string): string | null {
   if (ea && eb && ea === eb && sa.key && sb.key) return `おなじ 絵文字 ${ea}`;
   if (!sa.key || !sb.key) return null;
   if (sa.key === sb.key) return "おなじ 意味";
-  if (sa.group !== undefined && sa.group === sb.group) return "なかまの ことば";
+  // なかまの ことば: 1つが ことば だけで、もう 1つの ことば（または かたまり）と おなじ なかま（「おわり」と「おわりかた・けつまつ」）
+  if ((sa.group !== undefined && sb.groups.includes(sa.group)) || (sb.group !== undefined && sa.groups.includes(sb.group))) return "なかまの ことば";
+  if (sa.stem && sa.stem === sb.stem) return "語尾 だけ ちがう";
   // 1つが もう 1つの かたまりに まるごと 入って いる
   if (sa.segs.includes(sb.key)) return `「${b}」が「${a}」に 入って いる`;
   if (sb.segs.includes(sa.key)) return `「${a}」が「${b}」に 入って いる`;
@@ -90,7 +99,7 @@ export function meaningClash(a: string, b: string): string | null {
   return null;
 }
 
-interface Sig { key: string; group?: number; segs: string[]; prefixes: string[]; full: string | null }
+interface Sig { key: string; group?: number; groups: number[]; stem: string | null; segs: string[]; prefixes: string[]; full: string | null }
 const SIG_CACHE = new Map<string, Sig>();
 
 /** meaningClash と おなじ 見かた（絵文字 いがい）を 集合で しらべる ための しるし（キャッシュ つき） */
@@ -102,7 +111,9 @@ function sig(label: string): Sig {
   const words = label.toLowerCase().match(/[a-z']+/g) ?? [];
   const prefixes: string[] = [];
   for (let n = 2; n < words.length; n++) prefixes.push(words.slice(0, n).join(" "));
-  s = { key, group: GROUP_OF.get(key), segs: segs.length > 1 ? segs : [], prefixes, full: words.length >= 2 ? words.join(" ") : null };
+  const groups = [...new Set([key, ...segs].map((x) => GROUP_OF.get(x)).filter((g): g is number => g !== undefined))];
+  const st = JA_CHAR.test(key) ? key.replace(JA_ENDING, "") : "";
+  s = { key, group: GROUP_OF.get(key), groups, stem: st.length >= 2 ? st : null, segs: segs.length > 1 ? segs : [], prefixes, full: words.length >= 2 ? words.join(" ") : null };
   SIG_CACHE.set(label, s);
   return s;
 }
@@ -113,6 +124,8 @@ function sig(label: string): Sig {
 export class MeaningSet {
   private keys = new Set<string>();
   private groups = new Set<number>();
+  private wholeGroups = new Set<number>();
+  private stems = new Set<string>();
   private segs = new Set<string>();
   private fulls = new Set<string>();
   private prefixes = new Set<string>();
@@ -122,6 +135,8 @@ export class MeaningSet {
     if (!s.key) return false;
     if (this.keys.has(s.key) || this.segs.has(s.key)) return true;
     if (s.group !== undefined && this.groups.has(s.group)) return true;
+    if (s.groups.some((g) => this.wholeGroups.has(g))) return true;
+    if (s.stem && this.stems.has(s.stem)) return true;
     if (s.segs.some((x) => this.keys.has(x))) return true;
     if (s.full && this.prefixes.has(s.full)) return true;
     return s.prefixes.some((p) => this.fulls.has(p));
@@ -131,7 +146,9 @@ export class MeaningSet {
     const s = sig(label);
     if (!s.key) return;
     this.keys.add(s.key);
-    if (s.group !== undefined) this.groups.add(s.group);
+    s.groups.forEach((g) => this.groups.add(g));
+    if (s.group !== undefined) this.wholeGroups.add(s.group);
+    if (s.stem) this.stems.add(s.stem);
     s.segs.forEach((x) => this.segs.add(x));
     if (s.full) this.fulls.add(s.full);
     s.prefixes.forEach((p) => this.prefixes.add(p));
