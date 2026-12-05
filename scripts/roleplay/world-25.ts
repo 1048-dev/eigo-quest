@@ -37,7 +37,7 @@ export const WORLD_25: LessonRolePlay[] = [
       ["There are lots of lamps on the walls.", "かべに ランプが たくさん あるよ。", "Lots of lamps! I'll draw them.", "ランプが たくさん！ かいて おくね。"],
       ["There are old paintings on the walls!", "かべに ふるい えが あるよ！", "Old paintings! I'll draw them.", "ふるい え！ かいて おくね。"],
     ]),
-    T("I can't see the middle of the hall from here. Ask me about it!", "ここからだと ひろまの まんなかが みえないの。きいて みて！", [
+    T("I can't see the middle of the hall from here. Let's find out!", "ここからだと ひろまの まんなかが みえないの。しらべて みよう！", [
       ["What's in the middle?", "まんなかには なにが あるの？", "I don't know! Please go and look.", "わからない！ みに いって みて。"],
       ["Is there something in the middle?", "まんなかに なにか ある？", "Maybe! Please go and look.", "あるかも！ みに いって みて。"],
     ]),
@@ -163,7 +163,7 @@ export const WORLD_25: LessonRolePlay[] = [
       ["Me too! It looks like a key.", "わたしも！ かぎみたいに みえる。", "Let's look at it closely.", "よく みて みよう。"],
     ]),
     T("Why do you think it's a key?", "どうして かぎ だと おもう？", [
-      ["Because it has a round top and little teeth.", "うえが まるくて、ちいさな ギザギザが あるから。", "Yes, those little teeth! Keys have teeth like that.", "うん、その ちいさな ギザギザ！ かぎには そういう ギザギザが あるよね。"],
+      ["Because it has a round top and little teeth.", "あたまが まるくて、ちいさな ぎざぎざが あるから。", "Yes, those little teeth! Keys have teeth like that.", "うん、その ちいさな ぎざぎざ！ かぎには そういう ぎざぎざが あるよね。"],
       ["Because it looks like my house key!", "うちの かぎに にてるから！", "Your house key? It does look like one!", "きみの いえの かぎ？ ほんとに にてるね！"],
     ]),
     T("So, what can this key open? Do you have an idea?", "じゃあ、この かぎで なにが あけられる？ アイデア ある？", [
@@ -313,7 +313,7 @@ export const WORLD_25: LessonRolePlay[] = [
       ["Yes! I heard a bird singing.", "うん！ とりが うたってるのが きこえた。", "That must be Pip!", "それは きっと ピップだね！"],
       ["No. I was asleep!", "ううん。ねむってたもん！", "OK. Thank you, little owl.", "わかった。ありがとう、ちいさな フクロウさん。"],
     ]),
-    T("Now be yourself! What were you doing at three o'clock today?", "こんどは きみ じしんの ことを おしえて！ きょうの 3じ、なにを してた？", [
+    T("Now be yourself! What were you doing at three o'clock yesterday?", "こんどは きみ じしんの ことを おしえて！ きのうの 3じ、なにを してた？", [
       ["I was reading by the waterfall.", "たきの そばで ほんを よんでたよ。", "By the waterfall? That sounds nice!", "たきの そば？ すてきだね！"],
       ["I was playing by the waterfall.", "たきの そばで あそんでたよ。", "By the waterfall? Fun!", "たきの そば？ たのしそう！"],
       ["I was 〇〇.", "〇〇 してたよ。", "Oh, I see! Let me write it down.", "なるほど！ かいて おくね。"],
@@ -375,7 +375,7 @@ export const WORLD_25: LessonRolePlay[] = [
   ], ["Good detectives check every clue. Let's find more tomorrow!", "いい たんていは てがかりを ぜんぶ たしかめるんだ。あしたも さがそう！"]),
 
   L(736, "birimo", [
-    T("Look at the stone door! There are words on it. Can you read them?", "いしの とびらを みて！ ことばが かいて あるよ。よめる？", [
+    T("Look at the stone door! There's a riddle on it. Do you remember it?", "いしの とびらを みて！ なぞなぞが かいて あるよ。おぼえてる？", [
       ["Yes! It has four legs, but it can't walk.", "うん！ あしが 4ほん あるけど、あるけない。", "Four legs, but it can't walk? A sleeping cat?", "あしが 4ほん あるのに あるけない？ ねてる ネコ？"],
       ["Sure! It says, it has four legs, but it can't walk.", "いいよ！「あしが 4ほん あるけど、あるけない」って かいて ある。", "Four legs, but it can't walk? A sleeping cat?", "あしが 4ほん あるのに あるけない？ ねてる ネコ？"],
     ]),
@@ -383,8 +383,8 @@ export const WORLD_25: LessonRolePlay[] = [
       ["It's a table!", "テーブル だよ！", "A table! Yes! Look, the door is opening!", "テーブル！ そうだ！ みて、とびらが あいて いく！"],
       ["It's a chair!", "いす だよ！", "A chair? Good answer! Look, the door is opening!", "いす？ いい こたえ！ みて、とびらが あいて いく！"],
     ]),
-    T("There's one more door. You read the riddle, and I'll guess!", "もう 1つ とびらが あるよ。きみが なぞなぞを よんで、ぼくが あてるね！", [
-      ["Here's another riddle. It has keys, but it can't open a door. What is it?", "もう 1つ なぞなぞ だよ。かぎが あるけど、ドアは あけられない。なーんだ？", "Keys, but no door? Is it a piano?", "かぎが あるのに ドアが あけられない？ ピアノ？"],
+    T("There's one more door. You tell me a riddle, and I'll guess!", "もう 1つ とびらが あるよ。きみが なぞなぞを だして、ぼくが あてるね！", [
+      ["Here's another riddle. It has keys, but it can't open a door. What is it?", "もう 1つ なぞなぞ だよ。かぎ（キー）が あるけど、ドアは あけられない。なーんだ？", "Keys, but no door? Is it a piano?", "キーが あるのに ドアが あけられない？ ピアノ？"],
       ["Here's another riddle. It has a face, but no eyes. What is it?", "もう 1つ なぞなぞ だよ。かおが あるけど、めが ない。なーんだ？", "A face, but no eyes? Is it a clock?", "かおが あるのに めが ない？ とけい？"],
     ]),
     T("Am I right? Tell me!", "あたり？ おしえて！", [
@@ -392,8 +392,8 @@ export const WORLD_25: LessonRolePlay[] = [
       ["Yes! You're so smart!", "うん！ すごく かしこいね！", "Yay! I'm so happy!", "やった！ すごく うれしい！"],
     ]),
     T("I love riddles! Do you want to make more riddles with me?", "なぞなぞ だいすき！ ぼくと もっと なぞなぞを つくらない？", [
-      ["Yes! Let's make lots of riddles!", "うん！ なぞなぞを たくさん つくろう！", "Hooray! Let's write them down!", "やったー！ かいて おこう！"],
-      ["Yes, I do! Riddles are fun!", "うん、つくりたい！ なぞなぞって たのしい！", "Hooray! Let's write them down!", "やったー！ かいて おこう！"],
+      ["Yes! Let's make lots of riddles!", "うん！ なぞなぞを たくさん つくろう！", "Hooray! Let's tell them to everyone!", "やったー！ みんなに だそう！"],
+      ["Yes, I do! Riddles are fun!", "うん、つくりたい！ なぞなぞって たのしい！", "Hooray! Let's tell them to everyone!", "やったー！ みんなに だそう！"],
     ]),
   ], ["You're a great riddle solver! The door is open. Let's go in!", "きみは なぞときの めいじんだね！ とびらが あいたよ。はいろう！"]),
 
@@ -406,7 +406,7 @@ export const WORLD_25: LessonRolePlay[] = [
       ["Yes! Footsteps! The answer is footsteps!", "うん！ あしあと！ こたえは あしあと だ！", "Yes! We leave them behind us.", "そう！ うしろに のこして いくよね。"],
       ["Yes, I see our footprints!", "うん、わたしたちの あしあとが みえる！", "Yes! We leave them behind us.", "そう！ うしろに のこして いくよね。"],
     ]),
-    T("Now let's switch! You read the riddle to me. Go!", "こんどは こうたい！ きみが ぼくに なぞなぞを よんで。どうぞ！", [
+    T("Now let's switch! You tell me the riddle. Go!", "こんどは こうたい！ きみが ぼくに なぞなぞを だして。どうぞ！", [
       ["The more you take, the more you leave behind.", "とれば とるほど、うしろに のこして いく。", "That's a hard one!", "それは むずかしいね！"],
       ["The more you take, the more you leave behind. What am I?", "とれば とるほど、うしろに のこして いく。なーんだ？", "That's a hard one!", "それは むずかしいね！"],
     ]),
@@ -580,8 +580,8 @@ export const WORLD_25: LessonRolePlay[] = [
       ["Because it loves shiny things!", "ぴかぴかの ものが すき だから！", "That's right! The crown is very shiny.", "そのとおり！ おうかんは すごく ぴかぴか だもんね。"],
     ]),
     T("I'll be Cora now. I only wanted to watch it shine. I'm sorry.", "こんどは ぼくが コーラに なるね。ひかるのを みたかった だけなの。ごめんなさい。", [
-      ["That's OK. But next time, please ask first.", "いいよ。でも こんどは さきに きいてね。", "I will! Here's the crown.", "そうする！ はい、おうかん。"],
-      ["It's OK. Please give it back to Luma.", "だいじょうぶ。ルーマに かえしてね。", "I will! Here's the crown.", "そうする！ はい、おうかん。"],
+      ["That's OK. But next time, please ask first.", "いいよ。でも こんどは さきに きいてね。", "I will! I'll take it to Luma now.", "そうする！ いまから ルーマに かえして くるね。"],
+      ["It's OK. Please give it back to Luma.", "だいじょうぶ。ルーマに かえしてね。", "I will! I'll take it to Luma now.", "そうする！ いまから ルーマに かえして くるね。"],
     ]),
   ], ["Let's switch back! I'm Birimo again. Mystery solved!", "やくを もどそう！ ぼくは ビリモに もどるよ。なぞが とけた！"]),
 
@@ -679,7 +679,7 @@ export const WORLD_25: LessonRolePlay[] = [
       ["The Missing Painting!", "『きえた え』！", "I love it! What a great title!", "いいね！ すてきな だいめい！"],
       ["The Museum Mystery!", "『はくぶつかんの なぞ』！", "I love it! What a great title!", "いいね！ すてきな だいめい！"],
     ]),
-  ], ["A beginning, a clue and an ending. We wrote a great mystery!", "はじまり、てがかり、そして おわり。すてきな ミステリーが かけたね！"]),
+  ], ["A beginning, a clue and an ending. We made a great mystery!", "はじまり、てがかり、そして おわり。すてきな ミステリーが できたね！"]),
 
   L(749, "haru", [
     T("This is our last walk in the cave. Look ahead! What do you see?", "どうくつの さいごの たんけん だよ。まえを みて！ なにが みえる？", [
@@ -699,7 +699,7 @@ export const WORLD_25: LessonRolePlay[] = [
       ["No, it must be the wind. Feel the air!", "ううん、きっと かぜだよ。くうきを かんじて！", "You're right! The air is moving.", "ほんとだ！ くうきが うごいてる。"],
     ]),
     T("Look! Luma gave us something. It's an invitation! What does it say?", "みて！ ルーマが なにか くれたよ。しょうたいじょう だ！ なんて かいて ある？", [
-      ["Follow the echoes to the Theater of Echoes.", "こだまを たどって、こだまの げきじょうへ。", "The Theater of Echoes! It sounds fun!", "こだまの げきじょう！ たのしそう！"],
+      ["Follow the echoes to the Theater of Echoes.", "こだまを たどって、ひびきの げきじょうへ。", "The Theater of Echoes! It sounds fun!", "ひびきの げきじょう！ たのしそう！"],
       ["It says, follow the echoes!", "「こだまを たどって」って かいて ある！", "Follow the echoes? It sounds fun!", "こだまを たどる？ たのしそう！"],
     ]),
     T("Listen. Hello! Hello! Hello! What do you hear?", "きいて。ハロー！ ハロー！ ハロー！ なにが きこえる？", [
@@ -713,7 +713,7 @@ export const WORLD_25: LessonRolePlay[] = [
       ["Sure! Hello, everyone! Welcome to our riddle show!", "いいよ！ みなさん、こんにちは！ なぞときショーへ ようこそ！", "They're clapping! Let's start.", "はくしゅ してるよ！ はじめよう。"],
       ["Yes! Hi, everyone! Let's have fun!", "うん！ みなさん、こんにちは！ たのしもうね！", "They're clapping! Let's start.", "はくしゅ してるよ！ はじめよう。"],
     ]),
-    T("Here's my riddle. It has keys, but it can't open a door. Ask me a question!", "わたしの なぞなぞ だよ。かぎが あるけど、ドアは あけられない。しつもんして！", [
+    T("Here's my riddle. It has keys, but it can't open a door. Ask me a question!", "わたしの なぞなぞ だよ。かぎ（キー）が あるけど、ドアは あけられない。しつもんして！", [
       ["Is it a piano?", "ピアノ？", "Yes! It's a piano!", "そう！ ピアノ だよ！"],
       ["Is it big?", "おおきい？", "Yes, it's big. It's a piano!", "うん、おおきいよ。ピアノ だよ！"],
     ]),
