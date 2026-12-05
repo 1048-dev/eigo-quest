@@ -11,7 +11,7 @@
       "titleJa": "チク・タク・カチッ！",
       "school": {
         "grade": "中2",
-        "topic": "This machine makes toys.：きかいの はたらきを いう（3単現の ふくしゅう）",
+        "topic": "This machine makes toys.：きかいの はたらきを いう（3にんしょう たんすうの s の ふくしゅう）",
         "grammar": "This machine makes ～. / What does it do?（3単現で きかいの はたらき）",
         "expressions": [
           {
@@ -103,7 +103,7 @@
       "teacherScript": "Hello, everyone! Welcome to a new world. Remember the clink, clank sound? We went over the hill, and look! A big wooden door with gears on it. This is the Gadget Workshop! Let's go inside. Tick, tock, click! Look at all the machines. This machine makes toys. Say it with me. This machine makes toys. Great! What does that machine do? It makes music. ここは からくり工房。きかいが なにを するか、makes で いうよ。 Let's practice. This machine makes cookies. That machine makes bubbles. What does this machine do? It washes socks! Now, phonics. Remake. Reuse. Replay. Redo. Re means again. Make, remake. Use, reuse. Play, replay. When you see re at the start, think: one more time! This machine makes ice cream. Yum! That machine makes paper planes. Now, imagine a machine. What does your machine make? Tell me!",
       "conversation": {
         "scene": "Opening the door of the Gadget Workshop beyond the valley",
-        "sceneJa": "谷の むこう、からくり工房の とびらを あける",
+        "sceneJa": "谷の むこう、からくり こうぼうの とびらを あける",
         "lines": [
           {
             "speaker": "Haru",
@@ -142,7 +142,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ハルと、工房の きかいを みて、This machine makes ～. / What does it do? で はたらきを いいあおう",
+          "goalJa": "ハルと、こうぼうの きかいを みて、This machine makes ～. / What does it do? で はたらきを いいあおう",
           "starterEn": "Look at all these machines! Tick, tock, click! What does this one make?",
           "targetExpressions": [
             "This machine makes ～.",
@@ -759,7 +759,7 @@
       "teacherScript": "Hi, everyone! Look at this tool shelf. There are so many tools! What's this tool? This is a pair of scissors. What's it used for? It's used for cutting paper. Say it with me. It's used for cutting paper. Nice! After used for, we say a word with i n g. Cutting, painting, opening. つかいみちは used for の あとに ing の ことばを つけるよ。 Let's practice. What's this tool? It's a hammer. It's used for hitting nails. What's this? It's a screwdriver. It's used for turning screws. Remember, tools can be dangerous. At home, always ask an adult before you use them. Now, phonics. Retell. Reread. Rewrite. Rebuild. Tell, retell. Read, reread. Write, rewrite. Build, rebuild. Re means again. What's this? It's tape. It's used for sticking things together. Now, look around your room. Find a tool. What's it used for? Tell me!",
       "conversation": {
         "scene": "At the tool shelf in the workshop",
-        "sceneJa": "工房の どうぐだなで",
+        "sceneJa": "こうぼうの どうぐだなで",
         "lines": [
           {
             "speaker": "Birimo",
@@ -798,7 +798,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "リコと、工房の どうぐを ゆびさして、What's this tool? / It's used for ～ing. で つかいみちを せつめいしよう",
+          "goalJa": "リコと、こうぼうの どうぐを ゆびさして、What's this tool? / It's used for ～ing. で つかいみちを せつめいしよう",
           "starterEn": "Look at this tool shelf! Here's a saw. Do you know what it's used for?",
           "targetExpressions": [
             "What's this tool?",
@@ -1317,7 +1317,7 @@
       "titleJa": "どうやって つかうの？",
       "school": {
         "grade": "中2",
-        "topic": "Push this button. Then, turn it.：つかいかたを じゅんばんに せつめいする（命令文 ＋ Then）",
+        "topic": "Push this button. Then, turn it.：つかいかたを じゅんばんに せつめいする（めいれいの いいかた ＋ Then）",
         "grammar": "How do you use it? / Push ～. Then, ～.（てじゅんの 命令文）",
         "expressions": [
           {
@@ -1409,7 +1409,7 @@
       "teacherScript": "Hello, everyone! Look at this machine. It's a gumball machine, but it's a gadget, too. How do you use it? Push this button. Then, turn it. Say it with me. Push this button. Then, turn it. Great! We use then to tell the next step. How do you use it? Pull this lever. Then, a ball comes out! てじゅんを いうときは、まず 動作の ことば、つぎに Then だよ。 Let's practice. How do you use a water bottle? Open the cap. Then, drink. How do you use a flashlight? Push the switch. Then, point it. Now, phonics. Refill. Reopen. Repaint. Restart. The machine is empty. Let's refill it! The game is over. Let's restart! Re means again. Pull the lever again. Another ball! Now, think of a machine at home. How do you use it? Tell me two steps!",
       "conversation": {
         "scene": "Learning how to use a gadget machine in the workshop",
-        "sceneJa": "工房の からくり機械の つかいかたを ならう",
+        "sceneJa": "こうぼうの からくり きかいの つかいかたを ならう",
         "lines": [
           {
             "speaker": "Riko",
@@ -2054,7 +2054,7 @@
       "teacherScript": "Hi, everyone! Today we are fixing a toy robot. Its arm is loose. We need to make this screw tight. Watch me. Turn it to the right. Now you try. Like this? Yes, that's right! Say it with me. Like this? Yes, that's right! Great! When you are not sure, ask. Like this? Is this right? If it's wrong, your friend can say, Not quite. Turn it the other way. わからない ときは Like this? と きけば だいじょうぶ。 Let's practice. Fold the paper like this. Like this? Yes, that's right! Put the gear here. Is this right? Not quite. Put it a little higher. Now, phonics. Recheck. Retry. Refold. Rewind. Rewind the toy and let it go. It stopped? Retry! Re means again. Now, show me how to clap three times. Like this?",
       "conversation": {
         "scene": "Tightening a screw in the workshop",
-        "sceneJa": "工房で、ネジを しめる",
+        "sceneJa": "こうぼうで、ネジを しめる",
         "lines": [
           {
             "speaker": "Haru",
@@ -2701,7 +2701,7 @@
       "teacherScript": "Hello, everyone! It's quiz time! I have a mystery tool in this box. Listen to my hint. It's used for opening cans. What is it? A can opener! Say it with me. It's used for opening cans. A can opener! Wonderful! You can ask questions, too. Is it used for cutting? No, it isn't. Is it used for drawing lines? Yes, it is! It's a ruler. ヒントは used for、しつもんは Is it used for ～? だよ。 Next hint. It's used for sticking paper together. Glue! Next. It's used for painting pictures. A brush! Now, phonics review. Remake. Rewrite. Refill. Rewind. Make it again, remake. Write it again, rewrite. Remember, re means again. Now, it's your turn. Think of a tool and give me a hint. It's used for... Tell me!",
       "conversation": {
         "scene": "A tool guessing quiz in the workshop",
-        "sceneJa": "工房で、どうぐ あてクイズ",
+        "sceneJa": "こうぼうで、どうぐ あてクイズ",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -3376,7 +3376,7 @@
       "teacherScript": "Hi, everyone! Let's make a paper plane today. I'll tell you the steps. First, fold the paper in half. Say it with me. First, fold the paper in half. Great! Then, fold the corners down. Then, fold the wings. Hold it here and throw it gently. Whoosh! さいしょの ステップは First、つぎは Then で いうよ。 Let's practice. How do you make toast? First, put the bread in the toaster. Then, wait. How do you make a cake? First, put eggs and flour in the mixer. Then, push the button. Now, phonics. Opener. Mixer. Heater. Toaster. Open, opener. Mix, mixer. Heat, heater. Toast, toaster. Many tools and machines end in e r. First, turn on the heater. Then, wait. It gets warm! Now, tell me how to wash your hands. First, what? Then, what?",
       "conversation": {
         "scene": "Making paper planes at the workbench",
-        "sceneJa": "工房の さぎょうだいで、かみひこうきを つくる",
+        "sceneJa": "こうぼうの さぎょうだいで、かみひこうきを つくる",
         "lines": [
           {
             "speaker": "Kiko",
@@ -3458,7 +3458,7 @@
               "answers": [
                 {
                   "en": "Then, fold the corners down.",
-                  "ja": "それから、かどを おりさげて。",
+                  "ja": "それから、かどを したに おって。",
                   "reply": {
                     "en": "OK! Now it looks pointy!",
                     "ja": "よし！ さきが とがったよ！"
@@ -3513,11 +3513,11 @@
                   }
                 },
                 {
-                  "en": "Hold it here and push it slowly.",
-                  "ja": "ここを もって、ゆっくり おしだしてね。",
+                  "en": "Hold it here and throw it gently.",
+                  "ja": "ここを もって、そっと なげてね。",
                   "reply": {
-                    "en": "OK! Slowly... It's flying!",
-                    "ja": "よし！ ゆっくり… とんでる！"
+                    "en": "OK! Whoosh! It's flying!",
+                    "ja": "よし！ ビューン！ とんでる！"
                   }
                 }
               ]
@@ -3990,7 +3990,7 @@
           "cutter",
           "scanner"
         ],
-        "tipJa": "erase（けす）は e で おわるので r だけ: eraser。staple → stapler。cut は t を 重ねて cutter、scan は n を 重ねて scanner。"
+        "tipJa": "erase（けす）は e で おわるので r だけ: eraser。staple → stapler。cut は t を かさねて cutter、scan は n を かさねて scanner。"
       },
       "vocab": [
         {
@@ -4260,7 +4260,7 @@
             "kind": "words",
             "lang": "en",
             "say": "Part. One piece of something bigger. An arm is a part of the robot. Part!",
-            "subtitleJa": "part。おおきな ものの ひとつの かけら。うでは ロボットの パーツ。part！",
+            "subtitleJa": "part。おおきな ものの ひとつの ぶぶん。うでは ロボットの パーツ。part！",
             "subtitleEn": "Part. One piece of something bigger. An arm is a part of the robot. Part!",
             "gesture": "point",
             "slide": {
@@ -5929,7 +5929,7 @@
           "elevator",
           "inventor"
         ],
-        "tipJa": "-er と -or の ふりかえり: opener・cutter（er）、elevator・inventor（or）。cutter は t を 重ねる。"
+        "tipJa": "-er と -or の ふりかえり: opener・cutter（er）、elevator・inventor（or）。cutter は t を かさねる。"
       },
       "vocab": [
         {
@@ -5960,7 +5960,7 @@
       "teacherScript": "Hi, everyone! Welcome to the How-To Show! Today, I'll show you how to make a pinwheel. Listen to the four steps. First, cut. Next, fold. Then, glue. Finally, play! Say it with me. First, cut. Next, fold. Then, glue. Finally, play! Great! Now, the long version. First, cut a square. Next, make a cut at each corner. Then, fold them to the center and glue them. Finally, put it on a stick and blow! 4つの ステップを じゅんばんの ことばで いえたら はっぴょう できるよ。 When you finish, say, Thank you for watching! Now, phonics review. Opener. Cutter. Elevator. Inventor. E r, e r, o r, o r. Practice at home first. Then, show your family. Remember to speak slowly and show each step with your hands. Now, it's your turn. Choose something easy, like making a rice ball. Tell me the four steps!",
       "conversation": {
         "scene": "The How-To Show in the workshop",
-        "sceneJa": "工房で、つくりかたの はっぴょうかい",
+        "sceneJa": "こうぼうで、つくりかたの はっぴょうかい",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -6134,7 +6134,7 @@
                   "ja": "これで おわり！ みて くれて ありがとう！",
                   "reply": {
                     "en": "Yes! Everyone loved it!",
-                    "ja": "うん！ みんな だいすき だって！"
+                    "ja": "うん！ みんな とても よろこんでたよ！"
                   }
                 }
               ]
@@ -6540,7 +6540,7 @@
           },
           {
             "en": "Do I have to wear gloves? ― Yes, you do.",
-            "ja": "てぶくろも つけなければ ならない？ ― うん、そうだよ。"
+            "ja": "てぶくろを つけなければ ならない？ ― うん、そうだよ。"
           }
         ],
         "testPoints": [
@@ -6619,12 +6619,12 @@
       "teacherScript": "Hello, everyone! Before we use the big machines, we have a safety class. Listen carefully. You have to wear goggles. Say it with me. You have to wear goggles. Great! Goggles keep your eyes safe. You have to wear gloves, too. You have to tie back long hair. Do I have to wear gloves? Yes, you do. have to は「〜しなければ ならない」。きまりを いう ときに つかうよ。 Remember, at home you have to ask an adult before you use tools. Let's practice. At the pool, you have to wear a swim cap. In the library, you have to be quiet. Now, phonics. Wrench. Wrist. Knob. Knot. The w in w r is silent. The k in k n is silent, too. Wrench, knob. Now, tell me. What do you have to do at school?",
       "conversation": {
         "scene": "A safety class in the workshop",
-        "sceneJa": "工房の あんぜん講習",
+        "sceneJa": "こうぼうの あんぜん こうしゅう",
         "lines": [
           {
             "speaker": "Ms. Emma",
             "en": "Today, I'm the workshop master. Welcome to the safety class!",
-            "ja": "きょうは わたしが 工房の おやかた。あんぜん講習へ ようこそ！"
+            "ja": "きょうは わたしが こうぼうの おやかた。あんぜん こうしゅうへ ようこそ！"
           },
           {
             "speaker": "Ms. Emma",
@@ -6658,7 +6658,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "リコと、工房の あんぜんの きまりを You have to ～. で つたえよう。Do I have to ～? と きかれたら Yes, you do. で こたえよう",
+          "goalJa": "リコと、こうぼうの あんぜんの きまりを You have to ～. で つたえよう。Do I have to ～? と きかれたら Yes, you do. で こたえよう",
           "starterEn": "Let's pretend I'm new here. What do I have to do first?",
           "targetExpressions": [
             "You have to wear goggles.",
@@ -6811,7 +6811,7 @@
             "kind": "greet",
             "lang": "en",
             "say": "Hello, young inventors! Welcome back to the Gadget Workshop. Today, I'm the workshop master. Welcome to our safety class!",
-            "subtitleJa": "こんにちは、わかい はつめいかの みんな！ ガジェット こうぼうへ おかえり。きょうは わたしが こうぼうの おやかた。あんぜん こうしゅうへ ようこそ！",
+            "subtitleJa": "こんにちは、わかい はつめいかの みんな！ からくり こうぼうへ おかえり。きょうは わたしが こうぼうの おやかた。あんぜん こうしゅうへ ようこそ！",
             "subtitleEn": "Hello, young inventors! Welcome back to the Gadget Workshop. Today, I'm the workshop master. Welcome to our safety class!",
             "gesture": "wave",
             "slide": {
@@ -7066,7 +7066,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Do I have to wear gloves? Yes, you do.",
-            "subtitleJa": "「てぶくろも つけなければ ならない？ ― うん、そうだよ。」",
+            "subtitleJa": "「てぶくろを つけなければ ならない？ ― うん、そうだよ。」",
             "subtitleEn": "Do I have to wear gloves? Yes, you do.",
             "gesture": "nod",
             "slide": {
@@ -7183,7 +7183,7 @@
           },
           {
             "en": "You must not run in the workshop.",
-            "ja": "工房の なかを はしっては いけないよ。"
+            "ja": "こうぼうの なかを はしっては いけないよ。"
           }
         ],
         "testPoints": [
@@ -7296,7 +7296,7 @@
           {
             "speaker": "Riko",
             "en": "And we must not run in the workshop. Walk, Birimo!",
-            "ja": "それに 工房の なかを はしっては いけないよ。あるいてね、ビリモ！"
+            "ja": "それに こうぼうの なかを はしっては いけないよ。あるいてね、ビリモ！"
           }
         ],
         "aiTask": {
@@ -7374,8 +7374,8 @@
                   }
                 },
                 {
-                  "en": "Wait until they cool down.",
-                  "ja": "さめるまで まってね。",
+                  "en": "You must wait until they cool down.",
+                  "ja": "さめるまで またなければ いけないよ。",
                   "reply": {
                     "en": "OK! He'll wait.",
                     "ja": "わかった！ まつって。"
@@ -7596,9 +7596,9 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Sound time! M B at the end. Close your lips, mmm. The B is silent. Thumb. Climb. Comb. Plumber.",
-            "subtitleJa": "おとの じかん！ おわりの mb。くちびるを とじて「ンー」。b は よまない。thumb、climb、comb、plumber。",
-            "subtitleEn": "Sound time! M B at the end. Close your lips, mmm. The B is silent. Thumb. Climb. Comb. Plumber.",
+            "say": "Sound time! M B. Close your lips, mmm. The B is silent. Thumb. Climb. Comb. Plumber.",
+            "subtitleJa": "おとの じかん！ mb。くちびるを とじて「ンー」。b は よまない。thumb、climb、comb、plumber。",
+            "subtitleEn": "Sound time! M B. Close your lips, mmm. The B is silent. Thumb. Climb. Comb. Plumber.",
             "gesture": "mime",
             "slide": {
               "title": "Sounds",
@@ -8543,7 +8543,7 @@
       "teacherScript": "Hi, everyone! Haru needs a hammer, but the workshop master has it. How can he ask politely? May I use this hammer? Sure. Here you are. Say it with me. May I use this hammer? Sure. Here you are. Great! May I is very polite. We use it with teachers and adults. If the answer is no, you might hear, Sorry, I'm using it now. You can use it after me. May I ～? は Can I ～? より ていねいな いいかた。 Let's practice. May I sit here? Sure. May I open the window? Of course. May I borrow your eraser? Sorry, I need it now. Always say thank you! Now, phonics. Whistle. Castle. Bristle. Rustle. The t in s t l e is silent. Whis-tle, not whis-t-le. Now, ask me politely. What do you want to borrow?",
       "conversation": {
         "scene": "Borrowing a tool from the workshop master",
-        "sceneJa": "工房の おやかたに どうぐを かりる",
+        "sceneJa": "こうぼうの おやかたに どうぐを かりる",
         "lines": [
           {
             "speaker": "Haru",
@@ -8582,7 +8582,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "リコと、工房の おやかたに May I use ～? と ていねいに きいて、どうぐを かりよう。かりたら Thank you! と いおう",
+          "goalJa": "リコと、こうぼうの おやかたに May I use ～? と ていねいに きいて、どうぐを かりよう。かりたら Thank you! と いおう",
           "starterEn": "Let's pretend I'm the workshop master. These are my tools. Do you need anything?",
           "targetExpressions": [
             "May I use this ～?",
@@ -9096,10 +9096,10 @@
       "world": 19,
       "reviewed": "run9",
       "title": "Workshop Rules Poster",
-      "titleJa": "工房の きまりポスター",
+      "titleJa": "こうぼうの きまりポスター",
       "school": {
         "grade": "中2",
-        "topic": "We must clean up. We have to share tools.：きまりを 3つ かいて ポスターに する（まとめ）",
+        "topic": "We must clean up. We have to share tools.：きまりを 3つ かんがえて ポスターに する（まとめ）",
         "grammar": "We must ～. / We have to ～. / We should ～.（きまりの ポスター）",
         "expressions": [
           {
@@ -9201,12 +9201,12 @@
       "teacherScript": "Hello, everyone! The workshop needs a rules poster. Let's write three rules together. What's important? We must clean up. We have to share tools. Say it with me. We must clean up. We have to share tools. Excellent! Rule number one: We must wear goggles. Rule number two: We have to share tools. Rule number three: We should help each other. Should is softer. It's good advice, not a strict rule. ルールは must や have to、アドバイスは should だよ。 Let's practice. Classroom rules. We must not run in the hallway. We have to raise our hands. We should say good morning. Now, phonics review. Wrench. Knob. Thumb. Guitar. Whistle. Silent letters are quiet, but we still write them. Three rules are easy to remember. Now, make a rule for your home. We must what?",
       "conversation": {
         "scene": "Making a workshop rules poster",
-        "sceneJa": "工房の きまりポスターを つくる",
+        "sceneJa": "こうぼうの きまりポスターを つくる",
         "lines": [
           {
             "speaker": "Ms. Emma",
             "en": "Let's make a rules poster for the workshop. Any ideas?",
-            "ja": "工房の きまりポスターを つくりましょう。なにか アイデアは？"
+            "ja": "こうぼうの きまりポスターを つくりましょう。なにか アイデアは？"
           },
           {
             "speaker": "Riko",
@@ -9240,7 +9240,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "キコと、工房や きょうしつの きまりを We must ～. / We have to ～. / We should ～. で 3つ かんがえよう",
+          "goalJa": "キコと、こうぼうや きょうしつの きまりを We must ～. / We have to ～. / We should ～. で 3つ かんがえよう",
           "starterEn": "Let's make a rules poster for the workshop! What's rule number one?",
           "targetExpressions": [
             "We must ～.",
@@ -9292,10 +9292,10 @@
               "answers": [
                 {
                   "en": "Rule number two: We have to share tools.",
-                  "ja": "きまり その2：どうぐを かしあわなければ ならない。",
+                  "ja": "きまり その2：どうぐは みんなで つかわなければ ならない。",
                   "reply": {
                     "en": "Yes! Sharing is important!",
-                    "ja": "そう！ かしあうのは だいじ！"
+                    "ja": "そう！ みんなで つかうのは だいじ！"
                   }
                 },
                 {
@@ -9439,9 +9439,9 @@
           {
             "kind": "goal",
             "lang": "mix",
-            "say": "Today's goal. Write three rules. We must clean up. We have to share tools. We should help each other. should は したほうが いい.",
-            "subtitleJa": "きょうの ゴール。きまりを 3つ かこう。We must clean up。We have to share tools。We should help each other。should は「したほうが いい」。",
-            "subtitleEn": "Today's goal. Write three rules. We must clean up. We have to share tools. We should help each other.",
+            "say": "Today's goal. Make three rules. We must clean up. We have to share tools. We should help each other. should は したほうが いい.",
+            "subtitleJa": "きょうの ゴール。きまりを 3つ つくろう。We must clean up。We have to share tools。We should help each other。should は「したほうが いい」。",
+            "subtitleEn": "Today's goal. Make three rules. We must clean up. We have to share tools. We should help each other.",
             "gesture": "point",
             "slide": {
               "title": "Goal",
@@ -9761,9 +9761,9 @@
           {
             "kind": "wrap",
             "lang": "mix",
-            "say": "What a great poster! You can write rules with must, have to and should, and read all the silent letters. Next, talk with Kiko! キコちゃん と おはなし してね. Bye-bye!",
-            "subtitleJa": "すてきな ポスター！ must、have to、should で きまりを かけて、よまない もじも ぜんぶ よめたね。このあと キコちゃんと おはなし してね。ばいばい！",
-            "subtitleEn": "What a great poster! You can write rules with must, have to and should, and read all the silent letters. Next, talk with Kiko! Bye-bye!",
+            "say": "What a great poster! You can make rules with must, have to and should, and read all the silent letters. Next, talk with Kiko! キコちゃん と おはなし してね. Bye-bye!",
+            "subtitleJa": "すてきな ポスター！ must、have to、should で きまりが いえて、よまない もじも ぜんぶ よめたね。このあと キコちゃんと おはなし してね。ばいばい！",
+            "subtitleEn": "What a great poster! You can make rules with must, have to and should, and read all the silent letters. Next, talk with Kiko! Bye-bye!",
             "gesture": "clap",
             "slide": {
               "title": "Today's wrap-up",
@@ -10522,7 +10522,7 @@
       "teacherScript": "Hello, everyone! We made a board game in the workshop. Now, let's explain the rules. First, you have to roll the dice. Say it with me. First, you have to roll the dice. Great! Then, you can move your piece. If you land on a duck, pick a question card. You must not look at the cards. Have to, can and must not are perfect for game rules. ルールの せつめいでは have to（しなければ ならない）、can（して いい）、must not（しては いけない）を つかうよ。 Let's practice rock, paper, scissors. First, you have to say the words together. Then, you can show your hand. You must not be late! Now, phonics. Question. Quilt. Quit. Quack. Q u, q u. Quack, quack! Quit? No way! Let's play! Now, tell me the rules of your favorite game. First, you have to what?",
       "conversation": {
         "scene": "Explaining the rules of the board game they made",
-        "sceneJa": "工房で つくった ボードゲームの ルールを せつめいする",
+        "sceneJa": "こうぼうで つくった ボードゲームの ルールを せつめいする",
         "lines": [
           {
             "speaker": "Haru",
@@ -11411,7 +11411,7 @@
             "kind": "words",
             "lang": "mix",
             "say": "Space. One box on the game board. One space, two spaces. space は マス. Space!",
-            "subtitleJa": "space。ゲームばんの ひとつの はこ。1マス、2マス。space は「マス」。space！",
+            "subtitleJa": "space。ゲームばんの ひとつの しかく。1マス、2マス。space は「マス」。space！",
             "subtitleEn": "Space. One box on the game board. One space, two spaces. Space!",
             "gesture": "point",
             "slide": {
@@ -11651,9 +11651,9 @@
           {
             "kind": "repeat",
             "lang": "en",
-            "say": "Your turn! I rolled a four. One, two, three, four. Now tell your friend. It's your turn. You can move... spaces!",
-            "subtitleJa": "あなたの ばん！ わたしは 4が でた。1、2、3、4。こんどは ともだちに いって。It's your turn. You can move… spaces！",
-            "subtitleEn": "Your turn! I rolled a four. One, two, three, four. Now tell your friend. It's your turn. You can move... spaces!",
+            "say": "Your turn! Your friend rolled a four. One, two, three, four. Tell your friend. It's your turn. You can move... spaces!",
+            "subtitleJa": "あなたの ばん！ ともだちは 4が でたよ。1、2、3、4。ともだちに いって。It's your turn. You can move… spaces！",
+            "subtitleEn": "Your turn! Your friend rolled a four. One, two, three, four. Tell your friend. It's your turn. You can move... spaces!",
             "gesture": "open_hands",
             "slide": {
               "title": "Say it!",
@@ -12141,7 +12141,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Here's the point. No shouting. Say, That's not fair, in a calm voice. Then, let's check the rules. If you were wrong, say sorry. If someone says sorry, say, It's OK.",
-            "subtitleJa": "ポイント。どならない。That's not fair と おちついた こえで いう。それから Let's check the rules。まちがえたら ごめんね。ごめんねと いわれたら It's OK。",
+            "subtitleJa": "ポイント。どならない。That's not fair と おちついた こえで いう。それから Let's check the rules。まちがえたら「ごめんね」と いう。「ごめんね」と いわれたら It's OK。",
             "subtitleEn": "Here's the point. No shouting. Say, That's not fair, in a calm voice. Then, let's check the rules. If you were wrong, say sorry. If someone says sorry, say, It's OK.",
             "gesture": "nod",
             "slide": {
@@ -13135,7 +13135,7 @@
       "teacherScript": "Hello, everyone! Look. This is the inventor's gallery. There are many great inventions here. This is an old telephone. The telephone helps people talk. Say it with me. The telephone helps people talk. Great! Helps people means it makes life better for people. The light bulb lights up dark rooms. The wheel helps people carry heavy things. helps people ～ で「ひとの やくに たつ」ことを いうよ。 Let's practice. The refrigerator keeps food cold. The bicycle helps people go far. The camera helps people remember special days. Remember, look with your eyes, not your hands. Now, phonics. House. Cloud. Touch. Young. In house and cloud, o u says ow. In touch and young, o u says uh. Same letters, different sounds! Now, tell me about a great invention. What does it help people do?",
       "conversation": {
         "scene": "In the workshop's invention gallery",
-        "sceneJa": "工房の はつめいひん ギャラリー",
+        "sceneJa": "こうぼうの はつめいひん ギャラリー",
         "lines": [
           {
             "speaker": "Riko",
@@ -13330,7 +13330,7 @@
             "kind": "greet",
             "lang": "en",
             "say": "Hello, little inventors! Welcome back to the Gadget Workshop. Shh, this is a special room. It's the invention gallery. Come on in!",
-            "subtitleJa": "こんにちは、ちいさな はつめいかさん！ からくり工房へ おかえり。しーっ、ここは とくべつな へや。はつめいの ギャラリーだよ。さあ どうぞ！",
+            "subtitleJa": "こんにちは、ちいさな はつめいかさん！ からくり こうぼうへ おかえり。しーっ、ここは とくべつな へや。はつめいの ギャラリーだよ。さあ どうぞ！",
             "subtitleEn": "Hello, little inventors! Welcome back to the Gadget Workshop. Shh, this is a special room. It's the invention gallery. Come on in!",
             "gesture": "wave",
             "slide": {
@@ -13616,9 +13616,9 @@
           {
             "kind": "repeat",
             "lang": "en",
-            "say": "Your turn! Pick your favorite invention. The bicycle? The camera? The something helps people something. Go!",
+            "say": "Your turn! Pick your favorite invention. The bicycle? The camera? Tell me how it helps people. Go!",
             "subtitleJa": "あなたの ばん！ すきな はつめいを えらんで。じてんしゃ？ カメラ？ The ～ helps people ～. で いってね！",
-            "subtitleEn": "Your turn! Pick your favorite invention. The bicycle? The camera? The something helps people something. Go!",
+            "subtitleEn": "Your turn! Pick your favorite invention. The bicycle? The camera? Tell me how it helps people. Go!",
             "gesture": "open_hands",
             "slide": {
               "title": "Say it!",
@@ -15074,7 +15074,7 @@
       "teacherScript": "Hi, everyone! This is the workshop's recycling corner. There are boxes, bottle caps and old cans. Don't throw them away! We can reuse these boxes. Say it with me. We can reuse these boxes. Great! Reuse means use again. We can remake it into a toy. These bottle caps can be wheels. Remake into means make it into something new. すてる まえに、もう いちど つかえないか かんがえよう。 Let's practice. We can reuse this jar as a pencil case. We can remake old socks into puppets. This paper roll can be a telescope. Reusing things helps the Earth, too. Now, phonics. Though. Dough. Thought. Brought. In though and dough, o u g h says oh. In thought and brought, it says aw. Now, look around your house. What can you reuse? Tell me!",
       "conversation": {
         "scene": "At the workshop's recycling corner",
-        "sceneJa": "工房の リサイクル ざいりょう おきばで",
+        "sceneJa": "こうぼうの リサイクル ざいりょう おきばで",
         "lines": [
           {
             "speaker": "Birimo",
@@ -15721,7 +15721,7 @@
       "teacherScript": "Hello, everyone! Welcome to the Invention Fair! Everyone made an invention from the recycling corner. Let's present them. This is my invention. It's used for watering plants. Say it with me. This is my invention. It's used for watering plants. Excellent! Then, explain how to use it. You can use it by pulling this string. At the end, ask, Any questions? はっぴょうは This is my invention. から はじめて、つかいみちと つかいかたを いおう。 Let's practice. This is my invention. It's used for finding lost socks. You can use it by shaking it. Any questions? Yes! Is it heavy? No, it isn't. It's light. Now, phonics review. House. Touch. Soup. Through. Though. O u and o u g h have many sounds. Thank you for listening! Now, it's your turn. Tell me about your invention!",
       "conversation": {
         "scene": "Presenting inventions at the workshop's Invention Fair",
-        "sceneJa": "工房の はつめいフェアで はっぴょうする",
+        "sceneJa": "こうぼうの はつめいフェアで はっぴょうする",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -16056,9 +16056,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Haru asks, Is it heavy? Kiko says, No, it isn't. It's made of an old bottle, so it's light. Birimo asks, Can it water flowers at my house, too? Of course!",
-            "subtitleJa": "ハルくん「おもいですか？」 キコちゃん「いいえ。ふるい ボトルで できているので、かるいです。」 ビリモ「ぼくの いえの はなにも みずを やれる？」 もちろん！",
-            "subtitleEn": "Haru asks, Is it heavy? Kiko says, No, it isn't. It's made of an old bottle, so it's light. Birimo asks, Can it water flowers at my house, too? Of course!",
+            "say": "Haru asks, Is it heavy? Kiko says, No, it isn't. It's made of an old bottle, so it's light. Birimo asks, Can it water flowers at my house, too? Kiko says, Of course!",
+            "subtitleJa": "ハルくん「おもいですか？」 キコちゃん「いいえ。ふるい ボトルで できているので、かるいです。」 ビリモ「ぼくの いえの はなにも みずを やれる？」 キコちゃん「もちろん！」",
+            "subtitleEn": "Haru asks, Is it heavy? Kiko says, No, it isn't. It's made of an old bottle, so it's light. Birimo asks, Can it water flowers at my house, too? Kiko says, Of course!",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
@@ -16075,7 +16075,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Here's the point. Three steps. Say what it is. Say what it's used for. Say how to use it. Then ask, Any questions?",
-            "subtitleJa": "ポイント。3つの ステップ。なにか いう。なにに つかうか いう。どう つかうか いう。さいごに Any questions? と きこう。",
+            "subtitleJa": "ポイント。3つの ステップ。なんの はつめいか いう。なにに つかうか いう。どう つかうか いう。さいごに Any questions? と きこう。",
             "subtitleEn": "Here's the point. Three steps. Say what it is. Say what it's used for. Say how to use it. Then ask, Any questions?",
             "gesture": "nod",
             "slide": {
@@ -16311,7 +16311,7 @@
       "titleJa": "にぎって、まわして、ひっぱって",
       "school": {
         "grade": "中2",
-        "topic": "Squeeze it. Turn it. Pull it.：からくりの なぞときで てじゅんを ためす（命令文の ふりかえり）",
+        "topic": "Squeeze it. Turn it. Pull it.：からくりの なぞときで てじゅんを ためす（めいれいの いいかたの ふりかえり）",
         "grammar": "Squeeze it. / Turn it. / Pull it. / What should we do next?（てじゅんと そうだん）",
         "expressions": [
           {
@@ -17619,7 +17619,7 @@
       "titleJa": "つくりかたカード",
       "school": {
         "grade": "中2",
-        "topic": "How to make a paper cup: First, ～.：つくりかたを 4ステップで かく（かく まとめ）",
+        "topic": "How to make a paper cup: First, ～.：つくりかたを 4ステップで いう（まとめ）",
         "grammar": "How to make ～: First, ～. Next, ～. Then, ～. Finally, ～.（つくりかたカード）",
         "expressions": [
           {
@@ -17721,7 +17721,7 @@
       "teacherScript": "Hi, everyone! Let's write a how-to card. Then, anyone can make it. Today, it's a paper cup. Start with the title. How to make a paper cup: First, fold it in half. Say it with me. How to make a paper cup: First, fold it in half. Great! Fold a square into a triangle. Next, fold the right corner to the left side. Then, fold the left corner to the right side. Fold the top flaps down. Finally, open the top and pour some water in. Wow, it holds water! カードは How to make ～: の タイトルと、4つの ステップで かくよ。 Let's check. Is each step short? Is the order right? Good writers check twice. Now, phonics review. Reuse. Stapler. Thumb. Quick. Touch. Now, choose something you can make. Tell me the title and step one!",
       "conversation": {
         "scene": "Writing a how-to card",
-        "sceneJa": "つくりかたカードを かく",
+        "sceneJa": "つくりかたカードを つくる",
         "lines": [
           {
             "speaker": "Riko",
@@ -17920,9 +17920,9 @@
           {
             "kind": "greet",
             "lang": "en",
-            "say": "Hello, makers! Today we're writing a how-to card. A card that teaches anyone how to make something. Grab a square piece of paper!",
-            "subtitleJa": "こんにちは、つくる ひとたち！ きょうは つくりかたカードを かくよ。だれにでも つくりかたを おしえる カード。しかくい かみを 1まい よういしてね！",
-            "subtitleEn": "Hello, makers! Today we're writing a how-to card. A card that teaches anyone how to make something. Grab a square piece of paper!",
+            "say": "Hello, makers! Today we're making a how-to card. A card that teaches anyone how to make something. Grab a square piece of paper!",
+            "subtitleJa": "こんにちは、つくる ひとたち！ きょうは つくりかたカードを つくるよ。だれにでも つくりかたを おしえる カード。しかくい かみを 1まい よういしてね！",
+            "subtitleEn": "Hello, makers! Today we're making a how-to card. A card that teaches anyone how to make something. Grab a square piece of paper!",
             "gesture": "wave",
             "slide": {
               "title": "Welcome!",
@@ -17935,9 +17935,9 @@
           {
             "kind": "goal",
             "lang": "mix",
-            "say": "Today's goal. Write a how-to card in four steps. First, next, then, finally. finally は さいごに.",
-            "subtitleJa": "きょうの ゴール。4つの ステップで つくりかたカードを かこう。First、Next、Then、Finally。finally は「さいごに」。",
-            "subtitleEn": "Today's goal. Write a how-to card in four steps. First, next, then, finally.",
+            "say": "Today's goal. Tell how to make something in four steps. First, next, then, finally. finally は さいごに.",
+            "subtitleJa": "きょうの ゴール。4つの ステップで つくりかたを いおう。First、Next、Then、Finally。finally は「さいごに」。",
+            "subtitleEn": "Today's goal. Tell how to make something in four steps. First, next, then, finally.",
             "gesture": "point",
             "slide": {
               "title": "Goal",
@@ -18262,9 +18262,9 @@
           {
             "kind": "wrap",
             "lang": "mix",
-            "say": "Great writing! You can make a how-to card with first, next, then and finally. Next, talk with Birimo! ビリモ と おはなし してね. Bye-bye!",
-            "subtitleJa": "すばらしい カード！ First、Next、Then、Finally で つくりかたカードが かけるね。このあと ビリモと おはなし してね。ばいばい！",
-            "subtitleEn": "Great writing! You can make a how-to card with first, next, then and finally. Next, talk with Birimo! Bye-bye!",
+            "say": "Great job! You can tell how to make something with first, next, then and finally. Next, talk with Birimo! ビリモ と おはなし してね. Bye-bye!",
+            "subtitleJa": "すばらしい！ First、Next、Then、Finally で つくりかたが いえるね。このあと ビリモと おはなし してね。ばいばい！",
+            "subtitleEn": "Great job! You can tell how to make something with first, next, then and finally. Next, talk with Birimo! Bye-bye!",
             "gesture": "clap",
             "slide": {
               "title": "Today's wrap-up",
@@ -18285,10 +18285,10 @@
       "world": 19,
       "reviewed": "run9",
       "title": "Gadget Workshop Review",
-      "titleJa": "からくり工房の ふりかえり",
+      "titleJa": "からくり こうぼうの ふりかえり",
       "school": {
         "grade": "中2",
-        "topic": "have to / must / should / First, Next：工房の さよなら かたづけ（ふりかえり）",
+        "topic": "have to / must / should / First, Next：こうぼうの さよなら かたづけ（ふりかえり）",
         "grammar": "have to / must / should / First, Next, Then, Finally（ワールド19 の ふりかえり）",
         "expressions": [
           {
@@ -18392,7 +18392,7 @@
       "teacherScript": "Hello, everyone! Tomorrow is the big show, so today we clean up the workshop. Let's review everything. First, we have to clean up. Next, we should say thank you. Say it with me. First, we have to clean up. Next, we should say thank you. Great! We must put the tools back. You must not leave scissors on the floor. You don't have to carry it alone. I'll help you. Have to and must are rules. Should is advice. Don't have to means it's not necessary. ワールド19 で ならった ことばを ぜんぶ つかって かたづけよう。 Let's review steps, too. First, sweep the floor. Then, wipe the table. Finally, write a thank-you note to the inventor. Now, phonics review. Replay. Mixer. Calculator. Guide. Square. Through. Now, tell me. What do you have to do after school?",
       "conversation": {
         "scene": "Cleaning up the workshop before saying goodbye",
-        "sceneJa": "工房の さよなら かたづけ",
+        "sceneJa": "こうぼうの さよなら かたづけ",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -18427,7 +18427,7 @@
           {
             "speaker": "Riko",
             "en": "Dear Inventor, thank you for your wonderful workshop!",
-            "ja": "はつめいかさんへ。すてきな 工房を ありがとう！"
+            "ja": "はつめいかさんへ。すてきな こうぼうを ありがとう！"
           }
         ],
         "aiTask": {
@@ -18478,7 +18478,7 @@
                   "ja": "どうぐを もとに もどさなければ ならないよ。",
                   "reply": {
                     "en": "Yes! The wrench goes here.",
-                    "ja": "そう！ スパナは ここ。"
+                    "ja": "そう！ レンチは ここ。"
                   }
                 },
                 {
@@ -18608,7 +18608,7 @@
             "kind": "greet",
             "lang": "en",
             "say": "Hi, everyone. Our time at the Gadget Workshop is almost over. Let's make it sparkle. Clean-up time!",
-            "subtitleJa": "やあ、みんな。からくり工房での じかんも もうすぐ おしまい。ピカピカに しよう。おかたづけの じかん！",
+            "subtitleJa": "やあ、みんな。からくり こうぼうでの じかんも もうすぐ おしまい。ピカピカに しよう。おかたづけの じかん！",
             "subtitleEn": "Hi, everyone. Our time at the Gadget Workshop is almost over. Let's make it sparkle. Clean-up time!",
             "gesture": "wave",
             "slide": {
@@ -18974,7 +18974,7 @@
       "titleJa": "ワールド19 グランドレビュー",
       "school": {
         "grade": "中2",
-        "topic": "We made a dream machine together!：工房の ひろばで はつめいショー（ワールド19 の まとめ）",
+        "topic": "We made a dream machine together!：こうぼうの ひろばで はつめいショー（ワールド19 の まとめ）",
         "grammar": "ワールド19 の まとめ（It's used for ～ing.・by ～ing・have to / must / should・First, Next, Then, Finally）",
         "expressions": [
           {
@@ -19078,7 +19078,7 @@
       "teacherScript": "Hello, everyone! Welcome to the World 19 Invention Show in the workshop square! The Dream Machine is ready. Let's say our big sentence. We made a dream machine together! Say it with me. We made a dream machine together! Fantastic! In this world, we learned so much. It's used for cutting paper. First, next, then, finally. You have to wear goggles. You must not touch it. You should rest. May I use this? ワールド19 の まとめ。はつめいの ことばで はっぴょうしよう。 Now, present the machine. It's used for making people smile. You can start it by turning this handle. Phonics review. Remake. Inventor. Whistle. Question. Young. Thought. Thank you, everyone. You did an amazing job! You were great inventors, and great friends, too. Now, squeeze, turn, pull, and listen. The machine is playing festival music!",
       "conversation": {
         "scene": "The World 19 invention show in the workshop square",
-        "sceneJa": "工房の ひろばで、ワールド19 はつめいショー",
+        "sceneJa": "こうぼうの ひろばで、ワールド19 はつめいショー",
         "lines": [
           {
             "speaker": "Ms. Emma",

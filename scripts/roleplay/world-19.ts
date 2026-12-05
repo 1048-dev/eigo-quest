@@ -136,7 +136,7 @@ export const WORLD_19: LessonRolePlay[] = [
       ["First, fold it in half like a book.", "まず、ほんみたいに はんぶんに おって。", "Like a book! Done!", "ほん みたいに！ できた！"],
     ]),
     T("What do I do next?", "つぎは どう するの？", [
-      ["Then, fold the corners down.", "それから、かどを おりさげて。", "OK! Now it looks pointy!", "よし！ さきが とがったよ！"],
+      ["Then, fold the corners down.", "それから、かどを したに おって。", "OK! Now it looks pointy!", "よし！ さきが とがったよ！"],
       ["Next, fold the corners to the middle.", "つぎに、かどを まんなかに むけて おって。", "OK! Now it has a point!", "よし！ さきが とがったね！"],
     ]),
     T("Then, I fold the wings. Like this?", "それから、はねを おるね。こんな かんじ？", [
@@ -145,7 +145,7 @@ export const WORLD_19: LessonRolePlay[] = [
     ]),
     T("How do I throw it?", "どうやって なげるの？", [
       ["Throw it gently.", "やさしく なげてね。", "OK! Gently... It's flying!", "よし！ やさしく… とんでる！"],
-      ["Hold it here and push it slowly.", "ここを もって、ゆっくり おしだしてね。", "OK! Slowly... It's flying!", "よし！ ゆっくり… とんでる！"],
+      ["Hold it here and throw it gently.", "ここを もって、そっと なげてね。", "OK! Whoosh! It's flying!", "よし！ ビューン！ とんでる！"],
     ]),
     T("It flew to the window! Let's make one more. What color paper do you want?", "まどまで とんだよ！ もう 1つ つくろう。なにいろの かみが いい？", [
       ["Red, please! Let's race!", "あかが いい！ きょうそう しよう！", "Here's a red one!", "はい、あかい かみ！"],
@@ -242,7 +242,7 @@ export const WORLD_19: LessonRolePlay[] = [
     ]),
     T("That was a great show! What do you say at the end?", "すてきな はっぴょう だったね！ さいごに なんて いう？", [
       ["Thank you for watching!", "みて くれて ありがとう！", "Listen! Everyone is clapping!", "きいて！ みんな はくしゅ してるよ！"],
-      ["That's all! Thank you for watching!", "これで おわり！ みて くれて ありがとう！", "Yes! Everyone loved it!", "うん！ みんな だいすき だって！"],
+      ["That's all! Thank you for watching!", "これで おわり！ みて くれて ありがとう！", "Yes! Everyone loved it!", "うん！ みんな とても よろこんでたよ！"],
     ]),
     T("Next, it's my turn! I'll show you how to make a pinwheel. Are you ready?", "つぎは わたしの ばん！ かざぐるまの つくりかたを みせるね。じゅんびは いい？", [
       ["Yes! I'm ready!", "うん！ じゅんび できた！", "Great! Let's start!", "よし！ はじめよう！"],
@@ -284,7 +284,7 @@ export const WORLD_19: LessonRolePlay[] = [
     ]),
     T("Now he wants to use the hot parts. When can he use them?", "こんどは あつい パーツを つかいたいって。いつ つかえるの？", [
       ["You must wait.", "まって いなくちゃ いけないよ。", "OK! Let's wait together!", "わかった！ いっしょに まとう！"],
-      ["Wait until they cool down.", "さめるまで まってね。", "OK! He'll wait.", "わかった！ まつって。"],
+      ["You must wait until they cool down.", "さめるまで またなければ いけないよ。", "OK! He'll wait.", "わかった！ まつって。"],
     ]),
     T("Look at this sign. It says, Danger! Hot! What must we do?", "この かんばんを みて。きけん！ あつい！って かいて あるよ。どう しなきゃ いけない？", [
       ["We must not touch it.", "さわっては いけないね。", "Right! Hands away!", "そうだね！ てを はなして！"],
@@ -350,7 +350,7 @@ export const WORLD_19: LessonRolePlay[] = [
       ["Rule number one: We must 〇〇.", "きまり その1：〇〇 しなければ ならない。", "Good idea! I'll write it down!", "いい かんがえ！ かいて おくね！"],
     ]),
     T("What's rule number two?", "きまり その2は？", [
-      ["Rule number two: We have to share tools.", "きまり その2：どうぐを かしあわなければ ならない。", "Yes! Sharing is important!", "そう！ かしあうのは だいじ！"],
+      ["Rule number two: We have to share tools.", "きまり その2：どうぐは みんなで つかわなければ ならない。", "Yes! Sharing is important!", "そう！ みんなで つかうのは だいじ！"],
       ["Rule number two: We have to be quiet.", "きまり その2：しずかに しなければ ならない。", "Yes! Then we can think!", "そう！ そうすれば よく かんがえられるね！"],
     ]),
     T("And rule number three?", "じゃあ、きまり その3は？", [
@@ -688,7 +688,7 @@ export const WORLD_19: LessonRolePlay[] = [
       ["First, we have to pick up the paper.", "まず、かみを ひろわなきゃ いけないね。", "OK! There's paper everywhere!", "よし！ かみが あちこちに ある！"],
     ]),
     T("What about the tools?", "どうぐは どう する？", [
-      ["We must put the tools back.", "どうぐを もとに もどさなければ ならないよ。", "Yes! The wrench goes here.", "そう！ スパナは ここ。"],
+      ["We must put the tools back.", "どうぐを もとに もどさなければ ならないよ。", "Yes! The wrench goes here.", "そう！ レンチは ここ。"],
       ["We must put them on the shelf.", "たなに おかなければ ならないよ。", "Yes! Back on the shelf!", "そう！ たなに もどそう！"],
     ]),
     T("This box is heavy. I can't carry it!", "この はこ、おもい。はこべないよ！", [
