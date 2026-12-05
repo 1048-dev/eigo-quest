@@ -80,7 +80,8 @@ export function personWhy(q: PersonQuestion): string {
     or: "-or は act・edit・narrate の ような t の おとで おわる ことばに おおい「〜する 人」の おわり。",
     ist: "-ist は art・cartoon・guitar の ような もの・ぶんやの ことばに つけて「それを する 人」に する おわり。",
   };
-  const e = q.base.endsWith("e") ? `${q.base} の おわりの e は とってから つけるよ。` : "";
+  // レッスンの コツと おなじ: er は「e で おわって いるから r だけ」、or・ist は「e を とって」
+  const e = !q.base.endsWith("e") ? "" : q.kind === "er" ? `${q.base} は もう e で おわって いるから、r だけ つけるよ。` : `${q.base} の おわりの e は とってから つけるよ。`;
   return `${q.base}（${q.baseMeaning}）→ ${q.answer}（${q.meaning}）。${tail[q.kind]}${e}`;
 }
 
@@ -178,7 +179,7 @@ export function schwaStressBlank(word: string): SchwaStressQuestion | null {
 }
 
 export function schwaStressWhy(word: string, q: SchwaStressQuestion): string {
-  return `${word} は ${q.stressed} と、大きい もじの ところを つよく よむ。つよく ない ところの ぼいんは、あいまいな「ア」（ə）に なりやすい。おとは「ア」でも つづりは ${q.answer} だよ。`;
+  return `${word} は ${q.stressed} と、大きい もじの ところを つよく よむ。つよく ない ところの a・i・u・e・o は、よわい「ア」に なりやすい。おとは「ア」でも つづりは ${q.answer} だよ。`;
 }
 
 // ---------------------------------------------------------------------------
@@ -237,7 +238,7 @@ export function adjOf(word: string): AdjQuestion | null {
 export function adjWhy(q: AdjQuestion): string {
   const tail: Record<AdjTrap, string> = {
     "drop-e": `${q.base} の おわりの e は とってから つけるよ。`,
-    "y-to-i": "しいん ＋ y で おわる ことばは y を i に かえて つけるよ。",
+    "y-to-i": "y の まえが a・i・u・e・o では ない ときは、y を i に かえて つけるよ。",
     "ous-not-us": "おとは「アス」でも つづりは o・u・s の 3もじ。",
     "al-not-le": "おとは「アル」でも つづりは a・l だよ（le では ない）。",
   };

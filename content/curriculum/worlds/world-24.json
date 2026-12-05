@@ -3292,8 +3292,8 @@
             "core": true
           },
           {
-            "en": "Yes, I have. I saw it ten years ago.",
-            "ja": "うん、あるよ。10ねん まえに みたの。"
+            "en": "Yes, I have. I saw it two years ago.",
+            "ja": "うん、あるよ。2ねん まえに みたの。"
           },
           {
             "en": "No, I haven't. I want to see it!",
@@ -3375,7 +3375,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Hello, everyone! We're on the Cloud Express now. Today, we'll learn how to ask about experiences. An experience is something you did in your life. Have you ever seen a rainbow? Have you ever seen a shooting star? Have you ever means, at any time in your life. Today's question is, Have you ever seen a rainbow train? Say it with me. Have you ever seen a rainbow train? Wonderful! The answer is, Yes, I have. Or no, I haven't. Look, there's a magazine in the seat pocket. Let's read it. \"The Rainbow Train runs only once a month. It has seven cars, and each car is a different color. Many people want to see it, but only a few people have seen it. Some people say it brings good luck.\" How often does it run? Once a month. How many cars does it have? Seven. After you say Yes, I have, tell us more. Yes, I have. I saw it ten years ago. Now, phonics. Seen. Been. Done. Gone. See, saw, seen. Be, was, been. Do, did, done. Go, went, gone. After have, use seen. Keep your eyes on the window!",
+      "teacherScript": "Hello, everyone! We're on the Cloud Express now. Today, we'll learn how to ask about experiences. An experience is something you did in your life. Have you ever seen a rainbow? Have you ever seen a shooting star? Have you ever means, at any time in your life. Today's question is, Have you ever seen a rainbow train? Say it with me. Have you ever seen a rainbow train? Wonderful! The answer is, Yes, I have. Or no, I haven't. Look, there's a magazine in the seat pocket. Let's read it. \"The Rainbow Train runs only once a month. It has seven cars, and each car is a different color. Many people want to see it, but only a few people have seen it. Some people say it brings good luck.\" How often does it run? Once a month. How many cars does it have? Seven. After you say Yes, I have, tell us more. Yes, I have. I saw it two years ago. Now, phonics. Seen. Been. Done. Gone. See, saw, seen. Be, was, been. Do, did, done. Go, went, gone. After have, use seen. Keep your eyes on the window!",
       "conversation": {
         "scene": "The friends talk about the Rainbow Train",
         "sceneJa": "にじいろの れっしゃの はなしを する",
@@ -3397,8 +3397,8 @@
           },
           {
             "speaker": "Ms. Emma",
-            "en": "Yes, I have! I saw it ten years ago. It was beautiful.",
-            "ja": "ええ、あるわ！10ねん まえに みたの。とても きれいだったわ。"
+            "en": "Yes, I have! I saw it two years ago. It was beautiful.",
+            "ja": "ええ、あるわ！2ねん まえに みたの。とても きれいだったわ。"
           },
           {
             "speaker": "Riko",
@@ -3416,7 +3416,7 @@
           "starterEn": "Look at this magazine! The Rainbow Train runs only once a month. Ask me something about it!",
           "targetExpressions": [
             "Have you ever seen a rainbow train?",
-            "Yes, I have. I saw it ten years ago.",
+            "Yes, I have. I saw it two years ago.",
             "No, I haven't. I want to see it!"
           ]
         },
@@ -3462,11 +3462,11 @@
                   }
                 },
                 {
-                  "en": "Yes, I have. I saw it ten years ago.",
-                  "ja": "うん、あるよ。10ねん まえに みたの。",
+                  "en": "Yes, I have. I saw it two years ago.",
+                  "ja": "うん、あるよ。2ねん まえに みたの。",
                   "reply": {
-                    "en": "Ten years ago? Wow, that's a long time ago!",
-                    "ja": "10ねん まえ？ わあ、ずっと まえ だね！"
+                    "en": "Two years ago? Wow, lucky you!",
+                    "ja": "2ねん まえ？ わあ、いいなあ！"
                   }
                 }
               ]
@@ -3561,7 +3561,7 @@
       "recap": {
         "highlightsJa": [
           "Have you ever seen a rainbow train?",
-          "Yes, I have. I saw it ten years ago. / No, I haven't. I want to see it!",
+          "Yes, I have. I saw it two years ago. / No, I haven't. I want to see it!",
           "seen・been・done・gone"
         ]
       },
@@ -3594,7 +3594,7 @@
               "title": "Goal",
               "items": [
                 "Have you ever seen a rainbow train?",
-                "Yes, I have. I saw it ten years ago.",
+                "Yes, I have. I saw it two years ago.",
                 "No, I haven't. I want to see it!"
               ],
               "emoji": "🎯"
@@ -3683,14 +3683,14 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "I say, Yes, I have! I saw it ten years ago. Then Riko shouts, Look out the window! Seven colors! Kiko says, Now we've seen it, too!",
-            "subtitleJa": "わたし「ええ、あるわ！ 10ねん まえに みたの。」 すると リコちゃんが さけぶ。「まどの そとを みて！ 7しょく！」 キコちゃん「これで わたしたちも みた ことが あるね！」",
-            "subtitleEn": "I say, Yes, I have! I saw it ten years ago. Then Riko shouts, Look out the window! Seven colors! Kiko says, Now we've seen it, too!",
+            "say": "I say, Yes, I have! I saw it two years ago. Then Riko shouts, Look out the window! Seven colors! Kiko says, Now we've seen it, too!",
+            "subtitleJa": "わたし「ええ、あるわ！ 2ねん まえに みたの。」 すると リコちゃんが さけぶ。「まどの そとを みて！ 7しょく！」 キコちゃん「これで わたしたちも みた ことが あるね！」",
+            "subtitleEn": "I say, Yes, I have! I saw it two years ago. Then Riko shouts, Look out the window! Seven colors! Kiko says, Now we've seen it, too!",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
               "items": [
-                "Yes, I have! I saw it ten years ago. It was beautiful.",
+                "Yes, I have! I saw it two years ago. It was beautiful.",
                 "It's the Rainbow Train! Now we've seen it, too!"
               ],
               "emoji": "🌈"
@@ -3823,14 +3823,14 @@
           {
             "kind": "repeat",
             "lang": "en",
-            "say": "Yes, I have. I saw it ten years ago.",
-            "subtitleJa": "「うん、あるよ。10ねん まえに みたの。」",
-            "subtitleEn": "Yes, I have. I saw it ten years ago.",
+            "say": "Yes, I have. I saw it two years ago.",
+            "subtitleJa": "「うん、あるよ。2ねん まえに みたの。」",
+            "subtitleEn": "Yes, I have. I saw it two years ago.",
             "gesture": "nod",
             "slide": {
               "title": "Say it!",
               "items": [
-                "Yes, I have. I saw it ten years ago."
+                "Yes, I have. I saw it two years ago."
               ],
               "emoji": "🎤"
             },
@@ -3862,7 +3862,7 @@
             "slide": {
               "title": "Say it!",
               "items": [
-                "Yes, I have. I saw it ten years ago.",
+                "Yes, I have. I saw it two years ago.",
                 "No, I haven't. I want to see it!"
               ],
               "emoji": "🎤"
@@ -3911,7 +3911,7 @@
               "title": "Today's wrap-up",
               "items": [
                 "Have you ever seen a rainbow train?",
-                "Yes, I have. I saw it ten years ago.",
+                "Yes, I have. I saw it two years ago.",
                 "No, I haven't. I want to see it!"
               ],
               "emoji": "🌟"

@@ -16,6 +16,10 @@
 - 1人の 指摘: L673 seg4「Blue turns green!」（A。きいろを いれた あとの あおい みず として なりたつ）、L674「かたいよ」（A。はなれにくい いみでも つかう）、L676 reply（B）、L671 expressions ja ゆげ（すいじょうき）（B・ならう ことば）、L661「glasses are white」（A）、L662「のんで みても」（B）、L663 きあつけい（B）、L665「No!」（A）、L666「すいり」（B）、L668 expressions ja（B・ならう ことば）、L669「Heavy water」（A）・「ブロックの 4 回目」（A）、L672「Puff out your arms」（A）、L677「どう できる？」（B）、L678「おこめ」（B）、L679 seg3・seg4・seg8（A・B）、L681 コップ／カップ（B）、L682 seg0（B）、L684 seg3（B）、L685「Little, bigger, biggest」（B）、L688 ロールプレイ「test music and plants」（A）、L690 おくじょう（B）、L678 seg9 say の「vowel／consonant」（C。ja は なおした）。
 - `check:data` で かわる `docs/run10/report/data.md` は もとに もどした。
 
+## リードの あとの なおし（コード・のこり）
+- **L678〜L680・L687 star → starry の 解説**: ar は みじかい おとでは ない → 「a・i・u・e・o の もじ 1つの あとに r が 1つで おわるので、さいごの r を かさねて」。ment の「（ment は しいんで はじまるから）」→（m で はじまるから）、「おわりの しいん」→ その もじ（p など）。
+- **クイズの 解説（コード・リード）**: ワールド21〜25 の テンプレートから ぼいん・しいん・英語・接頭辞・以外 を けした（`w21〜w25Phonics.ts`。「y の まえが a・i・u・e・o では ない ときは」「みじかい おとの あとに」「えいご」など）。テスト `tests/final-content-review.test.ts`（L601〜750 × seed 12 で 解説に のこり 0）。
+
 ## BACKLOG
 - **コードの クイズ（`quiz-template`）**: L667 解説「（ment は しいんで はじまるから）」→ とる（3人）。L668・L670・L688 解説「equip の おわりの しいんは かさねずに」→ おわりの p（もじ）は（A+B）。L677・L680 解説「（y は ぼいんの ように はたらくから）」→ とる（3人。juicy・shiny も）。L678・L679・L680・L687 解説「star は みじかい ぼいん ＋ しいん 1つ」→ star の ar は みじかい ぼいん では ない（まちがい）＋ ぼいん・しいん → 「a・i・u・e・o の もじ 1つと ほかの もじ 1つで おわる みじかい ことば なので、さいごの もじを かさねて」（3人・客観）。
 - **ロールプレイの チェック（コード）**: ワールド21・22 の `partner-third-person`（This is Kiko）・`targetVariants`（Me too! / Really?）は まだ。ワールド23 では それに あたる なおしは なかった。

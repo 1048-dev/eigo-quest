@@ -72,7 +72,7 @@ export function nessDisplay(q: NessQuestion): string {
 }
 
 export function nessWhy(q: NessQuestion): string {
-  const y = q.yToI ? `${q.base} の ように しいん ＋ y で おわる ことばは、y を i に かえて ness（${q.base}ness では ない）。` : "";
+  const y = q.yToI ? `${q.base} の ように y の まえが a・i・u・e・o では ない ことばは、y を i に かえて ness（${q.base}ness では ない）。` : "";
   return `${q.base}（${q.baseMeaning}）に ness を つけると ${q.answer}（${q.meaning}）。ness は ようすの ことばを「〜さ」の なまえの ことばに する。${q.ly} は「〜に」と ようすを くわしく する ことば、${q.er} は「もっと 〜」の ことば。${y}`;
 }
 
@@ -130,7 +130,7 @@ export function iveWhy(q: IveQuestion): string {
     change: `${q.base} → ${q.answer} と、おわりの つづりが かわる なかま（explode → explosive・describe → descriptive・defend → defensive）。`,
     ative: `${q.answer} は ive では なく ative に なる なかま（talk → talkative・imagine → imaginative）。`,
   };
-  return `${q.base}（${q.baseMeaning}）→ ${q.answer}（${q.meaning}）。ive を つけると「〜する せいしつの」の ようすの ことばに なる。英語の ことばは v で おわらないので、さいごの e を わすれずに。${tail[q.trap]}`;
+  return `${q.base}（${q.baseMeaning}）→ ${q.answer}（${q.meaning}）。ive を つけると「〜する せいしつの」の ようすの ことばに なる。えいごの ことばは v で おわらないので、さいごの e を わすれずに。${tail[q.trap]}`;
 }
 
 // ---------------------------------------------------------------------------
@@ -230,7 +230,7 @@ export function synOf(word: string, focus: readonly string[]): SynQuestion | nul
 }
 
 export function synWhy(q: SynQuestion): string {
-  return `${q.word}（${q.meaning}）は ${q.answer} と にた いみ。${q.note ?? ""}おなじ ことばを くりかえさず、にた ことばを つかうと せつめいが ゆたかに なるよ。`;
+  return `${q.word}（${q.meaning}）は ${q.answer} と にた いみ。${q.note ? `${q.note} ` : ""}おなじ ことばを くりかえさず、にた ことばを つかうと せつめいが ゆたかに なるよ。`;
 }
 
 // ---------------------------------------------------------------------------

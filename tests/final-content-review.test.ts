@@ -183,3 +183,59 @@ describe("FINAL 3（ワールド16〜20）: 3年生の ことば・クイズの 
     expect(meaningClash("🌳", "🌲")).not.toBeNull();
   });
 });
+
+describe("FINAL 3: ワールド21〜25（L601〜750・4年生）", () => {
+  it("クイズの 解説に ぼいん・しいん・英語・接頭辞・以外 を つかわない（seed 12 こ）", async () => {
+    const { buildLessonFlow } = await import("@/lib/curriculum/questions");
+    const bad = new Set<string>();
+    for (let n = 601; n <= 750; n++) {
+      const lesson = getLesson(n)!;
+      for (let s = 0; s < 12; s++) {
+        for (const step of buildLessonFlow(lesson, n * 100 + s)) {
+          if (step.kind !== "quiz") continue;
+          for (const q of step.questions) if (/ぼいん|しいん|母音|子音|英語|接頭辞|以外/.test(q.explanationJa ?? "")) bad.add(`L${n}: ${q.explanationJa}`);
+        }
+      }
+    }
+    expect([...bad]).toEqual([]);
+  });
+
+  it("解説の テンプレート（ment・y・person）", async () => {
+    const { mentWhy, yAdjWhy } = await import("@/lib/curriculum/w23Phonics");
+    const { personWhy } = await import("@/lib/curriculum/w22Phonics");
+    // base が ない ment の ことば でも おちない（ほかの わなの 文も つくる ため）
+    expect(() => mentWhy({ base: null, answer: "moment", meaning: "しゅんかん", trap: "weak-ment" } as never)).not.toThrow();
+    expect(mentWhy({ base: "ship", baseMeaning: "おくる", answer: "shipment", meaning: "はっそう", trap: "no-double" } as never)).toContain("おわりの p は かさねずに");
+    const star = yAdjWhy({ base: "star", baseMeaning: "ほし", answer: "starry", meaning: "ほしの いっぱいの", trap: "double" } as never);
+    expect(star).toContain("さいごの r を かさねて");
+    expect(star).not.toContain("みじかい");
+    // レッスンの コツ（write は e で おわって いるから r だけ）と おなじ
+    expect(personWhy({ kind: "er", base: "write", answer: "writer", baseMeaning: "かく", meaning: "さっか" } as never)).toContain("r だけ");
+    expect(personWhy({ kind: "or", base: "create", answer: "creator", baseMeaning: "つくる", meaning: "つくりて" } as never)).toContain("e は とってから");
+  });
+
+  it("L626 emoji・L627 face は 絵で えらばない（えらびが ぜんぶ かおの 絵に なる）", () => {
+    for (const [n, en] of [[626, "emoji"], [627, "face"]] as const) {
+      expect(getLesson(n)!.vocab.find((v) => v.en === en)?.abstract).toBe(true);
+    }
+  });
+
+  it("🦸 と 🦹 は にて いる 絵", async () => {
+    const { emojiKey } = await import("@/lib/curriculum/choiceMeaning");
+    expect(emojiKey("🦸")).toBe(emojiKey("🦹"));
+  });
+
+  it("かいわの チェック: でんわの「This is Kiko.」は 3人称では ない・「Me too! / Really?」は 2つの 目標", async () => {
+    const { selfIntro } = await import("@/lib/conversation/simulate");
+    const { targetVariants } = await import("@/lib/conversation/engine");
+    expect("Hi! This is Kiko. May I speak to Riko?".replace(selfIntro("Kiko"), "")).not.toMatch(/\bKiko\b/);
+    expect("Hi, it's Kiko!".replace(selfIntro("Kiko"), "")).not.toMatch(/\bKiko\b/);
+    expect("Kiko is here.".replace(selfIntro("Kiko"), "")).toMatch(/\bKiko\b/);
+    expect(targetVariants("Me too! / Really?")).toEqual(["Me too!", "Really?"]);
+    expect(targetVariants("behind / next to / between the box")).toEqual(["behind the box", "next to the box", "between the box"]);
+  });
+
+  it("L696: 4年生の こどもが「10ねん まえに みた」とは いわない", () => {
+    expect(JSON.stringify(getLesson(696))).not.toMatch(/ten years ago|10ねん まえ/);
+  });
+});

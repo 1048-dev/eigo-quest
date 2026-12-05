@@ -20,6 +20,10 @@
 - 1人の 指摘（このみ・ゆれ）: L725 みずの たまり（B）、L730 guess の やく（B）、L736・L738 say の「vowels」（B。ja だけ なおした ワールド24 と おなじ）、L738 closing ja（B）、L743「Watch!」（C）、L746 ロールプレイ「It was asleep」（B）、L747 だめ（B）、L737 seg17 の くぎり（C）。
 - `check:data` で かわる `docs/run10/report/data.md` は もとに もどした。`exports/teacher/0740`・`tmp-teacher/L731-740.json` に「read your riddle」が のこる（つくりなおしの ファイル・さわって いない）。
 
+## リードの あとの なおし（コード・のこり）
+- **L736・L737 の 解説**: にた ことばの れい（I'm scared. ＝ I'm afraid.）と つぎの 文の あいだに スペース（「afraid.おなじ」→「afraid. おなじ」）。
+- **クイズの 解説（コード・リード）**: ワールド21〜25 の テンプレートから ぼいん・しいん・英語・接頭辞・以外 を けした（`w21〜w25Phonics.ts`。「y の まえが a・i・u・e・o では ない ときは」「みじかい おとの あとに」「えいご」など）。テスト `tests/final-content-review.test.ts`（L601〜750 × seed 12 で 解説に のこり 0）。
+
 ## BACKLOG
 - **コードの クイズ（`quiz-template`）**: L726〜L730 解説「英語の ことばは v で おわらないので」→ えいご（英 は 4年・3人・客観）。L722・L748 解説「happy の ように しいん ＋ y で おわる ことばは」→ y の まえが a・i・u・e・o で ない（3人・客観）。L736・L737 解説「I'm afraid.おなじ ことばを…」「end at five.おなじ」→ れいと 文の あいだに スペース（A+B）。
 - **ロールプレイの チェック（コード）**: ワールド21・22 の `partner-third-person`・`targetVariants` は まだ。ワールド25 では sim に はじかれた なおしは なかった。

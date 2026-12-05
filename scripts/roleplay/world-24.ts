@@ -139,7 +139,7 @@ export const WORLD_24: LessonRolePlay[] = [
     ]),
     T("What about you? Have you ever seen a rainbow train?", "きみは どう？ にじいろの れっしゃを みた ことが ある？", [
       ["No, I haven't. I want to see it!", "ううん、ない。みて みたい！", "Me too! Let's watch out the window!", "ぼくも！ まどの そとを みて いよう！"],
-      ["Yes, I have. I saw it ten years ago.", "うん、あるよ。10ねん まえに みたの。", "Ten years ago? Wow, that's a long time ago!", "10ねん まえ？ わあ、ずっと まえ だね！"],
+      ["Yes, I have. I saw it two years ago.", "うん、あるよ。2ねん まえに みたの。", "Two years ago? Wow, lucky you!", "2ねん まえ？ わあ、いいなあ！"],
     ]),
     T("Have you ever seen Mount Fuji?", "ふじさんを みた ことは ある？", [
       ["Yes, I have! I saw it last summer.", "うん、あるよ！ この まえの なつに みたの。", "Last summer! How lucky!", "この まえの なつ！ ラッキー だね！"],

@@ -66,6 +66,7 @@ const LOOKALIKE_GROUPS: readonly (readonly string[])[] = [
   ["🧪", "🔬"],
   ["🍨", "🍦"],
   ["🍳", "👩‍🍳", "🧑‍🍳", "👨‍🍳"],
+  ["🦸", "🦹"], // ヒーロー と わるもの（L638。マントの 人で ほぼ おなじ 絵）
 ];
 const LOOKALIKE = new Map<string, string>();
 LOOKALIKE_GROUPS.forEach((g) => g.forEach((e) => LOOKALIKE.set(e, g[0])));

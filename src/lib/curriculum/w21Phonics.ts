@@ -53,7 +53,7 @@ export function disOf(word: string): DisQuestion | null {
 }
 
 export function disWhy(q: DisQuestion): string {
-  return `${q.base}（${q.baseMeaning}）の まえに dis を つけると「はんたい・〜しない」の いみに なる。${q.answer}（${q.meaning}）。dis は ことばの パーツ（接頭辞）だよ。`;
+  return `${q.base}（${q.baseMeaning}）の まえに dis を つけると「はんたい・〜しない」の いみに なる。${q.answer}（${q.meaning}）。dis は ことばの まえに つく パーツだよ。`;
 }
 
 // ---------------------------------------------------------------------------
@@ -227,8 +227,8 @@ export function suffixWhy(q: SuffixQuestion): string {
   const tail: Record<SuffixTrap, string> = {
     "drop-e": "ment の まえの e は とらずに のこすよ。",
     "keep-ee": "ee は そのまま のこすよ。",
-    "keep-y": "ぼいん ＋ y は y の まま ment を つけるよ。",
-    "y-to-i": "しいん ＋ y で おわる ことばは y を i に かえて ness。",
+    "keep-y": "y の まえが a・i・u・e・o の ときは、y の まま ment を つけるよ。",
+    "y-to-i": "y の まえが a・i・u・e・o では ない ときは、y を i に かえて ness。",
     "single-s": "ness は s が 2つ だよ。",
   };
   return `${head}${q.answer}（${q.meaning}）。${tail[q.trap]}`;
@@ -286,7 +286,7 @@ export function linkOf(phrase: string): LinkQuestion | null {
 }
 
 export function linkWhy(phrase: string, q: LinkQuestion): string {
-  return `${phrase}（${q.meaning}）は「${q.answer}」の ように きこえる。${q.joint.end} の おと（しいん）で おわる ことばの あとに ${q.joint.start}（ぼいん）で はじまる ことばが くると、つながって 1つの ことばの ように なるよ。`;
+  return `${phrase}（${q.meaning}）は「${q.answer}」の ように きこえる。${q.joint.end} の おとで おわる ことばの あとに a・i・u・e・o の おと（${q.joint.start}）で はじまる ことばが くると、つながって 1つの ことばの ように なるよ。`;
 }
 
 /** フォーカスの ボタンの 読み上げ（ワールド21）。パーツを そのまま よまず、その回の ことばで よむ。あてはまらなければ null */

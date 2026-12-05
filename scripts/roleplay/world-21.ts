@@ -58,8 +58,8 @@ export const WORLD_21: LessonRolePlay[] = [
 
   L(603, "kiko", [
     T("Ring, ring! Hello, is this the Tower of Messages?", "リン、リン！ もしもし、ことづての とう ですか？", [
-      ["Yes, it is. Who's calling, please?", "はい、そうです。どちらさま ですか？", "Hi! I'm Kiko, from the music room.", "こんにちは！ おんがくしつの キコです。"],
-      ["Yes, this is the front desk. Who's calling, please?", "はい、うけつけ です。どちらさま ですか？", "Hello! I'm Kiko. I'm in the music room.", "こんにちは！ キコです。いま おんがくしつに いるの。"],
+      ["Yes, it is. Who's calling, please?", "はい、そうです。どちらさま ですか？", "Hi! This is Kiko, from the music room.", "こんにちは！ おんがくしつの キコです。"],
+      ["Yes, this is the front desk. Who's calling, please?", "はい、うけつけ です。どちらさま ですか？", "Hello! This is Kiko. I'm in the music room.", "こんにちは！ キコです。いま おんがくしつに いるの。"],
     ]),
     T("May I speak to Haru, please?", "ハルさんと はなせますか？", [
       ["Sure. Hold on, please. I'll get him.", "はい。すこし おまちください。よんで きますね。", "Thank you!", "ありがとう！"],
@@ -253,7 +253,7 @@ export const WORLD_21: LessonRolePlay[] = [
   ], ["Talking with friends far away is so fun!", "とおくの ともだちと はなすのって すごく たのしいね！"]),
 
   L(611, "kiko", [
-    T("Hi! I'm Kiko. May I speak to Riko, please?", "もしもし！ キコです。リコさんと はなせますか？", [
+    T("Hi! This is Kiko. May I speak to Riko, please?", "もしもし！ キコです。リコさんと はなせますか？", [
       ["Sorry, she's out right now.", "ごめんね、いま でかけてるよ。", "Oh no! That's too bad.", "あらら！ ざんねん。"],
       ["I'm sorry. She's out right now.", "ごめんなさい。いま でかけて います。", "Oh, I see.", "あ、そうなんだ。"],
     ]),

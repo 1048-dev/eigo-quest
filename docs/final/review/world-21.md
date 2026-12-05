@@ -17,6 +17,11 @@
 - L612 seg1・seg14 の かのじょに（B 1人）、L626 seg5「くるって しらなかった」（B）、L630「はい、はっきり！」（B）、L616「やくそく する」（B）、L618「ひとひら」（B）、L620 expressions ja（B・ならう ことば）、L621 goalJa「かかなくて」（A）、L603「The phone is so busy」（A）、L615「paper bag」（A）、L610 country の ja（B）、L629「Remember the whole world」（C）。
 - `school.grammar` の 現在形・過去形・過去進行形（L601・L608・L616・L629・L630）→ 親の 画面で 2人の 指摘 なし（ワールド16〜20 と おなじ）。
 
+## リードの あとの なおし（コード・のこり）
+- **L603・L611 の「I'm Kiko」→「This is Kiko」（3人）を 入れた**: シミュレーションの 3人称 チェック（`src/lib/conversation/simulate.ts`）が でんわの「This is ～.」「it's ～」を みとめる ように なおした（`selfIntro`）。
+- **L626 emoji・L627 face を `abstract: true` に**: きいて 絵を えらぶ 問題で えらびが ぜんぶ かおの 絵に なり こたえが いくつも あった（3人）→ 絵では なく いみで えらぶ 問題に。
+- **クイズの 解説（コード・リード）**: ワールド21〜25 の テンプレートから ぼいん・しいん・英語・接頭辞・以外 を けした（`w21〜w25Phonics.ts`。「y の まえが a・i・u・e・o では ない ときは」「みじかい おとの あとに」「えいご」など）。テスト `tests/final-content-review.test.ts`（L601〜750 × seed 12 で 解説に のこり 0）。
+
 ## BACKLOG
 - **ロールプレイの チェック（コード）**: `src/lib/conversation/simulate.ts` の `partner-third-person` が「This is Kiko.」（でんわの なのり）も エラーに する。I'm ～ と おなじく This is ～ ／ it's ～ を ゆるせば、L603 turns[0] の reply 2つ・L611 starterEn／turns[0].partner を This is Kiko に なおせる（3人の 指摘）。
 - **コードの クイズ（`quiz-template`）**: L601〜L605・L610 解説「dis は ことばの パーツ（接頭辞）」→ ことばの まえに つける パーツ（3人）。L616・L617・L626 解説「ぼいん ＋ y」、L619「しいん ＋ y」、L621〜L625・L628・L629 つながる おとの 解説「（しいん）（ぼいん）」→ こどもの ことばに（2〜3人）。L626 listen_choose「emoji」の えらびが ぜんぶ えもじ・L627「face」に 😰😲 が まじる（こたえが いくつも ある・3人）。

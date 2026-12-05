@@ -45,6 +45,11 @@ function vocatives(text: string): string[] {
   return out;
 }
 
+/** じぶんの なまえを いう 言いかた（I'm Kiko. ／ でんわの This is Kiko. ・ Hi, it's Kiko.）。3人称の チェックから のぞく */
+export function selfIntro(name: string): RegExp {
+  return new RegExp(`\\b(I'm|I am|[Tt]his is|[Ii]t's)\\s+${name}\\b`, "g");
+}
+
 function checkReply(lessonNo: number, partnerName: string, acting: string | null, reply: string, done: boolean, who: string): ConversationIssue[] {
   const issues: ConversationIssue[] = [];
   const add = (kind: string, detail: string) => issues.push({ lessonNo, kind, detail: `${who}: ${detail}` });
@@ -54,7 +59,7 @@ function checkReply(lessonNo: number, partnerName: string, acting: string | null
   const actingName = acting?.replace(/^(?:Ms|Mr|Mrs|Dr)\.\s+/, "") ?? null;
   for (const n of claimedNames(own)) if (n !== partnerName && n !== actingName) add("partner-claims-other-name", `${partnerName} が「${reply}」`);
   for (const n of vocatives(own)) add("partner-calls-child-by-name", `${partnerName} が 子どもを ${n} と よんだ「${reply}」`);
-  const stripped = own.replace(new RegExp(`\\b(I'm|I am)\\s+${partnerName}\\b`, "g"), "");
+  const stripped = own.replace(selfIntro(partnerName), "");
   if (new RegExp(`\\b${partnerName}\\b`).test(stripped)) add("partner-third-person", `じぶんの なまえを 3人称で「${reply}」`);
   if (!done && /See you next time|See you in World|Let's go to World|Off to World|See you tomorrow, everyone/i.test(own)) add("farewell-mid-talk", `とちゅうで「${reply}」`);
   if (/\bGood job!/.test(reply)) add("praise-good-job", `「${reply}」`);
@@ -213,7 +218,7 @@ export function rolePlayDataIssues(lessonNo: number, conv: LessonConversation): 
     if (JA.test(en)) add("japanese-in-reply", `${where}:「${en}」`);
     for (const n of claimedNames(en)) if (n !== pn) add("partner-claims-other-name", `${where}: ${pn} が「${en}」`);
     for (const n of vocatives(en)) add("partner-calls-child-by-name", `${where}: 子どもを ${n} と よんだ「${en}」`);
-    if (new RegExp(`\\b${pn}\\b`).test(en.replace(new RegExp(`\\b(I'm|I am)\\s+${pn}\\b`, "g"), ""))) add("partner-third-person", `${where}:「${en}」`);
+    if (new RegExp(`\\b${pn}\\b`).test(en.replace(selfIntro(pn), ""))) add("partner-third-person", `${where}:「${en}」`);
     if (/\bWorld \d+\b|\bLesson \d+\b/i.test(en)) add("roleplay-world-travel", `${where}:「${en}」`);
     // さよならの レッスン（L2）では とちゅうでも Goodbye! を いう。「See you next time!」（かいわを おえる ことば）だけ だめ
     if (mid && /\bSee you next time\b/i.test(en)) add("farewell-mid-talk", `${where}:「${en}」`);

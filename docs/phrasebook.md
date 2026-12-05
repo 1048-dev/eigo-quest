@@ -306,7 +306,7 @@ id: `classroom`
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
 | Listen carefully. / Look at this! / Open your book. / Close your book. / Hands up! | 1+ | L14 | 121 / 125 / 90 / 89 / 57 |  |  |
-| Can you ～? | 1+ | L9 | 159 / 209 / 347 / 164 / 148 |  | Softer than Please + verb (style guide §4). |
+| Can you ～? | 1+ | L9 | 159 / 209 / 345 / 164 / 148 |  | Softer than Please + verb (style guide §4). |
 
 **Avoid**
 
@@ -525,8 +525,8 @@ id: `opinion`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| ～ because ～. | 1+ | L312 | 145 / 292 / 450 / 795 / 733 |  | Simple reasons (I like dogs because they're cute.). |
-| I think ～. | 2+ | L386 | 0 / 385 / 384 / 828 / 263 | ✓ |  |
+| ～ because ～. | 1+ | L312 | 145 / 292 / 449 / 795 / 733 |  | Simple reasons (I like dogs because they're cute.). |
+| I think ～. | 2+ | L386 | 0 / 385 / 385 / 828 / 263 | ✓ |  |
 | In my opinion, ～. | 3+ | L822 | 0 / 0 / 39 / 5 / 0 | ✓ |  |
 | What do you think? | 1+ | L16 | 7 / 34 / 44 / 141 / 26 |  | Ms. Emma asks it from Stage 1. |
 | What's your opinion? | 3+ | L822 | 0 / 0 / 17 / 4 / 9 |  | L822. |

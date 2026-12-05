@@ -19,6 +19,10 @@
 - 1人の 指摘（このみ・ゆれ）: L691 All aboard の やく（B）、L693 seg5「or your teacher」（A）、L693 goalJa（B）、L699「Only one time」（A）・くもの はし（B）・drawn ドローン（B）、L703「the staff are」（A）・クラウドトップ てつどう（B）、L707 よこに（B）、L711「quiet h」（A）、L712 expressions ja「あした の」（B・ならう ことば）、L713 いこう（B）、L714 にわ／いちば（B）、L715 いちば（B）、L716 がっこうめい（B）、L720 partner「What have you done…」（A）。
 - `check:data` で かわる `docs/run10/report/data.md` は もとに もどした。
 
+## リードの あとの なおし（コード・のこり）
+- **L696「I saw it ten years ago.」→ two years ago（リード）**: 4年生の こどもが 10ねん まえに みた とは いえない。目標の 文 なので ことば・スライド・声・字幕・台本 22 欄を いっしょに かえた（返事は「Two years ago? Wow, lucky you!」）。
+- **クイズの 解説（コード・リード）**: ワールド21〜25 の テンプレートから ぼいん・しいん・英語・接頭辞・以外 を けした（`w21〜w25Phonics.ts`。「y の まえが a・i・u・e・o では ない ときは」「みじかい おとの あとに」「えいご」など）。テスト `tests/final-content-review.test.ts`（L601〜750 × seed 12 で 解説に のこり 0）。
+
 ## BACKLOG
 - **コードの クイズ（`quiz-template`）**: L691〜L695・L718・L719 解説「英語の 地名は…」「英語の なかでは…」→ えいご（英 は 4年・3人・客観）。L698・L700・L719〜L720 解説「hidden／forgotten／written／ridden の まんなかの ぼいんは みじかい おと」→「まんなかの おとは みじかい ので」（3人・客観）。L712・L713・L714・L717・L720 解説「p・b・m 以外で はじまるので in」→ いがい（以 は 4年・B）。
 - **ロールプレイの チェック（コード）**: ワールド21・22 の `partner-third-person`・`targetVariants` は まだ。ワールド24 では L696 の ならう 文が こたえの 文 そのもの なので なおせなかった（上）。

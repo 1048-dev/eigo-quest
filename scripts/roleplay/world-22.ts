@@ -218,7 +218,7 @@ export const WORLD_22: LessonRolePlay[] = [
       ["Kiko, which character do you like the best?", "キコ、どの とうじょうじんぶつが いちばん すき？", "The old man! He makes me laugh!", "おじいさん！ わらわせて くれるの！"],
     ]),
     T("And I like Lord Grim a little, too. He's a really cool villain!", "それに、グリムきょうも ちょっと すき。すごく かっこいい わるもの なの！", [
-      ["Me too! Really! He's so cool!", "わたしも！ ほんとに！ すごく かっこいい！", "Ha ha! We both like villains!", "あはは！ ふたりとも わるものが すきだね！"],
+      ["Me too! He's so cool!", "わたしも！ すごく かっこいい！", "Ha ha! We both like villains!", "あはは！ ふたりとも わるものが すきだね！"],
       ["Really? He's so mean!", "ほんと？ すごく いじわる だよ！", "Ha ha! That's why he's a great villain!", "あはは！ だから すごい わるもの なの！"],
     ]),
     T("What about the old man? Do you like him?", "おじいさんは どう？ すき？", [

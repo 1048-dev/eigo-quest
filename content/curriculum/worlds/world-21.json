@@ -1480,7 +1480,7 @@
                   "en": "Yes, it is. Who's calling, please?",
                   "ja": "はい、そうです。どちらさま ですか？",
                   "reply": {
-                    "en": "Hi! I'm Kiko, from the music room.",
+                    "en": "Hi! This is Kiko, from the music room.",
                     "ja": "こんにちは！ おんがくしつの キコです。"
                   }
                 },
@@ -1488,7 +1488,7 @@
                   "en": "Yes, this is the front desk. Who's calling, please?",
                   "ja": "はい、うけつけ です。どちらさま ですか？",
                   "reply": {
-                    "en": "Hello! I'm Kiko. I'm in the music room.",
+                    "en": "Hello! This is Kiko. I'm in the music room.",
                     "ja": "こんにちは！ キコです。いま おんがくしつに いるの。"
                   }
                 }
@@ -6685,7 +6685,7 @@
         ],
         "aiTask": {
           "goalJa": "でんごんセンターの ロールプレイ。キコが でんわを かけて くるので、She's out right now. Can I take a message? と こたえて、でんごんを きき、さいごに Sure. I'll tell her. と いおう",
-          "starterEn": "Hi! I'm Kiko. May I speak to Riko, please?",
+          "starterEn": "Hi! This is Kiko. May I speak to Riko, please?",
           "targetExpressions": [
             "She's out right now.",
             "Can I take a message?",
@@ -6697,7 +6697,7 @@
           "turns": [
             {
               "partner": {
-                "en": "Hi! I'm Kiko. May I speak to Riko, please?",
+                "en": "Hi! This is Kiko. May I speak to Riko, please?",
                 "ja": "もしもし！ キコです。リコさんと はなせますか？"
               },
               "answers": [
@@ -16379,7 +16379,8 @@
           "en": "emoji",
           "ja": "えもじ",
           "emoji": "😀",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "mean",
@@ -17044,7 +17045,8 @@
         {
           "en": "face",
           "ja": "かお",
-          "emoji": "🙂"
+          "emoji": "🙂",
+          "abstract": true
         }
       ],
       "teacherScript": "Hello, everyone! We learned three ways to connect: phone calls, video calls, and emails. Which way is the best? It depends! Today, let's compare them and give our opinions. Listen. I think email is better for long messages. Say it with me. I think email is better for long messages. Great! Why? Because you can read it again later. A phone call is faster than an email. I like video calls because I can see my friend's face. Let's read what our friends said. \"Haru: I think phone calls are better for quick questions. They're fast. Riko: I like video calls because I can see my grandma's smile. Kiko: I think email is better for long messages. I can think carefully before I send it. Birimo: I like letters by bird post! They're slow, but exciting!\" Everyone has a different opinion, and that's OK. When you give an opinion, say a reason with because. Now, phonics review. Telephone. Autograph. Kindness. Hold on. Which way do you like? Let's share our opinions!",

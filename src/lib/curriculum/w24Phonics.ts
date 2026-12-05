@@ -70,8 +70,8 @@ export function placeSyllables(word: string): string | null {
 
 export function placeWhy(word: string, q: PlaceQuestion): string {
   const tail = q.japan
-    ? "日本語では たいらに よむ 日本の 地名も、英語の なかでは 1つの はくを つよく ながく よむよ。"
-    : "日本語の よみかたと ちがう ところを つよく よむ ことが あるので、英語の 地名は つよい はくごと おぼえよう。";
+    ? "日本語では たいらに よむ 日本の 地名も、えいごの なかでは 1つの はくを つよく ながく よむよ。"
+    : "日本語の よみかたと ちがう ところを つよく よむ ことが あるので、えいごの 地名は つよい はくごと おぼえよう。";
   return `${word}（${q.meaning}）は ${q.answer} と、大きい もじの ところを つよく よむ。${tail}`;
 }
 
@@ -130,7 +130,7 @@ export function ppWhy(q: PpQuestion): string {
   const tail: Record<PpTrap, string> = {
     irregular: "かたちが がらっと かわるので、3つ セットで おぼえよう。",
     en: "おわりに n や en が つく かたち。",
-    double: `${q.answer} の まんなかの ぼいんは みじかい おと なので、もじを かさねて en を つける（${q.misspell} では ない）。`,
+    double: `${q.answer} の まんなかは みじかい おと なので、もじを かさねて en を つける（${q.misspell} では ない）。`,
     wn: "おわりが w・n に なる なかま（flown・drawn・grown）。",
   };
   return `${q.base} → ${q.past} → ${q.answer}。have / has の あとには 3つめの かたち（${q.answer}）を つかうよ。${tail[q.trap]}`;
@@ -263,7 +263,7 @@ export function imInOf(word: string): ImInQuestion | null {
 export function imInWhy(q: ImInQuestion): string {
   const tail = q.prefix === "im"
     ? `${q.base} は p で はじまるので in では なく im（p・b・m の まえは くちを とじる m に なる）。`
-    : `${q.base} は p・b・m 以外で はじまるので in。`;
+    : `${q.base} は p・b・m では ない もじで はじまるので in。`;
   return `${q.base}（${q.baseMeaning}）の はんたいは ${q.answer}（${q.meaning}）。un- では なく ${q.prefix}- を つける ことばだよ。${tail}`;
 }
 

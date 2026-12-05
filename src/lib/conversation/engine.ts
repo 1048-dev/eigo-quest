@@ -209,6 +209,8 @@ export function targetVariants(expr: string): string[] {
   // "A / B / C" の ならび 1つ: さいしょは "/" の まえの 1語、さいごは うしろの 1語、あいだは まるごと（"behind / next to / between"）
   const segs = expr.split("/");
   if (segs.length < 2) return [expr];
+  // 文の ならび（"Me too! / Really?"）: どれも 文の おわりの しるしで おわる ときは 1つ1つが べつの 目標
+  if (segs.slice(0, -1).every((s) => /[.!?]\s*$/.test(s))) return segs.map((s) => s.trim()).filter(Boolean);
   const head = /^(.*?)([A-Za-z']+)\s*$/s.exec(segs[0]);
   const tail = /^\s*([A-Za-z']+)(.*)$/s.exec(segs[segs.length - 1]);
   if (!head || !tail) return [expr];

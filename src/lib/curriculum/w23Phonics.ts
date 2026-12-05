@@ -134,8 +134,8 @@ export function mentDisplay(q: MentQuestion): string {
 export function mentWhy(q: MentQuestion): string {
   const tail: Record<MentTrap, string> = {
     "weak-ment": "おわりの「メント」は よわく よむので「マント」「ミント」に きこえる ことも ある。でも つづりは m・e・n・t。",
-    "keep-e": `${q.base} の おわりの e は とらずに のこして ment を つけるよ（ment は しいんで はじまるから）。`,
-    "no-double": `${q.base} の おわりの しいんは かさねずに ment を つけるよ。`,
+    "keep-e": `${q.base} の おわりの e は とらずに のこして ment を つけるよ（ment は m で はじまるから）。`,
+    "no-double": `${q.base} の おわりの ${(q.base ?? "").slice(-1)} は かさねずに ment を つけるよ。`,
     "keep-n": "environ の n を わすれやすい。en・vi・ron・ment と はくで わけて かくと まちがえないよ。",
   };
   const head = q.base ? `${q.base}（${q.baseMeaning}）に ment を つけると なまえの ことば ${q.answer}（${q.meaning}）。` : `${q.answer}（${q.meaning}）は ment で おわる なまえの ことば。`;
@@ -253,8 +253,8 @@ export function yAdjOf(word: string): YAdjQuestion | null {
 export function yAdjWhy(q: YAdjQuestion): string {
   const tail: Record<YAdjTrap, string> = {
     "add-y": "そのまま y を つけるよ（ey では ない）。",
-    "drop-e": `${q.base} の おわりの e を とってから y を つけるよ（y は ぼいんの ように はたらくから）。`,
-    "double": `${q.base} は みじかい ぼいん ＋ しいん 1つ なので、しいんを かさねてから y を つけるよ。`,
+    "drop-e": `${q.base} の おわりの e を とってから y を つけるよ（y が e の かわりに なるから）。`,
+    "double": `${q.base} は a・i・u・e・o の もじ 1つの あとに ${q.base.slice(-1)} が 1つで おわるので、さいごの ${q.base.slice(-1)} を かさねてから y を つけるよ。`,
   };
   return `なまえの ことば（${q.base}＝${q.baseMeaning}）に y を つけると、ようすの ことば（${q.answer}＝${q.meaning}）に なる。${tail[q.trap]}`;
 }

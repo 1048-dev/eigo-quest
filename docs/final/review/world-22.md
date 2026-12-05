@@ -18,6 +18,12 @@
 - `teacherScript`（なかの メモ・1人）: L658「write five to eight sentences」（B）、L637「Kai jumped in」→ ロープ（B・あんぜん）。2人の 指摘 では ないので のこした。
 - `school.testPoints[1]` の あいまい母音（L641〜L645）→ 親の 画面で 2人の 指摘 なし。
 
+## リードの あとの なおし（コード・のこり）
+- **L639「Me too! Really! He's so cool!」→「Me too! He's so cool!」（3人）を 入れた**: `engine.ts` の `targetVariants` が「Me too! / Really?」の ような 文の ならびを 2つの 目標に わける ように なおした。
+- **L631・L635 の 解説**: er の ことば（write → writer）は「e で おわって いるから r だけ」（レッスンの コツと おなじ）。or・ist は「e を とって」の まま。
+- **L638 🦸／🦹** を にて いる 絵に（いっしょに 出さない・`choiceMeaning.ts`）。
+- **クイズの 解説（コード・リード）**: ワールド21〜25 の テンプレートから ぼいん・しいん・英語・接頭辞・以外 を けした（`w21〜w25Phonics.ts`。「y の まえが a・i・u・e・o では ない ときは」「みじかい おとの あとに」「えいご」など）。テスト `tests/final-content-review.test.ts`（L601〜750 × seed 12 で 解説に のこり 0）。
+
 ## BACKLOG
 - **ロールプレイの チェック（コード）**: `src/lib/conversation/engine.ts` の `targetVariants` が「Me too! / Really?」の ような「!」「?」つきの ならびを わけない。わければ L639 の「Me too! Really!」を Me too! He's so cool! に なおせる（3人）。ワールド21 の `partner-third-person`（This is Kiko）も まだ。
 - **コードの クイズ（`quiz-template`）**: L631（L635 explorer も）解説「write の おわりの e は とってから つける」→ レッスンは「e で おわるから r だけ」（A+B）。L641〜L645・L656・L657・L660 解説「つよく ない ところの ぼいんは、あいまいな『ア』」→ よわい「ア」（3人）。L647・L660 解説「しいん ＋ y」→ y の まえが a・i・u・e・o で ない とき（A+B）。L638 listen_choose で 🦸（hero）と 🦹（villain）が いっしょ（にて いる 絵・B+C）。1人: L653・L655・L652 の「!」解説「びっくりした きもち」（Hooray も・B）、L651〜L655「よむ ときは…よもう」→ いう（A）、L646・L649「fame（めいせい）」（B）。
