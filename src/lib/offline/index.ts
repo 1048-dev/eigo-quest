@@ -6,21 +6,18 @@
  * 中身はすべて契約（lib/api/contracts.ts）どおりの形で、offline: true の目印が付く。
  */
 import announcementsRaw from "@content/announcements.json";
-import { ASSESSMENTS, TOTAL_LESSONS, ensureLessonsLoaded, gateTestAfterLesson, getLesson, itemsOfLesson, reviewQuestFor, TEACHER } from "@/lib/curriculum";
+import { ASSESSMENTS, TOTAL_LESSONS, gateTestAfterLesson, reviewQuestFor } from "@/lib/curriculum";
 import { toProgressMaps, type LocalProgress } from "./localProgress";
-import { buildLessonFlow } from "@/lib/curriculum/questions";
-import { ensurePhonicsLoaded } from "@/lib/curriculum/phonicsWorlds";
 import { CURRICULUM_RULES } from "@/lib/domain/config";
 import { localDate } from "@/lib/domain/dates";
 import { buildStageMap } from "@/lib/domain/progression";
 import { listArenas } from "@/lib/domain/arena";
-import { mergeRewards, rewardForConversation, rewardForLesson } from "@/lib/domain/coins";
 import { rollMonster } from "@/lib/domain/gacha";
 import { MONSTERS } from "@/lib/game/monsters";
 import {
   AnnouncementsResponseSchema, DEFAULT_USER,
-  type AnnouncementsResponse, type CollectionResponse, type DashboardResponse, type GachaResponse, type LessonCompleteResponse,
-  type LessonResponse, type MapResponse, type RankingResponse, type TreasureAlertResponse,
+  type AnnouncementsResponse, type CollectionResponse, type DashboardResponse, type GachaResponse,
+  type MapResponse, type RankingResponse, type TreasureAlertResponse,
 } from "@/lib/api/contracts";
 
 const OFF = { success: true, offline: true } as const;
@@ -86,30 +83,5 @@ export function offlineGacha(useRareTicket: boolean, rng: () => number = Math.ra
   };
 }
 
-/**
- * ブラウザ用: そのレッスン（と スピードリスニングで使う 直前の4レッスン）の ワールドを 読みこんでから 組み立てる。
- * run7: カリキュラム全体は ブラウザに のせず、ワールドごとの JSON を あとから 読む
- */
-export async function loadOfflineLesson(lessonNo: number): Promise<LessonResponse> {
-  // run8: ワールド13〜40 の フォニックス問題も その回の ワールドまで あとから 読む（最初の 読みこみに 入れない）
-  if (Number.isInteger(lessonNo) && lessonNo >= 1 && lessonNo <= TOTAL_LESSONS) {
-    await Promise.all([ensureLessonsLoaded(Math.max(1, lessonNo - 4), lessonNo), ensurePhonicsLoaded(lessonNo)]);
-  }
-  return offlineLesson(lessonNo);
-}
-
-/** レッスン: カリキュラムだけで組み立てられるので、DBなしでも全部遊べる（サーバー、または loadOfflineLesson の あと） */
-export function offlineLesson(lessonNo: number): LessonResponse {
-  const lesson = getLesson(lessonNo);
-  if (!lesson) return { ...OFF, lesson: null, teacher: TEACHER, items: [], steps: [] };
-  return { ...OFF, lesson, teacher: TEACHER, items: itemsOfLesson(lesson), steps: buildLessonFlow(lesson) };
-}
-
-/** レッスン完了（記録はされない。もらえるはずのコインだけ表示する） */
-export function offlineLessonComplete(lessonNo = 1, opts: { conversationFinished?: boolean } = {}): LessonCompleteResponse {
-  const r = mergeRewards(
-    rewardForLesson({ alreadyCompleted: false }),
-    rewardForConversation({ finished: !!opts.conversationFinished, alreadyRewarded: false }),
-  );
-  return { ...OFF, ok: true, reasonJa: "", reward: { total: r.total, rareGachaTickets: r.rareGachaTickets, coins: r.coins.map((c) => ({ amount: c.amount, labelJa: c.labelJa, labelKana: c.labelKana })) }, nextTest: gateTestAfterLesson(lessonNo)?.id };
-}
+// run20: レッスンの オフラインは ./lesson.ts（レッスン画面の JS を 小さく する ため）
+export { loadOfflineLesson, offlineLesson, offlineLessonComplete } from "./lesson";

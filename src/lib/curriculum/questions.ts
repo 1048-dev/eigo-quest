@@ -61,13 +61,9 @@ export interface Question {
  * 音声ファイルは itemId のハッシュ（audioKey）で引く。選択肢IDも a/b/c/d の不透明な記号。
  */
 export type PublicQuestion = Omit<Question, "answer" | "explanationJa" | "itemId"> & { audioKey: string };
-export const audioKeyOf = (itemId: string) => `a${hashSeed(itemId).toString(36)}`;
-export const toPublic = ({ answer: _a, explanationJa: _e, itemId, ...q }: Question): PublicQuestion => ({
-  ...q,
-  // スペル問題は「日本語→英語で書く」学校テスト形式。読み上げ文字列＝正解なので渡さない
-  audioText: q.type === "spell" ? undefined : q.audioText,
-  audioKey: audioKeyOf(itemId),
-});
+// run20: hashSeed・audioKeyOf・toPublic は ./publicQuestion.ts（レッスン画面の JS を 小さく する ため）
+import { audioKeyOf, hashSeed, toPublic } from "./publicQuestion";
+export { audioKeyOf, hashSeed, toPublic };
 
 // ---------------------------------------------------------------------------
 // seed 付き乱数（mulberry32）
@@ -83,11 +79,6 @@ export function seededRng(seed: number): () => number {
   };
 }
 
-export function hashSeed(s: string): number {
-  let h = 2166136261;
-  for (let i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 16777619);
-  return h >>> 0;
-}
 
 /** ダイグラフ（2文字で1つの音。ワールド3） */
 export const DIGRAPHS = ["sh", "ch", "th", "wh", "ck", "ng", "nk"] as const;

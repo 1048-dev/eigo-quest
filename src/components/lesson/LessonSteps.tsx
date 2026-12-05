@@ -4,7 +4,8 @@
  */
 import { useEffect, useRef, useState } from "react";
 import type { LearningItemDef } from "@/lib/domain/types";
-import { audioKeyOf, toPublic, type ListenPick, type Question, type SchoolStepMode } from "@/lib/curriculum/questions";
+import type { ListenPick, Question, SchoolStepMode } from "@/lib/curriculum/questions";
+import { audioKeyOf, toPublic } from "@/lib/curriculum/publicQuestion";
 import type { PassageLine, PassageMode, PassageQuestion } from "@/lib/curriculum/passage";
 import { canPicture } from "@/lib/curriculum/emoji";
 import { focusExampleWord, focusLabel, phonicsWordClass } from "@/lib/curriculum/phonicsButtons";

@@ -8,7 +8,6 @@ import Link from "next/link";
 import { LessonPlayer, type LoadedLesson } from "@/components/lesson/LessonPlayer";
 import { StandingFigure } from "@/components/characters/StandingArt";
 import { apiGet, isUnreachable } from "@/lib/api/client";
-import { loadOfflineLesson } from "@/lib/offline";
 import { LessonResponseSchema } from "@/lib/api/contracts";
 
 export default function LessonPage({ params }: { params: Promise<{ lessonNo: string }> }) {
@@ -24,7 +23,8 @@ export default function LessonPage({ params }: { params: Promise<{ lessonNo: str
       if (r.ok && r.data.lesson && r.data.steps.length > 0) { setData(r.data as LoadedLesson); setOffline(!!r.data.offline); return; }
       // サーバーに届かない → 内蔵の教材でそのままレッスンできる（そのワールドの JSON だけを あとから 読む）
       if (isUnreachable(r) || (r.ok && !r.data.lesson)) {
-        const o = await loadOfflineLesson(Number(lessonNo)).catch(() => null);
+        // run20: 問題を 作る コードは 大きいので、サーバーに 届かない ときだけ 読む（ワールドの JSON と おなじく あとから）
+        const o = await import("@/lib/offline/lesson").then((m) => m.loadOfflineLesson(Number(lessonNo))).catch(() => null);
         if (!alive) return;
         if (o?.lesson && o.steps.length > 0) { setData(o as LoadedLesson); setOffline(true); return; }
       }
