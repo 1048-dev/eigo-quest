@@ -208,23 +208,39 @@ async function noErrors(section: string, label: string, t: Tab) {
 // ---------------------------------------------------------------------------
 // 1. 40 ワールド
 // ---------------------------------------------------------------------------
-async function playWorld(browser: Browser, w: number, attempt = 1): Promise<void> {
+/**
+ * run20: ワールドの レーンは じぶんの ブラウザを つかう。PC が 重い ときに ブラウザ（chromium）ごと おちる ことが あり（check:all で 2 回）、
+ * おなじ ブラウザの ほかの レーン（おうちの方 など）まで ぜんぶ 失敗に なって いた → おちたら たてなおす
+ */
+let worldsBrowser: Browser | null = null;
+let worldsBrowserLaunch: Promise<Browser> | null = null;
+async function liveWorldsBrowser(): Promise<Browser> {
+  if (worldsBrowser?.isConnected()) return worldsBrowser;
+  if (!worldsBrowserLaunch) {
+    worldsBrowserLaunch = chromium.launch().then((b) => { worldsBrowser = b; worldsBrowserLaunch = null; return b; });
+  }
+  return worldsBrowserLaunch;
+}
+
+async function playWorld(_browser: Browser, w: number, attempt = 1): Promise<void> {
   const n = lessonForWorld(w);
   const viewport = w % 2 === 0 ? PHONE : TABLET;
+  const browser = await liveWorldsBrowser();
   const t = await newTab(browser, { viewport });
   if (attempt === 1) {
-    // ブラウザの タブ（レンダラー）が クラッシュしたら 1 回だけ やりなおす（メモリ不足など。レポートの メモに のこす）
+    // ブラウザの タブ（レンダラー）か ブラウザが クラッシュしたら 1 回だけ やりなおす（メモリ不足など。レポートの メモに のこす）
     let crashedTab = false;
     t.page.on("crash", () => { crashedTab = true; });
+    browser.once("disconnected", () => { crashedTab = true; });
     await playWorldOnce(t, w, n, viewport);
-    if (!crashedTab) return;
+    if (!crashedTab && browser.isConnected()) return;
     // この ワールドの きろくだけ けして（ほかの ワーカーの きろくは そのまま）やりなおす
     const mine = (label: string) => label.startsWith(`W${w} L${n}:`) || label.startsWith(`ワールド${w}（`);
     const s = sec("worlds");
     for (let i = checkLog.length - 1; i >= 0; i--) if (checkLog[i].section === "worlds" && mine(checkLog[i].label)) { if (checkLog[i].ok) s.ok--; else s.ng--; checkLog.splice(i, 1); }
     s.failures = s.failures.filter((f) => !mine(f.label));
     for (let i = worldRows.length - 1; i >= 0; i--) if (worldRows[i].world === w) worldRows.splice(i, 1);
-    s.notes.push(`W${w} L${n}: ブラウザの タブが クラッシュしたので やりなおした`);
+    s.notes.push(`W${w} L${n}: ブラウザ${browser.isConnected() ? "の タブ" : ""}が クラッシュしたので やりなおした`);
     return playWorld(browser, w, 2);
   }
   await playWorldOnce(t, w, n, viewport);
@@ -267,7 +283,7 @@ async function playWorldOnce(t: Tab, w: number, n: number, viewport: { width: nu
   });
   row.ms = Date.now() - t0;
   worldRows.push(row);
-  await t.ctx.close();
+  await t.ctx.close().catch(() => undefined);
 }
 
 async function worldsLane(browser: Browser) {
@@ -866,6 +882,7 @@ async function main() {
     if (ONLY.includes("offline")) await offlineLane(browser);
   } finally {
     await browser.close().catch(() => undefined);
+    await worldsBrowser?.close().catch(() => undefined);
     stopServer(server);
     server = null;
     await db.$disconnect();
