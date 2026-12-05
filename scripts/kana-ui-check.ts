@@ -18,7 +18,8 @@ import { chromium, type Browser, type BrowserContext, type Page } from "playwrig
 import { clearRateLimits, installDeadline, timeoutArg } from "./lib/checkKit";
 import { assertSafeDbUrl } from "./lib/checkDb";
 import { argOf, ensureServer } from "./lib/checkServer";
-import { ASSESSMENTS } from "../src/lib/curriculum";
+import { ASSESSMENTS, itemsInRange } from "../src/lib/curriculum";
+import { localDate } from "../src/lib/domain/dates";
 
 const OUT = path.resolve(argOf("out", "docs/run20/kana-ui.md")!);
 const TIMEOUT_SEC = timeoutArg(900);
@@ -160,6 +161,18 @@ async function collectLinks(page: Page): Promise<string[]> {
   return page.evaluate(() => [...document.querySelectorAll("a[href]")].map((a) => a.getAttribute("href") ?? "").filter((h) => h.startsWith("/")));
 }
 
+/** お宝アラート（マップの ポップアップ）を きょうの ぶん だけ つくる */
+async function seedTreasureAlert(db: PrismaClient, nickname: string): Promise<{ id: string; lessonNo: number } | null> {
+  const u = await db.user.findFirst({ where: { nickname, parentId: { not: null } }, orderBy: { createdAt: "desc" }, select: { id: true } });
+  if (!u) return null;
+  const lessonNo = 3;
+  const itemIds = itemsInRange(lessonNo, lessonNo).slice(0, 6).map((v) => v.id);
+  const a = await db.reviewAlert.create({ data: { userId: u.id, lessonNo, itemIds, retrievability: 0.4, offeredOn: localDate(new Date()), expiresAt: new Date(Date.now() + 86_400_000) } });
+  return { id: a.id, lessonNo };
+}
+
+let dbRef: PrismaClient | null = null;
+
 async function visitChild(browser: Browser, base: string, c: (typeof CHILDREN)[number], log: (s: string) => void): Promise<ScreenResult[]> {
   const ctx = await newCtx(browser);
   const page = await ctx.newPage();
@@ -180,6 +193,18 @@ async function visitChild(browser: Browser, base: string, c: (typeof CHILDREN)[n
       if (s.url === "/who") await choose(page, base, c.nickname); // だれが あそぶ？ で えらびなおす
     }
     if (!c.expectKana) return out;
+    // お宝アラート → マップの ポップアップ・お宝の テスト
+    const alert = dbRef ? await seedTreasureAlert(dbRef, c.nickname) : null;
+    if (alert) {
+      const mapRes = await scan(page, label, "お宝アラート（マップ）", base + "/map");
+      // ポップアップが ほんとうに 出たか（出て いなければ しらべて いない のと おなじ）
+      const shown = await page.getByText("いますぐ ちょうせん").first().isVisible({ timeout: 15_000 }).catch(() => false);
+      if (!shown && !mapRes.error) mapRes.error = "お宝アラートの ポップアップが 出なかった";
+      push(mapRes);
+      push(await scan(page, label, "お宝の テスト", `${base}/test/treasure-${alert.lessonNo}?alert=${alert.id}`));
+    }
+    // かならず みる 画面（ロック中の 案内も 子どもの 画面）
+    for (const u of [`/lesson/${c.lesson}`, "/test/mini-1-5", "/recap/1", "/library/chant/c-01", "/library/talk/t-food"]) links.add(u);
     // リンクを たどる
     const seen = new Map<RegExp, number>();
     for (const h of links) {
@@ -210,8 +235,15 @@ async function visitChild(browser: Browser, base: string, c: (typeof CHILDREN)[n
         push(await scan(page, label, "図鑑の カード", "", false));
       }
     }
-    // レッスンの さいしょの 画面で「つぎへ」を いくつか おして ステップの 画面を みる
-    // （中身は データの チェック済み。ここでは まわりの 文）
+    // 力だめしを はじめて さいしょの 問題の 画面
+    await page.goto(base + "/yearly", { waitUntil: "domcontentloaded" });
+    await settle(page);
+    const begin = page.getByRole("button", { name: "はじめる ▶" });
+    if (await begin.isVisible().catch(() => false)) {
+      await begin.click();
+      await page.waitForTimeout(1000);
+      push(await scan(page, label, "力だめしの 問題", "", false));
+    }
   } catch (e) {
     out.push({ child: label, name: "とちゅうで とまった", url: page.url(), hits: [], textLength: 0, error: e instanceof Error ? e.message.split("\n")[0] : String(e) });
   } finally {
@@ -265,6 +297,7 @@ async function main() {
     if (!srv.db) throw new Error("DB が ない（--db を わたすか、--base なしで うごかす）");
     assertSafeDbUrl(srv.db);
     db = new PrismaClient({ datasources: { db: { url: srv.db } } });
+    dbRef = db;
     await clearRateLimits(db);
     browser = await chromium.launch();
     const log = (s: string) => console.log(s);

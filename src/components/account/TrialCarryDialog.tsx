@@ -72,7 +72,7 @@ export function TrialCarryDialog({ child, index, server, onDone }: { child: Chil
               {coins > 0 && <>・<span className="font-black text-[var(--volt)]">コイン {coins}</span></>}
               {" "}を、<span className="font-black">{child.nickname}さん</span>の きろくに するよ。
             </p>
-            <p className="mt-1 text-xs text-[var(--ink-2)]">おうちの方と いっしょに きめてね。（あとからでも「おうちの方」の ページで ひきつげるよ）</p>
+            <p className="mt-1 text-xs text-[var(--ink-2)]">おうちの ひとと いっしょに きめてね。（あとからでも「おうちの かた」の ページで ひきつげるよ）</p>
             {error && <p role="alert" className="speech mt-3 px-3 py-2 text-sm font-bold">{error}</p>}
             <div className="mt-4 grid gap-2">
               <button type="button" className="btn btn-coin" disabled={busy} onClick={() => void yes()}>{busy ? "ひきついでいるよ…" : "はい、ひきつぐ"}</button>

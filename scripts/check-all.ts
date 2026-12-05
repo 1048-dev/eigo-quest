@@ -8,7 +8,8 @@
  *   npm run check:all -- --strict                 # SKIP（まだ ない ステップ）も 失敗に する
  *
  * じゅんばん: english:lint（ぜんぶ）→ tsc → vitest → next build → データの 確認（Phase 2）→ 絵文字（run19）→ 画面の 描画（Phase 3）
- *   → DB 停止の スモーク → 本物の DB（ポート 5544）で E2E（Phase 4）→ アクセシビリティ（axe）→ 内部リンク → JS の 大きさの 予算
+ *   → DB 停止の スモーク → 本物の DB（ポート 5544）で E2E（Phase 4）→ アクセシビリティ（axe）→ 小1〜2 の 画面の 漢字（run20 D）
+ *   → 内部リンク → JS の 大きさの 予算
  * 各ステップに 時間制限が あり、30秒ごとに 進みぐあいを 出す。さいごに 表（name・result・count・time）を 出し、
  * docs/run10/report/latest.md に 書く。ステップごとの ログは .data/check-all/<name>.log。
  * Phase 2〜4 の ステップは package.json の check:data・check:render・check:e2e が まだ なければ SKIP。
@@ -124,6 +125,13 @@ export const STEPS: Step[] = [
     skip: (c) => needBuild(c) ?? (c.base ? null : `サーバーなし: ${c.dbError ?? "?"}`),
     before: async (c) => { if (c.buildOk) await ensureServerWithDb(c); },
     cmd: (c) => tsx("scripts/a11y-check.ts", "--base", c.base!, "--db", c.db!.url, "--out", path.join(REPORT_DIR, "a11y.md")),
+    count: countOf,
+  },
+  {
+    name: "kana-ui", title: "小1〜2 の 画面に 漢字が ない（run20 D）", timeoutSec: 900,
+    skip: (c) => needBuild(c) ?? (c.base ? null : `サーバーなし: ${c.dbError ?? "?"}`),
+    before: async (c) => { if (c.buildOk) await ensureServerWithDb(c); },
+    cmd: (c) => tsx("scripts/kana-ui-check.ts", "--base", c.base!, "--db", c.db!.url, "--out", path.join(REPORT_DIR, "kana-ui.md")),
     count: countOf,
   },
   {
@@ -262,6 +270,7 @@ async function main() {
     "",
     "- 英語チェック: [english-lint.md](english-lint.md)",
     "- アクセシビリティ: [a11y.md](a11y.md)",
+    "- 小1〜2 の 画面の 漢字: [kana-ui.md](kana-ui.md)",
     "- 内部リンク: [links.md](links.md)",
   ].join("\n");
   const command = `npm run check:all${process.argv.slice(2).length ? ` -- ${process.argv.slice(2).join(" ")}` : ""}`;

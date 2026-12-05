@@ -325,7 +325,8 @@ export async function getOrCreateTreasureAlert(userId: string, now = new Date(),
   return { show: true, alert, messageJa: decision.messageJa };
 }
 
-const alertMessage = (n: number) => `きみ、少し前にやった Lesson ${n} の単語を忘れかけてるみたいだぞ！今クリアするとコイン2倍！`;
+// run20 D: 子どもに 出す 文なので どの 学年も かなで（domain/treasureAlert.ts と おなじ 文）
+const alertMessage = (n: number) => `きみ、すこし まえに やった Lesson ${n} の たんごを わすれかけてるみたいだぞ！いま クリアすると コイン2ばい！`;
 
 export async function dismissTreasureAlert(userId: string, alertId: string) {
   await prisma.reviewAlert.updateMany({ where: { id: alertId, userId, status: "OFFERED" }, data: { status: "DISMISSED" } });
