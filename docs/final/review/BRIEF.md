@@ -14,6 +14,12 @@ other reviewers. Your file is a text dump of 15 lessons (`.tmp/review/world-NNa.
   Japanese grades 1-2 (e.g. 日・月・小・大・名前・先生・山・音), but harder kanji (e.g. 称・単数・港・都・王国 for this age) should
   be kana. Grade 3-4 children can see letters and single short words, but still no sentence reading/writing tasks
   ("Read this sentence", "Write it down", 音読 of sentences). Short listen-and-say is fine.
+- **Lessons 601-800 are taken by 4th graders (age 9-10).** Child-facing Japanese MAY use kanji taught in Japanese grades 1-3
+  (e.g. 日・名前・先生・音・島・港・世界・夏休み・練習・発表・問題), but kanji from grade 4 and up (e.g. 英・節・勢・複・過・詞・現在・完了・縮・劇・描・洞)
+  should be kana, and grammar jargon (過去形・現在完了・短縮形・複合語・母音・子音) should be child words (すぎた かたち・みじかく した かたち など, as in worlds 15-20).
+  Same task rule as grade 3: letters and single short words are fine, but no sentence reading/writing tasks for the child
+  ("Read this sentence", "Write it down", "write a letter/diary", 音読 of sentences) → say/tell versions. A child at L601-800 is a 4th grader:
+  text that makes the child a 5th/6th grader, graduating or entering junior high is wrong (objective).
 - Many middle worlds were first written for older kids (topics like 中学校の入学式・部活・小6 はっぴょうかい). Our child at
   L301-600 is in 2nd/3rd grade: child-facing words like 小6・ちゅうがっこう(as "we start junior high")・6ねんせい that assume
   the child's own grade are wrong (objective). Talking ABOUT older kids (Riko's big brother joins a club) is fine.
