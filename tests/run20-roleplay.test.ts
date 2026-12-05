@@ -166,7 +166,7 @@ describe("run20: ロールプレイ台本の データ チェック", () => {
     expect(withRp.length).toBe(1200);
     const issues = withRp.flatMap((l) => simulateConversation(l.lessonNo, l.conversation!));
     expect(issues).toEqual([]);
-  });
+  }, 120_000); // ふだん 約 14 秒。PC が 重い（check:all の とちゅう）と 30 秒を こえた
 
   it("world-NN.json の 台本は scripts/roleplay/world-NN.ts と おなじ（npm run roleplay:merge -- NN）", () => {
     expect(SCRIPTED.length).toBe(SCRIPTED_WORLDS.length * 30);

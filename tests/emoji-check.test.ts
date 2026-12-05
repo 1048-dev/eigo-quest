@@ -57,7 +57,7 @@ describe("run19: 絵文字の 確認（check:emoji）", () => {
     const r = await runEmojiChecks({ questions: false, sources: false });
     expect(r.counts["レッスン"]).toBe(1200);
     expect(r.problems).toEqual([]);
-  }, 120_000);
+  }, 300_000); // run20: PC が 重いと 120 秒を こえる ことが あった（ひとりで うごかすと ずっと はやい。おなじ 中身は check:emoji でも しらべる）
 
   it("出題（いくつかの レッスンと その テスト）にも 問題が ない", async () => {
     const lessons = LESSONS.filter((l) => [1, 5, 10, 18, 29, 71, 100, 131, 400, 664, 933, 1134, 1200].includes(l.lessonNo));
