@@ -9,6 +9,7 @@ import { teacherVideoUrl } from "@/lib/teacherVideo/manifest";
 import { getLesson, itemsInRange, itemsOfLesson } from "./index";
 import { shuffle } from "./shuffle";
 import { canPicture, isPictureEmoji } from "./emoji";
+import { MeaningSet, emojiKey } from "./choiceMeaning";
 import { FIRST_LAZY_PHONICS_WORLD, LAST_PHONICS_WORLD, assertPhonicsLoaded, worldPhonics, type WorldPhonicsQuestion } from "./phonicsWorlds";
 import { focusExampleWord, spokenPhonicsWord } from "./phonicsButtons";
 import { VOWEL_TEAMS, VOWEL_TEAM_INTRO, possibleSounds, shortVowelOf, teamSound } from "./vowelTeams";
@@ -459,10 +460,18 @@ function distractors(target: LearningItemDef, pool: readonly LearningItemDef[], 
   const seenText = new Set([target, ...taken].map((t) => norm(t.text)));
   const seenJa = new Set([target, ...taken].map((t) => t.ja.trim()));
   const out: LearningItemDef[] = [];
+  const jaSet = new MeaningSet();
+  const textSet = new MeaningSet();
+  for (const c of [target, ...taken]) { jaSet.add(c.ja); textSet.add(c.text); }
   for (const p of shuffle(pool, rng)) {
     if (out.length >= n) break;
     if (p.id === target.id || p.kind !== target.kind) continue;
     if (seenText.has(norm(p.text)) || seenJa.has(p.ja.trim())) continue;
+    // run20 C: 意味の かさなる ことば（さようなら／バイバイ・「げんき？」と「げんき？ ― げんきだよ。」）は ならべない
+    // （絵の 選択肢の おなじ 絵文字は pictureDistractors と distinctKey が のぞく）
+    if (jaSet.clashes(p.ja) || textSet.clashes(p.text)) continue;
+    jaSet.add(p.ja);
+    textSet.add(p.text);
     seenText.add(norm(p.text));
     seenJa.add(p.ja.trim());
     out.push(p);
@@ -475,13 +484,13 @@ function distractors(target: LearningItemDef, pool: readonly LearningItemDef[], 
  * （まえは おなじ 📅 の 曜日や 👋 の hello / goodbye が ならぶ ことが あった）
  */
 function pictureDistractors(target: LearningItemDef, pool: readonly LearningItemDef[], n: number, rng: () => number, taken: readonly LearningItemDef[] = []) {
-  const seen = new Set([target, ...taken].map((t) => t.emoji));
+  const seen = new Set([target, ...taken].map((t) => emojiKey(t.emoji)));
   const cands = pool.filter((p) => p.kind === "WORD" && canPicture(p));
   const out: LearningItemDef[] = [];
   for (const p of distractors(target, cands, cands.length, rng, taken)) {
     if (out.length >= n) break;
-    if (seen.has(p.emoji)) continue;
-    seen.add(p.emoji);
+    if (seen.has(emojiKey(p.emoji))) continue;
+    seen.add(emojiKey(p.emoji));
     out.push(p);
   }
   return out;
@@ -598,7 +607,7 @@ export function makeQuestion(item: LearningItemDef, type: QuestionType, pool: re
     }
     case "tpr_reflex": {
       // run19: うごきの 選択肢は ぜんぶ ちがう 絵（絵が ない／絵文字で ない うごきは まぜない）
-      const choices = opts((i) => `${i.emoji ?? ""} ${i.ja}`, 3, (i) => (i.emoji && isPictureEmoji(i.emoji) ? i.emoji : undefined));
+      const choices = opts((i) => `${i.emoji ?? ""} ${i.ja}`, 3, (i) => (i.emoji && isPictureEmoji(i.emoji) ? emojiKey(i.emoji) : undefined));
       return { ...base, type, skill: "LISTENING", promptJa: "めいれいを きいたら すぐに うごきを えらぼう！", audioText: item.text,
         choices, answer: correctId, timeLimitMs: 4000,
         explanationJa: `「${item.text}」は「${item.ja}」。からだを うごかしながら いうと おぼえやすいよ。` };

@@ -1,0 +1,151 @@
+/**
+ * run20 C: 選択肢の 意味の かさなり。子どもに とって 2つ とも 正解に みえる 選択肢を 出さない。
+ *  - おなじ 意味（記号・空白・絵文字を のぞくと おなじ。ひらがな／カタカナの ちがいも おなじ）
+ *  - なかまの ことば（さようなら／バイバイ、こんにちは／やあ、goodbye／bye など）
+ *  - 1つが もう 1つに まるごと 入って いる（「げんき？」と「げんき？ ― げんきだよ。」、"Thank you" と "Thank you very much"）
+ *  - おなじ 絵文字（さいしょの 絵文字が おなじ）
+ * 問題を 作る ところ（questions.ts の distractors）と データの チェック（scripts/lib/dataCheck.ts）の 両方で つかう。
+ */
+
+/** なかまの ことば（どれか 2つが ならぶと どちらも 正解に みえる） */
+const SYNONYM_GROUPS: readonly (readonly string[])[] = [
+  ["さようなら", "さよなら", "バイバイ", "ばいばい", "またね", "じゃあね", "じゃあまたね", "またあとでね", "またあした"],
+  ["こんにちは", "やあ", "ハロー", "はろー", "どうも"],
+  ["ありがとう", "ありがとうございます", "サンキュー", "どうもありがとう"],
+  ["ごめんなさい", "ごめんね", "ごめん", "すみません"],
+  ["おはよう", "おはようございます"],
+  ["おやすみ", "おやすみなさい"],
+  ["はい", "うん", "ええ"],
+  ["いいえ", "ううん", "いや"],
+  ["げんき", "げんきだよ", "げんきです"],
+  ["goodbye", "bye", "byebye", "seeyou", "seeyoulater", "seeyousoon"],
+  ["hello", "hi", "hey"],
+  ["thankyou", "thanks", "thanksalot", "thankyouverymuch"],
+  ["sorry", "imsorry"],
+  ["yes", "yeah", "yep"],
+  ["no", "nope"],
+  ["big", "large"],
+  ["small", "little"],
+];
+
+const EMOJI = /\p{Extended_Pictographic}/u;
+
+/** 意味を くらべる ための 形（カタカナ → ひらがな・記号／空白／絵文字を とる・英語は 小文字） */
+export function meaningKey(label: string): string {
+  return label
+    .normalize("NFKC")
+    .replace(/[ァ-ヶ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60))
+    .toLowerCase()
+    .replace(/\p{Extended_Pictographic}|‍|️/gu, "")
+    .replace(/[\s\p{P}\p{S}ー〜～]/gu, "");
+}
+
+const GROUP_OF = new Map<string, number>();
+SYNONYM_GROUPS.forEach((g, i) => g.forEach((w) => GROUP_OF.set(meaningKey(w), i)));
+
+/** 文を 区切りで わけた かたまり（「げんき？ ― げんきだよ。」→ げんき / げんきだよ） */
+function segments(label: string): string[] {
+  return label.split(/[―—\-、。，．,.!?！？・/／()（）「」『』"“”]+|\s{2,}/).map(meaningKey).filter(Boolean);
+}
+
+const GRAPHEMES = new Intl.Segmenter("en", { granularity: "grapheme" });
+
+/** 絵文字の くらべる 形（男女・はだの いろ・異体字セレクタを とる。🏃‍♀️ と 🏃 は おなじ 絵） */
+export function emojiKey(emoji: string | undefined): string | undefined {
+  return emoji?.replace(/‍[♀♂]️?|[\u{1F3FB}-\u{1F3FF}]|️/gu, "");
+}
+
+/** さいしょの 絵文字（🧑‍🏫 と 🧑‍⚕️ は ちがう。🦸‍♂️ と 🦸 は 男女・はだの いろ だけ ちがう おなじ 絵） */
+function firstEmoji(label: string): string | null {
+  for (const { segment } of GRAPHEMES.segment(label)) {
+    if (EMOJI.test(segment)) return emojiKey(segment) ?? null;
+  }
+  return null;
+}
+
+/**
+ * 2つの 選択肢が 子どもに おなじ 意味に みえるか。みえる ときは わけ、ちがえば null。
+ * （ことばの 一部が おなじ「あか」と「あかちゃん」は かさならない。区切りで わけた かたまり／英語の ことば まるごとで くらべる）
+ */
+export function meaningClash(a: string, b: string): string | null {
+  const sa = sig(a);
+  const sb = sig(b);
+  // 絵文字 だけの 選択肢（🐱🛏️ / 🐱📦、🍎 / 🍎🍎）は 絵ぜんたいで くらべる。絵文字 ＋ ことば（👋 てを ふる）は さいしょの 絵文字で
+  if (!sa.key && !sb.key) {
+    const wa = emojiKey(a.replace(/\s/g, ""));
+    return wa && wa === emojiKey(b.replace(/\s/g, "")) ? `おなじ 絵 ${a}` : null;
+  }
+  const ea = firstEmoji(a);
+  const eb = firstEmoji(b);
+  if (ea && eb && ea === eb && sa.key && sb.key) return `おなじ 絵文字 ${ea}`;
+  if (!sa.key || !sb.key) return null;
+  if (sa.key === sb.key) return "おなじ 意味";
+  if (sa.group !== undefined && sa.group === sb.group) return "なかまの ことば";
+  // 1つが もう 1つの かたまりに まるごと 入って いる
+  if (sa.segs.includes(sb.key)) return `「${b}」が「${a}」に 入って いる`;
+  if (sb.segs.includes(sa.key)) return `「${a}」が「${b}」に 入って いる`;
+  // 英語: ことば まるごと（2語 いじょう）が もう 1つの はじめに ある（Thank you / Thank you very much）
+  if (sa.full && sb.prefixes.includes(sa.full)) return `「${sa.full}」が もう 1つの はじめに ある`;
+  if (sb.full && sa.prefixes.includes(sb.full)) return `「${sb.full}」が もう 1つの はじめに ある`;
+  return null;
+}
+
+interface Sig { key: string; group?: number; segs: string[]; prefixes: string[]; full: string | null }
+const SIG_CACHE = new Map<string, Sig>();
+
+/** meaningClash と おなじ 見かた（絵文字 いがい）を 集合で しらべる ための しるし（キャッシュ つき） */
+function sig(label: string): Sig {
+  let s = SIG_CACHE.get(label);
+  if (s) return s;
+  const key = meaningKey(label);
+  const segs = segments(label);
+  const words = label.toLowerCase().match(/[a-z']+/g) ?? [];
+  const prefixes: string[] = [];
+  for (let n = 2; n < words.length; n++) prefixes.push(words.slice(0, n).join(" "));
+  s = { key, group: GROUP_OF.get(key), segs: segs.length > 1 ? segs : [], prefixes, full: words.length >= 2 ? words.join(" ") : null };
+  SIG_CACHE.set(label, s);
+  return s;
+}
+
+/**
+ * 選んだ 選択肢の 集合。add した ものと 意味の かさなる ラベルを clashes が みつける（問題を 作る ときの 速い 版。O(1) に ちかい）
+ */
+export class MeaningSet {
+  private keys = new Set<string>();
+  private groups = new Set<number>();
+  private segs = new Set<string>();
+  private fulls = new Set<string>();
+  private prefixes = new Set<string>();
+
+  clashes(label: string): boolean {
+    const s = sig(label);
+    if (!s.key) return false;
+    if (this.keys.has(s.key) || this.segs.has(s.key)) return true;
+    if (s.group !== undefined && this.groups.has(s.group)) return true;
+    if (s.segs.some((x) => this.keys.has(x))) return true;
+    if (s.full && this.prefixes.has(s.full)) return true;
+    return s.prefixes.some((p) => this.fulls.has(p));
+  }
+
+  add(label: string): void {
+    const s = sig(label);
+    if (!s.key) return;
+    this.keys.add(s.key);
+    if (s.group !== undefined) this.groups.add(s.group);
+    s.segs.forEach((x) => this.segs.add(x));
+    if (s.full) this.fulls.add(s.full);
+    s.prefixes.forEach((p) => this.prefixes.add(p));
+  }
+}
+
+/** 選択肢ぜんぶの なかで 意味の かさなる ペア */
+export function choiceMeaningProblems(labels: readonly string[]): string[] {
+  const out: string[] = [];
+  for (let i = 0; i < labels.length; i++) {
+    for (let j = i + 1; j < labels.length; j++) {
+      const why = meaningClash(labels[i], labels[j]);
+      if (why) out.push(`選択肢の 意味が かさなる「${labels[i]}」/「${labels[j]}」（${why}）`);
+    }
+  }
+  return out;
+}

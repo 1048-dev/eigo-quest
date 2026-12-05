@@ -12,6 +12,7 @@ import {
   type LessonStep, type Question,
 } from "../../src/lib/curriculum/questions";
 import { shuffle } from "../../src/lib/curriculum/shuffle";
+import { choiceMeaningProblems } from "../../src/lib/curriculum/choiceMeaning";
 import { buildPassage, type PassageStep } from "../../src/lib/curriculum/passage";
 import { FIRST_LAZY_PHONICS_WORLD, LAST_PHONICS_WORLD, worldPhonics } from "../../src/lib/curriculum/phonicsWorlds";
 import { LESSONS_PER_MONTH_PACK, monthPack, monthPackCount } from "../../src/lib/curriculum/stages";
@@ -107,6 +108,9 @@ export function questionProblems(q: Question, where: string): string[] {
     const labels = cs.map((c) => c.label.trim());
     if (labels.some((l) => !l)) bad("からっぽの 選択肢");
     if (new Set(labels).size !== labels.length) bad(`選択肢が かさなる: ${labels.join(" / ")}`);
+    // run20 C: 2つ とも 正解に みえる 選択肢（さようなら／バイバイ・「げんき？」と「げんき？ ― げんきだよ。」・おなじ 絵文字）
+    // （フォニックスは つづり・強勢の ちがいを えらぶ 問題なので のぞく: MAG-net-ic / mag-NET-ic、we'll / wel'l）
+    else if (q.type !== "phonics_sound") for (const m of choiceMeaningProblems(labels)) bad(m);
     for (const l of labels) if (TEMPLATE_BUG.test(l)) bad(`選択肢に「${l}」`);
     const right = cs.find((c) => c.id === q.answer);
     if (!right) bad(`正解「${q.answer}」が 選択肢（${cs.map((c) => c.id).join(",")}）に ない`);
@@ -207,6 +211,7 @@ export function passageProblems(step: PassageStep, where: string): string[] {
     if (!q.choices.some((c) => c.id === q.answer)) out.push(`${at}: 正解が 選択肢に ない`);
     if (q.choices.length < 2) out.push(`${at}: 選択肢が ${q.choices.length}`);
     if (new Set(q.choices.map((c) => c.label)).size !== q.choices.length) out.push(`${at}: おなじ 選択肢`);
+    else for (const m of choiceMeaningProblems(q.choices.map((c) => c.label))) out.push(`${at}: ${m}`);
     if (!q.explanationJa.trim() || !q.promptJa.trim()) out.push(`${at}: 問題文／解説が からっぽ`);
     for (const x of [q.promptJa, q.explanationJa, ...q.choices.map((c) => c.label)]) if (TEMPLATE_BUG.test(x)) out.push(`${at}: 「${x}」`);
   }
@@ -576,6 +581,7 @@ export function storyProblems(s: Story): string[] {
     if (!storyWordInText(w.en, text)) out.push(`${s.id}: あたらしい ことば「${w.en}」が 本文に ない`);
   }
   for (const [i, q] of s.questions.entries()) if (JA.test(q.q) || !JA.test(q.qJa)) out.push(`${s.id}: Q${i + 1} の 英語 / 日本語`);
+  for (const [i, q] of s.questions.entries()) for (const m of choiceMeaningProblems(q.choices)) out.push(`${s.id}: Q${i + 1} ${m}`);
   return out;
 }
 
@@ -583,6 +589,7 @@ export function yearlyProblems(test: YearlyTest): { problems: string[]; items: n
   const out = validateYearlyTest(test);
   const at = (m: string) => out.push(`stage ${test.stage}: ${m}`);
   const items = [...test.listening, ...test.reading];
+  for (const i of items) for (const m of choiceMeaningProblems(i.choices)) at(`${i.id}: ${m}`);
   const right = Object.fromEntries(items.map((i) => [i.id, i.answer]));
   const g = gradeChoices(items, right);
   if (g.percent !== 100) at(`正しい こたえで ${g.percent}%`);
