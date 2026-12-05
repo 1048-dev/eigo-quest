@@ -59,7 +59,7 @@ export const WORLD_14: LessonRolePlay[] = [
   L(393, "birimo", [
     T("Let's play bakery! I'm the baker. Good morning! What would you like?", "パンやさんごっこを しよう！ ぼくは パンやさん。おはよう！ なにに する？", [
       ["Can I have some bread, please?", "パンを ください。", "Sure! Coming right up!", "いいよ！ すぐ だすね！"],
-      ["Can I have some rolls, please?", "ロールパンを ください。", "Sure! Two rolls!", "いいよ！ ロールパン 2こ！"],
+      ["Can I have some rolls, please?", "ロールパンを ください。", "Sure! Here are some rolls!", "いいよ！ はい、ロールパン！"],
     ]),
     T("Here you go. Fresh and warm!", "はい、どうぞ。やきたてで あたたかいよ！", [
       ["Thank you!", "ありがとう！", "You're welcome!", "どういたしまして！"],
@@ -91,7 +91,7 @@ export const WORLD_14: LessonRolePlay[] = [
     ]),
     T("Your friends are thirsty, too. What do they want?", "ともだちも のどが かわいてるよ。なにが いいかな？", [
       ["Two glasses of apple juice, please.", "りんごジュースを 2はい ください。", "OK! One, two. Here you go!", "いいよ！ 1、2。はい、どうぞ！"],
-      ["Two glasses of orange juice, please.", "オレンジジュースを 2はい ください。", "Sure! Two orange juices!", "いいよ！ オレンジジュース 2はい！"],
+      ["Two glasses of orange juice, please.", "オレンジジュースを 2はい ください。", "Sure! Two glasses of orange juice!", "いいよ！ オレンジジュース 2はい！"],
     ]),
     T("Our teacher wants a hot drink. What can I make?", "せんせいは あたたかい のみものが ほしいって。なにを つくろうか？", [
       ["A cup of tea, please.", "こうちゃを 1ぱい ください。", "Sure! A hot cup of tea!", "いいよ！ あつい こうちゃ！"],
@@ -217,8 +217,8 @@ export const WORLD_14: LessonRolePlay[] = [
       ["Of course! Here's a bag.", "もちろん！ はい、ふくろ。", "Thanks! It's a nice bag!", "ありがとう！ すてきな ふくろ！"],
     ]),
     T("OK, I'm done shopping! Bye!", "よし、かいもの おしまい！ バイバイ！", [
-      ["Bye! Have a nice day!", "バイバイ！ よい 1にちを！", "Thanks! Bye!", "ありがとう！ バイバイ！"],
-      ["Thank you! See you! Have a nice day!", "ありがとう！ またね！ よい 1にちを！", "Thanks! See you!", "ありがとう！ またね！"],
+      ["Bye! Have a nice day!", "バイバイ！ よい いちにちを！", "Thanks! Bye!", "ありがとう！ バイバイ！"],
+      ["Thank you! See you! Have a nice day!", "ありがとう！ またね！ よい いちにちを！", "Thanks! See you!", "ありがとう！ またね！"],
     ]),
   ], ["You're a great cashier!", "きみは すてきな レジの かかりだね！"]),
 
@@ -241,7 +241,7 @@ export const WORLD_14: LessonRolePlay[] = [
     ]),
     T("Now ask me the price!", "じゃあ、ねだんを きいて！", [
       ["How much are they?", "いくらですか？", "They're only a hundred yen!", "たった 100えん！"],
-      ["How much is it all together?", "ぜんぶで いくら？", "It's eighty yen!", "80えんだよ！"],
+      ["How much is it altogether?", "ぜんぶで いくら？", "It's eighty yen!", "80えんだよ！"],
     ]),
     T("Thanks for coming! Our shop is so busy! Is it fun?", "きて くれて ありがとう！ おみせ、おおいそがし！ たのしい？", [
       ["Yes! Shops are so fun!", "うん！ おみせって とても たのしい！", "I think so, too!", "わたしも そう おもう！"],
@@ -325,11 +325,11 @@ export const WORLD_14: LessonRolePlay[] = [
       ["It smells good!", "いい においが する！", "Yes! Sweet and warm!", "そう！ あまくて あたたかい！"],
       ["Wow! It smells so good!", "わあ！ とても いい におい！", "I know! I'm so hungry!", "でしょ！ おなか ペコペコ！"],
     ]),
-    T("Look at them! How do they look?", "みて！ どう みえる？", [
-      ["It looks delicious.", "おいしそう。", "They're golden and fluffy!", "きつねいろで ふわふわ！"],
-      ["They look so yummy!", "とても おいしそう！", "Yes! Golden and fluffy!", "うん！ きつねいろで ふわふわ！"],
+    T("Look at this pancake! How does it look?", "この パンケーキを みて！ どう みえる？", [
+      ["It looks delicious.", "おいしそう。", "It's golden and fluffy!", "きつねいろで ふわふわ！"],
+      ["It looks so yummy!", "とても おいしそう！", "Yes! Golden and fluffy!", "うん！ きつねいろで ふわふわ！"],
     ]),
-    T("Let's try them! How do they taste?", "たべてみよう！ どんな あじ？", [
+    T("Let's try it! How does it taste?", "たべてみよう！ どんな あじ？", [
       ["It tastes sweet!", "あまい！", "Yes! Sweet and soft!", "そう！ あまくて やわらかい！"],
       ["It tastes great! I love it!", "とても おいしい！ だいすき！", "Me too!", "わたしも！"],
     ]),
@@ -419,7 +419,7 @@ export const WORLD_14: LessonRolePlay[] = [
   ], ["What a yummy night at the food stalls!", "やたいで おいしい よるだったね！"]),
 
   L(408, "haru", [
-    T("Let's play restaurant! I'm your waiter. Here's the menu!", "レストランごっこを しよう！ ぼくが ウエイター。はい、メニュー！", [
+    T("Let's play restaurant! I'm your waiter. Here's the menu!", "レストランごっこを しよう！ ぼくが ウェイター。はい、メニュー！", [
       ["Thank you!", "ありがとう！", "You're welcome! Take your time.", "どういたしまして！ ゆっくり えらんでね。"],
       ["Thanks! Everything looks good!", "ありがとう！ ぜんぶ おいしそう！", "The cake is very popular!", "ケーキが とても にんきだよ！"],
     ]),
@@ -506,7 +506,7 @@ export const WORLD_14: LessonRolePlay[] = [
     ]),
     T("And look, curry! Which country?", "それに、カレー！ どこの くに？", [
       ["People in India eat a lot of curry.", "インドの ひとは カレーを たくさん たべるよ。", "Yes! Lots of spicy curry!", "そう！ からい カレーが いっぱい！"],
-      ["India! People eat a lot of curry there.", "インド！ あそこでは カレーを たくさん たべるよ。", "Right!", "そうだね！"],
+      ["India! People eat a lot of curry there.", "インド！ そこでは カレーを たくさん たべるよ。", "Right!", "そうだね！"],
     ]),
     T("Who eats a lot of fish?", "さかなを たくさん たべるのは だれ？", [
       ["People in Japan eat a lot of fish!", "にほんの ひとは さかなを たくさん たべるよ！", "Yes! Kiko does, too!", "そう！ キコもね！"],
@@ -658,7 +658,7 @@ export const WORLD_14: LessonRolePlay[] = [
       ["It's a little sweet. I love it!", "すこし あまい。だいすき！", "Sweet and yummy!", "あまくて おいしそう！"],
     ]),
     T("My dad puts in lots of vegetables. What's in your favorite food?", "ぼくの パパは やさいを たくさん いれるんだ。きみの すきな たべものには なにが はいってる？", [
-      ["There are carrots and potatoes.", "にんじんと じゃがいもが はいってる。", "Yum! Just like my dad's curry!", "おいしそう！ ぼくの パパの カレーと おなじ！"],
+      ["It has carrots and potatoes.", "にんじんと じゃがいもが はいってる。", "Yum! Just like my dad's curry!", "おいしそう！ ぼくの パパの カレーと おなじ！"],
       ["It has eggs and onions.", "たまごと たまねぎが はいってる。", "Sounds yummy!", "おいしそう！"],
     ]),
     T("Do you help cook it?", "きみも つくるのを てつだう？", [
