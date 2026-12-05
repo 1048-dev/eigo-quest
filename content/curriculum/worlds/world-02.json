@@ -931,7 +931,7 @@
           {
             "kind": "phonics",
             "lang": "mix",
-            "say": "おとの じかん。きのうの a の おと、おぼえてる？ くちを よこに ひいて /æ/. きょうは m, a, p. map! map は「ちず」。",
+            "say": "おとの じかん。まえの かいの a の おと、おぼえてる？ くちを よこに ひいて /æ/. きょうは m, a, p. map! map は「ちず」。",
             "subtitleJa": "a の おと /æ/。m-a-p を つなげて map（ちず）！",
             "subtitleEn": "/æ/ m, a, p. map!",
             "gesture": "mime",
@@ -1373,8 +1373,8 @@
                   "en": "Thanks! Let's draw a cat!",
                   "ja": "ありがとう！ ねこを かこう！",
                   "reply": {
-                    "en": "Yes! A cat and a flower!",
-                    "ja": "うん！ ねこと はな！"
+                    "en": "Yes! Let's draw a big cat!",
+                    "ja": "うん！ おおきな ねこを かこう！"
                   }
                 }
               ]
@@ -1783,14 +1783,15 @@
           "ham",
           "jam"
         ],
-        "tipJa": "f-a-n → fan！ -an と -am の なかまを よもう。a は いつも「ア」と「エ」の あいだの おと。"
+        "tipJa": "f-a-n → fan！ -an と -am の なかまを よもう。この a は「ア」と「エ」の あいだの おと。"
       },
       "vocab": [
         {
           "en": "animal",
           "ja": "どうぶつ",
           "emoji": "🐾",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "panda",
@@ -1920,7 +1921,7 @@
               "answers": [
                 {
                   "en": "Me too! They're cute!",
-                  "ja": "ぼくも！ かわいいよね！",
+                  "ja": "わたしも！ かわいいよね！",
                   "reply": {
                     "en": "Koala friends!",
                     "ja": "コアラ なかま！"
@@ -2296,7 +2297,7 @@
         ],
         "testPoints": [
           "すきな もの・すきな ことを つづけて いえる",
-          "a の CVC ことば（cat, map, bag, fan）を よめる"
+          "a の みじかい ことば（cat, map, bag, fan）を よめる"
         ]
       },
       "tpr": [
@@ -2497,7 +2498,7 @@
               "answers": [
                 {
                   "en": "This is my picture.",
-                  "ja": "これが ぼくの え。",
+                  "ja": "これ、かいた えだよ。",
                   "reply": {
                     "en": "Wow! I love it!",
                     "ja": "わあ！ すごく いいね！"
@@ -2505,7 +2506,7 @@
                 },
                 {
                   "en": "Look! It's my dog.",
-                  "ja": "みて！ ぼくの いぬ。",
+                  "ja": "みて！ うちの いぬ。",
                   "reply": {
                     "en": "So cute!",
                     "ja": "かわいい！"
@@ -2524,7 +2525,7 @@
         "highlightsJa": [
           "I'm ～. I like ～. で はっぴょう できたね",
           "ともだちの はっぴょうに はくしゅしたよ",
-          "a の CVC ことばを ぜんぶ よめたよ"
+          "a の ことばを ぜんぶ よめたよ"
         ]
       },
       "teacher": {
@@ -2550,12 +2551,12 @@
             "lang": "mix",
             "say": "きょうは まとめの かい。これまでの ことばを ぜんぶ つかうよ。I'm で なまえ、I like で すきな もの、そして This is my friend, で ともだちの しょうかい。つなげて はっぴょう できたら ゴールだよ。",
             "subtitleJa": "きょうの ゴール：I'm ～.（なまえ）、I like ～.（すきな もの）、This is my friend, ～.（ともだち）を つなげて はっぴょう。",
-            "subtitleEn": "What do you like? / I like ～. / This is my friend, ～.",
+            "subtitleEn": "I'm ～. / I like ～. / This is my friend, ～.",
             "gesture": "point",
             "slide": {
               "title": "きょうの ゴール",
               "items": [
-                "What do you like? / I like ～. / This is my friend, ～."
+                "I'm ～. / I like ～. / This is my friend, ～."
               ],
               "emoji": "🎯"
             }
@@ -2966,7 +2967,7 @@
               "answers": [
                 {
                   "en": "I want a cookie, too.",
-                  "ja": "ぼくも クッキーが ほしい。",
+                  "ja": "わたしも クッキーが ほしい。",
                   "reply": {
                     "en": "OK! Two cookies!",
                     "ja": "いいよ！ クッキー 2つ！"
@@ -2974,10 +2975,10 @@
                 },
                 {
                   "en": "I want candy.",
-                  "ja": "キャンディーが ほしい。",
+                  "ja": "あめが ほしい。",
                   "reply": {
                     "en": "OK! Candy for you!",
-                    "ja": "いいよ！ キャンディーね！"
+                    "ja": "いいよ！ あめね！"
                   }
                 },
                 {
@@ -4796,7 +4797,7 @@
                   "en": "I like the lemon!",
                   "ja": "レモンが すき！",
                   "reply": {
-                    "en": "Wow! You like sour!",
+                    "en": "Wow! You like sour things!",
                     "ja": "わあ！ すっぱいのが すきなんだ！"
                   }
                 }
@@ -4813,7 +4814,7 @@
         "highlightsJa": [
           "sweet・sour・salty・spicy で あじを いえたね",
           "It's yummy! で おいしいを つたえたよ",
-          "l-i-d → lid！ i の CVC を よんだよ"
+          "l-i-d → lid！ i の ことばを よんだよ"
         ]
       },
       "teacher": {
@@ -5170,7 +5171,7 @@
         ],
         "testPoints": [
           "What do you want? / I want ～. で かいものが できる",
-          "i の CVC ことば（pig, sit, pin, lid）を よめる"
+          "i の みじかい ことば（pig, sit, win, lid）を よめる"
         ]
       },
       "tpr": [
@@ -5301,10 +5302,10 @@
                 },
                 {
                   "en": "I want candy, please.",
-                  "ja": "キャンディーを ください。",
+                  "ja": "あめを ください。",
                   "reply": {
                     "en": "Candy! OK!",
-                    "ja": "キャンディー！ はい！"
+                    "ja": "あめ！ はい！"
                   }
                 }
               ]
@@ -5368,7 +5369,7 @@
         "highlightsJa": [
           "おやつやさんごっこで かいものが できたね",
           "I want ～, please. と Thank you! が いえたよ",
-          "i の CVC ことばを ぜんぶ よめたよ"
+          "i の ことばを ぜんぶ よめたよ"
         ]
       },
       "teacher": {
@@ -5532,7 +5533,7 @@
           {
             "kind": "tpr",
             "lang": "mix",
-            "say": "Pay for it. おかねを はらって。100えんを どうぞ。おつりは ないかな？ ちゃんと かぞえて わたせたね。",
+            "say": "Pay for it. おかねを はらって。100えんを どうぞ。ちゃんと わたせたね。",
             "subtitleJa": "Pay for it.（おかねを はらって）。100えんを どうぞ。",
             "subtitleEn": "Pay for it.",
             "gesture": "mime",
@@ -5726,7 +5727,7 @@
           "en": "Fly high.",
           "ja": "たかく とんで。",
           "action": "つまさきだちで うでを ひろげる",
-          "emoji": "🕊️"
+          "emoji": "🛫"
         },
         {
           "en": "Land softly.",
@@ -5777,7 +5778,8 @@
         {
           "en": "fly",
           "ja": "とぶ",
-          "emoji": "🕊️"
+          "emoji": "🕊️",
+          "abstract": true
         }
       ],
       "teacherScript": "Look up! そらに なにが いるかな？きょうから いきものの ことば。「Can it fly?」「Yes, it can.」で とべるか どうか ききあおう！",
@@ -6036,7 +6038,7 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "そこへ ビリモが とびこんで きたよ。I can fly, too! ほんとかな？ ビリモは うちゅうじん だから、とべるのかも！ Can it fly? は「それは とべる？」。it は「それ」、いきものを さす ことばだよ。なまえが わからなくても、it で きけるんだ。とべるなら Yes, it can. と こたえよう。",
+            "say": "そこへ ビリモが とびこんで きたよ。I can fly, too! ほんとかな？ ビリモは うちゅうじん だから、とべるのかも！ Can it fly? は「それは とべる？」。it は「それ」。ここでは いきものを さして いるよ。なまえが わからなくても、it で きけるんだ。とべるなら Yes, it can. と こたえよう。",
             "subtitleJa": "ビリモ「ぼくも とべるよ！」 Can it fly? は「それは とべる？」。とべるなら Yes, it can.",
             "subtitleEn": "I can fly, too! / Can it fly? Yes, it can.",
             "gesture": "nod",
@@ -7368,8 +7370,8 @@
           {
             "kind": "wrap",
             "lang": "mix",
-            "say": "きょうは むしの ことばを 5つ おぼえて、I see a で みつけた ものを いえたね。hop の o の おとも よめた。もう むしはかせだね！ このあと キコちゃんと おはなし してみてね。See you!",
-            "subtitleJa": "むしの ことば 5つと I see a ～. が できたね。o の おとも ばっちり。このあと キコちゃんと おはなし してみてね。またね！",
+            "say": "きょうは むしの ことばを おぼえて、I see a で みつけた ものを いえたね。hop の o の おとも よめた。もう むしはかせだね！ このあと キコちゃんと おはなし してみてね。See you!",
+            "subtitleJa": "むしの ことばと I see a ～. が できたね。o の おとも ばっちり。このあと キコちゃんと おはなし してみてね。またね！",
             "subtitleEn": "You're a bug expert! Talk with Kiko next. See you!",
             "gesture": "clap",
             "slide": {
@@ -7636,7 +7638,7 @@
         "highlightsJa": [
           "It can ～. で いきものの できる ことを いえたね",
           "どうぶつに なりきって うごいたよ",
-          "b-o-x → box！ o の CVC を よんだよ"
+          "b-o-x → box！ o の ことばを よんだよ"
         ]
       },
       "teacher": {
@@ -7915,9 +7917,9 @@
           {
             "kind": "check",
             "lang": "mix",
-            "say": "クイズ！ チーターに ぴったりなのは どっち？ It can run fast. それとも Move slowly.",
-            "subtitleJa": "クイズ！ チーターに ぴったりなのは「はやく はしれる」と「ゆっくり うごいて」の どっち？",
-            "subtitleEn": "It can run fast. / Move slowly.",
+            "say": "クイズ！ チーターに ぴったりなのは どっち？ It can run fast. それとも It can't run fast.",
+            "subtitleJa": "クイズ！ チーターに ぴったりなのは「はやく はしれる」と「はやく はしれない」の どっち？",
+            "subtitleEn": "It can run fast. / It can't run fast.",
             "gesture": "think",
             "slide": {
               "title": "クイズ",
@@ -7993,7 +7995,7 @@
         ],
         "testPoints": [
           "Can it ～? の しつもんで いきものを あてられる",
-          "o の CVC ことば（dog, hot, hop, box）を よめる"
+          "o の みじかい ことば（dog, hot, hop, box）を よめる"
         ]
       },
       "tpr": [
@@ -8060,7 +8062,8 @@
         {
           "en": "animal",
           "ja": "どうぶつ",
-          "emoji": "🐾"
+          "emoji": "🐾",
+          "abstract": true
         }
       ],
       "teacherScript": "Quiz time! きょうは まとめ。「Can it fly?」「Can it swim?」の しつもんで ヒントを あつめて、いきものを あてよう！",
@@ -8197,8 +8200,8 @@
                   "en": "No, it can't.",
                   "ja": "ううん、およげない。",
                   "reply": {
-                    "en": "Hmm... a cat? A dog? So hard!",
-                    "ja": "うーん… ねこ？ いぬ？ むずかしい！"
+                    "en": "Hmm... a cat? A snail? So hard!",
+                    "ja": "うーん… ねこ？ カタツムリ？ むずかしい！"
                   }
                 }
               ]
@@ -8214,7 +8217,7 @@
         "highlightsJa": [
           "しつもんを して いきものクイズに こたえられたね",
           "Yes, it can. / No, it can't. を つかいわけたよ",
-          "o の CVC ことばを ぜんぶ よめたよ"
+          "o の ことばを ぜんぶ よめたよ"
         ]
       },
       "teacher": {
@@ -8740,7 +8743,7 @@
               "answers": [
                 {
                   "en": "Here! This is my room.",
-                  "ja": "ここ！ これが ぼくの へや。",
+                  "ja": "ここ！ これが わたしの へや。",
                   "reply": {
                     "en": "Cool! I like your room!",
                     "ja": "かっこいい！ きみの へや すき！"
@@ -9329,7 +9332,7 @@
                 },
                 {
                   "en": "Wait! Where is my cap?",
-                  "ja": "まって！ ぼくの ぼうしは どこ？",
+                  "ja": "まって！ わたしの ぼうしは どこ？",
                   "reply": {
                     "en": "Ha ha! It's on your head!",
                     "ja": "あはは！ きみの あたまの うえ！"
@@ -10516,7 +10519,7 @@
         "highlightsJa": [
           "Clean up, please. で おかたづけ できたね",
           "Put ～ in the box. の めいれいで うごいたよ",
-          "l-e-g → leg！ e の CVC を よんだよ"
+          "l-e-g → leg！ e の ことばを よんだよ"
         ]
       },
       "teacher": {
@@ -10875,7 +10878,7 @@
         ],
         "testPoints": [
           "Where is ～? に on / in / under で こたえられる",
-          "e の CVC ことば（bed, pen, net, leg）を よめる"
+          "e の みじかい ことば（bed, pen, net, leg）を よめる"
         ]
       },
       "tpr": [
@@ -11073,7 +11076,7 @@
         "highlightsJa": [
           "なくしもの さがしで ばしょを きいたり こたえたり できたね",
           "on・in・under を ぜんぶ つかったよ",
-          "e の CVC ことばを ぜんぶ よめたよ"
+          "e の ことばを ぜんぶ よめたよ"
         ]
       },
       "teacher": {
@@ -12338,7 +12341,7 @@
           {
             "kind": "tpr",
             "lang": "mix",
-            "say": "こんどは バスの なか。バスが ゆれるよ！Ring the bell. チリンチリン。Hold on tight. つりかわを ぎゅっと にぎって！",
+            "say": "こんどは バスの なか。バスが ゆれるよ！ Ring the bell. ピンポーン。Hold on tight. つりかわを ぎゅっと にぎって！",
             "subtitleJa": "Ring the bell.（ベルを ならして）。Hold on tight.（しっかり つかまって）。",
             "subtitleEn": "Ring the bell. Hold on tight.",
             "gesture": "mime",
@@ -12598,7 +12601,7 @@
           {
             "speaker": "Ms. Emma",
             "en": "Stop! It's red.",
-            "ja": "とまって！あかよ。"
+            "ja": "とまって！あかだよ。"
           },
           {
             "speaker": "Kiko",
@@ -12618,7 +12621,7 @@
           {
             "speaker": "Kiko",
             "en": "No cars. Let's go!",
-            "ja": "くるま なし。いこう！"
+            "ja": "くるま、こないね。いこう！"
           }
         ],
         "aiTask": {
@@ -12660,7 +12663,7 @@
             {
               "partner": {
                 "en": "Now it's green! What do we do?",
-                "ja": "あおに なった！ どうする？"
+                "ja": "みどりに なった！ どうする？"
               },
               "answers": [
                 {
@@ -12668,12 +12671,12 @@
                   "ja": "ひだりと みぎを みて。",
                   "reply": {
                     "en": "Left... right... no cars!",
-                    "ja": "ひだり… みぎ… くるま なし！"
+                    "ja": "ひだり… みぎ… くるま、こない！"
                   }
                 },
                 {
                   "en": "Go! It's green.",
-                  "ja": "すすめ！ あおだよ。",
+                  "ja": "すすめ！ みどりだよ。",
                   "reply": {
                     "en": "Wait! Look left and right first!",
                     "ja": "まって！ さきに ひだりと みぎを みて！"
@@ -12806,7 +12809,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "せんせいと キコちゃん、ハルくんが こうさてんに ついたよ。しんごうは… あか！ Stop! It's red. OK. Let's wait. It's green now! Look left and right. No cars. Let's go!",
-            "subtitleJa": "「とまって！ あかよ。」「うん。まとう。」「みどりに なった！」「ひだりと みぎを みて。」「くるま なし。いこう！」",
+            "subtitleJa": "「とまって！ あかだよ。」「うん。まとう。」「みどりに なった！」「ひだりと みぎを みて。」「くるま、こないね。いこう！」",
             "subtitleEn": "Stop! It's red. / OK. Let's wait. / It's green now! / Look left and right. / No cars. Let's go!",
             "gesture": "open_hands",
             "slide": {
@@ -12979,7 +12982,7 @@
             "kind": "repeat",
             "lang": "mix",
             "say": "あなたの ばん。しんごうが みどりに なったよ。ともだちに おしえて あげてね。It's green now! そして ひだりと みぎを みたら、No cars. Let's go!",
-            "subtitleJa": "ともだちに「みどりに なった！」「くるま なし。いこう！」と おしえて あげよう。",
+            "subtitleJa": "ともだちに「みどりに なった！」「くるま、こないね。いこう！」と おしえて あげよう。",
             "subtitleEn": "It's green now! No cars. Let's go!",
             "gesture": "open_hands",
             "slide": {
@@ -13297,7 +13300,7 @@
         "highlightsJa": [
           "Let's go to the ～. と I want ～. を つなげられたね",
           "bakery・flower shop など おみせの ことばを おぼえたよ",
-          "b-u-s → bus！ u の CVC を よんだよ"
+          "b-u-s → bus！ u の ことばを よんだよ"
         ]
       },
       "teacher": {
@@ -13651,7 +13654,7 @@
         ],
         "testPoints": [
           "Let's go to the ～. と By ～. を つなげて いえる",
-          "u の CVC ことば（sun, hug, nut, bus）を よめる"
+          "u の みじかい ことば（sun, hug, nut, bus）を よめる"
         ]
       },
       "tpr": [
@@ -13863,7 +13866,7 @@
           ],
           "closing": {
             "en": "What a fun bus trip!",
-            "ja": "たのしい バスりょこうだね！"
+            "ja": "たのしい バスの おでかけだね！"
           }
         }
       },
@@ -13871,7 +13874,7 @@
         "highlightsJa": [
           "Let's go to the ～ by bus. で おでかけに さそえたね",
           "バスの めいれいで からだを うごかしたよ",
-          "u の CVC ことばを ぜんぶ よめたよ"
+          "u の ことばを ぜんぶ よめたよ"
         ]
       },
       "teacher": {
@@ -15095,7 +15098,7 @@
           {
             "kind": "words",
             "lang": "mix",
-            "say": "watermelon は「すいか」。ながい ことばだね。wa, ter, me, lon. goldfish は「きんぎょ」。gold は きんいろ、fish は さかな。Watermelon. Goldfish.",
+            "say": "watermelon は「すいか」。ながい ことばだね。water と melon で、watermelon. goldfish は「きんぎょ」。gold は きんいろ、fish は さかな。Watermelon. Goldfish.",
             "subtitleJa": "watermelon は「すいか」、goldfish は「きんぎょ」。",
             "subtitleEn": "watermelon, goldfish",
             "gesture": "point",
@@ -16112,7 +16115,7 @@
               "answers": [
                 {
                   "en": "I like winter, too!",
-                  "ja": "ぼくも ふゆが すき！",
+                  "ja": "わたしも ふゆが すき！",
                   "reply": {
                     "en": "Yay! Snow friends!",
                     "ja": "やった！ ゆき なかま！"
@@ -16452,7 +16455,7 @@
           {
             "kind": "check",
             "lang": "mix",
-            "say": "クイズ！ 1がつ 1にち、ともだちに あったよ。いう ことばは どっち？ Merry Christmas! それとも Happy New Year!",
+            "say": "クイズ！ 1がつ ついたち、ともだちに あったよ。いう ことばは どっち？ Merry Christmas! それとも Happy New Year!",
             "subtitleJa": "クイズ！ 1がつ 1にちの あいさつは メリー クリスマス？ あけまして おめでとう？",
             "subtitleEn": "Merry Christmas! / Happy New Year!",
             "gesture": "think",
@@ -16529,7 +16532,7 @@
         ],
         "testPoints": [
           "すきな もの・ほしい もの・ばしょ・おでかけを つづけて いえる",
-          "a i o e u の CVC ことばと ff ll ss zz を よめる"
+          "a i o e u の みじかい ことばと ff ll ss zz を よめる"
         ]
       },
       "tpr": [
@@ -16580,7 +16583,7 @@
           "bus",
           "bell"
         ],
-        "tipJa": "ワールド2で ならった CVC を ぜんぶ よもう。c-a-t、p-i-g、d-o-g、b-e-d、b-u-s！ まんなかの ぼいんを よく きいてね。b-e-ll → bell の ll も わすれずに。"
+        "tipJa": "ワールド2で ならった ことばを ぜんぶ よもう。c-a-t、p-i-g、d-o-g、b-e-d、b-u-s！ まんなかの おとを よく きいてね。b-e-ll → bell の ll も わすれずに。"
       },
       "vocab": [
         {
@@ -16615,7 +16618,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Congratulations! ワールド2 さいごの レッスン！まずは スピード TPR。どんどん はやく なるよ。さいごは ビリモの ショーで、すきな もの・ほしい もの・おでかけを ぜんぶ はなそう！あしたは ボスせんだよ。",
+      "teacherScript": "Congratulations! ワールド2 さいごの レッスン！まずは スピード チャレンジ。どんどん はやく なるよ。さいごは ビリモの ショーで、すきな もの・ほしい もの・おでかけを ぜんぶ はなそう！あしたは ボスせんだよ。",
       "conversation": {
         "scene": "Birimo's World 2 show and season festival",
         "sceneJa": "ビリモの ワールド2 ショーと きせつの おまつり",
@@ -16771,9 +16774,9 @@
       },
       "recap": {
         "highlightsJa": [
-          "スピード TPR で ワールド2の めいれいを ふくしゅう",
+          "スピード チャレンジで ワールド2の めいれいを ふくしゅう",
           "すきな もの・ほしい もの・ばしょ・おでかけを ぜんぶ つかえたね",
-          "a i o e u の CVC と ff ll ss zz を ぜんぶ よめたよ。ワールド3では sh や ch を ならうよ！"
+          "a i o e u の ことばと ff ll ss zz を ぜんぶ よめたよ。ワールド3では sh や ch を ならうよ！"
         ]
       },
       "teacher": {
@@ -16897,7 +16900,7 @@
             "kind": "phonics",
             "lang": "mix",
             "say": "おとの ふくしゅう。ワールド2で ならった まんなかの ぼいんを よく きいてね。ア、イ、オ、エ、そして みじかい ア。cat, pig, dog, bed, bus!",
-            "subtitleJa": "まんなかの ぼいんを きこう。cat、pig、dog、bed、bus。",
+            "subtitleJa": "まんなかの おとを きこう。cat、pig、dog、bed、bus。",
             "subtitleEn": "cat, pig, dog, bed, bus!",
             "gesture": "point",
             "slide": {
@@ -16937,11 +16940,11 @@
             "kind": "tpr",
             "lang": "mix",
             "say": "スピード TPR！ ワールド1の めいれいから いくよ。Look! Stop! Come here! Go! つぎは いきものに へんしん。Flap your wings. Swim like a fish.",
-            "subtitleJa": "スピード TPR！ みて！ とまって！ きて！ いって！ つぎは とりの パタパタと さかなの およぎ。",
+            "subtitleJa": "スピード チャレンジ！ みて！ とまって！ きて！ いって！ つぎは とりの パタパタと さかなの およぎ。",
             "subtitleEn": "Look! Stop! Come here! Go! Flap your wings. Swim like a fish.",
             "gesture": "mime",
             "slide": {
-              "title": "スピード TPR",
+              "title": "スピード チャレンジ",
               "items": [
                 "Look! Stop! Come here! Go!",
                 "Flap your wings. Swim like a fish."
@@ -16958,7 +16961,7 @@
             "subtitleEn": "Look under the table. Look in the box.",
             "gesture": "mime",
             "slide": {
-              "title": "スピード TPR",
+              "title": "スピード チャレンジ",
               "items": [
                 "Look under the table. Look in the box."
               ],
@@ -16974,7 +16977,7 @@
             "subtitleEn": "Get on the bus. Take a bow.",
             "gesture": "mime",
             "slide": {
-              "title": "スピード TPR",
+              "title": "スピード チャレンジ",
               "items": [
                 "Get on the bus. Take a bow."
               ],

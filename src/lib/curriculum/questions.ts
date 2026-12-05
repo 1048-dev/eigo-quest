@@ -536,17 +536,19 @@ function listenFriendlyPhonics<T extends Pick<Question, "promptJa" | "choices" |
 const letterTipCache = new Map<string, string | null>();
 export function letterTip(item: Pick<LearningItemDef, "lessonNo" | "ja">, letter: string): string {
   const own = getLesson(item.lessonNo)?.phonics;
-  if (!own || (own.focus.length === 1 && own.focus[0] === letter) || item.ja.startsWith(`${letter} は`)) return item.ja;
+  // 「s は …」「c と k は …」の ように その 文字の ことを いう 文
+  const aboutLetter = (s: string) => new RegExp(`^${letter} (?:は|と [a-z]+ は)`).test(s.trim());
+  if (!own || (own.focus.length === 1 && own.focus[0] === letter) || aboutLetter(item.ja)) return item.ja;
   const key = `${item.lessonNo}:${letter}`;
   if (!letterTipCache.has(key)) {
     let tip: string | null = null;
     for (let n = 1; n < item.lessonNo && !tip; n++) {
       const p = getLesson(n)?.phonics;
-      if (p?.focus.includes(letter) && p.tipJa.includes(`${letter} は`)) {
-        // その 文字の ぶぶんだけ（「s は …。a は …。」の s の ぶん）
-        const part = p.tipJa.split(/(?<=。)/).find((s) => s.trim().startsWith(`${letter} は`));
-        tip = (part ?? p.tipJa).trim();
-      }
+      if (!p?.focus.includes(letter)) continue;
+      // その 文字の ぶぶんだけ（「s は …。a は …。」の s の ぶん）。のこりの 文も その 文字の つづきなら つける
+      const parts = p.tipJa.split(/(?<=。)/);
+      const i = parts.findIndex(aboutLetter);
+      if (i >= 0) tip = parts.slice(i, i + 1).concat(parts.slice(i + 1).filter((s) => !/^\s*[a-z]{1,2} は/.test(s))).join("").trim();
     }
     letterTipCache.set(key, tip);
   }

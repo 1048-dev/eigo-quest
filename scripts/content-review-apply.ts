@@ -8,7 +8,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 
 /** before/after（欄 まるごと）か from/to（文の 一部）。why は きろく用 */
-interface Patch { L: number; path: string; before?: string; after?: string; from?: string; to?: string; why?: string }
+interface Patch { L: number; path: string; before?: string; after?: string; from?: string; to?: string; set?: unknown; why?: string }
 
 const [file, ...rest] = process.argv.slice(2);
 if (!file) throw new Error("patches.json を わたしてね");
@@ -43,6 +43,14 @@ for (const p of patches) {
   for (const k of keys.slice(0, -1)) node = (node as Record<string | number, unknown> | undefined)?.[k];
   const last = keys[keys.length - 1];
   const parent = node as Record<string | number, unknown> | undefined;
+  if (p.set !== undefined) {
+    // 文字 いがいの 値（"abstract": true など）。なければ たす
+    if (!parent || typeof parent !== "object") { errors.push(`L${p.L} ${p.path}: 親が ない`); continue; }
+    log.push({ L: p.L, path: p.path, before: JSON.stringify(parent[last] ?? null), after: JSON.stringify(p.set), why: p.why ?? "" });
+    parent[last] = p.set;
+    ok++;
+    continue;
+  }
   if (!parent || typeof parent[last] !== "string") { errors.push(`L${p.L} ${p.path}: 文字の 欄が ない`); continue; }
   const cur = parent[last] as string;
   let next: string;
