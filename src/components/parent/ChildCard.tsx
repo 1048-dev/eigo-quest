@@ -156,7 +156,7 @@ export function ChildCard({ child, index, birthYear: initialBirthYear, guard, on
 
       <div className="mt-3 flex items-center gap-2 rounded-xl bg-black/25 p-2">
         <label htmlFor={`limit-${child.id}`} className="flex-1 text-sm font-bold">1日のレッスン回数</label>
-        <select id={`limit-${child.id}`} value={limit} onChange={(e) => void saveLimit(e.target.value)} className={`${inputClass} !w-32 !py-1.5 text-sm`}>
+        <select id={`limit-${child.id}`} value={limit} onChange={(e) => void saveLimit(e.target.value)} className={`${inputClass} !w-32 !py-1.5 text-base`}>
           <option value="">制限なし</option>
           {Array.from({ length: AUTH_LIMITS.dailyLessonLimitMax }, (_, i) => i + 1).map((n) => <option key={n} value={n}>{n}回まで</option>)}
         </select>

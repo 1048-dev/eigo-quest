@@ -14,7 +14,7 @@
  *  - どの 画面も: ページの エラー・console.error・500・横に はみでる（scrollWidth > 画面の はば）を しらべ、スクリーンショットを のこす
  * さいごに「CHECK-SUMMARY: …」の 1行。ひみつの 値は 出さない。
  */
-import { mkdirSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { createHash } from "node:crypto";
 import { PrismaClient } from "@prisma/client";
@@ -45,6 +45,10 @@ const NAV_OFF = `(() => {
 interface Scenario { engine: EngineName; name: string; ok: boolean; detail: string; problems: string[]; notes: string[]; shot?: string; sec: number }
 const results: Scenario[] = [];
 const features: Record<string, Record<string, unknown>> = {};
+/** WebKit の「access control checks」（ページを うつる ときに やめた 読みこみ）の 数 */
+const abortedNav = { n: 0 };
+/** とちゅうで おちて たてなおした ブラウザ */
+const relaunched: string[] = [];
 
 function contextOptions(engine: EngineName): BrowserContextOptions {
   const base: BrowserContextOptions = { locale: "ja-JP", timezoneId: "Asia/Tokyo" };
@@ -70,7 +74,13 @@ async function openTab(browser: Browser, engine: EngineName, opts: { fake: boole
   await ctx.addInitScript({ content: NAV_OFF });
   const page = await ctx.newPage();
   const errors: string[] = [];
-  page.on("pageerror", (e) => errors.push(`pageerror: ${e.message.slice(0, 200)}`));
+  const aborted = abortedNav;
+  page.on("pageerror", (e) => {
+    // WebKit は ページを うつる ときに とちゅうで やめた 読みこみ（fetch・RSC）を「… due to access control checks.」と 出す。
+    // アプリの fetch は ぜんぶ catch して いる（src/lib/api/client.ts）ので ブラウザの おしらせ として かぞえない
+    if (/due to access control checks\.?$/.test(e.message) && !/Unhandled Promise Rejection/.test(e.message)) { aborted.n++; return; }
+    errors.push(`pageerror: ${e.message.slice(0, 200)}`);
+  });
   page.on("console", (m) => {
     if (m.type() !== "error") return;
     const t = m.text();
@@ -127,6 +137,21 @@ async function overflow(page: Page): Promise<string | null> {
     }
     return `横に はみでる: ページ ${sw}px > 画面 ${w}px ${bad.join("・")}`;
   });
+}
+
+/**
+ * iPhone の Safari は 文字が 16px より 小さい 入力欄を タップすると 画面を かってに ズームする（もどらない）。
+ * 見えて いる input・textarea・select の 文字の 大きさを しらべる
+ */
+async function smallInputs(page: Page): Promise<string[]> {
+  return page.evaluate(() => Array.from(document.querySelectorAll("input, textarea, select"))
+    .filter((el) => {
+      const t = (el as HTMLInputElement).type;
+      if (["hidden", "checkbox", "radio", "range", "submit", "button", "color", "file"].includes(t)) return false;
+      const r = el.getBoundingClientRect();
+      return r.width > 0 && r.height > 0 && parseFloat(getComputedStyle(el).fontSize) < 16;
+    })
+    .map((el) => `${el.getAttribute("aria-label") || (el as HTMLInputElement).name || el.id || el.tagName.toLowerCase()}（${getComputedStyle(el).fontSize}）`));
 }
 
 async function shot(page: Page, engine: EngineName, name: string): Promise<string> {
@@ -208,8 +233,17 @@ async function runEngine(engine: EngineName, base: string, db: PrismaClient) {
       await t.ctx.close();
     }
     const kinds1 = buildLessonFlow(getLesson(1)!).map((s) => s.kind);
+    // PC の メモリが たりない ときに ブラウザが おちる ことが ある → つぎの 場面の まえに たてなおす（その ことは 表に のこす）
+    const run = async (name: string, fn: (s: Scenario) => Promise<Tab | null>) => {
+      if (!browser.isConnected()) {
+        console.log(`  ⚠ ${engine} が おちて いたので たてなおす`);
+        relaunched.push(`${engine}（${name} の まえ）`);
+        browser = await launch(engine);
+      }
+      await scenario(engine, name, fn);
+    };
 
-    await scenario(engine, "lesson1-robot", async (s) => {
+    await run("lesson1-robot", async (s) => {
       const tab = await trial(browser, engine, base, db, { fake: true });
       return withTab(tab, async () => {
         await tab.page.goto(`${base}/lesson/1`, { waitUntil: "domcontentloaded" });
@@ -223,7 +257,7 @@ async function runEngine(engine: EngineName, base: string, db: PrismaClient) {
       });
     });
 
-    await scenario(engine, "lesson1-native", async (s) => {
+    await run("lesson1-native", async (s) => {
       const tab = await trial(browser, engine, base, db, { fake: false });
       return withTab(tab, async () => {
         await tab.page.goto(`${base}/lesson/1`, { waitUntil: "domcontentloaded" });
@@ -250,7 +284,7 @@ async function runEngine(engine: EngineName, base: string, db: PrismaClient) {
       });
     });
 
-    await scenario(engine, "test-mini-1-5", async (s) => {
+    await run("test-mini-1-5", async (s) => {
       const tab = await trial(browser, engine, base, db, { fake: false });
       return withTab(tab, async () => {
         await seedProgress(db, tab.userId, 5);
@@ -263,7 +297,7 @@ async function runEngine(engine: EngineName, base: string, db: PrismaClient) {
       });
     });
 
-    await scenario(engine, "recap-1", async (s) => {
+    await run("recap-1", async (s) => {
       const tab = await trial(browser, engine, base, db, { fake: false });
       return withTab(tab, async () => {
         await seedProgress(db, tab.userId, 30);
@@ -283,7 +317,7 @@ async function runEngine(engine: EngineName, base: string, db: PrismaClient) {
       });
     });
 
-    await scenario(engine, "map", async (s) => {
+    await run("map", async (s) => {
       const tab = await trial(browser, engine, base, db, { fake: false });
       return withTab(tab, async () => {
         await seedProgress(db, tab.userId, 12);
@@ -296,20 +330,24 @@ async function runEngine(engine: EngineName, base: string, db: PrismaClient) {
         s.detail = `ステージ ${labels.length}・クリアずみ レッスン ${cleared}`;
         if (labels.length < 5) s.problems.push(`マップの ステージが すくない（${labels.length}）`);
         if (cleared < 12) s.problems.push(`クリアずみ レッスンが 12 より すくない（${cleared}）`);
-        // ステージを タップして ポップアップ（つぎの レッスンへの 入り口）が 出るか
-        const next = map.getByRole("listitem", { name: /^レッスン13 / });
-        if (await next.count()) {
-          await next.first().click();
-          const go = tab.page.getByRole("link", { name: /はじめる|スタート|Lesson 13|あそぶ/ }).or(tab.page.locator('a[href="/lesson/13"]')).first();
-          const shown = await go.waitFor({ timeout: 10_000 }).then(() => true).catch(() => false);
-          s.detail += shown ? "・L13 を タップ → 入り口 OK" : "";
-          if (!shown) s.problems.push("L13 を タップしても レッスンの 入り口が 出ない");
-        }
+        // つぎの レッスン（L13・ひらいて いる）を タップ → レッスンの 画面へ
+        const l13 = labels.find((l) => /^レッスン13 /.test(l)) ?? "";
+        s.detail += `・${l13 || "レッスン13 なし"}`;
+        if (/AVAILABLE/.test(l13)) {
+          const node = map.getByRole("listitem", { name: l13 });
+          await node.scrollIntoViewIfNeeded();
+          await tab.page.screenshot({ path: path.join(SHOTS, `${engine}-map-l13.png`) }).catch(() => undefined);
+          // SVG の ステージは うごく かざり（ビリモ）が かさなる ことが ある → 10 秒 おせなければ その 場所を タップ
+          await node.click({ timeout: 10_000 }).catch(async () => { s.notes.push("ステージを force で タップ"); await node.click({ force: true }); });
+          const went = await tab.page.waitForURL(/\/lesson\/13$/, { timeout: 20_000 }).then(() => true).catch(() => false);
+          s.detail += went ? " → タップで /lesson/13" : "";
+          if (!went) s.problems.push("L13 を タップしても レッスンに いかない");
+        } else s.problems.push(`L13 が ひらいて いない（${l13}）`);
         return tab;
       });
     });
 
-    await scenario(engine, "gacha", async (s) => {
+    await run("gacha", async (s) => {
       const tab = await trial(browser, engine, base, db, { fake: false });
       return withTab(tab, async () => {
         await seedProgress(db, tab.userId, 5);
@@ -328,13 +366,17 @@ async function runEngine(engine: EngineName, base: string, db: PrismaClient) {
       });
     });
 
-    await scenario(engine, "parent", async (s) => {
+    await run("parent", async (s) => {
       const t = await openTab(browser, engine, { fake: false });
       const tab: Tab = { ...t, userId: "" };
       return withTab(tab, async () => {
         const email = `xb-${engine}-${Date.now()}@example.com`;
         const pw = "xb-pass-9876";
-        await tab.page.goto(`${base}/register`, { waitUntil: "networkidle" });
+        const small: string[] = [];
+        for (const u of ["/login", "/register"]) {
+          await tab.page.goto(`${base}${u}`, { waitUntil: "networkidle" });
+          small.push(...(await smallInputs(tab.page)).map((x) => `${u} ${x}`));
+        }
         await tab.page.getByLabel("メールアドレス").fill(email);
         await tab.page.getByLabel("パスワード", { exact: true }).fill(pw);
         await tab.page.getByLabel("パスワード（確認）", { exact: true }).fill(pw);
@@ -350,7 +392,9 @@ async function runEngine(engine: EngineName, base: string, db: PrismaClient) {
         await form.getByRole("button", { name: "追加する" }).click();
         await tab.page.getByRole("heading", { name: /そら/ }).first().waitFor();
         await tab.page.waitForLoadState("networkidle", { timeout: 20_000 }).catch(() => undefined);
+        small.push(...(await smallInputs(tab.page)).map((x) => `/parent ${x}`));
         s.detail = "とうろく → 子ども追加 OK";
+        if (small.length) s.problems.push(`文字が 16px より 小さい 入力欄（iPhone で ズームする）: ${small.slice(0, 6).join("・")}${small.length > 6 ? ` ほか ${small.length - 6}` : ""}`);
         return tab;
       });
     });
@@ -373,11 +417,25 @@ async function finishTeacher(page: Page) {
 
 const cell = (s: string) => s.replace(/\|/g, "／").replace(/\r?\n/g, " ");
 
-function render(base: string): string {
+const STATE_DIR = path.join(ROOT, ".tmp", "cross-browser");
+interface EngineState { at: string; features: Record<string, unknown>; results: Scenario[]; aborted: number; relaunched: string[] }
+function loadStates(): Record<string, EngineState> {
+  const out: Record<string, EngineState> = {};
+  for (const e of ["chromium", "webkit", "firefox"]) {
+    try { out[e] = JSON.parse(readFileSync(path.join(STATE_DIR, `${e}.json`), "utf8")) as EngineState; } catch { /* まだ ない */ }
+  }
+  return out;
+}
+
+function render(base: string, states: Record<string, EngineState>): string {
+  const all = Object.values(states).flatMap((s) => s.results);
+  const aborted = Object.values(states).reduce((n, s) => n + s.aborted, 0);
+  const re = Object.values(states).flatMap((s) => s.relaunched);
   const lines = [
     "# ちがう ブラウザでの 確認（FINAL 2）",
     "",
-    `- 日時: ${new Date().toISOString()}・サーバー: ${base}・\`npx tsx scripts/cross-browser-check.ts\``,
+    `- 日時: ${Object.entries(states).map(([e, s]) => `${e} ${s.at}`).join("・")}・サーバー: ${base}・\`npx tsx scripts/cross-browser-check.ts --engines <chromium,webkit,firefox>\``,
+    `- けっか: ${all.length} 場面・✅ ${all.filter((r) => r.ok).length}・❌ ${all.filter((r) => !r.ok).length}`,
     "- WebKit は iPhone 13 の エミュレーション（iOS Safari と おなじ エンジン）、Firefox・chromium は 390x844。",
     "- robot ＝ にせものの 声・マイク（FAKE_MEDIA）、native ＝ その ブラウザの ほんものの 声・マイク（ヘッドレスなので 音は 出ない・マイクは きこえない）。",
     "",
@@ -385,13 +443,18 @@ function render(base: string): string {
     "",
     "| エンジン | speechSynthesis | 声 | SpeechRecognition | AudioContext | mp3 | 画面 |",
     "|---|---|---|---|---|---|---|",
-    ...Object.entries(features).map(([e, f]) => `| ${e} | ${f.speechSynthesis ? "あり" : "なし"} | ${f.voices ?? "?"} | ${f.SpeechRecognition ? "あり" : "なし"} | ${f.AudioContext ? "あり" : "なし"} | ${f.mp3 ?? "?"} | ${f.viewport ?? ""} |`),
+    ...Object.entries(states).map(([e, { features: f }]) => `| ${e} | ${f.speechSynthesis ? "あり" : "なし"} | ${f.voices ?? "?"} | ${f.SpeechRecognition ? "あり" : "なし"} | ${f.AudioContext ? "あり" : "なし"} | ${f.mp3 ?? "?"} | ${f.viewport ?? ""} |`),
+    "",
+    "- Windows の Playwright WebKit には speechSynthesis・AudioContext・マイクが ない（ほんものの iPhone の Safari には speechSynthesis と webkitSpeechRecognition が ある）。",
+    "  なので WebKit の native は「声も マイクも ない 端末」の 確認に なる（エマ先生の 声は mp3 の <audio>）。",
+    `- とちゅうで おちて たてなおした ブラウザ: ${re.length ? re.join("・") : "なし"}`,
+    `- WebKit が ページを うつる ときに 出す「… due to access control checks.」（とちゅうで やめた 読みこみ）は エラーに かぞえない: ${aborted} 回`,
     "",
     "## けっか",
     "",
     "| エンジン | 場面 | けっか | 秒 | くわしく | 問題 |",
     "|---|---|---|---|---|---|",
-    ...results.map((r) => `| ${r.engine} | ${r.name} | ${r.ok ? "✅" : "❌"} | ${r.sec} | ${cell([r.detail, ...r.notes].filter(Boolean).join(" / "))}${r.shot ? ` [📷](${path.relative(path.dirname(OUT), path.join(ROOT, r.shot)).replace(/\\/g, "/")})` : ""} | ${cell(r.problems.join(" / "))} |`),
+    ...all.map((r) => `| ${r.engine} | ${r.name} | ${r.ok ? "✅" : "❌"} | ${r.sec} | ${cell([r.detail, ...r.notes].filter(Boolean).join(" / "))}${r.shot ? ` [📷](${path.relative(path.dirname(OUT), path.join(ROOT, r.shot)).replace(/\\/g, "/")})` : ""} | ${cell(r.problems.join(" / "))} |`),
     "",
   ];
   return lines.join("\n");
@@ -412,13 +475,20 @@ async function main() {
     db = new PrismaClient({ datasources: { db: { url: srv.db } } });
     await clearRateLimits(db);
     console.log(`cross-browser: ${srv.base}・${ENGINES.join(",")}`);
+    mkdirSync(STATE_DIR, { recursive: true });
     for (const e of ENGINES) {
       console.log(`━━ ${e} ━━`);
       await clearRateLimits(db);
+      const from = results.length;
+      const ab0 = abortedNav.n;
+      const re0 = relaunched.length;
       await runEngine(e, srv.base, db);
+      // エンジンごとに のこす（PC が 重いので エンジンを 1 つずつ うごかしても レポートは 3 つ まとめて 書く）
+      const st: EngineState = { at: new Date().toISOString(), features: features[e] ?? {}, results: results.slice(from), aborted: abortedNav.n - ab0, relaunched: relaunched.slice(re0) };
+      writeFileSync(path.join(STATE_DIR, `${e}.json`), JSON.stringify(st, null, 2));
     }
     mkdirSync(path.dirname(OUT), { recursive: true });
-    writeFileSync(OUT, render(srv.base));
+    writeFileSync(OUT, render(srv.base, loadStates()));
     const bad = results.filter((r) => !r.ok);
     console.log(`→ ${path.relative(ROOT, OUT)}`);
     console.log(`CHECK-SUMMARY: ${results.length} scenarios・fail ${bad.length}（${ENGINES.join(",")}）`);
