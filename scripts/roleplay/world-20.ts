@@ -361,7 +361,7 @@ export const WORLD_20: LessonRolePlay[] = [
       ["It will be fun!", "たのしく なるよ！", "Yes! I can't wait!", "うん！ まちきれない！"],
       ["It will be delicious!", "おいしく なるよ！", "Yes! I'm hungry already!", "うん！ もう おなかが すいた！"],
     ]),
-    T("After lunch, what are we going to do?", "おひるの あとは なにを するの？", [
+    T("After we make lanterns, what are we going to do?", "ランタンを つくった あとは なにを するの？", [
       ["We're going to swim in the sea.", "うみで およぐよ。", "Swimming! Don't forget your towel!", "およぐんだね！ タオルを わすれないでね！"],
       ["We're going to play on the beach.", "はまべで あそぶよ。", "Yes! Let's build a sand castle!", "うん！ すなの おしろを つくろう！"],
     ]),

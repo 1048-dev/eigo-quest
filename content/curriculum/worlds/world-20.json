@@ -2619,7 +2619,7 @@
       "titleJa": "おまつりの しょうたいじょう",
       "school": {
         "grade": "中2",
-        "topic": "Please come to our festival on Saturday.：しょうたいじょうを かいて わたす（いつ・どこ・なに）",
+        "topic": "Please come to our festival on Saturday.：しょうたいじょうを つくって わたす（いつ・どこ・なに）",
         "grammar": "Please come to ～ on ～. / It starts at ～. / We hope to see you there!（しょうたいじょうの かきかた）",
         "expressions": [
           {
@@ -2711,7 +2711,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Hello, everyone! Let's make invitation cards for our festival friends. An invitation tells three things. When? Where? What? Listen. Dear friends, please come to our festival on Saturday. It starts at five o'clock. We hope to see you there! Say it with me. Please come to our festival on Saturday. Wonderful! しょうたいじょうには「いつ・どこで・なにを」を かこう。 Let's practice. Please come to my party on Sunday. It starts at two o'clock. It's at the park. We hope to see you there! Now, phonics review. Picture, chur. Treasure, zher. Cure, yoor. Future, chur. Draw a picture of a lantern on your card! One more thing. Never write your home address on the internet. Paper cards for friends are fine. Now, read your invitation to me. When is it? What time does it start?",
+      "teacherScript": "Hello, everyone! Let's make invitation cards for our festival friends. An invitation tells three things. When? Where? What? Listen. Dear friends, please come to our festival on Saturday. It starts at five o'clock. We hope to see you there! Say it with me. Please come to our festival on Saturday. Wonderful! しょうたいじょうには「いつ・どこで・なにを」を いれよう。 Let's practice. Please come to my party on Sunday. It starts at two o'clock. It's at the park. We hope to see you there! Now, phonics review. Picture, chur. Treasure, zher. Cure, yoor. Future, chur. Draw a picture of a lantern on your card! One more thing. Never write your home address on the internet. Paper cards for friends are fine. Now, tell me about your invitation. When is it? What time does it start?",
       "conversation": {
         "scene": "Making invitation cards and giving them to island people",
         "sceneJa": "しょうたいじょうを つくって、しまの ひとに わたす",
@@ -2943,9 +2943,9 @@
           {
             "kind": "goal",
             "lang": "mix",
-            "say": "Today's goal. Write an invitation card with the day and the time. Please come to our festival on Saturday. It starts at five o'clock. invitation は しょうたいじょう.",
-            "subtitleJa": "きょうの ゴール。ひにちと じかんを いれて しょうたいじょうを かこう。Please come to our festival on Saturday.（土曜日の おまつりに きてください。） It starts at five o'clock.（5じに はじまります。） invitation は「しょうたいじょう」。",
-            "subtitleEn": "Today's goal. Write an invitation card with the day and the time. Please come to our festival on Saturday. It starts at five o'clock.",
+            "say": "Today's goal. Make an invitation card with the day and the time. Please come to our festival on Saturday. It starts at five o'clock. invitation は しょうたいじょう.",
+            "subtitleJa": "きょうの ゴール。ひにちと じかんを いれて しょうたいじょうを つくろう。Please come to our festival on Saturday.（土曜日の おまつりに きてください。） It starts at five o'clock.（5じに はじまります。） invitation は「しょうたいじょう」。",
+            "subtitleEn": "Today's goal. Make an invitation card with the day and the time. Please come to our festival on Saturday. It starts at five o'clock.",
             "gesture": "point",
             "slide": {
               "title": "Goal",
@@ -3265,9 +3265,9 @@
           {
             "kind": "wrap",
             "lang": "mix",
-            "say": "Amazing work! Now you can write the day and the time, finish a card nicely, and say picture and treasure. Next, talk with Kiko! キコちゃん と おはなし してね. See you!",
-            "subtitleJa": "すごい！ ひにちと じかんを かいて、カードを すてきに しめくくって、picture と treasure も いえるね。このあと キコちゃんと おはなし してね。またね！",
-            "subtitleEn": "Amazing work! Now you can write the day and the time, finish a card nicely, and say picture and treasure. Next, talk with Kiko! See you!",
+            "say": "Amazing work! Now you can say the day and the time, finish a card nicely, and say picture and treasure. Next, talk with Kiko! キコちゃん と おはなし してね. See you!",
+            "subtitleJa": "すごい！ ひにちと じかんを いって、カードを すてきに しめくくって、picture と treasure も いえるね。このあと キコちゃんと おはなし してね。またね！",
+            "subtitleEn": "Amazing work! Now you can say the day and the time, finish a card nicely, and say picture and treasure. Next, talk with Kiko! See you!",
             "gesture": "clap",
             "slide": {
               "title": "Today's wrap-up",
@@ -3290,7 +3290,7 @@
       "titleJa": "ランタン まつり",
       "school": {
         "grade": "中2",
-        "topic": "People float lanterns on the river.：おまつりで ひとびとが する ことを せつめいする（世界の おまつり①）",
+        "topic": "People float lanterns on the river.：おまつりで ひとびとが する ことを せつめいする（せかいの おまつり①）",
         "grammar": "People ～.（ひとびとが すること・いまの ことを いう 文）",
         "expressions": [
           {
@@ -3406,13 +3406,13 @@
           },
           {
             "speaker": "Haru",
-            "en": "My wish is, I want to see my family soon.",
-            "ja": "ぼくの ねがいは、はやく かぞくに あいたい、だよ。"
+            "en": "My wish is to see my family soon.",
+            "ja": "ぼくの ねがいは、はやく かぞくに あうこと。"
           },
           {
             "speaker": "Riko",
-            "en": "Mine is, I want to make friends on this island.",
-            "ja": "わたしのは、この しまで ともだちを つくりたい。"
+            "en": "Mine is to make friends on this island.",
+            "ja": "わたしのは、この しまで ともだちを つくること。"
           },
           {
             "speaker": "Kiko",
@@ -3708,15 +3708,15 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Haru says, My wish is, I want to see my family soon. Riko says, Mine is, I want to make friends on this island. Kiko whispers, The river looks like a sky full of stars.",
-            "subtitleJa": "ハルくん「ぼくの ねがいは、はやく かぞくに あいたい。」 リコちゃん「わたしのは、この しまで ともだちを つくりたい。」 キコちゃんが そっと「かわが ほしで いっぱいの そらみたい。」",
-            "subtitleEn": "Haru says, My wish is, I want to see my family soon. Riko says, Mine is, I want to make friends on this island. Kiko whispers, The river looks like a sky full of stars.",
+            "say": "Haru says, My wish is to see my family soon. Riko says, Mine is to make friends on this island. Kiko whispers, The river looks like a sky full of stars.",
+            "subtitleJa": "ハルくん「ぼくの ねがいは、はやく かぞくに あうこと。」 リコちゃん「わたしのは、この しまで ともだちを つくること。」 キコちゃんが そっと「かわが ほしで いっぱいの そらみたい。」",
+            "subtitleEn": "Haru says, My wish is to see my family soon. Riko says, Mine is to make friends on this island. Kiko whispers, The river looks like a sky full of stars.",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
               "items": [
-                "My wish is, I want to see my family soon.",
-                "Mine is, I want to make friends on this island.",
+                "My wish is to see my family soon.",
+                "Mine is to make friends on this island.",
                 "The river looks like a sky full of stars."
               ],
               "emoji": "✨"
@@ -3953,7 +3953,7 @@
       "titleJa": "いろの おまつり",
       "school": {
         "grade": "中2",
-        "topic": "People throw colored powder and laugh.：せかいの いろの おまつりを しょうかいする（世界の おまつり②）",
+        "topic": "People throw colored powder and laugh.：せかいの いろの おまつりを しょうかいする（せかいの おまつり②）",
         "grammar": "People ～ and ～.（うごきを ならべて せつめいする）",
         "expressions": [
           {
@@ -4076,7 +4076,7 @@
           {
             "speaker": "Haru",
             "en": "It looks so fun. Everyone is smiling and cheering.",
-            "ja": "すごく たのしそう。みんな わらって、さけんでる。"
+            "ja": "すごく たのしそう。みんな わらって、もりあがってる。"
           },
           {
             "speaker": "Kiko",
@@ -4317,7 +4317,7 @@
             "kind": "words",
             "lang": "en",
             "say": "Spring. Warm days and flowers after winter. Spring!",
-            "subtitleJa": "spring。ふゆの あとの、あたたかい ひと はな。はる！",
+            "subtitleJa": "spring。ふゆの あとの、あたたかい 日と はな。はる！",
             "subtitleEn": "Spring. Warm days and flowers after winter. Spring!",
             "gesture": "open_hands",
             "slide": {
@@ -4349,7 +4349,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "In some countries, people welcome spring with colors. Haru says, It looks so fun. Everyone is smiling and cheering. Kiko says, I want to throw yellow powder! But I'll close my eyes.",
-            "subtitleJa": "いくつかの くにでは、いろで はるを むかえるの。ハルくん「すごく たのしそう。みんな わらって、さけんでる。」 キコちゃん「わたしは きいろの こなを なげたい！ でも めは とじるね。」",
+            "subtitleJa": "いくつかの くにでは、いろで はるを むかえるの。ハルくん「すごく たのしそう。みんな わらって、もりあがってる。」 キコちゃん「わたしは きいろの こなを なげたい！ でも めは とじるね。」",
             "subtitleEn": "In some countries, people welcome spring with colors. Haru says, It looks so fun. Everyone is smiling and cheering. Kiko says, I want to throw yellow powder! But I'll close my eyes.",
             "gesture": "open_hands",
             "slide": {
@@ -4504,7 +4504,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "It looks so fun. Everyone is smiling and cheering.",
-            "subtitleJa": "「すごく たのしそう。みんな わらって、さけんでる。」",
+            "subtitleJa": "「すごく たのしそう。みんな わらって、もりあがってる。」",
             "subtitleEn": "It looks so fun. Everyone is smiling and cheering.",
             "gesture": "nod",
             "slide": {
@@ -4593,7 +4593,7 @@
       "titleJa": "しゅうかくさい",
       "school": {
         "grade": "中2",
-        "topic": "We say thank you for the food.：しゅうかくさいで かんしゃを つたえる（世界の おまつり③）",
+        "topic": "We say thank you for the food.：しゅうかくさいで かんしゃを つたえる（せかいの おまつり③）",
         "grammar": "We say thank you for ～. / Thank you for ～!（かんしゃの いいかた）",
         "expressions": [
           {
@@ -5242,7 +5242,7 @@
       "titleJa": "ふゆの ひかりの おまつり",
       "school": {
         "grade": "中2",
-        "topic": "There will be lights all over the town.：これから ある ことを いう（There will be ～.・世界の おまつり④）",
+        "topic": "There will be lights all over the town.：これから ある ことを いう（There will be ～.・せかいの おまつり④）",
         "grammar": "There will be ～.（これから ～が ある）/ It will be ～.",
         "expressions": [
           {
@@ -6971,9 +6971,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Here's the point. Hosts say, Make yourself at home. It means, relax here. Guests say, Thank you, and find something lovely.",
+            "say": "Here's the point. Hosts say, Make yourself at home. It means, relax here. Guests say, Thank you, and say something lovely about the house.",
             "subtitleJa": "ポイント。むかえる ひとは Make yourself at home。「ここで リラックスしてね」と いう いみ。おきゃくさんは Thank you と いって、すてきな ところを ほめよう。",
-            "subtitleEn": "Here's the point. Hosts say, Make yourself at home. It means, relax here. Guests say, Thank you, and find something lovely.",
+            "subtitleEn": "Here's the point. Hosts say, Make yourself at home. It means, relax here. Guests say, Thank you, and say something lovely about the house.",
             "gesture": "nod",
             "slide": {
               "title": "Point",
@@ -7590,9 +7590,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Let's listen. I ask, Would you like some tea? Haru says, Yes, please. Thank you. Riko, would you like some banana cake? Riko says, Yes, please! Mmm, this cake is delicious!",
-            "subtitleJa": "きいてね。わたし「おちゃは いかが？」 ハルくん「はい、おねがいします。ありがとう。」「リコちゃん、バナナケーキは いかが？」 リコちゃん「うん、おねがい！ うーん、この ケーキ とても おいしい！」",
-            "subtitleEn": "Let's listen. I ask, Would you like some tea? Haru says, Yes, please. Thank you. Riko, would you like some banana cake? Riko says, Yes, please! Mmm, this cake is delicious!",
+            "say": "Let's listen. I ask, Would you like some tea? Haru says, Yes, please. Thank you. Then I ask, Riko, would you like some banana cake? Riko says, Yes, please! Mmm, this cake is delicious!",
+            "subtitleJa": "きいてね。わたし「おちゃは いかが？」 ハルくん「はい、おねがいします。ありがとう。」 わたし「リコちゃん、バナナケーキは いかが？」 リコちゃん「うん、おねがい！ うーん、この ケーキ とても おいしい！」",
+            "subtitleEn": "Let's listen. I ask, Would you like some tea? Haru says, Yes, please. Thank you. Then I ask, Riko, would you like some banana cake? Riko says, Yes, please! Mmm, this cake is delicious!",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
@@ -7607,9 +7607,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Kiko, would you like some more tea? Kiko says, No, thank you. I'm full. And Birimo? I'd like some more cake, please! Banana cake is the best!",
-            "subtitleJa": "「キコちゃん、おちゃ もっと いかが？」 キコちゃん「いいえ、けっこうです。おなか いっぱい。」 ビリモは？「ケーキ もっと ください！ バナナケーキが いちばん！」",
-            "subtitleEn": "Kiko, would you like some more tea? Kiko says, No, thank you. I'm full. And Birimo? I'd like some more cake, please! Banana cake is the best!",
+            "say": "I ask, Kiko, would you like some more tea? Kiko says, No, thank you. I'm full. And Birimo says, I'd like some more cake, please! Banana cake is the best!",
+            "subtitleJa": "わたし「キコちゃん、おちゃ もっと いかが？」 キコちゃん「いいえ、けっこうです。おなか いっぱい。」 ビリモ「ケーキ もっと ください！ バナナケーキが いちばん！」",
+            "subtitleEn": "I ask, Kiko, would you like some more tea? Kiko says, No, thank you. I'm full. And Birimo says, I'd like some more cake, please! Banana cake is the best!",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
@@ -7698,7 +7698,7 @@
             "kind": "tpr",
             "lang": "en",
             "say": "Take a small bite. Nibble, nibble. Now, rub your tummy and say yum! Yum!",
-            "subtitleJa": "ちいさく ひとくち たべて。もぐもぐ。つぎは おなかを なでて、ヤム！ と いおう。ヤム！",
+            "subtitleJa": "ちいさく ひとくち たべて。もぐもぐ。つぎは おなかを なでて「おいしい！」と いおう。おいしい！",
             "subtitleEn": "Take a small bite. Nibble, nibble. Now, rub your tummy and say yum! Yum!",
             "gesture": "mime",
             "slide": {
@@ -7715,7 +7715,7 @@
             "kind": "tpr",
             "lang": "en",
             "say": "Speed challenge! Rub your tummy and say yum! Pour the tea! Take a small bite! Hold the cup with two hands!",
-            "subtitleJa": "スピード チャレンジ！ おなかを なでて ヤム！ おちゃを そそいで！ ひとくち たべて！ カップを りょうてで！",
+            "subtitleJa": "スピード チャレンジ！ おなかを なでて「おいしい！」 おちゃを そそいで！ ひとくち たべて！ カップを りょうてで！",
             "subtitleEn": "Speed challenge! Rub your tummy and say yum! Pour the tea! Take a small bite! Hold the cup with two hands!",
             "gesture": "mime",
             "slide": {
@@ -9118,7 +9118,7 @@
             "kind": "check",
             "lang": "en",
             "say": "Quiz time! Why was Grandpa Toma scared of drums? A, They were too loud. B, They were too big. Think!",
-            "subtitleJa": "クイズ！ トマおじいさんは どうして たいこが こわかった？ A「おとが おおきすぎた。」 B「おおきすぎた。」 かんがえて！",
+            "subtitleJa": "クイズ！ トマおじいさんは どうして たいこが こわかった？ A「おとが おおきすぎた。」 B「たいこが おおきすぎた。」 かんがえて！",
             "subtitleEn": "Quiz time! Why was Grandpa Toma scared of drums? A, They were too loud. B, They were too big. Think!",
             "gesture": "think",
             "slide": {
@@ -9392,8 +9392,8 @@
             },
             {
               "partner": {
-                "en": "After lunch, what are we going to do?",
-                "ja": "おひるの あとは なにを するの？"
+                "en": "After we make lanterns, what are we going to do?",
+                "ja": "ランタンを つくった あとは なにを するの？"
               },
               "answers": [
                 {
@@ -9816,7 +9816,7 @@
             "kind": "wrap",
             "lang": "mix",
             "say": "What a busy day! You can talk about plans with going to, and guess with will. Next, talk with Haru! ハルくん と おはなし してね. See you later!",
-            "subtitleJa": "いそがしい 1日だったね！ going to で よていを、will で よそうを いえるね。このあと ハルくんと おはなし してね。またあとでね！",
+            "subtitleJa": "いそがしい 1日に なりそう！ going to で よていを、will で よそうを いえるね。このあと ハルくんと おはなし してね。またあとでね！",
             "subtitleEn": "What a busy day! You can talk about plans with going to, and guess with will. Next, talk with Haru! See you later!",
             "gesture": "clap",
             "slide": {
@@ -9902,7 +9902,7 @@
           "match",
           "stretch"
         ],
-        "tipJa": "ステージ2 の つづり①: みじかい 母音の すぐ あとの「チ」は tch。catch・kitchen・match・stretch。"
+        "tipJa": "ステージ2 の つづり①: みじかい おとの すぐ あとの「チ」は tch。catch・kitchen・match・stretch。"
       },
       "vocab": [
         {
@@ -10121,7 +10121,7 @@
         "highlightsJa": [
           "If it rains, we will dance inside.",
           "If it's sunny, we will dance on the beach.",
-          "catch・kitchen・match・stretch（みじかい 母音の あとの tch）"
+          "catch・kitchen・match・stretch（みじかい おとの あとの tch）"
         ]
       },
       "teacher": {
@@ -10225,9 +10225,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Let's listen. Kiko says, Oh no! The dance is on the beach. Don't worry. The island people have a plan. If it rains, we will dance inside the town hall. Riko says, And if it's sunny, we will dance on the beach.",
-            "subtitleJa": "きいてね。キコちゃん「たいへん！ ダンスは はまべなのに。」「だいじょうぶ。しまの ひとたちには けいかくが あるの。あめなら、こうみんかんの なかで おどるよ。」 リコちゃん「そして はれたら、はまべで おどるの。」",
-            "subtitleEn": "Let's listen. Kiko says, Oh no! The dance is on the beach. Don't worry. The island people have a plan. If it rains, we will dance inside the town hall. Riko says, And if it's sunny, we will dance on the beach.",
+            "say": "Let's listen. Kiko says, Oh no! The dance is on the beach. I say, Don't worry. The island people have a plan. If it rains, we will dance inside the town hall. Riko says, And if it's sunny, we will dance on the beach.",
+            "subtitleJa": "きいてね。キコちゃん「たいへん！ ダンスは はまべなのに。」 わたし「だいじょうぶ。しまの ひとたちには けいかくが あるの。あめなら、こうみんかんの なかで おどるよ。」 リコちゃん「そして はれたら、はまべで おどるの。」",
+            "subtitleEn": "Let's listen. Kiko says, Oh no! The dance is on the beach. I say, Don't worry. The island people have a plan. If it rains, we will dance inside the town hall. Riko says, And if it's sunny, we will dance on the beach.",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
@@ -10276,7 +10276,7 @@
             "kind": "phonics",
             "lang": "en",
             "say": "Sound time! T C H says ch. It comes right after a short vowel. Catch. Kitchen. Match. Stretch. Push your lips out. Ch, ch, ch!",
-            "subtitleJa": "おとの じかん！ tch は「チ」。みじかい 母音の すぐ あとに くるよ。catch、kitchen、match、stretch。くちびるを まえに だして。チ、チ、チ！",
+            "subtitleJa": "おとの じかん！ tch は「チ」。みじかい おとの すぐ あとに くるよ。catch、kitchen、match、stretch。くちびるを まえに だして。チ、チ、チ！",
             "subtitleEn": "Sound time! T C H says ch. It comes right after a short vowel. Catch. Kitchen. Match. Stretch. Push your lips out. Ch, ch, ch!",
             "gesture": "mime",
             "slide": {
@@ -10550,7 +10550,7 @@
           "edge",
           "judge"
         ],
-        "tipJa": "ステージ2 の つづり②: みじかい 母音の すぐ あとの「ヂ」は dge。bridge・badge・edge・judge。"
+        "tipJa": "ステージ2 の つづり②: みじかい おとの すぐ あとの「ヂ」は dge。bridge・badge・edge・judge。"
       },
       "vocab": [
         {
@@ -10762,7 +10762,7 @@
         "highlightsJa": [
           "We have to make the costumes.",
           "We don't have to buy new cloth. We can reuse old shirts.",
-          "bridge・badge・edge・judge（みじかい 母音の あとの dge）"
+          "bridge・badge・edge・judge（みじかい おとの あとの dge）"
         ]
       },
       "teacher": {
@@ -10883,9 +10883,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Birimo jumps up. Me! I'll make star badges for everyone. Riko says, We have to measure everyone's arms first. Haru, stand still. OK! Don't tickle me!",
-            "subtitleJa": "ビリモが ぴょん。「ぼく！ みんなに ほしの バッジを つくるよ。」 リコちゃん「まず みんなの うでを はからなきゃ。ハルくん、じっと してて。」「いいよ！ くすぐらないでね！」",
-            "subtitleEn": "Birimo jumps up. Me! I'll make star badges for everyone. Riko says, We have to measure everyone's arms first. Haru, stand still. OK! Don't tickle me!",
+            "say": "Birimo jumps up. Me! I'll make star badges for everyone. Riko says, We have to measure everyone's arms first. Haru, stand still. Haru says, OK! Don't tickle me!",
+            "subtitleJa": "ビリモが ぴょん。「ぼく！ みんなに ほしの バッジを つくるよ。」 リコちゃん「まず みんなの うでを はからなきゃ。ハルくん、じっと してて。」 ハルくん「いいよ！ くすぐらないでね！」",
+            "subtitleEn": "Birimo jumps up. Me! I'll make star badges for everyone. Riko says, We have to measure everyone's arms first. Haru, stand still. Haru says, OK! Don't tickle me!",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
@@ -10918,7 +10918,7 @@
             "kind": "phonics",
             "lang": "en",
             "say": "Sound time! D G E says j. It comes right after a short vowel. Bridge. Badge. Edge. Judge. The D and G work together. J, j, j!",
-            "subtitleJa": "おとの じかん！ dge は「ヂ」。みじかい 母音の すぐ あとに くるよ。bridge、badge、edge、judge。d と g が いっしょに はたらくよ。ヂ、ヂ、ヂ！",
+            "subtitleJa": "おとの じかん！ dge は「ヂ」。みじかい おとの すぐ あとに くるよ。bridge、badge、edge、judge。d と g が いっしょに はたらくよ。ヂ、ヂ、ヂ！",
             "subtitleEn": "Sound time! D G E says j. It comes right after a short vowel. Bridge. Badge. Edge. Judge. The D and G work together. J, j, j!",
             "gesture": "mime",
             "slide": {
@@ -11131,7 +11131,7 @@
       "titleJa": "れんしゅう、れんしゅう！",
       "school": {
         "grade": "中2",
-        "topic": "We're practicing every day.：この ごろ つづけている ことを いう（進行形の ふくしゅう）",
+        "topic": "We're practicing every day.：この ごろ つづけている ことを いう（～ing の いいかたの ふくしゅう）",
         "grammar": "We're ～ing every day. / He's ～ing, and she's ～ing.（進行形の ふくしゅう）",
         "expressions": [
           {
@@ -11262,7 +11262,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ビリモと、進行形（We're practicing ～. / I'm ～ing.）で、いま がんばっている ことを はなそう",
+          "goalJa": "ビリモと、We're practicing ～. / I'm ～ing. で、いま がんばっている ことを はなそう",
           "starterEn": "Practice time! What are you practicing?",
           "targetExpressions": [
             "We're practicing every day.",
@@ -12180,9 +12180,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Then Birimo says, Why don't we have a banana-eating contest? Riko laughs. Ha ha! Maybe at lunch, Birimo. Not on stage! OK. Drums, then a song, then a dance. Action!",
-            "subtitleJa": "すると ビリモ「バナナ たべ たいかいを しない？」 リコちゃんは わらって「あはは！ それは おひるに ね、ビリモ。ステージじゃ なくて！」 よし、たいこ、うた、ダンスの じゅんばん。アクション！",
-            "subtitleEn": "Then Birimo says, Why don't we have a banana-eating contest? Riko laughs. Ha ha! Maybe at lunch, Birimo. Not on stage! OK. Drums, then a song, then a dance. Action!",
+            "say": "Then Birimo says, Why don't we have a banana-eating contest? Riko laughs. Ha ha! Maybe at lunch, Birimo. Not on stage! I say, OK. Drums, then a song, then a dance. Action!",
+            "subtitleJa": "すると ビリモ「バナナの たべくらべ たいかいを しない？」 リコちゃんは わらって「あはは！ それは おひるに ね、ビリモ。ステージじゃ なくて！」 わたし「よし、たいこ、うた、ダンスの じゅんばん。アクション！」",
+            "subtitleEn": "Then Birimo says, Why don't we have a banana-eating contest? Riko laughs. Ha ha! Maybe at lunch, Birimo. Not on stage! I say, OK. Drums, then a song, then a dance. Action!",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
@@ -12373,7 +12373,7 @@
             "kind": "check",
             "lang": "en",
             "say": "Quiz time! What will they do at the end of the show? A, A banana-eating contest. B, A dance. Think!",
-            "subtitleJa": "クイズ！ ショーの さいごに なにを する？ A「バナナ たべ たいかい。」 B「ダンス。」 かんがえて！",
+            "subtitleJa": "クイズ！ ショーの さいごに なにを する？ A「バナナの たべくらべ たいかい。」 B「ダンス。」 かんがえて！",
             "subtitleEn": "Quiz time! What will they do at the end of the show? A, A banana-eating contest. B, A dance. Think!",
             "gesture": "think",
             "slide": {
@@ -12844,7 +12844,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Let's listen. Haru says, Our festival is called the Rainbow Festival. There will be food stands and a dance show. Riko says, It's going to start at four o'clock on the beach.",
-            "subtitleJa": "きいてね。ハルくん「ぼくたちの おまつりは レインボー フェスティバル。やたいと ダンスショーが あるよ。」 リコちゃん「はまべで 4じに はじまる よていです。」",
+            "subtitleJa": "きいてね。ハルくん「ぼくたちの おまつりは にじまつり。やたいと ダンスショーが あるよ。」 リコちゃん「はまべで 4じに はじまる よていです。」",
             "subtitleEn": "Let's listen. Haru says, Our festival is called the Rainbow Festival. There will be food stands and a dance show. Riko says, It's going to start at four o'clock on the beach.",
             "gesture": "open_hands",
             "slide": {
@@ -12893,7 +12893,7 @@
             "kind": "phonics",
             "lang": "en",
             "say": "Sound review! T C H, ch. Kitchen. Sketch. D G E, j. Badge. T I O N, shun. Invitation. Short vowel first, then tch or dge!",
-            "subtitleJa": "おとの ふくしゅう！ tch は「チ」、kitchen、sketch。dge は「ヂ」、badge。tion は「ション」、invitation。みじかい 母音の あとに tch や dge！",
+            "subtitleJa": "おとの ふくしゅう！ tch は「チ」、kitchen、sketch。dge は「ヂ」、badge。tion は「ション」、invitation。みじかい おとの あとに tch や dge！",
             "subtitleEn": "Sound review! T C H, ch. Kitchen. Sketch. D G E, j. Badge. T I O N, shun. Invitation. Short vowel first, then tch or dge!",
             "gesture": "mime",
             "slide": {
@@ -13107,7 +13107,7 @@
       "titleJa": "ステージ2 ふりかえり：ひと",
       "school": {
         "grade": "中2",
-        "topic": "My friend lives by the sea. She plays the drums.：たびで あった ひとを しょうかいする（3単現の ふりかえり）",
+        "topic": "My friend lives by the sea. She plays the drums.：たびで あった ひとを しょうかいする（3にんしょう たんすうの s の ふりかえり）",
         "grammar": "She plays ～. / He doesn't ～. / Does she ～? ― Yes, she does.（3単現の ふりかえり）",
         "expressions": [
           {
@@ -13201,7 +13201,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Hello, everyone! This week, we'll review all of Stage 2. Today, let's talk about people. Remember Sunrise Harbor? We learned he and she sentences there. My friend lives by the sea. She plays the drums. Say it with me. My friend lives by the sea. She plays the drums. Great! Don't forget the s! Lives. Plays. He doesn't like spiders, but he loves bananas. Who is it? Birimo! 3人称の s を わすれずに。 Does she like music? Yes, she does. Does he like spiders? No, he doesn't. Does she like cats? Yes, she does. Now, phonics review. Knock. Knee. Wrap. Lamb. Silent letters! The k, the w, and the b are quiet. Now, tell me about a friend. You don't need to say the real name. Where does your friend live? What does your friend like?",
+      "teacherScript": "Hello, everyone! This week, we'll review all of Stage 2. Today, let's talk about people. Remember Sunrise Harbor? We learned he and she sentences there. My friend lives by the sea. She plays the drums. Say it with me. My friend lives by the sea. She plays the drums. Great! Don't forget the s! Lives. Plays. He doesn't like spiders, but he loves bananas. Who is it? Birimo! he と she の ときは s を わすれずに。 Does she like music? Yes, she does. Does he like spiders? No, he doesn't. Does she like cats? Yes, she does. Now, phonics review. Knock. Knee. Wrap. Lamb. Silent letters! The k, the w, and the b are quiet. Now, tell me about a friend. You don't need to say the real name. Where does your friend live? What does your friend like?",
       "conversation": {
         "scene": "Remembering the people they met in Stage 2",
         "sceneJa": "しまで、ステージ2 の たびで あった ひとを ふりかえる",
@@ -13214,7 +13214,7 @@
           {
             "speaker": "Riko",
             "en": "The baker at Sunrise Harbor gets up very early. She makes bread every morning.",
-            "ja": "あさひの港町の パンやさんは とても はやおき。まいあさ パンを やくの。"
+            "ja": "あさひのみなとまちの パンやさんは とても はやおき。まいあさ パンを やくの。"
           },
           {
             "speaker": "Haru",
@@ -13243,7 +13243,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "キコと、3単現（She ～s. / He doesn't ～. / Does she ～?）で ともだちや かぞくを しょうかいしよう。ほんとうの なまえは いわなくて OK",
+          "goalJa": "キコと、She ～s. / He doesn't ～. / Does she ～? で ともだちや かぞくを しょうかいしよう。ほんとうの なまえは いわなくて OK",
           "starterEn": "We met so many people on our trip! Tell me about a friend!",
           "targetExpressions": [
             "My friend lives ～.",
@@ -13498,7 +13498,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Let's listen. Riko says, The baker at Sunrise Harbor gets up very early. Haru says, My new friend lives by the sea. She plays the drums.",
-            "subtitleJa": "きいてね。リコちゃん「あさひの港町の パンやさんは とても はやおき。」 ハルくん「あたらしい ともだちは うみの そばに すんでいて、たいこを たたくんだ。」",
+            "subtitleJa": "きいてね。リコちゃん「あさひのみなとまちの パンやさんは とても はやおき。」 ハルくん「あたらしい ともだちは うみの そばに すんでいて、たいこを たたくんだ。」",
             "subtitleEn": "Let's listen. Riko says, The baker at Sunrise Harbor gets up very early. Haru says, My new friend lives by the sea. She plays the drums.",
             "gesture": "open_hands",
             "slide": {
@@ -13762,7 +13762,7 @@
       "titleJa": "ステージ2 ふりかえり：いまと きのう",
       "school": {
         "grade": "中2",
-        "topic": "I'm dancing now. Yesterday, I swam.：いまの ことと きのうの ことを くらべて はなす（進行形と 過去形の ふりかえり）",
+        "topic": "I'm dancing now. Yesterday, I swam.：いまの ことと きのうの ことを くらべて はなす（～ing の いいかたと すぎた かたちの ふりかえり）",
         "grammar": "I'm ～ing now. / Yesterday, I ～ed.（進行形と 過去形の ふりかえり）",
         "expressions": [
           {
@@ -13825,7 +13825,7 @@
           "carried",
           "played"
         ],
-        "tipJa": "ステージ2 の つづり⑤: -ed の つけかた。danced（e で おわる → d）・clapped（重ねる）・carried（y → i）・played（そのまま）。"
+        "tipJa": "ステージ2 の つづり⑤: -ed の つけかた。danced（e で おわる → d）・clapped（かさねる）・carried（y → i）・played（そのまま）。"
       },
       "vocab": [
         {
@@ -13852,7 +13852,7 @@
           "emoji": "🏖️"
         }
       ],
-      "teacherScript": "Hello, everyone! Today, let's compare now and yesterday. In Windy Plains, we learned be plus ing. In the Ruins of Memory, we learned the past. I'm dancing now. Yesterday, I swam. Say it with me. I'm dancing now. Yesterday, I swam. Fantastic! For now, use am, is, or are, and ing. For yesterday, use the past form. いまは ing、きのうは 過去形。 Let's practice. What are you doing now? I'm making a lantern. What did you do yesterday? I played on the beach. Swim becomes swam. Eat becomes ate. Go becomes went. Make becomes made. Now, phonics review. Danced. Clapped. Carried. Played. Drop the e, double the p, change y to i, or just add e d. Now, tell me. What did you do yesterday? What are you doing now?",
+      "teacherScript": "Hello, everyone! Today, let's compare now and yesterday. In Windy Plains, we learned be plus ing. In the Ruins of Memory, we learned the past. I'm dancing now. Yesterday, I swam. Say it with me. I'm dancing now. Yesterday, I swam. Fantastic! For now, use am, is, or are, and ing. For yesterday, use the past form. いまは ing、きのうは すぎた かたち。 Let's practice. What are you doing now? I'm making a lantern. What did you do yesterday? I played on the beach. Swim becomes swam. Eat becomes ate. Go becomes went. Make becomes made. Now, phonics review. Danced. Clapped. Carried. Played. Drop the e, double the p, change y to i, or just add e d. Now, tell me. What did you do yesterday? What are you doing now?",
       "conversation": {
         "scene": "Comparing now and yesterday",
         "sceneJa": "いまと きのうを くらべて はなす",
@@ -14474,7 +14474,7 @@
           "clapping",
           "singing"
         ],
-        "tipJa": "ステージ2 の つづり⑥: -ing の つけかた。dancing（e を とる）・swimming・clapping（重ねる）・singing（そのまま）。"
+        "tipJa": "ステージ2 の つづり⑥: -ing の つけかた。dancing（e を とる）・swimming・clapping（かさねる）・singing（そのまま）。"
       },
       "vocab": [
         {
@@ -15070,7 +15070,7 @@
       "titleJa": "ステージ2 ふりかえり：くらべる",
       "school": {
         "grade": "中2",
-        "topic": "The island is more exciting than the market.：たびした ばしょを くらべる（比較級・最上級の ふりかえり）",
+        "topic": "The island is more exciting than the market.：たびした ばしょを くらべる（くらべる かたち・いちばんの かたちの ふりかえり）",
         "grammar": "more ～ than / the ～est / as ～ as（比較級・最上級の ふりかえり）",
         "expressions": [
           {
@@ -15084,7 +15084,7 @@
           },
           {
             "en": "The workshop was as fun as the observatory.",
-            "ja": "工房は 天文台と おなじくらい たのしかった。"
+            "ja": "こうぼうは 天文台と おなじくらい たのしかった。"
           }
         ],
         "testPoints": [
@@ -15137,7 +15137,7 @@
           "cried",
           "waving"
         ],
-        "tipJa": "まとめ: knot（k を よまない）・hopped（重ねて ed）・cried（y → i で ed）・waving（e を とって ing）。"
+        "tipJa": "まとめ: knot（k を よまない）・hopped（かさねて ed）・cried（y → i で ed）・waving（e を とって ing）。"
       },
       "vocab": [
         {
@@ -15189,7 +15189,7 @@
           {
             "speaker": "Haru",
             "en": "The workshop was as fun as the observatory. I loved the machines and the stars.",
-            "ja": "工房は 天文台と おなじくらい たのしかった。きかいも ほしも だいすき。"
+            "ja": "こうぼうは 天文台と おなじくらい たのしかった。きかいも ほしも だいすき。"
           },
           {
             "speaker": "Birimo",
@@ -15208,7 +15208,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "リコと、比較級・最上級（～er than / more ～ than / the ～est）で、ばしょや ものを くらべよう",
+          "goalJa": "リコと、～er than / more ～ than / the ～est で、ばしょや ものを くらべよう",
           "starterEn": "We visited so many places! Which is more exciting, the island or the market?",
           "targetExpressions": [
             "～ is more exciting than ～.",
@@ -15482,7 +15482,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Haru says, The workshop was as fun as the observatory. Birimo says, The bananas were bigger than my hand! Wow, Birimo!",
-            "subtitleJa": "ハルくん「工房は 天文台と おなじくらい たのしかった。」 ビリモ「バナナが ぼくの てより おおきかったよ！」 わあ、ビリモ！",
+            "subtitleJa": "ハルくん「こうぼうは 天文台と おなじくらい たのしかった。」 ビリモ「バナナが ぼくの てより おおきかったよ！」 わあ、ビリモ！",
             "subtitleEn": "Haru says, The workshop was as fun as the observatory. Birimo says, The bananas were bigger than my hand! Wow, Birimo!",
             "gesture": "open_hands",
             "slide": {
@@ -15641,7 +15641,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "The workshop was as fun as the observatory.",
-            "subtitleJa": "「工房は 天文台と おなじくらい たのしかった。」",
+            "subtitleJa": "「こうぼうは 天文台と おなじくらい たのしかった。」",
             "subtitleEn": "The workshop was as fun as the observatory.",
             "gesture": "nod",
             "slide": {
@@ -15797,7 +15797,7 @@
           "smiled",
           "running"
         ],
-        "tipJa": "ふりかえり: write（w を よまない）・climb（b を よまない）・smiled（e で おわる → d）・running（n を 重ねる）。"
+        "tipJa": "ふりかえり: write（w を よまない）・climb（b を よまない）・smiled（e で おわる → d）・running（n を かさねる）。"
       },
       "vocab": [
         {
@@ -16499,7 +16499,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Hello, everyone! Our trip in Stage 2 is almost over. Let's make a memory album. Choose your favorite photo. My best memory of this trip is the lantern festival. Say it with me. My best memory of this trip is the lantern festival. Wonderful! Then, say why. I'll never forget the river full of lights. This photo makes me smile. いちばんの おもいでと、その りゆうを かこう。 Let's practice. My best memory is the harbor. I'll never forget the market. This photo makes me laugh. My best memory is the workshop, because we made a dream machine together. I'll never forget the echo in the valley. Hello, hello, hello! Now, phonics review. Treasure. Cheer. Banana. Catch. Our memories are our treasure! Let's keep them forever. Now, show me your page. What's your best memory? Why?",
+      "teacherScript": "Hello, everyone! Our trip in Stage 2 is almost over. Let's make a memory album. Choose your favorite photo. My best memory of this trip is the lantern festival. Say it with me. My best memory of this trip is the lantern festival. Wonderful! Then, say why. I'll never forget the river full of lights. This photo makes me smile. いちばんの おもいでと、その りゆうを いおう。 Let's practice. My best memory is the harbor. I'll never forget the market. This photo makes me laugh. My best memory is the workshop, because we made a dream machine together. I'll never forget the echo in the valley. Hello, hello, hello! Now, phonics review. Treasure. Cheer. Banana. Catch. Our memories are our treasure! Let's keep them forever. Now, show me your page. What's your best memory? Why?",
       "conversation": {
         "scene": "Making a Stage 2 travel album",
         "sceneJa": "ステージ2 の たびの アルバムを つくる",
@@ -16522,7 +16522,7 @@
           {
             "speaker": "Riko",
             "en": "This photo makes me smile. It's from the old ruins. We found a secret door!",
-            "ja": "この しゃしんを みると えがおに なる。ふるい 遺跡の しゃしんだよ。ひみつの ドアを みつけたの！"
+            "ja": "この しゃしんを みると えがおに なる。ふるい いせきの しゃしんだよ。ひみつの ドアを みつけたの！"
           },
           {
             "speaker": "Birimo",
@@ -17189,7 +17189,7 @@
           {
             "speaker": "Haru",
             "en": "Hello. I'm Haru. I like soccer. Last year, I went to Sunrise Harbor. Next year, I'm going to climb a mountain.",
-            "ja": "こんにちは。ハルです。サッカーが すきです。きょねん、あさひの港町に いきました。らいねんは やまに のぼる つもりです。"
+            "ja": "こんにちは。ハルです。サッカーが すきです。きょねん、あさひのみなとまちに いきました。らいねんは やまに のぼる つもりです。"
           },
           {
             "speaker": "Birimo",
@@ -18181,7 +18181,7 @@
             "kind": "phonics",
             "lang": "en",
             "say": "Sound review! E A R in learn says er. Learn. In festival, the strong part is FES. Festival. D G E says j. Bridge. Wave, drop the e. Waving.",
-            "subtitleJa": "おとの ふくしゅう！ learn の ear は「アー」。festival は FES を つよく。festival（「fes」・ti・val）。dge は「ジ」、bridge。wave は e を とって waving。",
+            "subtitleJa": "おとの ふくしゅう！ learn の ear は「アー」。festival は FES を つよく。festival（「fes」・ti・val）。dge は「ヂ」、bridge。wave は e を とって waving。",
             "subtitleEn": "Sound review! E A R in learn says er. Learn. In festival, the strong part is FES. Festival. D G E says j. Bridge. Wave, drop the e. Waving.",
             "gesture": "point",
             "slide": {
@@ -19221,12 +19221,12 @@
           {
             "speaker": "Ms. Emma",
             "en": "You did it! You finished Stage 2. I'm so proud of you.",
-            "ja": "やったわね！ステージ2 クリアよ。みんなを ほこりに おもうわ。"
+            "ja": "やったわね！ステージ2 クリアよ。みんなの こと、とても ほこらしいわ。"
           },
           {
             "speaker": "Haru",
             "en": "Thank you, Ms. Emma! Next, let's go to the Tower of Messages!",
-            "ja": "ありがとう、エマ先生！つぎは ことづての塔へ いこう！"
+            "ja": "ありがとう、エマ先生！つぎは ことづての とうへ いこう！"
           }
         ],
         "aiTask": {
@@ -19522,7 +19522,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Birimo says, Look! Fireworks! They're bigger than the moon! And I say, You did it! You finished Stage 2. I'm so proud of you.",
-            "subtitleJa": "ビリモ「みて！ はなび！ つきより おおきい！」 そして わたし「やったわね！ ステージ2 クリアよ。みんなを ほこりに おもうわ。」",
+            "subtitleJa": "ビリモ「みて！ はなび！ つきより おおきい！」 そして わたし「やったわね！ ステージ2 クリアよ。みんなの こと、とても ほこらしいわ。」",
             "subtitleEn": "Birimo says, Look! Fireworks! They're bigger than the moon! And I say, You did it! You finished Stage 2. I'm so proud of you.",
             "gesture": "open_hands",
             "slide": {
@@ -19731,7 +19731,7 @@
             "kind": "check",
             "lang": "en",
             "say": "It's A! Would you like to dance with us? And it's always OK to say, Maybe next time. Perfect!",
-            "subtitleJa": "こたえは A！ Would you like to dance with us? ことわる ときは Maybe next time でも いつでも OK。かんぺき！",
+            "subtitleJa": "こたえは A！ Would you like to dance with us? ことわる ときは Maybe next time と いっても いいよ。かんぺき！",
             "subtitleEn": "It's A! Would you like to dance with us? And it's always OK to say, Maybe next time. Perfect!",
             "gesture": "clap",
             "slide": {
@@ -19746,7 +19746,7 @@
             "kind": "wrap",
             "lang": "mix",
             "say": "You finished Stage 2! I'm so proud of you. You can host a festival in English! Next, talk with Birimo! ビリモ と おはなし してね.",
-            "subtitleJa": "ステージ2 クリア！ みんなを ほこりに おもうよ。えいごで おまつりの しかいが できるね！ このあと ビリモと おはなし してね。",
+            "subtitleJa": "ステージ2 クリア！ みんなの こと、とても ほこらしいよ。えいごで おまつりの しかいが できるね！ このあと ビリモと おはなし してね。",
             "subtitleEn": "You finished Stage 2! I'm so proud of you. You can host a festival in English! Next, talk with Birimo!",
             "gesture": "clap",
             "slide": {
@@ -19763,7 +19763,7 @@
             "kind": "wrap",
             "lang": "en",
             "say": "Next is Stage 3. World 21, the Tower of Messages! From now on, English only. You can do it! See you!",
-            "subtitleJa": "つぎは ステージ3。ワールド21、ことづての塔！ これからは えいごだけ。きみなら できる！ またね！",
+            "subtitleJa": "つぎは ステージ3。ワールド21、ことづての とう！ これからは えいごだけ。きみなら できる！ またね！",
             "subtitleEn": "Next is Stage 3. World 21, the Tower of Messages! From now on, English only. You can do it! See you!",
             "gesture": "wave",
             "slide": {
