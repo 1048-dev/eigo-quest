@@ -127,7 +127,7 @@ export const WORLD_01: LessonRolePlay[] = [
     ]),
     T("And how many noses?", "じゃあ、はなは いくつ？", [
       ["One!", "1つ！", "Yes! Just one nose! Ha ha!", "そう！ はなは 1つだけ！ あはは！"],
-      ["One nose!", "はなは 1つ！", "Right! One funny nose!", "そうだね！ おもしろい はなが 1つ！"],
+      ["One nose!", "はなは 1つ！", "Right! One cute nose!", "そうだね！ かわいい はなが 1つ！"],
     ]),
   ], ["You're good at counting!", "かぞえるのが じょうずだね！"]),
 
@@ -186,9 +186,9 @@ export const WORLD_01: LessonRolePlay[] = [
       ["Eyes!", "め！", "OK! Two big eyes!", "うん！ おおきな めが 2つ！"],
     ]),
     T("Now point to your face. What's this?", "こんどは じぶんの かおを ゆびさして。これ なあに？", [
-      ["This is my nose.", "これは じぶんの はな。", "Yes! Your nose!", "そう！ きみの はな！"],
-      ["This is my mouth.", "これは じぶんの くち。", "Yes! Your mouth! Say ahh!", "そう！ くち！ あーん！"],
-      ["This is my 〇〇.", "これは じぶんの 〇〇。", "Oh, I see!", "なるほど！"],
+      ["This is my nose.", "これは わたしの はな。", "Yes! Your nose!", "そう！ きみの はな！"],
+      ["This is my mouth.", "これは わたしの くち。", "Yes! Your mouth! Say ahh!", "そう！ くち！ あーん！"],
+      ["This is my 〇〇.", "これは わたしの 〇〇。", "Oh, I see!", "なるほど！"],
     ]),
     T("Look at my picture. Big eyes! Do you like it?", "わたしの え、みて。おおきな め！ すき？", [
       ["Yes! Funny face!", "うん！ おもしろい かお！", "Ha ha! Thank you!", "あはは！ ありがとう！"],
@@ -199,11 +199,11 @@ export const WORLD_01: LessonRolePlay[] = [
   L(13, "haru", [
     T("What's in my bag? Guess! What's this?", "ぼくの かばんに なにが あるかな？ あててね！ これ なあに？", [
       ["It's a pencil.", "えんぴつ だよ。", "Yes! It's a pencil!", "あたり！ えんぴつ！"],
-      ["It's a book.", "ほん だよ。", "No, it's a pencil! Look!", "ざんねん、えんぴつ だよ！ ほら！"],
+      ["It's a book.", "ほん だよ。", "Oh, it's a pencil! Look!", "あっ、えんぴつ だよ！ ほら！"],
     ]),
     T("Guess again! What's this?", "もう いちど あててね！ これ なあに？", [
       ["It's a book.", "ほん だよ。", "Yes! It's my book!", "あたり！ ぼくの ほん！"],
-      ["It's a ruler.", "じょうぎ だよ。", "No, it's a book! Look!", "ざんねん、ほん だよ！ ほら！"],
+      ["It's a ruler.", "じょうぎ だよ。", "Oh, it's a book! Look!", "あっ、ほん だよ！ ほら！"],
       ["It's a 〇〇.", "〇〇 だよ。", "Good guess! It's a book!", "いい よそう！ ほん だったよ！"],
     ]),
     T("Your turn! Ask me.", "きみの ばん！ ぼくに きいて。", [
@@ -228,16 +228,16 @@ export const WORLD_01: LessonRolePlay[] = [
   ], ["All clean! Yay!", "きれいに なった！ やったね！"]),
 
   L(15, "kiko", [
-    T("Let's play 'Emma says'! Who goes first?", "「エマが いいました」ゲームを しよう！ だれから？", [
-      ["My turn!", "じぶんの ばん！", "OK! You go first!", "いいよ！ きみから どうぞ！"],
+    T("Let's play 'Emma says'! Who goes first?", "「エマせんせいが いいました」ゲームを しよう！ だれから？", [
+      ["My turn!", "わたしの ばん！", "OK! You go first!", "いいよ！ きみから どうぞ！"],
       ["You first, Kiko!", "キコから どうぞ！", "Thank you! But you go first!", "ありがとう！ でも きみから どうぞ！"],
     ]),
     T("Your turn! Tell me what to do!", "きみの ばん！ なにを するか いってね！", [
-      ["Emma says, touch your head!", "エマが いいました、あたまを さわって！", "Head! Easy!", "あたま！ かんたん！"],
-      ["Emma says, open your book!", "エマが いいました、ほんを ひらいて！", "My book is open!", "ほんを ひらいたよ！"],
+      ["Emma says, touch your head!", "エマせんせいが いいました、あたまを さわって！", "Head! Easy!", "あたま！ かんたん！"],
+      ["Emma says, open your book!", "エマせんせいが いいました、ほんを ひらいて！", "My book is open!", "ほんを ひらいたよ！"],
     ]),
     T("One more! Try to trick me!", "もう ひとつ！ ひっかけて みて！", [
-      ["Open your mouth!", "くちを あけて！", "Ahh! Oops! You didn't say 'Emma says'!", "あーん！ あっ！「エマが いいました」って いってない！"],
+      ["Open your mouth!", "くちを あけて！", "Ahh! Oops! You didn't say 'Emma says'!", "あーん！ あっ！「エマせんせいが いいました」って いってない！"],
       ["Touch your toes!", "つまさきを さわって！", "Toes! Oh no! You tricked me!", "つまさき！ あっ！ ひっかかった！"],
     ]),
   ], ["You're good at this game! Let's play again!", "この ゲーム じょうずだね！ また あそぼう！"]),
@@ -455,9 +455,9 @@ export const WORLD_01: LessonRolePlay[] = [
   ], ["Let's eat cake together!", "いっしょに ケーキを たべよう！"]),
 
   L(29, "kiko", [
-    T("Snack time! I have cookies and candy. Cookies or candy?", "おやつの じかん！ クッキーと キャンディーが あるよ。どっちが いい？", [
+    T("Snack time! I have cookies and candy. Cookies or candy?", "おやつの じかん！ クッキーと あめが あるよ。どっちが いい？", [
       ["A cookie, please.", "クッキーを ください。", "OK! One cookie for you.", "はい！ クッキー ひとつ。"],
-      ["Candy, please.", "キャンディーを ください。", "OK! Candy for you.", "はい！ キャンディーね。"],
+      ["Candy, please.", "あめを ください。", "OK! Candy for you.", "はい！ あめね。"],
     ]),
     T("Here you are.", "はい、どうぞ。", [
       ["Thank you.", "ありがとう。", "You're welcome!", "どういたしまして！"],
@@ -475,7 +475,7 @@ export const WORLD_01: LessonRolePlay[] = [
 
   L(30, "haru", [
     T("Hello! I'm Haru. What's your name?", "こんにちは！ ぼくは ハル。きみの なまえは？", [
-      ["Hello! I'm 〇〇.", "こんにちは！ 〇〇です。", "Great to see you!", "また あえて うれしい！"],
+      ["Hello! I'm 〇〇.", "こんにちは！ 〇〇です。", "Great to see you!", "あえて うれしい！"],
       ["Hi! I'm 〇〇.", "やあ！ 〇〇です。", "Hello! Great to see you again!", "こんにちは！ また あえて うれしい！"],
     ]),
     T("I like blue. What do you like?", "ぼくは あおが すき。きみは なにが すき？", [

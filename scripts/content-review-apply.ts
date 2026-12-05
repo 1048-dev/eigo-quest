@@ -7,11 +7,15 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 
-interface Patch { L: number; path: string; before: string; after: string }
+/** before/after（欄 まるごと）か from/to（文の 一部）。why は きろく用 */
+interface Patch { L: number; path: string; before?: string; after?: string; from?: string; to?: string; why?: string }
 
 const [file, ...rest] = process.argv.slice(2);
 if (!file) throw new Error("patches.json を わたしてね");
 const dry = rest.includes("--dry-run");
+const logIdx = rest.indexOf("--log");
+const logFile = logIdx >= 0 ? rest[logIdx + 1] : undefined;
+const log: { L: number; path: string; before: string; after: string; why: string }[] = [];
 const patches = JSON.parse(readFileSync(file, "utf8")) as Patch[];
 
 const worldFile = (w: number) => path.join("content/curriculum/worlds", `world-${String(w).padStart(2, "0")}.json`);
@@ -40,12 +44,49 @@ for (const p of patches) {
   const last = keys[keys.length - 1];
   const parent = node as Record<string | number, unknown> | undefined;
   if (!parent || typeof parent[last] !== "string") { errors.push(`L${p.L} ${p.path}: 文字の 欄が ない`); continue; }
-  if (parent[last] !== p.before) { errors.push(`L${p.L} ${p.path}: before が ちがう\n  いま: ${parent[last]}\n  before: ${p.before}`); continue; }
-  if (!p.after.trim()) { errors.push(`L${p.L} ${p.path}: after が から`); continue; }
-  parent[last] = p.after;
+  const cur = parent[last] as string;
+  let next: string;
+  if (p.from !== undefined) {
+    // 文の 一部だけ かえる（from が ちょうど 1 回 ある ときだけ）
+    const count = cur.split(p.from).length - 1;
+    if (count !== 1) { errors.push(`L${p.L} ${p.path}: from が ${count} 回（1 回 だけ のときに かえる）\n  いま: ${cur}\n  from: ${p.from}`); continue; }
+    next = cur.replace(p.from, () => p.to ?? "");
+  } else {
+    if (cur !== p.before) { errors.push(`L${p.L} ${p.path}: before が ちがう\n  いま: ${cur}\n  before: ${p.before}`); continue; }
+    next = p.after ?? "";
+  }
+  if (!next.trim()) { errors.push(`L${p.L} ${p.path}: あたらしい 文が から`); continue; }
+  log.push({ L: p.L, path: p.path, before: cur, after: next, why: p.why ?? "" });
+  parent[last] = next;
   ok++;
 }
 if (!dry) for (const [w, data] of cache) writeFileSync(worldFile(w), `${JSON.stringify(data, null, 2)}\n`);
+
+// ロールプレイ台本は scripts/roleplay/world-NN.ts が もと（tests/run20-roleplay.test.ts が おなじかを みる）→ そちらも おなじ ように なおす
+const rpSources = new Map<number, string>();
+for (const r of log.filter((x) => x.path.startsWith("conversation.rolePlay"))) {
+  const w = Math.ceil(r.L / 30);
+  const src = path.join("scripts/roleplay", `world-${String(w).padStart(2, "0")}.ts`);
+  if (!rpSources.has(w)) rpSources.set(w, readFileSync(src, "utf8"));
+  const text = rpSources.get(w)!;
+  const start = text.search(new RegExp(`\\n\\s*L\\(${r.L},`));
+  const nextM = start >= 0 ? /\n\s*L\(\d+,/.exec(text.slice(start + 5)) : null;
+  const end = nextM ? start + 5 + nextM.index : text.length;
+  if (start < 0) { errors.push(`L${r.L}: ${src} に L(${r.L}, が ない`); continue; }
+  const block = text.slice(start, end);
+  const lit = (s: string) => JSON.stringify(s);
+  const count = block.split(lit(r.before)).length - 1;
+  if (count < 1) { errors.push(`L${r.L} ${r.path}: ${src} に ${lit(r.before)} が ない`); continue; }
+  // おなじ 文が 2 か所 ある とき（おなじ ターンの こたえ など）は、パスの じゅんばんで えらぶ のが むずかしい ので ぜんぶ かえる（データの ほうも のちの パッチで そろえる）
+  rpSources.set(w, text.slice(0, start) + block.split(lit(r.before)).join(lit(r.after)) + text.slice(end));
+  if (count > 1) console.warn(`L${r.L} ${r.path}: ${src} で ${count} か所 かえた`);
+}
+if (!dry) for (const [w, text] of rpSources) writeFileSync(path.join("scripts/roleplay", `world-${String(w).padStart(2, "0")}.ts`), text);
+// --log: markdown の 表（before → after）を 書く（docs/final/review/world-NN.md に はる）
+if (logFile) {
+  const esc = (s: string) => s.replace(/\|/g, "｜").replace(/\n/g, " ");
+  writeFileSync(logFile, `| L | 欄 | before | after | 理由 |\n|---:|---|---|---|---|\n${log.map((r) => `| ${r.L} | \`${r.path}\` | ${esc(r.before)} | ${esc(r.after)} | ${esc(r.why)} |`).join("\n")}\n`);
+}
 console.log(`${dry ? "(dry-run) " : ""}なおした ${ok} / ${patches.length}`);
 if (errors.length) {
   console.error(errors.join("\n"));

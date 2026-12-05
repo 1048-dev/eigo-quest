@@ -1380,8 +1380,8 @@
           {
             "kind": "greet",
             "lang": "mix",
-            "say": "Good morning! おはよう、みんな。きのうは Goodbye. を ならったね。きょうは あった ときに「げんき？」と きく ことばを れんしゅう するよ。",
-            "subtitleJa": "おはよう！ きのうは「さようなら」を ならったね。きょうは「げんき？」の ききかただよ。",
+            "say": "Good morning! おはよう、みんな。まえの レッスンでは Goodbye. を ならったね。きょうは あった ときに「げんき？」と きく ことばを れんしゅう するよ。",
+            "subtitleJa": "おはよう！ まえは「さようなら」を ならったね。きょうは「げんき？」の ききかただよ。",
             "subtitleEn": "Good morning!",
             "gesture": "wave",
             "slide": {
@@ -2600,7 +2600,7 @@
         "highlightsJa": [
           "あいさつ・なまえ・きもちを つなげて いえたね",
           "s-a-t → sat！おとを つなげて よめたよ",
-          "あしたは まとめテスト。がんばろう！"
+          "つぎは まとめテスト。がんばろう！"
         ]
       },
       "teacher": {
@@ -2712,7 +2712,7 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "さいごは See you, Riko! Bye-bye! で おわかれ。あいさつ、なまえ、きもち、おわかれ。ぜんぶ つながると、ちゃんとした かいわに なるね。Hello. I'm Kiko. I'm happy.",
+            "say": "さいごは See you, Riko! Bye-bye! で おわかれ。あいさつ、なまえ、きもち、おわかれ。ぜんぶ つながると、ちゃんとした かいわに なるね。キコちゃんなら、こう いうよ。Hello. I'm Kiko. I'm happy.",
             "subtitleJa": "「またね、リコ！」「バイバイ！」 あいさつ・なまえ・きもち・おわかれが つながったね。",
             "subtitleEn": "See you, Riko! / Bye-bye! / Hello. I'm Kiko. I'm happy.",
             "gesture": "nod",
@@ -2770,15 +2770,15 @@
           {
             "kind": "phonics",
             "lang": "mix",
-            "say": "もう ひとつ。t-i-p は tip。そして s-a-t は sat。おとを かえると、ちがう ことばに なるんだね。おもしろい！",
+            "say": "もう ひとつ。t-i-p は tip。そして t-a-p は tap。まんなかの おとを かえると、ちがう ことばに なるんだね。おもしろい！",
             "subtitleJa": "はじめの おとや まんなかの おとを かえると、ちがう ことばに なるよ。",
-            "subtitleEn": "tip, sat",
+            "subtitleEn": "tip, tap",
             "gesture": "think",
             "slide": {
               "title": "おとを つなげよう",
               "items": [
                 "tip",
-                "sat"
+                "tap"
               ],
               "emoji": "🧩"
             },
@@ -4378,8 +4378,8 @@
                   "en": "One nose!",
                   "ja": "はなは 1つ！",
                   "reply": {
-                    "en": "Right! One funny nose!",
-                    "ja": "そうだね！ おもしろい はなが 1つ！"
+                    "en": "Right! One cute nose!",
+                    "ja": "そうだね！ かわいい はなが 1つ！"
                   }
                 }
               ]
@@ -6032,7 +6032,7 @@
           "o"
         ],
         "sounds": [
-          "/ɒ/"
+          "/ɑ/"
         ],
         "words": [
           "octopus",
@@ -6363,13 +6363,13 @@
             "lang": "mix",
             "say": "おとの じかん。o は くちを たてに おおきく あけて「オ」。アに ちかい おとだよ。おいしゃさんに のどを みせる ときの くち。/ɒ/, /ɒ/, on, off.",
             "subtitleJa": "o は くちを たてに おおきく あけて「オ」（アに ちかい）。on（うえに）、off（はなれて）。",
-            "subtitleEn": "/ɒ/ /ɒ/ on, off",
+            "subtitleEn": "/ɑ/ /ɑ/ on, off",
             "gesture": "mime",
             "slide": {
               "title": "フォニックス o",
               "items": [
                 "o",
-                "/ɒ/",
+                "/ɑ/",
                 "on",
                 "off"
               ],
@@ -6771,7 +6771,7 @@
               "answers": [
                 {
                   "en": "This is my nose.",
-                  "ja": "これは じぶんの はな。",
+                  "ja": "これは わたしの はな。",
                   "reply": {
                     "en": "Yes! Your nose!",
                     "ja": "そう！ きみの はな！"
@@ -6779,7 +6779,7 @@
                 },
                 {
                   "en": "This is my mouth.",
-                  "ja": "これは じぶんの くち。",
+                  "ja": "これは わたしの くち。",
                   "reply": {
                     "en": "Yes! Your mouth! Say ahh!",
                     "ja": "そう！ くち！ あーん！"
@@ -6787,7 +6787,7 @@
                 },
                 {
                   "en": "This is my 〇〇.",
-                  "ja": "これは じぶんの 〇〇。",
+                  "ja": "これは わたしの 〇〇。",
                   "reply": {
                     "en": "Oh, I see!",
                     "ja": "なるほど！"
@@ -6971,8 +6971,8 @@
           {
             "kind": "phonics",
             "lang": "mix",
-            "say": "k の ことばも いってみよう。kite, key. kite は「たこ」、key は「かぎ」。こえを ださずに、いきだけで「クッ」だよ。",
-            "subtitleJa": "kite（たこ）、key（かぎ）。いきだけで「クッ」。",
+            "say": "k の ことばも いってみよう。kite, key. kite は そらに あげる「たこ」、key は「かぎ」。こえを ださずに、いきだけで「クッ」だよ。",
+            "subtitleJa": "kite（そらに あげる たこ）、key（かぎ）。いきだけで「クッ」。",
             "subtitleEn": "kite, key",
             "gesture": "mime",
             "slide": {
@@ -7323,8 +7323,8 @@
                   "en": "It's a book.",
                   "ja": "ほん だよ。",
                   "reply": {
-                    "en": "No, it's a pencil! Look!",
-                    "ja": "ざんねん、えんぴつ だよ！ ほら！"
+                    "en": "Oh, it's a pencil! Look!",
+                    "ja": "あっ、えんぴつ だよ！ ほら！"
                   }
                 }
               ]
@@ -7347,8 +7347,8 @@
                   "en": "It's a ruler.",
                   "ja": "じょうぎ だよ。",
                   "reply": {
-                    "en": "No, it's a book! Look!",
-                    "ja": "ざんねん、ほん だよ！ ほら！"
+                    "en": "Oh, it's a book! Look!",
+                    "ja": "あっ、ほん だよ！ ほら！"
                   }
                 },
                 {
@@ -8409,12 +8409,12 @@
             {
               "partner": {
                 "en": "Let's play 'Emma says'! Who goes first?",
-                "ja": "「エマが いいました」ゲームを しよう！ だれから？"
+                "ja": "「エマせんせいが いいました」ゲームを しよう！ だれから？"
               },
               "answers": [
                 {
                   "en": "My turn!",
-                  "ja": "じぶんの ばん！",
+                  "ja": "わたしの ばん！",
                   "reply": {
                     "en": "OK! You go first!",
                     "ja": "いいよ！ きみから どうぞ！"
@@ -8438,7 +8438,7 @@
               "answers": [
                 {
                   "en": "Emma says, touch your head!",
-                  "ja": "エマが いいました、あたまを さわって！",
+                  "ja": "エマせんせいが いいました、あたまを さわって！",
                   "reply": {
                     "en": "Head! Easy!",
                     "ja": "あたま！ かんたん！"
@@ -8446,7 +8446,7 @@
                 },
                 {
                   "en": "Emma says, open your book!",
-                  "ja": "エマが いいました、ほんを ひらいて！",
+                  "ja": "エマせんせいが いいました、ほんを ひらいて！",
                   "reply": {
                     "en": "My book is open!",
                     "ja": "ほんを ひらいたよ！"
@@ -8465,7 +8465,7 @@
                   "ja": "くちを あけて！",
                   "reply": {
                     "en": "Ahh! Oops! You didn't say 'Emma says'!",
-                    "ja": "あーん！ あっ！「エマが いいました」って いってない！"
+                    "ja": "あーん！ あっ！「エマせんせいが いいました」って いってない！"
                   }
                 },
                 {
@@ -8682,7 +8682,7 @@
             "kind": "tpr",
             "lang": "mix",
             "say": "さいごの スピード チャレンジ！ Emma says, close your book. Emma says, sit down. Touch your nose.",
-            "subtitleJa": "ほんを とじて。すわって。はなを さわって…は Emma says なし！",
+            "subtitleJa": "Emma says ほんを とじて。Emma says すわって。はなを さわって…は Emma says なし！",
             "subtitleEn": "Emma says, close your book. Emma says, sit down. Touch your nose.",
             "gesture": "mime",
             "slide": {
@@ -9661,7 +9661,7 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "It's a lion. は「ライオンだよ」。elephant の ように ア、エ、イ、オ、ウ の おとで はじまる ときは an に なって It's an elephant. It's big! は「おおきい！」、It's small. は「ちいさい」。おおきい ときは りょうてを ひろげて、ちいさい ときは ゆびで ちょっぴり。からだも つかうと たのしいよ。",
+            "say": "It's a lion. は「ライオンだよ」。elephant の ように ア・イ・ウ・エ・オ に にた おとで はじまる ときは an に なるよ。It's an elephant. そして It's big! は「おおきい！」、It's small. は「ちいさい」。おおきい ときは りょうてを ひろげて、ちいさい ときは ゆびで ちょっぴり。からだも つかうと たのしいよ。",
             "subtitleJa": "It's a lion.（ライオンだよ）。elephant は an を つけて It's an elephant. It's big!（おおきい）、It's small.（ちいさい）。おおきい ときは りょうてを ひろげて、ちいさい ときは ゆびで ちょっぴり。",
             "subtitleEn": "It's a lion. It's an elephant. It's big! It's small.",
             "gesture": "nod",
@@ -10002,7 +10002,7 @@
           {
             "speaker": "Haru",
             "en": "No, I don't. I like strawberries.",
-            "ja": "ううん。いちごが すき。"
+            "ja": "ううん、すきじゃない。いちごが すき。"
           },
           {
             "speaker": "Kiko",
@@ -10999,7 +10999,7 @@
       "school": {
         "grade": "小1",
         "topic": "まとめ：どうぶつと たべもの",
-        "grammar": "I like ～. / Do you like ～? / ～, please.",
+        "grammar": "I like ～. / Do you like ～? / Thank you.",
         "expressions": [
           {
             "en": "Let's have a picnic!",
@@ -11254,7 +11254,7 @@
           {
             "kind": "greet",
             "lang": "mix",
-            "say": "Hello, everyone! What a nice day! きょうは まとめの レッスン。おべんとうを もって、こうえんへ ピクニックに いこう！ワールドの まとめの ひだから、これまでの ちからを ぜんぶ だしてみよう。",
+            "say": "Hello, everyone! What a nice day! きょうは まとめの レッスン。おべんとうを もって、こうえんへ ピクニックに いこう！まとめの ひだから、これまでの ちからを ぜんぶ だしてみよう。",
             "subtitleJa": "こんにちは！ いい てんきだね。きょうは まとめ。こうえんへ ピクニックに いこう！",
             "subtitleEn": "Hello, everyone! What a nice day!",
             "gesture": "wave",
@@ -11270,13 +11270,13 @@
             "kind": "goal",
             "lang": "mix",
             "say": "きょうの ゴールは、これまでの ことばを つなげて つかうこと。I like, Do you like, そして Thank you. ピクニックで ぜんぶ つかってみよう。",
-            "subtitleJa": "きょうの ゴール：I like ～. / Do you like ～? / ～, please. を ピクニックで つかう。",
-            "subtitleEn": "Today's goal: I like ～. / Do you like ～? / ～, please.",
+            "subtitleJa": "きょうの ゴール：I like ～. / Do you like ～? / Thank you. を ピクニックで つかう。",
+            "subtitleEn": "Today's goal: I like ～. / Do you like ～? / Thank you.",
             "gesture": "point",
             "slide": {
               "title": "きょうの ゴール",
               "items": [
-                "I like ～. / Do you like ～? / ～, please."
+                "I like ～. / Do you like ～? / Thank you."
               ],
               "emoji": "🎯"
             }
@@ -11536,7 +11536,7 @@
           {
             "kind": "wrap",
             "lang": "mix",
-            "say": "きょうは ピクニックで I like や Do you like を つかって、Thank you. も いえたね。hat や bed も よめた。ワールドの まとめ、だいせいこう！ このあと ビリモが サンドイッチを もって まってるよ。いっしょに ピクニックを してみてね。ここまで つづけた じぶんを、いっぱい ほめて あげてね。See you!",
+            "say": "きょうは ピクニックで I like や Do you like を つかって、Thank you. も いえたね。hat や bed も よめた。まとめの レッスン、だいせいこう！ このあと ビリモが サンドイッチを もって まってるよ。いっしょに ピクニックを してみてね。ここまで つづけた じぶんを、いっぱい ほめて あげてね。See you!",
             "subtitleJa": "ピクニックで これまでの ことばを たくさん つかえたね。hat や bed も よめた。このあと ビリモと ピクニックを してみてね。またね！",
             "subtitleEn": "Wonderful review! Have a picnic with Birimo next. See you!",
             "gesture": "clap",
@@ -12464,7 +12464,7 @@
           {
             "kind": "phonics",
             "lang": "mix",
-            "say": "おとの じかん。きょうは j。くちびるを すこし まえに だして「ヂュ」。/dʒ/, /dʒ/, jam, jet. jam は「ジャム」、jet は「ジェットき」。",
+            "say": "おとの じかん。きょうは j。くちびるを すこし まえに だして「ヂュ」。ヂュ、ヂュ、jam, jet. jam は「ジャム」、jet は「ジェットき」。",
             "subtitleJa": "j は くちびるを すこし まえに だして「ヂュ」。jam（ジャム）、jet（ジェットき）。",
             "subtitleEn": "/dʒ/ /dʒ/ jam, jet",
             "gesture": "mime",
@@ -12483,7 +12483,7 @@
           {
             "kind": "phonics",
             "lang": "mix",
-            "say": "もっと いくよ。jump, jelly. jump は ぴょんと とぶ、jelly は ぷるぷるの「ゼリー」。さいしょの /dʒ/ を つよく いってみてね。",
+            "say": "もっと いくよ。jump, jelly. jump は ぴょんと とぶ、jelly は ぷるぷるの「ゼリー」。さいしょの「ヂュ」を つよく いってみてね。",
             "subtitleJa": "jump（とぶ）、jelly（ゼリー）。さいしょの「ヂュ」を つよく いおう。",
             "subtitleEn": "jump, jelly",
             "gesture": "point",
@@ -12618,7 +12618,7 @@
             "kind": "check",
             "lang": "mix",
             "say": "クイズだよ。ゆきの ひ、ぶるぶる さむい！ なんて いう？ It's hot. それとも It's cold! どっちかな？",
-            "subtitleJa": "クイズ！ ゆきの ひで さむい とき、いうのは「あつい」と「さむい」の どっち？",
+            "subtitleJa": "クイズ！ ゆきの ひ、さむい ときに いうのは「あつい」と「さむい」の どっち？",
             "subtitleEn": "It's hot. / It's cold!",
             "gesture": "think",
             "slide": {
@@ -12977,7 +12977,7 @@
           {
             "kind": "words",
             "lang": "mix",
-            "say": "grandma. grandma は「おばあちゃん」。grandpa. grandpa は「おじいちゃん」。こしを まげて、つえを つく まねを しても いいね。grandma, grandpa.",
+            "say": "grandma. grandma は「おばあちゃん」。grandpa. grandpa は「おじいちゃん」。grandma, grandpa.",
             "subtitleJa": "grandma は「おばあちゃん」、grandpa は「おじいちゃん」。",
             "subtitleEn": "grandma, grandpa",
             "gesture": "mime",
@@ -13012,7 +13012,7 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "This is my は「これは わたしの ～です」。しゃしんを ゆびさして、This is my mom. しらない ひとが いたら Who's this? と きいてみよう。",
+            "say": "This is my は「これは わたしの ～です」。しゃしんを ゆびさして、This is my mom. しゃしんに わからない ひとが いたら Who's this? と きいてみよう。",
             "subtitleJa": "This is my ～. は「これは わたしの ～です」。Who's this? は「これは だれ？」。",
             "subtitleEn": "This is my mom. / Who's this?",
             "gesture": "point",
@@ -13713,8 +13713,8 @@
           {
             "kind": "repeat",
             "lang": "mix",
-            "say": "あなたの ばん。なにで あそびたい？ Let's play のあとに、tag でも blocks でも、すきな あそびを いれて さそってみて。",
-            "subtitleJa": "あなたの ばん。Let's play ～. の ～に すきな あそび（tag・blocks など）を いれて さそおう。",
+            "say": "あなたの ばん。なにで あそびたい？ Let's play のあとに、tag でも ball でも、すきな あそびを いれて さそってみて。",
+            "subtitleJa": "あなたの ばん。Let's play ～. の ～に すきな あそび（tag・ball など）を いれて さそおう。",
             "subtitleEn": "Let's play ～.",
             "gesture": "open_hands",
             "slide": {
@@ -13722,7 +13722,7 @@
               "items": [
                 "Let's play ～.",
                 "tag",
-                "blocks"
+                "ball"
               ],
               "emoji": "🎤"
             },
@@ -13763,9 +13763,9 @@
           {
             "kind": "wrap",
             "lang": "mix",
-            "say": "きょうは あそびの ことばと Let's play で ともだちを さそえたね。Throw, catch, kick も げんきいっぱい。w の おとも ばっちり！ このあと ハルくんを あそびに さそって みてね。See you later!",
-            "subtitleJa": "きょうは あそびの ことばと Let's play ～. が できたね。w の おとも ばっちり！ このあと ハルくんを あそびに さそって みてね。またね！",
-            "subtitleEn": "Awesome! Invite Haru to play next. See you later!",
+            "say": "きょうは あそびの ことばと Let's play で ともだちを さそえたね。Throw, catch, kick も げんきいっぱい。w の おとも ばっちり！ このあと キコちゃんを あそびに さそって みてね。See you later!",
+            "subtitleJa": "きょうは あそびの ことばと Let's play ～. が できたね。w の おとも ばっちり！ このあと キコちゃんを あそびに さそって みてね。またね！",
+            "subtitleEn": "Awesome! Invite Kiko to play next. See you later!",
             "gesture": "clap",
             "slide": {
               "title": "きょうの まとめ",
@@ -15290,7 +15290,7 @@
           {
             "kind": "phonics",
             "lang": "mix",
-            "say": "おとの じかん。きょうは y。「イ」の くちから すぐ つぎの おとへ「ィヤ」。/j/, /j/, yes, yellow. yes は「はい」、yellow は「きいろ」。",
+            "say": "おとの じかん。きょうは y。「イ」の くちから すぐ つぎの おとへ「ィヤ」。ィヤ、ィヤ、yes, yellow. yes は「はい」、yellow は「きいろ」。",
             "subtitleJa": "y は「イ」の くちから すぐ「ィヤ」。yes（はい）、yellow（きいろ）。",
             "subtitleEn": "/j/ /j/ yes, yellow",
             "gesture": "mime",
@@ -15478,9 +15478,9 @@
           {
             "kind": "wrap",
             "lang": "mix",
-            "say": "きょうは run, jump, swim, dance, sing を おぼえて、I can で できる ことを いえたね。y の おとも げんきいっぱい！ このあと ハルくんに できる ことを じまん してみてね。See you!",
-            "subtitleJa": "きょうは うごきの ことばと I can ～. が できたね。y の おとも ばっちり！ このあと ハルくんに できる ことを じまん してね。またね！",
-            "subtitleEn": "You can do it! Tell Haru what you can do next. See you!",
+            "say": "きょうは run, jump, swim, dance, sing を おぼえて、I can で できる ことを いえたね。y の おとも げんきいっぱい！ このあと ビリモに できる ことを じまん してみてね。See you!",
+            "subtitleJa": "きょうは うごきの ことばと I can ～. が できたね。y の おとも ばっちり！ このあと ビリモに できる ことを じまん してね。またね！",
+            "subtitleEn": "You can do it! Tell Birimo what you can do next. See you!",
             "gesture": "clap",
             "slide": {
               "title": "きょうの まとめ",
@@ -15570,7 +15570,7 @@
         {
           "en": "birthday",
           "ja": "たんじょうび",
-          "emoji": "🎂",
+          "emoji": "🥳",
           "core": true
         },
         {
@@ -16206,7 +16206,7 @@
             {
               "partner": {
                 "en": "Snack time! I have cookies and candy. Cookies or candy?",
-                "ja": "おやつの じかん！ クッキーと キャンディーが あるよ。どっちが いい？"
+                "ja": "おやつの じかん！ クッキーと あめが あるよ。どっちが いい？"
               },
               "answers": [
                 {
@@ -16219,10 +16219,10 @@
                 },
                 {
                   "en": "Candy, please.",
-                  "ja": "キャンディーを ください。",
+                  "ja": "あめを ください。",
                   "reply": {
                     "en": "OK! Candy for you.",
-                    "ja": "はい！ キャンディーね。"
+                    "ja": "はい！ あめね。"
                   }
                 }
               ]
@@ -16620,9 +16620,9 @@
           {
             "kind": "wrap",
             "lang": "mix",
-            "say": "きょうは please, thank you, you're welcome の まほうの ことばを つかえたね。qu の クワッも じょうず。あしたから おうちでも つかって みてね。このあと リコちゃんと おやつの じかんに おはなし してね。Bye-bye!",
-            "subtitleJa": "きょうは まほうの マナーの ことばが つかえたね。qu の おとも じょうず。おうちでも つかって みてね。このあと リコちゃんと おはなし してね。バイバイ！",
-            "subtitleEn": "Well done! Have snack time with Riko next. Bye-bye!",
+            "say": "きょうは please, thank you, you're welcome の まほうの ことばを つかえたね。qu の クワッも じょうず。あしたから おうちでも つかって みてね。このあと キコちゃんと おやつの じかんに おはなし してね。Bye-bye!",
+            "subtitleJa": "きょうは まほうの マナーの ことばが つかえたね。qu の おとも じょうず。おうちでも つかって みてね。このあと キコちゃんと おはなし してね。バイバイ！",
+            "subtitleEn": "Well done! Have snack time with Kiko next. Bye-bye!",
             "gesture": "clap",
             "slide": {
               "title": "きょうの まとめ",
@@ -16674,7 +16674,7 @@
         {
           "en": "Look! Stop! Come here! Go!",
           "ja": "みて！とまって！きて！いって！",
-          "action": "Session 1 の 4つの めいれいを はやく",
+          "action": "さいしょの レッスンの 4つの めいれいを はやく",
           "emoji": "👀"
         },
         {
@@ -16828,7 +16828,7 @@
                   "ja": "こんにちは！ 〇〇です。",
                   "reply": {
                     "en": "Great to see you!",
-                    "ja": "また あえて うれしい！"
+                    "ja": "あえて うれしい！"
                   }
                 },
                 {
@@ -16938,7 +16938,7 @@
       },
       "recap": {
         "highlightsJa": [
-          "スピード TPR で ワールド1の めいれいを ぜんぶ ふくしゅう",
+          "スピード チャレンジで ワールド1の めいれいを ぜんぶ ふくしゅう",
           "なまえ・すきな もの・できる ことで じこしょうかい",
           "26の おとを ぜんぶ ならったよ。ワールド2では おとを つなげて よむよ！"
         ]
@@ -17093,7 +17093,7 @@
             "kind": "tpr",
             "lang": "mix",
             "say": "スピード TPR！ さいしょの レッスンの よっつの ことば、おぼえてる？ どんどん はやく なるよ。Look! Stop! Come here! Go!",
-            "subtitleJa": "スピード TPR！ さいしょに ならった「みて！ とまって！ きて！ いって！」を はやく！",
+            "subtitleJa": "スピード チャレンジ！ さいしょに ならった「みて！ とまって！ きて！ いって！」を はやく！",
             "subtitleEn": "Look! Stop! Come here! Go!",
             "gesture": "mime",
             "slide": {

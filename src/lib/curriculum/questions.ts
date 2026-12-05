@@ -529,6 +529,30 @@ function listenFriendlyPhonics<T extends Pick<Question, "promptJa" | "choices" |
   return q;
 }
 
+/**
+ * FINAL 3: 「さいしょ／さいごの おと」の 解説に つける コツ。その回の コツが その 文字の ことで なければ
+ * （まとめの 回の「r h b f を つかって よもう」など）、その 文字を ならった まえの 回の コツを つかう。
+ */
+const letterTipCache = new Map<string, string | null>();
+export function letterTip(item: Pick<LearningItemDef, "lessonNo" | "ja">, letter: string): string {
+  const own = getLesson(item.lessonNo)?.phonics;
+  if (!own || (own.focus.length === 1 && own.focus[0] === letter) || item.ja.startsWith(`${letter} は`)) return item.ja;
+  const key = `${item.lessonNo}:${letter}`;
+  if (!letterTipCache.has(key)) {
+    let tip: string | null = null;
+    for (let n = 1; n < item.lessonNo && !tip; n++) {
+      const p = getLesson(n)?.phonics;
+      if (p?.focus.includes(letter) && p.tipJa.includes(`${letter} は`)) {
+        // その 文字の ぶぶんだけ（「s は …。a は …。」の s の ぶん）
+        const part = p.tipJa.split(/(?<=。)/).find((s) => s.trim().startsWith(`${letter} は`));
+        tip = (part ?? p.tipJa).trim();
+      }
+    }
+    letterTipCache.set(key, tip);
+  }
+  return letterTipCache.get(key) ?? item.ja;
+}
+
 export interface MakeQuestionContext {
   /** だれ（どの レッスンまで すすんだ 子）に 出すか。学年の 段階（gradeBand）を きめる。省略時は 項目の レッスン */
   lessonNo?: number;
@@ -675,14 +699,18 @@ export function makeQuestion(item: LearningItemDef, type: QuestionType, pool: re
         // それでも 文を よまないと こたえられない（セリフの くとうてん など）→ きいて えらぶ 問題に
         return questionDemands(friendly, band).reading ? { ...q, ...listenWordQuestion(item, rng) } : friendly;
       }
-      const first = item.text[0];
+      // FINAL 3: その回の 文字が ことばの おわりに ある（x の box・fox など）ときは「さいごの おと」を きく（さいしょの おとでは x を ためせない）
+      const focus = getLesson(item.lessonNo)?.phonics.focus ?? [];
+      const lastFocus = focus.length > 0 && !focus.some((f) => item.text.startsWith(f))
+        ? focus.find((f) => f.length === 1 && item.text.endsWith(f)) : undefined;
+      const target = lastFocus ?? item.text[0];
       // c と k は同じ /k/ の音なので、聞き分けられない組み合わせは出さない
-      const sameSound = first === "c" ? "k" : first === "k" ? "c" : "";
-      const letterPool = "satpinmdgockeurhbfl".split("").filter((l) => l !== sameSound);
-      const letters = shuffle([...new Set([first, ...shuffle(letterPool, rng)])].slice(0, 4), rng);
-      return { ...base, type, skill: "PHONICS", promptJa: "さいしょの おとは どれ？", audioText: item.text, display: "🔊",
-        choices: letters.map((l) => ({ id: l, label: l })), answer: first,
-        explanationJa: `${item.text} は「${first}」の おとで はじまるよ。${item.ja}` };
+      const sameSound = target === "c" ? "k" : target === "k" ? "c" : "";
+      const letterPool = "satpinmdgockeurhbfl".split("").filter((l) => l !== sameSound && !(lastFocus && item.text.endsWith(l)));
+      const letters = shuffle([...new Set([target, ...shuffle(letterPool, rng)])].slice(0, 4), rng);
+      return { ...base, type, skill: "PHONICS", promptJa: lastFocus ? "さいごの おとは どれ？" : "さいしょの おとは どれ？", audioText: item.text, display: "🔊",
+        choices: letters.map((l) => ({ id: l, label: l })), answer: target,
+        explanationJa: `${item.text} は「${target}」の おとで ${lastFocus ? "おわる" : "はじまる"}よ。${letterTip(item, target)}` };
     }
     case "spell":
       return { ...base, type, skill: "WRITING", promptJa: `「${item.ja}」を えいごで かいてみよう`, display: item.emoji,
