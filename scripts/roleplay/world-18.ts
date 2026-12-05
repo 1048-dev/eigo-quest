@@ -10,7 +10,7 @@ export const WORLD_18: LessonRolePlay[] = [
   L(511, "kiko", [
     T("Welcome to Echo Valley! Let's shout hello together. Ready?", "こだまの たにへ ようこそ！ いっしょに ハローって さけぼう。いい？", [
       ["Hello! Hello! Hello!", "ハロー！ ハロー！ ハロー！", "Listen! Hello... hello... It's the echo!", "きいて！ ハロー…ハロー… こだまだ！"],
-      ["Yes! Hello, Echo Valley!", "うん！ ハロー、こだまの たに！", "Wow! The echo said it back!", "わあ！ こだまが いいかえしたよ！"],
+      ["Yes! Hello, Echo Valley!", "うん！ ハロー、こだまの たに！", "Wow! The echo said it back!", "わあ！ こだまが かえって きたよ！"],
     ]),
     T("Look at the valley! Is it bigger than your park?", "たにを みて！ きみの こうえんより ひろい？", [
       ["Yes! The valley is bigger than my park.", "うん！ たには わたしの こうえんより ひろいよ。", "Yes! It's so wide!", "そう！ すごく ひろいね！"],
@@ -253,7 +253,7 @@ export const WORLD_18: LessonRolePlay[] = [
   ], ["Rankings are so fun!", "ランキングって たのしいね！"]),
 
   L(521, "haru", [
-    T("Look at this fossil! This dinosaur was very big. Was it as big as a car?", "この かせきを みて！ この きょうりゅうは とても おおきかったんだ。くるまと おなじくらい おおきかった？", [
+    T("Look at this fossil! This dinosaur was very big. Was it bigger than a car?", "この かせきを みて！ この きょうりゅうは とても おおきかったんだ。くるまより おおきかった？", [
       ["Yes! It was as big as a bus!", "うん！ バスと おなじくらい おおきかったよ！", "A bus? Wow! That's huge!", "バス？ わあ！ すごく おおきい！"],
       ["Yes! Maybe as big as a house!", "うん！ いえぐらい おおきかった かも！", "A house? Wow! It was really big!", "いえ？ わあ！ ほんとうに おおきかったんだね！"],
     ]),
@@ -548,7 +548,7 @@ export const WORLD_18: LessonRolePlay[] = [
       ["Yes! I found one!", "うん！ 1つ みつけた！", "Nice! Let's look closely.", "いいね！ よく みて みよう。"],
     ]),
     T("Look at the slide. In picture A, it's small. What about picture B?", "すべりだいを みて。Aの えでは ちいさい。Bの えは どう？", [
-      ["In picture B, the slide is big.", "Bの えでは、すべりだいが おおきい。", "Yes! That's one difference!", "そう！ それで 1つめの ちがい！"],
+      ["In picture B, the slide is big.", "Bの えでは、すべりだいが おおきい。", "Yes! That's one difference!", "そう！ それが 1つめの ちがい！"],
       ["In picture B, it's bigger!", "Bの えでは、もっと おおきい！", "Right! One difference!", "そうだね！ 1つめの ちがい！"],
     ]),
     T("Now look at the dog. What's different?", "こんどは いぬを みて。なにが ちがう？", [
@@ -579,10 +579,10 @@ export const WORLD_18: LessonRolePlay[] = [
       ["My notebook is more colorful. It has stars!", "ノートの ほうが カラフル。ほしが ついてる！", "Cool! Stars are so cute!", "いいね！ ほしって かわいい！"],
     ]),
     T("Here's my sentence. My bag is lighter than Haru's bag. Now you ask me!", "わたしの ぶんだよ。わたしの かばんは ハルの かばんより かるい。こんどは きみが きいてみて！", [
-      ["Is your bag more colorful than his bag?", "きみの かばんは ハルの かばんより カラフル？", "Yes! My bag has stars and hearts!", "うん！ わたしの かばんには ほしと ハートが ついてるの！"],
+      ["Is your bag more colorful than Haru's bag?", "きみの かばんは ハルの かばんより カラフル？", "Yes! My bag has stars and hearts!", "うん！ わたしの かばんには ほしと ハートが ついてるの！"],
       ["Riko, what's in your bag?", "リコ、かばんに なにが はいってるの？", "A book, a pencil case and a snack!", "ほん、ふでばこ、それに おやつ！"],
     ]),
-    T("Let's read our sentences to everyone! Can you read one?", "みんなに ぶんを よもう！ 1つ よんで くれる？", [
+    T("Let's say our sentences to everyone! Can you say one?", "みんなに ぶんを いおう！ 1つ いって くれる？", [
       ["Sure! My water bottle is heavier than my lunch box.", "いいよ！ わたしの すいとうは おべんとうばこより おもい。", "Clap, clap! Wonderful!", "パチパチ！ すばらしい！"],
       ["OK! My cap is more colorful than my shoes.", "いいよ！ わたしの ぼうしは くつより カラフル。", "Wonderful! What a fun sentence!", "すばらしい！ たのしい ぶんだね！"],
     ]),
@@ -640,7 +640,7 @@ export const WORLD_18: LessonRolePlay[] = [
 
   L(537, "haru", [
     T("The echo is happy again! Let's say thank you. What do you want to tell the echo?", "こだまが また げんきに なった！ ありがとうを いおう。こだまに なんて いいたい？", [
-      ["Thank you for playing with us!", "いっしょに あそんで くれて ありがとう！", "Listen! The echo said it back!", "きいて！ こだまが いいかえしたよ！"],
+      ["Thank you for playing with us!", "いっしょに あそんで くれて ありがとう！", "Listen! The echo said it back!", "きいて！ こだまが かえって きたよ！"],
       ["Thank you for helping us, Echo!", "たすけて くれて ありがとう、こだまさん！", "Listen! It sounds so happy!", "きいて！ すごく うれしそう！"],
     ]),
     T("The echo is our best friend now. What else can you say?", "こだまは もう ぼくたちの なかよしだね。ほかに なんて いえる？", [
