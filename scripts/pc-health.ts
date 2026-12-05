@@ -19,5 +19,14 @@ if (process.platform === "win32") {
     e.n++; e.kb += kb;
     byName.set(m[1], e);
   }
+  // --node: node.exe の 1 つずつ（メモリ・pid・コマンド の さいしょ）
+  if (process.argv.includes("--node")) {
+    const ps = spawnSync("powershell", ["-NoProfile", "-Command",
+      "Get-CimInstance Win32_Process -Filter \"Name='node.exe'\" | ForEach-Object { '{0}|{1}|{2}|{3}' -f $_.ProcessId, $_.ParentProcessId, [int]($_.WorkingSetSize/1MB), $_.CommandLine }"], { encoding: "utf8" }).stdout ?? "";
+    for (const l of ps.split(/\r?\n/).filter(Boolean)) {
+      const [pid, ppid, mb, ...cmd] = l.split("|");
+      console.log(`node pid ${pid}（親 ${ppid}）${mb.padStart(5)} MB  ${cmd.join("|").replace(/\s+/g, " ").slice(0, 160)}`);
+    }
+  }
   for (const [name, e] of [...byName].sort((a, b) => b[1].kb - a[1].kb).slice(0, top)) console.log(`${(e.kb / 1024).toFixed(0).padStart(6)} MB  ${String(e.n).padStart(3)}こ  ${name}`);
 }
