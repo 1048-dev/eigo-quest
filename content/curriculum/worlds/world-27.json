@@ -262,8 +262,8 @@
                   "en": "I want to visit all the springs!",
                   "ja": "いずみを ぜんぶ まわりたい！",
                   "reply": {
-                    "en": "There are seven springs. Have fun!",
-                    "ja": "いずみは 7つ あるのよ。たのしんでね！"
+                    "en": "There are twelve springs. Have fun!",
+                    "ja": "いずみは 12こ あるのよ。たのしんでね！"
                   }
                 },
                 {
@@ -6247,9 +6247,9 @@
           {
             "kind": "words",
             "lang": "en",
-            "say": "Only. Just a few. Not many. Only two! Only!",
-            "subtitleJa": "only。ほんの すこし。おおくない。2にん だけ！ only！",
-            "subtitleEn": "Only. Just a few. Not many. Only two! Only!",
+            "say": "Only. Just that many, no more. Only two! Only!",
+            "subtitleJa": "only。〜だけ。それより おおくない。2にん だけ！ only！",
+            "subtitleEn": "Only. Just that many, no more. Only two! Only!",
             "gesture": "mime",
             "slide": {
               "title": "Words",
@@ -7006,9 +7006,9 @@
           {
             "kind": "tpr",
             "lang": "en",
-            "say": "Let's move! Sit by the warm fire. Ahh, so warm! Now, sip some herbal tea. Phew, phew. Sip!",
+            "say": "Let's move! Sit by the warm fire. Ahh, so warm! Now, sip some herbal tea. Blow, blow. Sip!",
             "subtitleJa": "からだを うごかそう！ あたたかい だんろの そばに すわって。ああ、あったかい！ こんどは ハーブティーを すこし のんで。ふー、ふー。ひとくち！",
-            "subtitleEn": "Let's move! Sit by the warm fire. Ahh, so warm! Now, sip some herbal tea. Phew, phew. Sip!",
+            "subtitleEn": "Let's move! Sit by the warm fire. Ahh, so warm! Now, sip some herbal tea. Blow, blow. Sip!",
             "gesture": "mime",
             "slide": {
               "title": "Let's move!",
@@ -7967,16 +7967,16 @@
                   "en": "How long have you known Riko?",
                   "ja": "リコと いつから しりあいなの？",
                   "reply": {
-                    "en": "Since Monday! She came to my morning exercises.",
-                    "ja": "げつようび から！ ぼくの あさの たいそうに きて くれたんだ。"
+                    "en": "Since Wednesday! She came to my morning exercises.",
+                    "ja": "すいようび から！ ぼくの あさの たいそうに きて くれたんだ。"
                   }
                 },
                 {
                   "en": "Is Riko your friend?",
                   "ja": "リコは ともだち？",
                   "reply": {
-                    "en": "Yes! I met her on Monday at my morning exercises.",
-                    "ja": "うん！ げつようびに あさの たいそうで あったんだ。"
+                    "en": "Yes! I met her on Wednesday at my morning exercises.",
+                    "ja": "うん！ すいようびに あさの たいそうで あったんだ。"
                   }
                 }
               ]
@@ -8068,16 +8068,16 @@
               },
               "answers": [
                 {
-                  "en": "Yes! Since Monday!",
-                  "ja": "うん！ げつようび から！",
+                  "en": "Yes! Since Wednesday!",
+                  "ja": "うん！ すいようび から！",
                   "reply": {
                     "en": "That's right! It feels like forever.",
                     "ja": "そのとおり！ ずっと まえから みたいだね。"
                   }
                 },
                 {
-                  "en": "Yes! Only five days, but it feels like forever!",
-                  "ja": "うん！ まだ 5かかん だけど、ずっと まえから みたい！",
+                  "en": "Yes! Only a few days, but it feels like forever!",
+                  "ja": "うん！ まだ 2、3にち だけど、ずっと まえから みたい！",
                   "reply": {
                     "en": "I think so, too!",
                     "ja": "ぼくも そう おもう！"
@@ -8474,7 +8474,7 @@
           },
           {
             "en": "Haru has felt much better since Wednesday.",
-            "ja": "ハルは すいようびから ずっと げんきに なったよ。"
+            "ja": "ハルは すいようびから ずっと げんきだよ。"
           }
         ],
         "testPoints": [
@@ -8570,7 +8570,7 @@
           {
             "speaker": "Riko",
             "en": "And Haru has felt much better since Wednesday.",
-            "ja": "それに ハルは すいようびから ずっと げんきに なったね。"
+            "ja": "それに ハルは すいようびから ずっと げんきだね。"
           },
           {
             "speaker": "Haru",
@@ -8656,7 +8656,7 @@
               "answers": [
                 {
                   "en": "Haru has felt much better since Wednesday.",
-                  "ja": "ハルは すいようびから ずっと げんきに なって いるよ。",
+                  "ja": "ハルは すいようびから ずっと げんきだよ。",
                   "reply": {
                     "en": "Oh, I'm so glad!",
                     "ja": "まあ、よかったわ！"
@@ -8860,7 +8860,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Riko says, And Haru has felt much better since Wednesday. Haru says, Yes! Thanks to Dr. Fern and all of you. Birimo says, And I've eaten Granny Capy's cookies every day since Monday!",
-            "subtitleJa": "リコちゃん「それに ハルくんは すいようびから ずっと げんきに なったね。」 ハルくん「うん！ ファーン先生と みんなの おかげ。」 ビリモ「それに ぼくは げつようびから まいにち カピーおばあちゃんの クッキーを たべて いるよ！」",
+            "subtitleJa": "リコちゃん「それに ハルくんは すいようびから ずっと げんきだね。」 ハルくん「うん！ ファーン先生と みんなの おかげ。」 ビリモ「それに ぼくは げつようびから まいにち カピーおばあちゃんの クッキーを たべて いるよ！」",
             "subtitleEn": "Riko says, And Haru has felt much better since Wednesday. Haru says, Yes! Thanks to Dr. Fern and all of you. Birimo says, And I've eaten Granny Capy's cookies every day since Monday!",
             "gesture": "open_hands",
             "slide": {
@@ -8876,9 +8876,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Here's the point. Since Monday is the start. For five days is how long. One person? Haru has felt better.",
-            "subtitleJa": "ポイント。since Monday は はじまり。for five days は ながさ。ひとりの ときは？ Haru has felt better と has を つかうよ。",
-            "subtitleEn": "Here's the point. Since Monday is the start. For five days is how long. One person? Haru has felt better.",
+            "say": "Here's the point. Since Monday is the start. For five days is how long. Talking about one friend? Say has. Haru has felt better.",
+            "subtitleJa": "ポイント。since Monday は はじまり。for five days は ながさ。ともだち ひとりの ことを いう ときは？ Haru has felt better と has を つかうよ。",
+            "subtitleEn": "Here's the point. Since Monday is the start. For five days is how long. Talking about one friend? Say has. Haru has felt better.",
             "gesture": "nod",
             "slide": {
               "title": "Point",
@@ -9015,7 +9015,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Haru has felt much better since Wednesday.",
-            "subtitleJa": "「ハルくんは すいようびから ずっと げんきに なったよ。」",
+            "subtitleJa": "「ハルくんは すいようびから ずっと げんきだよ。」",
             "subtitleEn": "Haru has felt much better since Wednesday.",
             "gesture": "nod",
             "slide": {
@@ -9063,7 +9063,7 @@
             "kind": "check",
             "lang": "en",
             "say": "It's B! Haru has felt much better since Wednesday. Thanks, Dr. Fern! Great listening!",
-            "subtitleJa": "こたえは B！「ハルくんは すいようびから ずっと げんきに なった。」 ファーン先生、ありがとう！ よく きいて いたね！",
+            "subtitleJa": "こたえは B！「ハルくんは すいようびから ずっと げんき。」 ファーン先生、ありがとう！ よく きいて いたね！",
             "subtitleEn": "It's B! Haru has felt much better since Wednesday. Thanks, Dr. Fern! Great listening!",
             "gesture": "clap",
             "slide": {
@@ -9548,7 +9548,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Haru says, It's hard, but I love it. Kiko asks, Riko, you have a new song. How long have you practiced it? Riko says, For three days. It's hard, but I love it, too!",
-            "subtitleJa": "ハルくん「むずかしいけど だいすきです。」 キコちゃん「リコちゃん、あたらしい うたが あるのね。どのくらい れんしゅう したの？」 リコちゃん「3にちかん。むずかしいけど、わたしも だいすき！」",
+            "subtitleJa": "ハルくん「むずかしいけど だいすきです。」 キコちゃん「リコちゃん、あたらしい きょくが あるのね。どのくらい れんしゅう して いるの？」 リコちゃん「3にちかん。むずかしいけど、わたしも だいすき！」",
             "subtitleEn": "Haru says, It's hard, but I love it. Kiko asks, Riko, you have a new song. How long have you practiced it? Riko says, For three days. It's hard, but I love it, too!",
             "gesture": "open_hands",
             "slide": {
@@ -9738,7 +9738,7 @@
             "kind": "check",
             "lang": "en",
             "say": "Quiz time! How long has Riko practiced her new song? A, For three years. B, For three days. Think!",
-            "subtitleJa": "クイズ！ リコちゃんは あたらしい うたを どのくらい れんしゅう した？ A、3ねんかん。B、3にちかん。かんがえて！",
+            "subtitleJa": "クイズ！ リコちゃんは あたらしい きょくを どのくらい れんしゅう して いる？ A、3ねんかん。B、3にちかん。かんがえて！",
             "subtitleEn": "Quiz time! How long has Riko practiced her new song? A, For three years. B, For three days. Think!",
             "gesture": "think",
             "slide": {
@@ -10190,7 +10190,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Haru says, Birimo, your face is red! It's hot today. You should wear a hat. Birimo says, Oh no, my hat is in my snack bag! Riko says, Look, a big tree! You should take a short rest in the shade.",
-            "subtitleJa": "ハルくん「ビリモ、かおが まっか！ きょうは あついね。ぼうしを かぶった ほうが いいよ。」 ビリモ「あれれ、ぼうしは おやつの ふくろの なかだ！」 リコちゃん「みて、おおきな き！ こかげで すこし やすんだ ほうが いいよ。」",
+            "subtitleJa": "ハルくん「ビリモ、かおが まっか！ きょうは あついね。ぼうしを かぶった ほうが いいよ。」 ビリモ「あれれ、ぼうしは おやつの ふくろの なかだ！」 リコちゃん「みて、おおきな き！ ひかげで すこし やすんだ ほうが いいよ。」",
             "subtitleEn": "Haru says, Birimo, your face is red! It's hot today. You should wear a hat. Birimo says, Oh no, my hat is in my snack bag! Riko says, Look, a big tree! You should take a short rest in the shade.",
             "gesture": "open_hands",
             "slide": {
@@ -10345,7 +10345,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "You should take a short rest in the shade.",
-            "subtitleJa": "「こかげで すこし やすんだ ほうが いいよ。」",
+            "subtitleJa": "「ひかげで すこし やすんだ ほうが いいよ。」",
             "subtitleEn": "You should take a short rest in the shade.",
             "gesture": "nod",
             "slide": {
@@ -11201,7 +11201,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "リコが カピーおばあちゃんの やくを するよ。カピーおばあちゃんが はたらきすぎて つかれて いるよ。Why don't you ～? / Why don't we ～? で ていあん しよう",
+          "goalJa": "リコが カピーおばあちゃんの やくを するよ。カピーおばあちゃんが べんきょう しすぎて つかれて いるよ。Why don't you ～? / Why don't we ～? で ていあん しよう",
           "starterEn": "Let's pretend I'm Granny Capy. I'm studying health words for the festival quiz. I started at nine o'clock, and now it's noon!",
           "targetExpressions": [
             "Why don't you take a break?",
@@ -11659,9 +11659,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "Quiz time! Birimo wants to walk with Riko, together. A, Why don't you go for a walk? B, Why don't we go for a walk? Think!",
+            "say": "Quiz time! Birimo wants to go for a walk with Riko. A, Why don't you go for a walk? B, Why don't we go for a walk? Think!",
             "subtitleJa": "クイズ！ ビリモは リコちゃんと いっしょに さんぽ したい。A、why don't you。B、why don't we。かんがえて！",
-            "subtitleEn": "Quiz time! Birimo wants to walk with Riko, together. A, Why don't you go for a walk? B, Why don't we go for a walk? Think!",
+            "subtitleEn": "Quiz time! Birimo wants to go for a walk with Riko. A, Why don't you go for a walk? B, Why don't we go for a walk? Think!",
             "gesture": "think",
             "slide": {
               "title": "Quiz",
@@ -11846,7 +11846,7 @@
         ],
         "aiTask": {
           "goalJa": "キコが ねむい リスさんの やくを するよ。ねむい リスさんの なやみを きいて、You should ～. / Don't ～. で アドバイス しよう",
-          "starterEn": "Let's pretend I'm Sleepy Squirrel. I sent a letter to the Ask Birimo! column. Can you read it for me?",
+          "starterEn": "Let's pretend I'm Sleepy Squirrel. I sent a letter to the Ask Birimo! column. Can you say it to Birimo for me?",
           "targetExpressions": [
             "Dear Birimo, I can't sleep well. What should I do?",
             "You should read a book before bed.",
@@ -11858,8 +11858,8 @@
           "turns": [
             {
               "partner": {
-                "en": "Let's pretend I'm Sleepy Squirrel. I sent a letter to the Ask Birimo! column. Can you read it for me?",
-                "ja": "わたしが ねむい リスさんって ことに しよう。「ビリモに きいて！」コーナーに てがみを おくったの。かわりに よんで くれる？"
+                "en": "Let's pretend I'm Sleepy Squirrel. I sent a letter to the Ask Birimo! column. Can you say it to Birimo for me?",
+                "ja": "わたしが ねむい リスさんって ことに しよう。「ビリモに きいて！」コーナーに てがみを おくったの。かわりに ビリモに いって くれる？"
               },
               "answers": [
                 {
@@ -11874,8 +11874,8 @@
                   "en": "OK! Dear Birimo, I can't sleep well. What should I do? From Sleepy Squirrel.",
                   "ja": "うん！ ビリモへ、よく ねむれません。どう したら いいですか？ ねむい リスより。",
                   "reply": {
-                    "en": "Thank you for reading it. I really need help!",
-                    "ja": "よんで くれて ありがとう。ほんとうに こまってるの！"
+                    "en": "Thank you for saying it. I really need help!",
+                    "ja": "いって くれて ありがとう。ほんとうに こまってるの！"
                   }
                 }
               ]
@@ -12019,9 +12019,9 @@
           {
             "kind": "goal",
             "lang": "en",
-            "say": "Today's goal. Ask for advice in a letter. What should I do? And give advice. You should read a book before bed.",
-            "subtitleJa": "きょうの ゴール。てがみで そうだん しよう。「どう したら いい？」 そして アドバイス しよう。「ねる まえに ほんを よむと いいよ。」",
-            "subtitleEn": "Today's goal. Ask for advice in a letter. What should I do? And give advice. You should read a book before bed.",
+            "say": "Today's goal. Ask for advice, like in a letter. What should I do? And give advice. You should read a book before bed.",
+            "subtitleJa": "きょうの ゴール。てがみの ことばで そうだん しよう。「どう したら いい？」 そして アドバイス しよう。「ねる まえに ほんを よむと いいよ。」",
+            "subtitleEn": "Today's goal. Ask for advice, like in a letter. What should I do? And give advice. You should read a book before bed.",
             "gesture": "point",
             "slide": {
               "title": "Goal",
@@ -12973,9 +12973,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "Quiz time! Granny Capy has a headache. What's the best advice? A, Rest and tell a grown-up. B, Run up the mountain. Think!",
-            "subtitleJa": "クイズ！ カピーおばあちゃんは あたまが いたい。いちばん いい アドバイスは？ A、やすんで おとなに つたえる。B、やまを はしって のぼる。かんがえて！",
-            "subtitleEn": "Quiz time! Granny Capy has a headache. What's the best advice? A, Rest and tell a grown-up. B, Run up the mountain. Think!",
+            "say": "Quiz time! Granny Capy has a headache. What's the best advice? A, Rest and tell Dr. Fern. B, Run up the mountain. Think!",
+            "subtitleJa": "クイズ！ カピーおばあちゃんは あたまが いたい。いちばん いい アドバイスは？ A、やすんで ファーン先生に つたえる。B、やまを はしって のぼる。かんがえて！",
+            "subtitleEn": "Quiz time! Granny Capy has a headache. What's the best advice? A, Rest and tell Dr. Fern. B, Run up the mountain. Think!",
             "gesture": "think",
             "slide": {
               "title": "Quiz",
@@ -12989,9 +12989,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A! Rest, drink some water, and tell a grown-up. That's good advice. Thank you!",
-            "subtitleJa": "こたえは A！ やすんで、おみずを のんで、おとなに つたえよう。いい アドバイスだね。ありがとう！",
-            "subtitleEn": "It's A! Rest, drink some water, and tell a grown-up. That's good advice. Thank you!",
+            "say": "It's A! Rest, drink some water, and tell Dr. Fern. That's good advice. Thank you!",
+            "subtitleJa": "こたえは A！ やすんで、おみずを のんで、ファーン先生に つたえよう。いい アドバイスだね。ありがとう！",
+            "subtitleEn": "It's A! Rest, drink some water, and tell Dr. Fern. That's good advice. Thank you!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -13638,9 +13638,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's A! Week means seven days. Kiko's speech is next week. Super listening!",
-            "subtitleJa": "こたえは A！ week は 7にち。キコの スピーチは らいしゅうだね。すばらしい ききとり！",
-            "subtitleEn": "It's A! Week means seven days. Kiko's speech is next week. Super listening!",
+            "say": "It's A! Week means seven days. Kiko's speech is next week. Super job!",
+            "subtitleJa": "こたえは A！ week は 7にち。キコの スピーチは らいしゅうだね。よく みて えらべたね！",
+            "subtitleEn": "It's A! Week means seven days. Kiko's speech is next week. Super job!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -13783,7 +13783,7 @@
           {
             "speaker": "Kiko",
             "en": "My heart is beating so fast. I'm nervous about my speech.",
-            "ja": "しんぞうが すごく どきどき してる。スピーチが きんちょうするの。"
+            "ja": "しんぞうが すごく どきどき してる。スピーチで きんちょう してるの。"
           },
           {
             "speaker": "Ms. Emma",
@@ -14084,7 +14084,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Listen. Kiko says, My heart is beating so fast. I'm nervous about my speech. I say, Take a deep breath. Count to five.",
-            "subtitleJa": "きいてね。キコちゃん「しんぞうが すごく どきどき してる。スピーチが きんちょうするの。」 わたし「ふかく いきを すって。5まで かぞえて。」",
+            "subtitleJa": "きいてね。キコちゃん「しんぞうが すごく どきどき してる。スピーチで きんちょう してるの。」 わたし「ふかく いきを すって。5まで かぞえて。」",
             "subtitleEn": "Listen. Kiko says, My heart is beating so fast. I'm nervous about my speech. I say, Take a deep breath. Count to five.",
             "gesture": "open_hands",
             "slide": {
@@ -14358,7 +14358,7 @@
           },
           {
             "en": "You can write her a letter.",
-            "ja": "かのじょに てがみを かけるよ。"
+            "ja": "ミミに てがみを かけるよ。"
           }
         ],
         "testPoints": [
@@ -14651,7 +14651,7 @@
             "kind": "goal",
             "lang": "en",
             "say": "Today's goal. Say kind words to a sad friend. It's OK to feel sad sometimes. You can write her a letter.",
-            "subtitleJa": "きょうの ゴール。かなしい ともだちに やさしい ことばを かけよう。「ときどき かなしく なっても いいんだよ。」「かのじょに てがみを かけるよ。」",
+            "subtitleJa": "きょうの ゴール。かなしい ともだちに やさしい ことばを かけよう。「ときどき かなしく なっても いいんだよ。」「ミミに てがみを かけるよ。」",
             "subtitleEn": "Today's goal. Say kind words to a sad friend. It's OK to feel sad sometimes. You can write her a letter.",
             "gesture": "point",
             "slide": {
@@ -14903,7 +14903,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "You can write her a letter.",
-            "subtitleJa": "「かのじょに てがみを かけるよ。」",
+            "subtitleJa": "「ミミに てがみを かけるよ。」",
             "subtitleEn": "You can write her a letter.",
             "gesture": "nod",
             "slide": {
@@ -17921,9 +17921,9 @@
           {
             "kind": "goal",
             "lang": "en",
-            "say": "Today's goal. Write a letter of advice. Dear friend, you should try a morning walk. It's good for your body and your mind.",
-            "subtitleJa": "きょうの ゴール。アドバイスの てがみを かこう。「ともだちへ、あさの さんぽを して みると いいよ。からだにも こころにも いいよ。」",
-            "subtitleEn": "Today's goal. Write a letter of advice. Dear friend, you should try a morning walk. It's good for your body and your mind.",
+            "say": "Today's goal. Give advice, like in a letter. Dear friend, you should try a morning walk. It's good for your body and your mind.",
+            "subtitleJa": "きょうの ゴール。てがみの ように アドバイスを いおう。「ともだちへ、あさの さんぽを して みると いいよ。からだにも こころにも いいよ。」",
+            "subtitleEn": "Today's goal. Give advice, like in a letter. Dear friend, you should try a morning walk. It's good for your body and your mind.",
             "gesture": "point",
             "slide": {
               "title": "Goal",
@@ -18241,9 +18241,9 @@
           {
             "kind": "wrap",
             "lang": "en",
-            "say": "Wonderful writing! You can write a letter with kind advice and a reason. Next, go and talk with Birimo! See you!",
-            "subtitleJa": "すてきな てがみ！ やさしい アドバイスと りゆうの ある てがみが かけるね。このあと ビリモと おはなし してね！ バイバイ！",
-            "subtitleEn": "Wonderful writing! You can write a letter with kind advice and a reason. Next, go and talk with Birimo! See you!",
+            "say": "Wonderful work! You can give kind advice and a reason, just like in a letter. Next, go and talk with Birimo! See you!",
+            "subtitleJa": "すばらしい！ てがみの ように、やさしい アドバイスと りゆうが いえるね。このあと ビリモと おはなし してね！ バイバイ！",
+            "subtitleEn": "Wonderful work! You can give kind advice and a reason, just like in a letter. Next, go and talk with Birimo! See you!",
             "gesture": "clap",
             "slide": {
               "title": "Today's wrap-up",
@@ -19092,7 +19092,7 @@
               "answers": [
                 {
                   "en": "Healthy body, happy mind!",
-                  "ja": "げんきな からだ、しあわせな こころ！",
+                  "ja": "げんきな からだ、えがおの こころ！",
                   "reply": {
                     "en": "That's right!",
                     "ja": "そのとおり！"
@@ -19100,7 +19100,7 @@
                 },
                 {
                   "en": "Our motto is Healthy body, happy mind!",
-                  "ja": "あいことばは「げんきな からだ、しあわせな こころ！」だよ！",
+                  "ja": "あいことばは「げんきな からだ、えがおの こころ！」だよ！",
                   "reply": {
                     "en": "Yes! That's it!",
                     "ja": "そう！ それよ！"
@@ -19228,10 +19228,10 @@
               "answers": [
                 {
                   "en": "Healthy body, happy mind!",
-                  "ja": "げんきな からだ、しあわせな こころ！",
+                  "ja": "げんきな からだ、えがおの こころ！",
                   "reply": {
                     "en": "Healthy body, happy mind!",
-                    "ja": "げんきな からだ、しあわせな こころ！"
+                    "ja": "げんきな からだ、えがおの こころ！"
                   }
                 },
                 {
@@ -19239,7 +19239,7 @@
                   "ja": "いいよ！ いち、に、さん！",
                   "reply": {
                     "en": "Healthy body, happy mind!",
-                    "ja": "げんきな からだ、しあわせな こころ！"
+                    "ja": "げんきな からだ、えがおの こころ！"
                   }
                 }
               ]

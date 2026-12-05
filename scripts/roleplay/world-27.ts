@@ -27,7 +27,7 @@ export const WORLD_27: LessonRolePlay[] = [
       ["The water feels soft and nice!", "みずが やわらかくて きもちいいよ！", "Soft water is good for your skin.", "やわらかい みずは はだに いいのよ。"],
     ]),
     T("I hope you enjoy your stay. What do you want to do in our village?", "たのしんで いってね。この さとで なにが したい？", [
-      ["I want to visit all the springs!", "いずみを ぜんぶ まわりたい！", "There are seven springs. Have fun!", "いずみは 7つ あるのよ。たのしんでね！"],
+      ["I want to visit all the springs!", "いずみを ぜんぶ まわりたい！", "There are twelve springs. Have fun!", "いずみは 12こ あるのよ。たのしんでね！"],
       ["I want to eat the village food!", "さとの たべものが たべたい！", "The food stalls are by the bridge. Have fun!", "やたいは はしの そばよ。たのしんでね！"],
       ["I want to 〇〇.", "〇〇 が したい。", "Sounds fun! Have a good time.", "たのしそう！ ゆっくり してね。"],
     ]),
@@ -310,8 +310,8 @@ export const WORLD_27: LessonRolePlay[] = [
 
   L(793, "haru", [
     T("Let's pretend I'm Toto. Look, Riko is over there by the foot spring! Ask me about her!", "ぼくが トトって ことに しよう。みて、あしゆの そばに リコが いるよ！ リコの こと、きいて みて！", [
-      ["How long have you known Riko?", "リコと いつから しりあいなの？", "Since Monday! She came to my morning exercises.", "げつようび から！ ぼくの あさの たいそうに きて くれたんだ。"],
-      ["Is Riko your friend?", "リコは ともだち？", "Yes! I met her on Monday at my morning exercises.", "うん！ げつようびに あさの たいそうで あったんだ。"],
+      ["How long have you known Riko?", "リコと いつから しりあいなの？", "Since Wednesday! She came to my morning exercises.", "すいようび から！ ぼくの あさの たいそうに きて くれたんだ。"],
+      ["Is Riko your friend?", "リコは ともだち？", "Yes! I met her on Wednesday at my morning exercises.", "うん！ すいようびに あさの たいそうで あったんだ。"],
     ]),
     T("Now I'll ask you. How long have you known your best friend?", "こんどは ぼくが きくね。きみの しんゆうとは いつから しりあい？", [
       ["I've known her since kindergarten.", "ようちえんの ときから しって いるよ。", "Kindergarten! That's a long time.", "ようちえん！ ながいね。"],
@@ -327,8 +327,8 @@ export const WORLD_27: LessonRolePlay[] = [
       ["We 〇〇 together.", "いっしょに 〇〇 するよ。", "That sounds like fun!", "たのしそうだね！"],
     ]),
     T("Good friends are like warm springs! Do you know how long we've known each other?", "いい ともだちは あたたかい いずみみたい！ ぼくたちは いつから しりあいか わかる？", [
-      ["Yes! Since Monday!", "うん！ げつようび から！", "That's right! It feels like forever.", "そのとおり！ ずっと まえから みたいだね。"],
-      ["Yes! Only five days, but it feels like forever!", "うん！ まだ 5かかん だけど、ずっと まえから みたい！", "I think so, too!", "ぼくも そう おもう！"],
+      ["Yes! Since Wednesday!", "うん！ すいようび から！", "That's right! It feels like forever.", "そのとおり！ ずっと まえから みたいだね。"],
+      ["Yes! Only a few days, but it feels like forever!", "うん！ まだ 2、3にち だけど、ずっと まえから みたい！", "I think so, too!", "ぼくも そう おもう！"],
     ]),
   ], ["Warm water, warm hearts! Let's be friends forever.", "あたたかい みずに、あたたかい こころ！ ずっと ともだちで いようね。"]),
 
@@ -342,7 +342,7 @@ export const WORLD_27: LessonRolePlay[] = [
       ["Five days! Time goes so fast!", "5かかん！ じかんが たつのは すごく はやい！", "It really does!", "ほんとうに そうね！"],
     ]),
     T("How is your friend Haru? He was sick.", "ともだちの ハルは どう？ ぐあいが わるかったわね。", [
-      ["Haru has felt much better since Wednesday.", "ハルは すいようびから ずっと げんきに なって いるよ。", "Oh, I'm so glad!", "まあ、よかったわ！"],
+      ["Haru has felt much better since Wednesday.", "ハルは すいようびから ずっと げんきだよ。", "Oh, I'm so glad!", "まあ、よかったわ！"],
       ["He feels great now! Thanks to Dr. Fern.", "いまは すごく げんき！ ファーンせんせいの おかげ。", "Dr. Fern is a wonderful doctor.", "ファーンせんせいは すばらしい おいしゃさんね。"],
     ]),
     T("What do you like best about your stay?", "とまって いて いちばん すきな ことは なに？", [
@@ -458,9 +458,9 @@ export const WORLD_27: LessonRolePlay[] = [
   ], ["Fresh air is good for your brain. Thank you, dear!", "そとの くうきは のうにも いいのね。ありがとう！"]),
 
   L(799, "kiko", [
-    T("Let's pretend I'm Sleepy Squirrel. I sent a letter to the Ask Birimo! column. Can you read it for me?", "わたしが ねむい リスさんって ことに しよう。「ビリモに きいて！」コーナーに てがみを おくったの。かわりに よんで くれる？", [
+    T("Let's pretend I'm Sleepy Squirrel. I sent a letter to the Ask Birimo! column. Can you say it to Birimo for me?", "わたしが ねむい リスさんって ことに しよう。「ビリモに きいて！」コーナーに てがみを おくったの。かわりに ビリモに いって くれる？", [
       ["Sure! Dear Birimo, I can't sleep well. What should I do?", "いいよ！ ビリモへ、よく ねむれません。どう したら いいですか？", "Yes, that's my letter. I really need help!", "そう、それが わたしの てがみ。ほんとうに こまってるの！"],
-      ["OK! Dear Birimo, I can't sleep well. What should I do? From Sleepy Squirrel.", "うん！ ビリモへ、よく ねむれません。どう したら いいですか？ ねむい リスより。", "Thank you for reading it. I really need help!", "よんで くれて ありがとう。ほんとうに こまってるの！"],
+      ["OK! Dear Birimo, I can't sleep well. What should I do? From Sleepy Squirrel.", "うん！ ビリモへ、よく ねむれません。どう したら いいですか？ ねむい リスより。", "Thank you for saying it. I really need help!", "いって くれて ありがとう。ほんとうに こまってるの！"],
     ]),
     T("Every night, I play games in bed. Then I can't sleep. What should I do?", "まいばん、ベッドで ゲームを するの。そう すると ねむれないの。どう したら いい？", [
       ["Don't look at screens before bed.", "ねる まえに がめんを みないで。", "No screens? OK, I'll try.", "がめんは なし？ わかった、やって みる。"],
@@ -735,8 +735,8 @@ export const WORLD_27: LessonRolePlay[] = [
 
   L(810, "riko", [
     T("Let's pretend I'm Granny Capy. Welcome to the Health Festival! What's our festival motto?", "わたしが カピーおばあちゃんって ことに しよう。けんこう まつりへ ようこそ！ おまつりの あいことばは なに？", [
-      ["Healthy body, happy mind!", "げんきな からだ、しあわせな こころ！", "That's right!", "そのとおり！"],
-      ["Our motto is Healthy body, happy mind!", "あいことばは「げんきな からだ、しあわせな こころ！」だよ！", "Yes! That's it!", "そう！ それよ！"],
+      ["Healthy body, happy mind!", "げんきな からだ、えがおの こころ！", "That's right!", "そのとおり！"],
+      ["Our motto is Healthy body, happy mind!", "あいことばは「げんきな からだ、えがおの こころ！」だよ！", "Yes! That's it!", "そう！ それよ！"],
     ]),
     T("What did you learn in my village?", "わたしの さとで なにを まなんだ？", [
       ["I learned to take deep breaths.", "しんこきゅうの しかたを まなんだよ。", "Deep breaths help a lot.", "しんこきゅうは とても やくに たつわね。"],
@@ -757,8 +757,8 @@ export const WORLD_27: LessonRolePlay[] = [
       ["Wow! It's so big and bright!", "わあ！ すごく おおきくて あかるい！", "It's a sign for your next adventure.", "つぎの ぼうけんの しるしよ。"],
     ]),
     T("Before you go, let's say our motto together one more time! Ready?", "でかける まえに、もう いちど いっしょに あいことばを いいましょう！ いい？", [
-      ["Healthy body, happy mind!", "げんきな からだ、しあわせな こころ！", "Healthy body, happy mind!", "げんきな からだ、しあわせな こころ！"],
-      ["Sure! One, two, three!", "いいよ！ いち、に、さん！", "Healthy body, happy mind!", "げんきな からだ、しあわせな こころ！"],
+      ["Healthy body, happy mind!", "げんきな からだ、えがおの こころ！", "Healthy body, happy mind!", "げんきな からだ、えがおの こころ！"],
+      ["Sure! One, two, three!", "いいよ！ いち、に、さん！", "Healthy body, happy mind!", "げんきな からだ、えがおの こころ！"],
     ]),
   ], ["Goodbye, dear! Follow the rainbow, and stay healthy!", "さようなら！ にじを おいかけて、げんきでね！"]),
 ];
