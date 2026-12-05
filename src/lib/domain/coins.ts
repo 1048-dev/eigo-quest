@@ -24,6 +24,8 @@ export interface CoinAward {
   multiplier: number;
   /** 演出用の一言 */
   labelJa: string;
+  /** run20 D: 演出用の一言の かな（小1・小2 の 画面用） */
+  labelKana: string;
 }
 
 export interface Reward {
@@ -32,11 +34,12 @@ export interface Reward {
   total: number;
 }
 
-const award = (amount: number, reason: CoinReason, labelJa: string, multiplier = 1): CoinAward => ({
+const award = (amount: number, reason: CoinReason, label: string | readonly [string, string], multiplier = 1): CoinAward => ({
   amount: Math.round(amount * multiplier),
   reason,
   multiplier,
-  labelJa,
+  labelJa: typeof label === "string" ? label : label[0],
+  labelKana: typeof label === "string" ? label : label[1],
 });
 
 const finalize = (coins: CoinAward[], rareGachaTickets = 0): Reward => ({
@@ -76,14 +79,14 @@ export function rewardForTest(t: TestResultInput): Reward {
     case "DAILY_CHECK":
       if (!t.passed || t.alreadyPassed) return finalize([]);
       return t.isFirstAttempt
-        ? finalize([award(C.dailyCheckFirstTry, "DAILY_CHECK_FIRST_TRY", "復習クエスト 一発クリアボーナス！")])
-        : finalize([award(C.dailyCheckRetryPass, "DAILY_CHECK_PASS", "復習クエスト クリア！")]);
+        ? finalize([award(C.dailyCheckFirstTry, "DAILY_CHECK_FIRST_TRY", ["復習クエスト 一発クリアボーナス！", "ふくしゅうクエスト 1かいで クリア ボーナス！"])])
+        : finalize([award(C.dailyCheckRetryPass, "DAILY_CHECK_PASS", ["復習クエスト クリア！", "ふくしゅうクエスト クリア！"])]);
 
     case "MINI":
       if (!t.passed || t.alreadyPassed) return finalize([]);
       return finalize([
         award(t.isFirstAttempt ? C.miniTestFirstTry : C.miniTestRetryPass, "MINI_TEST_PASS",
-          t.isFirstAttempt ? "まとめテスト 一発合格！" : "まとめテスト合格！"),
+          t.isFirstAttempt ? ["まとめテスト 一発合格！", "まとめテスト 1かいで ごうかく！"] : ["まとめテスト合格！", "まとめテスト ごうかく！"]),
       ]);
 
     case "BOSS":
@@ -95,16 +98,16 @@ export function rewardForTest(t: TestResultInput): Reward {
 
     case "TREASURE":
       if (!t.passed) return finalize([]);
-      return finalize([award(C.treasureBase, "TREASURE_ALERT_CLEAR", "お宝ゲット！コイン2倍！", C.treasureMultiplier)]);
+      return finalize([award(C.treasureBase, "TREASURE_ALERT_CLEAR", ["お宝ゲット！コイン2倍！", "おたから ゲット！コイン 2ばい！"], C.treasureMultiplier)]);
 
     case "ARENA": {
       // 周回モード: 合否ではなく「最低正答率」を満たせば毎回もらえる（ただし1日の満額回数に上限）
       if (t.score < 0.6) return finalize([]);
       const plays = t.arenaPlaysToday ?? 0;
       const base = plays < C.arenaFullRewardPlaysPerDay ? C.arenaPlay : C.arenaPlayAfterCap;
-      const coins = [award(base, "ARENA_PLAY", plays < C.arenaFullRewardPlaysPerDay ? "アリーナ周回ボーナス" : "アリーナ（本日の満額回数おわり）")];
+      const coins = [award(base, "ARENA_PLAY", plays < C.arenaFullRewardPlaysPerDay ? ["アリーナ周回ボーナス", "アリーナ ボーナス"] : ["アリーナ（本日の満額回数おわり）", "アリーナ（きょうの ボーナスは おわり）"])];
       if (t.score === 1) coins.push(award(C.arenaPerfectBonus, "ARENA_PLAY", "パーフェクト！"));
-      if (t.viaTreasureAlert) return finalize(coins.map((c) => award(c.amount, c.reason, c.labelJa, C.treasureMultiplier)));
+      if (t.viaTreasureAlert) return finalize(coins.map((c) => award(c.amount, c.reason, [c.labelJa, c.labelKana], C.treasureMultiplier)));
       return finalize(coins);
     }
   }
@@ -117,11 +120,11 @@ export function rewardForTest(t: TestResultInput): Reward {
 export function rewardForStreak(newStreakDays: number): Reward {
   const d = Math.floor(newStreakDays);
   if (d <= 0) return finalize([]);
-  const coins = [award(Math.min(d, C.streakDailyMax), "STREAK_BONUS", `${d}日れんぞく！まいにちボーナス`)];
-  if (d % C.streakBonusEvery === 0) coins.push(award(C.streakBonus, "STREAK_BONUS", `${d}日連続ボーナス！`));
+  const coins = [award(Math.min(d, C.streakDailyMax), "STREAK_BONUS", [`${d}日れんぞく！まいにちボーナス`, `${d}にち れんぞく！まいにちボーナス`])];
+  if (d % C.streakBonusEvery === 0) coins.push(award(C.streakBonus, "STREAK_BONUS", [`${d}日連続ボーナス！`, `${d}にち れんぞく ボーナス！`]));
   let tickets = 0;
   if (d % C.streakBigBonusEvery === 0) {
-    coins.push(award(C.streakBigBonus, "STREAK_BONUS", `${d}日連続！だいボーナス！`));
+    coins.push(award(C.streakBigBonus, "STREAK_BONUS", [`${d}日連続！だいボーナス！`, `${d}にち れんぞく！だいボーナス！`]));
     tickets = C.streakBigBonusRareTickets;
   }
   return finalize(coins, tickets);

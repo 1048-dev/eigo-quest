@@ -1,3 +1,4 @@
+"use client";
 /**
  * ページ上部の「映画のキービジュアル」風バナー。
  * 奥から: 夕暮れの空 → 神殿の門から差す光 → 巨大なボスのシルエット（光る目）→ ゴッドレイ →
@@ -5,6 +6,7 @@
  * タイトルはダークゴールドのメタル枠＋ガラスのプレートに載せるので、絵がにぎやかでも読みやすい。
  */
 import { Standing, type Pose } from "@/components/characters/StandingArt";
+import { useK } from "@/lib/kana/KanaMode";
 import { MonsterArt } from "@/components/characters/MonsterArt";
 import type { CharacterId } from "@/lib/game/characters";
 import type { Mood } from "@/lib/game/companion";
@@ -116,11 +118,12 @@ function LoomingBoss({ x, y, s, id }: { x: number; y: number; s: number; id: str
 
 export function HeroScene({ title, subtitle, variant = "map" }: { title: string; subtitle?: string; variant?: HeroVariant }) {
   const v = variant;
+  const k = useK();
   // run17: 3DCG 風の 背景の 絵（4:3。welcome は 16:9 を まんなかで 切る）。ない ときは 今までの SVG の 景色
   const bg = backgroundSrc(v);
   return (
     <header className="hero-frame relative -mx-4 overflow-hidden sm:mx-0">
-      <svg viewBox={`0 0 ${W} ${H}`} className="block w-full" role="img" aria-label={`${title}：ハルたちとモンスターが古代遺跡を冒険している場面`}>
+      <svg viewBox={`0 0 ${W} ${H}`} className="block w-full" role="img" aria-label={`${title}：${k("ハルたちとモンスターが古代遺跡を冒険している場面", "ハルたちと モンスターが こだいの いせきを ぼうけん している ばめん")}`}>
         {bg ? (
           <>
             <image href={bg} x={0} y={0} width={W} height={H} preserveAspectRatio="xMidYMid slice" />

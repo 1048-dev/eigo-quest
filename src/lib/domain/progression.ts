@@ -106,19 +106,19 @@ export function pickCurrent(nodes: readonly StageNode[]): StageNode | null {
 /** API 側のガード: このレッスンを今開始してよいか */
 export function canStartLesson(map: StageNode[], lessonNo: number): { ok: boolean; reasonJa?: string } {
   const node = map.find((x) => x.key === `L-${lessonNo}`);
-  if (!node) return { ok: false, reasonJa: "レッスンが見つかりません" };
+  if (!node) return { ok: false, reasonJa: "レッスンが みつからないよ" };
   if (node.status === "CLEARED" || node.status === "AVAILABLE") return { ok: true };
-  return { ok: false, reasonJa: "まえのレッスンやテストをクリアすると開くよ！" };
+  return { ok: false, reasonJa: "まえの レッスンや テストを クリアすると ひらくよ！" };
 }
 
 export function canTakeGateTest(map: StageNode[], assessmentId: string): { ok: boolean; reasonJa?: string } {
   const node = map.find((x) => x.assessmentId === assessmentId);
-  if (!node) return { ok: false, reasonJa: "テストが見つかりません" };
+  if (!node) return { ok: false, reasonJa: "テストが みつからないよ" };
   if (node.status === "WAIT_TOMORROW") {
-    return { ok: false, reasonJa: "この復習クエストは あしたになったら ひらくよ。きょうは つぎのレッスンに すすめるよ！" };
+    return { ok: false, reasonJa: "この ふくしゅうクエストは あしたに なったら ひらくよ。きょうは つぎの レッスンに すすめるよ！" };
   }
   if (node.status === "LOCKED") {
-    return { ok: false, reasonJa: node.type === "CHECK" ? "レッスンをクリアすると 復習クエストが ひらくよ！" : "まだロックされています" };
+    return { ok: false, reasonJa: node.type === "CHECK" ? "レッスンを クリアすると ふくしゅうクエストが ひらくよ！" : "まだ ロック されているよ" };
   }
   return { ok: true }; // CLEARED（再挑戦）も可
 }

@@ -18,6 +18,7 @@ import { offlineGacha } from "@/lib/offline";
 import { CollectionResponseSchema, GachaResponseSchema, type CollectionResponse, type GachaResponse } from "@/lib/api/contracts";
 import { GACHA_RULES } from "@/lib/domain/config";
 import { MONSTERS, MONSTER_COUNT, RARITIES, RARITY_STYLE, resolveMonster, type Rarity } from "@/lib/game/monsters";
+import { useK } from "@/lib/kana/KanaMode";
 
 type Filter = "ALL" | Rarity;
 
@@ -32,6 +33,7 @@ export default function GachaPage() {
   const [busy, setBusy] = useState(false);
   const [filter, setFilter] = useState<Filter>("ALL");
   const [selected, setSelected] = useState<string | null>(null);
+  const k = useK();
 
   const load = useCallback(async () => {
     const r = await apiGet("/api/monsters", CollectionResponseSchema);
@@ -64,7 +66,7 @@ export default function GachaPage() {
           : [...(c.owned ?? []), { id: r.data.monster!.id, count: 1 }],
       }));
     } else {
-      setMsg(r.data.reasonJa || r.error || "召喚できなかったよ。");
+      setMsg(r.data.reasonJa || r.error || k("召喚できなかったよ。", "しょうかん できなかったよ。"));
     }
   };
 
@@ -74,12 +76,12 @@ export default function GachaPage() {
 
   return (
     <div className="space-y-5">
-      <HeroScene title="召喚の神殿" subtitle={`英語モンスター図鑑 ${ownedCount} / ${MONSTER_COUNT}`} variant="gacha" />
-      <OfflineNote show={offline} note="おためし召喚は きろくされないよ" />
+      <HeroScene title={k("召喚の神殿", "しょうかんの しんでん")} subtitle={`${k("英語モンスター図鑑", "えいご モンスターずかん")} ${ownedCount} / ${MONSTER_COUNT}`} variant="gacha" />
+      <OfflineNote show={offline} note={k("おためし召喚は きろくされないよ", "おためし しょうかんは きろくされないよ")} />
       <ErrorBanner message={msg} />
 
       <div className="flex items-center justify-between gap-2">
-        <CompanionBubble className="flex-1" size={56} line={{ mood: "excited", text: got ? (RARITY_STYLE[got.rarity].stars >= 3 ? "すごいビリ！！ものすごく強いモンスターが来たビリ！" : "新しいなかまビリ！英単語もいっしょに覚えるビリ！") : "魔法陣にコインをささげると、モンスターが召喚されるビリ！" }} />
+        <CompanionBubble className="flex-1" size={56} line={{ mood: "excited", text: got ? (RARITY_STYLE[got.rarity].stars >= 3 ? k("すごいビリ！！ものすごく強いモンスターが来たビリ！", "すごいビリ！！ものすごく つよい モンスターが きたビリ！") : k("新しいなかまビリ！英単語もいっしょに覚えるビリ！", "あたらしい なかまビリ！えいたんごも いっしょに おぼえるビリ！")) : k("魔法陣にコインをささげると、モンスターが召喚されるビリ！", "まほうじんに コインを ささげると、モンスターが しょうかん されるビリ！") }} />
       </div>
       <div className="flex justify-end"><CoinBadge coins={col.coins} /><span className="ml-2 rounded-full border-2 border-[#3a2270] bg-[radial-gradient(120%_90%_at_50%_0%,#e9d6ff,#8a55e8_45%,#2c0f66)] px-3 py-1 text-sm font-black text-white shadow-[0_0_14px_rgba(138,85,232,.6)]">🎟️ ×{col.rareTickets}</span></div>
 
@@ -94,12 +96,12 @@ export default function GachaPage() {
             </div>
           ) : summonCircle ? (
             // run18: 3DCG 風の 石の 魔法陣の 絵（ルーンの 文字は なし）。光は CSS で 重ねる
-            <div className="relative w-[300px] max-w-full" role="img" aria-label="召喚の魔法陣">
+            <div className="relative w-[300px] max-w-full" role="img" aria-label={k("召喚の魔法陣", "しょうかんの まほうじん")}>
               <img src={summonCircle.src} alt="" width={summonCircle.w} height={summonCircle.h} decoding="async" className="relative block h-auto w-full drop-shadow-[0_14px_16px_rgba(0,0,0,.6)]" />
               <div className={`pointer-events-none absolute inset-x-[14%] top-[10%] bottom-[24%] rounded-[50%] bg-[radial-gradient(closest-side,rgba(255,226,140,.6),rgba(255,200,90,.18)_60%,transparent)] mix-blend-screen ${busy ? "summon-charge" : "pulse-glow"}`} />
             </div>
           ) : (
-            <svg viewBox="0 0 200 200" className="h-64 w-64" aria-label="召喚の魔法陣">
+            <svg viewBox="0 0 200 200" className="h-64 w-64" aria-label={k("召喚の魔法陣", "しょうかんの まほうじん")}>
               <g className={busy ? "spin-slow" : ""} style={{ transformOrigin: "100px 100px" }} filter="url(#f-bloom-gold)">
                 <circle cx={100} cy={100} r={86} fill="none" stroke="#ffd96a" strokeWidth={2} />
                 <circle cx={100} cy={100} r={70} fill="none" stroke="#ffd96a" strokeWidth={1} strokeDasharray="6 5" />
@@ -114,31 +116,31 @@ export default function GachaPage() {
           )}
         </div>
         <div className="relative mt-4 flex gap-3">
-          <button className="btn btn-coin flex-1 whitespace-nowrap px-3" disabled={busy} onClick={() => roll(false)}>🪙{GACHA_RULES.normalCost} で召喚</button>
-          <button className="btn btn-berry flex-1 whitespace-nowrap px-3" disabled={busy || col.rareTickets <= 0} onClick={() => roll(true)}>🎟️ レア召喚</button>
+          <button className="btn btn-coin flex-1 whitespace-nowrap px-3" disabled={busy} onClick={() => roll(false)}>🪙{GACHA_RULES.normalCost} {k("で召喚", "で しょうかん")}</button>
+          <button className="btn btn-berry flex-1 whitespace-nowrap px-3" disabled={busy || col.rareTickets <= 0} onClick={() => roll(true)}>🎟️ {k("レア召喚", "レアしょうかん")}</button>
         </div>
         <details className="relative mt-3 text-xs text-[var(--on-dark-2)]">
-          <summary className="cursor-pointer font-bold">出現率（おうちの方へ）</summary>
+          <summary className="cursor-pointer font-bold">{k("出現率（おうちの方へ）", "でる わりあい（おうちの かたへ）")}</summary>
           <table className="mt-2 w-full">
-            <thead><tr className="text-left"><th>ランク</th><th>コイン召喚</th><th>レア召喚</th></tr></thead>
+            <thead><tr className="text-left"><th>ランク</th><th>{k("コイン召喚", "コインしょうかん")}</th><th>{k("レア召喚", "レアしょうかん")}</th></tr></thead>
             <tbody>
               {RATE_ROWS.map((r) => (
-                <tr key={r}><td>{RARITY_STYLE[r].frameJa}・{RARITY_STYLE[r].gradeJa}</td><td>{pct(GACHA_RULES.normalRates[r] ?? 0)}</td><td>{pct(GACHA_RULES.rareTicketRates[r] ?? 0)}</td></tr>
+                <tr key={r}><td>{RARITY_STYLE[r].frameJa}・{k(RARITY_STYLE[r].gradeJa, RARITY_STYLE[r].gradeKana)}</td><td>{pct(GACHA_RULES.normalRates[r] ?? 0)}</td><td>{pct(GACHA_RULES.rareTicketRates[r] ?? 0)}</td></tr>
               ))}
             </tbody>
           </table>
-          <p className="mt-1">コインは学習でのみ手に入り、お金で買うことはできません。</p>
+          <p className="mt-1">{k("コインは学習でのみ手に入り、お金で買うことはできません。", "コインは べんきょう だけで もらえるよ。おかねで かう ことは できないよ。")}</p>
         </details>
       </section>
 
       {/* 図鑑 */}
       <section className="card rpg-rivets p-4">
         <div className="flex items-end justify-between">
-          <h2 className="title-metal text-xl">英語モンスター図鑑</h2>
+          <h2 className="title-metal text-xl">{k("英語モンスター図鑑", "えいご モンスターずかん")}</h2>
           <span className="font-title text-sm text-[var(--gold-dark)]">{ownedCount} / {MONSTER_COUNT}</span>
         </div>
         <div className="mt-2 rpg-gauge"><span style={{ width: `${(ownedCount / MONSTER_COUNT) * 100}%`, ["--gauge" as string]: "linear-gradient(90deg,#ffd96a,#ff9cf0,#9cf0ff)" }} /></div>
-        <div className="mt-3 flex flex-wrap gap-1.5" role="tablist" aria-label="ランクでしぼりこむ">
+        <div className="mt-3 flex flex-wrap gap-1.5" role="tablist" aria-label={k("ランクでしぼりこむ", "ランクで しぼりこむ")}>
           {(["ALL", ...RARITIES] as Filter[]).map((f) => (
             <button key={f} role="tab" aria-selected={filter === f} onClick={() => setFilter(f)}
               className={`rounded-full border px-3 py-1 text-xs font-black ${filter === f ? "border-[#ffd96a] bg-[#ffd96a] text-[#2a1a03]" : "border-[#ffd96a]/40 text-[var(--ink-2)]"}`}>

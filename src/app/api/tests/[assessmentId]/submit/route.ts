@@ -22,7 +22,7 @@ export const POST = withOffline<{ params: Promise<{ assessmentId: string }> }>("
   return jsonOk({
     ok: true, reasonJa: "", score: r.score, passed: r.passed, passRate: r.passRate,
     feedback: r.feedback.map((f) => ({ questionId: f.questionId, correct: f.correct, verdict: f.verdict, feedbackJa: f.feedbackJa, explanationJa: f.explanationJa, correctAnswer: f.correctAnswer })),
-    reward: { total: r.reward.total, rareGachaTickets: r.reward.rareGachaTickets, coins: r.reward.coins.map((c) => ({ amount: c.amount, labelJa: c.labelJa })) },
+    reward: { total: r.reward.total, rareGachaTickets: r.reward.rareGachaTickets, coins: r.reward.coins.map((c) => ({ amount: c.amount, labelJa: c.labelJa, labelKana: c.labelKana })) },
     unlocksLesson: r.unlocksLesson,
     trial: learner.kind !== "child",
   } satisfies TestSubmitResponse);

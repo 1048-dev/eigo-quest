@@ -6,6 +6,7 @@
  */
 import { useEffect, useState } from "react";
 import { reportEnglish, startEnglishReportRetry, type ReportInput } from "@/lib/englishReport/client";
+import { useK } from "@/lib/kana/KanaMode";
 
 type Phase = "idle" | "open" | "sending" | "done";
 
@@ -13,6 +14,7 @@ export function ReportEnglishButton({ page, lessonNo, segmentId, text, tone = "l
   const [phase, setPhase] = useState<Phase>("idle");
   const [comment, setComment] = useState("");
   const [queued, setQueued] = useState(false);
+  const k = useK();
 
   useEffect(() => {
     startEnglishReportRetry();
@@ -28,7 +30,7 @@ export function ReportEnglishButton({ page, lessonNo, segmentId, text, tone = "l
   if (phase === "idle") {
     return (
       <button type="button" className={`text-xs font-bold underline decoration-dotted underline-offset-2 ${ink} ${className}`} onClick={() => setPhase("open")} data-testid="report-english">
-        🤔 この英語、へん？
+        🤔 {k("この英語、へん？", "この えいご、へん？")}
       </button>
     );
   }
@@ -49,7 +51,7 @@ export function ReportEnglishButton({ page, lessonNo, segmentId, text, tone = "l
 
   return (
     <div className={`rounded-xl border-2 border-[var(--ink-2)]/30 bg-white p-2 text-left text-[var(--ink)] ${className}`} data-testid="report-english-form">
-      <p className="text-xs font-black">この英語、へん？</p>
+      <p className="text-xs font-black">{k("この英語、へん？", "この えいご、へん？")}</p>
       {text && <p className="mt-1 line-clamp-2 text-xs text-[var(--ink-2)]" lang="en">「{text}」</p>}
       <label className="mt-1 block text-[11px] text-[var(--ink-2)]">
         どこが へんかな？（かかなくても OK）

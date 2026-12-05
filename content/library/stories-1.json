@@ -98,7 +98,7 @@
       "title": "Touch Your Nose!",
       "titleJa": "はなを さわって！",
       "lines": [
-        { "en": "Ms. Emma says, \"Let's play a game!\"", "ja": "エマ先生が「ゲームを しよう！」と いいます。" },
+        { "en": "Ms. Emma says, \"Let's play a game!\"", "ja": "エマせんせいが「ゲームを しよう！」と いいます。" },
         { "en": "\"Touch your nose!\"", "ja": "「はなを さわって！」" },
         { "en": "Haru touches his nose.", "ja": "ハルは はなを さわります。" },
         { "en": "\"Touch your ears!\"", "ja": "「みみを さわって！」" },
@@ -274,7 +274,7 @@
       "title": "Hello from the World",
       "titleJa": "せかいから こんにちは",
       "lines": [
-        { "en": "Ms. Emma shows a big map.", "ja": "エマ先生が おおきな ちずを みせます。" },
+        { "en": "Ms. Emma shows a big map.", "ja": "エマせんせいが おおきな ちずを みせます。" },
         { "en": "\"Children all over the world say hello.\"", "ja": "「せかいじゅうの こどもが あいさつを するのよ。」" },
         { "en": "\"In France, they say 'Bonjour!'\"", "ja": "「フランスでは『ボンジュール！』と いうの。」" },
         { "en": "\"In China, they say 'Ni hao!'\"", "ja": "「ちゅうごくでは『ニーハオ！』と いうの。」" },
@@ -289,7 +289,7 @@
         { "en": "wave", "ja": "てを ふる" }
       ],
       "questions": [
-        { "q": "What does Ms. Emma show?", "qJa": "エマ先生は なにを みせた？", "choices": ["a book", "a map", "a photo"], "answer": 1 },
+        { "q": "What does Ms. Emma show?", "qJa": "エマせんせいは なにを みせた？", "choices": ["a book", "a map", "a photo"], "answer": 1 },
         { "q": "How do people say hello in Kenya?", "qJa": "ケニアの あいさつは？", "choices": ["Jambo!", "Bonjour!", "Ni hao!"], "answer": 0 },
         { "q": "What is Birimo's hello?", "qJa": "ビリモの あいさつは？", "choices": ["Hello!", "Meow!", "Biri-biri!"], "answer": 2 }
       ]
@@ -561,7 +561,7 @@
       "questions": [
         { "q": "What was around the turtle's leg?", "qJa": "ウミガメの あしに なにが からまっていた？", "choices": ["a rope", "a plastic bag", "a net"], "answer": 1 },
         { "q": "What do sea turtles eat?", "qJa": "ウミガメは なにを たべる？", "choices": ["jellyfish", "rice", "bananas"], "answer": 0 },
-        { "q": "What did Haru and Kiko do that day?", "qJa": "その日 ふたりは なにを した？", "choices": ["They swam.", "They went fishing.", "They picked up trash."], "answer": 2 }
+        { "q": "What did Haru and Kiko do that day?", "qJa": "その ひ ふたりは なにを した？", "choices": ["They swam.", "They went fishing.", "They picked up trash."], "answer": 2 }
       ]
     },
     {
@@ -574,13 +574,13 @@
       "title": "My Dream",
       "titleJa": "わたしの ゆめ",
       "lines": [
-        { "en": "Ms. Emma asks, \"What do you want to be?\"", "ja": "エマ先生が ききます。「しょうらい なにに なりたい？」" },
+        { "en": "Ms. Emma asks, \"What do you want to be?\"", "ja": "エマせんせいが ききます。「しょうらい なにに なりたい？」" },
         { "en": "Haru says, \"I want to be a pilot. I want to fly around the world.\"", "ja": "ハル「パイロットに なりたい。せかいじゅうを とびたいんだ。」" },
         { "en": "Riko says, \"I want to be a vet. I love animals.\"", "ja": "リコ「じゅういに なりたい。どうぶつが だいすきなの。」" },
         { "en": "Kiko says, \"I want to be a writer. I like making stories.\"", "ja": "キコ「さっかに なりたい。おはなしを つくるのが すきなの。」" },
         { "en": "Birimo thinks and thinks.", "ja": "ビリモは かんがえて かんがえます。" },
-        { "en": "\"I want to be... a teacher like Ms. Emma!\"", "ja": "「ぼくは……エマ先生みたいな せんせいに なりたい！」" },
-        { "en": "Ms. Emma smiles. \"Why?\"", "ja": "エマ先生は にっこり。「どうして？」" },
+        { "en": "\"I want to be... a teacher like Ms. Emma!\"", "ja": "「ぼくは……エマせんせいみたいな せんせいに なりたい！」" },
+        { "en": "Ms. Emma smiles. \"Why?\"", "ja": "エマせんせいは にっこり。「どうして？」" },
         { "en": "\"Because English is fun! I want to share it!\"", "ja": "「えいごは たのしいから！ みんなに つたえたいんだ！」" }
       ],
       "words": [

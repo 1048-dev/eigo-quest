@@ -15,6 +15,7 @@ import { Standing } from "@/components/characters/StandingArt";
 import { MonsterArt } from "@/components/characters/MonsterArt";
 import { BirimoArt } from "@/components/characters/CharacterArt";
 import { worldName } from "@/lib/game/worlds";
+import { useKanaMode } from "@/lib/kana/KanaMode";
 import { worldSrc } from "@/lib/art/renderedArt";
 import { AncientTree, At, Crystals, Fern, Fog, Motes, TempleGate } from "@/components/scene/CinematicScenery";
 import { ReliefWallArt } from "@/components/scene/CarvedLetters";
@@ -234,6 +235,7 @@ export function WorldMap({ nodes }: { nodes: StageNode[] }) {
 
 function MapSvg({ nodes: safeNodes, scrollKey }: { nodes: StageNode[]; scrollKey: unknown }) {
   const router = useRouter();
+  const kana = useKanaMode();
   const currentRef = useRef<SVGGElement>(null);
   const pts = layoutStages(safeNodes);
   const height = pts.length ? pts[pts.length - 1].y + 90 + STEP : TOP + 90;
@@ -247,7 +249,7 @@ function MapSvg({ nodes: safeNodes, scrollKey }: { nodes: StageNode[]; scrollKey
 
   const open = (n: StageNode) => {
     if (n.status === "LOCKED") return;
-    if (n.status === "WAIT_TOMORROW") return alert("この復習クエストは あした ひらくよ！きょうは つぎのレッスンに すすめるよ 🌙");
+    if (n.status === "WAIT_TOMORROW") return alert("この ふくしゅうクエストは あした ひらくよ！きょうは つぎの レッスンに すすめるよ 🌙");
     if (n.type === "LESSON") return router.push(`/lesson/${n.lessonNo}`);
     if (n.assessmentId) router.push(`/test/${encodeURIComponent(n.assessmentId)}`);
   };
@@ -345,7 +347,7 @@ function MapSvg({ nodes: safeNodes, scrollKey }: { nodes: StageNode[]; scrollKey
           <g key={`plate${w}`} transform={`translate(${W / 2} ${pts[first].y - 70})`}>
             <rect x={-132} y={-19} width={264} height={36} rx={10} fill="url(#metal-gold)" />
             <rect x={-129} y={-16} width={258} height={30} rx={8} fill="#08150f" opacity={0.92} />
-            <text y={5} textAnchor="middle" fontSize={14} fontWeight={900} fill="#f2cf6a" letterSpacing={1}>WORLD {w}・{worldName(w)}</text>
+            <text y={5} textAnchor="middle" fontSize={14} fontWeight={900} fill="#f2cf6a" letterSpacing={1}>WORLD {w}・{worldName(w, kana)}</text>
           </g>
         );
       })}
@@ -440,7 +442,7 @@ function MapSvg({ nodes: safeNodes, scrollKey }: { nodes: StageNode[]; scrollKey
             </g>
             <g transform={`translate(${tag.x} ${tag.y})`}>
               <rect x={-26} y={-14} width={52} height={20} rx={10} fill="#08150f" stroke="#e9b949" strokeWidth={1.5} />
-              <text y={1} textAnchor="middle" fontSize={11} fontWeight={900} fill="#f2cf6a">{sleepy ? "また明日" : "ここ！"}</text>
+              <text y={1} textAnchor="middle" fontSize={11} fontWeight={900} fill="#f2cf6a">{sleepy ? (kana ? "また あした" : "また明日") : "ここ！"}</text>
             </g>
           </g>
         );

@@ -6,6 +6,7 @@ import { useEffect, useState } from "react";
 import { apiGet } from "@/lib/api/client";
 import { AnnouncementsResponseSchema, type Announcement } from "@/lib/api/contracts";
 import { offlineAnnouncements } from "@/lib/offline";
+import { useKanaMode } from "@/lib/kana/KanaMode";
 
 /** 札の 色（白い 文字との コントラスト 4.5 以上。run10 axe color-contrast。tests/a11y-contrast.test.ts） */
 export const CATEGORY: Record<Announcement["category"], { label: string; color: string }> = {
@@ -15,10 +16,15 @@ export const CATEGORY: Record<Announcement["category"], { label: string; color: 
   parents: { label: "保護者の方へ", color: "#866a0e" },
   maintenance: { label: "メンテナンス", color: "#5f646c" },
 };
+/** run20 D: 小1・小2 の 札（かな） */
+export const CATEGORY_KANA: Record<Announcement["category"], string> = {
+  update: "アップデート", event: "イベント", tips: "コツ", parents: "おうちの かたへ", maintenance: "メンテナンス",
+};
 
 export function AnnouncementsPanel({ limit = 3 }: { limit?: number }) {
   const [list, setList] = useState<Announcement[]>(() => offlineAnnouncements().announcements);
   const [open, setOpen] = useState<string | null>(null);
+  const kana = useKanaMode();
 
   useEffect(() => {
     let alive = true;
@@ -40,11 +46,11 @@ export function AnnouncementsPanel({ limit = 3 }: { limit?: number }) {
           return (
             <li key={a.id} className="py-2">
               <button className="flex w-full items-start gap-2 text-left" aria-expanded={isOpen} onClick={() => setOpen(isOpen ? null : a.id)}>
-                <span className="mt-0.5 shrink-0 rounded-full px-2 py-0.5 text-[10px] font-black text-white" style={{ background: c.color }}>{c.label}</span>
-                <span className="flex-1 text-sm font-bold leading-snug">{a.pinned && "📌 "}{a.title}</span>
+                <span className="mt-0.5 shrink-0 rounded-full px-2 py-0.5 text-[10px] font-black text-white" style={{ background: c.color }}>{kana ? CATEGORY_KANA[a.category] ?? c.label : c.label}</span>
+                <span className="flex-1 text-sm font-bold leading-snug">{a.pinned && "📌 "}{kana ? a.titleKana || a.title : a.title}</span>
                 <span className="shrink-0 text-[10px] text-[var(--ink-2)]">{a.date}</span>
               </button>
-              {isOpen && <p className="mt-1.5 whitespace-pre-line pl-1 text-sm text-[var(--ink-2)]">{a.body}</p>}
+              {isOpen && <p className="mt-1.5 whitespace-pre-line pl-1 text-sm text-[var(--ink-2)]">{kana ? a.bodyKana || a.body : a.body}</p>}
             </li>
           );
         })}

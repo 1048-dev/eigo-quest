@@ -13,6 +13,8 @@ export type CefrLevel = (typeof CEFR_LEVELS)[number];
 export interface StageDef {
   stage: number;
   nameJa: string;
+  /** run20 D: かな（小1・小2 の 画面用） */
+  nameKana: string;
   worlds: readonly [number, number];
   /** CEFR の はじめ → おわり（表示用） */
   cefrJa: string;
@@ -21,11 +23,11 @@ export interface StageDef {
 }
 
 export const STAGES: readonly StageDef[] = [
-  { stage: 1, nameJa: "はじまりの旅", worlds: [1, 12], cefrJa: "Pre-A1 → A1", eikenJa: "5級" },
-  { stage: 2, nameJa: "ひろがる せかい", worlds: [13, 20], cefrJa: "A1 → A2", eikenJa: "4級 → 3級の入口" },
-  { stage: 3, nameJa: "ことばで つながる", worlds: [21, 28], cefrJa: "A2 → A2+", eikenJa: "3級 → 準2級" },
-  { stage: 4, nameJa: "じぶんの ことばで", worlds: [29, 35], cefrJa: "A2+ → B1", eikenJa: "準2級 → 準2級プラス" },
-  { stage: 5, nameJa: "せかいへ はばたく", worlds: [36, 40], cefrJa: "B1 → B1+", eikenJa: "準2級プラス → 2級" },
+  { stage: 1, nameJa: "はじまりの旅", nameKana: "はじまりの たび", worlds: [1, 12], cefrJa: "Pre-A1 → A1", eikenJa: "5級" },
+  { stage: 2, nameJa: "ひろがる せかい", nameKana: "ひろがる せかい", worlds: [13, 20], cefrJa: "A1 → A2", eikenJa: "4級 → 3級の入口" },
+  { stage: 3, nameJa: "ことばで つながる", nameKana: "ことばで つながる", worlds: [21, 28], cefrJa: "A2 → A2+", eikenJa: "3級 → 準2級" },
+  { stage: 4, nameJa: "じぶんの ことばで", nameKana: "じぶんの ことばで", worlds: [29, 35], cefrJa: "A2+ → B1", eikenJa: "準2級 → 準2級プラス" },
+  { stage: 5, nameJa: "せかいへ はばたく", nameKana: "せかいへ はばたく", worlds: [36, 40], cefrJa: "B1 → B1+", eikenJa: "準2級プラス → 2級" },
 ];
 
 /**

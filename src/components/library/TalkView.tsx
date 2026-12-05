@@ -72,7 +72,7 @@ export function TalkView({ theme, state, initial, onLeave }: { theme: TalkTheme;
           initial={round === 0 ? initial?.conversation : undefined}
           variant={{
             endpoint: { url: "/api/library/talk", body: { themeId: theme.id } },
-            coinNote: `${LIBRARY_RULES.talkMinTurns}かい いじょう はなすと きょうの スタンプ${state.offline ? "" : `（🪙+${state.dailyCoins}・1日1かい）`}`,
+            coinNote: `${LIBRARY_RULES.talkMinTurns}かい いじょう はなすと きょうの スタンプ${state.offline ? "" : `（🪙+${state.dailyCoins}・1にち 1かい）`}`,
             doneText: "おはなし おしまい！",
             doneLabel: "おわる ▶",
             skipLabel: "としょかんへ もどる",

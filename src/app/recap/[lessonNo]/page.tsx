@@ -44,10 +44,10 @@ function Message({ text, lessonNo }: { text: string; lessonNo?: number }) {
 export default async function RecapPage({ params }: { params: Promise<{ lessonNo: string }> }) {
   const n = Number((await params).lessonNo);
   const lesson = Number.isInteger(n) ? getLesson(n) : undefined;
-  if (!lesson) return <Message text="この まとめは 見つからないよ。" />;
+  if (!lesson) return <Message text="この まとめは みつからないよ。" />;
 
   const completed = await completedOrUnknown(n);
-  if (completed === false) return <Message text={`Lesson ${n} を クリアすると、きょうの まとめが 見られるよ！`} lessonNo={n} />;
+  if (completed === false) return <Message text={`Lesson ${n} を クリアすると、きょうの まとめが みられるよ！`} lessonNo={n} />;
 
   return <RecapPlayer script={buildRecapScript(lesson)} offline={completed === null} />;
 }

@@ -9,6 +9,7 @@ import { useState } from "react";
 import { apiPost } from "@/lib/api/client";
 import { FEEDBACK_MESSAGE_MAX, FeedbackResponseSchema, type FEEDBACK_PAGES } from "@/lib/api/contracts";
 import { detectDevice } from "@/lib/feedback/device";
+import { useK } from "@/lib/kana/KanaMode";
 
 type Phase = "idle" | "open" | "sending" | "done";
 export const FEEDBACK_URL = "/api/feedback";
@@ -37,6 +38,8 @@ export function FeedbackButton({ page, lessonNo, variant = "inline", initialPhas
   const [rating, setRating] = useState<number | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [thanks, setThanks] = useState("");
+  // run20 D: とじている ときの ボタンは 子どもの 画面に 出るので、小1・小2 には かなで（ひらいた 中は おうちの方 向け）
+  const k = useK();
   const [clientId, setClientId] = useState(newClientId);
 
   const canSend = rating !== null || message.trim().length > 0;
@@ -71,7 +74,7 @@ export function FeedbackButton({ page, lessonNo, variant = "inline", initialPhas
       onClick={() => { setPhase("open"); setError(null); }}
       data-testid="feedback-open"
     >
-      {variant === "card" ? "✉️ ご意見を送る" : "✉️ おうちの方へ：ご意見・ご感想をお聞かせください"}
+      {variant === "card" ? k("✉️ ご意見を送る", "✉️ ごいけんを おくる") : k("✉️ おうちの方へ：ご意見・ご感想をお聞かせください", "✉️ おうちの かたへ：ごいけん・ごかんそうを おきかせください")}
     </button>
   );
 

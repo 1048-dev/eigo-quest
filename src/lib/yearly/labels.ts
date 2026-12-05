@@ -30,8 +30,32 @@ export const BAND_CAN_DO_JA: Readonly<Record<Band, string>> = {
   B2: "いろいろな 話題で 自然に やりとりでき、ちがう 意見にも 理由で こたえられる",
 };
 
-/** 「2027年11月25日」 */
-export function formatDayJa(day: string): string {
+/** run20 D: 小1・小2 の 子どもの 画面用（保護者向けの めやすの かな） */
+export const BAND_EIKEN_KANA: Readonly<Record<Band, string>> = {
+  "Pre-A1": "えいけん 5きゅうの てまえ",
+  A1: "えいけん 5きゅう レベル",
+  "A1+": "えいけん 4きゅう レベル",
+  A2: "えいけん 3きゅう レベル",
+  "A2+": "えいけん じゅん2きゅう レベル",
+  B1: "えいけん じゅん2きゅう プラス〜2きゅう レベル",
+  "B1+": "えいけん 2きゅう レベル",
+  B2: "えいけん じゅん1きゅうの いりぐち",
+};
+
+export const BAND_CAN_DO_KANA: Readonly<Record<Band, string>> = {
+  "Pre-A1": "あいさつや すきな ものを ことば・みじかい ぶんで いえる",
+  A1: "じぶんの ことや みぢかな ことを かんたんな ぶんで はなせる・ききとれる",
+  "A1+": "きのうの ことや よていを いくつかの ぶんで つなげて はなせる",
+  A2: "みぢかな わだいなら かいわが つづく。みじかい メールや せつめいが わかる",
+  "A2+": "したことや おはなしを くわしく はなし、りゆうを つけて きもちを つたえられる",
+  B1: "いけんを りゆうと いっしょに いえる。みぢかな しゃかいの わだいで はなしあえる",
+  "B1+": "はっぴょうや はなしあいで じぶんの かんがえを わかりやすく せつめい できる",
+  B2: "いろいろな わだいで しぜんに やりとり でき、ちがう いけんにも りゆうで こたえられる",
+};
+
+/** 「2027年11月25日」（kana = true なら「2027ねん11がつ25にち」） */
+export function formatDayJa(day: string, kana = false): string {
   const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(day);
+  if (m && kana) return `${Number(m[1])}ねん${Number(m[2])}がつ${Number(m[3])}にち`;
   return m ? `${Number(m[1])}年${Number(m[2])}月${Number(m[3])}日` : day;
 }

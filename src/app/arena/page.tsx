@@ -14,6 +14,7 @@ import { MapResponseSchema, type MapResponse } from "@/lib/api/contracts";
 import { COIN_RULES } from "@/lib/domain/config";
 import type { CharacterId } from "@/lib/game/characters";
 import { gradeBand } from "@/lib/curriculum/stages";
+import { useK } from "@/lib/kana/KanaMode";
 
 const MODES: { mode: string; label: string; buddy: CharacterId }[] = [
   { mode: "MIXED", label: "ミックス", buddy: "haru" },
@@ -26,6 +27,7 @@ const ARENA_BOSSES = ["mon-006", "mon-056", "mon-091"];
 export default function ArenaPage() {
   const [arenas, setArenas] = useState<MapResponse["arenas"] | null>(null);
   const [offline, setOffline] = useState(false);
+  const k = useK();
 
   useEffect(() => {
     let alive = true;
@@ -57,7 +59,7 @@ export default function ArenaPage() {
       {arenas.map((a, i) => (
         <div key={a.assessment.id} className={`card rpg-rivets relative mt-10 p-4 ${a.unlocked ? "" : "opacity-60"}`}>
           <PeekMonster id={ARENA_BOSSES[i % ARENA_BOSSES.length]} flip size={60} />
-          <p className="font-title text-lg text-[var(--gold-dark)]">{a.unlocked ? "🏟️" : "🔒"} {a.titleJa}</p>
+          <p className="font-title text-lg text-[var(--gold-dark)]">{a.unlocked ? "🏟️" : "🔒"} {k(a.titleJa, a.titleKana || a.titleJa)}</p>
           {a.unlocked && (
             <div className="mt-3 grid grid-cols-4 gap-2">
               {/* run19 P1: 1・2年（L1〜400 の アリーナ）は タイプしない →「ひっき」は 出さない */}

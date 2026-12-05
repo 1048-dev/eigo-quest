@@ -53,7 +53,7 @@
         { "en": "\"I don't know. Let's ask him.\"", "ja": "「わからないな。きいてみよう。」" },
         { "en": "Birimo tastes the curry. His face turns red.", "ja": "ビリモが カレーを あじみします。かおが まっかに なります。" },
         { "en": "\"Biri-biri! It's hot! But it's good!\"", "ja": "「ビリビリ！ からい！ でも おいしい！」" },
-        { "en": "Now they know. Birimo likes spicy curry with carrots.", "ja": "これで わかりました。ビリモは にんじん入りの からい カレーが すきなのです。" }
+        { "en": "Now they know. Birimo likes spicy curry with carrots.", "ja": "これで わかりました。ビリモは にんじん いりの からい カレーが すきなのです。" }
       ],
       "words": [
         { "en": "bone", "ja": "ほね" },
@@ -78,10 +78,10 @@
       "lines": [
         { "en": "Today is Job Day in the port town.", "ja": "きょうは みなとまちの おしごと たいけんの ひ です。" },
         { "en": "Kiko helps a baker. The baker makes bread before sunrise.", "ja": "キコは パンやさんを てつだいます。パンやさんは ひので まえに パンを つくります。" },
-        { "en": "Haru helps a bus driver. She drives the same road ten times a day.", "ja": "ハルは バスの うんてんしゅを てつだいます。うんてんしゅは 1日に 10かい おなじ みちを はしります。" },
+        { "en": "Haru helps a bus driver. She drives the same road ten times a day.", "ja": "ハルは バスの うんてんしゅを てつだいます。うんてんしゅは いちにちに 10かい おなじ みちを はしります。" },
         { "en": "Riko helps a nurse. He checks sick children and gives them medicine.", "ja": "リコは かんごしを てつだいます。かんごしは びょうきの こどもを みて、くすりを わたします。" },
         { "en": "Birimo helps a fisherman. But Birimo falls into the water!", "ja": "ビリモは りょうしを てつだいます。でも ビリモは みずに おちて しまいます！" },
-        { "en": "In the evening, they talk about their day.", "ja": "ゆうがた、みんなで その日の ことを はなします。" },
+        { "en": "In the evening, they talk about their day.", "ja": "ゆうがた、みんなで その ひの ことを はなします。" },
         { "en": "\"Every job is hard work,\" says Kiko.", "ja": "「どの しごとも たいへんだね」と キコ。" },
         { "en": "\"And every job helps people,\" says Riko.", "ja": "「それに、どの しごとも ひとの やくに たってるね」と リコ。" },
         { "en": "Birimo sneezes. \"Achoo! I need a nurse now!\"", "ja": "ビリモが くしゃみ。「ハクション！ いま かんごしさんが ひつよう！」" }
@@ -139,7 +139,7 @@
       "title": "How Much Is It?",
       "titleJa": "いくらですか？",
       "lines": [
-        { "en": "Kiko wants to buy a present for Ms. Emma.", "ja": "キコは エマ先生に プレゼントを かいたいと おもっています。" },
+        { "en": "Kiko wants to buy a present for Ms. Emma.", "ja": "キコは エマせんせいに プレゼントを かいたいと おもっています。" },
         { "en": "She has five hundred yen.", "ja": "500えん もっています。" },
         { "en": "\"How much is this scarf?\" \"It's one thousand two hundred yen.\"", "ja": "「この マフラーは いくらですか？」「1200えんです。」" },
         { "en": "\"Oh, that's too much for me.\"", "ja": "「わあ、わたしには たかすぎます。」" },
@@ -148,7 +148,7 @@
         { "en": "The flower seller smiles. \"How many flowers do you need?\"", "ja": "おはなやさんが にっこり。「おはなは なんぼん いるの？」" },
         { "en": "\"Just one, please. It's for my teacher.\"", "ja": "「1ぽんだけ ください。せんせいへの プレゼントなんです。」" },
         { "en": "\"One flower is one hundred yen. And this ribbon is free!\"", "ja": "「1ぽん 100えんよ。それに この リボンは ただよ！」" },
-        { "en": "Ms. Emma loves her flower. She keeps it on her desk.", "ja": "エマ先生は その おはなが とても きにいって、つくえに かざります。" }
+        { "en": "Ms. Emma loves her flower. She keeps it on her desk.", "ja": "エマせんせいは その おはなが とても きにいって、つくえに かざります。" }
       ],
       "words": [
         { "en": "thousand", "ja": "1000（せん）" },
@@ -308,7 +308,7 @@
         { "en": "We were in last place. Birimo looked sad.", "ja": "わたしたちは ビリでした。ビリモは かなしそうでした。" },
         { "en": "I said, \"Don't worry. We had fun together.\"", "ja": "わたしは「きにしないで。みんなで たのしかったよ」と いいました。" },
         { "en": "Then we all laughed, and Birimo laughed the loudest.", "ja": "それから みんなで わらいました。ビリモが いちばん おおきな こえで わらいました。" },
-        { "en": "I was tired, but I was happy. It was a great day.", "ja": "つかれたけど、しあわせでした。すてきな 1日でした。" }
+        { "en": "I was tired, but I was happy. It was a great day.", "ja": "つかれたけど、しあわせでした。すてきな いちにちでした。" }
       ],
       "words": [
         { "en": "diary", "ja": "にっき" },
@@ -318,7 +318,7 @@
       "questions": [
         { "q": "How did Riko feel in the morning?", "qJa": "あさ、リコは どんな きもち だった？", "choices": ["nervous", "sleepy", "angry"], "answer": 0 },
         { "q": "What did Birimo do in the relay?", "qJa": "ビリモは リレーで なにを した？", "choices": ["He fell down.", "He ran the wrong way.", "He didn't run."], "answer": 1 },
-        { "q": "How was the day for Riko?", "qJa": "リコに とって どんな 1日 だった？", "choices": ["boring", "terrible", "great"], "answer": 2 }
+        { "q": "How was the day for Riko?", "qJa": "リコに とって どんな いちにち だった？", "choices": ["boring", "terrible", "great"], "answer": 2 }
       ]
     },
     {
@@ -331,7 +331,7 @@
       "title": "The Shooting Star Night",
       "titleJa": "ながれぼしの よる",
       "lines": [
-        { "en": "\"There's going to be a meteor shower tonight,\" says Ms. Emma.", "ja": "「こんや りゅうせいぐんが あるのよ」と エマ先生。" },
+        { "en": "\"There's going to be a meteor shower tonight,\" says Ms. Emma.", "ja": "「こんや りゅうせいぐんが あるのよ」と エマせんせい。" },
         { "en": "\"What are you going to do?\" Haru asks his friends.", "ja": "「みんなは どうするの？」と ハルが ききます。" },
         { "en": "\"I'm going to take pictures,\" says Riko.", "ja": "「わたしは しゃしんを とるつもり」と リコ。" },
         { "en": "\"I'm going to count the stars,\" says Kiko.", "ja": "「わたしは ほしを かぞえるつもり」と キコ。" },
@@ -368,7 +368,7 @@
         { "en": "Haru looks at the sky. \"The clouds are dark. I think it will rain.\"", "ja": "ハルは そらを みます。「くもが くらいね。ふると おもう。」" },
         { "en": "Riko checks the weather app. \"It says it will be cloudy in the morning, then sunny.\"", "ja": "リコは てんきの アプリを みます。「ごぜんは くもり、それから はれ だって。」" },
         { "en": "Birimo makes a paper doll for good weather. He hangs it by the window.", "ja": "ビリモは はれを ねがう かみの にんぎょうを つくって、まどに つるします。" },
-        { "en": "\"Don't worry. I'll bring umbrellas for everyone, just in case,\" says Ms. Emma.", "ja": "「しんぱい しないで。ねんの ため、みんなの かさを もっていくわね」と エマ先生。" },
+        { "en": "\"Don't worry. I'll bring umbrellas for everyone, just in case,\" says Ms. Emma.", "ja": "「しんぱい しないで。ねんの ため、みんなの かさを もっていくわね」と エマせんせい。" },
         { "en": "The next morning, it's cloudy and a little cold.", "ja": "つぎの あさ、くもりで すこし さむいです。" },
         { "en": "At noon, the sun comes out!", "ja": "おひるに、おひさまが でてきます！" },
         { "en": "\"It won't rain today!\" Birimo dances. \"My doll worked!\"", "ja": "「きょうは あめ ふらないね！」 ビリモが おどります。「ぼくの にんぎょうの おかげだ！」" },
@@ -381,7 +381,7 @@
       ],
       "questions": [
         { "q": "What does Haru think about tomorrow?", "qJa": "ハルは あしたの てんきを どう おもう？", "choices": ["It will rain.", "It will snow.", "It will be hot."], "answer": 0 },
-        { "q": "What will Ms. Emma bring?", "qJa": "エマ先生は なにを もっていく？", "choices": ["lunch", "umbrellas", "blankets"], "answer": 1 },
+        { "q": "What will Ms. Emma bring?", "qJa": "エマせんせいは なにを もっていく？", "choices": ["lunch", "umbrellas", "blankets"], "answer": 1 },
         { "q": "What happens at noon?", "qJa": "おひるに なにが おきた？", "choices": ["It starts to rain.", "It snows.", "The sun comes out."], "answer": 2 }
       ]
     },
@@ -430,7 +430,7 @@
         { "en": "The pine tree is taller than the oak tree.", "ja": "まつの きは かしの きより たかいです。" },
         { "en": "The cedar tree is the tallest of the three.", "ja": "すぎの きは 3ぼんの なかで いちばん たかいです。" },
         { "en": "Every day, the cedar says, \"I'm the biggest and the best!\"", "ja": "まいにち すぎは いいます。「わたしが いちばん おおきくて いちばん すごい！」" },
-        { "en": "One day, a strong wind blows through the valley.", "ja": "ある日、つよい かぜが たにを ふきぬけます。" },
+        { "en": "One day, a strong wind blows through the valley.", "ja": "ある ひ、つよい かぜが たにを ふきぬけます。" },
         { "en": "The cedar shakes. It's too tall, and its branches start to break.", "ja": "すぎは ゆれます。たかすぎて、えだが おれはじめます。" },
         { "en": "The little oak is shorter, but its roots are deeper and stronger.", "ja": "ちいさな かしは ひくいけど、ねっこは もっと ふかくて つよいのです。" },
         { "en": "The oak holds the cedar's roots with its own roots.", "ja": "かしは じぶんの ねっこで すぎの ねっこを ささえます。" },
@@ -459,7 +459,7 @@
       "titleJa": "やま？ それとも うみ？",
       "lines": [
         { "en": "The class is choosing a place for the school trip.", "ja": "クラスで えんそくの ばしょを えらんでいます。" },
-        { "en": "\"Which do you like better, the mountains or the sea?\" asks Ms. Emma.", "ja": "「やまと うみ、どちらが すき？」と エマ先生。" },
+        { "en": "\"Which do you like better, the mountains or the sea?\" asks Ms. Emma.", "ja": "「やまと うみ、どちらが すき？」と エマせんせい。" },
         { "en": "Haru says, \"I like the mountains better, because the air is cooler.\"", "ja": "ハル「やまの ほうが すき。くうきが すずしいから。」" },
         { "en": "Riko says, \"I like the sea better. Swimming is more exciting than hiking.\"", "ja": "リコ「うみの ほうが すき。ハイキングより およぐほうが わくわくする。」" },
         { "en": "Kiko says, \"I think the mountains are as beautiful as the sea. But the bus ride to the sea is shorter.\"", "ja": "キコ「やまも うみと おなじくらい きれいだと おもう。でも うみまでの バスの ほうが みじかいよ。」" },
@@ -554,7 +554,7 @@
       "titleJa": "おてつだい ロボット",
       "lines": [
         { "en": "Haru wants to make a robot for the invention fair.", "ja": "ハルは はつめいフェアの ために ロボットを つくりたいと おもっています。" },
-        { "en": "\"What will your robot do?\" asks Ms. Emma.", "ja": "「あなたの ロボットは なにを するの？」と エマ先生。" },
+        { "en": "\"What will your robot do?\" asks Ms. Emma.", "ja": "「あなたの ロボットは なにを するの？」と エマせんせい。" },
         { "en": "\"It will help people. My grandpa can't carry heavy bags.\"", "ja": "「ひとを たすけるんだ。おじいちゃんは おもい かばんが もてないから。」" },
         { "en": "He makes the robot with old boxes, wheels, and a small motor.", "ja": "ふるい はこと タイヤと ちいさな モーターを つかって ロボットを つくります。" },
         { "en": "He reuses the wheels from an old toy car.", "ja": "ふるい おもちゃの くるまの タイヤを さいりようします。" },
@@ -625,7 +625,7 @@
         { "en": "The next day, it rains in the morning. They move to the town hall.", "ja": "つぎの ひ、あさは あめ。みんなは こうみんかんへ いどうします。" },
         { "en": "Boom, boom! Haru plays the big drum. Everyone dances.", "ja": "ドン、ドン！ ハルが おおきな たいこを たたきます。みんな おどります。" },
         { "en": "In the evening, the rain stops. A rainbow appears over the sea.", "ja": "ゆうがた、あめが やんで、うみの うえに にじが でます。" },
-        { "en": "Ms. Emma says, \"You have grown so much this year. I'm proud of you all.\"", "ja": "エマ先生が いいます。「ことし、みんな とても せいちょう したわね。みんなを ほこりに おもうわ。」" }
+        { "en": "Ms. Emma says, \"You have grown so much this year. I'm proud of you all.\"", "ja": "エマせんせいが いいます。「ことし、みんな とても せいちょう したわね。みんなを ほこりに おもうわ。」" }
       ],
       "words": [
         { "en": "if", "ja": "もし〜なら" },

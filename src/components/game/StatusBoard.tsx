@@ -1,3 +1,4 @@
+"use client";
 /**
  * RPG風ステータスボード: パーティ（ハル・リコ・キコ）、レベルとEXP、冒険の進みぐあい、コイン・連続日数、相棒からのメッセージ。
  */
@@ -6,6 +7,7 @@ import { CoinBadge } from "@/components/common/CoinBadge";
 import { CHARACTERS, partyLevel } from "@/lib/game/characters";
 import type { CompanionLine } from "@/lib/game/companion";
 import { CompanionBubble } from "./CompanionBubble";
+import { useK } from "@/lib/kana/KanaMode";
 
 export interface StatusBoardProps {
   playerName: string;
@@ -35,13 +37,14 @@ export function Gauge({ label, value, max, color, right }: { label: string; valu
 
 export function StatusBoard({ playerName, coins, streakDays, lessonsCleared, totalLessons, line, extra }: StatusBoardProps) {
   const lv = partyLevel(lessonsCleared);
+  const k = useK();
   return (
     <section className="rpg-wood p-3" aria-label="ステータスボード">
       <div className="flex items-start justify-between gap-2">
         <div className="flex items-center gap-2">
           <Portrait id="haru" size={64} ring={CHARACTERS.haru.color} />
           <div>
-            <p className="font-title whitespace-nowrap text-[11px] text-[var(--volt)]">Lv.{lv.level} {CHARACTERS.haru.title}</p>
+            <p className="font-title whitespace-nowrap text-[11px] text-[var(--volt)]">Lv.{lv.level} {k(CHARACTERS.haru.title, CHARACTERS.haru.titleKana)}</p>
             <p className="text-xl font-black leading-tight">{playerName}</p>
             <div className="mt-1 flex -space-x-2">
               <Portrait id="riko" size={30} ring={CHARACTERS.riko.color} className="drop-shadow" />
@@ -55,7 +58,7 @@ export function StatusBoard({ playerName, coins, streakDays, lessonsCleared, tot
 
       <div className="mt-3 grid gap-2">
         <Gauge label="EXP（つぎのレベルまで）" value={lv.exp} max={lv.expToNext} color="linear-gradient(90deg,#4cc9f0,#9b6bff)" />
-        <Gauge label="ぼうけんの進みぐあい" value={lessonsCleared} max={totalLessons} color="linear-gradient(90deg,#5fe39a,#e8b63a)" right={`${lessonsCleared} / ${totalLessons} ステージ`} />
+        <Gauge label={k("ぼうけんの進みぐあい", "ぼうけんの すすみぐあい")} value={lessonsCleared} max={totalLessons} color="linear-gradient(90deg,#5fe39a,#e8b63a)" right={`${lessonsCleared} / ${totalLessons} ステージ`} />
       </div>
 
       {extra && extra.length > 0 && (

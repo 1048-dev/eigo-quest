@@ -19,6 +19,7 @@ import { isTalkUnlocked, isUnlocked, nextToUnlock, recommendedStory } from "@/li
 import { LIBRARY_RULES } from "@/lib/domain/config";
 import { stageDef } from "@/lib/curriculum/stages";
 import type { StoryMeta } from "@/lib/library/types";
+import { useK } from "@/lib/kana/KanaMode";
 
 type Tab = "story" | "chant" | "talk";
 const TABS: { id: Tab; label: string }[] = [
@@ -54,6 +55,8 @@ function StoryRow({ s, open, best }: { s: StoryMeta; open: boolean; best?: numbe
 export default function LibraryPage() {
   const [state, setState] = useState<LibraryState | null>(null);
   const [tab, setTab] = useState<Tab>("story");
+  const k = useK();
+  const stageName = (st: number) => k(stageDef(st).nameJa, stageDef(st).nameKana);
 
   useEffect(() => {
     let alive = true;
@@ -106,7 +109,7 @@ export default function LibraryPage() {
 
       {tab === "story" && stages.filter((st) => st <= openStage + 1).map((st) => (
         <section key={st} className="space-y-2">
-          <h2 className="rpg-title text-lg">ステージ{st}「{stageDef(st).nameJa}」</h2>
+          <h2 className="rpg-title text-lg">ステージ{st}「{stageName(st)}」</h2>
           {stories.filter((s) => s.stage === st).map((s) => (
             <StoryRow key={s.id} s={s} open={isUnlocked(s, reached)} best={state.local.stories[s.id]?.best} />
           ))}
@@ -116,7 +119,7 @@ export default function LibraryPage() {
         <div className="card p-3 text-sm opacity-70" aria-disabled>
           {laterStages.map((st) => {
             const list = stories.filter((s) => s.stage === st);
-            return <p key={st}>🔒 ステージ{st}「{stageDef(st).nameJa}」の おはなし {list.length}こ（Lesson {Math.min(...list.map((s) => s.unlockLesson))} から）</p>;
+            return <p key={st}>🔒 ステージ{st}「{stageName(st)}」の おはなし {list.length}こ（Lesson {Math.min(...list.map((s) => s.unlockLesson))} から）</p>;
           })}
         </div>
       )}

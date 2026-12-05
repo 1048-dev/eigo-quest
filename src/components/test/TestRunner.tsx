@@ -18,6 +18,7 @@ import { TOTAL_LESSONS } from "@/lib/curriculum";
 import type { ArenaMode } from "@/lib/domain/arena";
 import { OfflineNote } from "@/components/common/OfflineNote";
 import { TestStartResponseSchema, TestSubmitResponseSchema, type TestStartResponse, type TestSubmitResponse } from "@/lib/api/contracts";
+import { useK } from "@/lib/kana/KanaMode";
 
 export type Session = Omit<TestStartResponse, "assessment"> & { assessment: NonNullable<TestStartResponse["assessment"]> };
 
@@ -43,6 +44,7 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
   const [submitting, setSubmitting] = useState(initial?.submitting ?? false);
   const [offline, setOffline] = useState(!!initial?.session.offline);
   const [submitFailed, setSubmitFailed] = useState(!!initial?.submitFailed);
+  const k = useK();
   const mode = arenaMode as ArenaMode | undefined;
 
   const start = useCallback(() => {
@@ -131,7 +133,7 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
           </div>
           <h2 className="font-title mt-2 text-2xl text-[var(--gold-dark)]">{result.passed ? "ごうかく！" : "おしい！もういちど ちょうせんしよう"}</h2>
           <p className="mt-1 text-[var(--ink-2)]">せいかいりつ {Math.round(result.score * 100)}%（ごうかくライン {Math.round(result.passRate * 100)}%）</p>
-          {result.reward.coins.map((c, i) => <p key={i} className="mt-2 text-lg font-black text-[var(--coin)]">🪙 +{c.amount} {c.labelJa}</p>)}
+          {result.reward.coins.map((c, i) => <p key={i} className="mt-2 text-lg font-black text-[var(--coin)]">🪙 +{c.amount} {k(c.labelJa, c.labelKana || c.labelJa)}</p>)}
           {result.reward.rareGachaTickets > 0 && <p className="mt-2 text-lg font-black">🎟️ レアガチャけん ×{result.reward.rareGachaTickets}</p>}
           {result.passed && kind === "BOSS" && session.assessment.rangeEnd >= TOTAL_LESSONS && (
             <p className="font-title mt-3 text-3xl text-[var(--coin)]">🎉 ぜんぶクリア！ 🎉</p>

@@ -51,7 +51,7 @@
     },
     {
       "id": "t-day", "stage": 1, "reviewed": "run9", "unlockLesson": 150, "emoji": "🏠", "character": "kiko",
-      "titleJa": "わたしの 1日", "scene": "Talking about a day", "sceneJa": "1日の はなし",
+      "titleJa": "わたしの いちにち", "scene": "Talking about a day", "sceneJa": "いちにちの はなし",
       "starterEn": "Hi! I wake up at seven. What time do you wake up?",
       "goalJa": "おきる じかんや、ほうかごに する ことを いおう",
       "targetExpressions": ["I wake up at ～.", "I usually ～.", "What time ～?"],
@@ -62,7 +62,7 @@
         { "speaker": "Haru", "en": "I usually play soccer.", "ja": "たいてい サッカーを するよ。" },
         { "speaker": "Kiko", "en": "Cool! I usually read books. What time do you go to bed?", "ja": "かっこいい！ わたしは たいてい ほんを よむの。なんじに ねる？" },
         { "speaker": "Haru", "en": "I go to bed at nine.", "ja": "9じに ねるよ。" },
-        { "speaker": "Kiko", "en": "Me too. What's your favorite time of day?", "ja": "わたしも。1日で いちばん すきな じかんは？" }
+        { "speaker": "Kiko", "en": "Me too. What's your favorite time of day?", "ja": "わたしも。いちにちで いちばん すきな じかんは？" }
       ]
     },
     {

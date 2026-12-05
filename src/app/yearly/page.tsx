@@ -25,11 +25,11 @@ export default function YearlyPage() {
     return () => { alive = false; };
   }, []);
 
-  if (!state || test === undefined) return <p className="rpg-title p-8 text-center text-xl">力だめしを じゅんびちゅう…</p>;
+  if (!state || test === undefined) return <p className="rpg-title p-8 text-center text-xl">ちからだめしを じゅんびちゅう…</p>;
   if (!test) {
     return (
       <div className="card p-6 text-center">
-        <p className="font-black">力だめしの 問題が よみこめなかったよ。</p>
+        <p className="font-black">ちからだめしの もんだいが よみこめなかったよ。</p>
         <Link href="/map" className="btn btn-primary mt-4">マップへ もどる</Link>
       </div>
     );

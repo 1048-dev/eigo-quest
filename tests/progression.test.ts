@@ -56,7 +56,8 @@ describe("ロック解除", () => {
     expect(canStartLesson(nodes, 2).ok).toBe(true);
     const r = canTakeGateTest(nodes, "check-1");
     expect(r.ok).toBe(false);
-    expect(r.reasonJa).toContain("復習クエスト");
+    // run20 D: 子どもに 出す 文なので かな（小1・小2 も よめる）
+    expect(r.reasonJa).toContain("ふくしゅうクエスト");
     expect(r.reasonJa).toContain("あした");
   });
 

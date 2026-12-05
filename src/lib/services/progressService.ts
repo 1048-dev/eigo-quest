@@ -133,7 +133,7 @@ export async function completeLesson(userId: string, lessonNo: number, input: { 
   const limit = await checkDailyLessonLimit(userId, lessonNo, now);
   if (!limit.ok) return { ok: false as const, reasonJa: limit.reasonJa, code: limit.code };
   if (input.quizScore < CURRICULUM_RULES.lessonQuizPassRate) {
-    return { ok: false as const, reasonJa: "クイズをもう一回やってみよう！7割できたらクリアだよ。" };
+    return { ok: false as const, reasonJa: "クイズを もう いっかい やってみよう！7わり できたら クリアだよ。" };
   }
   const today = localDate(now);
 
@@ -172,12 +172,12 @@ export async function startTest(userId: string, assessmentId: string, opts: { ar
   let fixedItemIds: string[] | undefined;
   if (a.kind === "TREASURE") {
     const alert = await prisma.reviewAlert.findFirst({ where: { id: opts.reviewAlertId, userId, status: { in: ["OFFERED", "ACCEPTED"] } } });
-    if (!alert || alert.expiresAt < now) return { ok: false as const, reasonJa: "このお宝はもう消えちゃった…また明日！" };
+    if (!alert || alert.expiresAt < now) return { ok: false as const, reasonJa: "この おたからは もう きえちゃった…また あした！" };
     await prisma.reviewAlert.update({ where: { id: alert.id }, data: { status: "ACCEPTED" } });
     fixedItemIds = alert.itemIds;
   } else if (a.kind === "ARENA") {
     const { arenas } = await getStageMap(userId, now);
-    if (!arenas.find((x) => x.assessment.id === a.id)?.unlocked) return { ok: false as const, reasonJa: "ボスをたおすとアリーナが開くよ！" };
+    if (!arenas.find((x) => x.assessment.id === a.id)?.unlocked) return { ok: false as const, reasonJa: "ボスを たおすと アリーナが ひらくよ！" };
   } else {
     const { nodes } = await getStageMap(userId, now);
     const guard = canTakeGateTest(nodes, a.id);

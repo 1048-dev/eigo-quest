@@ -15,6 +15,7 @@ import type { AvatarCharacter } from "@/lib/domain/avatars";
 import { AvatarSheet } from "./AvatarPicker";
 import { ChildAvatar } from "./ChildAvatar";
 import { PinDialog } from "./PinPad";
+import { useK } from "@/lib/kana/KanaMode";
 
 /** アカウント画面そのもの（ここではバーを出さない） */
 // /setup-pin（LINE で登録した直後の暗証番号）と /d（LINE で届いた PDF のダウンロード）も保護者向けの画面なので、
@@ -28,6 +29,7 @@ export function AccountBar() {
   const path = usePathname() ?? "";
   const router = useRouter();
   const hidden = isAccountPath(path);
+  const k = useK();
   const [me, setMe] = useState<AuthMeResponse | null>(null);
   const [pinOpen, setPinOpen] = useState(false);
   const [sheetOpen, setSheetOpen] = useState(false);
@@ -59,7 +61,7 @@ export function AccountBar() {
         <span className="inline-flex items-center gap-1.5 font-bold text-[var(--on-dark-2)]">
           <span className="h-1.5 w-1.5 rounded-full bg-[var(--volt)]" aria-hidden />おためしモード
         </span>
-        <Link href="/welcome" className="font-black text-[var(--volt)] underline underline-offset-4">おうちの方：とうろく / ログイン</Link>
+        <Link href="/welcome" className="font-black text-[var(--volt)] underline underline-offset-4">{k("おうちの方：とうろく / ログイン", "おうちの かた：とうろく / ログイン")}</Link>
       </div>
     );
   }
@@ -84,16 +86,16 @@ export function AccountBar() {
 
   return (
     <>
-      <div className="mb-3 flex items-center gap-2 rounded-2xl border border-[var(--gold)]/60 bg-black/45 py-1 pl-1 pr-2 backdrop-blur" aria-label="いま あそんでいる人">
+      <div className="mb-3 flex items-center gap-2 rounded-2xl border border-[var(--gold)]/60 bg-black/45 py-1 pl-1 pr-2 backdrop-blur" aria-label={k("いま あそんでいる人", "いま あそんでいる ひと")}>
         <button type="button" onClick={() => { setAvatarError(null); setSheetOpen(true); }} className="rounded-full transition hover:brightness-110 focus-visible:outline-3 focus-visible:outline-[var(--volt)]" aria-label="キャラクターを かえる">
           <ChildAvatar childId={child.id} index={index} avatar={child.avatarCharacter} size={30} />
         </button>
         <p className="min-w-0 flex-1 truncate text-sm font-black">
           {child.nickname}<span className="ml-0.5 text-xs font-bold text-[var(--on-dark-2)]">さん</span>
         </p>
-        <Link href="/who" className="btn btn-coin !rounded-xl !px-3 !py-1 text-xs" aria-label="あそぶ人を かえる">かわる</Link>
-        <button type="button" onClick={openParent} className="rounded-lg border border-[var(--gold)]/50 px-2 py-1 text-[10px] font-bold text-[var(--on-dark-2)] hover:text-[var(--volt)]" aria-label="おうちの方のページ（暗証番号が必要）">
-          おうちの方
+        <Link href="/who" className="btn btn-coin !rounded-xl !px-3 !py-1 text-xs" aria-label={k("あそぶ人を かえる", "あそぶ ひとを かえる")}>かわる</Link>
+        <button type="button" onClick={openParent} className="rounded-lg border border-[var(--gold)]/50 px-2 py-1 text-[10px] font-bold text-[var(--on-dark-2)] hover:text-[var(--volt)]" aria-label={k("おうちの方のページ（暗証番号が必要）", "おうちの かたの ページ（あんしょうばんごうが ひつよう）")}>
+          {k("おうちの方", "おうちの かた")}
         </button>
       </div>
       <AvatarSheet open={sheetOpen} current={current} nickname={child.nickname} busy={avatarBusy} error={avatarError} onPick={(a) => void pickAvatar(a)} onClose={() => setSheetOpen(false)} />

@@ -74,6 +74,7 @@ export function decideTreasureAlert(args: {
   return {
     show: true,
     candidate: chosen,
-    messageJa: `きみ、少し前にやった Lesson ${chosen.lessonNo} の単語を忘れかけてるみたいだぞ！今クリアするとコイン2倍！`,
+    // run20 D: 子どもに 出す 文なので どの 学年も かなで
+    messageJa: `きみ、すこし まえに やった Lesson ${chosen.lessonNo} の たんごを わすれかけてるみたいだぞ！いま クリアすると コイン2ばい！`,
   };
 }

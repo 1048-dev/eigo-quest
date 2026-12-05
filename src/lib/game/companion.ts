@@ -18,6 +18,8 @@ export interface CompanionInput {
   weakestSkill?: Skill | null;
   /** 0〜23 */
   hour?: number;
+  /** run20 D: 小1・小2（かなモード）。ひらがな・カタカナ だけの セリフに する */
+  kana?: boolean;
 }
 
 export interface CompanionLine {
@@ -25,47 +27,50 @@ export interface CompanionLine {
   mood: Mood;
 }
 
-const SKILL_TIPS: Record<Skill, string> = {
-  SCHOOL_TEST: "学校テストの力がのびしろビリ！文のはじめの大文字に気をつけようビリ。",
-  PHONICS: "フォニックスをきたえようビリ！音をつなげて読むとどんどん強くなるビリ。",
-  LISTENING: "リスニングの反射神経をきたえるなら、スピードリスニングがおすすめビリ！",
-  SPEAKING: "発音にチャレンジビリ！マイクにむかって大きな声で言ってみてビリ。",
-  VOCABULARY: "ことばをもっと集めようビリ！アリーナでわすれかけの単語をつかまえるビリ。",
-  WRITING: "書く力をみがこうビリ！4本線の3本目に文字をのせるのがコツビリ。",
+/** [漢字あり, かな だけ]（かなモードは 小1・小2 用） */
+const SKILL_TIPS: Record<Skill, readonly [string, string]> = {
+  SCHOOL_TEST: ["学校テストの力がのびしろビリ！文のはじめの大文字に気をつけようビリ。", "がっこうの テストの ちからが のびしろビリ！ぶんの はじめの おおもじに きを つけようビリ。"],
+  PHONICS: ["フォニックスをきたえようビリ！音をつなげて読むとどんどん強くなるビリ。", "フォニックスを きたえようビリ！おとを つなげて よむと どんどん つよく なるビリ。"],
+  LISTENING: ["リスニングの反射神経をきたえるなら、スピードリスニングがおすすめビリ！", "きく ちからを きたえるなら、スピードリスニングが おすすめビリ！"],
+  SPEAKING: ["発音にチャレンジビリ！マイクにむかって大きな声で言ってみてビリ。", "はつおんに チャレンジビリ！マイクに むかって おおきな こえで いってみてビリ。"],
+  VOCABULARY: ["ことばをもっと集めようビリ！アリーナでわすれかけの単語をつかまえるビリ。", "ことばを もっと あつめようビリ！アリーナで わすれかけの たんごを つかまえるビリ。"],
+  WRITING: ["書く力をみがこうビリ！4本線の3本目に文字をのせるのがコツビリ。", "えいごの もじに なれようビリ！アルファベットを よく みて おぼえるのが コツビリ。"],
 };
 
 export function companionLine(i: CompanionInput): CompanionLine {
   const name = i.playerName;
+  const k = (kanji: string, kana: string) => (i.kana ? kana : kanji);
   if (i.hasTreasureAlert) {
-    return { mood: "excited", text: `${name}、お宝のにおいがするビリ！わすれかけの単語をクリアするとコイン2倍ビリ！` };
+    return { mood: "excited", text: k(`${name}、お宝のにおいがするビリ！わすれかけの単語をクリアするとコイン2倍ビリ！`, `${name}、おたからの においが するビリ！わすれかけの たんごを クリアすると コイン2ばいビリ！`) };
   }
   const c = i.current;
   if (c?.status === "WAIT_TOMORROW") {
-    return { mood: "sleepy", text: `今日の冒険はここまでビリ…。あしたの復習クエストに一発合格すると30コインもらえるビリ！` };
+    return { mood: "sleepy", text: k(`今日の冒険はここまでビリ…。あしたの復習クエストに一発合格すると30コインもらえるビリ！`, `きょうの ぼうけんは ここまでビリ…。あしたの ふくしゅうクエストに 1かいで ごうかく すると 30コイン もらえるビリ！`) };
   }
   if (c?.type === "BOSS") {
-    return { mood: "excited", text: `ついにボスのいる遺跡ビリ！1〜30の総まとめ、みんなの力をあわせてたおすビリ！` };
+    return { mood: "excited", text: k(`ついにボスのいる遺跡ビリ！1〜30の総まとめ、みんなの力をあわせてたおすビリ！`, `ついに ボスの いる いせきビリ！1〜30の そうまとめ、みんなの ちからを あわせて たおすビリ！`) };
   }
   if (c?.type === "MINI") {
-    return { mood: "cheer", text: `宝箱のまとめテストビリ！何回でもちょうせんできるから、こわくないビリ。` };
+    return { mood: "cheer", text: k(`宝箱のまとめテストビリ！何回でもちょうせんできるから、こわくないビリ。`, `たからばこの まとめテストビリ！なんかいでも ちょうせん できるから、こわくないビリ。`) };
   }
   if (c?.type === "CHECK") {
-    return { mood: "cheer", text: `Lesson ${c.lessonNo} の復習クエストビリ！おぼえてるかな？一発クリアで30コイン、いちばんお得ビリ！` };
+    return { mood: "cheer", text: k(`Lesson ${c.lessonNo} の復習クエストビリ！おぼえてるかな？一発クリアで30コイン、いちばんお得ビリ！`, `Lesson ${c.lessonNo} の ふくしゅうクエストビリ！おぼえてるかな？1かいで クリアすると 30コイン、いちばん おとくビリ！`) };
   }
   if (i.weakestSkill) {
-    return { mood: "worried", text: SKILL_TIPS[i.weakestSkill] };
+    const tip = SKILL_TIPS[i.weakestSkill];
+    return { mood: "worried", text: k(tip[0], tip[1]) };
   }
   if (i.streakDays >= 7) {
-    return { mood: "happy", text: `${i.streakDays}日れんぞくビリ！${name}はほんものの冒険者ビリ！` };
+    return { mood: "happy", text: k(`${i.streakDays}日れんぞくビリ！${name}はほんものの冒険者ビリ！`, `${i.streakDays}にち れんぞくビリ！${name}は ほんものの ぼうけんしゃビリ！`) };
   }
   if (i.lessonsCleared === 0) {
-    return { mood: "happy", text: `${name}、冒険のはじまりビリ！まずは Lesson 1 で「Look! Stop! Come here! Go!」をおぼえるビリ！` };
+    return { mood: "happy", text: k(`${name}、冒険のはじまりビリ！まずは Lesson 1 で「Look! Stop! Come here! Go!」をおぼえるビリ！`, `${name}、ぼうけんの はじまりビリ！まずは Lesson 1 で「Look! Stop! Come here! Go!」を おぼえるビリ！`) };
   }
   if (c?.type === "LESSON") {
     const greet = i.hour != null && i.hour < 11 ? "おはようビリ！" : i.hour != null && i.hour >= 18 ? "こんばんはビリ！" : "やあビリ！";
-    return { mood: "happy", text: `${greet} 今日は Lesson ${c.lessonNo} を探検するビリ。30分でクリアできるビリ！` };
+    return { mood: "happy", text: k(`${greet} 今日は Lesson ${c.lessonNo} を探検するビリ。30分でクリアできるビリ！`, `${greet} きょうは Lesson ${c.lessonNo} を たんけん するビリ。30ぷんで クリア できるビリ！`) };
   }
-  return { mood: "happy", text: `いつでもアリーナでコインをかせげるビリ！いまは ${i.coins} コイン持ってるビリ。` };
+  return { mood: "happy", text: k(`いつでもアリーナでコインをかせげるビリ！いまは ${i.coins} コイン持ってるビリ。`, `いつでも アリーナで コインを かせげるビリ！いまは ${i.coins} コイン もってるビリ。`) };
 }
 
 /** オフラインモード（内蔵データで表示中）のセリフ。こわがらせず、そのまま遊べることを伝える */

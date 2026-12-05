@@ -69,7 +69,7 @@ export async function submitYearlyTest(test: YearlyTest, answers: YearlyAnswers,
     }
     return { ok: true, result, growth: r.data.growth, saved: true, messageJa: r.data.messageJa };
   }
-  if (r.status === 409 || r.status === 404) return { ok: false, messageJa: r.error ?? "いまは 受けられないよ。" };
+  if (r.status === 409 || r.status === 404) return { ok: false, messageJa: r.error ?? "いまは うけられないよ。" };
   // サーバーに とどかない → この 端末で 採点
   return scoreHere("サーバーに つながらなかったので、けっかは この たんまつに のこしたよ。");
 }

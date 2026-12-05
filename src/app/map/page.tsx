@@ -16,20 +16,23 @@ import { readLocalProgress } from "@/lib/offline/localProgress";
 import { DEFAULT_USER, MapResponseSchema, TreasureAlertResponseSchema, type MapResponse, type TreasureAlertResponse } from "@/lib/api/contracts";
 import { companionLine, OFFLINE_LINE } from "@/lib/game/companion";
 import { COIN_RULES } from "@/lib/domain/config";
+import { useK, useKanaMode, type KFn } from "@/lib/kana/KanaMode";
 
 type NodeType = MapResponse["nodes"][number]["type"];
 
-const QUEST: Record<NodeType, { text: (n: number) => string; icon: React.ReactNode }> = {
-  LESSON: { text: (n) => `Lesson ${n} を探検する`, icon: <Portrait id="haru" size={48} /> },
-  CHECK: { text: (n) => `Lesson ${n} の復習クエスト`, icon: <Portrait id="riko" size={48} ring="#ff8a3d" /> },
-  MINI: { text: () => "宝箱のまとめテスト", icon: <Portrait id="kiko" size={48} ring="#9b6bff" /> },
-  BOSS: { text: () => "遺跡のボスにいどむ！", icon: <MonsterFigure id="mon-006" size={52} /> },
+const QUEST: Record<NodeType, { text: (n: number, k: KFn) => string; icon: React.ReactNode }> = {
+  LESSON: { text: (n, k) => k(`Lesson ${n} を探検する`, `Lesson ${n} を たんけん する`), icon: <Portrait id="haru" size={48} /> },
+  CHECK: { text: (n, k) => k(`Lesson ${n} の復習クエスト`, `Lesson ${n} の ふくしゅうクエスト`), icon: <Portrait id="riko" size={48} ring="#ff8a3d" /> },
+  MINI: { text: (_n, k) => k("宝箱のまとめテスト", "たからばこの まとめテスト"), icon: <Portrait id="kiko" size={48} ring="#9b6bff" /> },
+  BOSS: { text: (_n, k) => k("遺跡のボスにいどむ！", "いせきの ボスに いどむ！"), icon: <MonsterFigure id="mon-006" size={52} /> },
 };
 
 export default function MapPage() {
   const [data, setData] = useState<MapResponse | null>(null);
   const [offline, setOffline] = useState(false);
   const [alert, setAlert] = useState<TreasureAlertResponse | null>(null);
+  const k = useK();
+  const kana = useKanaMode();
 
   useEffect(() => {
     let alive = true;
@@ -66,11 +69,12 @@ export default function MapPage() {
     current: cur,
     hasTreasureAlert: !!alert?.alert,
     hour: new Date().getHours(),
+    kana,
   });
 
   return (
     <div className="space-y-5">
-      <HeroScene title="英語クエスト" subtitle="ハルたちと えいごの遺跡を探検しよう！" variant="map" />
+      <HeroScene title={k("英語クエスト", "えいごクエスト")} subtitle={k("ハルたちと えいごの遺跡を探検しよう！", "ハルたちと えいごの いせきを たんけん しよう！")} variant="map" />
 
       <OfflineNote show={offline} note="きろくは つながったら また つけられるよ" />
 
@@ -84,7 +88,7 @@ export default function MapPage() {
             <span className="shrink-0">{QUEST[cur.type].icon}</span>
             <div>
               <p className="font-title text-xs text-[var(--gold-dark)]">きょうのクエスト</p>
-              <p className="text-base font-black leading-snug">{QUEST[cur.type].text(cur.lessonNo)}</p>
+              <p className="text-base font-black leading-snug">{QUEST[cur.type].text(cur.lessonNo, k)}</p>
             </div>
           </div>
           {cur.status === "WAIT_TOMORROW" ? (
@@ -101,8 +105,8 @@ export default function MapPage() {
           <span className="flex items-center gap-3">
             <Portrait id="birimo" size={44} />
             <span>
-              <span className="block text-base font-black">🎬 きょうのまとめを見る</span>
-              <span className="block text-xs text-[var(--ink-2)]">Lesson {latestCleared} を 2ぷんで おさらい（1日1かい 🪙+5）</span>
+              <span className="block text-base font-black">🎬 {k("きょうのまとめを見る", "きょうの まとめを みる")}</span>
+              <span className="block text-xs text-[var(--ink-2)]">Lesson {latestCleared} を 2ぷんで おさらい（{k("1日1かい", "1にち 1かい")} 🪙+5）</span>
             </span>
           </span>
           <span className="btn btn-primary shrink-0 px-3 py-2 text-sm">▶</span>
@@ -114,7 +118,7 @@ export default function MapPage() {
           <Portrait id="kiko" size={44} />
           <span>
             <span className="block text-base font-black">📚 えいごの としょかん</span>
-            <span className="block text-xs text-[var(--ink-2)]">おはなし・うた・フリートーク（1日1かい 🪙+{COIN_RULES.libraryDaily}）</span>
+            <span className="block text-xs text-[var(--ink-2)]">おはなし・うた・フリートーク（{k("1日1かい", "1にち 1かい")} 🪙+{COIN_RULES.libraryDaily}）</span>
           </span>
         </span>
         <span className="btn btn-primary shrink-0 px-3 py-2 text-sm">▶</span>
@@ -124,8 +128,8 @@ export default function MapPage() {
         <span className="flex items-center gap-3">
           <span className="text-3xl" aria-hidden>🏆</span>
           <span>
-            <span className="block text-base font-black">年に1回の 力だめし</span>
-            <span className="block text-xs text-[var(--ink-2)]">聞く・読む・話す・書く で 1年の のびを たしかめよう</span>
+            <span className="block text-base font-black">{k("年に1回の 力だめし", "1ねんに 1かいの ちからだめし")}</span>
+            <span className="block text-xs text-[var(--ink-2)]">{k("聞く・読む・話す・書く で 1年の のびを たしかめよう", "きく・よむ・はなす・かく で 1ねんの のびを たしかめよう")}</span>
           </span>
         </span>
         <span className="btn btn-ghost shrink-0 px-3 py-2 text-sm">▶</span>

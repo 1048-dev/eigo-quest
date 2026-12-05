@@ -17,8 +17,8 @@ export interface ApiResult<T> {
   error: string | null;
 }
 
-const NETWORK_ERROR = "通信がうまくいかなかったよ。少し待ってもう一回ためしてね。";
-const SERVER_ERROR = "サーバーで問題が起きたよ。時間をおいてためしてね。";
+const NETWORK_ERROR = "つうしんが うまく いかなかったよ。すこし まって もう いっかい ためしてね。";
+const SERVER_ERROR = "サーバーで もんだいが おきたよ。じかんを おいて ためしてね。";
 
 /** レスポンス本文を安全にJSONとして読む（空・壊れたJSONは undefined） */
 export function parseJsonSafely(text: string): unknown {

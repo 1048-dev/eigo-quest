@@ -6,6 +6,7 @@ import { CharacterParade } from "@/components/scene/CharacterParade";
 import { ArtDefs } from "@/components/art/ArtDefs";
 import { AccountBar } from "@/components/account/AccountBar";
 import { LegalFooter } from "@/components/legal/LegalLinks";
+import { KanaModeProvider } from "@/lib/kana/KanaMode";
 
 export const metadata: Metadata = { title: "英語クエスト", description: "ハルたちと毎日30分のえいご大冒険" };
 
@@ -20,15 +21,18 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       {/* run19 P8: 下の メニュー（約 80px ＋ iPhone の ホームバー）に いちばん 下の ボタンが かくれない ように */}
       <body className="min-h-dvh pb-[calc(7rem+env(safe-area-inset-bottom))]">
-        <ArtDefs />
-        <FieldBackdrop />
-        <main className="mx-auto max-w-3xl px-4 pt-4">
-          <AccountBar />
-          {children}
-          <CharacterParade />
-          <LegalFooter />
-        </main>
-        <BottomNav />
+        {/* run20 D: 小1・小2（L400 まで）の 子どもには 漢字の ない 文を 出す */}
+        <KanaModeProvider>
+          <ArtDefs />
+          <FieldBackdrop />
+          <main className="mx-auto max-w-3xl px-4 pt-4">
+            <AccountBar />
+            {children}
+            <CharacterParade />
+            <LegalFooter />
+          </main>
+          <BottomNav />
+        </KanaModeProvider>
       </body>
     </html>
   );

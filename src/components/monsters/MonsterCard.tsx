@@ -1,3 +1,4 @@
+"use client";
 /**
  * プレミアムなモンスターカード。
  * レア度で額縁が変わる: ブロンズ（通常種）/ ゴールド（希少種）/ プラチナ（英雄級・ホロ）/ ダークエピック（神話級・ホロ＋プリズムのオーラ）
@@ -5,14 +6,20 @@
  *  - 絵の窓: 属性の色の光（英雄級以上は 後光の すじ）。左下に 属性の 漢字バッジ
  *  - 名前の札: 「・」の位置で 改行する（単語の途中で 切れない）
  * owned=false のときはシルエットと「？？？」だけ見せて、手に入れたくなる演出にする。
+ * run20 D: 小1・小2（かなモード）は 二つ名・ランク・属性・ことばを かなで（属性の 漢字バッジは 絵文字）。
  */
 import { Fragment } from "react";
 import { MonsterArt } from "@/components/characters/MonsterArt";
 import { monsterSrc } from "@/lib/art/renderedArt";
-import { archetypeOf, elementOf, RARITY_STYLE, resolveMonster } from "@/lib/game/monsters";
+import { archetypeOf, elementOf, RARITY_STYLE, resolveMonster, type ElementId } from "@/lib/game/monsters";
+import { useKanaMode } from "@/lib/kana/KanaMode";
+
+/** かなモードの 属性バッジ（1もじの 漢字の かわり） */
+const ELEMENT_EMOJI: Record<ElementId, string> = { flame: "🔥", tide: "💧", thunder: "⚡", verdant: "🌲", radiant: "✨", umbra: "🌑", frost: "❄️", terra: "⛰️", gale: "🍃", crystal: "💎" };
 
 export function MonsterCard({ id, owned = true, count = 0, size = "md", isNew = false }: { id: string; owned?: boolean; count?: number; size?: "sm" | "md" | "lg"; isNew?: boolean }) {
   const m = resolveMonster(id);
+  const kana = useKanaMode();
   const st = RARITY_STYLE[m.rarity] ?? RARITY_STYLE.COMMON;
   const el = elementOf(m);
   const ar = archetypeOf(m);
@@ -26,7 +33,7 @@ export function MonsterCard({ id, owned = true, count = 0, size = "md", isNew = 
       <div className="mcard-inner">
         <div className="mcard-head">
           <span className="mcard-no">{size === "sm" ? "" : "No."}{String(m.no).padStart(3, "0")}</span>
-          <span className="mcard-stars" aria-label={`${st.stars}つ星`}>{"★".repeat(st.stars)}</span>
+          <span className="mcard-stars" aria-label={kana ? `ほし ${st.stars}つ` : `${st.stars}つ星`}>{"★".repeat(st.stars)}</span>
         </div>
         <div className="mcard-art mcard-window" style={{ height: art }}>
           {owned && <div className="mcard-glow" />}
@@ -41,16 +48,16 @@ export function MonsterCard({ id, owned = true, count = 0, size = "md", isNew = 
             </svg>
           )}
           {!owned && <span className="mcard-unknown" aria-hidden>?</span>}
-          {owned && <span className="mcard-el" aria-label={`${el.ja}属性`}>{el.kanji}</span>}
+          {owned && <span className="mcard-el" aria-label={kana ? `${el.kana}の ぞくせい` : `${el.ja}属性`}>{kana ? ELEMENT_EMOJI[el.id] : el.kanji}</span>}
           {isNew && <span className="mcard-new">NEW!</span>}
           {owned && count > 1 && <span className="mcard-count">×{count}</span>}
         </div>
         <div className="mcard-plate">
-          <p className="mcard-grade">{size === "sm" ? st.gradeJa : `${st.frameJa}・${st.gradeJa}`}</p>
+          <p className="mcard-grade">{size === "sm" ? (kana ? st.gradeKana : st.gradeJa) : `${st.frameJa}・${kana ? st.gradeKana : st.gradeJa}`}</p>
           <p className="mcard-name font-title">
             {parts.map((s, i) => <Fragment key={i}>{i > 0 && <>・<wbr /></>}{s}</Fragment>)}
           </p>
-          {size !== "sm" ? <p className="mcard-title">{owned ? `「${m.titleJa}」` : "まだ出会っていない"}</p> : !owned && <span className="sr-only">まだ出会っていない</span>}
+          {size !== "sm" ? <p className="mcard-title">{owned ? `「${kana ? m.titleKana : m.titleJa}」` : kana ? "まだ であって いない" : "まだ出会っていない"}</p> : !owned && <span className="sr-only">{kana ? "まだ であって いない" : "まだ出会っていない"}</span>}
           {size === "lg" && owned && (
             <div className="mt-2 grid grid-cols-3 gap-1 text-[10px] font-black">
               <span className="mcard-chip">{el.ja}</span>
@@ -59,7 +66,7 @@ export function MonsterCard({ id, owned = true, count = 0, size = "md", isNew = 
             </div>
           )}
           {size === "lg" && owned && (
-            <p className="mt-2 text-[11px] font-bold text-[var(--ink-2)]">おぼえる英単語：{m.words.map((w) => `${w.en}（${w.ja}）`).join(" / ")}</p>
+            <p className="mt-2 text-[11px] font-bold text-[var(--ink-2)]">{kana ? "おぼえる えいたんご：" : "おぼえる英単語："}{m.words.map((w) => `${w.en}（${kana ? w.jaKana : w.ja}）`).join(" / ")}</p>
           )}
         </div>
       </div>

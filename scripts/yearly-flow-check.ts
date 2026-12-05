@@ -104,9 +104,9 @@ async function main() {
 
   // 3. 結果
   await page.getByText("よく がんばったね！").waitFor({ timeout: 20_000 });
-  const listen = await page.getByText(/聞く：\d+ \/ \d+ もん/).textContent().catch(() => "");
-  /聞く：10 \/ 10 もん/.test(listen ?? "") && /読む：10 \/ 10 もん/.test(listen ?? "") ? ok(`ふりかえり: ${listen?.trim()}`) : ng(`聞く・読むが 満点で ない: ${listen}`);
-  (await page.getByText("おうちの方へ").count()) > 0 && (await page.getByText("推定レベル").count()) > 0 ? ok("保護者向けの 結果（推定レベル・技能ごとの 点数）") : ng("保護者向けの 結果が ない");
+  const listen = await page.getByText(/(?:聞く|きく)：\d+ \/ \d+ もん/).textContent().catch(() => "");
+  /(?:聞く|きく)：10 \/ 10 もん/.test(listen ?? "") && /(?:読む|よむ)：10 \/ 10 もん/.test(listen ?? "") ? ok(`ふりかえり: ${listen?.trim()}`) : ng(`聞く・読むが 満点で ない: ${listen}`);
+  (await page.getByText(/おうちの(?:方| かた)へ/).count()) > 0 && (await page.getByText(/推定レベル|めやすの レベル/).count()) > 0 ? ok("保護者向けの 結果（推定レベル・技能ごとの 点数）") : ng("保護者向けの 結果が ない");
   const band = await page.locator("span.font-title.text-2xl").first().textContent();
   ok(`推定レベル ${band}`);
   await shot(page, "06-result");

@@ -450,8 +450,8 @@ async function extras(t: Tab, userId: string) {
     await t2.page.getByRole("button", { name: /おわり/ }).click();
     await t2.page.getByText("よく がんばったね！").waitFor({ timeout: 45_000 });
     const rows = await db.yearlyTestResult.findMany({ where: { userId } });
-    const summary = ((await t2.page.getByText(/聞く：\d+ \/ \d+ もん/).first().textContent().catch(() => "")) ?? "").trim();
-    await check(S, `力だめし ステージ${stage}: ${summary}・DB に 1 回`, rows.length === 1 && rows[0].stage === stage && new RegExp(`聞く：${test.listening.length} / ${test.listening.length} もん`).test(summary), { rows: rows.length, summary }, t2.page);
+    const summary = ((await t2.page.getByText(/(?:聞く|きく)：\d+ \/ \d+ もん/).first().textContent().catch(() => "")) ?? "").trim();
+    await check(S, `力だめし ステージ${stage}: ${summary}・DB に 1 回`, rows.length === 1 && rows[0].stage === stage && new RegExp(`(?:聞く|きく)：${test.listening.length} / ${test.listening.length} もん`).test(summary), { rows: rows.length, summary }, t2.page);
     await t2.page.goto(`${BASE}/yearly`, { waitUntil: "domcontentloaded" });
     await check(S, "2 回目は 受けられない（1 年に 1 回）", await t2.page.getByRole("button", { name: "はじめる ▶" }).waitFor({ timeout: 8_000 }).then(() => false).catch(() => true), undefined, t2.page);
   });

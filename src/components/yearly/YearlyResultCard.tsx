@@ -4,7 +4,8 @@
  * 子どもの 結果画面と 保護者ページの 両方で 使う。
  */
 import { Gauge } from "@/components/game/StatusBoard";
-import { BAND_CAN_DO_JA, BAND_EIKEN_JA, formatDayJa, type Band } from "@/lib/yearly/labels";
+import { BAND_CAN_DO_JA, BAND_CAN_DO_KANA, BAND_EIKEN_JA, BAND_EIKEN_KANA, formatDayJa, type Band } from "@/lib/yearly/labels";
+import { useKanaMode } from "@/lib/kana/KanaMode";
 import type { SkillScores, YearlyGrowth } from "@/lib/yearly/types";
 
 export const SKILL_JA: Record<keyof SkillScores, { label: string; icon: string; color: string }> = {
@@ -14,6 +15,8 @@ export const SKILL_JA: Record<keyof SkillScores, { label: string; icon: string; 
   writing: { label: "書く", icon: "✏️", color: "linear-gradient(90deg,#c77dff,#f0a6ff)" },
 };
 const SKILL_KEYS = Object.keys(SKILL_JA) as (keyof SkillScores)[];
+/** run20 D: 小1・小2 */
+export const SKILL_KANA: Record<keyof SkillScores, string> = { listening: "きく", reading: "よむ", speaking: "はなす", writing: "かく" };
 
 export interface YearlyResultView {
   stage: number;
@@ -27,34 +30,39 @@ export interface YearlyResultView {
 
 const signed = (n: number) => (n > 0 ? `+${n}` : n < 0 ? `${n}` : "±0");
 
-export function YearlyResultCard({ result, growth, nextOn, heading = "力だめしの 結果" }: { result: YearlyResultView; growth?: YearlyGrowth | null; nextOn?: string | null; heading?: string }) {
+export function YearlyResultCard({ result, growth, nextOn, heading: headingProp }: { result: YearlyResultView; growth?: YearlyGrowth | null; nextOn?: string | null; heading?: string }) {
   const band = result.band as Band;
+  // run20 D: 小1・小2 の 子どもの 画面は かな だけ
+  const kana = useKanaMode();
+  const k = (kanji: string, kanaText: string) => (kana ? kanaText : kanji);
+  const heading = headingProp ?? k("力だめしの 結果", "ちからだめしの けっか");
+  const day = (d: string) => formatDayJa(d, kana);
   return (
     <section className="space-y-3 rounded-xl border border-[var(--gold)]/50 bg-black/25 p-3" aria-label={heading}>
       <div className="flex items-start justify-between gap-2">
         <div>
-          <p className="text-xs font-bold text-[var(--ink-2)]">{heading}（ステージ{result.stage}・{formatDayJa(result.takenOn)}）</p>
+          <p className="text-xs font-bold text-[var(--ink-2)]">{heading}（ステージ{result.stage}・{day(result.takenOn)}）</p>
           <p className="mt-1 font-black">
-            推定レベル <span className="font-title text-2xl text-[var(--volt)]">{result.band}</span>
-            <span className="ml-2 text-xs text-[var(--ink-2)]">めやす：{BAND_EIKEN_JA[band] ?? "—"}</span>
+            {k("推定レベル", "めやすの レベル")} <span className="font-title text-2xl text-[var(--volt)]">{result.band}</span>
+            <span className="ml-2 text-xs text-[var(--ink-2)]">めやす：{(kana ? BAND_EIKEN_KANA : BAND_EIKEN_JA)[band] ?? "—"}</span>
           </p>
         </div>
         <div className="shrink-0 text-right">
-          <p className="text-[10px] font-bold text-[var(--ink-2)]">合計</p>
-          <p className="font-title text-2xl tabular-nums">{result.total}<span className="text-xs">点</span></p>
+          <p className="text-[10px] font-bold text-[var(--ink-2)]">{k("合計", "ごうけい")}</p>
+          <p className="font-title text-2xl tabular-nums">{result.total}<span className="text-xs">{k("点", "てん")}</span></p>
         </div>
       </div>
-      {BAND_CAN_DO_JA[band] && <p className="text-xs text-[var(--ink-2)]">このレベルの めやす：{BAND_CAN_DO_JA[band]}</p>}
+      {BAND_CAN_DO_JA[band] && <p className="text-xs text-[var(--ink-2)]">このレベルの めやす：{(kana ? BAND_CAN_DO_KANA : BAND_CAN_DO_JA)[band]}</p>}
 
       <div className="space-y-2">
-        {SKILL_KEYS.map((k) => (
+        {SKILL_KEYS.map((s) => (
           <Gauge
-            key={k}
-            label={`${SKILL_JA[k].icon} ${SKILL_JA[k].label}`}
-            value={result.scores[k]}
+            key={s}
+            label={`${SKILL_JA[s].icon} ${kana ? SKILL_KANA[s] : SKILL_JA[s].label}`}
+            value={result.scores[s]}
             max={100}
-            color={SKILL_JA[k].color}
-            right={`${result.scores[k]}点${growth ? `（${signed(growth.delta[k])}）` : ""}`}
+            color={SKILL_JA[s].color}
+            right={`${result.scores[s]}${k("点", "てん")}${growth ? `（${signed(growth.delta[s])}）` : ""}`}
           />
         ))}
       </div>
@@ -62,19 +70,19 @@ export function YearlyResultCard({ result, growth, nextOn, heading = "力だめ�
       {growth ? (
         <div className="rounded-lg bg-[var(--ok)]/10 p-2 text-xs">
           <p className="font-black">
-            前回（{formatDayJa(growth.previousTakenOn)}・ステージ{growth.previousStage}・{growth.previousBand}）からの のび：
+            {k("前回", "まえの かい")}（{day(growth.previousTakenOn)}・ステージ{growth.previousStage}・{growth.previousBand}）からの のび：
             ちから スコア {signed(growth.delta.total)}
-            {growth.bandSteps > 0 && <span className="ml-1 text-[var(--ok)]">レベル {growth.bandSteps} 段 アップ！</span>}
+            {growth.bandSteps > 0 && <span className="ml-1 text-[var(--ok)]">レベル {growth.bandSteps} {k("段", "だん")} アップ！</span>}
           </p>
-          <p className="mt-0.5 text-[var(--ink-2)]">（ ）の 数字は 技能ごとの ちから スコアの さ。ステージが ちがっても くらべられる 目もりです。</p>
+          <p className="mt-0.5 text-[var(--ink-2)]">{k("（ ）の 数字は 技能ごとの ちから スコアの さ。ステージが ちがっても くらべられる 目もりです。", "（ ）の すうじは それぞれの ちから スコアの さ。ステージが ちがっても くらべられる めもりです。")}</p>
         </div>
       ) : (
-        <p className="text-xs text-[var(--ink-2)]">はじめての 力だめしです。来年の 結果と くらべて のびを 表示します。</p>
+        <p className="text-xs text-[var(--ink-2)]">{k("はじめての 力だめしです。来年の 結果と くらべて のびを 表示します。", "はじめての ちからだめしです。らいねんの けっかと くらべて のびを ひょうじ します。")}</p>
       )}
       <p className="text-[10px] leading-relaxed text-[var(--ink-2)]">
-        ちから スコア {result.scaled.total}・{result.gradedBy === "ai" ? "話す・書くは AI が 採点" : "話す・書くは かんたんな 自動採点"}。
-        推定レベルは このアプリの 力だめしからの めやすで、検定の 合格を 保証するものでは ありません。
-        {nextOn ? ` つぎは ${formatDayJa(nextOn)} から 受けられます。` : ""}
+        ちから スコア {result.scaled.total}・{result.gradedBy === "ai" ? k("話す・書くは AI が 採点", "はなす・かくは AI が さいてん") : k("話す・書くは かんたんな 自動採点", "はなす・かくは かんたんな じどう さいてん")}。
+        {k("推定レベルは このアプリの 力だめしからの めやすで、検定の 合格を 保証するものでは ありません。", "めやすの レベルは この アプリの ちからだめしからの めやすで、けんていの ごうかくを やくそく する ものでは ありません。")}
+        {nextOn ? k(` つぎは ${formatDayJa(nextOn)} から 受けられます。`, ` つぎは ${formatDayJa(nextOn, true)} から うけられます。`) : ""}
       </p>
     </section>
   );

@@ -68,8 +68,21 @@ export const WORLD_NAMES_EN: Readonly<Record<number, string>> = {
 /** 計画上の ワールド数（6年 = 40ワールド × 30レッスン = 1,200）。実際に あそべる数は カリキュラムの 索引（TOTAL_LESSONS）で決まる */
 export const WORLD_COUNT = 40;
 
-/** ワールド番号 → 名前（知らない番号は「ワールド n」） */
-export function worldName(world: number): string {
+/**
+ * run20 D: ワールド名の かな（小1・小2 の 画面用）。ワールド1〜14 は もともと かな だけなので WORLD_NAMES の まま。
+ * マップには まだ いけない ワールドの 名前も 出るので 40 ワールド ぶん。
+ */
+export const WORLD_NAMES_KANA: Readonly<Record<number, string>> = {
+  15: "かぜの そうげん", 16: "きおくの いせき", 17: "ほしふる てんもんだい", 18: "こだまの たに", 19: "からくり こうぼう",
+  20: "まつりの しま", 21: "ことづての とう", 22: "こはくの としょかん", 23: "みどりの けんきゅうじょ", 24: "くもの うえの てつどう",
+  25: "なぞときの どうくつ", 26: "ひびきの げきじょう", 27: "いずみの さと", 28: "にじの かけはし", 29: "かんがえる とうだい",
+  30: "みらい とし", 31: "ときの かいろう", 32: "たいようの さばく", 33: "ほのおの かざんとう", 34: "つばさの くうこう",
+  35: "ちえの ぎじどう", 36: "しんかいの みやこ", 37: "おとぎの めいきゅう", 38: "こころの こうげん", 39: "せかいの えんたく", 40: "はじまりの ほし",
+};
+
+/** ワールド番号 → 名前（知らない番号は「ワールド n」）。kana = true なら かな だけの 名前 */
+export function worldName(world: number, kana = false): string {
+  if (kana) return WORLD_NAMES_KANA[world] ?? WORLD_NAMES[world] ?? `ワールド${world}`;
   return WORLD_NAMES[world] ?? `ワールド${world}`;
 }
 

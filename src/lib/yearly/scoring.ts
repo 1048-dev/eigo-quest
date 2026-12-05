@@ -149,23 +149,23 @@ export function scoreSpeakingRule(p: SpeakingPrompt, text: string): RubricScore 
   const words = englishWords(text);
   if (p.kind === "readAloud") {
     const m = readAloudMatch(p.readText ?? p.sample, text);
-    if (m >= 0.9) return r(4, "はっきり 読めたね！ すばらしい！");
-    if (m >= 0.75) return r(3, "よく 読めたよ。あと すこしで かんぺき！");
-    if (m >= 0.5) return r(2, "半分 いじょう 読めたよ。ゆっくり 1語ずつ 読んでみよう。");
-    if (m >= 0.25) return r(1, "すこし 読めたね。いっしょに 音読の れんしゅうを しよう。");
-    return r(0, words.length ? "お手本を 見ながら もういちど 読んでみよう。" : "こえが きこえなかったよ。");
+    if (m >= 0.9) return r(4, "はっきり よめたね！ すばらしい！");
+    if (m >= 0.75) return r(3, "よく よめたよ。あと すこしで かんぺき！");
+    if (m >= 0.5) return r(2, "はんぶん いじょう よめたよ。ゆっくり 1ごずつ よんでみよう。");
+    if (m >= 0.25) return r(1, "すこし よめたね。いっしょに おんどくの れんしゅうを しよう。");
+    return r(0, words.length ? "おてほんを みながら もういちど よんでみよう。" : "こえが きこえなかったよ。");
   }
-  if (words.length === 0) return r(0, "こえが きこえなかったよ。つぎは ひとことでも 言ってみよう！");
+  if (words.length === 0) return r(0, "こえが きこえなかったよ。つぎは ひとことでも いってみよう！");
   const length = words.length >= p.minWords ? 2 : words.length >= Math.ceil(p.minWords / 2) ? 1 : 0;
   const content = keywordHits(text, p.keywords) >= 1 ? 1 : 0;
   const opinion = p.kind === "opinion" || p.kind === "followUp";
   const structure = opinion ? (hasClause(text) && hasReason(text) ? 1 : 0) : hasClause(text) ? 1 : 0;
   const score = length + content + structure;
   const tips: string[] = [];
-  if (length < 2) tips.push("もうすこし ながく 話してみよう");
-  if (!content) tips.push("しつもんに あう ことばを 入れよう");
-  if (!structure) tips.push(opinion ? "because（なぜなら）で 理由を 言おう" : "I like ～. のような 文で 言ってみよう");
-  return r(score, score >= 4 ? "しっかり 伝わったよ！ すばらしい！" : tips.length ? `${score >= 2 ? "いいね！" : "がんばったね！"} ${tips[0]}。` : "いいね！");
+  if (length < 2) tips.push("もうすこし ながく はなしてみよう");
+  if (!content) tips.push("しつもんに あう ことばを いれよう");
+  if (!structure) tips.push(opinion ? "because（なぜなら）で りゆうを いおう" : "I like ～. のような ぶんで いってみよう");
+  return r(score, score >= 4 ? "しっかり つたわったよ！ すばらしい！" : tips.length ? `${score >= 2 ? "いいね！" : "がんばったね！"} ${tips[0]}。` : "いいね！");
 }
 
 // ---------------------------------------------------------------------------
@@ -201,7 +201,7 @@ export function scoreWritingRule(task: WritingTask, answers: Pick<YearlyAnswers,
     const items = task.items ?? [];
     const given = items.map((_, i) => (answers.writingWords?.[i] ?? "").normalize("NFKC").trim().toLowerCase().replace(/[^a-z]/g, ""));
     const score = items.filter((it, i) => given[i] === it.answer).length;
-    const commentJa = score === items.length ? "ぜんぶ 正しく 書けたね！" : score > 0 ? "よく がんばったね！ つづりを もういちど 見てみよう。" : "音を ゆっくり 言いながら 書いてみよう。";
+    const commentJa = score === items.length ? "ぜんぶ ただしく えらべたね！" : score > 0 ? "よく がんばったね！ ことばを もういちど きいてみよう。" : "おとを ゆっくり きいて えらんでみよう。";
     return { score, max: items.length, commentJa, text: given.join(" / ") };
   }
   const text = (answers.writingText ?? "").slice(0, YEARLY_RULES.answerMaxChars);

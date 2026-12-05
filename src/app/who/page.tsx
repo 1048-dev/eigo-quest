@@ -14,6 +14,7 @@ import { StandingFigure } from "@/components/characters/StandingArt";
 import { AUTH_LIMITS, ChildResponseSchema, type AuthMeResponse, type Child } from "@/lib/api/contracts";
 import { shouldOfferCarryOver, type ServerTrialStatus } from "@/lib/offline/trialLog";
 import { avatarFor, fetchMe, fetchTrialStatus, gradeLabel, notifyAccountChanged, startTrial, sendJson } from "@/lib/auth/client";
+import { useK } from "@/lib/kana/KanaMode";
 
 export default function WhoPage() {
   const router = useRouter();
@@ -23,6 +24,7 @@ export default function WhoPage() {
   const [error, setError] = useState<string | null>(null);
   const [pinFor, setPinFor] = useState<null | "add" | "parent">(null);
   const [carryFor, setCarryFor] = useState<{ child: Child; index: number; server: ServerTrialStatus | null } | null>(null);
+  const k = useK();
 
   const load = useCallback(() => {
     void fetchMe().then((r) => {
@@ -51,7 +53,7 @@ export default function WhoPage() {
       return;
     }
     setBusyId(null);
-    setError(r.error ?? "うまく いかなかったよ。もう一回 ためしてね。");
+    setError(r.error ?? k("うまく いかなかったよ。もう一回 ためしてね。", "うまく いかなかったよ。もう いっかい ためしてね。"));
     load();
   };
 
@@ -72,11 +74,11 @@ export default function WhoPage() {
           <div className="flex justify-center" aria-hidden><StandingFigure id="birimo" mood="worried" height={110} /></div>
           <h1 className="rpg-title mt-2 text-xl">{offline ? "いまは アカウントに つながらないよ" : "ログインが ひつようだよ"}</h1>
           <p className="mt-2 text-sm text-[var(--ink-2)]">
-            {offline ? "おためしモードなら このまま あそべるよ。" : "おうちの方に ログインして もらってね。"}
+            {offline ? "おためしモードなら このまま あそべるよ。" : k("おうちの方に ログインして もらってね。", "おうちの ひとに ログインして もらってね。")}
           </p>
           <div className="mt-4 grid gap-3">
             <button type="button" onClick={trial} className="btn btn-primary">おためしで あそぶ</button>
-            {!offline && <Link href="/login" className="btn btn-coin">おうちの方：ログイン</Link>}
+            {!offline && <Link href="/login" className="btn btn-coin">{k("おうちの方：ログイン", "おうちの かた：ログイン")}</Link>}
           </div>
         </section>
       </div>
@@ -88,7 +90,7 @@ export default function WhoPage() {
   return (
     <div className="space-y-5 pb-6 pt-2">
       <header className="text-center">
-        <p className="title-metal text-sm">英語クエスト</p>
+        <p className="title-metal text-sm">{k("英語クエスト", "えいごクエスト")}</p>
         <h1 className="rpg-title text-3xl">だれが あそぶ？</h1>
         <p className="mt-1 text-sm text-[var(--on-dark-2)]">じぶんの カードを タッチしてね</p>
       </header>
@@ -99,10 +101,10 @@ export default function WhoPage() {
         <section className="card rpg-rivets p-5 text-center">
           <div className="flex justify-center" aria-hidden><StandingFigure id="haru" pose="wave" height={120} /></div>
           <p className="mt-2 font-black">まだ だれも いないよ。</p>
-          <p className="mt-1 text-sm text-[var(--ink-2)]">おうちの方に こどもを ついか して もらおう！</p>
+          <p className="mt-1 text-sm text-[var(--ink-2)]">{k("おうちの方に こどもを ついか して もらおう！", "おうちの ひとに こどもを ついか して もらおう！")}</p>
         </section>
       ) : (
-        <ul className="grid grid-cols-2 gap-3" aria-label="あそぶ人">
+        <ul className="grid grid-cols-2 gap-3" aria-label={k("あそぶ人", "あそぶ ひと")}>
           {me.children.map((c, i) => {
             const a = avatarFor(c.id, i, c.avatarCharacter);
             const selected = c.id === me.selectedChildId;
@@ -127,14 +129,14 @@ export default function WhoPage() {
       {!full && (
         <button type="button" onClick={() => toParent("add")}
           className="flex w-full items-center justify-center gap-2 rounded-2xl border-2 border-dashed border-[var(--gold)]/70 bg-black/30 py-4 font-black text-[var(--gold-dark)] hover:bg-black/45"
-          aria-label="こどもを ついか（おうちの方の暗証番号が必要）">
+          aria-label={k("こどもを ついか（おうちの方の暗証番号が必要）", "こどもを ついか（おうちの かたの あんしょうばんごうが ひつよう）")}>
           <span className="text-2xl leading-none" aria-hidden>＋</span> こどもを ついか
         </button>
       )}
 
       <div className="flex items-center justify-center gap-4 pt-2 text-xs">
         <button type="button" onClick={() => toParent("parent")} className="rounded-lg border border-[var(--gold)]/50 px-3 py-1.5 font-bold text-[var(--on-dark-2)] hover:text-[var(--volt)]">
-          おうちの方
+          {k("おうちの方", "おうちの かた")}
         </button>
       </div>
 

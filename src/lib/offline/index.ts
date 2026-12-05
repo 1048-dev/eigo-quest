@@ -111,5 +111,5 @@ export function offlineLessonComplete(lessonNo = 1, opts: { conversationFinished
     rewardForLesson({ alreadyCompleted: false }),
     rewardForConversation({ finished: !!opts.conversationFinished, alreadyRewarded: false }),
   );
-  return { ...OFF, ok: true, reasonJa: "", reward: { total: r.total, rareGachaTickets: r.rareGachaTickets, coins: r.coins.map((c) => ({ amount: c.amount, labelJa: c.labelJa })) }, nextTest: gateTestAfterLesson(lessonNo)?.id };
+  return { ...OFF, ok: true, reasonJa: "", reward: { total: r.total, rareGachaTickets: r.rareGachaTickets, coins: r.coins.map((c) => ({ amount: c.amount, labelJa: c.labelJa, labelKana: c.labelKana })) }, nextTest: gateTestAfterLesson(lessonNo)?.id };
 }

@@ -80,6 +80,8 @@ export const ArenaInfoSchema = z.object({
   assessment: AssessmentSchema,
   unlocked: bool(false),
   titleJa: str("アリーナ"),
+  /** run20 D: かな（なければ titleJa） */
+  titleKana: str(""),
 });
 
 const LearningItemSchema = z.object({
@@ -259,7 +261,7 @@ export const LessonResponseSchema = z.object({
 });
 export type LessonResponse = z.output<typeof LessonResponseSchema>;
 
-const CoinAwardSchema = z.object({ amount: num(0), labelJa: str("") });
+const CoinAwardSchema = z.object({ amount: num(0), labelJa: str(""), /** run20 D: かな（なければ labelJa） */ labelKana: str("") });
 const RewardSchema = z.object({ total: num(0), rareGachaTickets: num(0), coins: safeArray(CoinAwardSchema) })
   .catch({ total: 0, rareGachaTickets: 0, coins: [] });
 
@@ -314,7 +316,7 @@ export type TestSubmitResponse = z.output<typeof TestSubmitResponseSchema>;
 export const GradeResponseSchema = z.object({
   ...META,
   verdict: z.enum(["PASS", "RETRY", "WRONG"]).catch("WRONG"),
-  feedbackJa: str("うまく採点できなかったよ。もう一回おしてね。"),
+  feedbackJa: str("うまく さいてん できなかったよ。もう いっかい おしてね。"),
 });
 export type GradeResponse = z.output<typeof GradeResponseSchema>;
 
@@ -563,6 +565,9 @@ export const AnnouncementSchema = z.object({
   category: z.enum(["update", "event", "tips", "parents", "maintenance"]).catch("update"),
   title: str(""),
   body: str(""),
+  /** run20 D: 小1・小2 の 子どもの 画面用（かな だけ）。ない ときは title / body */
+  titleKana: str(""),
+  bodyKana: str(""),
   date: str(""),
   pinned: bool(false),
 });
@@ -860,3 +865,14 @@ export const ResetPinStatusResponseSchema = z.object({
   lineLoginAvailable: bool(false),
 });
 export type ResetPinStatusResponse = z.output<typeof ResetPinStatusResponseSchema>;
+
+// ---------------------------------------------------------------------------
+// run20 D: かなモード（小1・小2 の 画面は 漢字を つかわない）
+// ---------------------------------------------------------------------------
+/** GET /api/kana-mode — いま あそんでいる 子どもの いまの レッスンと かなモードか。わからない ときは L1（かな） */
+export const KanaModeResponseSchema = z.object({
+  ...META,
+  currentLesson: num(1),
+  kana: bool(true),
+});
+export type KanaModeResponse = z.output<typeof KanaModeResponseSchema>;

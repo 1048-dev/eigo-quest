@@ -1,4 +1,5 @@
 "use client";
+import { useK } from "@/lib/kana/KanaMode";
 /**
  * 力だめしの「話す」: AI の キャラクターが しつもんを 読み上げ → 子どもが マイクで こたえる（使えない ときは 入力）。
  * 採点は さいごに まとめて（サーバーで AI、つながらない ときは ルール）。ここでは こたえを あつめるだけ。
@@ -27,6 +28,7 @@ export function SpeakingTask({ prompt, character, stage, value, onChange }: {
     return () => { rec.current?.stop(); stopSpeech(); };
   }, [prompt.id, prompt.askEn, stage]);
 
+  const k = useK();
   const talk = async () => {
     if (listening) { rec.current?.stop(); return; }
     stopSpeech();
@@ -47,7 +49,7 @@ export function SpeakingTask({ prompt, character, stage, value, onChange }: {
           {showJa && <span className="mt-1 block text-sm text-[var(--ink-2)]">{prompt.askJa}</span>}
         </button>
       </div>
-      {!showJa && <button className="text-xs font-bold text-[var(--ink-2)] underline" onClick={() => setShowJa(true)}>あ 日本語の ヒントを みる</button>}
+      {!showJa && <button className="text-xs font-bold text-[var(--ink-2)] underline" onClick={() => setShowJa(true)}>{k("あ 日本語の ヒントを みる", "あ にほんごの ヒントを みる")}</button>}
 
       {prompt.picture && (
         <div className="rounded-2xl bg-[var(--surface)] p-4 text-center text-5xl leading-snug tracking-widest" role="img" aria-label={prompt.picture.descriptionEn}>
@@ -60,7 +62,7 @@ export function SpeakingTask({ prompt, character, stage, value, onChange }: {
 
       {supported && (
         <button className={`btn w-full ${listening ? "btn-berry" : "btn-coin"}`} onClick={() => void talk()}>
-          {listening ? "⏹ おわったら タップ" : value ? "🎤 つづけて 話す" : "🎤 タップして 話す"}
+          {listening ? "⏹ おわったら タップ" : value ? k("🎤 つづけて 話す", "🎤 つづけて はなす") : k("🎤 タップして 話す", "🎤 タップして はなす")}
         </button>
       )}
       {stage === 1 ? (

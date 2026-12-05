@@ -23,6 +23,8 @@ import { OfflineNote } from "@/components/common/OfflineNote";
 import { ReportEnglishButton } from "@/components/common/ReportEnglishButton";
 import { FeedbackButton } from "@/components/common/FeedbackButton";
 import { LessonCompleteResponseSchema, type LessonCompleteResponse, type LessonResponse } from "@/lib/api/contracts";
+import { useKanaMode } from "@/lib/kana/KanaMode";
+import { KANA_MAX_LESSON, teacherNameKana } from "@/lib/kana";
 
 export const STEP_LABEL: Record<LessonStep["kind"], string> = {
   teacher_video: "せんせい", flashcards: "カード", tpr: "うごこう", phonics: "フォニックス",
@@ -41,6 +43,9 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
   const [result, setResult] = useState<LessonCompleteResponse | null>(initial?.result ?? null);
 
   const lesson = data.lesson;
+  // run20 D: 小1・小2 の 子ども、または L400 までの レッスンは かな だけ
+  const kana = useKanaMode() || lesson.lessonNo <= KANA_MAX_LESSON;
+  const k = (kanji: string, kanaText: string) => (kana ? kanaText : kanji);
   const items = data.items ?? [];
   const steps = (data.steps ?? []) as LessonStep[];
   const teacher = data.teacher;
@@ -90,7 +95,7 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
         <h2 className="font-title mt-2 text-2xl text-[var(--gold-dark)]">{result.ok ? `Lesson ${lesson.lessonNo} クリア！` : result.reasonJa}</h2>
         {result.ok && <p className="mt-2 text-xl font-black text-[var(--coin)]">🪙 +{result.reward?.total ?? 0}</p>}
         {result.ok && (result.reward?.coins ?? []).length > 1 && (
-          <ul className="mt-1 text-sm font-bold text-[var(--ink-2)]">{result.reward.coins.map((c, i) => <li key={i}>{c.labelJa} +{c.amount}</li>)}</ul>
+          <ul className="mt-1 text-sm font-bold text-[var(--ink-2)]">{result.reward.coins.map((c, i) => <li key={i}>{k(c.labelJa, c.labelKana || c.labelJa)} +{c.amount}</li>)}</ul>
         )}
         {result.ok && isLast && <p className="font-title mt-3 text-3xl text-[var(--coin)]">🎉 ぜんぶクリア！ 🎉</p>}
         {result.ok && isLast && <p className="mt-1 text-[var(--ink-2)]">{TOTAL_LESSONS}こ ぜんぶの レッスンを クリアしたよ！ ほんとうに すごい！</p>}
@@ -119,7 +124,7 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
       <header className="rpg-wood p-3">
         {/* run19 P8: レッスン中は 下の メニューを かくすので、もどる ときは ここ（小さく・上に。まちがえて おしにくい） */}
         <Link href="/map" className="float-right text-xs font-bold text-[var(--on-dark-2)] underline">◀ マップ</Link>
-        <p className="font-title text-xs text-[var(--volt)]">Lesson {lesson.lessonNo} ・ {worldName(lesson.world)}{lesson.stage ? ` ・ ステージ${lesson.stage}${lesson.level ? `（${lesson.level}）` : ""}` : ""}</p>
+        <p className="font-title text-xs text-[var(--volt)]">Lesson {lesson.lessonNo} ・ {worldName(lesson.world, kana)}{lesson.stage ? ` ・ ステージ${lesson.stage}${lesson.level ? `（${lesson.level}）` : ""}` : ""}</p>
         <h1 className="text-xl font-black">{lesson.title} <span className="text-base text-[var(--on-dark-2)]">{lesson.titleJa}</span></h1>
         <ol className="mt-3 flex gap-1" aria-label="レッスンの すすみぐあい">
           {steps.map((x, i) => (
@@ -128,7 +133,7 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
         </ol>
       </header>
 
-      {s.kind === "teacher_video" && <TeacherVideo lesson={lesson} partner={steps.find((x) => x.kind === "conversation")?.character} videoUrl={s.videoUrl} teacherName={teacher.nameJa} items={items} onDone={next} />}
+      {s.kind === "teacher_video" && <TeacherVideo lesson={lesson} partner={steps.find((x) => x.kind === "conversation")?.character} videoUrl={s.videoUrl} teacherName={kana ? teacherNameKana(teacher.nameJa) : teacher.nameJa} items={items} onDone={next} />}
       {s.kind === "flashcards" && <Flashcards items={byIds(s.itemIds)} onDone={next} older={older} />}
       {s.kind === "tpr" && <TprDrill items={byIds(s.itemIds)} actions={Object.fromEntries(lesson.tpr.map((t) => [t.en, t.action]))} onDone={next} older={older} />}
       {s.kind === "phonics" && <Phonics focus={s.focus} words={s.words} tipJa={s.tipJa} examples={s.examples} spoken={s.spoken} onDone={next} />}

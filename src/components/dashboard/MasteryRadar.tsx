@@ -4,6 +4,7 @@
  * 単一系列なので凡例なし（見出しが系列名）。各頂点にホバー/タップでツールチップ、数値は横の表でも読める。
  */
 import { useState } from "react";
+import { useK } from "@/lib/kana/KanaMode";
 
 export interface Axis { key: string; label: string; value: number } // value: 0..100
 
@@ -57,13 +58,14 @@ export function MasteryRadar({ axes }: { axes: Axis[] }) {
 /** 推移（総合習得率）。単一系列の折れ線 + ホバーでその日の値 */
 export function TrendLine({ points }: { points: { date: string; value: number }[] }) {
   const [hover, setHover] = useState<number | null>(null);
-  if (points.length < 2) return <p className="text-sm text-[var(--ink-2)]">2日以上学習すると推移グラフが表示されます</p>;
+  const k = useK();
+  if (points.length < 2) return <p className="text-sm text-[var(--ink-2)]">{k("2日以上学習すると推移グラフが表示されます", "2にち いじょう べんきょう すると グラフが でるよ")}</p>;
   const W = 320, H = 120, pad = 24;
   const x = (i: number) => pad + (i * (W - pad * 2)) / (points.length - 1);
   const y = (v: number) => H - pad - (v / 100) * (H - pad * 2);
   const d = points.map((p, i) => `${i ? "L" : "M"}${x(i)},${y(p.value)}`).join(" ");
   return (
-    <svg viewBox={`0 0 ${W} ${H}`} className="w-full" role="img" aria-label="総合習得率の推移"
+    <svg viewBox={`0 0 ${W} ${H}`} className="w-full" role="img" aria-label={k("総合習得率の推移", "ぜんぶの ちからの うつりかわり")}
       onMouseLeave={() => setHover(null)}
       onMouseMove={(e) => {
         const r = (e.currentTarget as SVGSVGElement).getBoundingClientRect();

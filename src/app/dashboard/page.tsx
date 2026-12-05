@@ -10,12 +10,15 @@ import { Portrait } from "@/components/characters/CharacterArt";
 import { apiGet } from "@/lib/api/client";
 import { offlineDashboard } from "@/lib/offline";
 import { DashboardResponseSchema, DEFAULT_USER, type DashboardResponse } from "@/lib/api/contracts";
-import { SKILL_LABELS_JA } from "@/lib/domain/mastery";
+import { SKILL_LABELS_JA, SKILL_LABELS_KANA } from "@/lib/domain/mastery";
+import { useK, useKanaMode } from "@/lib/kana/KanaMode";
 import { SKILLS, type Skill } from "@/lib/domain/types";
 import { companionLine, OFFLINE_LINE } from "@/lib/game/companion";
 import type { CharacterId } from "@/lib/game/characters";
 
 const SHORT: Record<Skill, string> = { SCHOOL_TEST: "学校テスト", PHONICS: "フォニックス", LISTENING: "リスニング", SPEAKING: "発音", VOCABULARY: "語彙", WRITING: "筆記" };
+/** run20 D: 小1・小2 */
+const SHORT_KANA: Record<Skill, string> = { SCHOOL_TEST: "がっこう", PHONICS: "フォニックス", LISTENING: "リスニング", SPEAKING: "はつおん", VOCABULARY: "たんご", WRITING: "もじ" };
 /** 6つの力それぞれの「担当キャラ」 */
 const SKILL_BUDDY: Record<Skill, CharacterId> = { SCHOOL_TEST: "haru", PHONICS: "riko", LISTENING: "birimo", SPEAKING: "haru", VOCABULARY: "kiko", WRITING: "kiko" };
 const WEAK_MONSTERS = ["mon-019", "mon-080", "mon-089", "mon-070", "mon-014"];
@@ -23,6 +26,8 @@ const WEAK_MONSTERS = ["mon-019", "mon-080", "mon-089", "mon-070", "mon-014"];
 export default function DashboardPage() {
   const [d, setD] = useState<DashboardResponse | null>(null);
   const [offline, setOffline] = useState(false);
+  const k = useK();
+  const kana = useKanaMode();
 
   useEffect(() => {
     let alive = true;
@@ -46,28 +51,28 @@ export default function DashboardPage() {
   const weakest = d.weakest ?? [];
   const history = d.history ?? [];
   const weakestSkill = d.lessonsCompleted > 0 ? [...SKILLS].sort((a, b) => (scores[a] ?? 0) - (scores[b] ?? 0))[0] : null;
-  const line = offline ? OFFLINE_LINE : companionLine({ playerName: user.nickname, streakDays: user.streakDays, coins: user.coins, lessonsCleared: d.lessonsCompleted, weakestSkill });
+  const line = offline ? OFFLINE_LINE : companionLine({ playerName: user.nickname, streakDays: user.streakDays, coins: user.coins, lessonsCleared: d.lessonsCompleted, weakestSkill, kana });
 
   return (
     <div className="space-y-5">
-      <HeroScene title="ぼうけんのステータス" subtitle="パーティの成長をチェック！" variant="dashboard" />
+      <HeroScene title="ぼうけんのステータス" subtitle={k("パーティの成長をチェック！", "パーティの せいちょうを チェック！")} variant="dashboard" />
 
       <OfflineNote show={offline} />
 
       <StatusBoard playerName={user.nickname} coins={user.coins} streakDays={user.streakDays}
         lessonsCleared={d.lessonsCompleted} totalLessons={d.totalLessons} line={line}
         extra={[
-          { label: "総合習得率", value: `${d.overall}%` },
-          { label: "学校テスト対応度", value: `${scores.SCHOOL_TEST}%` },
-          { label: "カリキュラム進捗", value: `${d.coverage}%` },
+          { label: k("総合習得率", "ぜんぶの ちから"), value: `${d.overall}%` },
+          { label: k("学校テスト対応度", "がっこうの テスト"), value: `${scores.SCHOOL_TEST}%` },
+          { label: k("カリキュラム進捗", "すすんだ ところ"), value: `${d.coverage}%` },
         ]} />
 
       <section className="card rpg-rivets relative mt-12 p-4">
         <PeekCharacter id="kiko" pose="wave" place="top-left" />
         <PeekMonster id="mon-055" place="top-right" />
         <h2 className="font-title text-center text-lg text-[var(--gold-dark)]">6つのちから</h2>
-        <p className="text-center text-xs text-[var(--ink-2)]">いま思い出せる度合い（わすれると少しずつ下がるよ）</p>
-        <MasteryRadar axes={SKILLS.map((s) => ({ key: s, label: SHORT[s], value: scores[s] ?? 0 }))} />
+        <p className="text-center text-xs text-[var(--ink-2)]">{k("いま思い出せる度合い（わすれると少しずつ下がるよ）", "いま おもいだせる ぐあい（わすれると すこしずつ さがるよ）")}</p>
+        <MasteryRadar axes={SKILLS.map((s) => ({ key: s, label: (kana ? SHORT_KANA : SHORT)[s], value: scores[s] ?? 0 }))} />
         {/* 表ビュー（色に頼らず数値で読める） */}
         <table className="mt-2 w-full text-sm">
           <tbody>
@@ -75,7 +80,7 @@ export default function DashboardPage() {
               <tr key={s} className="border-t-2 border-dashed border-[var(--parchment-edge)]">
                 <th className="py-2 text-left font-black">
                   <span className="mr-1 inline-block align-middle" aria-hidden><Portrait id={SKILL_BUDDY[s]} size={24} /></span>
-                  {SKILL_LABELS_JA[s]}
+                  {(kana ? SKILL_LABELS_KANA : SKILL_LABELS_JA)[s]}
                 </th>
                 <td className="w-2/5 py-2">
                   <div className="rpg-gauge"><span style={{ width: `${scores[s] ?? 0}%`, ["--gauge" as string]: s === weakestSkill ? "var(--berry)" : "var(--accent)" }} /></div>
@@ -89,7 +94,7 @@ export default function DashboardPage() {
 
       <section className="card rpg-rivets relative mt-12 p-4">
         <PeekMonster id="mon-037" place="top-right" />
-        <h2 className="font-title text-lg text-[var(--gold-dark)]">総合習得率のきろく</h2>
+        <h2 className="font-title text-lg text-[var(--gold-dark)]">{k("総合習得率のきろく", "ぜんぶの ちからの きろく")}</h2>
         <TrendLine points={history.map((h) => ({ date: h.date, value: h.overall }))} />
       </section>
 
@@ -105,7 +110,7 @@ export default function DashboardPage() {
               </li>
             ))}
           </ul>
-          <p className="mt-2 text-xs text-[var(--ink-2)]">復習アリーナでは、これらが優先的に出てくるよ。たおしてコインをゲット！</p>
+          <p className="mt-2 text-xs text-[var(--ink-2)]">{k("復習アリーナでは、これらが優先的に出てくるよ。たおしてコインをゲット！", "ふくしゅうアリーナでは、これらが さきに でてくるよ。たおして コインを ゲット！")}</p>
         </section>
       )}
     </div>

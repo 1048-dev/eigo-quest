@@ -20,6 +20,7 @@ import { formatDayJa } from "@/lib/yearly/availability";
 import { loadYearlyState, submitYearlyTest, type SubmitOutcome, type YearlyState } from "@/lib/yearly/client";
 import { yearlySpec } from "@/lib/yearly/spec";
 import type { YearlyAnswers, YearlyTest } from "@/lib/yearly/types";
+import { useKanaMode } from "@/lib/kana/KanaMode";
 
 export type YearlyPhase = "intro" | "listening" | "reading" | "speaking" | "writing" | "submitting" | "result";
 type Phase = YearlyPhase;
@@ -47,6 +48,10 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
   const [idx, setIdx] = useState(initial?.idx ?? 0);
   const [answers, setAnswers] = useState<YearlyAnswers>(initial?.answers ?? emptyAnswers);
   const [outcome, setOutcome] = useState<SubmitOutcome | null>(initial?.outcome ?? null);
+  // run20 D: 小1・小2 の 子どもは かな だけ
+  const kana = useKanaMode();
+  const k = (kanji: string, kanaText: string) => (kana ? kanaText : kanji);
+  const day = (d: string) => formatDayJa(d, kana);
 
   // テストの とちゅうで ページを とじそうに なったら たしかめる
   const inProgress = phase === "listening" || phase === "reading" || phase === "speaking" || phase === "writing";
@@ -94,7 +99,7 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
         <Link href="/map" className="text-sm font-bold text-[var(--on-dark-2)] underline">◀ マップ</Link>
         <header className="card rpg-rivets p-5 text-center">
           <p className="text-5xl" aria-hidden>🏆</p>
-          <h1 className="font-title text-2xl">年に1回の 力だめし</h1>
+          <h1 className="font-title text-2xl">{k("年に1回の 力だめし", "1ねんに 1かいの ちからだめし")}</h1>
           <p className="mt-1 text-sm text-[var(--ink-2)]">{test.titleJa}（{test.levelJa}）・やく {test.minutes} ぷん</p>
         </header>
 
@@ -103,23 +108,23 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
             <div className="flex items-end gap-3">
               <StandingFigure id={test.character} pose="wave" height={120} />
               <p className="flex-1 rounded-2xl bg-[var(--surface)] p-3 text-sm font-bold">
-                1年で どれだけ のびたか、たしかめよう！ むずかしい 問題が あっても だいじょうぶ。わかる ところを ぜんぶ やってみてね。
+                {k("1年で どれだけ のびたか、たしかめよう！ むずかしい 問題が あっても だいじょうぶ。わかる ところを ぜんぶ やってみてね。", "1ねんで どれだけ のびたか、たしかめよう！ むずかしい もんだいが あっても だいじょうぶ。わかる ところを ぜんぶ やってみてね。")}
               </p>
             </div>
             <ul className="grid grid-cols-2 gap-2 text-sm">
-              {ORDER.map((k) => (
-                <li key={k} className="rounded-xl bg-black/25 p-2">
-                  <span className="block font-black">{SECTION[k].icon} {SECTION[k].ja}</span>
+              {ORDER.map((s) => (
+                <li key={s} className="rounded-xl bg-black/25 p-2">
+                  <span className="block font-black">{SECTION[s].icon} {SECTION[s].ja}</span>
                   <span className="block text-xs text-[var(--ink-2)]">
-                    {k === "listening" ? `${test.listening.length}もん・${spec.formatJa.listening}` : k === "reading" ? `${test.reading.length}もん・${spec.formatJa.reading}` : k === "speaking" ? spec.formatJa.speaking : spec.formatJa.writing}
+                    {s === "listening" ? `${test.listening.length}もん・${spec.formatJa.listening}` : s === "reading" ? `${test.reading.length}もん・${spec.formatJa.reading}` : s === "speaking" ? spec.formatJa.speaking : spec.formatJa.writing}
                   </span>
                 </li>
               ))}
             </ul>
             <ul className="list-disc space-y-1 pl-5 text-xs text-[var(--ink-2)]">
-              <li>聞く 問題は 2 かいまで きけるよ。音が でるように してね。</li>
-              <li>話す 問題は マイクを つかうよ（つかえない ときは 入力できるよ）。</li>
-              <li>{state.isTrial ? "おためしでは 1 かいだけ 受けられるよ。" : "受けられるのは 1 年に 1 かい。さいごに「おわり」を おすと きろくされるよ。"}</li>
+              <li>{k("聞く 問題は 2 かいまで きけるよ。音が でるように してね。", "きく もんだいは 2 かいまで きけるよ。おとが でるように してね。")}</li>
+              <li>{k("話す 問題は マイクを つかうよ（つかえない ときは 入力できるよ）。", "はなす もんだいは マイクを つかうよ（つかえない ときは こえに だして つぎへ すすんでね）。")}</li>
+              <li>{state.isTrial ? k("おためしでは 1 かいだけ 受けられるよ。", "おためしでは 1 かいだけ うけられるよ。") : k("受けられるのは 1 年に 1 かい。さいごに「おわり」を おすと きろくされるよ。", "うけられるのは 1 ねんに 1 かい。さいごに「おわり」を おすと きろく されるよ。")}</li>
             </ul>
             <button className="btn btn-coin w-full text-lg" onClick={begin}>はじめる ▶</button>
           </div>
@@ -127,22 +132,22 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
           <div className="card space-y-3 p-5">
             <p className="font-black">
               {state.availability.reason === "TRIAL_USED"
-                ? "おためしでは 力だめしは 1 かいだけ。つづきは 会員登録を すると 1 年に 1 かい 受けられるよ。"
-                : `つぎの 力だめしは ${formatDayJa(state.availability.nextOn)} から 受けられるよ。それまで レッスンと としょかんで ちからを ためよう！`}
+                ? k("おためしでは 力だめしは 1 かいだけ。つづきは 会員登録を すると 1 年に 1 かい 受けられるよ。", "おためしでは ちからだめしは 1 かいだけ。つづきは おうちの ひとが とうろく すると 1 ねんに 1 かい うけられるよ。")
+                : k(`つぎの 力だめしは ${formatDayJa(state.availability.nextOn)} から 受けられるよ。それまで レッスンと としょかんで ちからを ためよう！`, `つぎの ちからだめしは ${day(state.availability.nextOn)} から うけられるよ。それまで レッスンと としょかんで ちからを ためよう！`)}
             </p>
-            {last && <YearlyResultCard result={last} heading="さいしんの 結果" nextOn={state.availability.reason === "WAIT" ? state.availability.nextOn : null} />}
+            {last && <YearlyResultCard result={last} heading={k("さいしんの 結果", "さいしんの けっか")} nextOn={state.availability.reason === "WAIT" ? state.availability.nextOn : null} />}
             <Link href="/map" className="btn btn-primary w-full">マップへ もどる</Link>
           </div>
         )}
 
         {state.history.length > 1 && (
           <details className="card p-4 text-sm">
-            <summary className="cursor-pointer font-black">これまでの 力だめし（{state.history.length}かい）</summary>
+            <summary className="cursor-pointer font-black">{k("これまでの 力だめし", "これまでの ちからだめし")}（{state.history.length}かい）</summary>
             <ul className="mt-2 space-y-1">
               {state.history.map((h) => (
                 <li key={h.id + h.takenOn} className="flex justify-between rounded-lg bg-black/25 px-2 py-1">
-                  <span>{formatDayJa(h.takenOn)}・ステージ{h.stage}</span>
-                  <span className="font-black">{h.band}（{h.total}点）</span>
+                  <span>{day(h.takenOn)}・ステージ{h.stage}</span>
+                  <span className="font-black">{h.band}（{h.total}{k("点", "てん")}）</span>
                 </li>
               ))}
             </ul>
@@ -158,7 +163,7 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
       <div className="card p-8 text-center">
         <div className="flex justify-center"><StandingFigure id={test.character} pose="idle" height={140} /></div>
         <p className="mt-3 text-xl font-black">さいてんちゅう…</p>
-        <p className="mt-1 text-sm text-[var(--ink-2)]">話した ことと 書いた ことを よんでいるよ。すこし まってね。</p>
+        <p className="mt-1 text-sm text-[var(--ink-2)]">{k("話した ことと 書いた ことを よんでいるよ。すこし まってね。", "はなした ことと えらんだ ことを よんでいるよ。すこし まってね。")}</p>
       </div>
     );
   }
@@ -183,18 +188,18 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
           <p className="mt-2 text-3xl" aria-label={`ほし ${stars} こ`}>{"⭐".repeat(stars)}{"☆".repeat(3 - stars)}</p>
           <p className="text-xl font-black">よく がんばったね！</p>
           <p className="mt-1 text-sm">いまの レベルは <span className="font-title text-2xl text-[var(--volt)]">{r.band}</span></p>
-          {outcome.growth && outcome.growth.delta.total > 0 && <p className="mt-1 font-black text-[var(--ok)]">前回より ちから スコアが {outcome.growth.delta.total} アップ！</p>}
+          {outcome.growth && outcome.growth.delta.total > 0 && <p className="mt-1 font-black text-[var(--ok)]">{k("前回より", "まえの かいより")} ちから スコアが {outcome.growth.delta.total} アップ！</p>}
           <p className="mt-2 text-xs text-[var(--ink-2)]">{outcome.messageJa}</p>
         </div>
 
         <div className="card p-4">
-          <p className="mb-2 font-black">👪 おうちの方へ</p>
+          <p className="mb-2 font-black">👪 {k("おうちの方へ", "おうちの かたへ")}</p>
           <YearlyResultCard result={r} growth={outcome.growth} />
         </div>
 
         <div className="card space-y-3 p-4 text-sm">
           <p className="font-black">ふりかえり</p>
-          <p>👂 聞く：{correct(test.listening.map((i) => i.id))} / {test.listening.length} もん　📖 読む：{correct(test.reading.map((i) => i.id))} / {test.reading.length} もん</p>
+          <p>👂 {k("聞く", "きく")}：{correct(test.listening.map((i) => i.id))} / {test.listening.length} もん　📖 {k("読む", "よむ")}：{correct(test.reading.map((i) => i.id))} / {test.reading.length} もん</p>
           {test.speaking.prompts.map((p) => {
             const s = r.detail.speaking[p.id];
             return (
@@ -206,7 +211,7 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
             );
           })}
           <div className="rounded-xl bg-black/25 p-2">
-            <p className="font-bold">✏️ 書く：{r.detail.writing.score} / {r.detail.writing.max}　{r.detail.writing.commentJa}</p>
+            <p className="font-bold">✏️ {k("書く", "かく")}：{r.detail.writing.score} / {r.detail.writing.max}　{r.detail.writing.commentJa}</p>
             <p lang="en" className="mt-1 text-xs text-[var(--ink-2)]">おてほん: {test.writing.sample}</p>
           </div>
         </div>
@@ -265,7 +270,7 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
     );
   }
   const last = section === "writing";
-  const skipLabel = section === "speaking" ? "わからない ときは「つぎへ」で とばしても いいよ" : section === "writing" ? "書けた ところまでで だいじょうぶ" : "";
+  const skipLabel = section === "speaking" ? "わからない ときは「つぎへ」で とばしても いいよ" : section === "writing" ? k("書けた ところまでで だいじょうぶ", "できた ところまでで だいじょうぶ") : "";
 
   return (
     <div className="space-y-3">

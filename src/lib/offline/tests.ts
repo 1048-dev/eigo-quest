@@ -104,7 +104,7 @@ export function offlineTestSubmit(id: string, body: { seed?: unknown; arenaMode?
   return {
     ...empty,
     score, passed, passRate: a.passRate, feedback,
-    reward: { total: r.total, rareGachaTickets: r.rareGachaTickets, coins: r.coins.map((c) => ({ amount: c.amount, labelJa: c.labelJa })) },
+    reward: { total: r.total, rareGachaTickets: r.rareGachaTickets, coins: r.coins.map((c) => ({ amount: c.amount, labelJa: c.labelJa, labelKana: c.labelKana })) },
     unlocksLesson: passed ? a.unlocksLesson : null,
   };
 }

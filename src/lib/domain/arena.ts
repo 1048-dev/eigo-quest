@@ -13,6 +13,8 @@ export interface ArenaInfo {
   assessment: AssessmentDef;
   unlocked: boolean;
   titleJa: string;
+  /** run20 D: かな（小1・小2 の 画面用） */
+  titleKana: string;
 }
 
 export function listArenas(assessments: readonly AssessmentDef[], passedTests: ReadonlyMap<string, string>): ArenaInfo[] {
@@ -22,6 +24,7 @@ export function listArenas(assessments: readonly AssessmentDef[], passedTests: R
       assessment: a,
       unlocked: passedTests.has(`boss-1-${a.rangeEnd}`),
       titleJa: a.rangeStart === 1 && a.rangeEnd > 30 ? `大アリーナ 1〜${a.rangeEnd}` : `アリーナ ${a.rangeStart}〜${a.rangeEnd}`,
+      titleKana: a.rangeStart === 1 && a.rangeEnd > 30 ? `だいアリーナ 1〜${a.rangeEnd}` : `アリーナ ${a.rangeStart}〜${a.rangeEnd}`,
     }));
 }
 

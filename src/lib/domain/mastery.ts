@@ -25,6 +25,16 @@ export const OVERALL_WEIGHTS: Record<Skill, number> = {
   WRITING: 0.1,
 };
 
+/** run20 D: 小1・小2（かなモード）の 画面用 */
+export const SKILL_LABELS_KANA: Record<Skill, string> = {
+  SCHOOL_TEST: "がっこうの テスト",
+  PHONICS: "フォニックス",
+  LISTENING: "リスニング",
+  SPEAKING: "はつおん",
+  VOCABULARY: "たんご",
+  WRITING: "もじ・つづり",
+};
+
 export const SKILL_LABELS_JA: Record<Skill, string> = {
   SCHOOL_TEST: "学校テスト対応度",
   PHONICS: "フォニックス定着度",

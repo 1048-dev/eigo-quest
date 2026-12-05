@@ -1,0 +1,114 @@
+"use client";
+/**
+ * run20 D: 「かなモード」の きりかえ（React の context）。
+ *   いま あそんでいる 子どもの いまの レッスンが L400 まで（小1・小2）なら、子どもの 画面の 文を ひらがな・カタカナに する。
+ *   画面は `const k = useK(); k("漢字の 文", "かなの ぶん")` か `<K kanji="…" kana="…" />` で 文を えらぶ（DOM は さわらない）。
+ *
+ * きめかた: /api/kana-mode（えらんだ 子ども・おためし学習者の クリアした レッスン）。つながらない ときは
+ *   この ブラウザの おためしの きろく（localStorage）。わからない あいだは さいごに わかった 値、それも なければ かな（L1）。
+ *   ページを うつる・あそぶ 子が かわる（ACCOUNT_EVENT）たびに きめなおす。
+ */
+import { usePathname } from "next/navigation";
+import { createContext, useCallback, useContext, useEffect, useLayoutEffect, useMemo, useState, type ReactNode } from "react";
+import { apiGet, isUnreachable } from "@/lib/api/client";
+import { KanaModeResponseSchema } from "@/lib/api/contracts";
+import { ACCOUNT_EVENT } from "@/lib/auth/client";
+import { readLocalProgress } from "@/lib/offline/localProgress";
+import { currentLessonFrom, isKanaLesson } from "./index";
+
+export interface KanaModeValue {
+  /** true = ひらがな・カタカナ だけ（小1・小2） */
+  kana: boolean;
+  /** いまの レッスン（わからない ときは 1） */
+  currentLesson: number;
+}
+
+const DEFAULT: KanaModeValue = { kana: true, currentLesson: 1 };
+/** provider の そと（単体テストの 描画など）は いままでの 文（漢字あり） */
+const OUTSIDE: KanaModeValue = { kana: false, currentLesson: 0 };
+const KanaModeContext = createContext<KanaModeValue>(OUTSIDE);
+const STORE_KEY = "eigo-quest:kana-mode:v1";
+const PARENT_VALUE: KanaModeValue = { kana: false, currentLesson: 0 };
+
+/** 保護者が つかう 画面（かなモードに しない）。だれが あそぶ？（/who）・スタート（/welcome）は 子どもも 見るので ふくめない */
+export const PARENT_PATHS = ["/parent", "/admin", "/login", "/register", "/forgot-password", "/forgot-pin", "/reset-password", "/verify-email",
+  "/setup-pin", "/d", "/terms", "/privacy", "/tokushoho", "/guide"];
+export const isParentPath = (path: string) => PARENT_PATHS.some((p) => path === p || path.startsWith(`${p}/`));
+
+// サーバーでの 描画では useLayoutEffect が 警告を 出すので useEffect に する
+const useIsoLayoutEffect = typeof window === "undefined" ? useEffect : useLayoutEffect;
+
+function readStored(): KanaModeValue | null {
+  try {
+    const v = JSON.parse(window.localStorage.getItem(STORE_KEY) ?? "null") as { currentLesson?: unknown } | null;
+    const n = Number(v?.currentLesson);
+    return Number.isInteger(n) && n >= 1 ? { currentLesson: n, kana: isKanaLesson(n) } : null;
+  } catch {
+    return null;
+  }
+}
+
+function store(v: KanaModeValue) {
+  try { window.localStorage.setItem(STORE_KEY, JSON.stringify({ currentLesson: v.currentLesson })); } catch { /* つかえない ときは むし */ }
+}
+
+/** テスト・ストーリー用: 値を きめうちで わたす（fixed）。ふつうは なにも わたさない */
+export function KanaModeProvider({ children, fixed }: { children: ReactNode; fixed?: KanaModeValue }) {
+  const path = usePathname() ?? "";
+  const [value, setValue] = useState<KanaModeValue>(fixed ?? DEFAULT);
+
+  // さいごに わかった 値を すぐ つかう（よみこみ中に 漢字 ⇄ かな が ちらつかない ように）
+  useIsoLayoutEffect(() => {
+    if (fixed) return;
+    const s = readStored();
+    if (s) setValue((prev) => (prev.currentLesson === s.currentLesson ? prev : s));
+  }, [fixed]);
+
+  const load = useCallback(async () => {
+    if (fixed) return;
+    const r = await apiGet("/api/kana-mode", KanaModeResponseSchema);
+    let n: number;
+    if (r.ok && !r.data.offline) n = r.data.currentLesson;
+    else if (r.ok || isUnreachable(r)) n = currentLessonFrom(Object.keys(readLocalProgress().lessons).map(Number));
+    else return;
+    const next = { currentLesson: n, kana: isKanaLesson(n) };
+    store(next);
+    setValue((prev) => (prev.currentLesson === next.currentLesson ? prev : next));
+  }, [fixed]);
+
+  useEffect(() => {
+    void load();
+  }, [load, path]);
+
+  useEffect(() => {
+    const on = () => void load();
+    window.addEventListener(ACCOUNT_EVENT, on);
+    return () => window.removeEventListener(ACCOUNT_EVENT, on);
+  }, [load]);
+
+  // 保護者の 画面（おうちの方・ログイン・とうろく・規約 など）は いつも いままでの 文
+  const v = fixed ?? (isParentPath(path) ? PARENT_VALUE : value);
+  return <KanaModeContext.Provider value={v}>{children}</KanaModeContext.Provider>;
+}
+
+/** かなモードか（小1・小2） */
+export function useKanaMode(): boolean {
+  return useContext(KanaModeContext).kana;
+}
+
+export function useKanaModeValue(): KanaModeValue {
+  return useContext(KanaModeContext);
+}
+
+export type KFn = (kanji: string, kana: string) => string;
+
+/** 文を えらぶ 関数: k("漢字の 文", "かなの ぶん") */
+export function useK(): KFn {
+  const kana = useKanaMode();
+  return useMemo<KFn>(() => (kanji, kanaText) => (kana ? kanaText : kanji), [kana]);
+}
+
+/** サーバーコンポーネントからも つかえる 文の えらびかた */
+export function K({ kanji, kana }: { kanji: string; kana: string }) {
+  return <>{useKanaMode() ? kana : kanji}</>;
+}

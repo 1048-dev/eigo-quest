@@ -18,9 +18,13 @@ export interface ElementDef {
   id: ElementId;
   ja: string; // カタカナの名前
   kanji: string; // 称号用の一字
+  /** run20 D: kanji の よみ（小1・小2 の 画面用。かな だけ） */
+  kana: string;
   en: string; // 英語名（名前の前半）
   word: string; // この属性で覚える英単語
   wordJa: string;
+  /** run20 D: wordJa の かな */
+  wordJaKana: string;
   main: string;
   light: string;
   dark: string;
@@ -33,35 +37,38 @@ export interface ArchetypeDef {
   ja: string;
   en: string;
   kind: string; // 称号用（竜・狼 …）
+  /** run20 D: kind の かな */
+  kindKana: string;
   word: string;
   wordJa: string;
+  wordJaKana: string;
   weight: number;
 }
 
 export const ELEMENTS: readonly ElementDef[] = [
-  { id: "flame", ja: "フレア", kanji: "炎", en: "Flame", word: "fire", wordJa: "火", main: "#e2461a", light: "#ffd27a", dark: "#4a0b03", glow: "#ff9a3c", weight: 5 },
-  { id: "tide", ja: "タイド", kanji: "水", en: "Tide", word: "water", wordJa: "水", main: "#1f7fd1", light: "#b8f0ff", dark: "#051d40", glow: "#4fd8ff", weight: 5 },
-  { id: "thunder", ja: "ボルト", kanji: "雷", en: "Volt", word: "thunder", wordJa: "かみなり", main: "#e0b419", light: "#fff6b0", dark: "#4a3503", glow: "#fff27a", weight: 6 },
-  { id: "verdant", ja: "シルヴァ", kanji: "森", en: "Sylva", word: "forest", wordJa: "森", main: "#2f9a4e", light: "#c9ffb0", dark: "#082e14", glow: "#8dff9e", weight: 3 },
-  { id: "radiant", ja: "ルミナ", kanji: "光", en: "Lumina", word: "light", wordJa: "光", main: "#e8c66a", light: "#fffbe6", dark: "#6b4f12", glow: "#fff2c2", weight: 9 },
-  { id: "umbra", ja: "アンブラ", kanji: "闇", en: "Umbra", word: "shadow", wordJa: "かげ", main: "#4a2f7a", light: "#b89cff", dark: "#0b0518", glow: "#b07bff", weight: 9 },
-  { id: "frost", ja: "フロスト", kanji: "氷", en: "Frost", word: "ice", wordJa: "氷", main: "#7fc6e6", light: "#ffffff", dark: "#173d5a", glow: "#c9f6ff", weight: 5 },
-  { id: "terra", ja: "テラ", kanji: "地", en: "Terra", word: "earth", wordJa: "大地", main: "#9a6a3a", light: "#e8c79a", dark: "#261506", glow: "#ffb15e", weight: 3 },
-  { id: "gale", ja: "ゲイル", kanji: "風", en: "Gale", word: "wind", wordJa: "風", main: "#3fbf9c", light: "#e0fff6", dark: "#0a3a30", glow: "#a8ffe6", weight: 4 },
-  { id: "crystal", ja: "プリズム", kanji: "晶", en: "Prism", word: "crystal", wordJa: "水晶", main: "#c25fe0", light: "#ffe0ff", dark: "#2e0a3d", glow: "#ff9cf0", weight: 7 },
+  { id: "flame", ja: "フレア", kanji: "炎", kana: "ほのお", en: "Flame", word: "fire", wordJa: "火", wordJaKana: "ひ", main: "#e2461a", light: "#ffd27a", dark: "#4a0b03", glow: "#ff9a3c", weight: 5 },
+  { id: "tide", ja: "タイド", kanji: "水", kana: "みず", en: "Tide", word: "water", wordJa: "水", wordJaKana: "みず", main: "#1f7fd1", light: "#b8f0ff", dark: "#051d40", glow: "#4fd8ff", weight: 5 },
+  { id: "thunder", ja: "ボルト", kanji: "雷", kana: "かみなり", en: "Volt", word: "thunder", wordJa: "かみなり", wordJaKana: "かみなり", main: "#e0b419", light: "#fff6b0", dark: "#4a3503", glow: "#fff27a", weight: 6 },
+  { id: "verdant", ja: "シルヴァ", kanji: "森", kana: "もり", en: "Sylva", word: "forest", wordJa: "森", wordJaKana: "もり", main: "#2f9a4e", light: "#c9ffb0", dark: "#082e14", glow: "#8dff9e", weight: 3 },
+  { id: "radiant", ja: "ルミナ", kanji: "光", kana: "ひかり", en: "Lumina", word: "light", wordJa: "光", wordJaKana: "ひかり", main: "#e8c66a", light: "#fffbe6", dark: "#6b4f12", glow: "#fff2c2", weight: 9 },
+  { id: "umbra", ja: "アンブラ", kanji: "闇", kana: "やみ", en: "Umbra", word: "shadow", wordJa: "かげ", wordJaKana: "かげ", main: "#4a2f7a", light: "#b89cff", dark: "#0b0518", glow: "#b07bff", weight: 9 },
+  { id: "frost", ja: "フロスト", kanji: "氷", kana: "こおり", en: "Frost", word: "ice", wordJa: "氷", wordJaKana: "こおり", main: "#7fc6e6", light: "#ffffff", dark: "#173d5a", glow: "#c9f6ff", weight: 5 },
+  { id: "terra", ja: "テラ", kanji: "地", kana: "だいち", en: "Terra", word: "earth", wordJa: "大地", wordJaKana: "だいち", main: "#9a6a3a", light: "#e8c79a", dark: "#261506", glow: "#ffb15e", weight: 3 },
+  { id: "gale", ja: "ゲイル", kanji: "風", kana: "かぜ", en: "Gale", word: "wind", wordJa: "風", wordJaKana: "かぜ", main: "#3fbf9c", light: "#e0fff6", dark: "#0a3a30", glow: "#a8ffe6", weight: 4 },
+  { id: "crystal", ja: "プリズム", kanji: "晶", kana: "すいしょう", en: "Prism", word: "crystal", wordJa: "水晶", wordJaKana: "すいしょう", main: "#c25fe0", light: "#ffe0ff", dark: "#2e0a3d", glow: "#ff9cf0", weight: 7 },
 ];
 
 export const ARCHETYPES: readonly ArchetypeDef[] = [
-  { id: "dragon", ja: "ドラゴン", en: "Dragon", kind: "竜", word: "dragon", wordJa: "竜", weight: 9 },
-  { id: "wolf", ja: "フェンリル", en: "Fenrir", kind: "神狼", word: "wolf", wordJa: "おおかみ", weight: 5 },
-  { id: "behemoth", ja: "ベヒモス", en: "Behemoth", kind: "甲獣", word: "armor", wordJa: "よろい", weight: 4 },
-  { id: "phoenix", ja: "フェニックス", en: "Phoenix", kind: "不死鳥", word: "bird", wordJa: "鳥", weight: 8 },
-  { id: "leviathan", ja: "リヴァイアサン", en: "Leviathan", kind: "海竜", word: "sea", wordJa: "海", weight: 8 },
-  { id: "spirit", ja: "スピリット", en: "Spirit", kind: "精霊", word: "spirit", wordJa: "精霊", weight: 5 },
-  { id: "golem", ja: "ゴーレム", en: "Golem", kind: "巨人", word: "stone", wordJa: "石", weight: 3 },
-  { id: "unicorn", ja: "ユニコーン", en: "Unicorn", kind: "聖獣", word: "horn", wordJa: "つの", weight: 7 },
-  { id: "griffin", ja: "グリフォン", en: "Griffin", kind: "鷲獅子", word: "wing", wordJa: "つばさ", weight: 6 },
-  { id: "lion", ja: "レオ", en: "Leo", kind: "獅子王", word: "king", wordJa: "王さま", weight: 6 },
+  { id: "dragon", ja: "ドラゴン", en: "Dragon", kind: "竜", kindKana: "りゅう", word: "dragon", wordJa: "竜", wordJaKana: "りゅう", weight: 9 },
+  { id: "wolf", ja: "フェンリル", en: "Fenrir", kind: "神狼", kindKana: "かみの おおかみ", word: "wolf", wordJa: "おおかみ", wordJaKana: "おおかみ", weight: 5 },
+  { id: "behemoth", ja: "ベヒモス", en: "Behemoth", kind: "甲獣", kindKana: "よろいの けもの", word: "armor", wordJa: "よろい", wordJaKana: "よろい", weight: 4 },
+  { id: "phoenix", ja: "フェニックス", en: "Phoenix", kind: "不死鳥", kindKana: "ふしちょう", word: "bird", wordJa: "鳥", wordJaKana: "とり", weight: 8 },
+  { id: "leviathan", ja: "リヴァイアサン", en: "Leviathan", kind: "海竜", kindKana: "うみの りゅう", word: "sea", wordJa: "海", wordJaKana: "うみ", weight: 8 },
+  { id: "spirit", ja: "スピリット", en: "Spirit", kind: "精霊", kindKana: "せいれい", word: "spirit", wordJa: "精霊", wordJaKana: "せいれい", weight: 5 },
+  { id: "golem", ja: "ゴーレム", en: "Golem", kind: "巨人", kindKana: "きょじん", word: "stone", wordJa: "石", wordJaKana: "いし", weight: 3 },
+  { id: "unicorn", ja: "ユニコーン", en: "Unicorn", kind: "聖獣", kindKana: "せいなる けもの", word: "horn", wordJa: "つの", wordJaKana: "つの", weight: 7 },
+  { id: "griffin", ja: "グリフォン", en: "Griffin", kind: "鷲獅子", kindKana: "わしライオン", word: "wing", wordJa: "つばさ", wordJaKana: "つばさ", weight: 6 },
+  { id: "lion", ja: "レオ", en: "Leo", kind: "獅子王", kindKana: "ライオンの おう", word: "king", wordJa: "王さま", wordJaKana: "おうさま", weight: 6 },
 ];
 
 export interface MonsterDef {
@@ -70,22 +77,24 @@ export interface MonsterDef {
   nameJa: string; // 例: フレア・ドラゴン
   nameEn: string; // 例: Flame Dragon
   titleJa: string; // 二つ名（レア度で豪華になる）
+  /** run20 D: 二つ名の かな（小1・小2 の 画面用） */
+  titleKana: string;
   rarity: Rarity;
   element: ElementId;
   archetype: ArchetypeId;
   /** このモンスターで覚える英単語 */
-  words: { en: string; ja: string }[];
+  words: { en: string; ja: string; jaKana: string }[];
   power: number; // ちから（演出用）
   theme: string; // DB 互換（属性 id）
   imageKey: string; // DB 互換（id と同じ）
 }
 
 /** レア度ごとのカードの格（フレーム・称号・星・演出） */
-export const RARITY_STYLE: Record<Rarity, { frame: "bronze" | "gold" | "platinum" | "darkepic"; frameJa: string; gradeJa: string; stars: number; aura: boolean; holo: boolean }> = {
-  COMMON: { frame: "bronze", frameJa: "ブロンズ", gradeJa: "通常種", stars: 1, aura: false, holo: false },
-  RARE: { frame: "gold", frameJa: "ゴールド", gradeJa: "希少種", stars: 2, aura: false, holo: false },
-  EPIC: { frame: "platinum", frameJa: "プラチナ", gradeJa: "英雄級", stars: 3, aura: true, holo: true },
-  LEGENDARY: { frame: "darkepic", frameJa: "ダークエピック", gradeJa: "神話級", stars: 4, aura: true, holo: true },
+export const RARITY_STYLE: Record<Rarity, { frame: "bronze" | "gold" | "platinum" | "darkepic"; frameJa: string; gradeJa: string; /** run20 D: かな */ gradeKana: string; stars: number; aura: boolean; holo: boolean }> = {
+  COMMON: { frame: "bronze", frameJa: "ブロンズ", gradeJa: "通常種", gradeKana: "ノーマル", stars: 1, aura: false, holo: false },
+  RARE: { frame: "gold", frameJa: "ゴールド", gradeJa: "希少種", gradeKana: "レア", stars: 2, aura: false, holo: false },
+  EPIC: { frame: "platinum", frameJa: "プラチナ", gradeJa: "英雄級", gradeKana: "えいゆうきゅう", stars: 3, aura: true, holo: true },
+  LEGENDARY: { frame: "darkepic", frameJa: "ダークエピック", gradeJa: "神話級", gradeKana: "しんわきゅう", stars: 4, aura: true, holo: true },
 };
 
 /** レア度ごとの体数（合計100） */
@@ -97,6 +106,16 @@ function titleFor(rarity: Rarity, el: ElementDef, ar: ArchetypeDef): string {
     case "EPIC": return `${el.kanji}の守護${ar.kind}`;
     case "RARE": return `${el.kanji}をまとう${ar.kind}`;
     case "COMMON": return `${el.kanji}の${ar.kind}`;
+  }
+}
+
+/** run20 D: 二つ名の かな（小1・小2） */
+function titleKanaFor(rarity: Rarity, el: ElementDef, ar: ArchetypeDef): string {
+  switch (rarity) {
+    case "LEGENDARY": return `${el.kana}を すべる しんわの ${ar.kindKana}`;
+    case "EPIC": return `${el.kana}を まもる ${ar.kindKana}`;
+    case "RARE": return `${el.kana}を まとう ${ar.kindKana}`;
+    case "COMMON": return `${el.kana}の ${ar.kindKana}`;
   }
 }
 
@@ -119,10 +138,11 @@ function buildCatalog(): MonsterDef[] {
       nameJa: `${el.ja}・${ar.ja}`,
       nameEn: `${el.en} ${ar.en}`,
       titleJa: titleFor(rarity, el, ar),
+      titleKana: titleKanaFor(rarity, el, ar),
       rarity,
       element: el.id,
       archetype: ar.id,
-      words: [{ en: el.word, ja: el.wordJa }, { en: ar.word, ja: ar.wordJa }],
+      words: [{ en: el.word, ja: el.wordJa, jaKana: el.wordJaKana }, { en: ar.word, ja: ar.wordJa, jaKana: ar.wordJaKana }],
       power: 120 + score * 48 + (no % 7) * 11,
       theme: el.id,
       imageKey: id,

@@ -62,7 +62,7 @@ export function withApi<C = unknown>(name: string, handler: Handler<C>): Handler
       return await handler(req, ctx);
     } catch (e) {
       console.error(`[api:${name}]`, e);
-      return jsonError("もう一回ためしてね。", 500);
+      return jsonError("もう いっかい ためしてね。", 500);
     }
   };
 }

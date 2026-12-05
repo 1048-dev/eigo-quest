@@ -6,6 +6,7 @@ import { Portrait } from "@/components/characters/CharacterArt";
 import { apiGet } from "@/lib/api/client";
 import { RankingResponseSchema, type RankingResponse } from "@/lib/api/contracts";
 import type { CharacterId } from "@/lib/game/characters";
+import { useK } from "@/lib/kana/KanaMode";
 
 const AVATARS: CharacterId[] = ["haru", "riko", "kiko", "birimo"];
 
@@ -14,6 +15,7 @@ export default function RankingPage() {
   const [metric, setMetric] = useState<"coins" | "streak">("coins");
   const [rows, setRows] = useState<RankingResponse["rows"]>([]);
   const [offline, setOffline] = useState(false);
+  const k = useK();
 
   useEffect(() => {
     let alive = true;
@@ -30,20 +32,20 @@ export default function RankingPage() {
   );
   return (
     <div className="space-y-4">
-      <HeroScene title="ランキング" subtitle="ぜんこくの冒険者と きそおう！" variant="ranking" />
-      <OfflineNote show={offline} note="ランキングは つながると見られるよ" />
+      <HeroScene title="ランキング" subtitle={k("ぜんこくの冒険者と きそおう！", "ぜんこくの ぼうけんしゃと きそおう！")} variant="ranking" />
+      <OfflineNote show={offline} note={k("ランキングは つながると見られるよ", "ランキングは つながると みられるよ")} />
       <div className="flex gap-2"><Tab on={scope === "national"} onClick={() => setScope("national")}>ぜんこく</Tab><Tab on={scope === "friends"} onClick={() => setScope("friends")}>フレンド</Tab></div>
-      <div className="flex gap-2"><Tab on={metric === "coins"} onClick={() => setMetric("coins")}>こんしゅうのコイン</Tab><Tab on={metric === "streak"} onClick={() => setMetric("streak")}>れんぞく日数</Tab></div>
+      <div className="flex gap-2"><Tab on={metric === "coins"} onClick={() => setMetric("coins")}>こんしゅうのコイン</Tab><Tab on={metric === "streak"} onClick={() => setMetric("streak")}>{k("れんぞく日数", "れんぞく にっすう")}</Tab></div>
       <ol className="card rpg-rivets divide-y-2 divide-dashed divide-[var(--parchment-edge)]">
         {rows.map((r, i) => (
           <li key={r.userId} className="flex items-center gap-3 p-3">
             <span className="w-8 text-center text-xl font-black">{r.rank <= 3 ? ["🥇", "🥈", "🥉"][r.rank - 1] : r.rank}</span>
             <Portrait id={AVATARS[i % AVATARS.length]} size={36} />
             <span className="flex-1 font-bold">{r.nickname}</span>
-            <span className="font-black tabular-nums">{metric === "coins" ? `🪙 ${r.value}` : `🔥 ${r.value}日`}</span>
+            <span className="font-black tabular-nums">{metric === "coins" ? `🪙 ${r.value}` : `🔥 ${r.value}${k("日", "にち")}`}</span>
           </li>
         ))}
-        {rows.length === 0 && <li className="p-6 text-center text-[var(--ink-2)]">まだデータがありません</li>}
+        {rows.length === 0 && <li className="p-6 text-center text-[var(--ink-2)]">{k("まだデータがありません", "まだ データが ないよ")}</li>}
       </ol>
     </div>
   );
