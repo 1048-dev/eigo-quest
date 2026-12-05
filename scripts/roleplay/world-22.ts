@@ -211,7 +211,7 @@ export const WORLD_22: LessonRolePlay[] = [
   L(639, "kiko", [
     T("Let's talk about The Magic Stone! I like the old man because he's funny. Which character do you like?", "『まほうの いし』の はなしを しよう！ わたしは おじいさんが すき。おもしろいから。きみは どの とうじょうじんぶつが すき？", [
       ["I like the fox because he's clever.", "キツネが すき。かしこいから。", "Rusty! He tricked the guards with leaves!", "ラスティ！ はっぱで みはりを だましたよね！"],
-      ["I like Kai because she never gives up.", "カイが すき。ぜったいに あきらめないから。", "Kai is so strong!", "カイって すごく つよいよね！"],
+      ["I like Kai because she never gives up.", "カイが すき。ぜったいに あきらめないから。", "Kai is so brave!", "カイって すごく ゆうかんだよね！"],
     ]),
     T("Your turn! Ask me a question!", "きみの ばん！ わたしに しつもん して！", [
       ["Which character do you like the best?", "どの とうじょうじんぶつが いちばん すき？", "I like the old man the best! He's so funny!", "おじいさんが いちばん すき！ すごく おもしろいの！"],
@@ -514,7 +514,7 @@ export const WORLD_22: LessonRolePlay[] = [
       ["\"I'm here,\" said the whale.", "「ここに いるよ」と クジラは いった。", "Yes! What a kind whale!", "そう！ なんて やさしい クジラ！"],
       ["\"Don't worry,\" said the whale.", "「しんぱい しないで」と クジラは いった。", "Nice! That's kind!", "いいね！ やさしいね！"],
     ]),
-    T("The boy rode on the whale's back. Then he said thank you very quietly. How do we write that?", "おとこのこは クジラの せなかに のったの。そして とても ちいさな こえで ありがとうって いったの。どう かけば いい？", [
+    T("The boy rode on the whale's back. Then he said thank you very quietly. How do we say that?", "おとこのこは クジラの せなかに のったの。そして とても ちいさな こえで ありがとうって いったの。どう いえば いい？", [
       ["\"Thank you,\" whispered the boy.", "「ありがとう」と おとこのこは ささやいた。", "Perfect! Whispering is very quiet!", "ばっちり！ ささやくって、しずかな こえの ことだね！"],
       ["\"Thank you, big whale,\" whispered the boy.", "「ありがとう、おおきな クジラさん」と おとこのこは ささやいた。", "Nice! Very quiet and kind!", "いいね！ とても しずかで やさしい！"],
     ]),
@@ -564,9 +564,9 @@ export const WORLD_22: LessonRolePlay[] = [
       ["How does she feel?", "ルルは どんな きもち？", "She's surprised! A dragon is here!", "びっくり してるよ！ ドラゴンが いるんだもん！"],
       ["How does Lulu feel?", "ルルは どんな きもち？", "She's a little scared! He's so big!", "ちょっと こわがってるよ！ すごく おおきいから！"],
     ]),
-    T("Now say \"Oh no!\" in surprise. A dragon is at the door!", "こんどは びっくりした きもちで「どうしよう！」って いって。ドアの ところに ドラゴンが いるよ！", [
-      ["Oh no! A dragon is at the door!", "どうしよう！ ドアの ところに ドラゴンが いる！", "Ha ha! You sound so surprised!", "あはは！ すごく びっくり してるみたい！"],
-      ["Oh no! Run, run!", "どうしよう！ にげて、にげて！", "Ha ha! Same words, but so different!", "あはは！ おなじ ことばなのに ぜんぜん ちがう！"],
+    T("Now say \"Oh no!\" in surprise. A dragon is at the door!", "こんどは びっくりした きもちで「Oh no!」って いって。ドアの ところに ドラゴンが いるよ！", [
+      ["Oh no! A dragon is at the door!", "ええっ！ ドアの ところに ドラゴンが いる！", "Ha ha! You sound so surprised!", "あはは！ すごく びっくり してるみたい！"],
+      ["Oh no! Run, run!", "うわっ！ にげて、にげて！", "Ha ha! Same words, but so different!", "あはは！ おなじ ことばなのに ぜんぜん ちがう！"],
     ]),
     T("Last one! Say it happily. \"Hooray! We fixed the robot!\"", "さいご！ うれしい きもちで いって。「やったー！ ロボットが なおった！」", [
       ["Hooray! We fixed the robot!", "やったー！ ロボットが なおった！", "Yes! You sound so happy!", "うん！ すごく うれしそう！"],
@@ -575,7 +575,7 @@ export const WORLD_22: LessonRolePlay[] = [
   ], ["Reading with feeling is so much fun!", "きもちを こめて よむのって すごく たのしいね！"]),
 
   L(654, "riko", [
-    T("The little children are here! Can you read a story to them?", "ちいさい こたちが きたよ！ おはなしを よんで あげて くれる？", [
+    T("The little children are here! Can you tell them a story?", "ちいさい 子たちが きたよ！ おはなしを して あげて くれる？", [
       ["Sure! Once upon a time, there was a little fox.", "いいよ！ むかしむかし、ちいさな キツネが いました。", "A little fox! They're listening!", "ちいさな キツネ！ みんな きいてるよ！"],
       ["OK! Once upon a time, there was a big bear.", "うん！ むかしむかし、おおきな クマが いました。", "A big bear! The children love bears!", "おおきな クマ！ こどもたち、クマが だいすき！"],
       ["Sure! Once upon a time, there was 〇〇.", "いいよ！ むかしむかし、〇〇 が いました。", "Oh! The children look excited!", "わあ！ こどもたち、わくわく してる！"],
@@ -634,7 +634,7 @@ export const WORLD_22: LessonRolePlay[] = [
       ["I think the answer is friendship because they're friends.", "こたえは ゆうじょう だと おもう。ふたりは ともだち だから。", "That's right! Friendship!", "せいかい！ ゆうじょう！"],
       ["Can you give me a hint?", "ヒントを くれる？", "Sure! Ember and Lulu are best friends! So, it's friendship!", "いいよ！ エンバーと ルルは なかよし だよね！ だから、ゆうじょう！"],
     ]),
-    T("Riddle two! Kai had it in the storm. She wasn't scared. What's the second word?", "なぞなぞ 2！ カイは あらしの なかで それを もって いた。こわがらなかったよ。2つめの ことばは なに？", [
+    T("Riddle two! Kai had it in the storm. She was scared, but she was brave. What's the second word?", "なぞなぞ 2！ カイは あらしの なかで それを もって いた。こわかったけど、ゆうかんだったよ。2つめの ことばは なに？", [
       ["I think the answer is courage because Kai was brave.", "こたえは ゆうき だと おもう。カイは ゆうかん だったから。", "Yes! Courage!", "そう！ ゆうき！"],
       ["Is it courage?", "ゆうき かな？", "Yes! Kai had so much courage!", "そう！ カイには ゆうきが たくさん あったね！"],
     ]),
@@ -670,7 +670,7 @@ export const WORLD_22: LessonRolePlay[] = [
       ["I like my ending the best!", "じぶんの おわりかたが いちばん すき！", "Ha ha! Every ending is special!", "あはは！ どの おわりかたも とくべつ だね！"],
       ["I like Haru's ending the best!", "ハルの おわりかたが いちばん すき！", "Thanks! Endings are so fun!", "ありがとう！ おわりかたって たのしいね！"],
     ]),
-  ], ["Let's write our endings in a book!", "みんなの おわりかたを ほんに かこう！"]),
+  ], ["Let's share our endings with everyone!", "じぶんたちの おわりかたを みんなに はなそう！"]),
 
   L(658, "riko", [
     T("Let's make a book card! What's the title of your book?", "ほんの しょうかいカードを つくろう！ きみの ほんの タイトルは？", [
@@ -693,7 +693,7 @@ export const WORLD_22: LessonRolePlay[] = [
     ]),
     T("Last line! Why should I read it?", "さいごの 1ぎょう！ どうして わたしが よんだ ほうが いいの？", [
       ["You should read it because it's exciting.", "わくわく するから よんで みてね。", "OK! I'll borrow it today!", "わかった！ きょう かりるね！"],
-      ["You should read it because the ending is happy.", "おわりかたが しあわせ だから よんで みてね。", "I love happy endings!", "しあわせな おわりかた、だいすき！"],
+      ["You should read it because the ending is happy.", "さいごが ハッピーエンド だから よんで みてね。", "I love happy endings!", "ハッピーエンド、だいすき！"],
       ["You should read it because 〇〇.", "〇〇 だから よんで みてね。", "OK! I'll read it soon!", "わかった！ すぐ よむね！"],
     ]),
   ], ["Your book card looks great!", "きみの しょうかいカード、すてきだね！"]),
@@ -709,7 +709,7 @@ export const WORLD_22: LessonRolePlay[] = [
     ]),
     T("What happened at the end?", "さいごは どう なった？", [
       ["At the end, Ember and Lulu became friends.", "さいごに、エンバーと ルルは ともだちに なったの。", "Yes! I love that ending!", "そう！ あの おわりかた だいすき！"],
-      ["At the end, Ember took Lulu home.", "さいごに、エンバーが ルルを いえに つれて かえったの。", "On his back! So cute!", "せなかに のせてね！ かわいい！"],
+      ["At the end, Ember took Lulu home.", "さいごに、エンバーが ルルを いえに つれて かえったの。", "On his back! So cute!", "せなかに のせて かえったんだよね！ かわいい！"],
     ]),
     T("Look, here's The Magic Stone! How did Kai feel after the storm?", "みて、『まほうの いし』が ある！ あらしの あと、カイは どんな きもち だった？", [
       ["I think she felt lonely because Rusty was gone.", "ラスティが いなく なったから、さびしかったと おもう。", "Yes. Poor Kai.", "うん。かわいそうな カイ。"],

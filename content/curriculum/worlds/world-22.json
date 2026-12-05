@@ -1614,9 +1614,9 @@
           {
             "kind": "greet",
             "lang": "en",
-            "say": "Hi, everyone! Riko found a poster on the library wall. Something special is happening on Saturday. Let's read it!",
-            "subtitleJa": "やあ、みんな！ リコちゃんが としょかんの かべに ポスターを みつけたよ。どようびに とくべつな ことが あるんだって。よんで みよう！",
-            "subtitleEn": "Hi, everyone! Riko found a poster on the library wall. Something special is happening on Saturday. Let's read it!",
+            "say": "Hi, everyone! Riko found a poster on the library wall. Something special is happening on Saturday. Let's take a look!",
+            "subtitleJa": "やあ、みんな！ リコちゃんが としょかんの かべに ポスターを みつけたよ。どようびに とくべつな ことが あるんだって。みて みよう！",
+            "subtitleEn": "Hi, everyone! Riko found a poster on the library wall. Something special is happening on Saturday. Let's take a look!",
             "gesture": "wave",
             "slide": {
               "title": "Welcome!",
@@ -2039,7 +2039,7 @@
           "violinist",
           "singer"
         ],
-        "tipJa": "dance → dancer（ダンサー）、create → creator（つくりて）、violin → violinist（バイオリンを ひく 人）、sing → singer（かしゅ）。e で おわる ことばは e を とってから er / or。おとは にて いるので、つづりで おぼえよう。"
+        "tipJa": "dance → dancer（ダンサー）、create → creator（つくりて）、violin → violinist（バイオリンを ひく 人）、sing → singer（かしゅ）。dance は e で おわるから r だけ、create は e を とって or を つけるよ。おとは にて いるので、つづりで おぼえよう。"
       },
       "vocab": [
         {
@@ -3073,9 +3073,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Kiko asks, Do you have any questions? Riko asks, Who wrote it? Tom Green did. Haru asks, Does the robot find his home? Kiko smiles. You should read it and find out!",
-            "subtitleJa": "キコちゃん「なにか しつもんは ありますか？」 リコちゃん「だれが かいたの？」「トム・グリーンさんです。」 ハルくん「ロボットは いえを みつけるの？」 キコちゃんが にっこり。「よんで たしかめて みてね！」",
-            "subtitleEn": "Kiko asks, Do you have any questions? Riko asks, Who wrote it? Tom Green did. Haru asks, Does the robot find his home? Kiko smiles. You should read it and find out!",
+            "say": "Kiko asks, Do you have any questions? Riko asks, Who wrote it? Kiko says, Tom Green did. Haru asks, Does the robot find his home? Kiko smiles. You should read it and find out!",
+            "subtitleJa": "キコちゃん「なにか しつもんは ありますか？」 リコちゃん「だれが かいたの？」 キコちゃん「トム・グリーンさんです。」 ハルくん「ロボットは いえを みつけるの？」 キコちゃんが にっこり。「よんで たしかめて みてね！」",
+            "subtitleEn": "Kiko asks, Do you have any questions? Riko asks, Who wrote it? Kiko says, Tom Green did. Haru asks, Does the robot find his home? Kiko smiles. You should read it and find out!",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
@@ -3728,7 +3728,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Birimo shivers. Is he scary? Dragons are scary! Riko shakes her head. No. He's big, but he's very gentle. Gentle means soft and kind.",
-            "subtitleJa": "ビリモが ぶるぶる。「こわい？ ドラゴンって こわいよね！」 リコちゃんが くびを ふる。「ううん。からだは おおきいけど、とても やさしいの。」 gentle は「そっと やさしい」と いう いみ。",
+            "subtitleJa": "ビリモが ぶるぶる。「こわい？ ドラゴンって こわいよね！」 リコちゃんが くびを ふる。「ううん。からだは おおきいけど、とても やさしいの。」 gentle は「おだやかで やさしい」と いう いみ。",
             "subtitleEn": "Birimo shivers. Is he scary? Dragons are scary! Riko shakes her head. No. He's big, but he's very gentle. Gentle means soft and kind.",
             "gesture": "open_hands",
             "slide": {
@@ -5437,8 +5437,8 @@
                   "en": "I like Kai because she never gives up.",
                   "ja": "カイが すき。ぜったいに あきらめないから。",
                   "reply": {
-                    "en": "Kai is so strong!",
-                    "ja": "カイって すごく つよいよね！"
+                    "en": "Kai is so brave!",
+                    "ja": "カイって すごく ゆうかんだよね！"
                   }
                 }
               ]
@@ -8957,9 +8957,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Professor Quill reads, Tom saw a tiny door. Then he stops. Birimo jumps up. What happened next? Professor Quill says, He found a golden handle on the door.",
-            "subtitleJa": "クイルはかせが よむ。「トムは ちいさな ドアを みつけた。」 そこで ストップ。ビリモが とびあがる。「それから どう なったの？」 はかせ「ドアに きんいろの とってを みつけたんだ。」",
-            "subtitleEn": "Professor Quill reads, Tom saw a tiny door. Then he stops. Birimo jumps up. What happened next? Professor Quill says, He found a golden handle on the door.",
+            "say": "Professor Quill reads, Tom saw a tiny door. Then he stops. Birimo jumps up. What happened next? I say, He found a golden handle on the door.",
+            "subtitleJa": "クイルはかせが よむ。「トムは ちいさな ドアを みつけた。」 そこで ストップ。ビリモが とびあがる。「それから どう なったの？」 わたし「ドアに きんいろの とってを みつけたの。」",
+            "subtitleEn": "Professor Quill reads, Tom saw a tiny door. Then he stops. Birimo jumps up. What happened next? I say, He found a golden handle on the door.",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
@@ -8974,9 +8974,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Riko leans in. Can you tell me more? Professor Quill says, The door was very small, and the cat was waiting there. Haru asks, And then? He opened it very slowly. But that's all for today! Oh, no!",
-            "subtitleJa": "リコちゃんが のりだす。「もっと くわしく おしえて？」 はかせ「ドアは とても ちいさくて、ねこが そこで まって いた。」 ハルくん「それで？」「とても ゆっくり あけた。でも きょうは ここまで！」 えー！",
-            "subtitleEn": "Riko leans in. Can you tell me more? Professor Quill says, The door was very small, and the cat was waiting there. Haru asks, And then? He opened it very slowly. But that's all for today! Oh, no!",
+            "say": "Riko leans in. Can you tell me more? I say, The door was very small, and the cat was waiting there. Haru asks, And then? He opened it very slowly. But that's all for today! Oh, no!",
+            "subtitleJa": "リコちゃんが のりだす。「もっと くわしく おしえて？」 わたし「ドアは とても ちいさくて、ねこが そこで まって いたの。」 ハルくん「それで？」「とても ゆっくり あけたの。でも きょうは ここまで！」 えー！",
+            "subtitleEn": "Riko leans in. Can you tell me more? I say, The door was very small, and the cat was waiting there. Haru asks, And then? He opened it very slowly. But that's all for today! Oh, no!",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
@@ -9286,7 +9286,7 @@
           "children",
           "giant"
         ],
-        "tipJa": "あいまい母音の まとめ: a・SLEEP、PEN・cil、CHIL・dren、GI・ant。つよい はくを はっきり、よわい はくは かるく「ア」。えいごらしい リズムに なるよ。"
+        "tipJa": "よわい「ア」の まとめ: a・SLEEP、PEN・cil、CHIL・dren、GI・ant。つよい はくを はっきり、よわい はくは かるく「ア」。えいごらしい リズムに なるよ。"
       },
       "vocab": [
         {
@@ -9692,9 +9692,9 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Strong, soft. That's English rhythm! Clap with me. Asleep. Pencil. Children. Giant.",
-            "subtitleJa": "つよく、よわく。それが えいごの リズム！ いっしょに てを たたいて。asleep、pencil、children、giant。",
-            "subtitleEn": "Strong, soft. That's English rhythm! Clap with me. Asleep. Pencil. Children. Giant.",
+            "say": "Strong, soft, or soft, strong. That's English rhythm! Clap with me. Asleep. Pencil. Children. Giant.",
+            "subtitleJa": "つよく よわく、よわく つよく。それが えいごの リズム！ いっしょに てを たたいて。asleep、pencil、children、giant。",
+            "subtitleEn": "Strong, soft, or soft, strong. That's English rhythm! Clap with me. Asleep. Pencil. Children. Giant.",
             "gesture": "mime",
             "slide": {
               "title": "Sounds",
@@ -10585,7 +10585,7 @@
           "joyous",
           "envious"
         ],
-        "tipJa": "adventure → adventurous（ぼうけんずきな）、mystery → mysterious（なぞの）、joy → joyous（よろこびに みちた）、envy → envious（うらやましがる）。しいん ＋ y は y を i に かえて ous。joy は o ＋ y なので そのまま。"
+        "tipJa": "adventure → adventurous（ぼうけんずきな）、mystery → mysterious（なぞの）、joy → joyous（よろこびに みちた）、envy → envious（うらやましがる）。mystery・envy の ように y の まえが a・i・u・e・o で ない ときは、y を i に かえて ous。joy は y の まえが o なので そのまま。"
       },
       "vocab": [
         {
@@ -12108,7 +12108,7 @@
             "kind": "goal",
             "lang": "en",
             "say": "Today's goal. Say what can happen with if. If we find the key, we can open the book.",
-            "subtitleJa": "きょうの ゴール。if で どんな ことが できるか いおう。「もし かぎを みつけたら、ほんを あけられるよ。」",
+            "subtitleJa": "きょうの ゴール。if で どんな ことが おこるか いおう。「もし かぎを みつけたら、ほんを あけられるよ。」",
             "subtitleEn": "Today's goal. Say what can happen with if. If we find the key, we can open the book.",
             "gesture": "point",
             "slide": {
@@ -13311,8 +13311,8 @@
             },
             {
               "partner": {
-                "en": "The boy rode on the whale's back. Then he said thank you very quietly. How do we write that?",
-                "ja": "おとこのこは クジラの せなかに のったの。そして とても ちいさな こえで ありがとうって いったの。どう かけば いい？"
+                "en": "The boy rode on the whale's back. Then he said thank you very quietly. How do we say that?",
+                "ja": "おとこのこは クジラの せなかに のったの。そして とても ちいさな こえで ありがとうって いったの。どう いえば いい？"
               },
               "answers": [
                 {
@@ -13416,9 +13416,9 @@
           {
             "kind": "goal",
             "lang": "en",
-            "say": "Today's goal. Read the lines in a book. Lines are words people say. Help! shouted the boy. First the line, then who said it, and how.",
-            "subtitleJa": "きょうの ゴール。ほんの セリフを よもう。セリフは ひとが いう ことば。「たすけて！」と おとこの子は さけんだ。さいしょに セリフ、そのあと だれが どう いったか。",
-            "subtitleEn": "Today's goal. Read the lines in a book. Lines are words people say. Help! shouted the boy. First the line, then who said it, and how.",
+            "say": "Today's goal. Say the lines from a book. Lines are words people say. Help! shouted the boy. First the line, then who said it, and how.",
+            "subtitleJa": "きょうの ゴール。ほんの セリフを いって みよう。セリフは ひとが いう ことば。「たすけて！」と おとこの子は さけんだ。さいしょに セリフ、そのあと だれが どう いったか。",
+            "subtitleEn": "Today's goal. Say the lines from a book. Lines are words people say. Help! shouted the boy. First the line, then who said it, and how.",
             "gesture": "point",
             "slide": {
               "title": "Goal",
@@ -13513,9 +13513,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Here's the point. Find the little marks. The words inside are the line. Then look at the next word. Shouted? Read it loud. Whispered? Read it softly.",
+            "say": "Here's the point. Find the little marks. The words inside are the line. Then look at the next word. Shouted? Say it loud. Whispered? Say it softly.",
             "subtitleJa": "ポイント。ちいさな しるしを さがそう。なかの ことばが セリフ。そのあと つぎの ことばを みて。shouted？ おおきな こえで。whispered？ ちいさな こえで。",
-            "subtitleEn": "Here's the point. Find the little marks. The words inside are the line. Then look at the next word. Shouted? Read it loud. Whispered? Read it softly.",
+            "subtitleEn": "Here's the point. Find the little marks. The words inside are the line. Then look at the next word. Shouted? Say it loud. Whispered? Say it softly.",
             "gesture": "nod",
             "slide": {
               "title": "Point",
@@ -13701,9 +13701,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! Whispered is quiet. Shouted is loud. Read them that way. You've got it!",
-            "subtitleJa": "こたえは B！ whispered は しずか。shouted は おおきな こえ。そう よもうね。わかったね！",
-            "subtitleEn": "It's B! Whispered is quiet. Shouted is loud. Read them that way. You've got it!",
+            "say": "It's B! Whispered is quiet. Shouted is loud. Say them that way. You've got it!",
+            "subtitleJa": "こたえは B！ whispered は しずか。shouted は おおきな こえ。そう いおうね。わかったね！",
+            "subtitleEn": "It's B! Whispered is quiet. Shouted is loud. Say them that way. You've got it!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -14596,12 +14596,12 @@
             {
               "partner": {
                 "en": "Now say \"Oh no!\" in surprise. A dragon is at the door!",
-                "ja": "こんどは びっくりした きもちで「どうしよう！」って いって。ドアの ところに ドラゴンが いるよ！"
+                "ja": "こんどは びっくりした きもちで「Oh no!」って いって。ドアの ところに ドラゴンが いるよ！"
               },
               "answers": [
                 {
                   "en": "Oh no! A dragon is at the door!",
-                  "ja": "どうしよう！ ドアの ところに ドラゴンが いる！",
+                  "ja": "ええっ！ ドアの ところに ドラゴンが いる！",
                   "reply": {
                     "en": "Ha ha! You sound so surprised!",
                     "ja": "あはは！ すごく びっくり してるみたい！"
@@ -14609,7 +14609,7 @@
                 },
                 {
                   "en": "Oh no! Run, run!",
-                  "ja": "どうしよう！ にげて、にげて！",
+                  "ja": "うわっ！ にげて、にげて！",
                   "reply": {
                     "en": "Ha ha! Same words, but so different!",
                     "ja": "あはは！ おなじ ことばなのに ぜんぜん ちがう！"
@@ -15031,7 +15031,7 @@
           },
           {
             "en": "The end. Did you like the story?",
-            "ja": "おしまい。おはなしは すきだった？"
+            "ja": "おしまい。おはなし、たのしかった？"
           }
         ],
         "testPoints": [
@@ -15142,7 +15142,7 @@
           {
             "speaker": "Riko",
             "en": "The end. Did you like the story?",
-            "ja": "おしまい。おはなしは すきだった？"
+            "ja": "おしまい。おはなし、たのしかった？"
           },
           {
             "speaker": "Kiko",
@@ -15151,8 +15151,8 @@
           }
         ],
         "aiTask": {
-          "goalJa": "リコに えほんを よみきかせよう。Once upon a time, there was ～. ではじめて、セリフを 1つ 入れて、The end. Did you like the story? で おわろう。じぶんで かんがえた おはなしでも OK",
-          "starterEn": "The little children are here! Can you read a story to them?",
+          "goalJa": "リコに おはなしを して あげよう。Once upon a time, there was ～. ではじめて、セリフを 1つ 入れて、The end. Did you like the story? で おわろう。じぶんで かんがえた おはなしでも OK",
+          "starterEn": "The little children are here! Can you tell them a story?",
           "targetExpressions": [
             "Once upon a time, there was ～.",
             "\"Hello,\" said ～.",
@@ -15164,8 +15164,8 @@
           "turns": [
             {
               "partner": {
-                "en": "The little children are here! Can you read a story to them?",
-                "ja": "ちいさい こたちが きたよ！ おはなしを よんで あげて くれる？"
+                "en": "The little children are here! Can you tell them a story?",
+                "ja": "ちいさい 子たちが きたよ！ おはなしを して あげて くれる？"
               },
               "answers": [
                 {
@@ -15325,9 +15325,9 @@
           {
             "kind": "goal",
             "lang": "en",
-            "say": "Today's goal. Read a picture book to little children. Start with magic words. Once upon a time, there was a little fox. And finish with, The end.",
-            "subtitleJa": "きょうの ゴール。ちいさい 子に えほんを よんで あげよう。まほうの ことばで はじめるよ。むかしむかし、ちいさな きつねが いました。そして「おしまい」で おわる。",
-            "subtitleEn": "Today's goal. Read a picture book to little children. Start with magic words. Once upon a time, there was a little fox. And finish with, The end.",
+            "say": "Today's goal. Tell a story to little children. Start with magic words. Once upon a time, there was a little fox. And finish with, The end.",
+            "subtitleJa": "きょうの ゴール。ちいさい 子に おはなしを して あげよう。まほうの ことばで はじめるよ。むかしむかし、ちいさな きつねが いました。そして「おしまい」で おわる。",
+            "subtitleEn": "Today's goal. Tell a story to little children. Start with magic words. Once upon a time, there was a little fox. And finish with, The end.",
             "gesture": "point",
             "slide": {
               "title": "Goal",
@@ -15438,7 +15438,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Here's the point. Change your voice for each character. And at the end, ask your listeners a question. Did you like the story?",
-            "subtitleJa": "ポイント。キャラクターごとに こえを かえよう。そして さいごに きいて いる ひとに しつもん。おはなしは すきだった？",
+            "subtitleJa": "ポイント。キャラクターごとに こえを かえよう。そして さいごに きいて いる ひとに しつもん。おはなし、たのしかった？",
             "subtitleEn": "Here's the point. Change your voice for each character. And at the end, ask your listeners a question. Did you like the story?",
             "gesture": "nod",
             "slide": {
@@ -15577,7 +15577,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "The end. Did you like the story?",
-            "subtitleJa": "おしまい。おはなしは すきだった？",
+            "subtitleJa": "おしまい。おはなし、たのしかった？",
             "subtitleEn": "The end. Did you like the story?",
             "gesture": "nod",
             "slide": {
@@ -15641,7 +15641,7 @@
             "kind": "wrap",
             "lang": "en",
             "say": "What great storytellers! You can start with Once upon a time, use voices for lines, and ask, Did you like the story? Next, go and talk with Riko! See you!",
-            "subtitleJa": "すてきな よみてさんたち！ once upon a time で はじめて、セリフで こえを かえて、「おはなしは すきだった？」と きけるね。このあと リコちゃんと おはなし してね！ バイバイ！",
+            "subtitleJa": "すてきな よみてさんたち！ once upon a time で はじめて、セリフで こえを かえて、「おはなし、たのしかった？」と きけるね。このあと リコちゃんと おはなし してね！ バイバイ！",
             "subtitleEn": "What great storytellers! You can start with Once upon a time, use voices for lines, and ask, Did you like the story? Next, go and talk with Riko! See you!",
             "gesture": "clap",
             "slide": {
@@ -16537,8 +16537,8 @@
             },
             {
               "partner": {
-                "en": "Riddle two! Kai had it in the storm. She wasn't scared. What's the second word?",
-                "ja": "なぞなぞ 2！ カイは あらしの なかで それを もって いた。こわがらなかったよ。2つめの ことばは なに？"
+                "en": "Riddle two! Kai had it in the storm. She was scared, but she was brave. What's the second word?",
+                "ja": "なぞなぞ 2！ カイは あらしの なかで それを もって いた。こわかったけど、ゆうかんだったよ。2つめの ことばは なに？"
               },
               "answers": [
                 {
@@ -16658,9 +16658,9 @@
           {
             "kind": "words",
             "lang": "en",
-            "say": "Riddle. A puzzle question. What has pages but isn't a tree? Hmm! Riddle!",
-            "subtitleJa": "riddle。なぞなぞ。ページが あるけど、きじゃ ない もの なーんだ？ うーん！ riddle！",
-            "subtitleEn": "Riddle. A puzzle question. What has pages but isn't a tree? Hmm! Riddle!",
+            "say": "Riddle. A puzzle question. What has many words but can't talk? Hmm! Riddle!",
+            "subtitleJa": "riddle。なぞなぞ。ことばが いっぱい あるのに、しゃべらない もの なーんだ？ うーん！ riddle！",
+            "subtitleEn": "Riddle. A puzzle question. What has many words but can't talk? Hmm! Riddle!",
             "gesture": "think",
             "slide": {
               "title": "Words",
@@ -16910,9 +16910,9 @@
           {
             "kind": "repeat",
             "lang": "en",
-            "say": "Your turn! What has pages but isn't a tree? Answer with a reason. I think the answer is... because...",
-            "subtitleJa": "あなたの ばん！ ページが あるけど きじゃ ない もの なーんだ？ りゆうも つけて こたえてね。こたえは … だと おもう、なぜなら …。",
-            "subtitleEn": "Your turn! What has pages but isn't a tree? Answer with a reason. I think the answer is... because...",
+            "say": "Your turn! What has many words but can't talk? Answer with a reason. I think the answer is... because...",
+            "subtitleJa": "あなたの ばん！ ことばが いっぱい あるのに しゃべらない もの なーんだ？ りゆうも つけて こたえてね。こたえは … だと おもう、なぜなら …。",
+            "subtitleEn": "Your turn! What has many words but can't talk? Answer with a reason. I think the answer is... because...",
             "gesture": "open_hands",
             "slide": {
               "title": "Say it!",
@@ -17013,8 +17013,8 @@
           "emoji": "💭"
         },
         {
-          "en": "Write the first sentence.",
-          "ja": "さいしょの 1ぶんを かいて。",
+          "en": "Draw the first scene in the air.",
+          "ja": "さいしょの ばめんを くうちゅうに かいて。",
           "action": "ゆびで かく まね",
           "emoji": "📝"
         },
@@ -17025,9 +17025,9 @@
           "emoji": "🎨"
         },
         {
-          "en": "Read your ending to a partner.",
-          "ja": "ペアの 人に おわりかたを よんで。",
-          "action": "かみを もって よむ",
+          "en": "Tell your ending to a partner.",
+          "ja": "ペアの 人に おわりかたを はなして。",
+          "action": "となりの 人に むかって はなす",
           "emoji": "🗣️"
         }
       ],
@@ -17263,8 +17263,8 @@
             }
           ],
           "closing": {
-            "en": "Let's write our endings in a book!",
-            "ja": "みんなの おわりかたを ほんに かこう！"
+            "en": "Let's share our endings with everyone!",
+            "ja": "じぶんたちの おわりかたを みんなに はなそう！"
           }
         }
       },
@@ -17464,15 +17464,15 @@
           {
             "kind": "tpr",
             "lang": "en",
-            "say": "Let's move! Close your eyes and imagine. Where is Sparky now? Open your eyes. Write the first sentence with your finger.",
-            "subtitleJa": "からだを うごかそう！ めを とじて そうぞうして。スパーキーは いま どこ？ めを あけて。ゆびで さいしょの 1ぶんを かいて。",
-            "subtitleEn": "Let's move! Close your eyes and imagine. Where is Sparky now? Open your eyes. Write the first sentence with your finger.",
+            "say": "Let's move! Close your eyes and imagine. Where is Sparky now? Open your eyes. Draw the first scene in the air.",
+            "subtitleJa": "からだを うごかそう！ めを とじて そうぞうして。スパーキーは いま どこ？ めを あけて。さいしょの ばめんを くうちゅうに かいて。",
+            "subtitleEn": "Let's move! Close your eyes and imagine. Where is Sparky now? Open your eyes. Draw the first scene in the air.",
             "gesture": "mime",
             "slide": {
               "title": "Let's move!",
               "items": [
                 "Close your eyes and imagine.",
-                "Write the first sentence."
+                "Draw the first scene in the air."
               ],
               "emoji": "💭"
             },
@@ -17481,15 +17481,15 @@
           {
             "kind": "tpr",
             "lang": "en",
-            "say": "Draw a picture for your ending. Big and colorful! Now read your ending to a partner.",
-            "subtitleJa": "じぶんの おわりかたの えを かいて。おおきく カラフルに！ こんどは ペアの ひとに おわりかたを よんで。",
-            "subtitleEn": "Draw a picture for your ending. Big and colorful! Now read your ending to a partner.",
+            "say": "Draw a picture for your ending. Big and colorful! Now tell your ending to a partner.",
+            "subtitleJa": "じぶんの おわりかたの えを かいて。おおきく カラフルに！ こんどは ペアの ひとに おわりかたを はなして。",
+            "subtitleEn": "Draw a picture for your ending. Big and colorful! Now tell your ending to a partner.",
             "gesture": "mime",
             "slide": {
               "title": "Let's move!",
               "items": [
                 "Draw a picture for your ending.",
-                "Read your ending to a partner."
+                "Tell your ending to a partner."
               ],
               "emoji": "🎨"
             },
@@ -17498,14 +17498,14 @@
           {
             "kind": "tpr",
             "lang": "en",
-            "say": "Speed challenge! Write the first sentence! Close your eyes and imagine! Draw a picture for your ending!",
-            "subtitleJa": "スピード チャレンジ！ さいしょの 1ぶんを かいて！ めを とじて そうぞうして！ おわりかたの えを かいて！",
-            "subtitleEn": "Speed challenge! Write the first sentence! Close your eyes and imagine! Draw a picture for your ending!",
+            "say": "Speed challenge! Draw the first scene in the air! Close your eyes and imagine! Draw a picture for your ending!",
+            "subtitleJa": "スピード チャレンジ！ さいしょの ばめんを くうちゅうに かいて！ めを とじて そうぞうして！ おわりかたの えを かいて！",
+            "subtitleEn": "Speed challenge! Draw the first scene in the air! Close your eyes and imagine! Draw a picture for your ending!",
             "gesture": "mime",
             "slide": {
               "title": "Speed challenge",
               "items": [
-                "Write the first sentence.",
+                "Draw the first scene in the air.",
                 "Close your eyes and imagine.",
                 "Draw a picture for your ending."
               ],
@@ -17679,9 +17679,9 @@
           "emoji": "📌"
         },
         {
-          "en": "Read a friend's card.",
-          "ja": "ともだちの カードを よんで。",
-          "action": "かおを ちかづけて よむ",
+          "en": "Look at a friend's card.",
+          "ja": "ともだちの カードを みて。",
+          "action": "かおを ちかづけて みる",
           "emoji": "👓"
         }
       ],
@@ -17918,10 +17918,10 @@
                 },
                 {
                   "en": "You should read it because the ending is happy.",
-                  "ja": "おわりかたが しあわせ だから よんで みてね。",
+                  "ja": "さいごが ハッピーエンド だから よんで みてね。",
                   "reply": {
                     "en": "I love happy endings!",
-                    "ja": "しあわせな おわりかた、だいすき！"
+                    "ja": "ハッピーエンド、だいすき！"
                   }
                 },
                 {
@@ -18158,15 +18158,15 @@
           {
             "kind": "tpr",
             "lang": "en",
-            "say": "Put the card on the board. Press, press! Now read a friend's card.",
-            "subtitleJa": "カードを けいじばんに はって。ぎゅっ、ぎゅっ！ こんどは ともだちの カードを よんで。",
-            "subtitleEn": "Put the card on the board. Press, press! Now read a friend's card.",
+            "say": "Put the card on the board. Press, press! Now look at a friend's card.",
+            "subtitleJa": "カードを けいじばんに はって。ぎゅっ、ぎゅっ！ こんどは ともだちの カードを みて。",
+            "subtitleEn": "Put the card on the board. Press, press! Now look at a friend's card.",
             "gesture": "mime",
             "slide": {
               "title": "Let's move!",
               "items": [
                 "Put the card on the board.",
-                "Read a friend's card."
+                "Look at a friend's card."
               ],
               "emoji": "📌"
             },
@@ -18175,15 +18175,15 @@
           {
             "kind": "tpr",
             "lang": "en",
-            "say": "Speed challenge! Draw stars for your rating! Read a friend's card! Write the title in big letters! Put the card on the board!",
-            "subtitleJa": "スピード チャレンジ！ ほしで ひょうか！ ともだちの カードを よんで！ タイトルを おおきく かいて！ カードを はって！",
-            "subtitleEn": "Speed challenge! Draw stars for your rating! Read a friend's card! Write the title in big letters! Put the card on the board!",
+            "say": "Speed challenge! Draw stars for your rating! Look at a friend's card! Write the title in big letters! Put the card on the board!",
+            "subtitleJa": "スピード チャレンジ！ ほしで ひょうか！ ともだちの カードを みて！ タイトルを おおきく かいて！ カードを はって！",
+            "subtitleEn": "Speed challenge! Draw stars for your rating! Look at a friend's card! Write the title in big letters! Put the card on the board!",
             "gesture": "mime",
             "slide": {
               "title": "Speed challenge",
               "items": [
                 "Draw stars for your rating.",
-                "Read a friend's card.",
+                "Look at a friend's card.",
                 "Write the title in big letters.",
                 "Put the card on the board."
               ],
@@ -18534,7 +18534,7 @@
                   "ja": "さいごに、エンバーが ルルを いえに つれて かえったの。",
                   "reply": {
                     "en": "On his back! So cute!",
-                    "ja": "せなかに のせてね！ かわいい！"
+                    "ja": "せなかに のせて かえったんだよね！ かわいい！"
                   }
                 }
               ]
@@ -18742,9 +18742,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Riko says, At the end, Ember and Lulu became friends. Birimo says, I was scared of the secret room, so I held Ms. Emma's hand! Ha ha. And when the bell rang, the door opened!",
-            "subtitleJa": "リコちゃん「おわりに、エンバーと ルルは ともだちに なったね。」 ビリモ「ひみつの へやが こわかったから、エマ先生の てを にぎって いたんだ！」 ふふ。それに ベルが なった とき、ドアが ひらいたのよね！",
-            "subtitleEn": "Riko says, At the end, Ember and Lulu became friends. Birimo says, I was scared of the secret room, so I held Ms. Emma's hand! Ha ha. And when the bell rang, the door opened!",
+            "say": "Riko says, At the end, Ember and Lulu became friends. Birimo says, I was scared of the secret room, so I held Ms. Emma's hand! I say, Ha ha. And when the bell rang, the door opened!",
+            "subtitleJa": "リコちゃん「おわりに、エンバーと ルルは ともだちに なったね。」 ビリモ「ひみつの へやが こわかったから、エマ先生の てを にぎって いたんだ！」 わたし「ふふ。それに ベルが なった とき、ドアが ひらいたのよね！」",
+            "subtitleEn": "Riko says, At the end, Ember and Lulu became friends. Birimo says, I was scared of the secret room, so I held Ms. Emma's hand! I say, Ha ha. And when the bell rang, the door opened!",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
