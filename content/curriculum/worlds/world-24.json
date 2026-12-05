@@ -79,7 +79,7 @@
           "Italy",
           "Mexico"
         ],
-        "tipJa": "英語の 地名は 1つの はくを つよく よむ。CAN・a・da（カナダ）、a・MER・i・ca（アメリカ）、IT・a・ly（イタリア）、MEX・i・co（メキシコ）。日本語の よみかたと つよい ところが ちがうので、大きい もじの ところを つよく ながく いおう。"
+        "tipJa": "えいごの 地名は 1つの はくを つよく よむ。CAN・a・da（カナダ）、a・MER・i・ca（アメリカ）、IT・a・ly（イタリア）、MEX・i・co（メキシコ）。日本語の よみかたと つよい ところが ちがうので、大きい もじの ところを つよく ながく いおう。"
       },
       "vocab": [
         {
@@ -730,7 +730,7 @@
           "Korea",
           "Okinawa"
         ],
-        "tipJa": "日本の 地名も 英語の なかでは 1つの はくを つよく よむ。o・SA・ka（おおさか）、hok・KAI・do（ほっかいどう）、o・ki・NA・wa（おきなわ）。ko・RE・a（かんこく）は まんなかの RE を「リー」と ながく。"
+        "tipJa": "日本や かんこくの 地名も えいごの なかでは 1つの はくを つよく よむ。o・SA・ka（おおさか）、hok・KAI・do（ほっかいどう）、o・ki・NA・wa（おきなわ）。ko・RE・a（かんこく）は まんなかの RE を「リー」と ながく。"
       },
       "vocab": [
         {
@@ -820,11 +820,11 @@
                   }
                 },
                 {
-                  "en": "Hi! I want to go to Moon Lake.",
-                  "ja": "こんにちは！ ムーン・レイクに いきたいです。",
+                  "en": "Hi! I want to go to Star Station.",
+                  "ja": "こんにちは！ スター・ステーションに いきたいです。",
                   "reply": {
-                    "en": "Moon Lake. Sure!",
-                    "ja": "ムーン・レイク ですね。わかりました！"
+                    "en": "Star Station. Sure!",
+                    "ja": "スター・ステーション ですね。わかりました！"
                   }
                 }
               ]
@@ -1110,9 +1110,9 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Sound time! Japanese places in English. One part is strong. O, SA, ka. Hok, KAI, do. Ko, RE, a, with a long REE. O, ki, NA, wa.",
-            "subtitleJa": "おとの じかん！ えいごで いう にほんの ばしょ。1つの ところが つよい。o・SA・ka。hok・KAI・do。ko・RE・a、RE は ながく「リー」。o・ki・NA・wa。",
-            "subtitleEn": "Sound time! Japanese places in English. One part is strong. O, SA, ka. Hok, KAI, do. Ko, RE, a, with a long REE. O, ki, NA, wa.",
+            "say": "Sound time! Places in Japan and Korea, in English. One part is strong. O, SA, ka. Hok, KAI, do. Ko, RE, a, with a long REE. O, ki, NA, wa.",
+            "subtitleJa": "おとの じかん！ えいごで いう にほんと かんこくの ばしょ。1つの ところが つよい。o・SA・ka。hok・KAI・do。ko・RE・a、RE は ながく「リー」。o・ki・NA・wa。",
+            "subtitleEn": "Sound time! Places in Japan and Korea, in English. One part is strong. O, SA, ka. Hok, KAI, do. Ko, RE, a, with a long REE. O, ki, NA, wa.",
             "gesture": "point",
             "slide": {
               "title": "Sounds",
@@ -3283,7 +3283,7 @@
       "titleJa": "にじいろの れっしゃを みた ことが ある？",
       "school": {
         "grade": "中3",
-        "topic": "Have you ever seen a rainbow train?：しゃないで、にじいろの れっしゃの はなしを する（現在完了・けいけんの はじまり）",
+        "topic": "Have you ever seen a rainbow train?：しゃないで、にじいろの れっしゃの はなしを する（「〜した ことが ある」の いいかたの はじまり）",
         "grammar": "Have you ever seen ～? ― Yes, I have. / No, I haven't.",
         "expressions": [
           {
@@ -3370,7 +3370,7 @@
         },
         {
           "en": "luck",
-          "ja": "うん",
+          "ja": "うん（ラッキー）",
           "emoji": "🍀",
           "abstract": true
         }
@@ -3465,8 +3465,8 @@
                   "en": "Yes, I have. I saw it ten years ago.",
                   "ja": "うん、あるよ。10ねん まえに みたの。",
                   "reply": {
-                    "en": "Ten years ago? You were a baby then!",
-                    "ja": "10ねん まえ？ その ころは あかちゃん だよね！"
+                    "en": "Ten years ago? Wow, that's a long time ago!",
+                    "ja": "10ねん まえ？ わあ、ずっと まえ だね！"
                   }
                 }
               ]
@@ -4055,7 +4055,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ハルが Whenの やくを するよ。ハルに いった ことの ある ばしょを はなそう。I've been to ～. と いって、When did you go? / How was it? に こたえよう。じぶんからも 1つ しつもんしよう",
+          "goalJa": "ハルと おはなし するよ。ハルに いった ことの ある ばしょを はなそう。I've been to ～. と いって、When did you go? / How was it? に こたえよう。じぶんからも 1つ しつもんしよう",
           "starterEn": "Have you ever been to Hokkaido? I haven't!",
           "targetExpressions": [
             "I've been to Hokkaido.",
@@ -4633,7 +4633,7 @@
           "forgotten",
           "hidden"
         ],
-        "tipJa": "まんなかの ぼいんが みじかい おとの ときは、もじを かさねて en。write → wrote → written（t を 2つ）、ride → rode → ridden（d を 2つ）、forget → forgot → forgotten、hide → hid → hidden。"
+        "tipJa": "まんなかの おとが みじかい ときは、もじを かさねて en。write → wrote → written（t を 2つ）、ride → rode → ridden（d を 2つ）、forget → forgot → forgotten、hide → hid → hidden。"
       },
       "vocab": [
         {
@@ -5018,7 +5018,7 @@
             "kind": "phonics",
             "lang": "en",
             "say": "Sound time! Short vowel? Double the letter, then add en. Write, written, two t's. Ride, ridden, two d's. Forget, forgotten. Hide, hidden.",
-            "subtitleJa": "おとの じかん！ みじかい ぼいんの ときは、もじを かさねて en。write、written、t が 2つ。ride、ridden、d が 2つ。forget、forgotten。hide、hidden。",
+            "subtitleJa": "おとの じかん！ まんなかの おとが みじかい ときは、もじを かさねて en。write、written、t が 2つ。ride、ridden、d が 2つ。forget、forgotten。hide、hidden。",
             "subtitleEn": "Sound time! Short vowel? Double the letter, then add en. Write, written, two t's. Ride, ridden, two d's. Forget, forgotten. Hide, hidden.",
             "gesture": "point",
             "slide": {
@@ -5935,7 +5935,7 @@
           "written",
           "flown"
         ],
-        "tipJa": "過去分詞の まとめ: see → saw → seen、go → went → gone、eat → ate → eaten、write → wrote → written（t を 2つ）、fly → flew → flown。have の あとは いつも 3つめの かたち！"
+        "tipJa": "3つめの かたちの まとめ: see → saw → seen、go → went → gone、eat → ate → eaten、write → wrote → written（t を 2つ）、fly → flew → flown。have の あとは いつも 3つめの かたち！"
       },
       "vocab": [
         {
@@ -6963,7 +6963,7 @@
             "kind": "phonics",
             "lang": "en",
             "say": "Sound time! Have gets short. I have, I've. You have, you've. We have, we've. They have, they've. The mark shows letters went away.",
-            "subtitleJa": "おとの じかん！ have は みじかく なるよ。I have は I've。you have は you've。we have は we've。they have は they've。しるしは もじが きえた めじるしだよ。",
+            "subtitleJa": "おとの じかん！ have は みじかく なるよ。I have は I've。you have は you've。we have は we've。they have は they've。' の しるしは、もじが きえた ところに つくよ。",
             "subtitleEn": "Sound time! Have gets short. I have, I've. You have, you've. We have, we've. They have, they've. The mark shows letters went away.",
             "gesture": "point",
             "slide": {
@@ -7457,7 +7457,7 @@
             "kind": "greet",
             "lang": "en",
             "say": "Hello, travelers! Haru just bought snacks for everyone. Yum! But... huh? Where's our train?",
-            "subtitleJa": "こんにちは、たびびとの みんな！ ハルくんが みんなの おやつを かって きたよ。おいしそう！ でも… あれ？ ぼくたちの れっしゃは どこ？",
+            "subtitleJa": "こんにちは、たびびとの みんな！ ハルくんが みんなの おやつを かって きたよ。おいしそう！ でも… あれ？ わたしたちの れっしゃは どこ？",
             "subtitleEn": "Hello, travelers! Haru just bought snacks for everyone. Yum! But... huh? Where's our train?",
             "gesture": "wave",
             "slide": {
@@ -8515,7 +8515,7 @@
           "she's",
           "it's"
         ],
-        "tipJa": "短縮形の まとめ: we have → we've、has not → hasn't、she has → she's、it has → it's。' は きえた もじの ばしょに おく。it's（it has / it is）と its（その）は ちがう ことばだよ。"
+        "tipJa": "みじかく した かたちの まとめ: we have → we've、has not → hasn't、she has → she's、it has → it's。' は きえた もじの ばしょに おく。it's（it has / it is）と its（その）は ちがう ことばだよ。"
       },
       "vocab": [
         {
@@ -9161,7 +9161,7 @@
           "it's",
           "taken"
         ],
-        "tipJa": "短縮形の まとめ: I have → I've、have not → haven't、who has → who's、it has → it's。それに take → took → taken。I've taken ～ / Who's taken ～? の ように つかうよ。"
+        "tipJa": "みじかく した かたちの まとめ: I have → I've、have not → haven't、who has → who's、it has → it's。それに take → took → taken。I've taken ～ / Who's taken ～? の ように つかうよ。"
       },
       "vocab": [
         {
@@ -9218,7 +9218,7 @@
           {
             "speaker": "Haru",
             "en": "Don't worry. I'll help you. Let's ask the station staff together.",
-            "ja": "しんぱい しないで。てつだいます。いっしょに えきいんさんに きこう。"
+            "ja": "しんぱい しないで。てつだうよ。いっしょに えきいんさんに きこう。"
           },
           {
             "speaker": "Kiko",
@@ -9520,7 +9520,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Birimo says, I've lost my ticket, and my train leaves soon! Haru says, Don't worry. I'll help you. Let's ask the station staff together.",
-            "subtitleJa": "ビリモ「きっぷを なくして しまって、れっしゃが もうすぐ でるんです！」 ハルくん「しんぱい しないで。てつだいます。いっしょに えきいんさんに きこう。」",
+            "subtitleJa": "ビリモ「きっぷを なくして しまって、れっしゃが もうすぐ でるんです！」 ハルくん「しんぱい しないで。てつだうよ。いっしょに えきいんさんに きこう。」",
             "subtitleEn": "Birimo says, I've lost my ticket, and my train leaves soon! Haru says, Don't worry. I'll help you. Let's ask the station staff together.",
             "gesture": "open_hands",
             "slide": {
@@ -11854,10 +11854,10 @@
                 },
                 {
                   "en": "Yes. I'll have the cloud curry, please.",
-                  "ja": "はい。くもカレーを ください。",
+                  "ja": "はい。クラウドカレーを ください。",
                   "reply": {
                     "en": "The cloud curry. Sure!",
-                    "ja": "くもカレー ですね。かしこまりました！"
+                    "ja": "クラウドカレー ですね。かしこまりました！"
                   }
                 }
               ]
@@ -13255,8 +13255,8 @@
                   }
                 },
                 {
-                  "en": "About thirty minutes by bus, I think.",
-                  "ja": "バスで だいたい 30ぷん だと おもう。",
+                  "en": "About thirty minutes by subway, I think.",
+                  "ja": "ちかてつで だいたい 30ぷん だと おもう。",
                   "reply": {
                     "en": "Only thirty minutes! That's short!",
                     "ja": "たった 30ぷん！ みじかいね！"
@@ -13272,7 +13272,7 @@
               "answers": [
                 {
                   "en": "How long does it take to the Ice Palace?",
-                  "ja": "アイス・パレスまで どのくらい かかる？",
+                  "ja": "こおりの きゅうでんまで どのくらい かかる？",
                   "reply": {
                     "en": "From Crystal City, it takes ten minutes on foot!",
                     "ja": "クリスタル・シティから あるいて 10ぷん だよ！"
@@ -14055,9 +14055,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "I say, You're on the top bunk, Kiko. A bunk is a bed on top of another bed. Birimo asks, Where do I sleep? The bed next to mine, Birimo.",
-            "subtitleJa": "わたし「キコは 2だんベッドの うえよ。」 bunk は ベッドの うえに ベッドが ある もの。ビリモ「ぼくは どこで ねるの？」 「わたしの となりの ベッドよ、ビリモ。」",
-            "subtitleEn": "I say, You're on the top bunk, Kiko. A bunk is a bed on top of another bed. Birimo asks, Where do I sleep? The bed next to mine, Birimo.",
+            "say": "I say, You're on the top bunk, Kiko. A bunk is a bed on top of another bed. Birimo asks, Where do I sleep? I say, The bed next to mine, Birimo.",
+            "subtitleJa": "わたし「キコは 2だんベッドの うえよ。」 bunk は ベッドの うえに ベッドが ある もの。ビリモ「ぼくは どこで ねるの？」 わたし「わたしの となりの ベッドよ、ビリモ。」",
+            "subtitleEn": "I say, You're on the top bunk, Kiko. A bunk is a bed on top of another bed. Birimo asks, Where do I sleep? I say, The bed next to mine, Birimo.",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
@@ -15146,10 +15146,10 @@
                 },
                 {
                   "en": "I want to go to the Ice Palace the most.",
-                  "ja": "アイス・パレスに いちばん いきたい。",
+                  "ja": "こおりの きゅうでんに いちばん いきたい。",
                   "reply": {
                     "en": "The Ice Palace! Good choice!",
-                    "ja": "アイス・パレス！ いいね！"
+                    "ja": "こおりの きゅうでん！ いいね！"
                   }
                 }
               ]
@@ -15746,7 +15746,7 @@
                   "ja": "まず、れっしゃに のります。20ぷん かかります。",
                   "reply": {
                     "en": "OK! A short ride!",
-                    "ja": "うん！ みじかい のりもの だね！"
+                    "ja": "うん！ すぐ つくね！"
                   }
                 },
                 {
@@ -15754,7 +15754,7 @@
                   "ja": "まず、ちかてつに のります。10ぷん かかります。",
                   "reply": {
                     "en": "OK! A short ride!",
-                    "ja": "うん！ みじかい のりもの だね！"
+                    "ja": "うん！ すぐ つくね！"
                   }
                 }
               ]
@@ -15767,10 +15767,10 @@
               "answers": [
                 {
                   "en": "Then, we'll visit the Ice Palace.",
-                  "ja": "それから、アイス・パレスに いきます。",
+                  "ja": "それから、こおりの きゅうでんに いきます。",
                   "reply": {
                     "en": "The Ice Palace! Bring a warm jacket!",
-                    "ja": "アイス・パレス！ あたたかい ジャケットを もって いってね！"
+                    "ja": "こおりの きゅうでん！ あたたかい ジャケットを もって いってね！"
                   }
                 },
                 {
@@ -16475,10 +16475,10 @@
                 },
                 {
                   "en": "Today, I visited the Ice Palace.",
-                  "ja": "きょうは アイス・パレスに いきました。",
+                  "ja": "きょうは こおりの きゅうでんに いきました。",
                   "reply": {
                     "en": "The Ice Palace! Cool!",
-                    "ja": "アイス・パレス！ いいね！"
+                    "ja": "こおりの きゅうでん！ いいね！"
                   }
                 }
               ]
@@ -16574,9 +16574,9 @@
           {
             "kind": "goal",
             "lang": "en",
-            "say": "Today's goal. Write a travel blog. Day 1: I've arrived at Star Station! Today, I visited the Crystal Museum. And learn how to stay safe online.",
-            "subtitleJa": "きょうの ゴール。たびの ブログを かこう。「1にちめ：スター・ステーションに ついたよ！ きょうは クリスタル ミュージアムに いったよ。」 それから ネットで あんぜんに すごす ほうほうも まなぼう。",
-            "subtitleEn": "Today's goal. Write a travel blog. Day 1: I've arrived at Star Station! Today, I visited the Crystal Museum. And learn how to stay safe online.",
+            "say": "Today's goal. Tell about your trip like a travel blog. Day 1: I've arrived at Star Station! Today, I visited the Crystal Museum. And learn how to stay safe online.",
+            "subtitleJa": "きょうの ゴール。たびの ブログみたいに たびの ことを はなそう。「1にちめ：スター・ステーションに ついたよ！ きょうは クリスタル ミュージアムに いったよ。」 それから ネットで あんぜんに すごす ほうほうも まなぼう。",
+            "subtitleEn": "Today's goal. Tell about your trip like a travel blog. Day 1: I've arrived at Star Station! Today, I visited the Crystal Museum. And learn how to stay safe online.",
             "gesture": "point",
             "slide": {
               "title": "Goal",
@@ -16895,9 +16895,9 @@
           {
             "kind": "wrap",
             "lang": "en",
-            "say": "Great blogging! You can write a travel blog with I've arrived and I visited. And you know how to stay safe online. Next, go and talk with Birimo! See you!",
-            "subtitleJa": "すてきな ブログだったね！ I've arrived や I visited で たびの ブログが かけるね。ネットで あんぜんに すごす ほうほうも わかったね。このあと ビリモと おはなし してね！ またね！",
-            "subtitleEn": "Great blogging! You can write a travel blog with I've arrived and I visited. And you know how to stay safe online. Next, go and talk with Birimo! See you!",
+            "say": "Great blogging! You can tell about your trip with I've arrived and I visited. And you know how to stay safe online. Next, go and talk with Birimo! See you!",
+            "subtitleJa": "すてきな ブログだったね！ I've arrived や I visited で たびの ことを はなせるね。ネットで あんぜんに すごす ほうほうも わかったね。このあと ビリモと おはなし してね！ またね！",
+            "subtitleEn": "Great blogging! You can tell about your trip with I've arrived and I visited. And you know how to stay safe online. Next, go and talk with Birimo! See you!",
             "gesture": "clap",
             "slide": {
               "title": "Today's wrap-up",
@@ -17101,16 +17101,16 @@
                   "en": "Yes! I'll buy this for my sister.",
                   "ja": "はい！ これを いもうとに かいます。",
                   "reply": {
-                    "en": "Great choice! It's 500 yen.",
-                    "ja": "いい えらびかた ですね！ 500えん です。"
+                    "en": "Great choice! It's three coins.",
+                    "ja": "いい えらびかた ですね！ コイン 3まい です。"
                   }
                 },
                 {
                   "en": "Yes, it's cute! I'll buy this for my brother.",
                   "ja": "はい、かわいい！ これを おとうとに かいます。",
                   "reply": {
-                    "en": "Great choice! It's 500 yen.",
-                    "ja": "いい えらびかた ですね！ 500えん です。"
+                    "en": "Great choice! It's three coins.",
+                    "ja": "いい えらびかた ですね！ コイン 3まい です。"
                   }
                 }
               ]
@@ -17133,8 +17133,8 @@
                   "en": "Yes. Do you have cloud cookies?",
                   "ja": "はい。くもクッキーは ありますか？",
                   "reply": {
-                    "en": "Yes! They're 800 yen.",
-                    "ja": "はい！ 800えん です。"
+                    "en": "Yes! They're five coins.",
+                    "ja": "はい！ コイン 5まい です。"
                   }
                 }
               ]
@@ -17836,16 +17836,16 @@
                   "en": "Which country do you want to visit someday?",
                   "ja": "いつか どの くにに いって みたい ですか？",
                   "reply": {
-                    "en": "I want to visit Canada! I've never been there.",
-                    "ja": "カナダに いって みたい です！ いった ことが ないので。"
+                    "en": "I want to visit Argentina! I've never been there.",
+                    "ja": "アルゼンチンに いって みたい です！ いった ことが ないので。"
                   }
                 },
                 {
                   "en": "How about you? Which country do you want to go to?",
                   "ja": "あなたは？ どの くにに いきたい ですか？",
                   "reply": {
-                    "en": "Canada! I want to see the mountains there.",
-                    "ja": "カナダ！ そこの やまを みたい です。"
+                    "en": "Argentina! I want to see the mountains there.",
+                    "ja": "アルゼンチン！ そこの やまを みたい です。"
                   }
                 }
               ]
@@ -17999,9 +17999,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Here's the point. I went to Canada last year tells when. I've been to Canada means some time in my life.",
+            "say": "Here's the point. I went to Canada last year tells when. I've been to Canada means at some time in my life.",
             "subtitleJa": "ポイント。I went to Canada last year は「きょねん」と いつかを いうよ。I've been to Canada は「これまでの じんせいで いった ことが ある」だよ。",
-            "subtitleEn": "Here's the point. I went to Canada last year tells when. I've been to Canada means some time in my life.",
+            "subtitleEn": "Here's the point. I went to Canada last year tells when. I've been to Canada means at some time in my life.",
             "gesture": "nod",
             "slide": {
               "title": "Point",
@@ -18364,7 +18364,7 @@
           {
             "speaker": "Haru",
             "en": "Have you ever been to a cave of riddles? No? Me neither!",
-            "ja": "なぞなぞの どうくつに いった こと ある？ない？ぼくも ない！"
+            "ja": "なぞときの どうくつに いった こと ある？ない？ぼくも ない！"
           }
         ],
         "aiTask": {
@@ -18665,7 +18665,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Birimo says, Conductor Nimbus gave us a letter. And an old map! Riko says, There's a cave with a big question mark. Haru asks, Have you ever been to a cave of riddles? No? Me neither!",
-            "subtitleJa": "ビリモ「ニンバスしゃしょうが てがみを くれたよ。それに ふるい ちずも！」 リコちゃん「おおきな はてなマークの ついた どうくつが ある。」 ハルくん「なぞなぞの どうくつに いった こと ある？ ない？ ぼくも ない！」",
+            "subtitleJa": "ビリモ「ニンバスしゃしょうが てがみを くれたよ。それに ふるい ちずも！」 リコちゃん「おおきな はてなマークの ついた どうくつが ある。」 ハルくん「なぞときの どうくつに いった こと ある？ ない？ ぼくも ない！」",
             "subtitleEn": "Birimo says, Conductor Nimbus gave us a letter. And an old map! Riko says, There's a cave with a big question mark. Haru asks, Have you ever been to a cave of riddles? No? Me neither!",
             "gesture": "open_hands",
             "slide": {
@@ -19229,10 +19229,10 @@
                 },
                 {
                   "en": "It goes to the Cave of Riddles!",
-                  "ja": "なぞなぞの どうくつに つづいてる！",
+                  "ja": "なぞときの どうくつに つづいてる！",
                   "reply": {
                     "en": "The Cave of Riddles? Let's go!",
-                    "ja": "なぞなぞの どうくつ？ いこう！"
+                    "ja": "なぞときの どうくつ？ いこう！"
                   }
                 }
               ]
