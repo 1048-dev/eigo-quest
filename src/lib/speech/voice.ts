@@ -8,6 +8,17 @@
  */
 import { stripStressMarkup } from "@/lib/curriculum/stressMarkup";
 
+/**
+ * FINAL 2: ブラウザの 読み上げが つかえるか。speechSynthesis が あっても SpeechSynthesisUtterance が ない ブラウザが ある
+ * （WebKit の ビルドで「Can't find variable: SpeechSynthesisUtterance」の 例外 → 読み上げの あとの 処理が とまった）。
+ * つかえる ときは speechSynthesis を かえす。
+ */
+export function browserSynth(): SpeechSynthesis | null {
+  if (typeof window === "undefined" || !("speechSynthesis" in window) || !window.speechSynthesis) return null;
+  if (typeof (globalThis as { SpeechSynthesisUtterance?: unknown }).SpeechSynthesisUtterance !== "function") return null;
+  return window.speechSynthesis;
+}
+
 export const SPEECH_RATES = [0.85, 1, 1.15] as const;
 export type SpeechRate = (typeof SPEECH_RATES)[number];
 export const DEFAULT_SPEECH_RATE: SpeechRate = 1;

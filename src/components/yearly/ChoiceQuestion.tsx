@@ -7,24 +7,26 @@
  */
 import { useEffect, useRef, useState } from "react";
 import { YEARLY_RULES } from "@/lib/domain/config";
+import { browserSynth } from "@/lib/speech/voice";
 import type { ChoiceItem, ReadingPassage } from "@/lib/yearly/types";
 
 const NUM = ["1", "2", "3", "4"];
 
 function say(text: string, pitch = 1, rate = 0.9): Promise<void> {
   return new Promise((resolve) => {
-    if (typeof window === "undefined" || !("speechSynthesis" in window)) return resolve();
+    const synth = browserSynth();
+    if (!synth) return resolve();
     const u = new SpeechSynthesisUtterance(text);
     u.lang = "en-US";
     u.rate = rate;
     u.pitch = pitch;
-    const voices = window.speechSynthesis.getVoices();
+    const voices = synth.getVoices();
     u.voice = voices.find((v) => v.lang.startsWith("en") && /female|samantha|jenny|aria|zira/i.test(v.name)) ?? voices.find((v) => v.lang.startsWith("en")) ?? null;
     // onend が こない ブラウザが あるので、ことばの 数から 見つもった 時間で かならず おわる
     const guard = setTimeout(resolve, 2500 + text.split(/\s+/).length * 700);
     u.onend = () => { clearTimeout(guard); resolve(); };
     u.onerror = () => { clearTimeout(guard); resolve(); };
-    window.speechSynthesis.speak(u);
+    synth.speak(u);
   });
 }
 const pause = (ms: number) => new Promise((r) => setTimeout(r, ms));

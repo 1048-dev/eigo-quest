@@ -13,6 +13,7 @@
  */
 import { createHash, createHmac, randomBytes, timingSafeEqual } from "node:crypto";
 import { cookies } from "next/headers";
+import { cookieSecure } from "@/lib/cookieSecure";
 
 export const LINE_AUTHORIZE_URL = "https://access.line.me/oauth2/v2.1/authorize";
 export const LINE_TOKEN_URL = "https://api.line.me/oauth2/v2.1/token";
@@ -135,7 +136,7 @@ export function safeEqual(a: string | null | undefined, b: string | null | undef
 function oauthCookieOptions(maxAgeSec: number) {
   return {
     httpOnly: true,
-    secure: process.env.NODE_ENV === "production",
+    secure: cookieSecure(),
     // LINE の画面からのトップレベルの GET（リダイレクト）では Lax の cookie も送られる
     sameSite: "lax" as const,
     path: COOKIE_PATH,

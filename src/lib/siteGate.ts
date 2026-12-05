@@ -8,6 +8,8 @@
  *  - run16 B: /guide（ご利用ガイド。秘密を ふくまない 1 枚の HTML）も ゲートの 外。合い言葉の 画面から リンクする
  * middleware（Edge）でも Node でも 動くよう、Web Crypto（crypto.subtle）だけを 使う。合い言葉は ログに 出さない。
  */
+import { cookieSecure } from "./cookieSecure";
+
 export const GATE_COOKIE = "eq_site_gate";
 export const GATE_TTL_MS = 30 * 86_400_000; // 30日
 export const GATE_LOGIN_PATH = "/api/site-gate";
@@ -82,7 +84,7 @@ export async function verifyGateCookie(value: string | undefined | null, passwor
 export function gateCookieOptions(expiresAt: Date) {
   return {
     httpOnly: true,
-    secure: process.env.NODE_ENV === "production",
+    secure: cookieSecure(),
     sameSite: "lax" as const,
     path: "/",
     expires: expiresAt,

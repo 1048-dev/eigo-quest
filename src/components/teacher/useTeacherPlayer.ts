@@ -9,7 +9,7 @@
  */
 import { useCallback, useEffect, useRef, useState } from "react";
 import { PLAYER_SEGMENT_GAP_MS, playerPauseMs } from "@/lib/teacher/timing";
-import { loadSpeechRate, pickNaturalVoice, saveSpeechRate, type SpeechRate } from "@/lib/speech/voice";
+import { browserSynth, loadSpeechRate, pickNaturalVoice, saveSpeechRate, type SpeechRate } from "@/lib/speech/voice";
 import { visemeAt, type SpeechUnit, type TeacherTimeline, type TimelineSegment, type Viseme } from "@/lib/teacher/timeline";
 import { waitForGate } from "@/lib/teacher/speakGate";
 import { loadTtsManifest, playTtsUrl, prefetchTts, stopTtsAudio, ttsUrlFor, ttsUrlNow, unlockTtsAudio } from "@/lib/speech/ttsAudio";
@@ -64,7 +64,7 @@ interface MouthClock {
 }
 
 const now = () => (typeof performance !== "undefined" ? performance.now() : Date.now());
-const synthOf = () => (typeof window !== "undefined" && "speechSynthesis" in window ? window.speechSynthesis : null);
+const synthOf = browserSynth;
 
 /** その 言語で いちばん しぜんな 声（Natural / Neural / Online … ・女性を 優先）。run15 C */
 export function pickVoice(voices: SpeechSynthesisVoice[], lang: "en" | "ja"): SpeechSynthesisVoice | null {

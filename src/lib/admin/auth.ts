@@ -7,6 +7,7 @@
  * サイトの 合い言葉ゲートの 内側に ある（両方 必要）。
  */
 import { passwordMatches } from "@/lib/siteGate";
+import { cookieSecure } from "@/lib/cookieSecure";
 
 export const ADMIN_COOKIE = "eq_admin";
 export const ADMIN_TTL_MS = 12 * 3_600_000; // 12時間
@@ -55,7 +56,7 @@ export async function verifyAdminCookie(value: string | undefined | null, passwo
 export function adminCookieOptions(expiresAt: Date) {
   return {
     httpOnly: true,
-    secure: process.env.NODE_ENV === "production",
+    secure: cookieSecure(),
     sameSite: "strict" as const,
     path: "/",
     expires: expiresAt,

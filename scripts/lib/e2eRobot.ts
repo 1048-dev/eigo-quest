@@ -298,6 +298,12 @@ export async function playLesson(page: Page, lessonNo: number, kinds: string[], 
       let n = 0;
       let selfDone = 0;
       for (; n < 30; n++) {
+        // つぎの ことばの 部品が でる（「いってみる」→ マイクが ない ときは すぐ「いえたよ！」に かわる）まで まつ
+        if (opts.native) {
+          await page.locator('[data-testid="speak-self"]:visible, [data-testid="speak-next"]:visible, button:has-text("いってみる"):visible')
+            .or(page.getByText("🎤✨")).first().waitFor({ timeout: T }).catch(() => undefined);
+          await page.waitForTimeout(300);
+        }
         // FINAL 2: マイクが ない ブラウザ（Firefox など）は さいしょから「いえたよ！」。ほんものの マイクが きけない ときは
         // 3 回 ためして「つぎへ」（speak-next）。どちらも 子どもが すすめる ことを たしかめる
         if (await settleSpeakFallback(page)) { selfDone++; await btn(page, "つぎの ことば ▶").click(); continue; }

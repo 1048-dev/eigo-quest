@@ -4,13 +4,14 @@
  */
 import { cookies } from "next/headers";
 import { SESSION_TTL_MS } from "./session";
+import { cookieSecure } from "@/lib/cookieSecure";
 
 export const SESSION_COOKIE = "eq_session";
 
 export function sessionCookieOptions(expiresAt?: Date) {
   return {
     httpOnly: true,
-    secure: process.env.NODE_ENV === "production",
+    secure: cookieSecure(),
     sameSite: "lax" as const,
     path: "/",
     expires: expiresAt ?? new Date(Date.now() + SESSION_TTL_MS),

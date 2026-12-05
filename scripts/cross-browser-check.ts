@@ -270,8 +270,10 @@ async function runEngine(engine: EngineName, base: string, db: PrismaClient) {
         await tab.page.goto(`${base}/recap/1`, { waitUntil: "domcontentloaded" });
         const bar = tab.page.getByRole("progressbar", { name: "さいせいの すすみぐあい" });
         await bar.waitFor({ timeout: 45_000 });
+        // じどうで はじまる（0.7 秒あと）。はじまって いなければ ▶ を おす（はじまる ときと かさなって「とめる」を おさない ように まつ）
+        await tab.page.waitForTimeout(2500);
         const play = tab.page.getByRole("button", { name: "さいせい" });
-        if (await play.isVisible().catch(() => false)) await play.click();
+        if (await play.isVisible().catch(() => false)) { s.notes.push("じどうで はじまらず ▶ を おした"); await play.click(); }
         const v0 = Number((await bar.getAttribute("aria-valuenow")) ?? 0);
         await tab.page.waitForTimeout(12_000);
         const v1 = Number((await bar.getAttribute("aria-valuenow")) ?? 0);
@@ -287,9 +289,22 @@ async function runEngine(engine: EngineName, base: string, db: PrismaClient) {
         await seedProgress(db, tab.userId, 12);
         await tab.page.goto(`${base}/map`, { waitUntil: "domcontentloaded" });
         await tab.page.waitForLoadState("networkidle", { timeout: 30_000 }).catch(() => undefined);
-        const links = await tab.page.locator('a[href^="/lesson/"]').count();
-        s.detail = `レッスンの リンク ${links}`;
-        if (links < 1) s.problems.push("マップに レッスンの リンクが ない");
+        const map = tab.page.getByRole("list", { name: "ぼうけんマップ" });
+        await map.waitFor({ timeout: 45_000 });
+        const labels = await map.getByRole("listitem").evaluateAll((els) => els.map((e) => e.getAttribute("aria-label") ?? ""));
+        const cleared = labels.filter((l) => /^レッスン\d+ CLEARED/.test(l)).length;
+        s.detail = `ステージ ${labels.length}・クリアずみ レッスン ${cleared}`;
+        if (labels.length < 5) s.problems.push(`マップの ステージが すくない（${labels.length}）`);
+        if (cleared < 12) s.problems.push(`クリアずみ レッスンが 12 より すくない（${cleared}）`);
+        // ステージを タップして ポップアップ（つぎの レッスンへの 入り口）が 出るか
+        const next = map.getByRole("listitem", { name: /^レッスン13 / });
+        if (await next.count()) {
+          await next.first().click();
+          const go = tab.page.getByRole("link", { name: /はじめる|スタート|Lesson 13|あそぶ/ }).or(tab.page.locator('a[href="/lesson/13"]')).first();
+          const shown = await go.waitFor({ timeout: 10_000 }).then(() => true).catch(() => false);
+          s.detail += shown ? "・L13 を タップ → 入り口 OK" : "";
+          if (!shown) s.problems.push("L13 を タップしても レッスンの 入り口が 出ない");
+        }
         return tab;
       });
     });
@@ -385,6 +400,8 @@ function render(base: string): string {
 async function main() {
   let stopRef: (() => Promise<void>) | null = null;
   installDeadline(TIMEOUT_SEC, () => { void stopRef?.(); });
+  // WebKit は http の localhost に Secure の cookie を おくらない → この 確認の サーバーだけ Secure を はずす（src/lib/cookieSecure.ts）
+  process.env.EQ_INSECURE_COOKIES = "1";
   const srv = await ensureServer(3640, "cross-browser");
   stopRef = srv.stop;
   let code = 1;

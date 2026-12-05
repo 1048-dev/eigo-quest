@@ -11,6 +11,7 @@
  */
 import { cookies } from "next/headers";
 import { prisma } from "@/lib/db";
+import { cookieSecure } from "@/lib/cookieSecure";
 import { hashToken, isWellFormedToken, newToken } from "./session";
 import { newFriendCode } from "@/lib/services/parentService";
 
@@ -31,7 +32,7 @@ export interface TrialLearner {
 function cookieOptions(now: Date) {
   return {
     httpOnly: true,
-    secure: process.env.NODE_ENV === "production",
+    secure: cookieSecure(),
     sameSite: "lax" as const,
     path: "/",
     expires: new Date(now.getTime() + TRIAL_COOKIE_TTL_MS),

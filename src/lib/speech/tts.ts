@@ -6,7 +6,7 @@
  */
 import { estimateWordDurations, wordIndexAt, wordRanges } from "@/lib/library/words";
 import { itemSpeech } from "@/lib/teacher/listenFirst";
-import { cleanForSpeech, loadSpeechRate, pickNaturalVoice, speechLangOf, speechSentences } from "./voice";
+import { browserSynth, cleanForSpeech, loadSpeechRate, pickNaturalVoice, speechLangOf, speechSentences } from "./voice";
 import { playTtsUrl, stopTtsAudio, ttsManifestReady, ttsUrlFor, ttsUrlNow } from "./ttsAudio";
 import { speakTtsText } from "./ttsKey";
 
@@ -50,8 +50,8 @@ export function stopSpeech(): void {
 /** ブラウザの 読み上げ（run15 C） */
 function browserSpeak(text: string, rate: number, lang: "en-US" | "ja-JP"): Promise<void> {
   return new Promise((resolve) => {
-    if (typeof window === "undefined" || !("speechSynthesis" in window)) return resolve();
-    const synth = window.speechSynthesis;
+    const synth = browserSynth();
+    if (!synth) return resolve();
     const l = lang === "en-US" ? "en" : "ja";
     const parts = speechSentences(cleanForSpeech(text, l), l);
     if (parts.length === 0) return resolve();
@@ -126,7 +126,7 @@ export function speakTracked(text: string, rate: number, onWord: (index: number)
     timer = setTimeout(() => step(i + 1, endWhenDone), durations[i] ?? 300);
   };
 
-  const synth = typeof window !== "undefined" && "speechSynthesis" in window ? window.speechSynthesis : null;
+  const synth = browserSynth();
   if (!synth || ranges.length === 0) {
     step(0, true);
     if (ranges.length === 0) finish();
