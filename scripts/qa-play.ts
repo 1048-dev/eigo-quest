@@ -30,6 +30,7 @@ import { chromium, type Browser, type Page } from "playwright";
 import { FAKE_MEDIA, callLog, playLesson } from "./lib/e2eRobot";
 import { lessonOracle, playTestProd } from "./lib/prodRobot";
 import { argOf, ensureServer } from "./lib/checkServer";
+import { LAUNCH_OPTS } from "./lib/browserLaunch";
 import { isWin } from "./lib/checkKit";
 import { ASSESSMENTS, TOTAL_LESSONS, getAssessment, getLesson } from "../src/lib/curriculum";
 import { buildLessonFlow, type Question } from "../src/lib/curriculum/questions";
@@ -288,6 +289,19 @@ async function main() {
   if (ONLY !== "tests") for (const n of lessonTargets()) jobs.push({ target: `L${n}`, run: (b) => runLesson(b, server.base, db, n) });
   if (ONLY !== "lessons") for (const id of testTargets()) jobs.push({ target: id, run: (b) => runTest(b, server.base, db, id) });
   let stopped = false;
+  let crashStreak = 0;
+  const CRASH = /Target page, context or browser has been closed|browser has disconnected|Browser closed/;
+  const crashed = (r: Row, b: Browser) => !r.ok && (!b.isConnected() || r.problems.some((p) => CRASH.test(p)));
+  /** ふつうの chromium（scripts/lib/browserLaunch.ts。headless-shell は そとから とめられる）。立ちあがらなければ すこし まって やりなおす */
+  const launch = async (): Promise<Browser> => {
+    for (let i = 0; ; i++) {
+      try { return await chromium.launch(LAUNCH_OPTS); } catch (e) {
+        if (i >= 4) throw e;
+        console.log(`↻ ブラウザが 立ちあがらない（${(e as Error).message.slice(0, 80)}）→ ${10 * (i + 1)} 秒 まって やりなおす`);
+        await new Promise((res) => setTimeout(res, 10_000 * (i + 1)));
+      }
+    }
+  };
   const todo = jobs.filter((j) => !have.has(j.target));
   console.log(`▶ qa-play: ${todo.length} こ（ぜんぶで ${jobs.length}・ブラウザ ${WORKERS}）`);
   try {
@@ -298,16 +312,32 @@ async function main() {
       let browser: Browser | null = null;
       let used = 0;
       try {
-        while (next < todo.length) {
+        while (next < todo.length && !stopped) {
           if (MAX_MS && Date.now() - startedAt.getTime() > MAX_MS) { stopped = true; break; }
           const job = todo[next++];
           if (!browser || used >= 30 || !browser.isConnected()) {
             await browser?.close().catch(() => undefined);
-            browser = await chromium.launch();
+            browser = await launch();
             used = 0;
           }
           used++;
-          const r = await job.run(browser);
+          let r = await job.run(browser);
+          // ブラウザごと おちた（PC の メモリが たりない・そとから とめられた）→ アプリの 問題では ないので たてなおして やりなおす（2 回まで）
+          for (let k = 1; k <= 2 && crashed(r, browser); k++) {
+            console.log(`↻ ${job.target}: ブラウザが おちた ので たてなおして やりなおす（${k}）`);
+            await browser.close().catch(() => undefined);
+            await new Promise((res) => setTimeout(res, 5_000 * k));
+            browser = await launch();
+            used = 1;
+            r = await job.run(browser);
+          }
+          if (crashed(r, browser)) {
+            // それでも おちる: きろくに のこさない（--resume で やりなおす）。つづけて 10 こ おちたら PC が あぶないので とめる
+            if (++crashStreak >= 10) { stopped = true; console.log("⏸ ブラウザが つづけて おちる ので とめる（--resume で つづき）"); break; }
+            console.log(`… ${job.target}: ブラウザが おちて あそべない（あとで --resume）`);
+            continue;
+          }
+          crashStreak = 0;
           rows.push(r);
           done++;
           console.log(`${r.ok ? "✔" : "✖"} [${done}/${todo.length}] ${r.target}（${r.sec}s）${r.ok ? "" : `\n    ${r.problems.join("\n    ").slice(0, 800)}`}`);
@@ -318,8 +348,9 @@ async function main() {
       }
     }));
   } finally {
-    await db.$disconnect();
+    // さきに サーバーと DB を とめる（disconnect が ほかの レーンの とちゅうの 問い合わせで まつ ことが ある）
     await server.stop();
+    await Promise.race([db.$disconnect(), new Promise((res) => setTimeout(res, 10_000))]);
   }
   writeDoc(startedAt, (Date.now() - startedAt.getTime()) / 1000);
   const ng = rows.filter((r) => !r.ok);
