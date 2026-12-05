@@ -28,7 +28,7 @@ export const WORLD_12: LessonRolePlay[] = [
       ["Hello! I am a new student.", "こんにちは！ しんにゅうせい です。", "Perfect! They're smiling!", "かんぺき！ みんな にこにこ してるよ！"],
       ["Hi! I am in Class 1. Nice to meet you.", "やあ！ 1くみ です。よろしくね。", "Great! Everyone says hi!", "いいね！ みんな こんにちはって いってるよ！"],
     ]),
-  ], ["Junior high is going to be fun! Let's go in!", "ちゅうがっこう、たのしく なりそう！ なかに はいろう！"]),
+  ], ["This school looks fun! Let's go in!", "この がっこう、たのしそう！ なかに はいろう！"]),
 
   L(332, "kiko", [
     T("Look! This is Haru. He is my friend. Do you have a photo of your friend?", "みて！ これは ハル。わたしの ともだちよ。きみの ともだちの しゃしんは ある？", [
@@ -97,7 +97,7 @@ export const WORLD_12: LessonRolePlay[] = [
       ["He likes soccer.", "サッカーが すきだよ。", "Yes! He plays every day!", "そう！ まいにち してるの！"],
       ["He likes curry and rice!", "カレーライスが すきだよ！", "Ha ha! Yes, he eats a lot!", "あはは！ そう、たくさん たべるの！"],
     ]),
-    T("Our poster is almost done! Read it to me!", "ポスターが もうすぐ できるよ！ よんで きかせて！", [
+    T("Our poster is almost done! Tell me about your friend!", "ポスターが もうすぐ できるよ！ ともだちの こと、おしえて！", [
       ["This is my friend. She likes books.", "これは わたしの ともだち。ほんが すきなの。", "Perfect! Nice and clear!", "かんぺき！ はっきり いえたね！"],
       ["This is my friend. He can run fast.", "これは わたしの ともだち。はやく はしれるの。", "Great! Big voice!", "いいね！ おおきな こえ！"],
     ]),
@@ -110,7 +110,7 @@ export const WORLD_12: LessonRolePlay[] = [
     ]),
     T("Nice! What do you like?", "いいね！ なにが すき？", [
       ["I like books.", "ほんが すき。", "Me too! Let's read together!", "わたしも！ いっしょに よもう！"],
-      ["I like soccer.", "サッカーが すき。", "Cool! You can join a club!", "いいね！ ぶかつに はいれるね！"],
+      ["I like soccer.", "サッカーが すき。", "Cool! Let's play together!", "いいね！ いっしょに あそぼう！"],
       ["I like 〇〇.", "〇〇 が すき。", "Oh, nice!", "いいね！"],
     ]),
     T("What are you good at?", "なにが とくい？", [
@@ -153,7 +153,7 @@ export const WORLD_12: LessonRolePlay[] = [
 
   L(337, "haru", [
     T("This is the computer club! Can you use a computer?", "ここは コンピューターぶ！ コンピューターは つかえる？", [
-      ["Yes, I can. I can type my name.", "うん、つかえる。なまえを うてるよ。", "Wow! You're fast!", "すごい！ はやいね！"],
+      ["Yes, I can. I can type my name.", "うん、つかえる。なまえを うてるよ。", "Wow! Cool!", "すごい！ かっこいい！"],
       ["No, I can't. Can you help me?", "ううん、つかえない。てつだって くれる？", "Sure! Let's try together!", "いいよ！ いっしょに やろう！"],
     ]),
     T("Look! This robot can dance! Can you make a robot?", "みて！ この ロボット、おどれるよ！ ロボットは つくれる？", [
@@ -196,7 +196,7 @@ export const WORLD_12: LessonRolePlay[] = [
       ["I want to make a robot.", "ロボットを つくりたい。", "Cool! A dancing robot!", "かっこいい！ おどる ロボット！"],
       ["I want to make a rocket!", "ロケットを つくりたい！", "Wow! To the moon!", "わあ！ つきまで！"],
     ]),
-  ], ["Let's join a club together soon!", "もうすぐ いっしょに ぶかつに はいろうね！"]),
+  ], ["Let's try more clubs together!", "もっと いっしょに ぶかつを ためそうね！"]),
 
   L(339, "kiko", [
     T("Welcome to the art club! Do you like art?", "びじゅつぶへ ようこそ！ びじゅつは すき？", [
@@ -230,7 +230,7 @@ export const WORLD_12: LessonRolePlay[] = [
     ]),
     T("Can you run fast?", "はやく はしれる？", [
       ["Yes, I can! I can run very fast.", "うん、はしれる！ とても はやいよ。", "Wow! Faster than me!", "わあ！ ぼくより はやい！"],
-      ["No, I can't. But I can swim.", "ううん、はしれない。でも およげるよ。", "Swimming is great!", "すいえい、すごいね！"],
+      ["No, I can't. But I can swim.", "ううん、はやくは はしれない。でも およげるよ。", "Swimming is great!", "すいえい、すごいね！"],
     ]),
     T("Do you like tennis?", "テニスは すき？", [
       ["No, I don't. I like basketball.", "ううん、すきじゃない。バスケットボールが すき。", "Basketball is cool!", "バスケ、かっこいいね！"],
@@ -249,7 +249,7 @@ export const WORLD_12: LessonRolePlay[] = [
       ["I can run fast. I want to join the soccer club.", "はやく はしれる。サッカーぶに はいりたい。", "Perfect poster!", "かんぺきな ポスター！"],
       ["I can draw well. I want to join the art club.", "えが じょうず。びじゅつぶに はいりたい。", "Super! I love it!", "すごい！ だいすき！"],
     ]),
-  ], ["Good luck in your club! Let's have bread to celebrate!", "ぶかつ、がんばってね！ パンで おいわいしよう！"]),
+  ], ["Great choice! Let's have bread to celebrate!", "じょうずに えらべたね！ パンで おいわいしよう！"]),
 
   L(341, "haru", [
     T("Junior high kids are busy! What time do you get up?", "ちゅうがくせいは いそがしいんだ！ きみは なんじに おきる？", [
@@ -453,7 +453,7 @@ export const WORLD_12: LessonRolePlay[] = [
     ]),
     T("We had tug-of-war, too! Did you pull hard?", "つなひきも あったね！ つよく ひっぱった？", [
       ["Yes! We pulled very hard.", "うん！ すごく つよく ひっぱった。", "Me too! My hands hurt!", "ぼくも！ てが いたかった！"],
-      ["Yes! And our team won!", "うん！ それに ぼくたちの チームが かったよ！", "Yay! Great job, team!", "やった！ チーム、すごい！"],
+      ["Yes! And our team won!", "うん！ それに わたしたちの チームが かったよ！", "Yay! Great job, team!", "やった！ チーム、すごい！"],
     ]),
     T("How was the school festival?", "がくえんさいは どうだった？", [
       ["It was fun. We had a stage show.", "たのしかった。ステージショーが あったよ。", "Yes! I sang a song!", "そう！ ぼく、うたを うたったよ！"],
@@ -566,7 +566,7 @@ export const WORLD_12: LessonRolePlay[] = [
       ["I go by bus.", "バスで いくよ。", "Wow! A bus ride!", "わあ！ バスに のるんだね！"],
     ]),
     T("What food do you like? Why?", "どんな たべものが すき？ どうして？", [
-      ["I like curry because it's yummy.", "カレーが すき。おいしいから。", "Me too! Curry is the best!", "わたしも！ カレーは さいこう！"],
+      ["I like curry because it's yummy.", "カレーが すき。おいしいから。", "Me too! Curry is the best!", "ぼくも！ カレーは さいこう！"],
       ["I like apples because they're sweet.", "りんごが すき。あまいから。", "Yes! Sweet and crunchy!", "そう！ あまくて シャキシャキ！"],
     ]),
   ], ["Great answers! You know how to say why!", "いい こたえ！ りゆうを いうのが じょうずだね！"]),
@@ -577,8 +577,8 @@ export const WORLD_12: LessonRolePlay[] = [
       ["How was your year?", "ことしは どうだった？", "It was great! I read fifty books!", "すごく よかった！ ほんを 50さつ よんだの！"],
     ]),
     T("Now I'll ask you. Where do you want to go?", "こんどは わたしが きくね。どこに いきたい？", [
-      ["I want to go to Brazil. I can watch soccer there.", "ブラジルに いきたい。そこで サッカーが みられるから。", "Wow! Brazil loves soccer!", "わあ！ ブラジルは サッカーが だいすきな くにね！"],
-      ["I want to go to Hawaii. I can swim there.", "ハワイに いきたい。そこで およげるから。", "Nice! The sea is so blue there!", "いいね！ そこの うみは とても あおいの！"],
+      ["I want to go to Brazil. I can watch soccer there.", "ブラジルに いきたい。そこで サッカーが みられるよ。", "Wow! Brazil loves soccer!", "わあ！ ブラジルは サッカーが だいすきな くにね！"],
+      ["I want to go to Hawaii. I can swim there.", "ハワイに いきたい。そこで およげるよ。", "Nice! The sea is so blue there!", "いいね！ そこの うみは とても あおいの！"],
     ]),
     T("Egypt is my dream trip! Now you ask me!", "エジプトは わたしの ゆめの りょこう！ こんどは きみが きいてみて！", [
       ["Why do you want to go to Egypt?", "どうして エジプトに いきたいの？", "Because I want to see the pyramids!", "ピラミッドが みたいから！"],
@@ -648,7 +648,7 @@ export const WORLD_12: LessonRolePlay[] = [
   L(357, "haru", [
     T("Look at the big cake! What can you do now?", "おおきな ケーキを みて！ いまは なにが できる？", [
       ["I can speak English!", "えいごが はなせるよ！", "Yes! You're so good!", "そう！ とても じょうずだよ！"],
-      ["I can read English books.", "えいごの ほんが よめるよ。", "Wow! That's amazing!", "わあ！ すごいね！"],
+      ["I can sing English songs.", "えいごの うたが うたえるよ。", "Wow! That's amazing!", "わあ！ すごいね！"],
       ["I can 〇〇.", "〇〇 が できるよ。", "Oh, nice!", "いいね！"],
     ]),
     T("Now make a wish! What do you want to do?", "さあ、ねがいごとを しよう！ なにが したい？", [
@@ -664,7 +664,7 @@ export const WORLD_12: LessonRolePlay[] = [
       ["Ready! One, two, three!", "いいよ！ いち、にの、さん！", "Whoosh! We did it!", "フーッ！ できたね！"],
     ]),
     T("What do you want to try next year?", "らいねんは なにを やって みたい？", [
-      ["I want to join a club.", "ぶかつに はいりたい。", "Great! You can do it!", "いいね！ きみなら できるよ！"],
+      ["I want to join a club.", "クラブに はいりたい。", "Great! You can do it!", "いいね！ きみなら できるよ！"],
       ["I want to read a big English book.", "えいごの あつい ほんを よみたい。", "Wow! Good luck!", "わあ！ がんばってね！"],
       ["I want to 〇〇.", "〇〇 したい。", "Oh, nice!", "いいね！"],
     ]),
@@ -685,8 +685,8 @@ export const WORLD_12: LessonRolePlay[] = [
       ["It was so exciting!", "とても わくわく したよ！", "I can see that! You're smiling!", "わかる！ にこにこ してるもん！"],
     ]),
     T("Look at this photo! Now you ask me!", "この しゃしんを みて！ こんどは きみが きいてみて！", [
-      ["What's your best memory?", "いちばんの おもいでは なに？", "My best memory is the star festival!", "いちばんの おもいでは たなばた まつり！"],
-      ["Where did you go?", "どこに いったの？", "We went to the star festival. It was beautiful!", "たなばた まつりに いったの。きれい だったよ！"],
+      ["What's your best memory?", "いちばんの おもいでは なに？", "My best memory is the star festival!", "いちばんの おもいでは ほしまつり！"],
+      ["Where did you go?", "どこに いったの？", "We went to the star festival. It was beautiful!", "ほしまつりに いったの。きれい だったよ！"],
     ]),
     T("This was a wonderful year! How was your year?", "すばらしい 1ねん だった！ きみの 1ねんは どうだった？", [
       ["It was a great year!", "すてきな 1ねん だったよ！", "Yes! Thank you for everything!", "そう！ いろいろ ありがとう！"],
@@ -724,7 +724,7 @@ export const WORLD_12: LessonRolePlay[] = [
     ]),
     T("First, tell me! What can you do now?", "まず おしえて！ いまは なにが できる？", [
       ["I can speak English now!", "いまは えいごが はなせるよ！", "Yes! You're so good!", "そう！ とても じょうず！"],
-      ["I can read and write English words.", "えいごの ことばが よめるし かけるよ。", "Wow! That's amazing!", "わあ！ すごいね！"],
+      ["I can say lots of English words.", "えいごの ことばが たくさん いえるよ。", "Wow! That's amazing!", "わあ！ すごいね！"],
       ["I can 〇〇.", "〇〇 が できるよ。", "Oh, nice!", "いいね！"],
     ]),
     T("Wow! What's your best memory?", "わあ！ いちばんの おもいでは なに？", [
