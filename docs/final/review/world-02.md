@@ -104,3 +104,5 @@
 | 60 | `teacher.segments[10].slide.title` | スピード TPR | スピード チャレンジ | B: TPR |
 | 60 | `teacher.segments[11].slide.title` | スピード TPR | スピード チャレンジ | B: TPR |
 | 60 | `teacherScript` | Congratulations! ワールド2 さいごの レッスン！まずは スピード TPR。どんどん はやく なるよ。さいごは ビリモの ショーで、すきな もの・ほしい もの・おでかけを ぜんぶ はなそう！あしたは ボスせんだよ。 | Congratulations! ワールド2 さいごの レッスン！まずは スピード チャレンジ。どんどん はやく なるよ。さいごは ビリモの ショーで、すきな もの・ほしい もの・おでかけを ぜんぶ はなそう！あしたは ボスせんだよ。 | B: TPR |
+
+（あとで: L35 の スライドの 項目は check:data の きまり（スライドは school.grammar の まま）で もとに もどした。字幕の なおしは そのまま。）

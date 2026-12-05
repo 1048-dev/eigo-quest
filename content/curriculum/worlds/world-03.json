@@ -99,7 +99,7 @@
           "emoji": "🚩"
         }
       ],
-      "teacherScript": "Hello, everyone! ワールド3「せかいの港」へ ようこそ！ここからは 小学3年生の えいごの テーマだよ。きょうは せかいの いろいろな「こんにちは」を ならおう。さいごは「Nice to meet you.」で あいさつ！",
+      "teacherScript": "Hello, everyone! ワールド3「せかいの みなと」へ ようこそ！きょうは せかいの いろいろな「こんにちは」を ならおう。さいごは「Nice to meet you.」で あいさつ！",
       "conversation": {
         "scene": "Birimo is back from a trip around the world",
         "sceneJa": "せかい りょこうから かえってきた ビリモ",
@@ -3290,7 +3290,7 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "ポイント！ How are you? は「げんき？ ちょうしは どう？」。こたえは I'm のあとに great, good, so-so。まあまあの ひも あるよね。しょうじきに こたえて だいじょうぶ。",
+            "say": "ポイント！ How are you? は「げんき？ ちょうしは どう？」。こたえは I'm のあとに great, good, OK。まあまあの ひも あるよね。しょうじきに こたえて だいじょうぶ。",
             "subtitleJa": "ポイント：How are you? は「ちょうしは どう？」。I'm great. / I'm good. / I'm OK. で こたえる。しょうじきで だいじょうぶ。",
             "subtitleEn": "How are you? / I'm ～.",
             "gesture": "nod",
@@ -3477,8 +3477,8 @@
           {
             "kind": "check",
             "lang": "mix",
-            "say": "まあまあ、だね！ so-so は まあまあ。Let's have a fun day, Haru! Super!",
-            "subtitleJa": "こたえは「まあまあ」！ so-so は まあまあ。ハル、たのしい いちにちに しようね！ すばらしい！",
+            "say": "まあまあ、だね！ I'm OK. は まあまあ。Let's have a fun day, Haru! Super!",
+            "subtitleJa": "こたえは「まあまあ」！ I'm OK. は まあまあ。ハル、たのしい いちにちに しようね！ すばらしい！",
             "subtitleEn": "Let's have a fun day, Haru! Super!",
             "gesture": "clap",
             "slide": {
@@ -4229,7 +4229,7 @@
           {
             "speaker": "Riko",
             "en": "Kiko, are you happy?",
-            "ja": "キコは うれしい？"
+            "ja": "キコ、うれしい？"
           },
           {
             "speaker": "Kiko",
@@ -4278,7 +4278,7 @@
                   "ja": "ううん。おなかが すいた。",
                   "reply": {
                     "en": "Oh! Let's eat a snack soon!",
-                    "ja": "あら！ もうすぐ おやつに しよう！"
+                    "ja": "そっか！ もうすぐ おやつに しよう！"
                   }
                 },
                 {
@@ -4286,7 +4286,7 @@
                   "ja": "ううん。ねむいの。",
                   "reply": {
                     "en": "Oh! Big yawn!",
-                    "ja": "あら！ おおきな あくび！"
+                    "ja": "あっ！ おおきな あくび！"
                   }
                 }
               ]
@@ -4470,7 +4470,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "こんどは リコちゃんが きくよ。Kiko, are you happy? No, I'm not. I'm hungry. そこへ ビリモ。Here's a cookie! Are you happy now? Yes, I am! Thank you!",
-            "subtitleJa": "リコ「キコは うれしい？」キコ「ううん。おなかが すいてるの。」ビリモ「クッキー どうぞ！これで うれしい？」キコ「うん！ありがとう！」",
+            "subtitleJa": "リコ「キコ、うれしい？」キコ「ううん。おなかが すいてるの。」ビリモ「クッキー どうぞ！これで うれしい？」キコ「うん！ありがとう！」",
             "subtitleEn": "Kiko, are you happy? / No, I'm not. I'm hungry. / Here's a cookie! Are you happy now? / Yes, I am! Thank you!",
             "gesture": "open_hands",
             "slide": {
@@ -4904,7 +4904,7 @@
                   "ja": "あつい！",
                   "reply": {
                     "en": "Me too! Take off the jacket!",
-                    "ja": "ぼくも！ ジャケットを ぬごう！"
+                    "ja": "ぼくも！ ジャケット、ぬいで いいよ！"
                   }
                 },
                 {
@@ -6430,7 +6430,7 @@
           {
             "kind": "check",
             "lang": "mix",
-            "say": "Quiz time! Which one is 12? Eleven or twelve? 12は どっち？",
+            "say": "Quiz time! じゅうに は どっち？ Eleven or twelve?",
             "subtitleJa": "クイズ！ 12 は どっち？ eleven？ twelve？",
             "subtitleEn": "Quiz time! Which one is 12? Eleven or twelve?",
             "gesture": "think",
@@ -6615,7 +6615,7 @@
         ],
         "aiTask": {
           "goalJa": "ビリモと、How many ～? と きかれたら 16〜20 の かずで こたえよう",
-          "starterEn": "Look at my sticker book! Wow, so many! Ask me!",
+          "starterEn": "Look at my sticker book! I have so many! Ask me!",
           "targetExpressions": [
             "How many ～?",
             "Twenty stickers!"
@@ -6626,8 +6626,8 @@
           "turns": [
             {
               "partner": {
-                "en": "Look at my sticker book! Wow, so many! Ask me!",
-                "ja": "ぼくの シールちょうを みて！ わあ、たくさん！ きいてみて！"
+                "en": "Look at my sticker book! I have so many! Ask me!",
+                "ja": "ぼくの シールちょうを みて！ たくさん あるよ！ きいてみて！"
               },
               "answers": [
                 {
@@ -7011,7 +7011,7 @@
           {
             "kind": "check",
             "lang": "mix",
-            "say": "Quiz time! Listen carefully. Which one is 19? Nineteen or seventeen? 19は どっち？",
+            "say": "Quiz time! Listen carefully. じゅうきゅう は どっち？ Nineteen or seventeen?",
             "subtitleJa": "クイズ！ よく きいてね。19 は どっち？ nineteen？ seventeen？",
             "subtitleEn": "Quiz time! Listen carefully. Which one is 19? Nineteen or seventeen?",
             "gesture": "think",
@@ -8407,8 +8407,8 @@
                   "en": "Five pins.",
                   "ja": "5ほん。",
                   "reply": {
-                    "en": "Five! Not bad!",
-                    "ja": "5ほん！ わるくないね！"
+                    "en": "Five! Great!",
+                    "ja": "5ほん！ やったね！"
                   }
                 }
               ]
@@ -9370,7 +9370,7 @@
           },
           {
             "en": "No, I don't. I like yellow.",
-            "ja": "ううん。きいろが すき。"
+            "ja": "ううん、すきじゃない。きいろが すき。"
           }
         ],
         "testPoints": [
@@ -9456,7 +9456,7 @@
           {
             "speaker": "Kiko",
             "en": "No, I don't. I like yellow.",
-            "ja": "ううん。きいろが すき。"
+            "ja": "ううん、すきじゃない。きいろが すき。"
           },
           {
             "speaker": "Haru",
@@ -9502,7 +9502,7 @@
                 },
                 {
                   "en": "No, I don't. I like yellow.",
-                  "ja": "ううん。きいろが すき。",
+                  "ja": "ううん、すきじゃない。きいろが すき。",
                   "reply": {
                     "en": "OK! Here's yellow!",
                     "ja": "わかった！ きいろを どうぞ！"
@@ -9510,7 +9510,7 @@
                 },
                 {
                   "en": "No, I don't. I like blue.",
-                  "ja": "ううん。あおが すき。",
+                  "ja": "ううん、すきじゃない。あおが すき。",
                   "reply": {
                     "en": "OK! Here's blue!",
                     "ja": "わかった！ あおを どうぞ！"
@@ -9666,7 +9666,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Listen. Do you like red, Kiko? No, I don't. I like yellow. OK. Here's yellow! ハルくんが あかは すき？って きいたら、キコちゃんは ううん、きいろが すき。",
-            "subtitleJa": "「キコ、あかは すき？」「ううん。きいろが すき。」「わかった。きいろ どうぞ！」",
+            "subtitleJa": "「キコ、あかは すき？」「ううん、すきじゃない。きいろが すき。」「わかった。きいろ どうぞ！」",
             "subtitleEn": "Do you like red, Kiko? / No, I don't. I like yellow. / OK. Here's yellow!",
             "gesture": "open_hands",
             "slide": {
@@ -9819,7 +9819,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "No, I don't. I like yellow.",
-            "subtitleJa": "「ううん。きいろが すき。」",
+            "subtitleJa": "「ううん、すきじゃない。きいろが すき。」",
             "subtitleEn": "No, I don't. I like yellow.",
             "gesture": "nod",
             "slide": {
@@ -11017,7 +11017,7 @@
             "kind": "check",
             "lang": "mix",
             "say": "How many colors? Perfect! そして こたえは Seven colors! だね。",
-            "subtitleJa": "こたえは How many colors? すばらしい！ こたえは Seven colors! だね。",
+            "subtitleJa": "せいかいは How many colors? すばらしい！ へんじは Seven colors! だね。",
             "subtitleEn": "How many colors? Perfect! Seven colors!",
             "gesture": "clap",
             "slide": {
@@ -12393,16 +12393,16 @@
                   "en": "What food do you like?",
                   "ja": "どんな たべものが すき？",
                   "reply": {
-                    "en": "I like noodles! Slurp, slurp!",
-                    "ja": "めんが すき！ ずるずる！"
+                    "en": "I like sushi! Yummy!",
+                    "ja": "おすしが すき！ おいしいよ！"
                   }
                 },
                 {
                   "en": "What food do you like, Riko?",
                   "ja": "リコは どんな たべものが すき？",
                   "reply": {
-                    "en": "I like pizza! Cheesy!",
-                    "ja": "ピザが すき！ チーズ たっぷり！"
+                    "en": "I like sushi! I like pizza, too!",
+                    "ja": "おすしが すき！ ピザも すき！"
                   }
                 }
               ]
@@ -13008,15 +13008,15 @@
                   "ja": "わたしは にんじんが すきじゃない。",
                   "reply": {
                     "en": "Oh! Then I can eat your carrots!",
-                    "ja": "あら！ じゃあ きみの にんじん たべちゃう！"
+                    "ja": "えっ！ じゃあ きみの にんじん たべちゃう！"
                   }
                 }
               ]
             },
             {
               "partner": {
-                "en": "Let's try a little onion! It's good!",
-                "ja": "たまねぎを ちょっと たべてみよう！ おいしいよ！"
+                "en": "Let's try a little onion together!",
+                "ja": "いっしょに たまねぎを ちょっと たべてみよう！"
               },
               "answers": [
                 {
@@ -13582,7 +13582,7 @@
                 },
                 {
                   "en": "No, I don't. I play soccer.",
-                  "ja": "ううん。サッカーを するよ。",
+                  "ja": "ううん、しない。サッカーを するよ。",
                   "reply": {
                     "en": "Soccer is fun, too!",
                     "ja": "サッカーも たのしいね！"
@@ -13590,7 +13590,7 @@
                 },
                 {
                   "en": "No, I don't. I play 〇〇.",
-                  "ja": "ううん。〇〇を するよ。",
+                  "ja": "ううん、しない。〇〇を するよ。",
                   "reply": {
                     "en": "Oh, cool!",
                     "ja": "かっこいいね！"
@@ -14294,8 +14294,8 @@
                   "en": "What food do you like, Haru?",
                   "ja": "ハルは どんな たべものが すき？",
                   "reply": {
-                    "en": "I like noodles! Slurp!",
-                    "ja": "めんが すき！ ずるずる！"
+                    "en": "I like pizza! Yummy!",
+                    "ja": "ピザが すき！ おいしいよね！"
                   }
                 }
               ]
@@ -14880,8 +14880,8 @@
                   "en": "I don't like spiders, either!",
                   "ja": "わたしも クモ すきじゃない！",
                   "reply": {
-                    "en": "Ha ha! Spiders are scary!",
-                    "ja": "あはは！ クモって こわいよね！"
+                    "en": "Ha ha! Same here!",
+                    "ja": "あはは！ おなじだね！"
                   }
                 },
                 {
@@ -15999,7 +15999,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Hello! きょうは すきなもの クイズ。エマ先生の すきな ものを「Do you like ～?」で あてよう。あたったら「Bingo!」",
+      "teacherScript": "Hello! きょうは すきなもの クイズ。エマせんせいの すきな ものを「Do you like ～?」で あてよう。あたったら「Bingo!」",
       "conversation": {
         "scene": "Guessing Ms. Emma's favorite things",
         "sceneJa": "エマせんせいの すきなもの あてクイズ",
@@ -16711,7 +16711,7 @@
               "answers": [
                 {
                   "en": "Twelve flags!",
-                  "ja": "12こ！",
+                  "ja": "12まい！",
                   "reply": {
                     "en": "Wow, so many!",
                     "ja": "わあ、たくさん！"
@@ -16719,10 +16719,10 @@
                 },
                 {
                   "en": "Ten flags.",
-                  "ja": "10こ。",
+                  "ja": "10まい。",
                   "reply": {
                     "en": "Ten! Good counting!",
-                    "ja": "10こ！ かぞえるの じょうず！"
+                    "ja": "10まい！ かぞえるの じょうず！"
                   }
                 }
               ]
@@ -17235,7 +17235,7 @@
           "emoji": "⚓"
         }
       ],
-      "teacherScript": "Congratulations! ワールド3 さいごの レッスン！まずは スピード TPR。どんどん はやく なるよ。そのあと すきなもの はっぴょうかいで、ワールド3の ことばを ぜんぶ つかおう！あしたは ボスせんだよ。",
+      "teacherScript": "Congratulations! ワールド3 さいごの レッスン！まずは スピード チャレンジ。どんどん はやく なるよ。そのあと すきなもの はっぴょうかいで、ワールド3の ことばを ぜんぶ つかおう！つぎは ボスせんだよ。",
       "conversation": {
         "scene": "The favorite things presentation at the World Port",
         "sceneJa": "せかいの みなとの すきなもの はっぴょうかい",
@@ -17399,7 +17399,7 @@
       },
       "recap": {
         "highlightsJa": [
-          "スピード TPR で ワールド3の めいれいを ふくしゅう",
+          "スピード チャレンジで ワールド3の めいれいを ふくしゅう",
           "あいさつ・きもち・かず・すきなものを ぜんぶ つかえたね",
           "ダイグラフ sh ch th wh ck ng nk を ぜんぶ よめたよ。ワールド4では st や bl などの ブレンドを ならうよ！"
         ]
@@ -17597,9 +17597,9 @@
           {
             "kind": "tpr",
             "lang": "mix",
-            "say": "Speed TPR! ワールド1の めいれいから いくよ。Look! Stop! Come here! Go!",
-            "subtitleJa": "スピード TPR！ ワールド1の めいれい。みて！ とまって！ きて！ いって！",
-            "subtitleEn": "Speed TPR! Look! Stop! Come here! Go!",
+            "say": "Speed challenge! ワールド1の めいれいから いくよ。Look! Stop! Come here! Go!",
+            "subtitleJa": "スピード チャレンジ！ ワールド1の めいれい。みて！ とまって！ きて！ いって！",
+            "subtitleEn": "Speed challenge! Look! Stop! Come here! Go!",
             "gesture": "mime",
             "slide": {
               "title": "からだで やってみよう",

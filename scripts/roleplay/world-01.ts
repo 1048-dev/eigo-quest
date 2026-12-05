@@ -75,7 +75,7 @@ export const WORLD_01: LessonRolePlay[] = [
     T("How are you today?", "きょうは げんき？", [
       ["I'm fine, thanks.", "げんきだよ、ありがとう。", "Good! Have some cake!", "よかった！ ケーキを どうぞ！"],
       ["I'm happy!", "うれしい！", "Me too! Party time!", "ぼくも！ パーティーだ！"],
-      ["I'm sleepy.", "ねむい。", "Oh! Have some juice!", "あら！ ジュースを どうぞ！"],
+      ["I'm sleepy.", "ねむい。", "Oh! Have some juice!", "あっ！ ジュースを どうぞ！"],
     ]),
     T("The party is over. See you!", "パーティーは おしまい。またね！", [
       ["See you, Birimo!", "またね、ビリモ！", "See you! Come again!", "またね！ また きてね！"],

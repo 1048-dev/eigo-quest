@@ -29,7 +29,7 @@ export const WORLD_05: LessonRolePlay[] = [
     T("Hello! How are you?", "こんにちは！ げんき？", [
       ["Hello! I'm good.", "こんにちは！ げんきだよ。", "Great! Me too!", "よかった！ わたしも！"],
       ["Hello, Riko! I'm happy.", "こんにちは、リコ！ うれしい きもち。", "Yay! I'm happy, too!", "やった！ わたしも うれしい！"],
-      ["I'm sleepy.", "ねむい。", "Oh! Let's wake up with a song!", "あら！ うたって めを さまそう！"],
+      ["I'm sleepy.", "ねむい。", "Oh! Let's wake up with a song!", "あっ！ うたって めを さまそう！"],
     ]),
     T("Now you ask me!", "こんどは わたしに きいてみて！", [
       ["How are you?", "げんき？", "I'm good, thank you!", "げんきだよ、ありがとう！"],
@@ -347,7 +347,7 @@ export const WORLD_05: LessonRolePlay[] = [
     ]),
     T("Good morning! Did you sleep well?", "おはよう！ よく ねた？", [
       ["Yes! Good morning, Riko!", "うん！ おはよう、リコ！", "Great! Let's eat breakfast!", "よかった！ あさごはんを たべよう！"],
-      ["No, I'm sleepy.", "ううん、ねむい。", "Oh! Wash your face!", "あら！ かおを あらって！"],
+      ["No, I'm sleepy.", "ううん、ねむい。", "Oh! Wash your face!", "あっ！ かおを あらって！"],
     ]),
     T("Now it's night. Look at the clock! What time is it?", "いまは よる。とけいを みて！ なんじ？", [
       ["It's nine o'clock.", "9じだよ。", "Yes! It's bedtime.", "そう！ ねる じかんだね。"],
