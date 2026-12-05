@@ -54,7 +54,27 @@ describe("isDbUp（DB の 健康チェック）", () => {
   it("さいしょから 返事が ない → オフライン（DB 停止の スモークと おなじ）", async () => {
     const db = await import("@/lib/db");
     mode = "slow";
-    expect(await ping(db)).toBe(false);
+    const p = db.isDbUp();
+    await vi.advanceTimersByTimeAsync(6_500);
+    expect(await p).toBe(false);
+  });
+
+  it("run20: プロセスで さいしょの 確認は 6 秒 まつ（コールドスタートで おそい だけ なら つながって いる）", async () => {
+    const db = await import("@/lib/db");
+    mode = "slow";
+    let done: boolean | null = null;
+    const p = db.isDbUp().then((v) => { done = v; return v; });
+    await vi.advanceTimersByTimeAsync(2_000);
+    expect(done).toBeNull(); // 1.5 秒では きらない
+    await vi.advanceTimersByTimeAsync(4_500);
+    expect(await p).toBe(false);
+    // 2かいめ からは 1.5 秒（5 秒 たって キャッシュが きれた あと）
+    vi.advanceTimersByTime(5_100);
+    let done2: boolean | null = null;
+    const p2 = db.isDbUp().then((v) => { done2 = v; return v; });
+    await vi.advanceTimersByTimeAsync(2_000);
+    expect(done2).toBe(false);
+    await p2;
   });
 
   it("エラー（つながらない）→ すぐ オフライン。markDbDown の あとも オフライン", async () => {

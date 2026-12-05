@@ -8,7 +8,7 @@
  *
  *   npm run check:kana-ui                    # 使いすての DB（5544）+ next start（next build は すんでいること）
  *   npm run check:kana-ui -- --base http://localhost:3100 --db <URL>   # 動いている サーバー（check:all）
- *   オプション: --out <file.md>（既定 docs/run20/kana-ui.md）/ --timeout <秒>（既定 900）
+ *   オプション: --out <file.md>（既定 docs/run20/kana-ui.md）/ --timeout <秒>（既定 900）/ --screens <dir>（画面ごとの スクリーンショット）
  * さいごに「CHECK-SUMMARY: …」の 1行を 出す（check:all が 表に つかう）。
  */
 import { mkdirSync, writeFileSync } from "node:fs";
@@ -23,6 +23,8 @@ import { localDate } from "../src/lib/domain/dates";
 
 const OUT = path.resolve(argOf("out", "docs/run20/kana-ui.md")!);
 const TIMEOUT_SEC = timeoutArg(900);
+/** --screens <dir>: 画面ごとの スマホの スクリーンショット（390x844）を のこす */
+const SCREENS_DIR = argOf("screens", "") ? path.resolve(argOf("screens", "")!) : null;
 const KANJI_RUN = /[㐀-鿿豈-﫿々〆]+/g;
 const KANJI_RUN_1 = /[㐀-鿿豈-﫿々〆]/;
 const LOADING_TEXT = /よみこみちゅう|じゅんびちゅう|きろくしています|読み込み中/;
@@ -178,8 +180,13 @@ async function visitChild(browser: Browser, base: string, c: (typeof CHILDREN)[n
   const page = await ctx.newPage();
   const label = `${c.nickname}（L${c.lesson}）`;
   const out: ScreenResult[] = [];
-  const push = (r: ScreenResult) => {
+  const push = async (r: ScreenResult) => {
     out.push(r);
+    if (SCREENS_DIR && !r.error) {
+      const slug = (r.url.split("?")[0].replace(/^\//, "") || "top").replace(/[^a-zA-Z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 40);
+      const file = `L${c.lesson}-${String(out.length).padStart(2, "0")}-${slug}.png`;
+      await page.screenshot({ path: path.join(SCREENS_DIR, file) }).catch(() => undefined);
+    }
     log(`  ${r.error ? "✖" : r.hits.length ? (c.expectKana ? "✖" : "・") : "✓"} ${label} ${r.name} ${r.url}${r.error ? `: ${r.error}` : r.hits.length ? `: 漢字 ${r.hits.length} か所` : ""}`);
   };
   try {
@@ -188,7 +195,7 @@ async function visitChild(browser: Browser, base: string, c: (typeof CHILDREN)[n
     await choose(page, base, c.nickname);
     const links = new Set<string>();
     for (const s of BASE_SCREENS) {
-      push(await scan(page, label, s.name, base + s.url));
+      await push(await scan(page, label, s.name, base + s.url));
       if (FOLLOW_FROM.includes(s.url)) for (const h of await collectLinks(page)) links.add(h);
       if (s.url === "/who") await choose(page, base, c.nickname); // だれが あそぶ？ で えらびなおす
     }
@@ -200,8 +207,8 @@ async function visitChild(browser: Browser, base: string, c: (typeof CHILDREN)[n
       // ポップアップが ほんとうに 出たか（出て いなければ しらべて いない のと おなじ）
       const shown = await page.getByText("いますぐ ちょうせん").first().isVisible({ timeout: 15_000 }).catch(() => false);
       if (!shown && !mapRes.error) mapRes.error = "お宝アラートの ポップアップが 出なかった";
-      push(mapRes);
-      push(await scan(page, label, "お宝の テスト", `${base}/test/treasure-${alert.lessonNo}?alert=${alert.id}`));
+      await push(mapRes);
+      await push(await scan(page, label, "お宝の テスト", `${base}/test/treasure-${alert.lessonNo}?alert=${alert.id}`));
     }
     // かならず みる 画面（ロック中の 案内も 子どもの 画面）
     for (const u of [`/lesson/${c.lesson}`, "/test/mini-1-5", "/recap/1", "/library/chant/c-01", "/library/talk/t-food"]) links.add(u);
@@ -213,7 +220,7 @@ async function visitChild(browser: Browser, base: string, c: (typeof CHILDREN)[n
       const n = seen.get(kind.re) ?? 0;
       if (n >= kind.max) continue;
       seen.set(kind.re, n + 1);
-      push(await scan(page, label, `リンク ${h}`, base + h));
+      await push(await scan(page, label, `リンク ${h}`, base + h));
     }
     // ガチャを まわす → けっか・図鑑の カード
     await page.goto(base + "/gacha", { waitUntil: "domcontentloaded" });
@@ -223,7 +230,7 @@ async function visitChild(browser: Browser, base: string, c: (typeof CHILDREN)[n
       await roll.click();
       await page.waitForTimeout(4500);
       await settle(page);
-      push(await scan(page, label, "ガチャの けっか", "", false));
+      await push(await scan(page, label, "ガチャの けっか", "", false));
       const close = page.getByRole("button", { name: /とじる|OK|やったー|もどる/ }).first();
       if (await close.isVisible().catch(() => false)) await close.click().catch(() => undefined);
       await page.goto(base + "/gacha", { waitUntil: "domcontentloaded" });
@@ -232,7 +239,7 @@ async function visitChild(browser: Browser, base: string, c: (typeof CHILDREN)[n
       if (await card.isVisible().catch(() => false)) {
         await card.click().catch(() => undefined);
         await page.waitForTimeout(800);
-        push(await scan(page, label, "図鑑の カード", "", false));
+        await push(await scan(page, label, "図鑑の カード", "", false));
       }
     }
     // 力だめしを はじめて さいしょの 問題の 画面
@@ -242,7 +249,7 @@ async function visitChild(browser: Browser, base: string, c: (typeof CHILDREN)[n
     if (await begin.isVisible().catch(() => false)) {
       await begin.click();
       await page.waitForTimeout(1000);
-      push(await scan(page, label, "力だめしの 問題", "", false));
+      await push(await scan(page, label, "力だめしの 問題", "", false));
     }
   } catch (e) {
     out.push({ child: label, name: "とちゅうで とまった", url: page.url(), hits: [], textLength: 0, error: e instanceof Error ? e.message.split("\n")[0] : String(e) });
@@ -299,6 +306,7 @@ async function main() {
     db = new PrismaClient({ datasources: { db: { url: srv.db } } });
     dbRef = db;
     await clearRateLimits(db);
+    if (SCREENS_DIR) mkdirSync(SCREENS_DIR, { recursive: true });
     browser = await chromium.launch();
     const log = (s: string) => console.log(s);
     console.log(`kana-ui: ${srv.base}`);

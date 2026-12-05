@@ -26,6 +26,9 @@ export const prisma = new Proxy({} as PrismaClient, {
 const HEALTH_TTL_UP_MS = 30_000; // つながっていたら30秒は再確認しない
 const HEALTH_TTL_DOWN_MS = 5_000; // つながらなかったら5秒後にまた試す（DBが起動したらすぐ戻る）
 const HEALTH_TIMEOUT_MS = 1_500;
+// run20: プロセスで さいしょの 確認は 接続の じゅんび（Prisma の エンジン・TLS）で おそい。1.5 秒で きると
+// 起動 直後（Vercel の コールドスタート・重い PC）に「アカウント機能を利用できません」が 5 秒 でて 登録が とおらない
+const HEALTH_TIMEOUT_COLD_MS = 6_000;
 const HEALTH_SLOW_GRACE_MS = 120_000; // 2分 いないに つながって いたら、おそい だけ とみなす
 
 /**
@@ -43,7 +46,7 @@ export async function isDbUp(): Promise<boolean> {
   try {
     up = await Promise.race([
       getClient().$queryRaw`SELECT 1`.then(() => true),
-      new Promise<boolean>((resolve) => setTimeout(() => { slow = true; resolve(false); }, HEALTH_TIMEOUT_MS)),
+      new Promise<boolean>((resolve) => setTimeout(() => { slow = true; resolve(false); }, h ? HEALTH_TIMEOUT_MS : HEALTH_TIMEOUT_COLD_MS)),
     ]);
   } catch {
     up = false;
