@@ -122,7 +122,7 @@ export const WORLD_16: LessonRolePlay[] = [
       ["I was happy. It was fun!", "うれしかった。たのしかったよ！", "Me too! What a fun day!", "ぼくも！ たのしい 1にち だったね！"],
       ["I was excited!", "わくわく した！", "Me too! My heart was jumping!", "ぼくも！ どきどき したよ！"],
     ]),
-    T("Let's write one more line! What did you do at the end?", "もう 1ぎょう かこう！ さいごに なにを した？", [
+    T("Let's add one more line! What did you do at the end?", "もう 1ぎょう ふやそう！ さいごに なにを した？", [
       ["We walked to the tent. It was late.", "テントまで あるいた。おそい じかん だった。", "Good! Then we went to sleep!", "いいね！ それから ねたんだよね！"],
       ["We ate dinner and sang songs.", "ばんごはんを たべて、うたを うたった。", "Yes! That was so much fun!", "そう！ すごく たのしかったね！"],
     ]),
@@ -490,7 +490,7 @@ export const WORLD_16: LessonRolePlay[] = [
       ["Finally, they became best friends.", "さいごに、なかよしに なりました。", "Best friends! I love it!", "なかよし！ だいすき！"],
       ["Finally, it went home. The end!", "さいごに、おうちに かえりました。おしまい！", "The end! Great story!", "おしまい！ いい おはなし！"],
     ]),
-    T("Thanks! Now I can tell one. Will you listen?", "すてきな おはなし！ こんどは ぼくが はなすよ。きいて くれる？", [
+    T("Thanks! Now I'll tell one. Will you listen?", "ありがとう！ こんどは ぼくが はなすよ。きいて くれる？", [
       ["Sure! I'm ready!", "いいよ！ じゅんび できた！", "Great! Here I go!", "よし！ はじめるよ！"],
       ["Yes! Tell me!", "うん！ はなして！", "OK! Listen carefully!", "よし！ よく きいてね！"],
     ]),
@@ -531,7 +531,7 @@ export const WORLD_16: LessonRolePlay[] = [
       ["I went with my dad.", "パパと いったよ。", "Just you and your dad? Cool!", "パパと ふたりで？ いいね！"],
     ]),
     T("How long did you stay?", "どのくらい いたの？", [
-      ["For three days.", "3かかん。", "Three days! That's a long time!", "3かかん！ ながいね！"],
+      ["For three days.", "3日かん。", "Three days! That's a long time!", "3日かん！ ながいね！"],
       ["Just one day.", "1にち だけ。", "One day is fun, too!", "1にちでも たのしいよね！"],
     ]),
     T("I went on a trip, too! Ask me who!", "ぼくも りょこうに いったよ！ だれと いったか きいて！", [
@@ -539,7 +539,7 @@ export const WORLD_16: LessonRolePlay[] = [
       ["Haru, who did you go with?", "ハル、だれと いったの？", "My grandpa! We went to the mountains.", "おじいちゃん！ やまに いったんだ。"],
     ]),
     T("Ask me one more question!", "もう 1つ しつもん して！", [
-      ["How long did you stay?", "どのくらい いたの？", "For two days! We climbed a mountain.", "2かかん！ やまに のぼったよ。"],
+      ["How long did you stay?", "どのくらい いたの？", "For two days! We climbed a mountain.", "2日かん！ やまに のぼったよ。"],
       ["What did you do there?", "そこで なにを したの？", "We climbed a mountain! It was so high!", "やまに のぼったよ！ すごく たかかった！"],
     ]),
   ], ["Trip stories are so fun!", "りょこうの はなしって たのしいね！"]),
@@ -619,7 +619,7 @@ export const WORLD_16: LessonRolePlay[] = [
   ], ["Interviews are so fun!", "インタビューって たのしいね！"]),
 
   L(476, "birimo", [
-    T("This box has a lock! Say the past forms, and it will open. Ready?", "この はこには かぎが ある！ すぎた かたちを いえば あくよ。いい？", [
+    T("This box has a lock! Say the past forms, and it will open. Ready?", "この はこ、かぎが かかってる！ すぎた かたちを いえば あくよ。いい？", [
       ["Ready!", "いいよ！", "OK! Here we go!", "よし！ いくよ！"],
       ["Yes! Let's try!", "うん！ やって みよう！", "OK! Listen carefully!", "よし！ よく きいてね！"],
     ]),
@@ -686,9 +686,9 @@ export const WORLD_16: LessonRolePlay[] = [
       ["Yes! It was high!", "うん！ たかかった！", "That's right! It was so high!", "そのとおり！ すごく たかかった！"],
       ["Yes! It was windy!", "うん！ かぜが つよかった！", "That's right! My hair flew everywhere!", "そのとおり！ かみが ぼさぼさに なったよ！"],
     ]),
-    T("Let's read our diaries to Ms. Emma! Can you start?", "エマせんせいに にっきを よもう！ さきに よんで くれる？", [
-      ["Sure! Last Sunday, I went to the park. It was fun!", "いいよ！ この まえの にちようび、こうえんに いきました。たのしかった です！", "Great reading! She's clapping!", "じょうずに よめたね！ せんせいが はくしゅ してるよ！"],
-      ["OK! Last Sunday, I went to a big library.", "いいよ！ この まえの にちようび、おおきな としょかんに いきました。", "Nice and clear! Great job reading!", "はっきり よめたね！ じょうず！"],
+    T("Let's tell Ms. Emma about our diaries! Can you start?", "エマせんせいに にっきの はなしを しよう！ さきに はなして くれる？", [
+      ["Sure! Last Sunday, I went to the park. It was fun!", "いいよ！ この まえの にちようび、こうえんに いきました。たのしかった です！", "Great job! She's clapping!", "じょうずに いえたね！ せんせいが はくしゅ してるよ！"],
+      ["OK! Last Sunday, I went to a big library.", "いいよ！ この まえの にちようび、おおきな としょかんに いきました。", "Nice and clear! Great job!", "はっきり いえたね！ じょうず！"],
     ]),
   ], ["Maybe someday, someone will read our diaries, too!", "いつか だれかが わたしたちの にっきを よむかもね！"]),
 

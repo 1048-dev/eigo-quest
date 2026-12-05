@@ -15,7 +15,7 @@ other reviewers. Your file is a text dump of 15 lessons (`.tmp/review/world-NNa.
   be kana. Grade 3-4 children can see letters and single short words, but still no sentence reading/writing tasks
   ("Read this sentence", "Write it down", 音読 of sentences). Short listen-and-say is fine.
 - Many middle worlds were first written for older kids (topics like 中学校の入学式・部活・小6 はっぴょうかい). Our child at
-  L301-450 is in 2nd/3rd grade: child-facing words like 小6・ちゅうがっこう(as "we start junior high")・6ねんせい that assume
+  L301-600 is in 2nd/3rd grade: child-facing words like 小6・ちゅうがっこう(as "we start junior high")・6ねんせい that assume
   the child's own grade are wrong (objective). Talking ABOUT older kids (Riko's big brother joins a club) is fine.
 - Teacher: Ms. Emma (エマせんせい), warm, upbeat, calm. Cast: Haru (boy, ぼく), Riko (girl, わたし), Kiko (friend), Birimo (the mascot).
   American English only (US spelling/usage). Original content, no company or brand names.

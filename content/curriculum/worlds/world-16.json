@@ -11,7 +11,7 @@
       "titleJa": "ふるい いせき",
       "school": {
         "grade": "中1",
-        "topic": "People lived here long ago.：むかしの ことを いう（過去形の ひろがり）",
+        "topic": "People lived here long ago.：むかしの ことを いう（すぎた かたちの ひろがり）",
         "grammar": "過去形（-ed）・long ago",
         "expressions": [
           {
@@ -102,7 +102,7 @@
       "teacherScript": "Hello, everyone! Welcome to World 16, the Ruins of Memory. Last time, the wind feather showed us old stone ruins on the map. And now we are here! Look at these old walls and this tall tower. Long, long ago, people lived here. Today's sentence is: People lived here long ago. Say it with me. People lived here long ago. Great! Lived is the past form of live. We use past forms for things that already happened. このワールドでは「すぎた こと」を たくさん はなすよ。 Long ago means a very long time before now. Now, phonics. Live, lived. Like, liked. Dance, danced. Smile, smiled. These words end in e, so we just add d. Easy, right? Here's a tip. Ruins are very old and easy to break, so we touch them gently. Let's be careful explorers. Ready? Let's explore the ruins!",
       "conversation": {
         "scene": "Past the plains, the team finds old stone ruins",
-        "sceneJa": "草原の 先で、古い 遺跡を 見つける",
+        "sceneJa": "草原の 先で、古い いせきを 見つける",
         "lines": [
           {
             "speaker": "Kiko",
@@ -713,7 +713,7 @@
           "carried",
           "studied"
         ],
-        "tipJa": "子音＋y で おわる ことばは y を i に かえて ed: cry → cried、try → tried、carry → carried、study → studied。"
+        "tipJa": "y の まえが a・i・u・e・o で ない ことばは、y を i に かえて ed: cry → cried、try → tried、carry → carried、study → studied。"
       },
       "vocab": [
         {
@@ -742,7 +742,7 @@
       "teacherScript": "Good morning, everyone! We're at the entrance of the ruins. Before we go in, let's talk about yesterday. To ask about yesterday, say, What did you do yesterday? Say it with me. What did you do yesterday? Great! Did is the past form of do. In the answer, we use a past form. I played soccer with my friends. I tried a new food. It was good! きのうの ことは did で きいて、played の ような すぎた かたちで こたえるよ。 Now, phonics. Cry, cried. Try, tried. Carry, carried. Study, studied. When a word ends in a consonant and y, change the y to i and add ed. Let's spell cried together. C, r, i, e, d. Good! Here's a tip. When your friend answers, ask one more question, like, Was it fun? Then it's a real conversation. OK, let's ask our friends about yesterday!",
       "conversation": {
         "scene": "At the entrance of the ruins, the team talks about yesterday",
-        "sceneJa": "遺跡の 入り口で、昨日の ことを 話す",
+        "sceneJa": "いせきの 入り口で、きのうの ことを 話す",
         "lines": [
           {
             "speaker": "Haru",
@@ -1036,7 +1036,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Let's listen. Haru asks, What did you do yesterday? Riko says, I danced at the live show. Then I studied the map. Haru says, I tried a pancake on the plains. It was really good!",
-            "subtitleJa": "きいてね。ハルくん「きのうは なに したの？」 リコちゃん「ライブで おどったよ。それから ちずを べんきょう したの。」 ハルくん「ぼくは そうげんで パンケーキを たべてみた。すごく おいしかった！」",
+            "subtitleJa": "きいてね。ハルくん「きのうは なに したの？」 リコちゃん「ライブで おどったよ。それから ちずを しらべ したの。」 ハルくん「ぼくは そうげんで パンケーキを たべてみた。すごく おいしかった！」",
             "subtitleEn": "Let's listen. Haru asks, What did you do yesterday? Riko says, I danced at the live show. Then I studied the map. Haru says, I tried a pancake on the plains. It was really good!",
             "gesture": "open_hands",
             "slide": {
@@ -1086,7 +1086,7 @@
             "kind": "phonics",
             "lang": "en",
             "say": "Sound time! Consonant plus Y? Change Y to I, then add E D. Cry, cried. Try, tried. Carry, carried. Study, studied.",
-            "subtitleJa": "おとの じかん！ 子音 ＋ y で おわる ことばは、y を i に かえて ed。cry → cried、try → tried、carry → carried、study → studied。",
+            "subtitleJa": "おとの じかん！ y の まえが a・i・u・e・o で ない ことばは、y を i に かえて ed。cry → cried、try → tried、carry → carried、study → studied。",
             "subtitleEn": "Sound time! Consonant plus Y? Change Y to I, then add E D. Cry, cried. Try, tried. Carry, carried. Study, studied.",
             "gesture": "point",
             "slide": {
@@ -1107,7 +1107,7 @@
             "kind": "phonics",
             "lang": "en",
             "say": "Your turn. Cried. Tried. Carried. Studied. Riko studied the map, and Birimo carried the bags. Busy team!",
-            "subtitleJa": "あなたの ばん。cried、tried、carried、studied。リコちゃんは ちずを べんきょうして、ビリモは にもつを はこんだ。いそがしい チーム！",
+            "subtitleJa": "あなたの ばん。cried、tried、carried、studied。リコちゃんは ちずを しらべして、ビリモは にもつを はこんだ。いそがしい チーム！",
             "subtitleEn": "Your turn. Cried. Tried. Carried. Studied. Riko studied the map, and Birimo carried the bags. Busy team!",
             "gesture": "mime",
             "slide": {
@@ -1361,7 +1361,7 @@
           "hopped",
           "dropped"
         ],
-        "tipJa": "みじかい 母音＋子音 1つで おわる ことばは、さいごの もじを 2つに して ed: stop → stopped、clap → clapped、hop → hopped、drop → dropped。"
+        "tipJa": "みじかい おとで、さいごの もじが 1つで おわる ことばは、その もじを 2つに して ed: stop → stopped、clap → clapped、hop → hopped、drop → dropped。"
       },
       "vocab": [
         {
@@ -1389,7 +1389,7 @@
       "teacherScript": "Hello, explorers! We're walking inside the ruins. It's a little dark, so we have flashlights. Suddenly, Riko says, Stop! There's a big painting on the wall. Later, we can say, We stopped and looked at the wall. Say it with me. We stopped and looked at the wall. Great! You can join two past actions with and. Stopped and looked. Walked and talked. Now, phonics. Stop, stopped. Clap, clapped. Hop, hopped. Drop, dropped. These words have a short vowel and end in one consonant. So we double the last letter and add ed. 2つ かさねる ルールは -ing の ときと おなじだね。 Here's a tip. In a dark place, walk slowly and stay with your group. Don't run! OK, let's look at the painting together. What did the people do long ago?",
       "conversation": {
         "scene": "In front of a big wall painting inside the ruins",
-        "sceneJa": "遺跡の 壁画の 前で",
+        "sceneJa": "いせきの かべの えの 前で",
         "lines": [
           {
             "speaker": "Riko",
@@ -1569,7 +1569,7 @@
       "recap": {
         "highlightsJa": [
           "We stopped and looked at the wall.（とまって かべを みた）",
-          "stop → stopped、clap → clapped、hop → hopped、drop → dropped（子音を 重ねて ed）",
+          "stop → stopped、clap → clapped、hop → hopped、drop → dropped（さいごの もじを かさねて ed）",
           "くらい ところでは ゆっくり、みんなと いっしょに"
         ]
       },
@@ -1724,7 +1724,7 @@
             "kind": "phonics",
             "lang": "en",
             "say": "Sound time! Short vowel and one consonant at the end? Double it, then add E D. Stop, stopped. Clap, clapped. Hop, hopped. Drop, dropped. They end with a quick t.",
-            "subtitleJa": "おとの じかん！ みじかい 母音と 子音 1つで おわる ことば？ さいごの もじを 2つに して ed。stop → stopped、clap → clapped、hop → hopped、drop → dropped。おわりは みじかい「ト」。",
+            "subtitleJa": "おとの じかん！ みじかい おとで、さいごの もじが 1つの ことば？ その もじを 2つに して ed。stop → stopped、clap → clapped、hop → hopped、drop → dropped。おわりは みじかい「ト」。",
             "subtitleEn": "Sound time! Short vowel and one consonant at the end? Double it, then add E D. Stop, stopped. Clap, clapped. Hop, hopped. Drop, dropped. They end with a quick t.",
             "gesture": "point",
             "slide": {
@@ -2000,7 +2000,7 @@
           "hugged",
           "hurried"
         ],
-        "tipJa": "ed の つけかた 4つ: そのまま（jump → jumped）、d だけ（wave → waved）、重ねる（hug → hugged）、y を i に（hurry → hurried）。"
+        "tipJa": "ed の つけかた 4つ: そのまま（jump → jumped）、d だけ（wave → waved）、かさねる（hug → hugged）、y を i に（hurry → hurried）。"
       },
       "vocab": [
         {
@@ -2029,7 +2029,7 @@
       "teacherScript": "Hello, everyone! We're in a long, dark passage in the ruins. Shh! What was that? Something moved! To ask a friend, say, Did you see that? Say it with me. Did you see that? Good! For a yes answer, say, Yes, I did. For a no answer, say, No, I didn't. Didn't means did not. Did ～? の しつもんには、Yes, I did. か No, I didn't. で こたえるよ。 Let's try one more. Did you hear a noise? No, I didn't. Now, phonics. Today we mix all the rules. Jump, jumped. Just add ed. Wave, waved. Just add d. Hug, hugged. Double the g. Hurry, hurried. Change y to i. Here's a tip. If you see a small wild animal, don't touch it. Just watch it quietly. OK, let's find out what moved!",
       "conversation": {
         "scene": "In a dark passage, something moves",
-        "sceneJa": "遺跡の 通路で、何かが 動いた",
+        "sceneJa": "いせきの くらい みちで、何かが うごいた",
         "lines": [
           {
             "speaker": "Kiko",
@@ -2511,7 +2511,7 @@
             "lang": "en",
             "say": "Your turn! Did you hear a noise today? Give your own answer. Yes, I did. Or no, I didn't.",
             "subtitleJa": "あなたの ばん！ きょう もの音 きこえた？ じぶんの こたえを いってね。Yes, I did。それとも No, I didn't。",
-            "subtitleEn": "Your turn! Did you hear a noise today? Give your own answer. Yes, I did. / No, I didn't.",
+            "subtitleEn": "Your turn! Did you hear a noise today? Give your own answer. Yes, I did. Or no, I didn't.",
             "gesture": "open_hands",
             "slide": {
               "title": "Say it!",
@@ -2646,7 +2646,7 @@
           "clapped",
           "carried"
         ],
-        "tipJa": "ふりかえり: walk → walked（そのまま）、arrive → arrived（d だけ）、clap → clapped（重ねる）、carry → carried（y を i に）。"
+        "tipJa": "ふりかえり: walk → walked（そのまま）、arrive → arrived（d だけ）、clap → clapped（かさねる）、carry → carried（y を i に）。"
       },
       "vocab": [
         {
@@ -2675,7 +2675,7 @@
       "teacherScript": "Hello, everyone! Our first day at the ruins is over. Tonight, let's write a ruins diary in the tent. In a diary, we write about things that already happened, so we use past forms. Today's sentences are: We walked to the ruins. We found a door. Say them with me. We walked to the ruins. We found a door. Great! Walked has ed, but found is a special past form. Find, found. 日記は すぎた ことだから、すぎた かたちで かくよ。 You can also use was and were. It was dark, but we weren't scared. Weren't means were not. Now, phonics review. Walked. Arrived. Clapped. Carried. Remember the four ed rules! Here's a tip. In a diary for sharing, you don't need to write your real name or address. OK, let's read our diaries to each other!",
       "conversation": {
         "scene": "In the tent, the team reads their ruins diaries, Day One",
-        "sceneJa": "テントで、遺跡日記の 1日目を 読み合う",
+        "sceneJa": "テントで、いせき 日記の 1日目を 読み合う",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -2714,7 +2714,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ハルと、遺跡日記を We walked ～. We found ～. の ように すぎた かたちで 3文 かいて よもう（ほんとうの なまえ・じゅうしょは かかなくて OK）",
+          "goalJa": "ハルと、いせき 日記を We walked ～. We found ～. の ように すぎた かたちで 3文 いってみよう（ほんとうの なまえ・じゅうしょは いわなくて OK）",
           "starterEn": "Let's read our ruins diaries! Can you go first?",
           "targetExpressions": [
             "We walked to ～.",
@@ -2855,8 +2855,8 @@
             },
             {
               "partner": {
-                "en": "Let's write one more line! What did you do at the end?",
-                "ja": "もう 1ぎょう かこう！ さいごに なにを した？"
+                "en": "Let's add one more line! What did you do at the end?",
+                "ja": "もう 1ぎょう ふやそう！ さいごに なにを した？"
               },
               "answers": [
                 {
@@ -2912,9 +2912,9 @@
           {
             "kind": "goal",
             "lang": "mix",
-            "say": "Today's goal. Read a diary about the past. We walked to the ruins. We found a door. It was dark, but we weren't scared. weren't は were not.",
-            "subtitleJa": "きょうの ゴール。すぎた ことの にっきを よもう。We walked to the ruins. We found a door。It was dark, but we weren't scared。weren't は were not だよ。",
-            "subtitleEn": "Today's goal. Read a diary about the past. We walked to the ruins. We found a door. It was dark, but we weren't scared.",
+            "say": "Today's goal. Tell a diary story about the past. We walked to the ruins. We found a door. It was dark, but we weren't scared. weren't は were not.",
+            "subtitleJa": "きょうの ゴール。すぎた ことの にっきを はなそう。We walked to the ruins. We found a door。It was dark, but we weren't scared。weren't は were not だよ。",
+            "subtitleEn": "Today's goal. Tell a diary story about the past. We walked to the ruins. We found a door. It was dark, but we weren't scared.",
             "gesture": "point",
             "slide": {
               "title": "Goal",
@@ -3232,9 +3232,9 @@
           {
             "kind": "wrap",
             "lang": "mix",
-            "say": "Great work! You can read a diary with walked and found, and say we weren't scared. Next, talk with Haru! ハルくん と おはなし してね. Good night!",
-            "subtitleJa": "すてき！ walked や found で にっきが よめるし、we weren't scared も いえるね。このあと ハルくんと おはなし してね。おやすみ！",
-            "subtitleEn": "Great work! You can read a diary with walked and found, and say we weren't scared. Next, talk with Haru! Good night!",
+            "say": "Great work! You can tell a diary story with walked and found, and say we weren't scared. Next, talk with Haru! ハルくん と おはなし してね. Good night!",
+            "subtitleJa": "すてき！ walked や found で にっきが はなせるし、we weren't scared も いえるね。このあと ハルくんと おはなし してね。おやすみ！",
+            "subtitleEn": "Great work! You can tell a diary story with walked and found, and say we weren't scared. Next, talk with Haru! Good night!",
             "gesture": "wave",
             "slide": {
               "title": "Today's wrap-up",
@@ -3256,7 +3256,7 @@
       "titleJa": "たきびの そばで うたったよ",
       "school": {
         "grade": "中1",
-        "topic": "We sang a song by the campfire.：ふきそくな 過去形（i → a）",
+        "topic": "We sang a song by the campfire.：とくべつな すぎた かたち（i → a）",
         "grammar": "不規則動詞の 過去形（sing → sang, drink → drank）",
         "expressions": [
           {
@@ -3347,7 +3347,7 @@
       "teacherScript": "Good morning, everyone! Last night, we all made a campfire together in the plaza. Do you remember? Today's sentence is: We sang a song by the campfire. Say it with me. We sang a song by the campfire. Wonderful! Sang is the past form of sing. Some verbs don't use ed. They change their spelling instead. sing の すぎた かたちは singed では なく、sang だよ。 Now, phonics. Sing, sang. Swim, swam. Drink, drank. Ring, rang. Can you hear it? The i changes to a. Let's say them again quickly. Sang, swam, drank, rang! Great! You can also ask a friend, Did you sing, too? Yes, I did. Here's a tip. A campfire is very hot, so always make one with a grown-up. Never play with fire. OK, let's talk about our campfire night!",
       "conversation": {
         "scene": "In the plaza of the ruins, the team remembers last night's campfire",
-        "sceneJa": "遺跡の 広場で、たき火の 思い出",
+        "sceneJa": "いせきの 広場で、たき火の 思い出",
         "lines": [
           {
             "speaker": "Riko",
@@ -3998,7 +3998,7 @@
       "teacherScript": "Hello, everyone! Look, there's an old mailbox near the ruins. And it still works! Last night, Riko wrote a letter. Today's sentence is: I wrote a letter to my grandma. Say it with me. I wrote a letter to my grandma. Great! Wrote is the past form of write. It's a special one, with no ed. A letter starts with Dear. Dear Grandma. And it often ends with Love, and your name. てがみの はじめは Dear ～, だよ。 Now, phonics. Begin, began. Give, gave. Sink, sank. Drink, drank. The i changes to a again. Here's a tip. On an envelope, we write an address. But on the internet or in a chat, never share your address. That's a safety rule. OK, who will you write to? Let's write a short letter!",
       "conversation": {
         "scene": "At an old mailbox near the ruins, the team sends letters",
-        "sceneJa": "遺跡の 郵便ポストで、手紙を 出す",
+        "sceneJa": "いせきの ポストで、手紙を 出す",
         "lines": [
           {
             "speaker": "Kiko",
@@ -4343,7 +4343,7 @@
             "kind": "phonics",
             "lang": "en",
             "say": "Sound time! The I changes to A. Begin, began. Give, gave. Sink, sank. Drink, drank. But listen to gave. Magic E makes the A say its name. Gave!",
-            "subtitleJa": "おとの じかん！ i が a に かわるよ。begin → began、give → gave、sink → sank、drink → drank。でも gave を きいて。magic e で a が「エイ」と よむよ。gave！",
+            "subtitleJa": "おとの じかん！ i が a に かわるよ。begin → began、give → gave、sink → sank、drink → drank。でも gave を きいて。magic e で a を「エイ」と よむよ。gave！",
             "subtitleEn": "Sound time! The I changes to A. Begin, began. Give, gave. Sink, sank. Drink, drank. But listen to gave. Magic E makes the A say its name. Gave!",
             "gesture": "point",
             "slide": {
@@ -4618,7 +4618,7 @@
           "sang",
           "began"
         ],
-        "tipJa": "i が a に かわる: swim → swam、ring → rang、sing → sang、begin → began。swimed や singed とは かかないよ。"
+        "tipJa": "i が a に かわる: swim → swam、ring → rang、sing → sang、begin → began。swimmed や singed とは かかないよ。"
       },
       "vocab": [
         {
@@ -4649,7 +4649,7 @@
       "teacherScript": "Hello, everyone! Today we found a big stone door. There's a riddle on it. I have many words, but I can't talk. You open me, but I'm not a door. What am I? Think hard! Birimo knew the answer. It's a book! Today's sentence is: Birimo knew the answer! Say it with me. Birimo knew the answer! Great! Knew is the past form of know. The k is silent, so we don't say it. know も knew も k は よまないよ。 If you didn't know, say, I didn't know the answer. Now, phonics. Swim, swam. Ring, rang. Sing, sang. Begin, began. The i changes to a. Here's a tip. When a friend gets the answer, say, Good job! And when you don't know, that's OK. OK, let's make riddles for each other!",
       "conversation": {
         "scene": "A stone door in the ruins opens when you answer its riddle",
-        "sceneJa": "遺跡の なぞなぞの 扉",
+        "sceneJa": "いせきの なぞなぞの とびら",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -4951,9 +4951,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Birimo shouts, I know! It's a book! Rumble, rumble. Kiko says, Look, the door is opening! Birimo knew the answer! Haru asks, How did you know? I read a lot of books!",
+            "say": "Birimo shouts, I know! It's a book! Rumble, rumble. Kiko says, Look, the door is opening! Birimo knew the answer! Haru asks, How did you know? Birimo says, I read a lot of books!",
             "subtitleJa": "ビリモ「わかった！ ほん だ！」 ゴゴゴゴ。キコちゃん「みて、とびらが あいていく！ ビリモが こたえを しってた！」 ハルくん「どうして わかったの？」 ビリモ「ほんを たくさん よんだからね！」",
-            "subtitleEn": "Birimo shouts, I know! It's a book! Rumble, rumble. Kiko says, Look, the door is opening! Birimo knew the answer! Haru asks, How did you know? I read a lot of books!",
+            "subtitleEn": "Birimo shouts, I know! It's a book! Rumble, rumble. Kiko says, Look, the door is opening! Birimo knew the answer! Haru asks, How did you know? Birimo says, I read a lot of books!",
             "gesture": "clap",
             "slide": {
               "title": "Talk",
@@ -5292,7 +5292,7 @@
       "teacherScript": "Hello, everyone! Today we met the guide of the ruins. I'll play the guide's daughter, Sana. Let's talk about last weekend. To ask, say, Where did you go last weekend? Say it with me. Where did you go last weekend? Great! To answer, use went. Went is the past form of go. I went to the beach with my family. If you didn't go anywhere, that's OK. Say, I stayed home and read a book. どこにも いかなかった ときは I stayed home. で いいよ。 Let's practice. Where did you go last weekend? I went to the zoo. Sounds fun! Now, phonics. Give, gave. Drink, drank. Swim, swam. Sink, sank. The i changes to a. Here's a tip. After the answer, ask one more question, like, Was it fun? OK, let's talk about our weekends!",
       "conversation": {
         "scene": "The team meets the guide's daughter, played by Ms. Emma",
-        "sceneJa": "遺跡の 案内人の 子（エマ先生の ごっこ）と、週末の 話",
+        "sceneJa": "いせきの あんないにんの 子（エマ先生の ごっこ）と、しゅうまつの 話",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -5916,7 +5916,7 @@
           "stopped",
           "tried"
         ],
-        "tipJa": "ふりかえり: swim → swam、sing → sang（i が a に）と、stop → stopped（重ねる）、try → tried（y を i に）。"
+        "tipJa": "ふりかえり: swim → swam、sing → sang（i が a に）と、stop → stopped（かさねる）、try → tried（y を i に）。"
       },
       "vocab": [
         {
@@ -5944,7 +5944,7 @@
       "teacherScript": "Hello, everyone! We're taking a break at the rest area of the ruins. Let's have a weekend talk. Today's sentences are: I went to the river. I caught a fish. Say them with me. I went to the river. I caught a fish. Great! Caught is the past form of catch. We'll learn more about it later. To keep talking, a friend can ask, What did you do there? Then answer with two or three past sentences. 2〜3文で はなすと、ほんとうの かいわに なるよ。 And add your feeling. It was exciting! Let's try. What did you do there? I played with my dog. It was fun! Now, phonics review. Swam. Sang. Stopped. Tried. Do you remember the rules? Here's a tip. Near a river, always stay with a grown-up, and don't go into deep water. OK, let's share our weekends!",
       "conversation": {
         "scene": "At a rest area in the ruins, the team has a weekend talk",
-        "sceneJa": "遺跡の 休けい所で、週末トーク",
+        "sceneJa": "いせきの きゅうけいじょで、しゅうまつ トーク",
         "lines": [
           {
             "speaker": "Kiko",
@@ -6269,9 +6269,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Let's listen. Haru says, Last weekend, I went to the river. I caught a fish! Riko asks, Really? What did you do there? I fished with Ms. Emma. Then we stopped and ate lunch.",
+            "say": "Let's listen. Haru says, Last weekend, I went to the river. I caught a fish! Riko asks, Really? What did you do there? Haru says, I fished with Ms. Emma. Then we stopped and ate lunch.",
             "subtitleJa": "きいてね。ハルくん「せんしゅうまつ、かわに いったよ。さかなを つった！」 リコちゃん「ほんと？ そこで なに したの？」 ハルくん「エマせんせいと つりを したよ。それから ひとやすみして おひるを たべた。」",
-            "subtitleEn": "Let's listen. Haru says, Last weekend, I went to the river. I caught a fish! Riko asks, Really? What did you do there? I fished with Ms. Emma. Then we stopped and ate lunch.",
+            "subtitleEn": "Let's listen. Haru says, Last weekend, I went to the river. I caught a fish! Riko asks, Really? What did you do there? Haru says, I fished with Ms. Emma. Then we stopped and ate lunch.",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
@@ -6630,7 +6630,7 @@
       "teacherScript": "Hello, everyone! There's a souvenir shop near the gate of the ruins. Souvenirs are things you buy on a trip to remember it. Today's sentence is: I bought a map at the shop. Say it with me. I bought a map at the shop. Great! Bought is the past form of buy. Buy, bought. It looks very different! To ask a friend, say, What did you buy? buy の すぎた かたちは bought。かたちが ぜんぜん ちがうね。 Now, phonics. Today we learn a new pattern. Write, wrote. Ride, rode. Drive, drove. Rise, rose. The i changes to o, and the word still ends with magic e. So the o says its name. Here's a tip. When you buy something, look at the clerk and say thank you. OK, let's go shopping!",
       "conversation": {
         "scene": "At the souvenir shop of the ruins",
-        "sceneJa": "遺跡の おみやげ屋さん",
+        "sceneJa": "いせきの おみやげやさん",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -7037,9 +7037,9 @@
           {
             "kind": "tpr",
             "lang": "en",
-            "say": "Put it in your bag. Zip it up! And, Say thank you. Big smile, little bow.",
+            "say": "Put it in your bag. Zip it up! And say thank you. Big smile, little bow.",
             "subtitleJa": "かばんに いれて。チャックを しめて！ そして ありがとうと いって。にっこり えがおで、ちょこっと おじぎ。",
-            "subtitleEn": "Put it in your bag. Zip it up! And, Say thank you. Big smile, little bow.",
+            "subtitleEn": "Put it in your bag. Zip it up! And say thank you. Big smile, little bow.",
             "gesture": "mime",
             "slide": {
               "title": "Let's move!",
@@ -7155,7 +7155,7 @@
             "kind": "check",
             "lang": "en",
             "say": "It's B! Yesterday is the past, so buy becomes bought. You're a shopping star!",
-            "subtitleJa": "こたえは B！ きのうは むかしの こと。だから buy は bought に なるよ。おかいもの スター だね！",
+            "subtitleJa": "こたえは B！ きのうは すぎた こと。だから buy は bought に なるよ。おかいもの スター だね！",
             "subtitleEn": "It's B! Yesterday is the past, so buy becomes bought. You're a shopping star!",
             "gesture": "clap",
             "slide": {
@@ -7257,7 +7257,7 @@
           "spoke",
           "chose"
         ],
-        "tipJa": "o…e の かたちに なる 過去形: wake → woke、break → broke、speak → spoke、choose → chose。"
+        "tipJa": "o…e の かたちに なる すぎた かたち: wake → woke、break → broke、speak → spoke、choose → chose。"
       },
       "vocab": [
         {
@@ -7286,7 +7286,7 @@
       "teacherScript": "Hello, everyone! Last night, something funny happened. Haru woke up and saw something white moving in the dark. Was it a ghost? No! It was just a sheet drying in the wind. Today's sentence is: I thought it was a ghost! Say it with me. I thought it was a ghost! Great! Thought is the past form of think. We use I thought when we were wrong about something. かんちがい した ときに つかえるよ。 You can also ask, Were you scared? Yes, I was. Let's practice. Were you scared? Yes, I was. Or, No, I wasn't. Now, phonics. Wake, woke. Break, broke. Speak, spoke. Choose, chose. Again, the past form has o and magic e. Here's a tip. If you feel scared at night, that's OK. Tell a grown-up. OK, let's tell our funny stories!",
       "conversation": {
         "scene": "At night in the ruins, the team sees something white",
-        "sceneJa": "夜の 遺跡で 白い ものを 見る（正体は 干してあった シーツ）",
+        "sceneJa": "夜の いせきで 白い ものを 見る（正体は ほしてあった シーツ）",
         "lines": [
           {
             "speaker": "Haru",
@@ -7540,7 +7540,7 @@
             "kind": "words",
             "lang": "en",
             "say": "Moon. Round and bright, up in the sky. Moon!",
-            "subtitleJa": "moon。まるくて あかるい。おそらの うえ。moon！",
+            "subtitleJa": "moon。まるくて あかるい。おそらに あるよ。moon！",
             "subtitleEn": "Moon. Round and bright, up in the sky. Moon!",
             "gesture": "point",
             "slide": {
@@ -7588,9 +7588,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Then Birimo laughs. Ha ha! It's just a sheet. It's drying in the wind. Phew! I thought it was a ghost! Were you scared, Kiko? Yes, I was! But now I'm laughing.",
-            "subtitleJa": "すると ビリモが わらう。「あはは！ ただの シーツだよ。かぜで かわかしてるんだ。」「ふう！ おばけだと おもった！」「キコ、こわかった？」「うん、こわかった！ でも いまは わらっちゃう。」",
-            "subtitleEn": "Then Birimo laughs. Ha ha! It's just a sheet. It's drying in the wind. Phew! I thought it was a ghost! Were you scared, Kiko? Yes, I was! But now I'm laughing.",
+            "say": "Then Birimo laughs. Ha ha! It's just a sheet. It's drying in the wind. Haru says, Phew! I thought it was a ghost! I ask, Were you scared, Kiko? Kiko says, Yes, I was! But now I'm laughing.",
+            "subtitleJa": "すると ビリモが わらう。「あはは！ ただの シーツだよ。かぜで かわかしてるんだ。」 ハルくん「ふう！ おばけだと おもった！」 わたし「キコ、こわかった？」 キコちゃん「うん、こわかった！ でも いまは わらっちゃう。」",
+            "subtitleEn": "Then Birimo laughs. Ha ha! It's just a sheet. It's drying in the wind. Haru says, Phew! I thought it was a ghost! I ask, Were you scared, Kiko? Kiko says, Yes, I was! But now I'm laughing.",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
@@ -7622,7 +7622,7 @@
             "kind": "phonics",
             "lang": "en",
             "say": "Sound time! More past words with O and magic E. Wake, woke. Break, broke. Speak, spoke. Choose, chose. The O says oh.",
-            "subtitleJa": "おとの じかん！ o と マジック e の むかしの ことば、まだ あるよ。wake、woke。break、broke。speak、spoke。choose、chose。o は「オウ」。",
+            "subtitleJa": "おとの じかん！ o と マジック e の すぎた かたちの ことば、まだ あるよ。wake、woke。break、broke。speak、spoke。choose、chose。o は「オウ」。",
             "subtitleEn": "Sound time! More past words with O and magic E. Wake, woke. Break, broke. Speak, spoke. Choose, chose. The O says oh.",
             "gesture": "mime",
             "slide": {
@@ -7678,9 +7678,9 @@
           {
             "kind": "tpr",
             "lang": "en",
-            "say": "Hold hands. We're a team! And, Pull the sheet. One, two, three, whoosh! It's not a ghost!",
+            "say": "Hold hands. We're a team! And pull the sheet. One, two, three, whoosh! It's not a ghost!",
             "subtitleJa": "てを つないで。わたしたちは チーム！ そして シーツを ひっぱって。いち、に、さん、バサッ！ おばけじゃ ない！",
-            "subtitleEn": "Hold hands. We're a team! And, Pull the sheet. One, two, three, whoosh! It's not a ghost!",
+            "subtitleEn": "Hold hands. We're a team! And pull the sheet. One, two, three, whoosh! It's not a ghost!",
             "gesture": "mime",
             "slide": {
               "title": "Let's move!",
@@ -7928,7 +7928,7 @@
       "teacherScript": "Hello, everyone! Today we visit a pot maker's workshop at the ruins. Ms. Emma will play the pot maker. Look at these beautiful old patterns. To ask who taught someone, say, Who taught you? Say it with me. Who taught you? Great! Taught is the past form of teach. To answer, say, My grandpa taught me. Or say it short, My grandpa did. Who ～? の こたえは「～ did.」と みじかく いっても いいよ。 Let's practice. Who taught you? My mom taught me. My mom did. Now, phonics. Know, knew. Grow, grew. Throw, threw. Blow, blew. The past form ends in ew. It sounds like oo, as in moon. Here's a tip. When someone teaches you something, say, Thank you for teaching me! Let's say it. Thank you for teaching me! OK, let's ask the pot maker!",
       "conversation": {
         "scene": "At a pot maker's workshop in the ruins, played by Ms. Emma",
-        "sceneJa": "遺跡の 職人さん（エマ先生の ごっこ）に、作り方を 聞く",
+        "sceneJa": "いせきの しょくにんさん（エマ先生の ごっこ）に、作り方を 聞く",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -8280,7 +8280,7 @@
             "kind": "phonics",
             "lang": "en",
             "say": "Sound time! Some past words end in E W. It sounds like oo, like in moon. Know, knew. Grow, grew. Throw, threw. Blow, blew.",
-            "subtitleJa": "おとの じかん！ むかしの ことばで e w で おわる ものが あるよ。moon の「ウー」と おなじ おと。know、knew。grow、grew。throw、threw。blow、blew。",
+            "subtitleJa": "おとの じかん！ すぎた かたちの ことばで e w で おわる ものが あるよ。moon の「ウー」と おなじ おと。know、knew。grow、grew。throw、threw。blow、blew。",
             "subtitleEn": "Sound time! Some past words end in E W. It sounds like oo, like in moon. Know, knew. Grow, grew. Throw, threw. Blow, blew.",
             "gesture": "mime",
             "slide": {
@@ -8336,9 +8336,9 @@
           {
             "kind": "tpr",
             "lang": "en",
-            "say": "Paint a pattern. Wave, wave, wave. And, Wash your hands. Scrub, scrub!",
+            "say": "Paint a pattern. Wave, wave, wave. And wash your hands. Scrub, scrub!",
             "subtitleJa": "もようを かいて。なみ、なみ、なみ。そして てを あらって。ごし、ごし！",
-            "subtitleEn": "Paint a pattern. Wave, wave, wave. And, Wash your hands. Scrub, scrub!",
+            "subtitleEn": "Paint a pattern. Wave, wave, wave. And wash your hands. Scrub, scrub!",
             "gesture": "mime",
             "slide": {
               "title": "Let's move!",
@@ -8493,7 +8493,7 @@
       "titleJa": "かんたんじゃ なかった",
       "school": {
         "grade": "中1",
-        "topic": "It wasn't easy, but I did it.：was / were の 否定・疑問",
+        "topic": "It wasn't easy, but I did it.：was / were の「～じゃ なかった」と しつもん",
         "grammar": "wasn't / weren't・Were you ～? ― Yes, I was. / No, I wasn't.",
         "expressions": [
           {
@@ -8586,7 +8586,7 @@
       "teacherScript": "Hello, everyone! Look up. Can you see the top of the tower? There are one hundred stairs! Let's climb. Today's sentence is: It wasn't easy, but I did it. Say it with me. It wasn't easy, but I did it. Great! Wasn't means was not. You can use this sentence for things that were hard for you. You can also ask, Were you tired? Yes, I was. Or, No, I wasn't. was / were の いいえは wasn't / weren't だよ。 Now, phonics. Fly, flew. Draw, drew. Throw, threw. Grow, grew. The past form ends in ew again. Here's a tip. On high stairs, hold the rail and never push your friends. Go one step at a time. OK, let's climb carefully and talk about hard things we did!",
       "conversation": {
         "scene": "The team climbs the high stairs of the ruins' tower",
-        "sceneJa": "遺跡の 高い 階段を のぼる",
+        "sceneJa": "いせきの 高い かいだんを のぼる",
         "lines": [
           {
             "speaker": "Kiko",
@@ -8985,9 +8985,9 @@
           {
             "kind": "tpr",
             "lang": "en",
-            "say": "We're at the top. Take a deep breath. In, and out. And, Look at the view. Wow!",
+            "say": "We're at the top. Take a deep breath. In, and out. And look at the view. Wow!",
             "subtitleJa": "てっぺんに ついたよ。しんこきゅう して。すって、はいて。そして けしきを みて。わあ！",
-            "subtitleEn": "We're at the top. Take a deep breath. In, and out. And, Look at the view. Wow!",
+            "subtitleEn": "We're at the top. Take a deep breath. In, and out. And look at the view. Wow!",
             "gesture": "mime",
             "slide": {
               "title": "Let's move!",
@@ -9234,7 +9234,7 @@
       "teacherScript": "Hello, everyone! What a busy day at the ruins! We climbed the tower, and at the top, we found an old key under a stone. Let's look back on our day. Today's sentence is: We climbed, we found a key, and we laughed. Say it with me. We climbed, we found a key, and we laughed. Great! You can put three past actions in one sentence. Use commas, and put and before the last one. 3つの ことを いう ときは、さいごの まえに and を つけるよ。 Then ask a friend, What was your favorite part? Now, phonics review. Wrote. Froze. Grew. Flew. Which ones have o and magic e? Which ones end in ew? Here's a tip. At the end of the day, share one happy thing with your family. OK, let's look back on our day!",
       "conversation": {
         "scene": "In the evening, the team looks back on their day at the ruins",
-        "sceneJa": "遺跡での 1日を、みんなで ふりかえる",
+        "sceneJa": "いせきでの 1日を、みんなで ふりかえる",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -9575,7 +9575,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Here's the point. Three past actions. First one, comma. Second one, comma. Then and before the last one. 3つ めの まえに and! In the morning, we explored the tower.",
-            "subtitleJa": "ポイント。むかしの こと 3つ。1つめ、てん。2つめ、てん。それから and と さいごの ひとつ。3つ めの まえに and！ In the morning, we explored the tower.",
+            "subtitleJa": "ポイント。すぎた こと 3つ。1つめ、てん。2つめ、てん。それから and と さいごの ひとつ。3つ めの まえに and！ In the morning, we explored the tower.",
             "subtitleEn": "Here's the point. Three past actions. First one, comma. Second one, comma. Then and before the last one. In the morning, we explored the tower.",
             "gesture": "nod",
             "slide": {
@@ -9647,9 +9647,9 @@
           {
             "kind": "tpr",
             "lang": "en",
-            "say": "Count to three. One, two, three! And, Give me a high five. Yeah!",
+            "say": "Count to three. One, two, three! And give me a high five. Yeah!",
             "subtitleJa": "3まで かぞえて。いち、に、さん！ そして ハイタッチ して。イエーイ！",
-            "subtitleEn": "Count to three. One, two, three! And, Give me a high five. Yeah!",
+            "subtitleEn": "Count to three. One, two, three! And give me a high five. Yeah!",
             "gesture": "mime",
             "slide": {
               "title": "Let's move!",
@@ -9893,7 +9893,7 @@
       "teacherScript": "Hello, everyone! Today we found a big stone with old words on it. It's a story! Many stories start with Once upon a time. It means long, long ago. むかしむかし、と おなじ いみだよ。 Today's sentence is: Once upon a time, a king lived here. Say it with me. Once upon a time, a king lived here. Wonderful! Let's read on. He had a big castle, but he was lonely. One day, a little bird brought him a box. One day is another good story word. Now, phonics. Buy, bought. Think, thought. Bring, brought. Fight, fought. These past forms have ought. The g and h are silent. Here's a tip. When you listen to a story, make pictures in your head. OK, let's read the story on the stone!",
       "conversation": {
         "scene": "The team reads a stone tablet, and an old story begins",
-        "sceneJa": "遺跡の 石版を 読むと、むかし話が 始まる",
+        "sceneJa": "いせきの せきばんを 読むと、むかし話が はじまる",
         "lines": [
           {
             "speaker": "Riko",
@@ -10292,9 +10292,9 @@
           {
             "kind": "tpr",
             "lang": "en",
-            "say": "Sit on the throne. Chest out, very proud! And, Flap like a bird. Flap, flap, flap!",
+            "say": "Sit on the throne. Chest out, very proud! And flap like a bird. Flap, flap, flap!",
             "subtitleJa": "王さまの いすに すわって。むねを はって、えっへん！ そして とりみたいに はばたいて。パタ、パタ、パタ！",
-            "subtitleEn": "Sit on the throne. Chest out, very proud! And, Flap like a bird. Flap, flap, flap!",
+            "subtitleEn": "Sit on the throne. Chest out, very proud! And flap like a bird. Flap, flap, flap!",
             "gesture": "mime",
             "slide": {
               "title": "Let's move!",
@@ -10539,7 +10539,7 @@
       "teacherScript": "Hello, everyone! Let's read more of the king's story. Stories happen in order, so we use special words to show the order. First. Then. After that. Today's sentences are: First, he opened the box. Then, he looked inside. Say them with me. First, he opened the box. Then, he looked inside. Great! What did he find? A tiny seed! After that, he planted the seed. じゅんばんを あらわす ことばを つかうと、おはなしが わかりやすく なるよ。 Let's say the order words again. First. Then. After that. To ask about a story, say, What happened next? Now, phonics. Catch, caught. Teach, taught. Buy, bought. Think, thought. Caught and taught have aught. Bought and thought have ought. They sound the same! Here's a tip. Remember the cooking class in World 14? We said First and Next. Stories use order words, too! OK, let's read on!",
       "conversation": {
         "scene": "The team reads more of the king's story on the stone tablet",
-        "sceneJa": "石版の 物語の 続きを 読む",
+        "sceneJa": "せきばんの おはなしの つづきを 読む",
         "lines": [
           {
             "speaker": "Kiko",
@@ -11187,7 +11187,7 @@
       "teacherScript": "Hello, everyone! Today we read the end of the king's story. The seed grew and grew into a big tree. Children came and played under it. The king brought them apples from the tree. Today's sentence is: Finally, the king smiled. Say it with me. Finally, the king smiled. Great! Finally means at the end. We use it for the last part of a story. Finally は「さいごに」。おはなしの おわりに つかうよ。 He wasn't lonely anymore. The end! Let's say the last part again together. Finally, the king smiled. The end! Now, phonics. Bring, brought. Fight, fought. Catch, caught. Teach, taught. Ought or aught? Look carefully at the spelling. Here's a tip. A good story ending makes people feel something. Happy, surprised, or warm inside. OK, let's finish the story!",
       "conversation": {
         "scene": "The team reads the end of the king's story",
-        "sceneJa": "物語の 終わりを 読む",
+        "sceneJa": "おはなしの おわりを 読む",
         "lines": [
           {
             "speaker": "Riko",
@@ -11581,9 +11581,9 @@
           {
             "kind": "tpr",
             "lang": "en",
-            "say": "Pick an apple. Reach, and pick! And, Smile big. Just like the king!",
+            "say": "Pick an apple. Reach, and pick! And smile big. Just like the king!",
             "subtitleJa": "りんごを とって。てを のばして、もいで！ そして にっこり わらって。王さまみたいに！",
-            "subtitleEn": "Pick an apple. Reach, and pick! And, Smile big. Just like the king!",
+            "subtitleEn": "Pick an apple. Reach, and pick! And smile big. Just like the king!",
             "gesture": "mime",
             "slide": {
               "title": "Let's move!",
@@ -11831,7 +11831,7 @@
       "teacherScript": "Hello, everyone! Let's think about the king's feelings. To ask, say, How did he feel? Say it with me. How did he feel? Good! Felt is the past form of feel. He felt sad. He felt surprised. He felt happy. You can add a reason with because. He felt sad because he was lonely. きもちと りゆうを いえると、おはなしが もっと ふかく わかるよ。 At the start, he felt sad. At the end, he felt happy. Feelings can change in a story. Let's practice. How did she feel? She felt happy because she won the race. Now, phonics. Think, thought. Catch, caught. Buy, bought. Teach, taught. Let's say them fast. Thought, caught, bought, taught! Here's a tip. Thinking about feelings in stories helps us be kind to real people, too. OK, let's talk about feelings!",
       "conversation": {
         "scene": "The team talks about the feelings of the people in the story",
-        "sceneJa": "物語の 登場人物の 気持ちを 話し合う",
+        "sceneJa": "おはなしに でてくる 人の きもちを 話しあう",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -12150,7 +12150,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Here's the point. After did, use feel. How did he feel? In the answer, use felt. He felt sad. Then say why. He felt sad because he was lonely.",
-            "subtitleJa": "ポイント。did の あとは feel。How did he feel? こたえは felt。He felt sad. それから りゆう。He felt sad because he was lonely. because は「なぜなら」。",
+            "subtitleJa": "ポイント。did の あとは feel。How did he feel? こたえは felt。He felt sad. それから りゆう。He felt sad because he was lonely.",
             "subtitleEn": "Here's the point. After did, use feel. How did he feel? In the answer, use felt. He felt sad. Then say why. He felt sad because he was lonely.",
             "gesture": "nod",
             "slide": {
@@ -12223,9 +12223,9 @@
           {
             "kind": "tpr",
             "lang": "en",
-            "say": "Show me surprised. Whoa! And, Hug yourself. Warm and cozy.",
+            "say": "Show me surprised. Whoa! And hug yourself. Warm and cozy.",
             "subtitleJa": "びっくりした かおを みせて。わおっ！ そして じぶんを ぎゅっと して。あったかい。",
-            "subtitleEn": "Show me surprised. Whoa! And, Hug yourself. Warm and cozy.",
+            "subtitleEn": "Show me surprised. Whoa! And hug yourself. Warm and cozy.",
             "gesture": "mime",
             "slide": {
               "title": "Let's move!",
@@ -12475,7 +12475,7 @@
       "teacherScript": "Hello, everyone! Tonight is story time in the plaza of the ruins. Each of us will tell a short story. Use these story words. Once upon a time. First. Then. After that. Finally. Today's sentence is: Once upon a time, a little dragon lived in the tower. Say it with me. Once upon a time, a little dragon lived in the tower. Great! First, it flew to the river. Then, it met a fish. Finally, they became best friends. Your story can be about anything. An animal, a robot, or a magic tree. おはなしの なかみは じゆう。すきな ものを だしてね。 Now, phonics review. Thought. Caught. Rode. Knew. Here's a tip. When a friend tells a story, listen quietly and clap at the end. OK, who wants to go first?",
       "conversation": {
         "scene": "In the plaza of the ruins, the friends tell short stories",
-        "sceneJa": "遺跡の 広場で、4人が 短い おはなしを 語る",
+        "sceneJa": "いせきの 広場で、4人が みじかい おはなしを 語る",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -12647,8 +12647,8 @@
             },
             {
               "partner": {
-                "en": "Thanks! Now I can tell one. Will you listen?",
-                "ja": "すてきな おはなし！ こんどは ぼくが はなすよ。きいて くれる？"
+                "en": "Thanks! Now I'll tell one. Will you listen?",
+                "ja": "ありがとう！ こんどは ぼくが はなすよ。きいて くれる？"
               },
               "answers": [
                 {
@@ -12680,7 +12680,7 @@
         "highlightsJa": [
           "Once upon a time, a little dragon lived in the tower.",
           "First, ～. Then, ～. After that, ～. Finally, ～.（おはなしの じゅんばん）",
-          "thought・caught・rode・knew（ふきそくな 過去形の まとめ）"
+          "thought・caught・rode・knew（とくべつな すぎた かたちの まとめ）"
         ]
       },
       "teacher": {
@@ -12785,9 +12785,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Let's listen. Kiko says, Me! Once upon a time, a little dragon lived in the tower. Haru asks, Oh, a dragon! What happened? First, it flew to the river. Then, it met a fish. After that, they played all day.",
-            "subtitleJa": "きいてね。キコちゃん「わたし！ むかしむかし、とうに ちいさな ドラゴンが すんでいました。」 ハルくん「おっ、ドラゴン！ どう なったの？」「まず、かわへ とんでいったの。それから さかなに あったの。そのあと、1日じゅう あそんだの。」",
-            "subtitleEn": "Let's listen. Kiko says, Me! Once upon a time, a little dragon lived in the tower. Haru asks, Oh, a dragon! What happened? First, it flew to the river. Then, it met a fish. After that, they played all day.",
+            "say": "Let's listen. Kiko says, Me! Once upon a time, a little dragon lived in the tower. Haru asks, Oh, a dragon! What happened? Kiko says, First, it flew to the river. Then, it met a fish. After that, they played all day.",
+            "subtitleJa": "きいてね。キコちゃん「わたし！ むかしむかし、とうに ちいさな ドラゴンが すんでいました。」 ハルくん「おっ、ドラゴン！ どう なったの？」 キコちゃん「まず、かわへ とんでいったの。それから さかなに あったの。そのあと、1日じゅう あそんだの。」",
+            "subtitleEn": "Let's listen. Kiko says, Me! Once upon a time, a little dragon lived in the tower. Haru asks, Oh, a dragon! What happened? Kiko says, First, it flew to the river. Then, it met a fish. After that, they played all day.",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
@@ -12802,9 +12802,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Riko asks, How did the dragon feel? It felt happy. Finally, they became best friends. The end! Birimo claps. Great story, Kiko! My turn next!",
-            "subtitleJa": "リコちゃん「ドラゴンは どんな きもち だった？」「しあわせ だった。さいごに、ふたりは なかよしに なりました。おしまい！」 ビリモが はくしゅ「いい おはなし、キコ！ つぎは ぼくの ばん！」",
-            "subtitleEn": "Riko asks, How did the dragon feel? It felt happy. Finally, they became best friends. The end! Birimo claps. Great story, Kiko! My turn next!",
+            "say": "Riko asks, How did the dragon feel? Kiko says, It felt happy. Finally, they became best friends. The end! Birimo claps. Great story, Kiko! My turn next!",
+            "subtitleJa": "リコちゃん「ドラゴンは どんな きもち だった？」 キコちゃん「しあわせ だった。さいごに、ふたりは なかよしに なりました。おしまい！」 ビリモが はくしゅ「いい おはなし、キコ！ つぎは ぼくの ばん！」",
+            "subtitleEn": "Riko asks, How did the dragon feel? Kiko says, It felt happy. Finally, they became best friends. The end! Birimo claps. Great story, Kiko! My turn next!",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
@@ -12837,7 +12837,7 @@
             "kind": "phonics",
             "lang": "en",
             "say": "Sound review! Four past words, three sounds. Thought, caught. Aw-t. Rode, oh. Knew, oo.",
-            "subtitleJa": "おとの ふりかえり！ むかしの ことば 4つ、おとは 3しゅるい。thought、caught は「オート」。rode は「オウ」。knew は「ウー」。",
+            "subtitleJa": "おとの ふりかえり！ すぎた かたちの ことば 4つ、おとは 3しゅるい。thought、caught は「オート」。rode は「オウ」。knew は「ウー」。",
             "subtitleEn": "Sound review! Four past words, three sounds. Thought, caught. Aw-t. Rode, oh. Knew, oo.",
             "gesture": "mime",
             "slide": {
@@ -12894,9 +12894,9 @@
           {
             "kind": "tpr",
             "lang": "en",
-            "say": "Speak loudly. Chest up, clear voice! And, Clap for your friend. Clap, clap, clap!",
+            "say": "Speak loudly. Chest up, clear voice! And clap for your friend. Clap, clap, clap!",
             "subtitleJa": "おおきな こえで はなして。むねを はって、はっきり！ そして ともだちに はくしゅ して。パチ、パチ、パチ！",
-            "subtitleEn": "Speak loudly. Chest up, clear voice! And, Clap for your friend. Clap, clap, clap!",
+            "subtitleEn": "Speak loudly. Chest up, clear voice! And clap for your friend. Clap, clap, clap!",
             "gesture": "mime",
             "slide": {
               "title": "Let's move!",
@@ -13145,12 +13145,12 @@
       "teacherScript": "Hello, everyone! Today we meet a traveler at the ruins. Birimo will play the traveler, Leo. Let's talk about summer vacation. To ask, say, How was your summer? Say it with me. How was your summer? Great! To answer, say, It was great! Or, It was fun! Then add one more sentence about what you did. I went to the mountains. And then ask back, How about you? How about you? と ききかえすと、かいわが つづくよ。 Now, phonics. Today, let's listen to the sounds of ed. Played. The ed sounds like d. Jumped. It sounds like t. Wanted. It sounds like id. Enjoyed. It sounds like d. Here's a tip. When you say jumped, the ed is short and quiet. Don't say jump-ed! OK, let's share our summer stories!",
       "conversation": {
         "scene": "The team meets a traveling kid, played by Birimo",
-        "sceneJa": "遺跡で 会った 旅の 子（ビリモの ごっこ）と、夏休みの 話",
+        "sceneJa": "いせきで 会った たびの 子（ビリモの ごっこ）と、夏休みの 話",
         "lines": [
           {
             "speaker": "Birimo",
             "en": "Let's pretend. I'm a traveler named Leo. Hi! I came from the north.",
-            "ja": "ごっこを しよう。ぼくは たびびとの レオ。やあ！きたから きたんだ。"
+            "ja": "ごっこを しよう。ぼくは たびびとの レオ。やあ！きたの ほうから きたんだ。"
           },
           {
             "speaker": "Riko",
@@ -13447,9 +13447,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Let's listen. It's Birimo! Let's pretend. I'm a traveler named Leo. Hi! I came from the north. Riko says, Hi, Leo! How was your summer? Leo says, It was great! I went to the mountains. I enjoyed hiking.",
-            "subtitleJa": "きいてね。ビリモだ！「ごっこを しよう。ぼくは たびびとの レオ。やあ！ きたから きたんだ。」 リコちゃん「こんにちは、レオ！ なつやすみは どうだった？」 レオ「さいこう だった！ やまに いったよ。ハイキングを たのしんだ。」",
-            "subtitleEn": "Let's listen. It's Birimo! Let's pretend. I'm a traveler named Leo. Hi! I came from the north. Riko says, Hi, Leo! How was your summer? Leo says, It was great! I went to the mountains. I enjoyed hiking.",
+            "say": "Let's listen. It's Birimo! Birimo says, Let's pretend. I'm a traveler named Leo. Hi! I came from the north. Riko says, Hi, Leo! How was your summer? Leo says, It was great! I went to the mountains. I enjoyed hiking.",
+            "subtitleJa": "きいてね。ビリモだ！「ごっこを しよう。ぼくは たびびとの レオ。やあ！ きたの ほうから きたんだ。」 リコちゃん「こんにちは、レオ！ なつやすみは どうだった？」 レオ「さいこう だった！ やまに いったよ。ハイキングを たのしんだ。」",
+            "subtitleEn": "Let's listen. It's Birimo! Birimo says, Let's pretend. I'm a traveler named Leo. Hi! I came from the north. Riko says, Hi, Leo! How was your summer? Leo says, It was great! I went to the mountains. I enjoyed hiking.",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
@@ -13893,10 +13893,10 @@
               "answers": [
                 {
                   "en": "For three days.",
-                  "ja": "3かかん。",
+                  "ja": "3日かん。",
                   "reply": {
                     "en": "Three days! That's a long time!",
-                    "ja": "3かかん！ ながいね！"
+                    "ja": "3日かん！ ながいね！"
                   }
                 },
                 {
@@ -13944,7 +13944,7 @@
                   "ja": "どのくらい いたの？",
                   "reply": {
                     "en": "For two days! We climbed a mountain.",
-                    "ja": "2かかん！ やまに のぼったよ。"
+                    "ja": "2日かん！ やまに のぼったよ。"
                   }
                 },
                 {
@@ -14414,7 +14414,7 @@
       "teacherScript": "Hello, everyone! Good listeners react to stories. Today, let's learn two reactions. For a happy story, say, Sounds fun! Say it with me. Sounds fun! For a bad story, say, Oh no! What happened? Say it with me. Oh no! What happened? Great! たのしい はなしには Sounds fun! こまった はなしには Oh no! だよ。 Then you can ask, Are you OK now? Yes, I'm fine. Let's practice. I lost my pencil case yesterday. Oh no! What happened? I went to the zoo with my class. Sounds fun! Wonderful reactions! Now, phonics. Listen to the ed sounds. Dropped, t. Cried, d. Shouted, id. Missed, t. Here's a tip. Everyone makes mistakes. When a friend shares a funny mistake, don't laugh at them. Laugh with them. OK, let's tell our stories and react!",
       "conversation": {
         "scene": "The team shares funny mistakes and reacts to each other",
-        "sceneJa": "失敗の 思い出に 反応する",
+        "sceneJa": "しっぱいの 思い出に はんのう する",
         "lines": [
           {
             "speaker": "Haru",
@@ -15055,7 +15055,7 @@
       "teacherScript": "Hello, everyone! We're at the lookout on top of the ruins. What a view! Let's talk about our best days ever. Today's sentence is: My best day was my birthday. Say it with me. My best day was my birthday. Great! Then say what happened and how you felt. My family had a party for me. I was so happy! A friend can ask, Why was it your best day? いちばんの 日の ことを、できごとと きもちで はなそう。 Let's practice. Why was it your best day? Because I saw my grandma. Now, phonics. Listen to the ed sounds. Needed, id. Loved, d. Watched, t. Opened, d. Here's a tip. Your best day doesn't need to be a big, special day. A fun, quiet day with your family is great, too. OK, let's share our best days!",
       "conversation": {
         "scene": "At the lookout of the ruins, the team talks about their best days",
-        "sceneJa": "遺跡の 展望台で、いちばんの 日を 話す",
+        "sceneJa": "いせきの てんぼうだいで、いちばんの 日を 話す",
         "lines": [
           {
             "speaker": "Riko",
@@ -16270,7 +16270,7 @@
       "titleJa": "すぎた かたち クエスト",
       "school": {
         "grade": "中1",
-        "topic": "I went, I saw, I ate, I bought.：ふきそくな 過去形の まとめ",
+        "topic": "I went, I saw, I ate, I bought.：とくべつな すぎた かたちの まとめ",
         "grammar": "不規則動詞の 過去形（go → went, see → saw, eat → ate, buy → bought ほか）",
         "expressions": [
           {
@@ -16369,7 +16369,7 @@
       "teacherScript": "Hello, everyone! Do you remember the key we found at the top of the tower? Today we found a treasure box for it! But the box has a password. To open it, we must say past forms. Today's sentence is: I went, I saw, I ate, I bought. Say it with me. I went, I saw, I ate, I bought. Great! Go, went. See, saw. Eat, ate. Buy, bought. These past forms are special. ed を つけない とくべつな かたちだよ。 Remember, we don't say goed or eated. Those words are not English. Let's try more. Sing, sang. Know, knew. Write, wrote. Now, phonics review. Bought. Sang. Knew. Wrote. Let's say them fast! Here's a tip. Make past form cards and play a game with your family. OK, let's open the treasure box!",
       "conversation": {
         "scene": "The team opens a treasure box with the key by saying past forms",
-        "sceneJa": "遺跡の 宝箱を 開ける、過去形クエスト",
+        "sceneJa": "いせきの たからばこを あける、すぎた かたち クエスト",
         "lines": [
           {
             "speaker": "Kiko",
@@ -16423,7 +16423,7 @@
             {
               "partner": {
                 "en": "This box has a lock! Say the past forms, and it will open. Ready?",
-                "ja": "この はこには かぎが ある！ すぎた かたちを いえば あくよ。いい？"
+                "ja": "この はこ、かぎが かかってる！ すぎた かたちを いえば あくよ。いい？"
               },
               "answers": [
                 {
@@ -17037,7 +17037,7 @@
       "teacherScript": "Hello, everyone! Birimo drew a picture story with four pictures. Let's tell the story together. Picture one. Today's sentences are: Yesterday, Kiko went to the park. She lost her hat. Say them with me. Yesterday, Kiko went to the park. She lost her hat. Great! Lost is the past form of lose. Picture two. The wind blew hard. Picture three. Her hat flew into a tree, and she cried. Picture four. A tall man hurried over and caught it. Finally, she got her hat back. Let's say the ending together. Finally, she got her hat back! えを 1まいずつ みて、すぎた かたちで おはなしを つなげよう。 Now, phonics review. Dropped. Cried. Hurried. Caught. Here's a tip. A good picture story has a beginning, a middle, and an end. OK, let's make our own picture stories!",
       "conversation": {
         "scene": "Birimo shows a four-picture story about Kiko",
-        "sceneJa": "4コマ絵を 見て、物語を 話す",
+        "sceneJa": "4コマの 絵を 見て、おはなしを する",
         "lines": [
           {
             "speaker": "Birimo",
@@ -17588,7 +17588,7 @@
       "titleJa": "わたしの にっき",
       "school": {
         "grade": "中1",
-        "topic": "Last Sunday, I went to the library. It was quiet.：むかしの 日記を よみ、じぶんの 日記を かく",
+        "topic": "Last Sunday, I went to the library. It was quiet.：むかしの 日記を きいて、じぶんの 日記を いう",
         "grammar": "日記の 文（いつ・どこ・なにを した・きもち）",
         "expressions": [
           {
@@ -17680,7 +17680,7 @@
           "emoji": "🦕"
         }
       ],
-      "teacherScript": "Hello, everyone! In the treasure box, we found an old diary. A child wrote it long ago. Let's read it. Today, I helped my mother. We made bread. Then I played by the big tree. The king waved to me. I was happy. Now, let's write our own diary pages. Today's sentence is: Last Sunday, I went to the library. It was quiet. Say it with me. Last Sunday, I went to the library. It was quiet. Great! Write three or four sentences. When was it? Where did you go? What did you do? How did you feel? いつ・どこ・なにを した・きもち の じゅんに かこう。 Now, phonics review. Visited. Studied. Swam. Gave. Here's a tip. You don't need to write your real name or address. OK, let's write!",
+      "teacherScript": "Hello, everyone! In the treasure box, we found an old diary. A child wrote it long ago. Let's read it. Today, I helped my mother. We made bread. Then I played by the big tree. The king waved to me. I was happy. Now, let's make our own diaries. Today's sentence is: Last Sunday, I went to the library. It was quiet. Say it with me. Last Sunday, I went to the library. It was quiet. Great! Say three or four sentences. When was it? Where did you go? What did you do? How did you feel? いつ・どこ・なにを した・きもち の じゅんに いおう。 Now, phonics review. Visited. Studied. Swam. Gave. Here's a tip. You don't need to say your real name or address. OK, let's share!",
       "conversation": {
         "scene": "The team reads the old diary and writes their own diaries",
         "sceneJa": "むかしの 日記を 読んで、日記を 書いて 読み合う",
@@ -17722,7 +17722,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "リコと、日記を Last ～, I went to ～. It was ～. の ように 3〜4文 かいて よもう（ほんとうの なまえ・じゅうしょは かかなくて OK）",
+          "goalJa": "リコと、日記を Last ～, I went to ～. It was ～. の ように 3〜4文で いってみよう（ほんとうの なまえ・じゅうしょは いわなくて OK）",
           "starterEn": "Let's write our own diaries! What did you do last Sunday?",
           "targetExpressions": [
             "Last ～, I went to ～.",
@@ -17839,24 +17839,24 @@
             },
             {
               "partner": {
-                "en": "Let's read our diaries to Ms. Emma! Can you start?",
-                "ja": "エマせんせいに にっきを よもう！ さきに よんで くれる？"
+                "en": "Let's tell Ms. Emma about our diaries! Can you start?",
+                "ja": "エマせんせいに にっきの はなしを しよう！ さきに はなして くれる？"
               },
               "answers": [
                 {
                   "en": "Sure! Last Sunday, I went to the park. It was fun!",
                   "ja": "いいよ！ この まえの にちようび、こうえんに いきました。たのしかった です！",
                   "reply": {
-                    "en": "Great reading! She's clapping!",
-                    "ja": "じょうずに よめたね！ せんせいが はくしゅ してるよ！"
+                    "en": "Great job! She's clapping!",
+                    "ja": "じょうずに いえたね！ せんせいが はくしゅ してるよ！"
                   }
                 },
                 {
                   "en": "OK! Last Sunday, I went to a big library.",
                   "ja": "いいよ！ この まえの にちようび、おおきな としょかんに いきました。",
                   "reply": {
-                    "en": "Nice and clear! Great job reading!",
-                    "ja": "はっきり よめたね！ じょうず！"
+                    "en": "Nice and clear! Great job!",
+                    "ja": "はっきり いえたね！ じょうず！"
                   }
                 }
               ]
@@ -17896,9 +17896,9 @@
           {
             "kind": "goal",
             "lang": "en",
-            "say": "Today's goal. Read a diary, and write your own. Last Sunday, I went to the library. It was quiet.",
-            "subtitleJa": "きょうの ゴール。にっきを よんで、じぶんの にっきも かこう。Last Sunday, I went to the library. It was quiet.",
-            "subtitleEn": "Today's goal. Read a diary, and write your own. Last Sunday, I went to the library. It was quiet.",
+            "say": "Today's goal. Listen to a diary, and tell your own. Last Sunday, I went to the library. It was quiet.",
+            "subtitleJa": "きょうの ゴール。にっきを きいて、じぶんの にっきも いってみよう。Last Sunday, I went to the library. It was quiet.",
+            "subtitleEn": "Today's goal. Listen to a diary, and tell your own. Last Sunday, I went to the library. It was quiet.",
             "gesture": "point",
             "slide": {
               "title": "Goal",
@@ -18197,9 +18197,9 @@
           {
             "kind": "wrap",
             "lang": "mix",
-            "say": "Nice work! You can read an old diary. You can write your own with Last Sunday, I went to, and It was. Next, talk with Riko! リコちゃん と おはなし してね. Share your diary. See you!",
-            "subtitleJa": "すてきな がんばり！ ふるい にっきが よめたね。Last Sunday, I went to と It was で じぶんの にっきも かけるね。このあと リコちゃんと おはなし してね。にっきを みせあおう。またね！",
-            "subtitleEn": "Nice work! You can read an old diary. You can write your own with Last Sunday, I went to, and It was. Next, talk with Riko! Share your diary. See you!",
+            "say": "Nice work! You can understand an old diary. You can tell your own with Last Sunday, I went to, and It was. Next, talk with Riko! リコちゃん と おはなし してね. Share your diary. See you!",
+            "subtitleJa": "すてきな がんばり！ ふるい にっきが わかったね。Last Sunday, I went to と It was で じぶんの にっきも いえるね。このあと リコちゃんと おはなし してね。にっきを みせあおう。またね！",
+            "subtitleEn": "Nice work! You can understand an old diary. You can tell your own with Last Sunday, I went to, and It was. Next, talk with Riko! Share your diary. See you!",
             "gesture": "clap",
             "slide": {
               "title": "Today's wrap-up",
@@ -18219,7 +18219,7 @@
       "world": 16,
       "reviewed": "run9",
       "title": "Ruins of Memory Review",
-      "titleJa": "きおくの遺跡 ふりかえり",
+      "titleJa": "きおくの いせき ふりかえり",
       "school": {
         "grade": "中1",
         "topic": "What did you do? Where did you go?：すぎた ことを きく しつもんの まとめ",
@@ -18321,7 +18321,7 @@
       "teacherScript": "Hello, everyone! This is our last tour of the Ruins of Memory. Let's look back at everything we did. Ask your friends, What did you do at the ruins? Where did you go first? Did you like it? Say it with me. What did you do at the ruins? Great! Remember these question starters. What did. Where did. Who did. And How was. They help you talk about the past. すぎた ことを きく しつもんを ぜんぶ つかってみよう。 Let's practice. Where did you go first? I went to the tower. Did you like it? Yes, I did! Now, phonics review. Stopped. Began. Rode. Taught. We learned ed words and special past forms! Here's a tip. Take care of the places you visit, and leave them clean for the next visitors. OK, let's start the goodbye tour!",
       "conversation": {
         "scene": "The team takes a goodbye tour of the ruins",
-        "sceneJa": "遺跡の さよならツアー",
+        "sceneJa": "いせきの さよならツアー",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -18360,7 +18360,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ハルと、遺跡の さよならツアー。What did you do? Where did you go? Did you ～? を つかって ふりかえろう",
+          "goalJa": "ハルと、いせきの さよならツアー。What did you do? Where did you go? Did you ～? を つかって ふりかえろう",
           "starterEn": "This is our goodbye tour! What did you do at the ruins?",
           "targetExpressions": [
             "What did you do?",
@@ -18885,7 +18885,7 @@
       "titleJa": "ワールド16 グランドレビュー",
       "school": {
         "grade": "中1",
-        "topic": "Once upon a time, four friends found a map.：遺跡の 広場で おはなし発表会",
+        "topic": "Once upon a time, four friends found a map.：いせきの 広場で おはなし はっぴょうかい",
         "grammar": "過去形の まとめ（-ed・ふきそくな 過去形・was / were・Did you ～?・おはなしの じゅんばん）",
         "expressions": [
           {
@@ -18986,7 +18986,7 @@
       "teacherScript": "Congratulations, everyone! This is the last lesson of World 16. ワールド16 さいごの レッスンだよ。 First, speed challenge! Look! Stop! Come here! Go! Sing! Swim! Write! Fly! Great! Now, it's the World 16 story show in the plaza. Today's sentence is: Once upon a time, four friends found a map. Say it with me. Once upon a time, four friends found a map. Wonderful! A good story uses order words. First. Then. After that. Finally. And it uses past forms. Walked. Found. Opened. Smiled. Now, the last phonics review. Lived. Sang. Flew. Thought. Wrote. Amazing! And look, the old diary has one more page. It's a map of the stars! Where are we going next? But first, your story show. Speak loudly and smile. You can do it!",
       "conversation": {
         "scene": "In the plaza of the ruins, the World 16 story show",
-        "sceneJa": "遺跡の 広場で、ワールド16 おはなし発表会",
+        "sceneJa": "いせきの 広場で、ワールド16 おはなし はっぴょうかい",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -19025,7 +19025,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ハルと、ワールド16 おはなし発表会。Once upon a time, ～. First, ～. Then, ～. Finally, ～. で おはなしを かたろう（ほんとうの なまえは いわなくて OK）",
+          "goalJa": "ハルと、ワールド16 おはなし はっぴょうかい。Once upon a time, ～. First, ～. Then, ～. Finally, ～. で おはなしを かたろう（ほんとうの なまえは いわなくて OK）",
           "starterEn": "Welcome to our story show! Can you start our story?",
           "targetExpressions": [
             "Once upon a time, ～.",
@@ -19190,7 +19190,7 @@
       },
       "recap": {
         "highlightsJa": [
-          "Once upon a time, four friends found a map.（おはなし発表会）",
+          "Once upon a time, four friends found a map.（おはなし はっぴょうかい）",
           "First / Then / After that / Finally と すぎた かたちで かたる",
           "lived・sang・flew・thought・wrote（ワールド16 の つづりの まとめ）"
         ]

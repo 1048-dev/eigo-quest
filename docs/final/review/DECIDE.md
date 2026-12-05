@@ -13,15 +13,16 @@ Never touch any database, never start servers.
 ## Steps
 1. `npx tsx scripts/content-review-merge.ts .tmp/review/findings NN docs/final/review/findings-NN.md` → groups by field, with votes and OBJ.
 2. Decide. Apply a change ONLY when (a) 2+ reviewers flagged the same field (`votes>=2`) and the problem is real, or (b) it is an objective
-   error (grammar, spelling, fact, wrong meaning, EN/JA mismatch, wrong speaker, kanji in L<=400 child text, broken logic, child's own grade wrong).
+   error (grammar, spelling, fact, wrong meaning, EN/JA mismatch, wrong speaker, kanji in L<=400 child text, kanji beyond Japanese grades 1-2 in L401-600 child text (see world-15.md), broken logic, child's own grade wrong).
    A single reviewer's taste is NOT applied. When reviewers propose different `after` texts, pick the smallest natural one (you may merge).
    Reject findings that are wrong. Keep names, scenes and target grammar.
    - Same fix must be applied consistently: if a phrase is wrong in one field, fix the same phrase in its sibling fields (say/subtitleEn/subtitleJa,
      role-play en/ja, `conversation.lines`, `recap`) of that lesson — use grep on the world JSON to find siblings.
-   - Child's own grade: children at L301-400 are 2nd graders, L401-450 3rd graders. Text that makes the child a 6th grader / graduating /
+   - Child's own grade: children at L301-400 are 2nd graders, L401-600 3rd graders. Text that makes the child a 6th grader / graduating /
      entering junior high / "小6 はっぴょうかい" is objective: change to "ワールドN はっぴょうかい" / "our big show" (as in world-06..10), or make the
      older-kid content about Riko's/Haru's older sibling or "big kids" when the scene needs it. Keep it minimal and consistent within the world.
    - Reading/writing tasks for L<=400 ("Read it!", "Write it down", 音読 of sentences) → listen/say/look versions (as in world-10).
+     For L401-600 (3rd grade) letters and single short words are fine, but sentence reading/writing tasks → say versions (as in world-15).
    - Learning items (`vocab[].en`, `school.expressions[].en`, `tpr[].en`, `phonics.words`, `conversation.lines[].en`, `aiTask.targetExpressions`):
      change only for objective errors. If you change one, also change every reference in that world (slides `teacher.segments[i].slide.items`,
      say/subtitles, role-play, recap, targetExpressions) so `check:data` stays clean.
