@@ -174,7 +174,7 @@ export const WORLD_26: LessonRolePlay[] = [
     ]),
     T("Let's keep reading! Which scene do you like best?", "もっと よもう！ どの ばめんが いちばん すき？", [
       ["I like the dragon scene!", "ドラゴンの ばめんが すき！", "It's so exciting!", "すごく わくわく するよね！"],
-      ["I like the tower scene!", "とうの ばめんが すき！", "It's a little scary, but fun!", "ちょっと こわいけど、たのしいよね！"],
+      ["I like the forest scene!", "もりの ばめんが すき！", "It's a little scary, but fun!", "ちょっと こわいけど、たのしいよね！"],
       ["I like the 〇〇 scene.", "〇〇 の ばめんが すき。", "Nice! That's a good one.", "いいね！ いい ばめん だよね。"],
     ]),
   ], ["This play is going to be amazing!", "この げき、きっと すごく なるよ！"]),
@@ -361,7 +361,7 @@ export const WORLD_26: LessonRolePlay[] = [
     ]),
     T("What happens at the beginning?", "はじめに なにが おきるの？", [
       ["At the beginning, the dragon took the music box.", "はじめに、ドラゴンが オルゴールを とりました。", "Oh no! The music box!", "たいへん！ オルゴールが！"],
-      ["At the beginning, a dragon took a music box from the village.", "はじめに、ドラゴンが むらから オルゴールを とりました。", "Oh no! The poor village!", "たいへん！ むらの ひとが かわいそう！"],
+      ["At the beginning, a dragon took a music box from the town.", "はじめに、ドラゴンが まちから オルゴールを とりました。", "Oh no! The poor town!", "たいへん！ まちの ひとが かわいそう！"],
     ]),
     T("And then? What's the problem?", "それから？ じけんは なに？", [
       ["Suddenly, the lights went out.", "とつぜん、あかりが きえました。", "In the dark tower? How scary!", "くらい とうの なかで？ こわい！"],
@@ -392,8 +392,8 @@ export const WORLD_26: LessonRolePlay[] = [
       ["She feels so excited!", "すごく わくわく してる！", "Yes! She's free at last!", "そう！ やっと じゆうに なれたんだものね！"],
     ]),
     T("Now let's switch! You're Mr. Hoot, and I'm the princess. Give me a line to say!", "こんどは こうたい しよう！ あなたが フートさんで、わたしが おひめさま。いう セリフを ちょうだい！", [
-      ["Try this line: \"I'm free!\"", "この セリフを いって みて。「わたしは じゆう！」", "OK. I'm free.", "わかった。わたしは じゆう。"],
-      ["Please say, \"I'm free!\"", "「わたしは じゆう！」って いって ください。", "OK. I'm free.", "わかった。わたしは じゆう。"],
+      ["Try this line: \"I'm free!\"", "この セリフを いって みて。「じゆうだ！」", "OK. I'm free.", "わかった。わたしは じゆう。"],
+      ["Please say, \"I'm free!\"", "「じゆうだ！」って いって ください。", "OK. I'm free.", "わかった。わたしは じゆう。"],
     ]),
     T("Was that good?", "いまの よかった？", [
       ["No. Say it with feeling!", "ううん。きもちを こめて いって！", "OK! I'm free! I'm free!", "わかった！ わたしは じゆう！ じゆうよ！"],
@@ -452,11 +452,11 @@ export const WORLD_26: LessonRolePlay[] = [
   ], ["Next time, let's share our cake!", "つぎは ケーキを わけっこ しようね！"]),
 
   L(769, "haru", [
-    T("Let's pretend I'm Mr. Hoot. Here's the script. Let's act out the stage directions! Ask me about the first one!", "ぼくが フートさんって ことに しよう。これが だいほん。トがきの とおりに うごいて みよう！ さいしょの トがきを きいて みて！", [
+    T("Let's pretend I'm Mr. Hoot. Here's the script. Let's act out the stage directions! Ask me about the first one!", "ぼくが フートさんって ことに しよう。これが だいほん。ト書きの とおりに うごいて みよう！ さいしょの ト書きを きいて みて！", [
       ["What does it say here?", "ここには なんて かいて あるの？", "It says, The knight enters from the left.", "「きしが ひだりから でて くる」って かいて あるよ。"],
-      ["What's the first stage direction?", "さいしょの トがきは なに？", "The knight enters from the left!", "きしが ひだりから でて くる！"],
+      ["What's the first stage direction?", "さいしょの ト書きは なに？", "The knight enters from the left!", "きしが ひだりから でて くる！"],
     ]),
-    T("Now let's switch! You read, and I'll act. What does it say next?", "こんどは こうたい しよう！ きみが よんで、ぼくが うごくね。つぎは なんて かいて ある？", [
+    T("Now let's switch! You tell me, and I'll act. What does it say next?", "こんどは こうたい しよう！ きみが おしえて、ぼくが うごくね。つぎは なんて かいて ある？", [
       ["It says, Walk to the center. Then, look up.", "「まんなかまで あるく。それから、うえを みる」って かいて ある。", "OK! I'm walking to the center, and now I'm looking up!", "わかった！ まんなかまで あるいて、こんどは うえを みてる！"],
       ["It says, The knight waves his sword.", "「きしが けんを ふる」って かいて ある。", "OK! I'm waving my sword!", "わかった！ けんを ふってる！"],
     ]),
@@ -468,15 +468,15 @@ export const WORLD_26: LessonRolePlay[] = [
       ["He picks up the key!", "かぎを ひろう！", "Yes! Then he opens the door.", "そう！ それから ドアを あけるんだ。"],
       ["He looks up at the bird!", "ことりを みあげる！", "Yes! Then he picks up the key.", "そう！ それから かぎを ひろうんだ。"],
     ]),
-    T("The scene looks great now. Was it fun to follow the directions?", "これで ばめんが すてきに なったね。トがきの とおりに うごくの、たのしかった？", [
+    T("The scene looks great now. Was it fun to follow the directions?", "これで ばめんが すてきに なったね。ト書きの とおりに うごくの、たのしかった？", [
       ["Yes! It was so fun!", "うん！ すごく たのしかった！", "I'm glad! Let's do the next scene.", "よかった！ つぎの ばめんも やろう。"],
       ["Yes! I want to try again!", "うん！ もう いちど やりたい！", "Sure! Let's do it from the top.", "いいよ！ さいしょから やろう。"],
     ]),
-  ], ["Stage directions make a scene great!", "トがきが あると ばめんが よく なるね！"]),
+  ], ["Stage directions make a scene great!", "ト書きが あると ばめんが よく なるね！"]),
 
   L(770, "riko", [
     T("Let's pretend I'm the dragon. Someone is knocking at my door. Who's there?", "わたしが ドラゴンって ことに しよう。だれかが ドアを たたいてる。だれ？", [
-      ["It's me, your friend!", "わたしだよ、ともだちの！", "Oh. Hello.", "あ。こんにちは。"],
+      ["It's me, your friend!", "わたしだよ、あなたの ともだちだよ！", "Oh. Hello.", "あ。こんにちは。"],
       ["It's me! We brought the music box back.", "わたしだよ！ オルゴールを かえしに きたよ。", "Oh. Thank you.", "あ。ありがとう。"],
     ]),
     T("Let's stop here. How was my line?", "ここで とめよう。わたしの セリフ、どうだった？", [
@@ -488,12 +488,12 @@ export const WORLD_26: LessonRolePlay[] = [
       ["Yes! One more time!", "うん！ もう いっかい！", "OK! I'm ready.", "うん！ じゅんび できたよ。"],
     ]),
     T("Here we go. Someone is knocking. Who's there?", "いくよ。だれかが ドアを たたいてる。だれ？", [
-      ["It's me, your friend! We brought the music box back.", "わたしだよ、ともだちの！ オルゴールを かえしに きたよ。", "Oh! My music box! Thank you so much!", "わあ！ わたしの オルゴール！ ほんとうに ありがとう！"],
+      ["It's me, your friend! We brought the music box back.", "わたしだよ、あなたの ともだちだよ！ オルゴールを かえしに きたよ。", "Oh! My music box! Thank you so much!", "わあ！ わたしの オルゴール！ ほんとうに ありがとう！"],
       ["It's your friend! Here's your music box.", "ともだちだよ！ はい、あなたの オルゴール。", "Oh! My music box! Thank you so much!", "わあ！ わたしの オルゴール！ ほんとうに ありがとう！"],
     ]),
     T("Now let's switch! You're the dragon, and I'm the friend. Knock, knock!", "こんどは こうたい しよう！ あなたが ドラゴンで、わたしが ともだち。コン、コン！", [
-      ["Who's there?", "だれ？", "It's me, your friend!", "わたしだよ、ともだちの！"],
-      ["Who's there? Is it the princess?", "だれ？ おひめさま？", "Yes! It's me, your friend!", "そう！ わたしだよ、ともだちの！"],
+      ["Who's there?", "だれ？", "It's me, your friend!", "わたしだよ、あなたの ともだちだよ！"],
+      ["Who's there? Is it the princess?", "だれ？ おひめさま？", "Yes! It's me, your friend!", "そう！ わたしだよ、あなたの ともだちだよ！"],
     ]),
     T("That was fun! Should we try the whole scene?", "たのしかった！ ばめんを ぜんぶ やって みる？", [
       ["Yes! From the top!", "うん！ さいしょから！", "OK! Places, everyone!", "わかった！ みんな、いちに ついて！"],
@@ -571,7 +571,7 @@ export const WORLD_26: LessonRolePlay[] = [
   ], ["Let's have the best show ever!", "さいこうの ショーに しよう！"]),
 
   L(774, "riko", [
-    T("I saw the start of the play. A princess and a knight climbed a tall tower. Then I had to leave!", "げきの はじめは みたの。おひめさまと きしが たかい とうに のぼったの。そこで でなくちゃ いけなくて！", [
+    T("Let's pretend I'm Lulu. I saw the start of the play. A princess and a knight climbed a tall tower. Then I had to leave!", "わたしが ルルって ことに しよう。げきの はじめは みたの。おひめさまと きしが たかい とうに のぼったの。そこで でなくちゃ いけなくて！", [
       ["What happened next?", "つぎに なにが おきたの？", "That's what I want to know! Please tell me.", "それを ききたいの！ おしえて。"],
       ["Oh no! You missed the best part!", "えー！ いちばん いい ところを みのがしたね！", "I know! Please tell me.", "そうなの！ おしえて。"],
     ]),
@@ -659,15 +659,15 @@ export const WORLD_26: LessonRolePlay[] = [
       ["A fox, a rabbit, and a bear.", "キツネと ウサギと クマ。", "Three characters! Fun!", "3にんの とうじょうじんぶつ！ たのしい！"],
       ["A fox, a rabbit, and a little bird.", "キツネと ウサギと ことり。", "A bird, too! Fun!", "ことりも！ たのしい！"],
     ]),
-    T("What does the fox say first? Write the name, then the line.", "キツネは さいしょに なんて いう？ なまえを かいて、それから セリフを かいてね。", [
-      ["Fox: \"Look at my new hat!\"", "キツネ「わたしの あたらしい ぼうしを みて！」", "Ha ha! He's so proud!", "あはは！ とても じまんげ だね！"],
-      ["Fox: \"Hello! Do you like my hat?\"", "キツネ「こんにちは！ わたしの ぼうし、すき？」", "Ha ha! He wants everyone to see it!", "あはは！ みんなに みて ほしいんだね！"],
+    T("What does the fox say first? Say the name, then the line.", "キツネは さいしょに なんて いう？ なまえを いって、それから セリフを いってね。", [
+      ["Fox: \"Look at my new hat!\"", "キツネ「みて、ぼくの あたらしい ぼうし！」", "Ha ha! He's so proud!", "あはは！ とても じまんげ だね！"],
+      ["Fox: \"Hello! Do you like my hat?\"", "キツネ「こんにちは！ ぼくの ぼうし、すき？」", "Ha ha! He wants everyone to see it!", "あはは！ みんなに みて ほしいんだね！"],
     ]),
-    T("Now write the next character's line!", "こんどは つぎの とうじょうじんぶつの セリフを かいて！", [
+    T("Now make the next character's line!", "こんどは つぎの とうじょうじんぶつの セリフを かんがえて！", [
       ["Rabbit: \"Wow! Can I try it on?\"", "ウサギ「わあ！ かぶって みても いい？」", "Ha ha! What a fun line!", "あはは！ たのしい セリフ！"],
       ["Rabbit: \"That hat is too big for you!\"", "ウサギ「その ぼうし、あなたには おおきすぎるよ！」", "Ha ha! So funny!", "あはは！ おもしろい！"],
     ]),
-  ], ["Let's read our script out loud!", "だいほんを こえに だして よもう！"]),
+  ], ["Let's act out our script!", "だいほんを えんじて みよう！"]),
 
   L(778, "riko", [
     T("We have time before dinner. What game should we play?", "ごはんまで じかんが あるね。なんの ゲームを しようか？", [
@@ -712,7 +712,7 @@ export const WORLD_26: LessonRolePlay[] = [
       ["Yes! I decided to try something new.", "うん！ あたらしい ことに ちょうせん する ことに したの。", "Wow! That's brave.", "わあ！ ゆうかん だね。"],
       ["Yes! I tried acting for the first time.", "うん！ はじめて えんぎに ちょうせん したの。", "Wow! That's brave.", "わあ！ ゆうかん だね。"],
     ]),
-    T("Mr. Hoot says there's a Village of Springs over the mountain. Do you want to go?", "フートさんが、やまの むこうに いずみの むらが あるって。いって みたい？", [
+    T("Mr. Hoot says there's a Village of Springs over the mountain. Do you want to go?", "フートさんが、やまの むこうに いずみの さとが あるって。いって みたい？", [
       ["Yes! I want to see the springs!", "うん！ いずみを みて みたい！", "Me too! Soon, we'll go there.", "わたしも！ もうすぐ いこうね。"],
       ["Yes, but I'll miss this theater.", "うん、でも この げきじょうと はなれるのは さびしい。", "Me too. It's a special place.", "わたしも。とくべつな ばしょ だもんね。"],
     ]),
@@ -739,7 +739,7 @@ export const WORLD_26: LessonRolePlay[] = [
       ["Yes! It was the best show ever!", "うん！ いままでで いちばんの ショー だった！", "I think so, too!", "ぼくも そう おもう！"],
       ["Yes, but I was a little nervous!", "うん、でも ちょっと きんちょう した！", "You didn't look nervous at all!", "ぜんぜん そう みえなかったよ！"],
     ]),
-    T("Listen! The theater is saying it, too. Play, play, play! What happened to the echoes?", "きいて！ げきじょうも いってる。プレイ、プレイ、プレイ！ こだまは どう なった？", [
+    T("Listen! The theater is saying it, too. Play, play, play! What happened to the echoes?", "きいて！ げきじょうも いってる。げき… げき… げき！ こだまは どう なった？", [
       ["The echoes are back!", "こだまが もどって きた！", "Yes! Loud and clear!", "うん！ おおきく はっきり！"],
       ["They're loud and clear again!", "また おおきく はっきり きこえる！", "Yes! You helped them!", "うん！ きみたちが たすけたんだ！"],
     ]),
@@ -747,5 +747,5 @@ export const WORLD_26: LessonRolePlay[] = [
       ["We did it!", "やったね！", "Yes, you did! Now take a bow!", "うん、やったね！ さあ、おじぎ して！"],
       ["Thank you, everyone!", "みんな、ありがとう！", "Thank you! Now take a bow!", "ありがとう！ さあ、おじぎ して！"],
     ]),
-  ], ["Let's switch back! I'm Birimo again. What an exciting show! I'm so proud of you!", "やくを もどそう！ ぼくは ビリモに もどるよ。なんて わくわく する ショー！ きみを ほこらしく おもうよ！"]),
+  ], ["Let's switch back! I'm Birimo again. What an exciting show! I'm so proud of you!", "やくを もどそう！ ぼくは ビリモに もどるよ。なんて わくわく する ショー！ ほんとうに よく がんばったね！"]),
 ];

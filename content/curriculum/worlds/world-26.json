@@ -3022,9 +3022,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Here's the point. One person? Add s. Riko plays. Haru plays. And the knight is a great role. Haru smiles. I'll be the best knight ever!",
-            "subtitleJa": "ポイント。ひとり なら s を つける。Riko plays、Haru plays。それに きしも すてきな やく。ハルくんが にっこり。「さいこうの きしに なるよ！」",
-            "subtitleEn": "Here's the point. One person? Add s. Riko plays. Haru plays. And the knight is a great role. Haru smiles. I'll be the best knight ever!",
+            "say": "Here's the point. Talking about one friend? Add s. Riko plays. Haru plays. And the knight is a great role. Haru smiles. I'll be the best knight ever!",
+            "subtitleJa": "ポイント。ともだち ひとりの ことを いう ときは s を つける。Riko plays、Haru plays。それに きしも すてきな やく。ハルくんが にっこり。「さいこうの きしに なるよ！」",
+            "subtitleEn": "Here's the point. Talking about one friend? Add s. Riko plays. Haru plays. And the knight is a great role. Haru smiles. I'll be the best knight ever!",
             "gesture": "nod",
             "slide": {
               "title": "Point",
@@ -3212,9 +3212,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "It's B! Haru plays the knight. One person, add s. Congratulations, you got it!",
-            "subtitleJa": "こたえは B！ Haru plays the knight。ひとり なら s を つける。おめでとう、せいかい！",
-            "subtitleEn": "It's B! Haru plays the knight. One person, add s. Congratulations, you got it!",
+            "say": "It's B! Haru plays the knight. One friend, add s. Congratulations, you got it!",
+            "subtitleJa": "こたえは B！ Haru plays the knight。ともだち ひとりの ことなら s を つける。おめでとう、せいかい！",
+            "subtitleEn": "It's B! Haru plays the knight. One friend, add s. Congratulations, you got it!",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -4137,8 +4137,8 @@
                   }
                 },
                 {
-                  "en": "I like the tower scene!",
-                  "ja": "とうの ばめんが すき！",
+                  "en": "I like the forest scene!",
+                  "ja": "もりの ばめんが すき！",
                   "reply": {
                     "en": "It's a little scary, but fun!",
                     "ja": "ちょっと こわいけど、たのしいよね！"
@@ -7457,9 +7457,9 @@
           {
             "kind": "words",
             "lang": "en",
-            "say": "Suddenly. Very fast, with no warning. I'm walking, walking… boom! Suddenly!",
-            "subtitleJa": "suddenly。すごく はやく、いきなり。あるいて、あるいて… ドーン！ suddenly！",
-            "subtitleEn": "Suddenly. Very fast, with no warning. I'm walking, walking… boom! Suddenly!",
+            "say": "Suddenly. All at once, with no warning. I'm walking, walking… boom! Suddenly!",
+            "subtitleJa": "suddenly。きゅうに、いきなり。あるいて、あるいて… ドーン！ suddenly！",
+            "subtitleEn": "Suddenly. All at once, with no warning. I'm walking, walking… boom! Suddenly!",
             "gesture": "mime",
             "slide": {
               "title": "Words",
@@ -7906,7 +7906,7 @@
           {
             "speaker": "Ms. Emma",
             "en": "Great! First, a problem. Then, luckily, some help. That's a good story.",
-            "ja": "すてき！ まず じけん。それから うまい ぐあいに たすけ。いい おはなしね。"
+            "ja": "すてき！ まず じけん。それから、よかった ことに たすけが くる。いい おはなしね。"
           }
         ],
         "aiTask": {
@@ -8227,7 +8227,7 @@
             "kind": "phonics",
             "lang": "en",
             "say": "A comma is a short pause. Three dots are a long pause. Your turn! The door is… locked! said the bird. Luckily, I have a key, said the bird.",
-            "subtitleJa": "コンマは みじかい ひとやすみ。てん みっつは ながい ひとやすみ。あなたの ばん！「ドアが… しまってる！」と ことり。「よかった、かぎが あるよ」と ことり。",
+            "subtitleJa": "コンマは みじかい ひとやすみ。てん みっつは ながい ひとやすみ。あなたの ばん！「ドアに… かぎが かかってる！」と ことり。「よかった、かぎが あるよ」と ことり。",
             "subtitleEn": "A comma is a short pause. Three dots are a long pause. Your turn! The door is… locked! said the bird. Luckily, I have a key, said the bird.",
             "gesture": "mime",
             "slide": {
@@ -9265,11 +9265,11 @@
                   }
                 },
                 {
-                  "en": "At the beginning, a dragon took a music box from the village.",
-                  "ja": "はじめに、ドラゴンが むらから オルゴールを とりました。",
+                  "en": "At the beginning, a dragon took a music box from the town.",
+                  "ja": "はじめに、ドラゴンが まちから オルゴールを とりました。",
                   "reply": {
-                    "en": "Oh no! The poor village!",
-                    "ja": "たいへん！ むらの ひとが かわいそう！"
+                    "en": "Oh no! The poor town!",
+                    "ja": "たいへん！ まちの ひとが かわいそう！"
                   }
                 }
               ]
@@ -9542,7 +9542,7 @@
             "kind": "phonics",
             "lang": "en",
             "say": "Sound time! Let's review our marks. Help! shouted the princess. Strong feeling! Let's write a play, said Riko. Short pause. The door is… locked! Long pause!",
-            "subtitleJa": "おとの じかん！ しるしの ふりかえり。「たすけて！」と おひめさま。つよい きもち！「げきを かこう」と リコちゃん。みじかい ひとやすみ。「ドアが… しまってる！」 ながい ひとやすみ！",
+            "subtitleJa": "おとの じかん！ しるしの ふりかえり。「たすけて！」と おひめさま。つよい きもち！「げきを かこう」と リコちゃん。みじかい ひとやすみ。「ドアに… かぎが かかってる！」 ながい ひとやすみ！",
             "subtitleEn": "Sound time! Let's review our marks. Help! shouted the princess. Strong feeling! Let's write a play, said Riko. Short pause. The door is… locked! Long pause!",
             "gesture": "point",
             "slide": {
@@ -9955,7 +9955,7 @@
               "answers": [
                 {
                   "en": "Try this line: \"I'm free!\"",
-                  "ja": "この セリフを いって みて。「わたしは じゆう！」",
+                  "ja": "この セリフを いって みて。「じゆうだ！」",
                   "reply": {
                     "en": "OK. I'm free.",
                     "ja": "わかった。わたしは じゆう。"
@@ -9963,7 +9963,7 @@
                 },
                 {
                   "en": "Please say, \"I'm free!\"",
-                  "ja": "「わたしは じゆう！」って いって ください。",
+                  "ja": "「じゆうだ！」って いって ください。",
                   "reply": {
                     "en": "OK. I'm free.",
                     "ja": "わかった。わたしは じゆう。"
@@ -11822,7 +11822,7 @@
             {
               "partner": {
                 "en": "Let's pretend I'm Mr. Hoot. Here's the script. Let's act out the stage directions! Ask me about the first one!",
-                "ja": "ぼくが フートさんって ことに しよう。これが だいほん。トがきの とおりに うごいて みよう！ さいしょの トがきを きいて みて！"
+                "ja": "ぼくが フートさんって ことに しよう。これが だいほん。ト書きの とおりに うごいて みよう！ さいしょの ト書きを きいて みて！"
               },
               "answers": [
                 {
@@ -11835,7 +11835,7 @@
                 },
                 {
                   "en": "What's the first stage direction?",
-                  "ja": "さいしょの トがきは なに？",
+                  "ja": "さいしょの ト書きは なに？",
                   "reply": {
                     "en": "The knight enters from the left!",
                     "ja": "きしが ひだりから でて くる！"
@@ -11845,8 +11845,8 @@
             },
             {
               "partner": {
-                "en": "Now let's switch! You read, and I'll act. What does it say next?",
-                "ja": "こんどは こうたい しよう！ きみが よんで、ぼくが うごくね。つぎは なんて かいて ある？"
+                "en": "Now let's switch! You tell me, and I'll act. What does it say next?",
+                "ja": "こんどは こうたい しよう！ きみが おしえて、ぼくが うごくね。つぎは なんて かいて ある？"
               },
               "answers": [
                 {
@@ -11918,7 +11918,7 @@
             {
               "partner": {
                 "en": "The scene looks great now. Was it fun to follow the directions?",
-                "ja": "これで ばめんが すてきに なったね。トがきの とおりに うごくの、たのしかった？"
+                "ja": "これで ばめんが すてきに なったね。ト書きの とおりに うごくの、たのしかった？"
               },
               "answers": [
                 {
@@ -11942,7 +11942,7 @@
           ],
           "closing": {
             "en": "Stage directions make a scene great!",
-            "ja": "トがきが あると ばめんが よく なるね！"
+            "ja": "ト書きが あると ばめんが よく なるね！"
           }
         }
       },
@@ -11974,9 +11974,9 @@
           {
             "kind": "goal",
             "lang": "en",
-            "say": "Today's goal. Read stage directions and move. Walk to the center. Then, look up. Enter from the left, and exit to the right.",
-            "subtitleJa": "きょうの ゴール。ト書きを よんで うごこう。「まんなかまで あるいて。それから、うえを みて。」「ひだりから でて きて、みぎへ さがって。」",
-            "subtitleEn": "Today's goal. Read stage directions and move. Walk to the center. Then, look up. Enter from the left, and exit to the right.",
+            "say": "Today's goal. Follow stage directions and move. Walk to the center. Then, look up. Enter from the left, and exit to the right.",
+            "subtitleJa": "きょうの ゴール。ト書きの とおりに うごこう。「まんなかまで あるいて。それから、うえを みて。」「ひだりから でて きて、みぎへ さがって。」",
+            "subtitleEn": "Today's goal. Follow stage directions and move. Walk to the center. Then, look up. Enter from the left, and exit to the right.",
             "gesture": "point",
             "slide": {
               "title": "Goal",
@@ -12288,9 +12288,9 @@
           {
             "kind": "wrap",
             "lang": "en",
-            "say": "What great actors! You can read stage directions and move. You can enter from the left and exit to the right. And you can ask, What does it say here? Next, go and talk with Haru! See you!",
-            "subtitleJa": "すてきな やくしゃたち！ ト書きを よんで うごけるね。ひだりから でて、みぎへ さがれるね。「ここには なんて かいて ある？」と きけるね。このあと ハルくんと おはなし してね！ またね！",
-            "subtitleEn": "What great actors! You can read stage directions and move. You can enter from the left and exit to the right. And you can ask, What does it say here? Next, go and talk with Haru! See you!",
+            "say": "What great actors! You can follow stage directions and move. You can enter from the left and exit to the right. And you can ask, What does it say here? Next, go and talk with Haru! See you!",
+            "subtitleJa": "すてきな やくしゃたち！ ト書きの とおりに うごけるね。ひだりから でて、みぎへ さがれるね。「ここには なんて かいて ある？」と きけるね。このあと ハルくんと おはなし してね！ またね！",
+            "subtitleEn": "What great actors! You can follow stage directions and move. You can enter from the left and exit to the right. And you can ask, What does it say here? Next, go and talk with Haru! See you!",
             "gesture": "clap",
             "slide": {
               "title": "Today's wrap-up",
@@ -12465,7 +12465,7 @@
               "answers": [
                 {
                   "en": "It's me, your friend!",
-                  "ja": "わたしだよ、ともだちの！",
+                  "ja": "わたしだよ、あなたの ともだちだよ！",
                   "reply": {
                     "en": "Oh. Hello.",
                     "ja": "あ。こんにちは。"
@@ -12537,7 +12537,7 @@
               "answers": [
                 {
                   "en": "It's me, your friend! We brought the music box back.",
-                  "ja": "わたしだよ、ともだちの！ オルゴールを かえしに きたよ。",
+                  "ja": "わたしだよ、あなたの ともだちだよ！ オルゴールを かえしに きたよ。",
                   "reply": {
                     "en": "Oh! My music box! Thank you so much!",
                     "ja": "わあ！ わたしの オルゴール！ ほんとうに ありがとう！"
@@ -12564,7 +12564,7 @@
                   "ja": "だれ？",
                   "reply": {
                     "en": "It's me, your friend!",
-                    "ja": "わたしだよ、ともだちの！"
+                    "ja": "わたしだよ、あなたの ともだちだよ！"
                   }
                 },
                 {
@@ -12572,7 +12572,7 @@
                   "ja": "だれ？ おひめさま？",
                   "reply": {
                     "en": "Yes! It's me, your friend!",
-                    "ja": "そう！ わたしだよ、ともだちの！"
+                    "ja": "そう！ わたしだよ、あなたの ともだちだよ！"
                   }
                 }
               ]
@@ -12785,7 +12785,7 @@
             "kind": "phonics",
             "lang": "en",
             "say": "Now, the marks. Who's there? asked the dragon. The question mark goes inside. Oh… thank you, said the dragon. A long pause. Your turn!",
-            "subtitleJa": "こんどは しるし。「だれだ？」と ドラゴンが きいた。はてなは なかに 入れる。「あ… ありがとう」と ドラゴン。ながい ひとやすみ。あなたの ばん！",
+            "subtitleJa": "こんどは しるし。「だれだ？」と ドラゴンが きいた。はてなは なかに 入れる。「あ… ありがとう」と ドラゴン。… で ながく まを とるよ。あなたの ばん！",
             "subtitleEn": "Now, the marks. Who's there? asked the dragon. The question mark goes inside. Oh… thank you, said the dragon. A long pause. Your turn!",
             "gesture": "mime",
             "slide": {
@@ -13088,7 +13088,7 @@
           {
             "speaker": "Haru",
             "en": "And a sword. Can I make it out of cardboard?",
-            "ja": "それと けんも。だんボールで つくって いい？"
+            "ja": "それと けんも。ダンボールで つくって いい？"
           },
           {
             "speaker": "Birimo",
@@ -13354,7 +13354,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Look! Kiko has a crystal crown. Riko says, It's beautiful! Now we need a cape for the knight. Haru says, And a sword. Can I make it out of cardboard?",
-            "subtitleJa": "みて！ キコちゃんが クリスタルの かんむりを もって いるよ。リコちゃん「きれい！ あとは きしの マントが いるね。」 ハルくん「それと けんも。だんボールで つくって いい？」",
+            "subtitleJa": "みて！ キコちゃんが クリスタルの かんむりを もって いるよ。リコちゃん「きれい！ あとは きしの マントが いるね。」 ハルくん「それと けんも。ダンボールで つくって いい？」",
             "subtitleEn": "Look! Kiko has a crystal crown. Riko says, It's beautiful! Now we need a cape for the knight. Haru says, And a sword. Can I make it out of cardboard?",
             "gesture": "open_hands",
             "slide": {
@@ -13370,9 +13370,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Birimo asks, What else do we need? My dragon wings! Kiko says, I can sew the cape. I'll use red cloth. Else means other things. What else? Tell me more!",
-            "subtitleJa": "ビリモ「ほかに なにが いる？ ぼくの ドラゴンの はね！」 キコちゃん「わたし、マントを ぬえるよ。あかい ぬのを つかうね。」 else は「ほかの もの」。What else？ は「もっと おしえて！」だよ。",
-            "subtitleEn": "Birimo asks, What else do we need? My dragon wings! Kiko says, I can sew the cape. I'll use red cloth. Else means other things. What else? Tell me more!",
+            "say": "Birimo asks, What about my dragon wings? Kiko says, I can sew the cape. I'll use red cloth. What else do we need? Else means other things. What else? Tell me more!",
+            "subtitleJa": "ビリモ「ぼくの ドラゴンの はねは？」 キコちゃん「わたし、マントを ぬえるよ。あかい ぬのを つかうね。」 What else do we need? は「ほかに なにが いる？」。else は「ほかの もの」。What else？ は「もっと おしえて！」だよ。",
+            "subtitleEn": "Birimo asks, What about my dragon wings? Kiko says, I can sew the cape. I'll use red cloth. What else do we need? Else means other things. What else? Tell me more!",
             "gesture": "nod",
             "slide": {
               "title": "Talk",
@@ -14285,7 +14285,7 @@
       "vocab": [
         {
           "en": "luck",
-          "ja": "うん",
+          "ja": "うん（ラッキー）",
           "emoji": "🍀",
           "core": true,
           "abstract": true
@@ -14943,7 +14943,7 @@
           {
             "speaker": "Riko",
             "en": "The door is locked! Is anyone there?",
-            "ja": "ドアが しまってる！ だれか いますか？"
+            "ja": "ドアに かぎが かかってる！ だれか いますか？"
           },
           {
             "speaker": "Kiko",
@@ -14967,8 +14967,8 @@
           }
         ],
         "aiTask": {
-          "goalJa": "げきの まんなかを みのがした リコに、おはなしを すぎた ことの いいかたで つたえよう（The princess opened the gate. など）",
-          "starterEn": "I saw the start of the play. A princess and a knight climbed a tall tower. Then I had to leave!",
+          "goalJa": "リコが ルルの やくを するよ。げきの まんなかを みのがした ルルに、おはなしを すぎた ことの いいかたで つたえよう（The princess opened the gate. など）",
+          "starterEn": "Let's pretend I'm Lulu. I saw the start of the play. A princess and a knight climbed a tall tower. Then I had to leave!",
           "targetExpressions": [
             "The princess opened the gate.",
             "What happened next? ― The lights went out!",
@@ -14980,8 +14980,8 @@
           "turns": [
             {
               "partner": {
-                "en": "I saw the start of the play. A princess and a knight climbed a tall tower. Then I had to leave!",
-                "ja": "げきの はじめは みたの。おひめさまと きしが たかい とうに のぼったの。そこで でなくちゃ いけなくて！"
+                "en": "Let's pretend I'm Lulu. I saw the start of the play. A princess and a knight climbed a tall tower. Then I had to leave!",
+                "ja": "わたしが ルルって ことに しよう。げきの はじめは みたの。おひめさまと きしが たかい とうに のぼったの。そこで でなくちゃ いけなくて！"
               },
               "answers": [
                 {
@@ -15213,9 +15213,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Haru is the narrator. One day, a princess and a knight climbed a tall tower. Riko knocks. The door is locked! Kiko flies in. I found the key! Riko says, The princess opened the gate. I'm free!",
-            "subtitleJa": "ハルくんは ナレーター。「ある ひ、おひめさまと きしが たかい とうに のぼりました。」 リコちゃんが ノック。「ドアが しまってる！」 キコちゃんが とんで くる。「かぎを みつけたよ！」 リコちゃん「おひめさまは もんを あけました。じゆうだ！」",
-            "subtitleEn": "Haru is the narrator. One day, a princess and a knight climbed a tall tower. Riko knocks. The door is locked! Kiko flies in. I found the key! Riko says, The princess opened the gate. I'm free!",
+            "say": "Haru is the narrator. One day, a princess and a knight climbed a tall tower. What happened next? The lights went out! Riko knocks. The door is locked! Kiko flies in. I found the key! Riko says, The princess opened the gate. I'm free!",
+            "subtitleJa": "ハルくんは ナレーター。「ある ひ、おひめさまと きしが たかい とうに のぼりました。」 つぎに どう なったの？ あかりが きえたんだ！ リコちゃんが ノック。「ドアに かぎが かかってる！」 キコちゃんが とんで くる。「かぎを みつけたよ！」 リコちゃん「おひめさまは もんを あけました。じゆうだ！」",
+            "subtitleEn": "Haru is the narrator. One day, a princess and a knight climbed a tall tower. What happened next? The lights went out! Riko knocks. The door is locked! Kiko flies in. I found the key! Riko says, The princess opened the gate. I'm free!",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
@@ -15230,9 +15230,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "What happened next? The lights went out! Birimo the dragon says, Please stay. I was so lonely. In the end, they played music together. A happy ending!",
-            "subtitleJa": "つぎに どう なったの？ あかりが きえたんだ！ ドラゴンの ビリモ「いかないで。ずっと さびしかったんだ。」 さいごに、みんなで いっしょに おんがくを ならしました。ハッピーエンド！",
-            "subtitleEn": "What happened next? The lights went out! Birimo the dragon says, Please stay. I was so lonely. In the end, they played music together. A happy ending!",
+            "say": "What happened next? Birimo the dragon says, Please stay. I was so lonely. In the end, they played music together. A happy ending!",
+            "subtitleJa": "つぎに どう なったの？ ドラゴンの ビリモ「いかないで。ずっと さびしかったんだ。」 さいごに、みんなで いっしょに おんがくを ならしました。ハッピーエンド！",
+            "subtitleEn": "What happened next? Birimo the dragon says, Please stay. I was so lonely. In the end, they played music together. A happy ending!",
             "gesture": "nod",
             "slide": {
               "title": "Talk",
@@ -16863,7 +16863,7 @@
           },
           {
             "speaker": "Kiko",
-            "en": "A fox and a rabbit. The fox says, 'Look at my new hat!'",
+            "en": "A fox and a rabbit. The fox says, \"Look at my new hat!\"",
             "ja": "キツネと ウサギ。キツネは「みて、ぼくの あたらしい ぼうし！」って いうの。"
           },
           {
@@ -16883,7 +16883,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ハルと いっしょに みじかい だいほんを つくろう。Narrator: One day, ～. と とうじょうじんぶつの セリフを かこう",
+          "goalJa": "ハルと いっしょに みじかい だいほんを つくろう。Narrator: One day, ～. と とうじょうじんぶつの セリフを かんがえて いって みよう",
           "starterEn": "Let's write a short script together! How does the narrator start?",
           "targetExpressions": [
             "Narrator: One day, a fox found a magic hat.",
@@ -16976,13 +16976,13 @@
             },
             {
               "partner": {
-                "en": "What does the fox say first? Write the name, then the line.",
-                "ja": "キツネは さいしょに なんて いう？ なまえを かいて、それから セリフを かいてね。"
+                "en": "What does the fox say first? Say the name, then the line.",
+                "ja": "キツネは さいしょに なんて いう？ なまえを いって、それから セリフを いってね。"
               },
               "answers": [
                 {
                   "en": "Fox: \"Look at my new hat!\"",
-                  "ja": "キツネ「わたしの あたらしい ぼうしを みて！」",
+                  "ja": "キツネ「みて、ぼくの あたらしい ぼうし！」",
                   "reply": {
                     "en": "Ha ha! He's so proud!",
                     "ja": "あはは！ とても じまんげ だね！"
@@ -16990,7 +16990,7 @@
                 },
                 {
                   "en": "Fox: \"Hello! Do you like my hat?\"",
-                  "ja": "キツネ「こんにちは！ わたしの ぼうし、すき？」",
+                  "ja": "キツネ「こんにちは！ ぼくの ぼうし、すき？」",
                   "reply": {
                     "en": "Ha ha! He wants everyone to see it!",
                     "ja": "あはは！ みんなに みて ほしいんだね！"
@@ -17000,8 +17000,8 @@
             },
             {
               "partner": {
-                "en": "Now write the next character's line!",
-                "ja": "こんどは つぎの とうじょうじんぶつの セリフを かいて！"
+                "en": "Now make the next character's line!",
+                "ja": "こんどは つぎの とうじょうじんぶつの セリフを かんがえて！"
               },
               "answers": [
                 {
@@ -17024,8 +17024,8 @@
             }
           ],
           "closing": {
-            "en": "Let's read our script out loud!",
-            "ja": "だいほんを こえに だして よもう！"
+            "en": "Let's act out our script!",
+            "ja": "だいほんを えんじて みよう！"
           }
         }
       },
@@ -17057,9 +17057,9 @@
           {
             "kind": "goal",
             "lang": "en",
-            "say": "Today's goal. Write a script. First the name, then the line. Narrator: One day, a fox found a magic hat. Fox: Look at my new hat!",
-            "subtitleJa": "きょうの ゴール。だいほんを かこう。まず なまえ、それから セリフ。ナレーター：ある ひ、キツネが まほうの ぼうしを みつけました。キツネ：「みて、ぼくの あたらしい ぼうし！」",
-            "subtitleEn": "Today's goal. Write a script. First the name, then the line. Narrator: One day, a fox found a magic hat. Fox: Look at my new hat!",
+            "say": "Today's goal. Make a script. First the name, then the line. Narrator: One day, a fox found a magic hat. Fox: Look at my new hat!",
+            "subtitleJa": "きょうの ゴール。だいほんを つくろう。まず なまえ、それから セリフ。ナレーター：ある ひ、キツネが まほうの ぼうしを みつけました。キツネ：「みて、ぼくの あたらしい ぼうし！」",
+            "subtitleEn": "Today's goal. Make a script. First the name, then the line. Narrator: One day, a fox found a magic hat. Fox: Look at my new hat!",
             "gesture": "point",
             "slide": {
               "title": "Goal",
@@ -17146,7 +17146,7 @@
               "items": [
                 "I wrote a short script. Narrator: One day, a fox found a magic hat.",
                 "That's interesting! Who are the characters?",
-                "A fox and a rabbit. The fox says, 'Look at my new hat!'"
+                "A fox and a rabbit. The fox says, \"Look at my new hat!\""
               ],
               "emoji": "🦊"
             }
@@ -17192,7 +17192,7 @@
             "kind": "phonics",
             "lang": "en",
             "say": "I N G is the thing that makes you feel it. The story is interesting! And pop your P. Pink paper props pop on the purple stage!",
-            "subtitleJa": "ing は きもちに させる もの。The story is interesting! そして p を ぱっと。Pink paper props pop on the purple stage！",
+            "subtitleJa": "ing は ひとを その きもちに させる もの。The story is interesting! そして p を ぱっと。Pink paper props pop on the purple stage！",
             "subtitleEn": "I N G is the thing that makes you feel it. The story is interesting! And pop your P. Pink paper props pop on the purple stage!",
             "gesture": "mime",
             "slide": {
@@ -17358,9 +17358,9 @@
           {
             "kind": "wrap",
             "lang": "en",
-            "say": "Super writing! You can write a narrator's line and a character's line. Try eight to ten lines at home. Next, go and talk with Haru! See you!",
-            "subtitleJa": "すばらしい かきかた！ ナレーターの セリフと とうじょうじんぶつの セリフが かけるね。おうちで 8〜10 ぎょう かいて みてね。このあと ハルくんと おはなし してね！ バイバイ！",
-            "subtitleEn": "Super writing! You can write a narrator's line and a character's line. Try eight to ten lines at home. Next, go and talk with Haru! See you!",
+            "say": "Super job! You can make a narrator's line and a character's line. Try making eight to ten lines at home. Next, go and talk with Haru! See you!",
+            "subtitleJa": "すばらしい！ ナレーターの セリフと とうじょうじんぶつの セリフが つくれるね。おうちで 8〜10 ぎょう つくって みてね。このあと ハルくんと おはなし してね！ バイバイ！",
+            "subtitleEn": "Super job! You can make a narrator's line and a character's line. Try making eight to ten lines at home. Next, go and talk with Haru! See you!",
             "gesture": "clap",
             "slide": {
               "title": "Today's wrap-up",
@@ -18278,7 +18278,7 @@
             {
               "partner": {
                 "en": "Mr. Hoot says there's a Village of Springs over the mountain. Do you want to go?",
-                "ja": "フートさんが、やまの むこうに いずみの むらが あるって。いって みたい？"
+                "ja": "フートさんが、やまの むこうに いずみの さとが あるって。いって みたい？"
               },
               "answers": [
                 {
@@ -18472,7 +18472,7 @@
             "kind": "phonics",
             "lang": "en",
             "say": "Sound review! Voice up, full of feeling. Thank you so much! The show was amazing. I N G is the thing that makes you feel it. And the exclamation mark goes inside. We're free! shouted the friends.",
-            "subtitleJa": "おとの ふりかえり！ こえを あげて、きもちを こめて。Thank you so much! The show was amazing。ing は きもちに させる もの。びっくりマークは なかに いれるよ。\"We're free!\" shouted the friends。",
+            "subtitleJa": "おとの ふりかえり！ こえを あげて、きもちを こめて。Thank you so much! The show was amazing。ing は ひとを その きもちに させる もの。びっくりマークは なかに いれるよ。\"We're free!\" shouted the friends。",
             "subtitleEn": "Sound review! Voice up, full of feeling. Thank you so much! The show was amazing. I N G is the thing that makes you feel it. And the exclamation mark goes inside. We're free! shouted the friends.",
             "gesture": "mime",
             "slide": {
@@ -18929,7 +18929,7 @@
             {
               "partner": {
                 "en": "Listen! The theater is saying it, too. Play, play, play! What happened to the echoes?",
-                "ja": "きいて！ げきじょうも いってる。プレイ、プレイ、プレイ！ こだまは どう なった？"
+                "ja": "きいて！ げきじょうも いってる。げき… げき… げき！ こだまは どう なった？"
               },
               "answers": [
                 {
@@ -18977,7 +18977,7 @@
           ],
           "closing": {
             "en": "Let's switch back! I'm Birimo again. What an exciting show! I'm so proud of you!",
-            "ja": "やくを もどそう！ ぼくは ビリモに もどるよ。なんて わくわく する ショー！ きみを ほこらしく おもうよ！"
+            "ja": "やくを もどそう！ ぼくは ビリモに もどるよ。なんて わくわく する ショー！ ほんとうに よく がんばったね！"
           }
         }
       },
@@ -19122,9 +19122,9 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "World 26 sound review! Voice up! I did it! I N G is the thing. The show is exciting. E D is how I feel. I'm surprised! A comma is a short pause. Good idea, said Ms. Emma.",
-            "subtitleJa": "ワールド26 の おとの ふりかえり！ こえを あげて！ I did it! ing は きもちに させる もの。The show is exciting。ed は じぶんの きもち。I'm surprised! コンマは みじかい ま。\"Good idea,\" said Ms. Emma。",
-            "subtitleEn": "World 26 sound review! Voice up! I did it! I N G is the thing. The show is exciting. E D is how I feel. I'm surprised! A comma is a short pause. Good idea, said Ms. Emma.",
+            "say": "World 26 sound review! Voice up! I did it! I N G is the thing that makes you feel it. The show is exciting. E D is how I feel. I'm surprised! A comma is a short pause. Good idea, said Ms. Emma.",
+            "subtitleJa": "ワールド26 の おとの ふりかえり！ こえを あげて！ I did it! ing は ひとを その きもちに させる もの。The show is exciting。ed は じぶんの きもち。I'm surprised! コンマは みじかい ま。\"Good idea,\" said Ms. Emma。",
+            "subtitleEn": "World 26 sound review! Voice up! I did it! I N G is the thing that makes you feel it. The show is exciting. E D is how I feel. I'm surprised! A comma is a short pause. Good idea, said Ms. Emma.",
             "gesture": "point",
             "slide": {
               "title": "Sounds",
