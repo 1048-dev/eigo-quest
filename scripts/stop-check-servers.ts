@@ -28,6 +28,15 @@ function imageOf(pid: number): string {
   return /^"([^"]+)"/.exec(out.trim())?.[1] ?? "";
 }
 
+// --orphans（--orphans-only）: 確認の とちゅうで のこった chrome-headless-shell（Playwright の）と、ログを 見る tail -f（Git Bash の tail.exe）を とめる。
+// --orphans-only の ときは うごいて いる サーバー・DB には さわらない
+if ((process.argv.includes("--orphans") || process.argv.includes("--orphans-only")) && isWin) {
+  for (const img of ["chrome-headless-shell.exe", "tail.exe"]) {
+    const r = spawnSync("taskkill", ["/IM", img, "/F"], { encoding: "utf8" });
+    console.log(`${r.status === 0 ? "✔" : "-"} ${img}: ${(r.stdout ?? "").split(/\r?\n/).filter(Boolean).length} こ`);
+  }
+}
+if (process.argv.includes("--orphans-only")) process.exit(0);
 for (const { port, pid } of listeners()) {
   const img = imageOf(pid);
   if (img.toLowerCase() !== "node.exe") { console.log(`- ${port}: pid ${pid}（${img || "?"}）は node では ない ので のこす`); continue; }

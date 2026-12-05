@@ -316,7 +316,8 @@ async function main() {
       let used = 0;
       try {
         while (next < todo.length && !stopped) {
-          if (MAX_MS && Date.now() - startedAt.getTime() > MAX_MS) { stopped = true; break; }
+          // --max-minutes を すぎた・.tmp/qa-final/STOP（ファイル）が ある → あたらしい ものを はじめずに おわる（--resume で つづき）
+          if ((MAX_MS && Date.now() - startedAt.getTime() > MAX_MS) || existsSync(path.join(WORK, "STOP"))) { stopped = true; break; }
           const job = todo[next++];
           if (!browser || used >= 30 || !browser.isConnected()) {
             await browser?.close().catch(() => undefined);
