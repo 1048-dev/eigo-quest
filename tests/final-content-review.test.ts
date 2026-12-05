@@ -29,4 +29,9 @@ describe("FINAL 3: フォニックスの「さいしょ／さいごの おと」
     const sun = phonicsItems(1).find((i) => i.text === "sun")!;
     expect(letterTip(sun, "s")).toBe(sun.ja);
   });
+
+  it("k は「c と k は …」の コツを つかう（L141 kitten）", () => {
+    const kitten = phonicsItems(141).find((i) => i.text === "kitten")!;
+    expect(letterTip(kitten, "k")).toMatch(/^c と k は /);
+  });
 });

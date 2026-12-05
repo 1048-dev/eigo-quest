@@ -72,7 +72,7 @@ id: `greeting`
 |---|---|---|---|---|---|
 | Good morning! / Good afternoon! / Good evening! | 1+ | L3 | 367 / 164 / 68 / 59 / 59 |  | Time-of-day greetings (school textbook unit). |
 | Hi, everyone! / Good morning, everyone! | 1+ | L4 | 142 / 160 / 98 / 140 / 115 |  | Teacher opening. |
-| Welcome back! | 1+ | L71 | 26 / 13 / 14 / 12 / 6 |  | Teacher opening for a lesson that continues a story. |
+| Welcome back! | 1+ | L71 | 28 / 13 / 14 / 12 / 6 |  | Teacher opening for a lesson that continues a story. |
 | Hi there! / Hey! | 1+ | L84 | 24 / 50 / 17 / 19 / 22 |  | Casual, between friends. |
 
 **Avoid**
@@ -172,7 +172,7 @@ id: `goodbye`
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
 | Bye-bye! | 1–2 | L2 | 258 / 194 / 0 / 0 / 0 | ✓ auto-fix | Warm with 6–8-year-olds. From Stage 3 it sounds babyish from a teacher: use See you! / Bye! |
-| See you next time! / See you tomorrow! / See you later! / See you soon! | 1+ | L2 | 149 / 56 / 53 / 23 / 2 |  |  |
+| See you next time! / See you tomorrow! / See you later! / See you soon! | 1+ | L2 | 153 / 56 / 53 / 23 / 2 |  |  |
 | Bye for now! / Take care! / Have a nice day! | 1+ | L1 | 84 / 42 / 73 / 4 / 6 |  |  |
 | Good night! | 1+ | L102 | 90 / 60 / 39 / 0 / 1 |  | Only when going to bed or leaving at night. |
 

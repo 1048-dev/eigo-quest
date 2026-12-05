@@ -96,7 +96,7 @@
           "emoji": "🌍"
         }
       ],
-      "teacherScript": "ワールド5「じかんの塔」へ ようこそ！きょうは じかんの あいさつ。あさは Good morning. ごごは Good afternoon. ねる まえは Good night. とうの 大きな とけいと いっしょに いってみよう。",
+      "teacherScript": "ワールド5「じかんの とう」へ ようこそ！きょうは じかんの あいさつ。あさは Good morning. ごごは Good afternoon. ねる まえは Good night. とうの おおきな とけいと いっしょに いってみよう。",
       "conversation": {
         "scene": "Morning at the foot of the Tower of Time",
         "sceneJa": "じかんのとうの まえの あさ",
@@ -403,7 +403,7 @@
           {
             "kind": "phonics",
             "lang": "mix",
-            "say": "Sound time! S and t. St, st. ことばの おわりの s と t を くっつけて st。トの あとに オを いれないで、いきだけで おわろう。",
+            "say": "Sound time! S and t. ことばの おわりの s と t を くっつけるよ。トの あとに オを いれないで、いきだけで おわろう。",
             "subtitleJa": "おとの じかん！ おわりの s と t で st。「ト」の あとに「オ」を いれないで、いきだけで おわろう。",
             "subtitleEn": "Sound time! S and t. St, st.",
             "gesture": "mime",
@@ -419,7 +419,7 @@
           {
             "kind": "phonics",
             "lang": "mix",
-            "say": "Listen. Nest. Best. Fast. List. ne-st、be-st。You're the best! これは ビリモの くちぐせ だよ。Your turn!",
+            "say": "Listen. Nest. Best. Fast. List. You're the best! これは ビリモの くちぐせ だよ。Your turn!",
             "subtitleJa": "nest・best・fast・list。You're the best!（みんな さいこう！）は ビリモの くちぐせ。あなたの ばん！",
             "subtitleEn": "Listen. Nest. Best. Fast. List. You're the best! Your turn!",
             "gesture": "point",
@@ -539,9 +539,9 @@
           {
             "kind": "repeat",
             "lang": "mix",
-            "say": "Your turn. What time is it now? いまの じかんに あう あいさつを えらんで、げんきに いってね。",
-            "subtitleJa": "あなたの ばん。いま なんじ？ いまの じかんに あう あいさつを いってね。",
-            "subtitleEn": "Your turn. What time is it now?",
+            "say": "Your turn. Is it morning, afternoon, or night? いまの じかんに あう あいさつを えらんで、げんきに いってね。",
+            "subtitleJa": "あなたの ばん。いまは あさ？ ごご？ よる？ いまの じかんに あう あいさつを いってね。",
+            "subtitleEn": "Your turn. Is it morning, afternoon, or night?",
             "gesture": "open_hands",
             "slide": {
               "title": "いってみよう",
@@ -965,7 +965,7 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Birimo spins the globe. Let's spin the globe! Stop! Kenya! In Kenya, people say Jambo. It's hello! ケニアの こんにちは は ジャンボ。おおきな ぞうさんの なまえ みたいで おもしろいね。",
+            "say": "Birimo spins the globe. Let's spin the globe! Stop! Kenya! In Kenya, people say Jambo. It's hello! ケニアの こんにちは は ジャンボ。げんきな ひびきの あいさつ だね。",
             "subtitleJa": "ビリモ「ちきゅうぎを まわそう！ ストップ！ ケニア！」 エマせんせい「ケニアでは ジャンボと いうよ。こんにちは の ことだよ！」",
             "subtitleEn": "Let's spin the globe! Stop! Kenya! / In Kenya, people say Jambo. It's hello!",
             "gesture": "open_hands",
@@ -1028,7 +1028,7 @@
           {
             "kind": "phonics",
             "lang": "mix",
-            "say": "Sound time! N and d. Nd, nd. おわりの n と d を くっつけて nd。ハンドの ドは、ちいさく みじかく いおう。",
+            "say": "Sound time! N and d. おわりの n と d を くっつけるよ。ハンドの ドは、ちいさく みじかく いおう。",
             "subtitleJa": "おとの じかん！ おわりの n と d で nd。「ハンド」の「ド」は ちいさく みじかく。",
             "subtitleEn": "Sound time! N and d. Nd, nd.",
             "gesture": "mime",
@@ -1305,7 +1305,8 @@
           "en": "breakfast",
           "ja": "あさごはん",
           "emoji": "🍳",
-          "core": true
+          "core": true,
+          "abstract": true
         },
         {
           "en": "toast",
@@ -1323,7 +1324,7 @@
           "emoji": "🥚"
         }
       ],
-      "teacherScript": "せかいの あさごはんを のぞいて みよう。イギリスは トースト、日本は ごはんと みそしる、メキシコは トルティーヤ。「What's for breakfast?」「I like toast.」と いってみよう。",
+      "teacherScript": "せかいの あさごはんを のぞいて みよう。イギリスは トースト、にほんは ごはんと みそしる、メキシコは トルティーヤ。「What's for breakfast?」「I like toast.」と いってみよう。",
       "conversation": {
         "scene": "A world breakfast table in the tower kitchen",
         "sceneJa": "とうの キッチンで せかいの あさごはん",
@@ -1492,7 +1493,7 @@
       "recap": {
         "highlightsJa": [
           "せかいの あさごはんを くらべたね",
-          "What's for breakfast? ― I like toast. と いえたよ",
+          "What's for breakfast? と きいて、I like toast. と いえたよ",
           "おわりの mp（camp, jump）を よめたよ"
         ]
       },
@@ -1645,7 +1646,7 @@
           {
             "kind": "phonics",
             "lang": "mix",
-            "say": "Sound time! M and p. Mp, mp. くちを とじて ンー、そのまま ぱっと p。くちびるが ポンって ひらくよ。",
+            "say": "Sound time! M and p. くちを とじて ンー、そのまま ぱっと p。くちびるが ポンって ひらくよ。",
             "subtitleJa": "おとの じかん！ おわりの m と p で mp。くちを とじて m、そのまま ぱっと p。",
             "subtitleEn": "Sound time! M and p. Mp, mp.",
             "gesture": "mime",
@@ -1781,9 +1782,9 @@
           {
             "kind": "repeat",
             "lang": "mix",
-            "say": "Your turn. What's for breakfast? あなたの すきな あさごはんを I like の あとに いれて、please も つけて みよう。",
+            "say": "Your turn. What do you like for breakfast? あなたの すきな あさごはんを I like の あとに いれて、please も つけて みよう。",
             "subtitleJa": "あなたの ばん。すきな あさごはんを I like ～. で いって、～, please. も つけてみよう。",
-            "subtitleEn": "Your turn. What's for breakfast? I like ～. ～, please.",
+            "subtitleEn": "Your turn. What do you like for breakfast? I like ～. ～, please.",
             "gesture": "open_hands",
             "slide": {
               "title": "いってみよう",
@@ -1945,7 +1946,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "わかれの あいさつも せかいで ちがうよ。スペインでは Adios、イタリアでは Ciao。英語では See you later. や Have a nice day! きょうは とうの もんで みんなを みおくろう。",
+      "teacherScript": "わかれの あいさつも せかいで ちがうよ。スペインでは Adios、イタリアでは Ciao。えいごでは See you later. や Have a nice day! きょうは とうの もんで みんなを みおくろう。",
       "conversation": {
         "scene": "Saying goodbye to Birimo's friends at the tower gate",
         "sceneJa": "とうの もんで ビリモの ともだちを みおくる",
@@ -2044,7 +2045,7 @@
               "answers": [
                 {
                   "en": "Have a nice day!",
-                  "ja": "よい いちにちを！",
+                  "ja": "いい 1にちを！",
                   "reply": {
                     "en": "Thank you! You, too!",
                     "ja": "ありがとう！ きみもね！"
@@ -2068,7 +2069,7 @@
               "answers": [
                 {
                   "en": "Goodbye! Have a nice day!",
-                  "ja": "さようなら！ よい いちにちを！",
+                  "ja": "さようなら！ いい 1にちを！",
                   "reply": {
                     "en": "You, too! Bye!",
                     "ja": "きみもね！ バイバイ！"
@@ -2247,7 +2248,7 @@
           {
             "kind": "phonics",
             "lang": "mix",
-            "say": "Sound check! st, nd, mp. おわりの ふたつの おとを ききくらべよう。Must. Land. Pump. Vest.",
+            "say": "Sound check! おわりの ふたつの おとを ききくらべよう。Must. Land. Pump. Vest.",
             "subtitleJa": "おとの チェック！ st・nd・mp。おわりの 2つの おとを ききくらべよう。must・land・pump・vest。",
             "subtitleEn": "Sound check! st, nd, mp. Must. Land. Pump. Vest.",
             "gesture": "point",
@@ -2434,7 +2435,7 @@
           {
             "kind": "wrap",
             "lang": "mix",
-            "say": "You said See you later and Have a nice day! You know Adios, too. st、nd、mp の ききくらべも ばっちり。このあと ビリモと おはなし してみてね。See you later!",
+            "say": "You said See you later and Have a nice day! You know Adios, too. おわりの おとの ききくらべも ばっちり。このあと ビリモと おはなし してみてね。See you later!",
             "subtitleJa": "See you later. と Have a nice day! が いえたね。アディオスも しったよ。st・nd・mp も ばっちり。このあと ビリモと おはなし してみてね。またあとでね！",
             "subtitleEn": "You said See you later and Have a nice day! You know Adios, too. See you later!",
             "gesture": "wave",
@@ -2478,7 +2479,7 @@
         ],
         "testPoints": [
           "あいさつ → じこしょうかい → すきな あさごはん → わかれの あいさつ を つなげて いえる",
-          "ごまつブレンド st nd mp を よめる"
+          "おわりの ブレンド st nd mp を よめる"
         ]
       },
       "tpr": [
@@ -2622,8 +2623,8 @@
             },
             {
               "partner": {
-                "en": "I'm Riko. Who are you?",
-                "ja": "わたしは リコ。あなたは だれ？"
+                "en": "I'm Riko. What's your name?",
+                "ja": "わたしは リコ。あなたの なまえは？"
               },
               "answers": [
                 {
@@ -2687,7 +2688,7 @@
                   "ja": "またね。",
                   "reply": {
                     "en": "See you later! Have a nice day!",
-                    "ja": "またね！ よい いちにちを！"
+                    "ja": "またね！ いい 1にちを！"
                   }
                 },
                 {
@@ -2850,7 +2851,7 @@
           {
             "kind": "phonics",
             "lang": "mix",
-            "say": "Sound review! st, nd, mp. Rest. Band. Stamp. Dust. おわりの ふたつの おと、おぼえて いるかな？",
+            "say": "Sound review! Rest. Band. Stamp. Dust. おわりの ふたつの おと、おぼえて いるかな？",
             "subtitleJa": "おとの ふりかえり！ st・nd・mp。rest・band・stamp・dust。",
             "subtitleEn": "Sound review! st, nd, mp. Rest. Band. Stamp. Dust.",
             "gesture": "point",
@@ -3037,7 +3038,7 @@
           {
             "kind": "wrap",
             "lang": "mix",
-            "say": "What a party! You said hello and your name. You told us your favorite breakfast. And you said See you later! st、nd、mp の ふりかえりも ばっちり。このあと リコちゃんと おはなし してみてね。Bye-bye!",
+            "say": "What a party! You said hello and your name. You told us your favorite breakfast. And you said See you later! おわりの おとの ふりかえりも ばっちり。このあと リコちゃんと おはなし してみてね。Bye-bye!",
             "subtitleJa": "すてきな パーティー！ あいさつ・なまえ・すきな あさごはん・See you later! まで いえたね。st・nd・mp も ばっちり。このあと リコちゃんと おはなし してみてね。バイバイ！",
             "subtitleEn": "What a party! You said hello and your name. You told us your favorite breakfast. And you said See you later! Bye-bye!",
             "gesture": "clap",
@@ -4674,7 +4675,7 @@
           {
             "kind": "phonics",
             "lang": "mix",
-            "say": "Sound time! F and t. Ft, ft. したの くちびるに うえの はを あてて f、そして t。ふーっと いきを だしてから、とん。",
+            "say": "Sound time! F and t. したの くちびるに うえの はを あてて f、そして t。ふーっと いきを だしてから、とん。",
             "subtitleJa": "おとの じかん！ おわりの f と t で ft。したくちびるに うえの はを あてて f、そして t。",
             "subtitleEn": "Sound time! F and t. Ft, ft.",
             "gesture": "mime",
@@ -5277,7 +5278,7 @@
           {
             "kind": "phonics",
             "lang": "mix",
-            "say": "Sound check! nt, lk, ft. Went. Print. Left. Milk. おわりの ふたつの おとを、ききくらべて みよう。",
+            "say": "Sound check! Went. Print. Left. Milk. おわりの ふたつの おとを、ききくらべて みよう。",
             "subtitleJa": "おとの チェック！ nt・lk・ft。went・print・left・milk。ききくらべよう。",
             "subtitleEn": "Sound check! nt, lk, ft. Went. Print. Left. Milk.",
             "gesture": "point",
@@ -5464,7 +5465,7 @@
           {
             "kind": "wrap",
             "lang": "mix",
-            "say": "Hot day, swim. Cold day, snowman! You can say It's hot. Let's swim. nt、lk、ft の ききくらべも できたね。このあと ハルくんと おはなし してみてね。See you!",
+            "say": "Hot day, swim. Cold day, snowman! You can say It's hot. Let's swim. おわりの おとの ききくらべも できたね。このあと ハルくんと おはなし してみてね。See you!",
             "subtitleJa": "あつい ひは およぐ、さむい ひは ゆきだるま！ It's hot. Let's swim. と いえたね。nt・lk・ft も ききくらべたよ。このあと ハルくんと おはなし してみてね。またね！",
             "subtitleEn": "Hot day, swim. Cold day, snowman! You can say It's hot. Let's swim. See you!",
             "gesture": "clap",
@@ -5508,7 +5509,7 @@
         ],
         "testPoints": [
           "てんきを きいて、てんきに あう あそびに さそえる",
-          "ごまつブレンド nt lk ft を よめる"
+          "おわりの ブレンド nt lk ft を よめる"
         ]
       },
       "tpr": [
@@ -5624,7 +5625,7 @@
             {
               "partner": {
                 "en": "Let's make a plan for today! Now you ask me!",
-                "ja": "きょうの けいかくを たてよう！ わたしに きいてみて！"
+                "ja": "きょうの よていを きめよう！ わたしに きいてみて！"
               },
               "answers": [
                 {
@@ -5728,7 +5729,7 @@
           ],
           "closing": {
             "en": "Good plan! Sunny or rainy, we have fun!",
-            "ja": "いい けいかく！ はれでも あめでも たのしいね！"
+            "ja": "いい よてい！ はれでも あめでも たのしいね！"
           }
         }
       },
@@ -5824,7 +5825,7 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Let's make a plan for today. How's the weather? It's sunny now. Let's play tag outside! エマ先生が てんきを きいて、ハルくんは はれ だから そとで おにごっこ！",
+            "say": "Let's make a plan for today. How's the weather? It's sunny now. Let's play tag outside! エマせんせいが てんきを きいて、ハルくんは はれ だから そとで おにごっこ！",
             "subtitleJa": "エマせんせい「きょうの よていを きめよう。てんきは どう？」 ハルくん「いまは はれ。そとで おにごっこ しよう！」",
             "subtitleEn": "Let's make a plan for today. How's the weather? / It's sunny now. Let's play tag outside!",
             "gesture": "open_hands",
@@ -5874,7 +5875,7 @@
           {
             "kind": "phonics",
             "lang": "mix",
-            "say": "Sound review! nt, lk, ft. Sent. Milk. Soft. Plant. おわりの ふたつの おと、まだ おぼえて いるかな？",
+            "say": "Sound review! Sent. Milk. Soft. Plant. おわりの ふたつの おと、まだ おぼえて いるかな？",
             "subtitleJa": "おとの ふりかえり！ nt・lk・ft。sent・milk・soft・plant。",
             "subtitleEn": "Sound review! nt, lk, ft. Sent. Milk. Soft. Plant.",
             "gesture": "point",
@@ -6061,7 +6062,7 @@
           {
             "kind": "wrap",
             "lang": "mix",
-            "say": "Fantastic! You asked about the weather. You made a plan with Let's play. nt、lk、ft の ふりかえりも ばっちり。このあと リコちゃんと おはなし してみてね。See you next time!",
+            "say": "Fantastic! You asked about the weather. You made a plan with Let's play. おわりの おとの ふりかえりも ばっちり。このあと リコちゃんと おはなし してみてね。See you next time!",
             "subtitleJa": "すごい！ てんきを きいて、Let's play ～. で よていを たてられたね。nt・lk・ft も ばっちり。このあと リコちゃんと おはなし してみてね。また こんどね！",
             "subtitleEn": "Fantastic! You asked about the weather. You made a plan with Let's play. See you next time!",
             "gesture": "clap",
@@ -6175,7 +6176,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "じかんの塔には 7つの へやが あるよ。1つずつ ようびの へや！ きょうは Monday、Tuesday、Wednesday、Thursday。「What day is it?」「It's Monday.」",
+      "teacherScript": "じかんの とうには 7つの へやが あるよ。1つずつ ようびの へや！ きょうは Monday、Tuesday、Wednesday、Thursday。「What day is it?」「It's Monday.」",
       "conversation": {
         "scene": "The seven day rooms of the Tower of Time",
         "sceneJa": "じかんのとうの 7つの ようびの へや",
@@ -6333,9 +6334,9 @@
           {
             "kind": "greet",
             "lang": "mix",
-            "say": "Good morning, everyone! Welcome to the Tower of Time! じかんの とうに とうちゃく！ This tower has seven rooms. この とうには へやが 7つも あるんだって。なにが あるのかな？ わくわく するね。",
-            "subtitleJa": "みんな、おはよう！ じかんの とうへ ようこそ！ この とうには へやが 7つ。なにが あるのかな？",
-            "subtitleEn": "Good morning, everyone! Welcome to the Tower of Time! This tower has seven rooms.",
+            "say": "Good morning, everyone! Welcome back to the Tower of Time! きょうも じかんの とうで ぼうけん！ This tower has seven rooms. この とうには へやが 7つも あるんだって。なにが あるのかな？ わくわく するね。",
+            "subtitleJa": "みんな、おはよう！ じかんの とうへ おかえり！ この とうには へやが 7つ。なにが あるのかな？",
+            "subtitleEn": "Good morning, everyone! Welcome back to the Tower of Time! This tower has seven rooms.",
             "gesture": "wave",
             "slide": {
               "title": "なんようび？",
@@ -7069,7 +7070,7 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Here's the point. ようびを こたえる ときは It's ＋ ようび。It's Sunday. うれしい ときは、Yay! It's Friday! と げんきに いってみてね。ようびは いつも 大もじで はじまるよ。",
+            "say": "Here's the point. ようびを こたえる ときは It's と ようび。It's Sunday. うれしい ときは、Yay! It's Friday! と げんきに いってみてね。ようびは いつも おおもじで はじまるよ。",
             "subtitleJa": "ポイント：こたえは It's ＋ ようび。うれしい ときは Yay! It's Friday! ようびは いつも おおもじで はじまる。",
             "subtitleEn": "Here's the point. It's Sunday. Yay! It's Friday!",
             "gesture": "nod",
@@ -7491,7 +7492,7 @@
                   "ja": "うん、すき！ サッカー すき。",
                   "reply": {
                     "en": "Cool! Let's play on Monday!",
-                    "ja": "かっこいい！ げつようびに やろう！"
+                    "ja": "いいね！ げつようびに やろう！"
                   }
                 },
                 {
@@ -8068,8 +8069,8 @@
                   "en": "Let's play on Monday!",
                   "ja": "げつようびに あそぼう！",
                   "reply": {
-                    "en": "Sorry. I have piano on Monday. Sunday is good!",
-                    "ja": "ごめんね。げつようびは ピアノが あるの。にちようびなら いいよ！"
+                    "en": "Sorry. I have swimming on Monday. Sunday is good!",
+                    "ja": "ごめんね。げつようびは すいえいが あるの。にちようびなら いいよ！"
                   }
                 },
                 {
@@ -8150,7 +8151,7 @@
           {
             "kind": "greet",
             "lang": "mix",
-            "say": "Hi, everyone! The weekend is coming! もうすぐ しゅうまつ。Look at this big calendar on the tower wall. とうの かべに 大きな カレンダーが あるよ。みんなで あそぶ よていを たてよう！",
+            "say": "Hi, everyone! The weekend is coming! もうすぐ しゅうまつ。Look at this big calendar on the tower wall. とうの かべに おおきな カレンダーが あるよ。みんなで あそぶ よていを たてよう！",
             "subtitleJa": "みんな、こんにちは！ もうすぐ しゅうまつ。とうの かべの おおきな カレンダーで、あそぶ よていを たてよう！",
             "subtitleEn": "Hi, everyone! The weekend is coming! Look at this big calendar on the tower wall.",
             "gesture": "wave",
@@ -8463,9 +8464,9 @@
           {
             "kind": "wrap",
             "lang": "mix",
-            "say": "Super! You can invite a friend. Let's play on Saturday! You can say, Sorry, too. nests や lamps の s も いえたね。このあと リコちゃんと おはなし してみてね。See you on Sunday!",
-            "subtitleJa": "すごい！ Let's play on Saturday! で さそえて、Sorry. も いえたね。nests や lamps の s も ばっちり。このあと リコちゃんと おはなし してみてね。にちようびに またね！",
-            "subtitleEn": "Super! You can invite a friend. Let's play on Saturday! You can say, Sorry, too. See you on Sunday!",
+            "say": "Super! You can invite a friend. Let's play on Saturday! You can say, Sorry, too. nests や lamps の s も いえたね。このあと リコちゃんと おはなし してみてね。See you next time!",
+            "subtitleJa": "すごい！ Let's play on Saturday! で さそえて、Sorry. も いえたね。nests や lamps の s も ばっちり。このあと リコちゃんと おはなし してみてね。また こんどね！",
+            "subtitleEn": "Super! You can invite a friend. Let's play on Saturday! You can say, Sorry, too. See you next time!",
             "gesture": "clap",
             "slide": {
               "title": "きょうの まとめ",
@@ -8706,7 +8707,7 @@
             {
               "partner": {
                 "en": "And Wednesday? Let's make a plan!",
-                "ja": "すいようびは？ けいかくを たてよう！"
+                "ja": "すいようびは？ よていを きめよう！"
               },
               "answers": [
                 {
@@ -9060,9 +9061,9 @@
           {
             "kind": "wrap",
             "lang": "mix",
-            "say": "Amazing work! You made a weekly schedule. You said the day, your favorite day, and a plan. sk、lp、s の おとも ばっちり。このあと キコちゃんと おはなし してみてね。See you next week!",
-            "subtitleJa": "すばらしい！ 1しゅうかんの よていひょうが できたね。ようび・すきな ようび・よていが いえたよ。sk、lp、s の おとも ばっちり。このあと キコちゃんと おはなし してみてね。また らいしゅう！",
-            "subtitleEn": "Amazing work! You made a weekly schedule. You said the day, your favorite day, and a plan. See you next week!",
+            "say": "Amazing work! You made a weekly schedule. You said the day, your favorite day, and a plan. sk、lp、s の おとも ばっちり。このあと キコちゃんと おはなし してみてね。See you next time!",
+            "subtitleJa": "すばらしい！ 1しゅうかんの よていひょうが できたね。ようび・すきな ようび・よていが いえたよ。sk、lp、s の おとも ばっちり。このあと キコちゃんと おはなし してみてね。また こんどね！",
+            "subtitleEn": "Amazing work! You made a weekly schedule. You said the day, your favorite day, and a plan. See you next time!",
             "gesture": "clap",
             "slide": {
               "title": "きょうの まとめ",
@@ -9173,7 +9174,7 @@
           "emoji": "🔔"
         }
       ],
-      "teacherScript": "じかんの塔の てっぺんには 大きな とけい。「What time is it?」「It's seven o'clock.」 ○じ ちょうどは o'clock と いうよ。とけいを みて こたえよう。",
+      "teacherScript": "じかんの とうの てっぺんには おおきな とけい。「What time is it?」「It's seven o'clock.」 ○じ ちょうどは o'clock と いうよ。とけいを みて こたえよう。",
       "conversation": {
         "scene": "The great clock at the top of the tower",
         "sceneJa": "とうの てっぺんの おおきな とけい",
@@ -9339,7 +9340,7 @@
           {
             "kind": "greet",
             "lang": "mix",
-            "say": "Hello, everyone! We climbed to the top of the tower. とうの てっぺんに ついたよ。Listen! Tick, tock, tick, tock. なんの おとかな？ 大きな とけいが あるね！",
+            "say": "Hello, everyone! We climbed to the top of the tower. とうの てっぺんに ついたよ。Listen! Tick, tock, tick, tock. なんの おとかな？ おおきな とけいが あるね！",
             "subtitleJa": "みんな、こんにちは！ とうの てっぺんに ついたよ。きいて！ チク、タク。おおきな とけいが あるね！",
             "subtitleEn": "Hello, everyone! We climbed to the top of the tower. Listen! Tick, tock, tick, tock.",
             "gesture": "wave",
@@ -9753,7 +9754,7 @@
           "swimming",
           "hopping"
         ],
-        "tipJa": "run → running、sit → sitting。みじかい ことばは おわりの もじを もう1つ ふやして ing！ swi-mm-ing。"
+        "tipJa": "run → running、sit → sitting。run や sit は おわりの もじを もう1つ ふやして ing！ swi-mm-ing。"
       },
       "vocab": [
         {
@@ -9778,7 +9779,7 @@
           "emoji": "🛁"
         }
       ],
-      "teacherScript": "1日には いろいろな じかんが あるね。あさごはん、おひるごはん、ばんごはん、おふろ。「It's breakfast time.」のように いうよ。",
+      "teacherScript": "1にちには いろいろな じかんが あるね。あさごはん、おひるごはん、ばんごはん、おふろ。「It's breakfast time.」のように いうよ。",
       "conversation": {
         "scene": "The tower clock rings for each part of the day",
         "sceneJa": "とうの とけいが じかんごとに なる",
@@ -9823,7 +9824,7 @@
             {
               "partner": {
                 "en": "Ding! Look at the clock! What time is it?",
-                "ja": "チン！ とけいを みて！ なんじ？"
+                "ja": "ディン！ とけいを みて！ なんじ？"
               },
               "answers": [
                 {
@@ -9847,7 +9848,7 @@
             {
               "partner": {
                 "en": "Ding! It's twelve o'clock. Is it lunchtime or bath time?",
-                "ja": "チン！ 12じだよ。おひるごはんの じかん？ おふろの じかん？"
+                "ja": "ディン！ 12じだよ。おひるごはんの じかん？ おふろの じかん？"
               },
               "answers": [
                 {
@@ -9871,7 +9872,7 @@
             {
               "partner": {
                 "en": "Ding! The sun is going down. What time is it?",
-                "ja": "チン！ おひさまが しずんで いくよ。なんじ？"
+                "ja": "ディン！ おひさまが しずんで いくよ。なんじ？"
               },
               "answers": [
                 {
@@ -9895,7 +9896,7 @@
             {
               "partner": {
                 "en": "Ding! After dinner... splash! What time is it?",
-                "ja": "チン！ ばんごはんの あとは… バシャッ！ なんの じかん？"
+                "ja": "ディン！ ばんごはんの あとは… バシャッ！ なんの じかん？"
               },
               "answers": [
                 {
@@ -9919,7 +9920,7 @@
           ],
           "closing": {
             "en": "Ding! You know all the times!",
-            "ja": "チン！ ぜんぶの じかんが わかったね！"
+            "ja": "ディン！ ぜんぶの じかんが わかったね！"
           }
         }
       },
@@ -10080,8 +10081,8 @@
           {
             "kind": "phonics",
             "lang": "mix",
-            "say": "Sound time! ing again. run は running。みじかい ことばは、おわりの もじを もう 1つ ふやして ing だよ。",
-            "subtitleJa": "おとの じかん！ また ing。みじかい ことばは おわりの もじを 1つ ふやして ing。",
+            "say": "Sound time! ing again. run は running。run や sit は、おわりの もじを もう 1つ ふやして ing だよ。",
+            "subtitleJa": "おとの じかん！ また ing。run や sit は おわりの もじを 1つ ふやして ing。",
             "subtitleEn": "Sound time! ing again.",
             "gesture": "mime",
             "slide": {
@@ -10309,7 +10310,7 @@
           }
         ],
         "testPoints": [
-          "It's ～ o'clock. を かいたり いったり できる",
+          "It's ～ o'clock. を きいたり いったり できる",
           "Wake up! / It's bedtime. を いえる"
         ]
       },
@@ -10351,7 +10352,7 @@
           "drinking",
           "standing"
         ],
-        "tipJa": "おわりが ブレンドや ダイグラフの ことばにも ing。camp → camping、fish → fishing、drink → drinking。そのまま ing を くっつけよう！"
+        "tipJa": "おわりに もじが 2つ ある ことばにも ing。camp → camping、fish → fishing、drink → drinking。そのまま ing を くっつけよう！"
       },
       "vocab": [
         {
@@ -10377,7 +10378,7 @@
           "emoji": "🪥"
         }
       ],
-      "teacherScript": "あさ 7じ、めざましが なったら「Wake up! It's seven o'clock.」。よるに なったら「It's bedtime. Good night.」。1日の はじまりと おわりの ことばだよ。",
+      "teacherScript": "あさ 7じ、めざましが なったら「Wake up! It's seven o'clock.」。よるに なったら「It's bedtime. Good night.」。1にちの はじまりと おわりの ことばだよ。",
       "conversation": {
         "scene": "Morning and night in the tower bedroom",
         "sceneJa": "とうの しんしつの あさと よる",
@@ -10661,7 +10662,7 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "こんどは よるの ばめん。リコちゃん。Now it's nine o'clock at night. It's bedtime. エマ先生。Brush your teeth. Good night, everyone. よるは It's bedtime. と Good night. で おやすみの あいさつ。",
+            "say": "こんどは よるの ばめん。リコちゃん。Now it's nine o'clock at night. It's bedtime. エマせんせい。Brush your teeth. Good night, everyone. よるは It's bedtime. と Good night. で おやすみの あいさつ。",
             "subtitleJa": "リコちゃん「いまは よるの 9じ。ねる じかん。」 エマせんせい「はを みがいてね。みんな、おやすみ。」 よるは It's bedtime. と Good night.",
             "subtitleEn": "Now it's nine o'clock at night. It's bedtime. / Brush your teeth. Good night, everyone.",
             "gesture": "nod",
@@ -10677,8 +10678,8 @@
           {
             "kind": "phonics",
             "lang": "mix",
-            "say": "Sound time! ing again. camp、fish、drink みたいに おわりが ブレンドや ダイグラフの ことばは、そのまま ing を くっつけるよ。",
-            "subtitleJa": "おとの じかん！ おわりが ブレンドや ダイグラフの ことばは、そのまま ing を くっつける。",
+            "say": "Sound time! ing again. camp、fish、drink みたいに おわりに もじが 2つ ある ことばは、そのまま ing を くっつけるよ。",
+            "subtitleJa": "おとの じかん！ おわりに もじが 2つ ある ことばは、そのまま ing を くっつける。",
             "subtitleEn": "Sound time! ing again.",
             "gesture": "mime",
             "slide": {
@@ -10948,7 +10949,7 @@
           "shopping",
           "spinning"
         ],
-        "tipJa": "get → getting、dig → digging、shop → shopping。みじかい ことばは もじを ふやして ing。shopping の さいしょの sh も わすれずに！"
+        "tipJa": "get → getting、dig → digging、shop → shopping。おわりの もじを 1つ ふやして ing。shopping の さいしょの sh も わすれずに！"
       },
       "vocab": [
         {
@@ -11281,8 +11282,8 @@
           {
             "kind": "phonics",
             "lang": "mix",
-            "say": "Sound time! ing. get は getting。みじかい ことばは もじを ふやして ing だったね。",
-            "subtitleJa": "おとの じかん！ ing。みじかい ことばは もじを ふやして ing。",
+            "say": "Sound time! ing. get は getting。run や sit と おなじで、もじを ふやして ing だね。",
+            "subtitleJa": "おとの じかん！ ing。run や sit と おなじで、もじを ふやして ing。",
             "subtitleEn": "Sound time! ing.",
             "gesture": "mime",
             "slide": {
@@ -11854,7 +11855,7 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Birimo says, Right! Next! It's twelve o'clock in Tokyo. Haru says, It's lunchtime in Tokyo! Riko says, And in London, it's three o'clock at night. It's bedtime! 3じ でも、ロンドンは よなか なんだね。",
+            "say": "Birimo says, Right! Next! It's twelve o'clock in Tokyo. Haru says, It's lunchtime in Tokyo! Riko says, And in London, it's three o'clock at night. It's bedtime! とうきょうは おひる でも、ロンドンは よなか なんだね。",
             "subtitleJa": "ビリモ「せいかい！ つぎ！ とうきょうは 12じ。」 ハルくん「とうきょうは おひるごはんの じかん！」 リコちゃん「ロンドンは よなかの 3じ。ねる じかん！」",
             "subtitleEn": "Right! Next! It's twelve o'clock in Tokyo. / It's lunchtime in Tokyo! / And in London, it's three o'clock at night. It's bedtime!",
             "gesture": "open_hands",
@@ -12398,7 +12399,7 @@
           {
             "kind": "words",
             "lang": "mix",
-            "say": "Pencil. えんぴつ。pen と pencil、にてるね。おわりの cil まで いおう。Pencil!",
+            "say": "Pencil. えんぴつ。pen と pencil、にてるね。おわりの シル まで いおう。Pencil!",
             "subtitleJa": "pencil は「えんぴつ」。pen と にてるね。おわりまで いおう。",
             "subtitleEn": "Pencil. Pencil!",
             "gesture": "point",
@@ -12770,7 +12771,7 @@
           "puppet",
           "muffin"
         ],
-        "tipJa": "mag-net、bas-ket、pup-pet、muf-fin。2つに わけると かんたん！ どれも みじかい ぼいんが 2つ。"
+        "tipJa": "mag-net、bas-ket、pup-pet、muf-fin。2つに わけると かんたん！ どれも みじかい おとが 2つ。"
       },
       "vocab": [
         {
@@ -13129,8 +13130,8 @@
           {
             "kind": "phonics",
             "lang": "mix",
-            "say": "Pup, pet. Puppet! Muf, fin. Muffin! どれも みじかい 母音が 2つ。Your turn! Magnet, basket, puppet, muffin!",
-            "subtitleJa": "pup と pet で puppet。muf と fin で muffin。どれも みじかい ぼいんが 2つ。あなたの ばん！",
+            "say": "Pup, pet. Puppet! Muf, fin. Muffin! どれも みじかい おとが 2つ。Your turn! Magnet, basket, puppet, muffin!",
+            "subtitleJa": "pup と pet で puppet。muf と fin で muffin。どれも みじかい おとが 2つ。あなたの ばん！",
             "subtitleEn": "Pup, pet. Puppet! Muf, fin. Muffin! Your turn! Magnet, basket, puppet, muffin!",
             "gesture": "point",
             "slide": {
@@ -13732,7 +13733,7 @@
           {
             "kind": "phonics",
             "lang": "mix",
-            "say": "Sound time! Break it into two. Den, tist. Dentist! dentist の おわりには、ならった st が かくれてるね。In, sect. Insect!",
+            "say": "Sound time! Break it into two. Den, tist. Dentist! dentist の おわりには、ならった s と t の おとが かくれてるね。In, sect. Insect!",
             "subtitleJa": "おとの じかん！ 2つに わけよう。den と tist で dentist。おわりに st が かくれてるね。in と sect で insect！",
             "subtitleEn": "Sound time! Break it into two. Den, tist. Dentist! In, sect. Insect!",
             "gesture": "point",
@@ -14126,7 +14127,7 @@
             {
               "partner": {
                 "en": "Let's draw! How many pumpkins do you have?",
-                "ja": "かこう！ かぼちゃは いくつ かいた？"
+                "ja": "かこう！ かぼちゃは いくつ ある？"
               },
               "answers": [
                 {
@@ -15220,7 +15221,7 @@
           "crust",
           "stand"
         ],
-        "tipJa": "はじめも おわりも ブレンド！ st-a-mp、bl-e-nd、cr-u-st、st-a-nd。まんなかの みじかい ぼいんを はさんで よもう。"
+        "tipJa": "はじめも おわりも ブレンド！ st-a-mp、bl-e-nd、cr-u-st、st-a-nd。まんなかの みじかい おとを はさんで よもう。"
       },
       "vocab": [
         {
@@ -15579,7 +15580,7 @@
           {
             "kind": "phonics",
             "lang": "mix",
-            "say": "Sound review! はじめも おわりも ブレンド。まんなかの みじかい 母音を はさんで よもう。St, a, mp. Stamp! Bl, e, nd. Blend!",
+            "say": "Sound review! はじめも おわりも ブレンド。まんなかの みじかい おとを はさんで よもう。St-a-mp. Stamp! Bl-e-nd. Blend!",
             "subtitleJa": "おとの ふりかえり！ はじめも おわりも ブレンド。st-a-mp で stamp、bl-e-nd で blend！",
             "subtitleEn": "Sound review! St, a, mp. Stamp! Bl, e, nd. Blend!",
             "gesture": "point",
@@ -15597,7 +15598,7 @@
           {
             "kind": "phonics",
             "lang": "mix",
-            "say": "Cr, u, st. Crust! パンの みみ だよ。St, a, nd. Stand! あなたの ばん。Stamp, blend, crust, stand!",
+            "say": "Cr-u-st. Crust! パンの みみ だよ。St-a-nd. Stand! あなたの ばん。Stamp, blend, crust, stand!",
             "subtitleJa": "cr-u-st で crust、パンの みみ。st-a-nd で stand。あなたの ばん！",
             "subtitleEn": "Cr, u, st. Crust! St, a, nd. Stand! Stamp, blend, crust, stand!",
             "gesture": "point",
@@ -15810,7 +15811,7 @@
         ],
         "testPoints": [
           "ごごの ようすを じこく・あそび・もちもので しょうかいできる",
-          "ごまつブレンド nt ft sk を よめる"
+          "おわりの ブレンド nt ft sk を よめる"
         ]
       },
       "tpr": [
@@ -16202,7 +16203,7 @@
           {
             "kind": "phonics",
             "lang": "mix",
-            "say": "Sound review! はじめの ブレンドと おわりの ブレンド、どっちも きこえるかな？ Pr, i, nt. Print! Dr, i, ft. Drift!",
+            "say": "Sound review! はじめの ブレンドと おわりの ブレンド、どっちも きこえるかな？ Pr-i-nt. Print! Dr-i-ft. Drift!",
             "subtitleJa": "おとの ふりかえり！ はじめと おわりの ブレンド、きこえるかな？ pr-i-nt で print、dr-i-ft で drift！",
             "subtitleEn": "Sound review! Pr, i, nt. Print! Dr, i, ft. Drift!",
             "gesture": "point",
@@ -16220,7 +16221,7 @@
           {
             "kind": "phonics",
             "lang": "mix",
-            "say": "Fl, a, sk. Flask! のみものを いれる びん だよ。Pl, a, nt. Plant! あなたの ばん。Print, drift, flask, plant!",
+            "say": "Fl-a-sk. Flask! のみものを いれる びん だよ。Pl-a-nt. Plant! あなたの ばん。Print, drift, flask, plant!",
             "subtitleJa": "fl-a-sk で flask、のみものの びん。pl-a-nt で plant。あなたの ばん！",
             "subtitleEn": "Fl, a, sk. Flask! Pl, a, nt. Plant! Print, drift, flask, plant!",
             "gesture": "point",
@@ -16387,7 +16388,7 @@
           {
             "kind": "wrap",
             "lang": "mix",
-            "say": "Super! ごごの ようすを えいごで しょうかい できたね。Good afternoon. It's snack time. Let's play soccer! nt、ft、sk の ことばも よめたよ。このあと キコちゃんと おはなし してみてね。Bye-bye!",
+            "say": "Super! ごごの ようすを えいごで しょうかい できたね。Good afternoon. It's snack time. Let's play soccer! print、drift、flask の ことばも よめたよ。このあと キコちゃんと おはなし してみてね。Bye-bye!",
             "subtitleJa": "すごい！ ごごの ようすを えいごで しょうかい できたね。nt・ft・sk の ことばも よめたよ。このあと キコちゃんと おはなし してみてね。バイバイ！",
             "subtitleEn": "Super! Good afternoon. It's snack time. Let's play soccer! Bye-bye!",
             "gesture": "clap",
@@ -17442,7 +17443,7 @@
           {
             "kind": "phonics",
             "lang": "mix",
-            "say": "Sound review! おわりの ブレンドを きいてね。Sp, e, nd. Spend! Mi, lk. Milk! He, lp. Help!",
+            "say": "Sound review! おわりの ブレンドを きいてね。Sp-e-nd. Spend! Mi-lk. Milk! He-lp. Help!",
             "subtitleJa": "おとの ふりかえり！ おわりの ブレンド。sp-e-nd で spend、mi-lk で milk、he-lp で help！",
             "subtitleEn": "Sound review! Sp, e, nd. Spend! Mi, lk. Milk! He, lp. Help!",
             "gesture": "point",
@@ -17675,7 +17676,7 @@
         ],
         "testPoints": [
           "あいさつ・てんき・ようび・じこく・もちものを つなげて はっぴょうできる",
-          "ごまつブレンド・s・ing・2つに わけて よむ ことばを よめる"
+          "おわりの ブレンド・s・ing・2つに わけて よむ ことばを よめる"
         ]
       },
       "tpr": [
@@ -17750,7 +17751,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Congratulations! ワールド5 さいごの レッスン！まずは スピード TPR。そのあと「わたしの 1しゅうかん」はっぴょうかい。あいさつ、てんき、ようび、じこく、もちもの、ぜんぶ つかおう！つぎは ボスせんだよ。",
+      "teacherScript": "Congratulations! ワールド5 さいごの レッスン！まずは スピード チャレンジ。そのあと「わたしの 1しゅうかん」はっぴょうかい。あいさつ、てんき、ようび、じこく、もちもの、ぜんぶ つかおう！つぎは ボスせんだよ。",
       "conversation": {
         "scene": "The 'My Week' presentation at the top of the Tower of Time",
         "sceneJa": "じかんのとうの てっぺんで「わたしの 1しゅうかん」はっぴょうかい",
@@ -17922,7 +17923,7 @@
       },
       "recap": {
         "highlightsJa": [
-          "スピード TPR で ワールド5の めいれいを ふくしゅう",
+          "スピード チャレンジで ワールド5の めいれいを ふくしゅう",
           "あいさつ・てんき・ようび・じこく・もちものを ぜんぶ つかえたね",
           "おわりの ブレンド・s・ing・pic-nic を よめたよ。ワールド6では マジック e を ならうよ！"
         ]
@@ -18132,9 +18133,9 @@
           {
             "kind": "tpr",
             "lang": "mix",
-            "say": "Speed TPR! まずは ワールド1の めいれいから。おぼえてる？ Look! Stop! Come here! Go!",
-            "subtitleJa": "スピード TPR！ まずは ワールド1の めいれい。おぼえてる？ みて！ とまって！ きて！ いって！",
-            "subtitleEn": "Speed TPR! Look! Stop! Come here! Go!",
+            "say": "Speed challenge! まずは ワールド1の めいれいから。おぼえてる？ Look! Stop! Come here! Go!",
+            "subtitleJa": "スピード チャレンジ！ まずは ワールド1の めいれい。おぼえてる？ みて！ とまって！ きて！ いって！",
+            "subtitleEn": "Speed challenge! Look! Stop! Come here! Go!",
             "gesture": "mime",
             "slide": {
               "title": "からだで やってみよう",

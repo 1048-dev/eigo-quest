@@ -76,11 +76,11 @@ export const WORLD_05: LessonRolePlay[] = [
       ["Adios! See you later!", "アディオス！ またね！", "Ha ha! You speak Spanish!", "あはは！ スペインごが はなせるね！"],
     ]),
     T("Now I'm going to the park!", "こんどは こうえんに いくよ！", [
-      ["Have a nice day!", "よい いちにちを！", "Thank you! You, too!", "ありがとう！ きみもね！"],
+      ["Have a nice day!", "いい 1にちを！", "Thank you! You, too!", "ありがとう！ きみもね！"],
       ["Have fun! See you later!", "たのしんでね！ またね！", "Thanks! See you later!", "ありがとう！ またね！"],
     ]),
     T("Now you go home! What do you say?", "こんどは きみが かえる ばん！ なんて いう？", [
-      ["Goodbye! Have a nice day!", "さようなら！ よい いちにちを！", "You, too! Bye!", "きみもね！ バイバイ！"],
+      ["Goodbye! Have a nice day!", "さようなら！ いい 1にちを！", "You, too! Bye!", "きみもね！ バイバイ！"],
       ["See you later, Birimo!", "またね、ビリモ！", "See you later! Come back soon!", "またね！ また きてね！"],
     ]),
   ], ["Goodbye, my friend! Come back soon!", "さようなら、ともだち！ また きてね！"]),
@@ -90,7 +90,7 @@ export const WORLD_05: LessonRolePlay[] = [
       ["Good morning.", "おはよう。", "Good morning! Come in!", "おはよう！ どうぞ はいって！"],
       ["Good morning, Riko!", "おはよう、リコ！", "Good morning! Nice to see you!", "おはよう！ あえて うれしい！"],
     ]),
-    T("I'm Riko. Who are you?", "わたしは リコ。あなたは だれ？", [
+    T("I'm Riko. What's your name?", "わたしは リコ。あなたの なまえは？", [
       ["Hello! I'm 〇〇.", "こんにちは！ 〇〇 です。", "Hello! Nice to meet you!", "こんにちは！ はじめまして！"],
       ["Hi! I'm 〇〇.", "やあ！ 〇〇 です。", "Hi! Welcome to the party!", "やあ！ パーティーへ ようこそ！"],
     ]),
@@ -100,7 +100,7 @@ export const WORLD_05: LessonRolePlay[] = [
       ["I like 〇〇.", "〇〇 が すき。", "Yum! Let's eat!", "おいしそう！ たべよう！"],
     ]),
     T("That was fun! Bye!", "たのしかった！ バイバイ！", [
-      ["See you later.", "またね。", "See you later! Have a nice day!", "またね！ よい いちにちを！"],
+      ["See you later.", "またね。", "See you later! Have a nice day!", "またね！ いい 1にちを！"],
       ["Goodbye, Riko! Thank you!", "さようなら、リコ！ ありがとう！", "You're welcome! See you!", "どういたしまして！ またね！"],
     ]),
   ], ["What a fun party!", "たのしい パーティーだったね！"]),
@@ -185,7 +185,7 @@ export const WORLD_05: LessonRolePlay[] = [
   ], ["Hot day, swim! Cold day, snowman!", "あつい ひは およぐ！ さむい ひは ゆきだるま！"]),
 
   L(130, "riko", [
-    T("Let's make a plan for today! Now you ask me!", "きょうの けいかくを たてよう！ わたしに きいてみて！", [
+    T("Let's make a plan for today! Now you ask me!", "きょうの よていを きめよう！ わたしに きいてみて！", [
       ["How's the weather?", "てんきは どう？", "It's sunny now!", "いまは はれだよ！"],
       ["How's the weather today?", "きょうの てんきは どう？", "It's sunny! Yay!", "はれだよ！ やった！"],
     ]),
@@ -202,7 +202,7 @@ export const WORLD_05: LessonRolePlay[] = [
       ["Let's play cards.", "カードで あそぼう。", "Yes, let's! I'll get them!", "うん、そうしよう！ もってくるね！"],
       ["Let's play with blocks.", "つみきで あそぼう。", "Yes, let's! Let's build a house!", "うん、そうしよう！ おうちを つくろう！"],
     ]),
-  ], ["Good plan! Sunny or rainy, we have fun!", "いい けいかく！ はれでも あめでも たのしいね！"]),
+  ], ["Good plan! Sunny or rainy, we have fun!", "いい よてい！ はれでも あめでも たのしいね！"]),
 
   L(131, "kiko", [
     T("Look! Seven doors. One for each day! Now you ask me!", "みて！ ドアが 7つ。ようびごとに 1つずつ！ わたしに きいてみて！", [
@@ -253,7 +253,7 @@ export const WORLD_05: LessonRolePlay[] = [
       ["I like 〇〇.", "〇〇 が すき。", "Oh, nice!", "いいね！"],
     ]),
     T("Do you like soccer?", "サッカーは すき？", [
-      ["Yes, I do! I like soccer.", "うん、すき！ サッカー すき。", "Cool! Let's play on Monday!", "かっこいい！ げつようびに やろう！"],
+      ["Yes, I do! I like soccer.", "うん、すき！ サッカー すき。", "Cool! Let's play on Monday!", "いいね！ げつようびに やろう！"],
       ["No, I don't. I like swimming.", "ううん、すきじゃない。すいえいが すき。", "Swimming is fun, too!", "すいえいも たのしいね！"],
     ]),
     T("Now you ask me! Ask about Sundays!", "こんどは きみが きいて！ にちようびの こと きいてみて！", [
@@ -268,7 +268,7 @@ export const WORLD_05: LessonRolePlay[] = [
       ["Sorry. I have swimming on Saturday.", "ごめんね。どようびは すいえいが あるんだ。", "Oh, OK. That's fine!", "そっか、わかった。いいよ！"],
     ]),
     T("Your turn! Ask me to play!", "きみの ばん！ あそぼうって さそって！", [
-      ["Let's play on Monday!", "げつようびに あそぼう！", "Sorry. I have piano on Monday. Sunday is good!", "ごめんね。げつようびは ピアノが あるの。にちようびなら いいよ！"],
+      ["Let's play on Monday!", "げつようびに あそぼう！", "Sorry. I have swimming on Monday. Sunday is good!", "ごめんね。げつようびは すいえいが あるの。にちようびなら いいよ！"],
       ["Let's play on Sunday!", "にちようびに あそぼう！", "Yes, let's! Sunday is good!", "うん、あそぼう！ にちようびなら いいよ！"],
     ]),
     T("Let's play at the park! OK?", "こうえんで あそぼう！ いい？", [
@@ -295,7 +295,7 @@ export const WORLD_05: LessonRolePlay[] = [
       ["Let's play cards on Sunday!", "にちようびに カードで あそぼう！", "Yes, let's! A card sticker!", "うん、そうしよう！ カードの シール！"],
       ["Let's go to the park on Sunday!", "にちようびに こうえんに いこう！", "Yes, let's! A tree sticker!", "うん、そうしよう！ きの シール！"],
     ]),
-    T("And Wednesday? Let's make a plan!", "すいようびは？ けいかくを たてよう！", [
+    T("And Wednesday? Let's make a plan!", "すいようびは？ よていを きめよう！", [
       ["Let's play tag on Wednesday!", "すいようびに おにごっこ しよう！", "Yes, let's! Run, run!", "うん、そうしよう！ はしろう！"],
       ["Let's read books on Wednesday.", "すいようびに ほんを よもう。", "Good idea! A book sticker!", "いいね！ ほんの シール！"],
     ]),
@@ -322,23 +322,23 @@ export const WORLD_05: LessonRolePlay[] = [
   ], ["You can read the clock!", "とけいが よめるね！"]),
 
   L(137, "haru", [
-    T("Ding! Look at the clock! What time is it?", "チン！ とけいを みて！ なんじ？", [
+    T("Ding! Look at the clock! What time is it?", "ディン！ とけいを みて！ なんじ？", [
       ["It's seven o'clock.", "7じだよ。", "Seven o'clock! I'm hungry!", "7じ！ おなか すいた！"],
       ["Seven o'clock! It's breakfast time!", "7じ！ あさごはんの じかん！", "Yes! Let's run to the table!", "うん！ テーブルへ はしろう！"],
     ]),
-    T("Ding! It's twelve o'clock. Is it lunchtime or bath time?", "チン！ 12じだよ。おひるごはんの じかん？ おふろの じかん？", [
+    T("Ding! It's twelve o'clock. Is it lunchtime or bath time?", "ディン！ 12じだよ。おひるごはんの じかん？ おふろの じかん？", [
       ["It's lunchtime!", "おひるごはんの じかん！", "Yes! Let's eat!", "そう！ たべよう！"],
       ["No bath! It's lunchtime!", "おふろじゃ ない！ おひるごはんの じかん！", "Ha ha! Right!", "あはは！ そのとおり！"],
     ]),
-    T("Ding! The sun is going down. What time is it?", "チン！ おひさまが しずんで いくよ。なんじ？", [
+    T("Ding! The sun is going down. What time is it?", "ディン！ おひさまが しずんで いくよ。なんじ？", [
       ["It's six o'clock.", "6じだよ。", "Six o'clock! Dinner time!", "6じ！ ばんごはんの じかん！"],
       ["It's dinner time!", "ばんごはんの じかん！", "Yes! Curry and rice!", "そう！ カレーライス！"],
     ]),
-    T("Ding! After dinner... splash! What time is it?", "チン！ ばんごはんの あとは… バシャッ！ なんの じかん？", [
+    T("Ding! After dinner... splash! What time is it?", "ディン！ ばんごはんの あとは… バシャッ！ なんの じかん？", [
       ["It's bath time!", "おふろの じかん！", "Yes! Splash, splash!", "そう！ バシャ バシャ！"],
       ["It's eight o'clock. Bath time!", "8じ。おふろの じかん！", "Bubbles! Fun!", "あわ あわ！ たのしい！"],
     ]),
-  ], ["Ding! You know all the times!", "チン！ ぜんぶの じかんが わかったね！"]),
+  ], ["Ding! You know all the times!", "ディン！ ぜんぶの じかんが わかったね！"]),
 
   L(138, "riko", [
     T("Ring, ring! Wake up! What time is it?", "リン リン！ おきて！ なんじ？", [
@@ -466,7 +466,7 @@ export const WORLD_05: LessonRolePlay[] = [
       ["How many crayons?", "クレヨンは なんぼん？", "Twelve! Orange, yellow, green...", "12ほん！ オレンジ、きいろ、みどり…"],
       ["How many crayons do you have?", "クレヨンは なんぼん ある？", "I have twelve crayons!", "クレヨンは 12ほん あるよ！"],
     ]),
-    T("Let's draw! How many pumpkins do you have?", "かこう！ かぼちゃは いくつ かいた？", [
+    T("Let's draw! How many pumpkins do you have?", "かこう！ かぼちゃは いくつ ある？", [
       ["I have two pumpkins.", "かぼちゃが 2こ。", "Two! Color them orange!", "2こ！ オレンジに ぬろう！"],
       ["I have five pumpkins!", "かぼちゃが 5こ！", "Five! So many!", "5こ！ いっぱい！"],
     ]),

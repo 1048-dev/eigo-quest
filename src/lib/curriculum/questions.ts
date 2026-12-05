@@ -537,7 +537,7 @@ const letterTipCache = new Map<string, string | null>();
 export function letterTip(item: Pick<LearningItemDef, "lessonNo" | "ja">, letter: string): string {
   const own = getLesson(item.lessonNo)?.phonics;
   // 「s は …」「c と k は …」の ように その 文字の ことを いう 文
-  const aboutLetter = (s: string) => new RegExp(`^${letter} (?:は|と [a-z]+ は)`).test(s.trim());
+  const aboutLetter = (s: string) => new RegExp(`^(?:${letter} (?:は|と [a-z]+ は)|[a-z]+ と ${letter} は)`).test(s.trim());
   if (!own || (own.focus.length === 1 && own.focus[0] === letter) || aboutLetter(item.ja)) return item.ja;
   const key = `${item.lessonNo}:${letter}`;
   if (!letterTipCache.has(key)) {
