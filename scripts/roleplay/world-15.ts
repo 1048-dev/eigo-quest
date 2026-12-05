@@ -110,7 +110,7 @@ export const WORLD_15: LessonRolePlay[] = [
       ["I'm sitting on a hill, too!", "わたしも おかに すわってる！", "Same! Look at the view!", "おなじだ！ けしきを みて！"],
       ["I'm in my room.", "へやに いるよ。", "Oh, cozy!", "あったかそう！"],
     ]),
-    T("Look at my sky! What are we doing?", "わたしの そらを みて！ わたしたち、なにを してる？", [
+    T("Let's look at the sky together! What are we doing?", "いっしょに そらを みよう！ わたしたち、なにを してる？", [
       ["We're watching the clouds!", "くもを みてる！", "Yes! That one looks like a horse!", "うん！ あの くも、うまみたい！"],
       ["We're watching the birds!", "とりを みてる！", "Yes! They're flying so high!", "うん！ すごく たかく とんでる！"],
     ]),
@@ -303,7 +303,7 @@ export const WORLD_15: LessonRolePlay[] = [
       ["Don't give up!", "あきらめないで！", "OK! I'll try!", "うん！ がんばる！"],
     ]),
     T("My legs are so tired. Can I stop?", "あしが すごく つかれた。とまっても いい？", [
-      ["No! Don't give up!", "だめ！ あきらめないで！", "OK! I'll keep running!", "わかった！ はしり つづける！"],
+      ["Come on! Don't give up!", "がんばれ！ あきらめないで！", "OK! I'll keep running!", "わかった！ はしり つづける！"],
       ["Just a little more! You can do it!", "あと すこし！ できるよ！", "OK! Thank you!", "わかった！ ありがとう！"],
     ]),
     T("Oh, look! It's downhill now!", "あっ、みて！ ここから くだりざかだ！", [
@@ -446,7 +446,7 @@ export const WORLD_15: LessonRolePlay[] = [
     ]),
     T("That's a difference! What do you say?", "それが ちがいだね！ なんて いう？", [
       ["Found one!", "1つ みつけた！", "Yes! One difference!", "そう！ ちがい 1つめ！"],
-      ["Yay! That's one!", "やった！ 1つめ！", "Yes! Three more to go!", "そう！ あと 3つ！"],
+      ["Yay! That's one!", "やった！ 1つめ！", "Yes! Four more to go!", "そう！ あと 4つ！"],
     ]),
     T("In my picture, two boys are running. What about yours?", "わたしの えでは、おとこのこが ふたり はしってる。きみの えは？", [
       ["In my picture, they're sitting on a bench.", "わたしの えでは、ベンチに すわってる。", "Found two! Great!", "2つめ！ いいね！"],
@@ -456,7 +456,7 @@ export const WORLD_15: LessonRolePlay[] = [
       ["In your picture, the bird isn't flying.", "きみの えでは、とりは とんでない。", "Right! It's sitting on a tree!", "そのとおり！ きに とまってる！"],
       ["In your picture, the girl isn't smiling.", "きみの えでは、おんなのこが わらってない。", "Right! She's sleepy!", "そのとおり！ ねむそう なの！"],
     ]),
-    T("Great! Just one more. Look at the sky!", "いいね！ あと 1つ。そらを みて！", [
+    T("Great! Two more. Look at the sky!", "いいね！ あと 2つ。そらを みて！", [
       ["In my picture, the sun is shining.", "わたしの えでは、たいようが でてる。", "In mine, it's raining! Found one more!", "わたしのは あめ！ また 1つ みつけた！"],
       ["I found one! There's a rainbow!", "みつけた！ にじが ある！", "Yes! No rainbow in mine!", "そう！ わたしのには にじが ない！"],
     ]),
@@ -606,7 +606,7 @@ export const WORLD_15: LessonRolePlay[] = [
       ["Birimo is eating cookies again.", "ビリモが また クッキーを たべています。", "Ha ha! He loves cookies!", "あはは！ クッキーが だいすき だもんね！"],
       ["My friends are playing cards.", "ともだちが トランプを しています。", "Fun! I love cards!", "たのしそう！ トランプ だいすき！"],
     ]),
-    T("That's a great diary! Can you read the last line?", "すてきな にっき！ さいごの 1ぎょうを よんで くれる？", [
+    T("That's a great diary! Can you tell me the last line?", "すてきな にっき！ さいごの 1ぎょうを おしえて くれる？", [
       ["Sure! Good night, diary!", "いいよ！ おやすみ、にっき！", "Ha ha! Good night, diary!", "あはは！ おやすみ、にっき！"],
       ["OK! Today was a great day!", "うん！ きょうは さいこうの 1にち！", "Yes, it was!", "うん、ほんとに！"],
     ]),
@@ -622,7 +622,7 @@ export const WORLD_15: LessonRolePlay[] = [
       ["No, I'm not. I'm swimming!", "ちがうよ。およいでるの！", "Oh! Swimming! I see!", "あっ！ およいでるのか！"],
     ]),
     T("This is fun! Are you having fun? Are you tired?", "たのしいね！ たのしんでる？ つかれてる？", [
-      ["Yes, I am! No, I'm not.", "うん、たのしい！ ううん、つかれてない。", "Me too! Let's play more!", "わたしも！ もっと やろう！"],
+      ["Yes, I am! No, I'm not tired!", "うん、たのしい！ ううん、つかれてないよ！", "Me too! Let's play more!", "わたしも！ もっと やろう！"],
       ["Yes! I'm having fun!", "うん！ たのしんでるよ！", "Great! One more round!", "よかった！ もう 1かい！"],
     ]),
     T("My turn again. I'm moving my hands like this. Guess!", "また わたしの ばん。こう てを うごかしてるよ。あてて！", [

@@ -11,7 +11,7 @@
       "titleJa": "かぜが ふいている！",
       "school": {
         "grade": "中1",
-        "topic": "The wind is blowing.：いま おきている こと（現在進行形の はじまり）",
+        "topic": "The wind is blowing.：いま おきている こと（～ing の いいかたの はじまり）",
         "grammar": "be動詞＋～ing（The wind is blowing. / The grass is moving.）",
         "expressions": [
           {
@@ -743,7 +743,7 @@
       "teacherScript": "Hi, everyone! It's a perfect day for kites. The wind is strong, and the sky is blue. Riko is on the hill. Haru wants to know what she's doing. Today's sentence is: What are you doing? Say it with me. What are you doing? Good! And Riko answers, I'm flying a kite. Say it. I'm flying a kite. I'm is I am. I'm flying means I am flying right now. 「なにを しているの？」は What are you doing? こたえは I'm ～ing. だよ。 Now, phonics. Ride, riding. Hide, hiding. Slide, sliding. Write, writing. Do you remember? When a word ends with e, take the e away and add i-n-g. Excellent! Here's a talking tip. When your friend tells you what they're doing, you can say, That looks fun! Let's say it. That looks fun! Now, let's grab our kites and run up the hill. Ready? Let's fly!",
       "conversation": {
         "scene": "A grassy hill where the team flies kites",
-        "sceneJa": "草原の 丘で、たこあげ",
+        "sceneJa": "草原の おかで、たこあげ",
         "lines": [
           {
             "speaker": "Haru",
@@ -1296,7 +1296,7 @@
       "titleJa": "みて！かのじょが はしってる！",
       "school": {
         "grade": "中1",
-        "topic": "Look! She's ～ing.：ほかの 人が いま している ことを 実況する",
+        "topic": "Look! She's ～ing.：ほかの 人が いま している ことを じっきょうする",
         "grammar": "Look! He's / She's ～ing.（He is / She is ～ing.）",
         "expressions": [
           {
@@ -1421,7 +1421,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ビリモと、かけっこを みながら Look! He's / She's ～ing. で 実況しよう",
+          "goalJa": "ビリモと、かけっこを みながら Look! He's / She's ～ing. で じっきょうしよう",
           "starterEn": "The race is starting! Look at Kiko! What's she doing?",
           "targetExpressions": [
             "Look! She's running fast.",
@@ -1561,7 +1561,7 @@
       },
       "recap": {
         "highlightsJa": [
-          "Look! She's running fast. ほかの 人の いまの うごきを 実況",
+          "Look! She's running fast. ほかの 人の いまの うごきを じっきょう",
           "She's = She is、He's = He is",
           "dancing・racing・chasing・bouncing（e を とって ing）"
         ]
@@ -1701,8 +1701,8 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Here's the point. For a girl, say she's. For a boy, say he's. she は おんなの こ, he は おとこの こ. Then add ing. She's running. He's running. Short and quick, like a race!",
-            "subtitleJa": "ポイント。おんなの こには she's、おとこの こには he's。she は おんなの こ、he は おとこの こ。そして ing を つける。She's running。He's running。かけっこ みたいに みじかく すばやく！",
+            "say": "Here's the point. For a girl, say she's. For a boy, say he's. she は おんなの こや おんなの ひと, he は おとこの こや おとこの ひと. Then add ing. She's running. He's running. Short and quick, like a race!",
+            "subtitleJa": "ポイント。おんなの こには she's、おとこの こには he's。she は おんなの こや おんなの ひと、he は おとこの こや おとこの ひと。そして ing を つける。She's running。He's running。かけっこ みたいに みじかく すばやく！",
             "subtitleEn": "Here's the point. For a girl, say she's. For a boy, say he's. Then add ing. She's running. He's running. Short and quick, like a race!",
             "gesture": "nod",
             "slide": {
@@ -2701,7 +2701,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "リコと、ビデオ通話で I'm ～ing. と いまの ようすを つたえて、What are you doing now? と きき返そう（ほんとうの なまえ・じゅうしょは いわなくて OK）",
+          "goalJa": "リコと、ビデオ通話で I'm ～ing. と いまの ようすを つたえて、What are you doing now? と ききかえそう（ほんとうの なまえ・じゅうしょは いわなくて OK）",
           "starterEn": "Hello! Can you see me?",
           "targetExpressions": [
             "I'm sitting on a hill.",
@@ -2762,8 +2762,8 @@
             },
             {
               "partner": {
-                "en": "Look at my sky! What are we doing?",
-                "ja": "わたしの そらを みて！ わたしたち、なにを してる？"
+                "en": "Let's look at the sky together! What are we doing?",
+                "ja": "いっしょに そらを みよう！ わたしたち、なにを してる？"
               },
               "answers": [
                 {
@@ -2874,7 +2874,7 @@
       "recap": {
         "highlightsJa": [
           "I'm sitting on a hill. ビデオ通話で いまの ようす",
-          "What are you doing now? と きき返そう（じゅうしょは いわない）",
+          "What are you doing now? と ききかえそう（じゅうしょは いわない）",
           "skating・diving（e を とる）と jumping・playing（そのまま）"
         ]
       },
@@ -2900,7 +2900,7 @@
             "kind": "goal",
             "lang": "en",
             "say": "Today's goal. Say what you're doing now. I'm sitting on a hill. And ask back, What are you doing now?",
-            "subtitleJa": "きょうの ゴール。いま していることを つたえよう。I'm sitting on a hill.（おかに すわってる）。そして What are you doing now?（いま なにしてる？）と きき返そう。",
+            "subtitleJa": "きょうの ゴール。いま していることを つたえよう。I'm sitting on a hill.（おかに すわってる）。そして What are you doing now?（いま なにしてる？）と ききかえそう。",
             "subtitleEn": "Today's goal. Say what you're doing now. I'm sitting on a hill. And ask back, What are you doing now?",
             "gesture": "point",
             "slide": {
@@ -3012,7 +3012,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Here's the point. One person, I'm. Two or more, we're. We're は We are. I'm sitting. We're watching. Then ask back. What are you doing now?",
-            "subtitleJa": "ポイント。ひとりなら I'm、ふたり いじょうなら we're。We're は We are の こと。I'm sitting。We're watching。それから きき返そう。What are you doing now?",
+            "subtitleJa": "ポイント。ひとりなら I'm、ふたり いじょうなら we're。We're は We are の こと。I'm sitting。We're watching。それから ききかえそう。What are you doing now?",
             "subtitleEn": "Here's the point. One person, I'm. Two or more, we're. I'm sitting. We're watching. Then ask back. What are you doing now?",
             "gesture": "nod",
             "slide": {
@@ -3304,7 +3304,7 @@
           "sitting",
           "napping"
         ],
-        "tipJa": "trot → trotting、hop → hopping、sit → sitting、nap → napping。みじかい 母音＋子音 1つで おわるときは、さいごの 子音を 2つに して ing。"
+        "tipJa": "trot → trotting、hop → hopping、sit → sitting、nap → napping。みじかい おとで、さいごの もじが 1つで おわるときは、その もじを 2つに して ing。"
       },
       "vocab": [
         {
@@ -3333,7 +3333,7 @@
       "teacherScript": "Hi, everyone! Today we're visiting a farm on the plains. There are horses, sheep and cows. Let's watch the animals quietly. When two or more animals are doing something, we use are. Today's sentence is: The horses are eating grass. Say it with me. The horses are eating grass. Good! You can also say they. They're trotting slowly. They're means they are. ふたつ いじょうなら are、または they're を つかうよ。 Now, new phonics! Trot, trotting. Hop, hopping. Sit, sitting. Nap, napping. These words are short. They have one short vowel and one last consonant. So we double the last letter. Sit becomes s-i-t-t-i-n-g. みじかい 母音と 子音 ひとつで おわる ことばは、さいごの もじを ふたつに するよ。 Here's a tip for animal watching. When you see something cute, whisper, Aww, so cute! Let's whisper. Aww, so cute! Now, let's walk to the fence slowly. Don't run, or the horses will be scared.",
       "conversation": {
         "scene": "A farm on the plains, where the team watches the animals",
-        "sceneJa": "牧場で、動物を 観察する",
+        "sceneJa": "ぼくじょうで、どうぶつを かんさつする",
         "lines": [
           {
             "speaker": "Kiko",
@@ -3509,7 +3509,7 @@
         "highlightsJa": [
           "The horses are eating grass. ふたつ いじょうは are＋～ing",
           "They're = They are",
-          "trotting・hopping・sitting・napping（子音を 重ねて ing）"
+          "trotting・hopping・sitting・napping（さいごの もじを かさねて ing）"
         ]
       },
       "teacher": {
@@ -3938,7 +3938,7 @@
           "dropping",
           "skipping"
         ],
-        "tipJa": "run → running、stop → stopping、drop → dropping、skip → skipping。st・dr・sk で はじまっても、おわりが 母音＋子音 1つなら 重ねるよ。"
+        "tipJa": "run → running、stop → stopping、drop → dropping、skip → skipping。st・dr・sk で はじまっても、おわりが みじかい おとで、さいごの もじが 1つなら かさねるよ。"
       },
       "vocab": [
         {
@@ -3967,7 +3967,7 @@
       "teacherScript": "Hello, everyone! The animals on the plains are playing hide-and-seek. Can you find them? Look carefully. Today's sentence is: The rabbit is behind the rock. Say it with me. The rabbit is behind the rock. Great! Behind means at the back. In front of means at the front. Now it's in front of the rock! And next to means right beside. A fox is next to the tree. behind は うしろ、in front of は まえ、next to は となり だよ。 Use your hands to show the places. Behind. In front of. Next to. Now, phonics. Run, running. Stop, stopping. Drop, dropping. Skip, skipping. One short vowel, one last consonant. Double it! Then add i-n-g. Here's a game tip. When you find someone, say, I found you! Let's say it. I found you! OK, let's be quiet like detectives and look for the animals. Shh!",
       "conversation": {
         "scene": "The plains, where animals play hide-and-seek among the rocks and trees",
-        "sceneJa": "草原で、動物の かくれんぼを 見つける",
+        "sceneJa": "草原で、どうぶつの かくれんぼを 見つける",
         "lines": [
           {
             "speaker": "Riko",
@@ -4144,7 +4144,7 @@
         "highlightsJa": [
           "behind うしろ・in front of まえ・next to となり",
           "The rabbit is behind the rock.",
-          "running・stopping・dropping・skipping（子音を 重ねて ing）"
+          "running・stopping・dropping・skipping（さいごの もじを かさねて ing）"
         ]
       },
       "teacher": {
@@ -4576,7 +4576,7 @@
           "getting",
           "stepping"
         ],
-        "tipJa": "flap → flapping、spin → spinning、get → getting、step → stepping。母音＋子音 1つ なら、さいごの もじを 重ねて ing。"
+        "tipJa": "flap → flapping、spin → spinning、get → getting、step → stepping。みじかい おとで、さいごの もじが 1つ なら、その もじを かさねて ing。"
       },
       "vocab": [
         {
@@ -4781,7 +4781,7 @@
         "highlightsJa": [
           "between the trees 木と 木の あいだ（between A and B）",
           "behind・in front of・next to・between の まとめ",
-          "flapping・spinning・getting・stepping（子音を 重ねて ing）"
+          "flapping・spinning・getting・stepping（さいごの もじを かさねて ing）"
         ]
       },
       "teacher": {
@@ -5237,7 +5237,7 @@
       "teacherScript": "Hello, everyone! There's a big friendly dog on the farm. Its name is Pochi. Pochi is very busy today. Let's watch. To ask about an animal, say, What is the dog doing? Say it with me. What is the dog doing? Good! The answer starts with It's. It's digging. It's means it is. For animals, we often say it. どうぶつの ことは It's ～ing. で こたえるよ。 You can also ask a yes or no question. Is it wagging its tail? Yes, it is. Or, No, it isn't. Now, phonics. Dig, digging. Wag, wagging. Jog, jogging. Grab, grabbing. Can you see the double letters? g-g, g-g, g-g, b-b. Great job! Here's a tip. When a dog comes to you, ask the owner first. Can I pet your dog? Let's say it. Can I pet your dog? OK, let's watch Pochi and ask questions!",
       "conversation": {
         "scene": "A farm, where the team watches a busy farm dog",
-        "sceneJa": "牧場の 犬を 観察する",
+        "sceneJa": "ぼくじょうの 犬を かんさつする",
         "lines": [
           {
             "speaker": "Riko",
@@ -5413,7 +5413,7 @@
         "highlightsJa": [
           "What is the dog doing? ― It's digging.",
           "Is it wagging its tail? ― Yes, it is.",
-          "digging・wagging・jogging・grabbing（子音を 重ねて ing）"
+          "digging・wagging・jogging・grabbing（さいごの もじを かさねて ing）"
         ]
       },
       "teacher": {
@@ -5776,10 +5776,10 @@
       "world": 15,
       "reviewed": "run9",
       "title": "Animal Watching Report",
-      "titleJa": "どうぶつ ウォッチング報告",
+      "titleJa": "どうぶつ ウォッチング ほうこく",
       "school": {
         "grade": "中1",
-        "topic": "観察ノートを もとに、どうぶつの ようすを 3文で 報告する",
+        "topic": "かんさつ ノートを もとに、どうぶつの ようすを 3文で ほうこくする",
         "grammar": "The ～ are ～ing. / The ～ is ～ing. / ばしょの ことば",
         "expressions": [
           {
@@ -5793,7 +5793,7 @@
           },
           {
             "en": "This is my animal watching report.",
-            "ja": "これが わたしの どうぶつ ウォッチング報告です。"
+            "ja": "これが わたしの どうぶつ ウォッチング ほうこくです。"
           }
         ],
         "testPoints": [
@@ -5841,12 +5841,12 @@
           "hiding",
           "eating"
         ],
-        "tipJa": "swim → swimming、clap → clapping（重ねる）、hide → hiding（e を とる）、eat → eating（そのまま）。3つの ルールを みわけよう。"
+        "tipJa": "swim → swimming、clap → clapping（かさねる）、hide → hiding（e を とる）、eat → eating（そのまま）。3つの ルールを みわけよう。"
       },
       "vocab": [
         {
           "en": "report",
-          "ja": "報告",
+          "ja": "ほうこく",
           "emoji": "📝",
           "core": true,
           "abstract": true
@@ -5871,17 +5871,17 @@
       "teacherScript": "Congratulations, everyone! We watched so many animals this week. Now, let's give an animal watching report. A good report has three sentences. Tell us what the animals are doing, and where they are. Today's sentences are: The cows are sleeping. The lambs are jumping. Say them with me. The cows are sleeping. The lambs are jumping. Excellent! Add a place, too. A bird is sitting between the trees. 3つの 文で、どうぶつが なにを していて、どこに いるか を いおう。 Now, phonics review. Swim, swimming. Clap, clapping. Double the letter. Hide, hiding. Drop the e. Eat, eating. Just add i-n-g. Three rules! Here's a tip for reports. Start with, This is my animal watching report. And finish with, Thank you for listening. Let's say both. This is my animal watching report. Thank you for listening. OK, open your notebooks. Who wants to go first?",
       "conversation": {
         "scene": "The farm's picnic table, where each child reads an animal watching report",
-        "sceneJa": "観察ノートを もとに、動物ウォッチング 報告",
+        "sceneJa": "かんさつ ノートを もとに、どうぶつ ウォッチング ほうこく",
         "lines": [
           {
             "speaker": "Ms. Emma",
             "en": "It's report time! Who wants to go first?",
-            "ja": "報告の じかんよ！だれから はじめる？"
+            "ja": "ほうこくの じかんよ！だれから はじめる？"
           },
           {
             "speaker": "Kiko",
             "en": "Me! This is my animal watching report. The cows are sleeping. The lambs are jumping.",
-            "ja": "わたし！これが わたしの どうぶつ ウォッチング報告です。うしたちは ねています。こひつじたちは はねています。"
+            "ja": "わたし！これが わたしの どうぶつ ウォッチング ほうこくです。うしたちは ねています。こひつじたちは はねています。"
           },
           {
             "speaker": "Kiko",
@@ -5896,7 +5896,7 @@
           {
             "speaker": "Birimo",
             "en": "My report is short. Birimo is eating a cookie. The end!",
-            "ja": "ぼくの 報告は みじかいよ。ビリモが クッキーを たべています。おわり！"
+            "ja": "ぼくの ほうこくは みじかいよ。ビリモが クッキーを たべています。おわり！"
           },
           {
             "speaker": "Riko",
@@ -5905,7 +5905,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "キコと、どうぶつ ウォッチング報告を しよう。どうぶつが なにを しているか、どこに いるか を 3文で（みた どうぶつは じぶんで きめて OK）",
+          "goalJa": "キコと、どうぶつ ウォッチング ほうこくを しよう。どうぶつが なにを しているか、どこに いるか を 3文で（みた どうぶつは じぶんで きめて OK）",
           "starterEn": "It's report time! Are you ready?",
           "targetExpressions": [
             "This is my animal watching report.",
@@ -6089,7 +6089,7 @@
       },
       "recap": {
         "highlightsJa": [
-          "The cows are sleeping. The lambs are jumping. 3文で 報告",
+          "The cows are sleeping. The lambs are jumping. 3文で ほうこく",
           "This is my report. → Thank you for listening.",
           "swimming・clapping・hiding・eating（3つの ing の ルール）"
         ]
@@ -6101,7 +6101,7 @@
             "kind": "greet",
             "lang": "en",
             "say": "Hello, nature watchers! We watched so many animals on the farm this week. Today is report day at the picnic table!",
-            "subtitleJa": "こんにちは、しぜん かんさつたいの みんな！ こんしゅうは ぼくじょうで たくさんの どうぶつを みたね。きょうは ピクニック テーブルで 報告の ひだよ！",
+            "subtitleJa": "こんにちは、しぜん かんさつたいの みんな！ こんしゅうは ぼくじょうで たくさんの どうぶつを みたね。きょうは ピクニック テーブルで ほうこくの ひだよ！",
             "subtitleEn": "Hello, nature watchers! We watched so many animals on the farm this week. Today is report day at the picnic table!",
             "gesture": "wave",
             "slide": {
@@ -6116,7 +6116,7 @@
             "kind": "goal",
             "lang": "en",
             "say": "Today's goal. Give a report in three sentences. What are the animals doing, and where? The cows are sleeping. The lambs are jumping.",
-            "subtitleJa": "きょうの ゴール。3つの 文で 報告しよう。どうぶつは なにを している？ どこに いる？ The cows are sleeping. The lambs are jumping.",
+            "subtitleJa": "きょうの ゴール。3つの 文で ほうこくしよう。どうぶつは なにを している？ どこに いる？ The cows are sleeping. The lambs are jumping.",
             "subtitleEn": "Today's goal. Give a report in three sentences. What are the animals doing, and where? The cows are sleeping. The lambs are jumping.",
             "gesture": "point",
             "slide": {
@@ -6196,7 +6196,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Let's listen. Kiko says, Me! This is my animal watching report. The cows are sleeping. The lambs are jumping. And a bird is sitting between the trees. Thank you for listening.",
-            "subtitleJa": "きいてね。キコちゃん「わたし！ これが わたしの どうぶつ ウォッチング報告です。うしたちは ねています。こひつじたちは はねています。それと、とりが 木と 木の あいだに とまっています。きいて くれて ありがとう。」",
+            "subtitleJa": "きいてね。キコちゃん「わたし！ これが わたしの どうぶつ ウォッチング ほうこくです。うしたちは ねています。こひつじたちは はねています。それと、とりが 木と 木の あいだに とまっています。きいて くれて ありがとう。」",
             "subtitleEn": "Let's listen. Kiko says, Me! This is my animal watching report. The cows are sleeping. The lambs are jumping. And a bird is sitting between the trees. Thank you for listening.",
             "gesture": "open_hands",
             "slide": {
@@ -6212,7 +6212,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Haru says, My turn! The ducks are swimming in the pond. A frog is hiding behind a rock. Birimo says, My report is short. Birimo is eating a cookie. The end! Riko laughs. Birimo! That's not an animal!",
-            "subtitleJa": "ハルくん「ぼくの ばん！ アヒルたちが いけで およいでいます。かえるが いわの うしろに かくれています。」 ビリモ「ぼくの 報告は みじかいよ。ビリモが クッキーを たべています。おわり！」 リコちゃんが わらって「ビリモ！ それ、どうぶつじゃないでしょ！」",
+            "subtitleJa": "ハルくん「ぼくの ばん！ アヒルたちが いけで およいでいます。かえるが いわの うしろに かくれています。」 ビリモ「ぼくの ほうこくは みじかいよ。ビリモが クッキーを たべています。おわり！」 リコちゃんが わらって「ビリモ！ それ、どうぶつじゃないでしょ！」",
             "subtitleEn": "Haru says, My turn! The ducks are swimming in the pond. A frog is hiding behind a rock. Birimo says, My report is short. Birimo is eating a cookie. The end! Riko laughs. Birimo! That's not an animal!",
             "gesture": "open_hands",
             "slide": {
@@ -6338,7 +6338,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Repeat after me. This is my animal watching report.",
-            "subtitleJa": "まねして いってね。「これが わたしの どうぶつ ウォッチング報告です。」",
+            "subtitleJa": "まねして いってね。「これが わたしの どうぶつ ウォッチング ほうこくです。」",
             "subtitleEn": "Repeat after me. This is my animal watching report.",
             "gesture": "nod",
             "slide": {
@@ -6434,7 +6434,7 @@
             "kind": "wrap",
             "lang": "mix",
             "say": "Wonderful reports! You can say what animals are doing and where. And you know three ing rules. Next, talk with Kiko! キコちゃん と おはなし してね. See you!",
-            "subtitleJa": "すばらしい 報告だったね！ どうぶつが なにを していて、どこに いるか いえるね。ing の 3つの ルールも わかったね。このあと キコちゃんと おはなし してね。またね！",
+            "subtitleJa": "すばらしい ほうこくだったね！ どうぶつが なにを していて、どこに いるか いえるね。ing の 3つの ルールも わかったね。このあと キコちゃんと おはなし してね。またね！",
             "subtitleEn": "Wonderful reports! You can say what animals are doing and where. And you know three ing rules. Next, talk with Kiko! See you!",
             "gesture": "wave",
             "slide": {
@@ -6738,7 +6738,7 @@
         "highlightsJa": [
           "I play soccer every day.（いつも）と I'm playing soccer now.（いま）",
           "every day は I play、now は I'm playing",
-          "classroom・playground・homework・weekend（複合語）"
+          "classroom・playground・homework・weekend（2つの ことばが くっついた ことば）"
         ]
       },
       "teacher": {
@@ -6747,9 +6747,9 @@
           {
             "kind": "greet",
             "lang": "en",
-            "say": "Hello, hello, everyone! Feel that wind? Welcome to the Windy Plains! Look, some kids are playing soccer on the grass, and they're waving at us. Let's run over!",
-            "subtitleJa": "こんにちは、みんな！ この かぜ、かんじる？ かぜの そうげんへ ようこそ！ みて、こどもたちが くさの うえで サッカーを していて、わたしたちに てを ふっているよ。はしって いこう！",
-            "subtitleEn": "Hello, hello, everyone! Feel that wind? Welcome to the Windy Plains! Look, some kids are playing soccer on the grass, and they're waving at us. Let's run over!",
+            "say": "Hello, hello, everyone! Feel that wind? We're still on the Windy Plains! Look, some kids are playing soccer on the grass, and they're waving at us. Let's run over!",
+            "subtitleJa": "こんにちは、みんな！ この かぜ、かんじる？ まだ かぜの そうげんに いるよ！ みて、こどもたちが くさの うえで サッカーを していて、わたしたちに てを ふっているよ。はしって いこう！",
+            "subtitleEn": "Hello, hello, everyone! Feel that wind? We're still on the Windy Plains! Look, some kids are playing soccer on the grass, and they're waving at us. Let's run over!",
             "gesture": "wave",
             "slide": {
               "title": "Welcome!",
@@ -7167,7 +7167,7 @@
           "baseball",
           "basketball"
         ],
-        "tipJa": "goal + keeper → goalkeeper（ゴールを まもる 人）、team + mate → teammate（チームの なかま）。スポーツには 複合語が いっぱい！"
+        "tipJa": "goal + keeper → goalkeeper（ゴールを まもる 人）、team + mate → teammate（チームの なかま）。スポーツには 2つの ことばが くっついた ことばが いっぱい！"
       },
       "vocab": [
         {
@@ -7374,7 +7374,7 @@
         "highlightsJa": [
           "Pass the ball! / I'm open! Over here!",
           "Nice try! おしい！ Good game! いい しあい！",
-          "goalkeeper・teammate・baseball・basketball（複合語）"
+          "goalkeeper・teammate・baseball・basketball（2つの ことばが くっついた ことば）"
         ]
       },
       "teacher": {
@@ -7865,7 +7865,7 @@
           {
             "speaker": "Ms. Emma",
             "en": "She did it! Riko, you did it! We're proud of you!",
-            "ja": "やったわ！リコ、よく がんばったね！わたしたちの じまんよ！"
+            "ja": "やったわ！リコ、よく がんばったね！ほんとうに りっぱよ！"
           }
         ],
         "aiTask": {
@@ -7912,8 +7912,8 @@
               },
               "answers": [
                 {
-                  "en": "No! Don't give up!",
-                  "ja": "だめ！ あきらめないで！",
+                  "en": "Come on! Don't give up!",
+                  "ja": "がんばれ！ あきらめないで！",
                   "reply": {
                     "en": "OK! I'll keep running!",
                     "ja": "わかった！ はしり つづける！"
@@ -8012,7 +8012,7 @@
         "highlightsJa": [
           "Keep going! You can do it! そのまま がんばって！できるよ！",
           "Don't give up! / You're almost there! / You did it!",
-          "sunglasses・downhill・raincoat・grasshopper（複合語）"
+          "sunglasses・downhill・raincoat・grasshopper（2つの ことばが くっついた ことば）"
         ]
       },
       "teacher": {
@@ -8650,7 +8650,7 @@
         "highlightsJa": [
           "Who's winning? ― The red team is.（みじかく こたえる）",
           "Everyone is pulling hard! / Congratulations!",
-          "everyone・something・outside・sunflower（複合語）"
+          "everyone・something・outside・sunflower（2つの ことばが くっついた ことば）"
         ]
       },
       "teacher": {
@@ -9013,10 +9013,10 @@
       "world": 15,
       "reviewed": "run9",
       "title": "Sports Day on the Plains",
-      "titleJa": "草原の 運動会",
+      "titleJa": "草原の うんどうかい",
       "school": {
         "grade": "中1",
-        "topic": "運動会を 実況する：Haru is running. Riko is cheering.",
+        "topic": "うんどうかいを じっきょうする：Haru is running. Riko is cheering.",
         "grammar": "～ is ～ing. / ～ are ～ing. / Look! / Who's ～ing?",
         "expressions": [
           {
@@ -9081,12 +9081,12 @@
           "ladybug",
           "firefly"
         ],
-        "tipJa": "rain + bow → rainbow、butter + fly → butterfly、lady + bug → ladybug、fire + fly → firefly（ほたる）。草原で みつけた 複合語！"
+        "tipJa": "rain + bow → rainbow、butter + fly → butterfly、lady + bug → ladybug、fire + fly → firefly（ほたる）。草原で みつけた 2つの ことばが くっついた ことば！"
       },
       "vocab": [
         {
           "en": "sports day",
-          "ja": "運動会",
+          "ja": "うんどうかい",
           "emoji": "🏅",
           "core": true,
           "abstract": true
@@ -9112,12 +9112,12 @@
       "teacherScript": "Hello, everyone! Today is Sports Day on the Plains, and you are the sports reporters. Here's your microphone! A reporter tells everyone what's happening now. Today's sentences are: Haru is running. Riko is cheering. Say them with me. Haru is running. Riko is cheering. Excellent! For two people, use are. Kiko and Birimo are jumping rope. Start with Look! to get attention. And add your feelings. What a race! リポーターに なって、いま おきている ことを みんなに つたえよう。 Now, phonics review. Rainbow. Rain and bow. Butterfly. Butter and fly. Ladybug. Lady and bug. Firefly. Fire and fly. A firefly glows at night! Here's a reporter tip. Speak loudly, speak clearly, and smile. At the end, say, Back to you! That means, now it's your turn. Let's say it. Back to you! OK, reporters. The relay is starting!",
       "conversation": {
         "scene": "Sports Day on the plains, with the children taking turns as live reporters",
-        "sceneJa": "草原の 運動会を 実況する",
+        "sceneJa": "草原の うんどうかいを じっきょうする",
         "lines": [
           {
             "speaker": "Ms. Emma",
             "en": "Welcome to Sports Day on the Plains! Our reporter today is Kiko.",
-            "ja": "草原の 運動会へ ようこそ！きょうの リポーターは キコよ。"
+            "ja": "草原の うんどうかいへ ようこそ！きょうの リポーターは キコよ。"
           },
           {
             "speaker": "Kiko",
@@ -9146,7 +9146,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "キコと、運動会の リポーターに なって、～ is ～ing. / ～ are ～ing. で 3文 いじょう 実況しよう（でてくる 人は じぶんで きめて OK）",
+          "goalJa": "キコと、うんどうかいの リポーターに なって、～ is ～ing. / ～ are ～ing. で 3文 いじょう じっきょうしよう（でてくる 人は じぶんで きめて OK）",
           "starterEn": "Welcome to Sports Day! You're a reporter, too! Look at the track. What's happening?",
           "targetExpressions": [
             "～ is ～ing.",
@@ -9311,9 +9311,9 @@
       },
       "recap": {
         "highlightsJa": [
-          "Haru is running. Riko is cheering. 運動会を 実況",
+          "Haru is running. Riko is cheering. うんどうかいを じっきょう",
           "ふたり いじょうは are ～ing。さいごは Back to you!",
-          "rainbow・butterfly・ladybug・firefly（複合語の ふりかえり）"
+          "rainbow・butterfly・ladybug・firefly（2つの ことばが くっついた ことばの ふりかえり）"
         ]
       },
       "teacher": {
@@ -9323,7 +9323,7 @@
             "kind": "greet",
             "lang": "en",
             "say": "Good morning, reporters! Today is Sports Day on the Plains, and you're our sports reporters. Here's your microphone. Tap, tap!",
-            "subtitleJa": "おはよう、リポーターの みなさん！ きょうは そうげんの 運動会。あなたが スポーツ リポーター。はい、マイク。トントン！",
+            "subtitleJa": "おはよう、リポーターの みなさん！ きょうは そうげんの うんどうかい。あなたが スポーツ リポーター。はい、マイク。トントン！",
             "subtitleEn": "Good morning, reporters! Today is Sports Day on the Plains, and you're our sports reporters. Here's your microphone. Tap, tap!",
             "gesture": "wave",
             "slide": {
@@ -9418,7 +9418,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Let's listen. I say, Welcome to Sports Day on the Plains! Our reporter today is Kiko. Kiko says, Thank you! Look! Haru is running. Riko is cheering. Riko shouts, Go, Haru! Keep going!",
-            "subtitleJa": "きいてね。わたし「そうげんの 運動会へ ようこそ！ きょうの リポーターは キコちゃん。」 キコちゃん「ありがとう！ みて！ ハルくんが はしっています。リコちゃんが おうえんしています。」 リコちゃん「がんばれ、ハルくん！ そのまま！」",
+            "subtitleJa": "きいてね。わたし「そうげんの うんどうかいへ ようこそ！ きょうの リポーターは キコちゃん。」 キコちゃん「ありがとう！ みて！ ハルくんが はしっています。リコちゃんが おうえんしています。」 リコちゃん「がんばれ、ハルくん！ そのまま！」",
             "subtitleEn": "Let's listen. I say, Welcome to Sports Day on the Plains! Our reporter today is Kiko. Kiko says, Thank you! Look! Haru is running. Riko is cheering. Riko shouts, Go, Haru! Keep going!",
             "gesture": "open_hands",
             "slide": {
@@ -9679,7 +9679,7 @@
       "titleJa": "えの なかでは",
       "school": {
         "grade": "中1",
-        "topic": "In the picture, ～.：えを みて 説明する はじめの いっぽ",
+        "topic": "In the picture, ～.：えを みて せつめいする はじめの いっぽ",
         "grammar": "In the picture, a boy is reading. / There is / are ～.",
         "expressions": [
           {
@@ -9784,7 +9784,7 @@
           {
             "speaker": "Haru",
             "en": "There's a dog next to him. It's sleeping.",
-            "ja": "かれの となりに いぬが いる。ねてるよ。"
+            "ja": "おとこのこの となりに いぬが いる。ねてるよ。"
           },
           {
             "speaker": "Kiko",
@@ -9803,7 +9803,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "リコと、えを みて In the picture, ～ is ～ing. で 説明しよう（おもった ことは I think ～. で）",
+          "goalJa": "リコと、えを みて In the picture, ～ is ～ing. で せつめいしよう（おもった ことは I think ～. で）",
           "starterEn": "Look at this picture! What's happening in it?",
           "targetExpressions": [
             "In the picture, ～ is ～ing.",
@@ -9943,7 +9943,7 @@
       },
       "recap": {
         "highlightsJa": [
-          "In the picture, a boy is reading. えの 説明の はじめかた",
+          "In the picture, a boy is reading. えの せつめいの はじめかた",
           "There's ～. / I think she's happy.",
           "I'm・he's・she's・it's（' は きえた もじ）"
         ]
@@ -10050,7 +10050,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Let's listen. Riko says, In the picture, a boy is reading under a tree. Haru adds, There's a dog next to him. It's sleeping.",
-            "subtitleJa": "きいてね。リコちゃん「えの なかで、おとこのこが 木の したで ほんを よんでいます。」 ハルくん「かれの となりに いぬが いる。ねてるよ。」",
+            "subtitleJa": "きいてね。リコちゃん「えの なかで、おとこのこが 木の したで ほんを よんでいます。」 ハルくん「おとこのこの となりに いぬが いる。ねてるよ。」",
             "subtitleEn": "Let's listen. Riko says, In the picture, a boy is reading under a tree. Haru adds, There's a dog next to him. It's sleeping.",
             "gesture": "open_hands",
             "slide": {
@@ -10308,7 +10308,7 @@
       "titleJa": "ひだりに、みぎに",
       "school": {
         "grade": "中1",
-        "topic": "On the left / On the right / In the middle：大きな えの ばしょを 説明する",
+        "topic": "On the left / On the right / In the middle：大きな えの ばしょを せつめいする",
         "grammar": "On the left, ～ are ～ing. / In the middle, ～. / On the right, ～.",
         "expressions": [
           {
@@ -10399,7 +10399,7 @@
       "teacherScript": "Hi, everyone! The painter has a very big picture today. It shows a festival on the plains. There are so many people in it! When a picture is big, tell us where to look. Today's sentence is: On the left, two girls are dancing. Say it with me. On the left, two girls are dancing. Great! Then, on the right, they're eating lunch. And in the middle, there's a big tree. ひだりは on the left、みぎは on the right、まんなかは in the middle だよ。 Left, middle, right. Talk about the picture in that order. It's easy for listeners. Now, phonics. They are, they're. We are, we're. You are, you're. The a in are is missing. And let's review. She is, she's. Be careful! They're sounds like there, but the spelling is different. Here's a tip. If your friend can't find something, help them. It's on the left, next to the tree. Let's look at the big picture now!",
       "conversation": {
         "scene": "The studio, where a huge festival painting is explained from left to right",
-        "sceneJa": "アトリエで、大きな 絵の 左と 右を 説明する",
+        "sceneJa": "アトリエで、大きな 絵の 左と 右を せつめいする",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -10433,7 +10433,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "キコと、大きな えを On the left, ～. / In the middle, ～. / On the right, ～. の じゅんに 説明しよう",
+          "goalJa": "キコと、大きな えを On the left, ～. / In the middle, ～. / On the right, ～. の じゅんに せつめいしよう",
           "starterEn": "Look at this big festival picture! What's on the left?",
           "targetExpressions": [
             "On the left, ～.",
@@ -10574,7 +10574,7 @@
       },
       "recap": {
         "highlightsJa": [
-          "On the left / In the middle / On the right の じゅんに 説明",
+          "On the left / In the middle / On the right の じゅんに せつめい",
           "On the right, they're eating lunch.",
           "they're・we're・you're（are の a が きえる）"
         ]
@@ -11029,7 +11029,7 @@
       "teacherScript": "Hello, everyone! Today we're reading the Plains Newspaper. There's a big photo on the front page. Let's talk about it. Today's sentence is: What's happening in this picture? Say it with me. What's happening in this picture? Good! What's means what is. To answer, say who is doing what. Some people are cleaning the park. しゃしんで なにが おきているか、～ing で こたえよう。 You can give a reason, too. They're cleaning because the wind blew the trash everywhere. Because tells us why. Now, phonics. What is, what's. That is, that's. There is, there's. Where is, where's. The i in is goes away, so we write an apostrophe. Here's a talking tip. When you hear a nice idea, say, That's a good idea! Let's say it. That's a good idea! OK, open the newspaper. What's happening today?",
       "conversation": {
         "scene": "The camp table, where the team reads a newspaper photo together",
-        "sceneJa": "新聞の 写真を 見て 話す",
+        "sceneJa": "新聞の しゃしんを 見て 話す",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -11204,7 +11204,7 @@
       "recap": {
         "highlightsJa": [
           "What's happening in this picture? なにが おきている？",
-          "Some people are cleaning the park.（because で 理由も）",
+          "Some people are cleaning the park.（because で りゆうも）",
           "what's・that's・there's・where's（is の i が きえる）"
         ]
       },
@@ -11750,8 +11750,8 @@
                   "en": "Yay! That's one!",
                   "ja": "やった！ 1つめ！",
                   "reply": {
-                    "en": "Yes! Three more to go!",
-                    "ja": "そう！ あと 3つ！"
+                    "en": "Yes! Four more to go!",
+                    "ja": "そう！ あと 4つ！"
                   }
                 }
               ]
@@ -11806,8 +11806,8 @@
             },
             {
               "partner": {
-                "en": "Great! Just one more. Look at the sky!",
-                "ja": "いいね！ あと 1つ。そらを みて！"
+                "en": "Great! Two more. Look at the sky!",
+                "ja": "いいね！ あと 2つ。そらを みて！"
               },
               "answers": [
                 {
@@ -12203,10 +12203,10 @@
       "world": 15,
       "reviewed": "run9",
       "title": "Picture Talk Show",
-      "titleJa": "えの 説明 はっぴょうかい",
+      "titleJa": "えの せつめい はっぴょうかい",
       "school": {
         "grade": "中1",
-        "topic": "えを 3文で 説明する 発表：In the picture, ～. / People are ～ing.",
+        "topic": "えを 3文で せつめいする はっぴょう：In the picture, ～. / People are ～ing.",
         "grammar": "In the picture, it's raining. / People are running. / I think ～.",
         "expressions": [
           {
@@ -12299,12 +12299,12 @@
       "teacherScript": "Hello, everyone! It's the Picture Talk Show at the studio. Each of you will talk about one picture. A good picture talk has three parts. First, say In the picture and what's happening. Next, people and what they're doing. Last, what you think. Today's sentences are: In the picture, it's raining. People are running. Say them with me. In the picture, it's raining. People are running. Excellent! Then add one more. A girl is holding an umbrella. I think she's kind. 3つの 文と、さいごに I think ～. で じぶんの かんがえ だよ。 Now, phonics review. I am, I'm. They are, they're. Is not, isn't. Let us, let's. Where did the letters go? The apostrophe tells you! Here's a tip for presenting. Point to the picture when you talk. Then everyone can follow you. Start with, Let's look at my picture. OK, presenters, are you ready? Let's start the show!",
       "conversation": {
         "scene": "The Picture Talk Show at the studio, where each child presents a painting",
-        "sceneJa": "アトリエで、絵の 説明 発表会",
+        "sceneJa": "アトリエで、絵の せつめい はっぴょうかい",
         "lines": [
           {
             "speaker": "Ms. Emma",
             "en": "Welcome to the Picture Talk Show! Haru, please start.",
-            "ja": "えの 説明 はっぴょうかいへ ようこそ！ハル、はじめて。"
+            "ja": "えの せつめい はっぴょうかいへ ようこそ！ハル、はじめて。"
           },
           {
             "speaker": "Haru",
@@ -12333,7 +12333,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "リコと、すきな えを えらんで、In the picture, ～. から 3文 ＋ I think ～. で 説明しよう（どんな えでも OK）",
+          "goalJa": "リコと、すきな えを えらんで、In the picture, ～. から 3文 ＋ I think ～. で せつめいしよう（どんな えでも OK）",
           "starterEn": "Welcome to the Picture Talk Show! Please start!",
           "targetExpressions": [
             "In the picture, ～.",
@@ -12500,7 +12500,7 @@
         "highlightsJa": [
           "In the picture, it's raining. People are running. ＋ I think ～.",
           "Let's look at my picture. で はじめて、ゆびさしながら 話す",
-          "I'm・they're・isn't・let's（短縮形の ふりかえり）"
+          "I'm・they're・isn't・let's（みじかい かたちの ふりかえり）"
         ]
       },
       "teacher": {
@@ -12510,7 +12510,7 @@
             "kind": "greet",
             "lang": "en",
             "say": "Lights on! Welcome to the studio! Today is the Picture Talk Show. Everyone talks about one picture. Ready?",
-            "subtitleJa": "ライト オン！ アトリエへ ようこそ！ きょうは えの 説明 はっぴょうかい。みんな えを 1まい 説明するよ。じゅんび いい？",
+            "subtitleJa": "ライト オン！ アトリエへ ようこそ！ きょうは えの せつめい はっぴょうかい。みんな えを 1まい せつめいするよ。じゅんび いい？",
             "subtitleEn": "Lights on! Welcome to the studio! Today is the Picture Talk Show. Everyone talks about one picture. Ready?",
             "gesture": "wave",
             "slide": {
@@ -12525,7 +12525,7 @@
             "kind": "goal",
             "lang": "en",
             "say": "Today's goal. Talk about a picture in three parts. In the picture. Who is doing what. And what you think.",
-            "subtitleJa": "きょうの ゴール。えを 3つの パートで 説明しよう。In the picture。だれが なにを しているか。そして じぶんの かんがえ。",
+            "subtitleJa": "きょうの ゴール。えを 3つの パートで せつめいしよう。In the picture。だれが なにを しているか。そして じぶんの かんがえ。",
             "subtitleEn": "Today's goal. Talk about a picture in three parts. In the picture. Who is doing what. And what you think.",
             "gesture": "point",
             "slide": {
@@ -12606,7 +12606,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Let's listen. I say, Welcome to the Picture Talk Show! Haru, please start. Haru says, Let's look at my picture. In the picture, it's raining. People are running. A girl is holding an umbrella for a dog. I think she's kind.",
-            "subtitleJa": "きいてね。わたし「えの 説明 はっぴょうかいへ ようこそ！ ハル、はじめて。」 ハルくん「ぼくの えを みてください。えの なかでは、あめが ふっています。人たちが はしっています。おんなのこが いぬに かさを さしています。やさしいんだと おもいます。」",
+            "subtitleJa": "きいてね。わたし「えの せつめい はっぴょうかいへ ようこそ！ ハル、はじめて。」 ハルくん「ぼくの えを みてください。えの なかでは、あめが ふっています。人たちが はしっています。おんなのこが いぬに かさを さしています。やさしいんだと おもいます。」",
             "subtitleEn": "Let's listen. I say, Welcome to the Picture Talk Show! Haru, please start. Haru says, Let's look at my picture. In the picture, it's raining. People are running. A girl is holding an umbrella for a dog. I think she's kind.",
             "gesture": "open_hands",
             "slide": {
@@ -12712,7 +12712,7 @@
             "kind": "tpr",
             "lang": "en",
             "say": "Great talk! The audience is clapping. Take a bow. Slowly. Thank you!",
-            "subtitleJa": "すばらしい 発表！ みんなが はくしゅ してるよ。おじぎを して。ゆっくり。ありがとう！",
+            "subtitleJa": "すばらしい はっぴょう！ みんなが はくしゅ してるよ。おじぎを して。ゆっくり。ありがとう！",
             "subtitleEn": "Great talk! The audience is clapping. Take a bow. Slowly. Thank you!",
             "gesture": "mime",
             "slide": {
@@ -12843,7 +12843,7 @@
             "kind": "wrap",
             "lang": "mix",
             "say": "What a show! You can talk about a picture in three parts and say what you think. Next, talk with Riko! リコちゃん と おはなし してね. See you!",
-            "subtitleJa": "すてきな ショーだったね！ えを 3つの パートで 説明して、じぶんの かんがえも いえるね。このあと リコちゃんと おはなし してね。またね！",
+            "subtitleJa": "すてきな ショーだったね！ えを 3つの パートで せつめいして、じぶんの かんがえも いえるね。このあと リコちゃんと おはなし してね。またね！",
             "subtitleEn": "What a show! You can talk about a picture in three parts and say what you think. Next, talk with Riko! See you!",
             "gesture": "wave",
             "slide": {
@@ -13264,9 +13264,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Kiko says, Listen! The rain is getting stronger. Birimo sneezes. Achoo! I'm getting wet. There's a hole in the tent! Here, Birimo. Sit next to me. It's dry here.",
-            "subtitleJa": "キコちゃん「きいて！ あめが つよく なってきた。」 ビリモが くしゃみ。「ハクション！ ぬれてきた。テントに あなが あいてる！」「ほら、ビリモ。わたしの となりに すわって。ここは ぬれてないわ。」",
-            "subtitleEn": "Kiko says, Listen! The rain is getting stronger. Birimo sneezes. Achoo! I'm getting wet. There's a hole in the tent! Here, Birimo. Sit next to me. It's dry here.",
+            "say": "Kiko says, Listen! The rain is getting stronger. Birimo sneezes. Achoo! I'm getting wet. There's a hole in the tent! And I say, Here, Birimo. Sit next to me. It's dry here.",
+            "subtitleJa": "キコちゃん「きいて！ あめが つよく なってきた。」 ビリモが くしゃみ。「ハクション！ ぬれてきた。テントに あなが あいてる！」 わたし「ほら、ビリモ。わたしの となりに すわって。ここは ぬれてないわ。」",
+            "subtitleEn": "Kiko says, Listen! The rain is getting stronger. Birimo sneezes. Achoo! I'm getting wet. There's a hole in the tent! And I say, Here, Birimo. Sit next to me. It's dry here.",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
@@ -14148,7 +14148,7 @@
       "world": 15,
       "reviewed": "run9",
       "title": "Sunflower Field",
-      "titleJa": "ひまわり畑",
+      "titleJa": "ひまわりばたけ",
       "school": {
         "grade": "中1",
         "topic": "The sunflowers are growing tall.：しぜんの ようすを ～ing で つたえる",
@@ -14213,7 +14213,7 @@
           "yard",
           "yawn"
         ],
-        "tipJa": "yellow・yes・yard・yawn の はじめの y は「イェ」。ことばの はじめの y は 子音の おとだよ。"
+        "tipJa": "yellow・yes・yard・yawn の はじめの y は「イェ」。ことばの はじめに ある y は この おとだよ。"
       },
       "vocab": [
         {
@@ -14242,7 +14242,7 @@
       "teacherScript": "Hello, everyone! Wow, look at this field. It's full of yellow sunflowers! They're so big. Let's walk through the field. Today's sentence is: The sunflowers are growing tall. Say it with me. The sunflowers are growing tall. Great! Growing means getting bigger. You can compare, too. They're taller than me! And look closely. A bee is visiting the flowers. いきものや しょくぶつの ようすも ～ing で いえるよ。 Sunflowers love the sun. That's why they're called sunflowers. Sun and flower! Now, phonics. Yellow. Yes. Yard. Yawn. Listen to the beginning. Yeh, yuh, yuh. At the start of a word, y says yuh. ことばの はじめの y は「イェ」。 So y has different sounds. Sunny says ee. Sky says eye. Yellow says yuh. Here's a tip. When something is bigger than you, say, Wow, it's taller than me! Let's say it. Wow, it's taller than me! OK, let's find the tallest sunflower in the field!",
       "conversation": {
         "scene": "A huge sunflower field on the plains",
-        "sceneJa": "ひまわり畑で",
+        "sceneJa": "ひまわりばたけで",
         "lines": [
           {
             "speaker": "Riko",
@@ -14276,7 +14276,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "リコと、ひまわり畑の ようすを The sunflowers are growing tall. / A bee is ～ing. の ように いってみよう",
+          "goalJa": "リコと、ひまわりばたけの ようすを The sunflowers are growing tall. / A bee is ～ing. の ように いってみよう",
           "starterEn": "Wow! I'm in the sunflower field! Look at the sunflowers!",
           "targetExpressions": [
             "The sunflowers are growing tall.",
@@ -14539,9 +14539,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Birimo gets nervous. Is it coming to me? I'm yellow, too! I say, Stay still, Birimo. It's just looking for flowers. Phew! It's flying away. Bye-bye, bee!",
-            "subtitleJa": "ビリモが どきどき。「ぼくの ほうに くる？ ぼくも きいろだよ！」 わたし「じっと していて、ビリモ。はなを さがしている だけよ。」「ふう！ とんでいった。ばいばい、ハチさん！」",
-            "subtitleEn": "Birimo gets nervous. Is it coming to me? I'm yellow, too! I say, Stay still, Birimo. It's just looking for flowers. Phew! It's flying away. Bye-bye, bee!",
+            "say": "Birimo gets nervous. Is it coming to me? I'm yellow, too! I say, Stay still, Birimo. It's just looking for flowers. Birimo sighs, Phew! It's flying away. Bye-bye, bee!",
+            "subtitleJa": "ビリモが どきどき。「ぼくの ほうに くる？ ぼくも きいろだよ！」 わたし「じっと していて、ビリモ。はなを さがしている だけよ。」 ビリモ「ふう！ とんでいった。ばいばい、ハチさん！」",
+            "subtitleEn": "Birimo gets nervous. Is it coming to me? I'm yellow, too! I say, Stay still, Birimo. It's just looking for flowers. Birimo sighs, Phew! It's flying away. Bye-bye, bee!",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
@@ -15175,9 +15175,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Birimo closes his eyes. I wish for a big cake. Is that OK? Of course, Birimo. Now, it's late. Is anyone getting sleepy? Riko yawns. I'm getting sleepy. Good night, everyone!",
-            "subtitleJa": "ビリモが めを とじる。「おおきな ケーキが ほしいです。それで いいかな？」「もちろんよ、ビリモ。さあ、おそく なったわ。ねむく なってきた ひとは いる？」 リコちゃんが あくび。「ねむく なってきた。みんな、おやすみ！」",
-            "subtitleEn": "Birimo closes his eyes. I wish for a big cake. Is that OK? Of course, Birimo. Now, it's late. Is anyone getting sleepy? Riko yawns. I'm getting sleepy. Good night, everyone!",
+            "say": "Birimo closes his eyes. I wish for a big cake. Is that OK? I say, Of course, Birimo. Now, it's late. Is anyone getting sleepy? Riko yawns. I'm getting sleepy. Good night, everyone!",
+            "subtitleJa": "ビリモが めを とじる。「おおきな ケーキが ほしいです。それで いいかな？」 わたし「もちろんよ、ビリモ。さあ、おそく なったわ。ねむく なってきた ひとは いる？」 リコちゃんが あくび。「ねむく なってきた。みんな、おやすみ！」",
+            "subtitleEn": "Birimo closes his eyes. I wish for a big cake. Is that OK? I say, Of course, Birimo. Now, it's late. Is anyone getting sleepy? Riko yawns. I'm getting sleepy. Good night, everyone!",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
@@ -15425,7 +15425,7 @@
       "titleJa": "草原日記",
       "school": {
         "grade": "中1",
-        "topic": "Today, I'm writing my diary.：いまの ようすを 日記に かいて 読みあう",
+        "topic": "Today, I'm writing my diary.：いまの ようすを 日記の ように 3文で いう",
         "grammar": "Today, I'm ～ing. / It's ～. / My friends are ～ing.",
         "expressions": [
           {
@@ -15443,7 +15443,7 @@
           }
         ],
         "testPoints": [
-          "Today, I'm ～ing. から はじめて、いまの ようすを 3文で かける",
+          "Today, I'm ～ing. から はじめて、いまの ようすを 3文で いえる",
           "happy・fly・yes・windy の y の おとを みわけられる"
         ]
       },
@@ -15542,7 +15542,7 @@
           {
             "speaker": "Haru",
             "en": "Today, I'm sitting next to Birimo. He's eating cookies again. I'm hungry because he isn't sharing!",
-            "ja": "きょう、ぼくは ビリモの となりに すわっています。かれは また クッキーを たべています。わけて くれないので、おなかが すいています！"
+            "ja": "きょう、ぼくは ビリモの となりに すわっています。ビリモは また クッキーを たべています。わけて くれないので、おなかが すいています！"
           },
           {
             "speaker": "Birimo",
@@ -15551,7 +15551,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "リコと、草原日記を Today, I'm ～ing. から 3文で かいて よんでみよう（ほんとうの なまえ・じゅうしょは かかなくて OK）",
+          "goalJa": "リコと、草原日記を Today, I'm ～ing. から 3文で いってみよう（ほんとうの なまえ・じゅうしょは いわなくて OK）",
           "starterEn": "I'm writing my Plains Diary. Listen! Today, I saw a rainbow!",
           "targetExpressions": [
             "Today, I'm ～ing.",
@@ -15709,8 +15709,8 @@
             },
             {
               "partner": {
-                "en": "That's a great diary! Can you read the last line?",
-                "ja": "すてきな にっき！ さいごの 1ぎょうを よんで くれる？"
+                "en": "That's a great diary! Can you tell me the last line?",
+                "ja": "すてきな にっき！ さいごの 1ぎょうを おしえて くれる？"
               },
               "answers": [
                 {
@@ -15741,7 +15741,7 @@
       "recap": {
         "highlightsJa": [
           "Today, I'm writing my diary in the tent. 日記の はじめかた",
-          "It's windy outside. ＋ I'm happy because ～.（きもちと 理由）",
+          "It's windy outside. ＋ I'm happy because ～.（きもちと りゆう）",
           "yes（イェ）・happy・windy（イー）・fly（アイ）"
         ]
       },
@@ -15766,9 +15766,9 @@
           {
             "kind": "goal",
             "lang": "en",
-            "say": "Today's goal. Write three diary sentences about right now. Start with Today, I'm writing my diary. Then the weather. Then your feeling!",
-            "subtitleJa": "きょうの ゴール。いまの ことを にっきに 3文 かこう。はじめは Today, I'm writing my diary. つぎに てんき。さいごに きもち！",
-            "subtitleEn": "Today's goal. Write three diary sentences about right now. Start with Today, I'm writing my diary. Then the weather. Then your feeling!",
+            "say": "Today's goal. Say three diary sentences about right now. Start with Today, I'm writing my diary. Then the weather. Then your feeling!",
+            "subtitleJa": "きょうの ゴール。いまの ことを にっきの ように 3文 いおう。はじめは Today, I'm writing my diary. つぎに てんき。さいごに きもち！",
+            "subtitleEn": "Today's goal. Say three diary sentences about right now. Start with Today, I'm writing my diary. Then the weather. Then your feeling!",
             "gesture": "point",
             "slide": {
               "title": "Goal",
@@ -15865,7 +15865,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Kiko says, That's so nice, Riko! Haru, what about you? Haru reads, Today, I'm sitting next to Birimo. He's eating cookies again. I'm hungry because he isn't sharing! Birimo giggles. OK, OK! Here's one for you, Haru.",
-            "subtitleJa": "キコちゃん「すてき、リコ！ ハルは？」 ハルくんが よむ。「きょう、ぼくは ビリモの となりに すわっています。かれは また クッキーを たべています。わけて くれないので、おなかが すいています！」 ビリモが くすくす。「わかった、わかった！ はい、ハルに 1まい。」",
+            "subtitleJa": "キコちゃん「すてき、リコ！ ハルは？」 ハルくんが よむ。「きょう、ぼくは ビリモの となりに すわっています。ビリモは また クッキーを たべています。わけて くれないので、おなかが すいています！」 ビリモが くすくす。「わかった、わかった！ はい、ハルに 1まい。」",
             "subtitleEn": "Kiko says, That's so nice, Riko! Haru, what about you? Haru reads, Today, I'm sitting next to Birimo. He's eating cookies again. I'm hungry because he isn't sharing! Birimo giggles. OK, OK! Here's one for you, Haru.",
             "gesture": "open_hands",
             "slide": {
@@ -15881,8 +15881,8 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Here's the point. Three steps. What you're doing now. The weather. A feeling with because. because は だから. I'm happy because I saw a rainbow.",
-            "subtitleJa": "ポイント。3つの ステップ。いま している こと。てんき。because を つかった きもち。because は「だから」。I'm happy because I saw a rainbow.",
+            "say": "Here's the point. Three steps. What you're doing now. The weather. A feeling with because. because は りゆうを いう ことば. I'm happy because I saw a rainbow.",
+            "subtitleJa": "ポイント。3つの ステップ。いま している こと。てんき。because を つかった きもち。because は りゆうを いう ことば。I'm happy because I saw a rainbow.",
             "subtitleEn": "Here's the point. Three steps. What you're doing now. The weather. A feeling with because. I'm happy because I saw a rainbow.",
             "gesture": "nod",
             "slide": {
@@ -16087,9 +16087,9 @@
           {
             "kind": "wrap",
             "lang": "mix",
-            "say": "Great writing today! You can start a diary with Today, I'm. Then add the weather and a reason with because. Next, talk with Riko! リコちゃん と おはなし してね. Sweet dreams, and see you!",
-            "subtitleJa": "きょうは よく かけたね！ Today, I'm で にっきを はじめて、てんきを たして、because で りゆうも いえるね。このあと リコちゃんと おはなし してね。いい ゆめを、またね！",
-            "subtitleEn": "Great writing today! You can start a diary with Today, I'm. Then add the weather and a reason with because. Next, talk with Riko! Sweet dreams, and see you!",
+            "say": "Great job today! You can start a diary with Today, I'm. Then add the weather and a reason with because. Next, talk with Riko! リコちゃん と おはなし してね. Sweet dreams, and see you!",
+            "subtitleJa": "きょうは よく できたね！ Today, I'm で にっきを はじめて、てんきを たして、because で りゆうも いえるね。このあと リコちゃんと おはなし してね。いい ゆめを、またね！",
+            "subtitleEn": "Great job today! You can start a diary with Today, I'm. Then add the weather and a reason with because. Next, talk with Riko! Sweet dreams, and see you!",
             "gesture": "wave",
             "slide": {
               "title": "Today's wrap-up",
@@ -16174,7 +16174,7 @@
           "dancing",
           "hopping"
         ],
-        "tipJa": "swim → swimming・hop → hopping（重ねる）、dance → dancing（e を とる）、fly → flying（そのまま）。ing の ルールの ふりかえり！"
+        "tipJa": "swim → swimming・hop → hopping（かさねる）、dance → dancing（e を とる）、fly → flying（そのまま）。ing の ルールの ふりかえり！"
       },
       "vocab": [
         {
@@ -16231,7 +16231,7 @@
           {
             "speaker": "Riko",
             "en": "Are you dancing? Kiko, is he dancing?",
-            "ja": "おどってるの？キコ、かれ おどってる？"
+            "ja": "おどってるの？キコ、ハル おどってる？"
           },
           {
             "speaker": "Haru",
@@ -16307,8 +16307,8 @@
               },
               "answers": [
                 {
-                  "en": "Yes, I am! No, I'm not.",
-                  "ja": "うん、たのしい！ ううん、つかれてない。",
+                  "en": "Yes, I am! No, I'm not tired!",
+                  "ja": "うん、たのしい！ ううん、つかれてないよ！",
                   "reply": {
                     "en": "Me too! Let's play more!",
                     "ja": "わたしも！ もっと やろう！"
@@ -16506,7 +16506,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Haru jumps up. OK, my turn. Guess what I'm doing! He wiggles and spins. Riko asks, Are you dancing? Kiko, is he dancing? Haru says, Yes, I am! You got it, Riko! One point!",
-            "subtitleJa": "ハルくんが とびあがる。「じゃあ ぼくの ばん。なにを してるか あてて！」 くねくね くるくる。リコちゃん「おどってるの？ キコ、かれ おどってる？」 ハルくん「そうだよ！ あたり、リコ！ 1てん！」",
+            "subtitleJa": "ハルくんが とびあがる。「じゃあ ぼくの ばん。なにを してるか あてて！」 くねくね くるくる。リコちゃん「おどってるの？ キコ、ハル おどってる？」 ハルくん「そうだよ！ あたり、リコ！ 1てん！」",
             "subtitleEn": "Haru jumps up. OK, my turn. Guess what I'm doing! He wiggles and spins. Riko asks, Are you dancing? Kiko, is he dancing? Haru says, Yes, I am! You got it, Riko! One point!",
             "gesture": "open_hands",
             "slide": {
@@ -16752,7 +16752,7 @@
       "titleJa": "だれでしょう？",
       "school": {
         "grade": "中1",
-        "topic": "She's wearing ～. She's holding ～.：ふくと うごきで 人を 説明する",
+        "topic": "She's wearing ～. She's holding ～.：ふくと うごきで 人を せつめいする",
         "grammar": "He's / She's wearing ～. / He's / She's holding ～. / Who is it?",
         "expressions": [
           {
@@ -16814,7 +16814,7 @@
           "wearing",
           "smiling"
         ],
-        "tipJa": "she is → she's、is not → isn't（短縮形）。wear → wearing（そのまま）、smile → smiling（e を とる）。"
+        "tipJa": "she is → she's、is not → isn't（みじかい かたち）。wear → wearing（そのまま）、smile → smiling（e を とる）。"
       },
       "vocab": [
         {
@@ -16843,7 +16843,7 @@
       "teacherScript": "Hi, everyone! There's a big kite festival on the plains today. There are so many people! Let's play Who Is It? Describe one person, and your friends find them. Today's sentences are: She's wearing a red hat. She's holding a kite. Say them with me. She's wearing a red hat. She's holding a kite. Wonderful! Wearing is for clothes, hats and glasses. Holding is for things in your hands. wearing は みに つけている もの、holding は てに もっている もの だよ。 You can also say what they're not wearing. He isn't wearing a hat. He's wearing glasses. Then ask, Who is it? Now, phonics review. She is, she's. Is not, isn't. Wear, wearing. Smile, smiling. Contractions and i-n-g words together! Here's a tip. Describe clothes and actions, but be kind. Don't say mean things about people. OK, look at the crowd. Who is it?",
       "conversation": {
         "scene": "A crowded kite festival, where the team plays a guessing game about people",
-        "sceneJa": "人さがし ゲーム（服と 動作で 説明）",
+        "sceneJa": "人さがし ゲーム（ふくと うごきで せつめい）",
         "lines": [
           {
             "speaker": "Riko",
@@ -16868,7 +16868,7 @@
           {
             "speaker": "Kiko",
             "en": "That's me! Now, he isn't wearing a hat. He's holding a big balloon.",
-            "ja": "わたし！じゃあ つぎ。かれは ぼうしを かぶってない。大きな ふうせんを もってる。"
+            "ja": "わたし！じゃあ つぎ。その こは ぼうしを かぶってない。大きな ふうせんを もってる。"
           },
           {
             "speaker": "Birimo",
@@ -16877,7 +16877,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "リコと、ふくと うごきで 人を 説明しよう。She's wearing ～. / He's holding ～. と いって Who is it? と きいてみよう（えの 人や キャラでも OK）",
+          "goalJa": "リコと、ふくと うごきで 人を せつめいしよう。She's wearing ～. / He's holding ～. と いって Who is it? と きいてみよう（えの 人や キャラでも OK）",
           "starterEn": "Let's play Who Is It! He's wearing glasses. He's holding a kite. Who is it?",
           "targetExpressions": [
             "She's wearing ～.",
@@ -17020,7 +17020,7 @@
         "highlightsJa": [
           "She's wearing a red hat. She's holding a kite.（wearing と holding）",
           "He isn't wearing a hat. → Who is it?",
-          "she's・isn't・wearing・smiling（短縮形と ing）"
+          "she's・isn't・wearing・smiling（みじかい かたちと ing）"
         ]
       },
       "teacher": {
@@ -17143,7 +17143,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Haru shouts, Found her! It's Kiko! Kiko laughs. That's me! Now, he isn't wearing a hat. He's holding a big balloon. Birimo says, Oh, is it me? Whoa! The balloon is pulling me up!",
-            "subtitleJa": "ハルくん「みつけた！ キコだ！」 キコちゃんが わらう。「わたし！ じゃあ つぎ。かれは ぼうしを かぶってない。おおきな ふうせんを もってる。」 ビリモ「あれ、ぼく？ うわあ！ ふうせんに ひっぱられる！」",
+            "subtitleJa": "ハルくん「みつけた！ キコだ！」 キコちゃんが わらう。「わたし！ じゃあ つぎ。その こは ぼうしを かぶってない。おおきな ふうせんを もってる。」 ビリモ「あれ、ぼく？ うわあ！ ふうせんに ひっぱられる！」",
             "subtitleEn": "Haru shouts, Found her! It's Kiko! Kiko laughs. That's me! Now, he isn't wearing a hat. He's holding a big balloon. Birimo says, Oh, is it me? Whoa! The balloon is pulling me up!",
             "gesture": "open_hands",
             "slide": {
@@ -17197,7 +17197,7 @@
             "kind": "phonics",
             "lang": "en",
             "say": "Your turn. She's, isn't, wearing, smiling. She's smiling. She isn't frowning!",
-            "subtitleJa": "あなたの ばん。she's、isn't、wearing、smiling。かのじょは にこにこ。しかめっつらじゃ ないよ！",
+            "subtitleJa": "あなたの ばん。she's、isn't、wearing、smiling。その こは にこにこ。しかめっつらじゃ ないよ！",
             "subtitleEn": "Your turn. She's, isn't, wearing, smiling. She's smiling. She isn't frowning!",
             "gesture": "mime",
             "slide": {
@@ -17389,7 +17389,7 @@
       "titleJa": "わたしの えと 文",
       "school": {
         "grade": "中1",
-        "topic": "えを かいて、3文で 説明を かく：In my picture, ～.",
+        "topic": "えを かいて、3文で せつめいする：In my picture, ～.",
         "grammar": "In my picture, ～ is ～ing. / There's ～. / It's ～.",
         "expressions": [
           {
@@ -17407,7 +17407,7 @@
           }
         ],
         "testPoints": [
-          "じぶんの えを In my picture, ～. から 3文で かける",
+          "じぶんの えを In my picture, ～. から 3文で いえる",
           "sunflower・rainbow（複合語）、it's（短縮形）、sitting（ing）の ふりかえり"
         ]
       },
@@ -17452,7 +17452,7 @@
           "it's",
           "sitting"
         ],
-        "tipJa": "sun + flower、rain + bow（複合語）、it is → it's（短縮形）、sit → sitting（重ねる）。この ワールドの つづりを ぜんぶ つかおう！"
+        "tipJa": "sun + flower、rain + bow（2つの ことばが くっついた ことば）、it is → it's（みじかい かたち）、sit → sitting（かさねる）。この ワールドの つづりを ぜんぶ つかおう！"
       },
       "vocab": [
         {
@@ -17482,7 +17482,7 @@
       "teacherScript": "Hello, everyone! Today you're the artist. Draw a picture of the plains, and write three sentences about it. Today's sentence is: In my picture, Birimo is eating a sandwich. Say it with me. In my picture, Birimo is eating a sandwich. Great! Then add two more sentences. He's sitting under a sunflower. There's a rainbow in the sky. えを かいたら、In my picture, から 3つの 文を かこう。 Remember the rules for writing. Start with a capital letter. End with a period. Leave a space between words. Now, phonics review. Sunflower. Rainbow. Two words in one. It is, it's. Sit, sitting. We can use everything from this world! Here's a tip. Check your sentences with a friend. Ask, Can you read my sentences? Let's say it. Can you read my sentences? OK, take out your crayons. Let's draw and write!",
       "conversation": {
         "scene": "The studio, where the children draw pictures and write three sentences",
-        "sceneJa": "絵を かいて、3 文で 説明を 書く",
+        "sceneJa": "絵を かいて、3文で せつめいする",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -17516,7 +17516,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ハルと、じぶんの えを かいて、In my picture, ～. から 3文で 説明しよう（どんな えでも OK）",
+          "goalJa": "ハルと、じぶんの えを かいて、In my picture, ～. から 3文で せつめいしよう（どんな えでも OK）",
           "starterEn": "I drew a picture of the plains. In my picture, horses are running. What's in your picture?",
           "targetExpressions": [
             "In my picture, ～ is ～ing.",
@@ -17667,9 +17667,9 @@
           {
             "kind": "greet",
             "lang": "en",
-            "say": "Hi, artists! Welcome to the studio. Crayons are ready, paper is ready. Today you're drawing a picture and writing about it. Let's go!",
-            "subtitleJa": "やあ、アーティストの みんな！ アトリエへ ようこそ。クレヨンも かみも じゅんび OK。きょうは えを かいて、その えに ついて かくよ。いこう！",
-            "subtitleEn": "Hi, artists! Welcome to the studio. Crayons are ready, paper is ready. Today you're drawing a picture and writing about it. Let's go!",
+            "say": "Hi, artists! Welcome to the studio. Crayons are ready, paper is ready. Today you're drawing a picture and talking about it. Let's go!",
+            "subtitleJa": "やあ、アーティストの みんな！ アトリエへ ようこそ。クレヨンも かみも じゅんび OK。きょうは えを かいて、その えに ついて はなすよ。いこう！",
+            "subtitleEn": "Hi, artists! Welcome to the studio. Crayons are ready, paper is ready. Today you're drawing a picture and talking about it. Let's go!",
             "gesture": "wave",
             "slide": {
               "title": "Welcome!",
@@ -18002,9 +18002,9 @@
           {
             "kind": "wrap",
             "lang": "mix",
-            "say": "Beautiful work! You can describe your picture with In my picture, There's and It's. And you can write neat sentences. Next, talk with Haru! ハルくん と おはなし してね. Bye-bye!",
-            "subtitleJa": "すてきな さくひん！ In my picture・There's・It's で じぶんの えを せつめい できるね。きれいな 文も かけるね。このあと ハルくんと おはなし してね。ばいばい！",
-            "subtitleEn": "Beautiful work! You can describe your picture with In my picture, There's and It's. And you can write neat sentences. Next, talk with Haru! Bye-bye!",
+            "say": "Beautiful work! You can describe your picture with In my picture, There's and It's. And you know how a sentence starts and ends. Next, talk with Haru! ハルくん と おはなし してね. Bye-bye!",
+            "subtitleJa": "すてきな さくひん！ In my picture・There's・It's で じぶんの えを せつめい できるね。文の はじめと おわりの きまりも わかるね。このあと ハルくんと おはなし してね。ばいばい！",
+            "subtitleEn": "Beautiful work! You can describe your picture with In my picture, There's and It's. And you know how a sentence starts and ends. Next, talk with Haru! Bye-bye!",
             "gesture": "wave",
             "slide": {
               "title": "Today's wrap-up",
@@ -18093,7 +18093,7 @@
           "yellow",
           "running"
         ],
-        "tipJa": "windy（イー）・sky（アイ）・yellow（イェ）、run → running（重ねる）。ワールド15 の つづりの ふりかえり！"
+        "tipJa": "windy（イー）・sky（アイ）・yellow（イェ）、run → running（かさねる）。ワールド15 の つづりの ふりかえり！"
       },
       "vocab": [
         {
@@ -18157,7 +18157,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "キコと、さよならピクニックで What are you doing? と きいたり、Look! ～ is ～ing. と 実況したり しよう",
+          "goalJa": "キコと、さよならピクニックで What are you doing? と きいたり、Look! ～ is ～ing. と じっきょうしたり しよう",
           "starterEn": "We're having a goodbye picnic! I'm eating a sandwich. What are you doing?",
           "targetExpressions": [
             "What are you doing?",
@@ -18331,7 +18331,7 @@
       "recap": {
         "highlightsJa": [
           "What are you doing? / Look! A feather is falling from the sky.",
-          "every day（いつも）と now（いま）、ばしょと えの 説明の ことば",
+          "every day（いつも）と now（いま）、ばしょと えの せつめいの ことば",
           "windy・sky・yellow（y の 3つの おと）・running"
         ]
       },
@@ -18699,7 +18699,7 @@
       "titleJa": "ワールド15 グランドレビュー",
       "school": {
         "grade": "中1",
-        "topic": "We're having a great time on the plains!：草原の ステージで 実況ショー",
+        "topic": "We're having a great time on the plains!：草原の ステージで じっきょう ショー",
         "grammar": "現在進行形の まとめ（I'm / He's / They're ～ing.・Look!・In the picture, ～.）",
         "expressions": [
           {
@@ -18766,7 +18766,7 @@
           "they're",
           "happy"
         ],
-        "tipJa": "make → making（e を とる）、run → running（重ねる）、grass + hopper（複合語）、they are → they're（短縮形）、happy（イー）。"
+        "tipJa": "make → making（e を とる）、run → running（かさねる）、grass + hopper（2つの ことばが くっついた ことば）、they are → they're（みじかい かたち）、happy（イー）。"
       },
       "vocab": [
         {
@@ -18796,12 +18796,12 @@
       "teacherScript": "Congratulations, everyone! This is the last lesson of World 15. ワールド15 さいごの レッスンだよ。 First, speed challenge! Look! Stop! Come here! Go! Run! Hop! Swim! Fly! Great! Now, it's the World 15 live show on the plains stage. You are the reporters. Tell the audience what's happening right now. Today's sentence is: We're having a great time on the plains! Say it with me. We're having a great time on the plains! Wonderful! A good live report has three parts. Start with Look! Then say who is doing what. Look! Haru is flying a kite. Riko and Kiko are dancing. Then cheer. Keep going, everyone! Now, the last phonics review. Making. Running. Grasshopper. They're. Happy. Amazing! And look, the wind feather is glowing. It's showing us old stone ruins on the map. Where are we going next? But first, your live show. Speak loudly and smile. You can do it!",
       "conversation": {
         "scene": "The World 15 live show on the plains stage, where everyone reports what is happening",
-        "sceneJa": "草原の ステージで、ワールド15 実況ショー",
+        "sceneJa": "草原の ステージで、ワールド15 じっきょう ショー",
         "lines": [
           {
             "speaker": "Ms. Emma",
             "en": "Welcome to the World 15 live show! Our reporter is Haru.",
-            "ja": "ワールド15 実況ショーへ ようこそ！リポーターは ハルよ。"
+            "ja": "ワールド15 じっきょう ショーへ ようこそ！リポーターは ハルよ。"
           },
           {
             "speaker": "Haru",
@@ -18835,7 +18835,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ハルと、ステージで 実況しよう。Look! ～ is ～ing. / ～ are ～ing. / Keep going! で 3〜4文（でてくる 人は じぶんで きめて OK。ほんとうの なまえは いわなくて OK）",
+          "goalJa": "ハルと、ステージで じっきょうしよう。Look! ～ is ～ing. / ～ are ～ing. / Keep going! で 3〜4文（でてくる 人は じぶんで きめて OK。ほんとうの なまえは いわなくて OK）",
           "starterEn": "Welcome to the live show on the plains! I'm the reporter. How are you all?",
           "targetExpressions": [
             "We're having a great time!",
@@ -19000,8 +19000,8 @@
       },
       "recap": {
         "highlightsJa": [
-          "We're having a great time on the plains! 実況ショー",
-          "Look! → だれが なにを している → Keep going! の 3つで 実況",
+          "We're having a great time on the plains! じっきょう ショー",
+          "Look! → だれが なにを している → Keep going! の 3つで じっきょう",
           "making・running・grasshopper・they're・happy（ワールド15 の まとめ）"
         ]
       },
@@ -19012,7 +19012,7 @@
             "kind": "greet",
             "lang": "en",
             "say": "Congratulations, everyone! It's the last lesson of World 15. The audience is waiting. It's the World 15 live show!",
-            "subtitleJa": "おめでとう、みんな！ これが ワールド15 さいごの レッスン。かんきゃくが まってるよ。ワールド15 実況ショーの はじまり！",
+            "subtitleJa": "おめでとう、みんな！ これが ワールド15 さいごの レッスン。かんきゃくが まってるよ。ワールド15 じっきょう ショーの はじまり！",
             "subtitleEn": "Congratulations, everyone! It's the last lesson of World 15. The audience is waiting. It's the World 15 live show!",
             "gesture": "wave",
             "slide": {
@@ -19027,7 +19027,7 @@
             "kind": "goal",
             "lang": "en",
             "say": "Today's goal. Be a live reporter. Start with Look! Say who is doing what. Then cheer. Keep going!",
-            "subtitleJa": "きょうの ゴール。実況リポーターに なろう。Look! で はじめて、だれが いま なにを しているか いおう。それから おうえん。Keep going!",
+            "subtitleJa": "きょうの ゴール。じっきょう リポーターに なろう。Look! で はじめて、だれが いま なにを しているか いおう。それから おうえん。Keep going!",
             "subtitleEn": "Today's goal. Be a live reporter. Start with Look! Say who is doing what. Then cheer. Keep going!",
             "gesture": "point",
             "slide": {
@@ -19141,7 +19141,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Here's the point. Three steps for a live report. Look! Then who is doing what. One person, is. Two people, are. Then cheer. Keep going, everyone! ひとりは is、ふたりは are. Great!",
-            "subtitleJa": "ポイント。実況は 3つの ステップ。Look! それから だれが なにを しているか。ひとりなら is、ふたりなら are。さいごに おうえん。Keep going, everyone! ひとりは is、ふたりは are。いいね！",
+            "subtitleJa": "ポイント。じっきょうは 3つの ステップ。Look! それから だれが なにを しているか。ひとりなら is、ふたりなら are。さいごに おうえん。Keep going, everyone! ひとりは is、ふたりは are。いいね！",
             "subtitleEn": "Here's the point. Three steps for a live report. Look! Then who is doing what. One person, is. Two people, are. Then cheer. Keep going, everyone! Great!",
             "gesture": "nod",
             "slide": {
@@ -19279,7 +19279,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Your live show! Choose anyone, real or made up. Look! Someone is... ing. Two friends are... ing. Keep going!",
-            "subtitleJa": "あなたの 実況ショー！ でてくる ひとは じゆうに きめてね。ほんとうでも つくっても OK。Look! だれかが … ing。ふたりが … ing。Keep going!",
+            "subtitleJa": "あなたの じっきょう ショー！ でてくる ひとは じゆうに きめてね。ほんとうでも つくっても OK。Look! だれかが … ing。ふたりが … ing。Keep going!",
             "subtitleEn": "Your live show! Choose anyone, real or made up. Look! Someone is... ing. Two friends are... ing. Keep going!",
             "gesture": "open_hands",
             "slide": {
@@ -19327,7 +19327,7 @@
             "kind": "wrap",
             "lang": "mix",
             "say": "I'm so proud of you! You can report what's happening right now and cheer your friends on. Look, the feather shows old stone ruins. Next is World 16, Ruins of Memory! Now, talk with Haru! ハルくん と おはなし してね. See you!",
-            "subtitleJa": "ほんとうに ほこらしいよ！ いま おきている ことを 実況して、ともだちを おうえん できるね。みて、はねが ふるい いしの いせきを しめしているよ。つぎは ワールド16「きおくの いせき」！ このあと ハルくんと おはなし してね。またね！",
+            "subtitleJa": "ほんとうに ほこらしいよ！ いま おきている ことを じっきょうして、ともだちを おうえん できるね。みて、はねが ふるい いしの いせきを しめしているよ。つぎは ワールド16「きおくの いせき」！ このあと ハルくんと おはなし してね。またね！",
             "subtitleEn": "I'm so proud of you! You can report what's happening right now and cheer your friends on. Look, the feather shows old stone ruins. Next is World 16, Ruins of Memory! Now, talk with Haru! See you!",
             "gesture": "wave",
             "slide": {
