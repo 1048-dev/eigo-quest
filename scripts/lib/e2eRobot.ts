@@ -170,11 +170,24 @@ async function answerWhile(page: Page, title: RegExp, flashes: { ok: number; ng:
   return n;
 }
 
+/** FINAL 2: マイクが つかえない ときの「いえたよ！」/「つぎへ」が 出て いれば おす（おしたら true） */
+async function settleSpeakFallback(page: Page): Promise<boolean> {
+  const fb = page.locator('[data-testid="speak-self"]:visible, [data-testid="speak-next"]:visible').first();
+  if (!(await fb.isVisible().catch(() => false))) return false;
+  await fb.click();
+  return true;
+}
+
+export interface PlayOpts {
+  /** FINAL 2: にせものの 声・マイク（FAKE_MEDIA）を 入れずに、その ブラウザの ほんものの 声・マイクで すすめる */
+  native?: boolean;
+}
+
 /**
  * レッスンを 1 つ クリックで さいごまで。kinds は ステップの じゅんばん（buildLessonFlow と おなじ）。
  * /lesson/<n> を ひらいた あとに よぶ。
  */
-export async function playLesson(page: Page, lessonNo: number, kinds: string[], oracle?: LessonOracle): Promise<LessonPlay> {
+export async function playLesson(page: Page, lessonNo: number, kinds: string[], oracle?: LessonOracle, opts: PlayOpts = {}): Promise<LessonPlay> {
   const out: LessonPlay = { steps: [], resultTitle: "", coinsText: "", quizFlashes: { ok: 0, ng: 0, late: 0, wrong: [] }, conversationTurns: 0, teacherSegments: 0, notes: [] };
   await page.getByRole("list", { name: "レッスンの すすみぐあい" }).waitFor({ timeout: 45_000 });
   for (const kind of kinds) {
@@ -283,10 +296,24 @@ export async function playLesson(page: Page, lessonNo: number, kinds: string[], 
       // run15 B: 「つぎの ことば」は いえた あとに だけ 出る（それまでは 「いってみよう」の 部品）
       await page.getByTestId("speak-check").or(page.getByText("🎤✨")).first().waitFor({ timeout: T });
       let n = 0;
+      let selfDone = 0;
       for (; n < 30; n++) {
+        // FINAL 2: マイクが ない ブラウザ（Firefox など）は さいしょから「いえたよ！」。ほんものの マイクが きけない ときは
+        // 3 回 ためして「つぎへ」（speak-next）。どちらも 子どもが すすめる ことを たしかめる
+        if (await settleSpeakFallback(page)) { selfDone++; await btn(page, "つぎの ことば ▶").click(); continue; }
         // ふつうの ビルド（oracle）: 画面の 大きな 字（Pronunciation の p.text-4xl）が いう ことば
         const say = page.locator(oracle ? "div.flex-col.items-center.gap-3:has(button:has-text('いってみる'))" : "[data-e2e-say]").first();
         if (!(await say.isVisible().catch(() => false))) break;
+        if (opts.native) {
+          // ほんものの マイク: おして、いえた（⭐）か「いえたよ！」/「つぎへ」が 出るまで まつ
+          await btn(say, /いってみる/).click();
+          const star = page.getByTestId("speak-check").first().getByText(/⭐/).first();
+          const fb = page.locator('[data-testid="speak-self"], [data-testid="speak-next"]').first();
+          await star.or(fb).first().waitFor({ timeout: 60_000 });
+          if (await settleSpeakFallback(page)) selfDone++;
+          await btn(page, "つぎの ことば ▶").click();
+          continue;
+        }
         await setSay(page, (oracle ? await page.locator("div.card.p-6.text-center > p.text-4xl").first().textContent() : await say.getAttribute("data-e2e-say")) ?? "");
         await btn(say, /いってみる/).click();
         // run15 E: ふつうの ビルドの ロケーターは「いってみる」ボタンが ある 部品 → おした あと ボタンが きえて 見つからなく なる。
@@ -296,7 +323,7 @@ export async function playLesson(page: Page, lessonNo: number, kinds: string[], 
       }
       await waitText(page, "🎤✨");
       await btn(page, "つぎへ ▶").click();
-      detail = `ことば ${n}（⭐⭐⭐）`;
+      detail = selfDone ? `ことば ${n}（マイクなし「いえたよ！」/「つぎへ」${selfDone}）` : `ことば ${n}（⭐⭐⭐）`;
     } else if (kind === "quiz") {
       const n = await answerWhile(page, /✅ かくにんクイズ/, out.quizFlashes, oracle);
       detail = `${n} 問`;
@@ -327,14 +354,26 @@ export async function playLesson(page: Page, lessonNo: number, kinds: string[], 
         const text = ((await sugg.textContent()) ?? "").trim();
         suggestionsSeen.push(((await page.locator("div:has(> p:text('こんなふうに いえるよ（タップ）')) button").allTextContents()).map((s) => s.trim())));
         const before = await page.locator("ul[aria-live] li p").count();
-        if (turns === 0) {
+        const mic = btn(page, "🎤 おして えいごで はなす");
+        const grew = () => page.waitForFunction((b) => document.querySelectorAll("ul[aria-live] li p").length > b, before, { timeout: T });
+        if (turns === 0 && !opts.native) {
           // 1 回目は 🎤（にせものの マイクが その ことばを きく）
           await setSay(page, text);
-          await btn(page, "🎤 おして えいごで はなす").click();
+          await mic.click();
+        } else if (turns === 0 && (await mic.isVisible().catch(() => false))) {
+          // FINAL 2: ほんものの マイク（きこえない）→ 🎤 を おしても こわれず、タップで つづけられる こと
+          await mic.click();
+          const heard = await page.waitForFunction((b) => document.querySelectorAll("ul[aria-live] li p").length > b, before, { timeout: 20_000 }).then(() => true).catch(() => false);
+          out.notes.push(heard ? "🎤 で なにか きこえた" : "🎤 は きこえず → タップ");
+          if (!heard) {
+            await page.getByText(/きいてるよ… はなしてね/).waitFor({ state: "hidden", timeout: T }).catch(() => undefined);
+            await sugg.click();
+          }
         } else {
+          if (turns === 0) out.notes.push("🎤 ボタン なし（マイクが ない ブラウザ）→ タップ");
           await sugg.click();
         }
-        await page.waitForFunction((b) => document.querySelectorAll("ul[aria-live] li p").length > b, before, { timeout: T });
+        await grew();
         await page.getByText(/が かんがえちゅう…/).waitFor({ state: "hidden", timeout: T });
       }
       await clear.waitFor({ timeout: T });

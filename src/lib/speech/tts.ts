@@ -57,7 +57,11 @@ function browserSpeak(text: string, rate: number, lang: "en-US" | "ja-JP"): Prom
     if (parts.length === 0) return resolve();
     const voice = pickNaturalVoice(synth.getVoices(), l);
     let settled = false;
-    const done = () => { if (!settled) { settled = true; resolve(); } };
+    let safety: ReturnType<typeof setTimeout> | undefined;
+    const done = () => { if (!settled) { settled = true; if (safety) clearTimeout(safety); resolve(); } };
+    // FINAL 2: onend も onerror も 来ない ことが ある（iPhone の Safari で タップの そとから よんだ とき・声の ない 端末）。
+    // そのまま だと ほめる 声の あとの「つぎへ」が ずっと 出ない → 見つもりの 時間の あとで おわりに する
+    safety = setTimeout(done, browserSpeakSafetyMs(parts.join(" "), rate));
     parts.forEach((p, i) => {
       const u = new SpeechSynthesisUtterance(p);
       u.lang = lang;
@@ -69,6 +73,12 @@ function browserSpeak(text: string, rate: number, lang: "en-US" | "ja-JP"): Prom
       synth.speak(u);
     });
   });
+}
+
+/** FINAL 2: ブラウザの 読み上げを まつ いちばん ながい 時間（見つもりの 2.5 倍 ＋ 4 秒） */
+export function browserSpeakSafetyMs(text: string, rate: number): number {
+  const est = estimateWordDurations(text, rate).reduce((a, b) => a + b, 0);
+  return Math.round(est * 2.5 + 4000);
 }
 
 /**

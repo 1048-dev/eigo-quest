@@ -1,0 +1,421 @@
+/**
+ * FINAL 2: ちがう ブラウザ（WebKit ＝ iPhone の Safari と おなじ エンジン・Firefox）で アプリが うごくかを たしかめる。
+ *
+ *   npx tsx scripts/cross-browser-check.ts                          # next build（すんで いること）→ 確認用 DB（5544）→ next start
+ *   npx tsx scripts/cross-browser-check.ts --engines webkit,firefox # えらんだ エンジンだけ（既定 chromium,webkit,firefox）
+ *   npx tsx scripts/cross-browser-check.ts --base http://localhost:3100 --db <URL>
+ *   オプション: --out <file.md>（既定 docs/final/cross-browser.md）/ --screens <dir>（既定 docs/final/cross-browser）/ --timeout <秒>（既定 2400）
+ *
+ * エンジンごとに:
+ *  - WebKit は iPhone 13 の エミュレーション（devices["iPhone 13"]）、Firefox と chromium は 390x844 の スマホの 大きさ
+ *  - その ブラウザに ある もの（speechSynthesis・声の 数・SpeechRecognition・AudioContext・mp3）を しらべる
+ *  - レッスン 1（にせものの 声・マイク）／レッスン 1（その ブラウザの ほんものの 声・マイク。マイクが なければ「いえたよ！」）
+ *    ／まとめテスト mini-1-5（ほんもの）／まとめ /recap/1（▶ で すすむか）／マップ／ガチャ（召喚）／保護者の ページ（とうろく → 子ども追加）
+ *  - どの 画面も: ページの エラー・console.error・500・横に はみでる（scrollWidth > 画面の はば）を しらべ、スクリーンショットを のこす
+ * さいごに「CHECK-SUMMARY: …」の 1行。ひみつの 値は 出さない。
+ */
+import { mkdirSync, writeFileSync } from "node:fs";
+import path from "node:path";
+import { createHash } from "node:crypto";
+import { PrismaClient } from "@prisma/client";
+import { chromium, devices, firefox, webkit, type Browser, type BrowserContext, type BrowserContextOptions, type Page } from "playwright";
+import { FAKE_MEDIA, callLog, playLesson } from "./lib/e2eRobot";
+import { lessonOracle, playTestProd } from "./lib/prodRobot";
+import { LAUNCH_OPTS } from "./lib/browserLaunch";
+import { clearRateLimits, installDeadline, timeoutArg } from "./lib/checkKit";
+import { assertSafeDbUrl } from "./lib/checkDb";
+import { argOf, ensureServer } from "./lib/checkServer";
+import { ASSESSMENTS, getLesson } from "../src/lib/curriculum";
+import { buildLessonFlow } from "../src/lib/curriculum/questions";
+
+const ROOT = path.resolve(__dirname, "..");
+const OUT = path.resolve(argOf("out", "docs/final/cross-browser.md")!);
+const SHOTS = path.resolve(argOf("screens", "docs/final/cross-browser")!);
+const TIMEOUT_SEC = timeoutArg(2400);
+const ENGINES = (argOf("engines", "chromium,webkit,firefox") ?? "").split(",").map((s) => s.trim()).filter(Boolean) as EngineName[];
+type EngineName = "chromium" | "webkit" | "firefox";
+
+/** ロボットの ときだけ: 下の メニューを おせなく する（qa-play と おなじ） */
+const NAV_OFF = `(() => {
+  const add = () => { if (document.getElementById("qa-nav-off")) return; const s = document.createElement("style"); s.id = "qa-nav-off";
+    s.textContent = "nav.fixed.bottom-0, nav.fixed.bottom-0 * { pointer-events: none !important; }"; (document.head || document.documentElement).appendChild(s); };
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", add); else add();
+})();`;
+
+interface Scenario { engine: EngineName; name: string; ok: boolean; detail: string; problems: string[]; notes: string[]; shot?: string; sec: number }
+const results: Scenario[] = [];
+const features: Record<string, Record<string, unknown>> = {};
+
+function contextOptions(engine: EngineName): BrowserContextOptions {
+  const base: BrowserContextOptions = { locale: "ja-JP", timezoneId: "Asia/Tokyo" };
+  if (engine === "webkit") return { ...devices["iPhone 13"], ...base };
+  if (engine === "firefox") return { ...base, viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, hasTouch: true };
+  return { ...base, viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true };
+}
+
+async function launch(engine: EngineName): Promise<Browser> {
+  if (engine === "webkit") return webkit.launch();
+  if (engine === "firefox") return firefox.launch({ firefoxUserPrefs: { "media.autoplay.default": 0 } });
+  return chromium.launch(LAUNCH_OPTS);
+}
+
+interface Tab { ctx: BrowserContext; page: Page; errors: string[]; userId: string }
+const sha = (s: string) => createHash("sha256").update(s).digest("hex");
+
+async function openTab(browser: Browser, engine: EngineName, opts: { fake: boolean }): Promise<Omit<Tab, "userId">> {
+  const ctx = await browser.newContext(contextOptions(engine));
+  ctx.setDefaultTimeout(30_000);
+  ctx.setDefaultNavigationTimeout(90_000);
+  if (opts.fake) await ctx.addInitScript({ content: FAKE_MEDIA });
+  await ctx.addInitScript({ content: NAV_OFF });
+  const page = await ctx.newPage();
+  const errors: string[] = [];
+  page.on("pageerror", (e) => errors.push(`pageerror: ${e.message.slice(0, 200)}`));
+  page.on("console", (m) => {
+    if (m.type() !== "error") return;
+    const t = m.text();
+    if (/^Failed to load resource|Failed to fetch RSC payload/.test(t)) return;
+    errors.push(`console.error: ${t.slice(0, 200)}`);
+  });
+  page.on("response", (r) => { if (r.status() >= 500) errors.push(`${r.status()} ${r.request().method()} ${new URL(r.url()).pathname}`); });
+  return { ctx, page, errors };
+}
+
+async function trial(browser: Browser, engine: EngineName, base: string, db: PrismaClient, opts: { fake: boolean }): Promise<Tab> {
+  const t = await openTab(browser, engine, opts);
+  await t.page.goto(`${base}/welcome`, { waitUntil: "domcontentloaded" });
+  await t.page.getByRole("button", { name: "おためしで あそぶ" }).click({ timeout: 60_000 });
+  await t.page.waitForURL(/\/map$/, { timeout: 60_000, waitUntil: "commit" });
+  await t.page.waitForLoadState("networkidle", { timeout: 30_000 }).catch(() => undefined);
+  let userId = "";
+  for (let i = 0; i < 40 && !userId; i++) {
+    const c = (await t.ctx.cookies()).find((x) => x.name === "eq_trial_learner");
+    if (c) userId = (await db.user.findFirst({ where: { trialTokenHash: sha(c.value) }, select: { id: true } }))?.id ?? "";
+    if (!userId) await t.page.waitForTimeout(250);
+  }
+  if (!userId) throw new Error("おためし学習者が DB に できない");
+  return { ...t, userId };
+}
+
+async function seedProgress(db: PrismaClient, userId: string, lessonsBefore: number) {
+  const at = new Date(Date.now() - 36 * 3600_000);
+  const day = at.toLocaleDateString("sv-SE", { timeZone: "Asia/Tokyo" });
+  if (lessonsBefore > 0) {
+    await db.lessonProgress.createMany({
+      data: Array.from({ length: lessonsBefore }, (_, i) => ({ userId, lessonNo: i + 1, status: "COMPLETED" as const, completedAt: at, completedOn: day, quizScore: 1, speedListeningBest: 1 })),
+      skipDuplicates: true,
+    });
+  }
+  const gates = ASSESSMENTS.filter((a) => (a.kind === "MINI" || a.kind === "BOSS") && a.rangeEnd <= lessonsBefore);
+  if (gates.length) await db.testAttempt.createMany({ data: gates.map((a) => ({ userId, assessmentId: a.id, source: "NORMAL" as const, score: 1, passed: true, isFirstAttempt: true, takenOn: day, createdAt: at })) });
+}
+
+/** 横に はみでて いるか（ページ全体 と はみでた 要素 3 つまで） */
+async function overflow(page: Page): Promise<string | null> {
+  return page.evaluate(() => {
+    const w = window.innerWidth;
+    const sw = document.documentElement.scrollWidth;
+    if (sw <= w + 1) return null;
+    const bad: string[] = [];
+    for (const el of Array.from(document.querySelectorAll("body *"))) {
+      const r = el.getBoundingClientRect();
+      if (r.width > 0 && r.right > w + 1 && getComputedStyle(el).position !== "fixed") {
+        const cls = (el.getAttribute("class") ?? "").split(/\s+/).slice(0, 3).join(".");
+        bad.push(`${el.tagName.toLowerCase()}${cls ? "." + cls : ""}（右 ${Math.round(r.right)}px）`);
+        if (bad.length >= 3) break;
+      }
+    }
+    return `横に はみでる: ページ ${sw}px > 画面 ${w}px ${bad.join("・")}`;
+  });
+}
+
+async function shot(page: Page, engine: EngineName, name: string): Promise<string> {
+  mkdirSync(SHOTS, { recursive: true });
+  const file = path.join(SHOTS, `${engine}-${name}.png`);
+  await page.screenshot({ path: file, timeout: 20_000 }).catch(() => undefined);
+  return path.relative(ROOT, file).replace(/\\/g, "/");
+}
+
+async function scenario(engine: EngineName, name: string, fn: (s: Scenario) => Promise<Tab | null>) {
+  const t0 = Date.now();
+  const s: Scenario = { engine, name, ok: false, detail: "", problems: [], notes: [], sec: 0 };
+  let tab: Tab | null = null;
+  console.log(`  … ${engine} ${name}`);
+  try {
+    tab = await fn(s);
+    if (tab) {
+      const of = await overflow(tab.page).catch(() => null);
+      if (of) s.problems.push(of);
+      s.shot = await shot(tab.page, engine, name);
+    }
+  } catch (e) {
+    s.problems.push(`とちゅうで 止まった: ${callLog(e)}`);
+    const t = (e as { tab?: Tab }).tab;
+    if (t) tab = t;
+  }
+  if (tab) {
+    if (!s.shot) s.shot = await shot(tab.page, engine, name);
+    s.problems.push(...[...new Set(tab.errors)].slice(0, 4));
+    await tab.ctx.close().catch(() => undefined);
+  }
+  s.ok = s.problems.length === 0;
+  s.sec = Math.round((Date.now() - t0) / 1000);
+  results.push(s);
+  console.log(`  ${s.ok ? "✓" : "✖"} ${engine} ${name}（${s.sec}秒）${s.detail ? ` ${s.detail}` : ""}${s.problems.length ? `\n      ${s.problems.join("\n      ")}` : ""}`);
+}
+
+/** エラーを なげる まえに tab を くっつける（scenario が スクリーンショットと エラーを のこせる ように） */
+async function withTab<T>(tab: Tab, fn: () => Promise<T>): Promise<T> {
+  try { return await fn(); } catch (e) { throw Object.assign(e instanceof Error ? e : new Error(String(e)), { tab }); }
+}
+
+async function probe(page: Page): Promise<Record<string, unknown>> {
+  return page.evaluate(async () => {
+    const w = window as unknown as Record<string, unknown>;
+    const synth = "speechSynthesis" in window ? window.speechSynthesis : null;
+    let voices = synth ? synth.getVoices().length : 0;
+    if (synth && voices === 0) { await new Promise((r) => setTimeout(r, 1200)); voices = synth.getVoices().length; }
+    const a = document.createElement("audio");
+    return {
+      userAgent: navigator.userAgent.slice(0, 140),
+      speechSynthesis: !!synth,
+      voices,
+      SpeechRecognition: !!(w.SpeechRecognition || w.webkitSpeechRecognition),
+      AudioContext: !!(w.AudioContext || w.webkitAudioContext),
+      mp3: a.canPlayType("audio/mpeg") || "no",
+      mediaDevices: !!navigator.mediaDevices?.getUserMedia,
+      touch: navigator.maxTouchPoints,
+      viewport: `${window.innerWidth}x${window.innerHeight}@${window.devicePixelRatio}`,
+    };
+  });
+}
+
+async function runEngine(engine: EngineName, base: string, db: PrismaClient) {
+  let browser: Browser;
+  try {
+    browser = await launch(engine);
+  } catch (e) {
+    results.push({ engine, name: "ブラウザを ひらく", ok: false, detail: "", problems: [`ひらけない: ${callLog(e)}`], notes: [], sec: 0 });
+    return;
+  }
+  try {
+    // その ブラウザに ある もの
+    {
+      const t = await openTab(browser, engine, { fake: false });
+      await t.page.goto(`${base}/welcome`, { waitUntil: "domcontentloaded" });
+      features[engine] = await probe(t.page).catch((e) => ({ error: String(e) }));
+      console.log(`  ${engine}: ${JSON.stringify(features[engine])}`);
+      await t.ctx.close();
+    }
+    const kinds1 = buildLessonFlow(getLesson(1)!).map((s) => s.kind);
+
+    await scenario(engine, "lesson1-robot", async (s) => {
+      const tab = await trial(browser, engine, base, db, { fake: true });
+      return withTab(tab, async () => {
+        await tab.page.goto(`${base}/lesson/1`, { waitUntil: "domcontentloaded" });
+        const r = await playLesson(tab.page, 1, kinds1, lessonOracle(1));
+        if (r.resultTitle !== "Lesson 1 クリア！") s.problems.push(`クリア画面が「${r.resultTitle}」`);
+        if (r.quizFlashes.ng) s.problems.push(`正しく こたえたのに ❌ ${r.quizFlashes.ng}: ${r.quizFlashes.wrong.slice(0, 2).join(" / ")}`);
+        if (r.conversationTurns < 1) s.problems.push("かいわが 0 ターン");
+        s.detail = [`⭕${r.quizFlashes.ok}${r.quizFlashes.late ? ` ⏱${r.quizFlashes.late}` : ""}`, ...r.steps.map((x) => `${x.kind}:${x.detail}`)].join(" / ");
+        s.notes.push(...r.notes);
+        return tab;
+      });
+    });
+
+    await scenario(engine, "lesson1-native", async (s) => {
+      const tab = await trial(browser, engine, base, db, { fake: false });
+      return withTab(tab, async () => {
+        await tab.page.goto(`${base}/lesson/1`, { waitUntil: "domcontentloaded" });
+        // 先生の 授業: スキップ しないで、ほんものの 声で 1 つめの パートが おわるか（声が とまって すすまない ことが ないか）
+        await tab.page.getByTestId("teacher-start").click({ timeout: 45_000 });
+        const t0 = Date.now();
+        const moved = await tab.page.waitForFunction(() => {
+          const el = [...document.querySelectorAll('[data-testid="virtual-classroom"] p')].find((p) => /^\d+ \/ \d+　/.test(p.textContent ?? ""));
+          const nx = document.querySelector('[data-testid="teacher-next"]')?.textContent ?? "";
+          return /れんしゅう/.test(nx) || (!!el && !el.textContent!.startsWith("1 /"));
+        }, undefined, { timeout: 60_000 }).then(() => true).catch(() => false);
+        s.notes.push(moved ? `先生の 1 つめの パートが じぶんで おわった（${Math.round((Date.now() - t0) / 1000)}秒）` : "先生の 1 つめの パートが 60 秒 すすまない");
+        if (!moved) s.problems.push("先生の 授業が ほんものの 声で すすまない（60 秒）");
+        // あとは ふつうに（先生の 授業は もう はじまって いるので teacher-start は おさない）
+        const kinds = kinds1[0] === "teacher_video" ? kinds1.slice(1) : kinds1;
+        if (kinds1[0] === "teacher_video") await finishTeacher(tab.page);
+        const r = await playLesson(tab.page, 1, kinds, lessonOracle(1), { native: true });
+        if (r.resultTitle !== "Lesson 1 クリア！") s.problems.push(`クリア画面が「${r.resultTitle}」`);
+        if (r.quizFlashes.ng) s.problems.push(`正しく こたえたのに ❌ ${r.quizFlashes.ng}: ${r.quizFlashes.wrong.slice(0, 2).join(" / ")}`);
+        if (r.conversationTurns < 1) s.problems.push("かいわが 0 ターン");
+        s.detail = [`⭕${r.quizFlashes.ok}${r.quizFlashes.late ? ` ⏱${r.quizFlashes.late}` : ""}`, ...r.steps.map((x) => `${x.kind}:${x.detail}`)].join(" / ");
+        s.notes.push(...r.notes);
+        return tab;
+      });
+    });
+
+    await scenario(engine, "test-mini-1-5", async (s) => {
+      const tab = await trial(browser, engine, base, db, { fake: false });
+      return withTab(tab, async () => {
+        await seedProgress(db, tab.userId, 5);
+        await db.testAttempt.deleteMany({ where: { userId: tab.userId, assessmentId: "mini-1-5" } });
+        const r = await playTestProd(tab.page, () => tab.page.goto(`${base}/test/mini-1-5`, { waitUntil: "domcontentloaded" }));
+        if (r.title !== "ごうかく！") s.problems.push(`合格に ならない（${r.rate}）`);
+        if (r.offline) s.problems.push("サーバーで なく オフラインの 出題");
+        s.detail = `${r.title} ${r.rate}・${Object.entries(r.types).map(([k, v]) => `${k} ${v}`).join("・")}${r.unlock ? `・${r.unlock}` : ""}`;
+        return tab;
+      });
+    });
+
+    await scenario(engine, "recap-1", async (s) => {
+      const tab = await trial(browser, engine, base, db, { fake: false });
+      return withTab(tab, async () => {
+        await seedProgress(db, tab.userId, 30);
+        await tab.page.goto(`${base}/recap/1`, { waitUntil: "domcontentloaded" });
+        const bar = tab.page.getByRole("progressbar", { name: "さいせいの すすみぐあい" });
+        await bar.waitFor({ timeout: 45_000 });
+        const play = tab.page.getByRole("button", { name: "さいせい" });
+        if (await play.isVisible().catch(() => false)) await play.click();
+        const v0 = Number((await bar.getAttribute("aria-valuenow")) ?? 0);
+        await tab.page.waitForTimeout(12_000);
+        const v1 = Number((await bar.getAttribute("aria-valuenow")) ?? 0);
+        s.detail = `さいせい ${v0}% → 12 秒で ${v1}%`;
+        if (v1 <= v0) s.problems.push(`▶ で すすまない（${v0}% → ${v1}%）`);
+        return tab;
+      });
+    });
+
+    await scenario(engine, "map", async (s) => {
+      const tab = await trial(browser, engine, base, db, { fake: false });
+      return withTab(tab, async () => {
+        await seedProgress(db, tab.userId, 12);
+        await tab.page.goto(`${base}/map`, { waitUntil: "domcontentloaded" });
+        await tab.page.waitForLoadState("networkidle", { timeout: 30_000 }).catch(() => undefined);
+        const links = await tab.page.locator('a[href^="/lesson/"]').count();
+        s.detail = `レッスンの リンク ${links}`;
+        if (links < 1) s.problems.push("マップに レッスンの リンクが ない");
+        return tab;
+      });
+    });
+
+    await scenario(engine, "gacha", async (s) => {
+      const tab = await trial(browser, engine, base, db, { fake: false });
+      return withTab(tab, async () => {
+        await seedProgress(db, tab.userId, 5);
+        await db.user.update({ where: { id: tab.userId }, data: { coins: 2000 } });
+        await tab.page.goto(`${base}/gacha`, { waitUntil: "domcontentloaded" });
+        const roll = tab.page.locator("button.btn-coin").first();
+        await roll.waitFor({ timeout: 45_000 });
+        await tab.page.waitForFunction(() => !(document.querySelector("button.btn-coin") as HTMLButtonElement | null)?.disabled, undefined, { timeout: 30_000 });
+        const before = (await db.user.findUniqueOrThrow({ where: { id: tab.userId }, select: { coins: true } })).coins;
+        await roll.click();
+        await tab.page.waitForTimeout(5000);
+        const after = (await db.user.findUniqueOrThrow({ where: { id: tab.userId }, select: { coins: true } })).coins;
+        s.detail = `コイン ${before} → ${after}`;
+        if (after >= before) s.problems.push("召喚しても コインが へらない（召喚できて いない）");
+        return tab;
+      });
+    });
+
+    await scenario(engine, "parent", async (s) => {
+      const t = await openTab(browser, engine, { fake: false });
+      const tab: Tab = { ...t, userId: "" };
+      return withTab(tab, async () => {
+        const email = `xb-${engine}-${Date.now()}@example.com`;
+        const pw = "xb-pass-9876";
+        await tab.page.goto(`${base}/register`, { waitUntil: "networkidle" });
+        await tab.page.getByLabel("メールアドレス").fill(email);
+        await tab.page.getByLabel("パスワード", { exact: true }).fill(pw);
+        await tab.page.getByLabel("パスワード（確認）", { exact: true }).fill(pw);
+        await tab.page.getByLabel("暗証番号", { exact: true }).fill("2580");
+        await tab.page.getByLabel("暗証番号（確認）", { exact: true }).fill("2580");
+        await tab.page.locator('form button[type="submit"]').click();
+        await tab.page.waitForURL(/\/parent/, { timeout: 60_000 });
+        const form = tab.page.getByRole("form", { name: "お子さまを追加" });
+        const add = tab.page.getByRole("button", { name: "＋ お子さまを追加" });
+        await form.or(add).first().waitFor();
+        if ((await form.count()) === 0) await add.click();
+        await form.getByLabel("ニックネーム").fill("そら");
+        await form.getByRole("button", { name: "追加する" }).click();
+        await tab.page.getByRole("heading", { name: /そら/ }).first().waitFor();
+        await tab.page.waitForLoadState("networkidle", { timeout: 20_000 }).catch(() => undefined);
+        s.detail = "とうろく → 子ども追加 OK";
+        return tab;
+      });
+    });
+  } finally {
+    await browser.close().catch(() => undefined);
+  }
+}
+
+/** 先生の 授業の のこりを スキップで おえて「れんしゅう」へ（playLesson の teacher_video と おなじ） */
+async function finishTeacher(page: Page) {
+  const next = page.getByTestId("teacher-next");
+  for (let i = 0; i < 80; i++) {
+    if (/れんしゅう/.test((await next.textContent()) ?? "")) break;
+    await page.getByTestId("teacher-skip").click();
+    await page.waitForTimeout(150);
+  }
+  if (!/れんしゅう/.test((await next.textContent()) ?? "")) throw new Error("先生の 授業が おわらない");
+  await next.click();
+}
+
+const cell = (s: string) => s.replace(/\|/g, "／").replace(/\r?\n/g, " ");
+
+function render(base: string): string {
+  const lines = [
+    "# ちがう ブラウザでの 確認（FINAL 2）",
+    "",
+    `- 日時: ${new Date().toISOString()}・サーバー: ${base}・\`npx tsx scripts/cross-browser-check.ts\``,
+    "- WebKit は iPhone 13 の エミュレーション（iOS Safari と おなじ エンジン）、Firefox・chromium は 390x844。",
+    "- robot ＝ にせものの 声・マイク（FAKE_MEDIA）、native ＝ その ブラウザの ほんものの 声・マイク（ヘッドレスなので 音は 出ない・マイクは きこえない）。",
+    "",
+    "## ブラウザに ある もの",
+    "",
+    "| エンジン | speechSynthesis | 声 | SpeechRecognition | AudioContext | mp3 | 画面 |",
+    "|---|---|---|---|---|---|---|",
+    ...Object.entries(features).map(([e, f]) => `| ${e} | ${f.speechSynthesis ? "あり" : "なし"} | ${f.voices ?? "?"} | ${f.SpeechRecognition ? "あり" : "なし"} | ${f.AudioContext ? "あり" : "なし"} | ${f.mp3 ?? "?"} | ${f.viewport ?? ""} |`),
+    "",
+    "## けっか",
+    "",
+    "| エンジン | 場面 | けっか | 秒 | くわしく | 問題 |",
+    "|---|---|---|---|---|---|",
+    ...results.map((r) => `| ${r.engine} | ${r.name} | ${r.ok ? "✅" : "❌"} | ${r.sec} | ${cell([r.detail, ...r.notes].filter(Boolean).join(" / "))}${r.shot ? ` [📷](${path.relative(path.dirname(OUT), path.join(ROOT, r.shot)).replace(/\\/g, "/")})` : ""} | ${cell(r.problems.join(" / "))} |`),
+    "",
+  ];
+  return lines.join("\n");
+}
+
+async function main() {
+  let stopRef: (() => Promise<void>) | null = null;
+  installDeadline(TIMEOUT_SEC, () => { void stopRef?.(); });
+  const srv = await ensureServer(3640, "cross-browser");
+  stopRef = srv.stop;
+  let code = 1;
+  let db: PrismaClient | null = null;
+  try {
+    if (!srv.db) throw new Error("DB が ない（--db を わたすか、--base なしで うごかす）");
+    assertSafeDbUrl(srv.db);
+    db = new PrismaClient({ datasources: { db: { url: srv.db } } });
+    await clearRateLimits(db);
+    console.log(`cross-browser: ${srv.base}・${ENGINES.join(",")}`);
+    for (const e of ENGINES) {
+      console.log(`━━ ${e} ━━`);
+      await clearRateLimits(db);
+      await runEngine(e, srv.base, db);
+    }
+    mkdirSync(path.dirname(OUT), { recursive: true });
+    writeFileSync(OUT, render(srv.base));
+    const bad = results.filter((r) => !r.ok);
+    console.log(`→ ${path.relative(ROOT, OUT)}`);
+    console.log(`CHECK-SUMMARY: ${results.length} scenarios・fail ${bad.length}（${ENGINES.join(",")}）`);
+    code = bad.length ? 1 : 0;
+  } finally {
+    await db?.$disconnect().catch(() => undefined);
+    await srv.stop();
+  }
+  process.exit(code);
+}
+
+if (process.argv[1] && /cross-browser-check\.ts$/.test(process.argv[1])) {
+  main().catch((e) => {
+    console.error("✖", e instanceof Error ? e.message : e);
+    process.exit(1);
+  });
+}

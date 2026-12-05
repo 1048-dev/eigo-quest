@@ -39,6 +39,12 @@ async function answerKnown(page: Page, q: Question | undefined, wrong = false): 
     } else if (q.type === "speak") {
       await setSay(page, wrong ? "" : (q.display ?? q.audioText ?? ""));
       await card.getByRole("button", { name: /いってみる/ }).click({ timeout: 10_000 });
+      // FINAL 2: マイクが ない ブラウザ（Firefox など）は「いえたよ！」で すすむ（にせものの マイクの ときは すぐ つぎの 問題に なる）
+      const self = card.getByRole("button", { name: "いえたよ！" });
+      await Promise.race([
+        self.waitFor({ timeout: 60_000 }).then(() => self.click({ timeout: 10_000 })).catch(() => undefined),
+        handle.waitForElementState("hidden", { timeout: 60_000 }).catch(() => undefined),
+      ]);
     } else {
       const choices = q.choices ?? [];
       const idx = wrong ? choices.findIndex((c) => c.id !== q.answer) : choices.findIndex((c) => c.id === q.answer);
