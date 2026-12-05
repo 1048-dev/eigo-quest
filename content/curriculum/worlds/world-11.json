@@ -21,7 +21,7 @@
           },
           {
             "en": "My best memory is our school trip.",
-            "ja": "わたしの いちばんの おもいでは しゅうがくりょこうです。"
+            "ja": "わたしの いちばんの おもいでは えんそくです。"
           },
           {
             "en": "We walked to an old castle.",
@@ -85,7 +85,7 @@
         },
         {
           "en": "school trip",
-          "ja": "しゅうがくりょこう",
+          "ja": "えんそく",
           "emoji": "🚌"
         },
         {
@@ -101,13 +101,13 @@
       ],
       "teacherScript": "「What's your best memory?」 いちばんの おもいでを きいてみよう。こたえは My best memory is ～. だよ。-ed は すぎた こと。jumped の -ed は「ト」！",
       "conversation": {
-        "scene": "The first day in the City of Dreams: making a graduation album",
-        "sceneJa": "ゆめのみやこの はじめての ひ。そつぎょうアルバムづくり",
+        "scene": "The first day in the City of Dreams: making a memory album",
+        "sceneJa": "ゆめのみやこの はじめての ひ。おもいでアルバムづくり",
         "lines": [
           {
             "speaker": "Ms. Emma",
-            "en": "Welcome to the City of Dreams! Let's make a graduation album.",
-            "ja": "ゆめのみやこへ ようこそ！そつぎょうアルバムを つくりましょう。"
+            "en": "Welcome to the City of Dreams! Let's make a memory album.",
+            "ja": "ゆめのみやこへ ようこそ！おもいでアルバムを つくりましょう。"
           },
           {
             "speaker": "Riko",
@@ -117,7 +117,7 @@
           {
             "speaker": "Haru",
             "en": "My best memory is our school trip. We walked to an old castle.",
-            "ja": "ぼくの いちばんの おもいでは しゅうがくりょこう。ふるい おしろまで あるいたんだ。"
+            "ja": "ぼくの いちばんの おもいでは えんそく。ふるい おしろまで あるいたんだ。"
           },
           {
             "speaker": "Kiko",
@@ -127,7 +127,7 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、What's your best memory? と きかれたら My best memory is ～. で こたえよう",
-          "starterEn": "Welcome to the City of Dreams! Let's make our graduation album! What's your best memory?",
+          "starterEn": "Welcome to the City of Dreams! Let's make our memory album! What's your best memory?",
           "targetExpressions": [
             "What's your best memory?",
             "My best memory is ～."
@@ -141,13 +141,13 @@
           "turns": [
             {
               "partner": {
-                "en": "Welcome to the City of Dreams! Let's make our graduation album! What's your best memory?",
-                "ja": "ゆめのみやこへ ようこそ！ そつぎょうアルバムを つくろう！ きみの いちばんの おもいでは？"
+                "en": "Welcome to the City of Dreams! Let's make our memory album! What's your best memory?",
+                "ja": "ゆめのみやこへ ようこそ！ おもいでアルバムを つくろう！ きみの いちばんの おもいでは？"
               },
               "answers": [
                 {
                   "en": "My best memory is our school trip.",
-                  "ja": "いちばんの おもいでは しゅうがくりょこう。",
+                  "ja": "いちばんの おもいでは えんそく。",
                   "reply": {
                     "en": "Me too! The trip was so fun!",
                     "ja": "ぼくも！ りょこう、すごく たのしかったね！"
@@ -174,7 +174,7 @@
             {
               "partner": {
                 "en": "Look! Here's our school trip photo. We walked to an old castle. Was it fun?",
-                "ja": "みて！ しゅうがくりょこうの しゃしんだよ。ふるい おしろまで あるいたね。たのしかった？"
+                "ja": "みて！ えんそくの しゃしんだよ。ふるい おしろまで あるいたね。たのしかった？"
               },
               "answers": [
                 {
@@ -206,12 +206,12 @@
                   "ja": "いちばんの おもいでは？",
                   "reply": {
                     "en": "My best memory is the school trip. I loved the castle!",
-                    "ja": "ぼくの いちばんの おもいでは しゅうがくりょこう。おしろが だいすき！"
+                    "ja": "ぼくの いちばんの おもいでは えんそく。おしろが だいすき！"
                   }
                 },
                 {
                   "en": "Is your best memory the school trip?",
-                  "ja": "いちばんの おもいでは しゅうがくりょこう？",
+                  "ja": "いちばんの おもいでは えんそく？",
                   "reply": {
                     "en": "Yes! We walked to an old castle!",
                     "ja": "うん！ ふるい おしろまで あるいたね！"
@@ -259,7 +259,7 @@
                 },
                 {
                   "en": "My best memory is our school trip. We saw a castle.",
-                  "ja": "いちばんの おもいでは しゅうがくりょこう。おしろを みたよ。",
+                  "ja": "いちばんの おもいでは えんそく。おしろを みたよ。",
                   "reply": {
                     "en": "Great! It's a nice page!",
                     "ja": "いいね！ すてきな ページ！"
@@ -295,9 +295,9 @@
           {
             "kind": "greet",
             "lang": "mix",
-            "say": "Hello, my dreamers! Welcome to the City of Dreams! Look at all the tall shining towers. Today we start a very special book, a graduation album! そつぎょうアルバムを つくるよ。",
-            "subtitleJa": "こんにちは、ゆめみる みんな！ ゆめのみやこへ ようこそ！ たかくて キラキラの タワーを みて。きょうは とくべつな ほん、そつぎょうアルバムを はじめるよ！ そつぎょうアルバムを つくるよ。",
-            "subtitleEn": "Hello, my dreamers! Welcome to the City of Dreams! Look at all the tall shining towers. Today we start a very special book, a graduation album!",
+            "say": "Hello, my dreamers! Welcome to the City of Dreams! Look at all the tall shining towers. Today we start a very special book, a memory album! おもいでアルバムを つくるよ。",
+            "subtitleJa": "こんにちは、ゆめみる みんな！ ゆめのみやこへ ようこそ！ たかくて キラキラの タワーを みて。きょうは とくべつな ほん、おもいでアルバムを はじめるよ！ おもいでアルバムを つくるよ。",
+            "subtitleEn": "Hello, my dreamers! Welcome to the City of Dreams! Look at all the tall shining towers. Today we start a very special book, a memory album!",
             "gesture": "wave",
             "slide": {
               "title": "いちばんの おもいでは？",
@@ -311,7 +311,7 @@
             "kind": "goal",
             "lang": "mix",
             "say": "Today's goal. Ask a friend, What's your best memory? Then answer, My best memory is our school trip. いちばんの おもいでを つたえよう。",
-            "subtitleJa": "きょうの ゴール。ともだちに「いちばんの おもいでは なに？」と きこう。それから「いちばんの おもいでは しゅうがくりょこう」と こたえよう。いちばんの おもいでを つたえよう。",
+            "subtitleJa": "きょうの ゴール。ともだちに「いちばんの おもいでは なに？」と きこう。それから「いちばんの おもいでは えんそく」と こたえよう。いちばんの おもいでを つたえよう。",
             "subtitleEn": "Today's goal. Ask a friend, What's your best memory? Then answer, My best memory is our school trip.",
             "gesture": "point",
             "slide": {
@@ -341,8 +341,8 @@
           {
             "kind": "words",
             "lang": "mix",
-            "say": "School trip. Get on the bus with your class. Bye, school! school trip は しゅうがくりょこう。School trip!",
-            "subtitleJa": "school trip。クラスの みんなで バスに のって。いってきます、がっこう！ school trip は「しゅうがくりょこう」。school trip！",
+            "say": "School trip. Get on the bus with your class. Bye, school! school trip は えんそく。School trip!",
+            "subtitleJa": "school trip。クラスの みんなで バスに のって。いってきます、がっこう！ school trip は「えんそく」。school trip！",
             "subtitleEn": "School trip. Get on the bus with your class. Bye, school! School trip!",
             "gesture": "mime",
             "slide": {
@@ -390,7 +390,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Riko asks, Haru, what's your best memory? Haru smiles. My best memory is our school trip. We walked to an old castle.",
-            "subtitleJa": "リコちゃん「ハル、いちばんの おもいでは なに？」 ハルくんは にっこり。「ぼくの いちばんの おもいでは しゅうがくりょこう。ふるい おしろまで あるいたんだ。」",
+            "subtitleJa": "リコちゃん「ハル、いちばんの おもいでは なに？」 ハルくんは にっこり。「ぼくの いちばんの おもいでは えんそく。ふるい おしろまで あるいたんだ。」",
             "subtitleEn": "Riko asks, Haru, what's your best memory? Haru smiles. My best memory is our school trip. We walked to an old castle.",
             "gesture": "open_hands",
             "slide": {
@@ -544,7 +544,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "My best memory is our school trip.",
-            "subtitleJa": "「いちばんの おもいでは しゅうがくりょこう。」",
+            "subtitleJa": "「いちばんの おもいでは えんそく。」",
             "subtitleEn": "My best memory is our school trip.",
             "gesture": "nod",
             "slide": {
@@ -846,7 +846,7 @@
                 },
                 {
                   "en": "Yes! Our team won!",
-                  "ja": "うん！ ぼくたちの チームが かった！",
+                  "ja": "うん！ わたしたちの チームが かった！",
                   "reply": {
                     "en": "That's right! Hooray!",
                     "ja": "そのとおり！ ばんざい！"
@@ -893,8 +893,8 @@
                   }
                 },
                 {
-                  "en": "I enjoyed tug-of-war. It was fun!",
-                  "ja": "つなひきが たのしかった。たのしかったよ！",
+                  "en": "I enjoyed tug-of-war. We pulled hard!",
+                  "ja": "つなひきが たのしかった。ちからいっぱい ひっぱったよ！",
                   "reply": {
                     "en": "Great! I'll glue the photo here!",
                     "ja": "いいね！ ここに しゃしんを はるね！"
@@ -1374,12 +1374,12 @@
       "teacherScript": "What did you do? と きかれたら We visited Kyoto. のように こたえよう。wanted の -ed は「イド」！",
       "conversation": {
         "scene": "Writing captions for school trip photos",
-        "sceneJa": "しゅうがくりょこうの しゃしんに ひとことを かく",
+        "sceneJa": "えんそくの しゃしんに ひとことを かく",
         "lines": [
           {
             "speaker": "Ms. Emma",
             "en": "Let's write words under the photos. What did you do on the school trip?",
-            "ja": "しゃしんの したに ことばを かこう。しゅうがくりょこうで なにを した？"
+            "ja": "しゃしんの したに ことばを かこう。えんそくで なにを した？"
           },
           {
             "speaker": "Haru",
@@ -1411,7 +1411,7 @@
             {
               "partner": {
                 "en": "I missed the school trip! Let's write words under the photos. What did you do?",
-                "ja": "ぼく、しゅうがくりょこうに いけなかったんだ！ しゃしんの したに ことばを かこう。なにを したの？"
+                "ja": "ぼく、えんそくに いけなかったんだ！ しゃしんの したに ことばを かこう。なにを したの？"
               },
               "answers": [
                 {
@@ -1651,7 +1651,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "I ask the class, What did you do on the school trip? Haru says, We visited Kyoto. We saw a big temple. Riko says, I painted a picture of the temple.",
-            "subtitleJa": "わたしが クラスに きくよ。「しゅうがくりょこうで なにを した？」 ハルくん「きょうとを たずねたよ。おおきな おてらを みたんだ。」 リコちゃん「わたしは おてらの えを かいたよ。」",
+            "subtitleJa": "わたしが クラスに きくよ。「えんそくで なにを した？」 ハルくん「きょうとを たずねたよ。おおきな おてらを みたんだ。」 リコちゃん「わたしは おてらの えを かいたよ。」",
             "subtitleEn": "I ask the class, What did you do on the school trip? Haru says, We visited Kyoto. We saw a big temple. Riko says, I painted a picture of the temple.",
             "gesture": "open_hands",
             "slide": {
@@ -1884,9 +1884,9 @@
           {
             "kind": "wrap",
             "lang": "mix",
-            "say": "What a trip! You can ask What did you do, and say We visited Kyoto. You can read wanted and painted, too. Next, talk with Birimo! このあと ビリモと おはなし してみてね。He wants to hear about your trip. See you!",
-            "subtitleJa": "すてきな たびだったね！ What did you do? と きいて、We visited Kyoto. と いえるね。wanted や painted も よめたね。このあと ビリモと おはなし してみてね。ビリモは きみの たびの はなしを ききたいって。またね！",
-            "subtitleEn": "What a trip! You can ask What did you do, and say We visited Kyoto. You can read wanted and painted, too. Next, talk with Birimo! He wants to hear about your trip. See you!",
+            "say": "What a trip! You can ask What did you do, and say We visited Kyoto. You can say wanted and painted, too. Next, talk with Birimo! このあと ビリモと おはなし してみてね。He wants to hear about your trip. See you!",
+            "subtitleJa": "すてきな たびだったね！ What did you do? と きいて、We visited Kyoto. と いえるね。wanted や painted も いえたね。このあと ビリモと おはなし してみてね。ビリモは きみの たびの はなしを ききたいって。またね！",
+            "subtitleEn": "What a trip! You can ask What did you do, and say We visited Kyoto. You can say wanted and painted, too. Next, talk with Birimo! He wants to hear about your trip. See you!",
             "gesture": "wave",
             "slide": {
               "title": "きょうの まとめ",
@@ -2045,7 +2045,7 @@
               "answers": [
                 {
                   "en": "This is me at sports day.",
-                  "ja": "これは うんどうかいの ぼく。",
+                  "ja": "これは うんどうかいの わたし。",
                   "reply": {
                     "en": "You look so fast!",
                     "ja": "すごく はやそう！"
@@ -2053,7 +2053,7 @@
                 },
                 {
                   "en": "This is me at the beach.",
-                  "ja": "これは うみに いった ときの ぼく。",
+                  "ja": "これは うみに いった ときの わたし。",
                   "reply": {
                     "en": "Fun! The sea looks blue!",
                     "ja": "たのしそう！ うみが あおいね！"
@@ -2061,7 +2061,7 @@
                 },
                 {
                   "en": "This is me at 〇〇.",
-                  "ja": "これは 〇〇 の ときの ぼく。",
+                  "ja": "これは 〇〇 の ときの わたし。",
                   "reply": {
                     "en": "Oh, nice!",
                     "ja": "いいね！"
@@ -2133,7 +2133,7 @@
               "answers": [
                 {
                   "en": "This is me at the zoo. It was fun!",
-                  "ja": "これは どうぶつえんの ぼく。たのしかった！",
+                  "ja": "これは どうぶつえんの わたし。たのしかった！",
                   "reply": {
                     "en": "Cute! Look at the panda!",
                     "ja": "かわいい！ パンダを みて！"
@@ -2141,7 +2141,7 @@
                 },
                 {
                   "en": "This is me at the park. It was sunny.",
-                  "ja": "これは こうえんの ぼく。はれてたよ。",
+                  "ja": "これは こうえんの わたし。はれてたよ。",
                   "reply": {
                     "en": "Nice! Let's glue it here!",
                     "ja": "いいね！ ここに はろう！"
@@ -2544,16 +2544,16 @@
       "lessonNo": 305,
       "world": 11,
       "reviewed": "run9",
-      "title": "Graduation Album",
-      "titleJa": "そつぎょうアルバムづくり",
+      "title": "Memory Album",
+      "titleJa": "おもいでアルバムづくり",
       "school": {
         "grade": "小6",
-        "topic": "まとめ：そつぎょうアルバムづくり",
+        "topic": "まとめ：おもいでアルバムづくり",
         "grammar": "What's your best memory? ― My best memory is ～. I ～ed ～.",
         "expressions": [
           {
             "en": "My best memory is the school trip. We visited Nara.",
-            "ja": "わたしの いちばんの おもいでは しゅうがくりょこうです。ならを たずねました。",
+            "ja": "わたしの いちばんの おもいでは えんそくです。ならを たずねました。",
             "core": true
           },
           {
@@ -2640,10 +2640,10 @@
           "abstract": true
         }
       ],
-      "teacherScript": "そつぎょうアルバムを かんせい させよう！What's your best memory? My best memory is ～. -ed の 3つの おとも ふりかえるよ。",
+      "teacherScript": "おもいでアルバムを かんせい させよう！What's your best memory? My best memory is ～. -ed の 3つの おとも ふりかえるよ。",
       "conversation": {
-        "scene": "Finishing the graduation album together",
-        "sceneJa": "みんなで そつぎょうアルバムを かんせい させる",
+        "scene": "Finishing the memory album together",
+        "sceneJa": "みんなで おもいでアルバムを かんせい させる",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -2658,7 +2658,7 @@
           {
             "speaker": "Haru",
             "en": "My best memory is the school trip. We visited Nara.",
-            "ja": "ぼくは しゅうがくりょこう。ならも たずねたよ。"
+            "ja": "ぼくは えんそく。ならを たずねたよ。"
           },
           {
             "speaker": "Birimo",
@@ -2667,8 +2667,8 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ハルと、そつぎょうアルバムに のせる いちばんの おもいでを、My best memory is ～. と した こと（-ed）で つたえよう",
-          "starterEn": "Our graduation album is almost done! What's your best memory?",
+          "goalJa": "ハルと、おもいでアルバムに のせる いちばんの おもいでを、My best memory is ～. と した こと（-ed）で つたえよう",
+          "starterEn": "Our memory album is almost done! What's your best memory?",
           "targetExpressions": [
             "My best memory is ～.",
             "What's your best memory?"
@@ -2679,13 +2679,13 @@
           "turns": [
             {
               "partner": {
-                "en": "Our graduation album is almost done! What's your best memory?",
-                "ja": "そつぎょうアルバムが もうすぐ できるよ！ きみの いちばんの おもいでは？"
+                "en": "Our memory album is almost done! What's your best memory?",
+                "ja": "おもいでアルバムが もうすぐ できるよ！ きみの いちばんの おもいでは？"
               },
               "answers": [
                 {
                   "en": "My best memory is the school trip. We visited Nara.",
-                  "ja": "いちばんの おもいでは しゅうがくりょこう。ならを たずねたよ。",
+                  "ja": "いちばんの おもいでは えんそく。ならを たずねたよ。",
                   "reply": {
                     "en": "Me too! The deer were so cute!",
                     "ja": "ぼくも！ シカが かわいかったね！"
@@ -2752,7 +2752,7 @@
                   "ja": "いちばんの おもいでは？",
                   "reply": {
                     "en": "My best memory is the school trip. I fed the deer!",
-                    "ja": "ぼくの いちばんの おもいでは しゅうがくりょこう。シカに えさを あげたんだ！"
+                    "ja": "ぼくの いちばんの おもいでは えんそく。シカに えさを あげたんだ！"
                   }
                 },
                 {
@@ -2760,7 +2760,7 @@
                   "ja": "いちばんの おもいでは うんどうかい？",
                   "reply": {
                     "en": "No! My best memory is the school trip!",
-                    "ja": "ううん！ ぼくの いちばんの おもいでは しゅうがくりょこう！"
+                    "ja": "ううん！ ぼくの いちばんの おもいでは えんそく！"
                   }
                 }
               ]
@@ -2854,9 +2854,9 @@
       },
       "recap": {
         "highlightsJa": [
-          "そつぎょうアルバムが できたね",
+          "おもいでアルバムが できたね",
           "My best memory is ～. と した ことを つなげて いえた",
-          "-ed の 3つの おと（ト・ド・イド）を よみわけたよ"
+          "-ed の 3つの おと（ト・ド・イド）を ききわけたよ"
         ]
       },
       "teacher": {
@@ -2865,14 +2865,14 @@
           {
             "kind": "greet",
             "lang": "mix",
-            "say": "Hi, superstars! Big day today. Our graduation album is almost finished! Let's finish it together! いっしょに かんせい させよう！",
-            "subtitleJa": "やあ、スーパースターの みんな！ きょうは だいじな ひ。そつぎょうアルバムが もうすぐ できあがるよ！ いっしょに しあげよう！ いっしょに かんせい させよう！",
-            "subtitleEn": "Hi, superstars! Big day today. Our graduation album is almost finished! Let's finish it together!",
+            "say": "Hi, superstars! Big day today. Our memory album is almost finished! Let's finish it together! いっしょに かんせい させよう！",
+            "subtitleJa": "やあ、スーパースターの みんな！ きょうは だいじな ひ。おもいでアルバムが もうすぐ できあがるよ！ いっしょに しあげよう！ いっしょに かんせい させよう！",
+            "subtitleEn": "Hi, superstars! Big day today. Our memory album is almost finished! Let's finish it together!",
             "gesture": "wave",
             "slide": {
-              "title": "そつぎょうアルバムづくり",
+              "title": "おもいでアルバムづくり",
               "items": [
-                "Graduation Album"
+                "Memory Album"
               ],
               "emoji": "🎓"
             }
@@ -2881,7 +2881,7 @@
             "kind": "goal",
             "lang": "mix",
             "say": "Today's goal. Say your best memory, and add what you did. My best memory is the school trip. We visited Nara. ふたつを つなげて いおう。",
-            "subtitleJa": "きょうの ゴール。いちばんの おもいでを いって、した ことを たそう。「いちばんの おもいでは しゅうがくりょこう。ならを たずねたよ。」 ふたつを つなげて いおう。",
+            "subtitleJa": "きょうの ゴール。いちばんの おもいでを いって、した ことを たそう。「いちばんの おもいでは えんそく。ならを たずねたよ。」 ふたつを つなげて いおう。",
             "subtitleEn": "Today's goal. Say your best memory, and add what you did. My best memory is the school trip. We visited Nara.",
             "gesture": "point",
             "slide": {
@@ -2976,7 +2976,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Haru says, My best memory is the school trip. We visited Nara. Birimo shouts, My best memory is the music festival. I played the drums! ビリモ、げんきだね！",
-            "subtitleJa": "ハルくん「ぼくは しゅうがくりょこう。ならも たずねたよ。」 ビリモが さけぶ。「ボクは おんがくかい。ドラムを たたいたよ！」 ビリモ、げんきだね！",
+            "subtitleJa": "ハルくん「ぼくは えんそく。ならを たずねたよ。」 ビリモが さけぶ。「ボクは おんがくかい。ドラムを たたいたよ！」 ビリモ、げんきだね！",
             "subtitleEn": "Haru says, My best memory is the school trip. We visited Nara. Birimo shouts, My best memory is the music festival. I played the drums!",
             "gesture": "open_hands",
             "slide": {
@@ -3115,7 +3115,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "My best memory is the school trip. We visited Nara.",
-            "subtitleJa": "「いちばんの おもいでは しゅうがくりょこう。ならを たずねたよ。」",
+            "subtitleJa": "「いちばんの おもいでは えんそく。ならを たずねたよ。」",
             "subtitleEn": "My best memory is the school trip. We visited Nara.",
             "gesture": "nod",
             "slide": {
@@ -3193,9 +3193,9 @@
           {
             "kind": "wrap",
             "lang": "mix",
-            "say": "Our graduation album is done! You can ask What's your best memory, and answer with two sentences. You read all three E D sounds, too. Next, talk with Haru! このあと ハルくんと おはなし してみてね。See you next time!",
-            "subtitleJa": "そつぎょうアルバムが できたよ！ What's your best memory? と きいて、2つの ぶんで こたえられるね。-ed の 3つの おとも よめたね。このあと ハルくんと おはなし してみてね。また こんどね！",
-            "subtitleEn": "Our graduation album is done! You can ask What's your best memory, and answer with two sentences. You read all three E D sounds, too. Next, talk with Haru! See you next time!",
+            "say": "Our memory album is done! You can ask What's your best memory, and answer with two sentences. You said all three E D sounds, too. Next, talk with Haru! このあと ハルくんと おはなし してみてね。See you next time!",
+            "subtitleJa": "おもいでアルバムが できたよ！ What's your best memory? と きいて、2つの ぶんで こたえられるね。-ed の 3つの おとも いえたね。このあと ハルくんと おはなし してみてね。また こんどね！",
+            "subtitleEn": "Our memory album is done! You can ask What's your best memory, and answer with two sentences. You said all three E D sounds, too. Next, talk with Haru! See you next time!",
             "gesture": "wave",
             "slide": {
               "title": "きょうの まとめ",
@@ -3329,8 +3329,8 @@
           },
           {
             "speaker": "Kiko",
-            "en": "I want to run again in junior high!",
-            "ja": "ちゅうがくでも はしりたい！"
+            "en": "I want to run again next year!",
+            "ja": "らいねんも はしりたい！"
           }
         ],
         "aiTask": {
@@ -3384,7 +3384,7 @@
                 },
                 {
                   "en": "I was on the red team, too!",
-                  "ja": "ぼくも あかぐみ だったよ！",
+                  "ja": "わたしも あかぐみ だったよ！",
                   "reply": {
                     "en": "Yay! Go, red team!",
                     "ja": "やった！ がんばれ、あかぐみ！"
@@ -3408,7 +3408,7 @@
                 },
                 {
                   "en": "We had a school trip.",
-                  "ja": "しゅうがくりょこうが あったよ。",
+                  "ja": "えんそくが あったよ。",
                   "reply": {
                     "en": "Yes! It was so fun!",
                     "ja": "そう！ すごく たのしかったね！"
@@ -3440,7 +3440,7 @@
                 },
                 {
                   "en": "How was the school trip?",
-                  "ja": "しゅうがくりょこうは どうだった？",
+                  "ja": "えんそくは どうだった？",
                   "reply": {
                     "en": "It was fun! We saw a big temple!",
                     "ja": "たのしかった！ おおきな おてらを みたね！"
@@ -3464,7 +3464,7 @@
                 },
                 {
                   "en": "We had a school trip. It was fun!",
-                  "ja": "しゅうがくりょこうが あったよ。たのしかった！",
+                  "ja": "えんそくが あったよ。たのしかった！",
                   "reply": {
                     "en": "Great! Tell them tonight!",
                     "ja": "いいね！ こんや はなしてね！"
@@ -3602,15 +3602,15 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Riko says, Our class was the red team. We had a lot of fun. Kiko says, I want to run again in junior high! ちゅうがくでも はしりたいんだって。",
-            "subtitleJa": "リコちゃん「わたしたちの クラスは あかぐみ。とても たのしかった。」 キコちゃん「ちゅうがくでも はしりたい！」 ちゅうがくでも はしりたいんだって。",
-            "subtitleEn": "Riko says, Our class was the red team. We had a lot of fun. Kiko says, I want to run again in junior high!",
+            "say": "Riko says, Our class was the red team. We had a lot of fun. Kiko says, I want to run again next year! らいねんも はしりたいんだって。",
+            "subtitleJa": "リコちゃん「わたしたちの クラスは あかぐみ。とても たのしかった。」 キコちゃん「らいねんも はしりたい！」 らいねんも はしりたいんだって。",
+            "subtitleEn": "Riko says, Our class was the red team. We had a lot of fun. Kiko says, I want to run again next year!",
             "gesture": "open_hands",
             "slide": {
               "title": "かいわ",
               "items": [
                 "Our class was the red team. We had a lot of fun.",
-                "I want to run again in junior high!"
+                "I want to run again next year!"
               ],
               "emoji": "🚩"
             }
@@ -3818,9 +3818,9 @@
           {
             "kind": "wrap",
             "lang": "mix",
-            "say": "Hooray for you! You can say We had sports day, and It was exciting. You can read was and not mix it up with saw. Next, talk with Riko! このあと リコちゃんと おはなし してみてね。Bye-bye!",
+            "say": "Hooray for you! You can say We had sports day, and It was exciting. You can say was and not mix it up with saw. Next, talk with Riko! このあと リコちゃんと おはなし してみてね。Bye-bye!",
             "subtitleJa": "ばんざい！ We had sports day. と It was exciting. が いえるね。was を よんで、saw と まちがえなかったね。このあと リコちゃんと おはなし してみてね。バイバイ！",
-            "subtitleEn": "Hooray for you! You can say We had sports day, and It was exciting. You can read was and not mix it up with saw. Next, talk with Riko! Bye-bye!",
+            "subtitleEn": "Hooray for you! You can say We had sports day, and It was exciting. You can say was and not mix it up with saw. Next, talk with Riko! Bye-bye!",
             "gesture": "wave",
             "slide": {
               "title": "きょうの まとめ",
@@ -3857,7 +3857,7 @@
           },
           {
             "en": "We were tired but happy.",
-            "ja": "わたしたちは つかれたけど しあわせでした。"
+            "ja": "わたしたちは つかれたけど うれしかったです。"
           }
         ],
         "testPoints": [
@@ -3949,7 +3949,7 @@
           {
             "speaker": "Riko",
             "en": "We were tired but happy.",
-            "ja": "つかれたけど しあわせだった。"
+            "ja": "つかれたけど うれしかった。"
           },
           {
             "speaker": "Birimo",
@@ -4219,7 +4219,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Riko smiles. We were tired but happy. And Birimo says, My shoes were so muddy after the race! どろどろの くつ、あらおうね！",
-            "subtitleJa": "リコちゃんが にっこり。「つかれたけど しあわせだった。」 そして ビリモ「きょうそうの あと、ボクの くつ どろだらけだったよ！」 どろどろの くつ、あらおうね！",
+            "subtitleJa": "リコちゃんが にっこり。「つかれたけど うれしかった。」 そして ビリモ「きょうそうの あと、ボクの くつ どろだらけだったよ！」 どろどろの くつ、あらおうね！",
             "subtitleEn": "Riko smiles. We were tired but happy. And Birimo says, My shoes were so muddy after the race!",
             "gesture": "open_hands",
             "slide": {
@@ -4268,9 +4268,9 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Let's read some word friends. We. Her. Were. Where. Your turn. Were, we, her, where.",
-            "subtitleJa": "なかまの ことばも よもう。we。her。were。where。あなたの ばん。were、we、her、where。",
-            "subtitleEn": "Let's read some word friends. We. Her. Were. Where. Your turn. Were, we, her, where.",
+            "say": "Let's say some word friends. We. Her. Were. Where. Your turn. Were, we, her, where.",
+            "subtitleJa": "なかまの ことばも いおう。we。her。were。where。あなたの ばん。were、we、her、where。",
+            "subtitleEn": "Let's say some word friends. We. Her. Were. Where. Your turn. Were, we, her, where.",
             "gesture": "nod",
             "slide": {
               "title": "おと",
@@ -4371,7 +4371,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "We were tired but happy.",
-            "subtitleJa": "「つかれたけど しあわせだったよ。」",
+            "subtitleJa": "「つかれたけど うれしかったよ。」",
             "subtitleEn": "We were tired but happy.",
             "gesture": "nod",
             "slide": {
@@ -4652,7 +4652,7 @@
                   "ja": "おとうさんは「よく がんばったね！」って いったよ。",
                   "reply": {
                     "en": "Your dad was proud!",
-                    "ja": "おとうさん、ほこらしかったのね！"
+                    "ja": "おとうさん、じまんに おもったのね！"
                   }
                 }
               ]
@@ -5050,9 +5050,9 @@
           {
             "kind": "wrap",
             "lang": "mix",
-            "say": "Bravo, everyone! You can say We had a chorus contest, and tell what someone said. You can read said, too. Next, talk with Riko! このあと リコちゃんと おはなし してみてね。See you!",
-            "subtitleJa": "ブラボー、みんな！ We had a chorus contest. と いって、だれかが いった ことも つたえられるね。said も よめたね。このあと リコちゃんと おはなし してみてね。またね！",
-            "subtitleEn": "Bravo, everyone! You can say We had a chorus contest, and tell what someone said. You can read said, too. Next, talk with Riko! See you!",
+            "say": "Bravo, everyone! You can say We had a chorus contest, and tell what someone said. You can say said, too. Next, talk with Riko! このあと リコちゃんと おはなし してみてね。See you!",
+            "subtitleJa": "ブラボー、みんな！ We had a chorus contest. と いって、だれかが いった ことも つたえられるね。said も いえたね。このあと リコちゃんと おはなし してみてね。またね！",
+            "subtitleEn": "Bravo, everyone! You can say We had a chorus contest, and tell what someone said. You can say said, too. Next, talk with Riko! See you!",
             "gesture": "wave",
             "slide": {
               "title": "きょうの まとめ",
@@ -5668,9 +5668,9 @@
           {
             "kind": "wrap",
             "lang": "mix",
-            "say": "Birimo is smiling now! You can say There were many people, and There was a big stage. You can read there with a soft th. Next, talk with Haru! このあと ハルくんと おはなし してみてね。Bye-bye!",
-            "subtitleJa": "ビリモも にこにこ！ There were many people. と There was a big stage. が いえるね。there も やさしい th で よめたね。このあと ハルくんと おはなし してみてね。バイバイ！",
-            "subtitleEn": "Birimo is smiling now! You can say There were many people, and There was a big stage. You can read there with a soft th. Next, talk with Haru! Bye-bye!",
+            "say": "Birimo is smiling now! You can say There were many people, and There was a big stage. You can say there with a soft th. Next, talk with Haru! このあと ハルくんと おはなし してみてね。Bye-bye!",
+            "subtitleJa": "ビリモも にこにこ！ There were many people. と There was a big stage. が いえるね。there も やさしい th で いえたね。このあと ハルくんと おはなし してみてね。バイバイ！",
+            "subtitleEn": "Birimo is smiling now! You can say There were many people, and There was a big stage. You can say there with a soft th. Next, talk with Haru! Bye-bye!",
             "gesture": "wave",
             "slide": {
               "title": "きょうの まとめ",
@@ -5947,8 +5947,8 @@
             },
             {
               "partner": {
-                "en": "Let's read our news together! Ready?",
-                "ja": "いっしょに ニュースを よもう！ いい？"
+                "en": "Let's say our news together! Ready?",
+                "ja": "いっしょに ニュースを いおう！ いい？"
               },
               "answers": [
                 {
@@ -5980,7 +5980,7 @@
         "highlightsJa": [
           "うんどうかいの かべしんぶんが できたね",
           "We had ～. It was ～. There were ～. を つなげて いえた",
-          "was、were、said、there を すぐに よめたよ"
+          "was、were、said、there を すぐに いえたよ"
         ]
       },
       "teacher": {
@@ -6132,8 +6132,8 @@
           {
             "kind": "phonics",
             "lang": "mix",
-            "say": "Sight word review! Read them fast. Was. Were. Said. There. もじを みたら すぐ よもう。",
-            "subtitleJa": "サイトワードの ふりかえり！ はやく よんでね。was。were。said。there。もじを みたら すぐ よもう。",
+            "say": "Sight word review! Say them fast. Was. Were. Said. There. もじを みたら すぐ いおう。",
+            "subtitleJa": "サイトワードの ふりかえり！ はやく いってね。was。were。said。there。もじを みたら すぐ いおう。",
             "subtitleEn": "Sight word review! Read them fast. Was. Were. Said. There.",
             "gesture": "point",
             "slide": {
@@ -6318,9 +6318,9 @@
           {
             "kind": "wrap",
             "lang": "mix",
-            "say": "Our newspaper is ready! You can tell news with We had, It was, and There were. You can read was, were, said, and there. Next, talk with Riko! このあと リコちゃんと おはなし してみてね。See you, reporters!",
-            "subtitleJa": "かべしんぶんが できたよ！ We had、It was、There were で ニュースを つたえられるね。was、were、said、there も よめたね。このあと リコちゃんと おはなし してみてね。またね、きしゃの みんな！",
-            "subtitleEn": "Our newspaper is ready! You can tell news with We had, It was, and There were. You can read was, were, said, and there. Next, talk with Riko! See you, reporters!",
+            "say": "Our newspaper is ready! You can tell news with We had, It was, and There were. You can say was, were, said, and there. Next, talk with Riko! このあと リコちゃんと おはなし してみてね。See you, reporters!",
+            "subtitleJa": "かべしんぶんが できたよ！ We had、It was、There were で ニュースを つたえられるね。was、were、said、there も いえたね。このあと リコちゃんと おはなし してみてね。またね、きしゃの みんな！",
+            "subtitleEn": "Our newspaper is ready! You can tell news with We had, It was, and There were. You can say was, were, said, and there. Next, talk with Riko! See you, reporters!",
             "gesture": "wave",
             "slide": {
               "title": "きょうの まとめ",
@@ -6716,9 +6716,9 @@
           {
             "kind": "words",
             "lang": "en",
-            "say": "Soccer player. Run, kick, and goal! Soccer player!",
+            "say": "Soccer player. Run, kick, and score! Soccer player!",
             "subtitleJa": "soccer player。はしって、けって、ゴール！ soccer player！",
-            "subtitleEn": "Soccer player. Run, kick, and goal! Soccer player!",
+            "subtitleEn": "Soccer player. Run, kick, and score! Soccer player!",
             "gesture": "mime",
             "slide": {
               "title": "ことば",
@@ -7615,9 +7615,9 @@
           {
             "kind": "wrap",
             "lang": "mix",
-            "say": "Fantastic! You can ask why, and answer with because. You can read baker and driver, too! Next, talk with Birimo! このあと ビリモと おはなし してみてね。 Bye-bye!",
-            "subtitleJa": "すばらしい！ why で きいて、because で こたえられるね。baker と driver も よめたね！ このあと ビリモと おはなし してみてね。バイバイ！",
-            "subtitleEn": "Fantastic! You can ask why, and answer with because. You can read baker and driver, too! Next, talk with Birimo! Bye-bye!",
+            "say": "Fantastic! You can ask why, and answer with because. You can say baker and driver, too! Next, talk with Birimo! このあと ビリモと おはなし してみてね。 Bye-bye!",
+            "subtitleJa": "すばらしい！ why で きいて、because で こたえられるね。baker と driver も いえたね！ このあと ビリモと おはなし してみてね。バイバイ！",
+            "subtitleEn": "Fantastic! You can ask why, and answer with because. You can say baker and driver, too! Next, talk with Birimo! Bye-bye!",
             "gesture": "wave",
             "slide": {
               "title": "きょうの まとめ",
@@ -7809,7 +7809,7 @@
                   "ja": "まいにち すいえいを れんしゅう してるよ。",
                   "reply": {
                     "en": "Wow! You're a strong swimmer!",
-                    "ja": "わあ！ およぐのが つよいね！"
+                    "ja": "わあ！ およぐのが とくいなんだね！"
                   }
                 },
                 {
@@ -8250,9 +8250,9 @@
           {
             "kind": "wrap",
             "lang": "mix",
-            "say": "Way to go! You can say your dream. You can say, I practice running every day. You can read swimmer and runner, too! Next, talk with Haru! このあと ハルくんと おはなし してみてね。 See you!",
-            "subtitleJa": "やったね！ ゆめと I practice running every day. が いえたね。swimmer と runner も よめたね！ このあと ハルくんと おはなし してみてね。またね！",
-            "subtitleEn": "Way to go! You can say your dream. You can say, I practice running every day. You can read swimmer and runner, too! Next, talk with Haru! See you!",
+            "say": "Way to go! You can say your dream. You can say, I practice running every day. You can say swimmer and runner, too! Next, talk with Haru! このあと ハルくんと おはなし してみてね。 See you!",
+            "subtitleJa": "やったね！ ゆめと I practice running every day. が いえたね。swimmer と runner も いえたね！ このあと ハルくんと おはなし してみてね。またね！",
+            "subtitleEn": "Way to go! You can say your dream. You can say, I practice running every day. You can say swimmer and runner, too! Next, talk with Haru! See you!",
             "gesture": "wave",
             "slide": {
               "title": "きょうの まとめ",
@@ -8529,7 +8529,7 @@
                 },
                 {
                   "en": "My dream is bigger than the sky!",
-                  "ja": "ぼくの ゆめは そらより おおきい！",
+                  "ja": "わたしの ゆめは そらより おおきい！",
                   "reply": {
                     "en": "I love that line!",
                     "ja": "その ことば、だいすき！"
@@ -9037,7 +9037,7 @@
           {
             "speaker": "Haru",
             "en": "I want to be a soccer player. I played soccer every day this year.",
-            "ja": "サッカーせんしゅ。ことしは まいにち サッカーを したよ。"
+            "ja": "サッカーせんしゅに なりたい。ことしは まいにち サッカーを したよ。"
           }
         ],
         "aiTask": {
@@ -9207,7 +9207,7 @@
         "highlightsJa": [
           "ゆめ インタビューが できたね",
           "I want to be ～. Because ～. で ゆめと りゆうを いえた",
-          "-er（ひと・もっと）と -ed を よみわけたよ"
+          "-er（ひと・もっと）と -ed を ききわけたよ"
         ]
       },
       "teacher": {
@@ -9329,7 +9329,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Birimo says, That's a nice dream. How about you, Haru? Haru says, I want to be a soccer player. I played soccer every day this year. ハルくん、がんばったね！",
-            "subtitleJa": "ビリモ「すてきな ゆめだね。ハルは？」 ハルくん「サッカーせんしゅ。ことしは まいにち サッカーを したよ。」 ハルくん、がんばったね！",
+            "subtitleJa": "ビリモ「すてきな ゆめだね。ハルは？」 ハルくん「サッカーせんしゅに なりたい。ことしは まいにち サッカーを したよ。」 ハルくん、がんばったね！",
             "subtitleEn": "Birimo says, That's a nice dream. How about you, Haru? Haru says, I want to be a soccer player. I played soccer every day this year.",
             "gesture": "open_hands",
             "slide": {
@@ -9546,9 +9546,9 @@
           {
             "kind": "wrap",
             "lang": "mix",
-            "say": "What a show! You did a dream interview with reasons. You read E R and E D words, too! Next, talk with Kiko! このあと キコちゃんと おはなし してみてね。 See you!",
-            "subtitleJa": "すてきな ばんぐみ！ りゆうも いれて ゆめ インタビューが できたね。er と ed の ことばも よめたね！ このあと キコちゃんと おはなし してみてね。またね！",
-            "subtitleEn": "What a show! You did a dream interview with reasons. You read E R and E D words, too! Next, talk with Kiko! See you!",
+            "say": "What a show! You did a dream interview with reasons. You said E R and E D words, too! Next, talk with Kiko! このあと キコちゃんと おはなし してみてね。 See you!",
+            "subtitleJa": "すてきな ばんぐみ！ りゆうも いれて ゆめ インタビューが できたね。er と ed の ことばも いえたね！ このあと キコちゃんと おはなし してみてね。またね！",
+            "subtitleEn": "What a show! You did a dream interview with reasons. You said E R and E D words, too! Next, talk with Kiko! See you!",
             "gesture": "wave",
             "slide": {
               "title": "きょうの まとめ",
@@ -9667,8 +9667,8 @@
         "lines": [
           {
             "speaker": "Ms. Emma",
-            "en": "Junior high school is coming soon! What club do you want to join?",
-            "ja": "もうすぐ ちゅうがくせいね。なにぶに はいりたい？"
+            "en": "Someday you'll go to junior high! What club do you want to join?",
+            "ja": "いつか ちゅうがくせいに なるね。なにぶに はいりたい？"
           },
           {
             "speaker": "Haru",
@@ -9845,9 +9845,9 @@
           {
             "kind": "greet",
             "lang": "mix",
-            "say": "Hi, everybody! Look at this colorful club guide. So many clubs! Soon you'll start junior high school. Exciting, right? もうすぐ ちゅうがくせいだね。",
-            "subtitleJa": "やあ、みんな！ この カラフルな ぶかつ しょうかいを みて。ぶかつが いっぱい！ もうすぐ ちゅうがっこうが はじまるね。わくわくするね！ もうすぐ ちゅうがくせいだね。",
-            "subtitleEn": "Hi, everybody! Look at this colorful club guide. So many clubs! Soon you'll start junior high school. Exciting, right?",
+            "say": "Hi, everybody! Look at this colorful club guide. So many clubs! Someday you'll go to junior high school. Exciting, right? いつか ちゅうがくせいに なるんだね。",
+            "subtitleJa": "やあ、みんな！ この カラフルな ぶかつ しょうかいを みて。ぶかつが いっぱい！ いつか ちゅうがっこうに いくね。わくわくするね！ いつか ちゅうがくせいに なるんだね。",
+            "subtitleEn": "Hi, everybody! Look at this colorful club guide. So many clubs! Someday you'll go to junior high school. Exciting, right?",
             "gesture": "wave",
             "slide": {
               "title": "なにぶに はいりたい？",
@@ -9939,14 +9939,14 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "I ask, Junior high school is coming soon! What club do you want to join? Haru shouts, I want to join the basketball team! Riko says, I want to join the tennis team. I like tennis. ふたりとも げんき いっぱい！",
-            "subtitleJa": "わたし「もうすぐ ちゅうがくせいね。なにぶに はいりたい？」 ハルくんは おおごえで「バスケットボールぶに はいりたい！」 リコちゃん「テニスぶに はいりたい。テニスが すきなの。」 ふたりとも げんき いっぱい！",
-            "subtitleEn": "I ask, Junior high school is coming soon! What club do you want to join? Haru shouts, I want to join the basketball team! Riko says, I want to join the tennis team. I like tennis.",
+            "say": "I ask, Someday you'll go to junior high! What club do you want to join? Haru shouts, I want to join the basketball team! Riko says, I want to join the tennis team. I like tennis. ふたりとも げんき いっぱい！",
+            "subtitleJa": "わたし「いつか ちゅうがくせいに なるね。なにぶに はいりたい？」 ハルくんは おおごえで「バスケットボールぶに はいりたい！」 リコちゃん「テニスぶに はいりたい。テニスが すきなの。」 ふたりとも げんき いっぱい！",
+            "subtitleEn": "I ask, Someday you'll go to junior high! What club do you want to join? Haru shouts, I want to join the basketball team! Riko says, I want to join the tennis team. I like tennis.",
             "gesture": "open_hands",
             "slide": {
               "title": "かいわ",
               "items": [
-                "Junior high school is coming soon! What club do you want to join?",
+                "Someday you'll go to junior high! What club do you want to join?",
                 "I want to join the basketball team!",
                 "I want to join the tennis team. I like tennis."
               ],
@@ -10512,9 +10512,9 @@
           {
             "kind": "words",
             "lang": "mix",
-            "say": "Junior high student. That's you, very soon! ちゅうがくせい だよ。 Junior high student!",
-            "subtitleJa": "junior high student。もうすぐ あなたの ことだよ！ ちゅうがくせい だよ。junior high student！",
-            "subtitleEn": "Junior high student. That's you, very soon! Junior high student!",
+            "say": "Junior high student. A big kid at junior high! ちゅうがくせい だよ。 Junior high student!",
+            "subtitleJa": "junior high student。ちゅうがっこうに かよう おにいさん、おねえさん！ ちゅうがくせい だよ。junior high student！",
+            "subtitleEn": "Junior high student. A big kid at junior high! Junior high student!",
             "gesture": "point",
             "slide": {
               "title": "ことば",
@@ -10811,9 +10811,9 @@
           {
             "kind": "wrap",
             "lang": "mix",
-            "say": "Super! You can say, I want to study English hard, and I want to make many friends. You read oldest and strongest, too! Next, talk with Haru! このあと ハルくんと おはなし してみてね。 Bye-bye!",
-            "subtitleJa": "すごい！ I want to study English hard. と I want to make many friends. が いえたね。oldest と strongest も よめたね！ このあと ハルくんと おはなし してみてね。バイバイ！",
-            "subtitleEn": "Super! You can say, I want to study English hard, and I want to make many friends. You read oldest and strongest, too! Next, talk with Haru! Bye-bye!",
+            "say": "Super! You can say, I want to study English hard, and I want to make many friends. You said oldest and strongest, too! Next, talk with Haru! このあと ハルくんと おはなし してみてね。 Bye-bye!",
+            "subtitleJa": "すごい！ I want to study English hard. と I want to make many friends. が いえたね。oldest と strongest も いえたね！ このあと ハルくんと おはなし してみてね。バイバイ！",
+            "subtitleEn": "Super! You can say, I want to study English hard, and I want to make many friends. You said oldest and strongest, too! Next, talk with Haru! Bye-bye!",
             "gesture": "wave",
             "slide": {
               "title": "きょうの まとめ",
@@ -11432,9 +11432,9 @@
           {
             "kind": "wrap",
             "lang": "mix",
-            "say": "You did it! You can say, The soccer club is the biggest club. It's fun and exciting! You read biggest and hottest, too! Next, talk with Riko! このあと リコちゃんと おはなし してみてね。 See you!",
-            "subtitleJa": "できたね！ The soccer club is the biggest club. It's fun and exciting! が いえたね。biggest と hottest も よめたね！ このあと リコちゃんと おはなし してみてね。またね！",
-            "subtitleEn": "You did it! You can say, The soccer club is the biggest club. It's fun and exciting! You read biggest and hottest, too! Next, talk with Riko! See you!",
+            "say": "You did it! You can say, The soccer club is the biggest club. It's fun and exciting! You said biggest and hottest, too! Next, talk with Riko! このあと リコちゃんと おはなし してみてね。 See you!",
+            "subtitleJa": "できたね！ The soccer club is the biggest club. It's fun and exciting! が いえたね。biggest と hottest も いえたね！ このあと リコちゃんと おはなし してみてね。またね！",
+            "subtitleEn": "You did it! You can say, The soccer club is the biggest club. It's fun and exciting! You said biggest and hottest, too! Next, talk with Riko! See you!",
             "gesture": "wave",
             "slide": {
               "title": "きょうの まとめ",
@@ -12051,9 +12051,9 @@
           {
             "kind": "wrap",
             "lang": "mix",
-            "say": "Wow, what a day! You can ask, Can I try it? You can say, This is the happiest day. You read nicest and happiest, too! Next, talk with Kiko! このあと キコちゃんと おはなし してみてね。 See you!",
-            "subtitleJa": "わあ、すてきな いちにち！ Can I try it? と きけるね。This is the happiest day. と いえるね。nicest と happiest も よめたね！ このあと キコちゃんと おはなし してみてね。またね！",
-            "subtitleEn": "Wow, what a day! You can ask, Can I try it? You can say, This is the happiest day. You read nicest and happiest, too! Next, talk with Kiko! See you!",
+            "say": "Wow, what a day! You can ask, Can I try it? You can say, This is the happiest day. You said nicest and happiest, too! Next, talk with Kiko! このあと キコちゃんと おはなし してみてね。 See you!",
+            "subtitleJa": "わあ、すてきな いちにち！ Can I try it? と きけるね。This is the happiest day. と いえるね。nicest と happiest も いえたね！ このあと キコちゃんと おはなし してみてね。またね！",
+            "subtitleEn": "Wow, what a day! You can ask, Can I try it? You can say, This is the happiest day. You said nicest and happiest, too! Next, talk with Kiko! See you!",
             "gesture": "wave",
             "slide": {
               "title": "きょうの まとめ",
@@ -12367,8 +12367,8 @@
             }
           ],
           "closing": {
-            "en": "Great posters! I can't wait for junior high!",
-            "ja": "すてきな ポスター！ ちゅうがっこうが まちどおしいね！"
+            "en": "Great posters! Junior high clubs look so fun!",
+            "ja": "すてきな ポスター！ ちゅうがっこうの ぶかつ、たのしそうだね！"
           }
         }
       },
@@ -12836,8 +12836,8 @@
         "lines": [
           {
             "speaker": "Ms. Emma",
-            "en": "Graduation is coming. Let's write thank-you cards.",
-            "ja": "そつぎょうが ちかいわね。ありがとうカードを かきましょう。"
+            "en": "The school year is almost over. Let's write thank-you cards.",
+            "ja": "もうすぐ 1ねんが おわるわね。ありがとうカードを かきましょう。"
           },
           {
             "speaker": "Kiko",
@@ -12857,7 +12857,7 @@
         ],
         "aiTask": {
           "goalJa": "ハルと、Thank you for ～. で ありがとうの きもちを つたえよう（ほんとうの なまえは いわなくて OK）",
-          "starterEn": "Graduation is coming. Let's write thank-you cards! Who do you want to thank?",
+          "starterEn": "The school year is almost over. Let's write thank-you cards! Who do you want to thank?",
           "targetExpressions": [
             "Thank you for ～.",
             "I could ～."
@@ -12868,8 +12868,8 @@
           "turns": [
             {
               "partner": {
-                "en": "Graduation is coming. Let's write thank-you cards! Who do you want to thank?",
-                "ja": "もうすぐ そつぎょう。ありがとうカードを かこう！ だれに ありがとうを いいたい？"
+                "en": "The school year is almost over. Let's write thank-you cards! Who do you want to thank?",
+                "ja": "もうすぐ 1ねんが おわるね。ありがとうカードを かこう！ だれに ありがとうを いいたい？"
               },
               "answers": [
                 {
@@ -12962,7 +12962,7 @@
                 },
                 {
                   "en": "I could swim 25 meters, too!",
-                  "ja": "ぼくも 25メートル およげたよ！",
+                  "ja": "わたしも 25メートル およげたよ！",
                   "reply": {
                     "en": "Wow! We did it!",
                     "ja": "わあ！ ぼくたち、やったね！"
@@ -13022,9 +13022,9 @@
           {
             "kind": "greet",
             "lang": "mix",
-            "say": "Hello, my wonderful friends! Graduation is coming soon. Today in the City of Dreams, we're writing thank-you cards. そつぎょうが ちかいね。",
-            "subtitleJa": "こんにちは、すてきな みんな！ もうすぐ そつぎょう。きょうは ゆめのみやこで ありがとうカードを かくよ。そつぎょうが ちかいね。",
-            "subtitleEn": "Hello, my wonderful friends! Graduation is coming soon. Today in the City of Dreams, we're writing thank-you cards.",
+            "say": "Hello, my wonderful friends! The school year is almost over. Today in the City of Dreams, we're writing thank-you cards. もうすぐ 1ねんが おわるね。",
+            "subtitleJa": "こんにちは、すてきな みんな！ もうすぐ 1ねんが おわるよ。きょうは ゆめのみやこで ありがとうカードを かくよ。もうすぐ 1ねんが おわるね。",
+            "subtitleEn": "Hello, my wonderful friends! The school year is almost over. Today in the City of Dreams, we're writing thank-you cards.",
             "gesture": "wave",
             "slide": {
               "title": "ありがとうカード",
@@ -13349,9 +13349,9 @@
           {
             "kind": "wrap",
             "lang": "mix",
-            "say": "Wonderful work today! You can say Thank you for your help. You can say I could swim 25 meters. And you can read could. Next, talk with Haru! このあと ハルくんと おはなし してみてね。See you!",
-            "subtitleJa": "きょうも すばらしかった！ Thank you for your help. が いえるね。I could swim 25 meters. も いえるね。could も よめたね。このあと ハルくんと おはなし してみてね。またね！",
-            "subtitleEn": "Wonderful work today! You can say Thank you for your help. You can say I could swim 25 meters. And you can read could. Next, talk with Haru! See you!",
+            "say": "Wonderful work today! You can say Thank you for your help. You can say I could swim 25 meters. And you can say could. Next, talk with Haru! このあと ハルくんと おはなし してみてね。See you!",
+            "subtitleJa": "きょうも すばらしかった！ Thank you for your help. が いえるね。I could swim 25 meters. も いえるね。could も いえたね。このあと ハルくんと おはなし してみてね。またね！",
+            "subtitleEn": "Wonderful work today! You can say Thank you for your help. You can say I could swim 25 meters. And you can say could. Next, talk with Haru! See you!",
             "gesture": "clap",
             "slide": {
               "title": "きょうの まとめ",
@@ -14440,8 +14440,8 @@
           {
             "kind": "phonics",
             "lang": "mix",
-            "say": "Here are its little helpers. Why, so, but. Short and strong! Because, why, so, but. Your turn! りゆうの ことば だよ。",
-            "subtitleJa": "なかまの ことばも あるよ。why、so、but。みじかくて つよい！ because、why、so、but。あなたの ばん！ りゆうの ことば だよ。",
+            "say": "Here are its little helpers. Why, so, but. Short and strong! Because, why, so, but. Your turn! よく つかう ことば だよ。",
+            "subtitleJa": "なかまの ことばも あるよ。why、so、but。みじかくて つよい！ because、why、so、but。あなたの ばん！ よく つかう ことば だよ。",
             "subtitleEn": "Here are its little helpers. Why, so, but. Short and strong! Because, why, so, but. Your turn!",
             "gesture": "point",
             "slide": {
@@ -14609,9 +14609,9 @@
           {
             "kind": "wrap",
             "lang": "mix",
-            "say": "So sweet today! You can say Thank you for being my friend. You can add a reason with because. And you can read because, why, so, but. Next, talk with Haru! このあと ハルくんと おはなし してみてね。See you soon!",
-            "subtitleJa": "きょうは とても やさしい じかんだったね！ Thank you for being my friend. が いえるね。because で りゆうも つけられるね。because、why、so、but も よめたね。このあと ハルくんと おはなし してみてね。またね！",
-            "subtitleEn": "So sweet today! You can say Thank you for being my friend. You can add a reason with because. And you can read because, why, so, but. Next, talk with Haru! See you soon!",
+            "say": "So sweet today! You can say Thank you for being my friend. You can add a reason with because. And you can say because, why, so, but. Next, talk with Haru! このあと ハルくんと おはなし してみてね。See you soon!",
+            "subtitleJa": "きょうは とても やさしい じかんだったね！ Thank you for being my friend. が いえるね。because で りゆうも つけられるね。because、why、so、but も いえたね。このあと ハルくんと おはなし してみてね。またね！",
+            "subtitleEn": "So sweet today! You can say Thank you for being my friend. You can add a reason with because. And you can say because, why, so, but. Next, talk with Haru! See you soon!",
             "gesture": "clap",
             "slide": {
               "title": "きょうの まとめ",
@@ -14745,8 +14745,8 @@
           },
           {
             "speaker": "Riko",
-            "en": "I would like to see you again in junior high school.",
-            "ja": "ちゅうがくせいに なっても また あいたいです。"
+            "en": "I would like to see you again.",
+            "ja": "また あいたいです。"
           },
           {
             "speaker": "Birimo",
@@ -14904,7 +14904,7 @@
         "highlightsJa": [
           "Because of you, I could speak English. が いえたね",
           "I would like to ～. で ていねいに つたえられる",
-          "could・would・should・because を よめたよ"
+          "could・would・should・because を いえたよ"
         ]
       },
       "teacher": {
@@ -14928,9 +14928,9 @@
           {
             "kind": "goal",
             "lang": "mix",
-            "say": "Today's goal. Write a message for a teacher. Because of you, I could do it! せんせいへの メッセージを つくろう。",
-            "subtitleJa": "きょうの ゴール。せんせいへの メッセージを かこう。せんせいの おかげで できたよ！ せんせいへの メッセージを つくろう。",
-            "subtitleEn": "Today's goal. Write a message for a teacher. Because of you, I could do it!",
+            "say": "Today's goal. Make a message for a teacher. Because of you, I could do it! せんせいへの メッセージを つくろう。",
+            "subtitleJa": "きょうの ゴール。せんせいへの メッセージを つくろう。せんせいの おかげで できたよ！ せんせいへの メッセージを つくろう。",
+            "subtitleEn": "Today's goal. Make a message for a teacher. Because of you, I could do it!",
             "gesture": "point",
             "slide": {
               "title": "きょうの ゴール",
@@ -15023,14 +15023,14 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Riko writes, I would like to see you again in junior high school. Then Birimo shouts, Shh! She's coming! We should hide it! わたし、なにも みてないよ！",
-            "subtitleJa": "リコちゃんが かく。「ちゅうがくせいに なっても また あいたいです。」 そこで ビリモが「しーっ！ せんせいが くるよ！ かくさなきゃ！」 わたし、なにも みてないよ！",
-            "subtitleEn": "Riko writes, I would like to see you again in junior high school. Then Birimo shouts, Shh! She's coming! We should hide it!",
+            "say": "Riko writes, I would like to see you again. Then Birimo shouts, Shh! She's coming! We should hide it! わたし、なにも みてないよ！",
+            "subtitleJa": "リコちゃんが かく。「また あいたいです。」 そこで ビリモが「しーっ！ せんせいが くるよ！ かくさなきゃ！」 わたし、なにも みてないよ！",
+            "subtitleEn": "Riko writes, I would like to see you again. Then Birimo shouts, Shh! She's coming! We should hide it!",
             "gesture": "open_hands",
             "slide": {
               "title": "かいわ",
               "items": [
-                "I would like to see you again in junior high school.",
+                "I would like to see you again.",
                 "Shh! She's coming! We should hide it!"
               ],
               "emoji": "🙈"
@@ -15241,9 +15241,9 @@
           {
             "kind": "wrap",
             "lang": "mix",
-            "say": "What wonderful messages! You can say Because of you, I could speak English. You can say I would like to see you again. And you can read could, would, should and because. Next, talk with Birimo! このあと ビリモと おはなし してみてね。Bye-bye!",
-            "subtitleJa": "すてきな メッセージ！ Because of you, I could speak English. が いえるね。I would like to see you again. も いえるね。could、would、should、because も よめたね。このあと ビリモと おはなし してみてね。バイバイ！",
-            "subtitleEn": "What wonderful messages! You can say Because of you, I could speak English. You can say I would like to see you again. And you can read could, would, should and because. Next, talk with Birimo! Bye-bye!",
+            "say": "What wonderful messages! You can say Because of you, I could speak English. You can say I would like to see you again. And you can say could, would, should and because. Next, talk with Birimo! このあと ビリモと おはなし してみてね。Bye-bye!",
+            "subtitleJa": "すてきな メッセージ！ Because of you, I could speak English. が いえるね。I would like to see you again. も いえるね。could、would、should、because も いえたね。このあと ビリモと おはなし してみてね。バイバイ！",
+            "subtitleEn": "What wonderful messages! You can say Because of you, I could speak English. You can say I would like to see you again. And you can say could, would, should and because. Next, talk with Birimo! Bye-bye!",
             "gesture": "clap",
             "slide": {
               "title": "きょうの まとめ",
@@ -15532,8 +15532,8 @@
                   }
                 },
                 {
-                  "en": "Let's sing the graduation song.",
-                  "ja": "そつぎょうの うたを うたおう。",
+                  "en": "Let's sing the thank-you song.",
+                  "ja": "ありがとうの うたを うたおう。",
                   "reply": {
                     "en": "Good idea! She loves it!",
                     "ja": "いい かんがえ！ せんせい、あの うた だいすき だもんね！"
@@ -15552,7 +15552,7 @@
         "highlightsJa": [
           "ありがとうパーティーで メッセージを わたせたね",
           "Thank you for ～. と I would like to ～. を つかえた",
-          "could、would、because、said を すぐに よめたよ"
+          "could、would、because、said を すぐに いえたよ"
         ]
       },
       "teacher": {
@@ -15721,9 +15721,9 @@
           {
             "kind": "phonics",
             "lang": "mix",
-            "say": "Read them fast with me. Could, would, because, said. One more time, faster! Your turn! はやく よめるかな？",
-            "subtitleJa": "いっしょに はやく よもう。could、would、because、said。もう いちど、もっと はやく！ あなたの ばん！ はやく よめるかな？",
-            "subtitleEn": "Read them fast with me. Could, would, because, said. One more time, faster! Your turn!",
+            "say": "Say them fast with me. Could, would, because, said. One more time, faster! Your turn! はやく いえるかな？",
+            "subtitleJa": "いっしょに はやく いおう。could、would、because、said。もう いちど、もっと はやく！ あなたの ばん！ はやく いえるかな？",
+            "subtitleEn": "Say them fast with me. Could, would, because, said. One more time, faster! Your turn!",
             "gesture": "nod",
             "slide": {
               "title": "おと",
@@ -15890,9 +15890,9 @@
           {
             "kind": "wrap",
             "lang": "mix",
-            "say": "Thank you for this party! You can say Thank you for teaching us English. You can say I would like to give you this message. And you can read could, would, because and said. Next, talk with Haru! このあと ハルくんと おはなし してみてね。See you!",
-            "subtitleJa": "パーティーを ありがとう！ Thank you for teaching us English. が いえるね。I would like to give you this message. も いえるね。could、would、because、said も よめたね。このあと ハルくんと おはなし してみてね。またね！",
-            "subtitleEn": "Thank you for this party! You can say Thank you for teaching us English. You can say I would like to give you this message. And you can read could, would, because and said. Next, talk with Haru! See you!",
+            "say": "Thank you for this party! You can say Thank you for teaching us English. You can say I would like to give you this message. And you can say could, would, because and said. Next, talk with Haru! このあと ハルくんと おはなし してみてね。See you!",
+            "subtitleJa": "パーティーを ありがとう！ Thank you for teaching us English. が いえるね。I would like to give you this message. も いえるね。could、would、because、said も いえたね。このあと ハルくんと おはなし してみてね。またね！",
+            "subtitleEn": "Thank you for this party! You can say Thank you for teaching us English. You can say I would like to give you this message. And you can say could, would, because and said. Next, talk with Haru! See you!",
             "gesture": "clap",
             "slide": {
               "title": "きょうの まとめ",
@@ -15925,7 +15925,7 @@
           },
           {
             "en": "My best memory is the school trip.",
-            "ja": "わたしの いちばんの おもいでは しゅうがくりょこうです。"
+            "ja": "わたしの いちばんの おもいでは えんそくです。"
           },
           {
             "en": "Because I want to teach children.",
@@ -16021,7 +16021,7 @@
           {
             "speaker": "Haru",
             "en": "My best memory is the school trip. We walked a lot.",
-            "ja": "いちばんの おもいでは しゅうがくりょこう。たくさん あるいたよ。"
+            "ja": "いちばんの おもいでは えんそく。たくさん あるいたよ。"
           },
           {
             "speaker": "Riko",
@@ -16053,7 +16053,7 @@
               "answers": [
                 {
                   "en": "My best memory is the school trip.",
-                  "ja": "いちばんの おもいでは しゅうがくりょこう。",
+                  "ja": "いちばんの おもいでは えんそく。",
                   "reply": {
                     "en": "Nice! A great start!",
                     "ja": "いいね！ すてきな はじまり！"
@@ -16085,7 +16085,7 @@
               "answers": [
                 {
                   "en": "My dream is to be a teacher.",
-                  "ja": "ぼくの ゆめは せんせいに なること。",
+                  "ja": "わたしの ゆめは せんせいに なること。",
                   "reply": {
                     "en": "Wonderful! Like our teacher!",
                     "ja": "すばらしい！ わたしたちの せんせい みたい！"
@@ -16093,7 +16093,7 @@
                 },
                 {
                   "en": "My dream is to be a vet.",
-                  "ja": "ぼくの ゆめは じゅういに なること。",
+                  "ja": "わたしの ゆめは じゅういに なること。",
                   "reply": {
                     "en": "Cool! You love animals!",
                     "ja": "かっこいい！ どうぶつが すきだもんね！"
@@ -16101,7 +16101,7 @@
                 },
                 {
                   "en": "My dream is to be 〇〇.",
-                  "ja": "ぼくの ゆめは 〇〇 に なること。",
+                  "ja": "わたしの ゆめは 〇〇 に なること。",
                   "reply": {
                     "en": "That's a great dream!",
                     "ja": "すてきな ゆめね！"
@@ -16167,13 +16167,13 @@
             },
             {
               "partner": {
-                "en": "Now read your dream and your reason! Go!",
-                "ja": "ゆめと りゆうを よんで みて！ どうぞ！"
+                "en": "Now say your dream and your reason! Go!",
+                "ja": "ゆめと りゆうを いって みて！ どうぞ！"
               },
               "answers": [
                 {
                   "en": "My dream is to be a vet. Because I love animals.",
-                  "ja": "ぼくの ゆめは じゅういに なること。どうぶつが だいすきだから。",
+                  "ja": "わたしの ゆめは じゅういに なること。どうぶつが だいすきだから。",
                   "reply": {
                     "en": "Wonderful speech!",
                     "ja": "すばらしい スピーチ！"
@@ -16181,7 +16181,7 @@
                 },
                 {
                   "en": "My dream is to be a teacher. Because I like children.",
-                  "ja": "ぼくの ゆめは せんせいに なること。こどもが すきだから。",
+                  "ja": "わたしの ゆめは せんせいに なること。こどもが すきだから。",
                   "reply": {
                     "en": "Great! Nice and clear!",
                     "ja": "いいね！ はっきり いえたね！"
@@ -16200,7 +16200,7 @@
         "highlightsJa": [
           "My dream is to be a teacher. が いえたね",
           "おもいで → ゆめ → りゆう の じゅんで スピーチを つくれた",
-          "walked、cleaned、started、singer を よみわけたよ"
+          "walked、cleaned、started、singer を ききわけたよ"
         ]
       },
       "teacher": {
@@ -16209,9 +16209,9 @@
           {
             "kind": "greet",
             "lang": "mix",
-            "say": "Hello, dreamers! Welcome to the City of Dreams library. Today, we write dream speeches! としょかんでは こごえでね。",
-            "subtitleJa": "こんにちは、ゆめを もつ みんな！ ゆめのみやこの としょかんへ ようこそ。きょうは ゆめの スピーチを かくよ！ としょかんでは こごえでね。",
-            "subtitleEn": "Hello, dreamers! Welcome to the City of Dreams library. Today, we write dream speeches!",
+            "say": "Hello, dreamers! Welcome to the City of Dreams library. Today, we make dream speeches! としょかんでは こごえでね。",
+            "subtitleJa": "こんにちは、ゆめを もつ みんな！ ゆめのみやこの としょかんへ ようこそ。きょうは ゆめの スピーチを つくるよ！ としょかんでは こごえでね。",
+            "subtitleEn": "Hello, dreamers! Welcome to the City of Dreams library. Today, we make dream speeches!",
             "gesture": "wave",
             "slide": {
               "title": "ゆめの スピーチ",
@@ -16304,7 +16304,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "First, your best memory. Haru starts. My best memory is the school trip. We walked a lot.",
-            "subtitleJa": "まずは いちばんの おもいでから。ハルくんから。「いちばんの おもいでは しゅうがくりょこう。たくさん あるいたよ。」",
+            "subtitleJa": "まずは いちばんの おもいでから。ハルくんから。「いちばんの おもいでは えんそく。たくさん あるいたよ。」",
             "subtitleEn": "First, your best memory. Haru starts. My best memory is the school trip. We walked a lot.",
             "gesture": "open_hands",
             "slide": {
@@ -16444,7 +16444,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Repeat after me. My best memory is the school trip.",
-            "subtitleJa": "まねして いってね。「わたしの いちばんの おもいでは しゅうがくりょこうです。」",
+            "subtitleJa": "まねして いってね。「わたしの いちばんの おもいでは えんそくです。」",
             "subtitleEn": "Repeat after me. My best memory is the school trip.",
             "gesture": "nod",
             "slide": {
@@ -16539,9 +16539,9 @@
           {
             "kind": "wrap",
             "lang": "mix",
-            "say": "Great writers today! You can tell your best memory. You can say My dream is to be a teacher. You can add a reason with because. And you can read walked, cleaned, started and singer. Next, talk with Riko! このあと リコちゃんと おはなし してみてね。See you!",
-            "subtitleJa": "きょうは すばらしい かきてだったね！ いちばんの おもいでが いえるね。My dream is to be a teacher. も いえるね。because で りゆうも つけられるね。walked、cleaned、started、singer も よめたね。このあと リコちゃんと おはなし してみてね。またね！",
-            "subtitleEn": "Great writers today! You can tell your best memory. You can say My dream is to be a teacher. You can add a reason with because. And you can read walked, cleaned, started and singer. Next, talk with Riko! See you!",
+            "say": "Great speakers today! You can tell your best memory. You can say My dream is to be a teacher. You can add a reason with because. And you can say walked, cleaned, started and singer. Next, talk with Riko! このあと リコちゃんと おはなし してみてね。See you!",
+            "subtitleJa": "きょうは すてきな スピーチが できたね！ いちばんの おもいでが いえるね。My dream is to be a teacher. も いえるね。because で りゆうも つけられるね。walked、cleaned、started、singer も いえたね。このあと リコちゃんと おはなし してみてね。またね！",
+            "subtitleEn": "Great speakers today! You can tell your best memory. You can say My dream is to be a teacher. You can add a reason with because. And you can say walked, cleaned, started and singer. Next, talk with Riko! See you!",
             "gesture": "clap",
             "slide": {
               "title": "きょうの まとめ",
@@ -16675,7 +16675,7 @@
           {
             "speaker": "Birimo",
             "en": "Correct! She wants to be a singer. Next one. He wants to join the basketball team. Who is he?",
-            "ja": "せいかい！かのじょは かしゅに なりたいんだね。つぎ。かれは バスケットボールぶに はいりたい。だれでしょう？"
+            "ja": "せいかい！キコは かしゅに なりたいんだね。つぎ。この おとこのこは バスケットボールぶに はいりたい。だれでしょう？"
           },
           {
             "speaker": "Riko",
@@ -16825,7 +16825,7 @@
         "highlightsJa": [
           "She wants to be a singer. が いえたね",
           "ひとの ゆめは wants で つたえる",
-          "writer、runner、longest、nicest を よめたよ"
+          "writer、runner、longest、nicest を いえたよ"
         ]
       },
       "teacher": {
@@ -16945,7 +16945,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Birimo says, Correct! She wants to be a singer. Next one. He wants to join the basketball team. Who is he? Riko says, That's Haru! He's the fastest runner, too. ハルくん、てれてる！",
-            "subtitleJa": "ビリモ「せいかい！ かのじょは かしゅに なりたいんだね。つぎ。かれは バスケットボールぶに はいりたい。だれでしょう？」 リコちゃん「ハル！ いちばん はやい ランナーでもあるよ。」 ハルくん、てれてる！",
+            "subtitleJa": "ビリモ「せいかい！ キコは かしゅに なりたいんだね。つぎ。この おとこのこは バスケットボールぶに はいりたい。だれでしょう？」 リコちゃん「ハル！ いちばん はやい ランナーでもあるよ。」 ハルくん、てれてる！",
             "subtitleEn": "Birimo says, Correct! She wants to be a singer. Next one. He wants to join the basketball team. Who is he? Riko says, That's Haru! He's the fastest runner, too.",
             "gesture": "open_hands",
             "slide": {
@@ -17162,9 +17162,9 @@
           {
             "kind": "wrap",
             "lang": "mix",
-            "say": "What a show! You can say She wants to be a singer. You can ask Who wants to be a teacher? And you can read writer, runner, longest and nicest. Next, talk with Birimo! このあと ビリモと おはなし してみてね。Bye-bye!",
-            "subtitleJa": "すてきな ショーだった！ She wants to be a singer. が いえるね。Who wants to be a teacher? と きけるね。writer、runner、longest、nicest も よめたね。このあと ビリモと おはなし してみてね。バイバイ！",
-            "subtitleEn": "What a show! You can say She wants to be a singer. You can ask Who wants to be a teacher? And you can read writer, runner, longest and nicest. Next, talk with Birimo! Bye-bye!",
+            "say": "What a show! You can say She wants to be a singer. You can ask Who wants to be a teacher? And you can say writer, runner, longest and nicest. Next, talk with Birimo! このあと ビリモと おはなし してみてね。Bye-bye!",
+            "subtitleJa": "すてきな ショーだった！ She wants to be a singer. が いえるね。Who wants to be a teacher? と きけるね。writer、runner、longest、nicest も いえたね。このあと ビリモと おはなし してみてね。バイバイ！",
+            "subtitleEn": "What a show! You can say She wants to be a singer. You can ask Who wants to be a teacher? And you can say writer, runner, longest and nicest. Next, talk with Birimo! Bye-bye!",
             "gesture": "clap",
             "slide": {
               "title": "きょうの まとめ",
@@ -17333,7 +17333,7 @@
               "answers": [
                 {
                   "en": "Hello, everyone. Let me tell you about my dream.",
-                  "ja": "みなさん、こんにちは。ぼくの ゆめに ついて はなします。",
+                  "ja": "みなさん、こんにちは。わたしの ゆめに ついて はなします。",
                   "reply": {
                     "en": "Great start! Nice and clear!",
                     "ja": "いい はじまり！ はっきり してるね！"
@@ -17341,7 +17341,7 @@
                 },
                 {
                   "en": "Let me tell you about my dream.",
-                  "ja": "ぼくの ゆめに ついて はなします。",
+                  "ja": "わたしの ゆめに ついて はなします。",
                   "reply": {
                     "en": "Good! Keep going!",
                     "ja": "いいね！ つづけて！"
@@ -17357,7 +17357,7 @@
               "answers": [
                 {
                   "en": "My dream is to be a soccer player.",
-                  "ja": "ぼくの ゆめは サッカーせんしゅに なること。",
+                  "ja": "わたしの ゆめは サッカーせんしゅに なること。",
                   "reply": {
                     "en": "Cool!",
                     "ja": "かっこいい！"
@@ -17365,7 +17365,7 @@
                 },
                 {
                   "en": "My dream is to be a singer.",
-                  "ja": "ぼくの ゆめは かしゅに なること。",
+                  "ja": "わたしの ゆめは かしゅに なること。",
                   "reply": {
                     "en": "Nice!",
                     "ja": "いいね！"
@@ -17373,7 +17373,7 @@
                 },
                 {
                   "en": "My dream is to be 〇〇.",
-                  "ja": "ぼくの ゆめは 〇〇 に なること。",
+                  "ja": "わたしの ゆめは 〇〇 に なること。",
                   "reply": {
                     "en": "What a nice dream!",
                     "ja": "すてきな ゆめ！"
@@ -17389,7 +17389,7 @@
               "answers": [
                 {
                   "en": "OK! Let me tell you about my dream.",
-                  "ja": "うん！ ぼくの ゆめに ついて はなします。",
+                  "ja": "うん！ わたしの ゆめに ついて はなします。",
                   "reply": {
                     "en": "Much better! Nice and slow!",
                     "ja": "ずっと いいね！ ゆっくりで いいよ！"
@@ -17421,7 +17421,7 @@
                 },
                 {
                   "en": "That's my dream. Thank you for listening.",
-                  "ja": "それが ぼくの ゆめです。きいて くれて ありがとう。",
+                  "ja": "それが わたしの ゆめです。きいて くれて ありがとう。",
                   "reply": {
                     "en": "Wonderful! Clap, clap!",
                     "ja": "すばらしい！ パチ パチ！"
@@ -17464,7 +17464,7 @@
         "highlightsJa": [
           "Let me tell you about my dream. が いえたね",
           "Could you speak more slowly? で おねがいも できる",
-          "was、there、would、because を すぐに よめたよ"
+          "was、there、would、because を すぐに いえたよ"
         ]
       },
       "teacher": {
@@ -17981,7 +17981,7 @@
                 },
                 {
                   "en": "My best memory is the school trip.",
-                  "ja": "いちばんの おもいでは しゅうがくりょこう。",
+                  "ja": "いちばんの おもいでは えんそく。",
                   "reply": {
                     "en": "Yes! The castle was so big!",
                     "ja": "そう！ おしろが すごく おおきかったね！"
@@ -18144,7 +18144,7 @@
         "highlightsJa": [
           "My best memory is sports day. I want to be a teacher. が いえたね",
           "おもいで・ゆめ・ぶかつ・ありがとうを つなげられた",
-          "helped、opened、dancer、biggest を よみわけたよ"
+          "helped、opened、dancer、biggest を ききわけたよ"
         ]
       },
       "teacher": {
@@ -18486,9 +18486,9 @@
           {
             "kind": "wrap",
             "lang": "mix",
-            "say": "What a walk! You can tell your best memory and your dream. You can say I want to join the art club. And you can read helped, opened, dancer and biggest. Next, talk with Haru! このあと ハルくんと おはなし してみてね。See you!",
-            "subtitleJa": "すてきな おさんぽ！ いちばんの おもいでと ゆめが いえるね。I want to join the art club. も いえるね。helped、opened、dancer、biggest も よめたね。このあと ハルくんと おはなし してみてね。またね！",
-            "subtitleEn": "What a walk! You can tell your best memory and your dream. You can say I want to join the art club. And you can read helped, opened, dancer and biggest. Next, talk with Haru! See you!",
+            "say": "What a walk! You can tell your best memory and your dream. You can say I want to join the art club. And you can say helped, opened, dancer and biggest. Next, talk with Haru! このあと ハルくんと おはなし してみてね。See you!",
+            "subtitleJa": "すてきな おさんぽ！ いちばんの おもいでと ゆめが いえるね。I want to join the art club. も いえるね。helped、opened、dancer、biggest も いえたね。このあと ハルくんと おはなし してみてね。またね！",
+            "subtitleEn": "What a walk! You can tell your best memory and your dream. You can say I want to join the art club. And you can say helped, opened, dancer and biggest. Next, talk with Haru! See you!",
             "gesture": "clap",
             "slide": {
               "title": "きょうの まとめ",
@@ -18511,7 +18511,7 @@
       "titleJa": "ワールド11 そうふくしゅう",
       "school": {
         "grade": "小6",
-        "topic": "まとめ：6ねんせいはっぴょうかい（ワールド11 ぜんぶ）",
+        "topic": "まとめ：はっぴょうかい（ワールド11 ぜんぶ）",
         "grammar": "My best memory is ～. / We had ～. / I want to be ～. Because ～. / I want to join ～. / Thank you for ～.",
         "expressions": [
           {
@@ -18521,7 +18521,7 @@
           },
           {
             "en": "My best memory is the school trip.",
-            "ja": "わたしの いちばんの おもいでは しゅうがくりょこうです。"
+            "ja": "わたしの いちばんの おもいでは えんそくです。"
           },
           {
             "en": "Thank you for everything.",
@@ -18617,15 +18617,15 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Congratulations! ワールド11 さいごの レッスン！まずは スピード TPR。そのあと 小6 はっぴょうかい。おもいで・ゆめ・ぶかつ・ありがとう、ぜんぶ つかおう！つぎは ボスせんだよ。",
+      "teacherScript": "Congratulations! ワールド11 さいごの レッスン！まずは スピード TPR。そのあと ワールド11 はっぴょうかい。おもいで・ゆめ・ぶかつ・ありがとう、ぜんぶ つかおう！つぎは ボスせんだよ。",
       "conversation": {
-        "scene": "The Grade 6 show on the City of Dreams stage",
-        "sceneJa": "ゆめのみやこの ステージで 6ねんせい はっぴょうかい",
+        "scene": "The World 11 show on the City of Dreams stage",
+        "sceneJa": "ゆめのみやこの ステージで ワールド11 はっぴょうかい",
         "lines": [
           {
             "speaker": "Ms. Emma",
-            "en": "Welcome to the Grade 6 show! Let's hear your dream speeches.",
-            "ja": "6ねんせい はっぴょうかいへ ようこそ！ゆめの スピーチを きかせてね。"
+            "en": "Welcome to our big show! Let's hear your dream speeches.",
+            "ja": "おおきな はっぴょうかいへ ようこそ！ゆめの スピーチを きかせてね。"
           },
           {
             "speaker": "Kiko",
@@ -18635,7 +18635,7 @@
           {
             "speaker": "Haru",
             "en": "My best memory is the school trip. My dream is to be a soccer player.",
-            "ja": "いちばんの おもいでは しゅうがくりょこう。ぼくの ゆめは サッカーせんしゅに なることです。"
+            "ja": "いちばんの おもいでは えんそく。ぼくの ゆめは サッカーせんしゅに なることです。"
           },
           {
             "speaker": "Riko",
@@ -18650,7 +18650,7 @@
         ],
         "aiTask": {
           "goalJa": "リコと、ワールド11の ことばで ゆめの スピーチを しよう（おもいで・ゆめ・ぶかつ・ありがとう。ほんとうの なまえや がっこうの なまえは いわなくて OK）",
-          "starterEn": "Welcome to the Grade 6 show! I'm a little nervous. Are you ready?",
+          "starterEn": "Welcome to our big show! I'm a little nervous. Are you ready?",
           "targetExpressions": [
             "My best memory is ～.",
             "My dream is to be ～.",
@@ -18662,8 +18662,8 @@
           "turns": [
             {
               "partner": {
-                "en": "Welcome to the Grade 6 show! I'm a little nervous. Are you ready?",
-                "ja": "6ねんせい はっぴょうかいへ ようこそ！ わたし、ちょっと どきどき してる。じゅんび いい？"
+                "en": "Welcome to our big show! I'm a little nervous. Are you ready?",
+                "ja": "おおきな はっぴょうかいへ ようこそ！ わたし、ちょっと どきどき してる。じゅんび いい？"
               },
               "answers": [
                 {
@@ -18676,7 +18676,7 @@
                 },
                 {
                   "en": "Yes, but I'm a little nervous, too.",
-                  "ja": "うん、でも ぼくも ちょっと どきどき する。",
+                  "ja": "うん、でも わたしも ちょっと どきどき する。",
                   "reply": {
                     "en": "That's OK! We can do it together!",
                     "ja": "だいじょうぶ！ いっしょなら できるよ！"
@@ -18692,7 +18692,7 @@
               "answers": [
                 {
                   "en": "My best memory is the school trip.",
-                  "ja": "いちばんの おもいでは しゅうがくりょこう。",
+                  "ja": "いちばんの おもいでは えんそく。",
                   "reply": {
                     "en": "Nice! Big voice!",
                     "ja": "いいね！ おおきな こえ！"
@@ -18724,7 +18724,7 @@
               "answers": [
                 {
                   "en": "My dream is to be a singer.",
-                  "ja": "ぼくの ゆめは かしゅに なること。",
+                  "ja": "わたしの ゆめは かしゅに なること。",
                   "reply": {
                     "en": "Wonderful! Sing for us someday!",
                     "ja": "すばらしい！ いつか うたって きかせてね！"
@@ -18732,7 +18732,7 @@
                 },
                 {
                   "en": "My dream is to be a soccer player.",
-                  "ja": "ぼくの ゆめは サッカーせんしゅに なること。",
+                  "ja": "わたしの ゆめは サッカーせんしゅに なること。",
                   "reply": {
                     "en": "Cool! Score a goal!",
                     "ja": "かっこいい！ ゴールを きめてね！"
@@ -18740,7 +18740,7 @@
                 },
                 {
                   "en": "My dream is to be 〇〇.",
-                  "ja": "ぼくの ゆめは 〇〇 に なること。",
+                  "ja": "わたしの ゆめは 〇〇 に なること。",
                   "reply": {
                     "en": "What a great dream!",
                     "ja": "なんて すてきな ゆめ！"
@@ -18847,7 +18847,7 @@
         "highlightsJa": [
           "スピード TPR で ワールド11の うごきを ふくしゅう",
           "おもいで・ゆめ・ぶかつ・ありがとうを つなげて スピーチしたね",
-          "-ed・-er・-est と サイトワードを よみわけられたよ。ワールド12では 1ねんの そうふくしゅうを するよ！"
+          "-ed・-er・-est と サイトワードを ききわけられたよ。ワールド12では 1ねんの そうふくしゅうを するよ！"
         ]
       },
       "teacher": {
@@ -18856,12 +18856,12 @@
           {
             "kind": "greet",
             "lang": "mix",
-            "say": "Congratulations, everyone! This is the last lesson of World 11. Welcome to the Grade 6 show on the City of Dreams stage! さいごの レッスン だよ！",
-            "subtitleJa": "おめでとう、みんな！ ワールド11 さいごの レッスン。ゆめのみやこの ステージ、6ねんせい はっぴょうかいへ ようこそ！ さいごの レッスン だよ！",
-            "subtitleEn": "Congratulations, everyone! This is the last lesson of World 11. Welcome to the Grade 6 show on the City of Dreams stage!",
+            "say": "Congratulations, everyone! This is the last lesson of World 11. Welcome to our big show on the City of Dreams stage! さいごの レッスン だよ！",
+            "subtitleJa": "おめでとう、みんな！ ワールド11 さいごの レッスン。ゆめのみやこの ステージ、おおきな はっぴょうかいへ ようこそ！ さいごの レッスン だよ！",
+            "subtitleEn": "Congratulations, everyone! This is the last lesson of World 11. Welcome to our big show on the City of Dreams stage!",
             "gesture": "wave",
             "slide": {
-              "title": "6ねんせい はっぴょうかい",
+              "title": "ワールド11 はっぴょうかい",
               "items": [
                 "World 11 Grand Review"
               ],
@@ -18936,9 +18936,9 @@
           {
             "kind": "words",
             "lang": "mix",
-            "say": "Junior high school. Your next big step! ちゅうがっこう だよ。Junior high school!",
-            "subtitleJa": "junior high school。つぎの おおきな いっぽ！ ちゅうがっこう だよ。junior high school！",
-            "subtitleEn": "Junior high school. Your next big step! Junior high school!",
+            "say": "Junior high school. A school for big kids! ちゅうがっこう だよ。Junior high school!",
+            "subtitleJa": "junior high school。おにいさん、おねえさんの がっこう！ ちゅうがっこう だよ。junior high school！",
+            "subtitleEn": "Junior high school. A school for big kids! Junior high school!",
             "gesture": "point",
             "slide": {
               "title": "ことば",
@@ -18952,14 +18952,14 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "I say, Welcome to the Grade 6 show! Let's hear your dream speeches. Kiko goes first. My best memory is the music festival. My dream is to be a singer. Thank you for listening.",
-            "subtitleJa": "わたし「6ねんせい はっぴょうかいへ ようこそ！ ゆめの スピーチを きかせてね。」 キコちゃんから。「いちばんの おもいでは おんがくかい。わたしの ゆめは かしゅに なることです。きいてくれて ありがとう。」",
-            "subtitleEn": "I say, Welcome to the Grade 6 show! Let's hear your dream speeches. Kiko goes first. My best memory is the music festival. My dream is to be a singer. Thank you for listening.",
+            "say": "I say, Welcome to our big show! Let's hear your dream speeches. Kiko goes first. My best memory is the music festival. My dream is to be a singer. Thank you for listening.",
+            "subtitleJa": "わたし「おおきな はっぴょうかいへ ようこそ！ ゆめの スピーチを きかせてね。」 キコちゃんから。「いちばんの おもいでは おんがくかい。わたしの ゆめは かしゅに なることです。きいてくれて ありがとう。」",
+            "subtitleEn": "I say, Welcome to our big show! Let's hear your dream speeches. Kiko goes first. My best memory is the music festival. My dream is to be a singer. Thank you for listening.",
             "gesture": "open_hands",
             "slide": {
               "title": "かいわ",
               "items": [
-                "Welcome to the Grade 6 show! Let's hear your dream speeches.",
+                "Welcome to our big show! Let's hear your dream speeches.",
                 "My best memory is the music festival. My dream is to be a singer. Thank you for listening."
               ],
               "emoji": "🎤"
@@ -18969,7 +18969,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Haru says, My best memory is the school trip. My dream is to be a soccer player. And Riko says, Ms. Emma, thank you for everything. Because of you, I could speak English. もう、なみだが とまらない！",
-            "subtitleJa": "ハルくん「いちばんの おもいでは しゅうがくりょこう。ぼくの ゆめは サッカーせんしゅに なることです。」 リコちゃん「エマせんせい、いろいろ ありがとう。せんせいの おかげで えいごが はなせるように なりました。」 もう、なみだが とまらない！",
+            "subtitleJa": "ハルくん「いちばんの おもいでは えんそく。ぼくの ゆめは サッカーせんしゅに なることです。」 リコちゃん「エマせんせい、いろいろ ありがとう。せんせいの おかげで えいごが はなせるように なりました。」 もう、なみだが とまらない！",
             "subtitleEn": "Haru says, My best memory is the school trip. My dream is to be a soccer player. And Riko says, Ms. Emma, thank you for everything. Because of you, I could speak English.",
             "gesture": "open_hands",
             "slide": {
@@ -19021,9 +19021,9 @@
           {
             "kind": "phonics",
             "lang": "mix",
-            "say": "And our sight words. Was, because. Read them all with me! Jumped, played, wanted, teacher, tallest, was, because. Your turn! ぜんぶ よめるかな？",
-            "subtitleJa": "そして サイトワード。was、because。いっしょに ぜんぶ よもう！ jumped、played、wanted、teacher、tallest、was、because。あなたの ばん！ ぜんぶ よめるかな？",
-            "subtitleEn": "And our sight words. Was, because. Read them all with me! Jumped, played, wanted, teacher, tallest, was, because. Your turn!",
+            "say": "And our sight words. Was, because. Say them all with me! Jumped, played, wanted, teacher, tallest, was, because. Your turn! ぜんぶ いえるかな？",
+            "subtitleJa": "そして サイトワード。was、because。いっしょに ぜんぶ いおう！ jumped、played、wanted、teacher、tallest、was、because。あなたの ばん！ ぜんぶ いえるかな？",
+            "subtitleEn": "And our sight words. Was, because. Say them all with me! Jumped, played, wanted, teacher, tallest, was, because. Your turn!",
             "gesture": "nod",
             "slide": {
               "title": "おと",
@@ -19078,7 +19078,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Repeat after me. My best memory is the school trip.",
-            "subtitleJa": "まねして いってね。「わたしの いちばんの おもいでは しゅうがくりょこうです。」",
+            "subtitleJa": "まねして いってね。「わたしの いちばんの おもいでは えんそくです。」",
             "subtitleEn": "Repeat after me. My best memory is the school trip.",
             "gesture": "nod",
             "slide": {
