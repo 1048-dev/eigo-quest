@@ -10,6 +10,13 @@ other reviewers. Your file is a text dump of 15 lessons (`.tmp/review/world-NNa.
   lessons 201-400 by 2nd graders (age 7-8).** The same grade 1-2 rules apply to both (no kanji, no reading/typing tasks).
   `school.grade` (小1/小2/小3/小4) only says which school-curriculum topic a lesson borrows; it is NOT the child's grade.
   So any child-facing text that says "this is 3rd-grade English" etc. is wrong for our child.
+- **Lessons 401-600 are taken by 3rd graders (age 8-9).** From L401 child-facing Japanese MAY use simple kanji taught in
+  Japanese grades 1-2 (e.g. 日・月・小・大・名前・先生・山・音), but harder kanji (e.g. 称・単数・港・都・王国 for this age) should
+  be kana. Grade 3-4 children can see letters and single short words, but still no sentence reading/writing tasks
+  ("Read this sentence", "Write it down", 音読 of sentences). Short listen-and-say is fine.
+- Many middle worlds were first written for older kids (topics like 中学校の入学式・部活・小6 はっぴょうかい). Our child at
+  L301-450 is in 2nd/3rd grade: child-facing words like 小6・ちゅうがっこう(as "we start junior high")・6ねんせい that assume
+  the child's own grade are wrong (objective). Talking ABOUT older kids (Riko's big brother joins a club) is fine.
 - Teacher: Ms. Emma (エマせんせい), warm, upbeat, calm. Cast: Haru (boy, ぼく), Riko (girl, わたし), Kiko (friend), Birimo (the mascot).
   American English only (US spelling/usage). Original content, no company or brand names.
 - Fields: `teacher.segments[i].say` = what Ms. Emma SAYS aloud (Japanese + English mixed; it is voiced by TTS).

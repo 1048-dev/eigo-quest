@@ -100,7 +100,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "ワールド12「えいごの王国」へ ようこそ！ここでは 1ねんの そうふくしゅうを するよ。きょうは I am ～. と You are ～. ちゅうがっこうの にゅうがくしきで じこしょうかいしよう！",
+      "teacherScript": "ワールド12「えいごのおうこく」へ ようこそ！ここでは 1ねんの そうふくしゅうを するよ。きょうは I am ～. と You are ～. ちゅうがっこうの にゅうがくしきで じこしょうかいしよう！",
       "conversation": {
         "scene": "An entrance ceremony at a junior high school in the Kingdom of English",
         "sceneJa": "えいごのおうこくの ちゅうがっこうの にゅうがくしき",
@@ -2648,7 +2648,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "まとめの 回！にゅうがくしきの じこしょうかい スピーチを しよう。I am ～. の あとに ともだちを He is ～. She is ～. で しょうかい！",
+      "teacherScript": "まとめの かい！にゅうがくしきの じこしょうかい スピーチを しよう。I am ～. の あとに ともだちを He is ～. She is ～. で しょうかい！",
       "conversation": {
         "scene": "Self-introduction time on the first day of junior high",
         "sceneJa": "ちゅうがっこう 1にちめの じこしょうかい タイム",
@@ -5805,7 +5805,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "まとめの 回！たいけんにゅうぶで わかった ことを しょうかいしよう。Do you like ～? Can you ～? I want to join ～. ぜんぶ つかうよ！",
+      "teacherScript": "まとめの かい！たいけんにゅうぶで わかった ことを しょうかいしよう。Do you like ～? Can you ～? I want to join ～. ぜんぶ つかうよ！",
       "conversation": {
         "scene": "Choosing a club after trial week",
         "sceneJa": "たいけん ウィークの あとで ぶかつを えらぶ",
@@ -6468,7 +6468,7 @@
           "emoji": "🚲"
         }
       ],
-      "teacherScript": "ちゅうがっこうの 1日を しらべよう！What time do you get up? I get up at six thirty. きょうから みじかい 文の 音読にも ちょうせんするよ。",
+      "teacherScript": "ちゅうがっこうの 1にちを しらべよう！What time do you get up? I get up at six thirty. きょうから みじかい ぶんの おんどくにも ちょうせんするよ。",
       "conversation": {
         "scene": "Learning about a junior high school day",
         "sceneJa": "ちゅうがっこうの 1にちを しらべる",
@@ -7748,7 +7748,7 @@
           "emoji": "📝"
         }
       ],
-      "teacherScript": "ちゅうがっこうの 1日を しょうかい。I have six classes a day. After school, ～. 音読は oo と ou！",
+      "teacherScript": "ちゅうがっこうの 1にちを しょうかい。I have six classes a day. After school, ～. おんどくは oo と ou！",
       "conversation": {
         "scene": "A day with junior high students",
         "sceneJa": "ちゅうがくせいと すごす 1にち",
@@ -7951,7 +7951,7 @@
           {
             "kind": "greet",
             "lang": "mix",
-            "say": "Hi, friends! Ding-dong, ding-dong! That's the school bell. Today we spend a whole day with junior high students. 1日 いっしょに すごそう！",
+            "say": "Hi, friends! Ding-dong, ding-dong! That's the school bell. Today we spend a whole day with junior high students. 1にち いっしょに すごそう！",
             "subtitleJa": "やあ、みんな！ キーン、コーン、カーン、コーン！ がっこうの チャイムだよ。きょうは ちゅうがくせいと まる 1にち すごすよ。1にち いっしょに すごそう！",
             "subtitleEn": "Hi, friends! Ding-dong, ding-dong! That's the school bell. Today we spend a whole day with junior high students.",
             "gesture": "wave",
@@ -8402,7 +8402,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Where do you practice? What time does it start? ぶかつの よていを たずねよう。音読は r の つく 母音！",
+      "teacherScript": "Where do you practice? What time does it start? ぶかつの よていを たずねよう。おんどくは r の つく ぼいん！",
       "conversation": {
         "scene": "Asking about club practice times",
         "sceneJa": "ぶかつの れんしゅう じかんを きく",
@@ -9044,7 +9044,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "まとめの 回！わたしの 1日を スピーチしよう。I get up at ～. After school, ～. I go to bed at ～. みじかい 文章を 音読してから はなそう！",
+      "teacherScript": "まとめの かい！わたしの 1にちを スピーチしよう。I get up at ～. After school, ～. I go to bed at ～. みじかい ぶんしょうを おんどくしてから はなそう！",
       "conversation": {
         "scene": "Sharing a day schedule speech",
         "sceneJa": "わたしの 1にち スピーチを はっぴょう",
@@ -9235,7 +9235,7 @@
           {
             "kind": "greet",
             "lang": "mix",
-            "say": "Welcome to speech day! Look, a little stage and a microphone. Is this on? きょうは わたしの 1日 スピーチ だよ。",
+            "say": "Welcome to speech day! Look, a little stage and a microphone. Is this on? きょうは わたしの 1にち スピーチ だよ。",
             "subtitleJa": "スピーチの ひへ ようこそ！ みて、ちいさな ステージと マイク。きこえる？ きょうは わたしの 1にち スピーチ だよ。",
             "subtitleEn": "Welcome to speech day! Look, a little stage and a microphone. Is this on?",
             "gesture": "wave",
@@ -9521,7 +9521,7 @@
           {
             "kind": "repeat",
             "lang": "mix",
-            "say": "Your turn! It's your speech. I get up at... After school, I... I go to bed at... じぶんの 1日で いってね。",
+            "say": "Your turn! It's your speech. I get up at... After school, I... I go to bed at... じぶんの 1にちで いってね。",
             "subtitleJa": "あなたの ばん！ あなたの スピーチだよ。I get up at… After school, I… I go to bed at…。じぶんの 1にちで いってね。",
             "subtitleEn": "Your turn! It's your speech. I get up at... After school, I... I go to bed at...",
             "gesture": "open_hands",
@@ -9685,7 +9685,7 @@
           "emoji": "👵"
         }
       ],
-      "teacherScript": "ワールド12 も のこり すこし。1ねんの できごとを ふりかえろう！Where did you go? I went to the sea. -ed の 音読も するよ。",
+      "teacherScript": "ワールド12 も のこり すこし。1ねんの できごとを ふりかえろう！Where did you go? I went to the sea. -ed の おんどくも するよ。",
       "conversation": {
         "scene": "Talking about the year's events: summer",
         "sceneJa": "1ねんの できごとトーク：なつ",
@@ -10335,7 +10335,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "きょうは I saw ～. 1ねんで みた すてきな ものを はなそう。c と g の やわらかい おとも 音読するよ。",
+      "teacherScript": "きょうは I saw ～. 1ねんで みた すてきな ものを はなそう。c と g の やわらかい おとも おんどくするよ。",
       "conversation": {
         "scene": "Talking about the year's events: the field trip",
         "sceneJa": "1ねんの できごとトーク：えんそく",
@@ -10978,7 +10978,7 @@
           "emoji": "😋"
         }
       ],
-      "teacherScript": "きょうは I ate ～. It was delicious. 1ねんで たべた おいしい ものを おもいだそう。おわりの y と -le も 音読！",
+      "teacherScript": "きょうは I ate ～. It was delicious. 1ねんで たべた おいしい ものを おもいだそう。おわりの y と -le も おんどく！",
       "conversation": {
         "scene": "Talking about the year's events: food memories",
         "sceneJa": "1ねんの できごとトーク：たべものの おもいで",
@@ -11610,7 +11610,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "How was ～? It was fun! 1ねんの ぎょうじの かんそうを いおう。aw・au・ew の 音読も するよ。",
+      "teacherScript": "How was ～? It was fun! 1ねんの ぎょうじの かんそうを いおう。aw・au・ew の おんどくも するよ。",
       "conversation": {
         "scene": "Talking about the year's events: school events",
         "sceneJa": "1ねんの できごとトーク：がっこうの ぎょうじ",
@@ -12240,7 +12240,7 @@
           "emoji": "⭐"
         }
       ],
-      "teacherScript": "まとめの 回！1ねんの できごとトーク。I went to ～. I saw ～. I ate ～. It was ～. 4つ つなげて はなそう！",
+      "teacherScript": "まとめの かい！1ねんの できごとトーク。I went to ～. I saw ～. I ate ～. It was ～. 4つ つなげて はなそう！",
       "conversation": {
         "scene": "A year-in-review talk show",
         "sceneJa": "1ねんの できごと トークショー",
@@ -15481,7 +15481,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "まとめの 回！インタビューの けっかを はっぴょうしよう。Who・What・When・Where・Why・How。さいごは Thank you for the interview.",
+      "teacherScript": "まとめの かい！インタビューの けっかを はっぴょうしよう。Who・What・When・Where・Why・How。さいごは Thank you for the interview.",
       "conversation": {
         "scene": "Reporting interview results",
         "sceneJa": "インタビューの けっかを はっぴょう",
@@ -18720,7 +18720,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Congratulations! 360レッスン さいごの 日！まずは スピード TPR。そのあと グランドフィナーレ・パーティーで 1ねんの スピーチ。Thank you for a wonderful year!",
+      "teacherScript": "Congratulations! 360レッスン さいごの ひ！まずは スピード TPR。そのあと グランドフィナーレ・パーティーで 1ねんの スピーチ。Thank you for a wonderful year!",
       "conversation": {
         "scene": "The Grand Finale party in the Kingdom of English",
         "sceneJa": "えいごのおうこくの グランドフィナーレ・パーティー",

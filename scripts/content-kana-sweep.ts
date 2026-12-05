@@ -1,6 +1,7 @@
 /**
  * FINAL 3: 子どもに みせる・声に する 文の 漢字を かなに する パッチを つくる（1・2年生の きまり）。
- *   npx tsx scripts/content-kana-sweep.ts <さいしょの ワールド> <さいごの ワールド> <でる patches.json>
+ *   npx tsx scripts/content-kana-sweep.ts <さいしょの ワールド> <さいごの ワールド> <でる patches.json> [さいごの レッスン番号]
+ * さいごの レッスン番号（ふつうは 400）より あとの レッスン（3年生 いこう。漢字 あり）は さわらない。
  * でた patches.json は scripts/content-review-apply.ts で 入れる（before → after が きろくに のこる）。
  * school.grade（小1 など、もともと みせて いる もの）は さわらない。のこった 漢字は 標準エラーに 出す（手で なおす）。
  */
@@ -31,6 +32,17 @@ export const KANA_MAP: [string, string][] = [
   ["の 日", "の ひ"],
   ["4つの 文", "4つの ぶん"],
   ["やる気", "やるき"],
+  ["ゆめの都", "ゆめのみやこ"],
+  ["えいごの王国", "えいごのおうこく"],
+  ["あさひの港町", "あさひのみなとまち"],
+  ["本当", "ほんとう"],
+  ["3人称単数", "3にんしょう たんすう"],
+  ["子音", "しいん"],
+  ["母音", "ぼいん"],
+  ["音読", "おんどく"],
+  ["文章", "ぶんしょう"],
+  ["文", "ぶん"],
+  ["まとめの 回", "まとめの かい"],
 ];
 
 /** ひづけの とくべつな よみ（5がつ 5にち → 5がつ いつか）。かなで 書くと 声も 字も ただしく なる */
@@ -51,7 +63,8 @@ const SKIP_PATHS = new Set(["school.grade"]);
 if (/content-kana-sweep/.test(process.argv[1] ?? "")) main();
 
 function main() {
-const [fromArg, toArg, outFile] = process.argv.slice(2);
+const [fromArg, toArg, outFile, maxArg] = process.argv.slice(2);
+const maxLesson = maxArg ? Number(maxArg) : 400;
 const from = Number(fromArg);
 const to = Number(toArg);
 if (!from || !to || !outFile) throw new Error("つかいかた: content-kana-sweep.ts 6 10 .tmp/patches.json");
@@ -74,7 +87,7 @@ function walk(v: unknown, p: string, L: number) {
 for (let w = from; w <= to; w++) {
   const file = path.join("content/curriculum/worlds", `world-${String(w).padStart(2, "0")}.json`);
   const data = JSON.parse(readFileSync(file, "utf8")) as { lessons: Record<string, unknown>[] };
-  for (const lesson of data.lessons) walk(lesson, "", lesson.lessonNo as number);
+  for (const lesson of data.lessons) if ((lesson.lessonNo as number) <= maxLesson) walk(lesson, "", lesson.lessonNo as number);
 }
 writeFileSync(outFile, `${JSON.stringify(patches, null, 1)}\n`);
 console.log(`パッチ ${patches.length}`);
