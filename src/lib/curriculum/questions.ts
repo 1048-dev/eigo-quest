@@ -179,7 +179,19 @@ export function endingQuestion(item: LearningItemDef, rng: () => number): Pick<Q
 export const MAGIC_E = ["a_e", "i_e", "o_e", "u_e", "e_e"] as const;
 const SHORT_VOWELS = ["a", "i", "o", "u", "e"] as const;
 /** 長い母音＝アルファベットの なまえの よみ */
-const LETTER_NAME: Record<string, string> = { a: "エイ", i: "アイ", o: "オウ", u: "ユー（ウー）", e: "イー" };
+const LETTER_NAME: Record<string, string> = { a: "エイ", i: "アイ", o: "オウ", u: "ユー", e: "イー" };
+
+/**
+ * マジック e の 解説の「〜で よむよ」。u_e は アメリカ英語で ことばに よって「ユー」（cute・cube・use）か「ウー」（rule・June・tune・flute）。
+ * ウーの ときに「なまえの ユー」と いわない（FINAL 3 W6 A+B）。
+ */
+export function magicEReading(word: string, v: string): string {
+  if (v !== "u") return `${v} を なまえの「${LETTER_NAME[v]}」で よむよ。`;
+  const m = word.toLowerCase().match(/([a-z]?)u[b-df-hj-np-tv-z]es?$/);
+  const before = m?.[1] ?? "";
+  // c・m・f・h・b・p・k・v の あと と、u で はじまる ことば（use）は「ユー」。r・l・j・t・d・n・s などの あとは「ウー」
+  return before === "" || "cmfhbpkv".includes(before) ? "u を なまえの「ユー」で よむよ。" : "u を ながい「ウー」で よむよ。";
+}
 
 /**
  * その回のフォーカスにマジック e（"a_e" など）があれば、母音の おとで問う（cake の答えを 最初の「c」にしない）。
@@ -201,9 +213,10 @@ export function magicEQuestion(item: LearningItemDef, rng: () => number): Pick<Q
   const rest = all.filter((x) => x !== answer && x !== pair);
   // その回の フォーカスに ある おとを 先に（ふりかえり回は a_e / i_e / o_e の 聞きわけに なる）
   const others = [...shuffle(rest.filter((x) => focus.includes(x)), rng), ...shuffle(rest.filter((x) => !focus.includes(x)), rng)].slice(0, 2);
-  return { promptJa: "きこえた ぼいん（a i u e o）の おとは どれ？", choices: shuffle([answer, pair, ...others], rng).map((x) => ({ id: x, label: x })), answer,
+  // こたえは a_e の ような つづりも ある ので「a i u e o の どれ」とは きかない（FINAL 3 W6 A+B）
+  return { promptJa: "きこえた ことばの まんなかの おとは どれ？", choices: shuffle([answer, pair, ...others], rng).map((x) => ({ id: x, label: x })), answer,
     explanationJa: magic
-      ? `${item.text} は「${answer}」。おわりの e は よまないで、${v} を なまえの「${LETTER_NAME[v]}」で よむよ。`
+      ? `${item.text} は「${answer}」。おわりの e は よまないで、${magicEReading(w, v)}`
       : `${item.text} は みじかい「${v}」の おと。おわりに e が ないね。` };
 }
 

@@ -214,7 +214,7 @@ export const WORLD_07: LessonRolePlay[] = [
       ["I like 〇〇.", "〇〇 が すき。", "Oh, nice!", "いいね！"],
     ]),
     T("Now you ask me!", "こんどは きみが きいてみて！", [
-      ["What subject do you like?", "どの きょうかが すき？", "I like science! I like sea animals!", "りかが すき！ うみの いきものが すき！"],
+      ["What subject do you like?", "どの きょうかが すき？", "I like math and English!", "さんすうと えいごが すき！"],
       ["What subject do you like, Kiko?", "キコ、どの きょうかが すき？", "I like art! I like drawing!", "ずこうが すき！ えを かくのが すき！"],
     ]),
     T("Do you like music?", "おんがくは すき？", [
@@ -342,7 +342,7 @@ export const WORLD_07: LessonRolePlay[] = [
     ]),
     T("Can he jump high?", "たかく とべる？", [
       ["Yes, he can!", "うん、できるよ！", "Wow! Up, up, up!", "わあ！ たかい たかい！"],
-      ["No, he can't. But he can dance.", "ううん。でも ダンスが できる。", "Dancing is cool, too!", "ダンスも かっこいいね！"],
+      ["No, he can't. But he can dance.", "ううん、とべない。でも ダンスが できる。", "Dancing is cool, too!", "ダンスも かっこいいね！"],
     ]),
     T("Look! Here's my picture! Ask me!", "みて！ わたしの しゃしんだよ！ きいてみて！", [
       ["Who is this?", "これは だれ？", "This is Haru. He can jump high!", "これは ハル。たかく とべるよ！"],
@@ -367,7 +367,7 @@ export const WORLD_07: LessonRolePlay[] = [
     ]),
     T("Back to your photo! Can she sing?", "きみの しゃしんに もどろう！ その ひとは うたえる？", [
       ["Yes, she can!", "うん、できるよ！", "Let's sing together someday!", "いつか いっしょに うたおう！"],
-      ["No, she can't. She can draw.", "ううん。えが かけるよ。", "Drawing is cool!", "えが かけるって すごい！"],
+      ["No, she can't. She can draw.", "ううん、うたえない。えが かけるよ。", "Drawing is cool!", "えが かけるって すごい！"],
     ]),
   ], ["Thank you for telling me!", "おしえて くれて ありがとう！"]),
 
@@ -490,7 +490,7 @@ export const WORLD_07: LessonRolePlay[] = [
     ]),
     T("It's a person in our town. Guess!", "まちに いる ひとだよ。あててね！", [
       ["Hint, please.", "ヒントを ちょうだい。", "She works at a zoo!", "どうぶつえんで はたらいているよ！"],
-      ["Is it a teacher?", "せんせい かな？", "No! Here's a hint. She works at a zoo!", "ちがうよ！ ヒント。どうぶつえんで はたらいているよ！"],
+      ["Is it a teacher?", "せんせい かな？", "Not a teacher! Here's a hint. She works at a zoo!", "ちがうよ！ ヒント。どうぶつえんで はたらいているよ！"],
     ]),
     T("She can feed the animals. What's her job?", "どうぶつに えさを あげるよ。なんの しごと？", [
       ["She is a zookeeper!", "しいくいんさんだ！", "That's right! One point!", "あたり！ 1てん！"],
@@ -521,7 +521,7 @@ export const WORLD_07: LessonRolePlay[] = [
     ]),
     T("Where does she work?", "どこで はたらいてる？", [
       ["She works at a school.", "がっこうで はたらいているよ。", "Right! Our school!", "そのとおり！ ぼくたちの がっこう！"],
-      ["At our school by the sea!", "うみの そばの わたしたちの がっこう！", "Yes! Great writing!", "そう！ じょうずに かけたね！"],
+      ["At our school by the sea!", "うみの そばの わたしたちの がっこう！", "Yes! I'll write that down!", "そう！ かいて おくね！"],
     ]),
     T("Now I ask you! What do you do?", "こんどは ぼくが きくね！ なんの おしごとを してるの？", [
       ["I'm a student.", "しょうがくせいだよ。", "Me too! Ha ha!", "ぼくも！ あはは！"],
@@ -536,7 +536,7 @@ export const WORLD_07: LessonRolePlay[] = [
     ]),
     T("Next, your birthday!", "つぎは たんじょうび！", [
       ["My birthday is April 1st.", "たんじょうびは 4がつ ついたち。", "April 1st! A spring birthday!", "4がつ ついたち！ はるの たんじょうびだね！"],
-      ["My birthday is 〇〇.", "たんじょうびは 〇〇 です。", "Good! Write it down!", "いいね！ かいて おこう！"],
+      ["My birthday is 〇〇.", "たんじょうびは 〇〇 です。", "Good! Put it in your speech!", "いいね！ スピーチに いれよう！"],
     ]),
     T("What can you do?", "なにが できる？", [
       ["I can swim.", "およげるよ。", "Cool! Put that in!", "すごい！ それを いれよう！"],
@@ -646,7 +646,7 @@ export const WORLD_07: LessonRolePlay[] = [
       ["My favorite subject is music.", "いちばん すきな きょうかは おんがく。", "Me too! I love music!", "わたしも！ おんがく だいすき！"],
       ["My favorite subject is 〇〇.", "いちばん すきな きょうかは 〇〇。", "Oh, nice!", "いいね！"],
     ]),
-    T("Now introduce a friend!", "こんどは ともだちを しょうかいして！", [
+    T("Now introduce someone!", "こんどは だれかを しょうかいして！", [
       ["This is my brother. He can swim fast.", "これは おとうと。はやく およげるよ。", "Wow! Like a fish!", "わあ！ さかなみたい！"],
       ["This is my sister. She can sing well.", "これは おねえちゃん。うたが じょうずだよ。", "Wow! Clap, clap!", "わあ！ パチ パチ！"],
     ]),

@@ -6,7 +6,8 @@ other reviewers. Your file is a text dump of 15 lessons (`.tmp/review/world-NNa.
 (made by code from the item data above it; its "解説" is the explanation a child sees after a wrong answer).
 
 ## The product
-- Japanese families, children 6-12. EVERY child starts at L1. **Lessons 1-200 are taken by 1st graders (age 6-7).**
+- Japanese families, children 6-12. EVERY child starts at L1. **Lessons 1-200 are taken by 1st graders (age 6-7);
+  lessons 201-400 by 2nd graders (age 7-8).** The same grade 1-2 rules apply to both (no kanji, no reading/typing tasks).
   `school.grade` (小1/小2/小3/小4) only says which school-curriculum topic a lesson borrows; it is NOT the child's grade.
   So any child-facing text that says "this is 3rd-grade English" etc. is wrong for our child.
 - Teacher: Ms. Emma (エマせんせい), warm, upbeat, calm. Cast: Haru (boy, ぼく), Riko (girl, わたし), Kiko (friend), Birimo (the mascot).

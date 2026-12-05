@@ -5418,9 +5418,9 @@
           {
             "kind": "check",
             "lang": "mix",
-            "say": "Quiz time! ふたつ つなげる ことばは どっち？ I want cookies and cream. Or I want cookies or cream?",
-            "subtitleJa": "クイズ！「クッキーと クリーム」と ふたつ つなげる ことばは どっち？ and？ or？",
-            "subtitleEn": "Quiz time! I want cookies and cream. / I want cookies or cream?",
+            "say": "Quiz time! クッキーも クリームも、りょうほう ほしい ときは どっち？ Cookies and cream? Or cookies or cream?",
+            "subtitleJa": "クイズ！ クッキーも クリームも、りょうほう ほしい ときは どっち？ and？ or？",
+            "subtitleEn": "Quiz time! Cookies and cream? / Cookies or cream?",
             "gesture": "think",
             "slide": {
               "title": "クイズ",
@@ -5502,7 +5502,7 @@
         {
           "en": "Ring the bell.",
           "ja": "ベルを ならして。",
-          "action": "チン！と ベルを おす まね",
+          "action": "ディン！と ベルを おす まね",
           "emoji": "🛎️"
         },
         {
@@ -5890,7 +5890,7 @@
           {
             "kind": "phonics",
             "lang": "mix",
-            "say": "How are you? I'm fine! この fine も i_e だよ。おわりの e は よまないでね。Bite, mile, side, fine. Your turn!",
+            "say": "How are you? I'm fine! この fine も マジック e の ことば だよ。おわりの e は よまないでね。Bite, mile, side, fine. Your turn!",
             "subtitleJa": "How are you? ― I'm fine! この fine も i_e。おわりの e は よまない。bite、mile、side、fine。あなたの ばん！",
             "subtitleEn": "How are you? I'm fine! Bite, mile, side, fine. Your turn!",
             "gesture": "point",
@@ -5909,8 +5909,8 @@
           {
             "kind": "tpr",
             "lang": "mix",
-            "say": "Let's move! Ring the bell. Pay with coins. チン！と ベルを おして。コインを 1まい、2まい、どうぞ。",
-            "subtitleJa": "からだで やってみよう！ ベルを ならして。チン！ コインで はらって。1まい、2まい。",
+            "say": "Let's move! Ring the bell. Pay with coins. ディン！と ベルを おして。コインを 1まい、2まい、どうぞ。",
+            "subtitleJa": "からだで やってみよう！ ベルを ならして。ディン！ コインで はらって。1まい、2まい。",
             "subtitleEn": "Let's move! Ring the bell. Pay with coins.",
             "gesture": "mime",
             "slide": {
@@ -6059,7 +6059,7 @@
           {
             "kind": "wrap",
             "lang": "mix",
-            "say": "The parfait shop was a big hit! You can order with \"I want\" and \"please.\" かずも つたえられたし、i_e の ふりかえりも ばっちり。このあと ビリモと おはなし してみてね。Bye-bye!",
+            "say": "The parfait shop was a big hit! You can order with \"I want\" and \"please.\" かずも つたえられたし、マジック e の ふりかえりも ばっちり。このあと ビリモと おはなし してみてね。Bye-bye!",
             "subtitleJa": "パフェやさん だいせいこう！ I want ～. と please で ちゅうもん できたね。かずも つたえられて、i_e の ふりかえりも ばっちり。このあと ビリモと おはなし してみてね。バイバイ！",
             "subtitleEn": "The parfait shop was a big hit! You can order with \"I want\" and \"please.\" Bye-bye!",
             "gesture": "clap",
@@ -6455,7 +6455,7 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Here's the point. This is the... は「ここは ～ だよ」。What's this room? は「なんの へや？」。こたえは It's the... And when someone knocks, say, Come in! はいって、だよ。",
+            "say": "Here's the point. This is the... は「ここは なになに だよ」。What's this room? は「なんの へや？」。こたえは It's the... And when someone knocks, say, Come in! はいって、だよ。",
             "subtitleJa": "ポイント。This is the ～. は「ここは ～ だよ」。What's this room? は「なんの へや？」。こたえは It's the ～. ノックされたら Come in!（はいって！）",
             "subtitleEn": "Here's the point. This is the... What's this room? It's the... And when someone knocks, say, Come in!",
             "gesture": "nod",
@@ -6720,7 +6720,7 @@
         },
         {
           "en": "Type on the computer.",
-          "ja": "コンピューターで うって。",
+          "ja": "キーボードを うって。",
           "action": "ゆびで カタカタ",
           "emoji": "💻"
         },
@@ -6799,7 +6799,7 @@
           {
             "speaker": "Birimo",
             "en": "The lunchroom, of course!",
-            "ja": "もちろん きゅうしょくしつ！"
+            "ja": "もちろん ランチルーム！"
           }
         ],
         "aiTask": {
@@ -6816,7 +6816,7 @@
             {
               "partner": {
                 "en": "Look! The school garden! This is my favorite place!",
-                "ja": "みて！ がっこうの はなだん！ ここが わたしの おきにいりの ばしょ！"
+                "ja": "みて！ がっこうの かだん！ ここが わたしの おきにいりの ばしょ！"
               },
               "answers": [
                 {
@@ -6845,10 +6845,10 @@
               "answers": [
                 {
                   "en": "This is my favorite place. It's the playground.",
-                  "ja": "ここが おきにいりの ばしょ。うんどうじょうだよ。",
+                  "ja": "ここが おきにいりの ばしょ。こうていだよ。",
                   "reply": {
                     "en": "The playground! So fun!",
-                    "ja": "うんどうじょう！ たのしいよね！"
+                    "ja": "こうてい！ たのしいよね！"
                   }
                 },
                 {
@@ -7048,7 +7048,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Haru runs ahead. This is my favorite place. The playground! I like soccer. キコちゃんが きくよ。Where is your favorite place, Birimo? The lunchroom, of course! やっぱり ビリモは たべもの だね！",
-            "subtitleJa": "ハルくん「ぼくの おきにいりは こうてい！ サッカーが すき。」 キコちゃん「ビリモの おきにいりの ばしょは どこ？」 ビリモ「もちろん きゅうしょくしつ！」 やっぱり ビリモは たべもの！",
+            "subtitleJa": "ハルくん「ぼくの おきにいりは こうてい！ サッカーが すき。」 キコちゃん「ビリモの おきにいりの ばしょは どこ？」 ビリモ「もちろん ランチルーム！」 やっぱり ビリモは たべもの！",
             "subtitleEn": "Haru runs ahead. This is my favorite place. The playground! I like soccer. Where is your favorite place, Birimo? The lunchroom, of course!",
             "gesture": "clap",
             "slide": {
@@ -7135,7 +7135,7 @@
             "kind": "tpr",
             "lang": "mix",
             "say": "Inside now. Type on the computer. ゆびで カタカタ。Look in the microscope. かたほうの めを とじて、のぞいてね。",
-            "subtitleJa": "こんどは なか。コンピューターで うって。ゆびで カタカタ。けんびきょうを のぞいて。かたほうの めを とじて のぞいてね。",
+            "subtitleJa": "こんどは なか。キーボードを うって。ゆびで カタカタ。けんびきょうを のぞいて。かたほうの めを とじて のぞいてね。",
             "subtitleEn": "Inside now. Type on the computer. Look in the microscope.",
             "gesture": "mime",
             "slide": {
@@ -7428,7 +7428,7 @@
             {
               "partner": {
                 "en": "Take me to the art room! Which way?",
-                "ja": "びじゅつしつに つれていって！ どっちに いくの？"
+                "ja": "ずこうしつに つれていって！ どっちに いくの？"
               },
               "answers": [
                 {
@@ -7500,12 +7500,12 @@
             {
               "partner": {
                 "en": "I see a door! Is this the art room?",
-                "ja": "ドアが みえる！ ここが びじゅつしつ？"
+                "ja": "ドアが みえる！ ここが ずこうしつ？"
               },
               "answers": [
                 {
                   "en": "Yes! Stop! This is the art room.",
-                  "ja": "うん！ ストップ！ ここが びじゅつしつ。",
+                  "ja": "うん！ ストップ！ ここが ずこうしつ。",
                   "reply": {
                     "en": "Yay! Thank you!",
                     "ja": "やった！ ありがとう！"
@@ -8267,7 +8267,7 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "ポイント！ Where is the... で「～は どこ？」と きけるよ。こたえは and で ふたつを つなげる。Go straight and turn left. まっすぐ いって、それから ひだり。さいごに わたしが ばんそうこうを はったよ。Are you OK, Birimo?",
+            "say": "ポイント！ Where is the... で「なになには どこ？」と きけるよ。こたえは and で ふたつを つなげる。Go straight and turn left. まっすぐ いって、それから ひだり。さいごに わたしが ばんそうこうを はったよ。Are you OK, Birimo?",
             "subtitleJa": "ポイント！ Where is the ～? で「～は どこ？」。こたえは and で ふたつを つなげる。Go straight and turn left.（まっすぐ いって、それから ひだり）。さいごに エマせんせい「だいじょうぶ、ビリモ？」",
             "subtitleEn": "Where is the...? Go straight and turn left. Are you OK, Birimo?",
             "gesture": "nod",
@@ -10252,8 +10252,8 @@
           {
             "kind": "repeat",
             "lang": "mix",
-            "say": "Your turn! けさは なにを たべた？ I eat... と I drink... で、じぶんの あさごはんを いってね。",
-            "subtitleJa": "あなたの ばん！ けさは なにを たべた？ I eat ～. と I drink ～. で じぶんの あさごはんを いってね。",
+            "say": "Your turn! あさごはんは いつも なにを たべる？ I eat... と I drink... で、じぶんの あさごはんを いってね。",
+            "subtitleJa": "あなたの ばん！ あさごはんは いつも なにを たべる？ I eat ～. と I drink ～. で じぶんの あさごはんを いってね。",
             "subtitleEn": "Your turn! I eat... I drink...",
             "gesture": "open_hands",
             "slide": {
@@ -10682,7 +10682,7 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "キコちゃんも くわわったよ。I walk to school with my friends. It's fun! わたしは しんごうで ひとこと。Look both ways at the crosswalk. みぎと ひだり、ちゃんと みてね。",
+            "say": "キコちゃんも くわわったよ。I walk to school with my friends. It's fun! わたしは おうだんほどうで ひとこと。Look both ways at the crosswalk. みぎと ひだり、ちゃんと みてね。",
             "subtitleJa": "キコちゃんも くわわったよ。「ともだちと あるいて がっこうへ いくの。たのしい！」 エマせんせい「おうだんほどうでは みぎと ひだりを みてね。」",
             "subtitleEn": "I walk to school with my friends. It's fun! Look both ways at the crosswalk.",
             "gesture": "nod",
@@ -11121,7 +11121,7 @@
                 },
                 {
                   "en": "Me too! I take a bath at eight.",
-                  "ja": "ぼくも！ 8じに おふろに はいる。",
+                  "ja": "わたしも！ 8じに おふろに はいる。",
                   "reply": {
                     "en": "Same time! Splash!",
                     "ja": "おなじ じかんだね！ バシャッ！"
@@ -11173,7 +11173,7 @@
           {
             "kind": "greet",
             "lang": "mix",
-            "say": "Good afternoon, everyone! Ding-dong. がっこうが おわったよ。ゆうがたの 城の とう から、オレンジいろの そらが みえるね。What do we do after school?",
+            "say": "Good afternoon, everyone! Ding-dong. がっこうが おわったよ。ゆうがたの しろの とうから、オレンジいろの そらが みえるね。What do we do after school?",
             "subtitleJa": "みんな、こんにちは！ キーン コーン。がっこうが おわったよ。ゆうがたの しろの とうから オレンジいろの そらが みえるね。ほうかごは なにを する？",
             "subtitleEn": "Good afternoon, everyone! Ding-dong. What do we do after school?",
             "gesture": "wave",
@@ -11950,9 +11950,9 @@
           {
             "kind": "phonics",
             "lang": "mix",
-            "say": "Cute. Tune. These. Eve. 4つ れんぞくで いけるかな？ Ready? Your turn! Read them all!",
-            "subtitleJa": "cute、tune、these、eve。4つ れんぞくで いけるかな？ じゅんびは いい？ あなたの ばん！ ぜんぶ よんでみて！",
-            "subtitleEn": "Cute. Tune. These. Eve. Ready? Your turn! Read them all!",
+            "say": "Cute. Tune. These. Eve. 4つ れんぞくで いけるかな？ Ready? Your turn! Say them all!",
+            "subtitleJa": "cute、tune、these、eve。4つ れんぞくで いけるかな？ じゅんびは いい？ あなたの ばん！ ぜんぶ いってみて！",
+            "subtitleEn": "Cute. Tune. These. Eve. Ready? Your turn! Say them all!",
             "gesture": "point",
             "slide": {
               "title": "おと",
@@ -12489,7 +12489,7 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "みんなの ようすを みてみよう。エマ先生が いうよ。Let's make sandwiches! First, wash your hands. ハルくん。First, I wash my hands. Then, I cut the bread. ハルくんは まず てを あらって、それから パンを きったよ。じゅんばん ばっちり！",
+            "say": "みんなの ようすを みてみよう。わたしが いうよ。Let's make sandwiches! First, wash your hands. ハルくん。First, I wash my hands. Then, I cut the bread. ハルくんは まず てを あらって、それから パンを きったよ。じゅんばん ばっちり！",
             "subtitleJa": "エマせんせい「サンドイッチを つくろう！ まず、てを あらってね。」 ハルくん「まず、てを あらう。それから、パンを きる。」",
             "subtitleEn": "Let's make sandwiches! First, wash your hands. / First, I wash my hands. Then, I cut the bread.",
             "gesture": "open_hands",
@@ -14143,7 +14143,7 @@
               },
               "answers": [
                 {
-                  "en": "First, it flies over the sea.",
+                  "en": "First, I fly over the sea.",
                   "ja": "まず、うみの うえを とぶ。",
                   "reply": {
                     "en": "Whoosh! Over the blue sea!",
@@ -14151,7 +14151,7 @@
                   }
                 },
                 {
-                  "en": "First, it flies over the town.",
+                  "en": "First, I fly over the town.",
                   "ja": "まず、まちの うえを とぶ。",
                   "reply": {
                     "en": "Whoosh! Look at the houses!",
@@ -14167,7 +14167,7 @@
               },
               "answers": [
                 {
-                  "en": "Then, it makes rain.",
+                  "en": "Then, I make rain.",
                   "ja": "それから、あめを ふらせる。",
                   "reply": {
                     "en": "Drip, drop! Rain!",
@@ -14175,7 +14175,7 @@
                   }
                 },
                 {
-                  "en": "Then, it makes a rainbow.",
+                  "en": "Then, I make a rainbow.",
                   "ja": "それから、にじを つくる。",
                   "reply": {
                     "en": "A rainbow! So pretty!",
@@ -14780,7 +14780,7 @@
               },
               "answers": [
                 {
-                  "en": "First, it plays tag.",
+                  "en": "First, I play tag.",
                   "ja": "まず、おにごっこを する。",
                   "reply": {
                     "en": "Tag! You're it!",
@@ -14788,7 +14788,7 @@
                   }
                 },
                 {
-                  "en": "First, it sings a song.",
+                  "en": "First, I sing a song.",
                   "ja": "まず、うたを うたう。",
                   "reply": {
                     "en": "La, la, la! A song!",
@@ -14804,7 +14804,7 @@
               },
               "answers": [
                 {
-                  "en": "Then, it takes a nap. The end!",
+                  "en": "Then, I take a nap. The end!",
                   "ja": "それから、おひるねする。おしまい！",
                   "reply": {
                     "en": "What a cute story! Clap, clap!",
@@ -14812,7 +14812,7 @@
                   }
                 },
                 {
-                  "en": "Then, it runs home. The end!",
+                  "en": "Then, I run home. The end!",
                   "ja": "それから、いえに はしって かえる。おしまい！",
                   "reply": {
                     "en": "Home again! I love your story!",
@@ -14856,8 +14856,8 @@
           {
             "kind": "goal",
             "lang": "mix",
-            "say": "Today's goal. Once upon a time. First, then. The end. これまでの ことばを ぜんぶ つかって、じぶんの おはなしを さいごまで よめるように なろう。",
-            "subtitleJa": "きょうの ゴール：Once upon a time. で はじめて、First・Then で つないで、The end. で おしまい。じぶんの おはなしを さいごまで よもう。",
+            "say": "Today's goal. Once upon a time. First, then. The end. これまでの ことばを ぜんぶ つかって、じぶんの おはなしを さいごまで いえるように なろう。",
+            "subtitleJa": "きょうの ゴール：Once upon a time. で はじめて、First・Then で つないで、The end. で おしまい。じぶんの おはなしを さいごまで はなそう。",
             "subtitleEn": "Today's goal. Once upon a time. First, then. The end.",
             "gesture": "point",
             "slide": {
@@ -15295,15 +15295,15 @@
           "emoji": "🎨"
         }
       ],
-      "teacherScript": "小4まとめの はじまり！ おきにいりの ばしょ スピーチを つくろう。「This is the music room. I like singing. This is my favorite place.」 さいごは「Thank you for listening.」",
+      "teacherScript": "ワールド6の まとめの はじまり！ おきにいりの ばしょ スピーチを つくろう。「This is the music room. I like singing. This is my favorite place.」 さいごは「Thank you for listening.」",
       "conversation": {
         "scene": "Writing speeches in the castle classroom",
         "sceneJa": "しろの きょうしつで スピーチづくり",
         "lines": [
           {
             "speaker": "Ms. Emma",
-            "en": "Let's write a speech about your favorite place.",
-            "ja": "おきにいりの ばしょの スピーチを かこう。"
+            "en": "Let's make a speech about your favorite place.",
+            "ja": "おきにいりの ばしょの スピーチを つくろう。"
           },
           {
             "speaker": "Riko",
@@ -15323,7 +15323,7 @@
           {
             "speaker": "Birimo",
             "en": "This is the lunchroom. I like eating! Thank you for listening.",
-            "ja": "ここは きゅうしょくしつ。たべるのが すき！きいてくれて ありがとう。"
+            "ja": "ここは ランチルーム。たべるのが すき！きいてくれて ありがとう。"
           }
         ],
         "aiTask": {
@@ -15354,10 +15354,10 @@
                 },
                 {
                   "en": "This is the art room.",
-                  "ja": "ここは びじゅつしつ。",
+                  "ja": "ここは ずこうしつ。",
                   "reply": {
                     "en": "The art room! So colorful!",
-                    "ja": "びじゅつしつ！ カラフルだね！"
+                    "ja": "ずこうしつ！ カラフルだね！"
                   }
                 },
                 {
@@ -15429,7 +15429,7 @@
             {
               "partner": {
                 "en": "Listen to my speech! This is the lunchroom. I like eating!",
-                "ja": "ぼくの スピーチを きいて！ ここは しょくどう。たべるのが すき！"
+                "ja": "ぼくの スピーチを きいて！ ここは ランチルーム。たべるのが すき！"
               },
               "answers": [
                 {
@@ -15470,8 +15470,8 @@
           {
             "kind": "greet",
             "lang": "mix",
-            "say": "Good morning, speakers! Here's a microphone. マイクを どうぞ。きょうから 小4の まとめ。おきにいりの ばしょの スピーチを つくるよ。Let's go!",
-            "subtitleJa": "おはよう、スピーカーの みなさん！ マイクを どうぞ。きょうから 4ねんせいの まとめ。おきにいりの ばしょの スピーチを つくるよ。いこう！",
+            "say": "Good morning, speakers! Here's a microphone. マイクを どうぞ。きょうから ワールド6の まとめ。おきにいりの ばしょの スピーチを つくるよ。Let's go!",
+            "subtitleJa": "おはよう、スピーカーの みなさん！ マイクを どうぞ。きょうから ワールド6の まとめ。おきにいりの ばしょの スピーチを つくるよ。いこう！",
             "subtitleEn": "Good morning, speakers! Here's a microphone. Let's go!",
             "gesture": "wave",
             "slide": {
@@ -15564,9 +15564,9 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "エマ先生から おだい。Let's write a speech about your favorite place. トップバッターは リコちゃん。This is the music room. I like singing. This is my favorite place. ばっちり！",
-            "subtitleJa": "エマせんせい「おきにいりの ばしょの スピーチを かこう。」 リコちゃん「ここは おんがくしつ。うたうのが すき。ここが わたしの おきにいりの ばしょ。」",
-            "subtitleEn": "Let's write a speech about your favorite place. / This is the music room. I like singing. This is my favorite place.",
+            "say": "エマ先生から おだい。Let's make a speech about your favorite place. トップバッターは リコちゃん。This is the music room. I like singing. This is my favorite place. ばっちり！",
+            "subtitleJa": "エマせんせい「おきにいりの ばしょの スピーチを つくろう。」 リコちゃん「ここは おんがくしつ。うたうのが すき。ここが わたしの おきにいりの ばしょ。」",
+            "subtitleEn": "Let's make a speech about your favorite place. / This is the music room. I like singing. This is my favorite place.",
             "gesture": "open_hands",
             "slide": {
               "title": "かいわ",
@@ -16004,7 +16004,7 @@
                 },
                 {
                   "en": "Then, I play on the playground.",
-                  "ja": "それから、うんどうじょうで あそぶ。",
+                  "ja": "それから、こうていで あそぶ。",
                   "reply": {
                     "en": "Fun! Let's play tag!",
                     "ja": "たのしい！ おにごっこ しよう！"
@@ -16190,7 +16190,7 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "キコちゃん。I play on the playground. Let's play chase! ビリモ。I like lunchtime. White rice and miso soup! さいごに エマ先生。What a fun school day!",
+            "say": "キコちゃん。I play on the playground. Let's play chase! ビリモ。I like lunchtime. White rice and miso soup! さいごに わたし。What a fun school day!",
             "subtitleJa": "キコちゃん「わたしは こうていで あそぶ。おいかけっこ しよう！」 ビリモ「ぼくは きゅうしょくの じかんが すき。しろい ごはんと みそしる！」 エマせんせい「たのしい がっこうの 1にちだね！」",
             "subtitleEn": "I play on the playground. Let's play chase! / I like lunchtime. White rice and miso soup! / What a fun school day!",
             "gesture": "open_hands",
@@ -16207,7 +16207,7 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Here's the point. I go to the のあとに ばしょ。after lunch を つけると「ひるごはんの あと」。First と Then で つなげれば、1日の ながれが よく わかるね。",
+            "say": "Here's the point. I go to the... の あとに ばしょ。after lunch を つけると「ひるごはんの あと」。First と Then で つなげれば、1日の ながれが よく わかるね。",
             "subtitleJa": "ポイント：I go to the ～. の あとに ばしょ。after lunch で「ひるごはんの あと」。First と Then で つなぐと 1にちの ながれが わかる。",
             "subtitleEn": "Here's the point. I go to the... after lunch. First... Then...",
             "gesture": "point",
@@ -17047,7 +17047,7 @@
       "titleJa": "いっしょに れんしゅう！",
       "school": {
         "grade": "小4",
-        "topic": "まとめ：4ねんせい はっぴょうかいの れんしゅう",
+        "topic": "まとめ：はっぴょうかいの れんしゅう",
         "grammar": "Let's practice together. / You can do it! / Speak slowly.",
         "expressions": [
           {
@@ -17140,7 +17140,7 @@
           "emoji": "👥"
         }
       ],
-      "teacherScript": "あしたは 小4 はっぴょうかい！ きょうは れんしゅう。「Let's practice together.」「Speak slowly and clearly.」 ともだちには「You can do it!」と おうえんしよう。",
+      "teacherScript": "つぎは ワールド6 はっぴょうかい！ きょうは れんしゅう。「Let's practice together.」「Speak slowly and clearly.」 ともだちには「You can do it!」と おうえんしよう。",
       "conversation": {
         "scene": "Rehearsal on the castle stage",
         "sceneJa": "しろの ステージで リハーサル",
@@ -17222,7 +17222,7 @@
                   "ja": "いいよ！ きいてるよ。",
                   "reply": {
                     "en": "This is the art room. I like drawing!",
-                    "ja": "ここは びじゅつしつ。えを かくのが すき！"
+                    "ja": "ここは ずこうしつ。えを かくのが すき！"
                   }
                 },
                 {
@@ -17303,8 +17303,8 @@
           {
             "kind": "greet",
             "lang": "mix",
-            "say": "Hello, stars! Welcome to the castle stage. おしろの ステージに きたよ。あしたは いよいよ 小4の はっぴょうかい。きょうは リハーサル！ Are you excited?",
-            "subtitleJa": "こんにちは、スターの みなさん！ おしろの ステージへ ようこそ。あしたは いよいよ 4ねんせいの はっぴょうかい。きょうは リハーサル！ わくわく してる？",
+            "say": "Hello, stars! Welcome to the castle stage. おしろの ステージに きたよ。つぎは いよいよ ワールド6の はっぴょうかい。きょうは リハーサル！ Are you excited?",
+            "subtitleJa": "こんにちは、スターの みなさん！ おしろの ステージへ ようこそ。つぎは いよいよ ワールド6の はっぴょうかい。きょうは リハーサル！ わくわく してる？",
             "subtitleEn": "Hello, stars! Welcome to the castle stage. Are you excited?",
             "gesture": "wave",
             "slide": {
@@ -17661,7 +17661,7 @@
       "titleJa": "ワールド6 そうふくしゅう",
       "school": {
         "grade": "小4",
-        "topic": "まとめ：4ねんせい はっぴょうかい（ワールド6 ぜんぶ）",
+        "topic": "まとめ：はっぴょうかい（ワールド6 ぜんぶ）",
         "grammar": "What's this letter? / What do you want? I want ～. / This is my favorite place. / Go straight. / I wake up. / First, ～. Then, ～.",
         "expressions": [
           {
@@ -17760,10 +17760,10 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Congratulations! ワールド6 さいごの レッスン！まずは スピード TPR。そのあと 小4 はっぴょうかい。おきにいりの ばしょ、みちあんない、ほしい もの、わたしの 1日、ぜんぶ つかおう！あしたは ボスせんだよ。",
+      "teacherScript": "Congratulations! ワールド6 さいごの レッスン！まずは スピード TPR。そのあと ワールド6 はっぴょうかい。おきにいりの ばしょ、みちあんない、ほしい もの、わたしの 1日、ぜんぶ つかおう！つぎは ボスせんだよ。",
       "conversation": {
-        "scene": "The fourth-grade show in the great hall of the Castle of Learning",
-        "sceneJa": "まなびのしろの おおひろまで 4ねんせい はっぴょうかい",
+        "scene": "The World 6 show in the great hall of the Castle of Learning",
+        "sceneJa": "まなびのしろの おおひろまで ワールド6 はっぴょうかい",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -17927,8 +17927,8 @@
           {
             "kind": "greet",
             "lang": "mix",
-            "say": "Welcome, everyone! It's showtime! まなびの城の 大ひろまへ ようこそ。ワールド6 さいごの レッスンは、小4の はっぴょうかい だよ！",
-            "subtitleJa": "みなさん ようこそ！ はっぴょうかいの はじまり！ まなびのしろの おおひろまへ ようこそ。ワールド6 さいごの レッスンは 4ねんせいの はっぴょうかい！",
+            "say": "Welcome, everyone! It's showtime! まなびの しろの おおひろまへ ようこそ。ワールド6 さいごの レッスンは、みんなの はっぴょうかい だよ！",
+            "subtitleJa": "みなさん ようこそ！ はっぴょうかいの はじまり！ まなびのしろの おおひろまへ ようこそ。ワールド6 さいごの レッスンは みんなの はっぴょうかい！",
             "subtitleEn": "Welcome, everyone! It's showtime!",
             "gesture": "wave",
             "slide": {
@@ -18037,7 +18037,7 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "キコちゃんは わたしの 1日。First, I wake up. Then, I eat breakfast. I go to school! さいごは ビリモ。What do you want? I want a parfait! Great job, everyone! やっぱり あまい もので おわったね。",
+            "say": "キコちゃんは「わたしの 1にち」。First, I wake up. Then, I eat breakfast. I go to school! さいごは ビリモ。What do you want? I want a parfait! Great job, everyone! やっぱり あまい もので おわったね。",
             "subtitleJa": "キコちゃん「まず、おきる。それから、あさごはん。がっこうへ いく！」 ビリモ「なにが ほしい？ ぼくは パフェ！ みんな よく できました！」",
             "subtitleEn": "First, I wake up. Then, I eat breakfast. I go to school! / What do you want? I want a parfait! Great job, everyone!",
             "gesture": "open_hands",

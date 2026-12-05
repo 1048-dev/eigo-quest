@@ -100,7 +100,7 @@
           "emoji": "🏝️"
         }
       ],
-      "teacherScript": "ワールド7「ひかりの島」へ ようこそ！ここからは 小5の テーマ。まずは じこしょうかい。「My name is ～.」で なまえを いおう。あいてには「Nice to meet you.」",
+      "teacherScript": "ワールド7「ひかりの島」へ ようこそ！ここからは あたらしい テーマ。まずは じこしょうかい。「My name is ～.」で なまえを いおう。あいてには「Nice to meet you.」",
       "conversation": {
         "scene": "The first day in a new class on the Island of Light",
         "sceneJa": "ひかりのしまの あたらしい クラスの はじめての ひ",
@@ -953,9 +953,9 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Riko is writing the cards. What's your name? Birimo says, My name is Birimo. Riko holds her pen. How do you spell it? つづりが わからないと かけないね。",
+            "say": "Riko is writing the cards. She asks, What's your name? Birimo says, My name is Birimo. Riko holds her pen. How do you spell it? つづりが わからないと かけないね。",
             "subtitleJa": "リコちゃんが カードを かいているよ。「なまえは なに？」 ビリモ「ぼくは ビリモ。」 リコちゃんは ペンを もって「どう つづるの？」 つづりが わからないと かけないね。",
-            "subtitleEn": "Riko is writing the cards. What's your name? Birimo says, My name is Birimo. Riko holds her pen. How do you spell it?",
+            "subtitleEn": "Riko is writing the cards. She asks, What's your name? Birimo says, My name is Birimo. Riko holds her pen. How do you spell it?",
             "gesture": "open_hands",
             "slide": {
               "title": "かいわ",
@@ -3776,8 +3776,8 @@
           },
           {
             "speaker": "Kiko",
-            "en": "Wow! Happy birthday, everyone!",
-            "ja": "わあ！みんな おめでとう！"
+            "en": "Wow! Birthdays are fun!",
+            "ja": "わあ！たんじょうびって たのしいね！"
           }
         ],
         "aiTask": {
@@ -4026,9 +4026,9 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Birimo stands tall. My birthday is February 29th! It's a special day. Kiko claps. Wow! Happy birthday, everyone! 2がつ 29にちは 4ねんに 1かい だけ！",
-            "subtitleJa": "ビリモが むねを はる。「ぼくは 2がつ 29にち！とくべつな ひなんだ。」 キコちゃんが はくしゅ。「わあ！みんな おめでとう！」 2がつ 29にちは 4ねんに 1かい だけ！",
-            "subtitleEn": "Birimo stands tall. My birthday is February 29th! It's a special day. Kiko claps. Wow! Happy birthday, everyone!",
+            "say": "Birimo stands tall. My birthday is February 29th! It's a special day. Kiko claps. Wow! Birthdays are fun! 2がつ 29にちは 4ねんに 1かい だけ！",
+            "subtitleJa": "ビリモが むねを はる。「ぼくは 2がつ 29にち！とくべつな ひなんだ。」 キコちゃんが はくしゅ。「わあ！たんじょうびって たのしいね！」 2がつ 29にちは 4ねんに 1かい だけ！",
+            "subtitleEn": "Birimo stands tall. My birthday is February 29th! It's a special day. Kiko claps. Wow! Birthdays are fun!",
             "gesture": "clap",
             "slide": {
               "title": "かいわ",
@@ -4358,7 +4358,7 @@
           "emoji": "🥉"
         }
       ],
-      "teacherScript": "ひづけの いいかた！ 1日は first、2日は second、3日は third。4日からは fourth、fifth のように th が つくよ。",
+      "teacherScript": "ひづけの いいかた！ ついたちは first、ふつかは second、みっかは third。よっかからは fourth、fifth のように th が つくよ。",
       "conversation": {
         "scene": "Racing to line up by birthday in the island park",
         "sceneJa": "しまの こうえんで たんじょうびじゅんに ならぶ ゲーム",
@@ -4645,9 +4645,9 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Here's the trick. First, second, and third are special words. From four, just add th. Fourth, fifth. 4からは th を つけるよ。",
-            "subtitleJa": "コツ：first、second、third は とくべつな ことば。4からは th を つけるだけ。fourth、fifth。4からは th を つけるよ。",
-            "subtitleEn": "Here's the trick. First, second, and third are special words. From four, just add th. Fourth, fifth.",
+            "say": "Here's the trick. First, second, and third are special words. From four, they end in th. Fourth, fifth. 4からは おわりが th に なるよ。",
+            "subtitleJa": "コツ：first、second、third は とくべつな ことば。4からは おわりが th に なるよ。fourth、fifth。",
+            "subtitleEn": "Here's the trick. First, second, and third are special words. From four, they end in th. Fourth, fifth.",
             "gesture": "nod",
             "slide": {
               "title": "つかいかた",
@@ -6269,8 +6269,8 @@
                   "en": "What subject do you like?",
                   "ja": "どの きょうかが すき？",
                   "reply": {
-                    "en": "I like science! I like sea animals!",
-                    "ja": "りかが すき！ うみの いきものが すき！"
+                    "en": "I like math and English!",
+                    "ja": "さんすうと えいごが すき！"
                   }
                 },
                 {
@@ -9522,7 +9522,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Here's the point. Can you swim? Yes, I can. No, I can't. That's OK! Then say what you can do. できない ことが あっても だいじょうぶ。",
-            "subtitleJa": "ポイント。Can you ＋ うごき？ こたえは Yes, I can. か No, I can't. No, I can't. でも だいじょうぶ！ そのあと できる ことを いおう。できない ことが あっても だいじょうぶ。",
+            "subtitleJa": "ポイント。Can you ＋ うごき？ こたえは Yes, I can. か No, I can't. そのあと できる ことを いおう。できない ことが あっても だいじょうぶ。",
             "subtitleEn": "Here's the point. Can you swim? Yes, I can. No, I can't. That's OK! Then say what you can do.",
             "gesture": "nod",
             "slide": {
@@ -9955,7 +9955,7 @@
                 },
                 {
                   "en": "No, he can't. But he can dance.",
-                  "ja": "ううん。でも ダンスが できる。",
+                  "ja": "ううん、とべない。でも ダンスが できる。",
                   "reply": {
                     "en": "Dancing is cool, too!",
                     "ja": "ダンスも かっこいいね！"
@@ -10259,9 +10259,9 @@
           {
             "kind": "repeat",
             "lang": "en",
-            "say": "No, he can't. But he can jump high.",
-            "subtitleJa": "「ううん、およげない。でも たかく とべるよ。」",
-            "subtitleEn": "No, he can't. But he can jump high.",
+            "say": "He can't swim. But he can jump high.",
+            "subtitleJa": "「かれは およげない。でも たかく とべるよ。」",
+            "subtitleEn": "He can't swim. But he can jump high.",
             "gesture": "nod",
             "slide": {
               "title": "いってみよう",
@@ -10583,7 +10583,7 @@
                 },
                 {
                   "en": "No, she can't. She can draw.",
-                  "ja": "ううん。えが かけるよ。",
+                  "ja": "ううん、うたえない。えが かけるよ。",
                   "reply": {
                     "en": "Drawing is cool!",
                     "ja": "えが かけるって すごい！"
@@ -12581,9 +12581,9 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Who is she? Riko says, She is a doctor. She is kind. やさしい おいしゃさん。Then Birimo says, And she is a teacher! Hello, Ms. Emma! That's me!",
-            "subtitleJa": "「あの ひとは？」リコちゃん「おいしゃさん。やさしいよ。」ビリモ「そして かのじょは せんせい！ こんにちは、エマせんせい！」わたしだ！",
-            "subtitleEn": "Who is she? Riko says, She is a doctor. She is kind. Then Birimo says, And she is a teacher! Hello, Ms. Emma! That's me!",
+            "say": "Kiko asks, Who is she? Riko says, She is a doctor. She is kind. やさしい おいしゃさん。Then Birimo says, And she is a teacher! Hello, Ms. Emma! That's me!",
+            "subtitleJa": "キコちゃん「あの ひとは？」リコちゃん「おいしゃさん。やさしいよ。」ビリモ「そして かのじょは せんせい！ こんにちは、エマせんせい！」わたしだ！",
+            "subtitleEn": "Kiko asks, Who is she? Riko says, She is a doctor. She is kind. Then Birimo says, And she is a teacher! Hello, Ms. Emma! That's me!",
             "gesture": "open_hands",
             "slide": {
               "title": "かいわ",
@@ -12631,7 +12631,7 @@
           {
             "kind": "phonics",
             "lang": "mix",
-            "say": "Let's blend. Sn, ow, snow. Gr, ow, grow. Sl, ow, slow. Sh, ow, show. Your turn! あなたの ばん！ ゆっくり つなげてね。",
+            "say": "Let's blend. Sn, oh, snow. Gr, oh, grow. Sl, oh, slow. Sh, oh, show. Your turn! あなたの ばん！ ゆっくり つなげてね。",
             "subtitleJa": "つなげて よもう。sn-ow で snow、gr-ow で grow、sl-ow で slow、sh-ow で show。あなたの ばん！ ゆっくり つなげてね。",
             "subtitleEn": "Let's blend. Sn, ow, snow. Gr, ow, grow. Sl, ow, slow. Sh, ow, show. Your turn!",
             "gesture": "point",
@@ -13256,7 +13256,7 @@
           {
             "kind": "phonics",
             "lang": "mix",
-            "say": "L, ow, low. R, ow, row. Bl, ow, blow. Gl, ow, glow. Now you! あなたの ばん！ くちを まるく してね。",
+            "say": "L, oh, low. R, oh, row. Bl, oh, blow. Gl, oh, glow. Now you! あなたの ばん！ くちを まるく してね。",
             "subtitleJa": "l-ow で low、r-ow で row、bl-ow で blow、gl-ow で glow。あなたの ばん！ くちを まるく してね。",
             "subtitleEn": "L, ow, low. R, ow, row. Bl, ow, blow. Gl, ow, glow. Now you!",
             "gesture": "point",
@@ -13856,7 +13856,7 @@
           {
             "kind": "phonics",
             "lang": "mix",
-            "say": "Sound time! Today we have long words. 2つに わけて よもう。Win, dow. Window. The end says oh. おわりの ow は「オウ」。",
+            "say": "Sound time! Today we have long words. 2つに わけて よもう。Win, doe. Window. The end says oh. おわりの ow は「オウ」。",
             "subtitleJa": "おとの じかん！ きょうは ながい ことば。2つに わけて よもう。win-dow で window。おわりの ow は「オウ」。",
             "subtitleEn": "Sound time! Today we have long words. Win, dow. Window. The end says oh.",
             "gesture": "point",
@@ -13874,7 +13874,7 @@
           {
             "kind": "phonics",
             "lang": "mix",
-            "say": "Yel, low, yellow. Pil, low, pillow. Sha, dow, shadow. Your turn! Window, yellow, pillow, shadow! あなたの ばん！",
+            "say": "Yel, low, yellow. Pil, low, pillow. Sha, doe, shadow. Your turn! Window, yellow, pillow, shadow! あなたの ばん！",
             "subtitleJa": "yel-low で yellow、pil-low で pillow、sha-dow で shadow。あなたの ばん！ window、yellow、pillow、shadow！",
             "subtitleEn": "Yel, low, yellow. Pil, low, pillow. Sha, dow, shadow. Your turn! Window, yellow, pillow, shadow!",
             "gesture": "point",
@@ -14241,7 +14241,7 @@
                   "en": "Is it a teacher?",
                   "ja": "せんせい かな？",
                   "reply": {
-                    "en": "No! Here's a hint. She works at a zoo!",
+                    "en": "Not a teacher! Here's a hint. She works at a zoo!",
                     "ja": "ちがうよ！ ヒント。どうぶつえんで はたらいているよ！"
                   }
                 }
@@ -14449,9 +14449,9 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "She works at a zoo. She can feed the animals. Kiko shouts, She is a zookeeper! That's right! Next one. He works at a police station. つぎの こたえ、わかるかな？",
-            "subtitleJa": "「どうぶつえんで はたらいているよ。どうぶつに えさを あげられる。」キコちゃん「しいくいんさんだ！」「せいかい！ つぎ。かれは けいさつしょで はたらいているよ。」つぎの こたえ、わかるかな？",
-            "subtitleEn": "She works at a zoo. She can feed the animals. Kiko shouts, She is a zookeeper! That's right! Next one. He works at a police station.",
+            "say": "Birimo says, She works at a zoo. She can feed the animals. Kiko shouts, She is a zookeeper! Birimo says, That's right! Next one. He works at a police station. つぎの こたえ、わかるかな？",
+            "subtitleJa": "ビリモ「どうぶつえんで はたらいているよ。どうぶつに えさを あげられる。」キコちゃん「しいくいんさんだ！」ビリモ「せいかい！ つぎ。かれは けいさつしょで はたらいているよ。」つぎの こたえ、わかるかな？",
+            "subtitleEn": "Birimo says, She works at a zoo. She can feed the animals. Kiko shouts, She is a zookeeper! Birimo says, That's right! Next one. He works at a police station.",
             "gesture": "open_hands",
             "slide": {
               "title": "かいわ",
@@ -14483,7 +14483,7 @@
           {
             "kind": "phonics",
             "lang": "mix",
-            "say": "Sound time! O, W says oh again. ow は「オウ」。B, ow, l. Bowl!",
+            "say": "Sound time! O, W says oh again. ow は「オウ」。B, oh, l. Bowl!",
             "subtitleJa": "おとの じかん！ ow は また「オウ」。b-ow-l で bowl！",
             "subtitleEn": "Sound time! O, W says oh again. B, ow, l. Bowl!",
             "gesture": "mime",
@@ -14501,7 +14501,7 @@
           {
             "kind": "phonics",
             "lang": "mix",
-            "say": "Gr, ow, n, grown. Th, r, ow, throw. Be, low, below. Your turn! Bowl, grown, throw, below! あなたの ばん！",
+            "say": "Gr, oh, n, grown. Th, r, oh, throw. Be, low, below. Your turn! Bowl, grown, throw, below! あなたの ばん！",
             "subtitleJa": "gr-ow-n で grown、th-r-ow で throw、be-low で below。あなたの ばん！",
             "subtitleEn": "Gr, ow, n, grown. Th, r, ow, throw. Be, low, below. Your turn! Bowl, grown, throw, below!",
             "gesture": "point",
@@ -14925,8 +14925,8 @@
                   "en": "At our school by the sea!",
                   "ja": "うみの そばの わたしたちの がっこう！",
                   "reply": {
-                    "en": "Yes! Great writing!",
-                    "ja": "そう！ じょうずに かけたね！"
+                    "en": "Yes! I'll write that down!",
+                    "ja": "そう！ かいて おくね！"
                   }
                 }
               ]
@@ -15423,7 +15423,7 @@
           "emoji": "🎹"
         }
       ],
-      "teacherScript": "小5前半の まとめが はじまるよ！ じこしょうかい スピーチを つくろう。なまえ → たんじょうび → すきな もの → できる こと。",
+      "teacherScript": "ワールド7の まとめが はじまるよ！ じこしょうかい スピーチを つくろう。なまえ → たんじょうび → すきな もの → できる こと。",
       "conversation": {
         "scene": "Writing self-introduction speeches in class",
         "sceneJa": "きょうしつで じこしょうかい スピーチづくり",
@@ -15503,8 +15503,8 @@
                   "en": "My birthday is 〇〇.",
                   "ja": "たんじょうびは 〇〇 です。",
                   "reply": {
-                    "en": "Good! Write it down!",
-                    "ja": "いいね！ かいて おこう！"
+                    "en": "Good! Put it in your speech!",
+                    "ja": "いいね！ スピーチに いれよう！"
                   }
                 }
               ]
@@ -17678,7 +17678,7 @@
             "kind": "expressions",
             "lang": "mix",
             "say": "Here's the point. \"Speak louder, please\" is a kind way to ask. \"You can do it!\" is a cheer. please を つけると やさしい いいかたに なるよ。",
-            "subtitleJa": "ポイント：Speak louder, please. は やさしく たすける いいかた。You can do it! は おうえん。please を つけると やさしい いいかたに なるよ。",
+            "subtitleJa": "ポイント：Speak louder, please. は やさしく たのむ いいかた。You can do it! は おうえん。please を つけると やさしい いいかたに なるよ。",
             "subtitleEn": "Here's the point. \"Speak louder, please\" is a kind way to ask. \"You can do it!\" is a cheer.",
             "gesture": "point",
             "slide": {
@@ -17905,7 +17905,7 @@
       "titleJa": "ワールド7 そうふくしゅう",
       "school": {
         "grade": "小5",
-        "topic": "まとめ：5ねんせいぜんはん はっぴょうかい（ワールド7 ぜんぶ）",
+        "topic": "まとめ：はっぴょうかい（ワールド7 ぜんぶ）",
         "grammar": "My name is ～. / When is your birthday? / What do you have on ～? / He / She can ～. / He / She is a ～.",
         "expressions": [
           {
@@ -18007,10 +18007,10 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Congratulations! ワールド7 さいごの レッスン！まずは スピード TPR。そのあと 小5前半 はっぴょうかい。なまえ・たんじょうび・すきな きょうか・ともだち しょうかい、ぜんぶ つかおう！つぎは ボスせんだよ。",
+      "teacherScript": "Congratulations! ワールド7 さいごの レッスン！まずは スピード TPR。そのあと ワールド7 はっぴょうかい。なまえ・たんじょうび・すきな きょうか・ともだち しょうかい、ぜんぶ つかおう！つぎは ボスせんだよ。",
       "conversation": {
-        "scene": "The Grade 5 show at the lighthouse on the Island of Light",
-        "sceneJa": "ひかりのしまの とうだいで 5ねんせいぜんはん はっぴょうかい",
+        "scene": "The World 7 show at the lighthouse on the Island of Light",
+        "sceneJa": "ひかりのしまの とうだいで ワールド7 はっぴょうかい",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -18156,8 +18156,8 @@
             },
             {
               "partner": {
-                "en": "Now introduce a friend!",
-                "ja": "こんどは ともだちを しょうかいして！"
+                "en": "Now introduce someone!",
+                "ja": "こんどは だれかを しょうかいして！"
               },
               "answers": [
                 {
@@ -18361,7 +18361,7 @@
             "kind": "phonics",
             "lang": "mix",
             "say": "Rain, play. Tree, sea. Boat, snow. Your turn! Rain, play, tree, sea, boat, snow! あなたの ばん！",
-            "subtitleJa": "rain、play。tree、sea。boat、snow。あなたの ばん！ ぜんぶ よんでみよう。",
+            "subtitleJa": "rain、play。tree、sea。boat、snow。あなたの ばん！ ぜんぶ いってみよう。",
             "subtitleEn": "Rain, play. Tree, sea. Boat, snow. Your turn! Rain, play, tree, sea, boat, snow!",
             "gesture": "point",
             "slide": {

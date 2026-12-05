@@ -224,12 +224,12 @@ export const WORLD_06: LessonRolePlay[] = [
   ], ["Thanks for the tour! Our school is great!", "あんない ありがとう！ ぼくたちの がっこう、すてきだね！"]),
 
   L(162, "riko", [
-    T("Look! The school garden! This is my favorite place!", "みて！ がっこうの はなだん！ ここが わたしの おきにいりの ばしょ！", [
+    T("Look! The school garden! This is my favorite place!", "みて！ がっこうの かだん！ ここが わたしの おきにいりの ばしょ！", [
       ["Wow! It's so pretty!", "わあ！ とっても きれい！", "Thank you! Look at the roses!", "ありがとう！ バラを みて！"],
       ["I like the roses!", "バラが すき！", "Me too! I like flowers!", "わたしも！ おはなが すき！"],
     ]),
     T("Show me your favorite place!", "きみの おきにいりの ばしょを おしえて！", [
-      ["This is my favorite place. It's the playground.", "ここが おきにいりの ばしょ。うんどうじょうだよ。", "The playground! So fun!", "うんどうじょう！ たのしいよね！"],
+      ["This is my favorite place. It's the playground.", "ここが おきにいりの ばしょ。こうていだよ。", "The playground! So fun!", "こうてい！ たのしいよね！"],
       ["This is my favorite place. It's the library.", "ここが おきにいりの ばしょ。としょしつだよ。", "The library! So quiet!", "としょしつ！ しずかで いいね！"],
     ]),
     T("Why do you like it?", "どうして すきなの？", [
@@ -244,7 +244,7 @@ export const WORLD_06: LessonRolePlay[] = [
   ], ["I like your favorite place, too!", "きみの おきにいりの ばしょ、わたしも すき！"]),
 
   L(163, "kiko", [
-    T("Take me to the art room! Which way?", "びじゅつしつに つれていって！ どっちに いくの？", [
+    T("Take me to the art room! Which way?", "ずこうしつに つれていって！ どっちに いくの？", [
       ["Go straight.", "まっすぐ いって。", "OK! Straight, straight...", "わかった！ まっすぐ、まっすぐ…"],
       ["Go straight down the hallway.", "ろうかを まっすぐ いって。", "OK! Down the hallway!", "わかった！ ろうかを まっすぐ！"],
     ]),
@@ -256,8 +256,8 @@ export const WORLD_06: LessonRolePlay[] = [
       ["Turn left.", "ひだりに まがって。", "OK! Left!", "わかった！ ひだり！"],
       ["Turn right.", "みぎに まがって。", "OK! Right!", "わかった！ みぎ！"],
     ]),
-    T("I see a door! Is this the art room?", "ドアが みえる！ ここが びじゅつしつ？", [
-      ["Yes! Stop! This is the art room.", "うん！ ストップ！ ここが びじゅつしつ。", "Yay! Thank you!", "やった！ ありがとう！"],
+    T("I see a door! Is this the art room?", "ドアが みえる！ ここが ずこうしつ？", [
+      ["Yes! Stop! This is the art room.", "うん！ ストップ！ ここが ずこうしつ。", "Yay! Thank you!", "やった！ ありがとう！"],
       ["Yes! Here it is!", "うん！ ここだよ！", "We made it! Thanks!", "ついた！ ありがとう！"],
     ]),
   ], ["Thanks for the help! Let's draw!", "あんない ありがとう！ えを かこう！"]),
@@ -372,7 +372,7 @@ export const WORLD_06: LessonRolePlay[] = [
     ]),
     T("I take a bath at eight. What about you?", "ぼくは 8じに おふろに はいるよ。きみは？", [
       ["I take a bath at seven.", "7じに おふろに はいる。", "Nice and warm!", "あったかくて いいね！"],
-      ["Me too! I take a bath at eight.", "ぼくも！ 8じに おふろに はいる。", "Same time! Splash!", "おなじ じかんだね！ バシャッ！"],
+      ["Me too! I take a bath at eight.", "わたしも！ 8じに おふろに はいる。", "Same time! Splash!", "おなじ じかんだね！ バシャッ！"],
     ]),
     T("It's nine o'clock. I'm sleepy. Are you sleepy?", "9じだよ。ねむいなあ。きみも ねむい？", [
       ["Yes. I go to bed.", "うん。もう ねる。", "Me too! Time for bed!", "ぼくも！ ねる じかんだ！"],
@@ -464,12 +464,12 @@ export const WORLD_06: LessonRolePlay[] = [
       ["Once upon a time, there was a cloud.", "むかし むかし、くもが いました。", "Yes! A little white cloud!", "そう！ ちいさな しろい くも！"],
     ]),
     T("What happens first?", "まず なにが おきるの？", [
-      ["First, it flies over the sea.", "まず、うみの うえを とぶ。", "Whoosh! Over the blue sea!", "ビューン！ あおい うみの うえ！"],
-      ["First, it flies over the town.", "まず、まちの うえを とぶ。", "Whoosh! Look at the houses!", "ビューン！ いえが みえるね！"],
+      ["First, I fly over the sea.", "まず、うみの うえを とぶ。", "Whoosh! Over the blue sea!", "ビューン！ あおい うみの うえ！"],
+      ["First, I fly over the town.", "まず、まちの うえを とぶ。", "Whoosh! Look at the houses!", "ビューン！ いえが みえるね！"],
     ]),
     T("Then what happens?", "それから どう なる？", [
-      ["Then, it makes rain.", "それから、あめを ふらせる。", "Drip, drop! Rain!", "ポツ ポツ！ あめだ！"],
-      ["Then, it makes a rainbow.", "それから、にじを つくる。", "A rainbow! So pretty!", "にじ！ きれい！"],
+      ["Then, I make rain.", "それから、あめを ふらせる。", "Drip, drop! Rain!", "ポツ ポツ！ あめだ！"],
+      ["Then, I make a rainbow.", "それから、にじを つくる。", "A rainbow! So pretty!", "にじ！ きれい！"],
     ]),
     T("What a nice story! What's the ending?", "すてきな おはなし！ おわりは どう なる？", [
       ["The end.", "おしまい。", "Clap, clap! I love it!", "パチ パチ！ すてき！"],
@@ -487,19 +487,19 @@ export const WORLD_06: LessonRolePlay[] = [
       ["Once upon a time, in a big park.", "むかし むかし、おおきな こうえんで。", "A park! Fun!", "こうえん！ たのしそう！"],
     ]),
     T("What happens first?", "まず なにが おきるの？", [
-      ["First, it plays tag.", "まず、おにごっこを する。", "Tag! You're it!", "おにごっこ！ きみが おに！"],
-      ["First, it sings a song.", "まず、うたを うたう。", "La, la, la! A song!", "ラ ラ ラ！ うただ！"],
+      ["First, I play tag.", "まず、おにごっこを する。", "Tag! You're it!", "おにごっこ！ きみが おに！"],
+      ["First, I sing a song.", "まず、うたを うたう。", "La, la, la! A song!", "ラ ラ ラ！ うただ！"],
     ]),
     T("Then what? Turn the page!", "それから？ ページを めくって！", [
-      ["Then, it takes a nap. The end!", "それから、おひるねする。おしまい！", "What a cute story! Clap, clap!", "かわいい おはなし！ パチ パチ！"],
-      ["Then, it runs home. The end!", "それから、いえに はしって かえる。おしまい！", "Home again! I love your story!", "おうちに かえったね！ すてきな おはなし！"],
+      ["Then, I take a nap. The end!", "それから、おひるねする。おしまい！", "What a cute story! Clap, clap!", "かわいい おはなし！ パチ パチ！"],
+      ["Then, I run home. The end!", "それから、いえに はしって かえる。おしまい！", "Home again! I love your story!", "おうちに かえったね！ すてきな おはなし！"],
     ]),
   ], ["Thank you for reading! I love your book!", "よんで くれて ありがとう！ きみの えほん、だいすき！"]),
 
   L(176, "birimo", [
     T("Let's practice your speech! Which place do you like?", "スピーチの れんしゅうを しよう！ どの ばしょが すき？", [
       ["This is the music room.", "ここは おんがくしつ。", "The music room! La, la, la!", "おんがくしつ！ ラララ！"],
-      ["This is the art room.", "ここは びじゅつしつ。", "The art room! So colorful!", "びじゅつしつ！ カラフルだね！"],
+      ["This is the art room.", "ここは ずこうしつ。", "The art room! So colorful!", "ずこうしつ！ カラフルだね！"],
       ["This is the 〇〇.", "ここは 〇〇。", "Oh, nice place!", "いい ばしょだね！"],
     ]),
     T("Why do you like it?", "どうして すきなの？", [
@@ -511,7 +511,7 @@ export const WORLD_06: LessonRolePlay[] = [
       ["This is my favorite place.", "ここが わたしの おきにいりの ばしょです。", "Wow! What a speech!", "わあ！ すてきな スピーチ！"],
       ["This is my favorite place. Thank you for listening!", "ここが おきにいりの ばしょです。きいて くれて ありがとう！", "Clap, clap, clap!", "パチ パチ パチ！"],
     ]),
-    T("Listen to my speech! This is the lunchroom. I like eating!", "ぼくの スピーチを きいて！ ここは しょくどう。たべるのが すき！", [
+    T("Listen to my speech! This is the lunchroom. I like eating!", "ぼくの スピーチを きいて！ ここは ランチルーム。たべるのが すき！", [
       ["Ha ha! That's funny!", "あはは！ おもしろい！", "Thank you! I love lunch!", "ありがとう！ ランチ だいすき！"],
       ["Great speech, Birimo!", "すてきな スピーチだね、ビリモ！", "Thank you! I'm so happy!", "ありがとう！ うれしいな！"],
     ]),
@@ -524,7 +524,7 @@ export const WORLD_06: LessonRolePlay[] = [
     ]),
     T("Then what do you do?", "それから なにを する？", [
       ["Then, I eat lunch.", "それから、きゅうしょくを たべる。", "Yum! Lunchtime!", "おいしい！ きゅうしょくの じかん！"],
-      ["Then, I play on the playground.", "それから、うんどうじょうで あそぶ。", "Fun! Let's play tag!", "たのしい！ おにごっこ しよう！"],
+      ["Then, I play on the playground.", "それから、こうていで あそぶ。", "Fun! Let's play tag!", "たのしい！ おにごっこ しよう！"],
     ]),
     T("What do you do after lunch?", "きゅうしょくの あとは なにを する？", [
       ["I go to the library.", "としょしつへ いく。", "Me too! I like books.", "ぼくも！ ほんが すき。"],
@@ -561,7 +561,7 @@ export const WORLD_06: LessonRolePlay[] = [
       ["You can do it!", "きみなら できる！", "Thanks! I feel better.", "ありがとう！ げんきが でた。"],
     ]),
     T("OK! Listen to my speech!", "よし！ わたしの スピーチを きいてね！", [
-      ["OK! I'm listening.", "いいよ！ きいてるよ。", "This is the art room. I like drawing!", "ここは びじゅつしつ。えを かくのが すき！"],
+      ["OK! I'm listening.", "いいよ！ きいてるよ。", "This is the art room. I like drawing!", "ここは ずこうしつ。えを かくのが すき！"],
       ["Sure! I'm ready.", "いいよ！ きく じゅんび できてる。", "This is my favorite place. I like drawing!", "ここが おきにいりの ばしょ。えを かくのが すき！"],
     ]),
     T("Was it OK? I'm scared.", "だいじょうぶだった？ こわいよ。", [

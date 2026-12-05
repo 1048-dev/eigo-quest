@@ -182,7 +182,7 @@ export const WORLD_08: LessonRolePlay[] = [
       ["I'd like ice cream, please.", "アイスクリームを ください。", "Ice cream! Cold and sweet!", "アイス！ つめたくて あまいよ！"],
     ]),
     T("Ask me about the price!", "ねだんを きいてみて！", [
-      ["How much is it?", "いくらですか？", "It's 500 yen.", "500えんです。"],
+      ["How much is it?", "いくらですか？", "The pizza is 800 yen. The ice cream is 300 yen.", "ピザは 800えん、アイスクリームは 300えんです。"],
       ["How much is the ice cream?", "アイスクリームは いくらですか？", "It's 300 yen!", "300えんです！"],
       ["How much is the pizza?", "ピザは いくらですか？", "It's 800 yen!", "800えんです！"],
     ]),
@@ -425,7 +425,7 @@ export const WORLD_08: LessonRolePlay[] = [
     ]),
     T("Let's give your hero a cape! What color?", "きみの ヒーローに マントを つけよう！ なにいろ？", [
       ["Red! He is a super hero!", "あか！ スーパーヒーローだよ！", "Red is so cool!", "あか、かっこいい！"],
-      ["Pink! She is so pretty!", "ピンク！ とても かわいいよ！", "Pink and sparkly!", "ピンクで キラキラ！"],
+      ["Pink! She is so cool!", "ピンク！ とても かっこいいよ！", "Pink and sparkly!", "ピンクで キラキラ！"],
       ["Blue! It's like the sky.", "あお！ そらみたい。", "Nice! Up, up and away!", "いいね！ そらへ とんでいけ！"],
     ]),
   ], ["Our hero posters look great!", "ヒーローの ポスター、すてきだね！"]),
@@ -511,7 +511,7 @@ export const WORLD_08: LessonRolePlay[] = [
   L(231, "kiko", [
     T("Let's make a town guidebook! We have a big park in our town. What do you have in your town?", "まちの ガイドブックを つくろう！ わたしの まちには おおきな こうえんが あるよ。きみの まちには なにが ある？", [
       ["We have a library in our town.", "まちには としょかんが あるよ。", "A library! Lots of books!", "としょかん！ ほんが いっぱい！"],
-      ["We have a nice beach in our town.", "まちには すてきな うみべが あるよ。", "A beach! Lucky you!", "うみべ！ いいなあ！"],
+      ["We have a nice beach in our town.", "まちには すてきな はまべが あるよ。", "A beach! Lucky you!", "はまべ！ いいなあ！"],
       ["We have 〇〇 in our town.", "まちには 〇〇 が あるよ。", "Oh, nice! Let's write it!", "いいね！ かこう！"],
     ]),
     T("What else?", "ほかには？", [
@@ -523,7 +523,7 @@ export const WORLD_08: LessonRolePlay[] = [
       ["What do you have in your town?", "あなたの まちには なにが ある？", "We have a big park! It has a pond.", "おおきな こうえんが あるよ！ いけも あるの。"],
       ["Do you have a library in your town?", "あなたの まちに としょかんは ある？", "Yes! We have a big library!", "うん！ おおきな としょかんが あるよ！"],
     ]),
-    T("We have a beach, too. It's beautiful at night! Do you like the beach?", "うみべも あるよ。よるは とっても きれい！ きみは うみべが すき？", [
+    T("We have a beach, too. It's beautiful at night! Do you like the beach?", "はまべも あるよ。よるは とっても きれい！ きみは はまべが すき？", [
       ["Yes, I do! I like swimming.", "うん、すき！ およぐのが すき。", "Let's swim together!", "いっしょに およごう！"],
       ["No, I don't. I like parks.", "ううん。こうえんが すき。", "Parks are fun, too!", "こうえんも たのしいね！"],
     ]),
@@ -619,7 +619,7 @@ export const WORLD_08: LessonRolePlay[] = [
       ["You can read books there.", "そこで ほんが よめるよ。", "Books! I like reading!", "ほん！ よむのが すき！"],
     ]),
     T("Do you have a zoo?", "どうぶつえんは ある？", [
-      ["No, we don't. But we have a farm.", "ううん、ないよ。でも のうじょうが あるよ。", "A farm! I like farms!", "のうじょう！ すき！"],
+      ["No, we don't. But we have a farm.", "ううん、ないよ。でも ぼくじょうが あるよ。", "A farm! I like farms!", "ぼくじょう！ すき！"],
       ["Yes! We have a small zoo.", "うん！ ちいさな どうぶつえんが あるよ。", "A zoo! Yay!", "どうぶつえん！ やった！"],
     ]),
     T("What animals can I see?", "どんな どうぶつが みられるの？", [
