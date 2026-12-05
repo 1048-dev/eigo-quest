@@ -21,6 +21,7 @@ import type { ChildProcess } from "node:child_process";
 import { spawn, spawnSync } from "node:child_process";
 import { createHash, randomBytes } from "node:crypto";
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from "node:fs";
+import { freemem } from "node:os";
 import path from "node:path";
 import { PrismaClient } from "@prisma/client";
 import { PDFDocument } from "pdf-lib";
@@ -47,7 +48,13 @@ const PRELOAD = path.join(ROOT, "scripts", "e2e", "clock-preload.cjs").replace(/
 const TIMEOUT_SEC = timeoutArg(3000);
 const ONLY = (argOf("only") ?? "worlds,progress,extras,parent,offline").split(",").map((s) => s.trim()).filter(Boolean);
 const WORLDS = parseRange(argOf("worlds") ?? "1-40", 40);
-const WORKERS = Math.max(1, Math.min(8, Number(argOf("workers", "3"))));
+// run20: メモリが すくない（ほかの 作業と PC を わけあって いる）ときは 同時に うごかす ワールドを へらす（タブが「Page crashed」で おちた）
+const WORKERS = Math.max(1, Math.min(8, Number(argOf("workers", process.env.EQ_E2E_WORKERS ?? (freemem() < 3 * 2 ** 30 ? "2" : "3")))));
+/**
+ * run20: ふつうの chromium（headless）で うごかす。check:all の とちゅうで chrome-headless-shell が なんども そとから とめられた
+ * （ほかの 作業と PC を わけあって いた とき）。EQ_PW_CHANNEL=chromium-headless-shell で もとに もどせる
+ */
+const LAUNCH_OPTS = { channel: process.env.EQ_PW_CHANNEL ?? "chromium" };
 const PHONE = { width: 390, height: 844 };
 const TABLET = { width: 1024, height: 768 };
 const CRON_SECRET = randomBytes(24).toString("base64url");
@@ -114,7 +121,7 @@ async function usableBrowser(b: Browser): Promise<Browser> {
   if (spareBrowser?.isConnected()) return spareBrowser;
   if (!spareLaunch) {
     sec("build").notes.push("ブラウザが おちたので たてなおした");
-    spareLaunch = chromium.launch().then((x) => { spareBrowser = x; spareLaunch = null; return x; });
+    spareLaunch = chromium.launch(LAUNCH_OPTS).then((x) => { spareBrowser = x; spareLaunch = null; return x; });
   }
   return spareLaunch;
 }
@@ -231,7 +238,7 @@ let worldsBrowserLaunch: Promise<Browser> | null = null;
 async function liveWorldsBrowser(): Promise<Browser> {
   if (worldsBrowser?.isConnected()) return worldsBrowser;
   if (!worldsBrowserLaunch) {
-    worldsBrowserLaunch = chromium.launch().then((b) => { worldsBrowser = b; worldsBrowserLaunch = null; return b; });
+    worldsBrowserLaunch = chromium.launch(LAUNCH_OPTS).then((b) => { worldsBrowser = b; worldsBrowserLaunch = null; return b; });
   }
   return worldsBrowserLaunch;
 }
@@ -881,7 +888,7 @@ async function main() {
     sec("parent").notes.push("public/workbooks/month-01.pdf が ない（npm run workbooks:sync）");
   }
   server = startServer(port, serverEnv);
-  const browser = await chromium.launch();
+  const browser = await chromium.launch(LAUNCH_OPTS);
   try {
     await waitForServer(server, BASE, 120);
     const skew = await setClock(0);

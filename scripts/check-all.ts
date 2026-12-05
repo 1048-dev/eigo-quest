@@ -55,6 +55,8 @@ const tsx = (file: string, ...args: string[]) => ["npx", "tsx", file, ...args];
 const needBuild = (c: Ctx) => (c.buildOk ? null : "next build が 失敗 / 未実行");
 const needScript = (name: string, phase: string) => () => (PKG.scripts[name] ? null : `npm run ${name} が まだ ない（${phase} で つくる）`);
 const countOf = (log: string) => summaryLine(log) || checkMarkCount(log);
+/** run20: さいごの「CHECK-SUMMARY:」まで いかずに 終わった（とちゅうで プロセスが おちた）のに 終了コード 0 だった ことが ある → 失敗に する */
+const needSummary = (log: string) => (/CHECK-SUMMARY:/.test(log) ? null : "CHECK-SUMMARY が ない（とちゅうで 終わった）");
 
 async function ensureDb(c: Ctx) {
   if (c.db || c.dbError) return;
@@ -118,28 +120,28 @@ export const STEPS: Step[] = [
     skip: (c) => needScript("check:e2e", "Phase 4")() ?? needBuild(c) ?? (c.db ? null : `DB なし: ${c.dbError ?? "?"}`),
     before: async (c) => { if (PKG.scripts["check:e2e"] && c.buildOk) await ensureDb(c); },
     cmd: (c) => ["npm", "run", "-s", "check:e2e", "--", "--db", c.db!.url],
-    count: countOf,
+    count: countOf, extraFail: needSummary,
   },
   {
     name: "a11y", title: "アクセシビリティ（axe）", timeoutSec: 900,
     skip: (c) => needBuild(c) ?? (c.base ? null : `サーバーなし: ${c.dbError ?? "?"}`),
     before: async (c) => { if (c.buildOk) await ensureServerWithDb(c); },
     cmd: (c) => tsx("scripts/a11y-check.ts", "--base", c.base!, "--db", c.db!.url, "--out", path.join(REPORT_DIR, "a11y.md")),
-    count: countOf,
+    count: countOf, extraFail: needSummary,
   },
   {
     name: "kana-ui", title: "小1〜2 の 画面に 漢字が ない（run20 D）", timeoutSec: 900,
     skip: (c) => needBuild(c) ?? (c.base ? null : `サーバーなし: ${c.dbError ?? "?"}`),
     before: async (c) => { if (c.buildOk) await ensureServerWithDb(c); },
     cmd: (c) => tsx("scripts/kana-ui-check.ts", "--base", c.base!, "--db", c.db!.url, "--out", path.join(REPORT_DIR, "kana-ui.md")),
-    count: countOf,
+    count: countOf, extraFail: needSummary,
   },
   {
     name: "links", title: "内部リンク", timeoutSec: 2100,
     skip: (c) => needBuild(c) ?? (c.base ? null : `サーバーなし: ${c.dbError ?? "?"}`),
     before: async (c) => { if (c.buildOk) await ensureServerWithDb(c); },
     cmd: (c) => tsx("scripts/link-check.ts", "--base", c.base!, "--out", path.join(REPORT_DIR, "links.md")),
-    count: countOf,
+    count: countOf, extraFail: needSummary,
   },
   {
     name: "bundle", title: "JS の 大きさ（/map・/lesson ≤ 230 kB）", timeoutSec: 120, skip: needBuild,
