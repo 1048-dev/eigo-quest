@@ -295,7 +295,7 @@ export const WORLD_13: LessonRolePlay[] = [
       ["No! I never eat in bed.", "ううん！ ベッドでは たべないよ。", "Me neither! Crumbs everywhere!", "わたしも！ パンくずだらけに なるもんね！"],
       ["Yes! I sometimes do it on Sundays.", "うん！ にちようびに ときどき するよ。", "Wow, lucky you!", "わあ、いいなあ！"],
     ]),
-    T("Kiko often hurries in the morning. Do you hurry, too?", "キコは あさ よく いそいでるの。きみも いそぐ？", [
+    T("Birimo often hurries in the morning. Do you hurry, too?", "ビリモは あさ よく いそいでるの。きみも いそぐ？", [
       ["Yes! I sometimes wake up late.", "うん！ ときどき ねぼうするよ。", "Hurry, hurry! Ha ha!", "いそげ、いそげ！ あはは！"],
       ["No. I never wake up late.", "ううん。ねぼうは しないよ。", "Wow! You're an early bird!", "わあ！ はやおきさんだね！"],
     ]),
@@ -381,7 +381,7 @@ export const WORLD_13: LessonRolePlay[] = [
       ["What does he do?", "あの ひとの しごとは なに？", "He's a fisher. He catches fish every morning.", "りょうしさんだよ。まいあさ さかなを とるの。"],
       ["Who is he?", "あの ひとは だれ？", "He's a fisher. He catches fish!", "りょうしさんだよ。さかなを とるの！"],
     ]),
-    T("He uses a big net. Look at that woman on the boat. What does she do?", "おおきな あみを つかうんだよ。ふねの うえの あの おんなの ひとを みて。なにを してるの？", [
+    T("He uses a big net. Look at that woman on the boat. What does she do?", "おおきな あみを つかうんだよ。ふねの うえの あの おんなの ひとを みて。あの ひとの しごとは なに？", [
       ["She drives the boat.", "ふねを うんてんしてるよ。", "Yes! She's the captain!", "そう！ せんちょうさんなの！"],
       ["She's the captain! Her job looks fun!", "せんちょうさんだ！ たのしそうな しごと！", "Yes! I want to drive a boat, too!", "そう！ わたしも ふねを うんてんしたい！"],
     ]),
@@ -490,7 +490,7 @@ export const WORLD_13: LessonRolePlay[] = [
       ["Thank you for your time!", "おじかんを ありがとうございました！", "You're welcome! Come again!", "どういたしまして！ また きてね！"],
       ["Thank you! It was fun!", "ありがとう！ たのしかった！", "Thank you, too!", "こちらこそ ありがとう！"],
     ]),
-  ], ["That was a great interview! Let's write our report!", "すてきな インタビューだったね！ レポートを かこう！"]),
+  ], ["That was a great interview! Let's tell everyone!", "すてきな インタビューだったね！ みんなに つたえよう！"]),
 
   L(381, "haru", [
     T("Let's pretend. I'm a kid from this town. Hi! I like collecting badges!", "ごっこあそびを しよう。ぼくは この まちの こ。やあ！ ぼくは バッジを あつめるのが すき！", [
