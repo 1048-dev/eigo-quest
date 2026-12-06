@@ -4,7 +4,10 @@
  */
 import type { Skill } from "@/lib/domain/types";
 
-export type Mood = "happy" | "excited" | "sleepy" | "cheer" | "worried";
+/** Lesson 1 の タイトル（ここで カリキュラム ぜんぶを よまない ように 文字で。テストで 一致を たしかめる） */
+export const LESSON1_PHRASE = "Hello! I'm Haru.";
+
+export type Mood ="happy" | "excited" | "sleepy" | "cheer" | "worried";
 
 export interface CompanionInput {
   playerName: string;
@@ -64,7 +67,8 @@ export function companionLine(i: CompanionInput): CompanionLine {
     return { mood: "happy", text: k(`${i.streakDays}日れんぞくビリ！${name}はほんものの冒険者ビリ！`, `${i.streakDays}にち れんぞくビリ！${name}は ほんものの ぼうけんしゃビリ！`) };
   }
   if (i.lessonsCleared === 0) {
-    return { mood: "happy", text: k(`${name}、冒険のはじまりビリ！まずは Lesson 1 で「Look! Stop! Come here! Go!」をおぼえるビリ！`, `${name}、ぼうけんの はじまりビリ！まずは Lesson 1 で「Look! Stop! Come here! Go!」を おぼえるビリ！`) };
+    // 改善ループ 1: Lesson 1 の 中身（タイトル）と そろえる（tests/companion.test.ts が getLesson(1) と くらべる）
+    return { mood: "happy", text: k(`${name}、冒険のはじまりビリ！まずは Lesson 1 で「${LESSON1_PHRASE}」のあいさつをおぼえるビリ！`, `${name}、ぼうけんの はじまりビリ！まずは Lesson 1 で「${LESSON1_PHRASE}」の あいさつを おぼえるビリ！`) };
   }
   if (c?.type === "LESSON") {
     const greet = i.hour != null && i.hour < 11 ? "おはようビリ！" : i.hour != null && i.hour >= 18 ? "こんばんはビリ！" : "やあビリ！";

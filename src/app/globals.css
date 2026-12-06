@@ -41,6 +41,19 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 input, textarea { color: inherit; }
+/*
+  改善ループ 1: こどもの 画面の かなは ことばの あいだを スペースで 区切って いる（わかちがき）。ふつうの 改行だと
+  「きょうのクエス／ト」「たんけん す／る」の ように ことばの まんなかで 切れて 読みにくい → スペースと 句読点・かっこ でだけ 改行。
+  1つの ことばが 行に 入らない ときだけ どこでも 切る（overflow-wrap: anywhere。はみ出さない・最小の はばも いままでと おなじ）。
+  漢字の 長い 文章（利用規約など）は .ja-prose で ふつうの 改行に もどす。
+*/
+/* base の レイヤー: 画面ごとの Tailwind（[overflow-wrap:anywhere] など）の ほうが つよい */
+@layer base {
+  body { word-break: keep-all; overflow-wrap: anywhere; }
+  .ja-prose { word-break: normal; overflow-wrap: break-word; }
+  /* 英語（lang="en"）は いままでどおり 単語の とちゅうで 切らない（最小の はばは 単語の はば） */
+  :lang(en) { overflow-wrap: break-word; }
+}
 /* FINAL 2: iPhone の Safari は 文字が 16px より 小さい 入力欄を タップすると 画面を ズームする → スマホでは 16px いじょう */
 @media (max-width: 640px) {
   input:not([type="checkbox"]):not([type="radio"]):not([type="range"]), select, textarea { font-size: max(16px, 1em); }

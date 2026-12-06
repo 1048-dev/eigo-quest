@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { companionLine } from "@/lib/game/companion";
+import { LESSON1_PHRASE, companionLine } from "@/lib/game/companion";
+import { getLesson } from "@/lib/curriculum";
 import { partyLevel } from "@/lib/game/characters";
 
 const base = { playerName: "ハル", streakDays: 0, coins: 0, lessonsCleared: 3 };
@@ -25,8 +26,10 @@ describe("相棒ビリモのセリフ", () => {
   it("ダッシュボードでは苦手な力のアドバイス", () => {
     expect(companionLine({ ...base, weakestSkill: "PHONICS" }).text).toContain("フォニックス");
   });
-  it("はじめての日は Session 1 の4つの命令を案内", () => {
-    expect(companionLine({ ...base, lessonsCleared: 0 }).text).toContain("Look! Stop! Come here! Go!");
+  it("はじめての日は いまの Lesson 1 の 中身（タイトル）を 案内（改善ループ 1）", () => {
+    expect(LESSON1_PHRASE).toBe(getLesson(1)!.title);
+    expect(companionLine({ ...base, lessonsCleared: 0 }).text).toContain(getLesson(1)!.title);
+    expect(companionLine({ ...base, lessonsCleared: 0 }).text).not.toContain("Look! Stop!");
   });
   it("口ぐせは「ビリ」", () => {
     expect(companionLine({ ...base, current: { type: "LESSON", status: "AVAILABLE", lessonNo: 4 }, hour: 8 }).text).toMatch(/ビリ/);

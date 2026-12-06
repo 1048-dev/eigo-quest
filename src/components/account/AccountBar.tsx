@@ -22,7 +22,9 @@ import { useK } from "@/lib/kana/KanaMode";
 // ゲームのバー・下のメニューを出さない。run5: パスワード・暗証番号を忘れたとき・メールアドレスの確認の画面も
 export const ACCOUNT_PATHS = ["/welcome", "/register", "/login", "/who", "/parent", "/setup-pin", "/d", "/forgot-password", "/reset-password", "/verify-email", "/forgot-pin",
   // run9: 利用規約・プライバシーポリシー・特定商取引法に基づく表記（保護者が 読む ページ）
-  "/terms", "/privacy", "/tokushoho"];
+  "/terms", "/privacy", "/tokushoho",
+  // 改善ループ 1: 料金ページ（FINAL 8・保護者むけ）にも 子どもの メニュー・おためしの バーを 出さない
+  "/pricing"];
 export const isAccountPath = (path: string) => ACCOUNT_PATHS.some((p) => path === p || path.startsWith(`${p}/`));
 
 /** バーの 外がわ（ログイン中・おためし・よみこみ中で おなじ 高さ。FINAL 10） */

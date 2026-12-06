@@ -35,7 +35,7 @@ describe("保護者アカウントの画面ヘルパー", () => {
   });
 
   it("アカウント画面ではゲームのメニューとアカウントバーを出さない", () => {
-    for (const p of ["/welcome", "/register", "/login", "/who", "/parent"]) expect(isAccountPath(p)).toBe(true);
+    for (const p of ["/welcome", "/register", "/login", "/who", "/parent", "/pricing"]) expect(isAccountPath(p)).toBe(true);
     for (const p of ["/map", "/lesson/1", "/dashboard", "/parents-guide"]) expect(isAccountPath(p)).toBe(false);
   });
 

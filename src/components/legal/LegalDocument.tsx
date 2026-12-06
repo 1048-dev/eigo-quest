@@ -69,7 +69,7 @@ export function LegalDocument({ slug }: { slug: LegalSlug }) {
   return (
     <div className="pb-6">
       <AccountHeader title={title} back={{ href: "/welcome", label: "スタート画面へ" }} />
-      <article className="card rpg-rivets p-5 text-sm leading-relaxed" aria-label={title}>
+      <article className="ja-prose card rpg-rivets p-5 text-sm leading-relaxed" aria-label={title}>
         {blocks.map((b, i) => <BlockView key={i} b={b} />)}
       </article>
       <p className="mt-4 flex flex-wrap justify-center gap-x-4 gap-y-1 text-xs">
