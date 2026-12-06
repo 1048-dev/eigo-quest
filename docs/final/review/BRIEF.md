@@ -27,6 +27,13 @@ other reviewers. Your file is a text dump of 15 lessons (`.tmp/review/world-NNa.
   aloud or trace/copy a word, but long writing tasks for the child to produce ("write a letter/diary/report") → say/tell versions
   (the app cannot check writing). A child at L801-1000 is a 5th grader: text that makes the child a 6th grader, graduating or entering
   junior high is wrong (objective); talking about next year or older kids is fine.
+- **Lessons 1001-1200 are taken by 6th graders (age 11-12).** Child-facing Japanese MAY use kanji taught in Japanese grades 1-5
+  (e.g. 過去・現在・確認・提案・演技・資料・賞・講堂・総合), but grade-6 kanji (e.g. 詞・劇・砂・宇宙・誌・宝・論・片・異・遺・机・巻・郷・筋・廊・偉・漠)
+  should be kana. Grammar jargon (過去分詞・現在完了・受け身・関係代名詞・母音・子音・動詞・名詞) should still be child words in subtitles, tips and quiz help
+  (`school.grammar`/`testPoints` are for parents and may keep terms). Like Japanese 6th-grade English, the child MAY read short sentences
+  aloud and copy a short sentence, but long writing tasks to produce ("write a letter/diary/report/speech") → say/tell versions.
+  A child at L1001-1200 IS a 6th grader: graduation, "my best memory", and "junior high school next year" are fine. Lessons 901-1000
+  are still 5th graders (6th grader / graduating / entering junior high = objective there).
 - Many middle worlds were first written for older kids (topics like 中学校の入学式・部活・小6 はっぴょうかい). Our child at
   L301-600 is in 2nd/3rd grade: child-facing words like 小6・ちゅうがっこう(as "we start junior high")・6ねんせい that assume
   the child's own grade are wrong (objective). Talking ABOUT older kids (Riko's big brother joins a club) is fine.

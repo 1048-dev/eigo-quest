@@ -13,7 +13,7 @@ Never touch any database, never start servers.
 ## Steps
 1. `npx tsx scripts/content-review-merge.ts .tmp/review/findings NN docs/final/review/findings-NN.md` → groups by field, with votes and OBJ.
 2. Decide. Apply a change ONLY when (a) 2+ reviewers flagged the same field (`votes>=2`) and the problem is real, or (b) it is an objective
-   error (grammar, spelling, fact, wrong meaning, EN/JA mismatch, wrong speaker, kanji in L<=400 child text, kanji beyond Japanese grades 1-2 in L401-600 child text (see world-15.md), kanji beyond Japanese grades 1-3 in L601-800 child text (check with `node .tmp/review/w21-scan.cjs content/curriculum/worlds/world-NN.json`; `〇` is a role-play blank), kanji beyond Japanese grades 1-4 in L801-1000 child text (check with `node .tmp/review/w27-scan.cjs ...`), broken logic, child's own grade wrong).
+   error (grammar, spelling, fact, wrong meaning, EN/JA mismatch, wrong speaker, kanji in L<=400 child text, kanji beyond Japanese grades 1-2 in L401-600 child text (see world-15.md), kanji beyond Japanese grades 1-3 in L601-800 child text (check with `node .tmp/review/w21-scan.cjs content/curriculum/worlds/world-NN.json`; `〇` is a role-play blank), kanji beyond Japanese grades 1-4 in L801-1000 child text (check with `node .tmp/review/w27-scan.cjs ...`), kanji beyond grades 1-5 in L1001-1200 child text (`w33-scan.cjs`), broken logic, child's own grade wrong).
    A single reviewer's taste is NOT applied. When reviewers propose different `after` texts, pick the smallest natural one (you may merge).
    Reject findings that are wrong. Keep names, scenes and target grammar.
    - Same fix must be applied consistently: if a phrase is wrong in one field, fix the same phrase in its sibling fields (say/subtitleEn/subtitleJa,
@@ -25,6 +25,9 @@ Never touch any database, never start servers.
      For L401-800 (3rd-4th grade) letters and single short words are fine, but sentence reading/writing tasks → say versions (as in world-15).
      For L801-1000 (5th grade) reading one short sentence aloud is fine; long writing tasks the child must produce (letter, diary, report) → say versions.
    - Child's own grade at L801-1000 is 5th grade (6th grader / graduating / junior high = objective).
+   - L1001-1200 is 6th grade: kanji from Japanese grades 1-5 are fine, grade-6 kanji in child text → kana
+     (check with `node .tmp/review/w33-scan.cjs content/curriculum/worlds/world-NN.json`; for L991-1000 in world 34 use w27-scan rules).
+     Graduation / junior high next year is fine for the 6th grader. Long writing tasks → say versions (short sentence reading is fine).
    - Learning items (`vocab[].en`, `school.expressions[].en`, `tpr[].en`, `phonics.words`, `conversation.lines[].en`, `aiTask.targetExpressions`):
      change only for objective errors. If you change one, also change every reference in that world (slides `teacher.segments[i].slide.items`,
      say/subtitles, role-play, recap, targetExpressions) so `check:data` stays clean.
