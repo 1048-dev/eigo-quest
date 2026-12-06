@@ -312,7 +312,14 @@ async function runEngine(engine: EngineName, base: string, db: PrismaClient) {
         // じどうで はじまる（0.7 秒あと）。はじまって いなければ ▶ を おす（はじまる ときと かさなって「とめる」を おさない ように まつ）
         await tab.page.waitForTimeout(2500);
         const play = tab.page.getByRole("button", { name: "さいせい" });
-        if (await play.isVisible().catch(() => false)) { s.notes.push("じどうで はじまらず ▶ を おした"); await play.click(); }
+        if (await play.isVisible().catch(() => false)) {
+          s.notes.push("じどうで はじまらず ▶ を おした");
+          await play.click();
+          // 改善ループ 1: PC が 重いと、おす しゅんかんに じどうで はじまり、おなじ ボタンの「とめる」を おして しまう → とまって いたら 1回だけ もういちど
+          // （そのあと 12 秒で すすむ ことは いままでどおり たしかめる）
+          await tab.page.waitForTimeout(1500);
+          if (await play.isVisible().catch(() => false)) { s.notes.push("はじまる ときと かさなって とまった → もういちど ▶"); await play.click(); }
+        }
         const v0 = Number((await bar.getAttribute("aria-valuenow")) ?? 0);
         await tab.page.waitForTimeout(12_000);
         const v1 = Number((await bar.getAttribute("aria-valuenow")) ?? 0);
