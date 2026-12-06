@@ -533,8 +533,10 @@ async function parentLane(A: Tab, db: PrismaClient) {
     await overview.or(pad).first().waitFor({ timeout: 45_000 });
     if (await pad.isVisible().catch(() => false)) for (const d of PIN) await A.page.getByRole("button", { name: `数字 ${d}` }).click();
     await overview.waitFor({ timeout: 30_000 });
-    const del = A.page.locator("section", { has: A.page.getByRole("heading", { name: "退会" }) });
-    await del.getByRole("button", { name: "退会する" }).click();
+    // FINAL 7: 解約・退会の ながれ（#cancel）: 手続きに すすむ → 理由（任意・空で 次へ）→ 理解の チェック → パスワード
+    const del = A.page.locator("#cancel");
+    await del.getByRole("button", { name: "退会の手続きにすすむ" }).click();
+    await del.getByRole("button", { name: "次へ" }).click();
     await del.getByLabel("すべての記録が削除されることを理解しました").check();
     await del.getByRole("button", { name: "次へ" }).click();
     await del.getByLabel("パスワード", { exact: true }).fill(PW);
