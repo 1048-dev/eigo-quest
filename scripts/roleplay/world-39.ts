@@ -174,7 +174,7 @@ export const WORLD_39: LessonRolePlay[] = [
   ], ["Thank you for visiting my field! Every carrot is precious, even the dancing ones!", "わたしの はたけに きて くれて ありがとう！ どの にんじんも たいせつ。おどる にんじんもね！"]),
 
   L(1147, "kiko", [
-    T("Let's pretend I'm Sam's aunt. Welcome to my grocery shop! Sometimes I have to throw away good food. Do you have a question?", "わたしは サムの おばさんって ことに しよう。わたしの しょくりょうひんてんへ ようこそ！ ときどき まだ たべられる ものを すてなければ ならないの。なにか しつもんは ある？", [
+    T("Let's pretend I'm Sam's aunt. Welcome to my grocery store! Sometimes I have to throw away good food. Do you have a question?", "わたしは サムの おばさんって ことに しよう。わたしの しょくりょうひんてんへ ようこそ！ ときどき まだ たべられる ものを すてなければ ならないの。なにか しつもんは ある？", [
       ["Yes. Why would a shop throw away good food?", "うん。どうして おみせは まだ たべられる ものを すてるの？", "Good question. Let's look at the apples together.", "いい しつもん。いっしょに りんごを みて みましょう。"],
       ["Yes. Is the food bad?", "うん。その たべものは わるく なって いるの？", "No, it's still good! Let's look at the apples together.", "いいえ、まだ だいじょうぶ なのよ！ いっしょに りんごを みて みましょう。"],
     ]),
@@ -201,7 +201,7 @@ export const WORLD_39: LessonRolePlay[] = [
       ["Plastic is useful. However, it can harm the sea.", "プラスチックは べんり。でも、うみを いためる ことも あるんだ。", "Good point. You talked about both sides!", "いい ところに きが ついたね。りょうほうの めんを はなせたね！"],
       ["It's handy. It's light and cheap!", "べんりだよ。かるくて やすいもん！", "Yes! It keeps food fresh, too.", "そう！ たべものを しんせんに たもつ ことも できるよ。"],
     ]),
-    T("Look at this photo of my beach. We're all wearing gloves! My class did a beach clean-up last month. Ask me about it!", "ぼくの はまべの この しゃしんを みて。みんな てぶくろを して いるよ！ せんげつ クラスで かいがん そうじを したんだ。それに ついて きいて みて！", [
+    T("Look at this photo of my beach. We're all wearing gloves! My class did a beach clean-up last Saturday. Ask me about it!", "ぼくの はまべの この しゃしんを みて。みんな てぶくろを して いるよ！ この まえの どようびに クラスで かいがん そうじを したんだ。それに ついて きいて みて！", [
       ["What did you find on the beach?", "はまべで なにを みつけたの？", "Lots of plastic. It was everywhere!", "プラスチックが いっぱい。どこにでも あったんだ！"],
       ["Why did you wear gloves?", "どうして てぶくろを したの？", "Our teachers gave them to us. It was important!", "せんせいたちが くれたんだ。だいじな ことだったんだよ！"],
     ]),
@@ -273,7 +273,7 @@ export const WORLD_39: LessonRolePlay[] = [
       ["Yes. In a debate, two teams share different opinions.", "うん。ディベートでは 2つの チームが ちがう いけんを いいあうんだよ。", "That's right! One team says yes, and the other team says no.", "そのとおり！ かたほうの チームは さんせい、もう かたほうは はんたい なの。"],
       ["No. Is it the same as an argument?", "ううん。けんかと おなじ なの？", "Not at all! In a debate, we listen and take turns.", "ぜんぜん ちがうわ！ ディベートでは よく きいて、じゅんばんに はなすの。"],
     ]),
-    T("Rule one: take turns. Rule two: always give a reason. Do you have a question about the rules?", "ルール1、じゅんばんに はなす。ルール2、かならず りゆうを いう。ルールに ついて しつもんは ある？", [
+    T("Rule two: take turns. Rule four: always give a reason. Do you have a question about the rules?", "ルール2、じゅんばんに はなす。ルール4、かならず りゆうを いう。ルールに ついて しつもんは ある？", [
       ["Yes. How long can each person speak?", "うん。ひとりが どのくらい はなせるの？", "Good question! Look at my timer.", "いい しつもん！ わたしの タイマーを みて。"],
       ["Yes. What if I don't agree with someone?", "うん。だれかの いけんに さんせい できない ときは どう するの？", "Good question! There's a special rule for that.", "いい しつもん！ それには とくべつな ルールが あるの。"],
     ]),

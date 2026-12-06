@@ -8,7 +8,7 @@
       "world": 39,
       "reviewed": "run9",
       "title": "The World Round Table",
-      "titleJa": "せかいの 円卓",
+      "titleJa": "せかいの えんたく",
       "school": {
         "grade": "高校中級",
         "topic": "Children from every continent sit at this table.：雲の 階段を のぼって 円卓の 会議場へ。地球儀の オービットと 6 人の 子どもたち、まだ くらい 6 つの ランタン",
@@ -36,13 +36,13 @@
       "tpr": [
         {
           "en": "Climb the cloud stairs!",
-          "ja": "雲の 階段を のぼって！",
+          "ja": "雲の かいだんを のぼって！",
           "action": "ひざを 上げて ふわふわ 足ぶみ",
           "emoji": "⬆️"
         },
         {
           "en": "Spin like a globe!",
-          "ja": "地球儀みたいに くるっと まわって！",
+          "ja": "ちきゅうぎみたいに くるっと まわって！",
           "action": "その場で ゆっくり 1 かい まわる",
           "emoji": "🌍"
         },
@@ -76,12 +76,12 @@
           "sustainable",
           "renewable"
         ],
-        "tipJa": "環境の ことばは パーツで できて いるよ。environment（environ ＋ ment ＝ 環境。m の まえの n を わすれずに）、sustainable（sustain ＋ able ＝ ずっと つづけられる）、renewable（re ＋ new ＋ able ＝ また あたらしく できる）。"
+        "tipJa": "かんきょうの ことばは パーツで できて いるよ。environment（environ ＋ ment ＝ かんきょう。m の まえの n を わすれずに）、sustainable（sustain ＋ able ＝ ずっと つづけられる）、renewable（re ＋ new ＋ able ＝ また あたらしく できる）。"
       },
       "vocab": [
         {
           "en": "globe",
-          "ja": "地球儀",
+          "ja": "ちきゅうぎ",
           "emoji": "🌍",
           "core": true
         },
@@ -106,7 +106,7 @@
       "teacherScript": "Hello, everyone! Last time, we said, Words can heal hearts. Today, we climb the cloud stairs at the very top of Heart Hill. The steps are soft and white, and they bounce a little under our feet. Birimo bounces the most. At the top, a huge door opens, and we walk into the Hall of the Round Table. In the middle stands a giant round table with a world map painted on it. Above the table floats a small, friendly globe with a big smile. He spins and says, Welcome, friends! I'm Orbit, the chair of this table. Every voice counts! Six children are sitting around the table with their teachers. Amina is from Africa, Priya is from Asia, Nadia is from Europe, Sam is from North America, Mateo is from South America, and Liam is from Oceania. One chair is empty. It's for Antarctica. Orbit laughs. No children live there, but the penguins send their hello! Haru says, Children from every continent sit at this table. Say it with me. Children from every continent sit at this table. Excellent! Orbit points to a golden sign on the wall. Let's read the sign. \"Welcome to the Hall of the Round Table. At this table, children from every continent meet to talk about our big, beautiful world. We share what we know, we listen to different ideas, and we look for answers together. In four weeks, this hall will hold the Children's World Conference. Every child at the table will have a chance to speak, and you will make new friends from all over the world. Around the table stand six lanterns. Right now, they are all dark. Each time you learn a new way of working together, something wonderful will happen. Remember, there are no small voices here. Every voice counts!\" When is the Children's World Conference? In four weeks. How many lanterns are there? Six, and right now they are all dark. Kiko touches one lantern gently. It feels cool and quiet, as if it is waiting for us. Now, phonics. Many environment words are built from parts. Environment is environ plus ment, so don't forget the n before the m. Sustainable is sustain plus able, so it can keep going. Renewable is re plus new plus able, so it can be made new again. Next time, we'll have lunch at the hall and learn about food.",
       "conversation": {
         "scene": "The friends enter the Hall of the Round Table and meet Orbit, the floating globe",
-        "sceneJa": "円卓の 会議場に 入って、うかぶ 地球儀の オービットに あう",
+        "sceneJa": "えんたくの 会議場に 入って、うかぶ ちきゅうぎの オービットに あう",
         "lines": [
           {
             "speaker": "Birimo",
@@ -116,7 +116,7 @@
           {
             "speaker": "Kiko",
             "en": "Look, a little globe is floating over the table. And it's talking!",
-            "ja": "見て、小さな 地球儀が テーブルの 上に うかんでる。しかも しゃべってる！"
+            "ja": "見て、小さな ちきゅうぎが テーブルの 上に うかんでる。しかも しゃべってる！"
           },
           {
             "speaker": "Ms. Emma",
@@ -155,7 +155,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ハルが オービットの やくを するよ。オービットが 円卓の 会議場を あんない して くれるよ。どの 大陸の 子が いるか きいたり、いちばん 知りたい 大陸と その りゆうを 話そう。オービットが「Why?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう。ほんとうの なまえや じゅうしょは いわなくて いいよ",
+          "goalJa": "ハルが オービットの やくを するよ。オービットが えんたくの 会議場を あんない して くれるよ。どの 大陸の 子が いるか きいたり、いちばん 知りたい 大陸と その りゆうを 話そう。オービットが「Why?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう。ほんとうの なまえや じゅうしょは いわなくて いいよ",
           "starterEn": "Let's pretend I'm Orbit, the floating globe. I'm the chair of the Round Table. Welcome to my hall! What do you see?",
           "targetExpressions": [
             "Children from every continent sit at this table.",
@@ -386,7 +386,7 @@
             "kind": "words",
             "lang": "en",
             "say": "Globe. A round model of the earth. It spins! Orbit is a little globe with a big smile. Globe!",
-            "subtitleJa": "globe。地球の まるい もけい。くるくる まわるよ！ オービットは 大きな えがおの 小さな 地球儀。地球儀！",
+            "subtitleJa": "globe。地球の まるい もけい。くるくる まわるよ！ オービットは 大きな えがおの 小さな ちきゅうぎ。ちきゅうぎ！",
             "subtitleEn": "Globe. A round model of the earth. It spins! Orbit is a little globe with a big smile. Globe!",
             "gesture": "mime",
             "slide": {
@@ -533,7 +533,7 @@
             "kind": "tpr",
             "lang": "en",
             "say": "Let's move! Climb the cloud stairs. Knees up, soft and bouncy! Now spin like a globe. Slowly!",
-            "subtitleJa": "からだを うごかそう！ 雲の かいだんを のぼって。ひざを 上げて、ふわふわ！ こんどは 地球儀みたいに まわって。ゆっくりね！",
+            "subtitleJa": "からだを うごかそう！ 雲の かいだんを のぼって。ひざを 上げて、ふわふわ！ こんどは ちきゅうぎみたいに まわって。ゆっくりね！",
             "subtitleEn": "Let's move! Climb the cloud stairs. Knees up, soft and bouncy! Now spin like a globe. Slowly!",
             "gesture": "mime",
             "slide": {
@@ -754,7 +754,7 @@
           "recycle",
           "conservation"
         ],
-        "tipJa": "環境の ことばの パーツ。pollution（pollute の e を とって ＋ ion ＝ よごれ）、recycle（re ＝ もう いちど ＋ cycle ＝ わ ＝ リサイクル する）、conservation（conserve の e を とって ＋ ation ＝ たいせつに まもる こと）。"
+        "tipJa": "かんきょうの ことばの パーツ。pollution（pollute の e を とって ＋ ion ＝ よごれ）、recycle（re ＝ もう いちど ＋ cycle ＝ わ ＝ リサイクル する）、conservation（conserve の e を とって ＋ ation ＝ たいせつに まもる こと）。"
       },
       "vocab": [
         {
@@ -1426,7 +1426,7 @@
           "deforestation",
           "global"
         ],
-        "tipJa": "環境の ことばの パーツ。ecosystem（eco ＝ 自然・すみか ＋ system ＝ 生態系）、deforestation（de ＝ とりさる ＋ forest ＝ 森 ＋ ation ＝ 森が へる こと）、global（globe の e を とって ＋ al ＝ 地球ぜんたいの）。"
+        "tipJa": "かんきょうの ことばの パーツ。ecosystem（eco ＝ 自然・すみか ＋ system ＝ しくみ。あわせて 生きものと 自然の つながり）、deforestation（de ＝ とりさる ＋ forest ＝ 森 ＋ ation ＝ 森が へる こと）、global（globe の e を とって ＋ al ＝ 地球ぜんたいの）。"
       },
       "vocab": [
         {
@@ -2098,7 +2098,7 @@
           "solar",
           "reusable"
         ],
-        "tipJa": "環境の ことばの パーツ。endangered（en ＋ danger ＋ ed ＝ きけんな じょうたいの・ぜつめつ しそうな）、solar（sol ＝ 太陽 ＋ ar。月は lunar）、reusable（re ＋ use の e を とって ＋ able ＝ くりかえし つかえる）。"
+        "tipJa": "かんきょうの ことばの パーツ。endangered（en ＋ danger ＋ ed ＝ きけんな じょうたいの・ぜつめつ しそうな）、solar（sol ＝ 太陽 ＋ ar。月は lunar）、reusable（re ＋ use の e を とって ＋ able ＝ くりかえし つかえる）。"
       },
       "vocab": [
         {
@@ -2163,7 +2163,7 @@
           {
             "speaker": "Kiko",
             "en": "A book about stars, because I want to learn about space. What about you?",
-            "ja": "星の 本。宇宙の ことを 知りたいから。ハルは？"
+            "ja": "星の 本。うちゅうの ことを 知りたいから。ハルは？"
           },
           {
             "speaker": "Haru",
@@ -2440,7 +2440,7 @@
             "kind": "words",
             "lang": "en",
             "say": "Rice field. A wet, green field where rice grows. Rice field!",
-            "subtitleJa": "rice field。お米が そだつ、水の はった みどりの 畑。田んぼ！",
+            "subtitleJa": "rice field。お米が そだつ、水を はった みどりの 土地。田んぼ！",
             "subtitleEn": "Rice field. A wet, green field where rice grows. Rice field!",
             "gesture": "open_hands",
             "slide": {
@@ -3108,7 +3108,7 @@
             "kind": "words",
             "lang": "en",
             "say": "Affect. To change something or someone. Rain affects our picnic. Oh no! Affect!",
-            "subtitleJa": "affect。なにかや だれかに かわりを おこす こと。雨は ピクニックに えいきょう するね。あらら！ えいきょう する！",
+            "subtitleJa": "affect。なにかや だれかを かえる こと。雨は ピクニックに えいきょう するね。あらら！ えいきょう する！",
             "subtitleEn": "Affect. To change something or someone. Rain affects our picnic. Oh no! Affect!",
             "gesture": "nod",
             "slide": {
@@ -3488,7 +3488,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, This challenge affects many countries. Today, Mateo from South America brings us a surprise. Orbit opens a round window in the hall, and through it we can see his uncle's farm, high in the green mountains. Mateo's uncle waves at us from a field of carrots. He pulls up a carrot with two legs, like a little dancer. Then he pulls up another one shaped like a heart, and a tiny one that looks like a smiling face. Birimo laughs. Can carrots dance? Mateo's uncle laughs, too, but then he explains that funny-shaped carrots are hard to sell. Many shops only want straight ones. I say, Let's think from a different point of view（見かた・立場）. A point of view is the way someone sees a problem from their own place. Kiko thinks about all that hard work and says, From the farmer's point of view, every carrot is precious. Say it with me. From the farmer's point of view, every carrot is precious. Super! Mateo shares an interview with his uncle. Let's read it. \"Mateo: Uncle, how long does it take to grow a carrot? Uncle: About three months. I plant the seeds, water them, pull the weeds and protect them from hungry rabbits. Mateo: What happens to carrots with funny shapes? Uncle: Some shops don't want them, because they think customers won't buy them. But they taste just as sweet as straight ones. Mateo: So what do you do with them? Uncle: I sell some at the village market, and some become carrot soup and juice. Mateo: What do you wish people knew? Uncle: That a carrot is a carrot, whatever its shape. From my point of view, every carrot is precious.\" How long does it take to grow a carrot? About three months. Do funny-shaped carrots taste different? No, they taste just as sweet. Now, phonics. Let's say big numbers. One million has six zeros. Ten million has seven zeros. One hundred million has eight zeros. Remember, we say two million, not two millions. Next time, Sam will tell us about his aunt's grocery shop.",
+      "teacherScript": "Hello, everyone! Last time, we said, This challenge affects many countries. Today, Mateo from South America brings us a surprise. Orbit opens a round window in the hall, and through it we can see his uncle's farm, high in the green mountains. Mateo's uncle waves at us from a field of carrots. He pulls up a carrot with two legs, like a little dancer. Then he pulls up another one shaped like a heart, and a tiny one that looks like a smiling face. Birimo laughs. Can carrots dance? Mateo's uncle laughs, too, but then he explains that funny-shaped carrots are hard to sell. Many shops only want straight ones. I say, Let's think from a different point of view（見かた・立場）. A point of view is the way someone sees a problem from their own place. Kiko thinks about all that hard work and says, From the farmer's point of view, every carrot is precious. Say it with me. From the farmer's point of view, every carrot is precious. Super! Mateo shares an interview with his uncle. Let's read it. \"Mateo: Uncle, how long does it take to grow a carrot? Uncle: About three months. I plant the seeds, water them, pull the weeds and protect them from hungry rabbits. Mateo: What happens to carrots with funny shapes? Uncle: Some shops don't want them, because they think customers won't buy them. But they taste just as sweet as straight ones. Mateo: So what do you do with them? Uncle: I sell some at the village market, and some become carrot soup and juice. Mateo: What do you wish people knew? Uncle: That a carrot is a carrot, whatever its shape. From my point of view, every carrot is precious.\" How long does it take to grow a carrot? About three months. Do funny-shaped carrots taste different? No, they taste just as sweet. Now, phonics. Let's say big numbers. One million has six zeros. Ten million has seven zeros. One hundred million has eight zeros. Remember, we say two million, not two millions. Next time, Sam will tell us about his aunt's grocery store.",
       "conversation": {
         "scene": "Through a window in the hall, the friends visit Mateo's uncle's carrot field",
         "sceneJa": "会議場の まどから マテオの おじさんの にんじん畑を 見る",
@@ -4104,7 +4104,7 @@
       },
       "vocab": [
         {
-          "en": "grocery shop",
+          "en": "grocery store",
           "ja": "食料品店",
           "emoji": "🏪",
           "core": true
@@ -4128,9 +4128,9 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, From the farmer's point of view, every carrot is precious. Today, we look at food from a shop's point of view. Sam from North America tells us about his aunt. She runs a small grocery shop on a busy street, with baskets of apples, bananas and tomatoes out front. Every morning, she opens the doors at seven, and her neighbors stop by for fresh bread and fruit. Birimo asks, Why would a shop throw away good food? Sam explains that many customers pick only the shiniest, roundest apples. The ones with little spots stay on the shelf. Also, every package has a date label, and some people won't buy anything when the date is close. Riko nods and says, Shops throw away food because customers want perfect fruit. Say it with me. Shops throw away food because customers want perfect fruit. Nice job! But Sam's aunt had an idea. Let's read the notice in her shop window. \"Hello, shoppers! Meet our new Wonky Veggie Boxes! Inside each box, you'll find carrots with two legs, bumpy potatoes, tiny apples and tomatoes in funny shapes. They look a little different, but they taste just as delicious. Each box costs less than regular vegetables, so you save money, too. And please remember, a best-by date tells you when food is at its best. Food is often still good after that date, so look, smell and ask a grown-up. Every box you buy helps farmers and keeps good food from being thrown away. Ask us about this week's box. Thank you for shopping with us!\" What's inside a Wonky Veggie Box? Carrots with two legs, bumpy potatoes, tiny apples and funny-shaped tomatoes. What does a best-by date tell you? When food is at its best. Sam says the boxes sell out every Friday, and his aunt throws away much less food now! Now, phonics. Here are even bigger numbers. One billion has nine zeros. About eight billion people live on Earth, so eight billion is a very big number. Two point five million means two and a half million. Next time, Liam will tell us about plastic and the sea.",
+      "teacherScript": "Hello, everyone! Last time, we said, From the farmer's point of view, every carrot is precious. Today, we look at food from a shop's point of view. Sam from North America tells us about his aunt. She runs a small grocery store on a busy street, with baskets of apples, bananas and tomatoes out front. Every morning, she opens the doors at seven, and her neighbors stop by for fresh bread and fruit. Birimo asks, Why would a shop throw away good food? Sam explains that many customers pick only the shiniest, roundest apples. The ones with little spots stay on the shelf. Also, every package has a date label, and some people won't buy anything when the date is close. Riko nods and says, Shops throw away food because customers want perfect fruit. Say it with me. Shops throw away food because customers want perfect fruit. Nice job! But Sam's aunt had an idea. Let's read the notice in her shop window. \"Hello, shoppers! Meet our new Wonky Veggie Boxes! Inside each box, you'll find carrots with two legs, bumpy potatoes, tiny apples and tomatoes in funny shapes. They look a little different, but they taste just as delicious. Each box costs less than regular vegetables, so you save money, too. And please remember, a best-by date tells you when food is at its best. Food is often still good after that date, so look, smell and ask a grown-up. Every box you buy helps farmers and keeps good food from being thrown away. Ask us about this week's box. Thank you for shopping with us!\" What's inside a Wonky Veggie Box? Carrots with two legs, bumpy potatoes, tiny apples and funny-shaped tomatoes. What does a best-by date tell you? When food is at its best. Sam says the boxes sell out every Friday, and his aunt throws away much less food now! Now, phonics. Here are even bigger numbers. One billion has nine zeros. About eight billion people live on Earth, so eight billion is a very big number. Two point five million means two and a half million. Next time, Liam will tell us about plastic and the sea.",
       "conversation": {
-        "scene": "Sam tells the friends about his aunt's grocery shop and her wonky veggie boxes",
+        "scene": "Sam tells the friends about his aunt's grocery store and her wonky veggie boxes",
         "sceneJa": "サムの おばさんの 食料品店と ふぞろい やさいの はこの 話を きく",
         "lines": [
           {
@@ -4181,7 +4181,7 @@
         ],
         "aiTask": {
           "goalJa": "キコが サムの おばさんの やくを するよ。サムの おばさんと お店の 立場から 食べものの むだを 考えよう。Shops throw away food because ～. を つかって りゆうを いおう。おばさんが「What about the customers?」と きいたら お客さんの 立場から 考えよう。6 かい いじょう やりとり しよう",
-          "starterEn": "Let's pretend I'm Sam's aunt. Welcome to my grocery shop! Sometimes I have to throw away good food. Do you have a question?",
+          "starterEn": "Let's pretend I'm Sam's aunt. Welcome to my grocery store! Sometimes I have to throw away good food. Do you have a question?",
           "targetExpressions": [
             "Shops throw away food because customers want perfect fruit.",
             "Why would a shop throw away good food? ― Because some customers only want shiny apples.",
@@ -4193,7 +4193,7 @@
           "turns": [
             {
               "partner": {
-                "en": "Let's pretend I'm Sam's aunt. Welcome to my grocery shop! Sometimes I have to throw away good food. Do you have a question?",
+                "en": "Let's pretend I'm Sam's aunt. Welcome to my grocery store! Sometimes I have to throw away good food. Do you have a question?",
                 "ja": "わたしは サムの おばさんって ことに しよう。わたしの しょくりょうひんてんへ ようこそ！ ときどき まだ たべられる ものを すてなければ ならないの。なにか しつもんは ある？"
               },
               "answers": [
@@ -4331,9 +4331,9 @@
           {
             "kind": "greet",
             "lang": "en",
-            "say": "Hi, everyone! Last time, we said, From the farmer's point of view, every carrot is precious. Today, Sam tells us about his aunt. She runs a little grocery shop!",
+            "say": "Hi, everyone! Last time, we said, From the farmer's point of view, every carrot is precious. Today, Sam tells us about his aunt. She runs a little grocery store!",
             "subtitleJa": "みんな、やあ！ まえの かいは「のうかの 人の 立場から 見ると、どの にんじんも たいせつ」と いったね。きょうは サムが おばさんの 話を して くれるよ。小さな 食料品店を やって いるの！",
-            "subtitleEn": "Hi, everyone! Last time, we said, From the farmer's point of view, every carrot is precious. Today, Sam tells us about his aunt. She runs a little grocery shop!",
+            "subtitleEn": "Hi, everyone! Last time, we said, From the farmer's point of view, every carrot is precious. Today, Sam tells us about his aunt. She runs a little grocery store!",
             "gesture": "wave",
             "slide": {
               "title": "Welcome!",
@@ -4362,14 +4362,14 @@
           {
             "kind": "words",
             "lang": "en",
-            "say": "Grocery shop. A shop that sells food, like bread, fruit and milk. Grocery shop!",
-            "subtitleJa": "grocery shop。パンや くだものや ぎゅうにゅう みたいな 食べものを 売る お店。食料品店！",
-            "subtitleEn": "Grocery shop. A shop that sells food, like bread, fruit and milk. Grocery shop!",
+            "say": "Grocery store. A store that sells food, like bread, fruit and milk. Grocery store!",
+            "subtitleJa": "grocery store。パンや くだものや ぎゅうにゅう みたいな 食べものを 売る お店。食料品店！",
+            "subtitleEn": "Grocery store. A store that sells food, like bread, fruit and milk. Grocery store!",
             "gesture": "point",
             "slide": {
               "title": "Words",
               "items": [
-                "grocery shop"
+                "grocery store"
               ],
               "emoji": "🏪"
             },
@@ -4849,8 +4849,8 @@
             },
             {
               "partner": {
-                "en": "Look at this photo of my beach. We're all wearing gloves! My class did a beach clean-up last month. Ask me about it!",
-                "ja": "ぼくの はまべの この しゃしんを みて。みんな てぶくろを して いるよ！ せんげつ クラスで かいがん そうじを したんだ。それに ついて きいて みて！"
+                "en": "Look at this photo of my beach. We're all wearing gloves! My class did a beach clean-up last Saturday. Ask me about it!",
+                "ja": "ぼくの はまべの この しゃしんを みて。みんな てぶくろを して いるよ！ この まえの どようびに クラスで かいがん そうじを したんだ。それに ついて きいて みて！"
               },
               "answers": [
                 {
@@ -5659,7 +5659,7 @@
             "kind": "words",
             "lang": "en",
             "say": "Tally chart. Little lines for counting. One, two, three, four, and one line across makes five! Tally chart!",
-            "subtitleJa": "tally chart。かぞえる ための 小さな 線。1、2、3、4、そして よこに 1 本で 5！ 正の字の ひょう！",
+            "subtitleJa": "tally chart。かぞえる ための 小さな 線。1、2、3、4、そして 4 本を よこぎる 線 1 本で 5！ 正の字の ひょう！",
             "subtitleEn": "Tally chart. Little lines for counting. One, two, three, four, and one line across makes five! Tally chart!",
             "gesture": "mime",
             "slide": {
@@ -6258,7 +6258,7 @@
             "kind": "greet",
             "lang": "en",
             "say": "Hello, everybody! Last time, we said, It seems that more people are recycling. Today is a big day. We give a presentation to the whole Round Table!",
-            "subtitleJa": "みんな、こんにちは！ まえの かいは「リサイクル する 人が ふえて いる みたい」と いったね。きょうは 大きな 日。円卓の みんなの まえで 発表するよ！",
+            "subtitleJa": "みんな、こんにちは！ まえの かいは「リサイクル する 人が ふえて いる みたい」と いったね。きょうは 大きな 日。えんたくの みんなの まえで 発表するよ！",
             "subtitleEn": "Hello, everybody! Last time, we said, It seems that more people are recycling. Today is a big day. We give a presentation to the whole Round Table!",
             "gesture": "wave",
             "slide": {
@@ -6624,7 +6624,7 @@
         },
         {
           "en": "Spin like a globe!",
-          "ja": "地球儀みたいに まわって！",
+          "ja": "ちきゅうぎみたいに まわって！",
           "action": "その場で ゆっくり くるっと まわる",
           "emoji": "🌍"
         },
@@ -6689,7 +6689,7 @@
       "teacherScript": "Hello, everyone! Last time, we said, Moreover, it saves money. Therefore, we should share extra food. Two lanterns are shining beside the round table now, and the Lantern of Many Views shines the warmest. This morning, Orbit spins slowly above the table and says, Every voice counts! Today, we'll learn how to have a debate. A debate（ディベート） is a special kind of talk. Haru looks a little worried. Is it a fight? Orbit laughs. Not at all! In a debate, two teams share different opinions. Say it with me. In a debate, two teams share different opinions. Great! One team says yes to a topic, and the other team says no. Both teams listen carefully and give reasons. Birimo puts on a pair of glasses with no glass in them. I'm playing a very serious judge! Hmm, hmm. Everybody giggles. Then a sign appears over the table. Let's read Orbit's debate rules. \"Welcome to the Round Table Debate! Here are our six rules. Rule one: There are two teams. One team agrees with the topic, and the other team does not. Rule two: Take turns. Only one person speaks at a time, and everyone else listens. Rule three: Watch the timer. Each speaker has one minute, so speak clearly and don't rush. Rule four: Use reasons and facts. Don't just say, I'm right! Explain why. Rule five: Disagree with ideas, not people. You can say, I see your point, but... Never laugh at anyone. Rule six: When the debate is over, thank the other team. Remember, a debate is not about winning. It is about thinking more deeply, together. Every voice counts!\" How long can each speaker talk? One minute. What should you do when the debate is over? Thank the other team. Amina raises her hand. In my class, we had a debate about longer lunch breaks. It was really fun, because I heard ideas I had never thought of. Mateo nods. And we all shook hands at the end. Now, phonics. In a debate, say your main idea strongly and clearly. Slow down, look up, and stress the most important word. Our MAIN point is. Let me explain WHY. This is the KEY point. Then let your voice fall at the end. Next time, Orbit will give us our debate topic, and Haru and Riko will get their side.",
       "conversation": {
         "scene": "Orbit explains the rules of a debate at the round table",
-        "sceneJa": "円卓で オービットが ディベートの ルールを せつめい する",
+        "sceneJa": "えんたくで オービットが ディベートの ルールを せつめい する",
         "lines": [
           {
             "speaker": "Haru",
@@ -6775,8 +6775,8 @@
             },
             {
               "partner": {
-                "en": "Rule one: take turns. Rule two: always give a reason. Do you have a question about the rules?",
-                "ja": "ルール1、じゅんばんに はなす。ルール2、かならず りゆうを いう。ルールに ついて しつもんは ある？"
+                "en": "Rule two: take turns. Rule four: always give a reason. Do you have a question about the rules?",
+                "ja": "ルール2、じゅんばんに はなす。ルール4、かならず りゆうを いう。ルールに ついて しつもんは ある？"
               },
               "answers": [
                 {
@@ -7073,7 +7073,7 @@
             "kind": "tpr",
             "lang": "en",
             "say": "Spin like a globe! Round and round, like Orbit. Stop! Shake hands with the other team!",
-            "subtitleJa": "地球儀みたいに まわって！ オービットみたいに くるくる。ストップ！ あいての チームと あくしゅ して！",
+            "subtitleJa": "ちきゅうぎみたいに まわって！ オービットみたいに くるくる。ストップ！ あいての チームと あくしゅ して！",
             "gesture": "mime",
             "slide": {
               "title": "Let's move!",
@@ -7976,7 +7976,7 @@
           {
             "speaker": "Haru",
             "en": "Our first point is that gardens teach us about food.",
-            "ja": "わたしたちの 1 つめの ポイントは、畑で 食べものに ついて まなべる ことです。"
+            "ja": "ぼくたちの 1 つめの ポイントは、畑で 食べものに ついて まなべる ことです。"
           },
           {
             "speaker": "Kiko",
@@ -8570,12 +8570,12 @@
           "We do not agree",
           "The other team said"
         ],
-        "tipJa": "反論する ときは おちついて、でも だいじな ところは つよく。we disagree（disa・「gree」） because（はんたいです。なぜなら。GREE を つよく）、we do NOT agree（さんせい しません。NOT を つよく）、the other（「oth」・er） team said（あいての チームは ～と いいました）。人では なく 意見に こたえよう。"
+        "tipJa": "はんろんする ときは おちついて、でも だいじな ところは つよく。we disagree（disa・「gree」） because（はんたいです。なぜなら。GREE を つよく）、we do NOT agree（さんせい しません。NOT を つよく）、the other（「oth」・er） team said（あいての チームは ～と いいました）。人では なく 意見に こたえよう。"
       },
       "vocab": [
         {
           "en": "rebuttal",
-          "ja": "反論",
+          "ja": "はんろん",
           "emoji": "🛡️",
           "core": true,
           "abstract": true
@@ -8601,7 +8601,7 @@
       "teacherScript": "Hello, everyone! Last time, we said, Our first point is that gardens teach us about food. Today, it's the no team's turn. Kiko and Birimo listened carefully to the yes team. Now they must give a rebuttal. A rebuttal is an answer that shows a problem with the other team's idea. Orbit reminds everyone, Remember rule five. Disagree with ideas, not people. Kiko takes a deep breath. Gardens are lovely, but they need a lot of work. Who waters the plants every day? Who pulls the weeds? Birimo nods seriously. I'm playing a very tired gardener! He pretends to carry a heavy watering can and flops onto a cushion. Then Kiko says it clearly. We disagree because gardens take a lot of time. Say it with me. We disagree because gardens take a lot of time. Well done! Notice how Kiko starts. She doesn't say, You're wrong! She says, We disagree because, and then she gives a reason. Nadia helps the no team write their rebuttal card. Let's read it. \"Rebuttal Card. The other team said that gardens teach us about food. That is a good point, and we agree that learning about food is important. However, we disagree because gardens take a lot of time. Plants need water every day, and weeds grow very fast. Teachers and students are already busy with lessons, clubs and tests. Also, what happens during the long summer vacation? Nobody is at school, so the plants might dry up. A garden needs a lot of water, too, and in some places water is precious. Instead of a big garden, students could visit a farm or grow herbs in small pots in the classroom. These ideas teach us about food, too, but they take much less time.\" What could happen during summer vacation? The plants might dry up. What ideas does the no team give instead of a big garden? Visiting a farm or growing herbs in small pots. Haru scratches his head. Hmm, summer vacation. That's a tough one. Riko smiles. Good point! Now we have to think harder. That's the magic of a debate. Now, phonics. When you disagree, stay calm, but say the key word strongly. We disagree because. We do NOT agree. The other team said. Stress the big sound, then fall at the end. Next time, we'll have a real mini debate, with Orbit as our timer!",
       "conversation": {
         "scene": "The no team gives a rebuttal about time and summer vacation",
-        "sceneJa": "はんたいチームが 時間と 夏休みの ことで 反論 する",
+        "sceneJa": "はんたいチームが 時間と 夏休みの ことで はんろん する",
         "lines": [
           {
             "speaker": "Birimo",
@@ -8611,7 +8611,7 @@
           {
             "speaker": "Haru",
             "en": "Ha ha! So, what is your team's rebuttal?",
-            "ja": "あはは！ それで、そっちの チームの 反論は？"
+            "ja": "あはは！ それで、そっちの チームの はんろんは？"
           },
           {
             "speaker": "Kiko",
@@ -8645,7 +8645,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "リコは さんせいチームの オービット。リコが「Schools should have gardens because ～.」と いったら We disagree because ～. で 反論 しよう。リコが いいかえして きたら、べつの りゆう（時間・水・夏休み）を いおう。人では なく 意見に はんたい しよう。6 かい いじょう やりとり しよう",
+          "goalJa": "リコは さんせいチームの オービット。リコが「Schools should have gardens because ～.」と いったら We disagree because ～. で はんろん しよう。リコが いいかえして きたら、べつの りゆう（時間・水・夏休み）を いおう。人では なく 意見に はんたい しよう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Orbit on the yes team, and you're on the no team. Schools should have gardens because gardens teach us about food. What's your rebuttal?",
           "targetExpressions": [
             "We disagree because gardens take a lot of time.",
@@ -8829,7 +8829,7 @@
             "kind": "words",
             "lang": "en",
             "say": "Rebuttal. An answer that shows a problem with the other team's idea. Like a shield! Rebuttal!",
-            "subtitleJa": "rebuttal。あいての チームの 意見の 問題を しめす こたえ。たての ように！ 反論！",
+            "subtitleJa": "rebuttal。あいての チームの 意見の 問題を しめす こたえ。たての ように！ はんろん！",
             "gesture": "mime",
             "slide": {
               "title": "Words",
@@ -8893,7 +8893,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Birimo plays a very tired gardener. Phew! Watering, weeding, and watering again! Haru asks, What is your team's rebuttal? Kiko says calmly, We disagree because gardens take a lot of time.",
-            "subtitleJa": "ビリモは とても つかれた 畑の 人の まね。「ふう！ 水やり、草とり、また 水やり！」 ハルくん「きみたちの 反論は？」 キコちゃんは おちついて「わたしたちは はんたいです。畑には たくさんの 時間が かかるからです。」",
+            "subtitleJa": "ビリモは とても つかれた 畑の 人の まね。「ふう！ 水やり、草とり、また 水やり！」 ハルくん「きみたちの はんろんは？」 キコちゃんは おちついて「わたしたちは はんたいです。畑には たくさんの 時間が かかるからです。」",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
@@ -9080,7 +9080,7 @@
             "kind": "check",
             "lang": "en",
             "say": "Quiz time! Which is a good rebuttal? A, Your idea is silly! B, Good point, but what about summer vacation? Think!",
-            "subtitleJa": "クイズ！ いい 反論は どっち？ A、「その 意見は ばかみたい！」 B、「いい ポイント。でも 夏休みは？」 かんがえて！",
+            "subtitleJa": "クイズ！ いい はんろんは どっち？ A、「その 意見は ばかみたい！」 B、「いい ポイント。でも 夏休みは？」 かんがえて！",
             "gesture": "think",
             "slide": {
               "title": "Quiz",
@@ -9160,7 +9160,7 @@
       "tpr": [
         {
           "en": "Spin like a globe!",
-          "ja": "地球儀みたいに まわって！",
+          "ja": "ちきゅうぎみたいに まわって！",
           "action": "くるくる まわって ぴたっと とまる",
           "emoji": "🌍"
         },
@@ -9577,7 +9577,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Kiko gives the rebuttal. Haru answers, Radishes and lettuce grow really fast. Kiko smiles and says, Good point! Thank you for a great debate. Riko says, Thank you, too! And look, the third lantern is shining!",
-            "subtitleJa": "キコちゃんが 反論。ハルくんは「ラディッシュと レタスは すごく はやく そだつよ。」 キコちゃんは にっこり。「いい ポイント！ すてきな ディベートを ありがとう。」 リコちゃん「こちらこそ ありがとう！」 見て、3 つめの ランタンが ひかって いるよ！",
+            "subtitleJa": "キコちゃんが はんろん。ハルくんは「ラディッシュと レタスは すごく はやく そだつよ。」 キコちゃんは にっこり。「いい ポイント！ すてきな ディベートを ありがとう。」 リコちゃん「こちらこそ ありがとう！」 見て、3 つめの ランタンが ひかって いるよ！",
             "gesture": "clap",
             "slide": {
               "title": "Talk",
@@ -9632,7 +9632,7 @@
             "kind": "tpr",
             "lang": "en",
             "say": "Let's move! Spin like a globe! Now be the timer. Tick, tock, like a timer! Swing your arm. Tick, tock!",
-            "subtitleJa": "からだを うごかそう！ 地球儀みたいに まわって！ こんどは タイマーに なって。タイマーみたいに チク、タク！ うでを ふって。チク、タク！",
+            "subtitleJa": "からだを うごかそう！ ちきゅうぎみたいに まわって！ こんどは タイマーに なって。タイマーみたいに チク、タク！ うでを ふって。チク、タク！",
             "gesture": "mime",
             "slide": {
               "title": "Let's move!",
@@ -9803,7 +9803,7 @@
       "world": 39,
       "reviewed": "run9",
       "title": "One Solution Is…",
-      "titleJa": "1 つの 解決策は…",
+      "titleJa": "1 つの かいけつさくは…",
       "school": {
         "grade": "高校中級",
         "topic": "One solution is to share extra food.：サムの 町の わけあい れいぞうこ。あまった 食べものを わける（One solution is ～.）",
@@ -9811,7 +9811,7 @@
         "expressions": [
           {
             "en": "One solution is to share extra food.",
-            "ja": "1 つの 解決策は、あまった 食べものを わける ことです。",
+            "ja": "1 つの かいけつさくは、あまった 食べものを わける ことです。",
             "core": true
           },
           {
@@ -9843,7 +9843,7 @@
         },
         {
           "en": "Write on the solution board!",
-          "ja": "解決策ボードに 書いて！",
+          "ja": "かいけつさくボードに 書いて！",
           "action": "空中に 大きく 字を 書く",
           "emoji": "📝"
         },
@@ -9876,7 +9876,7 @@
       "vocab": [
         {
           "en": "solution board",
-          "ja": "解決策ボード",
+          "ja": "かいけつさくボード",
           "emoji": "📋",
           "core": true,
           "abstract": true
@@ -9903,7 +9903,7 @@
       "teacherScript": "Hello, everyone! Last time, we said, Thank you. Now, the other team, please. The mini debate was fun, but today Orbit has a new challenge. We've talked about problems. Now, let's look for solutions! A solution is an idea that helps fix a problem. Orbit spins over the part of the map that says food waste. Remember, about one third of food is wasted. What can we do about it? Sam raises his hand first. In my town, there is a sharing fridge at the community center. People put extra food inside, and anyone who needs it can take some. Haru's eyes go wide. Anyone? For free? Sam nods. Yes. A bakery brings bread at the end of the day, and families bring vegetables from their gardens. Riko writes on the solution board. One solution is to share extra food. Say it with me. One solution is to share extra food. Fantastic! Kiko adds another idea. At school, we could have a sharing shelf. If you don't want your apple, you put it on the shelf, and someone else can enjoy it. Birimo raises both hands. I'm playing a hungry squirrel! I'll take all the nuts! I laugh. Then the shelf wouldn't be fair, Birimo. Let's read the notice on Sam's sharing fridge. \"Welcome to the Sharing Fridge! This fridge belongs to everyone in our neighborhood. Please share extra food that is fresh and clean, such as fruit, vegetables, bread and sealed packages. Please write today's date on a sticker before you put food inside. However, please don't bring raw meat or fish, because they go bad quickly. Volunteers check the fridge every morning and every evening. Therefore, the food stays safe and the fridge stays clean. Take what you need, and leave some for others. For example, last week a bakery shared twenty loaves of bread, and every loaf found a home. Thank you for helping us waste less food!\" Why shouldn't people bring raw meat or fish? Because they go bad quickly. How many loaves of bread did the bakery share? Twenty. Now, phonics. Linking words guide the listener. Stress the strong part and take a short pause after the comma. However, pause, shows a different idea. Therefore, pause, shows a result. For example, pause, gives an example. Next time, Nadia will show us how her whole town saves energy.",
       "conversation": {
         "scene": "The friends talk about solutions to food waste, like Sam's sharing fridge",
-        "sceneJa": "サムの わけあい れいぞうこなど、食べものの むだの 解決策を 話しあう",
+        "sceneJa": "サムの わけあい れいぞうこなど、食べものの むだの かいけつさくを 話しあう",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -9913,7 +9913,7 @@
           {
             "speaker": "Riko",
             "en": "One solution is to share extra food.",
-            "ja": "1 つの 解決策は、あまった 食べものを わける ことです。"
+            "ja": "1 つの かいけつさくは、あまった 食べものを わける ことです。"
           },
           {
             "speaker": "Haru",
@@ -9948,11 +9948,11 @@
           {
             "speaker": "Ms. Emma",
             "en": "Great thinking. A good solution thinks about safety, too.",
-            "ja": "いい 考えね。よい 解決策は あんぜんの ことも 考えるのよ。"
+            "ja": "いい 考えね。よい かいけつさくは あんぜんの ことも 考えるのよ。"
           }
         ],
         "aiTask": {
-          "goalJa": "ビリモが サムの やくを するよ。サムと 食べものの むだの 解決策を 話そう。One solution is to ～. で アイデアを 出そう。ビリモが「What if the food goes bad?」など しんぱいな 点を いったら、どう すれば いいか こたえよう。6 かい いじょう やりとり しよう",
+          "goalJa": "ビリモが サムの やくを するよ。サムと 食べものの むだの かいけつさくを 話そう。One solution is to ～. で アイデアを 出そう。ビリモが「What if the food goes bad?」など しんぱいな 点を いったら、どう すれば いいか こたえよう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Sam. Food waste is a big problem. Do you have a question for me?",
           "targetExpressions": [
             "One solution is to share extra food.",
@@ -10112,7 +10112,7 @@
             "kind": "greet",
             "lang": "en",
             "say": "Hello, problem solvers! Last time, we said, Thank you. Now, the other team, please. Today, Orbit says, Now, let's find solutions!",
-            "subtitleJa": "こんにちは、もんだい かいけつ チーム！ まえの かいは「ありがとう。では、あいての チーム、どうぞ。」と いったね。きょう オービットは「さあ、解決策を さがそう！」と いうよ。",
+            "subtitleJa": "こんにちは、もんだい かいけつ チーム！ まえの かいは「ありがとう。では、あいての チーム、どうぞ。」と いったね。きょう オービットは「さあ、かいけつさくを さがそう！」と いうよ。",
             "gesture": "wave",
             "slide": {
               "title": "Welcome!",
@@ -10127,7 +10127,7 @@
             "kind": "goal",
             "lang": "en",
             "say": "Today's goal. Share a solution to a problem. One solution is to, and then your idea.",
-            "subtitleJa": "きょうの ゴール。もんだいの 解決策を つたえよう。「One solution is to」の あとに あなたの アイデア。",
+            "subtitleJa": "きょうの ゴール。もんだいの かいけつさくを つたえよう。「One solution is to」の あとに あなたの アイデア。",
             "gesture": "point",
             "slide": {
               "title": "Goal",
@@ -10192,7 +10192,7 @@
             "kind": "words",
             "lang": "en",
             "say": "Solution board. A big board for ideas that fix a problem. Solution board!",
-            "subtitleJa": "solution board。もんだいを なおす アイデアを 書く 大きな ボード。解決策ボード！",
+            "subtitleJa": "solution board。もんだいを なおす アイデアを 書く 大きな ボード。かいけつさくボード！",
             "gesture": "mime",
             "slide": {
               "title": "Words",
@@ -10208,7 +10208,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "About one third of food is wasted. I ask, What can we do about it? Riko says, One solution is to share extra food. Haru says, Like Sam's sharing fridge? Anyone can take food from it.",
-            "subtitleJa": "食べものの やく 3 分の 1 が すてられて いるよ。わたしが きくよ。「どう したら いい？」 リコちゃん「1 つの 解決策は、あまった 食べものを わける ことです。」 ハルくん「サムの わけあい れいぞうこ みたいに？ だれでも 食べものを もらえるんだ。」",
+            "subtitleJa": "食べものの やく 3 分の 1 が すてられて いるよ。わたしが きくよ。「どう したら いい？」 リコちゃん「1 つの かいけつさくは、あまった 食べものを わける ことです。」 ハルくん「サムの わけあい れいぞうこ みたいに？ だれでも 食べものを もらえるんだ。」",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
@@ -10295,7 +10295,7 @@
             "kind": "tpr",
             "lang": "en",
             "say": "Write on the solution board! Big letters. Now share with your friend! Here you are!",
-            "subtitleJa": "解決策ボードに 書いて！ 大きな 字で。こんどは 友だちと わけて！ はい、どうぞ！",
+            "subtitleJa": "かいけつさくボードに 書いて！ 大きな 字で。こんどは 友だちと わけて！ はい、どうぞ！",
             "gesture": "mime",
             "slide": {
               "title": "Let's move!",
@@ -10331,7 +10331,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Repeat after me. One solution is to share extra food.",
-            "subtitleJa": "まねして いってね。「1 つの 解決策は、あまった 食べものを わける ことです。」",
+            "subtitleJa": "まねして いってね。「1 つの かいけつさくは、あまった 食べものを わける ことです。」",
             "gesture": "nod",
             "slide": {
               "title": "Say it!",
@@ -10426,7 +10426,7 @@
             "kind": "wrap",
             "lang": "en",
             "say": "Fantastic! You can share a solution, ask what if, and think about safety. Next, go and talk with Birimo! See you!",
-            "subtitleJa": "すばらしい！ 解決策を つたえて、「もし ～ だったら？」と きいて、あんぜんの ことも かんがえられるね。このあと ビリモと おはなし してね！ またね！",
+            "subtitleJa": "すばらしい！ かいけつさくを つたえて、「もし ～ だったら？」と きいて、あんぜんの ことも かんがえられるね。このあと ビリモと おはなし してね！ またね！",
             "gesture": "clap",
             "slide": {
               "title": "Today's wrap-up",
@@ -10740,8 +10740,8 @@
           {
             "kind": "greet",
             "lang": "en",
-            "say": "Hi, everyone! Last time, Riko said, One solution is to share extra food. Tonight, Nadia shows us her town at night. It's so dark! Why?",
-            "subtitleJa": "やあ、みんな！ まえの かい、リコちゃんは「1 つの 解決策は、あまった 食べものを わける ことです。」と いったね。こんやは ナディアが じぶんの 町の 夜を 見せて くれるよ。すごく くらい！どうして？",
+            "say": "Hi, everyone! Last time, Riko said, One solution is to share extra food. Today, Nadia shows us her town at night. It's so dark! Why?",
+            "subtitleJa": "やあ、みんな！ まえの かい、リコちゃんは「1 つの かいけつさくは、あまった 食べものを わける ことです。」と いったね。きょうは ナディアが じぶんの 町の 夜を 見せて くれるよ。すごく くらい！どうして？",
             "gesture": "wave",
             "slide": {
               "title": "Welcome!",
@@ -10750,7 +10750,7 @@
               ],
               "emoji": "🌃"
             },
-            "subtitleEn": "Hi, everyone! Last time, Riko said, One solution is to share extra food. Tonight, Nadia shows us her town at night. It's so dark! Why?"
+            "subtitleEn": "Hi, everyone! Last time, Riko said, One solution is to share extra food. Today, Nadia shows us her town at night. It's so dark! Why?"
           },
           {
             "kind": "goal",
@@ -11084,7 +11084,7 @@
         "expressions": [
           {
             "en": "Small actions can make a big difference.",
-            "ja": "小さな 行動が 大きな ちがいを うむ ことが できるよ。",
+            "ja": "小さな 行動でも 大きな ちがいを 生み出せるよ。",
             "core": true
           },
           {
@@ -11190,7 +11190,7 @@
           {
             "speaker": "Haru",
             "en": "Don't worry, Kiko. Small actions can make a big difference.",
-            "ja": "だいじょうぶだよ、キコ。小さな 行動が 大きな ちがいを うむ ことが できるよ。"
+            "ja": "だいじょうぶだよ、キコ。小さな 行動でも 大きな ちがいを 生み出せるよ。"
           },
           {
             "speaker": "Riko",
@@ -11610,7 +11610,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Repeat after me. Small actions can make a big difference.",
-            "subtitleJa": "まねして いってね。「小さな 行動が 大きな ちがいを うむ ことが できるよ。」",
+            "subtitleJa": "まねして いってね。「小さな 行動でも 大きな ちがいを 生み出せるよ。」",
             "gesture": "nod",
             "slide": {
               "title": "Say it!",
@@ -12415,7 +12415,7 @@
         },
         {
           "en": "Spin like a globe and cheer!",
-          "ja": "地球儀みたいに まわって ばんざい！",
+          "ja": "ちきゅうぎみたいに まわって ばんざい！",
           "action": "くるっと まわって りょう手を あげる",
           "emoji": "🌍"
         }
@@ -12889,7 +12889,7 @@
             "kind": "tpr",
             "lang": "en",
             "say": "Hang up a poster! Up high, nice and straight. Now spin like a globe and cheer! Hooray!",
-            "subtitleJa": "ポスターを はって！ 高く、まっすぐ。こんどは 地球儀みたいに まわって ばんざい！ やったー！",
+            "subtitleJa": "ポスターを はって！ 高く、まっすぐ。こんどは ちきゅうぎみたいに まわって ばんざい！ やったー！",
             "gesture": "mime",
             "slide": {
               "title": "Let's move!",
@@ -13087,7 +13087,7 @@
         },
         {
           "en": "Spin like a globe!",
-          "ja": "地球儀みたいに くるっと まわって！",
+          "ja": "ちきゅうぎみたいに くるっと まわって！",
           "action": "その場で ゆっくり 1 かい まわる",
           "emoji": "🌍"
         }
@@ -13185,7 +13185,7 @@
           {
             "speaker": "Birimo",
             "en": "Ding! Done! One minute and fifty seconds. Perfect!",
-            "ja": "チーン！ おわり！ 1 分 50 びょう。かんぺき！"
+            "ja": "チリン！ おわり！ 1 分 50 びょう。かんぺき！"
           }
         ],
         "aiTask": {
@@ -13341,7 +13341,7 @@
             "kind": "greet",
             "lang": "en",
             "say": "Hello, everyone! Last time, we made a three-step action plan. Now the Children's World Conference is only one week away! Orbit is spinning with excitement.",
-            "subtitleJa": "みんな、こんにちは！ まえの かいは 3 つの ステップの アクションプランを 作ったね。こども国際会議まで、もう あと 1 しゅうかん！ オービットは わくわくして くるくる まわって いるよ。",
+            "subtitleJa": "みんな、こんにちは！ まえの かいは 3 つの ステップの 行動計画を 作ったね。こども国際会議まで、もう あと 1 しゅうかん！ オービットは わくわくして くるくる まわって いるよ。",
             "subtitleEn": "Hello, everyone! Last time, we made a three-step action plan. Now the Children's World Conference is only one week away! Orbit is spinning with excitement.",
             "gesture": "wave",
             "slide": {
@@ -13553,7 +13553,7 @@
             "kind": "tpr",
             "lang": "en",
             "say": "Speed challenge! Spin like a globe! Two fingers! Smile! Breathe! Faster!",
-            "subtitleJa": "スピード チャレンジ！ 地球儀みたいに くるっと まわって！ 2 本ゆび！ にっこり！ しんこきゅう！ もっと はやく！",
+            "subtitleJa": "スピード チャレンジ！ ちきゅうぎみたいに くるっと まわって！ 2 本ゆび！ にっこり！ しんこきゅう！ もっと はやく！",
             "subtitleEn": "Speed challenge! Spin like a globe! Two fingers! Smile! Breathe! Faster!",
             "gesture": "mime",
             "slide": {
@@ -13788,7 +13788,7 @@
       "teacherScript": "Hello, everyone! Last time, we said, Each team will present for two minutes. Today is the big day! The Children's World Conference begins. The Hall of the Round Table is full. Delegates from every continent sit around the table with their teachers, and families sit in rows behind them. Orbit floats in the middle with a tiny bell. Antarctica's chair is still empty, but there is a little card on it: Hello from the penguins! Orbit rings the bell and asks Kiko to open the conference. Kiko's hands are shaking a little. Riko whispers, You can do it. Kiko takes a deep breath, looks at a friendly face, and says, Welcome, everyone. Today, we'll talk about food waste. Say it with me. Welcome, everyone. Today, we'll talk about food waste. Wonderful! Let's read Kiko's opening speech. \"Welcome, everyone. Today, we'll talk about food waste. I'm Kiko, and I'm here with my friends Haru, Riko and Birimo. Thank you for coming from every corner of the world. At lunch on our first day, we learned that about one third of food is wasted. That surprised us. Then we listened to farmers, shop owners and families, and we found out that the problem has many sides. We also learned that children can help. Today, each team will share an idea. Some ideas may seem small, but small ideas can grow. Please listen carefully, ask questions, and be kind. Perhaps by the end of today, we will find something we can all agree on. Let's begin!\" What did the friends learn on their first day? About one third of food is wasted. What does Kiko ask the delegates to do? Listen carefully, ask questions and be kind. When Kiko finishes, the applause is so loud that Orbit spins three times. Birimo shouts, I'm playing the audience! Bravo! Bravo! Kiko's face is pink, but she is smiling from ear to ear. Now, phonics. Here are more careful words. Appear means seem, or look like. The audience appears happy. May means maybe. We may run out of time. Perhaps also means maybe. Perhaps we will all agree. Next time, Haru and Riko will present our team's big proposal.",
       "conversation": {
         "scene": "The conference begins, and Kiko gives the opening speech at the round table",
-        "sceneJa": "会議が はじまり、キコが 円卓で 開会の スピーチを する",
+        "sceneJa": "会議が はじまり、キコが えんたくで 開会の スピーチを する",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -14109,7 +14109,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "I ask, Kiko, are you ready to begin? Kiko says, Yes. I'm a little nervous, but I'm ready. Riko smiles and says, Just look at a friendly face, like mine!",
-            "subtitleJa": "わたし「キコちゃん、はじめる じゅんびは できた？」 キコちゃん「うん。ちょっと きんちょう してる けど、だいじょうぶ。」 リコちゃんが にっこり。「やさしい 顔を 見れば いいよ。わたしみたいな！」",
+            "subtitleJa": "わたし「キコちゃん、はじめる じゅんびは できた？」 キコちゃん「うん。ちょっと きんちょう してる けど、だいじょうぶ。」 リコちゃんが にっこり。「やさしい 顔を 見れば いいよ。わたしの 顔とか！」",
             "subtitleEn": "I ask, Kiko, are you ready to begin? Kiko says, Yes. I'm a little nervous, but I'm ready. Riko smiles and says, Just look at a friendly face, like mine!",
             "gesture": "open_hands",
             "slide": {
@@ -14192,7 +14192,7 @@
             "kind": "tpr",
             "lang": "en",
             "say": "Let's move! Ring the bell! Ding, ding! Now wave to the delegates! Hello!",
-            "subtitleJa": "からだを うごかそう！ ベルを ならして！ チン、チン！ こんどは 代表の みんなに 手を ふって！ こんにちは！",
+            "subtitleJa": "からだを うごかそう！ ベルを ならして！ リン、リン！ こんどは 代表の みんなに 手を ふって！ こんにちは！",
             "subtitleEn": "Let's move! Ring the bell! Ding, ding! Now wave to the delegates! Hello!",
             "gesture": "mime",
             "slide": {
@@ -15157,7 +15157,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ビリモが アミナの やくを するよ。アミナが 提案に しつもんや しんぱいを いうよ。アミナが「Who will look after the shelf?」と きいたら 解決策で こたえよう。あなたも That's a great point. However, ～. で よい 点を みとめてから しんぱいを つたえて みよう。6 かい いじょう やりとり しよう",
+          "goalJa": "ビリモが アミナの やくを するよ。アミナが 提案に しつもんや しんぱいを いうよ。アミナが「Who will look after the shelf?」と きいたら かいけつさくで こたえよう。あなたも That's a great point. However, ～. で よい 点を みとめてから しんぱいを つたえて みよう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Amina. I love your idea! But I have a question. Who will look after the shelf?",
           "targetExpressions": [
             "That's a great point. However, someone needs to look after the shelf.",
@@ -15309,7 +15309,7 @@
             "kind": "greet",
             "lang": "en",
             "say": "Hello, hello! Last time, we proposed a sharing shelf for every school. Now Orbit rings his bell. Ding! Question time!",
-            "subtitleJa": "こんにちは！ まえの かいは どの 学校にも わけあい だなを、と 提案したね。こんどは オービットが ベルを ならすよ。チン！ しつもんの じかん！",
+            "subtitleJa": "こんにちは！ まえの かいは どの 学校にも わけあい だなを、と 提案したね。こんどは オービットが ベルを ならすよ。リン！ しつもんの じかん！",
             "subtitleEn": "Hello, hello! Last time, we proposed a sharing shelf for every school. Now Orbit rings his bell. Ding! Question time!",
             "gesture": "wave",
             "slide": {
@@ -15740,7 +15740,7 @@
         },
         {
           "en": "signature",
-          "ja": "サイン・署名",
+          "ja": "サイン・しょめい",
           "emoji": "✍️",
           "abstract": true
         },
@@ -15759,7 +15759,7 @@
       "teacherScript": "Hello, everyone! Last time, we said, That's a great point. However, someone needs to look after the shelf. Thanks to the questions, our plan got better. Then the other teams presented, too. Amina's team talked about saving water, Priya's team talked about sharing books, and Liam's team talked about keeping beaches clean. Every plan was different. Then Orbit floats to the center of the round table and asks, Is there one thing we can all agree on? The delegates talk and talk. Some ideas might not work everywhere, because every place is different. But one idea makes everyone nod. Kiko stands up and says, We all agree that no food should go to waste. Say it with me. We all agree that no food should go to waste. Beautiful! I write it on a big scroll called the Round Table Promise. Let's read it. \"The Round Table Promise. We, the children of the Round Table, come from many places, and we have many different ideas. We listened to each other, asked questions, and changed our plans when we heard good points. We all agree that no food should go to waste. Therefore, we promise to take only what we can eat, to share extra food kindly, and to tell our families and friends what we learned. We will probably not fix everything at once, and that's OK. Small actions, done together, can make a big difference. We will keep listening, because every voice counts. Signed, the children of every continent, with our teachers.\" Who signed the promise? The children of every continent, with their teachers. What do the children promise to take? Only what they can eat. One by one, we all sign the scroll. Birimo signs with a big smiley face. Suddenly, the fifth lantern starts to shine, warm and golden. The Lantern of Agreement lights up! Orbit spins so fast that he gets dizzy. Now, phonics. Let's review. Might and probably help us be careful. Some ideas might not work everywhere. On the other hand shows the other side: say other strongly, and pause after the comma. Plastic is useful. On the other hand, it can harm the sea. Ecosystem is eco plus system. Next time, we'll read two articles with different views.",
       "conversation": {
         "scene": "The delegates look for one idea everyone can accept, sign the Round Table Promise, and the fifth lantern lights up",
-        "sceneJa": "代表たちが みんなで 賛成できる ことを 見つけ、円卓の やくそくに サイン。5 つめの ランタンが ともる",
+        "sceneJa": "代表たちが みんなで 賛成できる ことを 見つけ、えんたくの やくそくに サイン。5 つめの ランタンが ともる",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -15794,7 +15794,7 @@
           {
             "speaker": "Riko",
             "en": "Let's write it on the scroll and call it the Round Table Promise. Will you sign the promise, Birimo?",
-            "ja": "まきものに 書いて「円卓の やくそく」に しよう。ビリモ、やくそくに サイン して くれる？"
+            "ja": "まきものに 書いて「えんたくの やくそく」に しよう。ビリモ、やくそくに サイン して くれる？"
           },
           {
             "speaker": "Birimo",
@@ -16052,9 +16052,9 @@
           {
             "kind": "words",
             "lang": "en",
-            "say": "Scroll. A long paper that rolls up. Roll, roll, roll. Scroll!",
+            "say": "Scroll. A long piece of paper that rolls up. Roll, roll, roll. Scroll!",
             "subtitleJa": "scroll。くるくる まける ながい 紙。くる、くる、くる。まきもの！",
-            "subtitleEn": "Scroll. A long paper that rolls up. Roll, roll, roll. Scroll!",
+            "subtitleEn": "Scroll. A long piece of paper that rolls up. Roll, roll, roll. Scroll!",
             "gesture": "mime",
             "slide": {
               "title": "Words",
@@ -16101,7 +16101,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Kiko laughs and says, Nice try, Birimo, but let's think bigger. We all agree that no food should go to waste. Everyone nods! Riko asks, Will you sign the promise? Birimo says, Of course! Here's my signature.",
-            "subtitleJa": "キコちゃんが わらう。「いい ちょうせんね、ビリモ。でも もっと 大きく かんがえよう。どんな 食べものも むだに しない ことに、みんな 賛成。」 みんな うなずく！ リコちゃん「やくそくに サイン して くれる？」 ビリモ「もちろん！ はい、サインだよ。」",
+            "subtitleJa": "キコちゃんが わらう。「おしいね、ビリモ。でも もっと 大きく かんがえよう。どんな 食べものも むだに しない ことに、みんな 賛成。」 みんな うなずく！ リコちゃん「やくそくに サイン して くれる？」 ビリモ「もちろん！ はい、サインだよ。」",
             "subtitleEn": "Kiko laughs and says, Nice try, Birimo, but let's think bigger. We all agree that no food should go to waste. Everyone nods! Riko asks, Will you sign the promise? Birimo says, Of course! Here's my signature.",
             "gesture": "open_hands",
             "slide": {
@@ -17002,7 +17002,7 @@
         "expressions": [
           {
             "en": "Some people think street lights should stay on all night. However, I believe we can turn some off.",
-            "ja": "街灯は 一晩じゅう つけて おくべきだと 考える 人も います。でも、わたしは いくつか けせると 思います。",
+            "ja": "街灯は ひとばんじゅう つけて おくべきだと 考える 人も います。でも、わたしは いくつか けせると 思います。",
             "core": true
           },
           {
@@ -17029,7 +17029,7 @@
         {
           "en": "Hold up one hand for this side, then the other hand for that side!",
           "ja": "こっちの 立場で 右手、あっちの 立場で 左手！",
-          "action": "片手ずつ じゅんばんに あげる",
+          "action": "かた手ずつ じゅんばんに あげる",
           "emoji": "👐"
         },
         {
@@ -17110,7 +17110,7 @@
           {
             "speaker": "Riko",
             "en": "Here's my first line. Some people think street lights should stay on all night. However, I believe we can turn some off.",
-            "ja": "わたしの 書き出しは これ。街灯は 一晩じゅう つけて おくべきだと 考える 人も います。でも、わたしは いくつか けせると 思います。"
+            "ja": "わたしの 書き出しは これ。街灯は ひとばんじゅう つけて おくべきだと 考える 人も います。でも、わたしは いくつか けせると 思います。"
           },
           {
             "speaker": "Haru",
@@ -17316,7 +17316,7 @@
             "kind": "goal",
             "lang": "en",
             "say": "Today's goal. Show the other side first, then give your opinion, like a fair judge. Look at the board!",
-            "subtitleJa": "きょうの ゴール。フェアな しんぱんの ように、さいしょに べつの 立場を 書いて、それから じぶんの 意見を いおう。黒板を 見てね！",
+            "subtitleJa": "きょうの ゴール。フェアな しんぱんの ように、さいしょに べつの 立場を いって、それから じぶんの 意見を いおう。黒板を 見てね！",
             "subtitleEn": "Today's goal. Show the other side first, then give your opinion, like a fair judge. Look at the board!",
             "gesture": "point",
             "slide": {
@@ -17481,7 +17481,7 @@
             "kind": "tpr",
             "lang": "en",
             "say": "Let's move! Write your essay in the air. Big letters! Now hold up one hand for this side, then the other hand for that side!",
-            "subtitleJa": "からだを うごかそう！ 空中に 意見文を 書いて。大きな 字で！ こんどは こっちの 立場で 片手、あっちの 立場で もう 片手！",
+            "subtitleJa": "からだを うごかそう！ 空中に 意見文を 書いて。大きな 字で！ こんどは こっちの 立場で かた手、あっちの 立場で もう かた手！",
             "subtitleEn": "Let's move! Write your essay in the air. Big letters! Now hold up one hand for this side, then the other hand for that side!",
             "gesture": "mime",
             "slide": {
@@ -17534,7 +17534,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Repeat after me. Some people think street lights should stay on all night. However, I believe we can turn some off.",
-            "subtitleJa": "まねして いってね。「街灯は 一晩じゅう つけて おくべきだと 考える 人も います。でも、わたしは いくつか けせると 思います。」",
+            "subtitleJa": "まねして いってね。「街灯は ひとばんじゅう つけて おくべきだと 考える 人も います。でも、わたしは いくつか けせると 思います。」",
             "subtitleEn": "Repeat after me. Some people think street lights should stay on all night. However, I believe we can turn some off.",
             "gesture": "nod",
             "slide": {
@@ -17612,9 +17612,9 @@
           {
             "kind": "wrap",
             "lang": "en",
-            "say": "Great writing! You can show both sides, give your opinion with a reason, and stay fair. Next, go and talk with Kiko! Bye for now!",
-            "subtitleJa": "よく 書けたね！ 両方の 立場に ふれて、りゆうと いっしょに 意見を いえて、フェアに できたね。このあと キコちゃんと おはなし してね！ またね！",
-            "subtitleEn": "Great writing! You can show both sides, give your opinion with a reason, and stay fair. Next, go and talk with Kiko! Bye for now!",
+            "say": "Great thinking! You can show both sides, give your opinion with a reason, and stay fair. Next, go and talk with Kiko! Bye for now!",
+            "subtitleJa": "よく 考えたね！ 両方の 立場に ふれて、りゆうと いっしょに 意見を いえて、フェアに できたね。このあと キコちゃんと おはなし してね！ またね！",
+            "subtitleEn": "Great thinking! You can show both sides, give your opinion with a reason, and stay fair. Next, go and talk with Kiko! Bye for now!",
             "gesture": "clap",
             "slide": {
               "title": "Today's wrap-up",
@@ -17739,12 +17739,12 @@
       "teacherScript": "Hello, everyone! Last time, we said, Some people think street lights should stay on all night. However, I believe we can turn some off. Today, Orbit has a special idea. He says, Let's send a message from the Round Table to the whole world! All the children sit together. Priya suggests starting with Dear world. Sam wants to write about food, Amina wants to write about water, and Liam wants to write about the sea. Mateo says, Don't forget the farmers! Nadia adds, And the stars! Birimo wants a line about pancakes, but everyone laughs and says, Maybe next time. Then Kiko writes the first line: Dear world, we children want a cleaner and kinder planet. Say it with me. Dear world, we children want a cleaner and kinder planet. Wonderful! Let's read our message. \"Dear world, we children want a cleaner and kinder planet. About eight billion people live on Earth, and we all share one home. We came to the Round Table from every continent. We learned that big problems have many sides, and that listening is the first step. Let me explain why we are hopeful. People everywhere are already helping. Towns are building new wells, buses are bringing books to villages, and classes are cleaning beaches with their teachers. We will do our part, too. We will take only what we can eat, turn off lights we don't need, and share kindly. Please work with us. If everyone helps a little, our planet will likely become a better home for all of us. With love, the children of the Round Table.\" About how many people live on Earth? About eight billion. What will the children do? Take only what they can eat, turn off lights they don't need, and share kindly. Orbit rolls up the message and places it in the center of the round table. As a result, the whole table seems to hum softly. Now, phonics. Let's review. Global is globe, drop the e, plus a, l. Eight billion has nine zeros after the eight, and no s on billion. Let me explain why: say WHY strongly. As a result shows a result, so pause after the comma. Likely means it will probably happen. Next time, we'll say goodbye to our new friends around the hall.",
       "conversation": {
         "scene": "All the children at the Round Table write a message to the world together",
-        "sceneJa": "円卓の 子どもたち みんなで せかいへの メッセージを 書く",
+        "sceneJa": "えんたくの 子どもたち みんなで せかいへの メッセージを 書く",
         "lines": [
           {
             "speaker": "Ms. Emma",
             "en": "Let's write a message from the Round Table to the whole world. How should we start?",
-            "ja": "円卓から せかいじゅうへ メッセージを 書きましょう。どう やって はじめる？"
+            "ja": "えんたくから せかいじゅうへ メッセージを 書きましょう。どう やって はじめる？"
           },
           {
             "speaker": "Kiko",
@@ -17954,9 +17954,9 @@
           {
             "kind": "goal",
             "lang": "en",
-            "say": "Today's goal. Write a message with a wish and a promise. Dear world, we children want a cleaner and kinder planet.",
-            "subtitleJa": "きょうの ゴール。ねがいと やくそくの 入った メッセージを 書こう。「せかいの みなさんへ。わたしたち 子どもは、もっと きれいで もっと やさしい 地球を のぞんで います。」",
-            "subtitleEn": "Today's goal. Write a message with a wish and a promise. Dear world, we children want a cleaner and kinder planet.",
+            "say": "Today's goal. Make a message with a wish and a promise. Dear world, we children want a cleaner and kinder planet.",
+            "subtitleJa": "きょうの ゴール。ねがいと やくそくの 入った メッセージを 考えよう。「せかいの みなさんへ。わたしたち 子どもは、もっと きれいで もっと やさしい 地球を のぞんで います。」",
+            "subtitleEn": "Today's goal. Make a message with a wish and a promise. Dear world, we children want a cleaner and kinder planet.",
             "gesture": "point",
             "slide": {
               "title": "Goal",
@@ -17971,7 +17971,7 @@
             "kind": "words",
             "lang": "en",
             "say": "Planet. A big round world in space. Earth is our planet! Planet!",
-            "subtitleJa": "planet。宇宙に ある 大きな まるい せかい。地球は わたしたちの わく星！ わく星！",
+            "subtitleJa": "planet。うちゅうに ある 大きな まるい せかい。地球は わたしたちの わく星！ わく星！",
             "subtitleEn": "Planet. A big round world in space. Earth is our planet! Planet!",
             "gesture": "point",
             "slide": {
@@ -18274,7 +18274,7 @@
       "world": 39,
       "reviewed": "run9",
       "title": "World Round Table Review",
-      "titleJa": "円卓の ふりかえり",
+      "titleJa": "えんたくの ふりかえり",
       "school": {
         "grade": "高校中級",
         "topic": "We believe that every point of view matters.：会議場の さよならの さんぽ。6 人の 子に ありがとう。ワールド39 を ふりかえる",
@@ -18302,7 +18302,7 @@
       "tpr": [
         {
           "en": "Walk around the round table!",
-          "ja": "円卓の まわりを 歩いて！",
+          "ja": "えんたくの まわりを 歩いて！",
           "action": "大きな 円を かくように 歩く",
           "emoji": "🚶"
         },
@@ -18405,7 +18405,7 @@
           {
             "speaker": "Birimo",
             "en": "I'm playing the timer again! Ding! Time's up for debating. Time for hugs!",
-            "ja": "また タイマー やくね！ チーン！ ディベートは おしまい。ハグの じかん！"
+            "ja": "また タイマー やくね！ チリン！ ディベートは おしまい。ハグの じかん！"
           },
           {
             "speaker": "Haru",
@@ -18420,7 +18420,7 @@
           {
             "speaker": "Ms. Emma",
             "en": "That's the most important lesson of the Round Table. Now, let's thank our friends.",
-            "ja": "それが 円卓で いちばん だいじな まなびね。さあ、友だちに ありがとうを いいましょう。"
+            "ja": "それが えんたくで いちばん だいじな まなびね。さあ、友だちに ありがとうを いいましょう。"
           },
           {
             "speaker": "Kiko",
@@ -18613,7 +18613,7 @@
             "kind": "greet",
             "lang": "en",
             "say": "Hi, everyone! Last time, we wrote a message to the whole world. Tomorrow is the closing ceremony, so today we take a goodbye walk around the hall.",
-            "subtitleJa": "みんな、やあ！ まえの かいは せかいじゅうへの メッセージを 書いたね。あしたは 閉会式。だから きょうは 会議場を さよならの さんぽ。",
+            "subtitleJa": "みんな、やあ！ まえの かいは せかいじゅうへの メッセージを 書いたね。あしたは へいかい式。だから きょうは 会議場を さよならの さんぽ。",
             "subtitleEn": "Hi, everyone! Last time, we wrote a message to the whole world. Tomorrow is the closing ceremony, so today we take a goodbye walk around the hall.",
             "gesture": "wave",
             "slide": {
@@ -18723,7 +18723,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Riko remembers the garden debate. Kiko smiles and says, Your reasons were strong, too. Birimo shouts, Ding! Time's up for debating. Time for hugs!",
-            "subtitleJa": "リコちゃんは 畑の ディベートを 思い出すよ。キコちゃんが にっこり。「リコたちの りゆうも つよかったよ。」 ビリモ「チーン！ ディベートは おしまい。ハグの じかん！」",
+            "subtitleJa": "リコちゃんは 畑の ディベートを 思い出すよ。キコちゃんが にっこり。「リコたちの りゆうも つよかったよ。」 ビリモ「チリン！ ディベートは おしまい。ハグの じかん！」",
             "subtitleEn": "Riko remembers the garden debate. Kiko smiles and says, Your reasons were strong, too. Birimo shouts, Ding! Time's up for debating. Time for hugs!",
             "gesture": "open_hands",
             "slide": {
@@ -18793,7 +18793,7 @@
             "kind": "tpr",
             "lang": "en",
             "say": "Let's move! Walk around the round table. A big circle! Now point to a pin on the map!",
-            "subtitleJa": "からだを うごかそう！ 円卓の まわりを あるいて。大きな まる！ こんどは 地図の ピンを ゆびさして！",
+            "subtitleJa": "からだを うごかそう！ えんたくの まわりを あるいて。大きな まる！ こんどは 地図の ピンを ゆびさして！",
             "subtitleEn": "Let's move! Walk around the round table. A big circle! Now point to a pin on the map!",
             "gesture": "mime",
             "slide": {
@@ -18975,12 +18975,12 @@
         {
           "en": "Look! Stop! Come here! Go!",
           "ja": "見て！ とまって！ こっちに きて！ いって！",
-          "action": "さいごの スピード TPR。すばやく うごく",
+          "action": "さいごの スピード うごき。すばやく うごく",
           "emoji": "👀"
         },
         {
           "en": "Spin like a globe!",
-          "ja": "地球儀みたいに くるっと まわって！",
+          "ja": "ちきゅうぎみたいに くるっと まわって！",
           "action": "その場で くるっと まわる",
           "emoji": "🌍"
         },
@@ -19052,12 +19052,12 @@
       "teacherScript": "Hello, everyone! Last time, we said, We believe that every point of view matters. Today is the closing ceremony of the Children's World Conference! The hall is full of families, teachers and children. Orbit floats above the round table, and five lanterns are shining around it. Only the sixth one is still dark. Orbit asks each team to share one hope for the future. Amina hopes every town will have clean water nearby. Priya hopes every child can go to school. Sam hopes no food will go to waste. Then Orbit asks everyone to stand, hold hands, and say it together. Together, we can make the world a better place. Say it with me. Together, we can make the world a better place. Fantastic! Let's read Orbit's closing words. \"Dear children of the Round Table, four weeks ago, you came here with different languages, different homes and different ideas. You learned about the world's challenges. You looked at problems from many points of view. You debated kindly, found solutions, made a plan, and reached an agreement. Finally, you wrote a message to the whole world. Let me give an example of your kindness: whenever you had different opinions, you thanked each other. Some problems could possibly take many years to solve, but you have already started. Go home, share what you learned, and keep listening to each other. Together, we can make the world a better place. Every voice counts!\" What did the children do when they had different opinions? They thanked each other. What should the children do when they go home? Share what they learned and keep listening. Suddenly, the sixth lantern begins to glow. The Lantern of Hope lights up! All six lanterns shine at once, and the whole round table glows. A beam of light rises from the center of the table, up through the clouds, to one bright star high above. Orbit whispers, That star shows where every journey began. Now, phonics. Let's review. Renewable is re plus new plus able. One billion has nine zeros. Let me give an example: stress AM in example. Finally starts the last point, so pause after the comma. Possibly means maybe, but less sure. Goodbye, Hall of the Round Table! I wonder what that star could be.",
       "conversation": {
         "scene": "At the closing ceremony, everyone shares a hope, the sixth lantern lights up, and a beam of light rises to a bright star",
-        "sceneJa": "閉会式で みんなが ねがいを 話すと、6 つめの ランタンが ともり、光の すじが 明るい 星へ のぼる",
+        "sceneJa": "へいかい式で みんなが ねがいを 話すと、6 つめの ランタンが ともり、光の すじが 明るい 星へ のぼる",
         "lines": [
           {
             "speaker": "Ms. Emma",
             "en": "Welcome to the closing ceremony! What's your hope for the future?",
-            "ja": "閉会式へ ようこそ！ みらいへの ねがいは なに？"
+            "ja": "へいかい式へ ようこそ！ みらいへの ねがいは なに？"
           },
           {
             "speaker": "Haru",
@@ -19087,7 +19087,7 @@
           {
             "speaker": "Riko",
             "en": "All six lanterns are shining, and the whole round table is glowing!",
-            "ja": "6 つ ぜんぶ かがやいてる。円卓も まるごと 光ってる！"
+            "ja": "6 つ ぜんぶ かがやいてる。えんたくも まるごと 光ってる！"
           },
           {
             "speaker": "Birimo",
@@ -19106,7 +19106,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "リコが オービットの やくを するよ。オービットと ワールド39 を ふりかえろう。知る こと・いろいろな 見かた・ディベート・解決策・合意の なかから、いちばん 心に のこった ことを りゆうと いっしょに 話そう。オービットが「Why?」「Can you give an example?」と きいたら りゆうや 例を いおう。さいごに Together, we can make the world a better place. と いおう。6 かい いじょう やりとり しよう",
+          "goalJa": "リコが オービットの やくを するよ。オービットと ワールド39 を ふりかえろう。知る こと・いろいろな 見かた・ディベート・かいけつさく・合意の なかから、いちばん 心に のこった ことを りゆうと いっしょに 話そう。オービットが「Why?」「Can you give an example?」と きいたら りゆうや 例を いおう。さいごに Together, we can make the world a better place. と いおう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Orbit. Welcome to the closing ceremony! What's your hope for the future?",
           "targetExpressions": [
             "Together, we can make the world a better place.",
@@ -19298,7 +19298,7 @@
             "kind": "greet",
             "lang": "en",
             "say": "Hello, everyone! Last time, we said, We believe that every point of view matters. Today is the closing ceremony! Five lanterns are shining. Only the sixth one is still dark.",
-            "subtitleJa": "みんな、こんにちは！ まえの かいは「どの 見かたも だいじだと 信じて いる」と いったね。きょうは 閉会式！ ランタンが 5 つ ひかって いるよ。6 つめだけ まだ くらいの。",
+            "subtitleJa": "みんな、こんにちは！ まえの かいは「どの 見かたも だいじだと 信じて いる」と いったね。きょうは へいかい式！ ランタンが 5 つ ひかって いるよ。6 つめだけ まだ くらいの。",
             "subtitleEn": "Hello, everyone! Last time, we said, We believe that every point of view matters. Today is the closing ceremony! Five lanterns are shining. Only the sixth one is still dark.",
             "gesture": "wave",
             "slide": {
@@ -19479,7 +19479,7 @@
             "kind": "tpr",
             "lang": "en",
             "say": "Last speed moves! Look! Stop! Come here! Go!",
-            "subtitleJa": "さいごの スピード TPR！ 見て！ とまって！ こっちに きて！ いって！",
+            "subtitleJa": "さいごの スピード うごき！ 見て！ とまって！ こっちに きて！ いって！",
             "subtitleEn": "Last speed moves! Look! Stop! Come here! Go!",
             "gesture": "mime",
             "slide": {
@@ -19495,7 +19495,7 @@
             "kind": "tpr",
             "lang": "en",
             "say": "Spin like a globe. Now hold hands and say, Together!",
-            "subtitleJa": "地球儀みたいに くるっと まわって。こんどは 手を つないで「Together!」と いって！",
+            "subtitleJa": "ちきゅうぎみたいに くるっと まわって。こんどは 手を つないで「Together!」と いって！",
             "subtitleEn": "Spin like a globe. Now hold hands and say, Together!",
             "gesture": "mime",
             "slide": {
