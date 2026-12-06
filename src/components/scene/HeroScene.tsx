@@ -49,8 +49,9 @@ const CASTS: Record<HeroVariant, (Cast | Mon)[]> = {
     { kind: "char", id: "birimo", x: 140, s: 0.55, mood: "excited" },
   ],
   gacha: [
-    { kind: "mon", id: "mon-019", x: 132, s: 0.46, letter: "A", y: -44 },
-    { kind: "mon", id: "mon-080", x: 228, s: 0.46, letter: "B", y: -44 },
+    // FINAL 6: 上の 2ひきの「A」「B」の バッジは 意味が なく、絵の よごれに 見えた ので はずした
+    { kind: "mon", id: "mon-019", x: 132, s: 0.46, y: -44 },
+    { kind: "mon", id: "mon-080", x: 228, s: 0.46, y: -44 },
     { kind: "mon", id: "mon-055", x: 180, s: 0.6, y: -60 },
     { kind: "char", id: "kiko", x: 66, s: 0.72, pose: "cheer" },
     { kind: "char", id: "birimo", x: 296, s: 0.56, mood: "excited" },

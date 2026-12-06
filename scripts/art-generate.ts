@@ -19,6 +19,10 @@
  *   --secrets <file>       ひみつの ファイル（GEMINI_API_KEY）。既定は 環境変数 EQ_SECRETS_FILE か デスクトップの eigo-quest-secrets.txt
  *   --run 18               run18 の 小物（props）: プロンプトは docs/run18/prompts.md の [props]（共通の 文は run17 の [shared]）、
  *                          作業は .run18-art/、上限 80 回、モデルは run17 と 同じ（.run17-art/state.json の model）
+ *   --run final            FINAL（PLAN Work list 6）の 絵の なおし: プロンプトは docs/final/art/prompts.md の [final]
+ *                          （共通の 文は run17 の [shared]）、作業は .final-art/、上限 80 回、モデルは run17 と 同じ。
+ *                          本文の 先頭に [1:1] [c3]（候補 3まい）[ref=キー]（.final-art の 絵を 参考に）
+ *                          [ref=run17:キー]（run17 の 絵を 参考に）を 書ける。できた 絵は scripts/final-art-process.ts で サイト用に。
  *
  * まもる こと:
  *   - API の 画像の 呼び出しは この run 全体で 450 回 まで（.run17-art/state.json に 数える。429 の やりなおしは 数えない）。
@@ -35,18 +39,24 @@ import { WORLD_NAMES, WORLD_NAMES_EN, WORLD_COUNT } from "@/lib/game/worlds";
 const ROOT = process.cwd();
 /** run18: 小物（props）の モード */
 const RUN18 = process.argv.slice(2).join(" ").includes("--run 18");
-const RUN_DIR = RUN18 ? "run18" : "run17";
+/** FINAL: Work list 6 の 絵の なおし（ビリモ・エマの nod など） */
+const FINAL = process.argv.slice(2).join(" ").includes("--run final");
+const RUN_DIR = FINAL ? "final" : RUN18 ? "run18" : "run17";
 const WORK = path.join(ROOT, `.${RUN_DIR}-art`);
 const RAW = path.join(WORK, "raw");
 const REJECTS = path.join(WORK, "rejects");
 const STATE_FILE = path.join(WORK, "state.json");
 const PROMPTS_FILE = path.join(ROOT, "docs", "run17", "prompts.md");
 const PROPS_PROMPTS_FILE = path.join(ROOT, "docs", "run18", "prompts.md");
-const REJECT_LOG = path.join(ROOT, "docs", RUN_DIR, "rejects.md");
-const OWNER_TODO = path.join(ROOT, "docs", RUN_DIR, "OWNER-TODO.md");
+const FINAL_PROMPTS_FILE = path.join(ROOT, "docs", "final", "art", "prompts.md");
+const DOCS_DIR = FINAL ? path.join(ROOT, "docs", "final", "art") : path.join(ROOT, "docs", RUN_DIR);
+const REJECT_LOG = path.join(DOCS_DIR, "rejects.md");
+const OWNER_TODO = path.join(DOCS_DIR, "OWNER-TODO.md");
+/** run17 の 生の 絵（FINAL の [ref=run17:キー] で つかう） */
+const RUN17_RAW = path.join(ROOT, ".run17-art", "raw");
 const API = "https://generativelanguage.googleapis.com/v1beta";
 /** この run 全体の 画像の 呼び出しの 上限（run18 は 80 回） */
-const CALL_CAP = RUN18 ? 80 : 450;
+const CALL_CAP = RUN18 || FINAL ? 80 : 450;
 /** 1 つの キーで つくる 回数の 上限（品質の やりなおしは 3 回 まで） */
 const MAX_TRIES = 3;
 /** 基本形の 候補の 数 */
@@ -130,7 +140,7 @@ function parsePrompts(md: string): Prompts {
 }
 
 type Group = "characters" | "backgrounds" | "worlds" | "monsters" | "props";
-const GROUPS: Group[] = RUN18 ? ["props"] : ["characters", "backgrounds", "worlds", "monsters"];
+const GROUPS: Group[] = RUN18 ? ["props"] : FINAL ? ["characters"] : ["characters", "backgrounds", "worlds", "monsters"];
 
 interface Job {
   /** ファイル名にも なる キー（例 haru-idle.c1・haru-wave・bg-map・world-01・mon-001） */
@@ -140,7 +150,7 @@ interface Job {
   aspectRatio: "1:1" | "3:4" | "4:3" | "16:9";
   /** 大きい 背景は 2K（えらべる モデル だけ） */
   big: boolean;
-  /** 参考画像の 基本形の キー（ポーズ違い） */
+  /** 参考画像の 基本形の キー（ポーズ違い）。FINAL では「run17:キー」で run17 の 絵 */
   refBase?: string;
   /** 基本形の 候補なら その 基本形の キー */
   candidateOf?: string;
@@ -155,6 +165,33 @@ function buildJobs(p: Prompts): Job[] {
   const style = need("shared", "style");
   const cutout = need("shared", "cutout");
   const jobs: Job[] = [];
+
+  // FINAL: [final] の 行。[縦横比] [cN]（候補） [ref=キー] を 先頭に 書ける
+  if (FINAL) {
+    for (const [key, raw] of Object.entries(p.final ?? {})) {
+      let text = raw;
+      let aspectRatio: Job["aspectRatio"] = "1:1";
+      let cands = 0;
+      let ref: string | undefined;
+      for (;;) {
+        const m = text.match(/^\[([^\]]+)\]\s*/);
+        if (!m) break;
+        const tag = m[1];
+        if (/^(1:1|3:4|4:3|16:9)$/.test(tag)) aspectRatio = tag as Job["aspectRatio"];
+        else if (/^c\d$/.test(tag)) cands = Number(tag.slice(1));
+        else if (tag.startsWith("ref=")) ref = tag.slice(4);
+        else break;
+        text = text.slice(m[0].length);
+      }
+      const prompt = ref ? `${need("shared", "reference")} ${text} ${style} ${cutout}` : `${style} ${cutout} ${text}`;
+      if (cands) {
+        for (let c = 1; c <= cands; c++) jobs.push({ key: `${key}.c${c}`, group: "characters", prompt, aspectRatio, big: false, candidateOf: key });
+      } else {
+        jobs.push({ key, group: "characters", prompt, aspectRatio, big: false, refBase: ref });
+      }
+    }
+    return jobs;
+  }
 
   // run18: 小物。本文の 先頭に [3:4] の ように 縦横比を 書ける（既定 1:1）
   if (RUN18) {
@@ -222,6 +259,17 @@ function findImage(group: Group, key: string): string | null {
   return null;
 }
 const extOf = (mime: string) => (mime.includes("jpeg") || mime.includes("jpg") ? ".jpg" : mime.includes("webp") ? ".webp" : ".png");
+/** 参考画像（FINAL の「run17:キー」は run17 の 生の 絵） */
+function findRef(refBase: string): string | null {
+  if (refBase.startsWith("run17:")) {
+    for (const e of EXTS) {
+      const f = path.join(RUN17_RAW, "characters", refBase.slice(6) + e);
+      if (existsSync(f)) return f;
+    }
+    return null;
+  }
+  return findImage("characters", refBase);
+}
 const mimeOf = (file: string) => (file.endsWith(".jpg") ? "image/jpeg" : file.endsWith(".webp") ? "image/webp" : "image/png");
 
 // ───────────────────────── API ─────────────────────────
@@ -411,6 +459,8 @@ async function main(): Promise<number> {
   }
   const prompts = parsePrompts(readFileSync(PROMPTS_FILE, "utf8"));
   if (RUN18) Object.assign(prompts, parsePrompts(readFileSync(PROPS_PROMPTS_FILE, "utf8")));
+  if (FINAL) Object.assign(prompts, parsePrompts(readFileSync(FINAL_PROMPTS_FILE, "utf8")));
+  mkdirSync(DOCS_DIR, { recursive: true });
   const jobs = buildJobs(prompts);
   const state = loadState();
   const byKey = new Map(jobs.map((j) => [j.key, j]));
@@ -460,7 +510,7 @@ async function main(): Promise<number> {
   const only = arg("only") ? new RegExp(arg("only")!) : null;
   const selected = jobs.filter((j) => groups.includes(j.group) && (!only || only.test(j.key)));
   const pending = selected.filter((j) => !findImage(j.group, j.key));
-  const waitingRef = pending.filter((j) => j.refBase && !findImage("characters", j.refBase));
+  const waitingRef = pending.filter((j) => j.refBase && !findRef(j.refBase));
   const overTries = pending.filter((j) => (state.tries[j.key] ?? 0) >= MAX_TRIES && !has("force"));
   const runnable = pending.filter((j) => !waitingRef.includes(j) && !overTries.includes(j));
 
@@ -483,7 +533,7 @@ async function main(): Promise<number> {
 
   // モデル
   // run18 は run17 と 同じ モデル（同じ 絵の 感じに する）
-  const run17Model = RUN18 && existsSync(path.join(ROOT, ".run17-art", "state.json"))
+  const run17Model = (RUN18 || FINAL) && existsSync(path.join(ROOT, ".run17-art", "state.json"))
     ? (JSON.parse(readFileSync(path.join(ROOT, ".run17-art", "state.json"), "utf8")) as State).model
     : undefined;
   let model = arg("model") ?? state.model ?? run17Model;
@@ -520,7 +570,7 @@ async function main(): Promise<number> {
       const job = runnable[idx++];
       if (!job) return;
       thisRun++;
-      const ref = job.refBase ? findImage("characters", job.refBase) : null;
+      const ref = job.refBase ? findRef(job.refBase) : null;
       const t0 = Date.now();
       try {
         const res = await generate(model!, kind!, job, kind === "gemini" ? ref : null, () => {

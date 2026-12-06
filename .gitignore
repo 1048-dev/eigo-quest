@@ -31,6 +31,8 @@ docs/run9/screens/
 .run10-*/
 .run11-*/
 .run[0-9]*-*/
+# FINAL 6: Gemini の 生の 絵（scripts/art-generate.ts --run final）
+.final-art/
 
 # run15 E: エマ先生の 声（npm run tts:generate が つくる。デプロイには 入る・git には 入れない 約 74 MB〜）
 /public/tts/
