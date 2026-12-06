@@ -8,7 +8,7 @@
       "world": 32,
       "reviewed": "run9",
       "title": "The Desert of the Sun",
-      "titleJa": "たいようの 砂漠",
+      "titleJa": "たいようの さばく",
       "school": {
         "grade": "高校初級",
         "topic": "It hardly ever rains here.：さいごの とびらの むこうの まぶしい 砂漠で、フェネックの フェンに あい、たいようの コンパスを もらう",
@@ -21,7 +21,7 @@
           },
           {
             "en": "Where are we? ― We're in the Desert of the Sun.",
-            "ja": "ここは どこ？ ― たいようの 砂漠に いるんだよ。"
+            "ja": "ここは どこ？ ― たいようの さばくに いるんだよ。"
           },
           {
             "en": "How often does it rain here? ― Hardly ever. Maybe two or three times a year.",
@@ -101,7 +101,7 @@
       "teacherScript": "Hello, everyone! Last time, we said, History is the story of people like us. Today, we step through the last door. Whoosh! Hot wind blows on our faces. Golden sand dunes roll on and on under a huge blue sky. Then something pops out of a hole in the sand. It's a tiny fox with enormous ears! He says, Hi there! I'm Fen, a fennec fox. Welcome to the Desert of the Sun! Kiko looks up and asks, Will it rain later? Fen laughs. Rain? It hardly ever rains here. Hardly ever（ほとんど ～ない） means almost never. Say it with me. It hardly ever rains here. Wonderful! Then Fen gives us a shiny golden compass. It's the Sun Compass! It has six empty slots around the edge. Fen opens his little guidebook. Let's read the first page. \"Welcome to the Desert of the Sun! A desert is a very dry place. It gets less than about two hundred fifty millimeters of rain in a whole year. Some deserts are hot, but some are cold. In fact, the largest desert in the world is icy Antarctica! Here, it hardly ever rains, so plants and animals must be clever to survive. Keep the Sun Compass with you. Each time you finish an important part of your journey, a sun crystal will fill one of its six slots. When all six shine, the compass will show you the way to your next adventure.\" How much rain does a desert get? Less than about two hundred fifty millimeters a year. What is the largest desert in the world? Antarctica. Now, phonics. Today's word part is g, e, o, geo. Geo means the earth. Geography. Graphy means write or draw, so geography is the study of places on Earth. Geology. Logy means study. Geology is the study of rocks and the ground. Geometry. Metry means measure. Geometry is the study of shapes. Next time, we will camp in the desert and feel a hot day and a very cold night!",
       "conversation": {
         "scene": "Stepping out of the last door into the Desert of the Sun",
-        "sceneJa": "さいごの とびらを ぬけて、たいようの 砂漠へ",
+        "sceneJa": "さいごの とびらを ぬけて、たいようの さばくへ",
         "lines": [
           {
             "speaker": "Haru",
@@ -111,7 +111,7 @@
           {
             "speaker": "Birimo",
             "en": "I'm playing Fen! Hi there! We're in the Desert of the Sun.",
-            "ja": "ぼくが フェンの やく！ やあ！ ここは たいようの 砂漠だよ。"
+            "ja": "ぼくが フェンの やく！ やあ！ ここは たいようの さばくだよ。"
           },
           {
             "speaker": "Kiko",
@@ -140,7 +140,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "キコが フェンの やくを するよ。フェンに 砂漠の ことを きこう。How often does it rain here? と きいて、It hardly ever rains here. の ように hardly ever を つかって こたえて みよう",
+          "goalJa": "キコが フェンの やくを するよ。フェンに さばくの ことを きこう。How often does it rain here? と きいて、It hardly ever rains here. の ように hardly ever を つかって こたえて みよう",
           "starterEn": "Let's pretend I'm Fen, a little desert fox. Hi there! Welcome! Ask me something!",
           "targetExpressions": [
             "It hardly ever rains here.",
@@ -363,7 +363,7 @@
             "kind": "words",
             "lang": "en",
             "say": "Fennec fox. A tiny desert fox with enormous ears. Make big ears with me. Fennec fox!",
-            "subtitleJa": "fennec fox。とても 大きな みみの、ちいさな 砂漠の キツネ。いっしょに 大きな みみを つくって。フェネック！",
+            "subtitleJa": "fennec fox。とても 大きな みみの、ちいさな さばくの キツネ。いっしょに 大きな みみを つくって。フェネック！",
             "subtitleEn": "Fennec fox. A tiny desert fox with enormous ears. Make big ears with me. Fennec fox!",
             "gesture": "mime",
             "slide": {
@@ -395,7 +395,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Haru covers his eyes. Wow, it's so bright! Where are we? Birimo pops up. I'm playing Fen! Hi there! We're in the Desert of the Sun.",
-            "subtitleJa": "ハルくんが めを おおう。「わあ、すごく まぶしい！ ここは どこ？」 ビリモが ぴょこっと でて くる。「ぼくが フェンの やく！ やあ！ ここは たいようの 砂漠だよ。」",
+            "subtitleJa": "ハルくんが めを おおう。「わあ、すごく まぶしい！ ここは どこ？」 ビリモが ぴょこっと でて くる。「ぼくが フェンの やく！ やあ！ ここは たいようの さばくだよ。」",
             "subtitleEn": "Haru covers his eyes. Wow, it's so bright! Where are we? Birimo pops up. I'm playing Fen! Hi there! We're in the Desert of the Sun.",
             "gesture": "open_hands",
             "slide": {
@@ -548,7 +548,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Where are we? We're in the Desert of the Sun.",
-            "subtitleJa": "「ここは どこ？ ― たいようの 砂漠に いるんだよ。」",
+            "subtitleJa": "「ここは どこ？ ― たいようの さばくに いるんだよ。」",
             "subtitleEn": "Where are we? We're in the Desert of the Sun.",
             "gesture": "nod",
             "slide": {
@@ -742,7 +742,7 @@
       "teacherScript": "Hello, everyone! Last time, we said, It hardly ever rains here. Today, Fen leads us to a little camp between two sand dunes. The afternoon sun is burning, and the sand is too hot to touch. Haru looks at the thermometer. Wow! It's forty-two degrees! We sit in the shade of the tent and drink lots of water. Then the sun goes down. The sky turns orange, pink, and purple. Soon, thousands of stars come out, but we start to shiver. Brr! Now we need jackets and blankets! Fen says, In the desert, it's very hot during the day, but cold at night. Say it with me. It's very hot during the day, but cold at night. Great! Riko asks, Why does it get so cold? Fen explains. The air here is very dry, and there are no clouds. Clouds and wet air work like a blanket. Without them, the heat of the day escapes into the sky. Before bed, Haru writes in his diary. Let's read it. \"Day One in the Desert. This afternoon, it was over forty degrees. My water bottle felt like hot tea! We stayed in the shade and didn't run around. At sunset, everything changed. The wind became cool, and the temperature dropped very fast. Fen says desert nights can get close to zero degrees. Now I'm wearing my jacket, two pairs of socks, and a hat. But the stars are amazing. I have never seen so many stars in my life!\" How hot was it in the afternoon? Over forty degrees. Why is Haru wearing two pairs of socks? Because the night is very cold. Now, phonics. Geo means the earth, and today we meet some geo people. Geographer. Take the y off geography and add e, r. It means a person who studies geography. Geologist. A geologist studies rocks and the ground. Geoscientist. A geoscientist studies the whole Earth, its land, water, and air. Next time, we will find water in the middle of the desert!",
       "conversation": {
         "scene": "A desert camp, from a hot afternoon to a cold, starry night",
-        "sceneJa": "砂漠の キャンプ。あつい ひるから、ほしが いっぱいの さむい よるへ",
+        "sceneJa": "さばくの キャンプ。あつい ひるから、ほしが いっぱいの さむい よるへ",
         "lines": [
           {
             "speaker": "Kiko",
@@ -781,7 +781,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ビリモが フェンの やくを するよ。フェンと 砂漠の キャンプで はなそう。It's very hot during the day, but cold at night. を つかって、ひると よるの ちがいと その りゆうを つたえて みよう",
+          "goalJa": "ビリモが フェンの やくを するよ。フェンと さばくの キャンプで はなそう。It's very hot during the day, but cold at night. を つかって、ひると よるの ちがいと その りゆうを つたえて みよう",
           "starterEn": "Let's pretend I'm Fen. Welcome to my desert camp! It's a really hot afternoon. Ask me about the heat!",
           "targetExpressions": [
             "It's very hot during the day, but cold at night.",
@@ -1237,7 +1237,7 @@
             "kind": "check",
             "lang": "en",
             "say": "Quiz time! Why is the desert cold at night? A, the dry air doesn't keep the heat in. B, it rains a lot. Think!",
-            "subtitleJa": "クイズ！ どうして 砂漠は よる さむいの？ A、かわいた くうきが あつさを とじこめて おけないから。B、あめが たくさん ふるから。かんがえて！",
+            "subtitleJa": "クイズ！ どうして さばくは よる さむいの？ A、かわいた くうきが あつさを とじこめて おけないから。B、あめが たくさん ふるから。かんがえて！",
             "subtitleEn": "Quiz time! Why is the desert cold at night? A, the dry air doesn't keep the heat in. B, it rains a lot. Think!",
             "gesture": "think",
             "slide": {
@@ -1302,7 +1302,7 @@
           },
           {
             "en": "Is the desert all sand? ― No. Most of the Sahara is rock and gravel.",
-            "ja": "砂漠は ぜんぶ すななの？ ― ううん。サハラの ほとんどは いわと じゃりだよ。"
+            "ja": "さばくは ぜんぶ すななの？ ― ううん。サハラの ほとんどは いわと じゃりだよ。"
           },
           {
             "en": "Where does the water come from? ― It comes from under the ground.",
@@ -1389,7 +1389,7 @@
           {
             "speaker": "Kiko",
             "en": "This ground is so hard. Is the desert all sand?",
-            "ja": "この じめん、すごく かたい。砂漠は ぜんぶ すななの？"
+            "ja": "この じめん、すごく かたい。さばくは ぜんぶ すななの？"
           },
           {
             "speaker": "Birimo",
@@ -1575,7 +1575,7 @@
             "kind": "greet",
             "lang": "en",
             "say": "Hi, explorers! Last time, we said, It's very hot during the day, but cold at night. Today, we walk across the desert. Crunch, crunch!",
-            "subtitleJa": "やあ、たんけんたいの みんな！ まえの かいは「ひるまは とても あついけど、よるは さむい」と いったね。きょうは 砂漠を あるくよ。ザクザク！",
+            "subtitleJa": "やあ、たんけんたいの みんな！ まえの かいは「ひるまは とても あついけど、よるは さむい」と いったね。きょうは さばくを あるくよ。ザクザク！",
             "subtitleEn": "Hi, explorers! Last time, we said, It's very hot during the day, but cold at night. Today, we walk across the desert. Crunch, crunch!",
             "gesture": "wave",
             "slide": {
@@ -1606,7 +1606,7 @@
             "kind": "words",
             "lang": "en",
             "say": "Oasis. A green place in the desert with water and trees. Oasis!",
-            "subtitleJa": "oasis。砂漠の なかの、みずと きが ある みどりの ばしょ。オアシス！",
+            "subtitleJa": "oasis。さばくの なかの、みずと きが ある みどりの ばしょ。オアシス！",
             "subtitleEn": "Oasis. A green place in the desert with water and trees. Oasis!",
             "gesture": "point",
             "slide": {
@@ -1670,7 +1670,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Kiko taps the ground. This ground is so hard. Is the desert all sand? Birimo says, I'm playing Fen! No. Most of the Sahara is rock and gravel.",
-            "subtitleJa": "キコちゃんが じめんを たたく。「この じめん、すごく かたい。砂漠は ぜんぶ すななの？」 ビリモ「ぼくが フェンの やく！ ううん。サハラの ほとんどは いわと じゃりなんだ。」",
+            "subtitleJa": "キコちゃんが じめんを たたく。「この じめん、すごく かたい。さばくは ぜんぶ すななの？」 ビリモ「ぼくが フェンの やく！ ううん。サハラの ほとんどは いわと じゃりなんだ。」",
             "subtitleEn": "Kiko taps the ground. This ground is so hard. Is the desert all sand? Birimo says, I'm playing Fen! No. Most of the Sahara is rock and gravel.",
             "gesture": "open_hands",
             "slide": {
@@ -1685,9 +1685,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Haru shouts, Look over there! Palm trees and a pond! Riko asks, Where does the water come from? Fen says, It comes from under the ground.",
-            "subtitleJa": "ハルくんが さけぶ。「あそこを 見て！ ヤシの きと いけが ある！」 リコちゃん「その みずは どこから くるの？」 フェン「じめんの 下から くるんだ。」",
-            "subtitleEn": "Haru shouts, Look over there! Palm trees and a pond! Riko asks, Where does the water come from? Fen says, It comes from under the ground.",
+            "say": "Haru shouts, Look over there! Palm trees and a pond! Then he asks, Where does the water come from? Fen says, It comes from under the ground.",
+            "subtitleJa": "ハルくんが さけぶ。「あそこを 見て！ ヤシの きと いけが ある！」 それから「その みずは どこから くるの？」 フェン「じめんの 下から くるんだ。」",
+            "subtitleEn": "Haru shouts, Look over there! Palm trees and a pond! Then he asks, Where does the water come from? Fen says, It comes from under the ground.",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
@@ -1823,7 +1823,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Is the desert all sand? No. Most of the Sahara is rock and gravel.",
-            "subtitleJa": "「砂漠は ぜんぶ すななの？ ― ううん。サハラの ほとんどは いわと じゃりだよ。」",
+            "subtitleJa": "「さばくは ぜんぶ すななの？ ― ううん。サハラの ほとんどは いわと じゃりだよ。」",
             "subtitleEn": "Is the desert all sand? No. Most of the Sahara is rock and gravel.",
             "gesture": "nod",
             "slide": {
@@ -2414,7 +2414,7 @@
             "kind": "tpr",
             "lang": "en",
             "say": "Desert time. Wipe your face. It's hot and dry. Polar time! Hug yourself. It's freezing!",
-            "subtitleJa": "砂漠の じかん。かおを ふいて。あつくて かわいて いるよ。きょくちの じかん！ じぶんを だきしめて。こおりそうに さむい！",
+            "subtitleJa": "さばくの じかん。かおを ふいて。あつくて かわいて いるよ。きょくちの じかん！ じぶんを だきしめて。こおりそうに さむい！",
             "subtitleEn": "Desert time. Wipe your face. It's hot and dry. Polar time! Hug yourself. It's freezing!",
             "gesture": "mime",
             "slide": {
@@ -2431,7 +2431,7 @@
             "kind": "tpr",
             "lang": "en",
             "say": "Speed challenge! Rainforest! Desert! Polar! Desert! Rainforest! Polar!",
-            "subtitleJa": "スピード チャレンジ！ ねったいうりん！ 砂漠！ きょくち！ 砂漠！ ねったいうりん！ きょくち！",
+            "subtitleJa": "スピード チャレンジ！ ねったいうりん！ さばく！ きょくち！ さばく！ ねったいうりん！ きょくち！",
             "subtitleEn": "Speed challenge! Rainforest! Desert! Polar! Desert! Rainforest! Polar!",
             "gesture": "mime",
             "slide": {
@@ -2573,16 +2573,16 @@
         "expressions": [
           {
             "en": "The Sahara is located in North Africa. It's hot and dry.",
-            "ja": "サハラ砂漠は きたアフリカに あるよ。あつくて かわいて いるんだ。",
+            "ja": "サハラさばくは きたアフリカに あるよ。あつくて かわいて いるんだ。",
             "core": true
           },
           {
             "en": "Antarctica is the largest desert. It's cold and dry.",
-            "ja": "なんきょく たいりくは いちばん 大きな 砂漠。さむくて かわいて いるよ。"
+            "ja": "なんきょく たいりくは いちばん 大きな さばく。さむくて かわいて いるよ。"
           },
           {
             "en": "Where is the Gobi Desert located? ― It's located in Asia, in Mongolia and China.",
-            "ja": "ゴビ砂漠は どこに あるの？ ― アジアの、モンゴルと ちゅうごくに あるよ。"
+            "ja": "ゴビさばくは どこに あるの？ ― アジアの、モンゴルと ちゅうごくに あるよ。"
           }
         ],
         "testPoints": [
@@ -2666,17 +2666,17 @@
           {
             "speaker": "Riko",
             "en": "The Sahara is located in North Africa. It's hot and dry.",
-            "ja": "サハラ砂漠は きたアフリカに あります。あつくて かわいて います。"
+            "ja": "サハラさばくは きたアフリカに あります。あつくて かわいて います。"
           },
           {
             "speaker": "Haru",
             "en": "Antarctica is the largest desert. It's cold and dry.",
-            "ja": "なんきょく たいりくは いちばん 大きな 砂漠です。さむくて かわいて います。"
+            "ja": "なんきょく たいりくは いちばん 大きな さばくです。さむくて かわいて います。"
           },
           {
             "speaker": "Kiko",
             "en": "A cold desert? That's so cool! Where is the Gobi Desert located?",
-            "ja": "さむい 砂漠？ すごく おもしろい！ ゴビ砂漠は どこに あるの？"
+            "ja": "さむい さばく？ すごく おもしろい！ ゴビさばくは どこに あるの？"
           },
           {
             "speaker": "Birimo",
@@ -2695,7 +2695,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "キコが フェンの やくを するよ。フェンに 砂漠の きこう レポートを しよう。～ is located in ～. It's ～ and ～. の かたちで、砂漠を 2つ しょうかい して みよう",
+          "goalJa": "キコが フェンの やくを するよ。フェンに さばくの きこう レポートを しよう。～ is located in ～. It's ～ and ～. の かたちで、さばくを 2つ しょうかい して みよう",
           "starterEn": "Let's pretend I'm Fen. Welcome to Climate Report Day! Are you ready?",
           "targetExpressions": [
             "The Sahara is located in North Africa. It's hot and dry.",
@@ -2886,7 +2886,7 @@
             "kind": "goal",
             "lang": "en",
             "say": "Today's goal. Give a climate report. The Sahara is located in North Africa. It's hot and dry.",
-            "subtitleJa": "きょうの ゴール。きこう レポートを しよう。「サハラ砂漠は きたアフリカに ある。あつくて かわいて いる。」",
+            "subtitleJa": "きょうの ゴール。きこう レポートを しよう。「サハラさばくは きたアフリカに ある。あつくて かわいて いる。」",
             "subtitleEn": "Today's goal. Give a climate report. The Sahara is located in North Africa. It's hot and dry.",
             "gesture": "point",
             "slide": {
@@ -2918,7 +2918,7 @@
             "kind": "words",
             "lang": "en",
             "say": "Africa. A very big continent. The Sahara is in North Africa. Africa!",
-            "subtitleJa": "Africa。とても 大きな たいりく。サハラ砂漠は その きたの ほうに あるよ。アフリカ！",
+            "subtitleJa": "Africa。とても 大きな たいりく。サハラさばくは その きたの ほうに あるよ。アフリカ！",
             "subtitleEn": "Africa. A very big continent. The Sahara is in North Africa. Africa!",
             "gesture": "point",
             "slide": {
@@ -2966,7 +2966,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Riko goes first. She points to the map. The Sahara is located in North Africa. It's hot and dry. Then Haru stands up. Antarctica is the largest desert. It's cold and dry.",
-            "subtitleJa": "さいしょは リコちゃん。ちずを ゆびさして「サハラ砂漠は きたアフリカに あります。あつくて かわいて います。」 つぎに ハルくんが たつ。「なんきょく たいりくは いちばん 大きな 砂漠です。さむくて かわいて います。」",
+            "subtitleJa": "さいしょは リコちゃん。ちずを ゆびさして「サハラさばくは きたアフリカに あります。あつくて かわいて います。」 つぎに ハルくんが たつ。「なんきょく たいりくは いちばん 大きな さばくです。さむくて かわいて います。」",
             "subtitleEn": "Riko goes first. She points to the map. The Sahara is located in North Africa. It's hot and dry. Then Haru stands up. Antarctica is the largest desert. It's cold and dry.",
             "gesture": "open_hands",
             "slide": {
@@ -2982,7 +2982,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Kiko gasps. A cold desert? That's so cool! Where is the Gobi Desert located? Birimo answers, It's located in Asia, in Mongolia and China. It has very cold winters.",
-            "subtitleJa": "キコちゃんが びっくり。「さむい 砂漠？ すごく おもしろい！ ゴビ砂漠は どこに あるの？」 ビリモが こたえる。「アジアの、モンゴルと ちゅうごくに あるよ。ふゆが とても さむいんだ。」",
+            "subtitleJa": "キコちゃんが びっくり。「さむい さばく？ すごく おもしろい！ ゴビさばくは どこに あるの？」 ビリモが こたえる。「アジアの、モンゴルと ちゅうごくに あるよ。ふゆが とても さむいんだ。」",
             "subtitleEn": "Kiko gasps. A cold desert? That's so cool! Where is the Gobi Desert located? Birimo answers, It's located in Asia, in Mongolia and China. It has very cold winters.",
             "gesture": "open_hands",
             "slide": {
@@ -2998,7 +2998,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Here's the point. Located means where it is on the map. Deserts hardly ever get rain. Some are hot, like the Sahara. Some are cold, like Antarctica!",
-            "subtitleJa": "ポイント。located は「ちずの どこに あるか」。砂漠には あめが ほとんど ふらない。サハラの ように あつい 砂漠も、なんきょくの ように さむい 砂漠も ある！",
+            "subtitleJa": "ポイント。located は「ちずの どこに あるか」。さばくには あめが ほとんど ふらない。サハラの ように あつい さばくも、なんきょくの ように さむい さばくも ある！",
             "subtitleEn": "Here's the point. Located means where it is on the map. Deserts hardly ever get rain. Some are hot, like the Sahara. Some are cold, like Antarctica!",
             "gesture": "nod",
             "slide": {
@@ -3104,7 +3104,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Repeat after me. The Sahara is located in North Africa. It's hot and dry.",
-            "subtitleJa": "まねして いってね。「サハラ砂漠は きたアフリカに あるよ。あつくて かわいて いるんだ。」",
+            "subtitleJa": "まねして いってね。「サハラさばくは きたアフリカに あるよ。あつくて かわいて いるんだ。」",
             "subtitleEn": "Repeat after me. The Sahara is located in North Africa. It's hot and dry.",
             "gesture": "nod",
             "slide": {
@@ -3120,7 +3120,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Antarctica is the largest desert. It's cold and dry.",
-            "subtitleJa": "「なんきょく たいりくは いちばん 大きな 砂漠。さむくて かわいて いるよ。」",
+            "subtitleJa": "「なんきょく たいりくは いちばん 大きな さばく。さむくて かわいて いるよ。」",
             "subtitleEn": "Antarctica is the largest desert. It's cold and dry.",
             "gesture": "nod",
             "slide": {
@@ -3136,7 +3136,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Where is the Gobi Desert located? It's located in Asia.",
-            "subtitleJa": "「ゴビ砂漠は どこに あるの？ ― アジアに あるよ。」",
+            "subtitleJa": "「ゴビさばくは どこに あるの？ ― アジアに あるよ。」",
             "subtitleEn": "Where is the Gobi Desert located? It's located in Asia.",
             "gesture": "nod",
             "slide": {
@@ -3168,7 +3168,7 @@
             "kind": "check",
             "lang": "en",
             "say": "Quiz time! Antarctica is the largest desert. What is it like? A, hot and dry. B, cold and dry. Think!",
-            "subtitleJa": "クイズ！ なんきょく たいりくは いちばん 大きな 砂漠。どんな ようす？ A、あつくて かわいて いる。B、さむくて かわいて いる。かんがえて！",
+            "subtitleJa": "クイズ！ なんきょく たいりくは いちばん 大きな さばく。どんな ようす？ A、あつくて かわいて いる。B、さむくて かわいて いる。かんがえて！",
             "subtitleEn": "Quiz time! Antarctica is the largest desert. What is it like? A, hot and dry. B, cold and dry. Think!",
             "gesture": "think",
             "slide": {
@@ -3199,7 +3199,7 @@
             "kind": "wrap",
             "lang": "en",
             "say": "Bravo, reporters! You can say where a desert is located and what its climate is like. Next, go and talk with Kiko! See you!",
-            "subtitleJa": "ブラボー、レポーターの みんな！ 砂漠が どこに あって、どんな きこうか いえるね。このあと キコちゃんと おはなし してね！ またね！",
+            "subtitleJa": "ブラボー、レポーターの みんな！ さばくが どこに あって、どんな きこうか いえるね。このあと キコちゃんと おはなし してね！ またね！",
             "subtitleEn": "Bravo, reporters! You can say where a desert is located and what its climate is like. Next, go and talk with Kiko! See you!",
             "gesture": "clap",
             "slide": {
@@ -3506,7 +3506,7 @@
             "kind": "greet",
             "lang": "en",
             "say": "Hi, everyone! Last time, we said, The Sahara is located in North Africa. Today, listen. Ding, ding, ding! A long line of camels is coming over the dunes!",
-            "subtitleJa": "やあ、みんな！ まえの かいは「サハラ砂漠は きたアフリカに ある」と いったね。きょうは きいて。チリン、チリン、チリン！ ラクダの ながい れつが さきゅうを こえて くるよ！",
+            "subtitleJa": "やあ、みんな！ まえの かいは「サハラさばくは きたアフリカに ある」と いったね。きょうは きいて。チリン、チリン、チリン！ ラクダの ながい れつが さきゅうを こえて くるよ！",
             "subtitleEn": "Hi, everyone! Last time, we said, The Sahara is located in North Africa. Today, listen. Ding, ding, ding! A long line of camels is coming over the dunes!",
             "gesture": "wave",
             "slide": {
@@ -3537,7 +3537,7 @@
             "kind": "words",
             "lang": "en",
             "say": "Camel. A tall desert animal with a long neck. It carries people and bags. Camel!",
-            "subtitleJa": "camel。くびの ながい、せの たかい 砂漠の どうぶつ。ひとや にもつを はこぶよ。ラクダ！",
+            "subtitleJa": "camel。くびの ながい、せの たかい さばくの どうぶつ。ひとや にもつを はこぶよ。ラクダ！",
             "subtitleEn": "Camel. A tall desert animal with a long neck. It carries people and bags. Camel!",
             "gesture": "point",
             "slide": {
@@ -3864,7 +3864,7 @@
         "expressions": [
           {
             "en": "Desert foxes have big ears so that they can stay cool.",
-            "ja": "砂漠の キツネは、すずしく いられるように 大きな みみを もって いるんだ。",
+            "ja": "さばくの キツネは、すずしく いられるように 大きな みみを もって いるんだ。",
             "core": true
           },
           {
@@ -3949,7 +3949,7 @@
       "teacherScript": "Hello, everyone! Last time, we said, Camels can go many days without water. Today, Humphrey's caravan stops near some big rocks. Fen whispers, Shh. Let's watch the desert animals. A little lizard runs quickly across the hot sand. Then Riko looks at Fen. Fen, why are your ears so big? Fen laughs. My ears are my air conditioners! Heat leaves my body through them. Desert foxes have big ears so that they can stay cool. So that（～できるように） tells us what something is for. Say it with me. Desert foxes have big ears so that they can stay cool. Perfect! Fen turns his ears this way and that way. They help me hear bugs moving under the sand, too. Dinner! Haru asks, Why are your feet so furry? Fen says, So that I can walk on hot sand. Let's read a page from Fen's animal notebook. \"How Desert Animals Survive. I'm a fennec fox, the smallest fox in the world. My huge ears let heat out of my body so that I can stay cool. They also help me hear insects under the sand. My feet are covered with fur so that I can walk on hot sand. During the day, I sleep in a cool burrow under the ground. At night, when the air is cooler, I go out to hunt. My friend Humphrey has long eyelashes so that sand can't get into his eyes.\" Why does Fen have furry feet? So that he can walk on hot sand. When does Fen hunt? At night. Now, phonics. Let's add a, l again. Coast, coastal. A coastal town is a town by the sea. Season, seasonal. Seasonal fruit comes only in one season, like watermelon in summer. Center, central. Drop the e from e, r, and add a, l. Central means in the middle. Fen's burrow has a central room, and it's cool inside! Next time, we will visit a garden of tall, spiky cactus plants!",
       "conversation": {
         "scene": "Watching desert animals from behind the rocks",
-        "sceneJa": "いわかげから 砂漠の どうぶつを かんさつする",
+        "sceneJa": "いわかげから さばくの どうぶつを かんさつする",
         "lines": [
           {
             "speaker": "Riko",
@@ -3959,7 +3959,7 @@
           {
             "speaker": "Birimo",
             "en": "I'm playing Fen! Desert foxes have big ears so that they can stay cool.",
-            "ja": "ぼくが フェンの やく！ 砂漠の キツネは、すずしく いられるように 大きな みみを もって いるんだ。"
+            "ja": "ぼくが フェンの やく！ さばくの キツネは、すずしく いられるように 大きな みみを もって いるんだ。"
           },
           {
             "speaker": "Haru",
@@ -3984,7 +3984,7 @@
           {
             "speaker": "Ms. Emma",
             "en": "Excellent! Every part of Fen's body helps him survive in the desert.",
-            "ja": "すばらしい！ フェンの からだは どこも 砂漠で いきのびる ために やくだって いるのね。"
+            "ja": "すばらしい！ フェンの からだは どこも さばくで いきのびる ために やくだって いるのね。"
           }
         ],
         "aiTask": {
@@ -4148,7 +4148,7 @@
             "kind": "greet",
             "lang": "en",
             "say": "Hello, everyone! Last time, we said, Camels can go many days without water. Today, the caravan stops near some big rocks. Shh! Let's watch the desert animals.",
-            "subtitleJa": "こんにちは、みんな！ まえの かいは「ラクダは みずを のまずに なんにちも すごせる」と いったね。きょうは キャラバンが 大きな いわの そばで とまるよ。しーっ！ 砂漠の どうぶつを かんさつ しよう。",
+            "subtitleJa": "こんにちは、みんな！ まえの かいは「ラクダは みずを のまずに なんにちも すごせる」と いったね。きょうは キャラバンが 大きな いわの そばで とまるよ。しーっ！ さばくの どうぶつを かんさつ しよう。",
             "subtitleEn": "Hello, everyone! Last time, we said, Camels can go many days without water. Today, the caravan stops near some big rocks. Shh! Let's watch the desert animals.",
             "gesture": "wave",
             "slide": {
@@ -4163,7 +4163,7 @@
             "kind": "goal",
             "lang": "en",
             "say": "Today's goal. Say why animals have special body parts. Desert foxes have big ears so that they can stay cool.",
-            "subtitleJa": "きょうの ゴール。どうぶつに とくべつな からだの つくりが ある りゆうを いおう。「砂漠の キツネは、すずしく いられるように 大きな みみを もって いる。」",
+            "subtitleJa": "きょうの ゴール。どうぶつに とくべつな からだの つくりが ある りゆうを いおう。「さばくの キツネは、すずしく いられるように 大きな みみを もって いる。」",
             "subtitleEn": "Today's goal. Say why animals have special body parts. Desert foxes have big ears so that they can stay cool.",
             "gesture": "point",
             "slide": {
@@ -4243,7 +4243,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Riko whispers, Fen, your ears are so big. Why? Birimo says, I'm playing Fen! Desert foxes have big ears so that they can stay cool. Heat leaves through the ears!",
-            "subtitleJa": "リコちゃんが ひそひそ。「フェン、あなたの みみって すごく 大きいね。どうして？」 ビリモ「ぼくが フェンの やく！ 砂漠の キツネは、すずしく いられるように 大きな みみを もって いるんだ。」 みみから あつさが にげて いくんだって！",
+            "subtitleJa": "リコちゃんが ひそひそ。「フェン、あなたの みみって すごく 大きいね。どうして？」 ビリモ「ぼくが フェンの やく！ さばくの キツネは、すずしく いられるように 大きな みみを もって いるんだ。」 みみから あつさが にげて いくんだって！",
             "subtitleEn": "Riko whispers, Fen, your ears are so big. Why? Birimo says, I'm playing Fen! Desert foxes have big ears so that they can stay cool. Heat leaves through the ears!",
             "gesture": "open_hands",
             "slide": {
@@ -4380,7 +4380,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Repeat after me. Desert foxes have big ears so that they can stay cool.",
-            "subtitleJa": "まねして いってね。「砂漠の キツネは、すずしく いられるように 大きな みみを もって いるんだ。」",
+            "subtitleJa": "まねして いってね。「さばくの キツネは、すずしく いられるように 大きな みみを もって いるんだ。」",
             "subtitleEn": "Repeat after me. Desert foxes have big ears so that they can stay cool.",
             "gesture": "nod",
             "slide": {
@@ -4782,7 +4782,7 @@
             "kind": "greet",
             "lang": "en",
             "say": "Hi, everyone! Last time, we said, Desert foxes have big ears so that they can stay cool. Today, Fen takes us to a cactus garden. Some are round like balls. One is taller than a house!",
-            "subtitleJa": "やあ、みんな！ まえの かいは「砂漠の キツネは、すずしく いられるように 大きな みみを もって いる」と いったね。きょうは フェンが サボテンの にわに つれて いって くれるよ。ボールみたいに まるいのも ある。いえより たかいのも 1ぽん！",
+            "subtitleJa": "やあ、みんな！ まえの かいは「さばくの キツネは、すずしく いられるように 大きな みみを もって いる」と いったね。きょうは フェンが サボテンの にわに つれて いって くれるよ。ボールみたいに まるいのも ある。いえより たかいのも 1ぽん！",
             "subtitleEn": "Hi, everyone! Last time, we said, Desert foxes have big ears so that they can stay cool. Today, Fen takes us to a cactus garden. Some are round like balls. One is taller than a house!",
             "gesture": "wave",
             "slide": {
@@ -4797,7 +4797,7 @@
             "kind": "goal",
             "lang": "en",
             "say": "Today's goal. Explain how a plant lives in the desert. A cactus stores water in its thick stem. Stores means keeps it for later.",
-            "subtitleJa": "きょうの ゴール。しょくぶつが 砂漠で どう いきて いるか せつめい しよう。「サボテンは、ぶあつい くきに みずを ためて いる。」 store は「あとの ために とって おく」と いう いみ。",
+            "subtitleJa": "きょうの ゴール。しょくぶつが さばくで どう いきて いるか せつめい しよう。「サボテンは、ぶあつい くきに みずを ためて いる。」 store は「あとの ために とって おく」と いう いみ。",
             "subtitleEn": "Today's goal. Explain how a plant lives in the desert. A cactus stores water in its thick stem. Stores means keeps it for later.",
             "gesture": "point",
             "slide": {
@@ -4813,7 +4813,7 @@
             "kind": "words",
             "lang": "en",
             "say": "Cactus. A desert plant with spines. Arms up like a cactus! Cactus!",
-            "subtitleJa": "cactus。トゲの ある 砂漠の しょくぶつ。サボテンみたいに うでを 上に！ サボテン！",
+            "subtitleJa": "cactus。トゲの ある さばくの しょくぶつ。サボテンみたいに うでを 上に！ サボテン！",
             "subtitleEn": "Cactus. A desert plant with spines. Arms up like a cactus! Cactus!",
             "gesture": "mime",
             "slide": {
@@ -5422,7 +5422,7 @@
             "kind": "greet",
             "lang": "en",
             "say": "Brr! Hello, everyone! Last time, we said, A cactus stores water in its thick stem. Today, the Sun Compass shows us snow and ice. The opposite of the desert!",
-            "subtitleJa": "ブルブル！ こんにちは、みんな！ まえの かいは「サボテンは ぶあつい くきに みずを ためて いる」と いったね。きょうは たいようの コンパスが ゆきと こおりを 見せて くれるよ。砂漠の はんたいだ！",
+            "subtitleJa": "ブルブル！ こんにちは、みんな！ まえの かいは「サボテンは ぶあつい くきに みずを ためて いる」と いったね。きょうは たいようの コンパスが ゆきと こおりを 見せて くれるよ。さばくの はんたいだ！",
             "gesture": "wave",
             "slide": {
               "title": "Welcome!",
@@ -5516,8 +5516,8 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Brr! The compass is showing snow and ice! Haru points. Look at those penguins. Penguins have thick feathers to keep warm.",
-            "subtitleJa": "「ブルブル！ コンパスが ゆきと こおりを うつして いる！」 ハルくんが ゆびさす。「あの ペンギンを 見て。ペンギンは あたたかく いる ために ぶあつい はねを もって いるんだ。」",
+            "say": "Kiko shivers. Brr! The compass is showing snow and ice! Haru points. Look at those penguins. Penguins have thick feathers to keep warm.",
+            "subtitleJa": "キコちゃんが ふるえる。「ブルブル！ コンパスが ゆきと こおりを うつして いる！」 ハルくんが ゆびさす。「あの ペンギンを 見て。ペンギンは あたたかく いる ために ぶあつい はねを もって いるんだ。」",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
@@ -5527,7 +5527,7 @@
               ],
               "emoji": "❄️"
             },
-            "subtitleEn": "Brr! The compass is showing snow and ice! Haru points. Look at those penguins. Penguins have thick feathers to keep warm."
+            "subtitleEn": "Kiko shivers. Brr! The compass is showing snow and ice! Haru points. Look at those penguins. Penguins have thick feathers to keep warm."
           },
           {
             "kind": "expressions",
@@ -5893,7 +5893,7 @@
           {
             "speaker": "Birimo",
             "en": "I'm playing Humphrey! Yes, it's me! What a wonderful poster!",
-            "ja": "ぼくが ハンフリーの やく！ そう、わしじゃ！ すばらしい ポスターだね！"
+            "ja": "ぼくが ハンフリーの やく！ そう、ぼくだよ！ すばらしい ポスターだね！"
           },
           {
             "speaker": "Ms. Emma",
@@ -5947,8 +5947,8 @@
                   "en": "Yes! Is it a camel?",
                   "ja": "うん！ ラクダ？",
                   "reply": {
-                    "en": "No! Camels have small ears. It's a fennec fox, like Fen!",
-                    "ja": "ちがうよ！ ラクダの みみは ちいさいんだ。フェンと おなじ フェネック だよ！"
+                    "en": "Good try! But camels have small ears. It's a fennec fox, like Fen!",
+                    "ja": "おしい！ でも ラクダの みみは ちいさいんだ。フェンと おなじ フェネック だよ！"
                   }
                 },
                 {
@@ -6109,7 +6109,7 @@
             "kind": "words",
             "lang": "en",
             "say": "Adaptation. A special body part that helps an animal live in its home. Big ears in the desert. Adaptation!",
-            "subtitleJa": "adaptation。どうぶつが すむ ばしょで いきられるように する、とくべつな からだの つくり。砂漠では 大きな みみ。てきおう！",
+            "subtitleJa": "adaptation。どうぶつが すむ ばしょで いきられるように する、とくべつな からだの つくり。さばくでは 大きな みみ。てきおう！",
             "gesture": "point",
             "slide": {
               "title": "Words",
@@ -6189,7 +6189,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Haru says, Its hump stores fat, not water. Kiko shouts, I know! Is it a camel? Birimo says, I'm playing Humphrey! Yes, it's me!",
-            "subtitleJa": "ハルくん「こぶに ためて いるのは、みずじゃ なくて しぼうだよ。」 キコちゃん「わかった！ ラクダ？」 ビリモ「ぼくが ハンフリーの やく！ そう、わしじゃ！」",
+            "subtitleJa": "ハルくん「こぶに ためて いるのは、みずじゃ なくて しぼうだよ。」 キコちゃん「わかった！ ラクダ？」 ビリモ「ぼくが ハンフリーの やく！ そう、ぼくだよ！」",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
@@ -9537,7 +9537,7 @@
             "kind": "tpr",
             "lang": "en",
             "say": "Pull up the bucket from the well. Pull, pull! Now hold up the Sun Compass. It's shining!",
-            "subtitleJa": "いどから バケツを ひきあげて。よいしょ、よいしょ！ こんどは おひさまの コンパスを たかく かかげて。ひかってる！",
+            "subtitleJa": "いどから バケツを ひきあげて。よいしょ、よいしょ！ こんどは たいようの コンパスを たかく かかげて。ひかってる！",
             "subtitleEn": "Pull up the bucket from the well. Pull, pull! Now hold up the Sun Compass. It's shining!",
             "gesture": "mime",
             "slide": {
@@ -10151,7 +10151,7 @@
             "kind": "phonics",
             "lang": "en",
             "say": "Look at the comma. Read the number before it, then say thousand. Twelve thousand. Sixty thousand. Your turn! Three hundred fifty. Four thousand. Twelve thousand. Sixty thousand.",
-            "subtitleJa": "コンマを 見て。その まえの かずを よんで、thousand と いうよ。12000。60000。あなたの ばん！ 350。4000。12000。60000。",
+            "subtitleJa": "コンマを 見て。その まえの かずを よんで、thousand と いうよ。12,000。60,000。あなたの ばん！ 350。4,000。12,000。60,000。",
             "subtitleEn": "Look at the comma. Read the number before it, then say thousand. Twelve thousand. Sixty thousand. Your turn! Three hundred fifty. Four thousand. Twelve thousand. Sixty thousand.",
             "gesture": "mime",
             "slide": {
@@ -11310,8 +11310,8 @@
           {
             "kind": "words",
             "lang": "en",
-            "say": "Table. Not a desk! Here, a table is a chart of numbers in rows. Table!",
-            "subtitleJa": "table。つくえじゃ ないよ！ ここでは、かずを ならべた ひょうの こと。ひょう！",
+            "say": "Table. Not the table you eat at! Here, a table is a chart of numbers in rows. Table!",
+            "subtitleJa": "table。ごはんを たべる テーブルじゃ ないよ！ ここでは、かずを ならべた ひょうの こと。ひょう！",
             "gesture": "point",
             "slide": {
               "title": "Words",
@@ -11321,7 +11321,7 @@
               "emoji": "📋"
             },
             "pauseMs": 2000,
-            "subtitleEn": "Table. Not a desk! Here, a table is a chart of numbers in rows. Table!"
+            "subtitleEn": "Table. Not the table you eat at! Here, a table is a chart of numbers in rows. Table!"
           },
           {
             "kind": "words",
@@ -14442,12 +14442,12 @@
             },
             {
               "partner": {
-                "en": "But why do trees help? The wind blows the sand, you know. Why, do you think?",
+                "en": "But why do trees help? The wind blows the sand, you know. What do you think?",
                 "ja": "でも どうして きが やくに たつの？ かぜが すなを とばすでしょ。どうしてだと おもう？"
               },
               "answers": [
                 {
-                  "en": "Because trees stop the wind, so the sand stays in place.",
+                  "en": "Trees stop the wind, so the sand stays in place.",
                   "ja": "きが かぜを とめるから、すなが とばされないんだよ。",
                   "reply": {
                     "en": "That's right! Trees are like a wall.",
@@ -16302,7 +16302,7 @@
         },
         {
           "en": "riverbed",
-          "ja": "かわぞこ（水の ない かわ）",
+          "ja": "かわぞこ（かわの そこ）",
           "emoji": "🏜️",
           "abstract": true
         },
@@ -17628,7 +17628,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, Which is the largest desert? Today, we visit Dr. Mira's little weather station again. She gives each of us a sheet of paper and a pencil. Today, you are all scientists, she says. Let's write graph reports. She pins a graph on the wall. It shows the trees in Green Valley. The line starts low and climbs up, up, up. Kiko reads it out loud. The graph shows the number of trees in the village. It increased from 100 to 900. Say it with me. The graph shows the number of trees in the village. It increased from 100 to 900. Perfect! Dr. Mira says, Here is a model report. Let's read it. \"My Graph Report: Trees in Green Valley. The graph shows the number of trees in the village. It increased from 100 to 900 in ten years. As you can see, it increased the most after people dug a new well. Because of the trees, the wind is weaker and the fields are greener. As a result, more birds live there now. I think planting trees is a great idea.\" How many trees were there at first? One hundred. Which sentence is an opinion? I think planting trees is a great idea. Dr. Mira counts on her fingers. A good report has a title, what the graph shows, the change, the reason, the result, and your opinion. Now, it's your turn! Choose a graph and write your own report. Now, phonics. Let's review. Geoscientist. Geo means earth, so a geoscientist studies the earth. Environmental. Environment plus a, l. Forward. W, a, r, d, not w, o, r, d. Step forward! Seventy-five percent. Seven, five, and the percent sign. That's the same as three quarters. Decrease. E, a, s, e. When something decreases, it goes down. Next time, Humphrey leads our farewell caravan through the desert.",
+      "teacherScript": "Hello, everyone! Last time, we said, Which is the largest desert? Today, we visit Dr. Mira's little weather station again. She gives each of us a sheet of paper and a pencil. Today, you are all scientists, she says. Let's write graph reports. She pins a graph on the wall. It shows the trees in Green Valley. The line starts low and climbs up, up, up. Kiko reads it out loud. The graph shows the number of trees in the village. It increased from 100 to 900. Say it with me. The graph shows the number of trees in the village. It increased from 100 to 900. Perfect! Dr. Mira says, Here is a model report. Let's read it. \"My Graph Report: Trees in Green Valley. The graph shows the number of trees in the village. It increased from 100 to 900 in ten years. As you can see, it increased the most after people dug a new well. Because of the trees, the wind is weaker and the fields are greener. As a result, more birds live there now. I think planting trees is a great idea.\" How many trees were there at first? One hundred. Which sentence is an opinion? I think planting trees is a great idea. Dr. Mira counts on her fingers. A good report has a title, what the graph shows, the change, the reason, the result, and your opinion. Now, it's your turn! Choose a graph, make your own report, and tell it. Now, phonics. Let's review. Geoscientist. Geo means earth, so a geoscientist studies the earth. Environmental. Environment plus a, l. Forward. W, a, r, d, not w, o, r, d. Step forward! Seventy-five percent. Seven, five, and the percent sign. That's the same as three quarters. Decrease. E, a, s, e. When something decreases, it goes down. Next time, Humphrey leads our farewell caravan through the desert.",
       "conversation": {
         "scene": "Writing graph reports at Dr. Mira's weather station",
         "sceneJa": "ミラ・サンズ はかせの てんきかんそくじょで グラフの レポートを かく",
@@ -17671,7 +17671,7 @@
         ],
         "aiTask": {
           "goalJa": "リコが ミラ はかせの やくを するよ。ミラ はかせに じぶんで えらんだ グラフの レポートを よんで きかせよう。The graph shows ～. It increased from ～ to ～. で はじめて、りゆうと じぶんの いけんも いおう（ほんとうの なまえや すんで いる ところは いわなくて いい）",
-          "starterEn": "Let's pretend I'm Dr. Mira. Welcome to my weather station! Let's write graph reports. Ask me a question about this graph!",
+          "starterEn": "Let's pretend I'm Dr. Mira. Welcome to my weather station! Let's give graph reports. Ask me a question about this graph!",
           "targetExpressions": [
             "The graph shows the number of trees in the village. It increased from 100 to 900.",
             "What does the graph show? ― It shows the number of trees in Green Valley.",
@@ -17683,8 +17683,8 @@
           "turns": [
             {
               "partner": {
-                "en": "Let's pretend I'm Dr. Mira. Welcome to my weather station! Let's write graph reports. Ask me a question about this graph!",
-                "ja": "わたしは ミラはかせって ことに しよう。わたしの かんそくじょへ ようこそ！ グラフの レポートを かこう。この グラフの こと、しつもん して！"
+                "en": "Let's pretend I'm Dr. Mira. Welcome to my weather station! Let's give graph reports. Ask me a question about this graph!",
+                "ja": "わたしは ミラはかせって ことに しよう。わたしの かんそくじょへ ようこそ！ グラフの レポートを はっぴょう しよう。この グラフの こと、しつもん して！"
               },
               "answers": [
                 {
@@ -17811,8 +17811,8 @@
             }
           ],
           "closing": {
-            "en": "Wonderful! You wrote a real scientist's report.",
-            "ja": "すばらしい！ ほんものの かがくしゃの レポートが かけたね。"
+            "en": "Wonderful! You gave a real scientist's report.",
+            "ja": "すばらしい！ ほんものの かがくしゃの レポートが できたね。"
           }
         }
       },
@@ -17844,8 +17844,8 @@
           {
             "kind": "goal",
             "lang": "en",
-            "say": "Today's goal. Write a graph report. The graph shows the number of trees in the village. It increased from one hundred to nine hundred.",
-            "subtitleJa": "きょうの ゴール。グラフの レポートを かこう。「この グラフは むらの 木の かずを あらわして います。100ぽんから 900ぽんに ふえました。」",
+            "say": "Today's goal. Make a graph report and tell it. The graph shows the number of trees in the village. It increased from one hundred to nine hundred.",
+            "subtitleJa": "きょうの ゴール。グラフの レポートを つくって、こえに だして いおう。「この グラフは むらの 木の かずを あらわして います。100ぽんから 900ぽんに ふえました。」",
             "gesture": "point",
             "slide": {
               "title": "Goal",
@@ -17854,7 +17854,7 @@
               ],
               "emoji": "🎯"
             },
-            "subtitleEn": "Today's goal. Write a graph report. The graph shows the number of trees in the village. It increased from one hundred to nine hundred."
+            "subtitleEn": "Today's goal. Make a graph report and tell it. The graph shows the number of trees in the village. It increased from one hundred to nine hundred."
           },
           {
             "kind": "words",
@@ -18176,8 +18176,8 @@
           {
             "kind": "wrap",
             "lang": "en",
-            "say": "Wonderful! You can write a graph report with the change, the reason, and your opinion. Next, go and talk with Riko! See you!",
-            "subtitleJa": "すばらしい！ へんか、りゆう、じぶんの いけんが 入った グラフの レポートが かけるね。このあと リコちゃんと おはなし してね！ バイバイ！",
+            "say": "Wonderful! You can give a graph report with the change, the reason, and your opinion. Next, go and talk with Riko! See you!",
+            "subtitleJa": "すばらしい！ へんか、りゆう、じぶんの いけんが 入った グラフの レポートが はっぴょう できるね。このあと リコちゃんと おはなし してね！ バイバイ！",
             "gesture": "clap",
             "slide": {
               "title": "Today's wrap-up",
@@ -18188,7 +18188,7 @@
               ],
               "emoji": "🌟"
             },
-            "subtitleEn": "Wonderful! You can write a graph report with the change, the reason, and your opinion. Next, go and talk with Riko! See you!"
+            "subtitleEn": "Wonderful! You can give a graph report with the change, the reason, and your opinion. Next, go and talk with Riko! See you!"
           }
         ]
       }
@@ -18198,7 +18198,7 @@
       "world": 32,
       "reviewed": "run9",
       "title": "Desert of the Sun Review",
-      "titleJa": "たいようの砂漠 ふりかえり",
+      "titleJa": "たいようの さばく ふりかえり",
       "school": {
         "grade": "高校初級",
         "topic": "Camels have humps so that they can go a long time without food. The graph shows how hot it is.：ハンフリーの キャラバンで さばくを さよなら たび。オアシス、サボテンの にわ、てんきかんそくじょを もう いちど たずねる",
@@ -18342,7 +18342,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "キコが ハンフリーの やくを するよ。ハンフリーと さばくを さよなら たび。so that ～ / The graph shows ～ / because of ～ / As a result, ～ を つかって、たいようの砂漠の おもいでを はなそう",
+          "goalJa": "キコが ハンフリーの やくを するよ。ハンフリーと さばくを さよなら たび。so that ～ / The graph shows ～ / because of ～ / As a result, ～ を つかって、たいようの さばくの おもいでを はなそう",
           "starterEn": "Let's pretend I'm Humphrey. Hop on! This is our goodbye caravan through the desert. Are you ready?",
           "targetExpressions": [
             "Camels have humps so that they can go a long time without food. The graph shows how hot it is.",
@@ -18419,7 +18419,7 @@
                   "en": "Here's my quiz! Do camels store water in their humps?",
                   "ja": "わたしの クイズ だよ！ ラクダは こぶに みずを ためて いる？",
                   "reply": {
-                    "en": "Ha ha! No, they store fat!",
+                    "en": "Ha ha! No, we store fat!",
                     "ja": "あはは！ ちがうよ、しぼうを ためて いるの！"
                   }
                 }
@@ -18517,8 +18517,8 @@
           {
             "kind": "greet",
             "lang": "en",
-            "say": "Hello, everyone! Last time, we wrote graph reports. Today, Humphrey the old camel leads our farewell caravan. Jingle, jingle go the bells!",
-            "subtitleJa": "こんにちは、みんな！ まえの かいは グラフの レポートを かいたね。きょうは としよりの ラクダ、ハンフリーが さよならの キャラバンを ひっぱって くれるよ。チリン、チリンと すずが なる！",
+            "say": "Hello, everyone! Last time, we gave graph reports. Today, Humphrey the old camel leads our farewell caravan. Jingle, jingle go the bells!",
+            "subtitleJa": "こんにちは、みんな！ まえの かいは グラフの レポートを はっぴょう したね。きょうは としよりの ラクダ、ハンフリーが さよならの キャラバンを ひっぱって くれるよ。チリン、チリンと すずが なる！",
             "gesture": "wave",
             "slide": {
               "title": "Welcome!",
@@ -18527,7 +18527,7 @@
               ],
               "emoji": "🐪"
             },
-            "subtitleEn": "Hello, everyone! Last time, we wrote graph reports. Today, Humphrey the old camel leads our farewell caravan. Jingle, jingle go the bells!"
+            "subtitleEn": "Hello, everyone! Last time, we gave graph reports. Today, Humphrey the old camel leads our farewell caravan. Jingle, jingle go the bells!"
           },
           {
             "kind": "goal",
@@ -19034,7 +19034,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ビリモが フェンの やくを するよ。フェンに フェスティバルの かんそうを きかれたら Every place on Earth has its own amazing story. を つかって こたえよう。たいようの砂漠で いちばん すきだった ことも so that や because of で いおう",
+          "goalJa": "ビリモが フェンの やくを するよ。フェンに フェスティバルの かんそうを きかれたら Every place on Earth has its own amazing story. を つかって こたえよう。たいようの さばくで いちばん すきだった ことも so that や because of で いおう",
           "starterEn": "Let's pretend I'm Fen. Yip, yip! Welcome to the Earth Festival at the oasis! What did you bring?",
           "targetExpressions": [
             "Every place on Earth has its own amazing story.",

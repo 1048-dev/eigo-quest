@@ -229,7 +229,7 @@ export const WORLD_32: LessonRolePlay[] = [
       ["Big ears? What animal is it?", "おおきな みみ？ それは なんの どうぶつ？", "One more hint. It hunts at night.", "もう 1つ ヒント。よるに かりを するよ。"],
     ]),
     T("Can you guess the animal now?", "もう どうぶつが わかった？", [
-      ["Yes! Is it a camel?", "うん！ ラクダ？", "No! Camels have small ears. It's a fennec fox, like Fen!", "ちがうよ！ ラクダの みみは ちいさいんだ。フェンと おなじ フェネック だよ！"],
+      ["Yes! Is it a camel?", "うん！ ラクダ？", "Good try! But camels have small ears. It's a fennec fox, like Fen!", "おしい！ でも ラクダの みみは ちいさいんだ。フェンと おなじ フェネック だよ！"],
       ["Yes! Is it a fennec fox?", "うん！ フェネック？", "That's right! It's a fennec fox, like Fen!", "そのとおり！ フェンと おなじ フェネック だよ！"],
     ]),
     T("Now it's your turn. Give me a hint about your animal!", "こんどは きみの ばん。きみの どうぶつの ヒントを ちょうだい！", [
@@ -547,8 +547,8 @@ export const WORLD_32: LessonRolePlay[] = [
       ["People planted trees. As a result, the village became green again.", "ひとびとが きを うえたんだよ。その けっか、むらは また みどりに なったんだ。", "That's right! You know the story!", "そのとおり！ おはなしを しってるんだね！"],
       ["I think people planted trees. As a result, the village became green again.", "ひとびとが きを うえたんだと おもう。その けっか、むらは また みどりに なったんだ。", "Yes! Good guess!", "そう！ いい よそう！"],
     ]),
-    T("But why do trees help? The wind blows the sand, you know. Why, do you think?", "でも どうして きが やくに たつの？ かぜが すなを とばすでしょ。どうしてだと おもう？", [
-      ["Because trees stop the wind, so the sand stays in place.", "きが かぜを とめるから、すなが とばされないんだよ。", "That's right! Trees are like a wall.", "そのとおり！ きは かべ みたい なんだ。"],
+    T("But why do trees help? The wind blows the sand, you know. What do you think?", "でも どうして きが やくに たつの？ かぜが すなを とばすでしょ。どうしてだと おもう？", [
+      ["Trees stop the wind, so the sand stays in place.", "きが かぜを とめるから、すなが とばされないんだよ。", "That's right! Trees are like a wall.", "そのとおり！ きは かべ みたい なんだ。"],
       ["I know! Trees stop the wind, so the sand stays in place.", "しってる！ きが かぜを とめるから、すなが とばされないんだよ。", "Great! You think like a scientist.", "すごい！ かがくしゃ みたいに かんがえるね。"],
     ]),
     T("Then the trees grew and grew. Ask me about the story!", "それから きは どんどん そだったんだ。おはなしの こと、きいて みて！", [
@@ -665,7 +665,7 @@ export const WORLD_32: LessonRolePlay[] = [
   ], ["Great quiz! Let's run to the next station!", "すてきな クイズ！ つぎの チェックポイントへ はしろう！"]),
 
   L(958, "riko", [
-    T("Let's pretend I'm Dr. Mira. Welcome to my weather station! Let's write graph reports. Ask me a question about this graph!", "わたしは ミラはかせって ことに しよう。わたしの かんそくじょへ ようこそ！ グラフの レポートを かこう。この グラフの こと、しつもん して！", [
+    T("Let's pretend I'm Dr. Mira. Welcome to my weather station! Let's give graph reports. Ask me a question about this graph!", "わたしは ミラはかせって ことに しよう。わたしの かんそくじょへ ようこそ！ グラフの レポートを はっぴょう しよう。この グラフの こと、しつもん して！", [
       ["What does the graph show?", "この グラフは なにを あらわして いるの？", "It shows how many trees are in Green Valley.", "みどりの たにに きが なんぼん あるかを あらわして いるの。"],
       ["I have a question. What does the graph show?", "しつもんが あるよ。この グラフは なにを あらわして いるの？", "Good question! It shows how many trees grow in Green Valley.", "いい しつもん！ みどりの たにに きが なんぼん あるかを あらわして いるの。"],
     ]),
@@ -686,7 +686,7 @@ export const WORLD_32: LessonRolePlay[] = [
       ["I think we should plant more trees!", "もっと きを うえた ほうが いいと おもいます！", "Great opinion! Let's plant some together.", "すてきな いけん！ いっしょに うえよう。"],
       ["I think 〇〇.", "〇〇 だと おもいます。", "Thank you! That's a nice opinion.", "ありがとう！ すてきな いけん ね。"],
     ]),
-  ], ["Wonderful! You wrote a real scientist's report.", "すばらしい！ ほんものの かがくしゃの レポートが かけたね。"]),
+  ], ["Wonderful! You gave a real scientist's report.", "すばらしい！ ほんものの かがくしゃの レポートが できたね。"]),
 
   L(959, "kiko", [
     T("Let's pretend I'm Humphrey. Hop on! This is our goodbye caravan through the desert. Are you ready?", "わたしは ハンフリーって ことに しよう。のって！ これは さばくの さよなら キャラバン だよ。じゅんびは いい？", [
@@ -699,7 +699,7 @@ export const WORLD_32: LessonRolePlay[] = [
     ]),
     T("Now you give me a quiz! Ask me something about camels!", "こんどは きみが クイズを だして！ ラクダの こと、なにか きいて！", [
       ["Do camels store water in their humps?", "ラクダは こぶに みずを ためて いる？", "No, no! We store fat. That's a famous mistake!", "ちがう ちがう！ しぼうを ためて いるの。よく ある まちがい だよ！"],
-      ["Here's my quiz! Do camels store water in their humps?", "わたしの クイズ だよ！ ラクダは こぶに みずを ためて いる？", "Ha ha! No, they store fat!", "あはは！ ちがうよ、しぼうを ためて いるの！"],
+      ["Here's my quiz! Do camels store water in their humps?", "わたしの クイズ だよ！ ラクダは こぶに みずを ためて いる？", "Ha ha! No, we store fat!", "あはは！ ちがうよ、しぼうを ためて いるの！"],
     ]),
     T("Look, there's Dr. Mira's weather station! Let's say our review sentences. You go first!", "みて、ミラはかせの かんそくじょ だよ！ ふりかえりの ぶんを いおう。きみから どうぞ！", [
       ["Camels have humps so that they can go a long time without food. The graph shows how hot it is.", "ラクダは たべものが なくても ながい あいだ すごせる ように、こぶが あります。グラフは どのくらい あついかを あらわして います。", "Wonderful! Two sentences, perfect!", "すばらしい！ 2つの ぶん、かんぺき！"],
