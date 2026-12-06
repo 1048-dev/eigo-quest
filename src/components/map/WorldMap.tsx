@@ -210,7 +210,7 @@ export function visibleWorldRange(nodes: readonly StageNode[], extra: { before: 
 
 /** 改善ループ 2: ステージの 名前と じょうたい（読み上げソフト用。まえは「mini-1-5 AVAILABLE」の ような 中の きごうだった） */
 const STATUS_JA: Record<StageNode["status"], string> = { CLEARED: "クリアした", AVAILABLE: "あそべる", WAIT_TOMORROW: "あした ひらく", LOCKED: "まだ ひらいて いない" };
-const TYPE_JA: Record<StageNode["type"], string> = { LESSON: "レッスン", CHECK: "ふくしゅうクエスト", MINI: "まとめテスト", BOSS: "ボステスト" };
+const TYPE_JA: Record<StageNode["type"], string> = { LESSON: "レッスン", CHECK: "ふくしゅうクエスト", MINI: "まとめテスト", BOSS: "BOSS ボステスト" }; // 門に 見える 文字「BOSS」も 入れる（WCAG 2.5.3）
 export const stageLabelJa = (n: Pick<StageNode, "type" | "status" | "lessonNo">): string => `${TYPE_JA[n.type]} ${n.lessonNo}（${STATUS_JA[n.status]}）`;
 
 /** あそべない ステージを おした ときの ことば（あそべる ときは null） */

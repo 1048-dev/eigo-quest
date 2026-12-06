@@ -42,7 +42,7 @@ describe("先生の 声（ブラウザの 読み上げ）", () => {
 describe("マップの ステージ", () => {
   it("名前は 日本語（中の きごうを 出さない）", () => {
     expect(stageLabelJa({ type: "LESSON", status: "AVAILABLE", lessonNo: 3 })).toBe("レッスン 3（あそべる）");
-    expect(stageLabelJa({ type: "BOSS", status: "LOCKED", lessonNo: 30 })).not.toMatch(/[A-Z]/);
+    expect(stageLabelJa({ type: "BOSS", status: "LOCKED", lessonNo: 30 })).toBe("BOSS ボステスト 30（まだ ひらいて いない）");
   });
   it("あそべない ステージを おすと わけを いう", () => {
     expect(stageTapNote({ type: "LESSON", status: "LOCKED" })).toContain("ここ！");
