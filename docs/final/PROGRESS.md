@@ -700,3 +700,39 @@
 
 ### つぎ
 - Work list 8（Stripe テストモード・料金ページ・Resend／LINE の スイッチ・法務・セキュリティ・OWNER-TODO）。解約の ながれの「ご利用プラン」に ポータルを つなぐ。
+
+## 2026-12-06 Work list 8（その1）: Stripe の 月額課金（テストモード・フラグで 無効）・料金ページ・無料体験
+
+### やった こと
+- **課金の しくみ**（`src/lib/billing/`）。Stripe の SDK は 入れず、REST を fetch で よぶ 小さな クライアント（関数の サイズを ふやさない）。
+  - `config.ts`: `BILLING_ENABLED=1` ＋ `STRIPE_SECRET_KEY`（sk_test_／rk_test_）＋ `STRIPE_WEBHOOK_SECRET` ＋ `STRIPE_PRICE_ID` が そろった ときだけ 有効。**本番キー（sk_live_）は `STRIPE_ALLOW_LIVE=1` が ないと つかわない**。`BILLING_TRIAL_DAYS`（14）・`BILLING_STARTS_AT`・`BILLING_PRICE_JPY`。
+  - `access.ts`（純粋な 関数）: プランの 状態 free／trial／active／past_due／ended、子どもが あそべるか、申し込み画面の trial_end、Stripe の status の 対応、日本時間の 文言。
+  - `stripe.ts`: Checkout・ポータル・サブスクの 取得／停止、**webhook の 署名（HMAC-SHA256・5分）**。API の 版が ちがっても current_period_end を よむ（basil では items に ある）。
+  - `service.ts`: 顧客は 1回だけ 作る（Idempotency-Key ＋ 空の ときだけ 書く）・webhook は **イベントの 中身を 信じず Stripe から 取りなおして 書く**・同じ イベントは 1回（`StripeEvent`）・ほかの 家の 顧客の サブスクを metadata だけで 横どり できない。
+- **DB（足すだけ）**: マイグレーション `20261207090000_billing`（Parent に stripeCustomerId・stripeSubscriptionId・trialEndsAt・cancelAtPeriodEnd・billingUpdatedAt、表 StripeEvent）。本番には まだ 流して いない（つぎの デプロイで 自動）。
+- **API**: `POST /api/billing/checkout`・`POST /api/billing/portal`・`GET /api/billing/status`（ログイン＋暗証番号・10分に 10回）、`POST /api/stripe/webhook`（署名・合い言葉の ゲートの 対象外）。
+- **無料体験**: 登録した 日から 14日・カード不要。課金を 入れる 前の 家族は BILLING_STARTS_AT から 数える。無料体験中に 申し込んでも おわる 日まで 請求しない（のこりが 49時間 未満なら 49時間後 ＝ Stripe の きまり）。
+  おわって 申し込みが ない → 子どもを えらぶと 402・マップに「むりょうの きかんが おわったよ」（クエストを 出さない）。**記録は 消さない**。
+- **退会**: 有効な サブスクを その場で 止めてから 消す。止められなければ 退会しない（退会した 人に 請求が つづかない）。
+- **画面**: 料金ページ `/pricing`（価格は「○○円【価格は準備中】」・無料体験・支払い方法・支払い時期・契約期間・解約・返金・よくある質問）。
+  おうちの方の ページ「ご利用プラン」（`BillingPanel`）: 状態の 文・「月額プランに申し込む」の すぐ下に 価格・自動更新・解約の 方法（特商法 第12条の6）・「お支払いの管理・解約」・テストモードの しるし。課金が 無効なら FINAL 7 と おなじ「料金はかかっていません」。
+- 特定商取引法に基づく表記の 支払いの 行を 実際の うごきに（金額・日数は【要確認】の まま）。手順書 `docs/final/BILLING.md`（テストモードで スイッチを 入れる 手順・本番への 切りかえ）。`.env.example` に 変数。
+
+### きめた こと
+- **カード不要の 無料体験**（日本の 家族むけ。申し込むまで 自動で 有料に ならない）。申し込み画面では カード必須（payment_method_collection=always）。
+- アカウント不要の「おためしモード」と まぎれない ように、登録後の 体験は「**無料体験**」と よぶ。
+- 制限は やわらかく（子どもの 選択と マップの クエストだけ）。カードの 決済失敗（past_due）中は 学習を 止めない。
+- 料金は 保護者 1人＝1サブスク（きょうだい 6人まで おなじ 料金）。
+- 解約は Stripe の ポータルで「期間の 終了時」（ポータルの 設定は 運営者が する。BILLING.md の 5）。日割りの 返金は しない。Stripe の 顧客は 経理の ため 退会でも 消さない。
+- 画面と 法務の 文には 会社名（Stripe）を 出さず「決済代行サービス」（legal テストの きまり）。
+- webhook と 退会の ときの 停止は BILLING_ENABLED が 0 でも キーが あれば うごく（スイッチを 切っても 申し込みずみの 家族を 正しく あつかう）。
+
+### たしかめた こと
+- tsc 0 エラー。**vitest 3165/3165**（あたらしい `tests/final-billing.test.ts` 31 ふくむ）。next build 成功。
+- `scripts/final8-billing-screens.ts`（使いすて DB 5544 ＋ next start ＋ Playwright・ダミーの テストキーで Stripe には つながない）: **全項目 OK**。マイグレーションが 本物の Postgres に 入る・/pricing・無料体験中・おわった（402 と マップ）・解約の 予約・webhook の 署名・退会。スクリーンショット `docs/final/billing/01〜05.png` を 見て なおした（マップの「よ」1文字の 改行・申し込みボタンの 2行）。
+- `check:a11y` 28 ページ（/pricing ふくむ）critical/serious 0・moderate/minor 0。`check:links` broken 0。
+- `check:bundle`: /map 245 kB（予算 230）は FINAL 7 から かわらず（この 変更は 数行）。Work list 10 で。
+- Stripe の 本物の API には 1回も つないで いない（キーが ない）。デプロイは して いない。サーバーは stop-check-servers で のこり 0。
+
+### つぎ
+- Work list 8 の のこり: Resend と LINE の スイッチ・独自ドメイン・法務（利用規約・プライバシー の 課金の 行）・セキュリティ レビュー・エラーログ・DB の バックアップ・管理ツール・`docs/final/OWNER-TODO.md`（BILLING.md の 運営者の 手順 1〜7 を 入れる）。
