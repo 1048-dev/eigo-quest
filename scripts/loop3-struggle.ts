@@ -18,15 +18,15 @@ import path from "node:path";
 import { createHash } from "node:crypto";
 import { PrismaClient } from "@prisma/client";
 import { chromium, type Page } from "playwright";
-import { ASSESSMENTS, getLesson } from "@/lib/curriculum";
-import { buildLessonFlow, type Question } from "@/lib/curriculum/questions";
-import { FAKE_MEDIA, callLog, playLesson } from "./lib/e2eRobot";
+import { ASSESSMENTS, getLesson, itemsOfLesson } from "@/lib/curriculum";
+import { buildLessonFlow, buildTestQuestions, type Question } from "@/lib/curriculum/questions";
+import { FAKE_MEDIA, callLog, playLesson, waitArmed } from "./lib/e2eRobot";
 import { CHOICE_BUTTONS, QUESTION_CARD, lessonOracle } from "./lib/prodRobot";
 import { argOf, ensureServer } from "./lib/checkServer";
 import { LAUNCH_OPTS } from "./lib/browserLaunch";
 
 const OUT = path.resolve(argOf("out", ".tmp/loop3")!);
-const ONLY = argOf("only", "quiz,mash,speed,fail,resume,retry,tap,mic")!.split(",");
+const ONLY = argOf("only", "quiz,mash,speed,fail,resume,retry,sound,tap,mic")!.split(",");
 /** 声の ファイルが ない（ブラウザの 読み上げに なる）1年の レッスン */
 const LESSON = Number(argOf("lesson", "131"));
 const results: { name: string; ok: boolean; detail: string }[] = [];
@@ -109,6 +109,7 @@ async function main() {
   };
   const pick = async (page: Page, q: Question, right: boolean) => {
     const i = q.choices!.findIndex((c) => (c.id === q.answer) === right);
+    await waitArmed(page.locator(QUESTION_CARD).first());
     await page.locator(QUESTION_CARD).first().locator(CHOICE_BUTTONS).nth(i).click({ timeout: 10_000 });
   };
   const run = async (name: string, fn: () => Promise<void>) => {
@@ -152,13 +153,15 @@ async function main() {
       await slow(c.page, true);
       // 🔊 を 5回 つづけて おす → カードを ひらいて つぎへ → 2まいめの 声が すぐ はじまるか
       for (let i = 0; i < 5; i++) { await c.page.getByTestId("flashcard-listen").click(); await c.page.waitForTimeout(120); }
-      const first = (await voice(c.page)).find((v) => v.ev === "start")?.text;
+      // 1まいめの ことばは データから（声の きろくから とると、なんども やりなおした とき「はじまった 声」が なくて 見のがす）
+      const cards = flow.find((s) => s.kind === "flashcards") as { itemIds: string[] };
+      const first = itemsOfLesson(getLesson(LESSON)!).find((i) => i.id === cards.itemIds[0])!.text;
       await c.page.locator("button[class*='aspect-[3/4]']").click();
       await c.page.getByRole("button", { name: "つぎへ ▶" }).click();
       const t = await now(c.page);
       await c.page.waitForTimeout(1500);
       const heard = (await voice(c.page)).filter((v) => v.ev === "start" && v.t > t).map((v) => `${v.text}（${Math.round(v.t - t)}ms）`);
-      check("mash", heard.length > 0 && !heard.some((x) => first && x.startsWith(`${first}（`)), `1まいめ「${first ?? "?"}」を 5回 おして つぎへ → 2まいめで きこえた もの: ${heard.join("・") || "なし"}`);
+      check("mash", heard.length > 0 && !heard.some((x) => x.startsWith(`${first}（`)), `1まいめ「${first}」を 5回 おして つぎへ → 2まいめで きこえた もの: ${heard.join("・") || "なし"}`);
       await c.ctx.close();
     });
 
@@ -254,20 +257,65 @@ async function main() {
       await c.ctx.close();
     });
 
+    // 🔊 つきの 選択肢（字が よめなくても きいて えらべる）: 🔊 が えらぶ ボタンの 中に おさまって いるか
+    await run("sound", async () => {
+      // 🔊 つきの 選択肢が いちばん 多く 出る まとめテスト（種 3つで かぞえる）
+      const count = (a: (typeof ASSESSMENTS)[number]) => [1, 2, 3].reduce((n, seed) => n + buildTestQuestions(a, { seed }).filter((q) => q.choices?.some((x) => x.audio)).length, 0);
+      const best = ASSESSMENTS.filter((a) => a.kind === "MINI" && a.rangeEnd <= 800).map((a) => ({ a, n: count(a) })).sort((x, y) => y.n - x.n)[0].a;
+      const c = await child(best.rangeEnd);
+      await pass(c, best.rangeStart - 1);
+      let seen = 0;
+      for (const id of [best.id]) {
+        await c.page.goto(`${server.base}/test/${id}`, { waitUntil: "domcontentloaded" });
+        const counter = c.page.getByText(/^\d+ \/ \d+$/).first();
+        await counter.waitFor({ timeout: 45_000 });
+        const total = Number(/\/ (\d+)/.exec((await counter.textContent()) ?? "")![1]);
+        for (let i = 0; i < total && !seen; i++) {
+          const card = c.page.locator(QUESTION_CARD).first();
+          const box = card.getByTestId("choice-with-audio").first();
+          if (await box.isVisible().catch(() => false)) {
+            seen++;
+            await c.page.screenshot({ path: path.join(OUT, "choice-sound.png") });
+            // ぜんぶの 選択肢を 見る（となりが 長い 文だと、みじかい ほうの 🔊 だけ はみ出して いた）
+            const rows: string[] = [];
+            let inside = true;
+            for (const one of await card.getByTestId("choice-with-audio").all()) {
+              const a = (await one.locator("button").nth(0).boundingBox())!;
+              const b = (await one.locator("button").nth(1).boundingBox())!;
+              if (b.y < a.y || b.y + b.height > a.y + a.height + 1) inside = false;
+              rows.push(`${Math.round(a.y)}〜${Math.round(a.y + a.height)} / 🔊 ${Math.round(b.y)}〜${Math.round(b.y + b.height)}`);
+            }
+            check("sound", inside, `${rows.join("、")}（${id}）`);
+            break;
+          }
+          const h = await card.elementHandle();
+          await waitArmed(card);
+          await card.locator(CHOICE_BUTTONS).first().click();
+          await h!.waitForElementState("hidden", { timeout: 20_000 });
+        }
+        if (seen) break;
+      }
+      if (!seen) check("sound", false, "🔊 つきの 選択肢が 1つも 出なかった（たしかめて いない）");
+      await c.ctx.close();
+    });
+
     await run("tap", async () => {
       const c = await child(5);
       await c.page.goto(`${server.base}/test/mini-1-5`, { waitUntil: "domcontentloaded" });
       const counter = c.page.getByText(/^\d+ \/ \d+$/).first();
       await counter.waitFor({ timeout: 45_000 });
       await c.page.waitForTimeout(800);
-      const box = (await c.page.locator(QUESTION_CARD).first().locator(CHOICE_BUTTONS).first().boundingBox())!;
-      const [x, y] = [box.x + box.width / 2, box.y + box.height / 3];
-      await c.page.touchscreen.tap(x, y);
-      await c.page.waitForTimeout(120);
-      await c.page.touchscreen.tap(x, y);
-      await c.page.waitForTimeout(700);
+      // 問題に よって 選択肢の 場所が ちがう（1問だけでは かさならない ことが ある）ので 8問
+      for (let i = 0; i < 8; i++) {
+        const box = (await c.page.locator(QUESTION_CARD).first().locator(CHOICE_BUTTONS).nth(2).boundingBox())!;
+        const [x, y] = [box.x + box.width / 2, box.y + box.height / 3];
+        await c.page.touchscreen.tap(x, y);
+        await c.page.waitForTimeout(120);
+        await c.page.touchscreen.tap(x, y);
+        await c.page.waitForTimeout(700);
+      }
       const n = ((await counter.textContent()) ?? "").trim();
-      check("tap", n.startsWith("2 /"), `1問めで 2回 つづけて おした → ${n}`);
+      check("tap", n.startsWith("9 /"), `8問で 2回ずつ つづけて おした → ${n}（9 なら 正しい）`);
       await c.ctx.close();
     });
 

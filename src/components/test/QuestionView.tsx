@@ -122,7 +122,7 @@ export function QuestionView({ q, onAnswer, disabled, e2eAnswer, reveal }: { q: 
           {q.choices.map((c) => {
             const pick = (
               <button key={c.id} disabled={disabled} onClick={() => onAnswer({ value: c.id, responseMs: elapsed() })} {...(process.env.E2E === "1" && c.id === e2eAnswer ? { "data-e2e-correct": "1" } : {})}
-                className={`card min-h-20 w-full border-2 border-transparent px-2 py-3 font-black hover:border-[var(--accent)] ${c.id === reveal ? "outline outline-4 outline-[var(--ok)]" : "disabled:opacity-60"} ${choiceTextClass(c.label)} ${c.audio ? "pb-12" : ""}`}>
+                className={`card min-h-20 w-full border-2 border-transparent px-2 py-3 font-black hover:border-[var(--accent)] ${c.id === reveal ? "outline outline-4 outline-[var(--ok)]" : "disabled:opacity-60"} ${choiceTextClass(c.label)} ${c.audio ? "h-full pb-14" : ""}`}>
                 {c.label}
               </button>
             );
@@ -131,7 +131,8 @@ export function QuestionView({ q, onAnswer, disabled, e2eAnswer, reveal }: { q: 
             return (
               <div key={c.id} className="relative" data-testid="choice-with-audio">
                 {pick}
-                <button type="button" className="btn absolute bottom-1 left-1/2 -translate-x-1/2 bg-[var(--surface)] px-4 py-1 text-base" onClick={() => void speakItem(c.audio!)} aria-label={`${c.label} を きく`}>🔊</button>
+                {/* .btn は position: relative（レイヤーの 外）で absolute が きかず、ボタンの 外（下）に 出て いた → つつむ */}
+                <span className="absolute bottom-1.5 left-1/2 -translate-x-1/2"><button type="button" className="btn !px-5 !py-1 text-base" onClick={() => void speakItem(c.audio!)} aria-label={`${c.label} を きく`}>🔊</button></span>
               </div>
             );
           })}

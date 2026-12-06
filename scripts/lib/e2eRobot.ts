@@ -45,6 +45,12 @@ const T = 30_000;
 export const setSay = (page: Page, text: string) => page.evaluate(`window.__e2eSay = ${JSON.stringify(text)}`);
 
 /**
+ * 改善ループ 3: 問題が 出て すぐ（0.35秒）は 選択肢が おせない（2回 つづけて おした 子の ため）。おせるまで まつ。
+ * またずに click すると Playwright が おせる 場所を さがして ページを 上下に 動かし、スクリーンショットが ずれる
+ */
+export const waitArmed = (card: Locator) => card.locator("div.grid-cols-2:not(.pointer-events-none)").first().waitFor({ timeout: 5000 }).catch(() => undefined);
+
+/**
  * いま 画面に ある 問題（QuestionView）に 正しく こたえる。こたえた 問題の 形式を かえす。
  * 反射クイズ（tpr_reflex・4 秒）は ロボットが おそいと アプリの 時間切れが さきに こたえる → "late"（アプリの まちがいでは ない）。
  * 1 問の あいだの やりとりを へらして はやく こたえる（属性は 1 回の evaluate で よむ）。
@@ -70,6 +76,7 @@ export async function answerQuestion(page: Page, opts: { wrong?: boolean } = {})
       // かわった とき つぎの 問題の ボタンを おして しまい、アプリの 時間切れが ロボットの まちがいに 見えた
       const pick = await handle.$(opts.wrong ? "button:not([data-e2e-correct]):not([aria-label])" : '[data-e2e-correct="1"]');
       if (!pick) throw new Error("ボタンが 見つからない");
+      await waitArmed(root);
       await pick.click({ timeout: 10_000 });
     }
   } catch (e) {

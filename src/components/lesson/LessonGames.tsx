@@ -14,7 +14,7 @@ import type { Question } from "@/lib/curriculum/questions";
 import { audioKeyOf } from "@/lib/curriculum/publicQuestion";
 import { canPicture } from "@/lib/curriculum/emoji";
 import { emmaSaysRounds, QUIZ_SHOW_TITLE, type QuizShow } from "@/lib/curriculum/variety";
-import { playItemAudio } from "@/lib/speech/tts";
+import { playItemAudio, stopSpeech } from "@/lib/speech/tts";
 import type { AnswerLog } from "@/lib/services/progressService";
 import { Portrait } from "@/components/characters/CharacterArt";
 import { MonsterFigure } from "@/components/characters/MonsterArt";
@@ -40,7 +40,7 @@ export function MysteryCards({ items, onDone, initial }: { items: LearningItemDe
     const card = items[i];
     if (!card) return;
     const t = setTimeout(() => say(card), 300);
-    return () => clearTimeout(t);
+    return () => { clearTimeout(t); stopSpeech(); };
   }, [i, items]);
   if (!it) return <NextBtn onClick={() => onDone()} />;
   const next = () => (i + 1 < items.length ? (setI(i + 1), setOpen(false)) : onDone());
@@ -76,7 +76,7 @@ export function FindPictures({ items, findIds, onDone, initial }: { items: Learn
   useEffect(() => {
     if (!target || cardsPhase) return;
     const t = setTimeout(() => say(target), 350);
-    return () => clearTimeout(t);
+    return () => { clearTimeout(t); stopSpeech(); };
   }, [target, cardsPhase]);
 
   if (cardsPhase) return <Flashcards items={rest} onDone={onDone} />;
@@ -140,7 +140,7 @@ export function EmmaSays({ items, lessonNo, actions, onDone, initial }: { items:
   useEffect(() => {
     if (!it) return;
     const t = setTimeout(() => say(it), 500);
-    return () => clearTimeout(t);
+    return () => { clearTimeout(t); stopSpeech(); };
   }, [it, r]);
   if (!cur || !it) {
     return (

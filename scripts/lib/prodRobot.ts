@@ -10,7 +10,7 @@ import type { Page, Response } from "playwright";
 import { getAssessment, getLesson, itemsOfLesson } from "../../src/lib/curriculum";
 import { buildLessonFlow, buildTestQuestions, type BuildTestOptions, type Question } from "../../src/lib/curriculum/questions";
 import type { ArenaMode } from "../../src/lib/domain/arena";
-import { setSay, type LessonOracle } from "./e2eRobot";
+import { setSay, waitArmed, type LessonOracle } from "./e2eRobot";
 
 const T = 30_000;
 /** QuestionView の いちばん 外の カード（さいしょの 子が 問題文の p） */
@@ -49,6 +49,7 @@ async function answerKnown(page: Page, q: Question | undefined, wrong = false): 
       const choices = q.choices ?? [];
       const idx = wrong ? choices.findIndex((c) => c.id !== q.answer) : choices.findIndex((c) => c.id === q.answer);
       if (idx < 0) throw new Error(`正解の 選択肢が ない: ${q.id}`);
+      await waitArmed(card);
       await card.locator(CHOICE_BUTTONS).nth(idx).click({ timeout: 10_000 });
     }
   } catch (e) {

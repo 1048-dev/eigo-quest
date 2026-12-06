@@ -165,6 +165,7 @@ input, textarea { color: inherit; }
 }
 /* よこに した スマホ: 絵は 出さず 題だけ（まえは 絵の 上半分しか 見えず、中身は 2画面 下） */
 @media (max-height: 500px) and (orientation: landscape) {
+  .hero-frame { border: 0; background: none; box-shadow: none; }
   .hero-art { display: none; }
   .hero-title { position: static; padding-block: 8px; }
 }

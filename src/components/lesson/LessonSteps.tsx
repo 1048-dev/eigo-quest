@@ -61,7 +61,7 @@ export function Flashcards({ items, onDone, initial, older = false }: { items: L
     const card = items[i];
     if (!card) return;
     const t = setTimeout(() => void playItemAudio(audioKeyOf(card.id), card.text), 250);
-    return () => clearTimeout(t);
+    return () => { clearTimeout(t); stopSpeech(); };
   }, [i, items]);
   if (!it) return <NextBtn onClick={() => onDone()} />;
   return (
@@ -292,7 +292,7 @@ export function Pronunciation({ items, onDone, initial }: { items: LearningItemD
     const card = items[i];
     if (!card) return;
     const t = setTimeout(() => void playItemAudio(audioKeyOf(card.id), card.text), 250);
-    return () => clearTimeout(t);
+    return () => { clearTimeout(t); stopSpeech(); };
   }, [i, items]);
   if (!it) return <div className="card p-6 text-center"><p className="text-5xl">🎤✨</p><NextBtn onClick={() => onDone(logs)} /></div>;
   return (

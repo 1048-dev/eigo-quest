@@ -212,7 +212,8 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
 function ListenAgain({ q, answer }: { q?: PublicQuestion; answer?: string }) {
   const en = q?.type === "spell" ? answer : q?.audioText;
   if (!q || !en) return null;
-  return <button type="button" className="btn absolute right-2 top-2 px-3 py-1 text-base" onClick={() => void playItemAudio(q.audioKey, en)} aria-label={`${en} を きく`}>🔊</button>;
+  // .btn は position: relative（レイヤーの 外）で absolute が きかない → つつむ
+  return <span className="absolute right-2 top-2"><button type="button" className="btn !px-3 !py-1.5 text-base" onClick={() => void playItemAudio(q.audioKey, en)} aria-label={`${en} を きく`}>🔊</button></span>;
 }
 
 /** ボス戦の演出:ハルたちパーティ vs 遺跡のボス。正誤は提出後にわかるので、HPは進行度で減らす */
