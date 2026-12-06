@@ -8,7 +8,8 @@ type Row = Record<string, unknown>;
 type Where = Record<string, unknown>;
 
 const UNIQUE: Record<string, string[]> = {
-  parent: ["email", "lineUserId"],
+  parent: ["email", "lineUserId", "stripeCustomerId", "stripeSubscriptionId"],
+  stripeEvent: ["id"],
   session: ["tokenHash"],
   user: ["friendCode"],
   coinLedger: ["idempotencyKey"],
@@ -22,6 +23,7 @@ const DEFAULTS: Record<string, () => Row> = {
   parent: () => ({
     settings: {}, subscriptionStatus: "TRIALING", planId: null, currentPeriodEnd: null,
     lineUserId: null, lineDisplayName: null, lineLinkedAt: null, lineFriend: null, lineFriendChangedAt: null, lineMonthlyEnabled: true,
+    stripeCustomerId: null, stripeSubscriptionId: null, trialEndsAt: null, cancelAtPeriodEnd: false, billingUpdatedAt: null,
   }),
   reportDelivery: () => ({ status: "PENDING", error: null, sentAt: null }),
   session: () => ({ selectedChildId: null, pinVerifiedAt: null, lineReauthAt: null }),

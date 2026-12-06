@@ -25,6 +25,7 @@ const { buildWeeklyDigest, shortTopicJa, shiftDay, upcomingTopics } = await impo
 const { getParentOverview, reportLinks } = await import("@/lib/services/parentService");
 const { WeeklyPanel, ReportLinks } = await import("@/components/parent/WeeklyPanel");
 const { CancelFlow, CANCEL_REASONS_JA } = await import("@/components/parent/CancelFlow");
+const { FREE_PLAN_TEXT_JA } = await import("@/components/parent/BillingPanel");
 const { ChildOverviewSchema } = await import("@/lib/api/contracts");
 const { getLesson } = await import("@/lib/curriculum");
 const reportRoute = await import("@/app/api/parent/report/route");
@@ -174,7 +175,9 @@ describe("画面", () => {
   it("解約: さいしょは プランと「やめる前に」だけ（すぐ 消す ボタンは 出さない）", () => {
     const html = renderToStaticMarkup(<CancelFlow guard={(() => true) as never} usePin={false} onDeleted={() => {}} />);
     expect(html).toContain("ご利用プラン");
-    expect(html).toContain("料金はかかっていません");
+    // FINAL 8: プランは /api/billing/status を 読んでから（課金が 無効なら FREE_PLAN_TEXT_JA）
+    expect(html).toContain("読み込んでいます");
+    expect(FREE_PLAN_TEXT_JA).toContain("料金はかかっていません");
     expect(html).toContain("やめる前に");
     expect(html).toContain("退会の手続きにすすむ");
     expect(html).not.toContain("完全に削除する");
