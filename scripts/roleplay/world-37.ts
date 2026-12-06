@@ -281,7 +281,7 @@ export const WORLD_37: LessonRolePlay[] = [
   ], ["What fun! Come back and tell me more riddles, little travelers!", "たのしかったわ！ また なぞなぞを もって きてね、ちいさな りょこうしゃたち！"]),
 
   L(1092, "birimo", [
-    T("Let's pretend I'm the Well of Wishes. Splash! Hello, traveler! What do you wish you could do?", "ぼくは ねがいの いずみって ことに しよう。パシャッ！ こんにちは、りょこうしゃさん！ きみは なにが できたら いいと おもう？", [
+    T("Let's pretend I'm the Well of Wishes. Splash! Hello, traveler! What do you wish you could do?", "ぼくは ねがいの いどって ことに しよう。パシャッ！ こんにちは、りょこうしゃさん！ きみは なにが できたら いいと おもう？", [
       ["I wish I could talk to animals.", "どうぶつと はなせたら いいのに。", "Talk to animals? What a lovely wish!", "どうぶつと はなす？ すてきな ねがいだね！"],
       ["I wish I could talk to animals, like dogs and cats!", "いぬや ねこみたいな どうぶつと はなせたら いいのに！", "Dogs and cats! I'd love to hear them talk!", "いぬや ねこ！ どんな おはなしを するのか ききたいな！"],
     ]),
@@ -293,15 +293,15 @@ export const WORLD_37: LessonRolePlay[] = [
       ["Thanks. It could help a lot of animals.", "ありがとう。たくさんの どうぶつを たすけられるかも。", "Yes, it could! Look, the water is sparkling!", "きっと たすけられるよ！ みて、みずが キラキラ してる！"],
       ["Thanks. It could help a lot of animals. I hope it comes true!", "ありがとう。たくさんの どうぶつを たすけられるかも。かなうと いいな！", "I hope so, too! Look, the water is sparkling!", "ぼくも そう ねがってるよ！ みて、みずが キラキラ してる！"],
     ]),
-    T("I'm a well, but I have wishes, too. Ask me about mine!", "ぼくは いずみ だけど、ぼくにも ねがいが あるんだ。きいて みて！", [
+    T("I'm a well, but I have wishes, too. Ask me about mine!", "ぼくは いど だけど、ぼくにも ねがいが あるんだ。きいて みて！", [
       ["What do you wish you could do?", "あなたは なにが できたら いいと おもう？", "I wish I could walk! Then I could visit the whole labyrinth.", "あるけたら いいのに！ そう したら めいきゅうを ぜんぶ まわれるのに。"],
-      ["I wish I could fly like a bird! What do you wish you could do?", "わたしは とりの ように とべたら いいのに！ あなたは なにが できたら いいと おもう？", "Fly like a bird? Me too! But wells can't fly. Ha ha!", "とりの ように とぶ？ ぼくも！ でも いずみは とべないや。あはは！"],
+      ["I wish I could fly like a bird! What do you wish you could do?", "わたしは とりの ように とべたら いいのに！ あなたは なにが できたら いいと おもう？", "Fly like a bird? Me too! But wells can't fly. Ha ha!", "とりの ように とぶ？ ぼくも！ でも いどは とべないや。あはは！"],
     ]),
-    T("Now let's switch! You're the Well, and I'm a traveler. Hello, Well! I wish I could help sick animals!", "こんどは こうたい！ きみが いずみで、ぼくが りょこうしゃ。こんにちは、いずみさん！ びょうきの どうぶつを たすけられたら いいのに！", [
+    T("Now let's switch! You're the Well, and I'm a traveler. Hello, Well! I wish I could help sick animals!", "こんどは こうたい！ きみが いどで、ぼくが りょこうしゃ。こんにちは、いどさん！ びょうきの どうぶつを たすけられたら いいのに！", [
       ["That's a kind wish!", "やさしい ねがいだね！", "Thanks! I want to be an animal doctor someday.", "ありがとう！ いつか じゅういさんに なりたいんだ。"],
-      ["That's a kind wish! I hope it comes true.", "やさしい ねがいだね！ かなうと いいね。", "Thank you, Well! I'll work hard.", "ありがとう、いずみさん！ がんばるね。"],
+      ["That's a kind wish! I hope it comes true.", "やさしい ねがいだね！ かなうと いいね。", "Thank you, Well! I'll work hard.", "ありがとう、いどさん！ がんばるね。"],
     ]),
-  ], ["Let's switch back! I'm the Well again. Splash! I hope all your kind wishes come true!", "また こうたい！ ぼくは また いずみ。パシャッ！ きみの やさしい ねがいが ぜんぶ かないますように！"]),
+  ], ["Let's switch back! I'm the Well again. Splash! I hope all your kind wishes come true!", "また こうたい！ ぼくは また いど。パシャッ！ きみの やさしい ねがいが ぜんぶ かないますように！"]),
 
   L(1093, "haru", [
     T("Let's pretend I'm Nib. Let's play my game, What Would You Do? Here's my card. What would you do if you found a magic key?", "ぼくは ニブって ことに しよう。ぼくの ゲーム「きみなら どうする？」で あそぼう。これが ぼくの カード。もし まほうの かぎを みつけたら、どう する？", [
@@ -321,7 +321,7 @@ export const WORLD_37: LessonRolePlay[] = [
       ["What would you do if you found a magic key?", "もし まほうの かぎを みつけたら、どう する？", "If I found a magic key, I would open the biggest library in the world!", "もし まほうの かぎを みつけたら、せかいで いちばん おおきな としょかんを あけるよ！"],
       ["What would you do if you could fly?", "もし そらを とべたら、どう する？", "I would fly over this maze and draw a map!", "この めいろの うえを とんで、ちずを かくよ！"],
     ]),
-    T("Now ask me the bonus question on the card!", "こんどは カードの ボーナスの しつもんを して！", [
+    T("Now ask me why!", "こんどは「どうして？」って きいて！", [
       ["Why would you do that?", "どうして そう するの？", "Because I want to share it with everyone!", "みんなと わけあいたい からだよ！"],
       ["Why? Tell me more!", "どうして？ もっと おしえて！", "Because it would make everyone happy!", "みんなが よろこぶ からだよ！"],
     ]),
@@ -462,7 +462,7 @@ export const WORLD_37: LessonRolePlay[] = [
     ]),
     T("Now let's switch! You're Nib, and I'm a writer. In my story, a little boat gets home safely. Ask me about my ending!", "こんどは こうたい！ きみが ニブで、わたしが かきて。わたしの おはなしでは ちいさな ボートが ぶじに かえって くるの。わたしの おわりかたに ついて きいて！", [
       ["Does the ending solve the problem?", "その おわりかたで もんだいは かいけつ する？", "Yes! The boat was lost, and now it's home.", "うん！ ボートは まいごだったけど、いまは かえって きたの。"],
-      ["How does the hero change?", "しゅじんこうは どう かわるの？", "My hero, the cat on the boat, learns to be brave!", "しゅじんこうの ボートの ねこが、ゆうきを もつ ことを まなぶの！"],
+      ["How does the hero change?", "しゅじんこうは どう かわるの？", "My hero, the lighthouse cat, learns to be brave!", "しゅじんこうの とうだいの ねこが、ゆうきを もつ ことを まなぶの！"],
     ]),
     T("Let's switch back! I'm Nib again. What makes an ending satisfying, do you think?", "また こうたい！ わたしは また ニブ。まんぞくの いく おわりかたって どんな ものだと おもう？", [
       ["The problem is solved, and the hero learns something.", "もんだいが かいけつ して、しゅじんこうが なにかを まなぶ こと。", "Exactly! That's the secret.", "そのとおり！ それが ひみつよ。"],
@@ -499,22 +499,22 @@ export const WORLD_37: LessonRolePlay[] = [
 
   L(1101, "haru", [
     T("Let's pretend I'm Granny Willa. Come sit by the fire, my dears. The cave was dark, and something was moving inside. Listen!", "ぼくは ウィラおばあさんって ことに しよう。だんろの そばに おすわり、みんな。どうくつは まっくらで、なかで なにかが うごいて いたんだよ。きいて ごらん！", [
-      ["Why did you stop there?", "どうして そこで とめたの？", "To make you wait, dear! Then, BOO! It was a tiny puppy!", "まって もらう ためさ！ そして、バア！ ちいさな こいぬ だったんだよ！"],
-      ["Ooh! What was it?", "わあ！ なに だったの？", "BOO! It was a tiny puppy!", "バア！ ちいさな こいぬ だったんだよ！"],
+      ["Why did you stop there?", "どうして そこで とめたの？", "To make you wait, dear! Then, BOO! It was a tiny puppy!", "まって もらう ためさ！ そして、ワッ！ ちいさな こいぬ だったんだよ！"],
+      ["Ooh! What was it?", "わあ！ なに だったの？", "BOO! It was a tiny puppy!", "ワッ！ ちいさな こいぬ だったんだよ！"],
     ]),
     T("Did you jump? That's my secret trick. Do you remember how I did it?", "びっくり したかい？ それが わたしの ひみつの わざ なんだよ。どう やったか おぼえて いるかい？", [
-      ["Yes! Pause. Lower your voice. Then, BOO!", "うん！ まを とる。こえを ひくく する。そして、バア！", "That's right! You were listening carefully.", "そのとおり！ よく きいて いたね。"],
-      ["Yes! You stopped and talked very quietly. Then, BOO!", "うん！ いちど とまって、とても しずかに はなした。そして、バア！", "Yes, dear! The quiet makes the BOO bigger.", "そうだよ！ しずかに すると バア！が もっと おおきく なるのさ。"],
+      ["Yes! Pause. Lower your voice. Then, BOO!", "うん！ まを とる。こえを ちいさく する。そして、ワッ！", "That's right! You were listening carefully.", "そのとおり！ よく きいて いたね。"],
+      ["Yes! You stopped and talked very quietly. Then, BOO!", "うん！ いちど とまって、とても しずかに はなした。そして、ワッ！", "Yes, dear! The quiet makes the BOO bigger.", "そうだよ！ しずかに すると ワッ！が もっと おおきく なるのさ。"],
     ]),
     T("Now you try! Tell me a short story with a surprise!", "こんどは おまえさんの ばん！ びっくりの ある みじかい おはなしを して ごらん！", [
-      ["The forest was dark, and something moved behind a tree. Then, BOO! It was a bunny!", "もりは まっくらで、きの うしろで なにかが うごいた。そして、バア！ うさぎ だった！", "Oh my! You got me!", "おやまあ！ びっくり したよ！"],
-      ["A big box was shaking. I opened it slowly. Then, BOO! It was my cat!", "おおきな はこが ゆれて いた。ゆっくり あけた。そして、バア！ わたしの ねこ だった！", "Ha ha! What a funny surprise!", "あはは！ おもしろい びっくりだね！"],
+      ["The forest was dark, and something moved behind a tree. Then, BOO! It was a bunny!", "もりは まっくらで、きの うしろで なにかが うごいた。そして、ワッ！ うさぎ だった！", "Oh my! You got me!", "おやまあ！ びっくり したよ！"],
+      ["A big box was shaking. I opened it slowly. Then, BOO! It was my cat!", "おおきな はこが ゆれて いた。ゆっくり あけた。そして、ワッ！ わたしの ねこ だった！", "Ha ha! What a funny surprise!", "あはは！ おもしろい びっくりだね！"],
     ]),
-    T("You stopped before the BOO. Why did you stop there?", "バア！の まえで とまったね。どうして そこで とめたんだい？", [
+    T("You stopped before the BOO. Why did you stop there?", "ワッ！の まえで とまったね。どうして そこで とめたんだい？", [
       ["I stopped there to make you wait!", "まって もらう ために そこで とめたの！", "It worked! I leaned in to hear.", "うまく いったよ！ ききたくて みを のりだしたもの。"],
       ["Because when it's quiet, you start to imagine things.", "しずかだと、いろいろ そうぞう しはじめるから。", "Wise words! Your brain does half the work.", "かしこいね！ あたまが はんぶん はたらいて くれるのさ。"],
     ]),
-    T("Now let's switch! You're Granny Willa, and I'm the storyteller. The cave was dark, something moved, then BOO, a puppy! How was my story?", "こんどは こうたい！ きみが ウィラおばあさんで、ぼくが かたりて。どうくつが くらくて、なにかが うごいて、バア、こいぬ！ ぼくの おはなし、どう だった？", [
+    T("Now let's switch! You're Granny Willa, and I'm the storyteller. The cave was dark, something moved, then BOO, a puppy! How was my story?", "こんどは こうたい！ きみが ウィラおばあさんで、ぼくが かたりて。どうくつが くらくて、なにかが うごいて、ワッ、こいぬ！ ぼくの おはなし、どう だった？", [
       ["Slow down so your listeners can see the pictures.", "きいて いる ひとが ばめんを おもいうかべられる ように、ゆっくり はなしてね。", "Oh! I'll try again, slowly this time.", "そっか！ こんどは ゆっくり やって みるよ。"],
       ["It was fun, but too fast. Slow down so your listeners can see the pictures.", "たのしかったけど、はやすぎるよ。きいて いる ひとが ばめんを おもいうかべられる ように、ゆっくり はなしてね。", "Too fast? You're right! Thank you, Granny Willa!", "はやすぎた？ そうだね！ ありがとう、ウィラおばあさん！"],
     ]),
@@ -677,7 +677,7 @@ export const WORLD_37: LessonRolePlay[] = [
     ]),
     T("Now let's switch! You're Nib, and I'm a writer. Here's my cover! It has a dragon on it!", "こんどは こうたい！ きみが ニブで、ぼくが かきて。これが ぼくの ひょうし！ ドラゴンが かいて あるんだ。", [
       ["What's your story about?", "どんな おはなし なの？", "It's about a dragon who sneezes glitter!", "キラキラの くしゃみを する ドラゴンの おはなし だよ！"],
-      ["Cool! What's the title?", "かっこいい！ タイトルは なに？", "My story is called The Glitter Dragon!", "ぼくの おはなしの タイトルは「キラキラ ドラゴン」！"],
+      ["Cool! What's the title?", "かっこいい！ タイトルは なに？", "My story is called The Dragon Who Sneezed Glitter!", "ぼくの おはなしの タイトルは「キラキラを くしゃみした ドラゴン」！"],
     ]),
     T("Ask me one more question!", "もう 1つ しつもん して！", [
       ["Which part are you most proud of?", "どこが いちばん じまん？", "I'm proud of the big sneeze! Achoo!", "おおきな くしゃみが じまん！ ハクション！"],
@@ -734,7 +734,7 @@ export const WORLD_37: LessonRolePlay[] = [
       ["I'm so happy! Every one of us has a story to tell.", "すごく うれしい！ わたしたち ひとり ひとりに、かたる おはなしが あるんだね。", "That's the last secret of stories!", "それが おはなしの さいごの ひみつね！"],
       ["I'm proud! We worked hard together.", "じまんに おもう！ みんなで いっしょに がんばったから。", "Yes, we did! What a team!", "そうね！ さいこうの チーム！"],
     ]),
-    T("Wait! Something is falling from the sky!", "まって！ そらから なにかが おちて くるわ！", [
+    T("Wait! Something is falling out of the Storybook!", "まって！ ものがたりの ほんから なにかが おちて くるわ！", [
       ["Look! A purple flower! There's a note with it!", "みて！ むらさきの はな！ てがみが ついてる！", "It says, Come to the Highlands of the Heart!", "「こころの こうげんへ おいで」って かいて あるわ！"],
       ["Look! A purple flower!", "みて！ むらさきの はな！", "So pretty! And there's a little note on it!", "きれい！ それに ちいさな てがみが ついてる！"],
     ]),
