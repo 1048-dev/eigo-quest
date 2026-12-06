@@ -6,7 +6,9 @@ import { segmentTtsText } from "@/lib/speech/ttsKey";
 import { pronounceable, wordsIn } from "@/lib/speech/voice";
 import { buildTeacherTimeline } from "@/lib/teacher/timeline";
 import { stageLabelJa, stageTapNote } from "@/components/map/WorldMap";
-import { choiceTextClass } from "@/components/test/QuestionView";
+import { STEP_HINTS } from "@/components/lesson/LessonGames";
+import { buildLessonFlow } from "@/lib/curriculum/questions";
+import { choiceTextClass, displayTextClass } from "@/components/test/QuestionView";
 import { pickCurrent, type StageNode } from "@/lib/domain/progression";
 import { heroTitle } from "@/lib/game/characters";
 
@@ -72,9 +74,21 @@ describe("きょうの クエスト（ここ！）", () => {
 describe("文字と 肩書き", () => {
   it("ながい ことばの 選択肢は 1行に 入る 大きさ", () => {
     expect(choiceTextClass("はる")).toBe("text-2xl");
+    for (const e of ["🍰", "👨‍👩‍👧", "🇯🇵", "3️⃣"]) expect(choiceTextClass(e)).toContain("text-4xl");
+    expect(choiceTextClass("7")).toBe("text-2xl");
     expect(choiceTextClass("ともだちに はくしゅ。")).toContain("text-lg");
     expect(choiceTextClass("ピクニックを しよう！")).toContain("text-base");
     expect(choiceTextClass("I changed 'said' to 'whispered.'")).toContain("text-sm");
+  });
+  it("問題の 大きな ことばも 切れない", () => {
+    expect(displayTextClass("cat")).toBe("text-5xl");
+    expect(displayTextClass("Storytelling Night")).toContain("text-4xl");
+    expect(displayTextClass("as brave as a ＿＿（とても ゆうかん）")).toContain("text-3xl");
+  });
+  it("どの ステップにも エマせんせいの ひとことが ある（空の カードを 出さない）", () => {
+    const kinds = new Set([1, 36, 300, 613, 900, 1105].flatMap((n) => buildLessonFlow(getLesson(n)!).map((s) => s.kind)));
+    expect(kinds.has("passage")).toBe(true);
+    for (const k of kinds) expect(STEP_HINTS[k], k).toBeTruthy();
   });
   it("肩書きは すすむと かわる・かなだけ", () => {
     const all = [0, 30, 200, 400, 600, 800, 1000, 1200].map(heroTitle);

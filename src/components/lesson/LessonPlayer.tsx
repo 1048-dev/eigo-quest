@@ -164,12 +164,12 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
         {result.ok && isLast && <p className="mt-1 text-[var(--ink-2)]">{TOTAL_LESSONS}こ ぜんぶの レッスンを クリアしたよ！ ほんとうに すごい！</p>}
         {result.ok && !isLast && <p className="mt-3 text-[var(--ink-2)]">このまま つぎのレッスンに すすめるよ！<br />あしたは「ふくしゅうクエスト」から はじめよう。いちばん コインが もらえるよ 🪙</p>}
         {result.ok && (gate
-          ? <Link href={`/test/${encodeURIComponent(gate)}`} className="btn btn-coin mt-4 block">{gate.startsWith("boss-") ? (isLast ? "さいごの ボスに いどむ！" : "ボスに いどむ！") : "まとめテストへ"}</Link>
-          : !isLast && <Link href={`/lesson/${lesson.lessonNo + 1}`} className="btn btn-coin mt-4 block">つぎのレッスンへ</Link>)}
-        {result.ok && <Link href={`/recap/${lesson.lessonNo}`} className="btn btn-primary mt-3 block">🎬 きょうの まとめを みる（2ふん・おまけ）</Link>}
+          ? <Link href={`/test/${encodeURIComponent(gate)}`} className="btn btn-coin mt-4 w-full">{gate.startsWith("boss-") ? (isLast ? "さいごの ボスに いどむ！" : "ボスに いどむ！") : "まとめテストへ"}</Link>
+          : !isLast && <Link href={`/lesson/${lesson.lessonNo + 1}`} className="btn btn-coin mt-4 w-full">つぎのレッスンへ</Link>)}
+        {result.ok && <Link href={`/recap/${lesson.lessonNo}`} className="btn btn-primary mt-3 w-full">🎬 きょうの まとめを みる（2ふん・おまけ）</Link>}
         {offline && <div className="mt-3"><OfflineNote show note="こんかいの きろくと コインは のこらないよ" /></div>}
         {!result.ok && <button className="btn btn-coin mt-4" onClick={() => { setResult(null); setStep(Math.max(0, steps.findIndex((s) => s.kind === "quiz"))); }}>クイズを もういちど</button>}
-        <Link href="/map" className="btn btn-primary mt-4 block">マップへもどる</Link>
+        <Link href="/map" className="btn btn-primary mt-4 w-full">マップへもどる</Link>
         {/* run16 B: おうちの方の ご意見（いちばん 下・小さく。子どもが まちがえて おしにくい ように） */}
         <FeedbackButton page="lesson_end" lessonNo={lesson.lessonNo} />
       </div>

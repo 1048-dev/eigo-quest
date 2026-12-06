@@ -69,8 +69,8 @@ export default function ArenaPage() {
               {/* run19 P1: 1・2年（L1〜400 の アリーナ）は タイプしない →「ひっき」は 出さない */}
               {MODES.filter((m) => m.mode !== "WRITING" || gradeBand(a.assessment.rangeEnd) !== "listen").map((m) => (
                 <Link key={m.mode} href={`/test/${encodeURIComponent(a.assessment.id)}?mode=${m.mode}`}
-                  className="btn btn-tight flex flex-col items-center gap-1 whitespace-nowrap px-1 py-2 text-sm">
-                  <Portrait id={m.buddy} size={34} />{m.label}
+                  className="btn btn-tight whitespace-nowrap px-1 py-2 text-sm">
+                  <span className="flex flex-col items-center gap-1"><Portrait id={m.buddy} size={34} />{m.label}</span>
                 </Link>
               ))}
             </div>

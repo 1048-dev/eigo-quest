@@ -14,13 +14,28 @@ export interface AnswerEvent {
   pronunciation?: PronunciationResult;
 }
 
+/** いちばん ながい ことばの はば（かな 1もじ = 1） */
+const longestWord = (s: string) => Math.max(...s.split(/\s+/).map((w) => [...w].reduce((a, ch) => a + (/[\x00-\x7F]/.test(ch) ? 0.6 : 1), 0)));
+
+/** 問題の 大きな ことば。360px の スマホ（中は 約 270px）で ことばが 切れない 大きさ（まえは「Storytellin／g Night」） */
+export function displayTextClass(text: string): string {
+  const longest = longestWord(text);
+  if (longest > 9) return "text-2xl sm:text-4xl";
+  if (longest > 7.5 || text.length > 24) return "text-3xl sm:text-4xl";
+  if (longest > 5.5 || text.length > 14) return "text-4xl sm:text-5xl";
+  return "text-5xl";
+}
+
+const PICTURE_ONLY = /^(?:[0-9#*]\uFE0F?\u20E3|[\p{Extended_Pictographic}\u{1F1E6}-\u{1F1FF}\u{1F3FB}-\u{1F3FF}\u200D\uFE0F\s])+$/u;
+
 /**
  * 改善ループ 2: 選択肢の 文字の 大きさ。360px の スマホでは ボタンの 中が 約 110px なので、いちばん ながい ことば（スペースで 区切る）が
  * 1行に 入る 大きさに する（まえは「はくしゅ／。」「ともだち／に」「ピクニッ／クを」と 切れて いた）。ひろい 画面は いままでどおり 大きく
  */
 export function choiceTextClass(label: string): string {
-  const width = (w: string) => [...w].reduce((a, ch) => a + (/[\x00-\x7F]/.test(ch) ? 0.6 : 1), 0);
-  const longest = Math.max(...label.split(/\s+/).map(width));
+  // 絵だけの 選択肢（えを えらんでね）は 大きく（まえは 24px で、小さい 子には 見にくい）
+  if (PICTURE_ONLY.test(label)) return "text-4xl sm:text-5xl";
+  const longest = longestWord(label);
   const wide = label.length > 14 ? "sm:text-lg" : "sm:text-2xl";
   if (longest > 6.8) return `text-sm ${wide}`;
   if (longest > 5.8) return `text-base ${wide}`;
@@ -74,7 +89,7 @@ export function QuestionView({ q, onAnswer, disabled, e2eAnswer }: { q: PublicQu
         </div>
       ) : null}
 
-      {q.display && <p className="my-4 text-center text-5xl font-black">{q.display}</p>}
+      {q.display && <p className={`my-4 text-center font-black ${displayTextClass(q.display)}`}>{q.display}</p>}
       {q.audioText && q.type !== "speak" && (
         <div className="text-center">
           <button className="btn bg-[var(--surface)]" onClick={() => playItemAudio(q.audioKey, q.audioText!, q.playbackRate ?? 1)} aria-label="もういちど きく">🔊 もういちど</button>

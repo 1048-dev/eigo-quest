@@ -241,6 +241,7 @@ export const STEP_HINTS: Record<string, string> = {
   "tpr:emma_says": "わたしが いったら うごいてね。ビリモが いったら うごかずに フリーズ！",
   phonics: "もじの おとを きいてみよう。ことばを おすと おとを つなげて よむよ。",
   school_expressions: "がっこうで つかう えいごだよ。🔊を おして きいてみよう。",
+  passage: "🔊で きいたり、よんだり して、しつもんに こたえてね。",
   pronunciation: "🎤を おして まねして いってみよう。マイクが なくても だいじょうぶ。",
   quiz: "クイズで たしかめよう！ 🔊を きいて こたえを えらんでね。",
   "quiz:boss_show": "5かいめは ボス クイズショー！ この 5かいの ことばが でるよ。",
@@ -258,7 +259,9 @@ export function StepHint({ hintKey }: { hintKey: string }) {
   const [show, setShow] = useState(false);
   const shownFor = useRef<string | null>(null);
   useEffect(() => {
-    if (!STEP_HINTS[hintKey] || shownFor.current === hintKey) return;
+    // ひとことの ない ステップで まえの カードが 空の まま のこらない ように
+    if (!STEP_HINTS[hintKey]) { setShow(false); return; }
+    if (shownFor.current === hintKey) return;
     shownFor.current = hintKey;
     try {
       const seen = new Set<string>(JSON.parse(localStorage.getItem(HINT_STORE) || "[]"));
@@ -270,7 +273,7 @@ export function StepHint({ hintKey }: { hintKey: string }) {
       setShow(false);
     }
   }, [hintKey]);
-  if (!show) return null;
+  if (!show || !STEP_HINTS[hintKey]) return null;
   return (
     <div className="card flex items-center gap-3 p-3" role="note" data-testid="step-hint">
       <EmmaFace size={44} />
