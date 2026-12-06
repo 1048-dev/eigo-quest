@@ -3,6 +3,7 @@ import { authFail, authOk, parseBody, tooManyAttempts, withAuthApi, WRONG_PASSWO
 import { clearSessionToken } from "@/lib/auth/cookies";
 import { reauthLimiter } from "@/lib/auth/rateLimit";
 import { DeleteAccountRequestSchema } from "@/lib/api/contracts";
+import { cancelSubscriptionForDeletion } from "@/lib/billing/service";
 import { deleteParentAccount, verifyParentReauth } from "@/lib/services/parentService";
 
 /**
@@ -23,6 +24,10 @@ export const DELETE = withAuthApi("parent-account-delete", async (req) => {
   }
   await reauthLimiter.reset(key);
 
+  // FINAL 8: 月額プランが あれば さきに 止める（止められなければ 退会しない = 退会した 人に 請求が つづかない）
+  if (!(await cancelSubscriptionForDeletion(ctx.parent.id))) {
+    return authFail("お支払い（月額プラン）の停止ができなかったため、退会を中止しました。時間をおいてもう一度お試しください。", 502, "BILLING_CANCEL_FAILED");
+  }
   await deleteParentAccount(ctx.parent.id);
   await clearSessionToken();
   return authOk({ messageJa: "アカウントとすべての学習記録を削除しました。ご利用ありがとうございました。" });

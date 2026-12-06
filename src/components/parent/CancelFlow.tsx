@@ -5,7 +5,7 @@
  *  2. やめる 前に: お休み（記録は のこる）・1日の 回数・LINE の 配信を とめる・お子さま 1人だけ 消す
  *  3. 退会の 理由（任意・ご意見として 送る。答えずに すすめる）
  *  4. 退会（DeleteAccountPanel: 2段階の 確認 ＋ パスワード／暗証番号）
- * Work list 8 で サブスクの 解約（Stripe の ポータル）が 入ったら、1 の ところに つなぐ。
+ * FINAL 8: 1 は BillingPanel（課金が 有効なら Stripe の 申し込み・ポータル）。退会すると 月額プランも すぐ 止まる（/api/parent/account）。
  */
 import { useState } from "react";
 import { FormMessage } from "@/components/account/Form";
@@ -14,6 +14,8 @@ import { apiPost } from "@/lib/api/client";
 import { FeedbackResponseSchema } from "@/lib/api/contracts";
 import { detectDevice } from "@/lib/feedback/device";
 import { DeleteAccountPanel } from "./SettingsPanels";
+import { BillingPanel } from "./BillingPanel";
+import type { BillingInfo } from "@/lib/api/contracts";
 import type { Guard } from "./ChildCard";
 
 export const CANCEL_REASONS_JA = [
@@ -35,6 +37,8 @@ export function CancelFlow({ guard, usePin, onDeleted }: { guard: Guard; usePin:
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [clientId] = useState(newClientId);
+  const [billing, setBilling] = useState<BillingInfo | null>(null);
+  const subscribed = !!billing?.enabled && billing.subscribed;
 
   const sendReason = async () => {
     setError(null);
@@ -49,18 +53,14 @@ export function CancelFlow({ guard, usePin, onDeleted }: { guard: Guard; usePin:
 
   return (
     <div className="space-y-3">
-      <div className="rounded-xl border border-[var(--gold)]/50 bg-black/25 p-3 text-sm">
-        <p className="font-black">ご利用プラン</p>
-        <p className="mt-1 text-xs text-[var(--ink-2)]">
-          現在はお支払いの登録がないため、料金はかかっていません。有料プランが始まるときは、事前にお知らせし、このページから解約の手続きができるようにします。
-        </p>
-      </div>
+      <BillingPanel guard={guard} onLoaded={setBilling} />
 
       {step === "intro" && (
         <>
           <div className="rounded-xl border border-[var(--sky)]/40 bg-[var(--sky)]/10 p-3 text-sm">
             <p className="font-black">やめる前に（記録を残したまま できること）</p>
             <ul className="mt-1 list-disc space-y-0.5 pl-5 text-xs">
+              {subscribed && <li>月額プランだけをやめる（記録は残す）ときは、上の「お支払いの管理・解約」から解約できます。期間の終わりまでお使いいただけます。</li>}
               <li>しばらくお休みしても、レッスンの記録やコインは消えません。いつでも続きから再開できます。</li>
               <li>1日のレッスン回数は、お子さまのカードの「1日のレッスン回数」で制限できます。</li>
               <li>毎月の LINE の配信は「LINE で学習レポート」で止められます。</li>
@@ -95,6 +95,10 @@ export function CancelFlow({ guard, usePin, onDeleted }: { guard: Guard; usePin:
             <button type="button" className="btn btn-ghost flex-1 !py-2 text-sm" onClick={() => { setStep("intro"); setReason(""); setNote(""); }}>やめる</button>
           </div>
         </div>
+      )}
+
+      {step === "delete" && subscribed && (
+        <p className="rounded-xl border border-[var(--berry)] bg-black/25 p-3 text-xs">退会すると、月額プランもその場で停止します（日割りの返金はありません）。</p>
       )}
 
       {step === "delete" && (

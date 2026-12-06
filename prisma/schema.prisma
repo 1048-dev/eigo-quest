@@ -47,8 +47,14 @@ model Parent {
   lineMonthlyEnabled  Boolean            @default(true) /// 毎月の学習レポート（PDF）を LINE で受け取る（おうちの方ページで切りかえ）
   settings            Json               @default("{}") /// { dailyLessonLimits: { [childId]: number } } など
   subscriptionStatus  SubscriptionStatus @default(TRIALING)
-  planId              String?
-  currentPeriodEnd    DateTime?
+  planId              String? /// Stripe の Price ID（FINAL 8。課金を はじめる まで null）
+  currentPeriodEnd    DateTime? /// いまの 請求期間の おわり（Stripe の current_period_end）
+  /// FINAL 8: Stripe（テストモードで 作った。BILLING_ENABLED=1 と キーが そろうまで 使われない）
+  stripeCustomerId     String?   @unique /// Stripe の Customer ID（cus_…）。はじめて 申し込み画面を ひらいたときに 作る
+  stripeSubscriptionId String?   @unique /// Stripe の Subscription ID（sub_…）。webhook で 入る
+  trialEndsAt          DateTime? /// 無料おためしの おわり。null = まだ 決まっていない（src/lib/billing/access.ts が 登録日 か 課金開始日 から 計算）
+  cancelAtPeriodEnd    Boolean   @default(false) /// 解約の 予約ずみ（期間の おわりまで 使える）
+  billingUpdatedAt     DateTime? /// webhook で さいごに 状態を 書いた 時刻
   children            User[]
   sessions            Session[]
   authTokens          AuthToken[]
@@ -142,6 +148,15 @@ enum SubscriptionStatus {
   ACTIVE
   PAST_DUE
   CANCELED
+}
+
+/// FINAL 8: 処理ずみの Stripe の webhook イベント（同じ イベントが 2回 とどいても 1回だけ 処理する）
+model StripeEvent {
+  id          String   @id /// evt_…
+  type        String
+  processedAt DateTime @default(now())
+
+  @@index([processedAt])
 }
 
 /// 学習者（子ども）。1保護者に複数の子ども。

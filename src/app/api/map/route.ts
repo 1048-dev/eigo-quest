@@ -3,14 +3,17 @@ import { prisma } from "@/lib/db";
 import { getStageMap } from "@/lib/services/progressService";
 import { jsonOk, withOffline } from "@/lib/api/server";
 import { offlineMap } from "@/lib/offline";
+import { learnerHasAccess } from "@/lib/billing/service";
 import type { MapResponse } from "@/lib/api/contracts";
 
 /** GET /api/map — ぼうけんマップのステージ状態 + ユーザーのコイン/連続日数 */
 export const GET = withOffline("map", async () => {
   const userId = await currentUserId();
-  const [map, user] = await Promise.all([
+  const [map, user, access] = await Promise.all([
     getStageMap(userId),
     prisma.user.findUnique({ where: { id: userId }, select: { nickname: true, coins: true, streakDays: true } }),
+    // FINAL 8: 課金が 無効なら DB を よまずに true
+    learnerHasAccess(userId),
   ]);
-  return jsonOk({ nodes: map.nodes, current: map.current, arenas: map.arenas, user } satisfies MapResponse);
+  return jsonOk({ nodes: map.nodes, current: map.current, arenas: map.arenas, user, ...(access ? {} : { planLocked: true }) } satisfies MapResponse);
 }, () => offlineMap());

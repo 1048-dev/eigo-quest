@@ -85,7 +85,18 @@ export default function MapPage() {
       {/* FINAL 5: はじめての 子に エマせんせいの つかいかた（ふさがない カード） */}
       <FirstTimeGuide lessonsCleared={lessonsCleared} />
 
-      {cur && (
+      {/* FINAL 8: おためしが おわって 申し込みが ない（課金が 有効な ときだけ）。きろくは のこる */}
+      {data.planLocked && (
+        <div className="card rpg-rivets flex items-center gap-3 p-4" role="status">
+          <Portrait id="birimo" mood="worried" size={52} />
+          <div>
+            <p className="text-base font-black leading-snug">むりょうで あそべる きかんが おわったよ</p>
+            <p className="mt-1 text-sm text-[var(--ink-2)]">いままでの きろくは ちゃんと のこって いるよ。おうちの ひとに 「おうちの かたの ページ」を みてもらってね。</p>
+          </div>
+        </div>
+      )}
+
+      {cur && !data.planLocked && (
         <div className="card rpg-rivets relative mt-10 flex items-center justify-between gap-3 p-4">
           <PeekCharacter id="riko" pose="point" place="top-right" />
           <div className="flex items-center gap-3">

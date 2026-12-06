@@ -104,6 +104,8 @@ export const MapResponseSchema = z.object({
   current: nullable(StageNodeSchema),
   arenas: safeArray(ArenaInfoSchema),
   user: nullable(UserSummarySchema),
+  /** FINAL 8: 課金が 有効で、おためしが おわり 申し込みが ない（子どもは あたらしく あそべない。記録は のこる） */
+  planLocked: z.boolean().optional().catch(undefined),
 });
 export type MapResponse = z.output<typeof MapResponseSchema>;
 
@@ -911,3 +913,31 @@ export const KanaModeResponseSchema = z.object({
   kana: bool(true),
 });
 export type KanaModeResponse = z.output<typeof KanaModeResponseSchema>;
+
+// ---------------------------------------------------------------------------
+// FINAL 8: 課金（GET /api/billing/status・POST /api/billing/checkout・POST /api/billing/portal）
+// ---------------------------------------------------------------------------
+export const BillingInfoSchema = z.object({
+  enabled: bool(false),
+  kind: z.enum(["free", "trial", "active", "past_due", "ended"]).catch("free"),
+  labelJa: str(""),
+  endsAt: z.string().nullable().catch(null),
+  daysLeft: z.number().int().nullable().catch(null),
+  subscribed: bool(false),
+  canCheckout: bool(false),
+  canManage: bool(false),
+  trialDays: num(14),
+  priceJpy: z.number().int().nullable().catch(null),
+  testMode: bool(false),
+});
+export type BillingInfo = z.output<typeof BillingInfoSchema>;
+export const BillingStatusResponseSchema = z.object({
+  ...META,
+  ok: bool(false),
+  billing: nullable(BillingInfoSchema),
+});
+export const BillingUrlResponseSchema = z.object({
+  ...META,
+  ok: bool(false),
+  url: str(""),
+});

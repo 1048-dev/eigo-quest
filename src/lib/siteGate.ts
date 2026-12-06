@@ -27,7 +27,8 @@ export function siteAccessPassword(env: Record<string, string | undefined> = pro
 /** ゲートの 外に おく パス（じぶんで 認証する API と、合い言葉を 受けとる API） */
 export function isGateExempt(pathname: string): boolean {
   const p = pathname.replace(/\/+$/, "") || "/";
-  if (p === "/api/health" || p === "/api/line/webhook" || p === GATE_LOGIN_PATH) return true;
+  // FINAL 8: Stripe の webhook も LINE と おなじく 署名で 守る（合い言葉の cookie は もてない）
+  if (p === "/api/health" || p === "/api/line/webhook" || p === "/api/stripe/webhook" || p === GATE_LOGIN_PATH) return true;
   // run16 B: ご利用ガイド（合い言葉の 入れ方も 書いて あるので 入る 前に 読める。秘密は 書かない・外の ファイルを 使わない 1 枚の HTML）
   if (p === GUIDE_PATH) return true;
   return p === "/api/cron" || p.startsWith("/api/cron/");

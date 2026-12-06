@@ -76,6 +76,7 @@ export function LegalDocument({ slug }: { slug: LegalSlug }) {
         {others.map((s) => (
           <Link key={s} href={LEGAL_DOCS[s].href} className="font-bold text-[var(--volt)] underline underline-offset-4">{LEGAL_DOCS[s].labelJa}</Link>
         ))}
+        <Link href="/pricing" className="font-bold text-[var(--volt)] underline underline-offset-4">料金プラン</Link>
       </p>
     </div>
   );
