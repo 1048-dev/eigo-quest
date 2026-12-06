@@ -116,7 +116,7 @@ export function FindPictures({ items, findIds, onDone, initial }: { items: Learn
           return (
             <button key={it.id} type="button" onClick={() => tap(it)} aria-label={done ? `${it.text}（みつけた）` : "この え"}
               data-find={it.id === target.id ? "target" : "other"}
-              className={`card grid aspect-square place-items-center text-5xl transition ${found === it.id ? "ring-4 ring-[var(--ok)]" : miss === it.id ? "opacity-50" : ""} ${hint ? "ring-4 ring-[var(--coin)] glow" : ""}`}>
+              className={`card grid aspect-square place-items-center text-5xl transition ${found === it.id ? "outline outline-4 outline-[var(--ok)]" : miss === it.id ? "opacity-40" : ""} ${hint && found !== it.id ? "outline outline-4 outline-[var(--coin)] glow" : ""}`}>
               <span aria-hidden>{it.emoji}</span>
               {done && <span className="text-xs font-black text-[var(--ok)]">⭕</span>}
             </button>
@@ -176,8 +176,8 @@ export function EmmaSays({ items, lessonNo, actions, onDone, initial }: { items:
       <p className="mt-1 text-[var(--ink-2)]">{it.ja}{actions[it.text] ? ` — ${actions[it.text]}` : ""}</p>
       <button type="button" className="btn mt-3 bg-[var(--surface)]" onClick={() => say(it)}>🔊 きく</button>
       <div className="mt-4 flex gap-3">
-        <button type="button" className="btn btn-primary flex-1" disabled={!!res} onClick={() => answer(true)} data-testid="tpr-move">🙆 うごいた！</button>
-        <button type="button" className="btn flex-1 bg-[var(--surface)]" disabled={!!res} onClick={() => answer(false)} data-testid="tpr-freeze">🧊 フリーズ！</button>
+        <button type="button" className="btn btn-primary flex-1 whitespace-nowrap px-2" disabled={!!res} onClick={() => answer(true)} data-testid="tpr-move">🙆 うごく</button>
+        <button type="button" className="btn flex-1 whitespace-nowrap bg-[var(--surface)] px-2" disabled={!!res} onClick={() => answer(false)} data-testid="tpr-freeze">🧊 フリーズ</button>
       </div>
       {res && <p className={`mt-3 font-bold ${res.ok ? "text-[var(--ok)]" : "text-[var(--ng)]"}`} aria-live="polite">
         {res.ok ? (emma ? "⭕ ナイス！ よく きいたね" : "⭕ ひっかからなかったね！") : (emma ? "❌ エマせんせいの ときは うごこう！" : "❌ ビリモの ときは フリーズだよ！")}
@@ -219,7 +219,7 @@ export function QuizShowRun({ show, questions, lessonNo, onDone, initial }: { sh
           <div className="flex items-center gap-3">
             <MonsterFigure id={BOSS_MONSTERS[Math.floor(lessonNo / 5) % BOSS_MONSTERS.length]} size={64} />
             <div className="min-w-0 flex-1 text-left">
-              <p className="text-sm font-black">この 5かいの ことばで ボスに いどもう！ まとめテストの れんしゅうだよ</p>
+              <p className="text-sm font-black">この 5かいの ことばで ボスに いどもう！ {lessonNo % 30 === 0 ? "ボスせん" : "まとめテスト"}の れんしゅうだよ</p>
               <div className="rpg-gauge mt-2" role="img" aria-label={`ボスの げんき ${Math.max(0, n - right)} / ${n}`}>
                 <span style={{ width: `${n ? Math.max(0, ((n - right) / n) * 100) : 0}%`, ["--gauge" as string]: "var(--berry)" }} />
               </div>

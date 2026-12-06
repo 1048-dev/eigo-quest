@@ -260,7 +260,7 @@ export function lessonCases(lessonNo: number): LessonCases {
         const rounds = emmaSaysRounds(its.map((i) => i.id), lessonNo);
         rounds.forEach((rd, r) => {
           const it = its.find((i) => i.id === rd.id)!;
-          push({ where: `${at} エマせんせいが いったら ${r + 1}`, el: <EmmaSays items={its} lessonNo={lessonNo} actions={actions} onDone={noop} initial={{ round: r }} />, expect: [`（${r + 1}/${rounds.length}）`, rd.who === "emma" ? "エマせんせいの ばん" : "ビリモの ばん", it.text, "うごいた！", "フリーズ！"] });
+          push({ where: `${at} エマせんせいが いったら ${r + 1}`, el: <EmmaSays items={its} lessonNo={lessonNo} actions={actions} onDone={noop} initial={{ round: r }} />, expect: [`（${r + 1}/${rounds.length}）`, rd.who === "emma" ? "エマせんせいの ばん" : "ビリモの ばん", it.text, "うごく", "フリーズ"] });
         });
         push({ where: `${at} エマせんせいが いったら おわり`, el: <EmmaSays items={its} lessonNo={lessonNo} actions={actions} onDone={noop} initial={{ round: rounds.length }} />, expect: ["からだで おぼえたね！", "つぎへ ▶"] });
       }
