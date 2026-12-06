@@ -90,3 +90,7 @@
 | 1050 | `teacher.segments[11].subtitleEn` | Let's move! Final speed TPR! Look! Stop! Come here! Go! | Let's move! Final speed challenge! Look! Stop! Come here! Go! | A+C: say と おなじ |
 | 1050 | `teacher.segments[11].subtitleJa` | からだを うごかそう！ さいごの スピード TPR！ 見て！ とまって！ こっちに きて！ いって！ | からだを うごかそう！ さいごの スピード チャレンジ！ 見て！ とまって！ こっちに きて！ いって！ | A+C: say と おなじ |
 | 1050 | `tpr[0].action` | さいごの スピード TPR。すばやく うごく | さいごの スピード チャレンジ。すばやく うごく | おなじ（seg11 と そろえる） |
+
+## リードの あとの なおし（コード・e6dd083）
+- クイズの 解説・問い: -ity の 問い「もとの ことば（形容詞）」→「ようすを あらわす ことば」、解説の 名詞 → ことば、「ble は bil、ous は os に かわる」は かたちが かわる ことば だけ（real・popular には つけない）。
+- テスト: `tests/final-content-review.test.ts`（L901〜1050 × seed 8 で 詞・母音・紀・晶 0・テンプレート）、phonics-w31／33／34／35 の 問いの 文。

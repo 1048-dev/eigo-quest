@@ -91,3 +91,7 @@
 | 1019 | `teacher.segments[8].subtitleEn` | Here's the point. Would you mind means, is it OK with you? The kind answer is, Not at all. That means, Sure! | Here's the point. Would you mind means, does it bother you? The kind answer is, Not at all. That means, Sure! | objective(B): say と おなじ |
 | 1019 | `teacher.segments[8].subtitleJa` | ポイント。Would you mind は「あなたは かまいませんか？」と いう いみ。やさしい こたえは Not at all。「もちろん！」と いう いみだよ。 | ポイント。Would you mind は「いやじゃ ないですか？」と いう いみ。やさしい こたえは Not at all（ぜんぜん いやじゃ ないよ）。「もちろん！」と いう いみだよ。 | objective(B): say と おなじ |
 | 1020 | `teacher.segments[16].subtitleJa` | あなたの ばん！ たびで いちばん すきだったのは どこ？「いちばん よかったのは ボート。」 こんどは あなたの ばんを おしえて！ | あなたの ばん！ たびで いちばん すきだったのは どこ？「いちばん よかったのは ボート。」 こんどは あなたのを おしえて！ | objective(C)+A+B: 「ばんを おしえて」は いみが ずれる（say は tell me yours） |
+
+## リードの あとの なおし（コード・e6dd083）
+- クイズの 解説・問い: -ize の 問い・解説の 動詞 → 「〜に する・〜する」の ことば・うごきの ことば、やわらかい t の 母音 → 「a・i・u・e・o の ような おと」、suggest の gg は「グ」と「ジュ」の 2つの おと（3人・客観）。
+- テスト: `tests/final-content-review.test.ts`（L901〜1050 × seed 8 で 詞・母音・紀・晶 0・テンプレート）、phonics-w31／33／34／35 の 問いの 文。

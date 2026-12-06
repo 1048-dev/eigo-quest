@@ -114,3 +114,7 @@
 | 959 | `teacher.segments[0].subtitleEn` | Hello, everyone! Last time, we wrote graph reports. Today, Humphrey the old camel leads our farewell caravan. Jingle, jingle go the bells! | Hello, everyone! Last time, we gave graph reports. Today, Humphrey the old camel leads our farewell caravan. Jingle, jingle go the bells! | A+B: L958 は レポートを はっぴょう する（かかない） |
 | 959 | `teacher.segments[0].subtitleJa` | こんにちは、みんな！ まえの かいは グラフの レポートを かいたね。きょうは としよりの ラクダ、ハンフリーが さよならの キャラバンを ひっぱって くれるよ。チリン、チリンと すずが なる！ | こんにちは、みんな！ まえの かいは グラフの レポートを はっぴょう したね。きょうは としよりの ラクダ、ハンフリーが さよならの キャラバンを ひっぱって くれるよ。チリン、チリンと すずが なる！ | A+B: L958 は レポートを はっぴょう する（かかない） |
 | 960 | `conversation.aiTask.goalJa` | ビリモが フェンの やくを するよ。フェンに フェスティバルの かんそうを きかれたら Every place on Earth has its own amazing story. を つかって こたえよう。たいようの砂漠で いちばん すきだった ことも so that や because of で いおう | ビリモが フェンの やくを するよ。フェンに フェスティバルの かんそうを きかれたら Every place on Earth has its own amazing story. を つかって こたえよう。たいようの さばくで いちばん すきだった ことも so that や because of で いおう | objective(A+B+C): 砂漠 は 6年 いじょう → かな（ロールプレイ・ワールド31 の さばく と おなじ） |
+
+## リードの あとの なおし（コード・e6dd083）
+- クイズの 解説・問い: geode の 水晶 → すいしょう、forward の「fore（まえ）→」を けす（fore ＋ ward では ない）、-ease の「in・de・re の あとに つく」→「ease と よむけど e-a と かく（increase・decrease・release）」。
+- テスト: `tests/final-content-review.test.ts`（L901〜1050 × seed 8 で 詞・母音・紀・晶 0・テンプレート）、phonics-w31／33／34／35 の 問いの 文。
