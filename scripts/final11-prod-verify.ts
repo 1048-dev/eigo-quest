@@ -44,7 +44,7 @@ function check(label: string, ok: boolean, detail?: unknown) {
   return ok;
 }
 
-const SCREENS = ["/map", "/lesson/1", "/test/check-1", "/library", "/gacha", "/ranking", "/recap", "/yearly", "/stickers", "/dashboard", "/arena", "/pricing", "/guide", "/login", "/register", "/terms", "/privacy", "/tokushoho"];
+const SCREENS = ["/map", "/lesson/1", "/test/check-1", "/library", "/gacha", "/ranking", "/recap/1","/yearly", "/stickers", "/dashboard", "/arena", "/pricing", "/guide", "/login", "/register", "/terms", "/privacy", "/tokushoho"];
 
 async function main() {
   if (!/^https:\/\//.test(BASE) || !PASSWORD) throw new Error("ひみつファイルに APP_BASE_URL と SITE_ACCESS_PASSWORD が ない");
@@ -57,7 +57,9 @@ async function main() {
   const health = (await fetch(`${BASE}/api/health`).then((r) => r.json()).catch(() => null)) as { ok?: boolean; db?: { reachable?: boolean } } | null;
   check("/api/health ok・DB つながる", health?.ok === true && health?.db?.reachable === true, health);
   const hook = await fetch(`${BASE}/api/stripe/webhook`, { method: "POST", body: "{}", headers: { "content-type": "application/json" } });
-  check(`課金 オフ: /api/stripe/webhook は うけつけない（${hook.status}）`, hook.status >= 400 && hook.status < 500, hook.status);
+  // キーが ない ときは 503 NOT_CONFIGURED（route.ts の きまり）
+  const hookJson = (await hook.json().catch(() => null)) as { code?: string } | null;
+  check(`課金 オフ: /api/stripe/webhook は NOT_CONFIGURED（${hook.status}）`, hook.status === 503 && hookJson?.code === "NOT_CONFIGURED", { status: hook.status, code: hookJson?.code });
 
   const browser = await chromium.launch({ args: ["--autoplay-policy=no-user-gesture-required"] });
   const ctx = await browser.newContext({ viewport: { width: 360, height: 780 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true, locale: "ja-JP", timezoneId: "Asia/Tokyo" });

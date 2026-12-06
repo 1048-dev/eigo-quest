@@ -842,3 +842,31 @@
 
 ### つぎ
 - Work list 11（check:all〈フル〉・npm run tts:generate・デプロイ・本番の 確認・docs/final/MORNING.md）。
+
+## 2026-12-06 Work list 11: check:all（フル）・tts:generate・デプロイ・本番の 確認・MORNING.md
+
+### やった こと
+- **check:all（フル）1回め: FAIL 3**（10 PASS）。ぜんぶ 確認の 道具が FINAL の 変更に おいついて いなかった もの ＋ コントラスト 1つ:
+  - DB 停止の スモーク 124/1: 「いってみよう」で カウントダウンが 出ない → run15 から いう めあての ある パートは「いえるまで まつ」画面（teacher-listen）。`scripts/smoke.ts` で どちらも OK に。
+  - E2E 286/14: W34〜40・offline で「おためし学習者が DB に できない」＝ FINAL 8 の おためし 1時間 30人／IP に ひっかかった → `e2e-check.ts`・`qa-play.ts`・`cross-browser-check.ts` で 確認用 DB の `trial-create:` の 行だけ 消してから。
+    退会は FINAL 7 の 解約の ながれ（#cancel・理由 → 確認）に あわせた（`prod-verify.ts` も）。`line:monthly` の「DB に 接続できません」は PC が 重い ときの 起動直後の 確認の 時間切れ → バッチなので 20秒 × 3回 まって じかに たしかめる。
+    W7 L187 の クイズ 1問 ❌ は ロボットが おそい とき（つぎの 問題が 3秒 おくれ）で、2回めは 出なかった。
+  - a11y: まとめ動画の 話し手の 名前（#9a6a12 on #fff8e6・4.5 未満）→ #7a4e0c。
+- **check:all（フル）2回め: PASS 13/13（69分）**。E2E 40/40 ワールド・345 OK / 0 NG、スモーク 125/0、a11y 0、xbrowser 14/14、リンク broken 0、JS /map 195・/lesson 224 kB。
+- **`npm run tts:generate`**: 12月の 枠（見つもり）を つかいきって いる ので 0 こ（上限 91 文字で とまる・失敗 0）。声が そろった レッスンは 67／1200（12月の 内容レビューで 文が かわった ため。のこりは ブラウザの 読み上げ）。OWNER-TODO の C を ただしい 数に。
+- **デプロイ**: `npx vercel deploy --prod` → READY（https://eigo-quest-iota.vercel.app）。ビルドで 本番の マイグレーション `20261207090000_billing`・`20261208090000_error_event` を 自動で 適用（足すだけ・まえに DROP など が ない ことを 確認）。
+- **本番の 確認**（合い言葉は 表示も 保存も しない）:
+  - `npm run verify:prod` **75/75**（登録 → 子ども → ひきつぎ → レッスン1 → 親 → 毎月の PDF → ご意見 → /guide → /admin → 退会）。
+  - `scripts/run20-prod-verify.ts` **10/10**（レッスン1 さいごまで・レッスン900 の 台本かいわ）。
+  - あたらしい `scripts/final11-prod-verify.ts` **31/0**: 合い言葉なし 401・health・ヘッダー（XFO・nosniff・HSTS・CSP）・アイコン 3つ・Google Fonts への 通信 0・課金オフ（webhook 503 NOT_CONFIGURED・/pricing 準備中）・/api/client-error 204・声の manifest と mp3・おためしで 18 画面（360px）はみ出し 0・こわれた 絵 0・5xx 0。結果 `docs/final/prod/verify.md`。
+- **`docs/final/MORNING.md`**（オーナーむけの まとめ）。
+
+### きめた こと
+- check:all の 2回めの とちゅうで `prod-verify.ts`（本番の 確認の 道具だけ）を なおした。アプリの コードは 2回めの check:all と おなじ。
+- final11-prod-verify の はじめの 2 NG（/recap は 一覧が ない・webhook は 503 が きまり）は 道具の まちがい → なおして 31/0。
+
+### たしかめた こと
+- 上の とおり。サーバーは `stop-check-servers` で のこり 0（check:all の あと）。本番の 確認は 本番だけ（手元の サーバーは たてて いない）。
+
+### つぎ
+- PLAN の「After the list」改善ループ（QA サンプル ＋ ランダム 60 レッスン ＋ 全画面 → `docs/final/BACKLOG.md` に 上位 10 → なおす → check:all → デプロイ）。候補は MORNING.md の 5。
