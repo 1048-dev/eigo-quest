@@ -123,6 +123,8 @@ async function newTrial(browser: Browser, base: string, db: PrismaClient): Promi
     errors.push(`console.error: ${t.slice(0, 200)}`);
   });
   page.on("response", (r) => { if (r.status() >= 500) errors.push(`${r.status()} ${r.request().method()} ${new URL(r.url()).pathname}`); });
+  // FINAL 8 から おためしの 子は 同じ IP で 1時間 30人まで → 確認用 DB（5544）の その 数だけ 0 に する
+  await db.rateLimitBucket.deleteMany({ where: { key: { startsWith: "trial-create:" } } });
   try {
     await page.goto(`${base}/welcome`, { waitUntil: "domcontentloaded" });
     await page.getByRole("button", { name: "おためしで あそぶ" }).click({ timeout: 60_000 });

@@ -200,7 +200,7 @@ export function RecapPlayer({ script, offline = false, initial }: { script: Reca
         <div className="relative min-h-[360px] bg-[radial-gradient(120%_90%_at_50%_10%,#f2c46a_0%,#1d4a52_55%,#0b1f2e_100%)] px-3 pb-4 pt-3">
           {/* ホストのふきだし */}
           <div className={`mx-auto max-w-md rounded-2xl border-2 border-[#7a4e0c] bg-[#fff8e6] px-4 py-2 text-center text-base font-black text-[#2a1a03] shadow-md ${activeHost === "birimo" ? "mr-2" : "ml-2"}`}>
-            <span className="mr-1 text-xs text-[#9a6a12]" data-testid="recap-speaker">{label}</span>
+            <span className="mr-1 text-xs text-[#7a4e0c]" data-testid="recap-speaker">{label}</span>
             {seg.sayJa}
           </div>
 

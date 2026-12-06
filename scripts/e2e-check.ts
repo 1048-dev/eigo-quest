@@ -163,6 +163,8 @@ const api = <T = Record<string, unknown>>(page: Page, url: string, method = "GET
 
 /** スタート画面 →「おためしで あそぶ」→ マップ。この 端末の おためし学習者（DB）を かえす */
 async function startTrial(t: Tab) {
+  // FINAL 8 から おためしの 子は 同じ IP で 1時間 30人まで。確認は localhost から 40 ワールド ぶん 作るので、確認用 DB の その 数だけ 0 に する
+  await db.rateLimitBucket.deleteMany({ where: { key: { startsWith: "trial-create:" } } });
   await t.page.goto(BASE + "/welcome", { waitUntil: "domcontentloaded" });
   await t.page.getByRole("button", { name: "おためしで あそぶ" }).click();
   await t.page.waitForURL(/\/map$/);
@@ -684,8 +686,10 @@ async function parentLane(browser: Browser) {
   await flow(S, "退会", A.page, async () => {
     await A.page.goto(BASE + "/parent", { waitUntil: "domcontentloaded" });
     await enterPinIfAsked(A.page, PIN2);
-    const del = A.page.locator("section", { has: A.page.getByRole("heading", { name: "退会" }) });
-    await del.getByRole("button", { name: "退会する" }).click();
+    // FINAL 7: 解約・退会の ながれ（#cancel）: 手続きに すすむ → 理由（任意・空で 次へ）→ 理解の チェック → パスワード
+    const del = A.page.locator("#cancel");
+    await del.getByRole("button", { name: "退会の手続きにすすむ" }).click();
+    await del.getByRole("button", { name: "次へ" }).click();
     await del.getByLabel("すべての記録が削除されることを理解しました").check();
     await del.getByRole("button", { name: "次へ" }).click();
     await del.getByLabel("パスワード", { exact: true }).fill(PW2);

@@ -234,8 +234,9 @@ async function teacherFlow(browser: Browser) {
       await page.waitForFunction(() => /^2 \//.test([...document.querySelectorAll("[data-testid=virtual-classroom] p.text-center.text-xs.font-bold")].pop()?.textContent ?? ""), undefined, { timeout: 5_000 })
         .catch(() => fail(name, "teacher", "とばす で つぎの パートに すすまない"));
       await page.locator('button[aria-label$=": いってみよう"]').first().click();
-      const ring = await page.waitForSelector("[data-testid=virtual-classroom] [role=status]", { timeout: 25_000 }).then(() => true).catch(() => false);
-      if (!ring) fail(name, "teacher", "「いってみよう」で カウントダウンが 出ない");
+      // run15 B から いう 目あての ある パートは タイマーでなく「いえるまで まつ」（teacher-listen）。目あての ない パートだけ カウントダウン（role=status）
+      const ring = await page.waitForSelector("[data-testid=virtual-classroom] [role=status], [data-testid=virtual-classroom] [data-testid=teacher-listen]", { timeout: 25_000 }).then(() => true).catch(() => false);
+      if (!ring) fail(name, "teacher", "「いってみよう」で カウントダウンも「いえるまで まつ」画面も 出ない");
       await shot(page, `${name}-repeat`);
       await page.locator('button[aria-label$=": まとめ"]').last().click();
       await page.waitForFunction(() => /まとめ$/.test(([...document.querySelectorAll("[data-testid=virtual-classroom] p.text-center.text-xs.font-bold")].pop()?.textContent ?? "").trim()), undefined, { timeout: 5_000 })

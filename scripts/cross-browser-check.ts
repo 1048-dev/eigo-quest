@@ -96,6 +96,7 @@ async function openTab(browser: Browser, engine: EngineName, opts: { fake: boole
 
 async function trial(browser: Browser, engine: EngineName, base: string, db: PrismaClient, opts: { fake: boolean }): Promise<Tab> {
   const t = await openTab(browser, engine, opts);
+  await db.rateLimitBucket.deleteMany({ where: { key: { startsWith: "trial-create:" } } }); // FINAL 8: おためしは 同じ IP で 1時間 30人まで
   await t.page.goto(`${base}/welcome`, { waitUntil: "domcontentloaded" });
   await t.page.getByRole("button", { name: "おためしで あそぶ" }).click({ timeout: 60_000 });
   await t.page.waitForURL(/\/map$/, { timeout: 60_000, waitUntil: "commit" });

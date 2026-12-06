@@ -53,7 +53,21 @@ async function main() {
     console.error("--parent には保護者の ID を指定してください");
     process.exit(2);
   }
-  if (!(await isDbUp())) {
+  // FINAL 11: isDbUp は 画面むけの みじかい 時間切れ。PC や DB が 重いと 起動した ばかりの この コマンドが「つながらない」で おちた
+  // （check:all の e2e）→ バッチなので 1回 20秒 × 3回 まで まって じかに たしかめる
+  const dbReachable = async () => {
+    if (await isDbUp()) return true;
+    for (let i = 0; i < 3; i++) {
+      const ok = await Promise.race([
+        prisma.$queryRaw`SELECT 1`.then(() => true, () => false),
+        new Promise<boolean>((r) => setTimeout(() => r(false), 20_000).unref()),
+      ]);
+      if (ok) return true;
+      await new Promise((r) => setTimeout(r, 2_000));
+    }
+    return false;
+  };
+  if (!(await dbReachable())) {
     console.error("データベースに接続できません（DATABASE_URL を確認してください）。");
     process.exit(1);
   }
