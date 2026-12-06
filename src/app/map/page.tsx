@@ -128,7 +128,7 @@ export default function MapPage() {
           <div className="lt-grow flex items-center gap-3">
             <span className="shrink-0">{QUEST[cur.type].icon}</span>
             <div>
-              <p className="font-title text-xs text-[var(--gold-dark)]">きょうのクエスト</p>
+              <p className="font-title text-xs text-[var(--gold-dark)]">きょうの クエスト</p>
               <p className="text-base font-black leading-snug">{QUEST[cur.type].text(cur.lessonNo, k)}</p>
             </div>
           </div>
