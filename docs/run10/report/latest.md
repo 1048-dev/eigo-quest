@@ -1,26 +1,26 @@
 # check:all レポート（さいごの 実行）
 
-- 日時: 2026-12-06T15:39:01.824Z
-- コミット: 36e9433 改善ループ1: つながらない ときの しるしは「いまは つながりにくいよ」（DB が とまった ときも 出るため）（コミット前の 変更あり）
+- 日時: 2026-12-06T16:49:34.401Z
+- コミット: e01cf69 改善ループ1: まとめの 章の タブも スマホで いまの 章だけ 名前・xbrowser の ▶ と じどう再生の かさなり（コミット前の 変更あり）
 - コマンド: `npm run check:all`
-- けっか: **FAIL**（13 PASS / 1 FAIL / 0 SKIP）・ぜんぶで 69m16s
+- けっか: **PASS**（14 PASS / 0 FAIL / 0 SKIP）・ぜんぶで 74m01s
 
 | # | name | result | count | time | note |
 |---|---|---|---|---|---|
-| 1 | english:lint（ぜんぶ） | ✅ PASS | 197809 strings / 1716 units・error 0 warn 505 info 713 | 10s |  |
-| 2 | tsc | ✅ PASS | 0 errors | 15s |  |
-| 3 | vitest | ✅ PASS | 3196 passed / 3196 tests（125 files） | 2m29s |  |
-| 4 | next build | ✅ PASS | 101 routes | 4m14s |  |
-| 5 | データの 確認（Phase 2） | ✅ PASS | レッスン 1,200・テスト 2,719・問題 442,929・おはなし 100・力だめし 5・問題の ある データ 0 | 3m05s |  |
-| 6 | 絵文字（Unicode 14+・おなじ 絵・文字・絵にできない ことば） | ✅ PASS | レッスン 1,200・ことばとうごき 9,614・テスト 2,719・問題 256,020・絵を えらぶ 問題 34,214・としょかんと力だめし 144・ファイル 461・問題 0 | 2m00s |  |
-| 7 | 画面の 描画（Phase 3） | ✅ PASS | レッスン 1,200・テスト 3,035・おはなし 100・力だめし 5・描画 381,211・問題 0 | 3m36s |  |
-| 8 | DB 停止の スモーク | ✅ PASS | 125 OK / 0 NG | 6m49s |  |
-| 9 | E2E（本物の DB・Phase 4） | ✅ PASS | worlds 40/40・checks 345 OK / 0 NG・1441s | 26m56s |  |
-| 10 | アクセシビリティ（axe） | ✅ PASS | 28 pages・critical/serious 0・moderate/minor 0 | 2m07s |  |
-| 11 | 小1〜2 の 画面に 漢字が ない（run20 D） | ✅ PASS | 45 screens・kanji 0・errors 0・L500 ok | 2m18s |  |
-| 12 | ちがう ブラウザ（WebKit・Firefox） | ❌ FAIL | 14 scenarios・fail 1（webkit,firefox） | 12m55s | 終了コード 1: CHECK-SUMMARY: 14 scenarios・fail 1（webkit,firefox） |
-| 13 | 内部リンク | ✅ PASS | 4244 URLs（画面 30）・broken 0・crawl errors 0 | 2m12s |  |
-| 14 | JS の 大きさ（/map・/lesson ≤ 230 kB） | ✅ PASS | /map 195/230 kB・/lesson/[lessonNo] 224/230 kB | 3s |  |
+| 1 | english:lint（ぜんぶ） | ✅ PASS | 197810 strings / 1716 units・error 0 warn 505 info 713 | 14s |  |
+| 2 | tsc | ✅ PASS | 0 errors | 12s |  |
+| 3 | vitest | ✅ PASS | 3196 passed / 3196 tests（125 files） | 3m03s |  |
+| 4 | next build | ✅ PASS | 101 routes | 3m21s |  |
+| 5 | データの 確認（Phase 2） | ✅ PASS | レッスン 1,200・テスト 2,719・問題 442,929・おはなし 100・力だめし 5・問題の ある データ 0 | 3m10s |  |
+| 6 | 絵文字（Unicode 14+・おなじ 絵・文字・絵にできない ことば） | ✅ PASS | レッスン 1,200・ことばとうごき 9,614・テスト 2,719・問題 256,020・絵を えらぶ 問題 34,214・としょかんと力だめし 144・ファイル 461・問題 0 | 2m44s |  |
+| 7 | 画面の 描画（Phase 3） | ✅ PASS | レッスン 1,200・テスト 3,035・おはなし 100・力だめし 5・描画 381,211・問題 0 | 4m10s |  |
+| 8 | DB 停止の スモーク | ✅ PASS | 125 OK / 0 NG | 6m50s |  |
+| 9 | E2E（本物の DB・Phase 4） | ✅ PASS | worlds 40/40・checks 345 OK / 0 NG・1892s | 34m19s |  |
+| 10 | アクセシビリティ（axe） | ✅ PASS | 28 pages・critical/serious 0・moderate/minor 0 | 1m34s |  |
+| 11 | 小1〜2 の 画面に 漢字が ない（run20 D） | ✅ PASS | 45 screens・kanji 0・errors 0・L500 ok | 2m13s |  |
+| 12 | ちがう ブラウザ（WebKit・Firefox） | ✅ PASS | 14 scenarios・fail 0（webkit,firefox） | 10m00s |  |
+| 13 | 内部リンク | ✅ PASS | 4244 URLs（画面 30）・broken 0・crawl errors 0 | 2m07s |  |
+| 14 | JS の 大きさ（/map・/lesson ≤ 230 kB） | ✅ PASS | /map 195/230 kB・/lesson/[lessonNo] 224/230 kB | 2s |  |
 
 ## JS の 大きさ（First Load JS）
 
