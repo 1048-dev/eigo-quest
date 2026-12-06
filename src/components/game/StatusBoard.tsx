@@ -40,8 +40,8 @@ export function StatusBoard({ playerName, coins, streakDays, lessonsCleared, tot
   const k = useK();
   return (
     <section className="rpg-wood p-3" aria-label="ステータスボード">
-      <div className="flex items-start justify-between gap-2">
-        <div className="flex items-center gap-2">
+      <div className="lt-stack flex items-start justify-between gap-2">
+        <div className="lt-grow flex items-center gap-2">
           <Portrait id="haru" size={64} ring={CHARACTERS.haru.color} />
           <div>
             <p className="font-title whitespace-nowrap text-[11px] text-[var(--volt)]">Lv.{lv.level} {k(CHARACTERS.haru.title, CHARACTERS.haru.titleKana)}</p>

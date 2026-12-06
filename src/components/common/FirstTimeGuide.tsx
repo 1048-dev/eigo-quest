@@ -49,7 +49,8 @@ export function FirstTimeGuide({ lessonsCleared }: { lessonsCleared: number }) {
           <p className="mt-1 text-base font-bold leading-relaxed"><span aria-hidden className="mr-1 text-2xl">{s.icon}</span>{s.text}</p>
         </div>
       </div>
-      <div className="mt-3 flex gap-2">
+      {/* FINAL 10: 文字が 大きい スマホでは 2だんに（はみ出さない） */}
+      <div className="mt-3 flex flex-wrap gap-2">
         <button type="button" className="btn bg-[var(--surface)] px-3" onClick={() => void speak(s.text.replace(/[🔊🎤]/gu, ""), 1, "ja-JP")} aria-label="エマせんせいの ことばを きく">🔊</button>
         {i > 0 && <button type="button" className="btn bg-[var(--surface)] px-3" onClick={() => setI(i - 1)}>◀ もどる</button>}
         {last

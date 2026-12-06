@@ -123,9 +123,9 @@ export default function MapPage() {
       )}
 
       {cur && !data.planLocked && (
-        <div className="card rpg-rivets relative mt-10 flex items-center justify-between gap-3 p-4">
+        <div className="lt-stack card rpg-rivets relative mt-10 flex items-center justify-between gap-3 p-4">
           <PeekCharacter id="riko" pose="point" place="top-right" />
-          <div className="flex items-center gap-3">
+          <div className="lt-grow flex items-center gap-3">
             <span className="shrink-0">{QUEST[cur.type].icon}</span>
             <div>
               <p className="font-title text-xs text-[var(--gold-dark)]">きょうのクエスト</p>
@@ -142,8 +142,8 @@ export default function MapPage() {
       )}
 
       {latestCleared > 0 && (
-        <Link href={`/recap/${latestCleared}`} className="card rpg-rivets flex items-center justify-between gap-3 p-3">
-          <span className="flex items-center gap-3">
+        <Link href={`/recap/${latestCleared}`} className="lt-stack card rpg-rivets flex items-center justify-between gap-3 p-3">
+          <span className="lt-grow flex items-center gap-3">
             <Portrait id="birimo" size={44} />
             <span>
               <span className="block text-base font-black">🎬 {k("きょうのまとめを見る", "きょうの まとめを みる")}</span>
@@ -154,8 +154,8 @@ export default function MapPage() {
         </Link>
       )}
 
-      <Link href="/library" className="card rpg-rivets flex items-center justify-between gap-3 p-3">
-        <span className="flex items-center gap-3">
+      <Link href="/library" className="lt-stack card rpg-rivets flex items-center justify-between gap-3 p-3">
+        <span className="lt-grow flex items-center gap-3">
           <Portrait id="kiko" size={44} />
           <span>
             <span className="block text-base font-black">📚 えいごの としょかん</span>
@@ -165,8 +165,8 @@ export default function MapPage() {
         <span className="btn btn-primary shrink-0 px-3 py-2 text-sm">▶</span>
       </Link>
 
-      <Link href="/stickers" className="card rpg-rivets flex items-center justify-between gap-3 p-3" data-testid="stickers-link">
-        <span className="flex items-center gap-3">
+      <Link href="/stickers" className="lt-stack card rpg-rivets flex items-center justify-between gap-3 p-3" data-testid="stickers-link">
+        <span className="lt-grow flex items-center gap-3">
           <span className="grid h-11 w-11 place-items-center text-3xl" aria-hidden>📒</span>
           <span>
             <span className="block text-base font-black">シールちょう</span>
@@ -176,8 +176,8 @@ export default function MapPage() {
         <span className="btn btn-primary shrink-0 px-3 py-2 text-sm">▶</span>
       </Link>
 
-      <Link href="/yearly" className="card flex items-center justify-between gap-3 p-3">
-        <span className="flex items-center gap-3">
+      <Link href="/yearly" className="lt-stack card flex items-center justify-between gap-3 p-3">
+        <span className="lt-grow flex items-center gap-3">
           <span className="text-3xl" aria-hidden>🏆</span>
           <span>
             <span className="block text-base font-black">{k("年に1回の 力だめし", "1ねんに 1かいの ちからだめし")}</span>

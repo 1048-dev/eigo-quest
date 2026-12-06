@@ -115,10 +115,10 @@ export default function GachaPage() {
             </svg>
           )}
         </div>
-        <div className="relative mt-4 flex gap-3">
+        <div className="lt-col relative mt-4 flex gap-3">
           {/* run20: かなの 文は ながいので、ことばの きれめで 2行に できる（スマホで きれない） */}
-          <button className="btn btn-coin flex-1 px-3 leading-tight" disabled={busy} onClick={() => roll(false)}><span className="whitespace-nowrap">🪙{GACHA_RULES.normalCost} で</span>{k("", " ")}<span className="whitespace-nowrap">{k("召喚", "しょうかん")}</span></button>
-          <button className="btn btn-berry flex-1 px-3 leading-tight" disabled={busy || col.rareTickets <= 0} onClick={() => roll(true)}><span className="whitespace-nowrap">🎟️ レア</span>{k("", " ")}<span className="whitespace-nowrap">{k("召喚", "しょうかん")}</span></button>
+          <button className="btn btn-coin flex-1 px-2 leading-tight" disabled={busy} onClick={() => roll(false)}><span className="whitespace-nowrap">🪙{GACHA_RULES.normalCost} で</span>{k("", " ")}<span className="whitespace-nowrap">{k("召喚", "しょうかん")}</span></button>
+          <button className="btn btn-berry flex-1 px-2 leading-tight" disabled={busy || col.rareTickets <= 0} onClick={() => roll(true)}><span className="whitespace-nowrap">🎟️ レア</span>{k("", " ")}<span className="whitespace-nowrap">{k("召喚", "しょうかん")}</span></button>
         </div>
         <details className="relative mt-3 text-xs text-[var(--on-dark-2)]">
           <summary className="cursor-pointer font-bold">{k("出現率（おうちの方へ）", "でる わりあい（おうちの かたへ）")}</summary>

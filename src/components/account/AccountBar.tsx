@@ -62,8 +62,8 @@ export function AccountBar() {
 
   if (!me.loggedIn || !child) {
     return (
-      <div className={`${BAR_BOX} justify-between border-[var(--gold)]/50 bg-black/40 px-3 py-1.5 text-xs backdrop-blur`}>
-        <span className="inline-flex items-center gap-1.5 font-bold text-[var(--on-dark-2)]">
+      <div className={`${BAR_BOX} lt-stack justify-between border-[var(--gold)]/50 bg-black/40 px-3 py-1.5 text-xs backdrop-blur`}>
+        <span className="lt-grow inline-flex items-center gap-1.5 font-bold text-[var(--on-dark-2)]">
           <span className="h-1.5 w-1.5 rounded-full bg-[var(--volt)]" aria-hidden />おためしモード
         </span>
         <Link href="/welcome" className="font-black text-[var(--volt)] underline underline-offset-4">{k("おうちの方：とうろく / ログイン", "おうちの かた：とうろく / ログイン")}</Link>

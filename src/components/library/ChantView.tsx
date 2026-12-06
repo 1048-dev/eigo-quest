@@ -58,7 +58,7 @@ export function ChantView({ chant, state, initial }: { chant: Chant; state: Libr
         <p className="text-sm text-[var(--ink-2)]">{chant.titleJa}・{chant.focusJa}</p>
       </header>
 
-      <div className="card grid grid-cols-2 gap-2 p-3">
+      <div className="lt-col-grid card grid grid-cols-2 gap-2 p-3">
         {reader.playing ? (
           <button className="btn btn-berry col-span-2 whitespace-nowrap" onClick={() => { reader.stop(); setMode(null); }}>⏸ とめる</button>
         ) : (
@@ -67,8 +67,8 @@ export function ChantView({ chant, state, initial }: { chant: Chant; state: Libr
             <button className="btn btn-primary whitespace-nowrap" onClick={() => void start("echo")}>🗣️ まねっこ</button>
           </>
         )}
-        <button className="btn btn-ghost whitespace-nowrap px-2 text-sm" onClick={() => { reader.stop(); setSlow((s) => !s); }} aria-pressed={slow}>{slow ? "🐢 ゆっくり" : "🐇 ふつう"}</button>
-        <button className="btn btn-ghost whitespace-nowrap px-2 text-sm" onClick={() => setShowJa((v) => !v)} aria-pressed={showJa}>{showJa ? "あ やくを かくす" : "あ やくを みる"}</button>
+        <button className="btn btn-ghost px-2 text-sm leading-tight" onClick={() => { reader.stop(); setSlow((s) => !s); }} aria-pressed={slow}>{slow ? "🐢 ゆっくり" : "🐇 ふつう"}</button>
+        <button className="btn btn-ghost px-2 text-sm leading-tight" onClick={() => setShowJa((v) => !v)} aria-pressed={showJa}>{showJa ? "あ やくを かくす" : "あ やくを みる"}</button>
       </div>
 
       {mode === "echo" && (

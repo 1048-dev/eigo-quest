@@ -100,7 +100,7 @@ export default function LibraryPage() {
         </Link>
       )}
 
-      <div className="grid grid-cols-3 gap-2" role="tablist">
+      <div className="lt-col-grid grid grid-cols-3 gap-2" role="tablist">
         {TABS.map((t) => (
           <button key={t.id} role="tab" aria-selected={tab === t.id} onClick={() => setTab(t.id)}
             className={`btn px-1 py-2 text-sm ${tab === t.id ? "btn-coin" : "btn-ghost"}`}>{t.label}</button>

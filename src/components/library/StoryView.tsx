@@ -80,12 +80,12 @@ export function StoryView({ story, state, initial }: { story: Story; state: Libr
 
       {phase === "read" && (
         <>
-          <div className="card sticky top-2 z-10 grid grid-cols-2 gap-2 p-3">
+          <div className="lt-col-grid card sticky top-2 z-10 grid grid-cols-2 gap-2 p-3">
             {reader.playing
               ? <button className="btn btn-berry col-span-2 whitespace-nowrap" onClick={reader.stop}>⏸ とめる</button>
               : <button className="btn btn-coin col-span-2 whitespace-nowrap" onClick={() => void reader.play(0)}>▶ よみきかせ</button>}
-            <button className="btn btn-ghost whitespace-nowrap px-2 text-sm" onClick={() => { reader.stop(); setSlow((s) => !s); }} aria-pressed={slow}>{slow ? "🐢 ゆっくり" : "🐇 ふつう"}</button>
-            <button className="btn btn-ghost whitespace-nowrap px-2 text-sm" onClick={() => setShowJa(!ja)} aria-pressed={ja}>{ja ? "あ やくを かくす" : "あ やくを みる"}</button>
+            <button className="btn btn-ghost px-2 text-sm leading-tight" onClick={() => { reader.stop(); setSlow((s) => !s); }} aria-pressed={slow}>{slow ? "🐢 ゆっくり" : "🐇 ふつう"}</button>
+            <button className="btn btn-ghost px-2 text-sm leading-tight" onClick={() => setShowJa(!ja)} aria-pressed={ja}>{ja ? "あ やくを かくす" : "あ やくを みる"}</button>
           </div>
           <p className="text-center text-xs font-bold text-[var(--on-dark-2)]">ぶんを タップすると その ぶんを、ことばを タップすると その ことばを よむよ</p>
 
