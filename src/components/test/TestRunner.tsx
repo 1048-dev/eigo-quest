@@ -11,6 +11,7 @@ import { Portrait } from "@/components/characters/CharacterArt";
 import { MonsterFigure } from "@/components/characters/MonsterArt";
 import { StandingFigure } from "@/components/characters/StandingArt";
 import { apiPost, isUnreachable } from "@/lib/api/client";
+import { OnlineRetry } from "@/components/common/OnlineRetry";
 import { loadOfflineTestStart, loadOfflineTestSubmit, prefetchOfflineTest } from "@/lib/offline/tests";
 import { recordLocalTestPass } from "@/lib/offline/localProgress";
 import { recordTrialTest } from "@/lib/offline/trialLog";
@@ -64,14 +65,24 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
   const preset = !!initial;
   useEffect(() => { if (!preset) start(); }, [start, preset]);
 
-  const submit = useCallback((next: { questionId: string; value: string; responseMs: number }[]) => {
+  const submit = useCallback((next: { questionId: string; value: string; responseMs: number }[], opts: { localOnly?: boolean } = {}) => {
     if (!session) return;
     setSubmitting(true);
     setSubmitFailed(false);
-    apiPost(`/api/tests/${encodeURIComponent(assessmentId)}/submit`, TestSubmitResponseSchema, { seed: session.seed, arenaMode, reviewAlertId, answers: next })
-      .then(async (res) => {
-        // 届かないときはブラウザで採点（記録はされない）
-        const r = isUnreachable(res) ? { ...res, ok: true, data: await loadOfflineTestSubmit(assessmentId, { seed: session.seed, arenaMode: mode, answers: next }) } : res;
+    const local = async () => ({ ok: true, error: null as string | null, data: await loadOfflineTestSubmit(assessmentId, { seed: session.seed, arenaMode: mode, answers: next }) });
+    (async () => {
+      // 「きろくしないで さいてんだけ」: サーバーに おくらず ブラウザで 採点
+      if (opts.localOnly) return local();
+      const res = await apiPost(`/api/tests/${encodeURIComponent(assessmentId)}/submit`, TestSubmitResponseSchema, { seed: session.seed, arenaMode, reviewAlertId, answers: next });
+      if (!isUnreachable(res)) return res;
+      // FINAL 10: サーバーに つながって はじめた テストで、さいごに 電波が きれた → きろくを のこす ために「もういちど さいてん」
+      // （まえは ブラウザで 採点して「きろくは のこらない」に なり、ログインした 子の ごうかく〈ボス など〉が きえて いた）
+      if (!session.offline) return null;
+      // おためしモード（はじめから サーバーなし）: ブラウザで 採点（記録はされない）
+      return local();
+    })()
+      .then((r) => {
+        if (!r) { setSubmitFailed(true); return; }
         if (r.data.offline) {
           setOffline(true);
           // おためしモードで 合格 → この ブラウザの マップに だけ 反映（アリーナ・お宝は マップに 出ないので のぞく）
@@ -106,11 +117,17 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
 
   if (submitFailed) {
     return (
-      <div className="card rpg-rivets p-6 text-center">
+      <div className="card rpg-rivets p-6 text-center" data-testid="test-submit-failed">
+        <OnlineRetry onOnline={() => submit(answers)} />
         <div className="flex justify-center" aria-hidden><StandingFigure id="birimo" mood="worried" height={100} /></div>
         <h2 className="font-title mt-2 text-xl text-[var(--gold-dark)]">でんぱが とどかないみたい</h2>
         <p className="mt-2 text-[var(--ink-2)]">こたえは ぜんぶ のこっているよ。つながったら「もういちど さいてん」を おしてね。</p>
         <button className="btn btn-coin mt-4 w-full" onClick={() => submit(answers)}>もういちど さいてん</button>
+        {!session.offline && (
+          <button className="mt-3 text-sm font-bold text-[var(--ink-2)] underline underline-offset-4" onClick={() => submit(answers, { localOnly: true })}>
+            きろくしないで さいてんだけ する
+          </button>
+        )}
         <Link className="btn btn-primary mt-3 block" href="/map">マップへ</Link>
       </div>
     );

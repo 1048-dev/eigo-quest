@@ -262,14 +262,17 @@ function CtrlBtn({ onClick, label, icon, active, disabled, testId }: { onClick: 
 
 function Timeline({ tl, state, rate, onJump }: { tl: TeacherTimeline; state: PlayerState; rate: number; onJump: (i: number) => void }) {
   return (
-    <div className="flex h-3 w-full gap-[2px]" role="group" aria-label="じゅぎょうの すすみぐあい">
+    // FINAL 10: おせる 高さを 24px に（見た目の バーは 12px の まま。こどもの 指でも ねらいやすく・WCAG 2.5.8）
+    <div className="flex h-6 w-full gap-[2px]" role="group" aria-label="じゅぎょうの すすみぐあい">
       {tl.segments.map((s) => {
         const d = segmentDurationMs(s, rate);
         const fill = s.index < state.index || state.phase === "done" ? 1 : s.index === state.index && state.phase !== "ready" ? Math.min(1, state.segElapsed / d) : 0;
         return (
           <button key={s.index} type="button" onClick={() => onJump(s.index)} aria-label={`${s.index + 1}: ${KIND_LABEL_JA[s.kind]}`} title={KIND_LABEL_JA[s.kind]}
-            className={`relative h-full overflow-hidden rounded-sm bg-white/15 ${s.index === state.index && state.phase !== "ready" && state.phase !== "done" ? "outline outline-2 outline-[#ffe066]" : ""}`} style={{ flexGrow: d, flexBasis: 0 }}>
-            <span className="absolute inset-y-0 left-0" style={{ width: `${fill * 100}%`, background: KIND_COLOR[s.kind] }} />
+            className="relative flex h-full items-center" style={{ flexGrow: d, flexBasis: 0 }}>
+            <span className={`relative block h-3 w-full overflow-hidden rounded-sm bg-white/15 ${s.index === state.index && state.phase !== "ready" && state.phase !== "done" ? "outline outline-2 outline-[#ffe066]" : ""}`}>
+              <span className="absolute inset-y-0 left-0" style={{ width: `${fill * 100}%`, background: KIND_COLOR[s.kind] }} />
+            </span>
           </button>
         );
       })}

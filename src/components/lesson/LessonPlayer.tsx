@@ -14,6 +14,7 @@ import { ConversationStep } from "@/components/lesson/ConversationStep";
 import { StandingFigure } from "@/components/characters/StandingArt";
 import { HeroScene } from "@/components/scene/HeroScene";
 import { apiPost, isUnreachable, SAVE_TIMEOUT_MS } from "@/lib/api/client";
+import { OnlineRetry } from "@/components/common/OnlineRetry";
 import { offlineLessonComplete } from "@/lib/offline/lessonComplete";
 import { recordLocalLesson } from "@/lib/offline/localProgress";
 import { recordTrialLesson } from "@/lib/offline/trialLog";
@@ -39,6 +40,9 @@ export type LoadedLesson = LessonResponse & { lesson: NonNullable<LessonResponse
 /** initial: はじめの 状態（npm run check:render が とちゅう・おわりの 画面を サーバーで 描くため。ふだんは わたさない） */
 export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data: LoadedLesson; offline: boolean; initial?: { step?: number; result?: LessonCompleteResponse } }) {
   const [offline, setOffline] = useState(offlineAtStart);
+  // FINAL 10: さいごの きろくが 電波で おくれなかった（もういちど おくる ための 中身）
+  const [saveFailed, setSaveFailed] = useState<{ logs: AnswerLog[]; speedBest: number; conversationFinished: boolean } | null>(null);
+  const [saving, setSaving] = useState(false);
   const [step, setStep] = useState(initial?.step ?? 0);
   const [logs, setLogs] = useState<AnswerLog[]>([]);
   const [quizScore, setQuizScore] = useState(0);
@@ -78,21 +82,46 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
   }, [lesson.lessonNo, step, stepKind, offline, result]);
   const next = (more: AnswerLog[] = []) => { setLogs((l) => [...l, ...more]); setStep((s) => s + 1); };
 
-  const finish = async (more: AnswerLog[], speedBest: number, conversationFinished = false) => {
-    const all = [...logs, ...more];
+  const finish = async (more: AnswerLog[], speedBest: number, conversationFinished = false, opts: { prevLogs?: AnswerLog[]; localOnly?: boolean } = {}) => {
+    const all = [...(opts.prevLogs ?? logs), ...more];
     setLogs(all);
-    const r = await apiPost(`/api/lessons/${lesson.lessonNo}/complete`, LessonCompleteResponseSchema, { quizScore, speedListeningBest: speedBest, logs: all, conversationFinished }, { timeoutMs: SAVE_TIMEOUT_MS });
+    setSaving(true);
+    // 「きろくしないで おわる」: サーバーに おくらない
+    const r = opts.localOnly ? null : await apiPost(`/api/lessons/${lesson.lessonNo}/complete`, LessonCompleteResponseSchema, { quizScore, speedListeningBest: speedBest, logs: all, conversationFinished }, { timeoutMs: SAVE_TIMEOUT_MS });
+    setSaving(false);
     // おためしモード: この ブラウザに だけ クリアを おぼえておく（マップに ✓ と「きょうのまとめ」が 出る）
     // おためしの きろく（あとで 保護者が登録したら 子どもに ひきつげる）: オフラインのときだけ ブラウザに のこす。
     // サーバーに つながるときは この端末の おためし学習者（DB）に きろくされる（run5）
     const trialRecord = (coins: number) => recordTrialLesson(lesson.lessonNo, { coins, logs: all });
-    if (isUnreachable(r)) {
+    if (!r || isUnreachable(r)) {
+      // FINAL 10: サーバーに つながって はじめた レッスンで、さいごに 電波が きれた → すぐに「きろくは のこらない」に せず、
+      // 「もういちど おくる」（電波が もどったら 自動でも）。2回 おくっても サーバーは「クリアずみ」として あつかう
+      if (r && !offline) { setSaveFailed({ logs: all, speedBest, conversationFinished }); return; }
+      setSaveFailed(null);
       const off = offlineLessonComplete(lesson.lessonNo, { conversationFinished });
       setOffline(true); recordLocalLesson(lesson.lessonNo); trialRecord(off.reward.total); setResult(off); return;
     }
+    setSaveFailed(null);
     if (r.data.offline) { setOffline(true); if (r.ok && r.data.ok) { recordLocalLesson(lesson.lessonNo); trialRecord(r.data.reward.total); } }
     setResult(r.ok ? r.data : { ...r.data, ok: false, reasonJa: r.data.reasonJa || r.error || "もういちど ためしてね。" });
   };
+
+  if (saveFailed) {
+    const retry = () => void finish([], saveFailed.speedBest, saveFailed.conversationFinished, { prevLogs: saveFailed.logs });
+    return (
+      <div className="card rpg-rivets p-6 text-center" data-testid="lesson-save-failed" aria-live="polite">
+        <OnlineRetry onOnline={retry} />
+        <div className="flex justify-center" aria-hidden><StandingFigure id="birimo" mood="worried" height={100} /></div>
+        <h2 className="font-title mt-2 text-xl text-[var(--gold-dark)]">{saving ? "きろくを おくっているよ…" : "でんぱが とどかないみたい"}</h2>
+        <p className="mt-2 text-[var(--ink-2)]">Lesson {lesson.lessonNo} は さいごまで できたよ！ つながったら「もういちど おくる」を おしてね。</p>
+        <button className="btn btn-coin mt-4 w-full" disabled={saving} onClick={retry}>もういちど おくる</button>
+        <button className="mt-3 text-sm font-bold text-[var(--ink-2)] underline underline-offset-4" disabled={saving}
+          onClick={() => void finish([], saveFailed.speedBest, saveFailed.conversationFinished, { prevLogs: saveFailed.logs, localOnly: true })}>
+          きろくしないで おわる
+        </button>
+      </div>
+    );
+  }
 
   if (result) {
     const isLast = lesson.lessonNo >= TOTAL_LESSONS;

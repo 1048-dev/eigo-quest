@@ -727,8 +727,54 @@ async function errorTextOf(page: Page): Promise<string | null> {
   return null;
 }
 
+/**
+ * FINAL 10: サーバー（DB）に つながって はじめた レッスン・テストで、さいごの きろくの 通信だけ きれた
+ * → 「でんぱが とどかないみたい」＋「もういちど おくる／さいてん」→ 電波が もどって おすと DB に のこる（まえは「きろくは のこらない」に なって いた）
+ */
+async function networkDropLane(browser: Browser) {
+  const S = "offline";
+  const t = await newTab(browser, { viewport: PHONE, offlineOk: () => true });
+  try {
+    await flow(S, "電波が きれた: レッスン2 の きろくを もういちど おくる", t.page, async () => {
+      const u = await startTrial(t);
+      await seedProgress(u.id, 1, 1);
+      await t.page.route("**/api/lessons/2/complete", (r) => r.abort("internetdisconnected"));
+      await t.page.goto(`${BASE}/lesson/2`, { waitUntil: "domcontentloaded" });
+      const r = await playLesson(t.page, 2, kindsOf(2));
+      await check(S, "電波が きれた: レッスンの さいごに「でんぱが とどかないみたい」", r.resultTitle === "でんぱが とどかないみたい" && (await t.page.getByTestId("lesson-save-failed").count()) === 1, r.resultTitle, t.page);
+      const before = await db.lessonProgress.findUnique({ where: { userId_lessonNo: { userId: u.id, lessonNo: 2 } } });
+      await t.page.unroute("**/api/lessons/2/complete");
+      await t.page.getByRole("button", { name: "もういちど おくる" }).click();
+      await t.page.getByRole("heading", { name: "Lesson 2 クリア！" }).waitFor({ timeout: 45_000 });
+      const lp = await db.lessonProgress.findUnique({ where: { userId_lessonNo: { userId: u.id, lessonNo: 2 } } });
+      const offlineNote = await t.page.getByText("こんかいの きろくと コインは のこらないよ").count();
+      await check(S, "電波が もどって「もういちど おくる」→ DB に 完了・「のこらない」は 出ない", before?.status !== "COMPLETED" && lp?.status === "COMPLETED" && offlineNote === 0, { before: before?.status, after: lp?.status, offlineNote }, t.page);
+    });
+    await flow(S, "電波が きれた: まとめテスト mini-1-5 を もういちど さいてん", t.page, async () => {
+      const u = await startTrial(t);
+      await seedProgress(u.id, 1, 5, "2026-01-01", ["mini-1-5"]);
+      await t.page.route("**/api/tests/mini-1-5/submit", (r) => r.abort("internetdisconnected"));
+      await t.page.goto(`${BASE}/test/mini-1-5`, { waitUntil: "domcontentloaded" });
+      const counter = t.page.getByText(/^\d+ \/ \d+$/).first();
+      await counter.waitFor({ timeout: 45_000 });
+      const total = Number(/\/ (\d+)/.exec((await counter.textContent()) ?? "")?.[1] ?? 0);
+      for (let i = 0; i < total; i++) await answerQuestion(t.page);
+      await t.page.getByTestId("test-submit-failed").waitFor({ timeout: 45_000 });
+      await check(S, "電波が きれた: テストの さいごに「もういちど さいてん」（ブラウザだけで 採点しない）", (await t.page.getByRole("button", { name: "もういちど さいてん" }).count()) === 1, null, t.page);
+      await t.page.unroute("**/api/tests/mini-1-5/submit");
+      await t.page.getByRole("button", { name: "もういちど さいてん" }).click();
+      await t.page.getByRole("heading", { name: "ごうかく！" }).waitFor({ timeout: 45_000 });
+      const pass = await db.testAttempt.findFirst({ where: { userId: u.id, assessmentId: "mini-1-5", passed: true } });
+      await check(S, "電波が もどって「もういちど さいてん」→ DB に ごうかく", !!pass, pass?.id ?? null, t.page);
+    });
+  } finally {
+    await t.ctx.close().catch(() => undefined);
+  }
+}
+
 async function offlineLane(browser: Browser) {
   const S = "offline";
+  await networkDropLane(browser);
   const port = await freePort(Number(argOf("port", "3600")) + 50);
   const base = `http://localhost:${port}`;
   const env = { ...checkServerEnv(null, port, path.join(WORK, "offline")), E2E: "1", CRON_SECRET };

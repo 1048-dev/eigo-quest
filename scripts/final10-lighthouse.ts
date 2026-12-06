@@ -8,7 +8,7 @@
  * Chrome は Playwright の chromium を つかう。DB が あれば 保護者で ログインした cookie で /parent も はかる。
  * 結果: <out>/lighthouse.md（表）と .tmp/final10-lh/lh-<name>.json（くわしい 結果・git には 入れない）。
  */
-import { spawnSync } from "node:child_process";
+import { spawn } from "node:child_process";
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { chromium } from "playwright";
@@ -16,7 +16,7 @@ import { argOf, ensureServer } from "./lib/checkServer";
 
 const OUT = path.resolve(argOf("out", path.join("docs", "final", "perf"))!);
 const JSON_DIR = path.resolve(".tmp", "final10-lh");
-const RUNS =Number(argOf("runs", "1"));
+const RUNS = Number(argOf("runs", "1"));
 const LH = path.resolve(".tmp", "lh", "node_modules", "lighthouse", "cli", "index.js");
 Object.assign(process.env, { SITE_ACCESS_PASSWORD: "", BILLING_ENABLED: "" });
 
@@ -35,6 +35,11 @@ export const LH_PAGES: { name: string; url: string; auth?: boolean }[] = [
 
 interface Row { name: string; url: string; perf: number; a11y: number; bp: number; fcp: number; lcp: number; tbt: number; cls: number; si: number; bytes: number; issues: string[] }
 
+/**
+ * 注意: 手元の Lighthouse では JS・CSS・HTML が 圧縮されない 大きさで 数えられる（next start と Lighthouse の Chrome の くみあわせ。
+ * br で 圧縮する 中継を おいても かわらなかった）。本番の Vercel は br で くばる ので、転送量・FCP は 本番より わるく 出る。
+ * 前後の くらべに つかう。
+ */
 const median = (xs: number[]) => [...xs].sort((a, b) => a - b)[Math.floor(xs.length / 2)];
 
 async function parentCookie(base: string): Promise<string | null> {
@@ -67,13 +72,20 @@ async function parentCookie(base: string): Promise<string | null> {
   }
 }
 
-function runLighthouse(url: string, jsonPath: string, cookie: string | null): Record<string, unknown> | null {
+async function runLighthouse(url: string, jsonPath: string, cookie: string | null): Promise<Record<string, unknown> | null> {
   const args = [LH, url, "--quiet", "--output=json", `--output-path=${jsonPath}`, "--form-factor=mobile",
     "--only-categories=performance,accessibility,best-practices", "--locale=ja",
     "--chrome-flags=--headless=new --no-sandbox --lang=ja-JP"];
   if (cookie) args.push(`--extra-headers=${JSON.stringify({ Cookie: cookie })}`);
-  const r = spawnSync(process.execPath, args, { encoding: "utf8", timeout: 240_000, env: { ...process.env, CHROME_PATH: chromium.executablePath() } });
-  if (!existsSync(jsonPath)) { console.warn(`  ✖ lighthouse: ${(r.stderr ?? "").slice(-500)}`); return null; }
+  // spawnSync は だめ（この プロセスの 中継〈proxy〉が 止まって しまう）
+  const stderr = await new Promise<string>((ok) => {
+    const p = spawn(process.execPath, args, { env: { ...process.env, CHROME_PATH: chromium.executablePath() } });
+    let err = "";
+    p.stderr.on("data", (b: Buffer) => { err += b.toString("utf8"); });
+    const timer = setTimeout(() => p.kill(), 240_000);
+    p.on("close", () => { clearTimeout(timer); ok(err); });
+  });
+  if (!existsSync(jsonPath)) { console.warn(`  ✖ lighthouse: ${stderr.slice(-500)}`); return null; }
   return JSON.parse(readFileSync(jsonPath, "utf8")) as Record<string, unknown>;
 }
 
@@ -86,9 +98,10 @@ function toRow(name: string, url: string, lhr: any): Row {
     .map((x) => `${x.id}${x.displayValue ? `（${x.displayValue}）` : ""}`);
   return {
     name, url, perf: score("performance"), a11y: score("accessibility"), bp: score("best-practices"),
-    fcp: a["first-contentful-paint"].numericValue, lcp: a["largest-contentful-paint"].numericValue,
-    tbt: a["total-blocking-time"].numericValue, cls: a["cumulative-layout-shift"].numericValue,
-    si: a["speed-index"].numericValue, bytes: a["total-byte-weight"].numericValue, issues,
+    // はかれなかった 値（Lighthouse の エラー）は NaN
+    fcp: a["first-contentful-paint"]?.numericValue ?? NaN, lcp: a["largest-contentful-paint"]?.numericValue ?? NaN,
+    tbt: a["total-blocking-time"]?.numericValue ?? NaN, cls: a["cumulative-layout-shift"]?.numericValue ?? NaN,
+    si: a["speed-index"]?.numericValue ?? NaN, bytes: a["total-byte-weight"]?.numericValue ?? NaN, issues,
   };
 }
 
@@ -98,16 +111,21 @@ async function main() {
   mkdirSync(JSON_DIR, { recursive: true });
   const server = await ensureServer(3730, "final10-lh");
   const rows: Row[] = [];
+  const base = server.base;
   try {
-    const cookie = server.db ? await parentCookie(server.base) : null;
-    for (const p of LH_PAGES) {
+    const cookie = server.db ? await parentCookie(base) : null;
+    const only = argOf("only")?.split(",");
+    for (const p of LH_PAGES.filter((x) => !only || only.includes(x.name))) {
       if (p.auth && !cookie) continue;
       const runs: Row[] = [];
       for (let i = 0; i < RUNS; i++) {
         const json = path.join(JSON_DIR, `lh-${p.name}.json`);
         rmSync(json, { force: true });
-        const lhr = runLighthouse(server.base + p.url, json, p.auth ? cookie : null);
-        if (lhr) runs.push(toRow(p.name, p.url, lhr));
+        let lhr = await runLighthouse(base + p.url, json, p.auth ? cookie : null);
+        // NO_NAVSTART などの Lighthouse の 失敗は 1回 やりなおす
+        if (lhr?.runtimeError) { rmSync(json, { force: true }); lhr = await runLighthouse(base + p.url, json, p.auth ? cookie : null); }
+        if (lhr && !lhr.runtimeError) runs.push(toRow(p.name, p.url, lhr));
+        else console.warn(`  ✖ ${p.name}: ${JSON.stringify(lhr?.runtimeError ?? "結果なし").slice(0, 200)}`);
       }
       if (!runs.length) continue;
       const pick = runs.find((r) => r.perf === median(runs.map((x) => x.perf)))!;
@@ -122,7 +140,7 @@ async function main() {
     "# FINAL 10: Lighthouse（モバイル・低速の スマホの シミュレーション）",
     "",
     `- ${new Date().toISOString().slice(0, 16)}・Lighthouse 13.7.0・form-factor mobile（CPU 4倍 低速・低速 4G の シミュレーション）・next start（本番ビルド）・${RUNS}回の 中央値`,
-    "- 手元の PC で はかった ので 絶対の 数より 前後の くらべに つかう。",
+    "- 手元の PC で はかった ので 絶対の 数より 前後の くらべに つかう。手元では JS・CSS・HTML が 圧縮されない 大きさで 数えられる（本番の Vercel は br で 圧縮）→ 転送・FCP は 本番より わるく 出る。",
     "",
     "| ページ | 性能 | a11y | ベストプラクティス | FCP | LCP | TBT | CLS | 転送 |",
     "|---|---|---|---|---|---|---|---|---|",
