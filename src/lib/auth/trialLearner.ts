@@ -9,7 +9,8 @@
  *    （ランキングなどで User.id が見えても なりすませない・DB が もれても cookie は つくれない）。
  *  - lastActiveAt を ときどき（1時間に1回まで）更新する。60日 つかわれなかったら scripts/cleanup-trial.ts が消す。
  */
-import { cookies } from "next/headers";
+import { cookies, headers } from "next/headers";
+import { clientIpFromHeaders, trialCreateLimiter } from "./rateLimit";
 import { prisma } from "@/lib/db";
 import { cookieSecure } from "@/lib/cookieSecure";
 import { hashToken, isWellFormedToken, newToken } from "./session";
@@ -102,6 +103,13 @@ export async function getOrCreateTrialLearner(now = new Date()): Promise<TrialLe
     // ときどき cookie の期限も のばす（lastActiveAt を書いたときだけ）
     if (now.getTime() - (found.lastActiveAt?.getTime() ?? 0) >= TRIAL_TOUCH_INTERVAL_MS && token) await writeTrialToken(token, now);
     return found;
+  }
+  // FINAL 8 セキュリティ: 同じ IP から 1時間に 30人まで（スクリプトで DB を ふやされない）。こえたら つくらない（null）
+  try {
+    const ip = clientIpFromHeaders(await headers());
+    if (ip !== "unknown" && !(await trialCreateLimiter.hit(ip)).ok) return null;
+  } catch {
+    /* リクエストの そと（テスト・スクリプト）では かぞえない */
   }
   const next = newToken();
   if (!(await writeTrialToken(next, now))) return null;

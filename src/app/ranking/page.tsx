@@ -38,10 +38,10 @@ export default function RankingPage() {
       <div className="flex gap-2"><Tab on={metric === "coins"} onClick={() => setMetric("coins")}>こんしゅうのコイン</Tab><Tab on={metric === "streak"} onClick={() => setMetric("streak")}>{k("れんぞく日数", "れんぞく にっすう")}</Tab></div>
       <ol className="card rpg-rivets divide-y-2 divide-dashed divide-[var(--parchment-edge)]">
         {rows.map((r, i) => (
-          <li key={r.userId} className="flex items-center gap-3 p-3">
+          <li key={r.userId} className={`flex items-center gap-3 p-3 ${r.isMe ? "bg-[var(--surface)]" : ""}`}>
             <span className="w-8 text-center text-xl font-black">{r.rank <= 3 ? ["🥇", "🥈", "🥉"][r.rank - 1] : r.rank}</span>
             <Portrait id={AVATARS[i % AVATARS.length]} size={36} />
-            <span className="flex-1 font-bold">{r.nickname}</span>
+            <span className="flex-1 font-bold">{r.nickname}{r.isMe && <span className="ml-1 text-sm text-[var(--ink-2)]">（{k("自分", "じぶん")}）</span>}</span>
             <span className="font-black tabular-nums">{metric === "coins" ? `🪙 ${r.value}` : `🔥 ${r.value}${k("日", "にち")}`}</span>
           </li>
         ))}

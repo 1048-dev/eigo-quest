@@ -1,6 +1,7 @@
 import { currentUserId } from "@/lib/auth";
 import { isDbUp } from "@/lib/db";
 import { converse } from "@/lib/conversation/aiConversation";
+import { aiAllowed } from "@/lib/conversation/aiBudget";
 import { scriptedReply } from "@/lib/conversation/engine";
 import { jsonError, jsonOk, readJsonBody, withApi } from "@/lib/api/server";
 import { LibraryTalkRequestSchema, type ConversationResponse } from "@/lib/api/contracts";
@@ -31,8 +32,8 @@ export const POST = withApi("library-talk", async (req) => {
       verified = true;
     }
   } catch (e) {
-    console.error("[api:library-talk] could not check unlock; using scripted reply", e);
+    console.error(`[api:library-talk] could not check unlock; using scripted reply (${(e as Error)?.name ?? "Error"})`);
   }
-  const r = verified ? await converse(args).catch(() => scriptedReply(args)) : scriptedReply(args);
+  const r = verified && (await aiAllowed(req)) ? await converse(args).catch(() => scriptedReply(args)) : scriptedReply(args);
   return jsonOk({ success: true, ...r, suggestionsJa: r.suggestionsJa ?? [] } satisfies ConversationResponse);
 });

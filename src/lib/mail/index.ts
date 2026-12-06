@@ -141,7 +141,14 @@ export async function sendMail(m: MailMessage, opts: { env?: Env; fetchImpl?: Fe
   const cfg = mailConfig(opts.env);
   if (cfg.provider === "resend") return sendResend(cfg, m, opts.fetchImpl ?? fetch);
   if (cfg.provider === "smtp") return sendSmtp(cfg, m);
+  // FINAL 8 セキュリティ: 本番（NODE_ENV=production）では、MAIL_PROVIDER=outbox と はっきり 書いた とき（手元の 確認スクリプト）
+  // 以外は ファイルに 書かない（再設定リンクの トークンを サーバーの ディスクに のこさない）。送らずに MailError
+  const env = opts.env ?? process.env;
+  const explicitOutbox = env.MAIL_PROVIDER?.trim().toLowerCase() === "outbox";
+  if (env.NODE_ENV === "production" && (!explicitOutbox || env.VERCEL)) {
+    console.warn(`[mail] メールの 送り方が 設定されて いないため 送りません（${cfg.fallbackReason ?? "no provider"}。MAIL_PROVIDER=resend などを 設定。docs/final/EMAIL-LINE.md）`);
+    throw new MailError("outbox", "not configured in production");
+  }
   if (cfg.fallbackReason) console.warn(`[mail] ${cfg.fallbackReason} → outbox に書きます（メールは届きません）`);
-  else if (process.env.NODE_ENV === "production") console.warn("[mail] 送り方が outbox のため ファイルに書きます（メールは届きません。本番では MAIL_PROVIDER=resend か smtp を設定してください）");
   return writeOutbox(cfg, m, opts.now ?? new Date());
 }

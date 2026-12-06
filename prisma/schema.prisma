@@ -159,6 +159,25 @@ model StripeEvent {
   @@index([processedAt])
 }
 
+/// FINAL 8: エラーの きろく（運営の /admin で 見る）。同じ エラー（fingerprint）は 1日 1行に まとめて 回数を 数える。
+/// 個人情報は 入れない（メール・トークン・こどもの こたえ・名前・IP は 保存しない。Prisma の エラーは 文を のこさず コードだけ）。30日で 消す。
+model ErrorEvent {
+  id          String   @id @default(cuid())
+  fingerprint String /// sha256(source|scope|name|code|message) の 先頭 24文字
+  day         String /// 日本時間の 日付 YYYY-MM-DD
+  source      String /// "server" | "client"
+  scope       String /// 例: "api:conversation"・"client:/lesson/[n]"
+  name        String
+  code        String?
+  message     String? /// 個人情報を ふせいだ 300 文字まで
+  count       Int      @default(1)
+  firstAt     DateTime @default(now())
+  lastAt      DateTime @default(now())
+
+  @@unique([fingerprint, day])
+  @@index([lastAt])
+}
+
 /// 学習者（子ども）。1保護者に複数の子ども。
 model User {
   id               String    @id @default(cuid())

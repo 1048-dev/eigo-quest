@@ -5,6 +5,7 @@ import { jsonError, jsonOk, readJsonBody, withApi } from "@/lib/api/server";
 import { LibraryRewardRequestSchema, type LibraryRewardResponse } from "@/lib/api/contracts";
 import { metaOf } from "@/lib/library/catalog";
 import type { LibraryActivity } from "@/lib/library/rules";
+import { logServerError } from "@/lib/ops/errorLog";
 
 /**
  * POST /api/library/reward — としょかんで おはなしを よめた（クイズ 2問以上 正解）・チャンツを さいごまで・フリートークを 3回以上。
@@ -39,7 +40,7 @@ export const POST = withApi("library-reward", async (req) => {
         return jsonError("その おはなしは みつからないよ。", 404);
     }
   } catch (e) {
-    console.error("[api:library-reward] DB unavailable", e);
+    logServerError("api:library-reward:db", e);
     res = { ok: true, coinsAwarded: 0, alreadyToday: false, completed: false, saved: false, messageJa: "よく がんばったね！（いまは コインを きろくできなかったよ）" };
   }
   return jsonOk(res);

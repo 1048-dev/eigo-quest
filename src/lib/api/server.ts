@@ -7,6 +7,7 @@
  */
 import { NextResponse } from "next/server";
 import { isDbUp, markDbDown } from "@/lib/db";
+import { logServerError } from "@/lib/ops/errorLog";
 
 export function jsonOk<T>(data: T, status = 200) {
   const body = data && typeof data === "object" && !Array.isArray(data) && !("success" in (data as object)) ? { success: true, ...(data as object) } : data;
@@ -36,7 +37,7 @@ async function offlineResponse<C>(name: string, fallback: Fallback<C>, req: Requ
     return NextResponse.json({ ...obj, success: true, offline: true }, { status: 200 });
   } catch (e) {
     // オフライン用データの組み立てまで失敗しても、空ではない JSON を返す
-    console.error(`[api:${name}] offline fallback failed`, e);
+    logServerError(`api:${name}:offline`, e); // FINAL 8: 名前・コードだけ（こどもの こたえを ログに 出さない）
     return NextResponse.json({ success: true, offline: true }, { status: 200 });
   }
 }
@@ -50,7 +51,7 @@ export function withOffline<C = unknown>(name: string, handler: Handler<C>, fall
       return await handler(req, ctx);
     } catch (e) {
       if (isDbConnectionError(e)) markDbDown();
-      console.error(`[api:${name}] falling back to offline data`, e);
+      logServerError(`api:${name}`, e);
       return offlineResponse(name, fallback, spare, ctx);
     }
   };
@@ -61,7 +62,7 @@ export function withApi<C = unknown>(name: string, handler: Handler<C>): Handler
     try {
       return await handler(req, ctx);
     } catch (e) {
-      console.error(`[api:${name}]`, e);
+      logServerError(`api:${name}`, e);
       return jsonError("もう いっかい ためしてね。", 500);
     }
   };

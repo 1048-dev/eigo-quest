@@ -2,6 +2,7 @@ import { z } from "zod";
 import { getItem } from "@/lib/curriculum";
 import { gradeWritten } from "@/lib/grading/aiGrader";
 import { jsonError, jsonOk, readJsonBody, withOffline } from "@/lib/api/server";
+import { aiAllowed } from "@/lib/conversation/aiBudget";
 import { gradeLocally } from "@/lib/grading/localGrader";
 import type { GradeResponse } from "@/lib/api/contracts";
 
@@ -13,7 +14,7 @@ export const POST = withOffline("grade", async (req) => {
   if (!parsed.success) return jsonError("こたえを読みとれなかったよ。", 400);
   const item = getItem(parsed.data.itemId);
   if (!item) return jsonError("問題が見つからないよ。", 404);
-  const r = await gradeWritten({ expected: item.text, answer: parsed.data.answer, strictness: parsed.data.strictness, itemId: item.id });
+  const r = await gradeWritten({ expected: item.text, answer: parsed.data.answer, strictness: parsed.data.strictness, itemId: item.id, allowAi: () => aiAllowed(req) });
   return jsonOk({ verdict: r.verdict, feedbackJa: r.feedbackJa } satisfies GradeResponse);
 }, async (req) => {
   // オフライン: ルール採点だけで判定する

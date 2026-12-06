@@ -191,6 +191,8 @@ export const loginEmailLimiter = new SharedRateLimiter("login-email", 20, 15 * M
 export const registerLimiter = new SharedRateLimiter("register", 10, 60 * MIN);
 /** 保護者PIN（4けた = 1万通り）: 同じ保護者で 15分に 5回まで（子どもが当てずっぽうで開けられないように） */
 export const pinLimiter = new SharedRateLimiter("pin", 5, 15 * MIN);
+/** FINAL 8 セキュリティ: PIN の 1日の 上限（15分に 5回 だけでは 1日 約480回 ためせる）。同じ 保護者で 24時間に 40回まで（正しい 入力も 数える。ふつうの 保護者は とどかない） */
+export const pinDayLimiter = new SharedRateLimiter("pin-day", 40, 24 * 60 * MIN);
 /** パスワードの再入力（暗証番号・パスワードの変更、退会）: 同じ保護者で 15分に 8回まで */
 export const reauthLimiter = new SharedRateLimiter("reauth", 8, 15 * MIN);
 /**
@@ -216,6 +218,18 @@ export const adminIpLimiter = new SharedRateLimiter("admin-ip", 5, 15 * MIN);
 export const parentReportLimiter = new SharedRateLimiter("parent-report", 20, 10 * MIN);
 /** FINAL 8: 申し込み画面・ポータルを ひらく（Stripe の API を よぶ）: 同じ 保護者で 10分に 10回まで */
 export const billingLimiter = new SharedRateLimiter("billing", 10, 10 * MIN);
+/**
+ * FINAL 8 セキュリティ: AI（Claude）を よぶ API（かいわ・としょかんの フリートーク・書く 問題の 採点・力だめしの 採点）。
+ *  - 同じ IP から 10分に 120回まで（1回の かいわは 10ターン くらい）
+ *  - サイト全体で 1日に AI_DAILY_LIMIT 回（空なら 3000）まで
+ * こえたら 台本の 返事・ルールの 採点に もどる（こどもには エラーを 見せない）。src/lib/conversation/aiBudget.ts
+ */
+export const aiIpLimiter = new SharedRateLimiter("ai-ip", 120, 10 * MIN);
+export const aiDailyLimiter = new SharedRateLimiter("ai-day", Math.max(1, Number(process.env.AI_DAILY_LIMIT) || 3000), 24 * 60 * MIN);
+/** FINAL 8 セキュリティ: アカウントなしの おためしの 子どもを 作る: 同じ IP から 1時間に 30人まで（DB が むげんに ふえない ように） */
+export const trialCreateLimiter = new SharedRateLimiter("trial-create", 30, 60 * MIN);
+/** FINAL 8: ブラウザの エラーの 知らせ（/api/client-error）: 同じ IP から 10分に 30件まで */
+export const clientErrorLimiter = new SharedRateLimiter("client-error", 30, 10 * MIN);
 
 /**
  * レート制限のキーにする IP。x-forwarded-for の先頭 → x-real-ip → "unknown"。
@@ -223,13 +237,22 @@ export const billingLimiter = new SharedRateLimiter("billing", 10, 10 * MIN);
  * 総当たり対策の本命はメールごと・保護者ごとの制限（上）。
  */
 export function clientIp(req: Request): string {
-  const fwd = req.headers.get("x-forwarded-for");
+  return clientIpFromHeaders(req.headers);
+}
+
+export function clientIpFromHeaders(h: Pick<Headers, "get">): string {
+  // FINAL 8: Vercel の 上では Vercel が つける ヘッダーを さきに つかう（送り手が 書きかえられない）
+  if (process.env.VERCEL) {
+    const v = h.get("x-vercel-forwarded-for")?.split(",")[0]?.trim() || h.get("x-real-ip")?.trim();
+    if (v) return v;
+  }
+  const fwd = h.get("x-forwarded-for");
   if (fwd) return fwd.split(",")[0]!.trim() || "unknown";
-  return req.headers.get("x-real-ip")?.trim() || "unknown";
+  return h.get("x-real-ip")?.trim() || "unknown";
 }
 
 /** テスト用: メモリの数とロックを消す（DB の分は消さない） */
 export function resetAllLimiters() {
-  for (const l of [loginLimiter, loginIpLimiter, loginEmailLimiter, registerLimiter, pinLimiter, reauthLimiter, forgotIpLimiter, forgotEmailLimiter, tokenIpLimiter, emailAddLimiter, englishReportLimiter, feedbackLimiter, siteGateLimiter, adminIpLimiter, parentReportLimiter, billingLimiter]) l.clearMemory();
+  for (const l of [loginLimiter, loginIpLimiter, loginEmailLimiter, registerLimiter, pinLimiter, reauthLimiter, forgotIpLimiter, forgotEmailLimiter, tokenIpLimiter, emailAddLimiter, englishReportLimiter, feedbackLimiter, siteGateLimiter, adminIpLimiter, parentReportLimiter, billingLimiter, pinDayLimiter, aiIpLimiter, aiDailyLimiter, trialCreateLimiter, clientErrorLimiter])l.clearMemory();
   memoryLocks.clear();
 }

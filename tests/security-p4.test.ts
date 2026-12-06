@@ -30,7 +30,10 @@ describe("画面の共通ヘッダー", () => {
       expect(h["content-security-policy"]).toContain("frame-ancestors 'none'");
       expect(h["x-content-type-options"]).toBe("nosniff");
       expect(h["referrer-policy"]).toBe("strict-origin-when-cross-origin");
-      expect(h["permissions-policy"]).toBe("microphone=(self)");
+      // FINAL 8: マイクは 自分の サイトだけ・カメラ・位置・支払いは ことわる。HSTS・COOP
+      expect(h["permissions-policy"]).toBe("microphone=(self), camera=(), geolocation=(), payment=()");
+      expect(h["strict-transport-security"]).toBe("max-age=63072000");
+      expect(h["cross-origin-opener-policy"]).toBe("same-origin");
     }
   });
 

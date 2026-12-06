@@ -147,7 +147,7 @@ export const RankingResponseSchema = z.object({
   ...META,
   scope: z.enum(["national", "friends"]).catch("national"),
   metric: z.enum(["coins", "streak"]).catch("coins"),
-  rows: safeArray(z.object({ rank: z.number(), userId: z.string(), nickname: str("???"), value: num(0) })),
+  rows: safeArray(z.object({ rank: z.number(), userId: z.string(), isMe: z.boolean().catch(false).default(false), nickname: str("???"), value: num(0) })),
 });
 export type RankingResponse = z.output<typeof RankingResponseSchema>;
 

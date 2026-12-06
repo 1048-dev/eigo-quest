@@ -4,6 +4,7 @@ import { recordRecapWatched } from "@/lib/services/recapService";
 import { isDbUp } from "@/lib/db";
 import { jsonError, jsonOk, withApi } from "@/lib/api/server";
 import type { RecapWatchedResponse } from "@/lib/api/contracts";
+import { logServerError } from "@/lib/ops/errorLog";
 
 /**
  * POST /api/recap/:n/watched — 「きょうのまとめ」を最後まで見た。
@@ -25,7 +26,7 @@ export const POST = withApi<{ params: Promise<{ lessonNo: string }> }>("recap-wa
         : { ok: true, coinsAwarded: 0, alreadyToday: false, saved: true, messageJa: "レッスンを クリアすると コインが もらえるよ。" };
   } catch (e) {
     // DB が動いていないなど。まとめは「おまけ」なので成功あつかいにする
-    console.error("[api:recap-watched] DB unavailable", e);
+    logServerError("api:recap-watched:db", e);
     body = { ok: true, coinsAwarded: 0, alreadyToday: false, saved: false, messageJa: "さいごまで みたね！ すごい！（いまは コインを きろくできなかったよ）" };
   }
   return jsonOk(body);

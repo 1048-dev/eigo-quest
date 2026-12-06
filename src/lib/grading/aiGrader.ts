@@ -10,6 +10,7 @@ import Anthropic from "@anthropic-ai/sdk";
 import { betaZodOutputFormat } from "@anthropic-ai/sdk/helpers/beta/zod";
 import * as z from "zod/v4";
 import { prisma } from "@/lib/db";
+import { aiAllowed } from "@/lib/conversation/aiBudget";
 import { gradeLocally, normalizeInput, type GradeResult, type Strictness } from "./localGrader";
 
 const MODEL = "claude-opus-5-5";
@@ -40,6 +41,8 @@ export interface WrittenGradeInput {
   answer: string;
   strictness: Strictness;
   itemId?: string;
+  /** FINAL 8: AI を よんで よいか（レート制限）。なければ サイト全体の 1日の 上限だけ */
+  allowAi?: () => Promise<boolean>;
 }
 
 export async function gradeWritten(input: WrittenGradeInput): Promise<GradeResult> {
@@ -54,6 +57,7 @@ export async function gradeWritten(input: WrittenGradeInput): Promise<GradeResul
 
   const cached = await prisma.aiGradingCache.findUnique({ where: { key } }).catch(() => null);
   if (cached) return { verdict: cached.verdict as GradeResult["verdict"], feedbackJa: cached.feedbackJa, certain: true, issues: local.issues, gradedBy: "cache" };
+  if (!(await (input.allowAi ?? (() => aiAllowed(null)))())) return local;
 
   try {
     const response = await getClient().beta.messages.parse(

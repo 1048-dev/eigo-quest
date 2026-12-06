@@ -11,6 +11,7 @@ import type { z } from "zod";
 import { isDbConnectionError, readJsonBody } from "@/lib/api/server";
 import { AuthError } from "./index";
 import { isSameOrigin, isStateChanging } from "./origin";
+import { logServerError } from "@/lib/ops/errorLog";
 
 export const DB_DOWN_MESSAGE_JA = "ただいまアカウント機能を利用できません。しばらくしてからもう一度お試しください（おためしモードはそのまま遊べます）。";
 export const SERVER_ERROR_MESSAGE_JA = "エラーが発生しました。時間をおいてもう一度お試しください。";
@@ -63,8 +64,7 @@ export function withAuthApi<C = unknown>(name: string, handler: Handler<C>, opts
         markDbDown();
         return offline();
       }
-      const err = e as { name?: string; code?: string } | null;
-      console.error(`[auth:${name}] ${err?.name ?? "Error"}${err?.code ? ` (${err.code})` : ""}`);
+      logServerError(`auth:${name}`, e); // FINAL 8: 名前・コード（文は 個人情報を ふせぐ）＋ /admin の エラー一覧
       return authFail(SERVER_ERROR_MESSAGE_JA, 500, "SERVER_ERROR");
     }
   };

@@ -31,7 +31,12 @@ const nextConfig: NextConfig = {
       {
         source: "/(.*)",
         headers: [
-          { key: "Permissions-Policy", value: "microphone=(self)" },
+          // FINAL 8 セキュリティ: つかわない 機能（カメラ・位置・支払いの API）は ことわる。HTTPS を 2年 おぼえさせる（独自ドメインでも）。
+          // ほかの タブ（window.opener）から さわらせない（決済・LINE は ページごと うつる ので 影響なし）
+          { key: "Permissions-Policy", value: "microphone=(self), camera=(), geolocation=(), payment=()" },
+          // includeSubDomains は つけない（独自ドメインの ほかの サブドメインに 影響させない）
+          { key: "Strict-Transport-Security", value: "max-age=63072000" },
+          { key: "Cross-Origin-Opener-Policy", value: "same-origin" },
           { key: "X-Content-Type-Options", value: "nosniff" },
           { key: "X-Frame-Options", value: "DENY" },
           { key: "Content-Security-Policy", value: "frame-ancestors 'none'" },

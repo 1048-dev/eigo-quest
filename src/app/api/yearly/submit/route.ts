@@ -7,6 +7,7 @@ import { localDate } from "@/lib/domain/dates";
 import { formatDayJa } from "@/lib/yearly/availability";
 import { loadYearlyTest } from "@/lib/yearly/catalog";
 import { buildResult, sanitizeAnswers } from "@/lib/yearly/scoring";
+import { logServerError } from "@/lib/ops/errorLog";
 
 /**
  * POST /api/yearly/submit — 力だめしを 出す。サーバーで 受けられるかを 確かめ、採点しなおして 保存する。
@@ -39,7 +40,7 @@ export const POST = withApi("yearly-submit", async (req) => {
           return jsonError("その 力だめしは みつからないよ。", 404);
       }
     } catch (e) {
-      console.error("[api:yearly-submit] DB unavailable; scoring without saving", e);
+      logServerError("api:yearly-submit:db", e);
     }
   }
   // DB なし: ルール採点だけ（保存しない）

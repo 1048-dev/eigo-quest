@@ -21,6 +21,7 @@ import { computeUserMastery } from "@/lib/services/progressService";
 import { dailyLimitFor, parseParentSettings, withDailyLimit } from "@/lib/services/dailyLimit";
 import { deleteDeliveriesForChildren } from "@/lib/services/monthlyDeliveryService";
 import { getChildYearly } from "@/lib/services/yearlyService";
+import { logServerError } from "@/lib/ops/errorLog";
 
 type Tx = Prisma.TransactionClient;
 
@@ -266,7 +267,7 @@ export async function getParentOverview(parentId: string, now = new Date()): Pro
     const [{ result, completedLessons }, yearly, attempts] = await Promise.all([
       computeUserMastery(c.id, now),
       // 力だめしは おまけの 表示。読めなくても ようすの 一覧は 出す
-      getChildYearly(c.id, now).catch((e) => { console.error("[parent-overview] yearly", e); return null; }),
+      getChildYearly(c.id, now).catch((e) => { logServerError("parent-overview:yearly", e); return null; }),
       // FINAL 7: この1週間と 前の 1週間の テスト（ふくしゅう・アリーナ・お宝 ふくむ）
       prisma.testAttempt.findMany({
         where: { userId: c.id, takenOn: { gte: shiftDay(today, -(WEEK_DAYS * 2 - 1)), lte: today } },

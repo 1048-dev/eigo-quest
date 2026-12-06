@@ -9,6 +9,7 @@ import Anthropic from "@anthropic-ai/sdk";
 import { betaZodOutputFormat } from "@anthropic-ai/sdk/helpers/beta/zod";
 import * as z from "zod/v4";
 import { redactPersonalInfo } from "@/lib/conversation/engine";
+import { aiAllowed } from "@/lib/conversation/aiBudget";
 import { YEARLY_RULES } from "@/lib/domain/config";
 import { BAND_TABLE, SPEAKING_MAX, WRITING_TEXT_MAX, ruleOpenScores, type OpenScores } from "./scoring";
 import type { YearlyAnswers, YearlyTest } from "./types";
@@ -81,6 +82,7 @@ export async function scoreOpenTasks(test: YearlyTest, answers: YearlyAnswers): 
   // なにも 話していない・書いていない ときは AI に きかない
   const anything = Object.values(answers.speaking).some((t) => t.trim()) || !!answers.writingText?.trim();
   if (!anything) return rule;
+  if (!(await aiAllowed(null))) return rule; // FINAL 8: サイト全体の 1日の AI の 上限
   try {
     const response = await getClient().beta.messages.parse(
       {

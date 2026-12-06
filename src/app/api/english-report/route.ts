@@ -4,6 +4,7 @@ import { isDbUp, markDbDown } from "@/lib/db";
 import { saveEnglishReport } from "@/lib/services/englishReportService";
 import { isDbConnectionError, jsonError, jsonOk, readJsonBody, withApi } from "@/lib/api/server";
 import { EnglishReportRequestSchema, type EnglishReportResponse } from "@/lib/api/contracts";
+import { logServerError } from "@/lib/ops/errorLog";
 
 /**
  * POST /api/english-report — 「この英語、へん？」（run9 Phase 1）。
@@ -26,7 +27,7 @@ export const POST = withApi("english-report", async (req) => {
     res = { ok: true, saved: true };
   } catch (e) {
     if (isDbConnectionError(e)) markDbDown();
-    console.error("[api:english-report] not saved", e);
+    logServerError("api:english-report:not-saved", e);
     res = { ok: true, saved: false };
   }
   return jsonOk(res);

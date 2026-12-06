@@ -1,6 +1,7 @@
 import { getLesson } from "@/lib/curriculum";
 import { converse } from "@/lib/conversation/aiConversation";
 import { GENERIC_CONVERSATION, conversationMaxTurns, scriptedReply } from "@/lib/conversation/engine";
+import { aiAllowed } from "@/lib/conversation/aiBudget";
 import { jsonOk, readJsonBody, withApi } from "@/lib/api/server";
 import { ConversationRequestSchema, type ConversationResponse } from "@/lib/api/contracts";
 
@@ -14,6 +15,7 @@ export const POST = withApi("conversation", async (req) => {
   const input = parsed.success ? parsed.data : ConversationRequestSchema.parse({});
   const conversation = getLesson(input.lessonNo)?.conversation ?? GENERIC_CONVERSATION;
   const args = { conversation, character: input.character, lessonNo: input.lessonNo, history: input.history, childText: input.childText, maxTurns: conversationMaxTurns(conversation) };
-  const r = await converse(args).catch(() => scriptedReply(args));
+  // FINAL 8: AI の 回数の 上限（IP・1日）を こえたら 台本の 返事
+  const r = (await aiAllowed(req)) ? await converse(args).catch(() => scriptedReply(args)) : scriptedReply(args);
   return jsonOk({ success: true, ...r, suggestionsJa: r.suggestionsJa ?? [] } satisfies ConversationResponse);
 });
