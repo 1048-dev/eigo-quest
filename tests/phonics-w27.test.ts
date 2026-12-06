@@ -136,7 +136,7 @@ describe("ワールド27の フォニックス問題", () => {
   it.skipIf(!hasW27)("for / since: 選択肢は きまった 順", () => {
     const a = q(791, "for ten years");
     expect(a.promptJa).toBe("＿＿ に 入る ことばは どれ？");
-    expect(a.display).toBe("I've lived here ＿＿ ten years.（10ねん まえから ずっと）");
+    expect(a.display).toBe("I've lived here ＿＿ ten years.（10ねんかん ずっと）");
     expect(ids(a)).toEqual([...FOR_SINCE_CHOICES]);
     expect(a.answer).toBe("for");
     expect(q(792, "since I was five").answer).toBe("since");

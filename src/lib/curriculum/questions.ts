@@ -521,6 +521,22 @@ function listenWordQuestion(item: LearningItemDef, rng: () => number): Pick<Ques
 const longForLetters = (label: string) => /[A-Za-z]/.test(label) && !/[぀-ヿ]/.test(label)
   && label.split(/\s*\+\s*/).some((p) => /^[A-Za-z]+(-[A-Za-z]+)+$/.test(p.trim()) ? p.split("-").some((s) => s.length > 6) : p.replace(/[^A-Za-z]/g, "").length > 10 || /[A-Za-z]\s+[A-Za-z]/.test(p.trim()));
 
+/**
+ * こたえの 文の おわりに ある しるし（. ? !）の なまえ。こたえに ない しるしは いわない（Welcome to the Rainbow Bridge! に ピリオドと いわない）。
+ * しるしが ない こたえ（Your friend, Kiko）は ""
+ */
+const END_MARK_JA: Record<string, string> = { ".": "ピリオド（.）", "?": "クエスチョンマーク（?）", "!": "びっくりマーク（!）" };
+export function endMarksJa(text: string): string {
+  const marks = [...new Set(text.match(/(?<!\b(?:Mr|Ms|Mrs|Dr|St))[.?!](?=["”’)]?(\s|$))/g) ?? [])];
+  return marks.map((m) => END_MARK_JA[m]).join(" や ");
+}
+
+/** 文を えらぶ 問題の 解説の「おおもじ・おわりの しるし」の 文 */
+function capsAndEndJa(text: string): string {
+  const end = endMarksJa(text);
+  return end ? `ぶんの はじめは おおもじ、おわりは ${end}だよ。` : "ぶんの はじめは おおもじだよ。";
+}
+
 /** フォニックスの 選択肢が「ことば」（s・sh・ai・-ing のような つづりの まとまり では ない）か */
 const isWordLabel = (label: string) => /^[A-Za-z' ]+$/.test(label) && label.replace(/[^A-Za-z]/g, "").length >= 4;
 
@@ -666,7 +682,7 @@ export function makeQuestion(item: LearningItemDef, type: QuestionType, pool: re
       const choices = opts((i) => i.text);
       return { ...base, type, skill: "SCHOOL_TEST", promptJa: `「${item.ja}」を えいごに すると？`,
         choices, answer: correctId,
-        explanationJa: `せいかいは「${item.text}」。ぶんの はじめは おおもじ、おわりは ピリオド（.）か クエスチョンマーク（?）だよ。` };
+        explanationJa: `せいかいは「${item.text}」。${capsAndEndJa(item.text)}` };
     }
     case "phonics_sound": {
       // 語頭ブレンド → ワールド12（サイトワード・多音節語）→ ワールド10（soft c / g・-y・-le・aw au ew）→ ワールド11（-ed・-er・-est・サイトワード）→ 語末（-st / -s / -ing）→ マジック e → 母音チーム → r の つく母音 → ダイグラフ の順

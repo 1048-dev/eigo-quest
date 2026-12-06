@@ -30,7 +30,7 @@ export function w29Question(item: LearningItemDef, rng: () => number): Pick<Ques
   const d = dictOf(item.text);
   if (d && focus.includes("dict")) return { promptJa: "ぶんに あう dict の ことばは どれ？", display: d.sentence, choices: pick([d.answer, ...d.wrong]), answer: d.answer, explanationJa: dictWhy(d) };
   const e = emphasisOf(item.text);
-  if (e && focus.includes(e.strong.toLowerCase())) return { promptJa: "いけんを つよく つたえる とき、いちばん つよく いう ことばは どれ？", display: emphasisDisplay(e), choices: pick([e.answer, ...e.wrong]), answer: e.answer, explanationJa: emphasisWhy(e) };
+  if (e && focus.includes(e.strong.toLowerCase())) return { promptJa: "いけんを つよく つたえる とき、いちばん つよく いう ことばは どれ？", display: emphasisDisplay(e), choices: pick([e.answer, ...e.wrong]), answer: e.answer, explanationJa: emphasisWhy(e, lesson.phonics.words) };
   const w = weakOf(item.text);
   if (w && focus.includes(w.weak)) return { promptJa: weakPrompt(w), display: weakDisplay(w), choices: w.choices.map((x) => ({ id: x, label: x })), answer: w.answer, explanationJa: weakWhy(w) };
   const b = ibleOf(item.text);

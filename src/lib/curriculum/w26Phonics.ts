@@ -127,12 +127,17 @@ export function edIngDisplay(q: EdIngQuestion): string {
 export function edIngWhy(q: EdIngQuestion): string {
   const ed = q.focus === W26_ED_FOCUS;
   const sense = ed ? `-ed の ${q.answer} は「（ひとが）${q.meaning}」きもち。` : `-ing の ${q.answer} は「（ものや ことが）${q.meaning}」。ひとを そういう きもちに させる ほう。`;
+  // （〜 では ない）は えらぶ ところに でて いる まちがいの つづり（excitted）を いう。きまりと ちがう まちがいは べつの 文で
+  const miss = q.wrong[1];
+  const fits = q.trap === "drop-e" ? miss === `${q.base}${ed ? "ed" : "ing"}` : q.trap === "y" && miss === (ed ? `${q.base}ed` : `${q.base.slice(0, -1)}iing`);
+  const not = fits ? `（${miss} では ない）` : "";
   const spell: Record<EdIngTrap, string> = {
-    "drop-e": ed ? `${q.base} は e で おわるので、d だけ つける（${q.base}ed では ない）。` : `${q.base} は おわりの e を とってから ing（${q.base}ing では ない）。`,
+    "drop-e": ed ? `${q.base} は e で おわるので、d だけ つける${not}。` : `${q.base} は おわりの e を とってから ing${not}。`,
     plain: `${q.base} に そのまま ${ed ? "ed" : "ing"} を つける。`,
-    y: ed ? `${q.base} は y を i に かえて ed（worryed では ない）。` : `ing の ときは y の まま（worriing では ない）。`,
+    y: ed ? `${q.base} は y を i に かえて ed${not}。` : `ing の ときは y の まま${not}。`,
   };
-  return `${sense}${spell[q.trap]}`;
+  const other = fits ? "" : `${miss} は つづりが ちがうよ。`;
+  return `${sense}${spell[q.trap]}${other}`;
 }
 
 // ---------------------------------------------------------------------------
@@ -227,8 +232,15 @@ export function stressOf(line: string): StressQuestion | null {
   return { line, meaning: s.meaning, answer: line, wrong: s.others, stressed };
 }
 
+/** つよく いう ことばの ふつうの かき方（MONDAY → Monday・I'LL → I'll）。ほかの 選択肢の おなじ ばしょの ことばを つかう */
+function plainWord(q: StressQuestion): string {
+  const i = q.line.split(" ").indexOf(q.stressed);
+  const w = q.wrong.map((x) => x.split(" ")[i]).find((x) => x && x !== x.toUpperCase());
+  return w ?? q.stressed.toLowerCase();
+}
+
 export function stressWhy(q: StressQuestion): string {
-  return `${q.answer}（${q.meaning}）。${q.stressed} を つよく いうと、「${q.stressed.toLowerCase()} の ところが だいじ・ほかと ちがう」と つたわる。おなじ 文でも、どこを つよく いうかで いみが かわるよ。`;
+  return `${q.answer}（${q.meaning}）。${q.stressed} を つよく いうと、「${plainWord(q)} の ところが だいじ・ほかと ちがう」と つたわる。おなじ 文でも、どこを つよく いうかで いみが かわるよ。`;
 }
 
 // ---------------------------------------------------------------------------

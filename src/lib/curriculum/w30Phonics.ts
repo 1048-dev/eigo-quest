@@ -36,7 +36,7 @@ const AUTO: Record<string, { parts: string; meaning: string; wrong: [string, str
   autofocus: { parts: "auto ＋ focus（ピント）", meaning: "カメラの ピントを 自動で あわせる きのう", wrong: ["autosave", "autobiography"] },
   autoplay: { parts: "auto ＋ play（さいせいする）", meaning: "つぎの どうがや おんがくが 自動で はじまる きのう", wrong: ["autofocus", "automobile"] },
   automatically: { parts: "auto ＋ matic ＋ ally", meaning: "自動で・ひとりでに", wrong: ["autograph", "autonomous"] },
-  autonomous: { parts: "auto ＋ nomous（きまり）", meaning: "じぶんで かんがえて うごく・自律の", wrong: ["autobiography", "autoplay"] },
+  autonomous: { parts: "auto ＋ nomous（きまり）", meaning: "じぶんで かんがえて うごく", wrong: ["autobiography", "autoplay"] },
   automaton: { parts: "auto ＋ maton", meaning: "じぶんで うごく からくり人形", wrong: ["autocorrect", "autograph"] },
 };
 
@@ -72,15 +72,15 @@ export function autoWhy(q: AutoQuestion): string {
 const TRANS: Record<string, { rest: string; restJa: string; meaning: string; wrong: [string, string] }> = {
   transport: { rest: "port", restJa: "はこぶ", meaning: "はこぶ・ゆそうする", wrong: ["form", "mit"] },
   transform: { rest: "form", restJa: "かたち", meaning: "すがたを かえる・へんしんする", wrong: ["port", "late"] },
-  translate: { rest: "late", restJa: "はこばれた（むかしの ことば）", meaning: "ほかの ことばに なおす・ほんやくする", wrong: ["fer", "form"] },
+  translate: { rest: "late", restJa: "はこぶ", meaning: "ほかの ことばに なおす・ほんやくする", wrong: ["fer", "form"] },
   transfer: { rest: "fer", restJa: "はこぶ", meaning: "うつす・のりかえる", wrong: ["late", "plant"] },
   transmit: { rest: "mit", restJa: "おくる", meaning: "（でんぱや じょうほうを）おくる", wrong: ["port", "form"] },
   transplant: { rest: "plant", restJa: "うえる", meaning: "（しょくぶつを）うえかえる", wrong: ["form", "mit"] },
   transportation: { rest: "portation", restJa: "はこぶ こと", meaning: "のりもの・ゆそう", wrong: ["formation", "lation"] },
-  translation: { rest: "lation", restJa: "（late の なかま）", meaning: "ほんやく", wrong: ["portation", "formation"] },
+  translation: { rest: "lation", restJa: "はこぶ こと", meaning: "ほんやく", wrong: ["portation", "formation"] },
   transformation: { rest: "formation", restJa: "かたちを つくる こと", meaning: "へんしん・大きな へんか", wrong: ["portation", "lation"] },
   transit: { rest: "it", restJa: "いく", meaning: "（人や ものが）うつりうごく こと・のりつぎ", wrong: ["mit", "fer"] },
-  translator: { rest: "lator", restJa: "（late の なかま）＋ する 人", meaning: "ほんやくする 人・ほんやくする きかい", wrong: ["former", "portation"] },
+  translator: { rest: "lator", restJa: "はこぶ 人・もの", meaning: "ほんやくする 人・ほんやくする きかい", wrong: ["former", "portation"] },
   transformer: { rest: "former", restJa: "かたちを かえる もの", meaning: "へんしんする もの・でんきの つよさを かえる きかい", wrong: ["lator", "port"] },
   transmission: { rest: "mission", restJa: "おくる こと", meaning: "おくる こと・そうしん", wrong: ["portation", "formation"] },
 };
@@ -282,8 +282,13 @@ export function casualPrompt(q: CasualQuestion): string {
   return `${q.form} を ふつうの いいかたに すると？`;
 }
 
+/** 文の おわりの しるし: しつもんの 文（Can I ～・What ～ や いみが ？で おわる 文）は ?、ほかは . */
+function endMark(sentence: string, meaning: string): string {
+  return /^(can|could|do|does|did|are|is|am|was|were|will|would|shall|should|may|have|has|what|who|whose|where|when|why|which|how)/i.test(sentence.trim()) || /[？?]$/.test(meaning.trim()) ? "?" : ".";
+}
+
 export function casualDisplay(q: CasualQuestion): string {
-  return `${q.sentence}.（${q.meaning}）`;
+  return `${q.sentence}${endMark(q.sentence, q.meaning)}（${q.meaning}）`;
 }
 
 /** ふつうの いいかたに なおした 文（I'm going to try it） */

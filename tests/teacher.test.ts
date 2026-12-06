@@ -123,8 +123,9 @@ describe("lesson.teacher（授業台本）", () => {
     for (const l of withTeacher) {
       const text = l.teacher!.segments.map((s) => `${s.say} ${s.subtitleJa ?? ""} ${s.subtitleEn ?? ""}`).join(" ");
       expect(text, `L${l.lessonNo}`).not.toMatch(/\b(dollars?|cents?)\b/i);
-      // あんぜんの きまり（L624「Don't share your address online.」）は よい。たずねる 文は だめ
-      expect(text, `L${l.lessonNo}`).not.toMatch(/じゅうしょ(?!を\s?(?:のせない|おしえちゃ|いわない))|がっこうの なまえ|(?<!(?:share|give|write) )your address|which school/i);
+      // あんぜんの きまり（L624「Don't share your address online.」・L888「じゅうしょや がっこうの なまえを ネットで おしえないで」）は よい。たずねる 文は だめ
+      const safe = text.replace(/じゅうしょ(?:や\s?がっこうの なまえ)?を\s?(?:ネットで\s?)?(?:のせない|おしえないで|おしえちゃ|いわない)/g, "");
+      expect(safe, `L${l.lessonNo}`).not.toMatch(/じゅうしょ(?!を\s?(?:のせない|おしえちゃ|いわない))|がっこうの なまえ|(?<!(?:share|give|write) )your address|which school/i);
     }
   });
 

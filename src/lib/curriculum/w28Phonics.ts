@@ -85,7 +85,7 @@ export function katakanaWhy(q: KatakanaQuestion): string {
 export type LoanRule = "shi" | "tsu" | "fu" | "ji" | "m" | "long" | "plain";
 
 /** ことば → いみ・まちがいの つづり 2つ・英語の よみかたの めやす・つづりの きまり */
-const LOAN: Record<string, { meaning: string; wrong: [string, string]; en: string; rule: LoanRule }> = {
+const LOAN: Record<string, { meaning: string; wrong: [string, string]; en: string; rule: LoanRule; note?: string }> = {
   sushi: { meaning: "すし", wrong: ["susi", "sushie"], en: "スーシ", rule: "shi" },
   tofu: { meaning: "とうふ", wrong: ["tohu", "toufu"], en: "トウフー", rule: "fu" },
   tempura: { meaning: "てんぷら", wrong: ["tenpura", "tempra"], en: "テンプーラ", rule: "m" },
@@ -96,7 +96,7 @@ const LOAN: Record<string, { meaning: string; wrong: [string, string]; en: strin
   emoji: { meaning: "えもじ", wrong: ["emozi", "imoji"], en: "イモウジ", rule: "ji" },
   haiku: { meaning: "はいく", wrong: ["haikoo", "hiku"], en: "ハイクー", rule: "plain" },
   karaoke: { meaning: "カラオケ", wrong: ["karaoki", "caraoke"], en: "キャリオウキ", rule: "plain" },
-  tsunami: { meaning: "つなみ（うみから くる とても おおきな なみ）", wrong: ["tunami", "sunami"], en: "ツナーミ", rule: "tsu" },
+  tsunami: { meaning: "つなみ", note: "うみから くる とても おおきな なみの こと。", wrong: ["tunami", "sunami"], en: "ツナーミ", rule: "tsu" },
   samurai: { meaning: "さむらい", wrong: ["samulai", "samurae"], en: "サムライ", rule: "plain" },
   judo: { meaning: "じゅうどう", wrong: ["zyudo", "juudou"], en: "ジュードウ", rule: "long" },
   manga: { meaning: "まんが", wrong: ["mannga", "mangah"], en: "マーンガ", rule: "plain" },
@@ -111,6 +111,8 @@ export interface LoanQuestion {
   wrong: [string, string];
   en: string;
   rule: LoanRule;
+  /** いみの おぎない（🔊 の かっこの なかに かっこを いれない ため 解説の べつの 文に する） */
+  note?: string;
 }
 
 /** 表に ある 英語に なった 日本語の 問題。表に なければ null */
@@ -118,7 +120,7 @@ export function loanOf(word: string): LoanQuestion | null {
   const w = word.toLowerCase();
   const x = LOAN[w];
   if (!x) return null;
-  return { word: w, meaning: x.meaning, answer: w, wrong: x.wrong, en: x.en, rule: x.rule };
+  return { word: w, meaning: x.meaning, answer: w, wrong: x.wrong, en: x.en, rule: x.rule, note: x.note };
 }
 
 export function loanWhy(q: LoanQuestion): string {
@@ -126,12 +128,12 @@ export function loanWhy(q: LoanQuestion): string {
     shi: "「し」は si では なく shi と かく。",
     tsu: "「つ」は tu では なく tsu と かく。",
     fu: "「ふ」は hu では なく fu と かく。",
-    ji: "「じ」は zi では なく j（ji・ja）と かく。",
+    ji: q.answer.includes("ja") ? "「じゃ」は zya・jya では なく ja と かく。" : "「じ」は zi では なく ji と かく。",
     m: "p の まえの「ん」は n では なく m と かく（tempura）。",
-    long: "のばす おと（とう・じゅう）は u を かかずに みじかく かく。",
+    long: `のばす おと（${q.word === "judo" ? "じゅう・どう" : "とう"}）は u を かかずに みじかく かく。`,
     plain: "ローマ字の とおりに かく ことばだよ。",
   };
-  return `${q.answer}（${q.meaning}）は 英語でも つかう 日本の ことば。${rule[q.rule]}英語の ひとは「${q.en}」の ように よむ ことが おおいよ。`;
+  return `${q.answer}（${q.meaning}）は 英語でも つかう 日本の ことば。${q.note ?? ""}${rule[q.rule]}英語を はなす ひとは「${q.en}」の ように よむ ことが おおいよ。`;
 }
 
 // ---------------------------------------------------------------------------
@@ -179,8 +181,13 @@ export function rhythmOf(sentence: string): RhythmQuestion | null {
   return { sentence: k, weak: x.weak, strong: x.strong, meaning: x.meaning, answer: x.weak, wrong: x.strong };
 }
 
+/** 文の おわりの しるし: しつもんの 文（Can I ～・What ～ や いみが ？で おわる 文）は ?、ほかは . */
+function endMark(sentence: string, meaning: string): string {
+  return /^(can|could|do|does|did|are|is|am|was|were|will|would|shall|should|may|have|has|what|who|whose|where|when|why|which|how)/i.test(sentence.trim()) || /[？?]$/.test(meaning.trim()) ? "?" : ".";
+}
+
 export function rhythmDisplay(q: RhythmQuestion): string {
-  return `${q.sentence}.（${q.meaning}）`;
+  return `${q.sentence}${endMark(q.sentence, q.meaning)}（${q.meaning}）`;
 }
 
 export function rhythmWhy(q: RhythmQuestion): string {
@@ -235,7 +242,7 @@ export function linkOf(phrase: string): LinkQuestion | null {
 
 export function linkWhy(q: LinkQuestion): string {
   const rule: Record<LinkKind, string> = {
-    link: "しいんで おわる ことばの あとに ぼいんで はじまる ことばが くると、つながって 1つの ことばの ように なる。",
+    link: "まえの ことばの おわりの おとと、a・i・u・e・o の おとで はじまる つぎの ことばが、つながって 1つの ことばの ように なる。",
     same: "おなじ おと（s と s、k と c、d と d、t と t）が つづく ときは 1かいだけ いう。",
     you: "t や d の あとに you が くると、まざって「チュ」「ジュ」の おとに なる。",
   };
@@ -307,13 +314,20 @@ export function partsDisplay(q: PartsQuestion): string {
 }
 
 export function partsWhy(q: PartsQuestion): string {
+  // y を i に: その ことばの パーツ（beauty → beauti）。おなじ もじが ならぶ: その ことばの つなぎめ（un ＋ natural）。
+  // l・s が 1つ: その ことばに ある パーツ（ful・dis）だけ いう
+  const y = q.parts.find((x) => x.endsWith("y")) ?? "happy";
+  const i = q.parts.findIndex((x, k) => k + 1 < q.parts.length && x.slice(-1) === q.parts[k + 1][0]);
+  const pair = i >= 0 ? `${q.parts[i]} ＋ ${q.parts[i + 1]} で ${q.parts[i].slice(-1)} が 2つ ならぶ けど、どちらも のこす（${q.answer}）。` : "おなじ もじが 2つ ならぶ けど、どちらも のこす。";
+  const one = [q.parts.includes("ful") ? "ful の l は 1つ" : "", q.parts.includes("dis") ? "dis の s は 1つ" : ""].filter(Boolean).join("、");
+  const oneWrong = q.wrong.filter((w) => (q.parts.includes("ful") && w.includes("full")) || (q.parts.includes("dis") && w.includes("diss")));
   const tail: Record<PartTrap, string> = {
     plain: "パーツを そのまま つなげるだけ。",
-    "y-to-i": "おわりの y は i に かえてから つなげる（happy → happi）。",
+    "y-to-i": `おわりの y は i に かえてから つなげる（${y} → ${y.slice(0, -1)}i）。`,
     "keep-e": "おわりの e は のこした まま つなげる。",
     "drop-e": "argue の おわりの e を とってから ment を つける（arguement では ない）。",
-    double: "おなじ もじが 2つ ならぶ けど、どちらも のこす（un＋n・n＋ness）。",
-    single: "ful の l は 1つ、dis の s も 1つ（full・diss では ない）。",
+    double: pair,
+    single: `${one}${oneWrong.length ? `（${oneWrong.join("・")} では ない）` : ""}。`,
   };
   return `${q.parts.join(" ＋ ")} → ${q.answer}（${q.meaning}）。${PART_MEANING[q.focus]} の ことば。${tail[q.trap]}`;
 }

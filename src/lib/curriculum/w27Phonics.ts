@@ -68,7 +68,8 @@ export function chKOf(word: string): ChKQuestion | null {
 
 export function chKWhy(q: ChKQuestion): string {
   if (q.parts) return `${q.answer}（${q.meaning}）は ${q.parts[0]} ＋ ache。ache（エイク）の ch は k の おと、さいごの e は よまない。からだの ばしょ ＋ ache で「〜が いたい」に なるよ。`;
-  return `${q.answer}（${q.meaning}）の ch は「チ」では なく k の おと。ギリシャ語から きた ことばに おおい つづり（school・echo・stomach・ache）。k や ck では なく ch と かくよ。`;
+  if (q.word === "ache") return `${q.answer}（${q.meaning}）の ch は「チ」では なく k の おと、さいごの e は よまない。k では なく ch と かくよ。`;
+  return `${q.answer}（${q.meaning}）の ch は「チ」では なく k の おと。ギリシャ語から きた ことばに おおい つづり（school・echo・stomach・chorus）。k や ck では なく ch と かくよ。`;
 }
 
 // ---------------------------------------------------------------------------
@@ -133,15 +134,15 @@ export const FOR_SINCE_CHOICES = ["for", "since", "from"] as const;
 
 /** フレーズ → 文（＿＿ に for / since が 入る）・いみ */
 const FOR_SINCE: Record<string, { sentence: string; meaning: string }> = {
-  "for ten years": { sentence: "I've lived here ＿＿ ten years.", meaning: "10ねん まえから ずっと" },
+  "for ten years": { sentence: "I've lived here ＿＿ ten years.", meaning: "10ねんかん ずっと" },
   "for many years": { sentence: "Granny Capy has lived in this village ＿＿ many years.", meaning: "なんねんも ずっと" },
   "for a long time": { sentence: "I've known Riko ＿＿ a long time.", meaning: "ながい あいだ ずっと" },
-  "for six months": { sentence: "I've practiced judo ＿＿ six months.", meaning: "6かげつ まえから ずっと" },
+  "for six months": { sentence: "I've practiced judo ＿＿ six months.", meaning: "6かげつかん ずっと" },
   "since I was five": { sentence: "I've played the piano ＿＿ I was five.", meaning: "5さいの ときから ずっと" },
   "since April": { sentence: "I've known Haru ＿＿ April.", meaning: "4がつから ずっと" },
   "since kindergarten": { sentence: "Kiko and I have been friends ＿＿ kindergarten.", meaning: "ようちえんの ころから ずっと" },
   "since Monday": { sentence: "We've been in the village ＿＿ Monday.", meaning: "げつようびから ずっと" },
-  "for three days": { sentence: "I've had a cough ＿＿ three days.", meaning: "3にち まえから ずっと" },
+  "for three days": { sentence: "I've had a cough ＿＿ three days.", meaning: "3にちかん ずっと" },
   "since last week": { sentence: "Toto has had a cold ＿＿ last week.", meaning: "せんしゅうから ずっと" },
   "for two hours": { sentence: "We've walked ＿＿ two hours.", meaning: "2じかん ずっと" },
   "since this morning": { sentence: "I've had a headache ＿＿ this morning.", meaning: "けさから ずっと" },

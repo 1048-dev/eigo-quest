@@ -239,3 +239,85 @@ describe("FINAL 3: ワールド21〜25（L601〜750・4年生）", () => {
     expect(JSON.stringify(getLesson(696))).not.toMatch(/ten years ago|10ねん まえ/);
   });
 });
+
+describe("FINAL 3: ワールド26〜30（L751〜900・4〜5年生）の クイズの 解説", () => {
+  /** L751〜900 の クイズ（seed 8 こ）: 問題の 文（〔〕）・こたえ・解説 */
+  async function quizzes() {
+    const { buildLessonFlow } = await import("@/lib/curriculum/questions");
+    const out: { n: number; display: string; answer: string; why: string }[] = [];
+    for (let n = 751; n <= 900; n++) {
+      const lesson = getLesson(n)!;
+      for (let s = 0; s < 8; s++) {
+        for (const step of buildLessonFlow(lesson, n * 100 + s)) {
+          if (step.kind !== "quiz") continue;
+          for (const q of step.questions) {
+            const answer = (q.choices ?? []).find((c) => c.id === q.answer)?.label ?? String(q.answer);
+            out.push({ n, display: q.display ?? "", answer, why: q.explanationJa ?? "" });
+          }
+        }
+      }
+    }
+    return out;
+  }
+
+  it("しつもんの 文は ? で おわる・ぼいん／しいん・自律・late の なかま などを つかわない", async () => {
+    const bad = new Set<string>();
+    const ask = /^(Can|Could|Do|Does|Did|Are|Is|What|Who|Where|When|Why|How|Which|Would|Will)\b[^.?!（]*\.（/;
+    for (const q of await quizzes()) {
+      if (ask.test(q.display)) bad.add(`L${q.n} 〔${q.display}〕`);
+      if (/ぼいん|しいん|母音|子音|自律|late の なかま|はこばれた|英語の ひと|（full・diss|un＋n|exciteed|stomach・ache|とう・じゅう/.test(q.why)) bad.add(`L${q.n}: ${q.why}`);
+    }
+    expect([...bad]).toEqual([]);
+  }, 60_000);
+
+  it("文を えらぶ 解説は こたえに ある しるし（. ? !）だけ いう", async () => {
+    const { endMarksJa } = await import("@/lib/curriculum/questions");
+    expect(endMarksJa("Welcome to the Rainbow Bridge!")).toBe("びっくりマーク（!）");
+    expect(endMarksJa("Why are the colors so pale? ― Not many friends visit now.")).toBe("クエスチョンマーク（?） や ピリオド（.）");
+    expect(endMarksJa("Ms. Emma is here.")).toBe("ピリオド（.）");
+    expect(endMarksJa("Your friend, Kiko")).toBe("");
+    for (const q of await quizzes()) {
+      if (!q.why.includes("ぶんの はじめは おおもじ")) continue;
+      if (!q.answer.includes("!")) expect(q.why).not.toContain("びっくりマーク");
+      if (!q.answer.includes("?")) expect(q.why).not.toContain("クエスチョンマーク");
+    }
+  }, 60_000);
+
+  it("解説の テンプレート（つよく いう ことば・-ed・ache・for・dis／ful・un＋n・ninja・judo・tsunami）", async () => {
+    const { stressOf, stressWhy, edIngOf, edIngWhy } = await import("@/lib/curriculum/w26Phonics");
+    const { chKOf, chKWhy, forSinceOf } = await import("@/lib/curriculum/w27Phonics");
+    const { partsOf, partsWhy, loanOf, loanWhy } = await import("@/lib/curriculum/w28Phonics");
+    expect(stressWhy(stressOf("We practice on MONDAY")!)).toContain("「Monday の ところ");
+    const excited = edIngWhy(edIngOf("excited")!);
+    expect(excited).toContain("excitted");
+    expect(excited).not.toContain("exciteed");
+    expect(edIngWhy(edIngOf("tired")!)).toContain("（tireed では ない）");
+    expect(chKWhy(chKOf("ache")!)).not.toContain("ギリシャ語");
+    expect(chKWhy(chKOf("chorus")!)).not.toContain("・ache");
+    expect(forSinceOf("for six months")!.meaning).toBe("6かげつかん ずっと");
+    expect(forSinceOf("for three days")!.meaning).toBe("3にちかん ずっと");
+    expect(forSinceOf("since April")!.meaning).toContain("から");
+    const helpful = partsWhy(partsOf("helpful")!);
+    expect(helpful).toContain("ful の l は 1つ");
+    expect(helpful).not.toContain("dis");
+    const disappear = partsWhy(partsOf("disappear")!);
+    expect(disappear).toContain("dis の s は 1つ");
+    expect(disappear).not.toContain("ful");
+    const un = partsWhy(partsOf("unnatural")!);
+    expect(un).toContain("un ＋ natural");
+    expect(un).not.toContain("ness");
+    expect(partsWhy(partsOf("beautiful")!)).toContain("beauty → beauti");
+    const ninja = loanWhy(loanOf("ninja")!);
+    expect(ninja).toContain("zya・jya では なく ja");
+    expect(loanWhy(loanOf("judo")!)).toContain("じゅう・どう");
+    const tsunami = loanOf("tsunami")!;
+    expect(tsunami.meaning).not.toContain("（");
+    expect(loanWhy(tsunami)).toContain("おおきな なみ");
+    expect(loanWhy(tsunami)).toContain("英語を はなす ひと");
+  });
+
+  it("つよめる ことばの れいは その回の 文から（really・so・do で きめうち しない）", async () => {
+    const { emphasisOf, emphasisWhy } = await import("@/lib/curriculum/w29Phonics");
+    expect(emphasisWhy(emphasisOf("I always keep my promises")!)).toContain("（always など）");
+  });
+});

@@ -147,8 +147,13 @@ export function emphasisOf(sentence: string): EmphasisQuestion | null {
   return { sentence: k, strong: x.strong, meaning: x.meaning, answer: x.strong, wrong: x.wrong };
 }
 
+/** 文の おわりの しるし: しつもんの 文（Can I ～・What ～ や いみが ？で おわる 文）は ?、ほかは . */
+function endMark(sentence: string, meaning: string): string {
+  return /^(can|could|do|does|did|are|is|am|was|were|will|would|shall|should|may|have|has|what|who|whose|where|when|why|which|how)/i.test(sentence.trim()) || /[？?]$/.test(meaning.trim()) ? "?" : ".";
+}
+
 export function emphasisDisplay(q: EmphasisQuestion): string {
-  return `${q.sentence}.（${q.meaning}）`;
+  return `${q.sentence}${endMark(q.sentence, q.meaning)}（${q.meaning}）`;
 }
 
 /** つよく いう ことばを 大文字に した 文（I REALLY think so） */
@@ -156,8 +161,10 @@ export function emphasisMarked(q: EmphasisQuestion): string {
   return q.sentence.split(" ").map((w) => (w.toLowerCase() === q.strong.toLowerCase() ? w.toUpperCase() : w)).join(" ");
 }
 
-export function emphasisWhy(q: EmphasisQuestion): string {
-  return `${emphasisMarked(q)}. — ${q.strong} を いちばん つよく、すこし ながく いうと「${q.meaning}」の きもちが つたわる。いけんを つよく いいたい ときは、つよめる ことば（really・so・do など）を はっきり いおう。`;
+/** words: その回の ことば（つよめる ことばの れいを その回の 文から とる。なければ この 文の ことば だけ） */
+export function emphasisWhy(q: EmphasisQuestion, words: readonly string[] = []): string {
+  const strongs = [...new Set([q.strong, ...words.map((w) => emphasisOf(w)?.strong).filter((x): x is string => !!x)].map((x) => x.toLowerCase()))].slice(0, 3);
+  return `${emphasisMarked(q)}${endMark(q.sentence, q.meaning)} — ${q.strong} を いちばん つよく、すこし ながく いうと「${q.meaning}」の きもちが つたわる。いけんを つよく いいたい ときは、つよめる ことば（${strongs.join("・")} など）を はっきり いおう。`;
 }
 
 // ---------------------------------------------------------------------------
@@ -218,7 +225,7 @@ export function weakPrompt(q: WeakQuestion): string {
 }
 
 export function weakDisplay(q: WeakQuestion): string {
-  return `${q.sentence}.（${q.meaning}）`;
+  return `${q.sentence}${endMark(q.sentence, q.meaning)}（${q.meaning}）`;
 }
 
 export function weakWhy(q: WeakQuestion): string {
