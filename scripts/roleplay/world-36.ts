@@ -104,7 +104,7 @@ export const WORLD_36: LessonRolePlay[] = [
       ["What does pressure do?", "すいあつって どう はたらくの？", "The water pushes harder and harder as you go deeper!", "ふかく もぐるほど、みずが どんどん つよく おすの！"],
       ["Why don't they get crushed?", "どうして つぶれないの？", "Because many of them have soft bodies and no air sacs!", "おおくは からだが やわらかくて、くうきの ふくろが ない から！"],
     ]),
-  ], ["What a great quiz! Now let's go see the dumbo octopus. Flap, flap!", "すてきな クイズ だった！ さあ、ダンボ・オクトパスを みに いこう。パタパタ！"]),
+  ], ["What a great quiz! Now let's go see the dumbo octopus. Flap, flap!", "すてきな クイズ だった！ さあ、メンダコを みに いこう。パタパタ！"]),
 
   L(1055, "kiko", [
     T("Let's pretend I'm Lumi. Welcome to the Deep Sea Wonder Talk in the garden dome! Do you have an amazing fact for me?", "わたしは ルミって ことに しよう。にわの ドームの しんかい ふしぎ トークへ ようこそ！ わたしに おどろきの はなしを おしえて くれる？", [
@@ -121,11 +121,11 @@ export const WORLD_36: LessonRolePlay[] = [
     ]),
     T("Now let's switch! You're Lumi, and I'll share a fact. Another amazing fact is that tube worms live near hot springs on the seafloor!", "こんどは こうたい！ きみが ルミで、わたしが はなしを する ばん。もう 1つの おどろきの はなしは、チューブワームが うみの そこの おんせんの ちかくに すんで いる ことよ！", [
       ["That's so cool!", "すごく かっこいい！", "Right? They live without any sunlight!", "でしょ？ ひの ひかりが まったく なくても いきて いるの！"],
-      ["That's so cool! Where did you find that?", "すごく かっこいい！ それ、どこで しったの？", "I found it in Mr. Oswin's book.", "オズウィンさんの ほんで みつけたの。"],
+      ["That's so cool! Where did you find that?", "すごく かっこいい！ それ、どこで しったの？", "I saw it on a poster in the Research Center.", "けんきゅう センターの ポスターで みたの。"],
     ]),
     T("Here's one more! Vampire squid have a scary name, but they eat marine snow, not blood!", "もう 1つ！ コウモリダコは なまえは こわそう だけど、ちじゃ なくて マリンスノーを たべるの！", [
       ["No way! Where did you find that?", "ええっ！ それ、どこで しったの？", "I read it on a sign in the aquarium hall!", "すいぞくかんの ホールの かんばんで よんだの！"],
-      ["Ha ha! So they're not real vampires! Where did you find that?", "あはは！ ほんものの きゅうけつき じゃ ないんだ！ それ、どこで しったの？", "In an article from the Coral Library!", "サンゴとしょかんの きじで よんだの！"],
+      ["Ha ha! So they're not real vampires! Where did you find that?", "あはは！ ほんものの きゅうけつき じゃ ないんだ！ それ、どこで しったの？", "I read it on a sign in the garden dome!", "にわの ドームの かんばんで よんだの！"],
     ]),
     T("Let's switch back! I'm Lumi again. Oh, look at the Lamp of Knowledge! What can you see?", "また こうたい！ わたしが ルミに もどるね。あっ、ちしきの ランプを みて！ なにが みえる？", [
       ["A glowing pearl!", "ひかる しんじゅ！", "Yes! It's your first pearl!", "そう！ きみたちの さいしょの しんじゅよ！"],
@@ -183,8 +183,8 @@ export const WORLD_36: LessonRolePlay[] = [
 
   L(1058, "riko", [
     T("Let's pretend I'm Mr. Oswin. Hello, young one! What did you find in my library today?", "わたしは オズウィンさんって ことに しよう。やあ、わかいの！ きょうは わしの としょかんで なにを みつけたかな？", [
-      ["Yes! According to this book, lanternfish swim up at night to eat.", "うん！ この ほんに よると、ハダカイワシは よるに えさを たべに うえへ およいで いくんだって。", "Ho ho! That's a wonderful fact.", "ほっほっ！ すばらしい はなしじゃ。"],
-      ["Yes! According to this book, lanternfish swim up at night to eat. Isn't that cool?", "うん！ この ほんに よると、ハダカイワシは よるに えさを たべに うえへ およいで いくんだって。すごいでしょ？", "Very cool! They swim a long way.", "とても すごいね！ ながい みちのりを およぐんじゃ。"],
+      ["Look! According to this book, lanternfish swim up at night to eat.", "みて！ この ほんに よると、ハダカイワシは よるに えさを たべに うえへ およいで いくんだって。", "Ho ho! That's a wonderful fact.", "ほっほっ！ すばらしい はなしじゃ。"],
+      ["Look! According to this book, lanternfish swim up at night to eat. Isn't that cool?", "みて！ この ほんに よると、ハダカイワシは よるに えさを たべに うえへ およいで いくんだって。すごいでしょ？", "Very cool! They swim a long way.", "とても すごいね！ ながい みちのりを およぐんじゃ。"],
     ]),
     T("Where did you find that?", "それは どこで みつけたのかな？", [
       ["I found it in a book called Lights of the Deep.", "「しんかいの ひかり」と いう ほんで みつけたよ。", "Ah, Lights of the Deep! That's one of my favorite books.", "おお、「しんかいの ひかり」！ わしの だいすきな ほんの 1つじゃ。"],
@@ -352,8 +352,8 @@ export const WORLD_36: LessonRolePlay[] = [
       ["Yes! Ready! Turn over the sand timer! I'll talk about anglerfish.", "うん！ じゅんび オーケー！ すなどけいを ひっくりかえして！ チョウチンアンコウの はなしを するよ。", "Anglerfish! Thirty seconds start now!", "チョウチンアンコウ！ 30びょう、スタート！"],
     ]),
     T("Go! Tell me about anglerfish. Keep it short!", "どうぞ！ チョウチンアンコウの ことを おしえて。みじかくね！", [
-      ["In short, anglerfish use light to catch food.", "つまり、チョウチンアンコウは ひかりを つかって えさを つかまえるんだ。", "Ding! Just in time! Wonderful!", "チーン！ ちょうど まにあった！ すばらしい！"],
-      ["In short, anglerfish use light to catch food. They stay still and wait.", "つまり、チョウチンアンコウは ひかりを つかって えさを つかまえるんだ。じっと して まって いるの。", "Ding! Short and clear! Wonderful!", "チーン！ みじかくて わかりやすい！ すばらしい！"],
+      ["In short, anglerfish use light to catch food.", "つまり、チョウチンアンコウは ひかりを つかって えさを つかまえるんだ。", "Ding! Just in time! Wonderful!", "チリン！ ちょうど まにあった！ すばらしい！"],
+      ["In short, anglerfish use light to catch food. They stay still and wait.", "つまり、チョウチンアンコウは ひかりを つかって えさを つかまえるんだ。じっと して まって いるの。", "Ding! Short and clear! Wonderful!", "チリン！ みじかくて わかりやすい！ すばらしい！"],
     ]),
     T("Where did you find that?", "それ、どこで しったの？", [
       ["In Mr. Oswin's book from the Coral Library.", "サンゴとしょかんの オズウィンさんの ほんで。", "A good source! Mr. Oswin checks all his books.", "いい じょうほうげん！ オズウィンさんは ほんを ぜんぶ たしかめて いるもんね。"],

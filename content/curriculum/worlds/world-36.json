@@ -36,7 +36,7 @@
       "tpr": [
         {
           "en": "Climb into the submarine.",
-          "ja": "潜水艇に のりこんで。",
+          "ja": "せんすいていに のりこんで。",
           "action": "かがんで まるい 入り口から 入る まね",
           "emoji": "🌊"
         },
@@ -2195,7 +2195,7 @@
           ],
           "closing": {
             "en": "What a great quiz! Now let's go see the dumbo octopus. Flap, flap!",
-            "ja": "すてきな クイズ だった！ さあ、ダンボ・オクトパスを みに いこう。パタパタ！"
+            "ja": "すてきな クイズ だった！ さあ、メンダコを みに いこう。パタパタ！"
           }
         }
       },
@@ -2811,8 +2811,8 @@
                   "en": "That's so cool! Where did you find that?",
                   "ja": "すごく かっこいい！ それ、どこで しったの？",
                   "reply": {
-                    "en": "I found it in Mr. Oswin's book.",
-                    "ja": "オズウィンさんの ほんで みつけたの。"
+                    "en": "I saw it on a poster in the Research Center.",
+                    "ja": "けんきゅう センターの ポスターで みたの。"
                   }
                 }
               ]
@@ -2835,8 +2835,8 @@
                   "en": "Ha ha! So they're not real vampires! Where did you find that?",
                   "ja": "あはは！ ほんものの きゅうけつき じゃ ないんだ！ それ、どこで しったの？",
                   "reply": {
-                    "en": "In an article from the Coral Library!",
-                    "ja": "サンゴとしょかんの きじで よんだの！"
+                    "en": "I read it on a sign in the garden dome!",
+                    "ja": "にわの ドームの かんばんで よんだの！"
                   }
                 }
               ]
@@ -3289,7 +3289,7 @@
           "result",
           "summary"
         ],
-        "tipJa": "長い 学習の ことばは つよく いう ところが 1つ。research（re・「search」／○●）、compare（com・「pare」／○●）、result（re・「sult」／○●）、summary（「sum」・ma・ry／●○○）。つよい ところで 手を たたいて みよう。名詞の research は 「re」・search と いう 人も いるけど、research（re・「search」） なら いつでも だいじょうぶ。"
+        "tipJa": "長い 学習の ことばは つよく いう ところが 1つ。research（re・「search」／○●）、compare（com・「pare」／○●）、result（re・「sult」／○●）、summary（「sum」・ma・ry／●○○）。つよい ところで 手を たたいて みよう。research を 「re」・search と いう 人も いるけど、research（re・「search」） なら いつでも だいじょうぶ。"
       },
       "vocab": [
         {
@@ -3820,9 +3820,9 @@
           {
             "kind": "check",
             "lang": "en",
-            "say": "Quiz time! Where is the strong beat in summary? A, summary. B, summary. Think!",
+            "say": "Quiz time! Where is the strong beat in summary? A, on sum. B, on ma. Think!",
             "subtitleJa": "クイズ！ summary の つよい ところは どこ？ A、summary（「sum」・ma・ry）。B、summary（sum・「ma」・ry）。かんがえて！",
-            "subtitleEn": "Quiz time! Where is the strong beat in summary? A, summary. B, summary. Think!",
+            "subtitleEn": "Quiz time! Where is the strong beat in summary? A, on sum. B, on ma. Think!",
             "gesture": "think",
             "slide": {
               "title": "Quiz",
@@ -3949,7 +3949,7 @@
       "vocab": [
         {
           "en": "source",
-          "ja": "情報源（じょうほうの でどころ）",
+          "ja": "じょうほうげん（じょうほうの でどころ）",
           "emoji": "📚",
           "core": true,
           "abstract": true
@@ -3975,7 +3975,7 @@
       "teacherScript": "Hello, everyone! Last time, we said, My research question is: How do deep-sea fish find food? Now we all have our research questions. But where can we find information? Dr. Vale says, Let's ask the best helper in Deep Sea City. Lumi leads us through a long glass tunnel to the Coral Library. The shelves are made of pink and orange coral, and the books glow softly under blue lamps. Behind the desk sits Mr. Oswin, a very old sea turtle with tiny reading glasses. He speaks very slowly. Wel... come... young... researchers. Haru asks, Mr. Oswin, where can I find information about giant squid? Mr. Oswin smiles and points to a poster with his flipper. Riko reads the poster and says, We can use books, websites and interviews. Say it with me. We can use books, websites and interviews. Well done! Let's read Mr. Oswin's poster. \"Three Ways to Find Information. Books: Books in the Coral Library are written and checked carefully before they are printed. Use the table of contents and the index to find your topic quickly. Websites: Websites are fast, and many have pictures and videos. But anyone can make a website, so always ask who wrote it. Search online with a grown-up. Interviews: You can talk to a scientist or someone who knows a lot about your topic. Write your questions before the interview, listen carefully, and say thank you at the end. A good researcher uses more than one kind of source. And remember the most important rule in this library: Check your sources!\" Why should we ask who wrote a website? Because anyone can make a website. What should we do before an interview? Write our questions. Mr. Oswin taps the last line of the poster and says his favorite words. Check... your... sources! Birimo tries to say it as slowly as Mr. Oswin, and everyone giggles. Now, phonics. Remember, long study words have one strong part. Evidence. Discover. Explain. Information. Words that end in t, i, o, n are strong just before the ending. Information! Next time, we'll learn how to tell people where we found our information.",
       "conversation": {
         "scene": "Meeting Mr. Oswin and talking about sources in the Coral Library",
-        "sceneJa": "サンゴ図書館で オズウィンさんに あい、情報源に ついて 話す",
+        "sceneJa": "サンゴ図書館で オズウィンさんに あい、じょうほうげんに ついて 話す",
         "lines": [
           {
             "speaker": "Haru",
@@ -4650,7 +4650,7 @@
           {
             "speaker": "Ms. Emma",
             "en": "Nice job, Riko. You told us your source, so we can check it, too.",
-            "ja": "よく できたわね、リコ。情報源を おしえて くれたから、みんなも たしかめられるわ。"
+            "ja": "よく できたわね、リコ。じょうほうげんを おしえて くれたから、みんなも たしかめられるわ。"
           },
           {
             "speaker": "Birimo",
@@ -4659,7 +4659,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "リコが オズウィンさんの やくを するよ。オズウィンさんに 本で 読んだ ことを つたえよう。According to this book, ～. で 情報源を つけて 話そう。オズウィンさんが「Where did you find that?」と きいたら 本の なまえや しょうを こたえよう。6 かい いじょう やりとり しよう",
+          "goalJa": "リコが オズウィンさんの やくを するよ。オズウィンさんに 本で 読んだ ことを つたえよう。According to this book, ～. で じょうほうげんを つけて 話そう。オズウィンさんが「Where did you find that?」と きいたら 本の なまえや しょうを こたえよう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Mr. Oswin. Hello, young one! What did you find in my library today?",
           "targetExpressions": [
             "According to this book, lanternfish swim up at night to eat.",
@@ -4677,16 +4677,16 @@
               },
               "answers": [
                 {
-                  "en": "Yes! According to this book, lanternfish swim up at night to eat.",
-                  "ja": "うん！ この ほんに よると、ハダカイワシは よるに えさを たべに うえへ およいで いくんだって。",
+                  "en": "Look! According to this book, lanternfish swim up at night to eat.",
+                  "ja": "みて！ この ほんに よると、ハダカイワシは よるに えさを たべに うえへ およいで いくんだって。",
                   "reply": {
                     "en": "Ho ho! That's a wonderful fact.",
                     "ja": "ほっほっ！ すばらしい はなしじゃ。"
                   }
                 },
                 {
-                  "en": "Yes! According to this book, lanternfish swim up at night to eat. Isn't that cool?",
-                  "ja": "うん！ この ほんに よると、ハダカイワシは よるに えさを たべに うえへ およいで いくんだって。すごいでしょ？",
+                  "en": "Look! According to this book, lanternfish swim up at night to eat. Isn't that cool?",
+                  "ja": "みて！ この ほんに よると、ハダカイワシは よるに えさを たべに うえへ およいで いくんだって。すごいでしょ？",
                   "reply": {
                     "en": "Very cool! They swim a long way.",
                     "ja": "とても すごいね！ ながい みちのりを およぐんじゃ。"
@@ -5137,7 +5137,7 @@
           },
           {
             "en": "Does it show its sources? ― No, it doesn't. Let's check a book, too.",
-            "ja": "情報源は のって いる？ ― ううん、のって ない。本でも たしかめよう。"
+            "ja": "じょうほうげんは のって いる？ ― ううん、のって ない。本でも たしかめよう。"
           },
           {
             "en": "Is this website reliable? ― I don't think so, because it doesn't say who wrote it.",
@@ -5247,7 +5247,7 @@
           {
             "speaker": "Haru",
             "en": "Does it show its sources?",
-            "ja": "情報源は のって いる？"
+            "ja": "じょうほうげんは のって いる？"
           },
           {
             "speaker": "Birimo",
@@ -5267,7 +5267,7 @@
           {
             "speaker": "Birimo",
             "en": "Oh no! I almost believed it. From now on, I'll check my sources!",
-            "ja": "ああ！ もう すこしで しんじる ところだった。これからは 情報源を たしかめるよ！"
+            "ja": "ああ！ もう すこしで しんじる ところだった。これからは じょうほうげんを たしかめるよ！"
           }
         ],
         "aiTask": {
@@ -5770,7 +5770,7 @@
           },
           {
             "en": "What will we do after that? ― Finally, we'll compare our sources and share what we found.",
-            "ja": "その あとは なにを するの？ ― さいごに、情報源を くらべて、わかった ことを 発表するよ。"
+            "ja": "その あとは なにを するの？ ― さいごに、じょうほうげんを くらべて、わかった ことを 発表するよ。"
           },
           {
             "en": "How long will it take? ― It will take about three weeks.",
@@ -5887,7 +5887,7 @@
           {
             "speaker": "Haru",
             "en": "Finally, we'll compare our sources and share what we found.",
-            "ja": "さいごに、情報源を くらべて、わかった ことを 発表するよ。"
+            "ja": "さいごに、じょうほうげんを くらべて、わかった ことを 発表するよ。"
           },
           {
             "speaker": "Birimo",
@@ -6581,11 +6581,11 @@
           {
             "speaker": "Riko",
             "en": "In Mr. Oswin's book from the Research Center. He always says, Check your sources!",
-            "ja": "オズウィンさんの 研究センターの 本だよ。オズウィンさんは いつも「情報源を たしかめて！」って いうもんね。"
+            "ja": "研究センターから きた、オズウィンさんの 本だよ。オズウィンさんは いつも「じょうほうげんを たしかめて！」って いうもんね。"
           }
         ],
         "aiTask": {
-          "goalJa": "ハルが ルミの やくを するよ。ルミが ながい せつめいを するよ。In short, ～. で 1 文に まとめよう。ルミが「Where did you find that?」と きいたら 情報源を こたえよう。6 かい いじょう やりとり しよう",
+          "goalJa": "ハルが ルミの やくを するよ。ルミが ながい せつめいを するよ。In short, ～. で 1 文に まとめよう。ルミが「Where did you find that?」と きいたら じょうほうげんを こたえよう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Lumi. I read a long page about anglerfish! They live in the dark, they have a light, they stay very still, and they wait and wait!",
           "targetExpressions": [
             "In short, anglerfish use light to catch food.",
@@ -7229,7 +7229,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "リコが ヴェイル博士の 記事の やくを するよ。ヴェイル博士の 記事に ついて 話そう。The main point is that ～. で 要点を いい、博士が「Is that a main point or a detail?」と きいたら こたえよう。6 かい いじょう やりとり しよう",
+          "goalJa": "リコが ヴェイル博士の やくを するよ。ヴェイル博士の 記事に ついて 話そう。The main point is that ～. で 要点を いい、博士が「Is that a main point or a detail?」と きいたら こたえよう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Dr. Vale. Here's my article! Read the headline. What's the main point of this article?",
           "targetExpressions": [
             "The main point is that the ocean needs protecting.",
@@ -7492,7 +7492,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Kiko says, The main point is that the ocean needs protecting. According to the article, scientists have found plastic even in the deepest trench. Birimo says, No way!",
-            "subtitleJa": "キコちゃん「いちばん 大切な ことは、海を まもる ひつようが ある と いう こと。記事に よると、いちばん ふかい 海溝でも プラスチックが 見つかったんだって。」 ビリモ「うそでしょ！」",
+            "subtitleJa": "キコちゃん「いちばん 大切な ことは、海を まもる ひつようが ある と いう こと。記事に よると、いちばん ふかい 海こうでも プラスチックが 見つかったんだって。」 ビリモ「うそでしょ！」",
             "subtitleEn": "Kiko says, The main point is that the ocean needs protecting. According to the article, scientists have found plastic even in the deepest trench. Birimo says, No way!",
             "gesture": "open_hands",
             "slide": {
@@ -8764,9 +8764,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Kiko says, Oh no! Dr. Vale talks so fast. I can't write every word! Riko says, No, just the keywords. Look at mine.",
+            "say": "Kiko says, Oh no! Dr. Vale talks so fast. I can't write every word! Riko says, Do you need to write every word? No, just the keywords. Look at mine.",
             "subtitleJa": "キコちゃん「たいへん！ ヴェイル はかせ、はなすのが すごく はやい。ぜんぶ かけないよ！」 リコちゃん「キーワードだけで いいの。わたしのを 見て。」",
-            "subtitleEn": "Kiko says, Oh no! Dr. Vale talks so fast. I can't write every word! Riko says, No, just the keywords. Look at mine.",
+            "subtitleEn": "Kiko says, Oh no! Dr. Vale talks so fast. I can't write every word! Riko says, Do you need to write every word? No, just the keywords. Look at mine.",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
@@ -9158,7 +9158,7 @@
           {
             "speaker": "Ms. Emma",
             "en": "Wonderful, everyone! Look, the Lamp of Knowledge is glowing!",
-            "ja": "みんな すばらしい！ 見て、ちえの ランプが ひかって いるわ！"
+            "ja": "みんな すばらしい！ 見て、ちしきの ランプが ひかって いるわ！"
           },
           {
             "speaker": "Riko",
@@ -9167,7 +9167,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ハルが ルミの 30の やくを するよ。ルミの 30 秒 まとめチャレンジ！ しらべた ことを In short, ～. / The main point is that ～. で みじかく まとめよう。ルミが「Where did you find that?」と きいたら 情報源を こたえよう。6 かい いじょう やりとり しよう",
+          "goalJa": "ハルが ルミの やくを するよ。ルミの 30 秒 まとめチャレンジ！ しらべた ことを In short, ～. / The main point is that ～. で みじかく まとめよう。ルミが「Where did you find that?」と きいたら じょうほうげんを こたえよう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Lumi. Welcome to the Summary Challenge! Here's a sand timer. Are you ready?",
           "targetExpressions": [
             "Can you summarize it in 30 seconds?",
@@ -9213,7 +9213,7 @@
                   "ja": "つまり、チョウチンアンコウは ひかりを つかって えさを つかまえるんだ。",
                   "reply": {
                     "en": "Ding! Just in time! Wonderful!",
-                    "ja": "チーン！ ちょうど まにあった！ すばらしい！"
+                    "ja": "チリン！ ちょうど まにあった！ すばらしい！"
                   }
                 },
                 {
@@ -9221,7 +9221,7 @@
                   "ja": "つまり、チョウチンアンコウは ひかりを つかって えさを つかまえるんだ。じっと して まって いるの。",
                   "reply": {
                     "en": "Ding! Short and clear! Wonderful!",
-                    "ja": "チーン！ みじかくて わかりやすい！ すばらしい！"
+                    "ja": "チリン！ みじかくて わかりやすい！ すばらしい！"
                   }
                 }
               ]
@@ -9470,7 +9470,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Here's the point. Topic, main point, and one or two details. Say your source. Look! The Lamp of Knowledge glows. A third pearl!",
-            "subtitleJa": "ポイント。テーマ、いちばん 大切な こと、こまかい ことを 1つか 2つ。どこで しらべたかも いおう。見て！ ちえの ランプが ひかって いる。しんじゅ 3つめ！",
+            "subtitleJa": "ポイント。テーマ、いちばん 大切な こと、こまかい ことを 1つか 2つ。どこで しらべたかも いおう。見て！ ちしきの ランプが ひかって いる。しんじゅ 3つめ！",
             "subtitleEn": "Here's the point. Topic, main point, and one or two details. Say your source. Look! The Lamp of Knowledge glows. A third pearl!",
             "gesture": "nod",
             "slide": {
@@ -9838,7 +9838,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "リコが ヴェイル博士の まえでの やくを するよ。ヴェイル博士の まえで 発表の はじめを 練習しよう。あいさつ → しつもん → Today, I'd like to talk about ～. の じゅんで いおう。博士が「Why did you choose that topic?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
+          "goalJa": "リコが ヴェイル博士の やくを するよ。ヴェイル博士の まえで 発表の はじめを 練習しよう。あいさつ → しつもん → Today, I'd like to talk about ～. の じゅんで いおう。博士が「Why did you choose that topic?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Dr. Vale. Welcome to the stage of the Great Dome! Let's practice your opening. How will you start?",
           "targetExpressions": [
             "Today, I'd like to talk about the deep sea.",
@@ -10101,7 +10101,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Kiko says, Today, I'd like to talk about the deep sea. Then Haru tries. Did you know that giant squid have eyes as big as dinner plates? Birimo says, No way! Tell us more!",
-            "subtitleJa": "キコちゃん「きょうは 深海に ついて おはなし したいと おもいます。」 つぎに ハルくん。「ダイオウイカの 目は ディナーの おさらくらい 大きいって しって いましたか？」 ビリモ「うそでしょ！ もっと おしえて！」",
+            "subtitleJa": "キコちゃん「きょうは 深海に ついて おはなし したいと おもいます。」 つぎに ハルくん。「ダイオウイカの 目は 夕ごはんの おさらくらい 大きいって しって いましたか？」 ビリモ「うそでしょ！ もっと おしえて！」",
             "subtitleEn": "Kiko says, Today, I'd like to talk about the deep sea. Then Haru tries. Did you know that giant squid have eyes as big as dinner plates? Birimo says, No way! Tell us more!",
             "gesture": "open_hands",
             "slide": {
@@ -10253,7 +10253,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Did you know that giant squid have eyes as big as dinner plates?",
-            "subtitleJa": "「ダイオウイカの 目は ディナーの おさらくらい 大きいって しって いましたか？」",
+            "subtitleJa": "「ダイオウイカの 目は 夕ごはんの おさらくらい 大きいって しって いましたか？」",
             "subtitleEn": "Did you know that giant squid have eyes as big as dinner plates?",
             "gesture": "nod",
             "slide": {
@@ -10383,7 +10383,7 @@
         },
         {
           "en": "Put your cards in order on the table.",
-          "ja": "つくえの 上に カードを じゅんばんに ならべて。",
+          "ja": "テーブルの 上に カードを じゅんばんに ならべて。",
           "action": "ひだりから みぎへ カードを おく まね",
           "emoji": "🗂️"
         }
@@ -10993,7 +10993,7 @@
         "expressions": [
           {
             "en": "As you can see in this picture, the anglerfish has a glowing light.",
-            "ja": "この しゃしんで わかる ように、チョウチンアンコウには ひかる 光が あります。",
+            "ja": "この しゃしんで わかる ように、チョウチンアンコウには ひかる ライトが あります。",
             "core": true
           },
           {
@@ -11106,7 +11106,7 @@
           {
             "speaker": "Riko",
             "en": "As you can see in this picture, the anglerfish has a glowing light.",
-            "ja": "この しゃしんで わかる ように、チョウチンアンコウには ひかる 光が あります。"
+            "ja": "この しゃしんで わかる ように、チョウチンアンコウには ひかる ライトが あります。"
           },
           {
             "speaker": "Haru",
@@ -11394,7 +11394,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Riko says, As you can see in this picture, the anglerfish has a glowing light. Look at this graph. It shows that light gets weaker as we go deeper.",
-            "subtitleJa": "リコちゃん「この しゃしんで わかる ように、チョウチンアンコウには ひかる 光が あります。この グラフを 見て ください。ふかく なるほど 光が よわく なる ことが わかります。」",
+            "subtitleJa": "リコちゃん「この しゃしんで わかる ように、チョウチンアンコウには ひかる ライトが あります。この グラフを 見て ください。ふかく なるほど 光が よわく なる ことが わかります。」",
             "subtitleEn": "Riko says, As you can see in this picture, the anglerfish has a glowing light. Look at this graph. It shows that light gets weaker as we go deeper.",
             "gesture": "open_hands",
             "slide": {
@@ -11514,7 +11514,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Repeat after me. As you can see in this picture, the anglerfish has a glowing light.",
-            "subtitleJa": "まねして いってね。「この しゃしんで わかる ように、チョウチンアンコウには ひかる 光が あります。」",
+            "subtitleJa": "まねして いってね。「この しゃしんで わかる ように、チョウチンアンコウには ひかる ライトが あります。」",
             "subtitleEn": "Repeat after me. As you can see in this picture, the anglerfish has a glowing light.",
             "gesture": "nod",
             "slide": {
@@ -12453,11 +12453,11 @@
           {
             "speaker": "Riko",
             "en": "Look! The Lamp of Knowledge is glowing. It's the fourth pearl!",
-            "ja": "見て！ ちえの ランプが ひかってる。しんじゅ 4つめだ！"
+            "ja": "見て！ ちしきの ランプが ひかってる。しんじゅ 4つめだ！"
           }
         ],
         "aiTask": {
-          "goalJa": "リコが オズウィンさんの まえでの やくを するよ。オズウィンさんの まえで 発表の 練習を しよう。Speak slowly. Pause after each point. を まもって 話し、オズウィンさんが「How can you make it better?」と きいたら くふうを こたえよう。6 かい いじょう やりとり しよう",
+          "goalJa": "リコが オズウィンさんの やくを するよ。オズウィンさんの まえで 発表の 練習を しよう。Speak slowly. Pause after each point. を まもって 話し、オズウィンさんが「How can you make it better?」と きいたら くふうを こたえよう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Mr. Oswin. It's rehearsal day, young one! What's your plan for a good talk?",
           "targetExpressions": [
             "Speak slowly. Pause after each point.",
@@ -13128,7 +13128,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "キコが ルミの やくを するよ。ルミが 発表を きいて しつもんするよ。That's a great question. Let me explain. で こたえて、りゆうも 言おう。ルミが「Where did you find that?」と きいたら 情報源を こたえよう。6 かい いじょう やりとり しよう",
+          "goalJa": "キコが ルミの やくを するよ。ルミが 発表を きいて しつもんするよ。That's a great question. Let me explain. で こたえて、りゆうも 言おう。ルミが「Where did you find that?」と きいたら じょうほうげんを こたえよう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Lumi. I listened to your talk! I have a question. Why is it so dark here?",
           "targetExpressions": [
             "That's a great question. Let me explain.",
@@ -13719,7 +13719,7 @@
           "4°C",
           "350°C"
         ],
-        "tipJa": "温度の 読みかた。°C は degrees と 読むよ。−2°C ＝ minus two degrees（マイナスは minus）、4°C ＝ four degrees（深海の 水）、350°C ＝ three hundred fifty degrees（海の そこの 温泉）。1 ど の ときだけ degree、ほかは degrees と s が つくよ（minus two degrees も）。"
+        "tipJa": "温度の 読みかた。°C は degrees と 読むよ。−2°C ＝ minus two degrees（マイナスは minus）、4°C ＝ four degrees（深海の 水）、350°C ＝ three hundred fifty degrees（海の そこの おんせん）。1 ど の ときだけ degree、ほかは degrees と s が つくよ（minus two degrees も）。"
       },
       "vocab": [
         {
@@ -13985,7 +13985,7 @@
             "kind": "goal",
             "lang": "en",
             "say": "Our goal today. Don't know for sure? Be honest! Say, I'm not sure, but I think. Then check the facts.",
-            "subtitleJa": "きょうの ゴール。たしかに わからない？ 正直に いおう！「よく わからないけど、～だと おもう。」と いって、じじつを たしかめよう。",
+            "subtitleJa": "きょうの ゴール。はっきり わからない？ 正直に いおう！「よく わからないけど、～だと おもう。」と いって、じじつを たしかめよう。",
             "subtitleEn": "Our goal today. Don't know for sure? Be honest! Say, I'm not sure, but I think. Then check the facts.",
             "gesture": "point",
             "slide": {
@@ -14812,7 +14812,7 @@
             "kind": "phonics",
             "lang": "en",
             "say": "Twenty-seven centimeters, an eye as big as a plate! Eleven kilometers, about as deep as the Mariana Trench. Your turn! Thirteen meters. Twenty-seven centimeters. Eleven kilometers.",
-            "subtitleJa": "twenty-seven centimeters は お皿くらいの 目！ eleven kilometers は マリアナ海溝くらいの ふかさ。あなたの ばん！ 13 メートル。27 センチ。11 キロ。",
+            "subtitleJa": "twenty-seven centimeters は お皿くらいの 目！ eleven kilometers は マリアナかいこうくらいの ふかさ。あなたの ばん！ 13 メートル。27 センチ。11 キロ。",
             "subtitleEn": "Twenty-seven centimeters, an eye as big as a plate! Eleven kilometers, about as deep as the Mariana Trench. Your turn! Thirteen meters. Twenty-seven centimeters. Eleven kilometers.",
             "gesture": "point",
             "slide": {
@@ -15119,7 +15119,7 @@
           {
             "speaker": "Birimo",
             "en": "I'm playing Mr. Oswin! Check your sources, young one!",
-            "ja": "ぼく、オズウィンさんの やく！ 情報源を たしかめなさい、わかい 人！"
+            "ja": "ぼく、オズウィンさんの やく！ じょうほうげんを たしかめなさい、わかい 人！"
           },
           {
             "speaker": "Kiko",
@@ -15491,9 +15491,9 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Three point eight kilometers. The dot is point. That's Deep Sea City! One hundred kilometers per hour, in each hour. Your turn! Four hundred times. Three point eight kilometers. One hundred kilometers per hour.",
+            "say": "Three point eight kilometers. The dot is point. That's Deep Sea City! One hundred kilometers per hour. Per hour means in each hour. Your turn! Four hundred times. Three point eight kilometers. One hundred kilometers per hour.",
             "subtitleJa": "three point eight kilometers。てんは point。しんかいの みやこの ふかさ だよ！ one hundred kilometers per hour。per hour は 1 じかん あたり。あなたの ばん！ 400 ばい。3.8 キロ。じそく 100 キロ。",
-            "subtitleEn": "Three point eight kilometers. The dot is point. That's Deep Sea City! One hundred kilometers per hour, in each hour. Your turn! Four hundred times. Three point eight kilometers. One hundred kilometers per hour.",
+            "subtitleEn": "Three point eight kilometers. The dot is point. That's Deep Sea City! One hundred kilometers per hour. Per hour means in each hour. Your turn! Four hundred times. Three point eight kilometers. One hundred kilometers per hour.",
             "gesture": "point",
             "slide": {
               "title": "Sounds",
@@ -16171,7 +16171,7 @@
             "kind": "phonics",
             "lang": "en",
             "say": "Sound review! Three thousand eight hundred meters. Ecology. The study of living things and the places around them. The strong beat is on COL. Ecology.",
-            "subtitleJa": "おとの ふりかえり！ three thousand eight hundred meters。ecology は 生きものと まわりの ばしょを 学ぶ こと。COL の ところを つよく。イ・コー・ラ・ジー。",
+            "subtitleJa": "おとの ふりかえり！ three thousand eight hundred meters。ecology は 生きものと まわりの ばしょを 学ぶ こと。COL の ところを つよく。イ・カー・ラ・ジー。",
             "subtitleEn": "Sound review! Three thousand eight hundred meters. Ecology. The study of living things and the places around them. The strong beat is on COL. Ecology.",
             "gesture": "point",
             "slide": {
@@ -16520,7 +16520,7 @@
           {
             "speaker": "Birimo",
             "en": "I'm playing Mr. Oswin! Check your sources, young ones!",
-            "ja": "ぼく、オズウィンさんの やく！ 情報源を たしかめなさい、わかい みなさん！"
+            "ja": "ぼく、オズウィンさんの やく！ じょうほうげんを たしかめなさい、わかい みなさん！"
           }
         ],
         "aiTask": {
@@ -16842,9 +16842,9 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "Sound review! Biodiversity. Bio means life, so, many different kinds of living things. Compare. The second part is strong. Compare!",
-            "subtitleJa": "おとの ふりかえり！ biodiversity。bio は いのち。だから、いろいろな しゅるいの 生きもの。compare は うしろを つよく。コン・ペア！",
-            "subtitleEn": "Sound review! Biodiversity. Bio means life, so, many different kinds of living things. Compare. The second part is strong. Compare!",
+            "say": "Sound review! Biodiversity. Bio means life. Biodiversity means many different kinds of living things. Compare. The second part is strong. Compare!",
+            "subtitleJa": "おとの ふりかえり！ biodiversity。bio は いのち。biodiversity は いろいろな しゅるいの 生きもの。compare は うしろを つよく。コン・ペア！",
+            "subtitleEn": "Sound review! Biodiversity. Bio means life. Biodiversity means many different kinds of living things. Compare. The second part is strong. Compare!",
             "gesture": "point",
             "slide": {
               "title": "Sounds",
@@ -17133,7 +17133,7 @@
         },
         {
           "en": "trench",
-          "ja": "海溝（海の そこの とても ふかい みぞ）",
+          "ja": "かいこう（海の そこの とても ふかい みぞ）",
           "emoji": "🌊",
           "abstract": true
         },
@@ -17157,7 +17157,7 @@
           {
             "speaker": "Kiko",
             "en": "Look at this photo. There's a plastic bag at the bottom of the trench!",
-            "ja": "この しゃしん 見て。海溝の そこに プラスチックの ふくろが ある！"
+            "ja": "この しゃしん 見て。かいこうの そこに プラスチックの ふくろが ある！"
           },
           {
             "speaker": "Birimo",
@@ -17167,7 +17167,7 @@
           {
             "speaker": "Ms. Emma",
             "en": "Plastic can travel a long way in the ocean. Scientists have found plastic even in the deepest trench.",
-            "ja": "プラスチックは 海の 中を とおくまで ながれて いくの。いちばん ふかい 海溝でも 見つかって いるのよ。"
+            "ja": "プラスチックは 海の 中を とおくまで ながれて いくの。いちばん ふかい かいこうでも 見つかって いるのよ。"
           },
           {
             "speaker": "Haru",
@@ -17380,7 +17380,7 @@
             "kind": "greet",
             "lang": "en",
             "say": "Hello, everyone! Last time, we compared three sources. Today, Dr. Vale shows us a surprising photo from a very deep trench.",
-            "subtitleJa": "みんな、こんにちは！ まえの かいは、3 つの しりょうを くらべたね。きょうは ヴェイル博士が、とても ふかい 海溝の びっくりする しゃしんを 見せて くれるよ。",
+            "subtitleJa": "みんな、こんにちは！ まえの かいは、3 つの しりょうを くらべたね。きょうは ヴェイル博士が、とても ふかい かいこうの びっくりする しゃしんを 見せて くれるよ。",
             "subtitleEn": "Hello, everyone! Last time, we compared three sources. Today, Dr. Vale shows us a surprising photo from a very deep trench.",
             "gesture": "wave",
             "slide": {
@@ -17428,7 +17428,7 @@
             "kind": "words",
             "lang": "en",
             "say": "Trench. A very deep, long valley at the bottom of the sea. Down, down, down. Trench!",
-            "subtitleJa": "trench。海の そこに ある、とても ふかくて 長い たに。下へ、下へ、下へ。海溝！",
+            "subtitleJa": "trench。海の そこに ある、とても ふかくて 長い たに。下へ、下へ、下へ。かいこう！",
             "subtitleEn": "Trench. A very deep, long valley at the bottom of the sea. Down, down, down. Trench!",
             "gesture": "point",
             "slide": {
@@ -17476,7 +17476,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Kiko points at the photo. There's a plastic bag at the bottom of the trench! Birimo gasps. How did it get all the way down there?",
-            "subtitleJa": "キコちゃんが しゃしんを ゆびさす。「海溝の そこに プラスチックの ふくろが ある！」 ビリモが びっくり。「どうやって あんな 下まで いったの？」",
+            "subtitleJa": "キコちゃんが しゃしんを ゆびさす。「かいこうの そこに プラスチックの ふくろが ある！」 ビリモが びっくり。「どうやって あんな 下まで いったの？」",
             "subtitleEn": "Kiko points at the photo. There's a plastic bag at the bottom of the trench! Birimo gasps. How did it get all the way down there?",
             "gesture": "open_hands",
             "slide": {
@@ -17555,9 +17555,9 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "If you take notes, pause here, you can remember more. Zoology,, the study of animals. Two hundred meters. Your turn! Evidence. Zoology. Two hundred meters.",
+            "say": "If you take notes, pause here, you can remember more. Zoology, the study of animals. Two hundred meters. Your turn! Evidence. Zoology. Two hundred meters.",
             "subtitleJa": "If you take notes の あとで ひと休み、you can remember more。zoology は OL を つよく、どうぶつを 学ぶ こと。two hundred meters。あなたの ばん！ evidence。zoology。200 メートル。",
-            "subtitleEn": "If you take notes, pause here, you can remember more. Zoology,, the study of animals. Two hundred meters. Your turn! Evidence. Zoology. Two hundred meters.",
+            "subtitleEn": "If you take notes, pause here, you can remember more. Zoology, the study of animals. Two hundred meters. Your turn! Evidence. Zoology. Two hundred meters.",
             "gesture": "point",
             "slide": {
               "title": "Sounds",
@@ -17691,7 +17691,7 @@
             "kind": "check",
             "lang": "en",
             "say": "Quiz time! Where have scientists found plastic? A, only on the beach. B, even in the deepest trench. Think!",
-            "subtitleJa": "クイズ！ かがくしゃは どこで プラスチックを 見つけた？ A、すなはま だけ。B、いちばん ふかい 海溝でも。かんがえて！",
+            "subtitleJa": "クイズ！ かがくしゃは どこで プラスチックを 見つけた？ A、すなはま だけ。B、いちばん ふかい かいこうでも。かんがえて！",
             "subtitleEn": "Quiz time! Where have scientists found plastic? A, only on the beach. B, even in the deepest trench. Think!",
             "gesture": "think",
             "slide": {
@@ -17898,7 +17898,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "リコが ルミの やくを するよ。ルミと いっしょに 発表げんこうを 考えよう。Today, I'd like to talk about ～. で はじめて In conclusion, ～. で おわろう。ルミが「Where did you find that?」と きいたら 情報源を こたえよう。ほんとうの なまえや じゅうしょは いわなくて いいよ（ものがたりの なまえで いいよ）。6 かい いじょう やりとり しよう",
+          "goalJa": "リコが ルミの やくを するよ。ルミと いっしょに 発表げんこうを 考えよう。Today, I'd like to talk about ～. で はじめて In conclusion, ～. で おわろう。ルミが「Where did you find that?」と きいたら じょうほうげんを こたえよう。ほんとうの なまえや じゅうしょは いわなくて いいよ（ものがたりの なまえで いいよ）。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Lumi. Let's write a script about lanternfish together! How should we start?",
           "targetExpressions": [
             "Today, I'd like to talk about lanternfish. In conclusion, they are small but very important.",
@@ -18225,9 +18225,9 @@
           {
             "kind": "phonics",
             "lang": "en",
-            "say": "First, pause here, it tells us where lanternfish live. Archaeologist,, someone who studies things from long ago. Thirteen meters. Your turn! Presentation. Archaeologist. Thirteen meters.",
+            "say": "First, pause here, it tells us where lanternfish live. Archaeologist, someone who studies things from long ago. Thirteen meters. Your turn! Presentation. Archaeologist. Thirteen meters.",
             "subtitleJa": "First の あとで ひと休み、it tells us where lanternfish live。archaeologist は OL を つよく。むかしの ものを 学ぶ 人。thirteen meters。あなたの ばん！ presentation。archaeologist。13 メートル。",
-            "subtitleEn": "First, pause here, it tells us where lanternfish live. Archaeologist,, someone who studies things from long ago. Thirteen meters. Your turn! Presentation. Archaeologist. Thirteen meters.",
+            "subtitleEn": "First, pause here, it tells us where lanternfish live. Archaeologist, someone who studies things from long ago. Thirteen meters. Your turn! Presentation. Archaeologist. Thirteen meters.",
             "gesture": "point",
             "slide": {
               "title": "Sounds",
@@ -18430,7 +18430,7 @@
           },
           {
             "en": "Look at this old door! ― It's locked. Where does it go?",
-            "ja": "この 古い 扉を 見て！ ― かぎが かかってる。どこへ つづいて いるんだろう？"
+            "ja": "この 古い とびらを 見て！ ― かぎが かかってる。どこへ つづいて いるんだろう？"
           }
         ],
         "testPoints": [
@@ -18453,13 +18453,13 @@
         },
         {
           "en": "Trace the dragon on the door with your finger.",
-          "ja": "扉の ドラゴンを ゆびで なぞって。",
+          "ja": "とびらの ドラゴンを ゆびで なぞって。",
           "action": "ゆびで 大きく くねくね なぞる",
           "emoji": "🐉"
         },
         {
           "en": "Push the door gently. It's locked!",
-          "ja": "扉を そっと おして。かぎが かかってる！",
+          "ja": "とびらを そっと おして。かぎが かかってる！",
           "action": "りょうてで そっと おして くびを かしげる",
           "emoji": "🔒"
         }
@@ -18492,7 +18492,7 @@
       "vocab": [
         {
           "en": "carved door",
-          "ja": "絵が ほられた 扉",
+          "ja": "絵が ほられた とびら",
           "emoji": "🚪",
           "core": true
         },
@@ -18516,7 +18516,7 @@
       "teacherScript": "Hello, everyone! Last time, we said, Today, I'd like to talk about lanternfish. In conclusion, they are small but very important. Tomorrow is the Research Festival, and soon we will say goodbye to Deep Sea City. Today, Lumi takes us on a goodbye tour, together with Dr. Vale. We wave to the glowing fish in the aquarium hall. We visit the Research Center, where we chose our research questions. At the Coral Library, Mr. Oswin waves one slow flipper. Lumi asks, What did you learn here? Riko thinks for a moment and gives a short answer. In short, we learned how to research, summarize and present. Say it with me. In short, we learned how to research, summarize and present. Great! Let's read Lumi's goodbye card. \"Dear young researchers, thank you for visiting Deep Sea City! When you arrived, you asked so many questions. Why is it dark? Why do some animals glow? Then you found out the answers. You read books, checked websites and interviewed Mr. Oswin and Dr. Vale. You learned to say where you found each fact. You made short summaries and clear notes. You gave talks, and you answered questions honestly, even when you weren't sure. You also learned how to protect the deep sea. Most of all, you learned that every good answer begins with a good question. Keep asking, and let's find out together! Your friend, Lumi\" Who did the friends interview? Mr. Oswin and Dr. Vale. What begins with a good question? Every good answer. At the very back of the Great Dome, Kiko suddenly stops. There is a tall old door. It is carved with dragons, castles, rabbits and stars. Kiko pushes it gently, but it is locked. Lumi says quietly, Nobody knows where it goes. Now, phonics. Let's review. Symbiosis means two living things helping each other. Summary has a strong first part, summary. In short, pause, the deep sea is dark and cold. Technology means using science to make useful tools and machines. 400 times is four hundred times. Next time, it's the big Research Festival in the Great Dome!",
       "conversation": {
         "scene": "A goodbye tour of Deep Sea City and a mysterious old door",
-        "sceneJa": "しんかいの都の さよならツアーと ふしぎな 古い 扉",
+        "sceneJa": "しんかいの都の さよならツアーと ふしぎな 古い とびら",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -18536,7 +18536,7 @@
           {
             "speaker": "Kiko",
             "en": "I loved the Coral Library because Mr. Oswin helped us check our sources.",
-            "ja": "サンゴ図書館。オズウィンさんが 情報源を たしかめるのを たすけて くれたから。"
+            "ja": "サンゴ図書館。オズウィンさんが じょうほうげんを たしかめるのを たすけて くれたから。"
           },
           {
             "speaker": "Birimo",
@@ -18546,7 +18546,7 @@
           {
             "speaker": "Kiko",
             "en": "Wait, look at this old door! It has dragons, castles, rabbits and stars on it.",
-            "ja": "まって、この 古い 扉を 見て！ ドラゴンと おしろと うさぎと 星が ほって ある。"
+            "ja": "まって、この 古い とびらを 見て！ ドラゴンと おしろと うさぎと 星が ほって ある。"
           },
           {
             "speaker": "Haru",
@@ -18853,7 +18853,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Haru asks, What was your favorite place, Kiko? Kiko says, I loved the Coral Library because Mr. Oswin helped us check our sources.",
-            "subtitleJa": "ハルくん「キコの いちばん すきな 場所は どこだった？」 キコちゃん「サンゴ図書館。オズウィンさんが 情報源を たしかめるのを たすけて くれたから。」",
+            "subtitleJa": "ハルくん「キコの いちばん すきな 場所は どこだった？」 キコちゃん「サンゴ図書館。オズウィンさんが じょうほうげんを たしかめるのを たすけて くれたから。」",
             "subtitleEn": "Haru asks, What was your favorite place, Kiko? Kiko says, I loved the Coral Library because Mr. Oswin helped us check our sources.",
             "gesture": "open_hands",
             "slide": {
@@ -18869,7 +18869,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Then Kiko stops. Look at this old door! Haru pushes it. It's locked. Where does it go?",
-            "subtitleJa": "そのとき キコちゃんが たちどまる。「この 古い 扉を 見て！」 ハルくんが おして みる。「かぎが かかってる。どこへ つづいて いるんだろう？」",
+            "subtitleJa": "そのとき キコちゃんが たちどまる。「この 古い とびらを 見て！」 ハルくんが おして みる。「かぎが かかってる。どこへ つづいて いるんだろう？」",
             "subtitleEn": "Then Kiko stops. Look at this old door! Haru pushes it. It's locked. Where does it go?",
             "gesture": "point",
             "slide": {
@@ -18937,7 +18937,7 @@
             "kind": "tpr",
             "lang": "en",
             "say": "Trace the dragon on the door with your finger. Now push the door gently. It's locked!",
-            "subtitleJa": "扉の ドラゴンを ゆびで なぞって。こんどは 扉を そっと おして。かぎが かかってる！",
+            "subtitleJa": "とびらの ドラゴンを ゆびで なぞって。こんどは とびらを そっと おして。かぎが かかってる！",
             "subtitleEn": "Trace the dragon on the door with your finger. Now push the door gently. It's locked!",
             "gesture": "mime",
             "slide": {
@@ -19005,7 +19005,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Look at this old door! It's locked. Where does it go?",
-            "subtitleJa": "「この 古い 扉を 見て！ かぎが かかってる。どこへ つづいて いるんだろう？」",
+            "subtitleJa": "「この 古い とびらを 見て！ かぎが かかってる。どこへ つづいて いるんだろう？」",
             "subtitleEn": "Look at this old door! It's locked. Where does it go?",
             "gesture": "nod",
             "slide": {
@@ -19068,7 +19068,7 @@
             "kind": "wrap",
             "lang": "en",
             "say": "Wonderful! You can sum up with In short, give a reason with because, and wonder about a mystery door. Next, go and talk with Kiko! See you!",
-            "subtitleJa": "すばらしい！ In short で まとめて、because で りゆうを いえて、なぞの 扉の ことも かんがえられたね。このあと キコちゃんと おはなし してね！ またね！",
+            "subtitleJa": "すばらしい！ In short で まとめて、because で りゆうを いえて、なぞの とびらの ことも かんがえられたね。このあと キコちゃんと おはなし してね！ またね！",
             "subtitleEn": "Wonderful! You can sum up with In short, give a reason with because, and wonder about a mystery door. Next, go and talk with Kiko! See you!",
             "gesture": "clap",
             "slide": {
@@ -19106,7 +19106,7 @@
           },
           {
             "en": "Look! The old door is opening! ― I can hear someone telling a story!",
-            "ja": "見て！ 古い 扉が ひらいて いく！ ― だれかが お話を して いる 声が きこえる！"
+            "ja": "見て！ 古い とびらが ひらいて いく！ ― だれかが お話を して いる 声が きこえる！"
           }
         ],
         "testPoints": [
@@ -19238,7 +19238,7 @@
           {
             "speaker": "Birimo",
             "en": "Look! The old door is opening!",
-            "ja": "見て！ 古い 扉が ひらいて いく！"
+            "ja": "見て！ 古い とびらが ひらいて いく！"
           },
           {
             "speaker": "Riko",
@@ -19247,7 +19247,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ビリモが ルミの やくを するよ。ルミが 研究発表会の しつもんタイムで しつもんするよ。みじかい 発表を して Thank you for listening. Are there any questions? で しめくくろう。ルミが「Where did you find that?」と きいたら 情報源を、わからない ときは I'm not sure, but ～. で こたえよう。6 かい いじょう やりとり しよう",
+          "goalJa": "ビリモが ルミの やくを するよ。ルミが 研究発表会の しつもんタイムで しつもんするよ。みじかい 発表を して Thank you for listening. Are there any questions? で しめくくろう。ルミが「Where did you find that?」と きいたら じょうほうげんを、わからない ときは I'm not sure, but ～. で こたえよう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Lumi. Welcome to the Research Festival! You're first. Please start your talk!",
           "targetExpressions": [
             "Thank you for listening. Are there any questions?",
@@ -19551,7 +19551,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Kiko says, Every good answer begins with a good question! Then the Lamp of Knowledge shines. And look! The old door is opening! I can hear someone telling a story!",
-            "subtitleJa": "キコちゃん「いい こたえは みんな、いい しつもんから はじまる！」 すると ちしきの ランプが かがやく。そして 見て！ 古い 扉が ひらいて いく！ だれかが お話を して いる 声が きこえる！",
+            "subtitleJa": "キコちゃん「いい こたえは みんな、いい しつもんから はじまる！」 すると ちしきの ランプが かがやく。そして 見て！ 古い とびらが ひらいて いく！ だれかが お話を して いる 声が きこえる！",
             "subtitleEn": "Kiko says, Every good answer begins with a good question! Then the Lamp of Knowledge shines. And look! The old door is opening! I can hear someone telling a story!",
             "gesture": "point",
             "slide": {
@@ -19684,7 +19684,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Look! The old door is opening! I can hear someone telling a story!",
-            "subtitleJa": "「見て！ 古い 扉が ひらいて いく！ だれかが お話を して いる 声が きこえる！」",
+            "subtitleJa": "「見て！ 古い とびらが ひらいて いく！ だれかが お話を して いる 声が きこえる！」",
             "subtitleEn": "Look! The old door is opening! I can hear someone telling a story!",
             "gesture": "nod",
             "slide": {
