@@ -736,3 +736,41 @@
 
 ### つぎ
 - Work list 8 の のこり: Resend と LINE の スイッチ・独自ドメイン・法務（利用規約・プライバシー の 課金の 行）・セキュリティ レビュー・エラーログ・DB の バックアップ・管理ツール・`docs/final/OWNER-TODO.md`（BILLING.md の 運営者の 手順 1〜7 を 入れる）。
+
+## 2026-12-06 Work list 8（その2）: メール・LINE・独自ドメイン・法務・セキュリティ・エラーの きろく・バックアップ・運営の 道具・OWNER-TODO
+
+### やった こと
+- **セキュリティの 見なおし**（`docs/final/SECURITY.md`）: べつの エージェントが 読むだけで すべての API・middleware・認証・課金・ヘッダーを 見て 17件 → 公開前に 必要な ものを なおした（aec343c）。
+  - AI（かいわ・としょかんの フリートーク・書く 問題の 採点・力だめしの 採点）に 回数の 上限: 同じ IP 10分 120回・サイト全体 1日 `AI_DAILY_LIMIT`（3,000）。こえたら 台本・ルールの 採点（`src/lib/conversation/aiBudget.ts`）。
+  - おためしの 子を 作るのは 同じ IP から 1時間 30人まで。暗証番号は 24時間 40回までを 追加。Vercel では `x-vercel-forwarded-for`／`x-real-ip` を IP に。
+  - **全国ランキングで ほかの 子の ニックネームは 1文字め だけ**（「は〇〇」）・内部の userId を 出さない（自分の 行は「（じぶん）」）。フレンドは そのまま。
+  - ヘッダー: HSTS（2年・includeSubDomains なし）・COOP・Permissions-Policy（カメラ・位置・支払いを ことわる）。
+  - 本番で メールの 送り方が ない とき、トークン入りの メールを ディスクに 書かない（エラーに する）。
+  - 無料体験が おわった あと、前に えらんで いた 子の 学習を 書きこまない（課金が 有効な ときだけ・記録は のこす）。
+- **エラーの きろく**（`src/lib/ops/errorLog.ts`・`docs/final/OPERATIONS.md`）: API の 共通ラッパーの エラーを 1行 JSON の ログ ＋ 表 `ErrorEvent`（同じ エラー × 1日 で 1行・30日で 消す）＋ 任意の `ERROR_WEBHOOK_URL`（1時間に 1回）。
+  ブラウザの エラーは `ErrorReporter` → `/api/client-error`（1ページ 5件・パスは `/lesson/[n]`）。こわれた 画面は `src/app/error.tsx`／`global-error.tsx`（かな）。
+  個人情報は 入れない（Prisma の 文は のこさない・メール／クエリ／トークン／長い 数字を ふせる・IP なし）。マイグレーション `20261208090000_error_event`（足すだけ）。
+- **運営ページ `/admin` の 道具**（`src/components/admin/AdminOps.tsx`・`src/lib/admin/`）: つながりの状態（値は 出さない・ドメインの ちがいも 見つける）・エラー（7日）・ご家庭を さがす（メール／F-xxxxxx。メールは ふせて 表示・URL に 入れない）・無料体験を のばす（1〜60日）・メールの テスト送信。書きかえ・削除・返金は できない（わざと）。
+- **DB の バックアップ**: `npm run db:backup`（READ ONLY・REPEATABLE READ の 1つの トランザクション・`SELECT *` で 古い スキーマでも 読める・表ごとに jsonl.gz・**AES-256-GCM で 暗号化**・manifest に 行数と SHA-256・8回分 のこす）、`npm run db:restore`（もどす 先は 手元の DB だけ・5432 は こばむ）。
+  ひみつファイルに `BACKUP_PASSPHRASE` を 足した（値は 表示して いない）。**本番の バックアップを 1回 とった**（27表・22,106行 → ドキュメント\eigo-quest-backups）・それを 手元の 5544 に もどして 行数 一致。
+- **`npm run launch:check`**（`scripts/launch-status.ts`）: 公開の 準備を OK／要確認／未設定 で（いまの 本番: OK 3・要確認 1〈メール〉・未設定 5）。
+- **独自ドメイン**: `CANONICAL_HOST` を 入れると 古い `*.vercel.app` の 画面を 独自ドメインへ 308（API・webhook は うつさない）。手順 `docs/final/DOMAIN.md`。
+- **メール・LINE の スイッチ**: コードは もう あった ので 手順書 `docs/final/EMAIL-LINE.md`（Resend の ドメイン認証〜テスト送信・LINE は run4 の 手順 ＋ Vercel の 要点）。
+- **法務**（5c3ad63）: プライバシー（契約の 状態・カード情報は 保存しない・決済代行と エラー通知の 委託・エラーの きろく 30日・バックアップ 8回分・ランキングは 1文字め・暗証番号の 回数・運営ページで できる こと）、利用規約 第5条（無料体験・自動更新・解約・返金なし・支払いの 失敗）・第11条（退会で 停止）。金額・日数・事業者・委託先は【要確認】。
+- **`docs/final/OWNER-TODO.md`**: オーナーだけが できる ことを じゅんばんに（きめる → 法務 → ドメイン → Resend → Stripe テスト → LINE → バックアップの 自動化 → エラーの 知らせ → 確認 → 本番の 課金 → 毎月）。
+
+### きめた こと
+- 運営ページからは データを 消せない・お金を うごかせない（まちがい・のっとりの 被害を 小さく）。のばす のは 無料体験だけ。
+- CSP の 全体の 制限は まだ 入れない（Next.js の インライン・音声・マイクを ぜんぶ 確かめて から。Report-Only から）。scrypt の 強さ・登録で メールの 有無が わかる 点などは 理由つきで SECURITY.md に のこした。
+- ランキングの ニックネームを かくすのは 全国だけ（フレンドは おたがいに コードを 入れた 相手）。
+- バックアップは 本番を まるごと 上書きする 道具を わざと 作らない（手元に もどして 必要な 行だけ）。
+- Vercel Hobby の 商用利用・Supabase 無料プランの 一時停止は オーナーの お金の 判断 → OWNER-TODO に【要確認】で。
+
+### たしかめた こと
+- tsc 0 エラー。vitest ぜんぶ 合格（あたらしい `tests/final-ops.test.ts` 23・security-p4 の ヘッダー）。next build 成功。
+- `scripts/final8-backup-check.ts`（使いすての DB 5544）: 取る → もどす → メール・ハッシュ・日付・JSON・行数・ちがう 合い言葉・本番には もどせない 8項目 OK。
+- `scripts/final8-ops-screens.ts`（使いすての DB ＋ next start ＋ Playwright）: マイグレーション・ヘッダー・ランキング・`/api/client-error` → ErrorEvent・`/admin`（ログイン・つながり・エラー・さがす・のばす・テストメール・cookie なしは 404）・コンソールエラー 0 の 23項目 OK。スクリーンショット `docs/final/ops/01〜02.png` を 見た。
+- check:all・a11y・kana-ui は この ステップでは 回して いない（Work list 11 で）。デプロイは して いない（本番の マイグレーション billing・error_event は つぎの デプロイで 自動）。サーバーは スクリプトが とめた（使いすての DB の コンテナも なし）。
+
+### つぎ
+- Work list 9（調べもの: 市場・競合の 価格と 無料体験・保護者が 大事に する こと・こどもの プライバシー・LINE の きまり → `docs/final/research.md`・価格の おすすめ）。OWNER-TODO の「金額」は これを 見て きめる。
