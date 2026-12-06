@@ -35,7 +35,7 @@ export function pricingRows(cfg: Pick<BillingConfig, "priceJpy" | "trialDays">):
         ? `登録した日から${cfg.trialDays}日間は無料です。カードの登録はいりません。続けるときだけ、おうちの方のページからお申し込みください。`
         : "無料体験はありません。",
     },
-    { label: "支払い方法", value: "クレジットカード（決済サービス Stripe の画面で入力します。カード番号はこのアプリには保存されません）" },
+    { label: "支払い方法", value: "クレジットカード（決済代行サービスの画面で入力します。カード番号はこのアプリには保存されません）" },
     {
       label: "支払い時期",
       value: trial

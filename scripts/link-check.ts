@@ -41,7 +41,7 @@ export function skipUrl(u: URL, origin: string): boolean {
 /** ルートの ぜんぶ（ブラウザで ひらかずに GET だけ） */
 export function allKnownRoutes(): string[] {
   const out = ["/", "/welcome", "/login", "/register", "/forgot-password", "/forgot-pin", "/who", "/parent", "/setup-pin", "/map", "/dashboard",
-    "/gacha", "/arena", "/ranking", "/library", "/stickers", "/yearly", "/terms", "/privacy", "/tokushoho", "/verify-email", "/reset-password"];
+    "/gacha", "/arena", "/ranking", "/library", "/stickers", "/yearly", "/terms", "/privacy", "/tokushoho", "/pricing", "/verify-email", "/reset-password"];
   for (const l of LESSONS) out.push(`/lesson/${l.lessonNo}`, `/recap/${l.lessonNo}`);
   for (const a of ASSESSMENTS) out.push(`/test/${a.id}`);
   for (const s of LIBRARY_INDEX.stories) out.push(`/library/story/${s.id}`);

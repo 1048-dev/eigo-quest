@@ -396,6 +396,19 @@ describe("API（テストモードで 有効）", () => {
     expect(stripe.calls.find((c) => c.path === "/v1/checkout/sessions")!.body.has("subscription_data[trial_end]")).toBe(false);
   });
 
+  it("無料体験中に 申し込んで すぐ 解約 → 申し込みなおしは 無料体験の のこりまで 請求しない（画面の 説明と おなじ）", async () => {
+    const { parentId } = await setup();
+    await call(checkout.POST as AnyHandler, "POST");
+    makeSub("sub_t", "cus_test1", parentId, { status: "canceled" });
+    await postWebhook({ id: "evt_t", type: "customer.subscription.deleted", data: { object: { id: "sub_t" } } });
+    const st = (await call(status.GET as AnyHandler, "GET")).body.billing;
+    expect(st).toMatchObject({ kind: "trial", canCheckout: true });
+    stripe.calls = [];
+    await call(checkout.POST as AnyHandler, "POST");
+    const te = Number(stripe.calls.find((c) => c.path === "/v1/checkout/sessions")!.body.get("subscription_data[trial_end]"));
+    expect(te * 1000).toBeGreaterThan(Date.now() + 9 * DAY);
+  });
+
   it("ポータル: 顧客が なければ 409、あれば URL", async () => {
     await setup();
     expect((await call(portal.POST as AnyHandler, "POST")).status).toBe(409);

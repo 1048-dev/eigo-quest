@@ -86,8 +86,9 @@ export async function createCheckout(parentId: string, baseUrl: string, d: Billi
   if (!p) throw new BillingError("NOT_FOUND", 404);
   if (!canStartCheckout(p)) throw new BillingError("ALREADY_SUBSCRIBED", 409);
   const customerId = await ensureCustomer(p, client);
-  // 2回目の 申し込み（解約の あと）は おためし なし。1回目は おためしの のこりまで 請求しない
-  const trialEnd = p.stripeSubscriptionId ? null : checkoutTrialEnd(p, cfg, now);
+  // 無料体験の のこりまで 請求しない。のこりが なければ（解約の あとの 申し込みなおし など）すぐ 請求。
+  // trialEndsAt は 1回目の サブスクで 決まり、前に もどらないので、無料体験が 2回 もらえる ことは ない
+  const trialEnd = checkoutTrialEnd(p, cfg, now);
   const session = await client.createCheckoutSession({
     parentId,
     customerId,

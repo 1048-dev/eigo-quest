@@ -49,6 +49,7 @@ export const A11Y_PAGES: { name: string; url: string }[] = [
   { name: "利用規約", url: "/terms" },
   { name: "プライバシーポリシー", url: "/privacy" },
   { name: "特定商取引法", url: "/tokushoho" },
+  { name: "料金プラン", url: "/pricing" },
 ];
 
 const LOADING_TEXT = /よみこみちゅう|じゅんびちゅう|きろくしています|読み込み中/;

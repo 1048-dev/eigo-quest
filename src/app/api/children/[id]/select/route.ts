@@ -4,7 +4,7 @@ import { ChildIdSchema } from "@/lib/api/contracts";
 import { selectChild } from "@/lib/services/parentService";
 import { parentHasAccess } from "@/lib/billing/service";
 
-const PLAN_REQUIRED_KANA = "むりょうで あそべる きかんが おわったよ。おうちの ひとに みてもらってね。";
+const PLAN_REQUIRED_KANA = "むりょうの きかんが おわったよ。おうちの ひとに みてもらってね。";
 
 const NOT_FOUND_CHILD_JA = "その こは みつからなかったよ。";
 

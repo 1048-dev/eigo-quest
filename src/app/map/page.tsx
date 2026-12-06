@@ -90,7 +90,7 @@ export default function MapPage() {
         <div className="card rpg-rivets flex items-center gap-3 p-4" role="status">
           <Portrait id="birimo" mood="worried" size={52} />
           <div>
-            <p className="text-base font-black leading-snug">むりょうで あそべる きかんが おわったよ</p>
+            <p className="text-base font-black leading-snug">むりょうの きかんが おわったよ</p>
             <p className="mt-1 text-sm text-[var(--ink-2)]">いままでの きろくは ちゃんと のこって いるよ。おうちの ひとに 「おうちの かたの ページ」を みてもらってね。</p>
           </div>
         </div>

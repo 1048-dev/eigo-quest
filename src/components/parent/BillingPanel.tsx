@@ -11,6 +11,8 @@ import Link from "next/link";
 import { FormMessage } from "@/components/account/Form";
 import { apiGet, apiPost } from "@/lib/api/client";
 import { BillingStatusResponseSchema, BillingUrlResponseSchema, type BillingInfo } from "@/lib/api/contracts";
+import { formatDateJa } from "@/lib/billing/access";
+import { priceTextJa } from "@/lib/billing/pricing";
 import type { Guard } from "./ChildCard";
 
 export const FREE_PLAN_TEXT_JA = "現在はお支払いの登録がないため、料金はかかっていません。有料プランが始まるときは、事前にお知らせし、このページから解約の手続きができるようにします。";
@@ -80,17 +82,26 @@ export function BillingPanel({ guard, onLoaded }: { guard: Guard; onLoaded?: (b:
           <div className="mt-2 flex flex-col gap-2">
             {info.canCheckout && (
               <button type="button" className="btn btn-coin w-full !py-2 text-sm" disabled={busy !== null} onClick={() => void go("checkout")}>
-                {busy === "checkout" ? "お申し込み画面を開いています…" : info.kind === "trial" ? "月額プランに申し込む（無料体験中は請求されません）" : "月額プランに申し込む"}
+                {busy === "checkout" ? "お申し込み画面を開いています…" : "月額プランに申し込む"}
               </button>
+            )}
+            {/* 定期購入の 申込みの まえに 価格・支払い時期・契約期間・解約の 方法（特定商取引法 第12条の6） */}
+            {info.canCheckout && (
+              <p className="text-[11px] leading-relaxed text-[var(--ink-2)]" data-testid="checkout-terms">
+                {priceTextJa(info.priceJpy)}・1か月ごとの自動更新。
+                {info.kind === "trial" && info.endsAt ? `無料体験中にお申し込みいただいても、${formatDateJa(new Date(info.endsAt))}までは請求されません。` : "お申し込みの日に初回分を請求します。"}
+                解約はこのページからいつでもできます。
+              </p>
             )}
             {info.canManage && (
               <button type="button" className="btn btn-ghost w-full !py-2 text-sm" disabled={busy !== null} onClick={() => void go("portal")}>
-                {busy === "portal" ? "開いています…" : "お支払いの管理・解約（カードの変更・領収書）"}
+                {busy === "portal" ? "開いています…" : "お支払いの管理・解約"}
               </button>
             )}
+            {info.canManage && <p className="text-[11px] text-[var(--ink-2)]">カードの変更・領収書・解約は、決済代行サービスの画面で行えます。</p>}
           </div>
           <p className="mt-2 text-[11px] text-[var(--ink-2)]">
-            お支払いは Stripe（決済サービス）の画面で行います。カード番号はこのアプリには保存されません。<Link href="/pricing" className="underline">料金について</Link>
+            お支払いは決済代行サービスの画面で行います。カード番号はこのアプリには保存されません。<Link href="/pricing" className="underline">料金について</Link>
           </p>
         </>
       )}
