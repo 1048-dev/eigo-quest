@@ -23,14 +23,14 @@ export const WORLD_34: LessonRolePlay[] = [
       ["I'd like to visit 〇〇.", "〇〇 に いって みたいな。", "Great! A plane from here can take you there.", "すてき！ ここから ひこうきで いけるわよ。"],
     ]),
     T("Oh, here's a gift for you. It's a little blue book. Look at the cover. Do you know what it is?", "あっ、きみに プレゼントが あるの。ちいさな あおい ほんよ。ひょうしを みて。なんだか わかる？", [
-      ["Yes! It's the Wing Stamp Book.", "うん！ つばさの スタンプちょう だね。", "That's right! It has six empty pages.", "そのとおり！ からっぽの ページが 6まい あるの。"],
-      ["No. What's this?", "ううん。これ なあに？", "It's the Wing Stamp Book! It has six empty pages.", "つばさの スタンプちょうよ！ からっぽの ページが 6まい あるの。"],
+      ["Yes! It's the Wing Stamp Book.", "うん！ ウィング・スタンプ帳 だね。", "That's right! It has six empty pages.", "そのとおり！ からっぽの ページが 6まい あるの。"],
+      ["No. What's this?", "ううん。これ なあに？", "It's the Wing Stamp Book! It has six empty pages.", "ウィング・スタンプ帳よ！ からっぽの ページが 6まい あるの。"],
     ]),
     T("Now let's switch! You're Skye, and I'm a new traveler. Hello! I just arrived!", "こんどは こうたい！ きみが スカイで、わたしが あたらしい りょこうしゃ。こんにちは！ いま ついたの！", [
       ["Welcome to the Airport of Wings!", "つばさの くうこうへ ようこそ！", "Thank you! It's beautiful!", "ありがとう！ すごく きれい！"],
       ["Hello! Welcome to the Airport of Wings!", "こんにちは！ つばさの くうこうへ ようこそ！", "Hello! What a friendly welcome!", "こんにちは！ やさしい おむかえ ありがとう！"],
     ]),
-  ], ["Let's fill the Wing Stamp Book together! Our plane is waiting!", "いっしょに つばさの スタンプちょうを うめようね！ ひこうきが まってるわ！"]),
+  ], ["Let's fill the Wing Stamp Book together! Our plane is waiting!", "いっしょに ウィング・スタンプ帳を うめようね！ ひこうきが まってるわ！"]),
 
   L(992, "birimo", [
     T("Let's pretend I'm the check-in clerk. Good morning! How can I help you?", "ぼくは チェックインの かかりの ひとって ことに しよう。おはようございます！ ごようけんを どうぞ。", [
@@ -159,7 +159,7 @@ export const WORLD_34: LessonRolePlay[] = [
     ]),
     T("What's the purpose of your visit?", "にゅうこくの もくてきは なんですか？", [
       ["Sightseeing.", "かんこう です。", "Sightseeing. Nice!", "かんこう ですね。いいですね！"],
-      ["Sightseeing. I want to see the Clock Tower.", "かんこう です。とけいだいが みたいです。", "The Clock Tower is beautiful!", "とけいだいは とても きれい ですよ！"],
+      ["Sightseeing. I want to see the Clock Tower.", "かんこう です。とけいとうが みたいです。", "The Clock Tower is beautiful!", "とけいとうは とても きれい ですよ！"],
     ]),
     T("How long will you stay?", "どのくらい たいざい しますか？", [
       ["For five days.", "いつかかん です。", "Five days. That's a good trip.", "いつかかん ですね。いい りょこう ですね。"],
@@ -297,8 +297,8 @@ export const WORLD_34: LessonRolePlay[] = [
 
   L(1003, "kiko", [
     T("Let's pretend I'm Mr. Lee at the front desk. Good morning! How can I help you?", "わたしは フロントの リーさんって ことに しよう。おはようございます！ どう なさいましたか？", [
-      ["Excuse me. Do you know where the nearest station is?", "すみません。いちばん ちかい えきが どこか しって いますか？", "Yes! It's Clock Tower Station.", "はい！ とけいだい えき です。"],
-      ["Good morning! Do you know where the nearest station is?", "おはようございます！ いちばん ちかい えきが どこか しって いますか？", "Good morning! Yes, it's Clock Tower Station.", "おはようございます！ はい、とけいだい えき です。"],
+      ["Excuse me. Do you know where the nearest station is?", "すみません。いちばん ちかい えきが どこか しって いますか？", "Yes! It's Clock Tower Station.", "はい！ クロックタワー駅 です。"],
+      ["Good morning! Do you know where the nearest station is?", "おはようございます！ いちばん ちかい えきが どこか しって いますか？", "Good morning! Yes, it's Clock Tower Station.", "おはようございます！ はい、クロックタワー駅 です。"],
     ]),
     T("It's not far from here. Anything else?", "ここから とおく ないですよ。ほかには？", [
       ["Could you tell me how to get there?", "そこへの いきかたを おしえて もらえますか？", "Sure. It's a five-minute walk. Go straight and turn right at the bakery.", "はい。あるいて 5ふん です。まっすぐ いって、パンやさんの かどを みぎに まがって ください。"],
@@ -316,7 +316,7 @@ export const WORLD_34: LessonRolePlay[] = [
       ["It's a five-minute walk.", "あるいて 5ふん です。", "Only five minutes? Thank you!", "たった 5ふん？ ありがとう！"],
       ["It's a five-minute walk. Go straight and turn right at the bakery.", "あるいて 5ふん です。まっすぐ いって、パンやさんの かどを みぎに まがって ください。", "Turn right at the bakery. Got it! Thank you!", "パンやさんの かどを みぎ ですね。わかりました！ ありがとう！"],
     ]),
-  ], ["Let's go to Clock Tower Station! Stay close, everyone!", "とけいだい えきへ いこう！ みんな、はなれないでね！"]),
+  ], ["Let's go to Clock Tower Station! Stay close, everyone!", "クロックタワー駅へ いこう！ みんな、はなれないでね！"]),
 
   L(1004, "birimo", [
     T("Let's pretend I'm Mr. Lee at the front desk. Hello! Are you going out today?", "ぼくは フロントの リーさんって ことに しよう。こんにちは！ きょうは おでかけ ですか？", [
@@ -362,7 +362,7 @@ export const WORLD_34: LessonRolePlay[] = [
       ["Of course. Please bring it back before you check out.", "もちろん。チェックアウトの まえに かえして くださいね。", "I will! Thank you!", "はい！ ありがとう！"],
       ["Sure! Would you mind waiting a moment?", "はい！ すこし おまち いただけますか？", "No, not at all. I'll wait here.", "はい、だいじょうぶ です。ここで まって いますね。"],
     ]),
-    T("Look! Skye is here with the Wing Stamp Book! What do you say?", "みて！ スカイが つばさの スタンプちょうを もって きたよ！ なんて いう？", [
+    T("Look! Skye is here with the Wing Stamp Book! What do you say?", "みて！ スカイが ウィング・スタンプ帳を もって きたよ！ なんて いう？", [
       ["Wow! Our third stamp! Hooray!", "わあ！ 3つめの スタンプ！ やったあ！", "Stamp! It's a little yellow umbrella!", "ポン！ ちいさな きいろい かさの スタンプだ！"],
       ["Skye came all the way here! How nice!", "スカイが ここまで きて くれた！ うれしい！", "She says, Great job with your hotel English!", "スカイが「ホテルの えいご、よく できたね！」って いってるよ！"],
     ]),
@@ -500,7 +500,7 @@ export const WORLD_34: LessonRolePlay[] = [
       ["Thank you so much! Could you take one more, please?", "ほんとうに ありがとう！ もう 1まい とって もらえますか？", "Of course! Say cheese! Click!", "もちろん！ はい チーズ！ カシャ！"],
       ["It looks great! Thank you so much!", "すごく いい かんじ！ ほんとうに ありがとう！", "You're welcome! You all look so happy.", "どういたしまして！ みんな とても たのしそう。"],
     ]),
-    T("Now let's switch! You're the tourist, and I'm the traveler. Excuse me. Could you take our picture?", "こんどは こうたい！ きみが かんこうきゃくで、わたしが りょこうしゃ。すみません。しゃしんを とって もらえますか？", [
+    T("Now let's switch! You take the picture, and I'm the traveler. Excuse me. Could you take our picture?", "こんどは こうたい！ きみが しゃしんを とる 人で、わたしが りょこうしゃ。すみません。しゃしんを とって もらえますか？", [
       ["Sure. Which button do I press?", "いいですよ。どの ボタンを おせば いいですか？", "Just press this button, please.", "この ボタンを おす だけ です。"],
       ["Sure! Which button do I press? This one?", "いいですよ！ どの ボタンを おせば いいですか？ これ？", "Yes, that one. Thank you!", "はい、それ です。ありがとう！"],
     ]),
@@ -532,11 +532,11 @@ export const WORLD_34: LessonRolePlay[] = [
       ["Yes! Could we have the check, please?", "はい！ おかんじょうを おねがい できますか？", "Of course. Here you are.", "もちろん。どうぞ。"],
       ["Yes, it was delicious! Could we have the check, please?", "はい、とても おいしかった です！ おかんじょうを おねがい できますか？", "Thank you! I'll bring it right away.", "ありがとう ございます！ すぐに おもち します。"],
     ]),
-  ], ["Thank you for coming! Please come again!", "ごらいてん ありがとう ございました！ また きてね！"]),
+  ], ["Thank you for coming! Please come again!", "ごらいてん ありがとう ございました！ また きて くださいね！"]),
 
   L(1013, "haru", [
     T("Let's pretend I'm Mr. Green, a traveler at the hotel. Ding! Here's the elevator. Which floor are you going to?", "ぼくは ホテルに とまって いる りょこうしゃの グリーンさんって ことに しよう。チン！ エレベーターが きたよ。なんがいに いきますか？", [
-      ["The fifth floor, please.", "5かいを おねがいします。", "Sure. I'll press it for you. Beep!", "いいですよ。おして あげますね。ピッ！"],
+      ["The fifth floor, please.", "5かいを おねがいします。", "Sure. I'll press it for you. Beep!", "いいですよ。おしますね。ピッ！"],
       ["The fifth floor, please. Thank you!", "5かいを おねがいします。ありがとう！", "You're welcome. Beep!", "どういたしまして。ピッ！"],
     ]),
     T("Oh, someone is coming. It's Mrs. Brown with a big bag!", "あっ、だれか くるよ。おおきな かばんを もった ブラウンさんだ！", [
@@ -548,10 +548,10 @@ export const WORLD_34: LessonRolePlay[] = [
       ["OK! Excuse me, which floor are you going to?", "うん！ すみません、なんがいに いきますか？", "She says, The seventh floor. Thank you!", "ブラウンさんは「7かいです。ありがとう！」だって。"],
     ]),
     T("Now let's switch! You're Mr. Green, and I'm a new traveler. The fifth floor, please!", "こんどは こうたい！ きみが グリーンさんで、ぼくが あたらしい りょこうしゃ。5かいを おねがいします！", [
-      ["Sure. I'll press it for you.", "いいですよ。おして あげますね。", "Thank you so much!", "ほんとうに ありがとう！"],
-      ["Sure. I'll press it for you. Beep!", "いいですよ。おして あげますね。ピッ！", "Ha ha! Beep! Thank you!", "あはは！ ピッ！ ありがとう！"],
+      ["Sure. I'll press it for you.", "いいですよ。おしますね。", "Thank you so much!", "ほんとうに ありがとう！"],
+      ["Sure. I'll press it for you. Beep!", "いいですよ。おしますね。ピッ！", "Ha ha! Beep! Thank you!", "あはは！ ピッ！ ありがとう！"],
     ]),
-    T("Oh, a man with a luggage cart is coming. Could you hold the door, please?", "あっ、にもつの カートを おした ひとが くるよ。ドアを おさえて もらえますか？", [
+    T("Oh, a man with a luggage cart is coming. Could you hold the door, please?", "あっ、にもつの カートを おして いる ひとが くるよ。ドアを おさえて もらえますか？", [
       ["Of course. After you!", "もちろん。おさきに どうぞ！", "How kind! He's smiling at you.", "やさしいね！ その ひと、きみに にっこり してるよ。"],
       ["Of course. After you! Take your time.", "もちろん。おさきに どうぞ！ ゆっくりで いいですよ。", "He says, Thank you! You're very kind.", "その ひとは「ありがとう！ とても しんせつ ですね」だって。"],
     ]),
@@ -567,7 +567,7 @@ export const WORLD_34: LessonRolePlay[] = [
       ["Yes! Here you are.", "はい！ どうぞ。", "Thank you! Here are your tickets. Have fun!", "ありがとう ございます！ チケットを どうぞ。たのしんで ください！"],
     ]),
     T("Do you have any questions?", "なにか しつもんは ありますか？", [
-      ["Yes. Where can we see the dinosaur?", "はい。きょうりゅうは どこで みられますか？", "It's in the Science Center, on the second floor.", "かがくセンターの 2かい です。"],
+      ["Yes. Where can we see the dinosaur?", "はい。きょうりゅうは どこで みられますか？", "It's in the Science Center, on the second floor.", "2かいの かがくセンター です。"],
       ["Yes! Where can we see the paintings?", "はい！ えは どこで みられますか？", "They're in the Art Room, on the first floor.", "1かいの びじゅつの へや です。"],
     ]),
     T("Now let's switch! You're the museum staff, and I'm a visitor. One adult and four children, please. Is there a family discount?", "こんどは こうたい！ きみが はくぶつかんの スタッフで、わたしが おきゃくさん。おとな 1まいと こども 4まい おねがいします。かぞくの わりびきは ありますか？", [
@@ -575,8 +575,8 @@ export const WORLD_34: LessonRolePlay[] = [
       ["Yes, there is. A family ticket is thirty dollars. Have fun!", "はい、あります。かぞく チケットは 30ドル です。たのしんで ください！", "Thank you! We will!", "ありがとう！ たのしみます！"],
     ]),
     T("Thank you! Where can we see the dinosaur?", "ありがとう！ きょうりゅうは どこで みられますか？", [
-      ["It's in the Science Center, on the second floor.", "かがくセンターの 2かい です。", "The second floor! Let's go!", "2かい ですね！ いこう！"],
-      ["It's in the Science Center, on the second floor. Enjoy!", "かがくセンターの 2かい です。たのしんで ください！", "Thank you! I can't wait to see it!", "ありがとう！ みるのが まちきれない！"],
+      ["It's in the Science Center, on the second floor.", "2かいの かがくセンター です。", "The second floor! Let's go!", "2かい ですね！ いこう！"],
+      ["It's in the Science Center, on the second floor. Enjoy!", "2かいの かがくセンター です。たのしんで ください！", "Thank you! I can't wait to see it!", "ありがとう！ みるのが まちきれない！"],
     ]),
   ], ["Let's go see the dinosaur! Second floor, here we come!", "きょうりゅうを みに いこう！ 2かいへ しゅっぱつ！"]),
 
@@ -731,8 +731,8 @@ export const WORLD_34: LessonRolePlay[] = [
       ["Wow! Look! The stamps make a picture of a big building!", "わあ！ みて！ スタンプが おおきな たてものの えに なってる！", "Wow, you're right! What a surprise!", "わあ、ほんとだ！ びっくり！"],
     ]),
     T("What does its roof look like?", "やねは どんな かたち？", [
-      ["It has a round roof!", "まるい やねが ある！", "That's right! It's the Hall of Wisdom!", "そのとおり！ ちえの やかただよ！"],
-      ["It has a round roof! Is it the Hall of Wisdom?", "まるい やねが ある！ ちえの やかた かな？", "Yes, it is! The Hall of Wisdom is waiting for you!", "そう！ ちえの やかたが みんなを まってるよ！"],
+      ["It has a round roof!", "まるい やねが ある！", "That's right! It's the Hall of Wisdom!", "そのとおり！ ちえの ぎじどうだよ！"],
+      ["It has a round roof! Is it the Hall of Wisdom?", "まるい やねが ある！ ちえの ぎじどう かな？", "Yes, it is! The Hall of Wisdom is waiting for you!", "そう！ ちえの ぎじどうが みんなを まってるよ！"],
     ]),
-  ], ["Traveling is the best way to learn! Let's go to the Hall of Wisdom together!", "たびは いちばん いい まなびかた！ いっしょに ちえの やかたへ いこう！"]),
+  ], ["Traveling is the best way to learn! Let's go to the Hall of Wisdom together!", "たびは いちばん いい まなびかた！ いっしょに ちえの ぎじどうへ いこう！"]),
 ];

@@ -248,7 +248,7 @@
               "answers": [
                 {
                   "en": "Yes! It's the Wing Stamp Book.",
-                  "ja": "うん！ つばさの スタンプちょう だね。",
+                  "ja": "うん！ ウィング・スタンプ帳 だね。",
                   "reply": {
                     "en": "That's right! It has six empty pages.",
                     "ja": "そのとおり！ からっぽの ページが 6まい あるの。"
@@ -259,7 +259,7 @@
                   "ja": "ううん。これ なあに？",
                   "reply": {
                     "en": "It's the Wing Stamp Book! It has six empty pages.",
-                    "ja": "つばさの スタンプちょうよ！ からっぽの ページが 6まい あるの。"
+                    "ja": "ウィング・スタンプ帳よ！ からっぽの ページが 6まい あるの。"
                   }
                 }
               ]
@@ -291,7 +291,7 @@
           ],
           "closing": {
             "en": "Let's fill the Wing Stamp Book together! Our plane is waiting!",
-            "ja": "いっしょに つばさの スタンプちょうを うめようね！ ひこうきが まってるわ！"
+            "ja": "いっしょに ウィング・スタンプ帳を うめようね！ ひこうきが まってるわ！"
           }
         }
       },
@@ -2089,7 +2089,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "リコが くうこうの アナウンサーの ほうそうの やくを するよ。くうこうの アナウンサーの ほうそうを きいて、Flight 205 is now boarding at gate 23B. の ように じぶんの びんと ゲートを いいなおそう",
+          "goalJa": "リコが くうこうの アナウンサーの やくを するよ。くうこうの アナウンサーの ほうそうを きいて、Flight 205 is now boarding at gate 23B. の ように じぶんの びんと ゲートを いいなおそう",
           "starterEn": "Let's pretend I'm the airport announcer. Ding, dong! Good morning, everyone! I make all the announcements here. Do you have a question?",
           "targetExpressions": [
             "Flight 205 is now boarding at gate 23B.",
@@ -3943,7 +3943,7 @@
       "teacherScript": "Hello, everyone! Last time, we said, Could I have some water, please? After a long flight, we land at Skyport International Airport. It's huge! There are moving walkways, bright signs, and travelers from all over the world. I say, Stay together, everyone. First, we go to passport control. Let's read the sign on the wall. \"Welcome to Skyport International Airport. All visitors, please go to Passport Control. Have your passport ready. Families may go to the officer together, and children should stay with their adult. The officer will check your passport and may ask you a few simple questions, for example, why you are visiting and how long you will stay. After that, collect your bags and go through Customs. Enjoy your stay!\" What should children do? Stay with their adult. Where do you go after passport control? To Customs. Now it's our turn. We walk up to the desk together. A friendly officer smiles at us. Hello! What's the purpose of your visit? I answer, Sightseeing. Say it with me. What's the purpose of your visit? Sightseeing. Great! Purpose means reason. Sightseeing means visiting famous and beautiful places. The officer asks, How long will you stay? For five days. Where are you staying? At the Seagull Hotel in Brightwater. Then the officer looks at Kiko and asks, Is this your first visit? Kiko answers, Yes, it is! The officer laughs and says, Welcome! Have a wonderful time! Now, phonics. Vis means see. Visit means to go and see a person or a place. A visitor is a person who comes to see a place. A visa is a paper or stamp that lets you enter a country. Some countries need a visa, and some don't. I checked everything before our trip. Next time, we will look for our next plane to Brightwater!",
       "conversation": {
         "scene": "Passport control role-play at Skyport International Airport",
-        "sceneJa": "スカイポート国際空港の にゅうこくしんさで ロールプレイ",
+        "sceneJa": "スカイポートこくさい空港の にゅうこくしんさで ロールプレイ",
         "lines": [
           {
             "speaker": "Birimo",
@@ -3982,7 +3982,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ハルが にゅうこくの やくを するよ。にゅうこく しんさかんの しつもんに What's the purpose of your visit? Sightseeing. の ように こたえよう。なんにち いるかと、どこに とまるかも いおう。ほんとうの なまえや じゅうしょは いわなくて いいよ（ものがたりの なまえで いいよ）",
+          "goalJa": "ハルが にゅうこく しんさかんの やくを するよ。にゅうこく しんさかんの しつもんに What's the purpose of your visit? Sightseeing. の ように こたえよう。なんにち いるかと、どこに とまるかも いおう。ほんとうの なまえや じゅうしょは いわなくて いいよ（ものがたりの なまえで いいよ）",
           "starterEn": "Let's pretend I'm the immigration officer. Hello! Welcome to Skyport. May I see your passport, please?",
           "targetExpressions": [
             "What's the purpose of your visit? Sightseeing.",
@@ -4033,10 +4033,10 @@
                 },
                 {
                   "en": "Sightseeing. I want to see the Clock Tower.",
-                  "ja": "かんこう です。とけいだいが みたいです。",
+                  "ja": "かんこう です。とけいとうが みたいです。",
                   "reply": {
                     "en": "The Clock Tower is beautiful!",
-                    "ja": "とけいだいは とても きれい ですよ！"
+                    "ja": "とけいとうは とても きれい ですよ！"
                   }
                 }
               ]
@@ -4603,7 +4603,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "リコが のりつぎ カウンターの やくを するよ。のりつぎ カウンターの 人に How do I transfer to my next flight? と きいて、ブライトウォーター行きの びんの ゲートと じかんを たしかめよう",
+          "goalJa": "リコが のりつぎ カウンターの 人の やくを するよ。のりつぎ カウンターの 人に How do I transfer to my next flight? と きいて、ブライトウォーター行きの びんの ゲートと じかんを たしかめよう",
           "starterEn": "Let's pretend I'm the clerk at the transfer desk. Hello! Can I help you?",
           "targetExpressions": [
             "How do I transfer to my next flight?",
@@ -5178,7 +5178,7 @@
           "emoji": "💵"
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, How do I transfer to my next flight? Our plane to Brightwater leaves at 4:20, so we have some time. I say, In this country, people use dollars, not yen. Different countries use different money. Let's go to the currency exchange counter. A friendly clerk says, Hello! How can I help you? I answer, I'd like to change some yen, please. Say it with me. I'd like to change some yen, please. Great! Before the clerk starts, let's read the sign on the counter. \"Currency Exchange. Welcome to Skyport! Here, you can change your money into dollars. Today's exchange rate is on the board above the counter. The rate is a little different every day. Please count your money carefully before you leave the counter, and keep your receipt. If you need small coins for buses or snacks, just ask. Thank you, and have a great stay!\" Where is today's exchange rate? On the board above the counter. What should you do before you leave? Count your money carefully. The clerk gives me some bills. I ask, Could we have some coins, too? Certainly. Here you are. Then I say, Let's count it together. Haru counts the bills. Ten, twenty, thirty dollars! Kiko counts the shiny coins. Birimo holds a coin up to the light. It has a seagull on it! I put the money in my pouch and zip it up. Now, phonics. Vis means see. Revise. Re means again. When you revise, you look at your work again and make it better. Riko revises her travel list. Advise means to tell someone what you think they should do. The clerk advises us to count carefully. A supervisor is a person who watches and guides other workers. Next time, we will finally arrive in Brightwater, and it's a very special lesson!",
+      "teacherScript": "Hello, everyone! Last time, we said, How do I transfer to my next flight? Our plane to Brightwater leaves at 4:20, so we have some time. I say, In this country, people use dollars, not yen. Different countries use different money. Let's go to the currency exchange counter. A friendly clerk says, Hello! How can I help you? I answer, I'd like to change some yen, please. Say it with me. I'd like to change some yen, please. Great! Before the clerk starts, let's read the sign on the counter. \"Currency Exchange. Welcome to Skyport! Here, you can change your money into dollars. Today's exchange rate is on the board above the counter. The rate is a little different every day. Please count your money carefully before you leave the counter, and keep your receipt. If you need small coins for buses or snacks, just ask. Thank you, and have a great stay!\" Where is today's exchange rate? On the board above the counter. What should you do before you leave? Count your money carefully. The clerk gives me some bills. I ask, Could we have some coins, too? Certainly. Here you are. Then I say, Let's count it together. Riko counts the bills. Ten, twenty, thirty dollars! Kiko counts the shiny coins. Birimo holds a coin up to the light. It has a seagull on it! I put the money in my pouch and zip it up. Now, phonics. Vis means see. Revise. Re means again. When you revise, you look at your work again and make it better. Riko revises her travel list. Advise means to tell someone what you think they should do. The clerk advises us to count carefully. A supervisor is a person who watches and guides other workers. Next time, we will finally arrive in Brightwater, and it's a very special lesson!",
       "conversation": {
         "scene": "Currency exchange role-play at Skyport",
         "sceneJa": "スカイポートの りょうがえじょで ロールプレイ",
@@ -7772,7 +7772,7 @@
                   "ja": "すみません。いちばん ちかい えきが どこか しって いますか？",
                   "reply": {
                     "en": "Yes! It's Clock Tower Station.",
-                    "ja": "はい！ とけいだい えき です。"
+                    "ja": "はい！ クロックタワー駅 です。"
                   }
                 },
                 {
@@ -7780,7 +7780,7 @@
                   "ja": "おはようございます！ いちばん ちかい えきが どこか しって いますか？",
                   "reply": {
                     "en": "Good morning! Yes, it's Clock Tower Station.",
-                    "ja": "おはようございます！ はい、とけいだい えき です。"
+                    "ja": "おはようございます！ はい、クロックタワー駅 です。"
                   }
                 }
               ]
@@ -7884,7 +7884,7 @@
           ],
           "closing": {
             "en": "Let's go to Clock Tower Station! Stay close, everyone!",
-            "ja": "とけいだい えきへ いこう！ みんな、はなれないでね！"
+            "ja": "クロックタワー駅へ いこう！ みんな、はなれないでね！"
           }
         }
       },
@@ -8334,7 +8334,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, Do you know where the nearest station is? We spent the day at the harbor, and now we are very hungry! Birimo's tummy rumbles like a little thunderstorm. I say, Let's ask Mr. Lee. He knows the city very well. When you want a good idea from someone who knows a place, you can say, Could you recommend a good restaurant? To recommend something means to say, This one is good. You should try it! Haru tries it. Excuse me. Could you recommend a good restaurant? Say it with me. Could you recommend a good restaurant? Great! Mr. Lee smiles and asks, What kind of food do you like? Riko says, We love fish! Mr. Lee says, Then how about the River Fish Restaurant? It's right by the river. He gives us a page from the hotel's city guide. Let's read the guide. \"River Fish Restaurant. This small family restaurant sits right by the river, near the old stone bridge. The fish comes fresh from the harbor every morning. Try the grilled fish with lemon, or the famous fish soup. There is a children's menu with fish and chips and fruit juice. It is open from eleven in the morning to nine at night. Ask for a table by the window and watch the boats go by!\" Where is the restaurant? By the river. What time does it open? At eleven in the morning. Kiko says, Thank you for the great idea, Mr. Lee! Mr. Lee says, My pleasure. I'm sure you'll love it. We decide to go there another day. Now, phonics. Recommend has one c and two m's. Excellent has two l's. Suggest has two g's. S, u, g, g, e, s, t. To suggest means to give an idea, like, I suggest the fish soup! Next time, we will practice all our hotel English, and we will need umbrellas!",
+      "teacherScript": "Hello, everyone! Last time, we said, Do you know where the nearest station is? We spent the day at the harbor, and now we are very hungry! Birimo's tummy rumbles like a little thunderstorm. I say, Let's ask Mr. Lee. He knows the city very well. When you want a good idea from someone who knows a place, you can say, Could you recommend a good restaurant? To recommend something means to say, This one is good. You should try it! Haru tries it. Excuse me. Could you recommend a good restaurant? Say it with me. Could you recommend a good restaurant? Great! Mr. Lee smiles and asks, What kind of food do you like? Riko says, We love fish! Mr. Lee says, Then how about the River Fish Restaurant? It's right by the river. He gives us a page from the hotel's city guide. Let's read the guide. \"River Fish Restaurant. This small family restaurant sits right by the river, near the old stone bridge. The fish comes fresh from the harbor every morning. Try the grilled fish with lemon, or the famous fish soup. There is a children's menu with fish and chips and fruit juice. It is open from eleven in the morning to nine at night. Ask for a table by the window and watch the boats go by!\" Where is the restaurant? By the river. What time does it open? At eleven in the morning. Kiko says, Thank you for the great idea, Mr. Lee! Mr. Lee says, My pleasure. I'm sure you'll love it. We decide to go there for dinner tonight. Now, phonics. Recommend has one c and two m's. Excellent has two l's. Suggest has two g's. S, u, g, g, e, s, t. To suggest means to give an idea, like, I suggest the fish soup! Next time, we will practice all our hotel English, and we will need umbrellas!",
       "conversation": {
         "scene": "Asking Mr. Lee for a good place to eat",
         "sceneJa": "リーさんに おすすめの レストランを きく",
@@ -9139,7 +9139,7 @@
             {
               "partner": {
                 "en": "Look! Skye is here with the Wing Stamp Book! What do you say?",
-                "ja": "みて！ スカイが つばさの スタンプちょうを もって きたよ！ なんて いう？"
+                "ja": "みて！ スカイが ウィング・スタンプ帳を もって きたよ！ なんて いう？"
               },
               "answers": [
                 {
@@ -9582,7 +9582,7 @@
           "realize",
           "summarize"
         ],
-        "tipJa": "ことばの おわりに ize（アイズ）を つけると「～する」と いう 動詞に なるよ。apology（あやまる こと）→ y を とって ize → apologize（あやまる）。real（ほんとうの）＋ ize → realize（気づく）。summary（まとめ）→ y を とって ize → summarize（まとめる）。"
+        "tipJa": "ことばの おわりに ize（アイズ）を つけると「～する」と いう うごきの ことばに なるよ。apology（あやまる こと）→ y を とって ize → apologize（あやまる）。real（ほんとうの）＋ ize → realize（気づく）。summary（まとめ）→ y を とって ize → summarize（まとめる）。"
       },
       "vocab": [
         {
@@ -10199,7 +10199,7 @@
           "energize",
           "finalize"
         ],
-        "tipJa": "ize で 動詞を つくろう。modern（あたらしい）＋ ize → modernize（あたらしく する）。energy（げんき）→ y を とって ize → energize（げんきに する）。final（さいごの）＋ ize → finalize（さいごまで きめる・しあげる）。"
+        "tipJa": "ize で うごきの ことばを つくろう。modern（あたらしい）＋ ize → modernize（あたらしく する）。energy（げんき）→ y を とって ize → energize（げんきに する）。final（さいごの）＋ ize → finalize（さいごまで きめる・しあげる）。"
       },
       "vocab": [
         {
@@ -10819,7 +10819,7 @@
           "specialize",
           "personalize"
         ],
-        "tipJa": "ize の 動詞。category（しゅるい）→ y を とって ize → categorize（しゅるいに わける）。special（とくべつな）＋ ize → specialize（せんもんに する）。personal（じぶんの）＋ ize → personalize（じぶん用に する）。"
+        "tipJa": "ize の うごきの ことば。category（しゅるい）→ y を とって ize → categorize（しゅるいに わける）。special（とくべつな）＋ ize → specialize（せんもんに する）。personal（じぶんの）＋ ize → personalize（じぶん用に する）。"
       },
       "vocab": [
         {
@@ -10848,7 +10848,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, I'm afraid the air conditioner is broken. Sam looks inside the air conditioner for a long time. Then he shakes his head. He says, I'm sorry, but a small part is broken. We can't fix it until tomorrow. Oh no! Tonight will be very hot. I say, When the first plan doesn't work, we can ask for a different one. We use the word instead. Instead means in place of something else. We all go down to the front desk together, and I say, I see. Could you give us a different room instead? Say it with me. Could you give us a different room instead? Fantastic! Mr. Lee smiles and says, Of course. Would you like a room with a view of the Clock Tower? We all say, That sounds great! Mr. Lee gives me a new key and a small card. Let's read the card. \"Room Change. Dear Guests, we are very sorry about the air conditioner in Room 512. Your new room is Room 803 on the eighth floor. It has a large window with a view of the Clock Tower. At night, the tower lights up in gold. Our porter will help you carry your bags. Please enjoy a free basket of fruit in your new room. Thank you for your patience.\" What floor is the new room on? The eighth floor. What color does the tower light up at night? Gold. A friendly porter puts our bags on a luggage cart. Birimo asks, Could I ride on the cart instead? Everyone laughs. The porter smiles and lets him help push it. Now, phonics. Category, drop the y, add ize. Categorize means put things into groups. Special, add ize. Specialize means study or work on one special thing. Personal, add ize. Personalize means make something just for you. Next time, I can't find something very important!",
+      "teacherScript": "Hello, everyone! Last time, we said, I'm afraid the air conditioner is broken. Sam looks inside the air conditioner for a long time. Then he shakes his head. He says, I'm sorry, but a small part is broken. We can't fix it until tomorrow. Oh no! Tonight will be very hot. I say, When the first plan doesn't work, we can ask for a different one. We use the word instead. Instead means in place of something else. We all go down to the front desk together, and I say, I see. Could you give us a different room instead? Say it with me. Could you give us a different room instead? Fantastic! Mr. Lee smiles and says, Of course. Would you like a room with a view of the Clock Tower? We all say, That sounds great! Mr. Lee gives me a new key and a small card. Let's read the card. \"Room Change. Dear Guests, we are very sorry about the air conditioner in Room 512. Your new room is Room 507 on the fifth floor. It has a large window with a view of the Clock Tower. At night, the tower lights up in gold. Our porter will help you carry your bags. Please enjoy a free basket of fruit in your new room. Thank you for your patience.\" What floor is the new room on? The fifth floor. What color does the tower light up at night? Gold. A friendly porter puts our bags on a luggage cart. Birimo asks, Could I ride on the cart instead? Everyone laughs. The porter smiles and lets him help push it. Now, phonics. Category, drop the y, add ize. Categorize means put things into groups. Special, add ize. Specialize means study or work on one special thing. Personal, add ize. Personalize means make something just for you. Next time, I can't find something very important!",
       "conversation": {
         "scene": "Asking for a different room at the front desk",
         "sceneJa": "フロントで ちがう へやを たのむ",
@@ -11438,7 +11438,7 @@
           "sympathize",
           "symbolize"
         ],
-        "tipJa": "ize の 動詞。memory（きおく）→ y を とって ize → memorize（おぼえる）。sympathy（おもいやり）→ y を とって ize → sympathize（きもちを わかって あげる）。symbol（しるし）＋ ize → symbolize（あらわす）。"
+        "tipJa": "ize の うごきの ことば。memory（きおく）→ y を とって ize → memorize（おぼえる）。sympathy（おもいやり）→ y を とって ize → sympathize（きもちを わかって あげる）。symbol（しるし）＋ ize → symbolize（あらわす）。"
       },
       "vocab": [
         {
@@ -11466,7 +11466,7 @@
           "emoji": "👝"
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, Could you give us a different room instead? We love our new room. But this morning, I'm looking through my backpack. Then my jacket. Then my suitcase. I say calmly, Everyone, I can't find my passport. Your passports are safe in the travel pouch, but mine isn't there. Then she adds, Don't worry. When something is lost, the first thing to do is stay calm. If you ever lose something important on a trip, tell an adult right away. I'm the adult, so I'll ask at the front desk. I lost my passport. What should I do? Say it with me. I lost my passport. What should I do? Well done! We check all our bags together, and then we all go down to the lobby. Mr. Lee listens kindly and asks, Where did you last use it? I remember. At the Baggage Service desk at the airport! I showed it there for the form. Mr. Lee says, I'll call the airport for you. While he calls, he gives us a card. Let's read the card. \"Lost Your Passport? Don't panic. First, look carefully in your bags and pockets. Next, think about the last place you used it. Then, tell the hotel front desk. We can make phone calls for you. If you still cannot find it, an adult should go to the police and then contact their country's embassy. Children, always keep your passport with a grown-up you trust.\" Who should go to the embassy? An adult. Who should children keep their passports with? A grown-up they trust. Good news! The airport has it. It's safe at the Baggage Service desk. We all go to the airport together and pick it up. Now, phonics. Memory, drop the y, add ize. Memorize. Sympathy, drop the y, add ize. Sympathize means understand how someone feels. Symbol, add ize. Symbolize. Next time, we will say a big thank you to everyone who helped us!",
+      "teacherScript": "Hello, everyone! Last time, we said, Could you give us a different room instead? We love our new room. But this morning, I'm looking through my backpack. Then my jacket. Then my suitcase. I say calmly, Everyone, I can't find my passport. Your passports are safe in the travel pouch, but mine isn't there. Then I add, Don't worry. When something is lost, the first thing to do is stay calm. If you ever lose something important on a trip, tell an adult right away. I'm the adult, so I'll ask at the front desk. I lost my passport. What should I do? Say it with me. I lost my passport. What should I do? Well done! We check all our bags together, and then we all go down to the lobby. Mr. Lee listens kindly and asks, Where did you last use it? I remember. At the Baggage Service desk at the airport! I showed it there for the form. Mr. Lee says, I'll call the airport for you. While he calls, he gives us a card. Let's read the card. \"Lost Your Passport? Don't panic. First, look carefully in your bags and pockets. Next, think about the last place you used it. Then, tell the hotel front desk. We can make phone calls for you. If you still cannot find it, an adult should go to the police and then contact their country's embassy. Children, always keep your passport with a grown-up you trust.\" Who should go to the embassy? An adult. Who should children keep their passports with? A grown-up they trust. Good news! The airport has it. It's safe at the Baggage Service desk. We all go to the airport together and pick it up. Now, phonics. Memory, drop the y, add ize. Memorize. Sympathy, drop the y, add ize. Sympathize means understand how someone feels. Symbol, add ize. Symbolize. Next time, we will say a big thank you to everyone who helped us!",
       "conversation": {
         "scene": "Looking for Ms. Emma's passport and asking at the front desk",
         "sceneJa": "エマ先生の パスポートを さがして フロントで そうだんする",
@@ -12006,7 +12006,7 @@
           },
           {
             "en": "Thank you for finding my passport. ― You're welcome. It was my pleasure.",
-            "ja": "パスポートを 見つけて くれて ありがとう。― どう いたしまして。よろこんで。"
+            "ja": "パスポートを 見つけて くれて ありがとう。― どう いたしまして。おやくに たてて うれしいです。"
           },
           {
             "en": "I'm afraid the shower is broken. ― I'm so sorry. We'll fix it right away.",
@@ -12127,7 +12127,7 @@
           {
             "speaker": "Birimo",
             "en": "You're welcome. It was my pleasure.",
-            "ja": "どう いたしまして。よろこんで。"
+            "ja": "どう いたしまして。おやくに たてて うれしいです。"
           },
           {
             "speaker": "Kiko",
@@ -12429,7 +12429,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "I say, Mr. Lee, thank you for finding my passport. You're welcome. It was my pleasure. Kiko gives a card. Thank you for your help. That's very kind of you.",
-            "subtitleJa": "わたし「リーさん、パスポートを 見つけて くれて ありがとう ございました。」「どう いたしまして。よろこんで。」 キコちゃんが カードを わたすよ。「たすけて くれて ありがとう ございます。とても ごしんせつに。」",
+            "subtitleJa": "わたし「リーさん、パスポートを 見つけて くれて ありがとう ございました。」「どう いたしまして。おやくに たてて うれしいです。」 キコちゃんが カードを わたすよ。「たすけて くれて ありがとう ございます。とても ごしんせつに。」",
             "subtitleEn": "I say, Mr. Lee, thank you for finding my passport. You're welcome. It was my pleasure. Kiko gives a card. Thank you for your help. That's very kind of you.",
             "gesture": "open_hands",
             "slide": {
@@ -12725,7 +12725,7 @@
           "photo",
           "beautiful"
         ],
-        "tipJa": "アメリカ英語では、母音に はさまれた t が やわらかく なって d に ちかい 音に なるよ。city（シディ）、water（ワーダー）、photo（フォウドウ）、beautiful（ビューディフル）。したを 上の はぐきに かるく 1かい あてるだけ！"
+        "tipJa": "アメリカ英語では、a・i・u・e・o の おとに はさまれた t が やわらかく なって d に ちかい 音に なるよ。city（シディ）、water（ワーダー）、photo（フォウドウ）、beautiful（ビューディフル）。したを 上の はぐきに かるく 1かい あてるだけ！"
       },
       "vocab": [
         {
@@ -12879,8 +12879,8 @@
             },
             {
               "partner": {
-                "en": "Now let's switch! You're the tourist, and I'm the traveler. Excuse me. Could you take our picture?",
-                "ja": "こんどは こうたい！ きみが かんこうきゃくで、わたしが りょこうしゃ。すみません。しゃしんを とって もらえますか？"
+                "en": "Now let's switch! You take the picture, and I'm the traveler. Excuse me. Could you take our picture?",
+                "ja": "こんどは こうたい！ きみが しゃしんを とる 人で、わたしが りょこうしゃ。すみません。しゃしんを とって もらえますか？"
               },
               "answers": [
                 {
@@ -12992,9 +12992,9 @@
           {
             "kind": "words",
             "lang": "en",
-            "say": "Statue. A person or an animal made of stone. It never moves! Statue!",
-            "subtitleJa": "statue。いしで できた 人や どうぶつの かたち。ぜったいに うごかないよ！ どうぞう！",
-            "subtitleEn": "Statue. A person or an animal made of stone. It never moves! Statue!",
+            "say": "Statue. A person or an animal made of stone or metal. It never moves! Statue!",
+            "subtitleJa": "statue。いしや きんぞくで できた 人や どうぶつの かたち。ぜったいに うごかないよ！ どうぞう！",
+            "subtitleEn": "Statue. A person or an animal made of stone or metal. It never moves! Statue!",
             "gesture": "mime",
             "slide": {
               "title": "Words",
@@ -13074,7 +13074,7 @@
             "kind": "phonics",
             "lang": "en",
             "say": "Sound time! In American English, a t between vowels can sound soft, like a quick d. City. Water. Listen again. City. Water.",
-            "subtitleJa": "おとの じかん！ アメリカ英語では、母音に はさまれた t が、すばやい d の ような やわらかい 音に なるよ。city（シディ）。water（ワーダー）。もう いちど。city。water。",
+            "subtitleJa": "おとの じかん！ アメリカ英語では、a・i・u・e・o の おとに はさまれた t が、すばやい d の ような やわらかい 音に なるよ。city（シディ）。water（ワーダー）。もう いちど。city。water。",
             "subtitleEn": "Sound time! In American English, a t between vowels can sound soft, like a quick d. City. Water. Listen again. City. Water.",
             "gesture": "point",
             "slide": {
@@ -13351,7 +13351,7 @@
           "potato",
           "bottle"
         ],
-        "tipJa": "母音に はさまれた t は やわらかい d に ちかい 音。butter（バダー）、tomato（トメイドウ）、potato（ポテイドウ）、bottle（バードゥル）。tomato と potato は まんなかの MA・TA を つよく よむよ。"
+        "tipJa": "a・i・u・e・o の おとに はさまれた t は やわらかい d に ちかい 音。butter（バダー）、tomato（トメイドウ）、potato（ポテイドウ）、bottle（バードゥル）。tomato と potato は まんなかの MA・TA を つよく よむよ。"
       },
       "vocab": [
         {
@@ -13562,7 +13562,7 @@
           ],
           "closing": {
             "en": "Thank you for coming! Please come again!",
-            "ja": "ごらいてん ありがとう ございました！ また きてね！"
+            "ja": "ごらいてん ありがとう ございました！ また きて くださいね！"
           }
         }
       },
@@ -13999,7 +13999,7 @@
           "getting",
           "better"
         ],
-        "tipJa": "母音に はさまれた t は やわらかい d に ちかい 音。elevator（エレヴェイダー。さいしょの EL を つよく）、waiting（ウェイディング）、getting（ゲディング）、better（ベダー）。"
+        "tipJa": "a・i・u・e・o の おとに はさまれた t は やわらかい d に ちかい 音。elevator（エレヴェイダー。さいしょの EL を つよく）、waiting（ウェイディング）、getting（ゲディング）、better（ベダー）。"
       },
       "vocab": [
         {
@@ -14027,7 +14027,7 @@
           "emoji": "🫖"
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, Could we have the menu, please? After lunch, we go back to the Seagull Hotel. Our rooms are on the fifth floor, so we wait for the elevator in the lobby. Two friendly travelers are waiting, too. Mrs. Brown is holding a little teapot from the market, and Mr. Green is carrying a big map. Ding! The doors open, and we all get in. Mr. Green is next to the buttons. He smiles and asks, Which floor are you going to? Say it with me. Which floor are you going to? Great! It's a kind question in an elevator. Haru answers, The fifth floor, please. Mr. Green says, Sure. I'll press it for you. Just then, Mrs. Brown stops to tie her shoe. Kiko asks, Could you hold the door, please? Riko holds the door, and Haru says, Of course. After you, Mrs. Brown! There is a small sign next to the buttons. Let's read the sign. \"Welcome to the Seagull Hotel. Floor 1: Lobby and Front Desk. Floor 2: Restaurant, open from seven to ten in the evening. Floor 3: Pool and Gym. Floors 4 to 6: Guest Rooms. Floor 7: Roof Garden, open until eight at night. In case of fire, do not use the elevator. Please use the stairs.\" Which floor is the pool on? The third floor. What should we use in case of fire? The stairs. Then Birimo presses the button for floor seven. Up, up, up! We arrive at the roof garden. Wrong floor, Birimo! Everyone laughs, and Mrs. Brown says the view is beautiful anyway. Now, phonics. Today, let's hear the soft t in four more words. Elevator. The first part is strong, and the t is soft. Waiting. We were waiting in the lobby. Getting. We're getting off on the fifth floor. Better. The view is even better up here! Next time, we will go to the City Museum and buy tickets for everyone!",
+      "teacherScript": "Hello, everyone! Last time, we said, Could we have the menu, please? After lunch, we go back to the Seagull Hotel. Our rooms are on the fifth floor, so we wait for the elevator in the lobby. Two friendly travelers are waiting, too. Mrs. Brown is holding a little teapot from the market, and Mr. Green is carrying a big map. Ding! The doors open, and we all get in. Mr. Green is next to the buttons. He smiles and asks, Which floor are you going to? Say it with me. Which floor are you going to? Great! It's a kind question in an elevator. Kiko answers, The fifth floor, please. Mr. Green says, Sure. I'll press it for you. Just then, Mrs. Brown stops to tie her shoe. Riko asks, Could you hold the door, please? Haru holds the door and says, Of course. After you, Mrs. Brown! There is a small sign next to the buttons. Let's read the sign. \"Welcome to the Seagull Hotel. Floor 1: Lobby and Front Desk. Floor 2: Restaurant, open from seven to ten in the evening. Floor 3: Pool and Gym. Floors 4 to 6: Guest Rooms. Floor 7: Roof Garden, open until eight at night. In case of fire, do not use the elevator. Please use the stairs.\" Which floor is the pool on? The third floor. What should we use in case of fire? The stairs. Then Birimo presses the button for floor seven. Up, up, up! We arrive at the roof garden. Wrong floor, Birimo! Everyone laughs, and Mrs. Brown says the view is beautiful anyway. Now, phonics. Today, let's hear the soft t in four more words. Elevator. The first part is strong, and the t is soft. Waiting. We were waiting in the lobby. Getting. We're getting off on the fifth floor. Better. The view is even better up here! Next time, we will go to the City Museum and buy tickets for everyone!",
       "conversation": {
         "scene": "Taking the elevator with two travelers at the hotel",
         "sceneJa": "ホテルの エレベーターで ふたりの りょこうしゃと いっしょに なる",
@@ -14091,7 +14091,7 @@
                   "ja": "5かいを おねがいします。",
                   "reply": {
                     "en": "Sure. I'll press it for you. Beep!",
-                    "ja": "いいですよ。おして あげますね。ピッ！"
+                    "ja": "いいですよ。おしますね。ピッ！"
                   }
                 },
                 {
@@ -14160,7 +14160,7 @@
               "answers": [
                 {
                   "en": "Sure. I'll press it for you.",
-                  "ja": "いいですよ。おして あげますね。",
+                  "ja": "いいですよ。おしますね。",
                   "reply": {
                     "en": "Thank you so much!",
                     "ja": "ほんとうに ありがとう！"
@@ -14168,7 +14168,7 @@
                 },
                 {
                   "en": "Sure. I'll press it for you. Beep!",
-                  "ja": "いいですよ。おして あげますね。ピッ！",
+                  "ja": "いいですよ。おしますね。ピッ！",
                   "reply": {
                     "en": "Ha ha! Beep! Thank you!",
                     "ja": "あはは！ ピッ！ ありがとう！"
@@ -14179,7 +14179,7 @@
             {
               "partner": {
                 "en": "Oh, a man with a luggage cart is coming. Could you hold the door, please?",
-                "ja": "あっ、にもつの カートを おした ひとが くるよ。ドアを おさえて もらえますか？"
+                "ja": "あっ、にもつの カートを おして いる ひとが くるよ。ドアを おさえて もらえますか？"
               },
               "answers": [
                 {
@@ -14535,7 +14535,7 @@
             "kind": "check",
             "lang": "en",
             "say": "It's A, better! The t is between two vowels, so it's soft. Great job!",
-            "subtitleJa": "こたえは A、better！ t が 母音に はさまれて いるから、やわらかく なるよ。おみごと！",
+            "subtitleJa": "こたえは A、better！ t が e の おとに はさまれて いるから、やわらかく なるよ。おみごと！",
             "subtitleEn": "It's A, better! The t is between two vowels, so it's soft. Great job!",
             "gesture": "clap",
             "slide": {
@@ -14642,7 +14642,7 @@
           "little",
           "pretty"
         ],
-        "tipJa": "母音や r の あとの t は やわらかい d に ちかい 音に なる ことが あるよ。theater（シアダー）、thirty（サーディ）、little（リドゥル）、pretty（プリディ）。thirteen は おわりを つよく よむので t は はっきり。thirty と まちがえないでね。"
+        "tipJa": "a・i・u・e・o の おとや r の あとの t は やわらかい d に ちかい 音に なる ことが あるよ。theater（シアダー）、thirty（サーディ）、little（リドゥル）、pretty（プリディ）。thirteen は おわりを つよく よむので t は はっきり。thirty と まちがえないでね。"
       },
       "vocab": [
         {
@@ -14782,7 +14782,7 @@
                   "ja": "はい。きょうりゅうは どこで みられますか？",
                   "reply": {
                     "en": "It's in the Science Center, on the second floor.",
-                    "ja": "かがくセンターの 2かい です。"
+                    "ja": "2かいの かがくセンター です。"
                   }
                 },
                 {
@@ -14827,7 +14827,7 @@
               "answers": [
                 {
                   "en": "It's in the Science Center, on the second floor.",
-                  "ja": "かがくセンターの 2かい です。",
+                  "ja": "2かいの かがくセンター です。",
                   "reply": {
                     "en": "The second floor! Let's go!",
                     "ja": "2かい ですね！ いこう！"
@@ -14835,7 +14835,7 @@
                 },
                 {
                   "en": "It's in the Science Center, on the second floor. Enjoy!",
-                  "ja": "かがくセンターの 2かい です。たのしんで ください！",
+                  "ja": "2かいの かがくセンター です。たのしんで ください！",
                   "reply": {
                     "en": "Thank you! I can't wait to see it!",
                     "ja": "ありがとう！ みるのが まちきれない！"
@@ -15271,7 +15271,7 @@
           "necessary",
           "Flight 760"
         ],
-        "tipJa": "まとめ。water（t が やわらかい。ワーダー）、little（t が やわらかい。リドゥル）、memorize（memory の y を とって ＋ ize → おぼえる）、necessary（c は 1つ、s は 2つ）、Flight 760（seven sixty。2けたずつ よむ）。"
+        "tipJa": "まとめ。water（t が やわらかい。ワーダー）、little（t が やわらかい。リドゥル）、memorize（memory の y を とって ＋ ize → おぼえる）、necessary（c は 1つ、s は 2つ）、Flight 760（seven sixty。7 と 60 に わけて よむ）。"
       },
       "vocab": [
         {
@@ -16164,9 +16164,9 @@
           {
             "kind": "goal",
             "lang": "en",
-            "say": "Today's goal. Write a polite email. Start with Dear, and say why you're writing. I'm writing to ask about the airport bus.",
-            "subtitleJa": "きょうの ゴール。ていねいな メールを かこう。Dear で はじめて、かく りゆうを いうよ。「くうこう バスに ついて おたずね したくて かいて います。」",
-            "subtitleEn": "Today's goal. Write a polite email. Start with Dear, and say why you're writing. I'm writing to ask about the airport bus.",
+            "say": "Today's goal. Make a polite email together. Start with Dear, and say why you're writing. I'm writing to ask about the airport bus.",
+            "subtitleJa": "きょうの ゴール。いっしょに ていねいな メールを つくろう。Dear で はじめて、かく りゆうを いうよ。「くうこう バスに ついて おたずね したくて かいて います。」",
+            "subtitleEn": "Today's goal. Make a polite email together. Start with Dear, and say why you're writing. I'm writing to ask about the airport bus.",
             "gesture": "point",
             "slide": {
               "title": "Goal",
@@ -17482,9 +17482,9 @@
           {
             "kind": "goal",
             "lang": "en",
-            "say": "Today's goal. Write a travel journal. What did you do, and what was the best part?",
-            "subtitleJa": "きょうの ゴール。りょこうきを かこう。なにを したか、そして いちばん よかったのは なにか。",
-            "subtitleEn": "Today's goal. Write a travel journal. What did you do, and what was the best part?",
+            "say": "Today's goal. Tell about your trip, like a travel journal. What did you do, and what was the best part?",
+            "subtitleJa": "きょうの ゴール。りょこうきの ように、たびの ことを はなそう。なにを したか、そして いちばん よかったのは なにか。",
+            "subtitleEn": "Today's goal. Tell about your trip, like a travel journal. What did you do, and what was the best part?",
             "gesture": "point",
             "slide": {
               "title": "Goal",
@@ -17794,9 +17794,9 @@
           {
             "kind": "wrap",
             "lang": "en",
-            "say": "Wonderful journals! You can write what you did, the best part, and your feelings. Next, go and talk with Riko! See you!",
-            "subtitleJa": "すてきな にっきだね！ した こと、いちばん よかった こと、きもちが かけるね。このあと リコちゃんと おはなし してね！ バイバイ！",
-            "subtitleEn": "Wonderful journals! You can write what you did, the best part, and your feelings. Next, go and talk with Riko! See you!",
+            "say": "Wonderful journals! You can tell what you did, the best part, and your feelings. Next, go and talk with Riko! See you!",
+            "subtitleJa": "すてきな にっきだね！ した こと、いちばん よかった こと、きもちが いえるね。このあと リコちゃんと おはなし してね！ バイバイ！",
+            "subtitleEn": "Wonderful journals! You can tell what you did, the best part, and your feelings. Next, go and talk with Riko! See you!",
             "gesture": "clap",
             "slide": {
               "title": "Today's wrap-up",
@@ -18273,9 +18273,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Here's the point. Would you mind means, is it OK with you? The kind answer is, Not at all. That means, Sure!",
-            "subtitleJa": "ポイント。Would you mind は「あなたは かまいませんか？」と いう いみ。やさしい こたえは Not at all。「もちろん！」と いう いみだよ。",
-            "subtitleEn": "Here's the point. Would you mind means, is it OK with you? The kind answer is, Not at all. That means, Sure!",
+            "say": "Here's the point. Would you mind means, does it bother you? The kind answer is, Not at all. That means, Sure!",
+            "subtitleJa": "ポイント。Would you mind は「いやじゃ ないですか？」と いう いみ。やさしい こたえは Not at all（ぜんぜん いやじゃ ないよ）。「もちろん！」と いう いみだよ。",
+            "subtitleEn": "Here's the point. Would you mind means, does it bother you? The kind answer is, Not at all. That means, Sure!",
             "gesture": "nod",
             "slide": {
               "title": "Point",
@@ -18795,15 +18795,15 @@
                   "ja": "まるい やねが ある！",
                   "reply": {
                     "en": "That's right! It's the Hall of Wisdom!",
-                    "ja": "そのとおり！ ちえの やかただよ！"
+                    "ja": "そのとおり！ ちえの ぎじどうだよ！"
                   }
                 },
                 {
                   "en": "It has a round roof! Is it the Hall of Wisdom?",
-                  "ja": "まるい やねが ある！ ちえの やかた かな？",
+                  "ja": "まるい やねが ある！ ちえの ぎじどう かな？",
                   "reply": {
                     "en": "Yes, it is! The Hall of Wisdom is waiting for you!",
-                    "ja": "そう！ ちえの やかたが みんなを まってるよ！"
+                    "ja": "そう！ ちえの ぎじどうが みんなを まってるよ！"
                   }
                 }
               ]
@@ -18811,7 +18811,7 @@
           ],
           "closing": {
             "en": "Traveling is the best way to learn! Let's go to the Hall of Wisdom together!",
-            "ja": "たびは いちばん いい まなびかた！ いっしょに ちえの やかたへ いこう！"
+            "ja": "たびは いちばん いい まなびかた！ いっしょに ちえの ぎじどうへ いこう！"
           }
         }
       },
@@ -19093,7 +19093,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Your turn! What was your favorite part of the trip? The best part was the boat ride. Now tell me yours!",
-            "subtitleJa": "あなたの ばん！ たびで いちばん すきだったのは どこ？「いちばん よかったのは ボート。」 こんどは あなたの ばんを おしえて！",
+            "subtitleJa": "あなたの ばん！ たびで いちばん すきだったのは どこ？「いちばん よかったのは ボート。」 こんどは あなたのを おしえて！",
             "subtitleEn": "Your turn! What was your favorite part of the trip? The best part was the boat ride. Now tell me yours!",
             "gesture": "open_hands",
             "slide": {
