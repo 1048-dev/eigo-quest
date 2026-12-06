@@ -41,6 +41,7 @@ import type { YearlyState } from "../../src/lib/yearly/client";
 import type { YearlyAnswers, YearlyTest } from "../../src/lib/yearly/types";
 
 import { LessonPlayer, STEP_LABEL, type LoadedLesson } from "../../src/components/lesson/LessonPlayer";
+import { tidyNestedParens } from "../../src/lib/curriculum/tidyJa";
 import { EmmaSays, FindPictures, MysteryCards, QuizShowRun } from "../../src/components/lesson/LessonGames";
 import { emmaSaysRounds, QUIZ_SHOW_TITLE } from "../../src/lib/curriculum/variety";
 import { Flashcards, ListenPicks, PassageReading, Phonics, Pronunciation, QuizRun, SchoolExpressions, SpeedListening, TeacherVideo, TprDrill } from "../../src/components/lesson/LessonSteps";
@@ -317,7 +318,7 @@ export function lessonCases(lessonNo: number): LessonCases {
         // FINAL 5: クイズの 見せかた（クイズショー・たからさがし・ボス クイズショー）
         if (s.show && i === 0) push({ where: `${at} ${s.show}`, el: <QuizShowRun show={s.show} lessonNo={lessonNo} questions={s.questions} onDone={noop} initial={{ index: 0 }} />, expect: [QUIZ_SHOW_TITLE[s.show], ...e] });
         push({ where: `${at} ${i + 1}もんめ せいかい`, el: <QuizRun questions={s.questions} onDone={noop} initial={{ index: i, flash: { ok: true, explain: q.explanationJa } }} />, expect: ["⭕ せいかい！"] });
-        push({ where: `${at} ${i + 1}もんめ まちがい`, el: <QuizRun questions={s.questions} onDone={noop} initial={{ index: i, flash: { ok: false, explain: q.explanationJa } }} />, expect: [`❌ ${q.explanationJa}`] });
+        push({ where: `${at} ${i + 1}もんめ まちがい`, el: <QuizRun questions={s.questions} onDone={noop} initial={{ index: i, flash: { ok: false, explain: q.explanationJa } }} />, expect: [`❌ ${tidyNestedParens(q.explanationJa)}`] });
       });
     } else if (s.kind === "speed_listening") {
       s.rounds.forEach((round, r) => round.questions.forEach((q, i) => push({
@@ -452,7 +453,7 @@ export function testCases(u: TestUnit): { cases: RenderCase[]; questions: number
       el: <TestRunner {...base} initial={{ session, result: r }} />,
       expect: [r.passed ? "ごうかく！" : "おしい！もういちど ちょうせんしよう", `せいかいりつ ${Math.round(r.score * 100)}%`, ...r.reward.coins.map((c) => `+${c.amount} ${c.labelJa}`),
         r.unlocksLesson ? `Lesson ${r.unlocksLesson} がひらいた` : null, wrongFb.length ? "まちがえた もんだいの かいせつ" : null,
-        ...wrongFb.flatMap((f) => [f.feedbackJa, f.explanationJa, f.correctAnswer]), (!r.passed || a.kind === "ARENA") ? (a.kind === "ARENA" ? "もういっしゅう！" : "もういちど！") : null],
+        ...wrongFb.flatMap((f) => [f.feedbackJa, f.explanationJa ? tidyNestedParens(f.explanationJa) : f.explanationJa, f.correctAnswer]), (!r.passed || a.kind === "ARENA") ? (a.kind === "ARENA" ? "もういっしゅう！" : "もういちど！") : null],
     });
   }
   cases.push({ where: `${T} さいてんちゅう`, el: <TestRunner {...base} initial={{ session, submitting: true }} />, expect: ["さいてんちゅう"] });

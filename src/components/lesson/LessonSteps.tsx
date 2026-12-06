@@ -371,7 +371,7 @@ export function PassageReading({ mode, lines, questions, onDone, initial }: {
     if (flash) return;
     const ok = id === q.answer;
     if (ok) setCorrect(correct + 1);
-    setFlash({ ok, explain: tidyNestedParens(q.explanationJa) });
+    setFlash({ ok, explain: q.explanationJa });
     setTimeout(() => { setFlash(null); setQi(qi + 1); }, ok ? 900 : 2600);
   };
   return (
@@ -385,7 +385,7 @@ export function PassageReading({ mode, lines, questions, onDone, initial }: {
             {...(process.env.E2E === "1" && c.id === q.answer ? { "data-e2e-correct": "1" } : {})}>{c.label}</button>
         ))}
       </div>
-      {flash && <p className={`mt-3 text-center font-bold ${flash.ok ? "text-[var(--ok)]" : "text-[var(--ng)]"}`}>{flash.ok ? "⭕ せいかい！" : `❌ ${flash.explain}`}</p>}
+      {flash && <p className={`mt-3 text-center font-bold ${flash.ok ? "text-[var(--ok)]" : "text-[var(--ng)]"}`}>{flash.ok ? "⭕ せいかい！" : `❌ ${tidyNestedParens(flash.explain)}`}</p>}
     </div>
   );
 }
@@ -409,7 +409,7 @@ export function QuizRun({ questions, title, onDone, initial, onAnswer }: { quest
     const ok = a.value === q.answer;
     const nextLogs = [...logs, { itemId: q.itemId, skill: q.skill, questionType: q.type, correct: ok, responseMs: a.responseMs, playbackRate: q.playbackRate }];
     setLogs(nextLogs);
-    setFlash({ ok, explain: tidyNestedParens(q.explanationJa) });
+    setFlash({ ok, explain: q.explanationJa });
     onAnswer?.(ok, i);
     setTimeout(() => {
       setFlash(null);
@@ -422,7 +422,7 @@ export function QuizRun({ questions, title, onDone, initial, onAnswer }: { quest
     <div>
       {title && <p className="mb-2 text-center font-black">{title}</p>}
       <QuestionView key={q.id} q={toPublic(q)} onAnswer={answer} disabled={!!flash} e2eAnswer={process.env.E2E === "1" ? q.answer : undefined} />
-      {flash && <p className={`card mt-3 p-3 text-center font-bold ${flash.ok ? "text-[var(--ok)]" : "text-[var(--ng)]"}`}>{flash.ok ? "⭕ せいかい！" : `❌ ${flash.explain}`}</p>}
+      {flash && <p className={`card mt-3 p-3 text-center font-bold ${flash.ok ? "text-[var(--ok)]" : "text-[var(--ng)]"}`}>{flash.ok ? "⭕ せいかい！" : `❌ ${tidyNestedParens(flash.explain)}`}</p>}
     </div>
   );
 }
