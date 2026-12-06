@@ -26,7 +26,7 @@ export function w31Question(item: LearningItemDef, rng: () => number): (Pick<Que
   const focus = lesson.phonics.focus;
   const pick = (xs: readonly string[]) => shuffle(xs, rng).map((x) => ({ id: x, label: x }));
   const f = family31Of(item.text);
-  if (f && focus.includes(f.ending)) return { promptJa: "動詞を 名詞（もの・こと）に すると？", display: family31Display(f), choices: pick([f.answer, ...f.wrong]), answer: f.answer, explanationJa: family31Why(f) };
+  if (f && focus.includes(f.ending)) return { promptJa: "うごきの ことばを「〜する こと・もの」の ことばに すると？", display: family31Display(f), choices: pick([f.answer, ...f.wrong]), answer: f.answer, explanationJa: family31Why(f) };
   const y = yearOf(item.text);
   if (y && focus.includes(y.word)) return { promptJa: "英語で なんと よむ？", display: yearDisplay(y), choices: pick([y.answer, ...y.wrong]), answer: y.answer, explanationJa: yearWhy(y), audioText: y.answer };
   const s = structOf(item.text);

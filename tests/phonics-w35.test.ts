@@ -131,7 +131,7 @@ describe("ワールド35の つづりの表", () => {
 describe("ワールド35の フォニックス問題", () => {
   it.skipIf(!hasW35)("-ity: もとの 形容詞を えらぶ", () => {
     const a = q(1024, "responsibility");
-    expect(a.promptJa).toBe("-ity の ことば。もとの ことば（形容詞）は どれ？");
+    expect(a.promptJa).toBe("-ity の ことば。もとの ことば（ようすを あらわす ことば）は どれ？");
     expect(a.display).toBe("responsibility（せきにん・やくわり）→ もとの ことば: ＿＿（せきにんの ある）");
     expect(ids(a).sort()).toEqual(["responsable", "responsibil", "responsible"]);
     expect(a.answer).toBe("responsible");

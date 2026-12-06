@@ -321,3 +321,44 @@ describe("FINAL 3: ワールド26〜30（L751〜900・4〜5年生）の クイ�
     expect(emphasisWhy(emphasisOf("I always keep my promises")!)).toContain("（always など）");
   });
 });
+
+describe("FINAL 3: ワールド31〜35（L901〜1050・5〜6年生）の クイズ", () => {
+  it("問い・えらび・解説に 文法の ことば（動詞・名詞・形容詞・母音）と 学年 いじょうの 漢字（詞・紀・晶）が ない（seed 8 こ）", async () => {
+    const { buildLessonFlow } = await import("@/lib/curriculum/questions");
+    const bad = new Set<string>();
+    for (let n = 901; n <= 1050; n++) {
+      const lesson = getLesson(n)!;
+      for (let s = 0; s < 8; s++) {
+        for (const step of buildLessonFlow(lesson, n * 100 + s)) {
+          if (step.kind !== "quiz") continue;
+          for (const q of step.questions) {
+            const texts = [q.promptJa, q.display, q.explanationJa, ...(q.choices ?? []).map((c) => c.label)];
+            for (const t of texts) if (typeof t === "string" && /詞|母音|子音|紀|晶|ぼいん|しいん/.test(t)) bad.add(`L${n}: ${t}`);
+          }
+        }
+      }
+    }
+    expect([...bad]).toEqual([]);
+  }, 120_000);
+
+  it("解説の テンプレート（tion・forward・ease・suggest・-ity）", async () => {
+    const { familyOf, familyWhy } = await import("@/lib/curriculum/w31Phonics");
+    const { directionOf, directionDisplay, dataOf, dataWhy } = await import("@/lib/curriculum/w32Phonics");
+    const { doubleOf, doubleWhy } = await import("@/lib/curriculum/w34Phonics");
+    const { ityOf, ityWhy } = await import("@/lib/curriculum/w35Phonics");
+    // invent ＋ ion なのに「tion を つける」と いわない
+    const inv = familyWhy(familyOf("invention")!);
+    expect(inv).toContain("おわりを tion の かたちに");
+    expect(inv).not.toContain("tion を つける");
+    // forward は fore ＋ ward では ない（e が ない）
+    expect(directionDisplay(directionOf("forward")!)).not.toContain("fore");
+    // increase は in ＋ crease（in の あとに ease では ない）
+    expect(dataWhy(dataOf("increase")!)).not.toContain("in（なかへ）");
+    // suggest の gg は 2つの おと
+    expect(doubleWhy(doubleOf("suggest")!)).toContain("2つの おと");
+    expect(doubleWhy(doubleOf("luggage")!)).toContain("おとは 1つぶん");
+    // かたちが かわらない ことば（real）に「ble は bil」の 1行を つけない
+    expect(ityWhy(ityOf("reality")!)).not.toContain("ble は bil");
+    expect(ityWhy(ityOf("ability")!)).toContain("ble は bil");
+  });
+});

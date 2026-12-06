@@ -26,7 +26,7 @@ export function w35Question(item: LearningItemDef, rng: () => number): (Pick<Que
   const focus = lesson.phonics.focus;
   const pick = (xs: readonly string[]) => shuffle(xs, rng).map((x) => ({ id: x, label: x }));
   const t = ityOf(item.text);
-  if (t && focus.includes("-ity")) return { promptJa: "-ity の ことば。もとの ことば（形容詞）は どれ？", display: ityDisplay(t), choices: pick([t.answer, ...t.wrong]), answer: t.answer, explanationJa: ityWhy(t) };
+  if (t && focus.includes("-ity")) return { promptJa: "-ity の ことば。もとの ことば（ようすを あらわす ことば）は どれ？", display: ityDisplay(t), choices: pick([t.answer, ...t.wrong]), answer: t.answer, explanationJa: ityWhy(t) };
   const ic = interCoOf(item.text);
   if (ic && focus.includes(ic.prefix)) return { promptJa: "inter（あいだ）と co（いっしょに）の ことば。文に あう ことばは どれ？", display: interCoDisplay(ic), choices: pick([ic.answer, ...ic.wrong]), answer: ic.answer, explanationJa: interCoWhy(ic) };
   const c = contrastOf(item.text);

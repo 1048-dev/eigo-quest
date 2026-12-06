@@ -32,7 +32,7 @@ export function w34Question(item: LearningItemDef, rng: () => number): (Pick<Que
   const d = doubleOf(item.text);
   if (d && focus.includes(d.focus)) return { promptJa: "ただしい つづりは どれ？（2つ ならぶ 文字に 気を つけよう）", display: doubleDisplay(d), choices: pick([d.answer, ...d.wrong]), answer: d.answer, explanationJa: doubleWhy(d) };
   const z = izeOf(item.text);
-  if (z && focus.includes("-ize")) return { promptJa: "-ize を つけて 動詞に すると？ ただしい つづりは どれ？", display: izeDisplay(z), choices: pick([z.answer, ...z.wrong]), answer: z.answer, explanationJa: izeWhy(z) };
+  if (z && focus.includes("-ize")) return { promptJa: "-ize を つけて「〜に する・〜する」の ことばに すると？ ただしい つづりは どれ？", display: izeDisplay(z), choices: pick([z.answer, ...z.wrong]), answer: z.answer, explanationJa: izeWhy(z) };
   const t = flapTOf(item.text);
   if (t && focus.includes(t.word)) return { promptJa: "アメリカ英語の やわらかい t。きこえる 音に ちかいのは どれ？", display: flapTDisplay(t), choices: pick([t.answer, ...t.wrong]), answer: t.answer, explanationJa: flapTWhy(t), audioText: t.say };
   return null;

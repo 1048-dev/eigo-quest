@@ -120,7 +120,7 @@ describe("ワールド31の つづりの表", () => {
 describe("ワールド31の フォニックス問題", () => {
   it.skipIf(!hasW31)("家族: 動詞を 名詞に する（invention を ワールド23 の -tion で 問わない）", () => {
     const a = q(901, "invention");
-    expect(a.promptJa).toBe("動詞を 名詞（もの・こと）に すると？");
+    expect(a.promptJa).toBe("うごきの ことばを「〜する こと・もの」の ことばに すると？");
     expect(a.display).toBe("invent（はつめいする）→ ＿＿（はつめい・はつめいした もの）");
     expect(ids(a).sort()).toEqual(["invental", "invention", "inventment"]);
     expect(a.answer).toBe("invention");

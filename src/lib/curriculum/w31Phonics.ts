@@ -84,7 +84,8 @@ export function familyDisplay(q: FamilyQuestion): string {
 }
 
 export function familyWhy(q: FamilyQuestion): string {
-  return `${q.answer}（${q.how}）。動詞の おわりに ${q.ending.slice(1)} を つけると「〜する こと・もの」の 名詞に なる。${q.verb} と ${q.answer} は おなじ 家族の ことばだよ。`;
+  // FINAL 3（W31）: 動詞・名詞（詞 は 6年の 漢字・文法の ことば）を いわない。invent ＋ ion なのに「tion を つける」と いわない
+  return `${q.answer}（${q.how}）。うごきの ことばの おわりを ${q.ending.slice(1)} の かたちに すると「〜する こと・もの」を あらわす ことばに なる。${q.verb} と ${q.answer} は おなじ 家族の ことばだよ。`;
 }
 
 // ---------------------------------------------------------------------------
@@ -107,10 +108,10 @@ const YEARS: Record<string, { kind: YearKind; answer: string; wrong: [string, st
   "the 1800s": { kind: "decade", answer: "the eighteen hundreds", wrong: ["the eight hundreds", "the eighteen zeros"], meaning: "1800 年代" },
   "the 1960s": { kind: "decade", answer: "the nineteen sixties", wrong: ["the nineteen sixty", "the nineteen sixes"], meaning: "1960 年代" },
   "the 2000s": { kind: "decade", answer: "the two thousands", wrong: ["the twenty", "the two zero zeros"], meaning: "2000 年代" },
-  "the 21st century": { kind: "century", answer: "the twenty-first century", wrong: ["the twenty-one century", "the two one century"], meaning: "21 世紀（2001〜2100 年）" },
-  "the 19th century": { kind: "century", answer: "the nineteenth century", wrong: ["the nineteen century", "the ninth century"], meaning: "19 世紀（1801〜1900 年）" },
-  "the 20th century": { kind: "century", answer: "the twentieth century", wrong: ["the twenty century", "the second century"], meaning: "20 世紀（1901〜2000 年）" },
-  "the 15th century": { kind: "century", answer: "the fifteenth century", wrong: ["the fifteen century", "the fifty century"], meaning: "15 世紀（1401〜1500 年）" },
+  "the 21st century": { kind: "century", answer: "the twenty-first century", wrong: ["the twenty-one century", "the two one century"], meaning: "21 せいき（2001〜2100 年）" },
+  "the 19th century": { kind: "century", answer: "the nineteenth century", wrong: ["the nineteen century", "the ninth century"], meaning: "19 せいき（1801〜1900 年）" },
+  "the 20th century": { kind: "century", answer: "the twentieth century", wrong: ["the twenty century", "the second century"], meaning: "20 せいき（1901〜2000 年）" },
+  "the 15th century": { kind: "century", answer: "the fifteenth century", wrong: ["the fifteen century", "the fifty century"], meaning: "15 せいき（1401〜1500 年）" },
 };
 const YEAR_KEYS: Record<string, string> = Object.fromEntries(Object.keys(YEARS).map((k) => [k.toLowerCase(), k]));
 
@@ -140,7 +141,7 @@ export function yearWhy(q: YearQuestion): string {
     oh: "2つに わけた あとが 01〜09 の ときは 0 を oh（オウ）と よむ（19｜03 → nineteen oh three）。",
     thousand: "2001〜2009 年は two thousand ＋ かず で よむ。",
     decade: "〜年代は 年号の よみかたの おわりを -ies / -s に して、the を つける（the 1990s → the nineteen nineties）。",
-    century: "〜世紀は じゅんばんの かず（first・nineteenth など）＋ century。the を つける。1900 年代は 20 世紀だよ。",
+    century: "〜せいきは じゅんばんの かず（first・nineteenth など）＋ century。the を つける。1900 年代は 20 せいきだよ。",
   };
   return `${q.answer}。${how[q.kind]}`;
 }
@@ -151,18 +152,18 @@ export function yearWhy(q: YearQuestion): string {
 
 /** ことば → 品詞・いみ・文（＿＿ に 入る）・まちがいの 選択肢 2つ（おなじ 家族の ことば） */
 const STRUCT: Record<string, { pos: string; meaning: string; sentence: string; wrong: [string, string] }> = {
-  construct: { pos: "動詞", meaning: "たてる・くみたてる", sentence: "They are going to ＿＿ a new bridge next year.", wrong: ["construction", "structure"] },
-  construction: { pos: "名詞", meaning: "けんせつ・たてる こと", sentence: "The ＿＿ of the castle took twenty years.", wrong: ["construct", "constructive"] },
-  structure: { pos: "名詞", meaning: "しくみ・たてもの・こうぞう", sentence: "This old tower has a very strong ＿＿.", wrong: ["construct", "instruct"] },
-  instruct: { pos: "動詞", meaning: "おしえる・しじする", sentence: "The coach will ＿＿ the new players.", wrong: ["instruction", "instructor"] },
-  instruction: { pos: "名詞", meaning: "しじ・せつめい", sentence: "Listen to each ＿＿ carefully.", wrong: ["instruct", "instructor"] },
-  instructions: { pos: "名詞（ふくすう）", meaning: "せつめいしょ・しじ", sentence: "Read the ＿＿ before you build the model.", wrong: ["instructor", "instructs"] },
-  instructor: { pos: "名詞（人）", meaning: "おしえる 人・コーチ", sentence: "Our swimming ＿＿ is very kind.", wrong: ["instruction", "instruct"] },
-  destruction: { pos: "名詞", meaning: "はかい・こわす こと", sentence: "The big storm caused a lot of ＿＿.", wrong: ["destructive", "construction"] },
-  destructive: { pos: "形容詞", meaning: "はかいてきな・こわす ちからが つよい", sentence: "Some storms are very ＿＿.", wrong: ["destruction", "instruction"] },
-  constructive: { pos: "形容詞", meaning: "やくに たつ・まえむきな", sentence: "Thank you for your ＿＿ advice. It really helped.", wrong: ["construction", "construct"] },
-  reconstruct: { pos: "動詞", meaning: "たてなおす", sentence: "After the fire, people worked together to ＿＿ the old temple.", wrong: ["reconstruction", "structure"] },
-  reconstruction: { pos: "名詞", meaning: "たてなおし・ふっこう", sentence: "The ＿＿ of the old gate finished last year.", wrong: ["reconstruct", "destructive"] },
+  construct: { pos: "うごき", meaning: "たてる・くみたてる", sentence: "They are going to ＿＿ a new bridge next year.", wrong: ["construction", "structure"] },
+  construction: { pos: "もの・こと", meaning: "けんせつ・たてる こと", sentence: "The ＿＿ of the castle took twenty years.", wrong: ["construct", "constructive"] },
+  structure: { pos: "もの・こと", meaning: "しくみ・たてもの・こうぞう", sentence: "This old tower has a very strong ＿＿.", wrong: ["construct", "instruct"] },
+  instruct: { pos: "うごき", meaning: "おしえる・しじする", sentence: "The coach will ＿＿ the new players.", wrong: ["instruction", "instructor"] },
+  instruction: { pos: "もの・こと", meaning: "しじ・せつめい", sentence: "Listen to each ＿＿ carefully.", wrong: ["instruct", "instructor"] },
+  instructions: { pos: "もの（2つ いじょう）", meaning: "せつめいしょ・しじ", sentence: "Read the ＿＿ before you build the model.", wrong: ["instructor", "instructs"] },
+  instructor: { pos: "人", meaning: "おしえる 人・コーチ", sentence: "Our swimming ＿＿ is very kind.", wrong: ["instruction", "instruct"] },
+  destruction: { pos: "もの・こと", meaning: "はかい・こわす こと", sentence: "The big storm caused a lot of ＿＿.", wrong: ["destructive", "construction"] },
+  destructive: { pos: "ようす", meaning: "はかいてきな・こわす ちからが つよい", sentence: "Some storms are very ＿＿.", wrong: ["destruction", "instruction"] },
+  constructive: { pos: "ようす", meaning: "やくに たつ・まえむきな", sentence: "Thank you for your ＿＿ advice. It really helped.", wrong: ["construction", "construct"] },
+  reconstruct: { pos: "うごき", meaning: "たてなおす", sentence: "After the fire, people worked together to ＿＿ the old temple.", wrong: ["reconstruction", "structure"] },
+  reconstruction: { pos: "もの・こと", meaning: "たてなおし・ふっこう", sentence: "The ＿＿ of the old gate finished last year.", wrong: ["reconstruct", "destructive"] },
 };
 
 export interface StructQuestion {
@@ -187,7 +188,7 @@ export function structDisplay(q: StructQuestion): string {
 }
 
 export function structWhy(q: StructQuestion): string {
-  return `${q.answer}（${q.pos}・${q.meaning}）。struct は「たてる・くみたてる」と いう いみの パーツ。おなじ struct の 家族でも、文の なかの はたらき（動詞・名詞・人・ようす）で つかう かたちが かわるよ。`;
+  return `${q.answer}（${q.pos}・${q.meaning}）。struct は「たてる・くみたてる」と いう いみの パーツ。おなじ struct の 家族でも、文の なかの はたらき（うごき・もの・人・ようす）で つかう かたちが かわるよ。`;
 }
 
 // ---------------------------------------------------------------------------

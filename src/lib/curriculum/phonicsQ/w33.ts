@@ -29,7 +29,7 @@ export function w33Question(item: LearningItemDef, rng: () => number): (Pick<Que
   const r = ruptOf(item.text);
   if (r && focus.includes("rupt")) return { promptJa: "rupt（やぶれる・こわれる）の ことば。文に あう ことばは どれ？", display: ruptDisplay(r), choices: pick([r.answer, ...r.wrong]), answer: r.answer, explanationJa: ruptWhy(r) };
   const e = nounEndOf(item.text);
-  if (e && focus.includes(e.focus)) return { promptJa: "ものの なまえ（名詞）に すると？ ただしい つづりは どれ？", display: nounEndDisplay(e), choices: pick([e.answer, ...e.wrong]), answer: e.answer, explanationJa: nounEndWhy(e) };
+  if (e && focus.includes(e.focus)) return { promptJa: "ものの なまえに すると？ ただしい つづりは どれ？", display: nounEndDisplay(e), choices: pick([e.answer, ...e.wrong]), answer: e.answer, explanationJa: nounEndWhy(e) };
   const p = proofOf(item.text);
   if (p && focus.includes("-proof")) return { promptJa: "-proof（〜を ふせぐ・〜に つよい）の ことば。文に あう ことばは どれ？", display: proofDisplay(p), choices: pick([p.answer, ...p.wrong]), answer: p.answer, explanationJa: proofWhy(p) };
   const l = listOf(item.text);

@@ -66,7 +66,7 @@ export function ityDisplay(q: ItyQuestion): string {
 }
 
 export function ityWhy(q: ItyQuestion): string {
-  return `${q.word} は ${q.how}（${q.baseJa} → ${q.ja}）。-ity は「〜な こと・〜さ」の 名詞を つくる。-ity の すぐ まえを いちばん つよく いうよ（${q.stress}）。ble は bil、ous は os に かわる ことに 気を つけよう。`;
+  return `${q.word} は ${q.how}（${q.baseJa} → ${q.ja}）。-ity は「〜な こと・〜さ」の ことばを つくる。-ity の すぐ まえを いちばん つよく いうよ（${q.stress}）。${/かわって/.test(q.how) ? "ble は bil、ous は os に かわる ことに 気を つけよう。" : ""}`;
 }
 
 // ---------------------------------------------------------------------------

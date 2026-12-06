@@ -134,7 +134,7 @@ export function visWhy(q: VisQuestion): string {
 export type DoubleFocus = "mm" | "cc" | "dd" | "ss" | "ll" | "ff" | "rr" | "gg";
 
 /** ことば → focus（2つ ならぶ 文字）・文（＿＿ に 入る）・いみ・こつ・まちがいの つづり 2つ（ない ことば） */
-const DOUBLE: Record<string, { focus: DoubleFocus; sentence: string; ja: string; tip: string; wrong: [string, string] }> = {
+const DOUBLE: Record<string, { focus: DoubleFocus; sentence: string; ja: string; tip: string; wrong: [string, string]; twoSounds?: true }> = {
   accommodation: { focus: "cc", sentence: "The tour price includes ＿＿ for two nights.", ja: "とまる ところ・しゅくはく", tip: "c が 2つ、m も 2つ（a-cc-o-mm-o-dation）", wrong: ["accomodation", "acommodation"] },
   address: { focus: "dd", sentence: "Please write the hotel ＿＿ on the card.", ja: "じゅうしょ", tip: "d が 2つ、s も 2つ（a-dd-re-ss）", wrong: ["adress", "addres"] },
   necessary: { focus: "ss", sentence: "Is a visa ＿＿ for this trip?", ja: "ひつような", tip: "c は 1つ、s は 2つ（ne-c-e-ss-ary）", wrong: ["neccessary", "necesary"] },
@@ -146,7 +146,7 @@ const DOUBLE: Record<string, { focus: DoubleFocus; sentence: string; ja: string;
   arrive: { focus: "rr", sentence: "What time do we ＿＿ in Brightwater?", ja: "つく・とうちゃくする", tip: "r が 2つ（a-rr-ive）", wrong: ["arive", "arrieve"] },
   recommend: { focus: "mm", sentence: "Could you ＿＿ a good restaurant?", ja: "すすめる", tip: "c は 1つ、m は 2つ（re-c-o-mm-end）", wrong: ["reccomend", "recomend"] },
   excellent: { focus: "ll", sentence: "The food here is ＿＿!", ja: "とても すばらしい", tip: "l が 2つ、おわりは ent（exce-ll-ent）", wrong: ["excelent", "exellent"] },
-  suggest: { focus: "gg", sentence: "I ＿＿ we take the river boat.", ja: "ていあんする", tip: "g が 2つ（su-gg-est）", wrong: ["sugest", "suggesst"] },
+  suggest: { focus: "gg", sentence: "I ＿＿ we take the river boat.", ja: "ていあんする", tip: "g が 2つ（su-gg-est）", twoSounds: true, wrong: ["sugest", "suggesst"] },
   luggage: { focus: "gg", sentence: "Please wait for your ＿＿ here.", ja: "にもつ（旅行の かばん）", tip: "g が 2つ、おわりは age（lu-gg-age）", wrong: ["lugage", "luggege"] },
   baggage: { focus: "gg", sentence: "The ＿＿ claim is on the first floor.", ja: "にもつ（あずけた かばん）", tip: "g が 2つ、おわりは age（ba-gg-age）", wrong: ["bagage", "baggege"] },
 };
@@ -159,6 +159,8 @@ export interface DoubleQuestion {
   tip: string;
   answer: string;
   wrong: [string, string];
+  /** suggest の gg（グ・ジュ）の ように 2つの おとに なる */
+  twoSounds?: true;
 }
 
 /** 表に ある 2つ ならぶ 文字の ことばの 問題（文と いみ → つづり）。表に なければ null */
@@ -166,7 +168,7 @@ export function doubleOf(word: string): DoubleQuestion | null {
   const w = word.toLowerCase().trim();
   const x = own(DOUBLE, w);
   if (!x) return null;
-  return { word: w, focus: x.focus, sentence: x.sentence, ja: x.ja, tip: x.tip, answer: w, wrong: x.wrong };
+  return { word: w, focus: x.focus, sentence: x.sentence, ja: x.ja, tip: x.tip, answer: w, wrong: x.wrong, ...(x.twoSounds ? { twoSounds: true as const } : {}) };
 }
 
 export function doubleDisplay(q: DoubleQuestion): string {
@@ -174,6 +176,7 @@ export function doubleDisplay(q: DoubleQuestion): string {
 }
 
 export function doubleWhy(q: DoubleQuestion): string {
+  if (q.twoSounds) return `${q.answer} は ${q.tip}。この gg は「グ」と「ジュ」の 2つの おとに なる めずらしい ことばだよ。`;
   return `${q.answer} は ${q.tip}。おなじ 文字が 2つ ならんでも おとは 1つぶん。どこが 2つで どこが 1つかを、ことばの かたまりで おぼえよう。`;
 }
 
@@ -220,7 +223,7 @@ export function izeDisplay(q: IzeQuestion): string {
 }
 
 export function izeWhy(q: IzeQuestion): string {
-  return `${q.answer}（${q.how}）。-ize を つけると「〜に する・〜する」と いう 動詞に なる。y で おわる ことば（apology・memory）は y を とって ize。`;
+  return `${q.answer}（${q.how}）。-ize を つけると「〜に する・〜する」と いう うごきの ことばに なる。y で おわる ことば（apology・memory）は y を とって ize。`;
 }
 
 // ---------------------------------------------------------------------------
@@ -271,7 +274,7 @@ export function flapTDisplay(q: FlapTQuestion): string {
 }
 
 export function flapTWhy(q: FlapTQuestion): string {
-  return `${q.word} は アメリカ英語で「${q.answer}」に ちかく きこえる（${q.where} の t）。母音に はさまれた t は、したを 上の はぐきに かるく 1かい あてる やわらかい 音に なって、すばやい d の ように きこえるよ。`;
+  return `${q.word} は アメリカ英語で「${q.answer}」に ちかく きこえる（${q.where} の t）。a・i・u・e・o の ような おとに はさまれた t は、したを 上の はぐきに かるく 1かい あてる やわらかい 音に なって、すばやい d の ように きこえるよ。`;
 }
 
 // ---------------------------------------------------------------------------

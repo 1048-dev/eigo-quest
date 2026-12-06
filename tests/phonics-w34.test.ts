@@ -150,7 +150,7 @@ describe("ワールド34の フォニックス問題", () => {
     expect(a.display).toBe("Could you ＿＿ a good restaurant?（すすめる）");
     expect(ids(a).sort()).toEqual(["reccomend", "recomend", "recommend"]);
     const b = q(1006, "apologize");
-    expect(b.promptJa).toBe("-ize を つけて 動詞に すると？ ただしい つづりは どれ？");
+    expect(b.promptJa).toBe("-ize を つけて「〜に する・〜する」の ことばに すると？ ただしい つづりは どれ？");
     expect(b.display).toBe("apology（あやまる こと）→ ＿＿（あやまる）");
     expect(ids(b).sort()).toEqual(["apologize", "apologyize", "appologize"]);
     expect(q(1010, "luggage").answer).toBe("luggage");
@@ -163,7 +163,7 @@ describe("ワールド34の フォニックス問題", () => {
     expect(ids(a).sort()).toEqual(["ウォーター", "ワッター", "ワーダー"].sort());
     expect(a.answer).toBe("ワーダー");
     expect(a.audioText).toBe("Water.");
-    expect(a.explanationJa).toContain("母音に はさまれた t");
+    expect(a.explanationJa).toContain("a・i・u・e・o の ような おとに はさまれた t");
     expect(q(1012, "butter").answer).toBe("バダー");
     expect(q(1013, "elevator").answer).toBe("エレヴェイダー");
     expect(q(1014, "theater").answer).toBe("シアダー");

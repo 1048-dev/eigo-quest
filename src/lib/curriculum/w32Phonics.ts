@@ -37,7 +37,7 @@ const GEO: Record<string, { parts: string; meaning: string; wrong: [string, stri
   geoglyph: { parts: "geo（とち）＋ glyph（ほった しるし・え）", meaning: "ちじょうえ（じめんに えがいた 大きな え）", wrong: ["geopark", "geode"] },
   geographic: { parts: "geography（ちり）＋ ic（〜の）", meaning: "ちりの・ちりてきな", wrong: ["geometric", "geologist"] },
   geometric: { parts: "geometry（きかがく）＋ ic（〜の）", meaning: "ずけいの・きかがくもようの", wrong: ["geographic", "geothermal"] },
-  geode: { parts: "geo（ちきゅう）＋ ode（〜の ような もの）", meaning: "ジオード（なかに 水晶が ある まるい いし）", wrong: ["geoglyph", "geology"] },
+  geode: { parts: "geo（ちきゅう）＋ ode（〜の ような もの）", meaning: "ジオード（なかに すいしょうが ある まるい いし）", wrong: ["geoglyph", "geology"] },
 };
 
 export interface GeoQuestion {
@@ -132,7 +132,7 @@ const DIRECTION: Record<string, { focus: DirectionFocus; base: string | null; ba
   westward: { focus: "-ward", base: "west", baseJa: "にし", meaning: "にしへ・にしの ほうへ", wrong: ["westword", "westwerd"] },
   upward: { focus: "-ward", base: "up", baseJa: "うえ", meaning: "うえへ・うえの ほうへ", wrong: ["upword", "upwerd"] },
   downward: { focus: "-ward", base: "down", baseJa: "した", meaning: "したへ・したの ほうへ", wrong: ["downword", "downwerd"] },
-  forward: { focus: "-ward", base: "fore", baseJa: "まえ", meaning: "まえへ・まえの ほうへ", wrong: ["forword", "forwerd"] },
+  forward: { focus: "-ward", base: null, baseJa: null, meaning: "まえへ・まえの ほうへ", wrong: ["forword", "forwerd"] },
   backward: { focus: "-ward", base: "back", baseJa: "うしろ", meaning: "うしろへ・うしろの ほうへ", wrong: ["backword", "backwerd"] },
 };
 
@@ -275,7 +275,7 @@ export function dataWhy(q: DataQuestion): string {
   const how: Record<DataFocus, string> = {
     "-age": "おわりの age は「イッジ」と きこえるけど、つづりは a-g-e。",
     "-ure": "おわりの ure は「チャー・ジャー・シャー」と きこえるけど、つづりは u-r-e。",
-    "-ease": "ease は「イース」。ee では なく e-a。in（なかへ）・de（したへ）・re（もとへ）の あとに つく。",
+    "-ease": "おわりの ease は「イース」と よむけど、ee では なく e-a と かくよ（increase・decrease・release）。",
     "-ount": "ount は「アウント」。ow では なく o-u。",
   };
   return `${q.answer}（${q.meaning}）。${how[q.focus]}`;

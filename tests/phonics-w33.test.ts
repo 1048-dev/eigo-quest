@@ -140,7 +140,7 @@ describe("ワールド33の フォニックス問題", () => {
 
   it.skipIf(!hasW33)("名詞の おわりと -proof", () => {
     const a = q(966, "entrance");
-    expect(a.promptJa).toBe("ものの なまえ（名詞）に すると？ ただしい つづりは どれ？");
+    expect(a.promptJa).toBe("ものの なまえに すると？ ただしい つづりは どれ？");
     expect(a.display).toBe("enter（入る）→ ＿＿（いりぐち）");
     expect(ids(a).sort()).toEqual(["enterance", "entrance", "entrence"]);
     expect(q(969, "safety").answer).toBe("safety");
