@@ -337,7 +337,7 @@ async function runEngine(engine: EngineName, base: string, db: PrismaClient) {
         await tab.page.waitForLoadState("networkidle", { timeout: 30_000 }).catch(() => undefined);
         const map = tab.page.getByRole("list", { name: "ぼうけんマップ" });
         await map.waitFor({ timeout: 45_000 });
-        const labels = await map.getByRole("listitem").evaluateAll((els) => els.map((e) => e.getAttribute("aria-label") ?? ""));
+        const labels = await map.getByRole("listitem").evaluateAll((els) => els.map((e) => e.getAttribute("data-stage") ?? ""));
         const cleared = labels.filter((l) => /^レッスン\d+ CLEARED/.test(l)).length;
         s.detail = `ステージ ${labels.length}・クリアずみ レッスン ${cleared}`;
         if (labels.length < 5) s.problems.push(`マップの ステージが すくない（${labels.length}）`);
@@ -346,7 +346,7 @@ async function runEngine(engine: EngineName, base: string, db: PrismaClient) {
         const l13 = labels.find((l) => /^レッスン13 /.test(l)) ?? "";
         s.detail += `・${l13 || "レッスン13 なし"}`;
         if (/AVAILABLE/.test(l13)) {
-          const node = map.getByRole("listitem", { name: l13 });
+          const node = map.locator(`[data-stage="${l13}"]`);
           await node.scrollIntoViewIfNeeded();
           await tab.page.screenshot({ path: path.join(SHOTS, `${engine}-map-l13.png`) }).catch(() => undefined);
           // SVG の ステージは うごく かざり（ビリモ）が かさなる ことが ある → 10 秒 おせなければ その 場所を タップ

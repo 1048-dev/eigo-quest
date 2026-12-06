@@ -352,7 +352,7 @@ async function trialLane(browser: Browser, A: Tab) {
     }
     const r = await playTestProd(A.page, async () => {
       await A.page.goto(BASE + "/map", { waitUntil: "domcontentloaded" });
-      const node = A.page.getByRole("listitem", { name: "mini-1-5 AVAILABLE", exact: true });
+      const node = A.page.locator('[data-stage="mini-1-5 AVAILABLE"]');
       await node.waitFor({ timeout: 45_000 });
       await node.click();
       await A.page.waitForURL(/\/test\/mini-1-5$/);

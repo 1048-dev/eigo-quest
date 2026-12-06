@@ -211,6 +211,18 @@ export function visibleWorldRange(nodes: readonly StageNode[], extra: { before: 
   return { from: Math.max(first, cur - WORLD_WINDOW - extra.before), to: Math.min(last, cur + WORLD_WINDOW + extra.after), first, last };
 }
 
+/** 改善ループ 2: ステージの 名前と じょうたい（読み上げソフト用。まえは「mini-1-5 AVAILABLE」の ような 中の きごうだった） */
+const STATUS_JA: Record<StageNode["status"], string> = { CLEARED: "クリアした", AVAILABLE: "あそべる", WAIT_TOMORROW: "あした ひらく", LOCKED: "まだ ひらいて いない" };
+const TYPE_JA: Record<StageNode["type"], string> = { LESSON: "レッスン", CHECK: "ふくしゅうクエスト", MINI: "まとめテスト", BOSS: "ボステスト" };
+export const stageLabelJa = (n: Pick<StageNode, "type" | "status" | "lessonNo">): string => `${TYPE_JA[n.type]} ${n.lessonNo}（${STATUS_JA[n.status]}）`;
+
+/** あそべない ステージを おした ときの ことば（あそべる ときは null） */
+export function stageTapNote(n: Pick<StageNode, "type" | "status">): string | null {
+  if (n.status === "WAIT_TOMORROW") return "🌙 この ふくしゅうクエストは あした ひらくよ！ きょうは つぎの レッスンに すすめるよ";
+  if (n.status !== "LOCKED") return null;
+  return n.type === "LESSON" ? "🔒 まだ ひらいて いないよ。「ここ！」の ステージから じゅんばんに すすもう" : "🔒 ここまでの レッスンを クリアすると ひらくよ";
+}
+
 export function WorldMap({ nodes }: { nodes: StageNode[] }) {
   const allNodes = useMemo(() => nodes ?? [], [nodes]);
   const [extra, setExtra] = useState({ before: 0, after: 0 });
@@ -238,6 +250,13 @@ function MapSvg({ nodes: safeNodes, scrollKey }: { nodes: StageNode[]; scrollKey
   const router = useRouter();
   const kana = useKanaMode();
   const currentRef = useRef<SVGGElement>(null);
+  // おした ステージの ことばは 下の メニューの 上に 4秒 出す（ブラウザの alert は サイトの URL が 出て こわい）
+  const [note, setNote] = useState<{ text: string } | null>(null);
+  useEffect(() => {
+    if (!note) return;
+    const id = setTimeout(() => setNote(null), 4000);
+    return () => clearTimeout(id);
+  }, [note]);
   const pts = layoutStages(safeNodes);
   const height = pts.length ? pts[pts.length - 1].y + 90 + STEP : TOP + 90;
 
@@ -249,8 +268,8 @@ function MapSvg({ nodes: safeNodes, scrollKey }: { nodes: StageNode[]; scrollKey
   const path = pts.map((p, i) => (i === 0 ? `M${p.x},${p.y}` : `Q${(pts[i - 1].x + p.x) / 2 + (i % 2 ? 30 : -30)},${(pts[i - 1].y + p.y) / 2} ${p.x},${p.y}`)).join(" ");
 
   const open = (n: StageNode) => {
-    if (n.status === "LOCKED") return;
-    if (n.status === "WAIT_TOMORROW") return alert("この ふくしゅうクエストは あした ひらくよ！きょうは つぎの レッスンに すすめるよ 🌙");
+    const why = stageTapNote(n);
+    if (why) return setNote({ text: why });
     if (n.type === "LESSON") return router.push(`/lesson/${n.lessonNo}`);
     if (n.assessmentId) router.push(`/test/${encodeURIComponent(n.assessmentId)}`);
   };
@@ -271,6 +290,10 @@ function MapSvg({ nodes: safeNodes, scrollKey }: { nodes: StageNode[]; scrollKey
   const hitsRelief = (b: Box) => [...reliefs.values()].some((r) => overlaps(r.box, b));
 
   return (
+    <>
+    <div role="status" aria-live="polite" className="pointer-events-none fixed inset-x-0 bottom-24 z-40 flex justify-center px-4">
+      {note && <p className="card max-w-sm px-4 py-3 text-center text-base font-black leading-snug" data-testid="stage-note">{note.text}</p>}
+    </div>
     <svg viewBox={`0 0 ${W} ${height}`} className="w-full" role="list" aria-label="ぼうけんマップ">
       <defs>
         <linearGradient id="world-banner-grad" x1="0" y1="0" x2="0" y2="1">
@@ -408,15 +431,24 @@ function MapSvg({ nodes: safeNodes, scrollKey }: { nodes: StageNode[]; scrollKey
             key={n.key}
             ref={isCurrent ? currentRef : undefined}
             role="listitem"
-            aria-label={`${n.type === "LESSON" ? `レッスン${n.lessonNo}` : n.assessmentId ?? "テスト"} ${n.status}`}
+            data-stage={`${n.type === "LESSON" ? `レッスン${n.lessonNo}` : n.assessmentId ?? "テスト"} ${n.status}`}
             transform={`translate(${p.x} ${p.y})`}
-            onClick={() => open(n)}
-            className={n.status === "LOCKED" ? "cursor-not-allowed" : "cursor-pointer"}
           >
-            <circle r={42} fill="transparent" />
-            <Node n={n} />
-            {n.status === "LOCKED" && n.type !== "BOSS" && <text x={18} y={-16} fontSize={12}>🔒</text>}
-            {n.status === "WAIT_TOMORROW" && <text x={20} y={-18} fontSize={15}>🌙</text>}
+            {/* まだの ステージは Tab で とまらない（200 こ くらい ある ため） */}
+            <g
+              role="button"
+              aria-label={stageLabelJa(n)}
+              aria-current={isCurrent ? "step" : undefined}
+              tabIndex={n.status === "LOCKED" ? -1 : 0}
+              onClick={() => open(n)}
+              onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(n); } }}
+              className={n.status === "LOCKED" ? "cursor-not-allowed" : "cursor-pointer"}
+            >
+              <circle r={42} fill="transparent" />
+              <Node n={n} />
+              {n.status === "LOCKED" && n.type !== "BOSS" && <text x={18} y={-16} fontSize={12}>🔒</text>}
+              {n.status === "WAIT_TOMORROW" && <text x={20} y={-18} fontSize={15}>🌙</text>}
+            </g>
           </g>
         );
       })}
@@ -450,5 +482,6 @@ function MapSvg({ nodes: safeNodes, scrollKey }: { nodes: StageNode[]; scrollKey
       })()}
       <Motes w={W} h={height} n={Math.min(60, 8 + safeNodes.length)} seed={5} />
     </svg>
+    </>
   );
 }

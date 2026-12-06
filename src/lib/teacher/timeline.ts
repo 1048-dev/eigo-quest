@@ -11,7 +11,7 @@
  */
 import type { TeacherGesture, TeacherScript, TeacherSegment, TeacherSegmentKind } from "@/lib/domain/types";
 import { MS_PER_EN_WORD, MS_PER_JA_CHAR, MS_SEGMENT_GAP, countEnWords, countJaChars, immersionFor } from "./timing";
-import { stripSymbols } from "@/lib/speech/voice";
+import { pronounceable, stripSymbols, wordsIn } from "@/lib/speech/voice";
 import { stressMarkupToJa, stripStressMarkup } from "@/lib/curriculum/stressMarkup";
 
 /** run19 P7: セグメントの 読み上げ・字幕・黒板から 強勢・間の しるしを とる（しるしが なければ おなじ もの） */
@@ -49,6 +49,8 @@ export interface SpeechUnit {
   text: string;
   /** 読み上げ用（～ や ― を 間に かえた もの） */
   speak: string;
+  /** 改善ループ 2: ブラウザの 声に わたす 文字（speak と ちがう ときだけ。声の キーには つかわない） */
+  voice?: string;
   /** 1.0 倍の ときの 見つもり（ミリ秒） */
   ms: number;
 }
@@ -186,8 +188,12 @@ export function speechUnits(say: string, lang: TeacherSegment["lang"]): SpeechUn
 
 function toTimeline(source: TeacherTimeline["source"], segs: ListenSegment[], items: Map<string, ListenItem> = new Map(), speakCheck = false): TeacherTimeline {
   let t = 0;
+  const known = wordsIn(segs.map((s) => s.say).join(" "));
   const segments = segs.map((s, index): TimelineSegment => {
-    const units = speechUnits(s.say, s.lang);
+    const units = speechUnits(s.say, s.lang).map((u): SpeechUnit => {
+      const voice = u.lang === "en" ? pronounceable(u.speak, known) : u.speak;
+      return voice === u.speak ? u : { ...u, voice };
+    });
     const speakMs = units.reduce((a, u) => a + u.ms, 0);
     const pauseMs = Math.max(0, Math.round(s.pauseMs ?? 0));
     const slide = s.slide ?? { title: KIND_LABEL_JA[s.kind], items: [] };

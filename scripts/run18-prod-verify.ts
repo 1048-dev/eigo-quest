@@ -137,7 +137,7 @@ async function mapState(page: Page, vp: VP, st: (typeof MAP_STATES)[number], max
     await setProgress(page, st.cleared, tests);
     await openMap(page);
     if (!st.cleared) break;
-    const ids = (await page.evaluate(`[...document.querySelectorAll("[role=listitem][aria-label]")].map((e) => e.getAttribute("aria-label")).filter((l) => !/^レッスン/.test(l)).map((l) => l.split(" ")[0])`)) as string[];
+    const ids = (await page.evaluate(`[...document.querySelectorAll("[data-stage]")].map((e) => e.getAttribute("data-stage")).filter((l) => !/^レッスン/.test(l)).map((l) => l.split(" ")[0])`)) as string[];
     const next = [...new Set([...tests, ...ids])];
     if (next.length === tests.length) break;
     tests = next;

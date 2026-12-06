@@ -155,7 +155,8 @@ export function useTeacherPlayer(timeline: TeacherTimeline, initial?: Partial<Pl
         await new Promise<void>((resolve) => {
           let settled = false;
           const done = () => { if (!settled) { settled = true; clearInterval(watch); clearTimeout(safety); resolve(); } };
-          const ut = new SpeechSynthesisUtterance(u.speak);
+          const spoken = u.voice ?? u.speak;
+          const ut = new SpeechSynthesisUtterance(spoken);
           ut.lang = u.lang === "en" ? "en-US" : "ja-JP";
           ut.voice = voice;
           ut.rate = rate;
@@ -163,9 +164,9 @@ export function useTeacherPlayer(timeline: TeacherTimeline, initial?: Partial<Pl
           ut.onboundary = (e) => {
             if (e.name && e.name !== "word") return;
             // speak は 読み上げ用に 文字を かえているので、もとの 文の 位置へ わりあいで もどす
-            const ratio = u.text.length / Math.max(1, u.speak.length);
+            const ratio = u.text.length / Math.max(1, spoken.length);
             const at = Math.floor(e.charIndex * ratio);
-            const len = Math.max(1, Math.floor((e.charLength || u.speak.slice(e.charIndex).search(/\s|$/) || 4) * ratio));
+            const len = Math.max(1, Math.floor((e.charLength || spoken.slice(e.charIndex).search(/\s|$/) || 4) * ratio));
             m.boundary = true; m.baseChar = at; m.baseAt = now(); m.limitChar = at + len + 1;
           };
           ut.onend = done;

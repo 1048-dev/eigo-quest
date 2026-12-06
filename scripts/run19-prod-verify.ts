@@ -172,7 +172,7 @@ async function main() {
       }
       const r = await playTestProd(page, async () => {
         await page.goto(`${BASE}/map`, { waitUntil: "domcontentloaded" });
-        const node = page.getByRole("listitem", { name: "mini-1-5 AVAILABLE", exact: true });
+        const node = page.locator('[data-stage="mini-1-5 AVAILABLE"]');
         await node.waitFor({ timeout: 45_000 });
         await node.click();
         await page.waitForURL(/\/test\/mini-1-5$/);

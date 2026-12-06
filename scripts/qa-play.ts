@@ -41,7 +41,8 @@ const ROOT = path.resolve(__dirname, "..");
 //   けっかは docs/final/QA.md と .tmp/qa-final/。--max-minutes N: N 分を すぎたら あたらしい ものを はじめずに おわる（--resume で つづき）
 const ALL = process.argv.includes("--all");
 const WORK = path.join(ROOT, ".tmp", ALL ? "qa-final" : "qa-play");
-const DOC = ALL ? path.join(ROOT, "docs", "final", "QA.md") : path.join(ROOT, "docs", "run19", "QA.md");
+// --doc <path>: 改善ループの けっかを べつの ファイルに（run19 の QA.md を 上書きしない）
+const DOC = path.resolve(ROOT, argOf("doc") ?? (ALL ? path.join("docs", "final", "QA.md") : path.join("docs", "run19", "QA.md")));
 const MAX_MS = Number(argOf("max-minutes", "0")) * 60_000;
 const PHONE = { width: 390, height: 844 };
 const WORKERS = Math.max(1, Number(argOf("workers", "3")));

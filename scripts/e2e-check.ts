@@ -323,10 +323,10 @@ const mapStatus = async (page: Page, key: string) => {
   const r = await api<{ nodes?: { key: string; status: string }[] }>(page, "/api/map");
   return r.json.nodes?.find((x) => x.key === key)?.status ?? "?";
 };
-/** マップの ノード（aria-label「check-1 AVAILABLE」）を クリックして テストへ */
+/** マップの ノード（data-stage「check-1 AVAILABLE」）を クリックして テストへ */
 async function clickMapNode(page: Page, label: string, urlRe: RegExp) {
   await page.goto(BASE + "/map", { waitUntil: "domcontentloaded" });
-  const node = page.getByRole("listitem", { name: label, exact: true });
+  const node = page.locator(`[data-stage="${label}"]`);
   await node.waitFor({ timeout: 45_000 });
   await node.click();
   await page.waitForURL(urlRe, { timeout: 30_000 });
@@ -343,7 +343,7 @@ async function progressLane(browser: Browser) {
     await check(S, `L1 を クリックで クリア（${r.resultTitle}）`, r.resultTitle === "Lesson 1 クリア！", r.resultTitle, t.page);
     await check(S, "クリアした 日は 復習クエスト check-1 が WAIT_TOMORROW", (await mapStatus(t.page, "T-check-1")) === "WAIT_TOMORROW", await mapStatus(t.page, "T-check-1"), t.page);
     await t.page.goto(BASE + "/map", { waitUntil: "domcontentloaded" });
-    await check(S, "マップに 🌙（check-1 WAIT_TOMORROW）", await t.page.getByRole("listitem", { name: "check-1 WAIT_TOMORROW", exact: true }).waitFor({ timeout: 45_000 }).then(() => true).catch(() => false), undefined, t.page);
+    await check(S, "マップに 🌙（check-1 WAIT_TOMORROW）", await t.page.locator('[data-stage="check-1 WAIT_TOMORROW"]').waitFor({ timeout: 45_000 }).then(() => true).catch(() => false), undefined, t.page);
     const early = await api<{ error?: string }>(t.page, "/api/tests/check-1/start", "POST", {});
     await check(S, "きょうは 復習クエストを はじめられない（403・あした ひらくよ）", early.status === 403 && /あした/.test(JSON.stringify(early.json)), early, t.page);
   });

@@ -150,6 +150,34 @@ export function cleanForSpeech(text: string, lang: "en" | "ja" = "en"): string {
     .trim();
 }
 
+/** 1もじずつ 読む りゃくご（大文字の まま のこす） */
+const ACRONYMS: ReadonlySet<string> = new Set(["OK", "TV", "PE", "ABC", "DJ", "AI", "USB", "PC", "VR", "LED", "GPS", "NASA", "STEM", "ID", "DIY", "CD", "DVD", "USA", "UK", "UN", "QR", "AM", "PM", "SOS", "UFO", "BBQ", "TPR"]);
+/** 発音記号 → 英語の 声が その 音に ちかく 読む つづり（ながい ものから） */
+const IPA_SPELL: readonly (readonly [RegExp, string])[] = [[/eɪ/g, "ay"], [/aɪ/g, "eye"], [/oʊ/g, "oh"], [/iː/g, "ee"], [/uː/g, "oo"], [/ɔː/g, "aw"], [/æ/g, "a"], [/ʌ/g, "uh"], [/[ɒɔ]/g, "o"], [/ɪ/g, "i"], [/ʊ/g, "u"], [/ə/g, "uh"], [/ː/g, ""]];
+
+/** 文の 中の ことば（小文字）。pronounceable の「もとの ことばが 授業に 出て くるか」に つかう */
+export function wordsIn(text: string): Set<string> {
+  return new Set((text.toLowerCase().match(/[a-z]+(?:-[a-z]+)*/g) ?? []));
+}
+
+/**
+ * 改善ループ 2: ブラウザの 声に わたす ときだけの 書きかえ（英語）。字幕と、前もって つくった 声の キー（ttsHash）は かわらない。
+ *  - 音の くぎり「St-o-mp」「ba-na-na」→ その ことばが 授業に 出て くる ときは「Stomp」「banana」（まえは「セイント・オー・エム・ピー」と 読む）。
+ *    tug-of-war（ほんとうの ハイフン）と K-I-K-O（つづりを いう）は そのまま
+ *  - つよい はくの 大文字「NOL」「MER」→ 小文字（1もじずつ 読まない）。OK・TV などは そのまま
+ *  - 発音記号 → ちかい つづり
+ */
+export function pronounceable(text: string, known: ReadonlySet<string>): string {
+  let t = text.replace(/[A-Za-z]+(?:-[A-Za-z]+)+/g, (m) => {
+    if (/^[A-Z](?:-[A-Z])+$/.test(m)) return m;
+    const joined = m.replace(/-/g, "");
+    return known.has(joined.toLowerCase()) ? joined[0] + joined.slice(1).toLowerCase() : m;
+  });
+  t = t.replace(/(?<![A-Za-z-])[A-Z]{2,}(?![A-Za-z-])/g, (m) => (ACRONYMS.has(m) ? m : m.toLowerCase()));
+  for (const [re, to] of IPA_SPELL) t = t.replace(re, to);
+  return t;
+}
+
 /** 文ごとに わける（ながい 読み上げは とちゅうで 止まる ブラウザが ある ため。区切りの 記号は のこす） */
 export function speechSentences(text: string, lang: "en" | "ja" = "en"): string[] {
   const re = lang === "en" ? /[^.!?]+(?:[.!?]+["'”’)]*|$)/g : /[^。！？!?]+(?:[。！？!?]+」?|$)/g;
