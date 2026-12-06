@@ -86,7 +86,7 @@ function Board({ seg, state, onStart, total, mic, onSay, speak }: { seg?: Timeli
   if (state.phase === "ready" || !seg) {
     return (
       <div className="flex h-full flex-col items-center justify-center gap-3 p-4 text-center">
-        <p className="text-sm font-bold text-[#cfe8d8]">エマせんせいの じゅぎょう（やく {Math.max(1, Math.round(total / 60000))} ぷん）</p>
+        <p className="text-sm font-bold text-[#cfe8d8]">エマせんせいの じゅぎょう <span className="whitespace-nowrap">（やく {Math.max(1, Math.round(total / 60000))} ぷん）</span></p>
         <button type="button" className="btn btn-coin px-6 py-3 text-lg" onClick={onStart} data-testid="teacher-start">▶ じゅぎょうを はじめる</button>
         <p className="text-xs text-[#a9cdb8]">おとが でなくても じまくで すすむよ</p>
       </div>

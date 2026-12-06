@@ -4,7 +4,7 @@
  * 教師動画 → フラッシュカード → TPR → フォニックス → 学校テスト対策 → 発音 → 確認クイズ → スピードリスニング → AIキャラと かいわ → 完了（コイン）
  * run10 P3: ページから 分けた（npm run check:render が 1,200 レッスン ぜんぶの 画面を サーバーで 描いて たしかめる）。
  */
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import type { LessonStep } from "@/lib/curriculum/questions";
 import type { AnswerLog } from "@/lib/services/progressService";
@@ -80,6 +80,14 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
       method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ step, kind: stepKind }), keepalive: true,
     }).catch(() => {});
   }, [lesson.lessonNo, step, stepKind, offline, result]);
+  // 改善ループ 2: つぎの ステップ・クリアの 画面は いちばん 上から（下の ボタンを おした ときの 場所の ままだと、はじめの ところが 見えない）
+  const screenKey = result ? "result" : String(step);
+  const lastScreen = useRef(screenKey);
+  useEffect(() => {
+    if (lastScreen.current === screenKey) return;
+    lastScreen.current = screenKey;
+    window.scrollTo({ top: 0 });
+  }, [screenKey]);
   const next = (more: AnswerLog[] = []) => { setLogs((l) => [...l, ...more]); setStep((s) => s + 1); };
 
   const finish = async (more: AnswerLog[], speedBest: number, conversationFinished = false, opts: { prevLogs?: AnswerLog[]; localOnly?: boolean } = {}) => {
@@ -175,7 +183,8 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
   return (
     <div className="space-y-4">
       <OfflineNote show={offline} />
-      {s.kind === "teacher_video" && <HeroScene title={`Lesson ${lesson.lessonNo}`} subtitle={`${lesson.title}｜${lesson.titleJa}`} variant="lesson" />}
+      {/* 改善ループ 2: スマホでは 見出しの 絵（画面の 4わり）を 出さない。すぐ 下の 見出しと おなじ 題で、先生の「はじめる」ボタンが 画面の 外に おされて いた */}
+      {s.kind === "teacher_video" && <div className="hidden sm:block"><HeroScene title={`Lesson ${lesson.lessonNo}`} subtitle={`${lesson.title}｜${lesson.titleJa}`} variant="lesson" /></div>}
       <header className="rpg-wood p-3">
         {/* run19 P8: レッスン中は 下の メニューを かくすので、もどる ときは ここ（小さく・上に。まちがえて おしにくい） */}
         <Link href="/map" className="float-right text-xs font-bold text-[var(--on-dark-2)] underline">◀ マップ</Link>

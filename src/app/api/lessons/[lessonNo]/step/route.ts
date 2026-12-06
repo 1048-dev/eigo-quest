@@ -17,7 +17,7 @@ const Body = z.object({
  */
 export const POST = withApi<{ params: Promise<{ lessonNo: string }> }>("lesson-step", async (req, { params }) => {
   const n = Number((await params).lessonNo);
-  if (!Number.isInteger(n) || !getLesson(n)) return jsonError("レッスンが見つからないよ。", 404);
+  if (!Number.isInteger(n) || !getLesson(n)) return jsonError("レッスンが みつからないよ。", 404);
   const parsed = Body.safeParse(await readJsonBody(req));
   if (!parsed.success) return jsonError("記録を読みとれなかったよ。", 400);
   if (!(await isDbUp())) return jsonOk({ ok: true, saved: false });

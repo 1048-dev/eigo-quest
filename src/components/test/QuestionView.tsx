@@ -14,6 +14,20 @@ export interface AnswerEvent {
   pronunciation?: PronunciationResult;
 }
 
+/**
+ * 改善ループ 2: 選択肢の 文字の 大きさ。360px の スマホでは ボタンの 中が 約 110px なので、いちばん ながい ことば（スペースで 区切る）が
+ * 1行に 入る 大きさに する（まえは「はくしゅ／。」「ともだち／に」「ピクニッ／クを」と 切れて いた）。ひろい 画面は いままでどおり 大きく
+ */
+export function choiceTextClass(label: string): string {
+  const width = (w: string) => [...w].reduce((a, ch) => a + (/[\x00-\x7F]/.test(ch) ? 0.6 : 1), 0);
+  const longest = Math.max(...label.split(/\s+/).map(width));
+  const wide = label.length > 14 ? "sm:text-lg" : "sm:text-2xl";
+  if (longest > 6.8) return `text-sm ${wide}`;
+  if (longest > 6) return `text-base ${wide}`;
+  if (longest > 4.5 || label.length > 14) return `text-lg ${wide}`;
+  return "text-2xl";
+}
+
 /** e2eAnswer: 正解（E2E=1 の ビルドの ロボット用。ふつうの ビルドでは 画面に 出ない。src/lib/e2e.ts） */
 export function QuestionView({ q, onAnswer, disabled, e2eAnswer }: { q: PublicQuestion; onAnswer: (a: AnswerEvent) => void; disabled?: boolean; e2eAnswer?: string }) {
   const shownAt = useRef(performance.now());
@@ -72,7 +86,7 @@ export function QuestionView({ q, onAnswer, disabled, e2eAnswer }: { q: PublicQu
           {q.choices.map((c) => {
             const pick = (
               <button key={c.id} disabled={disabled} onClick={() => onAnswer({ value: c.id, responseMs: elapsed() })} {...(process.env.E2E === "1" && c.id === e2eAnswer ? { "data-e2e-correct": "1" } : {})}
-                className={`card min-h-20 w-full border-2 border-transparent p-3 font-black hover:border-[var(--accent)] disabled:opacity-60 ${c.label.length > 14 ? "text-lg" : "text-2xl"} ${c.audio ? "pb-12" : ""}`}>
+                className={`card min-h-20 w-full border-2 border-transparent px-2 py-3 font-black hover:border-[var(--accent)] disabled:opacity-60 ${choiceTextClass(c.label)} ${c.audio ? "pb-12" : ""}`}>
                 {c.label}
               </button>
             );

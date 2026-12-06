@@ -12,7 +12,7 @@ import type { LessonResponse } from "@/lib/api/contracts";
 export const GET = withOffline<{ params: Promise<{ lessonNo: string }> }>("lesson", async (_req, { params }) => {
   const n = Number((await params).lessonNo);
   const lesson = Number.isInteger(n) ? getLesson(n) : undefined;
-  if (!lesson) return jsonError("レッスンが見つからないよ。", 404);
+  if (!lesson) return jsonError("レッスンが みつからないよ。", 404);
 
   const userId = await currentUserId();
   const { nodes } = await getStageMap(userId);

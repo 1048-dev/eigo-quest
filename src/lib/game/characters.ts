@@ -42,6 +42,14 @@ export const PARTY: CharacterId[] = ["haru", "riko", "kiko"];
 /** 5レッスン（= まとめテスト1回）ごとにレベルアップ */
 export const LESSONS_PER_LEVEL = 5;
 
+/**
+ * 改善ループ 2: 肩書きは レベルで かわる（まえは Lv.221 でも「ゆうしゃ見習い」）。かわるのは ワールド1 の おわりと 学年の くぎり（200 レッスン）。ぜんぶ かな
+ */
+const HERO_TITLES: readonly (readonly [number, string])[] = [
+  [1200, "でんせつの ゆうしゃ"], [1000, "せかいの ゆうしゃ"], [800, "ことばの ゆうしゃ"], [600, "うでききゆうしゃ"], [400, "たのもしい ゆうしゃ"], [200, "いちにんまえゆうしゃ"], [30, "かけだしゆうしゃ"], [0, "ゆうしゃみならい"],
+];
+export const heroTitle = (lessonsCleared: number): string => HERO_TITLES.find(([from]) => lessonsCleared >= from)?.[1] ?? "ゆうしゃみならい";
+
 export function partyLevel(lessonsCleared: number) {
   const level = Math.floor(lessonsCleared / LESSONS_PER_LEVEL) + 1;
   const exp = lessonsCleared % LESSONS_PER_LEVEL;

@@ -4,7 +4,7 @@
  */
 import { Portrait } from "@/components/characters/CharacterArt";
 import { CoinBadge } from "@/components/common/CoinBadge";
-import { CHARACTERS, partyLevel } from "@/lib/game/characters";
+import { CHARACTERS, heroTitle, partyLevel } from "@/lib/game/characters";
 import type { CompanionLine } from "@/lib/game/companion";
 import { CompanionBubble } from "./CompanionBubble";
 import { useK } from "@/lib/kana/KanaMode";
@@ -44,7 +44,7 @@ export function StatusBoard({ playerName, coins, streakDays, lessonsCleared, tot
         <div className="lt-grow flex items-center gap-2">
           <Portrait id="haru" size={64} ring={CHARACTERS.haru.color} />
           <div>
-            <p className="font-title whitespace-nowrap text-[11px] text-[var(--volt)]">Lv.{lv.level} {k(CHARACTERS.haru.title, CHARACTERS.haru.titleKana)}</p>
+            <p className="font-title whitespace-nowrap text-[11px] text-[var(--volt)]">Lv.{lv.level} {heroTitle(lessonsCleared)}</p>
             <p className="text-xl font-black leading-tight">{playerName}</p>
             <div className="mt-1 flex -space-x-2">
               <Portrait id="riko" size={30} ring={CHARACTERS.riko.color} className="drop-shadow" />

@@ -74,7 +74,7 @@ export default function StickersPage() {
                 return (
                   <li key={n}>
                     {on ? (
-                      <button type="button" className="grid aspect-square w-full place-items-center rounded-full border-2 border-[var(--gold-dark)] bg-white text-3xl shadow"
+                      <button type="button" className="grid aspect-square w-full place-items-center rounded-full border-2 border-[var(--gold-dark)] bg-[#fbe3b0] text-3xl shadow"
                         onClick={() => { setPicked(s); void speak(s.text, 0.85); }} aria-label={`${s.text}（Lesson ${n}）`}>
                         <span aria-hidden>{s.emoji}</span>
                       </button>

@@ -134,7 +134,7 @@ export function SpeakCheck({ target, model, onFinish, autoStart = false, muted =
 
   const sub = dark ? "text-[#cfe8d8]" : "text-[var(--ink-2)]";
   const head = dark ? "font-chalk text-[#ffe066]" : "text-[var(--ink)]";
-  const ghost = dark ? "btn bg-white/90 text-[#14231c]" : "btn bg-[var(--surface)]";
+  const ghost = "btn btn-ghost";
   const play = () => void modelRef.current().catch(() => undefined);
 
   return (

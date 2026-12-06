@@ -90,14 +90,21 @@ export function buildStageMap(p: ProgressInput): { nodes: StageNode[]; current: 
   return { nodes, current: pickCurrent(nodes) };
 }
 
+/** 「きょうのクエスト」に する 復習クエストは、さいごに クリアした レッスンから 5つ まで */
+export const RECENT_REVIEWS = 5;
+
 /**
  * 「きょうのクエスト」: 受けられる復習クエスト（いちばんお得）→ 次のレッスン/ゲート の順。
- * どちらも無いとき（全レッスン完了など）は、あした開く復習クエストを返す。
+ * どちらも無いとき（全レッスン完了など）は、のこっている 復習クエスト → あした開く復習クエストを返す。
+ * 改善ループ 2: 復習クエストは とばしても すすめるので、まえの ほうに のこる。いちばん 古い ものを「ここ！」に すると、
+ * Lesson 36 の 子の マップが Lesson 1 から うごかなかった → さいきんの 5つ だけ。古い ものは マップで いつでも できる
  */
-export function pickCurrent(nodes: readonly StageNode[]): StageNode | null {
+export function pickCurrent<N extends Pick<StageNode, "type" | "status" | "lessonNo">>(nodes: readonly N[]): N | null {
+  const lastCleared = nodes.reduce((m, x) => (x.type === "LESSON" && x.status === "CLEARED" ? Math.max(m, x.lessonNo) : m), 0);
   return (
-    nodes.find((x) => x.type === "CHECK" && x.status === "AVAILABLE") ??
+    nodes.find((x) => x.type === "CHECK" && x.status === "AVAILABLE" && x.lessonNo > lastCleared - RECENT_REVIEWS) ??
     nodes.find((x) => x.type !== "CHECK" && x.status === "AVAILABLE") ??
+    nodes.find((x) => x.status === "AVAILABLE") ??
     nodes.find((x) => x.status === "WAIT_TOMORROW") ??
     null
   );

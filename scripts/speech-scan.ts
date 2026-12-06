@@ -6,7 +6,6 @@
 import { readFileSync } from "node:fs";
 import path from "node:path";
 import { TOTAL_LESSONS, getLesson } from "../src/lib/curriculum";
-import { pickConversationPartner } from "../src/lib/conversation/engine";
 import { buildTeacherTimeline } from "../src/lib/teacher/timeline";
 import { segmentTtsText, ttsHash } from "../src/lib/speech/ttsKey";
 import { argOf } from "./lib/checkServer";
@@ -36,7 +35,7 @@ let voicedTotal = 0;
 for (let n = 1; n <= TOTAL_LESSONS; n++) {
   const lesson = getLesson(n);
   if (!lesson) continue;
-  for (const seg of buildTeacherTimeline(lesson, { partner: pickConversationPartner(lesson) }).segments) {
+  for (const seg of buildTeacherTimeline(lesson).segments) {
     const text = segmentTtsText(seg);
     if (!text) continue;
     total++;

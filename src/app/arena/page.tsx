@@ -42,6 +42,10 @@ export default function ArenaPage() {
 
   if (!arenas) return <p className="rpg-title p-8 text-center text-xl">アリーナを よみこみちゅう…</p>;
 
+  // 改善ループ 2: あたらしく ひらいた アリーナを 上に。まだの アリーナは つぎの 2つ だけ 見せる（まえは 古い じゅんで 🔒 も ぜんぶ ならび、スマホで 画面 20まい ぶん）
+  const all = arenas.map((a, i) => ({ a, i }));
+  const locked = all.filter((x) => !x.a.unlocked);
+  const shown = [...all.filter((x) => x.a.unlocked).reverse(), ...locked.slice(0, 2)];
   return (
     <div className="space-y-5">
       <HeroScene title="ふくしゅうアリーナ" subtitle="なんどでも ちょうせんOK！" variant="arena" />
@@ -56,16 +60,16 @@ export default function ArenaPage() {
         </div>
       )}
 
-      {arenas.map((a, i) => (
+      {shown.map(({ a, i }) => (
         <div key={a.assessment.id} className={`card rpg-rivets relative mt-10 p-4 ${a.unlocked ? "" : "opacity-60"}`}>
           <PeekMonster id={ARENA_BOSSES[i % ARENA_BOSSES.length]} flip size={60} />
           <p className="font-title text-lg text-[var(--gold-dark)]">{a.unlocked ? "🏟️" : "🔒"} {k(a.titleJa, a.titleKana || a.titleJa)}</p>
           {a.unlocked && (
-            <div className="mt-3 grid grid-cols-4 gap-2">
+            <div className={`mt-3 grid gap-2 ${gradeBand(a.assessment.rangeEnd) === "listen" ? "grid-cols-3" : "grid-cols-2 sm:grid-cols-4"}`}>
               {/* run19 P1: 1・2年（L1〜400 の アリーナ）は タイプしない →「ひっき」は 出さない */}
               {MODES.filter((m) => m.mode !== "WRITING" || gradeBand(a.assessment.rangeEnd) !== "listen").map((m) => (
                 <Link key={m.mode} href={`/test/${encodeURIComponent(a.assessment.id)}?mode=${m.mode}`}
-                  className="btn flex flex-col items-center gap-1 px-1 py-2 text-xs">
+                  className="btn btn-tight flex flex-col items-center gap-1 whitespace-nowrap px-1 py-2 text-sm">
                   <Portrait id={m.buddy} size={34} />{m.label}
                 </Link>
               ))}
@@ -73,6 +77,7 @@ export default function ArenaPage() {
           )}
         </div>
       ))}
+      {locked.length > 2 && <p className="text-center text-sm font-bold text-[var(--on-dark-2)]">🔒 ボスを たおすと、あと {locked.length - 2}この アリーナが ひらくよ</p>}
     </div>
   );
 }

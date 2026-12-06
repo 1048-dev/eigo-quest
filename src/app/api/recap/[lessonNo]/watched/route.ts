@@ -12,7 +12,7 @@ import { logServerError } from "@/lib/ops/errorLog";
  */
 export const POST = withApi<{ params: Promise<{ lessonNo: string }> }>("recap-watched", async (_req, { params }) => {
   const n = Number((await params).lessonNo);
-  if (!Number.isInteger(n) || !getLesson(n)) return jsonError("レッスンが見つからないよ。", 404);
+  if (!Number.isInteger(n) || !getLesson(n)) return jsonError("レッスンが みつからないよ。", 404);
 
   let body: RecapWatchedResponse;
   try {

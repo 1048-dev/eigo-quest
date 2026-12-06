@@ -38,7 +38,7 @@ function StoryRow({ s, open, best }: { s: StoryMeta; open: boolean; best?: numbe
       <span className="text-3xl" aria-hidden>{open ? s.emoji : "📕"}</span>
       <span className="min-w-0 flex-1">
         <span lang="en" className="block text-base font-black leading-snug">{s.title}</span>
-        <span className="block truncate text-xs text-[var(--ink-2)]">{s.titleJa}・{s.level}・やく{s.minutes}ぷん</span>
+        <span className="block truncate text-xs text-[var(--ink-2)]">{s.titleJa}・やく{s.minutes}ぷん</span>
       </span>
       {open ? (
         <span className="shrink-0 text-sm font-black" aria-label={best !== undefined ? `よんだ（${best}もん せいかい）` : "まだ よんでいない"}>
@@ -103,7 +103,7 @@ export default function LibraryPage() {
       <div className="lt-col-grid grid grid-cols-3 gap-2" role="tablist">
         {TABS.map((t) => (
           <button key={t.id} role="tab" aria-selected={tab === t.id} onClick={() => setTab(t.id)}
-            className={`btn px-1 py-2 text-sm ${tab === t.id ? "btn-coin" : "btn-ghost"}`}>{t.label}</button>
+            className={`btn btn-tight px-1 py-2 text-sm ${tab === t.id ? "btn-coin" : "btn-ghost"}`}>{t.label}</button>
         ))}
       </div>
 

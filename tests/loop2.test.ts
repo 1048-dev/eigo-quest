@@ -6,6 +6,9 @@ import { segmentTtsText } from "@/lib/speech/ttsKey";
 import { pronounceable, wordsIn } from "@/lib/speech/voice";
 import { buildTeacherTimeline } from "@/lib/teacher/timeline";
 import { stageLabelJa, stageTapNote } from "@/components/map/WorldMap";
+import { choiceTextClass } from "@/components/test/QuestionView";
+import { pickCurrent, type StageNode } from "@/lib/domain/progression";
+import { heroTitle } from "@/lib/game/characters";
 
 describe("先生の 声（ブラウザの 読み上げ）", () => {
   const known = wordsIn("stomp banana tug-of-war technology");
@@ -44,5 +47,38 @@ describe("マップの ステージ", () => {
     expect(stageTapNote({ type: "BOSS", status: "LOCKED" })).toContain("クリアすると ひらく");
     expect(stageTapNote({ type: "CHECK", status: "WAIT_TOMORROW" })).toContain("あした");
     expect(stageTapNote({ type: "LESSON", status: "CLEARED" })).toBeNull();
+  });
+});
+
+describe("きょうの クエスト（ここ！）", () => {
+  const nodes = (cleared: number, checks: StageNode["status"], next: StageNode["status"] = "AVAILABLE"): StageNode[] => [
+    ...Array.from({ length: cleared }, (_, i): StageNode[] => [
+      { key: `L-${i + 1}`, type: "LESSON", lessonNo: i + 1, world: 1, status: "CLEARED" },
+      { key: `T-check-${i + 1}`, type: "CHECK", lessonNo: i + 1, assessmentId: `check-${i + 1}`, world: 1, status: checks },
+    ]).flat(),
+    { key: `L-${cleared + 1}`, type: "LESSON", lessonNo: cleared + 1, world: 1, status: next },
+  ];
+  it("とばした 古い 復習クエストに もどらない（さいきんの 5つ だけ）", () => {
+    expect(pickCurrent(nodes(20, "AVAILABLE"))?.key).toBe("T-check-16");
+    const oldOnly = nodes(20, "CLEARED").map((n) => (n.key === "T-check-1" ? { ...n, status: "AVAILABLE" as const } : n));
+    expect(pickCurrent(oldOnly)?.key).toBe("L-21");
+  });
+  it("ほかに なにも ない ときは 古い 復習クエスト", () => {
+    const done = nodes(20, "CLEARED", "CLEARED").map((n) => (n.key === "T-check-1" ? { ...n, status: "AVAILABLE" as const } : n));
+    expect(pickCurrent(done)?.key).toBe("T-check-1");
+  });
+});
+
+describe("文字と 肩書き", () => {
+  it("ながい ことばの 選択肢は 1行に 入る 大きさ", () => {
+    expect(choiceTextClass("はる")).toBe("text-2xl");
+    expect(choiceTextClass("ともだちに はくしゅ。")).toContain("text-lg");
+    expect(choiceTextClass("ピクニックを しよう！")).toContain("text-base");
+    expect(choiceTextClass("I changed 'said' to 'whispered.'")).toContain("text-sm");
+  });
+  it("肩書きは すすむと かわる・かなだけ", () => {
+    const all = [0, 30, 200, 400, 600, 800, 1000, 1200].map(heroTitle);
+    expect(new Set(all).size).toBe(8);
+    for (const t of all) expect(t).not.toMatch(/[\u4e00-\u9fff]/);
   });
 });

@@ -190,8 +190,8 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
       <OfflineNote show={offline} />
       <Link href="/map" className="text-xs font-bold text-[var(--on-dark-2)] underline">◀ マップ</Link>
       <div className="flex items-center justify-between">
-        <h1 className="rpg-title text-lg">{kind === "BOSS" ? "🏰 " : kind === "ARENA" ? "⚔️ " : "📝 "}{TITLES[kind]} {session.assessment.rangeStart}〜{session.assessment.rangeEnd}</h1>
-        <span className="rounded-full border-2 border-[var(--gold)] bg-black/30 px-3 py-0.5 font-title text-[var(--volt)]">{idx + 1} / {session.questions.length}</span>
+        <h1 className="rpg-title text-lg">{kind === "BOSS" ? "🏰 " : kind === "ARENA" ? "⚔️ " : "📝 "}{TITLES[kind]} {session.assessment.rangeStart === session.assessment.rangeEnd ? session.assessment.rangeEnd : `${session.assessment.rangeStart}〜${session.assessment.rangeEnd}`}</h1>
+        <span className="shrink-0 whitespace-nowrap rounded-full border-2 border-[var(--gold)] bg-black/30 px-3 py-0.5 font-title text-[var(--volt)]">{idx + 1} / {session.questions.length}</span>
       </div>
       {kind === "BOSS" && <BossHp total={session.questions.length} answered={idx} />}
       <QuestionView key={q.id} q={q} onAnswer={onAnswer} e2eAnswer={session.e2eAnswers?.[q.id]} />

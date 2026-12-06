@@ -14,6 +14,7 @@ import type { MapResponse } from "@/lib/api/contracts";
 import { Standing } from "@/components/characters/StandingArt";
 import { MonsterArt } from "@/components/characters/MonsterArt";
 import { BirimoArt } from "@/components/characters/CharacterArt";
+import { pickCurrent } from "@/lib/domain/progression";
 import { worldName } from "@/lib/game/worlds";
 import { useKanaMode } from "@/lib/kana/KanaMode";
 import { worldSrc } from "@/lib/art/renderedArt";
@@ -192,14 +193,10 @@ function ChestSvg({ lit }: { lit: boolean }) {
   );
 }
 
-/** 現在地 = domain/progression.ts の pickCurrent と同じ優先順（受けられる復習クエスト → 次のレッスン/ゲート） */
+/** 現在地 ＝「きょうのクエスト」と おなじ ステージ（domain/progression.ts の pickCurrent） */
 function currentIndex(list: readonly StageNode[]): number {
-  const firstIdx = (f: (n: StageNode) => boolean) => list.findIndex(f);
-  return [
-    firstIdx((n) => n.type === "CHECK" && n.status === "AVAILABLE"),
-    firstIdx((n) => n.type !== "CHECK" && n.status === "AVAILABLE"),
-    firstIdx((n) => n.status === "WAIT_TOMORROW"),
-  ].find((i) => i >= 0) ?? -1;
+  const cur = pickCurrent(list);
+  return cur ? list.indexOf(cur) : -1;
 }
 
 /** 見せる ワールドの はんい（いまの ワールド ± WORLD_WINDOW。ボタンで まえ・あとに ふやす） */
@@ -223,7 +220,7 @@ export function stageTapNote(n: Pick<StageNode, "type" | "status">): string | nu
   return n.type === "LESSON" ? "🔒 まだ ひらいて いないよ。「ここ！」の ステージから じゅんばんに すすもう" : "🔒 ここまでの レッスンを クリアすると ひらくよ";
 }
 
-export function WorldMap({ nodes }: { nodes: StageNode[] }) {
+export function WorldMap({ nodes, autoScroll = true }: { nodes: StageNode[]; autoScroll?: boolean }) {
   const allNodes = useMemo(() => nodes ?? [], [nodes]);
   const [extra, setExtra] = useState({ before: 0, after: 0 });
   const range = visibleWorldRange(allNodes, extra);
@@ -236,7 +233,7 @@ export function WorldMap({ nodes }: { nodes: StageNode[] }) {
           ▲ まえの ワールドも みる（ワールド{Math.max(range.first, range.from - WORLD_STEP)}〜）
         </button>
       )}
-      <MapSvg nodes={shown} scrollKey={allNodes} />
+      <MapSvg nodes={shown} current={pickCurrent(allNodes)} scrollKey={allNodes} autoScroll={autoScroll} />
       {range.to < range.last && (
         <button type="button" className={more} onClick={() => setExtra((e) => ({ ...e, after: e.after + WORLD_STEP }))}>
           ▼ さきの ワールドを のぞく（〜ワールド{Math.min(range.last, range.to + WORLD_STEP)}）
@@ -246,7 +243,7 @@ export function WorldMap({ nodes }: { nodes: StageNode[] }) {
   );
 }
 
-function MapSvg({ nodes: safeNodes, scrollKey }: { nodes: StageNode[]; scrollKey: unknown }) {
+function MapSvg({ nodes: safeNodes, current, scrollKey, autoScroll }: { nodes: StageNode[]; current: StageNode | null; scrollKey: unknown; autoScroll: boolean }) {
   const router = useRouter();
   const kana = useKanaMode();
   const currentRef = useRef<SVGGElement>(null);
@@ -262,8 +259,8 @@ function MapSvg({ nodes: safeNodes, scrollKey }: { nodes: StageNode[]; scrollKey
 
   // 現在地へ スクロールするのは マップの データが かわったときだけ（「まえの ワールドも みる」で もどされないように）
   useEffect(() => {
-    currentRef.current?.scrollIntoView({ block: "center", behavior: "smooth" });
-  }, [scrollKey]);
+    if (autoScroll) currentRef.current?.scrollIntoView({ block: "center", behavior: "smooth" });
+  }, [scrollKey, autoScroll]);
 
   const path = pts.map((p, i) => (i === 0 ? `M${p.x},${p.y}` : `Q${(pts[i - 1].x + p.x) / 2 + (i % 2 ? 30 : -30)},${(pts[i - 1].y + p.y) / 2} ${p.x},${p.y}`)).join(" ");
 
@@ -274,7 +271,7 @@ function MapSvg({ nodes: safeNodes, scrollKey }: { nodes: StageNode[]; scrollKey
     if (n.assessmentId) router.push(`/test/${encodeURIComponent(n.assessmentId)}`);
   };
 
-  const curIdx = currentIndex(safeNodes);
+  const curIdx = current ? safeNodes.indexOf(current) : -1;
 
   // run18: レリーフの かべの 場所（4 ステージに 1 つ）。モンスター・クリスタルは かべに 重なる ときは おかない
   const reliefs = new Map<number, { x: number; y: number; variant: ReliefVariant; box: Box }>();

@@ -62,9 +62,9 @@ export default function DashboardPage() {
       <StatusBoard playerName={user.nickname} coins={user.coins} streakDays={user.streakDays}
         lessonsCleared={d.lessonsCompleted} totalLessons={d.totalLessons} line={line}
         extra={[
-          { label: k("総合習得率", "ぜんぶの ちから"), value: `${d.overall}%` },
-          { label: k("学校テスト対応度", "がっこうの テスト"), value: `${scores.SCHOOL_TEST}%` },
-          { label: k("カリキュラム進捗", "すすんだ ところ"), value: `${d.coverage}%` },
+          { label: k("ぜんぶの 力", "ぜんぶの ちから"), value: `${d.overall}%` },
+          { label: k("学校の テスト", "がっこうの テスト"), value: `${scores.SCHOOL_TEST}%` },
+          { label: k("すすんだ ところ", "すすんだ ところ"), value: `${d.coverage}%` },
         ]} />
 
       <section className="card rpg-rivets relative mt-12 p-4">
@@ -80,7 +80,7 @@ export default function DashboardPage() {
               <tr key={s} className="border-t-2 border-dashed border-[var(--parchment-edge)]">
                 <th className="py-2 text-left font-black">
                   <span className="mr-1 inline-block align-middle" aria-hidden><Portrait id={SKILL_BUDDY[s]} size={24} /></span>
-                  {(kana ? SKILL_LABELS_KANA : SKILL_LABELS_JA)[s]}
+                  {(kana ? SKILL_LABELS_KANA : SHORT)[s]}
                 </th>
                 <td className="w-2/5 py-2">
                   <div className="rpg-gauge"><span style={{ width: `${scores[s] ?? 0}%`, ["--gauge" as string]: s === weakestSkill ? "var(--berry)" : "var(--accent)" }} /></div>

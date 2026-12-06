@@ -28,7 +28,7 @@ export default function RankingPage() {
   }, [scope, metric]);
 
   const Tab = ({ on, children, onClick }: { on: boolean; children: React.ReactNode; onClick: () => void }) => (
-    <button onClick={onClick} className={`btn flex-1 px-2 py-2 text-sm ${on ? "btn-coin" : "bg-[var(--surface)]"}`}>{children}</button>
+    <button onClick={onClick} aria-pressed={on} className={`btn flex-1 px-2 py-2 text-sm ${on ? "btn-coin" : "btn-ghost"}`}>{children}</button>
   );
   return (
     <div className="space-y-4">

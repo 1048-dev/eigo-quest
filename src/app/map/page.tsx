@@ -188,7 +188,8 @@ export default function MapPage() {
       </Link>
 
       <div className="overflow-hidden rounded-[24px] border-4 border-[var(--gold)] shadow-[0_6px_0_var(--gold-deep),0_14px_28px_rgba(0,0,0,.45)]">
-        <WorldMap nodes={nodes} />
+        {/* 改善ループ 2: はじめての 子は 上から 見せる（まえは マップの 1ばんまで 自動で 下がり、エマせんせいの「はじめての きみへ」が 見えなかった） */}
+        <WorldMap nodes={nodes} autoScroll={lessonsCleared > 0} />
       </div>
 
       <AnnouncementsPanel />
