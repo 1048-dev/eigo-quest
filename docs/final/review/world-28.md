@@ -81,3 +81,7 @@
 | 833 | `teacher.segments[7].say` | Kiko says, My friend Amara taught me Swahili. Jambo means hello! Birimo says, Jambo! Does it mean jam? Ha ha, no! Kindness is the best language. | Kiko says, My friend Amara taught me Swahili. Jambo means hello! Birimo says, Jambo! Does it mean jam? Ha ha, not quite! Kindness is the best language. | A（きまり: エマせんせいは No. と いわない） |
 | 833 | `teacher.segments[7].subtitleEn` | Kiko says, My friend Amara taught me Swahili. Jambo means hello! Birimo says, Jambo! Does it mean jam? Ha ha, no! Kindness is the best language. | Kiko says, My friend Amara taught me Swahili. Jambo means hello! Birimo says, Jambo! Does it mean jam? Ha ha, not quite! Kindness is the best language. | A（きまり: エマせんせいは No. と いわない） |
 | 833 | `teacher.segments[7].subtitleJa` | キコちゃん「ともだちの アマラが スワヒリ語を おしえて くれたよ。ジャンボは こんにちはって いみ！」 ビリモ「ジャンボ！ ジャムって いみ？」 あはは、ちがうよ！ やさしさは いちばんの ことば だね。 | キコちゃん「ともだちの アマラが スワヒリ語を おしえて くれたよ。ジャンボは こんにちはって いみ！」 ビリモ「ジャンボ！ ジャムって いみ？」 あはは、ちょっと ちがうね！ やさしさは いちばんの ことば だね。 | A: おなじ |
+
+## リードの あとの なおし
+- L811・L840 の タイトル「にじの架け橋」→「にじの かけはし」（架 は 5年 いじょう。titles.json も つくりなおした）。ワールド名（`src/lib/game/worlds.ts`）は ワールド16「遺跡」・25「洞くつ」と おなじく のこした。
+- クイズの 解説（コード・b11cd6a）: 質問の 文が「.」で おわる → 「?」、dis／ful の 1行を その ことばの パーツ だけに、unnatural の「n＋ness」、しいん／ぼいん → 「a・i・u・e・o の おとで はじまる」、judo の「とう」→ どう、ninja は「じゃ → ja」、英語を はなす ひと、つなみ の かっこ、y → i の 例を その ことばに。

@@ -79,3 +79,8 @@
 | 888 | `conversation.rolePlay.turns[3].answers[0].reply.en` | Oh! That's scary. Beep! | Oh! Then we need to be careful. Beep! | A+B: こわがらせない（おちついた ことばに） |
 | 888 | `conversation.rolePlay.turns[3].answers[0].reply.ja` | そうか！ それは こわいね。ピッ！ | そうか！ それは きを つけないとね。ピッ！ | A+B: おなじ |
 | 894 | `teacher.segments[4].subtitleJa` | smoke。ひから 出る はいいろの くうき。ゴホッ、ゴホッ！ smoke！ | smoke。火から 出る はいいろの くうき。ゴホッ、ゴホッ！ smoke！ | B+C: ひから は 日から と まちがえる（火 は 1年の 漢字） |
+
+## リードの あとの なおし
+- L889 goalJa の「AIの じょうずな つかいかた」→「エーアイの」（run19 の きまり: goalJa に「AI」と 書かない。アプリの あいてが AI と おもわれない ため。テスト run19-conversation）。
+- L888 の ハルの セリフ「じゅうしょや がっこうの なまえを ネットで おしえないで」は あんぜんの きまり なので、teacher テストの「たずねる 文」から はずした（L624 と おなじ）。
+- クイズの 解説（コード・b11cd6a）: 自律 を けす、translate／translator の パーツの いみ（late（はこぶ）・lator（はこぶ 人・もの））、「Do you wanna play?」の ?。
