@@ -365,7 +365,7 @@ function MapSvg({ nodes: safeNodes, scrollKey }: { nodes: StageNode[]; scrollKey
           if (hitsRelief({ x0: x - 50 * s, x1: x + 50 * s, y0: p.y + 30 - 100 * s, y1: p.y + 30 })) return null;
           return (
             <g key={`m${i}`} transform={`translate(${x - 50 * s} ${p.y + 30 - 100 * s})`}>
-              <g transform={`scale(${s})${side < 0 ? " translate(100 0) scale(-1 1)" : ""}`}><MonsterArt id={t.monsters[i % t.monsters.length]} flip={side < 0} /></g>
+              <g transform={`scale(${s})${side < 0 ? " translate(100 0) scale(-1 1)" : ""}`}><MonsterArt id={t.monsters[i % t.monsters.length]} flip={side < 0} small /></g>
             </g>
           );
         })}

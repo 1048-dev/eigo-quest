@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { M_PLUS_Rounded_1c } from "next/font/google";
 import "./globals.css";
 import { BottomNav } from "@/components/game/BottomNav";
 import { FieldBackdrop } from "@/components/scene/FieldBackdrop";
@@ -9,19 +10,21 @@ import { LegalFooter } from "@/components/legal/LegalLinks";
 import { KanaModeProvider } from "@/lib/kana/KanaMode";
 import { ErrorReporter } from "@/components/common/ErrorReporter";
 
-export const metadata: Metadata = { title: "英語クエスト", description: "ハルたちと毎日30分のえいご大冒険" };
+/**
+ * FINAL 10: 丸ゴシックは 自分の サイトから くばる（next/font が ビルドの ときに 取りこむ）。
+ * 前は Google Fonts の CSS を <head> で よんで いた → 別の サーバーへの 接続 ＋ 表示を とめる CSS で、よわい 電波の スマホで 1秒 ちかく おそかった。
+ * こどもの ブラウザから Google へ 通信しない（外部送信が へる）。日本語の 字は unicode-range で 分かれた ファイルを 必要な ぶんだけ よむ。
+ * preload は しない（latin だけ 先に よんでも 日本語の 画面では 役に たたず、よわい 電波で ほかの 読みこみの じゃまに なる）。
+ */
+const rounded = M_PLUS_Rounded_1c({ weight: ["500", "800", "900"], subsets: ["latin"], display: "swap", preload: false, variable: "--font-rounded" });
+
+export const metadata: Metadata ={ title: "英語クエスト", description: "ハルたちと毎日30分のえいご大冒険" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="ja">
-      <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
-        {/* eslint-disable-next-line @next/next/no-page-custom-font */}
-        <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;800;900&display=swap" rel="stylesheet" />
-      </head>
       {/* run19 P8: 下の メニュー（約 80px ＋ iPhone の ホームバー）に いちばん 下の ボタンが かくれない ように */}
-      <body className="min-h-dvh pb-[calc(7rem+env(safe-area-inset-bottom))]">
+      <body className={`${rounded.variable} min-h-dvh pb-[calc(7rem+env(safe-area-inset-bottom))]`}>
         {/* run20 D: 小1・小2（L400 まで）の 子どもには 漢字の ない 文を 出す */}
         <KanaModeProvider>
           <ErrorReporter />
@@ -29,7 +32,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <FieldBackdrop />
           <main className="mx-auto max-w-3xl px-4 pt-4">
             <AccountBar />
-            {children}
+            {/* FINAL 10: ページの 中身は よみこみ中も 画面の 高さぶん 場所を とる → 下の 行進（かざり）が はじめ 画面の 外に いて、
+                中身が 出た ときに 下へ おされても 画面が ずれない（CLS 0.27 → 0） */}
+            <div className="min-h-[calc(100dvh-2rem)]">{children}</div>
             <CharacterParade />
             <LegalFooter />
           </main>

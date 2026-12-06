@@ -10,7 +10,7 @@
  *  - 羽は feather()（羽根1枚ずつ）を 風切り羽 → 雨覆い の順に重ねる / 竜の翼は 骨＋ふちが弧になった膜
  *  - 体の陰影は Shape（色 → 球の陰影 → 右ふちの逆光）。目は くぼみの影＋まゆ＋発光する虹彩
  */
-import { monsterSrc } from "@/lib/art/renderedArt";
+import { monsterSrc, SMALL_MONSTER_MAX_PX } from "@/lib/art/renderedArt";
 import { elementOf, resolveMonster, type ArchetypeId, type ElementDef, type MonsterDef, type Rarity } from "@/lib/game/monsters";
 
 const LINE = "#140a06";
@@ -852,12 +852,13 @@ function paletteOf(m: MonsterDef): P {
 }
 
 /** flip: 外側で左右反転して置くときに true（ルーンや文字は読める向きのまま） */
-export function MonsterArt({ id, letter, flip = false }: { id: string; letter?: string; flip?: boolean }) {
+/** small: 画面で 128px までの ときに 256×256 の 絵を つかう（FINAL 10。マップ・行進・見出しの 場面・小さい MonsterFigure） */
+export function MonsterArt({ id, letter, flip = false, small = false }: { id: string; letter?: string; flip?: boolean; small?: boolean }) {
   const m = resolveMonster(id);
   const Draw = DRAW[m.archetype] ?? Dragon;
   const p = paletteOf(m);
   // run17: 3DCG 風の 絵（512×512・足もとが 下）が あれば それを。文字（letter）は 右上の バッジに（反転しても 読める 向き）
-  const src = monsterSrc(m.id);
+  const src = monsterSrc(m.id, small);
   if (src) {
     return (
       <g>
@@ -894,7 +895,7 @@ export function MonsterFigure({ id, size = 64, className = "", letter, flip = fa
   return (
     <svg viewBox="0 0 100 100" width={size} height={size} className={className} aria-hidden overflow="visible">
       <g filter={rim ? "url(#f-rim)" : undefined}>
-        <g transform={flip ? "translate(100 0) scale(-1 1)" : undefined}><MonsterArt id={id} letter={letter} flip={flip} /></g>
+        <g transform={flip ? "translate(100 0) scale(-1 1)" : undefined}><MonsterArt id={id} letter={letter} flip={flip} small={size <= SMALL_MONSTER_MAX_PX} /></g>
       </g>
     </svg>
   );

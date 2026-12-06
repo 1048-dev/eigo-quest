@@ -75,7 +75,7 @@ export function CharacterParade() {
         <g filter="url(#f-rim)">
           {mons.map((m) => (
             <g key={m.id} transform={`translate(${m.x - 50 * m.s} ${G - 100 * m.s + 2})`}>
-              <g transform={`scale(${m.s})${m.flip ? " translate(100 0) scale(-1 1)" : ""}`}><MonsterArt id={m.id} flip={m.flip} /></g>
+              <g transform={`scale(${m.s})${m.flip ? " translate(100 0) scale(-1 1)" : ""}`}><MonsterArt id={m.id} flip={m.flip} small /></g>
             </g>
           ))}
           {chars.map((c) => (

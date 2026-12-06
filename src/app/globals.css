@@ -37,7 +37,7 @@ html { background: linear-gradient(180deg, #06121a 0%, #0d2b2c 40%, #173c2c 75%,
 body {
   color: var(--ink);
   background: transparent;
-  font-family: "M PLUS Rounded 1c", "Hiragino Maru Gothic ProN", system-ui, sans-serif;
+  font-family: var(--font-rounded, "M PLUS Rounded 1c"), "Hiragino Maru Gothic ProN", system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
 }
 input, textarea { color: inherit; }
@@ -47,9 +47,9 @@ input, textarea { color: inherit; }
 }
 
 /* ---------------- 文字 ---------------- */
-.font-title { font-family: "M PLUS Rounded 1c", "Hiragino Maru Gothic ProN", sans-serif; font-weight: 900; letter-spacing: 0.02em; }
+.font-title { font-family: var(--font-rounded, "M PLUS Rounded 1c"), "Hiragino Maru Gothic ProN", sans-serif; font-weight: 900; letter-spacing: 0.02em; }
 .rpg-title {
-  font-family: "M PLUS Rounded 1c", "Hiragino Maru Gothic ProN", sans-serif;
+  font-family: var(--font-rounded, "M PLUS Rounded 1c"), "Hiragino Maru Gothic ProN", sans-serif;
   font-weight: 900;
   color: var(--gold-dark);
   text-shadow: 0 1px 0 #fff3c2, 0 2px 0 #5a3806, 0 0 18px rgba(242, 193, 78, 0.45);
@@ -57,7 +57,7 @@ input, textarea { color: inherit; }
 }
 /* 金属の金文字（グラデーション＋面取りの影） */
 .title-metal {
-  font-family: "M PLUS Rounded 1c", sans-serif;
+  font-family: var(--font-rounded, "M PLUS Rounded 1c"), sans-serif;
   font-weight: 900;
   letter-spacing: 0.04em;
   background: linear-gradient(180deg, #fffbe0 0%, #f6d77a 38%, #b07a1c 55%, #ffe7a0 70%, #c48a22 100%);

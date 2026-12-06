@@ -25,6 +25,9 @@ export const ACCOUNT_PATHS = ["/welcome", "/register", "/login", "/who", "/paren
   "/terms", "/privacy", "/tokushoho"];
 export const isAccountPath = (path: string) => ACCOUNT_PATHS.some((p) => path === p || path.startsWith(`${p}/`));
 
+/** バーの 外がわ（ログイン中・おためし・よみこみ中で おなじ 高さ。FINAL 10） */
+const BAR_BOX = "mb-3 flex min-h-[40px] items-center gap-2 rounded-2xl border";
+
 export function AccountBar() {
   const path = usePathname() ?? "";
   const router = useRouter();
@@ -51,13 +54,15 @@ export function AccountBar() {
     if (!hidden && me?.loggedIn && !me.selectedChildId) router.replace("/who");
   }, [hidden, me, router]);
 
-  if (hidden || !me) return null;
+  if (hidden) return null;
+  // FINAL 10: よみこみ中も おなじ 高さの 場所を とっておく（あとから バーが 出て 画面が ずれない。CLS）
+  if (!me) return <div className={`${BAR_BOX} border-transparent`} aria-hidden data-testid="account-bar-placeholder" />;
 
   const child = me.loggedIn ? me.children.find((c) => c.id === me.selectedChildId) : undefined;
 
   if (!me.loggedIn || !child) {
     return (
-      <div className="mb-3 flex items-center justify-between gap-2 rounded-2xl border border-[var(--gold)]/50 bg-black/40 px-3 py-1.5 text-xs backdrop-blur">
+      <div className={`${BAR_BOX} justify-between border-[var(--gold)]/50 bg-black/40 px-3 py-1.5 text-xs backdrop-blur`}>
         <span className="inline-flex items-center gap-1.5 font-bold text-[var(--on-dark-2)]">
           <span className="h-1.5 w-1.5 rounded-full bg-[var(--volt)]" aria-hidden />おためしモード
         </span>
@@ -86,7 +91,7 @@ export function AccountBar() {
 
   return (
     <>
-      <div className="mb-3 flex items-center gap-2 rounded-2xl border border-[var(--gold)]/60 bg-black/45 py-1 pl-1 pr-2 backdrop-blur" aria-label={k("いま あそんでいる人", "いま あそんでいる ひと")}>
+      <div className={`${BAR_BOX} border-[var(--gold)]/60 bg-black/45 py-1 pl-1 pr-2 backdrop-blur`} aria-label={k("いま あそんでいる人", "いま あそんでいる ひと")}>
         <button type="button" onClick={() => { setAvatarError(null); setSheetOpen(true); }} className="rounded-full transition hover:brightness-110 focus-visible:outline-3 focus-visible:outline-[var(--volt)]" aria-label="キャラクターを かえる">
           <ChildAvatar childId={child.id} index={index} avatar={child.avatarCharacter} size={30} />
         </button>

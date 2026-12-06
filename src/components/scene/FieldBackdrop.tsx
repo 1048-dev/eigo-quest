@@ -5,18 +5,23 @@
  */
 import { StandingFigure } from "@/components/characters/StandingArt";
 import { MonsterFigure } from "@/components/characters/MonsterArt";
-import { backgroundSrc } from "@/lib/art/renderedArt";
+import { backgroundSrc, backgroundTallSrc } from "@/lib/art/renderedArt";
 import { AncientTree, At, ColorGrade, Fern, Flagstones, Fog, GodRays, Motes, Mountains, RuinRelief, TempleGate } from "./CinematicScenery";
 
 export function FieldBackdrop() {
   // run17: 3DCG 風の 絵（ジャングルの 遺跡）。明るい 昼の 絵なので、夜の テーマに 合わせて くらく して パネルの 文字を 読みやすく
   const bg = backgroundSrc("welcome");
+  // FINAL 10: たて長の 画面（スマホ）は まんなかを 切りだした かるい 版（148 KB → 37 KB）。どの ページでも 出る ので きく
+  const tall = backgroundTallSrc("welcome");
   return (
     <div className="pointer-events-none fixed inset-0 -z-10 overflow-hidden" aria-hidden>
       {bg ? (
         <>
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={bg} alt="" decoding="async" className="absolute inset-0 h-full w-full object-cover" />
+          <picture>
+            {tall && <source media="(max-aspect-ratio: 3/4)" srcSet={tall} />}
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={bg} alt="" decoding="async" className="absolute inset-0 h-full w-full object-cover" />
+          </picture>
           <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(6,18,26,.78)_0%,rgba(8,22,24,.62)_45%,rgba(6,14,12,.84)_100%)]" />
         </>
       ) : <SvgBackdrop />}

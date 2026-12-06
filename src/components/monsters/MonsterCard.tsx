@@ -10,7 +10,7 @@
  */
 import { Fragment } from "react";
 import { MonsterArt } from "@/components/characters/MonsterArt";
-import { monsterSrc } from "@/lib/art/renderedArt";
+import { monsterSrc, SMALL_MONSTER_MAX_PX } from "@/lib/art/renderedArt";
 import { archetypeOf, elementOf, RARITY_STYLE, resolveMonster, type ElementId } from "@/lib/game/monsters";
 import { useKanaMode } from "@/lib/kana/KanaMode";
 
@@ -26,7 +26,8 @@ export function MonsterCard({ id, owned = true, count = 0, size = "md", isNew = 
   const art = size === "lg" ? 210 : size === "md" ? 120 : 86;
   const name = owned ? m.nameJa : "？？？";
   const parts = name.split("・");
-  const src = monsterSrc(m.id);
+  // FINAL 10: sm・md（86・120px）は 256×256 の 絵で たりる
+  const src = monsterSrc(m.id, art <= SMALL_MONSTER_MAX_PX);
   return (
     <div className={`mcard mcard-${st.frame} mcard-${size} ${st.holo && owned ? "mcard-holo" : ""}`} style={{ ["--el" as string]: el.glow }}>
       {st.stars >= 2 && (["tl", "tr", "bl", "br"] as const).map((c) => <span key={c} className={`mcard-gem mcard-gem-${c}`} aria-hidden />)}

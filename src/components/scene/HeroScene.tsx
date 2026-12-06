@@ -121,7 +121,8 @@ export function HeroScene({ title, subtitle, variant = "map" }: { title: string;
   const v = variant;
   const k = useK();
   // run17: 3DCG 風の 背景の 絵（4:3。welcome は 16:9 を まんなかで 切る）。ない ときは 今までの SVG の 景色
-  const bg = backgroundSrc(v);
+  // FINAL 10: 見出しの 絵は 横 360〜768px で 出る ので 横 800 の 版で たりる（マップ 285 KB → 69 KB）
+  const bg = backgroundSrc(v, true);
   return (
     <header className="hero-frame relative -mx-4 overflow-hidden sm:mx-0">
       <svg viewBox={`0 0 ${W} ${H}`} className="block w-full" role="img" aria-label={`${title}：${k("ハルたちとモンスターが古代遺跡を冒険している場面", "ハルたちと モンスターが こだいの いせきを ぼうけん している ばめん")}`}>
@@ -152,7 +153,7 @@ export function HeroScene({ title, subtitle, variant = "map" }: { title: string;
             const h = 100 * c.s;
             return (
               <g key={i} transform={`translate(${c.x - 50 * c.s} ${GROUND - h + 4 + (c.y ?? 0)})`}>
-                <g transform={`scale(${c.s})${c.flip ? " translate(100 0) scale(-1 1)" : ""}`}><MonsterArt id={c.id} letter={c.letter} flip={c.flip} /></g>
+                <g transform={`scale(${c.s})${c.flip ? " translate(100 0) scale(-1 1)" : ""}`}><MonsterArt id={c.id} letter={c.letter} flip={c.flip} small /></g>
               </g>
             );
           })}
