@@ -49,7 +49,7 @@ export default async function DownloadPage({ params }: { params: Promise<{ token
     return (
       <Notice title="リンクが使えません">
         <p className="font-bold">このリンクは有効期限（30日）が切れているか、正しくありません。</p>
-        <p className="mt-2 text-[var(--ink-2)]">「おうちの方」のページの「今月のPDFを今すぐ送る」から、もう一度 LINE で受け取れます。</p>
+        <p className="mt-2 text-[var(--ink-2)]">「おうちの方」のページの「今月のPDFを今すぐ送る」から、今月のここまでの分を LINE で受け取れます。</p>
         <Link href="/parent" className="btn btn-primary mt-4 block text-center">おうちの方のページへ</Link>
       </Notice>
     );

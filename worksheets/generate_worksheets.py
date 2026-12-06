@@ -862,7 +862,7 @@ def bundle_cover(s: Sheet, pack: int, names: dict[int, str], wl: list[dict], lay
              f"{worlds_label(wl, names)} ／ {days}回・平日1レッスンで 約1か月 ／ おうちの方へ", with_name=False)
     x = MARGIN + 6 * mm
     s.section("このワークブックについて")
-    s.wrapped(x, "アプリ「Eigo Quest」の Lesson " f"{a}〜{b} と まったく同じ ことば・表現で作った 紙の教材です。"
+    s.wrapped(x, "アプリ「英語クエスト」の Lesson " f"{a}〜{b} と まったく同じ ことば・表現で作った 紙の教材です。"
               "1回分は「フラッシュカード 1まい＋ワーク 1まい」。5回ごとに まとめテスト"
               + ("、ワールドの さいごの回に ボス戦テスト" if has_boss else "") + "が入っています。"
               "こたえ と よみあげ文は さいごに まとめてあります。", 10)

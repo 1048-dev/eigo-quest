@@ -79,7 +79,7 @@ export function TrialCarryPanel({ kids, guard, onCarried }: { kids: ChildOvervie
       </fieldset>
       {!confirming ? (
         <button type="button" className="btn btn-coin mt-3 w-full" disabled={!target || busy} onClick={() => setConfirming(true)}>
-          おためしの きろくを ひきつぐ
+          おためしの記録を引き継ぐ
         </button>
       ) : (
         <div className="mt-3 rounded-xl border-2 border-[var(--volt)] p-3" role="alertdialog" aria-labelledby="trial-carry-confirm">

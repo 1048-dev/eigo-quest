@@ -223,27 +223,27 @@ export function buildMonthlyReport(input: ReportInput): MonthlyReport {
 
 /** 保護者への ひとこと（数字から決める。ほめる → 次の一歩の順） */
 export function commentFor(s: Pick<ReportSummary, "lessonsThisMonth" | "studyDaysThisMonth" | "streakDays" | "lessonsDone" | "totalLessons">, weakestLabel: string | null): string {
-  if (s.lessonsDone >= s.totalLessons) return "すべてのレッスンを終えました。復習アリーナで、にがてな所をくり返すと さらに定着します。";
+  if (s.lessonsDone >= s.totalLessons) return "すべてのレッスンを終えました。復習アリーナで、にがてな所をくり返すと、さらに定着します。";
   if (s.lessonsThisMonth === 0) {
     return s.lessonsDone === 0
-      ? "まだレッスンを始めていません。1日1レッスン（10分ほど）から、いっしょに始めてみましょう。"
-      : "今月はレッスンがありませんでした。前に習ったことを忘れないうちに、1日1レッスンから再開してみましょう。";
+      ? "まだレッスンを始めていません。1日1レッスン（25〜30分ほど）から、いっしょに始めてみましょう。"
+      : "この月はレッスンがありませんでした。前に習ったことを忘れないうちに、1日1レッスンから再開してみましょう。";
   }
   const praise = s.studyDaysThisMonth >= 20 ? "ほぼ毎日の学習、すばらしいです！"
     : s.studyDaysThisMonth >= 10 ? "よいペースで続けられています。"
       : "少しずつ前に進んでいます。";
-  const tip = weakestLabel ? `「${weakestLabel}」がまだ伸びしろです。同封のワークシートや復習クエストで、いっしょに声に出して練習してみてください。` : "";
+  const tip = weakestLabel ? `「${weakestLabel}」がまだ伸びしろです。1か月ワークブックや復習クエストで、お子さまといっしょに声に出して練習してみてください。` : "";
   return praise + tip;
 }
 
 /** メッセージの短い説明（Flex の本文・代替テキスト用） */
 export function summaryLinesJa(s: ReportSummary): string[] {
   return [
-    `今月のレッスン: ${s.lessonsThisMonth}回（学習した日 ${s.studyDaysThisMonth}日）`,
+    `${s.monthLabelJa}のレッスン: ${s.lessonsThisMonth}回（学習した日 ${s.studyDaysThisMonth}日）`,
     `連続: ${s.streakDays}日（最長 ${s.longestStreak}日）`,
     `総合習得率: ${Math.round(s.overall)}%`,
     `いまのワールド: ${s.world}「${s.worldNameJa}」`,
-    ...(s.stage ? [`ステージ${s.stage}${s.level ? `（${s.level}）` : ""}・覚えた ことば ${s.wordsLearned ?? 0}語`] : []),
+    ...(s.stage ? [`ステージ${s.stage}${s.level ? `（${s.level}）` : ""}・覚えたことば ${s.wordsLearned ?? 0}語`] : []),
     ...(s.schoolLineJa ? [s.schoolLineJa] : []),
   ];
 }

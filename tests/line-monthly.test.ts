@@ -274,7 +274,8 @@ describe("push（LINE へ送る）", () => {
     expect(m.contents.type).toBe("bubble"); // 1人ならバブル
     const text = JSON.stringify(m.contents.body);
     expect(text).toContain("はる さん");
-    expect(text).toContain("今月のレッスン: 1回");
+    expect(text).toContain("2026年11月のレッスン: 1回");
+    expect(JSON.stringify(m.contents.header)).toContain("英語クエスト 学習レポート");
     const button = m.contents.footer.contents[0];
     expect(button.action).toMatchObject({ type: "uri", label: "PDFをひらく" });
     expect(button.action.uri.startsWith(`${BASE}/d/`)).toBe(true);

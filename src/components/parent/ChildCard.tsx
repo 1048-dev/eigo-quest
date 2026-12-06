@@ -100,7 +100,7 @@ export function ChildCard({ child, index, birthYear: initialBirthYear, guard, on
           ステージ{child.stage}{child.stageNameJa ? `「${child.stageNameJa}」` : ""}
           {child.level && <span className="ml-1 rounded bg-[var(--sky)]/20 px-1.5 py-0.5 text-xs text-[var(--sky)]">{child.level}</span>}
         </p>
-        <p className="mt-0.5 text-xs text-[var(--ink-2)]">{child.schoolLineJa}・覚えた ことば {child.wordsLearned}語</p>
+        <p className="mt-0.5 text-xs text-[var(--ink-2)]">{child.schoolLineJa}・覚えたことば {child.wordsLearned}語</p>
       </div>
 
       <div className="mt-3">
@@ -145,7 +145,7 @@ export function ChildCard({ child, index, birthYear: initialBirthYear, guard, on
           </details>
         ) : (
           <p className="rounded-xl border border-[var(--gold)]/30 bg-black/20 p-2 text-xs text-[var(--ink-2)]">
-            🏆 年に1回の 力だめし（聞く・読む・話す・書く）は まだ 受けていません。お子さまの マップの「力だめし」から 受けられます（年度末が おすすめ）。
+            🏆 年に1回の力だめし（聞く・読む・話す・書く）は、まだ受けていません。お子さまのマップの「力だめし」から受けられます（年度末がおすすめです）。
           </p>
         )}
       </div>

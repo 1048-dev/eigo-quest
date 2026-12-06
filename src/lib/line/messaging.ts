@@ -89,7 +89,7 @@ function bubble(item: DeliveryMessageItem) {
       backgroundColor: ACCENT,
       paddingAll: "16px",
       contents: [
-        { type: "text", text: "Eigo Quest 学習レポート", color: "#ffffff", size: "sm", weight: "bold" },
+        { type: "text", text: "英語クエスト 学習レポート", color: "#ffffff", size: "sm", weight: "bold" },
         { type: "text", text: s.monthLabelJa, color: "#ffffff", size: "xs" },
       ],
     },

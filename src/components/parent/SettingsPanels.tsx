@@ -279,7 +279,7 @@ export function LinePanel({ guard, available, linked, displayName, canUnlink, on
   }
   return (
     <div className="space-y-2">
-      <p className="text-xs text-[var(--ink-2)]">連携すると「LINEでログイン」でログインでき、月ごとの学習レポートを LINE で受け取れるようになります。</p>
+      <p className="text-xs text-[var(--ink-2)]">連携すると「LINEでログイン」でログインでき、毎月の学習レポートと 1か月ワークブック（PDF）を LINE で受け取れるようになります。</p>
       <LineLoginButton mode="link" label="LINE と連携する" />
     </div>
   );
@@ -367,7 +367,7 @@ export function LineMonthlyPanel({ guard, linked }: { guard: Guard; linked: bool
         {busy === "send" ? "PDF を準備しています…（少しかかります）" : "今月のPDFを今すぐ送る"}
       </button>
       <p className="text-xs text-[var(--ink-2)]">
-        {waitUntil ? `次に送れるのは ${waitUntil} ごろです。` : "今月のここまでの分をお届けします（10分に1回・1日3回まで）。"}
+        {waitUntil ? `次に送れるのは ${waitUntil} ごろです。` : "今月のここまでの分をお届けします（10分に1回・24時間に3回まで）。"}
       </p>
       {links.length > 0 && (
         <ul className="space-y-1 text-sm">

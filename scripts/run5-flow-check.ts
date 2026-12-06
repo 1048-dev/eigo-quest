@@ -228,7 +228,7 @@ async function flow() {
     check("おうちの方ページに「おためしの記録」（レッスン2・コイン）", panelText.includes("レッスン2") && panelText.includes(`コイン${coinsA}`), panelText);
     let t0 = Date.now();
     await panel.getByText("うみ", { exact: true }).click();
-    await panel.getByRole("button", { name: "おためしの きろくを ひきつぐ" }).click();
+    await panel.getByRole("button", { name: "おためしの記録を引き継ぐ" }).click();
     await panel.getByText("元に戻せません").waitFor();
     console.log(`    （お子さまを えらんで 確認まで ${Date.now() - t0}ms）`);
     await shot(A.page, "04-parent-carry-confirm");
