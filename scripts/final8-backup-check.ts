@@ -12,8 +12,8 @@ import { spawnSync } from "node:child_process";
 import { readdirSync } from "node:fs";
 import path from "node:path";
 import { PrismaClient } from "@prisma/client";
-import { prepareCheckDb, startCheckDb } from "./lib/checkDb";
-import { isWin } from "./lib/checkKit";
+import { CHECK_DB_CONTAINER, prepareCheckDb, startCheckDb } from "./lib/checkDb";
+import { installDeadline, isWin } from "./lib/checkKit";
 
 const OUT = path.resolve(".tmp/final8b/backups");
 const PASS = "final8-check-passphrase";
@@ -24,6 +24,8 @@ function run(args: string[], env: Record<string, string>) {
 }
 
 async function main() {
+  // ぜんたいで 20分。こえたら 使いすての DB の コンテナを けして おわる
+  installDeadline(1200, () => { spawnSync("docker", ["rm", "-f", CHECK_DB_CONTAINER], { stdio: "ignore", timeout: 60_000 }); });
   process.env.SEED_DEMO_PARENT = "1";
   const db = await startCheckDb();
   let failed = 0;

@@ -175,6 +175,18 @@ describe("運営の 道具", () => {
   });
 });
 
+describe("独自ドメインへ うつす（CANONICAL_HOST）", () => {
+  it("古い ドメインの 画面だけ うつす・API／POST／localhost は うつさない", async () => {
+    const { canonicalRedirect } = await import("@/lib/canonicalHost");
+    expect(canonicalRedirect("eigo-quest-iota.vercel.app", "/map", "GET", "eigo.example.com")).toBe("https://eigo.example.com");
+    expect(canonicalRedirect("eigo.example.com", "/map", "GET", "eigo.example.com")).toBeNull();
+    expect(canonicalRedirect("eigo-quest-iota.vercel.app", "/api/stripe/webhook", "POST", "eigo.example.com")).toBeNull();
+    expect(canonicalRedirect("eigo-quest-iota.vercel.app", "/api/map", "GET", "eigo.example.com")).toBeNull();
+    expect(canonicalRedirect("localhost:3000", "/map", "GET", "eigo.example.com")).toBeNull();
+    expect(canonicalRedirect("eigo-quest-iota.vercel.app", "/map", "GET", "")).toBeNull();
+  });
+});
+
 describe("バックアップの 部品", () => {
   it("暗号化して もどせる・ちがう 合い言葉は エラー", () => {
     const data = Buffer.from("hello バックアップ");

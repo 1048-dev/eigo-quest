@@ -64,7 +64,7 @@
     "stickers:check": "tsx scripts/stickers-index.ts --check",
     "db:backup": "tsx scripts/db-backup.ts",
     "db:restore": "tsx scripts/db-restore.ts",
-    "launch:check": "tsx scripts/launch-check.ts"
+    "launch:check": "tsx scripts/launch-status.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "latest",
