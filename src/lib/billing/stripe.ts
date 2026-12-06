@@ -67,7 +67,7 @@ export function stripeClient({ secretKey, fetchImpl = fetch, timeoutMs = 15_000 
   return {
     createCustomer: (p: { parentId: string; email: string | null }) =>
       call<{ id: string }>("POST", "/customers", { email: p.email ?? undefined, metadata: { parentId: p.parentId } }, { idempotencyKey: `customer-${p.parentId}` }),
-    createCheckoutSession: (p: { parentId: string; customerId: string; priceId: string; trialEnd: number | null; successUrl: string; cancelUrl: string }) =>
+    createCheckoutSession: (p: { parentId: string; customerId: string; priceId: string; trialEnd: number | null; allowPromotionCodes?: boolean; successUrl: string; cancelUrl: string }) =>
       call<{ id: string; url: string }>("POST", "/checkout/sessions", {
         mode: "subscription",
         customer: p.customerId,
@@ -79,6 +79,7 @@ export function stripeClient({ secretKey, fetchImpl = fetch, timeoutMs = 15_000 
         subscription_data: { metadata: { parentId: p.parentId }, trial_end: p.trialEnd ?? undefined },
         // FINAL 9: 特商法の「最終確認画面」（申し込みボタンの ある 画面）にも 自動更新・解約・返金を 出す（docs/final/research.md の 5）
         custom_text: { submit: { message: CHECKOUT_SUBMIT_MESSAGE } },
+        allow_promotion_codes: p.allowPromotionCodes ? "true" : undefined,
         metadata: { parentId: p.parentId },
         success_url: p.successUrl,
         cancel_url: p.cancelUrl,

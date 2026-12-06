@@ -94,6 +94,7 @@ export async function createCheckout(parentId: string, baseUrl: string, d: Billi
     customerId,
     priceId: cfg.priceId,
     trialEnd,
+    allowPromotionCodes: cfg.promotionCodes,
     successUrl: `${baseUrl}/parent?billing=success#cancel`,
     cancelUrl: `${baseUrl}/parent?billing=cancel#cancel`,
   });

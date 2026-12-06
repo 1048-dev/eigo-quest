@@ -154,6 +154,8 @@ describe("設定（BILLING_ENABLED と キー）", () => {
     expect(C.billingConfig({ BILLING_TRIAL_DAYS: "abc" }).trialDays).toBe(14);
     expect(C.billingConfig({ BILLING_PRICE_JPY: "1980" }).priceJpy).toBe(1980);
     expect(C.billingConfig({ BILLING_PRICE_JPY: "1,980" }).priceJpy).toBeNull();
+    expect(C.billingConfig({}).promotionCodes).toBe(false);
+    expect(C.billingConfig({ BILLING_PROMO_CODES: "1" }).promotionCodes).toBe(true);
     expect(C.billingConfig({ BILLING_STARTS_AT: "2027-01-15T00:00:00+09:00" }).startsAt?.toISOString()).toBe("2027-01-14T15:00:00.000Z");
   });
 });
@@ -301,6 +303,8 @@ describe("API（テストモードで 有効）", () => {
     expect(submitMsg).toContain("返金");
     expect(submitMsg.length).toBeLessThanOrEqual(1200);
     expect(submitMsg).not.toMatch(/stripe/i);
+    // プロモーションコードの らんは BILLING_PROMO_CODES=1 の ときだけ
+    expect(cs.body.has("allow_promotion_codes")).toBe(false);
     // お子さまの 情報は わたさない
     expect([...cs.body.values()].join(" ")).not.toContain("はる");
     expect(db.table("parent")[0]!.stripeCustomerId).toBe("cus_test1");

@@ -30,6 +30,8 @@ export interface BillingConfig {
   startsAt: Date | null;
   /** 料金ページに 出す 月額（税込・円）。空なら「準備中」 */
   priceJpy: number | null;
+  /** FINAL 9: 申し込み画面に プロモーションコードの 入力らんを 出すか（BILLING_PROMO_CODES=1。はじめの 家族むけの 割引など。コードは ダッシュボードで 作る） */
+  promotionCodes: boolean;
   appBaseUrl: string | null;
 }
 
@@ -83,6 +85,7 @@ export function billingConfig(env: Record<string, string | undefined> = process.
     trialDays,
     startsAt: parseDateOrNull(env.BILLING_STARTS_AT),
     priceJpy: parseIntOrNull(env.BILLING_PRICE_JPY),
+    promotionCodes: env.BILLING_PROMO_CODES === "1",
     appBaseUrl: /^https?:\/\/[^\s/]+$/.test(base) ? base : null,
   };
 }
