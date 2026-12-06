@@ -22,6 +22,8 @@ import { argOf, ensureServer } from "./lib/checkServer";
 
 const OUT = path.resolve(argOf("out", ".tmp/loop2")!);
 const PLAY = argOf("lessons", "0") === "1";
+/** 改善ループ 3: --view 768x1024（iPad たて）・1024x768（よこ）・780x360（スマホ よこ） */
+const [viewW, viewH] = argOf("view", "360x780")!.split("x").map(Number);
 const KIDS = [
   { key: "mid1", nickname: "ハナ", schoolGrade: 1, cleared: 35 },
   { key: "mid4", nickname: "ソウ", schoolGrade: 4, cleared: 612 },
@@ -82,7 +84,7 @@ async function main() {
     for (const kid of KIDS) {
       const dir = path.join(OUT, kid.key);
       mkdirSync(dir, { recursive: true });
-      const ctx = await browser.newContext({ viewport: { width: 360, height: 780 }, deviceScaleFactor: 1.5, isMobile: true, hasTouch: true, locale: "ja-JP", timezoneId: "Asia/Tokyo" });
+      const ctx = await browser.newContext({ viewport: { width: viewW, height: viewH }, deviceScaleFactor: viewW > 500 ? 1 : 1.5, isMobile: true, hasTouch: true, locale: "ja-JP", timezoneId: "Asia/Tokyo" });
       await ctx.addInitScript({ content: FAKE_MEDIA });
       const page = await ctx.newPage();
       const errors: string[] = [];
@@ -96,7 +98,7 @@ async function main() {
       console.log("  login", await post("/api/auth/login", { email, password }), "select", await post(`/api/children/${ids[kid.key]}/select`, {}));
       const next = kid.cleared + 1;
       const w0 = Math.floor((kid.cleared - 1) / 30) * 30;
-      const urls: [string, string][] = [["/map", "map"], [`/lesson/${next}`, "lesson"], [`/recap/${kid.cleared}`, "recap"], [`/test/check-${kid.cleared}`, "check"], ["/library", "library"], ["/library/story/1", "story"],
+      const urls: [string, string][] = [["/map", "map"], [`/lesson/${next}`, "lesson"], [`/recap/${kid.cleared}`, "recap"], [`/test/check-${kid.cleared}`, "check"], ["/library", "library"], ["/library/story/s1-01", "story"],
         ["/gacha", "gacha"], ["/ranking", "ranking"], ["/stickers", "stickers"], ["/dashboard", "dashboard"], ["/arena", "arena"], ["/yearly", "yearly"], ["/who", "who"], [`/test/boss-1-${w0}`, "boss-done"], [`/lesson/${next + 40}`, "lesson-locked"], ["/lesson/9999", "lesson-none"]];
       for (const [u, n] of urls) await look(page, server.base, dir, u, n, errors).catch((e) => { failures++; console.log(`✖ ${u} ${callLog(e)}`); });
       if (kid === KIDS[0]) {

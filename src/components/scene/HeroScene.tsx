@@ -125,7 +125,7 @@ export function HeroScene({ title, subtitle, variant = "map" }: { title: string;
   const bg = backgroundSrc(v, true);
   return (
     <header className="hero-frame relative -mx-4 overflow-hidden sm:mx-0">
-      <svg viewBox={`0 0 ${W} ${H}`} className="block w-full" role="img" aria-label={`${title}：${k("ハルたちとモンスターが古代遺跡を冒険している場面", "ハルたちと モンスターが こだいの いせきを ぼうけん している ばめん")}`}>
+      <svg viewBox={`0 0 ${W} ${H}`} className="hero-art block w-full" preserveAspectRatio="xMidYMax slice" role="img" aria-label={`${title}：${k("ハルたちとモンスターが古代遺跡を冒険している場面", "ハルたちと モンスターが こだいの いせきを ぼうけん している ばめん")}`}>
         {bg ? (
           <>
             <image href={bg} x={0} y={0} width={W} height={H} preserveAspectRatio="xMidYMid slice" />
@@ -168,7 +168,7 @@ export function HeroScene({ title, subtitle, variant = "map" }: { title: string;
       </svg>
 
       {/* タイトル: ダークゴールドのメタル枠＋ガラス */}
-      <div className="absolute inset-x-0 top-3 flex justify-center px-4">
+      <div className="hero-title absolute inset-x-0 top-3 flex justify-center px-4">
         <div className="title-plate px-6 py-2 text-center">
           <h1 className="title-metal text-[1.35rem] leading-tight">{title}</h1>
           {subtitle && <p className="mt-0.5 text-[11px] font-bold text-[var(--ink-2)]">{subtitle}</p>}

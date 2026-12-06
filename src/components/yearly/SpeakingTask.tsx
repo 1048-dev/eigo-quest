@@ -20,6 +20,7 @@ export function SpeakingTask({ prompt, character, stage, value, onChange }: {
   const [listening, setListening] = useState(false);
   const [showJa, setShowJa] = useState(stage <= 2);
   const [supported, setSupported] = useState(false);
+  const [missed, setMissed] = useState(false);
   const rec = useRef<Listening | null>(null);
 
   useEffect(() => {
@@ -37,6 +38,7 @@ export function SpeakingTask({ prompt, character, stage, value, onChange }: {
     rec.current = listenOnce(long ? 30_000 : 15_000);
     const text = await rec.current.result;
     setListening(false);
+    setMissed(!text);
     if (text) onChange(value.trim() ? `${value.trim()} ${text}` : text);
   };
 
@@ -65,6 +67,7 @@ export function SpeakingTask({ prompt, character, stage, value, onChange }: {
           {listening ? "⏹ おわったら タップ" : value ? k("🎤 つづけて 話す", "🎤 つづけて はなす") : k("🎤 タップして 話す", "🎤 タップして はなす")}
         </button>
       )}
+      {missed && !listening && <p className="text-center text-sm font-bold" role="status">うまく きこえなかったよ。もういちど おして、おおきな こえで いってみよう。{stage === 1 ? "こえに だして いえたら、つぎへ すすんでも いいよ。" : ""}</p>}
       {stage === 1 ? (
         // run19 P1: ステージ1（1・2年）は タイプしない。きこえた ことばを 見せる だけ（マイクが ない ときは こえに だして つぎへ）
         <p className="rounded-xl bg-black/25 p-2 text-sm" data-testid="yearly-heard">

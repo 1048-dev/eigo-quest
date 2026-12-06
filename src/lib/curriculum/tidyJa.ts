@@ -7,5 +7,6 @@ export function tidyNestedParens(text: string): string {
   let t = text;
   // 2回まで（（（ … ）…）…） の ような ことは ないが、念のため
   for (let i = 0; i < 2 && t.includes("（（"); i++) t = t.replace(/（（([^（）]*)）\s*/g, "（$1 ");
-  return t.replace(/ ）/g, "）");
+  // 改善ループ 3: 「すわって。」。→「すわって」。
+  return t.replace(/ ）/g, "）").replace(/。」。/g, "」。");
 }

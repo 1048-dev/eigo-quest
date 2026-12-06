@@ -22,6 +22,7 @@ import { matchSpeech } from "@/lib/speech/speechMatch";
 import { MAX_SPEAK_TRIES } from "@/lib/speech/speakCheck";
 import { StandingFigure } from "@/components/characters/StandingArt";
 import { COIN_RULES } from "@/lib/domain/config";
+import { KANA_MAX_LESSON } from "@/lib/kana";
 
 export interface Bubble extends ConversationTurn { ja?: string }
 
@@ -120,6 +121,9 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
   };
 
   const childTurns = bubbles.filter((b) => b.role === "child").length;
+  // 改善ループ 3: 1・2年の レッスンは タイプさせない（PLAN の きまり）。えらぶ ことばが ある ときは 入力らんを 出さない。
+  // としょかんの フリートーク（variant.endpoint あり・lessonNo は いつも 1）は いままでどおり
+  const noTyping = lessonNo <= KANA_MAX_LESSON && !variant.endpoint;
 
   const send = async (raw: string) => {
     const said = raw.trim();
@@ -207,7 +211,7 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
         <div className="my-3 flex justify-center"><StandingFigure id={character} pose="wave" height={150} /></div>
         <p className="text-sm text-[var(--ink-2)]">ばめん：{conv.sceneJa}</p>
         <p className="mt-2 rounded-lg bg-[var(--surface)] p-3 font-bold">🎯 {conv.aiTask.goalJa}</p>
-        <p className="mt-2 text-xs text-[var(--ink-2)]">{micOk ? "🎤 で えいごを はなしてね。ことばを タップしても いいよ。" : "ことばを タップするか、キーボードで いれてね。"}</p>
+        <p className="mt-2 text-xs text-[var(--ink-2)]">{micOk ? "🎤 で えいごを はなしてね。ことばを タップしても いいよ。" : noTyping ? "ことばを タップして こたえてね。" : "ことばを タップするか、キーボードで いれてね。"}</p>
         {coinNote && <p className="mt-2 text-sm font-black text-[var(--coin)]">{coinNote}</p>}
         <button className="btn btn-coin mt-4 w-full" onClick={start}>▶ はじめる</button>
         <button className="mt-3 text-sm text-[var(--ink-2)] underline" onClick={() => onDone([], false, 0)}>{variant.skipLabel ?? "きょうは とばす"}</button>
@@ -265,7 +269,7 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
             <p className="rounded-lg bg-[var(--surface)] p-2 text-center text-xs text-[var(--ink-2)]">
               {micIssue === "denied"
                 ? "🎤 マイクが つかえない みたい。おうちの ひとと ブラウザの せっていで マイクを「ゆるす」に してね。いまは ことばを タップしても おはなし できるよ。"
-                : "🎤 いまは マイクで きけないよ。ことばを タップするか、キーボードで いれてね。"}
+                : noTyping ? "🎤 いまは マイクで きけないよ。ことばを タップして こたえてね。" : "🎤 いまは マイクで きけないよ。ことばを タップするか、キーボードで いれてね。"}
             </p>
           )}
           {suggestions.length > 0 && (
@@ -286,14 +290,14 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
               </div>
             </div>
           )}
-          <form className="flex gap-2" onSubmit={(e) => { e.preventDefault(); void send(text); }}>
+          {!(noTyping && suggestions.length > 0) && <form className="flex gap-2" onSubmit={(e) => { e.preventDefault(); void send(text); }}>
             <input
               className="min-w-0 flex-1 rounded-lg border-2 border-[#7a4e0c]/50 bg-white px-3 py-2 text-lg text-[#2a1a03] placeholder:text-[#8a7a5a]"
               value={text} onChange={(e) => setText(e.target.value.slice(0, 200))}
               placeholder="えいごで かいてね" aria-label="えいごで かく" autoComplete="off" autoCapitalize="off" spellCheck={false} lang="en"
             />
             <button className="btn btn-primary" type="submit" disabled={busy || !text.trim()}>おくる</button>
-          </form>
+          </form>}
           {childTurns >= 2 && <button className="w-full text-sm text-[var(--ink-2)] underline" onClick={finish}>ここで おわりにする</button>}
         </div>
       )}

@@ -258,6 +258,8 @@ const LessonSchema = z.object({
 });
 export const LessonResponseSchema = z.object({
   ...META,
+  /** 改善ループ 3: この 学習者の しるし（「つづきから」用の ハッシュ。つながらない ときは ない） */
+  learnerRef: z.string().optional().catch(undefined),
   lesson: nullable(LessonSchema),
   teacher: z.object({ name: str("Ms. Emma"), nameJa: str("エマ先生") }).catch({ name: "Ms. Emma", nameJa: "エマ先生" }),
   items: safeArray(LearningItemSchema),

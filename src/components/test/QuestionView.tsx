@@ -4,8 +4,10 @@
  */
 import { useEffect, useRef, useState } from "react";
 import type { PublicQuestion } from "@/lib/curriculum/questions";
-import { playItemAudio, speakItem } from "@/lib/speech/tts";
-import { BrowserPronunciationScorer, type PronunciationResult } from "@/lib/speech/pronunciation";
+import { playItemAudio, speakItem, stopSpeech } from "@/lib/speech/tts";
+import { scorePronunciation, spokenResult, type PronunciationResult } from "@/lib/speech/pronunciation";
+import { isSpeechRecognitionSupported, listenForTarget } from "@/lib/speech/recognition";
+import { matchSpeech } from "@/lib/speech/speechMatch";
 
 export interface AnswerEvent {
   value: string;
@@ -44,8 +46,15 @@ export function choiceTextClass(label: string): string {
 }
 
 /** e2eAnswer: 正解（E2E=1 の ビルドの ロボット用。ふつうの ビルドでは 画面に 出ない。src/lib/e2e.ts） */
-export function QuestionView({ q, onAnswer, disabled, e2eAnswer }: { q: PublicQuestion; onAnswer: (a: AnswerEvent) => void; disabled?: boolean; e2eAnswer?: string }) {
+/** 2回 つづけて おした 子の 2回めが つぎの 問題の こたえに ならない ように、出て すぐは おせない */
+const DOUBLE_TAP_MS = 350;
+const MAX_LISTEN_MS = 7000;
+
+/** reveal: 正しい 選択肢の id（まちがえた あとに みどりの わくで 見せる。レッスンの クイズだけ） */
+export function QuestionView({ q, onAnswer, disabled, e2eAnswer, reveal }: { q: PublicQuestion; onAnswer: (a: AnswerEvent) => void; disabled?: boolean; e2eAnswer?: string; reveal?: string }) {
   const shownAt = useRef(performance.now());
+  const [armed, setArmed] = useState(false);
+  const [heard, setHeard] = useState(false);
   const [text, setText] = useState("");
   const [left, setLeft] = useState(q.timeLimitMs ?? 0);
   /** 時間切れに なった（E2E の ロボットが「おそかった」と わかる ため。data-e2e-timedout） */
@@ -53,16 +62,28 @@ export function QuestionView({ q, onAnswer, disabled, e2eAnswer }: { q: PublicQu
   const elapsed = () => Math.round(performance.now() - shownAt.current);
 
   // 出題時に自動で音声を再生（スピードリスニングは playbackRate 付き）
+  // 改善ループ 3: まえの 問題の 声は とめてから（とめないと ブラウザの 読み上げは 順番まちに なり、つぎの 問題に かさなる）
   useEffect(() => {
+    let alive = true;
     shownAt.current = performance.now();
     setText("");
     setTimedOut(false);
-    if (q.audioText && q.type !== "speak") playItemAudio(q.audioKey, q.audioText, q.playbackRate ?? 1).then(() => (shownAt.current = performance.now()));
+    setArmed(false);
+    const arm = setTimeout(() => setArmed(true), DOUBLE_TAP_MS);
+    stopSpeech();
+    const heardAll = () => { if (alive) { shownAt.current = performance.now(); setHeard(true); } };
+    const audio = !!q.audioText && q.type !== "speak";
+    setHeard(!audio);
+    // 声の おわりが わからない 端末でも タイマーは はじまる
+    const cap = audio ? setTimeout(heardAll, MAX_LISTEN_MS) : undefined;
+    if (audio) void playItemAudio(q.audioKey, q.audioText!, q.playbackRate ?? 1).then(heardAll);
+    return () => { alive = false; clearTimeout(arm); clearTimeout(cap); stopSpeech(); };
   }, [q]);
 
   // 反射クイズのタイマー（時間切れ＝不正解）
+  // 改善ループ 3: 声を きき おわってから はじめる（まえは 出た しゅんかんから。声が 1.5秒 あると こたえる 時間は 2秒 ほどだった）
   useEffect(() => {
-    if (!q.timeLimitMs || disabled) return;
+    if (!q.timeLimitMs || disabled || !heard) return;
     setLeft(q.timeLimitMs);
     const t0 = performance.now();
     const id = setInterval(() => {
@@ -75,7 +96,7 @@ export function QuestionView({ q, onAnswer, disabled, e2eAnswer }: { q: PublicQu
       }
     }, 100);
     return () => clearInterval(id);
-  }, [q, disabled, onAnswer]);
+  }, [q, disabled, heard, onAnswer]);
 
   // E2E=1 の ビルドだけ（src/lib/e2e.ts）。ふつうの ビルドでは "0" === "1" に なって 属性ごと 消える
   const robot = process.env.E2E === "1" && e2eAnswer !== undefined ? { "data-e2e-answer": e2eAnswer, "data-e2e-type": q.type, "data-e2e-timedout": timedOut ? "1" : "0" } : undefined;
@@ -97,11 +118,11 @@ export function QuestionView({ q, onAnswer, disabled, e2eAnswer }: { q: PublicQu
       )}
 
       {q.choices && (
-        <div className="mt-4 grid grid-cols-2 gap-3">
+        <div className={`mt-4 grid grid-cols-2 gap-3 ${armed ? "" : "pointer-events-none"}`}>
           {q.choices.map((c) => {
             const pick = (
               <button key={c.id} disabled={disabled} onClick={() => onAnswer({ value: c.id, responseMs: elapsed() })} {...(process.env.E2E === "1" && c.id === e2eAnswer ? { "data-e2e-correct": "1" } : {})}
-                className={`card min-h-20 w-full border-2 border-transparent px-2 py-3 font-black hover:border-[var(--accent)] disabled:opacity-60 ${choiceTextClass(c.label)} ${c.audio ? "pb-12" : ""}`}>
+                className={`card min-h-20 w-full border-2 border-transparent px-2 py-3 font-black hover:border-[var(--accent)] ${c.id === reveal ? "outline outline-4 outline-[var(--ok)]" : "disabled:opacity-60"} ${choiceTextClass(c.label)} ${c.audio ? "pb-12" : ""}`}>
                 {c.label}
               </button>
             );
@@ -139,16 +160,29 @@ export function SpeakButton({ target, itemId, onDone, disabled, initial }: {
   const [state, setState] = useState<"idle" | "listening" | "unsupported">(initial?.state ?? "idle");
   const [last, setLast] = useState<PronunciationResult | null>(initial?.last ?? null);
 
+  /** だまって いた・きこえなかった 回数（まちがいには しない） */
+  const [silent, setSilent] = useState(0);
+  const listenRef = useRef<{ stop: () => void } | null>(null);
+  const alive = useRef(true);
+  useEffect(() => { alive.current = true; return () => { alive.current = false; listenRef.current?.stop(); }; }, []);
+
+  // 改善ループ 3: レッスンの「いってみよう」と おなじ きき方・やさしい くらべ方（listenForTarget ＋ matchSpeech）。
+  // まえは マイクを ことわると なにも おきず さきへ すすめなかった・だまって いると 1回で まちがいに なった
   const start = async () => {
-    if (!BrowserPronunciationScorer.isSupported()) return setState("unsupported");
+    if (!isSpeechRecognitionSupported()) return setState("unsupported");
+    stopSpeech();
     setState("listening");
-    try {
-      const r = await new BrowserPronunciationScorer().assess(target);
-      setLast(r);
-      onDone(r);
-    } finally {
-      setState("idle");
-    }
+    const l = listenForTarget(target, matchSpeech, { timeoutMs: 7000 });
+    listenRef.current = l;
+    const o = await l.result;
+    listenRef.current = null;
+    if (!alive.current) return;
+    if (o.kind === "denied" || o.kind === "unavailable") return setState("unsupported");
+    setState("idle");
+    if (o.kind === "silence") return setSilent((n) => n + 1);
+    const r = spokenResult(target, o);
+    setLast(r);
+    onDone(r);
   };
 
   return (
@@ -157,9 +191,15 @@ export function SpeakButton({ target, itemId, onDone, disabled, initial }: {
         <button className="btn bg-[var(--surface)]" onClick={() => playItemAudio(itemId, target)}>🔊 おてほん</button>
         <button className="btn btn-primary" onClick={start} disabled={disabled || state === "listening"}>{state === "listening" ? "🎙️ きいてるよ…" : "🎤 いってみる"}</button>
       </div>
+      {silent > 0 && state === "idle" && !last && (
+        <div className="text-center" role="status">
+          <p className="text-sm font-bold text-[var(--ink-2)]">うまく きこえなかったよ。「いってみる」を おして もういちど いってみよう。</p>
+          {silent >= 2 && <button className="btn btn-primary mt-2" disabled={disabled} onClick={() => onDone(scorePronunciation(target, "", 0))}>つぎへ ▶</button>}
+        </div>
+      )}
       {state === "unsupported" && (
         <div className="text-center">
-          <p className="text-sm text-[var(--ng)]">この ブラウザでは マイクが つかえないよ。おてほんを きいて、こえに だして いってみよう。</p>
+          <p className="text-sm text-[var(--ng)]">いまは マイクが つかえないよ。おてほんを きいて、こえに だして いってみよう。</p>
           {/* run19: マイクが なくても すすめる（SpeakCheck の「いえたよ！」と おなじ） */}
           <button className="btn btn-primary mt-2" disabled={disabled} onClick={() => onDone({ transcript: "", confidence: 0, score: 0.7, stars: 1, wordResults: [] })}>いえたよ！</button>
         </div>

@@ -1,3 +1,4 @@
+import { createHash } from "node:crypto";
 import { getLesson, itemsOfLesson, TEACHER } from "@/lib/curriculum";
 import { buildLessonFlow } from "@/lib/curriculum/questions";
 import { currentUserId } from "@/lib/auth";
@@ -23,5 +24,7 @@ export const GET = withOffline<{ params: Promise<{ lessonNo: string }> }>("lesso
   if (!limit.ok) return jsonError(limit.reasonJa, 403, { code: limit.code, reasonJa: limit.reasonJa });
 
   // レッスン内クイズは「その場で答え合わせ」するので正解付きで返す（ゲートテストは /api/tests で正解を伏せる）
-  return jsonOk({ lesson, teacher: TEACHER, items: itemsOfLesson(lesson), steps: buildLessonFlow(lesson) } satisfies LessonResponse);
+  // learnerRef: 「つづきから」を ほかの 子（きょうだい）に 出さない ための しるし（User.id を そのまま 見せない）
+  const learnerRef = createHash("sha256").update(`lesson-resume:${userId}`).digest("base64url").slice(0, 16);
+  return jsonOk({ learnerRef, lesson, teacher: TEACHER, items: itemsOfLesson(lesson), steps: buildLessonFlow(lesson) } satisfies LessonResponse);
 }, async (_req, { params }) => offlineLesson(Number((await params).lessonNo)));

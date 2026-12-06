@@ -56,6 +56,7 @@ import { ChantView } from "../../src/components/library/ChantView";
 import { TalkView } from "../../src/components/library/TalkView";
 import { ReadAlongText, type ReadAloud } from "../../src/components/library/ReadAlong";
 import { YearlyView } from "../../src/components/yearly/YearlyView";
+import { KANA_MAX_LESSON } from "../../src/lib/kana";
 
 // ---------------------------------------------------------------------------
 // 1回の 描画
@@ -184,7 +185,9 @@ function conversationCases(where: string, conv: LessonConversation, character: C
     { where: `${where} はじめる まえ（マイク あり）`, el: <ConversationStep {...base} initial={{ micOk: true }} />, expect: ["🎤 で えいごを はなしてね"] },
   ];
   const states = conversationStates(conv, character, maxTurns);
-  states.forEach((s, i) => cases.push({ where: `${where} ${i}ターン`, el: <ConversationStep {...base} initial={s.initial} />, expect: [...s.expect, s.initial.done ? (variant?.doneLabel ?? "レッスン クリア！") : "おくる"] }));
+  // 改善ループ 3: 1・2年（L400 まで）は 入力らん（おくる）の かわりに タップする ことば だけ。入力らんが ない ことは tests/loop3.test.tsx
+  const tapOnly = (s: ConversationInitial) => lessonNo <= KANA_MAX_LESSON && !variant?.endpoint && (s.suggestions ?? []).length > 0;
+  states.forEach((s, i) => cases.push({ where: `${where} ${i}ターン`, el: <ConversationStep {...base} initial={s.initial} />, expect: [...s.expect, s.initial.done ? (variant?.doneLabel ?? "レッスン クリア！") : tapOnly(s.initial) ? "こんなふうに いえるよ" : "おくる"] }));
   const mid = states[Math.min(1, states.length - 1)].initial;
   cases.push(
     { where: `${where} きいてる`, el: <ConversationStep {...base} initial={{ ...mid, done: false, micOk: true, listening: true }} />, expect: ["きいてるよ"] },

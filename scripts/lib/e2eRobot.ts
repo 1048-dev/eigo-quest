@@ -185,6 +185,8 @@ async function settleSpeakFallback(page: Page): Promise<boolean> {
 export interface PlayOpts {
   /** FINAL 2: にせものの 声・マイク（FAKE_MEDIA）を 入れずに、その ブラウザの ほんものの 声・マイクで すすめる */
   native?: boolean;
+  /** 改善ループ 3: kinds の ところまで（レッスンの とちゅう）で やめる。クリアの 画面は またない */
+  partial?: boolean;
 }
 
 /**
@@ -193,7 +195,11 @@ export interface PlayOpts {
  */
 export async function playLesson(page: Page, lessonNo: number, kinds: string[], oracle?: LessonOracle, opts: PlayOpts = {}): Promise<LessonPlay> {
   const out: LessonPlay = { steps: [], resultTitle: "", coinsText: "", quizFlashes: { ok: 0, ng: 0, late: 0, wrong: [] }, conversationTurns: 0, teacherSegments: 0, notes: [] };
-  await page.getByRole("list", { name: "レッスンの すすみぐあい" }).waitFor({ timeout: 45_000 });
+  const progress = page.getByRole("list", { name: "レッスンの すすみぐあい" });
+  // 改善ループ 3: とちゅうで やめた レッスンは「つづきから／はじめから」。ロボットは はじめから
+  const restart = page.getByTestId("lesson-resume-restart");
+  await progress.or(restart).first().waitFor({ timeout: 45_000 });
+  if (await restart.isVisible().catch(() => false)) { await restart.click(); await progress.waitFor({ timeout: T }); }
   for (const kind of kinds) {
     const t0 = Date.now();
     let detail = "";
@@ -454,6 +460,7 @@ export async function playLesson(page: Page, lessonNo: number, kinds: string[], 
     }
     out.steps.push({ kind, detail, ms: Date.now() - t0 });
   }
+  if (opts.partial) return out;
   // 結果の カード（div.rpg-rivets の h2）。レッスンの タイトル（h1）に「クイズ」が ある 回も あるので h2 だけ
   const title = page.locator("div.rpg-rivets h2").first();
   await title.waitFor({ timeout: 45_000 });

@@ -6,13 +6,14 @@
  */
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import type { LessonStep } from "@/lib/curriculum/questions";
+import type { LessonStep, Question } from "@/lib/curriculum/questions";
+import { CURRICULUM_RULES } from "@/lib/domain/config";
+import { clearLessonResume, loadLessonResume, saveLessonResume, type LessonResume } from "@/lib/offline/lessonResume";
 import type { AnswerLog } from "@/lib/services/progressService";
 import { Flashcards, PassageReading, Phonics, Pronunciation, QuizRun, SchoolExpressions, SpeedListening, TeacherVideo, TprDrill } from "@/components/lesson/LessonSteps";
 import { gradeBand } from "@/lib/curriculum/stages";
 import { ConversationStep } from "@/components/lesson/ConversationStep";
 import { StandingFigure } from "@/components/characters/StandingArt";
-import { HeroScene } from "@/components/scene/HeroScene";
 import { apiPost, isUnreachable, SAVE_TIMEOUT_MS } from "@/lib/api/client";
 import { OnlineRetry } from "@/components/common/OnlineRetry";
 import { offlineLessonComplete } from "@/lib/offline/lessonComplete";
@@ -72,8 +73,27 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
     const it = items.find((i) => i.id === id);
     return it ? [it] : [];
   });
+  // 改善ループ 3: とちゅうで やめた（読みなおした）レッスンは「つづきから」
+  const resumeId = { ref: data.learnerRef ?? "local", lessonNo: lesson.lessonNo, kinds: steps.map((x) => x.kind) };
+  const [resume, setResume] = useState<LessonResume | null>(() => (initial ? null : loadLessonResume(resumeId)));
+  const finishedOk = !!result?.ok;
+  useEffect(() => {
+    if (finishedOk) clearLessonResume();
+    else if (!resume && step > 0 && step < resumeId.kinds.length) saveLessonResume({ ...resumeId, kinds: resumeId.kinds.join(), step, logs, quizScore, speedBest });
+    // resumeId は data から 毎回 おなじ もの
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [finishedOk, resume, step, logs, quizScore, speedBest]);
+  // 改善ループ 3: クイズが 7わりに とどかなかった → すぐ その場で、まちがえた 問題だけ もういちど（まえは スピードと かいわの あとに しらせて、3つとも やりなおし）
+  const [quizAgain, setQuizAgain] = useState<{ missed: Question[]; total: number; round: number; ask: boolean } | null>(null);
+  const quizDone = (questions: Question[], total: number, l: AnswerLog[]) => {
+    const missed = questions.filter((_, i) => !l[i]?.correct);
+    const score = total ? (total - missed.length) / total : 1;
+    if (score >= CURRICULUM_RULES.lessonQuizPassRate) { setQuizScore(score); setQuizAgain(null); next(l); return; }
+    setLogs((x) => [...x, ...l]);
+    setQuizAgain({ missed, total, round: (quizAgain?.round ?? 0) + 1, ask: true });
+  };
   // run16 B: この ステップまで 来た（運営の「どこで 止まったか」用。待たない・失敗しても なにも しない）
-  const stepKind = steps[step]?.kind;
+  const stepKind = resume ? undefined : steps[step]?.kind;
   useEffect(() => {
     if (offline || !stepKind || result) return;
     void fetch(`/api/lessons/${lesson.lessonNo}/step`, {
@@ -81,7 +101,7 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
     }).catch(() => {});
   }, [lesson.lessonNo, step, stepKind, offline, result]);
   // 改善ループ 2: つぎの ステップ・クリアの 画面は いちばん 上から（下の ボタンを おした ときの 場所の ままだと、はじめの ところが 見えない）
-  const screenKey = result ? "result" : String(step);
+  const screenKey = result ? "result" : `${step}${quizAgain ? `-${quizAgain.round}-${quizAgain.ask}` : ""}`;
   const lastScreen = useRef(screenKey);
   useEffect(() => {
     if (lastScreen.current === screenKey) return;
@@ -95,7 +115,7 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
     setLogs(all);
     setSaving(true);
     // 「きろくしないで おわる」: サーバーに おくらない
-    const r = opts.localOnly ? null : await apiPost(`/api/lessons/${lesson.lessonNo}/complete`, LessonCompleteResponseSchema, { quizScore, speedListeningBest: speedBest, logs: all, conversationFinished }, { timeoutMs: SAVE_TIMEOUT_MS });
+    const r = opts.localOnly ? null : await apiPost(`/api/lessons/${lesson.lessonNo}/complete`, LessonCompleteResponseSchema, { quizScore, speedListeningBest: speedBest, logs: all.slice(-200), conversationFinished }, { timeoutMs: SAVE_TIMEOUT_MS });
     setSaving(false);
     // おためしモード: この ブラウザに だけ クリアを おぼえておく（マップに ✓ と「きょうのまとめ」が 出る）
     // おためしの きろく（あとで 保護者が登録したら 子どもに ひきつげる）: オフラインのときだけ ブラウザに のこす。
@@ -168,10 +188,24 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
           : !isLast && <Link href={`/lesson/${lesson.lessonNo + 1}`} className="btn btn-coin mt-4 w-full">つぎのレッスンへ</Link>)}
         {result.ok && <Link href={`/recap/${lesson.lessonNo}`} className="btn btn-primary mt-3 w-full">🎬 きょうの まとめを みる（2ふん・おまけ）</Link>}
         {offline && <div className="mt-3"><OfflineNote show note="こんかいの きろくと コインは のこらないよ" /></div>}
-        {!result.ok && <button className="btn btn-coin mt-4" onClick={() => { setResult(null); setStep(Math.max(0, steps.findIndex((s) => s.kind === "quiz"))); }}>クイズを もういちど</button>}
+        {!result.ok && result.code !== "DAILY_LIMIT" && <button className="btn btn-coin mt-4" onClick={() => { setResult(null); setStep(Math.max(0, steps.findIndex((s) => s.kind === "quiz"))); }}>クイズを もういちど</button>}
         <Link href="/map" className="btn btn-primary mt-4 w-full">マップへもどる</Link>
         {/* run16 B: おうちの方の ご意見（いちばん 下・小さく。子どもが まちがえて おしにくい ように） */}
         <FeedbackButton page="lesson_end" lessonNo={lesson.lessonNo} />
+      </div>
+    );
+  }
+
+  if (resume) {
+    return (
+      <div className="card rpg-rivets p-6 text-center" data-testid="lesson-resume">
+        <div className="flex justify-center" aria-hidden><StandingFigure id="birimo" mood="excited" height={110} /></div>
+        <h1 className="font-title mt-2 text-2xl text-[var(--gold-dark)]">おかえり！</h1>
+        <p className="mt-2 font-bold">Lesson {lesson.lessonNo} は「{STEP_LABEL[steps[resume.step].kind]}」まで すすんでいるよ。</p>
+        <button className="btn btn-coin mt-4 w-full" data-testid="lesson-resume-go"
+          onClick={() => { setLogs(resume.logs); setQuizScore(resume.quizScore); setSpeedBest(resume.speedBest); setStep(resume.step); setResume(null); }}>つづきから ▶</button>
+        <button className="btn btn-primary mt-3 w-full" data-testid="lesson-resume-restart" onClick={() => { clearLessonResume(); setResume(null); }}>はじめから</button>
+        <Link href="/map" className="mt-4 inline-block text-sm font-bold text-[var(--ink-2)] underline underline-offset-4">マップへ もどる</Link>
       </div>
     );
   }
@@ -183,8 +217,7 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
   return (
     <div className="space-y-4">
       <OfflineNote show={offline} />
-      {/* 改善ループ 2: スマホでは 見出しの 絵（画面の 4わり）を 出さない。すぐ 下の 見出しと おなじ 題で、先生の「はじめる」ボタンが 画面の 外に おされて いた */}
-      {s.kind === "teacher_video" && <div className="hidden sm:block"><HeroScene title={`Lesson ${lesson.lessonNo}`} subtitle={`${lesson.title}｜${lesson.titleJa}`} variant="lesson" /></div>}
+      {/* 改善ループ 2・3: 見出しの 絵は 出さない（すぐ 下の 見出しと おなじ 題で、スマホでも iPad でも 先生の「はじめる」ボタンが 画面の 外に おされて いた） */}
       <header className="rpg-wood p-3">
         {/* run19 P8: レッスン中は 下の メニューを かくすので、もどる ときは ここ（小さく・上に。まちがえて おしにくい） */}
         <Link href="/map" className="float-right text-xs font-bold text-[var(--on-dark-2)] underline">◀ マップ</Link>
@@ -213,9 +246,17 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
       {s.kind === "school_expressions" && <SchoolExpressions items={byIds(s.itemIds)} testPoints={s.testPoints} mode={s.mode} listen={s.listen} writeItems={byIds(s.wordItemIds)} onDone={next} />}
       {s.kind === "passage" && <PassageReading mode={s.mode} lines={s.lines} questions={s.questions} onDone={next} />}
       {s.kind === "pronunciation" &&<Pronunciation items={byIds(s.itemIds)} onDone={next} />}
-      {s.kind === "quiz" && (s.show
-        ? <QuizShowRun show={s.show} lessonNo={lesson.lessonNo} questions={s.questions} onDone={(l, score) => { setQuizScore(score); next(l); }} />
-        : <QuizRun title="✅ かくにんクイズ" questions={s.questions} onDone={(l, score) => { setQuizScore(score); next(l); }} />)}
+      {s.kind === "quiz" && (quizAgain?.ask ? (
+        <div className="card rpg-rivets p-6 text-center">
+          <div className="flex justify-center" aria-hidden><StandingFigure id="birimo" mood="cheer" height={100} /></div>
+          <h2 className="font-title mt-2 text-2xl text-[var(--gold-dark)]">おしい！ もう すこし！</h2>
+          <p className="mt-2 font-bold">{quizAgain.total}もんの うち {quizAgain.total - quizAgain.missed.length}もん できたよ。</p>
+          <p className="mt-1 text-[var(--ink-2)]">まちがえた {quizAgain.missed.length}もんを もういちど やってみよう。</p>
+          <button className="btn btn-coin mt-4 w-full" data-testid="quiz-again" onClick={() => setQuizAgain({ ...quizAgain, ask: false })}>もういちど ちょうせん！</button>
+        </div>
+      ) : quizAgain ? <QuizRun key={quizAgain.round} title="✅ かくにんクイズ（もういちど）" questions={quizAgain.missed} onDone={(l) => quizDone(quizAgain.missed, quizAgain.total, l)} />
+        : s.show ? <QuizShowRun show={s.show} lessonNo={lesson.lessonNo} questions={s.questions} onDone={(l) => quizDone(s.questions, s.questions.length, l)} />
+        : <QuizRun title="✅ かくにんクイズ" questions={s.questions} onDone={(l) => quizDone(s.questions, s.questions.length, l)} />)}
       {s.kind === "speed_listening" && <SpeedListening rounds={s.rounds} onDone={(l, best) => {
         // さいごの「かいわ」ステップがあれば そこへ。なければ ここで完了
         if (steps[step + 1]?.kind === "conversation") { setSpeedBest(best); next(l); } else void finish(l, best);

@@ -2,7 +2,7 @@
 /**
  * レッスンの各ステップUI。各ステップは onDone(logs) で次へ進み、解答ログを親に渡す。
  */
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import type { LearningItemDef } from "@/lib/domain/types";
 import type { ListenPick, Question, SchoolStepMode } from "@/lib/curriculum/questions";
 import { audioKeyOf, toPublic } from "@/lib/curriculum/publicQuestion";
@@ -10,7 +10,7 @@ import type { PassageLine, PassageMode, PassageQuestion } from "@/lib/curriculum
 import { canPicture } from "@/lib/curriculum/emoji";
 import { focusExampleWord, focusLabel, phonicsWordClass } from "@/lib/curriculum/phonicsButtons";
 import type { AnswerLog } from "@/lib/services/progressService";
-import { playItemAudio, speak } from "@/lib/speech/tts";
+import { playItemAudio, speak, stopSpeech } from "@/lib/speech/tts";
 import { QuestionView, type AnswerEvent } from "@/components/test/QuestionView";
 import { SpeakCheck } from "@/components/speech/SpeakCheck";
 import { speakLog } from "@/lib/speech/speakCheck";
@@ -229,8 +229,11 @@ function SchoolWriting({ items, testPoints, onDone, initial, mode, writeItems }:
   const [logs, setLogs] = useState<AnswerLog[]>([]);
   const target = core[k];
 
+  const [checking, setChecking] = useState(false);
   const check = async () => {
+    setChecking(true);
     const res = await apiPost("/api/grade/written", GradeResponseSchema, { itemId: target.id, answer: text });
+    setChecking(false);
     // run10 P4: サーバーに とどかない（電波が ない など）ときは この 端末で ルール採点する
     // （まえは いつも「うまく採点できなかったよ」＝ ざんねん に なっていた）
     const r = isUnreachable(res) ? localGrade(target.text, text) : res.data;
@@ -253,11 +256,11 @@ function SchoolWriting({ items, testPoints, onDone, initial, mode, writeItems }:
         <div className="mt-6">
           <p className="font-bold">{mode === "word" ? <>✏️ ことばを かいてみよう：<span aria-hidden className="text-3xl">{target.emoji}</span>「{target.ja}」</> : <>✏️ かいてみよう：「{target.ja}」</>}</p>
           {mode === "word" && <button type="button" className="btn mt-1 bg-[var(--surface)] text-sm" onClick={() => playItemAudio(audioKeyOf(target.id), target.text)}>🔊 きく</button>}
-          <input value={text} onChange={(e) => { setText(e.target.value); setRes(null); }} className="mt-2 w-full rounded-xl border-y-4 border-double border-[var(--ink-2)]/40 bg-[var(--bg)] p-3 text-xl" autoCapitalize="off" spellCheck={false}
+          <input value={text} onChange={(e) => { setText(e.target.value); setRes(null); }} className="mt-2 w-full rounded-xl border-y-4 border-double border-[var(--ink-2)]/40 bg-[var(--bg)] p-3 text-xl" autoCapitalize="off" autoCorrect="off" autoComplete="off" spellCheck={false} disabled={checking}
             aria-label={`「${target.ja}」を えいごで かく`} {...(process.env.E2E === "1" ? { "data-e2e-answer": target.text } : {})} />
           {res && <p className={`mt-2 font-bold ${res.verdict === "PASS" ? "text-[var(--ok)]" : res.verdict === "RETRY" ? "text-[var(--coin)]" : "text-[var(--ng)]"}`}>{res.verdict === "PASS" ? "⭕ ごうかく" : res.verdict === "RETRY" ? "🟡 さいちょうせん" : "❌ ざんねん"}：{res.feedbackJa}</p>}
           <div className="mt-3 flex gap-2">
-            <button className="btn btn-coin flex-1" onClick={check} disabled={!text.trim()}>さいてん</button>
+            <button className="btn btn-coin flex-1" onClick={check} disabled={checking || !text.trim()}>さいてん</button>
             {res && <button className="btn flex-1 bg-[var(--surface)]" onClick={() => { setK(k + 1); setText(""); setRes(null); }}>つぎ</button>}
           </div>
         </div>
@@ -372,7 +375,7 @@ export function PassageReading({ mode, lines, questions, onDone, initial }: {
     const ok = id === q.answer;
     if (ok) setCorrect(correct + 1);
     setFlash({ ok, explain: q.explanationJa });
-    setTimeout(() => { setFlash(null); setQi(qi + 1); }, ok ? 900 : 2600);
+    setTimeout(() => { setFlash(null); setQi(qi + 1); }, ok ? 900 : wrongReadMs(q.explanationJa));
   };
   return (
     <div className="card p-5">
@@ -381,7 +384,7 @@ export function PassageReading({ mode, lines, questions, onDone, initial }: {
       {q.audioText && <button type="button" className="btn mt-3 bg-[var(--surface)]" onClick={() => void speak(q.audioText!, 0.9)}>🔊 もういちど きく</button>}
       <div className="mt-4 grid gap-2">
         {q.choices.map((c) => (
-          <button key={c.id} type="button" disabled={!!flash} className="card min-w-0 px-3 py-3 text-left font-bold [overflow-wrap:anywhere]" onClick={() => answer(c.id)}
+          <button key={c.id} type="button" disabled={!!flash} className={`card min-w-0 px-3 py-3 text-left font-bold [overflow-wrap:anywhere] ${flash && !flash.ok && c.id === q.answer ? "outline outline-4 outline-[var(--ok)]" : ""}`} onClick={() => answer(c.id)}
             {...(process.env.E2E === "1" && c.id === q.answer ? { "data-e2e-correct": "1" } : {})}>{c.label}</button>
         ))}
       </div>
@@ -393,6 +396,12 @@ export function PassageReading({ mode, lines, questions, onDone, initial }: {
 // ---------------------------------------------------------------------------
 // 7. 確認クイズ / 8. スピードリスニング（0.8 → 1.0 → 1.2 倍速）
 // ---------------------------------------------------------------------------
+/**
+ * 改善ループ 3: まちがえた ときの 説明を 見せる 時間。まえは いつも 2.2秒 で、ひらがなを 1もじずつ 読む 子には 読めなかった。
+ * 1もじ 0.15秒 ＋ 2秒（4〜10秒）。はやく すすみたい 子は「わかった ▶」
+ */
+export const wrongReadMs = (text: string): number => Math.min(10_000, Math.max(4000, 2000 + [...text].length * 150));
+
 export interface QuizRunInitial { index?: number; flash?: { ok: boolean; explain: string } }
 /** onAnswer: FINAL 5 の クイズショーの ⭐・たからばこ 用（こたえる たびに よぶ。合否には かかわらない） */
 export function QuizRun({ questions, title, onDone, initial, onAnswer }: { questions: Question[]; title?: string; onDone: (logs: AnswerLog[], score: number) => void; initial?: QuizRunInitial; onAnswer?: (ok: boolean, index: number) => void }) {
@@ -400,8 +409,13 @@ export function QuizRun({ questions, title, onDone, initial, onAnswer }: { quest
   const [logs, setLogs] = useState<AnswerLog[]>([]);
   const [flash, setFlash] = useState<{ ok: boolean; explain: string } | null>(initial?.flash ?? null);
   const q = questions[i];
+  // 改善ループ 3: おなじ 問題の あいだは おなじ もの（かくたびに つくりなおすと、こたえた しゅんかんに 声が もういちど はじまり、つぎの 問題に かさなる）
+  const shown = useMemo(() => toPublic(q), [q]);
   // run15: 1 問に 1 回だけ。時間切れと タップが ほぼ 同時だと flash（state）が まだ 古くて 2 回 こたえた ことに なっていた
   const answeredIndex = useRef(-1);
+  const timer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
+  const goOn = useRef<(() => void) | null>(null);
+  useEffect(() => () => clearTimeout(timer.current), []);
 
   const answer = (a: AnswerEvent) => {
     if (flash || answeredIndex.current === i) return;
@@ -411,18 +425,24 @@ export function QuizRun({ questions, title, onDone, initial, onAnswer }: { quest
     setLogs(nextLogs);
     setFlash({ ok, explain: q.explanationJa });
     onAnswer?.(ok, i);
-    setTimeout(() => {
+    // まちがえた ことばは もういちど きかせる（正しい 選択肢も みどりの わくで 見せる）
+    if (!ok && shown.audioText) { stopSpeech(); void playItemAudio(shown.audioKey, shown.audioText); }
+    goOn.current = () => {
+      goOn.current = null;
+      clearTimeout(timer.current);
       setFlash(null);
       if (i + 1 < questions.length) setI(i + 1);
       else onDone(nextLogs, nextLogs.filter((l) => l.correct).length / questions.length);
-    }, ok ? 700 : 2200);
+    };
+    timer.current = setTimeout(() => goOn.current?.(), ok ? 700 : wrongReadMs(q.explanationJa));
   };
 
   return (
     <div>
       {title && <p className="mb-2 text-center font-black">{title}</p>}
-      <QuestionView key={q.id} q={toPublic(q)} onAnswer={answer} disabled={!!flash} e2eAnswer={process.env.E2E === "1" ? q.answer : undefined} />
+      <QuestionView key={q.id} q={shown} onAnswer={answer} disabled={!!flash} reveal={flash && !flash.ok ? q.answer : undefined} e2eAnswer={process.env.E2E === "1" ? q.answer : undefined} />
       {flash && <p className={`card mt-3 p-3 text-center font-bold ${flash.ok ? "text-[var(--ok)]" : "text-[var(--ng)]"}`}>{flash.ok ? "⭕ せいかい！" : `❌ ${tidyNestedParens(flash.explain)}`}</p>}
+      {flash && !flash.ok && <button type="button" className="btn btn-primary mt-3 w-full" onClick={() => goOn.current?.()} data-testid="quiz-go-on">わかった ▶</button>}
     </div>
   );
 }

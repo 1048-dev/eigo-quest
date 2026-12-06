@@ -11,6 +11,7 @@ import { Portrait } from "@/components/characters/CharacterArt";
 import { MonsterFigure } from "@/components/characters/MonsterArt";
 import { StandingFigure } from "@/components/characters/StandingArt";
 import { apiPost, isUnreachable } from "@/lib/api/client";
+import { playItemAudio } from "@/lib/speech/tts";
 import { OnlineRetry } from "@/components/common/OnlineRetry";
 import { loadOfflineTestStart, loadOfflineTestSubmit, prefetchOfflineTest } from "@/lib/offline/tests";
 import { recordLocalTestPass } from "@/lib/offline/localProgress";
@@ -50,6 +51,8 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
   const mode = arenaMode as ArenaMode | undefined;
 
   const start = useCallback(() => {
+    // 改善ループ 3: まえの 問題も けす（「もういちど！」の あと、あたらしい 問題が とどくまで まえの 1問めが 見えて、こたえると ずれた）
+    setSession(null);
     setResult(null); setIdx(0); setAnswers([]); setError(null); setSubmitFailed(false);
     apiPost(`/api/tests/${encodeURIComponent(assessmentId)}/start`, TestStartResponseSchema, { arenaMode, reviewAlertId }).then(async (res) => {
       // サーバーに届かない → 同じ問題をブラウザで作って、そのまま挑戦できる（範囲の ワールドの JSON を あとから 読む）
@@ -65,6 +68,9 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
 
   const preset = !!initial;
   useEffect(() => { if (!preset) start(); }, [start, preset]);
+  // けっかと、もういちどの 1問めは 上から（下の 選択肢を おした ときの 場所の ままだと「ごうかく！」が 見えない）
+  const screen = result ? "result" : session ? "play" : "wait";
+  useEffect(() => { if (screen !== "wait") window.scrollTo({ top: 0 }); }, [screen]);
 
   const submit = useCallback((next: { questionId: string; value: string; responseMs: number }[], opts: { localOnly?: boolean } = {}) => {
     if (!session) return;
@@ -165,7 +171,8 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
             <h3 className="font-black">📘 まちがえた もんだいの かいせつ</h3>
             <ul className="mt-3 space-y-3">
               {wrong.map((f) => (
-                <li key={f.questionId} className="rounded-xl bg-[var(--bg)] p-3">
+                <li key={f.questionId} className="relative rounded-xl bg-[var(--bg)] p-3 pr-16">
+                  <ListenAgain q={session.questions.find((x) => x.id === f.questionId)} answer={f.correctAnswer} />
                   <p className="font-bold">{f.verdict === "RETRY" ? "🟡 おしい！" : "❌"} {f.feedbackJa}</p>
                   {f.explanationJa && <p className="mt-1 text-sm">{tidyNestedParens(f.explanationJa)}</p>}
                   {f.correctAnswer && <p className="mt-1 text-sm">こたえ: <b>{f.correctAnswer}</b></p>}
@@ -175,6 +182,8 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
           </div>
         )}
 
+        {/* 改善ループ 3: ひらいた レッスンへ そのまま（まえは マップに もどって さがす） */}
+        {result.passed && result.unlocksLesson && <Link className="btn btn-coin block w-full text-center" href={`/lesson/${result.unlocksLesson}`} data-testid="test-next-lesson">Lesson {result.unlocksLesson} へ すすむ ▶</Link>}
         <div className="flex gap-3">
           {(!result.passed || kind === "ARENA") && <button className="btn btn-coin flex-1" onClick={start}>{kind === "ARENA" ? "もういっしゅう！" : "もういちど！"}</button>}
           <Link className="btn btn-primary flex-1 text-center" href="/map">マップへ</Link>
@@ -199,7 +208,14 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
   );
 }
 
-/** ボス戦の演出: ハルたちパーティ vs 遺跡のボス。正誤は提出後にわかるので、HPは進行度で減らす */
+/** 改善ループ 3: 解説が「もういちど きいてみよう！」と いうのに きく ボタンが なかった（よめない 子には 解説の 中身が とどかない） */
+function ListenAgain({ q, answer }: { q?: PublicQuestion; answer?: string }) {
+  const en = q?.type === "spell" ? answer : q?.audioText;
+  if (!q || !en) return null;
+  return <button type="button" className="btn absolute right-2 top-2 px-3 py-1 text-base" onClick={() => void playItemAudio(q.audioKey, en)} aria-label={`${en} を きく`}>🔊</button>;
+}
+
+/** ボス戦の演出:ハルたちパーティ vs 遺跡のボス。正誤は提出後にわかるので、HPは進行度で減らす */
 function BossHp({ total, answered }: { total: number; answered: number }) {
   return (
     <div className="rpg-wood flex items-center gap-3 p-3">
