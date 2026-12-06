@@ -5,7 +5,7 @@
 import { useEffect, useState } from "react";
 import { apiGet } from "@/lib/api/client";
 import { AnnouncementsResponseSchema, type Announcement } from "@/lib/api/contracts";
-import { offlineAnnouncements } from "@/lib/offline";
+import { offlineAnnouncements } from "@/lib/offline/announcements";
 import { useKanaMode } from "@/lib/kana/KanaMode";
 
 /** 札の 色（白い 文字との コントラスト 4.5 以上。run10 axe color-contrast。tests/a11y-contrast.test.ts） */

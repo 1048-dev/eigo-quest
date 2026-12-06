@@ -18,7 +18,7 @@ import { playItemAudio } from "@/lib/speech/tts";
 import type { AnswerLog } from "@/lib/services/progressService";
 import { Portrait } from "@/components/characters/CharacterArt";
 import { MonsterFigure } from "@/components/characters/MonsterArt";
-import { portraitSrc } from "@/lib/art/renderedArt";
+import { EmmaFace } from "@/components/lesson/EmmaFace";
 import { Flashcards, QuizRun, type Done, type QuizRunInitial } from "@/components/lesson/LessonSteps";
 
 const NextBtn = ({ onClick, label = "つぎへ ▶" }: { onClick: () => void; label?: string }) => (
@@ -26,12 +26,8 @@ const NextBtn = ({ onClick, label = "つぎへ ▶" }: { onClick: () => void; la
 );
 const say = (it: LearningItemDef) => void playItemAudio(audioKeyOf(it.id), it.text);
 
-/** エマせんせいの かお（絵が なければ 👩‍🏫） */
-export function EmmaFace({ size = 56 }: { size?: number }) {
-  const src = portraitSrc("emma");
-  // eslint-disable-next-line @next/next/no-img-element
-  return src ? <img src={src} alt="" aria-hidden width={size} height={size} className="rounded-full bg-[var(--bg)] object-cover" /> : <span aria-hidden style={{ fontSize: size * 0.7 }}>👩‍🏫</span>;
-}
+/** エマせんせいの かお（絵が なければ 👩‍🏫）。FINAL 10: 小さな ファイルに 分けた */
+export { EmmaFace };
 
 // ---------------------------------------------------------------------------
 // カード: なんの ことば かな？（さきに おと → タップで え）

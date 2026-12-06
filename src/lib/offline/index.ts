@@ -5,7 +5,6 @@
  * サーバー（APIルート）からもブラウザ（画面）からも同じものを使える。
  * 中身はすべて契約（lib/api/contracts.ts）どおりの形で、offline: true の目印が付く。
  */
-import announcementsRaw from "@content/announcements.json";
 import { ASSESSMENTS, TOTAL_LESSONS, gateTestAfterLesson, reviewQuestFor } from "@/lib/curriculum";
 import { toProgressMaps, type LocalProgress } from "./localProgress";
 import { CURRICULUM_RULES } from "@/lib/domain/config";
@@ -15,8 +14,8 @@ import { listArenas } from "@/lib/domain/arena";
 import { rollMonster } from "@/lib/domain/gacha";
 import { MONSTERS } from "@/lib/game/monsters";
 import {
-  AnnouncementsResponseSchema, DEFAULT_USER,
-  type AnnouncementsResponse, type CollectionResponse, type DashboardResponse, type GachaResponse,
+  DEFAULT_USER,
+  type CollectionResponse, type DashboardResponse, type GachaResponse,
   type MapResponse, type RankingResponse, type TreasureAlertResponse,
 } from "@/lib/api/contracts";
 
@@ -55,13 +54,8 @@ export function offlineDashboard(): DashboardResponse {
   };
 }
 
-/** おしらせ: content/announcements.json（ピン留め→新しい順） */
-export function offlineAnnouncements(): AnnouncementsResponse {
-  const parsed = AnnouncementsResponseSchema.safeParse(announcementsRaw);
-  const list = parsed.success ? parsed.data.announcements : [];
-  const sorted = [...list].sort((a, b) => Number(b.pinned) - Number(a.pinned) || b.date.localeCompare(a.date));
-  return { ...OFF, announcements: sorted };
-}
+/** おしらせ: content/announcements.json（ピン留め→新しい順）。FINAL 10: 小さな ファイルに 分けた */
+export { offlineAnnouncements } from "./announcements";
 
 export const offlineCollection = (): CollectionResponse => ({ ...OFF, owned: [], coins: 0, rareTickets: 0 });
 

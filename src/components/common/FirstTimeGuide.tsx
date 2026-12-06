@@ -6,7 +6,7 @@
  * 🔊 で エマせんせいの ことばを きける（ブラウザの こえ）。
  */
 import { useEffect, useState } from "react";
-import { EmmaFace } from "@/components/lesson/LessonGames";
+import { EmmaFace } from "@/components/lesson/EmmaFace";
 import { speak } from "@/lib/speech/tts";
 
 export const GUIDE_STORE = "eq-first-guide-v1";

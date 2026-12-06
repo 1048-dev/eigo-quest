@@ -11,7 +11,6 @@ import { PeekCharacter } from "@/components/scene/Peek";
 import { Portrait } from "@/components/characters/CharacterArt";
 import { MonsterFigure } from "@/components/characters/MonsterArt";
 import { apiDelete, apiGet, isUnreachable } from "@/lib/api/client";
-import { offlineMap } from "@/lib/offline";
 import { readLocalProgress } from "@/lib/offline/localProgress";
 import { DEFAULT_USER, MapResponseSchema, TreasureAlertResponseSchema, type MapResponse, type TreasureAlertResponse } from "@/lib/api/contracts";
 import { companionLine, OFFLINE_LINE } from "@/lib/game/companion";
@@ -28,8 +27,18 @@ const QUEST: Record<NodeType, { text: (n: number, k: KFn) => string; icon: React
   BOSS: { text: (_n, k) => k("遺跡のボスにいどむ！", "いせきの ボスに いどむ！"), icon: <MonsterFigure id="mon-006" size={52} /> },
 };
 
+/** 内蔵の マップを つくる 関数を よみこむ（電波が わるい ときは 2回まで やりなおす。だめなら null） */
+async function loadOfflineMap(): Promise<typeof import("@/lib/offline").offlineMap | null> {
+  for (let i = 0; i < 3; i++) {
+    try { return (await import("@/lib/offline")).offlineMap; }
+    catch { await new Promise((ok) => setTimeout(ok, 800 * (i + 1))); }
+  }
+  return null;
+}
+
 export default function MapPage() {
   const [data, setData] = useState<MapResponse | null>(null);
+  const [loadFailed, setLoadFailed] = useState(false);
   const [offline, setOffline] = useState(false);
   const [alert, setAlert] = useState<TreasureAlertResponse | null>(null);
   const k = useK();
@@ -37,12 +46,21 @@ export default function MapPage() {
 
   useEffect(() => {
     let alive = true;
-    apiGet("/api/map", MapResponseSchema).then((r) => {
+    // FINAL 10: 内蔵の マップ（カリキュラム・図鑑）は さいしょの JS に 入れず、API と 同時に よみはじめる
+    const offlineMod = loadOfflineMap();
+    apiGet("/api/map", MapResponseSchema).then(async (r) => {
       if (!alive) return;
       // サーバーに届かない・中身が空 → 内蔵データ（Lesson 1 から遊べるマップ）に切り替える
       const usable = r.ok && (r.data.nodes ?? []).length > 0;
       // サーバーが「おためしモード」の マップを返したときも、この ブラウザで クリアした分を のせて 作りなおす
-      const d = usable && !r.data.offline ? r.data : usable || isUnreachable(r) || (r.data.nodes ?? []).length === 0 ? offlineMap(new Date(), readLocalProgress()) : r.data;
+      const needLocal = !(usable && !r.data.offline) && (usable || isUnreachable(r) || (r.data.nodes ?? []).length === 0);
+      let d: MapResponse = r.data;
+      if (needLocal) {
+        const offlineMap = await offlineMod;
+        if (!alive) return;
+        if (offlineMap) d = offlineMap(new Date(), readLocalProgress());
+        else if (!usable) { setLoadFailed(true); return; }
+      }
       setData(d);
       setOffline(!!d.offline);
     });
@@ -53,6 +71,14 @@ export default function MapPage() {
     return () => { alive = false; };
   }, []);
 
+  if (!data && loadFailed) {
+    return (
+      <div className="p-8 text-center" role="alert">
+        <p className="rpg-title text-xl">{k("電波が とどかないみたい", "でんぱが とどかないみたい")}</p>
+        <button className="btn btn-primary mt-4" onClick={() => window.location.reload()}>{k("もういちど 読みこむ", "もういちど よみこむ")}</button>
+      </div>
+    );
+  }
   if (!data) return <p className="rpg-title p-8 text-center text-xl">ぼうけんの じゅんびちゅう…</p>;
 
   const nodes = data.nodes ?? [];
@@ -162,7 +188,7 @@ export default function MapPage() {
       </Link>
 
       <div className="overflow-hidden rounded-[24px] border-4 border-[var(--gold)] shadow-[0_6px_0_var(--gold-deep),0_14px_28px_rgba(0,0,0,.45)]">
-        <WorldMap nodes={nodes.length > 0 ? nodes : offlineMap(new Date(), readLocalProgress()).nodes} />
+        <WorldMap nodes={nodes} />
       </div>
 
       <AnnouncementsPanel />
