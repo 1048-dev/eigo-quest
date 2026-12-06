@@ -11,7 +11,7 @@ import { buildStickerIndex } from "./lib/stickerIndex";
 const OUT = path.resolve(__dirname, "..", "content", "stickers.json");
 const text = JSON.stringify(buildStickerIndex()) + "\n";
 if (process.argv.includes("--check")) {
-  const cur = (() => { try { return readFileSync(OUT, "utf8"); } catch { return ""; } })();
+  const cur = (() => { try { return readFileSync(OUT, "utf8").replace(/\r\n/g, "\n"); } catch { return ""; } })();
   if (cur !== text) { console.error("✗ content/stickers.json が ふるい（npx tsx scripts/stickers-index.ts）"); process.exit(1); }
   console.log("✓ content/stickers.json は 最新");
 } else {

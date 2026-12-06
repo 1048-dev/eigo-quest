@@ -98,7 +98,7 @@ describe("FINAL 5: あそびかたの まわしかた", () => {
 describe("FINAL 5: シール・はじめての ひとこと（かな だけ）", () => {
   it("content/stickers.json が 最新・L1〜800 ぜんぶ・L400 までは 漢字なし", () => {
     const rows = buildStickerIndex();
-    const file = readFileSync(path.resolve(__dirname, "..", "content", "stickers.json"), "utf8");
+    const file = readFileSync(path.resolve(__dirname, "..", "content", "stickers.json"), "utf8").replace(/\r\n/g, "\n");
     expect(file).toBe(JSON.stringify(rows) + "\n");
     expect(rows.length).toBe(VARIETY_LAST_LESSON);
     for (const [n, , , ja] of rows) if (n <= 400) expect(ja).not.toMatch(KANJI);

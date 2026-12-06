@@ -59,7 +59,9 @@
     "phrasebook:fix": "tsx scripts/phrasebook-fix.ts",
     "tts:generate": "tsx scripts/tts-generate.ts",
     "art:generate": "tsx scripts/art-generate.ts",
-    "roleplay:merge": "tsx scripts/roleplay-merge.ts"
+    "roleplay:merge": "tsx scripts/roleplay-merge.ts",
+    "stickers:index": "tsx scripts/stickers-index.ts",
+    "stickers:check": "tsx scripts/stickers-index.ts --check"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "latest",
