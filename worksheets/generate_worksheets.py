@@ -92,6 +92,23 @@ MINI_QUESTIONS = 15
 BOSS_QUESTIONS = 30
 # 1か月ワークブックの レッスン数（src/lib/curriculum/stages.ts の LESSONS_PER_MONTH_PACK と同じ）
 LESSONS_PER_PACK = 20
+# 「学校テストに チャレンジ」で 子どもが 書く 表現の ながさの 上限（これより ながい ものは なぞり書き）
+WRITE_MAX_CHARS = 42
+
+
+def grade_of(n: int) -> int:
+    """そのレッスンを する 子の 学年（L1〜200 = 1年 … L1001〜1200 = 6年。PLAN.md と おなじ）"""
+    return min(6, max(1, (n - 1) // 200 + 1))
+
+
+def is_kana_grade(n: int) -> bool:
+    """FINAL 4（run19 の きまり）: 1・2年（L1〜400）の 子どもの ページは かなだけ・よむ／かく かだいなし（なぞる・きく・いう）"""
+    return grade_of(n) <= 2
+
+
+def is_listen_grade(n: int) -> bool:
+    """3・4年（L401〜800）: 文字と みじかい ことばは よい。文を よむ／かく かだいは しない（なぞる・いう）"""
+    return grade_of(n) <= 4
 
 
 # ---------------------------------------------------------------------------
@@ -140,6 +157,14 @@ def load_world_names() -> dict[int, str]:
     src = (ROOT / "src" / "lib" / "game" / "worlds.ts").read_text(encoding="utf-8")
     block = src.split("WORLD_NAMES", 1)[1].split("};", 1)[0]
     return {int(k): v for k, v in re.findall(r'(\d+):\s*"([^"]+)"', block)}
+
+
+EN_SAFE = str.maketrans({"―": "—", "−": "-", "〜": "~", "～": "~"})
+
+
+def en_safe(s: str) -> str:
+    """Helvetica（WinAnsi）に ない 文字を にた 文字に（「Q ― A」の ― が ■ に なっていた。FINAL 4）"""
+    return s.translate(EN_SAFE)
 
 
 NO_LINE_START = set("、。，．）」』】！？!?)・ーっゃゅょァィゥェォッャュョ")
@@ -194,10 +219,18 @@ class Sheet:
         self.total_pages = total_pages
         # need() で自動改ページしたときに出す見出し（None なら出さない）
         self.cont_header: str | None = None
+        # FINAL 4: 小1〜2（L1〜400）の 子どもの ページは かなだけ（なまえらんの「ひづけ」など）
+        self.kana = False
 
     # --- 基本 ---
     def text(self, x, y, s, size=11, font=None, color=colors.black):
         font = font or (EN if s.isascii() else JA)
+        if font in (EN, EN_BOLD):
+            s = en_safe(s)
+            try:
+                s.encode("cp1252")
+            except UnicodeEncodeError:
+                font = JA
         self.c.setFont(font, size)
         self.c.setFillColor(color)
         self.c.drawString(x, y, s)
@@ -221,7 +254,8 @@ class Sheet:
         self.c.setFont(JA, 8)
         self.c.setFillColor(INK2)
         no = f"{self.page_no} / {self.total_pages}" if self.total_pages else f"{self.page_no}"
-        self.c.drawCentredString(PAGE_W / 2, 9 * mm, f"{self.footer_label}  —  {no}")
+        label = self.footer_label.replace("1か月", "1かげつ") if self.kana else self.footer_label
+        self.c.drawCentredString(PAGE_W / 2, 9 * mm, f"{label}  —  {no}")
 
     def wrapped(self, x, s, size=10, width=None, color=colors.black, line_h=None):
         """日本語まじりの文を幅で折り返して書き、self.y を進める。"""
@@ -245,7 +279,7 @@ class Sheet:
             self.text(MARGIN, self.y, "なまえ", 10)
             c.setStrokeColor(INK2)
             c.line(MARGIN + 14 * mm, self.y - 1.5 * mm, MARGIN + 80 * mm, self.y - 1.5 * mm)
-            self.text(MARGIN + 95 * mm, self.y, "日づけ　　　月　　　日", 10)
+            self.text(MARGIN + 95 * mm, self.y, "ひづけ　　　がつ　　　にち" if self.kana else "日づけ　　　月　　　日", 10)
             self.text(PAGE_W - MARGIN - 32 * mm, self.y, "てんすう　　　／", 10)
             self.y -= 9 * mm
 
@@ -274,7 +308,11 @@ class Sheet:
             c.line(x, yy, x + width, yy)
             c.setDash()
         if trace:
+            trace = en_safe(trace)
             size = trace_size or gap * 2.6
+            # FINAL 4: ながい 文が となりの 欄や 紙の そとに はみださない ように ちいさく する
+            while size > 6 and pdfmetrics.stringWidth(trace, EN, size) > width - 4 * mm:
+                size -= 0.5
             c.setFont(EN, size)
             c.setFillColor(colors.HexColor("#b9c0cc"))
             c.drawString(x + 2 * mm, y_top - 2 * gap + 0.3, trace)
@@ -301,7 +339,8 @@ def flashcard_page(s: Sheet, lesson: dict):
     """切り取り用フラッシュカード（2列×4段）。Session 1 は Look / Stop / Come here / Go が先頭。"""
     n = lesson["lessonNo"]
     s.new_page()
-    s.header(f"Session {n}  フラッシュカード", f"{lesson['title']} ／ 点線で切ってカードにしよう。おうちでも「Look!」「Stop!」ゲーム！", with_name=False)
+    how = "てんせんで きって カードに しよう。おうちでも「Look!」「Stop!」ゲーム！" if is_kana_grade(n) else "点線で 切って カードに しよう。おうちでも「Look!」「Stop!」ゲーム！"
+    s.header(f"Session {n}  フラッシュカード", f"{lesson['title']} ／ {how}", with_name=False)
     cards = [(t["en"], t["ja"], "うごき: " + t["action"], True) for t in lesson["tpr"]]
     cards += [(v["en"], v["ja"], "", False) for v in lesson["vocab"]]
     cols, rows = 2, 4
@@ -321,6 +360,7 @@ def flashcard_page(s: Sheet, lesson: dict):
             c.roundRect(x + 4 * mm, y + ch - 9 * mm, 22 * mm, 6 * mm, 2 * mm, fill=1, stroke=0)
             s.text(x + 6 * mm, y + ch - 7.4 * mm, "TPR めいれい", 7, JA, colors.white)
         s.picture_box(x + cw / 2 - 22 * mm, y + ch * 0.42, 44 * mm, ch * 0.42)
+        en = en_safe(en)
         size = 26 if len(en) <= 10 else 18
         while size > 10 and pdfmetrics.stringWidth(en, EN_BOLD, size) > cw - 8 * mm:
             size -= 1
@@ -367,27 +407,70 @@ def lesson_student_pages(s: Sheet, lesson: dict) -> LessonKey:
     # ---- p1: フラッシュカード ----
     flashcard_page(s, lesson)
 
-    # ---- p2: ワーク ----
+    # ---- p2: ワーク（A4 1まい）----
+    # 下書きで はかって、1まいに はいらない 回（ながい ヒント・ながい 表現）は つめた レイアウトで かく
+    level = 0
+    while level < 2:
+        scratch = Sheet(BytesIO(), "scratch")
+        work_page(scratch, lesson, items, tight=level)
+        if scratch.page_no == 1:
+            break
+        level += 1
+    return work_page(s, lesson, items, tight=level)
+
+
+def work_page(s: Sheet, lesson: dict, items: list[Item], tight: int) -> LessonKey:
+    """tight: 0 = ふつう、1 = 行を つめる、2 = なぞり書きを 3つに へらす"""
+    n = lesson["lessonNo"]
+    row = 13 * mm if tight else 15 * mm
+    expr_gap = 15.5 * mm if tight else 18 * mm
+    # FINAL 4: 学年ごとに かえる。1・2年 = かなだけ・なぞる／きいて まねする。3・4年 = 文は なぞって いう。5・6年 = 学校テストの 書きとり
+    kana = is_kana_grade(n)
+    listen = is_listen_grade(n)
+    s.kana = kana
     s.new_page()
-    s.header(f"Session {n}  {lesson['titleJa']}", f"学校: {lesson['school']['grade']}「{lesson['school']['topic']}」 ／ フォニックス: {' '.join(lesson['phonics']['focus'])}")
+    phonics_label = f"フォニックス: {' '.join(lesson['phonics']['focus'])}"
+    # school.grade（小6 など）は どの 学年の 話題を かりたか だけ。子どもの 学年では ないので 1〜4年の ページには 出さない（おうちの方用の こたえに 出す）
+    # school.topic は おうちの方用の データ（むずかしい 漢字が ある）なので 子どもの ページには 出さない。学校の 話題は こたえの ページに
+    sub = phonics_label
+    s.header(f"Session {n}  {lesson['titleJa']}", sub)
 
-    s.section("1. なぞって かこう", "灰色の文字をなぞってから、となりに自分で書こう。3本目の赤い線に文字をのせるよ。")
+    if kana:
+        if grade_of(n) == 1:
+            s.section("1. なぞって みよう", "うすい もじを なぞろう。あかい せん（3ぼんめ）に もじを のせるよ。みぎも もう いちど なぞってね。")
+        else:
+            s.section("1. なぞって かこう", "うすい もじを なぞってから、みぎにも かいて みよう。あかい せん（3ぼんめ）に もじを のせるよ。")
+    else:
+        s.section("1. なぞって 書こう", "うすい 文字を なぞってから、となりに 自分で 書こう。赤い 線（3本目）に 文字を のせるよ。")
     # A4 1枚に収まる量に絞る（TPR命令を優先 → 学校頻出の単語）
-    words = ([i for i in items if i.kind == "COMMAND"][:2] + sorted([i for i in items if i.kind == "WORD"], key=lambda x: not x.core))[:4]
+    words = ([i for i in items if i.kind == "COMMAND"][:2] + sorted([i for i in items if i.kind == "WORD"], key=lambda x: not x.core))[:3 if tight >= 2 else 4]
     half = (PAGE_W - 2 * MARGIN - 6 * mm) / 2
+    label_w = 21 * mm
     for w in words:
-        s.need(15 * mm)
-        s.text(MARGIN, s.y - 6 * mm, w.ja, 8.5, JA, INK2)
-        s.four_lines(MARGIN + 22 * mm, s.y, half - 22 * mm, trace=w.text)
-        s.four_lines(MARGIN + half + 6 * mm, s.y, half)
-        s.y -= 15 * mm
+        s.need(row)
+        # 日本語の ラベルは 4線に かさならない ように 2行まで（はいらなければ …）
+        lab = wrap_text(w.ja, JA, 7.5, label_w)
+        if len(lab) > 2:
+            lab = [lab[0], fit_text("".join(lab[1:]), JA, 7.5, label_w)]
+        for k, line in enumerate(lab):
+            s.text(MARGIN, s.y - (4.5 + 3.4 * k) * mm, line, 7.5, JA, INK2)
+        s.four_lines(MARGIN + label_w + 1 * mm, s.y, half - label_w - 1 * mm, trace=w.text)
+        # 1年生は みぎも なぞる。2年生 から 自分で 書く（どちらも おなじ 大きさの 文字）
+        s.four_lines(MARGIN + half + 6 * mm, s.y, half, trace=w.text if grade_of(n) == 1 else None)
+        s.y -= row
 
-    s.section("2. フォニックス：さいしょの音に ○ をつけよう", "おうちの人が単語を読みます（こたえのページ参照）。" + lesson["phonics"]["tipJa"])
+    if kana:
+        s.section("2. フォニックス：さいしょの おとに ○ を つけよう", "おうちの ひとが ことばを よむよ（こたえの ページ）。" + lesson["phonics"]["tipJa"])
+    elif listen:
+        s.section("2. フォニックス：さいしょの 音に ○ を つけよう", "おうちの人が ことばを 読みます（こたえの ページ）。" + lesson["phonics"]["tipJa"])
+    else:
+        s.section("2. フォニックス：さいしょの 音に ○ を つけよう", "おうちの人が 単語を 読みます（こたえの ページ）。" + lesson["phonics"]["tipJa"])
     rng = random.Random(n)
     pool = list("satpinmdgockeurhbfl")
     phon = first_sound_words(lesson["phonics"]["words"])[:3]
     if not phon:
-        s.text(MARGIN + 4 * mm, s.y, "（この回は 数や 文の 読みかたの 回。アプリの フォニックスで れんしゅうしよう）", 9, JA, INK2)
+        msg = "（この かいは かずや ぶんの よみかたの かい。アプリの フォニックスで れんしゅう しよう）" if kana else "（この回は 数や 文の 読みかたの 回。アプリの フォニックスで れんしゅうしよう）"
+        s.text(MARGIN + 4 * mm, s.y, msg, 9, JA, INK2)
         s.y -= 8 * mm
     for i, w in enumerate(phon):
         s.need(11 * mm)
@@ -399,19 +482,49 @@ def lesson_student_pages(s: Sheet, lesson: dict) -> LessonKey:
         s.picture_box(x + 10 * mm, s.y - 3 * mm, 24 * mm, 10 * mm, "おとを きこう")
         for k, o in enumerate(opts):
             s.text(x + 45 * mm + k * 22 * mm, s.y, o, 20, EN_BOLD)
-        s.y -= 12 * mm
+        s.y -= 11 * mm if tight else 12 * mm
 
-    s.section("3. がっこうの テストに チャレンジ", "日本語に合う英語を書こう。文のはじめは大文字、さいごは「.」か「?」。")
-    exprs = sorted([i for i in items if i.kind == "EXPRESSION"], key=lambda x: not x.core)[:2]
-    for i, e in enumerate(exprs):
-        s.need(20 * mm)
-        s.text(MARGIN + 4 * mm, s.y, f"({i + 1}) {e.ja}", 10.5, JA)
-        s.text(PAGE_W - MARGIN - 40 * mm, s.y, f"ヒント: {e.text.split()[0][0]} で はじまるよ", 8, JA, INK2)
-        s.four_lines(MARGIN + 4 * mm, s.y - 3 * mm, PAGE_W - 2 * MARGIN - 8 * mm)
-        s.y -= 18 * mm
+    # 書きとりは みじかい 表現を えらぶ（ながい 会話の 2文は 4線に 入らない・子どもが 書く 量では ない）
+    all_exprs = sorted([i for i in items if i.kind == "EXPRESSION"], key=lambda x: not x.core)
+    short = [e for e in all_exprs if len(e.text) <= WRITE_MAX_CHARS]
+    exprs = (short + [e for e in all_exprs if e not in short])[:2]
+    line_w = PAGE_W - 2 * MARGIN - 8 * mm
+    if listen:
+        # 1〜4年: 文は 書かせない。おうちの人が 読む → まねして いう → うすい 文字を なぞる
+        if kana:
+            s.section("3. きいて まねしよう・なぞろう", "おうちの ひとが えいごを よむよ（こたえの ページ）。まねして いってから、うすい もじを なぞろう。")
+        else:
+            s.section("3. 言って みよう・なぞろう", "おうちの人に 読んで もらって、まねして 言おう。それから うすい 文字を なぞろう。")
+        for i, e in enumerate(exprs):
+            s.need(22 * mm)
+            for line in wrap_text(f"({i + 1}) {e.ja}", JA, 10.5, line_w)[:2]:
+                s.text(MARGIN + 4 * mm, s.y, line, 10.5, JA)
+                s.y -= 5 * mm
+            s.four_lines(MARGIN + 4 * mm, s.y, line_w, trace=e.text)
+            s.y -= expr_gap
+    else:
+        s.section("3. がっこうの テストに チャレンジ", "日本語に 合う 英語を 書こう。文の はじめは 大文字、さいごは「.」か「?」。")
+        hint_w = 42 * mm
+        for i, e in enumerate(exprs):
+            s.need(22 * mm)
+            hint = f"ヒント: {e.text.split()[0][0]} で はじまるよ"
+            long_expr = len(e.text) > WRITE_MAX_CHARS
+            q = wrap_text(f"({i + 1}) {e.ja}", JA, 10.5, line_w - hint_w)
+            if len(q) > 2:
+                q = [q[0], fit_text("".join(q[1:]), JA, 10.5, line_w - hint_w)]
+            s.text(PAGE_W - MARGIN - hint_w + 2 * mm, s.y, "うすい 文字を なぞろう" if long_expr else hint, 8, JA, INK2)
+            for line in q:
+                s.text(MARGIN + 4 * mm, s.y, line, 10.5, JA)
+                s.y -= 5 * mm
+            # ながすぎる 表現（会話の 2文 など）は なぞり書きに する
+            s.four_lines(MARGIN + 4 * mm, s.y, line_w, trace=e.text if long_expr else None)
+            s.y -= expr_gap
 
     s.need(42 * mm)  # 見出しと絵カードを同じページに
-    s.section("4. リスニング（おうちの人が よみあげます）", "よまれた ことばの ばんごうを □ に かこう。よみあげ文は さいごのページにあります。")
+    if kana:
+        s.section("4. リスニング（おうちの ひとが よみあげます）", "よまれた じゅんに、□ に 1・2・3・4 と かこう。")
+    else:
+        s.section("4. リスニング（おうちの人が よみあげます）", "読まれた じゅんに、□ に 1・2・3・4 と 書こう（読む 文は こたえの ページ）。")
     s.need(18 * mm)
     choices = [i for i in items if i.kind == "WORD"][:4]
     bw = (PAGE_W - 2 * MARGIN) / max(1, len(choices))
@@ -442,7 +555,8 @@ def lesson_answer_block(s: Sheet, lesson: dict, key: LessonKey, compact: bool):
         s.text(MARGIN + 3 * mm, s.y, f"Session {n}  {lesson['titleJa']}", 11, JA, ACCENT)
         s.y -= 9 * mm
         s.need(lh * 3)
-        s.text(x, s.y, "こたえ", size, JA, INK2)
+        listen = is_listen_grade(n)
+        s.text(x, s.y, "こたえ（3. は ゆっくり 読んで、まねして 言わせてから なぞらせます）" if listen else "こたえ", size, JA, INK2)
         s.y -= lh
         ans = [f"2-({i + 1}) {w} → {w[0].lower()}" for i, w in enumerate(phon)]
         ans += [f"3-({i + 1}) {e.text}" for i, e in enumerate(exprs)]
@@ -455,7 +569,8 @@ def lesson_answer_block(s: Sheet, lesson: dict, key: LessonKey, compact: bool):
         s.need(lh * 2)
         s.text(x, s.y, "テストの ねらいめ", size, JA, INK2)
         s.y -= lh
-        s.wrapped(x + 4 * mm, " ／ ".join(lesson["school"]["testPoints"]), size, line_h=lh)
+        school = f"（学校の {lesson['school']['grade']}「{lesson['school']['topic']}」の 話題） "
+        s.wrapped(x + 4 * mm, school + " ／ ".join(lesson["school"]["testPoints"]), size, line_h=lh)
         s.need(lh * 2)
         s.text(x, s.y, "TPR あそび", size, JA, INK2)
         s.y -= lh
@@ -490,26 +605,45 @@ def lesson_answer_block(s: Sheet, lesson: dict, key: LessonKey, compact: bool):
 # ---------------------------------------------------------------------------
 # まとめテスト / ボス戦テスト
 # ---------------------------------------------------------------------------
-def test_label(kind: str) -> str:
-    return "まとめテスト" if kind == "mini" else "ボス戦 総まとめテスト"
+def test_label(kind: str, end: int = 1200) -> str:
+    """テストの なまえ。1〜4年の 子の ページは むずかしい 漢字（戦・総）を つかわない"""
+    if kind == "mini":
+        return "まとめテスト"
+    if is_listen_grade(end):
+        return "ボスせん まとめテスト"
+    return "ボス戦 まとめテスト" if grade_of(end) == 5 else "ボス戦 総まとめテスト"
 
 
 def test_worksheet(kind: str, start: int, end: int, lessons: list[dict], out: Path):
-    s = Sheet(out, f"Eigo Quest {test_label(kind)} {start}-{end}")
+    s = Sheet(out, f"Eigo Quest {test_label(kind, end)} {start}-{end}")
     answers = test_question_pages(s, kind, start, end, lessons)
-    s.new_page()
+    s.new_page()  # まえの ページの フッターは 子ども用（かな）の まま
+    s.kana = False
     test_answer_block(s, kind, start, end, answers, compact=False)
     s.save()
 
 
 def test_question_pages(s: Sheet, kind: str, start: int, end: int, lessons: list[dict]) -> list[str]:
-    """問題ページを書き、こたえの行リストを返す。"""
+    """問題ページを書き、こたえの行リストを返す。"§" で はじまる 行は おうちの人が 読みあげる 選択肢（こたえページで 1行ずつ）。
+    FINAL 4: テストを する 子の 学年（end の レッスン）で かえる。
+      1・2年: かなだけ。A は きいて むすぶ・B は なぞる・C は おうちの人が ア・イ・ウ を 読む（英文は 紙に 出さない）
+      3・4年: A・B は 文字と 単語（よい）・C は 英文を 出すが おうちの人が 読んで あげる
+      5・6年: これまでどおり（書きとり・英文を えらぶ）"""
     pool = [it for l in lessons if start <= l["lessonNo"] <= end for it in items_of(l)]
     total = MINI_QUESTIONS if kind == "mini" else BOSS_QUESTIONS
     rng = random.Random(f"{kind}-{start}-{end}")
-    label = test_label(kind)
+    kana = is_kana_grade(end)
+    listen = is_listen_grade(end)
+    s.kana = kana
+    label = test_label(kind, end)
     s.new_page()
-    s.header(f"{label}  Lesson {start}〜{end}", "アプリのテストと同じ範囲・同じルールで出題。ごうかくライン 80%（ボスは75%）")
+    if kana:
+        sub = "アプリの テストと おなじ はんい・おなじ ルール。ごうかくライン 80%（ボスは 75%）"
+    elif listen:
+        sub = "アプリの テストと 同じ はんいの もんだい。ごうかくライン 80%（ボスは 75%）"
+    else:
+        sub = "アプリのテストと同じ はんい・同じルールで出題。ごうかくライン 80%（ボスは75%）"
+    s.header(f"{label}  Lesson {start}〜{end}", sub)
 
     words = [i for i in pool if i.kind == "WORD"]
     exprs = [i for i in pool if i.kind == "EXPRESSION" and i.core]
@@ -524,51 +658,88 @@ def test_question_pages(s: Sheet, kind: str, start: int, end: int, lessons: list
     answers: list[str] = []
     q = 0
 
-    # A. 単語と意味を線でむすぶ
-    s.section("A. 英語と日本語を 線で むすぼう")
+    # A. 単語と意味を線でむすぶ（1・2年は おうちの人が 英語を 読む → 日本語と むすぶ）
+    if kana:
+        s.section("A. きいて、あう ものを せんで むすぼう", "おうちの ひとが えいごを よむよ（こたえの ページ）。")
+    elif listen:
+        s.section("A. えいごと 日本語を 線で むすぼう")
+    else:
+        s.section("A. 英語と日本語を 線で むすぼう")
     sel = rng.sample(words, n_match)
     right = sel[:]
     rng.shuffle(right)
     for i, w in enumerate(sel):
         s.need(9 * mm)
         q += 1
-        s.text(MARGIN + 8 * mm, s.y, f"{q}. {w.text}", 12, EN)
+        if kana:
+            s.text(MARGIN + 8 * mm, s.y, f"{q}.", 12, EN)
+            s.picture_box(MARGIN + 16 * mm, s.y - 2.5 * mm, 30 * mm, 7 * mm, "おとを きこう")
+        else:
+            s.text(MARGIN + 8 * mm, s.y, fit_text(f"{q}. {w.text}", EN, 12, 48 * mm), 12, EN)
         s.c.circle(MARGIN + 60 * mm, s.y + 1.2 * mm, 1.2 * mm, fill=1)
         s.c.circle(MARGIN + 110 * mm, s.y + 1.2 * mm, 1.2 * mm, fill=1)
-        s.text(MARGIN + 115 * mm, s.y, f"{chr(65 + i)}. {right[i].ja}", 11, JA)
+        s.text(MARGIN + 115 * mm, s.y, fit_text(f"{chr(65 + i)}. {right[i].ja}", JA, 11, PAGE_W - 2 * MARGIN - 115 * mm), 11, JA)
         answers.append(f"{q}. {w.text} — {chr(65 + right.index(w))}（{w.ja}）")
         s.y -= 9 * mm
 
-    # B. スペル（4線）
-    s.section("B. 日本語を 英語で かこう（つづりに 気をつけて）")
+    # B. スペル（4線）。1・2年は うすい 文字を なぞる（つづりを 思いだして 書く かだいに しない）
+    if kana:
+        s.section("B. うすい もじを なぞろう", "あかい せん（3ぼんめ）に もじを のせるよ。")
+    elif listen:
+        s.section("B. 日本語に あう えいごを 書こう", "ヒントの 文字から はじめよう。")
+    else:
+        s.section("B. 日本語を 英語で かこう（つづりに 気をつけて）")
     for w in rng.sample([w for w in words if w.core], n_spell):
         s.need(15 * mm)
         q += 1
-        s.text(MARGIN + 4 * mm, s.y - 6 * mm, f"{q}. {w.ja}", 10.5, JA)
-        s.four_lines(MARGIN + 45 * mm, s.y, 80 * mm)
+        s.text(MARGIN + 4 * mm, s.y - 6 * mm, fit_text(f"{q}. {w.ja}", JA, 10.5, 40 * mm), 10.5, JA)
+        s.four_lines(MARGIN + 45 * mm, s.y, 80 * mm, trace=w.text if kana else None)
+        if listen and not kana:
+            s.text(MARGIN + 129 * mm, s.y - 6 * mm, f"ヒント: {w.text[0]}", 9, JA, INK2)
         answers.append(f"{q}. {w.text}")
         s.y -= 15 * mm
 
     # C. 学校テスト形式（記号選択）
-    s.section("C. 日本語に あう 英文を えらんで ○ をつけよう")
+    if kana:
+        s.section("C. おうちの ひとが ア・イ・ウ を よむよ。あう ものに ○ を つけよう", "（おうちの かたへ: よむ えいぶんは こたえの ページに あります）")
+    elif listen:
+        s.section("C. 日本語に あう えいごを えらんで ○ を つけよう", "おうちの人に 読んで もらっても いいよ。")
+    else:
+        s.section("C. 日本語に あう 英文を えらんで ○ をつけよう")
     for e in rng.sample(exprs, n_expr):
         s.need(22 * mm)
         q += 1
         others = [x for x in pool if x.kind == "EXPRESSION" and x.text != e.text]
         opts = [e] + rng.sample(others, min(2, len(others)))
         rng.shuffle(opts)
-        s.text(MARGIN + 4 * mm, s.y, f"{q}. {e.ja}", 10.5, JA)
+        s.text(MARGIN + 4 * mm, s.y, fit_text(f"{q}. {e.ja}", JA, 10.5, PAGE_W - 2 * MARGIN - 8 * mm), 10.5, JA)
         s.y -= 6 * mm
-        for k, o in enumerate(opts):
-            s.text(MARGIN + 12 * mm, s.y, "アイウ"[k], 11, JA)
-            s.text(MARGIN + 20 * mm, s.y, o.text, 11, EN)
-            s.y -= 5.5 * mm
+        if kana:
+            s.y -= 2.5 * mm
+            for k in range(len(opts)):
+                x = MARGIN + 16 * mm + k * 30 * mm
+                s.c.setStrokeColor(INK2)
+                s.c.circle(x + 2 * mm, s.y + 1.4 * mm, 4.5 * mm)
+                s.text(x, s.y, "アイウ"[k], 12, JA)
+            s.y -= 8 * mm
+        else:
+            for k, o in enumerate(opts):
+                s.text(MARGIN + 12 * mm, s.y, "アイウ"[k], 11, JA)
+                s.text(MARGIN + 20 * mm, s.y, fit_text(o.text, EN, 11, PAGE_W - 2 * MARGIN - 22 * mm), 11, EN)
+                s.y -= 5.5 * mm
         answers.append(f"{q}. {'アイウ'[opts.index(e)]}  {e.text}")
+        if listen:
+            answers.append("§" + f"{q}. よみあげ: " + " ／ ".join(f"{'アイウ'[k]} {o.text}" for k, o in enumerate(opts)))
         s.y -= 2 * mm
 
     # D. フォニックス
     if n_phon:
-        s.section("D. 単語の さいしょの 文字を かこう（おうちの人が読みます）")
+        if kana:
+            s.section("D. さいしょの もじを かこう（おうちの ひとが よむよ）")
+        elif listen:
+            s.section("D. ことばの さいしょの 文字を 書こう（おうちの人が 読みます）")
+        else:
+            s.section("D. 単語の さいしょの 文字を かこう（おうちの人が読みます）")
     for p in rng.sample(phon, n_phon):
         s.need(12 * mm)
         q += 1
@@ -580,7 +751,12 @@ def test_question_pages(s: Sheet, kind: str, start: int, end: int, lessons: list
 
     # E. TPR リスニング
     if n_cmd:
-        s.section("E. めいれいを 聞いて、あう 日本語の 記号を かこう（おうちの人が読みます）")
+        if kana:
+            s.section("E. めいれいを きいて、あう ものの きごうを かこう（おうちの ひとが よむよ）")
+        elif listen:
+            s.section("E. めいれいを 聞いて、あう 日本語の きごうを 書こう（おうちの人が 読みます）")
+        else:
+            s.section("E. めいれいを 聞いて、あう 日本語の 記号を かこう（おうちの人が読みます）")
         for cmd in rng.sample(cmds, n_cmd):
             s.need(9 * mm)
             q += 1
@@ -588,7 +764,9 @@ def test_question_pages(s: Sheet, kind: str, start: int, end: int, lessons: list
             answers.append(f"{q}. “{cmd.text}” → {cmd.ja}")
             s.y -= 8 * mm
         s.need(10 * mm)
-        s.text(MARGIN + 4 * mm, s.y, "えらぶ日本語は解答ページの「よみあげ」を参考に、おうちの人が3択で提示してください。", 8.5, JA, INK2)
+        note = ("（おうちの かたへ: こたえの ページの「よみあげ」を みて、にほんごを 3つ いって えらばせて ください）" if kana
+                else "（おうちの方へ: えらぶ 日本語は こたえの ページの「よみあげ」を 見て、3つ 言って えらばせて ください）")
+        s.text(MARGIN + 4 * mm, s.y, note, 8.5, JA, INK2)
         s.y -= 8 * mm
 
     return answers
@@ -596,7 +774,9 @@ def test_question_pages(s: Sheet, kind: str, start: int, end: int, lessons: list
 
 def test_answer_block(s: Sheet, kind: str, start: int, end: int, answers: list[str], compact: bool):
     """テストのこたえ（2列）。compact=False は見出し帯つきで新しいページの先頭に書く。"""
-    label = test_label(kind)
+    label = test_label(kind, end)
+    reads = [a[1:] for a in answers if a.startswith("§")]
+    answers = [a for a in answers if not a.startswith("§")]
     q = len(answers)
     passing = int(q * (0.8 if kind == "mini" else 0.75) + 0.999)
     rows = (q + 1) // 2
@@ -617,7 +797,15 @@ def test_answer_block(s: Sheet, kind: str, start: int, end: int, answers: list[s
         row = i if col == 0 else i - rows
         a = fit_text(a, JA, 9.5, col_w - 3 * mm)
         s.text(MARGIN + col * col_w, y0 - row * row_h, a, 9.5, JA if not a.isascii() else EN)
-    s.y = y0 - rows * row_h - 4 * mm
+    s.y = y0 - rows * row_h - 2 * mm
+    if reads:
+        # C の 選択肢（1〜4年: おうちの人が ア・イ・ウ を 読みあげる）は 1問 1行で 省略しない
+        s.need(row_h * 2)
+        s.text(MARGIN, s.y, "C の よみあげ（ア・イ・ウ を ゆっくり 読んでください）", 9, JA, INK2)
+        s.y -= row_h
+        for r in reads:
+            s.wrapped(MARGIN + 3 * mm, r, 9, line_h=row_h - 1 * mm)
+    s.y -= 2 * mm
 
 
 # ---------------------------------------------------------------------------
@@ -702,8 +890,13 @@ def bundle_cover(s: Sheet, pack: int, names: dict[int, str], wl: list[dict], lay
     for i, t in enumerate([
         "アプリで その日の レッスンを する（約25分。紙だけの日が あっても OK）。",
         "フラッシュカードを 切って、TPR あそび（おうちの人が「Look!」→ 子どもが うごく）。",
-        "ワークの ページ: なぞり書き → フォニックス → 学校テスト → リスニング。"
-        "フォニックスと リスニングは、おうちの人が こたえページの「よみあげ文」を ゆっくり2回 読みます。",
+        ("ワークの ページ: なぞり書き → フォニックス → きいて まねする（なぞる）→ リスニング。"
+         "フォニックス・まねする 文・リスニングは、おうちの人が こたえページの「よみあげ文」を ゆっくり2回 読みます。"
+         + ("1・2年生の ページは ひらがな・カタカナだけで、英語を 自分で 読んだり 書いたり する もんだいは ありません（なぞる・きく・いう）。" if is_kana_grade(b)
+            else "3・4年生の ページでは 英語の 文を 書かせず、なぞって 言う 形に しています。")
+         if is_listen_grade(b) else
+         "ワークの ページ: なぞり書き → フォニックス → 学校テスト → リスニング。"
+         "フォニックスと リスニングは、おうちの人が こたえページの「よみあげ文」を ゆっくり2回 読みます。"),
         "こたえ合わせを して、できたら ○ や シールを。まちがいは 責めずに もういちど いっしょに。",
         "5回ごとの まとめテスト（ごうかく 80%）、ワールドの さいご（30の倍数の回）の ボス戦テスト（ごうかく 75%）は アプリの テストと 同じ範囲です。",
     ]):
@@ -788,7 +981,8 @@ def bundle_worksheet(pack: int, names: dict[int, str], lessons: list[dict], out:
                 test_answers[n] = test_question_pages(s, gate[0], gate[1], gate[2], lessons)
                 test_pages[n] = (first, s.page_no)
         # ---- こたえ（おうちの方用）----
-        s.new_page()
+        s.new_page()  # まえの ページの フッターは 子ども用（かな）の まま
+        s.kana = False
         answers_from = s.page_no
         s.cont_header = f"こたえ・よみあげ文（No.{pack} つづき）"
         s.header(f"こたえ・よみあげ文（No.{pack}・Lesson {wl[0]['lessonNo']}〜{wl[-1]['lessonNo']}）",
