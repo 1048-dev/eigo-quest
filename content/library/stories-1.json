@@ -351,7 +351,7 @@
       "questions": [
         { "q": "Where is Kiko?", "qJa": "キコは どこに いる？", "choices": ["in the forest", "at school", "at the sea"], "answer": 0 },
         { "q": "What can the animal do?", "qJa": "その どうぶつは なにが できる？", "choices": ["It can swim.", "It can fly.", "It can cook."], "answer": 1 },
-        { "q": "Who is it?", "qJa": "その どうぶつは なに？", "choices": ["a cat", "a dog", "an owl"], "answer": 2 }
+        { "q": "What is it?", "qJa": "その どうぶつは なに？", "choices": ["a cat", "a dog", "an owl"], "answer": 2 }
       ]
     },
     {
@@ -489,8 +489,8 @@
         { "en": "\"The station is on your right.\"", "ja": "「えきは みぎがわに あるよ。」" },
         { "en": "\"Thank you very much!\"", "ja": "「どうも ありがとう！」" },
         { "en": "But the traveler turns right at the bakery.", "ja": "でも りょこうしゃは パンやさんで みぎに まがって しまいました。" },
-        { "en": "\"Wait! Left, not right!\" Kiko runs after him.", "ja": "「まって！ みぎじゃなくて ひだり！」 キコが おいかけます。" },
-        { "en": "They walk to the station together. \"You're very kind.\"", "ja": "ふたりは いっしょに えきまで あるきます。「きみは とても やさしいね。」" }
+        { "en": "\"Wait! Left, not right!\" Kiko calls out.", "ja": "「まって！ みぎじゃなくて ひだり！」 キコが こえを かけます。" },
+        { "en": "The traveler turns left and waves. \"You're very kind.\"", "ja": "りょこうしゃは ひだりに まがって てを ふります。「きみは とても やさしいね。」" }
       ],
       "words": [
         { "en": "traveler", "ja": "りょこうしゃ" },
@@ -500,7 +500,7 @@
       "questions": [
         { "q": "Where does the traveler want to go?", "qJa": "りょこうしゃは どこへ いきたい？", "choices": ["the bakery", "the park", "the station"], "answer": 2 },
         { "q": "Where should he turn left?", "qJa": "どこで ひだりに まがる？", "choices": ["at the bakery", "at the school", "at the station"], "answer": 0 },
-        { "q": "What does Kiko do at the end?", "qJa": "さいごに キコは なにを した？", "choices": ["She goes home.", "She walks with him.", "She buys bread."], "answer": 1 }
+        { "q": "What does Kiko do at the end?", "qJa": "さいごに キコは なにを した？", "choices": ["She goes home.", "She calls out to him.", "She buys bread."], "answer": 1 }
       ]
     },
     {
@@ -523,7 +523,7 @@
         { "en": "\"How was your summer?\"", "ja": "「あなたの なつは どうだった？」" }
       ],
       "words": [
-        { "en": "went", "ja": "いった（go の かこ）" },
+        { "en": "went", "ja": "いった（go の むかしの かたち）" },
         { "en": "crab", "ja": "かに" },
         { "en": "fireworks", "ja": "はなび" }
       ],

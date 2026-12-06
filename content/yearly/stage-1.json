@@ -95,14 +95,14 @@
     {
       "id": "y1-r02", "skill": "reading", "format": "vocab",
       "prompt": "( ) have long noses. They are big and gray.",
-      "promptJa": "どうぶつを えらぼう",
+      "promptJa": "どの どうぶつの こと かな？",
       "choices": ["Elephants", "Rabbits", "Frogs"],
       "answer": 0
     },
     {
       "id": "y1-r03", "skill": "reading", "format": "vocab",
       "prompt": "There are seven days in a ( ).",
-      "promptJa": "なのか で ひとつ",
+      "promptJa": "7にちで ひとつに なる もの",
       "choices": ["month", "week", "year"],
       "answer": 1
     },
@@ -188,7 +188,7 @@
   },
   "writing": {
     "kind": "words",
-    "promptEn": "Look at the picture. Write the word.",
+    "promptEn": "Look at the picture. Choose the word.",
     "promptJa": "えを みて、あう えいごの ことばを えらぼう。",
     "items": [
       { "emoji": "🐱", "answer": "cat", "hintJa": "どうぶつ（3もじ）" },

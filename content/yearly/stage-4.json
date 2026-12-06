@@ -21,7 +21,7 @@
         { "speaker": "A", "en": "Excuse me, I think I left my bag on the train. It's a small green backpack." },
         { "speaker": "B", "en": "I see. Do you remember which car you were in?" }
       ],
-      "choices": ["I think it was the third car from the front.", "I bought it at a shop near the station.", "No, I usually ride my bike.", "Yes, I'll take the next one."],
+      "choices": ["I think it was the third car from the front.", "I bought it at a store near the station.", "No, I usually ride my bike.", "Yes, I'll take the next one."],
       "answer": 0
     },
     {
@@ -36,10 +36,10 @@
     {
       "id": "y4-l04", "skill": "listening", "format": "response",
       "audio": [
-        { "speaker": "A", "en": "Our team lost the final match by just one point." },
+        { "speaker": "A", "en": "Our team lost the final game by just one point." },
         { "speaker": "B", "en": "Oh, that's too bad. You must be disappointed." }
       ],
-      "choices": ["Yes, we won the trophy.", "A little, but we learned a lot from it.", "No, the match starts at three.", "I'll be there in five minutes."],
+      "choices": ["Yes, we won the trophy.", "A little, but we learned a lot from it.", "No, the game starts at three.", "I'll be there in five minutes."],
       "answer": 1
     },
     {
@@ -229,7 +229,7 @@
         "Apples, strawberries, and pumpkins are some of the foods that need bees.",
         "Scientists say that about one third of the food we eat depends on insects like bees.",
         "However, the number of bees has been going down in many parts of the world.",
-        "One reason is that there are fewer wild flowers in cities and on farms.",
+        "One reason is that there are fewer wildflowers in cities and on farms.",
         "Some chemicals that people use to kill pests can also hurt bees.",
         "To help bees, some towns have started planting flowers along roads and in parks.",
         "Even a few flower pots on a balcony can give bees a place to eat.",
@@ -316,7 +316,7 @@
     {
       "id": "y4-r11", "skill": "reading", "format": "text", "passageId": "y4-p1",
       "prompt": "What is one reason the number of bees is going down?",
-      "choices": ["There are fewer wild flowers.", "Bees are drinking too much nectar.", "Cities have too many parks.", "Farmers are growing more pumpkins."],
+      "choices": ["There are fewer wildflowers.", "Bees are drinking too much nectar.", "Cities have too many parks.", "Farmers are growing more pumpkins."],
       "answer": 0
     },
     {

@@ -20,7 +20,7 @@
         { "en": "Everyone is quiet. Nobody has thought about that.", "ja": "みんな だまります。だれも その ことを かんがえて いませんでした。" },
         { "en": "Birimo says, \"I agree with Kiko. That's an important question.\"", "ja": "ビリモ「キコに さんせい。それは だいじな しつもんだね。」" },
         { "en": "Ms. Emma smiles. \"Good thinking. A good opinion always has a reason.\"", "ja": "エマ先生は にっこり。「よく かんがえたわね。いい いけんには かならず りゆうが あるのよ。」" },
-        { "en": "In the end, they choose fish, because the school guard can feed them during vacations.", "ja": "けっきょく さかなに きめました。やすみの あいだは けいびいんさんが えさを あげて くれるからです。" },
+        { "en": "In the end, they choose fish, because the school custodian can feed them during vacations.", "ja": "けっきょく さかなに きめました。やすみの あいだは ようむいんさんが えさを あげて くれるからです。" },
         { "en": "Haru isn't sad. \"Can we name the biggest fish Hammy?\"", "ja": "ハルは がっかり していません。「いちばん おおきい さかなを ハミーって よんでも いい？」" },
         { "en": "Everyone laughs. \"That's a great idea!\"", "ja": "みんな わらいます。「それは いい かんがえ！」" }
       ],
@@ -115,11 +115,11 @@
       "titleJa": "どうやって うごくの？",
       "lines": [
         { "en": "The friends are visiting the Future City for the first time.", "ja": "ともだちは はじめて みらいの まちに きています。" },
-        { "en": "A quiet tram is gliding along the street. It has no driver.", "ja": "しずかな トラムが みちを すべるように はしっています。うんてんしゅは いません。" },
+        { "en": "A quiet streetcar is gliding along the street. It has no driver.", "ja": "しずかな トラムが みちを すべるように はしっています。うんてんしゅは いません。" },
         { "en": "\"How does it work?\" asks Haru. \"Who drives it?\"", "ja": "「どうやって うごくの？ だれが うんてんしてるの？」と ハル。" },
         { "en": "A guide explains, \"Solar panels on the roof collect sunlight.\"", "ja": "ガイドさんが せつめいします。「やねの ソーラーパネルが おひさまの ひかりを あつめます。」" },
         { "en": "\"The sunlight is changed into electricity, and the electricity turns the wheels.\"", "ja": "「ひかりは でんきに かえられて、その でんきが しゃりんを まわすんです。」" },
-        { "en": "\"Cameras and sensors watch the road, so the tram stops when someone crosses.\"", "ja": "「カメラと センサーが みちを みているので、だれかが わたると トラムは とまります。」" },
+        { "en": "\"Cameras and sensors watch the road, so the streetcar stops when someone crosses.\"", "ja": "「カメラと センサーが みちを みているので、だれかが わたると トラムは とまります。」" },
         { "en": "Kiko asks, \"What happens on a rainy day?\"", "ja": "キコ「あめの ひは どうなるの？」" },
         { "en": "\"Good question! On sunny days, extra electricity is saved in a big battery.\"", "ja": "「いい しつもん！ はれの ひに あまった でんきは おおきな でんちに ためて おくんです。」" },
         { "en": "Birimo presses his nose against the window. \"It's so quiet! It doesn't even go vroom.\"", "ja": "ビリモは まどに はなを くっつけます。「すごく しずか！ ブーンとも いわない。」" },
@@ -134,7 +134,7 @@
       ],
       "questions": [
         { "q": "What collects sunlight?", "qJa": "おひさまの ひかりを あつめるのは なに？", "choices": ["solar panels on the roof", "the wheels", "the driver"], "answer": 0 },
-        { "q": "Why does the tram stop when someone crosses?", "qJa": "だれかが わたると、どうして トラムは とまるの？", "choices": ["The driver sees them.", "It is out of electricity.", "Sensors watch the road."], "answer": 2 },
+        { "q": "Why does the streetcar stop when someone crosses?", "qJa": "だれかが わたると、どうして トラムは とまるの？", "choices": ["The driver sees them.", "It is out of electricity.", "Sensors watch the road."], "answer": 2 },
         { "q": "What happens to extra electricity?", "qJa": "あまった でんきは どうなる？", "choices": ["It is thrown away.", "It is saved in a battery.", "It goes to the sea."], "answer": 1 }
       ]
     },
@@ -149,7 +149,7 @@
       "titleJa": "「わからない」と いえる おてつだい",
       "lines": [
         { "en": "In the Future City library, there is an AI helper called Pip.", "ja": "みらいの まちの としょかんには、ピップという AIの おてつだいが います。" },
-        { "en": "Pip can find books, answer questions, and speak ten languages.", "ja": "ピップは ほんを さがしたり、しつもんに こたえたり、10この ことばを はなしたり できます。" },
+        { "en": "Pip can find books, answer questions, and speak ten languages.", "ja": "ピップは ほんを さがしたり、しつもんに こたえたり、10か国の ことばを はなしたり できます。" },
         { "en": "Riko asks, \"Pip, which bird can fly the fastest?\" Pip answers right away.", "ja": "リコ「ピップ、いちばん はやく とべる とりは？」 ピップは すぐに こたえます。" },
         { "en": "Birimo asks, \"Pip, can you do my homework for me?\"", "ja": "ビリモ「ピップ、ぼくの しゅくだい やって くれる？」" },
         { "en": "\"I can help you understand it,\" says Pip, \"but you should do it yourself. That's how you learn.\"", "ja": "「わかるように おてつだいは できるけど、じぶんで やるべきだよ。そうやって まなぶんだ」と ピップ。" },
@@ -168,7 +168,7 @@
       ],
       "questions": [
         { "q": "What does Birimo ask Pip to do?", "qJa": "ビリモは ピップに なにを たのんだ？", "choices": ["find a book", "do his homework", "speak ten languages"], "answer": 1 },
-        { "q": "What does Pip say about the old tree?", "qJa": "ピップは ふるい きに ついて なんと いった？", "choices": ["It isn't sure.", "The tree is sick.", "The tree is healthy."], "answer": 0 },
+        { "q": "What does Pip say about the old tree?", "qJa": "ピップは ふるい きに ついて なんと いった？", "choices": ["Pip isn't sure.", "The tree is sick.", "The tree is healthy."], "answer": 0 },
         { "q": "Why does Kiko think Pip is honest?", "qJa": "キコは どうして ピップを しょうじきだと おもったの？", "choices": ["It speaks ten languages.", "It answers right away.", "It says when it isn't sure."], "answer": 2 }
       ]
     },
@@ -220,7 +220,7 @@
         { "en": "In the Corridor of Time, there is a museum full of old inventions.", "ja": "ときの かいろうには、むかしの はつめいで いっぱいの はくぶつかんが あります。" },
         { "en": "\"Let's play a game,\" says the guide. \"Each of you will pick a card and find the invention.\"", "ja": "「ゲームを しましょう。ひとり 1まい カードを ひいて、その はつめいを さがしてね」と ガイドさん。" },
         { "en": "Haru's card says, \"I was invented to help people see in the dark.\"", "ja": "ハルの カード「わたしは くらやみで みえるように はつめい されました。」" },
-        { "en": "He finds an old light bulb. The sign says, \"The light bulb was improved by many inventors.\"", "ja": "ハルは ふるい でんきゅうを みつけます。かんばんには「でんきゅうは たくさんの はつめいかが すこしずつ よく して いきました」。" },
+        { "en": "He finds an old light bulb. The sign says, \"The light bulb was improved by many inventors.\"", "ja": "ハルは ふるい でんきゅうを みつけます。かんばんには「でんきゅうは たくさんの はつめいかが すこしずつ よく して いきました」と かいて あります。" },
         { "en": "Riko's card says, \"I was first made in China about two thousand years ago.\"", "ja": "リコの カード「わたしは やく 2000ねん まえに ちゅうごくで はじめて つくられました。」" },
         { "en": "\"Paper!\" she shouts. \"Paper was made from tree bark and old cloth.\"", "ja": "「かみ だ！ かみは きの かわと ふるい ぬので つくられたのよ。」" },
         { "en": "Kiko finds a printing press. \"Because of this, books were printed quickly, and many more people could read.\"", "ja": "キコは いんさつきを みつけます。「これの おかげで ほんが はやく いんさつ されて、もっと たくさんの ひとが よめるように なったのね。」" },
@@ -593,7 +593,7 @@
         { "en": "At the clock tower, they watch little wooden birds come out and sing at noon.", "ja": "とけいとうでは、おひるに きの ことりが でてきて うたうのを みます。" },
         { "en": "Next, Kiko wants to find a bookstore. \"Could you tell me where I can buy picture books?\"", "ja": "つぎは キコが ほんやさんを さがします。「えほんが かえる ところを おしえて いただけますか？」" },
         { "en": "A man with a dog points down a narrow street. \"There's a small shop next to the bakery. It's been there for a hundred years.\"", "ja": "いぬを つれた おとこの ひとが せまい みちを ゆびさします。「パンやの となりに ちいさな みせが ありますよ。もう 100ねんも あるんです。」" },
-        { "en": "Riko notices something. Haru and Kiko didn't say \"Where is it?\" They said \"Do you know where...?\" and \"Could you tell me where...?\"", "ja": "リコは きづきます。ハルも キコも「どこ？」とは いわずに「どこに あるか しって いますか？」「どこか おしえて いただけますか？」と きいたのです。" },
+        { "en": "Riko notices something. Haru and Kiko didn't say \"Where is it?\" They said \"Do you know where...?\" and \"Could you tell me where...?\"", "ja": "リコは きづきます。ハルも キコも「どこ？」とは いわずに「どこに あるか しって いますか？」「どこで かえるか おしえて いただけますか？」と きいたのです。" },
         { "en": "\"Asking that way sounds more polite, doesn't it?\" she whispers to Ms. Emma.", "ja": "「その ききかたの ほうが ていねいに きこえるね」と エマ先生に ささやきます。" },
         { "en": "Birimo goes last. He asks a police officer, \"Do you know what time the market closes?\"", "ja": "さいごは ビリモ。おまわりさんに ききます。「いちばが なんじに しまるか しって いますか？」" },
         { "en": "\"At six. But you should hurry. The best snacks are usually sold out by five!\"", "ja": "「6じ だよ。でも いそいだ ほうが いい。いちばん おいしい おやつは たいてい 5じまでに うりきれるからね！」" },

@@ -275,7 +275,7 @@
       "questions": [
         { "q": "What is glass made from?", "qJa": "ガラスは なにから できている？", "choices": ["trees", "sand", "rubber"], "answer": 1 },
         { "q": "What does \"made in\" tell you?", "qJa": "「メイド・イン」は なにを おしえて くれる？", "choices": ["the color", "the price", "the country where it was made"], "answer": 2 },
-        { "q": "Who made Kiko's scarf?", "qJa": "キコの マフラーを つくったのは だれ？", "choices": ["her grandma", "Ms. Emma", "a shop"], "answer": 0 }
+        { "q": "Who made Kiko's scarf?", "qJa": "キコの マフラーを つくったのは だれ？", "choices": ["her grandma", "Ms. Emma", "a store"], "answer": 0 }
       ]
     },
     {
@@ -402,7 +402,7 @@
         { "en": "Behind it was a second door with a new riddle.", "ja": "その うしろには、あたらしい なぞなぞの ある 2つめの とびらが ありました。" },
         { "en": "\"The more you take, the more you leave behind. What am I?\"", "ja": "「とれば とるほど、うしろに のこる もの。わたしは なに？」" },
         { "en": "Riko looked down at the wet floor. She could see all their muddy footprints.", "ja": "リコは ぬれた ゆかを みおろしました。みんなの どろの あしあとが みえました。" },
-        { "en": "\"We take steps, and we leave footprints behind us. It must be footsteps!\"", "ja": "「あるく（ステップを とる）と、うしろに あしあとが のこる。こたえは「あしあと」に ちがいない！」" },
+        { "en": "\"We take steps, and we leave footprints behind us. It must be footsteps!\"", "ja": "「あるく（ステップを とる）と、うしろに あしあとが のこる。こたえは『あしあと』に ちがいない！」" },
         { "en": "The second door opened, and hundreds of blue crystals lit up the room like stars.", "ja": "2つめの とびらが ひらくと、なんびゃくもの あおい すいしょうが ほしのように へやを てらしました。" },
         { "en": "\"This must be the most beautiful place in the world,\" whispered Kiko.", "ja": "「ここは きっと せかいで いちばん きれいな ばしょだね」と キコが ささやきました。" },
         { "en": "Birimo smiled. \"And we found it by thinking together.\"", "ja": "ビリモは にっこり。「みんなで かんがえたから みつけられたんだね。」" }
@@ -468,7 +468,7 @@
       "title": "Bored or Boring?",
       "titleJa": "たいくつ？ それとも つまらない？",
       "lines": [
-        { "en": "The friends are rehearsing a play at the Echo Theater.", "ja": "ともだちは こだま劇場で げきの リハーサルを しています。" },
+        { "en": "The friends are rehearsing a play at the Echo Theater.", "ja": "ともだちは こだま げきじょうで げきの リハーサルを しています。" },
         { "en": "In this theater, every word comes back again: \"Hello... hello... hello...\"", "ja": "この げきじょうでは、どの ことばも かえって きます。「ハロー……ハロー……ハロー……」" },
         { "en": "Riko is the director. She reads the script. \"Scene one. Haru enters from the left. He looks excited.\"", "ja": "リコは かんとくです。きゃくほんを よみます。「だい1ば。ハルが ひだりから とうじょう。わくわくした ようすで。」" },
         { "en": "Haru walks in and shouts, \"I'm so excited!\" The theater answers, \"Excited... excited...\"", "ja": "ハルが あるいて きて さけびます。「すごく わくわくする！」 げきじょうが こたえます。「わくわく……わくわく……」" },
@@ -506,7 +506,7 @@
       "title": "The Show in the Dark",
       "titleJa": "くらやみの ショー",
       "lines": [
-        { "en": "It's the night of the big show at the Echo Theater. Every seat is full.", "ja": "こだま劇場の おおきな ショーの よる。せきは ぜんぶ うまっています。" },
+        { "en": "It's the night of the big show at the Echo Theater. Every seat is full.", "ja": "こだま げきじょうの おおきな ショーの よる。せきは ぜんぶ うまっています。" },
         { "en": "Behind the curtain, Kiko is checking the props. There's a paper moon, a wooden train, and a box of stars.", "ja": "まくの うしろで、キコは こどうぐを たしかめています。かみの つき、きの きしゃ、そして ほしの はこ。" },
         { "en": "Riko reads the first stage direction. \"The lights go down slowly. Music starts.\"", "ja": "リコが さいしょの ト書きを よみます。「あかりが ゆっくり くらく なる。おんがくが はじまる。」" },
         { "en": "But suddenly, all the lights go out at once, and the music stops, too.", "ja": "でも とつぜん、あかりが いっぺんに ぜんぶ きえて、おんがくも とまって しまいます。" },
@@ -544,7 +544,7 @@
       "title": "The Theater That Wanted to Talk",
       "titleJa": "はなしたかった げきじょう",
       "lines": [
-        { "en": "After the show, Birimo stayed alone in the Echo Theater to clean the stage.", "ja": "ショーの あと、ビリモは ぶたいを そうじ するため ひとりで こだま劇場に のこりました。" },
+        { "en": "After the show, Birimo stayed alone in the Echo Theater to clean the stage.", "ja": "ショーの あと、ビリモは ぶたいを そうじ するため ひとりで こだま げきじょうに のこりました。" },
         { "en": "\"Good night, theater,\" he said. \"Good night... good night...\" it answered.", "ja": "「おやすみ、げきじょう」と いうと、「おやすみ……おやすみ……」と こたえが かえって きました。" },
         { "en": "\"You can only repeat my words,\" said Birimo. \"Is that hard for you?\"", "ja": "「きみは ぼくの ことばを くりかえす ことしか できないんだね」と ビリモ。「それって つらい？」" },
         { "en": "For a long time, it was quiet. Then a soft voice said, \"Frustrating.\"", "ja": "しばらく しずかでした。それから やさしい こえが いいました。「もどかしい。」" },
@@ -553,7 +553,7 @@
         { "en": "Haru was confused. \"Theaters can't talk, Birimo. That's a really confusing idea.\"", "ja": "ハルは わけが わからない かおを しました。「げきじょうは はなせないよ、ビリモ。ほんとに ややこしい はなしだな。」" },
         { "en": "\"Just listen,\" said Birimo. \"Theater, how do you feel today?\"", "ja": "「きいてて」と ビリモ。「げきじょう、きょうは どんな きもち？」" },
         { "en": "Everyone waited. Then they heard a small, shy voice: \"Excited.\"", "ja": "みんな まちました。すると ちいさな はずかしそうな こえが きこえました。「わくわく してる。」" },
-        { "en": "Riko was so surprised that she dropped her script. \"This is the most surprising day of my life!\"", "ja": "リコは びっくりして きゃくほんを おとしました。「じんせいで いちばん びっくりする ひだわ！」" },
+        { "en": "Riko was so surprised that she dropped her script. \"This is the most surprising day of my life!\"", "ja": "リコは びっくりして きゃくほんを おとしました。「こんなに びっくりした ひは はじめて！」" },
         { "en": "After that, the friends taught the theater a new word every day. Kiko taught it \"interesting.\"", "ja": "それから ともだちは まいにち げきじょうに あたらしい ことばを おしえました。キコは「おもしろい」を おしえました。" },
         { "en": "Haru taught it \"delicious,\" even though theaters can't eat anything.", "ja": "ハルは「おいしい」を おしえました。げきじょうは なにも たべられないのに。" },
         { "en": "A week later, at the end of a play, the theater spoke all by itself. \"Thank you for listening to me.\"", "ja": "1しゅうかん あと、げきの さいごに げきじょうが ひとりで はなしました。「わたしの こえを きいて くれて ありがとう。」" },
@@ -587,7 +587,7 @@
         { "en": "But this morning, Riko can't eat her breakfast. Her stomach feels tight.", "ja": "でも けさ、リコは あさごはんが たべられません。おなかが きゅっと なります。" },
         { "en": "\"What's wrong, Riko?\" asks her aunt. \"You look worried.\"", "ja": "「どうしたの、リコ？」と おばさん。「しんぱいそうな かお してるわよ。」" },
         { "en": "\"This afternoon, I have to give a speech in English at the village hall. What if I forget my words?\"", "ja": "「きょうの ごご、むらの ホールで えいごの スピーチを しないと いけないの。ことばを わすれたら どうしよう？」" },
-        { "en": "Her aunt puts down her cup. \"When I'm worried, I do three things. Do you want to try them?\"", "ja": "おばさんは カップを おきます。「わたしは しんぱいな とき、3つの ことを するの。やってみる？」" },
+        { "en": "Her aunt puts down her cup. \"When I'm worried, I do three things to calm down. Do you want to try them?\"", "ja": "おばさんは カップを おきます。「わたしは しんぱいな とき、おちつく ために 3つの ことを するの。やってみる？」" },
         { "en": "\"First, breathe in slowly for four seconds. Then breathe out for four seconds.\"", "ja": "「まず、4びょう かけて ゆっくり いきを すう。それから 4びょう かけて はく。」" },
         { "en": "Riko breathes in and out. Her shoulders relax a little.", "ja": "リコは いきを すって、はきます。かたの ちからが すこし ぬけます。" },
         { "en": "\"Second, say your worry out loud. Worries get smaller when you say them.\"", "ja": "「つぎに、しんぱいを こえに だして いう。しんぱいは くちに すると ちいさく なるのよ。」" },
@@ -663,7 +663,7 @@
         { "en": "The friends decided to bake cookies for the children on the other side.", "ja": "ともだちは むこうがわの こどもたちに クッキーを やく ことに しました。" },
         { "en": "After baking, Kiko said, \"Now we need something to wrap them with.\"", "ja": "やきおわると、キコが いいました。「こんどは つつむ ための なにかが いるね。」" },
         { "en": "Haru found some old newspaper. \"How about this?\" \"I don't think so,\" said Riko. \"It isn't very pretty.\"", "ja": "ハルが ふるい しんぶんを みつけました。「これは どう？」「それは ちょっと」と リコ。「あまり かわいく ないよ。」" },
-        { "en": "Riko wanted to buy shiny gold paper at the shop. \"I disagree,\" said Haru. \"It's expensive, and people will just throw it away.\"", "ja": "リコは おみせで ぴかぴかの きんいろの かみを かいたいと いいました。「ぼくは はんたい」と ハル。「たかいし、どうせ すてられちゃうよ。」" },
+        { "en": "Riko wanted to buy shiny gold paper at the store. \"I disagree,\" said Haru. \"It's expensive, and people will just throw it away.\"", "ja": "リコは おみせで ぴかぴかの きんいろの かみを かいたいと いいました。「ぼくは はんたい」と ハル。「たかいし、どうせ すてられちゃうよ。」" },
         { "en": "They were both a little upset. Birimo looked from one face to the other.", "ja": "ふたりとも すこし むっと しました。ビリモは ふたりの かおを かわるがわる みました。" },
         { "en": "\"You both have a good point,\" said Kiko. \"Riko wants it to be pretty. Haru wants it to be cheap and kind to the earth.\"", "ja": "「ふたりとも いい ことを いってるよ」と キコ。「リコは かわいく したい。ハルは やすくて ちきゅうに やさしく したい。」" },
         { "en": "\"I agree with that,\" said Riko. \"Me too,\" said Haru, and they both smiled a little.", "ja": "「それは そうだね」と リコ。「ぼくも」と ハル。ふたりは すこし わらいました。" },
@@ -680,7 +680,7 @@
         { "en": "cloth", "ja": "ぬの" }
       ],
       "questions": [
-        { "q": "Who are the cookies for?", "qJa": "クッキーは だれの ため？", "choices": ["children on the other side", "Ms. Emma", "the shop owner"], "answer": 0 },
+        { "q": "Who are the cookies for?", "qJa": "クッキーは だれの ため？", "choices": ["children on the other side", "Ms. Emma", "the store owner"], "answer": 0 },
         { "q": "Why did Haru disagree about the gold paper?", "qJa": "ハルは どうして きんいろの かみに はんたい した？", "choices": ["It was too small.", "It was ugly.", "It was expensive."], "answer": 2 },
         { "q": "What did they use to wrap the cookies?", "qJa": "クッキーを なにで つつんだ？", "choices": ["newspaper", "colorful cloth", "gold paper"], "answer": 1 }
       ]

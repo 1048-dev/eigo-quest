@@ -171,7 +171,7 @@
         { "speaker": "N", "en": "Last year, Hana's family got a puppy named Mocha. At first, Mocha was very shy and hid under the table. Hana played with him every day after school. Now Mocha follows Hana everywhere and sleeps next to her bed." }
       ],
       "prompt": "What did Hana do to help Mocha?",
-      "choices": ["She bought him a new bed.", "She took him to a doctor.", "She put a table in her room.", "She played with him every day."],
+      "choices": ["She bought him a new bed.", "She took him to the vet.", "She put a table in her room.", "She played with him every day."],
       "answer": 3
     },
     {
@@ -346,7 +346,7 @@
   ],
   "speaking": {
     "introEn": "Hi! I'm Haru. Let's talk in English. Take your time, and try to answer in full sentences.",
-    "introJa": "こんにちは！ ハルだよ。英語で お話ししよう。あわてなくて いいから、文で こたえてみてね。",
+    "introJa": "こんにちは！ ハルだよ。えいごで お話ししよう。あわてなくて いいから、文で こたえてみてね。",
     "prompts": [
       {
         "id": "y3-s1",
@@ -374,11 +374,11 @@
       {
         "id": "y3-s3",
         "kind": "question",
-        "askEn": "Have you ever been to the sea or a river? Tell me about it.",
+        "askEn": "Have you ever been to the ocean or a river? Tell me about it.",
         "askJa": "海や 川に 行った ことは ある？ その ことを おしえてね。",
         "keywords": ["have", "been", "went", "sea", "river", "swam"],
         "minWords": 12,
-        "sample": "Yes, I have. I went to the sea with my family last summer. We swam and built a big sandcastle."
+        "sample": "Yes, I have. I went to the beach with my family last summer. We swam and built a big sandcastle."
       },
       {
         "id": "y3-s4",
@@ -393,8 +393,8 @@
   },
   "writing": {
     "kind": "email",
-    "promptEn": "Read the email from your friend Emma. Write a reply with about five sentences. Answer her two questions.",
-    "promptJa": "ともだちの エマから メールが きたよ。5 文ぐらいで 返事を 書こう。エマの 2 つの しつもんに こたえてね。",
+    "promptEn": "Read the email from your friend Kiko. Write a reply with about five sentences. Answer her two questions.",
+    "promptJa": "ともだちの キコから メールが きたよ。5 文ぐらいで 返事を 書こう。キコの 2 つの しつもんに こたえてね。",
     "email": [
       "Hi!",
       "How are you? I just joined the cooking club at my school.",
@@ -402,11 +402,11 @@
       "Next month, we are going to cook food from different countries.",
       "What kind of food do you like to cook or eat?",
       "And what club or activity do you want to try this year?",
-      "Your friend, Emma"
+      "Your friend, Kiko"
     ],
     "minWords": 25,
     "maxWords": 60,
     "keywords": ["food", "like", "club", "want", "try"],
-    "sample": "Hi Emma, Thanks for your email. I like curry and rice, and I sometimes cook it with my dad. This year, I want to try the science club because I love experiments. Cooking food from different countries sounds fun. Please tell me about it next time!"
+    "sample": "Hi Kiko, Thanks for your email. I like curry and rice, and I sometimes cook it with my dad. This year, I want to try the science club because I love experiments. Cooking food from different countries sounds fun. Please tell me about it next time!"
   }
 }

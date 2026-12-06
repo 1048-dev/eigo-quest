@@ -117,7 +117,7 @@
       "id": "t-weekend", "stage": 2, "reviewed": "run9", "unlockLesson": 450, "emoji": "🎒", "character": "haru",
       "titleJa": "しゅうまつの できごと", "scene": "Talking about last weekend", "sceneJa": "せんしゅうまつの はなし",
       "starterEn": "Hi! I went to the river last weekend. What did you do last weekend?",
-      "goalJa": "せんしゅうまつに した ことを かこけいで いって、ついかの しつもんも しよう",
+      "goalJa": "せんしゅうまつに した ことを むかしの かたちで いって、ついかの しつもんも しよう",
       "targetExpressions": ["I went to ～.", "It was ～.", "Did you ～?", "Sounds fun!"],
       "lines": [
         { "speaker": "Haru", "en": "What did you do last weekend?", "ja": "せんしゅうまつ なにを した？" },
@@ -156,7 +156,7 @@
         { "speaker": "Haru", "en": "I like dogs better.", "ja": "いぬの ほうが すき。" },
         { "speaker": "Riko", "en": "Why?", "ja": "どうして？" },
         { "speaker": "Haru", "en": "Because dogs are friendlier.", "ja": "いぬの ほうが ひとなつっこいから。" },
-        { "speaker": "Riko", "en": "Good reason! I like cats better because they are quieter. Which is more fun, summer or winter?", "ja": "いい りゆう！ わたしは しずかだから ねこの ほうが すき。なつと ふゆ、どっちが たのしい？" },
+        { "speaker": "Riko", "en": "Good reason! I like cats better because they are quieter. Which is more fun, summer or winter?", "ja": "いい りゆう！ わたしは ねこの ほうが すき。ねこの ほうが しずかだから。なつと ふゆ、どっちが たのしい？" },
         { "speaker": "Haru", "en": "I think summer is more fun.", "ja": "なつの ほうが たのしいと おもう。" },
         { "speaker": "Riko", "en": "I see! What's the best food in the world?", "ja": "なるほど！ せかいで いちばん おいしい たべものは？" }
       ]

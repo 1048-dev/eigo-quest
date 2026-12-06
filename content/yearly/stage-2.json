@@ -91,7 +91,7 @@
       ],
       "prompt": "What will Mia do on Sunday?",
       "promptJa": "ミアの 日よう日の よていは？",
-      "choices": ["Go swimming.", "Clean her room.", "Bake cookies with her grandma.", "Buy cookies at a shop."],
+      "choices": ["Go swimming.", "Clean her room.", "Bake cookies with her grandma.", "Buy cookies at a store."],
       "answer": 2
     },
     {
@@ -169,7 +169,7 @@
         "Place: the school gym and the playground",
         "Third graders will sing in the gym at 11:00 a.m.",
         "You can buy curry and rice and fruit juice in the cafeteria.",
-        "At the cookie corner, you can make your own cookies. Please bring a bag to take them home.",
+        "At the cookie booth, you can make your own cookies. Please bring a bag to take them home.",
         "If it rains, the playground games will move to the gym."
       ]
     },
@@ -200,7 +200,7 @@
     },
     {
       "id": "y2-r02", "skill": "reading", "format": "vocab",
-      "prompt": "It's very hot today. Let's go to the ( ) and swim in the sea.",
+      "prompt": "It's very hot today. Let's go to the ( ) and swim in the ocean.",
       "promptJa": "うみで およげる ところ",
       "choices": ["library", "beach", "post office", "bookstore"],
       "answer": 1
@@ -270,7 +270,7 @@
     },
     {
       "id": "y2-r12", "skill": "reading", "format": "text", "passageId": "y2-p1",
-      "prompt": "What should people bring to the cookie corner?",
+      "prompt": "What should people bring to the cookie booth?",
       "promptJa": "もって いく もの",
       "choices": ["A bag.", "A cup.", "Some juice.", "Some fruit."],
       "answer": 0

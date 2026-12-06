@@ -1,9 +1,9 @@
 # English lint: all
 
-- 日付: 2026-12-04
+- 日付: 2026-12-06
 - はんい: レッスン 1〜1200 ＋ としょかん ＋ 力だめし ＋ アプリの 文字（src・worksheets。フレーズブックだけ）（`npm run english:lint --`）
-- しらべた 文字列: 197045（1675 ユニット）
-- 結果: **error 0 / warn 506 / info 713**
+- しらべた 文字列: 197128（1680 ユニット）
+- 結果: **error 0 / warn 505 / info 713**
 
 ルールの いみは docs/english-style-guide.md §11。
 
@@ -17,7 +17,7 @@
 | near-duplicate | 0 | 0 | 33 |
 | please-command | 0 | 0 | 18 |
 | punctuation | 0 | 321 | 0 |
-| sentence-length | 0 | 41 | 0 |
+| sentence-length | 0 | 40 | 0 |
 | stiff-phrase | 0 | 15 | 115 |
 | uk-word | 0 | 74 | 22 |
 | wasei-eigo | 0 | 2 | 0 |
@@ -162,11 +162,6 @@
 - **warn** sentence-length `conversation.lines[2].en` — 10 words > 8 (stage 1): "Because you were kind to me on my first day."  
   > Because you were kind to me on my first day.
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
-
-### L0324 — A Message for Our Teacher
-- **warn** sentence-length `conversation.lines[2].en` — 11 words > 8 (stage 1): "I would like to see you again in junior high school."  
-  > I would like to see you again in junior high school.
-- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
 
 ### L0329 — City of Dreams Review
 - **warn** sentence-length `conversation.lines[3].en` — 11 words > 8 (stage 1): "I want to join the art club in junior high school."  
@@ -412,9 +407,9 @@
 - **warn** stiff-phrase `conversation.lines[6].en` — "that's all for today" → That's it for today! / Great job today!  
   > He opened it very slowly. But that's all for today!
 - **warn** stiff-phrase `teacher.segments[7].say` — "that's all for today" → That's it for today! / Great job today!  
-  > Riko leans in. Can you tell me more? Professor Quill says, The door was very small, and the cat was waiting there. Haru asks, And then? He …
+  > Riko leans in. Can you tell me more? I say, The door was very small, and the cat was waiting there. Haru asks, And then? He opened it very …
 - **warn** stiff-phrase `teacher.segments[7].subtitleEn` — "that's all for today" → That's it for today! / Great job today!  
-  > Riko leans in. Can you tell me more? Professor Quill says, The door was very small, and the cat was waiting there. Haru asks, And then? He …
+  > Riko leans in. Can you tell me more? I say, The door was very small, and the cat was waiting there. Haru asks, And then? He opened it very …
 - **warn** stiff-phrase `teacher.segments[7].slide.items[3]` — "that's all for today" → That's it for today! / Great job today!  
   > He opened it very slowly. But that's all for today!
 - **warn** stiff-phrase `teacher.segments[18].say` — "That's all for today" → That's it for today! / Great job today!  
@@ -668,7 +663,7 @@
 - **warn** punctuation `teacher.segments[0].slide.items[0]` — "…" → "..."  
   > Suddenly…
 - **warn** punctuation `teacher.segments[2].subtitleEn` — "…" → "..."  
-  > Suddenly. Very fast, with no warning. I'm walking, walking… boom! Suddenly!
+  > Suddenly. All at once, with no warning. I'm walking, walking… boom! Suddenly!
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L0763 — Luckily…
@@ -1629,9 +1624,9 @@
 - **warn** uk-word `teacherScript` — "Biscuit" → cookie(s)  
   > Hello, everyone! Last time, we said, Let me tell you why this is a great idea. Mr. Bram said yes, and next week the buddy bench will be bui…
 - **warn** uk-word `teacher.segments[0].say` — "Biscuit" → cookie(s)  
-  > Hi, everyone! Last time, Mr. Bram said yes to the buddy bench! Today, we're in Grandma Rowan's warm kitchen, with warm milk and Biscuit.
+  > Hi, everyone! Last time, Mr. Bram said yes to the buddy bench! Today, we're in Grandma Rowan's warm kitchen, with warm milk and Biscuit the…
 - **warn** uk-word `teacher.segments[0].subtitleEn` — "Biscuit" → cookie(s)  
-  > Hi, everyone! Last time, Mr. Bram said yes to the buddy bench! Today, we're in Grandma Rowan's warm kitchen, with warm milk and Biscuit.
+  > Hi, everyone! Last time, Mr. Bram said yes to the buddy bench! Today, we're in Grandma Rowan's warm kitchen, with warm milk and Biscuit the…
 
 ### L1133 — Interview a Grandparent
 - **warn** uk-word `teacherScript` — "Biscuit" → cookie(s)  
@@ -1909,7 +1904,7 @@
 
 ### story:s2-13 — A Letter to the Future
 - **warn** punctuation `lines[8].en` — missing end mark (. ! ?)  
-  > From, Kiko of today
+  > From Kiko of today
 
 ### story:s2-16 — The Toy Machine
 - **info** stiff-phrase `lines[7].en` — "very, very" → OK in storytelling; don't overuse (really ~ / so ~)  
@@ -1982,7 +1977,7 @@
 - **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
 
 ### L0033 — I Like Drawing!
-- **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
 
 ### L0051 — Let's Go to the Park!
 - **info** lets-overuse `(lesson)` — 15 "Let's" in one lesson (aim ≤ 3)
@@ -2297,7 +2292,7 @@
 ### L0304 — My Album Page
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
-### L0305 — Graduation Album
+### L0305 — Memory Album
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L0308 — Our Teacher Said Well Done
@@ -2317,6 +2312,9 @@
 
 ### L0321 — Thank You for Your Help
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
+
+### L0324 — A Message for Our Teacher
+- **info** lets-overuse `(lesson)` — 6 "Let's" in one lesson (aim ≤ 3)
 
 ### L0325 — Thank-You Party
 - **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
@@ -2592,7 +2590,7 @@
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
 
 ### L0722 — There's a Door at the Back
-- **info** lets-overuse `(lesson)` — 7 "Let's" in one lesson (aim ≤ 3)
+- **info** lets-overuse `(lesson)` — 8 "Let's" in one lesson (aim ≤ 3)
 
 ### L0725 — Cave Map
 - **info** lets-overuse `(lesson)` — 4 "Let's" in one lesson (aim ≤ 3)
