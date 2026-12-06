@@ -26,7 +26,7 @@ export const STEP_LABEL_JA: Record<StepKind, string> = {
 };
 
 export const DEVICE_LABEL_JA: Record<string, string> = { phone: "スマホ", tablet: "タブレット", pc: "パソコン", unknown: "不明" };
-export const PAGE_LABEL_JA: Record<string, string> = { parent: "おうちの方のページ", lesson_end: "レッスンのおわり" };
+export const PAGE_LABEL_JA: Record<string, string> = { parent: "おうちの方のページ", lesson_end: "レッスンのおわり", cancel: "退会の理由" };
 
 export function anonId(prefix: "F" | "C", id: string | null | undefined): string | null {
   if (!id) return null;

@@ -7,8 +7,10 @@ import { randomInt } from "node:crypto";
 import type { Prisma } from "@prisma/client";
 import { prisma } from "@/lib/db";
 import { countWordsLearned, TOTAL_LESSONS } from "@/lib/curriculum";
-import { levelOfLesson, schoolGradeCompleted, stageDef, stageOfLesson } from "@/lib/curriculum/stages";
-import { nextLessonNo } from "@/lib/report/monthlyReport";
+import { levelOfLesson, monthPackOfLesson, schoolGradeCompleted, stageDef, stageOfLesson } from "@/lib/curriculum/stages";
+import { monthLabelJa, monthOf, nextLessonNo, previousMonth } from "@/lib/report/monthlyReport";
+import { buildWeeklyDigest, shiftDay, WEEK_DAYS } from "@/lib/report/weeklyDigest";
+import { workbookFor } from "@/lib/report/workbooks";
 import { localDate } from "@/lib/domain/dates";
 import { SKILL_LABELS_JA } from "@/lib/domain/mastery";
 import { SKILLS } from "@/lib/domain/types";
@@ -261,10 +263,15 @@ export async function getParentOverview(parentId: string, now = new Date()): Pro
   const settings = parseParentSettings(parent?.settings);
   const today = localDate(now);
   return Promise.all(children.map(async (c) => {
-    const [{ result, completedLessons }, yearly] = await Promise.all([
+    const [{ result, completedLessons }, yearly, attempts] = await Promise.all([
       computeUserMastery(c.id, now),
       // 力だめしは おまけの 表示。読めなくても ようすの 一覧は 出す
       getChildYearly(c.id, now).catch((e) => { console.error("[parent-overview] yearly", e); return null; }),
+      // FINAL 7: この1週間と 前の 1週間の テスト（ふくしゅう・アリーナ・お宝 ふくむ）
+      prisma.testAttempt.findMany({
+        where: { userId: c.id, takenOn: { gte: shiftDay(today, -(WEEK_DAYS * 2 - 1)), lte: today } },
+        select: { assessmentId: true, passed: true, takenOn: true },
+      }),
     ]);
     const lessonsDone = completedLessons.size;
     const lessonsToday = [...completedLessons.values()].filter((d) => d === today).length;
@@ -289,8 +296,26 @@ export async function getParentOverview(parentId: string, now = new Date()): Pro
       dailyLessonLimit: dailyLimitFor(settings, c.id),
       ...curriculumStatus(completedLessons),
       yearly,
+      week: buildWeeklyDigest({ completedLessons, attempts, today }),
+      reports: reportLinks(completedLessons, now),
     };
   }));
+}
+
+/**
+ * FINAL 7: 学習レポート（今月・先月。PDF は /api/parent/report で その場で 作る）と いまの 1か月ワークブック。
+ * ワークブックが デプロイに 無ければ null。
+ */
+export function reportLinks(completedLessons: ReadonlyMap<number, string>, now = new Date()) {
+  const month = monthOf(now);
+  const prev = previousMonth(month);
+  const next = nextLessonNo(completedLessons);
+  const pack = monthPackOfLesson(Math.max(1, Math.min(next ?? TOTAL_LESSONS, TOTAL_LESSONS)));
+  const w = workbookFor(pack.pack);
+  return {
+    months: [{ month, labelJa: monthLabelJa(month) }, { month: prev, labelJa: monthLabelJa(prev) }],
+    workbook: w ? { pack: pack.pack, start: pack.start, end: Math.min(pack.end, TOTAL_LESSONS), url: w.url } : null,
+  };
 }
 
 /**

@@ -168,14 +168,17 @@ export function AddEmailForm({ guard }: { guard: Guard }) {
 }
 
 /** 退会（2段階の確認: 注意を読んでチェック → パスワードを入れて最終確認） */
-export function DeleteAccountPanel({ guard, onDeleted, usePin = false }: { guard: Guard; onDeleted: () => void; usePin?: boolean }) {
-  const [step, setStep] = useState<0 | 1 | 2>(0);
+/** startAtConfirm: FINAL 7 の 解約の ながれ（CancelFlow）から 来た ときは 1段めの 確認から。やめる → onCancel */
+export function DeleteAccountPanel({ guard, onDeleted, usePin = false, startAtConfirm = false, onCancel }: {
+  guard: Guard; onDeleted: () => void; usePin?: boolean; startAtConfirm?: boolean; onCancel?: () => void;
+}) {
+  const [step, setStep] = useState<0 | 1 | 2>(startAtConfirm ? 1 : 0);
   const [agree, setAgree] = useState(false);
   const [password, setPassword] = useState("");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
-  const reset = () => { setStep(0); setAgree(false); setPassword(""); setError(null); };
+  const reset = () => { setStep(startAtConfirm ? 1 : 0); setAgree(false); setPassword(""); setError(null); onCancel?.(); };
 
   const submit = async () => {
     setError(null);
@@ -206,6 +209,7 @@ export function DeleteAccountPanel({ guard, onDeleted, usePin = false }: { guard
             <li>保護者アカウント（{usePin ? "LINE の連携・暗証番号" : "メールアドレス・パスワード・暗証番号・LINE の連携"}）</li>
             <li>すべてのお子さまの情報</li>
             <li>レッスンの記録・コイン・モンスター・テストの結果</li>
+            <li>LINE で送った学習レポートのリンク（開けなくなります）</li>
           </ul>
           <label className="flex items-start gap-2 text-sm font-bold">
             <input type="checkbox" checked={agree} onChange={(e) => setAgree(e.target.checked)} className="mt-1 h-4 w-4 accent-[var(--ng)]" />

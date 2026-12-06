@@ -6,6 +6,7 @@ import { ChildAvatar } from "@/components/account/ChildAvatar";
 import { FormMessage, inputClass, TextField } from "@/components/account/Form";
 import { Gauge } from "@/components/game/StatusBoard";
 import { YearlyResultCard } from "@/components/yearly/YearlyResultCard";
+import { ReportLinks, WeeklyPanel } from "@/components/parent/WeeklyPanel";
 import { AUTH_LIMITS, ChildResponseSchema, ParentSettingsResponseSchema, AuthResultResponseSchema, type ChildOverview } from "@/lib/api/contracts";
 import { avatarFor, sendJson } from "@/lib/auth/client";
 import type { AvatarCharacter } from "@/lib/domain/avatars";
@@ -103,6 +104,9 @@ export function ChildCard({ child, index, birthYear: initialBirthYear, guard, on
         <p className="mt-0.5 text-xs text-[var(--ink-2)]">{child.schoolLineJa}・覚えたことば {child.wordsLearned}語</p>
       </div>
 
+      {/* FINAL 7: この1週間（7日の しるし・ならった こと・学校の 単元） */}
+      {child.week && <WeeklyPanel week={child.week} />}
+
       <div className="mt-3">
         <Gauge label="レッスンの進みぐあい" value={child.lessonsDone} max={child.totalLessons} color="linear-gradient(90deg,#5fe39a,#e8b63a)" right={`${child.lessonsDone} / ${child.totalLessons}（${pct}%）`} />
       </div>
@@ -150,6 +154,8 @@ export function ChildCard({ child, index, birthYear: initialBirthYear, guard, on
         )}
       </div>
 
+      {child.reports && <ReportLinks childId={child.id} reports={child.reports} />}
+
       <button type="button" onClick={() => onShowRadar(child.id)} className="mt-3 w-full rounded-xl border border-[var(--sky)]/60 bg-[var(--sky)]/10 py-2 text-sm font-black text-[var(--sky)] hover:bg-[var(--sky)]/20">
         6つの力のレーダーを見る →
       </button>
@@ -176,6 +182,7 @@ export function ChildCard({ child, index, birthYear: initialBirthYear, guard, on
           <FormMessage error={error} />
           <TextField label="ニックネーム" value={nickname} maxLength={AUTH_LIMITS.nicknameMax} onChange={(e) => setNickname(e.target.value)} hint={`${AUTH_LIMITS.nicknameMax}文字まで。本名でなくてかまいません。`} />
           <GradeSelect value={grade} onChange={setGrade} id={`grade-${child.id}`} />
+          <p className="-mt-2 text-xs text-[var(--ink-2)]">学年を変えても、レッスンの記録や進みぐあいは変わりません（レッスンはどの学年でも Lesson 1 から順に進みます）。</p>
           <AvatarPicker name={`avatar-${child.id}`} legend="キャラクター（お子さまの画面でも変えられます）" value={avatar} onChange={setAvatar} size={40} />
           <TextField label="生まれ年（西暦・任意）" inputMode="numeric" placeholder="例：2018" maxLength={4} value={birthYear} onChange={(e) => setBirthYear(e.target.value.normalize("NFKC").replace(/\D/g, ""))} />
           <div className="flex gap-2">

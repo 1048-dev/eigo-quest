@@ -1,0 +1,125 @@
+/**
+ * FINAL 7: 「おうちの方」ページ — お子さまの「この1週間」と 学習レポート（PDF）・1か月ワークブック。
+ *  - 7日の しるし（レッスンを した 日）・先週との くらべ・合格した テスト
+ *  - この1週間に ならった こと（学校の 単元・英語の 形・テストで 見られる点・ことば・表現・フォニックス）
+ *  - これから 進む 学校の 単元
+ *  - 学習レポート（今月・先月）と いまの 1か月ワークブックの リンク
+ */
+import type { ChildOverview, WeeklyDigestView } from "@/lib/api/contracts";
+
+const linkClass = "font-bold text-[var(--sky)] underline underline-offset-4";
+
+function trendJa(thisWeek: number, lastWeek: number): string {
+  if (thisWeek === lastWeek) return "先週と同じ";
+  const d = thisWeek - lastWeek;
+  return `先週より ${d > 0 ? "+" : ""}${d}回`;
+}
+
+export function WeekStrip({ week }: { week: WeeklyDigestView }) {
+  return (
+    <ol className="grid grid-cols-7 gap-1" aria-label="この7日間の学習">
+      {week.days.map((d, i) => {
+        const studied = d.lessons > 0 || d.tests > 0;
+        const isToday = i === week.days.length - 1;
+        const label = `${Number(d.date.slice(5, 7))}月${Number(d.date.slice(8, 10))}日（${d.weekdayJa}）${studied ? `レッスン${d.lessons}回${d.tests ? `・テスト${d.tests}回` : ""}` : "学習なし"}`;
+        return (
+          <li key={d.date} aria-label={label} title={label}
+            className={`flex flex-col items-center rounded-lg border py-1 text-[10px] font-bold ${isToday ? "border-[var(--volt)]" : "border-[var(--gold)]/30"} ${studied ? "bg-[var(--ok)]/20" : "bg-black/20"}`}>
+            <span className="text-[var(--on-dark-2)]">{isToday ? "今日" : d.weekdayJa}</span>
+            <span aria-hidden="true" className="text-base leading-tight">{studied ? "●" : "・"}</span>
+            <span className="tabular-nums text-[var(--ink-2)]">{d.lessons > 0 ? `${d.lessons}回` : "—"}</span>
+          </li>
+        );
+      })}
+    </ol>
+  );
+}
+
+export function WeeklyPanel({ week }: { week: WeeklyDigestView }) {
+  return (
+    <section className="mt-3 rounded-xl border border-[var(--gold)]/50 bg-black/25 p-3" aria-label="この1週間">
+      <h4 className="text-sm font-black">この1週間</h4>
+      <div className="mt-2"><WeekStrip week={week} /></div>
+      <p className="mt-2 text-sm">
+        <span className="font-black">レッスン {week.lessonsThisWeek}回</span>
+        <span className="text-xs text-[var(--ink-2)]">（{trendJa(week.lessonsThisWeek, week.lessonsLastWeek)}）</span>
+        ・学習した日 <span className="font-black">{week.studyDaysThisWeek}日</span>
+        {week.testsPassedThisWeek > 0 && <>・合格したテスト <span className="font-black">{week.testsPassedThisWeek}</span></>}
+      </p>
+      {week.commentJa && <p className="mt-1 text-xs text-[var(--ink-2)]">{week.commentJa}</p>}
+
+      {week.learned.length > 0 && (
+        <div className="mt-3">
+          <h5 className="text-xs font-black text-[var(--on-dark-2)]">ならったこと（学校の単元）</h5>
+          <ul className="mt-1 space-y-1.5">
+            {week.learned.map((l) => (
+              <li key={l.lessonNo}>
+                <details className="rounded-lg bg-black/20 px-2 py-1.5">
+                  <summary className="cursor-pointer text-sm">
+                    <span className="mr-1 text-xs text-[var(--ink-2)]">L{l.lessonNo}</span>
+                    <span className="font-bold">{l.topicJa || l.titleJa}</span>
+                  </summary>
+                  <dl className="mt-1.5 space-y-1 text-xs">
+                    {l.grammar && <div><dt className="inline font-bold">英語の形：</dt><dd className="inline" lang="en">{l.grammar}</dd></div>}
+                    {l.testPoints.length > 0 && (
+                      <div>
+                        <dt className="font-bold">学校のテストで見られる点</dt>
+                        <dd><ul className="list-disc pl-4">{l.testPoints.map((t) => <li key={t}>{t}</li>)}</ul></dd>
+                      </div>
+                    )}
+                    {l.expressions.length > 0 && (
+                      <div>
+                        <dt className="font-bold">ならった表現（おうちで声をかけてみましょう）</dt>
+                        <dd><ul className="pl-1">{l.expressions.map((e) => <li key={e.en}><span lang="en" className="font-bold">{e.en}</span> <span className="text-[var(--ink-2)]">{e.ja}</span></li>)}</ul></dd>
+                      </div>
+                    )}
+                    {l.words.length > 0 && (
+                      <div><dt className="inline font-bold">ことば：</dt><dd className="inline">{l.words.map((w) => `${w.en}（${w.ja}）`).join("、")}</dd></div>
+                    )}
+                    {l.phonics.length > 0 && <div><dt className="inline font-bold">フォニックス：</dt><dd className="inline" lang="en">{l.phonics.join(" / ")}</dd></div>}
+                  </dl>
+                </details>
+              </li>
+            ))}
+          </ul>
+          {week.learnedMore > 0 && <p className="mt-1 text-xs text-[var(--ink-2)]">ほか {week.learnedMore}回のレッスン</p>}
+        </div>
+      )}
+
+      {week.upcoming.length > 0 && (
+        <div className="mt-3">
+          <h5 className="text-xs font-black text-[var(--on-dark-2)]">これから学ぶ単元</h5>
+          <ul className="mt-1 list-disc pl-5 text-xs">
+            {week.upcoming.map((u) => <li key={u.lessonNo}><span className="text-[var(--ink-2)]">L{u.lessonNo}〜</span> {u.topicJa}</li>)}
+          </ul>
+        </div>
+      )}
+    </section>
+  );
+}
+
+export function ReportLinks({ childId, reports }: { childId: string; reports: NonNullable<ChildOverview["reports"]> }) {
+  if (reports.months.length === 0 && !reports.workbook) return null;
+  return (
+    <section className="mt-3 rounded-xl border border-[var(--gold)]/30 bg-black/20 p-3 text-sm" aria-label="学習レポートとワークブック">
+      <h4 className="text-sm font-black">📄 学習レポート・ワークブック（PDF）</h4>
+      <ul className="mt-1.5 space-y-1">
+        {reports.months.map((m) => (
+          <li key={m.month}>
+            <a className={linkClass} href={`/api/parent/report?child=${encodeURIComponent(childId)}&month=${m.month}`} target="_blank" rel="noopener">
+              {m.labelJa}の学習レポート
+            </a>
+          </li>
+        ))}
+        {reports.workbook && (
+          <li>
+            <a className={linkClass} href={reports.workbook.url} target="_blank" rel="noopener">
+              1か月ワークブック No.{reports.workbook.pack}（Lesson {reports.workbook.start}〜{reports.workbook.end}）
+            </a>
+          </li>
+        )}
+      </ul>
+      <p className="mt-1.5 text-xs text-[var(--ink-2)]">印刷してお使いいただけます。LINE と連携すると、毎月はじめに自動で届きます。</p>
+    </section>
+  );
+}

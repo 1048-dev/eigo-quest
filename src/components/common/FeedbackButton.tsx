@@ -14,7 +14,7 @@ import { useK } from "@/lib/kana/KanaMode";
 type Phase = "idle" | "open" | "sending" | "done";
 export const FEEDBACK_URL = "/api/feedback";
 
-function newClientId(): string {
+export function newClientId(): string {
   try {
     if (typeof crypto !== "undefined" && typeof crypto.randomUUID === "function") return crypto.randomUUID();
   } catch {

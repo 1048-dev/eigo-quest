@@ -449,7 +449,7 @@ export type EnglishReportResponse = z.output<typeof EnglishReportResponseSchema>
 // ご意見（run16 B）
 // POST /api/feedback … 保護者の 自由記述 + 5だんかいの 評価（任意）+ 場所（画面・レッスン・端末の 種類）
 // ---------------------------------------------------------------------------
-export const FEEDBACK_PAGES = ["parent", "lesson_end"] as const;
+export const FEEDBACK_PAGES = ["parent", "lesson_end", "cancel"] as const;
 export const FEEDBACK_DEVICES = ["phone", "tablet", "pc", "unknown"] as const;
 export const FEEDBACK_MESSAGE_MAX = 1000;
 export const FeedbackRequestSchema = z
@@ -750,6 +750,32 @@ export type TrialStatusResponse = z.output<typeof TrialStatusResponseSchema>;
 export const VerifyPinResponseSchema = z.object({ ...AUTH_META, unlockedUntil: z.string().nullable().catch(null) });
 export type VerifyPinResponse = z.output<typeof VerifyPinResponseSchema>;
 
+const EnJa = z.object({ en: z.string(), ja: str("") });
+/** FINAL 7: 保護者ページの「この1週間」（src/lib/report/weeklyDigest.ts） */
+export const WeeklyDigestSchema = z.object({
+  days: safeArray(z.object({ date: z.string(), weekdayJa: str(""), lessons: num(0), tests: num(0) })),
+  lessonsThisWeek: num(0),
+  lessonsLastWeek: num(0),
+  studyDaysThisWeek: num(0),
+  testsPassedThisWeek: num(0),
+  learned: safeArray(z.object({
+    lessonNo: z.number().int(),
+    titleJa: str(""),
+    title: str(""),
+    topicJa: str(""),
+    grammar: str(""),
+    testPoints: safeArray(z.string()),
+    words: safeArray(EnJa),
+    expressions: safeArray(EnJa),
+    phonics: safeArray(z.string()),
+    completedOn: str(""),
+  })),
+  learnedMore: num(0),
+  upcoming: safeArray(z.object({ lessonNo: z.number().int(), topicJa: str(""), titleJa: str("") })),
+  commentJa: str(""),
+});
+export type WeeklyDigestView = z.output<typeof WeeklyDigestSchema>;
+
 export const ChildOverviewSchema = z.object({
   id: z.string(),
   nickname: str("なまえ"),
@@ -781,6 +807,13 @@ export const ChildOverviewSchema = z.object({
     growth: nullable(YearlyGrowthSchema),
     nextOn: z.string().nullable().catch(null),
     count: num(1),
+  })),
+  /** FINAL 7: この1週間（7日の しるし・ならった こと・学校の 単元）。古い サーバーでは null */
+  week: nullable(WeeklyDigestSchema),
+  /** FINAL 7: 学習レポート（PDF）と 1か月ワークブック */
+  reports: nullable(z.object({
+    months: safeArray(z.object({ month: z.string(), labelJa: str("") })),
+    workbook: nullable(z.object({ pack: num(1), start: num(1), end: num(20), url: z.string() })),
   })),
 });
 export type ChildOverview = z.output<typeof ChildOverviewSchema>;

@@ -212,6 +212,8 @@ export const feedbackLimiter = new SharedRateLimiter("feedback", 10, 10 * MIN);
 export const siteGateLimiter = new SharedRateLimiter("site-gate", 10, 15 * MIN);
 /** 運営の /admin（run16 B）: 同じ IP から 15分に 5回まで（パスワード自体が 長い ランダムな 文字列なので、運営が 締め出される 全体の 制限は かけない） */
 export const adminIpLimiter = new SharedRateLimiter("admin-ip", 5, 15 * MIN);
+/** FINAL 7: 保護者ページの 学習レポート PDF（その場で 作る・数秒 かかる）: 同じ 保護者で 10分に 20回まで */
+export const parentReportLimiter = new SharedRateLimiter("parent-report", 20, 10 * MIN);
 
 /**
  * レート制限のキーにする IP。x-forwarded-for の先頭 → x-real-ip → "unknown"。
@@ -226,6 +228,6 @@ export function clientIp(req: Request): string {
 
 /** テスト用: メモリの数とロックを消す（DB の分は消さない） */
 export function resetAllLimiters() {
-  for (const l of [loginLimiter, loginIpLimiter, loginEmailLimiter, registerLimiter, pinLimiter, reauthLimiter, forgotIpLimiter, forgotEmailLimiter, tokenIpLimiter, emailAddLimiter, englishReportLimiter, feedbackLimiter, siteGateLimiter, adminIpLimiter]) l.clearMemory();
+  for (const l of [loginLimiter, loginIpLimiter, loginEmailLimiter, registerLimiter, pinLimiter, reauthLimiter, forgotIpLimiter, forgotEmailLimiter, tokenIpLimiter, emailAddLimiter, englishReportLimiter, feedbackLimiter, siteGateLimiter, adminIpLimiter, parentReportLimiter]) l.clearMemory();
   memoryLocks.clear();
 }

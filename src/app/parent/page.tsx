@@ -7,6 +7,8 @@
  *  - LINE だけで登録した保護者は メールアドレス + パスワードを追加できる（確認メール。run5）
  *  - 暗証番号パッドの下に「暗証番号を忘れた」（/forgot-pin。run5）
  *  - LINE だけで登録した保護者（パスワードなし）は、本人確認に暗証番号を使い、パスワードの変更は出さない
+ *  - FINAL 7: ページ内の目次、お子さまごとの「この1週間」（7日のしるし・ならった単元・これから学ぶ単元）と
+ *    学習レポート／1か月ワークブックの PDF、ご利用プラン・解約・退会のながれ（やめる前に → 理由（任意）→ 2段階の確認）
  * どの API でも PIN の期限切れ（PIN_REQUIRED）なら暗証番号パッドに戻り、ログイン切れならログイン画面へ。
  */
 import Link from "next/link";
@@ -17,7 +19,8 @@ import { PinPad } from "@/components/account/PinPad";
 import { ChildCard, type Guard } from "@/components/parent/ChildCard";
 import { TrialCarryPanel } from "@/components/parent/TrialCarryPanel";
 import { FeedbackButton } from "@/components/common/FeedbackButton";
-import { AddChildForm,AddEmailForm, ChangePasswordForm, ChangePinForm, DeleteAccountPanel, LineMonthlyPanel, LinePanel } from "@/components/parent/SettingsPanels";
+import { AddChildForm,AddEmailForm, ChangePasswordForm, ChangePinForm, LineMonthlyPanel, LinePanel } from "@/components/parent/SettingsPanels";
+import { CancelFlow } from "@/components/parent/CancelFlow";
 import { apiGet } from "@/lib/api/client";
 import {
   AUTH_LIMITS, AuthResultResponseSchema, ChildResponseSchema, ParentOverviewResponseSchema,
@@ -148,7 +151,19 @@ function ParentPage() {
 
       <FormMessage error={error} ok={notice} />
 
-      <section aria-labelledby="kids-title" className="space-y-3">
+      {/* FINAL 7: ページ内の 目次（長い ページで 設定・解約を さがしやすく） */}
+      <nav aria-label="このページの目次" className="flex flex-wrap gap-2 text-xs">
+        {[
+          { href: "#kids", label: "お子さまのようす" },
+          { href: "#add", label: "お子さまを追加" },
+          { href: "#settings", label: "設定・LINE" },
+          { href: "#cancel", label: "解約・退会" },
+        ].map((x) => (
+          <a key={x.href} href={x.href} className="rounded-full border border-[var(--gold)]/50 bg-black/25 px-3 py-1.5 font-bold text-[var(--on-dark-2)] hover:text-[var(--volt)]">{x.label}</a>
+        ))}
+      </nav>
+
+      <section id="kids" aria-labelledby="kids-title" className="scroll-mt-4 space-y-3">
         <div className="flex items-end justify-between">
           <h2 id="kids-title" className="rpg-title text-lg">お子さまのようす</h2>
           <span className="text-xs text-[var(--ink-2)]">{children.length} / {AUTH_LIMITS.maxChildren}人</span>
@@ -162,7 +177,7 @@ function ParentPage() {
       {/* この端末に おためしの きろくが あるときだけ 出る（「いいえ」の あとでも ひきつげる） */}
       <TrialCarryPanel kids={children} guard={guard} onCarried={(msg) => refresh(msg)} />
 
-      <section className="card rpg-rivets relative p-4" aria-labelledby="add-title">
+      <section id="add" className="card rpg-rivets relative scroll-mt-4 p-4" aria-labelledby="add-title">
         <h2 id="add-title" className="rpg-title text-lg">お子さまを追加</h2>
         {!canAdd ? (
           <p className="mt-2 text-sm text-[var(--ink-2)]">登録できるお子さまは{AUTH_LIMITS.maxChildren}人までです。</p>
@@ -173,7 +188,7 @@ function ParentPage() {
         )}
       </section>
 
-      <section className="card p-4" aria-labelledby="pin-title">
+      <section id="settings" className="card scroll-mt-4 p-4" aria-labelledby="pin-title">
         <h2 id="pin-title" className="rpg-title text-lg">暗証番号の変更</h2>
         <p className="mb-3 mt-1 text-xs text-[var(--ink-2)]">「おうちの方」のページに入るときの4けたの番号です。</p>
         <ChangePinForm guard={guard} usePin={!hasPassword} />
@@ -229,9 +244,9 @@ function ParentPage() {
         <button type="button" className="btn btn-ghost mt-3 w-full" onClick={() => void logout()}>ログアウト</button>
       </section>
 
-      <section className="card p-4" aria-labelledby="delete-title">
-        <h2 id="delete-title" className="rpg-title text-lg">退会</h2>
-        <div className="mt-2"><DeleteAccountPanel guard={guard} usePin={!hasPassword} onDeleted={() => { notifyAccountChanged(); setPhase("deleted"); }} /></div>
+      <section id="cancel" className="card scroll-mt-4 p-4" aria-labelledby="delete-title">
+        <h2 id="delete-title" className="rpg-title text-lg">ご利用プラン・解約・退会</h2>
+        <div className="mt-2"><CancelFlow guard={guard} usePin={!hasPassword} onDeleted={() => { notifyAccountChanged(); setPhase("deleted"); }} /></div>
       </section>
 
       <div className="text-center">
