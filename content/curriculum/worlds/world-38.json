@@ -111,7 +111,7 @@
           {
             "speaker": "Kiko",
             "en": "Look! Green hills, stone walls and so many sheep!",
-            "ja": "見て！ みどりの 丘、石の かべ、それに 羊が いっぱい！"
+            "ja": "見て！ みどりの おか、石の かべ、それに 羊が いっぱい！"
           },
           {
             "speaker": "Haru",
@@ -826,7 +826,7 @@
           {
             "speaker": "Haru",
             "en": "I'm thrilled! I want to climb Heart Hill and see the rainbow up close.",
-            "ja": "もう わくわくが とまらない！ ハートの丘に のぼって、にじを ちかくで 見たいんだ。"
+            "ja": "もう わくわくが とまらない！ ハートの おかに のぼって、にじを ちかくで 見たいんだ。"
           },
           {
             "speaker": "Ms. Emma",
@@ -867,10 +867,10 @@
                 },
                 {
                   "en": "I'm not just happy. I'm over the moon!",
-                  "ja": "うれしい だけ じゃ ないよ。てんにも のぼる きもち！",
+                  "ja": "うれしい だけ じゃ ないよ。さいこうに しあわせ！",
                   "reply": {
                     "en": "Over the moon! Ho ho, that's wonderful.",
-                    "ja": "てんにも のぼる きもち！ ほっほっ、すばらしいね。"
+                    "ja": "さいこうに しあわせ！ ほっほっ、すばらしいね。"
                   }
                 }
               ]
@@ -966,7 +966,7 @@
                   "ja": "いらっしゃい！ パンケーキは どう？",
                   "reply": {
                     "en": "I'm over the moon! They look perfect.",
-                    "ja": "てんにも のぼる きもち！ とっても おいしそう。"
+                    "ja": "さいこうに しあわせ！ とっても おいしそう。"
                   }
                 }
               ]
@@ -1418,7 +1418,7 @@
         {
           "en": "Take a deep breath, in and out!",
           "ja": "ふかく 息を すって、はいて！",
-          "action": "ゆっくり 深呼吸 する",
+          "action": "ゆっくり しんこきゅう する",
           "emoji": "🌬️"
         },
         {
@@ -1537,7 +1537,7 @@
             {
               "partner": {
                 "en": "Let's pretend I'm Puff. Oh no! Biscuit the sheepdog just ran off with your sock! How are you really feeling?",
-                "ja": "ぼくは パフって ことに しよう。たいへん！ ひつじいぬの ビスケットが きみの くつしたを もって いっちゃった！ ほんとうは どんな きもち？"
+                "ja": "ぼくは パフって ことに しよう。たいへん！ ぼくようけんの ビスケットが きみの くつしたを もって いっちゃった！ ほんとうは どんな きもち？"
               },
               "answers": [
                 {
@@ -2241,11 +2241,11 @@
                   }
                 },
                 {
-                  "en": "At first I felt shy, but a boy helped me up.",
-                  "ja": "さいしょは はずかしかったけど、おとこのこが おこして くれたの。",
+                  "en": "At first I felt shy, but a girl helped me up.",
+                  "ja": "さいしょは はずかしかったけど、おんなのこが おこして くれたの。",
                   "reply": {
-                    "en": "How nice! He said that puddle catches everybody.",
-                    "ja": "やさしいね！ あの みずたまりでは だれでも すべるって いってたよ。"
+                    "en": "How nice! And a boy said that puddle catches everybody.",
+                    "ja": "やさしいね！ それに おとこのこが、あの みずたまりでは だれでも すべるって いってたよ。"
                   }
                 }
               ]
@@ -2571,7 +2571,7 @@
             "kind": "tpr",
             "lang": "en",
             "say": "Act it out, fast! Slip! Cover your face! Phew! Help! Phew!",
-            "subtitleJa": "はやく やって みよう！ すべって！ 顔を かくして！ ふう！ たすけて！ ふう！",
+            "subtitleJa": "はやく やって みよう！ すべって！ 顔を かくして！ ふう！ 手つだって！ ふう！",
             "subtitleEn": "Act it out, fast! Slip! Cover your face! Phew! Help! Phew!",
             "gesture": "mime",
             "slide": {
@@ -3450,7 +3450,7 @@
           "calm down",
           "make up"
         ],
-        "tipJa": "句動詞は 2つの ことばで 1つの いみ。cheer up（げんきを だす。cheer‿up は「チアラップ」と つなげる）、calm down（おちつく）、make up（なかなおり する）。うしろの 小さな ことば（UP・DOWN）を つよく いおう。"
+        "tipJa": "2つの ことばで 1つの いみに なる ことばが あるよ。cheer up（げんきを だす。cheer‿up は「チアラップ」と つなげる）、calm down（おちつく）、make up（なかなおり する）。うしろの 小さな ことば（UP・DOWN）を つよく いおう。"
       },
       "vocab": [
         {
@@ -3521,7 +3521,7 @@
           {
             "speaker": "Ms. Emma",
             "en": "Thank you for telling us, Kiko. Your feelings make sense, and we're right here with you.",
-            "ja": "キコ、話して くれて ありがとう。その 気持ちは あたりまえよ。わたしたちが そばに いるからね。"
+            "ja": "キコ、話して くれて ありがとう。その 気持ち、よく わかるわ。わたしたちが そばに いるからね。"
           },
           {
             "speaker": "Riko",
@@ -3786,7 +3786,7 @@
             "kind": "words",
             "lang": "en",
             "say": "Rain cloud. A dark cloud that brings rain. Here, it means a sad heart. Rain cloud!",
-            "subtitleJa": "rain cloud。雨を ふらせる くらい 雲。ここでは かなしい こころの しるし だよ。雨雲！",
+            "subtitleJa": "rain cloud。雨を ふらせる 暗い 雲。ここでは かなしい こころの しるし だよ。雨雲！",
             "subtitleEn": "Rain cloud. A dark cloud that brings rain. Here, it means a sad heart. Rain cloud!",
             "gesture": "point",
             "slide": {
@@ -4275,8 +4275,8 @@
                   }
                 },
                 {
-                  "en": "At my first 〇〇 game, I was so nervous.",
-                  "ja": "はじめての 〇〇 の しあいで、すごく きんちょう したの。",
+                  "en": "At my first soccer game, I was so nervous.",
+                  "ja": "はじめての サッカーの しあいで、すごく きんちょう したの。",
                   "reply": {
                     "en": "I know that feeling, too!",
                     "ja": "その きもち、わたしも わかるわ！"
@@ -5443,7 +5443,7 @@
         {
           "en": "Clap along to the music!",
           "ja": "音楽に あわせて 手を たたいて！",
-          "action": "リズムに のって 手拍子",
+          "action": "リズムに のって 手を たたく",
           "emoji": "👏"
         },
         {
@@ -6227,7 +6227,7 @@
           {
             "speaker": "Riko",
             "en": "My painting got muddy. There are paw prints all over my hills!",
-            "ja": "絵が どろだらけに なっちゃったの。丘の 上に 足あとが いっぱい！"
+            "ja": "絵が どろだらけに なっちゃったの。おかの 上に 足あとが いっぱい！"
           },
           {
             "speaker": "Kiko",
@@ -6539,7 +6539,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Biscuit ran right across it! Kiko asks, Then what happened? My painting got muddy. There are paw prints all over my hills!",
-            "subtitleJa": "「ビスケットが その 上を はしって いったの！」 キコちゃん「それから どう なったの？」「絵が どろだらけに なっちゃったの。丘の 上に 足あとが いっぱい！」",
+            "subtitleJa": "「ビスケットが その 上を はしって いったの！」 キコちゃん「それから どう なったの？」「絵が どろだらけに なっちゃったの。おかの 上に 足あとが いっぱい！」",
             "subtitleEn": "Biscuit ran right across it! Kiko asks, Then what happened? My painting got muddy. There are paw prints all over my hills!",
             "gesture": "open_hands",
             "slide": {
@@ -6908,12 +6908,12 @@
           {
             "speaker": "Kiko",
             "en": "Puff has turned gray. Haru and Riko had a fight about the map.",
-            "ja": "パフが 灰色に なっちゃった。ハルと リコは 地図の ことで けんかを したんだ。"
+            "ja": "パフが はいいろに なっちゃった。ハルと リコは 地図の ことで けんかを したんだ。"
           },
           {
             "speaker": "Ms. Emma",
             "en": "That's OK, Kiko. Big feelings happen sometimes. Let's all take a slow, deep breath.",
-            "ja": "だいじょうぶよ、キコ。大きな 気持ちに なる ことも あるわ。みんなで ゆっくり 深呼吸しましょう。"
+            "ja": "だいじょうぶよ、キコ。大きな 気持ちに なる ことも あるわ。みんなで ゆっくり しんこきゅう しましょう。"
           },
           {
             "speaker": "Birimo",
@@ -7074,7 +7074,7 @@
             "kind": "greet",
             "lang": "en",
             "say": "Hello, everyone! Last time, we said, Tell me what happened. Today, we walk to the spring on Heart Hill with Grandma Rowan's map. But uh-oh.",
-            "subtitleJa": "みんな、こんにちは！ まえの かいは「なにが あったか おしえて」と いったね。きょうは ローワンおばあさんの 地図を もって、ハートの丘の いずみへ あるくよ。でも あれれ。",
+            "subtitleJa": "みんな、こんにちは！ まえの かいは「なにが あったか 話して」と いったね。きょうは ローワンおばあさんの 地図を もって、ハートの おかの いずみへ あるくよ。でも あれれ。",
             "subtitleEn": "Hello, everyone! Last time, we said, Tell me what happened. Today, we walk to the spring on Heart Hill with Grandma Rowan's map. But uh-oh.",
             "gesture": "wave",
             "slide": {
@@ -7138,7 +7138,7 @@
             "kind": "words",
             "lang": "en",
             "say": "Thick fog. A big gray cloud on the ground. I can't see my hand! Thick fog.",
-            "subtitleJa": "thick fog。じめんの うえの 大きな 灰色の 雲。じぶんの 手も 見えない！ こい きり。",
+            "subtitleJa": "thick fog。じめんの うえの 大きな はいいろの 雲。じぶんの 手も 見えない！ こい きり。",
             "subtitleEn": "Thick fog. A big gray cloud on the ground. I can't see my hand! Thick fog.",
             "gesture": "mime",
             "slide": {
@@ -7724,9 +7724,9 @@
           {
             "kind": "goal",
             "lang": "en",
-            "say": "Today's goal. Say sorry in a kind way. I'm sorry. I didn't mean to, and then what happened.",
+            "say": "Today's goal. Say sorry in a kind way. I'm sorry. I didn't mean to, and then say what you did.",
             "subtitleJa": "きょうの ゴール。やさしく あやまろう。「ごめんね。～する つもりは なかったんだ。」",
-            "subtitleEn": "Today's goal. Say sorry in a kind way. I'm sorry. I didn't mean to, and then what happened.",
+            "subtitleEn": "Today's goal. Say sorry in a kind way. I'm sorry. I didn't mean to, and then say what you did.",
             "gesture": "point",
             "slide": {
               "title": "Goal",
@@ -8630,7 +8630,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Your turn! Think of a time you got upset. Say, I should have, and one better idea. Maybe, I should have taken a deep breath.",
-            "subtitleJa": "あなたの ばん！ かっと なった ときを 思いだして。「～すれば よかった」と、もっと いい やりかたを ひとつ いおう。たとえば「深呼吸 すれば よかった」。",
+            "subtitleJa": "あなたの ばん！ かっと なった ときを 思いだして。「～すれば よかった」と、もっと いい やりかたを ひとつ いおう。たとえば「しんこきゅう すれば よかった」。",
             "subtitleEn": "Your turn! Think of a time you got upset. Say, I should have, and one better idea. Maybe, I should have taken a deep breath.",
             "gesture": "open_hands",
             "slide": {
@@ -8823,7 +8823,7 @@
           {
             "speaker": "Kiko",
             "en": "Look! The fog is lifting! I can see Heart Hill again.",
-            "ja": "見て！ きりが はれて いく！ ハートの丘が また 見える。"
+            "ja": "見て！ きりが はれて いく！ ハートの おかが また 見える。"
           },
           {
             "speaker": "Birimo",
@@ -9387,7 +9387,7 @@
           },
           {
             "en": "What should you do first? ― Take three deep breaths and calm down.",
-            "ja": "さいしょに なにを したら いい？ ― 3かい 深呼吸して おちつこう。"
+            "ja": "さいしょに なにを したら いい？ ― 3かい しんこきゅう して おちつこう。"
           },
           {
             "en": "We had a fight and made up. ― That's great!",
@@ -9402,7 +9402,7 @@
       "tpr": [
         {
           "en": "Take three deep breaths and calm down!",
-          "ja": "3かい 深呼吸して おちついて！",
+          "ja": "3かい しんこきゅう して おちついて！",
           "action": "ゆっくり 3かい いきを すって はく",
           "emoji": "😮‍💨"
         },
@@ -9505,7 +9505,7 @@
           {
             "speaker": "Riko",
             "en": "Ha ha, no, Birimo! Take three deep breaths and calm down.",
-            "ja": "あはは、ちがうよ ビリモ！ 3かい 深呼吸して おちつこう。"
+            "ja": "あはは、ちがうよ ビリモ！ 3かい しんこきゅう して おちつこう。"
           },
           {
             "speaker": "Birimo",
@@ -9705,7 +9705,7 @@
             "kind": "greet",
             "lang": "en",
             "say": "Hello, everyone! Last time, Haru and Riko said, Let's make up. Friends? Today, we're back in Heatherbrook. Grandma Rowan asks us to make a poster for the village school.",
-            "subtitleJa": "みんな、こんにちは！ まえの かいは ハルくんと リコちゃんが「なかなおり しよう。友だち？」と いったね。きょうは ヒーザーブルックに もどったよ。ローワンおばあさんが 村の 学校の ために ポスターを つくって ほしいって。",
+            "subtitleJa": "みんな、こんにちは！ まえの かいは ハルくんと リコちゃんが「なかなおり しよう。友だち？」と いったね。きょうは ヘザーブルックに もどったよ。ローワンおばあさんが 村の 学校の ために ポスターを つくって ほしいって。",
             "subtitleEn": "Hello, everyone! Last time, Haru and Riko said, Let's make up. Friends? Today, we're back in Heatherbrook. Grandma Rowan asks us to make a poster for the village school.",
             "gesture": "wave",
             "slide": {
@@ -9816,7 +9816,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Kiko asks, What should you do first? Birimo says, Eat a pancake! Riko laughs. No, Birimo! Take three deep breaths and calm down.",
-            "subtitleJa": "キコちゃん「さいしょに なにを したら いい？」 ビリモ「パンケーキを たべる！」 リコちゃんが わらう。「ちがうよ、ビリモ！ 3かい 深呼吸して おちつこう。」",
+            "subtitleJa": "キコちゃん「さいしょに なにを したら いい？」 ビリモ「パンケーキを たべる！」 リコちゃんが わらう。「ちがうよ、ビリモ！ 3かい しんこきゅう して おちつこう。」",
             "subtitleEn": "Kiko asks, What should you do first? Birimo says, Eat a pancake! Riko laughs. No, Birimo! Take three deep breaths and calm down.",
             "gesture": "open_hands",
             "slide": {
@@ -9886,7 +9886,7 @@
             "kind": "tpr",
             "lang": "en",
             "say": "Let's move! Take three deep breaths and calm down. In, and out. Slowly.",
-            "subtitleJa": "からだを うごかそう！ 3かい 深呼吸して おちついて。すって、はいて。ゆっくりね。",
+            "subtitleJa": "からだを うごかそう！ 3かい しんこきゅう して おちついて。すって、はいて。ゆっくりね。",
             "subtitleEn": "Let's move! Take three deep breaths and calm down. In, and out. Slowly.",
             "gesture": "mime",
             "slide": {
@@ -9919,7 +9919,7 @@
             "kind": "tpr",
             "lang": "en",
             "say": "Put the last puzzle piece in place. Click! Now all four, fast! Breathe! Listen! Heart! Puzzle!",
-            "subtitleJa": "さいごの パズルの ピースを はめて。カチッ！ こんどは 4 つ ぜんぶ、はやく！ 深呼吸！ きいて！ むね！ パズル！",
+            "subtitleJa": "さいごの パズルの ピースを はめて。カチッ！ こんどは 4 つ ぜんぶ、はやく！ しんこきゅう！ きいて！ むね！ パズル！",
             "subtitleEn": "Put the last puzzle piece in place. Click! Now all four, fast! Breathe! Listen! Heart! Puzzle!",
             "gesture": "mime",
             "slide": {
@@ -9954,7 +9954,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "What should you do first? Take three deep breaths and calm down.",
-            "subtitleJa": "「さいしょに なにを したら いい？ 3かい 深呼吸して おちつこう。」",
+            "subtitleJa": "「さいしょに なにを したら いい？ 3かい しんこきゅう して おちつこう。」",
             "subtitleEn": "What should you do first? Take three deep breaths and calm down.",
             "gesture": "nod",
             "slide": {
@@ -10002,7 +10002,7 @@
             "kind": "check",
             "lang": "en",
             "say": "It's B! Calm down first. Big feelings are OK, but breathe before you talk. Great job!",
-            "subtitleJa": "こたえは B！ まず おちつこう。大きな 気持ちは あって いい。でも 話す まえに 深呼吸。すばらしい！",
+            "subtitleJa": "こたえは B！ まず おちつこう。大きな 気持ちは あって いい。でも 話す まえに しんこきゅう。すばらしい！",
             "subtitleEn": "It's B! Calm down first. Big feelings are OK, but breathe before you talk. Great job!",
             "gesture": "clap",
             "slide": {
@@ -10051,7 +10051,7 @@
           },
           {
             "en": "Why do you think so? ― Because we can see the sunrise from Heart Hill.",
-            "ja": "どうして そう 思うの？ ― ハートの丘から 日の出が 見られるから。"
+            "ja": "どうして そう 思うの？ ― ハートの おかから 日の出が 見られるから。"
           },
           {
             "en": "OK, you've persuaded me! ― Yay! Thank you!",
@@ -10128,7 +10128,7 @@
         },
         {
           "en": "hilltop",
-          "ja": "丘の てっぺん",
+          "ja": "おかの てっぺん",
           "emoji": "⛰️"
         }
       ],
@@ -10140,7 +10140,7 @@
           {
             "speaker": "Riko",
             "en": "Grandma Rowan says the sunrise from Heart Hill is amazing. Wouldn't it be better if we left early?",
-            "ja": "ローワンおばあさんが、ハートの丘から 見る 日の出は すごいって。早く 出た ほうが よくない？"
+            "ja": "ローワンおばあさんが、ハートの おかから 見る 日の出は すごいって。早く 出た ほうが よくない？"
           },
           {
             "speaker": "Haru",
@@ -10160,17 +10160,17 @@
           {
             "speaker": "Riko",
             "en": "Because we can see the sunrise from Heart Hill, and in the afternoon it gets hot.",
-            "ja": "ハートの丘から 日の出が 見られるし、ごごは あつく なるから。"
+            "ja": "ハートの おかから 日の出が 見られるし、ごごは あつく なるから。"
           },
           {
             "speaker": "Birimo",
             "en": "But what about pancakes? I can't climb a hill without pancakes!",
-            "ja": "でも パンケーキは？ パンケーキ なしで 丘なんて のぼれないよ！"
+            "ja": "でも パンケーキは？ パンケーキ なしで おかなんて のぼれないよ！"
           },
           {
             "speaker": "Riko",
             "en": "We can take them with us and have a picnic on the hilltop!",
-            "ja": "もって いって、丘の てっぺんで ピクニック しよう！"
+            "ja": "もって いって、おかの てっぺんで ピクニック しよう！"
           },
           {
             "speaker": "Birimo",
@@ -10440,7 +10440,7 @@
             "kind": "words",
             "lang": "en",
             "say": "Hilltop. The very top of a hill. You can see so far away. Hilltop.",
-            "subtitleJa": "hilltop。丘の いちばん うえ。とおくまで 見えるよ。丘の てっぺん。",
+            "subtitleJa": "hilltop。おかの いちばん うえ。とおくまで 見えるよ。おかの てっぺん。",
             "subtitleEn": "Hilltop. The very top of a hill. You can see so far away. Hilltop.",
             "gesture": "point",
             "slide": {
@@ -10456,7 +10456,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "At dinner, Riko says, The sunrise from Heart Hill is amazing. Wouldn't it be better if we left early? Haru yawns. Early? I was planning to sleep late!",
-            "subtitleJa": "ばんごはんの とき、リコちゃん「ハートの丘から 見る 日の出は すごいんだって。早く 出た ほうが よくない？」 ハルくんは あくび。「早くって？ ねぼう する つもり だったのに！」",
+            "subtitleJa": "ばんごはんの とき、リコちゃん「ハートの おかから 見る 日の出は すごいんだって。早く 出た ほうが よくない？」 ハルくんは あくび。「早くって？ ねぼう する つもり だったのに！」",
             "subtitleEn": "At dinner, Riko says, The sunrise from Heart Hill is amazing. Wouldn't it be better if we left early? Haru yawns. Early? I was planning to sleep late!",
             "gesture": "open_hands",
             "slide": {
@@ -10472,7 +10472,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Kiko asks, Why do you think so? Riko says, Because we can see the sunrise from Heart Hill. And we can take pancakes for a picnic! Birimo is over the moon. Haru smiles. OK, you've persuaded me!",
-            "subtitleJa": "キコちゃん「どうして そう 思うの？」 リコちゃん「ハートの丘から 日の出が 見られるから。それに パンケーキを もって いって ピクニック できるよ！」 ビリモは さいこうに うれしい。ハルくんも にっこり。「わかった、きみの いう とおりに するよ！」",
+            "subtitleJa": "キコちゃん「どうして そう 思うの？」 リコちゃん「ハートの おかから 日の出が 見られるから。それに パンケーキを もって いって ピクニック できるよ！」 ビリモは さいこうに うれしい。ハルくんも にっこり。「わかった、きみの いう とおりに するよ！」",
             "subtitleEn": "Kiko asks, Why do you think so? Riko says, Because we can see the sunrise from Heart Hill. And we can take pancakes for a picnic! Birimo is over the moon. Haru smiles. OK, you've persuaded me!",
             "gesture": "open_hands",
             "slide": {
@@ -10607,7 +10607,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Why do you think so? Because we can see the sunrise from Heart Hill.",
-            "subtitleJa": "「どうして そう 思うの？ ハートの丘から 日の出が 見られるから。」",
+            "subtitleJa": "「どうして そう 思うの？ ハートの おかから 日の出が 見られるから。」",
             "subtitleEn": "Why do you think so? Because we can see the sunrise from Heart Hill.",
             "gesture": "nod",
             "slide": {
@@ -11114,7 +11114,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "At the foot of Heart Hill, Birimo says, Let's take the long path along the ridge! Trust me. It'll be worth it. Haru asks, Are you sure? I don't want to miss the sunrise.",
-            "subtitleJa": "ハートの丘の ふもとで ビリモ「おねの ながい みちに しようよ！ しんじて。それだけの ことは あるよ。」 ハルくん「ほんとうに？ 日の出を 見のがしたく ないよ。」",
+            "subtitleJa": "ハートの おかの ふもとで ビリモ「おねの ながい みちに しようよ！ しんじて。それだけの ことは あるよ。」 ハルくん「ほんとうに？ 日の出を 見のがしたく ないよ。」",
             "subtitleEn": "At the foot of Heart Hill, Birimo says, Let's take the long path along the ridge! Trust me. It'll be worth it. Haru asks, Are you sure? I don't want to miss the sunrise.",
             "gesture": "open_hands",
             "slide": {
@@ -11383,7 +11383,7 @@
         },
         {
           "en": "Stroke a big gray beard!",
-          "ja": "大きな 灰色の ひげを なでて！",
+          "ja": "大きな はいいろの ひげを なでて！",
           "action": "あごの 下を ゆっくり なでる",
           "emoji": "🧔"
         },
@@ -11650,7 +11650,7 @@
             "kind": "greet",
             "lang": "en",
             "say": "Hi, everyone! Last time, Birimo said, Trust me. It'll be worth it. And it was! Today, we're back in Heatherbrook, on the village green.",
-            "subtitleJa": "やあ、みんな！ まえの かいは ビリモが「しんじて。それだけの ことは あるよ」と いったね。ほんとうに そうだった！ きょうは ヒーザーブルックの 村の 広場に もどったよ。",
+            "subtitleJa": "やあ、みんな！ まえの かいは ビリモが「しんじて。それだけの ことは あるよ」と いったね。ほんとうに そうだった！ きょうは ヘザーブルックの 村の 広場に もどったよ。",
             "subtitleEn": "Hi, everyone! Last time, Birimo said, Trust me. It'll be worth it. And it was! Today, we're back in Heatherbrook, on the village green.",
             "gesture": "wave",
             "slide": {
@@ -11812,7 +11812,7 @@
             "kind": "tpr",
             "lang": "en",
             "say": "Let's move! Sit on a bench and wave to a friend! Hi! Now stroke a big gray beard. Hmm.",
-            "subtitleJa": "からだを うごかそう！ ベンチに すわって 友だちに 手を ふって！ やあ！ こんどは 大きな 灰色の ひげを なでて。ふむ。",
+            "subtitleJa": "からだを うごかそう！ ベンチに すわって 友だちに 手を ふって！ やあ！ こんどは 大きな はいいろの ひげを なでて。ふむ。",
             "subtitleEn": "Let's move! Sit on a bench and wave to a friend! Hi! Now stroke a big gray beard. Hmm.",
             "gesture": "mime",
             "slide": {
@@ -12854,7 +12854,7 @@
               "answers": [
                 {
                   "en": "Let me tell you why this is a great idea. First, it's good for everyone.",
-                  "ja": "これが いい アイデアの りゆうを おはなし します。まず、みんなの ためになります。",
+                  "ja": "これが すばらしい アイデアだと いう りゆうを おはなし します。まず、みんなの ためになります。",
                   "reply": {
                     "en": "Everyone? Go on.",
                     "ja": "みんなの？ つづけて。"
@@ -12926,7 +12926,7 @@
               "answers": [
                 {
                   "en": "I'm over the moon!",
-                  "ja": "てんにも のぼる きもち！",
+                  "ja": "さいこうに うれしい！",
                   "reply": {
                     "en": "I'm happy for you. You earned it.",
                     "ja": "よかったね。きみの がんばりの おかげ だよ。"
@@ -13445,7 +13445,7 @@
           {
             "speaker": "Riko",
             "en": "She taught me to ride a bike. I kept falling over, but she never got annoyed.",
-            "ja": "自転車の のりかたを おしえて くれたの。わたしは なんども ころんだ けど、ぜんぜん いらいら しなかった。"
+            "ja": "自転車の のりかたを おしえて くれたの。わたしは なんども ころんだ けど、おばさんは ぜんぜん いらいら しなかった。"
           },
           {
             "speaker": "Kiko",
@@ -13636,9 +13636,9 @@
           {
             "kind": "greet",
             "lang": "en",
-            "say": "Hi, everyone! Last time, Mr. Bram said yes to the buddy bench! Today, we're in Grandma Rowan's warm kitchen, with warm milk and Biscuit.",
-            "subtitleJa": "やあ、みんな！ まえの かいは ブラムさんが なかよし ベンチに オーケーして くれたね！ きょうは ローワンおばあさんの あたたかい 台所。あたたかい ミルクと ビスケットも いっしょだよ。",
-            "subtitleEn": "Hi, everyone! Last time, Mr. Bram said yes to the buddy bench! Today, we're in Grandma Rowan's warm kitchen, with warm milk and Biscuit.",
+            "say": "Hi, everyone! Last time, Mr. Bram said yes to the buddy bench! Today, we're in Grandma Rowan's warm kitchen, with warm milk and Biscuit the dog.",
+            "subtitleJa": "やあ、みんな！ まえの かいは ブラムさんが なかよし ベンチに オーケーして くれたね！ きょうは ローワンおばあさんの あたたかい 台所。あたたかい ミルクと、いぬの ビスケットも いっしょだよ。",
+            "subtitleEn": "Hi, everyone! Last time, Mr. Bram said yes to the buddy bench! Today, we're in Grandma Rowan's warm kitchen, with warm milk and Biscuit the dog.",
             "gesture": "wave",
             "slide": {
               "title": "Welcome!",
@@ -14683,7 +14683,7 @@
           },
           {
             "en": "What was school like? ― It was far away, over three hills.",
-            "ja": "学校は どんな ところ でしたか？ ― とおくて、丘を 3 つ こえた ところに あったのよ。"
+            "ja": "学校は どんな ところ でしたか？ ― とおくて、おかを 3 つ こえた ところに あったのよ。"
           }
         ],
         "testPoints": [
@@ -14694,7 +14694,7 @@
       "tpr": [
         {
           "en": "Walk over three hills!",
-          "ja": "丘を 3 つ こえて あるいて！",
+          "ja": "おかを 3 つ こえて あるいて！",
           "action": "ひざを 上げて 上り下りの まね",
           "emoji": "⛰️"
         },
@@ -14785,12 +14785,12 @@
           {
             "speaker": "Birimo",
             "en": "I grew up on a farm right here, with sheep and an old pony. I walked over three hills to school every day!",
-            "ja": "この あたりの 農場で そだったのよ。ヒツジと 年とった ポニーと いっしょに。まいにち 丘を 3 つ こえて 学校へ あるいたの！"
+            "ja": "この あたりの 農場で そだったのよ。ヒツジと 年とった ポニーと いっしょに。まいにち おかを 3 つ こえて 学校へ あるいたの！"
           },
           {
             "speaker": "Haru",
             "en": "Three hills? Wow. Did you have a dream back then?",
-            "ja": "丘 3 つ？ すごい。その ころ、ゆめは ありましたか？"
+            "ja": "おか 3 つ？ すごい。その ころ、ゆめは ありましたか？"
           },
           {
             "speaker": "Birimo",
@@ -15145,7 +15145,7 @@
           {
             "kind": "tpr",
             "say": "Let's move! Walk over three hills! Up the hill, and down the hill!",
-            "subtitleJa": "からだを うごかそう！ 丘を 3 つ こえて あるいて！ 丘を のぼって、おりて！",
+            "subtitleJa": "からだを うごかそう！ おかを 3 つ こえて あるいて！ おかを のぼって、おりて！",
             "gesture": "mime",
             "slide": {
               "title": "Let's move!",
@@ -15179,7 +15179,7 @@
           {
             "kind": "tpr",
             "say": "Speed challenge! Hills! Dog! Lamb! Microphone! Faster! Lamb! Hills! Dog!",
-            "subtitleJa": "スピード チャレンジ！ 丘！ 犬！ 子ヒツジ！ マイク！ もっと はやく！ 子ヒツジ！ 丘！ 犬！",
+            "subtitleJa": "スピード チャレンジ！ おか！ 犬！ 子ヒツジ！ マイク！ もっと はやく！ 子ヒツジ！ おか！ 犬！",
             "gesture": "mime",
             "slide": {
               "title": "Let's move!",
@@ -15230,7 +15230,7 @@
           {
             "kind": "repeat",
             "say": "What was school like? It was far away, over three hills.",
-            "subtitleJa": "「学校は どんな ところ でしたか？」「とおくて、丘を 3 つ こえた ところに あったのよ。」",
+            "subtitleJa": "「学校は どんな ところ でしたか？」「とおくて、おかを 3 つ こえた ところに あったのよ。」",
             "gesture": "nod",
             "slide": {
               "title": "Say it!",
@@ -15262,7 +15262,7 @@
           {
             "kind": "check",
             "say": "Quiz time! Young Rowan walked to school every day. Where was it? A, right next to the farm. B, far away, over three hills. Think!",
-            "subtitleJa": "クイズ！ 小さい ころの ローワンさんは まいにち 学校へ あるいたよ。学校は どこ？ A、農場の すぐ となり。B、とおくて、丘を 3 つ こえた ところ。かんがえて！",
+            "subtitleJa": "クイズ！ 小さい ころの ローワンさんは まいにち 学校へ あるいたよ。学校は どこ？ A、農場の すぐ となり。B、とおくて、おかを 3 つ こえた ところ。かんがえて！",
             "gesture": "think",
             "slide": {
               "title": "Quiz",
@@ -15278,7 +15278,7 @@
           {
             "kind": "check",
             "say": "It's B! Over three hills, in sun, wind and rain. Great listening!",
-            "subtitleJa": "こたえは B！ 晴れの 日も 風の 日も 雨の 日も、丘を 3 つ こえて。よく きけたね！",
+            "subtitleJa": "こたえは B！ 晴れの 日も 風の 日も 雨の 日も、おかを 3 つ こえて。よく きけたね！",
             "gesture": "clap",
             "slide": {
               "title": "Answer",
@@ -15407,7 +15407,7 @@
         },
         {
           "en": "quotation marks",
-          "ja": "引用符（' ' や「」の しるし）",
+          "ja": "いんようふ（' ' や「」の しるし）",
           "emoji": "🔊",
           "abstract": true
         }
@@ -15459,7 +15459,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "リコが ブラムさんの やくを するよ。ブラムさんは 村の 新聞の へんしゅう長。いっしょに ローワンおばあさんの インタビュー記事を 書こう。'～,' she told me. の かたちで ことばを 引用しよう。ブラムさんが「Why is that quote important?」と きいたら りゆうを いおう。見出しの アイデアに「Hmm, I'm not sure.」と いったら べつの 案を 出そう。6 かい いじょう やりとり しよう",
+          "goalJa": "リコが ブラムさんの やくを するよ。ブラムさんは 村の 新聞の へんしゅう長。いっしょに ローワンおばあさんの インタビュー記事を 考えよう。'～,' she told me. の かたちで ことばを 引用しよう。ブラムさんが「Why is that quote important?」と きいたら りゆうを いおう。見出しの アイデアに「Hmm, I'm not sure.」と いったら べつの 案を 出そう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Mr. Bram, the editor of the village newspaper. Our article about Grandma Rowan needs a strong quote. Which quote should we use?",
           "targetExpressions": [
             "'I never gave up,' she told me.",
@@ -15648,8 +15648,8 @@
           },
           {
             "kind": "goal",
-            "say": "Today's goal. Write an article with a quote and a headline. I never gave up, she told me.",
-            "subtitleJa": "きょうの ゴール。引用と 見出しの ある 記事を 書こう。「わたしは けっして あきらめなかった」と おばあさんは 話して くれた。",
+            "say": "Today's goal. Choose a quote and a headline for an article. I never gave up, she told me.",
+            "subtitleJa": "きょうの ゴール。記事に のせる 引用と 見出しを えらぼう。「わたしは けっして あきらめなかった」と おばあさんは 話して くれた。",
             "gesture": "point",
             "slide": {
               "title": "Goal",
@@ -15661,7 +15661,7 @@
               "emoji": "🎯"
             },
             "lang": "en",
-            "subtitleEn": "Today's goal. Write an article with a quote and a headline. I never gave up, she told me."
+            "subtitleEn": "Today's goal. Choose a quote and a headline for an article. I never gave up, she told me."
           },
           {
             "kind": "words",
@@ -15714,7 +15714,7 @@
           {
             "kind": "words",
             "say": "Quotation marks. Little marks around a quote. Bend two fingers, like this. Quotation marks.",
-            "subtitleJa": "quotation marks。引用の まわりに つける 小さな しるし。こう やって ゆびを 2 本 まげてね。引用符。",
+            "subtitleJa": "quotation marks。引用の まわりに つける 小さな しるし。こう やって ゆびを 2 本 まげてね。いんようふ。",
             "gesture": "mime",
             "slide": {
               "title": "Words",
@@ -15764,7 +15764,7 @@
           {
             "kind": "expressions",
             "say": "Here's the point. Put her exact words inside quotation marks. Then say who said them. She told me.",
-            "subtitleJa": "ポイント。おばあさんの ことばを そのまま 引用符の 中に 入れる。それから だれが いったか 書く。she told me。",
+            "subtitleJa": "ポイント。おばあさんの ことばを そのまま いんようふの 中に 入れる。それから だれが いったか 書く。she told me。",
             "gesture": "nod",
             "slide": {
               "title": "Point",
@@ -15964,8 +15964,8 @@
           },
           {
             "kind": "wrap",
-            "say": "Fantastic! You can choose a quote, write it with she told me, and make a catchy headline. Next, go and talk with Riko! See you!",
-            "subtitleJa": "すばらしい！ 引用を えらんで she told me で 書けるし、おぼえやすい 見出しも 作れるね。このあと リコちゃんと おはなし してね！ またね！",
+            "say": "Fantastic! You can choose a quote, say it with she told me, and make a catchy headline. Next, go and talk with Riko! See you!",
+            "subtitleJa": "すばらしい！ 引用を えらんで she told me で いえるし、おぼえやすい 見出しも 作れるね。このあと リコちゃんと おはなし してね！ またね！",
             "gesture": "clap",
             "slide": {
               "title": "Today's wrap-up",
@@ -15977,7 +15977,7 @@
               "emoji": "🌟"
             },
             "lang": "en",
-            "subtitleEn": "Fantastic! You can choose a quote, write it with she told me, and make a catchy headline. Next, go and talk with Riko! See you!"
+            "subtitleEn": "Fantastic! You can choose a quote, say it with she told me, and make a catchy headline. Next, go and talk with Riko! See you!"
           }
         ]
       }
@@ -16124,7 +16124,7 @@
           {
             "speaker": "Birimo",
             "en": "I was over the moon! I ran all the way home, over three hills.",
-            "ja": "天にも のぼる 気持ち だったわ！ 丘を 3 つ こえて、家まで ずっと はしったの。"
+            "ja": "さいこうに うれしかったわ！ おかを 3 つ こえて、家まで ずっと はしったの。"
           },
           {
             "speaker": "Riko",
@@ -16213,7 +16213,7 @@
                   "ja": "しけんに ごうかく した とき、どんな きもち でしたか？",
                   "reply": {
                     "en": "I was over the moon! I ran all the way home.",
-                    "ja": "てんにも のぼる きもち だったよ！ いえまで ずっと はしって かえったんだ。"
+                    "ja": "さいこうに うれしかったよ！ いえまで ずっと はしって かえったんだ。"
                   }
                 },
                 {
@@ -16317,8 +16317,8 @@
         "segments": [
           {
             "kind": "greet",
-            "say": "Hi, everyone! Last time, we wrote our article. Tonight is the Interview Show! The village hall is full, and Finn waves from the front row.",
-            "subtitleJa": "やあ、みなさん！ まえの かいは 記事を 書いたね。こんやは インタビュー番組！ 村の ホールは 人で いっぱい。フィンが いちばん まえの れつで 手を ふって いるよ。",
+            "say": "Hi, everyone! Last time, we planned our article. Tonight is the Interview Show! The village hall is full, and Finn waves from the front row.",
+            "subtitleJa": "やあ、みなさん！ まえの かいは 記事を 考えたね。こんやは インタビュー番組！ 村の ホールは 人で いっぱい。フィンが いちばん まえの れつで 手を ふって いるよ。",
             "gesture": "wave",
             "slide": {
               "title": "Welcome!",
@@ -16328,7 +16328,7 @@
               "emoji": "🎙️"
             },
             "lang": "en",
-            "subtitleEn": "Hi, everyone! Last time, we wrote our article. Tonight is the Interview Show! The village hall is full, and Finn waves from the front row."
+            "subtitleEn": "Hi, everyone! Last time, we planned our article. Tonight is the Interview Show! The village hall is full, and Finn waves from the front row."
           },
           {
             "kind": "goal",
@@ -16429,7 +16429,7 @@
           {
             "kind": "expressions",
             "say": "Haru asks, What was it like on rainy days? Grandma Rowan says, Wet! Very wet! But I sang songs to keep going. Kiko asks about the exam. Grandma Rowan says, I was over the moon!",
-            "subtitleJa": "ハルくん「雨の 日は どう でしたか？」 おばあさん「びしょぬれ！ ほんとに びしょぬれ！ でも 歌を うたって あるきつづけたの。」 キコちゃんは しけんの ことを きくよ。おばあさん「天にも のぼる 気持ち だったわ！」",
+            "subtitleJa": "ハルくん「雨の 日は どう でしたか？」 おばあさん「びしょぬれ！ ほんとに びしょぬれ！ でも 歌を うたって あるきつづけたの。」 キコちゃんは しけんの ことを きくよ。おばあさん「さいこうに うれしかったわ！」",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
@@ -16817,11 +16817,11 @@
           {
             "speaker": "Kiko",
             "en": "I agree, but they're fun. And now I'm over the moon, because I got two points!",
-            "ja": "そうだね、でも たのしい。それに 2 点 とれたから、天にも のぼる 気持ち！"
+            "ja": "そうだね、でも たのしい。それに 2 点 とれたから、さいこうに うれしい！"
           }
         ],
         "aiTask": {
-          "goalJa": "ビリモが ローワンおばあさんの 慣用句クイズの やくを するよ。ローワンおばあさんの 慣用句クイズに こたえよう。It means ～. で いみを いおう。おばあさんが「When do you feel that way?」と きいたら、自分の 場面で その 慣用句を つかって みよう。まちがえても「Good try!」で もう いちど ちょうせん。6 かい いじょう やりとり しよう",
+          "goalJa": "ビリモが ローワンおばあさんの やくを するよ。ローワンおばあさんの 慣用句クイズに こたえよう。It means ～. で いみを いおう。おばあさんが「When do you feel that way?」と きいたら、自分の 場面で その 慣用句を つかって みよう。まちがえても「Good try!」で もう いちど ちょうせん。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Grandma Rowan. Welcome to my Heart Idiom Quiz! First question. What does feel blue mean?",
           "targetExpressions": [
             "Learning English is a piece of cake now? Not yet!",
@@ -17021,7 +17021,7 @@
             "kind": "words",
             "lang": "en",
             "say": "Quiz bell. Ding! Ring it when you know the answer. Quiz bell.",
-            "subtitleJa": "quiz bell。チーン！ こたえが わかったら ならしてね。クイズの ベル。",
+            "subtitleJa": "quiz bell。チリン！ こたえが わかったら ならしてね。クイズの ベル。",
             "gesture": "mime",
             "slide": {
               "title": "Words",
@@ -17052,7 +17052,7 @@
           {
             "kind": "words",
             "lang": "en",
-            "say": "Scone. A little round bread. Yum, with jam! Scone.",
+            "say": "Scone. A little round piece of bread. Yum, with jam! Scone.",
             "subtitleJa": "scone。小さな まるい パン。ジャムを つけて、おいしい！ スコーン。",
             "gesture": "mime",
             "slide": {
@@ -17063,13 +17063,13 @@
               "emoji": "🧁"
             },
             "pauseMs": 2000,
-            "subtitleEn": "Scone. A little round bread. Yum, with jam! Scone."
+            "subtitleEn": "Scone. A little round piece of bread. Yum, with jam! Scone."
           },
           {
             "kind": "expressions",
             "lang": "en",
             "say": "Welcome to the Heart Idiom Quiz! What does feel blue mean? Kiko rings first. Ding! It means feel sad. Correct!",
-            "subtitleJa": "こころの かんようく クイズへ ようこそ！「feel blue って どういう いみ？」 キコちゃんが いちばんに ならす。「チーン！ かなしい 気持ちに なる って いみ。」 せいかい！",
+            "subtitleJa": "こころの かんようく クイズへ ようこそ！「feel blue って どういう いみ？」 キコちゃんが いちばんに ならす。「チリン！ かなしい 気持ちに なる って いみ。」 せいかい！",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
@@ -17152,7 +17152,7 @@
             "kind": "tpr",
             "lang": "en",
             "say": "Let's move! Ring the quiz bell! Ding! Now flutter your hands like butterflies!",
-            "subtitleJa": "からだを うごかそう！ クイズの ベルを ならして！ チーン！ こんどは ちょうちょの ように 手を ひらひら！",
+            "subtitleJa": "からだを うごかそう！ クイズの ベルを ならして！ チリン！ こんどは ちょうちょの ように 手を ひらひら！",
             "gesture": "mime",
             "slide": {
               "title": "Let's move!",
@@ -17660,8 +17660,8 @@
           {
             "kind": "goal",
             "lang": "en",
-            "say": "Today's goal. Write a letter from your heart. I wanted to tell you how much you mean to me.",
-            "subtitleJa": "きょうの ゴール。こころを こめて 手紙を 書こう。「あなたが わたしに とって どれだけ だいじか、つたえたかったの。」",
+            "say": "Today's goal. Make a letter from your heart and say it aloud. I wanted to tell you how much you mean to me.",
+            "subtitleJa": "きょうの ゴール。こころを こめた 手紙の ことばを 考えて、声に 出して いおう。「あなたが わたしに とって どれだけ だいじか、つたえたかったの。」",
             "gesture": "point",
             "slide": {
               "title": "Goal",
@@ -17672,7 +17672,7 @@
               ],
               "emoji": "🎯"
             },
-            "subtitleEn": "Today's goal. Write a letter from your heart. I wanted to tell you how much you mean to me."
+            "subtitleEn": "Today's goal. Make a letter from your heart and say it aloud. I wanted to tell you how much you mean to me."
           },
           {
             "kind": "words",
@@ -17758,7 +17758,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Kiko opens up. Then she writes, I wanted to tell you how much you mean to me. Her gray cloud melts into sunshine. At the end, she writes, Please write back soon!",
-            "subtitleJa": "キコちゃんは 気持ちを 話した。そして 書いたよ。「あなたが わたしに とって どれだけ だいじか、つたえたかったの。」 灰色の 雲が とけて お日さまに。さいごに「すぐに おへんじ ちょうだいね！」",
+            "subtitleJa": "キコちゃんは 気持ちを 話した。そして 書いたよ。「あなたが わたしに とって どれだけ だいじか、つたえたかったの。」 はいいろの 雲が とけて お日さまに。さいごに「すぐに おへんじ ちょうだいね！」",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
@@ -17971,8 +17971,8 @@
           {
             "kind": "wrap",
             "lang": "en",
-            "say": "Beautiful work! You can write a letter from your heart and tell someone how much they mean to you. Next, go and talk with Haru! See you!",
-            "subtitleJa": "すてきだったよ！ こころを こめた 手紙が 書けて、あいてが どれだけ だいじか つたえられるね。このあと ハルくんと おはなし してね！ バイバイ！",
+            "say": "Beautiful work! You can share words from your heart and tell someone how much they mean to you. Next, go and talk with Haru! See you!",
+            "subtitleJa": "すてきだったよ！ こころを こめた ことばを いえて、あいてが どれだけ だいじか つたえられるね。このあと ハルくんと おはなし してね！ バイバイ！",
             "gesture": "clap",
             "slide": {
               "title": "Today's wrap-up",
@@ -17983,7 +17983,7 @@
               ],
               "emoji": "🌟"
             },
-            "subtitleEn": "Beautiful work! You can write a letter from your heart and tell someone how much they mean to you. Next, go and talk with Haru! See you!"
+            "subtitleEn": "Beautiful work! You can share words from your heart and tell someone how much they mean to you. Next, go and talk with Haru! See you!"
           }
         ]
       }
@@ -19375,7 +19375,7 @@
         },
         {
           "en": "Hold hands and climb the hill!",
-          "ja": "手を つないで 丘を のぼって！",
+          "ja": "手を つないで おかを のぼって！",
           "action": "となりの 人と 手を つないで 足ぶみ",
           "emoji": "⛰️"
         },
@@ -19415,7 +19415,7 @@
           "on cloud nine",
           "helpful"
         ],
-        "tipJa": "ワールド38 の まとめ。annoyed（n が 2つ。むっと した）、turn to（TURN を つよく。こまった とき たよる）、Congratulations（↗↘ 明るく 大きく）、on cloud nine（9 番の 雲の 上 ＝ さいこうに しあわせ）、helpful（-ful ＝ やくに 立つ）。"
+        "tipJa": "ワールド38 の まとめ。annoyed（n が 2つ。むっと した）、turn to（TURN を つよく。こまった とき たよる）、Congratulations（↗↘ 明るく 大きく）、on cloud nine（9 番の 雲の 上 ＝ 天にも のぼる 気持ち）、helpful（-ful ＝ やくに 立つ）。"
       },
       "vocab": [
         {
@@ -19433,7 +19433,7 @@
         },
         {
           "en": "round table",
-          "ja": "まるい テーブル・円卓",
+          "ja": "まるい テーブル・えんたく",
           "emoji": "⭕",
           "abstract": true
         },
@@ -19467,7 +19467,7 @@
           {
             "speaker": "Birimo",
             "en": "I learned that I'm over the moon about pancakes! And about friends, of course.",
-            "ja": "ぼくは パンケーキで 天にも のぼる 気持ちに なれるって まなんだ！ もちろん 友だちでもね。"
+            "ja": "ぼくは パンケーキで さいこうに うれしく なれるって まなんだ！ もちろん 友だちでもね。"
           },
           {
             "speaker": "Kiko",
@@ -19501,7 +19501,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ビリモが パフの やくを するよ。パフと ハートの丘の フェスティバルで ワールド38 を ふりかえろう。気持ちの ことば・きく こと・あやまる こと・せっとく・インタビューの なかから、いちばん だいじだと 思う ことを りゆうと いっしょに 話そう。パフが「How are you really feeling?」と きいたら 気持ちを くわしく いおう。パフが「Why?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
+          "goalJa": "ビリモが パフの やくを するよ。パフと ハートの おかの フェスティバルで ワールド38 を ふりかえろう。気持ちの ことば・きく こと・あやまる こと・せっとく・インタビューの なかから、いちばん だいじだと 思う ことを りゆうと いっしょに 話そう。パフが「How are you really feeling?」と きいたら 気持ちを くわしく いおう。パフが「Why?」と きいたら りゆうを いおう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Puff. Welcome to the Heart Festival on Heart Hill! Who wants to share what they learned?",
           "targetExpressions": [
             "Words can heal hearts.",
@@ -19651,7 +19651,7 @@
                   "ja": "ほんとうは どんな きもち？",
                   "reply": {
                     "en": "I'm over the moon! The rainbow is back!",
-                    "ja": "てんにも のぼる きもち！ にじが もどったから！"
+                    "ja": "さいこうに うれしい！ にじが もどったから！"
                   }
                 }
               ]
@@ -19677,7 +19677,7 @@
             "kind": "greet",
             "lang": "en",
             "say": "Hello, everyone! Last time, Haru said, That must be hard for you. Today is the Heart Festival on Heart Hill! The whole village climbs up together.",
-            "subtitleJa": "みんな、こんにちは！ まえの かいは ハルくんが「それは つらいよね」と いったね。きょうは ハートの丘で こころの フェスティバル！ 村の みんなで いっしょに のぼるよ。",
+            "subtitleJa": "みんな、こんにちは！ まえの かいは ハルくんが「それは つらいよね」と いったね。きょうは ハートの おかで こころの フェスティバル！ 村の みんなで いっしょに のぼるよ。",
             "gesture": "wave",
             "slide": {
               "title": "Welcome!",
@@ -19741,7 +19741,7 @@
             "kind": "words",
             "lang": "en",
             "say": "Round table. A big table shaped like a circle. Everyone sits around it. Round table.",
-            "subtitleJa": "round table。大きな まるい テーブル。みんなで まわりに すわるよ。円卓。",
+            "subtitleJa": "round table。大きな まるい テーブル。みんなで まわりに すわるよ。えんたく。",
             "gesture": "mime",
             "slide": {
               "title": "Words",
@@ -19838,7 +19838,7 @@
             "kind": "phonics",
             "lang": "en",
             "say": "On cloud nine means super happy. Helpful ends in f, u, l. Your turn! Annoyed. Turn to. Congratulations! Helpful.",
-            "subtitleJa": "on cloud nine は さいこうに しあわせ。helpful は さいごが f、u、l。あなたの ばん！ annoyed。turn to。Congratulations! helpful。",
+            "subtitleJa": "on cloud nine は 天にも のぼる 気持ち。helpful は さいごが f、u、l。あなたの ばん！ annoyed。turn to。Congratulations! helpful。",
             "gesture": "mime",
             "slide": {
               "title": "Sounds",
@@ -19871,7 +19871,7 @@
             "kind": "tpr",
             "lang": "en",
             "say": "Hold hands and climb the hill! Step, step. Now draw a big rainbow in the air!",
-            "subtitleJa": "手を つないで 丘を のぼって！ いち、に。こんどは 空中に 大きな にじを かいて！",
+            "subtitleJa": "手を つないで おかを のぼって！ いち、に。こんどは 空中に 大きな にじを かいて！",
             "gesture": "mime",
             "slide": {
               "title": "Let's move!",
@@ -19888,7 +19888,7 @@
             "kind": "tpr",
             "lang": "en",
             "say": "And last, bow and say thank you! Thank you, Heatherbrook!",
-            "subtitleJa": "さいごに おじぎ して ありがとうと いって！ ありがとう、ヒーザーブルック！",
+            "subtitleJa": "さいごに おじぎ して ありがとうと いって！ ありがとう、ヘザーブルック！",
             "gesture": "mime",
             "slide": {
               "title": "Let's move!",

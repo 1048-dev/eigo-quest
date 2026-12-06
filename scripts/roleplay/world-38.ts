@@ -40,7 +40,7 @@ export const WORLD_38: LessonRolePlay[] = [
   L(1112, "birimo", [
     T("Let's pretend I'm Grandma Rowan. Good morning, dear! Here are some warm pancakes, and here's the syrup. How do you feel about the pancakes?", "ぼくは ローワンおばあさんって ことに しよう。おはよう！ あたたかい パンケーキと シロップ だよ。パンケーキは どう だい？", [
       ["I'm thrilled! They smell so good.", "すごく わくわく する！ とても いい におい。", "Oh, I'm so glad! Eat them while they're warm.", "おや、うれしいね！ あたたかい うちに おたべ。"],
-      ["I'm not just happy. I'm over the moon!", "うれしい だけ じゃ ないよ。てんにも のぼる きもち！", "Over the moon! Ho ho, that's wonderful.", "てんにも のぼる きもち！ ほっほっ、すばらしいね。"],
+      ["I'm not just happy. I'm over the moon!", "うれしい だけ じゃ ないよ。さいこうに しあわせ！", "Over the moon! Ho ho, that's wonderful.", "さいこうに しあわせ！ ほっほっ、すばらしいね。"],
     ]),
     T("Why do you feel that way, dear?", "どうして そんな きもち なんだい？", [
       ["Because pancakes are my favorite breakfast.", "パンケーキが いちばん すきな あさごはん だから。", "Then you can have as many as you like!", "それなら すきな だけ おたべ！"],
@@ -56,7 +56,7 @@ export const WORLD_38: LessonRolePlay[] = [
     ]),
     T("Now let's switch! You're Grandma Rowan, and I'm a hungry guest. Here I am at your table!", "こんどは こうたい！ きみが ローワンおばあさんで、ぼくが おなかを すかせた おきゃくさん。テーブルに すわったよ！", [
       ["Good morning! Here are some pancakes. How do you feel about the pancakes?", "おはよう！ パンケーキを どうぞ。パンケーキは どう？", "I'm thrilled! I want to eat ten of them!", "すごく わくわく する！ 10まい たべたい！"],
-      ["Welcome, dear! How do you feel about the pancakes?", "いらっしゃい！ パンケーキは どう？", "I'm over the moon! They look perfect.", "てんにも のぼる きもち！ とっても おいしそう。"],
+      ["Welcome, dear! How do you feel about the pancakes?", "いらっしゃい！ パンケーキは どう？", "I'm over the moon! They look perfect.", "さいこうに しあわせ！ とっても おいしそう。"],
     ]),
     T("Let's switch back! I'm Grandma Rowan again. Would you like another pancake, dear?", "また こうたい！ ぼくは また ローワンおばあさん。パンケーキを もう 1まい どう だい？", [
       ["Yes, please! I'm thrilled about these pancakes.", "うん、おねがい！ この パンケーキ、ほんとうに さいこう。", "Here you go. Eat as much as you like!", "はい どうぞ。たくさん おたべ！"],
@@ -65,7 +65,7 @@ export const WORLD_38: LessonRolePlay[] = [
   ], ["Look, the whole kitchen is full of sunshine now!", "みて、だいどころ じゅうが おひさまで いっぱいだよ！"]),
 
   L(1113, "haru", [
-    T("Let's pretend I'm Puff. Oh no! Biscuit the sheepdog just ran off with your sock! How are you really feeling?", "ぼくは パフって ことに しよう。たいへん！ ひつじいぬの ビスケットが きみの くつしたを もって いっちゃった！ ほんとうは どんな きもち？", [
+    T("Let's pretend I'm Puff. Oh no! Biscuit the sheepdog just ran off with your sock! How are you really feeling?", "ぼくは パフって ことに しよう。たいへん！ ぼくようけんの ビスケットが きみの くつしたを もって いっちゃった！ ほんとうは どんな きもち？", [
       ["I'm a little annoyed, not angry.", "ちょっと イライラ してる。おこっては いないよ。", "I see. He thinks it's a game!", "そうか。ビスケットは あそびだと おもって いるんだね！"],
       ["I'm angry! That's my favorite sock!", "おこってる！ いちばん すきな くつした なのに！", "Oh dear. Look, a little cloud is rumbling over you!", "あらら。みて、きみの うえで ちいさな くもが ゴロゴロ いってる！"],
     ]),
@@ -95,7 +95,7 @@ export const WORLD_38: LessonRolePlay[] = [
     ]),
     T("Everyone on the village green laughed. How did you feel when everyone laughed?", "むらの ひろばの みんなが わらったね。みんなが わらった とき どんな きもち だった？", [
       ["I felt better, because they were kind.", "きもちが らくに なったよ。みんな やさしかったから。", "Kind laughs are the best. They laughed with you, not at you.", "やさしい わらいは いいね。きみを ばかに したんじゃ なくて、いっしょに わらったんだ。"],
-      ["At first I felt shy, but a boy helped me up.", "さいしょは はずかしかったけど、おとこのこが おこして くれたの。", "How nice! He said that puddle catches everybody.", "やさしいね！ あの みずたまりでは だれでも すべるって いってたよ。"],
+      ["At first I felt shy, but a girl helped me up.", "さいしょは はずかしかったけど、おんなのこが おこして くれたの。", "How nice! And a boy said that puddle catches everybody.", "やさしいね！ それに おとこのこが、あの みずたまりでは だれでも すべるって いってたよ。"],
     ]),
     T("So, how would you describe your feelings today?", "それで、きょうの きもちを ことばに すると どう なる？", [
       ["I was so embarrassed, but then I felt relieved.", "すごく はずかしかったけど、そのあと ほっと したよ。", "Relieved! Look, the sun is coming out again.", "ほっと した！ みて、また おひさまが でて きたよ。"],
@@ -173,7 +173,7 @@ export const WORLD_38: LessonRolePlay[] = [
     T("Tell me about a time you were nervous!", "きみが きんちょう した ときの こと、おしえて！", [
       ["At my first piano recital, my hands were shaking.", "はじめての ピアノの はっぴょうかいで、てが ふるえて いたの。", "Your hands were shaking? That's exactly what I'm scared of!", "てが ふるえて いたの？ わたしが こわいのも それ なの！"],
       ["At my first swimming race, my legs were shaking.", "はじめての すいえいの レースで、あしが ふるえて いたの。", "A swimming race! That sounds scary.", "すいえいの レース！ こわそう。"],
-      ["At my first 〇〇 game, I was so nervous.", "はじめての 〇〇 の しあいで、すごく きんちょう したの。", "I know that feeling, too!", "その きもち、わたしも わかるわ！"],
+      ["At my first soccer game, I was so nervous.", "はじめての サッカーの しあいで、すごく きんちょう したの。", "I know that feeling, too!", "その きもち、わたしも わかるわ！"],
     ]),
     T("How did you feel at that moment?", "その とき、どんな きもち だった？", [
       ["Terrible at first. I wanted to run away.", "さいしょは さいあく。にげだしたかった。", "Me too! That's how I feel now.", "わたしも！ いまの わたしが そう なの。"],
@@ -509,7 +509,7 @@ export const WORLD_38: LessonRolePlay[] = [
       ["We'd like 〇〇 for the village.", "むらに 〇〇 が ほしいです。", "Oh, that's a new idea.", "おや、あたらしい アイデア だね。"],
     ]),
     T("Why should we do it?", "どうして それを やる べき なんだい？", [
-      ["Let me tell you why this is a great idea. First, it's good for everyone.", "これが いい アイデアの りゆうを おはなし します。まず、みんなの ためになります。", "Everyone? Go on.", "みんなの？ つづけて。"],
+      ["Let me tell you why this is a great idea. First, it's good for everyone.", "これが すばらしい アイデアだと いう りゆうを おはなし します。まず、みんなの ためになります。", "Everyone? Go on.", "みんなの？ つづけて。"],
       ["First, it's a great way for people to meet each other.", "まず、ひとと ひとが であう きっかけに なります。", "Meeting each other is important.", "であう ことは たいせつ だね。"],
     ]),
     T("Well, I'm not sure. It takes time and money. Any more reasons?", "でも、どうかな。じかんも おかねも かかるよ。ほかに りゆうは あるかい？", [
@@ -521,7 +521,7 @@ export const WORLD_38: LessonRolePlay[] = [
       ["Don't worry. Everyone raised their hands. So, it's a yes!", "しんぱい しないで。みんなが てを あげたよ。だから、イエス！", "Hooray! Thank you so much!", "ばんざい！ ほんとうに ありがとう！"],
     ]),
     T("Let's switch back! I'm Mr. Bram again. The village voted, and the answer is yes! How do you feel?", "また こうたい！ わたしは また ブラムさん。むらの みんなが とうひょう して、こたえは イエス だよ！ どんな きもち かい？", [
-      ["I'm over the moon!", "てんにも のぼる きもち！", "I'm happy for you. You earned it.", "よかったね。きみの がんばりの おかげ だよ。"],
+      ["I'm over the moon!", "さいこうに うれしい！", "I'm happy for you. You earned it.", "よかったね。きみの がんばりの おかげ だよ。"],
       ["I'm so proud! It was worth it.", "すごく じまんに おもう！ がんばった かいが あった。", "It was. Your speech was wonderful.", "そうだね。きみの スピーチは すばらしかった。"],
     ]),
   ], ["Look out the window! The green stripe came back to the rainbow!", "まどの そとを みて！ にじに みどりの しまが もどって きたよ！"]),
@@ -638,7 +638,7 @@ export const WORLD_38: LessonRolePlay[] = [
       ["What was your childhood like?", "こどもの ころは どう でしたか？", "I grew up right here, with sheep and an old pony.", "この ばしょで そだったんだよ。ひつじと としとった ポニーと いっしょに。"],
     ]),
     T("Oh, those were happy days. Ask me a follow-up question!", "ああ、たのしい まいにち だったよ。もう ひとつ ふかい しつもんを して！", [
-      ["How did you feel when you passed the exam?", "しけんに ごうかく した とき、どんな きもち でしたか？", "I was over the moon! I ran all the way home.", "てんにも のぼる きもち だったよ！ いえまで ずっと はしって かえったんだ。"],
+      ["How did you feel when you passed the exam?", "しけんに ごうかく した とき、どんな きもち でしたか？", "I was over the moon! I ran all the way home.", "さいこうに うれしかったよ！ いえまで ずっと はしって かえったんだ。"],
       ["Who helped you when things were hard?", "たいへんな とき、だれが たすけて くれましたか？", "My friends. I was never alone.", "ともだち だよ。ひとりぼっちに なった ことは なかったね。"],
     ]),
     T("The show is almost over. How will you end it?", "ばんぐみは もう すぐ おわりよ。どう やって しめくくる？", [
@@ -783,7 +783,7 @@ export const WORLD_38: LessonRolePlay[] = [
     ]),
     T("Now let's switch! You're Puff, and I'm a festival guest. Ask everyone the big question!", "こんどは こうたい！ きみが パフで、ぼくが フェスティバルの おきゃくさん。みんなに だいじな しつもんを して！", [
       ["Who wants to share what they learned?", "まなんだ ことを はなしたい ひとは？", "I do! I learned that feelings are like weather.", "はい！ きもちは てんきに にて いるって まなんだよ。"],
-      ["How are you really feeling?", "ほんとうは どんな きもち？", "I'm over the moon! The rainbow is back!", "てんにも のぼる きもち！ にじが もどったから！"],
+      ["How are you really feeling?", "ほんとうは どんな きもち？", "I'm over the moon! The rainbow is back!", "さいこうに うれしい！ にじが もどったから！"],
     ]),
   ], ["Let's switch back! I'm Puff again. Look, a huge hall above the clouds! I think a new adventure is calling you!", "また こうたい！ ぼくは また パフ。みて、くもの うえに おおきな ホールが！ あたらしい ぼうけんが よんで いるみたい！"]),
 ];
