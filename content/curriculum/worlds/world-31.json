@@ -8,7 +8,7 @@
       "world": 31,
       "reviewed": "run9",
       "title": "The Corridor of Time",
-      "titleJa": "ときの回廊",
+      "titleJa": "ときの かいろう",
       "school": {
         "grade": "高校初級",
         "topic": "Each door opens to a different time.：みらい都市の ひろばの 下の とけいの とびらから、ときの回廊に 入る",
@@ -21,11 +21,11 @@
           },
           {
             "en": "Welcome to the Corridor of Time!",
-            "ja": "ときの回廊へ ようこそ！"
+            "ja": "ときの かいろうへ ようこそ！"
           },
           {
             "en": "Who are you? ― I'm Old Tock, the keeper of the corridor.",
-            "ja": "あなたは だれ？ ― わしは オールド・トック、回廊の ばんにんじゃ。"
+            "ja": "あなたは だれ？ ― わしは オールド・トック、かいろうの ばんにんじゃ。"
           }
         ],
         "testPoints": [
@@ -78,7 +78,7 @@
       "vocab": [
         {
           "en": "corridor",
-          "ja": "ろうか・回廊",
+          "ja": "ろうか・かいろう",
           "emoji": "🏛️",
           "core": true,
           "abstract": true
@@ -103,7 +103,7 @@
       "teacherScript": "Hello, everyone! Last time, we said, The future is something that we create together. Then the clock door under the square opened. Today, we walk down some old stone stairs. Tick, tock. Tick, tock. At the bottom, there is a very long hallway. It is full of doors. Each door has a different picture on it. Then a tall grandfather clock walks toward us! His pendulum swings from side to side, and his face is round and kind. He bows and says, Welcome to the Corridor of Time! I'm Old Tock, the keeper of the corridor. Each door opens to a different time. Say it with me. Each door opens to a different time. Great! Old Tock gives us an old paper map. It's the Time Map! There are six empty holes on it, and they are shaped like gears. Let's read the note on the back of the map. \"The Time Map. This map belongs to brave travelers who want to learn about the past. Open the doors, listen to the people, and ask good questions. Find out how people lived, worked, and played long ago. When you finish each part of your journey, a golden gear will click into one of the six holes. When all six gears shine, the last door will open. Take your time, and enjoy every door. Old Tock, Keeper of the Corridor.\" How many holes are there on the map? Six. What happens when all six gears shine? The last door will open. Now, phonics. Today, we change a verb into a noun. These verbs end in t. Add i, o, n, and t, i, o, n says shun. Invent, invention. Protect, protection. Collect, collection. Connect, connection. This corridor is a connection between now and long ago. Next time, we will open the first door and walk on a very old road!",
       "conversation": {
         "scene": "The friends enter the Corridor of Time and meet Old Tock",
-        "sceneJa": "ひろばの 下の ときの回廊に 入って、オールド・トックに であう",
+        "sceneJa": "ひろばの 下の ときの かいろうに 入って、オールド・トックに であう",
         "lines": [
           {
             "speaker": "Haru",
@@ -118,7 +118,7 @@
           {
             "speaker": "Birimo",
             "en": "I'm playing Old Tock! I'm Old Tock, the keeper of the corridor. Welcome to the Corridor of Time!",
-            "ja": "ぼくが オールド・トックの やく！ わしは オールド・トック、回廊の ばんにんじゃ。ときの回廊へ ようこそ！"
+            "ja": "ぼくが オールド・トックの やく！ わしは オールド・トック、かいろうの ばんにんじゃ。ときの かいろうへ ようこそ！"
           },
           {
             "speaker": "Riko",
@@ -413,7 +413,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "A tall clock bows. Birimo says, I'm playing Old Tock! I'm Old Tock, the keeper of the corridor. Welcome to the Corridor of Time!",
-            "subtitleJa": "せの たかい とけいが おじぎを したよ。ビリモ「ぼくが オールド・トックの やく！ わしは オールド・トック、回廊の ばんにんじゃ。ときの回廊へ ようこそ！」",
+            "subtitleJa": "せの たかい とけいが おじぎを したよ。ビリモ「ぼくが オールド・トックの やく！ わしは オールド・トック、かいろうの ばんにんじゃ。ときの かいろうへ ようこそ！」",
             "subtitleEn": "A tall clock bows. Birimo says, I'm playing Old Tock! I'm Old Tock, the keeper of the corridor. Welcome to the Corridor of Time!",
             "gesture": "open_hands",
             "slide": {
@@ -566,7 +566,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Welcome to the Corridor of Time!",
-            "subtitleJa": "「ときの回廊へ ようこそ！」",
+            "subtitleJa": "「ときの かいろうへ ようこそ！」",
             "subtitleEn": "Welcome to the Corridor of Time!",
             "gesture": "nod",
             "slide": {
@@ -582,7 +582,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Who are you? I'm Old Tock, the keeper of the corridor.",
-            "subtitleJa": "「あなたは だれ？ ― わしは オールド・トック、回廊の ばんにんじゃ。」",
+            "subtitleJa": "「あなたは だれ？ ― わしは オールド・トック、かいろうの ばんにんじゃ。」",
             "subtitleEn": "Who are you? I'm Old Tock, the keeper of the corridor.",
             "gesture": "nod",
             "slide": {
@@ -598,7 +598,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Your turn! Make up a fun name. Who are you? I'm Captain Gear, the keeper of the corridor!",
-            "subtitleJa": "あなたの ばん！ たのしい なまえを つくってね。「あなたは だれ？ ― わたしは キャプテン・ギア、回廊の ばんにん！」",
+            "subtitleJa": "あなたの ばん！ たのしい なまえを つくってね。「あなたは だれ？ ― わたしは キャプテン・ギア、かいろうの ばんにん！」",
             "subtitleEn": "Your turn! Make up a fun name. Who are you? I'm Captain Gear, the keeper of the corridor!",
             "gesture": "open_hands",
             "slide": {
@@ -1706,9 +1706,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Haru asks, How did people talk to faraway friends? Riko says, They wrote letters. And it took a week for a letter to arrive. Kiko says, Waiting sounds exciting, too!",
-            "subtitleJa": "ハルくん「とおくの ともだちと どうやって はなしたの？」 リコちゃん「てがみを かいたんだよ。てがみが とどくまで 1しゅうかん かかったの。」 キコちゃん「まつのも わくわくしそう！」",
-            "subtitleEn": "Haru asks, How did people talk to faraway friends? Riko says, They wrote letters. And it took a week for a letter to arrive. Kiko says, Waiting sounds exciting, too!",
+            "say": "Haru asks, How did people talk to faraway friends? Riko says, They wrote letters. Haru says, It took a week for a letter to arrive. Kiko says, Waiting sounds exciting, too!",
+            "subtitleJa": "ハルくん「とおくの ともだちと どうやって はなしたの？」 リコちゃん「てがみを かいたんだよ。」 ハルくん「てがみが とどくまで 1しゅうかん かかったんだ。」 キコちゃん「まつのも わくわくしそう！」",
+            "subtitleEn": "Haru asks, How did people talk to faraway friends? Riko says, They wrote letters. Haru says, It took a week for a letter to arrive. Kiko says, Waiting sounds exciting, too!",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
@@ -2176,7 +2176,7 @@
                   "ja": "むかしの おもちゃと いまの おもちゃ、どっちが すき？",
                   "reply": {
                     "en": "Old toys! My top spins round and round, just like my clock hands!",
-                    "ja": "むかしの おもちゃ！ ぼくの はりみたいに、こまが くるくる まわるから！"
+                    "ja": "むかしの おもちゃ！ ぼくの とけいの はりみたいに、こまが くるくる まわるから！"
                   }
                 },
                 {
@@ -2841,7 +2841,7 @@
               "answers": [
                 {
                   "en": "What's different? Now, we can send a message in one second.",
-                  "ja": "なにが ちがうか？ いまは 1びょうで メッセージを おくれるんだよ。",
+                  "ja": "なにが ちがうかって？ いまは 1びょうで メッセージを おくれるんだよ。",
                   "reply": {
                     "en": "One second? My pendulum swings slower than that!",
                     "ja": "1びょう？ ぼくの ふりこより はやいよ！"
@@ -3420,7 +3420,7 @@
           {
             "speaker": "Kiko",
             "en": "When was it built exactly?",
-            "ja": "ちょうど いつ たてられたの？"
+            "ja": "なんねんに たてられたの？"
           },
           {
             "speaker": "Haru",
@@ -3702,7 +3702,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Kiko asks, When was it built exactly? Haru reads the sign. It was built in sixteen hundred. Riko says, The walls were made of big stones. They're still strong!",
-            "subtitleJa": "キコちゃん「ちょうど いつ たてられたの？」 ハルくんが かんばんを よむ。「1600ねんに たてられたよ。」 リコちゃん「かべは 大きな いしで できて いたんだね。いまも がんじょう！」",
+            "subtitleJa": "キコちゃん「なんねんに たてられたの？」 ハルくんが かんばんを よむ。「1600ねんに たてられたよ。」 リコちゃん「かべは 大きな いしで できて いたんだね。いまも がんじょう！」",
             "subtitleEn": "Kiko asks, When was it built exactly? Haru reads the sign. It was built in sixteen hundred. Riko says, The walls were made of big stones. They're still strong!",
             "gesture": "open_hands",
             "slide": {
@@ -3948,7 +3948,7 @@
         "expressions": [
           {
             "en": "The light bulb was improved by many inventors.",
-            "ja": "でんきゅうは たくさんの はつめいかに よって よく されたんだ。",
+            "ja": "でんきゅうは たくさんの はつめいかに よって もっと よく されたんだ。",
             "core": true
           },
           {
@@ -4055,7 +4055,7 @@
           {
             "speaker": "Kiko",
             "en": "It says many people worked on them. The light bulb was improved by many inventors.",
-            "ja": "たくさんの 人が とりくんだって。でんきゅうは たくさんの はつめいかに よって よく されたんだ。"
+            "ja": "たくさんの 人が とりくんだって。でんきゅうは たくさんの はつめいかに よって もっと よく されたんだ。"
           },
           {
             "speaker": "Birimo",
@@ -4249,7 +4249,7 @@
             "kind": "goal",
             "lang": "en",
             "say": "Today's goal. Talk about inventions. The light bulb was improved by many inventors. And ask, Who was it invented by?",
-            "subtitleJa": "きょうの ゴール。はつめいに ついて はなそう。「でんきゅうは たくさんの はつめいかに よって よく されたんだ。」 それから「だれが はつめい したの？」と きこう。",
+            "subtitleJa": "きょうの ゴール。はつめいに ついて はなそう。「でんきゅうは たくさんの はつめいかに よって もっと よく されたんだ。」 それから「だれが はつめい したの？」と きこう。",
             "subtitleEn": "Today's goal. Talk about inventions. The light bulb was improved by many inventors. And ask, Who was it invented by?",
             "gesture": "point",
             "slide": {
@@ -4329,7 +4329,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Haru asks, Who invented all these light bulbs? Riko says, I'm not sure. Let's read the card. Kiko reads. The light bulb was improved by many inventors.",
-            "subtitleJa": "ハルくん「この でんきゅう、だれが はつめい したの？」 リコちゃん「わからない。カードを よんで みよう。」 キコちゃんが よむ。「でんきゅうは たくさんの はつめいかに よって よく されたんだ。」",
+            "subtitleJa": "ハルくん「この でんきゅう、だれが はつめい したの？」 リコちゃん「わからない。カードを よんで みよう。」 キコちゃんが よむ。「でんきゅうは たくさんの はつめいかに よって もっと よく されたんだ。」",
             "subtitleEn": "Haru asks, Who invented all these light bulbs? Riko says, I'm not sure. Let's read the card. Kiko reads. The light bulb was improved by many inventors.",
             "gesture": "open_hands",
             "slide": {
@@ -4464,7 +4464,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Repeat after me. The light bulb was improved by many inventors.",
-            "subtitleJa": "まねして いってね。「でんきゅうは たくさんの はつめいかに よって よく されたんだ。」",
+            "subtitleJa": "まねして いってね。「でんきゅうは たくさんの はつめいかに よって もっと よく されたんだ。」",
             "subtitleEn": "Repeat after me. The light bulb was improved by many inventors.",
             "gesture": "nod",
             "slide": {
@@ -4559,7 +4559,7 @@
             "kind": "wrap",
             "lang": "en",
             "say": "Great work! You can say who invented or improved things, and you can read tricky years. Next, go and talk with Kiko! See you!",
-            "subtitleJa": "よく できました！ だれが はつめい したか、よく したかを いえるね。むずかしい ねんも よめるね。このあと キコちゃんと おはなし してね！ またね！",
+            "subtitleJa": "よく できました！ だれが はつめい したか、もっと よく したかを いえるね。むずかしい ねんも よめるね。このあと キコちゃんと おはなし してね！ またね！",
             "subtitleEn": "Great work! You can say who invented or improved things, and you can read tricky years. Next, go and talk with Kiko! See you!",
             "gesture": "clap",
             "slide": {
@@ -4873,7 +4873,7 @@
             "kind": "greet",
             "lang": "en",
             "say": "Hello, everyone! Last time, we said, The light bulb was improved by many inventors. Today, Old Tock opens a blue door. Splash! It smells like the sea.",
-            "subtitleJa": "こんにちは、みんな！ まえの かいは「でんきゅうは たくさんの はつめいかに よって よく された」と いったね。きょうは オールド・トックが あおい とびらを あけるよ。ザブーン！ うみの においが する。",
+            "subtitleJa": "こんにちは、みんな！ まえの かいは「でんきゅうは たくさんの はつめいかに よって もっと よく された」と いったね。きょうは オールド・トックが あおい とびらを あけるよ。ザブーン！ うみの においが する。",
             "subtitleEn": "Hello, everyone! Last time, we said, The light bulb was improved by many inventors. Today, Old Tock opens a blue door. Splash! It smells like the sea.",
             "gesture": "wave",
             "slide": {
@@ -6158,8 +6158,8 @@
                   "en": "Yes! When was it found?",
                   "ja": "はい！ それは いつ みつかったんですか？",
                   "reply": {
-                    "en": "It was found near a river. You're a good listener!",
-                    "ja": "かわの ちかくで みつかりました。よく きいて いたね！"
+                    "en": "It was found in the 20th century. You're a good listener!",
+                    "ja": "20せいきに みつかりました。よく きいて いたね！"
                   }
                 },
                 {
@@ -6763,8 +6763,8 @@
                   "en": "When was she born?",
                   "ja": "ステラは いつ うまれたの？",
                   "reply": {
-                    "en": "The book doesn't say! But look at the next page.",
-                    "ja": "ほんには かいて ないの！ でも つぎの ページを みて。"
+                    "en": "In 1890! Now look at the next page.",
+                    "ja": "1890ねんだよ！ つぎの ページも みて。"
                   }
                 }
               ]
@@ -8592,8 +8592,8 @@
             },
             {
               "partner": {
-                "en": "Now write it for your readers. What happened to my first telescope?",
-                "ja": "じゃあ、よむ ひとの ために かいて。わたしの さいしょの ぼうえんきょうは どう なった？"
+                "en": "Now tell your readers. What happened to my first telescope?",
+                "ja": "じゃあ、よむ ひとに つたえて。わたしの さいしょの ぼうえんきょうは どう なった？"
               },
               "answers": [
                 {
@@ -8640,8 +8640,8 @@
             },
             {
               "partner": {
-                "en": "Write that for your readers, too. What did I do?",
-                "ja": "それも よむ ひとの ために かいて。わたしは どう した？"
+                "en": "Tell your readers that, too. What did I do?",
+                "ja": "それも よむ ひとに つたえて。わたしは どう した？"
               },
               "answers": [
                 {
@@ -9110,7 +9110,7 @@
         },
         {
           "en": "Click the golden gear into the Time Map.",
-          "ja": "きんの ギアを タイムマップに はめて。",
+          "ja": "きんの ギアを ときの ちずに はめて。",
           "action": "ゆびで ギアを つまんで カチッと はめる まね",
           "emoji": "⚙️"
         }
@@ -9544,7 +9544,7 @@
             "kind": "phonics",
             "lang": "en",
             "say": "And a, t, i, o, n. Observe means watch carefully. Observe, observation. Your turn! Construction. Structure. Nineteen sixty-four. Observation.",
-            "subtitleJa": "それと ation。observe は「よく 見る」。observe に ation で observation。VA を つよく。observation（ob・ser・「va」・tion）！ あなたの ばん！ construction。structure。1964。observation。",
+            "subtitleJa": "それと ation。observe は「よく 見る」。observe に ation で observation。あなたの ばん！ construction。structure。1964。observation。",
             "subtitleEn": "And a, t, i, o, n. Observe means watch carefully. Observe, observation. Your turn! Construction. Structure. Nineteen sixty-four. Observation.",
             "gesture": "mime",
             "slide": {
@@ -9581,7 +9581,7 @@
             "kind": "tpr",
             "lang": "en",
             "say": "Ring the bell of the star school. Ding, ding! Now click the golden gear into the Time Map. Click!",
-            "subtitleJa": "ほしの がっこうの ベルを ならして。リン、リン！ こんどは きんの ギアを タイムマップに カチッと はめて。カチッ！",
+            "subtitleJa": "ほしの がっこうの ベルを ならして。リン、リン！ こんどは きんの ギアを ときの ちずに カチッと はめて。カチッ！",
             "subtitleEn": "Ring the bell of the star school. Ding, ding! Now click the golden gear into the Time Map. Click!",
             "gesture": "mime",
             "slide": {
@@ -9838,7 +9838,7 @@
           {
             "speaker": "Birimo",
             "en": "I'm playing Professor Nib! Squeak! I'm a historian. This is the timeline of Willow Hill.",
-            "ja": "ぼくが ニブ先生の やく！ チュー！ わたしは れきしか。これは ウィロー・ヒルの ねんぴょうだよ。"
+            "ja": "ぼくが ニブ先生の やく！ チュー！ ぼくは れきしか。これは ウィロー・ヒルの ねんぴょうだよ。"
           },
           {
             "speaker": "Haru",
@@ -10391,7 +10391,7 @@
           }
         ],
         "testPoints": [
-          "When we arrived, ～ had already ～. で「ついた とき には もう ～して いた」と いえる（had + すぎた かたち）",
+          "When we arrived, ～ had already ～. で「ついた とき には もう ～して いた」と いえる（had + 過去分詞）",
           "-ist は「～する ひと」。scientist・artist・pianist・cyclist の もとの ことばが わかる"
         ]
       },
@@ -10477,7 +10477,7 @@
           {
             "speaker": "Birimo",
             "en": "Sorry, everyone. I stopped at too many clocks.",
-            "ja": "みんな、ごめん。とけいを 見すぎちゃった。"
+            "ja": "みんな、ごめん。とけいの ところで なんども とまっちゃった。"
           },
           {
             "speaker": "Kiko",
@@ -13053,12 +13053,12 @@
       "teacherScript": "Hello, everyone! Last time, we said, Our town had a big festival in 1950. Tick, tock! Four golden gears are shining on our Time Map. Old Tock opens a tall door with a gold handle. Inside is a long hall with big paintings. This is the Hall of Great People. Old Tock taps his glass face, and the paintings begin to talk! A woman in a lab coat waves. A girl and her teacher smile. Two brothers stand next to a small airplane. Old Tock says, Some people changed the world with ideas. Say it with me. Some people changed the world with ideas. Excellent! Riko asks, Who is this? Old Tock says, This is Marie Curie. She was a scientist. Haru asks, What did they do? Old Tock says, They made the first airplane flight in 1903. Let's read the card under the paintings. \"Welcome to the Hall of Great People. Marie Curie was born in Poland in 1867. She was a scientist, and she was the first woman to win a Nobel Prize. She won two! Helen Keller could not see or hear from a young age. Her teacher, Anne Sullivan, helped her learn words. Later, Helen wrote books and helped many people. In 1903, the Wright brothers flew the first airplane for about twelve seconds. Their ideas changed the world.\" Who helped Helen Keller learn words? Anne Sullivan did. How long was the first airplane flight? About twelve seconds. Birimo says, Twelve seconds is short, but it was a big start! Now, phonics. Today's root is port. Port means carry. Import. Im means in, so import means carry things into a country. Export. Ex means out, so export means carry things out of a country. Portable. Able means can, so a portable radio can be carried anywhere. Next time, we talk about people we admire.",
       "conversation": {
         "scene": "Old Tock shows the friends the Hall of Great People",
-        "sceneJa": "オールド・トックが みんなを 偉人の へやに あんないする",
+        "sceneJa": "オールド・トックが みんなを いじんの へやに あんないする",
         "lines": [
           {
             "speaker": "Ms. Emma",
             "en": "Welcome to the Hall of Great People. Look at all the paintings!",
-            "ja": "偉人の へやへ ようこそ。この えを ぜんぶ 見て！"
+            "ja": "いじんの へやへ ようこそ。この えを ぜんぶ 見て！"
           },
           {
             "speaker": "Riko",
@@ -13073,7 +13073,7 @@
           {
             "speaker": "Haru",
             "en": "And these two brothers have an airplane. What did they do?",
-            "ja": "それに この 2人の きょうだいは ひこうきと いっしょだ。なにを したの？"
+            "ja": "それに この 2人の きょうだいは ひこうきの そばに いるね。なにを したの？"
           },
           {
             "speaker": "Birimo",
@@ -13092,7 +13092,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ハルが オールド・トックの やくを するよ。オールド・トックと 偉人の へやを 見て まわろう。Who is this? や What did they do? と きいて、Some people changed the world with ideas. を つかおう",
+          "goalJa": "ハルが オールド・トックの やくを するよ。オールド・トックと いじんの へやを 見て まわろう。Who is this? や What did they do? と きいて、Some people changed the world with ideas. を つかおう",
           "starterEn": "Let's pretend I'm Old Tock. Tick, tock! Welcome to the Hall of Great People! Look at all the paintings! Ask me about them!",
           "targetExpressions": [
             "Some people changed the world with ideas.",
@@ -13698,7 +13698,7 @@
       "teacherScript": "Hello, everyone! Last time, we said, Some people changed the world with ideas. Today, we are still in the Hall of Great People. Old Tock taps his glass face. Tick, tock! He asks, Which great person do you respect, and why? Riko opens the picture book from the Biography Door. She points to Stella Moss, the astronomer who started a free star school. Riko says, I respect her because she helped many children. Say it with me. I respect her because she helped many children. Wonderful! Kiko says, I respect Helen Keller because she never gave up. Old Tock asks Haru, Why do you respect Anne Sullivan? Haru says, Because she was brave and patient. Let's read our respect cards. \"Our Respect Cards. Riko: I respect Stella Moss because she helped many children. She opened a free star school, so any child could learn about the sky. Kiko: I respect Helen Keller because she never gave up. She learned words, wrote books, and helped many people. Haru: I respect Anne Sullivan because she was a patient teacher. Birimo: I respect Marie Curie because she was the first woman to win a Nobel Prize. And she won two!\" Why does Riko respect Stella Moss? Because she opened a free star school for children. Is this a fact or an opinion? Anne Sullivan was a patient teacher. It's an opinion. Is this a fact or an opinion? Marie Curie won two Nobel Prizes. It's a fact! Now, phonics. Today's root is port again. Port means carry. Report. Re means back, so when you report, you carry news back to people. Reporter. A reporter is a person who reports the news. Support. Sup means under. When you support a friend, you help carry them from underneath. Next time, we talk about heroes in our own lives.",
       "conversation": {
         "scene": "The friends share who they respect in the Hall of Great People",
-        "sceneJa": "偉人の へやで、そんけいする ひとと その りゆうを はなす",
+        "sceneJa": "いじんの へやで、そんけいする ひとと その りゆうを はなす",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -14308,7 +14308,7 @@
           "seaport",
           "passport"
         ],
-        "tipJa": "port には「みなと」の いみも ある。air（そら）＋port で airport（くうこう）、sea（うみ）＋port で seaport（みなとまち）、pass（とおる）＋port で passport（みなとを とおる ための パスポート）。"
+        "tipJa": "port には「みなと」の いみも ある。air（そら）＋port で airport（くうこう）、sea（うみ）＋port で seaport（みなとまち）、pass（とおる）＋port で passport（みなとを とおる ための しょうめいしょ）。"
       },
       "vocab": [
         {
@@ -15624,7 +15624,7 @@
       "teacherScript": "Hello, everyone! Last time, we said, When did you see your first comet? Why did you love the stars? Today is Hero Presentation Day! Old Tock sets up a little stage in the Hall of Great People. Riko goes first. She takes a deep breath and says, I'd like to talk about my hero. Say it with me. I'd like to talk about my hero. Great! Riko's hero is Marie Curie. Let's read Riko's presentation. \"I'd like to talk about my hero, Marie Curie. She was born in Poland in 1867. She was a scientist who worked very hard all her life. She was the first woman to win a Nobel Prize, and she won two! I respect her for two reasons. First, she never stopped learning. Second, she showed the world that women can be great scientists. When I grow up, I want to study science, too. Thank you for listening.\" Where was Marie Curie born? In Poland. How many Nobel Prizes did she win? Two! Next, Kiko says, I'd like to talk about my grandma. Haru talks about his grandpa and his bike shop. Then Birimo stands on a chair and says, I'd like to talk about Old Tock! There are two reasons. First, he is kind. Second, he always shows us the way. Old Tock's glass face turns a little pink. Everyone claps and says, That was a great presentation! Suddenly, the Time Map glows. Click! The fifth golden gear drops into its hole. Only one hole is left! Now, phonics. Let's review. Export. Port means carry, so export means carry things out. Musician. Ian means a person, so a musician plays music. Artist. Ist means a person, so an artist makes art. Construct. Struct means build. The 1800s. We say the eighteen hundreds. Next time, we read a short biography together.",
       "conversation": {
         "scene": "Hero Presentation Day on a little stage in the Hall of Great People",
-        "sceneJa": "偉人の へやの ちいさな ステージで、ヒーロー はっぴょうかい",
+        "sceneJa": "いじんの へやの ちいさな ステージで、ヒーロー はっぴょうかい",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -15659,7 +15659,7 @@
           {
             "speaker": "Riko",
             "en": "Look! The fifth golden gear is in the Time Map!",
-            "ja": "見て！ タイムマップに 5つめの きんの ギアが はまったよ！"
+            "ja": "見て！ ときの ちずに 5つめの きんの ギアが はまったよ！"
           },
           {
             "speaker": "Ms. Emma",
@@ -15668,7 +15668,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ハルが ニブ先生の まえで ヒーローの やくを するよ。ニブ先生の まえで ヒーローの はっぴょうを しよう。I'd like to talk about ～. で はじめ、First, ～. Second, ～. で りゆうを 2つ いおう。ほんとうの なまえや ばしょは いわなくて いいよ",
+          "goalJa": "ハルが オールド・トックの やくを するよ。ニブ先生も 見て いるよ。ヒーローの はっぴょうを しよう。I'd like to talk about ～. で はじめ、First, ～. Second, ～. で りゆうを 2つ いおう。ほんとうの なまえや ばしょは いわなくて いいよ",
           "starterEn": "Let's pretend I'm Old Tock. Tick, tock! Welcome to Hero Presentation Day! Professor Nib is watching, too. Who wants to go first?",
           "targetExpressions": [
             "I'd like to talk about my hero.",
@@ -15955,9 +15955,9 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "Haru talks about his grandpa. Then Birimo talks about Old Tock! There are two reasons. First, he is kind. Second, he always shows us the way.",
+            "say": "Haru talks about his grandpa. Then Birimo talks about Old Tock! He says, There are two reasons. First, he is kind. Second, he always shows us the way.",
             "subtitleJa": "ハルくんは おじいちゃんの はっぴょう。それから ビリモは オールド・トックの はっぴょう！「りゆうは 2つ。1つめは やさしい こと。2つめは いつも みちを おしえて くれる こと。」",
-            "subtitleEn": "Haru talks about his grandpa. Then Birimo talks about Old Tock! There are two reasons. First, he is kind. Second, he always shows us the way.",
+            "subtitleEn": "Haru talks about his grandpa. Then Birimo talks about Old Tock! He says, There are two reasons. First, he is kind. Second, he always shows us the way.",
             "gesture": "open_hands",
             "slide": {
               "title": "Talk",
@@ -16884,7 +16884,7 @@
       "tpr": [
         {
           "en": "Press the big red button. Buzz!",
-          "ja": "大きな あかい ボタンを おして。ブー！",
+          "ja": "大きな あかい ボタンを おして。ピッ！",
           "action": "てのひらで ボタンを たたく まね",
           "emoji": "🔴"
         },
@@ -16977,7 +16977,7 @@
           {
             "speaker": "Haru",
             "en": "Buzz! It was in 1903.",
-            "ja": "ブー！ 1903ねんです。"
+            "ja": "ピッ！ 1903ねんです。"
           },
           {
             "speaker": "Birimo",
@@ -16987,12 +16987,12 @@
           {
             "speaker": "Kiko",
             "en": "Buzz! Alexander Graham Bell did, in 1876.",
-            "ja": "ブー！ アレクサンダー・グラハム・ベルです。1876ねんに。"
+            "ja": "ピッ！ アレクサンダー・グラハム・ベルです。1876ねんに。"
           },
           {
             "speaker": "Riko",
             "en": "Buzz! I know another one. People first walked on the moon in 1969!",
-            "ja": "ブー！ もう 1つ しってる。1969ねんに はじめて ひとが つきを あるいたんだよ！"
+            "ja": "ピッ！ もう 1つ しってる。1969ねんに はじめて ひとが つきを あるいたんだよ！"
           },
           {
             "speaker": "Ms. Emma",
@@ -17209,7 +17209,7 @@
             "kind": "words",
             "lang": "en",
             "say": "Buzzer. Press it fast when you know the answer. Buzz! Buzzer!",
-            "subtitleJa": "buzzer。こたえが わかったら すばやく おす ボタン。ブー！ はやおし ボタン！",
+            "subtitleJa": "buzzer。こたえが わかったら すばやく おす ボタン。ピッ！ はやおし ボタン！",
             "subtitleEn": "Buzzer. Press it fast when you know the answer. Buzz! Buzzer!",
             "gesture": "mime",
             "slide": {
@@ -17257,7 +17257,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Birimo says, I'm playing Old Tock! Tick, tock! When was the first airplane flight? Haru presses the button and says, Buzz! It was in nineteen oh three.",
-            "subtitleJa": "ビリモ「ぼくが オールド・トックの やく！ チク、タク！ はじめての ひこうきの ひこうは いつ だった？」 ハルくんが ボタンを おす。「ブー！ 1903ねんです。」",
+            "subtitleJa": "ビリモ「ぼくが オールド・トックの やく！ チク、タク！ はじめての ひこうきの ひこうは いつ だった？」 ハルくんが ボタンを おす。「ピッ！ 1903ねんです。」",
             "subtitleEn": "Birimo says, I'm playing Old Tock! Tick, tock! When was the first airplane flight? Haru presses the button and says, Buzz! It was in nineteen oh three.",
             "gesture": "open_hands",
             "slide": {
@@ -17273,7 +17273,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Birimo says, That's right! Next question. Who invented the telephone? Kiko says, Buzz! Alexander Graham Bell did, in eighteen seventy-six.",
-            "subtitleJa": "ビリモ「せいかい！ つぎの もんだい。でんわを はつめい したのは だれ？」 キコちゃん「ブー！ アレクサンダー・グラハム・ベルです。1876ねんに。」",
+            "subtitleJa": "ビリモ「せいかい！ つぎの もんだい。でんわを はつめい したのは だれ？」 キコちゃん「ピッ！ アレクサンダー・グラハム・ベルです。1876ねんに。」",
             "subtitleEn": "Birimo says, That's right! Next question. Who invented the telephone? Kiko says, Buzz! Alexander Graham Bell did, in eighteen seventy-six.",
             "gesture": "open_hands",
             "slide": {
@@ -17343,7 +17343,7 @@
             "kind": "tpr",
             "lang": "en",
             "say": "Let's move! Press the big red button. Buzz! Raise your hand if you know the answer. Me, me!",
-            "subtitleJa": "からだを うごかそう！ 大きな あかい ボタンを おして。ブー！ こたえが わかったら てを あげて。はい、はい！",
+            "subtitleJa": "からだを うごかそう！ 大きな あかい ボタンを おして。ピッ！ こたえが わかったら てを あげて。はい、はい！",
             "subtitleEn": "Let's move! Press the big red button. Buzz! Raise your hand if you know the answer. Me, me!",
             "gesture": "mime",
             "slide": {
@@ -17377,7 +17377,7 @@
             "kind": "tpr",
             "lang": "en",
             "say": "Speed challenge! Buzz! Hand up! Moon walk! Thumbs-up! Buzz, buzz!",
-            "subtitleJa": "スピード チャレンジ！ ブー！ て を あげて！ つきの さんぽ！ グッド！ ブー、ブー！",
+            "subtitleJa": "スピード チャレンジ！ ピッ！ て を あげて！ つきの さんぽ！ グッド！ ピッ、ピッ！",
             "subtitleEn": "Speed challenge! Buzz! Hand up! Moon walk! Thumbs-up! Buzz, buzz!",
             "gesture": "mime",
             "slide": {
@@ -17615,7 +17615,7 @@
           "emoji": "🍲"
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, When was the first airplane flight? Today, Old Tock takes us to a quiet writing room. There are wooden desks and old pens. Professor Nib climbs onto a desk and says, Squeak! Today, you will write a hero report. It should be about eighty words. First, write who your hero is. Then, give two reasons. Kiko writes about her grandma. My hero is my grandma. She was born in 1950. I respect her because she is always kind. Say it with me. My hero is my grandma. She was born in 1950. I respect her because she is always kind. Nice! Haru says, Nineteen fifty? That's the year of our town's big festival! Let's read Kiko's report. \"My Hero, by Kiko. My hero is my grandma. She was born in 1950 in a small town by the sea. When she was young, she worked at a bakery. Now she is busy, but she always has time for me. I respect her because she is always kind. For example, she makes soup for our neighbors when they are sick. She also taught me how to cook. I want to be warm and kind like my grandma.\" What did Kiko's grandma teach her? How to cook. Is this a fact or an opinion? She is always kind. It's an opinion, but Kiko gives a good example. Then Kiko asks, Can you check my report? Riko reads it and says, Sure. Your reasons are clear! Now, phonics. Let's review. Achievement. Change achieve into a noun with ment. 1850. We read it in two pairs, eighteen fifty. Instructor. Struct means build, and an instructor is a person who teaches. Journalist. Ist means a person, so a journalist writes the news. Passport. Port means harbor. Next time, we take a goodbye walk through the Corridor of Time.",
+      "teacherScript": "Hello, everyone! Last time, we said, When was the first airplane flight? Today, Old Tock takes us to a quiet writing room. There are wooden desks and old pens. Professor Nib climbs onto a desk and says, Squeak! Today, you will make a hero report and tell it. First, write who your hero is. Then, give two reasons. Kiko writes about her grandma. My hero is my grandma. She was born in 1950. I respect her because she is always kind. Say it with me. My hero is my grandma. She was born in 1950. I respect her because she is always kind. Nice! Haru says, Nineteen fifty? That's the year of our town's big festival! Let's read Kiko's report. \"My Hero, by Kiko. My hero is my grandma. She was born in 1950 in a small town by the sea. When she was young, she worked at a bakery. Now she is busy, but she always has time for me. I respect her because she is always kind. For example, she makes soup for our neighbors when they are sick. She also taught me how to cook. I want to be warm and kind like my grandma.\" What did Kiko's grandma teach her? How to cook. Is this a fact or an opinion? She is always kind. It's an opinion, but Kiko gives a good example. Then Kiko asks, Can you check my report? Riko reads it and says, Sure. Your reasons are clear! Now, phonics. Let's review. Achievement. Change achieve into a noun with ment. 1850. We read it in two pairs, eighteen fifty. Instructor. Struct means build, and an instructor is a person who teaches. Journalist. Ist means a person, so a journalist writes the news. Passport. Port means harbor. Next time, we take a goodbye walk through the Corridor of Time.",
       "conversation": {
         "scene": "Writing hero reports with Professor Nib in a quiet writing room",
         "sceneJa": "しずかな かきものの へやで、ニブ先生と ヒーロー レポートを かく",
@@ -17823,9 +17823,9 @@
           {
             "kind": "goal",
             "lang": "en",
-            "say": "Today's goal. Write a hero report, about eighty words. My hero is my grandma. I respect her because she is always kind.",
-            "subtitleJa": "きょうの ゴール。80ごくらいの ヒーロー レポートを かこう。「わたしの ヒーローは おばあちゃん。いつも やさしいから そんけいして いる。」",
-            "subtitleEn": "Today's goal. Write a hero report, about eighty words. My hero is my grandma. I respect her because she is always kind.",
+            "say": "Today's goal. Make a hero report and tell it. My hero is my grandma. I respect her because she is always kind.",
+            "subtitleJa": "きょうの ゴール。ヒーロー レポートを つくって、こえに だして いおう。「わたしの ヒーローは おばあちゃん。いつも やさしいから そんけいして いる。」",
+            "subtitleEn": "Today's goal. Make a hero report and tell it. My hero is my grandma. I respect her because she is always kind.",
             "gesture": "point",
             "slide": {
               "title": "Goal",
@@ -18137,9 +18137,9 @@
           {
             "kind": "wrap",
             "lang": "en",
-            "say": "Wonderful writers! You can write who your hero is, give a reason with because, and add an example. Next, go and talk with Birimo! See you!",
-            "subtitleJa": "すばらしい かきてたち！ ヒーローが だれかを かいて、because で りゆうを いって、れいも つけられるね。このあと ビリモと おはなし してね！ バイバイ！",
-            "subtitleEn": "Wonderful writers! You can write who your hero is, give a reason with because, and add an example. Next, go and talk with Birimo! See you!",
+            "say": "Wonderful work! You can tell who your hero is, give a reason with because, and add an example. Next, go and talk with Birimo! See you!",
+            "subtitleJa": "すばらしい！ ヒーローが だれかを いって、because で りゆうを いって、れいも つけられるね。このあと ビリモと おはなし してね！ バイバイ！",
+            "subtitleEn": "Wonderful work! You can tell who your hero is, give a reason with because, and add an example. Next, go and talk with Birimo! See you!",
             "gesture": "clap",
             "slide": {
               "title": "Today's wrap-up",
@@ -18159,7 +18159,7 @@
       "world": 31,
       "reviewed": "run9",
       "title": "Corridor of Time Review",
-      "titleJa": "ときの回廊の ふりかえり",
+      "titleJa": "ときの かいろうの ふりかえり",
       "school": {
         "grade": "高校初級",
         "topic": "People used to live in this castle. It was built long ago.：オールド・トックと ときの回廊を さよなら さんぽ。むかしの みち、おしろ、どき、ときの劇場を もう いちど たずねる",
@@ -18205,7 +18205,7 @@
         },
         {
           "en": "Hurry to the Time Theater!",
-          "ja": "ときの劇場へ いそいで！",
+          "ja": "ときの げきじょうへ いそいで！",
           "action": "その ばで かけあし する",
           "emoji": "🏃"
         }
@@ -18264,12 +18264,12 @@
       "teacherScript": "Hello, everyone! Last time, we said, My hero is my grandma. She was born in 1950. I respect her because she is always kind. Today, Old Tock says, Tick, tock! Let's take a goodbye walk through the corridor. First, we see the old road, where people walked to faraway towns. Then we open the castle door. Haru looks up and says, People used to live in this castle. It was built long ago. Say it with me. People used to live in this castle. It was built long ago. Perfect! Next, Kiko points to a clay pot and says, This pot was made about 5,000 years ago. Birimo says, Wow, it's so old! Then we pass the Time Theater. Riko says, When we arrived, the show had already started. Let's not be late this time! Let's read the notes on our Time Map. \"Our Time Map Notes. At the old road door, we learned that people used to walk to faraway towns. The castle was built about 400 years ago, and people used to live there. An old ship was found under the sea, and a clay pot was made about 5,000 years ago. At the Time Theater, we were late, and the show had already started! After that, we met great people and everyday heroes.\" What did people use to do on the old road? They used to walk to faraway towns. What had happened when we got to the Time Theater? The show had already started. Now, phonics. Let's review. Exploration. Change explore into a noun with a, t, i, o, n. The 1960s. We say the nineteen sixties. Reconstruct. Re means again, and struct means build, so reconstruct means build again. Librarian. Ian means a person, so a librarian works in a library. Import. Port means carry, so import means carry in. Next time, it's the World 31 History Festival!",
       "conversation": {
         "scene": "A goodbye walk through the Corridor of Time with Old Tock",
-        "sceneJa": "オールド・トックと ときの回廊を さよなら さんぽ",
+        "sceneJa": "オールド・トックと ときの かいろうを さよなら さんぽ",
         "lines": [
           {
             "speaker": "Ms. Emma",
             "en": "Let's take a goodbye walk through the Corridor of Time.",
-            "ja": "ときの回廊を さよなら さんぽ しましょう。"
+            "ja": "ときの かいろうを さよなら さんぽ しましょう。"
           },
           {
             "speaker": "Haru",
@@ -18294,7 +18294,7 @@
           {
             "speaker": "Riko",
             "en": "Remember the Time Theater? When we arrived, the show had already started.",
-            "ja": "ときの劇場 おぼえてる？ わたしたちが ついた とき、ショーは もう はじまって いたよね。"
+            "ja": "ときの げきじょう、おぼえてる？ わたしたちが ついた とき、ショーは もう はじまって いたよね。"
           },
           {
             "speaker": "Haru",
@@ -18303,7 +18303,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ハルが オールド・トックの やくを するよ。オールド・トックと さよなら さんぽ。used to ～ / was built ～ / had already ～ を つかって、ときの回廊の おもいでを はなそう",
+          "goalJa": "ハルが オールド・トックの やくを するよ。オールド・トックと さよなら さんぽ。used to ～ / was built ～ / had already ～ を つかって、ときの かいろうの おもいでを はなそう",
           "starterEn": "Let's pretend I'm Old Tock. Tick, tock! Let's take a goodbye walk through the corridor. Are you ready?",
           "targetExpressions": [
             "People used to live in this castle. It was built long ago.",
@@ -18478,9 +18478,9 @@
           {
             "kind": "greet",
             "lang": "en",
-            "say": "Hello, time travelers! Last time, we wrote hero reports. Today, Old Tock says, Tick, tock! Let's take a goodbye walk through the corridor!",
-            "subtitleJa": "こんにちは、タイムトラベラーの みんな！ まえの かいは、ヒーロー レポートを かいたね。きょうは オールド・トックが「チク、タク！ ときの回廊を さよなら さんぽ しよう！」",
-            "subtitleEn": "Hello, time travelers! Last time, we wrote hero reports. Today, Old Tock says, Tick, tock! Let's take a goodbye walk through the corridor!",
+            "say": "Hello, time travelers! Last time, we made hero reports. Today, Old Tock says, Tick, tock! Let's take a goodbye walk through the corridor!",
+            "subtitleJa": "こんにちは、タイムトラベラーの みんな！ まえの かいは、ヒーロー レポートを つくったね。きょうは オールド・トックが「チク、タク！ ときの かいろうを さよなら さんぽ しよう！」",
+            "subtitleEn": "Hello, time travelers! Last time, we made hero reports. Today, Old Tock says, Tick, tock! Let's take a goodbye walk through the corridor!",
             "gesture": "wave",
             "slide": {
               "title": "Welcome!",
@@ -18676,7 +18676,7 @@
             "kind": "tpr",
             "lang": "en",
             "say": "Hold the old pot very gently. Careful! Then hurry to the Time Theater! Run, run!",
-            "subtitleJa": "ふるい つぼを とても そっと もって。きを つけて！ それから ときの劇場へ いそいで！ はしって、はしって！",
+            "subtitleJa": "ふるい つぼを とても そっと もって。きを つけて！ それから ときの げきじょうへ いそいで！ はしって、はしって！",
             "subtitleEn": "Hold the old pot very gently. Careful! Then hurry to the Time Theater! Run, run!",
             "gesture": "mime",
             "slide": {
@@ -18776,7 +18776,7 @@
             "kind": "check",
             "lang": "en",
             "say": "Quiz time! We got to the Time Theater. What had happened? A, the show had already started. B, the show had not started yet. Think!",
-            "subtitleJa": "クイズ！ ときの劇場に ついたよ。なにが おきて いた？ A、ショーは もう はじまって いた。B、ショーは まだ はじまって いなかった。かんがえて！",
+            "subtitleJa": "クイズ！ ときの げきじょうに ついたよ。なにが おきて いた？ A、ショーは もう はじまって いた。B、ショーは まだ はじまって いなかった。かんがえて！",
             "subtitleEn": "Quiz time! We got to the Time Theater. What had happened? A, the show had already started. B, the show had not started yet. Think!",
             "gesture": "think",
             "slide": {
@@ -18845,7 +18845,7 @@
           },
           {
             "en": "Look! The last door is opening! ― It's the Desert of the Sun!",
-            "ja": "見て！ さいごの とびらが ひらいて いる！ ― たいようの砂漠だ！"
+            "ja": "見て！ さいごの とびらが ひらいて いる！ ― たいようの さばくだ！"
           }
         ],
         "testPoints": [
@@ -18862,7 +18862,7 @@
         },
         {
           "en": "Hold up your Time Map.",
-          "ja": "タイムマップを かかげて。",
+          "ja": "ときの ちずを かかげて。",
           "action": "りょうてで ちずを たかく かかげる",
           "emoji": "🗺️"
         },
@@ -18932,7 +18932,7 @@
       "teacherScript": "Hello, everyone! Last time, we said, People used to live in this castle. It was built long ago. Today is the World 31 History Festival! The great hall is full of lights, music, and timelines. Haru shows a picture of his grandpa's bike shop. Kiko shares her hero report, and Riko reads about Marie Curie. Birimo plays Old Tock and swings his arm like a pendulum. Then the real Old Tock says, Long ago, people walked to faraway towns, wrote letters, and built castles. They had problems and big dreams, just like you. History is the story of people like us. Say it with me. History is the story of people like us. Wonderful! Let's read the festival poster. \"Welcome to the World 31 History Festival! Walk through the great hall and visit every stand. You can see timelines of old roads, castles, and trains. You can read hero reports about famous people and everyday heroes. You can also join a history quiz show with Old Tock. Remember, people in the past were children once, too. They played, learned, made mistakes, and tried again. Thank you for visiting the Corridor of Time!\" What can you do at the festival? You can see timelines, read hero reports, and join a quiz show. Is this a fact or an opinion? History is the story of people like us. It's an opinion, and a beautiful one! Suddenly, the Time Map shines. Click! The sixth golden gear drops in. Congratulations! All six gears are shining! Old Tock opens the last door. Bright sunlight pours in. It's the Desert of the Sun! Now, phonics. Let's review. Celebration. Celebrate becomes a noun. Say the end softly, shun. The 21st century. We live in it now. Construction. Struct means build. Scientist. Ist means a person. Spaceport. Port means harbor. See you in the Desert of the Sun!",
       "conversation": {
         "scene": "The World 31 History Festival in the great hall",
-        "sceneJa": "ときの回廊の 大ひろまで ワールド31 れきし フェスティバル",
+        "sceneJa": "ときの かいろうの 大ひろまで ワールド31 れきし フェスティバル",
         "lines": [
           {
             "speaker": "Kiko",
@@ -18972,11 +18972,11 @@
           {
             "speaker": "Riko",
             "en": "It's the Desert of the Sun! Let's go!",
-            "ja": "たいようの砂漠だ！ いこう！"
+            "ja": "たいようの さばくだ！ いこう！"
           }
         ],
         "aiTask": {
-          "goalJa": "リコが オールド・トックの やくを するよ。オールド・トックに フェスティバルの かんそうを きかれたら History is the story of people like us. を つかって こたえよう。ときの回廊で いちばん すきだった ことも used to や was built で いおう",
+          "goalJa": "リコが オールド・トックの やくを するよ。オールド・トックに フェスティバルの かんそうを きかれたら History is the story of people like us. を つかって こたえよう。ときの かいろうで いちばん すきだった ことも used to や was built で いおう",
           "starterEn": "Let's pretend I'm Old Tock. Tick, tock! Welcome to the History Festival! What did you bring?",
           "targetExpressions": [
             "History is the story of people like us.",
@@ -19294,7 +19294,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Click! The sixth golden gear drops in. Congratulations! All six gears are shining! Haru shouts, Look! The last door is opening! Riko says, It's the Desert of the Sun!",
-            "subtitleJa": "カチッ！ 6つめの きんの ギアが はまったよ。「おめでとう！ 6つの ギアが ぜんぶ ひかって いる！」 ハルくん「見て！ さいごの とびらが ひらいて いる！」 リコちゃん「たいようの砂漠だ！」",
+            "subtitleJa": "カチッ！ 6つめの きんの ギアが はまったよ。「おめでとう！ 6つの ギアが ぜんぶ ひかって いる！」 ハルくん「見て！ さいごの とびらが ひらいて いる！」 リコちゃん「たいようの さばくだ！」",
             "subtitleEn": "Click! The sixth golden gear drops in. Congratulations! All six gears are shining! Haru shouts, Look! The last door is opening! Riko says, It's the Desert of the Sun!",
             "gesture": "clap",
             "slide": {
@@ -19364,7 +19364,7 @@
             "kind": "tpr",
             "lang": "en",
             "say": "Hold up your Time Map. Up high! Now swing like a pendulum. Tick, tock! Tick, tock!",
-            "subtitleJa": "タイムマップを かかげて。たかく！ こんどは ふりこみたいに ゆれて。チク、タク！ チク、タク！",
+            "subtitleJa": "ときの ちずを かかげて。たかく！ こんどは ふりこみたいに ゆれて。チク、タク！ チク、タク！",
             "subtitleEn": "Hold up your Time Map. Up high! Now swing like a pendulum. Tick, tock! Tick, tock!",
             "gesture": "mime",
             "slide": {
@@ -19429,7 +19429,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Look! The last door is opening! It's the Desert of the Sun!",
-            "subtitleJa": "「見て！ さいごの とびらが ひらいて いる！ ― たいようの砂漠だ！」",
+            "subtitleJa": "「見て！ さいごの とびらが ひらいて いる！ ― たいようの さばくだ！」",
             "subtitleEn": "Look! The last door is opening! It's the Desert of the Sun!",
             "gesture": "nod",
             "slide": {
@@ -19492,7 +19492,7 @@
             "kind": "wrap",
             "lang": "en",
             "say": "Congratulations! You finished World thirty-one! You can talk about great people, everyday heroes, and the past. Next, go and talk with Riko! Then, on to World thirty-two, the Desert of the Sun! See you!",
-            "subtitleJa": "おめでとう！ ワールド31 を クリア！ すごい ひと、みぢかな ヒーロー、むかしの ことを はなせるね。このあと リコちゃんと おはなし してね！ それから ワールド32、たいようの砂漠へ！ バイバイ！",
+            "subtitleJa": "おめでとう！ ワールド31 を クリア！ すごい ひと、みぢかな ヒーロー、むかしの ことを はなせるね。このあと リコちゃんと おはなし してね！ それから ワールド32、たいようの さばくへ！ バイバイ！",
             "subtitleEn": "Congratulations! You finished World thirty-one! You can talk about great people, everyday heroes, and the past. Next, go and talk with Riko! Then, on to World thirty-two, the Desert of the Sun! See you!",
             "gesture": "clap",
             "slide": {

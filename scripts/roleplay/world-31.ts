@@ -92,7 +92,7 @@ export const WORLD_31: LessonRolePlay[] = [
       ["I think they used to make their own toys!", "じぶんで おもちゃを つくって いたんだと おもう！", "Good guess! They made kites and dolls by hand.", "いい よそう！ たこや にんぎょうを てで つくったんだ。"],
     ]),
     T("I love toys, old and new. Now ask me a question!", "ぼくは むかしの おもちゃも いまの おもちゃも だいすき。こんどは ぼくに しつもん して！", [
-      ["Which do you like better, old toys or new toys?", "むかしの おもちゃと いまの おもちゃ、どっちが すき？", "Old toys! My top spins round and round, just like my clock hands!", "むかしの おもちゃ！ ぼくの はりみたいに、こまが くるくる まわるから！"],
+      ["Which do you like better, old toys or new toys?", "むかしの おもちゃと いまの おもちゃ、どっちが すき？", "Old toys! My top spins round and round, just like my clock hands!", "むかしの おもちゃ！ ぼくの とけいの はりみたいに、こまが くるくる まわるから！"],
       ["Which is more fun, a top or a kite?", "こまと たこ、どっちが たのしい？", "A kite! It flies high in the sky!", "たこ！ そらたかく とぶからね！"],
     ]),
     T("Now it's your turn. Which do you like better, old toys or new toys?", "こんどは きみの ばん。むかしの おもちゃと いまの おもちゃ、どっちが すき？", [
@@ -116,7 +116,7 @@ export const WORLD_31: LessonRolePlay[] = [
       ["People used to write letters, but now they send messages. It's much faster!", "むかしの ひとは てがみを かいて いたけど、いまは メッセージを おくるよ。ずっと はやいの！", "Faster? How fast?", "はやいの？ どのくらい？"],
     ]),
     T("I'm an old clock. I don't know about messages. Tell me more!", "ぼくは ふるい とけい だから、メッセージの ことは しらないんだ。もっと おしえて！", [
-      ["What's different? Now, we can send a message in one second.", "なにが ちがうか？ いまは 1びょうで メッセージを おくれるんだよ。", "One second? My pendulum swings slower than that!", "1びょう？ ぼくの ふりこより はやいよ！"],
+      ["What's different? Now, we can send a message in one second.", "なにが ちがうかって？ いまは 1びょうで メッセージを おくれるんだよ。", "One second? My pendulum swings slower than that!", "1びょう？ ぼくの ふりこより はやいよ！"],
       ["Now, we can send a message in one second.", "いまは 1びょうで メッセージを おくれるんだよ。", "One second? Wow! Letters took a week!", "1びょう？ わあ！ てがみは 1しゅうかん かかったのに！"],
     ]),
     T("But people long ago talked face to face more. What do you think?", "でも むかしの ひとは、かおを あわせて はなす ことが もっと おおかったよ。きみは どう おもう？", [
@@ -245,7 +245,7 @@ export const WORLD_31: LessonRolePlay[] = [
       ["Yes, it is. Please come this way!", "はい、そうです。こちらへ どうぞ！", "OK! I'm coming!", "はい！ いま いきます！"],
     ]),
     T("Now let's switch! I'm the guide. This is the old pot. Do you have any questions?", "こんどは こうたい！ わたしが ガイド。これは ふるい つぼです。なにか しつもんは ありますか？", [
-      ["Yes! When was it found?", "はい！ それは いつ みつかったんですか？", "It was found near a river. You're a good listener!", "かわの ちかくで みつかりました。よく きいて いたね！"],
+      ["Yes! When was it found?", "はい！ それは いつ みつかったんですか？", "It was found in the 20th century. You're a good listener!", "20せいきに みつかりました。よく きいて いたね！"],
       ["Yes! When was this castle built?", "はい！ この おしろは いつ たてられたんですか？", "It was built in 1600. You have a good memory!", "1600ねんに たてられました。よく おぼえて いるね！"],
     ]),
   ], ["Listen! Old Tock is chiming. The second golden gear is in the map!", "きいて！ オールド・トックが なってる。2つめの きんいろの ギアが ちずに はまったよ！"]),
@@ -261,7 +261,7 @@ export const WORLD_31: LessonRolePlay[] = [
     ]),
     T("Ask me a question about Stella!", "ステラの こと、しつもん して！", [
       ["Where was she born?", "ステラは どこで うまれたの？", "Good question! Turn the page and look.", "いい しつもん！ ページを めくって みて。"],
-      ["When was she born?", "ステラは いつ うまれたの？", "The book doesn't say! But look at the next page.", "ほんには かいて ないの！ でも つぎの ページを みて。"],
+      ["When was she born?", "ステラは いつ うまれたの？", "In 1890! Now look at the next page.", "1890ねんだよ！ つぎの ページも みて。"],
     ]),
     T("Look at this page. Where was she born?", "この ページを みて。ステラは どこで うまれたの？", [
       ["She was born in a small village.", "ちいさな むらで うまれたんだよ。", "Yes! A small village with lots of sheep.", "そう！ ひつじが たくさん いる ちいさな むら。"],
@@ -326,7 +326,7 @@ export const WORLD_31: LessonRolePlay[] = [
       ["What was your hardest day?", "いちばん つらかった ひは いつ？", "The day my first telescope broke. I was so sad.", "さいしょの ぼうえんきょうが こわれた ひ。すごく かなしかったわ。"],
       ["Was it hard to be a scientist?", "かがくしゃに なるのは たいへん だった？", "Yes. Some people said girls can't be scientists. And my first telescope broke.", "ええ。おんなのこは かがくしゃに なれないって いう ひとも いたの。それに さいしょの ぼうえんきょうも こわれたわ。"],
     ]),
-    T("Now write it for your readers. What happened to my first telescope?", "じゃあ、よむ ひとの ために かいて。わたしの さいしょの ぼうえんきょうは どう なった？", [
+    T("Now tell your readers. What happened to my first telescope?", "じゃあ、よむ ひとに つたえて。わたしの さいしょの ぼうえんきょうは どう なった？", [
       ["Her first telescope broke.", "ステラの さいしょの ぼうえんきょうは こわれました。", "Yes. It broke into pieces.", "ええ。ばらばらに なったの。"],
       ["Her first telescope broke. What did she do?", "ステラの さいしょの ぼうえんきょうは こわれました。ステラは どう したでしょう？", "Ha ha! That's a good question for your readers.", "あはは！ よむ ひとへの いい しつもん ね。"],
     ]),
@@ -334,7 +334,7 @@ export const WORLD_31: LessonRolePlay[] = [
       ["Yes! What did you do?", "うん！ あなたは どう したの？", "I tried again and built a new one. It was even better!", "もう いちど ちょうせん して、あたらしいのを つくったの。まえより もっと よかったわ！"],
       ["Yes! Were you sad?", "うん！ かなしかった？", "Yes, I was. But I tried again and built a new one!", "ええ、かなしかったわ。でも もう いちど ちょうせん して、あたらしいのを つくったの！"],
     ]),
-    T("Write that for your readers, too. What did I do?", "それも よむ ひとの ために かいて。わたしは どう した？", [
+    T("Tell your readers that, too. What did I do?", "それも よむ ひとに つたえて。わたしは どう した？", [
       ["She tried again and built a new one.", "ステラは もう いちど ちょうせん して、あたらしいのを つくりました。", "Yes! And it was even better.", "ええ！ しかも もっと よかったの。"],
       ["She tried again and built a new one. It was even better!", "ステラは もう いちど ちょうせん して、あたらしいのを つくりました。まえより もっと よかったのです！", "That's right! I was so proud.", "そのとおり！ とても ほこらしかったわ。"],
     ]),
