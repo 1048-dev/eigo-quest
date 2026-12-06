@@ -106,7 +106,7 @@ export const WORLD_40: LessonRolePlay[] = [
       ["The best part was talking with the shop owners.", "いちばん よかったのは、おみせの ひとと はなした こと。", "The shop owners were so friendly!", "おみせの ひとたち、とても やさしかったわね！"],
     ]),
     T("Tell me more!", "もっと おしえて！", [
-      ["I tried dumplings, and they were so good.", "ギョーザを たべて みたら、すごく おいしかったの。", "Dumplings! Now I'm hungry.", "ギョーザ！ おなかが すいて きたわ。"],
+      ["I tried dumplings, and they were so good.", "おだんごを たべて みたら、すごく おいしかったの。", "Dumplings! Now I'm hungry.", "おだんご！ おなかが すいて きたわ。"],
       ["I learned how to ask for prices in English.", "えいごで ねだんの ききかたを おぼえたの。", "That's a useful skill!", "やくに たつ ちからね！"],
     ]),
     T("Now let's switch! You're Celeste, and I'm a traveler. Ask me about my journey!", "こんどは こうたい！ あなたが セレストで、わたしが りょこうしゃ。わたしの たびの ことを きいて！", [
@@ -153,7 +153,7 @@ export const WORLD_40: LessonRolePlay[] = [
   L(1176, "birimo", [
     T("Let's pretend I'm Celeste. Let's open your portfolio! What's in your portfolio?", "ぼくは セレストって ことに しよう。あなたの ポートフォリオを ひらこう！ なかには なにが はいってる？", [
       ["There are stories, letters, posters and recordings.", "おはなし、てがみ、ポスター、それに ろくおんが はいってるよ。", "So many! Six years of hard work.", "たくさん あるね！ 6ねんかんの がんばりだ。"],
-      ["There are drawings, tests and my first English notebook.", "え、テスト、それに さいしょの えいごの ノートが はいってるよ。", "Your first notebook! What a treasure.", "さいしょの ノート！ たからものだね。"],
+      ["There are drawings, tests and my first English notebook.", "えや テスト、それに さいしょの えいごの ノートが はいってるよ。", "Your first notebook! What a treasure.", "さいしょの ノート！ たからものだね。"],
     ]),
     T("Now choose your best work. What is it?", "じゃあ いちばんの さくひんを えらんで。それは なに？", [
       ["This is the story I wrote in World 37.", "これは、ワールド37で かいた おはなしだよ。", "A story! I love stories.", "おはなし！ ぼく、おはなしが だいすき。"],
@@ -204,7 +204,7 @@ export const WORLD_40: LessonRolePlay[] = [
   L(1178, "riko", [
     T("Let's pretend I'm Celeste. It's OK to be honest. What was the hardest part of your journey?", "わたしは セレストって ことに しよう。しょうじきに いって いいのよ。たびで いちばん むずかしかった ことは なに？", [
       ["The hardest part was speaking in front of people, but I kept going.", "いちばん むずかしかったのは ひとの まえで はなす こと だったけど、つづけたよ。", "That's not easy. I'm proud of you.", "それは かんたんじゃ ないわ。あなたを ほこりに おもう。"],
-      ["The hardest part was past tense verbs. I used to say goed!", "いちばん むずかしかったのは かこけい。まえは goed って いってたの！", "Ha ha! Lots of learners say that.", "あはは！ たくさんの ひとが そう いうのよ。"],
+      ["The hardest part was past tense verbs. I used to say goed!", "いちばん むずかしかったのは むかしの かたち。まえは goed って いってたの！", "Ha ha! Lots of learners say that.", "あはは！ たくさんの ひとが そう いうのよ。"],
     ]),
     T("What helped you?", "なにが たすけに なったの？", [
       ["My friends helped me. They always cheered for me.", "ともだちが たすけて くれたの。いつも おうえん して くれたよ。", "What wonderful friends!", "すてきな ともだちね！"],
@@ -246,7 +246,7 @@ export const WORLD_40: LessonRolePlay[] = [
       ["It's OK! Mistakes help you learn.", "だいじょうぶ！ まちがいから まなべるよ。", "Really? Then I'll try my best.", "ほんとう？ じゃあ がんばって みる。"],
     ]),
     T("Thank you so much! Can you write an advice card for my whole class?", "ほんとうに ありがとう！ クラスの みんなに アドバイスカードを かいて くれる？", [
-      ["Sure! What should new learners do? They should read aloud and sing songs.", "いいよ！ はじめたばかりの ひとは なにを したら いい？ こえに だして よんで、うたを うたおう。", "Read aloud and sing! We can do that!", "こえに だして よんで、うたう！ それなら できる！"],
+      ["Sure! What should new learners do? They should read aloud and sing songs.", "いいよ！ はじめたばかりの ひとは なにを したら いい？ こえに だして よんだり、うたを うたったり すると いいよ。", "Read aloud and sing! We can do that!", "こえに だして よんで、うたう！ それなら できる！"],
       ["Sure! Be brave, and have fun with English!", "いいよ！ ゆうきを だして、えいごを たのしんでね！", "Be brave and have fun! I love it!", "ゆうきを だして たのしむ！ だいすき！"],
     ]),
   ], ["I'll read your card every day. I'm not so nervous anymore!", "あなたの カードを まいにち よむね。もう そんなに きんちょう してないよ！"]),

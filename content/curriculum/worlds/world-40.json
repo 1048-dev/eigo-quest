@@ -25,7 +25,7 @@
           },
           {
             "en": "Why are the six rays dim? ― They are waiting for you to finish your last adventures.",
-            "ja": "どうして 6 つの 光の 先は くらいの？ ― あなたたちが さいごの 冒険を おえるのを まって いるのよ。"
+            "ja": "どうして 6 つの 光の 先は くらいの？ ― あなたたちが さいごの ぼうけんを おえるのを まって いるのよ。"
           }
         ],
         "testPoints": [
@@ -36,7 +36,7 @@
       "tpr": [
         {
           "en": "Climb the stairway of light!",
-          "ja": "光の 階段を のぼって！",
+          "ja": "光の かいだんを のぼって！",
           "action": "ひざを 高く 上げて ゆっくり 足ぶみ",
           "emoji": "⬆️"
         },
@@ -81,7 +81,7 @@
       "vocab": [
         {
           "en": "stairway",
-          "ja": "階段",
+          "ja": "かいだん",
           "emoji": "🪜",
           "core": true,
           "abstract": true
@@ -108,7 +108,7 @@
       "teacherScript": "Hello, everyone! Last time, we said, Together, we can make the world a better place. Today, the beam of light from the Round Table turns into a stairway of light. Each step glows softly and rings like a tiny bell when we step on it. We climb up and up, through the clouds, holding hands. Birimo hums a happy song the whole way. At the top, we find a quiet garden of light. The grass is soft and silver, little lights float in the air like fireflies, and in the middle there is a calm pool of starlight. Then a tiny glowing star-creature flies toward us. Her voice sounds like a soft bell. She says, Welcome, friends. I'm Celeste, the keeper of this star. Shine on! She tells us that this is the Star of Beginnings. Haru remembers Orbit's words and says them again. This star shows where every journey began. Say it with me. This star shows where every journey began. Wonderful! Celeste points to a silver sign in the grass. Let's read Celeste's welcome words. \"Welcome to the Star of Beginnings. Every journey with words begins with a small light. Maybe it is the first time you say hello, or the first word you can read. This star keeps all of those little lights, and today it keeps yours, too. Look up. The star has six points, or rays. Right now, all six rays are dim. As you look back on your adventures and get ready for what comes next, something wonderful will happen. Take your time here, my little lights. Rest on the soft silver grass, look into the pool, and remember how far you have come. Shine on!\" What does every journey with words begin with? A small light. How many rays does the star have? Six, and right now they are all dim. Celeste flies around Birimo once and gives him a little smile, as if she already knows him. Birimo blinks and asks, Have we met before? Celeste only giggles. Now, phonics. Let's look back at some spelling patterns from our first years. Rain has a and i in the middle. Play has a and y at the end. Dream has e and a in the middle. They all make long sounds, and each spelling has its own place. Next time, the pool of starlight will show us a very special memory.",
       "conversation": {
         "scene": "The friends climb a stairway of light to the Star of Beginnings and meet Celeste, the keeper",
-        "sceneJa": "光の 階段を のぼって はじまりの星へ。星の 番人 セレストに あう",
+        "sceneJa": "光の かいだんを のぼって はじまりの星へ。星の 番人 セレストに あう",
         "lines": [
           {
             "speaker": "Birimo",
@@ -118,7 +118,7 @@
           {
             "speaker": "Kiko",
             "en": "And did you hear that? The steps rang like bells when we climbed them.",
-            "ja": "それに きこえた？ 階段を のぼる とき、ベルみたいに 鳴ったよ。"
+            "ja": "それに きこえた？ かいだんを のぼる とき、ベルみたいに 鳴ったよ。"
           },
           {
             "speaker": "Ms. Emma",
@@ -138,7 +138,7 @@
           {
             "speaker": "Ms. Emma",
             "en": "Celeste says they're waiting. Something wonderful will happen as we look back on our adventures.",
-            "ja": "セレストは まって いるんだって。冒険を ふりかえって いくと、すてきな ことが おこるそうよ。"
+            "ja": "セレストは まって いるんだって。ぼうけんを ふりかえって いくと、すてきな ことが おこるそうよ。"
           },
           {
             "speaker": "Birimo",
@@ -157,7 +157,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "キコが セレストの やくを するよ。セレストが はじまりの星を あんない して くれるよ。星の ようすを せつめい したり、いちばん 心に のこって いる 冒険を 話そう。セレストが「Why?」「Can you tell me more?」と きいたら りゆうや 例を いおう。6 かい いじょう やりとり しよう",
+          "goalJa": "キコが セレストの やくを するよ。セレストが はじまりの星を あんない して くれるよ。星の ようすを せつめい したり、いちばん 心に のこって いる ぼうけんを 話そう。セレストが「Why?」「Can you tell me more?」と きいたら りゆうや 例を いおう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm Celeste. I'm waiting for you at the top of the stairway of light. Welcome, travelers!",
           "targetExpressions": [
             "This star shows where every journey began.",
@@ -603,7 +603,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Why are the six rays dim? They are waiting for you to finish your last adventures.",
-            "subtitleJa": "「どうして 6 つの 光の 先は くらいの？ あなたたちが さいごの 冒険を おえるのを まって いるのよ。」",
+            "subtitleJa": "「どうして 6 つの 光の 先は くらいの？ あなたたちが さいごの ぼうけんを おえるのを まって いるのよ。」",
             "subtitleEn": "Why are the six rays dim? They are waiting for you to finish your last adventures.",
             "gesture": "nod",
             "slide": {
@@ -1275,9 +1275,9 @@
           {
             "kind": "repeat",
             "lang": "en",
-            "say": "Your turn! Think of your very first English word. I said, Hello! What did you say?",
-            "subtitleJa": "あなたの ばん！ あなたが さいしょに いった 英語の ことばを 思い出して。わたしは Hello! だったよ。あなたは なんて いった？",
-            "subtitleEn": "Your turn! Think of your very first English word. I said, Hello! What did you say?",
+            "say": "Your turn! Think of your very first English word. Haru said, Hello! What did you say?",
+            "subtitleJa": "あなたの ばん！ あなたが さいしょに いった 英語の ことばを 思い出して。ハルくんは Hello! だったね。あなたは なんて いった？",
+            "subtitleEn": "Your turn! Think of your very first English word. Haru said, Hello! What did you say?",
             "gesture": "open_hands",
             "slide": {
               "title": "Say it!",
@@ -2253,10 +2253,10 @@
               "answers": [
                 {
                   "en": "I tried dumplings, and they were so good.",
-                  "ja": "ギョーザを たべて みたら、すごく おいしかったの。",
+                  "ja": "おだんごを たべて みたら、すごく おいしかったの。",
                   "reply": {
                     "en": "Dumplings! Now I'm hungry.",
-                    "ja": "ギョーザ！ おなかが すいて きたわ。"
+                    "ja": "おだんご！ おなかが すいて きたわ。"
                   }
                 },
                 {
@@ -2829,7 +2829,7 @@
           {
             "speaker": "Riko",
             "en": "And in the fourth year, we acted in plays at the Theater of Echoes.",
-            "ja": "それから 4 年目は、ひびきの劇場で 劇を したね。"
+            "ja": "それから 4 年目は、ひびきの げきじょうで げきを したね。"
           },
           {
             "speaker": "Kiko",
@@ -3570,7 +3570,7 @@
                 },
                 {
                   "en": "There are drawings, tests and my first English notebook.",
-                  "ja": "え、テスト、それに さいしょの えいごの ノートが はいってるよ。",
+                  "ja": "えや テスト、それに さいしょの えいごの ノートが はいってるよ。",
                   "reply": {
                     "en": "Your first notebook! What a treasure.",
                     "ja": "さいしょの ノート！ たからものだね。"
@@ -4790,12 +4790,12 @@
           "quickly",
           "movement"
         ],
-        "tipJa": "ことばの パーツ。kindness（kind ＋ ness ＝ やさしさ。-ness で 名詞に なる）、quickly（quick ＋ ly ＝ はやく。-ly で どんなふうに）、movement（move ＋ ment ＝ うごき。-ment で 名詞に なる）。"
+        "tipJa": "ことばの パーツ。kindness（kind ＋ ness ＝ やさしさ。-ness で ものの なまえの ことばに なる）、quickly（quick ＋ ly ＝ はやく。-ly で どんなふうに）、movement（move ＋ ment ＝ うごき。-ment で ものの なまえの ことばに なる）。"
       },
       "vocab": [
         {
           "en": "irregular verb",
-          "ja": "ふきそく動詞",
+          "ja": "ふきそくに かわる うごきの ことば",
           "emoji": "🔀",
           "core": true,
           "abstract": true
@@ -4830,7 +4830,7 @@
           {
             "speaker": "Haru",
             "en": "Past tense verbs! I used to say goed instead of went, and eated instead of ate.",
-            "ja": "過去形！ went の かわりに goed、ate の かわりに eated って いってたんだ。"
+            "ja": "むかしの かたち！ went の かわりに goed、ate の かわりに eated って いってたんだ。"
           },
           {
             "speaker": "Riko",
@@ -4896,7 +4896,7 @@
                 },
                 {
                   "en": "The hardest part was past tense verbs. I used to say goed!",
-                  "ja": "いちばん むずかしかったのは かこけい。まえは goed って いってたの！",
+                  "ja": "いちばん むずかしかったのは むかしの かたち。まえは goed って いってたの！",
                   "reply": {
                     "en": "Ha ha! Lots of learners say that.",
                     "ja": "あはは！ たくさんの ひとが そう いうのよ。"
@@ -5077,7 +5077,7 @@
             "kind": "words",
             "lang": "en",
             "say": "Irregular verb. A verb that changes in a special way. Go, went. Eat, ate. Irregular verb!",
-            "subtitleJa": "irregular verb。とくべつな かわりかたを する 動詞。go は went。eat は ate。ふきそく動詞！",
+            "subtitleJa": "irregular verb。とくべつな かわりかたを する うごきの ことば。go は went。eat は ate。ふきそくに かわる うごきの ことば！",
             "subtitleEn": "Irregular verb. A verb that changes in a special way. Go, went. Eat, ate. Irregular verb!",
             "gesture": "point",
             "slide": {
@@ -5141,7 +5141,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Haru laughs. Past tense verbs! I used to say goed instead of went. Riko says, For me, it was R and L. Right and light sounded the same.",
-            "subtitleJa": "ハルくんが わらうよ。「かこけいの 動詞！ went じゃなくて goed って いってた。」 リコちゃん「わたしは R と L。right と light が おなじに きこえたの。」",
+            "subtitleJa": "ハルくんが わらうよ。「むかしの かたち！ went じゃなくて goed って いってた。」 リコちゃん「わたしは R と L。right と light が おなじに きこえたの。」",
             "subtitleEn": "Haru laughs. Past tense verbs! I used to say goed instead of went. Riko says, For me, it was R and L. Right and light sounded the same.",
             "gesture": "open_hands",
             "slide": {
@@ -5190,7 +5190,7 @@
             "kind": "phonics",
             "lang": "en",
             "say": "Sound time! Word endings. Kind plus ness makes kindness. Ness makes a noun. Quick plus l, y makes quickly. L, y tells us how.",
-            "subtitleJa": "おとの じかん！ ことばの おわりの パーツ。kind ＋ ness で kindness、やさしさ。ness で 名詞に なるよ。quick ＋ ly で quickly、はやく。ly は「どんなふうに」を つたえるよ。",
+            "subtitleJa": "おとの じかん！ ことばの おわりの パーツ。kind ＋ ness で kindness、やさしさ。ness で ものの なまえの ことばに なるよ。quick ＋ ly で quickly、はやく。ly は「どんなふうに」を つたえるよ。",
             "subtitleEn": "Sound time! Word endings. Kind plus ness makes kindness. Ness makes a noun. Quick plus l, y makes quickly. L, y tells us how.",
             "gesture": "point",
             "slide": {
@@ -5207,7 +5207,7 @@
             "kind": "phonics",
             "lang": "en",
             "say": "Move plus ment makes movement. Ment makes a noun, too. Your turn! Kindness. Quickly. Movement.",
-            "subtitleJa": "move ＋ ment で movement、うごき。ment でも 名詞に なるよ。あなたの ばん！ kindness。quickly。movement。",
+            "subtitleJa": "move ＋ ment で movement、うごき。ment でも ものの なまえの ことばに なるよ。あなたの ばん！ kindness。quickly。movement。",
             "subtitleEn": "Move plus ment makes movement. Ment makes a noun, too. Your turn! Kindness. Quickly. Movement.",
             "gesture": "point",
             "slide": {
@@ -5463,7 +5463,7 @@
           "comfortable",
           "impossible"
         ],
-        "tipJa": "ことばの パーツ。invention（invent ＋ ion ＝ 発明。-ion で 名詞に なる）、comfortable（comfort ＋ able ＝ いごこちが いい）、impossible（im ＝ ～ない ＋ possible ＝ ふかのうな。p の まえでは in では なく im に なるよ）。"
+        "tipJa": "ことばの パーツ。invention（invent ＋ ion ＝ 発明。-ion で ものの なまえの ことばに なる）、comfortable（comfort ＋ able ＝ いごこちが いい）、impossible（im ＝ ～ない ＋ possible ＝ ふかのうな。p の まえでは in では なく im に なるよ）。"
       },
       "vocab": [
         {
@@ -5659,7 +5659,7 @@
               "answers": [
                 {
                   "en": "Sure! What should new learners do? They should read aloud and sing songs.",
-                  "ja": "いいよ！ はじめたばかりの ひとは なにを したら いい？ こえに だして よんで、うたを うたおう。",
+                  "ja": "いいよ！ はじめたばかりの ひとは なにを したら いい？ こえに だして よんだり、うたを うたったり すると いいよ。",
                   "reply": {
                     "en": "Read aloud and sing! We can do that!",
                     "ja": "こえに だして よんで、うたう！ それなら できる！"
@@ -5808,7 +5808,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Riko writes first. My advice is to listen to English every day. Kiko asks, Why every day? Riko says, Because a little every day is easier than a lot once a week.",
-            "subtitleJa": "リコちゃんが さいしょに 書くよ。「わたしの アドバイスは、まいにち 英語を きく こと。」 キコちゃん「どうして まいにち？」 リコちゃん「まいにち すこしずつの ほうが、しゅうに 1 かい たくさん より かんたん だから。」",
+            "subtitleJa": "リコちゃんが さいしょに 書くよ。「わたしの アドバイスは、まいにち 英語を きく こと。」 キコちゃん「どうして まいにち？」 リコちゃん「まいにち すこしずつの ほうが、しゅうに 1 かい たくさん やるより かんたん だから。」",
             "subtitleEn": "Riko writes first. My advice is to listen to English every day. Kiko asks, Why every day? Riko says, Because a little every day is easier than a lot once a week.",
             "gesture": "open_hands",
             "slide": {
@@ -5840,7 +5840,7 @@
             "kind": "phonics",
             "lang": "en",
             "say": "Sound time! Invent plus i, o, n makes invention. I, o, n makes a noun. Comfort plus able makes comfortable, nice and cozy.",
-            "subtitleJa": "おとの じかん！ invent ＋ ion で invention、はつめい。ion で 名詞に なるよ。comfort ＋ able で comfortable、いごこちが いい。",
+            "subtitleJa": "おとの じかん！ invent ＋ ion で invention、はつめい。ion で ものの なまえの ことばに なるよ。comfort ＋ able で comfortable、いごこちが いい。",
             "subtitleEn": "Sound time! Invent plus i, o, n makes invention. I, o, n makes a noun. Comfort plus able makes comfortable, nice and cozy.",
             "gesture": "point",
             "slide": {
@@ -6730,7 +6730,7 @@
       "world": 40,
       "reviewed": "run9",
       "title": "Interview Practice 1",
-      "titleJa": "面接の れんしゅう 1：自己紹介",
+      "titleJa": "面接の れんしゅう 1：じこしょうかい",
       "school": {
         "grade": "高校上級",
         "topic": "Please tell me about yourself.：星の 上に 光の 小さな 面接の へやが できた。エマ先生が 面接官に なって、ものがたりの キャラクターとして 自己紹介の れんしゅう（ほんとうの なまえや 学校は いわない）",
@@ -6810,7 +6810,7 @@
         },
         {
           "en": "self-introduction",
-          "ja": "自己紹介",
+          "ja": "じこしょうかい",
           "emoji": "🙋",
           "abstract": true
         },
@@ -6830,7 +6830,7 @@
       "teacherScript": "Hello, everyone! Last time, we said, Let me show you my portfolio. Two rays of the star are shining now. Today, Celeste has a new idea. She says, Many learners take a speaking test at the end of a long trip with words. It isn't scary. It's a chance to show how much you've grown. Celeste makes a little room of light with a table and two chairs. I sit behind the table. I will be the examiner. Birimo jumps into the other chair and says, I'm playing the examiner, too! You can have a turn later, Birimo. First, we practice how an interview begins. You knock on the door, walk in, and say good morning. Then you wait until the examiner says, Please sit down. The first question is often the same. Please tell me about yourself. Say it with me. Please tell me about yourself. Wonderful! In our practice, you answer as your story self. You don't need to say your real name or your school. A nickname is fine. Let's read the interview guide. \"Interview Guide. Step one: Knock on the door, walk in, and say good morning or hello. Step two: Sit down when the examiner asks you to. Sit up straight and smile. Step three: Listen carefully. When the examiner says, Please tell me about yourself, talk about the things you like. You can talk about your hobbies, your favorite food, or something fun you do on weekends. Try to say three or four sentences, and add a reason or an example. Step four: When the examiner says thank you, say thank you, too, and walk out calmly. Don't worry about small mistakes. Examiners want to hear your ideas, not perfect English.\" What should you do when you sit down? Sit up straight and smile. How many sentences should you try to say? Three or four. Haru goes first. He says, I love swimming. I go to the pool every weekend, and I also like reading about sea animals. I nod. That was clear and friendly. Celeste looks at Birimo with a little smile, as if she knows something about him. Now, phonics. Some long words share a root. Inspect has spect, which means look, like spectator. Construct has struct, which means build, like structure. Predict has dict, which means say, like dictionary. Next time, we'll talk about a picture in an interview.",
       "conversation": {
         "scene": "In a little room of light on the star, Ms. Emma plays the examiner and Kiko practices introducing herself",
-        "sceneJa": "星の 上の 光の 小さな へやで、エマ先生が 面接官。キコが 自己紹介の れんしゅうを する",
+        "sceneJa": "星の 上の 光の 小さな へやで、エマ先生が 面接官。キコが じこしょうかいの れんしゅうを する",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -7063,7 +7063,7 @@
             "kind": "greet",
             "lang": "en",
             "say": "Hello, everyone! Last time, we said, Let me show you my portfolio. Two rays of the star are shining now. Today, Celeste makes a little room of light for an interview!",
-            "subtitleJa": "みんな、こんにちは！ まえの かいは「わたしの ポートフォリオを 見せるね」と いったね。星の ひかりの すじは いま 2 本 かがやいて いるよ。きょうは セレストが、めんせつの ための ひかりの 小さな へやを つくって くれるよ！",
+            "subtitleJa": "みんな、こんにちは！ まえの かいは「わたしの ポートフォリオを 見せるね」と いったね。星の 光の 先は いま 2 つ かがやいて いるよ。きょうは セレストが、めんせつの ための ひかりの 小さな へやを つくって くれるよ！",
             "subtitleEn": "Hello, everyone! Last time, we said, Let me show you my portfolio. Two rays of the star are shining now. Today, Celeste makes a little room of light for an interview!",
             "gesture": "wave",
             "slide": {
@@ -7573,7 +7573,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "リコが エマ先生の やくを するよ。エマ先生が 公園の 絵を せつめい して、「What is the boy doing?」「What is the girl doing?」と きくよ。He's walking a dog. のように いま している ことで こたえよう。There are ～. も つかおう。リコが「Anything else?」と きいたら 自分の 考えも 1 つ たそう。6 かい いじょう やりとり しよう",
+          "goalJa": "リコが エマ先生の やくを するよ。エマ先生が 公園の 絵を 見せて、「What is the boy doing?」「What is the girl doing?」と きくよ。He's walking a dog. のように いま している ことで こたえよう。There are ～. も つかおう。リコが「Anything else?」と きいたら 自分の 考えも 1 つ たそう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm the examiner. Here's a picture card of a park. Look at the picture. What is the boy doing?",
           "targetExpressions": [
             "Look at the picture. What is the boy doing?",
@@ -9432,7 +9432,7 @@
       "world": 40,
       "reviewed": "run9",
       "title": "Mock Interview",
-      "titleJa": "模擬面接（まとめ）",
+      "titleJa": "もぎめんせつ（まとめ）",
       "school": {
         "grade": "高校上級",
         "topic": "Thank you. That's the end of the test.：光の へやが 本番みたいな しけんの へやに。音読 → 質問 → 絵の 説明 → 意見の じゅんで 模擬面接。キコは ドキドキ。3 つめの 光（勇気の 光）が ともる",
@@ -9445,7 +9445,7 @@
           },
           {
             "en": "Please read this passage aloud. ― OK. Every spring, the town of Brightfield holds a Kite Day.",
-            "ja": "この 文を 声に だして 読んで ください。 ― はい。まいとし 春、ブライトフィールドの 町では たこの 日が あります。"
+            "ja": "この 文を 声に だして 読んで ください。 ― はい。まいとし 春に、ブライトフィールドの 町では カイトデーが ひらかれます。"
           },
           {
             "en": "How do you feel now? ― I was nervous, but I kept going.",
@@ -9508,7 +9508,7 @@
       "vocab": [
         {
           "en": "mock interview",
-          "ja": "模擬面接（本番の れんしゅう）",
+          "ja": "もぎめんせつ（本番の れんしゅう）",
           "emoji": "🎤",
           "core": true,
           "abstract": true
@@ -9534,7 +9534,7 @@
       "teacherScript": "Hello, everyone! Last time, we said, Could you say that again, please? We've practiced every part of the interview: the self-introduction, the picture, the opinion, and asking again. Today is the big day: a mock interview（本番の れんしゅう）. Celeste changes the little room of light. Now there's a door, a desk, a clock and a stack of cards, just like a real test room. I sit behind the desk with a calm smile. At the end, I will say the words that finish every interview. Thank you. That's the end of the test. Say it with me. Thank you. That's the end of the test. Well done! Kiko goes first, and her hands are shaking. I say softly, Being nervous is normal. Take a breath and smile. Kiko knocks, walks in, says good morning and sits up straight. Then I give her the first card. Let's read the mock interview card. \"Mock Interview Card. Please read this passage aloud. Kite Day. Every spring, the town of Brightfield holds a Kite Day by the river. Families bring kites of every shape and color, like fish, dragons and even birds. Children who don't have a kite can make one at a free workshop. Making a kite takes about an hour, and helpers show you each step. Many people say the best part is the moment their kite flies for the first time. Questions. One: Where is Kite Day held? Two: Look at the picture. What are the people doing? Three: Do you think children should spend more time outside? Why? Remember, take a breath, smile and do your best.\" Where is Kite Day held? By the river. How long does it take to make a kite? About an hour. Kiko reads slowly and clearly. She describes the families flying kites in the picture, and she gives her opinion with two reasons. Then I smile and say the last words. Haru, Riko and Birimo cheer. Suddenly, the third point of the star begins to shine like warm gold. The Ray of Courage lights up! Celeste says, Being brave doesn't mean you aren't nervous. It means you keep going. Shine on! Now, phonics. Let's review. Inspect has spect, which means look. Erupt has rupt, which means break. Audience has aud, which means hear. Rewrite has re, which means again. Next time, we'll talk about our wishes for the years ahead.",
       "conversation": {
         "scene": "Kiko takes the full mock interview with Ms. Emma as the examiner, and the third ray of the star lights up",
-        "sceneJa": "エマ先生が 面接官の 模擬面接に キコが ちょうせん。星の 3 つめの 光が ともる",
+        "sceneJa": "エマ先生が 面接官の もぎめんせつに キコが ちょうせん。星の 3 つめの 光が ともる",
         "lines": [
           {
             "speaker": "Ms. Emma",
@@ -9584,11 +9584,11 @@
           {
             "speaker": "Birimo",
             "en": "Celeste is ringing like a bell! She says being brave doesn't mean you're not nervous. It means you keep going!",
-            "ja": "セレストが 鈴みたいに 鳴ってる！ 勇気が あるって、ドキドキ しない ことじゃ ない。それでも つづける ことなんだって！"
+            "ja": "セレストが すずみたいに 鳴ってる！ 勇気が あるって、ドキドキ しない ことじゃ ない。それでも つづける ことなんだって！"
           }
         ],
         "aiTask": {
-          "goalJa": "ハルが エマ先生の やくを するよ。エマ先生が 面接官の 模擬面接だよ。あいさつ → 短い 文を 声に だして 読む → 文の 質問 → 絵の 説明 → 意見と りゆう 2 つ、の じゅんで すすむよ。きこえなかったら Could you say that again, please? と いおう。ハルが「Why?」と きいたら りゆうを いおう。ほんとうの なまえや 学校の なまえは いわなくて いいよ（ニックネームで OK）。6 かい いじょう やりとり しよう",
+          "goalJa": "ハルが エマ先生の やくを するよ。エマ先生が 面接官の もぎめんせつだよ。あいさつ → 短い 文を 声に だして 読む → 文の 質問 → 絵の 説明 → 意見と りゆう 2 つ、の じゅんで すすむよ。きこえなかったら Could you say that again, please? と いおう。ハルが「Why?」と きいたら りゆうを いおう。ほんとうの なまえや 学校の なまえは いわなくて いいよ（ニックネームで OK）。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm the examiner. Good morning. Please sit down. Please read this passage aloud.",
           "targetExpressions": [
             "Thank you. That's the end of the test.",
@@ -9900,7 +9900,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Kiko reads the passage aloud. Every spring, the town of Brightfield holds a Kite Day. At the end, I say, Thank you. That's the end of the test.",
-            "subtitleJa": "キコちゃんは 文章を こえに 出して 読むよ。「まいとし はるに、ブライトフィールドの 町では カイト・デーが ひらかれます。」 さいごに わたしが「ありがとう ございました。これで テストは おわりです。」",
+            "subtitleJa": "キコちゃんは 文章を こえに 出して 読むよ。「まいとし はるに、ブライトフィールドの 町では カイトデーが ひらかれます。」 さいごに わたしが「ありがとう ございました。これで テストは おわりです。」",
             "subtitleEn": "Kiko reads the passage aloud. Every spring, the town of Brightfield holds a Kite Day. At the end, I say, Thank you. That's the end of the test.",
             "gesture": "open_hands",
             "slide": {
@@ -10131,7 +10131,7 @@
             "kind": "wrap",
             "lang": "en",
             "say": "What a day! You can do a whole interview, read a passage aloud, and keep going when you're nervous. Three rays are shining now! Next, go and talk with Haru! See you!",
-            "subtitleJa": "すごい 一日だったね！ めんせつを さいごまで やって、文章を こえに 出して 読んで、きんちょう しても つづけられるね。星の ひかりは いま 3 本！ このあと ハルくんと おはなし してね！ またね！",
+            "subtitleJa": "すごい 一日だったね！ めんせつを さいごまで やって、文章を こえに 出して 読んで、きんちょう しても つづけられるね。星の 光の 先は いま 3 つ！ このあと ハルくんと おはなし してね！ またね！",
             "subtitleEn": "What a day! You can do a whole interview, read a passage aloud, and keep going when you're nervous. Three rays are shining now! Next, go and talk with Haru! See you!",
             "gesture": "clap",
             "slide": {
@@ -10484,7 +10484,7 @@
             "kind": "greet",
             "lang": "en",
             "say": "Hello, my stars! Last time, we said, Thank you. That's the end of the test. Three rays are shining now. Today, Celeste takes us back to the Pool of Starlight. It can hold our wishes!",
-            "subtitleJa": "わたしの 星の みんな、こんにちは！ まえの かいは「ありがとう ございました。これで テストは おわりです。」と いったね。星の ひかりは いま 3 本。きょうは セレストが また ほしあかりの いけに つれて いって くれるよ。いけは みんなの ねがいを あずかって くれるんだ！",
+            "subtitleJa": "わたしの 星の みんな、こんにちは！ まえの かいは「ありがとう ございました。これで テストは おわりです。」と いったね。星の 光の 先は いま 3 つ。きょうは セレストが また 星の 光の いずみに つれて いって くれるよ。いずみは みんなの ねがいを あずかって くれるんだ！",
             "subtitleEn": "Hello, my stars! Last time, we said, Thank you. That's the end of the test. Three rays are shining now. Today, Celeste takes us back to the Pool of Starlight. It can hold our wishes!",
             "gesture": "wave",
             "slide": {
@@ -10863,7 +10863,7 @@
           },
           {
             "en": "What will you be like? ― I'll probably be taller, but I'll still love music.",
-            "ja": "どんな 人に なって いると 思う？ ― たぶん 背が のびて いるけど、音楽は いまも すきだと 思う。"
+            "ja": "どんな 人に なって いると 思う？ ― たぶん せが のびて いるけど、音楽は いまも すきだと 思う。"
           }
         ],
         "testPoints": [
@@ -12210,7 +12210,7 @@
           },
           {
             "en": "Are you still swimming every weekend? Have you seen a real coral reef?",
-            "ja": "いまも まいしゅう およいで いる？ ほんものの サンゴしょうは 見た？"
+            "ja": "いまも まいしゅうまつ およいで いる？ ほんものの サンゴしょうは 見た？"
           },
           {
             "en": "Remember the hard parts? You kept going, so keep going now, too!",
@@ -12316,7 +12316,7 @@
           {
             "speaker": "Haru",
             "en": "I'm asking my future self about the ocean. And I'm reminding him about past tense verbs!",
-            "ja": "ぼくは みらいの 自分に 海の ことを きくんだ。それと、過去形の ことも 思い出させるよ！"
+            "ja": "ぼくは みらいの 自分に 海の ことを きくんだ。それと、むかしの かたちの ことも 思い出させるよ！"
           },
           {
             "speaker": "Birimo",
@@ -12511,9 +12511,9 @@
           {
             "kind": "goal",
             "lang": "en",
-            "say": "Today's goal. Write a letter to yourself in ten years. Dear me in ten years, I hope you still love learning.",
-            "subtitleJa": "きょうの ゴール。10 年後の じぶんに 手紙を かこう。「10 年後の わたしへ。いまも まなぶ ことが 大すきだと いいな。」",
-            "subtitleEn": "Today's goal. Write a letter to yourself in ten years. Dear me in ten years, I hope you still love learning.",
+            "say": "Today's goal. Make a letter to yourself ten years from now, and say it out loud. Dear me in ten years, I hope you still love learning.",
+            "subtitleJa": "きょうの ゴール。10 年後の じぶんへの 手紙を つくって、声に 出して いおう。「10 年後の わたしへ。いまも まなぶ ことが 大すきだと いいな。」",
+            "subtitleEn": "Today's goal. Make a letter to yourself ten years from now, and say it out loud. Dear me in ten years, I hope you still love learning.",
             "gesture": "point",
             "slide": {
               "title": "Goal",
@@ -12758,7 +12758,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "Are you still swimming every weekend?",
-            "subtitleJa": "「いまも まいしゅう およいでる？」",
+            "subtitleJa": "「いまも まいしゅうまつ およいでる？」",
             "subtitleEn": "Are you still swimming every weekend?",
             "gesture": "nod",
             "slide": {
@@ -12836,9 +12836,9 @@
           {
             "kind": "wrap",
             "lang": "en",
-            "say": "Beautiful work! You can write to future you, ask questions, and give kind advice. Celeste keeps our letters safe in the star. Next, go and talk with Haru! See you!",
-            "subtitleJa": "すてきだったよ！ みらいの じぶんに 手紙を かいて、しつもん して、やさしい アドバイスも できるね。セレストが 手紙を 星の なかで だいじに まもって くれるよ。このあと ハルくんと おはなし してね！ バイバイ！",
-            "subtitleEn": "Beautiful work! You can write to future you, ask questions, and give kind advice. Celeste keeps our letters safe in the star. Next, go and talk with Haru! See you!",
+            "say": "Beautiful work! You can talk to future you, ask questions, and give kind advice. Celeste keeps our letters safe in the star. Next, go and talk with Haru! See you!",
+            "subtitleJa": "すてきだったよ！ みらいの じぶんに 手紙の ことばを つたえて、しつもん して、やさしい アドバイスも できるね。セレストが 手紙を 星の なかで だいじに まもって くれるよ。このあと ハルくんと おはなし してね！ バイバイ！",
+            "subtitleEn": "Beautiful work! You can talk to future you, ask questions, and give kind advice. Celeste keeps our letters safe in the star. Next, go and talk with Haru! See you!",
             "gesture": "wave",
             "slide": {
               "title": "Today's wrap-up",
@@ -12898,7 +12898,7 @@
         },
         {
           "en": "Flip a pancake in space!",
-          "ja": "宇宙で パンケーキを ひっくりかえして！",
+          "ja": "うちゅうで パンケーキを ひっくりかえして！",
           "action": "ふわっと ジャンプして フライパンを ふる",
           "emoji": "🥞"
         },
@@ -12952,7 +12952,7 @@
         },
         {
           "en": "spaceship",
-          "ja": "宇宙船",
+          "ja": "うちゅう船",
           "emoji": "🚀"
         }
       ],
@@ -12994,12 +12994,12 @@
           {
             "speaker": "Birimo",
             "en": "My booth is the best. I'd like to be a pancake chef on a spaceship!",
-            "ja": "ぼくの ブースが いちばん。宇宙船の パンケーキ シェフに なりたい！"
+            "ja": "ぼくの ブースが いちばん。うちゅう船の パンケーキ シェフに なりたい！"
           },
           {
             "speaker": "Haru",
             "en": "Ha ha! No way! Do pancakes float in space?",
-            "ja": "あはは！ うそでしょ！ 宇宙だと パンケーキって うくの？"
+            "ja": "あはは！ うそでしょ！ うちゅうだと パンケーキって うくの？"
           },
           {
             "speaker": "Ms. Emma",
@@ -13667,7 +13667,7 @@
           {
             "speaker": "Kiko",
             "en": "Do you remember the first day at the Round Table? I was shaking, but Riko held my hand.",
-            "ja": "円卓の さいしょの 日、おぼえてる？ わたし ふるえて いたけど、リコが 手を にぎって くれたよね。"
+            "ja": "えんたくの さいしょの 日、おぼえてる？ わたし ふるえて いたけど、リコが 手を にぎって くれたよね。"
           },
           {
             "speaker": "Riko",
@@ -14368,7 +14368,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ビリモが エマ先生の やくを するよ。エマ先生に ありがとうの メッセージを つたえよう。Thank you for always believing in us. と いったら、エマ先生が「What's your favorite memory?」「Why?」と きくよ。思い出と りゆうを 話そう。6 かい いじょう やりとり しよう",
+          "goalJa": "ビリモが クラスメートの やくを して、とちゅうから エマ先生の やくに なるよ。エマ先生に ありがとうの メッセージを つたえよう。Thank you for always believing in us. と いったら、エマ先生が「What's your favorite memory?」「Why?」と きくよ。思い出と りゆうを 話そう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm your classmate. Hey, listen! Let's make a surprise card for our teacher. But she's right there! Can you keep her busy?",
           "targetExpressions": [
             "Thank you for always believing in us.",
@@ -15225,7 +15225,7 @@
             "kind": "goal",
             "lang": "en",
             "say": "Today's goal. Start a speech about your journey. Six years ago, I didn't know any English.",
-            "subtitleJa": "きょうの ゴール。じぶんの たびの スピーチを 書きはじめよう。「6 年 まえ、わたしは 英語を ぜんぜん しらなかった。」",
+            "subtitleJa": "きょうの ゴール。じぶんの たびの スピーチを つくりはじめよう。「6 年 まえ、わたしは 英語を ぜんぜん しらなかった。」",
             "subtitleEn": "Today's goal. Start a speech about your journey. Six years ago, I didn't know any English.",
             "gesture": "point",
             "slide": {
@@ -15711,7 +15711,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "リコが エマ先生の まえで スピーチの やくを するよ。エマ先生の まえで スピーチの リハーサルを しよう。さいしょの 2〜3 文を いって、エマ先生の アドバイス（Pause here. Smile. Look at the audience.）を ききながら もう いちど いおう。エマ先生が「How did that feel?」「Which tip helped you?」と きいたら 気持ちや りゆうを いおう。6 かい いじょう やりとり しよう",
+          "goalJa": "リコが エマ先生の やくを するよ。エマ先生の まえで スピーチの リハーサルを しよう。さいしょの 2〜3 文を いって、エマ先生の アドバイス（Pause here. Smile. Look at the audience.）を ききながら もう いちど いおう。エマ先生が「How did that feel?」「Which tip helped you?」と きいたら 気持ちや りゆうを いおう。6 かい いじょう やりとり しよう",
           "starterEn": "Let's pretend I'm your teacher. Welcome to the little stage of starlight! How are you feeling?",
           "targetExpressions": [
             "Pause here. Smile. Look at the audience.",
@@ -16337,7 +16337,7 @@
           "emoji": "🏡"
         }
       ],
-      "teacherScript": "Hello, everyone! Last time, we said, Pause here. Smile. Look at the audience. Tonight, we all sit around the Pool of Starlight. Five rays of the star are shining above us. Celeste looks at Birimo with the same gentle smile she has given him since the first day. Then she rings softly and says, It's time for a story. A true story. Let's read Celeste's story. \"Six years ago, a tiny light lived here on the Star of Beginnings. One morning, it looked down through the clouds and saw a quiet green forest. Children were starting their journey with words there, and some of them looked a little shy. The tiny light wanted to help them. So it floated down, down, down, all the way to the Forest of Beginnings, and it became a small, playful creature who loved to laugh. It carried a piece of starlight in its heart. That is why its map glowed, and why the map always knew the way. It stayed close to the children, cheered them on, and made them laugh on hard days. Do you know who that tiny light was? It was Birimo.\" Everyone turns to Birimo. His cheeks turn pink. Haru whispers, So Birimo had been watching over us all along. Say it with me. Birimo had been watching over us all along. Wonderful! Why did the tiny light float down? To help the children starting their journey. Why did the map always know the way? Because Birimo carried a piece of starlight in his heart. Birimo smiles shyly. I forgot! I was having so much fun with you that I forgot where I came from. I just loved being your friend. Celeste says, You may come home to the star now, little light. Everyone is quiet. Birimo looks at us and shakes his head. My home is wherever my friends are! Celeste laughs like a little bell and says, Then stay with them. Shine on! Suddenly, the fifth ray begins to glow, warm and golden. The Ray of Thanks lights up! Now, phonics. Let's review. Very starts with V, with your top teeth on your lower lip. Think starts with TH, with your tongue between your teeth. World has ER and then L. Thanks to you: stress YOU, then pause. Thanks to you, I had the best six years. Next time, we can talk about anything we like!",
+      "teacherScript": "Hello, everyone! Last time, we said, Pause here. Smile. Look at the audience. Tonight, we all sit around the Pool of Starlight. Five rays of the star are shining above us. Celeste looks at Birimo with the same gentle smile she has given him since the first day. Then she rings softly and says, It's time for a story. A true story. Let's read Celeste's story. \"Six years ago, a tiny light lived here on the Star of Beginnings. One morning, it looked down through the clouds and saw a quiet green forest. Children were starting their journey with words there, and some of them looked a little shy. The tiny light wanted to help them. So it floated down, down, down, all the way to the Forest of Beginnings, and it became a small, playful creature who loved to laugh. It carried a piece of starlight in its heart. That is why its map glowed, and why the map always knew the way. It stayed close to the children, cheered them on, and made them laugh on hard days. Do you know who that tiny light was? It was Birimo.\" Everyone turns to Birimo. His cheeks turn pink. Kiko whispers, So Birimo had been watching over us all along. Say it with me. Birimo had been watching over us all along. Wonderful! Why did the tiny light float down? To help the children starting their journey. Why did the map always know the way? Because Birimo carried a piece of starlight in his heart. Birimo smiles shyly. I forgot! I was having so much fun with you that I forgot where I came from. I just loved being your friend. Celeste says, You may come home to the star now, little light. Everyone is quiet. Birimo looks at us and shakes his head. My home is wherever my friends are! Celeste laughs like a little bell and says, Then stay with them. Shine on! Suddenly, the fifth ray begins to glow, warm and golden. The Ray of Thanks lights up! Now, phonics. Let's review. Very starts with V, with your top teeth on your lower lip. Think starts with TH, with your tongue between your teeth. World has ER and then L. Thanks to you: stress YOU, then pause. Thanks to you, I had the best six years. Next time, we can talk about anything we like!",
       "conversation": {
         "scene": "By the Pool of Starlight, Celeste tells the story of a tiny light, and the friends learn Birimo's secret",
         "sceneJa": "光の いずみの そばで、セレストが ちいさな 光の 話を して、ビリモの ひみつが わかる",
@@ -17668,7 +17668,7 @@
           "When I was six",
           "she"
         ],
-        "tipJa": "まとめ。green（ee）、kindness（-ness で 名詞に なる）、transport（port ＝ はこぶ）、When I was six（SIX を つよく いって ひと休み…）、she（SH は くちびるを まるく）。"
+        "tipJa": "まとめ。green（ee）、kindness（-ness で ものの なまえの ことばに なる）、transport（port ＝ はこぶ）、When I was six（SIX を つよく いって ひと休み…）、she（SH は くちびるを まるく）。"
       },
       "vocab": [
         {
@@ -18107,7 +18107,7 @@
             "kind": "tpr",
             "lang": "en",
             "say": "Let's move! Open the storybook! Now, follow the glowing map with your finger. World to world!",
-            "subtitleJa": "からだを うごかそう！ えほんを ひらいて！ こんどは ひかる ちずを ゆびで たどって。せかいから せかいへ！",
+            "subtitleJa": "からだを うごかそう！ えほんを ひらいて！ こんどは ひかる ちずを ゆびで たどって。ワールドから ワールドへ！",
             "subtitleEn": "Let's move! Open the storybook! Now, follow the glowing map with your finger. World to world!",
             "gesture": "mime",
             "slide": {
@@ -18176,7 +18176,7 @@
             "kind": "repeat",
             "lang": "en",
             "say": "They followed the map from world to world.",
-            "subtitleJa": "「みんなは ちずに そって、せかいから せかいへ すすみました。」",
+            "subtitleJa": "「みんなは ちずに そって、ワールドから ワールドへ すすみました。」",
             "subtitleEn": "They followed the map from world to world.",
             "gesture": "nod",
             "slide": {
@@ -18304,7 +18304,7 @@
       "tpr": [
         {
           "en": "Stand tall like a speaker!",
-          "ja": "スピーカーみたいに 堂々と 立って！",
+          "ja": "スピーチを する 人みたいに 堂々と 立って！",
           "action": "むねを はって 立つ",
           "emoji": "🧍"
         },
@@ -18400,7 +18400,7 @@
           {
             "speaker": "Riko",
             "en": "Sure. At the Round Table, Priya and I were shy, but we shared songs and games in English. Now we're friends.",
-            "ja": "いいよ。円卓で、プリヤと わたしは はずかしがって いたけど、英語で 歌や ゲームを 教えあったの。いまは ともだち。"
+            "ja": "いいよ。えんたくで、プリヤと わたしは はずかしがって いたけど、英語で 歌や ゲームを 教えあったの。いまは ともだち。"
           },
           {
             "speaker": "Haru",
@@ -18718,7 +18718,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Riko says, Sure. At the Round Table, Priya and I were shy, but we shared songs and games in English. Now we're friends. Haru adds, Languages help us learn about the world through books.",
-            "subtitleJa": "リコちゃん「もちろん。円卓で、プリヤと わたしは はずかしかったけど、英語で うたや ゲームを いっしょに したの。いまは 友だち。」 ハルくん「ことばが あると、本で せかいの ことを まなべる。」",
+            "subtitleJa": "リコちゃん「もちろん。えんたくで、プリヤと わたしは はずかしかったけど、英語で うたや ゲームを いっしょに したの。いまは 友だち。」 ハルくん「ことばが あると、本で せかいの ことを まなべる。」",
             "subtitleEn": "Riko says, Sure. At the Round Table, Priya and I were shy, but we shared songs and games in English. Now we're friends. Haru adds, Languages help us learn about the world through books.",
             "gesture": "nod",
             "slide": {
@@ -18786,7 +18786,7 @@
             "kind": "tpr",
             "lang": "en",
             "say": "Let's move! Stand tall like a speaker! Now, hold up two fingers for two reasons!",
-            "subtitleJa": "からだを うごかそう！ スピーカーみたいに せすじを のばして！ こんどは りゆう ふたつで ゆびを 2 本！",
+            "subtitleJa": "からだを うごかそう！ スピーチを する 人みたいに せすじを のばして！ こんどは りゆう ふたつで ゆびを 2 本！",
             "subtitleEn": "Let's move! Stand tall like a speaker! Now, hold up two fingers for two reasons!",
             "gesture": "mime",
             "slide": {
