@@ -179,7 +179,7 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
       <header className="rpg-wood p-3">
         {/* run19 P8: レッスン中は 下の メニューを かくすので、もどる ときは ここ（小さく・上に。まちがえて おしにくい） */}
         <Link href="/map" className="float-right text-xs font-bold text-[var(--on-dark-2)] underline">◀ マップ</Link>
-        <p className="font-title text-xs text-[var(--volt)]">Lesson {lesson.lessonNo} ・ {worldName(lesson.world, kana)}{lesson.stage ? ` ・ ステージ${lesson.stage}${lesson.level ? `（${lesson.level}）` : ""}` : ""}</p>
+        <p className="font-title text-xs text-[var(--volt)]">Lesson {lesson.lessonNo} ・ {worldName(lesson.world, kana)}{lesson.stage ? ` ・ ステージ${lesson.stage}${lesson.level && !kana ? `（${lesson.level}）` : ""}` : ""}</p>
         <h1 className="text-xl font-black">{lesson.title} <span className="text-base text-[var(--on-dark-2)]">{lesson.titleJa}</span></h1>
         {/* 改善ループ 1: スマホ（640px 未満）では 9〜10 この タブに 文字が 入りきらず「せん／せい」「フォ／ニッ／クス」と たてに ならんで いた
             → いまの ステップだけ 名前を 出し、ほかは ほそい しるし（名前は 読み上げ用に のこす）。640px 以上は いままでどおり ぜんぶ */}

@@ -100,7 +100,7 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
         <header className="card rpg-rivets p-5 text-center">
           <p className="text-5xl" aria-hidden>🏆</p>
           <h1 className="font-title text-2xl">{k("年に1回の 力だめし", "1ねんに 1かいの ちからだめし")}</h1>
-          <p className="mt-1 text-sm text-[var(--ink-2)]">{test.titleJa}（{test.levelJa}）・やく {test.minutes} ぷん</p>
+          <p className="mt-1 text-sm text-[var(--ink-2)]">{test.titleJa}{/* 改善ループ 1: かなの 子（1〜4年）には レベルの きごう（Pre-A1 → A1）を 出さない（おうちの方の ページに ある） */}{kana ? "" : `（${test.levelJa}）`}・やく {test.minutes} ぷん</p>
         </header>
 
         {state.availability.available ? (

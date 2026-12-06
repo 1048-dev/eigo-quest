@@ -5,6 +5,7 @@ import { describe, expect, it } from "vitest";
 import { cleanForSpeech } from "@/lib/speech/voice";
 import { isAccountPath } from "@/components/account/AccountBar";
 import { TRIAL_START_TIMEOUT_MS } from "@/lib/auth/client";
+import { OFFLINE_LABEL } from "@/components/common/OfflineNote";
 
 const css = readFileSync(path.join(__dirname, "..", "src", "app", "globals.css"), "utf8");
 
@@ -29,6 +30,10 @@ describe("改善ループ 1", () => {
 
   it("おためしの はじめは よわい 電波でも まつ（4秒 → 15秒）", () => {
     expect(TRIAL_START_TIMEOUT_MS).toBeGreaterThanOrEqual(15_000);
+  });
+
+  it("つながらない ときの しるしは「おためしモード」と いわない（おためし学習者と まぎれる）", () => {
+    for (const s of OFFLINE_LABEL) expect(s).not.toContain("おためし");
   });
 
   it("料金ページは 保護者の 画面（子どもの メニューを 出さない）", () => {

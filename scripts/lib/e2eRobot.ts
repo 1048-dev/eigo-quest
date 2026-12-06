@@ -106,7 +106,11 @@ export interface LessonPlay { steps: StepLog[]; resultTitle: string; coinsText: 
 
 /** Playwright の エラーから 1 行目と「なぜ まったか」の 行だけ */
 export function callLog(e: unknown): string {
-  const lines = String(e instanceof Error ? e.message : e).split("\n");
+  // 改善ループ 1: 1行めが 空の エラー（改行で はじまる・message なし）で「とちゅうで 止まった: 」だけに なって いた → 空でない 行・名前・スタック
+  const raw = e instanceof Error ? (e.message.trim() ? e.message : `${e.name}: ${(e.stack ?? "").split("\n").slice(0, 3).join(" ")}`) : String(e);
+  const all = raw.split("\n");
+  const lines = all.slice(Math.max(0, all.findIndex((l) => l.trim() !== "")));
+  if (!lines[0]?.trim()) return "(エラーの 文が ない)";
   return [lines[0], ...lines.slice(1).filter((l) => /waiting|intercept|stable|visible|enabled|retrying|scroll|detached/i.test(l)).slice(-4)].map((l) => l.trim()).join(" / ");
 }
 
