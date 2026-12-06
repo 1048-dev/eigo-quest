@@ -404,8 +404,8 @@ export const WORLD_33: LessonRolePlay[] = [
       ["There are four rules. Don't push, don't run, don't talk, and don't go back.", "やくそくは 4つ だよ。おさない、はしらない、しゃべらない、もどらない。", "Four rules! Let's say them together.", "4つの やくそく！ いっしょに いおう。"],
     ]),
     T("I know running and pushing are dangerous. But why shouldn't we talk?", "はしったり おしたり するのが あぶないのは わかるよ。でも どうして しゃべっちゃ だめなの？", [
-      ["Because we need to hear the teacher.", "せんせいの こえを きく ひつようが あるから。", "Oh, I see! The teacher tells us what to do.", "そうか！ せんせいが どう するか おしえて くれるんだね。"],
-      ["Because we need to hear the teacher. The teacher tells us where to go.", "せんせいの こえを きく ひつようが あるから。せんせいが どこへ いくか おしえて くれるの。", "That makes sense! I'll be quiet.", "なるほど！ しずかに するね。"],
+      ["Because we need to hear the teacher.", "せんせいの こえを きく ひつようが あるから。", "Oh, I see! The teacher tells us what to do.", "そうか！ せんせいが どう すれば いいか おしえて くれるんだね。"],
+      ["Because we need to hear the teacher. The teacher tells us where to go.", "せんせいの こえを きく ひつようが あるから。せんせいが どこへ いけば いいか おしえて くれるの。", "That makes sense! I'll be quiet.", "なるほど！ しずかに するね。"],
     ]),
     T("Now quiz me! Let's see if I remember.", "こんどは ぼくに クイズを だして！ おぼえて いるか ためして みて。", [
       ["Why shouldn't we talk?", "どうして しゃべっちゃ だめなの？", "Because we need to hear the teacher! I remember!", "せんせいの こえを きく ひつようが あるから！ おぼえてるよ！"],
@@ -561,7 +561,7 @@ export const WORLD_33: LessonRolePlay[] = [
   ], ["Great practice! A smile and short words help a lot.", "いい れんしゅう だったね！ えがおと みじかい ことばは とても やくに たつよ。"]),
 
   L(984, "birimo", [
-    T("Let's pretend I'm Grandma Tomo. Here's a made-up story about the island. Fifty years ago, a big typhoon came to the island!", "わたしは トモおばあちゃんって ことに しよう。しまの つくりばなしを するわね。50ねん まえ、おおきな たいふうが しまに きたの！", [
+    T("Let's pretend I'm Grandma Tomo. Here's a made-up story about the island. Fifty years ago, a big typhoon came to the island!", "わたしは トモおばあちゃんって ことに しよう。しまの つくった おはなしを するわね。50ねん まえ、おおきな たいふうが しまに きたの！", [
       ["Oh no! Was everyone OK?", "たいへん！ みんな ぶじ だった？", "Yes. Everyone went to the shelter early, so everyone was safe.", "ええ。みんな はやめに ひなんじょへ いったから、みんな ぶじ だったのよ。"],
       ["A big typhoon? Was everyone OK?", "おおきな たいふう？ みんな ぶじ だった？", "Yes, everyone was safe. They went to the shelter early.", "ええ、みんな ぶじ だったわ。はやめに ひなんじょへ いったの。"],
     ]),

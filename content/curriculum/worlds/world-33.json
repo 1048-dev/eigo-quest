@@ -478,7 +478,7 @@
             "kind": "phonics",
             "lang": "en",
             "say": "Add i, o, n for the thing. Eruption. Add e d for the past. Erupted. Your turn! Erupt. Eruption. Erupted.",
-            "subtitleJa": "ion を つけると「ふんか」と いう もの。eruption。ed を つけると かこ。erupted。あなたの ばん！ erupt。eruption。erupted。",
+            "subtitleJa": "ion を つけると「ふんか」と いう もの。eruption。ed を つけると「ふんかした」。erupted。あなたの ばん！ erupt。eruption。erupted。",
             "subtitleEn": "Add i, o, n for the thing. Eruption. Add e d for the past. Erupted. Your turn! Erupt. Eruption. Erupted.",
             "gesture": "point",
             "slide": {
@@ -730,7 +730,7 @@
           "interruption",
           "interrupted"
         ],
-        "tipJa": "inter（あいだに）＋ rupt（やぶる）で interrupt（はなしに わりこむ）。＋ ion で interruption（とちゅうで とまる こと）、＋ ed で interrupted（とちゅうで とめられた）。はなしの あいだを やぶって 入る イメージだよ。"
+        "tipJa": "inter（あいだに）＋ rupt（やぶる）で interrupt（はなしに わりこむ）。＋ ion で interruption（とちゅうで とまる こと）、＋ ed で interrupted（わりこんだ）。はなしの あいだを やぶって 入る イメージだよ。"
       },
       "vocab": [
         {
@@ -1112,7 +1112,7 @@
             "kind": "phonics",
             "lang": "en",
             "say": "Interruption is the thing. Interrupted is the past. Your turn! Interrupt. Interruption. Interrupted.",
-            "subtitleJa": "interruption は「わりこみ」と いう もの。interrupted は かこ。あなたの ばん！ interrupt。interruption。interrupted。",
+            "subtitleJa": "interruption は「わりこみ」と いう もの。interrupted は「わりこんだ」。あなたの ばん！ interrupt。interruption。interrupted。",
             "subtitleEn": "Interruption is the thing. Interrupted is the past. Your turn! Interrupt. Interruption. Interrupted.",
             "gesture": "point",
             "slide": {
@@ -1730,7 +1730,7 @@
             "kind": "phonics",
             "lang": "en",
             "say": "Sound time! Rupt means break. Erupt plus ing is erupting. It's happening right now. Look! Our volcano is erupting!",
-            "subtitleJa": "おとの じかん！ rupt は「やぶれる」。erupt ＋ ing で erupting。いま おきて いる こと。見て！ ぼくたちの かざんが ふんか して いる！",
+            "subtitleJa": "おとの じかん！ rupt は「やぶれる」。erupt ＋ ing で erupting。いま おきて いる こと。見て！ わたしたちの かざんが ふんか して いる！",
             "subtitleEn": "Sound time! Rupt means break. Erupt plus ing is erupting. It's happening right now. Look! Our volcano is erupting!",
             "gesture": "point",
             "slide": {
@@ -8074,7 +8074,7 @@
             "kind": "greet",
             "lang": "en",
             "say": "Hi, everyone! Last time, we checked the Safety House. Today, we walk up the hill from Harbor Town to Hilltop Park. Huff, puff!",
-            "subtitleJa": "やあ、みんな！ まえの かいは セーフティ・ハウスを チェック したね。きょうは ハーバー・タウンから おかを のぼって、ヒルトップ・パークへ いくよ。ふう、ふう！",
+            "subtitleJa": "やあ、みんな！ まえの かいは セーフティ・ハウスを チェック したね。きょうは ハーバータウンから おかを のぼって、ヒルトップ・パークへ いくよ。ふう、ふう！",
             "subtitleEn": "Hi, everyone! Last time, we checked the Safety House. Today, we walk up the hill from Harbor Town to Hilltop Park. Huff, puff!",
             "gesture": "wave",
             "slide": {
@@ -8531,7 +8531,7 @@
           {
             "speaker": "Birimo",
             "en": "I'm playing Dr. Mori! That's a waterproof bag. Keep your papers in a waterproof bag.",
-            "ja": "ぼくが モリ博士の やく！ それは ぼうすいの ふくろよ。たいせつな かみは ぼうすいの ふくろに 入れて おいてね。"
+            "ja": "ぼくが モリ はかせの やく！ それは ぼうすいの ふくろよ。たいせつな かみは ぼうすいの ふくろに 入れて おいてね。"
           },
           {
             "speaker": "Kiko",
@@ -8555,7 +8555,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "リコが モリ博士の やくを するよ。モリ博士と そなえの どうぐを くらべよう。Keep ～ in a waterproof bag. や Which is better for ～? を つかって、どうぐの いい ところを いおう",
+          "goalJa": "リコが モリ はかせの やくを するよ。モリ はかせと そなえの どうぐを くらべよう。Keep ～ in a waterproof bag. や Which is better for ～? を つかって、どうぐの いい ところを いおう",
           "starterEn": "Let's pretend I'm Dr. Mori. Welcome to the museum shop! Look, this paper bag is wet, but this bag is dry inside. What do you think?",
           "targetExpressions": [
             "Keep your papers in a waterproof bag.",
@@ -8810,7 +8810,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Riko says, Look! The paper bag is wet, but this one is dry inside. Birimo says, I'm playing Dr. Mori! That's a waterproof bag. Keep your papers in a waterproof bag.",
-            "subtitleJa": "リコちゃん「見て！ かみの ふくろは ぬれてるけど、こっちは 中が かわいてる。」 ビリモ「ぼくが モリ博士の やく！ それは ぼうすいの ふくろだよ。たいせつな かみは ぼうすいの ふくろに 入れてね。」",
+            "subtitleJa": "リコちゃん「見て！ かみの ふくろは ぬれてるけど、こっちは 中が かわいてる。」 ビリモ「ぼくが モリ はかせの やく！ それは ぼうすいの ふくろだよ。たいせつな かみは ぼうすいの ふくろに 入れてね。」",
             "subtitleEn": "Riko says, Look! The paper bag is wet, but this one is dry inside. Birimo says, I'm playing Dr. Mori! That's a waterproof bag. Keep your papers in a waterproof bag.",
             "gesture": "open_hands",
             "slide": {
@@ -10607,12 +10607,12 @@
                   "ja": "せんせいの こえを きく ひつようが あるから。",
                   "reply": {
                     "en": "Oh, I see! The teacher tells us what to do.",
-                    "ja": "そうか！ せんせいが どう するか おしえて くれるんだね。"
+                    "ja": "そうか！ せんせいが どう すれば いいか おしえて くれるんだね。"
                   }
                 },
                 {
                   "en": "Because we need to hear the teacher. The teacher tells us where to go.",
-                  "ja": "せんせいの こえを きく ひつようが あるから。せんせいが どこへ いくか おしえて くれるの。",
+                  "ja": "せんせいの こえを きく ひつようが あるから。せんせいが どこへ いけば いいか おしえて くれるの。",
                   "reply": {
                     "en": "That makes sense! I'll be quiet.",
                     "ja": "なるほど！ しずかに するね。"
@@ -12787,7 +12787,7 @@
             "kind": "phonics",
             "lang": "en",
             "say": "One more. Shockproof. Shock, a big bump, plus proof. A shockproof radio still works after you drop it. Your turn! Shockproof!",
-            "subtitleJa": "もう ひとつ。shockproof。shock（ドン！という しょうげき）＋ proof。おとしても こわれにくい ラジオは、おとした あとも ちゃんと うごくよ。あなたの ばん！ shockproof！",
+            "subtitleJa": "もう ひとつ。shockproof。shock（ドン！という しょうげき）＋ proof。shockproof の ラジオは、おとした あとも ちゃんと うごくよ。あなたの ばん！ shockproof！",
             "subtitleEn": "One more. Shockproof. Shock, a big bump, plus proof. A shockproof radio still works after you drop it. Your turn! Shockproof!",
             "gesture": "mime",
             "slide": {
@@ -15027,7 +15027,7 @@
             {
               "partner": {
                 "en": "Let's pretend I'm Grandma Tomo. Here's a made-up story about the island. Fifty years ago, a big typhoon came to the island!",
-                "ja": "わたしは トモおばあちゃんって ことに しよう。しまの つくりばなしを するわね。50ねん まえ、おおきな たいふうが しまに きたの！"
+                "ja": "わたしは トモおばあちゃんって ことに しよう。しまの つくった おはなしを するわね。50ねん まえ、おおきな たいふうが しまに きたの！"
               },
               "answers": [
                 {
@@ -16303,7 +16303,7 @@
           {
             "speaker": "Birimo",
             "en": "I'm playing Ember! Safety first, fun always! Make sure the letters are big and easy to read.",
-            "ja": "ぼくが エンバーの やく！ あんぜん だいいち、たのしさ いつも！ もじは かならず 大きく、よみやすく してね。"
+            "ja": "ぼくが エンバーの やく！ あんぜん だいいち、いつも たのしく！ もじは かならず 大きく、よみやすく してね。"
           },
           {
             "speaker": "Haru",
@@ -16593,7 +16593,7 @@
             "kind": "expressions",
             "lang": "en",
             "say": "Birimo says, I'm playing Ember! Safety first, fun always! Make sure the letters are big and easy to read. Kiko says, Let's add Drop, Cover, Hold On, too.",
-            "subtitleJa": "ビリモ「ぼくが エンバーの やく！ あんぜん だいいち、たのしさ いつも！ もじは かならず 大きく、よみやすく してね。」 キコちゃん「ドロップ・カバー・ホールドオンも かきたそう。」",
+            "subtitleJa": "ビリモ「ぼくが エンバーの やく！ あんぜん だいいち、いつも たのしく！ もじは かならず 大きく、よみやすく してね。」 キコちゃん「ドロップ・カバー・ホールドオンも かきたそう。」",
             "subtitleEn": "Birimo says, I'm playing Ember! Safety first, fun always! Make sure the letters are big and easy to read. Kiko says, Let's add Drop, Cover, Hold On, too.",
             "gesture": "open_hands",
             "slide": {
@@ -18268,7 +18268,7 @@
           {
             "speaker": "Birimo",
             "en": "Great job! Safety first, fun always!",
-            "ja": "すごいね！ あんぜん だいいち、たのしさ いつも！"
+            "ja": "すごいね！ あんぜん だいいち、いつも たのしく！"
           },
           {
             "speaker": "Ms. Emma",
@@ -18929,7 +18929,7 @@
           {
             "speaker": "Birimo",
             "en": "I'm playing Ember! Safety first, fun always! Know it, prepare for it, and help each other.",
-            "ja": "ぼくが エンバーの やく！ あんぜん だいいち、たのしさ いつも！ しって、そなえて、たすけあおう。"
+            "ja": "ぼくが エンバーの やく！ あんぜん だいいち、いつも たのしく！ しって、そなえて、たすけあおう。"
           },
           {
             "speaker": "Ms. Emma",
