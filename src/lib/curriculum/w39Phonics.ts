@@ -2,11 +2,11 @@
  * ワールド39（せかいの円卓・L1141〜1170・ステージ5）の フォニックス・つづりの表（せかいの 課題と ディベート）。
  * import なし（純粋な データなので、レッスン画面（クライアント）からも使える）。
  *
- * - 環境の ことばの パーツ: 「環境の ことばの パーツ。＿＿ に 入る パーツは どれ？」（re ＋ ＿＿ ＋ able（また 新しく つくれる）→ new / cycle / duce）
- * - 大きな 数と 割合: 「大きな 数と 割合。英語で どう よむ？」（1,000,000 → one million / one billion / ten thousand）
- * - ディベートの プロソディ: 「ディベートの プロソディ。いちばん つよく いう ことばは どれ？」（We believe that schools should have gardens. → believe / we / that）
+ * - 環境の ことばの パーツ: 「かんきょうの ことばの パーツ。＿＿ に 入る パーツは どれ？」（re ＋ ＿＿ ＋ able（また 新しく つくれる）→ new / cycle / duce）
+ * - 大きな 数と 割合: 「大きな 数と わりあい。英語で どう よむ？」（1,000,000 → one million / one billion / ten thousand）
+ * - ディベートの プロソディ: 「ディベートの いいかた。いちばん つよく いう ことばは どれ？」（We believe that schools should have gardens. → believe / we / that）
  * - つなぎの ことば: 「つなぎの ことば。＿＿ に 入る ことばは どれ？」（Plastic is useful. ＿＿, it can harm the sea. → However / For example / In addition）
- * - ヘッジの ことば: 「ヘッジの ことば。いいすぎない ことばは どれ？」（It will ＿＿ rain this afternoon.（たぶん）→ probably / definitely / never）
+ * - ヘッジの ことば: 「いいきりすぎない ことば。いいすぎに ならない ことばは どれ？」（It will ＿＿ rain this afternoon.（たぶん）→ probably / definitely / never）
  *
  * focus の かきかた:
  * - 環境の ことば・数・ヘッジは その ことば（"renewable" "one third" "might"）。
@@ -26,16 +26,16 @@ const norm = (s: string) => s.toLowerCase().trim().replace(/\s+/g, " ");
 
 /** ことば → パーツ（つなげると ことば）・＿＿ に する パーツ・まちがい 2つ・いみ・こつ */
 const ECO: Record<string, { parts: string[]; blank: number; wrong: [string, string]; ja: string; note: string }> = {
-  environment: { parts: ["environ", "ment"], blank: 1, wrong: ["ness", "ful"], ja: "環境・まわりの 自然", note: "environ ＋ ment。ment の まえの n を わすれない" },
+  environment: { parts: ["environ", "ment"], blank: 1, wrong: ["ness", "ful"], ja: "かんきょう・まわりの 自然", note: "environ ＋ ment。ment の まえの n を わすれない" },
   sustainable: { parts: ["sustain", "able"], blank: 1, wrong: ["ment", "ous"], ja: "ずっと つづけられる", note: "sustain（ささえ つづける）＋ able（できる）" },
   renewable: { parts: ["re", "new", "able"], blank: 1, wrong: ["cycle", "duce"], ja: "また 新しく つくれる（太陽や 風の エネルギー）", note: "re（もう いちど）＋ new（新しい）＋ able（できる）" },
-  pollution: { parts: ["pollut", "ion"], blank: 1, wrong: ["ment", "ness"], ja: "よごれ・汚染", note: "pollute（よごす）の e を とって -ion" },
+  pollution: { parts: ["pollut", "ion"], blank: 1, wrong: ["ment", "ness"], ja: "よごれ", note: "pollute（よごす）の e を とって -ion" },
   recycle: { parts: ["re", "cycle"], blank: 0, wrong: ["un", "dis"], ja: "リサイクル する", note: "re（もう いちど）＋ cycle（わ・まわる）" },
   conservation: { parts: ["conserv", "ation"], blank: 1, wrong: ["ment", "ness"], ja: "自然を まもる こと", note: "conserve（まもる）の e を とって -ation" },
-  ecosystem: { parts: ["eco", "system"], blank: 0, wrong: ["auto", "tele"], ja: "生態系（いきものと 自然の つながり）", note: "eco（自然・すみか）＋ system（しくみ）" },
+  ecosystem: { parts: ["eco", "system"], blank: 0, wrong: ["auto", "tele"], ja: "いきものと 自然の つながり（しくみ）", note: "eco（自然・すみか）＋ system（しくみ）" },
   deforestation: { parts: ["de", "forest", "ation"], blank: 0, wrong: ["pre", "un"], ja: "森を きって なくす こと", note: "de（とりさる）＋ forest（森）＋ ation" },
   global: { parts: ["glob", "al"], blank: 1, wrong: ["ful", "ous"], ja: "地球ぜんたいの・せかいの", note: "globe（地球）の e を とって -al" },
-  endangered: { parts: ["en", "danger", "ed"], blank: 0, wrong: ["un", "dis"], ja: "絶滅の おそれが ある", note: "en（～の なかに）＋ danger（きけん）＋ ed" },
+  endangered: { parts: ["en", "danger", "ed"], blank: 0, wrong: ["un", "dis"], ja: "ぜつめつの おそれが ある", note: "en（～の なかに）＋ danger（きけん）＋ ed" },
   solar: { parts: ["sol", "ar"], blank: 0, wrong: ["lun", "vol"], ja: "太陽の", note: "sol は「太陽」（lun は「月」で lunar ＝ 月の）" },
   reusable: { parts: ["re", "us", "able"], blank: 0, wrong: ["pre", "dis"], ja: "なんども つかえる", note: "re（もう いちど）＋ use（つかう）の e を とって ＋ able" },
 };
@@ -63,7 +63,7 @@ export function ecoWordDisplay(q: EcoWordQuestion): string {
 }
 
 export function ecoWordWhy(q: EcoWordQuestion): string {
-  return `${q.word}（${q.ja}）。${q.note}。長い 環境の ことばも パーツに わけると いみが わかって、つづりも おぼえやすいよ。`;
+  return `${q.word}（${q.ja}）。${q.note}。長い かんきょうの ことばも パーツに わけると いみが わかって、つづりも おぼえやすいよ。`;
 }
 
 // ---------------------------------------------------------------------------
@@ -165,7 +165,7 @@ export function debateWhy(q: DebateQuestion): string {
 /** つなぎの ことば → ＿＿ の 文・いみ・よみかた・まちがい 2つ（どれも この 表の ことば） */
 const MARKERS: Record<string, { blank: string; ja: string; say: string; wrong: [string, string] }> = {
   However: { blank: "Plastic is useful. ＿＿, it can harm the sea.", ja: "でも・しかし（はんたいの ことを いう）", say: "howEVer,", wrong: ["For example", "In addition"] },
-  Therefore: { blank: "A dripping tap wastes a lot of water. ＿＿, we should fix it.", ja: "だから・したがって", say: "THEREfore,", wrong: ["However", "Instead"] },
+  Therefore: { blank: "A dripping faucet wastes a lot of water. ＿＿, we should fix it.", ja: "だから・したがって", say: "THEREfore,", wrong: ["However", "Instead"] },
   "For example": { blank: "We can save energy at home. ＿＿, we can turn off the lights.", ja: "たとえば", say: "for exAMple,", wrong: ["However", "In conclusion"] },
   Moreover: { blank: "School gardens teach us about food. ＿＿, they make the school beautiful.", ja: "さらに（もっと 点を くわえる）", say: "moreOver,", wrong: ["However", "Instead"] },
   "As a result": { blank: "Many people brought their own bags. ＿＿, the town used less plastic.", ja: "その けっか", say: "as a reSULT,", wrong: ["However", "For example"] },
@@ -208,10 +208,10 @@ export function markerWhy(q: MarkerQuestion): string {
 // ヘッジの ことば（いいすぎない）
 // ---------------------------------------------------------------------------
 
-/** ことば → ＿＿ の 文・いみ・まちがい 2つ（いいすぎの ことば） */
-const HEDGES: Record<string, { blank: string; ja: string; wrong: [string, string] }> = {
+/** ことば → ＿＿ の 文・いみ・まちがい 2つ（いいすぎの ことば）・答え（文の かたち。なければ ことば そのもの） */
+const HEDGES: Record<string, { blank: string; ja: string; wrong: [string, string]; answer?: string }> = {
   seem: { blank: "Kids ＿＿ to like the sharing shelf.", ja: "～の ようだ", wrong: ["are sure", "are certain"] },
-  appear: { blank: "The water ＿＿ to be clean, but let's test it.", ja: "～の ように 見える", wrong: ["is sure", "is certain"] },
+  appear: { blank: "The water ＿＿ to be clean, but let's test it.", ja: "～の ように 見える", wrong: ["is sure", "is certain"], answer: "appears" }, // 主語が 1つ（The water）なので appears
   might: { blank: "This idea ＿＿ work in our town.", ja: "～かも しれない", wrong: ["will", "must"] },
   may: { blank: "The shelf ＿＿ need more helpers.", ja: "～かも しれない", wrong: ["will", "must"] },
   probably: { blank: "It will ＿＿ rain this afternoon.", ja: "たぶん", wrong: ["definitely", "never"] },
@@ -221,7 +221,7 @@ const HEDGES: Record<string, { blank: string; ja: string; wrong: [string, string
   usually: { blank: "The shop ＿＿ throws away bread at night.", ja: "たいてい", wrong: ["always", "never"] },
   generally: { blank: "Children ＿＿ like sweet fruit.", ja: "だいたい・ふつうは", wrong: ["all", "always"] },
   almost: { blank: "We recycled ＿＿ all of our bottles.", ja: "ほとんど", wrong: ["exactly", "totally"] },
-  about: { blank: "We waste ＿＿ one third of our food.", ja: "やく・だいたい", wrong: ["exactly", "only"] },
+  about: { blank: "We waste ＿＿ one third of our food.", ja: "やく・だいたい", wrong: ["exactly", "precisely"] },
 };
 
 export interface HedgeQuestion {
@@ -237,7 +237,7 @@ export function hedgeOf(word: string): HedgeQuestion | null {
   const w = norm(word);
   const x = own(HEDGES, w);
   if (!x) return null;
-  return { word: w, blank: x.blank, ja: x.ja, answer: w, wrong: x.wrong };
+  return { word: w, blank: x.blank, ja: x.ja, answer: x.answer ?? w, wrong: x.wrong };
 }
 
 export function hedgeDisplay(q: HedgeQuestion): string {
@@ -245,7 +245,7 @@ export function hedgeDisplay(q: HedgeQuestion): string {
 }
 
 export function hedgeWhy(q: HedgeQuestion): string {
-  return `${q.word}（${q.ja}）。${q.wrong.join("・")} だと「ぜったい」の いいかたに なって いいすぎに なるよ。たしかでない ときは ヘッジの ことばで ていねいに いおう。`;
+  return `${q.answer}（${q.ja}）。${q.wrong.join("・")} だと「ぜったい」の いいかたに なって いいすぎに なるよ。たしかでない ときは いいきりすぎない ことばで ていねいに いおう。`;
 }
 
 // ---------------------------------------------------------------------------

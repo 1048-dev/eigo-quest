@@ -1,10 +1,10 @@
 /**
  * ワールド39の フォニックス（環境の ことばの パーツ・大きな 数と 割合・ディベートの プロソディ・つなぎの ことば・ヘッジの ことば）の 問題と 表（src/lib/curriculum/w39Phonics.ts）。
- * - パーツは「環境の ことばの パーツ。＿＿ に 入る パーツは どれ？」（re ＋ ＿＿ ＋ able → new）
- * - 数は「大きな 数と 割合。英語で どう よむ？」（1,000,000 → one million）
- * - プロソディは「ディベートの プロソディ。いちばん つよく いう ことばは どれ？」（We believe that schools should have gardens. → believe）
+ * - パーツは「かんきょうの ことばの パーツ。＿＿ に 入る パーツは どれ？」（re ＋ ＿＿ ＋ able → new）
+ * - 数は「大きな 数と わりあい。英語で どう よむ？」（1,000,000 → one million）
+ * - プロソディは「ディベートの いいかた。いちばん つよく いう ことばは どれ？」（We believe that schools should have gardens. → believe）
  * - つなぎの ことばは「つなぎの ことば。＿＿ に 入る ことばは どれ？」（Plastic is useful. ＿＿, it can harm the sea. → However）
- * - ヘッジは「ヘッジの ことば。いいすぎない ことばは どれ？」（It will ＿＿ rain this afternoon.（たぶん）→ probably）
+ * - ヘッジは「いいきりすぎない ことば。いいすぎに ならない ことばは どれ？」（It will ＿＿ rain this afternoon.（たぶん）→ probably）
  * - ワールド38 までの 回では ワールド39 の 問題に ならない・まえの ワールドの 読み上げを かえない
  */
 import { describe, expect, it } from "vitest";
@@ -120,7 +120,7 @@ describe("ワールド39の つづりの表", () => {
 describe("ワールド39の フォニックス問題", () => {
   it.skipIf(!hasW39)("環境の ことばの パーツ: ＿＿ に 入る パーツを えらぶ", () => {
     const a = q(1141, "renewable");
-    expect(a.promptJa).toBe("環境の ことばの パーツ。＿＿ に 入る パーツは どれ？");
+    expect(a.promptJa).toBe("かんきょうの ことばの パーツ。＿＿ に 入る パーツは どれ？");
     expect(a.display).toBe("re ＋ ＿＿ ＋ able（また 新しく つくれる（太陽や 風の エネルギー））");
     expect(ids(a).sort()).toEqual(["cycle", "duce", "new"]);
     expect(a.answer).toBe("new");
@@ -129,7 +129,7 @@ describe("ワールド39の フォニックス問題", () => {
 
   it.skipIf(!hasW39)("大きな 数と 割合: よみかたを えらぶ", () => {
     const a = q(1146, "one million");
-    expect(a.promptJa).toBe("大きな 数と 割合。英語で どう よむ？");
+    expect(a.promptJa).toBe("大きな 数と わりあい。英語で どう よむ？");
     expect(a.display).toBe("1,000,000（0 が 6こ）");
     expect(ids(a).sort()).toEqual(["one billion", "one million", "ten thousand"]);
     expect(q(1148, "two thirds").answer).toBe("two thirds");
@@ -138,7 +138,7 @@ describe("ワールド39の フォニックス問題", () => {
 
   it.skipIf(!hasW39)("ディベートの プロソディ: いちばん つよく いう ことばを えらぶ。音は 例文", () => {
     const a = q(1152, "We believe that");
-    expect(a.promptJa).toBe("ディベートの プロソディ。いちばん つよく いう ことばは どれ？");
+    expect(a.promptJa).toBe("ディベートの いいかた。いちばん つよく いう ことばは どれ？");
     expect(a.display).toBe("We believe that schools should have gardens.");
     expect(ids(a).sort()).toEqual(["believe", "that", "we"]);
     expect(a.answer).toBe("believe");
@@ -152,7 +152,7 @@ describe("ワールド39の フォニックス問題", () => {
     expect(a.display).toBe("Plastic is useful. ＿＿, it can harm the sea.");
     expect(ids(a).sort()).toEqual(["For example", "However", "In addition"]);
     const b = q(1161, "probably");
-    expect(b.promptJa).toBe("ヘッジの ことば。いいすぎない ことばは どれ？");
+    expect(b.promptJa).toBe("いいきりすぎない ことば。いいすぎに ならない ことばは どれ？");
     expect(b.display).toBe("It will ＿＿ rain this afternoon.（たぶん）");
     expect(ids(b).sort()).toEqual(["definitely", "never", "probably"]);
     expect(q(1164, "about").answer).toBe("about");

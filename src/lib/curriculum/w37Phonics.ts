@@ -62,7 +62,7 @@ export function storyVerbDisplay(q: StoryVerbQuestion): string {
 
 export function storyVerbWhy(q: StoryVerbQuestion): string {
   const others = q.wrong.map((w) => `${w}（${own(VERBS, w)!.ja}）`).join("・");
-  return `${q.answer} は「${q.ja}」。ふつうの ${q.basic} より、${q.answer} の ほうが どんな ようすか 目に 見えるね。ほかの ${others} は いみが ちがうよ。物語では「いう」「見る」だけで なく、ようすが 見える 動詞を えらぼう。`;
+  return `${q.answer} は「${q.ja}」。ふつうの ${q.basic} より、${q.answer} の ほうが どんな ようすか 目に 見えるね。ほかの ${others} は いみが ちがうよ。物語では「いう」「見る」だけで なく、ようすが 見える うごきの ことばを えらぼう。`;
 }
 
 // ---------------------------------------------------------------------------
@@ -74,7 +74,7 @@ const SOUNDS: Record<string, { scene: string; ja: string; wrong: [string, string
   thud: { scene: "A heavy book fell onto the carpet. ＿＿!", ja: "ドスン", wrong: ["splash", "hiss"] },
   rustle: { scene: "The wind moved the dry leaves on the ground. ＿＿!", ja: "カサカサ", wrong: ["clang", "drip"] },
   sizzle: { scene: "The eggs are cooking in a hot pan. ＿＿!", ja: "ジュージュー", wrong: ["thud", "creak"] },
-  drip: { scene: "Water fell from the tap, one drop at a time. ＿＿!", ja: "ポタッ", wrong: ["boom", "crash"] },
+  drip: { scene: "Water fell from the faucet, one drop at a time. ＿＿!", ja: "ポタッ", wrong: ["boom", "crash"] },
   boom: { scene: "Fireworks exploded high in the night sky. ＿＿!", ja: "ドーン", wrong: ["drip", "rustle"] },
   crackle: { scene: "Dry sticks are burning in the campfire. ＿＿!", ja: "パチパチ", wrong: ["splash", "clang"] },
   hiss: { scene: "The angry snake opened its mouth. ＿＿!", ja: "シューッ", wrong: ["thud", "boom"] },
@@ -126,7 +126,7 @@ const SUSPENSE: Record<string, { pause: string; ja: string; wrong: [string, stri
   "When the clock struck twelve, the statue opened its eyes": { pause: "statue", ja: "時計が 12 じを うつと、石の ぞうが… 目を ひらいた", wrong: ["clock", "its"] },
   "She lifted the lid very slowly and saw a pair of eyes": { pause: "saw", ja: "ふたを ゆっくり 上げると、見えたのは… 2つの 目", wrong: ["lifted", "pair"] },
   "Out of the giant egg came a baby star": { pause: "came", ja: "大きな たまごから 出て きたのは… 赤ちゃんの 星", wrong: ["the", "baby"] },
-  "The last door opened, and in the room was the dragon queen": { pause: "was", ja: "さいごの 扉が ひらくと、部屋に いたのは… ドラゴンの 女王", wrong: ["last", "dragon"] },
+  "The last door opened, and in the room was the dragon queen": { pause: "was", ja: "さいごの とびらが ひらくと、部屋に いたのは… ドラゴンの 女王", wrong: ["last", "dragon"] },
   "The rabbit lifted the cup, and under it sat a frog": { pause: "sat", ja: "ウサギが コップを もちあげると、下に いたのは… カエル", wrong: ["rabbit", "a"] },
   "She had never seen the sea before, and now it was right in front of her": { pause: "now", ja: "いちども 海を 見た ことが なかった。そして いま… 海が 目の まえに", wrong: ["had", "front"] },
   "Little by little, the fog cleared, and they saw the castle": { pause: "saw", ja: "すこしずつ きりが はれて、見えたのは… お城", wrong: ["Little", "the"] },

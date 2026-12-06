@@ -31,7 +31,7 @@ const BIO: Record<string, { parts: string; ja: string; definition: string; wrong
   biome: { parts: "bio（いのち）＋ ome（まとまり）", ja: "バイオーム（おなじ 気候と 生きものの 大きな まとまり）", definition: "a large area with its own climate and living things, like a desert or the deep sea", wrong: ["biofuel", "biography"] },
   bioluminescent: { parts: "bio（いのち）＋ luminescent（ひかる）", ja: "生きものが 自分で ひかる", definition: "able to make its own light, like a lanternfish", wrong: ["biodegradable", "antibiotic"] },
   biodiversity: { parts: "bio（いのち）＋ diversity（いろいろ）", ja: "生きものの 多様性（いろいろな 生きものが いる こと）", definition: "the many different kinds of living things in one place", wrong: ["biofuel", "biographer"] },
-  biosphere: { parts: "bio（いのち）＋ sphere（きゅう）", ja: "生物圏（生きものが いる ちきゅうの ぶぶん）", definition: "all the parts of the Earth where living things can be found", wrong: ["antibiotic", "biomimicry"] },
+  biosphere: { parts: "bio（いのち）＋ sphere（きゅう）", ja: "せいぶつけん（生きものが いる ちきゅうの ぶぶん）", definition: "all the parts of the Earth where living things can be found", wrong: ["antibiotic", "biomimicry"] },
   biographer: { parts: "bio（いのち）＋ graph（かく）＋ er（人）", ja: "でんきを かく 人", definition: "a person who writes the story of someone's life", wrong: ["biosphere", "biofuel"] },
   antibiotic: { parts: "anti（はんたい）＋ bio（いのち）＋ tic", ja: "こうせいぶっしつ（ばいきんを やっつける くすり）", definition: "a medicine that kills bacteria and helps sick people get better", wrong: ["biofuel", "biome"] },
   biodegradable: { parts: "bio（いのち）＋ degrade（ばらばらに なる）＋ able（できる）", ja: "小さな 生きものの 力で 自然に 分解される", definition: "able to break down naturally with the help of tiny living things", wrong: ["bioluminescent", "biographer"] },
@@ -229,8 +229,11 @@ export function ologyDisplay(q: OlogyQuestion): string {
 }
 
 export function ologyWhy(q: OlogyQuestion): string {
+  const stress = `つよく いうのは -ology の さいしょの o の ところ（${q.stress}）だよ。`;
+  // technology は -ology で おわるが 学問の なまえでは ない（ぎじゅつ）
+  if (q.word === "technology") return `${q.answer}（${q.ja}）。technology は -ology で おわるけど、学問の なまえでは なく「ぎじゅつ」の いみ。つづりは tech の h と、nol の o を わすれない。${stress}`;
   const what = q.kind === "-ologist" ? "その 学問を する 人（-ologist）" : "学問（-ology）";
-  return `${q.answer}（${q.ja}）。この 文には ${what} が 入る。-ology は「〜の 学問」、-ologist は「〜を けんきゅう する 人」。つよく いうのは -ology の まえの o の ところ（${q.stress}）だよ。`;
+  return `${q.answer}（${q.ja}）。この 文には ${what} が 入る。-ology は「〜の 学問」、-ologist は「〜を けんきゅう する 人」。${stress}`;
 }
 
 // ---------------------------------------------------------------------------

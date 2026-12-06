@@ -78,7 +78,7 @@ const PARTS: Record<string, { parts: string[]; blank: number; wrong: [string, st
   dislike: { parts: ["dis", "like"], blank: 0, wrong: ["pre", "im"], ja: "きらう", note: "dis は「はんたい」" },
   careful: { parts: ["care", "ful"], blank: 1, wrong: ["ness", "ment"], ja: "ちゅういぶかい", note: "-ful は「～で いっぱい」（l は 1つ）" },
   careless: { parts: ["care", "less"], blank: 1, wrong: ["ness", "ment"], ja: "ふちゅういな", note: "-less は「～が ない」" },
-  kindness: { parts: ["kind", "ness"], blank: 1, wrong: ["ment", "ful"], ja: "やさしさ", note: "-ness で「ようす」の ことばに なる" },
+  kindness: { parts: ["kind", "ness"], blank: 1, wrong: ["ment", "ful"], ja: "やさしさ", note: "-ness を つけると「〜さ」と いう ものの なまえに なる" },
   quickly: { parts: ["quick", "ly"], blank: 1, wrong: ["ful", "ness"], ja: "すばやく", note: "-ly で「どんなふうに」の ことばに なる" },
   movement: { parts: ["move", "ment"], blank: 1, wrong: ["ness", "tion"], ja: "うごき", note: "-ment で「こと・もの」の ことばに なる（move の e は のこす）" },
   invention: { parts: ["invent", "ion"], blank: 1, wrong: ["ment", "ness"], ja: "発明", note: "invent（発明する）＋ -ion で「発明」" },
@@ -128,7 +128,7 @@ const ROOTS: Record<string, { root: string; rootJa: string; ja: string; answer: 
   describe: { root: "scrib", rootJa: "書く", ja: "せつめいする", answer: "scribble", wrong: ["telescope", "dictionary"] },
   audience: { root: "aud", rootJa: "きく", ja: "聞く 人たち・観客", answer: "audio", wrong: ["vision", "reject"] },
   telephone: { root: "tele", rootJa: "とおく", ja: "電話", answer: "telescope", wrong: ["export", "spectator"] },
-  paragraph: { root: "graph", rootJa: "書く・えがく", ja: "段落", answer: "autograph", wrong: ["scribble", "interrupt"] },
+  paragraph: { root: "graph", rootJa: "書く・えがく", ja: "だんらく", answer: "autograph", wrong: ["scribble", "interrupt"] },
   geography: { root: "geo", rootJa: "地球・土地", ja: "地理", answer: "geology", wrong: ["telescope", "audio"] },
 };
 

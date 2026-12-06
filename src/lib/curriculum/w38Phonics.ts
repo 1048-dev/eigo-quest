@@ -3,7 +3,7 @@
  * import なし（純粋な データなので、レッスン画面（クライアント）からも使える）。
  *
  * - 気持ちの ことばの つづり: 「気持ちの ことばの つづり。ただしい つづりは どれ？」（I fell in front of everyone. I was so ＿＿. → embarrassed / embarassed / embarrased）
- * - 句動詞: 「気持ちの 句動詞。＿＿ に 入る ことばは どれ？」（Cheer ＿＿! You'll do better next time. → up / down / off）
+ * - 句動詞: 「気持ちを あらわす、2つで 1つの いみに なる ことば。＿＿ に 入る ことばは どれ？」（Cheer ＿＿! You'll do better next time. → up / down / off）
  * - 共感の イントネーション: 「共感の イントネーション。この 返事は どんな 声で いう？」（Kiko: I dropped my ice cream. → Oh no… → ↘ ひくく・ゆっくり・やさしく）
  * - 気持ちの 慣用句: 「気持ちの 慣用句。＿＿ に 入る ことばは どれ？」（I'm over the ＿＿! → moon / sun / rain）
  * - 性格の ことば: 「性格の ことば。＿＿ に 入る おわりは どれ？」（help＿＿ → -ful / -ive / -ous）
@@ -106,7 +106,11 @@ export function phrasalDisplay(q: PhrasalQuestion): string {
 }
 
 export function phrasalWhy(q: PhrasalQuestion): string {
-  return `${q.phrase}（${q.ja}）。いうときは ${q.sound}。おわりの 子音と つぎの 母音が つながって、小さな ことばを つよく いうのが 句動詞の リズムだよ（${q.wrong.join("・")} では いみが ちがう）。`;
+  // ‿ が ある ものだけ 音が つながる（calm down・let down・turn to は つながらない）。つよく いう ところは sound に ことばごとに 書く
+  const link = q.sound.includes("‿")
+    ? "まえの ことばの おわりの 音と つぎの ことばの はじめの 音を つなげて、1つの ことばの ように いうよ。"
+    : "ここは 音を つなげずに いうよ。";
+  return `${q.phrase}（${q.ja}）。いうときは ${q.sound}。${link}2つで 1つの いみに なる ことばは、まるごと おぼえよう（${q.wrong.join("・")} では いみが ちがう）。`;
 }
 
 // ---------------------------------------------------------------------------
@@ -212,7 +216,7 @@ export function idiomDisplay(q: IdiomQuestion): string {
 }
 
 export function idiomWhy(q: IdiomQuestion): string {
-  return `${q.phrase}（${q.ja}）。慣用句は ことばを 1つずつ 訳しても いみが わからない、まとまりの いいかた。まるごと おぼえて、気持ちを いきいきと つたえよう（${q.wrong.join("・")} では この いみに ならない）。`;
+  return `${q.phrase}（${q.ja}）。慣用句は ことばを 1つずつ 日本語に しても いみが わからない、まとまりの いいかた。まるごと おぼえて、気持ちを いきいきと つたえよう（${q.wrong.join("・")} では この いみに ならない）。`;
 }
 
 // ---------------------------------------------------------------------------

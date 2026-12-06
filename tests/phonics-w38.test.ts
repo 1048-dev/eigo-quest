@@ -1,7 +1,7 @@
 /**
  * ワールド38の フォニックス（気持ちの ことばの つづり・句動詞・共感の イントネーション・慣用句・性格の ことば）の 問題と 表（src/lib/curriculum/w38Phonics.ts）。
  * - つづりは「気持ちの ことばの つづり。ただしい つづりは どれ？」（I fell in front of everyone. I was so ＿＿. → embarrassed）
- * - 句動詞は「気持ちの 句動詞。＿＿ に 入る ことばは どれ？」（Cheer ＿＿! You'll do better next time. → up）
+ * - 句動詞は「気持ちを あらわす、2つで 1つの いみに なる ことば。＿＿ に 入る ことばは どれ？」（Cheer ＿＿! You'll do better next time. → up）
  * - イントネーションは「共感の イントネーション。この 返事は どんな 声で いう？」（Oh no… → ↘ ひくく・ゆっくり・やさしく）
  * - 慣用句は「気持ちの 慣用句。＿＿ に 入る ことばは どれ？」（I'm over the ＿＿! → moon）
  * - 性格の ことばは「性格の ことば。＿＿ に 入る おわりは どれ？」（help＿＿ → -ful）
@@ -130,7 +130,7 @@ describe("ワールド38の フォニックス問題", () => {
 
   it.skipIf(!hasW38)("句動詞: 小さな ことばを えらぶ（cheer up を 音の つながりの 問いで 問わない）", () => {
     const a = q(1116, "cheer up");
-    expect(a.promptJa).toBe("気持ちの 句動詞。＿＿ に 入る ことばは どれ？");
+    expect(a.promptJa).toBe("気持ちを あらわす、2つで 1つの いみに なる ことば。＿＿ に 入る ことばは どれ？");
     expect(a.display).toBe("Cheer ＿＿! You'll do better next time.（げんきを 出す）");
     expect(ids(a).sort()).toEqual(["down", "off", "up"]);
     expect(q(1117, "look up to").answer).toBe("up to");

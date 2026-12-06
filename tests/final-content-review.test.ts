@@ -362,3 +362,53 @@ describe("FINAL 3: ワールド31〜35（L901〜1050・5〜6年生）の クイ�
     expect(ityWhy(ityOf("ability")!)).toContain("ble は bil");
   });
 });
+
+describe("FINAL 3: ワールド36〜40（L1051〜1200・6年生）の クイズ", () => {
+  it("問い・えらび・解説に ことばの なまえ（動詞・句動詞・子音・母音・ヘッジ・プロソディ）と 6年 いじょうの 漢字（詞・圏・環・汚・絶・割・訳・扉・系・段）が ない（seed 6 こ）", async () => {
+    const { buildLessonFlow } = await import("@/lib/curriculum/questions");
+    const bad = new Set<string>();
+    for (let n = 1051; n <= 1200; n++) {
+      const lesson = getLesson(n)!;
+      for (let s = 0; s < 6; s++) {
+        for (const step of buildLessonFlow(lesson, n * 100 + s)) {
+          if (step.kind !== "quiz") continue;
+          for (const q of step.questions) {
+            const texts = [q.promptJa, q.display, q.explanationJa, ...(q.choices ?? []).map((c) => c.label)];
+            for (const t of texts) if (typeof t === "string" && /詞|母音|子音|圏|環|汚|絶|割|訳|扉|系|段|ヘッジ|プロソディ/.test(t)) bad.add(`L${n}: ${t}`);
+          }
+        }
+      }
+    }
+    expect([...bad]).toEqual([]);
+  }, 120_000);
+
+  it("解説の テンプレート（technology・-ology の o・音の つながり・faucet・appears・about）", async () => {
+    const { buildLessonFlow } = await import("@/lib/curriculum/questions");
+    const { ologyOf, ologyWhy } = await import("@/lib/curriculum/w36Phonics");
+    const { phrasalOf, phrasalWhy } = await import("@/lib/curriculum/w38Phonics");
+    const { hedgeOf, hedgeWhy } = await import("@/lib/curriculum/w39Phonics");
+    // technology は 学問の なまえでは ない
+    const tech = ologyWhy(ologyOf("technology")!);
+    expect(tech).not.toContain("学問（-ology） が 入る");
+    expect(tech).toContain("学問の なまえでは なく");
+    expect(ologyWhy(ologyOf("zoology")!)).toContain("-ology の さいしょの o");
+    // calm down・let down・turn to は 音が つながらない。cheer up は つながる
+    for (const p of ["calm down", "let down", "turn to"]) expect(phrasalWhy(phrasalOf(p)!), p).toContain("つなげずに");
+    expect(phrasalWhy(phrasalOf("cheer up")!)).toContain("つなげて");
+    // 音の ことば・つなぎの ことばの 文は アメリカ英語（faucet）
+    const texts = JSON.stringify([1087, 1156, 1157].flatMap((n) => [0, 1, 2, 3].flatMap((s) => buildLessonFlow(getLesson(n)!, n * 100 + s).filter((st) => st.kind === "quiz"))));
+    expect(texts).not.toMatch(/\btap\b/);
+    // The water ＿＿ to be clean は 主語が 1つ → appears
+    const ap = hedgeOf("appear")!;
+    expect(ap.answer).toBe("appears");
+    expect(hedgeWhy(ap)).toContain("appears");
+    const it1162 = phonicsItems(1162).find((i) => i.text === "appear");
+    expect(it1162).toBeTruthy();
+    for (const s of [1, 3, 7]) expect(makeQuestion(it1162!, "phonics_sound", [], seededRng(s), 0).answer).toBe("appears");
+    // about の いいすぎの れいに only を つかわない
+    expect(hedgeOf("about")!.wrong).not.toContain("only");
+    // -ness は ものの なまえを つくる（ようすの ことばでは ない）
+    const { partsReviewOf, partsReviewWhy } = await import("@/lib/curriculum/w40Phonics");
+    expect(partsReviewWhy(partsReviewOf("kindness")!)).toContain("ものの なまえ");
+  });
+});
