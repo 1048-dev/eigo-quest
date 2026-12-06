@@ -434,7 +434,7 @@ export function testCases(u: TestUnit): { cases: RenderCase[]; questions: number
   const qs = buildTestQuestions(a, { seed, arenaMode: u.arenaMode });
   const session: Session = { success: true, offline: true, assessment: a, seed, questions: qs.map(toPublic) };
   const base = { assessmentId: a.id, arenaMode: u.arenaMode };
-  const head = `${TEST_TITLES[a.kind]} ${a.rangeStart}〜${a.rangeEnd}`;
+  const head = `${TEST_TITLES[a.kind]} ${a.rangeStart === a.rangeEnd ? a.rangeEnd : `${a.rangeStart}〜${a.rangeEnd}`}`;
   const cases: RenderCase[] = qs.map((q, i) => ({
     where: `${T} ${i + 1}もんめ ${q.type}`,
     el: <TestRunner {...base} initial={{ session, idx: i }} />,

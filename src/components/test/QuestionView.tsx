@@ -23,7 +23,7 @@ export function choiceTextClass(label: string): string {
   const longest = Math.max(...label.split(/\s+/).map(width));
   const wide = label.length > 14 ? "sm:text-lg" : "sm:text-2xl";
   if (longest > 6.8) return `text-sm ${wide}`;
-  if (longest > 6) return `text-base ${wide}`;
+  if (longest > 5.8) return `text-base ${wide}`;
   if (longest > 4.5 || label.length > 14) return `text-lg ${wide}`;
   return "text-2xl";
 }

@@ -87,7 +87,8 @@ async function main() {
       const page = await ctx.newPage();
       const errors: string[] = [];
       page.on("pageerror", (e) => errors.push(`pageerror: ${e.message.slice(0, 200)}`));
-      page.on("console", (m) => { if (m.type() === "error") errors.push(`console: ${m.text().slice(0, 200)}`); });
+      // まだの レッスン（403）・ない レッスン（404）は わざと ひらく → 通信の エラーは 5xx だけ みる
+      page.on("console", (m) => { if (m.type() === "error" && !/^Failed to load resource/.test(m.text())) errors.push(`console: ${m.text().slice(0, 200)}`); });
       page.on("response", (r) => { if (r.status() >= 500) errors.push(`${r.status()} ${new URL(r.url()).pathname}`); });
       console.log(`▶ ${kid.key}（L${kid.cleared} まで）`);
       await page.goto(`${server.base}/welcome`, { waitUntil: "domcontentloaded" });
@@ -100,7 +101,9 @@ async function main() {
       for (const [u, n] of urls) await look(page, server.base, dir, u, n, errors).catch((e) => { failures++; console.log(`✖ ${u} ${callLog(e)}`); });
       if (kid === KIDS[0]) {
         console.log("  pin", await post("/api/parent/verify-pin", { pin }));
-        await look(page, server.base, dir, "/parent", "parent", errors);
+        await page.goto(`${server.base}/parent`, { waitUntil: "load" });
+        await page.getByText("この1週間").first().waitFor({ timeout: 45_000 }).catch(() => { failures++; console.log("✖ /parent が ひらかない"); });
+        await page.screenshot({ path: path.join(dir, "parent-full.png"), fullPage: true });
       }
       if (PLAY) {
         const shots: Buffer[] = [];
