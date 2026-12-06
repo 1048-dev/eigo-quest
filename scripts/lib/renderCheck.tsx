@@ -41,6 +41,8 @@ import type { YearlyState } from "../../src/lib/yearly/client";
 import type { YearlyAnswers, YearlyTest } from "../../src/lib/yearly/types";
 
 import { LessonPlayer, STEP_LABEL, type LoadedLesson } from "../../src/components/lesson/LessonPlayer";
+import { EmmaSays, FindPictures, MysteryCards, QuizShowRun } from "../../src/components/lesson/LessonGames";
+import { emmaSaysRounds, QUIZ_SHOW_TITLE } from "../../src/lib/curriculum/variety";
 import { Flashcards, ListenPicks, PassageReading, Phonics, Pronunciation, QuizRun, SchoolExpressions, SpeedListening, TeacherVideo, TprDrill } from "../../src/components/lesson/LessonSteps";
 import { ConversationStep, type Bubble, type ConversationInitial, type ConversationVariant } from "../../src/components/lesson/ConversationStep";
 import { TeacherVideoPlayer, VirtualClassroom } from "../../src/components/teacher/VirtualClassroom";
@@ -234,12 +236,34 @@ export function lessonCases(lessonNo: number): LessonCases {
         push({ where: `${at} ${i + 1}まいめ`, el: <Flashcards items={its} onDone={noop} initial={{ index: i }} />, expect: [`（${i + 1}/${its.length}）`, it.emoji ?? "❓"] });
         push({ where: `${at} ${i + 1}まいめ（うら）`, el: <Flashcards items={its} onDone={noop} initial={{ index: i, flipped: true }} />, expect: [it.text, it.ja] });
       });
+      // FINAL 5: 1〜4年の あそびかた（なぞの カード・えを さがす）
+      if (s.game === "mystery") {
+        its.forEach((it, i) => {
+          push({ where: `${at} なぞの カード ${i + 1}`, el: <MysteryCards items={its} onDone={noop} initial={{ index: i }} />, expect: [`なんの ことば かな？`, `（${i + 1}/${its.length}）`, "❓"] });
+          push({ where: `${at} なぞの カード ${i + 1}（あけた）`, el: <MysteryCards items={its} onDone={noop} initial={{ index: i, open: true }} />, expect: [it.text, it.ja, "つぎへ ▶"] });
+        });
+      }
+      if (s.game === "find" && s.findIds?.length) {
+        const finds = byIds(s.findIds);
+        finds.forEach((_, r) => push({ where: `${at} えさがし ${r + 1}`, el: <FindPictures items={its} findIds={s.findIds!} onDone={noop} initial={{ round: r }} />, expect: [`おとを きいて えを さがそう！（${r + 1}/${finds.length}）`, ...finds.map((f) => f.emoji)] }));
+        push({ where: `${at} えさがし おわり`, el: <FindPictures items={its} findIds={s.findIds} onDone={noop} initial={{ round: finds.length }} />, expect: ["ぜんぶ みつけたね！", "つぎへ ▶"] });
+        const rest = its.filter((i) => !s.findIds!.includes(i.id));
+        if (rest[0]) push({ where: `${at} えさがしの あとの カード`, el: <FindPictures items={its} findIds={s.findIds} onDone={noop} initial={{ round: finds.length, cardsPhase: true }} />, expect: [`（1/${rest.length}）`] });
+      }
     } else if (s.kind === "tpr") {
       const its = byIds(s.itemIds);
       const actions = Object.fromEntries(lesson.tpr.map((t) => [t.en, t.action]));
       const order = [...its, ...its].slice(0, Math.max(4, its.length * 2));
       order.forEach((it, r) => push({ where: `${at} ${r + 1}かいめ`, el: <TprDrill items={its} actions={actions} onDone={noop} initial={{ round: r }} />, expect: [it.emoji, it.text, it.ja, actions[it.text]] }));
       push({ where: `${at} おわり`, el: <TprDrill items={its} actions={actions} onDone={noop} initial={{ round: order.length }} />, expect: ["からだで おぼえたね！"] });
+      if (s.game === "emma_says") {
+        const rounds = emmaSaysRounds(its.map((i) => i.id), lessonNo);
+        rounds.forEach((rd, r) => {
+          const it = its.find((i) => i.id === rd.id)!;
+          push({ where: `${at} エマせんせいが いったら ${r + 1}`, el: <EmmaSays items={its} lessonNo={lessonNo} actions={actions} onDone={noop} initial={{ round: r }} />, expect: [`（${r + 1}/${rounds.length}）`, rd.who === "emma" ? "エマせんせいの ばん" : "ビリモの ばん", it.text, "うごいた！", "フリーズ！"] });
+        });
+        push({ where: `${at} エマせんせいが いったら おわり`, el: <EmmaSays items={its} lessonNo={lessonNo} actions={actions} onDone={noop} initial={{ round: rounds.length }} />, expect: ["からだで おぼえたね！", "つぎへ ▶"] });
+      }
     } else if (s.kind === "phonics") {
       const exp = [s.tipJa, ...s.focus.map((f) => focusLabel(f).main), ...s.focus.map((f, i) => s.examples?.[i] || focusExampleWord(f, s.words)), ...s.words];
       push({ where: at, el: <Phonics focus={s.focus} words={s.words} tipJa={s.tipJa} examples={s.examples} spoken={s.spoken} onDone={noop} />, expect: exp });
@@ -290,6 +314,8 @@ export function lessonCases(lessonNo: number): LessonCases {
       s.questions.forEach((q, i) => {
         const e = qExpect(q);
         push({ where: `${at} ${i + 1}もんめ ${q.type}`, el: <QuizRun title="✅ かくにんクイズ" questions={s.questions} onDone={noop} initial={{ index: i }} />, expect: ["かくにんクイズ", ...e] });
+        // FINAL 5: クイズの 見せかた（クイズショー・たからさがし・ボス クイズショー）
+        if (s.show && i === 0) push({ where: `${at} ${s.show}`, el: <QuizShowRun show={s.show} lessonNo={lessonNo} questions={s.questions} onDone={noop} initial={{ index: 0 }} />, expect: [QUIZ_SHOW_TITLE[s.show], ...e] });
         push({ where: `${at} ${i + 1}もんめ せいかい`, el: <QuizRun questions={s.questions} onDone={noop} initial={{ index: i, flash: { ok: true, explain: q.explanationJa } }} />, expect: ["⭕ せいかい！"] });
         push({ where: `${at} ${i + 1}もんめ まちがい`, el: <QuizRun questions={s.questions} onDone={noop} initial={{ index: i, flash: { ok: false, explain: q.explanationJa } }} />, expect: [`❌ ${q.explanationJa}`] });
       });

@@ -393,7 +393,8 @@ export function PassageReading({ mode, lines, questions, onDone, initial }: {
 // 7. 確認クイズ / 8. スピードリスニング（0.8 → 1.0 → 1.2 倍速）
 // ---------------------------------------------------------------------------
 export interface QuizRunInitial { index?: number; flash?: { ok: boolean; explain: string } }
-export function QuizRun({ questions, title, onDone, initial }: { questions: Question[]; title?: string; onDone: (logs: AnswerLog[], score: number) => void; initial?: QuizRunInitial }) {
+/** onAnswer: FINAL 5 の クイズショーの ⭐・たからばこ 用（こたえる たびに よぶ。合否には かかわらない） */
+export function QuizRun({ questions, title, onDone, initial, onAnswer }: { questions: Question[]; title?: string; onDone: (logs: AnswerLog[], score: number) => void; initial?: QuizRunInitial; onAnswer?: (ok: boolean, index: number) => void }) {
   const [i, setI] = useState(initial?.index ?? 0);
   const [logs, setLogs] = useState<AnswerLog[]>([]);
   const [flash, setFlash] = useState<{ ok: boolean; explain: string } | null>(initial?.flash ?? null);
@@ -408,6 +409,7 @@ export function QuizRun({ questions, title, onDone, initial }: { questions: Ques
     const nextLogs = [...logs, { itemId: q.itemId, skill: q.skill, questionType: q.type, correct: ok, responseMs: a.responseMs, playbackRate: q.playbackRate }];
     setLogs(nextLogs);
     setFlash({ ok, explain: q.explanationJa });
+    onAnswer?.(ok, i);
     setTimeout(() => {
       setFlash(null);
       if (i + 1 < questions.length) setI(i + 1);

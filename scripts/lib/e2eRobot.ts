@@ -226,23 +226,73 @@ export async function playLesson(page: Page, lessonNo: number, kinds: string[], 
         await next.click();
       }
     } else if (kind === "flashcards") {
-      // run19 P9: 5・6年は「カードを タップして いみを みよう」
-      const label = page.getByText(/(?:カードをタップしてね|カードを タップして いみを みよう)（\d+\/\d+）/).first();
-      await label.waitFor({ timeout: T });
-      const total = Number(/\/(\d+)）/.exec((await label.textContent()) ?? "")?.[1] ?? 0);
-      for (let i = 0; i < total; i++) {
-        await page.getByText(new RegExp(`(?:カードをタップしてね|カードを タップして いみを みよう)（${i + 1}/${total}）`)).waitFor({ timeout: T });
-        await page.locator("button[class*='aspect-[3/4]']").click();
+      // run19 P9: 5・6年は「カードを タップして いみを みよう」。FINAL 5: 1〜4年は なぞの カード（mystery）・えを さがす（find）も
+      const CARD_RE = /(?:カードをタップしてね|カードを タップして いみを みよう)（\d+\/\d+）/;
+      const plainCards = async (): Promise<number> => {
+        const label = page.getByText(CARD_RE).first();
+        await label.waitFor({ timeout: T });
+        const total = Number(/\/(\d+)）/.exec((await label.textContent()) ?? "")?.[1] ?? 0);
+        for (let i = 0; i < total; i++) {
+          await page.getByText(new RegExp(`(?:カードをタップしてね|カードを タップして いみを みよう)（${i + 1}/${total}）`)).waitFor({ timeout: T });
+          await page.locator("button[class*='aspect-[3/4]']").click();
+          await btn(page, "つぎへ ▶").click();
+        }
+        return total;
+      };
+      const mystery = page.getByTestId("mystery-cards");
+      const find = page.getByTestId("find-pictures");
+      await page.getByText(CARD_RE).first().or(mystery).or(find).first().waitFor({ timeout: T });
+      if (await mystery.isVisible().catch(() => false)) {
+        const label = page.getByText(/なんの ことば かな？.*（\d+\/\d+）/).first();
+        const total = Number(/\/(\d+)）/.exec((await label.textContent()) ?? "")?.[1] ?? 0);
+        for (let i = 0; i < total; i++) {
+          await page.getByText(new RegExp(`なんの ことば かな？.*（${i + 1}/${total}）`)).waitFor({ timeout: T });
+          await page.locator("button[class*='aspect-[3/4]']").click();
+          await btn(page, "つぎへ ▶").click();
+        }
+        detail = `なぞの カード ${total}`;
+      } else if (await find.isVisible().catch(() => false)) {
+        let n = 0;
+        for (; n < 12; n++) {
+          if (!(await find.isVisible().catch(() => false))) break;
+          const label = ((await find.getByText(/（\d+\/\d+）/).first().textContent().catch(() => "")) ?? "");
+          await find.locator('[data-find="target"]').click();
+          await page.waitForFunction((prev) => {
+            const el = document.querySelector('[data-testid="find-pictures"] p');
+            return !el || (el.textContent ?? "") !== prev;
+          }, label.trim(), { timeout: T });
+        }
+        await page.getByTestId("find-done").waitFor({ timeout: T });
         await btn(page, "つぎへ ▶").click();
+        const rest = await page.getByText(CARD_RE).first().waitFor({ timeout: 2500 }).then(() => true).catch(() => false);
+        const more = rest ? await plainCards() : 0;
+        detail = `えさがし ${n}${more ? ` ＋ カード ${more}` : ""}`;
+      } else {
+        detail = `カード ${await plainCards()}`;
       }
-      detail = `カード ${total}`;
     } else if (kind === "tpr") {
-      await waitText(page, /せんせいの めいれいを きいて うごこう！|Listen and do/);
+      await waitText(page, /せんせいの めいれいを きいて うごこう！|Listen and do|エマせんせいが いったら うごこう/);
       let n = 0;
-      while (n < 40 && (await btn(page, "できた！").isVisible().catch(() => false))) { await btn(page, "できた！").click(); n++; }
+      const game = page.getByTestId("emma-says");
+      if (await game.isVisible().catch(() => false)) {
+        // FINAL 5: エマせんせいが いったら うごく・ビリモが いったら フリーズ（data-tpr-who）
+        for (; n < 40; n++) {
+          if (!(await game.isVisible().catch(() => false))) break;
+          const who = await game.getAttribute("data-tpr-who");
+          const label = ((await game.locator("p").first().textContent()) ?? "").trim();
+          await page.getByTestId(who === "birimo" ? "tpr-freeze" : "tpr-move").click();
+          await page.waitForFunction((prev) => {
+            const el = document.querySelector('[data-testid="emma-says"] p');
+            return !el || (el.textContent ?? "").trim() !== prev;
+          }, label, { timeout: T });
+        }
+        detail = `エマせんせいが いったら ${n}`;
+      } else {
+        while (n < 40 && (await btn(page, "できた！").isVisible().catch(() => false))) { await btn(page, "できた！").click(); n++; }
+        detail = `めいれい ${n}`;
+      }
       await waitText(page, /からだで おぼえたね/);
       await btn(page, "つぎへ ▶").click();
-      detail = `めいれい ${n}`;
     } else if (kind === "phonics") {
       await waitText(page, "おとを つなげて よもう（ブレンディング）");
       const words = page.locator("div.grid-cols-2 > button");
@@ -331,7 +381,8 @@ export async function playLesson(page: Page, lessonNo: number, kinds: string[], 
       await btn(page, "つぎへ ▶").click();
       detail = selfDone ? `ことば ${n}（マイクなし「いえたよ！」/「つぎへ」${selfDone}）` : `ことば ${n}（⭐⭐⭐）`;
     } else if (kind === "quiz") {
-      const n = await answerWhile(page, /✅ かくにんクイズ/, out.quizFlashes, oracle);
+      // FINAL 5: 1〜4年は クイズショー・たからさがし・ボス クイズショー（もんだいは おなじ QuizRun）
+      const n = await answerWhile(page, /✅ かくにんクイズ|🎤 クイズショー|💎 たからさがしクイズ|👑 ボス クイズショー/, out.quizFlashes, oracle);
       detail = `${n} 問`;
     } else if (kind === "speed_listening") {
       let n = 0;

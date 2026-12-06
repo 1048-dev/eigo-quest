@@ -1,0 +1,94 @@
+"use client";
+/**
+ * FINAL 5: シールちょう。1〜4年（L1〜800）の レッスンを クリアすると、その回の ことばの シールが 1まい たまる。
+ * クリアした レッスンは マップと おなじ /api/map から（とどかない ときは この 端末の きろく）。
+ * シールを タップすると その ことばが きける（おさらい）。まだの ところは「？」。ことばは かな（小1〜2）。
+ */
+import { useEffect, useState } from "react";
+import Link from "next/link";
+import { HeroScene } from "@/components/scene/HeroScene";
+import { OfflineNote } from "@/components/common/OfflineNote";
+import { apiGet, isUnreachable } from "@/lib/api/client";
+import { offlineMap } from "@/lib/offline";
+import { readLocalProgress } from "@/lib/offline/localProgress";
+import { MapResponseSchema } from "@/lib/api/contracts";
+import { useKanaMode } from "@/lib/kana/KanaMode";
+import { worldName } from "@/lib/game/worlds";
+import { loadStickers, toSticker, type Sticker } from "@/lib/game/stickers";
+import { speak } from "@/lib/speech/tts";
+import { VARIETY_LAST_LESSON } from "@/lib/curriculum/variety";
+
+const PER_WORLD = 30;
+
+export default function StickersPage() {
+  const kana = useKanaMode();
+  const [cleared, setCleared] = useState<Set<number> | null>(null);
+  const [offline, setOffline] = useState(false);
+  const [stickers, setStickers] = useState<Sticker[]>([]);
+  const [picked, setPicked] = useState<Sticker | null>(null);
+
+  useEffect(() => {
+    let alive = true;
+    void loadStickers().then((rows) => { if (alive) setStickers(rows.map(toSticker)); });
+    apiGet("/api/map", MapResponseSchema).then((r) => {
+      if (!alive) return;
+      const usable = r.ok && (r.data.nodes ?? []).length > 0;
+      const d = usable && !r.data.offline ? r.data : usable || isUnreachable(r) || (r.data.nodes ?? []).length === 0 ? offlineMap(new Date(), readLocalProgress()) : r.data;
+      setOffline(!!d.offline);
+      setCleared(new Set((d.nodes ?? []).filter((n) => n.type === "LESSON" && n.status === "CLEARED").map((n) => n.lessonNo)));
+    });
+    return () => { alive = false; };
+  }, []);
+
+  if (!cleared) return <p className="rpg-title p-8 text-center text-xl">シールちょうを ひらいているよ…</p>;
+
+  const got = stickers.filter((s) => cleared.has(s.lessonNo));
+  const top = Math.max(0, ...[...cleared].filter((n) => n <= VARIETY_LAST_LESSON));
+  // いま いる ワールドまで（さきの ワールドは 1つだけ「？」で みせる）
+  const lastWorld = Math.min(Math.ceil(VARIETY_LAST_LESSON / PER_WORLD), Math.max(1, Math.ceil((top + 1) / PER_WORLD)));
+  const worlds = Array.from({ length: lastWorld }, (_, i) => lastWorld - i);
+
+  return (
+    <div className="space-y-5">
+      <HeroScene title="シールちょう" subtitle="レッスンを クリアすると シールが 1まい もらえるよ" variant="dashboard" />
+      <OfflineNote show={offline} />
+      <div className="card rpg-rivets p-4 text-center">
+        <p className="text-3xl" aria-hidden>📒</p>
+        <p className="mt-1 text-lg font-black">あつめた シール：{got.length}まい</p>
+        <p className="text-xs text-[var(--ink-2)]">シールを タップすると ことばが きけるよ</p>
+        {picked && (
+          <p className="mt-2 font-black" aria-live="polite"><span aria-hidden>{picked.emoji}</span> <span lang="en">{picked.text}</span> ＝ {picked.ja}（Lesson {picked.lessonNo}）</p>
+        )}
+      </div>
+      {worlds.map((w) => {
+        const start = (w - 1) * PER_WORLD + 1;
+        const slots = Array.from({ length: PER_WORLD }, (_, i) => start + i);
+        const have = slots.filter((n) => cleared.has(n)).length;
+        return (
+          <section key={w} className="card p-4" aria-label={`ワールド${w} の シール`}>
+            <h2 className="font-title text-base text-[var(--gold-dark)]">ワールド{w}：{worldName(w, kana)}<span className="ml-2 text-xs text-[var(--ink-2)]">{have}/{PER_WORLD}</span></h2>
+            <ul className="mt-3 grid grid-cols-5 gap-2 sm:grid-cols-6">
+              {slots.map((n) => {
+                const s = stickers.find((x) => x.lessonNo === n);
+                const on = cleared.has(n) && s;
+                return (
+                  <li key={n}>
+                    {on ? (
+                      <button type="button" className="grid aspect-square w-full place-items-center rounded-full border-2 border-[var(--gold-dark)] bg-white text-3xl shadow"
+                        onClick={() => { setPicked(s); void speak(s.text, 0.85); }} aria-label={`${s.text}（Lesson ${n}）`}>
+                        <span aria-hidden>{s.emoji}</span>
+                      </button>
+                    ) : (
+                      <span className="grid aspect-square w-full place-items-center rounded-full border-2 border-dashed border-[var(--ink-2)]/40 bg-[var(--bg)] text-sm font-black text-[var(--ink-2)]" aria-label={`Lesson ${n}（まだ）`}>{n}</span>
+                    )}
+                  </li>
+                );
+              })}
+            </ul>
+          </section>
+        );
+      })}
+      <Link href="/map" className="btn btn-primary block text-center">マップへ もどる</Link>
+    </div>
+  );
+}

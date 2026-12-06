@@ -20,6 +20,7 @@ import { W12_INTRO as W12_INTRO_MAP, W12_SIGHT_TIP, W12_SIGHT_WORDS, W12_START, 
 import { gradeBand, type GradeBand } from "./stages";
 import { questionDemands } from "./questionDemands";
 import { buildPassage, type PassageStep } from "./passage";
+import { BOSS_SHOW_EVERY, FIND_MAX, FIND_MIN, lessonVariety, type CardGame, type QuizShow, type TprGame } from "./variety";
 
 export type QuestionType =
   | "listen_choose" // 音声を聞いて絵を選ぶ（リスニング）
@@ -851,8 +852,9 @@ export function buildTestQuestions(a: AssessmentDef, o: BuildTestOptions): Quest
 // ---------------------------------------------------------------------------
 export type LessonStep =
   | { kind: "teacher_video"; minutes: number; script: string; videoUrl?: string }
-  | { kind: "flashcards"; minutes: number; itemIds: string[] }
-  | { kind: "tpr"; minutes: number; itemIds: string[] }
+  /** FINAL 5: game = 1〜4年の あそびかた（./variety.ts）。find の ときは findIds（え で さがす ことば。のこりは いつもの カード） */
+  | { kind: "flashcards"; minutes: number; itemIds: string[]; game?: CardGame; findIds?: string[] }
+  | { kind: "tpr"; minutes: number; itemIds: string[]; game?: TprGame }
   /** examples: フォーカスごとの ボタンの おてほん（focus と おなじ 順。run8: ブラウザに ワールドごとの 表を のせない ため ここで 作る）。spoken: words の 読み上げ（run10） */
   | { kind: "phonics"; minutes: number; focus: string[]; words: string[]; tipJa: string; examples?: string[]; spoken?: string[] }
   /**
@@ -864,7 +866,8 @@ export type LessonStep =
    */
   | { kind: "school_expressions"; minutes: number; itemIds: string[]; testPoints: string[]; mode?: SchoolStepMode; listen?: ListenPick[]; wordItemIds?: string[] }
   | { kind: "pronunciation"; minutes: number; itemIds: string[] }
-  | { kind: "quiz"; minutes: number; questions: Question[] }
+  /** FINAL 5: show = クイズの 見せかた（boss_show は この 5かいの ことばから 出る） */
+  | { kind: "quiz"; minutes: number; questions: Question[]; show?: QuizShow }
   | { kind: "speed_listening"; minutes: number; rounds: { rate: number; questions: Question[] }[] }
   | { kind: "conversation"; minutes: number; character: "haru" | "riko" | "kiko" | "birimo"; maxTurns: number }
   /** run19 P9: 5・6年の「きいて よもう」（その回の かいわを みじかい 文章と して きく／よむ ＋ しつもん 3つ。./passage.ts） */
@@ -903,6 +906,27 @@ function schoolStep(lesson: LessonDef, items: readonly LearningItemDef[]): Extra
   return { ...base, mode, listen };
 }
 
+/**
+ * FINAL 5: カードの ステップ。find（おとを きいて えを さがす）は え に できて、えが かさならない ことばが 3つ いじょう あるとき だけ
+ * （FIND_MAX まで。のこりの ことばは いつもの カードで みる）。たりなければ いつもの カード
+ */
+function flashcardStep(itemIds: string[], items: readonly LearningItemDef[], game: CardGame): Extract<LessonStep, { kind: "flashcards" }> {
+  const base = { kind: "flashcards" as const, minutes: 4, itemIds };
+  if (game === "mystery") return { ...base, game };
+  if (game !== "find") return base;
+  const seen = new Set<string>();
+  const findIds: string[] = [];
+  for (const id of itemIds) {
+    const it = items.find((i) => i.id === id);
+    const key = emojiKey(it?.emoji);
+    if (!it || !canPicture(it) || !key || seen.has(key)) continue;
+    seen.add(key);
+    findIds.push(id);
+    if (findIds.length >= FIND_MAX) break;
+  }
+  return findIds.length >= FIND_MIN ? { ...base, game, findIds } : base;
+}
+
 export const SPEED_ROUNDS = [0.8, 1.0, 1.2] as const;
 
 function withTeacherVideo(lessonNo: number): { videoUrl?: string } {
@@ -922,7 +946,18 @@ export function buildLessonFlow(lesson: LessonDef, seed = lesson.lessonNo): Less
   const todays = items.filter((i) => i.kind === "WORD" || i.kind === "COMMAND");
 
   const older = gradeBand(lesson.lessonNo) === "write";
-  const quizItems = shuffle(items, rng).slice(0, quizSize(lesson.lessonNo));
+  const variety = lessonVariety(lesson.lessonNo);
+  // FINAL 5: 5かいめごとの「ボス クイズショー」は この 5かいの ことばから（きょうの ことば 半分 ＋ まえの 4かい 半分）
+  const reviewPool = variety.quiz === "boss_show" ? itemsInRange(Math.max(1, lesson.lessonNo - BOSS_SHOW_EVERY + 1), lesson.lessonNo - 1) : [];
+  const quizPool = reviewPool.length ? [...reviewPool, ...items] : items;
+  const quizItems = reviewPool.length
+    ? (() => {
+      const half = Math.ceil(quizSize(lesson.lessonNo) / 2);
+      const today = shuffle(items, rng).slice(0, half);
+      const review = shuffle(reviewPool, rng).slice(0, quizSize(lesson.lessonNo) - today.length);
+      return shuffle([...today, ...review], rng);
+    })()
+    : shuffle(items, rng).slice(0, quizSize(lesson.lessonNo));
   // run19 P9: 5・6年は 絵を えらぶ 問題ばかりに しない（絵に できる ことばも 2問に 1問は「きいて いみを えらぶ」）
   const quizType = (it: LearningItemDef, i: number): QuestionType => {
     const types = typesFor(it, false);
@@ -933,8 +968,8 @@ export function buildLessonFlow(lesson: LessonDef, seed = lesson.lessonNo): Less
   return [
     // run8 P9: content/teacher-videos.json に 動画が つないで あれば その URL（なければ バーチャル先生）
     { kind: "teacher_video", minutes: 3, script: lesson.teacherScript, ...withTeacherVideo(lesson.lessonNo) },
-    { kind: "flashcards", minutes: 4, itemIds: [...ids("COMMAND"), ...ids("WORD")] },
-    { kind: "tpr", minutes: 4, itemIds: ids("COMMAND") },
+    flashcardStep([...ids("COMMAND"), ...ids("WORD")], items, variety.cards),
+    { kind: "tpr", minutes: 4, itemIds: ids("COMMAND"), ...(variety.tpr === "emma_says" && ids("COMMAND").length >= 2 ? { game: "emma_says" as const } : {}) },
     { kind: "phonics", minutes: 5, focus: lesson.phonics.focus, words: lesson.phonics.words, tipJa: lesson.phonics.tipJa,
       examples: lesson.phonics.focus.map((f) => focusExampleWord(f, lesson.phonics.words)),
       // run10: ことばの ボタンで 読み上げる 文字（数・年号は 英語の 読みかた。words と おなじ 順）
@@ -942,7 +977,8 @@ export function buildLessonFlow(lesson: LessonDef, seed = lesson.lessonNo): Less
     schoolStep(lesson, items),
     ...(passage ? [passage] : []),
     { kind: "pronunciation", minutes: 3, itemIds: [...ids("WORD").slice(0, 3), ...ids("EXPRESSION").slice(0, 1)] },
-    { kind: "quiz", minutes: 4, questions: quizItems.map((it, i) => makeQuestion(it, quizType(it, i), items, rng, i)) },
+    { kind: "quiz", minutes: 4, questions: quizItems.map((it, i) => makeQuestion(it, quizType(it, i), quizPool, rng, i)),
+      ...(variety.quiz !== "check" && (variety.quiz !== "boss_show" || reviewPool.length) ? { show: variety.quiz } : {}) },
     {
       kind: "speed_listening",
       minutes: 3,

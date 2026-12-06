@@ -41,6 +41,7 @@ export const A11Y_PAGES: { name: string; url: string }[] = [
   { name: "アリーナ", url: "/arena" },
   { name: "ランキング", url: "/ranking" },
   { name: "としょかん", url: "/library" },
+  { name: "シールちょう", url: "/stickers" },
   { name: "おはなし", url: "/library/story/s1-01" },
   { name: "チャンツ", url: "/library/chant/c-01" },
   { name: "フリートーク", url: "/library/talk/t-food" },

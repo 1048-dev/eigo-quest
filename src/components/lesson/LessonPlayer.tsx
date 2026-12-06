@@ -25,6 +25,9 @@ import { FeedbackButton } from "@/components/common/FeedbackButton";
 import { LessonCompleteResponseSchema, type LessonCompleteResponse, type LessonResponse } from "@/lib/api/contracts";
 import { useKanaMode } from "@/lib/kana/KanaMode";
 import { KANA_MAX_LESSON, teacherNameKana } from "@/lib/kana";
+import { EmmaSays, FindPictures, hintKeyFor, MysteryCards, QuizShowRun, StepHint } from "@/components/lesson/LessonGames";
+import { VARIETY_LAST_LESSON } from "@/lib/curriculum/variety";
+import { loadStickers, toSticker, type Sticker } from "@/lib/game/stickers";
 
 export const STEP_LABEL: Record<LessonStep["kind"], string> = {
   teacher_video: "せんせい", flashcards: "カード", tpr: "うごこう", phonics: "フォニックス",
@@ -41,6 +44,18 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
   const [quizScore, setQuizScore] = useState(0);
   const [speedBest, setSpeedBest] = useState(0);
   const [result, setResult] = useState<LessonCompleteResponse | null>(initial?.result ?? null);
+  // FINAL 5: 1〜4年は クリアで その回の ことばの シール（/stickers の シールちょうに たまる。content/stickers.json）
+  const [sticker, setSticker] = useState<Sticker | null>(null);
+  const cleared = !!result?.ok;
+  useEffect(() => {
+    if (!cleared || data.lesson.lessonNo > VARIETY_LAST_LESSON) return;
+    let alive = true;
+    void loadStickers().then((rows) => {
+      const row = rows.find((r) => r[0] === data.lesson.lessonNo);
+      if (alive && row) setSticker(toSticker(row));
+    });
+    return () => { alive = false; };
+  }, [cleared, data.lesson.lessonNo]);
 
   const lesson = data.lesson;
   // run20 D: 小1・小2 の 子ども、または L400 までの レッスンは かな だけ
@@ -97,6 +112,17 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
         {result.ok && (result.reward?.coins ?? []).length > 1 && (
           <ul className="mt-1 text-sm font-bold text-[var(--ink-2)]">{result.reward.coins.map((c, i) => <li key={i}>{k(c.labelJa, c.labelKana || c.labelJa)} +{c.amount}</li>)}</ul>
         )}
+        {sticker && (
+          <div className="ring-pop mx-auto mt-3 flex max-w-xs items-center gap-3 rounded-2xl border-2 border-dashed border-[var(--gold-dark)] bg-[var(--bg)] p-3 text-left" data-testid="lesson-sticker">
+            <span className="grid h-16 w-16 shrink-0 place-items-center rounded-full bg-white text-4xl shadow" aria-hidden>{sticker.emoji}</span>
+            <span className="min-w-0">
+              <span className="block text-sm font-black text-[var(--gold-dark)]">シールを ゲット！</span>
+              <span className="block text-lg font-black [overflow-wrap:anywhere]" lang="en">{sticker.text}</span>
+              <span className="block text-sm text-[var(--ink-2)]">{sticker.ja}</span>
+            </span>
+          </div>
+        )}
+        {sticker && <Link href="/stickers" className="mt-2 inline-block text-sm font-black text-[var(--volt)] underline underline-offset-4">📒 シールちょうを みる</Link>}
         {result.ok && isLast && <p className="font-title mt-3 text-3xl text-[var(--coin)]">🎉 ぜんぶクリア！ 🎉</p>}
         {result.ok && isLast && <p className="mt-1 text-[var(--ink-2)]">{TOTAL_LESSONS}こ ぜんぶの レッスンを クリアしたよ！ ほんとうに すごい！</p>}
         {result.ok && !isLast && <p className="mt-3 text-[var(--ink-2)]">このまま つぎのレッスンに すすめるよ！<br />あしたは「ふくしゅうクエスト」から はじめよう。いちばん コインが もらえるよ 🪙</p>}
@@ -133,14 +159,23 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
         </ol>
       </header>
 
+      {/* FINAL 5: はじめて その ステップ（あそびかた）に きた ときだけ エマせんせいの ひとこと */}
+      <StepHint hintKey={hintKeyFor(s.kind, s.kind === "flashcards" || s.kind === "tpr" ? s.game : s.kind === "quiz" ? s.show : undefined)} />
       {s.kind === "teacher_video" && <TeacherVideo lesson={lesson} partner={steps.find((x) => x.kind === "conversation")?.character} videoUrl={s.videoUrl} teacherName={kana ? teacherNameKana(teacher.nameJa) : teacher.nameJa} items={items} onDone={next} />}
-      {s.kind === "flashcards" && <Flashcards items={byIds(s.itemIds)} onDone={next} older={older} />}
-      {s.kind === "tpr" && <TprDrill items={byIds(s.itemIds)} actions={Object.fromEntries(lesson.tpr.map((t) => [t.en, t.action]))} onDone={next} older={older} />}
+      {s.kind === "flashcards" && (s.game === "find" && (s.findIds ?? []).length > 0
+        ? <FindPictures items={byIds(s.itemIds)} findIds={s.findIds ?? []} onDone={next} />
+        : s.game === "mystery" ? <MysteryCards items={byIds(s.itemIds)} onDone={next} />
+        : <Flashcards items={byIds(s.itemIds)} onDone={next} older={older} />)}
+      {s.kind === "tpr" && (s.game === "emma_says"
+        ? <EmmaSays items={byIds(s.itemIds)} lessonNo={lesson.lessonNo} actions={Object.fromEntries(lesson.tpr.map((t) => [t.en, t.action]))} onDone={next} />
+        : <TprDrill items={byIds(s.itemIds)} actions={Object.fromEntries(lesson.tpr.map((t) => [t.en, t.action]))} onDone={next} older={older} />)}
       {s.kind === "phonics" && <Phonics focus={s.focus} words={s.words} tipJa={s.tipJa} examples={s.examples} spoken={s.spoken} onDone={next} />}
       {s.kind === "school_expressions" && <SchoolExpressions items={byIds(s.itemIds)} testPoints={s.testPoints} mode={s.mode} listen={s.listen} writeItems={byIds(s.wordItemIds)} onDone={next} />}
       {s.kind === "passage" && <PassageReading mode={s.mode} lines={s.lines} questions={s.questions} onDone={next} />}
       {s.kind === "pronunciation" &&<Pronunciation items={byIds(s.itemIds)} onDone={next} />}
-      {s.kind === "quiz" && <QuizRun title="✅ かくにんクイズ" questions={s.questions} onDone={(l, score) => { setQuizScore(score); next(l); }} />}
+      {s.kind === "quiz" && (s.show
+        ? <QuizShowRun show={s.show} lessonNo={lesson.lessonNo} questions={s.questions} onDone={(l, score) => { setQuizScore(score); next(l); }} />
+        : <QuizRun title="✅ かくにんクイズ" questions={s.questions} onDone={(l, score) => { setQuizScore(score); next(l); }} />)}
       {s.kind === "speed_listening" && <SpeedListening rounds={s.rounds} onDone={(l, best) => {
         // さいごの「かいわ」ステップがあれば そこへ。なければ ここで完了
         if (steps[step + 1]?.kind === "conversation") { setSpeedBest(best); next(l); } else void finish(l, best);

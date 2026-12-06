@@ -37,6 +37,7 @@ const BASE_SCREENS: { name: string; url: string }[] = [
   { name: "アリーナ", url: "/arena" },
   { name: "ランキング", url: "/ranking" },
   { name: "としょかん", url: "/library" },
+  { name: "シールちょう", url: "/stickers" },
   { name: "ちからだめし", url: "/yearly" },
   { name: "だれが あそぶ？", url: "/who" },
   { name: "スタート", url: "/welcome" },

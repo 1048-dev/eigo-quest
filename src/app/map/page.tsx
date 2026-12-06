@@ -17,6 +17,7 @@ import { DEFAULT_USER, MapResponseSchema, TreasureAlertResponseSchema, type MapR
 import { companionLine, OFFLINE_LINE } from "@/lib/game/companion";
 import { COIN_RULES } from "@/lib/domain/config";
 import { useK, useKanaMode, type KFn } from "@/lib/kana/KanaMode";
+import { FirstTimeGuide } from "@/components/common/FirstTimeGuide";
 
 type NodeType = MapResponse["nodes"][number]["type"];
 
@@ -81,6 +82,9 @@ export default function MapPage() {
       <StatusBoard playerName={user.nickname} coins={user.coins} streakDays={user.streakDays}
         lessonsCleared={lessonsCleared} totalLessons={totalLessons} line={line} />
 
+      {/* FINAL 5: はじめての 子に エマせんせいの つかいかた（ふさがない カード） */}
+      <FirstTimeGuide lessonsCleared={lessonsCleared} />
+
       {cur && (
         <div className="card rpg-rivets relative mt-10 flex items-center justify-between gap-3 p-4">
           <PeekCharacter id="riko" pose="point" place="top-right" />
@@ -119,6 +123,17 @@ export default function MapPage() {
           <span>
             <span className="block text-base font-black">📚 えいごの としょかん</span>
             <span className="block text-xs text-[var(--ink-2)]">おはなし・うた・フリートーク（{k("1日1かい", "1にち 1かい")} 🪙+{COIN_RULES.libraryDaily}）</span>
+          </span>
+        </span>
+        <span className="btn btn-primary shrink-0 px-3 py-2 text-sm">▶</span>
+      </Link>
+
+      <Link href="/stickers" className="card rpg-rivets flex items-center justify-between gap-3 p-3" data-testid="stickers-link">
+        <span className="flex items-center gap-3">
+          <span className="grid h-11 w-11 place-items-center text-3xl" aria-hidden>📒</span>
+          <span>
+            <span className="block text-base font-black">シールちょう</span>
+            <span className="block text-xs text-[var(--ink-2)]">レッスンで もらった シールを みよう</span>
           </span>
         </span>
         <span className="btn btn-primary shrink-0 px-3 py-2 text-sm">▶</span>

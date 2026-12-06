@@ -196,8 +196,10 @@ const QuestionSchema = z.object({
 });
 const LessonStepSchema = z.discriminatedUnion("kind", [
   z.object({ kind: z.literal("teacher_video"), minutes: num(3), script: str(), videoUrl: z.string().optional() }),
-  z.object({ kind: z.literal("flashcards"), minutes: num(4), itemIds: safeArray(z.string()) }),
-  z.object({ kind: z.literal("tpr"), minutes: num(4), itemIds: safeArray(z.string()) }),
+  // FINAL 5: 1〜4年の あそびかた（src/lib/curriculum/variety.ts）。しらない 値は いつもの かたち
+  z.object({ kind: z.literal("flashcards"), minutes: num(4), itemIds: safeArray(z.string()),
+    game: z.enum(["cards", "mystery", "find"]).optional().catch(undefined), findIds: z.array(z.string()).optional().catch(undefined) }),
+  z.object({ kind: z.literal("tpr"), minutes: num(4), itemIds: safeArray(z.string()), game: z.enum(["drill", "emma_says"]).optional().catch(undefined) }),
   z.object({ kind: z.literal("phonics"), minutes: num(5), focus: safeArray(z.string()), words: safeArray(z.string()), tipJa: str(), examples: z.array(z.string()).optional(), spoken: z.array(z.string()).optional() }),
   z.object({
     kind: z.literal("school_expressions"), minutes: num(4), itemIds: safeArray(z.string()), testPoints: safeArray(z.string()),
@@ -207,7 +209,7 @@ const LessonStepSchema = z.discriminatedUnion("kind", [
     wordItemIds: z.array(z.string()).optional().catch(undefined),
   }),
   z.object({ kind: z.literal("pronunciation"), minutes: num(3), itemIds: safeArray(z.string()) }),
-  z.object({ kind: z.literal("quiz"), minutes: num(4), questions: safeArray(QuestionSchema) }),
+  z.object({ kind: z.literal("quiz"), minutes: num(4), questions: safeArray(QuestionSchema), show: z.enum(["check", "quiz_show", "treasure", "boss_show"]).optional().catch(undefined) }),
   z.object({ kind: z.literal("speed_listening"), minutes: num(3), rounds: safeArray(z.object({ rate: num(1), questions: safeArray(QuestionSchema) })) }),
   z.object({ kind: z.literal("conversation"), minutes: num(3), character: z.enum(["haru", "riko", "kiko", "birimo"]).catch("haru"), maxTurns: num(6) }),
   // run19 P9: 5・6年の「きいて よもう」（その回の かいわを 文章と して きく／よむ ＋ しつもん）
