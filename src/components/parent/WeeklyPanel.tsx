@@ -41,10 +41,10 @@ export function WeeklyPanel({ week }: { week: WeeklyDigestView }) {
       <h4 className="text-sm font-black">この1週間</h4>
       <div className="mt-2"><WeekStrip week={week} /></div>
       <p className="mt-2 text-sm">
-        <span className="font-black">レッスン {week.lessonsThisWeek}回</span>
-        <span className="text-xs text-[var(--ink-2)]">（{trendJa(week.lessonsThisWeek, week.lessonsLastWeek)}）</span>
-        ・学習した日 <span className="font-black">{week.studyDaysThisWeek}日</span>
-        {week.testsPassedThisWeek > 0 && <>・合格したテスト <span className="font-black">{week.testsPassedThisWeek}</span></>}
+        <span className="whitespace-nowrap font-black">レッスン {week.lessonsThisWeek}回</span>
+        <span className="whitespace-nowrap text-xs text-[var(--ink-2)]">（{trendJa(week.lessonsThisWeek, week.lessonsLastWeek)}）</span>
+        <span className="whitespace-nowrap">・学習した日 <span className="font-black">{week.studyDaysThisWeek}日</span></span>
+        {week.testsPassedThisWeek > 0 && <span className="whitespace-nowrap">・合格したテスト <span className="font-black">{week.testsPassedThisWeek}</span></span>}
       </p>
       {week.commentJa && <p className="mt-1 text-xs text-[var(--ink-2)]">{week.commentJa}</p>}
 
@@ -74,7 +74,7 @@ export function WeeklyPanel({ week }: { week: WeeklyDigestView }) {
                       </div>
                     )}
                     {l.words.length > 0 && (
-                      <div><dt className="inline font-bold">ことば：</dt><dd className="inline">{l.words.map((w) => `${w.en}（${w.ja}）`).join("、")}</dd></div>
+                      <div><dt className="inline font-bold">ことば：</dt><dd className="inline">{l.words.map((w, i) => <span key={w.en}>{i > 0 && " ／ "}<span lang="en">{w.en}</span> = {w.ja}</span>)}</dd></div>
                     )}
                     {l.phonics.length > 0 && <div><dt className="inline font-bold">フォニックス：</dt><dd className="inline" lang="en">{l.phonics.join(" / ")}</dd></div>}
                   </dl>
