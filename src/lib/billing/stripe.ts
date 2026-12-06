@@ -40,6 +40,11 @@ export interface StripeClientOptions {
   timeoutMs?: number;
 }
 
+/** 申し込みボタンの 下に 出す 文（Stripe の 上限 1,200 文字。会社名は 入れない） */
+export const CHECKOUT_SUBMIT_MESSAGE =
+  "月額プランは、解約するまで毎月自動で更新されます。無料体験中に申し込んだ場合、無料体験が終わるまで請求はありません。" +
+  "解約は「おうちの方」のページの「お支払いの管理・解約」からいつでもでき、その時点の契約期間の終わりで終了します（日割りの返金はありません）。";
+
 export function stripeClient({ secretKey, fetchImpl = fetch, timeoutMs = 15_000 }: StripeClientOptions) {
   async function call<T>(method: "GET" | "POST" | "DELETE", path: string, params: Params = {}, opts: { idempotencyKey?: string } = {}): Promise<T> {
     const body = encodeForm(params);
@@ -72,6 +77,8 @@ export function stripeClient({ secretKey, fetchImpl = fetch, timeoutMs = 15_000 
         // おためし中でも カードを 登録してもらう（おためしの あと 自動で つづく。解約は いつでも ポータルから）
         payment_method_collection: "always",
         subscription_data: { metadata: { parentId: p.parentId }, trial_end: p.trialEnd ?? undefined },
+        // FINAL 9: 特商法の「最終確認画面」（申し込みボタンの ある 画面）にも 自動更新・解約・返金を 出す（docs/final/research.md の 5）
+        custom_text: { submit: { message: CHECKOUT_SUBMIT_MESSAGE } },
         metadata: { parentId: p.parentId },
         success_url: p.successUrl,
         cancel_url: p.cancelUrl,

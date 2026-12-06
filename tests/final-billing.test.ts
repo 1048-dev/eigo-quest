@@ -294,6 +294,13 @@ describe("API（テストモードで 有効）", () => {
     const trialEnd = Number(cs.body.get("subscription_data[trial_end]"));
     expect(trialEnd * 1000).toBeGreaterThan(Date.now() + 13 * DAY);
     expect(trialEnd * 1000).toBeLessThanOrEqual(Date.now() + 14 * DAY + 1000);
+    // 最終確認画面に 自動更新・解約・返金（特商法・FINAL 9）
+    const submitMsg = cs.body.get("custom_text[submit][message]") ?? "";
+    expect(submitMsg).toContain("自動で更新");
+    expect(submitMsg).toContain("解約");
+    expect(submitMsg).toContain("返金");
+    expect(submitMsg.length).toBeLessThanOrEqual(1200);
+    expect(submitMsg).not.toMatch(/stripe/i);
     // お子さまの 情報は わたさない
     expect([...cs.body.values()].join(" ")).not.toContain("はる");
     expect(db.table("parent")[0]!.stripeCustomerId).toBe("cus_test1");
