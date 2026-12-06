@@ -19,6 +19,7 @@ import { gradeLocally } from "@/lib/grading/localGrader";
 import dynamic from "next/dynamic";
 import type { TimelineLesson } from "@/lib/teacher/timeline";
 import { GradeResponseSchema } from "@/lib/api/contracts";
+import { tidyNestedParens } from "@/lib/curriculum/tidyJa";
 
 export type Done = (logs?: AnswerLog[]) => void;
 /**
@@ -370,7 +371,7 @@ export function PassageReading({ mode, lines, questions, onDone, initial }: {
     if (flash) return;
     const ok = id === q.answer;
     if (ok) setCorrect(correct + 1);
-    setFlash({ ok, explain: q.explanationJa });
+    setFlash({ ok, explain: tidyNestedParens(q.explanationJa) });
     setTimeout(() => { setFlash(null); setQi(qi + 1); }, ok ? 900 : 2600);
   };
   return (
@@ -408,7 +409,7 @@ export function QuizRun({ questions, title, onDone, initial, onAnswer }: { quest
     const ok = a.value === q.answer;
     const nextLogs = [...logs, { itemId: q.itemId, skill: q.skill, questionType: q.type, correct: ok, responseMs: a.responseMs, playbackRate: q.playbackRate }];
     setLogs(nextLogs);
-    setFlash({ ok, explain: q.explanationJa });
+    setFlash({ ok, explain: tidyNestedParens(q.explanationJa) });
     onAnswer?.(ok, i);
     setTimeout(() => {
       setFlash(null);

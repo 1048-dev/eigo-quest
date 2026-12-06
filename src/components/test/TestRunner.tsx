@@ -20,6 +20,7 @@ import type { ArenaMode } from "@/lib/domain/arena";
 import { OfflineNote } from "@/components/common/OfflineNote";
 import { TestStartResponseSchema, TestSubmitResponseSchema, type TestStartResponse, type TestSubmitResponse } from "@/lib/api/contracts";
 import { useK } from "@/lib/kana/KanaMode";
+import { tidyNestedParens } from "@/lib/curriculum/tidyJa";
 
 export type Session = Omit<TestStartResponse, "assessment"> & { assessment: NonNullable<TestStartResponse["assessment"]> };
 
@@ -166,7 +167,7 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
               {wrong.map((f) => (
                 <li key={f.questionId} className="rounded-xl bg-[var(--bg)] p-3">
                   <p className="font-bold">{f.verdict === "RETRY" ? "🟡 おしい！" : "❌"} {f.feedbackJa}</p>
-                  {f.explanationJa && <p className="mt-1 text-sm">{f.explanationJa}</p>}
+                  {f.explanationJa && <p className="mt-1 text-sm">{tidyNestedParens(f.explanationJa)}</p>}
                   {f.correctAnswer && <p className="mt-1 text-sm">こたえ: <b>{f.correctAnswer}</b></p>}
                 </li>
               ))}

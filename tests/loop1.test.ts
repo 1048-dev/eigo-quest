@@ -6,6 +6,7 @@ import { cleanForSpeech } from "@/lib/speech/voice";
 import { isAccountPath } from "@/components/account/AccountBar";
 import { TRIAL_START_TIMEOUT_MS } from "@/lib/auth/client";
 import { OFFLINE_LABEL } from "@/components/common/OfflineNote";
+import { tidyNestedParens } from "@/lib/curriculum/tidyJa";
 
 const css = readFileSync(path.join(__dirname, "..", "src", "app", "globals.css"), "utf8");
 
@@ -34,6 +35,13 @@ describe("改善ループ 1", () => {
 
   it("つながらない ときの しるしは「おためしモード」と いわない（おためし学習者と まぎれる）", () => {
     for (const s of OFFLINE_LABEL) expect(s).not.toContain("おためし");
+  });
+
+  it("解説の かさなった かっこ（（ を 1つに", () => {
+    expect(tidyNestedParens("ache（（ずきずき）いたむ）")).toBe("ache（ずきずき いたむ）");
+    expect(tidyNestedParens("branch（（木の）えだ）だよ。")).toBe("branch（木の えだ）だよ。");
+    expect(tidyNestedParens("cat（ねこ）")).toBe("cat（ねこ）");
+    expect(tidyNestedParens("（れっしゃの）〜ごうしゃ")).toBe("（れっしゃの）〜ごうしゃ");
   });
 
   it("料金ページは 保護者の 画面（子どもの メニューを 出さない）", () => {
