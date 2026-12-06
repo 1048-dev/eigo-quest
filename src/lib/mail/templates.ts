@@ -58,6 +58,18 @@ ${(s.notes ?? []).map((n) => `<p style="margin:0 0 6px;font-size:12px;color:#555
   return { to, subject: `【${APP_NAME_JA}】${subject}`, text, html };
 }
 
+/** FINAL 8: 運営ページからの テスト送信（メールの 設定が 正しいか たしかめる） */
+export function adminTestMail(to: string, sentAtJa: string): MailMessage {
+  return render(to, "メール送信のテスト", {
+    greeting: "運営者さま",
+    paragraphs: [
+      "これは運営ページから送ったテストメールです。このメールが届いていれば、パスワードの再設定やメールアドレスの確認のメールも届きます。",
+      `送信した時刻: ${sentAtJa}`,
+    ],
+    notes: ["迷惑メールのフォルダに入っていた場合は、送信ドメインの認証（SPF・DKIM）を確認してください（docs/final/EMAIL-LINE.md）。"],
+  });
+}
+
 /** パスワードの再設定リンク */
 export function passwordResetMail(to: string, url: string, minutes: number): MailMessage {
   return render(to, "パスワード再設定のご案内", {

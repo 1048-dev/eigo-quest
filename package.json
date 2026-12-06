@@ -61,7 +61,10 @@
     "art:generate": "tsx scripts/art-generate.ts",
     "roleplay:merge": "tsx scripts/roleplay-merge.ts",
     "stickers:index": "tsx scripts/stickers-index.ts",
-    "stickers:check": "tsx scripts/stickers-index.ts --check"
+    "stickers:check": "tsx scripts/stickers-index.ts --check",
+    "db:backup": "tsx scripts/db-backup.ts",
+    "db:restore": "tsx scripts/db-restore.ts",
+    "launch:check": "tsx scripts/launch-check.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "latest",

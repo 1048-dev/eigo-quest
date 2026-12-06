@@ -102,13 +102,16 @@ export function AdminLogin({ notice }: { notice: "wrong" | "many" | null }) {
   );
 }
 
-export function AdminDashboard({ stats }: { stats: AdminStats | null }) {
+export function AdminDashboard({ stats, children }: { stats: AdminStats | null; children?: React.ReactNode }) {
   if (!stats) {
     return (
-      <section className="mt-6 rounded-2xl bg-white p-6 text-[#1f2937] shadow">
-        <h1 className="text-xl font-black">運営ページ</h1>
-        <p role="alert" className="mt-3 text-sm">ただいまデータベースに接続できません。しばらくしてから、もう一度ページを開いてください。</p>
-      </section>
+      <div className="pb-6">
+        <section className="mt-6 rounded-2xl bg-white p-6 text-[#1f2937] shadow">
+          <h1 className="text-xl font-black">運営ページ</h1>
+          <p role="alert" className="mt-3 text-sm">ただいまデータベースに接続できません。しばらくしてから、もう一度ページを開いてください。</p>
+        </section>
+        {children}
+      </div>
     );
   }
   const t = stats.totals;
@@ -117,10 +120,12 @@ export function AdminDashboard({ stats }: { stats: AdminStats | null }) {
       <header className="mt-2 flex items-start justify-between gap-3 rounded-2xl bg-white p-4 text-[#1f2937] shadow">
         <div>
           <h1 className="text-xl font-black">運営ページ</h1>
-          <p className="mt-1 text-xs text-[#4b5563]">{stats.today} 時点の集計です（読むだけのページです。日付は日本時間）。お子さまは記号とニックネームだけで表示しています。</p>
+          <p className="mt-1 text-xs text-[#4b5563]">{stats.today} 時点の集計です（日付は日本時間）。お子さまは記号とニックネームだけで表示しています。下の「ご家庭をさがす」「無料体験をのばす」「テスト送信」以外は読むだけです。</p>
         </div>
         <form method="post" action="/api/admin/logout"><button type="submit" className="whitespace-nowrap rounded-lg border border-[#cbd5e1] px-3 py-1.5 text-xs font-bold">ログアウト</button></form>
       </header>
+
+      {children}
 
       <Section title="全体">
         <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">

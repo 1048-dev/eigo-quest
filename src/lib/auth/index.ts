@@ -13,6 +13,7 @@
 import { prisma, isDbUp } from "@/lib/db";
 import { clearSessionToken, readSessionToken, writeSessionToken } from "./cookies";
 import { getOrCreateTrialLearner, currentTrialLearner } from "./trialLearner";
+import { parentHasAccess } from "@/lib/billing/service";
 import { createSession, destroySession, isPinUnlocked, purgeExpiredSessions, readSession, ROTATE_GRACE_MS, rotateSession, type SessionRecord } from "./session";
 
 /** seed のデモ用（共有）。run5 から あそぶときには 使わない（seed・古いデータの ためだけに のこす） */
@@ -89,7 +90,15 @@ export async function resolveLearner(opts: { create?: boolean } = {}, now = new 
       const childId = ctx?.session.selectedChildId;
       if (ctx && childId) {
         const child = await prisma.user.findFirst({ where: { id: childId, parentId: ctx.parent.id }, select: { id: true } });
-        if (child) return { userId: child.id, kind: "child" };
+        if (child) {
+          // FINAL 8: 無料体験が おわって 申し込みが ない（課金が 有効な ときだけ）→ 記録は のこして 書きこまない。
+          // えらんだ 子を はずす ので、つぎに「だれが あそぶ？」で 402（プランの ご案内）に なる
+          if (!(await parentHasAccess(ctx.parent.id, { now }))) {
+            await prisma.session.update({ where: { id: ctx.session.id }, data: { selectedChildId: null } }).catch(() => {});
+            return none;
+          }
+          return { userId: child.id, kind: "child" };
+        }
       }
     }
     const trial = opts.create === false ? await currentTrialLearner() : await getOrCreateTrialLearner(now);

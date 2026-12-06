@@ -230,6 +230,8 @@ export const aiDailyLimiter = new SharedRateLimiter("ai-day", Math.max(1, Number
 export const trialCreateLimiter = new SharedRateLimiter("trial-create", 30, 60 * MIN);
 /** FINAL 8: ブラウザの エラーの 知らせ（/api/client-error）: 同じ IP から 10分に 30件まで */
 export const clientErrorLimiter = new SharedRateLimiter("client-error", 30, 10 * MIN);
+/** FINAL 8: 運営ページの 道具（さがす・のばす・テストメール）: 同じ IP から 15分に 60回まで */
+export const adminToolLimiter = new SharedRateLimiter("admin-tool", 60, 15 * MIN);
 
 /**
  * レート制限のキーにする IP。x-forwarded-for の先頭 → x-real-ip → "unknown"。
@@ -253,6 +255,6 @@ export function clientIpFromHeaders(h: Pick<Headers, "get">): string {
 
 /** テスト用: メモリの数とロックを消す（DB の分は消さない） */
 export function resetAllLimiters() {
-  for (const l of [loginLimiter, loginIpLimiter, loginEmailLimiter, registerLimiter, pinLimiter, reauthLimiter, forgotIpLimiter, forgotEmailLimiter, tokenIpLimiter, emailAddLimiter, englishReportLimiter, feedbackLimiter, siteGateLimiter, adminIpLimiter, parentReportLimiter, billingLimiter, pinDayLimiter, aiIpLimiter, aiDailyLimiter, trialCreateLimiter, clientErrorLimiter])l.clearMemory();
+  for (const l of [loginLimiter, loginIpLimiter, loginEmailLimiter, registerLimiter, pinLimiter, reauthLimiter, forgotIpLimiter, forgotEmailLimiter, tokenIpLimiter, emailAddLimiter, englishReportLimiter, feedbackLimiter, siteGateLimiter, adminIpLimiter, parentReportLimiter, billingLimiter, pinDayLimiter, aiIpLimiter, aiDailyLimiter, trialCreateLimiter, clientErrorLimiter, adminToolLimiter])l.clearMemory();
   memoryLocks.clear();
 }
