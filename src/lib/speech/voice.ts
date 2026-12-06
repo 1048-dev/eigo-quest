@@ -128,7 +128,13 @@ export function stripSymbols(text: string): string {
 export function cleanForSpeech(text: string, lang: "en" | "ja" = "en"): string {
   const pause = lang === "en" ? ", " : "、";
   // run19 P7: 強勢・間の しるし（toGETHer ‖・EL-e-phant）は 読まない（ふつうの つづりに して よむ）
-  return stripSymbols(stripStressMarkup(text))
+  let t = text;
+  if (lang === "en") {
+    // 改善ループ 1（内容レビューの BACKLOG）: ト書き「(whispering)」は 読まない。「…, pause here, …」は 声に せず 本当に 間を あける（文を 区切る）
+    t = t.replace(/(^|[\s"“])\((?:whispering|whispers|surprised|sad|happy|laughing|laughs|sighs|shouting|quietly|softly|excited)\)\s*/gi, "$1")
+      .replace(/,\s*pause here\s*,\s*/gi, ". ");
+  }
+  return stripSymbols(stripStressMarkup(t))
     .replace(/[～〜]+/g, pause)
     .replace(/\s*[―—–]+\s*/g, pause)
     .replace(/＿＿+|__+/g, lang === "en" ? " blank " : "、")

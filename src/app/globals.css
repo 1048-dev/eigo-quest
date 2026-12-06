@@ -50,7 +50,8 @@ input, textarea { color: inherit; }
 /* base の レイヤー: 画面ごとの Tailwind（[overflow-wrap:anywhere] など）の ほうが つよい */
 @layer base {
   body { word-break: keep-all; overflow-wrap: anywhere; }
-  .ja-prose { word-break: normal; overflow-wrap: break-word; }
+  /* auto-phrase（Chrome・Edge）は 文節で 改行。ほかの ブラウザは 2つめを 読まず normal */
+  .ja-prose { word-break: normal; word-break: auto-phrase; overflow-wrap: break-word; }
   /* 英語（lang="en"）は いままでどおり 単語の とちゅうで 切らない（最小の はばは 単語の はば） */
   :lang(en) { overflow-wrap: break-word; }
 }

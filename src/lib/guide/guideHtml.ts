@@ -177,7 +177,7 @@ export const GUIDE_SECTIONS: GuideSection[] = [
 
 const CSS = `
 *{box-sizing:border-box}
-body{margin:0;font-family:system-ui,-apple-system,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;background:#f4f7fb;color:#1f2937;font-size:17px;line-height:1.8;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:system-ui,-apple-system,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;background:#f4f7fb;color:#1f2937;font-size:17px;line-height:1.8;-webkit-text-size-adjust:100%;word-break:auto-phrase}
 header{background:linear-gradient(135deg,#2563eb,#7c3aed);color:#fff;padding:28px 18px 22px}
 header h1{margin:0 0 6px;font-size:1.45rem;line-height:1.4}
 header p{margin:0;font-size:.95rem;opacity:.95}

@@ -30,9 +30,13 @@ export function rememberTrial() {
  * run19 QA:「おためしで あそぶ」。しるしを 入れて、おためし学習者を サーバーで 1 回だけ つくってから（cookie が 入る）よぶ がわが マップへ。
  * つながらない・おそい（4 秒）ときも そのまま すすむ（マップは オフラインでも あそべる）。
  */
+export const TRIAL_START_TIMEOUT_MS = 15_000;
+
 export async function startTrial(): Promise<void> {
   rememberTrial();
-  await apiRequest("/api/trial", AuthResultResponseSchema, { method: "POST" }, { timeoutMs: 4000 }).catch(() => undefined);
+  // 改善ループ 1: 4秒 では よわい 電波・サーバーの 起動直後に まにあわず、cookie なしで マップを ひらいて マップの API が
+  // おためし学習者を いくつも つくって いた（qa-play L806）→ 15秒 まつ（ボタンは「じゅんびちゅう」の まま）
+  await apiRequest("/api/trial", AuthResultResponseSchema, { method: "POST" }, { timeoutMs: TRIAL_START_TIMEOUT_MS }).catch(() => undefined);
 }
 
 export function fetchMe(): Promise<ApiResult<AuthMeResponse>> {

@@ -66,7 +66,8 @@ export default function WelcomePage() {
         </p>
         {/* run19 QA: JS が まだ 読めて いない ときに おしても フォームで すすむ（サーバーが おためし学習者を つくって /map へ） */}
         <form method="post" action="/api/trial" onSubmit={(e) => { e.preventDefault(); void trial(); }}>
-          <button type="submit" disabled={starting} className="btn btn-primary mt-4 block w-full text-lg">おためしで あそぶ</button>
+          <button type="submit" disabled={starting} className="btn btn-primary mt-4 block w-full text-lg" aria-busy={starting}>おためしで あそぶ</button>
+          {starting && <p className="mt-2 text-center text-sm text-[var(--ink-2)]" role="status">じゅんび しているよ…</p>}
         </form>
       </section>
     </div>
