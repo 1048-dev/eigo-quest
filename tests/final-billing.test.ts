@@ -403,6 +403,9 @@ describe("API（テストモードで 有効）", () => {
     expect(db.table("parent")[0]!.subscriptionStatus).toBe("CANCELED");
     expect((await call(select.POST as AnyHandler, "POST", undefined, { id: childId })).status).toBe(402);
     stripe.calls = [];
+    // 改善ループ 6: 子どもを えらんだ あとは「おうちの方」が しまる → 申し込みの 画面も 暗証番号が いる
+    expect((await call(checkout.POST as AnyHandler, "POST")).status).toBe(403);
+    db.table("session")[0]!.pinVerifiedAt = new Date();
     expect((await call(checkout.POST as AnyHandler, "POST")).status).toBe(200);
     expect(stripe.calls.find((c) => c.path === "/v1/checkout/sessions")!.body.has("subscription_data[trial_end]")).toBe(false);
   });

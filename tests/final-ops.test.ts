@@ -94,7 +94,7 @@ describe("全国ランキング（こどもの 名前を かくす）", () => {
   ];
   it("全国では ほかの 子は 1文字め だけ・userId を 出さない", () => {
     const out = R.publicRankingRows(rows, "me", "national");
-    expect(out[0]).toEqual({ rank: 1, userId: "row-1", isMe: false, nickname: "は〇〇", value: 50 });
+    expect(out[0]).toEqual({ rank: 1, userId: "row-1", isMe: false, nickname: "は〇〇", value: 50, avatar: null });
     expect(out[1]).toMatchObject({ isMe: true, nickname: "さくら", userId: "me" });
     expect(JSON.stringify(out)).not.toContain("u1");
   });

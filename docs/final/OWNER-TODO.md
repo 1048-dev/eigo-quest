@@ -26,6 +26,7 @@
 - [ ] Vercel の 環境変数: `APP_BASE_URL`・`CANONICAL_HOST` を 新しい ドメインに → 再デプロイ。
 
 ### 4. メール（Resend・無料）→ docs/final/EMAIL-LINE.md の 1
+**家族に わたす 前に かならず。** これが すむまで、メールで 登録した 家族が パスワードを 忘れると 自分では もどせません（画面は「準備中・ご案内した担当者に ご連絡ください」。記録は のこります）。
 - [ ] Resend の アカウント → ドメインを 認証（DNS） → API キー（Sending access）。
 - [ ] Vercel: `MAIL_PROVIDER=resend`・`RESEND_API_KEY`・`MAIL_FROM` → 再デプロイ。
 - [ ] `/admin` →「メールのテスト送信」で 自分に 届く。
