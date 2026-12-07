@@ -7,7 +7,7 @@
  *  - 1 年に 1 回（おためしは 1 回）。採点は サーバー（話す・書くは AI、つかえない ときは ルール）。
  *    つながらない おためしモードでは この ブラウザで ルール採点して のこす
  */
-import { useEffect, useMemo, useState, type ReactNode } from "react";
+import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { stopSpeech } from "@/lib/speech/tts";
 import Link from "next/link";
 import { OfflineNote } from "@/components/common/OfflineNote";
@@ -64,6 +64,15 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
     if (!initial && ref && (phase === "listening" || phase === "reading" || phase === "speaking" || phase === "writing")) saveYearlyResume({ ref, stage: test.stage, phase, idx, answers });
   }, [initial, ref, test.stage, phase, idx, answers]);
 
+  // つぎの 問題・けっか・「もういちど おくる」は いちばん 上から（下の ボタンを おした 場所の ままだと、はじめが 画面の 外）
+  const screen = `${phase}-${idx}`;
+  const lastScreen = useRef(screen);
+  useEffect(() => {
+    if (lastScreen.current === screen) return;
+    lastScreen.current = screen;
+    window.scrollTo({ top: 0 });
+  }, [screen]);
+
   // テストの とちゅうで ページを とじそうに なったら たしかめる
   const inProgress = phase === "listening" || phase === "reading" || phase === "speaking" || phase === "writing";
   useEffect(() => {
@@ -108,6 +117,18 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
   };
 
   // ---------------------------------------------------------------- はじめに
+  if (phase === "intro" && resume) {
+    return (
+      <div className="card rpg-rivets p-6 text-center" data-testid="yearly-resume">
+        <div className="flex justify-center" aria-hidden><StandingFigure id="birimo" mood="excited" height={110} /></div>
+        <h1 className="font-title mt-2 text-2xl text-[var(--gold-dark)]">おかえり！</h1>
+        <p className="mt-2 font-bold">ちからだめしは「{SECTION[resume.phase].ja}」まで すすんでいるよ。</p>
+        <button className="btn btn-coin mt-4 w-full" data-testid="yearly-resume-go" onClick={() => { setAnswers({ ...emptyAnswers(), ...resume.answers }); setIdx(resume.idx); setPhase(resume.phase); setResume(null); }}>つづきから ▶</button>
+        <button className="btn btn-primary mt-3 w-full" onClick={() => { clearYearlyResume(); setResume(null); }}>はじめから</button>
+        <Link href="/map" className="mt-4 inline-block text-sm font-bold text-[var(--ink-2)] underline underline-offset-4">マップへ もどる</Link>
+      </div>
+    );
+  }
   if (phase === "intro") {
     const last = state.history[0];
     return (
@@ -143,13 +164,7 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
               <li>{k("話す 問題は マイクを つかうよ（つかえない ときは 入力できるよ）。", "はなす もんだいは マイクを つかうよ（つかえない ときは こえに だして つぎへ すすんでね）。")}</li>
               <li>{state.isTrial ? k("おためしでは 1 かいだけ 受けられるよ。", "おためしでは 1 かいだけ うけられるよ。") : k("受けられるのは 1 年に 1 かい。さいごに「おわり」を おすと きろくされるよ。", "うけられるのは 1 ねんに 1 かい。さいごに「おわり」を おすと きろく されるよ。")}</li>
             </ul>
-            {resume ? (
-              <div className="space-y-3 text-center" data-testid="yearly-resume">
-                <p className="font-black">おかえり！「{SECTION[resume.phase].icon} {SECTION[resume.phase].ja}」まで すすんでいるよ。</p>
-                <button className="btn btn-coin w-full text-lg" data-testid="yearly-resume-go" onClick={() => { setAnswers({ ...emptyAnswers(), ...resume.answers }); setIdx(resume.idx); setPhase(resume.phase); setResume(null); }}>つづきから ▶</button>
-                <button className="btn btn-primary w-full" onClick={begin}>さいしょから</button>
-              </div>
-            ) : <button className="btn btn-coin w-full text-lg" onClick={begin}>はじめる ▶</button>}
+            <button className="btn btn-coin w-full text-lg" onClick={begin}>はじめる ▶</button>
           </div>
         ) : (
           <div className="card space-y-3 p-5">

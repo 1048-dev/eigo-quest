@@ -93,7 +93,6 @@ export default function GachaPage() {
     <div className="space-y-5">
       <HeroScene title={k("召喚の神殿", "しょうかんの しんでん")} subtitle={`${k("英語モンスター図鑑", "えいご モンスターずかん")} ${ownedCount} / ${MONSTER_COUNT}`} variant="gacha" />
       <OfflineNote show={offline} note={k("おためし召喚は きろくされないよ", "おためし しょうかんは きろくされないよ")} />
-      <ErrorBanner message={msg} />
 
       <div className="flex items-center justify-between gap-2">
         <CompanionBubble className="flex-1" size={56} line={{ mood: "excited", text: got ? (RARITY_STYLE[got.rarity].stars >= 3 ? k("すごいビリ！！ものすごく強いモンスターが来たビリ！", "すごいビリ！！ものすごく つよい モンスターが きたビリ！") : k("新しいなかまビリ！英単語もいっしょに覚えるビリ！", "あたらしい なかまビリ！えいたんごも いっしょに おぼえるビリ！")) : k("魔法陣にコインをささげると、モンスターが召喚されるビリ！", "まほうじんに コインを ささげると、モンスターが しょうかん されるビリ！") }} />
@@ -130,6 +129,8 @@ export default function GachaPage() {
             </svg>
           )}
         </div>
+        {/* 改善ループ 4: おした ボタンの すぐ 上に（まえは ページの いちばん 上で、おした 子には 見えなかった） */}
+        <div className="relative mt-3" data-testid="gacha-message"><ErrorBanner message={msg} /></div>
         <div className="lt-col relative mt-4 flex gap-3">
           {/* run20: かなの 文は ながいので、ことばの きれめで 2行に できる（スマホで きれない） */}
           <button className="btn btn-coin flex-1 px-2 leading-tight" disabled={busy || !loaded} onClick={() => roll(false)}><span className="whitespace-nowrap">🪙{GACHA_RULES.normalCost} で</span>{k("", " ")}<span className="whitespace-nowrap">{k("召喚", "しょうかん")}</span></button>

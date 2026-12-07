@@ -120,6 +120,9 @@ async function main() {
   };
   const counter = async (page: Page) => ((await page.getByText(/^\d+ \/ \d+$/).first().textContent({ timeout: 45_000 })) ?? "").trim();
 
+  /** スクロールしなくても 見える（下の メニュー 72px より 上） */
+  const inView = (page: Page, sel: string) => page.evaluate((s) => { const r = document.querySelector(s)?.getBoundingClientRect(); return !!r && r.height > 0 && r.top >= 0 && r.bottom <= window.innerHeight - 72; }, sel);
+
   const run = async (name: string, fn: () => Promise<void>) => {
     if (ONLY && !ONLY.includes(name)) return;
     console.log(`▶ ${name}`);
@@ -197,6 +200,7 @@ async function main() {
       await f.page.waitForTimeout(1800);
       await f.page.screenshot({ path: path.join(OUT, "gacha-lost.png") });
       const fake = await f.page.locator(".summon-in").count();
+      check("gacha（案内が 見える）", await inView(f.page, "[data-testid=gacha-message] *"), "おした ボタンの ちかくに 電波の 案内");
       const own1 = await db.userMonster.count({ where: { userId: f.ids[0] } });
       // ばあい 2: サーバーには とどいたが 返事が きえた
       await f.ctx.unroute("**/api/gacha");
@@ -280,6 +284,7 @@ async function main() {
       const go = p.getByTestId("yearly-resume-go");
       await go.or(p.getByRole("button", { name: "はじめる ▶" })).first().waitFor({ timeout: 45_000 });
       await p.screenshot({ path: path.join(OUT, "yearly-resume.png") });
+      check("yearly（つづきからが 見える）", await inView(p, "[data-testid=yearly-resume-go]"), "ひらいた ときの 画面の 中");
       if (await go.isVisible().catch(() => false)) await go.click();
       const after = await where();
       check("yearly", before === after, `読みなおす 前「${before}」→ あと「${after}」`);
@@ -292,6 +297,7 @@ async function main() {
       await p.getByRole("button", { name: /^おわり/ }).click();
       await p.waitForTimeout(2500);
       await p.screenshot({ path: path.join(OUT, "yearly-lost.png") });
+      check("yearly（おくれないが 見える）", await inView(p, "[data-testid=yearly-save-failed] h2"), "おした あとの 画面の 中");
       down = false;
       const again = p.getByRole("button", { name: "もういちど おくる" });
       const offered = await again.isVisible().catch(() => false);

@@ -14,7 +14,7 @@ const db = new FakeDb();
 let dbUp = true;
 let userId = "u1";
 vi.mock("@/lib/db", () => ({ prisma: db.client(), isDbUp: async () => dbUp, markDbDown: () => {} }));
-vi.mock("@/lib/auth", () => ({ currentUserId: async () => userId }));
+vi.mock("@/lib/auth", () => ({ currentUserId: async () => userId, resolveLearner: async () => ({ userId, kind: "child" }) }));
 
 const { validateYearlyTest, PERSONAL_INFO } = await import("@/lib/yearly/validate");
 const { YEARLY_SPECS } = await import("@/lib/yearly/spec");
