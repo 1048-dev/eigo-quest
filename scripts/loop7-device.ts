@@ -12,7 +12,8 @@
  *  passage  5・6年の「きいて よもう」: とちゅうで「しつもんへ」→ 文章の 声が しつもんに かさならないか
  *  talk     かいわ: 🎤 で きいて いる あいだに ことばを タップ → 2回 おくらないか
  *  echo     はつおん: お手本が ながれて いる ときに 🎤 → アプリの 声を きいて しまわないか
- *  micback  1回 電波で 🎤 が だめだった・ことわった あと → また 🎤 を つかえるか
+ *  board    先生の 授業の いう ばんに 黒板の ことばを タップ → マイクが アプリの 声を きかないか
+ *  micback1回 電波で 🎤 が だめだった・ことわった あと → また 🎤 を つかえるか
  *  kana     日本語キーボード: 「。」で おわる 正しい 文・かなの まま「こたえる」・Enter で さいてん
  *  tpr      「きいて うごこう」: 声が 自分から ながれるか
  *  phonics  ことばを おして すぐ つぎへ → つぎの ステップに 声が のこらないか
@@ -38,6 +39,7 @@ const ONLY = argOf("only")?.split(",");
 /** 声の ファイルが ない（ブラウザの 読み上げ）1年の レッスンと、5年の「きいて よもう（listen）」の レッスン */
 const YOUNG = 131;
 const OLDER = 905;
+const SOUNDS = 221;
 const results: { name: string; ok: boolean }[] = [];
 const check = (name: string, ok: boolean, detail: string) => { results.push({ name, ok }); console.log(`${ok ? "✔" : "✖"} ${name}: ${detail}`); };
 const flat = (s: string) => s.replace(/[^a-z0-9]/gi, "").toLowerCase();
@@ -54,7 +56,7 @@ const DEVICE = `(() => {
     if (cur || !queue.length) return;
     cur = queue.shift();
     timer = setTimeout(() => {
-      log.push({ ev: "start", t: performance.now(), text: cur.text });
+      log.push({ ev: "start", t: performance.now(), text: cur.text, mic: !!window.__rec });
       if (cur.onstart) cur.onstart({ charIndex: 0 });
       timer = setTimeout(() => { const u = cur; cur = null; log.push({ ev: "end", t: performance.now(), text: u.text }); if (u.onend) u.onend({}); next(); },
         (400 + 330 * words(cur.text)) / (cur.rate || 1));
@@ -72,12 +74,13 @@ const DEVICE = `(() => {
       const mode = window.__mic || "ok";
       const err = { denied: "not-allowed", network: "network", silent: "no-speech" }[mode];
       if (err) { this._t = setTimeout(() => { if (this.onerror) this.onerror({ error: err }); if (this.onend) this.onend(); }, 60); return; }
-      const hear = (say) => { if (this._dead) return; if (say && this.onresult) this.onresult({ results: [[{ transcript: say, confidence: 0.95 }]] }); if (this.onend) this.onend(); };
+      window.__rec = this;
+      const hear = (say) => { if (this._dead) return; window.__rec = null; if (say && this.onresult) this.onresult({ results: [[{ transcript: say, confidence: 0.95 }]] }); if (this.onend) this.onend(); };
       if (mode === "hold") { window.__hear = hear; return; }
       this._t = setTimeout(() => hear(String(window.__e2eSay || "")), 300);
     }
     stop() {}
-    abort() { this._dead = true; clearTimeout(this._t); }
+    abort() { this._dead = true; clearTimeout(this._t); if (window.__rec === this) window.__rec = null; }
   }
   window.SpeechRecognition = Rec; window.webkitSpeechRecognition = Rec;
   let locks = [];
@@ -94,7 +97,7 @@ const DEVICE = `(() => {
   window.__hide = (v) => { hidden = v; if (v) for (const l of [...locks]) l.release(); document.dispatchEvent(new Event("visibilitychange", { bubbles: true })); };
 })();`;
 
-interface Voice { ev: string; t: number; text: string }
+interface Voice { ev: string; t: number; text: string; mic?: boolean }
 type W = { __voice: Voice[]; __mics: { t: number; over: boolean }[]; __mic: string; __e2eSay: string; __hide: (v: boolean) => void; __locks: () => number; __hear?: (s: string) => void };
 const starts = async (page: Page, from = 0) => (await page.evaluate(() => (window as unknown as W).__voice)).filter((v) => v.ev === "start" && v.t >= from);
 const now = (page: Page) => page.evaluate(() => performance.now());
@@ -173,7 +176,8 @@ async function main() {
       await c.page.getByLabel("ステータスボード").waitFor({ timeout: 60_000 });
       await at("マップ", false);
       await open(c.page, "/recap/1");
-      await c.page.getByTestId("recap-speaker").waitFor({ timeout: 45_000 });
+      // まとめは ひらいて 0.7秒 あとに 自分から はじまる
+      await c.page.getByRole("button", { name: "とめる" }).waitFor({ timeout: 45_000 });
       await at("まとめ", true);
       await open(c.page, "/library/story/s1-01");
       const play = c.page.getByRole("button", { name: "▶ よみきかせ" });
@@ -272,11 +276,13 @@ async function main() {
       await c.page.waitForTimeout(1200);
       await c.page.getByRole("button", { name: "しつもんへ ▶" }).click();
       const t = await now(c.page);
-      await c.page.waitForTimeout(9000);
-      const heard = (await starts(c.page, t)).map((v) => v.text);
-      const q = flat(s.questions[0]?.audioText ?? "");
-      const old = heard.filter((x) => !q || !q.includes(flat(x)));
-      check("passage", old.length === 0 && (!q || heard.length > 0), `しつもんの 画面で 文章の 声 ${old.length}回${old.length ? `「${old[0]}」` : ""}`);
+      // 1行めが おわってから 2行めが はじまるまで 見る（9秒では しつもんの 声しか 見えなかった）
+      await c.page.waitForTimeout(20_000);
+      const heard = await starts(c.page, t);
+      const q = flat(s.questions[0].audioText!);
+      const old = heard.filter((v) => !q.includes(flat(v.text)));
+      const wait = heard.length ? Math.round(heard[0].t - t) : -1;
+      check("passage", old.length === 0 && wait >= 0 && wait < 1500, `しつもんの 画面で 文章の 声 ${old.length}回${old.length ? `「${old[0].text}」` : ""}・しつもんの 声が はじまるまで ${wait}ms`);
       await c.ctx.close();
     });
 
@@ -325,6 +331,31 @@ async function main() {
       await c.ctx.close();
     });
 
+    await run("board", async () => {
+      const c = await child(YOUNG - 1);
+      await open(c.page, `/lesson/${YOUNG}`);
+      await c.page.getByTestId("teacher-start").waitFor({ timeout: 45_000 });
+      await setMic(c.page, "hold");
+      await c.page.getByTestId("teacher-start").click();
+      const word = c.page.getByTestId("teacher-word");
+      const panel = c.page.getByTestId("teacher-listen");
+      // いう ばん（大きな 絵の パート）に なるまで。とばしすぎない ように、絵の パートでは まつ
+      for (let i = 0; i < 40 && !(await panel.isVisible().catch(() => false)); i++) {
+        if (await c.page.getByTestId("teacher-focus").isVisible().catch(() => false)) { if (await panel.waitFor({ timeout: 12_000 }).then(() => true, () => false)) break; }
+        await c.page.getByTestId("teacher-skip").click();
+        await c.page.waitForTimeout(250);
+      }
+      await word.waitFor({ timeout: 5000 });
+      await c.page.waitForTimeout(400);
+      const t = await now(c.page);
+      await word.click();
+      await c.page.waitForTimeout(4000);
+      const v = await starts(c.page, t);
+      const again = (await c.page.evaluate(() => (window as unknown as W).__mics)).filter((m) => m.t > t);
+      check("board", v.length === 1 && !v[0].mic && again.length === 1 && !again[0].over, `いう ばんに 黒板の ことばを タップ → 声「${v[0]?.text ?? "なし"}」の とき マイクは ${v[0]?.mic ? "ついて いる（アプリの 声で「いえた」）" : "とまって いる"}・そのあと もういちど きく ${again.length}回`);
+      await c.ctx.close();
+    });
+
     await run("micback", async () => {
       const c = await child(YOUNG - 1);
       const ids = stepOf(YOUNG, "pronunciation").itemIds;
@@ -336,7 +367,9 @@ async function main() {
       await c.page.getByTestId("speak-self").click({ timeout: 8000 });
       await c.page.getByRole("button", { name: "つぎの ことば ▶" }).click();
       await setMic(c.page, "ok", item(YOUNG, ids[1]).text);
-      const again = await say.waitFor({ timeout: 3000 }).then(() => true, () => false);
+      // 出て すぐは どちらの ボタンに なるか きまって いない
+      await c.page.waitForTimeout(1000);
+      const again = await say.isVisible();
       // ことわった → おうちの 人が ゆるした → もういちど
       await jump(c.page, YOUNG, "pronunciation");
       await say.waitFor({ timeout: 20_000 });
@@ -414,9 +447,10 @@ async function main() {
     });
 
     await run("phonics", async () => {
-      const c = await child(YOUNG - 1);
-      const s = stepOf(YOUNG, "phonics");
-      await jump(c.page, YOUNG, "phonics");
+      const c = await child(SOUNDS - 1);
+      // どの ことばも 声の ファイルが ない レッスン（ファイルの 声は まねの 読み上げに 出ない）
+      const s = stepOf(SOUNDS, "phonics");
+      await jump(c.page, SOUNDS, "phonics");
       const words = c.page.locator("div.grid-cols-2 > button");
       await words.first().click({ timeout: 20_000 });
       await words.nth(1).click();
