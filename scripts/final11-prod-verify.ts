@@ -87,6 +87,20 @@ async function main() {
     check("ログインが きれた 端末の /map は /who で ログインの おねがい・おためしは つくらない", asked && !trial && new URL(page.url()).pathname === "/who", { asked, trial, path: new URL(page.url()).pathname });
     await ctx.clearCookies({ name: "eq_account" });
 
+    // 改善ループ 6: メールを 送れない 設定なら「お送りしました」と いわない（登録の ない・とどかない あて先で たしかめる）
+    await page.goto(`${BASE}/forgot-password`, { waitUntil: "load" });
+    await page.getByLabel("メールアドレス").fill("final11-verify@example.invalid");
+    const [reset] = await Promise.all([
+      page.waitForResponse((r) => r.url().endsWith("/api/auth/password-reset/request")),
+      page.getByRole("button", { name: "再設定のメールを送る" }).click(),
+    ]);
+    const mailOff = reset.status() === 501;
+    const said = await page.getByText(mailOff ? /メールの送信は準備中/ : /お送りしました/).first().waitFor().then(() => true, () => false);
+    const formLeft = await page.getByLabel("メールアドレス").count();
+    check(`パスワードを忘れた方: メールは ${mailOff ? "準備中と いう" : "送れる 設定"}（${reset.status()}）・入力の 欄は きえる`, (mailOff || reset.status() === 200) && said && formLeft === 0, { status: reset.status(), said, formLeft });
+    await page.screenshot({ path: path.join(OUT, "00-forgot-password.png") });
+    await page.goto(`${BASE}/who`, { waitUntil: "load" }); // つぎの「おためしで あそぶ」は この 画面から
+
     // ヘッダー・アイコン・声（cookie つきの リクエスト）
     const req = ctx.request;
     const w = await req.get(`${BASE}/welcome`);
