@@ -79,6 +79,14 @@ async function main() {
     await page.waitForURL(/\/welcome$/);
     check("合い言葉で 入る", (await ctx.cookies()).some((c) => c.name === "eq_site_gate"));
 
+    // 改善ループ 5: ログインが きれた 端末（しるしだけ ある）→ おためしを はじめずに ログインの おねがい
+    await ctx.addCookies([{ name: "eq_account", value: "1", url: BASE }]);
+    await page.goto(`${BASE}/map`, { waitUntil: "domcontentloaded" });
+    const asked = await page.getByTestId("login-expired").waitFor().then(() => true, () => false);
+    const trial = (await ctx.cookies()).some((c) => c.name === "eq_trial_learner");
+    check("ログインが きれた 端末の /map は /who で ログインの おねがい・おためしは つくらない", asked && !trial && new URL(page.url()).pathname === "/who", { asked, trial, path: new URL(page.url()).pathname });
+    await ctx.clearCookies({ name: "eq_account" });
+
     // ヘッダー・アイコン・声（cookie つきの リクエスト）
     const req = ctx.request;
     const w = await req.get(`${BASE}/welcome`);
