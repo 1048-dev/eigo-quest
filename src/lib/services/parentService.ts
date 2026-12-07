@@ -258,7 +258,7 @@ export async function getParentOverview(parentId: string, now = new Date()): Pro
     prisma.user.findMany({
       where: { parentId },
       orderBy: { createdAt: "asc" },
-      select: { id: true, nickname: true, schoolGrade: true, avatarCharacter: true, coins: true, streakDays: true, longestStreak: true, lastStudyDate: true },
+      select: { id: true, nickname: true, schoolGrade: true, avatarCharacter: true, coins: true, streakDays: true, longestStreak: true, lastStudyDate: true, createdAt: true },
     }),
     prisma.parent.findUnique({ where: { id: parentId }, select: { settings: true } }),
   ]);
@@ -299,7 +299,7 @@ export async function getParentOverview(parentId: string, now = new Date()): Pro
       ...curriculumStatus(completedLessons),
       yearly,
       week: buildWeeklyDigest({ completedLessons, attempts, today }),
-      reports: reportLinks(completedLessons, now),
+      reports: reportLinks(completedLessons, now, c.createdAt),
     };
   }));
 }
@@ -308,14 +308,17 @@ export async function getParentOverview(parentId: string, now = new Date()): Pro
  * FINAL 7: 学習レポート（今月・先月。PDF は /api/parent/report で その場で 作る）と いまの 1か月ワークブック。
  * ワークブックが デプロイに 無ければ null。
  */
-export function reportLinks(completedLessons: ReadonlyMap<number, string>, now = new Date()) {
+export function reportLinks(completedLessons: ReadonlyMap<number, string>, now = new Date(), since?: Date) {
   const month = monthOf(now);
   const prev = previousMonth(month);
+  // 改善ループ 8: 登録する 前の 月（中身が 0 の レポート）は 出さない。おためしの きろくを ひきついだ 子は その 月から
+  const first = [...completedLessons.values(), ...(since ? [monthOf(since)] : [])].map((d) => d.slice(0, 7)).filter(Boolean).sort()[0];
+  const hasPrev = !since || (!!first && first <= prev);
   const next = nextLessonNo(completedLessons);
   const pack = monthPackOfLesson(Math.max(1, Math.min(next ?? TOTAL_LESSONS, TOTAL_LESSONS)));
   const w = workbookFor(pack.pack);
   return {
-    months: [{ month, labelJa: monthLabelJa(month) }, { month: prev, labelJa: monthLabelJa(prev) }],
+    months: [{ month, labelJa: monthLabelJa(month) }, ...(hasPrev ? [{ month: prev, labelJa: monthLabelJa(prev) }] : [])],
     workbook: w ? { pack: pack.pack, start: pack.start, end: Math.min(pack.end, TOTAL_LESSONS), url: w.url } : null,
   };
 }

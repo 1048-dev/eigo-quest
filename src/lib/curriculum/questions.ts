@@ -746,6 +746,8 @@ export function makeQuestion(item: LearningItemDef, type: QuestionType, pool: re
     }
     case "spell":
       return { ...base, type, skill: "WRITING", promptJa: `「${item.ja}」を えいごで かいてみよう`, display: item.emoji,
+        // 改善ループ 8: 文は 日本語だけだと 正しい 英語が いくつも ある（お手本と ちがえば まちがいに なる）→ 声を きいて 書く
+        ...(item.text.includes(" ") ? { audioText: item.text } : {}),
         answer: item.text, explanationJa: `ただしい つづりは「${item.text}」。` };
     case "speak":
       return { ...base, type, skill: "SPEAKING", promptJa: "マイクを おして、まねして いってみよう", display: item.text, audioText: item.text,

@@ -27,12 +27,32 @@ export type HearOutcome =
   /** マイクが ない・ネットが ない（認識の サービスに つながらない）・言語が ない */
   | { kind: "unavailable"; reason: string };
 
+/**
+ * いくつかに わかれた 結果を つなぐ。Android の Chrome は「I」「I like」「I like dogs」と まえの ぶんも くりかえす ことが あるので、
+ * まえの 文で はじまる ものは おきかえる
+ */
+export function joinParts(parts: readonly string[]): string {
+  const out: string[] = [];
+  for (const p of parts.map((x) => x.replace(/\s+/g, " ").trim()).filter(Boolean)) {
+    const prev = out[out.length - 1];
+    if (prev !== undefined && p.length > prev.length && p.toLowerCase().startsWith(`${prev.toLowerCase()} `)) out[out.length - 1] = p;
+    else out.push(p);
+  }
+  return out.join(" ");
+}
+
+/** もう かわらない 結果か（Android の Chrome は とちゅうの 結果にも isFinal を つけるが、確信度は 0） */
+const isFinalResult = (results: any): boolean => {
+  const list = Array.from((results ?? []) as ArrayLike<any>);
+  return list.length > 0 && list.every((r) => r?.isFinal === true && Number(r?.[0]?.confidence) > 0);
+};
+
 /** 認識の 結果（ほかの 候補・とちゅうの 結果も ぜんぶ）を 文の ならびに */
 export function transcriptsOf(results: any): string[] {
   const out: string[] = [];
   const list = Array.from((results ?? []) as ArrayLike<any>);
   // 文が いくつかに わかれて とどく ことが あるので、それぞれの 1 ばんめを つないだ 文も
-  const joined = list.map((r) => String(r?.[0]?.transcript ?? "")).join(" ").replace(/\s+/g, " ").trim();
+  const joined = joinParts(list.map((r) => String(r?.[0]?.transcript ?? "")));
   if (joined) out.push(joined);
   for (const r of list) for (const alt of Array.from((r ?? []) as ArrayLike<any>)) {
     const t = String(alt?.transcript ?? "").trim();
@@ -41,15 +61,24 @@ export function transcriptsOf(results: any): string[] {
   return out;
 }
 
+/** いえて いても、つづきが ないか この 時間 まつ */
+export const QUIET_MS = 1500;
+/** 話して いる とちゅうなら、この 時間ずつ のばす（ぜんぶで EXTRA_MS まで） */
+export const SLOW_MS = 3000;
+export const EXTRA_MS = 12_000;
+
 /**
  * run15 B: お手本（target）を いえたか きく（en-US・とちゅうの 結果あり）。
- * いえた と わかったら すぐ おわる。timeoutMs で きくのを やめる（だまって いたら silence。つぎへ すすむ わけ では ない）。
+ * timeoutMs まで だまって いたら きくのを やめる（silence。つぎへ すすむ わけ では ない）。
+ * 改善ループ 8: 話して いる とちゅうで おわらない。
+ *  - さいごの ことばまで いった（complete）か、認識が おわりと いった ときだけ すぐ おわる。6わり いえて いても QUIET_MS まつ
+ *  - latest: さいごに きこえた 文で きめる（かいわ。とちゅうの 文が ほかの 候補に にて いても つかわない）
  * match は お手本と 候補を くらべる 関数（speechMatch.ts の matchSpeech）。
  */
 export function listenForTarget(
   target: string,
-  match: (target: string, transcripts: string[]) => { ok: boolean; score: number; heard: string },
-  opts: { timeoutMs?: number; onInterim?: (text: string) => void } = {},
+  match: (target: string, transcripts: string[]) => { ok: boolean; score: number; heard: string; complete?: boolean },
+  opts: { timeoutMs?: number; onInterim?: (text: string) => void; latest?: boolean } = {},
 ): { result: Promise<HearOutcome>; stop: () => void } {
   let rec: Rec | null = null;
   let finishRef: ((o: HearOutcome) => void) | null = null;
@@ -65,6 +94,17 @@ export function listenForTarget(
       let done = false;
       let best: { ok: boolean; score: number; heard: string } | null = null;
       let timer: ReturnType<typeof setTimeout> | undefined;
+      const limit = opts.timeoutMs ?? 7000;
+      const t0 = Date.now();
+      /** ms あとに きくのを やめる（あたらしい 結果が 来たら かけなおす） */
+      const stopIn = (ms: number) => {
+        if (timer) clearTimeout(timer);
+        timer = setTimeout(() => {
+          // stop() の あと 結果が 来るのを すこし まつ（onend が 来ない ブラウザ対策）
+          timer = setTimeout(settle, 1500);
+          try { rec?.stop(); } catch { /* noop */ }
+        }, Math.max(0, ms));
+      };
       const finish = (o: HearOutcome) => {
         if (done) return;
         done = true;
@@ -75,15 +115,18 @@ export function listenForTarget(
       const settle = () => finish(best && best.heard ? { kind: "heard", matched: best.ok, transcript: best.heard, score: best.score } : { kind: "silence" });
       rec.onresult = (e: any) => {
         const ts = transcriptsOf(e?.results);
-        if (ts.length === 0) return;
+        if (done || ts.length === 0) return;
         opts.onInterim?.(ts[0]);
         const m = match(target, ts);
-        if (!best || (m.ok && !best.ok) || m.score >= best.score) best = m;
-        if (m.ok) {
-          // いえた → すぐ おわり（のこりの 音は きかない）
+        if (opts.latest || !best || (m.ok && !best.ok) || (m.ok === best.ok && m.score >= best.score)) best = m;
+        if (m.ok && (m.complete || isFinalResult(e?.results))) {
+          // さいごまで いえた → すぐ おわり（のこりの 音は きかない）
           try { rec?.abort(); } catch { /* noop */ }
           settle();
+          return;
         }
+        const spent = Date.now() - t0;
+        stopIn(Math.min(best.ok ? QUIET_MS : Math.max(limit - spent, SLOW_MS), limit + EXTRA_MS - spent));
       };
       rec.onerror = (e: any) => {
         const err = String(e?.error ?? "");
@@ -93,11 +136,7 @@ export function listenForTarget(
       };
       rec.onend = settle;
       rec.start();
-      timer = setTimeout(() => {
-        try { rec?.stop(); } catch { /* noop */ }
-        // stop() の あと 結果が 来るのを すこし まつ（onend が 来ない ブラウザ対策）
-        setTimeout(settle, 1500);
-      }, opts.timeoutMs ?? 7000);
+      stopIn(limit);
     } catch {
       resolve({ kind: "unavailable", reason: "error" });
     }
@@ -111,28 +150,47 @@ export function listenForTarget(
   };
 }
 
-export function listenOnce(timeoutMs = 7000): Listening {
+/** 自由に 話す とき、この 時間 だまって いたら おわり */
+export const FREE_QUIET_MS = 5000;
+
+/**
+ * じぶんの ことばで 話す（ちからだめし）。改善ループ 8: まえは 1回 いきを つくと そこで おわり、文の はじめだけが こたえに なった。
+ * いまは「おわったら タップ」か、FREE_QUIET_MS だまるか、timeoutMs まで きいて ぜんぶ つなぐ。
+ * 使えない・きこえない ときは ""（例外を 投げない）。
+ */
+export function listenFree(timeoutMs = 15_000, onInterim?: (text: string) => void): Listening {
   let rec: Rec | null = null;
+  let end: () => void = () => undefined;
   const result = new Promise<string>((resolve) => {
     try {
       const Ctor = (window as any).SpeechRecognition || (window as any).webkitSpeechRecognition;
       if (!Ctor) return resolve("");
       rec = new Ctor() as Rec;
       rec.lang = "en-US";
-      rec.interimResults = false;
-      rec.continuous = false;
+      rec.interimResults = true;
+      rec.continuous = true;
       rec.maxAlternatives = 1;
+      let text = "";
       let done = false;
-      const finish = (s: string) => { if (!done) { done = true; resolve(s.trim()); } };
-      rec.onresult = (e: any) => finish(String(e?.results?.[0]?.[0]?.transcript ?? ""));
-      rec.onerror = () => finish("");
-      rec.onend = () => finish("");
+      let quiet: ReturnType<typeof setTimeout> | undefined;
+      let last: ReturnType<typeof setTimeout> | undefined;
+      const finish = () => { if (done) return; done = true; clearTimeout(quiet); clearTimeout(last); clearTimeout(max); resolve(text.trim()); };
+      // stop() の あと さいごの 結果が 来るのを すこしだけ 待つ（onend が 来ない ブラウザ対策）
+      end = () => { if (done || last) return; last = setTimeout(finish, 1500); try { rec?.stop(); } catch { /* noop */ } };
+      const max = setTimeout(() => end(), timeoutMs);
+      rec.onresult = (e: any) => {
+        if (done) return;
+        text = joinParts(Array.from((e?.results ?? []) as ArrayLike<any>).map((r) => String(r?.[0]?.transcript ?? "")));
+        onInterim?.(text);
+        clearTimeout(quiet);
+        quiet = setTimeout(() => end(), FREE_QUIET_MS);
+      };
+      rec.onerror = (e: any) => { if (String(e?.error ?? "") !== "no-speech") finish(); };
+      rec.onend = finish;
       rec.start();
-      // 時間切れ: stop() のあと結果が来るのを少しだけ待つ（onend が来ないブラウザ対策で最後は "" で終わる）
-      setTimeout(() => { try { rec?.stop(); } catch { /* noop */ } setTimeout(() => finish(""), 1500); }, timeoutMs);
     } catch {
       resolve("");
     }
   });
-  return { result, stop: () => { try { (rec as Rec | null)?.stop(); } catch { /* noop */ } } };
+  return { result, stop: () => end() };
 }

@@ -35,6 +35,24 @@ export function normalizeInput(s: string): string {
 export const hasJapanese = (s: string): boolean => /[\u3041-\u30ff\u3400-\u9fff]/.test(s.normalize("NFKC"));
 export const KEYBOARD_HINT_JA = "にほんごの もじが はいって いるよ。キーボードを えいごに かえて かいてね。";
 
+const FULL: [RegExp, string][] = [
+  [/\bcan't\b/g, "can not"], [/\bCan't\b/g, "Can not"], [/\b(c)annot\b/gi, "$1an not"], [/\b(w)on't\b/gi, "$1ill not"],
+  [/\b(do|does|did|is|are|was|were|have|has|had|could|should|would|must)n't\b/gi, "$1 not"],
+  [/\b(I)'m\b/gi, "$1 am"], [/\b(you|we|they)'re\b/gi, "$1 are"], [/\b(I|you|we|they|he|she|it|that|there)'ll\b/gi, "$1 will"], [/\b(I|you|we|they)'ve\b/gi, "$1 have"],
+  [/\b(it|that|what|where|who|how|when|he|she|there|here)'s\b/gi, "$1 is"],
+];
+/**
+ * 改善ループ 8: 学校の テストでも ○ に なる 書きかたの ちがいを そろえる（大文字・つづり・おわりの . ? ・アポストロフィは そのまま 見る）。
+ *  - ちぢめた 形と ちぢめない 形（I'm = I am・doesn't = does not）
+ *  - コンマの ある なし・「!」と「.」・" " の ある なし
+ *  - しるしの まえの スペース・つぎの 文の まえの スペース なし（スマホの キーボードで よく おきる。P.E. や a.m. は そのまま）
+ */
+export function sameWriting(s: string): string {
+  let t = s.replace(/(\d),(?=\d{3})/g, "$1").replace(/\s+([.,!?])/g, "$1").replace(/([A-Za-z0-9']{2}"?[.!?]+)(?=[A-Za-z])/g, "$1 ");
+  for (const [re, to] of FULL) t = t.replace(re, to);
+  return t.replace(/"/g, "").replace(/,/g, " ").replace(/!/g, ".").replace(/\s+/g, " ").trim();
+}
+
 const stripPunct = (s: string) => s.replace(/[.,!?"]/g, "").replace(/\s+/g, " ").trim();
 const lettersOnly = (s: string) => s.toLowerCase().replace(/[^a-z]/g, "");
 
@@ -82,6 +100,8 @@ export function gradeLocally(expectedRaw: string, answerRaw: string, strictness:
   if (!answer) return done("WRONG", "まだ何も書いていないよ。ゆっくりでいいから書いてみよう！");
   if (hasJapanese(answer) && !hasJapanese(expected)) return done("RETRY", KEYBOARD_HINT_JA, ["japanese_input"]);
   if (answer === expected) return done("PASS", "パーフェクト！つづりも大文字も完ぺき！");
+
+  if (isSentence && sameWriting(answer) === sameWriting(expected)) return done("PASS", `正解！（お手本は「${expected}」）`);
 
   // 1) 大文字・小文字だけの差
   if (answer.toLowerCase() === expected.toLowerCase()) {

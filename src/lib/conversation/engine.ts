@@ -324,8 +324,11 @@ export function matchesChildLine(text: string, options: string[], targets: strin
  *  - ふつうの 候補: 内容語の 半分 いじょうが あい、ほかの 候補と ちがう ことば（red / blue）が 1つ いじょう あう
  *  - それが なければ 〇〇 の 候補（〇〇 の まえの ことば ＋ なにか）
  */
-export function matchedOptionIndex(text: string, options: string[]): number {
-  const t = text.trim();
+export function matchedOptionIndex(rawText: string, rawOptions: string[]): number {
+  // 改善ループ 8: 認識が「I'm」を「I am」と 書いても「I'm 〇〇.」に あう
+  const short = (s: string) => s.replace(/\bI am\b/gi, "I'm").replace(/\bit is\b/gi, "it's");
+  const options = rawOptions.map(short);
+  const t = short(rawText).trim();
   if (t.includes(NAME_SLOT)) return options.findIndex((o) => o.trim() === t);
   const said = normalizeWords(t);
   const saidContent = new Set(contentWords(t));

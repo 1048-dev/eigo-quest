@@ -19,6 +19,7 @@ import type {
 // ---------------------------------------------------------------------------
 export { BAND_LADDER, BAND_EIKEN_JA, BAND_CAN_DO_JA, bandIndex, type Band } from "./labels";
 import { bandIndex, type Band } from "./labels";
+import { speechWords } from "@/lib/speech/speechMatch";
 
 /**
  * ステージごとの バンドの 表（上から。合計点が min 以上なら その バンド）。
@@ -127,10 +128,11 @@ export const hasReason = (text: string) => REASON.test(englishWords(text).join("
 
 /** 音読: お手本の ことばが どれだけ 読めたか（0〜1。順番は とわない・同じ ことばは 回数ぶん） */
 export function readAloudMatch(target: string, transcript: string): number {
-  const want = englishWords(target);
+  // 改善ループ 8: 認識の 書きかた（I am / I'm・7 / seven・their / there）の ちがいで 点を へらさない
+  const want = speechWords(target);
   if (!want.length) return 0;
   const have = new Map<string, number>();
-  for (const w of englishWords(transcript)) have.set(w, (have.get(w) ?? 0) + 1);
+  for (const w of speechWords(transcript)) have.set(w, (have.get(w) ?? 0) + 1);
   let hit = 0;
   for (const w of want) {
     const c = have.get(w) ?? 0;

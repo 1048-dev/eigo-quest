@@ -16,9 +16,9 @@ import {
   type ConversationCharacter, type ConversationTurn,
 } from "@/lib/conversation/engine";
 import { NAME_SLOT, buildRolePlay } from "@/lib/conversation/roleplay";
+import { pickHeard } from "@/lib/conversation/heard";
 import { speak, stopSpeech } from "@/lib/speech/tts";
 import { isSpeechRecognitionSupported, listenForTarget } from "@/lib/speech/recognition";
-import { matchSpeech } from "@/lib/speech/speechMatch";
 import { MAX_SPEAK_TRIES } from "@/lib/speech/speakCheck";
 import { StandingFigure } from "@/components/characters/StandingArt";
 import { COIN_RULES } from "@/lib/domain/config";
@@ -183,23 +183,20 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
     setHeardNothing(false);
     setInterim("");
     const opts = suggestions;
-    const l = listenForTarget((opts[0] ?? "").replace(NAME_SLOT, ""), (_t, ts) => {
-      let best = { ok: false, score: 0, heard: ts[0] ?? "" };
-      for (const sug of opts) {
-        // 「I'm 〇〇.」は 〇〇 を のぞいて くらべ、こどもが いった とおり（じぶんの なまえ入り）で おくる
-        const slot = sug.includes(NAME_SLOT);
-        const m = matchSpeech(slot ? sug.replace(NAME_SLOT, "").replace(/\s+([.!?,])/g, "$1") : sug, ts);
-        if (m.ok && (!best.ok || m.score > best.score)) best = { ok: true, score: m.score, heard: slot ? (ts[0] ?? sug) : sug };
-      }
-      return best;
-    }, { timeoutMs: 8000, onInterim: setInterim });
+    // 改善ループ 8: いい おわってから、ほんとうに いった 候補だけ（ちがえば いった とおりに おくる）。heard.ts
+    let incomplete = false;
+    const l = listenForTarget("", (_t, ts) => {
+      const p = pickHeard(opts, ts);
+      incomplete = p.incomplete;
+      return p;
+    }, { timeoutMs: 8000, onInterim: setInterim, latest: true });
     listenRef.current = l;
     const o = await l.result;
     if (!alive.current || micTurn.current !== turn) return;
     listenRef.current = null;
     setListening(false);
     setInterim("");
-    if (o.kind === "heard" && o.transcript) { setMicTries(0); void send(o.transcript); return; }
+    if (o.kind === "heard" && o.transcript && !incomplete) { setMicTries(0); void send(o.transcript); return; }
     if (o.kind === "denied" || o.kind === "unavailable") {
       // 電波の せいなら 🎤 は のこす（もどったら また つかえる）
       if (o.kind === "denied" || o.reason !== "network") setMicOk(false);

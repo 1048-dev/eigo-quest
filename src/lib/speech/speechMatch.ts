@@ -17,6 +17,8 @@ const CONTRACTIONS: Record<string, string> = {
   "he's": "he is", "she's": "she is", "let's": "let us",
   "don't": "do not", "doesn't": "does not", "didn't": "did not", "can't": "can not", "cannot": "can not", "won't": "will not",
   "isn't": "is not", "aren't": "are not", "wasn't": "was not", "weren't": "were not", "haven't": "have not", "hasn't": "has not",
+  "couldn't": "could not", "shouldn't": "should not", "wouldn't": "would not", "mustn't": "must not", "hadn't": "had not",
+  "they'll": "they will", "he'll": "he will", "she'll": "she will", "it'll": "it will", "that'll": "that will", "there'll": "there will", "they've": "they have",
   "i'll": "i will", "you'll": "you will", "we'll": "we will", "i've": "i have", "you've": "you have", "we've": "we have", "i'd": "i would",
   "wanna": "want to", "gonna": "going to",
 };
@@ -39,19 +41,35 @@ const LIGHT_WEIGHT = 0.4;
 const ONES = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen"];
 const TENS = ["", "", "twenty", "thirty", "forty", "fifty", "sixty", "seventy", "eighty", "ninety"];
 
-/** 0〜999 の 数を 英語の ことばに（それ より 大きい 数は そのまま） */
+/** 0〜999,999 の 数を 英語の ことばに（1100〜1999・2010〜2099 は 年の よみかた: 1950 → nineteen fifty） */
 export function numberWords(n: number): string {
-  if (!Number.isInteger(n) || n < 0 || n > 999) return String(n);
+  if (!Number.isInteger(n) || n < 0 || n > 999_999) return String(n);
+  if ((n >= 1100 && n < 2000) || (n >= 2010 && n < 2100)) return `${numberWords(Math.floor(n / 100))} ${n % 100 ? (n % 100 < 10 ? `oh ${ONES[n % 100]}` : numberWords(n % 100)) : "hundred"}`;
+  if (n > 999) return `${numberWords(Math.floor(n / 1000))} thousand${n % 1000 ? ` ${numberWords(n % 1000)}` : ""}`;
   if (n < 20) return ONES[n];
   if (n < 100) return `${TENS[Math.floor(n / 10)]}${n % 10 ? ` ${ONES[n % 10]}` : ""}`;
   return `${ONES[Math.floor(n / 100)]} hundred${n % 100 ? ` ${numberWords(n % 100)}` : ""}`;
 }
+
+const ORDINALS: Record<string, string> = { one: "first", two: "second", three: "third", five: "fifth", eight: "eighth", nine: "ninth", twelve: "twelfth" };
+/** 改善ループ 8: 認識は「third」を「3rd」と 書く */
+function ordinalWords(n: number): string {
+  const w = numberWords(n).split(" ");
+  const last = w.pop()!;
+  return [...w, ORDINALS[last] ?? (last.endsWith("y") ? `${last.slice(0, -1)}ieth` : `${last}th`)].join(" ");
+}
+
+/** 小さな ことば（a・the・is …）か */
+export const isLightWord = (w: string): boolean => LIGHT.has(w);
 
 /** くらべる ための ことばの ならび */
 export function speechWords(s: string): string[] {
   const base = s
     .toLowerCase()
     .replace(/[’‘`]/g, "'")
+    .replace(/(\d),(?=\d{3})/g, "$1")
+    .replace(/(\d+)(?:st|nd|rd|th)\b/g, (_m, d: string) => ` ${ordinalWords(Number(d))} `)
+    .replace(/(\d)\s*[%％]/g, "$1 percent ")
     .replace(/\d+/g, (d) => ` ${numberWords(Number(d))} `)
     .replace(/[^a-z' ]+/g, " ");
   const out: string[] = [];
@@ -121,6 +139,10 @@ export interface SpeechMatch {
   heard: string;
   /** お手本の ことばごとに いえたか */
   words: { word: string; ok: boolean }[];
+  /** 改善ループ 8: さいごの ことばまで ぜんぶ いった（とちゅうの 結果で すぐ おわって よい） */
+  complete: boolean;
+  /** お手本の ことばごとに、ほんとうに いったか（words は 文ぜんたいが にて いれば ぜんぶ true に なる） */
+  said: boolean[];
 }
 
 /** お手本の ことばの ならびに いくつ あうか（じゅんばんを まもる。重みつき） */
@@ -161,15 +183,17 @@ export function coverageNeeded(targetWords: number): number {
 export function matchOne(target: string, transcript: string): SpeechMatch {
   const t = speechWords(target);
   const h = speechWords(transcript);
-  if (t.length === 0) return { ok: true, score: 1, heard: transcript, words: [] };
-  if (h.length === 0) return { ok: false, score: 0, heard: transcript, words: t.map((word) => ({ word, ok: false })) };
+  if (t.length === 0) return { ok: true, score: 1, heard: transcript, words: [], complete: true, said: [] };
+  if (h.length === 0) return { ok: false, score: 0, heard: transcript, words: t.map((word) => ({ word, ok: false })), complete: false, said: t.map(() => false) };
   const { covered, ok } = align(t, h);
   // 認識が ことばを わけた / つなげた とき（hell oh ↔ hello、good bye ↔ goodbye）
   const joined = ratio(t.join(""), h.join(""));
   const joinedOk = joined >= 0.8 && Math.abs(t.join("").length - h.join("").length) <= Math.max(2, t.join("").length * 0.3);
   const pass = covered >= coverageNeeded(t.length) - 1e-9 || joinedOk;
   const score = Math.round(Math.min(1, Math.max(covered, joinedOk ? joined : 0)) * 100) / 100;
-  return { ok: pass, score, heard: transcript, words: t.map((word, i) => ({ word, ok: ok[i] || joinedOk })) };
+  // つないだ 文字が おなじ ＝ ことばの わかれかただけ ちがう（good bye ↔ goodbye）
+  const said = t.join("") === h.join("") ? t.map(() => true) : ok;
+  return { ok: pass, score, heard: transcript, words: t.map((word, i) => ({ word, ok: ok[i] || joinedOk })), complete: pass && said.every(Boolean), said };
 }
 
 /** いくつかの 認識の 候補（ほかの 候補・とちゅうの 結果）の うち いちばん よい もの */
@@ -180,5 +204,5 @@ export function matchSpeech(target: string, transcripts: readonly string[]): Spe
     const m = matchOne(target, tr);
     if (!best || (m.ok && !best.ok) || (m.ok === best.ok && m.score > best.score)) best = m;
   }
-  return best ?? { ok: false, score: 0, heard: "", words: speechWords(target).map((word) => ({ word, ok: false })) };
+  return best ?? { ok: false, score: 0, heard: "", words: speechWords(target).map((word) => ({ word, ok: false })), complete: false, said: speechWords(target).map(() => false) };
 }

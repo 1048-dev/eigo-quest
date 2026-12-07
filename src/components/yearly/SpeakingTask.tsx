@@ -6,7 +6,7 @@ import { useK } from "@/lib/kana/KanaMode";
  */
 import { useEffect, useRef, useState } from "react";
 import { StandingFigure } from "@/components/characters/StandingArt";
-import { isSpeechRecognitionSupported, listenOnce, type Listening } from "@/lib/speech/recognition";
+import { isSpeechRecognitionSupported, listenFree, type Listening } from "@/lib/speech/recognition";
 import { speak, stopSpeech } from "@/lib/speech/tts";
 import type { SpeakingPrompt, YearlyTest } from "@/lib/yearly/types";
 
@@ -21,12 +21,16 @@ export function SpeakingTask({ prompt, character, stage, value, onChange }: {
   const [showJa, setShowJa] = useState(stage <= 2);
   const [supported, setSupported] = useState(false);
   const [missed, setMissed] = useState(false);
+  const [interim, setInterim] = useState("");
   const rec = useRef<Listening | null>(null);
+  /** いまの 問題（きいて いる あいだに つぎの 問題へ すすんだら、その こたえは つかわない） */
+  const asking = useRef(prompt.id);
 
   useEffect(() => {
+    asking.current = prompt.id;
     setSupported(isSpeechRecognitionSupported());
     void speak(prompt.askEn, stage <= 2 ? 0.85 : 0.95);
-    return () => { rec.current?.stop(); stopSpeech(); };
+    return () => { asking.current = ""; rec.current?.stop(); stopSpeech(); setListening(false); setInterim(""); };
   }, [prompt.id, prompt.askEn, stage]);
 
   const k = useK();
@@ -35,9 +39,13 @@ export function SpeakingTask({ prompt, character, stage, value, onChange }: {
     stopSpeech();
     setListening(true);
     const long = prompt.kind === "readAloud" || prompt.minWords >= 15;
-    rec.current = listenOnce(long ? 30_000 : 15_000);
+    setInterim("");
+    const id = prompt.id;
+    rec.current = listenFree(long ? 60_000 : 25_000, (t) => { if (asking.current === id) setInterim(t); });
     const text = await rec.current.result;
+    if (asking.current !== id) return;
     setListening(false);
+    setInterim("");
     setMissed(!text);
     if (text) onChange(value.trim() ? `${value.trim()} ${text}` : text);
   };
@@ -67,6 +75,7 @@ export function SpeakingTask({ prompt, character, stage, value, onChange }: {
           {listening ? "⏹ おわったら タップ" : value ? k("🎤 つづけて 話す", "🎤 つづけて はなす") : k("🎤 タップして 話す", "🎤 タップして はなす")}
         </button>
       )}
+      {listening && interim && <p className="text-center text-sm text-[var(--ink-2)]" lang="en">“{interim}”</p>}
       {missed && !listening && <p className="text-center text-sm font-bold" role="status">うまく きこえなかったよ。もういちど おして、おおきな こえで いってみよう。{stage === 1 ? "こえに だして いえたら、つぎへ すすんでも いいよ。" : ""}</p>}
       {stage === 1 ? (
         // run19 P1: ステージ1（1・2年）は タイプしない。きこえた ことばを 見せる だけ（マイクが ない ときは こえに だして つぎへ）
