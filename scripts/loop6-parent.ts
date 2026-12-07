@@ -158,8 +158,9 @@ async function main() {
       await msg.first().waitFor({ state: "attached", timeout: 15_000 });
       await f.page.waitForTimeout(1200);
       const v = await inView(f.page, msg);
+      const head = await inView(f.page, f.page.getByRole("heading", { name: "ソウタ さん" }));
       await shot(f.page, "notice");
-      check("notice", v.ok, `「変更を保存しました。」の 位置 y=${v.y}（画面 0〜844）`);
+      check("notice", v.ok && head.ok, `「変更を保存しました。」の 位置 y=${v.y}・編集した 子の 名前 y=${head.y}（画面 0〜844）`);
       await f.ctx.close();
     });
 
@@ -179,9 +180,10 @@ async function main() {
       await shot(page, "first");
       const go = page.getByTestId("start-playing");
       const v = await inView(page, go);
+      const head = await inView(page, page.getByRole("heading", { name: "ハナ さん" }));
       let played = false;
       if (v.ok) { await go.click(); played = await page.waitForURL(/\/(who|map)/, { timeout: 20_000 }).then(() => true, () => false); }
-      check("first", v.ok && played, `子どもを 追加した あと 画面の 中に「あそびはじめる」${v.ok ? "あり" : "なし"}（y=${v.y}）→ ${new URL(page.url()).pathname}`);
+      check("first", v.ok && head.ok && played, `子どもを 追加した あと 画面の 中に はじめる ボタン ${v.ok ? "あり" : "なし"}（y=${v.y}）・追加した 子 y=${head.y} → ${new URL(page.url()).pathname}`);
       await ctx.close();
     });
 
@@ -285,6 +287,8 @@ async function main() {
       await open(f.page, "/map");
       await mapReady(f.page);
       const mapFace = await f.page.locator('section[aria-label="ステータスボード"] svg[role="img"]').first().getAttribute("aria-label");
+      await f.page.getByLabel("ステータスボード").scrollIntoViewIfNeeded();
+      await f.page.waitForTimeout(1500);
       await shot(f.page, "face-map");
       await open(f.page, "/ranking");
       await f.page.getByText("（じぶん）").or(f.page.getByText("（自分）")).first().waitFor({ timeout: 30_000 });
@@ -323,7 +327,7 @@ async function main() {
         }
         const t = await text(page);
         await shot(page, "mail");
-        check("mail", !/お送りしました/.test(t) && /準備中|お送りできません/.test(t), `メールを 送れない サーバー → 「${t.replace(/\s+/g, " ").slice(0, 160)}」`);
+        check("mail", !/お送りしました/.test(t) && /準備中/.test(t) && (await page.getByRole("button", { name: /再設定のメールを送る/ }).count()) === 0, `メールを 送れない サーバー → 「${t.replace(/\s+/g, " ").slice(0, 160)}」`);
         await ctx.close();
       } finally { stopServer(s); }
     });

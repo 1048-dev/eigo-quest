@@ -34,7 +34,8 @@ export function ChildCard({ child, index, birthYear: initialBirthYear, guard, on
   index: number;
   birthYear: number | null;
   guard: Guard;
-  onChanged: (msg?: string) => void;
+  /** childId: 読みなおした あとに 見せる お子さま */
+  onChanged: (msg?: string, childId?: string) => void;
 }) {
   const [mode, setMode] = useState<"view" | "edit" | "remove">("view");
   const [nickname, setNickname] = useState(child.nickname);
@@ -74,7 +75,7 @@ export function ChildCard({ child, index, birthYear: initialBirthYear, guard, on
     const r = await sendJson("PATCH", `/api/children/${encodeURIComponent(child.id)}`, ChildResponseSchema, body);
     setBusy(false);
     if (!guard(r)) return;
-    if (r.ok && r.data.ok) { setMode("view"); onChanged(r.data.messageJa || "変更を保存しました。"); }
+    if (r.ok && r.data.ok) { setMode("view"); onChanged(r.data.messageJa || "変更を保存しました。", child.id); }
     else setError(r.error ?? "保存できませんでした。");
   };
 
@@ -89,7 +90,7 @@ export function ChildCard({ child, index, birthYear: initialBirthYear, guard, on
   };
 
   return (
-    <article className="card p-4" aria-labelledby={`child-${child.id}`}>
+    <article id={`card-${child.id}`} className="card scroll-mt-32 p-4" aria-labelledby={`child-${child.id}`}>
       <div className="flex items-center gap-3">
         <ChildAvatar childId={child.id} index={index} avatar={child.avatarCharacter} size={52} />
         <div className="min-w-0 flex-1">

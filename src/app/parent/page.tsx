@@ -62,6 +62,8 @@ function ParentPage() {
   /** お子さまを 追加した すぐ あと → つぎに する ことの ボタン */
   const [added, setAdded] = useState(false);
   const loaded = useRef(false);
+  /** 読みなおした あとに 見せる お子さま（保存した 子の id・"last" = いま 追加した 子） */
+  const showChild = useRef<string | null>(null);
 
   /** API の結果を見て、PIN 切れ・ログイン切れ・DB 停止なら画面を切りかえる。続けてよければ true */
   const guard: Guard = useCallback((r) => {
@@ -95,7 +97,15 @@ function ParentPage() {
 
   useEffect(() => { void loadData(); }, [loadData]);
 
-  const refresh = (msg?: string) => {
+  // 入力の 欄が とじると ページが ちぢみ、かんけいの ない ところ（暗証番号の 変更など）が 見えて いた → その子の カードへ
+  useEffect(() => {
+    const id = showChild.current === "last" ? children.at(-1)?.id : showChild.current;
+    showChild.current = null;
+    if (id) document.getElementById(`card-${id}`)?.scrollIntoView({ block: "start" });
+  }, [children]);
+
+  const refresh = (msg?: string, childId?: string) => {
+    showChild.current = childId ?? null;
     setNotice(msg ?? null);
     setError(null);
     setAdded(false);
@@ -175,11 +185,11 @@ function ParentPage() {
       {/* 長い ページの どこに いても 見える ところに（まえは いちばん 上だけで、2人めを 編集しても 保存できたか わからなかった） */}
       {(error || notice) && (
         <div className="sticky top-2 z-30 rounded-xl bg-[#14100a] shadow-[0_6px_18px_rgba(0,0,0,.6)]" data-testid="parent-notice">
-          <FormMessage error={error} ok={notice} />
-          <div className="flex items-center justify-end gap-3 p-2">
-            {!error && added && <Link href="/who" className="btn btn-coin flex-1 !py-2 text-center text-sm" data-testid="start-playing">お子さまの画面へ（あそびはじめる）</Link>}
-            <button type="button" className="px-2 py-1 text-xs font-bold text-[var(--on-dark-2)] underline underline-offset-4" onClick={() => { setError(null); setNotice(null); setAdded(false); }}>とじる</button>
+          <div className="flex items-center gap-2 pr-2">
+            <div className="min-w-0 flex-1"><FormMessage error={error} ok={notice} /></div>
+            <button type="button" className="shrink-0 px-2 py-2 text-xs font-bold text-[var(--on-dark-2)] underline underline-offset-4" onClick={() => { setError(null); setNotice(null); setAdded(false); }}>とじる</button>
           </div>
+          {!error && added && <div className="p-2"><Link href="/who" className="btn btn-coin block !py-2 text-center text-sm" data-testid="start-playing">お子さまの画面で はじめる ▶</Link></div>}
         </div>
       )}
 
@@ -214,7 +224,7 @@ function ParentPage() {
         {!canAdd ? (
           <p className="mt-2 text-sm text-[var(--ink-2)]">登録できるお子さまは{AUTH_LIMITS.maxChildren}人までです。</p>
         ) : showAdd ? (
-          <div className="mt-3"><AddChildForm guard={guard} siblings={children.map((c, i) => avatarFor(c.id, i, c.avatarCharacter).id)} onAdded={(msg) => { setShowAdd(false); refresh(msg); setAdded(true); }} onCancel={children.length > 0 ? () => setShowAdd(false) : undefined} /></div>
+          <div className="mt-3"><AddChildForm guard={guard} siblings={children.map((c, i) => avatarFor(c.id, i, c.avatarCharacter).id)} onAdded={(msg) => { setShowAdd(false); refresh(msg, "last"); setAdded(true); }} onCancel={children.length > 0 ? () => setShowAdd(false) : undefined} /></div>
         ) : (
           <button type="button" className="btn btn-coin mt-3 w-full" onClick={() => setShowAdd(true)}>＋ お子さまを追加</button>
         )}

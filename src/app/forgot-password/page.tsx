@@ -7,13 +7,15 @@ import Link from "next/link";
 import { useState, type FormEvent } from "react";
 import { AccountHeader, FormMessage, TextField } from "@/components/account/Form";
 import { AuthResultResponseSchema } from "@/lib/api/contracts";
-import { isAccountOffline, sendJson } from "@/lib/auth/client";
+import { codeOf, isAccountOffline, sendJson } from "@/lib/auth/client";
 
 export default function ForgotPasswordPage() {
   const [email, setEmail] = useState("");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [sent, setSent] = useState<string | null>(null);
+  /** メールの 送り方が まだ ない サーバー（改善ループ 6）: 何回 おしても 送れないので 入力の 欄を 出さない */
+  const [unavailable, setUnavailable] = useState(false);
 
   const submit = async (ev: FormEvent) => {
     ev.preventDefault();
@@ -23,6 +25,7 @@ export default function ForgotPasswordPage() {
     const r = await sendJson("POST", "/api/auth/password-reset/request", AuthResultResponseSchema, { email: email.trim() });
     setBusy(false);
     if (r.ok && r.data.ok) { setSent(r.data.messageJa); return; }
+    if (codeOf(r) === "MAIL_UNAVAILABLE") setUnavailable(true);
     setError(isAccountOffline(r)
       ? "ただいまアカウント機能を利用できません。しばらくしてからもう一度お試しください。"
       : r.error ?? "送信できませんでした。時間をおいてもう一度お試しください。");
@@ -31,7 +34,12 @@ export default function ForgotPasswordPage() {
   return (
     <div className="pb-6">
       <AccountHeader title="パスワードを忘れた方" back={{ href: "/login", label: "ログイン画面へ" }} />
-      {sent ? (
+      {unavailable ? (
+        <section className="card rpg-rivets space-y-4 p-5">
+          <FormMessage error={error} />
+          <Link href="/login" className="btn btn-primary block text-center">ログイン画面へ</Link>
+        </section>
+      ) : sent ? (
         <section className="card rpg-rivets space-y-4 p-5" aria-live="polite">
           <FormMessage ok={sent} />
           <ul className="list-disc space-y-1 pl-5 text-xs text-[var(--ink-2)]">
