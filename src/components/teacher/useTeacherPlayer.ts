@@ -14,6 +14,7 @@ import { visemeAt, type SpeechUnit, type TeacherTimeline, type TimelineSegment, 
 import { waitForGate } from "@/lib/teacher/speakGate";
 import { loadTtsManifest, playTtsUrl, prefetchTts, stopTtsAudio, ttsUrlFor, ttsUrlNow, unlockTtsAudio } from "@/lib/speech/ttsAudio";
 import { segmentTtsText } from "@/lib/speech/ttsKey";
+import { onAway } from "@/lib/device/away";
 
 /** run15 D: その セグメントの 音声（ElevenLabs）の じゅんばん。声の 単位の 見つもりの わりあいで 字幕と 口を すすめる */
 export function unitAtFraction(units: Pick<SpeechUnit, "ms">[], frac: number): { index: number; start: number; share: number } {
@@ -170,7 +171,8 @@ export function useTeacherPlayer(timeline: TeacherTimeline, initial?: Partial<Pl
             m.boundary = true; m.baseChar = at; m.baseAt = now(); m.limitChar = at + len + 1;
           };
           ut.onend = done;
-          ut.onerror = done;
+          // 改善ループ 7: 一時停止で とめた 声は「おわった」では ない（まえは 再開すると その 文が とんだ）
+          ut.onerror = () => { if (pausedRef.current || run.cancelled) interrupted = true; done(); };
           // 一時停止 / とばす → 声を とめる
           const watch = setInterval(() => {
             if (run.cancelled || pausedRef.current) { interrupted = true; synth!.cancel(); done(); }
@@ -285,6 +287,25 @@ export function useTeacherPlayer(timeline: TeacherTimeline, initial?: Partial<Pl
     const id = setInterval(() => { if (!pausedRef.current) setState((s) => ({ ...s, segElapsed: now() - segStart.current })); }, 250);
     return () => clearInterval(id);
   }, [state.phase, state.index]);
+
+  // 改善ループ 7: 画面が かくれた（電話・ロック・ほかの アプリ）→ 一時停止。もどったら 自分から つづける（子どもが じぶんで とめて いた ときは そのまま）
+  useEffect(() => {
+    let held = false;
+    return onAway((away) => {
+      const { phase } = st.current;
+      if (away) {
+        if (phase === "ready" || phase === "done" || pausedRef.current) return;
+        held = true;
+        pausedRef.current = true;
+        synthOf()?.cancel();
+        patch({ paused: true });
+      } else if (held) {
+        held = false;
+        pausedRef.current = false;
+        patch({ paused: false });
+      }
+    });
+  }, [patch]);
 
   // おわる とき（ステップを はなれる）は かならず 声を とめる
   useEffect(() => () => { if (runRef.current) runRef.current.cancelled = true; synthOf()?.cancel(); stopTtsAudio(); }, []);

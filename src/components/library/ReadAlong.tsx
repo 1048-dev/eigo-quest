@@ -9,6 +9,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { speak, speakTracked, type TrackedSpeech, stopSpeech } from "@/lib/speech/tts";
 import { bareWord, estimateWordDurations, wordRanges } from "@/lib/library/words";
 import type { LibraryLine } from "@/lib/library/types";
+import { isAway, playUncut, useKeepAwake, whenBack } from "@/lib/device/away";
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
@@ -46,6 +47,7 @@ export function useReadAloud(lines: readonly LibraryLine[], rate: number): ReadA
   }, []);
 
   useEffect(() => () => stop(), [stop]);
+  useKeepAwake(playing);
 
   const play = useCallback(async (from = 0, opts: { single?: boolean; echo?: boolean } = {}) => {
     stop();
@@ -55,15 +57,19 @@ export function useReadAloud(lines: readonly LibraryLine[], rate: number): ReadA
     for (let i = Math.max(0, from); i < lines.length; i++) {
       if (!alive()) return false;
       setLineIdx(i);
-      const t = speakTracked(lines[i].en, rate, (w) => { if (alive()) setWordIdx(w); });
-      current.current = t;
-      await t.done;
+      // 改善ループ 7: とちゅうで 画面が かくれたら とめて、もどったら この 行から
+      await playUncut(() => {
+        const t = speakTracked(lines[i].en, rate, (w) => { if (alive()) setWordIdx(w); });
+        current.current = t;
+        return t.done;
+      }, () => current.current?.cancel(), alive);
       if (!alive()) return false;
       if (opts.echo) {
         setYourTurn(true);
         await sleep(echoPauseMs(lines[i].en, rate));
         if (!alive()) return false;
         setYourTurn(false);
+        if (isAway()) { await whenBack(); i--; continue; }
       } else {
         await sleep(opts.single ? 0 : 280);
       }

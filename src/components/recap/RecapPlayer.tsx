@@ -17,6 +17,7 @@ import { RecapWatchedResponseSchema, type RecapWatchedResponse } from "@/lib/api
 import { focusLabel } from "@/lib/curriculum/phonicsButtons";
 import { recapProgress, speakerLabelJa, type RecapScript, type RecapSegment } from "@/lib/recap/script";
 import { speak, speakItem, stopSpeech as stopAllSpeech } from "@/lib/speech/tts";
+import { onAway, useKeepAwake } from "@/lib/device/away";
 
 export type RecapPhase = "speak" | "repeat" | "gap";
 type Phase = RecapPhase;
@@ -126,6 +127,18 @@ export function RecapPlayer({ script, offline = false, initial }: { script: Reca
     setPlaying(false);
   };
   const resume = () => void run(indexRef.current);
+  // 改善ループ 7: 画面が かくれたら とめて、もどったら その 行から（まえは 見て いない あいだに さいごまで すすんだ）
+  useKeepAwake(playing);
+  const playingRef = useRef(false);
+  playingRef.current = playing;
+  useEffect(() => {
+    let held = false;
+    return onAway((away) => {
+      if (away && playingRef.current) { held = true; pause(); } else if (!away && held) { held = false; resume(); }
+    });
+    // pause・resume は ref だけを つかう
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [run]);
   /** run15: ことばを タップして もういちど きく（再生中なら とめてから。つづきは ▶ さいせい） */
   const sayAgain = (text: string) => {
     if (playing) pause();

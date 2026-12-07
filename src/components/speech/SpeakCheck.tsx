@@ -11,10 +11,13 @@ import { useCallback, useEffect, useReducer, useRef, useState } from "react";
 import { initialSpeakState, PRAISE_EN, speakReducer, type SpeakState } from "@/lib/speech/speakCheck";
 import { matchSpeech, speechWords } from "@/lib/speech/speechMatch";
 import { isSpeechRecognitionSupported, listenForTarget } from "@/lib/speech/recognition";
-import { speak } from "@/lib/speech/tts";
+import { speak, stopSpeech } from "@/lib/speech/tts";
+import { whenBack } from "@/lib/device/away";
 
 /** この ページで マイクが つかえないと わかったら、つぎからは すぐ「いえたよ！」に する（なんども きかない） */
 let micBlocked: "denied" | "unavailable" | null = null;
+/** 改善ループ 7: 電波の せいで きけなかった 回数。1回だけなら つぎの ことばで また ためす（まえは 読みなおすまで マイクが 出なかった） */
+let netFails = 0;
 
 const HELP_KEY = "eq-mic-help-v1";
 const BLOCKED_KEY = "eq-mic-blocked-help-v1";
@@ -50,14 +53,17 @@ export interface SpeakCheckProps {
   muted?: boolean;
   /** dark = 黒板の 上 */
   tone?: "light" | "dark";
+  /** 黒板の ことばを タップして きく（n が ふえる たびに 1回）。きいて いる とちゅうなら、マイクを とめて 声を ながしてから もういちど きく */
+  hear?: { n: number; play: () => Promise<void> };
   /** 描画の 確認用（ふだんは わたさない） */
   initial?: Partial<SpeakState>;
 }
 
-export function SpeakCheck({ target, model, onFinish, autoStart = false, muted = false, tone = "light", initial }: SpeakCheckProps) {
+export function SpeakCheck({ target, model, onFinish, autoStart = false, muted = false, tone = "light", hear, initial }: SpeakCheckProps) {
   const [s, dispatch] = useReducer(speakReducer, undefined, () => ({ ...initialSpeakState(true), ...initial }));
   const [interim, setInterim] = useState("");
   const [help, setHelp] = useState(false);
+  const [canMic, setCanMic] = useState(false);
   const alive = useRef(true);
   const listenRef = useRef<{ stop: () => void } | null>(null);
   const finished = useRef(false);
@@ -75,6 +81,7 @@ export function SpeakCheck({ target, model, onFinish, autoStart = false, muted =
 
   // マイクが つかえるか（サーバーの 描画では わからないので ここで）
   useEffect(() => {
+    setCanMic(isSpeechRecognitionSupported());
     if (micBlocked) dispatch({ type: micBlocked });
     else if (!isSpeechRecognitionSupported()) { micBlocked = "unavailable"; dispatch({ type: "unavailable" }); if (takeHelpOnce(BLOCKED_KEY)) setHelp(true); }
   }, []);
@@ -83,15 +90,19 @@ export function SpeakCheck({ target, model, onFinish, autoStart = false, muted =
     if (micBlocked) { dispatch({ type: micBlocked }); return; }
     dispatch({ type: "listen" });
     setInterim("");
+    // 改善ループ 7: お手本が ながれて いる ときに 🎤 を おすと、アプリの 声を きいて「じょうずに いえたね！」に なって いた
+    stopSpeech();
     const l = listenForTarget(target, (t, ts) => matchSpeech(t, ts), { timeoutMs: listenWindowMs(target), onInterim: (x) => { if (alive.current) setInterim(x); } });
     listenRef.current = l;
     const o = await l.result;
-    if (listenRef.current === l) listenRef.current = null;
+    if (listenRef.current !== l) return; // 黒板の ことばを きく ために とめた
+    listenRef.current = null;
     if (!alive.current) return;
+    if (o.kind === "heard") netFails = 0;
     if (o.kind === "heard") dispatch({ type: "heard", matched: o.matched, transcript: o.transcript, score: o.score });
     else if (o.kind === "silence") dispatch({ type: "silence" });
     else {
-      micBlocked = o.kind;
+      if (o.kind === "denied" || o.reason !== "network" || ++netFails >= 2) micBlocked = o.kind;
       if (takeHelpOnce(BLOCKED_KEY)) setHelp(true);
       dispatch({ type: o.kind });
     }
@@ -110,6 +121,8 @@ export function SpeakCheck({ target, model, onFinish, autoStart = false, muted =
     if (s.phase !== "retry" && s.phase !== "gaveUp") return;
     let cancelled = false;
     void (async () => {
+      await whenBack();
+      if (cancelled || !alive.current) return;
       if (!muted) await modelRef.current().catch(() => undefined);
       if (!cancelled && alive.current && s.phase === "retry") void listen();
     })();
@@ -131,6 +144,29 @@ export function SpeakCheck({ target, model, onFinish, autoStart = false, muted =
   useEffect(() => {
     if (s.phase === "done" && !finished.current) { finished.current = true; onFinishRef.current(s); }
   }, [s]);
+
+  // 黒板の ことばを タップ
+  const hearRef = useRef(hear);
+  hearRef.current = hear;
+  const hearN = hear?.n ?? 0;
+  const lastHear = useRef(hearN);
+  /** マイクを とめて 声を ながして いる（おわったら また きく） */
+  const waiting = useRef(false);
+  useEffect(() => {
+    if (lastHear.current === hearN) return;
+    lastHear.current = hearN;
+    const l = listenRef.current;
+    listenRef.current = null;
+    if (l) { waiting.current = true; l.stop(); }
+    setInterim("");
+    void (async () => {
+      await hearRef.current?.play().catch(() => undefined);
+      // つづけて タップした ときは さいごの 1回の あとに きく
+      if (!waiting.current || !alive.current || lastHear.current !== hearN) return;
+      waiting.current = false;
+      void listen();
+    })();
+  }, [hearN, listen]);
 
   const sub = dark ? "text-[#cfe8d8]" : "text-[var(--ink-2)]";
   const head = dark ? "font-chalk text-[#ffe066]" : "text-[var(--ink)]";
@@ -174,6 +210,7 @@ export function SpeakCheck({ target, model, onFinish, autoStart = false, muted =
           <div className="flex w-full max-w-sm flex-col gap-2">
             <button type="button" className="btn btn-coin w-full px-6 py-4 text-2xl" onClick={() => dispatch({ type: "selfDone" })} data-testid="speak-self">いえたよ！</button>
             <button type="button" className={ghost} onClick={play}>🔊 もういちど きく</button>
+            {canMic && <button type="button" className={ghost} onClick={() => { micBlocked = null; netFails = 0; setHelp(false); void listen(); }} data-testid="speak-mic-again">🎤 マイクを もういちど ためす</button>}
           </div>
         </>
       )}

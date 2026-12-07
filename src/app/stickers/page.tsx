@@ -15,7 +15,7 @@ import { MapResponseSchema } from "@/lib/api/contracts";
 import { useKanaMode } from "@/lib/kana/KanaMode";
 import { worldName } from "@/lib/game/worlds";
 import { loadStickers, toSticker, type Sticker } from "@/lib/game/stickers";
-import { speak } from "@/lib/speech/tts";
+import { speak, stopSpeech } from "@/lib/speech/tts";
 import { VARIETY_LAST_LESSON } from "@/lib/curriculum/variety";
 
 const PER_WORLD = 30;
@@ -75,7 +75,7 @@ export default function StickersPage() {
                   <li key={n}>
                     {on ? (
                       <button type="button" className="grid aspect-square w-full place-items-center rounded-full border-2 border-[var(--gold-dark)] bg-[#fbe3b0] text-3xl shadow"
-                        onClick={() => { setPicked(s); void speak(s.text, 0.85); }} aria-label={`${s.text}（Lesson ${n}）`}>
+                        onClick={() => { setPicked(s); stopSpeech(); void speak(s.text, 0.85); }} aria-label={`${s.text}（Lesson ${n}）`}>
                         <span aria-hidden>{s.emoji}</span>
                       </button>
                     ) : (

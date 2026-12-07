@@ -23,6 +23,7 @@ import type { ArenaMode } from "@/lib/domain/arena";
 import { OfflineNote } from "@/components/common/OfflineNote";
 import { TestStartResponseSchema, TestSubmitResponseSchema, type TestStartResponse, type TestSubmitResponse } from "@/lib/api/contracts";
 import { useK } from "@/lib/kana/KanaMode";
+import { useKeepAwake } from "@/lib/device/away";
 import { tidyNestedParens } from "@/lib/curriculum/tidyJa";
 
 export type Session = Omit<TestStartResponse, "assessment"> & { assessment: NonNullable<TestStartResponse["assessment"]> };
@@ -73,6 +74,7 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
     });
   }, [assessmentId, arenaMode, reviewAlertId, mode, resumeKey]);
 
+  useKeepAwake(!!session && !result && !resume);
   const preset = !!initial;
   useEffect(() => { if (!preset) start(); }, [start, preset]);
   // けっかと、もういちどの 1問めは 上から（下の 選択肢を おした ときの 場所の ままだと「ごうかく！」が 見えない）

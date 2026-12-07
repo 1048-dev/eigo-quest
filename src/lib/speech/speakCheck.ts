@@ -56,8 +56,8 @@ export function speakReducer(s: SpeakState, e: SpeakEvent): SpeakState {
   if (s.phase === "done") return s;
   switch (e.type) {
     case "listen":
-      // retry（お手本の あと）・gaveUp（「もういちど」）・ready から きく
-      return s.phase === "ready" || s.phase === "retry" || s.phase === "gaveUp" ? { ...s, phase: "listening" } : s;
+      // retry（お手本の あと）・gaveUp（「もういちど」）・ready・manual（「マイクを もういちど」）から きく
+      return s.phase === "ready" || s.phase === "retry" || s.phase === "gaveUp" || s.phase === "manual" ? { ...s, phase: "listening" } : s;
     case "heard":
       if (s.phase !== "listening") return s;
       if (e.matched) return { ...s, tries: s.tries + 1, heard: e.transcript, score: Math.max(s.score, e.score), phase: "praise", success: true, mode: "mic" };

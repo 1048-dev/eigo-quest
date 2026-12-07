@@ -24,6 +24,7 @@ import { loadYearlyState, submitYearlyTest, type SubmitOutcome, type YearlyState
 import { yearlySpec } from "@/lib/yearly/spec";
 import type { YearlyAnswers, YearlyTest } from "@/lib/yearly/types";
 import { useKanaMode } from "@/lib/kana/KanaMode";
+import { useKeepAwake } from "@/lib/device/away";
 
 export type YearlyPhase = "intro" | "listening" | "reading" | "speaking" | "writing" | "submitting" | "result";
 type Phase = YearlyPhase;
@@ -75,6 +76,7 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
 
   // テストの とちゅうで ページを とじそうに なったら たしかめる
   const inProgress = phase === "listening" || phase === "reading" || phase === "speaking" || phase === "writing";
+  useKeepAwake(inProgress);
   useEffect(() => {
     if (!inProgress) return;
     const h = (e: BeforeUnloadEvent) => { e.preventDefault(); };

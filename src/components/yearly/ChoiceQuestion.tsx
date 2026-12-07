@@ -9,6 +9,7 @@ import { useEffect, useRef, useState } from "react";
 import { YEARLY_RULES } from "@/lib/domain/config";
 import { browserSynth } from "@/lib/speech/voice";
 import type { ChoiceItem, ReadingPassage } from "@/lib/yearly/types";
+import { onAway } from "@/lib/device/away";
 
 const NUM = ["1", "2", "3", "4"];
 
@@ -50,6 +51,7 @@ export function ChoiceQuestion({ item, stage, passage, picked, onPick }: {
   const [plays, setPlays] = useState(0);
   const [playing, setPlaying] = useState(false);
   const alive = useRef(true);
+  const turn = useRef(0);
   useEffect(() => {
     alive.current = true;
     return () => { alive.current = false; if (typeof window !== "undefined") window.speechSynthesis?.cancel(); };
@@ -62,26 +64,40 @@ export function ChoiceQuestion({ item, stage, passage, picked, onPick }: {
 
   const play = async () => {
     if (playing || left <= 0) return;
+    const id = ++turn.current;
+    const mine = () => alive.current && turn.current === id;
     setPlays((p) => p + 1);
     setPlaying(true);
     window.speechSynthesis?.cancel();
+    // 改善ループ 7: きいて いる とちゅうで 画面が かくれた（電話 など）→ とめて、きいた 回数に 入れない
+    const off = onAway((away) => {
+      if (!away || !mine()) return;
+      turn.current++;
+      window.speechSynthesis?.cancel();
+      setPlays((p) => p - 1);
+      setPlaying(false);
+    });
+    await readAll(mine).finally(off);
+    if (mine()) setPlaying(false);
+  };
+
+  const readAll = async (mine: () => boolean) => {
     for (const line of item.audio ?? []) {
-      if (!alive.current) return;
+      if (!mine()) return;
       await say(line.en, line.speaker === "B" ? 1.35 : line.speaker === "A" ? 0.9 : 1);
       await pause(350);
     }
     if ((item.format === "dialog" || item.format === "passage") && item.prompt) {
       await pause(400);
-      if (alive.current) await say(`Question. ${item.prompt}`);
+      if (mine()) await say(`Question. ${item.prompt}`);
     }
     if (readChoices) {
       for (const [i, c] of item.choices.entries()) {
-        if (!alive.current) return;
         await pause(300);
+        if (!mine()) return;
         await say(`${NUM[i]}. ${c}`);
       }
     }
-    if (alive.current) setPlaying(false);
   };
 
   return (
@@ -143,7 +159,7 @@ export function ChoiceQuestion({ item, stage, passage, picked, onPick }: {
             // run19 P1: ステージ1（1・2年）は 字を よめなくても こたえられる（えらぶ まえに 🔊で きける）
             return (
               <div key={i} className="flex items-center gap-2">
-                <button type="button" className="btn shrink-0 bg-[var(--surface)] px-3" onClick={() => { window.speechSynthesis?.cancel(); void say(choiceSpeech(item, c)); }} aria-label={`${NUM[i]}ばんを きく`} data-testid="yearly-choice-audio">🔊</button>
+                <button type="button" className="btn shrink-0 bg-[var(--surface)] px-3" disabled={playing} onClick={() => { window.speechSynthesis?.cancel(); void say(choiceSpeech(item, c)); }} aria-label={`${NUM[i]}ばんを きく`} data-testid="yearly-choice-audio">🔊</button>
                 <div className="flex-1">{pick}</div>
               </div>
             );

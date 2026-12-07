@@ -20,6 +20,7 @@ import dynamic from "next/dynamic";
 import type { TimelineLesson } from "@/lib/teacher/timeline";
 import { GradeResponseSchema } from "@/lib/api/contracts";
 import { tidyNestedParens } from "@/lib/curriculum/tidyJa";
+import { isAway, playUncut, whenBack } from "@/lib/device/away";
 
 export type Done = (logs?: AnswerLog[]) => void;
 /**
@@ -88,6 +89,14 @@ export function TprDrill({ items, actions, onDone, initial, older = false }: { i
   const [round, setRound] = useState(initial?.round ?? 0);
   const order = older ? items : [...items, ...items].slice(0, Math.max(4, items.length * 2));
   const it = order[round];
+  // 改善ループ 7:「きいて うごこう」なのに、🔊 を おすまで 声が なかった（まだ 字が よめない 子は うごけない）→ カードと おなじく 自分から
+  const sayId = it?.id;
+  const sayText = it?.text;
+  useEffect(() => {
+    if (!sayId || !sayText) return;
+    const t = setTimeout(() => void playItemAudio(audioKeyOf(sayId), sayText), 250);
+    return () => { clearTimeout(t); stopSpeech(); };
+  }, [round, sayId, sayText]);
   if (!it) return <div className="card p-6 text-center"><p className="text-5xl">🙌</p><p className="mt-2 font-black">{older ? "Nice moves! からだで おぼえたね" : "からだで おぼえたね！"}</p><NextBtn onClick={() => onDone()} /></div>;
   return (
     <div className="card p-6 text-center">
@@ -111,15 +120,23 @@ export function Phonics({ focus, words, tipJa, examples, spoken, onDone, initial
   const [lit, setLit] = useState<{ word: string; n: number } | null>(initial?.lit ?? null);
   // 文字の なまえ（シー・エー・ティー）は 読まない。もじを じゅんばんに 光らせてから、ことばを ゆっくり → ふつうの はやさで
   // run10: 数・年号は spoken（英語の 読みかた。1600 → sixteen hundred）で 読む
+  // 改善ループ 7: つぎの ことば・つぎの ステップに うつったら まえの 声は やめる（まえは 2つの ことばが まざり、つぎの ステップでも ながれた）
+  const turn = useRef(0);
+  useEffect(() => () => { turn.current++; stopSpeech(); }, []);
   const blend = async (w: string, say: string) => {
+    const id = ++turn.current;
+    stopSpeech();
     for (let n = 1; n <= w.length; n++) {
       setLit({ word: w, n });
       await new Promise((ok) => setTimeout(ok, 220));
+      if (turn.current !== id) return;
     }
     await speak(say, 0.6);
+    if (turn.current !== id) return;
     await speak(say, 0.9);
-    setLit(null);
+    if (turn.current === id) setLit(null);
   };
+  const sayExample = (example: string) => { turn.current++; setLit(null); stopSpeech(); void speak(example, 0.75); };
   return (
     <div className="card p-6">
       <p className="rounded-xl bg-[var(--bg)] p-3 text-sm">💡 {tipJa}</p>
@@ -128,7 +145,7 @@ export function Phonics({ focus, words, tipJa, examples, spoken, onDone, initial
           const label = focusLabel(f);
           const example = examples?.[i] || focusExampleWord(f, words);
           return (
-            <button key={f} className="card flex min-w-24 max-w-full flex-col items-center px-4 py-3" onClick={() => speak(example, 0.75)} aria-label={`${label.main}（${example} を きく）`}>
+            <button key={f} className="card flex min-w-24 max-w-full flex-col items-center px-4 py-3" onClick={() => sayExample(example)} aria-label={`${label.main}（${example} を きく）`}>
               <span className={`${label.main.length <= 6 ? "text-4xl" : label.main.length <= 12 ? "text-2xl" : "text-xl"} max-w-full font-black text-[var(--accent)] [overflow-wrap:anywhere]`}>{label.main}</span>
               {label.hintJa && <span className="text-xs font-bold text-[var(--ink-2)]">{label.hintJa}</span>}
               <span className="mt-1 text-sm font-bold text-[var(--ink-2)]">🔊 {example}</span>
@@ -231,6 +248,7 @@ function SchoolWriting({ items, testPoints, onDone, initial, mode, writeItems }:
 
   const [checking, setChecking] = useState(false);
   const check = async () => {
+    if (checking || !text.trim()) return;
     setChecking(true);
     const res = await apiPost("/api/grade/written", GradeResponseSchema, { itemId: target.id, answer: text });
     setChecking(false);
@@ -256,13 +274,16 @@ function SchoolWriting({ items, testPoints, onDone, initial, mode, writeItems }:
         <div className="mt-6">
           <p className="font-bold">{mode === "word" ? <>✏️ ことばを かいてみよう：<span aria-hidden className="text-3xl">{target.emoji}</span>「{target.ja}」</> : <>✏️ かいてみよう：「{target.ja}」</>}</p>
           {mode === "word" && <button type="button" className="btn mt-1 bg-[var(--surface)] text-sm" onClick={() => playItemAudio(audioKeyOf(target.id), target.text)}>🔊 きく</button>}
-          <input value={text} onChange={(e) => { setText(e.target.value); setRes(null); }} className="mt-2 w-full rounded-xl border-y-4 border-double border-[var(--ink-2)]/40 bg-[var(--bg)] p-3 text-xl" autoCapitalize="off" autoCorrect="off" autoComplete="off" spellCheck={false} disabled={checking}
+          {/* 改善ループ 7: キーボードの「かくてい・Enter」でも さいてん */}
+          <form onSubmit={(e) => { e.preventDefault(); void check(); }}>
+          <input value={text} lang="en" enterKeyHint="done" onChange={(e) => { setText(e.target.value); setRes(null); }} className="mt-2 w-full rounded-xl border-y-4 border-double border-[var(--ink-2)]/40 bg-[var(--bg)] p-3 text-xl" autoCapitalize="off" autoCorrect="off" autoComplete="off" spellCheck={false} disabled={checking}
             aria-label={`「${target.ja}」を えいごで かく`} {...(process.env.E2E === "1" ? { "data-e2e-answer": target.text } : {})} />
           {res && <p className={`mt-2 font-bold ${res.verdict === "PASS" ? "text-[var(--ok)]" : res.verdict === "RETRY" ? "text-[var(--coin)]" : "text-[var(--ng)]"}`}>{res.verdict === "PASS" ? "⭕ ごうかく" : res.verdict === "RETRY" ? "🟡 さいちょうせん" : "❌ ざんねん"}：{res.feedbackJa}</p>}
           <div className="mt-3 flex gap-2">
-            <button className="btn btn-coin flex-1" onClick={check} disabled={checking || !text.trim()}>さいてん</button>
-            {res && <button className="btn flex-1 bg-[var(--surface)]" onClick={() => { setK(k + 1); setText(""); setRes(null); }}>つぎ</button>}
+            <button type="submit" className="btn btn-coin flex-1" disabled={checking || !text.trim()}>さいてん</button>
+            {res && <button type="button" className="btn flex-1 bg-[var(--surface)]" onClick={() => { setK(k + 1); setText(""); setRes(null); }}>つぎ</button>}
           </div>
+          </form>
         </div>
       )}
       <NextBtn onClick={() => onDone(logs)} />
@@ -325,14 +346,27 @@ export function PassageReading({ mode, lines, questions, onDone, initial }: {
   const [flash, setFlash] = useState<{ ok: boolean; explain: string } | null>(null);
   const [correct, setCorrect] = useState(0);
   const q = questions[qi];
+  // 改善ループ 7:「しつもんへ」を おしても 文章の 声が さいごまで つづき、しつもんの 声と かさなって いた
+  const turn = useRef(0);
+  const timer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
+  const goOn = useRef<(() => void) | null>(null);
+  useEffect(() => () => { turn.current++; clearTimeout(timer.current); stopSpeech(); }, []);
+  const quiet = () => { turn.current++; stopSpeech(); setPlaying(false); };
+  const sayLine = (en: string) => { quiet(); void speak(en, 0.9); };
   const playAll = async () => {
+    quiet();
+    const id = turn.current;
+    const alive = () => turn.current === id;
     setPlaying(true);
-    for (const l of lines) await speak(l.en, 0.9);
+    for (const l of lines) {
+      await playUncut(() => speak(l.en, 0.9), stopSpeech, alive);
+      if (!alive()) return;
+    }
     setPlaying(false);
     setShown(true);
   };
   useEffect(() => {
-    if (phase === "questions" && q?.audioText) { const t = setTimeout(() => void speak(q.audioText!, 0.9), 300); return () => clearTimeout(t); }
+    if (phase === "questions" && q?.audioText) { const t = setTimeout(() => { stopSpeech(); void speak(q.audioText!, 0.9); }, 300); return () => { clearTimeout(t); stopSpeech(); }; }
   }, [phase, q]);
 
   if (phase === "text") {
@@ -344,7 +378,7 @@ export function PassageReading({ mode, lines, questions, onDone, initial }: {
           <ol className="mt-4 space-y-2" lang="en">
             {lines.map((l, i) => (
               <li key={i} className="flex items-start gap-2 rounded-xl bg-[var(--bg)] p-2">
-                <button type="button" className="shrink-0 rounded-full bg-[var(--surface)] px-2 py-1 text-sm" onClick={() => void speak(l.en, 0.9)} aria-label={`${l.speakerJa} の ぶんを きく`}>🔊</button>
+                <button type="button" className="shrink-0 rounded-full bg-[var(--surface)] px-2 py-1 text-sm" onClick={() => sayLine(l.en)} aria-label={`${l.speakerJa} の ぶんを きく`}>🔊</button>
                 <span className="min-w-0 [overflow-wrap:anywhere]">
                   <span className="text-xs font-black text-[var(--ink-2)]" lang="ja">{l.speakerJa}</span>
                   <span className="block font-bold leading-snug">{l.en}</span>
@@ -357,7 +391,7 @@ export function PassageReading({ mode, lines, questions, onDone, initial }: {
           <button type="button" className="btn mt-3 w-full bg-[var(--surface)]" onClick={() => setShown(true)}>ぶんを みる</button>
         )}
         {shown && <button type="button" className="mt-3 text-sm font-bold text-[var(--ink-2)] underline" onClick={() => setShowJa(!showJa)}>{showJa ? "にほんごを かくす" : "にほんごの いみも みる"}</button>}
-        <NextBtn label="しつもんへ ▶" onClick={() => setPhase("questions")} />
+        <NextBtn label="しつもんへ ▶" onClick={() => { quiet(); setPhase("questions"); }} />
       </div>
     );
   }
@@ -375,13 +409,14 @@ export function PassageReading({ mode, lines, questions, onDone, initial }: {
     const ok = id === q.answer;
     if (ok) setCorrect(correct + 1);
     setFlash({ ok, explain: q.explanationJa });
-    setTimeout(() => { setFlash(null); setQi(qi + 1); }, ok ? 900 : wrongReadMs(q.explanationJa));
+    goOn.current = () => { goOn.current = null; clearTimeout(timer.current); setFlash(null); setQi(qi + 1); };
+    timer.current = setTimeout(() => goOn.current?.(), ok ? 900 : wrongReadMs(q.explanationJa));
   };
   return (
     <div className="card p-5">
       <p className="text-sm font-bold text-[var(--ink-2)]">しつもん {qi + 1} / {questions.length}</p>
       <p className="mt-1 text-lg font-black">{q.promptJa}</p>
-      {q.audioText && <button type="button" className="btn mt-3 bg-[var(--surface)]" onClick={() => void speak(q.audioText!, 0.9)}>🔊 もういちど きく</button>}
+      {q.audioText && <button type="button" className="btn mt-3 bg-[var(--surface)]" onClick={() => sayLine(q.audioText!)}>🔊 もういちど きく</button>}
       <div className="mt-4 grid gap-2">
         {q.choices.map((c) => (
           <button key={c.id} type="button" disabled={!!flash} className={`card min-w-0 px-3 py-3 text-left font-bold [overflow-wrap:anywhere] ${flash && !flash.ok && c.id === q.answer ? "outline outline-4 outline-[var(--ok)]" : ""}`} onClick={() => answer(c.id)}
@@ -389,6 +424,7 @@ export function PassageReading({ mode, lines, questions, onDone, initial }: {
         ))}
       </div>
       {flash && <p className={`mt-3 text-center font-bold ${flash.ok ? "text-[var(--ok)]" : "text-[var(--ng)]"}`}>{flash.ok ? "⭕ せいかい！" : `❌ ${tidyNestedParens(flash.explain)}`}</p>}
+      {flash && !flash.ok && <button type="button" className="btn btn-primary mt-3 w-full" onClick={() => goOn.current?.()}>わかった ▶</button>}
     </div>
   );
 }
@@ -415,7 +451,7 @@ export function QuizRun({ questions, title, onDone, initial, onAnswer }: { quest
   const answeredIndex = useRef(-1);
   const timer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
   const goOn = useRef<(() => void) | null>(null);
-  useEffect(() => () => clearTimeout(timer.current), []);
+  useEffect(() => () => { clearTimeout(timer.current); goOn.current = null; }, []);
 
   const answer = (a: AnswerEvent) => {
     if (flash || answeredIndex.current === i) return;
@@ -434,7 +470,15 @@ export function QuizRun({ questions, title, onDone, initial, onAnswer }: { quest
       if (i + 1 < questions.length) setI(i + 1);
       else onDone(nextLogs, nextLogs.filter((l) => l.correct).length / questions.length);
     };
-    timer.current = setTimeout(() => goOn.current?.(), ok ? 700 : wrongReadMs(q.explanationJa));
+    // 改善ループ 7: せつめいの とちゅうで 画面が かくれたら、もどってから 読む 時間を もういちど
+    const mine = goOn.current;
+    const arm = () => {
+      timer.current = setTimeout(() => {
+        if (!isAway()) mine();
+        else void whenBack().then(() => { if (goOn.current === mine) arm(); });
+      }, ok ? 700 : wrongReadMs(q.explanationJa));
+    };
+    arm();
   };
 
   return (

@@ -8,6 +8,8 @@ import { playItemAudio, speakItem, stopSpeech } from "@/lib/speech/tts";
 import { scorePronunciation, spokenResult, type PronunciationResult } from "@/lib/speech/pronunciation";
 import { isSpeechRecognitionSupported, listenForTarget } from "@/lib/speech/recognition";
 import { matchSpeech } from "@/lib/speech/speechMatch";
+import { isAway, onAway } from "@/lib/device/away";
+import { hasJapanese, KEYBOARD_HINT_JA } from "@/lib/grading/localGrader";
 
 export interface AnswerEvent {
   value: string;
@@ -60,33 +62,56 @@ export function QuestionView({ q, onAnswer, disabled, e2eAnswer, reveal }: { q: 
   /** 時間切れに なった（E2E の ロボットが「おそかった」と わかる ため。data-e2e-timedout） */
   const [timedOut, setTimedOut] = useState(false);
   const elapsed = () => Math.round(performance.now() - shownAt.current);
+  const [kanaHint, setKanaHint] = useState(false);
+  // 改善ループ 7: 電話・ほかの アプリで 画面が かくれた あいだは 時計も 声も とめ、もどったら 声から やりなおす
+  // （まえは はなれて いる あいだに 時間切れの ❌ が つづき、スピードリスニングが かってに おわった）
+  const awayRef = useRef(false);
+  const [away, setAway] = useState(false);
+  const [visit, setVisit] = useState(0);
+  const answered = useRef(!!disabled);
+  answered.current = !!disabled;
+  useEffect(() => {
+    awayRef.current = isAway();
+    setAway(awayRef.current);
+    return onAway((a) => {
+      awayRef.current = a;
+      setAway(a);
+      if (a) stopSpeech();
+      else if (!answered.current) setVisit((v) => v + 1);
+    });
+  }, []);
 
   // 出題時に自動で音声を再生（スピードリスニングは playbackRate 付き）
   // 改善ループ 3: まえの 問題の 声は とめてから（とめないと ブラウザの 読み上げは 順番まちに なり、つぎの 問題に かさなる）
   useEffect(() => {
-    let alive = true;
-    shownAt.current = performance.now();
     setText("");
+    setKanaHint(false);
     setTimedOut(false);
     setArmed(false);
     const arm = setTimeout(() => setArmed(true), DOUBLE_TAP_MS);
+    return () => clearTimeout(arm);
+  }, [q]);
+  useEffect(() => {
+    let alive = true;
+    shownAt.current = performance.now();
     stopSpeech();
-    const heardAll = () => { if (alive) { shownAt.current = performance.now(); setHeard(true); } };
+    const heardAll = () => { if (alive && !awayRef.current) { shownAt.current = performance.now(); setHeard(true); } };
     const audio = !!q.audioText && q.type !== "speak";
     setHeard(!audio);
     // 声の おわりが わからない 端末でも タイマーは はじまる
     const cap = audio ? setTimeout(heardAll, MAX_LISTEN_MS) : undefined;
-    if (audio) void playItemAudio(q.audioKey, q.audioText!, q.playbackRate ?? 1).then(heardAll);
-    return () => { alive = false; clearTimeout(arm); clearTimeout(cap); stopSpeech(); };
-  }, [q]);
+    if (audio && !isAway()) void playItemAudio(q.audioKey, q.audioText!, q.playbackRate ?? 1).then(heardAll);
+    return () => { alive = false; clearTimeout(cap); stopSpeech(); };
+  }, [q, visit]);
 
   // 反射クイズのタイマー（時間切れ＝不正解）
   // 改善ループ 3: 声を きき おわってから はじめる（まえは 出た しゅんかんから。声が 1.5秒 あると こたえる 時間は 2秒 ほどだった）
   useEffect(() => {
-    if (!q.timeLimitMs || disabled || !heard) return;
+    if (!q.timeLimitMs || disabled || !heard || away) return;
     setLeft(q.timeLimitMs);
     const t0 = performance.now();
     const id = setInterval(() => {
+      if (awayRef.current) return;
       const rest = q.timeLimitMs! - (performance.now() - t0);
       setLeft(rest);
       if (rest <= 0) {
@@ -96,7 +121,7 @@ export function QuestionView({ q, onAnswer, disabled, e2eAnswer, reveal }: { q: 
       }
     }, 100);
     return () => clearInterval(id);
-  }, [q, disabled, heard, onAnswer]);
+  }, [q, disabled, heard, away, onAnswer]);
 
   // E2E=1 の ビルドだけ（src/lib/e2e.ts）。ふつうの ビルドでは "0" === "1" に なって 属性ごと 消える
   const robot = process.env.E2E === "1" && e2eAnswer !== undefined ? { "data-e2e-answer": e2eAnswer, "data-e2e-type": q.type, "data-e2e-timedout": timedOut ? "1" : "0" } : undefined;
@@ -140,10 +165,16 @@ export function QuestionView({ q, onAnswer, disabled, e2eAnswer, reveal }: { q: 
       )}
 
       {q.type === "spell" && (
-        <form className="mt-4 flex flex-col gap-3" onSubmit={(e) => { e.preventDefault(); onAnswer({ value: text, responseMs: elapsed() }); }}>
+        <form className="mt-4 flex flex-col gap-3" onSubmit={(e) => {
+          e.preventDefault();
+          // 改善ループ 7: キーボードが 日本語の まま「こたえる」→ まちがいに せず、かえかたを しらせる
+          if (hasJapanese(text)) { setKanaHint(true); return; }
+          onAnswer({ value: text, responseMs: elapsed() });
+        }}>
           {/* 英語4線風の入力欄 */}
-          <input value={text} onChange={(e) => setText(e.target.value)} disabled={disabled} autoCapitalize="off" autoCorrect="off" spellCheck={false}
+          <input value={text} onChange={(e) => { setText(e.target.value); if (kanaHint && !hasJapanese(e.target.value)) setKanaHint(false); }} disabled={disabled} autoCapitalize="off" autoCorrect="off" autoComplete="off" spellCheck={false} lang="en"
             className="rounded-xl border-y-4 border-double border-[var(--ink-2)]/40 bg-[var(--bg)] px-4 py-3 text-center text-3xl tracking-wider" aria-label="えいごで かいてね" />
+          {kanaHint && <p className="text-center text-sm font-bold text-[var(--ng)]" role="alert">⌨️ {KEYBOARD_HINT_JA}</p>}
           <button className="btn btn-primary" disabled={disabled || !text.trim()}>こたえる</button>
         </form>
       )}

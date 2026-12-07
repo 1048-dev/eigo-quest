@@ -24,9 +24,16 @@ export function normalizeInput(s: string): string {
     .normalize("NFKC") // 全角英数 → 半角
     .replace(/[‘’`´]/g, "'")
     .replace(/[“”]/g, '"')
+    // 改善ループ 7: 日本語キーボードの「。」「、」（まえは「つづりが ちがう」に なり、5・6年の ボスで 正しい 文が まちがいに なった）
+    .replace(/。/g, ". ")
+    .replace(/、/g, ", ")
     .replace(/\s+/g, " ")
     .trim();
 }
+
+/** ひらがな・カタカナ・漢字が まじって いる（キーボードが 日本語の まま） */
+export const hasJapanese = (s: string): boolean => /[\u3041-\u30ff\u3400-\u9fff]/.test(s.normalize("NFKC"));
+export const KEYBOARD_HINT_JA = "にほんごの もじが はいって いるよ。キーボードを えいごに かえて かいてね。";
 
 const stripPunct = (s: string) => s.replace(/[.,!?"]/g, "").replace(/\s+/g, " ").trim();
 const lettersOnly = (s: string) => s.toLowerCase().replace(/[^a-z]/g, "");
@@ -73,6 +80,7 @@ export function gradeLocally(expectedRaw: string, answerRaw: string, strictness:
   const done = (verdict: Verdict, feedbackJa: string, issues: string[] = []): GradeResult => ({ verdict, feedbackJa, certain: true, issues, gradedBy: "rule" });
 
   if (!answer) return done("WRONG", "まだ何も書いていないよ。ゆっくりでいいから書いてみよう！");
+  if (hasJapanese(answer) && !hasJapanese(expected)) return done("RETRY", KEYBOARD_HINT_JA, ["japanese_input"]);
   if (answer === expected) return done("PASS", "パーフェクト！つづりも大文字も完ぺき！");
 
   // 1) 大文字・小文字だけの差

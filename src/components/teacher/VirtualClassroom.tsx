@@ -71,7 +71,7 @@ function ListenPanel({ seg, state, speak, compact }: { seg: TimelineSegment; sta
     <div className={box} data-testid="teacher-listen">
       {state.paused
         ? <p className="font-chalk text-center text-lg font-black text-[#ffe066]">⏸ ていし ちゅう（▶ で つづき）</p>
-        : <SpeakCheck key={seg.index} target={seg.speakTarget} autoStart tone="dark" muted={state.muted} model={() => speak.model(seg.speakTarget!)} onFinish={(r) => speak.finish(seg, r)} />}
+        : <SpeakCheck key={seg.index} target={seg.speakTarget} autoStart tone="dark" muted={state.muted} hear={speak.hear} model={() => speak.model(seg.speakTarget!)} onFinish={(r) => speak.finish(seg, r)} />}
     </div>
   );
 }
@@ -79,6 +79,8 @@ function ListenPanel({ seg, state, speak, compact }: { seg: TimelineSegment; sta
 interface SpeakApi {
   model: (text: string) => Promise<void>;
   finish: (seg: TimelineSegment, r: SpeakState) => void;
+  /** いう ばんに 黒板の ことばを タップした */
+  hear?: { n: number; play: () => Promise<void> };
 }
 
 function Board({ seg, state, onStart, total, mic, onSay, speak }: { seg?: TimelineSegment; state: PlayerState; onStart: () => void; total: number; mic: MicApi; onSay: SayFn; speak: SpeakApi }) {
@@ -295,7 +297,9 @@ export function VirtualClassroom({ lesson, partner, teacherName, onDone, items, 
   const { state, controls, getViseme } = useTeacherPlayer(timeline, initial);
   // run15 B: 「いってみよう」の 結果（1 項目 1 つ。さいしょの 結果を のこす）
   const speakLogs = useRef(new Map<string, AnswerLog>());
+  const [hear, setHear] = useState<SpeakApi["hear"]>(undefined);
   const speak: SpeakApi = {
+    hear,
     model: (text) => (state.muted ? Promise.resolve() : speakItem(text, state.rate)),
     finish: (s, r) => {
       const en = s.focus?.en ?? (s.slide.items.length === 1 ? s.slide.items[0] : s.speakTarget ?? "");
@@ -320,6 +324,8 @@ export function VirtualClassroom({ lesson, partner, teacherName, onDone, items, 
       setTimeout(() => void speakItem(text, rate), 160);
       return;
     }
+    // 改善ループ 7: いう ばんの ときは マイクを とめてから（まえは マイクが アプリの 声を きいて「いえた」に なった）
+    if (state.phase === "listening" && !state.paused) { setHear((h) => ({ n: (h?.n ?? 0) + 1, play: () => speakItem(text, rate) })); return; }
     void speakItem(text, rate);
   };
 

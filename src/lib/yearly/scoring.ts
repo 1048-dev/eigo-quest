@@ -179,7 +179,7 @@ export function writingMax(task: WritingTask): number {
 
 /** 文に わける（. ! ? で 区切る。さいごの 記号なしの 文も 1 文） */
 export function sentencesOf(text: string): string[] {
-  return (text.normalize("NFKC").match(/[^.!?]+[.!?]*/g) ?? []).map((s) => s.trim()).filter((s) => englishWords(s).length > 0);
+  return (text.normalize("NFKC").replace(/。/g, ". ").match(/[^.!?]+[.!?]*/g) ?? []).map((s) => s.trim()).filter((s) => englishWords(s).length > 0);
 }
 
 /** 書きかた: 文の はじめが 大文字・おわりに 記号・I が 大文字 の 割合 */

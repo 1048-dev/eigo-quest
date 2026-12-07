@@ -2,8 +2,8 @@
 /**
  * おはなしの あとの 3問クイズ。1問ずつ、えらぶと すぐ ⭕ / ❌ と 正解を 見せる。しつもんは 🔊 で 読み上げ できる。
  */
-import { useState } from "react";
-import { speak } from "@/lib/speech/tts";
+import { useEffect, useState } from "react";
+import { speak, stopSpeech } from "@/lib/speech/tts";
 import type { StoryQuestion } from "@/lib/library/types";
 
 /** initial: はじめの 状態（npm run check:render が とちゅうの 画面を サーバーで 描くため。ふだんは わたさない） */
@@ -12,6 +12,9 @@ export function StoryQuiz({ questions, onDone, initial }: { questions: StoryQues
   const [answers, setAnswers] = useState<number[]>(initial?.answers ?? []);
   const picked = answers[idx];
   const q = questions[idx];
+  // 改善ループ 7: まえの 声を とめてから（なんども おすと 順番まちに なり、つぎの しつもんで まえの しつもんが ながれて いた）
+  const say = (en: string) => { stopSpeech(); void speak(en); };
+  useEffect(() => () => stopSpeech(), [idx]);
   if (!q) return null;
   const answered = picked !== undefined;
 
@@ -20,7 +23,7 @@ export function StoryQuiz({ questions, onDone, initial }: { questions: StoryQues
     const next = [...answers];
     next[idx] = i;
     setAnswers(next);
-    void speak(q.choices[i]);
+    say(q.choices[i]);
   };
 
   const next = () => {
@@ -31,7 +34,7 @@ export function StoryQuiz({ questions, onDone, initial }: { questions: StoryQues
   return (
     <div className="card p-5">
       <p className="text-sm font-bold text-[var(--ink-2)]">クイズ {idx + 1} / {questions.length}</p>
-      <button className="mt-2 block w-full rounded-xl bg-[var(--surface)] p-3 text-left" onClick={() => void speak(q.q)} aria-label={`${q.q}（もういちど きく）`}>
+      <button className="mt-2 block w-full rounded-xl bg-[var(--surface)] p-3 text-left" onClick={() => say(q.q)} aria-label={`${q.q}（もういちど きく）`}>
         <span lang="en" className="block text-xl font-black">{q.q} <span aria-hidden className="text-base">🔊</span></span>
         <span className="block text-sm text-[var(--ink-2)]">{q.qJa}</span>
       </button>

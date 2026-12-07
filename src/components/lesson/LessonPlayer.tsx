@@ -29,6 +29,7 @@ import { LessonCompleteResponseSchema, type LessonCompleteResponse, type LessonR
 import { useKanaMode } from "@/lib/kana/KanaMode";
 import { KANA_MAX_LESSON, teacherNameKana } from "@/lib/kana";
 import { EmmaSays, FindPictures, hintKeyFor, MysteryCards, QuizShowRun, StepHint } from "@/components/lesson/LessonGames";
+import { useKeepAwake } from "@/lib/device/away";
 import { VARIETY_LAST_LESSON } from "@/lib/curriculum/variety";
 import { loadStickers, toSticker, type Sticker } from "@/lib/game/stickers";
 
@@ -78,6 +79,7 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
   const resumeId = { ref: data.learnerRef ?? "local", lessonNo: lesson.lessonNo, kinds: steps.map((x) => x.kind) };
   const [resume, setResume] = useState<LessonResume | null>(() => (initial ? null : loadLessonResume(resumeId)));
   const finishedOk = !!result?.ok;
+  useKeepAwake(!result && !resume);
   useEffect(() => {
     if (finishedOk) clearLessonResume(resumeId.ref);
     else if (!resume && step > 0 && step < resumeId.kinds.length) saveLessonResume({ ...resumeId, kinds: resumeId.kinds.join(), step, logs, quizScore, speedBest });

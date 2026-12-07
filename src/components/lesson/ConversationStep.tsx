@@ -23,6 +23,7 @@ import { MAX_SPEAK_TRIES } from "@/lib/speech/speakCheck";
 import { StandingFigure } from "@/components/characters/StandingArt";
 import { COIN_RULES } from "@/lib/domain/config";
 import { KANA_MAX_LESSON } from "@/lib/kana";
+import { useKeepAwake } from "@/lib/device/away";
 
 export interface Bubble extends ConversationTurn { ja?: string }
 
@@ -103,7 +104,24 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
   useEffect(() => { endRef.current?.scrollIntoView?.({ behavior: "smooth", block: "nearest" }); }, [bubbles.length]);
   useEffect(() => { alive.current = true; return () => { alive.current = false; listenRef.current?.stop(); stopSpeech(); }; }, []);
 
+  useKeepAwake(started && !done);
+
+  /**
+   * 改善ループ 7: いまの 🎤 の ばん。ことばを タップしたら かわる。
+   * まえは きいて いる とちゅうで タップすると、タップと マイクの りょうほうを おくり、ふるい 候補で また ききはじめて あいての 声も とめた
+   */
+  const micTurn = useRef(0);
+  const stopMic = () => {
+    micTurn.current++;
+    stopSpeech();
+    listenRef.current?.stop();
+    listenRef.current = null;
+    setListening(false);
+    setInterim("");
+  };
+
   const say = async (en: string) => {
+    stopSpeech();
     setTalking(true);
     await speak(en);
     setTalking(false);
@@ -158,8 +176,10 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
   const mic = async (tryNo = 1) => {
     if (busy || done) return;
     if (tryNo === 1 && listening) return;
+    const turn = ++micTurn.current;
     stopSpeech();
     setListening(true);
+    setMicIssue(null);
     setHeardNothing(false);
     setInterim("");
     const opts = suggestions;
@@ -175,13 +195,14 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
     }, { timeoutMs: 8000, onInterim: setInterim });
     listenRef.current = l;
     const o = await l.result;
+    if (!alive.current || micTurn.current !== turn) return;
     listenRef.current = null;
-    if (!alive.current) return;
     setListening(false);
     setInterim("");
     if (o.kind === "heard" && o.transcript) { setMicTries(0); void send(o.transcript); return; }
     if (o.kind === "denied" || o.kind === "unavailable") {
-      setMicOk(false);
+      // 電波の せいなら 🎤 は のこす（もどったら また つかえる）
+      if (o.kind === "denied" || o.reason !== "network") setMicOk(false);
       setMicIssue(o.kind);
       return;
     }
@@ -192,7 +213,7 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
       setTalking(true);
       // run20: 「I like 〇〇.」の 〇〇 は 読まない
       await speak(opts[0].replace(NAME_SLOT, "").replace(/\s+([.!?,])/g, "$1"));
-      if (!alive.current) return;
+      if (!alive.current || micTurn.current !== turn) return;
       setTalking(false);
       void mic(tryNo + 1);
     }
@@ -231,7 +252,7 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
           {bubbles.map((b, i) => (
             <li key={i} className={b.role === "ai" ? "self-start max-w-[90%]" : "self-end max-w-[90%]"}>
               {b.role === "ai" ? (
-                <button className="rounded-2xl rounded-tl-sm border-2 border-[#7a4e0c]/50 bg-white p-2 text-left text-[#2a1a03]" onClick={() => void say(b.text)} aria-label={`${name}: ${b.text}（もういちど きく）`}>
+                <button className="rounded-2xl rounded-tl-sm border-2 border-[#7a4e0c]/50 bg-white p-2 text-left text-[#2a1a03]" onClick={() => { stopMic(); void say(b.text); }} aria-label={`${name}: ${b.text}（もういちど きく）`}>
                   <span className="block text-lg font-black">{b.text} <span aria-hidden className="text-sm">🔊</span></span>
                   {b.ja && <span className="block text-xs text-[#6b5a3a]">{b.ja}</span>}
                 </button>
@@ -282,7 +303,7 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
               )}
               <div className="mt-1 flex flex-wrap gap-2">
                 {suggestions.map((s, i) => (
-                  <button key={s} className="btn flex-col bg-[var(--surface)] px-3 py-1 text-base" onClick={() => void send(s)} disabled={busy}>
+                  <button key={s} className="btn flex-col bg-[var(--surface)] px-3 py-1 text-base" onClick={() => { stopMic(); void send(s); }} disabled={busy}>
                     <span>{s}</span>
                     {suggestionsJa[i] && <span className="block text-xs font-normal text-[var(--ink-2)]">{suggestionsJa[i]}</span>}
                   </button>
@@ -290,7 +311,7 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
               </div>
             </div>
           )}
-          {!(noTyping && suggestions.length > 0) && <form className="flex gap-2" onSubmit={(e) => { e.preventDefault(); void send(text); }}>
+          {!(noTyping && suggestions.length > 0) && <form className="flex gap-2" onSubmit={(e) => { e.preventDefault(); stopMic(); void send(text); }}>
             <input
               className="min-w-0 flex-1 rounded-lg border-2 border-[#7a4e0c]/50 bg-white px-3 py-2 text-lg text-[#2a1a03] placeholder:text-[#8a7a5a]"
               value={text} onChange={(e) => setText(e.target.value.slice(0, 200))}
