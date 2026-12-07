@@ -6,7 +6,9 @@
  *    SITE_ACCESS_PASSWORD が 空なら 何も かわらない。
  */
 import { NextResponse, type NextRequest } from "next/server";
+import { ACCOUNT_MARK_COOKIE, isChildPage } from "@/lib/auth/accountMark";
 import { isSameOrigin } from "@/lib/auth/origin";
+import { cookieSecure } from "@/lib/cookieSecure";
 import { canonicalRedirect } from "@/lib/canonicalHost";
 import { GATE_COOKIE, GATE_PAGE_HEADERS, gatePageHtml, isGateExempt, siteAccessPassword, verifyGateCookie } from "@/lib/siteGate";
 
@@ -34,7 +36,29 @@ export async function middleware(req: NextRequest) {
     }
     return new NextResponse(gatePageHtml(`${pathname}${search}`), { status: 401, headers: GATE_PAGE_HEADERS });
   }
-  return NextResponse.next();
+  return childPage(req) ?? NextResponse.next();
+}
+
+/**
+ * 改善ループ 5: ログインして いない 端末で 子どもの 画面を ひらいた。
+ *  - ログインした ことが ある（eq_account）→ ログインが きれた。おためしを はじめずに /who で ログインを おねがいする
+ *  - はじめての 端末 → おためしの cookie を ここで 1つ 入れる。まえは 画面の いくつもの API が cookie なしで 同時に とどき、
+ *    それぞれが おためし学習者を つくった（DB の 行は これまでどおり API が つくる・おなじ cookie なら 1人）
+ */
+function childPage(req: NextRequest): NextResponse | null {
+  if (req.method !== "GET" || !isChildPage(req.nextUrl.pathname) || req.cookies.get("eq_session")?.value) return null;
+  if (req.cookies.get(ACCOUNT_MARK_COOKIE)?.value) {
+    const to = req.nextUrl.clone();
+    to.pathname = "/who";
+    to.search = "";
+    return NextResponse.redirect(to, 307);
+  }
+  if (req.cookies.get("eq_trial_learner")?.value) return null;
+  const bytes = crypto.getRandomValues(new Uint8Array(32));
+  const token = btoa(String.fromCharCode(...bytes)).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+  const res = NextResponse.next();
+  res.cookies.set("eq_trial_learner", token, { httpOnly: true, secure: cookieSecure(), sameSite: "lax", path: "/", maxAge: 60 * 60 * 24 * 400 });
+  return res;
 }
 
 // 合い言葉が 入って いるときは 画面・JS・画像も 守るので すべての パスで 動かす

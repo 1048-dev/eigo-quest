@@ -7,6 +7,7 @@
  */
 import { createHash } from "node:crypto";
 import { prisma } from "@/lib/db";
+import { currentStreak } from "@/lib/domain/coins";
 import { localDate } from "@/lib/domain/dates";
 import { STEP_KINDS, type StepKind } from "@/lib/services/stepReachService";
 
@@ -208,7 +209,7 @@ export function buildAdminStats(raw: AdminRaw, now = new Date()): AdminStats {
         completedLessons: lessonsDone.length,
         furthestLesson: lessonsDone.length ? Math.max(...lessonsDone) : 0,
         lastActive: c.lastActiveAt ? localDate(c.lastActiveAt) : c.lastStudyDate,
-        streakDays: c.streakDays,
+        streakDays: currentStreak(c, localDate(now)),
         stoppedAt: stop ? { lessonNo: stop.lessonNo, kind: stop.kind, labelJa: STEP_LABEL_JA[stop.kind] } : null,
         speaking: speakingStats(speakingBy.get(c.id) ?? []),
       };

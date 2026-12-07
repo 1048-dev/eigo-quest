@@ -2,6 +2,7 @@ import { z } from "zod";
 import { resolveLearner } from "@/lib/auth";
 import { learnerMismatch } from "@/lib/auth/learnerRef";
 import { checkDailyLessonLimit } from "@/lib/services/dailyLimit";
+import { mergeRewards, publicReward } from "@/lib/domain/coins";
 import { submitTest } from "@/lib/services/progressService";
 import { jsonError, jsonOk, readJsonBody, withOffline } from "@/lib/api/server";
 import { offlineTestSubmit } from "@/lib/offline/tests";
@@ -31,7 +32,7 @@ export const POST = withOffline<{ params: Promise<{ assessmentId: string }> }>("
   return jsonOk({
     ok: true, reasonJa: "", dayDone, score: r.score, passed: r.passed, passRate: r.passRate,
     feedback: r.feedback.map((f) => ({ questionId: f.questionId, correct: f.correct, verdict: f.verdict, feedbackJa: f.feedbackJa, explanationJa: f.explanationJa, correctAnswer: f.correctAnswer })),
-    reward: { total: r.reward.total, rareGachaTickets: r.reward.rareGachaTickets, coins: r.reward.coins.map((c) => ({ amount: c.amount, labelJa: c.labelJa, labelKana: c.labelKana })) },
+    reward: publicReward(mergeRewards(r.reward, r.streakReward)),
     unlocksLesson: r.unlocksLesson,
     trial: learner.kind !== "child",
   } satisfies TestSubmitResponse);

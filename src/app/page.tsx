@@ -1,5 +1,6 @@
 import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
+import { ACCOUNT_MARK_COOKIE } from "@/lib/auth/accountMark";
 import { SESSION_COOKIE } from "@/lib/auth/cookies";
 
 /**
@@ -10,7 +11,8 @@ import { SESSION_COOKIE } from "@/lib/auth/cookies";
  */
 export default async function Home() {
   const jar = await cookies();
-  if (jar.get(SESSION_COOKIE)?.value) redirect("/who");
+  // 改善ループ 5: ログインが きれた 端末（しるしだけ ある）も /who で ログインを おねがいする
+  if (jar.get(SESSION_COOKIE)?.value || jar.get(ACCOUNT_MARK_COOKIE)?.value) redirect("/who");
   if (jar.get("eq_trial")?.value) redirect("/map");
   redirect("/welcome");
 }

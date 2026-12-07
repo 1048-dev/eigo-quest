@@ -16,6 +16,7 @@ import { DEFAULT_USER, MapResponseSchema, TreasureAlertResponseSchema, type MapR
 import { companionLine, OFFLINE_LINE } from "@/lib/game/companion";
 import { COIN_RULES } from "@/lib/domain/config";
 import { useK, useKanaMode, type KFn } from "@/lib/kana/KanaMode";
+import { useOnReturn } from "@/components/common/useOnReturn";
 import { FirstTimeGuide } from "@/components/common/FirstTimeGuide";
 
 type NodeType = MapResponse["nodes"][number]["type"];
@@ -43,6 +44,8 @@ export default function MapPage() {
   const [alert, setAlert] = useState<TreasureAlertResponse | null>(null);
   const k = useK();
   const kana = useKanaMode();
+  const [visit, setVisit] = useState(0);
+  useOnReturn(() => setVisit((v) => v + 1));
 
   useEffect(() => {
     let alive = true;
@@ -52,6 +55,8 @@ export default function MapPage() {
       if (!alive) return;
       // サーバーに届かない・中身が空 → 内蔵データ（Lesson 1 から遊べるマップ）に切り替える
       const usable = r.ok && (r.data.nodes ?? []).length > 0;
+      // もどって きた ときの 読みなおしが とどかない → いまの マップの まま
+      if (visit > 0 && (!usable || r.data.offline)) return;
       // サーバーが「おためしモード」の マップを返したときも、この ブラウザで クリアした分を のせて 作りなおす
       const needLocal = !(usable && !r.data.offline) && (usable || isUnreachable(r) || (r.data.nodes ?? []).length === 0);
       let d: MapResponse = r.data;
@@ -61,7 +66,8 @@ export default function MapPage() {
         if (offlineMap) d = offlineMap(new Date(), readLocalProgress());
         else if (!usable) { setLoadFailed(true); return; }
       }
-      setData(d);
+      // かわって いなければ そのまま（場所が うごかない ように）
+      setData((prev) => (visit > 0 && JSON.stringify(prev) === JSON.stringify(d) ? prev : d));
       setOffline(!!d.offline);
     });
     // ログイン（マップ表示）時にお宝復習アラートを判定
@@ -69,7 +75,7 @@ export default function MapPage() {
       if (alive && r.ok && r.data.show && r.data.alert) setAlert(r.data);
     });
     return () => { alive = false; };
-  }, []);
+  }, [visit]);
 
   if (!data && loadFailed) {
     return (
@@ -86,6 +92,8 @@ export default function MapPage() {
   const cur = data.current ?? null;
   const lessonsCleared = nodes.filter((n) => n.type === "LESSON" && n.status === "CLEARED").length;
   const totalLessons = nodes.filter((n) => n.type === "LESSON").length;
+  // さいごの ボスまで ぜんぶ おえた（のこるのは ふくしゅうクエストだけ）
+  const allClear = nodes.length > 0 && nodes.every((n) => n.type === "CHECK" || n.status === "CLEARED");
   // いちばん新しく クリアした レッスン（きょうのまとめ用）
   const latestCleared = nodes.reduce((m, n) => (n.type === "LESSON" && n.status === "CLEARED" ? Math.max(m, n.lessonNo) : m), 0);
   const line = offline ? OFFLINE_LINE : companionLine({
@@ -120,6 +128,19 @@ export default function MapPage() {
             <p className="mt-1 text-sm text-[var(--ink-2)]">いままでの きろくは ちゃんと のこって いるよ。おうちの ひとに 「おうちの かたの ページ」を みてもらってね。</p>
           </div>
         </div>
+      )}
+
+      {/* 改善ループ 5: ぜんぶ おえた 子。まえは「きょうの クエスト」が きえるだけで、つぎに なにを するか わからなかった */}
+      {allClear && !data.planLocked && (
+        <section className="card rpg-rivets p-4 text-center" data-testid="all-clear">
+          <p className="font-title text-2xl text-[var(--coin)]">🎉 ぜんぶ クリア！ 🎉</p>
+          <p className="mt-1 font-bold">{totalLessons}この レッスンと さいごの ボスまで やりとげたよ。ほんとうに すごい！</p>
+          <p className="mt-1 text-sm text-[var(--ink-2)]">これからは アリーナと としょかんで、えいごを わすれない ように しよう。</p>
+          <div className="lt-col mt-3 flex gap-3">
+            <Link href="/arena" className="btn btn-coin flex-1 px-2">⚔️ アリーナ</Link>
+            <Link href="/library" className="btn btn-primary flex-1 px-2">📚 としょかん</Link>
+          </div>
+        </section>
       )}
 
       {cur && !data.planLocked && (

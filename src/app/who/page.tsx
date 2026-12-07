@@ -14,6 +14,7 @@ import { StandingFigure } from "@/components/characters/StandingArt";
 import { AUTH_LIMITS, ChildResponseSchema, type AuthMeResponse, type Child } from "@/lib/api/contracts";
 import { shouldOfferCarryOver, type ServerTrialStatus } from "@/lib/offline/trialLog";
 import { avatarFor, fetchMe, fetchTrialStatus, gradeLabel, notifyAccountChanged, startTrial, sendJson } from "@/lib/auth/client";
+import { hasAccountMark } from "@/lib/auth/accountMark";
 import { useK } from "@/lib/kana/KanaMode";
 
 export default function WhoPage() {
@@ -67,6 +68,21 @@ export default function WhoPage() {
   if (!me) return <p className="rpg-title p-8 text-center text-xl">よみこみちゅう…</p>;
 
   // ログインしていない（cookie 切れ・DB 停止）
+  if (!me.loggedIn && !offline && hasAccountMark()) {
+    // 改善ループ 5: 30日 ひらかなかった など。きろくが なくなったと 思わせない・おためしを 大きな ボタンに しない
+    return (
+      <div className="space-y-4 pt-6">
+        <section className="card rpg-rivets p-5 text-center" data-testid="login-expired">
+          <div className="flex justify-center" aria-hidden><StandingFigure id="birimo" mood="happy" height={110} /></div>
+          <h1 className="rpg-title mt-2 text-xl">おかえり！ ログインが きれたよ</h1>
+          <p className="mt-2 font-bold">いままでの きろくは ちゃんと のこって いるよ。</p>
+          <p className="mt-1 text-sm text-[var(--ink-2)]">おうちの ひとに ログインして もらうと、つづきから あそべるよ。</p>
+          <Link href="/login" className="btn btn-coin mt-4 block w-full">{k("おうちの方：ログイン", "おうちの かた：ログイン")}</Link>
+          <button type="button" onClick={trial} className="mt-4 text-sm font-bold text-[var(--ink-2)] underline underline-offset-4">ログイン しないで、おためしで あそぶ（きろくは べつに なるよ）</button>
+        </section>
+      </div>
+    );
+  }
   if (!me.loggedIn) {
     return (
       <div className="space-y-4 pt-6">

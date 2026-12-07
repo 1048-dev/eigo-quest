@@ -11,6 +11,7 @@ import { levelOfLesson, monthPackOfLesson, schoolGradeCompleted, stageDef, stage
 import { monthLabelJa, monthOf, nextLessonNo, previousMonth } from "@/lib/report/monthlyReport";
 import { buildWeeklyDigest, shiftDay, WEEK_DAYS } from "@/lib/report/weeklyDigest";
 import { workbookFor } from "@/lib/report/workbooks";
+import { currentStreak } from "@/lib/domain/coins";
 import { localDate } from "@/lib/domain/dates";
 import { SKILL_LABELS_JA } from "@/lib/domain/mastery";
 import { SKILLS } from "@/lib/domain/types";
@@ -288,7 +289,7 @@ export async function getParentOverview(parentId: string, now = new Date()): Pro
       lessonsDone,
       totalLessons: TOTAL_LESSONS,
       lessonsToday,
-      streakDays: c.streakDays,
+      streakDays: currentStreak(c, today),
       longestStreak: c.longestStreak,
       coins: c.coins,
       masteryOverall: result.overall,

@@ -1,5 +1,7 @@
 import { currentUserId } from "@/lib/auth";
 import { prisma } from "@/lib/db";
+import { currentStreak } from "@/lib/domain/coins";
+import { localDate } from "@/lib/domain/dates";
 import { TOTAL_LESSONS } from "@/lib/curriculum";
 import { getDashboard } from "@/lib/services/progressService";
 import { jsonOk, withOffline } from "@/lib/api/server";
@@ -11,10 +13,10 @@ export const GET = withOffline("dashboard", async () => {
   const userId = await currentUserId();
   const [d, user] = await Promise.all([
     getDashboard(userId),
-    prisma.user.findUnique({ where: { id: userId }, select: { nickname: true, coins: true, streakDays: true } }),
+    prisma.user.findUnique({ where: { id: userId }, select: { nickname: true, coins: true, streakDays: true, lastStudyDate: true } }),
   ]);
   return jsonOk({
-    user,
+    user: user && { nickname: user.nickname, coins: user.coins, streakDays: currentStreak(user, localDate(new Date())) },
     scores: d.scores,
     overall: d.overall,
     coverage: d.coverage,

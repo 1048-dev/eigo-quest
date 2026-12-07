@@ -5,6 +5,7 @@
 import { cookies } from "next/headers";
 import { SESSION_TTL_MS } from "./session";
 import { cookieSecure } from "@/lib/cookieSecure";
+import { ACCOUNT_MARK_COOKIE, ACCOUNT_MARK_MAX_AGE } from "./accountMark";
 
 export const SESSION_COOKIE = "eq_session";
 
@@ -29,15 +30,21 @@ export async function readSessionToken(): Promise<string | undefined> {
 /** ルートハンドラ・Server Action の中でだけ書ける。Server Component の描画中は書けないので黙って無視する */
 export async function writeSessionToken(token: string, expiresAt: Date): Promise<void> {
   try {
-    (await cookies()).set(SESSION_COOKIE, token, sessionCookieOptions(expiresAt));
+    const jar = await cookies();
+    jar.set(SESSION_COOKIE, token, sessionCookieOptions(expiresAt));
+    // 画面（JS）からも 見る・けす ので httpOnly に しない（ひみつは 入って いない）
+    jar.set(ACCOUNT_MARK_COOKIE, "1", { path: "/", sameSite: "lax", secure: cookieSecure(), maxAge: ACCOUNT_MARK_MAX_AGE });
   } catch {
     /* 描画中は書けない */
   }
 }
 
-export async function clearSessionToken(): Promise<void> {
+/** keepAccount: ログインが きれただけ（ログアウト・退会では ない）→「ログインした ことが ある」しるしは のこす */
+export async function clearSessionToken(opts: { keepAccount?: boolean } = {}): Promise<void> {
   try {
-    (await cookies()).set(SESSION_COOKIE, "", { ...sessionCookieOptions(new Date(0)), maxAge: 0 });
+    const jar = await cookies();
+    jar.set(SESSION_COOKIE, "", { ...sessionCookieOptions(new Date(0)), maxAge: 0 });
+    if (!opts.keepAccount) jar.set(ACCOUNT_MARK_COOKIE, "", { path: "/", maxAge: 0 });
   } catch {
     /* 描画中は書けない */
   }

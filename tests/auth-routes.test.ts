@@ -4,6 +4,7 @@
  */
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import { CookieJar, FakeDb } from "./helpers/fakePrisma";
+import { localDate } from "@/lib/domain/dates";
 
 const db = new FakeDb();
 const jar = new CookieJar();
@@ -347,7 +348,8 @@ describe("GET /api/parent/overview", () => {
   it("子どもごとの数字", async () => {
     await registerAs(A);
     const c1 = await addChild("タロウ", 4);
-    Object.assign(db.table("user").find((u) => u.id === c1)!, { coins: 120, streakDays: 3, longestStreak: 5, lastStudyDate: "2026-11-24" });
+    const today = localDate(new Date());
+    Object.assign(db.table("user").find((u) => u.id === c1)!, { coins: 120, streakDays: 3, longestStreak: 5, lastStudyDate: today });
     db.table("lessonProgress").push(
       { userId: c1, lessonNo: 1, status: "COMPLETED", completedOn: "2026-11-23" },
       { userId: c1, lessonNo: 2, status: "COMPLETED", completedOn: "2026-11-24" },
@@ -356,11 +358,15 @@ describe("GET /api/parent/overview", () => {
     const r = await call(overview.GET, "GET");
     expect(r.status).toBe(200);
     const row = C.ParentOverviewResponseSchema.parse(r.body).children[0];
-    expect(row).toMatchObject({ id: c1, nickname: "タロウ", schoolGrade: 4, lessonsDone: 2, coins: 120, streakDays: 3, longestStreak: 5, lastStudyDate: "2026-11-24", dailyLessonLimit: 2 });
+    expect(row).toMatchObject({ id: c1, nickname: "タロウ", schoolGrade: 4, lessonsDone: 2, coins: 120, streakDays: 3, longestStreak: 5, lastStudyDate: today, dailyLessonLimit: 2 });
     expect(row.totalLessons).toBeGreaterThan(100);
     expect(row.weakestSkills).toHaveLength(3);
     expect(row.weakestSkills[0].labelJa).not.toBe("");
     expect(row.masteryOverall).toBeGreaterThanOrEqual(0);
+    // 何日も 休んだら れんぞくは 0（いちばん長い 記録は のこる）
+    db.table("user").find((u) => u.id === c1)!.lastStudyDate = "2026-11-24";
+    const later = C.ParentOverviewResponseSchema.parse((await call(overview.GET, "GET")).body).children[0];
+    expect(later).toMatchObject({ streakDays: 0, longestStreak: 5 });
   });
 
   it("まだ学習していない子どもは にがて なし", async () => {

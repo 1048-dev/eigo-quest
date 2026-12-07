@@ -170,12 +170,15 @@ describe("planDeviceTrialMerge（ブラウザ + DB の おためし）", () => {
   });
 
   it("DB だけ・子どもが もう持っている分は たさない", () => {
-    const child = { ...EMPTY_CHILD, completedLessons: new Set([1]), memoryItemIds: new Set([ITEM1]), streakDays: 9, longestStreak: 9 };
+    const child = { ...EMPTY_CHILD, completedLessons: new Set([1]), memoryItemIds: new Set([ITEM1]), streakDays: 9, longestStreak: 9, lastStudyDate: "2026-11-24" };
     const p = planDeviceTrialMerge(child, null, snap(), CATALOG, NOW, TODAY);
     expect(p.lessons.map((l) => l.lessonNo)).toEqual([3]);
     expect(p.memories).toEqual([]);
     expect(p.coins).toBe(900);
     expect(p.streak.streakDays).toBe(9);
+    // とぎれた 9日は もどさない（いちばん長い 記録は のこる）
+    const broken = planDeviceTrialMerge({ ...child, lastStudyDate: "2026-11-10" }, null, snap(), CATALOG, NOW, TODAY);
+    expect(broken.streak).toMatchObject({ streakDays: 4, longestStreak: 9 });
   });
 
   it("isDbTrialEmpty", () => {

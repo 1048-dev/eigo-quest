@@ -51,21 +51,25 @@ export class AuthError extends Error {
   }
 }
 
-/** ログイン中の保護者（cookie → セッション → 保護者）。どんな失敗でも null（例外にしない） */
-export async function currentParent(now = new Date()): Promise<AuthContext | null> {
+/**
+ * ログイン中の保護者（cookie → セッション → 保護者）。null = ログインして いない。DB の エラーは そのまま 投げる。
+ * 改善ループ 5: まえは DB が いっしゅん とまっただけで「ログインして いない」に なり、/api/auth/me が ログインの cookie を けして いた
+ */
+export async function loadParent(now = new Date()): Promise<AuthContext | null> {
   const token = await readSessionToken();
   if (!token) return null;
-  try {
-    const session = await readSession(token, now);
-    if (!session) return null;
-    const parent = await prisma.parent.findUnique({
-      where: { id: session.parentId },
-      select: { id: true, email: true, passwordHash: true, pinHash: true, lineUserId: true, lineDisplayName: true, settings: true },
-    });
-    return parent ? { parent, session, token } : null;
-  } catch {
-    return null;
-  }
+  const session = await readSession(token, now);
+  if (!session) return null;
+  const parent = await prisma.parent.findUnique({
+    where: { id: session.parentId },
+    select: { id: true, email: true, passwordHash: true, pinHash: true, lineUserId: true, lineDisplayName: true, settings: true },
+  });
+  return parent ? { parent, session, token } : null;
+}
+
+/** loadParent と おなじ。ただし どんな失敗でも null（例外にしない） */
+export async function currentParent(now = new Date()): Promise<AuthContext | null> {
+  return loadParent(now).catch(() => null);
 }
 
 export type LearnerKind = "child" | "trial" | "none";
@@ -86,7 +90,7 @@ export async function resolveLearner(opts: { create?: boolean } = {}, now = new 
   try {
     if (!(await isDbUp())) return none;
     if (await readSessionToken()) {
-      const ctx = await currentParent(now);
+      const ctx = await loadParent(now);
       const childId = ctx?.session.selectedChildId;
       if (ctx && childId) {
         const child = await prisma.user.findFirst({ where: { id: childId, parentId: ctx.parent.id }, select: { id: true } });
@@ -114,7 +118,7 @@ export async function currentUserId(now = new Date()): Promise<string> {
 }
 
 export async function requireParent(now = new Date()): Promise<AuthContext> {
-  const ctx = await currentParent(now);
+  const ctx = await loadParent(now);
   if (!ctx) throw new AuthError(401, "NOT_LOGGED_IN", "ログインしてください。");
   return ctx;
 }

@@ -389,6 +389,8 @@ export type ConversationResponse = z.output<typeof ConversationResponseSchema>;
 // ---------------------------------------------------------------------------
 export const LibraryStatusResponseSchema = z.object({
   ...META,
+  /** 改善ループ 5: この 学習者の しるし（端末の よんだ しるし・スタンプを きょうだいで わける） */
+  learnerRef: z.string().optional().catch(undefined),
   /** クリアした いちばん先の レッスン（0 = まだ なし） */
   reachedLesson: num(0),
   rewardedToday: bool(false),

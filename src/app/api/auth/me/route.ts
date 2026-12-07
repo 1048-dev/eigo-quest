@@ -1,4 +1,4 @@
-import { currentParent, rotateCurrentSession } from "@/lib/auth";
+import { loadParent, rotateCurrentSession } from "@/lib/auth";
 import { authOk, withAuthApi } from "@/lib/auth/api";
 import { clearSessionToken, readSessionToken } from "@/lib/auth/cookies";
 import { isPinUnlocked, needsRotation } from "@/lib/auth/session";
@@ -14,10 +14,10 @@ const LOGGED_OUT = { loggedIn: false, parent: null, children: [], selectedChildI
  */
 export const GET = withAuthApi("me", async () => {
   const now = new Date();
-  const ctx = await currentParent(now);
+  const ctx = await loadParent(now);
   if (!ctx) {
     // 期限切れ・消されたセッションの cookie は片づける
-    if (await readSessionToken()) await clearSessionToken();
+    if (await readSessionToken()) await clearSessionToken({ keepAccount: true });
     return authOk({ ...LOGGED_OUT, lineLoginAvailable: isLineLoginConfigured() });
   }
   const session = needsRotation(ctx.session, now) ? (await rotateCurrentSession(ctx, now, { routine: true })) ?? ctx.session : ctx.session;

@@ -85,7 +85,7 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
   const passages = useMemo(() => new Map((test.passages ?? []).map((p) => [p.id, p])), [test]);
   const spec = yearlySpec(test.stage);
 
-  const begin = () => { clearYearlyResume(); setResume(null); setAnswers(emptyAnswers()); setIdx(0); setPhase("listening"); };
+  const begin = () => { clearYearlyResume(ref); setResume(null); setAnswers(emptyAnswers()); setIdx(0); setPhase("listening"); };
 
   const sectionLength = (p: Phase) => p === "listening" ? test.listening.length : p === "reading" ? test.reading.length : p === "speaking" ? test.speaking.prompts.length : 1;
 
@@ -96,9 +96,9 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
     // まえに おくった ぶんが とどいて いて 返事だけ きえた →「もう うけた」に なる。きろくされた けっかを 見せる
     if (!r.ok && opts.again && (r.code === "WAIT" || r.code === "TRIAL_USED")) {
       const s = await loadYearlyState();
-      if (!s.offline && s.history.length > 0) { clearYearlyResume(); setResume(null); setState(s); setPhase("intro"); return; }
+      if (!s.offline && s.history.length > 0) { clearYearlyResume(ref); setResume(null); setState(s); setPhase("intro"); return; }
     }
-    if (r.ok) { clearYearlyResume(); setResume(null); }
+    if (r.ok) { clearYearlyResume(ref); setResume(null); }
     setOutcome(r);
     setPhase("result");
     if (r.ok) setState(await loadYearlyState());
@@ -124,7 +124,7 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
         <h1 className="font-title mt-2 text-2xl text-[var(--gold-dark)]">おかえり！</h1>
         <p className="mt-2 font-bold">ちからだめしは「{SECTION[resume.phase].ja}」まで すすんでいるよ。</p>
         <button className="btn btn-coin mt-4 w-full" data-testid="yearly-resume-go" onClick={() => { setAnswers({ ...emptyAnswers(), ...resume.answers }); setIdx(resume.idx); setPhase(resume.phase); setResume(null); }}>つづきから ▶</button>
-        <button className="btn btn-primary mt-3 w-full" onClick={() => { clearYearlyResume(); setResume(null); }}>はじめから</button>
+        <button className="btn btn-primary mt-3 w-full" onClick={() => { clearYearlyResume(ref); setResume(null); }}>はじめから</button>
         <Link href="/map" className="mt-4 inline-block text-sm font-bold text-[var(--ink-2)] underline underline-offset-4">マップへ もどる</Link>
       </div>
     );

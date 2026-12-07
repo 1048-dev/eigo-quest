@@ -13,6 +13,7 @@
 import { countWordsLearned, getItem, getLesson, TOTAL_LESSONS } from "@/lib/curriculum";
 import { levelOfLesson, monthPackOfLesson, schoolGradeCompleted, stageDef, stageOfLesson, type MonthPack } from "@/lib/curriculum/stages";
 import { CURRICULUM_RULES } from "@/lib/domain/config";
+import { currentStreak } from "@/lib/domain/coins";
 import { localDate } from "@/lib/domain/dates";
 import { SKILL_LABELS_JA, type MasteryResult } from "@/lib/domain/mastery";
 import { SKILLS, type Skill } from "@/lib/domain/types";
@@ -191,7 +192,7 @@ export function buildMonthlyReport(input: ReportInput): MonthlyReport {
     lessonsThisMonth: lessonDays.length,
     studyDaysThisMonth: studyDays.size,
     testsPassedThisMonth: passedIds.size,
-    streakDays: child.streakDays,
+    streakDays: currentStreak(child, localDate(now)),
     longestStreak: child.longestStreak,
     overall: mastery.overall,
     lessonsDone,

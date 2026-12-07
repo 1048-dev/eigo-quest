@@ -11,7 +11,7 @@ const UNIQUE: Record<string, string[]> = {
   parent: ["email", "lineUserId", "stripeCustomerId", "stripeSubscriptionId"],
   stripeEvent: ["id"],
   session: ["tokenHash"],
-  user: ["friendCode"],
+  user: ["friendCode", "trialTokenHash"],
   coinLedger: ["idempotencyKey"],
   // 複合ユニークは "a+b"
   yearlyTestResult: ["userId+takenOn"],

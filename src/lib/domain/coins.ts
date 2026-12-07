@@ -3,6 +3,7 @@
  * どのイベントで何コインを付与するかをここだけで決め、DB層は結果を CoinLedger に追記するだけ。
  */
 import { COIN_RULES as C } from "./config";
+import { daysBetween } from "./dates";
 import type { AssessmentKind } from "./types";
 
 export type CoinReason =
@@ -154,9 +155,23 @@ export function rewardForLibrary(input: { completed: boolean; alreadyRewardedTod
   return finalize([award(C.libraryDaily, "LIBRARY_DAILY", "としょかんで えいごに ふれた！")]);
 }
 
+/**
+ * 画面に おくる 形。改善ループ 5: れんぞくボーナス（いちばん 大きな ごほうび・30日で 300）も いっしょに おくる。
+ * まえは コインだけ ふえて、レッスンにも テストにも 何も 出なかった
+ */
+export const publicReward = (r: Reward) => ({ total: r.total, rareGachaTickets: r.rareGachaTickets, coins: r.coins.map((c) => ({ amount: c.amount, labelJa: c.labelJa, labelKana: c.labelKana })) });
+
 /** 2つの ごほうびを 1つに まとめる（表示用） */
 export function mergeRewards(a: Reward, b: Reward): Reward {
   return finalize([...a.coins, ...b.coins], a.rareGachaTickets + b.rareGachaTickets);
+}
+
+/**
+ * いま つづいて いる れんぞく日数（表示用）。DB の streakDays は さいごに べんきょうした 日の 数の ままなので、
+ * きのう・きょう べんきょうして いなければ 0（改善ループ 5: まえは 何日 やすんでも「12日 れんぞく」と 出て、つぎに やると 1 に なった）
+ */
+export function currentStreak(u: { streakDays: number; lastStudyDate: string | null }, today: string): number {
+  return u.lastStudyDate && daysBetween(u.lastStudyDate, today) <= 1 ? u.streakDays : 0;
 }
 
 /** 連続日数の更新（同日2回目は変化なし、1日空いたらリセット） */

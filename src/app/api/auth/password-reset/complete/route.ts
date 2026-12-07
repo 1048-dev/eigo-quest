@@ -25,7 +25,7 @@ export const POST = withAuthApi("password-reset-complete", async (req) => {
   const r = await resetPassword(parsed.data.token, parsed.data.newPassword);
   if (!r.ok) return authFail(INVALID_RESET_LINK_JA, 400, "INVALID_TOKEN");
 
-  await clearSessionToken();
+  await clearSessionToken({ keepAccount: true });
   const base = mailLinkBase(req);
   runAfterResponse("password-changed", () => sendPasswordChangedNotice(r.email, base));
   return authOk({ messageJa: PASSWORD_RESET_DONE_JA });

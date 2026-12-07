@@ -1,7 +1,7 @@
 /**
  * 改善ループ 3: レッスンの「つづきから」。
  * レッスンは 25〜30分。とちゅうで 画面が 読みなおされる（スマホが ねる・電話が くる・まちがえて マップに もどる）と、
- * まえは せんせいの 授業から ぜんぶ やりなおしだった。→ ステップが すすむ たびに この 端末に 1つだけ おぼえて おく。
+ * まえは せんせいの 授業から ぜんぶ やりなおしだった。→ ステップが すすむ たびに この 端末に お子さまごとに 1つだけ おぼえて おく（resumeStore.ts）。
  *
  *  - おぼえるのは さいごに やって いた 1レッスンだけ・2日まで。クリアしたら けす
  *  - ref: その子の しるし（サーバーが つくる ハッシュ。User.id では ない）。きょうだいの つづきは 出さない
@@ -9,6 +9,7 @@
  *  - localStorage が つかえない・こわれた 値 → なにも ない と して あつかう（例外を 投げない）
  */
 import type { AnswerLog } from "@/lib/services/progressService";
+import { dropResume, readResume, writeResume } from "./resumeStore";
 
 export const LESSON_RESUME_KEY = "eq-lesson-resume-v1";
 export const LESSON_RESUME_MS = 2 * 24 * 60 * 60 * 1000;
@@ -22,14 +23,6 @@ export interface LessonResume {
   quizScore: number;
   speedBest: number;
   at: number;
-}
-
-function storage(): Storage | null {
-  try {
-    return typeof window !== "undefined" && window.localStorage ? window.localStorage : null;
-  } catch {
-    return null;
-  }
 }
 
 const rate = (x: unknown): x is number => typeof x === "number" && x >= 0 && x <= 1;
@@ -50,17 +43,13 @@ export function parseLessonResume(raw: string | null, want: { ref: string; lesso
 }
 
 export function loadLessonResume(want: { ref: string; lessonNo: number; kinds: string[] }): LessonResume | null {
-  try {
-    return parseLessonResume(storage()?.getItem(LESSON_RESUME_KEY) ?? null, want);
-  } catch {
-    return null;
-  }
+  return parseLessonResume(readResume(LESSON_RESUME_KEY, want.ref), want);
 }
 
 export function saveLessonResume(v: Omit<LessonResume, "at">): void {
-  try { storage()?.setItem(LESSON_RESUME_KEY, JSON.stringify({ ...v, at: Date.now() })); } catch { /* いっぱい・きんし */ }
+  writeResume(LESSON_RESUME_KEY, v.ref, v, LESSON_RESUME_MS);
 }
 
-export function clearLessonResume(): void {
-  try { storage()?.removeItem(LESSON_RESUME_KEY); } catch { /* きんし */ }
+export function clearLessonResume(ref: string): void {
+  dropResume(LESSON_RESUME_KEY, ref);
 }

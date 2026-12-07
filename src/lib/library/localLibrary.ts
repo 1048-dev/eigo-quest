@@ -3,6 +3,7 @@
  *  - よんだ おはなし（いちばん よかった 正解数と 日）・きいた チャンツ・話した フリートーク → 一覧の ✓ と「おすすめ」に つかう
  *  - きょうの スタンプ（1日1回の 小さな ごほうび）。サーバーに つながらない おためしモードでも もらえる
  *    （コインは サーバーの きろくが 正しいので、つながっている ときだけ サーバーが 付ける）
+ *  - 改善ループ 5: お子さまごとに わける（まえは 端末に 1つで、きょうだいが よんだ ⭐ と スタンプが じぶんの 画面に 出た）
  *  - localStorage が 使えない・こわれた値 のときは「なにも ない」として あつかう。例外は 投げない
  */
 import { localDate } from "@/lib/domain/dates";
@@ -21,7 +22,33 @@ export interface LocalLibrary {
 }
 
 export const LOCAL_LIBRARY_KEY = "eigo-quest:library:v1";
+/** さいごに としょかんを ひらいた お子さまの しるし（電波が ない ときは これで きめる）。"" = おためし */
+const OWNER_KEY = "eigo-quest:library:owner";
 const MAX_STAMPS = 400;
+
+function keyNow(s: Storage): string {
+  const ref = s.getItem(OWNER_KEY);
+  return ref ? `${LOCAL_LIBRARY_KEY}:${ref}` : LOCAL_LIBRARY_KEY;
+}
+
+/**
+ * だれの きろくか を きめる。ref は サーバーの learnerRef（"c…" = お子さま・"t…" = おためし）。
+ * わける まえの きろく（おためしの ときの きろくも）は、はじめに ひらいた お子さまの ものに する。
+ */
+export function setLibraryOwner(ref: string | undefined): void {
+  const s = storage();
+  if (!s || !ref) return;
+  try {
+    if (!ref.startsWith("c")) { s.removeItem(OWNER_KEY); return; }
+    s.setItem(OWNER_KEY, ref);
+    const old = s.getItem(LOCAL_LIBRARY_KEY);
+    if (!old) return;
+    if (!s.getItem(keyNow(s))) s.setItem(keyNow(s), old);
+    s.removeItem(LOCAL_LIBRARY_KEY);
+  } catch {
+    // つかえない・いっぱい。おまけの きろくなので むし
+  }
+}
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
 
 export const emptyLibrary = (): LocalLibrary => ({ stories: {}, chants: {}, talks: {}, stamps: [] });
@@ -60,7 +87,7 @@ export function readLocalLibrary(): LocalLibrary {
   const s = storage();
   if (!s) return emptyLibrary();
   try {
-    return parseLocalLibrary(s.getItem(LOCAL_LIBRARY_KEY));
+    return parseLocalLibrary(s.getItem(keyNow(s)));
   } catch {
     return emptyLibrary();
   }
@@ -70,7 +97,7 @@ function write(lib: LocalLibrary) {
   const s = storage();
   if (!s) return;
   try {
-    s.setItem(LOCAL_LIBRARY_KEY, JSON.stringify({ ...lib, stamps: lib.stamps.slice(-MAX_STAMPS) }));
+    s.setItem(keyNow(s), JSON.stringify({ ...lib, stamps: lib.stamps.slice(-MAX_STAMPS) }));
   } catch {
     // いっぱい・きんし など。おまけの きろくなので むし
   }

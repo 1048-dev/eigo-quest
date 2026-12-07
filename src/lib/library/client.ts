@@ -9,7 +9,7 @@ import { apiGet, apiPost } from "@/lib/api/client";
 import { LibraryRewardResponseSchema, LibraryStatusResponseSchema } from "@/lib/api/contracts";
 import { COIN_RULES } from "@/lib/domain/config";
 import { readLocalProgress } from "@/lib/offline/localProgress";
-import { hasStampToday, readLocalLibrary, recordLocalActivity, type LocalLibrary } from "./localLibrary";
+import { hasStampToday, readLocalLibrary, recordLocalActivity, setLibraryOwner, type LocalLibrary } from "./localLibrary";
 import { reachedLessonFrom, type LibraryActivity } from "./rules";
 import type { Story } from "./types";
 
@@ -29,6 +29,7 @@ export const localReachedLesson = () => reachedLessonFrom(Object.keys(readLocalP
 
 export async function loadLibraryState(): Promise<LibraryState> {
   const r = await apiGet("/api/library", LibraryStatusResponseSchema);
+  if (r.ok && !r.data.offline) setLibraryOwner(r.data.learnerRef);
   const local = readLocalLibrary();
   if (r.ok && !r.data.offline) {
     return { reachedLesson: r.data.reachedLesson, offline: false, coins: r.data.coins, rewardedToday: r.data.rewardedToday, dailyCoins: r.data.dailyCoins, local };

@@ -1,13 +1,14 @@
 /**
  * 改善ループ 4: テスト（まとめ 15問・ボス 30問 など）と ちからだめし（20〜40分）の「つづきから」。
  * レッスンの つづき（lessonResume.ts）と おなじ 考えかた:
- *  - この 端末に 1つずつだけ。テストは 1日・ちからだめしは 2日。おわったら けす
+ *  - この 端末に お子さまごとに 1つずつだけ（resumeStore.ts）。テストは 1日・ちからだめしは 2日。おわったら けす
  *  - ref（その子の しるし）が ちがえば 出さない（きょうだい）
  *  - localStorage が つかえない・こわれた 値 → なにも ない と して あつかう
  * 正解は 入って いない（出題の 中身と こたえた ものだけ）。
  */
 import type { TestStartResponse } from "@/lib/api/contracts";
 import type { YearlyAnswers } from "@/lib/yearly/types";
+import { dropResume, readResume, writeResume } from "./resumeStore";
 
 const DAY = 24 * 60 * 60 * 1000;
 export const TEST_RESUME_KEY = "eq-test-resume-v1";
@@ -37,13 +38,6 @@ export interface YearlyResume {
 
 export const testResumeKey = (assessmentId: string, arenaMode?: string, reviewAlertId?: string) => [assessmentId, arenaMode ?? "", reviewAlertId ?? ""].join("|");
 
-function storage(): Storage | null {
-  try {
-    return typeof window !== "undefined" && window.localStorage ? window.localStorage : null;
-  } catch {
-    return null;
-  }
-}
 const isObj = (v: unknown): v is Record<string, unknown> => !!v && typeof v === "object" && !Array.isArray(v);
 const fresh = (at: unknown, max: number, now: number) => typeof at === "number" && now - at <= max && at <= now + 60_000;
 
@@ -78,13 +72,9 @@ export function parseYearlyResume(raw: string | null, want: { ref: string; stage
   });
 }
 
-const read = (key: string) => { try { return storage()?.getItem(key) ?? null; } catch { return null; } };
-const write = (key: string, v: object) => { try { storage()?.setItem(key, JSON.stringify({ ...v, at: Date.now() })); } catch { /* いっぱい・きんし */ } };
-const drop = (key: string) => { try { storage()?.removeItem(key); } catch { /* きんし */ } };
-
-export const loadTestResume = (want: { ref: string; key: string }) => parseTestResume(read(TEST_RESUME_KEY), want);
-export const saveTestResume = (v: Omit<TestResume, "at">) => write(TEST_RESUME_KEY, v);
-export const clearTestResume = () => drop(TEST_RESUME_KEY);
-export const loadYearlyResume = (want: Parameters<typeof parseYearlyResume>[1]) => parseYearlyResume(read(YEARLY_RESUME_KEY), want);
-export const saveYearlyResume = (v: Omit<YearlyResume, "at">) => write(YEARLY_RESUME_KEY, v);
-export const clearYearlyResume = () => drop(YEARLY_RESUME_KEY);
+export const loadTestResume = (want: { ref: string; key: string }) => parseTestResume(readResume(TEST_RESUME_KEY, want.ref), want);
+export const saveTestResume = (v: Omit<TestResume, "at">) => writeResume(TEST_RESUME_KEY, v.ref, v, TEST_RESUME_MS);
+export const clearTestResume = (ref: string | undefined) => { if (ref) dropResume(TEST_RESUME_KEY, ref); };
+export const loadYearlyResume = (want: Parameters<typeof parseYearlyResume>[1]) => parseYearlyResume(readResume(YEARLY_RESUME_KEY, want.ref), want);
+export const saveYearlyResume = (v: Omit<YearlyResume, "at">) => writeResume(YEARLY_RESUME_KEY, v.ref, v, YEARLY_RESUME_MS);
+export const clearYearlyResume = (ref: string | undefined) => { if (ref) dropResume(YEARLY_RESUME_KEY, ref); };

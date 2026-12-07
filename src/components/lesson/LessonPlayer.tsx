@@ -79,7 +79,7 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
   const [resume, setResume] = useState<LessonResume | null>(() => (initial ? null : loadLessonResume(resumeId)));
   const finishedOk = !!result?.ok;
   useEffect(() => {
-    if (finishedOk) clearLessonResume();
+    if (finishedOk) clearLessonResume(resumeId.ref);
     else if (!resume && step > 0 && step < resumeId.kinds.length) saveLessonResume({ ...resumeId, kinds: resumeId.kinds.join(), step, logs, quizScore, speedBest });
     // resumeId は data から 毎回 おなじ もの
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -173,6 +173,7 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
         {result.ok && (result.reward?.coins ?? []).length > 1 && (
           <ul className="mt-1 text-sm font-bold text-[var(--ink-2)]">{result.reward.coins.map((c, i) => <li key={i}>{k(c.labelJa, c.labelKana || c.labelJa)} +{c.amount}</li>)}</ul>
         )}
+        {result.ok && (result.reward?.rareGachaTickets ?? 0) > 0 && <p className="mt-1 text-lg font-black">🎟️ レアガチャけん ×{result.reward.rareGachaTickets}</p>}
         {sticker && (
           <div className="ring-pop mx-auto mt-3 flex max-w-xs items-center gap-3 rounded-2xl border-2 border-dashed border-[var(--gold-dark)] bg-[var(--bg)] p-3 text-left" data-testid="lesson-sticker">
             <span className="grid h-16 w-16 shrink-0 place-items-center rounded-full bg-white text-4xl shadow" aria-hidden>{sticker.emoji}</span>
@@ -209,7 +210,7 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
         <p className="mt-2 font-bold">Lesson {lesson.lessonNo} は「{STEP_LABEL[steps[resume.step].kind]}」まで すすんでいるよ。</p>
         <button className="btn btn-coin mt-4 w-full" data-testid="lesson-resume-go"
           onClick={() => { setLogs(resume.logs); setQuizScore(resume.quizScore); setSpeedBest(resume.speedBest); setStep(resume.step); setResume(null); }}>つづきから ▶</button>
-        <button className="btn btn-primary mt-3 w-full" data-testid="lesson-resume-restart" onClick={() => { clearLessonResume(); setResume(null); }}>はじめから</button>
+        <button className="btn btn-primary mt-3 w-full" data-testid="lesson-resume-restart" onClick={() => { clearLessonResume(resumeId.ref); setResume(null); }}>はじめから</button>
         <Link href="/map" className="mt-4 inline-block text-sm font-bold text-[var(--ink-2)] underline underline-offset-4">マップへ もどる</Link>
       </div>
     );

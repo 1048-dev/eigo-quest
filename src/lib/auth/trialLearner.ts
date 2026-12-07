@@ -111,7 +111,8 @@ export async function getOrCreateTrialLearner(now = new Date()): Promise<TrialLe
   } catch {
     /* リクエストの そと（テスト・スクリプト）では かぞえない */
   }
-  const next = newToken();
+  // 改善ループ 5: middleware が 入れた cookie（まだ DB に いない）なら その トークンで つくる → 同時に とどいた API でも 1人
+  let next = isWellFormedToken(token) ? token : newToken();
   if (!(await writeTrialToken(next, now))) return null;
   for (let attempt = 0; ; attempt++) {
     try {
@@ -121,8 +122,15 @@ export async function getOrCreateTrialLearner(now = new Date()): Promise<TrialLe
       });
       return created;
     } catch (e) {
-      // フレンドコードが偶然かぶったら作りなおす
-      if ((e as { code?: string } | null)?.code === "P2002" && attempt < 4) continue;
+      if ((e as { code?: string } | null)?.code === "P2002" && attempt < 4) {
+        // おなじ cookie の べつの リクエストが さきに つくった → その人
+        const made = await findTrialLearner(next);
+        if (made) return made;
+        // フレンドコードが 偶然 かぶった・もう 保護者の お子さまに なった トークン → あたらしく
+        next = newToken();
+        if (!(await writeTrialToken(next, now))) return null;
+        continue;
+      }
       await clearTrialToken();
       throw e;
     }

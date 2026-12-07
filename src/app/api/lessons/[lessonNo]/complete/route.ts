@@ -2,6 +2,7 @@ import { z } from "zod";
 import { resolveLearner } from "@/lib/auth";
 import { learnerMismatch } from "@/lib/auth/learnerRef";
 import { checkDailyLessonLimit } from "@/lib/services/dailyLimit";
+import { mergeRewards, publicReward } from "@/lib/domain/coins";
 import { completeLesson } from "@/lib/services/progressService";
 import { jsonError, jsonOk, readJsonBody, withOffline } from "@/lib/api/server";
 import { offlineLessonComplete } from "@/lib/offline";
@@ -41,7 +42,7 @@ export const POST = withOffline<{ params: Promise<{ lessonNo: string }> }>("less
   // trial: ログインした子どもでは ない（この端末の おためし学習者）。きろくは DB の おためし学習者に入る
   const trial = learner.kind !== "child";
   const body: LessonCompleteResponse = r.ok
-    ? { ok: true, reasonJa: "", reward: { total: r.reward.total, rareGachaTickets: r.reward.rareGachaTickets, coins: r.reward.coins.map((c) => ({ amount: c.amount, labelJa: c.labelJa, labelKana: c.labelKana })) }, nextTest: r.nextTest, trial, dayDone }
+    ? { ok: true, reasonJa: "", reward: publicReward(mergeRewards(r.reward, r.streakReward)), nextTest: r.nextTest, trial, dayDone }
     : { ok: false, reasonJa: r.reasonJa ?? "", reward: { total: 0, rareGachaTickets: 0, coins: [] }, nextTest: undefined, code: "code" in r ? r.code : undefined };
   return jsonOk(body, r.ok ? 200 : 403);
 }, async (req, { params }) => {

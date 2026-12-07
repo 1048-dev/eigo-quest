@@ -114,9 +114,19 @@ async function grantReward(tx: Tx, userId: string, reward: Reward, refType: stri
   }
 }
 
+const NO_REWARD: Reward = { coins: [], rareGachaTickets: 0, total: 0 };
+
+/** もういちど おくられた きろく（day の at）と いっしょに 入って いた れんぞくボーナス（なければ 0） */
+async function sentStreakReward(tx: Tx, userId: string, day: string, at: Date): Promise<Reward> {
+  const n = await tx.coinLedger.count({ where: { userId, refType: "streak", refId: day, createdAt: { gte: new Date(at.getTime() - 60_000), lte: new Date(at.getTime() + 60_000) } } });
+  if (n === 0) return NO_REWARD;
+  const u = await tx.user.findUniqueOrThrow({ where: { id: userId }, select: { streakDays: true } });
+  return rewardForStreak(u.streakDays);
+}
+
 async function touchStreak(tx: Tx, userId: string, today: string): Promise<Reward> {
   const u = await tx.user.findUniqueOrThrow({ where: { id: userId } });
-  if (u.lastStudyDate === today) return { coins: [], rareGachaTickets: 0, total: 0 };
+  if (u.lastStudyDate === today) return NO_REWARD;
   const streak = nextStreak({ streakDays: u.streakDays, lastStudyDate: u.lastStudyDate }, today, daysBetween);
   await tx.user.update({ where: { id: userId }, data: { streakDays: streak, longestStreak: Math.max(u.longestStreak, streak), lastStudyDate: today } });
   return rewardForStreak(streak);
@@ -147,7 +157,7 @@ export async function completeLesson(userId: string, lessonNo: number, input: { 
     const nextTest = (gateTestAfterLesson(lessonNo) ?? reviewQuestFor(lessonNo))?.id;
     if (input.retry && alreadyCompleted && prev?.completedAt && now.getTime() - prev.completedAt.getTime() < RETRY_WINDOW_MS) {
       const rows = await tx.coinLedger.findMany({ where: { userId, refType: { in: ["lesson", "conversation"] }, refId: `${lessonNo}` }, orderBy: { amount: "desc" }, select: { amount: true, reason: true } });
-      return { ok: true as const, reward: rewardFromLessonLedger(rows), streakReward: mergeRewards(rewardFromLessonLedger([]), rewardFromLessonLedger([])), nextTest };
+      return { ok: true as const, reward: rewardFromLessonLedger(rows), streakReward: await sentStreakReward(tx, userId, prev.completedOn ?? today, prev.completedAt), nextTest };
     }
     // 今日これまでに完了した新しいレッスン数（今回を含まない）→ 1日の回数でコインが変わる
     const completedTodayBefore = alreadyCompleted ? 0 : await tx.lessonProgress.count({ where: { userId, status: "COMPLETED", completedOn: today } });
@@ -254,12 +264,11 @@ export async function submitTest(
     // 改善ループ 4: 返事が とどかず もういちど おくられた → まえの けっかを そのまま（まえは 2回め あつかいで ごほうびが +0・アリーナは コインが 2回）
     const sent = input.retry ? await findSameAttempt(tx, userId, assessmentRowId, logs, now) : null;
     if (sent) {
-      const none = { coins: [], rareGachaTickets: 0, total: 0 };
-      const reward = sent.coinsAwarded === 0 ? none : rewardForTest({
+      const reward = sent.coinsAwarded === 0 ? NO_REWARD : rewardForTest({
         kind: a.kind, passed: sent.passed, score: sent.score, isFirstAttempt: sent.isFirstAttempt, alreadyPassed: false,
         arenaPlaysToday: sent.coinsAwarded >= COIN_RULES.arenaPlay ? 0 : COIN_RULES.arenaFullRewardPlaysPerDay, viaTreasureAlert: a.kind === "TREASURE",
       });
-      return { ok: true as const, score: sent.score, passed: sent.passed, passRate: a.passRate, feedback, reward, streakReward: none, unlocksLesson: sent.passed ? a.unlocksLesson : null };
+      return { ok: true as const, score: sent.score, passed: sent.passed, passRate: a.passRate, feedback, reward, streakReward: await sentStreakReward(tx, userId, sent.takenOn, sent.createdAt), unlocksLesson: sent.passed ? a.unlocksLesson : null };
     }
     const prevAttempts = a.kind === "TREASURE" ? [] : await tx.testAttempt.findMany({ where: { userId, assessmentId: a.id } });
     const arenaPlaysToday = a.kind === "ARENA" ? await tx.testAttempt.count({ where: { userId, source: "ARENA", takenOn: today } }) : 0;
@@ -280,7 +289,10 @@ export async function submitTest(
     if (a.kind === "TREASURE" && passed && input.reviewAlertId) {
       await tx.reviewAlert.update({ where: { id: input.reviewAlertId }, data: { status: "CLEARED", clearedAt: now } });
     }
-    const streakReward = source === "NORMAL" ? await touchStreak(tx, userId, today) : { coins: [], rareGachaTickets: 0, total: 0 };
+    // 改善ループ 5: アリーナ（コインが もらえる 正答率）・おたから（ごうかく）だけの 日も べんきょうした 日。まえは れんぞくが きれ、
+    // おうちの方の「最終学習」も かわらなかった（この1週間の しるしには 出て いた）。てきとうに おした だけの 日は かぞえない
+    const studied = source === "NORMAL" || (source === "ARENA" ? score >= CURRICULUM_RULES.arenaCoinMinScore : passed);
+    const streakReward = studied ? await touchStreak(tx, userId, today) : NO_REWARD;
     await grantReward(tx, userId, streakReward, "streak", today);
     return { ok: true as const, score, passed, passRate: a.passRate, feedback, reward, streakReward, unlocksLesson: passed ? a.unlocksLesson : null };
   });
@@ -385,7 +397,8 @@ export async function computeUserMastery(userId: string, now = new Date()) {
 export async function getDashboard(userId: string, now = new Date()) {
   const [{ result, completedLessons }, history] = await Promise.all([
     computeUserMastery(userId, now),
-    prisma.masterySnapshot.findMany({ where: { userId }, orderBy: { date: "asc" }, take: 60 }),
+    // さいきんの 60日（改善ループ 5: まえは 古い じゅんで 60 → 61日めから グラフが うごかなかった）
+    prisma.masterySnapshot.findMany({ where: { userId }, orderBy: { date: "desc" }, take: 60 }).then((r) => r.reverse()),
   ]);
 
   // 日次スナップショット（推移グラフ用）。同日は上書き。
@@ -413,7 +426,8 @@ export async function getRanking(userId: string, scope: "national" | "friends", 
   // 端末ごとの おためし学習者（run5）は 全国ランキングに のせない（自分だけは見える）
   const visible = { OR: [{ isTrial: false }, { id: userId }] };
   if (metric === "streak") {
-    const users = await prisma.user.findMany({ where: friendIds ? { id: { in: friendIds }, ...visible } : visible, orderBy: { streakDays: "desc" }, take: 50, select: { id: true, nickname: true, streakDays: true, avatar: true } });
+    // きのう・きょう べんきょうした 子だけ（改善ループ 5: まえは やめた 子の 古い れんぞくが ずっと 上に のこった）
+    const users = await prisma.user.findMany({ where: { ...(friendIds ? { id: { in: friendIds } } : {}), ...visible, lastStudyDate: { gte: localDate(new Date(now.getTime() - 86_400_000)) } }, orderBy: { streakDays: "desc" }, take: 50, select: { id: true, nickname: true, streakDays: true, avatar: true } });
     return users.map((u, i) => ({ rank: i + 1, userId: u.id, nickname: u.nickname, value: u.streakDays, avatar: u.avatar }));
   }
   const weekAgo = new Date(now.getTime() - 7 * 86_400_000);

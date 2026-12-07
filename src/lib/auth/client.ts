@@ -11,6 +11,7 @@ import type { ServerTrialStatus } from "@/lib/offline/trialLog";
 import { clearTrialRecords, readTrialCarryData } from "@/lib/offline/trialLog";
 import type { CharacterId } from "@/lib/game/characters";
 import { isAvatarCharacter } from "@/lib/domain/avatars";
+import { dropAccountMark } from "./accountMark";
 
 export const ACCOUNT_EVENT = "eq:account-changed";
 
@@ -24,6 +25,7 @@ export function notifyAccountChanged() {
 export function rememberTrial() {
   if (typeof document === "undefined") return;
   document.cookie = `${TRIAL_COOKIE}=1; path=/; max-age=${60 * 60 * 24 * 365}; samesite=lax`;
+  dropAccountMark(); // おためしを えらんだ → 「ログインして ください」には もどさない
 }
 
 /**

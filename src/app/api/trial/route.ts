@@ -1,6 +1,7 @@
 import { authOk, withAuthApi } from "@/lib/auth/api";
 import { currentTrialLearner } from "@/lib/auth/trialLearner";
 import { resolveLearner } from "@/lib/auth";
+import { ACCOUNT_MARK_COOKIE } from "@/lib/auth/accountMark";
 import { TRIAL_COOKIE } from "@/lib/auth/client";
 import type { TrialStatusResponse } from "@/lib/api/contracts";
 import { getTrialStatus } from "@/lib/services/trialCarryService";
@@ -37,5 +38,7 @@ export async function POST(req: Request, ctx: unknown): Promise<Response> {
   const headers = new Headers({ location: "/map", "cache-control": "no-store" });
   for (const c of res.headers.getSetCookie()) headers.append("set-cookie", c);
   headers.append("set-cookie", `${TRIAL_COOKIE}=1; Path=/; Max-Age=${60 * 60 * 24 * 365}; SameSite=Lax`);
+  // おためしを えらんだ → 「ログインして ください」には もどさない
+  headers.append("set-cookie", `${ACCOUNT_MARK_COOKIE}=; Path=/; Max-Age=0; SameSite=Lax`);
   return new Response(null, { status: 303, headers });
 }

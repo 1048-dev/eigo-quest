@@ -10,6 +10,7 @@ import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useCallback, useEffect, useState } from "react";
 import { ChildResponseSchema, type AuthMeResponse } from "@/lib/api/contracts";
+import { hasAccountMark } from "@/lib/auth/accountMark";
 import { ACCOUNT_EVENT, avatarFor, fetchMe, notifyAccountChanged, sendJson } from "@/lib/auth/client";
 import type { AvatarCharacter } from "@/lib/domain/avatars";
 import { AvatarSheet } from "./AvatarPicker";
@@ -54,6 +55,8 @@ export function AccountBar() {
 
   useEffect(() => {
     if (!hidden && me?.loggedIn && !me.selectedChildId) router.replace("/who");
+    // 改善ループ 5: ほかの 端末で パスワードを かえた など、この 画面を ひらいて いる あいだに ログインが きれた
+    if (!hidden && me && !me.loggedIn && me.ok && !me.offline && hasAccountMark()) router.replace("/who");
   }, [hidden, me, router]);
 
   if (hidden) return null;

@@ -9,6 +9,7 @@ import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { HeroScene } from "@/components/scene/HeroScene";
 import { OfflineNote } from "@/components/common/OfflineNote";
+import { useOnReturn } from "@/components/common/useOnReturn";
 import { CompanionBubble } from "@/components/game/CompanionBubble";
 import { Portrait } from "@/components/characters/CharacterArt";
 import { StampCard } from "@/components/library/StampCard";
@@ -58,11 +59,13 @@ export default function LibraryPage() {
   const k = useK();
   const stageName = (st: number) => k(stageDef(st).nameJa, stageDef(st).nameKana);
 
+  const [visit, setVisit] = useState(0);
+  useOnReturn(() => setVisit((v) => v + 1));
   useEffect(() => {
     let alive = true;
-    void loadLibraryState().then((s) => { if (alive) setState(s); });
+    void loadLibraryState().then((s) => { if (alive) setState((prev) => (visit > 0 && prev && s.offline ? prev : s)); });
     return () => { alive = false; };
-  }, []);
+  }, [visit]);
 
   const readIds = useMemo(() => (state ? readStoryIds(state.local) : new Set<string>()), [state]);
 

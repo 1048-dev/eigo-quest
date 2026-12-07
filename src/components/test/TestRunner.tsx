@@ -104,7 +104,7 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
         if (!r) { setSubmitFailed(true); return; }
         // はじめた 子と ちがう 子が えらばれて いる: きろくして いない。「つづきから」の ために こたえは のこす
         if (r.data.code === "OTHER_CHILD") { setOtherChild(true); return; }
-        clearTestResume();
+        clearTestResume(s.learnerRef);
         if (r.data.offline) {
           setOffline(true);
           // おためしモードで 合格 → この ブラウザの マップに だけ 反映（アリーナ・お宝は マップに 出ないので のぞく）
@@ -224,7 +224,7 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
         <h1 className="font-title mt-2 text-2xl text-[var(--gold-dark)]">おかえり！</h1>
         <p className="mt-2 font-bold">{TITLES[kind]}は {total}もんの うち {resume.answers.length}もんまで こたえているよ。</p>
         <button className="btn btn-coin mt-4 w-full" data-testid="test-resume-go" onClick={go}>{resume.answers.length >= total ? "さいてん する ▶" : "つづきから ▶"}</button>
-        <button className="btn btn-primary mt-3 w-full" data-testid="test-resume-restart" onClick={() => { clearTestResume(); setResume(null); }}>はじめから</button>
+        <button className="btn btn-primary mt-3 w-full" data-testid="test-resume-restart" onClick={() => { clearTestResume(resume.ref); setResume(null); }}>はじめから</button>
         <Link href="/map" className="mt-4 inline-block text-sm font-bold text-[var(--ink-2)] underline underline-offset-4">マップへ もどる</Link>
       </div>
     );

@@ -9,6 +9,7 @@
  *  - 記憶（ItemMemory）: 子どもに まだ無い項目だけ、おためしの さいごの答えから つくる（子どもの きろくを 上書きしない）
  */
 import { COIN_RULES } from "./config";
+import { currentStreak } from "./coins";
 import { daysBetween } from "./dates";
 import { updateMemory } from "./memory";
 import type { AssessmentKind, MemoryState } from "./types";
@@ -106,7 +107,8 @@ export function planTrialMerge(child: ChildProgressState, trial: TrialCarryData,
   const coins = Math.min(Math.max(0, claimed), cap);
 
   const lastStudyDate = [child.lastStudyDate, s.last].filter((d): d is string => !!d).sort().pop() ?? null;
-  const streakDays = Math.max(child.streakDays, s.current);
+  // その子の れんぞくが とぎれた あとに おためしで あそんで いたら、むかしの 数は つかわない（改善ループ 5）
+  const streakDays = Math.max(lastStudyDate ? currentStreak(child, lastStudyDate) : 0, s.current);
   const streak = {
     streakDays,
     longestStreak: Math.max(child.longestStreak, s.longest, streakDays),
