@@ -1,7 +1,7 @@
 "use client";
 /**
  * FINAL 5: はじめての 子どもむけ チュートリアル（マップの 上・5まいの カード）。
- * まだ 1つも クリアして いない 子に だけ 出す。とじると この 端末では もう 出ない（「？ つかいかた」で いつでも ひらける）。
+ * まだ 1つも クリアして いない 子に だけ 出す。とじると この 端末の その子には もう 出ない（改善ループ 6: まえは 端末ごとで、2人めの きょうだいに 出なかった。「？ つかいかた」で いつでも ひらける）。
  * 画面を おおわない（ボタンや マップを ふさがない）。ことばは ぜんぶ かな（小1 が よめなくても おうちの 人が よめる）。
  * 🔊 で エマせんせいの ことばを きける（ブラウザの こえ）。
  */
@@ -19,17 +19,21 @@ export const GUIDE_SLIDES: { icon: string; text: string }[] = [
   { icon: "🗺️", text: "まずは Lesson 1 から。「しゅっぱつ！」か、マップの ひかって いる ところを タップしてね。" },
 ];
 
-export function FirstTimeGuide({ lessonsCleared }: { lessonsCleared: number }) {
+/** お子さま（c…）は 子どもごと。おためし・オフラインは いままでどおり 端末で 1つ */
+const guideKey = (learnerRef?: string) => (learnerRef?.startsWith("c") ? `${GUIDE_STORE}:${learnerRef}` : GUIDE_STORE);
+
+export function FirstTimeGuide({ lessonsCleared, learnerRef }: { lessonsCleared: number; learnerRef?: string }) {
+  const store = guideKey(learnerRef);
   const [open, setOpen] = useState(false);
   const [i, setI] = useState(0);
   useEffect(() => {
     try {
-      if (lessonsCleared === 0 && !localStorage.getItem(GUIDE_STORE)) setOpen(true);
+      setOpen(lessonsCleared === 0 && !localStorage.getItem(store));
     } catch { /* ストレージが つかえない ときは 出さない */ }
-  }, [lessonsCleared]);
+  }, [lessonsCleared, store]);
   const close = () => {
     setOpen(false);
-    try { localStorage.setItem(GUIDE_STORE, "1"); } catch { /* なにも しない */ }
+    try { localStorage.setItem(store, "1"); } catch { /* なにも しない */ }
   };
   if (!open) {
     return (

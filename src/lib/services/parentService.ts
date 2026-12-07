@@ -235,8 +235,7 @@ export async function deleteChild(parentId: string, childId: string): Promise<bo
   await prisma.$transaction(async (tx) => {
     await deleteUsersData(tx, [owned.id]);
     await tx.session.updateMany({ where: { parentId, selectedChildId: owned.id }, data: { selectedChildId: null } });
-    const p = await tx.parent.findUnique({ where: { id: parentId }, select: { settings: true } });
-    const settings = withDailyLimit(parseParentSettings(p?.settings), owned.id, null);
+    const settings = withDailyLimit(await lockSettings(tx, parentId), owned.id, null);
     await tx.parent.update({ where: { id: parentId }, data: { settings: settings as unknown as Prisma.InputJsonValue } });
   });
   return true;
@@ -246,7 +245,8 @@ export async function deleteChild(parentId: string, childId: string): Promise<bo
 export async function selectChild(parentId: string, sessionId: string, childId: string): Promise<Child | null> {
   const owned = await getOwnedChild(parentId, childId);
   if (!owned) return null;
-  await prisma.session.update({ where: { id: sessionId }, data: { selectedChildId: owned.id } });
+  // 子どもが あそびはじめる → 「おうちの方」エリアは しめる（改善ループ 6）
+  await prisma.session.update({ where: { id: sessionId }, data: { selectedChildId: owned.id, pinVerifiedAt: null } });
   return owned;
 }
 
@@ -348,13 +348,25 @@ export async function getParentSettings(parentId: string): Promise<ParentSetting
   return parseParentSettings(p?.settings);
 }
 
+/**
+ * 設定（1つの Json に きょうだい ぜんいんの ぶん）を 書きかえる まえに、保護者の 行を おさえてから 読む。
+ * 改善ループ 6: まえは きょうだい 2人の 回数を つづけて かえると、さきの ほうが きえる ことが あった。
+ * id を おなじ 値で 書く UPDATE が 行の ロックに なる（ほかの 列は かわらない）
+ */
+async function lockSettings(tx: Tx, parentId: string): Promise<ParentSettings> {
+  const p = await tx.parent.update({ where: { id: parentId }, data: { id: parentId }, select: { settings: true } });
+  return parseParentSettings(p.settings);
+}
+
 /** 自分の子どもでなければ null */
 export async function setDailyLessonLimit(parentId: string, childId: string, limit: number | null): Promise<ParentSettings | null> {
   const owned = await getOwnedChild(parentId, childId);
   if (!owned) return null;
-  const next = withDailyLimit(await getParentSettings(parentId), owned.id, limit);
-  await prisma.parent.update({ where: { id: parentId }, data: { settings: next as unknown as Prisma.InputJsonValue } });
-  return next;
+  return prisma.$transaction(async (tx) => {
+    const next = withDailyLimit(await lockSettings(tx, parentId), owned.id, limit);
+    await tx.parent.update({ where: { id: parentId }, data: { settings: next as unknown as Prisma.InputJsonValue } });
+    return next;
+  });
 }
 
 export async function verifyParentPassword(parentId: string, password: string): Promise<boolean> {

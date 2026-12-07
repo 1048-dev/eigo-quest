@@ -16,8 +16,15 @@ export const maxDuration = 30;
  *  - ログイン ＋ 暗証番号（おうちの方の ページ）が 必要。ほかの 家の 子・知らない id → 404
  *  - 月は 今月 まで（先の 月は 400）。どこにも 置かない（LINE の /d/<token> と おなじ 作り方）
  *  - 同じ 保護者で 10分に 20回まで
+ *  - 改善ループ 6: リンクから タブで ひらいて だめだった とき（暗証番号の 時間ぎれ など）は、JSON では なく /parent?pdf=retry へ
  */
-export const GET = withAuthApi("parent-report", async (req) => {
+export const GET = async (req: Request, ctx: unknown) => {
+  const res = await reportPdf(req, ctx);
+  if (res.ok || !req.headers.get("accept")?.includes("text/html")) return res;
+  return new Response(null, { status: 303, headers: { location: `/parent?pdf=${res.status === 429 ? "many" : "retry"}`, "cache-control": "no-store" } });
+};
+
+const reportPdf = withAuthApi("parent-report", async (req) => {
   const ctx = await requireParentArea();
   const url = new URL(req.url);
   const childId = url.searchParams.get("child") ?? "";

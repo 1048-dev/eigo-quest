@@ -4,6 +4,7 @@
  */
 import { Portrait } from "@/components/characters/CharacterArt";
 import { CoinBadge } from "@/components/common/CoinBadge";
+import { AVATAR_CHARACTERS, type AvatarCharacter } from "@/lib/domain/avatars";
 import { CHARACTERS, heroTitle, partyLevel } from "@/lib/game/characters";
 import type { CompanionLine } from "@/lib/game/companion";
 import { CompanionBubble } from "./CompanionBubble";
@@ -11,6 +12,8 @@ import { useK } from "@/lib/kana/KanaMode";
 
 export interface StatusBoardProps {
   playerName: string;
+  /** 子どもが えらんだ 顔（大きい 絵）。なければ ハル。のこりの 3人が なかま */
+  avatar?: AvatarCharacter | null;
   coins: number;
   streakDays: number;
   lessonsCleared: number;
@@ -35,21 +38,20 @@ export function Gauge({ label, value, max, color, right }: { label: string; valu
   );
 }
 
-export function StatusBoard({ playerName, coins, streakDays, lessonsCleared, totalLessons, line, extra }: StatusBoardProps) {
+export function StatusBoard({ playerName, avatar, coins, streakDays, lessonsCleared, totalLessons, line, extra }: StatusBoardProps) {
   const lv = partyLevel(lessonsCleared);
+  const hero = avatar ?? "haru";
   const k = useK();
   return (
     <section className="rpg-wood p-3" aria-label="ステータスボード">
       <div className="lt-stack flex items-start justify-between gap-2">
         <div className="lt-grow flex items-center gap-2">
-          <Portrait id="haru" size={64} ring={CHARACTERS.haru.color} />
+          <Portrait id={hero} size={64} ring={CHARACTERS[hero].color} />
           <div>
             <p className="font-title whitespace-nowrap text-[11px] text-[var(--volt)]">Lv.{lv.level} {heroTitle(lessonsCleared)}</p>
             <p className="text-xl font-black leading-tight">{playerName}</p>
             <div className="mt-1 flex -space-x-2">
-              <Portrait id="riko" size={30} ring={CHARACTERS.riko.color} className="drop-shadow" />
-              <Portrait id="kiko" size={30} ring={CHARACTERS.kiko.color} className="drop-shadow" />
-              <Portrait id="birimo" size={30} ring={CHARACTERS.birimo.color} className="drop-shadow" />
+              {AVATAR_CHARACTERS.filter((id) => id !== hero).map((id) => <Portrait key={id} id={id} size={30} ring={CHARACTERS[id].color} className="drop-shadow" />)}
             </div>
           </div>
         </div>

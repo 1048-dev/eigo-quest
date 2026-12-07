@@ -113,11 +113,11 @@ export default function MapPage() {
 
       <OfflineNote show={offline} note="きろくは つながったら また つけられるよ" />
 
-      <StatusBoard playerName={user.nickname} coins={user.coins} streakDays={user.streakDays}
+      <StatusBoard playerName={user.nickname} avatar={user.avatar} coins={user.coins} streakDays={user.streakDays}
         lessonsCleared={lessonsCleared} totalLessons={totalLessons} line={line} />
 
       {/* FINAL 5: はじめての 子に エマせんせいの つかいかた（ふさがない カード） */}
-      <FirstTimeGuide lessonsCleared={lessonsCleared} />
+      <FirstTimeGuide lessonsCleared={lessonsCleared} learnerRef={data.learnerRef} />
 
       {/* FINAL 8: おためしが おわって 申し込みが ない（課金が 有効な ときだけ）。きろくは のこる */}
       {data.planLocked && (

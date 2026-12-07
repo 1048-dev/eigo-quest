@@ -22,6 +22,14 @@ export function notifyAccountChanged() {
   if (typeof window !== "undefined") window.dispatchEvent(new Event(ACCOUNT_EVENT));
 }
 
+/**
+ * 改善ループ 6: 子どもの 画面に もどった → 「おうちの方」エリアを しめる（つぎは 暗証番号から）。
+ * とどかなくても 子どもの 画面は いつも 暗証番号を きく。サーバー側も 10分 つかわなければ しまる
+ */
+export async function lockParentArea(): Promise<void> {
+  await apiRequest("/api/parent/verify-pin", AuthResultResponseSchema, { method: "DELETE", body: "{}" }).catch(() => undefined);
+}
+
 export function rememberTrial() {
   if (typeof document === "undefined") return;
   document.cookie = `${TRIAL_COOKIE}=1; path=/; max-age=${60 * 60 * 24 * 365}; samesite=lax`;

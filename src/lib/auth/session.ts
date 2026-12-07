@@ -10,7 +10,9 @@ import { prisma } from "@/lib/db";
 
 export const SESSION_TTL_MS = 30 * 86_400_000; // 30日
 export const SESSION_ROTATE_AFTER_MS = 86_400_000; // 1日たったら入れ替える
-export const PIN_UNLOCK_MS = 10 * 60_000; // 保護者PINを入れてから10分は「おうちの方」エリアを開けたまま
+export const PIN_UNLOCK_MS = 10 * 60_000; // 保護者PINを入れてから（改善ループ 6: さいごに「おうちの方」エリアを使ってから）10分は開けたまま
+/** つかって いる あいだは 時間を のばす。1分に 1回だけ 書く */
+const PIN_TOUCH_AFTER_MS = 60_000;
 /**
  * ふだんの入れ替え（1日ごと）では、古いトークンをすぐ消さずにこの時間だけ使えるようにする。
  * 同じ画面から同時に出ているリクエスト（例: me で入れ替え中にレッスン完了）が古い cookie のままでも、
@@ -137,6 +139,19 @@ export const LINE_REAUTH_MS = 10 * 60_000;
 export function isLineReauthFresh(session: Pick<SessionRecord, "lineReauthAt">, now = new Date()): boolean {
   const t = session.lineReauthAt?.getTime();
   return t != null && now.getTime() - t >= 0 && now.getTime() - t < LINE_REAUTH_MS;
+}
+
+/** 「おうちの方」エリアを つかって いる → しまる 時間を のばす（まえは 設定の とちゅうでも 10分で しめ出された）。だめでも いまの 操作は つづける */
+export async function touchPinUnlock(session: Pick<SessionRecord, "id" | "pinVerifiedAt">, now = new Date()): Promise<void> {
+  const t = session.pinVerifiedAt;
+  if (!t || now.getTime() - t.getTime() < PIN_TOUCH_AFTER_MS) return;
+  // 読んだ 時刻の ままの ときだけ（同時に しめた 鍵を また あけない）
+  await prisma.session.updateMany({ where: { id: session.id, pinVerifiedAt: t }, data: { pinVerifiedAt: now } }).catch(() => undefined);
+}
+
+/** 子どもに わたす → 「おうちの方」エリアを しめる */
+export async function lockPin(sessionId: string): Promise<void> {
+  await prisma.session.updateMany({ where: { id: sessionId }, data: { pinVerifiedAt: null } });
 }
 
 export function isPinUnlocked(session: Pick<SessionRecord, "pinVerifiedAt">, now = new Date()): boolean {

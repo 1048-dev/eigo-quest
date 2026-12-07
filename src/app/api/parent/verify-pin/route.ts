@@ -2,7 +2,7 @@ import { prisma } from "@/lib/db";
 import { requireParent } from "@/lib/auth";
 import { authFail, authOk, parseBody, tooManyAttempts, withAuthApi, WRONG_PIN_JA } from "@/lib/auth/api";
 import { pinDayLimiter, pinLimiter } from "@/lib/auth/rateLimit";
-import { PIN_UNLOCK_MS } from "@/lib/auth/session";
+import { lockPin, PIN_UNLOCK_MS } from "@/lib/auth/session";
 import { VerifyPinRequestSchema } from "@/lib/api/contracts";
 import { verifyParentPin } from "@/lib/services/parentService";
 
@@ -25,4 +25,14 @@ export const POST = withAuthApi("verify-pin", async (req) => {
   const now = new Date();
   await prisma.session.update({ where: { id: ctx.session.id }, data: { pinVerifiedAt: now } });
   return authOk({ unlockedUntil: new Date(now.getTime() + PIN_UNLOCK_MS).toISOString() });
+});
+
+/**
+ * DELETE /api/parent/verify-pin — 「おうちの方」エリアを しめる（子どもの 画面に もどった とき）。
+ * 改善ループ 6: まえは 10分の あいだ、端末を わたされた 子どもが 暗証番号なしで 入れた（きょうだいの 記録も 消せた）。暗証番号は いらない
+ */
+export const DELETE = withAuthApi("lock-pin", async () => {
+  const ctx = await requireParent();
+  await lockPin(ctx.session.id);
+  return authOk({ unlockedUntil: null });
 });

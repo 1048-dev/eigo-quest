@@ -11,7 +11,7 @@ import { usePathname, useRouter } from "next/navigation";
 import { useCallback, useEffect, useState } from "react";
 import { ChildResponseSchema, type AuthMeResponse } from "@/lib/api/contracts";
 import { hasAccountMark } from "@/lib/auth/accountMark";
-import { ACCOUNT_EVENT, avatarFor, fetchMe, notifyAccountChanged, sendJson } from "@/lib/auth/client";
+import { ACCOUNT_EVENT, avatarFor, fetchMe, lockParentArea, notifyAccountChanged, sendJson } from "@/lib/auth/client";
 import type { AvatarCharacter } from "@/lib/domain/avatars";
 import { AvatarSheet } from "./AvatarPicker";
 import { ChildAvatar } from "./ChildAvatar";
@@ -43,7 +43,10 @@ export function AccountBar() {
   const [avatarError, setAvatarError] = useState<string | null>(null);
 
   const load = useCallback(() => {
-    void fetchMe().then((r) => setMe(r.ok && r.data.loggedIn ? r.data : { ...r.data, loggedIn: false }));
+    void fetchMe().then((r) => {
+      setMe(r.ok && r.data.loggedIn ? r.data : { ...r.data, loggedIn: false });
+      if (r.ok && r.data.pinUnlocked) void lockParentArea();
+    });
   }, []);
 
   useEffect(() => {
@@ -76,7 +79,8 @@ export function AccountBar() {
     );
   }
 
-  const openParent = () => (me.pinUnlocked ? router.push("/parent") : setPinOpen(true));
+  // 子どもの 画面からは いつも 暗証番号（改善ループ 6）
+  const openParent = () => setPinOpen(true);
   const index = me.children.indexOf(child);
   const current = avatarFor(child.id, index, child.avatarCharacter).id as AvatarCharacter;
 

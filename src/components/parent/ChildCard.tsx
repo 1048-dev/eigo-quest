@@ -6,6 +6,7 @@ import { ChildAvatar } from "@/components/account/ChildAvatar";
 import { FormMessage, inputClass, TextField } from "@/components/account/Form";
 import { Gauge } from "@/components/game/StatusBoard";
 import { YearlyResultCard } from "@/components/yearly/YearlyResultCard";
+import { SkillsPanel } from "@/components/parent/SkillsPanel";
 import { ReportLinks, WeeklyPanel } from "@/components/parent/WeeklyPanel";
 import { AUTH_LIMITS, ChildResponseSchema, ParentSettingsResponseSchema, AuthResultResponseSchema, type ChildOverview } from "@/lib/api/contracts";
 import { avatarFor, sendJson } from "@/lib/auth/client";
@@ -28,13 +29,12 @@ export function formatStudyDate(d: string | null, today = new Date()): string {
   return `${Number(m[2])}月${Number(m[3])}日${rel ? `（${rel}）` : ""}`;
 }
 
-export function ChildCard({ child, index, birthYear: initialBirthYear, guard, onChanged, onShowRadar }: {
+export function ChildCard({ child, index, birthYear: initialBirthYear, guard, onChanged }: {
   child: ChildOverview;
   index: number;
   birthYear: number | null;
   guard: Guard;
   onChanged: (msg?: string) => void;
-  onShowRadar: (id: string) => void;
 }) {
   const [mode, setMode] = useState<"view" | "edit" | "remove">("view");
   const [nickname, setNickname] = useState(child.nickname);
@@ -43,6 +43,9 @@ export function ChildCard({ child, index, birthYear: initialBirthYear, guard, on
   const [avatar, setAvatar] = useState<AvatarCharacter>(initialAvatar);
   const [birthYear, setBirthYear] = useState<string>(initialBirthYear ? String(initialBirthYear) : "");
   const [limit, setLimit] = useState<string>(child.dailyLessonLimit ? String(child.dailyLessonLimit) : "");
+  /** サーバーに 入って いる 回数（えらんだ だけの 値では ない） */
+  const [savedLimit, setSavedLimit] = useState<number | null>(child.dailyLessonLimit);
+  const [showSkills, setShowSkills] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [ok, setOk] = useState<string | null>(null);
@@ -55,8 +58,8 @@ export function ChildCard({ child, index, birthYear: initialBirthYear, guard, on
     setError(null); setOk(null);
     const r = await sendJson("PATCH", "/api/parent/settings", ParentSettingsResponseSchema, { dailyLessonLimit: { childId: child.id, limit: value ? Number(value) : null } });
     if (!guard(r)) return;
-    if (r.ok && r.data.ok) setOk(value ? `1日 ${value}回までにしました。` : "回数の制限をなくしました。");
-    else { setError(r.error ?? "保存できませんでした。"); setLimit(child.dailyLessonLimit ? String(child.dailyLessonLimit) : ""); }
+    if (r.ok && r.data.ok) { setSavedLimit(value ? Number(value) : null); setOk(value ? `1日 ${value}回までにしました。` : "回数の制限をなくしました。"); }
+    else { setError(r.error ?? "保存できませんでした。"); setLimit(savedLimit ? String(savedLimit) : ""); }
   };
 
   const saveEdit = async (ev: FormEvent) => {
@@ -115,7 +118,7 @@ export function ChildCard({ child, index, birthYear: initialBirthYear, guard, on
         {[
           { k: "連続学習", v: `${child.streakDays}日`, s: `最長 ${child.longestStreak}日` },
           { k: "総合習得率", v: `${child.masteryOverall}%`, s: "6つの力の平均" },
-          { k: "今日のレッスン", v: `${child.lessonsToday}回`, s: child.dailyLessonLimit ? `上限 ${child.dailyLessonLimit}回` : "上限なし" },
+          { k: "今日のレッスン", v: `${child.lessonsToday}回`, s: savedLimit ? `上限 ${savedLimit}回` : "上限なし" },
         ].map((x) => (
           <div key={x.k} className="rounded-xl border border-[var(--gold)]/50 bg-black/25 px-1 py-1.5">
             <dt className="text-[10px] font-bold text-[var(--on-dark-2)]">{x.k}</dt>
@@ -156,9 +159,10 @@ export function ChildCard({ child, index, birthYear: initialBirthYear, guard, on
 
       {child.reports && <ReportLinks childId={child.id} reports={child.reports} />}
 
-      <button type="button" onClick={() => onShowRadar(child.id)} className="mt-3 w-full rounded-xl border border-[var(--sky)]/60 bg-[var(--sky)]/10 py-2 text-sm font-black text-[var(--sky)] hover:bg-[var(--sky)]/20">
-        6つの力のレーダーを見る →
+      <button type="button" onClick={() => setShowSkills((v) => !v)} aria-expanded={showSkills} className="mt-3 w-full rounded-xl border border-[var(--sky)]/60 bg-[var(--sky)]/10 py-2 text-sm font-black text-[var(--sky)] hover:bg-[var(--sky)]/20">
+        6つの力のレーダーを{showSkills ? "閉じる ▲" : "見る ▼"}
       </button>
+      {showSkills && <SkillsPanel childId={child.id} guard={guard} />}
 
       <div className="mt-3 flex items-center gap-2 rounded-xl bg-black/25 p-2">
         <label htmlFor={`limit-${child.id}`} className="flex-1 text-sm font-bold">1日のレッスン回数</label>
@@ -187,7 +191,7 @@ export function ChildCard({ child, index, birthYear: initialBirthYear, guard, on
           <TextField label="生まれ年（西暦・任意）" inputMode="numeric" placeholder="例：2018" maxLength={4} value={birthYear} onChange={(e) => setBirthYear(e.target.value.normalize("NFKC").replace(/\D/g, ""))} />
           <div className="flex gap-2">
             <button type="submit" className="btn btn-coin flex-1 !py-2" disabled={busy}>保存</button>
-            <button type="button" className="btn btn-ghost flex-1 !py-2" onClick={() => { setMode("view"); setNickname(child.nickname); setGrade(child.schoolGrade ?? 1); setAvatar(initialAvatar); setError(null); }}>やめる</button>
+            <button type="button" className="btn btn-ghost flex-1 !py-2" onClick={() => { setMode("view"); setNickname(child.nickname); setGrade(child.schoolGrade ?? 1); setAvatar(initialAvatar); setBirthYear(initialBirthYear ? String(initialBirthYear) : ""); setError(null); }}>やめる</button>
           </div>
         </form>
       )}

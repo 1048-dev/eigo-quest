@@ -196,8 +196,8 @@ async function flow() {
 
     // レーダーへのリンク
     await page.getByRole("button", { name: /レーダーを見る/ }).first().click();
-    await page.waitForURL("**/dashboard");
-    check("レーダーのリンクで ステータス画面へ", true);
+    await page.getByTestId("skills-panel").waitFor();
+    check("レーダーを おうちの方の ページの 中で ひらく", true);
 
     // PIN 未入力で /parent を直接開くと PIN パッド（別のブラウザで新しくログイン）
     const page2 = await newPage(BASE);

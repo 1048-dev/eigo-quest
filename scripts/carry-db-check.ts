@@ -135,6 +135,7 @@ async function flow() {
   check("子どもが じぶんで 顔を かえる", av.status === 200 && av.body.child?.avatarCharacter === "birimo", av.body);
   const me = await a.req("GET", "/api/auth/me");
   check("me に えらんだ顔", me.body.children?.[0]?.avatarCharacter === "birimo", me.body.children);
+  await a.req("POST", "/api/parent/verify-pin", { pin: "1111" }); // 改善ループ 6: 子どもを えらぶと しまる
   const ov = await a.req("GET", "/api/parent/overview");
   check("ようすにも えらんだ顔", ov.body.children?.[0]?.avatarCharacter === "birimo", ov.body.children?.[0]);
 

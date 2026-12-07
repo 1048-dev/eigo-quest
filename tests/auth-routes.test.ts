@@ -280,6 +280,9 @@ describe("子ども（追加・選ぶ・変更・削除）と PIN", () => {
     expect(list.body.children.map((c: { id: string }) => c.id)).toEqual([c1, c2]);
     expect(list.body.selectedChildId).toBe(c2);
 
+    // 改善ループ 6: 子どもを えらぶと「おうちの方」は しまる → もういちど 暗証番号
+    expect((await call(child.PATCH, "PATCH", { nickname: "ハナコ" }, { id: c2 })).body.code).toBe("PIN_REQUIRED");
+    await call(verifyPin.POST, "POST", { pin: A.pin });
     const up = await call(child.PATCH, "PATCH", { nickname: "ハナコ", birthYear: null }, { id: c2 });
     expect(up.body.child).toMatchObject({ nickname: "ハナコ", schoolGrade: 5, birthYear: null });
     expect((await call(child.PATCH, "PATCH", {}, { id: c2 })).status).toBe(400);

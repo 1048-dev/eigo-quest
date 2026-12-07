@@ -119,6 +119,7 @@ async function flow() {
   const done = await a.req("POST", "/api/lessons/1/complete", { quizScore: 1, logs: [] });
   check("レッスン1完了（DB に記録・コイン）", done.status === 200 && done.body.ok === true && !done.body.offline && (done.body.reward?.total ?? 0) > 0, done.body);
 
+  await a.req("POST", "/api/parent/verify-pin", { pin: A.pin }); // 改善ループ 6: 子どもを えらぶと しまる
   const ov = await a.req("GET", "/api/parent/overview");
   const row = (ov.body.children ?? []).find((c: any) => c.id === childId || c.child?.id === childId) ?? ov.body.children?.[0];
   const rowB = (ov.body.children ?? []).find((c: any) => c.id === childB || c.child?.id === childB) ?? ov.body.children?.[1];
@@ -136,11 +137,13 @@ async function flow() {
   check("B のマップは B の名前・コイン 0", mapB.body.user?.nickname === "ハナコ" && mapB.body.user?.coins === 0, mapB.body.user);
   const doneB = await a.req("POST", "/api/lessons/1/complete", { quizScore: 0.8, logs: [] });
   check("B もレッスン1を完了できる", doneB.status === 200 && doneB.body.ok === true && !doneB.body.offline, doneB.body);
+  await a.req("POST", "/api/parent/verify-pin", { pin: A.pin }); // 改善ループ 6: 子どもを えらぶと しまる
   const ov2 = await a.req("GET", "/api/parent/overview");
   const counts = (ov2.body.children ?? []).map((c: any) => c.lessonsDone);
   check("ようす: A・B それぞれレッスン1", JSON.stringify(counts) === "[1,1]", ov2.body.children);
   await a.req("POST", `/api/children/${childId}/select`);
 
+  await a.req("POST", "/api/parent/verify-pin", { pin: A.pin }); // 改善ループ 6: 子どもを えらぶと しまる
   const lim = await a.req("PATCH", "/api/parent/settings", { dailyLessonLimit: { childId, limit: 1 } });
   check("回数制限を 1 に", lim.status === 200 && lim.body.settings?.dailyLessonLimits?.[childId] === 1, lim.body);
   const blocked = await a.req("GET", "/api/lessons/2");

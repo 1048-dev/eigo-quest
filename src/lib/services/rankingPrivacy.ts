@@ -4,11 +4,15 @@
  *  - フレンド（フレンドコードで おたがいに つないだ 子）と 自分は そのまま
  *  - 内部の userId は ブラウザに 出さない（行の キーは 順位から つくる・自分の 行だけ isMe）
  */
+import { isAvatarCharacter, type AvatarCharacter } from "@/lib/domain/avatars";
+
 export interface RankingRowIn {
   rank: number;
   userId: string;
   nickname: string;
   value: number;
+  /** 子どもが えらんだ 顔（4つの キャラクターの どれか。だれかは わからない） */
+  avatar?: string | null;
 }
 
 export interface RankingRowOut {
@@ -17,6 +21,7 @@ export interface RankingRowOut {
   isMe: boolean;
   nickname: string;
   value: number;
+  avatar: AvatarCharacter | null;
 }
 
 export function maskNickname(nickname: string): string {
@@ -33,6 +38,7 @@ export function publicRankingRows(rows: RankingRowIn[], meId: string, scope: "na
       isMe,
       nickname: isMe || scope === "friends" ? r.nickname : maskNickname(r.nickname),
       value: r.value,
+      avatar: isAvatarCharacter(r.avatar) ? r.avatar : null,
     };
   });
 }

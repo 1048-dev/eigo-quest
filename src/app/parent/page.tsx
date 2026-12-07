@@ -9,11 +9,13 @@
  *  - LINE だけで登録した保護者（パスワードなし）は、本人確認に暗証番号を使い、パスワードの変更は出さない
  *  - FINAL 7: ページ内の目次、お子さまごとの「この1週間」（7日のしるし・ならった単元・これから学ぶ単元）と
  *    学習レポート／1か月ワークブックの PDF、ご利用プラン・解約・退会のながれ（やめる前に → 理由（任意）→ 2段階の確認）
+ *  - 改善ループ 6: 6つの力は この ページの 中で 見る（あそぶ 子を かえない）・お知らせは いま 見て いる ところに 出す・
+ *    ようすが 読めない ときに「登録されていません」と 出さない・子どもの 画面に もどると しまる（AccountBar・/who・select API）
  * どの API でも PIN の期限切れ（PIN_REQUIRED）なら暗証番号パッドに戻り、ログイン切れならログイン画面へ。
  */
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
-import { Suspense, useCallback, useEffect, useState } from "react";
+import { Suspense, useCallback, useEffect, useRef, useState } from "react";
 import { AccountHeader, FormMessage } from "@/components/account/Form";
 import { PinPad } from "@/components/account/PinPad";
 import { ChildCard, type Guard } from "@/components/parent/ChildCard";
@@ -23,13 +25,19 @@ import { AddChildForm,AddEmailForm, ChangePasswordForm, ChangePinForm, LineMonth
 import { CancelFlow } from "@/components/parent/CancelFlow";
 import { apiGet } from "@/lib/api/client";
 import {
-  AUTH_LIMITS, AuthResultResponseSchema, ChildResponseSchema, ParentOverviewResponseSchema,
+  AUTH_LIMITS, AuthResultResponseSchema, ParentOverviewResponseSchema,
   type AuthMeResponse, type ChildOverview,
 } from "@/lib/api/contracts";
 import { avatarFor, codeOf, fetchMe, isAccountOffline, notifyAccountChanged, sendJson } from "@/lib/auth/client";
 import { lineNotice } from "@/lib/auth/lineMessages";
 
-type Phase = "loading" | "locked" | "ready" | "offline" | "deleted";
+type Phase = "loading" | "locked" | "ready" | "offline" | "failed" | "deleted";
+
+/** /api/parent/report を タブで ひらいて だめだった とき（?pdf=…） */
+const PDF_NOTICE: Record<string, string> = {
+  retry: "学習レポートを開けませんでした。お手数ですが、お子さまのカードからもう一度「学習レポート」を押してください。",
+  many: "学習レポートを続けて開きすぎました。10分ほど待ってから、もう一度お試しください。",
+};
 
 export default function ParentPageWrapper() {
   return (
@@ -50,7 +58,10 @@ function ParentPage() {
   const [notice, setNotice] = useState<string | null>(
     params.get("welcome") === "1" ? "ご登録ありがとうございます。まずはお子さまを追加してください。" : lineMsg?.kind === "ok" ? lineMsg.text : null,
   );
-  const [error, setError] = useState<string | null>(lineMsg?.kind === "error" ? lineMsg.text : null);
+  const [error, setError] = useState<string | null>(lineMsg?.kind === "error" ? lineMsg.text : PDF_NOTICE[params.get("pdf") ?? ""] ?? null);
+  /** お子さまを 追加した すぐ あと → つぎに する ことの ボタン */
+  const [added, setAdded] = useState(false);
+  const loaded = useRef(false);
 
   /** API の結果を見て、PIN 切れ・ログイン切れ・DB 停止なら画面を切りかえる。続けてよければ true */
   const guard: Guard = useCallback((r) => {
@@ -75,7 +86,9 @@ function ParentPage() {
     if (!m.data.pinUnlocked) { setPhase("locked"); return; }
     const o = await apiGet("/api/parent/overview", ParentOverviewResponseSchema);
     if (!guard(o)) return;
-    if (!o.ok) { setError(o.error ?? "情報を読み込めませんでした。"); setPhase("ready"); return; }
+    // まだ 1回も 読めて いない のに 空の 一覧を 出すと「お子さまの 登録が きえた」ように 見える
+    if (!o.ok) { setError(o.error ?? "情報を読み込めませんでした。"); setPhase(loaded.current ? "ready" : "failed"); return; }
+    loaded.current = true;
     setChildren(o.data.children);
     setPhase("ready");
   }, [guard, router]);
@@ -84,19 +97,16 @@ function ParentPage() {
 
   const refresh = (msg?: string) => {
     setNotice(msg ?? null);
+    setError(null);
+    setAdded(false);
     notifyAccountChanged();
     void loadData();
   };
 
-  const showRadar = async (id: string) => {
-    const r = await sendJson("POST", `/api/children/${encodeURIComponent(id)}/select`, ChildResponseSchema);
-    if (!guard(r)) return;
-    if (r.ok && r.data.ok) { notifyAccountChanged(); router.push("/dashboard"); }
-    else setError(r.error ?? "表示できませんでした。");
-  };
-
   const logout = async () => {
-    await sendJson("POST", "/api/auth/logout", AuthResultResponseSchema);
+    const r = await sendJson("POST", "/api/auth/logout", AuthResultResponseSchema);
+    // サーバーに とどかない → cookie は のこって いる。できた ように 見せない
+    if (!r.ok) { setNotice(null); setError("ログアウトできませんでした。電波の状態を確認して、もう一度お試しください。"); return; }
     notifyAccountChanged();
     router.replace("/welcome");
   };
@@ -111,6 +121,19 @@ function ParentPage() {
           <p className="font-bold">ただいまアカウント機能を利用できません。しばらくしてからもう一度お試しください。</p>
           <p className="mt-1 text-sm text-[var(--ink-2)]">おためしモードはそのまま遊べます。</p>
           <button type="button" className="btn btn-coin mt-4 w-full" onClick={() => { setPhase("loading"); void loadData(); }}>もう一度読み込む</button>
+        </section>
+      </div>
+    );
+  }
+
+  if (phase === "failed") {
+    return (
+      <div className="pb-6">
+        <AccountHeader title="おうちの方のページ" back={{ href: "/who", label: "お子さまの画面へ" }} />
+        <section className="card space-y-4 p-5">
+          <FormMessage error={error} />
+          <p className="text-sm">お子さまのようすを読み込めませんでした。登録や学習の記録が消えたわけではありません。</p>
+          <button type="button" className="btn btn-coin w-full" onClick={() => { setError(null); setPhase("loading"); void loadData(); }}>もう一度読み込む</button>
         </section>
       </div>
     );
@@ -149,7 +172,16 @@ function ParentPage() {
     <div className="space-y-5 pb-6">
       <AccountHeader title="おうちの方のページ" sub={loginAs} back={{ href: "/who", label: "お子さまの画面へ" }} />
 
-      <FormMessage error={error} ok={notice} />
+      {/* 長い ページの どこに いても 見える ところに（まえは いちばん 上だけで、2人めを 編集しても 保存できたか わからなかった） */}
+      {(error || notice) && (
+        <div className="sticky top-2 z-30 rounded-xl bg-[#14100a] shadow-[0_6px_18px_rgba(0,0,0,.6)]" data-testid="parent-notice">
+          <FormMessage error={error} ok={notice} />
+          <div className="flex items-center justify-end gap-3 p-2">
+            {!error && added && <Link href="/who" className="btn btn-coin flex-1 !py-2 text-center text-sm" data-testid="start-playing">お子さまの画面へ（あそびはじめる）</Link>}
+            <button type="button" className="px-2 py-1 text-xs font-bold text-[var(--on-dark-2)] underline underline-offset-4" onClick={() => { setError(null); setNotice(null); setAdded(false); }}>とじる</button>
+          </div>
+        </div>
+      )}
 
       {/* FINAL 7: ページ内の 目次（長い ページで 設定・解約を さがしやすく） */}
       <nav aria-label="このページの目次" className="flex flex-wrap gap-2 text-xs">
@@ -170,7 +202,7 @@ function ParentPage() {
         </div>
         {children.length === 0 && !showAdd && <p className="card p-4 text-sm">まだお子さまが登録されていません。「お子さまを追加」から登録してください。</p>}
         {children.map((c, i) => (
-          <ChildCard key={`${c.id}-${c.nickname}-${c.schoolGrade}-${c.dailyLessonLimit}-${c.avatarCharacter}`} child={c} index={i} birthYear={birthYears.get(c.id) ?? null} guard={guard} onChanged={refresh} onShowRadar={(id) => void showRadar(id)} />
+          <ChildCard key={`${c.id}-${c.nickname}-${c.schoolGrade}-${c.dailyLessonLimit}-${c.avatarCharacter}`} child={c} index={i} birthYear={birthYears.get(c.id) ?? null} guard={guard} onChanged={refresh} />
         ))}
       </section>
 
@@ -182,7 +214,7 @@ function ParentPage() {
         {!canAdd ? (
           <p className="mt-2 text-sm text-[var(--ink-2)]">登録できるお子さまは{AUTH_LIMITS.maxChildren}人までです。</p>
         ) : showAdd ? (
-          <div className="mt-3"><AddChildForm guard={guard} siblings={children.map((c, i) => avatarFor(c.id, i, c.avatarCharacter).id)} onAdded={(msg) => { setShowAdd(false); refresh(msg); }} onCancel={children.length > 0 ? () => setShowAdd(false) : undefined} /></div>
+          <div className="mt-3"><AddChildForm guard={guard} siblings={children.map((c, i) => avatarFor(c.id, i, c.avatarCharacter).id)} onAdded={(msg) => { setShowAdd(false); refresh(msg); setAdded(true); }} onCancel={children.length > 0 ? () => setShowAdd(false) : undefined} /></div>
         ) : (
           <button type="button" className="btn btn-coin mt-3 w-full" onClick={() => setShowAdd(true)}>＋ お子さまを追加</button>
         )}

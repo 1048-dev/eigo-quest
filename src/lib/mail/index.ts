@@ -80,6 +80,15 @@ export function isMailDeliverable(env: Env = process.env): boolean {
   return mailConfig(env).provider !== "outbox";
 }
 
+/**
+ * いま メールを たのまれたら 送れる（手元の 確認の outbox も ふくむ）か。sendMail が「送りません」に なる 条件と おなじ。
+ * 改善ループ 6: 送れないのに「お送りしました」と 出さない
+ */
+export function canSendMail(env: Env = process.env): boolean {
+  if (isMailDeliverable(env)) return true;
+  return env.NODE_ENV !== "production" || (env.MAIL_PROVIDER?.trim().toLowerCase() === "outbox" && !env.VERCEL);
+}
+
 type Fetch = typeof fetch;
 
 async function sendResend(cfg: MailConfig, m: MailMessage, fetchImpl: Fetch): Promise<MailResult> {
@@ -143,9 +152,7 @@ export async function sendMail(m: MailMessage, opts: { env?: Env; fetchImpl?: Fe
   if (cfg.provider === "smtp") return sendSmtp(cfg, m);
   // FINAL 8 セキュリティ: 本番（NODE_ENV=production）では、MAIL_PROVIDER=outbox と はっきり 書いた とき（手元の 確認スクリプト）
   // 以外は ファイルに 書かない（再設定リンクの トークンを サーバーの ディスクに のこさない）。送らずに MailError
-  const env = opts.env ?? process.env;
-  const explicitOutbox = env.MAIL_PROVIDER?.trim().toLowerCase() === "outbox";
-  if (env.NODE_ENV === "production" && (!explicitOutbox || env.VERCEL)) {
+  if (!canSendMail(opts.env)) {
     console.warn(`[mail] メールの 送り方が 設定されて いないため 送りません（${cfg.fallbackReason ?? "no provider"}。MAIL_PROVIDER=resend などを 設定。docs/final/EMAIL-LINE.md）`);
     throw new MailError("outbox", "not configured in production");
   }

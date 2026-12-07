@@ -14,7 +14,7 @@ import { prisma, isDbUp } from "@/lib/db";
 import { clearSessionToken, readSessionToken, writeSessionToken } from "./cookies";
 import { getOrCreateTrialLearner, currentTrialLearner } from "./trialLearner";
 import { parentHasAccess } from "@/lib/billing/service";
-import { createSession, destroySession, isPinUnlocked, purgeExpiredSessions, readSession, ROTATE_GRACE_MS, rotateSession, type SessionRecord } from "./session";
+import { createSession, destroySession, isPinUnlocked, purgeExpiredSessions, readSession, ROTATE_GRACE_MS, rotateSession, touchPinUnlock, type SessionRecord } from "./session";
 
 /** seed のデモ用（共有）。run5 から あそぶときには 使わない（seed・古いデータの ためだけに のこす） */
 export const DEMO_USER_ID = "demo-user";
@@ -168,5 +168,6 @@ export async function endSession(): Promise<void> {
 export async function requireParentArea(now = new Date()): Promise<AuthContext> {
   const ctx = await requireParent(now);
   requirePinUnlocked(ctx, now);
+  await touchPinUnlock(ctx.session, now);
   return ctx;
 }

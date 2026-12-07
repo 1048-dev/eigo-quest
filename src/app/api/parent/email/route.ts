@@ -2,6 +2,8 @@ import { requireParentArea } from "@/lib/auth";
 import { authFail, authOk, parseBody, tooManyAttempts, withAuthApi } from "@/lib/auth/api";
 import { emailAddLimiter } from "@/lib/auth/rateLimit";
 import { AddEmailRequestSchema, PASSWORD_RULES_JA } from "@/lib/api/contracts";
+import { MAIL_UNAVAILABLE_ADD_JA } from "@/lib/auth/recoveryMessages";
+import { canSendMail } from "@/lib/mail";
 import { runAfterResponse } from "@/lib/mail/background";
 import { canAddEmail, mailLinkBase, requestEmailAddition } from "@/lib/services/accountRecoveryService";
 
@@ -20,6 +22,8 @@ export const POST = withAuthApi("parent-email-add", async (req) => {
   }
   const pre = await canAddEmail(ctx.parent.id);
   if (!pre.ok) return authFail("このアカウントには、すでにメールアドレスが登録されています。", 409, "HAS_EMAIL");
+
+  if (!canSendMail()) return authFail(MAIL_UNAVAILABLE_ADD_JA, 501, "MAIL_UNAVAILABLE");
 
   const limit = await emailAddLimiter.hit(`email-add:${ctx.parent.id}`);
   if (!limit.ok) return tooManyAttempts(limit.retryAfterSec);

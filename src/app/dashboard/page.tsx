@@ -59,7 +59,7 @@ export default function DashboardPage() {
 
       <OfflineNote show={offline} />
 
-      <StatusBoard playerName={user.nickname} coins={user.coins} streakDays={user.streakDays}
+      <StatusBoard playerName={user.nickname} avatar={user.avatar} coins={user.coins} streakDays={user.streakDays}
         lessonsCleared={d.lessonsCompleted} totalLessons={d.totalLessons} line={line}
         extra={[
           { label: k("ぜんぶの 力", "ぜんぶの ちから"), value: `${d.overall}%` },

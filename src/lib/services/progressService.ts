@@ -419,16 +419,25 @@ export async function getDashboard(userId: string, now = new Date()) {
 // ---------------------------------------------------------------------------
 // ランキング（週間コイン / 連続日数）
 // ---------------------------------------------------------------------------
+/** 自分・おなじ 家の きょうだい・フレンド。改善ループ 6: フレンドを ふやす 画面は まだ ないので、まえは いつも 自分 1人だけだった */
+async function familyAndFriends(userId: string): Promise<string[]> {
+  const [me, friends] = await Promise.all([
+    prisma.user.findUnique({ where: { id: userId }, select: { parentId: true } }),
+    prisma.friendship.findMany({ where: { userId } }),
+  ]);
+  // おためし（保護者なし）は parentId が null。null で さがすと ほかの おためしが ぜんぶ 出る
+  const siblings = me?.parentId ? await prisma.user.findMany({ where: { parentId: me.parentId }, select: { id: true } }) : [];
+  return [...new Set([userId, ...siblings.map((s) => s.id), ...friends.map((f) => f.friendId)])];
+}
+
 export async function getRanking(userId: string, scope: "national" | "friends", metric: "coins" | "streak", now = new Date()) {
-  const friendIds = scope === "friends"
-    ? [userId, ...(await prisma.friendship.findMany({ where: { userId } })).map((f) => f.friendId)]
-    : undefined;
+  const friendIds = scope === "friends" ? await familyAndFriends(userId) : undefined;
   // 端末ごとの おためし学習者（run5）は 全国ランキングに のせない（自分だけは見える）
   const visible = { OR: [{ isTrial: false }, { id: userId }] };
   if (metric === "streak") {
     // きのう・きょう べんきょうした 子だけ（改善ループ 5: まえは やめた 子の 古い れんぞくが ずっと 上に のこった）
-    const users = await prisma.user.findMany({ where: { ...(friendIds ? { id: { in: friendIds } } : {}), ...visible, lastStudyDate: { gte: localDate(new Date(now.getTime() - 86_400_000)) } }, orderBy: { streakDays: "desc" }, take: 50, select: { id: true, nickname: true, streakDays: true, avatar: true } });
-    return users.map((u, i) => ({ rank: i + 1, userId: u.id, nickname: u.nickname, value: u.streakDays, avatar: u.avatar }));
+    const users = await prisma.user.findMany({ where: { ...(friendIds ? { id: { in: friendIds } } : {}), ...visible, lastStudyDate: { gte: localDate(new Date(now.getTime() - 86_400_000)) } }, orderBy: { streakDays: "desc" }, take: 50, select: { id: true, nickname: true, streakDays: true, avatarCharacter: true } });
+    return users.map((u, i) => ({ rank: i + 1, userId: u.id, nickname: u.nickname, value: u.streakDays, avatar: u.avatarCharacter }));
   }
   const weekAgo = new Date(now.getTime() - 7 * 86_400_000);
   const rows = await prisma.coinLedger.groupBy({
@@ -438,10 +447,10 @@ export async function getRanking(userId: string, scope: "national" | "friends", 
     orderBy: { _sum: { amount: "desc" } },
     take: 200,
   });
-  const users = await prisma.user.findMany({ where: { id: { in: rows.map((r) => r.userId) }, ...visible }, select: { id: true, nickname: true, avatar: true } });
+  const users = await prisma.user.findMany({ where: { id: { in: rows.map((r) => r.userId) }, ...visible }, select: { id: true, nickname: true, avatarCharacter: true } });
   return rows.flatMap((r) => {
     const u = users.find((x) => x.id === r.userId);
-    return u ? [{ userId: r.userId, nickname: u.nickname, value: r._sum.amount ?? 0, avatar: u.avatar }] : [];
+    return u ? [{ userId: r.userId, nickname: u.nickname, value: r._sum.amount ?? 0, avatar: u.avatarCharacter }] : [];
   }).slice(0, 50).map((r, i) => ({ rank: i + 1, ...r }));
 }
 

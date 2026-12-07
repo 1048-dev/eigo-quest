@@ -34,13 +34,13 @@ export default function RankingPage() {
     <div className="space-y-4">
       <HeroScene title="ランキング" subtitle={k("ぜんこくの冒険者と きそおう！", "ぜんこくの ぼうけんしゃと きそおう！")} variant="ranking" />
       <OfflineNote show={offline} note={k("ランキングは つながると見られるよ", "ランキングは つながると みられるよ")} />
-      <div className="flex gap-2"><Tab on={scope === "national"} onClick={() => setScope("national")}>ぜんこく</Tab><Tab on={scope === "friends"} onClick={() => setScope("friends")}>フレンド</Tab></div>
+      <div className="flex gap-2"><Tab on={scope === "national"} onClick={() => setScope("national")}>ぜんこく</Tab><Tab on={scope === "friends"} onClick={() => setScope("friends")}>かぞく</Tab></div>
       <div className="flex gap-2"><Tab on={metric === "coins"} onClick={() => setMetric("coins")}>こんしゅうの コイン</Tab><Tab on={metric === "streak"} onClick={() => setMetric("streak")}>{k("れんぞく日数", "れんぞく にっすう")}</Tab></div>
       <ol className="card rpg-rivets divide-y-2 divide-dashed divide-[var(--parchment-edge)]">
         {rows.map((r, i) => (
           <li key={r.userId} className={`flex items-center gap-3 p-3 ${r.isMe ? "bg-[var(--surface)]" : ""}`}>
             <span className="w-8 text-center text-xl font-black">{r.rank <= 3 ? ["🥇", "🥈", "🥉"][r.rank - 1] : r.rank}</span>
-            <Portrait id={AVATARS[i % AVATARS.length]} size={36} />
+            <Portrait id={r.avatar ?? AVATARS[i % AVATARS.length]} size={36} />
             <span className="flex-1 font-bold">{r.nickname}{r.isMe && <span className="ml-1 text-sm text-[var(--ink-2)]">（{k("自分", "じぶん")}）</span>}</span>
             <span className="font-black tabular-nums">{metric === "coins" ? `🪙 ${r.value}` : `🔥 ${r.value}${k("日", "にち")}`}</span>
           </li>

@@ -53,6 +53,8 @@ export const UserSummarySchema = z.object({
   nickname: str("ハル"),
   coins: num(0),
   streakDays: num(0),
+  /** 改善ループ 6: 子どもが えらんだ 顔（おためし・古い サーバーは なし） */
+  avatar: z.enum(AVATAR_CHARACTERS).nullable().optional().catch(null),
 });
 export type UserSummary = z.output<typeof UserSummarySchema>;
 export const DEFAULT_USER: UserSummary = { nickname: "ハル", coins: 0, streakDays: 0 };
@@ -104,6 +106,8 @@ export const MapResponseSchema = z.object({
   current: nullable(StageNodeSchema),
   arenas: safeArray(ArenaInfoSchema),
   user: nullable(UserSummarySchema),
+  /** 改善ループ 6: 子どもごとの しるし（はじめての 案内を きょうだいで わける） */
+  learnerRef: z.string().optional().catch(undefined),
   /** FINAL 8: 課金が 有効で、おためしが おわり 申し込みが ない（子どもは あたらしく あそべない。記録は のこる） */
   planLocked: z.boolean().optional().catch(undefined),
 });
@@ -147,7 +151,7 @@ export const RankingResponseSchema = z.object({
   ...META,
   scope: z.enum(["national", "friends"]).catch("national"),
   metric: z.enum(["coins", "streak"]).catch("coins"),
-  rows: safeArray(z.object({ rank: z.number(), userId: z.string(), isMe: z.boolean().catch(false).default(false), nickname: str("???"), value: num(0) })),
+  rows: safeArray(z.object({ rank: z.number(), userId: z.string(), isMe: z.boolean().catch(false).default(false), nickname: str("???"), value: num(0), avatar: z.enum(AVATAR_CHARACTERS).nullable().optional().catch(null) })),
 });
 export type RankingResponse = z.output<typeof RankingResponseSchema>;
 
@@ -835,7 +839,15 @@ export const ChildOverviewSchema = z.object({
 });
 export type ChildOverview = z.output<typeof ChildOverviewSchema>;
 
-export const ParentOverviewResponseSchema = z.object({ ...AUTH_META, children: safeArray(ChildOverviewSchema) });
+/** 改善ループ 6: ?skills=<子ども> の ときだけ（6つの力・推移・わすれかけの ことば） */
+export const ChildSkillsSchema = z.object({
+  scores: ScoresSchema.catch({ SCHOOL_TEST: 0, PHONICS: 0, LISTENING: 0, SPEAKING: 0, VOCABULARY: 0, WRITING: 0 }),
+  history: safeArray(z.object({ date: z.string(), overall: num(0) })),
+  weakest: safeArray(z.string()),
+});
+export type ChildSkills = z.output<typeof ChildSkillsSchema>;
+
+export const ParentOverviewResponseSchema = z.object({ ...AUTH_META, children: safeArray(ChildOverviewSchema), skills: nullable(ChildSkillsSchema) });
 export type ParentOverviewResponse = z.output<typeof ParentOverviewResponseSchema>;
 
 export const ParentSettingsSchema = z.object({

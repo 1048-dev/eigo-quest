@@ -13,7 +13,7 @@ import { PinDialog } from "@/components/account/PinPad";
 import { StandingFigure } from "@/components/characters/StandingArt";
 import { AUTH_LIMITS, ChildResponseSchema, type AuthMeResponse, type Child } from "@/lib/api/contracts";
 import { shouldOfferCarryOver, type ServerTrialStatus } from "@/lib/offline/trialLog";
-import { avatarFor, fetchMe, fetchTrialStatus, gradeLabel, notifyAccountChanged, startTrial, sendJson } from "@/lib/auth/client";
+import { avatarFor, fetchMe, fetchTrialStatus, gradeLabel, lockParentArea, notifyAccountChanged, startTrial, sendJson } from "@/lib/auth/client";
 import { hasAccountMark } from "@/lib/auth/accountMark";
 import { useK } from "@/lib/kana/KanaMode";
 
@@ -33,6 +33,8 @@ export default function WhoPage() {
       if (r.ok && r.data.parent?.needsPin) { router.replace("/setup-pin"); return; }
       setOffline(!r.ok || !!r.data.offline);
       setMe(r.data);
+      // おうちの方の ページから もどって きた → しめる（端末を 子どもに わたす）
+      if (r.ok && r.data.pinUnlocked) void lockParentArea();
     });
   }, [router]);
   useEffect(load, [load]);
@@ -58,10 +60,7 @@ export default function WhoPage() {
     load();
   };
 
-  const toParent = (target: "add" | "parent") => {
-    if (me?.pinUnlocked) router.push(target === "add" ? "/parent?add=1" : "/parent");
-    else setPinFor(target);
-  };
+  const toParent = (target: "add" | "parent") => setPinFor(target);
 
   const trial = () => void startTrial().then(() => router.push("/map"));
 
