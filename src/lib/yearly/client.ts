@@ -22,6 +22,8 @@ export interface YearlyState {
   availability: YearlyAvailability;
   /** 新しい 順 */
   history: YearlySummaryDto[];
+  /** 改善ループ 4: この 学習者の しるし（「つづきから」と、おくる ときの たしかめ）。つながらない ときは ない */
+  learnerRef?: string;
 }
 
 const localSummary = (r: YearlyResult, i: number): YearlySummaryDto => ({
@@ -31,7 +33,7 @@ const localSummary = (r: YearlyResult, i: number): YearlySummaryDto => ({
 export async function loadYearlyState(): Promise<YearlyState> {
   const r = await apiGet("/api/yearly", YearlyStatusResponseSchema);
   if (r.ok && !r.data.offline) {
-    return { offline: false, stage: r.data.stage, reachedLesson: r.data.reachedLesson, isTrial: r.data.isTrial, availability: r.data.availability, history: r.data.history };
+    return { offline: false, stage: r.data.stage, reachedLesson: r.data.reachedLesson, isTrial: r.data.isTrial, availability: r.data.availability, history: r.data.history, learnerRef: r.data.learnerRef };
   }
   const reachedLesson = reachedLessonFrom(Object.keys(readLocalProgress().lessons).map(Number));
   const local = readLocalYearly();
@@ -47,9 +49,15 @@ export async function loadYearlyState(): Promise<YearlyState> {
 
 export type SubmitOutcome =
   | { ok: true; result: YearlyResult; growth: YearlyGrowth | null; saved: boolean; messageJa: string }
-  | { ok: false; messageJa: string };
+  /** retry: きろくが とどいて いない（こたえは のこって いる → もういちど おくる）。code: サーバーの わけ（OTHER_CHILD など） */
+  | { ok: false; messageJa: string; retry?: boolean; code?: string };
 
-export async function submitYearlyTest(test: YearlyTest, answers: YearlyAnswers, offline: boolean): Promise<SubmitOutcome> {
+/**
+ * offline: はじめから つながって いない → この ブラウザで 採点。
+ * 改善ループ 4: つながって はじめた のに とどかない・DB に 入らなかった ときは、この 端末で 採点せずに retry を かえす
+ * （まえは ログインした 子の けっかも この 端末だけに のこり、保護者の ページにも 出なかった）
+ */
+export async function submitYearlyTest(test: YearlyTest, answers: YearlyAnswers, offline: boolean, learnerRef?: string): Promise<SubmitOutcome> {
   const scoreHere = (messageJa: string): SubmitOutcome => {
     const prev = readLocalYearly()[0];
     const result = buildResult(test, sanitizeAnswers(test, answers), localDate(new Date()));
@@ -58,18 +66,8 @@ export async function submitYearlyTest(test: YearlyTest, answers: YearlyAnswers,
   };
   if (offline) return scoreHere("けっかは この たんまつに のこしたよ（おためしモード）。");
   // AI 採点を 待つので ながめに 待つ（二重送信を さけるため リトライは しない）
-  const r = await apiRequest("/api/yearly/submit", YearlySubmitResponseSchema, { method: "POST", body: JSON.stringify({ stage: test.stage, answers }) }, { timeoutMs: 45_000, retries: 0 });
-  if (r.ok && r.data.ok && r.data.result) {
-    const result = r.data.result as YearlyResult;
-    if (!r.data.saved) {
-      // サーバーは 動いているが DB に 保存できなかった → この 端末に のこす
-      const prev = readLocalYearly()[0];
-      saveLocalYearly(result);
-      return { ok: true, result, growth: prev ? growthBetween(prev, result) : null, saved: false, messageJa: r.data.messageJa };
-    }
-    return { ok: true, result, growth: r.data.growth, saved: true, messageJa: r.data.messageJa };
-  }
-  if (r.status === 409 || r.status === 404) return { ok: false, messageJa: r.error ?? "いまは うけられないよ。" };
-  // サーバーに とどかない → この 端末で 採点
-  return scoreHere("サーバーに つながらなかったので、けっかは この たんまつに のこしたよ。");
+  const r = await apiRequest("/api/yearly/submit", YearlySubmitResponseSchema, { method: "POST", body: JSON.stringify({ stage: test.stage, answers, learnerRef }) }, { timeoutMs: 45_000, retries: 0 });
+  if (r.ok && r.data.ok && r.data.result && r.data.saved) return { ok: true, result: r.data.result as YearlyResult, growth: r.data.growth, saved: true, messageJa: r.data.messageJa };
+  if (r.status === 409 || r.status === 404) return { ok: false, messageJa: r.error ?? "いまは うけられないよ。", code: r.data.code };
+  return { ok: false, retry: true, messageJa: "でんぱが とどかないみたい" };
 }

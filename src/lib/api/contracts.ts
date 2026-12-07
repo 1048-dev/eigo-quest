@@ -281,6 +281,8 @@ export const LessonCompleteResponseSchema = z.object({
   code: z.string().optional().catch(undefined),
   /** おためしモード（デモユーザー）の きろくとして保存された → 画面は この端末の「おためしの きろく」にも のこす */
   trial: z.boolean().optional().catch(undefined),
+  /** 改善ループ 4: おうちの方が きめた 1日の 回数に とどいた（つぎの レッスンは あした） */
+  dayDone: z.boolean().optional().catch(undefined),
 });
 export type LessonCompleteResponse = z.output<typeof LessonCompleteResponseSchema>;
 
@@ -290,6 +292,8 @@ export type LessonCompleteResponse = z.output<typeof LessonCompleteResponseSchem
 const PublicQuestionSchema = QuestionSchema.omit({ itemId: true, answer: true, explanationJa: true }).extend({ audioKey: str("") });
 export const TestStartResponseSchema = z.object({
   ...META,
+  /** 改善ループ 4: この 学習者の しるし（「つづきから」と、おくる ときの たしかめ） */
+  learnerRef: z.string().optional().catch(undefined),
   assessment: nullable(AssessmentSchema),
   seed: num(0),
   questions: safeArray(PublicQuestionSchema),
@@ -311,6 +315,9 @@ export const TestSubmitResponseSchema = z.object({
   })),
   reward: RewardSchema,
   unlocksLesson: z.number().nullable().catch(null),
+  /** ok:false の 理由（"OTHER_CHILD" = はじめた 子と ちがう 子が えらばれて いる） */
+  code: z.string().optional().catch(undefined),
+  dayDone: z.boolean().optional().catch(undefined),
   /** おためしモード（デモユーザー）の きろくとして保存された */
   trial: z.boolean().optional().catch(undefined),
 });
@@ -514,6 +521,7 @@ const AvailabilitySchema = z.union([
 
 export const YearlyStatusResponseSchema = z.object({
   ...META,
+  learnerRef: z.string().optional().catch(undefined),
   stage: num(1),
   reachedLesson: num(0),
   isTrial: bool(false),
@@ -523,6 +531,7 @@ export const YearlyStatusResponseSchema = z.object({
 export type YearlyStatusResponse = z.output<typeof YearlyStatusResponseSchema>;
 
 export const YearlySubmitRequestSchema = z.object({
+  learnerRef: z.string().max(40).optional().catch(undefined),
   stage: z.coerce.number().int().min(1).max(5).catch(1),
   answers: z.object({
     choices: z.record(z.string().max(20), z.number().int().min(0).max(9)).catch({}),
@@ -557,6 +566,8 @@ export const YearlySubmitResponseSchema = z.object({
   result: nullable(YearlyResultSchema),
   growth: nullable(YearlyGrowthSchema),
   messageJa: str(""),
+  /** 受けられない わけ（WAIT・TRIAL_USED・STAGE_CHANGED・OTHER_CHILD） */
+  code: z.string().optional().catch(undefined),
 });
 export type YearlySubmitResponse = z.output<typeof YearlySubmitResponseSchema>;
 

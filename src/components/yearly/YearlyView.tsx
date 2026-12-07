@@ -11,6 +11,9 @@ import { useEffect, useMemo, useState, type ReactNode } from "react";
 import { stopSpeech } from "@/lib/speech/tts";
 import Link from "next/link";
 import { OfflineNote } from "@/components/common/OfflineNote";
+import { OnlineRetry } from "@/components/common/OnlineRetry";
+import { OtherChildCard } from "@/components/common/OtherChildCard";
+import { clearYearlyResume, loadYearlyResume, saveYearlyResume, type YearlyResume } from "@/lib/offline/testResume";
 import { StandingFigure } from "@/components/characters/StandingArt";
 import { ChoiceQuestion } from "@/components/yearly/ChoiceQuestion";
 import { SpeakingTask } from "@/components/yearly/SpeakingTask";
@@ -53,6 +56,14 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
   const k = (kanji: string, kanaText: string) => (kana ? kanaText : kanji);
   const day = (d: string) => formatDayJa(d, kana);
 
+  // 改善ループ 4:「つづきから」（20〜40分 かかるのに、読みなおすと はじめの 画面に もどって いた）。この 端末に 2日
+  const ref = state.offline ? "local" : state.learnerRef;
+  const [resume, setResume] = useState<YearlyResume | null>(() => (initial || !ref || !stateAtStart.availability.available ? null
+    : loadYearlyResume({ ref, stage: test.stage, lengths: { listening: test.listening.length, reading: test.reading.length, speaking: test.speaking.prompts.length, writing: 1 } })));
+  useEffect(() => {
+    if (!initial && ref && (phase === "listening" || phase === "reading" || phase === "speaking" || phase === "writing")) saveYearlyResume({ ref, stage: test.stage, phase, idx, answers });
+  }, [initial, ref, test.stage, phase, idx, answers]);
+
   // テストの とちゅうで ページを とじそうに なったら たしかめる
   const inProgress = phase === "listening" || phase === "reading" || phase === "speaking" || phase === "writing";
   useEffect(() => {
@@ -65,14 +76,20 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
   const passages = useMemo(() => new Map((test.passages ?? []).map((p) => [p.id, p])), [test]);
   const spec = yearlySpec(test.stage);
 
-  const begin = () => { setAnswers(emptyAnswers()); setIdx(0); setPhase("listening"); };
+  const begin = () => { clearYearlyResume(); setResume(null); setAnswers(emptyAnswers()); setIdx(0); setPhase("listening"); };
 
   const sectionLength = (p: Phase) => p === "listening" ? test.listening.length : p === "reading" ? test.reading.length : p === "speaking" ? test.speaking.prompts.length : 1;
 
-  const submit = async () => {
+  const submit = async (opts: { again?: boolean } = {}) => {
     setPhase("submitting");
     stopSpeech();
-    const r = await submitYearlyTest(test, answers, state.offline);
+    const r = await submitYearlyTest(test, answers, state.offline, state.learnerRef);
+    // まえに おくった ぶんが とどいて いて 返事だけ きえた →「もう うけた」に なる。きろくされた けっかを 見せる
+    if (!r.ok && opts.again && (r.code === "WAIT" || r.code === "TRIAL_USED")) {
+      const s = await loadYearlyState();
+      if (!s.offline && s.history.length > 0) { clearYearlyResume(); setResume(null); setState(s); setPhase("intro"); return; }
+    }
+    if (r.ok) { clearYearlyResume(); setResume(null); }
     setOutcome(r);
     setPhase("result");
     if (r.ok) setState(await loadYearlyState());
@@ -126,7 +143,13 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
               <li>{k("話す 問題は マイクを つかうよ（つかえない ときは 入力できるよ）。", "はなす もんだいは マイクを つかうよ（つかえない ときは こえに だして つぎへ すすんでね）。")}</li>
               <li>{state.isTrial ? k("おためしでは 1 かいだけ 受けられるよ。", "おためしでは 1 かいだけ うけられるよ。") : k("受けられるのは 1 年に 1 かい。さいごに「おわり」を おすと きろくされるよ。", "うけられるのは 1 ねんに 1 かい。さいごに「おわり」を おすと きろく されるよ。")}</li>
             </ul>
-            <button className="btn btn-coin w-full text-lg" onClick={begin}>はじめる ▶</button>
+            {resume ? (
+              <div className="space-y-3 text-center" data-testid="yearly-resume">
+                <p className="font-black">おかえり！「{SECTION[resume.phase].icon} {SECTION[resume.phase].ja}」まで すすんでいるよ。</p>
+                <button className="btn btn-coin w-full text-lg" data-testid="yearly-resume-go" onClick={() => { setAnswers({ ...emptyAnswers(), ...resume.answers }); setIdx(resume.idx); setPhase(resume.phase); setResume(null); }}>つづきから ▶</button>
+                <button className="btn btn-primary w-full" onClick={begin}>さいしょから</button>
+              </div>
+            ) : <button className="btn btn-coin w-full text-lg" onClick={begin}>はじめる ▶</button>}
           </div>
         ) : (
           <div className="card space-y-3 p-5">
@@ -170,6 +193,19 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
 
   // ---------------------------------------------------------------- 結果
   if (phase === "result" && outcome) {
+    if (!outcome.ok && outcome.code === "OTHER_CHILD") return <OtherChildCard />;
+    if (!outcome.ok && outcome.retry) {
+      return (
+        <div className="card rpg-rivets p-6 text-center" data-testid="yearly-save-failed" aria-live="polite">
+          <OnlineRetry onOnline={() => void submit({ again: true })} />
+          <div className="flex justify-center" aria-hidden><StandingFigure id="birimo" mood="worried" height={100} /></div>
+          <h2 className="font-title mt-2 text-xl text-[var(--gold-dark)]">{outcome.messageJa}</h2>
+          <p className="mt-2 text-[var(--ink-2)]">こたえは ぜんぶ のこっているよ。つながったら「もういちど おくる」を おしてね。</p>
+          <button className="btn btn-coin mt-4 w-full" onClick={() => void submit({ again: true })}>もういちど おくる</button>
+          <Link href="/map" className="btn btn-primary mt-3 w-full">あとで おくる（マップへ）</Link>
+        </div>
+      );
+    }
     if (!outcome.ok) {
       return (
         <div className="card p-6 text-center">

@@ -806,6 +806,20 @@ export interface BuildTestOptions {
   arenaMode?: ArenaMode;
   /** お宝アラート: 対象項目を固定 */
   fixedItemIds?: string[];
+  /**
+   * 改善ループ 4: 採点の とき、出題した 問題の audioKey（出題の じゅん）。アリーナは「いまの 忘れぐあい」で えらぶので、
+   * こたえて いる あいだに 時間が たつ・もう きろくずみ だと べつの 問題に なり、正しい こたえが ❌ に なって いた。
+   * 範囲の 中の ちがう 項目が そろって いる ときだけ つかう
+   */
+  askedKeys?: readonly string[];
+}
+
+/** askedKeys → 項目（数が ちがう・範囲の そと・かさなりが あれば undefined） */
+function askedItems(pool: readonly LearningItemDef[], keys: readonly string[] | undefined, count: number): LearningItemDef[] | undefined {
+  if (!keys?.length || keys.length !== count || new Set(keys).size !== count) return undefined;
+  const byKey = new Map(pool.map((i) => [audioKeyOf(i.id), i]));
+  const items = keys.flatMap((k) => byKey.get(k) ?? []);
+  return items.length === count ? items : undefined;
 }
 
 export function buildTestQuestions(a: AssessmentDef, o: BuildTestOptions): Question[] {
@@ -816,8 +830,12 @@ export function buildTestQuestions(a: AssessmentDef, o: BuildTestOptions): Quest
   let chosen: LearningItemDef[];
   if (o.fixedItemIds?.length) {
     chosen = pool.filter((i) => o.fixedItemIds!.includes(i.id)).slice(0, a.questionCount);
-  } else if (a.kind === "ARENA" && o.memories) {
-    chosen = pickArenaItems(pool, o.memories, a.questionCount, o.now ?? new Date(), rng);
+  } else if (a.kind === "TREASURE" && askedItems(pool, o.askedKeys, o.askedKeys?.length ?? 0)) {
+    chosen = askedItems(pool, o.askedKeys, o.askedKeys!.length)!.slice(0, a.questionCount);
+  } else if (a.kind === "ARENA" && (o.memories || o.askedKeys?.length)) {
+    // えらぶ ときに つかう 乱数の 数は 記憶に よらない（1項目 1こ）→ 問題だけ 入れかえても、選択肢の ならびは 出題と おなじ
+    const picked = pickArenaItems(pool, o.memories ?? new Map(), a.questionCount, o.now ?? new Date(), rng);
+    chosen = askedItems(pool, o.askedKeys, picked.length) ?? picked;
   } else {
     // 範囲内の各レッスンから均等に、学校頻出項目を優先して抽出
     const lessons = [...new Set(pool.map((i) => i.lessonNo))];

@@ -129,11 +129,13 @@ export async function submitYearly(userId: string, input: { stage: number; answe
   } catch (e) {
     // 同じ日に 2 回 送られた（ユニーク制約違反）→ もう 受けた
     if ((e as { code?: string } | null)?.code === "P2002") {
-      return { status: "NOT_AVAILABLE", availability: status.isTrial ? { available: false, reason: "TRIAL_USED" } : { available: false, reason: "WAIT", nextOn: takenOn } };
+      return { status: "NOT_AVAILABLE", availability: status.isTrial ? { available: false, reason: "TRIAL_USED" } : notYet(yearlyAvailability({ isTrial: false, takenDays: [takenOn], today: takenOn }), takenOn) };
     }
     throw e;
   }
 }
+
+const notYet = (a: YearlyAvailability, fallback: string): Exclude<YearlyAvailability, { available: true }> => (a.available ? { available: false, reason: "WAIT", nextOn: fallback } : a);
 
 /** 保護者ページ用: さいしんの 結果と 前回からの のび（まだ 受けていなければ null） */
 export interface ChildYearly {

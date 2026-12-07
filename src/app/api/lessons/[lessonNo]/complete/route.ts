@@ -1,5 +1,7 @@
 import { z } from "zod";
 import { resolveLearner } from "@/lib/auth";
+import { learnerMismatch } from "@/lib/auth/learnerRef";
+import { checkDailyLessonLimit } from "@/lib/services/dailyLimit";
 import { completeLesson } from "@/lib/services/progressService";
 import { jsonError, jsonOk, readJsonBody, withOffline } from "@/lib/api/server";
 import { offlineLessonComplete } from "@/lib/offline";
@@ -10,6 +12,9 @@ const Body = z.object({
   speedListeningBest: z.number().min(0).max(1).optional(),
   /** AIキャラとの かいわを さいごまで やった（レッスンごとに1回 +5） */
   conversationFinished: z.boolean().optional(),
+  /** 改善ループ 4: はじめた 子の しるし（GET /api/lessons/:n の learnerRef）と「もういちど おくる」 */
+  learnerRef: z.string().max(40).optional(),
+  retry: z.boolean().optional(),
   logs: z.array(z.object({
     itemId: z.string(),
     skill: z.enum(["SCHOOL_TEST", "PHONICS", "LISTENING", "SPEAKING", "VOCABULARY", "WRITING"]),
@@ -25,13 +30,18 @@ const Body = z.object({
 /** POST /api/lessons/:n/complete — レッスン完了・コイン付与・記憶モデル更新 */
 export const POST = withOffline<{ params: Promise<{ lessonNo: string }> }>("lesson-complete", async (req, { params }) => {
   const parsed = Body.safeParse(await readJsonBody(req));
-  if (!parsed.success) return jsonError("記録を読みとれなかったよ。", 400);
+  if (!parsed.success) return jsonError("きろくを よみとれなかったよ。", 400);
   const learner = await resolveLearner({ create: true });
-  const r = await completeLesson(learner.userId, Number((await params).lessonNo), parsed.data);
+  const other = learnerMismatch(parsed.data.learnerRef, learner);
+  if (other) return other;
+  const lessonNo = Number((await params).lessonNo);
+  const r = await completeLesson(learner.userId, lessonNo, parsed.data);
+  // 1日の 回数に とどいた → 画面は「つぎのレッスンへ」を 出さない（おしても「きょうは ここまで」に なるだけ）
+  const dayDone = r.ok && !(await checkDailyLessonLimit(learner.userId, lessonNo + 1).catch(() => ({ ok: true }))).ok;
   // trial: ログインした子どもでは ない（この端末の おためし学習者）。きろくは DB の おためし学習者に入る
   const trial = learner.kind !== "child";
   const body: LessonCompleteResponse = r.ok
-    ? { ok: true, reasonJa: "", reward: { total: r.reward.total, rareGachaTickets: r.reward.rareGachaTickets, coins: r.reward.coins.map((c) => ({ amount: c.amount, labelJa: c.labelJa, labelKana: c.labelKana })) }, nextTest: r.nextTest, trial }
+    ? { ok: true, reasonJa: "", reward: { total: r.reward.total, rareGachaTickets: r.reward.rareGachaTickets, coins: r.reward.coins.map((c) => ({ amount: c.amount, labelJa: c.labelJa, labelKana: c.labelKana })) }, nextTest: r.nextTest, trial, dayDone }
     : { ok: false, reasonJa: r.reasonJa ?? "", reward: { total: 0, rareGachaTickets: 0, coins: [] }, nextTest: undefined, code: "code" in r ? r.code : undefined };
   return jsonOk(body, r.ok ? 200 : 403);
 }, async (req, { params }) => {

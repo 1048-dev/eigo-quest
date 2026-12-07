@@ -19,7 +19,7 @@ export const POST = withApi<{ params: Promise<{ lessonNo: string }> }>("lesson-s
   const n = Number((await params).lessonNo);
   if (!Number.isInteger(n) || !getLesson(n)) return jsonError("レッスンが みつからないよ。", 404);
   const parsed = Body.safeParse(await readJsonBody(req));
-  if (!parsed.success) return jsonError("記録を読みとれなかったよ。", 400);
+  if (!parsed.success) return jsonError("きろくを よみとれなかったよ。", 400);
   if (!(await isDbUp())) return jsonOk({ ok: true, saved: false });
   const learner = await resolveLearner({ create: false });
   if (learner.userId === NO_LEARNER_ID) return jsonOk({ ok: true, saved: false });

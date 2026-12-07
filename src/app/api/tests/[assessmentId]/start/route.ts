@@ -1,5 +1,6 @@
 import { z } from "zod";
-import { currentUserId } from "@/lib/auth";
+import { resolveLearner } from "@/lib/auth";
+import { learnerRefOf } from "@/lib/auth/learnerRef";
 import { toPublic } from "@/lib/curriculum/questions";
 import { startTest } from "@/lib/services/progressService";
 import { jsonError, jsonOk, readJsonBody, withOffline } from "@/lib/api/server";
@@ -15,7 +16,9 @@ const Body = z.object({
 /** POST /api/tests/:id/start — 出題（正解は伏せて返す）。body: { arenaMode?, reviewAlertId? } */
 export const POST = withOffline<{ params: Promise<{ assessmentId: string }> }>("test-start", async (req, { params }) => {
   const body = Body.parse(await readJsonBody(req));
-  const r = await startTest(await currentUserId(), (await params).assessmentId, body);
-  if (!r.ok) return jsonError(r.reasonJa ?? "テストを始められなかったよ。", 403);
-  return jsonOk({ assessment: r.assessment, seed: r.seed, questions: r.questions.map(toPublic), ...e2eAnswersOf(r.questions) } satisfies TestStartResponse);
+  const learner = await resolveLearner({ create: true });
+  const { userId } = learner;
+  const r = await startTest(userId, (await params).assessmentId, body);
+  if (!r.ok) return jsonError(r.reasonJa ?? "テストを はじめられなかったよ。", 403);
+  return jsonOk({ learnerRef: learnerRefOf(learner), assessment: r.assessment, seed: r.seed, questions: r.questions.map(toPublic), ...e2eAnswersOf(r.questions) } satisfies TestStartResponse);
 }, async (req, { params }) => offlineTestStart((await params).assessmentId, Body.parse(await readJsonBody(req))));

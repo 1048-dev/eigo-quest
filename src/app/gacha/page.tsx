@@ -31,6 +31,7 @@ export default function GachaPage() {
   const [msg, setMsg] = useState<string | null>(null);
   const [offline, setOffline] = useState(false);
   const [busy, setBusy] = useState(false);
+  const [loaded, setLoaded] = useState(false);
   const [filter, setFilter] = useState<Filter>("ALL");
   const [selected, setSelected] = useState<string | null>(null);
   const k = useK();
@@ -39,6 +40,7 @@ export default function GachaPage() {
     const r = await apiGet("/api/monsters", CollectionResponseSchema);
     setCol(r.data); // 届かなくても空の図鑑として表示できる
     setOffline(!r.ok || !!r.data.offline);
+    setLoaded(true);
   }, []);
 
   useEffect(() => { void load(); }, [load]);
@@ -52,7 +54,20 @@ export default function GachaPage() {
     setBusy(true);
     setResult(null);
     const res = await apiPost("/api/gacha", GachaResponseSchema, { useRareTicket });
-    // サーバーに届かないときは「おためし召喚」（記録はされない）
+    // 改善ループ 4: つながって いた 子に 返事が とどかなかった → にせものの モンスターを 見せない（まえは「でた！」の あとで ずかんから きえた）。
+    // サーバーには とどいて いた かも しれない ので 図鑑を 読みなおし、ふえて いれば それが 出た モンスター
+    if (!offline && (isUnreachable(res) || res.data.offline)) {
+      const now = await apiGet("/api/monsters", CollectionResponseSchema);
+      setBusy(false);
+      if (now.ok && !now.data.offline) {
+        const got = now.data.owned.find((o) => o.count > (ownedMap.get(o.id) ?? 0));
+        setCol(now.data);
+        if (got) { setResult({ success: true, ok: true, monster: resolveMonster(got.id), isNew: !ownedMap.has(got.id), coins: now.data.coins, rareTickets: now.data.rareTickets, reasonJa: "" } as GachaResponse); return; }
+      }
+      setMsg("でんぱが とどかなかったよ。つながったら もういちど おしてね。");
+      return;
+    }
+    // はじめから サーバーに届かないときは「おためし召喚」（記録はされない）
     const r = isUnreachable(res) ? { ...res, ok: true, data: offlineGacha(useRareTicket) } : res;
     setBusy(false);
     if (r.data.offline) setOffline(true);
@@ -117,7 +132,7 @@ export default function GachaPage() {
         </div>
         <div className="lt-col relative mt-4 flex gap-3">
           {/* run20: かなの 文は ながいので、ことばの きれめで 2行に できる（スマホで きれない） */}
-          <button className="btn btn-coin flex-1 px-2 leading-tight" disabled={busy} onClick={() => roll(false)}><span className="whitespace-nowrap">🪙{GACHA_RULES.normalCost} で</span>{k("", " ")}<span className="whitespace-nowrap">{k("召喚", "しょうかん")}</span></button>
+          <button className="btn btn-coin flex-1 px-2 leading-tight" disabled={busy || !loaded} onClick={() => roll(false)}><span className="whitespace-nowrap">🪙{GACHA_RULES.normalCost} で</span>{k("", " ")}<span className="whitespace-nowrap">{k("召喚", "しょうかん")}</span></button>
           <button className="btn btn-berry flex-1 px-2 leading-tight" disabled={busy || col.rareTickets <= 0} onClick={() => roll(true)}><span className="whitespace-nowrap">🎟️ レア</span>{k("", " ")}<span className="whitespace-nowrap">{k("召喚", "しょうかん")}</span></button>
         </div>
         <details className="relative mt-3 text-xs text-[var(--on-dark-2)]">

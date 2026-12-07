@@ -75,10 +75,11 @@ describe("おためしモード（サーバーに つながらない）", () => 
     expect(st.history[0]).toMatchObject({ stage: 1, takenOn: r.result.takenOn });
   });
 
-  it("つながっている つもりでも サーバーに とどかなければ この ブラウザで 採点", async () => {
-    const r = await client.submitYearlyTest(t1, right, false);
-    expect(r).toMatchObject({ ok: true, saved: false });
-    expect(local.readLocalYearly()).toHaveLength(1);
+  it("つながって はじめた のに とどかない・DB に 入らない → この 端末だけに のこさず「もういちど おくる」（改善ループ 4）", async () => {
+    expect(await client.submitYearlyTest(t1, right, false)).toMatchObject({ ok: false, retry: true });
+    vi.stubGlobal("fetch", vi.fn(async () => new Response(JSON.stringify({ success: true, ok: true, saved: false, result: buildResult(t1, right, "2026-11-25"), growth: null, messageJa: "" }), { status: 200 })));
+    expect(await client.submitYearlyTest(t1, right, false)).toMatchObject({ ok: false, retry: true });
+    expect(local.readLocalYearly()).toHaveLength(0);
   });
 
   it("サーバーが「もう 受けた」（409）と 言ったら 採点しない", async () => {

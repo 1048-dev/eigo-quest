@@ -6,9 +6,9 @@ import type { Prisma } from "@prisma/client";
 import { prisma } from "@/lib/db";
 import { ALL_ITEMS, ASSESSMENTS, TOTAL_LESSONS, gateTestAfterLesson, getAssessment, getItem, itemsInRange, reviewQuestFor } from "@/lib/curriculum";
 import { buildTestQuestions, hashSeed, type Question } from "@/lib/curriculum/questions";
-import { CURRICULUM_RULES, MEMORY_RULES } from "@/lib/domain/config";
+import { COIN_RULES, CURRICULUM_RULES, MEMORY_RULES } from "@/lib/domain/config";
 import { daysBetween, endOfLocalDay, localDate } from "@/lib/domain/dates";
-import { mergeRewards, nextStreak, rewardForConversation, rewardForLesson, rewardForStreak, rewardForTest, type Reward } from "@/lib/domain/coins";
+import { mergeRewards, nextStreak, rewardForConversation, rewardForLesson, rewardFromLessonLedger, rewardForStreak, rewardForTest, type Reward } from "@/lib/domain/coins";
 import { buildStageMap, canStartLesson, canTakeGateTest } from "@/lib/domain/progression";
 import { updateMemory } from "@/lib/domain/memory";
 import { computeMastery } from "@/lib/domain/mastery";
@@ -125,7 +125,11 @@ async function touchStreak(tx: Tx, userId: string, today: string): Promise<Rewar
 // ---------------------------------------------------------------------------
 // レッスン完了
 // ---------------------------------------------------------------------------
-export async function completeLesson(userId: string, lessonNo: number, input: { quizScore: number; speedListeningBest?: number; logs: AnswerLog[]; conversationFinished?: boolean }, now = new Date()) {
+/** 改善ループ 4: 「もういちど おくる」（retry）で、まえの きろくと おなじ ものと みなす 時間 */
+const RETRY_WINDOW_MS = 6 * 3600_000;
+
+/** retry: まえに おくったが 返事が とどかなかった。もう きろくずみなら、2回 きろくせず その ときの ごほうびを かえす */
+export async function completeLesson(userId: string, lessonNo: number, input: { quizScore: number; speedListeningBest?: number; logs: AnswerLog[]; conversationFinished?: boolean; retry?: boolean }, now = new Date()) {
   const { nodes } = await getStageMap(userId, now);
   const guard = canStartLesson(nodes, lessonNo);
   if (!guard.ok) return { ok: false as const, reasonJa: guard.reasonJa };
@@ -140,6 +144,11 @@ export async function completeLesson(userId: string, lessonNo: number, input: { 
   return prisma.$transaction(async (tx) => {
     const prev = await tx.lessonProgress.findUnique({ where: { userId_lessonNo: { userId, lessonNo } } });
     const alreadyCompleted = prev?.status === "COMPLETED";
+    const nextTest = (gateTestAfterLesson(lessonNo) ?? reviewQuestFor(lessonNo))?.id;
+    if (input.retry && alreadyCompleted && prev?.completedAt && now.getTime() - prev.completedAt.getTime() < RETRY_WINDOW_MS) {
+      const rows = await tx.coinLedger.findMany({ where: { userId, refType: { in: ["lesson", "conversation"] }, refId: `${lessonNo}` }, orderBy: { amount: "desc" }, select: { amount: true, reason: true } });
+      return { ok: true as const, reward: rewardFromLessonLedger(rows), streakReward: mergeRewards(rewardFromLessonLedger([]), rewardFromLessonLedger([])), nextTest };
+    }
     // 今日これまでに完了した新しいレッスン数（今回を含まない）→ 1日の回数でコインが変わる
     const completedTodayBefore = alreadyCompleted ? 0 : await tx.lessonProgress.count({ where: { userId, status: "COMPLETED", completedOn: today } });
     await tx.lessonProgress.upsert({
@@ -158,7 +167,7 @@ export async function completeLesson(userId: string, lessonNo: number, input: { 
     const streakReward = await touchStreak(tx, userId, today);
     await grantReward(tx, userId, streakReward, "streak", today);
     // nextTest: 次に進むためのゲート（まとめ/ボス）があればそれ、無ければ復習クエスト（あした）
-    return { ok: true as const, reward: mergeRewards(reward, convReward), streakReward, nextTest: (gateTestAfterLesson(lessonNo) ?? reviewQuestFor(lessonNo))?.id };
+    return { ok: true as const, reward: mergeRewards(reward, convReward), streakReward, nextTest };
   });
 }
 
@@ -218,7 +227,7 @@ export interface QuestionFeedback {
 
 export async function submitTest(
   userId: string,
-  input: { assessmentId: string; seed: number; answers: SubmittedAnswer[]; arenaMode?: ArenaMode; reviewAlertId?: string },
+  input: { assessmentId: string; seed: number; answers: SubmittedAnswer[]; arenaMode?: ArenaMode; reviewAlertId?: string; askedKeys?: string[]; retry?: boolean },
   now = new Date(),
 ) {
   const started = await startTestQuestionsForGrading(userId, input, now);
@@ -242,6 +251,16 @@ export async function submitTest(
   const assessmentRowId = a.kind === "TREASURE" ? "treasure" : a.id;
 
   return prisma.$transaction(async (tx) => {
+    // 改善ループ 4: 返事が とどかず もういちど おくられた → まえの けっかを そのまま（まえは 2回め あつかいで ごほうびが +0・アリーナは コインが 2回）
+    const sent = input.retry ? await findSameAttempt(tx, userId, assessmentRowId, logs, now) : null;
+    if (sent) {
+      const none = { coins: [], rareGachaTickets: 0, total: 0 };
+      const reward = sent.coinsAwarded === 0 ? none : rewardForTest({
+        kind: a.kind, passed: sent.passed, score: sent.score, isFirstAttempt: sent.isFirstAttempt, alreadyPassed: false,
+        arenaPlaysToday: sent.coinsAwarded >= COIN_RULES.arenaPlay ? 0 : COIN_RULES.arenaFullRewardPlaysPerDay, viaTreasureAlert: a.kind === "TREASURE",
+      });
+      return { ok: true as const, score: sent.score, passed: sent.passed, passRate: a.passRate, feedback, reward, streakReward: none, unlocksLesson: sent.passed ? a.unlocksLesson : null };
+    }
     const prevAttempts = a.kind === "TREASURE" ? [] : await tx.testAttempt.findMany({ where: { userId, assessmentId: a.id } });
     const arenaPlaysToday = a.kind === "ARENA" ? await tx.testAttempt.count({ where: { userId, source: "ARENA", takenOn: today } }) : 0;
     const reward = rewardForTest({
@@ -267,7 +286,17 @@ export async function submitTest(
   });
 }
 
-async function startTestQuestionsForGrading(userId: string, input: { assessmentId: string; seed: number; arenaMode?: ArenaMode; reviewAlertId?: string }, now: Date) {
+/** さいごの 受けた きろくが、いま おくられた こたえと ぜんぶ おなじ（問題・こたえ・かかった 時間）なら それ */
+async function findSameAttempt(tx: Tx, userId: string, assessmentId: string, logs: AnswerLog[], now: Date) {
+  const last = await tx.testAttempt.findFirst({ where: { userId, assessmentId, createdAt: { gte: new Date(now.getTime() - RETRY_WINDOW_MS) } }, orderBy: { createdAt: "desc" } });
+  if (!last) return null;
+  const rows = await tx.itemResponse.findMany({ where: { userId, attemptId: last.id }, select: { itemId: true, questionType: true, answer: true, responseMs: true } });
+  const sign = (l: readonly { itemId: string; questionType: string; answer?: string | null; responseMs?: number | null }[]) =>
+    l.map((x) => JSON.stringify([x.itemId, x.questionType, x.answer ?? null, x.responseMs ?? null])).sort().join();
+  return rows.length > 0 && sign(rows) === sign(logs) ? last : null;
+}
+
+async function startTestQuestionsForGrading(userId: string, input: { assessmentId: string; seed: number; arenaMode?: ArenaMode; reviewAlertId?: string; askedKeys?: string[] }, now: Date) {
   const a = getAssessment(input.assessmentId) ?? treasureAssessment(input.assessmentId);
   if (!a) return { ok: false as const, reasonJa: "テストが みつからないよ" };
   let fixedItemIds: string[] | undefined;
@@ -275,10 +304,9 @@ async function startTestQuestionsForGrading(userId: string, input: { assessmentI
     const alert = await prisma.reviewAlert.findFirst({ where: { id: input.reviewAlertId, userId } });
     fixedItemIds = alert?.itemIds;
   }
-  // アリーナは出題時の記憶状態に依存するため、本番では出題内容を TestSession テーブルに保存して採点時に読む。
-  // 骨組みでは seed + 現在の記憶状態から再生成する（出題〜提出の間に記憶状態は変わらない前提）。
+  // アリーナは 出題した ときの 記憶で えらぶ → 画面が 出題の 問題の しるし（askedKeys）を いっしょに おくる（なければ いまの 記憶で）
   const memories = a.kind === "ARENA" ? await loadMemories(userId) : undefined;
-  const questions = buildTestQuestions(a, { seed: input.seed, memories, now, arenaMode: input.arenaMode, fixedItemIds });
+  const questions = buildTestQuestions(a, { seed: input.seed, memories, now, arenaMode: input.arenaMode, fixedItemIds, askedKeys: input.askedKeys });
   return { ok: true as const, assessment: a, questions };
 }
 

@@ -40,7 +40,7 @@ export async function loadOfflineTestStart(id: string, opts: { arenaMode?: Arena
   return offlineTestStart(id, opts);
 }
 
-export async function loadOfflineTestSubmit(id: string, body: { seed?: unknown; arenaMode?: ArenaMode; answers?: unknown }): Promise<TestSubmitResponse> {
+export async function loadOfflineTestSubmit(id: string, body: { seed?: unknown; arenaMode?: ArenaMode; answers?: unknown; askedKeys?: string[] }): Promise<TestSubmitResponse> {
   const a = assessmentOf(id);
   if (a) await loadRange(a);
   return offlineTestSubmit(id, body);
@@ -86,13 +86,14 @@ function grade(q: Question, value: string, strictness: "lenient" | "school") {
   return { questionId: q.id, correct, verdict: undefined, feedbackJa: correct ? "せいかい！" : "ざんねん！", explanationJa: correct ? undefined : q.explanationJa, correctAnswer: correct ? undefined : right };
 }
 
-export function offlineTestSubmit(id: string, body: { seed?: unknown; arenaMode?: ArenaMode; answers?: unknown }): TestSubmitResponse {
+/** askedKeys: サーバーが 出題した テスト（アリーナ・おたから）を ブラウザで 採点する とき。ブラウザが 出題した ものには つけない */
+export function offlineTestSubmit(id: string, body: { seed?: unknown; arenaMode?: ArenaMode; answers?: unknown; askedKeys?: string[] }): TestSubmitResponse {
   const a = assessmentOf(id);
   const empty: TestSubmitResponse = { success: true, offline: true, ok: true, reasonJa: "", score: 0, passed: false, passRate: 0.8, feedback: [], reward: { total: 0, rareGachaTickets: 0, coins: [] }, unlocksLesson: null };
   if (!a) return empty;
   const seed = typeof body.seed === "number" && Number.isFinite(body.seed) ? body.seed : 0;
   const answers = Array.isArray(body.answers) ? (body.answers as { questionId?: unknown; value?: unknown }[]) : [];
-  const questions = buildTestQuestions(a, { seed, arenaMode: body.arenaMode });
+  const questions = buildTestQuestions(a, { seed, arenaMode: body.arenaMode, askedKeys: body.askedKeys });
   const strictness = a.kind === "MINI" || a.kind === "BOSS" ? "school" : "lenient";
   const feedback = questions.map((q) => {
     const ans = answers.find((x) => x?.questionId === q.id);

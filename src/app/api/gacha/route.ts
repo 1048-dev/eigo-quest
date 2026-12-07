@@ -22,15 +22,17 @@ export const POST = withOffline("gacha", async (req) => {
     let kind: "NORMAL" | "RARE" = "NORMAL";
     if (useRareTicket) {
       const ticket = await tx.gachaTicket.findFirst({ where: { userId, kind: "RARE", usedAt: null } });
-      if (!ticket) return fail("レアガチャ券がないよ。ボスをたおすともらえるよ！");
-      await tx.gachaTicket.update({ where: { id: ticket.id }, data: { usedAt: new Date() } });
+      if (!ticket) return fail("レアガチャけんが ないよ。ボスを たおすと もらえるよ！");
+      // 2つの 端末から 同時に おしても、券も コインも 1回ぶんしか つかえない（まだ つかって いない ときだけ）
+      const used = await tx.gachaTicket.updateMany({ where: { id: ticket.id, usedAt: null }, data: { usedAt: new Date() } });
+      if (used.count === 0) return fail("もう いっかい おしてね。");
       kind = "RARE";
     } else {
       const u = await tx.user.findUnique({ where: { id: userId } });
-      if (!u) return fail("ユーザーが見つからないよ。");
-      if (u.coins < GACHA_RULES.normalCost) return fail("コインがたりないよ。アリーナでかせごう！");
+      if (!u) return fail("もう いっかい おしてね。");
+      const paid = await tx.user.updateMany({ where: { id: userId, coins: { gte: GACHA_RULES.normalCost } }, data: { coins: { decrement: GACHA_RULES.normalCost } } });
+      if (paid.count === 0) return fail("コインが たりないよ。アリーナで かせごう！");
       await tx.coinLedger.create({ data: { userId, amount: -GACHA_RULES.normalCost, reason: "GACHA_SPEND", refType: "gacha", idempotencyKey: `gacha:${userId}:${Date.now()}:${Math.random().toString(36).slice(2, 8)}` } });
-      await tx.user.update({ where: { id: userId }, data: { coins: { decrement: GACHA_RULES.normalCost } } });
     }
     const m = rollMonster(MONSTERS, kind, Math.random);
     // 図鑑のマスタがまだDBにない環境（seed前）でも動くよう、先に登録しておく

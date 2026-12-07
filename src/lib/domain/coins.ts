@@ -60,6 +60,12 @@ export function rewardForLesson(input: { alreadyCompleted: boolean; completedTod
   return finalize([award(lessonCoinsForDailyIndex(input.completedTodayBefore ?? 0), "LESSON_COMPLETE", "レッスンクリア！")]);
 }
 
+/** 改善ループ 4: 返事が とどかず もういちど おくられた レッスン。もう 入って いる ごほうび（台帳の 行）を そのまま 見せる（まえは「+0」） */
+export function rewardFromLessonLedger(rows: readonly { amount: number; reason: string }[]): Reward {
+  return finalize(rows.flatMap((r) =>
+    r.reason === "LESSON_COMPLETE" ? [award(r.amount, r.reason, "レッスンクリア！")] : r.reason === "CONVERSATION_FINISHED" ? [award(r.amount, r.reason, "かいわ クリア！")] : []));
+}
+
 export interface TestResultInput {
   kind: AssessmentKind;
   passed: boolean;

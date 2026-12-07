@@ -1,7 +1,7 @@
-import { createHash } from "node:crypto";
 import { getLesson, itemsOfLesson, TEACHER } from "@/lib/curriculum";
 import { buildLessonFlow } from "@/lib/curriculum/questions";
-import { currentUserId } from "@/lib/auth";
+import { resolveLearner } from "@/lib/auth";
+import { learnerRefOf } from "@/lib/auth/learnerRef";
 import { getStageMap } from "@/lib/services/progressService";
 import { canStartLesson } from "@/lib/domain/progression";
 import { checkDailyLessonLimit } from "@/lib/services/dailyLimit";
@@ -15,16 +15,16 @@ export const GET = withOffline<{ params: Promise<{ lessonNo: string }> }>("lesso
   const lesson = Number.isInteger(n) ? getLesson(n) : undefined;
   if (!lesson) return jsonError("レッスンが みつからないよ。", 404);
 
-  const userId = await currentUserId();
+  const learner = await resolveLearner({ create: true });
+  const { userId } = learner;
   const { nodes } = await getStageMap(userId);
   const guard = canStartLesson(nodes, n);
-  if (!guard.ok) return jsonError(guard.reasonJa ?? "まだ開いていないよ。", 403);
+  if (!guard.ok) return jsonError(guard.reasonJa ?? "まだ ひらいていないよ。", 403);
   // おうちの方が決めた「1日のレッスン回数」に届いていたら、あたらしいレッスンは あした
   const limit = await checkDailyLessonLimit(userId, n);
   if (!limit.ok) return jsonError(limit.reasonJa, 403, { code: limit.code, reasonJa: limit.reasonJa });
 
   // レッスン内クイズは「その場で答え合わせ」するので正解付きで返す（ゲートテストは /api/tests で正解を伏せる）
   // learnerRef: 「つづきから」を ほかの 子（きょうだい）に 出さない ための しるし（User.id を そのまま 見せない）
-  const learnerRef = createHash("sha256").update(`lesson-resume:${userId}`).digest("base64url").slice(0, 16);
-  return jsonOk({ learnerRef, lesson, teacher: TEACHER, items: itemsOfLesson(lesson), steps: buildLessonFlow(lesson) } satisfies LessonResponse);
+  return jsonOk({ learnerRef: learnerRefOf(learner), lesson, teacher: TEACHER, items: itemsOfLesson(lesson), steps: buildLessonFlow(lesson) } satisfies LessonResponse);
 }, async (_req, { params }) => offlineLesson(Number((await params).lessonNo)));
