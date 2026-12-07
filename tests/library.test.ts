@@ -17,7 +17,7 @@ const db = new FakeDb();
 let dbUp = true;
 let userId = "u1";
 vi.mock("@/lib/db", () => ({ prisma: db.client(), isDbUp: async () => dbUp, markDbDown: () => {} }));
-vi.mock("@/lib/auth", () => ({ currentUserId: async () => userId }));
+vi.mock("@/lib/auth", () => ({ currentUserId: async () => userId, resolveLearner: async () => ({ userId, kind: "child" }) }));
 
 const rules = await import("@/lib/library/rules");
 const { buildLibraryIndex } = await import("@/lib/library/buildIndex");

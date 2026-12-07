@@ -95,7 +95,7 @@ describe("月間レポートの中身", () => {
     scores: { SCHOOL_TEST: 70, PHONICS: 50, LISTENING: 60, SPEAKING: 20, VOCABULARY: 80, WRITING: 40, ...scores } as never,
     overall: 55, coverage: 5, weakestItemIds: ALL_ITEMS.slice(0, 9).map((i) => i.id),
   });
-  const child = { id: "c", nickname: "はる", streakDays: 4, longestStreak: 12, lastStudyDate: "2026-11-20" };
+  const child = { id: "c", nickname: "はる", streakDays: 4, longestStreak: 12, lastStudyDate: "2026-11-30" };
 
   it("今月のレッスン・学習した日・合格したテストは その月の分だけ数える", () => {
     const completed = new Map<number, string>([[1, "2026-10-30"], [2, "2026-11-01"], [3, "2026-11-01"], [4, "2026-11-05"]]);
@@ -114,6 +114,8 @@ describe("月間レポートの中身", () => {
     expect(r.lessonsDone).toBe(4);
     expect(r.streakDays).toBe(4);
     expect(r.longestStreak).toBe(12);
+    // 改善ループ 5: 10日 休んだ 子の レポートに むかしの れんぞくを 出さない
+    expect(R.buildMonthlyReport({ child: { ...child, lastStudyDate: "2026-11-20" }, month: "2026-11", completedLessons: completed, mastery: mastery(), now: NOW, attempts: [] })).toMatchObject({ streakDays: 0, longestStreak: 12 });
     expect(r.monthLabelJa).toBe("2026年11月");
   });
 

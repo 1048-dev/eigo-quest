@@ -78,7 +78,7 @@ async function main() {
     const login = await post(page, "/api/auth/login", { email, password });
     if (login !== 200) throw new Error(`login ${login}`);
     await post(page, `/api/children/${ids[0]}/select`, {});
-    return { ctx, page, ids, parentId: parent.id };
+    return { ctx, page, ids, parentId: parent.id, email, password };
   };
   const refOf = (userId: string) => "c" + createHash("sha256").update(`lesson-resume:${userId}`).digest("base64url").slice(0, 16);
   const open = async (page: Page, url: string) => { await page.goto(server.base + url, { waitUntil: "domcontentloaded" }); };
@@ -168,6 +168,18 @@ async function main() {
       }
       const made = (await db.user.count({ where: { isTrial: true } })) - trials;
       check("expired（からの おためし）", made === 0, `できた おためし学習者 ${made}`);
+      // ほんとうの 画面で ログインし なおす → おなじ 子の つづき（画面の キャッシュで /who に もどされない）
+      await open(f.page, "/map");
+      await f.page.getByTestId("login-expired").getByRole("link").click({ timeout: 20_000 });
+      await f.page.locator('input[type="email"]').fill(f.email);
+      await f.page.locator('input[type="password"]').fill(f.password);
+      await f.page.locator('form button[type="submit"]').click();
+      await f.page.getByRole("button", { name: /ハナ/ }).first().click({ timeout: 30_000 });
+      const back = await mapReady(f.page).then(() => true, () => false);
+      await f.page.waitForTimeout(2000);
+      const bt = await bodyText(f.page);
+      await shot(f.page, "expired-back");
+      check("expired（ログインし なおす）", back && new URL(f.page.url()).pathname === "/map" && /41/.test(bt), `${new URL(f.page.url()).pathname}「${bt.replace(/s+/g, " ").slice(0, 110)}…」`);
       await f.ctx.close();
     });
 
@@ -180,10 +192,8 @@ async function main() {
       // ひとばん たつ: DB の きろくは「きのう」に、端末の 時計は つぎの 日に。画面を もういちど 見る
       await db.lessonProgress.updateMany({ where: { userId: f.ids[0] }, data: { completedOn: day(-1) } });
       await f.page.clock.setSystemTime(Date.now() + DAY);
-      await f.page.evaluate(() => {
-        const set = (v: string) => { Object.defineProperty(document, "visibilityState", { value: v, configurable: true }); document.dispatchEvent(new Event("visibilitychange")); };
-        set("hidden"); set("visible");
-      });
+      // （関数に 名前を つけると tsx が __name を 入れて ブラウザで こわれる）
+      for (const v of ["hidden", "visible"]) await f.page.evaluate((s) => { Object.defineProperty(document, "visibilityState", { value: s, configurable: true }); document.dispatchEvent(new Event("visibilitychange")); }, v);
       await f.page.waitForTimeout(5000);
       const after = await f.page.getByRole("button", { name: /ふくしゅうクエスト 3（あそべる）/ }).count();
       check("night", before === 1 && after === 1, `きのうの よる「あした ひらく」${before} → けさ「あそべる」${after}`);
@@ -220,7 +230,7 @@ async function main() {
 
     await run("boss", async () => {
       const f = await family([{ nickname: "ハナ", cleared: 60, passedTo: 59, reviews: true, last: 1 }]);
-      await db.testAttempt.createMany({ data: ["check-60", "mini-56-60"].map((assessmentId) => ({ userId: f.ids[0], assessmentId, source: "NORMAL" as const, score: 1, passed: true, isFirstAttempt: true, takenOn: day(-1) })) });
+      await db.testAttempt.createMany({ data: ASSESSMENTS.filter((a) => (a.kind === "MINI" || a.kind === "DAILY_CHECK") && a.rangeEnd === 60).map(({ id: assessmentId }) => ({ userId: f.ids[0], assessmentId, source: "NORMAL" as const, score: 1, passed: true, isFirstAttempt: true, takenOn: day(-1) })) });
       await open(f.page, "/map");
       await mapReady(f.page);
       // おたからの お知らせが 出ると ビリモは そちらを いう（ここでは 記憶が ないので 出ない）
