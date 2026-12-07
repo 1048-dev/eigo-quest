@@ -313,6 +313,7 @@ async function main() {
       await open(f.page, "/map");
       await mapReady(f.page);
       const next = await f.page.getByTestId("all-clear").count();
+      if (next) await f.page.getByTestId("all-clear").screenshot({ path: path.join(OUT, "finish-card.png") });
       check("finish", errors.length === 0 && slow < 4000, `${times.join(" / ")}${errors.length ? ` ／ もんだい ${errors.join("・")}` : ""}`);
       check("finish（つぎに する こと）", next === 1, `ぜんぶ おえた 子の マップに「ぜんぶ クリア」と つぎの あそび ${next ? "あり" : "なし"}`);
       await f.ctx.close();
