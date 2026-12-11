@@ -120,13 +120,16 @@ async function main() {
     await page.getByTestId("lesson-resume-go").click({ timeout: 45_000 });
   };
   /** かいわの さいしょの ばんに 話して、子どもの ふきだしに 出た 文を かえす */
-  const talk = async (n: number, name: string, text: string, o: Omit<Say, "words"> = {}) => {
+  const talk = async (n: number, name: string, textOrPick: string | ((chips: string[]) => string), o: Omit<Say, "words"> = {}) => {
     const c = await child(n - 1);
     await jump(c.page, n, "conversation");
     await c.page.getByRole("button", { name: "▶ はじめる" }).click({ timeout: 20_000 });
     const chips = c.page.locator("div.flex-wrap.gap-2 > button > span:first-child");
     await chips.first().waitFor({ timeout: 10_000 });
-    console.log(`   候補: ${(await chips.allTextContents()).join(" ｜ ")}`);
+    const shown = (await chips.allTextContents()).map((s) => s.trim());
+    console.log(`   候補: ${shown.join(" ｜ ")}`);
+    // 改善ループ 9: 候補は その日の あいて で かわる ことが ある → 画面に 出た 候補から えらべる
+    const text = typeof textOrPick === "string" ? textOrPick : textOrPick(shown);
     await willSay(c.page, text, o);
     await c.page.getByRole("button", { name: /おして えいごで はなす/ }).click();
     const bubble = c.page.locator("ul[aria-live=polite] li.self-end").first();
@@ -149,17 +152,19 @@ async function main() {
       check("name", /ken/i.test(r.got), `「Hello! I'm Ken.」→ ふきだし「${r.got}」（${r.spoken}/${r.total}語で おわり）`);
     });
     await run("second", async () => {
-      // 改善ループ 9: L321 の さいしょの 候補は 1つに なった → 候補が 3つ ある L303（We visited an old temple. | a big castle. | Kyoto.）
-      const r = await talk(303, "second", "We visited a big castle.");
-      check("second", r.got === "We visited a big castle.", `L303「… a big castle.」→ ふきだし「${r.got}」（${r.spoken}/${r.total}語で おわり）`);
+      // 改善ループ 9: 候補は その日の あいてで かわる → 画面の 2つめ（1つしか なければ それ）を いって、その 候補の 文に なるか
+      let want = "";
+      const r = await talk(303, "second", (c) => (want = c[1] ?? c[0]));
+      check("second", r.got === want, `L303「${want}」→ ふきだし「${r.got}」（${r.spoken}/${r.total}語で おわり）`);
     });
     await run("own", async () => {
       const r = await talk(321, "own", "I want to thank my grandpa.");
       check("own", /grandpa/i.test(r.got), `「… my grandpa.」→ ふきだし「${r.got}」（${r.spoken}/${r.total}語で おわり）`);
     });
     await run("slow", async () => {
-      const r = await talk(303, "slow", "We visited a big castle.", { wait: 4000, each: 1100 });
-      check("slow", r.got === "We visited a big castle.", `4秒 かんがえて ゆっくり → ふきだし「${r.got}」（${r.spoken}/${r.total}語で おわり）`);
+      let want = "";
+      const r = await talk(303, "slow", (c) => (want = c[1] ?? c[0]), { wait: 4000, each: 1100 });
+      check("slow", r.got === want, `4秒 かんがえて ゆっくり → ふきだし「${r.got}」（${r.spoken}/${r.total}語で おわり）`);
     });
 
     const l905 = getLesson(905)!;
