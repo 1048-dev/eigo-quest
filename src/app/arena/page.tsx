@@ -48,7 +48,7 @@ export default function ArenaPage() {
   // 改善ループ 2: あたらしく ひらいた アリーナを 上に。まだの アリーナは つぎの 2つ だけ 見せる（まえは 古い じゅんで 🔒 も ぜんぶ ならび、スマホで 画面 20まい ぶん）
   const all = arenas.map((a, i) => ({ a, i }));
   const locked = all.filter((x) => !x.a.unlocked);
-  // 改善ループ 10: 6年の 子は ひらいた アリーナが 36こ（画面 25まい ぶん）。いちばん あたらしい アリーナが それまでの ぜんぶを ふくむので、
+  // 改善ループ 10: 6年の 子（L1104）は ひらいた アリーナが 71こ（画面 25まい ぶん）。いちばん あたらしい アリーナが それまでの ぜんぶを ふくむので、
   // あたらしい 3つ だけ 見せて、ふるい ものは ボタンで
   const open = all.filter((x) => x.a.unlocked).reverse();
   const older = showOlder ? [] : open.slice(RECENT_ARENAS);
