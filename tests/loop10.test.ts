@@ -2,6 +2,7 @@
 import { describe, expect, it } from "vitest";
 import { pickHeard } from "@/lib/conversation/heard";
 import { matchOne } from "@/lib/speech/speechMatch";
+import { gradeLocally, sameWriting } from "@/lib/grading/localGrader";
 
 describe("ことば 1つの お手本", () => {
   it("その ことばを ふくむ べつの 文は「いえた」に しない", () => {
@@ -15,6 +16,15 @@ describe("ことば 1つの お手本", () => {
     expect(matchOne("desk", "It's a desk.").ok).toBe(true);
     expect(matchOne("desk", "desk desk desk").ok).toBe(true);
     expect(matchOne("hello", "hell oh").ok).toBe(true);
+  });
+});
+
+describe("書く 問題: つづりの あとの スペース なし", () => {
+  it("「H-A-R-U.Haru.」は ○・P.E. や a.m. は いままでどおり", () => {
+    expect(gradeLocally("H-A-R-U. Haru.", "H-A-R-U.Haru.", "school").verdict).toBe("PASS");
+    expect(sameWriting("I have P.E. today.")).toBe("I have P.E. today.");
+    expect(sameWriting("It is 7 a.m.")).toBe("It is 7 a.m.");
+    expect(sameWriting("I like U.S.A.")).toBe("I like U.S.A.");
   });
 });
 

@@ -48,7 +48,8 @@ const FULL: [RegExp, string][] = [
  *  - しるしの まえの スペース・つぎの 文の まえの スペース なし（スマホの キーボードで よく おきる。P.E. や a.m. は そのまま）
  */
 export function sameWriting(s: string): string {
-  let t = s.replace(/(\d),(?=\d{3})/g, "$1").replace(/\s+([.,!?])/g, "$1").replace(/([A-Za-z0-9']{2}"?[.!?]+)(?=[A-Za-z])/g, "$1 ");
+  let t = s.replace(/(\d),(?=\d{3})/g, "$1").replace(/\s+([.,!?])/g, "$1").replace(/((?:[A-Za-z0-9']{2}|-[A-Za-z])"?[.!?]+)(?=[A-Za-z])/g, "$1 ");
+  // ↑ 改善ループ 10: つづりの「H-A-R-U.Haru.」（- の あとの 1もじ ＋ .）も つぎの 文の まえの スペース なし として そろえる
   for (const [re, to] of FULL) t = t.replace(re, to);
   return t.replace(/"/g, "").replace(/,/g, " ").replace(/!/g, ".").replace(/\s+/g, " ").trim();
 }

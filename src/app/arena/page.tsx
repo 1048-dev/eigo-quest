@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useState } from "react";
+import { Fragment, useEffect, useState } from "react";
 import Link from "next/link";
 import { HeroScene } from "@/components/scene/HeroScene";
 import { PeekMonster } from "@/components/scene/Peek";
@@ -23,10 +23,13 @@ const MODES: { mode: string; label: string; buddy: CharacterId }[] = [
   { mode: "WRITING", label: "ひっき", buddy: "kiko" },
 ];
 const ARENA_BOSSES = ["mon-006", "mon-056", "mon-091"];
+/** はじめに 見せる ひらいた アリーナの 数（あたらしい じゅん） */
+const RECENT_ARENAS = 3;
 
 export default function ArenaPage() {
   const [arenas, setArenas] = useState<MapResponse["arenas"] | null>(null);
   const [offline, setOffline] = useState(false);
+  const [showOlder, setShowOlder] = useState(false);
   const k = useK();
 
   useEffect(() => {
@@ -45,7 +48,11 @@ export default function ArenaPage() {
   // 改善ループ 2: あたらしく ひらいた アリーナを 上に。まだの アリーナは つぎの 2つ だけ 見せる（まえは 古い じゅんで 🔒 も ぜんぶ ならび、スマホで 画面 20まい ぶん）
   const all = arenas.map((a, i) => ({ a, i }));
   const locked = all.filter((x) => !x.a.unlocked);
-  const shown = [...all.filter((x) => x.a.unlocked).reverse(), ...locked.slice(0, 2)];
+  // 改善ループ 10: 6年の 子は ひらいた アリーナが 36こ（画面 25まい ぶん）。いちばん あたらしい アリーナが それまでの ぜんぶを ふくむので、
+  // あたらしい 3つ だけ 見せて、ふるい ものは ボタンで
+  const open = all.filter((x) => x.a.unlocked).reverse();
+  const older = showOlder ? [] : open.slice(RECENT_ARENAS);
+  const shown = [...open.filter((x) => !older.includes(x)), ...locked.slice(0, 2)];
   return (
     <div className="space-y-5">
       <HeroScene title="ふくしゅうアリーナ" subtitle="なんどでも ちょうせんOK！" variant="arena" />
@@ -60,7 +67,13 @@ export default function ArenaPage() {
         </div>
       )}
 
-      {shown.map(({ a, i }) => (
+      {shown.map(({ a, i }, j) => (<Fragment key={a.assessment.id}>
+        {/* ふるい アリーナの ボタンは ひらいた アリーナの すぐ あと（まだの アリーナの 前） */}
+        {older.length > 0 && j === RECENT_ARENAS && (
+          <button type="button" className="btn btn-ghost w-full py-3 text-sm" data-testid="arena-older" onClick={() => setShowOlder(true)}>
+            ▼ まえの アリーナも みる（あと {older.length}こ）
+          </button>
+        )}
         <div key={a.assessment.id} className={`card rpg-rivets relative mt-10 p-4 ${a.unlocked ? "" : "opacity-60"}`}>
           <PeekMonster id={ARENA_BOSSES[i % ARENA_BOSSES.length]} flip size={60} />
           <p className="font-title text-lg text-[var(--gold-dark)]">{a.unlocked ? "🏟️" : "🔒"} {k(a.titleJa, a.titleKana || a.titleJa)}</p>
@@ -76,7 +89,12 @@ export default function ArenaPage() {
             </div>
           )}
         </div>
-      ))}
+      </Fragment>))}
+      {older.length > 0 && shown.length === RECENT_ARENAS && (
+        <button type="button" className="btn btn-ghost w-full py-3 text-sm" data-testid="arena-older" onClick={() => setShowOlder(true)}>
+          ▼ まえの アリーナも みる（あと {older.length}こ）
+        </button>
+      )}
       {locked.length > 2 && <p className="text-center text-sm font-bold text-[var(--on-dark-2)]">🔒 ボスを たおすと、あと {locked.length - 2}この アリーナが ひらくよ</p>}
     </div>
   );
