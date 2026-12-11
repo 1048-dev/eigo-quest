@@ -328,7 +328,7 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
             />
             <button className="btn btn-primary" type="submit" disabled={busy || !text.trim()}>おくる</button>
           </form>}
-          {childTurns >= 2 && <button className="w-full text-sm text-[var(--ink-2)] underline" onClick={finish}>ここで おわりにする</button>}
+          {childTurns >= 2 && <button className="min-h-10 w-full text-sm text-[var(--ink-2)] underline" onClick={finish}>ここで おわりにする</button>}
         </div>
       )}
     </div>

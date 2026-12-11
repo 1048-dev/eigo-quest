@@ -107,7 +107,7 @@ export function AccountBar() {
         <p className="min-w-0 flex-1 truncate text-sm font-black">
           {child.nickname}<span className="ml-0.5 text-xs font-bold text-[var(--on-dark-2)]">さん</span>
         </p>
-        <Link href="/who" className="btn btn-coin min-h-10 !rounded-xl !px-3 !py-1 text-xs" aria-label={k("あそぶ人を かえる", "あそぶ ひとを かえる")}>かわる</Link>
+        <Link href="/who" className="btn btn-coin !inline-flex min-h-10 items-center !rounded-xl !px-3 !py-1 text-xs" aria-label={k("あそぶ人を かえる", "あそぶ ひとを かえる")}>かわる</Link>
         <button type="button" onClick={openParent} className="min-h-10 rounded-lg border border-[var(--gold)]/50 px-2 py-1 text-xs font-bold text-[var(--on-dark-2)] hover:text-[var(--volt)]" aria-label={k("おうちの方のページ（暗証番号が必要）", "おうちの かたの ページ（あんしょうばんごうが ひつよう）")}>
           {k("おうちの方", "おうちの かた")}
         </button>

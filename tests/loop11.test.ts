@@ -21,7 +21,7 @@ describe("改善ループ 11: おせる 大きさ", () => {
 
   it("上の バーの「かわる」「おうちの方」は 40px・字は 12px", () => {
     const s = src("src/components/account/AccountBar.tsx");
-    expect(s).toMatch(/btn btn-coin min-h-10/);
+    expect(s).toMatch(/btn btn-coin !inline-flex min-h-10 items-center/);
     expect(s).toMatch(/onClick=\{openParent\} className="min-h-10 [^"]*text-xs/);
   });
 

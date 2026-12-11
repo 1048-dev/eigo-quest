@@ -45,7 +45,7 @@ export function AnnouncementsPanel({ limit = 3 }: { limit?: number }) {
           const isOpen = open === a.id;
           return (
             <li key={a.id} className="py-2">
-              <button className="flex w-full items-start gap-2 text-left" aria-expanded={isOpen} onClick={() => setOpen(isOpen ? null : a.id)}>
+              <button className="flex min-h-9 w-full items-start gap-2 text-left" aria-expanded={isOpen} onClick={() => setOpen(isOpen ? null : a.id)}>
                 <span className="mt-0.5 shrink-0 rounded-full px-2 py-0.5 text-[11px] font-black text-white" style={{ background: c.color }}>{kana ? CATEGORY_KANA[a.category] ?? c.label : c.label}</span>
                 <span className="flex-1 text-sm font-bold leading-snug">{a.pinned && "📌 "}{kana ? a.titleKana || a.title : a.title}</span>
                 <span className="shrink-0 text-[11px] text-[var(--ink-2)]">{a.date}</span>

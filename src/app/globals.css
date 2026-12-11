@@ -436,7 +436,7 @@ input, textarea { color: inherit; }
 .mcard-title { font-size: 10px; font-weight: 700; color: var(--ink-2); line-height: 1.3; word-break: keep-all; overflow-wrap: anywhere; }
 .mcard-no { color: var(--ink-2); letter-spacing: 0.06em; }
 .mcard-stars { color: #ffd96a; text-shadow: 0 0 6px rgba(255, 217, 106, 0.8); letter-spacing: -1px; white-space: nowrap; }
-.mcard-grade { font-size: 9px; font-weight: 900; letter-spacing: 0.06em; color: var(--edge); margin-top: 3px; white-space: nowrap; }
+.mcard-grade { font-size: 10px; font-weight: 900; letter-spacing: 0.06em; color: var(--edge); margin-top: 3px; white-space: nowrap; }
 .mcard-darkepic .mcard-grade { background: linear-gradient(90deg, #ff9cf0, #9cf0ff, #ffe14f); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .mcard-chip { border-radius: 9999px; border: 1px solid color-mix(in oklab, var(--edge) 45%, transparent); background: rgba(255, 255, 255, 0.06); padding: 2px 4px; }
 .mcard-new { position: absolute; top: 6px; left: 6px; border-radius: 9999px; padding: 1px 8px; font-size: 11px; font-weight: 900; color: #2a1a03; background: radial-gradient(120% 90% at 50% 0%, #fff8cf, #f2c14e 45%, #b07a1c); box-shadow: 0 0 12px rgba(242, 193, 78, 0.8); }
