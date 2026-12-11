@@ -173,6 +173,8 @@ export function pronounceable(text: string, known: ReadonlySet<string>): string 
     const joined = m.replace(/-/g, "");
     return known.has(joined.toLowerCase()) ? joined[0] + joined.slice(1).toLowerCase() : m;
   });
+  // 改善ループ 9:「Speed TPR!」の TPR（先生むけの ことば）は こどもには「action」と よむ
+  t = t.replace(/\bTPR\b/g, "action");
   t = t.replace(/(?<![A-Za-z-])[A-Z]{2,}(?![A-Za-z-])/g, (m) => (ACRONYMS.has(m) ? m : m.toLowerCase()));
   for (const [re, to] of IPA_SPELL) t = t.replace(re, to);
   return t;

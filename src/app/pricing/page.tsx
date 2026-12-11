@@ -4,6 +4,7 @@ import { AccountHeader } from "@/components/account/Form";
 import { billingConfig } from "@/lib/billing/config";
 import { PLAN_FEATURES_JA, PLAN_NAME_JA, PRICING_FAQ_JA, priceTextJa, pricingRows } from "@/lib/billing/pricing";
 import { LEGAL_DOCS } from "@/lib/legal/links";
+import { workbookUrl } from "@/lib/report/workbooks";
 
 // 設定（価格・無料体験の 日数・課金の スイッチ）を ひらいた ときに 読む
 export const dynamic = "force-dynamic";
@@ -34,6 +35,16 @@ export default function PricingPage() {
         <div className="mt-4 flex flex-col gap-2 sm:flex-row">
           <Link href="/register" className="btn btn-coin flex-1 text-center">無料ではじめる</Link>
           <Link href="/parent#cancel" className="btn btn-ghost flex-1 text-center">登録ずみの方（ご利用プラン）</Link>
+        </div>
+      </section>
+
+      {/* 改善ループ 9: 登録の まえに、毎月 とどく PDF の 見本を 見られる（サンプルは 架空の 子・scripts/sample-report.ts） */}
+      <section className="card p-5" aria-labelledby="sample-title">
+        <h2 id="sample-title" className="rpg-title text-lg">毎月お届けするもの（見本）</h2>
+        <p className="mt-1 text-sm text-[var(--ink-2)]">お子さまの学習レポートと、これから進むレッスンに合わせた 1か月ワークブック（どちらも PDF・印刷できます）。</p>
+        <div className="mt-3 flex flex-col gap-2 sm:flex-row">
+          <a href="/samples/report-sample.pdf" target="_blank" rel="noopener" className="btn btn-ghost flex-1 text-center" data-testid="sample-report">📄 学習レポートの見本</a>
+          <a href={workbookUrl(1)} target="_blank" rel="noopener" className="btn btn-ghost flex-1 text-center" data-testid="sample-workbook">📝 ワークブックの見本（No.1）</a>
         </div>
       </section>
 

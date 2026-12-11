@@ -4,6 +4,7 @@ import { currentSchoolGrade, schoolYearOf, storedSchoolGrade } from "@/lib/domai
 import { pickHeard } from "@/lib/conversation/heard";
 import { toPublic } from "@/lib/curriculum/publicQuestion";
 import type { Question } from "@/lib/curriculum/questions";
+import { pronounceable } from "@/lib/speech/voice";
 
 describe("学年は 4月に すすむ", () => {
   const reg = new Date("2026-12-11T03:00:00Z"); // 2026年度に 登録
@@ -35,6 +36,12 @@ describe("文を 書く 問題は 画面にも 声が とどく", () => {
     expect(toPublic({ ...base, audioText: "I'm from Japan." } as Question).audioText).toBe("I'm from Japan.");
     expect(toPublic({ ...base, audioText: "apple" } as Question).audioText).toBeUndefined();
     expect(toPublic(base).audioText).toBeUndefined();
+  });
+});
+
+describe("ブラウザの 声", () => {
+  it("Speed TPR → Speed action（OK・TV は そのまま）", () => {
+    expect(pronounceable("Speed TPR! OK? Watch TV.", new Set())).toBe("Speed action! OK? Watch TV.");
   });
 });
 
