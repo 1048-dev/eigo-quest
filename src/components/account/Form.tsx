@@ -74,7 +74,8 @@ export function AccountHeader({ title, sub, back }: { title: string; sub?: strin
   return (
     <header className="title-plate relative mb-5 overflow-hidden px-4 pb-3 pt-3">
       {back && (
-        <Link href={back.href} className="text-xs font-bold text-[var(--on-dark-2)] underline underline-offset-4 hover:text-[var(--volt)]">← {back.label}</Link>
+        // 改善ループ 12: おせる 高さ 40px（まえは 17px）
+        <Link href={back.href} className="-mt-2 inline-flex min-h-10 items-center text-sm font-bold text-[var(--on-dark-2)] underline underline-offset-4 hover:text-[var(--volt)]">← {back.label}</Link>
       )}
       <div className="mt-1 flex items-center gap-3">
         <div className="flex -space-x-3" aria-hidden>

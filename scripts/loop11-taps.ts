@@ -11,6 +11,8 @@
  *    - かさなり: 2つの おせる ものの 中心が 24px 未満（下の メニューは 画面に とまって いるので、その 時の スクロールで かさなる ものも 出る）
  *    - 先生の じゅぎょうの すすみぐあい（data-tap-ok。動画の シークバーと おなじ）は かぞえない
  * 3. --play 1 なら つぎの レッスンを ロボットが あそび、2.5秒ごとに おなじ 計算（クイズ・カード・かいわ の ボタン）
+ * 4. 改善ループ 12: --h 560（iPhone SE の Safari くらい）で ひらいた ときの 1まいめ（スクロール 0）に、おもな ボタン（.btn-coin・.btn-primary）が
+ *    下の メニューの うらに かくれて いる・1つも 見えない 画面（"fold"）。おもな ボタンが ない 画面は かぞえない
  */
 import { mkdirSync, writeFileSync } from "node:fs";
 import path from "node:path";
@@ -27,6 +29,7 @@ const OUT = path.resolve(argOf("out", ".tmp/loop11")!);
 const PLAY = argOf("play", "1") === "1";
 const MIN_TAP = Number(argOf("min-tap", "32"));
 const MIN_FONT = Number(argOf("min-font", "11"));
+const VIEW_H = Number(argOf("h", "780"));
 const KIDS = [
   { key: "mid1", nickname: "ハナ", schoolGrade: 1, cleared: 35 },
   { key: "mid4", nickname: "ソウ", schoolGrade: 4, cleared: 612 },
@@ -34,7 +37,7 @@ const KIDS = [
 ].filter((k) => argOf("kids", "mid1,mid4,mid6")!.split(",").includes(k.key));
 const day = (off: number) => new Date(Date.now() + off * 86_400_000).toLocaleDateString("sv-SE", { timeZone: "Asia/Tokyo" });
 
-interface Hit { kind: "tap" | "font" | "close"; what: string; size: string; screen: string }
+interface Hit { kind: "tap" | "font" | "close" | "fold"; what: string; size: string; screen: string }
 
 /** ブラウザの 中で 計算する（文字列で わたす: tsx の __name が 入らない ように） */
 const MEASURE = `(() => {
@@ -72,6 +75,17 @@ const MEASURE = `(() => {
     const fs = parseFloat(getComputedStyle(el).fontSize);
     if (fs < MIN_FONT) out.push({ kind: "font", what: t.replace(/\\s+/g, " ").slice(0, 40), size: fs + "px" });
   }
+  // 改善ループ 12: 1まいめ（スクロール 0 の とき）の おもな ボタン
+  if (scrollY < 4) {
+    const nav = document.querySelector("nav.fixed.bottom-0");
+    const navTop = nav && vis(nav) ? nav.getBoundingClientRect().top : innerHeight;
+    const mains = Array.from(document.querySelectorAll(".btn-coin, .btn-primary")).filter((el) => vis(el) && !el.closest("[aria-hidden=true]") && !el.disabled);
+    for (const el of mains) {
+      const r = el.getBoundingClientRect();
+      if (r.top < navTop && r.bottom > navTop) out.push({ kind: "fold", what: "メニューの うら: " + label(el), size: Math.round(r.top) + "px" });
+    }
+    if (mains.length > 0 && !mains.some((el) => el.getBoundingClientRect().bottom <= navTop)) out.push({ kind: "fold", what: "1まいめに おもな ボタン なし（さいしょ: " + label(mains[0]) + "）", size: Math.round(mains[0].getBoundingClientRect().top) + "px" });
+  }
   return out;
 })()`.replace("__MIN_TAP__", String(MIN_TAP)).replace("__MIN_FONT__", String(MIN_FONT));
 
@@ -107,7 +121,7 @@ async function main() {
     for (const kid of KIDS) {
       const dir = path.join(OUT, kid.key);
       mkdirSync(dir, { recursive: true });
-      const ctx = await browser.newContext({ viewport: { width: 360, height: 780 }, deviceScaleFactor: 1.5, isMobile: true, hasTouch: true, locale: "ja-JP", timezoneId: "Asia/Tokyo" });
+      const ctx = await browser.newContext({ viewport: { width: 360, height: VIEW_H }, deviceScaleFactor: 1.5, isMobile: true, hasTouch: true, locale: "ja-JP", timezoneId: "Asia/Tokyo" });
       await ctx.addInitScript({ content: FAKE_MEDIA });
       const page = await ctx.newPage();
       console.log(`▶ ${kid.key}（L${kid.cleared} まで）`);
@@ -121,6 +135,7 @@ async function main() {
         try {
           await page.goto(server.base + u, { waitUntil: "load" });
           await page.waitForTimeout(2500);
+          await page.evaluate("window.scrollTo(0, 0)");
           const n = await measure(page, `${kid.key} ${u}`, hits);
           await page.screenshot({ path: path.join(dir, `${u.replace(/\W+/g, "_")}.png`) });
           console.log(`  ${u}: ${n}`);
@@ -166,7 +181,7 @@ async function main() {
   writeFileSync(path.join(OUT, "hits.json"), JSON.stringify(rows.map((r) => ({ ...r.h, screens: [...r.screens] })), null, 1));
   for (const r of rows) console.log(`${r.h.kind}\t${r.h.size}\t${r.h.what}\t${[...r.screens].join(", ")}`);
   const count = (k: string) => rows.filter((r) => r.h.kind === k).length;
-  console.log(`CHECK-SUMMARY: tap ${count("tap")}・font ${count("font")}・close ${count("close")}（${failures ? `${failures} NG` : "画面 OK"}）`);
+  console.log(`CHECK-SUMMARY: tap ${count("tap")}・font ${count("font")}・close ${count("close")}・fold ${count("fold")}（${failures ? `${failures} NG` : "画面 OK"}）`);
   process.exit(failures ? 1 : 0);
 }
 

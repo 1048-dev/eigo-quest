@@ -209,6 +209,25 @@ export function RecapPlayer({ script, offline = false, initial }: { script: Reca
         </ol>
       </header>
 
+      {/* そうさ —改善ループ 12: スマホでは ステージの 下（下の メニューの うら）で、はじめは「とめる」「さいしょから」「おと」が 見えなかった → ステージの 上に */}
+      <div className="card space-y-2 p-3" data-testid="recap-controls">
+        <div className="h-3 w-full overflow-hidden rounded-full bg-black/40" role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(progress * 100)} aria-label="さいせいの すすみぐあい">
+          <div className="h-full rounded-full bg-[linear-gradient(90deg,#8dffcb,#2fd08a)]" style={{ width: `${progress * 100}%`, transition: "width 150ms linear" }} />
+        </div>
+        <div className="flex items-center justify-between gap-2">
+          <span className="text-xs font-bold text-[var(--on-dark-2)]">{fmt(progress * script.totalMs)} / {fmt(script.totalMs)}</span>
+          <div className="flex gap-2">
+            {playing
+              ? <button className="btn btn-primary px-4 py-2" onClick={pause} aria-label="とめる">⏸ とめる</button>
+              : <button className="btn btn-coin px-4 py-2" onClick={finished ? replay : resume} aria-label="さいせい">▶ {finished ? "もういちど" : "さいせい"}</button>}
+            <button className="btn btn-primary px-3 py-2" onClick={replay} aria-label="さいしょから">↺</button>
+            {soundSupported && <button className="btn btn-primary px-3 py-2" onClick={toggleMute} aria-label={muted ? "おとを だす" : "おとを けす"}>{muted ? "🔇" : "🔊"}</button>}
+          </div>
+        </div>
+        {!soundSupported && <p className="text-xs text-[var(--on-dark-2)]">このブラウザでは おとが でないので、もじだけで すすむよ。</p>}
+        {offline && <p className="text-xs text-[var(--on-dark-2)]">いまは きろくに つながらないけど、まとめは みられるよ。</p>}
+      </div>
+
       {/* ステージ */}
       <section className="card relative overflow-hidden p-0" aria-live="polite">
         <div className="relative min-h-[360px] bg-[radial-gradient(120%_90%_at_50%_10%,#f2c46a_0%,#1d4a52_55%,#0b1f2e_100%)] px-3 pb-4 pt-3">
@@ -275,24 +294,6 @@ export function RecapPlayer({ script, offline = false, initial }: { script: Reca
           </div>
         </div>
 
-        {/* そうさ */}
-        <div className="space-y-2 p-3">
-          <div className="h-3 w-full overflow-hidden rounded-full bg-black/40" role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(progress * 100)} aria-label="さいせいの すすみぐあい">
-            <div className="h-full rounded-full bg-[linear-gradient(90deg,#8dffcb,#2fd08a)]" style={{ width: `${progress * 100}%`, transition: "width 150ms linear" }} />
-          </div>
-          <div className="flex items-center justify-between gap-2">
-            <span className="text-xs font-bold text-[var(--on-dark-2)]">{fmt(progress * script.totalMs)} / {fmt(script.totalMs)}</span>
-            <div className="flex gap-2">
-              {playing
-                ? <button className="btn btn-primary px-4 py-2" onClick={pause} aria-label="とめる">⏸ とめる</button>
-                : <button className="btn btn-coin px-4 py-2" onClick={finished ? replay : resume} aria-label="さいせい">▶ {finished ? "もういちど" : "さいせい"}</button>}
-              <button className="btn btn-primary px-3 py-2" onClick={replay} aria-label="さいしょから">↺</button>
-              {soundSupported && <button className="btn btn-primary px-3 py-2" onClick={toggleMute} aria-label={muted ? "おとを だす" : "おとを けす"}>{muted ? "🔇" : "🔊"}</button>}
-            </div>
-          </div>
-          {!soundSupported && <p className="text-xs text-[var(--on-dark-2)]">このブラウザでは おとが でないので、もじだけで すすむよ。</p>}
-          {offline && <p className="text-xs text-[var(--on-dark-2)]">いまは きろくに つながらないけど、まとめは みられるよ。</p>}
-        </div>
       </section>
 
       {finished && (

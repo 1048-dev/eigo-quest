@@ -150,7 +150,7 @@ export default function WhoPage() {
       )}
 
       <div className="flex items-center justify-center gap-4 pt-2 text-xs">
-        <button type="button" onClick={() => toParent("parent")} className="rounded-lg border border-[var(--gold)]/50 px-3 py-1.5 font-bold text-[var(--on-dark-2)] hover:text-[var(--volt)]">
+        <button type="button" onClick={() => toParent("parent")} className="min-h-10 rounded-lg border border-[var(--gold)]/50 px-3 py-1.5 font-bold text-[var(--on-dark-2)] hover:text-[var(--volt)]">
           {k("おうちの方", "おうちの かた")}
         </button>
       </div>

@@ -24,7 +24,7 @@ export function WeekStrip({ week }: { week: WeeklyDigestView }) {
         const label = `${Number(d.date.slice(5, 7))}月${Number(d.date.slice(8, 10))}日（${d.weekdayJa}）${studied ? `レッスン${d.lessons}回${d.tests ? `・テスト${d.tests}回` : ""}` : "学習なし"}`;
         return (
           <li key={d.date} aria-label={label} title={label}
-            className={`flex flex-col items-center rounded-lg border py-1 text-[10px] font-bold ${isToday ? "border-[var(--volt)]" : "border-[var(--gold)]/30"} ${studied ? "bg-[var(--ok)]/20" : "bg-black/20"}`}>
+            className={`flex flex-col items-center rounded-lg border py-1 text-xs font-bold ${isToday ? "border-[var(--volt)]" : "border-[var(--gold)]/30"} ${studied ? "bg-[var(--ok)]/20" : "bg-black/20"}`}>
             <span className="text-[var(--on-dark-2)]">{isToday ? "今日" : d.weekdayJa}</span>
             <span aria-hidden="true" className="text-base leading-tight">{studied ? "●" : "・"}</span>
             <span className="tabular-nums text-[var(--ink-2)]">{d.lessons > 0 ? `${d.lessons}回` : "—"}</span>

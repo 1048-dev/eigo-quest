@@ -67,7 +67,7 @@ export function BillingPanel({ guard, onLoaded }: { guard: Guard; onLoaded?: (b:
     <div id="plan" className={`rounded-xl border bg-black/25 p-3 text-sm ${warn ? "border-[var(--berry)]" : "border-[var(--gold)]/50"}`}>
       <p className="font-black">
         ご利用プラン
-        {info?.testMode && enabled && <span className="ml-2 rounded bg-[var(--sky)]/25 px-1.5 py-0.5 text-[10px] font-bold">テストモード（実際の請求はありません）</span>}
+        {info?.testMode && enabled && <span className="ml-2 rounded bg-[var(--sky)]/25 px-1.5 py-0.5 text-xs font-bold">テストモード（実際の請求はありません）</span>}
       </p>
       {!loaded ? (
         <p className="mt-1 text-xs text-[var(--ink-2)]">読み込んでいます…</p>

@@ -122,9 +122,9 @@ export function ChildCard({ child, index, birthYear: initialBirthYear, guard, on
           { k: "今日のレッスン", v: `${child.lessonsToday}回`, s: savedLimit ? `上限 ${savedLimit}回` : "上限なし" },
         ].map((x) => (
           <div key={x.k} className="rounded-xl border border-[var(--gold)]/50 bg-black/25 px-1 py-1.5">
-            <dt className="text-[10px] font-bold text-[var(--on-dark-2)]">{x.k}</dt>
+            <dt className="text-xs font-bold text-[var(--on-dark-2)]">{x.k}</dt>
             <dd className="font-title text-lg leading-tight text-[var(--volt)] tabular-nums">{x.v}</dd>
-            <dd className="text-[10px] text-[var(--ink-2)]">{x.s}</dd>
+            <dd className="text-xs text-[var(--ink-2)]">{x.s}</dd>
           </div>
         ))}
       </dl>
@@ -231,7 +231,7 @@ export function GradeSelect({ value, onChange, id }: { value: number; onChange: 
         {GRADES.map((g) => (
           <label key={g} className={`cursor-pointer rounded-lg border-2 py-1.5 text-center text-sm font-black transition ${value === g ? "border-[var(--volt)] bg-[var(--volt)]/20 text-[var(--volt)]" : "border-[var(--gold)]/40 bg-black/30"}`}>
             <input type="radio" name={id} value={g} checked={value === g} onChange={() => onChange(g)} className="sr-only" />
-            {g}<span className="text-[10px]">年</span>
+            {g}<span className="text-xs">年</span>
           </label>
         ))}
       </div>

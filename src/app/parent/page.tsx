@@ -201,7 +201,7 @@ function ParentPage() {
           { href: "#settings", label: "設定・LINE" },
           { href: "#cancel", label: "解約・退会" },
         ].map((x) => (
-          <a key={x.href} href={x.href} className="rounded-full border border-[var(--gold)]/50 bg-black/25 px-3 py-1.5 font-bold text-[var(--on-dark-2)] hover:text-[var(--volt)]">{x.label}</a>
+          <a key={x.href} href={x.href} className="inline-flex min-h-10 items-center rounded-full border border-[var(--gold)]/50 bg-black/25 px-3 py-1.5 text-sm font-bold text-[var(--on-dark-2)] hover:text-[var(--volt)]">{x.label}</a>
         ))}
       </nav>
 

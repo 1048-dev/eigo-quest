@@ -48,7 +48,7 @@ export function YearlyResultCard({ result, growth, nextOn, heading: headingProp 
           </p>
         </div>
         <div className="shrink-0 text-right">
-          <p className="text-[10px] font-bold text-[var(--ink-2)]">{k("合計", "ごうけい")}</p>
+          <p className="text-xs font-bold text-[var(--ink-2)]">{k("合計", "ごうけい")}</p>
           <p className="font-title text-2xl tabular-nums">{result.total}<span className="text-xs">{k("点", "てん")}</span></p>
         </div>
       </div>
@@ -79,7 +79,7 @@ export function YearlyResultCard({ result, growth, nextOn, heading: headingProp 
       ) : (
         <p className="text-xs text-[var(--ink-2)]">{k("はじめての 力だめしです。来年の 結果と くらべて のびを 表示します。", "はじめての ちからだめしです。らいねんの けっかと くらべて のびを ひょうじ します。")}</p>
       )}
-      <p className="text-[10px] leading-relaxed text-[var(--ink-2)]">
+      <p className="text-[11px] leading-relaxed text-[var(--ink-2)]">
         ちから スコア {result.scaled.total}・{result.gradedBy === "ai" ? k("話す・書くは AI が 採点", "はなす・かくは AI が さいてん") : k("話す・書くは かんたんな 自動採点", "はなす・かくは かんたんな じどう さいてん")}。
         {k("推定レベルは このアプリの 力だめしからの めやすで、検定の 合格を 保証するものでは ありません。", "めやすの レベルは この アプリの ちからだめしからの めやすで、けんていの ごうかくを やくそく する ものでは ありません。")}
         {nextOn ? k(` つぎは ${formatDayJa(nextOn)} から 受けられます。`, ` つぎは ${formatDayJa(nextOn, true)} から うけられます。`) : ""}

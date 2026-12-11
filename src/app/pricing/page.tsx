@@ -14,7 +14,8 @@ export const metadata: Metadata = { title: "料金プラン | 英語クエスト
 export default function PricingPage() {
   const cfg = billingConfig();
   const rows = pricingRows(cfg);
-  const link = "font-bold text-[var(--volt)] underline underline-offset-4";
+  // 改善ループ 12: おせる 高さ（まえは 16px）
+  const link = "inline-block py-2.5 font-bold text-[var(--volt)] underline underline-offset-4";
   return (
     <div className="space-y-4 pb-6">
       <AccountHeader title="料金プラン" sub="おうちの方へ" back={{ href: "/welcome", label: "スタート画面へ" }} />
@@ -72,7 +73,7 @@ export default function PricingPage() {
         </div>
       </section>
 
-      <p className="flex flex-wrap justify-center gap-x-4 gap-y-1 text-xs">
+      <p className="flex flex-wrap justify-center gap-x-4 text-xs">
         <Link href={LEGAL_DOCS.tokushoho.href} className={link}>{LEGAL_DOCS.tokushoho.labelJa}</Link>
         <Link href={LEGAL_DOCS.terms.href} className={link}>{LEGAL_DOCS.terms.labelJa}</Link>
         <Link href={LEGAL_DOCS.privacy.href} className={link}>{LEGAL_DOCS.privacy.labelJa}</Link>

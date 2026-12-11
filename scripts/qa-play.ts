@@ -174,12 +174,13 @@ async function failShot(page: Page, name: string): Promise<string> {
     }
   }
   const info = await Promise.race([
-    page.evaluate(() => {
-      const vis = (el: Element) => { const r = (el as HTMLElement).getBoundingClientRect(); return r.width > 0 && r.height > 0; };
-      const buttons = [...document.querySelectorAll("button")].filter(vis).map((b) => `${(b.textContent ?? "").trim().slice(0, 40)}${(b as HTMLButtonElement).disabled ? "（おせない）" : ""}`);
-      return [`URL: ${location.href}`, `見出し: ${[...document.querySelectorAll("h1,h2")].map((h) => (h.textContent ?? "").trim()).join(" / ")}`,
-        `ボタン: ${buttons.join(" | ")}`, "", (document.body?.innerText ?? "").slice(0, 4000)].join("\n");
-    }),
+    // 改善ループ 12: 関数で わたすと tsx の __name が 入って ブラウザで「__name is not defined」（ループ 12 の L225 で 文字が とれなかった）→ 文字列で わたす
+    page.evaluate<string>(`(() => {
+      const vis = (el) => { const r = el.getBoundingClientRect(); return r.width > 0 && r.height > 0; };
+      const buttons = [...document.querySelectorAll("button")].filter(vis).map((b) => (b.textContent || "").trim().slice(0, 40) + (b.disabled ? "（おせない）" : ""));
+      return ["URL: " + location.href, "見出し: " + [...document.querySelectorAll("h1,h2")].map((h) => (h.textContent || "").trim()).join(" / "),
+        "ボタン: " + buttons.join(" | "), "", ((document.body && document.body.innerText) || "").slice(0, 4000)].join("\\n");
+    })()`),
     new Promise<string>((res) => setTimeout(() => res("（画面の 文字も 30秒で とれなかった）"), 30_000)),
   ]).catch((e) => `（画面の 文字が とれない: ${(e as Error).message.slice(0, 120)}）`);
   writeFileSync(`${base}.txt`, `${shot ? "" : `スクリーンショット なし: ${why}\n`}${info}\n`);

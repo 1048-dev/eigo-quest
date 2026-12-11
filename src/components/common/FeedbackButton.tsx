@@ -113,7 +113,7 @@ export function FeedbackButton({ page, lessonNo, variant = "inline", initialPhas
               </button>
             ))}
           </div>
-          <p className="mt-0.5 flex justify-between text-[10px] text-[var(--ink-2)]"><span>1：不満</span><span>5：満足</span></p>
+          <p className="mt-0.5 flex justify-between text-xs text-[var(--ink-2)]"><span>1：不満</span><span>5：満足</span></p>
         </fieldset>
         <label className="mt-2 block text-xs font-bold text-[var(--ink-2)]">
           ご意見・ご感想（任意）
