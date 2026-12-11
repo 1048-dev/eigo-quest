@@ -39,6 +39,9 @@ async function main() {
     await page.goto(`${server.base}/map`, { waitUntil: "domcontentloaded" });
     await page.getByText("きょうの クエスト").first().waitFor({ timeout: 90_000 });
     const questMs = Date.now() - t0;
+    const imgsAtQuest = got.filter((g) => g.type === "Image").length;
+    const mapTop = await page.evaluate(() => Math.round(document.querySelector('[aria-label="ぼうけんマップ"]')?.getBoundingClientRect().top ?? -1));
+    console.log(`「きょうの クエスト」が 出た とき: 絵 ${imgsAtQuest} まい・マップの 上の はし ${mapTop}px（画面の 高さ 844）`);
     await page.waitForLoadState("networkidle").catch(() => undefined);
     await page.waitForTimeout(1500);
     const perf = await page.evaluate(() => ({ lcp: (window as unknown as { __lcp: number }).__lcp, tbt: (window as unknown as { __long: number }).__long }));
@@ -49,6 +52,10 @@ async function main() {
     console.log(`ぜんぶ ${got.length} こ・${kb(got.reduce((s, g) => s + g.bytes, 0))}`);
     for (const [t, b] of [...by].sort((a, c) => c[1].bytes - a[1].bytes)) console.log(`  ${t}: ${b.n} こ・${kb(b.bytes)}`);
     console.log("大きい もの:");
+    console.log("Fetch:");
+    for (const g of got.filter((x) => x.type === "Fetch")) console.log(`  ${kb(g.bytes).padStart(7)} ${new URL(g.url).pathname}${new URL(g.url).search.slice(0, 30)}`);
+    console.log("Image（ぜんぶ）:");
+    for (const g of got.filter((x) => x.type === "Image").sort((a, c) => c.bytes - a.bytes)) console.log(`  ${kb(g.bytes).padStart(7)} ${new URL(g.url).pathname}`);
     for (const g of [...got].sort((a, c) => c.bytes - a.bytes).slice(0, 15)) console.log(`  ${kb(g.bytes).padStart(7)} ${g.type} ${new URL(g.url).pathname}`);
   } finally {
     await browser.close();

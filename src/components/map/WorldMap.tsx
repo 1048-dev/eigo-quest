@@ -8,7 +8,7 @@
  * かべの 文字は 絵に かかせず、アプリで 彫った 文字を 重ねる（CarvedLetters）。現在地にはスポットライトの中にパーティが立つ。
  * ノードの状態は domain/progression.ts が決め、API（/api/map）の契約どおりに受け取る。
  */
-import { useEffect, useMemo, useRef, useState } from "react";
+import { createContext, useContext, useEffect, useMemo, useRef, useState, type ComponentProps } from "react";
 import { useRouter } from "next/navigation";
 import type { MapResponse } from "@/lib/api/contracts";
 import { Standing } from "@/components/characters/StandingArt";
@@ -20,12 +20,35 @@ import { useKanaMode } from "@/lib/kana/KanaMode";
 import { worldSrc } from "@/lib/art/renderedArt";
 import { AncientTree, At, Crystals, Fern, Fog, Motes, TempleGate } from "@/components/scene/CinematicScenery";
 import { ReliefWallArt } from "@/components/scene/CarvedLetters";
-import { PropImage, propHeight } from "@/components/scene/PropImage";
+import { PropImage as PropImageNow, propHeight } from "@/components/scene/PropImage";
 import type { ReliefVariant } from "@/lib/art/reliefPanels";
 import { propArt } from "@/lib/art/renderedArt";
 import { propsOfWorld } from "@/lib/art/worldProps";
 
 type StageNode = MapResponse["nodes"][number];
+
+/**
+ * 改善ループ 10: マップの 絵（小物・ワールドの 入り口。3 ワールドで 約 30まい・900 KB）は、マップが 画面に ちかづくまで よまない。
+ * まえは /map を ひらくと すぐ ぜんぶ よみ、スマホの よわい 電波で 上の「きょうの クエスト」の 絵・データと とりあって いた。
+ * IntersectionObserver が ない ブラウザ・テストでは さいしょから 出す。
+ */
+const MapArtNear = createContext(true);
+function PropImage(props: ComponentProps<typeof PropImageNow>) {
+  return useContext(MapArtNear) ? <PropImageNow {...props} /> : null;
+}
+// マップの 上の はしは スマホで 約 1,440px（画面 844px）。700px だと ひらいた とき もう ちかい ことに なって いた → 250px
+function useNear(margin = "250px 0px"): [React.RefObject<HTMLDivElement | null>, boolean] {
+  const ref = useRef<HTMLDivElement>(null);
+  const [near, setNear] = useState(() => typeof IntersectionObserver === "undefined");
+  useEffect(() => {
+    if (near || !ref.current) return;
+    if (typeof IntersectionObserver === "undefined") { setNear(true); return; }
+    const io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) setNear(true); }, { rootMargin: margin });
+    io.observe(ref.current);
+    return () => io.disconnect();
+  }, [near, margin]);
+  return [ref, near];
+}
 
 const WORLD_THEMES: Record<number, { top: string; bottom: string; fog: string; monsters: string[]; glyphs: string[][] }> = {
   1: { top: "#0e2a24", bottom: "#081814", fog: "#bfe6d6", monsters: ["mon-044", "mon-028", "mon-091", "mon-037", "mon-019", "mon-056", "mon-055"], glyphs: [["A", "B"], ["C", "D"], ["E", "F"], ["G", "H"]] },
@@ -226,8 +249,10 @@ export function WorldMap({ nodes, autoScroll = true }: { nodes: StageNode[]; aut
   const range = visibleWorldRange(allNodes, extra);
   const shown = useMemo(() => allNodes.filter((n) => n.world >= range.from && n.world <= range.to), [allNodes, range.from, range.to]);
   const more = "block w-full bg-black/60 py-2 text-sm font-black text-[var(--volt)]";
+  const [nearRef, near] = useNear();
   return (
-    <div>
+    <MapArtNear.Provider value={near}>
+    <div ref={nearRef}>
       {range.from > range.first && (
         <button type="button" className={more} onClick={() => setExtra((e) => ({ ...e, before: e.before + WORLD_STEP }))}>
           ▲ まえの ワールドも みる（ワールド{Math.max(range.first, range.from - WORLD_STEP)}〜）
@@ -240,12 +265,14 @@ export function WorldMap({ nodes, autoScroll = true }: { nodes: StageNode[]; aut
         </button>
       )}
     </div>
+    </MapArtNear.Provider>
   );
 }
 
 function MapSvg({ nodes: safeNodes, current, scrollKey, autoScroll }: { nodes: StageNode[]; current: StageNode | null; scrollKey: unknown; autoScroll: boolean }) {
   const router = useRouter();
   const kana = useKanaMode();
+  const artNear = useContext(MapArtNear);
   const currentRef = useRef<SVGGElement>(null);
   // おした ステージの ことばは 下の メニューの 上に 4秒 出す（ブラウザの alert は サイトの URL が 出て こわい）
   const [note, setNote] = useState<{ text: string } | null>(null);
@@ -314,7 +341,7 @@ function MapSvg({ nodes: safeNodes, current, scrollKey, autoScroll }: { nodes: S
             </linearGradient>
             <rect x={0} y={y0} width={W} height={y1 - y0} fill={`url(#world-${w})`} />
             {/* run17: ワールドの 入り口に その 場所の 3DCG 風の 絵（下は ワールドの 色に とける） */}
-            {banner(w) && (
+            {banner(w) && artNear && (
               <image href={banner(w)} x={0} y={y0} width={W} height={BANNER_H} preserveAspectRatio="xMidYMid slice" mask="url(#world-banner-fade)" />
             )}
             {/* 奥の木（ワールドに 合う 木・少し くらく）とレリーフ壁・霧を交互に */}
@@ -332,6 +359,7 @@ function MapSvg({ nodes: safeNodes, current, scrollKey, autoScroll }: { nodes: S
               }
               const r = reliefs.get(i);
               if (r) {
+                if (!artNear) return null;
                 // 文字は ワールドの 文字を じゅんばんに（4 ステージに 1 つ なので i / 4 で かぞえる）
                 return (
                   <At key={`r${i}`} x={r.x} y={r.y}>
@@ -376,7 +404,7 @@ function MapSvg({ nodes: safeNodes, current, scrollKey, autoScroll }: { nodes: S
       {/* 道ばたにひそむモンスターと手前のシダ */}
       <g filter="url(#f-rim)">
         {safeNodes.map((n, i) => {
-          if (i % 3 !== 1) return null;
+          if (i % 3 !== 1 || !artNear) return null;
           const t = themeOfWorld(n.world);
           const p = pts[i];
           const side = p.x > W / 2 ? -1 : 1;

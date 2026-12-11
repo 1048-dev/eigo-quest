@@ -25,7 +25,8 @@ export function LegalFooter() {
     <footer className="mt-8 pb-2 text-center text-[11px] text-[var(--on-dark-2)]" aria-label={k("規約とポリシー", "きやくと ポリシー")}>
       <nav className="flex flex-wrap justify-center gap-x-4 gap-y-1">
         {LEGAL_SLUGS.map((s) => (
-          <Link key={s} href={LEGAL_DOCS[s].href} className="underline underline-offset-4 hover:text-[var(--volt)]">{k(LEGAL_DOCS[s].labelJa, LEGAL_DOCS[s].labelKana)}</Link>
+          // 改善ループ 10: どの 画面でも 3つの 規約を さきに よんで いた（スマホで 1回 約 245 KB）→ おした ときだけ
+          <Link key={s} href={LEGAL_DOCS[s].href} prefetch={false} className="underline underline-offset-4 hover:text-[var(--volt)]">{k(LEGAL_DOCS[s].labelJa, LEGAL_DOCS[s].labelKana)}</Link>
         ))}
       </nav>
     </footer>

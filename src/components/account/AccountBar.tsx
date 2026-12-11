@@ -74,7 +74,7 @@ export function AccountBar() {
         <span className="lt-grow inline-flex shrink-0 items-center gap-1.5 font-bold text-[var(--on-dark-2)]">
           <span className="h-1.5 w-1.5 rounded-full bg-[var(--volt)]" aria-hidden />おためしモード
         </span>
-        <Link href="/welcome" className="font-black text-[var(--volt)] underline underline-offset-4">{k("おうちの方：とうろく / ログイン", "おうちの かた：とうろく / ログイン")}</Link>
+        <Link href="/welcome" prefetch={false} className="font-black text-[var(--volt)] underline underline-offset-4">{k("おうちの方：とうろく / ログイン", "おうちの かた：とうろく / ログイン")}</Link>
       </div>
     );
   }
