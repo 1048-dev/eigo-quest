@@ -432,7 +432,8 @@ export async function playLesson(page: Page, lessonNo: number, kinds: string[], 
         const grew = () => page.waitForFunction((b) => document.querySelectorAll("ul[aria-live] li p").length > b, before, { timeout: T });
         if (turns === 0 && !opts.native) {
           // 1 回目は 🎤（にせものの マイクが その ことばを きく）
-          await setSay(page, text);
+          // 改善ループ 9: 〇〇 は じぶんの なまえ・こたえを いれて いう（〇〇 の まま いうと アプリは「まだ いって いない」と 見る）
+          await setSay(page, text.replace(/〇〇/g, "Ken"));
           await mic.click();
         } else if (turns === 0 && (await mic.isVisible().catch(() => false))) {
           // FINAL 2: ほんものの マイク（きこえない）→ 🎤 を おしても こわれず、タップで つづけられる こと

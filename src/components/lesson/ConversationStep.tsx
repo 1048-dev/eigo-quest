@@ -95,6 +95,7 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
   const [heardNothing, setHeardNothing] = useState(initial?.heardNothing ?? false);
   const [interim, setInterim] = useState("");
   const [micTries, setMicTries] = useState(0);
+  const [needSlot, setNeedSlot] = useState(false);
   const [micIssue, setMicIssue] = useState<"denied" | "unavailable" | null>(null);
   const listenRef = useRef<{ stop: () => void } | null>(null);
   const endRef = useRef<HTMLDivElement | null>(null);
@@ -149,6 +150,7 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
     setBusy(true);
     setText("");
     setHeardNothing(false);
+    setNeedSlot(false);
     const history: ConversationTurn[] = bubbles.map(({ role, text: t }) => ({ role, text: t }));
     setBubbles((b) => [...b, { role: "child", text: said }]);
     const r = await apiPost(endpoint.url, ConversationResponseSchema, { ...endpoint.body, history, childText: said });
@@ -196,7 +198,10 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
     listenRef.current = null;
     setListening(false);
     setInterim("");
-    if (o.kind === "heard" && o.transcript && !incomplete) { setMicTries(0); void send(o.transcript); return; }
+    if (o.kind === "heard" && o.transcript && !incomplete) { setMicTries(0); setNeedSlot(false); void send(o.transcript); return; }
+    // 改善ループ 9:「I'm 〇〇.」の 〇〇（なまえ・こたえ）を いわなかった → 「きこえなかった」では なく 〇〇 を いれてと いう（お手本は よまない）
+    if (o.kind === "heard" && incomplete) { setNeedSlot(true); return; }
+    setNeedSlot(false);
     if (o.kind === "denied" || o.kind === "unavailable") {
       // 電波の せいなら 🎤 は のこす（もどったら また つかえる）
       if (o.kind === "denied" || o.reason !== "network") setMicOk(false);
@@ -277,6 +282,13 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
             </button>
           )}
           {listening && interim && <p className="text-center text-sm text-[var(--ink-2)]" lang="en">“{interim}”</p>}
+          {needSlot && !listening && (
+            <p className="text-center text-sm font-bold text-[var(--ink-2)]">
+              {suggestions.some((s) => /\b(?:I'm|I am|My name is|Call me)\s+〇〇/.test(s))
+                ? "きみの なまえも いれて いってね（たとえば「I'm Ken.」）。もういちど 🎤 を おしてね。"
+                : `${NAME_SLOT} の ところに きみの こたえを いれて いってね。もういちど 🎤 を おしてね。`}
+            </p>
+          )}
           {heardNothing && !listening && (
             <p className="text-center text-sm font-bold text-[var(--ink-2)]">
               {micTries >= MAX_SPEAK_TRIES ? "だいじょうぶ！ したの ことばを タップしても いいよ。" : "うまく きこえなかったよ。もういちど はなすか、したの ことばを タップしてね。"}
