@@ -149,16 +149,17 @@ async function main() {
       check("name", /ken/i.test(r.got), `「Hello! I'm Ken.」→ ふきだし「${r.got}」（${r.spoken}/${r.total}語で おわり）`);
     });
     await run("second", async () => {
-      const r = await talk(321, "second", "I want to thank my teacher.");
-      check("second", r.got === "I want to thank my teacher.", `「… my teacher.」→ ふきだし「${r.got}」（${r.spoken}/${r.total}語で おわり）`);
+      // 改善ループ 9: L321 の さいしょの 候補は 1つに なった → 候補が 3つ ある L303（We visited an old temple. | a big castle. | Kyoto.）
+      const r = await talk(303, "second", "We visited a big castle.");
+      check("second", r.got === "We visited a big castle.", `L303「… a big castle.」→ ふきだし「${r.got}」（${r.spoken}/${r.total}語で おわり）`);
     });
     await run("own", async () => {
       const r = await talk(321, "own", "I want to thank my grandpa.");
       check("own", /grandpa/i.test(r.got), `「… my grandpa.」→ ふきだし「${r.got}」（${r.spoken}/${r.total}語で おわり）`);
     });
     await run("slow", async () => {
-      const r = await talk(321, "slow", "I want to thank my teacher.", { wait: 4000, each: 1100 });
-      check("slow", r.got === "I want to thank my teacher.", `4秒 かんがえて ゆっくり → ふきだし「${r.got}」（${r.spoken}/${r.total}語で おわり）`);
+      const r = await talk(303, "slow", "We visited a big castle.", { wait: 4000, each: 1100 });
+      check("slow", r.got === "We visited a big castle.", `4秒 かんがえて ゆっくり → ふきだし「${r.got}」（${r.spoken}/${r.total}語で おわり）`);
     });
 
     const l905 = getLesson(905)!;

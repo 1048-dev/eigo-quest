@@ -2,6 +2,8 @@
 import { describe, expect, it } from "vitest";
 import { currentSchoolGrade, schoolYearOf, storedSchoolGrade } from "@/lib/domain/schoolGrade";
 import { pickHeard } from "@/lib/conversation/heard";
+import { toPublic } from "@/lib/curriculum/publicQuestion";
+import type { Question } from "@/lib/curriculum/questions";
 
 describe("学年は 4月に すすむ", () => {
   const reg = new Date("2026-12-11T03:00:00Z"); // 2026年度に 登録
@@ -24,6 +26,15 @@ describe("学年は 4月に すすむ", () => {
     expect(currentSchoolGrade(stored, reg, now)).toBe(4);
     expect(currentSchoolGrade(stored, reg, new Date("2028-04-05T00:00:00Z"))).toBe(5);
     expect(currentSchoolGrade(storedSchoolGrade(0, reg, now), reg, now)).toBe(0);
+  });
+});
+
+describe("文を 書く 問題は 画面にも 声が とどく", () => {
+  const base = { id: "q", itemId: "i1", type: "spell", skill: "WRITING", promptJa: "「…」を えいごで かいてみよう", answer: "", explanationJa: "" } as unknown as Question;
+  it("文 → 声あり・ことば 1つ → 声なし（こたえを わたさない）", () => {
+    expect(toPublic({ ...base, audioText: "I'm from Japan." } as Question).audioText).toBe("I'm from Japan.");
+    expect(toPublic({ ...base, audioText: "apple" } as Question).audioText).toBeUndefined();
+    expect(toPublic(base).audioText).toBeUndefined();
   });
 });
 

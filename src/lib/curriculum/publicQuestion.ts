@@ -15,7 +15,8 @@ export const audioKeyOf = (itemId: string) => `a${hashSeed(itemId).toString(36)}
 
 export const toPublic = ({ answer: _a, explanationJa: _e, itemId, ...q }: Question): PublicQuestion => ({
   ...q,
-  // スペル問題は「日本語→英語で書く」学校テスト形式。読み上げ文字列＝正解なので渡さない
-  audioText: q.type === "spell" ? undefined : q.audioText,
+  // スペル問題は「日本語→英語で書く」学校テスト形式。読み上げ文字列＝正解なので ことば 1つは 渡さない。
+  // 改善ループ 9: 文（スペース あり）は 日本語だけだと 正しい 英語が いくつも あるので「きいて 書く」（ループ 8 の questions.ts と セット）
+  audioText: q.type === "spell" && !(q.audioText ?? "").includes(" ") ? undefined : q.audioText,
   audioKey: audioKeyOf(itemId),
 });
