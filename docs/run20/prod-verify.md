@@ -1,7 +1,7 @@
 # run20 本番の 確認（scripts/run20-prod-verify.ts）
 
-- 日時: 2026-12-07T12:10:56.595Z／スマホ 390×844／おためし／ANTHROPIC_API_KEY なし（台本の かいわ）
-- けっか: **run20-prod-verify OK 10/10（40 秒）**
+- 日時: 2026-12-11T15:41:42.762Z／スマホ 390×844／おためし／ANTHROPIC_API_KEY なし（台本の かいわ）
+- けっか: **run20-prod-verify OK 10/10（41 秒）**
 
 - ✅ 合い言葉 なしでは /welcome 401
 - ✅ /api/health ok・DB つながる
@@ -22,8 +22,8 @@
 | だれ | セリフ |
 |---|---|
 | Haru | Hello! I'm Haru. What's your name? |
-| 子ども | I'm 〇〇. Nice to meet you. |
-| Haru | Oh, I see! Nice to meet you! |
+| 子ども | I'm Ken. Nice to meet you. |
+| Haru | What a nice name! Nice to meet you! |
 | 子ども | Nice to meet you, too! |
 | Haru | Hooray! Let's be friends! Look! A little bird! Say hello! |
 | 子ども | Hello, bird! |
