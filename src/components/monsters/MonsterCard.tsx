@@ -60,7 +60,7 @@ export function MonsterCard({ id, owned = true, count = 0, size = "md", isNew = 
           </p>
           {size !== "sm" ? <p className="mcard-title">{owned ? `「${kana ? m.titleKana : m.titleJa}」` : kana ? "まだ であって いない" : "まだ出会っていない"}</p> : !owned && <span className="sr-only">{kana ? "まだ であって いない" : "まだ出会っていない"}</span>}
           {size === "lg" && owned && (
-            <div className="mt-2 grid grid-cols-3 gap-1 text-[10px] font-black">
+            <div className="mt-2 grid grid-cols-3 gap-1 text-[11px] font-black">
               <span className="mcard-chip">{el.ja}</span>
               <span className="mcard-chip">{ar.ja}</span>
               <span className="mcard-chip">ちから {m.power}</span>

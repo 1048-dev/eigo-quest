@@ -461,8 +461,8 @@ input, textarea { color: inherit; }
 /* 小さいカード（図鑑の一覧） */
 .mcard-sm { border-radius: 13px; padding: 3px; }
 .mcard-sm .mcard-inner { border-radius: 10px; }
-.mcard-sm .mcard-head { padding: 4px 6px 2px; font-size: 9px; }
-.mcard-sm .mcard-stars { font-size: 8px; }
+.mcard-sm .mcard-head { padding: 4px 6px 2px; font-size: 11px; }
+.mcard-sm .mcard-stars { font-size: 10px; }
 .mcard-sm .mcard-window { margin: 0 3px; border-radius: 7px; }
 .mcard-sm .mcard-el { width: 15px; height: 15px; font-size: 9px; left: 3px; bottom: 3px; }
 .mcard-sm .mcard-name { font-size: 11px; }

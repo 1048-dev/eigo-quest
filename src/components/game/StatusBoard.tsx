@@ -67,7 +67,7 @@ export function StatusBoard({ playerName, avatar, coins, streakDays, lessonsClea
         <dl className="mt-3 grid grid-cols-3 gap-2">
           {extra.map((e) => (
             <div key={e.label} className="rounded-xl border-2 border-[var(--gold)]/60 bg-black/25 px-2 py-1.5 text-center">
-              <dt className="text-[10px] font-bold text-[var(--on-dark-2)]">{e.label}</dt>
+              <dt className="text-[11px] font-bold leading-tight text-[var(--on-dark-2)]">{e.label}</dt>
               <dd className="font-title text-lg text-[var(--volt)] tabular-nums">{e.value}</dd>
             </div>
           ))}

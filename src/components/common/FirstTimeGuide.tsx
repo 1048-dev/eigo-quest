@@ -38,7 +38,7 @@ export function FirstTimeGuide({ lessonsCleared, learnerRef }: { lessonsCleared:
   if (!open) {
     return (
       <div className="text-right">
-        <button type="button" className="text-xs font-bold text-[var(--on-dark-2)] underline" onClick={() => { setI(0); setOpen(true); }} data-testid="guide-open">？ つかいかた</button>
+        <button type="button" className="-my-2 inline-flex min-h-10 items-center px-1 text-sm font-bold text-[var(--on-dark-2)] underline" onClick={() => { setI(0); setOpen(true); }} data-testid="guide-open">？ つかいかた</button>
       </div>
     );
   }

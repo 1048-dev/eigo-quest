@@ -50,7 +50,7 @@ export function ChantView({ chant, state, initial }: { chant: Chant; state: Libr
   return (
     <div className="space-y-4">
       <OfflineNote show={state.offline} note="コインは きろくされないよ" />
-      <Link href="/library" className="text-sm font-bold text-[var(--on-dark-2)] underline" onClick={() => reader.stop()}>◀ としょかん</Link>
+      <Link href="/library" className="-my-2 inline-flex min-h-10 items-center text-sm font-bold text-[var(--on-dark-2)] underline" onClick={() => reader.stop()}>◀ としょかん</Link>
 
       <header className="card rpg-rivets p-4 text-center">
         <p className={`text-5xl ${reader.playing ? "bob" : ""}`} aria-hidden>{chant.emoji}</p>

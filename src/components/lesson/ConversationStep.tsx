@@ -237,7 +237,7 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
         <p className="mt-2 text-xs text-[var(--ink-2)]">{micOk ? "🎤 で えいごを はなしてね。ことばを タップしても いいよ。" : noTyping ? "ことばを タップして こたえてね。" : "ことばを タップするか、キーボードで いれてね。"}</p>
         {coinNote && <p className="mt-2 text-sm font-black text-[var(--coin)]">{coinNote}</p>}
         <button className="btn btn-coin mt-4 w-full" onClick={start}>▶ はじめる</button>
-        <button className="mt-3 text-sm text-[var(--ink-2)] underline" onClick={() => onDone([], false, 0)}>{variant.skipLabel ?? "きょうは とばす"}</button>
+        <button className="mt-2 inline-flex min-h-10 items-center px-2 text-sm text-[var(--ink-2)] underline" onClick={() => onDone([], false, 0)}>{variant.skipLabel ?? "きょうは とばす"}</button>
       </div>
     );
   }

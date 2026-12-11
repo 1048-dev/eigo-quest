@@ -112,7 +112,7 @@ function Board({ seg, state, onStart, total, mic, onSay, speak }: { seg?: Timeli
       <div className="relative flex h-full flex-col p-3 sm:p-4" data-testid="teacher-focus">
         <div className="flex items-center justify-between gap-2">
           <p className="font-chalk truncate text-base font-black text-[#fff6c8] sm:text-lg">👂 よく きいてね</p>
-          <span className="shrink-0 rounded-full px-2 py-0.5 text-[10px] font-black text-[#14231c]" style={{ background: KIND_COLOR[seg.kind] }}>{KIND_LABEL_JA[seg.kind]}</span>
+          <span className="shrink-0 rounded-full px-2 py-0.5 text-[11px] font-black text-[#14231c]" style={{ background: KIND_COLOR[seg.kind] }}>{KIND_LABEL_JA[seg.kind]}</span>
         </div>
         <div className={`flex flex-1 flex-col items-center justify-center gap-1 text-center ${state.phase === "pausing" ? "pb-14" : ""}`}>
           {hidden ? (
@@ -135,7 +135,7 @@ function Board({ seg, state, onStart, total, mic, onSay, speak }: { seg?: Timeli
     <div className="relative flex h-full flex-col p-3 sm:p-4">
       <div className="flex items-center justify-between gap-2">
         <p className="font-chalk truncate text-base font-black text-[#fff6c8] sm:text-lg">{seg.slide.emoji && !big ? `${seg.slide.emoji} ` : ""}{seg.slide.title}</p>
-        {seg.slide.title !== KIND_LABEL_JA[seg.kind] && <span className="shrink-0 rounded-full px-2 py-0.5 text-[10px] font-black text-[#14231c]" style={{ background: KIND_COLOR[seg.kind] }}>{KIND_LABEL_JA[seg.kind]}</span>}
+        {seg.slide.title !== KIND_LABEL_JA[seg.kind] && <span className="shrink-0 rounded-full px-2 py-0.5 text-[11px] font-black text-[#14231c]" style={{ background: KIND_COLOR[seg.kind] }}>{KIND_LABEL_JA[seg.kind]}</span>}
       </div>
       <div className={`flex flex-1 flex-col justify-center gap-1 py-2 ${big ? "items-center text-center" : ""}`}>
         {/* 絵が 主役: ことばに 絵が ない ときは 黒板の 絵を 大きく */}
@@ -265,7 +265,7 @@ function CtrlBtn({ onClick, label, icon, active, disabled, testId }: { onClick: 
 function Timeline({ tl, state, rate, onJump }: { tl: TeacherTimeline; state: PlayerState; rate: number; onJump: (i: number) => void }) {
   return (
     // FINAL 10: おせる 高さを 24px に（見た目の バーは 12px の まま。こどもの 指でも ねらいやすく・WCAG 2.5.8）
-    <div className="flex h-6 w-full gap-[2px]" role="group" aria-label="じゅぎょうの すすみぐあい">
+    <div className="flex h-6 w-full gap-[2px]" role="group" aria-label="じゅぎょうの すすみぐあい" data-tap-ok="seek">
       {tl.segments.map((s) => {
         const d = segmentDurationMs(s, rate);
         const fill = s.index < state.index || state.phase === "done" ? 1 : s.index === state.index && state.phase !== "ready" ? Math.min(1, state.segElapsed / d) : 0;

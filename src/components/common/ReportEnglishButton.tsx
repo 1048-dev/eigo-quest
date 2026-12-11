@@ -29,7 +29,7 @@ export function ReportEnglishButton({ page, lessonNo, segmentId, text, tone = "l
 
   if (phase === "idle") {
     return (
-      <button type="button" className={`text-xs font-bold underline decoration-dotted underline-offset-2 ${ink} ${className}`} onClick={() => setPhase("open")} data-testid="report-english">
+      <button type="button" className={`inline-flex min-h-8 items-center px-1 text-xs font-bold underline decoration-dotted underline-offset-2 ${ink} ${className}`} onClick={() => setPhase("open")} data-testid="report-english">
         🤔 {k("この英語、へん？", "この えいご、へん？")}
       </button>
     );

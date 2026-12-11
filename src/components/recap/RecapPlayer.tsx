@@ -203,7 +203,7 @@ export function RecapPlayer({ script, offline = false, initial }: { script: Reca
             const now = !finished && chapterNow?.index === c.index;
             return (
               // 改善ループ 1: レッスンの タブと おなじ（スマホでは いまの 章だけ 名前。ほかは 読み上げ用に のこす）
-              <li key={c.index} aria-current={now ? "step" : undefined} className={`flex min-h-[24px] items-center justify-center rounded-md border-2 py-1 text-center text-[10px] font-black ${now ? "flex-none whitespace-nowrap px-2 text-xs sm:flex-1 sm:px-0 sm:text-[10px]" : "min-w-0 flex-1"} ${done ? "border-[#0b5e37] bg-[#2fd08a] text-white" : now ? "border-[#7a4e0c] bg-[#f2c14e] text-[#2a1a03]" : "border-[#7a4e0c]/60 bg-black/40 text-[var(--on-dark-2)]"}`}>{now ? c.labelJa : <span className="sr-only sm:not-sr-only">{c.labelJa}</span>}</li>
+              <li key={c.index} aria-current={now ? "step" : undefined} className={`flex min-h-[24px] items-center justify-center rounded-md border-2 py-1 text-center font-black ${now ? "flex-none whitespace-nowrap px-2 text-xs sm:flex-1 sm:px-0 sm:text-[10px]" : "min-w-0 flex-1 text-[10px]"} ${done ? "border-[#0b5e37] bg-[#2fd08a] text-white" : now ? "border-[#7a4e0c] bg-[#f2c14e] text-[#2a1a03]" : "border-[#7a4e0c]/60 bg-black/40 text-[var(--on-dark-2)]"}`}>{now ? c.labelJa : <span className="sr-only sm:not-sr-only">{c.labelJa}</span>}</li>
             );
           })}
         </ol>

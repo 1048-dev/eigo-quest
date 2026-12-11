@@ -8,7 +8,8 @@
  * 2. 360×780 で 子どもの 画面 ぜんぶ: おせる もの（a・button・input・[role=button] など）の 大きさ・字の 大きさ
  *    - 小さい ボタン: はば か 高さが 32px 未満（文の 中の リンクは のぞく）
  *    - 小さい 字: 11px 未満の 見える 字
- *    - かさなり: 2つの おせる ものの 中心が 24px 未満
+ *    - かさなり: 2つの おせる ものの 中心が 24px 未満（下の メニューは 画面に とまって いるので、その 時の スクロールで かさなる ものも 出る）
+ *    - 先生の じゅぎょうの すすみぐあい（data-tap-ok。動画の シークバーと おなじ）は かぞえない
  * 3. --play 1 なら つぎの レッスンを ロボットが あそび、2.5秒ごとに おなじ 計算（クイズ・カード・かいわ の ボタン）
  */
 import { mkdirSync, writeFileSync } from "node:fs";
@@ -42,7 +43,7 @@ const MEASURE = `(() => {
   const vis = (el) => { const s = getComputedStyle(el); if (s.visibility === "hidden" || s.display === "none" || Number(s.opacity) === 0) return false; const r = el.getBoundingClientRect(); return r.width > 0 && r.height > 0; };
   const label = (el) => ((el.getAttribute("aria-label") || el.textContent || el.getAttribute("placeholder") || el.getAttribute("title") || el.tagName).replace(/\\s+/g, " ").trim().slice(0, 40));
   const taps = Array.from(document.querySelectorAll("a[href], button, input:not([type=hidden]), select, textarea, [role=button], [role=tab], [role=link]"))
-    .filter((el) => vis(el) && !el.closest("[aria-hidden=true]") && !el.disabled);
+    .filter((el) => vis(el) && !el.closest("[aria-hidden=true], [data-tap-ok]") && !el.disabled);
   const boxes = [];
   for (const el of taps) {
     const r = el.getBoundingClientRect();

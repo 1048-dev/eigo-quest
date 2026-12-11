@@ -68,7 +68,7 @@ export function StoryView({ story, state, initial }: { story: Story; state: Libr
     <div className="space-y-4">
       <OfflineNote show={state.offline} note="コインは きろくされないよ" />
       <div className="flex items-center justify-between">
-        <Link href="/library" className="text-sm font-bold text-[var(--on-dark-2)] underline" onClick={() => reader.stop()}>◀ としょかん</Link>
+        <Link href="/library" className="-my-2 inline-flex min-h-10 items-center text-sm font-bold text-[var(--on-dark-2)] underline" onClick={() => reader.stop()}>◀ としょかん</Link>
         <span className="rounded-full bg-black/30 px-3 py-1 text-xs font-bold text-[var(--on-dark-2)]">ステージ{story.stage}・{story.level}</span>
       </div>
 

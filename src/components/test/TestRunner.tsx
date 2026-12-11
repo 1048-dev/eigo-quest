@@ -237,7 +237,7 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
   return (
     <div className="space-y-4">
       <OfflineNote show={offline} />
-      <Link href="/map" className="text-xs font-bold text-[var(--on-dark-2)] underline">◀ マップ</Link>
+      <Link href="/map" className="-my-2 inline-flex min-h-10 items-center text-sm font-bold text-[var(--on-dark-2)] underline">◀ マップ</Link>
       <div className="flex items-center justify-between">
         <h1 className="rpg-title text-lg">{kind === "BOSS" ? "🏰 " : kind === "ARENA" ? "⚔️ " : "📝 "}{TITLES[kind]} {session.assessment.rangeStart === session.assessment.rangeEnd ? session.assessment.rangeEnd : `${session.assessment.rangeStart}〜${session.assessment.rangeEnd}`}</h1>
         <span className="shrink-0 whitespace-nowrap rounded-full border-2 border-[var(--gold)] bg-black/30 px-3 py-0.5 font-title text-[var(--volt)]">{idx + 1} / {session.questions.length}</span>

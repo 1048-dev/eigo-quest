@@ -136,7 +136,7 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
     return (
       <div className="space-y-4">
         <OfflineNote show={state.offline} note="けっかは この たんまつに のこるよ" />
-        <Link href="/map" className="text-sm font-bold text-[var(--on-dark-2)] underline">◀ マップ</Link>
+        <Link href="/map" className="-my-2 inline-flex min-h-10 items-center text-sm font-bold text-[var(--on-dark-2)] underline">◀ マップ</Link>
         <header className="card rpg-rivets p-5 text-center">
           <p className="text-5xl" aria-hidden>🏆</p>
           <h1 className="font-title text-2xl">{k("年に1回の 力だめし", "1ねんに 1かいの ちからだめし")}</h1>

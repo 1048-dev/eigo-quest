@@ -186,7 +186,7 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
             </span>
           </div>
         )}
-        {sticker && <Link href="/stickers" className="mt-2 inline-block text-sm font-black text-[var(--volt)] underline underline-offset-4">📒 シールちょうを みる</Link>}
+        {sticker && <Link href="/stickers" className="mt-1 inline-flex min-h-10 items-center text-sm font-black text-[var(--volt)] underline underline-offset-4">📒 シールちょうを みる</Link>}
         {result.ok && isLast && <p className="font-title mt-3 text-3xl text-[var(--coin)]">🎉 ぜんぶクリア！ 🎉</p>}
         {result.ok && isLast && <p className="mt-1 text-[var(--ink-2)]">{TOTAL_LESSONS}こ ぜんぶの レッスンを クリアしたよ！ ほんとうに すごい！</p>}
         {result.ok && !isLast && result.dayDone && <p className="mt-3 font-bold text-[var(--ink-2)]" data-testid="lesson-day-done">きょうの レッスンは ここまで！ また あした あそぼうね。</p>}
@@ -228,14 +228,15 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
       {/* 改善ループ 2・3: 見出しの 絵は 出さない（すぐ 下の 見出しと おなじ 題で、スマホでも iPad でも 先生の「はじめる」ボタンが 画面の 外に おされて いた） */}
       <header className="rpg-wood p-3">
         {/* run19 P8: レッスン中は 下の メニューを かくすので、もどる ときは ここ（小さく・上に。まちがえて おしにくい） */}
-        <Link href="/map" className="float-right text-xs font-bold text-[var(--on-dark-2)] underline">◀ マップ</Link>
+        {/* 改善ループ 11: 字は 小さい まま、おせる ところを 40px に（まえは 52×16px で 1年の 子の 指では ねらえなかった） */}
+        <Link href="/map" className="float-right -mr-1 -mt-2.5 inline-flex min-h-10 items-center px-1 text-xs font-bold text-[var(--on-dark-2)] underline">◀ マップ</Link>
         <p className="font-title text-xs text-[var(--volt)]">Lesson {lesson.lessonNo} ・ {worldName(lesson.world, kana)}{lesson.stage ? ` ・ ステージ${lesson.stage}${lesson.level && !kana ? `（${lesson.level}）` : ""}` : ""}</p>
         <h1 className="text-xl font-black">{lesson.title} <span className="text-base text-[var(--on-dark-2)]">{lesson.titleJa}</span></h1>
         {/* 改善ループ 1: スマホ（640px 未満）では 9〜10 この タブに 文字が 入りきらず「せん／せい」「フォ／ニッ／クス」と たてに ならんで いた
             → いまの ステップだけ 名前を 出し、ほかは ほそい しるし（名前は 読み上げ用に のこす）。640px 以上は いままでどおり ぜんぶ */}
         <ol className="mt-3 flex items-stretch gap-1" aria-label="レッスンの すすみぐあい">
           {steps.map((x, i) => (
-            <li key={i} aria-current={i === step ? "step" : undefined} className={`flex min-h-[24px] items-center justify-center rounded-md border-2 py-1 text-center text-[10px] font-black ${i === step ? "flex-none whitespace-nowrap px-2 text-xs sm:flex-1 sm:px-0 sm:text-[10px]" : "min-w-0 flex-1"} ${i < step ? "border-[#0b5e37] bg-[radial-gradient(120%_90%_at_50%_0%,#8dffcb,#2fd08a_45%,#0f7a48)] text-white" : i === step ? "border-[#7a4e0c] bg-[radial-gradient(120%_90%_at_50%_0%,#fff8cf,#f2c14e_45%,#b07a1c)] text-[#2a1a03] shadow-[0_0_12px_rgba(242,193,78,.5)]" : "border-[#7a4e0c]/60 bg-black/40 text-[var(--on-dark-2)]"}`}>{i === step ? STEP_LABEL[x.kind] : <span className="sr-only sm:not-sr-only">{STEP_LABEL[x.kind]}</span>}</li>
+            <li key={i} aria-current={i === step ? "step" : undefined} className={`flex min-h-[24px] items-center justify-center rounded-md border-2 py-1 text-center font-black ${i === step ? "flex-none whitespace-nowrap px-2 text-xs sm:flex-1 sm:px-0 sm:text-[10px]" : "min-w-0 flex-1 text-[10px]"} ${i < step ? "border-[#0b5e37] bg-[radial-gradient(120%_90%_at_50%_0%,#8dffcb,#2fd08a_45%,#0f7a48)] text-white" : i === step ? "border-[#7a4e0c] bg-[radial-gradient(120%_90%_at_50%_0%,#fff8cf,#f2c14e_45%,#b07a1c)] text-[#2a1a03] shadow-[0_0_12px_rgba(242,193,78,.5)]" : "border-[#7a4e0c]/60 bg-black/40 text-[var(--on-dark-2)]"}`}>{i === step ? STEP_LABEL[x.kind] : <span className="sr-only sm:not-sr-only">{STEP_LABEL[x.kind]}</span>}</li>
           ))}
         </ol>
       </header>
