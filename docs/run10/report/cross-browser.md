@@ -1,6 +1,6 @@
 # ちがう ブラウザでの 確認（FINAL 2）
 
-- 日時: chromium 2026-12-05T15:38:33.820Z・webkit 2026-12-07T11:56:41.622Z・firefox 2026-12-07T11:59:26.317Z・サーバー: http://localhost:3700・`npx tsx scripts/cross-browser-check.ts --engines <chromium,webkit,firefox>`
+- 日時: chromium 2026-12-05T15:38:33.820Z・webkit 2026-12-11T15:26:28.374Z・firefox 2026-12-11T15:29:24.091Z・サーバー: http://localhost:3700・`npx tsx scripts/cross-browser-check.ts --engines <chromium,webkit,firefox>`
 - けっか: 21 場面・✅ 21・❌ 0
 - WebKit は iPhone 13 の エミュレーション（iOS Safari と おなじ エンジン）、Firefox・chromium は 390x844。
 - robot ＝ にせものの 声・マイク（FAKE_MEDIA）、native ＝ その ブラウザの ほんものの 声・マイク（ヘッドレスなので 音は 出ない・マイクは きこえない）。
@@ -16,7 +16,7 @@
 - Windows の Playwright WebKit には speechSynthesis・AudioContext・マイクが ない（ほんものの iPhone の Safari には speechSynthesis と webkitSpeechRecognition が ある）。
   なので WebKit の native は「声も マイクも ない 端末」の 確認に なる（エマ先生の 声は mp3 の <audio>）。
 - とちゅうで おちて たてなおした ブラウザ: なし
-- WebKit が ページを うつる ときに 出す「… due to access control checks.」（とちゅうで やめた 読みこみ）は エラーに かぞえない: 8 回
+- WebKit が ページを うつる ときに 出す「… due to access control checks.」（とちゅうで やめた 読みこみ）は エラーに かぞえない: 20 回
 
 ## けっか
 
@@ -29,17 +29,17 @@
 | chromium | map | ✅ | 5 | ステージ 132・クリアずみ レッスン 12・レッスン13 AVAILABLE → タップで /lesson/13 [📷](../../final/cross-browser/chromium-map.png) |  |
 | chromium | gacha | ✅ | 10 | コイン 2000 → 1900 [📷](../../final/cross-browser/chromium-gacha.png) |  |
 | chromium | parent | ✅ | 5 | とうろく → 子ども追加 OK [📷](../../final/cross-browser/chromium-parent.png) |  |
-| webkit | lesson1-robot | ✅ | 161 | ⭕20 / teacher_video:パート 30/30 / flashcards:カード 8 / tpr:めいれい 8 / phonics:ことば 4 / school_expressions:書きとり 0 / pronunciation:ことば 4（⭐⭐⭐） / quiz:8 問 / speed_listening:12 問（3 ラウンド） / conversation:3 ターン [📷](../../../.tmp/check-all/cross-browser/webkit-lesson1-robot.png) |  |
-| webkit | lesson1-native | ✅ | 113 | ⭕20 / flashcards:カード 8 / tpr:めいれい 8 / phonics:ことば 4 / school_expressions:書きとり 0 / pronunciation:ことば 4（マイクなし「いえたよ！」/「つぎへ」4） / quiz:8 問 / speed_listening:12 問（3 ラウンド） / conversation:3 ターン / 先生の 1 つめの パートが じぶんで おわった（15秒） / 🎤 ボタン なし（マイクが ない ブラウザ）→ タップ [📷](../../../.tmp/check-all/cross-browser/webkit-lesson1-native.png) |  |
-| webkit | test-mini-1-5 | ✅ | 12 | ごうかく！ せいかいりつ 100%（ごうかくライン 80%）・tpr_reflex 2・meaning_choose 4・phonics_sound 1・listen_choose 2・expression_choose 6・🔓 Lesson 6 がひらいた！ [📷](../../../.tmp/check-all/cross-browser/webkit-test-mini-1-5.png) |  |
+| webkit | lesson1-robot | ✅ | 219 | ⭕20 / teacher_video:パート 30/30 / flashcards:カード 8 / tpr:めいれい 8 / phonics:ことば 4 / school_expressions:書きとり 0 / pronunciation:ことば 4（⭐⭐⭐） / quiz:8 問 / speed_listening:12 問（3 ラウンド） / conversation:3 ターン [📷](../../../.tmp/check-all/cross-browser/webkit-lesson1-robot.png) |  |
+| webkit | lesson1-native | ✅ | 155 | ⭕20 / flashcards:カード 8 / tpr:めいれい 8 / phonics:ことば 4 / school_expressions:書きとり 0 / pronunciation:ことば 4（マイクなし「いえたよ！」/「つぎへ」4） / quiz:8 問 / speed_listening:12 問（3 ラウンド） / conversation:3 ターン / 先生の 1 つめの パートが じぶんで おわった（15秒） / 🎤 ボタン なし（マイクが ない ブラウザ）→ タップ [📷](../../../.tmp/check-all/cross-browser/webkit-lesson1-native.png) |  |
+| webkit | test-mini-1-5 | ✅ | 33 | ごうかく！ せいかいりつ 100%（ごうかくライン 80%）・expression_choose 6・tpr_reflex 2・listen_choose 2・meaning_choose 4・phonics_sound 1・🔓 Lesson 6 がひらいた！ [📷](../../../.tmp/check-all/cross-browser/webkit-test-mini-1-5.png) |  |
 | webkit | recap-1 | ✅ | 19 | さいせい 1% → 12 秒で 10% [📷](../../../.tmp/check-all/cross-browser/webkit-recap-1.png) |  |
-| webkit | map | ✅ | 11 | ステージ 132・クリアずみ レッスン 12・レッスン13 AVAILABLE → タップで /lesson/13 [📷](../../../.tmp/check-all/cross-browser/webkit-map.png) |  |
-| webkit | gacha | ✅ | 11 | コイン 2000 → 1900 [📷](../../../.tmp/check-all/cross-browser/webkit-gacha.png) |  |
-| webkit | parent | ✅ | 5 | とうろく → 子ども追加 OK / とうろく API 201（1秒） [📷](../../../.tmp/check-all/cross-browser/webkit-parent.png) |  |
-| firefox | lesson1-robot | ✅ | 49 | ⭕20 / teacher_video:パート 30/30 / flashcards:カード 8 / tpr:めいれい 8 / phonics:ことば 4 / school_expressions:書きとり 0 / pronunciation:ことば 4（⭐⭐⭐） / quiz:8 問 / speed_listening:12 問（3 ラウンド） / conversation:3 ターン [📷](../../../.tmp/check-all/cross-browser/firefox-lesson1-robot.png) |  |
+| webkit | map | ✅ | 30 | ステージ 132・クリアずみ レッスン 12・レッスン13 AVAILABLE → タップで /lesson/13 [📷](../../../.tmp/check-all/cross-browser/webkit-map.png) |  |
+| webkit | gacha | ✅ | 14 | コイン 2000 → 1900 [📷](../../../.tmp/check-all/cross-browser/webkit-gacha.png) |  |
+| webkit | parent | ✅ | 6 | とうろく → 子ども追加 OK / とうろく API 201（0秒） [📷](../../../.tmp/check-all/cross-browser/webkit-parent.png) |  |
+| firefox | lesson1-robot | ✅ | 59 | ⭕20 / teacher_video:パート 30/30 / flashcards:カード 8 / tpr:めいれい 8 / phonics:ことば 4 / school_expressions:書きとり 0 / pronunciation:ことば 4（⭐⭐⭐） / quiz:8 問 / speed_listening:12 問（3 ラウンド） / conversation:3 ターン [📷](../../../.tmp/check-all/cross-browser/firefox-lesson1-robot.png) |  |
 | firefox | lesson1-native | ✅ | 63 | ⭕20 / flashcards:カード 8 / tpr:めいれい 8 / phonics:ことば 4 / school_expressions:書きとり 0 / pronunciation:ことば 4（マイクなし「いえたよ！」/「つぎへ」4） / quiz:8 問 / speed_listening:12 問（3 ラウンド） / conversation:3 ターン / 先生の 1 つめの パートが じぶんで おわった（14秒） / 🎤 ボタン なし（マイクが ない ブラウザ）→ タップ [📷](../../../.tmp/check-all/cross-browser/firefox-lesson1-native.png) |  |
-| firefox | test-mini-1-5 | ✅ | 11 | ごうかく！ せいかいりつ 100%（ごうかくライン 80%）・phonics_sound 2・meaning_choose 5・listen_choose 1・expression_choose 6・tpr_reflex 1・🔓 Lesson 6 がひらいた！ [📷](../../../.tmp/check-all/cross-browser/firefox-test-mini-1-5.png) |  |
-| firefox | recap-1 | ✅ | 18 | さいせい 1% → 12 秒で 10% [📷](../../../.tmp/check-all/cross-browser/firefox-recap-1.png) |  |
-| firefox | map | ✅ | 6 | ステージ 132・クリアずみ レッスン 12・レッスン13 AVAILABLE → タップで /lesson/13 [📷](../../../.tmp/check-all/cross-browser/firefox-map.png) |  |
+| firefox | test-mini-1-5 | ✅ | 12 | ごうかく！ せいかいりつ 100%（ごうかくライン 80%）・meaning_choose 4・listen_choose 4・expression_choose 5・phonics_sound 1・tpr_reflex 1・🔓 Lesson 6 がひらいた！ [📷](../../../.tmp/check-all/cross-browser/firefox-test-mini-1-5.png) |  |
+| firefox | recap-1 | ✅ | 17 | さいせい 1% → 12 秒で 10% [📷](../../../.tmp/check-all/cross-browser/firefox-recap-1.png) |  |
+| firefox | map | ✅ | 5 | ステージ 132・クリアずみ レッスン 12・レッスン13 AVAILABLE → タップで /lesson/13 [📷](../../../.tmp/check-all/cross-browser/firefox-map.png) |  |
 | firefox | gacha | ✅ | 9 | コイン 2000 → 1900 [📷](../../../.tmp/check-all/cross-browser/firefox-gacha.png) |  |
 | firefox | parent | ✅ | 4 | とうろく → 子ども追加 OK / とうろく API 201（0秒） [📷](../../../.tmp/check-all/cross-browser/firefox-parent.png) |  |
