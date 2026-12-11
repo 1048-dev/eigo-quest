@@ -176,6 +176,14 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
           <ul className="mt-1 text-sm font-bold text-[var(--ink-2)]">{result.reward.coins.map((c, i) => <li key={i}>{k(c.labelJa, c.labelKana || c.labelJa)} +{c.amount}</li>)}</ul>
         )}
         {result.ok && (result.reward?.rareGachaTickets ?? 0) > 0 && <p className="mt-1 text-lg font-black">🎟️ レアガチャけん ×{result.reward.rareGachaTickets}</p>}
+        {result.ok && isLast && <p className="font-title mt-3 text-3xl text-[var(--coin)]">🎉 ぜんぶクリア！ 🎉</p>}
+        {result.ok && isLast && <p className="mt-1 text-[var(--ink-2)]">{TOTAL_LESSONS}こ ぜんぶの レッスンを クリアしたよ！ ほんとうに すごい！</p>}
+        {result.ok && !isLast && result.dayDone && <p className="mt-3 font-bold text-[var(--ink-2)]" data-testid="lesson-day-done">きょうの レッスンは ここまで！ また あした あそぼうね。</p>}
+        {result.ok && !isLast && !result.dayDone && <p className="mt-3 text-[var(--ink-2)]">このまま つぎのレッスンに すすめるよ！<br />あしたは「ふくしゅうクエスト」から はじめよう。いちばん コインが もらえるよ 🪙</p>}
+        {result.ok && (gate
+          ? <Link href={`/test/${encodeURIComponent(gate)}`} className="btn btn-coin mt-4 w-full">{gate.startsWith("boss-") ? (isLast ? "さいごの ボスに いどむ！" : "ボスに いどむ！") : "まとめテストへ"}</Link>
+          : !isLast && !result.dayDone && <Link href={`/lesson/${lesson.lessonNo + 1}`} className="btn btn-coin mt-4 w-full">つぎのレッスンへ</Link>)}
+        {/* 改善ループ 12: 小さい スマホ（高さ 560px）で「まとめテストへ」「つぎのレッスンへ」が 下の メニューの うらに かくれて いた → シールは ボタンの あと */}
         {sticker && (
           <div className="ring-pop mx-auto mt-3 flex max-w-xs items-center gap-3 rounded-2xl border-2 border-dashed border-[var(--gold-dark)] bg-[var(--bg)] p-3 text-left" data-testid="lesson-sticker">
             <span className="grid h-16 w-16 shrink-0 place-items-center rounded-full bg-white text-4xl shadow" aria-hidden>{sticker.emoji}</span>
@@ -187,13 +195,6 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
           </div>
         )}
         {sticker && <Link href="/stickers" className="mt-1 inline-flex min-h-10 items-center text-sm font-black text-[var(--volt)] underline underline-offset-4">📒 シールちょうを みる</Link>}
-        {result.ok && isLast && <p className="font-title mt-3 text-3xl text-[var(--coin)]">🎉 ぜんぶクリア！ 🎉</p>}
-        {result.ok && isLast && <p className="mt-1 text-[var(--ink-2)]">{TOTAL_LESSONS}こ ぜんぶの レッスンを クリアしたよ！ ほんとうに すごい！</p>}
-        {result.ok && !isLast && result.dayDone && <p className="mt-3 font-bold text-[var(--ink-2)]" data-testid="lesson-day-done">きょうの レッスンは ここまで！ また あした あそぼうね。</p>}
-        {result.ok && !isLast && !result.dayDone && <p className="mt-3 text-[var(--ink-2)]">このまま つぎのレッスンに すすめるよ！<br />あしたは「ふくしゅうクエスト」から はじめよう。いちばん コインが もらえるよ 🪙</p>}
-        {result.ok && (gate
-          ? <Link href={`/test/${encodeURIComponent(gate)}`} className="btn btn-coin mt-4 w-full">{gate.startsWith("boss-") ? (isLast ? "さいごの ボスに いどむ！" : "ボスに いどむ！") : "まとめテストへ"}</Link>
-          : !isLast && !result.dayDone && <Link href={`/lesson/${lesson.lessonNo + 1}`} className="btn btn-coin mt-4 w-full">つぎのレッスンへ</Link>)}
         {result.ok && <Link href={`/recap/${lesson.lessonNo}`} className="btn btn-primary mt-3 w-full">🎬 きょうの まとめを みる（2ふん・おまけ）</Link>}
         {offline && <div className="mt-3"><OfflineNote show note="こんかいの きろくと コインは のこらないよ" /></div>}
         {!result.ok && result.code !== "DAILY_LIMIT" && <button className="btn btn-coin mt-4" onClick={() => { setResult(null); setStep(Math.max(0, steps.findIndex((s) => s.kind === "quiz"))); }}>クイズを もういちど</button>}

@@ -163,6 +163,10 @@ input, textarea { color: inherit; }
   /* 改善ループ 3: iPad で 見出しの 絵が 画面の 半分に なり、中身が 下に おされて いた → 4わりまで（上の 空を 切る） */
   .hero-art { max-height: 40vh; }
 }
+/* 改善ループ 12: 小さい スマホ（iPhone SE の Safari は 高さ 約 550px）で 絵が 画面の 半分。/welcome の「とうろく」も 1まいめに 出なかった → 4わりまで */
+@media (max-width: 639px) and (max-height: 700px) and (orientation: portrait) {
+  .hero-art { max-height: 40vh; }
+}
 /* よこに した スマホ: 絵は 出さず 題だけ（まえは 絵の 上半分しか 見えず、中身は 2画面 下） */
 @media (max-height: 500px) and (orientation: landscape) {
   .hero-frame { border: 0; background: none; box-shadow: none; }
