@@ -189,7 +189,11 @@ export function matchOne(target: string, transcript: string): SpeechMatch {
   // 認識が ことばを わけた / つなげた とき（hell oh ↔ hello、good bye ↔ goodbye）
   const joined = ratio(t.join(""), h.join(""));
   const joinedOk = joined >= 0.8 && Math.abs(t.join("").length - h.join("").length) <= Math.max(2, t.join("").length * 0.3);
-  const pass = covered >= coverageNeeded(t.length) - 1e-9 || joinedOk;
+  // 改善ループ 10: ことば 1つの お手本で、ほかの 文を いっても その ことばが 入って いれば「いえた」に なって いた
+  //（desk ← "Drum on the desk."・always ← "Kiko always tries her best."）。「a desk」「It's a desk.」「desk, desk」は いえた の まま
+  //（ほかの ことばの 重さ: a・the・it などは 0.4・なかみの ことばは 1。1.5 まで）
+  const extra = t.length === 1 ? h.filter((w) => wordSimilarity(t[0], w) < WORD_OK).reduce((s, w) => s + (LIGHT.has(w) ? LIGHT_WEIGHT : 1), 0) : 0;
+  const pass = (covered >= coverageNeeded(t.length) - 1e-9 || joinedOk) && (joinedOk || extra <= 1.5 + 1e-9);
   const score = Math.round(Math.min(1, Math.max(covered, joinedOk ? joined : 0)) * 100) / 100;
   // つないだ 文字が おなじ ＝ ことばの わかれかただけ ちがう（good bye ↔ goodbye）
   const said = t.join("") === h.join("") ? t.map(() => true) : ok;

@@ -24,7 +24,9 @@ export interface HeardPick {
 const NAMES = new Set(["haru", "riko", "kiko", "birimo", "emma"]);
 const NEGATIVE = new Set(["not", "no", "never"]);
 const negative = (w: readonly string[]) => w.some((x) => NEGATIVE.has(x));
-const withoutSlot = (s: string) => s.split(NAME_SLOT).join(" ").replace(/\s+([.!?,])/g, "$1");
+// 改善ループ 10:「I'm 〇〇ing.」は 〇〇ing ぜんぶが 子どもの ことば（swimming）。「ing」だけ のこすと「I'm swimming」が どの 候補にも ならなかった
+const SLOT_WORD = new RegExp(`${NAME_SLOT}[A-Za-z'’]*`, "g");
+const withoutSlot = (s: string) => s.replace(SLOT_WORD, " ").replace(/\s+([.!?,])/g, "$1");
 
 export function pickHeard(options: readonly string[], transcripts: readonly string[]): HeardPick {
   const first = transcripts.find((t) => t.trim()) ?? "";

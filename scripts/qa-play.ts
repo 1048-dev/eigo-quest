@@ -150,11 +150,40 @@ async function newTrial(browser: Browser, base: string, db: PrismaClient): Promi
   return { page, errors, userId, close: () => ctx.close() };
 }
 
+/**
+ * 失敗の しょうこ。ループ 9 で L359 の スクリーンショットが のこらなかった（PC が 重くて 15秒で とれず、だまって すてて いた・
+ * つぎの 回が おなじ 名前で 上書き）→ 回ごとの フォルダ（--doc の 名前）に、とれる まで 3回（さいごは 45秒・アニメなし）。
+ * とれなくても その とき の URL・見出し・画面の 文字・ボタンを .txt に のこし、表には「📷 なし」と 書く（ない ファイルを さない）。
+ */
+const SHOT_DIR = path.join(WORK, path.basename(DOC, ".md"));
 async function failShot(page: Page, name: string): Promise<string> {
-  mkdirSync(WORK, { recursive: true });
-  const file = path.join(WORK, `fail-${name}.png`);
-  await page.screenshot({ path: file, fullPage: false, timeout: 15_000 }).catch(() => undefined);
-  return path.relative(ROOT, file).replace(/\\/g, "/");
+  mkdirSync(SHOT_DIR, { recursive: true });
+  const stamp = new Date().toISOString().replace(/[:.]/g, "-").slice(11, 19);
+  const base = path.join(SHOT_DIR, `fail-${name}-${stamp}`);
+  const rel = (f: string) => path.relative(ROOT, f).replace(/\\/g, "/");
+  let shot = "";
+  let why = "";
+  for (const timeout of [15_000, 30_000, 45_000]) {
+    try {
+      await page.screenshot({ path: `${base}.png`, fullPage: false, timeout, animations: "disabled", caret: "hide" });
+      shot = rel(`${base}.png`);
+      break;
+    } catch (e) {
+      why = (e as Error).message.split("\n")[0].slice(0, 120);
+      if (page.isClosed()) break;
+    }
+  }
+  const info = await Promise.race([
+    page.evaluate(() => {
+      const vis = (el: Element) => { const r = (el as HTMLElement).getBoundingClientRect(); return r.width > 0 && r.height > 0; };
+      const buttons = [...document.querySelectorAll("button")].filter(vis).map((b) => `${(b.textContent ?? "").trim().slice(0, 40)}${(b as HTMLButtonElement).disabled ? "（おせない）" : ""}`);
+      return [`URL: ${location.href}`, `見出し: ${[...document.querySelectorAll("h1,h2")].map((h) => (h.textContent ?? "").trim()).join(" / ")}`,
+        `ボタン: ${buttons.join(" | ")}`, "", (document.body?.innerText ?? "").slice(0, 4000)].join("\n");
+    }),
+    new Promise<string>((res) => setTimeout(() => res("（画面の 文字も 30秒で とれなかった）"), 30_000)),
+  ]).catch((e) => `（画面の 文字が とれない: ${(e as Error).message.slice(0, 120)}）`);
+  writeFileSync(`${base}.txt`, `${shot ? "" : `スクリーンショット なし: ${why}\n`}${info}\n`);
+  return shot ? `${shot}（📝 ${rel(`${base}.txt`)}）` : `なし（${why}）📝 ${rel(`${base}.txt`)}`;
 }
 
 // ---------------------------------------------------------------------------
