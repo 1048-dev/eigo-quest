@@ -13,6 +13,7 @@ import { appTrialEnd, planLabelJa, planState } from "@/lib/billing/access";
 import { BILLING_SELECT } from "@/lib/billing/service";
 import { currentStreak } from "@/lib/domain/coins";
 import { localDate } from "@/lib/domain/dates";
+import { currentSchoolGrade } from "@/lib/domain/schoolGrade";
 
 export interface FamilyChildView {
   anonId: string;
@@ -82,7 +83,7 @@ export async function familyView(parentId: string, now = new Date()): Promise<Fa
   const kids = await prisma.user.findMany({
     where: { parentId },
     orderBy: { createdAt: "asc" },
-    select: { id: true, nickname: true, schoolGrade: true, streakDays: true, lastStudyDate: true, lastActiveAt: true },
+    select: { id: true, nickname: true, schoolGrade: true, streakDays: true, lastStudyDate: true, lastActiveAt: true, createdAt: true },
   });
   const progress = kids.length
     ? await prisma.lessonProgress.findMany({ where: { userId: { in: kids.map((k) => k.id) }, completedAt: { not: null } }, select: { userId: true, lessonNo: true } })
@@ -92,7 +93,7 @@ export async function familyView(parentId: string, now = new Date()): Promise<Fa
     return {
       anonId: anonId("C", k.id)!,
       nickname: k.nickname,
-      schoolGrade: k.schoolGrade ?? null,
+      schoolGrade: currentSchoolGrade(k.schoolGrade, k.createdAt, now),
       completedLessons: new Set(mine.map((r) => r.lessonNo)).size,
       furthestLesson: mine.reduce((m, r) => Math.max(m, r.lessonNo), 0),
       lastActive: k.lastActiveAt ? localDate(k.lastActiveAt) : k.lastStudyDate,

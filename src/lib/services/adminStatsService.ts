@@ -9,6 +9,7 @@ import { createHash } from "node:crypto";
 import { prisma } from "@/lib/db";
 import { currentStreak } from "@/lib/domain/coins";
 import { localDate } from "@/lib/domain/dates";
+import { currentSchoolGrade } from "@/lib/domain/schoolGrade";
 import { STEP_KINDS, type StepKind } from "@/lib/services/stepReachService";
 
 export const ADMIN_DAYS = 14;
@@ -205,7 +206,7 @@ export function buildAdminStats(raw: AdminRaw, now = new Date()): AdminStats {
         anonId: anonId("C", c.id)!,
         familyAnonId: anonId("F", c.parentId),
         nickname: c.nickname,
-        schoolGrade: c.schoolGrade,
+        schoolGrade: currentSchoolGrade(c.schoolGrade, c.createdAt, now),
         completedLessons: lessonsDone.length,
         furthestLesson: lessonsDone.length ? Math.max(...lessonsDone) : 0,
         lastActive: c.lastActiveAt ? localDate(c.lastActiveAt) : c.lastStudyDate,

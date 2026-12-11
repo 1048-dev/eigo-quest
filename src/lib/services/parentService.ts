@@ -23,15 +23,16 @@ import { dailyLimitFor, parseParentSettings, withDailyLimit } from "@/lib/servic
 import { deleteDeliveriesForChildren } from "@/lib/services/monthlyDeliveryService";
 import { getChildYearly } from "@/lib/services/yearlyService";
 import { logServerError } from "@/lib/ops/errorLog";
+import { currentSchoolGrade, storedSchoolGrade } from "@/lib/domain/schoolGrade";
 
 type Tx = Prisma.TransactionClient;
 
-const CHILD_SELECT = { id: true, nickname: true, schoolGrade: true, birthYear: true, avatarCharacter: true } as const;
+const CHILD_SELECT = { id: true, nickname: true, schoolGrade: true, birthYear: true, avatarCharacter: true, createdAt: true } as const;
 
-type ChildRow = { id: string; nickname: string; schoolGrade: number | null; birthYear: number | null; avatarCharacter: string | null };
-/** DB の行 → 契約の形（知らない顔の名前は null = 画面が登録順の顔を出す） */
+type ChildRow = { id: string; nickname: string; schoolGrade: number | null; birthYear: number | null; avatarCharacter: string | null; createdAt?: Date | null };
+/** DB の行 → 契約の形（知らない顔の名前は null = 画面が登録順の顔を出す）。学年は 4月に すすめた いまの 学年（改善ループ 9） */
 function toChild(r: ChildRow): Child {
-  return { id: r.id, nickname: r.nickname, schoolGrade: r.schoolGrade, birthYear: r.birthYear, avatarCharacter: isAvatarCharacter(r.avatarCharacter) ? r.avatarCharacter : null };
+  return { id: r.id, nickname: r.nickname, schoolGrade: currentSchoolGrade(r.schoolGrade, r.createdAt), birthYear: r.birthYear, avatarCharacter: isAvatarCharacter(r.avatarCharacter) ? r.avatarCharacter : null };
 }
 
 function isUniqueViolation(e: unknown): boolean {
@@ -198,7 +199,11 @@ export async function updateChild(parentId: string, childId: string, input: { ni
   if (!owned) return null;
   const data: Prisma.UserUpdateInput = {};
   if (input.nickname !== undefined) data.nickname = input.nickname;
-  if (input.schoolGrade !== undefined) data.schoolGrade = input.schoolGrade;
+  if (input.schoolGrade !== undefined) {
+    // 改善ループ 9: えらんだ いまの 学年 → 登録した 年度での 学年に もどして しまう
+    const row = await prisma.user.findUnique({ where: { id: owned.id }, select: { createdAt: true } });
+    data.schoolGrade = storedSchoolGrade(input.schoolGrade, row?.createdAt);
+  }
   if (input.birthYear !== undefined) data.birthYear = input.birthYear;
   if (input.avatarCharacter !== undefined) data.avatarCharacter = input.avatarCharacter;
   return toChild(await prisma.user.update({ where: { id: owned.id }, data, select: CHILD_SELECT }));
@@ -284,7 +289,7 @@ export async function getParentOverview(parentId: string, now = new Date()): Pro
     return {
       id: c.id,
       nickname: c.nickname,
-      schoolGrade: c.schoolGrade,
+      schoolGrade: currentSchoolGrade(c.schoolGrade, c.createdAt, now),
       avatarCharacter: isAvatarCharacter(c.avatarCharacter) ? c.avatarCharacter : null,
       lessonsDone,
       totalLessons: TOTAL_LESSONS,
