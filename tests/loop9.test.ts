@@ -51,6 +51,11 @@ describe("かいわ: 〇〇 を いわない・いう", () => {
     expect(pickHeard(opts, ["I'm. Nice to meet you."]).incomplete).toBe(true);
     expect(pickHeard(opts, ["I'm 〇〇. Nice to meet you."]).incomplete).toBe(true);
   });
+  it("候補に ない ことばを 足した 自分の こたえは 候補に かえない", () => {
+    const o = ["It's windy!", "It's sunny!"];
+    expect(pickHeard(o, ["It's windy and pineapple"]).ok).toBe(false);
+    expect(pickHeard(o, ["it's windy"]).heard).toBe("It's windy!");
+  });
   it("なまえ入り → いった とおり", () => {
     const p = pickHeard(opts, ["I'm Ken. Nice to meet you."]);
     expect(p.ok).toBe(true);

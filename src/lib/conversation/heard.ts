@@ -48,6 +48,8 @@ export function pickHeard(options: readonly string[], transcripts: readonly stri
       const score = Math.min(1, (2 * hit) / (words[i].length + heard.length));
       // 候補より ずっと ながく 話した（It's over there, by the big …）→ 子どもの 文を そのまま
       if (!slot && score < 0.75) return;
+      // 改善ループ 9: 候補に ない なかみの ことばを 足して いった（It's windy and pineapple）→ その 子の こたえ（いった とおり）
+      if (!slot && heard.some((w) => !isLightWord(w) && !NAMES.has(w) && !words[i].includes(w) && w.length > 2)) return;
       // おなじ くらいなら、つづりまで おなじ ことばが おおい ほう（snowy と sunny は 音の かぎが おなじ）
       const exact = words[i].filter((w) => heard.includes(w)).length;
       if (best && (score < best.score || (score === best.score && exact <= bestExact))) return;

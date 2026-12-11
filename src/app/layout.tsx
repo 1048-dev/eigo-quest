@@ -8,6 +8,7 @@ import { ArtDefs } from "@/components/art/ArtDefs";
 import { AccountBar } from "@/components/account/AccountBar";
 import { LegalFooter } from "@/components/legal/LegalLinks";
 import { KanaModeProvider } from "@/lib/kana/KanaMode";
+import { PageBody } from "@/components/layout/PageBody";
 import { ErrorReporter } from "@/components/common/ErrorReporter";
 
 /**
@@ -34,7 +35,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <AccountBar />
             {/* FINAL 10: ページの 中身は よみこみ中も 画面の 高さぶん 場所を とる → 下の 行進（かざり）が はじめ 画面の 外に いて、
                 中身が 出た ときに 下へ おされても 画面が ずれない（CLS 0.27 → 0） */}
-            <div className="min-h-[calc(100dvh-2rem)]">{children}</div>
+            <PageBody>{children}</PageBody>
             <CharacterParade />
             <LegalFooter />
           </main>
