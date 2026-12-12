@@ -70,7 +70,7 @@ export function FeedbackButton({ page, lessonNo, variant = "inline", initialPhas
   const openButton = (
     <button
       type="button"
-      className={variant === "card" ? "btn btn-primary mt-3 w-full" : "mt-4 text-sm font-bold text-[var(--ink-2)] underline decoration-dotted underline-offset-4 hover:text-[var(--ink)]"}
+      className={variant === "card" ? "btn btn-primary mt-3 w-full" : "mt-4 inline-flex min-h-10 items-center text-sm font-bold text-[var(--ink-2)] underline decoration-dotted underline-offset-4 hover:text-[var(--ink)]"}
       onClick={() => { setPhase("open"); setError(null); }}
       data-testid="feedback-open"
     >

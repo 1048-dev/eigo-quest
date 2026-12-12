@@ -173,6 +173,15 @@ input, textarea { color: inherit; }
   .hero-art { display: none; }
   .hero-title { position: static; padding-block: 8px; }
 }
+/* run19 P8: 下の メニュー（約 80px ＋ iPhone の ホームバー）に いちばん 下の ボタンが かくれない ように */
+.nav-pad { padding-bottom: calc(7rem + env(safe-area-inset-bottom)); }
+/* 改善ループ 13: よこに した スマホ（高さ 360px）で 下の メニューが 約 100px（画面の 3わり）。まとめの「とめる」・おはなしの「▶ よみきかせ」が
+   メニューの うらに なった → 顔の 絵を けして 1行（おせる 高さ 40px・メニュー 約 50px） */
+@media (max-height: 500px) and (orientation: landscape) {
+  .bnav-icon { display: none; }
+  .bnav-link { flex-direction: row; justify-content: center; min-height: 40px; font-size: 12px; }
+  .nav-pad { padding-bottom: calc(4rem + env(safe-area-inset-bottom)); }
+}
 .title-plate {
   border: 2px solid transparent;
   border-radius: 16px;

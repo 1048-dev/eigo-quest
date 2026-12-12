@@ -25,7 +25,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="ja">
       {/* run19 P8: 下の メニュー（約 80px ＋ iPhone の ホームバー）に いちばん 下の ボタンが かくれない ように */}
-      <body className={`${rounded.variable} min-h-dvh pb-[calc(7rem+env(safe-area-inset-bottom))]`}>
+      <body className={`${rounded.variable} nav-pad min-h-dvh`}>
         {/* run20 D: 小1・小2（L400 まで）の 子どもには 漢字の ない 文を 出す */}
         <KanaModeProvider>
           <ErrorReporter />
