@@ -13,6 +13,7 @@
  * 3. --play 1 なら つぎの レッスンを ロボットが あそび、2.5秒ごとに おなじ 計算（クイズ・カード・かいわ の ボタン）
  * 4. 改善ループ 12: --h 560（iPhone SE の Safari くらい）で ひらいた ときの 1まいめ（スクロール 0）に、おもな ボタン（.btn-coin・.btn-primary）が
  *    下の メニューの うらに かくれて いる・1つも 見えない 画面（"fold"）。おもな ボタンが ない 画面は かぞえない
+ * 5. 改善ループ 13: --w 768 --h 1024（iPad）・--w 740 --h 360（よこむきの スマホ）。よこに はみ出す 画面（"wide": 画面より ひろい もの）も かぞえる
  */
 import { mkdirSync, writeFileSync } from "node:fs";
 import path from "node:path";
@@ -30,6 +31,7 @@ const PLAY = argOf("play", "1") === "1";
 const MIN_TAP = Number(argOf("min-tap", "32"));
 const MIN_FONT = Number(argOf("min-font", "11"));
 const VIEW_H = Number(argOf("h", "780"));
+const VIEW_W = Number(argOf("w", "360"));
 const KIDS = [
   { key: "mid1", nickname: "ハナ", schoolGrade: 1, cleared: 35 },
   { key: "mid4", nickname: "ソウ", schoolGrade: 4, cleared: 612 },
@@ -37,7 +39,7 @@ const KIDS = [
 ].filter((k) => argOf("kids", "mid1,mid4,mid6")!.split(",").includes(k.key));
 const day = (off: number) => new Date(Date.now() + off * 86_400_000).toLocaleDateString("sv-SE", { timeZone: "Asia/Tokyo" });
 
-interface Hit { kind: "tap" | "font" | "close" | "fold"; what: string; size: string; screen: string }
+interface Hit { kind: "tap" | "font" | "close" | "fold" | "wide"; what: string; size: string; screen: string }
 
 /** ブラウザの 中で 計算する（文字列で わたす: tsx の __name が 入らない ように） */
 const MEASURE = `(() => {
@@ -74,6 +76,17 @@ const MEASURE = `(() => {
     if (!vis(el)) continue;
     const fs = parseFloat(getComputedStyle(el).fontSize);
     if (fs < MIN_FONT) out.push({ kind: "font", what: t.replace(/\\s+/g, " ").slice(0, 40), size: fs + "px" });
+  }
+  // 改善ループ 13: よこに はみ出す（ページが よこに スクロールできる・画面の 右から 出る もの）
+  const sw = document.scrollingElement ? document.scrollingElement.scrollWidth : 0;
+  if (sw > innerWidth + 1) {
+    let worst = null, wr = 0;
+    for (const el of Array.from(document.body.querySelectorAll("*"))) {
+      if (!vis(el) || el.closest("[aria-hidden=true]")) continue;
+      const r = el.getBoundingClientRect();
+      if (r.right > innerWidth + 1 && r.right > wr && getComputedStyle(el).position !== "fixed") { wr = r.right; worst = el; }
+    }
+    out.push({ kind: "wide", what: worst ? (worst.tagName.toLowerCase() + "." + String(worst.className).split(" ").slice(0, 3).join(".") + " " + label(worst)).slice(0, 60) : "?", size: sw + "/" + innerWidth });
   }
   // 改善ループ 12: 1まいめ（スクロール 0 の とき）の おもな ボタン
   if (scrollY < 4) {
@@ -121,7 +134,7 @@ async function main() {
     for (const kid of KIDS) {
       const dir = path.join(OUT, kid.key);
       mkdirSync(dir, { recursive: true });
-      const ctx = await browser.newContext({ viewport: { width: 360, height: VIEW_H }, deviceScaleFactor: 1.5, isMobile: true, hasTouch: true, locale: "ja-JP", timezoneId: "Asia/Tokyo" });
+      const ctx = await browser.newContext({ viewport: { width: VIEW_W, height: VIEW_H }, deviceScaleFactor: 1.5, isMobile: true, hasTouch: true, locale: "ja-JP", timezoneId: "Asia/Tokyo" });
       await ctx.addInitScript({ content: FAKE_MEDIA });
       const page = await ctx.newPage();
       console.log(`▶ ${kid.key}（L${kid.cleared} まで）`);
@@ -150,9 +163,11 @@ async function main() {
       if (PLAY) {
         let on = true;
         let step = 0;
-        const loop = (async () => { while (on) { await measure(page, `${kid.key} L${next} play`, hits); step++; await new Promise((ok) => setTimeout(ok, 2500)); } })();
+        let loop: Promise<void> = Promise.resolve();
         try {
           await page.goto(`${server.base}/lesson/${next}`, { waitUntil: "domcontentloaded" });
+          // 改善ループ 13: はかりはじめるのは レッスンを ひらいて から（まえは まえの 画面〈/pricing〉も「lesson」に 入って いた）
+          loop = (async () => { while (on) { await measure(page, `${kid.key} L${next} play`, hits); step++; await new Promise((ok) => setTimeout(ok, 2500)); } })();
           await page.addStyleTag({ content: "nav.fixed.bottom-0, nav.fixed.bottom-0 * { pointer-events: none !important; }" });
           const r = await playLesson(page, next, buildLessonFlow(getLesson(next)!).map((s) => s.kind), lessonOracle(next));
           console.log(`✔ L${next} ${r.resultTitle}（${step} 回 はかった）`);
@@ -181,7 +196,7 @@ async function main() {
   writeFileSync(path.join(OUT, "hits.json"), JSON.stringify(rows.map((r) => ({ ...r.h, screens: [...r.screens] })), null, 1));
   for (const r of rows) console.log(`${r.h.kind}\t${r.h.size}\t${r.h.what}\t${[...r.screens].join(", ")}`);
   const count = (k: string) => rows.filter((r) => r.h.kind === k).length;
-  console.log(`CHECK-SUMMARY: tap ${count("tap")}・font ${count("font")}・close ${count("close")}・fold ${count("fold")}（${failures ? `${failures} NG` : "画面 OK"}）`);
+  console.log(`CHECK-SUMMARY: tap ${count("tap")}・font ${count("font")}・close ${count("close")}・fold ${count("fold")}・wide ${count("wide")}（${failures ? `${failures} NG` : "画面 OK"}）`);
   process.exit(failures ? 1 : 0);
 }
 

@@ -32,6 +32,7 @@ import { lessonOracle, playTestProd } from "./lib/prodRobot";
 import { argOf, ensureServer } from "./lib/checkServer";
 import { LAUNCH_OPTS } from "./lib/browserLaunch";
 import { isWin } from "./lib/checkKit";
+import { pcLoadLines, pcLoadNote, startPcLoad } from "./lib/pcLoad";
 import { ASSESSMENTS, TOTAL_LESSONS, getAssessment, getLesson } from "../src/lib/curriculum";
 import { buildLessonFlow, type Question } from "../src/lib/curriculum/questions";
 import { CURRICULUM_RULES } from "../src/lib/domain/config";
@@ -183,8 +184,9 @@ async function failShot(page: Page, name: string): Promise<string> {
     })()`),
     new Promise<string>((res) => setTimeout(() => res("（画面の 文字も 30秒で とれなかった）"), 30_000)),
   ]).catch((e) => `（画面の 文字が とれない: ${(e as Error).message.slice(0, 120)}）`);
-  writeFileSync(`${base}.txt`, `${shot ? "" : `スクリーンショット なし: ${why}\n`}${info}\n`);
-  return shot ? `${shot}（📝 ${rel(`${base}.txt`)}）` : `なし（${why}）📝 ${rel(`${base}.txt`)}`;
+  // 改善ループ 13: その 前 3分の PC の ようす（scripts/lib/pcLoad.ts）
+  writeFileSync(`${base}.txt`, `${shot ? "" : `スクリーンショット なし: ${why}\n`}${pcLoadNote()}\n${pcLoadLines()}\n\n${info}\n`);
+  return `${shot ? `${shot}（📝 ${rel(`${base}.txt`)}）` : `なし（${why}）📝 ${rel(`${base}.txt`)}`} 🖥 ${pcLoadNote()}`;
 }
 
 // ---------------------------------------------------------------------------
@@ -340,6 +342,7 @@ async function main() {
   };
   const todo = jobs.filter((j) => !have.has(j.target));
   console.log(`▶ qa-play: ${todo.length} こ（ぜんぶで ${jobs.length}・ブラウザ ${WORKERS}）`);
+  const stopPc = startPcLoad(path.join(SHOT_DIR, "pc-load.csv"));
   try {
     let next = 0;
     let done = 0;
@@ -385,6 +388,7 @@ async function main() {
       }
     }));
   } finally {
+    stopPc();
     // さきに サーバーと DB を とめる（disconnect が ほかの レーンの とちゅうの 問い合わせで まつ ことが ある）
     await server.stop();
     await Promise.race([db.$disconnect(), new Promise((res) => setTimeout(res, 10_000))]);

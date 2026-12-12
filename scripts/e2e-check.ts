@@ -27,6 +27,7 @@ import { PrismaClient } from "@prisma/client";
 import { PDFDocument } from "pdf-lib";
 import { chromium, type Browser, type BrowserContext, type Page } from "playwright";
 import { LAUNCH_OPTS } from "./lib/browserLaunch";
+import { pcLoadNote, startPcLoad } from "./lib/pcLoad";
 import { clearRateLimits, isWin, run, startServer, stopServer, timeoutArg, waitForServer } from "./lib/checkKit";
 import { assertSafeDbUrl, prepareCheckDb, startCheckDb, type CheckDb } from "./lib/checkDb";
 import { argOf, checkServerEnv, freePort } from "./lib/checkServer";
@@ -85,10 +86,12 @@ async function check(section: string, label: string, cond: boolean, detail?: unk
   console.log(`${cond ? "✔" : "✖"} [${section}] ${label}`);
   if (cond) { s.ok++; return true; }
   s.ng++;
-  const d = detail === undefined ? "" : typeof detail === "string" ? detail : JSON.stringify(detail);
-  if (d) console.log(`    ${d.slice(0, 600)}`);
+  const d0 = detail === undefined ? "" : typeof detail === "string" ? detail : JSON.stringify(detail);
+  // 改善ループ 13: ループ 12 で 2 ワールドと DB（P1001）が 同時に おちた。PC の ようす（前 3分）を のこす
+  const d = `${d0}${d0 ? " / " : ""}${pcLoadNote()}`;
+  if (d) console.log(`    ${d.slice(0, 700)}`);
   const file = await shot(page, `${section}-${label}`);
-  s.failures.push({ label, detail: d.slice(0, 600), shot: file });
+  s.failures.push({ label, detail: d.slice(0, 700), shot: file });
   return false;
 }
 /** フローを 1 つ 実行。とちゅうの 例外も 失敗として のこす（スクリーンショットつき） */
@@ -876,6 +879,7 @@ async function main() {
   deadline.unref();
   console.log(`check:e2e（最長 ${TIMEOUT_SEC}秒・${ONLY.join(",")}・ワールド ${WORLDS.length}・同時 ${WORKERS}）`);
   rmSync(SHOTS, { recursive: true, force: true });
+  startPcLoad(path.join(ROOT, ".tmp", "e2e-pc-load.csv"));
   rmSync(WORK, { recursive: true, force: true });
   mkdirSync(WORK, { recursive: true });
   writeFileSync(CLOCK_FILE, JSON.stringify({ offsetMs: 0 }));

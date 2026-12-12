@@ -30,13 +30,14 @@ export default function PricingPage() {
         <h2 id="plan-title" className="rpg-title text-lg">{PLAN_NAME_JA}</h2>
         <p className="mt-2 text-2xl font-black" data-testid="price">{priceTextJa(cfg.priceJpy)}</p>
         {cfg.trialDays > 0 && <p className="mt-1 text-sm font-bold text-[var(--volt)]">はじめの{cfg.trialDays}日間は無料（カード登録なし）</p>}
-        <ul className="mt-3 list-disc space-y-1 pl-5 text-sm">
-          {PLAN_FEATURES_JA.map((f) => <li key={f}>{f}</li>)}
-        </ul>
-        <div className="mt-4 flex flex-col gap-2 sm:flex-row">
+        {/* 改善ループ 13: 小さい スマホ（高さ 560px）で「無料ではじめる」が 681px（内容の 下）で 1まいめに なかった → 料金の すぐ 下に */}
+        <div className="mt-3 flex flex-col gap-2 sm:flex-row">
           <Link href="/register" className="btn btn-coin flex-1 text-center">無料ではじめる</Link>
           <Link href="/parent#cancel" className="btn btn-ghost flex-1 text-center">登録ずみの方（ご利用プラン）</Link>
         </div>
+        <ul className="mt-3 list-disc space-y-1 pl-5 text-sm">
+          {PLAN_FEATURES_JA.map((f) => <li key={f}>{f}</li>)}
+        </ul>
       </section>
 
       {/* 改善ループ 9: 登録の まえに、毎月 とどく PDF の 見本を 見られる（サンプルは 架空の 子・scripts/sample-report.ts） */}
