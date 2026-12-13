@@ -90,7 +90,8 @@ describe("生成の 一覧と ブラウザが 同じ キーを つかう", () =>
     expect(tts).toMatch(/speakTtsText\(text, l\)/);
     expect(tts).toMatch(/browserSpeak\(text, rate, lang\)/);
     const player = src("src/components/teacher/useTeacherPlayer.ts");
-    expect(player).toMatch(/ttsUrlFor\(segmentTtsText\(seg\)\)/);
+    // 改善ループ 15: さいしょの セグメントだけ まつ 時間（2つめの 引数）が つく
+    expect(player).toMatch(/ttsUrlFor\(segmentTtsText\(seg\)(, [^)]*)?\)/);
     expect(player).toMatch(/if \(!spoken\)/);
   });
   it("文字数は 送る 文字の 数", () => {
