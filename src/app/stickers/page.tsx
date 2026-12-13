@@ -19,6 +19,8 @@ import { speak, stopSpeech } from "@/lib/speech/tts";
 import { VARIETY_LAST_LESSON } from "@/lib/curriculum/variety";
 
 const PER_WORLD = 30;
+/** はじめに ひらいて おく ワールドの 数（あたらしい じゅん） */
+const SHOW_WORLDS = 3;
 
 export default function StickersPage() {
   const kana = useKanaMode();
@@ -26,6 +28,7 @@ export default function StickersPage() {
   const [offline, setOffline] = useState(false);
   const [stickers, setStickers] = useState<Sticker[]>([]);
   const [picked, setPicked] = useState<Sticker | null>(null);
+  const [showAll, setShowAll] = useState(false);
 
   useEffect(() => {
     let alive = true;
@@ -43,10 +46,14 @@ export default function StickersPage() {
   if (!cleared) return <p className="rpg-title p-8 text-center text-xl">シールちょうを ひらいているよ…</p>;
 
   const got = stickers.filter((s) => cleared.has(s.lessonNo));
+  const byLesson = new Map(stickers.map((s) => [s.lessonNo, s]));
   const top = Math.max(0, ...[...cleared].filter((n) => n <= VARIETY_LAST_LESSON));
   // いま いる ワールドまで（さきの ワールドは 1つだけ「？」で みせる）
   const lastWorld = Math.min(Math.ceil(VARIETY_LAST_LESSON / PER_WORLD), Math.max(1, Math.ceil((top + 1) / PER_WORLD)));
-  const worlds = Array.from({ length: lastWorld }, (_, i) => lastWorld - i);
+  const allWorlds = Array.from({ length: lastWorld }, (_, i) => lastWorld - i);
+  // 改善ループ 16: 4年の おわりの 子は 27 ワールド・800まい ぜんぶ ひらいて 13,000px（スマホで ずっと スクロール）→ あたらしい 3つ ＋ ボタン
+  const worlds = showAll ? allWorlds : allWorlds.slice(0, SHOW_WORLDS);
+  const hidden = allWorlds.length - worlds.length;
 
   return (
     <div className="space-y-5">
@@ -56,10 +63,13 @@ export default function StickersPage() {
         <p className="text-3xl" aria-hidden>📒</p>
         <p className="mt-1 text-lg font-black">あつめた シール：{got.length}まい</p>
         <p className="text-xs text-[var(--ink-2)]">シールを タップすると ことばが きけるよ</p>
-        {picked && (
-          <p className="mt-2 font-black" aria-live="polite"><span aria-hidden>{picked.emoji}</span> <span lang="en">{picked.text}</span> ＝ {picked.ja}（Lesson {picked.lessonNo}）</p>
-        )}
       </div>
+      {/* 改善ループ 16: えらんだ シールの ことばは 画面の 上に のこる（まえは いちばん 上の カードの 中＝下の ほうで タップすると 画面の 外） */}
+      {picked && (
+        <p className="sticky top-2 z-20 rounded-2xl border-2 border-[var(--gold-dark)] bg-[#fbe3b0] px-3 py-2 text-center font-black text-[#3b2a12] shadow-lg" aria-live="polite" data-testid="sticker-picked">
+          <span aria-hidden>{picked.emoji}</span> <span lang="en">{picked.text}</span> ＝ {picked.ja}（Lesson {picked.lessonNo}）
+        </p>
+      )}
       {worlds.map((w) => {
         const start = (w - 1) * PER_WORLD + 1;
         const slots = Array.from({ length: PER_WORLD }, (_, i) => start + i);
@@ -69,7 +79,7 @@ export default function StickersPage() {
             <h2 className="font-title text-base text-[var(--gold-dark)]">ワールド{w}：{worldName(w, kana)}<span className="ml-2 text-xs text-[var(--ink-2)]">{have}/{PER_WORLD}</span></h2>
             <ul className="mt-3 grid grid-cols-5 gap-2 sm:grid-cols-6">
               {slots.map((n) => {
-                const s = stickers.find((x) => x.lessonNo === n);
+                const s = byLesson.get(n);
                 const on = cleared.has(n) && s;
                 return (
                   <li key={n}>
@@ -88,6 +98,11 @@ export default function StickersPage() {
           </section>
         );
       })}
+      {hidden > 0 && (
+        <button type="button" className="btn btn-coin block w-full text-center" onClick={() => setShowAll(true)} data-testid="stickers-more">
+          まえの ワールドの シールも みる（{hidden}こ）
+        </button>
+      )}
       <Link href="/map" className="btn btn-primary block text-center">マップへ もどる</Link>
     </div>
   );

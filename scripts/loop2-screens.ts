@@ -101,6 +101,29 @@ async function main() {
       const urls: [string, string][] = [["/map", "map"], [`/lesson/${next}`, "lesson"], [`/recap/${kid.cleared}`, "recap"], [`/test/check-${kid.cleared}`, "check"], ["/library", "library"], ["/library/story/s1-01", "story"],
         ["/gacha", "gacha"], ["/ranking", "ranking"], ["/stickers", "stickers"], ["/dashboard", "dashboard"], ["/arena", "arena"], ["/yearly", "yearly"], ["/who", "who"], [`/test/boss-1-${w0}`, "boss-done"], [`/lesson/${next + 40}`, "lesson-locked"], ["/lesson/9999", "lesson-none"]];
       for (const [u, n] of urls) await look(page, server.base, dir, u, n, errors).catch((e) => { failures++; console.log(`✖ ${u} ${callLog(e)}`); });
+      // 改善ループ 16: シールちょう（あたらしい 3 ワールド・下の シールを タップしても ことばが 画面に 見える・まえの ワールドの ボタン）
+      try {
+        await page.goto(`${server.base}/stickers`, { waitUntil: "domcontentloaded" });
+        await page.locator("section[aria-label$='の シール']").first().waitFor({ timeout: 30_000 });
+        const before = await page.locator("section[aria-label$='の シール']").count();
+        const last = page.locator("section[aria-label$='の シール']").last().locator("button").last();
+        if (await last.count()) {
+          await last.click();
+          const picked = page.getByTestId("sticker-picked");
+          await picked.waitFor({ timeout: 5000 });
+          const box = await picked.boundingBox();
+          const inView = !!box && box.y >= 0 && box.y + box.height <= viewH;
+          if (!inView) failures++;
+          console.log(`${inView ? "✔" : "✖"} /stickers タップした シールの ことばが 画面に（y ${Math.round(box?.y ?? -1)} / ${viewH}）`);
+        }
+        const more = page.getByTestId("stickers-more");
+        const hasMore = (await more.count()) > 0;
+        if (hasMore) await more.click();
+        const after = await page.locator("section[aria-label$='の シール']").count();
+        const ok = before <= 3 && (!hasMore || after > before);
+        if (!ok) failures++;
+        console.log(`${ok ? "✔" : "✖"} /stickers ワールド ${before} → ボタンの あと ${after}・高さ ${await page.evaluate(() => document.documentElement.scrollHeight)}px`);
+      } catch (e) { failures++; console.log(`✖ /stickers ${callLog(e)}`); }
       if (kid === KIDS[0]) {
         console.log("  pin", await post("/api/parent/verify-pin", { pin }));
         await page.goto(`${server.base}/parent`, { waitUntil: "load" });

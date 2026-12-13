@@ -110,7 +110,9 @@ export default function LibraryPage() {
         ))}
       </div>
 
-      {tab === "story" && stages.filter((st) => st <= openStage + 1).map((st) => (
+      {/* 改善ループ 16: いまの ステージを いちばん 上に（6年の 子は ステージ 1 から ならび、あたらしい おはなしが 9,500px 下だった）。
+          まだ ひらいて いない つぎの ステージは さいご */}
+      {tab === "story" && [...stages.filter((st) => st <= openStage).reverse(), ...stages.filter((st) => st === openStage + 1)].map((st) => (
         <section key={st} className="space-y-2">
           <h2 className="rpg-title text-lg">ステージ{st}「{stageName(st)}」</h2>
           {stories.filter((s) => s.stage === st).map((s) => (
