@@ -286,8 +286,10 @@ async function main(): Promise<number> {
     console.log(`   クォータ（${q.tier}）: ${q.used.toLocaleString()} / ${q.limit.toLocaleString()} 文字 つかった・のこり ${remaining.toLocaleString()}・こんかい つかう 上限 ${budget.toLocaleString()}${q.resetAt ? `・リセット ${q.resetAt}` : ""}`);
   } else if (limitArg) {
     planBudget(Number(limitArg), "--quota-limit");
-  } else if (manifest.plan) {
-    planBudget(manifest.plan.limit, manifest.plan.tier);
+  } else if (manifest.plan && has("dry-run")) {
+    // 改善ループ 13: 前に 見つもった プランは dry-run だけ（プランを 上げても 古い「creator」の まま 0 文字で おわって いた）。
+    // ほんとうに つくる ときは さいしょの 1 文の ヘッダーで もういちど 見つもる
+    planBudget(manifest.plan.limit, `${manifest.plan.tier}・前に 見つもった もの`);
   } else {
     console.log("   クォータ: API キーに User: Read が ない・プランは さいしょの 1 文を つくった ときの ヘッダーで 見つもります");
   }
