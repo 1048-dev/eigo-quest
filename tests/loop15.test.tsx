@@ -25,6 +25,20 @@ describe("改善ループ 15: 暗証番号の 欄", () => {
   });
 });
 
+describe("改善ループ 15: かいわで キーボードを つかう 子", () => {
+  const src = readFileSync(path.join(process.cwd(), "src/components/lesson/ConversationStep.tsx"), "utf8");
+  it("入力欄に フォーカスしたら あいての さいごの ことばを 入力欄の 上（おなじ form の 中）に 出す", () => {
+    const form = src.slice(src.indexOf("<form"), src.indexOf("</form>"));
+    expect(form).toContain('data-testid="conv-last-line"');
+    expect(form.indexOf("conv-last-line")).toBeLessThan(form.indexOf("<input"));
+    expect(form).toContain("onFocus={() => setTypedOnce(true)}");
+  });
+  it("フォーカスが はずれても けさない（「おくる」の ボタンが うごかない）", () => {
+    expect(src).not.toMatch(/setTypedOnce\(false\)/);
+    expect(src).not.toMatch(/onBlur=\{\(\) => setTypedOnce/);
+  });
+});
+
 describe("改善ループ 15: 英語を 書く 欄", () => {
   const files = [
     "src/components/test/QuestionView.tsx",

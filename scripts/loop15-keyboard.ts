@@ -54,7 +54,8 @@ const MEASURE = `((VHS, focusedOnly) => {
     const buttons = Array.from(box.querySelectorAll("button, [type=submit]")).filter((b) => vis(b) && b.getBoundingClientRect().top + scrollY >= top - 4 && !/きく|もういちど|🔊|みせる|表示/.test(b.textContent + (b.getAttribute("aria-label") || "")));
     const submit = buttons.find((b) => b.type === "submit" || SUBMIT.test((b.textContent || "") + (b.getAttribute("aria-label") || ""))) || null;
     const promptEl = el.closest(".card") ? el.closest(".card").querySelector(":scope > p, :scope > div > p, h2, h3") : null;
-    const listen = el.closest(".card") ? Array.from(el.closest(".card").querySelectorAll("button")).find((b) => /きく|🔊/.test((b.textContent || "") + (b.getAttribute("aria-label") || "")) && b.getBoundingClientRect().top + scrollY < top) : null;
+    // 入力欄に いちばん ちかい（上の）🔊（かいわは あいての さいごの ことば）
+    const listen = el.closest(".card") ? Array.from(el.closest(".card").querySelectorAll("button")).reverse().find((b) => /きく|🔊/.test((b.textContent || "") + (b.getAttribute("aria-label") || "")) && b.getBoundingClientRect().top + scrollY < top) : null;
     const english = el.lang === "en" || /えいご|英語|english/i.test(label(el));
     for (const V of VHS) {
       // Safari: 入力欄が 見える ところの 下に はみ出す なら、入力欄の 下が V-8 に くる まで スクロール。上に きれる なら 上を 8px に

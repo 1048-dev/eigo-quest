@@ -97,6 +97,12 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
   const [micTries, setMicTries] = useState(0);
   const [needSlot, setNeedSlot] = useState(false);
   const [micIssue, setMicIssue] = useState<"denied" | "unavailable" | null>(null);
+  /**
+   * 改善ループ 15: キーボードで 書きはじめた 子（スマホの キーボードが 出ると あいての ふきだしは 画面の 上に きえる）には、
+   * 入力欄の すぐ 上に あいての さいごの ことばを 出す。いちど 書いたら かいわの おわりまで 出したまま
+   * （フォーカスが はずれた ときに けすと「おくる」を おす しゅんかんに ボタンが うごいて おせない）
+   */
+  const [typedOnce, setTypedOnce] = useState(false);
   const listenRef = useRef<{ stop: () => void } | null>(null);
   const endRef = useRef<HTMLDivElement | null>(null);
   const alive = useRef(true);
@@ -242,6 +248,7 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
     );
   }
 
+  const lastAi = [...bubbles].reverse().find((b) => b.role === "ai");
   return (
     <div className="card p-4">
       <div className="flex items-center justify-between">
@@ -320,8 +327,15 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
               </div>
             </div>
           )}
-          {!(noTyping && suggestions.length > 0) && <form className="flex gap-2" onSubmit={(e) => { e.preventDefault(); stopMic(); void send(text); }}>
+          {!(noTyping && suggestions.length > 0) && <form className="flex flex-wrap gap-2" onSubmit={(e) => { e.preventDefault(); stopMic(); void send(text); }}>
+            {typedOnce && lastAi && (
+              <button type="button" data-testid="conv-last-line" className="w-full rounded-lg border border-[#7a4e0c]/40 bg-white/90 px-2 py-1 text-left text-sm text-[#2a1a03]"
+                onClick={() => { stopMic(); void say(lastAi.text); }} aria-label={`${name}: ${lastAi.text}（もういちど きく）`}>
+                <span className="font-black">{name}:</span> <span lang="en">{lastAi.text}</span> <span aria-hidden>🔊</span>
+              </button>
+            )}
             <input
+              onFocus={() => setTypedOnce(true)}
               className="min-w-0 flex-1 rounded-lg border-2 border-[#7a4e0c]/50 bg-white px-3 py-2 text-lg text-[#2a1a03] placeholder:text-[#8a7a5a]"
               value={text} onChange={(e) => setText(e.target.value.slice(0, 200))}
               placeholder="えいごで かいてね" aria-label="えいごで かく" autoComplete="off" autoCapitalize="off" autoCorrect="off" spellCheck={false} lang="en" enterKeyHint="send"
