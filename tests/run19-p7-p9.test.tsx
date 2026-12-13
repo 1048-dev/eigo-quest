@@ -112,7 +112,9 @@ describe("run19 P8: フォニックスの ボタン・下の メニュー", () =
     expect(html).toContain("◀ マップ");
     expect(readFileSync(path.join(ROOT, "src/components/test/TestRunner.tsx"), "utf8")).toContain("◀ マップ");
     // ほかの 画面: いちばん 下の ボタンが メニュー（＋ iPhone の ホームバー）に かくれない
-    expect(readFileSync(path.join(ROOT, "src/app/layout.tsx"), "utf8")).toMatch(/pb-\[calc\(7rem\+env\(safe-area-inset-bottom\)\)\]/);
+    // 改善ループ 13: よこむきの スマホで メニューが ひくく なる ので、余白は globals.css の .nav-pad（ふつうは 7rem）
+    expect(readFileSync(path.join(ROOT, "src/app/layout.tsx"), "utf8")).toMatch(/<body className=\{`[^`]*\bnav-pad\b/);
+    expect(readFileSync(path.join(ROOT, "src/app/globals.css"), "utf8")).toMatch(/\.nav-pad \{ padding-bottom: calc\(7rem \+ env\(safe-area-inset-bottom\)\); \}/);
   });
 });
 
