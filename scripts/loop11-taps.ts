@@ -32,6 +32,9 @@ const MIN_TAP = Number(argOf("min-tap", "32"));
 const MIN_FONT = Number(argOf("min-font", "11"));
 const VIEW_H = Number(argOf("h", "780"));
 const VIEW_W = Number(argOf("w", "360"));
+// 改善ループ 17: --font 130 = スマホの「文字の 大きさ」を 大きく した 家。ブラウザの 基本の 字（16px）を 130% に する（CDP の Page.setFontSizes）。
+// rem の 字と メディアクエリの em（globals.css の max-width: 18em）が ほんものの 設定と おなじに かわる（CSS で html の 字を かえると em の メディアクエリは かわらない）
+const FONT = Number(argOf("font", "100"));
 const KIDS = [
   { key: "mid1", nickname: "ハナ", schoolGrade: 1, cleared: 35 },
   { key: "mid4", nickname: "ソウ", schoolGrade: 4, cleared: 612 },
@@ -39,7 +42,7 @@ const KIDS = [
 ].filter((k) => argOf("kids", "mid1,mid4,mid6")!.split(",").includes(k.key));
 const day = (off: number) => new Date(Date.now() + off * 86_400_000).toLocaleDateString("sv-SE", { timeZone: "Asia/Tokyo" });
 
-interface Hit { kind: "tap" | "font" | "close" | "fold" | "wide"; what: string; size: string; screen: string }
+interface Hit { kind: "tap" | "font" | "close" | "fold" | "wide" | "squeeze"; what: string; size: string; screen: string }
 
 /** ブラウザの 中で 計算する（文字列で わたす: tsx の __name が 入らない ように） */
 const MEASURE = `(() => {
@@ -76,6 +79,15 @@ const MEASURE = `(() => {
     if (!vis(el)) continue;
     const fs = parseFloat(getComputedStyle(el).fontSize);
     if (fs < MIN_FONT) out.push({ kind: "font", what: t.replace(/\\s+/g, " ").slice(0, 40), size: fs + "px" });
+    // 改善ループ 17: 字が たてに ならぶ（はばが 3.2文字より せまく、3行 いじょう。「と/め/る」）・6文字より せまい 箱で 4行 いじょう（「。」が 行の はじめに くる）
+    if (t.replace(/\\s/g, "").length >= 3) {
+      // 字の 行の 数は 文字の 箱（Range）で かぞえる（絵や アイコンの 高さを 行に しない）
+      const rg = document.createRange(); rg.selectNodeContents(n);
+      const rects = Array.from(rg.getClientRects()).filter((r) => r.width > 0);
+      const tops = new Set(rects.map((r) => Math.round(r.top / 4)));
+      const lines = tops.size, wide = Math.max(0, ...rects.map((r) => r.width));
+      if ((wide < fs * 3.2 && lines >= 3) || (wide < fs * 6 && lines >= 4)) out.push({ kind: "squeeze", what: t.replace(/\\s+/g, " ").slice(0, 40), size: Math.round(wide) + "px " + lines + "行" });
+    }
   }
   // 改善ループ 13: よこに はみ出す（ページが よこに スクロールできる・画面の 右から 出る もの）
   const sw = document.scrollingElement ? document.scrollingElement.scrollWidth : 0;
@@ -137,7 +149,8 @@ async function main() {
       const ctx = await browser.newContext({ viewport: { width: VIEW_W, height: VIEW_H }, deviceScaleFactor: 1.5, isMobile: true, hasTouch: true, locale: "ja-JP", timezoneId: "Asia/Tokyo" });
       await ctx.addInitScript({ content: FAKE_MEDIA });
       const page = await ctx.newPage();
-      console.log(`▶ ${kid.key}（L${kid.cleared} まで）`);
+      if (FONT !== 100) await (await ctx.newCDPSession(page)).send("Page.setFontSizes", { fontSizes: { standard: Math.round(16 * FONT / 100), fixed: Math.round(13 * FONT / 100) } });
+      console.log(`▶ ${kid.key}（L${kid.cleared} まで）${FONT !== 100 ? `・字 ${FONT}%` : ""}`);
       await page.goto(`${server.base}/welcome`, { waitUntil: "domcontentloaded" });
       await measure(page, `${kid.key} /welcome`, hits);
       const post = (url: string, body: unknown) => page.evaluate(async ([u, b]) => (await fetch(u as string, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(b) })).status, [url, body] as const);
@@ -196,7 +209,7 @@ async function main() {
   writeFileSync(path.join(OUT, "hits.json"), JSON.stringify(rows.map((r) => ({ ...r.h, screens: [...r.screens] })), null, 1));
   for (const r of rows) console.log(`${r.h.kind}\t${r.h.size}\t${r.h.what}\t${[...r.screens].join(", ")}`);
   const count = (k: string) => rows.filter((r) => r.h.kind === k).length;
-  console.log(`CHECK-SUMMARY: tap ${count("tap")}・font ${count("font")}・close ${count("close")}・fold ${count("fold")}・wide ${count("wide")}（${failures ? `${failures} NG` : "画面 OK"}）`);
+  console.log(`CHECK-SUMMARY: tap ${count("tap")}・font ${count("font")}・close ${count("close")}・fold ${count("fold")}・wide ${count("wide")}・squeeze ${count("squeeze")}（${failures ? `${failures} NG` : "画面 OK"}）`);
   process.exit(failures ? 1 : 0);
 }
 

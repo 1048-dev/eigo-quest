@@ -275,10 +275,11 @@ export function StepHint({ hintKey }: { hintKey: string }) {
   }, [hintKey]);
   if (!show || !STEP_HINTS[hintKey]) return null;
   return (
-    <div className="card flex items-center gap-3 p-3" role="note" data-testid="step-hint">
+    // 改善ループ 17: 字を 大きく した スマホでは 文が 4〜5文字の たての 列に なり「。」が 行の はじめに きた → 文に 11字ぶんの はばを とり、入らなければ ボタンは 下の 行
+    <div className="card flex flex-wrap items-center gap-3 p-3" role="note" data-testid="step-hint">
       <EmmaFace size={44} />
-      <p className="min-w-0 flex-1 text-sm font-bold">{STEP_HINTS[hintKey]}</p>
-      <button type="button" className="btn shrink-0 bg-[var(--surface)] px-3 py-1 text-sm" onClick={() => setShow(false)}>わかった</button>
+      <p className="min-w-[11em] flex-1 text-sm font-bold">{STEP_HINTS[hintKey]}</p>
+      <button type="button" className="btn ml-auto shrink-0 whitespace-nowrap bg-[var(--surface)] px-3 py-1 text-sm" onClick={() => setShow(false)}>わかった</button>
     </div>
   );
 }

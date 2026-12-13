@@ -143,7 +143,9 @@ export function QuestionView({ q, onAnswer, disabled, e2eAnswer, reveal }: { q: 
       )}
 
       {q.choices && (
-        <div className={`mt-4 grid grid-cols-2 gap-3 ${armed ? "" : "pointer-events-none"}`}>
+        // 改善ループ 17: 字を 大きく した スマホ（globals.css の max-width: 18em）では、ながい 選択肢（めいれい・文）を 1列に。
+        // 2列だと 1行 3〜4文字の 6〜7行（「で」「を」だけの 行）に なって いた。ふつうの 字の 大きさでは いままでどおり 2列
+        <div className={`mt-4 grid grid-cols-2 gap-3 ${q.choices.some((c) => c.label.length > 10) ? "lt-col-grid" : ""} ${armed ? "" : "pointer-events-none"}`}>
           {q.choices.map((c) => {
             const pick = (
               <button key={c.id} disabled={disabled} onClick={() => onAnswer({ value: c.id, responseMs: elapsed() })} {...(process.env.E2E === "1" && c.id === e2eAnswer ? { "data-e2e-correct": "1" } : {})}

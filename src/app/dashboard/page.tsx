@@ -55,7 +55,7 @@ export default function DashboardPage() {
 
   return (
     <div className="space-y-5">
-      <HeroScene title="ぼうけんのステータス" subtitle={k("パーティの成長をチェック！", "パーティの せいちょうを チェック！")} variant="dashboard" />
+      <HeroScene title="ぼうけんの ステータス" subtitle={k("パーティの成長をチェック！", "パーティの せいちょうを チェック！")} variant="dashboard" />
 
       <OfflineNote show={offline} />
 

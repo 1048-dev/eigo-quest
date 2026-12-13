@@ -104,11 +104,13 @@ export function AccountBar() {
         <button type="button" onClick={() => { setAvatarError(null); setSheetOpen(true); }} className="rounded-full transition hover:brightness-110 focus-visible:outline-3 focus-visible:outline-[var(--volt)]" aria-label="キャラクターを かえる">
           <ChildAvatar childId={child.id} index={index} avatar={child.avatarCharacter} size={30} />
         </button>
-        <p className="min-w-0 flex-1 truncate text-sm font-black">
+        {/* 改善ループ 17: 字を 大きく した スマホでも 名前は 4文字まで 見せる（きょうだいの「ハナ」「ハル」が どちらも「ハ‥」に ならない）。
+            かわりに「おうちの かた」が 2行に なる（overflow-wrap:anywhere だと 1文字ずつの たてに なる ので normal） */}
+        <p className="min-w-[4em] flex-1 truncate text-sm font-black" data-testid="account-bar-name">
           {child.nickname}<span className="ml-0.5 text-xs font-bold text-[var(--on-dark-2)]">さん</span>
         </p>
-        <Link href="/who" className="btn btn-coin !inline-flex min-h-10 items-center !rounded-xl !px-3 !py-1 text-xs" aria-label={k("あそぶ人を かえる", "あそぶ ひとを かえる")}>かわる</Link>
-        <button type="button" onClick={openParent} className="min-h-10 rounded-lg border border-[var(--gold)]/50 px-2 py-1 text-xs font-bold text-[var(--on-dark-2)] hover:text-[var(--volt)]" aria-label={k("おうちの方のページ（暗証番号が必要）", "おうちの かたの ページ（あんしょうばんごうが ひつよう）")}>
+        <Link href="/who" className="btn btn-coin !inline-flex min-h-10 shrink-0 items-center whitespace-nowrap !rounded-xl !px-3 !py-1 text-xs" aria-label={k("あそぶ人を かえる", "あそぶ ひとを かえる")}>かわる</Link>
+        <button type="button" onClick={openParent} className="min-h-10 rounded-lg border border-[var(--gold)]/50 px-2 py-1 text-xs font-bold leading-tight text-[var(--on-dark-2)] [overflow-wrap:normal] hover:text-[var(--volt)]" aria-label={k("おうちの方のページ（暗証番号が必要）", "おうちの かたの ページ（あんしょうばんごうが ひつよう）")}>
           {k("おうちの方", "おうちの かた")}
         </button>
       </div>

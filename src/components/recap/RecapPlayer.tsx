@@ -214,9 +214,10 @@ export function RecapPlayer({ script, offline = false, initial }: { script: Reca
         <div className="h-3 w-full overflow-hidden rounded-full bg-black/40" role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(progress * 100)} aria-label="さいせいの すすみぐあい">
           <div className="h-full rounded-full bg-[linear-gradient(90deg,#8dffcb,#2fd08a)]" style={{ width: `${progress * 100}%`, transition: "width 150ms linear" }} />
         </div>
-        <div className="flex items-center justify-between gap-2">
+        {/* 改善ループ 17: 字を 大きく した スマホで「と/め/る」が たてに 1文字ずつ・時間が 2行に なった → 字は 1行の まま、入らなければ ボタンの 列が 下の 行へ */}
+        <div className="flex flex-wrap items-center justify-between gap-2 whitespace-nowrap">
           <span className="text-xs font-bold text-[var(--on-dark-2)]">{fmt(progress * script.totalMs)} / {fmt(script.totalMs)}</span>
-          <div className="flex gap-2">
+          <div className="ml-auto flex gap-2">
             {playing
               ? <button className="btn btn-primary px-4 py-2" onClick={pause} aria-label="とめる">⏸ とめる</button>
               : <button className="btn btn-coin px-4 py-2" onClick={finished ? replay : resume} aria-label="さいせい">▶ {finished ? "もういちど" : "さいせい"}</button>}

@@ -173,12 +173,16 @@ async function main() {
       await c.page.waitForTimeout(2500);
       const backAt = where(c.page);
       await c.page.goForward({ waitUntil: "commit", timeout: 15_000 }).catch(() => undefined);
+      // 「おかえり！ … 3もんまで こたえているよ」→「つづきから ▶」
+      const go = c.page.getByRole("button", { name: /つづきから/ });
+      const asked = await go.waitFor({ timeout: 20_000 }).then(() => true, () => false);
+      if (asked) await go.click();
       const c2 = c.page.getByText(/^\d+ \/ \d+$/).first();
       await c2.waitFor({ timeout: 45_000 }).catch(() => undefined);
       await c.page.waitForTimeout(800);
       const after = ((await c2.textContent().catch(() => "")) ?? "").trim();
       await shot(c.page, "test-forward");
-      check("test（もどる → すすむ）", before === after && c.errors.length === 0, `4問めで もどる → ${backAt} → すすむ →「${after}」（前「${before}」）${c.errors.length ? `・エラー ${c.errors[0]}` : ""}`);
+      check("test（もどる → すすむ）", before === after && c.errors.length === 0, `4問めで もどる → ${backAt} → すすむ → ${asked ? "「おかえり！」→ つづきから → " : ""}「${after}」（前「${before}」）${c.errors.length ? `・エラー ${c.errors[0]}` : ""}`);
       await c.ctx.close();
     });
 
