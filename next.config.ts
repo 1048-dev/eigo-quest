@@ -47,6 +47,7 @@ const nextConfig: NextConfig = {
       { source: "/tts/audio/:file*", headers: [{ key: "Cache-Control", value: "private, max-age=31536000, immutable" }] },
       // FINAL 10: 一覧（約 60 KB）は レッスンの たびに 読む → 1日は 手もとの ものを すぐ つかい、うらで あたらしく する（よわい 電波で またない）
       { source: "/tts/manifest.json", headers: [{ key: "Cache-Control", value: "private, max-age=300, stale-while-revalidate=86400" }] },
+      { source: "/tts/index.txt", headers: [{ key: "Cache-Control", value: "private, max-age=300, stale-while-revalidate=86400" }] },
       // run16 A: 1か月ワークブック（public/workbooks。合い言葉の cookie で まもられる ので private）。作りなおすと 中身が かわる ので 1日
       {
         source: "/workbooks/:file*",

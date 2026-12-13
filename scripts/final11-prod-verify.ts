@@ -125,6 +125,10 @@ async function main() {
       }
     }
     check(`エマ先生の 声: manifest ${man.status()}（${entries}）・mp3 が とどく`, man.status() === 200 && mp3Ok, { status: man.status(), mp3Ok });
+    // 改善ループ 13: ブラウザが よむ ちいさい 目じるし（manifest と おなじ 数・6 文字ずつ）
+    const idx = await req.get(`${BASE}/tts/index.txt`);
+    const idxLen = idx.status() === 200 ? (await idx.text()).trim().length : 0;
+    check(`エマ先生の 声: index.txt ${idx.status()}（${idxLen / 6}）`, idx.status() === 200 && idxLen % 6 === 0 && idxLen / 6 >= entries * 0.99, { status: idx.status(), idxLen, entries });
 
     await page.getByRole("button", { name: "おためしで あそぶ" }).click({ timeout: 60_000 });
     await page.waitForURL(/\/map$/, { timeout: 60_000 });

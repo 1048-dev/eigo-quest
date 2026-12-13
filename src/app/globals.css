@@ -181,6 +181,11 @@ input, textarea { color: inherit; }
   .bnav-icon { display: none; }
   .bnav-link { flex-direction: row; justify-content: center; min-height: 40px; font-size: 12px; }
   .nav-pad { padding-bottom: calc(4rem + env(safe-area-inset-bottom)); }
+  /* 改善ループ 13: おはなし: 題の 絵を けし、そうさは 1行（▶ よみきかせ・ゆっくり・やく）。「▶ よみきかせ」が メニューの うらだった */
+  .story-head { padding-block: 6px; }
+  .story-emoji { display: none; }
+  .story-ctl { grid-template-columns: 2fr 1fr 1fr; padding: 8px; }
+  .story-ctl > .col-span-2 { grid-column: auto; }
 }
 .title-plate {
   border: 2px solid transparent;

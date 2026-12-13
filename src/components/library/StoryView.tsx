@@ -72,15 +72,16 @@ export function StoryView({ story, state, initial }: { story: Story; state: Libr
         <span className="rounded-full bg-black/30 px-3 py-1 text-xs font-bold text-[var(--on-dark-2)]">ステージ{story.stage}・{story.level}</span>
       </div>
 
-      <header className="card rpg-rivets p-4 text-center">
-        <p className="text-5xl" aria-hidden>{story.emoji}</p>
+      {/* 改善ループ 13: よこむきの スマホでは 題を 小さく・ボタンを 1行に（「▶ よみきかせ」が 下の メニューの うらだった） */}
+      <header className="story-head card rpg-rivets p-4 text-center">
+        <p className="story-emoji text-5xl" aria-hidden>{story.emoji}</p>
         <h1 lang="en" className="font-title text-2xl">{story.title}</h1>
         <p className="text-sm text-[var(--ink-2)]">{story.titleJa}</p>
       </header>
 
       {phase === "read" && (
         <>
-          <div className="lt-col-grid card sticky top-2 z-10 grid grid-cols-2 gap-2 p-3">
+          <div className="story-ctl lt-col-grid card sticky top-2 z-10 grid grid-cols-2 gap-2 p-3">
             {reader.playing
               ? <button className="btn btn-berry col-span-2 whitespace-nowrap" onClick={reader.stop}>⏸ とめる</button>
               : <button className="btn btn-coin col-span-2 whitespace-nowrap" onClick={() => void reader.play(0)}>▶ よみきかせ</button>}

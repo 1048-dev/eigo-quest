@@ -1,11 +1,11 @@
 "use client";
 /**
  * run15 D: 前もって つくった エマ先生の 声（ElevenLabs の mp3）を ブラウザで ならす。
- *  - /tts/manifest.json（ある 音声の ハッシュ）を 1 回 よむ。とれない・オフライン → からっぽ（ブラウザの 読み上げ）
+ *  - /tts/index.txt（改善ループ 13。なければ /tts/manifest.json）で ある 音声を 1 回 よむ。とれない・オフライン → からっぽ（ブラウザの 読み上げ）
  *  - 音声は 1 つの <audio> を つかいまわす（iPhone は さいしょの タップで 1 回 ならすと あとは ならせる）
  *  - 速さは playbackRate（ピッチは かえない）。ならせない ときは false → よぶ ほうが 読み上げに もどる
  */
-import { TTS_MANIFEST_URL, ttsAudioUrl } from "./ttsConfig";
+import { TTS_INDEX_URL, TTS_MANIFEST_URL, parseTtsIndex, ttsAudioUrl, ttsIndexId } from "./ttsConfig";
 import { ttsHash } from "./ttsKey";
 
 let hashes: Set<string> | null = null;
@@ -22,13 +22,24 @@ export function loadTtsManifest(): Promise<Set<string>> {
   if (failedAt && Date.now() - failedAt < 120_000) return Promise.resolve(new Set());
   loading = (async () => {
     try {
+      // 改善ループ 13: ちいさい 目じるし（index.txt）を さきに。ない とき（古い デプロイ）は manifest.json。
+      // 待ちは 6 → 15 秒（よわい 電波でも とれる ように。その あいだの 文は ブラウザの 声）
       const ctrl = new AbortController();
-      const t = setTimeout(() => ctrl.abort(), 6000);
-      const r = await fetch(TTS_MANIFEST_URL, { signal: ctrl.signal, credentials: "same-origin" }).finally(() => clearTimeout(t));
-      if (!r.ok) throw new Error(String(r.status));
-      const j = (await r.json()) as { hashes?: string[] };
-      hashes = new Set(Array.isArray(j.hashes) ? j.hashes : []);
-      return hashes;
+      const t = setTimeout(() => ctrl.abort(), 15_000);
+      try {
+        const ri = await fetch(TTS_INDEX_URL, { signal: ctrl.signal, credentials: "same-origin" });
+        if (ri.ok) {
+          const ids = parseTtsIndex(await ri.text());
+          if (ids.size > 0) { hashes = ids; return hashes; }
+        }
+        const r = await fetch(TTS_MANIFEST_URL, { signal: ctrl.signal, credentials: "same-origin" });
+        if (!r.ok) throw new Error(String(r.status));
+        const j = (await r.json()) as { hashes?: string[] };
+        hashes = new Set((Array.isArray(j.hashes) ? j.hashes : []).map(ttsIndexId));
+        return hashes;
+      } finally {
+        clearTimeout(t);
+      }
     } catch {
       failedAt = Date.now();
       return new Set<string>();
@@ -46,7 +57,7 @@ export const ttsManifestReady = () => hashes !== null;
 export function ttsUrlNow(text: string): string | null {
   if (!hashes) { void loadTtsManifest(); return null; }
   const h = ttsHash(text);
-  return h && hashes.has(h) ? ttsAudioUrl(h) : null;
+  return h && hashes.has(ttsIndexId(h)) ? ttsAudioUrl(h) : null;
 }
 
 /** manifest を すこし まって（さいしょ だけ）、その 文の 音声の URL */

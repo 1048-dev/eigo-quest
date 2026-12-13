@@ -58,6 +58,7 @@
     "phrasebook:doc": "tsx scripts/phrasebook-doc.ts",
     "phrasebook:fix": "tsx scripts/phrasebook-fix.ts",
     "tts:generate": "tsx scripts/tts-generate.ts",
+    "tts:index": "tsx scripts/tts-index.ts",
     "art:generate": "tsx scripts/art-generate.ts",
     "roleplay:merge": "tsx scripts/roleplay-merge.ts",
     "stickers:index": "tsx scripts/stickers-index.ts",

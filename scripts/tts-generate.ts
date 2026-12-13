@@ -201,7 +201,7 @@ async function main(): Promise<number> {
   const killer = setTimeout(() => { console.error(`⏱ ${timeoutSec + 120} 秒を こえたので 中止`); process.exit(3); }, (timeoutSec + 120) * 1000);
   killer.unref();
 
-  const { TTS_VOICE, TTS_MANIFEST_KEY, TTS_PUBLIC_DIR, ttsAudioKey } = await import("@/lib/speech/ttsConfig");
+  const { TTS_VOICE, TTS_MANIFEST_KEY, TTS_INDEX_KEY, TTS_PUBLIC_DIR, buildTtsIndex, ttsAudioKey } = await import("@/lib/speech/ttsConfig");
 
   if (has("voices")) {
     const r = await api("/v1/voices", {}, 30_000);
@@ -347,6 +347,8 @@ async function main(): Promise<number> {
     manifest.voiceId = TTS_VOICE.voiceId; manifest.voiceName = TTS_VOICE.voiceName; manifest.modelId = TTS_VOICE.modelId;
     const body = new TextEncoder().encode(JSON.stringify(manifest));
     await storage.put(TTS_MANIFEST_KEY, body, "application/json");
+    // 改善ループ 13: ブラウザが よむ ちいさい 目じるし（src/lib/speech/ttsConfig.ts の buildTtsIndex）
+    await storage.put(TTS_INDEX_KEY, new TextEncoder().encode(buildTtsIndex(done)), "text/plain");
     await writeFile(path.join(cacheDir, "manifest.json"), body);
   };
 
