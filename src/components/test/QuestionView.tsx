@@ -172,7 +172,7 @@ export function QuestionView({ q, onAnswer, disabled, e2eAnswer, reveal }: { q: 
           onAnswer({ value: text, responseMs: elapsed() });
         }}>
           {/* 英語4線風の入力欄 */}
-          <input value={text} onChange={(e) => { setText(e.target.value); if (kanaHint && !hasJapanese(e.target.value)) setKanaHint(false); }} disabled={disabled} autoCapitalize="off" autoCorrect="off" autoComplete="off" spellCheck={false} lang="en"
+          <input value={text} onChange={(e) => { setText(e.target.value); if (kanaHint && !hasJapanese(e.target.value)) setKanaHint(false); }} disabled={disabled} autoCapitalize="off" autoCorrect="off" autoComplete="off" spellCheck={false} lang="en" enterKeyHint="done"
             className="rounded-xl border-y-4 border-double border-[var(--ink-2)]/40 bg-[var(--bg)] px-4 py-3 text-center text-3xl tracking-wider" aria-label="えいごで かいてね" />
           {kanaHint && <p className="text-center text-sm font-bold text-[var(--ng)]" role="alert">⌨️ {KEYBOARD_HINT_JA}</p>}
           <button className="btn btn-primary" disabled={disabled || !text.trim()}>こたえる</button>

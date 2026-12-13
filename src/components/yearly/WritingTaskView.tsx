@@ -86,6 +86,9 @@ export function WritingTaskView({ task, text, words, onText, onWords, stage }: {
             value={text}
             onChange={(e) => onText(e.target.value.slice(0, 1200))}
             rows={task.kind === "opinion" ? 8 : 5}
+            // 改善ループ 15: iPhone の 自動修正が 子どもの つづりを かってに なおさない ように（ちからだめしの 採点が ふくらむ・かわる）
+            autoCorrect="off"
+            autoComplete="off"
             spellCheck={false}
             className="w-full rounded-xl border border-[var(--gold)]/40 bg-black/30 p-2 text-base leading-relaxed"
             aria-label="英語で 書こう"

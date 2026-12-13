@@ -324,7 +324,7 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
             <input
               className="min-w-0 flex-1 rounded-lg border-2 border-[#7a4e0c]/50 bg-white px-3 py-2 text-lg text-[#2a1a03] placeholder:text-[#8a7a5a]"
               value={text} onChange={(e) => setText(e.target.value.slice(0, 200))}
-              placeholder="えいごで かいてね" aria-label="えいごで かく" autoComplete="off" autoCapitalize="off" spellCheck={false} lang="en"
+              placeholder="えいごで かいてね" aria-label="えいごで かく" autoComplete="off" autoCapitalize="off" autoCorrect="off" spellCheck={false} lang="en" enterKeyHint="send"
             />
             <button className="btn btn-primary" type="submit" disabled={busy || !text.trim()}>おくる</button>
           </form>}

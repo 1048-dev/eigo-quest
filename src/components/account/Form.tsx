@@ -1,7 +1,7 @@
 "use client";
 /** 保護者向けフォームの部品（ラベル・説明・エラーを input に aria で結びつける） */
 import Link from "next/link";
-import { useId, useState, type InputHTMLAttributes, type ReactNode } from "react";
+import { useId, useState, type CSSProperties, type InputHTMLAttributes, type ReactNode } from "react";
 import { Portrait } from "@/components/characters/CharacterArt";
 
 export const inputClass =
@@ -54,7 +54,11 @@ export function PinField(props: { label: string; hint?: ReactNode; error?: strin
   return (
     <Field label={label} hint={hint} error={error}>
       {({ id, describedBy, invalid }) => (
-        <input id={id} type="password" inputMode="numeric" pattern="[0-9]*" maxLength={4} autoComplete={autoComplete}
+        // 改善ループ 15: type="password" だと iPhone の Safari が「強力なパスワード」を 入れたり、暗証番号を アカウントの
+        // パスワードとして キーチェーンに 保存したり する（登録の 画面は パスワード欄が 4つ）。text ＋ 文字を ●に する CSS で
+        // パスワード管理に 見つからない ように する（Firefox の 古い 版は ● に ならず 数字が 見える）
+        <input id={id} type="text" inputMode="numeric" pattern="[0-9]*" maxLength={4} autoComplete={autoComplete} autoCorrect="off" spellCheck={false}
+          data-1p-ignore="" data-lpignore="true" data-form-type="other" style={{ WebkitTextSecurity: "disc" } as CSSProperties}
           aria-describedby={describedBy} aria-invalid={invalid || undefined}
           className={`${inputClass.replace("w-full ", "")} w-28 text-center tracking-[0.5em]`} value={value}
           onChange={(e) => onChange(e.target.value.normalize("NFKC").replace(/\D/g, "").slice(0, 4))} />

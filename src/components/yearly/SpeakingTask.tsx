@@ -92,6 +92,10 @@ export function SpeakingTask({ prompt, character, stage, value, onChange }: {
           value={value}
           onChange={(e) => onChange(e.target.value.slice(0, 400))}
           rows={prompt.minWords >= 15 ? 4 : 2}
+          // 改善ループ 15: iPhone の 自動修正・スペルの 下線を 切る（ほかの 英語の 入力欄と おなじ）
+          autoCorrect="off"
+          autoComplete="off"
+          spellCheck={false}
           className="mt-1 w-full rounded-xl border border-[var(--gold)]/40 bg-black/30 p-2 text-base"
           placeholder={supported ? "🎤 で 話すと ここに 出るよ" : "I like ..."}
         />
