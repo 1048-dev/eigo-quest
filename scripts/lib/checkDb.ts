@@ -46,9 +46,21 @@ function portOpen(port: number, ms = 1000): Promise<boolean> {
 
 const sh = (cmd: string, args: string[], timeout = 60_000) => spawnSync(cmd, args, { encoding: "utf8", timeout, shell: false });
 
-function dockerWorks(): boolean {
-  const r = sh("docker", ["info", "--format", "{{.ServerVersion}}"], 20_000);
+function dockerWorks(timeout = 20_000): boolean {
+  const r = sh("docker", ["info", "--format", "{{.ServerVersion}}"], timeout);
   return r.status === 0 && !!r.stdout.trim();
+}
+
+/**
+ * 改善ループ 16: ビルドの すぐ あと など PC が 重いと `docker info` が 20秒を こえ、Docker が ない と みて embedded に うつり、
+ * 前の 実行の eq-check-db が 5544 に いるので「ポート 5544 を ほかの なにかが つかっている」で とまった（ループ 16 の さいしょの QA）。
+ * 5544 が ふさがって いる ときは もういちど 90秒 まって Docker を たしかめる。
+ */
+async function dockerUsable(): Promise<boolean> {
+  if (dockerWorks()) return true;
+  if (!(await portOpen(CHECK_DB_PORT))) return false;
+  console.log(`  docker info が おそい。${CHECK_DB_PORT} が ふさがって いるので もういちど まつ（90秒まで）`);
+  return dockerWorks(90_000);
 }
 
 /** コンテナの 中の postgres が 接続を うけつけるまで まつ */
@@ -93,7 +105,7 @@ async function startEmbedded(): Promise<CheckDb> {
   } catch {
     throw new Error("Docker が つかえず、embedded-postgres も 入っていない（npm i -D embedded-postgres@16）");
   }
-  if (await portOpen(CHECK_DB_PORT)) throw new Error(`ポート ${CHECK_DB_PORT} を ほかの なにかが つかっている`);
+  if (await portOpen(CHECK_DB_PORT)) throw new Error(`ポート ${CHECK_DB_PORT} を ほかの なにかが つかっている（前の 確認の eq-check-db なら \`docker rm -f ${CHECK_DB_CONTAINER}\`・Docker が おそい だけ なら もういちど）`);
   const dir = path.resolve(process.cwd(), ".tmp", "check-pg");
   rmSync(dir, { recursive: true, force: true });
   mkdirSync(path.dirname(dir), { recursive: true });
@@ -118,7 +130,7 @@ export async function startCheckDb(): Promise<CheckDb> {
     assertSafeDbUrl(process.env.CHECK_DB_URL);
     return { url: process.env.CHECK_DB_URL, kind: "external", stop: async () => {} };
   }
-  if (process.env.CHECK_DB !== "embedded" && dockerWorks()) return startDocker();
+  if (process.env.CHECK_DB !== "embedded" && (await dockerUsable())) return startDocker();
   console.log("  Docker が つかえないので embedded-postgres を つかう");
   return startEmbedded();
 }
