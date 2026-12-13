@@ -30,6 +30,8 @@ import { argOf, ensureServer } from "./lib/checkServer";
 
 const OUT = path.resolve(argOf("out", ".tmp/loop15")!);
 const VHS = argOf("vh", "360,290")!.split(",").map(Number);
+/** --talk-only 1: としょかんの フリートーク だけ（かいわの 入力欄の 上の ことば） */
+const TALK_ONLY = argOf("talk-only", "0") === "1";
 const KIDS = [
   { key: "mid4", nickname: "ソウ", schoolGrade: 4, cleared: 612 },
   { key: "mid6", nickname: "ユイ", schoolGrade: 6, cleared: 1104 },
@@ -129,7 +131,7 @@ async function main() {
     }
 
     // 1. おうちの方の フォーム
-    {
+    if (!TALK_ONLY) {
       const { ctx, page } = await newPage();
       for (const u of ["/register", "/login", "/forgot-password"]) {
         try {
@@ -171,7 +173,7 @@ async function main() {
         return async () => { on = false; await loop; };
       };
       const next = kid.cleared + 1;
-      {
+      if (!TALK_ONLY) {
         const stop = watch(`L${next}`);
         try {
           await page.goto(`${server.base}/lesson/${next}`, { waitUntil: "domcontentloaded" });
@@ -180,8 +182,30 @@ async function main() {
         } catch (e) { failures++; console.log(`✖ L${next} ${callLog(e)}`); }
         await stop();
       }
+      // かいわで キーボードを つかう（ロボットの レッスンは 🎤・候補で こたえるので 入力欄に フォーカスしない）→ としょかんの フリートーク
+      if (kid.key === KIDS[0].key) {
+        try {
+          await page.goto(`${server.base}/library/talk/t-food`, { waitUntil: "domcontentloaded" });
+          await page.getByRole("button", { name: /はじめる/ }).click({ timeout: 45_000 });
+          const input = page.getByLabel("えいごで かく");
+          for (let i = 0; i < 2; i++) {
+            await page.locator("li.self-start").nth(i).waitFor({ timeout: 30_000 });
+            await input.focus();
+            await page.waitForTimeout(400);
+            const pos = await page.evaluate(`(() => { const l = document.querySelector('[data-testid=conv-last-line]'); const inp = document.querySelector('input[aria-label="えいごで かく"]'); const ai = Array.from(document.querySelectorAll('li.self-start')).pop(); if (!inp) return null; const r = inp.getBoundingClientRect(); return { line: l ? l.textContent : null, lastAi: ai ? ai.textContent : null, gap: l ? Math.round(r.bottom - l.getBoundingClientRect().top) : null }; })()`) as { line: string | null; lastAi: string | null; gap: number | null } | null;
+            const ok = !!pos?.line && pos.gap !== null && pos.gap <= Math.min(...VHS) - 16 && !!pos.lastAi && pos.lastAi.replace(/\s+/g, "").includes(pos.line.replace(/^.*?:/, "").replace(/🔊/g, "").replace(/\s+/g, "").slice(0, 12));
+            hits.push(...(ok ? [] : [{ kind: "talk", vh: 0, what: `ターン ${i + 1}: ${pos?.line ?? "あいての ことばが 入力欄の 上に ない"}`, detail: `入力欄の 下から ${pos?.gap ?? "?"}px`, screen: "/library/talk" }]));
+            console.log(`${ok ? "✔" : "✖"} talk ターン ${i + 1}: 入力欄の 上「${(pos?.line ?? "なし").slice(0, 50)}」・入力欄の 下から ${pos?.gap ?? "?"}px`);
+            await page.screenshot({ path: path.join(OUT, `${kid.key}-talk-${i + 1}.png`) });
+            await input.fill(i === 0 ? "I like curry." : "Yes, I do. I like chocolate.");
+            await page.getByRole("button", { name: "おくる" }).click({ timeout: 10_000 });
+          }
+          await page.locator("li.self-start").nth(2).waitFor({ timeout: 30_000 });
+          console.log("✔ talk: 2かい おくれた（ボタンが うごかない）");
+        } catch (e) { failures++; console.log(`✖ talk ${callLog(e)}`); }
+      }
       const last = (kind: string) => ASSESSMENTS.filter((a) => a.kind === kind && a.rangeEnd <= kid.cleared).at(-1);
-      for (const a of [last("MINI"), last("BOSS"), last("ARENA")]) {
+      for (const a of TALK_ONLY ? [] : [last("MINI"), last("BOSS"), last("ARENA")]) {
         if (!a) continue;
         const stop = watch(a.id);
         try {
