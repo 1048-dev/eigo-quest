@@ -39,6 +39,25 @@ describe("改善ループ 15: かいわで キーボードを つかう 子", ()
   });
 });
 
+describe("改善ループ 15: エマ先生の 声の 目じるしを さきに よむ", () => {
+  const read = (f: string) => readFileSync(path.join(process.cwd(), f), "utf8");
+  it("ルートの layout に TtsPreload（子どもの 画面で 3秒 あとに loadTtsManifest）", () => {
+    expect(read("src/app/layout.tsx")).toContain("<TtsPreload />");
+    const src = read("src/components/common/TtsPreload.tsx");
+    expect(src).toContain("loadTtsManifest()");
+    expect(src).toMatch(/setTimeout\([\s\S]*3000\)/);
+  });
+  it("大人の 画面（おうちの方・料金・ログイン・登録・管理）では よまない", async () => {
+    const src = read("src/components/common/TtsPreload.tsx");
+    const re = new RegExp(/const ADULT = \/(.*)\/;/.exec(src)![1].replace(/\\\//g, "/"));
+    for (const p of ["/parent", "/pricing", "/login", "/register", "/admin", "/forgot-password", "/privacy"]) expect(re.test(p), p).toBe(true);
+    for (const p of ["/map", "/lesson/1", "/recap/1", "/welcome", "/library", "/test/mini-1-5"]) expect(re.test(p), p).toBe(false);
+  });
+  it("先生の さいしょの セグメントだけ 目じるしを 4秒 まつ", () => {
+    expect(read("src/components/teacher/useTeacherPlayer.ts")).toMatch(/i === start && !ttsManifestReady\(\) \? 4000 : 1500/);
+  });
+});
+
 describe("改善ループ 15: 英語を 書く 欄", () => {
   const files = [
     "src/components/test/QuestionView.tsx",

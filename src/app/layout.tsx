@@ -10,6 +10,7 @@ import { LegalFooter } from "@/components/legal/LegalLinks";
 import { KanaModeProvider } from "@/lib/kana/KanaMode";
 import { PageBody } from "@/components/layout/PageBody";
 import { ErrorReporter } from "@/components/common/ErrorReporter";
+import { TtsPreload } from "@/components/common/TtsPreload";
 
 /**
  * FINAL 10: 丸ゴシックは 自分の サイトから くばる（next/font が ビルドの ときに 取りこむ）。
@@ -29,6 +30,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {/* run20 D: 小1・小2（L400 まで）の 子どもには 漢字の ない 文を 出す */}
         <KanaModeProvider>
           <ErrorReporter />
+          <TtsPreload />
           <ArtDefs />
           <FieldBackdrop />
           <main className="mx-auto max-w-3xl px-4 pt-4">

@@ -12,7 +12,7 @@ import { PLAYER_SEGMENT_GAP_MS, playerPauseMs } from "@/lib/teacher/timing";
 import { browserSynth, loadSpeechRate, pickNaturalVoice, saveSpeechRate, type SpeechRate } from "@/lib/speech/voice";
 import { visemeAt, type SpeechUnit, type TeacherTimeline, type TimelineSegment, type Viseme } from "@/lib/teacher/timeline";
 import { waitForGate } from "@/lib/teacher/speakGate";
-import { loadTtsManifest, playTtsUrl, prefetchTts, stopTtsAudio, ttsUrlFor, ttsUrlNow, unlockTtsAudio } from "@/lib/speech/ttsAudio";
+import { loadTtsManifest, playTtsUrl, prefetchTts, stopTtsAudio, ttsManifestReady, ttsUrlFor, ttsUrlNow, unlockTtsAudio } from "@/lib/speech/ttsAudio";
 import { segmentTtsText } from "@/lib/speech/ttsKey";
 import { onAway } from "@/lib/device/away";
 
@@ -248,7 +248,9 @@ export function useTeacherPlayer(timeline: TeacherTimeline, initial?: Partial<Pl
       segStart.current = now();
       patch({ index: i, unit: 0, phase: "speaking", pauseLeft: 0, pauseTotal: 0, segElapsed: 0 });
       // run15 D: エマ先生の 声が あれば セグメントを まるごと その 音声で（なければ・ならせなければ ブラウザの 読み上げ）
-      const url = mutedRef.current ? null : await ttsUrlFor(segmentTtsText(seg));
+      // 改善ループ 15: さいしょの セグメント（「はじめる」の すぐ あと）だけ 目じるしを 4秒 まつ。1.5秒 では 本番の よわい 電波・
+      // さめた CDN で まにあわず、さいしょの ことばが 機械の 声に なり、つぎから エマ先生の 声に かわって いた（本番で 22秒 機械の 声）
+      const url = mutedRef.current ? null : await ttsUrlFor(segmentTtsText(seg), i === start && !ttsManifestReady() ? 4000 : 1500);
       if (run.cancelled) return;
       const nextSeg = timeline.segments[i + 1];
       if (nextSeg) prefetchTts(ttsUrlNow(segmentTtsText(nextSeg)));

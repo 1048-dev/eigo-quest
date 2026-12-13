@@ -226,7 +226,9 @@ async function voiceLane(browser: Browser, A: Tab) {
       await page.getByTestId("teacher-start").waitFor({ timeout: 45_000 });
       await page.waitForTimeout(1500);
       await page.getByTestId("teacher-start").click();
-      await page.waitForTimeout(6000);
+      // 改善ループ 15: 6秒 きめうち → 30秒まで まつ（目じるしを よんでから 1つめの mp3。さめた CDN では 6秒を こえる）
+      await page.waitForFunction("window.__plays && window.__plays.length > 0", undefined, { timeout: 30_000 }).catch(() => undefined);
+      await page.waitForTimeout(500);
       const plays = (await page.evaluate("window.__plays")) as string[];
       await check(V, `先生が 話す とき ElevenLabs の mp3 を ならす（play ${plays.length} 回・mp3 ${mp3.filter((s) => s === 200 || s === 206).length} こ）`, plays.length >= 1 && mp3.some((s) => s === 200 || s === 206), { plays: plays.length, mp3 }, page);
       const sc = page.getByTestId("virtual-classroom").getByTestId("speak-check").first();
@@ -365,6 +367,9 @@ async function trialLane(browser: Browser, A: Tab) {
   await flow(S, "まとめ動画", A.page, async () => {
     const R = await newTab(browser, PHONE);
     await R.ctx.addCookies(await A.ctx.cookies());
+    // 改善ループ 15: L1 の まとめは ほんものの 声（mp3）。mp3 は ほんとうの 時間で ながれ、にせの 時計では すすまない → この 確認では
+    // mp3 を とめて ブラウザの 読み上げ（にせの 時計で すすむ）に する。声そのものは voice の 確認で たしかめる
+    await R.ctx.route(/\/tts\/audio\/.*\.mp3/, (route) => route.abort());
     await R.page.clock.install();
     await R.page.goto(`${BASE}/recap/1`, { waitUntil: "domcontentloaded" });
     const done = R.page.getByRole("heading", { name: "さいごまで みたね！" });
