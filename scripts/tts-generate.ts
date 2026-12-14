@@ -8,6 +8,10 @@
  *
  *   --ratio 0.9          のこりの 文字数の 何わり まで つかうか（既定 0.9。プランの 1 わりは かならず のこす）
  *   --quota-limit N      プランの 1 か月の 文字数（API キーに User: Read が ない ときの 見つもりを かえる）
+ *   --quota-used N       ElevenLabs の 画面で 見た「つかった クレジット」（--quota-limit と いっしょに）。
+ *                        manifest に「いまの 時点の 記録」として のこし、つぎからは その あと この スクリプトが つかった ぶんを たす（31 日 有効）。
+ *                        改善ループ 18: プランを 月の とちゅうで 上げると ElevenLabs の クレジットは あたらしく なる のに、
+ *                        カレンダーの 月で 数えた 見つもりは 上げる 前の ぶんも ひいて いた（12 月: 見つもり 1,800,078 ↔ ほんとう 856,188）。
  *
  * クォータ: API キーに「User: Read」が あれば ElevenLabs の 記録。なければ 同時実行数の ヘッダーで プランを 見つもり、
  *   この スクリプトが 今月（カレンダーの 月）つかった 文字数を manifest に きろくして ひく。
@@ -137,6 +141,8 @@ class QuotaError extends FatalError {
 }
 
 let lastMaxConcurrent = 0;
+/** character-cost ヘッダー（ElevenLabs が 1 文ごとに こたえる ほんとうの クレジット） */
+let costHeaderSum = 0;
 
 /** 1 つの 文を 音声に（429・5xx は まって やりなおす） */
 async function synthesize(text: string, voice: typeof import("@/lib/speech/ttsConfig").TTS_VOICE): Promise<Uint8Array> {
@@ -154,6 +160,8 @@ async function synthesize(text: string, voice: typeof import("@/lib/speech/ttsCo
     }
     const mc = Number(r.headers.get("maximum-concurrent-requests"));
     if (Number.isFinite(mc) && mc > 0) lastMaxConcurrent = mc;
+    const cost = Number(r.headers.get("character-cost"));
+    if (r.ok && Number.isFinite(cost) && cost > 0) costHeaderSum += cost;
     if (r.ok) {
       const buf = new Uint8Array(await r.arrayBuffer());
       if (buf.length < 500) throw new Error(`音声が 小さすぎます（${buf.length} バイト）`);
@@ -191,6 +199,10 @@ interface Manifest {
   plan?: { maxConcurrent: number; limit: number; tier: string };
   /** クォータに とどいた とき ElevenLabs が おしえた のこり */
   lastRemaining?: { month: string; at: string; remaining: number };
+  /** 改善ループ 18: ElevenLabs の 画面で 見た 記録（--quota-used / --quota-limit）。charsAt は その とき の chars */
+  quotaSnapshot?: { at: string; used: number; limit: number; charsAt: number };
+  /** ElevenLabs が こたえた character-cost ヘッダーの 合計（あれば） */
+  reportedCost?: number;
   hashes: string[];
 }
 
@@ -280,10 +292,24 @@ async function main(): Promise<number> {
     budget = budgetOf(limit, remaining);
     console.log(`   クォータ（${tier}・API キーに User: Read が ない ので 見つもり）: ${limit.toLocaleString()} 文字 − 今月 この スクリプトで ${usedHere.toLocaleString()} = のこり ${remaining.toLocaleString()}・こんかい つかう 上限 ${budget.toLocaleString()}`);
   };
+  const usedArg = arg("quota-used");
+  if (!q && usedArg !== undefined) {
+    const used = Number(usedArg), limit = Number(limitArg);
+    if (!(used >= 0) || !(limit > 0)) { console.error("--quota-used は --quota-limit と いっしょに（どちらも 数）"); return 2; }
+    manifest.quotaSnapshot = { at: new Date().toISOString(), used, limit, charsAt: manifest.chars };
+    console.log(`   ElevenLabs の 画面の 記録を のこします: ${used.toLocaleString()} / ${limit.toLocaleString()}`);
+  }
+  const snap = manifest.quotaSnapshot;
+  const snapAgeDays = snap ? (Date.now() - Date.parse(snap.at)) / 86_400_000 : Infinity;
   if (q) {
     const remaining = Math.max(0, q.limit - q.used);
     budget = budgetOf(q.limit, remaining);
     console.log(`   クォータ（${q.tier}）: ${q.used.toLocaleString()} / ${q.limit.toLocaleString()} 文字 つかった・のこり ${remaining.toLocaleString()}・こんかい つかう 上限 ${budget.toLocaleString()}${q.resetAt ? `・リセット ${q.resetAt}` : ""}`);
+  } else if (snap && snapAgeDays < 31) {
+    const since = Math.max(0, manifest.chars - snap.charsAt);
+    const remaining = Math.max(0, snap.limit - snap.used - since);
+    budget = budgetOf(snap.limit, remaining);
+    console.log(`   クォータ（ElevenLabs の 画面の 記録 ${snap.at.slice(0, 16)}: ${snap.used.toLocaleString()} / ${snap.limit.toLocaleString()}・その あと この スクリプトで ${since.toLocaleString()}）: のこり ${remaining.toLocaleString()}・こんかい つかう 上限 ${budget.toLocaleString()}（${snap.limit.toLocaleString()} の 1わりは のこす）`);
   } else if (limitArg) {
     planBudget(Number(limitArg), "--quota-limit");
   } else if (manifest.plan && has("dry-run")) {
@@ -425,12 +451,13 @@ async function main(): Promise<number> {
     }
   }
   if (Number.isFinite(budget)) await Promise.all(Array.from({ length: Math.min(concurrency, Math.max(1, lastMaxConcurrent - 1 || concurrency)) }, worker));
+  if (costHeaderSum > 0) manifest.reportedCost = (manifest.reportedCost ?? 0) + costHeaderSum;
   await saveManifest();
   const after = await quota().catch(() => null);
   const c = coverage(done);
   console.log("== おわり");
   console.log(`   つくった ${made}・手元から アップロード ${reused}・失敗 ${failed}・のこり ${pending.length - idx} 文`);
-  console.log(`   つかった 文字（数えた もの）: ${spent.toLocaleString()}${after ? `・ElevenLabs の 記録: ${after.used.toLocaleString()} / ${after.limit.toLocaleString()}` : ""}`);
+  console.log(`   つかった 文字（数えた もの）: ${spent.toLocaleString()}${costHeaderSum ? `・ElevenLabs の character-cost の 合計: ${costHeaderSum.toLocaleString()}` : ""}${after ? `・ElevenLabs の 記録: ${after.used.toLocaleString()} / ${after.limit.toLocaleString()}` : ""}`);
   console.log(`   音声が そろった レッスン: ${c.full} / ${lessons.length}（L1〜L${c.upto} まで つづけて）・manifest ${done.size} 文`);
   if (stopReason) console.log(`   やめた わけ: ${stopReason}（もう一度 npm run tts:generate で つづきから）`);
   if (fatal) { console.error(`✖ ${(fatal as Error).message}`); return 1; }
