@@ -3,9 +3,9 @@
  * ループ 20 で「つぎの ことば」は さきに とる ように したが、ステップの **さいしょの ことば** は ステップが 出てから とりに いく。
  * 先生の じゅぎょうの あとの 1まいめの カードが 3G で どれだけ だまるかを はかる（ループ 20・21 の「つぎの ループの 候補」）。
  *
- *   npx next build && npx tsx scripts/loop22-wordaudio.ts [--net fast3g,slow3g] [--lesson 1] [--cards 4]
+ *   npx next build && npx tsx scripts/loop22-wordaudio.ts [--net fast3g,slow3g] [--lesson 1] [--cards 4] [--teach 30]
  *
- * 1 回ごとに: あたらしい 子（ログイン）→ よわい 電波 → /lesson/N → 先生の じゅぎょうを とばす → カードを --cards まい
+ * 1 回ごとに: あたらしい 子（ログイン）→ よわい 電波 → /lesson/N → 先生の じゅぎょうを --teach 秒 きいて のこりを とばす → カードを --cards まい
  *   （1まい 3.5秒 きいてから タップ → つぎへ）。カードの「（i/n）」が 出た 時刻から 音（mp3 の playing）まで を はかる。
  *   ブラウザの 声（機械の 声）が 出たら ✖。ネットワークは CDP（Chrome の Slow 3G / Fast 3G と おなじ 数）。
  */
@@ -23,6 +23,7 @@ const NETS: Record<string, { latency: number; downloadThroughput: number; upload
 const nets = (argOf("net") ?? "fast3g,slow3g").split(",").filter((n) => NETS[n]);
 const LESSON = Number(argOf("lesson", "1"));
 const CARDS = Number(argOf("cards", "4"));
+const TEACH = Number(argOf("teach", "30"));
 const day = (off: number) => new Date(Date.now() + off * 86_400_000).toLocaleDateString("sv-SE", { timeZone: "Asia/Tokyo" });
 /** play() と ほんとうに 音が 出た（playing）・ブラウザの 声・カードの「（i/n）」が かわった 時刻 */
 const WATCH = `(() => {
@@ -75,7 +76,8 @@ async function main() {
         await start.or(restart).first().waitFor({ timeout: 180_000 });
         if (await restart.isVisible().catch(() => false)) await restart.click();
         await start.click();
-        // 先生の じゅぎょうを とばす（子どもが「とばす」を つづけて おす のと おなじ。音は 1つめの パートだけ）
+        // 先生の じゅぎょうを --teach 秒 きいてから（ほんとうの 子は 数分 きく）、のこりを とばす
+        await page.waitForTimeout(TEACH * 1000);
         const next = page.getByTestId("teacher-next");
         for (let i = 0; i < 60; i++) {
           if (/れんしゅう/.test((await next.textContent().catch(() => "")) ?? "")) break;
