@@ -356,9 +356,10 @@ async function main(): Promise<number> {
 
   const cacheDir = path.join(process.cwd(), ".data", "tts");
   mkdirSync(cacheDir, { recursive: true });
-  const coverage = (set: Set<string>) => {
+  // 改善ループ 22: noConv = かいわ（2027-01 に つくる）を のぞいた そろいかた（ループ 21 までの 数と おなじ もの）
+  const coverage = (set: Set<string>, noConv = false) => {
     const byLesson = new Map<number, boolean>();
-    for (const j of jobs) byLesson.set(j.lessonNo, (byLesson.get(j.lessonNo) ?? true) && set.has(j.hash));
+    for (const j of jobs) if (!noConv || j.kind !== "conversation") byLesson.set(j.lessonNo, (byLesson.get(j.lessonNo) ?? true) && set.has(j.hash));
     let full = 0, upto = 0, contiguous = true;
     for (const l of lessons) {
       const ok = byLesson.get(l.lessonNo) ?? true;
@@ -477,7 +478,8 @@ async function main(): Promise<number> {
   console.log("== おわり");
   console.log(`   つくった ${made}・手元から アップロード ${reused}・失敗 ${failed}・のこり ${pending.length - idx} 文`);
   console.log(`   つかった 文字（数えた もの）: ${spent.toLocaleString()}${costHeaderSum ? `・ElevenLabs の character-cost の 合計: ${costHeaderSum.toLocaleString()}` : ""}${after ? `・ElevenLabs の 記録: ${after.used.toLocaleString()} / ${after.limit.toLocaleString()}` : ""}`);
-  console.log(`   音声が そろった レッスン: ${c.full} / ${lessons.length}（L1〜L${c.upto} まで つづけて）・manifest ${done.size} 文`);
+  const cn = coverage(done, true);
+  console.log(`   音声が そろった レッスン: ${c.full} / ${lessons.length}（L1〜L${c.upto} まで つづけて）・かいわ いがい: ${cn.full}（L1〜L${cn.upto}）・manifest ${done.size} 文`);
   if (stopReason) console.log(`   やめた わけ: ${stopReason}（もう一度 npm run tts:generate で つづきから）`);
   if (fatal) { console.error(`✖ ${(fatal as Error).message}`); return 1; }
   return failed ? 1 : 0;

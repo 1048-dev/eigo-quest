@@ -43,7 +43,11 @@ async function main() {
   for (const n of nums) {
     const lesson = LESSONS.find((l) => l.lessonNo === n);
     if (!lesson) { console.log(`L${n}: レッスンが ない`); bad++; continue; }
-    const jobs = lessonTtsJobs(lesson); // seen なし ＝ まえの レッスンと おなじ 文も ふくめて その レッスンで ながれる 文 ぜんぶ
+    const all = lessonTtsJobs(lesson); // seen なし ＝ まえの レッスンと おなじ 文も ふくめて その レッスンで ながれる 文 ぜんぶ
+    // 改善ループ 22: かいわの 文は 2027-01 に つくる（計画に 入れた だけ）。かいわ いがいで「ぜんぶ ほんものの 声」を みて、かいわは 数だけ
+    const jobs = all.filter((j) => j.kind !== "conversation");
+    const conv = all.filter((j) => j.kind === "conversation");
+    const convIn = conv.filter((j) => index.has(ttsIndexId(j.hash))).length;
     const inIndex = jobs.filter((j) => index.has(ttsIndexId(j.hash)));
     let ok = 0;
     const fails: string[] = [];
@@ -55,7 +59,7 @@ async function main() {
       }));
     }
     const full = inIndex.length === jobs.length && ok === jobs.length;
-    console.log(`L${n}: 文 ${jobs.length}・目じるしに ${inIndex.length}・mp3 が とどいた ${ok}${fails.length ? `・とどかない ${fails.slice(0, 5).join(" ")}` : ""} → ${full ? "ぜんぶ ほんものの 声" : "ブラウザの 声が まじる"}`);
+    console.log(`L${n}: 文 ${jobs.length}・目じるしに ${inIndex.length}・mp3 が とどいた ${ok}${fails.length ? `・とどかない ${fails.slice(0, 5).join(" ")}` : ""} → ${full ? "ぜんぶ ほんものの 声" : "ブラウザの 声が まじる"}（かいわ: 目じるしに ${convIn}/${conv.length}）`);
     if (!full) bad++;
   }
   console.log(`CHECK-SUMMARY: ${nums.length - bad}/${nums.length}`);

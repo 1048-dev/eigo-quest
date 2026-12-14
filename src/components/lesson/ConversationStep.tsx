@@ -17,7 +17,7 @@ import {
 } from "@/lib/conversation/engine";
 import { NAME_SLOT, buildRolePlay } from "@/lib/conversation/roleplay";
 import { pickHeard } from "@/lib/conversation/heard";
-import { speak, stopSpeech } from "@/lib/speech/tts";
+import { speakSentences, stopSpeech } from "@/lib/speech/tts";
 import { isSpeechRecognitionSupported, listenForTarget } from "@/lib/speech/recognition";
 import { MAX_SPEAK_TRIES } from "@/lib/speech/speakCheck";
 import { StandingFigure } from "@/components/characters/StandingArt";
@@ -130,7 +130,8 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
   const say = async (en: string) => {
     stopSpeech();
     setTalking(true);
-    await speak(en);
+    // 改善ループ 22: 「反応 ＋ つぎの セリフ」は 文ごとの エマ先生の 声で（つないだ ままの 文には mp3 が ない）
+    await speakSentences(en);
     setTalking(false);
   };
 
@@ -220,7 +221,7 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
     if (tryNo < MAX_SPEAK_TRIES && opts[0]) {
       setTalking(true);
       // run20: 「I like 〇〇.」の 〇〇 は 読まない
-      await speak(opts[0].replace(NAME_SLOT, "").replace(/\s+([.!?,])/g, "$1"));
+      await speakSentences(opts[0].replace(NAME_SLOT, "").replace(/\s+([.!?,])/g, "$1"));
       if (!alive.current || micTurn.current !== turn) return;
       setTalking(false);
       void mic(tryNo + 1);

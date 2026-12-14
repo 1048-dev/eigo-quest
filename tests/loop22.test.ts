@@ -56,6 +56,60 @@ describe("改善ループ 22: つぎの ステップの さいしょの こと�
     }
   });
 
+  it("かいわの あいての 文（ロールプレイ）も 声の 計画に 入る（L1: I'm Haru. / What's your name? / Hooray! など・文ごと）", async () => {
+    const { LESSONS } = await import("@/lib/curriculum");
+    const { allTtsJobs } = await import("@/lib/speech/ttsPlan");
+    const { speakTtsText, ttsHash } = await import("@/lib/speech/ttsKey");
+    const jobs = allTtsJobs(LESSONS.slice(0, 1));
+    const conv = new Set(jobs.filter((j) => j.kind === "conversation").map((j) => j.hash));
+    const all = new Set(jobs.map((j) => j.hash));
+    for (const t of ["I'm Haru.", "What's your name?", "What a nice name!", "Nice to meet you!", "Hooray!", "Let's be friends!", "Bye for now!"]) {
+      expect(all.has(ttsHash(speakTtsText(t, "en"))!), t).toBe(true);
+    }
+    expect(conv.size).toBeGreaterThan(5);
+    // つないだ 文（反応 ＋ セリフ）は 文ごとに わける ので、つないだ ままの 文は 計画に ない
+    expect([...jobs].some((j) => j.kind === "conversation" && /[.!?] \S/.test(j.text))).toBe(false);
+  });
+
+  it("speakSentences: どの 文にも mp3 が あれば 文ごとに エマ先生の 声・1つでも なければ ぜんぶ ブラウザの 声", async () => {
+    vi.resetModules();
+    const played: string[] = [];
+    const spoken: string[] = [];
+    class FakeAudio {
+      src = ""; preload = ""; muted = false; playbackRate = 1; defaultPlaybackRate = 1; currentTime = 1; duration = 1;
+      onended: (() => void) | null = null; onerror: (() => void) | null = null; onloadedmetadata: (() => void) | null = null;
+      play() { played.push(this.src.replace(/^blob:[^#]*#/, "")); setTimeout(() => this.onended?.(), 2); return Promise.resolve(); }
+      pause() {}
+      load() {}
+    }
+    vi.stubGlobal("Audio", FakeAudio);
+    vi.stubGlobal("SpeechSynthesisUtterance", class { text: string; onend: (() => void) | null = null; onerror: (() => void) | null = null; constructor(t: string) { this.text = t; } });
+    vi.stubGlobal("window", { addEventListener() {}, speechSynthesis: { speak(u: { text: string; onend?: () => void }) { spoken.push(u.text); setTimeout(() => u.onend?.(), 1); }, cancel() {}, getVoices: () => [] } });
+    const { ttsHash, speakTtsText } = await import("@/lib/speech/ttsKey");
+    const { buildTtsIndex, ttsAudioUrl } = await import("@/lib/speech/ttsConfig");
+    const h = (t: string) => ttsHash(speakTtsText(t, "en"))!;
+    const real = globalThis.fetch;
+    globalThis.fetch = (async (u: string) => String(u).endsWith("/tts/index.txt")
+      ? new Response(buildTtsIndex([h("Oh, I see!"), h("She's at the bird show.")]), { headers: { "content-type": "text/plain" } })
+      : new Response(new Uint8Array([1]), { headers: { "content-type": "audio/mpeg" } })) as typeof fetch;
+    try {
+      const { loadTtsManifest } = await import("@/lib/speech/ttsAudio");
+      const { speakSentences } = await import("@/lib/speech/tts");
+      await loadTtsManifest();
+      await speakSentences("Oh, I see! She's at the bird show.", 1);
+      expect(played).toEqual([ttsAudioUrl(h("Oh, I see!")), ttsAudioUrl(h("She's at the bird show."))]);
+      expect(spoken).toEqual([]);
+      played.length = 0;
+      await speakSentences("Oh, I see! Can I take a message?", 1);
+      expect(played).toEqual([]);
+      expect(spoken.join(" ")).toBe("Oh, I see! Can I take a message?");
+    } finally {
+      globalThis.fetch = real;
+      vi.unstubAllGlobals();
+      vi.resetModules();
+    }
+  });
+
   it("LessonPlayer は つぎの ステップの ことばを keep で さきに とる・確認の DB は Docker の イメージが こわれて いても embedded に うつる", () => {
     const p = src("src/components/lesson/LessonPlayer.tsx");
     expect(p).toMatch(/stepFirstWords\(steps\[step \+ 1\]/);

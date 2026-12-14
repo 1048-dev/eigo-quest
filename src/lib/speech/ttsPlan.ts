@@ -8,8 +8,11 @@
 import { buildTeacherTimeline, type TimelineLesson } from "@/lib/teacher/timeline";
 import { PRAISE_EN } from "./speakCheck";
 import { itemTtsText, segmentTtsText, speakTtsText, ttsHash } from "./ttsKey";
+import { speechSentences } from "./voice";
+import { conversationTtsLines, pickConversationPartner } from "@/lib/conversation/engine";
+import type { LessonConversation } from "@/lib/domain/types";
 
-export type TtsJobKind = "segment" | "word" | "praise";
+export type TtsJobKind = "segment" | "word" | "praise" | "conversation";
 
 export interface TtsJob {
   hash: string;
@@ -42,6 +45,14 @@ export function lessonTtsJobs(lesson: TimelineLesson, seen: Set<string> = new Se
   for (const w of words) {
     add(itemTtsText(w), "word"); // タップで きく（speakItem）
     add(speakTtsText(w, "en"), "word"); // カード・お手本（speak）。たいてい 上と 同じ
+  }
+  // 改善ループ 22: かいわ（ロールプレイ）の あいての 文。run20 の 台本は conversation.lines に ない ので、
+  // L1〜L1098 でも かいわ だけ ぜんぶ ブラウザの 声 だった（scripts/loop22-robotvoice.ts）。文ごとに（speakSentences と おなじ わけかた）
+  const conv = (lesson as { conversation?: unknown }).conversation as LessonConversation | null | undefined;
+  if (conv?.aiTask) {
+    for (const line of conversationTtsLines(conv, pickConversationPartner(lesson.lessonNo, conv), lesson.lessonNo)) {
+      for (const s of speechSentences(line, "en")) add(speakTtsText(s, "en"), "conversation");
+    }
   }
   return out;
 }

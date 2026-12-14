@@ -512,6 +512,31 @@ function scriptedRolePlayReply(
   return { ...base, replyEn: line.en, replyJa: line.ja, suggestions: next.child, suggestionsJa: next.childJa, done: false };
 }
 
+/**
+ * 改善ループ 22: かいわの あいてが いう かもしれない 文（エマ先生の 声を 前もって つくる ため・ttsPlan）。
+ * あいての 返事は「反応 ＋ つぎの セリフ」を つないだ もの なので、ConversationStep は 文ごとに 声を ならす（speakSentences）。
+ * ここでは つなぐ 前の 部品を ぜんぶ ならべる（台本・反応・ほめことば・お手本の「Say, "…"」・おわりの ひとこと）。
+ */
+export function conversationTtsLines(conv: LessonConversation, character: ConversationCharacter, lessonNo: number): string[] {
+  const rp = buildRolePlay(lessonNo, conv, character);
+  const out: string[] = [starterLine(conv, character, lessonNo)];
+  const add = (l: RolePlayLine | null | undefined) => { if (l?.en) out.push(l.en); };
+  for (const s of rp.steps) {
+    add(s.partner);
+    add(withoutLeadingPraise(s.partner));
+    s.replies?.forEach(add);
+    add(s.other);
+    const model = s.child[0];
+    if (model && !model.includes(NAME_SLOT)) out.push(`Say, "${model}"`);
+    // きこえなかった ときの お手本（ConversationStep の mic: 〇〇 は 読まない）
+    if (model) out.push(model.replace(NAME_SLOT, "").replace(/\s+([.!?,])/g, "$1"));
+  }
+  add(rp.closing);
+  add(withoutLeadingPraise(rp.closing));
+  out.push(OTHER_DEFAULT.en, CLOSING_DEFAULT.en, ENCOURAGE.en, TRY_THIS.en, ASK_NAME.en, ...PRAISE, "I see!", "Hi!", "Good question!", "You're welcome!", "Nice to meet you, too!");
+  return out;
+}
+
 /** conversation データが無いレッスン用（旧データ）。あいさつだけの短い かいわ */
 export const GENERIC_CONVERSATION: LessonConversation = {
   scene: "Saying hello",

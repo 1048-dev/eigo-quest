@@ -6,8 +6,7 @@
  */
 import { estimateWordDurations, wordIndexAt, wordRanges } from "@/lib/library/words";
 import { itemSpeech } from "@/lib/teacher/listenFirst";
-import { browserSynth, cleanForSpeech, loadSpeechRate, pickNaturalVoice, speechLangOf, speechSentences } from "./voice";
-import { loadTtsManifest, playTtsUrl, prefetchTts, stopTtsAudio, ttsManifestReady, ttsUrlFor, ttsUrlNow } from "./ttsAudio";
+import { browserSynth, cleanForSpeech, loadSpeechRate, pickNaturalVoice, speechLangOf, speechSentences } from "./voice";import { loadTtsManifest, playTtsUrl, prefetchTts, stopTtsAudio, ttsManifestReady, ttsUrlFor, ttsUrlNow } from "./ttsAudio";
 import { speakTtsText } from "./ttsKey";
 
 /**
@@ -35,6 +34,24 @@ export function speak(text: string, rate: number = loadSpeechRate(), lang: "en-U
     if (g !== speechGen) return;
     await browserSpeak(text, rate, lang);
   })();
+}
+
+/**
+ * 改善ループ 22: いくつかの 文を つないだ ことば（かいわの あいての「反応 ＋ つぎの セリフ」）を、文ごとの エマ先生の 声で ならす。
+ * つないだ ままの 文は 前もって つくれない（くみあわせが おおい）ので、ぜんぶ ブラウザの 声 だった。
+ * どの 文にも mp3 が ある ときだけ 文ごとに。1つでも ない ときは いままでどおり（ぜんぶ ブラウザの 声。1つの 返事の なかで 声が かわらない）。
+ */
+export async function speakSentences(text: string, rate: number = loadSpeechRate()): Promise<void> {
+  const parts = speechSentences(text, "en");
+  if (parts.length <= 1 || !ttsManifestReady() || ttsUrlNow(speakTtsText(text, "en"))) return speak(text, rate);
+  const urls = parts.map((p) => ttsUrlNow(speakTtsText(p, "en")));
+  if (urls.some((u) => !u)) return speak(text, rate);
+  for (const u of urls) prefetchTts(u);
+  const g = speechGen;
+  for (const p of parts) {
+    if (g !== speechGen) return; // とちゅうで とめられた
+    await speak(p, rate);
+  }
 }
 
 /**
