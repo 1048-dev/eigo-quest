@@ -32,6 +32,12 @@ describe("改善ループ 17: 大きい 字", () => {
     expect(s).toMatch(/grid grid-cols-2 gap-3 \$\{q\.choices\.some\(\(c\) => c\.label\.length > 10\) \? "lt-col-grid" : ""\}/);
     expect(read("src/app/globals.css")).toMatch(/@media \(max-width: 18em\)[\s\S]*\.lt-col-grid \{ grid-template-columns: minmax\(0, 1fr\); \}/);
   });
+  it("うごく/フリーズ・おてほん/いってみる は lt-col・かいわの 立ち絵は lt-hide", () => {
+    expect(read("src/components/lesson/LessonGames.tsx")).toContain('<div className="lt-col mt-4 flex gap-3">');
+    expect(read("src/components/speech/SpeakCheck.tsx")).toContain('<div className="lt-col flex gap-2">');
+    expect(read("src/components/lesson/ConversationStep.tsx")).toContain("`lt-hide shrink-0 ${talking");
+    expect(read("src/app/globals.css")).toMatch(/@media \(max-width: 18em\)[\s\S]*\.lt-hide \{ display: none; \}/);
+  });
   it("コインの 数は ja-JP", () => {
     expect(read("src/components/common/CoinBadge.tsx")).toContain('toLocaleString("ja-JP")');
   });

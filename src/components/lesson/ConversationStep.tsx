@@ -256,7 +256,8 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
         <p className="text-sm font-bold text-[var(--ink-2)]" aria-label="はなした かいすう">🗣️ {childTurns}/{maxTurns}　⭐ {stars}</p>
       </div>
       <div className="mt-3 flex gap-3">
-        <div className={`shrink-0 ${talking ? "bob" : ""}`} aria-hidden><StandingFigure id={character} pose={done ? "cheer" : talking ? "wave" : "idle"} height={120} /></div>
+        {/* 改善ループ 17: 大きい 字では 絵（120px）の よこで ふきだしが 137px・10行に なった → 絵を かくして ふきだしに はばを（lt-hide） */}
+        <div className={`lt-hide shrink-0 ${talking ? "bob" : ""}`} aria-hidden><StandingFigure id={character} pose={done ? "cheer" : talking ? "wave" : "idle"} height={120} /></div>
         <ul className="flex max-h-80 flex-1 flex-col gap-2 overflow-y-auto" aria-live="polite">
           {bubbles.map((b, i) => (
             <li key={i} className={b.role === "ai" ? "self-start max-w-[90%]" : "self-end max-w-[90%]"}>

@@ -171,7 +171,8 @@ export function EmmaSays({ items, lessonNo, actions, onDone, initial }: { items:
       <p className="text-3xl font-black [overflow-wrap:anywhere]" lang="en">{it.text}</p>
       <p className="mt-1 text-[var(--ink-2)]">{it.ja}{actions[it.text] ? ` — ${actions[it.text]}` : ""}</p>
       <button type="button" className="btn mt-3 bg-[var(--surface)]" onClick={() => say(it)}>🔊 きく</button>
-      <div className="mt-4 flex gap-3">
+      {/* 改善ループ 17: 大きい 字では「🧊/フリー/ズ」の 3行に なった → たてに 2つ（lt-col） */}
+      <div className="lt-col mt-4 flex gap-3">
         <button type="button" className="btn btn-primary flex-1 whitespace-nowrap px-2" disabled={!!res} onClick={() => answer(true)} data-testid="tpr-move">🙆 うごく</button>
         <button type="button" className="btn flex-1 whitespace-nowrap bg-[var(--surface)] px-2" disabled={!!res} onClick={() => answer(false)} data-testid="tpr-freeze">🧊 フリーズ</button>
       </div>

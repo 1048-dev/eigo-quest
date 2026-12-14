@@ -72,6 +72,8 @@ input, textarea { color: inherit; }
   .btn { padding-left: 0.75rem; padding-right: 0.75rem; }
   /* ならんだ ボタンを たてに 1列（ボタンの 中の 文字が 切れない） */
   .lt-col { flex-direction: column; }
+  /* 改善ループ 17: かざりの 絵（ふきだしの よこの 立ち絵など）を かくして 文に はばを */
+  .lt-hide { display: none; }
   .lt-col-grid { grid-template-columns: minmax(0, 1fr); }
   .lt-col-grid > * { grid-column: auto; }
 }

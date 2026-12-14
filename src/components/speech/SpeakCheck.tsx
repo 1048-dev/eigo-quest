@@ -176,7 +176,8 @@ export function SpeakCheck({ target, model, onFinish, autoStart = false, muted =
   return (
     <div className="flex flex-col items-center gap-3 text-center" data-testid="speak-check" data-phase={s.phase} {...(process.env.E2E === "1" ? { "data-e2e-say": target } : {})}>
       {s.phase === "ready" && !autoStart && (
-        <div className="flex gap-2">
+        // 改善ループ 17: 大きい 字では「🔊/おて/ほん」の 3行に なった → たてに 2つ（lt-col）
+        <div className="lt-col flex gap-2">
           <button type="button" className={ghost} onClick={play}>🔊 おてほん</button>
           <button type="button" className="btn btn-primary" onClick={() => { if (takeHelpOnce()) setHelp(true); void listen(); }}>🎤 いってみる</button>
         </div>
