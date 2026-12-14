@@ -10,7 +10,7 @@ import type { PassageLine, PassageMode, PassageQuestion } from "@/lib/curriculum
 import { canPicture } from "@/lib/curriculum/emoji";
 import { focusExampleWord, focusLabel, phonicsWordClass } from "@/lib/curriculum/phonicsButtons";
 import type { AnswerLog } from "@/lib/services/progressService";
-import { playItemAudio, speak, stopSpeech } from "@/lib/speech/tts";
+import { playItemAudio, prefetchSpeech, speak, stopSpeech } from "@/lib/speech/tts";
 import { QuestionView, type AnswerEvent } from "@/components/test/QuestionView";
 import { SpeakCheck } from "@/components/speech/SpeakCheck";
 import { speakLog } from "@/lib/speech/speakCheck";
@@ -64,6 +64,8 @@ export function Flashcards({ items, onDone, initial, older = false }: { items: L
     const t = setTimeout(() => void playItemAudio(audioKeyOf(card.id), card.text), 250);
     return () => { clearTimeout(t); stopSpeech(); };
   }, [i, items]);
+  // 改善ループ 20: つぎの ことばの 音を さきに とる（3G でも カードが 出たら すぐ 声）
+  useEffect(() => prefetchSpeech(items.slice(i + 1, i + 4).map((x) => x.text)), [i, items]);
   if (!it) return <NextBtn onClick={() => onDone()} />;
   return (
     <div className="text-center">
@@ -97,6 +99,9 @@ export function TprDrill({ items, actions, onDone, initial, older = false }: { i
     const t = setTimeout(() => void playItemAudio(audioKeyOf(sayId), sayText), 250);
     return () => { clearTimeout(t); stopSpeech(); };
   }, [round, sayId, sayText]);
+  // 改善ループ 20: つぎの ことばの 音を さきに とる（3G でも カードが 出たら すぐ 声）
+  const ahead = order.slice(round + 1, round + 4).map((x) => x.text).join("\n");
+  useEffect(() => prefetchSpeech(ahead ? ahead.split("\n") : []), [ahead]);
   if (!it) return <div className="card p-6 text-center"><p className="text-5xl">🙌</p><p className="mt-2 font-black">{older ? "Nice moves! からだで おぼえたね" : "からだで おぼえたね！"}</p><NextBtn onClick={() => onDone()} /></div>;
   return (
     <div className="card p-6 text-center">
@@ -194,6 +199,8 @@ export function ListenPicks({ items, picks, onDone, initial }: { items: Learning
   const [res, setRes] = useState<{ ok: boolean } | null>(null);
   const p = picks[k];
   const say = (id: string, text: string) => void playItemAudio(audioKeyOf(id), text);
+  // 改善ループ 20: つぎの ことばの 音を さきに とる（3G でも カードが 出たら すぐ 声）
+  useEffect(() => prefetchSpeech([...(picks[k]?.options ?? []), ...(picks[k + 1]?.options ?? [])].map((o) => o.text)), [k, picks]);
   const choose = (id: string) => {
     if (!p || res) return;
     const ok = id === p.answer;
@@ -315,6 +322,8 @@ export function Pronunciation({ items, onDone, initial }: { items: LearningItemD
     const t = setTimeout(() => void playItemAudio(audioKeyOf(card.id), card.text), 250);
     return () => { clearTimeout(t); stopSpeech(); };
   }, [i, items]);
+  // 改善ループ 20: つぎの ことばの 音を さきに とる（3G でも カードが 出たら すぐ 声）
+  useEffect(() => prefetchSpeech(items.slice(i + 1, i + 4).map((x) => x.text)), [i, items]);
   if (!it) return <div className="card p-6 text-center"><p className="text-5xl">🎤✨</p><NextBtn onClick={() => onDone(logs)} /></div>;
   return (
     <div className="card p-6 text-center">

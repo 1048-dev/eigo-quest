@@ -14,7 +14,7 @@ import type { Question } from "@/lib/curriculum/questions";
 import { audioKeyOf } from "@/lib/curriculum/publicQuestion";
 import { canPicture } from "@/lib/curriculum/emoji";
 import { emmaSaysRounds, QUIZ_SHOW_TITLE, type QuizShow } from "@/lib/curriculum/variety";
-import { playItemAudio, stopSpeech } from "@/lib/speech/tts";
+import { playItemAudio, prefetchSpeech, stopSpeech } from "@/lib/speech/tts";
 import type { AnswerLog } from "@/lib/services/progressService";
 import { Portrait } from "@/components/characters/CharacterArt";
 import { MonsterFigure } from "@/components/characters/MonsterArt";
@@ -42,6 +42,8 @@ export function MysteryCards({ items, onDone, initial }: { items: LearningItemDe
     const t = setTimeout(() => say(card), 300);
     return () => { clearTimeout(t); stopSpeech(); };
   }, [i, items]);
+  // 改善ループ 20: つぎの ことばの 音を さきに とる（3G でも カードが 出たら すぐ 声）
+  useEffect(() => prefetchSpeech(items.slice(i + 1, i + 4).map((x) => x.text)), [i, items]);
   if (!it) return <NextBtn onClick={() => onDone()} />;
   const next = () => (i + 1 < items.length ? (setI(i + 1), setOpen(false)) : onDone());
   return (
@@ -142,6 +144,8 @@ export function EmmaSays({ items, lessonNo, actions, onDone, initial }: { items:
     const t = setTimeout(() => say(it), 500);
     return () => { clearTimeout(t); stopSpeech(); };
   }, [it, r]);
+  // 改善ループ 20: つぎの ことばの 音を さきに とる（3G でも カードが 出たら すぐ 声）
+  useEffect(() => prefetchSpeech(rounds.slice(r + 1, r + 4).flatMap((x) => items.filter((i) => i.id === x.id).map((i) => i.text))), [r, rounds, items]);
   if (!cur || !it) {
     return (
       <div className="card p-6 text-center">

@@ -218,7 +218,8 @@ export function playTtsUrl(url: string, rate = 1): TtsPlayback {
  */
 const prefetched = new Map<string, string>();
 const prefetching = new Set<string>();
-const KEEP_PREFETCHED = 6;
+// 改善ループ 20: ことばの 音も さきに とる（1 こ 10〜30 KB）ので 6 → 16
+const KEEP_PREFETCHED = 16;
 export function prefetchTts(url: string | null): void {
   if (!url || typeof fetch === "undefined" || prefetched.has(url) || prefetching.has(url)) return;
   const canBlob = typeof URL !== "undefined" && typeof URL.createObjectURL === "function";
