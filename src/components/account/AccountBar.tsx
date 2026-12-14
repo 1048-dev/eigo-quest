@@ -111,7 +111,8 @@ export function AccountBar() {
         </p>
         <Link href="/who" className="btn btn-coin !inline-flex min-h-10 shrink-0 items-center whitespace-nowrap !rounded-xl !px-3 !py-1 text-xs" aria-label={k("あそぶ人を かえる", "あそぶ ひとを かえる")}>かわる</Link>
         <button type="button" onClick={openParent} className="min-h-10 rounded-lg border border-[var(--gold)]/50 px-2 py-1 text-xs font-bold leading-tight text-[var(--on-dark-2)] [overflow-wrap:normal] hover:text-[var(--volt)]" aria-label={k("おうちの方のページ（暗証番号が必要）", "おうちの かたの ページ（あんしょうばんごうが ひつよう）")}>
-          {k("おうちの方", "おうちの かた")}
+          {/* 漢字の「おうちの方」は スペースが ない ので 2行に なれる ところ（wbr）を つける。ないと バーの 外に はみ出した（ループ 17） */}
+          {k("おうちの方", "おうちの かた") === "おうちの方" ? <>おうちの<wbr />方</> : "おうちの かた"}
         </button>
       </div>
       <AvatarSheet open={sheetOpen} current={current} nickname={child.nickname} busy={avatarBusy} error={avatarError} onPick={(a) => void pickAvatar(a)} onClose={() => setSheetOpen(false)} />
