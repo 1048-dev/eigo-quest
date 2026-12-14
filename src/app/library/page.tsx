@@ -36,8 +36,8 @@ function Lock({ lesson }: { lesson: number }) {
 function StoryRow({ s, open, best }: { s: StoryMeta; open: boolean; best?: number }) {
   const body = (
     <>
-      <span className="text-3xl" aria-hidden>{open ? s.emoji : "📕"}</span>
-      <span className="min-w-0 flex-1">
+      <span className="lt-hide text-3xl" aria-hidden>{open ? s.emoji : "📕"}</span>
+      <span className="lt-grow min-w-0 flex-1">
         <span lang="en" className="block text-base font-black leading-snug">{s.title}</span>
         <span className="block truncate text-xs text-[var(--ink-2)]">{s.titleJa}・やく{s.minutes}ぷん</span>
       </span>
@@ -49,8 +49,8 @@ function StoryRow({ s, open, best }: { s: StoryMeta; open: boolean; best?: numbe
     </>
   );
   return open
-    ? <Link href={`/library/story/${s.id}`} className="card flex items-center gap-3 p-3">{body}</Link>
-    : <div className="card flex items-center gap-3 p-3 opacity-60" aria-disabled>{body}</div>;
+    ? <Link href={`/library/story/${s.id}`} className="card lt-stack flex items-center gap-3 p-3">{body}</Link>
+    : <div className="card lt-stack flex items-center gap-3 p-3 opacity-60" aria-disabled>{body}</div>;
 }
 
 export default function LibraryPage() {
@@ -136,8 +136,8 @@ export default function LibraryPage() {
             const open = isUnlocked(c, reached);
             const body = (
               <>
-                <span className="text-3xl" aria-hidden>{open ? c.emoji : "🎼"}</span>
-                <span className="min-w-0 flex-1">
+                <span className="lt-hide text-3xl" aria-hidden>{open ? c.emoji : "🎼"}</span>
+                <span className="lt-grow min-w-0 flex-1">
                   <span lang="en" className="block text-base font-black leading-snug">{c.title}</span>
                   <span className="block truncate text-xs text-[var(--ink-2)]">{c.titleJa}・{c.focusJa}</span>
                 </span>
@@ -145,8 +145,8 @@ export default function LibraryPage() {
               </>
             );
             return open
-              ? <Link key={c.id} href={`/library/chant/${c.id}`} className="card flex items-center gap-3 p-3">{body}</Link>
-              : <div key={c.id} className="card flex items-center gap-3 p-3 opacity-60" aria-disabled>{body}</div>;
+              ? <Link key={c.id} href={`/library/chant/${c.id}`} className="card lt-stack flex items-center gap-3 p-3">{body}</Link>
+              : <div key={c.id} className="card lt-stack flex items-center gap-3 p-3 opacity-60" aria-disabled>{body}</div>;
           })}
         </section>
       )}

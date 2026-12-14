@@ -146,12 +146,12 @@ export function YearlyView({ state: stateAtStart, test, initial }: { state: Year
         {state.availability.available ? (
           <div className="card space-y-3 p-5">
             <div className="flex items-end gap-3">
-              <StandingFigure id={test.character} pose="wave" height={120} />
+              <span className="lt-hide shrink-0"><StandingFigure id={test.character} pose="wave" height={120} /></span>
               <p className="flex-1 rounded-2xl bg-[var(--surface)] p-3 text-sm font-bold">
                 {k("1年で どれだけ のびたか、たしかめよう！ むずかしい 問題が あっても だいじょうぶ。わかる ところを ぜんぶ やってみてね。", "1ねんで どれだけ のびたか、たしかめよう！ むずかしい もんだいが あっても だいじょうぶ。わかる ところを ぜんぶ やってみてね。")}
               </p>
             </div>
-            <ul className="grid grid-cols-2 gap-2 text-sm">
+            <ul className="lt-col-grid grid grid-cols-2 gap-2 text-sm">
               {ORDER.map((s) => (
                 <li key={s} className="rounded-xl bg-black/25 p-2">
                   <span className="block font-black">{SECTION[s].icon} {SECTION[s].ja}</span>

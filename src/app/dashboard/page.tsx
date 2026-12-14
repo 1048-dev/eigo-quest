@@ -102,7 +102,7 @@ export default function DashboardPage() {
         <section className="card rpg-rivets relative mt-12 p-4">
           <PeekCharacter id="haru" pose="point" place="top-right" />
           <h2 className="font-title text-lg text-[var(--gold-dark)]">わすれかけモンスター</h2>
-          <ul className="mt-2 grid grid-cols-2 gap-2 sm:grid-cols-3">
+          <ul className="lt-col-grid mt-2 grid grid-cols-2 gap-2 sm:grid-cols-3">
             {weakest.map((w, i) => (
               <li key={w.id} className="flex items-center gap-2 rounded-xl border-2 border-[var(--gold-dark)] bg-[var(--bg)] px-2 py-1">
                 <MonsterFigure id={WEAK_MONSTERS[i % WEAK_MONSTERS.length]} size={36} letter={(w.text ?? "?").slice(0, 1).toUpperCase()} />
