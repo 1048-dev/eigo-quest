@@ -80,6 +80,8 @@ export function FindPictures({ items, findIds, onDone, initial }: { items: Learn
     const t = setTimeout(() => say(target), 350);
     return () => { clearTimeout(t); stopSpeech(); };
   }, [target, cardsPhase]);
+  // 改善ループ 20: つぎに きく ことば・あとの カードの ことばを さきに とる
+  useEffect(() => prefetchSpeech([...order.slice(round + 1, round + 3), ...rest.slice(0, 2)].map((x) => x.text)), [round, order, rest]);
 
   if (cardsPhase) return <Flashcards items={rest} onDone={onDone} />;
   if (!target) {

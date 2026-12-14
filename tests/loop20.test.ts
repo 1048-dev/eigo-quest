@@ -37,8 +37,8 @@ describe("改善ループ 20: ことばの 音を さきに とる", () => {
 
   it("カード・TPR・はつおん・きいて えらぶ・なんの ことば・エマせんせいが いったら は つぎの ことばを さきに とる", () => {
     const steps = src("src/components/lesson/LessonSteps.tsx");
-    expect(steps.match(/prefetchSpeech\(/g)?.length).toBeGreaterThanOrEqual(4);
+    expect(steps.match(/prefetchSpeech\(/g)?.length).toBeGreaterThanOrEqual(5);
     const games = src("src/components/lesson/LessonGames.tsx");
-    expect(games.match(/prefetchSpeech\(/g)?.length).toBeGreaterThanOrEqual(2);
+    expect(games.match(/prefetchSpeech\(/g)?.length).toBeGreaterThanOrEqual(3);
   });
 });

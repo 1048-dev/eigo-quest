@@ -461,6 +461,8 @@ export function QuizRun({ questions, title, onDone, initial, onAnswer }: { quest
   const timer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
   const goOn = useRef<(() => void) | null>(null);
   useEffect(() => () => { clearTimeout(timer.current); goOn.current = null; }, []);
+  // 改善ループ 20: つぎの 2 問の 音を さきに とる（きく 問題は 出た しゅんかんに 声）
+  useEffect(() => prefetchSpeech(questions.slice(i + 1, i + 3).flatMap((x) => toPublic(x).audioText ?? [])), [i, questions]);
 
   const answer = (a: AnswerEvent) => {
     if (flash || answeredIndex.current === i) return;
