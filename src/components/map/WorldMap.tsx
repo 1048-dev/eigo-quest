@@ -43,11 +43,66 @@ function useNear(margin = "250px 0px"): [React.RefObject<HTMLDivElement | null>,
   useEffect(() => {
     if (near || !ref.current) return;
     if (typeof IntersectionObserver === "undefined") { setNear(true); return; }
-    const io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) setNear(true); }, { rootMargin: margin });
+    const io = new IntersectionObserver((es) => { if (!leavingMap && es.some((e) => e.isIntersecting)) setNear(true); }, { rootMargin: margin });
     io.observe(ref.current);
     return () => io.disconnect();
   }, [near, margin]);
   return [ref, near];
+}
+
+/**
+ * 改善ループ 21: マップから レッスンなどへ でる とき、まだ とどいて いない マップの 絵を とめる。
+ * 「しゅっぱつ！」まで スクロールすると マップの 上の 絵（約 15まい・700 KB）が よまれはじめ、Slow 3G では
+ * レッスンの スクリプトと 回線を とりあって「はじめる」まで 29秒 かかって いた（scripts/loop21-lessonload.ts）。
+ * もう 出て いる 絵は そのまま（見た目は かわらない）。とどいて いない 絵の href / src を はずすと ブラウザが よみこみを やめる。
+ */
+const mapArtLoaded = new WeakSet<Element>();
+let mapArtRoot: HTMLElement | null = null;
+/** でる とちゅう（リンクを おした あと）。スクロールで 絵が ちかづいても あたらしく よまない（useNear） */
+let leavingMap = false;
+export function stopPendingMapArt(root: ParentNode | null = mapArtRoot): number {
+  leavingMap = true;
+  if (!root) return 0;
+  let n = 0;
+  root.querySelectorAll("image, img").forEach((el) => {
+    if (mapArtLoaded.has(el)) return;
+    if (el.tagName.toLowerCase() === "img") {
+      if ((el as HTMLImageElement).complete || !el.getAttribute("src")) return;
+      el.removeAttribute("srcset");
+      el.removeAttribute("src");
+    } else {
+      if (!el.getAttribute("href")) return;
+      el.removeAttribute("href");
+    }
+    n++;
+  });
+  return n;
+}
+function useStopMapArtOnLeave(ref: React.RefObject<HTMLDivElement | null>) {
+  useEffect(() => {
+    const root = ref.current;
+    if (!root) return;
+    mapArtRoot = root;
+    leavingMap = false;
+    const onLoad = (e: Event) => { if (e.target instanceof Element) mapArtLoaded.add(e.target); };
+    // この ページの なかの リンク（しゅっぱつ・下の メニュー など）を おしたら。あたらしい タブ・修飾キーは のぞく
+    const onClick = (e: MouseEvent) => {
+      if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      const a = e.target instanceof Element ? e.target.closest("a[href]") : null;
+      const href = a?.getAttribute("href") ?? "";
+      if (!href.startsWith("/") || href.startsWith("//") || a?.getAttribute("target")) return;
+      // 下の メニューの「マップ」など、いまの ページへの リンクでは でない
+      if (href.split(/[?#]/)[0] === window.location.pathname) return;
+      stopPendingMapArt(root);
+    };
+    root.addEventListener("load", onLoad, true);
+    document.addEventListener("click", onClick, true);
+    return () => {
+      root.removeEventListener("load", onLoad, true);
+      document.removeEventListener("click", onClick, true);
+      if (mapArtRoot === root) mapArtRoot = null;
+    };
+  }, [ref]);
 }
 
 const WORLD_THEMES: Record<number, { top: string; bottom: string; fog: string; monsters: string[]; glyphs: string[][] }> = {
@@ -250,6 +305,7 @@ export function WorldMap({ nodes, autoScroll = true }: { nodes: StageNode[]; aut
   const shown = useMemo(() => allNodes.filter((n) => n.world >= range.from && n.world <= range.to), [allNodes, range.from, range.to]);
   const more = "block w-full bg-black/60 py-2 text-sm font-black text-[var(--volt)]";
   const [nearRef, near] = useNear();
+  useStopMapArtOnLeave(nearRef);
   return (
     <MapArtNear.Provider value={near}>
     <div ref={nearRef}>
@@ -294,6 +350,7 @@ function MapSvg({ nodes: safeNodes, current, scrollKey, autoScroll }: { nodes: S
   const open = (n: StageNode) => {
     const why = stageTapNote(n);
     if (why) return setNote({ text: why });
+    stopPendingMapArt();
     if (n.type === "LESSON") return router.push(`/lesson/${n.lessonNo}`);
     if (n.assessmentId) router.push(`/test/${encodeURIComponent(n.assessmentId)}`);
   };

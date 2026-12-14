@@ -137,8 +137,8 @@ export default function MapPage() {
           <p className="mt-1 font-bold">{totalLessons}この レッスンと さいごの ボスまで やりとげたよ。ほんとうに すごい！</p>
           <p className="mt-1 text-sm text-[var(--ink-2)]">これからは アリーナと としょかんで、えいごを わすれない ように しよう。</p>
           <div className="lt-col mt-3 flex gap-3">
-            <Link href="/arena" className="btn btn-coin flex-1 px-2">⚔️ アリーナ</Link>
-            <Link href="/library" className="btn btn-primary flex-1 px-2">📚 としょかん</Link>
+            <Link prefetch={false} href="/arena" className="btn btn-coin flex-1 px-2">⚔️ アリーナ</Link>
+            <Link prefetch={false} href="/library" className="btn btn-primary flex-1 px-2">📚 としょかん</Link>
           </div>
         </section>
       )}
@@ -163,7 +163,7 @@ export default function MapPage() {
       )}
 
       {latestCleared > 0 && (
-        <Link href={`/recap/${latestCleared}`} className="lt-stack card rpg-rivets flex items-center justify-between gap-3 p-3">
+        <Link prefetch={false} href={`/recap/${latestCleared}`} className="lt-stack card rpg-rivets flex items-center justify-between gap-3 p-3">
           <span className="lt-grow flex items-center gap-3">
             <Portrait id="birimo" size={44} />
             <span>
@@ -175,7 +175,7 @@ export default function MapPage() {
         </Link>
       )}
 
-      <Link href="/library" className="lt-stack card rpg-rivets flex items-center justify-between gap-3 p-3">
+      <Link prefetch={false} href="/library" className="lt-stack card rpg-rivets flex items-center justify-between gap-3 p-3">
         <span className="lt-grow flex items-center gap-3">
           <Portrait id="kiko" size={44} />
           <span>
@@ -186,7 +186,7 @@ export default function MapPage() {
         <span className="btn btn-primary shrink-0 px-3 py-2 text-sm">▶</span>
       </Link>
 
-      <Link href="/stickers" className="lt-stack card rpg-rivets flex items-center justify-between gap-3 p-3" data-testid="stickers-link">
+      <Link prefetch={false} href="/stickers" className="lt-stack card rpg-rivets flex items-center justify-between gap-3 p-3" data-testid="stickers-link">
         <span className="lt-grow flex items-center gap-3">
           <span className="grid h-11 w-11 place-items-center text-3xl" aria-hidden>📒</span>
           <span>
@@ -197,7 +197,7 @@ export default function MapPage() {
         <span className="btn btn-primary shrink-0 px-3 py-2 text-sm">▶</span>
       </Link>
 
-      <Link href="/yearly" className="lt-stack card flex items-center justify-between gap-3 p-3">
+      <Link prefetch={false} href="/yearly" className="lt-stack card flex items-center justify-between gap-3 p-3">
         <span className="lt-grow flex items-center gap-3">
           <span className="text-3xl" aria-hidden>🏆</span>
           <span>

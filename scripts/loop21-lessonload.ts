@@ -21,6 +21,10 @@ const NETS: Record<string, { latency: number; downloadThroughput: number; upload
 const nets = (argOf("net") ?? "slow3g,fast3g").split(",").filter((n) => NETS[n]);
 const LESSON = Number(argOf("lesson", "1"));
 const FROM = argOf("from", "map");
+const MAPWAIT = Number(argOf("mapwait", "3"));
+const ALL = process.argv.includes("--all");
+/** 「しゅっぱつ！」まで スクロールしてから おすまでの 秒（子どもは スクロールして すこし 見てから おす） */
+const SCROLLWAIT = Number(argOf("scrollwait", "0"));
 const day = (off: number) => new Date(Date.now() + off * 86_400_000).toLocaleDateString("sv-SE", { timeZone: "Asia/Tokyo" });
 
 async function main() {
@@ -42,7 +46,7 @@ async function main() {
       const page = await ctx.newPage();
       const cdp = await ctx.newCDPSession(page);
       await cdp.send("Network.enable");
-      const reqs = new Map<string, { url: string; type: string; start: number; end?: number; bytes: number }>();
+      const reqs = new Map<string, { url: string; type: string; start: number; end?: number; bytes: number; canceled?: boolean }>();
       let lastTs = 0;
       cdp.on("Network.requestWillBeSent", (e: { requestId: string; request: { url: string }; timestamp: number; type?: string }) => {
         lastTs = Math.max(lastTs, e.timestamp);
@@ -53,6 +57,10 @@ async function main() {
         const r = reqs.get(e.requestId);
         if (r) { r.end = e.timestamp; r.bytes = e.encodedDataLength; }
       });
+      cdp.on("Network.loadingFailed", (e: { requestId: string; timestamp: number; canceled?: boolean }) => {
+        const r = reqs.get(e.requestId);
+        if (r) { r.end = e.timestamp; r.canceled = !!e.canceled; }
+      });
       try {
         await page.goto(`${server.base}/welcome`, { waitUntil: "domcontentloaded" });
         const post = (u: string, b: unknown) => page.evaluate(async ([a, x]) => (await fetch(a as string, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(x) })).status, [u, b] as const);
@@ -60,15 +68,20 @@ async function main() {
         await post(`/api/children/${child.id}/select`, {});
         await cdp.send("Network.emulateNetworkConditions", { offline: false, ...NETS[net] });
         const tMap = Date.now();
+        const mapAt = lastTs;
         let mapSec = 0;
         if (FROM === "map") {
           await page.goto(`${server.base}/map`, { waitUntil: "domcontentloaded", timeout: 180_000 });
           await page.getByText(/きょうの クエスト/).first().waitFor({ timeout: 180_000 }).catch(() => undefined);
           mapSec = (Date.now() - tMap) / 1000;
-          await page.waitForTimeout(3000);
+          await page.waitForTimeout(MAPWAIT * 1000);
         }
         await page.evaluate("fetch('/api/health').catch(() => 0)");
         await page.waitForTimeout(300);
+        if (FROM === "map" && SCROLLWAIT > 0) {
+          await page.locator(`a[href="/lesson/${LESSON}"]`).first().scrollIntoViewIfNeeded().catch(() => undefined);
+          await page.waitForTimeout(SCROLLWAIT * 1000);
+        }
         const clickAt = lastTs;
         const tLesson = Date.now();
         const viaLink = FROM === "map" && (await page.locator(`a[href="/lesson/${LESSON}"]`).first().click({ timeout: 30_000 }).then(() => true, () => false));
@@ -77,13 +90,14 @@ async function main() {
         await page.getByTestId("teacher-start").waitFor({ timeout: 240_000 });
         const lessonSec = (Date.now() - tLesson) / 1000;
         const doneAt = clickAt + lessonSec;
-        const rows = [...reqs.values()].filter((r) => r.start >= clickAt - 0.05 && r.start <= doneAt);
+        const rows = [...reqs.values()].filter((r) => r.start >= (ALL ? mapAt : clickAt - 0.05) && r.start <= doneAt);
         const kb = rows.reduce((s, r) => s + r.bytes, 0) / 1024;
-        const line = `✔ ${net}（${viaLink ? "マップの リンク" : "URL"}・L${LESSON}）: マップ ${mapSec.toFixed(1)}秒・「よみこみちゅう」${tTitle.toFixed(1)}秒・はじめる ${lessonSec.toFixed(1)}秒・その あいだの よみこみ ${rows.length} こ ${Math.round(kb)} KB`;
+        const canceled = rows.filter((r) => r.canceled).length;
+        const line = `✔ ${net}（${viaLink ? "マップの リンク" : "URL"}・L${LESSON}）: マップ ${mapSec.toFixed(1)}秒・「よみこみちゅう」${tTitle.toFixed(1)}秒・はじめる ${lessonSec.toFixed(1)}秒・その あいだの よみこみ ${rows.length} こ ${Math.round(kb)} KB・とちゅうで やめた ${canceled} こ`;
         console.log(line);
         const short = (u: string) => u.replace(server.base, "").replace(/\?.*$/, "").slice(0, 90);
         for (const r of rows.sort((a, b) => a.start - b.start)) {
-          console.log(`   ${(r.start - clickAt).toFixed(1).padStart(6)} → ${r.end ? (r.end - clickAt).toFixed(1).padStart(6) : "     …"}  ${String(Math.round(r.bytes / 1024)).padStart(5)} KB  ${r.type.padEnd(10)} ${short(r.url)}`);
+          console.log(`   ${(r.start - clickAt).toFixed(1).padStart(6)} → ${r.end ? (r.end - clickAt).toFixed(1).padStart(6) : "     …"}  ${String(Math.round(r.bytes / 1024)).padStart(5)} KB  ${r.type.padEnd(10)} ${short(r.url)}${r.canceled ? "  （やめた）" : ""}`);
         }
         await page.screenshot({ path: `.tmp/loop21/lessonload-${net}.png` }).catch(() => undefined);
       } catch (e) {
