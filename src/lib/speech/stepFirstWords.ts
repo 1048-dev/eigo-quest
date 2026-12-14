@@ -36,7 +36,8 @@ export function stepFirstWords(step: LessonStep | undefined, byIds: (ids: string
       out = texts(byIds(step.itemIds));
       break;
     case "quiz":
-      out = step.questions.flatMap((q) => toPublic(q).audioText ?? []);
+      // 1問め・2問めだけ（LessonPlayer は 画面が かわる たびに よぶ）
+      out = step.questions.slice(0, 2).flatMap((q) => toPublic(q).audioText ?? []);
       break;
     case "school_expressions":
       // 1・2年の「おとで えらぼう」: 1問めの 🔊 1・2・3（ListenPicks）。書く れんしゅうは 音から はじまらない
@@ -47,7 +48,7 @@ export function stepFirstWords(step: LessonStep | undefined, byIds: (ids: string
       out = step.words.slice(0, 2).map((w, i) => step.spoken?.[i] || w);
       break;
     case "speed_listening":
-      out = (step.rounds[0]?.questions ?? []).flatMap((q) => toPublic(q).audioText ?? []);
+      out = (step.rounds[0]?.questions ?? []).slice(0, 2).flatMap((q) => toPublic(q).audioText ?? []);
       break;
     default:
       out = [];

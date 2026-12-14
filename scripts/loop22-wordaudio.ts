@@ -112,8 +112,8 @@ async function main() {
           robot += sp.length;
           rows.push(`${i + 1}まいめ ${snd ? `${Math.round(snd.t - c.t)} ms` : "mp3 なし"}${sp.length ? `（機械の 声「${sp[0].text}」）` : ""}`);
         }
-        const firstMs = (() => { const c = cards[0]; const snd = c && plays.find((p) => p.t >= c.t); return snd ? snd.t - c.t : NaN; })();
-        const ok = robot === 0 && Number.isFinite(firstMs);
+        // どの カードも 出て いる あいだに mp3 が 鳴り、機械の 声が ない こと
+        const ok = robot === 0 && rows.length === n && rows.every((r) => / ms/.test(r));
         if (!ok) bad++;
         const line = `${ok ? "✔" : "✖"} ${net}: L${LESSON} カードが 出て から 音まで（250ms の 間を ふくむ）: ${rows.join(" / ")}`;
         console.log(line);
