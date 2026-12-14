@@ -97,7 +97,9 @@ function watch(page: Page, name: string, opts: { allowAccount503?: boolean } = {
     if (s === 503 && opts.allowAccount503 && ACCOUNT_API.test(url)) return;
     if (s >= 500) fail(name, "http", `${s} ${r.request().method()} ${url}`);
     // API の 4xx は ゲーム上の おしらせ（ロック中など）。ファイルの 404 は こわれた リンク
-    else if (s === 404 && !url.includes("/api/") && !/favicon\.ico/.test(url)) fail(name, "http", `404 ${url}`);
+    // 改善ループ 19: エマ先生の 声は 目じるし（index.txt）が まだ の とき その 文の mp3 を ためす（ない 文は 404 → ブラウザの 声）。
+    // まだ 声の ない レッスン（L1099〜）の /tts/audio/*.mp3 の 404 は こわれた リンク では ない
+    else if (s === 404 && !url.includes("/api/") && !/favicon\.ico/.test(url) && !/\/tts\/audio\/[0-9a-z]+\.mp3$/.test(url)) fail(name, "http", `404 ${url}`);
   });
   page.on("requestfailed", (r) => {
     const err = r.failure()?.errorText ?? "";
