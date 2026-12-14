@@ -25,6 +25,10 @@ describe("改善ループ 22: つぎの ステップの さいしょの こと�
     expect(stepFirstWords({ kind: "pronunciation", minutes: 3, itemIds: ["e"] } as LessonStep, byIds, 1)).toEqual(["egg"]);
     expect(stepFirstWords({ kind: "conversation", minutes: 3, character: "haru", maxTurns: 3 } as LessonStep, byIds, 1)).toEqual([]);
     expect(stepFirstWords(undefined, byIds, 1)).toEqual([]);
+    const listen = [{ itemId: "a", answer: "x2", options: [{ id: "x1", text: "Good morning." }, { id: "x2", text: "Hello." }, { id: "x3", text: "Goodbye." }] }];
+    expect(stepFirstWords({ kind: "school_expressions", minutes: 3, itemIds: [], testPoints: [], mode: "listen", listen } as unknown as LessonStep, byIds, 1)).toEqual(["Good morning.", "Hello.", "Goodbye."]);
+    expect(stepFirstWords({ kind: "school_expressions", minutes: 3, itemIds: ["a"], testPoints: [], mode: "word" } as LessonStep, byIds, 1)).toEqual([]);
+    expect(stepFirstWords({ kind: "phonics", minutes: 3, focus: ["a"], words: ["cat", "1600", "hat"], tipJa: "", spoken: ["", "sixteen hundred"] } as LessonStep, byIds, 1)).toEqual(["cat", "sixteen hundred"]);
   });
 
   it("さきに とった つぎの ステップの 音は、先生の セグメントを 16 こ いじょう とっても おしだされない", async () => {

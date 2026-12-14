@@ -38,6 +38,14 @@ export function stepFirstWords(step: LessonStep | undefined, byIds: (ids: string
     case "quiz":
       out = step.questions.flatMap((q) => toPublic(q).audioText ?? []);
       break;
+    case "school_expressions":
+      // 1・2年の「おとで えらぼう」: 1問めの 🔊 1・2・3（ListenPicks）。書く れんしゅうは 音から はじまらない
+      out = step.mode === "listen" ? (step.listen?.[0]?.options ?? []).map((o) => o.text) : [];
+      break;
+    case "phonics":
+      // タップで きく ことば（ブレンディング）の はじめの 2つ
+      out = step.words.slice(0, 2).map((w, i) => step.spoken?.[i] || w);
+      break;
     case "speed_listening":
       out = (step.rounds[0]?.questions ?? []).flatMap((q) => toPublic(q).audioText ?? []);
       break;
