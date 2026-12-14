@@ -31,7 +31,12 @@ import { KANA_MAX_LESSON, teacherNameKana } from "@/lib/kana";
 import { EmmaSays, FindPictures, hintKeyFor, MysteryCards, QuizShowRun, StepHint } from "@/components/lesson/LessonGames";
 import { useKeepAwake } from "@/lib/device/away";
 import { VARIETY_LAST_LESSON } from "@/lib/curriculum/variety";
+import { prefetchSpeech } from "@/lib/speech/tts";
+import { stepFirstWords } from "@/lib/speech/stepFirstWords";
 import { loadStickers, toSticker, type Sticker } from "@/lib/game/stickers";
+
+/** 改善ループ 22: つぎの ステップの ことばを とりはじめるまで */
+const AHEAD_WORDS_DELAY_MS = 5000;
 
 export const STEP_LABEL: Record<LessonStep["kind"], string> = {
   teacher_video: "せんせい", flashcards: "カード", tpr: "うごこう", phonics: "フォニックス",
@@ -103,6 +108,15 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
       method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ step, kind: stepKind }), keepalive: true,
     }).catch(() => {});
   }, [lesson.lessonNo, step, stepKind, offline, result]);
+  // 改善ループ 22: つぎの ステップの さいしょの ことば（1まいめの カード・めいれい など）の 音を、いまの ステップの あいだに とる。
+  // いままでは ステップが 出てから とりに いき、3G で 先生の じゅぎょうの あとの 1まいめの カードが だまって いた。
+  // すぐ とると いまの ステップの さいしょの 音（先生の 1つめの セグメント）と 回線を とりあう ので 5秒 まつ
+  const aheadWords = resume || result ? "" : stepFirstWords(steps[step + 1], byIds, lesson.lessonNo).join("\n");
+  useEffect(() => {
+    if (!aheadWords) return;
+    const t = setTimeout(() => prefetchSpeech(aheadWords.split("\n"), { keep: true }), AHEAD_WORDS_DELAY_MS);
+    return () => clearTimeout(t);
+  }, [aheadWords]);
   // 改善ループ 2: つぎの ステップ・クリアの 画面は いちばん 上から（下の ボタンを おした ときの 場所の ままだと、はじめの ところが 見えない）
   const screenKey = result ? "result" : `${step}${quizAgain ? `-${quizAgain.round}-${quizAgain.ask}` : ""}`;
   const lastScreen = useRef(screenKey);

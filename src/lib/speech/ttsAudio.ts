@@ -220,25 +220,47 @@ const prefetched = new Map<string, string>();
 const prefetching = new Set<string>();
 // 改善ループ 20: ことばの 音も さきに とる（1 こ 10〜30 KB）ので 6 → 16
 const KEEP_PREFETCHED = 16;
-export function prefetchTts(url: string | null): void {
-  if (!url || typeof fetch === "undefined" || prefetched.has(url) || prefetching.has(url)) return;
+/**
+ * 改善ループ 22: つぎの ステップの さいしょの ことば（先生の じゅぎょうの あいだに とる）は、先生の セグメント（30 こ ぐらい）に
+ * おしだされない ように べつに もつ（さいきんの 8 こ）。いままでは ステップの 1つめの カード・めいれいは 出てから とりに いき、
+ * 3G で だまって いた（scripts/loop22-wordaudio.ts）。
+ */
+const pinned = new Map<string, string>();
+const KEEP_PINNED = 8;
+/** とりに いって いる とちゅうで「おしだされない ほうへ」と たのまれた もの */
+const wantPin = new Set<string>();
+const dropOld = (m: Map<string, string>, keep: number) => {
+  for (const [k, v] of m) {
+    if (m.size <= keep) break;
+    m.delete(k);
+    // ならして いる 途中かも しれない ので すこし あとで すてる
+    setTimeout(() => URL.revokeObjectURL(v.replace(/#.*$/, "")), 120_000);
+  }
+};
+export function prefetchTts(url: string | null, opts: { keep?: boolean } = {}): void {
+  if (!url || typeof fetch === "undefined") return;
+  if (opts.keep && prefetched.has(url)) {
+    // もう とって ある → おしだされない ほうへ うつす
+    pinned.set(url, prefetched.get(url)!);
+    prefetched.delete(url);
+    dropOld(pinned, KEEP_PINNED);
+    return;
+  }
+  if (opts.keep && prefetching.has(url)) wantPin.add(url);
+  if (pinned.has(url) || prefetched.has(url) || prefetching.has(url)) return;
   const canBlob = typeof URL !== "undefined" && typeof URL.createObjectURL === "function";
   prefetching.add(url);
   void fetch(url, { credentials: "same-origin" })
     .then(async (r) => {
       if (!canBlob || !r.ok || !/audio|mpeg/.test(r.headers.get("content-type") ?? "")) return;
       // #<もとの パス>: blob: の URL を よむ ときは # の あとを 見ない。どの 文か（.mp3）が src で わかる ように のこす（確認の 道具も つかう）
-      prefetched.set(url, `${URL.createObjectURL(await r.blob())}#${url}`);
-      for (const [k, v] of prefetched) {
-        if (prefetched.size <= KEEP_PREFETCHED) break;
-        prefetched.delete(k);
-        // ならして いる 途中かも しれない ので すこし あとで すてる
-        setTimeout(() => URL.revokeObjectURL(v.replace(/#.*$/, "")), 120_000);
-      }
+      const src = `${URL.createObjectURL(await r.blob())}#${url}`;
+      if (opts.keep || wantPin.has(url)) { pinned.set(url, src); dropOld(pinned, KEEP_PINNED); }
+      else { prefetched.set(url, src); dropOld(prefetched, KEEP_PREFETCHED); }
     })
     .catch(() => undefined)
-    .finally(() => prefetching.delete(url));
+    .finally(() => { prefetching.delete(url); wantPin.delete(url); });
 }
 
 /** さきに とって ある なら その blob: の URL（なければ そのまま） */
-export const prefetchedSrc = (url: string): string => prefetched.get(url) ?? url;
+export const prefetchedSrc = (url: string): string => pinned.get(url) ?? prefetched.get(url) ?? url;

@@ -130,7 +130,16 @@ export async function startCheckDb(): Promise<CheckDb> {
     assertSafeDbUrl(process.env.CHECK_DB_URL);
     return { url: process.env.CHECK_DB_URL, kind: "external", stop: async () => {} };
   }
-  if (process.env.CHECK_DB !== "embedded" && (await dockerUsable())) return startDocker();
+  if (process.env.CHECK_DB !== "embedded" && (await dockerUsable())) {
+    // 改善ループ 22: Docker は うごくが postgres の イメージが こわれて いる（ループ 18 から。`docker pull` は 夜の 実行では 許可が いる）
+    // と docker run が 失敗して QA が はじまらなかった → embedded-postgres に うつる
+    try {
+      return await startDocker();
+    } catch (e) {
+      console.log(`  Docker の postgres が うごかない（${String(e instanceof Error ? e.message : e).split("\n")[0].slice(0, 120)}）→ embedded-postgres を つかう`);
+      return startEmbedded();
+    }
+  }
   console.log("  Docker が つかえないので embedded-postgres を つかう");
   return startEmbedded();
 }

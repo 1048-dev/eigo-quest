@@ -42,10 +42,10 @@ export function speak(text: string, rate: number = loadSpeechRate(), lang: "en-U
  * いままでは 🔊 や カードが 出てから mp3 を とりに いき、3G では 1 こ 0.7〜3秒 だまって いた。
  * 目じるし（/tts/index.txt）が ある 文だけ とる（ない 文を とると 404 に なる）。目じるしが まだ なら とどいてから。
  */
-export function prefetchSpeech(texts: readonly string[]): void {
+export function prefetchSpeech(texts: readonly string[], opts: { keep?: boolean } = {}): void {
   if (typeof window === "undefined" || texts.length === 0) return;
   const run = () => {
-    for (const t of texts.slice(0, PREFETCH_SPEECH_MAX)) prefetchTts(ttsUrlNow(speakTtsText(t, "en")));
+    for (const t of texts.slice(0, PREFETCH_SPEECH_MAX)) prefetchTts(ttsUrlNow(speakTtsText(t, "en")), opts);
   };
   if (ttsManifestReady()) run();
   else void loadTtsManifest().then(run);
