@@ -1215,3 +1215,7 @@
 ### つぎ
 - `docs/final/BACKLOG.md` の ループ 20「つぎの ループの 候補」（ことばの 先よみの 3G の 秒数・/lesson の Slow 3G 33秒・public/tts の アップロードを 小さく）。
 - おわりに: next start の サーバー・確認用 DB は ぜんぶ とまって いる（3000・3460・3470・3700・3720・3721・3724・5544 は あいて いる）。5432 の ほかの プロジェクトの DB には さわって いない。
+
+## 2026-12-15 改善ループ 21（とちゅうの きろく）
+- QA 76/76（`QA-loop21.md`）・全画面 OK・`tts:generate` 0 こ。マップ → レッスンの よわい 電波の なおし（絵を とめる・さきよみ を へらす）。
+- いま check:all（フル・embedded-postgres・`.tmp/loop21/checkall.log`）。この あと デプロイ。きれたら つぎの ループで check:all の けっかを 見て `npx vercel whoami` → `npx vercel deploy --prod --archive=tgz --yes`。
