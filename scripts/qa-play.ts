@@ -330,6 +330,14 @@ async function main() {
   let crashStreak = 0;
   const CRASH = /Target page, context or browser has been closed|browser has disconnected|Browser closed/;
   const crashed = (r: Row, b: Browser) => !r.ok && (!b.isConnected() || r.problems.some((p) => CRASH.test(p)));
+  const DB_DOWN = /P1001|Can't reach database server|Invalid `db\.\w+\.\w+\(\)` invocation/;
+  const dbDown = (r: Row) => !r.ok && r.problems.some((p) => DB_DOWN.test(p));
+  const waitDb = async (client: PrismaClient): Promise<boolean> => {
+    for (let i = 0; i < 18; i++) {
+      try { await client.$queryRaw`SELECT 1`; return true; } catch { await new Promise((res) => setTimeout(res, 10_000)); }
+    }
+    return false;
+  };
   /** ふつうの chromium（scripts/lib/browserLaunch.ts。headless-shell は そとから とめられる）。立ちあがらなければ すこし まって やりなおす */
   const launch = async (): Promise<Browser> => {
     for (let i = 0; ; i++) {
@@ -370,6 +378,14 @@ async function main() {
             browser = await launch();
             used = 1;
             r = await job.run(browser);
+          }
+          // 改善ループ 19: 確認用 DB（5544）が とまった（P1001・ロボットの `db.…` が つながらない）→ アプリでは なく この PC の 問題。
+          // ループ 19 の さいしょの QA は メモリ 13 MB の とき DB が とまり、つづく 20 こが「とちゅうで 止まった」に なった。
+          // DB が もどるまで まって（さいだい 3分）1 回だけ やりなおす。それでも だめなら「確認用 DB」と 書いて のこす。
+          if (dbDown(r)) {
+            console.log(`↻ ${job.target}: 確認用 DB に つながらない → もどるまで まって やりなおす`);
+            if (await waitDb(db)) r = await job.run(browser);
+            if (dbDown(r)) r.problems.unshift("（確認用 DB が とまった ため。アプリの 失敗 とは かぎらない）");
           }
           if (crashed(r, browser)) {
             // それでも おちる: きろくに のこさない（--resume で やりなおす）。つづけて 10 こ おちたら PC が あぶないので とめる
