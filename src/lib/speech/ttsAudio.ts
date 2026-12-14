@@ -11,23 +11,28 @@ import { ttsHash } from "./ttsKey";
 let hashes: Set<string> | null = null;
 let loading: Promise<Set<string>> | null = null;
 let failedAt = 0;
+/** 改善ループ 19: 目じるしを よむ 待ち（よわい 電波でも おわる まで）・しっぱいの あと もういちど よむ まで */
+export const LOAD_TIMEOUT_MS = 90_000;
+export const RETRY_AFTER_MS = 20_000;
 
 const hasWindow = () => typeof window !== "undefined" && typeof Audio !== "undefined";
 
-/** manifest を よむ（1 回だけ。しっぱい したら 2 分 たつまで よまない） */
+/** manifest を よむ（1 回だけ。しっぱい したら RETRY_AFTER_MS たつまで よまない） */
 export function loadTtsManifest(): Promise<Set<string>> {
   if (hashes) return Promise.resolve(hashes);
   if (!hasWindow() || typeof fetch === "undefined") return Promise.resolve(new Set());
   if (loading) return loading;
-  if (failedAt && Date.now() - failedAt < 120_000) return Promise.resolve(new Set());
+  if (failedAt && Date.now() - failedAt < RETRY_AFTER_MS) return Promise.resolve(new Set());
   loading = (async () => {
     try {
       // 改善ループ 13: ちいさい 目じるし（index.txt）を さきに。ない とき（古い デプロイ）は manifest.json。
-      // 待ちは 6 → 15 秒（よわい 電波でも とれる ように。その あいだの 文は ブラウザの 声）
+      // 改善ループ 19: 待ちは 15 → 90 秒。よわい 電波（3G）の マップでは 絵と いっしょに よむので 15秒で おわらず、とちゅうで
+      // すてて「2分 よまない」に なり、さいしょの レッスンが ぜんぶ ブラウザの 声だった（loop19-slownet）。
+      // よぶ ほうは それぞれ 自分の 待ち時間で あきらめる（ttsUrlFor の waitMs）ので、ここを ながく しても 子どもは またない。
       const ctrl = new AbortController();
-      const t = setTimeout(() => ctrl.abort(), 15_000);
+      const t = setTimeout(() => ctrl.abort(), LOAD_TIMEOUT_MS);
       try {
-        const ri = await fetch(TTS_INDEX_URL, { signal: ctrl.signal, credentials: "same-origin" });
+        const ri = await fetch(TTS_INDEX_URL, { signal: ctrl.signal, credentials: "same-origin", priority: "high" } as RequestInit);
         if (ri.ok) {
           const ids = parseTtsIndex(await ri.text());
           if (ids.size > 0) { hashes = ids; return hashes; }
@@ -65,7 +70,15 @@ export async function ttsUrlFor(text: string, waitMs = 1500): Promise<string | n
   if (!hashes) {
     await Promise.race([loadTtsManifest(), new Promise((r) => setTimeout(r, waitMs))]);
   }
-  return ttsUrlNow(text);
+  // 改善ループ 19: まだ 目じるしが ない（よわい 電波で よみかけ・よめなかった）→ その 文の mp3 を ためしに ならす。
+  // L1〜L1098 は ぜんぶ ある。ない 文・オフラインは <audio> の エラーで すぐ ブラウザの 声に もどる（よぶ ほうが もどす）
+  return hashes ? ttsUrlNow(text) : ttsGuessUrl(text);
+}
+
+/** 改善ループ 19: 目じるしを 見ずに その 文の mp3 の URL（ある か どうかは わからない） */
+export function ttsGuessUrl(text: string): string | null {
+  const h = ttsHash(text);
+  return h ? ttsAudioUrl(h) : null;
 }
 
 // ---------------------------------------------------------------------------
@@ -173,7 +186,7 @@ export function playTtsUrl(url: string, rate = 1): TtsPlayback {
   };
   current = me;
   a.muted = false;
-  a.src = url;
+  a.src = prefetchedSrc(url);
   a.playbackRate = rate;
   a.defaultPlaybackRate = rate;
   (a as HTMLAudioElement & { preservesPitch?: boolean }).preservesPitch = true;
@@ -198,8 +211,33 @@ export function playTtsUrl(url: string, rate = 1): TtsPlayback {
   };
 }
 
-/** つぎに つかう 音声を さきに とって おく（HTTP の キャッシュに のせる） */
+/**
+ * つぎに つかう 音声を さきに とって おく。
+ * 改善ループ 19: HTTP の キャッシュに のせる だけ では <audio> が もういちど ダウンロードして いた（3G で セグメントごとに 1〜3秒
+ * だまる・loop19-slownet）→ とった mp3 を blob: の URL に して もって おき、playTtsUrl は それを ならす（さいきんの 6 こ）。
+ */
+const prefetched = new Map<string, string>();
+const prefetching = new Set<string>();
+const KEEP_PREFETCHED = 6;
 export function prefetchTts(url: string | null): void {
-  if (!url || typeof fetch === "undefined") return;
-  void fetch(url, { credentials: "same-origin" }).catch(() => undefined);
+  if (!url || typeof fetch === "undefined" || prefetched.has(url) || prefetching.has(url)) return;
+  const canBlob = typeof URL !== "undefined" && typeof URL.createObjectURL === "function";
+  prefetching.add(url);
+  void fetch(url, { credentials: "same-origin" })
+    .then(async (r) => {
+      if (!canBlob || !r.ok || !/audio|mpeg/.test(r.headers.get("content-type") ?? "")) return;
+      // #<もとの パス>: blob: の URL を よむ ときは # の あとを 見ない。どの 文か（.mp3）が src で わかる ように のこす（確認の 道具も つかう）
+      prefetched.set(url, `${URL.createObjectURL(await r.blob())}#${url}`);
+      for (const [k, v] of prefetched) {
+        if (prefetched.size <= KEEP_PREFETCHED) break;
+        prefetched.delete(k);
+        // ならして いる 途中かも しれない ので すこし あとで すてる
+        setTimeout(() => URL.revokeObjectURL(v.replace(/#.*$/, "")), 120_000);
+      }
+    })
+    .catch(() => undefined)
+    .finally(() => prefetching.delete(url));
 }
+
+/** さきに とって ある なら その blob: の URL（なければ そのまま） */
+export const prefetchedSrc = (url: string): string => prefetched.get(url) ?? url;

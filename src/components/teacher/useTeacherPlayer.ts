@@ -12,7 +12,7 @@ import { PLAYER_SEGMENT_GAP_MS, playerPauseMs } from "@/lib/teacher/timing";
 import { browserSynth, loadSpeechRate, pickNaturalVoice, saveSpeechRate, type SpeechRate } from "@/lib/speech/voice";
 import { visemeAt, type SpeechUnit, type TeacherTimeline, type TimelineSegment, type Viseme } from "@/lib/teacher/timeline";
 import { waitForGate } from "@/lib/teacher/speakGate";
-import { loadTtsManifest, playTtsUrl, prefetchTts, stopTtsAudio, ttsManifestReady, ttsUrlFor, ttsUrlNow, unlockTtsAudio } from "@/lib/speech/ttsAudio";
+import { loadTtsManifest, playTtsUrl, prefetchTts, stopTtsAudio, ttsGuessUrl, ttsManifestReady, ttsUrlFor, ttsUrlNow, unlockTtsAudio } from "@/lib/speech/ttsAudio";
 import { segmentTtsText } from "@/lib/speech/ttsKey";
 import { onAway } from "@/lib/device/away";
 
@@ -112,7 +112,16 @@ export function useTeacherPlayer(timeline: TeacherTimeline, initial?: Partial<Pl
   }, [patch]);
 
   // run15 D: エマ先生の 声（前もって つくった 音声）の 一覧を さきに よむ
-  useEffect(() => { void loadTtsManifest(); }, []);
+  // 改善ループ 19: 目じるしが とどいたら、さいしょの セグメントの mp3 も さきに とって おく（「はじめる」の あと すぐ ながれる。
+  // まえは おしてから よみはじめ、3G で 1.5秒 だまって いた）
+  const firstSeg = timeline.segments[0];
+  // 目じるしが まだ なら（3G で よみかけ）その mp3 を ためしに とる（L1〜L1098 は ぜんぶ ある）
+  useEffect(() => {
+    let alive = true;
+    if (firstSeg && !ttsManifestReady()) prefetchTts(ttsGuessUrl(segmentTtsText(firstSeg)));
+    void loadTtsManifest().then(() => { if (alive && firstSeg && !mutedRef.current) prefetchTts(ttsUrlNow(segmentTtsText(firstSeg))); });
+    return () => { alive = false; };
+  }, [firstSeg]);
 
   /** ms だけ まつ（一時停止中は 時計を とめる）。onTick で のこりを しらせる */
   const wait = useCallback(async (ms: number, run: Run, onTick?: (left: number) => void) => {
@@ -253,7 +262,7 @@ export function useTeacherPlayer(timeline: TeacherTimeline, initial?: Partial<Pl
       const url = mutedRef.current ? null : await ttsUrlFor(segmentTtsText(seg), i === start && !ttsManifestReady() ? 4000 : 1500);
       if (run.cancelled) return;
       const nextSeg = timeline.segments[i + 1];
-      if (nextSeg) prefetchTts(ttsUrlNow(segmentTtsText(nextSeg)));
+      if (nextSeg) { const tx = segmentTtsText(nextSeg); prefetchTts(ttsUrlNow(tx) ?? (ttsManifestReady() ? null : ttsGuessUrl(tx))); }
       let spoken = false;
       if (url) {
         if (st.current.silentMode) patch({ silentMode: false });
