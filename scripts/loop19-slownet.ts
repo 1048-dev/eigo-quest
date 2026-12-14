@@ -87,11 +87,12 @@ async function main() {
         if (!viaLink) await page.goto(`${server.base}/lesson/${LESSON}`, { waitUntil: "domcontentloaded", timeout: 180_000 });
         await page.getByTestId("teacher-start").waitFor({ timeout: 180_000 });
         const lessonSec = (Date.now() - tLesson) / 1000;
-        const t0 = (await page.evaluate("performance.now()")) as number;
-        // おす 直前に 小さい よみこみを 1つ して、CDP の 時計で「おした 時刻」を とる
+        // おす 直前に 小さい よみこみを 1つ して、CDP の 時計で「おした 時刻」を とる（t0 は その あと。ループ 19 の はじめは
+        // t0 を この よみこみの 前に とって いて、3G の 待ち〈1.5〜4秒〉が「はじめる → 声」に まざって いた）
         await page.evaluate("fetch('/api/health').catch(() => 0)");
         await page.waitForTimeout(300);
         const clickAt = lastTs;
+        const t0 = (await page.evaluate("performance.now()")) as number;
         await page.getByTestId("teacher-start").click();
         await page.waitForTimeout(SECS * 1000);
         const plays = ((await page.evaluate("window.__plays")) as { src: string; t: number }[]).filter((p) => p.t >= t0);
