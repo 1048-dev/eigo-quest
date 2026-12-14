@@ -143,9 +143,10 @@ class QuotaError extends FatalError {
 let lastMaxConcurrent = 0;
 /** character-cost ヘッダー（ElevenLabs が 1 文ごとに こたえる ほんとうの クレジット） */
 let costHeaderSum = 0;
+/** さいごの 1 文の character-cost（なければ NaN）。worker で すぐ 読む（await の あいだに かわらない ように synthesize の かえり値で わたす） */
 
 /** 1 つの 文を 音声に（429・5xx は まって やりなおす） */
-async function synthesize(text: string, voice: typeof import("@/lib/speech/ttsConfig").TTS_VOICE): Promise<Uint8Array> {
+async function synthesize(text: string, voice: typeof import("@/lib/speech/ttsConfig").TTS_VOICE): Promise<{ bytes: Uint8Array; cost: number }> {
   const body = JSON.stringify({ text, model_id: voice.modelId, voice_settings: voice.settings });
   for (let attempt = 1; ; attempt++) {
     let r: Response;
@@ -165,7 +166,7 @@ async function synthesize(text: string, voice: typeof import("@/lib/speech/ttsCo
     if (r.ok) {
       const buf = new Uint8Array(await r.arrayBuffer());
       if (buf.length < 500) throw new Error(`音声が 小さすぎます（${buf.length} バイト）`);
-      return buf;
+      return { bytes: buf, cost: Number.isFinite(cost) && cost > 0 ? cost : NaN };
     }
     let detail = "";
     try { detail = JSON.stringify((await r.json() as { detail?: unknown }).detail ?? "").slice(0, 300); } catch { /* */ }
@@ -201,6 +202,13 @@ interface Manifest {
   lastRemaining?: { month: string; at: string; remaining: number };
   /** 改善ループ 18: ElevenLabs の 画面で 見た 記録（--quota-used / --quota-limit）。charsAt は その とき の chars */
   quotaSnapshot?: { at: string; used: number; limit: number; charsAt: number };
+  /**
+   * 改善ループ 18: 記録の あと つかった クレジット（character-cost ヘッダーが ある 文は その 値・ない 文は 文字数＝多めに 見る）。
+   * ある ときは charsAt より こちらを つかう。
+   */
+  snapshotSpend?: number;
+  /** character-cost ヘッダーが とれた 文の 文字数と クレジットの 合計（文字 → クレジットの 比） */
+  costRatio?: { chars: number; cost: number };
   /** ElevenLabs が こたえた character-cost ヘッダーの 合計（あれば） */
   reportedCost?: number;
   hashes: string[];
@@ -297,6 +305,7 @@ async function main(): Promise<number> {
     const used = Number(usedArg), limit = Number(limitArg);
     if (!(used >= 0) || !(limit > 0)) { console.error("--quota-used は --quota-limit と いっしょに（どちらも 数）"); return 2; }
     manifest.quotaSnapshot = { at: new Date().toISOString(), used, limit, charsAt: manifest.chars };
+    manifest.snapshotSpend = 0;
     console.log(`   ElevenLabs の 画面の 記録を のこします: ${used.toLocaleString()} / ${limit.toLocaleString()}`);
   }
   const snap = manifest.quotaSnapshot;
@@ -306,9 +315,14 @@ async function main(): Promise<number> {
     budget = budgetOf(q.limit, remaining);
     console.log(`   クォータ（${q.tier}）: ${q.used.toLocaleString()} / ${q.limit.toLocaleString()} 文字 つかった・のこり ${remaining.toLocaleString()}・こんかい つかう 上限 ${budget.toLocaleString()}${q.resetAt ? `・リセット ${q.resetAt}` : ""}`);
   } else if (snap && snapAgeDays < 31) {
-    const since = Math.max(0, manifest.chars - snap.charsAt);
+    const since = manifest.snapshotSpend ?? Math.max(0, manifest.chars - snap.charsAt);
     const remaining = Math.max(0, snap.limit - snap.used - since);
-    budget = budgetOf(snap.limit, remaining);
+    const credits = budgetOf(snap.limit, remaining);
+    // 1 文字 あたりの クレジット（ヘッダーで 1,000 文字 いじょう はかれた とき だけ。1 より 大きく しない）
+    const cr = manifest.costRatio;
+    const perChar = cr && cr.chars >= 1000 ? Math.min(1, Math.max(0.05, cr.cost / cr.chars)) : 1;
+    budget = Math.min(maxChars, Math.floor(credits / perChar));
+    if (perChar < 1) console.log(`   1 文字 あたり ${perChar.toFixed(3)} クレジット（character-cost ヘッダー・${cr!.chars.toLocaleString()} 文字で はかった）→ クレジット ${credits.toLocaleString()} ＝ 約 ${budget.toLocaleString()} 文字`);
     console.log(`   クォータ（ElevenLabs の 画面の 記録 ${snap.at.slice(0, 16)}: ${snap.used.toLocaleString()} / ${snap.limit.toLocaleString()}・その あと この スクリプトで ${since.toLocaleString()}）: のこり ${remaining.toLocaleString()}・こんかい つかう 上限 ${budget.toLocaleString()}（${snap.limit.toLocaleString()} の 1わりは のこす）`);
   } else if (limitArg) {
     planBudget(Number(limitArg), "--quota-limit");
@@ -408,7 +422,12 @@ async function main(): Promise<number> {
         let bytes: Uint8Array;
         if (existsSync(file)) { bytes = new Uint8Array(await readFile(file)); reused++; }
         else {
-          bytes = await synthesize(j.text, TTS_VOICE);
+          const out = await synthesize(j.text, TTS_VOICE);
+          bytes = out.bytes;
+          // お金は もう はらった ので、書く 前に かぞえる（ディスクが いっぱいでも 記録に のこす）
+          const n = ttsChars(j.text);
+          if (manifest.quotaSnapshot) manifest.snapshotSpend = (manifest.snapshotSpend ?? Math.max(0, manifest.chars - manifest.quotaSnapshot.charsAt)) + (Number.isFinite(out.cost) ? out.cost : n);
+          if (Number.isFinite(out.cost)) { const cr = (manifest.costRatio ??= { chars: 0, cost: 0 }); cr.chars += n; cr.cost += out.cost; }
           await writeFile(file, bytes);
           made++;
           manifest.chars += ttsChars(j.text);
