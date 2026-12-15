@@ -145,6 +145,8 @@ describe("かいわの こたえを きく", () => {
       <ConversationStep lessonNo={1} conversation={getLesson(1)!.conversation} items={[]} onDone={() => undefined}
         initial={{ started: true, bubbles: [{ role: "ai", text: "Hello!" }], suggestions: ["Hello.", "I'm 〇〇."] }} />,
     );
+    expect(html).toContain("ハルと おはなし");
+    expect(html).not.toContain("Haruと");
     expect(html.match(/data-hear/g)).toHaveLength(2);
     expect(html).toContain('aria-label="Hello.（きく）"');
   });

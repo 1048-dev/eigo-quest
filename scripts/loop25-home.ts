@@ -50,7 +50,7 @@ async function main() {
         check(`${mode}: レッスンの まえの マップに おしらせ なし`, (await page.getByTestId("home-mic-note").count()) === 0);
         await page.goto(`${server.base}/lesson/1`, { waitUntil: "load" });
         const t0 = Date.now();
-        const r = await playLesson(page, 1, buildLessonFlow(getLesson(1)!).map((s) => s.kind), lessonOracle(1));
+        const r = await playLesson(page, 1, buildLessonFlow(getLesson(1)!).map((s) => s.kind), lessonOracle(1), { native: mode !== "safari" });
         check(`${mode}: レッスン 1 を さいごまで`, /クリア/.test(r.resultTitle), `${r.resultTitle} ${Math.round((Date.now() - t0) / 1000)}秒`);
         if (mode !== "safari") {
           const tries = Number(await page.evaluate("window.__micTries"));

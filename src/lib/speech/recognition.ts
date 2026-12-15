@@ -3,7 +3,7 @@
  * 自由発話の音声認識（Web Speech API, en-US）。かいわステップで使う。
  * 使えないブラウザ・マイク拒否・聞きとれないときは "" を返す（例外を投げない）。
  */
-import { isIosHomeScreenApp, rememberMicBlockedHere } from "@/lib/device/homeScreen";
+import { isIosHomeScreenApp, micBlockedHere, rememberMicBlockedHere } from "@/lib/device/homeScreen";
 
 type Rec = {
   lang: string; interimResults: boolean; maxAlternatives: number; continuous: boolean;
@@ -13,7 +13,8 @@ type Rec = {
 };
 
 export function isSpeechRecognitionSupported(): boolean {
-  return typeof window !== "undefined" && !!((window as any).SpeechRecognition || (window as any).webkitSpeechRecognition);
+  // 改善ループ 25: ホーム画面の アプリで いちど だめだった → ひらいて いる あいだは ためさない（画面を うつる たびに 8秒 またない）
+  return typeof window !== "undefined" && !micBlockedHere() && !!((window as any).SpeechRecognition || (window as any).webkitSpeechRecognition);
 }
 
 export interface Listening {

@@ -25,7 +25,7 @@ import { offlineLesson, offlineLessonComplete } from "../../src/lib/offline";
 import { offlineTestSubmit } from "../../src/lib/offline/tests";
 import { buildTeacherTimeline, KIND_LABEL_JA, pausePrompt } from "../../src/lib/teacher/timeline";
 import { buildRecapScript, speakerLabelJa } from "../../src/lib/recap/script";
-import { CHARACTER_NAME, buildSuggestions, concreteTarget, scriptedReply, starterLine, type ConversationCharacter, type ConversationTurn } from "../../src/lib/conversation/engine";
+import { buildSuggestions, concreteTarget, scriptedReply, starterLine, type ConversationCharacter, type ConversationTurn } from "../../src/lib/conversation/engine";
 import { scorePronunciation } from "../../src/lib/speech/pronunciation";
 import { LessonCompleteResponseSchema, RecapWatchedResponseSchema, type TestSubmitResponse } from "../../src/lib/api/contracts";
 import { STORY_STAGES, loadChants, loadStoryStage, loadTalkThemes } from "../../src/lib/library/catalog";
@@ -45,7 +45,7 @@ import { tidyNestedParens } from "../../src/lib/curriculum/tidyJa";
 import { EmmaSays, FindPictures, MysteryCards, QuizShowRun } from "../../src/components/lesson/LessonGames";
 import { emmaSaysRounds, QUIZ_SHOW_TITLE } from "../../src/lib/curriculum/variety";
 import { Flashcards, ListenPicks, PassageReading, Phonics, Pronunciation, QuizRun, SchoolExpressions, SpeedListening, TeacherVideo, TprDrill } from "../../src/components/lesson/LessonSteps";
-import { ConversationStep, type Bubble, type ConversationInitial, type ConversationVariant } from "../../src/components/lesson/ConversationStep";
+import { NAME_JA, ConversationStep, type Bubble, type ConversationInitial, type ConversationVariant } from "../../src/components/lesson/ConversationStep";
 import { TeacherVideoPlayer, VirtualClassroom } from "../../src/components/teacher/VirtualClassroom";
 import { SpeakCheck } from "../../src/components/speech/SpeakCheck";
 import { RecapPlayer } from "../../src/components/recap/RecapPlayer";
@@ -179,7 +179,7 @@ function conversationStates(conv: LessonConversation, character: ConversationCha
 
 function conversationCases(where: string, conv: LessonConversation, character: ConversationCharacter, maxTurns: number, items: LearningItemDef[], lessonNo: number, variant?: ConversationVariant): RenderCase[] {
   const base = { lessonNo, conversation: conv, character, maxTurns, items, onDone: noop, variant };
-  const name = CHARACTER_NAME[character];
+  const name = NAME_JA[character];
   const cases: RenderCase[] = [
     { where: `${where} はじめる まえ`, el: <ConversationStep {...base} />, expect: [name, conv.sceneJa, conv.aiTask.goalJa, variant?.skipLabel ?? "きょうは とばす"] },
     { where: `${where} はじめる まえ（マイク あり）`, el: <ConversationStep {...base} initial={{ micOk: true }} />, expect: ["🎤 で えいごを はなしてね"] },

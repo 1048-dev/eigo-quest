@@ -12,7 +12,7 @@ import type { AnswerLog } from "@/lib/services/progressService";
 import { apiPost } from "@/lib/api/client";
 import { ConversationResponseSchema, type ConversationResponse } from "@/lib/api/contracts";
 import {
-  CHARACTER_NAME, GENERIC_CONVERSATION, buildSuggestions, normalizeWords, scriptedReply, starterLine, targetStem, usedTargets,
+  GENERIC_CONVERSATION, buildSuggestions, normalizeWords, scriptedReply, starterLine, targetStem, usedTargets,
   type ConversationCharacter, type ConversationTurn,
 } from "@/lib/conversation/engine";
 import { NAME_SLOT, buildRolePlay } from "@/lib/conversation/roleplay";
@@ -24,6 +24,9 @@ import { StandingFigure } from "@/components/characters/StandingArt";
 import { COIN_RULES } from "@/lib/domain/config";
 import { KANA_MAX_LESSON } from "@/lib/kana";
 import { useKeepAwake } from "@/lib/device/away";
+
+/** 日本語の 文の 中の あいての 名まえ（改善ループ 25: まえは「Haruと おはなし」。1・2年は ローマ字を 読めない・めあての 文は「ハル」） */
+export const NAME_JA: Record<ConversationCharacter, string> = { haru: "ハル", riko: "リコ", kiko: "キコ", birimo: "ビリモ" };
 
 /** お手本を 読む とき: 〇〇 を ぬく（「I'm 〇〇.」→「I'm.」） */
 const spokenModel = (en: string) => en.split(NAME_SLOT).join("").replace(/\s+([.!?,])/g, "$1");
@@ -81,7 +84,7 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
   initial?: ConversationInitial;
 }) {
   const conv = conversation ?? GENERIC_CONVERSATION;
-  const name = CHARACTER_NAME[character];
+  const name = NAME_JA[character];
   const endpoint = variant.endpoint ?? { url: "/api/conversation", body: { lessonNo, character } };
   const coinNote = variant.coinNote === undefined ? `さいごまで おはなし すると 🪙+${COIN_RULES.conversationFinished}` : variant.coinNote;
   const [started, setStarted] = useState(initial?.started ?? false);
