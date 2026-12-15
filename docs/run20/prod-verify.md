@@ -1,6 +1,6 @@
 # run20 本番の 確認（scripts/run20-prod-verify.ts）
 
-- 日時: 2026-12-15T09:26:22.625Z／スマホ 390×844／おためし／ANTHROPIC_API_KEY なし（台本の かいわ）
+- 日時: 2026-12-15T12:30:24.306Z／スマホ 390×844／おためし／ANTHROPIC_API_KEY なし（台本の かいわ）
 - けっか: **run20-prod-verify OK 10/10（41 秒）**
 
 - ✅ 合い言葉 なしでは /welcome 401
@@ -9,25 +9,25 @@
 - ✅ おためしで あそぶ → マップ
 - ✅ レッスン1 ステップ 9/9
 - ✅ クリア画面「Lesson 1 クリア！」
-- ✅ レッスン1 の かいわ（Haru・子ども 3 ターン）の 筋が とおる
+- ✅ レッスン1 の かいわ（ハル・子ども 3 ターン）の 筋が とおる
 - ✅ レッスン900 の かいわ（Birimo・子ども 6 ターン・script）が さいごまで いく
 - ✅ レッスン900 の かいわの 筋が とおる（こたえが あう・なまえ・とちゅうで さよならしない）
 - ✅ 画面の エラー・5xx なし
 
 ## レッスン1 の かいわ（本番の 画面）
 
-- 相手: Haru
+- 相手: ハル
 - めあて: 🎯 ハルと、Hello! と あいさつして、I'm ～. で なまえを いおう（ニックネームでも OK）
 
 | だれ | セリフ |
 |---|---|
-| Haru | Hello! I'm Haru. What's your name? |
+| ハル | Hello! I'm Haru. What's your name? |
 | 子ども | I'm Ken. Nice to meet you. |
-| Haru | What a nice name! Nice to meet you! |
+| ハル | What a nice name! Nice to meet you! |
 | 子ども | Nice to meet you, too! |
-| Haru | Hooray! Let's be friends! Look! A little bird! Say hello! |
+| ハル | Hooray! Let's be friends! Look! A little bird! Say hello! |
 | 子ども | Hello, bird! |
-| Haru | Tweet tweet! The bird says hello! You're a great friend. Bye for now! |
+| ハル | Tweet tweet! The bird says hello! You're a great friend. Bye for now! |
 
 ターンごとの 候補:
 

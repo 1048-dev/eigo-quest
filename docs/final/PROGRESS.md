@@ -1336,4 +1336,10 @@
 ### たしかめた こと
 - check:all（フル）: 1回めで **PASS 14/14**（83分）: vitest 3370・E2E 40/40 ワールド 345/0・スモーク 125/0・a11y 29 ページ 0・漢字 0・WebKit/Firefox 14/14・リンク 4,246 broken 0・JS /map 200・/lesson 227 kB（予算 230）。
 - **たしかめて いない こと**: ほんものの iPhone（ホーム画面の アイコン・「Webアプリとして開く」の スイッチ・マイク）。FAMILY-TRIAL の チェックリスト 18・19。
-- **デプロイ**: `npm run deploy:prod` を はじめた（きれたら おなじ コマンドで つづきから）。
+- **デプロイ**: コミット 58df3f4（`npm run deploy:prod`・ぜんぶで **4.6分**。ループ 24 は 約 42分 → おなじ 声の パックは 送りなおさない ことが たしかめられた）→ https://eigo-quest-iota.vercel.app **READY**。DB の 変更 なし。
+- 本番: verify:prod **75/75**・run20-prod-verify **10/10**・final11-prod-verify **35/0**（manifest・アイコンが 合い言葉なしで 200）・loop19-prod-voice（L1・L14・L800・L945・L1098）**5/5 かいわ いがい ぜんぶ ほんものの 声**。
+- 合い言葉の cookie が のびる ことは テスト（middleware）だけ。本番で 日を すすめて たしかめては いない。
+
+### つぎ
+- `docs/final/BACKLOG.md` の ループ 25「つぎの ループの 候補」。
+- おわりに: サーバー・確認用 DB は ぜんぶ とまって いる。5432 の ほかの プロジェクトの DB には さわって いない。C: の のこり 約 5 GB。
