@@ -12,6 +12,7 @@
  *      発音             = 0.5×項目習得 + 0.5×直近の発音判定スコア平均
  * 4. 総合 = 各軸の重み付き平均、進捗(coverage) = 導入済み項目 / カリキュラム全項目
  */
+import { MEMORY_RULES } from "./config";
 import { retrievability } from "./memory";
 import type { LearningItemDef, MasteryScores, MemoryState, ResponseLog, Skill } from "./types";
 import { SKILLS } from "./types";
@@ -57,7 +58,7 @@ export interface MasteryResult {
   scores: MasteryScores; // 0..100
   overall: number; // 0..100
   coverage: number; // 0..100
-  /** 弱点トップ（復習アリーナの出題・ダッシュボードの「にがて」表示に使う） */
+  /** 忘れかけ トップ 10（レポート・ダッシュボードの「わすれかけ」）。1回は こたえた もので、いま 思い出せる 度合いが 75% 未満の ものだけ */
   weakestItemIds: string[];
 }
 
@@ -116,8 +117,11 @@ export function computeMastery(input: MasteryInput): MasteryResult {
   const overall = round(SKILLS.reduce((a, s) => a + raw[s] * OVERALL_WEIGHTS[s], 0) * 100);
   const coverage = input.totalItemCount === 0 ? 0 : round((introducedItems.length / input.totalItemCount) * 100);
 
-  const weakestItemIds = [...introducedItems]
+  // 改善ループ 27: まだ 1回も きかれて いない 項目（m=0）が いつも 上に ならび、「忘れかけ」と 出て いた
+  const weakestItemIds = introducedItems
+    .filter((i) => memories.has(i.id))
     .map((i) => ({ id: i.id, m: itemMastery(memories.get(i.id), now) }))
+    .filter((x) => x.m < MEMORY_RULES.alertThreshold)
     .sort((a, b) => a.m - b.m)
     .slice(0, 10)
     .map((x) => x.id);

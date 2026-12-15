@@ -160,7 +160,8 @@ export function buildMonthlyReport(input: ReportInput): MonthlyReport {
     .map((id) => getItem(id))
     .filter((i): i is NonNullable<typeof i> => !!i)
     .slice(0, MAX_WEAK_ITEMS)
-    .map((i) => ({ text: i.text, ja: i.ja, lessonNo: i.lessonNo }));
+    // 改善ループ 27: フォニックスの ja は 口の 形の せつめい（意味では ない）ので 出さない
+    .map((i) => ({ text: i.text, ja: i.kind === "PHONICS" ? "" : i.ja, lessonNo: i.lessonNo }));
 
   const next = nextLessonNo(completedLessons);
   const planCount = Math.min(PLAN_MAX, Math.max(PLAN_MIN, lessonDays.length));

@@ -118,7 +118,7 @@ export function ChildCard({ child, index, birthYear: initialBirthYear, guard, on
       <dl className="mt-3 grid grid-cols-3 gap-2 text-center">
         {[
           { k: "連続学習", v: `${child.streakDays}日`, s: `最長 ${child.longestStreak}日` },
-          { k: "総合習得率", v: `${child.masteryOverall}%`, s: "6つの力の平均" },
+          { k: "総合習得率", v: `${child.masteryOverall}%`, s: "いま思い出せる度合い" },
           { k: "今日のレッスン", v: `${child.lessonsToday}回`, s: savedLimit ? `上限 ${savedLimit}回` : "上限なし" },
         ].map((x) => (
           <div key={x.k} className="rounded-xl border border-[var(--gold)]/50 bg-black/25 px-1 py-1.5">

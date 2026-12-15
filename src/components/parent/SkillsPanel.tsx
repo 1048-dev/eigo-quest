@@ -32,7 +32,7 @@ export function SkillsPanel({ childId, guard }: { childId: string; guard: Guard 
   if (!skills) return <p className="mt-2 text-center text-xs text-[var(--ink-2)]" role="status">読み込み中…</p>;
   return (
     <div className="mt-2 rounded-xl border border-[var(--sky)]/40 bg-black/25 p-3" data-testid="skills-panel">
-      <p className="text-center text-xs text-[var(--ink-2)]">いま思い出せる度合いです（復習しないと少しずつ下がります）。</p>
+      <p className="text-center text-xs text-[var(--ink-2)]">習ったことを、いま思い出せる度合いです。新しいレッスンが増えたり、復習の間があいたりすると下がります。</p>
       <MasteryRadar axes={SKILLS.map((s) => ({ key: s, label: LABEL[s], value: skills.scores[s] }))} />
       <dl className="grid grid-cols-3 gap-x-2 gap-y-1 text-center text-xs">
         {SKILLS.map((s) => <div key={s}><dt className="text-[var(--ink-2)]">{LABEL[s]}</dt><dd className="font-black tabular-nums">{skills.scores[s]}%</dd></div>)}

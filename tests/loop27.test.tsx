@@ -3,6 +3,9 @@
  * ログインの のばしかたは auth-core / auth-routes、画面と DB を とおした うごきは scripts/loop27-devices.ts が たしかめる。
  */
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import { itemsInRange } from "@/lib/curriculum";
+import { computeMastery } from "@/lib/domain/mastery";
+import { buildMonthlyReport } from "@/lib/report/monthlyReport";
 import { FakeDb } from "./helpers/fakePrisma";
 
 const db = new FakeDb();
@@ -84,5 +87,26 @@ describe("電波なしで ひらいた ときの「だれ」（lastLearner）", 
     vi.stubGlobal("window", { localStorage: { getItem: bad, setItem: bad, removeItem: bad } });
     expect(() => { rememberLearner("cAbc"); forgetLearner(); }).not.toThrow();
     expect(lastLearner()).toBeUndefined();
+  });
+});
+
+describe("忘れかけの ことば（レポート・6つの力）", () => {
+  const now = new Date("2027-01-23T10:00:00Z");
+  const items = itemsInRange(1, 1);
+  const mem = (itemId: string, days: number) => ({ itemId, stability: 1, difficulty: 5, reviewCount: 1, lapses: 0, accuracyEwma: 1, lastReviewedAt: new Date(now.getTime() - days * 86_400_000) });
+  const run = (m: ReturnType<typeof mem>[]) => computeMastery({ introducedItems: items, totalItemCount: 100, memories: new Map(m.map((x) => [x.itemId, x])), recentResponses: [], now });
+
+  it("1回も きかれて いない 項目・おぼえて いる 項目は 出さない", () => {
+    expect(run([mem(items[0]!.id, 20), mem(items[1]!.id, 0)]).weakestItemIds).toEqual([items[0]!.id]);
+    expect(run([]).weakestItemIds).toEqual([]);
+  });
+
+  it("レポート: フォニックスの ことばに 口の 形の せつめいを つけない", () => {
+    const p = items.find((i) => i.kind === "PHONICS")!, w = items.find((i) => i.kind === "WORD")!;
+    const rep = buildMonthlyReport({
+      child: { id: "c", nickname: "ハナ", streakDays: 1, longestStreak: 1, lastStudyDate: "2027-01-23" }, month: "2027-01",
+      completedLessons: new Map([[1, "2027-01-03"]]), attempts: [], mastery: { ...run([]), weakestItemIds: [p.id, w.id] }, now,
+    });
+    expect(rep.weakItems.map((x) => x.ja)).toEqual(["", w.ja]);
   });
 });

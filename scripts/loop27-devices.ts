@@ -91,7 +91,13 @@ async function main() {
       await db.session.updateMany({ where: { parentId: f.parentId }, data: { createdAt: new Date(Date.now() - 25 * 3600_000), expiresAt: new Date(Date.now() + 29 * DAY) } });
       // サーバーには とどいたが、返事が とどかない（ひらいて すぐ 画面を ロックした・電波が きれた）
       let lost = 0;
-      await d.ctx.route("**/api/auth/me", async (r) => { await r.fetch().catch(() => null); lost++; await r.abort(); });
+      await d.ctx.route("**/api/auth/me", async (r) => {
+        const before = (await d.ctx.cookies()).filter((c) => c.name === "eq_session");
+        await r.fetch().catch(() => null);
+        await d.ctx.addCookies(before);
+        lost++;
+        await r.abort();
+      });
       await open(d.page, "/map");
       await d.page.waitForTimeout(5000);
       await d.ctx.unroute("**/api/auth/me");

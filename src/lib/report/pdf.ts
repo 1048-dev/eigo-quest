@@ -114,10 +114,12 @@ function layoutReport(c: Canvas, r: MonthlyReport): void {
     y -= 19;
   }
 
+  para("習得率は、これまでに習ったことを「いま思い出せる度合い」です。新しいレッスンが増えたり、復習の間があいたりすると下がります。", 8.5, 10, GREY);
+
   heading("にがて（伸びしろ）");
   if (r.weakSkills.length === 0 && r.weakItems.length === 0) para("まだ学習の記録が少ないため、にがての判定はこれからです。", 9.5, 10, GREY);
   if (r.weakSkills.length) para(`力: ${r.weakSkills.map((x) => `${x.labelJa}（${Math.round(x.score)}）`).join("、")}`, 9.5, 10);
-  if (r.weakItems.length) para(`忘れかけの ことば: ${r.weakItems.map((x) => `${x.text}（${x.ja}）`).join("　")}`, 9.5, 10);
+  if (r.weakItems.length) para(`忘れかけの ことば: ${r.weakItems.map((x) => (x.ja ? `${x.text}（${x.ja}）` : x.text)).join("　")}`, 9.5, 10);
 
   heading(r.nextLessonNo ? `来月の 予定（Lesson ${r.nextLessonNo} から）` : "来月の 予定（すべてのレッスンを終えました）");
   for (const t of r.nextTopics.slice(0, 6)) para(`・Lesson ${t.lessonNo}〜　${t.topicJa}（${t.titleJa}）`, 9.5, 10);
