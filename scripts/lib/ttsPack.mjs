@@ -52,9 +52,12 @@ function packNames(file) {
 }
 
 /** まだ パックに ない mp3 を パックに 入れる。中身の 大きさが かわった mp3 が あれば、その パックを すてて 入れなおす */
-export function packTts(root = ".", { maxBytes = MAX_BYTES, small = SMALL } = {}) {
+export function packTts(root = ".", { maxBytes = MAX_BYTES, small = SMALL, minBytes = 500 } = {}) {
   const dir = path.join(root, AUDIO_DIR);
   const sizes = new Map(readdirSync(dir).filter((f) => NAME.test(f)).map((f) => [f, statSync(path.join(dir, f)).size]));
+  // ディスクが いっぱいの とき（2026-12-14）0 バイトの mp3 が 16 こ 本番に 出て いた → デプロイの 前に とめる
+  const broken = [...sizes].filter(([, s]) => s < minBytes).map(([n]) => n);
+  if (broken.length) throw new Error(`こわれた mp3 が ${broken.length} こ（${broken.slice(0, 3).join("・")}…）: npm run tts:generate -- --repair`);
   mkdirSync(path.join(root, PACK_DIR), { recursive: true });
   const index = readPackIndex(root);
   const packed = new Set(), keep = [];

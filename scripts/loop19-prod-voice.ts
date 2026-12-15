@@ -7,7 +7,7 @@
  * 2. 目じるしに ある 文の mp3 を ぜんぶ HEAD で（200・audio/mpeg）
  * 合い言葉は ひみつファイルから 読み、cookie に するだけ（画面にも ログにも 出さない）。
  */
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readFileSync, statSync } from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { argOf } from "./lib/checkServer";
@@ -54,8 +54,13 @@ async function main() {
     for (let i = 0; i < inIndex.length; i += 8) {
       await Promise.all(inIndex.slice(i, i + 8).map(async (j) => {
         const r = await fetch(base + ttsAudioUrl(j.hash), { method: "HEAD", headers: { cookie } });
-        if (r.ok && /audio\/mpeg/.test(r.headers.get("content-type") ?? "")) ok++;
-        else fails.push(`${j.kind}:${r.status}`);
+        // 改善ループ 24: 200 でも 中身が 0 バイトの mp3 が 16 こ あった（L944・L945）→ 大きさも 見る（手元の ファイルと おなじか）
+        let size = Number(r.headers.get("content-length") ?? NaN);
+        if (r.ok && !Number.isFinite(size)) size = (await (await fetch(base + ttsAudioUrl(j.hash), { headers: { cookie } })).arrayBuffer()).byteLength;
+        const local = path.join("public", "tts", "audio", `${j.hash}.mp3`);
+        const want = existsSync(local) ? statSync(local).size : null;
+        if (r.ok && /audio\/mpeg/.test(r.headers.get("content-type") ?? "") && size >= 500 && (want === null || want === size)) ok++;
+        else fails.push(`${j.kind}:${r.status}:${size}B${want !== null && want !== size ? `（手元 ${want}B）` : ""}`);
       }));
     }
     const full = inIndex.length === jobs.length && ok === jobs.length;

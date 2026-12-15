@@ -117,7 +117,10 @@ async function newTrial(browser: Browser, base: string, db: PrismaClient): Promi
   await ctx.addInitScript({ content: NAV_OFF });
   const page = await ctx.newPage();
   const errors: string[] = [];
-  page.on("pageerror", (e) => errors.push(`pageerror: ${e.message.slice(0, 200)}`));
+  let navAt = Date.now();
+  page.on("request", (r) => { if (r.isNavigationRequest() && r.frame() === page.mainFrame()) navAt = Date.now(); });
+  // 改善ループ 24: #418 が どの 画面で・いつ 出たか のこす
+  page.on("pageerror", (e) => errors.push(`pageerror（${new URL(page.url()).pathname}・ひらいて から ${Date.now() - navAt} ms）: ${e.message.slice(0, 200)}`));
   page.on("console", (m) => {
     if (m.type() !== "error") return;
     const t = m.text();

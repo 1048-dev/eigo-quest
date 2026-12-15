@@ -133,7 +133,9 @@ async function newTab(browserIn: Browser, opts: { viewport?: { width: number; he
   await ctx.addInitScript({ content: FAKE_MEDIA });
   const page = await ctx.newPage();
   const errors: string[] = [];
-  page.on("pageerror", (e) => errors.push(`pageerror: ${e.message.slice(0, 200)}`));
+  let navAt = Date.now();
+  page.on("request", (r) => { if (r.isNavigationRequest() && r.frame() === page.mainFrame()) navAt = Date.now(); });
+  page.on("pageerror", (e) => errors.push(`pageerror（${new URL(page.url()).pathname}・ひらいて から ${Date.now() - navAt} ms）: ${e.message.slice(0, 200)}`));
   page.on("console", (m) => {
     if (m.type() !== "error") return;
     const t = m.text();

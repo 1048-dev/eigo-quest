@@ -5,6 +5,8 @@ import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, 
 import os from "node:os";
 import path from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
+import { ttsAudioUrl } from "@/lib/speech/ttsConfig";
+import { ttsHash } from "@/lib/speech/ttsKey";
 import { LAUNCH_OPTS, MUTE_ARG, silentOptions } from "../scripts/lib/browserLaunch";
 // @ts-expect-error 型の ない mjs（vercel-build.mjs からも つかう）
 import { linkTtsCopies, packTts, readPackIndex, unpackTts } from "../scripts/lib/ttsPack.mjs";
@@ -38,6 +40,15 @@ describe("確認の ブラウザは 音なし（SILENT MODE）", () => {
   });
 });
 
+describe("つくりなおした mp3", () => {
+  it("まえの こわれた ものを ブラウザの きろくから つかわない（URL が ちがう）・ほかは そのまま", () => {
+    const h = ttsHash("Close your book. Close your book.");
+    expect(ttsAudioUrl(h)).toBe(`/tts/audio/${h}.mp3?r=1`);
+    const ok = ttsHash("hello");
+    expect(ttsAudioUrl(ok)).toBe(`/tts/audio/${ok}.mp3`);
+  });
+});
+
 describe("エマ先生の 声の パック（デプロイ）", () => {
   const dirs: string[] = [];
   const root = () => { const d = mkdtempSync(path.join(os.tmpdir(), "eq-pack-")); dirs.push(d); mkdirSync(path.join(d, "public", "tts", "audio"), { recursive: true }); return d; };
@@ -49,7 +60,7 @@ describe("エマ先生の 声の パック（デプロイ）", () => {
   it("まとめて ひらくと 1 バイトも かわらない・ひらいた あと パックを けせる", () => {
     const d = root();
     for (let i = 0; i < 9; i++) add(d, `a${i}.mp3`, 300 + i, i);
-    const r = packTts(d, { maxBytes: 1000, small: 10 });
+    const r = packTts(d, { maxBytes: 1000, small: 10, minBytes: 1 });
     expect(r).toMatchObject({ files: 9, packs: 3 });
     const before = readdirSync(path.join(d, "public", "tts", "audio")).map((f) => [f, readFileSync(audio(d, f)).toString("hex")]);
     rmSync(path.join(d, "public", "tts", "audio"), { recursive: true });
@@ -62,11 +73,11 @@ describe("エマ先生の 声の パック（デプロイ）", () => {
   it("あたらしい mp3 を 足しても まえの パックは そのまま（送りなおさない）", () => {
     const d = root();
     for (let i = 0; i < 6; i++) add(d, `m${i}.mp3`, 400);
-    packTts(d, { maxBytes: 1000, small: 10 });
+    packTts(d, { maxBytes: 1000, small: 10, minBytes: 1 });
     const first = shas(d);
-    expect(packTts(d, { maxBytes: 1000, small: 10 }).made).toBe(0);
+    expect(packTts(d, { maxBytes: 1000, small: 10, minBytes: 1 }).made).toBe(0);
     add(d, "a0.mp3", 400);
-    expect(packTts(d, { maxBytes: 1000, small: 10 }).made).toBe(1);
+    expect(packTts(d, { maxBytes: 1000, small: 10, minBytes: 1 }).made).toBe(1);
     expect(shas(d).slice(0, first.length)).toEqual(first);
     expect(readPackIndex(d).files).toBe(7);
   });
@@ -74,17 +85,18 @@ describe("エマ先生の 声の パック（デプロイ）", () => {
   it("さいごの 小さい パックだけ つくりなおす", () => {
     const d = root();
     for (const n of ["b0", "b1", "b2"]) add(d, `${n}.mp3`, 400);
-    packTts(d, { maxBytes: 1000, small: 600 });
+    packTts(d, { maxBytes: 1000, small: 600, minBytes: 1 });
     const first = shas(d);
     add(d, "c0.mp3", 400);
-    expect(packTts(d, { maxBytes: 1000, small: 600 })).toMatchObject({ packs: 2, files: 4 });
+    expect(packTts(d, { maxBytes: 1000, small: 600, minBytes: 1 })).toMatchObject({ packs: 2, files: 4 });
     expect(shas(d)[0]).toBe(first[0]);
   });
 
   it("こわれた パック・たりない 声は ビルドを とめる", () => {
     const d = root();
     add(d, "a0.mp3", 100);
-    packTts(d);
+    expect(() => packTts(d)).toThrow(/こわれた mp3/);
+    packTts(d, { minBytes: 1 });
     writeFileSync(path.join(d, "public", "tts", "manifest.json"), JSON.stringify({ hashes: ["a0", "zz"] }));
     expect(() => unpackTts(d)).toThrow(/1 こ ない/);
     const f = path.join(d, "tts-packs", "pack-0001.bin");

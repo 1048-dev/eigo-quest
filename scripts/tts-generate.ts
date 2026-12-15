@@ -16,6 +16,9 @@
  * クォータ: API キーに「User: Read」が あれば ElevenLabs の 記録。なければ 同時実行数の ヘッダーで プランを 見つもり、
  *   この スクリプトが 今月（カレンダーの 月）つかった 文字数を manifest に きろくして ひく。
  *   ElevenLabs が「クォータを こえた」と こたえたら そこで きれいに やめる（manifest は 保存）。
+ *   --repair             改善ループ 24: こわれた mp3（0 バイト など）と --redo の 文 だけ つくりなおす（あたらしい 文は つくらない）。
+ *                        こんかいは クレジットの のこりが --floor（既定 190,000 ＝ PLAN「about 190,000 remain」）に なるまで つかえる
+ *   --redo <ハッシュ,…>  中身が へんな mp3（scripts/loop24-voice-audit.ts で 見つけた もの）を つくりなおす（--repair と いっしょに）
  *   --max-chars N        この 文字数で やめる（ratio より 小さい とき）
  *   --from N --to N      レッスンの はんい（既定 ぜんぶ。じゅんばんは レッスン 1 から）
  *   --concurrency 3      同時に つくる 数（既定 3）
@@ -26,8 +29,8 @@
  * ひみつ（API キー・トークン）は 表示しない・ファイルに 書かない。
  * 音声は .data/tts/<ハッシュ>.mp3 にも のこす（アップロードに 失敗しても お金を 2 回 はらわない）。
  */
-import { existsSync, mkdirSync, readFileSync } from "node:fs";
-import { readFile, writeFile } from "node:fs/promises";
+import { existsSync, mkdirSync, readFileSync, statSync } from "node:fs";
+import { readFile, rename, rm, stat, writeFile } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 
@@ -53,6 +56,26 @@ if (has("help") || has("h")) {
   process.exit(0);
 }
 
+/**
+ * 改善ループ 24: ディスクが いっぱいの とき（2026-12-14）0 バイトの mp3 が 16 こ のこり、「もう ある」と 見て 本番まで 出て いた。
+ *  - 書く ときは べつの 名前に 書いて 大きさを たしかめてから 名前を かえる（とちゅうの ファイルを のこさない）
+ *  - MIN_MP3 より 小さい ファイルは「ない」と 見る
+ */
+const MIN_MP3 = 500;
+const okMp3 = (f: string) => existsSync(f) && statSync(f).size >= MIN_MP3;
+async function writeWhole(file: string, data: Uint8Array): Promise<void> {
+  const tmp = `${file}.${process.pid}.tmp`;
+  try {
+    await writeFile(tmp, data);
+    if ((await stat(tmp)).size !== data.length) throw new Error("とちゅうまでしか 書けなかった");
+    await rename(tmp, file);
+  } catch (e) {
+    await rm(tmp, { force: true }).catch(() => undefined);
+    if ((e as NodeJS.ErrnoException).code === "ENOSPC") throw new FatalError("ディスクが いっぱいです（C: を あけて から もういちど）");
+    throw e;
+  }
+}
+
 /** run15 E: デプロイに 入れる public/ の 下に 置く（キー tts/... → public/tts/...） */
 function publicDirStorage(root: string) {
   const file = (key: string) => {
@@ -68,7 +91,7 @@ function publicDirStorage(root: string) {
     async put(key: string, data: Uint8Array): Promise<void> {
       const f = file(key);
       mkdirSync(path.dirname(f), { recursive: true });
-      await writeFile(f, data);
+      await writeWhole(f, data);
     },
   };
 }
@@ -288,6 +311,8 @@ async function main(): Promise<number> {
   const ratio = Number(arg("ratio") ?? 0.9);
   if (!(ratio > 0 && ratio <= 1)) { console.error("--ratio は 0〜1"); return 2; }
   const maxChars = num("max-chars", Number.MAX_SAFE_INTEGER);
+  const repair = has("repair");
+  const floor = Math.max(190_000, num("floor", 190_000));
   const q = await quota();
   let budget = NaN;
   const limitArg = arg("quota-limit");
@@ -319,13 +344,13 @@ async function main(): Promise<number> {
   } else if (snap && snapAgeDays < 31) {
     const since = manifest.snapshotSpend ?? Math.max(0, manifest.chars - snap.charsAt);
     const remaining = Math.max(0, snap.limit - snap.used - since);
-    const credits = budgetOf(snap.limit, remaining);
+    const credits = repair ? Math.max(0, remaining - floor) : budgetOf(snap.limit, remaining);
     // 1 文字 あたりの クレジット（ヘッダーで 1,000 文字 いじょう はかれた とき だけ。1 より 大きく しない）
     const cr = manifest.costRatio;
     const perChar = cr && cr.chars >= 1000 ? Math.min(1, Math.max(0.05, cr.cost / cr.chars)) : 1;
     budget = Math.min(maxChars, Math.floor(credits / perChar));
     if (perChar < 1) console.log(`   1 文字 あたり ${perChar.toFixed(3)} クレジット（character-cost ヘッダー・${cr!.chars.toLocaleString()} 文字で はかった）→ クレジット ${credits.toLocaleString()} ＝ 約 ${budget.toLocaleString()} 文字`);
-    console.log(`   クォータ（ElevenLabs の 画面の 記録 ${snap.at.slice(0, 16)}: ${snap.used.toLocaleString()} / ${snap.limit.toLocaleString()}・その あと この スクリプトで ${since.toLocaleString()}）: のこり ${remaining.toLocaleString()}・こんかい つかう 上限 ${budget.toLocaleString()}（${snap.limit.toLocaleString()} の 1わりは のこす）`);
+    console.log(`   クォータ（ElevenLabs の 画面の 記録 ${snap.at.slice(0, 16)}: ${snap.used.toLocaleString()} / ${snap.limit.toLocaleString()}・その あと この スクリプトで ${since.toLocaleString()}）: のこり ${remaining.toLocaleString()}・こんかい つかう 上限 ${budget.toLocaleString()}（${repair ? `--repair: ${floor.toLocaleString()} クレジットは のこす` : `${snap.limit.toLocaleString()} の 1わりは のこす`}）`);
   } else if (limitArg) {
     planBudget(Number(limitArg), "--quota-limit");
   } else if (manifest.plan && has("dry-run")) {
@@ -340,19 +365,23 @@ async function main(): Promise<number> {
   }
 
   const done = new Set(manifest.hashes);
+  const redo = new Set((arg("redo") ?? "").split(",").filter(Boolean));
+  if (redo.size && !repair) { console.error("--redo は --repair と いっしょに"); return 2; }
   if (!has("blob")) {
     // public/tts に ない 音声は 手元の .data/tts から うつす（なければ「まだ ない」に もどす。お金を かけずに 手元から つくりなおせる）
     const pubAudio = (h: string) => path.join(process.cwd(), TTS_PUBLIC_DIR, ttsAudioKey(h));
     let copied = 0, missing = 0;
     for (const h of [...done]) {
-      if (existsSync(pubAudio(h))) continue;
+      if (redo.has(h)) { done.delete(h); continue; }
+      if (okMp3(pubAudio(h))) continue;
       const cached = path.join(process.cwd(), ".data", "tts", `${h}.mp3`);
-      if (existsSync(cached)) { await storage.put(ttsAudioKey(h), new Uint8Array(await readFile(cached))); copied++; }
-      else { done.delete(h); missing++; }
+      if (okMp3(cached)) { await storage.put(ttsAudioKey(h), new Uint8Array(await readFile(cached))); copied++; }
+      else { done.delete(h); missing++; redo.add(h); }
     }
     if (copied || missing) console.log(`   public/tts へ 手元から うつした ${copied}・手元にも ない ${missing}（つくりなおし）`);
   }
-  const pending = jobs.filter((j) => !done.has(j.hash));
+  const pending = jobs.filter((j) => !done.has(j.hash) && (!repair || redo.has(j.hash)));
+  if (repair) for (const j of pending) console.log(`   なおす: L${j.lessonNo} ${j.hash}「${j.text.slice(0, 60)}」`);
   const pendingChars = pending.reduce((a, j) => a + ttsChars(j.text), 0);
   console.log(`   置き場所: ${storage.description}・もう ある ${jobs.length - pending.length}・のこり ${pending.length} 文（${pendingChars.toLocaleString()} 文字）`);
 
@@ -407,7 +436,7 @@ async function main(): Promise<number> {
     const j = pending[idx];
     if (!j) return null;
     const file = path.join(cacheDir, `${j.hash}.mp3`);
-    const c = existsSync(file) ? 0 : ttsChars(j.text);
+    const c = okMp3(file) && !redo.has(j.hash) ? 0 : ttsChars(j.text);
     // プランが まだ わからない ときは さいしょの 1 文だけ（ヘッダーで 見つもる）
     if (Number.isFinite(budget) ? spent + c > budget : spent > 0) {
       if (Number.isFinite(budget)) stopReason = `上限（${budget.toLocaleString()} 文字）`;
@@ -423,7 +452,7 @@ async function main(): Promise<number> {
       const file = path.join(cacheDir, `${j.hash}.mp3`);
       try {
         let bytes: Uint8Array;
-        if (existsSync(file)) { bytes = new Uint8Array(await readFile(file)); reused++; }
+        if (okMp3(file) && !redo.has(j.hash)) { bytes = new Uint8Array(await readFile(file)); reused++; }
         else {
           const out = await synthesize(j.text, TTS_VOICE);
           bytes = out.bytes;
@@ -431,7 +460,7 @@ async function main(): Promise<number> {
           const n = ttsChars(j.text);
           if (manifest.quotaSnapshot) manifest.snapshotSpend = (manifest.snapshotSpend ?? Math.max(0, manifest.chars - manifest.quotaSnapshot.charsAt)) + (Number.isFinite(out.cost) ? out.cost : n);
           if (Number.isFinite(out.cost)) { const cr = (manifest.costRatio ??= { chars: 0, cost: 0 }); cr.chars += n; cr.cost += out.cost; }
-          await writeFile(file, bytes);
+          await writeWhole(file, bytes);
           made++;
           manifest.chars += ttsChars(j.text);
           usage[month] = (usage[month] ?? 0) + ttsChars(j.text);

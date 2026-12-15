@@ -21,7 +21,6 @@ export const ttsAudioKey = (hash: string) => `tts/audio/${hash}.mp3`;
  * やめた。しずかな ファイルは CDN が Range（iPhone の Safari）にも こたえる。
  */
 export const TTS_MANIFEST_URL = "/tts/manifest.json";
-export const ttsAudioUrl = (hash: string) => `/tts/audio/${hash}.mp3`;
 /**
  * 改善ループ 13: 音声が ある 文の 目じるし（ブラウザは manifest.json の かわりに これを よむ）。
  * 音声が 29,000 文に なり manifest.json が 725 KB（よわい 電波の スマホで 6 秒の 待ちを こえ、ブラウザの 声に なった）。
@@ -32,6 +31,12 @@ export const TTS_INDEX_KEY = "tts/index.txt";
 export const TTS_INDEX_URL = "/tts/index.txt";
 export const TTS_INDEX_ID_LEN = 6;
 export const ttsIndexId = (hash: string) => hash.slice(8, 11) + hash.slice(19, 22);
+/**
+ * 改善ループ 24: 中身を つくりなおした mp3（0 バイト 16 こ〈L944・L945〉・へんな 声 4 こ〈L14・L113・L134・L254〉）。ブラウザは 1年 もって いる
+ * （immutable）ので、まえの こわれた ものを つかわない ように URL を かえる。つくりなおしたら（--repair）ここに たす。
+ */
+const REMADE = new Set("11n0os sd7s6a r4b71w amgsba qjmuwn puqi25 wygqq1 022h8f e2pbn2 v5y29y 5v4f6e u06geo mgy78o dypovj rj1dqt y3knp2 jbuvr6 802104 anx948 7511uh".split(" "));
+export const ttsAudioUrl = (hash: string) => `/tts/audio/${hash}.mp3${REMADE.has(ttsIndexId(hash)) ? "?r=1" : ""}`;
 export function buildTtsIndex(hashes: Iterable<string>): string {
   const ids = new Set<string>();
   for (const h of hashes) if (/^[0-9a-z]{22}$/.test(h)) ids.add(ttsIndexId(h));
