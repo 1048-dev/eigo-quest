@@ -4,10 +4,12 @@
  */
 import { useEffect } from "react";
 import { reportClientError } from "@/components/common/ErrorReporter";
+import { isChunkError, reloadOnce } from "@/lib/device/freshPage";
 
 export default function GlobalError({ error, reset }: { error: Error & { digest?: string }; reset: () => void }) {
   useEffect(() => {
     reportClientError("boundary", error, error.digest);
+    reloadOnce(error);
   }, [error]);
   return (
     <html lang="ja">
@@ -15,7 +17,7 @@ export default function GlobalError({ error, reset }: { error: Error & { digest?
         <div role="alert" style={{ maxWidth: 420, margin: "64px auto", padding: 24, textAlign: "center", background: "#fff", borderRadius: 16 }}>
           <h1 style={{ fontSize: 20 }}>うまく ひらけなかったよ</h1>
           <p>もう いちど ためしてね。</p>
-          <button type="button" onClick={() => reset()} style={{ fontSize: 16, padding: "8px 20px", borderRadius: 12, border: "2px solid #2b2b2b", background: "#ffd54a" }}>もう いちど</button>
+          <button type="button" onClick={() => (isChunkError(error) ? window.location.reload() : reset())} style={{ fontSize: 16, padding: "8px 20px", borderRadius: 12, border: "2px solid #2b2b2b", background: "#ffd54a" }}>もう いちど</button>
         </div>
       </body>
     </html>

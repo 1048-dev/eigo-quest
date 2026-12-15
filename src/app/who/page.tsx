@@ -15,6 +15,7 @@ import { AUTH_LIMITS, ChildResponseSchema, type AuthMeResponse, type Child } fro
 import { shouldOfferCarryOver, type ServerTrialStatus } from "@/lib/offline/trialLog";
 import { avatarFor, fetchMe, fetchTrialStatus, gradeLabel, lockParentArea, notifyAccountChanged, startTrial, sendJson } from "@/lib/auth/client";
 import { hasAccountMark } from "@/lib/auth/accountMark";
+import { AwayCard } from "@/components/common/AwayCard";
 import { useK } from "@/lib/kana/KanaMode";
 
 export default function WhoPage() {
@@ -79,6 +80,15 @@ export default function WhoPage() {
           <Link href="/login" className="btn btn-coin mt-4 block w-full">{k("おうちの方：ログイン", "おうちの かた：ログイン")}</Link>
           <button type="button" onClick={trial} className="mt-4 text-sm font-bold text-[var(--ink-2)] underline underline-offset-4">ログイン しないで、おためしで あそぶ（きろくは べつに なるよ）</button>
         </section>
+      </div>
+    );
+  }
+  // 改善ループ 26: つながらない だけ。まえは「おためしで あそぶ」が いちばん 大きく、おすと Lesson 1 からの べつの きろくに なった
+  if (!me.loggedIn && hasAccountMark()) {
+    return (
+      <div className="pt-2">
+        <AwayCard testId="who-away" note="いまは つながらないよ。いままでの きろくは ちゃんと のこって いるよ。" onRetry={() => { setMe(null); load(); }}
+          practice={{ label: "ログイン しないで、おためしで あそぶ（きろくは べつに なるよ）", onClick: trial }} />
       </div>
     );
   }

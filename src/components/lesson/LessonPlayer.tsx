@@ -16,6 +16,7 @@ import { ConversationStep } from "@/components/lesson/ConversationStep";
 import { StandingFigure } from "@/components/characters/StandingArt";
 import { apiPost, isUnreachable, SAVE_TIMEOUT_MS } from "@/lib/api/client";
 import { OnlineRetry } from "@/components/common/OnlineRetry";
+import { hasAccountMark } from "@/lib/auth/accountMark";
 import { OtherChildCard } from "@/components/common/OtherChildCard";
 import { offlineLessonComplete } from "@/lib/offline/lessonComplete";
 import { recordLocalLesson } from "@/lib/offline/localProgress";
@@ -143,15 +144,19 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
     const trialRecord = (coins: number) => recordTrialLesson(lesson.lessonNo, { coins, logs: all });
     // 改善ループ 4: つながって はじめた レッスンで「offline」の 返事 ＝ サーバーの DB が いっしゅん とまった。きろくは 入って いない →
     // 電波が きれた ときと おなじく「もういちど おくる」（まえは「クリア！」と 出て きろくが きえて いた）
-    if (!r || isUnreachable(r) || (!offline && r.data.offline)) {
+    // 改善ループ 26: ログインした 子は、はじめから 電波が なかった レッスンでも おなじ（まえは「クリア！」と 出て きろくが 入らなかった）
+    const keep = !offline || hasAccountMark();
+    if (!r || isUnreachable(r) || (keep && r.data.offline)) {
       // FINAL 10: サーバーに つながって はじめた レッスンで、さいごに 電波が きれた → すぐに「きろくは のこらない」に せず、
       // 「もういちど おくる」（電波が もどったら 自動でも）。2回 おくっても サーバーは「クリアずみ」として あつかう
-      if (r && !offline) { setSaveFailed({ logs: all, speedBest, conversationFinished }); return; }
+      if (r && keep) { setSaveFailed({ logs: all, speedBest, conversationFinished }); return; }
       setSaveFailed(null);
       const off = offlineLessonComplete(lesson.lessonNo, { conversationFinished });
       setOffline(true); recordLocalLesson(lesson.lessonNo); trialRecord(off.reward.total); setResult(off); return;
     }
     setSaveFailed(null);
+    // はじめは 電波が なくても、いま サーバーに 入った → 「のこらないよ」と いわない
+    if (!r.data.offline) setOffline(false);
     if (r.data.offline) { setOffline(true); if (r.ok && r.data.ok) { recordLocalLesson(lesson.lessonNo); trialRecord(r.data.reward.total); } }
     setResult(r.ok ? r.data : { ...r.data, ok: false, reasonJa: r.data.reasonJa || r.error || "もういちど ためしてね。" });
   };

@@ -55,8 +55,9 @@ export function silentOptions(engine: "chromium" | "firefox" | "webkit", opts: L
 function silenceBrowser(browser: Browser): Browser {
   const newContext = browser.newContext.bind(browser);
   const newPage = browser.newPage.bind(browser);
-  browser.newContext = async (o) => { const c = await newContext(o); await c.addInitScript({ content: SILENCE_SCRIPT }); return c; };
-  browser.newPage = async (o) => { const p = await newPage(o); await p.addInitScript({ content: SILENCE_SCRIPT }); return p; };
+  // ループ 26: public/sw.js（電波なしの 1まい）が 入ると ctx.route が きかない ことが ある → たのまれた ときだけ 入れる
+  browser.newContext = async (o) => { const c = await newContext({ serviceWorkers: "block", ...o }); await c.addInitScript({ content: SILENCE_SCRIPT }); return c; };
+  browser.newPage = async (o) => { const p = await newPage({ serviceWorkers: "block", ...o }); await p.addInitScript({ content: SILENCE_SCRIPT }); return p; };
   return browser;
 }
 

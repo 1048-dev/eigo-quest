@@ -12,6 +12,7 @@ import { PageBody } from "@/components/layout/PageBody";
 import { ErrorReporter } from "@/components/common/ErrorReporter";
 import { TtsPreload } from "@/components/common/TtsPreload";
 import { InAppBrowserNote } from "@/components/common/InAppBrowserNote";
+import { OfflineHome } from "@/components/common/OfflineHome";
 import { HomeScreenMicNote } from "@/components/common/HomeScreenMicNote";
 
 /**
@@ -40,6 +41,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <KanaModeProvider>
           <ErrorReporter />
           <TtsPreload />
+          <OfflineHome />
           <ArtDefs />
           <FieldBackdrop />
           <main className="mx-auto max-w-3xl px-4 pt-4">

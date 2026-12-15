@@ -11,6 +11,8 @@ import { PeekCharacter } from "@/components/scene/Peek";
 import { Portrait } from "@/components/characters/CharacterArt";
 import { MonsterFigure } from "@/components/characters/MonsterArt";
 import { apiDelete, apiGet, isUnreachable } from "@/lib/api/client";
+import { hasAccountMark } from "@/lib/auth/accountMark";
+import { AwayCard } from "@/components/common/AwayCard";
 import { readLocalProgress } from "@/lib/offline/localProgress";
 import { DEFAULT_USER, MapResponseSchema, TreasureAlertResponseSchema, type MapResponse, type TreasureAlertResponse } from "@/lib/api/contracts";
 import { companionLine, OFFLINE_LINE } from "@/lib/game/companion";
@@ -40,6 +42,8 @@ async function loadOfflineMap(): Promise<typeof import("@/lib/offline").offlineM
 export default function MapPage() {
   const [data, setData] = useState<MapResponse | null>(null);
   const [loadFailed, setLoadFailed] = useState(false);
+  /** 改善ループ 26: ログインした 子の マップが とどかなかった（まえは Lesson 1 からの マップが 出て、きろくが きえた ように 見えた） */
+  const [away, setAway] = useState<MapResponse | null>(null);
   const [offline, setOffline] = useState(false);
   const [alert, setAlert] = useState<TreasureAlertResponse | null>(null);
   const k = useK();
@@ -65,6 +69,7 @@ export default function MapPage() {
         if (!alive) return;
         if (offlineMap) d = offlineMap(new Date(), readLocalProgress());
         else if (!usable) { setLoadFailed(true); return; }
+        if (hasAccountMark()) { setAway(d); return; }
       }
       // かわって いなければ そのまま（場所が うごかない ように）
       setData((prev) => (visit > 0 && JSON.stringify(prev) === JSON.stringify(d) ? prev : d));
@@ -77,6 +82,9 @@ export default function MapPage() {
     return () => { alive = false; };
   }, [visit]);
 
+  if (!data && away) {
+    return <AwayCard testId="map-away" note="いままでの きろくは ちゃんと のこって いるよ。" practice={{ label: "れんしゅうで あそぶ（Lesson 1 から・きろくは のこらない ことが あるよ）", onClick: () => { setData(away); setOffline(true); } }} />;
+  }
   if (!data && loadFailed) {
     return (
       <div className="p-8 text-center" role="alert">

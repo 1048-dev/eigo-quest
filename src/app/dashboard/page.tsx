@@ -9,6 +9,8 @@ import { MonsterFigure } from "@/components/characters/MonsterArt";
 import { Portrait } from "@/components/characters/CharacterArt";
 import { apiGet } from "@/lib/api/client";
 import { offlineDashboard } from "@/lib/offline";
+import { AwayCard } from "@/components/common/AwayCard";
+import { hasAccountMark } from "@/lib/auth/accountMark";
 import { DashboardResponseSchema, DEFAULT_USER, type DashboardResponse } from "@/lib/api/contracts";
 import { SKILL_LABELS_JA, SKILL_LABELS_KANA } from "@/lib/domain/mastery";
 import { useK, useKanaMode } from "@/lib/kana/KanaMode";
@@ -34,7 +36,8 @@ export default function DashboardPage() {
     const load = () => apiGet("/api/dashboard", DashboardResponseSchema).then((r) => {
       if (!alive) return;
       // 再読み込みに失敗しても、前回の正しいデータは消さない
-      if (r.ok) { setD(r.data); setOffline(!!r.data.offline); return; }
+      // DB が いっしゅん とまった ときの からっぽの データで、ログインした 子の 数を 上書きしない
+      if (r.ok && !(r.data.offline && hasAccountMark())) { setD(r.data); setOffline(!!r.data.offline); return; }
       // 届かないときは内蔵データで表示（前回の正しいデータがあればそれを残す）
       setD((prev) => prev ?? offlineDashboard());
       setOffline(true);
@@ -45,6 +48,9 @@ export default function DashboardPage() {
   }, []);
 
   if (!d) return <p className="rpg-title p-8 text-center text-xl">ステータスを よみこみちゅう…</p>;
+
+  // 改善ループ 26: ログインした 子に「0こ・🔒」の 画面を 見せない（きろくが きえた ように 見えた）
+  if (offline && d.lessonsCompleted === 0 && hasAccountMark()) return <AwayCard testId="page-away" note="いままでの きろくは ちゃんと のこって いるよ。" back={{ href: "/map", label: "マップへ" }} />;
 
   const user = d.user ?? DEFAULT_USER;
   const scores = d.scores;

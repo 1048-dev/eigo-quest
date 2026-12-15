@@ -9,10 +9,13 @@ import { YearlyView } from "@/components/yearly/YearlyView";
 import { loadYearlyTest } from "@/lib/yearly/catalog";
 import { loadYearlyState, type YearlyState } from "@/lib/yearly/client";
 import type { YearlyTest } from "@/lib/yearly/types";
+import { AwayCard } from "@/components/common/AwayCard";
+import { reloadOnce } from "@/lib/device/freshPage";
 
 export default function YearlyPage() {
   const [state, setState] = useState<YearlyState | null>(null);
   const [test, setTest] = useState<YearlyTest | null | undefined>(undefined);
+  const [failed, setFailed] = useState(false);
 
   useEffect(() => {
     let alive = true;
@@ -21,10 +24,11 @@ export default function YearlyPage() {
       setState(s);
       const t = await loadYearlyTest(s.stage);
       if (alive) setTest(t);
-    });
+    }).catch((e) => { if (alive && !reloadOnce(e)) setFailed(true); });
     return () => { alive = false; };
   }, []);
 
+  if (failed) return <AwayCard testId="load-failed" note="ちからだめしの もんだいを よみこめなかったよ。" back={{ href: "/map", label: "マップへ もどる" }} />;
   if (!state || test === undefined) return <p className="rpg-title p-8 text-center text-xl">ちからだめしを じゅんびちゅう…</p>;
   if (!test) {
     return (

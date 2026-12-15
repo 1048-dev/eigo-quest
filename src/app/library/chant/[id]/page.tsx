@@ -8,6 +8,8 @@ import { useParams } from "next/navigation";
 import { ChantView } from "@/components/library/ChantView";
 import { loadChant } from "@/lib/library/catalog";
 import { loadLibraryState, type LibraryState } from "@/lib/library/client";
+import { AwayCard } from "@/components/common/AwayCard";
+import { reloadOnce } from "@/lib/device/freshPage";
 import type { Chant } from "@/lib/library/types";
 
 export default function ChantPage() {
@@ -15,6 +17,7 @@ export default function ChantPage() {
   const id = String(params?.id ?? "");
   const [chant, setChant] = useState<Chant | null | undefined>(undefined);
   const [state, setState] = useState<LibraryState | null>(null);
+  const [failed, setFailed] = useState(false);
 
   useEffect(() => {
     let alive = true;
@@ -22,10 +25,11 @@ export default function ChantPage() {
       if (!alive) return;
       setChant(c);
       setState(st);
-    });
+    }, (e) => { if (alive && !reloadOnce(e)) setFailed(true); });
     return () => { alive = false; };
   }, [id]);
 
+  if (failed) return <AwayCard testId="load-failed" note="うたを よみこめなかったよ。" back={{ href: "/library", label: "としょかんへ もどる" }} />;
   if (chant === undefined || !state) return <p className="rpg-title p-8 text-center text-xl">うたを よみこみちゅう…</p>;
   if (!chant) {
     return (

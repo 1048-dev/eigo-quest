@@ -9,6 +9,8 @@ import { useParams } from "next/navigation";
 import { StoryView } from "@/components/library/StoryView";
 import { loadStory } from "@/lib/library/catalog";
 import { loadLibraryState, type LibraryState } from "@/lib/library/client";
+import { AwayCard } from "@/components/common/AwayCard";
+import { reloadOnce } from "@/lib/device/freshPage";
 import type { Story } from "@/lib/library/types";
 
 export default function StoryPage() {
@@ -16,6 +18,7 @@ export default function StoryPage() {
   const id = String(params?.id ?? "");
   const [story, setStory] = useState<Story | null | undefined>(undefined);
   const [state, setState] = useState<LibraryState | null>(null);
+  const [failed, setFailed] = useState(false);
 
   useEffect(() => {
     let alive = true;
@@ -23,10 +26,11 @@ export default function StoryPage() {
       if (!alive) return;
       setStory(s);
       setState(st);
-    });
+    }, (e) => { if (alive && !reloadOnce(e)) setFailed(true); });
     return () => { alive = false; };
   }, [id]);
 
+  if (failed) return <AwayCard testId="load-failed" note="おはなしを よみこめなかったよ。" back={{ href: "/library", label: "としょかんへ もどる" }} />;
   if (story === undefined || !state) return <p className="rpg-title p-8 text-center text-xl">おはなしを よみこみちゅう…</p>;
   if (!story) {
     return (

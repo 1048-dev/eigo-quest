@@ -8,6 +8,8 @@ import { useParams, useRouter } from "next/navigation";
 import { TalkView } from "@/components/library/TalkView";
 import { loadTalkTheme } from "@/lib/library/catalog";
 import { loadLibraryState, type LibraryState } from "@/lib/library/client";
+import { AwayCard } from "@/components/common/AwayCard";
+import { reloadOnce } from "@/lib/device/freshPage";
 import type { TalkTheme } from "@/lib/library/types";
 
 export default function TalkPage() {
@@ -16,6 +18,7 @@ export default function TalkPage() {
   const router = useRouter();
   const [theme, setTheme] = useState<TalkTheme | null | undefined>(undefined);
   const [state, setState] = useState<LibraryState | null>(null);
+  const [failed, setFailed] = useState(false);
 
   useEffect(() => {
     let alive = true;
@@ -23,10 +26,11 @@ export default function TalkPage() {
       if (!alive) return;
       setTheme(t);
       setState(st);
-    });
+    }, (e) => { if (alive && !reloadOnce(e)) setFailed(true); });
     return () => { alive = false; };
   }, [id]);
 
+  if (failed) return <AwayCard testId="load-failed" note="フリートークを よみこめなかったよ。" back={{ href: "/library", label: "としょかんへ もどる" }} />;
   if (theme === undefined || !state) return <p className="rpg-title p-8 text-center text-xl">フリートークを よみこみちゅう…</p>;
   if (!theme) {
     return (

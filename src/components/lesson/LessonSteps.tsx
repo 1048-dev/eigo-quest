@@ -21,6 +21,7 @@ import type { TimelineLesson } from "@/lib/teacher/timeline";
 import { GradeResponseSchema } from "@/lib/api/contracts";
 import { tidyNestedParens } from "@/lib/curriculum/tidyJa";
 import { isAway, playUncut, whenBack } from "@/lib/device/away";
+import { retryImport } from "@/lib/device/freshPage";
 
 export type Done = (logs?: AnswerLog[]) => void;
 /**
@@ -37,7 +38,7 @@ const NextBtn = ({ onClick, label = "つぎへ ▶" }: { onClick: () => void; la
 // ---------------------------------------------------------------------------
 // run8: バーチャル教室（先生の 絵・黒板・字幕・タイムライン）は 別の チャンク。最初の 読みこみを かるく するため。
 // ページの スクリプトが うごいた ときに すぐ 読みはじめる（レッスンの データを とる あいだに おわる ので まちが ふえない）
-const loadClassroom = () => import("@/components/teacher/VirtualClassroom");
+const loadClassroom = () => retryImport(() => import("@/components/teacher/VirtualClassroom"));
 if (typeof window !== "undefined") void loadClassroom().catch(() => undefined);
 const ClassroomLoading = () => <div className="card p-6 text-center text-sm font-bold text-[var(--ink-2)]">👩‍🏫 せんせいを よんでいるよ…</div>;
 const VirtualClassroom = dynamic(() => loadClassroom().then((m) => m.VirtualClassroom), { ssr: false, loading: ClassroomLoading });

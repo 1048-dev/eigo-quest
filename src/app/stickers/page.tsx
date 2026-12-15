@@ -10,6 +10,8 @@ import { HeroScene } from "@/components/scene/HeroScene";
 import { OfflineNote } from "@/components/common/OfflineNote";
 import { apiGet, isUnreachable } from "@/lib/api/client";
 import { offlineMap } from "@/lib/offline";
+import { AwayCard } from "@/components/common/AwayCard";
+import { hasAccountMark } from "@/lib/auth/accountMark";
 import { readLocalProgress } from "@/lib/offline/localProgress";
 import { MapResponseSchema } from "@/lib/api/contracts";
 import { useKanaMode } from "@/lib/kana/KanaMode";
@@ -44,6 +46,9 @@ export default function StickersPage() {
   }, []);
 
   if (!cleared) return <p className="rpg-title p-8 text-center text-xl">シールちょうを ひらいているよ…</p>;
+
+  // 改善ループ 26: ログインした 子に「0こ・🔒」の 画面を 見せない（きろくが きえた ように 見えた）
+  if (offline && hasAccountMark()) return <AwayCard testId="page-away" note="いままでの きろくは ちゃんと のこって いるよ。" back={{ href: "/map", label: "マップへ" }} />;
 
   const got = stickers.filter((s) => cleared.has(s.lessonNo));
   const byLesson = new Map(stickers.map((s) => [s.lessonNo, s]));

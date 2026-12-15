@@ -9,6 +9,8 @@ import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { HeroScene } from "@/components/scene/HeroScene";
 import { OfflineNote } from "@/components/common/OfflineNote";
+import { AwayCard } from "@/components/common/AwayCard";
+import { hasAccountMark } from "@/lib/auth/accountMark";
 import { useOnReturn } from "@/components/common/useOnReturn";
 import { CompanionBubble } from "@/components/game/CompanionBubble";
 import { Portrait } from "@/components/characters/CharacterArt";
@@ -70,6 +72,9 @@ export default function LibraryPage() {
   const readIds = useMemo(() => (state ? readStoryIds(state.local) : new Set<string>()), [state]);
 
   if (!state) return <p className="rpg-title p-8 text-center text-xl">としょかんを よみこみちゅう…</p>;
+
+  // 改善ループ 26: ログインした 子に「0こ・🔒」の 画面を 見せない（きろくが きえた ように 見えた）
+  if (state.offline && hasAccountMark()) return <AwayCard testId="page-away" note="いままでの きろくは ちゃんと のこって いるよ。" back={{ href: "/map", label: "マップへ" }} />;
 
   const reached = state.reachedLesson;
   const stories = LIBRARY_INDEX.stories;

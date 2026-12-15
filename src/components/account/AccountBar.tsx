@@ -68,6 +68,14 @@ export function AccountBar() {
 
   const child = me.loggedIn ? me.children.find((c) => c.id === me.selectedChildId) : undefined;
 
+  // 改善ループ 26: ログインした 子の 端末で つながらない だけ → 「おためしモード・とうろく」と いわない
+  if (!me.loggedIn && hasAccountMark()) {
+    return (
+      <div className={`${BAR_BOX} border-[var(--gold)]/50 bg-black/40 px-3 py-1.5 text-xs backdrop-blur`}>
+        <span className="inline-flex items-center gap-1.5 font-bold text-[var(--on-dark-2)]"><span className="h-1.5 w-1.5 rounded-full bg-[var(--volt)]" aria-hidden />いまは つながりにくいよ</span>
+      </div>
+    );
+  }
   if (!me.loggedIn || !child) {
     return (
       <div className={`${BAR_BOX} lt-stack justify-between border-[var(--gold)]/50 bg-black/40 px-3 py-1.5 text-xs backdrop-blur`}>

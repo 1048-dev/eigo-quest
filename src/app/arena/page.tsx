@@ -9,6 +9,8 @@ import { MonsterFigure } from "@/components/characters/MonsterArt";
 import { Portrait } from "@/components/characters/CharacterArt";
 import { apiGet } from "@/lib/api/client";
 import { offlineMap } from "@/lib/offline";
+import { AwayCard } from "@/components/common/AwayCard";
+import { hasAccountMark } from "@/lib/auth/accountMark";
 import { readLocalProgress } from "@/lib/offline/localProgress";
 import { MapResponseSchema, type MapResponse } from "@/lib/api/contracts";
 import { COIN_RULES } from "@/lib/domain/config";
@@ -44,6 +46,9 @@ export default function ArenaPage() {
   }, []);
 
   if (!arenas) return <p className="rpg-title p-8 text-center text-xl">アリーナを よみこみちゅう…</p>;
+
+  // 改善ループ 26: ログインした 子に「0こ・🔒」の 画面を 見せない（きろくが きえた ように 見えた）
+  if (offline && hasAccountMark()) return <AwayCard testId="page-away" note="いままでの きろくは ちゃんと のこって いるよ。" back={{ href: "/map", label: "マップへ" }} />;
 
   // 改善ループ 2: あたらしく ひらいた アリーナを 上に。まだの アリーナは つぎの 2つ だけ 見せる（まえは 古い じゅんで 🔒 も ぜんぶ ならび、スマホで 画面 20まい ぶん）
   const all = arenas.map((a, i) => ({ a, i }));

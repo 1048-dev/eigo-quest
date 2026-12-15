@@ -13,6 +13,9 @@ import { StandingFigure } from "@/components/characters/StandingArt";
 import { apiPost, isUnreachable, SAVE_TIMEOUT_MS } from "@/lib/api/client";
 import { playItemAudio } from "@/lib/speech/tts";
 import { OnlineRetry } from "@/components/common/OnlineRetry";
+import { AwayCard } from "@/components/common/AwayCard";
+import { hasAccountMark } from "@/lib/auth/accountMark";
+import { reloadOnce } from "@/lib/device/freshPage";
 import { OtherChildCard } from "@/components/common/OtherChildCard";
 import { clearTestResume, loadTestResume, saveTestResume, testResumeKey, type TestAnswer, type TestResume } from "@/lib/offline/testResume";
 import { loadOfflineTestStart, loadOfflineTestSubmit, prefetchOfflineTest } from "@/lib/offline/tests";
@@ -54,14 +57,17 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
   const [submitting, setSubmitting] = useState(initial?.submitting ?? false);
   const [offline, setOffline] = useState(!!initial?.session.offline);
   const [submitFailed, setSubmitFailed] = useState(!!initial?.submitFailed);
+  /** 改善ループ 26: 問題が サーバーから とどかなかった（ログインした 子には、だまって きろくの のこらない テストを はじめない） */
+  const [startFailed, setStartFailed] = useState(false);
   const k = useK();
   const mode = arenaMode as ArenaMode | undefined;
 
-  const start = useCallback(() => {
+  const start = useCallback((practice = false) => {
     // 改善ループ 3: まえの 問題も けす（「もういちど！」の あと、あたらしい 問題が とどくまで まえの 1問めが 見えて、こたえると ずれた）
     setSession(null);
-    setResult(null); setIdx(0); setAnswers([]); setError(null); setSubmitFailed(false); setResume(null);
-    apiPost(`/api/tests/${encodeURIComponent(assessmentId)}/start`, TestStartResponseSchema, { arenaMode, reviewAlertId }).then(async (res) => {
+    setResult(null); setIdx(0); setAnswers([]); setError(null); setSubmitFailed(false); setResume(null); setStartFailed(false);
+    apiPost(`/api/tests/${encodeURIComponent(assessmentId)}/start`, TestStartResponseSchema, { arenaMode, reviewAlertId }, { timeoutMs: 10_000, retries: 1 }).then(async (res) => {
+      if (!practice && (isUnreachable(res) || res.data.offline) && hasAccountMark()) { setStartFailed(true); return; }
       // サーバーに届かない → 同じ問題をブラウザで作って、そのまま挑戦できる（範囲の ワールドの JSON を あとから 読む）
       const r = isUnreachable(res) ? { ...res, ok: true, error: null, data: await loadOfflineTestStart(assessmentId, { arenaMode: mode }) } : res;
       const a = r.data.assessment;
@@ -71,7 +77,7 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
       if (!r.data.offline && r.data.learnerRef) setResume(loadTestResume({ ref: r.data.learnerRef, key: resumeKey }));
       // run10 P4: とちゅうで 電波が なくなっても ブラウザで 採点できるように、範囲の データを 先に 読んでおく
       void prefetchOfflineTest(assessmentId).catch(() => undefined);
-    });
+    }).catch((e) => { if (!reloadOnce(e)) setStartFailed(true); }); // ブラウザで 問題を 作る データも とどかない（まえは「じゅんびちゅう…」の まま）
   }, [assessmentId, arenaMode, reviewAlertId, mode, resumeKey]);
 
   useKeepAwake(!!session && !result && !resume);
@@ -92,13 +98,16 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
     (async () => {
       // 「きろくしないで さいてんだけ」: サーバーに おくらず ブラウザで 採点
       if (opts.localOnly) return local();
+      // はじめから 電波なしで 作った アリーナ・おたからは、サーバーが べつの 問題を えらんで 採点が ずれる → ここで 採点
+      if (s.offline && /^(arena|treasure)-/.test(assessmentId)) return local();
+      const keep = !s.offline || hasAccountMark();
       const res = await apiPost(`/api/tests/${encodeURIComponent(assessmentId)}/submit`, TestSubmitResponseSchema,
         { seed: s.seed, arenaMode, reviewAlertId, answers: next, askedKeys, learnerRef: s.offline ? undefined : s.learnerRef, retry: opts.retry }, { timeoutMs: SAVE_TIMEOUT_MS });
       // 改善ループ 4: つながって はじめた テストで「offline」の 返事 ＝ サーバーの DB が いっしゅん とまった（きろくは 入って いない）→ もういちど
-      if (!isUnreachable(res) && (s.offline || !res.data.offline)) return res;
+      if (!isUnreachable(res) && (!keep || !res.data.offline)) return res;
       // FINAL 10: サーバーに つながって はじめた テストで、さいごに 電波が きれた → きろくを のこす ために「もういちど さいてん」
       // （まえは ブラウザで 採点して「きろくは のこらない」に なり、ログインした 子の ごうかく〈ボス など〉が きえて いた）
-      if (!s.offline) return null;
+      if (keep) return null;
       // おためしモード（はじめから サーバーなし）: ブラウザで 採点（記録はされない）
       return local();
     })()
@@ -107,6 +116,8 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
         // はじめた 子と ちがう 子が えらばれて いる: きろくして いない。「つづきから」の ために こたえは のこす
         if (r.data.code === "OTHER_CHILD") { setOtherChild(true); return; }
         clearTestResume(s.learnerRef);
+        // 改善ループ 26: はじめは 電波が なくても、いま サーバーに 入った → 「のこらないよ」と いわない
+        if (!r.data.offline) setOffline(false);
         if (r.data.offline) {
           setOffline(true);
           // おためしモードで 合格 → この ブラウザの マップに だけ 反映（アリーナ・お宝は マップに 出ないので のぞく）
@@ -135,6 +146,10 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
   }, [session, idx, answers, submit, resumeKey]);
 
   if (error) return <div className="card p-6 text-center"><p className="text-lg font-bold">{error}</p><Link className="btn btn-primary mt-4 inline-block" href="/map">マップへ</Link></div>;
+  if (startFailed) {
+    return <AwayCard testId="test-start-failed" note="もんだいが とどかなかったよ。でんぱの ある ところで もういちど つないでね。" retryLabel="もういちど つなぐ" onRetry={() => start()}
+      back={{ href: "/map", label: "マップへ" }} practice={{ label: "れんしゅうだけ する（きろくは のこらない ことが あるよ）", onClick: () => start(true) }} />;
+  }
   if (!session) return <p className="p-8 text-center">じゅんびちゅう…</p>;
   const kind = session.assessment.kind;
   if (otherChild) return <OtherChildCard />;
@@ -149,7 +164,7 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
         <h2 className="font-title mt-2 text-xl text-[var(--gold-dark)]">でんぱが とどかないみたい</h2>
         <p className="mt-2 text-[var(--ink-2)]">こたえは ぜんぶ のこっているよ。つながったら「もういちど さいてん」を おしてね。</p>
         <button className="btn btn-coin mt-4 w-full" onClick={() => submit(answers, { retry: true })}>もういちど さいてん</button>
-        {!session.offline && (
+        {(!session.offline || hasAccountMark()) && (
           <button className="mt-3 text-sm font-bold text-[var(--ink-2)] underline underline-offset-4" onClick={() => submit(answers, { localOnly: true })}>
             きろくしないで さいてんだけ する
           </button>
@@ -205,7 +220,7 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
         {result.passed && result.unlocksLesson && result.dayDone && <p className="card p-4 text-center font-bold">きょうの レッスンは ここまで！ また あした あそぼうね。</p>}
         {result.passed && result.unlocksLesson && !result.dayDone && <Link className="btn btn-coin block w-full text-center" href={`/lesson/${result.unlocksLesson}`} data-testid="test-next-lesson">Lesson {result.unlocksLesson} へ すすむ ▶</Link>}
         <div className="flex gap-3">
-          {(!result.passed || kind === "ARENA") && <button className="btn btn-coin flex-1" onClick={start}>{kind === "ARENA" ? "もういっしゅう！" : "もういちど！"}</button>}
+          {(!result.passed || kind === "ARENA") && <button className="btn btn-coin flex-1" onClick={() => start()}>{kind === "ARENA" ? "もういっしゅう！" : "もういちど！"}</button>}
           <Link className="btn btn-primary flex-1 text-center" href="/map">マップへ</Link>
         </div>
       </div>

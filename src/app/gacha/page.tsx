@@ -15,6 +15,8 @@ import { CompanionBubble } from "@/components/game/CompanionBubble";
 import { propArt } from "@/lib/art/renderedArt";
 import { apiGet, apiPost, isUnreachable } from "@/lib/api/client";
 import { offlineGacha } from "@/lib/offline";
+import { AwayCard } from "@/components/common/AwayCard";
+import { hasAccountMark } from "@/lib/auth/accountMark";
 import { CollectionResponseSchema, GachaResponseSchema, type CollectionResponse, type GachaResponse } from "@/lib/api/contracts";
 import { GACHA_RULES } from "@/lib/domain/config";
 import { MONSTERS, MONSTER_COUNT, RARITIES, RARITY_STYLE, resolveMonster, type Rarity } from "@/lib/game/monsters";
@@ -88,6 +90,9 @@ export default function GachaPage() {
   const got = result?.monster ? resolveMonster(result.monster.id) : null;
   const summonCircle = propArt("summon-circle");
   const sel = selected ? resolveMonster(selected) : null;
+
+  // 改善ループ 26: ログインした 子に「ずかん 0・コイン 0」を 見せない（きろくが きえた ように 見えた）
+  if (offline && loaded && ownedCount === 0 && !result && hasAccountMark()) return <AwayCard testId="page-away" note="いままでの きろくは ちゃんと のこって いるよ。" back={{ href: "/map", label: "マップへ" }} />;
 
   return (
     <div className="space-y-5">
