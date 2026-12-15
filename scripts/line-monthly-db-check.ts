@@ -153,7 +153,7 @@ async function flow() {
   check("DB: 配信2行（DRY_RUN・30日後に期限切れ）", rows.length === 2 && rows.every((r) => r.status === "DRY_RUN" && r.expiresAt.getTime() > Date.now() + 29 * 86_400_000), rows.map((r) => r.status));
 
   // 4. /d/<token>
-  const token = urls[0]?.split("/d/")[1] ?? "x";
+  const token = urls[0]?.split("/d/")[1]?.split("?")[0] ?? "x";
   const page = await fetch(`${BASE}/d/${token}`);
   const html = await page.text();
   check("/d/<token>: 200・お子さまの名前とボタン", page.status === 200 && html.includes("はる") && html.includes(`/d/${token}/report`), page.status);

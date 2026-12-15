@@ -87,7 +87,7 @@ async function seedChild(id: string, parentId: string, nickname: string, lessons
   }
 }
 const deliveries = () => db.table("reportDelivery");
-const tokenFromUrl = (url: string) => url.split("/d/")[1]!;
+const tokenFromUrl = (url: string) => url.split("/d/")[1]!.split("?")[0]!;
 
 // ---------------------------------------------------------------------------
 describe("月間レポートの中身", () => {

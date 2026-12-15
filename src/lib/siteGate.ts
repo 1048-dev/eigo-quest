@@ -9,6 +9,7 @@
  * middleware（Edge）でも Node でも 動くよう、Web Crypto（crypto.subtle）だけを 使う。合い言葉は ログに 出さない。
  */
 import { cookieSecure } from "./cookieSecure";
+import { externalBrowserUrl, inAppBrowser } from "./device/inApp";
 
 export const GATE_COOKIE = "eq_site_gate";
 export const GATE_TTL_MS = 30 * 86_400_000; // 30日
@@ -106,8 +107,11 @@ function escapeHtml(s: string): string {
 
 export type GateNotice = "wrong" | "too-many" | null;
 
-/** 合い言葉の 画面（JS なし・外の ファイルなしで 出せる HTML） */
-export function gatePageHtml(nextPath: string, notice: GateNotice = null): string {
+/** 合い言葉の 画面（JS なし・外の ファイルなしで 出せる HTML）。ua = 改善ループ 23: LINE の 中なら いつもの ブラウザで ひらく ボタン */
+export function gatePageHtml(nextPath: string, notice: GateNotice = null, ua: string | null = null): string {
+  const line = inAppBrowser(ua) === "line"
+    ? `<p class="line">LINEの中で開いています。マイクや声が使えないことがあるので、いつものブラウザで開いてください。<br><a href="${escapeHtml(externalBrowserUrl(safeNextPath(nextPath)))}">いつものブラウザで開く</a></p>`
+    : "";
   const message =
     notice === "wrong"
       ? `<p class="err" role="alert">合い言葉が ちがいます。もう一度 入力してください。</p>`
@@ -132,13 +136,15 @@ button{margin-top:16px;width:100%;font-size:1rem;padding:12px;border:0;border-ra
 .err{color:#b91c1c;font-weight:600}
 .guide{margin:18px 0 0;text-align:center;font-size:.95rem}
 .guide a{color:#2563eb;font-weight:700}
+.line{background:#fef3c7;border-radius:10px;padding:10px 12px;font-size:.95rem}
+.line a{color:#1d4ed8;font-weight:700}
 </style>
 </head>
 <body>
 <main>
 <h1>試験公開中です</h1>
 <p>試験公開中です。合い言葉を入力してください。</p>
-${message}
+${line}${message}
 <form method="post" action="${GATE_LOGIN_PATH}">
 <input type="hidden" name="next" value="${escapeHtml(nextPath)}">
 <label for="eq-gate-password">合い言葉</label>

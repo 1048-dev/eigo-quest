@@ -235,12 +235,14 @@ async function main(): Promise<number> {
   }
 
   const { LESSONS } = await import("@/lib/curriculum");
-  const { allTtsJobs, ttsChars } = await import("@/lib/speech/ttsPlan");
+  const { allTtsJobs, LATER_KINDS, ttsChars } = await import("@/lib/speech/ttsPlan");
+  const { extraTtsLines } = await import("@/lib/speech/ttsExtra");
   const from = num("from", 1);
   const to = num("to", Number.MAX_SAFE_INTEGER);
   const lessons = LESSONS.filter((l) => l.lessonNo >= from && l.lessonNo <= to);
   const t0 = Date.now();
-  const jobs = allTtsJobs(lessons);
+  // 改善ループ 23: まとめ・としょかん・ちからだめしの 文も
+  const jobs = allTtsJobs(lessons, await extraTtsLines());
   const totalChars = jobs.reduce((a, j) => a + ttsChars(j.text), 0);
   console.log(`▶ エマ先生の 声（${TTS_VOICE.voiceName}・${TTS_VOICE.modelId}）: レッスン ${lessons.length}・文 ${jobs.length}・${totalChars.toLocaleString()} 文字（計算 ${((Date.now() - t0) / 1000).toFixed(1)} 秒）`);
   const byKind = new Map<string, { n: number; c: number }>();
@@ -359,7 +361,7 @@ async function main(): Promise<number> {
   // 改善ループ 22: noConv = かいわ（2027-01 に つくる）を のぞいた そろいかた（ループ 21 までの 数と おなじ もの）
   const coverage = (set: Set<string>, noConv = false) => {
     const byLesson = new Map<number, boolean>();
-    for (const j of jobs) if (!noConv || j.kind !== "conversation") byLesson.set(j.lessonNo, (byLesson.get(j.lessonNo) ?? true) && set.has(j.hash));
+    for (const j of jobs) if (!noConv || !LATER_KINDS.has(j.kind)) byLesson.set(j.lessonNo, (byLesson.get(j.lessonNo) ?? true) && set.has(j.hash));
     let full = 0, upto = 0, contiguous = true;
     for (const l of lessons) {
       const ok = byLesson.get(l.lessonNo) ?? true;
@@ -479,7 +481,7 @@ async function main(): Promise<number> {
   console.log(`   つくった ${made}・手元から アップロード ${reused}・失敗 ${failed}・のこり ${pending.length - idx} 文`);
   console.log(`   つかった 文字（数えた もの）: ${spent.toLocaleString()}${costHeaderSum ? `・ElevenLabs の character-cost の 合計: ${costHeaderSum.toLocaleString()}` : ""}${after ? `・ElevenLabs の 記録: ${after.used.toLocaleString()} / ${after.limit.toLocaleString()}` : ""}`);
   const cn = coverage(done, true);
-  console.log(`   音声が そろった レッスン: ${c.full} / ${lessons.length}（L1〜L${c.upto} まで つづけて）・かいわ いがい: ${cn.full}（L1〜L${cn.upto}）・manifest ${done.size} 文`);
+  console.log(`   音声が そろった レッスン: ${c.full} / ${lessons.length}（L1〜L${c.upto} まで つづけて）・かいわ・としょかん など いがい: ${cn.full}（L1〜L${cn.upto}）・manifest ${done.size} 文`);
   if (stopReason) console.log(`   やめた わけ: ${stopReason}（もう一度 npm run tts:generate で つづきから）`);
   if (fatal) { console.error(`✖ ${(fatal as Error).message}`); return 1; }
   return failed ? 1 : 0;

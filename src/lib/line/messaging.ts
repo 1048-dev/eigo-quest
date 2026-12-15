@@ -9,6 +9,7 @@
  * 注意: LINE ログインのユーザーID と Messaging API のユーザーID は、2つのチャネルが同じ「プロバイダー」に
  * あるときだけ同じになる。かならず同じプロバイダーの下に作ること（README）。
  */
+import { externalBrowserUrl } from "@/lib/device/inApp";
 import { createHmac, randomUUID, timingSafeEqual } from "node:crypto";
 import { summaryLinesJa, type ReportSummary } from "@/lib/report/monthlyReport";
 
@@ -107,7 +108,7 @@ function bubble(item: DeliveryMessageItem) {
     footer: {
       type: "box",
       layout: "vertical",
-      contents: [{ type: "button", style: "primary", color: LINE_GREEN, action: { type: "uri", label: LINE_BUTTON_LABEL, uri: item.url } }],
+      contents: [{ type: "button", style: "primary", color: LINE_GREEN, action: { type: "uri", label: LINE_BUTTON_LABEL, uri: externalBrowserUrl(item.url) } }],
     },
   };
 }

@@ -12,7 +12,12 @@ import { speechSentences } from "./voice";
 import { conversationTtsLines, pickConversationPartner } from "@/lib/conversation/engine";
 import type { LessonConversation } from "@/lib/domain/types";
 
-export type TtsJobKind = "segment" | "word" | "praise" | "conversation";
+/** recap・library・yearly = 改善ループ 23: レッスンの そとの 文（ttsExtra.ts） */
+export type TtsJobKind = "segment" | "word" | "praise" | "conversation" | "recap" | "library" | "yearly";
+/** 2027-01 に つくる もの（「そろった レッスン」の 数に 入れない） */
+export const LATER_KINDS: ReadonlySet<TtsJobKind> = new Set(["conversation", "recap", "library", "yearly"]);
+
+export interface ExtraTtsLine { text: string; lessonNo: number; kind: TtsJobKind }
 
 export interface TtsJob {
   hash: string;
@@ -57,8 +62,8 @@ export function lessonTtsJobs(lesson: TimelineLesson, seen: Set<string> = new Se
   return out;
 }
 
-/** ぜんぶの レッスンの 文（レッスンの じゅんばん。ほめことばは さいしょ） */
-export function allTtsJobs(lessons: readonly TimelineLesson[]): TtsJob[] {
+/** ぜんぶの レッスンの 文（レッスンの じゅんばん。ほめことばは さいしょ）。extra = その レッスンの あとに 入れる レッスンの そとの 文 */
+export function allTtsJobs(lessons: readonly TimelineLesson[], extra: readonly ExtraTtsLine[] = []): TtsJob[] {
   const seen = new Set<string>();
   const out: TtsJob[] = [];
   const first = lessons[0]?.lessonNo ?? 1;
@@ -69,7 +74,18 @@ export function allTtsJobs(lessons: readonly TimelineLesson[]): TtsJob[] {
     seen.add(hash);
     out.push({ hash, text, lessonNo: first, kind: "praise" });
   }
-  for (const l of lessons) out.push(...lessonTtsJobs(l, seen));
+  const extraOf = new Map<number, ExtraTtsLine[]>();
+  for (const e of extra) { const a = extraOf.get(e.lessonNo); if (a) a.push(e); else extraOf.set(e.lessonNo, [e]); }
+  for (const l of lessons) {
+    out.push(...lessonTtsJobs(l, seen));
+    for (const e of extraOf.get(l.lessonNo) ?? []) {
+      const text = speakTtsText(e.text, "en");
+      const hash = ttsHash(text);
+      if (!hash || seen.has(hash) || !/[\p{L}\p{N}]/u.test(text)) continue;
+      seen.add(hash);
+      out.push({ hash, text, lessonNo: l.lessonNo, kind: e.kind });
+    }
+  }
   return out;
 }
 

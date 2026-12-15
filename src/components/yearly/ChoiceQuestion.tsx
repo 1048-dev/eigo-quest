@@ -8,12 +8,27 @@
 import { useEffect, useRef, useState } from "react";
 import { YEARLY_RULES } from "@/lib/domain/config";
 import { browserSynth } from "@/lib/speech/voice";
+import { stopSpeech } from "@/lib/speech/tts";
+import { loadTtsManifest, playTtsUrl, ttsUrlNow } from "@/lib/speech/ttsAudio";
+import { speakTtsText } from "@/lib/speech/ttsKey";
+import { choiceSpeech, canUseRecorded, yearlyItemLines } from "@/lib/yearly/audio";
 import type { ChoiceItem, ReadingPassage } from "@/lib/yearly/types";
 import { onAway } from "@/lib/device/away";
 
+export { choiceSpeech };
+
 const NUM = ["1", "2", "3", "4"];
 
-function say(text: string, pitch = 1, rate = 0.9): Promise<void> {
+const mp3Of = (text: string) => ttsUrlNow(speakTtsText(text, "en"));
+
+/** 改善ループ 23: recorded = エマ先生の 声（mp3）で。ならせなければ ブラウザの 声 */
+async function say(text: string, pitch = 1, rate = 0.9, recorded = false): Promise<void> {
+  const url = recorded ? mp3Of(text) : null;
+  if (url && (await playTtsUrl(url, rate).done)) return;
+  return browserSay(text, pitch, rate);
+}
+
+function browserSay(text: string, pitch: number, rate: number): Promise<void> {
   return new Promise((resolve) => {
     const synth = browserSynth();
     if (!synth) return resolve();
@@ -32,15 +47,6 @@ function say(text: string, pitch = 1, rate = 0.9): Promise<void> {
 }
 const pause = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
-/**
- * run19 P1: ステージ1 の 選択肢の 🔊 で 読む 英語。あなうめ（「I like ( ). They are sweet.」）は その 選択肢を 入れた 文を、
- * 会話（「A: How are you? B: ( )」）は A: B: を とって 読む。ほかは 選択肢 そのまま
- */
-export function choiceSpeech(item: Pick<ChoiceItem, "prompt" | "skill">, choice: string): string {
-  if (item.skill !== "reading" || !item.prompt || !/\(\s*\)/.test(item.prompt)) return choice;
-  return item.prompt.replace(/\(\s*\)/, choice).replace(/\b[AB]:\s*/g, "").replace(/\s+/g, " ").trim();
-}
-
 export function ChoiceQuestion({ item, stage, passage, picked, onPick }: {
   item: ChoiceItem;
   stage: number;
@@ -54,11 +60,19 @@ export function ChoiceQuestion({ item, stage, passage, picked, onPick }: {
   const turn = useRef(0);
   useEffect(() => {
     alive.current = true;
-    return () => { alive.current = false; if (typeof window !== "undefined") window.speechSynthesis?.cancel(); };
+    return () => { alive.current = false; stopSpeech(); };
   }, []);
 
+  // 改善ループ 23: ブラウザの 声も mp3 も ない（LINE の 中の ブラウザ など）→ きこえないまま こたえさせず、ひらきなおして もらう
+  const [noSound, setNoSound] = useState(false);
+  useEffect(() => {
+    if (item.skill !== "listening") return;
+    let on = true;
+    void loadTtsManifest().then(() => { if (on) setNoSound(!browserSynth() && !canUseRecorded(yearlyItemLines(item, stage), (t) => !!mp3Of(t), false)); });
+    return () => { on = false; };
+  }, [item, stage]);
+
   const listening = item.skill === "listening";
-  const readChoices = listening && item.format === "response" && stage <= 2;
   const soundChoices = stage === 1 && item.format !== "picture";
   const left = YEARLY_RULES.playsPerItem - plays;
 
@@ -68,12 +82,12 @@ export function ChoiceQuestion({ item, stage, passage, picked, onPick }: {
     const mine = () => alive.current && turn.current === id;
     setPlays((p) => p + 1);
     setPlaying(true);
-    window.speechSynthesis?.cancel();
+    stopSpeech();
     // 改善ループ 7: きいて いる とちゅうで 画面が かくれた（電話 など）→ とめて、きいた 回数に 入れない
     const off = onAway((away) => {
       if (!away || !mine()) return;
       turn.current++;
-      window.speechSynthesis?.cancel();
+      stopSpeech();
       setPlays((p) => p - 1);
       setPlaying(false);
     });
@@ -82,21 +96,13 @@ export function ChoiceQuestion({ item, stage, passage, picked, onPick }: {
   };
 
   const readAll = async (mine: () => boolean) => {
-    for (const line of item.audio ?? []) {
+    const lines = yearlyItemLines(item, stage);
+    const recorded = canUseRecorded(lines, (t) => !!mp3Of(t), !!browserSynth());
+    for (const l of lines) {
+      if (l.before) await pause(l.before);
       if (!mine()) return;
-      await say(line.en, line.speaker === "B" ? 1.35 : line.speaker === "A" ? 0.9 : 1);
-      await pause(350);
-    }
-    if ((item.format === "dialog" || item.format === "passage") && item.prompt) {
-      await pause(400);
-      if (mine()) await say(`Question. ${item.prompt}`);
-    }
-    if (readChoices) {
-      for (const [i, c] of item.choices.entries()) {
-        await pause(300);
-        if (!mine()) return;
-        await say(`${NUM[i]}. ${c}`);
-      }
+      await say(l.en, l.pitch, 0.9, recorded);
+      if (l.after) await pause(l.after);
     }
   };
 
@@ -109,6 +115,8 @@ export function ChoiceQuestion({ item, stage, passage, picked, onPick }: {
           {playing ? "🔊 きいてね…" : left > 0 ? `▶ きく（のこり ${left} かい）` : "もう きけないよ。えらんでね"}
         </button>
       )}
+
+      {listening && noSound && <p className="rounded-xl bg-black/25 p-2 text-center text-sm font-bold" role="status" data-testid="yearly-no-sound">🔇 この ブラウザでは おとが でないよ。Safari か Chrome で ひらいてね。</p>}
 
       {passage && (
         <article className="rounded-xl border border-[var(--gold)]/40 bg-black/25 p-3" aria-label={passage.title}>
@@ -159,7 +167,7 @@ export function ChoiceQuestion({ item, stage, passage, picked, onPick }: {
             // run19 P1: ステージ1（1・2年）は 字を よめなくても こたえられる（えらぶ まえに 🔊で きける）
             return (
               <div key={i} className="flex items-center gap-2">
-                <button type="button" className="btn shrink-0 bg-[var(--surface)] px-3" disabled={playing} onClick={() => { window.speechSynthesis?.cancel(); void say(choiceSpeech(item, c)); }} aria-label={`${NUM[i]}ばんを きく`} data-testid="yearly-choice-audio">🔊</button>
+                <button type="button" className="btn shrink-0 bg-[var(--surface)] px-3" disabled={playing} onClick={() => { stopSpeech(); void say(choiceSpeech(item, c), 1, 0.9, true); }} aria-label={`${NUM[i]}ばんを きく`} data-testid="yearly-choice-audio">🔊</button>
                 <div className="flex-1">{pick}</div>
               </div>
             );

@@ -230,12 +230,19 @@ export async function playLesson(page: Page, lessonNo: number, kinds: string[], 
           if (/れんしゅう/.test((await next.textContent()) ?? "")) break;
           // 1 つめの パートは すこし 再生してから とばす（字幕が 出る ことも みる）
           if (i === 0) await page.waitForTimeout(400);
-          await page.getByTestId("teacher-skip").click();
-          await page.waitForFunction((prev) => {
+          // 改善ループ 23: いう ばんの 黒板が 出た しゅんかん などに 画面が うごき、クリックが「とばす」に あたらない ことが ある
+          //（WebKit・ループ 13・21・22 で 1回ずつ 10秒 待ちきれない）→ 子どもと おなじく、かわらなければ もういちど おす
+          const moved = (timeout: number) => page.waitForFunction((prev) => {
             const el = [...document.querySelectorAll('[data-testid="virtual-classroom"] p')].find((p) => /^\d+ \/ \d+　/.test(p.textContent ?? ""));
             const nx = document.querySelector('[data-testid="teacher-next"]')?.textContent ?? "";
             return /れんしゅう/.test(nx) || (el && !el.textContent!.startsWith(`${prev} /`));
-          }, m ? Number(m[1]) : 0, { timeout: 10_000 });
+          }, m ? Number(m[1]) : 0, { timeout, polling: 100 });
+          await page.getByTestId("teacher-skip").click();
+          if (!(await moved(4_000).then(() => true, () => false))) {
+            out.notes.push(`先生 ${m?.[1] ?? "?"}: とばすを もういちど おした`);
+            await page.getByTestId("teacher-skip").click({ timeout: 5_000 }).catch(() => undefined);
+            await moved(10_000);
+          }
         }
         if (!/れんしゅう/.test((await next.textContent()) ?? "")) throw new Error(`先生の 授業が おわらない（${seen.size}/${total}）`);
         out.teacherSegments = seen.size;

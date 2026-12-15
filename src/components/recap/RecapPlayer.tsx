@@ -16,7 +16,8 @@ import { apiPost } from "@/lib/api/client";
 import { RecapWatchedResponseSchema, type RecapWatchedResponse } from "@/lib/api/contracts";
 import { focusLabel } from "@/lib/curriculum/phonicsButtons";
 import { recapProgress, speakerLabelJa, type RecapScript, type RecapSegment } from "@/lib/recap/script";
-import { speak, speakItem, stopSpeech as stopAllSpeech } from "@/lib/speech/tts";
+import { speakItem, speakSentences, stopSpeech as stopAllSpeech } from "@/lib/speech/tts";
+import { browserSynth } from "@/lib/speech/voice";
 import { onAway, useKeepAwake } from "@/lib/device/away";
 
 export type RecapPhase = "speak" | "repeat" | "gap";
@@ -35,7 +36,7 @@ export interface RecapInitial {
 
 const sleep = (ms: number) => new Promise<void>((r) => setTimeout(r, Math.max(0, ms)));
 /** onend が来ないブラウザがあるので、読み上げには上限時間をつける */
-const withTimeout = (p: Promise<void>, ms: number) => Promise.race([p, sleep(ms)]);
+const withTimeout = (p: Promise<void>, ms: number) => Promise.race([p.then(() => true), sleep(ms).then(() => false)]);
 
 const SPEAKER_ID: Record<string, CharacterId> = { haru: "haru", riko: "riko", kiko: "kiko", birimo: "birimo" };
 const speakerId = (name?: string): CharacterId | undefined => (name ? SPEAKER_ID[name.toLowerCase()] : undefined);
@@ -69,6 +70,7 @@ export function RecapPlayer({ script, offline = false, initial }: { script: Reca
   const phaseStartRef = useRef(0);
   const mutedRef = useRef(false);
   const soundRef = useRef(true);
+  const synthRef = useRef(true);
   const reportedRef = useRef(false);
 
   const stopSpeech = () => {
@@ -101,10 +103,13 @@ export function RecapPlayer({ script, offline = false, initial }: { script: Reca
       const useVoice = !!s.en && soundRef.current && !mutedRef.current;
       if (useVoice) {
         // run15 C: この 端末で えらんだ 速さ（ふつう 1.0）
-        await withTimeout(speak(s.en!, undefined, "en-US"), Math.max(4000, s.speakMs * 2.5));
+        // 改善ループ 23: 文ごとの エマ先生の 声（まえは さいごの「Great job! See you tomorrow!」が いつも 機械の 声）
+        const ended = await withTimeout(speakSentences(s.en!), Math.max(4000, s.speakMs * 2.5));
         if (!alive()) return;
+        if (!ended) stopAllSpeech(); // つぎの 行と かさならない ように
         // トークつきの行は、日本語を読む時間を少しだけ確保
-        if (!s.repeat) await sleep(s.speakMs - (performance.now() - segStartRef.current));
+        // ブラウザの 声が ない ときは、声が なかった 行でも 読む 時間を とる
+        if (!s.repeat || !synthRef.current) await sleep(s.speakMs - (performance.now() - segStartRef.current));
       } else {
         await sleep(s.speakMs);
       }
@@ -157,10 +162,13 @@ export function RecapPlayer({ script, offline = false, initial }: { script: Reca
 
   // 自動再生（声のリストの読みこみを少しまつ）。ページを離れたら止める
   useEffect(() => {
-    const ok = typeof window !== "undefined" && "speechSynthesis" in window && typeof SpeechSynthesisUtterance !== "undefined";
+    // 改善ループ 23: ブラウザの 声が なくても（Android の LINE の 中 など）エマ先生の mp3 は なる。まえは まとめが ぜんぶ 無音だった
+    const synth = browserSynth();
+    const ok = !!synth || typeof Audio !== "undefined";
+    synthRef.current = !!synth;
     soundRef.current = ok;
     setSoundSupported(ok);
-    if (ok) window.speechSynthesis.getVoices();
+    synth?.getVoices();
     const t = setTimeout(() => void run(0), 700);
     return () => {
       clearTimeout(t);

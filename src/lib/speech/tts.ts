@@ -6,7 +6,8 @@
  */
 import { estimateWordDurations, wordIndexAt, wordRanges } from "@/lib/library/words";
 import { itemSpeech } from "@/lib/teacher/listenFirst";
-import { browserSynth, cleanForSpeech, loadSpeechRate, pickNaturalVoice, speechLangOf, speechSentences } from "./voice";import { loadTtsManifest, playTtsUrl, prefetchTts, stopTtsAudio, ttsManifestReady, ttsUrlFor, ttsUrlNow } from "./ttsAudio";
+import { browserSynth, cleanForSpeech, loadSpeechRate, pickNaturalVoice, speechLangOf, speechSentences } from "./voice";
+import { loadTtsManifest, playTtsUrl, prefetchTts, stopTtsAudio, ttsManifestReady, ttsUrlFor, ttsUrlNow } from "./ttsAudio";
 import { speakTtsText } from "./ttsKey";
 
 /**
@@ -136,6 +137,39 @@ export interface TrackedSpeech {
  * onWord(-1) で おわり。
  */
 export function speakTracked(text: string, rate: number, onWord: (index: number) => void): TrackedSpeech {
+  // 改善ループ 23: エマ先生の 声（mp3）が ある 文は それを ならす（まえは としょかんは いつも ブラウザの 声）。ハイライトは 音声の 位置から
+  const url = ttsUrlNow(speakTtsText(text, "en"));
+  if (!url) return trackedByBrowser(text, rate, onWord);
+  const durations = estimateWordDurations(text, 1);
+  const pb = playTtsUrl(url, rate);
+  let cancelled = false;
+  let fallback: TrackedSpeech | null = null;
+  let last = -1;
+  const watch = setInterval(() => {
+    const { t, d } = pb.position();
+    if (cancelled || d <= 0) return;
+    const i = wordAtFraction(durations, t / d);
+    if (i !== last) { last = i; onWord(i); }
+  }, 80);
+  const done = pb.done.then((ok) => {
+    clearInterval(watch);
+    if (ok || cancelled) { onWord(-1); return; }
+    // ならせなかった（404・オフライン）→ いままでどおり
+    fallback = trackedByBrowser(text, rate, onWord);
+    return fallback.done;
+  });
+  return { done, cancel: () => { if (cancelled) return; cancelled = true; clearInterval(watch); pb.stop(); fallback?.cancel(); } };
+}
+
+/** 音声の 位置（0〜1）→ 何番目の ことばか（ことばの 長さの 見つもりで わける） */
+export function wordAtFraction(durations: readonly number[], frac: number): number {
+  const total = durations.reduce((a, b) => a + b, 0) || 1;
+  let acc = 0;
+  for (let i = 0; i < durations.length; i++) { acc += durations[i]! / total; if (frac < acc) return i; }
+  return durations.length - 1;
+}
+
+function trackedByBrowser(text: string, rate: number, onWord: (index: number) => void): TrackedSpeech {
   const ranges = wordRanges(text);
   const durations = estimateWordDurations(text, rate);
   let timer: ReturnType<typeof setTimeout> | undefined;

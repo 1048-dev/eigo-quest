@@ -34,7 +34,7 @@ export async function middleware(req: NextRequest) {
         { status: 401, headers: { "cache-control": "no-store" } },
       );
     }
-    return new NextResponse(gatePageHtml(`${pathname}${search}`), { status: 401, headers: GATE_PAGE_HEADERS });
+    return new NextResponse(gatePageHtml(`${pathname}${search}`, null, req.headers.get("user-agent")), { status: 401, headers: GATE_PAGE_HEADERS });
   }
   return childPage(req) ?? NextResponse.next();
 }

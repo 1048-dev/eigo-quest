@@ -6,7 +6,7 @@
  * speechSynthesis が ない ブラウザでも ハイライトは 時間の 見つもりで 動く（音は 出ない）。
  */
 import { useCallback, useEffect, useRef, useState } from "react";
-import { speak, speakTracked, type TrackedSpeech, stopSpeech } from "@/lib/speech/tts";
+import { prefetchSpeech, speak, speakTracked, type TrackedSpeech, stopSpeech } from "@/lib/speech/tts";
 import { bareWord, estimateWordDurations, wordRanges } from "@/lib/library/words";
 import type { LibraryLine } from "@/lib/library/types";
 import { isAway, playUncut, useKeepAwake, whenBack } from "@/lib/device/away";
@@ -57,6 +57,7 @@ export function useReadAloud(lines: readonly LibraryLine[], rate: number): ReadA
     for (let i = Math.max(0, from); i < lines.length; i++) {
       if (!alive()) return false;
       setLineIdx(i);
+      if (!opts.single && lines[i + 1]) prefetchSpeech([lines[i + 1].en]);
       // 改善ループ 7: とちゅうで 画面が かくれたら とめて、もどったら この 行から
       await playUncut(() => {
         const t = speakTracked(lines[i].en, rate, (w) => { if (alive()) setWordIdx(w); });

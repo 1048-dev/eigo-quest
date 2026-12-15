@@ -149,7 +149,7 @@ describe("/api/cron/line-monthly", () => {
     // LINE のボタンの URL → ダウンロード
     const uri = /"uri":"([^"]+\/d\/[^"]+)"/.exec(JSON.stringify(pushes[0]!.body))![1]!;
     expect(uri.startsWith(`${BASE}/d/`)).toBe(true);
-    const token = uri.split("/d/")[1]!;
+    const token = uri.split("/d/")[1]!.split("?")[0]!;
     const r = await download.GET(new Request(`http://localhost/d/${token}/report`), { params: Promise.resolve({ token, file: "report" }) });
     expect(r.status).toBe(200);
     expect(r.headers.get("content-type")).toBe("application/pdf");

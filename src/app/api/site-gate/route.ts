@@ -50,14 +50,14 @@ export async function POST(req: Request) {
 
   const limit = await siteGateLimiter.hit(ip);
   if (!limit.ok) {
-    return new NextResponse(gatePageHtml(nextPath, "too-many"), {
+    return new NextResponse(gatePageHtml(nextPath, "too-many", req.headers.get("user-agent")), {
       status: 429,
       headers: { ...GATE_PAGE_HEADERS, "retry-after": String(limit.retryAfterSec) },
     });
   }
 
   if (!(await passwordMatches(input, password))) {
-    return new NextResponse(gatePageHtml(nextPath, "wrong"), { status: 401, headers: GATE_PAGE_HEADERS });
+    return new NextResponse(gatePageHtml(nextPath, "wrong", req.headers.get("user-agent")), { status: 401, headers: GATE_PAGE_HEADERS });
   }
 
   await siteGateLimiter.reset(ip);

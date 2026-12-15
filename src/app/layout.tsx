@@ -11,6 +11,7 @@ import { KanaModeProvider } from "@/lib/kana/KanaMode";
 import { PageBody } from "@/components/layout/PageBody";
 import { ErrorReporter } from "@/components/common/ErrorReporter";
 import { TtsPreload } from "@/components/common/TtsPreload";
+import { InAppBrowserNote } from "@/components/common/InAppBrowserNote";
 
 /**
  * FINAL 10: 丸ゴシックは 自分の サイトから くばる（next/font が ビルドの ときに 取りこむ）。
@@ -35,6 +36,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <FieldBackdrop />
           <main className="mx-auto max-w-3xl px-4 pt-4">
             <AccountBar />
+            {/* 改善ループ 23: LINE の 中で ひらいた とき */}
+            <InAppBrowserNote />
             {/* FINAL 10: ページの 中身は よみこみ中も 画面の 高さぶん 場所を とる → 下の 行進（かざり）が はじめ 画面の 外に いて、
                 中身が 出た ときに 下へ おされても 画面が ずれない（CLS 0.27 → 0） */}
             <PageBody>{children}</PageBody>
