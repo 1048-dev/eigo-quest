@@ -18,6 +18,7 @@ import { DEFAULT_USER, MapResponseSchema, TreasureAlertResponseSchema, type MapR
 import { companionLine, OFFLINE_LINE } from "@/lib/game/companion";
 import { COIN_RULES } from "@/lib/domain/config";
 import { useK, useKanaMode, type KFn } from "@/lib/kana/KanaMode";
+import { rememberLearner } from "@/lib/offline/lastLearner";
 import { useOnReturn } from "@/components/common/useOnReturn";
 import { FirstTimeGuide } from "@/components/common/FirstTimeGuide";
 
@@ -74,6 +75,7 @@ export default function MapPage() {
       // かわって いなければ そのまま（場所が うごかない ように）
       setData((prev) => (visit > 0 && JSON.stringify(prev) === JSON.stringify(d) ? prev : d));
       setOffline(!!d.offline);
+      if (!d.offline) rememberLearner(d.learnerRef);
     });
     // ログイン（マップ表示）時にお宝復習アラートを判定
     apiGet("/api/treasure-alert", TreasureAlertResponseSchema).then((r) => {

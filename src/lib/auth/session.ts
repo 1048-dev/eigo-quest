@@ -3,23 +3,17 @@
  *  - トークン: 32バイトの乱数（base64url）。cookie にだけ入れる
  *  - DB にはトークンの SHA-256 だけを保存（DB が漏れてもトークンは復元できない）
  *  - 有効期限つき。期限切れのセッションは読んだときに消す
- *  - rotate: 新しいトークンに入れ替えて古いものを消す（ログイン時・パスワード変更時・1日ごと）
+ *  - rotate: 新しいトークンに入れ替えて古いものを消す（パスワード変更時など 安全のための ときだけ）
+ *  - extend: つかって いる あいだは 1日に 1回 期限を のばす。トークンは かえない
  */
 import { createHash, randomBytes } from "node:crypto";
 import { prisma } from "@/lib/db";
 
 export const SESSION_TTL_MS = 30 * 86_400_000; // 30日
-export const SESSION_ROTATE_AFTER_MS = 86_400_000; // 1日たったら入れ替える
+export const SESSION_EXTEND_AFTER_MS = 86_400_000; // 1日たったら 期限を のばす
 export const PIN_UNLOCK_MS = 10 * 60_000; // 保護者PINを入れてから（改善ループ 6: さいごに「おうちの方」エリアを使ってから）10分は開けたまま
 /** つかって いる あいだは 時間を のばす。1分に 1回だけ 書く */
 const PIN_TOUCH_AFTER_MS = 60_000;
-/**
- * ふだんの入れ替え（1日ごと）では、古いトークンをすぐ消さずにこの時間だけ使えるようにする。
- * 同じ画面から同時に出ているリクエスト（例: me で入れ替え中にレッスン完了）が古い cookie のままでも、
- * 未ログイン扱い（= おためしモードのデモユーザーに記録）にならないようにするため。
- * パスワード変更などの「安全のための入れ替え」では猶予なし（すぐ消す）。
- */
-export const ROTATE_GRACE_MS = 60_000;
 
 export interface SessionRecord {
   id: string;
@@ -78,27 +72,16 @@ export async function readSession(token: string | null | undefined, now = new Da
   return session;
 }
 
-/**
- * 新しいトークンに入れ替える（選んだ子ども・PIN の状態は引きつぐ）。
- *  - graceMs = 0（既定）: 古いトークンはすぐ使えなくなる
- *  - graceMs > 0: 古いトークンは graceMs のあいだだけ使える（その間に もう一度 入れ替えることはできない）
- */
+/** 新しいトークンに入れ替える（選んだ子ども・PIN の状態は引きつぐ）。古いトークンはすぐ使えなくなる */
 export async function rotateSession(
   token: string | null | undefined,
   now = new Date(),
-  opts: { graceMs?: number } = {},
 ): Promise<{ token: string; session: SessionRecord } | null> {
   const old = await readSession(token, now);
   if (!old) return null;
-  const graceMs = Math.max(0, opts.graceMs ?? 0);
-  // 猶予中の（すでに入れ替えた）古いトークンからは、新しいセッションを増やさない
-  if (graceMs > 0 && old.expiresAt.getTime() - now.getTime() <= graceMs) return null;
   const next = newToken();
-  const retireOld = graceMs > 0
-    ? prisma.session.updateMany({ where: { id: old.id }, data: { expiresAt: new Date(now.getTime() + graceMs) } })
-    : prisma.session.deleteMany({ where: { id: old.id } });
   const [, session] = await prisma.$transaction([
-    retireOld,
+    prisma.session.deleteMany({ where: { id: old.id } }),
     prisma.session.create({
       data: {
         parentId: old.parentId,
@@ -129,8 +112,20 @@ export async function purgeExpiredSessions(parentId: string, now = new Date()): 
   await prisma.session.deleteMany({ where: { parentId, expiresAt: { lte: now } } });
 }
 
-export function needsRotation(session: Pick<SessionRecord, "createdAt">, now = new Date()): boolean {
-  return now.getTime() - session.createdAt.getTime() >= SESSION_ROTATE_AFTER_MS;
+export function needsExtension(session: Pick<SessionRecord, "expiresAt">, now = new Date()): boolean {
+  return session.expiresAt.getTime() - now.getTime() <= SESSION_TTL_MS - SESSION_EXTEND_AFTER_MS;
+}
+
+/**
+ * ログインの 期限を きょうから 30日に のばす（トークンは おなじ）。
+ * 改善ループ 27: まえは 1日 1回 トークンを 入れかえ、古い ほうは 1分で きえた。入れかえの 返事が スマホに とどかない
+ * （ひらいて すぐ 画面を ロックした・電波が きれた）と、つぎに ひらいた とき「ログインが きれたよ」に なった。
+ * のばす だけ なら、返事が とどかなくても いまの cookie で そのまま つかえる。
+ */
+export async function extendSession(session: SessionRecord, now = new Date()): Promise<SessionRecord> {
+  const expiresAt = new Date(now.getTime() + SESSION_TTL_MS);
+  await prisma.session.updateMany({ where: { id: session.id }, data: { expiresAt } });
+  return { ...session, expiresAt };
 }
 
 /** 「暗証番号を忘れた」→ LINE で本人確認してから 暗証番号を決めなおせる時間 */

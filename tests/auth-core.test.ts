@@ -92,7 +92,7 @@ describe("セッション", () => {
   it("入れ替え: 新トークンが使え、古いトークンは使えない。選んだ子ども・PIN は引きつぐ", async () => {
     const pinAt = new Date(t0.getTime() + 1000);
     const { token } = await S.createSession("p1", { selectedChildId: "c1", pinVerifiedAt: pinAt }, t0);
-    const later = new Date(t0.getTime() + S.SESSION_ROTATE_AFTER_MS);
+    const later = new Date(t0.getTime() + S.SESSION_EXTEND_AFTER_MS);
     const r = await S.rotateSession(token, later);
     expect(r).not.toBeNull();
     expect(r!.token).not.toBe(token);
@@ -104,19 +104,16 @@ describe("セッション", () => {
     expect(db.table("session")).toHaveLength(1);
   });
 
-  it("ふだんの入れ替え（猶予つき）: 古いトークンは猶予のあいだだけ使え、そこから2つめのセッションは作れない", async () => {
-    const { token } = await S.createSession("p1", { selectedChildId: "c1" }, t0);
-    const later = new Date(t0.getTime() + S.SESSION_ROTATE_AFTER_MS);
-    const r = await S.rotateSession(token, later, { graceMs: S.ROTATE_GRACE_MS });
-    expect(r).not.toBeNull();
-    // 同時に出ていたリクエストは古いトークンのままでも同じ子どもとして扱われる
-    expect(await S.readSession(token, new Date(later.getTime() + S.ROTATE_GRACE_MS - 1))).toMatchObject({ selectedChildId: "c1" });
-    // 猶予中の古いトークンからは入れ替えられない（セッションを増やさない）
-    expect(await S.rotateSession(token, new Date(later.getTime() + 1000), { graceMs: S.ROTATE_GRACE_MS })).toBeNull();
-    expect(db.table("session")).toHaveLength(2);
-    // 猶予が切れたら使えない
-    expect(await S.readSession(token, new Date(later.getTime() + S.ROTATE_GRACE_MS))).toBeNull();
-    expect(await S.readSession(r!.token, new Date(later.getTime() + S.ROTATE_GRACE_MS))).not.toBeNull();
+  it("ふだんの のばしかた（改善ループ 27）: トークンは おなじ まま 期限だけ のびる。セッションは ふえない", async () => {
+    const pinAt = new Date(t0.getTime() + 1000);
+    const { token, session } = await S.createSession("p1", { selectedChildId: "c1", pinVerifiedAt: pinAt }, t0);
+    const later = new Date(t0.getTime() + S.SESSION_EXTEND_AFTER_MS);
+    const s = await S.extendSession(session, later);
+    expect(s.expiresAt.getTime()).toBe(later.getTime() + S.SESSION_TTL_MS);
+    // 返事が スマホに とどかなくても、いまの cookie（おなじ トークン）で はじめの 30日を こえて つかえる
+    expect(await S.readSession(token, new Date(t0.getTime() + S.SESSION_TTL_MS + 1000))).toMatchObject({ selectedChildId: "c1", parentId: "p1" });
+    expect(db.table("session")).toHaveLength(1);
+    expect(S.needsExtension(s, later)).toBe(false);
   });
 
   it("期限切れのセッションは入れ替えられない", async () => {
@@ -124,9 +121,10 @@ describe("セッション", () => {
     expect(await S.rotateSession(token, new Date(t0.getTime() + S.SESSION_TTL_MS + 1))).toBeNull();
   });
 
-  it("needsRotation: 1日たったら true", () => {
-    expect(S.needsRotation({ createdAt: t0 }, new Date(t0.getTime() + S.SESSION_ROTATE_AFTER_MS - 1))).toBe(false);
-    expect(S.needsRotation({ createdAt: t0 }, new Date(t0.getTime() + S.SESSION_ROTATE_AFTER_MS))).toBe(true);
+  it("needsExtension: 1日たったら true", () => {
+    const s = { expiresAt: new Date(t0.getTime() + S.SESSION_TTL_MS) };
+    expect(S.needsExtension(s, new Date(t0.getTime() + S.SESSION_EXTEND_AFTER_MS - 1))).toBe(false);
+    expect(S.needsExtension(s, new Date(t0.getTime() + S.SESSION_EXTEND_AFTER_MS))).toBe(true);
   });
 
   it("破棄: destroySession / destroyOtherSessions / purgeExpiredSessions", async () => {

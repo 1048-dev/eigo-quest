@@ -12,6 +12,7 @@ import { clearTrialRecords, readTrialCarryData } from "@/lib/offline/trialLog";
 import type { CharacterId } from "@/lib/game/characters";
 import { isAvatarCharacter } from "@/lib/domain/avatars";
 import { dropAccountMark } from "./accountMark";
+import { forgetLearner } from "@/lib/offline/lastLearner";
 
 export const ACCOUNT_EVENT = "eq:account-changed";
 
@@ -19,6 +20,7 @@ export const ACCOUNT_EVENT = "eq:account-changed";
 export const TRIAL_COOKIE = "eq_trial";
 
 export function notifyAccountChanged() {
+  forgetLearner(); // 子どもが かわった かも しれない（改善ループ 27）
   if (typeof window !== "undefined") window.dispatchEvent(new Event(ACCOUNT_EVENT));
 }
 

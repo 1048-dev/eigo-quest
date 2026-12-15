@@ -17,6 +17,7 @@ import { AwayCard } from "@/components/common/AwayCard";
 import { hasAccountMark } from "@/lib/auth/accountMark";
 import { reloadOnce } from "@/lib/device/freshPage";
 import { OtherChildCard } from "@/components/common/OtherChildCard";
+import { lastLearner } from "@/lib/offline/lastLearner";
 import { clearTestResume, loadTestResume, saveTestResume, testResumeKey, type TestAnswer, type TestResume } from "@/lib/offline/testResume";
 import { loadOfflineTestStart, loadOfflineTestSubmit, prefetchOfflineTest } from "@/lib/offline/tests";
 import { recordLocalTestPass } from "@/lib/offline/localProgress";
@@ -102,7 +103,7 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
       if (s.offline && /^(arena|treasure)-/.test(assessmentId)) return local();
       const keep = !s.offline || hasAccountMark();
       const res = await apiPost(`/api/tests/${encodeURIComponent(assessmentId)}/submit`, TestSubmitResponseSchema,
-        { seed: s.seed, arenaMode, reviewAlertId, answers: next, askedKeys, learnerRef: s.offline ? undefined : s.learnerRef, retry: opts.retry }, { timeoutMs: SAVE_TIMEOUT_MS });
+        { seed: s.seed, arenaMode, reviewAlertId, answers: next, askedKeys, learnerRef: s.offline ? lastLearner() : s.learnerRef, retry: opts.retry }, { timeoutMs: SAVE_TIMEOUT_MS });
       // 改善ループ 4: つながって はじめた テストで「offline」の 返事 ＝ サーバーの DB が いっしゅん とまった（きろくは 入って いない）→ もういちど
       if (!isUnreachable(res) && (!keep || !res.data.offline)) return res;
       // FINAL 10: サーバーに つながって はじめた テストで、さいごに 電波が きれた → きろくを のこす ために「もういちど さいてん」

@@ -11,6 +11,18 @@ export const STEP_KINDS = [
 export type StepKind = (typeof STEP_KINDS)[number];
 export const MAX_STEP_INDEX = 20;
 
+/** レッスンを はじめた と みなす 時間（1レッスン 25〜30分・とちゅうで 休む ことも ある） */
+export const STARTED_WINDOW_MS = 24 * 3600_000;
+
+/**
+ * 改善ループ 27: この レッスンを さいきん はじめて いるか。レッスンを ひらく ときに 回数は たしかめて あるので、
+ * あそんで いる とちゅうで おうちの方が 回数を へらしても、さいごまで やった ぶんは きろくする
+ */
+export async function startedRecently(userId: string, lessonNo: number, now = new Date()): Promise<boolean> {
+  const n = await prisma.lessonStepReach.count({ where: { userId, lessonNo, reachedAt: { gte: new Date(now.getTime() - STARTED_WINDOW_MS) } } }).catch(() => 0);
+  return n > 0;
+}
+
 export async function recordStepReach(userId: string, lessonNo: number, step: number, kind: StepKind): Promise<void> {
   await prisma.lessonStepReach.createMany({ data: [{ userId, lessonNo, step, kind }], skipDuplicates: true });
 }

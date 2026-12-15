@@ -14,7 +14,7 @@ import { prisma, isDbUp } from "@/lib/db";
 import { clearSessionToken, readSessionToken, writeSessionToken } from "./cookies";
 import { getOrCreateTrialLearner, currentTrialLearner } from "./trialLearner";
 import { parentHasAccess } from "@/lib/billing/service";
-import { createSession, destroySession, isPinUnlocked, purgeExpiredSessions, readSession, ROTATE_GRACE_MS, rotateSession, touchPinUnlock, type SessionRecord } from "./session";
+import { createSession, destroySession, extendSession, isPinUnlocked, purgeExpiredSessions, readSession, rotateSession, touchPinUnlock, type SessionRecord } from "./session";
 
 /** seed のデモ用（共有）。run5 から あそぶときには 使わない（seed・古いデータの ためだけに のこす） */
 export const DEMO_USER_ID = "demo-user";
@@ -147,15 +147,20 @@ export async function beginSession(parentId: string, opts: { pinVerified?: boole
 }
 
 /**
- * セッションを新しいトークンに入れ替えて cookie も書きかえる。
- * routine = true（1日ごとの入れ替え）のときは、古いトークンを ROTATE_GRACE_MS だけ使えるようにする。
- * パスワード変更など安全のための入れ替えは routine = false（古いトークンはすぐ無効）。
+ * セッションを新しいトークンに入れ替えて cookie も書きかえる（パスワード変更など 安全のため。古いトークンはすぐ無効）。
  */
-export async function rotateCurrentSession(ctx: AuthContext, now = new Date(), opts: { routine?: boolean } = {}): Promise<SessionRecord | null> {
-  const next = await rotateSession(ctx.token, now, { graceMs: opts.routine ? ROTATE_GRACE_MS : 0 });
+export async function rotateCurrentSession(ctx: AuthContext, now = new Date()): Promise<SessionRecord | null> {
+  const next = await rotateSession(ctx.token, now);
   if (!next) return null;
   await writeSessionToken(next.token, next.session.expiresAt);
   return next.session;
+}
+
+/** まいにち つかって いる あいだ ログインを のばす（1日 1回。トークンは おなじ なので 返事が とどかなくても ログインは きれない） */
+export async function extendCurrentSession(ctx: AuthContext, now = new Date()): Promise<SessionRecord> {
+  const session = await extendSession(ctx.session, now);
+  await writeSessionToken(ctx.token, session.expiresAt);
+  return session;
 }
 
 export async function endSession(): Promise<void> {

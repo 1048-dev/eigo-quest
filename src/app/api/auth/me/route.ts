@@ -1,7 +1,7 @@
-import { loadParent, rotateCurrentSession } from "@/lib/auth";
+import { extendCurrentSession, loadParent } from "@/lib/auth";
 import { authOk, withAuthApi } from "@/lib/auth/api";
 import { clearSessionToken, readSessionToken } from "@/lib/auth/cookies";
-import { isPinUnlocked, needsRotation } from "@/lib/auth/session";
+import { isPinUnlocked, needsExtension } from "@/lib/auth/session";
 import { isLineLoginConfigured } from "@/lib/auth/line";
 import type { AuthMeResponse } from "@/lib/api/contracts";
 import { listChildren } from "@/lib/services/parentService";
@@ -20,7 +20,7 @@ export const GET = withAuthApi("me", async () => {
     if (await readSessionToken()) await clearSessionToken({ keepAccount: true });
     return authOk({ ...LOGGED_OUT, lineLoginAvailable: isLineLoginConfigured() });
   }
-  const session = needsRotation(ctx.session, now) ? (await rotateCurrentSession(ctx, now, { routine: true })) ?? ctx.session : ctx.session;
+  const session = needsExtension(ctx.session, now) ? await extendCurrentSession(ctx, now) : ctx.session;
   const children = await listChildren(ctx.parent.id);
   const selectedChildId = children.some((c) => c.id === session.selectedChildId) ? session.selectedChildId : null;
   return authOk({

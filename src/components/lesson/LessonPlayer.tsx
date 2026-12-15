@@ -9,6 +9,7 @@ import Link from "next/link";
 import type { LessonStep, Question } from "@/lib/curriculum/questions";
 import { CURRICULUM_RULES } from "@/lib/domain/config";
 import { clearLessonResume, loadLessonResume, saveLessonResume, type LessonResume } from "@/lib/offline/lessonResume";
+import { lastLearner, rememberLearner } from "@/lib/offline/lastLearner";
 import type { AnswerLog } from "@/lib/services/progressService";
 import { Flashcards, PassageReading, Phonics, Pronunciation, QuizRun, SchoolExpressions, SpeedListening, TeacherVideo, TprDrill } from "@/components/lesson/LessonSteps";
 import { gradeBand } from "@/lib/curriculum/stages";
@@ -83,7 +84,10 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
     return it ? [it] : [];
   });
   // 改善ループ 3: とちゅうで やめた（読みなおした）レッスンは「つづきから」
-  const resumeId = { ref: data.learnerRef ?? "local", lessonNo: lesson.lessonNo, kinds: steps.map((x) => x.kind) };
+  // 改善ループ 27: 電波なしで ひらいた ときは、この 端末で さいごに あそんで いた 子（まえは きょうだいで 共通の "local"）
+  const [learnerRef] = useState(() => data.learnerRef ?? (offlineAtStart ? lastLearner() : undefined));
+  useEffect(() => { rememberLearner(data.learnerRef); }, [data.learnerRef]);
+  const resumeId = { ref: learnerRef ?? "local", lessonNo: lesson.lessonNo, kinds: steps.map((x) => x.kind) };
   const [resume, setResume] = useState<LessonResume | null>(() => (initial ? null : loadLessonResume(resumeId)));
   const finishedOk = !!result?.ok;
   useKeepAwake(!result && !resume);
@@ -136,7 +140,7 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
     setLogs(all);
     setSaving(true);
     // 「きろくしないで おわる」: サーバーに おくらない
-    const r = opts.localOnly ? null : await apiPost(`/api/lessons/${lesson.lessonNo}/complete`, LessonCompleteResponseSchema, { quizScore, speedListeningBest: speedBest, logs: all.slice(-200), conversationFinished, learnerRef: offline ? undefined : data.learnerRef, retry: opts.retry }, { timeoutMs: SAVE_TIMEOUT_MS });
+    const r = opts.localOnly ? null : await apiPost(`/api/lessons/${lesson.lessonNo}/complete`, LessonCompleteResponseSchema, { quizScore, speedListeningBest: speedBest, logs: all.slice(-200), conversationFinished, learnerRef, retry: opts.retry }, { timeoutMs: SAVE_TIMEOUT_MS });
     setSaving(false);
     // おためしモード: この ブラウザに だけ クリアを おぼえておく（マップに ✓ と「きょうのまとめ」が 出る）
     // おためしの きろく（あとで 保護者が登録したら 子どもに ひきつげる）: オフラインのときだけ ブラウザに のこす。
@@ -255,6 +259,8 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
         <Link href="/map" className="float-right -mr-1 -mt-2.5 inline-flex min-h-10 items-center px-1 text-xs font-bold text-[var(--on-dark-2)] underline">◀ マップ</Link>
         <p className="font-title text-xs text-[var(--volt)]">Lesson {lesson.lessonNo} ・ {worldName(lesson.world, kana)}{lesson.stage ? ` ・ ステージ${lesson.stage}${lesson.level && !kana ? `（${lesson.level}）` : ""}` : ""}</p>
         <h1 className="text-xl font-black">{lesson.title} <span className="text-base text-[var(--on-dark-2)]">{lesson.titleJa}</span></h1>
+        {/* 改善ループ 27: べつの 端末で クリアした あと、古い マップから ひらくと、もう いちど さいごまで やって いた */}
+        {data.cleared && step === 0 && <p className="mt-1 text-xs font-bold text-[var(--volt)]" data-testid="lesson-cleared">✓ もう クリアした レッスンだよ（おさらい）</p>}
         {/* 改善ループ 1: スマホ（640px 未満）では 9〜10 この タブに 文字が 入りきらず「せん／せい」「フォ／ニッ／クス」と たてに ならんで いた
             → いまの ステップだけ 名前を 出し、ほかは ほそい しるし（名前は 読み上げ用に のこす）。640px 以上は いままでどおり ぜんぶ */}
         <ol className="mt-3 flex items-stretch gap-1" aria-label="レッスンの すすみぐあい">

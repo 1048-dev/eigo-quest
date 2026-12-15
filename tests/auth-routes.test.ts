@@ -29,7 +29,7 @@ const isTrialLearner = (id: string) => !!db.table("user").find((u) => u.id === i
 const { resetAllLimiters } = await import("@/lib/auth/rateLimit");
 const { SESSION_COOKIE } = await import("@/lib/auth/cookies");
 const { verifySecret } = await import("@/lib/auth/password");
-const { hashToken, SESSION_ROTATE_AFTER_MS } = await import("@/lib/auth/session");
+const { hashToken, SESSION_EXTEND_AFTER_MS, SESSION_TTL_MS } = await import("@/lib/auth/session");
 const C = await import("@/lib/api/contracts");
 
 type AnyHandler = (req: Request, ctx: never) => Promise<Response>;
@@ -199,24 +199,16 @@ describe("GET /api/auth/me", () => {
     expect(token()).toBeUndefined();
   });
 
-  it("1日たったセッションはトークンを入れ替える（古いトークンは少しのあいだだけ使える）", async () => {
+  it("1日たったセッションは 期限を のばす。返事が とどかなくても ログインは きれない（改善ループ 27）", async () => {
     const t = await registerAs(A);
-    db.table("session")[0].createdAt = new Date(Date.now() - SESSION_ROTATE_AFTER_MS - 1000);
+    const row = () => db.table("session")[0];
+    row().expiresAt = new Date(Date.now() + SESSION_TTL_MS - SESSION_EXTEND_AFTER_MS - 1000);
     const r = await call(me.GET, "GET");
     expect(r.body.loggedIn).toBe(true);
-    const fresh = token();
-    expect(fresh).not.toBe(t);
-    // 同時に出ていたリクエスト（古い cookie）は猶予のあいだはログイン中のまま。新しいセッションは増えない
-    useToken(t);
-    expect((await call(me.GET, "GET")).body.loggedIn).toBe(true);
-    expect(token()).toBe(t);
-    expect(db.table("session")).toHaveLength(2);
-    // 猶予が切れたら古いトークンは使えない
-    const old = db.table("session").find((s) => s.tokenHash === hashToken(t))!;
-    old.expiresAt = new Date(Date.now() - 1);
-    expect((await call(me.GET, "GET")).body.loggedIn).toBe(false);
-    useToken(fresh);
-    expect((await call(me.GET, "GET")).body.loggedIn).toBe(true);
+    expect(token()).toBe(t); // トークンは おなじ ＝ この 返事が スマホに とどかなくても つぎも 入れる
+    expect(row().tokenHash).toBe(hashToken(t));
+    expect((row().expiresAt as Date).getTime()).toBeGreaterThan(Date.now() + SESSION_TTL_MS - 5000);
+    expect(db.table("session")).toHaveLength(1);
   });
 });
 

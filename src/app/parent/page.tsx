@@ -23,13 +23,14 @@ import { TrialCarryPanel } from "@/components/parent/TrialCarryPanel";
 import { FeedbackButton } from "@/components/common/FeedbackButton";
 import { AddChildForm,AddEmailForm, ChangePasswordForm, ChangePinForm, LineMonthlyPanel, LinePanel } from "@/components/parent/SettingsPanels";
 import { CancelFlow } from "@/components/parent/CancelFlow";
-import { apiGet } from "@/lib/api/client";
+import { apiGet, isUnreachable } from "@/lib/api/client";
 import {
   AUTH_LIMITS, AuthResultResponseSchema, ParentOverviewResponseSchema,
   type AuthMeResponse, type ChildOverview,
 } from "@/lib/api/contracts";
 import { avatarFor, codeOf, fetchMe, isAccountOffline, notifyAccountChanged, sendJson } from "@/lib/auth/client";
 import { lineNotice } from "@/lib/auth/lineMessages";
+import { useOnReturn } from "@/components/common/useOnReturn";
 
 type Phase = "loading" | "locked" | "ready" | "offline" | "failed" | "deleted";
 
@@ -38,6 +39,9 @@ const PDF_NOTICE: Record<string, string> = {
   retry: "学習レポートを開けませんでした。お手数ですが、お子さまのカードからもう一度「学習レポート」を押してください。",
   many: "学習レポートを続けて開きすぎました。10分ほど待ってから、もう一度お試しください。",
 };
+
+/** ご意見・お子さまの 追加・パスワードの 変更 などを 書いて いる とちゅう */
+const hasTyping = () => [...document.querySelectorAll<HTMLInputElement | HTMLTextAreaElement>("textarea, input:not([type=radio]):not([type=checkbox]):not([type=hidden])")].some((x) => x.value !== "");
 
 export default function ParentPageWrapper() {
   return (
@@ -75,10 +79,12 @@ function ParentPage() {
     return true;
   }, [router]);
 
-  const loadData = useCallback(async () => {
+  /** quiet: もどって きた ときの 読みなおし。とどかなければ いまの 画面の まま */
+  const loadData = useCallback(async (quiet = false) => {
     // ログインを確かめてから ようすを読む（未ログイン・DB 停止のときに むだな 401/503 を出さない）
     const m = await fetchMe();
     if (!m.ok || !m.data.loggedIn) {
+      if (quiet && (!m.ok || m.data.offline)) return;
       if (isAccountOffline(m) || m.data.offline) { setPhase("offline"); return; }
       router.replace("/login");
       return;
@@ -87,6 +93,7 @@ function ParentPage() {
     if (m.data.parent?.needsPin) { router.replace("/setup-pin"); return; }
     if (!m.data.pinUnlocked) { setPhase("locked"); return; }
     const o = await apiGet("/api/parent/overview", ParentOverviewResponseSchema);
+    if (quiet && (isAccountOffline(o) || isUnreachable(o))) return;
     if (!guard(o)) return;
     // まだ 1回も 読めて いない のに 空の 一覧を 出すと「お子さまの 登録が きえた」ように 見える
     if (!o.ok) { setError(o.error ?? "情報を読み込めませんでした。"); setPhase(loaded.current ? "ready" : "failed"); return; }
@@ -96,6 +103,12 @@ function ParentPage() {
   }, [guard, router]);
 
   useEffect(() => { void loadData(); }, [loadData]);
+
+  // 改善ループ 27: スマホの タブを ひらいた まま つぎの 日に もどると、きのうの「今日のレッスン」が そのまま・暗証番号なしで 見えて いた
+  // → 10分より あとに もどったら 読みなおす（時間ぎれなら 暗証番号から）。書きかけの 文が ある ときは けさない
+  useOnReturn(() => {
+    if (phase === "ready" && !hasTyping()) void loadData(true);
+  });
 
   // 入力の 欄が とじると ページが ちぢみ、かんけいの ない ところ（暗証番号の 変更など）が 見えて いた → その子の カードへ
   useEffect(() => {

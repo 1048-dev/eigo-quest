@@ -18,6 +18,7 @@ import type { AttemptSource, MemoryState, ResponseLog, Skill } from "@/lib/domai
 import { gradeWritten } from "@/lib/grading/aiGrader";
 import type { Strictness, Verdict } from "@/lib/grading/localGrader";
 import { checkDailyLessonLimit } from "@/lib/services/dailyLimit";
+import { startedRecently } from "@/lib/services/stepReachService";
 
 type Tx = Prisma.TransactionClient;
 
@@ -145,7 +146,7 @@ export async function completeLesson(userId: string, lessonNo: number, input: { 
   if (!guard.ok) return { ok: false as const, reasonJa: guard.reasonJa };
   // おうちの方が決めた「1日のレッスン回数」（設定がなければ制限なし）
   const limit = await checkDailyLessonLimit(userId, lessonNo, now);
-  if (!limit.ok) return { ok: false as const, reasonJa: limit.reasonJa, code: limit.code };
+  if (!limit.ok && !(await startedRecently(userId, lessonNo, now))) return { ok: false as const, reasonJa: limit.reasonJa, code: limit.code };
   if (input.quizScore < CURRICULUM_RULES.lessonQuizPassRate) {
     return { ok: false as const, reasonJa: "クイズを もう いっかい やってみよう！7わり できたら クリアだよ。" };
   }
