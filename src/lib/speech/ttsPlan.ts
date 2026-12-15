@@ -17,7 +17,8 @@ export type TtsJobKind = "segment" | "word" | "praise" | "conversation" | "recap
 /** 2027-01 に つくる もの（「そろった レッスン」の 数に 入れない） */
 export const LATER_KINDS: ReadonlySet<TtsJobKind> = new Set(["conversation", "recap", "library", "yearly"]);
 
-export interface ExtraTtsLine { text: string; lessonNo: number; kind: TtsJobKind }
+/** sentences = speakSentences で よむ 行（まるごとの mp3 が 計画に なければ 文ごとに わけて つくる） */
+export interface ExtraTtsLine { text: string; lessonNo: number; kind: TtsJobKind; sentences?: boolean }
 
 export interface TtsJob {
   hash: string;
@@ -79,11 +80,14 @@ export function allTtsJobs(lessons: readonly TimelineLesson[], extra: readonly E
   for (const l of lessons) {
     out.push(...lessonTtsJobs(l, seen));
     for (const e of extraOf.get(l.lessonNo) ?? []) {
-      const text = speakTtsText(e.text, "en");
-      const hash = ttsHash(text);
-      if (!hash || seen.has(hash) || !/[\p{L}\p{N}]/u.test(text)) continue;
-      seen.add(hash);
-      out.push({ hash, text, lessonNo: l.lessonNo, kind: e.kind });
+      const whole = speakTtsText(e.text, "en");
+      if (seen.has(ttsHash(whole))) continue;
+      for (const text of e.sentences ? speechSentences(e.text, "en").map((s) => speakTtsText(s, "en")) : [whole]) {
+        const hash = ttsHash(text);
+        if (!hash || seen.has(hash) || !/[\p{L}\p{N}]/u.test(text)) continue;
+        seen.add(hash);
+        out.push({ hash, text, lessonNo: l.lessonNo, kind: e.kind });
+      }
     }
   }
   return out;

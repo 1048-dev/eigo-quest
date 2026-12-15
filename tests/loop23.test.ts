@@ -122,6 +122,8 @@ describe("改善ループ 23: レッスンの そとも エマ先生の 声", ()
     for (const j of jobs) { expect(j.lessonNo).toBeGreaterThanOrEqual(last); last = j.lessonNo; }
     expect(new Set(jobs.map((j) => j.hash)).size).toBe(jobs.length);
     expect(extra.every((e) => LATER_KINDS.has(e.kind) && e.lessonNo >= 1 && e.lessonNo <= 1200)).toBe(true);
+    // まとめは 授業に ない 行だけ（まるごとの mp3 が ある 行を 文ごとに もういちど つくらない）
+    expect(jobs.filter((j) => j.kind === "recap").length).toBeLessThan(10);
     // extra を わたさなければ いままでと おなじ
     expect(allTtsJobs(LESSONS.slice(0, 3)).some((j) => ["library", "recap", "yearly"].includes(j.kind))).toBe(false);
   });

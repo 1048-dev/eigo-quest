@@ -11,7 +11,6 @@ import { choiceSpeech, yearlyItemLines } from "@/lib/yearly/audio";
 import { YEARLY_STAGES } from "@/lib/yearly/spec";
 import { STAGES } from "@/lib/curriculum/stages";
 import { CURRICULUM_RULES } from "@/lib/domain/config";
-import { speechSentences } from "./voice";
 import type { ExtraTtsLine } from "./ttsPlan";
 
 export async function extraTtsLines(): Promise<ExtraTtsLine[]> {
@@ -19,7 +18,7 @@ export async function extraTtsLines(): Promise<ExtraTtsLine[]> {
   const at = (n: number) => Math.max(1, n);
   for (const l of LESSONS) {
     // まとめは 文ごと（speakSentences）。授業と おなじ 文は ttsPlan が のぞく
-    for (const s of buildRecapScript(l).segments) if (s.en) for (const t of speechSentences(s.en, "en")) out.push({ text: t, lessonNo: l.lessonNo, kind: "recap" });
+    for (const s of buildRecapScript(l).segments) if (s.en) out.push({ text: s.en, lessonNo: l.lessonNo, kind: "recap", sentences: true });
   }
   for (const st of STORY_STAGES) {
     for (const s of await loadStoryStage(st)) {
