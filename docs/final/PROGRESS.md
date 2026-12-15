@@ -1285,3 +1285,7 @@
 - `docs/final/BACKLOG.md` の ループ 22「つぎの ループの 候補」（2027-01 の かいわの 声・WebKit の lesson1-robot の 10秒 待ち・Slow 3G の 先生の 1つめ）。
 - デプロイの 前に `vercel whoami` の あと トークンの のこりが 1時間 いじょう ある か 見る（`%APPDATA%\com.vercel.cli\Data\auth.json` の expiresAt。トークンは 出さない）。
 - おわりに: next start の サーバー・確認用 DB は ぜんぶ とまって いる（3000・3460・3470・3640・3700・3720・3721・3724・3726・3728・5544 は あいて いる）。5432 の ほかの プロジェクトの DB には さわって いない。C: の のこり 約 5.6 GB。
+
+## 2026-12-15 改善ループ 23（とちゅうの きろく）
+- QA 76/76（`QA-loop23.md`）・全画面 OK・レッスンの そとの 声と LINE の 中の ブラウザ（BACKLOG の ループ 23・loop23-inapp 8/13 → 13/13）。`tts:generate` 0 こ。
+- いま check:all（フル・`.tmp/loop23/checkall.log`・コミット d5e9a1e）。この あと デプロイ。きれたら つぎの ループで check:all の けっかを 見て `npx vercel whoami` → `npx vercel deploy --prod --archive=tgz --yes`。
