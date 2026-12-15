@@ -1247,3 +1247,7 @@
 ### つぎ
 - `docs/final/BACKLOG.md` の ループ 21「つぎの ループの 候補」（レッスンの スクリプトを マップで さきに・ことばの 先よみの 3G の 秒数・public/tts の アップロード）。
 - おわりに: next start の サーバー・確認用 DB は ぜんぶ とまって いる（3000・3460・3470・3640・3700・3720・3721・3724・5544 は あいて いる）。5432 の ほかの プロジェクトの DB には さわって いない。C: の のこり 約 7 GB（.next/cache を けした あと）。
+
+## 2026-12-15 改善ループ 22（とちゅうの きろく）
+- QA 76/76（`QA-loop22.md`）・全画面 OK・3G の 1まいめの カードの 音・かいわの 機械の 声（BACKLOG の ループ 22）。`tts:generate` は L1 の かいわ 8 文。
+- いま check:all（フル・`.tmp/loop22/checkall.log`・コミット 828d0bf）。この あと デプロイ。きれたら つぎの ループで check:all の けっかを 見て `npx vercel whoami` → `npx vercel deploy --prod --archive=tgz --yes`。
