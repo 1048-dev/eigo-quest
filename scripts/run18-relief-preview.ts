@@ -8,7 +8,7 @@ import path from "node:path";
 import { pathToFileURL } from "node:url";
 import React, { createElement as h } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
-import { chromium } from "playwright";
+import { chromium } from "./lib/browserLaunch";
 import { ReliefWallArt } from "@/components/scene/CarvedLetters";
 import type { ReliefVariant } from "@/lib/art/reliefPanels";
 

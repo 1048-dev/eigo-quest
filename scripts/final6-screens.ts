@@ -5,8 +5,7 @@
  */
 import { mkdirSync } from "node:fs";
 import path from "node:path";
-import { chromium } from "playwright";
-import { LAUNCH_OPTS } from "./lib/browserLaunch";
+import { chromium, LAUNCH_OPTS } from "./lib/browserLaunch";
 import { argOf, ensureServer } from "./lib/checkServer";
 
 const OUT = path.resolve(argOf("out", ".final-art/screens")!);

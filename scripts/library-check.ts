@@ -15,7 +15,8 @@
  */
 import { mkdirSync } from "node:fs";
 import path from "node:path";
-import { chromium, type Page } from "playwright";
+import type { Page } from "playwright";
+import { chromium } from "./lib/browserLaunch";
 import { installDeadline } from "./lib/checkKit";
 
 const BASE = (process.argv[2] ?? "http://localhost:3100").replace(/\/$/, "");

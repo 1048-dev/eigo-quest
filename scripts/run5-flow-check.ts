@@ -25,7 +25,8 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync } fr
 import path from "node:path";
 import { PrismaClient } from "@prisma/client";
 import { PDFDocument } from "pdf-lib";
-import { chromium, type Browser, type BrowserContext, type Page } from "playwright";
+import type { Browser, BrowserContext, Page } from "playwright";
+import { chromium } from "./lib/browserLaunch";
 import { clearRateLimits, installDeadline, isWin, run, startServer, stopServer, timeoutArg, waitForServer } from "./lib/checkKit";
 
 const arg = (name: string, d?: string) => {

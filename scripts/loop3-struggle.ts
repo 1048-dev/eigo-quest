@@ -17,13 +17,13 @@ import { mkdirSync } from "node:fs";
 import path from "node:path";
 import { createHash } from "node:crypto";
 import { PrismaClient } from "@prisma/client";
-import { chromium, type Page } from "playwright";
+import type { Page } from "playwright";
+import { chromium, LAUNCH_OPTS } from "./lib/browserLaunch";
 import { ASSESSMENTS, getLesson, itemsOfLesson } from "@/lib/curriculum";
 import { buildLessonFlow, buildTestQuestions, type Question } from "@/lib/curriculum/questions";
 import { FAKE_MEDIA, callLog, playLesson, waitArmed } from "./lib/e2eRobot";
 import { CHOICE_BUTTONS, QUESTION_CARD, lessonOracle } from "./lib/prodRobot";
 import { argOf, ensureServer } from "./lib/checkServer";
-import { LAUNCH_OPTS } from "./lib/browserLaunch";
 
 const OUT = path.resolve(argOf("out", ".tmp/loop3")!);
 const ONLY = argOf("only", "quiz,mash,speed,fail,resume,retry,sound,tap,mic")!.split(",");

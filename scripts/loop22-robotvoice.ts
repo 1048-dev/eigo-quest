@@ -8,7 +8,7 @@
  * speechSynthesis.speak に きた 文（ことば・lang）と、ならした mp3 の 数を かぞえる。ふつうの 電波（wifi）。
  */
 import { PrismaClient } from "@prisma/client";
-import { chromium } from "playwright";
+import { chromium } from "./lib/browserLaunch";
 import { hashSecret } from "@/lib/auth/password";
 import { buildLessonFlow } from "@/lib/curriculum/questions";
 import { ASSESSMENTS, getLesson } from "@/lib/curriculum";

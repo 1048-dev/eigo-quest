@@ -23,12 +23,12 @@
 import { mkdirSync } from "node:fs";
 import path from "node:path";
 import { PrismaClient } from "@prisma/client";
-import { chromium, type Page } from "playwright";
+import type { Page } from "playwright";
+import { chromium, LAUNCH_OPTS } from "./lib/browserLaunch";
 import { hashSecret } from "@/lib/auth/password";
 import { FAKE_MEDIA, callLog } from "./lib/e2eRobot";
 import { startServer, stopServer, waitForServer } from "./lib/checkKit";
 import { argOf, checkServerEnv, ensureServer, freePort } from "./lib/checkServer";
-import { LAUNCH_OPTS } from "./lib/browserLaunch";
 
 const OUT = path.resolve(argOf("out", ".tmp/loop6")!);
 const ONLY = argOf("only")?.split(",");

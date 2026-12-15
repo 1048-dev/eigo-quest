@@ -20,7 +20,8 @@ import { createHash } from "node:crypto";
 import { mkdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { PrismaClient } from "@prisma/client";
-import { chromium, type BrowserContext, type Page, type Route } from "playwright";
+import type { BrowserContext, Page, Route } from "playwright";
+import { chromium, LAUNCH_OPTS } from "./lib/browserLaunch";
 import { hashSecret } from "@/lib/auth/password";
 import { ASSESSMENTS, getAssessment, getLesson, itemsInRange } from "@/lib/curriculum";
 import { audioKeyOf, buildLessonFlow, buildTestQuestions, type Question } from "@/lib/curriculum/questions";
@@ -30,7 +31,6 @@ import type { YearlyTest } from "@/lib/yearly/types";
 import { FAKE_MEDIA, callLog, setSay, waitArmed } from "./lib/e2eRobot";
 import { CHOICE_BUTTONS, QUESTION_CARD } from "./lib/prodRobot";
 import { argOf, ensureServer } from "./lib/checkServer";
-import { LAUNCH_OPTS } from "./lib/browserLaunch";
 
 const OUT = path.resolve(argOf("out", ".tmp/loop4")!);
 const ONLY = argOf("only")?.split(",");

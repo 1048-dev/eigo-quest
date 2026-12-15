@@ -7,7 +7,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { renderToStaticMarkup } from "react-dom/server";
-import { chromium } from "playwright";
+import { chromium } from "./lib/browserLaunch";
 import { ArtDefs } from "../src/components/art/ArtDefs";
 import { MonsterFigure } from "../src/components/characters/MonsterArt";
 import { MonsterCard } from "../src/components/monsters/MonsterCard";

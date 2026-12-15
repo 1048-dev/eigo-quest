@@ -9,7 +9,7 @@
  * ネットワークは CDP（Chrome の「Slow 3G」「Fast 3G」と おなじ 数）。キャッシュは つかう（マップで よんだ ものは のこる）。
  */
 import { PrismaClient } from "@prisma/client";
-import { chromium } from "playwright";
+import { chromium } from "./lib/browserLaunch";
 import { hashSecret } from "@/lib/auth/password";
 import { FAKE_MEDIA, callLog } from "./lib/e2eRobot";
 import { argOf, ensureServer } from "./lib/checkServer";

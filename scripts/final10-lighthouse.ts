@@ -11,7 +11,7 @@
 import { spawn } from "node:child_process";
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import path from "node:path";
-import { chromium } from "playwright";
+import { chromium } from "./lib/browserLaunch";
 import { argOf, ensureServer } from "./lib/checkServer";
 
 const OUT = path.resolve(argOf("out", path.join("docs", "final", "perf"))!);
@@ -75,7 +75,7 @@ async function parentCookie(base: string): Promise<string | null> {
 async function runLighthouse(url: string, jsonPath: string, cookie: string | null): Promise<Record<string, unknown> | null> {
   const args = [LH, url, "--quiet", "--output=json", `--output-path=${jsonPath}`, "--form-factor=mobile",
     "--only-categories=performance,accessibility,best-practices", "--locale=ja",
-    "--chrome-flags=--headless=new --no-sandbox --lang=ja-JP"];
+    "--chrome-flags=--headless=new --mute-audio --no-sandbox --lang=ja-JP"];
   if (cookie) args.push(`--extra-headers=${JSON.stringify({ Cookie: cookie })}`);
   // spawnSync は だめ（この プロセスの 中継〈proxy〉が 止まって しまう）
   const stderr = await new Promise<string>((ok) => {

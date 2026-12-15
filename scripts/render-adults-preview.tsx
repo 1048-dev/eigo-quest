@@ -7,7 +7,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { renderToStaticMarkup } from "react-dom/server";
-import { chromium } from "playwright";
+import { chromium } from "./lib/browserLaunch";
 import { ArtDefs } from "../src/components/art/ArtDefs";
 import { TeacherArt } from "../src/components/characters/TeacherArt";
 import { BirimoArt, Portrait } from "../src/components/characters/CharacterArt";

@@ -7,7 +7,7 @@
  *
  *   npx next build && npx tsx scripts/loop17-hydration.ts [--rounds 10] [--delay 2500]
  */
-import { chromium } from "playwright";
+import { chromium } from "./lib/browserLaunch";
 import { argOf, ensureServer } from "./lib/checkServer";
 import { FAKE_MEDIA } from "./lib/e2eRobot";
 

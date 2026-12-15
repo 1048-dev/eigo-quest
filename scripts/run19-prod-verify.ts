@@ -12,7 +12,8 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import os from "node:os";
 import path from "node:path";
-import { chromium, type Page } from "playwright";
+import type { Page } from "playwright";
+import { chromium } from "./lib/browserLaunch";
 import { FAKE_MEDIA, callLog, playLesson } from "./lib/e2eRobot";
 import { lessonOracle, playTestProd } from "./lib/prodRobot";
 import { argOf } from "./lib/checkServer";

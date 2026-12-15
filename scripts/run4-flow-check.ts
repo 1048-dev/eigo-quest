@@ -23,7 +23,8 @@ import { createHash } from "node:crypto";
 import { mkdirSync, rmSync } from "node:fs";
 import path from "node:path";
 import { PrismaClient } from "@prisma/client";
-import { chromium, type Page } from "playwright";
+import type { Page } from "playwright";
+import { chromium } from "./lib/browserLaunch";
 import { clearRateLimits, installDeadline, isWin, run as runCmd, startServer, stopServer, timeoutArg, waitForServer as waitUp } from "./lib/checkKit";
 
 const arg = (name: string, d?: string) => {

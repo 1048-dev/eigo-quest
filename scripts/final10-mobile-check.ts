@@ -17,7 +17,8 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import AxeBuilder from "@axe-core/playwright";
-import { chromium, type Browser, type BrowserContext, type Page } from "playwright";
+import type { Browser, BrowserContext, Page } from "playwright";
+import { chromium } from "./lib/browserLaunch";
 import { installDeadline, timeoutArg } from "./lib/checkKit";
 import { argOf, ensureServer } from "./lib/checkServer";
 

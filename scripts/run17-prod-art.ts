@@ -10,7 +10,8 @@
 import { existsSync, mkdirSync, readFileSync } from "node:fs";
 import os from "node:os";
 import path from "node:path";
-import { chromium, type BrowserContext, type Page } from "playwright";
+import type { BrowserContext, Page } from "playwright";
+import { chromium } from "./lib/browserLaunch";
 
 const argOf = (name: string) => {
   const i = process.argv.indexOf(`--${name}`);

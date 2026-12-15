@@ -6,8 +6,8 @@
  */
 import { mkdirSync } from "node:fs";
 import path from "node:path";
-import { chromium, type Page } from "playwright";
-import { LAUNCH_OPTS } from "./lib/browserLaunch";
+import type { Page } from "playwright";
+import { chromium, LAUNCH_OPTS } from "./lib/browserLaunch";
 import { argOf, ensureServer } from "./lib/checkServer";
 
 const OUT = path.resolve(argOf("out", "docs/final/variety")!);

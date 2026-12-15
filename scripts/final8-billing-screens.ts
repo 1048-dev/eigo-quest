@@ -16,7 +16,8 @@ import { createHmac } from "node:crypto";
 import { mkdirSync } from "node:fs";
 import path from "node:path";
 import { PrismaClient } from "@prisma/client";
-import { chromium, type BrowserContext, type Page } from "playwright";
+import type { BrowserContext, Page } from "playwright";
+import { chromium } from "./lib/browserLaunch";
 import { hashSecret } from "@/lib/auth/password";
 import { ensureServer, argOf } from "./lib/checkServer";
 

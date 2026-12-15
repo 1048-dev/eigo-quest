@@ -8,7 +8,8 @@
  * normal: おしらせが 出ない・まとめ L1 を さいごまで（機械の 声に なる 文が ないか）
  */
 import { PrismaClient } from "@prisma/client";
-import { chromium, type BrowserContext } from "playwright";
+import type { BrowserContext } from "playwright";
+import { chromium } from "./lib/browserLaunch";
 import { hashSecret } from "@/lib/auth/password";
 import { ASSESSMENTS } from "@/lib/curriculum";
 import { LIBRARY_INDEX } from "@/lib/library/catalog";

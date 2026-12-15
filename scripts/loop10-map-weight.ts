@@ -5,9 +5,8 @@
  *
  * おためしで あそぶ → /map。とどいた もの（JS・JSON・絵・フォント）の 大きさ・数と、LCP・長い しごと（4倍 おそい CPU）を 出す。
  */
-import { chromium } from "playwright";
+import { chromium, LAUNCH_OPTS } from "./lib/browserLaunch";
 import { ensureServer } from "./lib/checkServer";
-import { LAUNCH_OPTS } from "./lib/browserLaunch";
 
 async function main() {
   Object.assign(process.env, { SITE_ACCESS_PASSWORD: "", BLOB_READ_WRITE_TOKEN: "", ANTHROPIC_API_KEY: "", E2E: "0" });

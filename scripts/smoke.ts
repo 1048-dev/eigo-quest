@@ -20,8 +20,8 @@
  */
 import { mkdirSync, readFileSync } from "node:fs";
 import path from "node:path";
-import { chromium, type Browser, type BrowserContext, type Page } from "playwright";
-import { LAUNCH_OPTS } from "./lib/browserLaunch";
+import type { Browser, BrowserContext, Page } from "playwright";
+import { chromium, LAUNCH_OPTS } from "./lib/browserLaunch";
 
 const BASE = (process.argv[2] ?? process.env.SMOKE_URL ?? "http://localhost:3000").replace(/\/$/, "");
 /** 保存先（2つめの 引数 か SMOKE_OUT で かえられる。さいごの 確認は docs/night2/screens/final） */

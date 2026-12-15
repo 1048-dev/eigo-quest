@@ -11,8 +11,8 @@
  */
 import { mkdirSync, writeFileSync } from "node:fs";
 import path from "node:path";
-import { chromium, type Browser } from "playwright";
-import { LAUNCH_OPTS } from "./lib/browserLaunch";
+import type { Browser } from "playwright";
+import { chromium, LAUNCH_OPTS } from "./lib/browserLaunch";
 import { ASSESSMENTS, LESSONS } from "../src/lib/curriculum";
 import { LIBRARY_INDEX } from "../src/lib/library/catalog";
 import { installDeadline, timeoutArg } from "./lib/checkKit";

@@ -13,7 +13,7 @@ import { spawn, spawnSync, type ChildProcess } from "node:child_process";
 import { existsSync, readFileSync } from "node:fs";
 import os from "node:os";
 import path from "node:path";
-import { chromium } from "playwright";
+import { chromium } from "./lib/browserLaunch";
 
 const arg = (name: string, d: string) => {
   const i = process.argv.indexOf(`--${name}`);

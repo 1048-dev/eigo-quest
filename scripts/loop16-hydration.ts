@@ -5,7 +5,8 @@
  *
  *   npx next build && npx tsx scripts/loop16-hydration.ts [--rounds 12] [--cpu 6]
  */
-import { chromium, type Page } from "playwright";
+import type { Page } from "playwright";
+import { chromium } from "./lib/browserLaunch";
 import { argOf, ensureServer } from "./lib/checkServer";
 import { FAKE_MEDIA } from "./lib/e2eRobot";
 

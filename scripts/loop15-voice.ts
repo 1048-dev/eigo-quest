@@ -9,7 +9,8 @@
  *  --slow 1: /tts/index.txt を 2.5秒 おそく する（よわい 電波の まね）
  */
 import { PrismaClient } from "@prisma/client";
-import { chromium, type Page } from "playwright";
+import type { Page } from "playwright";
+import { chromium } from "./lib/browserLaunch";
 import { hashSecret } from "@/lib/auth/password";
 import { FAKE_MEDIA, callLog } from "./lib/e2eRobot";
 import { argOf, ensureServer } from "./lib/checkServer";

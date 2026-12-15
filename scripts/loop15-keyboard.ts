@@ -20,7 +20,8 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { PrismaClient } from "@prisma/client";
-import { chromium, type Page } from "playwright";
+import type { Page } from "playwright";
+import { chromium } from "./lib/browserLaunch";
 import { hashSecret } from "@/lib/auth/password";
 import { ASSESSMENTS, getLesson } from "@/lib/curriculum";
 import { buildLessonFlow } from "@/lib/curriculum/questions";

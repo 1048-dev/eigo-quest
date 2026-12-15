@@ -14,8 +14,8 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { PrismaClient } from "@prisma/client";
-import { chromium, type Browser, type BrowserContext, type Page } from "playwright";
-import { LAUNCH_OPTS } from "./lib/browserLaunch";
+import type { Browser, BrowserContext, Page } from "playwright";
+import { chromium, LAUNCH_OPTS } from "./lib/browserLaunch";
 import { clearRateLimits, installDeadline, timeoutArg } from "./lib/checkKit";
 import { assertSafeDbUrl } from "./lib/checkDb";
 import { argOf, ensureServer } from "./lib/checkServer";
