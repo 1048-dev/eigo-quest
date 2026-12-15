@@ -28,9 +28,11 @@ describe("FINAL 3: フォニックスの「さいしょ／さいごの おと」
   it("まとめの 回の 解説は その 文字を ならった 回の コツ", () => {
     const bed = phonicsItems(20).find((i) => i.text === "bed")!;
     expect(letterTip(bed, "b")).toMatch(/^b は /);
-    // その回の コツが その 文字の ことなら そのまま
+    // その回の コツが その 文字の ことなら、その 文字の ぶんだけ（改善ループ 28: まえは s の 問題に a の コツも ついた）
     const sun = phonicsItems(1).find((i) => i.text === "sun")!;
-    expect(letterTip(sun, "s")).toBe(sun.ja);
+    expect(letterTip(sun, "s")).toBe("s は ヘビの「スー」。");
+    const ant = phonicsItems(1).find((i) => i.text === "ant")!;
+    expect(letterTip(ant, "a")).toMatch(/^a は /);
   });
 
   it("k は「c と k は …」の コツを つかう（L141 kitten）", () => {

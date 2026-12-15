@@ -166,7 +166,8 @@ export function phonicsAnswerProblems(q: Question, item: LearningItemDef, label:
   if (/^[A-Za-z]$/.test(label) && label !== label.toLowerCase()) out.push(`正解の 文字「${label}」が 大文字（ほかの 選択肢は 小文字）`);
   if (/^さいしょの (2つの |3つの )?おとは どれ？$/.test(prompt) && !w.startsWith(a)) out.push(`「${prompt}」の 正解「${label}」で ${item.text} が はじまらない`);
   if (prompt === "どの つづりが はいってる？" && !w.includes(a)) out.push(`「${prompt}」の 正解「${label}」が ${item.text} に ない`);
-  if ((prompt === "おわりの 2つの おとは どれ？" || prompt === "おわりに ついている のは どれ？") && !w.endsWith(a)) out.push(`「${prompt}」の 正解「${label}」で ${item.text} が おわらない`);
+  if (prompt === "まんなかの おとは どれ？" && w.slice(1, -1) !== a) out.push(`「${prompt}」の 正解「${label}」が ${item.text} の まんなかに ない`);
+  if ((prompt === "おわりの 2つの おとは どれ？" || prompt === "おわりの つづりは どれ？" || prompt === "おわりに ついている のは どれ？") && !w.endsWith(a)) out.push(`「${prompt}」の 正解「${label}」で ${item.text} が おわらない`);
   if (q.choices && q.choices.some((c) => c.id !== q.answer && /^[a-z]+$/.test(c.label) && /^さいしょの (2つの |3つの )?おとは どれ？$/.test(prompt) && c.label.length >= a.length && w.startsWith(c.label))) {
     out.push(`まちがいの 選択肢でも ${item.text} が はじまる（${q.choices.map((c) => c.label).join(" / ")}）`);
   }
@@ -334,7 +335,7 @@ export function testProblems(v: TestVariant, now = new Date("2026-11-27T09:00:00
 export function gradingRoundTripProblems(a: AssessmentDef, seed: number, questions: readonly Question[], arenaMode?: ArenaMode): string[] {
   const where = `${a.id} seed=${seed}${arenaMode ? ` ${arenaMode}` : ""}`;
   const right = questions.map((q) => ({ questionId: q.id, value: q.type === "speak" ? "0.95" : q.answer }));
-  const wrong = questions.map((q) => ({ questionId: q.id, value: q.type === "speak" ? "0.1" : q.type === "spell" ? "" : "zz" }));
+  const wrong = questions.map((q) => ({ questionId: q.id, value: q.type === "speak" ? "0.1" : q.type === "spell" ? "" : "__wrong__" }));
   const out: string[] = [];
   const ok = offlineTestSubmit(a.id, { seed, arenaMode, answers: right });
   if (ok.score !== 1 || !ok.passed) out.push(`${where}: 正しい こたえで ${Math.round(ok.score * 100)}点（${ok.feedback.filter((f) => !f.correct).map((f) => f.questionId).join(",")} が ×）`);

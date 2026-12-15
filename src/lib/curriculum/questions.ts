@@ -10,6 +10,7 @@ import { getLesson, itemsInRange, itemsOfLesson } from "./index";
 import { shuffle } from "./shuffle";
 import { canPicture, isPictureEmoji } from "./emoji";
 import { MeaningSet, emojiKey } from "./choiceMeaning";
+import { pictureClash } from "./pictureClash";
 import { FIRST_LAZY_PHONICS_WORLD, LAST_PHONICS_WORLD, assertPhonicsLoaded, worldPhonics, type WorldPhonicsQuestion } from "./phonicsWorlds";
 import { focusExampleWord, spokenPhonicsWord } from "./phonicsButtons";
 import { VOWEL_TEAMS, VOWEL_TEAM_INTRO, possibleSounds, shortVowelOf, teamSound } from "./vowelTeams";
@@ -495,6 +496,8 @@ function pictureDistractors(target: LearningItemDef, pool: readonly LearningItem
   for (const p of distractors(target, cands, cands.length, rng, taken)) {
     if (out.length >= n) break;
     if (seen.has(emojiKey(p.emoji))) continue;
+    // 改善ループ 28: 正解の ことばの 絵にも みえる 絵（birthday の 🍰・fish の 🦈・circle の 🔴）は ださない
+    if (pictureClash(target.text, p.emoji)) continue;
     seen.add(emojiKey(p.emoji));
     out.push(p);
   }
@@ -560,6 +563,29 @@ function listenFriendlyPhonics<T extends Pick<Question, "promptJa" | "choices" |
 }
 
 /**
+ * 改善ループ 28: めいれいの 問題の 制限時間（声が おわってから）。まとめ・ボスにも 出て、時間切れは ❌。
+ * まえは どの 学年も 4秒。ひらがなを 読みはじめたばかりの 子は「🦶 つまさきを さわって。」を 4つ 読みきれない → 1・2年 8秒・3・4年 6秒
+ */
+const COMMAND_MS: Record<GradeBand, number> = { listen: 8000, letters: 6000, write: 4000 };
+/** スピードリスニング（1.0ばいそくの とき）。1・2年で 字を 読む 選択肢（絵だけ では ない）は ながく */
+const SPEED_MS = 5000;
+const SPEED_READ_MS = 7500;
+
+/** 改善ループ 28: きいても わけられない 文字（queen は /kw/ で はじまり、six は /ks/ で おわる） */
+const SAME_SOUND: Record<string, string> = { c: "kq", k: "cq", q: "ck", x: "sck" };
+/** にて いる おと。両方 ならってから くらべる */
+const NEAR_SOUNDS = ["aiueo", "rl", "mn", "fh"];
+const ALPHABET_LESSONS = 30;
+
+/** 「さいしょの おとは どれ？」の まちがいの 文字に つかえないか: おなじ おと、または この子が まだ ならって いない にた おと（L1 の apple に e・u など） */
+export function unfairLetter(target: string, letter: string, lessonNo: number): boolean {
+  if (SAME_SOUND[target]?.includes(letter)) return true;
+  if (letter === target || lessonNo >= ALPHABET_LESSONS || !NEAR_SOUNDS.some((g) => g.includes(target) && g.includes(letter))) return false;
+  for (let n = 1; n <= lessonNo; n++) if (getLesson(n)?.phonics.focus.includes(letter)) return false;
+  return true;
+}
+
+/**
  * FINAL 3: 「さいしょ／さいごの おと」の 解説に つける コツ。その回の コツが その 文字の ことで なければ
  * （まとめの 回の「r h b f を つかって よもう」など）、その 文字を ならった まえの 回の コツを つかう。
  */
@@ -567,22 +593,49 @@ const letterTipCache = new Map<string, string | null>();
 export function letterTip(item: Pick<LearningItemDef, "lessonNo" | "ja">, letter: string): string {
   const own = getLesson(item.lessonNo)?.phonics;
   // 「s は …」「c と k は …」の ように その 文字の ことを いう 文
-  const aboutLetter = (s: string) => new RegExp(`^(?:${letter} (?:は|と [a-z]+ は)|[a-z]+ と ${letter} は)`).test(s.trim());
-  if (!own || (own.focus.length === 1 && own.focus[0] === letter) || aboutLetter(item.ja)) return item.ja;
+  const name = letter === "q" ? "qu?" : letter;
+  const aboutLetter = (s: string) => new RegExp(`^(?:${name} (?:は|と [a-z]+ は)|[a-z]+ と ${name} は)`).test(s.trim());
+  // その 文字の ぶぶんだけ（「s は …。a は …。」の s の ぶん）。のこりの 文も その 文字の つづきなら つける
+  const partOf = (text: string): string | null => {
+    const parts = text.split(/(?<=。)/);
+    const i = parts.findIndex(aboutLetter);
+    return i < 0 ? null : parts.slice(i, i + 1).concat(parts.slice(i + 1).filter((s) => !/^\s*[a-z]{1,2} は/.test(s))).join("").trim();
+  };
+  if (!own || (own.focus.length === 1 && own.focus[0] === letter)) return item.ja;
+  const mine = partOf(item.ja);
+  if (mine) return mine;
   const key = `${item.lessonNo}:${letter}`;
   if (!letterTipCache.has(key)) {
     let tip: string | null = null;
     for (let n = 1; n < item.lessonNo && !tip; n++) {
       const p = getLesson(n)?.phonics;
-      if (!p?.focus.includes(letter)) continue;
-      // その 文字の ぶぶんだけ（「s は …。a は …。」の s の ぶん）。のこりの 文も その 文字の つづきなら つける
-      const parts = p.tipJa.split(/(?<=。)/);
-      const i = parts.findIndex(aboutLetter);
-      if (i >= 0) tip = parts.slice(i, i + 1).concat(parts.slice(i + 1).filter((s) => !/^\s*[a-z]{1,2} は/.test(s))).join("").trim();
+      if (!p?.focus.includes(letter) && !(letter === "q" && p?.focus.includes("qu"))) continue;
+      tip = partOf(p.tipJa);
     }
     letterTipCache.set(key, tip);
   }
   return letterTipCache.get(key) ?? item.ja;
+}
+
+/** まんなかの 母音の まちがいから はずす、いちばん まよいやすい 母音（cat と cut・sit と set・hot と hat） */
+const NEAREST_VOWEL: Record<string, string> = { a: "u", i: "e", o: "a", e: "i", u: "a" };
+const DOUBLE_ENDS = ["ff", "ll", "ss", "zz"];
+
+/**
+ * 改善ループ 28: ワールド2（L31〜60）は まんなかの 母音と ff ll ss zz を ならう 回なのに、クイズは ぜんぶ「さいしょの おとは どれ？」だった
+ * （cat → c）。その回で ならった ところを きく。ほかの 回（ならった 文字が さいしょに ある・ながい ことば）は null
+ */
+export function taughtPartQuestion(item: Pick<LearningItemDef, "text" | "lessonNo" | "ja">, rng: () => number): Pick<Question, "promptJa" | "choices" | "answer" | "explanationJa"> | null {
+  const focus = item.lessonNo > ALPHABET_LESSONS ? getLesson(item.lessonNo)?.phonics.focus ?? [] : [];
+  const end = item.text.slice(-2);
+  if (DOUBLE_ENDS.includes(end) && focus.includes(end)) {
+    return { promptJa: "おわりの つづりは どれ？", choices: shuffle(DOUBLE_ENDS, rng).map((d) => ({ id: d, label: d })), answer: end,
+      explanationJa: `${item.text} は「${end}」で おわるよ。${item.ja}` };
+  }
+  const v = /^[^aeiou]([aeiou])[^aeiou]$/.exec(item.text)?.[1];
+  if (!v || !focus.includes(v)) return null;
+  return { promptJa: "まんなかの おとは どれ？", choices: shuffle([..."aioeu"].filter((x) => x !== NEAREST_VOWEL[v]), rng).map((x) => ({ id: x, label: x })), answer: v,
+    explanationJa: `${item.text} の まんなかは「${v}」の おとだよ。${letterTip(item, v)}` };
 }
 
 export interface MakeQuestionContext {
@@ -656,7 +709,7 @@ export function makeQuestion(item: LearningItemDef, type: QuestionType, pool: re
       // run19: うごきの 選択肢は ぜんぶ ちがう 絵（絵が ない／絵文字で ない うごきは まぜない）
       const choices = opts((i) => `${i.emoji ?? ""} ${i.ja}`, 3, (i) => (i.emoji && isPictureEmoji(i.emoji) ? emojiKey(i.emoji) : undefined));
       return { ...base, type, skill: "LISTENING", promptJa: "めいれいを きいたら すぐに うごきを えらぼう！", audioText: item.text,
-        choices, answer: correctId, timeLimitMs: 4000,
+        choices, answer: correctId, timeLimitMs: COMMAND_MS[band],
         explanationJa: `「${item.text}」は「${item.ja}」。からだを うごかしながら いうと おぼえやすいよ。` };
     }
     case "meaning_choose": {
@@ -719,7 +772,7 @@ export function makeQuestion(item: LearningItemDef, type: QuestionType, pool: re
       // ワールド40（つづり・ことばの パーツ・語根・スピーチの 間・苦手な 音の 総まとめ）は いちばん 先（rain を ワールド1〜12 の 母音チーム、inspect を ワールド29 の spect の 問いで 問わない）
       // run8: ワールド13〜40 は ./phonicsWorlds.ts の 登録から 40 → 13 の 順に よぶ（ブラウザは ensurePhonicsLoaded の あと）
       const dq = lazyWorldQuestion(item, rng) ?? blendQuestion(item, rng) ?? w12Question(item, rng) ?? w10Question(item, rng) ?? w11Question(item, rng) ?? endingQuestion(item, rng) ?? magicEQuestion(item, rng) ?? vowelTeamQuestion(item, rng)
-        ?? rControlledQuestion(item, rng) ?? digraphQuestion(item, rng);
+        ?? rControlledQuestion(item, rng) ?? digraphQuestion(item, rng) ?? taughtPartQuestion(item, rng);
       // run10: 数・年号は 英語の 読みかたで 読み上げる（1600 → sixteen hundred）。ワールドの 問題が audioText を もつ ときは そちら
       const spoken = spokenPhonicsWord(item.text, getLesson(item.lessonNo)?.phonics.focus ?? [], getLesson(item.lessonNo)?.phonics.words ?? []);
       if (dq) {
@@ -736,9 +789,8 @@ export function makeQuestion(item: LearningItemDef, type: QuestionType, pool: re
       const lastFocus = focus.length > 0 && !focus.some((f) => item.text.startsWith(f))
         ? focus.find((f) => f.length === 1 && item.text.endsWith(f)) : undefined;
       const target = lastFocus ?? item.text[0];
-      // c と k は同じ /k/ の音なので、聞き分けられない組み合わせは出さない
-      const sameSound = target === "c" ? "k" : target === "k" ? "c" : "";
-      const letterPool = "satpinmdgockeurhbfl".split("").filter((l) => l !== sameSound && !(lastFocus && item.text.endsWith(l)));
+      // 聞き分けられない 組み合わせ（c と k、queen の q と k、box の x と s）・まだ ならって いない にた おとは 出さない
+      const letterPool = "satpinmdgockeurhbfl".split("").filter((l) => !unfairLetter(target, l, ctx.lessonNo ?? item.lessonNo) && !(lastFocus && item.text.endsWith(l)));
       const letters = shuffle([...new Set([target, ...shuffle(letterPool, rng)])].slice(0, 4), rng);
       return { ...base, type, skill: "PHONICS", promptJa: lastFocus ? "さいごの おとは どれ？" : "さいしょの おとは どれ？", audioText: item.text, display: "🔊",
         choices: letters.map((l) => ({ id: l, label: l })), answer: target,
@@ -824,6 +876,14 @@ function askedItems(pool: readonly LearningItemDef[], keys: readonly string[] | 
   return items.length === count ? items : undefined;
 }
 
+/** 改善ループ 28: おなじ ことばが べつの 回にも ある とき（two は L8 と L10）、1つの テスト・クイズで 2回 きかない */
+function onlyFresh(list: readonly LearningItemDef[], used: Set<string>): LearningItemDef[] {
+  return list.filter((i) => {
+    const k = `${i.kind}|${i.text.trim().toLowerCase()}`;
+    return !used.has(k) && !!used.add(k);
+  });
+}
+
 export function buildTestQuestions(a: AssessmentDef, o: BuildTestOptions): Question[] {
   const rng = seededRng(o.seed);
   const pool = itemsInRange(a.rangeStart, a.rangeEnd);
@@ -842,11 +902,14 @@ export function buildTestQuestions(a: AssessmentDef, o: BuildTestOptions): Quest
     // 範囲内の各レッスンから均等に、学校頻出項目を優先して抽出
     const lessons = [...new Set(pool.map((i) => i.lessonNo))];
     const perLesson = Math.max(1, Math.ceil(a.questionCount / lessons.length));
+    const used = new Set<string>();
     chosen = lessons.flatMap((n) => {
       const li = pool.filter((i) => i.lessonNo === n);
       const core = shuffle(li.filter((i) => i.schoolCore), rng);
       const rest = shuffle(li.filter((i) => !i.schoolCore), rng);
-      return [...core, ...rest].slice(0, perLesson);
+      const out: LearningItemDef[] = [];
+      for (const i of [...core, ...rest]) if (out.length < perLesson) out.push(...onlyFresh([i], used));
+      return out;
     });
     chosen = shuffle(chosen, rng).slice(0, a.questionCount);
   }
@@ -935,12 +998,16 @@ function flashcardStep(itemIds: string[], items: readonly LearningItemDef[], gam
   if (game === "mystery") return { ...base, game };
   if (game !== "find") return base;
   const seen = new Set<string>();
+  const chosen: LearningItemDef[] = [];
   const findIds: string[] = [];
   for (const id of itemIds) {
     const it = items.find((i) => i.id === id);
     const key = emojiKey(it?.emoji);
     if (!it || !canPicture(it) || !key || seen.has(key)) continue;
+    // 改善ループ 28: どちらの ことばにも みえる 絵（birthday 🥳 と party 🎉）は いっしょに ならべない（あとの ことばは いつもの カードで）
+    if (chosen.some((c) => pictureClash(it.text, c.emoji) || pictureClash(c.text, it.emoji))) continue;
     seen.add(key);
+    chosen.push(it);
     findIds.push(id);
     if (findIds.length >= FIND_MAX) break;
   }
@@ -973,11 +1040,13 @@ export function buildLessonFlow(lesson: LessonDef, seed = lesson.lessonNo): Less
   const quizItems = reviewPool.length
     ? (() => {
       const half = Math.ceil(quizSize(lesson.lessonNo) / 2);
-      const today = shuffle(items, rng).slice(0, half);
-      const review = shuffle(reviewPool, rng).slice(0, quizSize(lesson.lessonNo) - today.length);
+      const today = onlyFresh(shuffle(items, rng), new Set()).slice(0, half);
+      const asked = new Set<string>();
+      onlyFresh(today, asked);
+      const review = onlyFresh(shuffle(reviewPool, rng), asked).slice(0, quizSize(lesson.lessonNo) - today.length);
       return shuffle([...today, ...review], rng);
     })()
-    : shuffle(items, rng).slice(0, quizSize(lesson.lessonNo));
+    : onlyFresh(shuffle(items, rng), new Set()).slice(0, quizSize(lesson.lessonNo));
   // run19 P9: 5・6年は 絵を えらぶ 問題ばかりに しない（絵に できる ことばも 2問に 1問は「きいて いみを えらぶ」）
   const quizType = (it: LearningItemDef, i: number): QuestionType => {
     const types = typesFor(it, false);
@@ -1004,11 +1073,11 @@ export function buildLessonFlow(lesson: LessonDef, seed = lesson.lessonNo): Less
       minutes: 3,
       rounds: SPEED_ROUNDS.map((rate, r) => ({
         rate,
-        questions: shuffle(todays, rng).slice(0, 4).map((it, i) => ({
-          ...makeQuestion(it, it.kind === "COMMAND" ? "tpr_reflex" : "listen_choose", reflexPool, rng, r * 10 + i),
-          playbackRate: rate,
-          timeLimitMs: Math.round(5000 / rate),
-        })),
+        questions: shuffle(todays, rng).slice(0, 4).map((it, i) => {
+          const q = makeQuestion(it, it.kind === "COMMAND" ? "tpr_reflex" : "listen_choose", reflexPool, rng, r * 10 + i);
+          const read = gradeBand(lesson.lessonNo) === "listen" && q.type !== "listen_choose";
+          return { ...q, playbackRate: rate, timeLimitMs: Math.round((read ? SPEED_READ_MS : SPEED_MS) / rate) };
+        }),
       })),
     },
     // さいごに AIキャラと かいわ（相手は レッスンごとに Haru → Riko → Kiko → Birimo。その回の 台本で 話す キャラから）。会話データのある レッスンだけ

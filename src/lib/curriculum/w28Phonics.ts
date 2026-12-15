@@ -36,7 +36,7 @@ const KATAKANA: Record<string, { syllables: string; stress: number; kana: string
   calendar: { syllables: "cal-en-dar", stress: 0, kana: "カレンダー", en: "キャレンダー" },
   idea: { syllables: "i-de-a", stress: 1, kana: "アイデア", en: "アイディーア" },
   piano: { syllables: "pi-an-o", stress: 1, kana: "ピアノ", en: "ピアノウ" },
-  museum: { syllables: "mu-se-um", stress: 1, kana: "ミュージアム・はくぶつかん", en: "ミューズィーアム" },
+  museum: { syllables: "mu-se-um", stress: 1, kana: "ミュージアム", en: "ミューズィーアム" },
   volunteer: { syllables: "vol-un-teer", stress: 2, kana: "ボランティア", en: "ヴァランティア" },
   vanilla: { syllables: "va-nil-la", stress: 1, kana: "バニラ", en: "ヴァニラ" },
   pajamas: { syllables: "pa-ja-mas", stress: 1, kana: "パジャマ", en: "パジャーマズ" },

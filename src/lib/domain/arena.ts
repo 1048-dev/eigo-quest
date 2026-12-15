@@ -36,12 +36,21 @@ export function pickArenaItems(
   now: Date,
   rng: () => number = Math.random,
 ): LearningItemDef[] {
-  return pool
+  const ranked = pool
     .map((item) => {
       const w = 0.15 + (1 - itemMastery(memories.get(item.id), now)); // 習得済みでも少しは出る
       return { item, key: Math.pow(rng(), 1 / w) };
     })
     .sort((a, b) => b.key - a.key)
-    .slice(0, count)
     .map((x) => x.item);
+  // 改善ループ 28: おなじ ことばの 項目（まえの レッスンと あとの レッスンの cat など）は 1つの アリーナに 1回。たりない ときだけ くりかえす
+  const seen = new Set<string>();
+  const first: LearningItemDef[] = [];
+  const again: LearningItemDef[] = [];
+  for (const item of ranked) {
+    const key = item.text.trim().toLowerCase();
+    (seen.has(key) ? again : first).push(item);
+    seen.add(key);
+  }
+  return [...first, ...again].slice(0, count);
 }
