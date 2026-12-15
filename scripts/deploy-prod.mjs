@@ -1,14 +1,14 @@
 /**
  * 改善ループ 24: 本番への デプロイ（check:all が とおった あと だけ）。
  *
- *   npm run deploy:prod              # 声を パックに → Vercel に 送る（きれたら つづきから・さいだい 4回）
+ *   npm run deploy:prod              # 声を パックに → Vercel に 送る（きれたら つづきから・さいだい 8回）
  *   npm run deploy:prod -- --pack    # パックを つくる だけ（送らない）
  *   npm run deploy:prod -- --verify  # パックを .tmp に ひらいて public/tts/audio と くらべる（送らない）
  *
- * tgz は つかわない: ファイルは 約 2,600 こ（声は tts-packs/ の 約 50 こ）なので、Vercel は もう ある ファイルを 送りなおさない。
+ * tgz は つかわない: ファイルは 約 2,700 こ（声は tts-packs/ の 約 900 こ）なので、Vercel は もう ある ファイルを 送りなおさない。
  * vercel の ログインの きれ（Not authorized）・ネットワークの きれ だけ やりなおす。ビルドの 失敗は やりなおさない。トークンは 出さない。
  */
-import { spawn } from "node:child_process";
+import { spawn, spawnSync } from "node:child_process";
 import { cpSync, existsSync, readFileSync, readdirSync, rmSync } from "node:fs";
 import path from "node:path";
 import { AUDIO_DIR, PACK_DIR, linkTtsCopies, packTts, unpackTts } from "./lib/ttsPack.mjs";
@@ -22,8 +22,14 @@ function run(args) {
   return new Promise((ok) => {
     let out = "";
     const p = spawn(`npx ${args.join(" ")}`, { shell: true, windowsHide: true });
-    for (const s of [p.stdout, p.stderr]) s.on("data", (b) => { out += b; process.stdout.write(b); });
-    p.on("close", (code) => ok({ code, out }));
+    // vercel が「Error: fetch failed」と 書いた あと おわらない ことが あった（14分 まって いた）→ 30秒で とめて つぎへ
+    let ended;
+    const giveUp = () => { if (process.platform === "win32") spawnSync("taskkill", ["/pid", String(p.pid), "/T", "/F"]); else p.kill("SIGKILL"); };
+    for (const s of [p.stdout, p.stderr]) s.on("data", (b) => {
+      out += b; process.stdout.write(b);
+      if (!ended && /^Error: |"status": "error"/m.test(out)) ended = setTimeout(giveUp, 30_000);
+    });
+    p.on("close", (code) => { clearTimeout(ended); ok({ code: code ?? 1, out }); });
   });
 }
 
@@ -56,7 +62,7 @@ if (has("verify")) {
 if (has("pack")) process.exit(0);
 
 if (!existsSync(".vercel/project.json")) { console.error("✖ .vercel/project.json が ない（vercel link）"); process.exit(1); }
-for (let i = 1; i <= 4; i++) {
+for (let i = 1; i <= 8; i++) {
   const who = await run(["vercel", "whoami"]);
   if (who.code !== 0) { console.error("✖ vercel に ログインして いない"); process.exit(1); }
   console.log(`▶ デプロイ ${i} 回め（${min()}）`);
@@ -65,5 +71,5 @@ for (let i = 1; i <= 4; i++) {
   if (BUILD_FAILED.test(d.out) || !RETRY.test(d.out)) { console.error(`✖ デプロイ 失敗（やりなおさない・${min()}）`); process.exit(1); }
   console.log("… きれたので つづきから やりなおす（送れた パックは 送らない）");
 }
-console.error("✖ 4回とも きれた");
+console.error("✖ 8回とも きれた");
 process.exit(1);

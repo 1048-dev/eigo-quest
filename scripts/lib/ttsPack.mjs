@@ -1,8 +1,8 @@
 /**
- * 改善ループ 24: エマ先生の 声（public/tts/audio の mp3 約 4万こ・1.8 GB）を 約 40 MB の パック（tts-packs/）に まとめて デプロイする。
+ * 改善ループ 24: エマ先生の 声（public/tts/audio の mp3 約 4万こ・1.8 GB）を 約 2 MB の パック（tts-packs/・約 900 こ）に まとめて デプロイする。
  *
  * なぜ: mp3 が 15,000 こを こえるので `--archive=tgz` で ぜんぶを 1つに して 毎回 1.8 GB（約 50分）送って いた。とちゅうで
- *   きれると さいしょから（ループ 16・18・19・20・22）。パックなら ファイルは 約 50 こ → tgz が いらない → Vercel は 中身（SHA）が
+ *   きれると さいしょから（ループ 16・18・19・20・22）。パックなら ファイルは ぜんぶで 約 2,700 こ → tgz が いらない → Vercel は 中身（SHA）が
  *   おなじ ファイルを 送りなおさない。きれても つづきから・2回め からは あたらしい パック だけ。
  *
  *  - パックは ふやす だけ（できた パックは 書きかえない）。さいごの パックが 小さい（SMALL 未満）とき だけ それを つくりなおす。
@@ -15,8 +15,10 @@ import path from "node:path";
 
 export const PACK_DIR = "tts-packs";
 export const AUDIO_DIR = path.join("public", "tts", "audio");
-export const MAX_BYTES = 40_000_000;
-const SMALL = 20_000_000;
+// 40 MB では だめだった（2026-12-15）: vercel は いくつも いっしょに 送るので、この 回線（約 0.6 MB/秒）では 5分 たっても 1つも おわらず
+// 「fetch failed」→ つづきから に ならない。小さい パックは つぎつぎ おわる ので、きれても おわった ぶんは のこる
+export const MAX_BYTES = 2_000_000;
+const SMALL = 1_000_000;
 const NAME = /^[0-9a-z]+\.mp3$/;
 const sha256 = (buf) => createHash("sha256").update(buf).digest("hex");
 
