@@ -186,18 +186,18 @@ const OU_OTHERS = ["まえ", "もう いちど"] as const;
 /** ことば → はじめの パーツ・のこりの パーツ・のこりの いみ・ことばの いみ */
 const OU: Record<string, { part: "over" | "under"; rest: string; restMeaning: string; meaning: string }> = {
   overlook: { part: "over", rest: "look", restMeaning: "みる", meaning: "みおろす" },
-  overpass: { part: "over", rest: "pass", restMeaning: "とおる", meaning: "ほどうきょう・せんろの うえの みち" },
+  overpass: { part: "over", rest: "pass", restMeaning: "とおる", meaning: "ほどうきょう" },
   overflow: { part: "over", rest: "flow", restMeaning: "ながれる", meaning: "あふれる" },
   overtake: { part: "over", rest: "take", restMeaning: "とる", meaning: "おいこす" },
   overhead: { part: "over", rest: "head", restMeaning: "あたま", meaning: "あたまの うえの" },
-  overcoat: { part: "over", rest: "coat", restMeaning: "うわぎ", meaning: "オーバー（いちばん うえに きる コート）" },
+  overcoat: { part: "over", rest: "coat", restMeaning: "うわぎ", meaning: "オーバー・ふゆの コート" },
   overnight: { part: "over", rest: "night", restMeaning: "よる", meaning: "ひとばん じゅう・よどおし" },
   overeat: { part: "over", rest: "eat", restMeaning: "たべる", meaning: "たべすぎる" },
   oversleep: { part: "over", rest: "sleep", restMeaning: "ねむる", meaning: "ねぼうする" },
   underwater: { part: "under", rest: "water", restMeaning: "みず", meaning: "すいちゅうの" },
   underline: { part: "under", rest: "line", restMeaning: "せん", meaning: "かせんを ひく" },
   undersea: { part: "under", rest: "sea", restMeaning: "うみ", meaning: "かいていの" },
-  underpass: { part: "under", rest: "pass", restMeaning: "とおる", meaning: "ちかどう・せんろの したの みち" },
+  underpass: { part: "under", rest: "pass", restMeaning: "とおる", meaning: "ちかどう" },
   underground: { part: "under", rest: "ground", restMeaning: "じめん", meaning: "ちかの・ちかてつ" },
   undershirt: { part: "under", rest: "shirt", restMeaning: "シャツ", meaning: "したに きる シャツ" },
 };

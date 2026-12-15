@@ -175,7 +175,10 @@ export function schwaStressBlank(word: string): SchwaStressQuestion | null {
   const answer = w[s.at];
   const choices = [answer, ...["u", "a", "e", "o", "i"].filter((x) => x !== answer)].slice(0, 4);
   const stressed = s.syllables.split("-").map((p, i) => (i === s.stress ? p.toUpperCase() : p)).join("・");
-  return { display: `${w.slice(0, s.at)}＿${w.slice(s.at + 1)}（${stressed}・${s.meaning}）`, answer, choices, stressed, meaning: s.meaning };
+  // 改善ループ 29: まえは ＿ の よこに「PEN・cil」と 書いて あり、こたえが 見えて いた → よみかたの ほうも ＿ に
+  let k = -1;
+  const hidden = [...stressed].map((ch) => (ch !== "・" && ++k === s.at ? "＿" : ch)).join("");
+  return { display: `${w.slice(0, s.at)}＿${w.slice(s.at + 1)}（${hidden}・${s.meaning}）`, answer, choices, stressed, meaning: s.meaning };
 }
 
 export function schwaStressWhy(word: string, q: SchwaStressQuestion): string {

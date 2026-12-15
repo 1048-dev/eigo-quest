@@ -7,7 +7,7 @@
  * ここの 関数は DB も ブラウザも つかわない。サーバー（Node）では 全ワールド・全フォニックスが 読みこまれて いる。
  */
 import { ASSESSMENTS, LESSONS, TOTAL_LESSONS, gateTestAfterLesson, getItem, itemsInRange, itemsOfLesson } from "../../src/lib/curriculum";
-import {
+import { choiceAudio,
   SPEED_ROUNDS, blendQuestion, buildLessonFlow, buildTestQuestions, makeQuestion, quizSize, seededRng, typesFor, w10Question, w11Question, w12Question,
   type LessonStep, type Question,
 } from "../../src/lib/curriculum/questions";
@@ -122,7 +122,8 @@ export function questionProblems(q: Question, where: string): string[] {
         if (right.label !== item.ja) bad(`正解の 選択肢「${right.label}」が 意味「${item.ja}」と ちがう`);
         if (q.audioText !== item.text) bad(`読みあげ「${q.audioText}」が「${item.text}」と ちがう`);
       } else if (q.type === "expression_choose" && right.label !== item.text) bad(`正解の 選択肢「${right.label}」が「${item.text}」と ちがう`);
-      if (cs.some((c) => c.audio !== undefined && c.audio !== c.label)) bad("選択肢の 🔊 が ラベルと ちがう");
+      // 改善ループ 29: つづり・おとの しるし（a_e・ズ（z））の 🔊 は おてほんの ことば。それ いがいは ラベルと おなじ
+      if (cs.some((c) => c.audio !== undefined && c.audio !== choiceAudio(c.label, item.text))) bad("選択肢の 🔊 が ラベルと ちがう");
       if (q.type === "tpr_reflex" && !right.label.includes(item.ja)) bad(`正解の 選択肢「${right.label}」に「${item.ja}」が ない`);
       if (q.type === "listen_choose" && !right.label.includes(item.emoji ?? item.ja)) bad(`正解の 選択肢「${right.label}」が 絵（${item.emoji ?? item.ja}）と ちがう`);
       // run19 P3: 絵を えらぶ 問題に 絵に できない ことばを 出さない・選択肢は ぜんぶ 絵文字（"11" の ような 文字で ない）で ぜんぶ ちがう 絵

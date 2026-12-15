@@ -52,10 +52,10 @@ describe("語末の フォニックス問題", () => {
     expect(makeQuestion(item(146, "stamp"), "phonics_sound", ALL_ITEMS, seededRng(5), 0).answer).toBe("mp");
   });
 
-  it.skipIf(!hasW5)("L150: stop は 語頭の st、hand は 語末の nd、picnic は 最初の文字", () => {
+  it.skipIf(!hasW5)("L150: stop は 語頭の st、hand は 語末の nd、picnic は おわりの まとまり（改善ループ 29）", () => {
     expect(makeQuestion(item(150, "stop"), "phonics_sound", ALL_ITEMS, seededRng(6), 0).answer).toBe("st");
     expect(makeQuestion(item(150, "hand"), "phonics_sound", ALL_ITEMS, seededRng(6), 0).answer).toBe("nd");
-    expect(makeQuestion(item(150, "picnic"), "phonics_sound", ALL_ITEMS, seededRng(6), 0).answer).toBe("p");
+    expect(makeQuestion(item(150, "picnic"), "phonics_sound", ALL_ITEMS, seededRng(6), 0).answer).toBe("nic");
   });
 
   it("語末が フォーカスでない回（ワールド1〜4）は null", () => {

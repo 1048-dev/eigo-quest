@@ -46,8 +46,8 @@ describe("ワールド22の つづりの表", () => {
   });
 
   it("あいまい母音と 強勢: つよい はくを 大文字に、よわい「ア」の もじを ＿ に（lesson は lessen と おなじ おとなので 入れない）", () => {
-    expect(schwaStressBlank("pencil")).toMatchObject({ display: "penc＿l（PEN・cil・えんぴつ）", answer: "i", stressed: "PEN・cil" });
-    expect(schwaStressBlank("asleep")).toMatchObject({ display: "＿sleep（a・SLEEP・ねむって）", answer: "a" });
+    expect(schwaStressBlank("pencil")).toMatchObject({ display: "penc＿l（PEN・c＿l・えんぴつ）", answer: "i", stressed: "PEN・cil" });
+    expect(schwaStressBlank("asleep")).toMatchObject({ display: "＿sleep（＿・SLEEP・ねむって）", answer: "a" });
     expect(schwaStressBlank("circus")?.answer).toBe("u");
     expect(schwaStressBlank("second")?.choices).toEqual(["o", "u", "a", "e"]);
     expect(["lesson", "banana", "dog"].map(schwaStressBlank)).toEqual([null, null, null]);
@@ -108,7 +108,7 @@ describe("ワールド22の フォニックス問題", () => {
   it.skipIf(!hasW22)("あいまい母音と 強勢: pencil を ワールド20 の 問題に しない（つよい はくを 見せる）", () => {
     const a = q(642, "pencil");
     expect(a.promptJa).toBe("よわい「ア」の ところに はいる もじは どれ？");
-    expect(a.display).toBe("penc＿l（PEN・cil・えんぴつ）");
+    expect(a.display).toBe("penc＿l（PEN・c＿l・えんぴつ）");
     expect(a.answer).toBe("i");
     expect(q(641, "asleep").explanationJa).toContain("a・SLEEP");
   });

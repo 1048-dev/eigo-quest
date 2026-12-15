@@ -67,7 +67,7 @@ describe("ブレンドのフォニックス問題", () => {
     expect(a.answer).toBe("fr");
     expect(a.skill).toBe("PHONICS");
     expect(a).toEqual(b);
-    // まとめ回の 2つに わける ことば（sunset）は 最初の文字で問う
-    expect(makeQuestion(item(120, "sunset"), "phonics_sound", ALL_ITEMS, seededRng(3), 0).answer).toBe("s");
+    // まとめ回の 2つに わける ことば（sunset）は おわりの ことばで問う（改善ループ 29。まえは 最初の文字）
+    expect(makeQuestion(item(120, "sunset"), "phonics_sound", ALL_ITEMS, seededRng(3), 0).answer).toBe("set");
   });
 });

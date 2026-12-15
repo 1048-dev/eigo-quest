@@ -126,7 +126,7 @@ const PARTS: Record<string, { parts: string[]; meaning: string }> = {
   xylophone: { parts: ["xylo", "phone"], meaning: "もっきん" },
   photograph: { parts: ["photo", "graph"], meaning: "しゃしん" },
   photographer: { parts: ["photo", "graph", "er"], meaning: "しゃしんか" },
-  photocopy: { parts: ["photo", "copy"], meaning: "コピー（ひかりで うつす）" },
+  photocopy: { parts: ["photo", "copy"], meaning: "コピー" },
   autograph: { parts: ["auto", "graph"], meaning: "サイン（じぶんで かいた なまえ）" },
   paragraph: { parts: ["para", "graph"], meaning: "だんらく" },
   graphic: { parts: ["graph", "ic"], meaning: "えや ずの" },
