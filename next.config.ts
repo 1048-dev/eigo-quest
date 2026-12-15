@@ -68,7 +68,7 @@ const nextConfig: NextConfig = {
   // ワークブック（public/workbooks）は 毎月の LINE（monthlyDeliveryService）が 読む ので のこす
   outputFileTracingExcludes: {
     // キーは ルートの パスの glob（"*" は「/」を こえない ので "/**"）
-    "/**": ["public/tts/**", "public/art/**", "content/curriculum/worlds/**"],
+    "/**": ["public/tts/**", "tts-packs/**", "public/art/**", "content/curriculum/worlds/**"],
   },
   outputFileTracingIncludes: {
     "/d/[token]/[file]": REPORT_FONT_FILES,

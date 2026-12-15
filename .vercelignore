@@ -25,3 +25,10 @@ docs/run9/screens/
 
 # run15 E: 手元の データ（音声の コピー .data/tts など）は 送らない。音声は public/tts/ に 入れて 送る
 .data
+
+# 改善ループ 24: mp3 は 1つずつ 送らない（15,000 ファイルの 上限）。tts-packs/ の パックで 送り、ビルドで public/tts/audio に ひらく
+/public/tts/audio
+# 確認の スクリーンショット（ビルドに いらない・約 400 MB）
+docs/**/*.png
+docs/**/*.jpg
+docs/**/*.webp

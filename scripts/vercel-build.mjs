@@ -2,7 +2,8 @@
  * Vercel などでの ビルド（npm run vercel-build。vercel.json の buildCommand）。
  *   1. prisma generate
  *   2. prisma migrate deploy（本番だけ。DIRECT_URL を使う）
- *   3. next build
+ *   3. 声の パック（tts-packs/）が あれば public/tts/audio に ひらく（改善ループ 24・scripts/lib/ttsPack.mjs）
+ *   4. next build
  *
  * マイグレーションを流すのは 次のどちらかのときだけ（プレビューのビルドで 本番の DB を書きかえないように）:
  *   - VERCEL_ENV=production（Vercel の本番デプロイ）
@@ -11,6 +12,8 @@
  * それぞれの手順は 進みぐあいを表示し、時間を すぎたら止める。
  */
 import { spawn } from "node:child_process";
+import { existsSync } from "node:fs";
+import { PACK_DIR, unpackTts } from "./lib/ttsPack.mjs";
 
 const STEP_TIMEOUT_MS = { generate: 180_000, migrate: 300_000, build: 1_200_000 };
 
@@ -53,6 +56,12 @@ async function main() {
   } else {
     console.log("… マイグレーションは しません（本番デプロイではない・または MIGRATE_ON_BUILD=0）");
   }
+  if (existsSync(PACK_DIR)) {
+    const t = Date.now();
+    // Vercel の 中だけ パックを けす（手元で ためしても のこる）
+    const r = unpackTts(".", { remove: !!process.env.VERCEL });
+    console.log(`✔ エマ先生の 声: パック ${r.packs}・mp3 ${r.files}（${Math.round((Date.now() - t) / 1000)}秒）`);
+  } else if (process.env.VERCEL) console.log("⚠ 声の パック（tts-packs/）が ない");
   await run("next build", "npx", ["next", "build"], STEP_TIMEOUT_MS.build);
 }
 
