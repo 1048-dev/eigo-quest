@@ -115,6 +115,11 @@ async function main() {
     const mfBody = mf.ok ? ((await mf.json()) as { start_url?: string; icons?: { src: string }[] }) : null;
     const iconSt = await Promise.all([...(mfBody?.icons ?? []).map((i) => i.src), "/apple-icon.png"].map(async (p) => (await fetch(`${BASE}${p}`)).status));
     check(`ホーム画面: manifest ${mf.status}（start_url ${mfBody?.start_url}）・アイコン ${iconSt.join("/")}（合い言葉なし）`, mfBody?.start_url === "/" && iconSt.length === 4 && iconSt.every((x) => x === 200), { mf: mf.status, iconSt });
+    // 改善ループ 26: 電波なしの 1まい・ない ページ
+    const sw = await req.get(`${BASE}/sw.js`);
+    check(`電波なしの 1まい /sw.js ${sw.status()}`, sw.status() === 200 && /javascript/.test(sw.headers()["content-type"] ?? "") && (await sw.text()).includes("でんぱが とどかないみたい"), sw.status());
+    const nf = await req.get(`${BASE}/lessons/1`);
+    check(`ない ページ ${nf.status()} は 日本語`, nf.status() === 404 && (await nf.text()).includes("みつからないよ"), nf.status());
     const ce = await req.post(`${BASE}/api/client-error`, { data: { kind: "error", name: "Error", message: "[final11-verify] test", path: "/map" } });
     check(`/api/client-error ${ce.status()}`, ce.status() === 204, ce.status());
     const man = await req.get(`${BASE}/tts/manifest.json`);
