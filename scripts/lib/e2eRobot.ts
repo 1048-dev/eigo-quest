@@ -429,11 +429,11 @@ export async function playLesson(page: Page, lessonNo: number, kinds: string[], 
       let turns = 0;
       for (; turns < 10; turns++) {
         if (await clear.isVisible().catch(() => false)) break;
-        const sugg = page.locator("div:has(> p:text('こんなふうに いえるよ（タップ）')) button").first();
+        const sugg = page.locator("div:has(> p:text('こんなふうに いえるよ（タップ）')) button:not([data-hear])").first();
         await sugg.or(clear).first().waitFor({ timeout: T });
         if (await clear.isVisible().catch(() => false)) break;
         const text = ((await sugg.textContent()) ?? "").trim();
-        suggestionsSeen.push(((await page.locator("div:has(> p:text('こんなふうに いえるよ（タップ）')) button").allTextContents()).map((s) => s.trim())));
+        suggestionsSeen.push(((await page.locator("div:has(> p:text('こんなふうに いえるよ（タップ）')) button:not([data-hear])").allTextContents()).map((s) => s.trim())));
         const before = await page.locator("ul[aria-live] li p").count();
         const mic = btn(page, "🎤 おして えいごで はなす");
         const grew = () => page.waitForFunction((b) => document.querySelectorAll("ul[aria-live] li p").length > b, before, { timeout: T });

@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { M_PLUS_Rounded_1c } from "next/font/google";
 import "./globals.css";
 import { BottomNav } from "@/components/game/BottomNav";
@@ -12,6 +12,7 @@ import { PageBody } from "@/components/layout/PageBody";
 import { ErrorReporter } from "@/components/common/ErrorReporter";
 import { TtsPreload } from "@/components/common/TtsPreload";
 import { InAppBrowserNote } from "@/components/common/InAppBrowserNote";
+import { HomeScreenMicNote } from "@/components/common/HomeScreenMicNote";
 
 /**
  * FINAL 10: 丸ゴシックは 自分の サイトから くばる（next/font が ビルドの ときに 取りこむ）。
@@ -21,7 +22,14 @@ import { InAppBrowserNote } from "@/components/common/InAppBrowserNote";
  */
 const rounded = M_PLUS_Rounded_1c({ weight: ["500", "800", "900"], subsets: ["latin"], display: "swap", preload: false, variable: "--font-rounded" });
 
-export const metadata: Metadata ={ title: "英語クエスト", description: "ハルたちと毎日30分のえいご大冒険" };
+export const metadata: Metadata = {
+  title: "英語クエスト",
+  description: "ハルたちと毎日30分のえいご大冒険",
+  // 改善ループ 25: ホーム画面の アイコンの 名まえ。capable は つけない（iPhone の ホーム画面の アプリでは マイクの 聞きとりが つかえない → Safari で ひらく ほうが よい）
+  appleWebApp: { capable: false, title: "英語クエスト" },
+};
+/** 上の バーの 色（Android の Chrome・ホーム画面の アプリ） */
+export const viewport: Viewport = { themeColor: "#0e2020" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -38,6 +46,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <AccountBar />
             {/* 改善ループ 23: LINE の 中で ひらいた とき */}
             <InAppBrowserNote />
+            {/* 改善ループ 25: iPhone の ホーム画面の アプリで、マイクの 聞きとりが つかえなかった とき */}
+            <HomeScreenMicNote />
             {/* FINAL 10: ページの 中身は よみこみ中も 画面の 高さぶん 場所を とる → 下の 行進（かざり）が はじめ 画面の 外に いて、
                 中身が 出た ときに 下へ おされても 画面が ずれない（CLS 0.27 → 0） */}
             <PageBody>{children}</PageBody>

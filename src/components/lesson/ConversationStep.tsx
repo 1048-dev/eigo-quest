@@ -25,6 +25,9 @@ import { COIN_RULES } from "@/lib/domain/config";
 import { KANA_MAX_LESSON } from "@/lib/kana";
 import { useKeepAwake } from "@/lib/device/away";
 
+/** お手本を 読む とき: 〇〇 を ぬく（「I'm 〇〇.」→「I'm.」） */
+const spokenModel = (en: string) => en.split(NAME_SLOT).join("").replace(/\s+([.!?,])/g, "$1");
+
 export interface Bubble extends ConversationTurn { ja?: string }
 
 /** 子どもの ことばに 入っていた目標表現 → レッスンの EXPRESSION 項目（SPEAKING のログ用） */
@@ -135,6 +138,9 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
     setTalking(false);
   };
 
+  /** こたえの 候補を きくだけ（おくらない）。〇〇（きみの こたえ）は 読まない */
+  const hear = (en: string) => speakSentences(spokenModel(en));
+
   const start = () => {
     const first = starterLine(conv, character, lessonNo);
     // run20: ロールプレイ台本には 最初の ひとことと 候補の 日本語が ある
@@ -221,7 +227,7 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
     if (tryNo < MAX_SPEAK_TRIES && opts[0]) {
       setTalking(true);
       // run20: 「I like 〇〇.」の 〇〇 は 読まない
-      await speakSentences(opts[0].replace(NAME_SLOT, "").replace(/\s+([.!?,])/g, "$1"));
+      await speakSentences(spokenModel(opts[0]));
       if (!alive.current || micTurn.current !== turn) return;
       setTalking(false);
       void mic(tryNo + 1);
@@ -322,10 +328,14 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
               )}
               <div className="mt-1 flex flex-wrap gap-2">
                 {suggestions.map((s, i) => (
-                  <button key={s} className="btn flex-col bg-[var(--surface)] px-3 py-1 text-base" onClick={() => { stopMic(); void send(s); }} disabled={busy}>
-                    <span>{s}</span>
-                    {suggestionsJa[i] && <span className="block text-xs font-normal text-[var(--ink-2)]">{suggestionsJa[i]}</span>}
-                  </button>
+                  <div key={s} className="flex max-w-full items-stretch gap-1">
+                    <button className="btn min-w-0 flex-col bg-[var(--surface)] px-3 py-1 text-base" onClick={() => { stopMic(); void send(s); }} disabled={busy}>
+                      <span>{s}</span>
+                      {suggestionsJa[i] && <span className="block text-xs font-normal text-[var(--ink-2)]">{suggestionsJa[i]}</span>}
+                    </button>
+                    {/* 改善ループ 25: 英語を まだ 読めない 子（1・2年）が、えらぶ まえに きける（run19 の「えらぶ ことばには 🔊」）。〇〇 は 読まない */}
+                    <button type="button" data-hear className="min-h-10 min-w-10 shrink-0 rounded-xl border-2 border-[#7a4e0c]/40 bg-[var(--surface)] text-lg" onClick={() => { stopMic(); void hear(s); }} disabled={busy} aria-label={`${s}（きく）`}>🔊</button>
+                  </div>
                 ))}
               </div>
             </div>

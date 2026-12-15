@@ -835,6 +835,8 @@ export const ChildOverviewSchema = z.object({
   reports: nullable(z.object({
     months: safeArray(z.object({ month: z.string(), labelJa: str("") })),
     workbook: nullable(z.object({ pack: num(1), start: num(1), end: num(20), url: z.string() })),
+    /** 改善ループ 25: 1つ まえの ワークブック（おわった 20 レッスンの ふくしゅう） */
+    prevWorkbook: nullable(z.object({ pack: num(1), start: num(1), end: num(20), url: z.string() })),
   })),
 });
 export type ChildOverview = z.output<typeof ChildOverviewSchema>;

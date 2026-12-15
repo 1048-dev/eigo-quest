@@ -123,6 +123,9 @@ describe("学習レポートと ワークブックの リンク", () => {
     const jan = reportLinks(new Map(Array.from({ length: 25 }, (_, i) => [i + 1, "2026-12-01"] as [number, string])), new Date("2027-01-10T03:00:00Z"));
     expect(jan.months[1]).toEqual({ month: "2026-12", labelJa: "2026年12月" });
     expect(jan.workbook?.pack).toBe(2);
+    // 改善ループ 25: まえの ワークブックも ひらける
+    expect(r.prevWorkbook).toBeNull();
+    expect(jan.prevWorkbook).toEqual({ pack: 1, start: 1, end: 20, url: "/workbooks/month-01.pdf" });
   });
 });
 
@@ -165,7 +168,8 @@ describe("画面", () => {
   });
 
   it("レポートと ワークブックの リンク", () => {
-    const html = renderToStaticMarkup(<ReportLinks childId="c 1" reports={{ months: [{ month: "2026-12", labelJa: "2026年12月" }], workbook: { pack: 3, start: 41, end: 60, url: "/workbooks/month-03.pdf" } }} />);
+    const html = renderToStaticMarkup(<ReportLinks childId="c 1" reports={{ months: [{ month: "2026-12", labelJa: "2026年12月" }], workbook: { pack: 3, start: 41, end: 60, url: "/workbooks/month-03.pdf" }, prevWorkbook: { pack: 2, start: 21, end: 40, url: "/workbooks/month-02.pdf" } }} />);
+    expect(html).toContain("No.2（Lesson 21〜40・復習用）");
     expect(html).toContain("/api/parent/report?child=c%201&amp;month=2026-12");
     expect(html).toContain("2026年12月の学習レポート");
     expect(html).toContain("/workbooks/month-03.pdf");

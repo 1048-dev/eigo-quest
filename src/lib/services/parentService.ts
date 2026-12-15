@@ -321,10 +321,15 @@ export function reportLinks(completedLessons: ReadonlyMap<number, string>, now =
   const hasPrev = !since || (!!first && first <= prev);
   const next = nextLessonNo(completedLessons);
   const pack = monthPackOfLesson(Math.max(1, Math.min(next ?? TOTAL_LESSONS, TOTAL_LESSONS)));
-  const w = workbookFor(pack.pack);
+  const link = (p: { pack: number; start: number; end: number }) => {
+    const w = workbookFor(p.pack);
+    return w ? { pack: p.pack, start: p.start, end: Math.min(p.end, TOTAL_LESSONS), url: w.url } : null;
+  };
   return {
     months: [{ month, labelJa: monthLabelJa(month) }, ...(hasPrev ? [{ month: prev, labelJa: monthLabelJa(prev) }] : [])],
-    workbook: w ? { pack: pack.pack, start: pack.start, end: Math.min(pack.end, TOTAL_LESSONS), url: w.url } : null,
+    workbook: link(pack),
+    // 改善ループ 25: まえは L21 に すすむと No.1 の リンクが きえ、印刷して いない おうちは もう ひらけなかった
+    prevWorkbook: pack.start > 1 ? link(monthPackOfLesson(pack.start - 1)) : null,
   };
 }
 

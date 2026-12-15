@@ -110,6 +110,11 @@ async function main() {
       const r = await req.get(`${BASE}${p}`);
       check(`アイコン ${p} ${r.status()}`, r.status() === 200 && /image/.test(r.headers()["content-type"] ?? ""), r.status());
     }
+    // 改善ループ 25: ホーム画面の アイコン。スマホは cookie なしで とりに くる ことが ある → 合い言葉なしで よめる・画面は とまった まま
+    const mf = await fetch(`${BASE}/manifest.webmanifest`);
+    const mfBody = mf.ok ? ((await mf.json()) as { start_url?: string; icons?: { src: string }[] }) : null;
+    const iconSt = await Promise.all([...(mfBody?.icons ?? []).map((i) => i.src), "/apple-icon.png"].map(async (p) => (await fetch(`${BASE}${p}`)).status));
+    check(`ホーム画面: manifest ${mf.status}（start_url ${mfBody?.start_url}）・アイコン ${iconSt.join("/")}（合い言葉なし）`, mfBody?.start_url === "/" && iconSt.length === 4 && iconSt.every((x) => x === 200), { mf: mf.status, iconSt });
     const ce = await req.post(`${BASE}/api/client-error`, { data: { kind: "error", name: "Error", message: "[final11-verify] test", path: "/map" } });
     check(`/api/client-error ${ce.status()}`, ce.status() === 204, ce.status());
     const man = await req.get(`${BASE}/tts/manifest.json`);

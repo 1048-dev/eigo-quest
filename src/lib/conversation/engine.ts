@@ -529,7 +529,8 @@ export function conversationTtsLines(conv: LessonConversation, character: Conver
     const model = s.child[0];
     if (model && !model.includes(NAME_SLOT)) out.push(`Say, "${model}"`);
     // きこえなかった ときの お手本（ConversationStep の mic: 〇〇 は 読まない）
-    if (model) out.push(model.replace(NAME_SLOT, "").replace(/\s+([.!?,])/g, "$1"));
+    // 改善ループ 25: 候補の 🔊（きく）は どの こたえも
+    for (const c of s.child) if (c) out.push(c.replace(NAME_SLOT, "").replace(/\s+([.!?,])/g, "$1"));
   }
   add(rp.closing);
   add(withoutLeadingPraise(rp.closing));

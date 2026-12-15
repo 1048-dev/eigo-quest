@@ -34,10 +34,15 @@ const startTrialApi = withAuthApi("trial-start", async () => {
  */
 export async function POST(req: Request, ctx: unknown): Promise<Response> {
   const res = await startTrialApi(req, ctx);
-  if (!(req.headers.get("content-type") ?? "").startsWith("application/x-www-form-urlencoded")) return res;
+  const mark = `${TRIAL_COOKIE}=1; Path=/; Max-Age=${60 * 60 * 24 * 365}; SameSite=Lax`;
+  if (!(req.headers.get("content-type") ?? "").startsWith("application/x-www-form-urlencoded")) {
+    // 改善ループ 25: iPhone の Safari は、画面（JS）が 入れた cookie を 7日で けす → 1週間 あけて ひらくと スタート画面に もどって いた。サーバーからも 入れる
+    if (res.ok) res.headers.append("set-cookie", mark);
+    return res;
+  }
   const headers = new Headers({ location: "/map", "cache-control": "no-store" });
   for (const c of res.headers.getSetCookie()) headers.append("set-cookie", c);
-  headers.append("set-cookie", `${TRIAL_COOKIE}=1; Path=/; Max-Age=${60 * 60 * 24 * 365}; SameSite=Lax`);
+  headers.append("set-cookie", mark);
   // おためしを えらんだ → 「ログインして ください」には もどさない
   headers.append("set-cookie", `${ACCOUNT_MARK_COOKIE}=; Path=/; Max-Age=0; SameSite=Lax`);
   return new Response(null, { status: 303, headers });

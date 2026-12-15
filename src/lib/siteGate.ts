@@ -13,6 +13,8 @@ import { externalBrowserUrl, inAppBrowser } from "./device/inApp";
 
 export const GATE_COOKIE = "eq_site_gate";
 export const GATE_TTL_MS = 30 * 86_400_000; // 30日
+/** 改善ループ 25: のこりが これより 少なく なったら、画面を ひらいた ときに また 30日に のばす（つかって いる 家族に 30日めに また きかない） */
+export const GATE_RENEW_BELOW_MS = 23 * 86_400_000;
 export const GATE_LOGIN_PATH = "/api/site-gate";
 export const GUIDE_PATH = "/guide";
 const COOKIE_VERSION = "v1";
@@ -25,6 +27,9 @@ export function siteAccessPassword(env: Record<string, string | undefined> = pro
   return s ? s : null;
 }
 
+/** ホーム画面に 追加した ときに スマホが よむ ファイル（src/app/manifest.ts） */
+const HOME_SCREEN_FILES = new Set(["/manifest.webmanifest", "/favicon.ico", "/icon.png", "/apple-icon.png", "/icons/app-192.png", "/icons/app-512.png", "/icons/app-maskable-512.png"]);
+
 /** ゲートの 外に おく パス（じぶんで 認証する API と、合い言葉を 受けとる API） */
 export function isGateExempt(pathname: string): boolean {
   const p = pathname.replace(/\/+$/, "") || "/";
@@ -32,6 +37,8 @@ export function isGateExempt(pathname: string): boolean {
   if (p === "/api/health" || p === "/api/line/webhook" || p === "/api/stripe/webhook" || p === GATE_LOGIN_PATH) return true;
   // run16 B: ご利用ガイド（合い言葉の 入れ方も 書いて あるので 入る 前に 読める。秘密は 書かない・外の ファイルを 使わない 1 枚の HTML）
   if (p === GUIDE_PATH) return true;
+  // 改善ループ 25: ホーム画面の アイコンと アプリの 名まえ（manifest）。スマホは cookie なしで とりに くる ことが ある（中身は 名まえと 絵だけ）
+  if (HOME_SCREEN_FILES.has(p)) return true;
   return p === "/api/cron" || p.startsWith("/api/cron/");
 }
 
@@ -81,6 +88,12 @@ export async function verifyGateCookie(value: string | undefined | null, passwor
   if (!Number.isFinite(exp) || exp <= now || exp > now + GATE_TTL_MS + 60_000) return false;
   const expected = toBase64Url(await hmac(password, `eq-site-gate:${COOKIE_VERSION}.${m[1]}`));
   return equalBytes(enc.encode(expected), enc.encode(m[2]!));
+}
+
+/** 改善ループ 25: 正しい cookie（verifyGateCookie の あと）の のこりが 少ないか */
+export function gateCookieNeedsRenewal(value: string | undefined | null, now = Date.now()): boolean {
+  const exp = Number(/^v1\.(\d{10,16})\./.exec(value ?? "")?.[1]);
+  return Number.isFinite(exp) && exp - now < GATE_RENEW_BELOW_MS;
 }
 
 export function gateCookieOptions(expiresAt: Date) {

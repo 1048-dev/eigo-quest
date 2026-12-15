@@ -10,7 +10,9 @@ import { ACCOUNT_MARK_COOKIE, isChildPage } from "@/lib/auth/accountMark";
 import { isSameOrigin } from "@/lib/auth/origin";
 import { cookieSecure } from "@/lib/cookieSecure";
 import { canonicalRedirect } from "@/lib/canonicalHost";
-import { GATE_COOKIE, GATE_PAGE_HEADERS, gatePageHtml, isGateExempt, siteAccessPassword, verifyGateCookie } from "@/lib/siteGate";
+import {
+  GATE_COOKIE, GATE_PAGE_HEADERS, gateCookieNeedsRenewal, gateCookieOptions, gatePageHtml, isGateExempt, signGateCookie, siteAccessPassword, verifyGateCookie,
+} from "@/lib/siteGate";
 
 export async function middleware(req: NextRequest) {
   const { pathname, search } = req.nextUrl;
@@ -36,7 +38,14 @@ export async function middleware(req: NextRequest) {
     }
     return new NextResponse(gatePageHtml(`${pathname}${search}`, null, req.headers.get("user-agent")), { status: 401, headers: GATE_PAGE_HEADERS });
   }
-  return childPage(req) ?? NextResponse.next();
+  const res = childPage(req) ?? NextResponse.next();
+  // 改善ループ 25: 合い言葉の cookie は 入れた 日から 30日で かならず きれて いた（まいにち つかって いても。家族の 1か月の おためしの おわりに
+  // 子どもが 1人で ひらくと 合い言葉の 画面で とまる）→ 画面を ひらいた とき、のこりが 少なければ のばす（ファイル・API では しない）
+  if (password && !isApi && !isGateExempt(pathname) && req.method === "GET" && !pathname.startsWith("/_next/") && !/\.[a-z0-9]+$/i.test(pathname) && gateCookieNeedsRenewal(req.cookies.get(GATE_COOKIE)?.value)) {
+    const fresh = await signGateCookie(password);
+    res.cookies.set(GATE_COOKIE, fresh.value, gateCookieOptions(fresh.expiresAt));
+  }
+  return res;
 }
 
 /**

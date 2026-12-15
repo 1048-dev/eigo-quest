@@ -118,6 +118,13 @@ export function ReportLinks({ childId, reports }: { childId: string; reports: No
             </a>
           </li>
         )}
+        {reports.prevWorkbook && (
+          <li>
+            <a className={linkClass} href={reports.prevWorkbook.url} target="_blank" rel="noopener">
+              1か月ワークブック No.{reports.prevWorkbook.pack}（Lesson {reports.prevWorkbook.start}〜{reports.prevWorkbook.end}・復習用）
+            </a>
+          </li>
+        )}
       </ul>
       <p className="mt-1.5 text-xs text-[var(--ink-2)]">印刷してお使いいただけます。LINE と連携すると、毎月はじめに自動で届きます。</p>
     </section>

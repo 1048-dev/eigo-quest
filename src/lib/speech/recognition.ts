@@ -3,9 +3,12 @@
  * 自由発話の音声認識（Web Speech API, en-US）。かいわステップで使う。
  * 使えないブラウザ・マイク拒否・聞きとれないときは "" を返す（例外を投げない）。
  */
+import { isIosHomeScreenApp, rememberMicBlockedHere } from "@/lib/device/homeScreen";
+
 type Rec = {
   lang: string; interimResults: boolean; maxAlternatives: number; continuous: boolean;
   onresult: ((e: any) => void) | null; onerror: ((e: any) => void) | null; onend: (() => void) | null;
+  onstart?: (() => void) | null; onaudiostart?: (() => void) | null;
   start(): void; stop(): void; abort(): void;
 };
 
@@ -92,6 +95,13 @@ export function listenForTarget(
       rec.continuous = false;
       rec.maxAlternatives = 5;
       let done = false;
+      // 改善ループ 25: iPhone の ホーム画面の アプリでは、ことわられるか、なにも はじまらずに おわる（WebKit の bug 225298）。
+      // 「きこえなかった」に すると どの ことばでも 3回 ずつ まつ ことに なる → 「この きかいでは つかえない」に して すぐ「いえたよ！」へ
+      const homeApp = isIosHomeScreenApp();
+      let began = false;
+      rec.onstart = () => { began = true; };
+      rec.onaudiostart = () => { began = true; };
+      const blockedHere = () => { rememberMicBlockedHere(); finish({ kind: "unavailable", reason: "home-screen" }); };
       let best: { ok: boolean; score: number; heard: string } | null = null;
       let timer: ReturnType<typeof setTimeout> | undefined;
       const limit = opts.timeoutMs ?? 7000;
@@ -112,7 +122,10 @@ export function listenForTarget(
         resolve(o);
       };
       finishRef = finish;
-      const settle = () => finish(best && best.heard ? { kind: "heard", matched: best.ok, transcript: best.heard, score: best.score } : { kind: "silence" });
+      const settle = () => {
+        if (homeApp && !began && !best) return blockedHere();
+        finish(best && best.heard ? { kind: "heard", matched: best.ok, transcript: best.heard, score: best.score } : { kind: "silence" });
+      };
       rec.onresult = (e: any) => {
         const ts = transcriptsOf(e?.results);
         if (done || ts.length === 0) return;
@@ -130,7 +143,8 @@ export function listenForTarget(
       };
       rec.onerror = (e: any) => {
         const err = String(e?.error ?? "");
-        if (err === "not-allowed" || err === "service-not-allowed") finish({ kind: "denied" });
+        if (homeApp && err === "service-not-allowed") blockedHere();
+        else if (err === "not-allowed" || err === "service-not-allowed") finish({ kind: "denied" });
         else if (err === "audio-capture" || err === "network" || err === "language-not-supported") finish({ kind: "unavailable", reason: err });
         // no-speech / aborted は onend で きまる
       };

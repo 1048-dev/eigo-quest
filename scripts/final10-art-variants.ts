@@ -7,6 +7,7 @@
  * - public/art/backgrounds/bg-welcome-tall.webp: スマホ（たて長）の 画面全体の 背景。16:9 の もとの 絵の まんなかを
  *   たて長に 切りだす（拡大しない ので 800 横の 小さい 版より きれいで、かるい。上に くらい 幕が かかる）
  * - src/app/icon.png・apple-icon.png・favicon.ico: ビリモの アイコン
+ * - public/icons/app-*.png: ホーム画面の アイコン（改善ループ 25・src/app/manifest.ts）
  * なんど 実行しても おなじ 結果（もとの 絵から 作りなおす）。
  */
 import { mkdirSync, readdirSync, statSync, writeFileSync } from "node:fs";
@@ -46,6 +47,13 @@ async function main() {
   // ホーム画面（iPhone）: 角が 丸く 切られる ので 夜の 色の 下地 ＋ よはく
   await sharp({ create: { width: 180, height: 180, channels: 4, background: "#0d2b2c" } })
     .composite([{ input: await square(180, 18).png().toBuffer() }]).png({ compressionLevel: 9 }).toFile(path.join(app, "apple-icon.png"));
+  // 改善ループ 25: Android の ホーム画面（manifest）。maskable は まるや しずくの 形に 切られる ので まんなか 8わりに おさめる
+  const icons = path.resolve("public", "icons");
+  mkdirSync(icons, { recursive: true });
+  for (const [name, size, pad] of [["app-192", 192, 19], ["app-512", 512, 51], ["app-maskable-512", 512, 92]] as const) {
+    await sharp({ create: { width: size, height: size, channels: 4, background: "#0d2b2c" } })
+      .composite([{ input: await square(size, pad).png().toBuffer() }]).png({ compressionLevel: 9, palette: true, quality: 90 }).toFile(path.join(icons, `${name}.png`));
+  }
   // favicon.ico（中身は 32×32 の PNG を 1つ。古い ブラウザ・/favicon.ico を 直接 よむ もの むけ）
   const png32 = await square(32, 0).png({ compressionLevel: 9 }).toBuffer();
   const head = Buffer.alloc(22);
