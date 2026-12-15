@@ -10,6 +10,7 @@
  *  stale       おうちの方の ページを ひらいた まま つぎの 日: きのうの「今日」の まま（暗証番号なしで 見える まま）では ないか
  *  typing      ご意見を 書いて いる とちゅうで 席を はずす: 書いた 文が きえないか
  *  replay      タブレットで クリアした レッスンを スマホの 古い マップから ひらく: 「もう クリアしたよ」が わかるか
+ *  sibling     電波なしで レッスンを はじめ、とちゅうで きょうだいに かわった: きょうだいの きろくに 入らないか・もどると つづきが あるか
  */
 import { createHash } from "node:crypto";
 import { mkdirSync } from "node:fs";
@@ -197,6 +198,38 @@ async function main() {
       await shot(phone.page, "replay");
       check("replay", said === 1, `タブレットで クリアした Lesson 7 を スマホの 古い マップから → 「もう クリアしたよ」${said ? "あり" : "なし"}`);
       await phone.ctx.close();
+    });
+
+    await run("sibling", async () => {
+      const f = await family(6);
+      const b = await db.user.create({ data: { parentId: f.parentId, nickname: "ソウ", schoolGrade: 1, avatarCharacter: "haru", friendCode: `L27${seq++}-${Date.now() % 1_000_000}`, createdAt: new Date(Date.now() - 20 * DAY) } });
+      await db.lessonProgress.createMany({ data: Array.from({ length: 6 }, (_, i) => ({ userId: b.id, lessonNo: i + 1, status: "COMPLETED" as const, completedAt: new Date(Date.now() - DAY), completedOn: day(-1), quizScore: 1, speedListeningBest: 1 })) });
+      await db.testAttempt.createMany({ data: ASSESSMENTS.filter((a) => a.kind !== "ARENA" && a.rangeEnd <= 6).map((a) => ({ userId: b.id, assessmentId: a.id, source: "NORMAL" as const, score: 1, passed: true, isFirstAttempt: true, takenOn: day(-1), createdAt: new Date(Date.now() - DAY) })) });
+      const d = await device(f.email, f.password, f.childId);
+      // マップが 出てから（マップが とどいた ときに「だれ」を おぼえる）
+      await open(d.page, "/map");
+      await mapReady(d.page);
+      const known = await d.page.evaluate(() => JSON.stringify(localStorage)).then((s) => s.includes(refOf(f.childId)));
+      if (!known) throw new Error("マップの あとに だれか おぼえて いない");
+      await d.ctx.route("**/api/lessons/**", (r) => r.abort());
+      await toLastStep(d.page, f.childId, 7);
+      const offline = await d.page.getByText("いまは つながりにくいよ").count();
+      // ほかの タブで きょうだいを えらんだ（電波も もどった）
+      await post(d.page, `/api/children/${b.id}/select`, {});
+      await d.ctx.unroute("**/api/lessons/**");
+      await d.page.getByRole("button", { name: "きょうは とばす" }).click();
+      await d.page.waitForTimeout(6000);
+      await shot(d.page, "sibling");
+      const wrong = await db.lessonProgress.count({ where: { userId: b.id, lessonNo: 7 } });
+      // もとの 子に もどる → つづきから → きろくが 入る
+      await post(d.page, `/api/children/${f.childId}/select`, {});
+      await open(d.page, "/lesson/7");
+      await d.page.getByTestId("lesson-resume-go").click({ timeout: 60_000 });
+      await d.page.getByRole("button", { name: "きょうは とばす" }).click({ timeout: 30_000 });
+      const ok = await d.page.getByRole("heading", { name: "Lesson 7 クリア！" }).waitFor({ timeout: 20_000 }).then(() => true, () => false);
+      const right = await db.lessonProgress.count({ where: { userId: f.childId, lessonNo: 7, status: "COMPLETED" } });
+      check("sibling", offline > 0 && wrong === 0 && ok && right === 1, `電波なしで はじめた（しらせ ${offline}）→ きょうだいの きろくに 入った ${wrong}・もどって つづきから ${ok && right ? "クリア" : "できない"}`);
+      await d.ctx.close();
     });
   } finally {
     await browser.close();
