@@ -150,6 +150,22 @@ async function main() {
       await f.ctx.close();
     });
 
+    // 改善ループ 33: なんども 受けて まだ 合格して いない テスト（ハナ）。2回 おちて 合格した 子（ソウ）には 出ない
+    await run("stuck", async () => {
+      const f = await family([{ nickname: "ハナ", cleared: 5 }, { nickname: "ソウ", cleared: 5 }]);
+      const tries = (userId: string, ...passed: boolean[]) => passed.map((p, i) => ({ userId, assessmentId: "mini-1-5", source: "NORMAL" as const, score: p ? 1 : 0.5, passed: p, isFirstAttempt: i === 0, takenOn: day(0) }));
+      await db.testAttempt.createMany({ data: [...tries(f.ids[0]!, false, false, false), ...tries(f.ids[1]!, false, false, true)] });
+      await open(f.page, "/parent");
+      await parentReady(f.page);
+      const box = card(f.page, "ハナ").getByTestId("stuck-test");
+      const t = (await box.innerText()).replace(/\s+/g, " ");
+      const other = await card(f.page, "ソウ").getByTestId("stuck-test").count();
+      await box.scrollIntoViewIfNeeded();
+      await shot(f.page, "stuck");
+      check("stuck", /まとめテスト（Lesson 1〜5）/.test(t) && /3回受けて/.test(t) && other === 0, `${t}・合格した 子には ${other ? "出る" : "出ない"}`);
+      await f.ctx.close();
+    });
+
     await run("radar", async () => {
       const f = await family([{ nickname: "ハナ", cleared: 3 }, { nickname: "ソウ", cleared: 8 }]);
       await open(f.page, "/parent");
