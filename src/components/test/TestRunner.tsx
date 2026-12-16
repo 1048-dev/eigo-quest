@@ -7,6 +7,7 @@ import { useCallback, useEffect, useState } from "react";
 import Link from "next/link";
 import type { PublicQuestion } from "@/lib/curriculum/questions";
 import { QuestionView, type AnswerEvent } from "./QuestionView";
+import { practiceItems, WrongPractice } from "./WrongPractice";
 import { Portrait } from "@/components/characters/CharacterArt";
 import { MonsterFigure } from "@/components/characters/MonsterArt";
 import { StandingFigure } from "@/components/characters/StandingArt";
@@ -60,13 +61,15 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
   const [submitFailed, setSubmitFailed] = useState(!!initial?.submitFailed);
   /** 改善ループ 26: 問題が サーバーから とどかなかった（ログインした 子には、だまって きろくの のこらない テストを はじめない） */
   const [startFailed, setStartFailed] = useState(false);
+  /** 改善ループ 33: まちがえた 問題だけの れんしゅうを して いる */
+  const [practicing, setPracticing] = useState(false);
   const k = useK();
   const mode = arenaMode as ArenaMode | undefined;
 
   const start = useCallback((practice = false) => {
     // 改善ループ 3: まえの 問題も けす（「もういちど！」の あと、あたらしい 問題が とどくまで まえの 1問めが 見えて、こたえると ずれた）
     setSession(null);
-    setResult(null); setIdx(0); setAnswers([]); setError(null); setSubmitFailed(false); setResume(null); setStartFailed(false);
+    setResult(null); setIdx(0); setAnswers([]); setError(null); setSubmitFailed(false); setResume(null); setStartFailed(false); setPracticing(false);
     apiPost(`/api/tests/${encodeURIComponent(assessmentId)}/start`, TestStartResponseSchema, { arenaMode, reviewAlertId }, { timeoutMs: 10_000, retries: 1 }).then(async (res) => {
       if (!practice && (isUnreachable(res) || res.data.offline) && hasAccountMark()) { setStartFailed(true); return; }
       // サーバーに届かない → 同じ問題をブラウザで作って、そのまま挑戦できる（範囲の ワールドの JSON を あとから 読む）
@@ -177,6 +180,8 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
 
   if (result) {
     const wrong = result.feedback.filter((f) => !f.correct);
+    const drill = practiceItems(session.questions, result.feedback);
+    if (practicing) return <WrongPractice items={drill} passed={result.passed} onRetry={() => start()} onBack={() => { setPracticing(false); window.scrollTo({ top: 0 }); }} />;
     return (
       <div className="space-y-4">
         <div className="card rpg-rivets p-6 text-center">
@@ -200,6 +205,10 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
           {result.unlocksLesson && <p className="mt-2 font-bold">🔓 Lesson {result.unlocksLesson} がひらいた！</p>}
           {offline && <div className="mt-3"><OfflineNote show note="こんかいの きろくと コインは のこらないよ" /></div>}
         </div>
+
+        {drill.length > 0 && (
+          <button className={`btn w-full ${result.passed ? "btn-primary" : "btn-coin"}`} onClick={() => setPracticing(true)} data-testid="test-practice">💪 まちがえた {drill.length}もんを れんしゅう ▶</button>
+        )}
 
         {wrong.length > 0 && (
           <div className="card p-5">

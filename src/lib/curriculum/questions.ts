@@ -742,6 +742,16 @@ export function chunkQuestion(item: Pick<LearningItemDef, "text" | "lessonNo">, 
     explanationJa: `${item.text} は ${head}・${end}。2つに わけて、ゆっくり よんでから くっつけよう！` };
 }
 
+/**
+ * 改善ループ 33: 「のんで」（Drink it.）の よこに「ミルクを のんで」、「2かい ジャンプして」の よこに「ジャンプして」 → どちらも 正しく 見える。
+ * 片方の 日本語が もう 片方の おわりに そのまま 入って いる めいれいは いっしょに 出さない
+ */
+export function nestedCommand(a: string, b: string): boolean {
+  const n = (s: string) => s.replace(/（.*?）/g, "").replace(/[^ぁ-んァ-ヶ一-龠ー0-9A-Za-z]/g, "");
+  const [x, y] = [n(a), n(b)].sort((p, q) => p.length - q.length);
+  return x.length >= 2 && y.endsWith(x);
+}
+
 export interface MakeQuestionContext {
   /** だれ（どの レッスンまで すすんだ 子）に 出すか。学年の 段階（gradeBand）を きめる。省略時は 項目の レッスン */
   lessonNo?: number;
@@ -766,7 +776,7 @@ export function makeQuestion(item: LearningItemDef, type: QuestionType, pool: re
     for (const d of distractors(item, p, p.length, rng, taken)) {
       if (out.length >= k) break;
       const key = distinctKey(d);
-      if (!key || seen.has(key)) continue;
+      if (!key || seen.has(key) || nestedCommand(item.ja, d.ja)) continue;
       seen.add(key);
       out.push(d);
     }
