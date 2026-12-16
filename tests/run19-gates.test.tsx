@@ -193,7 +193,7 @@ describe("漢字（1・2年 = L1〜400）", () => {
   it("レッスン・テストの 画面の 部品に 漢字の 文字列が ない（コメントは のぞく）", () => {
     const files = [
       "src/components/lesson/LessonSteps.tsx", "src/components/lesson/LessonPlayer.tsx", "src/components/lesson/ConversationStep.tsx",
-      "src/components/test/QuestionView.tsx", "src/components/test/TestRunner.tsx", "src/components/speech/SpeakCheck.tsx",
+      "src/components/test/QuestionView.tsx", "src/components/test/TestRunner.tsx", "src/components/test/WrongPractice.tsx", "src/components/speech/SpeakCheck.tsx",
       "src/lib/curriculum/questions.ts", "src/lib/offline/tests.ts",
     ];
     const strip = (s: string) => s.replace(/\/\*[\s\S]*?\*\//g, "").replace(/(^|[^:"'`])\/\/.*$/gm, "$1");

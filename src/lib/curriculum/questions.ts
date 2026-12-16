@@ -747,7 +747,7 @@ export function chunkQuestion(item: Pick<LearningItemDef, "text" | "lessonNo">, 
  * 片方の 日本語が もう 片方の おわりに そのまま 入って いる めいれいは いっしょに 出さない
  */
 export function nestedCommand(a: string, b: string): boolean {
-  const n = (s: string) => s.replace(/（.*?）/g, "").replace(/[^ぁ-んァ-ヶ一-龠ー0-9A-Za-z]/g, "");
+  const n = (s: string) => s.replace(/（.*?）/g, "").replace(/[^ぁ-んァ-ヶ\u4e00-\u9fa0ー0-9A-Za-z]/g, "");
   const [x, y] = [n(a), n(b)].sort((p, q) => p.length - q.length);
   return x.length >= 2 && y.endsWith(x);
 }
