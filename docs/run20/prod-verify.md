@@ -1,7 +1,7 @@
 # run20 本番の 確認（scripts/run20-prod-verify.ts）
 
-- 日時: 2026-12-16T02:33:26.169Z／スマホ 390×844／おためし／ANTHROPIC_API_KEY なし（台本の かいわ）
-- けっか: **run20-prod-verify OK 10/10（44 秒）**
+- 日時: 2026-12-16T12:28:27.859Z／スマホ 390×844／おためし／ANTHROPIC_API_KEY なし（台本の かいわ）
+- けっか: **run20-prod-verify OK 10/10（42 秒）**
 
 - ✅ 合い言葉 なしでは /welcome 401
 - ✅ /api/health ok・DB つながる
@@ -22,7 +22,7 @@
 | だれ | セリフ |
 |---|---|
 | ハル | Hello! I'm Haru. What's your name? |
-| 子ども | I'm Ken. Nice to meet you. |
+| 子ども | Hello! I'm Ken.こんにちは！ Kenです。 |
 | ハル | What a nice name! Nice to meet you! |
 | 子ども | Nice to meet you, too! |
 | ハル | Hooray! Let's be friends! Look! A little bird! Say hello! |
@@ -31,7 +31,7 @@
 
 ターンごとの 候補:
 
-- ターン1: 「I'm 〇〇. Nice to meet you.」
+- ターン1: 「Hello! I'm 〇〇.こんにちは！ 〇〇です。」 「Hi! I'm 〇〇.やあ！ 〇〇です。」
 - ターン2: 「Nice to meet you, too!こちらこそ、はじめまして！」 「Nice to meet you, Haru!はじめまして、ハル！」
 - ターン3: 「Hello, bird!こんにちは、とりさん！」 「Hi, bird!やあ、とりさん！」
 
