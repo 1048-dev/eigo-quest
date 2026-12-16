@@ -130,6 +130,7 @@ export function cleanForSpeech(text: string, lang: "en" | "ja" = "en"): string {
   // run19 P7: 強勢・間の しるし（toGETHer ‖・EL-e-phant）は 読まない（ふつうの つづりに して よむ）
   let t = text;
   if (lang === "en") {
+    t = t.replace(/[“”]/g, ""); // 改善ループ 35: かいわの 引用の しるし（It says, “…”）。見た目だけの もので、声（mp3 の 名前）は つけて いない ときと おなじ
     // 改善ループ 1（内容レビューの BACKLOG）: ト書き「(whispering)」は 読まない。「…, pause here, …」は 声に せず 本当に 間を あける（文を 区切る）
     t = t.replace(/(^|[\s"“])\((?:whispering|whispers|surprised|sad|happy|laughing|laughs|sighs|shouting|quietly|softly|excited)\)\s*/gi, "$1")
       .replace(/,\s*pause here\s*,\s*/gi, ". ");
@@ -184,7 +185,7 @@ export function pronounceable(text: string, known: ReadonlySet<string>): string 
 export function speechSentences(text: string, lang: "en" | "ja" = "en"): string[] {
   const re = lang === "en" ? /[^.!?]+(?:[.!?]+["'”’)]*|$)/g : /[^。！？!?]+(?:[。！？!?]+」?|$)/g;
   // Ms. Emma の「.」では わけない
-  const guarded = text.replace(/\b(Mr|Ms|Mrs|Dr|St)\./g, "$1\u0001");
+  const guarded = (lang === "en" ? text.replace(/[“”]/g, "") : text).replace(/\b(Mr|Ms|Mrs|Dr|St)\./g, "$1\u0001");
   return (guarded.match(re) ?? [guarded]).map((s) => s.replace(/\u0001/g, ".").trim()).filter((s) => /[\p{L}\p{N}]/u.test(s));
 }
 

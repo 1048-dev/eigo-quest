@@ -250,6 +250,17 @@ tap=🚿 💧
 flower pot=💐 🌷
 racket=🎾
 curry=🍚
+fossil=🦖 🦕 🦷
+hiking,hike=🏞
+field=🏞 🌿
+gold=👑
+ruins=🧱 🪨
+tool=📏
+button=🕹
+storm=🌨
+portrait=👨‍👩‍👧
+rainwater=💧 🚿
+emergency kit=🔦 🔋
 `;
 
 let table: Map<string, ReadonlySet<string>> | null = null;
