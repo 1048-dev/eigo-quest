@@ -240,15 +240,16 @@ const TeacherSegmentSchema = z.object({
   gesture: z.enum(["wave", "point", "nod", "clap", "think", "open_hands", "mime"]).optional().catch(undefined),
   pauseMs: z.number().finite().nonnegative().optional().catch(undefined),
 });
+const RolePlayTextSchema = z.object({ en: z.string(), ja: z.string() });
 export const TeacherScriptSchema = z.object({ minutes: num(3), segments: safeArray(TeacherSegmentSchema) });
-const LessonSchema = z.object({
+export const LessonSchema = z.object({
   lessonNo: z.number(), world: num(1), title: str(), titleJa: str(),
   // run7: ステージ（1〜5）と レベル（CEFR の めやす）。古いデータには 無い
   stage: z.number().int().optional().catch(undefined), level: z.string().optional().catch(undefined),
   school: z.object({ grade: str(), topic: str(), grammar: str(), expressions: safeArray(z.object({ en: str(), ja: str(), core: z.boolean().optional() })), testPoints: safeArray(z.string()) }),
   tpr: safeArray(z.object({ en: str(), ja: str(), action: str(), emoji: str() })),
   phonics: z.object({ rule: str(), focus: safeArray(z.string()), sounds: safeArray(z.string()), words: safeArray(z.string()), tipJa: str() }),
-  vocab: safeArray(z.object({ en: str(), ja: str(), emoji: str(), core: z.boolean().optional() })),
+  vocab: safeArray(z.object({ en: str(), ja: str(), emoji: str(), core: z.boolean().optional(), abstract: z.boolean().optional() })),
   teacherScript: str(),
   // 新しいレッスンだけが持つ（旧データ・壊れたデータは undefined / null になり、画面は会話ステップを出さない）
   conversation: nullable(z.object({
@@ -257,6 +258,17 @@ const LessonSchema = z.object({
     // run10: examples は ～ の ある 目標の お手本（サーバーが その回の 学校の 表現を 入れる）
     aiTask: z.object({ goalJa: str(), starterEn: str(), targetExpressions: safeArray(z.string()), examples: z.array(z.string()).optional().catch(undefined) })
       .catch({ goalJa: "", starterEn: "", targetExpressions: [] }),
+    // 改善ループ 31: ロールプレイの 台本。ここに 書いて いなかった ので 画面に とどかず、さいしょの 候補が
+    // 1,199 レッスンで 台本と ちがって いた（L300「Are you ready?」→「I recommend this book.…」）。こわれて いれば undefined（lines から くみたてる）
+    rolePlay: z.object({
+      partner: z.enum(["haru", "riko", "kiko", "birimo"]),
+      turns: z.array(z.object({
+        partner: RolePlayTextSchema,
+        answers: z.array(RolePlayTextSchema.extend({ reply: RolePlayTextSchema })).min(1),
+        other: RolePlayTextSchema.optional(),
+      })).min(1),
+      closing: RolePlayTextSchema,
+    }).optional().catch(undefined),
   })).optional(),
   recap: nullable(z.object({ highlightsJa: safeArray(z.string()) })).optional(),
   teacher: nullable(TeacherScriptSchema).optional(),

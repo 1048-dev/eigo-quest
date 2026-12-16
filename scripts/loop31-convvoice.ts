@@ -1,7 +1,7 @@
 /**
  * 改善ループ 31: かいわの あいての 声（エマ先生の mp3）が、よわい 電波でも すぐ 出るか・機械の 声に ならないか。音は 出さない（データで 見る）。
  *
- *   npx next build && npx tsx scripts/loop31-convvoice.ts [--net wifi,fast3g,slow3g] [--lessons 1,300] [--turns 3] [--think 6]
+ *   npx next build && npx tsx scripts/loop31-convvoice.ts [--net wifi,fast3g,slow3g] [--lessons 1,300] [--turns 3] [--think 6] [--trace]
  *
  * 子ども（ログイン）→「つづきから」で かいわの ステップへ → はじめる → 候補を --turns 回 タップ（--think 秒 かんがえてから）。
  * ふきだしが ふえてから 音（mp3 の playing）まで の 時間と、speechSynthesis（機械の 声）に まわった 文を かぞえる。
@@ -11,7 +11,7 @@ import { PrismaClient } from "@prisma/client";
 import { chromium } from "./lib/browserLaunch";
 import { hashSecret } from "@/lib/auth/password";
 import { buildLessonFlow } from "@/lib/curriculum/questions";
-import { getLesson } from "@/lib/curriculum";
+import { gateTestAfterLesson, getLesson } from "@/lib/curriculum";
 import { FAKE_MEDIA, callLog } from "./lib/e2eRobot";
 import { argOf, ensureServer } from "./lib/checkServer";
 
@@ -28,10 +28,10 @@ const day = (off: number) => new Date(Date.now() + off * 86_400_000).toLocaleDat
 /** ふきだし（あいて）の 数が かわった 時刻・mp3 の playing・機械の 声 */
 const WATCH = `(() => {
   const p = HTMLMediaElement.prototype.play;
-  window.__plays = []; window.__bubbles = []; window.__speak = [];
+  window.__plays = []; window.__bubbles = []; window.__speak = []; window.__srcs = [];
   HTMLMediaElement.prototype.play = function () {
     const el = this;
-    if (!el.__eq) { el.__eq = 1; el.addEventListener('playing', () => { if (String(el.src).includes('.mp3')) window.__plays.push(performance.now()); }); }
+    if (!el.__eq) { el.__eq = 1; el.addEventListener('playing', () => { if (String(el.src).includes('.mp3')) { window.__plays.push(performance.now()); window.__srcs.push(Math.round(performance.now()) + ' ' + String(el.src).slice(0, 5) + ' ' + String(el.src).slice(-12)); } }); }
     return p.apply(this, arguments);
   };
   const s = window.speechSynthesis;
@@ -53,6 +53,9 @@ async function main() {
       total++;
       const child = await db.user.create({ data: { parentId: parent.id, nickname: "ハナ", schoolGrade: 1, friendCode: `VC-${n}-${Date.now() % 1000000}`, coins: 0 } });
       if (n > 1) await db.lessonProgress.createMany({ data: Array.from({ length: n - 1 }, (_, i) => ({ userId: child.id, lessonNo: i + 1, status: "COMPLETED" as const, completedAt: new Date(Date.now() - 36 * 3600_000), completedOn: day(-1), quizScore: 1, speedListeningBest: 1 })) });
+      // まとめテスト・ボスを クリアして いないと、その レッスンは 🔒 の まま（つづきからも 出ない）
+      const gates = Array.from({ length: n - 1 }, (_, i) => gateTestAfterLesson(i + 1)).filter((a) => a !== undefined);
+      if (gates.length) await db.testAttempt.createMany({ data: gates.map((a) => ({ userId: child.id, assessmentId: a.id, source: "NORMAL" as const, score: 1, passed: true, isFirstAttempt: true, coinsAwarded: 0, takenOn: day(-1) })) });
       const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, locale: "ja-JP", timezoneId: "Asia/Tokyo" });
       await ctx.addInitScript({ content: FAKE_MEDIA });
       await ctx.addInitScript({ content: WATCH });
@@ -89,6 +92,7 @@ async function main() {
       } catch (e) {
         console.log(`✖ ${net} L${n}: ${callLog(e)}`);
       }
+      if (process.argv.includes("--trace")) console.log(await page.evaluate("JSON.stringify({ bubbles: window.__bubbles.map(Math.round), plays: window.__srcs, net: performance.getEntriesByType('resource').filter((e) => /mp3|api.conversation|index.bin/.test(e.name)).map((e) => [e.name.slice(-12), Math.round(e.startTime), Math.round(e.responseEnd)].join(' ')) }, null, 1)").catch(() => ""));
       await ctx.close();
     }
   } finally {

@@ -11,7 +11,7 @@ import { FakeDb } from "./helpers/fakePrisma";
 const db = new FakeDb();
 vi.mock("@/lib/db", () => ({ prisma: db.client(), isDbUp: async () => true, markDbDown: () => {} }));
 
-const { getLesson, itemsOfLesson } = await import("@/lib/curriculum");
+const { LESSONS, getLesson, itemsOfLesson } = await import("@/lib/curriculum");
 const { learnedBetween, learnedHistory, learnedWordsOf } = await import("@/lib/report/learnedWords");
 const { recallNoteJa } = await import("@/lib/report/recallNote");
 const { loadLearnedWords } = await import("@/lib/services/progressService");
@@ -19,16 +19,19 @@ const { getParentOverview } = await import("@/lib/services/parentService");
 const { buildReportForChild } = await import("@/lib/services/monthlyDeliveryService");
 const { summaryLinesJa, wordsHeadlineJa } = await import("@/lib/report/monthlyReport");
 const { buildMonthlyFlexMessage } = await import("@/lib/line/messaging");
-const { ChildOverviewSchema } = await import("@/lib/api/contracts");
+const { buildLessonFlow } = await import("@/lib/curriculum/questions");
+const { ChildOverviewSchema, LessonResponseSchema, LessonSchema } = await import("@/lib/api/contracts");
 const { ChildCard } = await import("@/components/parent/ChildCard");
 const { TrendLine } = await import("@/components/dashboard/MasteryRadar");
 const { nextSpeech } = await import("@/components/lesson/ConversationStep");
-const { scriptedReply, starterLine } = await import("@/lib/conversation/engine");
+const { buildSuggestions, scriptedReply, starterLine } = await import("@/lib/conversation/engine");
 const { speechSentences } = await import("@/lib/speech/voice");
 
 const items = itemsOfLesson(getLesson(1)!);
 const words = items.filter((i) => i.kind === "WORD");
 const phonics = items.find((i) => i.kind === "PHONICS")!;
+/** キーの じゅんばんを そろえる */
+const sorted = (x: unknown): unknown => Array.isArray(x) ? x.map(sorted) : x && typeof x === "object" ? Object.fromEntries(Object.entries(x).sort(([a], [b]) => (a < b ? -1 : 1)).map(([k, v]) => [k, sorted(v)])) : x;
 const at = (d: string) => new Date(`${d}T03:00:00Z`);
 
 describe("おぼえた たんご（learnedWordsOf）", () => {
@@ -139,5 +142,40 @@ describe("かいわの 声を 先に よみこむ（nextSpeech）", () => {
     }
     expect(got.join()).not.toContain("〇〇");
     expect(new Set(got).size).toBe(got.length);
+  });
+});
+
+describe("レッスンの データが API の 約束（contracts）で きえない", () => {
+  it("1,200 レッスン ぜんぶ: かいわ（台本も）・ことば・表現・TPR・フォニックスが そのまま 画面に とどく", () => {
+    const lost: string[] = [];
+    for (const l of LESSONS) {
+      const raw = JSON.parse(JSON.stringify(l));
+      const got = JSON.parse(JSON.stringify(LessonSchema.parse(raw)));
+      for (const k of Object.keys(raw)) if (k !== "reviewed" /* 編集の しるし。画面は つかわない */ && JSON.stringify(sorted(raw[k])) !== JSON.stringify(sorted(got[k]))) lost.push(`L${l.lessonNo} ${k}`);
+    }
+    expect([...new Set(lost.map((x) => x.split(" ")[1]))]).toEqual([]);
+  });
+
+  it("レッスンの ステップと 問題も そのまま とどく（40 レッスンに 1つ）", () => {
+    const lost = new Set<string>();
+    const walk = (a: unknown, b: unknown, at: string) => {
+      if (Array.isArray(a)) { a.forEach((x, i) => walk(x, (b as unknown[] | undefined)?.[i], `${at}[]`)); return; }
+      if (a && typeof a === "object") { for (const k of Object.keys(a)) walk((a as Record<string, unknown>)[k], (b as Record<string, unknown> | undefined)?.[k], `${at}.${k}`); return; }
+      if (a !== b) lost.add(at);
+    };
+    for (let n = 1; n <= 1200; n += 40) {
+      const steps = JSON.parse(JSON.stringify(buildLessonFlow(getLesson(n)!)));
+      const got = LessonResponseSchema.parse({ success: true, lesson: JSON.parse(JSON.stringify(getLesson(n))), steps, items: [] });
+      steps.forEach((x: { kind: string }, i: number) => walk(x, JSON.parse(JSON.stringify(got.steps[i] ?? null)), x.kind));
+    }
+    expect([...lost]).toEqual([]);
+  });
+
+  it("かいわの さいしょの 候補は 台本の とおり（画面が うけとる データで）", () => {
+    for (const n of [1, 45, 300, 800, 1150]) {
+      const full = getLesson(n)!.conversation!;
+      const got = LessonSchema.parse(JSON.parse(JSON.stringify(getLesson(n)))).conversation!;
+      expect(buildSuggestions(got, [], 3, full.rolePlay!.partner, n)).toEqual(full.rolePlay!.turns[0]!.answers.slice(0, 3).map((a) => a.en));
+    }
   });
 });
