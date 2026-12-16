@@ -56,6 +56,8 @@ export interface Question {
   answer: string; // 正解（choice.id もしくは期待するスペル）
   explanationJa: string; // 間違えたときの救済解説
   timeLimitMs?: number;
+  /** 改善ループ 30: 声が こたえを そのまま いう 問題（5・6年）。じどうでは ならさず「🔊 ヒント」を おした ときと、こたえた あとに ならす */
+  hintAudio?: true;
 }
 
 /**
@@ -180,6 +182,8 @@ export function endingQuestion(item: LearningItemDef, rng: () => number): Pick<Q
 /** マジック e（ワールド6）。focus では "a_e" のように書く（_ に子音が1つ入る） */
 export const MAGIC_E = ["a_e", "i_e", "o_e", "u_e", "e_e"] as const;
 const SHORT_VOWELS = ["a", "i", "o", "u", "e"] as const;
+/** 改善ループ 30: 画面の 書きかた。フォニックスの ステップの ボタン（focusLabel）と おなじ「a…e」（id は a_e の まま） */
+const magicLabel = (x: string) => x.replace("_", "…");
 /** 長い母音＝アルファベットの なまえの よみ */
 const LETTER_NAME: Record<string, string> = { a: "エイ", i: "アイ", o: "オウ", u: "ユー", e: "イー" };
 
@@ -216,9 +220,9 @@ export function magicEQuestion(item: LearningItemDef, rng: () => number): Pick<Q
   // その回の フォーカスに ある おとを 先に（ふりかえり回は a_e / i_e / o_e の 聞きわけに なる）
   const others = [...shuffle(rest.filter((x) => focus.includes(x)), rng), ...shuffle(rest.filter((x) => !focus.includes(x)), rng)].slice(0, 2);
   // こたえは a_e の ような つづりも ある ので「a i u e o の どれ」とは きかない（FINAL 3 W6 A+B）
-  return { promptJa: "きこえた ことばの まんなかの おとは どれ？", choices: shuffle([answer, pair, ...others], rng).map((x) => ({ id: x, label: x })), answer,
+  return { promptJa: "きこえた ことばの まんなかの おとは どれ？", choices: shuffle([answer, pair, ...others], rng).map((x) => ({ id: x, label: magicLabel(x) })), answer,
     explanationJa: magic
-      ? `${item.text} は「${answer}」。おわりの e は よまないで、${magicEReading(w, v)}`
+      ? `${item.text} は「${magicLabel(answer)}」。おわりの e は よまないで、${magicEReading(w, v)}`
       : `${item.text} は みじかい「${v}」の おと。おわりに e が ないね。` };
 }
 
@@ -507,6 +511,49 @@ function pictureDistractors(target: LearningItemDef, pool: readonly LearningItem
   return out;
 }
 
+/** 選択肢の 見た目の かたち（？・〜・かっこ・やりとりの ―） */
+const SHAPES = [/[？?]/, /[〜～]/, /[（(]/, /―/];
+const labelLen = (s: string) => [...s.replace(/\s/g, "")].length;
+
+/**
+ * 改善ループ 30: 正解だけ「？」が ある・正解だけ「〜」や（せつめい）が つく・正解だけ とても ながい、だと 英語が わからなくても えらべる。
+ * おなじ かたちの ことばを さいごの 1〜2つと 入れかえる（この 問題の 範囲 → まえの 30 レッスンの じゅん。なければ そのまま）。
+ * 乱数は べつに つくるので、ほかの 問題は かわらない
+ */
+export function matchShape(item: LearningItemDef, ds: readonly LearningItemDef[], pool: readonly LearningItemDef[], labelOf: (i: LearningItemDef) => string, idx: number): LearningItemDef[] {
+  const right = labelOf(item);
+  const size = labelLen(right);
+  const wants: ((s: string) => boolean)[] = SHAPES.filter((r) => r.test(right)).map((r) => (s) => r.test(s));
+  if (size >= 8) wants.push((s) => labelLen(s) * 5 >= size * 3);
+  const out = [...ds];
+  const missing = () => wants.filter((w) => !out.some((d) => w(labelOf(d))));
+  let miss = missing();
+  if (!miss.length || out.length < 2) return out;
+  const rng = seededRng(hashSeed(`shape:${item.id}:${idx}`));
+  const wider = itemsInRange(Math.max(1, item.lessonNo - 29), item.lessonNo);
+  for (let at = out.length - 1; at >= 1 && miss.length; at--) {
+    const keep = out.filter((_, i) => i !== at);
+    // のこして おく ものが やくに たって いる（その 1つだけが あう かたち）なら、その ものは かえない
+    if (wants.some((w) => w(labelOf(out[at])) && !keep.some((d) => w(labelOf(d))))) continue;
+    const find = (ok: (s: string) => boolean) => [pool, wider].map((p) => distractors(item, p.filter((i) => ok(labelOf(i))), 1, rng, keep)[0]).find(Boolean);
+    const next = find((s) => miss.every((w) => w(s))) ?? miss.map((w) => find(w)).find(Boolean);
+    if (!next) break;
+    out[at] = next;
+    miss = missing();
+  }
+  return out;
+}
+
+/** 声が こたえを そのまま いうか（つづり・おと・つよさ・間を きく 問題は、声を きいて こたえる ものなので のぞく） */
+const LISTEN_PROMPT = /つづり|きこえ|つよ|よわ|間|ぶんに あう ことば|あらたまった|ほうがく/;
+const spokenKey = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, "");
+export function saysAnswer(q: Pick<Question, "promptJa" | "display" | "audioText" | "choices" | "answer">): boolean {
+  const right = spokenKey(q.choices?.find((c) => c.id === q.answer)?.label ?? "");
+  const said = spokenKey(q.audioText ?? "");
+  if (right.length < 2 || !said || LISTEN_PROMPT.test(q.promptJa) || !q.display || q.display === "🔊") return false;
+  return !spokenKey(q.display).includes(said) && (said.includes(right) || right.includes(said));
+}
+
 // ---------------------------------------------------------------------------
 // 1項目 → 1問
 // ---------------------------------------------------------------------------
@@ -519,7 +566,10 @@ function listenWordQuestion(item: LearningItemDef, rng: () => number): Pick<Ques
   const near = itemsInRange(Math.max(1, item.lessonNo - 9), item.lessonNo).filter((i) => i.kind === "PHONICS").map((i) => i.text);
   const words = [...new Set(near.filter((x) => x.toLowerCase() !== w.toLowerCase()))];
   const lesson = shuffle(words.filter((x) => getLesson(item.lessonNo)?.phonics.words.includes(x)), rng);
-  const others = [...lesson, ...shuffle(words.filter((x) => !lesson.includes(x)), rng)].slice(0, 3);
+  // 改善ループ 30: 文の 中に ことばが 1つ（"We're free!"… と amazing）、ながい ことばに みじかい ことば（celebration と near）だと、きかなくても わかる
+  const alike = (x: string) => /\s/.test(x) === /\s/.test(w) && x.length * 2 > w.length;
+  const all = [...lesson, ...shuffle(words.filter((x) => !lesson.includes(x)), rng)];
+  const others = [...all.filter(alike), ...all.filter((x) => !alike(x))].slice(0, 3);
   return { promptJa: "きこえた ことばは どれ？ 🔊で きいて くらべよう", display: "🔊", choices: shuffle([w, ...others], rng).map((x) => ({ id: x, label: x, audio: x })), answer: w,
     explanationJa: `きこえた ことばは「${w}」だよ。もういちど きいてみよう！` };
 }
@@ -561,8 +611,9 @@ const SOUND_EXAMPLES: Record<string, string> = {
 /** label の おとの おてほん（問題の ことばとは ちがう ことば）。ことばの 選択肢は その ことば */
 export function choiceAudio(label: string, word: string): string {
   const w = word.toLowerCase();
+  const sound = label.replace(/^([a-z])…e$/, "$1_e");
   // u_e は「ユー」と「ウー」が ある。rule・June の ときは ウーの おてほん
-  const ex = label === "u_e" && /ウー/.test(magicEReading(w, "u")) ? "flute tube" : SOUND_EXAMPLES[label];
+  const ex = sound === "u_e" && /ウー/.test(magicEReading(w, "u")) ? "flute tube" : SOUND_EXAMPLES[sound];
   return ex?.split(" ").find((x) => x !== w) ?? label;
 }
 
@@ -577,7 +628,9 @@ function listenFriendlyPhonics<T extends Pick<Question, "promptJa" | "choices" |
   // ことば まるごとの つづり（plays / plaies）・あなうめ（ki＿en）は 音では えらべない。
   // 「おわりの y は どの つづりと おなじ おと？」（igh・ee）のような 音の 問題は のこす
   const spelling = /つづり/.test(q.promptJa) && (choices.some((c) => /[A-Za-z]{4,}/.test(c.label)) || /＿/.test(q.display ?? ""));
-  if (spelling) return listenWordQuestion(item, rng);
+  // 改善ループ 30: ほんとうは ない ことば（observasion・infriendly）に 🔊 を つけると、エマ先生の 声は 正解だけ・ほかは ブラウザの 声に なって わかって しまう
+  const madeUp = /ただしい ことばは|はんたいの いみ|する 人」|あてはまる ことば/.test(q.promptJa) && choices.some((c) => isWordLabel(c.label));
+  if (spelling || madeUp) return listenWordQuestion(item, rng);
   if (/ことば/.test(q.promptJa) || choices.some((c) => isWordLabel(c.label))) {
     // 🔊 を つける 選択肢が ない 問題（「2つ・3つ」の まとまりの 数）に「🔊で きいて くらべよう」と 書かない
     if (!choices.some((c) => /[A-Za-z]/.test(c.label))) return q;
@@ -728,7 +781,7 @@ export function makeQuestion(item: LearningItemDef, type: QuestionType, pool: re
       const wider = itemsInRange(Math.max(1, item.lessonNo - 29), item.lessonNo).filter((p) => !inPool.has(p.id));
       ds.push(...pickDistractors(wider, n - ds.length, ds, distinctKey));
     }
-    optItems = shuffle([item, ...ds], rng);
+    optItems = shuffle([item, ...(distinctKey ? ds : matchShape(item, ds, pool, labelOf, idx))], rng);
     return optItems.map((i, k) => {
       if (i.id === item.id) correctId = LETTERS[k];
       return { id: LETTERS[k], label: labelOf(i) };
@@ -830,7 +883,8 @@ export function makeQuestion(item: LearningItemDef, type: QuestionType, pool: re
         const q = { ...base, type, skill: "PHONICS" as const, audioText: spoken, display: "🔊", ...dq };
         // 1・2年: ことばを 画面に 出す 問題（c の おと など）は 音も ながれるので よい。つづり・ことばの 選択肢は 🔊つき / きいて えらぶ 問題に
         // 3・4年: みじかい ことば 1つ（10もじ まで）より ながい 選択肢（observation の つづり など）は 1・2年と おなじ 形に
-        if (band === "write" || (band === "letters" && !(dq.choices ?? []).some((c) => longForLetters(c.label)))) return q;
+        if (band === "write") return saysAnswer(q) ? { ...q, hintAudio: true } : q;
+        if ((band === "letters" && !(dq.choices ?? []).some((c) => longForLetters(c.label)))) return q;
         const friendly = { ...q, ...listenFriendlyPhonics(dq, item, rng) };
         // それでも 文を よまないと こたえられない（セリフの くとうてん など）→ きいて えらぶ 問題に
         return questionDemands(friendly, band).reading ? { ...q, ...listenWordQuestion(item, rng) } : friendly;
@@ -1080,21 +1134,30 @@ export const MIX_BACK = 10;
 
 /**
  * 改善ループ 29: フォニックスの 問題が 3つ いじょう あって こたえが ぜんぶ おなじ（L64 は sh・sh・sh）だと、きかないで おなじ ところを おせば 正解に なる。
- * さいごの 1つを、まえの 10 レッスンの「おなじ 問いかたで こたえが ちがう」ことばに かえる（なければ そのまま）
+ * さいごの 1つを、まえの 10 レッスンの「おなじ 問いかたで こたえが ちがう」ことばに かえる。
+ * 改善ループ 30: おなじ 問いかたが なければ ほかの 問いかたの ことばに（はじめて ならう 形の 回）。5つ いじょう おなじ ときは 2つ（L35 は a が 6回）
  */
 function mixPhonics(lesson: LessonDef, questions: Question[], pool: readonly LearningItemDef[], seed: number): Question[] {
   const right = (q: Question) => q.choices?.find((c) => c.id === q.answer)?.label;
   const ph = questions.filter((q) => q.type === "phonics_sound");
   const last = ph.at(-1);
-  if (!last || ph.length < 3 || ph.some((q) => right(q) !== right(last) || q.promptJa !== last.promptJa)) return questions;
+  if (!last || ph.length < 3 || ph.some((q) => right(q) !== right(last))) return questions;
   const asked = new Set(questions.map((q) => q.audioText?.toLowerCase()));
   const rng = seededRng(seed + 290_000);
-  const at = questions.indexOf(last);
-  for (const it of shuffle(itemsInRange(Math.max(1, lesson.lessonNo - MIX_BACK), lesson.lessonNo - 1).filter((i) => i.kind === "PHONICS" && !asked.has(i.text.toLowerCase())), rng)) {
-    const q = makeQuestion(it, "phonics_sound", pool, rng, at, { lessonNo: lesson.lessonNo });
-    if (q.promptJa === last.promptJa && right(q) !== right(last)) return questions.map((x, i) => (i === at ? q : x));
+  const spots = ph.slice(ph.length >= 5 ? -2 : -1).map((q) => questions.indexOf(q));
+  const before = shuffle(itemsInRange(Math.max(1, lesson.lessonNo - MIX_BACK), lesson.lessonNo - 1).filter((i) => i.kind === "PHONICS" && !asked.has(i.text.toLowerCase())), rng);
+  const out = [...questions];
+  for (const same of [true, false]) {
+    for (const it of before) {
+      if (!spots.length) return out;
+      if (asked.has(it.text.toLowerCase())) continue;
+      const q = makeQuestion(it, "phonics_sound", pool, rng, spots[spots.length - 1], { lessonNo: lesson.lessonNo });
+      if ((same && q.promptJa !== last.promptJa) || right(q) === right(last)) continue;
+      out[spots.pop()!] = q;
+      asked.add(it.text.toLowerCase());
+    }
   }
-  return questions;
+  return out;
 }
 
 export function buildLessonFlow(lesson: LessonDef, seed = lesson.lessonNo): LessonStep[] {

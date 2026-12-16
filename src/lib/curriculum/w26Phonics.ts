@@ -239,6 +239,18 @@ function plainWord(q: StressQuestion): string {
   return w ?? q.stressed.toLowerCase();
 }
 
+/**
+ * 改善ループ 30: 選択肢は「つよく いう ことば」だけ（six / show / starts）。まえは おなじ 文が 3つ ならび、🔊 は 正解の 文だけ エマ先生の 声・
+ * ほかは ブラウザの 声（大文字の つよさは よめない）で、声だけで 正解が わかった
+ */
+export function stressWords(q: StressQuestion): { plainLine: string; answer: string; wrong: string[] } {
+  const line = q.line.split(" ");
+  const at = line.indexOf(q.stressed);
+  const answer = plainWord(q);
+  return { plainLine: line.map((w, i) => (i === at ? answer : w)).join(" "), answer,
+    wrong: q.wrong.map((x) => line[x.split(" ").findIndex((w, i) => i !== at && w !== line[i])] ?? "").filter(Boolean) };
+}
+
 export function stressWhy(q: StressQuestion): string {
   return `${q.answer}（${q.meaning}）。${q.stressed} を つよく いうと、「${plainWord(q)} の ところが だいじ・ほかと ちがう」と つたわる。おなじ 文でも、どこを つよく いうかで いみが かわるよ。`;
 }

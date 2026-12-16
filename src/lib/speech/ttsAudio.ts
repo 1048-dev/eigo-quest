@@ -6,7 +6,7 @@
  *  - 速さは playbackRate（ピッチは かえない）。ならせない ときは false → よぶ ほうが 読み上げに もどる
  */
 import { TTS_INDEX_URL, TTS_MANIFEST_URL, parseTtsIndex, ttsAudioUrl, ttsIndexId } from "./ttsConfig";
-import { ttsHash } from "./ttsKey";
+import { sameSoundTexts, ttsHash } from "./ttsKey";
 
 let hashes: Set<string> | null = null;
 let loading: Promise<Set<string>> | null = null;
@@ -61,8 +61,12 @@ export const ttsManifestReady = () => hashes !== null;
 /** manifest が もう ある ときだけ、その 文の 音声の URL（なければ null）。まだ なら よみはじめる */
 export function ttsUrlNow(text: string): string | null {
   if (!hashes) { void loadTtsManifest(); return null; }
-  const h = ttsHash(text);
-  return h && hashes.has(ttsIndexId(h)) ? ttsAudioUrl(h) : null;
+  // 改善ループ 30: ちょうどの 文が なければ、おわりの ピリオド・はじめの 大文字だけ ちがう 文の 声（まえは「canada」「Water.」が ブラウザの 声）
+  for (const t of [text, ...sameSoundTexts(text)]) {
+    const h = ttsHash(t);
+    if (h && hashes.has(ttsIndexId(h))) return ttsAudioUrl(h);
+  }
+  return null;
 }
 
 /** manifest を すこし まって（さいしょ だけ）、その 文の 音声の URL */
@@ -71,7 +75,7 @@ export async function ttsUrlFor(text: string, waitMs = 1500): Promise<string | n
     await Promise.race([loadTtsManifest(), new Promise((r) => setTimeout(r, waitMs))]);
   }
   // 改善ループ 19: まだ 目じるしが ない（よわい 電波で よみかけ・よめなかった）→ その 文の mp3 を ためしに ならす。
-  // L1〜L1098 は ぜんぶ ある。ない 文・オフラインは <audio> の エラーで すぐ ブラウザの 声に もどる（よぶ ほうが もどす）
+  // L1〜L1098 の 授業・ことばは ぜんぶ ある。ない 文（かいわ・数の 読みかた）・オフラインは <audio> の エラーで すぐ ブラウザの 声に もどる（よぶ ほうが もどす）
   return hashes ? ttsUrlNow(text) : ttsGuessUrl(text);
 }
 

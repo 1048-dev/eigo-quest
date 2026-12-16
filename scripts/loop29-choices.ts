@@ -81,7 +81,7 @@ async function main() {
               await page.waitForTimeout(500);
               const said = (await page.evaluate(() => (window as unknown as { __said: string[] }).__said)).join(" ");
               // 問題の ことばは わからないので、おてほんの 2つの どちらか
-              const first = choiceAudio(label, ""), wants = [...new Set([first, choiceAudio(label, first), ...(label === "u_e" ? ["flute", "tube"] : [])])];
+              const first = choiceAudio(label, ""), wants = [...new Set([first, choiceAudio(label, first), ...(/^u[_…]e$/.test(label) ? ["flute", "tube"] : [])])];
               const hit = wants.find((w) => said.includes(ttsHash(itemTtsText(w))) || said.includes(`speak:${w}`));
               mark(!!hit, `  「${label}」→ ${hit ? `${hit}${said.includes("speak:") ? "（ブラウザの 声）" : "（エマ先生の 声）"}` : `？ ${said.slice(0, 160)}`}`);
             }

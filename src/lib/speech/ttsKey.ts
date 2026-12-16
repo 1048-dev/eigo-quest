@@ -45,6 +45,19 @@ export function speakTtsText(text: string, lang: "en" | "ja" = "en"): string {
   return normalizeTtsText(cleanForSpeech(text, lang));
 }
 
+/**
+ * 改善ループ 30: その 文の 声が ない ときに かわりに つかえる、おなじ よみかたの 文（おわりの ピリオド・はじめの 大文字だけ ちがう。
+ * 「Water.」→ water、「canada」→ Canada）。「?」「!」は よみかたが かわるので そのまま
+ */
+export function sameSoundTexts(text: string): string[] {
+  const t = normalizeTtsText(text);
+  if (!/^[A-Za-z]/.test(t)) return [];
+  const base = t.replace(/(?<![.])\.$/, "");
+  const flip = (s: string) => (s[0] === s[0].toUpperCase() ? s[0].toLowerCase() : s[0].toUpperCase()) + s.slice(1);
+  const bodies = /[?!.]$/.test(base) ? [base] : [base, `${base}.`];
+  return [...new Set([...bodies, ...bodies.map(flip)])].filter((x) => x !== t);
+}
+
 /** 黒板・カードの ことばを タップした とき（speakItem）に 読む 文字 */
 export function itemTtsText(text: string): string {
   return speakTtsText(itemSpeech(text), "en");

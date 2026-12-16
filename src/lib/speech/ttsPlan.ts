@@ -7,7 +7,7 @@
  */
 import { buildTeacherTimeline, type TimelineLesson } from "@/lib/teacher/timeline";
 import { PRAISE_EN } from "./speakCheck";
-import { itemTtsText, segmentTtsText, speakTtsText, ttsHash } from "./ttsKey";
+import { itemTtsText, sameSoundTexts, segmentTtsText, speakTtsText, ttsHash } from "./ttsKey";
 import { speechSentences } from "./voice";
 import { conversationTtsLines, pickConversationPartner } from "@/lib/conversation/engine";
 import type { LessonConversation } from "@/lib/domain/types";
@@ -85,6 +85,8 @@ export function allTtsJobs(lessons: readonly TimelineLesson[], extra: readonly E
       for (const text of e.sentences ? speechSentences(e.text, "en").map((s) => speakTtsText(s, "en")) : [whole]) {
         const hash = ttsHash(text);
         if (!hash || seen.has(hash) || !/[\p{L}\p{N}]/u.test(text)) continue;
+        // 改善ループ 30: 画面は おなじ よみかたの 声を つかう（ttsAudio の ttsUrlNow）ので つくらない
+        if (sameSoundTexts(text).some((t) => seen.has(ttsHash(t)))) continue;
         seen.add(hash);
         out.push({ hash, text, lessonNo: l.lessonNo, kind: e.kind });
       }

@@ -115,7 +115,7 @@ export function useTeacherPlayer(timeline: TeacherTimeline, initial?: Partial<Pl
   // 改善ループ 19: 目じるしが とどいたら、さいしょの セグメントの mp3 も さきに とって おく（「はじめる」の あと すぐ ながれる。
   // まえは おしてから よみはじめ、3G で 1.5秒 だまって いた）
   const firstSeg = timeline.segments[0];
-  // 4秒 たっても 目じるしが まだ なら（3G で よみかけ）その mp3 を ためしに とる（L1〜L1098 は ぜんぶ ある。
+  // 4秒 たっても 目じるしが まだ なら（3G で よみかけ）その mp3 を ためしに とる（L1〜L1098 の 授業は ぜんぶ ある。
   // すぐ ためすと ふつうの 電波でも 声の まだ ない レッスンで 404 が でる）
   useEffect(() => {
     let alive = true;

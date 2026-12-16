@@ -3,13 +3,16 @@
  * まとめ（数の 読みかた など 授業に ない 文）・としょかん（おはなし・クイズ・チャンツ）・ちからだめし（きく・はなす）。
  * としょかんは その 本が ひらく レッスンに、ちからだめしは ステージの はじめの レッスンに 入れる（子どもが あう じゅんばんに つくる）。
  */
-import { LESSONS } from "@/lib/curriculum";
+import { LESSONS, itemsOfLesson } from "@/lib/curriculum";
+import { makeQuestion, seededRng } from "@/lib/curriculum/questions";
+import { focusExampleWord, spokenPhonicsWord } from "@/lib/curriculum/phonicsButtons";
 import { buildRecapScript } from "@/lib/recap/script";
 import { STORY_STAGES, loadChants, loadStoryStage } from "@/lib/library/catalog";
 import { loadYearlyTest } from "@/lib/yearly/catalog";
 import { choiceSpeech, yearlyItemLines } from "@/lib/yearly/audio";
 import { YEARLY_STAGES } from "@/lib/yearly/spec";
 import { STAGES } from "@/lib/curriculum/stages";
+import { itemSpeech } from "@/lib/teacher/listenFirst";
 import { CURRICULUM_RULES } from "@/lib/domain/config";
 import type { ExtraTtsLine } from "./ttsPlan";
 
@@ -19,6 +22,14 @@ export async function extraTtsLines(): Promise<ExtraTtsLine[]> {
   for (const l of LESSONS) {
     // まとめは 文ごと（speakSentences）。授業と おなじ 文は ttsPlan が のぞく
     for (const s of buildRecapScript(l).segments) if (s.en) out.push({ text: s.en, lessonNo: l.lessonNo, kind: "recap", sentences: true });
+  }
+  // 改善ループ 30: フォニックスの ボタン・問題で よむ 文の うち、ことばカードに ない もの（1600 → sixteen hundred、Flight 205 → Flight two oh five.）
+  for (const l of LESSONS) {
+    const { focus, words } = l.phonics;
+    const asked = itemsOfLesson(l).filter((i) => i.kind === "PHONICS").map((i) => makeQuestion(i, "phonics_sound", [], seededRng(1), 0).audioText ?? "");
+    for (const text of new Set([...asked, ...words.map((w) => spokenPhonicsWord(w, focus, words)), ...focus.map((f) => focusExampleWord(f, words))])) {
+      if (text) out.push({ text: itemSpeech(text), lessonNo: l.lessonNo, kind: "recap" });
+    }
   }
   // 改善ループ 29: 「おわりの ことばは どれ？」の 選択肢の うち、ことばカードに ない もの（sun・set、back・pack）
   out.push({ text: "set", lessonNo: 116, kind: "recap" }, { text: "pack", lessonNo: 117, kind: "recap" });

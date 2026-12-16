@@ -96,7 +96,8 @@ export function QuestionView({ q, onAnswer, disabled, e2eAnswer, reveal }: { q: 
     shownAt.current = performance.now();
     stopSpeech();
     const heardAll = () => { if (alive && !awayRef.current) { shownAt.current = performance.now(); setHeard(true); } };
-    const audio = !!q.audioText && q.type !== "speak";
+    // 改善ループ 30: 声が こたえを いう 問題（5・6年の「文に あう ことばは？」など）は じどうで ならさない（「🔊 ヒント」を おせば きける）
+    const audio = !!q.audioText && q.type !== "speak" && !q.hintAudio;
     setHeard(!audio);
     // 声の おわりが わからない 端末でも タイマーは はじまる
     const cap = audio ? setTimeout(heardAll, MAX_LISTEN_MS) : undefined;
@@ -138,7 +139,7 @@ export function QuestionView({ q, onAnswer, disabled, e2eAnswer, reveal }: { q: 
       {q.display && <p className={`my-4 text-center font-black ${displayTextClass(q.display)}`}>{q.display}</p>}
       {q.audioText && q.type !== "speak" && (
         <div className="text-center">
-          <button className="btn bg-[var(--surface)]" onClick={() => playItemAudio(q.audioKey, q.audioText!, q.playbackRate ?? 1)} aria-label="もういちど きく">🔊 もういちど</button>
+          <button className="btn bg-[var(--surface)]" onClick={() => playItemAudio(q.audioKey, q.audioText!, q.playbackRate ?? 1)} aria-label={q.hintAudio && !disabled ? "ヒントを きく" : "もういちど きく"}>🔊 {q.hintAudio && !disabled ? "ヒント" : "もういちど"}</button>
         </div>
       )}
 

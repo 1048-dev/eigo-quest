@@ -189,7 +189,7 @@ export type CollectionResponse = z.output<typeof CollectionResponseSchema>;
 // ---------------------------------------------------------------------------
 // GET /api/lessons/:n , POST /api/lessons/:n/complete
 // ---------------------------------------------------------------------------
-const QuestionSchema = z.object({
+export const QuestionSchema = z.object({
   id: z.string(), itemId: z.string(),
   type: z.enum(["listen_choose", "tpr_reflex", "meaning_choose", "expression_choose", "phonics_sound", "spell", "speak"]),
   skill: SKILL, promptJa: str(),
@@ -199,6 +199,7 @@ const QuestionSchema = z.object({
   choices: z.array(z.object({ id: z.string(), label: str(), audio: z.string().optional().catch(undefined) })).optional().catch(undefined),
   answer: str(), explanationJa: str(),
   timeLimitMs: z.number().optional().catch(undefined),
+  hintAudio: z.literal(true).optional().catch(undefined),
 });
 const LessonStepSchema = z.discriminatedUnion("kind", [
   z.object({ kind: z.literal("teacher_video"), minutes: num(3), script: str(), videoUrl: z.string().optional() }),

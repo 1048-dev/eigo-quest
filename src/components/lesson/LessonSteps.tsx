@@ -474,7 +474,9 @@ export function QuizRun({ questions, title, onDone, initial, onAnswer }: { quest
     setFlash({ ok, explain: q.explanationJa });
     onAnswer?.(ok, i);
     // まちがえた ことばは もういちど きかせる（正しい 選択肢も みどりの わくで 見せる）
-    if (!ok && shown.audioText) { stopSpeech(); void playItemAudio(shown.audioKey, shown.audioText); }
+    // 改善ループ 30: さきに ならさなかった 声は、あって いても こたえた あとに きかせる
+    const after = !!shown.hintAudio;
+    if ((!ok || after) && shown.audioText) { stopSpeech(); void playItemAudio(shown.audioKey, shown.audioText); }
     goOn.current = () => {
       goOn.current = null;
       clearTimeout(timer.current);
@@ -488,7 +490,7 @@ export function QuizRun({ questions, title, onDone, initial, onAnswer }: { quest
       timer.current = setTimeout(() => {
         if (!isAway()) mine();
         else void whenBack().then(() => { if (goOn.current === mine) arm(); });
-      }, ok ? 700 : wrongReadMs(q.explanationJa));
+      }, ok ? (after ? 1800 : 700) : wrongReadMs(q.explanationJa));
     };
     arm();
   };

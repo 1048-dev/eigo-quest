@@ -155,8 +155,8 @@ describe("ワールド26の フォニックス問題", () => {
     expect(a.promptJa).toBe("セリフの かきかたが ただしいのは どれ？");
     expect(ids(a)).toContain('"Help"! shouted the princess.');
     const b = q(768, "I didn't eat YOUR cake");
-    expect(b.promptJa).toBe("この いみに なるのは、どこを つよく いう とき？");
-    expect(ids(b).sort()).toEqual(["I didn't EAT your cake", "I didn't eat YOUR cake", "I didn't eat your CAKE"].sort());
+    expect(b.promptJa).toBe("この いみに なるのは、どの ことばを つよく いう とき？");
+    expect(ids(b).sort()).toEqual(["cake", "eat", "your"]);
     expect(b.explanationJa).toContain("YOUR");
     const c = q(771, "Crazy crows carry crunchy crackers");
     expect(c.answer).toBe("crunchy");
