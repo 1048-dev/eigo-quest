@@ -8,6 +8,8 @@ import { pictureClash } from "@/lib/curriculum/pictureClash";
 import { buildLessonFlow, buildTestQuestions, nestedCommand, toPublic, type Question } from "@/lib/curriculum/questions";
 import { offlineTestSubmit } from "@/lib/offline/tests";
 import { practiceItems, practiceView } from "@/components/test/WrongPractice";
+import { buildWeeklyDigest, stuckTest } from "@/lib/report/weeklyDigest";
+import { WeeklyDigestSchema } from "@/lib/api/contracts";
 
 const GATES = ASSESSMENTS.filter((a) => a.kind === "MINI" || a.kind === "BOSS");
 
@@ -81,4 +83,25 @@ describe("どちらも 正しく 見える 選択肢", () => {
     for (const a of GATES) look(a.id, buildTestQuestions(a, { seed: 5 }));
     expect(bad).toEqual([]);
   }, 120_000);
+});
+
+describe("保護者ページ: なんども 受けて いる テスト", () => {
+  const done = (n: number) => new Map(Array.from({ length: n }, (_, i) => [i + 1, "2026-12-10"] as [number, string]));
+  const tries = (id: string, ...passed: boolean[]) => passed.map((p) => ({ assessmentId: id, passed: p, takenOn: "2026-12-15" }));
+  it("2回 いじょう 不合格で まだ 合格して いない ときだけ", () => {
+    expect(stuckTest(done(5), tries("mini-1-5", false))).toBeNull();
+    expect(stuckTest(done(5), tries("mini-1-5", false, false, false))).toEqual({ kind: "MINI", start: 1, end: 5, fails: 3 });
+    expect(stuckTest(done(5), tries("mini-1-5", false, false, true))).toBeNull();
+    expect(stuckTest(done(6), tries("mini-1-5", false, false))).toBeNull(); // まえに 合格して さきへ 進んだ
+    expect(stuckTest(done(30), tries("boss-1-30", false, false))).toMatchObject({ kind: "BOSS", end: 30 });
+  });
+  it("復習クエスト・アリーナ・知らない テストは 出さない", () => {
+    for (const id of ["check-3", "arena-1-30", "treasure", "xx"]) expect(stuckTest(done(5), tries(id, false, false, false)), id).toBeNull();
+  });
+  it("契約を とおる・古い サーバーの こたえ（stuck なし）でも こわれない", () => {
+    const w = buildWeeklyDigest({ today: "2026-12-16", completedLessons: done(5), attempts: tries("mini-1-5", false, false) });
+    expect(WeeklyDigestSchema.parse(JSON.parse(JSON.stringify(w))).stuck).toEqual({ kind: "MINI", start: 1, end: 5, fails: 2 });
+    const { stuck: _stuck, ...old } = w;
+    expect(WeeklyDigestSchema.parse(old).stuck).toBeNull();
+  });
 });

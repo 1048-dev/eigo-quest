@@ -809,6 +809,8 @@ export const WeeklyDigestSchema = z.object({
   learnedMore: num(0),
   upcoming: safeArray(z.object({ lessonNo: z.number().int(), topicJa: str(""), titleJa: str("") })),
   commentJa: str(""),
+  /** 改善ループ 33: なんども 受けて まだ 合格して いない テスト */
+  stuck: nullable(z.object({ kind: z.enum(["MINI", "BOSS"]), start: z.number().int(), end: z.number().int(), fails: z.number().int() })),
 });
 export type WeeklyDigestView = z.output<typeof WeeklyDigestSchema>;
 

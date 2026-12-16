@@ -49,6 +49,13 @@ export function WeeklyPanel({ week, newWords }: { week: WeeklyDigestView; newWor
       {newWords > 0 && <p className="mt-1 text-sm">おぼえた たんご <span className="font-black text-[var(--ok)] tabular-nums">+{newWords}こ</span></p>}
       {week.commentJa && <p className="mt-1 text-xs text-[var(--ink-2)]">{week.commentJa}</p>}
 
+      {week.stuck && (
+        <p className="mt-2 rounded-lg border border-[var(--volt)]/60 bg-[var(--volt)]/10 p-2 text-sm" data-testid="stuck-test">
+          <span className="font-black">{week.stuck.kind === "BOSS" ? "ボステスト" : "まとめテスト"}（Lesson {week.stuck.start}〜{week.stuck.end}）に挑戦中です。</span>
+          <span className="mt-0.5 block text-xs">この2週間で{week.stuck.fails}回受けて、まだ合格していません。テストの結果の画面にある「まちがえた ○もんを れんしゅう」を、いっしょにやってみてください。</span>
+        </p>
+      )}
+
       {week.learned.length > 0 && (
         <div className="mt-3">
           <h5 className="text-xs font-black text-[var(--on-dark-2)]">ならったこと（学校の単元）</h5>

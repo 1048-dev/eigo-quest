@@ -6,7 +6,7 @@
  *  - 保護者への ひとこと（数字から。ほめる → 声かけの ヒント）
  * 日付は "YYYY-MM-DD"（APP_TIMEZONE の 日付。completedOn・takenOn と おなじ）。
  */
-import { getLesson, TOTAL_LESSONS } from "@/lib/curriculum";
+import { getAssessment, getLesson, TOTAL_LESSONS } from "@/lib/curriculum";
 import type { LessonDef } from "@/lib/domain/types";
 
 export const WEEK_DAYS = 7;
@@ -50,6 +50,33 @@ export interface WeeklyDigest {
   /** これから 進む 学校の 単元 */
   upcoming: { lessonNo: number; topicJa: string; titleJa: string }[];
   commentJa: string;
+  /** 改善ループ 33: いま なんども 受けて いて、まだ 合格して いない まとめ・ボス（つぎの レッスンが ひらかない） */
+  stuck: StuckTest | null;
+}
+
+export interface StuckTest {
+  kind: "MINI" | "BOSS";
+  start: number;
+  end: number;
+  fails: number;
+}
+
+/** この 回数 ふごうかくが つづいたら 保護者に 知らせる（1回は ふつうの こと） */
+const STUCK_FAILS = 2;
+
+/** attempts（直近 2週間）から、つぎの レッスンを とめて いる テストを さがす。合格ずみ・さきへ 進んだ テストは 出さない */
+export function stuckTest(completed: ReadonlyMap<number, string>, attempts: readonly { passed: boolean; assessmentId: string }[]): StuckTest | null {
+  const fails = new Map<string, number>();
+  for (const a of attempts) if (!a.passed) fails.set(a.assessmentId, (fails.get(a.assessmentId) ?? 0) + 1);
+  for (const a of attempts) if (a.passed) fails.delete(a.assessmentId);
+  let out: StuckTest | null = null;
+  for (const [id, n] of fails) {
+    const t = getAssessment(id);
+    if (n < STUCK_FAILS || !t || (t.kind !== "MINI" && t.kind !== "BOSS")) continue;
+    if (t.unlocksLesson == null || completed.has(t.unlocksLesson)) continue;
+    if (!out || t.rangeEnd > out.end) out = { kind: t.kind, start: t.rangeStart, end: t.rangeEnd, fails: n };
+  }
+  return out;
 }
 
 /** "YYYY-MM-DD" を n 日 ずらす（UTC で 計算 = タイムゾーンに よらない） */
@@ -180,5 +207,6 @@ export function buildWeeklyDigest(input: {
     learnedMore: Math.max(0, thisWeek.length - learned.length),
     upcoming: upcomingTopics(completedLessons),
     commentJa: weeklyCommentJa(base, completedLessons.size),
+    stuck: stuckTest(completedLessons, attempts),
   };
 }
