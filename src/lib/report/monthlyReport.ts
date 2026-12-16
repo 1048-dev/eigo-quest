@@ -4,19 +4,21 @@
  *
  *  - 今月のレッスン数・学習した日数・合格したテスト
  *  - 連続日数・最長連続日数
- *  - 6つの力の習得率（送信時点）と総合
+ *  - おぼえた たんご（1回は 正解した 単語の 数。へらない）と その月に ふえた 数（改善ループ 31: いちばん 大きく 見せる 数）
+ *  - 6つの力（いま思い出せる割合・送信時点）。全体の 割合は 小さい ことわりだけ
  *  - にがて（習得率の低い力・忘れかけの項目）
  *  - 来月の予定（次に進むレッスンからの 単元・フォニックス）
  *  - 同封するワークシート: これから進む 20 レッスンの 1か月ワークブック（run7: ワールドごと → 20レッスンごと）
- *  - run7: いまの ステージ・レベル、学校の英語「○○ まで修了」、覚えた ことばの数
+ *  - run7: いまの ステージ・レベル、学校の英語「○○ まで修了」
  */
-import { countWordsLearned, getItem, getLesson, TOTAL_LESSONS } from "@/lib/curriculum";
+import { getItem, getLesson, TOTAL_LESSONS } from "@/lib/curriculum";
 import { levelOfLesson, monthPackOfLesson, schoolGradeCompleted, stageDef, stageOfLesson, type MonthPack } from "@/lib/curriculum/stages";
 import { CURRICULUM_RULES } from "@/lib/domain/config";
 import { currentStreak } from "@/lib/domain/coins";
 import { localDate } from "@/lib/domain/dates";
 import { SKILL_LABELS_JA, type MasteryResult } from "@/lib/domain/mastery";
 import { SKILLS, type Skill } from "@/lib/domain/types";
+import { learnedBetween, type LearnedWords } from "./learnedWords";
 import { WORLD_COUNT, worldName } from "@/lib/game/worlds";
 
 // ---------------------------------------------------------------------------
@@ -85,6 +87,8 @@ export interface ReportInput {
   /** その月のテストの記録（ふつうのテスト・アリーナ・お宝） */
   attempts: readonly { assessmentId: string; passed: boolean; takenOn: string; source?: string }[];
   mastery: MasteryResult;
+  /** おぼえた たんご（単語 → はじめて 正解した 日） */
+  words: LearnedWords;
   now: Date;
 }
 
@@ -110,8 +114,10 @@ export interface ReportSummary {
   level?: string;
   /** 学校の英語「小6 の内容まで修了」など */
   schoolLineJa?: string;
-  /** 覚えた ことば（完了した レッスンの 単語の数） */
+  /** おぼえた たんご（1回は 正解した 単語の数。改善ループ 31 より 前の 記録は レッスンの 単語の数） */
   wordsLearned?: number;
+  /** その月に ふえた おぼえた たんご（改善ループ 31 より 前の 記録には 無い） */
+  wordsThisMonth?: number;
   /** 同封する 1か月ワークブックの 番号と 範囲 */
   pack?: number;
   packStart?: number;
@@ -124,6 +130,7 @@ export interface MonthlyReport extends ReportSummary {
   level: string;
   schoolLineJa: string;
   wordsLearned: number;
+  wordsThisMonth: number;
   pack: number;
   packStart: number;
   packEnd: number;
@@ -145,7 +152,7 @@ const PLAN_MIN = 10;
 const PLAN_MAX = CURRICULUM_RULES.lessonsPerWorld;
 
 export function buildMonthlyReport(input: ReportInput): MonthlyReport {
-  const { child, month, completedLessons, attempts, mastery, now } = input;
+  const { child, month, completedLessons, attempts, mastery, words, now } = input;
 
   const lessonDays = [...completedLessons.values()].filter((d) => inMonth(d, month));
   const monthAttempts = attempts.filter((a) => inMonth(a.takenOn, month));
@@ -186,7 +193,7 @@ export function buildMonthlyReport(input: ReportInput): MonthlyReport {
   const stage = stageOfLesson(here);
   const pack: MonthPack = monthPackOfLesson(here);
   const cleared = next == null ? TOTAL_LESSONS : next - 1;
-  const summary: ReportSummary & Pick<MonthlyReport, "stage" | "stageNameJa" | "level" | "schoolLineJa" | "wordsLearned" | "pack" | "packStart" | "packEnd"> = {
+  const summary: ReportSummary & Pick<MonthlyReport, "stage" | "stageNameJa" | "level" | "schoolLineJa" | "wordsLearned" | "wordsThisMonth" | "pack" | "packStart" | "packEnd"> = {
     childName: child.nickname,
     month,
     monthLabelJa: monthLabelJa(month),
@@ -204,7 +211,8 @@ export function buildMonthlyReport(input: ReportInput): MonthlyReport {
     stageNameJa: stageDef(stage).nameJa,
     level: levelOfLesson(here),
     schoolLineJa: schoolGradeCompleted(cleared).lineJa,
-    wordsLearned: countWordsLearned(completedLessons.keys()),
+    wordsLearned: words.size,
+    wordsThisMonth: learnedBetween(words, monthDayRange(month).gte, monthDayRange(month).lte),
     pack: pack.pack,
     packStart: pack.start,
     packEnd: Math.min(pack.end, TOTAL_LESSONS),
@@ -238,14 +246,21 @@ export function commentFor(s: Pick<ReportSummary, "lessonsThisMonth" | "studyDay
   return praise + tip;
 }
 
-/** メッセージの短い説明（Flex の本文・代替テキスト用） */
+/** "2026-11" → "11月" */
+const shortMonthJa = (month: string) => `${Number(month.slice(5))}月`;
+
+/** いちばん 大きく 見せる 数（PDF・LINE・ダウンロードページで おなじ）。plus は その月に ふえた 数（0 や 古い 記録では なし） */
+export function wordsHeadlineJa(s: Pick<ReportSummary, "month" | "wordsLearned" | "wordsThisMonth">): { label: string; value: string; plus: string | null } {
+  return { label: "おぼえた たんご", value: `${s.wordsLearned ?? 0}こ`, plus: s.wordsThisMonth ? `+${s.wordsThisMonth}こ（${shortMonthJa(s.month)}）` : null };
+}
+
+/** メッセージの短い説明（Flex の本文用。おぼえた たんごは wordsHeadlineJa で 大きく） */
 export function summaryLinesJa(s: ReportSummary): string[] {
   return [
     `${s.monthLabelJa}のレッスン: ${s.lessonsThisMonth}回（学習した日 ${s.studyDaysThisMonth}日）`,
     `連続: ${s.streakDays}日（最長 ${s.longestStreak}日）`,
-    `総合習得率: ${Math.round(s.overall)}%`,
     `いまのワールド: ${s.world}「${s.worldNameJa}」`,
-    ...(s.stage ? [`ステージ${s.stage}${s.level ? `（${s.level}）` : ""}・覚えたことば ${s.wordsLearned ?? 0}語`] : []),
+    ...(s.stage ? [`ステージ${s.stage}${s.level ? `（${s.level}）` : ""}`] : []),
     ...(s.schoolLineJa ? [s.schoolLineJa] : []),
   ];
 }

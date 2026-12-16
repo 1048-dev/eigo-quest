@@ -1,5 +1,5 @@
 "use client";
-/** 「おうちの方」ページ: お子さま1人分のようすカード（キャラクター・進みぐあい・連続日数・習得率・最終学習日・回数制限・編集・削除） */
+/** 「おうちの方」ページ: お子さま1人分のようすカード（キャラクター・進みぐあい・おぼえた たんご・連続日数・最終学習日・回数制限・編集・削除） */
 import { useState, type FormEvent } from "react";
 import { AvatarPicker } from "@/components/account/AvatarPicker";
 import { ChildAvatar } from "@/components/account/ChildAvatar";
@@ -10,6 +10,7 @@ import { SkillsPanel } from "@/components/parent/SkillsPanel";
 import { ReportLinks, WeeklyPanel } from "@/components/parent/WeeklyPanel";
 import { AUTH_LIMITS, ChildResponseSchema, ParentSettingsResponseSchema, AuthResultResponseSchema, type ChildOverview } from "@/lib/api/contracts";
 import { avatarFor, sendJson } from "@/lib/auth/client";
+import { recallNoteJa } from "@/lib/report/recallNote";
 import type { AvatarCharacter } from "@/lib/domain/avatars";
 import type { ApiResult } from "@/lib/api/client";
 
@@ -99,26 +100,36 @@ export function ChildCard({ child, index, birthYear: initialBirthYear, guard, on
         </div>
       </div>
 
+      {/* 改善ループ 31（オーナーの きめごと）: いちばん 大きい 数は へらない「おぼえた たんご」。思い出せる 割合は 小さい ことわりだけ */}
+      <div className="mt-3 rounded-xl border-2 border-[var(--gold)] bg-black/30 p-3 text-center" data-testid="words-learned">
+        <p className="text-sm font-black">おぼえた たんご</p>
+        <p className="font-title leading-tight text-[var(--volt)] tabular-nums"><span className="text-5xl">{child.wordsLearned}</span><span className="ml-1 text-xl">こ</span></p>
+        {child.wordsThisWeek > 0 && <p className="text-base font-black text-[var(--ok)] tabular-nums">+{child.wordsThisWeek} こ（今週）</p>}
+        <p className="mt-1 text-xs text-[var(--ink-2)]">
+          {child.wordsLearned > 0 ? "クイズやテストで、1回は正解できた単語の数です。" : "レッスンのクイズで正解した単語が、ここに増えていきます。"}
+          {child.wordsLearned > 0 && <span className="mt-0.5 block">{recallNoteJa(child.masteryOverall)}</span>}
+        </p>
+      </div>
+
       {/* run7: いまの ステージ・レベル と 学校の英語（保護者向けの めやす） */}
       <div className="mt-3 rounded-xl border border-[var(--gold)]/50 bg-black/25 p-2 text-sm">
         <p className="font-black">
           ステージ{child.stage}{child.stageNameJa ? `「${child.stageNameJa}」` : ""}
           {child.level && <span className="ml-1 rounded bg-[var(--sky)]/20 px-1.5 py-0.5 text-xs text-[var(--sky)]">{child.level}</span>}
         </p>
-        <p className="mt-0.5 text-xs text-[var(--ink-2)]">{child.schoolLineJa}・覚えたことば {child.wordsLearned}語</p>
+        <p className="mt-0.5 text-xs text-[var(--ink-2)]">{child.schoolLineJa}</p>
       </div>
 
       {/* FINAL 7: この1週間（7日の しるし・ならった こと・学校の 単元） */}
-      {child.week && <WeeklyPanel week={child.week} />}
+      {child.week && <WeeklyPanel week={child.week} newWords={child.wordsThisWeek} />}
 
       <div className="mt-3">
         <Gauge label="レッスンの進みぐあい" value={child.lessonsDone} max={child.totalLessons} color="linear-gradient(90deg,#5fe39a,#e8b63a)" right={`${child.lessonsDone} / ${child.totalLessons}（${pct}%）`} />
       </div>
 
-      <dl className="mt-3 grid grid-cols-3 gap-2 text-center">
+      <dl className="mt-3 grid grid-cols-2 gap-2 text-center">
         {[
           { k: "連続学習", v: `${child.streakDays}日`, s: `最長 ${child.longestStreak}日` },
-          { k: "総合習得率", v: `${child.masteryOverall}%`, s: "いま思い出せる度合い" },
           { k: "今日のレッスン", v: `${child.lessonsToday}回`, s: savedLimit ? `上限 ${savedLimit}回` : "上限なし" },
         ].map((x) => (
           <div key={x.k} className="rounded-xl border border-[var(--gold)]/50 bg-black/25 px-1 py-1.5">
@@ -132,7 +143,7 @@ export function ChildCard({ child, index, birthYear: initialBirthYear, guard, on
       {child.weakestSkills.length > 0 && (
         <p className="mt-3 text-xs text-[var(--ink-2)]">
           <span className="font-black text-[var(--on-dark)]">伸ばしたい力：</span>
-          {child.weakestSkills.map((w) => `${w.labelJa}（${w.score}%）`).join("、")}
+          {child.weakestSkills.map((w) => w.labelJa).join("、")}
         </p>
       )}
 

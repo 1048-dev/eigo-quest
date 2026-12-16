@@ -6,7 +6,7 @@
 import { randomInt } from "node:crypto";
 import type { Prisma } from "@prisma/client";
 import { prisma } from "@/lib/db";
-import { countWordsLearned, TOTAL_LESSONS } from "@/lib/curriculum";
+import { TOTAL_LESSONS } from "@/lib/curriculum";
 import { levelOfLesson, monthPackOfLesson, schoolGradeCompleted, stageDef, stageOfLesson } from "@/lib/curriculum/stages";
 import { monthLabelJa, monthOf, nextLessonNo, previousMonth } from "@/lib/report/monthlyReport";
 import { buildWeeklyDigest, shiftDay, WEEK_DAYS } from "@/lib/report/weeklyDigest";
@@ -18,7 +18,8 @@ import { SKILLS } from "@/lib/domain/types";
 import { defaultAvatarForNewChild, isAvatarCharacter, type AvatarCharacter } from "@/lib/domain/avatars";
 import { AUTH_LIMITS, type Child, type ChildOverview, type ParentSettings } from "@/lib/api/contracts";
 import { dummyHash, hashSecret, verifySecret } from "@/lib/auth/password";
-import { computeUserMastery } from "@/lib/services/progressService";
+import { learnedBetween } from "@/lib/report/learnedWords";
+import { computeUserMastery, loadLearnedWords } from "@/lib/services/progressService";
 import { dailyLimitFor, parseParentSettings, withDailyLimit } from "@/lib/services/dailyLimit";
 import { deleteDeliveriesForChildren } from "@/lib/services/monthlyDeliveryService";
 import { getChildYearly } from "@/lib/services/yearlyService";
@@ -270,8 +271,9 @@ export async function getParentOverview(parentId: string, now = new Date()): Pro
   const settings = parseParentSettings(parent?.settings);
   const today = localDate(now);
   return Promise.all(children.map(async (c) => {
-    const [{ result, completedLessons }, yearly, attempts] = await Promise.all([
+    const [{ result, completedLessons }, words, yearly, attempts] = await Promise.all([
       computeUserMastery(c.id, now),
+      loadLearnedWords(c.id),
       // 力だめしは おまけの 表示。読めなくても ようすの 一覧は 出す
       getChildYearly(c.id, now).catch((e) => { logServerError("parent-overview:yearly", e); return null; }),
       // FINAL 7: この1週間と 前の 1週間の テスト（ふくしゅう・アリーナ・お宝 ふくむ）
@@ -302,6 +304,8 @@ export async function getParentOverview(parentId: string, now = new Date()): Pro
       weakestSkills,
       dailyLessonLimit: dailyLimitFor(settings, c.id),
       ...curriculumStatus(completedLessons),
+      wordsLearned: words.size,
+      wordsThisWeek: learnedBetween(words, shiftDay(today, -(WEEK_DAYS - 1)), today),
       yearly,
       week: buildWeeklyDigest({ completedLessons, attempts, today }),
       reports: reportLinks(completedLessons, now, c.createdAt),
@@ -334,7 +338,7 @@ export function reportLinks(completedLessons: ReadonlyMap<number, string>, now =
 }
 
 /**
- * run7: 保護者向けの「いま どこ？」（ステージ・レベル・学校の英語・覚えた ことば）。
+ * run7: 保護者向けの「いま どこ？」（ステージ・レベル・学校の英語）。
  * 進み方は 1 から順番なので「つぎの レッスン − 1」を クリアした数として 学校の英語の めやすに使う。
  */
 export function curriculumStatus(completedLessons: ReadonlyMap<number, string>) {
@@ -349,7 +353,6 @@ export function curriculumStatus(completedLessons: ReadonlyMap<number, string>) 
     level: levelOfLesson(here),
     schoolCompletedJa: school.completedJa,
     schoolLineJa: school.lineJa,
-    wordsLearned: countWordsLearned(completedLessons.keys()),
   };
 }
 

@@ -811,20 +811,22 @@ export const ChildOverviewSchema = z.object({
   streakDays: num(0),
   longestStreak: num(0),
   coins: num(0),
-  /** 総合習得率 0〜100 */
+  /** いま思い出せる割合 0〜100（さがる ことが ある。画面では 小さい ことわりだけ） */
   masteryOverall: num(0),
   lastStudyDate: z.string().nullable().catch(null),
   /** 習得率の低い能力（低い順・最大3つ。まだ学習していなければ空） */
   weakestSkills: safeArray(z.object({ skill: SKILL, labelJa: str(""), score: num(0) })),
   dailyLessonLimit: z.number().int().nullable().catch(null),
-  // run7（6年カリキュラム）: いまの ステージ・レベル、学校の英語「○○ まで修了」、覚えた ことばの数
+  // run7（6年カリキュラム）: いまの ステージ・レベル、学校の英語「○○ まで修了」
   stage: num(1),
   stageNameJa: str(""),
   level: str(""),
   /** 修了した 学校の英語（「小6」「中2」など。まだなら null） */
   schoolCompletedJa: z.string().nullable().catch(null),
   schoolLineJa: str(""),
+  /** 改善ループ 31: おぼえた たんご（1回は 正解した 単語。へらない）と、この 7日で ふえた 数 */
   wordsLearned: num(0),
+  wordsThisWeek: num(0),
   /** run7 P-yearly: 力だめしの さいしんの 結果と 前回からの のび（まだ 受けていなければ null） */
   yearly: nullable(z.object({
     latest: YearlySummarySchema,
@@ -847,7 +849,8 @@ export type ChildOverview = z.output<typeof ChildOverviewSchema>;
 /** 改善ループ 6: ?skills=<子ども> の ときだけ（6つの力・推移・わすれかけの ことば） */
 export const ChildSkillsSchema = z.object({
   scores: ScoresSchema.catch({ SCHOOL_TEST: 0, PHONICS: 0, LISTENING: 0, SPEAKING: 0, VOCABULARY: 0, WRITING: 0 }),
-  history: safeArray(z.object({ date: z.string(), overall: num(0) })),
+  /** 改善ループ 31: おぼえた たんごの 日ごとの 合計（へらない） */
+  wordHistory: safeArray(z.object({ date: z.string(), total: num(0) })),
   weakest: safeArray(z.string()),
 });
 export type ChildSkills = z.output<typeof ChildSkillsSchema>;

@@ -7,7 +7,8 @@
  */
 import { readFile } from "node:fs/promises";
 import path from "node:path";
-import type { MonthlyReport } from "./monthlyReport";
+import { wordsHeadlineJa, type MonthlyReport } from "./monthlyReport";
+import { recallNoteJa } from "./recallNote";
 
 export type ReportEngine = "pdf-lib" | "basic";
 export type ReportRenderer = (report: MonthlyReport) => Promise<{ bytes: Uint8Array; engine: ReportEngine }>;
@@ -26,7 +27,7 @@ const MARGIN = 42;
 type RGB = [number, number, number];
 const BLUE: RGB = [0.165, 0.47, 0.84];
 const COIN: RGB = [0.93, 0.63, 0];
-const RED: RGB = [0.89, 0.29, 0.28];
+const GREEN: RGB = [0.13, 0.55, 0.3];
 const GREY: RGB = [0.35, 0.39, 0.47];
 const INK: RGB = [0.1, 0.12, 0.16];
 const CARD: RGB = [0.93, 0.96, 0.99];
@@ -82,6 +83,17 @@ function layoutReport(c: Canvas, r: MonthlyReport): void {
   c.text(MARGIN + 14, y - 37, clean(`${r.childName} さん ／ 作成日 ${r.generatedOn} ／ おうちの方へ`), 9, [1, 1, 1]);
   y -= 72;
 
+  // 改善ループ 31: いちばん 大きい 数は「おぼえた たんご」（へらない）
+  const words = wordsHeadlineJa(r);
+  c.rect(MARGIN, y - 44, A4_W - 2 * MARGIN, 54, CARD);
+  c.rect(MARGIN, y - 44, 5, 54, COIN);
+  c.text(MARGIN + 18, y - 10, words.label, 11, INK);
+  c.text(MARGIN + 18, y - 24, "クイズやテストで", 7.5, GREY);
+  c.text(MARGIN + 18, y - 34, "1回は正解できた単語の数", 7.5, GREY);
+  c.text(MARGIN + 140, y - 31, words.value, 30, BLUE);
+  if (words.plus) c.text(MARGIN + 140 + c.width(words.value, 30) + 16, y - 29, words.plus, 16, GREEN);
+  y -= 64;
+
   // 数字のカード
   const stats: [string, string][] = [
     ["今月のレッスン", `${r.lessonsThisMonth} 回`],
@@ -99,26 +111,26 @@ function layoutReport(c: Canvas, r: MonthlyReport): void {
   });
   y -= 70;
   para(`これまでに ${r.lessonsDone} / ${r.totalLessons} レッスン ・ 合格したテスト（今月） ${r.testsPassedThisMonth} ・ いまのワールド ${r.world}「${r.worldNameJa}」`, 9.5);
-  // run7: いまの ステージ・レベル、学校の英語、覚えた ことば
-  para(`ステージ${r.stage}「${r.stageNameJa}」（${r.level}） ・ ${r.schoolLineJa} ・ 覚えた ことば ${r.wordsLearned}語`, 9.5);
+  // run7: いまの ステージ・レベル、学校の英語
+  para(`ステージ${r.stage}「${r.stageNameJa}」（${r.level}） ・ ${r.schoolLineJa}`, 9.5);
 
-  heading(`6つの力の 習得率（送信時点・総合 ${Math.round(r.overall)}%）`);
+  heading("6つの力（習ったことを いま思い出せる割合）");
   const barX = MARGIN + 120;
   const barW = A4_W - MARGIN - barX - 40;
   for (const m of r.mastery.slice(0, 6)) {
     const score = Math.max(0, Math.min(100, Number(m.score) || 0));
     c.text(MARGIN + 10, y, clean(m.labelJa), 9.5, INK);
     c.rect(barX, y - 2, barW, 10, TRACK);
-    if (score > 0) c.rect(barX, y - 2, Math.max(4, (barW * score) / 100), 10, score >= 60 ? BLUE : score >= 30 ? COIN : RED);
+    if (score > 0) c.rect(barX, y - 2, Math.max(4, (barW * score) / 100), 10, score >= 60 ? BLUE : COIN);
     c.text(barX + barW + 8, y, String(Math.round(score)), 9.5, INK);
     y -= 19;
   }
 
-  para("習得率は、これまでに習ったことを「いま思い出せる度合い」です。新しいレッスンが増えたり、復習の間があいたりすると下がります。", 8.5, 10, GREY);
+  para(`全体では ${recallNoteJa(r.overall)}。復習すると、また上がります。`, 8.5, 10, GREY);
 
   heading("にがて（伸びしろ）");
   if (r.weakSkills.length === 0 && r.weakItems.length === 0) para("まだ学習の記録が少ないため、にがての判定はこれからです。", 9.5, 10, GREY);
-  if (r.weakSkills.length) para(`力: ${r.weakSkills.map((x) => `${x.labelJa}（${Math.round(x.score)}）`).join("、")}`, 9.5, 10);
+  if (r.weakSkills.length) para(`力: ${r.weakSkills.map((x) => x.labelJa).join("、")}`, 9.5, 10);
   if (r.weakItems.length) para(`忘れかけの ことば: ${r.weakItems.map((x) => (x.ja ? `${x.text}（${x.ja}）` : x.text)).join("　")}`, 9.5, 10);
 
   heading(r.nextLessonNo ? `来月の 予定（Lesson ${r.nextLessonNo} から）` : "来月の 予定（すべてのレッスンを終えました）");

@@ -55,17 +55,17 @@ export function MasteryRadar({ axes }: { axes: Axis[] }) {
   );
 }
 
-/** 推移（総合習得率）。単一系列の折れ線 + ホバーでその日の値 */
-export function TrendLine({ points }: { points: { date: string; value: number }[] }) {
+/** 推移（総合習得率）。単一系列の折れ線 + ホバーでその日の値。改善ループ 31: 上限・単位・名前を かえられる（おうちの方の「おぼえた たんご」） */
+export function TrendLine({ points, max = 100, unit = "%", label }: { points: { date: string; value: number }[]; max?: number; unit?: string; label?: string }) {
   const [hover, setHover] = useState<number | null>(null);
   const k = useK();
   if (points.length < 2) return <p className="text-sm text-[var(--ink-2)]">{k("2日以上学習すると推移グラフが表示されます", "2にち いじょう べんきょう すると グラフが でるよ")}</p>;
   const W = 320, H = 120, pad = 24;
   const x = (i: number) => pad + (i * (W - pad * 2)) / (points.length - 1);
-  const y = (v: number) => H - pad - (v / 100) * (H - pad * 2);
+  const y = (v: number) => H - pad - (v / max) * (H - pad * 2);
   const d = points.map((p, i) => `${i ? "L" : "M"}${x(i)},${y(p.value)}`).join(" ");
   return (
-    <svg viewBox={`0 0 ${W} ${H}`} className="w-full" role="img" aria-label={k("総合習得率の推移", "ぜんぶの ちからの うつりかわり")}
+    <svg viewBox={`0 0 ${W} ${H}`} className="w-full" role="img" aria-label={label ?? k("総合習得率の推移", "ぜんぶの ちからの うつりかわり")}
       onMouseLeave={() => setHover(null)}
       onMouseMove={(e) => {
         const r = (e.currentTarget as SVGSVGElement).getBoundingClientRect();
@@ -78,7 +78,7 @@ export function TrendLine({ points }: { points: { date: string; value: number }[
         <g>
           <line x1={x(hover)} x2={x(hover)} y1={pad / 2} y2={y(0)} stroke="var(--ink-2)" strokeOpacity={0.4} />
           <circle cx={x(hover)} cy={y(points[hover].value)} r={4.5} fill="var(--accent)" stroke="var(--surface)" strokeWidth={2} />
-          <text x={Math.min(x(hover) + 6, W - 90)} y={14} fontSize={11} fill="var(--ink)">{points[hover].date.slice(5)}  {points[hover].value}%</text>
+          <text x={Math.min(x(hover) + 6, W - 90)} y={14} fontSize={11} fill="var(--ink)">{points[hover].date.slice(5)}  {points[hover].value}{unit}</text>
         </g>
       )}
     </svg>

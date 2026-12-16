@@ -105,7 +105,7 @@ describe("忘れかけの ことば（レポート・6つの力）", () => {
     const p = items.find((i) => i.kind === "PHONICS")!, w = items.find((i) => i.kind === "WORD")!;
     const rep = buildMonthlyReport({
       child: { id: "c", nickname: "ハナ", streakDays: 1, longestStreak: 1, lastStudyDate: "2027-01-23" }, month: "2027-01",
-      completedLessons: new Map([[1, "2027-01-03"]]), attempts: [], mastery: { ...run([]), weakestItemIds: [p.id, w.id] }, now,
+      completedLessons: new Map([[1, "2027-01-03"]]), attempts: [], mastery: { ...run([]), weakestItemIds: [p.id, w.id] }, words: new Map(), now,
     });
     expect(rep.weakItems.map((x) => x.ja)).toEqual(["", w.ja]);
   });

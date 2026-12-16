@@ -23,7 +23,7 @@ import { renderReportPdf, type ReportRenderer } from "@/lib/report/pdf";
 import { staticWorkbook, workbookFor, workbookPackFromPath, workbookUrl, type WorksheetProvider } from "@/lib/report/workbooks";
 import { isValidKey } from "@/lib/storage/types";
 import { buildMonthlyFlexMessage, canPush, downloadUrl, lineMessagingConfig, pushMessage, type LineMessagingConfig } from "@/lib/line/messaging";
-import { computeUserMastery } from "@/lib/services/progressService";
+import { computeUserMastery, loadLearnedWords } from "@/lib/services/progressService";
 
 export const DELIVERY_TTL_MS = 30 * 86_400_000;
 /** 「今すぐ送る」: 前回から10分はあける・24時間に3回まで */
@@ -69,11 +69,12 @@ export async function buildReportForChild(childId: string, month: string, now = 
     select: { id: true, nickname: true, streakDays: true, longestStreak: true, lastStudyDate: true },
   });
   if (!child) return null;
-  const [{ result, completedLessons }, attempts] = await Promise.all([
+  const [{ result, completedLessons }, words, attempts] = await Promise.all([
     computeUserMastery(childId, now),
+    loadLearnedWords(childId),
     prisma.testAttempt.findMany({ where: { userId: childId, takenOn: monthDayRange(month) }, select: { assessmentId: true, passed: true, takenOn: true, source: true } }),
   ]);
-  return buildMonthlyReport({ child, month, completedLessons, attempts, mastery: result, now });
+  return buildMonthlyReport({ child, month, completedLessons, attempts, mastery: result, words, now });
 }
 
 interface PreparedPackage {
@@ -116,7 +117,7 @@ async function preparePackage(
     lessonsThisMonth: report.lessonsThisMonth, studyDaysThisMonth: report.studyDaysThisMonth, testsPassedThisMonth: report.testsPassedThisMonth,
     streakDays: report.streakDays, longestStreak: report.longestStreak, overall: report.overall,
     lessonsDone: report.lessonsDone, totalLessons: report.totalLessons, world: report.world, worldNameJa: report.worldNameJa,
-    stage: report.stage, stageNameJa: report.stageNameJa, level: report.level, schoolLineJa: report.schoolLineJa, wordsLearned: report.wordsLearned,
+    stage: report.stage, stageNameJa: report.stageNameJa, level: report.level, schoolLineJa: report.schoolLineJa, wordsLearned: report.wordsLearned, wordsThisMonth: report.wordsThisMonth,
     pack: report.pack, packStart: report.packStart, packEnd: report.packEnd,
   };
   const token = newToken();

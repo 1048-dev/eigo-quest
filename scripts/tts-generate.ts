@@ -19,6 +19,9 @@
  *   --repair             改善ループ 24: こわれた mp3（0 バイト など）と --redo の 文 だけ つくりなおす（あたらしい 文は つくらない）。
  *                        こんかいは クレジットの のこりが --floor（既定 190,000 ＝ PLAN「about 190,000 remain」）に なるまで つかえる
  *   --redo <ハッシュ,…>  中身が へんな mp3（scripts/loop24-voice-audit.ts で 見つけた もの）を つくりなおす（--repair と いっしょに）
+ *   --topup-total N      改善ループ 31: 記録（--quota-used）の あとに オーナーが 買いたした クレジットの 合計（足し算では なく 合計なので 2回 うごかしても 2回 たさない）。manifest に のこす
+ *   --reserve N          改善ループ 31: のこりが N クレジットに なるまで つかう（20,000 より 小さく できない）。つけない ときは いままでどおり プランの 1わりを のこす。
+ *                        クレジットは character-cost ヘッダーの ほんとうの 値で かぞえて とめる
  *   --max-chars N        この 文字数で やめる（ratio より 小さい とき）
  *   --from N --to N      レッスンの はんい（既定 ぜんぶ。じゅんばんは レッスン 1 から）
  *   --concurrency 3      同時に つくる 数（既定 3）
@@ -29,7 +32,7 @@
  * ひみつ（API キー・トークン）は 表示しない・ファイルに 書かない。
  * 音声は .data/tts/<ハッシュ>.mp3 にも のこす（アップロードに 失敗しても お金を 2 回 はらわない）。
  */
-import { existsSync, mkdirSync, readFileSync, statSync } from "node:fs";
+import { existsSync, linkSync, mkdirSync, readFileSync, renameSync, rmSync, statSync } from "node:fs";
 import { readFile, rename, rm, stat, writeFile } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
@@ -92,6 +95,15 @@ function publicDirStorage(root: string) {
       const f = file(key);
       mkdirSync(path.dirname(f), { recursive: true });
       await writeWhole(f, data);
+    },
+    /** 改善ループ 31: .data/tts の mp3 への ハードリンク（ディスクを 2 ばい つかわない） */
+    link(src: string, key: string): void {
+      const f = file(key);
+      mkdirSync(path.dirname(f), { recursive: true });
+      const tmp = `${f}.${process.pid}.lnk`;
+      rmSync(tmp, { force: true });
+      linkSync(src, tmp);
+      renameSync(tmp, f);
     },
   };
 }
@@ -225,6 +237,8 @@ interface Manifest {
   lastRemaining?: { month: string; at: string; remaining: number };
   /** 改善ループ 18: ElevenLabs の 画面で 見た 記録（--quota-used / --quota-limit）。charsAt は その とき の chars */
   quotaSnapshot?: { at: string; used: number; limit: number; charsAt: number };
+  /** 改善ループ 31: quotaSnapshot の あとに 買いたした クレジットの 合計（--topup-total） */
+  topupTotal?: number;
   /**
    * 改善ループ 18: 記録の あと つかった クレジット（character-cost ヘッダーが ある 文は その 値・ない 文は 文字数＝多めに 見る）。
    * ある ときは charsAt より こちらを つかう。
@@ -260,6 +274,7 @@ async function main(): Promise<number> {
   const { LESSONS } = await import("@/lib/curriculum");
   const { allTtsJobs, LATER_KINDS, ttsChars } = await import("@/lib/speech/ttsPlan");
   const { extraTtsLines } = await import("@/lib/speech/ttsExtra");
+  const { sameSoundTexts, ttsHash } = await import("@/lib/speech/ttsKey");
   const from = num("from", 1);
   const to = num("to", Number.MAX_SAFE_INTEGER);
   const lessons = LESSONS.filter((l) => l.lessonNo >= from && l.lessonNo <= to);
@@ -288,7 +303,7 @@ async function main(): Promise<number> {
   // run15 E: 既定は デプロイに 入れる public/tts/（Vercel Blob の 無料プランは 1 か月 2,000 回の 操作で ストアが とめられる。
   // 2,027 この アップロードで こえて しまった）。つくった あと `npx --yes vercel@latest deploy --prod --yes` で 本番に 出る。
   // --blob を つけた ときだけ 本番の Vercel Blob（有料プランに した とき など）。
-  let storage: { description: string; get(key: string): Promise<Uint8Array | null>; put(key: string, data: Uint8Array, contentType?: string): Promise<void> };
+  let storage: { description: string; get(key: string): Promise<Uint8Array | null>; put(key: string, data: Uint8Array, contentType?: string): Promise<void>; link?(src: string, key: string): void };
   if (has("blob")) {
     process.env.STORAGE_DRIVER ||= "vercel-blob";
     const { getStorage, storageConfig } = await import("@/lib/storage");
@@ -312,7 +327,11 @@ async function main(): Promise<number> {
   if (!(ratio > 0 && ratio <= 1)) { console.error("--ratio は 0〜1"); return 2; }
   const maxChars = num("max-chars", Number.MAX_SAFE_INTEGER);
   const repair = has("repair");
-  const floor = Math.max(190_000, num("floor", 190_000));
+  const reserve = has("reserve") ? Math.max(20_000, num("reserve", 20_000)) : null;
+  const floor = reserve ?? Math.max(190_000, num("floor", 190_000));
+  /** --reserve の とき: こんかい つかって よい クレジット（ほんとうの 値で かぞえて とめる） */
+  let creditBudget = Infinity;
+  let perCharCost = 1;
   const q = await quota();
   let budget = NaN;
   const limitArg = arg("quota-limit");
@@ -333,24 +352,34 @@ async function main(): Promise<number> {
     if (!(used >= 0) || !(limit > 0)) { console.error("--quota-used は --quota-limit と いっしょに（どちらも 数）"); return 2; }
     manifest.quotaSnapshot = { at: new Date().toISOString(), used, limit, charsAt: manifest.chars };
     manifest.snapshotSpend = 0;
+    delete manifest.topupTotal; // 画面の 数に もう 入って いる
     console.log(`   ElevenLabs の 画面の 記録を のこします: ${used.toLocaleString()} / ${limit.toLocaleString()}`);
   }
+  if (arg("topup-total") !== undefined) {
+    manifest.topupTotal = num("topup-total", 0);
+    console.log(`   買いたした クレジットを のこします: ${manifest.topupTotal.toLocaleString()}`);
+  }
+  if (reserve !== null && !q && !manifest.quotaSnapshot) { console.error("--reserve は --quota-used / --quota-limit の 記録が ある とき だけ"); return 2; }
   const snap = manifest.quotaSnapshot;
   const snapAgeDays = snap ? (Date.now() - Date.parse(snap.at)) / 86_400_000 : Infinity;
   if (q) {
     const remaining = Math.max(0, q.limit - q.used);
-    budget = budgetOf(q.limit, remaining);
+    if (reserve !== null) creditBudget = Math.max(0, remaining - reserve);
+    budget = reserve !== null ? Math.min(maxChars, Number.MAX_SAFE_INTEGER) : budgetOf(q.limit, remaining);
     console.log(`   クォータ（${q.tier}）: ${q.used.toLocaleString()} / ${q.limit.toLocaleString()} 文字 つかった・のこり ${remaining.toLocaleString()}・こんかい つかう 上限 ${budget.toLocaleString()}${q.resetAt ? `・リセット ${q.resetAt}` : ""}`);
   } else if (snap && snapAgeDays < 31) {
     const since = manifest.snapshotSpend ?? Math.max(0, manifest.chars - snap.charsAt);
-    const remaining = Math.max(0, snap.limit - snap.used - since);
-    const credits = repair ? Math.max(0, remaining - floor) : budgetOf(snap.limit, remaining);
+    const topup = manifest.topupTotal ?? 0;
+    const remaining = Math.max(0, snap.limit - snap.used - since + topup);
+    const credits = repair || reserve !== null ? Math.max(0, remaining - floor) : budgetOf(snap.limit, remaining);
+    if (reserve !== null) creditBudget = credits;
     // 1 文字 あたりの クレジット（ヘッダーで 1,000 文字 いじょう はかれた とき だけ。1 より 大きく しない）
     const cr = manifest.costRatio;
     const perChar = cr && cr.chars >= 1000 ? Math.min(1, Math.max(0.05, cr.cost / cr.chars)) : 1;
+    perCharCost = perChar;
     budget = Math.min(maxChars, Math.floor(credits / perChar));
     if (perChar < 1) console.log(`   1 文字 あたり ${perChar.toFixed(3)} クレジット（character-cost ヘッダー・${cr!.chars.toLocaleString()} 文字で はかった）→ クレジット ${credits.toLocaleString()} ＝ 約 ${budget.toLocaleString()} 文字`);
-    console.log(`   クォータ（ElevenLabs の 画面の 記録 ${snap.at.slice(0, 16)}: ${snap.used.toLocaleString()} / ${snap.limit.toLocaleString()}・その あと この スクリプトで ${since.toLocaleString()}）: のこり ${remaining.toLocaleString()}・こんかい つかう 上限 ${budget.toLocaleString()}（${repair ? `--repair: ${floor.toLocaleString()} クレジットは のこす` : `${snap.limit.toLocaleString()} の 1わりは のこす`}）`);
+    console.log(`   クォータ（ElevenLabs の 画面の 記録 ${snap.at.slice(0, 16)}: ${snap.used.toLocaleString()} / ${snap.limit.toLocaleString()}・その あと この スクリプトで ${since.toLocaleString()}${topup ? `・買いたし ${topup.toLocaleString()}` : ""}）: のこり ${remaining.toLocaleString()}・こんかい つかう 上限 ${budget.toLocaleString()}（${repair || reserve !== null ? `${floor.toLocaleString()} クレジットは のこす` : `${snap.limit.toLocaleString()} の 1わりは のこす`}）`);
   } else if (limitArg) {
     planBudget(Number(limitArg), "--quota-limit");
   } else if (manifest.plan && has("dry-run")) {
@@ -380,7 +409,22 @@ async function main(): Promise<number> {
     }
     if (copied || missing) console.log(`   public/tts へ 手元から うつした ${copied}・手元にも ない ${missing}（つくりなおし）`);
   }
-  const pending = jobs.filter((j) => !done.has(j.hash) && (!repair || redo.has(j.hash)));
+  // 改善ループ 31（オーナーの 12/16 の きめごと）: 1. レッスンの 声 → 2. かいわ（L1 から）→ 3. としょかん・ほか。それぞれ レッスンの じゅん
+  const rank = (j: (typeof jobs)[number]) => (!LATER_KINDS.has(j.kind) ? 0 : j.kind === "conversation" ? 1 : 2);
+  // おなじ よみかたの 声が もう ある（これから つくる）文は つくらない（画面は ttsUrlNow で それを つかう）
+  const will = new Set(done);
+  const covered: string[] = [];
+  const pending = jobs
+    .filter((j) => !done.has(j.hash) && (!repair || redo.has(j.hash)))
+    .map((j, i) => ({ j, i }))
+    .sort((a, b) => rank(a.j) - rank(b.j) || a.i - b.i)
+    .map((x) => x.j)
+    .filter((j) => {
+      if (!repair && LATER_KINDS.has(j.kind) && sameSoundTexts(j.text).some((t) => will.has(ttsHash(t)))) { covered.push(j.hash); return false; }
+      will.add(j.hash);
+      return true;
+    });
+  if (covered.length) console.log(`   おなじ よみかたの 声を つかう（つくらない）: ${covered.length} 文`);
   if (repair) for (const j of pending) console.log(`   なおす: L${j.lessonNo} ${j.hash}「${j.text.slice(0, 60)}」`);
   const pendingChars = pending.reduce((a, j) => a + ttsChars(j.text), 0);
   console.log(`   置き場所: ${storage.description}・もう ある ${jobs.length - pending.length}・のこり ${pending.length} 文（${pendingChars.toLocaleString()} 文字）`);
@@ -390,7 +434,7 @@ async function main(): Promise<number> {
   // 改善ループ 22: noConv = かいわ（2027-01 に つくる）を のぞいた そろいかた（ループ 21 までの 数と おなじ もの）
   const coverage = (set: Set<string>, noConv = false) => {
     const byLesson = new Map<number, boolean>();
-    for (const j of jobs) if (!noConv || !LATER_KINDS.has(j.kind)) byLesson.set(j.lessonNo, (byLesson.get(j.lessonNo) ?? true) && set.has(j.hash));
+    for (const j of jobs) if (!noConv || !LATER_KINDS.has(j.kind)) byLesson.set(j.lessonNo, (byLesson.get(j.lessonNo) ?? true) && (set.has(j.hash) || sameSoundTexts(j.text).some((t) => set.has(ttsHash(t)))));
     let full = 0, upto = 0, contiguous = true;
     for (const l of lessons) {
       const ok = byLesson.get(l.lessonNo) ?? true;
@@ -424,6 +468,8 @@ async function main(): Promise<number> {
     await writeFile(path.join(cacheDir, "manifest.json"), body);
   };
 
+  /** はらった クレジット ＋ いま つくって いる 文の 見つもり（--reserve を こえない ように） */
+  let paid = 0, flying = 0;
   let spent = 0, made = 0, reused = 0, failed = 0, idx = 0, stopReason = "";
   let sinceSave = 0;
   const concurrency = Math.min(8, Math.floor(num("concurrency", 3)));
@@ -438,11 +484,15 @@ async function main(): Promise<number> {
     const file = path.join(cacheDir, `${j.hash}.mp3`);
     const c = okMp3(file) && !redo.has(j.hash) ? 0 : ttsChars(j.text);
     // プランが まだ わからない ときは さいしょの 1 文だけ（ヘッダーで 見つもる）
-    if (Number.isFinite(budget) ? spent + c > budget : spent > 0) {
+    const est = Math.ceil(c * Math.max(perCharCost, 0.5) * 1.2) + 1;
+    if (c && paid + flying + est > creditBudget) { stopReason = `のこす クレジットの 上限（こんかい ${Math.round(paid).toLocaleString()} つかった・${floor.toLocaleString()} のこす）`; return null; }
+    // --reserve の ときは クレジットだけで とめる（文字の 見つもりでは とめない。--max-chars は きく）
+    if (Number.isFinite(creditBudget) ? spent + c > maxChars : Number.isFinite(budget) ? spent + c > budget : spent > 0) {
       if (Number.isFinite(budget)) stopReason = `上限（${budget.toLocaleString()} 文字）`;
       return null;
     }
     spent += c; idx++;
+    if (c) flying += est;
     return j;
   };
 
@@ -454,10 +504,13 @@ async function main(): Promise<number> {
         let bytes: Uint8Array;
         if (okMp3(file) && !redo.has(j.hash)) { bytes = new Uint8Array(await readFile(file)); reused++; }
         else {
-          const out = await synthesize(j.text, TTS_VOICE);
+          const n = ttsChars(j.text);
+          const est = Math.ceil(n * Math.max(perCharCost, 0.5) * 1.2) + 1;
+          let out: Awaited<ReturnType<typeof synthesize>>;
+          try { out = await synthesize(j.text, TTS_VOICE); } finally { flying -= est; }
           bytes = out.bytes;
           // お金は もう はらった ので、書く 前に かぞえる（ディスクが いっぱいでも 記録に のこす）
-          const n = ttsChars(j.text);
+          paid += Number.isFinite(out.cost) ? out.cost : n;
           if (manifest.quotaSnapshot) manifest.snapshotSpend = (manifest.snapshotSpend ?? Math.max(0, manifest.chars - manifest.quotaSnapshot.charsAt)) + (Number.isFinite(out.cost) ? out.cost : n);
           if (Number.isFinite(out.cost)) { const cr = (manifest.costRatio ??= { chars: 0, cost: 0 }); cr.chars += n; cr.cost += out.cost; }
           await writeWhole(file, bytes);
@@ -465,7 +518,8 @@ async function main(): Promise<number> {
           manifest.chars += ttsChars(j.text);
           usage[month] = (usage[month] ?? 0) + ttsChars(j.text);
         }
-        await storage.put(ttsAudioKey(j.hash), bytes, "audio/mpeg");
+        if (storage.link) storage.link(file, ttsAudioKey(j.hash));
+        else await storage.put(ttsAudioKey(j.hash), bytes, "audio/mpeg");
         done.add(j.hash);
         sinceSave++;
         if (n % 25 === 0 || n <= 3) {
@@ -511,6 +565,16 @@ async function main(): Promise<number> {
   console.log(`   つかった 文字（数えた もの）: ${spent.toLocaleString()}${costHeaderSum ? `・ElevenLabs の character-cost の 合計: ${costHeaderSum.toLocaleString()}` : ""}${after ? `・ElevenLabs の 記録: ${after.used.toLocaleString()} / ${after.limit.toLocaleString()}` : ""}`);
   const cn = coverage(done, true);
   console.log(`   音声が そろった レッスン: ${c.full} / ${lessons.length}（L1〜L${c.upto} まで つづけて）・かいわ・としょかん など いがい: ${cn.full}（L1〜L${cn.upto}）・manifest ${done.size} 文`);
+  if (manifest.quotaSnapshot) {
+    const left = manifest.quotaSnapshot.limit - manifest.quotaSnapshot.used - (manifest.snapshotSpend ?? 0) + (manifest.topupTotal ?? 0);
+    const missing = pending.filter((j) => !done.has(j.hash));
+    const mc = missing.reduce((a, j) => a + ttsChars(j.text), 0);
+    const cr = manifest.costRatio;
+    console.log(`   クレジットの のこり（記録の 計算）: ${Math.round(left).toLocaleString()}・まだ ない ${missing.length} 文 ${mc.toLocaleString()} 文字 ＝ 約 ${Math.ceil(mc * (cr && cr.chars ? cr.cost / cr.chars : 1)).toLocaleString()} クレジット`);
+    const by = new Map<string, number>();
+    for (const j of missing) by.set(j.kind, (by.get(j.kind) ?? 0) + 1);
+    if (missing.length) console.log(`   まだ ない もの: ${[...by].map(([k, v]) => `${k} ${v}`).join("・")}・さいしょは L${missing[0].lessonNo} ${missing[0].kind}`);
+  }
   if (stopReason) console.log(`   やめた わけ: ${stopReason}（もう一度 npm run tts:generate で つづきから）`);
   if (fatal) { console.error(`✖ ${(fatal as Error).message}`); return 1; }
   return failed ? 1 : 0;

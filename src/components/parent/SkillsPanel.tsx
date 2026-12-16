@@ -1,6 +1,6 @@
 "use client";
 /**
- * 改善ループ 6: 「おうちの方」ページの 中で お子さまの 6つの力を 見る（レーダー・数字・推移・わすれかけの ことば）。
+ * 改善ループ 6: 「おうちの方」ページの 中で お子さまの 6つの力を 見る（レーダー・数字・おぼえた たんごの 推移・わすれかけの ことば）。
  * まえは その子を「えらんで」子どもの /dashboard を ひらいて いたので、見ただけで 端末で あそぶ 子が かわり、
  * つぎに あそんだ きょうだいの 記録が まざる おそれが あった。
  */
@@ -32,13 +32,13 @@ export function SkillsPanel({ childId, guard }: { childId: string; guard: Guard 
   if (!skills) return <p className="mt-2 text-center text-xs text-[var(--ink-2)]" role="status">読み込み中…</p>;
   return (
     <div className="mt-2 rounded-xl border border-[var(--sky)]/40 bg-black/25 p-3" data-testid="skills-panel">
-      <p className="text-center text-xs text-[var(--ink-2)]">習ったことを、いま思い出せる度合いです。新しいレッスンが増えたり、復習の間があいたりすると下がります。</p>
+      <p className="text-center text-xs text-[var(--ink-2)]">習ったことを、いま思い出せる度合いです。新しいことばが増えると、一時的に下がります。復習すると、また上がります。</p>
       <MasteryRadar axes={SKILLS.map((s) => ({ key: s, label: LABEL[s], value: skills.scores[s] }))} />
       <dl className="grid grid-cols-3 gap-x-2 gap-y-1 text-center text-xs">
         {SKILLS.map((s) => <div key={s}><dt className="text-[var(--ink-2)]">{LABEL[s]}</dt><dd className="font-black tabular-nums">{skills.scores[s]}%</dd></div>)}
       </dl>
-      <h4 className="mt-3 text-sm font-black">総合習得率の推移</h4>
-      <TrendLine points={skills.history.map((h) => ({ date: h.date, value: h.overall }))} />
+      <h4 className="mt-3 text-sm font-black">おぼえた たんごの推移{skills.wordHistory.length > 0 && <span className="ml-1 text-xs text-[var(--ok)]">いま {skills.wordHistory.at(-1)!.total}こ</span>}</h4>
+      <TrendLine points={skills.wordHistory.map((h) => ({ date: h.date, value: h.total }))} max={Math.max(1, skills.wordHistory.at(-1)?.total ?? 1)} unit="こ" label="おぼえた たんごの推移" />
       {skills.weakest.length > 0 && (
         <p className="mt-2 text-xs"><span className="font-black">忘れかけている表現：</span><span lang="en">{skills.weakest.join(" / ")}</span></p>
       )}

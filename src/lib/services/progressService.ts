@@ -4,6 +4,7 @@
  */
 import type { Prisma } from "@prisma/client";
 import { prisma } from "@/lib/db";
+import { learnedWordsOf, type LearnedWords } from "@/lib/report/learnedWords";
 import { ALL_ITEMS, ASSESSMENTS, TOTAL_LESSONS, gateTestAfterLesson, getAssessment, getItem, itemsInRange, reviewQuestFor } from "@/lib/curriculum";
 import { buildTestQuestions, hashSeed, type Question } from "@/lib/curriculum/questions";
 import { COIN_RULES, CURRICULUM_RULES, MEMORY_RULES } from "@/lib/domain/config";
@@ -393,6 +394,20 @@ export async function computeUserMastery(userId: string, now = new Date()) {
     now,
   });
   return { result, completedLessons };
+}
+
+/** 改善ループ 31: おぼえた たんご（1回は 正解した 単語 → はじめての 日）。レポート・おうちの方の ページだけが つかう */
+export async function loadLearnedWords(userId: string): Promise<LearnedWords> {
+  const [first, self, memories] = await Promise.all([
+    prisma.itemResponse.groupBy({ by: ["itemId"], where: { userId, correct: true, questionType: { not: "speak_self" } }, _min: { createdAt: true } }),
+    prisma.itemResponse.groupBy({ by: ["itemId"], where: { userId, questionType: "speak_self" } }),
+    prisma.itemMemory.findMany({ where: { userId }, select: { itemId: true, reviewCount: true, lapses: true, lastReviewedAt: true } }),
+  ]);
+  return learnedWordsOf({
+    firstCorrect: first.flatMap((r) => (r._min.createdAt ? [{ itemId: r.itemId, at: r._min.createdAt }] : [])),
+    selfReported: new Set(self.map((r) => r.itemId)),
+    memories,
+  });
 }
 
 export async function getDashboard(userId: string, now = new Date()) {

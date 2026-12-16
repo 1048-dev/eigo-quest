@@ -8,7 +8,7 @@
  */
 import { describe, expect, it, vi } from "vitest";
 import {
-  ALL_ITEMS, ASSESSMENTS, CURRICULUM_WORLDS, LESSONS, TOTAL_LESSONS, buildAssessments, countWordsLearned, ensureLessonsLoaded,
+  ALL_ITEMS, ASSESSMENTS, CURRICULUM_WORLDS, LESSONS, TOTAL_LESSONS, buildAssessments, ensureLessonsLoaded,
   gateTestAfterLesson, getAssessment, getItem, getLesson, isWorldLoaded, itemsInRange, reviewQuestFor, worldsInRange,
 } from "@/lib/curriculum";
 import {
@@ -77,6 +77,7 @@ describe("1か月ワークブック（20 レッスンごと）", () => {
       child: { id: "c", nickname: "テスト", streakDays: 1, longestStreak: 3, lastStudyDate: "2026-11-10" },
       month: "2026-11", completedLessons: completed, attempts: [],
       mastery: { scores: { SCHOOL_TEST: 50, PHONICS: 50, LISTENING: 50, SPEAKING: 50, VOCABULARY: 50, WRITING: 50 }, overall: 50, coverage: 1, weakestItemIds: [] },
+      words: new Map([["cat", "2026-10-31"], ["dog", "2026-11-01"], ["sun", "2026-11-30"], ["map", "2026-12-01"]]),
       now: new Date("2026-12-01T00:00:00Z"),
     });
     expect(r.pack).toBe(2); // つぎは L31 → No.2（L21〜40）
@@ -84,19 +85,19 @@ describe("1か月ワークブック（20 レッスンごと）", () => {
     expect(r.stage).toBe(1);
     expect(r.level).toBe("Pre-A1");
     expect(r.schoolLineJa).toBe("学校の英語: 小1 の内容まで修了");
-    expect(r.wordsLearned).toBe(countWordsLearned(completed.keys()));
-    expect(r.wordsLearned).toBeGreaterThan(50);
+    expect(r.wordsLearned).toBe(4);
+    expect(r.wordsThisMonth).toBe(2); // 11月に はじめて 正解した dog・sun
   });
 });
 
 describe("おうちの方ページの「いま どこ？」", () => {
   it("ステージ・レベル・学校の英語・覚えた ことば", async () => {
     const { curriculumStatus } = await import("@/lib/services/parentService");
-    expect(curriculumStatus(new Map())).toMatchObject({ stage: 1, stageNameJa: "はじまりの旅", level: "Pre-A1", schoolCompletedJa: null, wordsLearned: 0 });
+    expect(curriculumStatus(new Map())).toMatchObject({ stage: 1, stageNameJa: "はじまりの旅", level: "Pre-A1", schoolCompletedJa: null });
     const done = new Map(Array.from({ length: 330 }, (_, i) => [i + 1, "2026-11-01"] as const));
     const s = curriculumStatus(done);
     expect(s).toMatchObject({ stage: 1, level: "A1", schoolCompletedJa: "小6", schoolLineJa: "学校の英語: 小6 の内容まで修了" });
-    expect(s.wordsLearned).toBe(countWordsLearned(done.keys()));
+
     // とちゅうが 抜けていたら、抜けた ところまでで 数える（進み方は 1 から順番）
     const gap = new Map([[1, "x"], [2, "x"], [40, "x"]] as const);
     expect(curriculumStatus(gap).schoolCompletedJa).toBeNull();

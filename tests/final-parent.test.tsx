@@ -158,8 +158,9 @@ describe("getParentOverview に week と reports", () => {
 describe("画面", () => {
   it("この1週間: 7日・ならった 単元・テストの 点・これから", () => {
     const week = buildWeeklyDigest({ today: "2026-12-06", completedLessons: map([[1, "2026-12-06"]]), attempts: [] });
-    const html = renderToStaticMarkup(<WeeklyPanel week={week} />);
+    const html = renderToStaticMarkup(<WeeklyPanel week={week} newWords={12} />);
     expect(html).toContain("この1週間");
+    expect(html).toContain("+12こ");
     expect(html.match(/<li aria-label=/g)).toHaveLength(7);
     expect(html).toContain("今日");
     expect(html).toContain("学校のテストで見られる点");

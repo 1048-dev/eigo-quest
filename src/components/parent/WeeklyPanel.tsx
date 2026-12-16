@@ -35,7 +35,7 @@ export function WeekStrip({ week }: { week: WeeklyDigestView }) {
   );
 }
 
-export function WeeklyPanel({ week }: { week: WeeklyDigestView }) {
+export function WeeklyPanel({ week, newWords }: { week: WeeklyDigestView; newWords: number }) {
   return (
     <section className="mt-3 rounded-xl border border-[var(--gold)]/50 bg-black/25 p-3" aria-label="この1週間">
       <h4 className="text-sm font-black">この1週間</h4>
@@ -46,6 +46,7 @@ export function WeeklyPanel({ week }: { week: WeeklyDigestView }) {
         <span className="whitespace-nowrap">・学習した日 <span className="font-black">{week.studyDaysThisWeek}日</span></span>
         {week.testsPassedThisWeek > 0 && <span className="whitespace-nowrap">・合格したテスト <span className="font-black">{week.testsPassedThisWeek}</span></span>}
       </p>
+      {newWords > 0 && <p className="mt-1 text-sm">おぼえた たんご <span className="font-black text-[var(--ok)] tabular-nums">+{newWords}こ</span></p>}
       {week.commentJa && <p className="mt-1 text-xs text-[var(--ink-2)]">{week.commentJa}</p>}
 
       {week.learned.length > 0 && (

@@ -100,7 +100,7 @@ describe("月間レポートの中身", () => {
   it("今月のレッスン・学習した日・合格したテストは その月の分だけ数える", () => {
     const completed = new Map<number, string>([[1, "2026-10-30"], [2, "2026-11-01"], [3, "2026-11-01"], [4, "2026-11-05"]]);
     const r = R.buildMonthlyReport({
-      child, month: "2026-11", completedLessons: completed, mastery: mastery(), now: NOW,
+      child, month: "2026-11", completedLessons: completed, mastery: mastery(), words: new Map(), now: NOW,
       attempts: [
         { assessmentId: "check-2", passed: true, takenOn: "2026-11-07" },
         { assessmentId: "check-2", passed: true, takenOn: "2026-11-08" }, // 同じテストは1つ
@@ -115,12 +115,12 @@ describe("月間レポートの中身", () => {
     expect(r.streakDays).toBe(4);
     expect(r.longestStreak).toBe(12);
     // 改善ループ 5: 10日 休んだ 子の レポートに むかしの れんぞくを 出さない
-    expect(R.buildMonthlyReport({ child: { ...child, lastStudyDate: "2026-11-20" }, month: "2026-11", completedLessons: completed, mastery: mastery(), now: NOW, attempts: [] })).toMatchObject({ streakDays: 0, longestStreak: 12 });
+    expect(R.buildMonthlyReport({ child: { ...child, lastStudyDate: "2026-11-20" }, month: "2026-11", completedLessons: completed, mastery: mastery(), words: new Map(), now: NOW, attempts: [] })).toMatchObject({ streakDays: 0, longestStreak: 12 });
     expect(r.monthLabelJa).toBe("2026年11月");
   });
 
   it("6つの力・にがて（低い2つ）・忘れかけの ことば（最大6）", () => {
-    const r = R.buildMonthlyReport({ child, month: "2026-11", completedLessons: new Map([[1, "2026-11-02"]]), attempts: [], mastery: mastery(), now: NOW });
+    const r = R.buildMonthlyReport({ child, month: "2026-11", completedLessons: new Map([[1, "2026-11-02"]]), attempts: [], mastery: mastery(), words: new Map(), now: NOW });
     expect(r.mastery.map((m) => m.skill)).toEqual(["SCHOOL_TEST", "PHONICS", "LISTENING", "SPEAKING", "VOCABULARY", "WRITING"]);
     expect(r.mastery.find((m) => m.skill === "SPEAKING")!.labelJa).toBe("発音");
     expect(r.weakSkills.map((w) => w.skill)).toEqual(["SPEAKING", "WRITING"]);
@@ -132,7 +132,7 @@ describe("月間レポートの中身", () => {
   it("来月の予定は次のレッスンから（単元はかぶらない・最大6）、ワールドは いま いる（これから始める）ところ", () => {
     const done = new Map<number, string>();
     for (let n = 1; n <= 30; n++) done.set(n, "2026-11-10");
-    const r = R.buildMonthlyReport({ child, month: "2026-11", completedLessons: done, attempts: [], mastery: mastery(), now: NOW });
+    const r = R.buildMonthlyReport({ child, month: "2026-11", completedLessons: done, attempts: [], mastery: mastery(), words: new Map(), now: NOW });
     expect(r.nextLessonNo).toBe(31);
     expect(r.world).toBe(2); // ワールド1を終えた → ワールド2のワークブック
     expect(r.worldNameJa).toBe("ことばのまち");
@@ -145,7 +145,7 @@ describe("月間レポートの中身", () => {
   });
 
   it("まだ何もしていない子: にがて なし・はじめの ひとこと・ワールド1", () => {
-    const r = R.buildMonthlyReport({ child, month: "2026-11", completedLessons: new Map(), attempts: [], mastery: mastery(), now: NOW });
+    const r = R.buildMonthlyReport({ child, month: "2026-11", completedLessons: new Map(), attempts: [], mastery: mastery(), words: new Map(), now: NOW });
     expect(r.lessonsThisMonth).toBe(0);
     expect(r.weakSkills).toEqual([]);
     expect(r.weakItems).toEqual([]);
@@ -157,7 +157,7 @@ describe("月間レポートの中身", () => {
   it("全部おわった子: 来月の予定なし", () => {
     const done = new Map<number, string>();
     for (let n = 1; n <= TOTAL_LESSONS; n++) done.set(n, "2026-11-10");
-    const r = R.buildMonthlyReport({ child, month: "2026-11", completedLessons: done, attempts: [], mastery: mastery(), now: NOW });
+    const r = R.buildMonthlyReport({ child, month: "2026-11", completedLessons: done, attempts: [], mastery: mastery(), words: new Map(), now: NOW });
     expect(r.nextLessonNo).toBeNull();
     expect(r.nextTopics).toEqual([]);
     expect(r.commentJa).toContain("すべてのレッスン");

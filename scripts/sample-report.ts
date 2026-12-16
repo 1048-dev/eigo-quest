@@ -37,6 +37,8 @@ async function main() {
       { assessmentId: "mini-31-35", passed: true, takenOn: "2026-11-28" },
     ],
     mastery: { scores: { SCHOOL_TEST: 72, PHONICS: 64, LISTENING: 81, SPEAKING: 58, VOCABULARY: 76, WRITING: 40 }, overall: 68, coverage: 30, weakestItemIds },
+    // 架空の 子: ならった 単語の 8わりを、その レッスンの 日に 1回は 正解
+    words: new Map([...completed].flatMap(([n, d]) => getLesson(n)!.vocab.filter((_, i) => i % 5 !== 4).map((v) => [v.en.toLowerCase(), d] as const)).reverse()),
     now,
   });
   const bytes = await renderReportWithPdfLib(report, { now });

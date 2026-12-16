@@ -11,7 +11,8 @@
  */
 import { externalBrowserUrl } from "@/lib/device/inApp";
 import { createHmac, randomUUID, timingSafeEqual } from "node:crypto";
-import { summaryLinesJa, type ReportSummary } from "@/lib/report/monthlyReport";
+import { summaryLinesJa, wordsHeadlineJa, type ReportSummary } from "@/lib/report/monthlyReport";
+import { recallNoteJa } from "@/lib/report/recallNote";
 
 export const LINE_PUSH_URL = "https://api.line.me/v2/bot/message/push";
 export const LINE_BUTTON_LABEL = "PDFをひらく";
@@ -82,6 +83,7 @@ export function downloadUrl(baseUrl: string, token: string): string {
 
 function bubble(item: DeliveryMessageItem) {
   const s = item.summary;
+  const words = wordsHeadlineJa(s);
   return {
     type: "bubble",
     header: {
@@ -100,7 +102,11 @@ function bubble(item: DeliveryMessageItem) {
       spacing: "sm",
       contents: [
         { type: "text", text: `${s.childName} さん`, weight: "bold", size: "lg", wrap: true },
+        { type: "text", text: words.label, size: "sm", color: "#555555", margin: "md" },
+        { type: "text", text: words.value, size: "3xl", weight: "bold", color: ACCENT },
+        ...(words.plus ? [{ type: "text", text: words.plus, size: "md", weight: "bold", color: LINE_GREEN }] : []),
         ...summaryLinesJa(s).map((text) => ({ type: "text", text, size: "sm", color: "#555555", wrap: true })),
+        { type: "text", text: recallNoteJa(s.overall), size: "xxs", color: "#888888", wrap: true },
         { type: "separator", margin: "md" },
         { type: "text", text: "学習レポートと 1か月ワークブック（PDF）をお届けします。リンクの有効期限は30日です。", size: "xs", color: "#888888", wrap: true, margin: "md" },
       ],

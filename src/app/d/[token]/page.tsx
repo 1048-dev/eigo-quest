@@ -6,7 +6,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { isDbUp } from "@/lib/db";
-import { summaryLinesJa } from "@/lib/report/monthlyReport";
+import { recallNoteJa } from "@/lib/report/recallNote";
+import { summaryLinesJa, wordsHeadlineJa } from "@/lib/report/monthlyReport";
 import { deliveryFileFor, findDeliveryByToken } from "@/lib/services/monthlyDeliveryService";
 
 export const dynamic = "force-dynamic";
@@ -55,16 +56,25 @@ export default async function DownloadPage({ params }: { params: Promise<{ token
     );
   }
   const s = view.summary;
+  const words = s ? wordsHeadlineJa(s) : null;
   const expires = new Intl.DateTimeFormat("ja-JP", { timeZone: process.env.APP_TIMEZONE || "Asia/Tokyo", month: "long", day: "numeric" }).format(view.expiresAt);
   return (
     <div className="space-y-4 pb-6">
       <h1 className="rpg-title text-2xl">{s?.monthLabelJa ?? view.month} の学習レポート</h1>
       <section className="card rpg-rivets p-5">
         <p className="text-lg font-black">{view.childName} さん</p>
-        {s && (
-          <ul className="mt-2 space-y-1 text-sm">
-            {summaryLinesJa(s).map((l) => <li key={l}>{l}</li>)}
-          </ul>
+        {s && words && (
+          <>
+            <p className="mt-2 text-sm font-bold">{words.label}</p>
+            <p className="font-title text-4xl leading-tight text-[var(--volt)] tabular-nums">
+              {words.value}
+              {words.plus && <span className="ml-2 text-base text-[var(--ok)]">{words.plus}</span>}
+            </p>
+            <ul className="mt-2 space-y-1 text-sm">
+              {summaryLinesJa(s).map((l) => <li key={l}>{l}</li>)}
+            </ul>
+            <p className="mt-2 text-xs text-[var(--ink-2)]">{recallNoteJa(s.overall)}</p>
+          </>
         )}
       </section>
       <section className="card space-y-3 p-5" aria-label="PDF">
