@@ -525,7 +525,7 @@ id: `opinion`
 
 | Variant | Stage | First lesson | Uses s1/s2/s3/s4/s5 | Lint | Note |
 |---|---|---|---|---|---|
-| ～ because ～. | 1+ | L312 | 145 / 292 / 449 / 795 / 733 |  | Simple reasons (I like dogs because they're cute.). |
+| ～ because ～. | 1+ | L312 | 187 / 292 / 451 / 795 / 733 |  | Simple reasons (I like dogs because they're cute.). |
 | I think ～. | 2+ | L386 | 0 / 385 / 385 / 826 / 263 | ✓ |  |
 | In my opinion, ～. | 3+ | L822 | 0 / 0 / 39 / 5 / 0 | ✓ |  |
 | What do you think? | 1+ | L16 | 7 / 34 / 44 / 142 / 26 |  | Ms. Emma asks it from Stage 1. |

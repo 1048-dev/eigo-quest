@@ -8,7 +8,7 @@
 import type { TimelineSegment } from "@/lib/teacher/timeline";
 import { itemSpeech } from "@/lib/teacher/listenFirst";
 import { TTS_VOICE } from "./ttsConfig";
-import { cleanForSpeech } from "./voice";
+import { asRecorded, cleanForSpeech } from "./voice";
 
 /** 空白を そろえる */
 export function normalizeTtsText(text: string): string {
@@ -65,5 +65,5 @@ export function itemTtsText(text: string): string {
 
 /** 先生の 1 つの セグメントを まるごと 1 つの 音声で 話す ときの 文字（声の 単位を つないだ もの） */
 export function segmentTtsText(seg: Pick<TimelineSegment, "units">): string {
-  return normalizeTtsText(seg.units.map((u) => u.speak).join(" "));
+  return normalizeTtsText(asRecorded(seg.units.map((u) => u.speak).join(" ")));
 }

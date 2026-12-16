@@ -951,7 +951,7 @@ describe("カリキュラム: ワールド11 の決まりごと", () => {
     expect(ex(306, 310)).toContain("It was exciting.");
     expect(ex(311, 315)).toContain("What do you want to be?");
     expect(ex(311, 315)).toMatch(/I want to be an? [\w ]+\./);
-    expect(ex(311, 315)).toMatch(/Because [\w ]+\./);
+    expect(ex(311, 315)).toMatch(/ because [\w ]+\./);
     expect(ex(316, 320)).toContain("What club do you want to join?");
     expect(ex(316, 320)).toMatch(/I want to join the [\w ]+\./);
     expect(ex(321, 325)).toMatch(/Thank you for [\w ]+\./);
@@ -4679,7 +4679,7 @@ describe("カリキュラム: ワールド40 の決まりごと（はじまり�
       1198: "I believe that learning languages connects people.", 1199: "Tomorrow, a new journey begins.", 1200: "This is not the end. It's a new beginning!",
     };
     for (const [n, s] of Object.entries(want)) expect(core(Number(n)), `L${n}`).toBe(s);
-    expect(core(1172)).toMatch(/^Do you remember our first lesson\? .*Hello! I'm Haru\.$/);
+    expect(core(1172)).toMatch(/^Do you remember our first lesson\? .*“Hello! I'm Haru\.”$/);
     expect(core(1174)).toMatch(/^My favorite world was .* because /);
     expect(core(1175)).toMatch(/^In the first year, .*By the third year, /);
     expect(core(1177)).toMatch(/^At first, I could only say hello\. Now, I can /);

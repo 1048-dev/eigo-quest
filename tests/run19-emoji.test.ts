@@ -264,8 +264,8 @@ describe("run19 P4: 絵文字の きまり", () => {
     expect(vocab(997, "customs").emoji).toBe("🛃");
     // QA の ポーズ・ゆび: 🙆 ストレッチ／くびを ふる・🙅 くびを ふる・🙌 ハイタッチ・🖐️ 4ほん・🔢 かぞえる・🙂 うなずく
     expect(tpr(1023, "Stretch your arms up high and relax!").emoji).toBe("🙌");
-    expect(tpr(1002, "Shake your head and say, Not at all!").emoji).toBe("↔️");
-    for (const [n, en] of [[979, "Shake your head. Not now!"], [1008, "Shake your head. It's still broken."], [1042, "Shake your head and say, No straw, thank you!"]] as const) {
+    expect(tpr(1002, "Shake your head and say, “Not at all!”").emoji).toBe("↔️");
+    for (const [n, en] of [[979, "Shake your head. Not now!"], [1008, "Shake your head. It's still broken."], [1042, "Shake your head and say, “No straw, thank you!”"]] as const) {
       expect(tpr(n, en).emoji, `L${n}`).toBe("↔️");
     }
     expect(tpr(970, "Cross your arms for false.").emoji).toBe("🙅"); // バツの ポーズは ただしい
@@ -275,7 +275,7 @@ describe("run19 P4: 絵文字の きまり", () => {
     for (const [n, en] of [[928, "Count your words on your fingers."], [1030, "Count your ideas. First, second, finally!"], [1039, "Count the votes: one, two, three!"]] as const) {
       expect(tpr(n, en).emoji, `L${n}`).toBe("🧮");
     }
-    expect(tpr(1022, "Nod and say, I see your point.").emoji).toBe("↕️");
+    expect(tpr(1022, "Nod and say, “I see your point.”").emoji).toBe("↕️");
     for (const n of [930, 960, 990, 1020, 1050]) expect(tpr(n, "Look! Stop! Come here! Go!").emoji, `L${n}`).toBe("👀");
     // Unicode 14+（🪽・🫨・🫸・🫧・🫲・🫱・🪮・🛝・🪺・🪪）
     expect(vocab(991, "wing").emoji).toBe("🪶");
@@ -323,7 +323,7 @@ describe("run19 P4: 絵文字の きまり", () => {
     for (const [n, en] of [[1159, "High-five your teammate!"], [1191, "Give your friend a high five!"]] as const) {
       expect(tpr(n, en).emoji, `L${n}`).toBe("✋");
     }
-    for (const [n, en] of [[1165, "Nod if you agree!"], [1184, "Nod and answer!"], [1071, "Nod and say, Thank you for asking!"], [1120, "Nod, nod, nod!"]] as const) {
+    for (const [n, en] of [[1165, "Nod if you agree!"], [1184, "Nod and answer!"], [1071, "Nod and say, “Thank you for asking!”"], [1120, "Nod, nod, nod!"]] as const) {
       expect(tpr(n, en).emoji, `L${n}`).toBe("↕️");
     }
     expect(vocab(1120, "nod").emoji).not.toBe("🙆");

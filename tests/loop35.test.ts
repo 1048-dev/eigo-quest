@@ -39,8 +39,7 @@ describe("かいわの 引用の “ ”", () => {
     expect(texts.filter((t) => /“/.test(t)).length).toBeGreaterThan(100);
     for (const t of texts) {
       expect(/^[^“”]*(“[^“”]+”[^“”]*)*$/.test(t), t).toBe(true);
-      // L1172 の こたえだけは、DB の 表現（We said, Hello! I'm Haru.）と おなじ 文の まま に する
-      if (!t.endsWith("We said, Hello! I'm Haru.")) expect(/\b(says|said|shouted|whispered), [A-Z]/.test(t), t).toBe(false);
+      expect(/\b(says|said|shouted|whispered), [A-Z]/.test(t), t).toBe(false);
     }
   });
 

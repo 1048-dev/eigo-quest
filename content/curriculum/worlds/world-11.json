@@ -6997,7 +6997,7 @@
         "grammar": "Why do you want to be ～? ― Because ～.",
         "expressions": [
           {
-            "en": "I want to be a baker. Because I like bread.",
+            "en": "I want to be a baker because I like bread.",
             "ja": "わたしは パンやさんに なりたいです。パンが すきだからです。",
             "core": true
           },
@@ -7006,7 +7006,7 @@
             "ja": "どうして パンやさんに なりたいのですか。"
           },
           {
-            "en": "I want to be a writer. Because I like stories.",
+            "en": "I want to be a writer because I like stories.",
             "ja": "さっかに なりたいです。おはなしが すきだからです。"
           }
         ],
@@ -7082,7 +7082,7 @@
           "emoji": "🚌"
         }
       ],
-      "teacherScript": "ゆめの りゆうを いおう！I want to be a baker. Because I like bread. bake に -er で baker。e は 1つで いいよ。",
+      "teacherScript": "ゆめの りゆうを いおう！I want to be a baker because I like bread. bake に -er で baker。e は 1つで いいよ。",
       "conversation": {
         "scene": "Dream interviews in front of the City of Dreams bakery",
         "sceneJa": "ゆめのみやこの パンやさんの まえで ゆめ インタビュー",
@@ -7109,7 +7109,7 @@
           },
           {
             "speaker": "Kiko",
-            "en": "I want to be a writer. Because I like stories.",
+            "en": "I want to be a writer because I like stories.",
             "ja": "わたしは さっかに なりたいな。おはなしが すきだから。"
           },
           {
@@ -7119,7 +7119,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "ビリモと、I want to be ～. Because ～. で ゆめと りゆうを つたえよう",
+          "goalJa": "ビリモと、I want to be ～ because ～. で ゆめと りゆうを つたえよう",
           "starterEn": "Look at this bakery! It smells so good! Now you ask me!",
           "targetExpressions": [
             "I want to be ～.",
@@ -7248,7 +7248,7 @@
               },
               "answers": [
                 {
-                  "en": "I want to be a writer. Because I like stories.",
+                  "en": "I want to be a writer because I like stories.",
                   "ja": "さっかに なりたい。おはなしが すきだから。",
                   "reply": {
                     "en": "Wonderful reason!",
@@ -7256,7 +7256,7 @@
                   }
                 },
                 {
-                  "en": "I want to be a baker. Because I like bread.",
+                  "en": "I want to be a baker because I like bread.",
                   "ja": "パンやさんに なりたい。パンが すきだから。",
                   "reply": {
                     "en": "Me too! Let's be bakers together!",
@@ -7274,7 +7274,7 @@
       },
       "recap": {
         "highlightsJa": [
-          "I want to be a baker. Because I like bread. が いえたね",
+          "I want to be a baker because I like bread. が いえたね",
           "Why? と きかれたら Because ～. で りゆうを いえる",
           "baker、driver、writer、dancer！ e を とって -er"
         ]
@@ -7397,14 +7397,14 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Kiko says, I want to be a writer. Because I like stories. I say, Wonderful reasons, everyone! Birimo whispers, And I can eat all the bread! ビリモ、たべすぎ ちゅうい！",
+            "say": "Kiko says, I want to be a writer because I like stories. I say, Wonderful reasons, everyone! Birimo whispers, And I can eat all the bread! ビリモ、たべすぎ ちゅうい！",
             "subtitleJa": "キコちゃん「わたしは さっかに なりたい。おはなしが すきだから。」 わたし「みんな すてきな りゆうね！」 ビリモが こっそり「それに パンを ぜんぶ たべられる！」 ビリモ、たべすぎ ちゅうい！",
-            "subtitleEn": "Kiko says, I want to be a writer. Because I like stories. I say, Wonderful reasons, everyone! Birimo whispers, And I can eat all the bread!",
+            "subtitleEn": "Kiko says, I want to be a writer because I like stories. I say, Wonderful reasons, everyone! Birimo whispers, And I can eat all the bread!",
             "gesture": "open_hands",
             "slide": {
               "title": "かいわ",
               "items": [
-                "I want to be a writer. Because I like stories.",
+                "I want to be a writer because I like stories.",
                 "Wonderful reasons, everyone!"
               ],
               "emoji": "📖"
@@ -7421,7 +7421,7 @@
               "title": "つかいかた",
               "items": [
                 "Why do you want to be a baker?",
-                "I want to be a baker. Because I like bread."
+                "I want to be a baker because I like bread."
               ],
               "emoji": "💡"
             }
@@ -7623,7 +7623,7 @@
               "title": "きょうの まとめ",
               "items": [
                 "Why do you want to be a baker?",
-                "I want to be a baker. Because I like bread.",
+                "I want to be a baker because I like bread.",
                 "-er"
               ],
               "emoji": "🌟"
@@ -8910,10 +8910,10 @@
       "school": {
         "grade": "小6",
         "topic": "まとめ：ゆめのインタビュー",
-        "grammar": "What do you want to be? ― I want to be ～. Because ～.",
+        "grammar": "What do you want to be? ― I want to be ～ because ～.",
         "expressions": [
           {
-            "en": "I want to be a singer. Because I like music.",
+            "en": "I want to be a singer because I like music.",
             "ja": "わたしは かしゅに なりたいです。おんがくが すきだからです。",
             "core": true
           },
@@ -9041,7 +9041,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "キコと、ゆめラジオの インタビューに I want to be ～. Because ～. で こたえよう（ほんとうの なまえは いわなくて OK、ニックネームで OK）",
+          "goalJa": "キコと、ゆめラジオの インタビューに I want to be ～ because ～. で こたえよう（ほんとうの なまえは いわなくて OK、ニックネームで OK）",
           "starterEn": "Welcome to Dream Radio! Today's guest is you! What do you want to be?",
           "targetExpressions": [
             "I want to be ～.",
@@ -9150,7 +9150,7 @@
                   "en": "What do you want to be?",
                   "ja": "しょうらい なにに なりたい？",
                   "reply": {
-                    "en": "I want to be a singer! Because I love music!",
+                    "en": "I want to be a singer because I love music!",
                     "ja": "わたしは かしゅに なりたい！ おんがくが だいすきだから！"
                   }
                 },
@@ -9179,7 +9179,7 @@
                   }
                 },
                 {
-                  "en": "I want to be a singer. Because I like music.",
+                  "en": "I want to be a singer because I like music.",
                   "ja": "かしゅに なりたい。おんがくが すきだから。",
                   "reply": {
                     "en": "That's a nice dream!",
@@ -9206,7 +9206,7 @@
       "recap": {
         "highlightsJa": [
           "ゆめ インタビューが できたね",
-          "I want to be ～. Because ～. で ゆめと りゆうを いえた",
+          "I want to be ～ because ～. で ゆめと りゆうを いえた",
           "-er（ひと・もっと）と -ed を ききわけたよ"
         ]
       },
@@ -9231,14 +9231,14 @@
           {
             "kind": "goal",
             "lang": "en",
-            "say": "Today's goal. Ask, What do you want to be? Answer with a dream and a reason. I want to be a singer. Because I like music.",
+            "say": "Today's goal. Ask, What do you want to be? Answer with a dream and a reason. I want to be a singer because I like music.",
             "subtitleJa": "きょうの ゴール。「なにに なりたい？」と きいて、ゆめと りゆうで こたえよう。「かしゅに なりたい。おんがくが すきだから。」",
-            "subtitleEn": "Today's goal. Ask, What do you want to be? Answer with a dream and a reason. I want to be a singer. Because I like music.",
+            "subtitleEn": "Today's goal. Ask, What do you want to be? Answer with a dream and a reason. I want to be a singer because I like music.",
             "gesture": "point",
             "slide": {
               "title": "きょうの ゴール",
               "items": [
-                "What do you want to be? ― I want to be ～. Because ～."
+                "What do you want to be? ― I want to be ～ because ～."
               ],
               "emoji": "🎯"
             }
@@ -12077,10 +12077,10 @@
       "school": {
         "grade": "小6",
         "topic": "まとめ：ちゅうがっこうのぶかつしょうかい",
-        "grammar": "I want to join ～. Because ～. / It's the ～est ～.",
+        "grammar": "I want to join ～ because ～. / It's the ～est ～.",
         "expressions": [
           {
-            "en": "I want to join the tennis team. Because I like tennis.",
+            "en": "I want to join the tennis team because I like tennis.",
             "ja": "テニスぶに はいりたいです。テニスが すきだからです。",
             "core": true
           },
@@ -12168,7 +12168,7 @@
           "abstract": true
         }
       ],
-      "teacherScript": "ぶかつ しょうかいポスターを つくろう！I want to join ～. Because ～. -er と -est で くらべも いえるよ。",
+      "teacherScript": "ぶかつ しょうかいポスターを つくろう！I want to join ～ because ～. -er と -est で くらべも いえるよ。",
       "conversation": {
         "scene": "Presenting club posters in the City of Dreams classroom",
         "sceneJa": "ゆめのみやこの きょうしつで ぶかつ しょうかいポスターの はっぴょう",
@@ -12180,7 +12180,7 @@
           },
           {
             "speaker": "Riko",
-            "en": "I want to join the tennis team. Because I like tennis.",
+            "en": "I want to join the tennis team because I like tennis.",
             "ja": "テニスぶに はいりたい。テニスが すきだから。"
           },
           {
@@ -12195,7 +12195,7 @@
           }
         ],
         "aiTask": {
-          "goalJa": "リコと、I want to join ～. Because ～. で ぶかつ しょうかいを しよう（ほんとうの がっこうの なまえは いわなくて OK）",
+          "goalJa": "リコと、I want to join ～ because ～. で ぶかつ しょうかいを しよう（ほんとうの がっこうの なまえは いわなくて OK）",
           "starterEn": "Let's share our club posters! What club do you want to join?",
           "targetExpressions": [
             "I want to join ～.",
@@ -12348,7 +12348,7 @@
               },
               "answers": [
                 {
-                  "en": "I want to join the tennis team. Because I like tennis.",
+                  "en": "I want to join the tennis team because I like tennis.",
                   "ja": "テニスぶに はいりたい。テニスが すきだから。",
                   "reply": {
                     "en": "Wonderful! Clap, clap!",
@@ -12356,7 +12356,7 @@
                   }
                 },
                 {
-                  "en": "I want to join the art club. Because I like drawing.",
+                  "en": "I want to join the art club because I like drawing.",
                   "ja": "びじゅつぶに はいりたい。えを かくのが すきだから。",
                   "reply": {
                     "en": "Great! Nice and clear!",
@@ -12375,7 +12375,7 @@
       "recap": {
         "highlightsJa": [
           "ぶかつ しょうかいポスターが できたね",
-          "I want to join ～. Because ～. で りゆうも いえた",
+          "I want to join ～ because ～. で りゆうも いえた",
           "-er（もっと）と -est（いちばん）を くらべたよ"
         ]
       },
@@ -12400,14 +12400,14 @@
           {
             "kind": "goal",
             "lang": "en",
-            "say": "Today's goal. Tell us the club you want to join, and why. I want to join the tennis team. Because I like tennis.",
+            "say": "Today's goal. Tell us the club you want to join, and why. I want to join the tennis team because I like tennis.",
             "subtitleJa": "きょうの ゴール。はいりたい ぶかつと その りゆうを つたえよう。「テニスぶに はいりたい。テニスが すきだから。」",
-            "subtitleEn": "Today's goal. Tell us the club you want to join, and why. I want to join the tennis team. Because I like tennis.",
+            "subtitleEn": "Today's goal. Tell us the club you want to join, and why. I want to join the tennis team because I like tennis.",
             "gesture": "point",
             "slide": {
               "title": "きょうの ゴール",
               "items": [
-                "I want to join ～. Because ～. / It's the ～est ～."
+                "I want to join ～ because ～. / It's the ～est ～."
               ],
               "emoji": "🎯"
             }
@@ -12479,15 +12479,15 @@
           {
             "kind": "expressions",
             "lang": "en",
-            "say": "I say, Let's share your club posters! Riko holds up her poster. I want to join the tennis team. Because I like tennis.",
+            "say": "I say, Let's share your club posters! Riko holds up her poster. I want to join the tennis team because I like tennis.",
             "subtitleJa": "わたし「ぶかつ しょうかいポスターを はっぴょうしましょう！」 リコちゃんが ポスターを かかげて「テニスぶに はいりたい。テニスが すきだから。」",
-            "subtitleEn": "I say, Let's share your club posters! Riko holds up her poster. I want to join the tennis team. Because I like tennis.",
+            "subtitleEn": "I say, Let's share your club posters! Riko holds up her poster. I want to join the tennis team because I like tennis.",
             "gesture": "open_hands",
             "slide": {
               "title": "かいわ",
               "items": [
                 "Let's share your club posters!",
-                "I want to join the tennis team. Because I like tennis."
+                "I want to join the tennis team because I like tennis."
               ],
               "emoji": "🎾"
             }
@@ -12518,7 +12518,7 @@
             "slide": {
               "title": "つかいかた",
               "items": [
-                "I want to join the tennis team. Because I like tennis.",
+                "I want to join the tennis team because I like tennis.",
                 "It's the strongest team!",
                 "It's the best club for me!"
               ],
@@ -12617,14 +12617,14 @@
           {
             "kind": "repeat",
             "lang": "en",
-            "say": "Repeat after me. I want to join the tennis team. Because I like tennis.",
+            "say": "Repeat after me. I want to join the tennis team because I like tennis.",
             "subtitleJa": "まねして いってね。「テニスぶに はいりたい。テニスが すきだから。」",
-            "subtitleEn": "Repeat after me. I want to join the tennis team. Because I like tennis.",
+            "subtitleEn": "Repeat after me. I want to join the tennis team because I like tennis.",
             "gesture": "nod",
             "slide": {
               "title": "いってみよう",
               "items": [
-                "I want to join the tennis team. Because I like tennis."
+                "I want to join the tennis team because I like tennis."
               ],
               "emoji": "🎤"
             },
@@ -12721,7 +12721,7 @@
             "slide": {
               "title": "きょうの まとめ",
               "items": [
-                "I want to join the tennis team. Because I like tennis.",
+                "I want to join the tennis team because I like tennis.",
                 "It's the best club for me!",
                 "-est"
               ],
@@ -16025,7 +16025,7 @@
           },
           {
             "speaker": "Riko",
-            "en": "My dream is to be a teacher. Because I want to teach children.",
+            "en": "My dream is to be a teacher because I want to teach children.",
             "ja": "わたしの ゆめは せんせいに なること。こどもたちに おしえたいから。"
           },
           {
@@ -16151,8 +16151,8 @@
                   "en": "What's your dream?",
                   "ja": "きみの ゆめは？",
                   "reply": {
-                    "en": "My dream is to be a teacher! Because I like children.",
-                    "ja": "わたしの ゆめは せんせいに なること！ こどもが すきだから。"
+                    "en": "My dream is to be a teacher because I want to teach children.",
+                    "ja": "わたしの ゆめは せんせいに なること！ こどもたちに おしえたいから。"
                   }
                 },
                 {
@@ -16172,7 +16172,7 @@
               },
               "answers": [
                 {
-                  "en": "My dream is to be a vet. Because I love animals.",
+                  "en": "My dream is to be a vet because I love animals.",
                   "ja": "わたしの ゆめは じゅういに なること。どうぶつが だいすきだから。",
                   "reply": {
                     "en": "Wonderful speech!",
@@ -16180,7 +16180,7 @@
                   }
                 },
                 {
-                  "en": "My dream is to be a teacher. Because I like children.",
+                  "en": "My dream is to be a teacher because I like children.",
                   "ja": "わたしの ゆめは せんせいに なること。こどもが すきだから。",
                   "reply": {
                     "en": "Great! Nice and clear!",
@@ -16319,14 +16319,14 @@
           {
             "kind": "expressions",
             "lang": "mix",
-            "say": "Riko reads hers. My dream is to be a teacher. Because I want to teach children. Kiko claps. Good! You gave a reason with because! すてきな ゆめ！",
+            "say": "Riko reads hers. My dream is to be a teacher because I want to teach children. Kiko claps. Good! You gave a reason with because! すてきな ゆめ！",
             "subtitleJa": "リコちゃんが よむ。「わたしの ゆめは せんせいに なること。こどもたちに おしえたいから。」 キコちゃんが はくしゅ。「いいね！ because で りゆうも いえたね！」 すてきな ゆめ！",
-            "subtitleEn": "Riko reads hers. My dream is to be a teacher. Because I want to teach children. Kiko claps. Good! You gave a reason with because!",
+            "subtitleEn": "Riko reads hers. My dream is to be a teacher because I want to teach children. Kiko claps. Good! You gave a reason with because!",
             "gesture": "open_hands",
             "slide": {
               "title": "かいわ",
               "items": [
-                "My dream is to be a teacher. Because I want to teach children.",
+                "My dream is to be a teacher because I want to teach children.",
                 "Good! You gave a reason with because!"
               ],
               "emoji": "👩‍🏫"
@@ -18068,7 +18068,7 @@
                   }
                 },
                 {
-                  "en": "I want to be a baker. Because I like bread.",
+                  "en": "I want to be a baker because I like bread.",
                   "ja": "パンやさんに なりたい。パンが すきだから。",
                   "reply": {
                     "en": "Yum! I'll buy your bread!",
@@ -18512,7 +18512,7 @@
       "school": {
         "grade": "小6",
         "topic": "まとめ：はっぴょうかい（ワールド11 ぜんぶ）",
-        "grammar": "My best memory is ～. / We had ～. / I want to be ～. Because ～. / I want to join ～. / Thank you for ～.",
+        "grammar": "My best memory is ～. / We had ～. / I want to be ～ because ～. / I want to join ～. / Thank you for ～.",
         "expressions": [
           {
             "en": "My dream is to be a singer. Thank you for listening.",

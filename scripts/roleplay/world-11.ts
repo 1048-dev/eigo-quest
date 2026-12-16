@@ -302,8 +302,8 @@ export const WORLD_11: LessonRolePlay[] = [
       ["Because it's fun!", "たのしいから！", "Great reason!", "いい りゆうだね！"],
     ]),
     T("Let's tell the baker! Say your dream and why!", "パンやさんに つたえよう！ ゆめと りゆうを いって！", [
-      ["I want to be a writer. Because I like stories.", "さっかに なりたい。おはなしが すきだから。", "Wonderful reason!", "すばらしい りゆう！"],
-      ["I want to be a baker. Because I like bread.", "パンやさんに なりたい。パンが すきだから。", "Me too! Let's be bakers together!", "ぼくも！ いっしょに パンやさんに なろう！"],
+      ["I want to be a writer because I like stories.", "さっかに なりたい。おはなしが すきだから。", "Wonderful reason!", "すばらしい りゆう！"],
+      ["I want to be a baker because I like bread.", "パンやさんに なりたい。パンが すきだから。", "Me too! Let's be bakers together!", "ぼくも！ いっしょに パンやさんに なろう！"],
     ]),
   ], ["Wonderful dreams! Let's buy some bread!", "すてきな ゆめだね！ パンを かおう！"]),
 
@@ -373,12 +373,12 @@ export const WORLD_11: LessonRolePlay[] = [
       ["I read animal books.", "どうぶつの ほんを よんでるよ。", "Nice! You know a lot!", "いいね！ よく しってるね！"],
     ]),
     T("You're the host now! Ask me!", "こんどは きみが しかいしゃ！ わたしに きいて！", [
-      ["What do you want to be?", "しょうらい なにに なりたい？", "I want to be a singer! Because I love music!", "わたしは かしゅに なりたい！ おんがくが だいすきだから！"],
+      ["What do you want to be?", "しょうらい なにに なりたい？", "I want to be a singer because I love music!", "わたしは かしゅに なりたい！ おんがくが だいすきだから！"],
       ["Is your dream to be a singer?", "かしゅに なるのが ゆめなの？", "Yes! Because I love music!", "うん！ おんがくが だいすきだから！"],
     ]),
     T("Thank you, guest! Any message for the listeners?", "ゲストさん、ありがとう！ きいている みんなに メッセージは？", [
       ["Follow your dream!", "ゆめに むかって すすもう！", "What a great message!", "すてきな メッセージ！"],
-      ["I want to be a singer. Because I like music.", "かしゅに なりたい。おんがくが すきだから。", "That's a nice dream!", "すてきな ゆめね！"],
+      ["I want to be a singer because I like music.", "かしゅに なりたい。おんがくが すきだから。", "That's a nice dream!", "すてきな ゆめね！"],
       ["Let's do our best!", "みんなで がんばろう！", "Yes! Great message!", "うん！ いい メッセージ！"],
     ]),
   ], ["Thank you for listening to Dream Radio!", "ゆめラジオを きいて くれて ありがとう！"]),
@@ -502,8 +502,8 @@ export const WORLD_11: LessonRolePlay[] = [
       ["Join us! It's fun!", "はいって！ たのしいよ！", "Great! Big letters!", "いいね！ おおきな もじで！"],
     ]),
     T("Now present your poster! Go!", "さあ、ポスターを はっぴょう して！ どうぞ！", [
-      ["I want to join the tennis team. Because I like tennis.", "テニスぶに はいりたい。テニスが すきだから。", "Wonderful! Clap, clap!", "すばらしい！ パチ パチ！"],
-      ["I want to join the art club. Because I like drawing.", "びじゅつぶに はいりたい。えを かくのが すきだから。", "Great! Nice and clear!", "いいね！ はっきり いえたね！"],
+      ["I want to join the tennis team because I like tennis.", "テニスぶに はいりたい。テニスが すきだから。", "Wonderful! Clap, clap!", "すばらしい！ パチ パチ！"],
+      ["I want to join the art club because I like drawing.", "びじゅつぶに はいりたい。えを かくのが すきだから。", "Great! Nice and clear!", "いいね！ はっきり いえたね！"],
     ]),
   ], ["Great posters! Junior high clubs look so fun!", "すてきな ポスター！ ちゅうがっこうの ぶかつ、たのしそうだね！"]),
 
@@ -649,12 +649,12 @@ export const WORLD_11: LessonRolePlay[] = [
       ["Because it's fun!", "たのしいから！", "Nice reason!", "いい りゆうね！"],
     ]),
     T("Now you ask me!", "こんどは きみが きいてみて！", [
-      ["What's your dream?", "きみの ゆめは？", "My dream is to be a teacher! Because I like children.", "わたしの ゆめは せんせいに なること！ こどもが すきだから。"],
+      ["What's your dream?", "きみの ゆめは？", "My dream is to be a teacher because I want to teach children.", "わたしの ゆめは せんせいに なること！ こどもたちに おしえたいから。"],
       ["What's your best memory?", "いちばんの おもいでは？", "My best memory is sports day. I enjoyed the relay!", "わたしの いちばんの おもいでは うんどうかい。リレーが たのしかったの！"],
     ]),
     T("Now say your dream and your reason! Go!", "ゆめと りゆうを いって みて！ どうぞ！", [
-      ["My dream is to be a vet. Because I love animals.", "わたしの ゆめは じゅういに なること。どうぶつが だいすきだから。", "Wonderful speech!", "すばらしい スピーチ！"],
-      ["My dream is to be a teacher. Because I like children.", "わたしの ゆめは せんせいに なること。こどもが すきだから。", "Great! Nice and clear!", "いいね！ はっきり いえたね！"],
+      ["My dream is to be a vet because I love animals.", "わたしの ゆめは じゅういに なること。どうぶつが だいすきだから。", "Wonderful speech!", "すばらしい スピーチ！"],
+      ["My dream is to be a teacher because I like children.", "わたしの ゆめは せんせいに なること。こどもが すきだから。", "Great! Nice and clear!", "いいね！ はっきり いえたね！"],
     ]),
   ], ["Your speech is great! Let's practice more!", "きみの スピーチ、すてき！ もっと れんしゅう しようね！"]),
 
@@ -722,7 +722,7 @@ export const WORLD_11: LessonRolePlay[] = [
     ]),
     T("Look, the bakery! What do you want to be?", "みて、パンやさん！ しょうらい なにに なりたい？", [
       ["I want to be a teacher.", "せんせいに なりたい。", "Wonderful! You're so kind!", "すばらしい！ とても やさしいもんね！"],
-      ["I want to be a baker. Because I like bread.", "パンやさんに なりたい。パンが すきだから。", "Yum! I'll buy your bread!", "おいしそう！ きみの パンを かうね！"],
+      ["I want to be a baker because I like bread.", "パンやさんに なりたい。パンが すきだから。", "Yum! I'll buy your bread!", "おいしそう！ きみの パンを かうね！"],
       ["I want to be 〇〇.", "〇〇 に なりたい。", "That's a great dream!", "すてきな ゆめだね！"],
     ]),
     T("Now you ask me!", "こんどは きみが きいてみて！", [

@@ -3,7 +3,7 @@ import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { TOTAL_LESSONS, getLesson } from "@/lib/curriculum";
 import { segmentTtsText } from "@/lib/speech/ttsKey";
-import { pronounceable, wordsIn } from "@/lib/speech/voice";
+import { asRecorded, pronounceable, wordsIn } from "@/lib/speech/voice";
 import { buildTeacherTimeline } from "@/lib/teacher/timeline";
 import { stageLabelJa, stageTapNote } from "@/components/map/WorldMap";
 import { STEP_HINTS } from "@/components/lesson/LessonGames";
@@ -28,7 +28,7 @@ describe("先生の 声（ブラウザの 読み上げ）", () => {
     for (let n = 1; n <= TOTAL_LESSONS; n++) {
       for (const seg of buildTeacherTimeline(getLesson(n)!).segments) {
         expect(seg.say, `L${n}`).not.toMatch(/, pause here|(?<!slowly), pause[,.]/);
-        expect(segmentTtsText(seg)).toBe(seg.units.map((u) => u.speak).join(" ").replace(/\s+/g, " ").trim());
+        expect(segmentTtsText(seg)).toBe(asRecorded(seg.units.map((u) => u.speak).join(" ")).replace(/\s+/g, " ").trim());
         changed += seg.units.filter((u) => u.voice).length;
       }
     }

@@ -42,7 +42,7 @@ export const WORLD_40: LessonRolePlay[] = [
 
   L(1172, "birimo", [
     T("Let's pretend I'm Celeste. Look into the pool of starlight! It's showing a green forest and a little boy under a tree. What do you see?", "ぼくは セレストって ことに しよう。ほしの ひかりの いずみを のぞいて みて！ みどりの もりと、きの したの ちいさな おとこのこが うつって いるよ。なにが みえる？", [
-      ["It's the Forest of Beginnings! Do you remember our first lesson? We said, Hello! I'm Haru.", "はじまりの もりだ！ さいしょの レッスン、おぼえてる？ わたしたち「Hello! I'm Haru.」って いったんだよ。", "I remember! That little boy is Haru, and he's waving hello.", "おぼえて いるよ！ あの ちいさな おとこのこは ハル。てを ふって あいさつ してるね。"],
+      ["It's the Forest of Beginnings! Do you remember our first lesson? We said, “Hello! I'm Haru.”", "はじまりの もりだ！ さいしょの レッスン、おぼえてる？ わたしたち「Hello! I'm Haru.」って いったんだよ。", "I remember! That little boy is Haru, and he's waving hello.", "おぼえて いるよ！ あの ちいさな おとこのこは ハル。てを ふって あいさつ してるね。"],
       ["It's the Forest of Beginnings! That's Haru. He looks so small!", "はじまりの もりだ！ あれは ハルだよ。すごく ちいさい！", "He does! That was your very first lesson.", "ほんとだね！ あれが みんなの いちばん さいしょの レッスン だよ。"],
     ]),
     T("The pool remembers everything. Ask me a question about that day!", "いずみは なんでも おぼえて いるんだ。あの ひの ことを ぼくに きいて みて！", [
