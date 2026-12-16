@@ -3,7 +3,7 @@
 - 日付: 2026-12-16
 - はんい: レッスン 1〜1200 ＋ としょかん ＋ 力だめし ＋ アプリの 文字（src・worksheets。フレーズブックだけ）（`npm run english:lint -- --all --strict --out C:\Users\EMICLE\eigo-quest-night\docs\run10\report\english-lint.md`）
 - しらべた 文字列: 198381（1743 ユニット）
-- 結果: **error 0 / warn 505 / info 713**
+- 結果: **error 0 / warn 506 / info 713**
 
 ルールの いみは docs/english-style-guide.md §11。
 
@@ -17,7 +17,7 @@
 | near-duplicate | 0 | 0 | 33 |
 | please-command | 0 | 0 | 18 |
 | punctuation | 0 | 321 | 0 |
-| sentence-length | 0 | 40 | 0 |
+| sentence-length | 0 | 41 | 0 |
 | stiff-phrase | 0 | 15 | 115 |
 | uk-word | 0 | 74 | 22 |
 | wasei-eigo | 0 | 2 | 0 |
@@ -299,6 +299,10 @@
 - **warn** sentence-length `conversation.lines[2].en` — 13 words > 12 (stage 2): "Then, we're going to put on our jackets and go to the roof."  
   > Then, we're going to put on our jackets and go to the roof.
 - **info** lets-overuse `(lesson)` — 5 "Let's" in one lesson (aim ≤ 3)
+
+### L0501 — Night Sky Story
+- **warn** sentence-length `conversation.lines[3].en` — 16 words > 12 (stage 2): "One night, the stars said, “Come up and sleep with us!” So the bear climbed up."  
+  > One night, the stars said, “Come up and sleep with us!” So the bear climbed up.
 
 ### L0503 — A Message to Space
 - **info** please-command `conversation.lines[4].en` — "Please write back to us!" → Can you ~? / Let's ~. / plain imperative  
@@ -737,11 +741,11 @@
 
 ### L0766 — Say It with Feeling
 - **warn** punctuation `conversation.lines[4].en` — "…" → "..."  
-  > Listen! The echo said, Free… free… It's a little louder now!
+  > Listen! The echo said, “Free… free…” It's a little louder now!
 - **warn** punctuation `teacher.segments[7].subtitleEn` — "…" → "..."  
   > Kiko says, She feels really happy. She was in the dark tower for a long time! Riko tries again. I'm free! I'm free! Listen. The echo says, …
 - **warn** punctuation `teacher.segments[7].slide.items[2]` — "…" → "..."  
-  > Listen! The echo said, Free… free… It's a little louder now!
+  > Listen! The echo said, “Free… free…” It's a little louder now!
 - **warn** punctuation `teacher.segments[11].subtitleEn` — "…" → "..."  
   > Let's move! Say, I'm free! Jump up high. Now, say it again in a sad voice. I'm free… Oh.
 - **warn** punctuation `teacher.segments[12].subtitleEn` — use one ! or ?  
@@ -790,7 +794,7 @@
 - **warn** punctuation `conversation.lines[2].en` — "…" → "..."  
   > Oh… thank you.
 - **warn** punctuation `conversation.lines[5].en` — "…" → "..."  
-  > Listen! The echoes said, Friend… friend… They're getting louder!
+  > Listen! The echoes said, “Friend… friend…” They're getting louder!
 - **warn** punctuation `teacher.segments[6].subtitleEn` — "…" → "..."  
   > Knock, knock. Birimo, the friendly dragon, says, Someone is knocking. Who's there? Riko says, It's me, your friend! We brought the music bo…
 - **warn** punctuation `teacher.segments[6].slide.items[2]` — "…" → "..."  
