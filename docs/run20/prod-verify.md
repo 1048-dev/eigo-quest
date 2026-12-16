@@ -1,7 +1,7 @@
 # run20 本番の 確認（scripts/run20-prod-verify.ts）
 
-- 日時: 2026-12-16T19:22:28.343Z／スマホ 390×844／おためし／ANTHROPIC_API_KEY なし（台本の かいわ）
-- けっか: **run20-prod-verify OK 10/10（42 秒）**
+- 日時: 2026-12-16T22:24:27.715Z／スマホ 390×844／おためし／ANTHROPIC_API_KEY なし（台本の かいわ）
+- けっか: **run20-prod-verify OK 10/10（46 秒）**
 
 - ✅ 合い言葉 なしでは /welcome 401
 - ✅ /api/health ok・DB つながる
