@@ -50,6 +50,9 @@ export function WrongPractice({ items, passed, onRetry, onBack }: { items: Pract
   useKeepAwake(!!item);
   useEffect(() => () => clearTimeout(timer.current), []);
   useEffect(() => { window.scrollTo({ top: 0 }); }, [turn]);
+  // たてに ながい 問題では「わかった」が 画面の 下に かくれる → 見える ところまで だけ うごかす
+  const goOn = useRef<HTMLButtonElement>(null);
+  useEffect(() => { if (flash && !flash.ok) goOn.current?.scrollIntoView?.({ block: "nearest" }); }, [flash]);
 
   const next = (ok: boolean) => {
     clearTimeout(timer.current);
@@ -93,11 +96,11 @@ export function WrongPractice({ items, passed, onRetry, onBack }: { items: Pract
       </div>
       <QuestionView key={turn} q={shown} onAnswer={answer} disabled={!!flash} reveal={flash && !flash.ok ? item.answer : undefined} e2eAnswer={process.env.E2E === "1" ? item.answer : undefined} />
       {flash && (
-        <p className={`card p-3 text-center font-bold ${flash.ok ? "text-[var(--ok)]" : "text-[var(--ng)]"}`} role="status">
+        <p className={`card p-3 text-center font-bold ${flash.ok ? "sticky bottom-3 z-10 text-[var(--ok)]" : "text-[var(--ng)]"}`} role="status">
           {flash.ok ? "⭕ せいかい！" : `❌ ${tidyNestedParens(item.explainJa) || "こたえを よく みてね。"}`}
         </p>
       )}
-      {flash && !flash.ok && <button type="button" className="btn btn-primary w-full" onClick={() => next(false)} data-testid="practice-go-on">わかった ▶</button>}
+      {flash && !flash.ok && <button ref={goOn} type="button" className="btn btn-primary w-full scroll-mb-4" onClick={() => next(false)} data-testid="practice-go-on">わかった ▶</button>}
     </div>
   );
 }

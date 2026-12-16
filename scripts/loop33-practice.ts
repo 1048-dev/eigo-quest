@@ -22,6 +22,8 @@ import { argOf, ensureServer } from "./lib/checkServer";
 
 const OUT = path.resolve(argOf("out", ".tmp/loop33")!);
 const TESTS = argOf("tests", "mini-1-5,mini-601-605,mini-1101-1105")!.split(",");
+/** ひくい 画面（560 など）では「わかった」まで うごく ことを 見る */
+const H = Number(argOf("height", "740"));
 const results: boolean[] = [];
 const check = (name: string, ok: boolean, detail = "") => { results.push(ok); console.log(`${ok ? "✔" : "✖"} ${name}${detail ? `: ${detail}` : ""}`); };
 
@@ -35,7 +37,7 @@ async function main() {
       const a = ASSESSMENTS.find((x) => x.id === id)!;
       console.log(`▶ ${id}`);
       await db.rateLimitBucket.deleteMany({ where: { key: { startsWith: "trial-create:" } } });
-      const ctx = await browser.newContext({ viewport: { width: 360, height: 740 }, isMobile: true, hasTouch: true, locale: "ja-JP", timezoneId: "Asia/Tokyo" });
+      const ctx = await browser.newContext({ viewport: { width: 360, height: H }, isMobile: true, hasTouch: true, locale: "ja-JP", timezoneId: "Asia/Tokyo" });
       await ctx.addInitScript({ content: FAKE_MEDIA });
       const page = await ctx.newPage();
       const errors: string[] = [];
@@ -77,7 +79,7 @@ async function main() {
         check(`${id} れんしゅうの 数`, items.length === wrong && wrong > 2, `まちがい ${wrong}・れんしゅう ${items.length}`);
         const btn = page.getByTestId("test-practice");
         const box = (await btn.boundingBox())!;
-        check(`${id} ボタンが スクロールなしで 見える`, box.y + box.height < 740 - 64, `${Math.round(box.y + box.height)}px`);
+        check(`${id} ボタンが スクロールなしで 見える`, box.y + box.height < H - 64, `${Math.round(box.y + box.height)}px`);
         await page.screenshot({ path: path.join(OUT, `${id}-1-result.png`) });
         const before = await db.testAttempt.count({ where: { userId: user.id } });
         const mem = await db.itemResponse.count({ where: { userId: user.id } });
@@ -98,6 +100,10 @@ async function main() {
               const green = await card.locator("button.outline").evaluateAll((els) => els.map((e) => e.textContent ?? ""));
               check(`${id} まちがえたら 正しい こたえが みどりの わく`, green.length === 1 && green[0] === view.choices!.find((c) => c.id === it.answer)!.label, green.join(" / "));
             }
+            await page.waitForTimeout(300);
+            const go = (await page.getByTestId("practice-go-on").boundingBox())!;
+            const right = it.q.type === "spell" ? null : await card.locator("button.outline").first().boundingBox();
+            check(`${id} まちがえた あと、「わかった」と 正しい こたえが 画面の 中`, go.y >= 0 && go.y + go.height <= H && (!right || right.y >= 0), `わかった ${Math.round(go.y + go.height)}px・こたえ ${right ? Math.round(right.y) : "—"}px`);
             await page.screenshot({ path: path.join(OUT, `${id}-2-wrong.png`) });
             await page.getByTestId("practice-go-on").click();
             queue = [...queue.slice(1), queue[0]];
