@@ -14,7 +14,7 @@ import type { LessonConversation } from "@/lib/domain/types";
 
 /** recap・library・yearly = 改善ループ 23: レッスンの そとの 文（ttsExtra.ts） */
 export type TtsJobKind = "segment" | "word" | "praise" | "conversation" | "recap" | "library" | "yearly";
-/** 2027-01 に つくる もの（「そろった レッスン」の 数に 入れない） */
+/** 授業の 声の あとに つくる もの（「そろった レッスン」の 数に 入れない） */
 export const LATER_KINDS: ReadonlySet<TtsJobKind> = new Set(["conversation", "recap", "library", "yearly"]);
 
 /** sentences = speakSentences で よむ 行（まるごとの mp3 が 計画に なければ 文ごとに わけて つくる） */

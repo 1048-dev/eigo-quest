@@ -14,6 +14,7 @@ import { argOf } from "./lib/checkServer";
 import { GATE_COOKIE, signGateCookie } from "../src/lib/siteGate";
 import { parseTtsIndex, ttsAudioUrl, ttsIndexId, TTS_INDEX_URL } from "../src/lib/speech/ttsConfig";
 import { lessonTtsJobs } from "../src/lib/speech/ttsPlan";
+import { sameSoundTexts, ttsHash } from "../src/lib/speech/ttsKey";
 import { LESSONS } from "../src/lib/curriculum";
 
 const SECRETS = argOf("secrets") ?? path.join(os.homedir(), "Desktop", "eigo-quest-secrets.txt");
@@ -43,9 +44,11 @@ async function main() {
   for (const n of nums) {
     const lesson = LESSONS.find((l) => l.lessonNo === n);
     if (!lesson) { console.log(`L${n}: レッスンが ない`); bad++; continue; }
-    const all = lessonTtsJobs(lesson); // seen なし ＝ まえの レッスンと おなじ 文も ふくめて その レッスンで ながれる 文 ぜんぶ
-    // 改善ループ 22: かいわの 文は 2027-01 に つくる（計画に 入れた だけ）。かいわ いがいで「ぜんぶ ほんものの 声」を みて、かいわは 数だけ
-    const jobs = all.filter((j) => j.kind !== "conversation");
+    // 画面（ttsUrlNow）と おなじ: その 文の 声が なければ、おなじ よみかたの 声を つかう
+    const all = lessonTtsJobs(lesson).map((j) => ({ ...j, hash: [j.hash, ...sameSoundTexts(j.text).map(ttsHash)].find((h) => index.has(ttsIndexId(h))) ?? j.hash })); // seen なし ＝ まえの レッスンと おなじ 文も ふくめて その レッスンで ながれる 文 ぜんぶ
+    // 改善ループ 31: かいわの あいての 声も できた ので、かいわの 文も ぜんぶ 見る（--no-conv で いままでどおり 数だけ）
+    const noConv = process.argv.includes("--no-conv");
+    const jobs = noConv ? all.filter((j) => j.kind !== "conversation") : all;
     const conv = all.filter((j) => j.kind === "conversation");
     const convIn = conv.filter((j) => index.has(ttsIndexId(j.hash))).length;
     const inIndex = jobs.filter((j) => index.has(ttsIndexId(j.hash)));

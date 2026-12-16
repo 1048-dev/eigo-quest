@@ -409,8 +409,9 @@ async function main(): Promise<number> {
     }
     if (copied || missing) console.log(`   public/tts へ 手元から うつした ${copied}・手元にも ない ${missing}（つくりなおし）`);
   }
-  // 改善ループ 31（オーナーの 12/16 の きめごと）: 1. レッスンの 声 → 2. かいわ（L1 から）→ 3. としょかん・ほか。それぞれ レッスンの じゅん
-  const rank = (j: (typeof jobs)[number]) => (!LATER_KINDS.has(j.kind) ? 0 : j.kind === "conversation" ? 1 : 2);
+  // 改善ループ 31（オーナーの 12/16 の きめごと）: 1. レッスンの 声 → 2. かいわ（L1 から）→ 3. としょかん・ほか。それぞれ レッスンの じゅん。
+  // recap（まとめ・数や 年の 問題の 声。約 170 文）は レッスンで きく もの なので 1 に 入れる
+  const rank = (j: (typeof jobs)[number]) => (!LATER_KINDS.has(j.kind) || j.kind === "recap" ? 0 : j.kind === "conversation" ? 1 : 2);
   // おなじ よみかたの 声が もう ある（これから つくる）文は つくらない（画面は ttsUrlNow で それを つかう）
   const will = new Set(done);
   const covered: string[] = [];
@@ -431,7 +432,7 @@ async function main(): Promise<number> {
 
   const cacheDir = path.join(process.cwd(), ".data", "tts");
   mkdirSync(cacheDir, { recursive: true });
-  // 改善ループ 22: noConv = かいわ（2027-01 に つくる）を のぞいた そろいかた（ループ 21 までの 数と おなじ もの）
+  // 改善ループ 22: noConv = かいわ・としょかん などを のぞいた そろいかた（ループ 21 までの 数と おなじ もの）
   const coverage = (set: Set<string>, noConv = false) => {
     const byLesson = new Map<number, boolean>();
     for (const j of jobs) if (!noConv || !LATER_KINDS.has(j.kind)) byLesson.set(j.lessonNo, (byLesson.get(j.lessonNo) ?? true) && (set.has(j.hash) || sameSoundTexts(j.text).some((t) => set.has(ttsHash(t)))));
@@ -473,7 +474,7 @@ async function main(): Promise<number> {
   let paid = 0, flying = 0;
   let spent = 0, made = 0, reused = 0, failed = 0, idx = 0, stopReason = "";
   let sinceSave = 0;
-  const concurrency = Math.min(8, Math.floor(num("concurrency", 3)));
+  const concurrency = Math.min(13, Math.floor(num("concurrency", 3)));
   const started = Date.now();
   let fatal: Error | null = null;
 

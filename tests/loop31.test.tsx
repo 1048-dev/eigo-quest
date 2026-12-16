@@ -22,6 +22,9 @@ const { buildMonthlyFlexMessage } = await import("@/lib/line/messaging");
 const { ChildOverviewSchema } = await import("@/lib/api/contracts");
 const { ChildCard } = await import("@/components/parent/ChildCard");
 const { TrendLine } = await import("@/components/dashboard/MasteryRadar");
+const { nextSpeech } = await import("@/components/lesson/ConversationStep");
+const { scriptedReply, starterLine } = await import("@/lib/conversation/engine");
+const { speechSentences } = await import("@/lib/speech/voice");
 
 const items = itemsOfLesson(getLesson(1)!);
 const words = items.filter((i) => i.kind === "WORD");
@@ -114,5 +117,27 @@ describe("声を つくる 道具（tts-generate）", () => {
   it("--reserve は 20,000 より 小さく できない。つけなければ プランの 1わりを のこす", () => {
     expect(src).toContain('Math.max(20_000, num("reserve", 20_000))');
     expect(src).toContain("reserve !== null ? Math.max(0, remaining - floor) : budgetOf(snap.limit, remaining)");
+  });
+});
+
+describe("かいわの 声を 先に よみこむ（nextSpeech）", () => {
+  const lesson = getLesson(1)!;
+  const conversation = lesson.conversation!;
+  const base = { conversation, maxTurns: 6, character: "haru" as const, lessonNo: 1 };
+  const first = starterLine(conversation, "haru", 1);
+
+  it("はじめる 前は さいしょの ひとこと", () => {
+    expect(nextSpeech({ ...base, history: [], suggestions: [] })).toEqual(speechSentences(first, "en"));
+  });
+
+  it("どの 候補を えらんでも、つぎの 返事の 文が ぜんぶ はいって いる", () => {
+    const history = [{ role: "ai" as const, text: first }];
+    const suggestions = ["Hello!", "Hi!", "I'm 〇〇."];
+    const got = nextSpeech({ ...base, history, suggestions });
+    for (const childText of suggestions) {
+      for (const s of speechSentences(scriptedReply({ ...base, history, childText }).replyEn, "en")) expect(got).toContain(s);
+    }
+    expect(got.join()).not.toContain("〇〇");
+    expect(new Set(got).size).toBe(got.length);
   });
 });
