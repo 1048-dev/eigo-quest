@@ -18,7 +18,9 @@ const nextConfig: NextConfig = {
   // run19: E2E の ビルドは テスト用の DB（コンテナ）が うごいて いる なかで はしる。ページを つくる ワーカーが CPU の 数だけ
   // 立ちあがると Windows の メモリ（コミット）が たりなく なり、ワーカーが おちた（Zone Allocation failed・0xC0000409）→ 2 つに しぼる
   // 改善ループ 31: ふつうの ビルドも 手元（メモリ 8 GB の PC）では おなじ ように 2回 おちた → 手元は いつも 2 つ（Vercel は 既定の まま。できる ものは おなじ）
-  ...(E2E_BUILD || !process.env.VERCEL ? { experimental: { cpus: 2, webpackMemoryOptimizations: true } } : {}),
+  // 改善ループ 32: コンパイル（サーバー・ブラウザ）が 1つの プロセスで 2 GB（Node の 既定の 上限）に とどいて おちた → 手元は コンパイルごとに
+  // べつの プロセス（webpackBuildWorker）・上限は scripts/lib/buildCmd.ts で 4 GB
+  ...(E2E_BUILD || !process.env.VERCEL ? { experimental: { cpus: 2, webpackMemoryOptimizations: true, webpackBuildWorker: true } } : {}),
   // マイク（発音判定）を使うため、Permissions-Policy で microphone を自ドメインに許可
   // run5 Phase 4（セキュリティの見直し）: ほかのサイトの枠（iframe）に入れさせない・ファイルの種類を ブラウザに推測させない・
   // 外のサイトへ URL の パスを送らない。メールのリンク（?token=）で開く画面は Referer を まったく送らない

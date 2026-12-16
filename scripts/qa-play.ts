@@ -32,6 +32,7 @@ import { FAKE_MEDIA, callLog, playLesson } from "./lib/e2eRobot";
 import { lessonOracle, playTestProd } from "./lib/prodRobot";
 import { argOf, ensureServer } from "./lib/checkServer";
 import { isWin } from "./lib/checkKit";
+import { NEXT_BUILD } from "./lib/buildCmd";
 import { pcLoadLines, pcLoadNote, startPcLoad } from "./lib/pcLoad";
 import { ASSESSMENTS, TOTAL_LESSONS, getAssessment, getLesson } from "../src/lib/curriculum";
 import { buildLessonFlow, type Question } from "../src/lib/curriculum/questions";
@@ -309,7 +310,7 @@ async function main() {
   Object.assign(process.env, { SITE_ACCESS_PASSWORD: "", BLOB_READ_WRITE_TOKEN: "", ANTHROPIC_API_KEY: "", E2E: "0", SKIP_DAILY_LOCK: "" });
   if (!argOf("base") && !process.argv.includes("--skip-build")) {
     console.log("$ next build（ふつう）");
-    const b = spawnSync("npx", ["next", "build"], { cwd: ROOT, stdio: "inherit", shell: isWin, timeout: 1_800_000, env: { ...process.env, E2E: "0" } });
+    const b = spawnSync(NEXT_BUILD[0], NEXT_BUILD.slice(1), { cwd: ROOT, stdio: "inherit", shell: isWin, timeout: 1_800_000, env: { ...process.env, E2E: "0" } });
     if (b.status !== 0) throw new Error("next build に 失敗");
   }
   const server = await ensureServer(3460, "qa-play");

@@ -29,6 +29,7 @@ import type { Browser, BrowserContext, Page } from "playwright";
 import { chromium, LAUNCH_OPTS } from "./lib/browserLaunch";
 import { pcLoadNote, startPcLoad } from "./lib/pcLoad";
 import { clearRateLimits, isWin, run, startServer, stopServer, timeoutArg, waitForServer } from "./lib/checkKit";
+import { NEXT_BUILD } from "./lib/buildCmd";
 import { assertSafeDbUrl, prepareCheckDb, startCheckDb, type CheckDb } from "./lib/checkDb";
 import { argOf, checkServerEnv, freePort } from "./lib/checkServer";
 import { FAKE_MEDIA, answerQuestion, callLog, playLesson, playTest, setSay, type LessonPlay } from "./lib/e2eRobot";
@@ -47,7 +48,7 @@ const SHOTS = path.join(ROOT, "docs", "run10", "report", "e2e-failures");
 const REPORT = path.join(ROOT, "docs", "run10", "report", "e2e.md");
 const CLOCK_FILE = path.join(WORK, "clock.json");
 const PRELOAD = path.join(ROOT, "scripts", "e2e", "clock-preload.cjs").replace(/\\/g, "/");
-const TIMEOUT_SEC = timeoutArg(3000);
+const TIMEOUT_SEC = timeoutArg(5000);
 const ONLY = (argOf("only") ?? "worlds,progress,extras,parent,offline").split(",").map((s) => s.trim()).filter(Boolean);
 const WORLDS = parseRange(argOf("worlds") ?? "1-40", 40);
 // run20: メモリが すくない（ほかの 作業と PC を わけあって いる）ときは 同時に うごかす ワールドを へらす（タブが「Page crashed」で おちた）
@@ -912,7 +913,7 @@ async function main() {
   else {
     const b0 = Date.now();
     console.log("$ E2E=1 next build（.next-e2e）");
-    const build = () => spawnSync("npx", ["next", "build"], { cwd: ROOT, env: { ...process.env, E2E: "1", NEXT_TELEMETRY_DISABLED: "1" }, stdio: "inherit", shell: isWin, timeout: 1_200_000 });
+    const build = () => spawnSync(NEXT_BUILD[0], NEXT_BUILD.slice(1), { cwd: ROOT, env: { ...process.env, E2E: "1", NEXT_TELEMETRY_DISABLED: "1" }, stdio: "inherit", shell: isWin, timeout: 1_800_000 });
     let r = build();
     // run19: PC の メモリが たりない とき ビルドの ワーカーが おちる（Zone Allocation failed・終了コード 134）→ 1 回だけ やりなおす
     if (r.status !== 0 && !r.error) {

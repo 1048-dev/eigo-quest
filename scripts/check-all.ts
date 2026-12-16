@@ -27,6 +27,7 @@ import { prepareCheckDb, startCheckDb, type CheckDb } from "./lib/checkDb";
 import { checkServerEnv, freePort } from "./lib/checkServer";
 import { BUDGETS_KB } from "./bundle-budget";
 import { killStaleServers } from "./lib/staleServers";
+import { NEXT_BUILD } from "./lib/buildCmd";
 
 const ROOT = path.resolve(__dirname, "..");
 const LOG_DIR = path.join(ROOT, ".data", "check-all");
@@ -103,7 +104,7 @@ export const STEPS: Step[] = [
   { name: "tsc", title: "tsc", timeoutSec: 600, cmd: () => ["npx", "tsc", "--noEmit"], count: tscCount },
   { name: "vitest", title: "vitest", timeoutSec: 1800, cmd: () => ["npx", "vitest", "run"], count: vitestCount },
   {
-    name: "build", title: "next build", timeoutSec: 1200, cmd: () => ["npx", "next", "build"], count: buildCount,
+    name: "build", title: "next build", timeoutSec: 1800, cmd: () => [...NEXT_BUILD], count: buildCount,
     extraFail: (log) => (parseBuildRoutes(log).length ? null : "ページの 表が ない"),
     after: (c, ok) => { c.buildOk = ok; },
   },
@@ -117,7 +118,7 @@ export const STEPS: Step[] = [
     count: countOf,
   },
   {
-    name: "e2e", title: "E2E（本物の DB・Phase 4）", timeoutSec: 3600,
+    name: "e2e", title: "E2E（本物の DB・Phase 4）", timeoutSec: 5400,
     skip: (c) => needScript("check:e2e", "Phase 4")() ?? needBuild(c) ?? (c.db ? null : `DB なし: ${c.dbError ?? "?"}`),
     before: async (c) => { if (PKG.scripts["check:e2e"] && c.buildOk) await ensureDb(c); },
     cmd: (c) => ["npm", "run", "-s", "check:e2e", "--", "--db", c.db!.url],
