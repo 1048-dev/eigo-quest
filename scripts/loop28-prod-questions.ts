@@ -28,8 +28,8 @@ async function main() {
   ])];
   console.log(`あとから よむ JS ${lazy.length} こ`);
   const js = `${first}\n${await load(lazy)}`;
-  // ループ 29: おわりの ことば・まとまり、🔊 の おてほん
-  const want = ["まんなかの おとは どれ？", "おわりの つづりは どれ？", "おわりの ことばは どれ？", "おわりの まとまりは どれ？", "watches washes"];
+  // ループ 29: おわりの ことば・まとまり、🔊 の おてほん。ループ 30: つよく いう ことば（ワールド26）・🔊 ヒント
+  const want = ["まんなかの おとは どれ？", "おわりの つづりは どれ？", "おわりの ことばは どれ？", "おわりの まとまりは どれ？", "watches washes", "この いみに なるのは、どの ことばを つよく いう とき？", "ヒントを きく"];
   // minify で 日本語が \uXXXX に なる ことも ある
   const esc = (s: string) => [...s].map((c) => (c.charCodeAt(0) > 126 ? `\\u${c.charCodeAt(0).toString(16).padStart(4, "0")}` : c)).join("");
   const ok = want.filter((w) => js.includes(w) || js.toLowerCase().includes(esc(w)));
