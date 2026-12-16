@@ -57,7 +57,7 @@ async function main() {
       cdp.on("Network.requestWillBeSent", (e: { requestId: string; request: { url: string }; timestamp: number }) => {
         urls.set(e.requestId, e.request.url);
         lastTs = Math.max(lastTs, e.timestamp);
-        const kind = e.request.url.includes("/tts/index.txt") ? "index" : e.request.url.includes(".mp3") ? "mp3" : null;
+        const kind = e.request.url.includes("/tts/index.") ? "index" : e.request.url.includes(".mp3") ? "mp3" : null;
         if (kind) timing.push({ id: e.requestId, kind, start: e.timestamp });
       });
       cdp.on("Network.loadingFinished", (e: { requestId: string; encodedDataLength: number; timestamp: number }) => {
@@ -65,7 +65,7 @@ async function main() {
         const tm = timing.find((x) => x.id === e.requestId);
         if (tm) tm.end = e.timestamp;
         const u = urls.get(e.requestId) ?? "";
-        if (u.includes("/tts/index.txt")) indexBytes += e.encodedDataLength;
+        if (u.includes("/tts/index.")) indexBytes += e.encodedDataLength;
         if (u.includes(".mp3")) { mp3Bytes += e.encodedDataLength; mp3n++; }
       });
       try {
@@ -111,7 +111,7 @@ async function main() {
         for (let i = 0; i < events.length - 1; i++) if (events[i].k === "end" && events[i + 1].k === "play") gap = Math.max(gap, events[i + 1].t - events[i].t);
         const ok = !!first && robotBefore.length === 0 && robotAfter.length === 0;
         if (!ok) bad++;
-        const line = `${ok ? "✔" : "✖"} ${net}: マップ ${mapSec.toFixed(1)}秒・レッスン ${lessonSec.toFixed(1)}秒・1つめの mp3 まで ${first ? Math.round(first.t - t0) : "なし"} ms（音が でるまで ${firstSound ? Math.round(firstSound.t - t0) : "なし"} ms）・play→音 さいだい ${waits.length ? Math.round(Math.max(...waits)) : "-"} ms・${SECS}秒で mp3 ${mp3.length} かい・ブラウザの 声 まえ ${robotBefore.length}／あと ${robotAfter.length}${robotBefore.length + robotAfter.length ? `（${[...robotBefore, ...robotAfter].slice(0, 3).map((s) => s.text).join(" / ")}）` : ""}・いちばん ながい あいだ ${Math.round(gap)} ms・index.txt ${Math.round(indexBytes / 1024)} KB・mp3 ${mp3n} こ ${Math.round(mp3Bytes / 1024)} KB`;
+        const line = `${ok ? "✔" : "✖"} ${net}: マップ ${mapSec.toFixed(1)}秒・レッスン ${lessonSec.toFixed(1)}秒・1つめの mp3 まで ${first ? Math.round(first.t - t0) : "なし"} ms（音が でるまで ${firstSound ? Math.round(firstSound.t - t0) : "なし"} ms）・play→音 さいだい ${waits.length ? Math.round(Math.max(...waits)) : "-"} ms・${SECS}秒で mp3 ${mp3.length} かい・ブラウザの 声 まえ ${robotBefore.length}／あと ${robotAfter.length}${robotBefore.length + robotAfter.length ? `（${[...robotBefore, ...robotAfter].slice(0, 3).map((s) => s.text).join(" / ")}）` : ""}・いちばん ながい あいだ ${Math.round(gap)} ms・目じるし ${Math.round(indexBytes / 1024)} KB・mp3 ${mp3n} こ ${Math.round(mp3Bytes / 1024)} KB`;
         console.log(line);
         const rel = (t?: number) => (t === undefined ? "…" : (t - clickAt).toFixed(1));
         const tl = `   ${viaLink ? "リンクで" : "goto で"} レッスンへ・「はじめる」を 0 秒 と して: ` + timing.filter((x) => x.kind === "index" || x.end === undefined || x.end > clickAt - 30).slice(0, 8).map((x) => `${x.kind} ${rel(x.start)}→${rel(x.end)}`).join(" / ");

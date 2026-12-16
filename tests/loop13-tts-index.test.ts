@@ -2,7 +2,7 @@
  * 改善ループ 13: 音声が ある 文の ちいさい 目じるし（/tts/index.txt）。manifest.json（725 KB）の かわりに ブラウザが よむ。
  */
 import { describe, expect, it } from "vitest";
-import { TTS_INDEX_ID_LEN, buildTtsIndex, parseTtsIndex, ttsIndexId } from "@/lib/speech/ttsConfig";
+import { TTS_INDEX_ID_LEN, buildTtsIndex, packTtsIndex, parseTtsIndex, ttsIndexId, unpackTtsIndex } from "@/lib/speech/ttsConfig";
 import { ttsHash } from "@/lib/speech/ttsKey";
 
 describe("ttsIndex", () => {
@@ -22,6 +22,19 @@ describe("ttsIndex", () => {
     for (const h of hashes) expect(ids.has(ttsIndexId(h))).toBe(true);
     const others = Array.from({ length: 3000 }, (_, i) => ttsHash(`Other words ${i}.`));
     expect(others.filter((h) => ids.has(ttsIndexId(h))).length).toBeLessThanOrEqual(1);
+  });
+
+  it("index.bin: index.txt と おなじ 中身・半分より 小さい・こわれた ものは null（index.txt に もどる）", () => {
+    for (const n of [1, 2, 3000]) {
+      const list = hashes.slice(0, n);
+      expect([...unpackTtsIndex(packTtsIndex(list))!].sort()).toEqual([...parseTtsIndex(buildTtsIndex(list))].sort());
+    }
+    const bin = packTtsIndex(hashes);
+    expect(bin.length).toBeLessThan(buildTtsIndex(hashes).length / 2);
+    expect(unpackTtsIndex(bin.slice(0, -50))).toBeNull();
+    expect(unpackTtsIndex(new TextEncoder().encode("<html>not found</html>"))).toBeNull();
+    expect(unpackTtsIndex(new Uint8Array())).toBeNull();
+    expect(unpackTtsIndex(packTtsIndex([]))!.size).toBe(0);
   });
 
   it("おかしな ハッシュは 入れない・こわれた 文字は からっぽ（ブラウザの 声に もどる）", () => {

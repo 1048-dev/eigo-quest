@@ -49,5 +49,59 @@ export function parseTtsIndex(text: string): Set<string> {
   for (let i = 0; i < t.length; i += TTS_INDEX_ID_LEN) ids.add(t.slice(i, i + TTS_INDEX_ID_LEN));
   return ids;
 }
+/**
+ * 改善ループ 31: 目じるしの つめた 形（index.bin）。かいわの 声も つくって 文が 43,000 → 86,000 に なり、index.txt は br でも 約 270 KB
+ * （Slow 3G で 5秒 いじょう）。目じるしを 数（36 進 6 けた）に して 小さい じゅんに ならべ、となりとの 差を Rice 符号で 書く → 約 175 KB。
+ * 形: "EQT1"・k（1 バイト）・数（4 バイト・リトルエンディアン）・ビットの ならび（商は 1 を q こ ＋ 0、あまりは k ビット）。
+ * こわれて いる・古い デプロイで ない ときは index.txt に もどる。
+ */
+export const TTS_INDEX_BIN_KEY = "tts/index.bin";
+export const TTS_INDEX_BIN_URL = "/tts/index.bin";
+const BIN_MAGIC = [0x45, 0x51, 0x54, 0x31];
+const BIN_HEAD = 9;
+export function packTtsIndex(hashes: Iterable<string>): Uint8Array {
+  const ids = new Set<number>();
+  for (const h of hashes) if (/^[0-9a-z]{22}$/.test(h)) ids.add(parseInt(ttsIndexId(h), 36));
+  const sorted = [...ids].sort((a, b) => a - b);
+  const avg = sorted.length ? (sorted[sorted.length - 1]! + 1) / sorted.length : 1;
+  const k = Math.max(0, Math.min(24, Math.floor(Math.log2(Math.max(1, avg * 0.7)))));
+  const m = 2 ** k;
+  const out = [...BIN_MAGIC, k, ...[0, 8, 16, 24].map((s) => (sorted.length >>> s) & 255)];
+  let byte = 0, used = 0;
+  const bit = (b: number) => { byte = (byte << 1) | b; if (++used === 8) { out.push(byte); byte = 0; used = 0; } };
+  let prev = -1;
+  for (const n of sorted) {
+    const d = n - prev - 1;
+    prev = n;
+    for (let q = Math.floor(d / m); q > 0; q--) bit(1);
+    bit(0);
+    const r = d % m;
+    for (let i = k - 1; i >= 0; i--) bit((r >>> i) & 1);
+  }
+  while (used) bit(1);
+  return Uint8Array.from(out);
+}
+/** よめない ときは null（よぶ ほうが index.txt に もどる） */
+export function unpackTtsIndex(b: Uint8Array): Set<string> | null {
+  if (b.length < BIN_HEAD || BIN_MAGIC.some((x, i) => b[i] !== x)) return null;
+  const k = b[4]!, count = b[5]! + b[6]! * 256 + b[7]! * 65536 + b[8]! * 16777216;
+  if (k > 24 || count > b.length * 8) return null;
+  const m = 2 ** k;
+  const end = b.length * 8;
+  let at = BIN_HEAD * 8;
+  const ids = new Set<string>();
+  let prev = -1;
+  for (let i = 0; i < count; i++) {
+    let q = 0;
+    while (at < end && (b[at >> 3]! >> (7 - (at & 7))) & 1) { q++; at++; }
+    at++;
+    if (at + k > end) return null; // とちゅうで きれた
+    let r = 0;
+    for (let j = 0; j < k; j++, at++) r = (r << 1) | ((b[at >> 3]! >> (7 - (at & 7))) & 1);
+    prev += q * m + r + 1;
+    ids.add(prev.toString(36).padStart(TTS_INDEX_ID_LEN, "0"));
+  }
+  return ids;
+}
 /** デプロイに 入れる 場所（public/ の 下。キーと おなじ 形: tts/manifest.json・tts/audio/<ハッシュ>.mp3） */
 export const TTS_PUBLIC_DIR = "public";

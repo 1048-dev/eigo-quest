@@ -17,7 +17,8 @@ import {
 } from "@/lib/conversation/engine";
 import { NAME_SLOT, buildRolePlay } from "@/lib/conversation/roleplay";
 import { pickHeard } from "@/lib/conversation/heard";
-import { speakSentences, stopSpeech } from "@/lib/speech/tts";
+import { prefetchSpeech, speakSentences, stopSpeech } from "@/lib/speech/tts";
+import { speechSentences } from "@/lib/speech/voice";
 import { isSpeechRecognitionSupported, listenForTarget } from "@/lib/speech/recognition";
 import { MAX_SPEAK_TRIES } from "@/lib/speech/speakCheck";
 import { StandingFigure } from "@/components/characters/StandingArt";
@@ -32,6 +33,22 @@ export const NAME_JA: Record<ConversationCharacter, string> = { haru: "ハル", 
 const spokenModel = (en: string) => en.split(NAME_SLOT).join("").replace(/\s+([.!?,])/g, "$1");
 
 export interface Bubble extends ConversationTurn { ja?: string }
+
+/**
+ * 改善ループ 31: つぎに ならす かもしれない 文（文ごと）。かいわの 声が エマ先生の mp3 に なった ので、よわい 電波では
+ * 返事が 出てから とりに いって だまって いた → 子どもが かんがえて いる あいだに とって おく。
+ * どの 候補を えらんでも いう 文（つぎの セリフ）を さきに・そのあと 候補の 🔊。はじめる 前（history が からっぽ）は さいしょの ひとこと。
+ */
+export function nextSpeech(a: { conversation: LessonConversation; history: ConversationTurn[]; suggestions: string[]; maxTurns: number; character: ConversationCharacter; lessonNo: number }): string[] {
+  const first = starterLine(a.conversation, a.character, a.lessonNo);
+  if (a.history.length === 0) return speechSentences(first, "en");
+  const count = new Map<string, number>();
+  for (const childText of a.suggestions) {
+    for (const s of new Set(speechSentences(scriptedReply({ ...a, childText }).replyEn, "en"))) count.set(s, (count.get(s) ?? 0) + 1);
+  }
+  const replies = [...count].sort((x, y) => y[1] - x[1]).map(([s]) => s);
+  return [...new Set([...replies, ...a.suggestions.flatMap((s) => speechSentences(spokenModel(s), "en"))])];
+}
 
 /** 子どもの ことばに 入っていた目標表現 → レッスンの EXPRESSION 項目（SPEAKING のログ用） */
 export function conversationLogs(childTexts: string[], targets: string[], items: LearningItemDef[]): AnswerLog[] {
@@ -154,6 +171,17 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
     setSuggestionsJa(rp?.steps[0].childJa ?? []);
     void say(first);
   };
+
+  // 改善ループ 31: つぎの 声を さきに とる（はじめる 画面では さいしょの ひとこと・かいわ 中は 候補ごとの 返事）
+  const waiting = !done && !busy && (bubbles.length === 0 || bubbles[bubbles.length - 1]!.role === "ai");
+  useEffect(() => {
+    if (!waiting) return;
+    const texts = nextSpeech({ conversation: conv, history: bubbles.map(({ role, text: t }) => ({ role, text: t })), suggestions, maxTurns, character, lessonNo });
+    prefetchSpeech(texts.slice(0, 8));
+    if (texts.length > 8) prefetchSpeech(texts.slice(8, 14));
+    // bubbles と suggestions は いっしょに かわる（返事が とどいた とき）
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [waiting, bubbles.length]);
 
   const childTurns = bubbles.filter((b) => b.role === "child").length;
   // 改善ループ 3: 1・2年の レッスンは タイプさせない（PLAN の きまり）。えらぶ ことばが ある ときは 入力らんを 出さない。

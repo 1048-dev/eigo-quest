@@ -77,7 +77,7 @@ export interface AnswerLog {
 async function recordResponses(tx: Tx, userId: string, logs: AnswerLog[], context: AttemptSource, attemptId: string | null, now: Date) {
   if (logs.length === 0) return;
   await tx.itemResponse.createMany({
-    data: logs.map((l) => ({ userId, ...l, context, attemptId })),
+    data: logs.map((l) => ({ userId, ...l, context, attemptId, createdAt: now })),
   });
   // 同一項目が複数スキルで出ても、記憶更新は「項目単位」で1回（全問正解なら正解扱い）
   const byItem = new Map<string, { correct: boolean; score: number }>();

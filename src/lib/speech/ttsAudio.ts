@@ -1,11 +1,11 @@
 "use client";
 /**
  * run15 D: 前もって つくった エマ先生の 声（ElevenLabs の mp3）を ブラウザで ならす。
- *  - /tts/index.txt（改善ループ 13。なければ /tts/manifest.json）で ある 音声を 1 回 よむ。とれない・オフライン → からっぽ（ブラウザの 読み上げ）
+ *  - /tts/index.bin（改善ループ 31。なければ index.txt・manifest.json）で ある 音声を 1 回 よむ。とれない・オフライン → からっぽ（ブラウザの 読み上げ）
  *  - 音声は 1 つの <audio> を つかいまわす（iPhone は さいしょの タップで 1 回 ならすと あとは ならせる）
  *  - 速さは playbackRate（ピッチは かえない）。ならせない ときは false → よぶ ほうが 読み上げに もどる
  */
-import { TTS_INDEX_URL, TTS_MANIFEST_URL, parseTtsIndex, ttsAudioUrl, ttsIndexId } from "./ttsConfig";
+import { TTS_INDEX_BIN_URL, TTS_INDEX_URL, TTS_MANIFEST_URL, parseTtsIndex, ttsAudioUrl, ttsIndexId, unpackTtsIndex } from "./ttsConfig";
 import { sameSoundTexts, ttsHash } from "./ttsKey";
 
 let hashes: Set<string> | null = null;
@@ -32,6 +32,12 @@ export function loadTtsManifest(): Promise<Set<string>> {
       const ctrl = new AbortController();
       const t = setTimeout(() => ctrl.abort(), LOAD_TIMEOUT_MS);
       try {
+        // 改善ループ 31: つめた 形（index.bin・約 175 KB）を さきに。なければ（古い デプロイ）index.txt
+        const rb = await fetch(TTS_INDEX_BIN_URL, { signal: ctrl.signal, credentials: "same-origin", priority: "high" } as RequestInit);
+        if (rb.ok) {
+          const ids = unpackTtsIndex(new Uint8Array(await rb.arrayBuffer()));
+          if (ids?.size) { hashes = ids; return hashes; }
+        }
         const ri = await fetch(TTS_INDEX_URL, { signal: ctrl.signal, credentials: "same-origin", priority: "high" } as RequestInit);
         if (ri.ok) {
           const ids = parseTtsIndex(await ri.text());

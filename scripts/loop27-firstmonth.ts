@@ -63,6 +63,9 @@ async function main() {
       await prisma.user.update({ where: { id }, data: { createdAt: new Date(START) } });
       let alerts = 0, retries = 0, stuck = 0, noQuest = 0, maxTries = 0, studied = 0;
       const weekBad: string[] = [];
+      /** 改善ループ 31: おぼえた たんごは へらない・7日で ふえた 数は ほんとうの 差と おなじ */
+      const wordsBy: number[] = [];
+      const wordBad: string[] = [];
       const byDay = new Map<string, number>();
       for (let d = 0; d < DAYS; d++) {
         let t = START + d * DAY;
@@ -114,13 +117,18 @@ async function main() {
         const o = (await getParentOverview(parent.id, new Date(t))).find((c) => c.id === id)!;
         const want = [...byDay].filter(([x]) => Date.parse(today) - Date.parse(x) < 7 * DAY).reduce((s, [, n]) => s + n, 0);
         if (o.week!.lessonsThisWeek !== want || o.week!.days.at(-1)!.date !== today) weekBad.push(`${today} ${o.week!.lessonsThisWeek}≠${want}`);
-        if (!quiet) console.log(`  ${kid.name} ${today} L${o.lessonsDone} 🔥${o.streakDays} 🪙${o.coins} 習得${o.masteryOverall}% 週${o.week!.lessonsThisWeek}/${o.week!.studyDaysThisWeek}日 [${o.reports!.months.map((m) => m.month).join(",")}] WB${o.reports!.workbook?.pack}/${o.reports!.prevWorkbook?.pack ?? "-"}${shown}`);
+        wordsBy.push(o.wordsLearned);
+        if (d > 0 && o.wordsLearned < wordsBy[d - 1]!) wordBad.push(`${today} ${wordsBy[d - 1]} → ${o.wordsLearned}`);
+        const gain = o.wordsLearned - (wordsBy[d - 7] ?? 0);
+        if (o.wordsThisWeek !== gain) wordBad.push(`${today} 今週 ${o.wordsThisWeek}≠${gain}`);
+        if (!quiet) console.log(`  ${kid.name} ${today} L${o.lessonsDone} 🔥${o.streakDays} 🪙${o.coins} たんご${o.wordsLearned}(+${o.wordsThisWeek}) 思い出せる${o.masteryOverall}% 週${o.week!.lessonsThisWeek}/${o.week!.studyDaysThisWeek}日 [${o.reports!.months.map((m) => m.month).join(",")}] WB${o.reports!.workbook?.pack}/${o.reports!.prevWorkbook?.pack ?? "-"}${shown}`);
       }
       const end = new Date(START + (DAYS - 1) * DAY + 3 * 3600_000);
       const u = await prisma.user.findUniqueOrThrow({ where: { id } });
       const o = (await getParentOverview(parent.id, end)).find((c) => c.id === id)!;
       check(`${kid.name} きょうの クエスト`, noQuest === 0, `${DAYS}日・L${o.lessonsDone}・クエストが ない 日 ${noQuest}`);
       check(`${kid.name} この1週間`, weekBad.length === 0, weekBad.slice(0, 3).join(" / ") || "まいにち あって いる");
+      check(`${kid.name} おぼえた たんご`, wordBad.length === 0 && o.wordsLearned > 0, wordBad.slice(0, 3).join(" / ") || `へらない・${DAYS}日で ${o.wordsLearned}こ（思い出せる 割合は ${o.masteryOverall}%）`);
       console.log(`  ${kid.name}: あそんだ 日 ${studied}・おたから ${alerts}・テストの やりなおし ${retries}（さいだい ${maxTries} 回）・その日 うからず ${stuck}・コイン ${u.coins}（ぜんぶ ${u.totalCoinsEarned}）・最長 ${u.longestStreak}日`);
       for (const [month, want] of [["2026-12", "2026年12月"], ["2027-01", "2027年1月"]] as const) {
         const rep = (await buildReportForChild(id, month, end))!;

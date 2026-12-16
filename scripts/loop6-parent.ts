@@ -7,6 +7,7 @@
  *
  *  relock   おうちの方の ページから 子どもの 画面に もどした あと、子どもが 暗証番号なしで 入れないか
  *  radar    きょうだいの「6つの力」を 見ただけで、あそぶ 子が かわらないか
+ *  words    いちばん 大きい 数は「おぼえた たんご」（改善ループ 31）。30日 たって 思い出せる 割合が 下がっても・まちがえても へらないか
  *  limit    1日の 回数を かえたら、すぐ 上の「上限」も かわるか
  *  notice   2人めの 子を 編集・保存 → 「保存しました」が 画面の 中に 見えるか
  *  first    登録 → 子どもを 追加 → つぎに する こと（あそびはじめる ボタン）が 画面の 中に あるか
@@ -25,6 +26,7 @@ import path from "node:path";
 import { PrismaClient } from "@prisma/client";
 import type { Page } from "playwright";
 import { chromium, LAUNCH_OPTS } from "./lib/browserLaunch";
+import { getLesson, itemsOfLesson } from "@/lib/curriculum";
 import { hashSecret } from "@/lib/auth/password";
 import { FAKE_MEDIA, callLog } from "./lib/e2eRobot";
 import { startServer, stopServer, waitForServer } from "./lib/checkKit";
@@ -116,6 +118,35 @@ async function main() {
       const del = await post(f.page, `/api/children/${f.ids[1]}`, {}, "DELETE");
       await shot(f.page, "relock");
       check("relock（子どもに わたした あと）", inside === 0 && pad > 0 && del === 403, `すぐ「おうちの方」を おす → ${inside ? "暗証番号なしで 入れた" : pad ? "暗証番号を きく" : "?"}・きょうだいを 消す API ${del}`);
+      await f.ctx.close();
+    });
+
+    await run("words", async () => {
+      const f = await family([{ nickname: "ハナ", cleared: 12 }]);
+      const userId = f.ids[0]!;
+      const at = (off: number) => new Date(Date.now() + off * DAY);
+      // L1〜9 は 30日 まえ、L10〜12 は 2日 まえに 正解。L1 の 単語は きのう まちがえた
+      const words = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => itemsOfLesson(getLesson(from + i)!).filter((x) => x.kind === "WORD")).flat();
+      const old = words(1, 9), fresh = words(10, 12), missed = words(1, 1);
+      const row = (itemId: string, correct: boolean, createdAt: Date) => ({ userId, itemId, skill: "VOCABULARY" as const, questionType: "meaning_choose", correct, createdAt });
+      await db.itemResponse.createMany({ data: [...old.map((w) => row(w.id, true, at(-30))), ...fresh.map((w) => row(w.id, true, at(-2))), ...missed.map((w) => row(w.id, false, at(-1)))] });
+      await db.itemMemory.createMany({ data: [...old.map((w) => ({ userId, itemId: w.id, stability: 1, difficulty: 5, reviewCount: 1, lapses: 0, accuracyEwma: 1, lastReviewedAt: at(-30) })), ...fresh.map((w) => ({ userId, itemId: w.id, stability: 1, difficulty: 5, reviewCount: 1, lapses: 0, accuracyEwma: 1, lastReviewedAt: at(-2) }))] });
+      const uniq = (xs: { text: string }[]) => new Set(xs.map((x) => x.text.toLowerCase()));
+      const want = uniq([...old, ...fresh]).size, gain = [...uniq(fresh)].filter((w) => !uniq(old).has(w)).length;
+      await open(f.page, "/parent");
+      await parentReady(f.page);
+      const box = f.page.getByTestId("words-learned");
+      const t = (await box.innerText()).replace(/\s+/g, " ");
+      const big = await box.locator("span").first().evaluate((e) => parseFloat(getComputedStyle(e).fontSize));
+      const whole = await text(f.page);
+      await box.scrollIntoViewIfNeeded();
+      await shot(f.page, "words");
+      await card(f.page, "ハナ").getByRole("button", { name: /6つの力のレーダー/ }).click();
+      const line = f.page.getByRole("img", { name: "おぼえた たんごの推移" });
+      const drawn = await line.waitFor({ timeout: 20_000 }).then(() => true, () => false);
+      if (drawn) await line.scrollIntoViewIfNeeded();
+      await shot(f.page, "words-trend");
+      check("words", t.includes(`おぼえた たんご ${want}`) && t.includes(`+${gain} こ（今週）`) && big >= 40 && !whole.includes("習得率") && drawn, `${t}（ほんとう ${want}・今週 ${gain}・字 ${big}px・推移の 線 ${drawn ? "あり" : "なし"}）`);
       await f.ctx.close();
     });
 
