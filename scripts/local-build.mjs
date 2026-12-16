@@ -8,13 +8,18 @@
 import { spawn } from "node:child_process";
 import { pathToFileURL } from "node:url";
 
-const MAX = 3;
+/**
+ * やりなおす ごとの ヒープの 上限（MB）。大きいと V8 が ごみを あつめずに つかいつづけ、この PC では Windows の メモリが なくなる。
+ * 小さすぎると ヒープの 中で たりなく なる → 小さい ほうから ためす
+ */
+const HEAPS = [2560, 3072, 4096];
 /** メモリ不足で おちた しるし（3221226505 = 0xC0000409・134 = abort） */
 export const outOfMemory = (log) => /exited with code: (3221226505|134)\b|Zone Allocation failed|heap out of memory|Array buffer allocation failed/i.test(log);
 
-const build = () => new Promise((done) => {
+const build = (heap) => new Promise((done) => {
   let log = "";
-  const p = spawn(process.execPath, ["--max-old-space-size=4096", "node_modules/next/dist/bin/next", "build"], { stdio: ["ignore", "pipe", "pipe"], windowsHide: true });
+  const args = [`--max-old-space-size=${heap}`, "--max-semi-space-size=16", "node_modules/next/dist/bin/next", "build"];
+  const p = spawn(process.execPath, args, { stdio: ["ignore", "pipe", "pipe"], windowsHide: true });
   p.stdout.on("data", (b) => { log += b; process.stdout.write(b); });
   p.stderr.on("data", (b) => { log += b; process.stderr.write(b); });
   p.on("close", (code) => done({ code: code ?? 1, log: code === 3221226505 ? `${log}\nexited with code: ${code}` : log }));
@@ -22,10 +27,10 @@ const build = () => new Promise((done) => {
 
 async function main() {
   for (let i = 1; ; i++) {
-    const { code, log } = await build();
+    const { code, log } = await build(HEAPS[i - 1]);
     if (code === 0) process.exit(0);
-    if (i >= MAX || !outOfMemory(log)) process.exit(1);
-    console.log(`\n⚠ メモリ不足で ビルドが おちた → 20秒 まって やりなおす（${i + 1}/${MAX} 回め）\n`);
+    if (i >= HEAPS.length || !outOfMemory(log)) process.exit(1);
+    console.log(`\n⚠ メモリ不足で ビルドが おちた → 20秒 まって やりなおす（${i + 1}/${HEAPS.length} 回め・ヒープ ${HEAPS[i]} MB）\n`);
     await new Promise((r) => setTimeout(r, 20_000));
   }
 }

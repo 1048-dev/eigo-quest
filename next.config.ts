@@ -84,7 +84,13 @@ const nextConfig: NextConfig = {
   // （ブラウザは ensureLessonsLoaded で 必要な ワールドだけ あとから 読む）。サーバーは そのまま 全部 読む。
   // run8: ワールド13〜40 の フォニックス問題（bundledPhonics.ts）も おなじように 空の bundledPhonics.browser.ts に 差しかえる
   // （ブラウザは ensurePhonicsLoaded で その回の ワールドまで あとから 読む）
-  webpack(config, { isServer, webpack }) {
+  webpack(config, { dev, isServer, webpack }) {
+    // 改善ループ 32: 手元の ビルドは webpack の キャッシュ（メモリに ぜんぶ のこす・ディスク 1.3 GB）を つかわず、いちどに よむ ファイルも へらす。
+    // メモリ 8 GB の PC で コンパイルが 0xC0000409 で おちて いた（キャッシュが あっても 5分 かかり、はやく ならない）。できる ものは おなじ・Vercel は そのまま
+    if (!dev && !process.env.VERCEL) {
+      config.cache = false;
+      config.parallelism = 16;
+    }
     if (!isServer) {
       config.plugins.push(new webpack.NormalModuleReplacementPlugin(/[\\/](bundledWorlds|bundledPhonics)$/, (resource: { request: string }) => {
         resource.request = resource.request.replace(/(bundledWorlds|bundledPhonics)$/, "$1.browser");
