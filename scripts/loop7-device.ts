@@ -472,7 +472,7 @@ async function main() {
       await c.page.getByRole("button", { name: /クイズに こたえる/ }).click({ timeout: 45_000 });
       const q = c.page.getByRole("button", { name: /（もういちど きく）$/ });
       for (let i = 0; i < 4; i++) { await q.click(); await c.page.waitForTimeout(150); }
-      await c.page.locator("div.grid.gap-2 > button").first().click();
+      await c.page.locator('button.btn[lang="en"]').first().click();
       await c.page.getByRole("button", { name: "つぎへ ▶" }).click();
       const t = await now(c.page);
       await c.page.waitForTimeout(5000);

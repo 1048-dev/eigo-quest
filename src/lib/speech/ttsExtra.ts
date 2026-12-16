@@ -7,13 +7,16 @@ import { LESSONS, itemsOfLesson } from "@/lib/curriculum";
 import { makeQuestion, seededRng } from "@/lib/curriculum/questions";
 import { focusExampleWord, spokenPhonicsWord } from "@/lib/curriculum/phonicsButtons";
 import { buildRecapScript } from "@/lib/recap/script";
-import { STORY_STAGES, loadChants, loadStoryStage } from "@/lib/library/catalog";
+import { STORY_STAGES, loadChants, loadStoryStage, loadTalkThemes } from "@/lib/library/catalog";
+import { themeConversation } from "@/lib/library/talk";
+import { conversationTtsLines } from "@/lib/conversation/engine";
 import { loadYearlyTest } from "@/lib/yearly/catalog";
 import { choiceSpeech, yearlyItemLines } from "@/lib/yearly/audio";
 import { YEARLY_STAGES } from "@/lib/yearly/spec";
 import { STAGES } from "@/lib/curriculum/stages";
 import { itemSpeech } from "@/lib/teacher/listenFirst";
-import { CURRICULUM_RULES } from "@/lib/domain/config";
+import { CURRICULUM_RULES, LIBRARY_RULES } from "@/lib/domain/config";
+import { MONSTERS } from "@/lib/game/monsters";
 import type { ExtraTtsLine } from "./ttsPlan";
 
 export async function extraTtsLines(): Promise<ExtraTtsLine[]> {
@@ -40,6 +43,12 @@ export async function extraTtsLines(): Promise<ExtraTtsLine[]> {
     }
   }
   for (const c of await loadChants()) for (const l of c.lines) out.push({ text: l.en, lessonNo: at(c.unlockLesson), kind: "library" });
+  // 改善ループ 32: フリートーク（L90 から）の あいての 文が 計画に なかった
+  for (const t of await loadTalkThemes()) {
+    for (const text of conversationTtsLines(themeConversation(t), t.character, 1)) out.push({ text, lessonNo: at(Math.max(t.unlockLesson, LIBRARY_RULES.freeTalkUnlockLesson)), kind: "library", sentences: true });
+  }
+  // 改善ループ 32: モンスターの カードの「おぼえる えいたんご」
+  for (const w of new Set(MONSTERS.flatMap((m) => m.words.map((x) => x.en)))) out.push({ text: itemSpeech(w), lessonNo: 1, kind: "library" });
   for (const stage of YEARLY_STAGES) {
     const t = await loadYearlyTest(stage);
     if (!t) continue;

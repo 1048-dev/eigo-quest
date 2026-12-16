@@ -13,6 +13,7 @@ import { MonsterArt } from "@/components/characters/MonsterArt";
 import { monsterSrc, SMALL_MONSTER_MAX_PX } from "@/lib/art/renderedArt";
 import { archetypeOf, elementOf, RARITY_STYLE, resolveMonster, type ElementId } from "@/lib/game/monsters";
 import { useKanaMode } from "@/lib/kana/KanaMode";
+import { speakItem } from "@/lib/speech/tts";
 
 /** かなモードの 属性バッジ（1もじの 漢字の かわり） */
 const ELEMENT_EMOJI: Record<ElementId, string> = { flame: "🔥", tide: "💧", thunder: "⚡", verdant: "🌲", radiant: "✨", umbra: "🌑", frost: "❄️", terra: "⛰️", gale: "🍃", crystal: "💎" };
@@ -67,7 +68,17 @@ export function MonsterCard({ id, owned = true, count = 0, size = "md", isNew = 
             </div>
           )}
           {size === "lg" && owned && (
-            <p className="mt-2 text-[11px] font-bold text-[var(--ink-2)]">{kana ? "おぼえる えいたんご：" : "おぼえる英単語："}{m.words.map((w) => `${w.en}（${kana ? w.jaKana : w.ja}）`).join(" / ")}</p>
+            // 改善ループ 32: 「えいたんごも おぼえる」と 書いて あるのに、英語を 読めない 1・2年は きく ことが できなかった → おすと きこえる
+            <div className="mt-2 text-[11px] font-bold text-[var(--ink-2)]">
+              <p>{kana ? "おぼえる えいたんご" : "おぼえる英単語"}</p>
+              <div className="mt-1 flex flex-wrap justify-center gap-1.5">
+                {m.words.map((w) => (
+                  <button key={w.en} type="button" data-hear className="min-h-10 rounded-xl border-2 border-[#ffd96a]/60 px-2 text-sm font-black" onClick={() => void speakItem(w.en)}>
+                    🔊 <span lang="en">{w.en}</span>（{kana ? w.jaKana : w.ja}）
+                  </button>
+                ))}
+              </div>
+            </div>
           )}
         </div>
       </div>

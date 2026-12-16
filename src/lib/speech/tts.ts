@@ -16,14 +16,14 @@ import { speakTtsText } from "./ttsKey";
  *  - いちばん しぜんな 声（Natural / Neural / Online / Enhanced / Premium / Siri / Google）
  *  - 記号・絵文字は 読まない。文ごとに わけて キューに 入れる（speechSynthesis.cancel() で ぜんぶ とまる）
  */
-export function speak(text: string, rate: number = loadSpeechRate(), lang: "en-US" | "ja-JP" = "en-US"): Promise<void> {
+export function speak(text: string, rate: number = loadSpeechRate(), lang: "en-US" | "ja-JP" = "en-US", group?: VoiceGroup): Promise<void> {
   // run15 D: エマ先生の 声（ElevenLabs）が あれば それを ならす。なければ・ならせなければ ブラウザの 読み上げ
   const l = lang === "en-US" ? "en" : "ja";
   const g = speechGen;
   const key = speakTtsText(text, l);
   // manifest が もう ある ときは まよわず すぐ ならす（タップの なかで はじめる。iPhone の きまり）
   if (ttsManifestReady()) {
-    const now = ttsUrlNow(key);
+    const now = oneVoice(group) ? ttsUrlNow(key) : null;
     if (!now) return browserSpeak(text, rate, lang);
     const p = playTtsUrl(now, rate);
     return p.done.then((ok) => (ok || g !== speechGen ? undefined : browserSpeak(text, rate, lang)));
@@ -31,10 +31,23 @@ export function speak(text: string, rate: number = loadSpeechRate(), lang: "en-U
   return (async () => {
     const url = await ttsUrlFor(key);
     if (g !== speechGen) return; // まって いる あいだに とめられた
-    if (url && (await playTtsUrl(url, rate).done)) return;
+    if (url && oneVoice(group) && (await playTtsUrl(url, rate).done)) return;
     if (g !== speechGen) return;
     await browserSpeak(text, rate, lang);
   })();
+}
+
+/**
+ * 改善ループ 32: いっしょに きく 文（おはなしの 行・クイズの しつもんと 選択肢）の どれかに エマ先生の 声が ない ときは false →
+ * ぜんぶ ブラウザの 声。まえは 3つの 選択肢の 1つだけ エマ先生の 声に なる ことが あった（声で こたえが わかって 見える）。
+ * ブラウザの 声が ない（LINE の 中の ブラウザ など）ときは、ある 声だけでも ならす。
+ * share: どれだけ あれば エマ先生の 声を つかうか（既定 1 ＝ ぜんぶ）。かいわは 0.8（L27 は 100 文の うち 4 文だけ ない・L1188 からは はんぶん ない）
+ */
+export interface VoiceGroup { texts: readonly string[]; share?: number }
+export function oneVoice(group?: VoiceGroup): boolean {
+  if (!group || group.texts.length === 0 || !ttsManifestReady() || !browserSynth()) return true;
+  const have = group.texts.filter((t) => ttsUrlNow(speakTtsText(t, "en")) !== null).length;
+  return have >= group.texts.length * (group.share ?? 1);
 }
 
 /**
@@ -42,8 +55,9 @@ export function speak(text: string, rate: number = loadSpeechRate(), lang: "en-U
  * つないだ ままの 文は 前もって つくれない（くみあわせが おおい）ので、ぜんぶ ブラウザの 声 だった。
  * どの 文にも mp3 が ある ときだけ 文ごとに。1つでも ない ときは いままでどおり（ぜんぶ ブラウザの 声。1つの 返事の なかで 声が かわらない）。
  */
-export async function speakSentences(text: string, rate: number = loadSpeechRate()): Promise<void> {
+export async function speakSentences(text: string, rate: number = loadSpeechRate(), group?: VoiceGroup): Promise<void> {
   const parts = speechSentences(text, "en");
+  if (!oneVoice(group)) return speak(text, rate, "en-US", group);
   if (parts.length <= 1 || !ttsManifestReady() || ttsUrlNow(speakTtsText(text, "en"))) return speak(text, rate);
   const urls = parts.map((p) => ttsUrlNow(speakTtsText(p, "en")));
   if (urls.some((u) => !u)) return speak(text, rate);
@@ -136,9 +150,9 @@ export interface TrackedSpeech {
  *  - 出さない（声による）・speechSynthesis が ない ときは、ことばの 長さから 時間を 見つもって すすめる（音が なくても ハイライトは 動く）
  * onWord(-1) で おわり。
  */
-export function speakTracked(text: string, rate: number, onWord: (index: number) => void): TrackedSpeech {
+export function speakTracked(text: string, rate: number, onWord: (index: number) => void, group?: VoiceGroup): TrackedSpeech {
   // 改善ループ 23: エマ先生の 声（mp3）が ある 文は それを ならす（まえは としょかんは いつも ブラウザの 声）。ハイライトは 音声の 位置から
-  const url = ttsUrlNow(speakTtsText(text, "en"));
+  const url = oneVoice(group) ? ttsUrlNow(speakTtsText(text, "en")) : null;
   if (!url) return trackedByBrowser(text, rate, onWord);
   const durations = estimateWordDurations(text, 1);
   const pb = playTtsUrl(url, rate);

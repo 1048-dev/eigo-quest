@@ -60,7 +60,7 @@ export function useReadAloud(lines: readonly LibraryLine[], rate: number): ReadA
       if (!opts.single && lines[i + 1]) prefetchSpeech([lines[i + 1].en]);
       // 改善ループ 7: とちゅうで 画面が かくれたら とめて、もどったら この 行から
       await playUncut(() => {
-        const t = speakTracked(lines[i].en, rate, (w) => { if (alive()) setWordIdx(w); });
+        const t = speakTracked(lines[i].en, rate, (w) => { if (alive()) setWordIdx(w); }, { texts: lines.map((l) => l.en) });
         current.current = t;
         return t.done;
       }, () => current.current?.cancel(), alive);

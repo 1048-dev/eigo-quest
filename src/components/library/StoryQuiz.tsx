@@ -1,6 +1,8 @@
 "use client";
 /**
  * おはなしの あとの 3問クイズ。1問ずつ、えらぶと すぐ ⭕ / ❌ と 正解を 見せる。しつもんは 🔊 で 読み上げ できる。
+ * 改善ループ 32: 選択肢にも 🔊（えらぶ まえに きける）。としょかんは レッスン 1 の 前から ひらくのに、選択肢は 英語だけで、
+ * 英語を まだ 読めない 1・2年は あてずっぽう だった（run19 の「1・2年に 読まないと とけない 問題を 出さない」）
  */
 import { useEffect, useState } from "react";
 import { speak, stopSpeech } from "@/lib/speech/tts";
@@ -13,7 +15,7 @@ export function StoryQuiz({ questions, onDone, initial }: { questions: StoryQues
   const picked = answers[idx];
   const q = questions[idx];
   // 改善ループ 7: まえの 声を とめてから（なんども おすと 順番まちに なり、つぎの しつもんで まえの しつもんが ながれて いた）
-  const say = (en: string) => { stopSpeech(); void speak(en); };
+  const say = (en: string) => { stopSpeech(); void speak(en, undefined, "en-US", q ? { texts: [q.q, ...q.choices] } : undefined); };
   useEffect(() => () => stopSpeech(), [idx]);
   if (!q) return null;
   const answered = picked !== undefined;
@@ -38,14 +40,18 @@ export function StoryQuiz({ questions, onDone, initial }: { questions: StoryQues
         <span lang="en" className="block text-xl font-black">{q.q} <span aria-hidden className="text-base">🔊</span></span>
         <span className="block text-sm text-[var(--ink-2)]">{q.qJa}</span>
       </button>
-      <div className="mt-4 grid gap-2">
+      {!answered && <p className="mt-4 text-xs font-bold text-[var(--ink-2)]">🔊 で きいてから えらべるよ</p>}
+      <div className="mt-2 grid gap-2">
         {q.choices.map((c, i) => {
           const isAnswer = i === q.answer;
           const style = !answered ? "" : isAnswer ? "bg-[#2fd08a] text-white" : picked === i ? "bg-[#e05656] text-white" : "opacity-60";
           return (
-            <button key={c} lang="en" className={`btn w-full justify-start text-left text-lg ${style}`} onClick={() => pick(i)} disabled={answered && !isAnswer && picked !== i}>
-              {answered && isAnswer ? "⭕ " : answered && picked === i ? "❌ " : ""}{c}
-            </button>
+            <div key={c} className="flex items-stretch gap-2">
+              <button type="button" data-hear className="min-h-11 min-w-11 shrink-0 rounded-xl border-2 border-[#7a4e0c]/40 bg-[var(--surface)] text-lg" onClick={() => say(c)} aria-label={`${c}（きく）`}>🔊</button>
+              <button lang="en" className={`btn min-w-0 flex-1 justify-start text-left text-lg ${style}`} onClick={() => pick(i)} disabled={answered && !isAnswer && picked !== i}>
+                {answered && isAnswer ? "⭕ " : answered && picked === i ? "❌ " : ""}{c}
+              </button>
+            </div>
           );
         })}
       </div>

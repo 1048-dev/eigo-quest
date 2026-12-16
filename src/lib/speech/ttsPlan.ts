@@ -63,7 +63,11 @@ export function lessonTtsJobs(lesson: TimelineLesson, seen: Set<string> = new Se
   return out;
 }
 
-/** ぜんぶの レッスンの 文（レッスンの じゅんばん。ほめことばは さいしょ）。extra = その レッスンの あとに 入れる レッスンの そとの 文 */
+/**
+ * ぜんぶの レッスンの 文（レッスンの じゅんばん。ほめことばは さいしょ）。extra = その レッスンの あとに 入れる レッスンの そとの 文。
+ * 改善ループ 32: まえは としょかん（L1）と かいわ（L27）の どちらでも つかう 文が、さきに 出る「としょかん」の ものに なり、
+ * あとまわしに されて L27 の かいわの「What can you do?」など 21 文の 声が ぬけた → どの 文も、レッスンで つかうなら レッスンの もの。
+ */
 export function allTtsJobs(lessons: readonly TimelineLesson[], extra: readonly ExtraTtsLine[] = []): TtsJob[] {
   const seen = new Set<string>();
   const out: TtsJob[] = [];
@@ -77,8 +81,9 @@ export function allTtsJobs(lessons: readonly TimelineLesson[], extra: readonly E
   }
   const extraOf = new Map<number, ExtraTtsLine[]>();
   for (const e of extra) { const a = extraOf.get(e.lessonNo); if (a) a.push(e); else extraOf.set(e.lessonNo, [e]); }
-  for (const l of lessons) {
-    out.push(...lessonTtsJobs(l, seen));
+  const own = lessons.map((l) => lessonTtsJobs(l, seen));
+  for (const [i, l] of lessons.entries()) {
+    out.push(...own[i]!);
     for (const e of extraOf.get(l.lessonNo) ?? []) {
       const whole = speakTtsText(e.text, "en");
       if (seen.has(ttsHash(whole))) continue;

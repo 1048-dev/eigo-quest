@@ -6,18 +6,18 @@
  *  - サーバーに つながらないときは、同じ台本エンジンで その場で 返事を作る（止まらない）
  *  - 音声が使えなくても タップだけで さいごまで できる。とばしても レッスンは クリアできる
  */
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import type { LearningItemDef, LessonConversation } from "@/lib/domain/types";
 import type { AnswerLog } from "@/lib/services/progressService";
 import { apiPost } from "@/lib/api/client";
 import { ConversationResponseSchema, type ConversationResponse } from "@/lib/api/contracts";
 import {
-  GENERIC_CONVERSATION, buildSuggestions, normalizeWords, scriptedReply, starterLine, targetStem, usedTargets,
+  GENERIC_CONVERSATION, buildSuggestions, conversationTtsLines, normalizeWords, scriptedReply, starterLine, targetStem, usedTargets,
   type ConversationCharacter, type ConversationTurn,
 } from "@/lib/conversation/engine";
 import { NAME_SLOT, buildRolePlay } from "@/lib/conversation/roleplay";
 import { pickHeard } from "@/lib/conversation/heard";
-import { prefetchSpeech, speakSentences, stopSpeech } from "@/lib/speech/tts";
+import { oneVoice, prefetchSpeech, speakSentences, stopSpeech, type VoiceGroup } from "@/lib/speech/tts";
 import { speechSentences } from "@/lib/speech/voice";
 import { isSpeechRecognitionSupported, listenForTarget } from "@/lib/speech/recognition";
 import { MAX_SPEAK_TRIES } from "@/lib/speech/speakCheck";
@@ -150,16 +150,19 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
     setInterim("");
   };
 
+  /** 改善ループ 32: この かいわの 文の 8わり いじょうに エマ先生の 声が ない とき（としょかんの フリートーク・L1188〜）は ぜんぶ ブラウザの 声（1つの かいわで 声が なんども かわらない） */
+  const voices = useMemo<VoiceGroup>(() => ({ texts: conversationTtsLines(conv, character, lessonNo).flatMap((l) => speechSentences(l, "en")), share: 0.8 }), [conv, character, lessonNo]);
+
   const say = async (en: string) => {
     stopSpeech();
     setTalking(true);
     // 改善ループ 22: 「反応 ＋ つぎの セリフ」は 文ごとの エマ先生の 声で（つないだ ままの 文には mp3 が ない）
-    await speakSentences(en);
+    await speakSentences(en, undefined, voices);
     setTalking(false);
   };
 
   /** こたえの 候補を きくだけ（おくらない）。〇〇（きみの こたえ）は 読まない */
-  const hear = (en: string) => speakSentences(spokenModel(en));
+  const hear = (en: string) => speakSentences(spokenModel(en), undefined, voices);
 
   const start = () => {
     const first = starterLine(conv, character, lessonNo);
@@ -175,7 +178,7 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
   // 改善ループ 31: つぎの 声を さきに とる（はじめる 画面では さいしょの ひとこと・かいわ 中は 候補ごとの 返事）
   const waiting = !done && !busy && (bubbles.length === 0 || bubbles[bubbles.length - 1]!.role === "ai");
   useEffect(() => {
-    if (!waiting) return;
+    if (!waiting || !oneVoice(voices)) return;
     const texts = nextSpeech({ conversation: conv, history: bubbles.map(({ role, text: t }) => ({ role, text: t })), suggestions, maxTurns, character, lessonNo });
     prefetchSpeech(texts.slice(0, 8));
     if (texts.length > 8) prefetchSpeech(texts.slice(8, 14));
@@ -258,7 +261,7 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
     if (tryNo < MAX_SPEAK_TRIES && opts[0]) {
       setTalking(true);
       // run20: 「I like 〇〇.」の 〇〇 は 読まない
-      await speakSentences(spokenModel(opts[0]));
+      await speakSentences(spokenModel(opts[0]), undefined, voices);
       if (!alive.current || micTurn.current !== turn) return;
       setTalking(false);
       void mic(tryNo + 1);

@@ -75,6 +75,8 @@ export function ChoiceQuestion({ item, stage, passage, picked, onPick }: {
   const listening = item.skill === "listening";
   const soundChoices = stage === 1 && item.format !== "picture";
   const left = YEARLY_RULES.playsPerItem - plays;
+  // 改善ループ 32: 選択肢の 1つだけ エマ先生の 声に ならない ように（ぜんぶ ある とき だけ）。ブラウザの 声が ない ときは ある 声だけでも
+  const choicesRecorded = () => !browserSynth() || item.choices.every((c) => !!mp3Of(choiceSpeech(item, c)));
 
   const play = async () => {
     if (playing || left <= 0) return;
@@ -167,7 +169,7 @@ export function ChoiceQuestion({ item, stage, passage, picked, onPick }: {
             // run19 P1: ステージ1（1・2年）は 字を よめなくても こたえられる（えらぶ まえに 🔊で きける）
             return (
               <div key={i} className="flex items-center gap-2">
-                <button type="button" className="btn shrink-0 bg-[var(--surface)] px-3" disabled={playing} onClick={() => { stopSpeech(); void say(choiceSpeech(item, c), 1, 0.9, true); }} aria-label={`${NUM[i]}ばんを きく`} data-testid="yearly-choice-audio">🔊</button>
+                <button type="button" className="btn shrink-0 bg-[var(--surface)] px-3" disabled={playing} onClick={() => { stopSpeech(); void say(choiceSpeech(item, c), 1, 0.9, choicesRecorded()); }} aria-label={`${NUM[i]}ばんを きく`} data-testid="yearly-choice-audio">🔊</button>
                 <div className="flex-1">{pick}</div>
               </div>
             );
