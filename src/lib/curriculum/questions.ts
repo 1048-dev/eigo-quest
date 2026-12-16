@@ -545,7 +545,7 @@ export function matchShape(item: LearningItemDef, ds: readonly LearningItemDef[]
 }
 
 /** 声が こたえを そのまま いうか（つづり・おと・つよさ・間を きく 問題は、声を きいて こたえる ものなので のぞく） */
-const LISTEN_PROMPT = /つづり|きこえ|つよ|よわ|間|ぶんに あう ことば|あらたまった|ほうがく/;
+const LISTEN_PROMPT = /つづり|きこえ|つよ|よわ|ことばの あと|ぶんに あう ことば|あらたまった|ほうがく/;
 const spokenKey = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, "");
 export function saysAnswer(q: Pick<Question, "promptJa" | "display" | "audioText" | "choices" | "answer">): boolean {
   const right = spokenKey(q.choices?.find((c) => c.id === q.answer)?.label ?? "");
@@ -629,7 +629,7 @@ function listenFriendlyPhonics<T extends Pick<Question, "promptJa" | "choices" |
   // 「おわりの y は どの つづりと おなじ おと？」（igh・ee）のような 音の 問題は のこす
   const spelling = /つづり/.test(q.promptJa) && (choices.some((c) => /[A-Za-z]{4,}/.test(c.label)) || /＿/.test(q.display ?? ""));
   // 改善ループ 30: ほんとうは ない ことば（observasion・infriendly）に 🔊 を つけると、エマ先生の 声は 正解だけ・ほかは ブラウザの 声に なって わかって しまう
-  const madeUp = /ただしい ことばは|はんたいの いみ|する 人」|あてはまる ことば/.test(q.promptJa) && choices.some((c) => isWordLabel(c.label));
+  const madeUp = /ただしい ことばは|はんたいの いみ|を あらわす ことば|あてはまる ことば/.test(q.promptJa) && choices.some((c) => isWordLabel(c.label));
   if (spelling || madeUp) return listenWordQuestion(item, rng);
   if (/ことば/.test(q.promptJa) || choices.some((c) => isWordLabel(c.label))) {
     // 🔊 を つける 選択肢が ない 問題（「2つ・3つ」の まとまりの 数）に「🔊で きいて くらべよう」と 書かない
