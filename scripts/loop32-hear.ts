@@ -39,6 +39,8 @@ async function main() {
     const [passwordHash, pinHash] = await Promise.all([hashSecret(password), hashSecret("2468")]);
     const parent = await db.parent.create({ data: { email, passwordHash, pinHash, settings: {} } });
     const u = await db.user.create({ data: { parentId: parent.id, nickname: "ハナ", schoolGrade: 1, friendCode: `L32-${Date.now() % 1000000}` } });
+    // ものがたりは クリアした レッスンで ひらく → 60 レッスン クリアずみの 子
+    await db.lessonProgress.createMany({ data: Array.from({ length: 60 }, (_, i) => ({ userId: u.id, lessonNo: i + 1, status: "COMPLETED" as const, completedAt: new Date(Date.now() - 2 * 86_400_000), completedOn: new Date(Date.now() - 2 * 86_400_000).toLocaleDateString("sv-SE", { timeZone: "Asia/Tokyo" }), quizScore: 1 })) });
     const monster = await db.monster.findFirstOrThrow({ where: { id: { startsWith: "mon-" } } });
     await db.userMonster.create({ data: { userId: u.id, monsterId: monster.id } });
     const ctx = await browser.newContext({ viewport: { width: 360, height: 780 }, isMobile: true, hasTouch: true, locale: "ja-JP", timezoneId: "Asia/Tokyo" });
