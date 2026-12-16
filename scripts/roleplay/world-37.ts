@@ -373,7 +373,7 @@ export const WORLD_37: LessonRolePlay[] = [
       ["I'd like to help you, because you can't fly far now.", "あなたを たすけたい。いまは とおくへ とべないから。", "Oh, little one. You make my old heart so happy.", "まあ、ちいさな りょこうしゃさん。わたしの ふるい こころが とても うれしく なるわ。"],
     ]),
     T("Look! The Storybook is glowing! It's the third golden page. What does it say?", "みて！ ものがたりの ほんが ひかってる！ 3まいめの きんの ページよ。なんて かいて ある？", [
-      ["It says, A wish is strongest when it is shared.", "「ねがいは わけあうと いちばん つよく なる」って かいて ある。", "Yes! The third secret of stories!", "そう！ おはなしの 3つめの ひみつよ！"],
+      ["It says, “A wish is strongest when it is shared.”", "「ねがいは わけあうと いちばん つよく なる」って かいて ある。", "Yes! The third secret of stories!", "そう！ おはなしの 3つめの ひみつよ！"],
       ["The third secret of stories! A wish is strongest when it is shared.", "おはなしの 3つめの ひみつ！ ねがいは わけあうと いちばん つよく なる。", "How true! Thank you for sharing your wishes.", "ほんとうね！ ねがいを わけて くれて ありがとう。"],
     ]),
   ], ["Thank you for your kind wishes, little travelers. My heart feels warm!", "やさしい ねがいを ありがとう、ちいさな りょこうしゃたち。こころが ぽかぽか するわ！"]),
@@ -406,7 +406,7 @@ export const WORLD_37: LessonRolePlay[] = [
       ["Sure! On the coldest night of the year, a strange wind knocked on her window.", "いいよ！ いちねんで いちばん さむい よる、ふしぎな かぜが その この まどを ノック した。", "Ooh, I got goosebumps!", "わあ、とりはだが たったよ！"],
       ["OK! On the coldest night of the year, a strange wind knocked on her window. Knock, knock!", "うん！ いちねんで いちばん さむい よる、ふしぎな かぜが その この まどを ノック した。コン、コン！", "Knock, knock! Who's there? I want to know!", "コン、コン！ だれ？ しりたい！"],
     ]),
-    T("The first card says, Once there was a girl named Aria. She was nice. Which beginning is better? Why?", "1まいめの カードは「むかし、アリアと いう おんなのこが いました。やさしい こ でした。」どっちの かきだしが いい？ どうして？", [
+    T("The first card says, “Once there was a girl named Aria. She was nice.” Which beginning is better? Why?", "1まいめの カードは「むかし、アリアと いう おんなのこが いました。やさしい こ でした。」どっちの かきだしが いい？ どうして？", [
       ["The second one, because it makes me want to read more.", "2まいめ。もっと よみたく なるから。", "Me too! The first one is a little boring.", "ぼくも！ 1まいめは ちょっと たいくつ だね。"],
       ["The second one, because something happens right away.", "2まいめ。すぐに なにかが おきるから。", "Yes! In the first one, nothing happens.", "そう！ 1まいめは なにも おきないね。"],
     ]),
@@ -418,7 +418,7 @@ export const WORLD_37: LessonRolePlay[] = [
       ["Which beginning is better?", "どっちの かきだしが いい？", "The second one! I want to know who's knocking!", "2まいめ！ だれが ノック して いるか しりたい！"],
       ["Here you are! Which beginning is better?", "はい、どうぞ！ どっちの かきだしが いい？", "Thanks! The second one is way more exciting!", "ありがとう！ 2まいめの ほうが ずっと わくわく するよ！"],
     ]),
-    T("Now help me with my own story. My first line is, There was a boy. He was tall. Can you give me some advice?", "こんどは ぼくの おはなしを てつだって。ぼくの かきだしは「おとこのこが いました。せが たかかったです。」なにか アドバイス できる？", [
+    T("Now help me with my own story. My first line is, “There was a boy. He was tall.” Can you give me some advice?", "こんどは ぼくの おはなしを てつだって。ぼくの かきだしは「おとこのこが いました。せが たかかったです。」なにか アドバイス できる？", [
       ["Sure! Try starting with a sound or a surprise!", "いいよ！ おとか びっくりで はじめて みて！", "A surprise? OK! The ground began to shake!", "びっくり？ よし！ じめんが ゆれはじめた！"],
       ["Sure! It's OK, but nothing happens. Try starting with a sound or a surprise!", "いいよ！ わるく ないけど、なにも おきないね。おとか びっくりで はじめて みて！", "A sound? Boom! The mountain opened one sleepy eye!", "おと？ ドーン！ やまが ねむそうな めを ひとつ あけた！"],
     ]),
@@ -427,7 +427,7 @@ export const WORLD_37: LessonRolePlay[] = [
   L(1098, "riko", [
     T("Let's pretend I'm Nib. Let's make the turning point of your story. Aria is lost and all alone. Then something changes! Start with Just then!", "わたしは ニブって ことに しよう。きみの おはなしの やまばを つくろう。アリアは まいごで ひとりぼっち。そこで なにかが かわるの！「ちょうど そのとき」で はじめて！", [
       ["Just then, she heard a voice behind her.", "ちょうど そのとき、うしろから こえが きこえた。", "Whoa! I got goosebumps!", "わあ！ とりはだが たったわ！"],
-      ["Just then, she heard a voice behind her. Someone said, Hello!", "ちょうど そのとき、うしろから こえが きこえた。だれかが「こんにちは！」と いった。", "Whoa! Someone is there!", "わあ！ だれか いるのね！"],
+      ["Just then, she heard a voice behind her. Someone said, “Hello!”", "ちょうど そのとき、うしろから こえが きこえた。だれかが「こんにちは！」と いった。", "Whoa! Someone is there!", "わあ！ だれか いるのね！"],
     ]),
     T("Whose voice was it?", "だれの こえ だったの？", [
       ["It was the youngest wind. It wanted a friend.", "いちばん わかい かぜ だった。ともだちが ほしかったの。", "That's a great twist!", "すてきな どんでんがえし！"],
@@ -567,9 +567,9 @@ export const WORLD_37: LessonRolePlay[] = [
   ], ["Kind words first, then one gentle idea. That's great feedback!", "まず やさしい ことば、それから アイデアを 1つ。すてきな かんそうね！"]),
 
   L(1104, "birimo", [
-    T("Let's pretend I'm Granny Willa. Here's a plain sentence, dear. The cat said, I'm scared. Can you make it better?", "ぼくは ウィラおばあさんって ことに しよう。ふつうの ぶんだよ。ねこは「こわい」と いった。もっと よく できるかい？", [
-      ["Sure! The cat whispered, I'm scared. I changed 'said' to 'whispered.'", "いいよ！ ねこは「こわい」と ささやいた。「いった」を「ささやいた」に かえたよ。", "Ooh, I can almost hear her!", "おや、ねこの こえが きこえそう だよ！"],
-      ["Yes! The cat shouted, I'm scared! I changed 'said' to 'shouted.'", "うん！ ねこは「こわい！」と さけんだ！「いった」を「さけんだ」に かえたよ。", "Now I can feel how scared she is!", "これで どんなに こわいか つたわるね！"],
+    T("Let's pretend I'm Granny Willa. Here's a plain sentence, dear. The cat said, “I'm scared.” Can you make it better?", "ぼくは ウィラおばあさんって ことに しよう。ふつうの ぶんだよ。ねこは「こわい」と いった。もっと よく できるかい？", [
+      ["Sure! The cat whispered, “I'm scared.” I changed 'said' to 'whispered.'", "いいよ！ ねこは「こわい」と ささやいた。「いった」を「ささやいた」に かえたよ。", "Ooh, I can almost hear her!", "おや、ねこの こえが きこえそう だよ！"],
+      ["Yes! The cat shouted, “I'm scared!” I changed 'said' to 'shouted.'", "うん！ ねこは「こわい！」と さけんだ！「いった」を「さけんだ」に かえたよ。", "Now I can feel how scared she is!", "これで どんなに こわいか つたわるね！"],
     ]),
     T("Why did you change it?", "どうして かえたんだい？", [
       ["Because said doesn't show any feeling.", "「いった」だと きもちが ぜんぜん つたわらないから。", "That's right. A new word shows the feeling.", "そのとおり。あたらしい ことばで きもちが つたわるね。"],
@@ -735,8 +735,8 @@ export const WORLD_37: LessonRolePlay[] = [
       ["I'm proud! We worked hard together.", "じまんに おもう！ みんなで いっしょに がんばったから。", "Yes, we did! What a team!", "そうね！ さいこうの チーム！"],
     ]),
     T("Wait! Something is falling out of the Storybook!", "まって！ ものがたりの ほんから なにかが おちて くるわ！", [
-      ["Look! A purple flower! There's a note with it!", "みて！ むらさきの はな！ てがみが ついてる！", "It says, Come to the Highlands of the Heart!", "「こころの こうげんへ おいで」って かいて あるわ！"],
+      ["Look! A purple flower! There's a note with it!", "みて！ むらさきの はな！ てがみが ついてる！", "It says, “Come to the Highlands of the Heart!”", "「こころの こうげんへ おいで」って かいて あるわ！"],
       ["Look! A purple flower!", "みて！ むらさきの はな！", "So pretty! And there's a little note on it!", "きれい！ それに ちいさな てがみが ついてる！"],
     ]),
-  ], ["It says, Come to the Highlands of the Heart! That's the green hills from the round window! A new story is waiting for us there!", "「こころの こうげんへ おいで」って かいて ある！ まるい まどから みえた みどりの おかね！ そこで あたらしい おはなしが まって いるわ！"]),
+  ], ["It says, “Come to the Highlands of the Heart!” That's the green hills from the round window! A new story is waiting for us there!", "「こころの こうげんへ おいで」って かいて ある！ まるい まどから みえた みどりの おかね！ そこで あたらしい おはなしが まって いるわ！"]),
 ];

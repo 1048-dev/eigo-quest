@@ -10,7 +10,7 @@ export const WORLD_29: LessonRolePlay[] = [
   L(841, "haru", [
     T("Let's pretend I'm Captain Pell. Ahoy! You found my lighthouse! Can you read the sign on the door?", "ぼくが ペルせんちょうって ことに しよう。おーい！ ぼくの とうだいを みつけたね！ ドアの かんばん、よめる？", [
       ["Sure! Welcome to the Lighthouse of Ideas!", "いいよ！ かんがえる とうだいへ ようこそ！", "That's right! Come in, my friend!", "そのとおり！ さあ はいって！"],
-      ["Yes! It says, Welcome to the Lighthouse of Ideas!", "うん！「かんがえる とうだいへ ようこそ！」って かいて あるよ！", "Yes! Come in, come in!", "そう！ さあ どうぞ、はいって！"],
+      ["Yes! It says, “Welcome to the Lighthouse of Ideas!”", "うん！「かんがえる とうだいへ ようこそ！」って かいて あるよ！", "Yes! Come in, come in!", "そう！ さあ どうぞ、はいって！"],
     ]),
     T("There's a small sign under it, too. What does it say?", "その したにも ちいさな かんばんが あるよ。なんて かいて ある？", [
       ["This light shines when people share ideas.", "この ひかりは みんなが かんがえを わかちあうと かがやく。", "Right! Sharing ideas makes it shine.", "そのとおり！ かんがえを わかちあうと ひかるんだ。"],
@@ -165,7 +165,7 @@ export const WORLD_29: LessonRolePlay[] = [
       ["Yes! I think the mountains are more fun because we can hike.", "うん！ ハイキングが できるから、やまの ほうが たのしいと おもう。", "Hike! Yes! We agree!", "ハイキング！ そう！ おなじ かんがえ だね！"],
       ["I see your point, but I think the beach is more fun.", "いいたい ことは わかるけど、うみべの ほうが たのしいと おもう。", "Hmm, OK. That's a kind way to say it.", "うーん、わかった。やさしい いいかた だね。"],
     ]),
-    T("Oh, listen. Gale is shouting, Beach! Beach! What should we say?", "あっ、きいて。ゲイルが「うみべ！ うみべ！」って さけんでる。なんて いったら いい？", [
+    T("Oh, listen. Gale is shouting, “Beach! Beach!” What should we say?", "あっ、きいて。ゲイルが「うみべ！ うみべ！」って さけんでる。なんて いったら いい？", [
       ["Let's listen to each other.", "おたがいの はなしを きこう。", "You're right. I'll stop shouting, too.", "そうだね。わたしも さけぶのを やめる。"],
       ["Let's listen to each other. Then nobody gets angry.", "おたがいの はなしを きこう。そう すれば だれも おこらないよ。", "Good idea. Gale is quiet now.", "いい かんがえ。ゲイルも しずかに なったよ。"],
     ]),
@@ -279,7 +279,7 @@ export const WORLD_29: LessonRolePlay[] = [
       ["What do you think about kites, Kiko?", "キコは たこに ついて どう おもう？", "Kites are fun! But lanterns are pretty, too.", "たこは たのしい！ でも ちょうちんも きれいだよ。"],
     ]),
     T("Look, Birimo and Anchor are here, too. Let's ask them!", "みて、ビリモと アンカーも きてる。ふたりにも きいて みよう！", [
-      ["How about you, Birimo and Anchor?", "ビリモと アンカーは どう？", "Birimo wants a giant cake! And Anchor says, Woof!", "ビリモは おおきな ケーキが いいって！ アンカーは「ワン！」だって。"],
+      ["How about you, Birimo and Anchor?", "ビリモと アンカーは どう？", "Birimo wants a giant cake! And Anchor says, “Woof!”", "ビリモは おおきな ケーキが いいって！ アンカーは「ワン！」だって。"],
       ["How about you, Anchor?", "アンカーは どう？", "Woof! I think Anchor wants a big bone.", "ワン！ アンカーは おおきな ほねが いいみたい。"],
     ]),
   ], ["So many good ideas! Let's think about them all.", "いい アイデアが いっぱい！ ぜんぶ かんがえて みよう。"]),
@@ -322,7 +322,7 @@ export const WORLD_29: LessonRolePlay[] = [
       ["Because they look nice from the sea.", "うみから みて きれい だから。", "From the sea! The sailors will love them.", "うみから！ ふなのりさんたちが よろこぶね。"],
       ["Because everyone can see them from far away.", "とおくからでも みんなに みえる から。", "That's true! They're easy to see.", "ほんとうだね！ みつけやすいね。"],
     ]),
-    T("Oh, Gale is raising his wing. He says, Can I say something?", "あっ、ゲイルが はねを あげてる。「ちょっと いい？」だって。", [
+    T("Oh, Gale is raising his wing. He says, “Can I say something?”", "あっ、ゲイルが はねを あげてる。「ちょっと いい？」だって。", [
       ["Sure, go ahead.", "いいよ、どうぞ。", "Gale says seagulls can hang lanterns on the rocks!", "ゲイルは カモメが いわに ちょうちんを かけられるって！"],
       ["Sure, go ahead, Gale.", "いいよ、ゲイル、どうぞ。", "Gale says seagulls can put lanterns on the rocks!", "ゲイルは カモメが いわに ちょうちんを おけるって！"],
     ]),
@@ -347,7 +347,7 @@ export const WORLD_29: LessonRolePlay[] = [
       ["Next, raise your hand if you like the beach.", "つぎは、すなはまが いい ひとは てを あげて。", "Three for the beach, and one for the garden.", "すなはまは 3にん、にわは 1にん。"],
     ]),
     T("Oh, Anchor was sleeping! Can you tell him what happened?", "あっ、アンカーが ねてたの！ なにが あったか おしえて あげて くれる？", [
-      ["Sure! We said, Let's vote. Most people chose the park.", "いいよ！「たすうけつで きめよう」って いったの。いちばん おおかったのは こうえん。", "Woof! Anchor looks happy.", "ワン！ アンカー、うれしそう。"],
+      ["Sure! We said, “Let's vote.” Most people chose the park.", "いいよ！「たすうけつで きめよう」って いったの。いちばん おおかったのは こうえん。", "Woof! Anchor looks happy.", "ワン！ アンカー、うれしそう。"],
       ["Sure! Most people chose the park. It's decided!", "いいよ！ いちばん おおかったのは こうえん。きまり！", "Woof! Anchor wags his tail.", "ワン！ アンカーが しっぽを ふってる。"],
     ]),
     T("Then the park it is! Let's pack our lunch boxes!", "じゃあ、こうえんに けってい！ おべんとうを つめよう！", [
@@ -521,7 +521,7 @@ export const WORLD_29: LessonRolePlay[] = [
     ]),
     T("Here's a card from my notebook. Ask me about it!", "これは ぼくの ノートの カード。きいて みて！", [
       ["Is this a fact or an opinion?", "これは じじつ？ それとも いけん？", "Let me read it. Cake is the best food in the world! That's an opinion!", "よんで みるね。ケーキは せかいで いちばんの たべもの！ これは いけん だね！"],
-      ["Is this card a fact or an opinion?", "この カードは じじつ？ それとも いけん？", "It says, Cake is the best food! Ha ha, that's an opinion!", "「ケーキは いちばんの たべもの！」だって。あはは、いけん だね！"],
+      ["Is this card a fact or an opinion?", "この カードは じじつ？ それとも いけん？", "It says, “Cake is the best food!” Ha ha, that's an opinion!", "「ケーキは いちばんの たべもの！」だって。あはは、いけん だね！"],
     ]),
     T("Now you try. Penguins can't fly. Is this a fact or an opinion?", "こんどは きみが やって みて。ペンギンは とべない。これは じじつ？ それとも いけん？", [
       ["It's a fact. We can check it.", "じじつ だよ。たしかめられるから。", "Correct! We can check it in a book.", "せいかい！ ほんで たしかめられるね。"],
@@ -548,9 +548,9 @@ export const WORLD_29: LessonRolePlay[] = [
       ["I respect your opinion. I like blue.", "あなたの いけんを たいせつに するよ。わたしは あおが すき。", "Blue is nice, too. Like the sea!", "あおも いいね。うみ みたい！"],
       ["I respect your opinion. Red is nice, too.", "あなたの いけんも たいせつに するよ。あかも いいね。", "Thank you! You're very kind.", "ありがとう！ やさしいね。"],
     ]),
-    T("Birimo says, Brown is the best color, because it looks like chocolate cake!", "ビリモが「ちゃいろが いちばん いい いろ。チョコレートケーキ みたい だから！」だって。", [
-      ["Is that a fact?", "それって じじつ？", "Ha ha! Birimo says, No, it's just for fun!", "あはは！ ビリモは「ちがうよ、ただ たのしいから いっただけ！」だって。"],
-      ["Ha ha! Is that a fact?", "あはは！ それって じじつ？", "Birimo says, No! I'm just hungry.", "ビリモは「ちがうよ！ おなかが すいてる だけ。」だって。"],
+    T("Birimo says, “Brown is the best color, because it looks like chocolate cake!”", "ビリモが「ちゃいろが いちばん いい いろ。チョコレートケーキ みたい だから！」だって。", [
+      ["Is that a fact?", "それって じじつ？", "Ha ha! Birimo says, “No, it's just for fun!”", "あはは！ ビリモは「ちがうよ、ただ たのしいから いっただけ！」だって。"],
+      ["Ha ha! Is that a fact?", "あはは！ それって じじつ？", "Birimo says, “No! I'm just hungry.”", "ビリモは「ちがうよ！ おなかが すいてる だけ。」だって。"],
     ]),
     T("Now I'll ask you. Your color is the best. Is that a fact?", "こんどは わたしが きくね。きみの いろが いちばん。それって じじつ？", [
       ["No, it's just my opinion.", "ううん、わたしの いけん だよ。", "That's right! Opinions can be different.", "そのとおり！ いけんは ひとに よって ちがうね。"],

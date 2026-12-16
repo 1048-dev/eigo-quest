@@ -364,7 +364,7 @@ export const WORLD_34: LessonRolePlay[] = [
     ]),
     T("Look! Skye is here with the Wing Stamp Book! What do you say?", "みて！ スカイが ウィング・スタンプ帳を もって きたよ！ なんて いう？", [
       ["Wow! Our third stamp! Hooray!", "わあ！ 3つめの スタンプ！ やったあ！", "Stamp! It's a little yellow umbrella!", "ポン！ ちいさな きいろい かさの スタンプだ！"],
-      ["Skye came all the way here! How nice!", "スカイが ここまで きて くれた！ うれしい！", "She says, Great job with your hotel English!", "スカイが「ホテルの えいご、よく できたね！」って いってるよ！"],
+      ["Skye came all the way here! How nice!", "スカイが ここまで きて くれた！ うれしい！", "She says, “Great job with your hotel English!”", "スカイが「ホテルの えいご、よく できたね！」って いってるよ！"],
     ]),
   ], ["Three stamps now! Let's go out with our yellow umbrella!", "これで スタンプは 3つ！ きいろい かさを もって でかけよう！"]),
 
@@ -544,8 +544,8 @@ export const WORLD_34: LessonRolePlay[] = [
       ["Wait! Could you hold the door, please?", "まって！ ドアを おさえて もらえますか？", "Sure! There, the door is open.", "いいですよ！ ほら、ドアは あいて います。"],
     ]),
     T("Mrs. Brown is in, too. Can you ask her where she's going?", "ブラウンさんも のったね。どこへ いくか きいて くれる？", [
-      ["Sure! Which floor are you going to?", "いいよ！ なんがいに いきますか？", "She says, The seventh floor, please.", "ブラウンさんは「7かいを おねがいします」だって。"],
-      ["OK! Excuse me, which floor are you going to?", "うん！ すみません、なんがいに いきますか？", "She says, The seventh floor. Thank you!", "ブラウンさんは「7かいです。ありがとう！」だって。"],
+      ["Sure! Which floor are you going to?", "いいよ！ なんがいに いきますか？", "She says, “The seventh floor, please.”", "ブラウンさんは「7かいを おねがいします」だって。"],
+      ["OK! Excuse me, which floor are you going to?", "うん！ すみません、なんがいに いきますか？", "She says, “The seventh floor. Thank you!”", "ブラウンさんは「7かいです。ありがとう！」だって。"],
     ]),
     T("Now let's switch! You're Mr. Green, and I'm a new traveler. The fifth floor, please!", "こんどは こうたい！ きみが グリーンさんで、ぼくが あたらしい りょこうしゃ。5かいを おねがいします！", [
       ["Sure. I'll press it for you.", "いいですよ。おしますね。", "Thank you so much!", "ほんとうに ありがとう！"],
@@ -553,7 +553,7 @@ export const WORLD_34: LessonRolePlay[] = [
     ]),
     T("Oh, a man with a luggage cart is coming. Could you hold the door, please?", "あっ、にもつの カートを おして いる ひとが くるよ。ドアを おさえて もらえますか？", [
       ["Of course. After you!", "もちろん。おさきに どうぞ！", "How kind! He's smiling at you.", "やさしいね！ その ひと、きみに にっこり してるよ。"],
-      ["Of course. After you! Take your time.", "もちろん。おさきに どうぞ！ ゆっくりで いいですよ。", "He says, Thank you! You're very kind.", "その ひとは「ありがとう！ とても しんせつ ですね」だって。"],
+      ["Of course. After you! Take your time.", "もちろん。おさきに どうぞ！ ゆっくりで いいですよ。", "He says, “Thank you! You're very kind.”", "その ひとは「ありがとう！ とても しんせつ ですね」だって。"],
     ]),
   ], ["Ding! Here's the fifth floor. Have a nice day!", "チン！ 5かいに ついたよ。いい 1にちを！"]),
 

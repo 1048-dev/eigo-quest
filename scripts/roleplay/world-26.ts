@@ -453,16 +453,16 @@ export const WORLD_26: LessonRolePlay[] = [
 
   L(769, "haru", [
     T("Let's pretend I'm Mr. Hoot. Here's the script. Let's act out the stage directions! Ask me about the first one!", "ぼくが フートさんって ことに しよう。これが だいほん。ト書きの とおりに うごいて みよう！ さいしょの ト書きを きいて みて！", [
-      ["What does it say here?", "ここには なんて かいて あるの？", "It says, The knight enters from the left.", "「きしが ひだりから でて くる」って かいて あるよ。"],
+      ["What does it say here?", "ここには なんて かいて あるの？", "It says, “The knight enters from the left.”", "「きしが ひだりから でて くる」って かいて あるよ。"],
       ["What's the first stage direction?", "さいしょの ト書きは なに？", "The knight enters from the left!", "きしが ひだりから でて くる！"],
     ]),
     T("Now let's switch! You tell me, and I'll act. What does it say next?", "こんどは こうたい しよう！ きみが おしえて、ぼくが うごくね。つぎは なんて かいて ある？", [
-      ["It says, Walk to the center. Then, look up.", "「まんなかまで あるく。それから、うえを みる」って かいて ある。", "OK! I'm walking to the center, and now I'm looking up!", "わかった！ まんなかまで あるいて、こんどは うえを みてる！"],
-      ["It says, The knight waves his sword.", "「きしが けんを ふる」って かいて ある。", "OK! I'm waving my sword!", "わかった！ けんを ふってる！"],
+      ["It says, “Walk to the center. Then, look up.”", "「まんなかまで あるく。それから、うえを みる」って かいて ある。", "OK! I'm walking to the center, and now I'm looking up!", "わかった！ まんなかまで あるいて、こんどは うえを みてる！"],
+      ["It says, “The knight waves his sword.”", "「きしが けんを ふる」って かいて ある。", "OK! I'm waving my sword!", "わかった！ けんを ふってる！"],
     ]),
     T("What does the next line say?", "つぎの ぎょうは なんて かいて ある？", [
       ["Enter from the left, and exit to the right.", "ひだりから でて、みぎへ さがる。", "OK! In from the left, out to the right!", "わかった！ ひだりから でて、みぎへ さがる！"],
-      ["It says, The princess cries quietly.", "「おひめさまが しずかに なく」って かいて ある。", "That's the princess's part! Let's find her.", "それは おひめさまの ところ！ さがして こよう。"],
+      ["It says, “The princess cries quietly.”", "「おひめさまが しずかに なく」って かいて ある。", "That's the princess's part! Let's find her.", "それは おひめさまの ところ！ さがして こよう。"],
     ]),
     T("Let's switch back! I'm Mr. Hoot again. Look, the little bird drops the key. What does the knight do?", "やくを もどそう！ ぼくは また フートさん。みて、ことりが かぎを おとすよ。きしは どう する？", [
       ["He picks up the key!", "かぎを ひろう！", "Yes! Then he opens the door.", "そう！ それから ドアを あけるんだ。"],
@@ -585,7 +585,7 @@ export const WORLD_26: LessonRolePlay[] = [
     ]),
     T("Then what did the princess do?", "それから、おひめさまは なにを したの？", [
       ["The princess opened the gate.", "おひめさまが もんを あけたの。", "So she was free!", "じゃあ、じゆうに なれたのね！"],
-      ["She opened the gate and shouted, I'm free!", "もんを あけて「わたしは じゆう！」って さけんだの！", "Yay! She was free!", "やった！ じゆうに なれたのね！"],
+      ["She opened the gate and shouted, “I'm free!”", "もんを あけて「わたしは じゆう！」って さけんだの！", "Yay! She was free!", "やった！ じゆうに なれたのね！"],
     ]),
     T("And how did the story end?", "それで、おはなしは どう おわったの？", [
       ["In the end, they played music together.", "さいごに、みんなで いっしょに おんがくを ならしたの。", "Music together! What a happy ending!", "いっしょに おんがく！ しあわせな おわり！"],

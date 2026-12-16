@@ -250,7 +250,7 @@ export const WORLD_35: LessonRolePlay[] = [
   L(1031, "kiko", [
     T("Let's pretend I'm Olive. Ding! Look at this poster about children's rights. What does it say?", "わたしは オリーブって ことに しよう。チリン！ こどもの けんりの ポスターを みて。なんて かいて ある？", [
       ["Children have the right to learn and play.", "こどもには まなぶ けんりと あそぶ けんりが ある。", "That's right! Learning and playing are both important.", "そのとおり！ まなぶ ことも あそぶ ことも たいせつなの。"],
-      ["It says, Children have the right to learn and play.", "「こどもには まなぶ けんりと あそぶ けんりが ある」って かいて あるよ。", "Yes! You read it clearly.", "そう！ はっきり よめたね。"],
+      ["It says, “Children have the right to learn and play.”", "「こどもには まなぶ けんりと あそぶ けんりが ある」って かいて あるよ。", "Yes! You read it clearly.", "そう！ はっきり よめたね。"],
     ]),
     T("Which right is the most important to you? Why?", "きみに とって いちばん たいせつな けんりは どれ？ どうして？", [
       ["The right to be safe, because everyone needs to feel safe.", "あんぜんで いる けんり。だれでも あんしん したい から。", "Feeling safe comes first. Good point.", "あんしん できる ことが いちばん。いい ところに きが ついたね。"],
@@ -699,7 +699,7 @@ export const WORLD_35: LessonRolePlay[] = [
     ]),
     T("Hey, look at that old bookshelf in the library! What do you see?", "ねえ、としょしつの ふるい ほんだなを みて！ なにが みえる？", [
       ["Look at this old map!", "この ふるい ちずを みて！", "Wow! It goes down, down to the bottom of the sea!", "わあ！ ふかく ふかく、うみの そこまで つづいてる！"],
-      ["Look at this old map! It goes down, down to the bottom of the sea!", "この ふるい ちずを みて！ ふかく ふかく、うみの そこまで つづいてる！", "There are tiny shining domes. It says, Deep Sea City!", "ちいさな ひかる ドームが ある。「ディープシー・シティ」って かいて あるよ！"],
+      ["Look at this old map! It goes down, down to the bottom of the sea!", "この ふるい ちずを みて！ ふかく ふかく、うみの そこまで つづいてる！", "There are tiny shining domes. It says, “Deep Sea City!”", "ちいさな ひかる ドームが ある。「ディープシー・シティ」って かいて あるよ！"],
     ]),
   ], ["What a mystery! I can't wait to find out where this map leads!", "ふしぎだね！ この ちずが どこへ つづくのか、はやく しりたいな！"]),
 

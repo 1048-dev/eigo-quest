@@ -419,7 +419,7 @@ export const WORLD_33: LessonRolePlay[] = [
   ], ["We're all outside safely. You stayed so calm!", "みんな ぶじに そとに でたよ。とても おちついて いたね！"]),
 
   L(978, "riko", [
-    T("Let's pretend I'm Ember. Let's put these step cards in order! This card says, Get under your desk. Which step is it?", "わたしは エンバーって ことに しよう。てじゅんの カードを じゅんばんに ならべよう！ この カードには「つくえの したに はいる」って かいて あるよ。なんばんめの てじゅん？", [
+    T("Let's pretend I'm Ember. Let's put these step cards in order! This card says, “Get under your desk.” Which step is it?", "わたしは エンバーって ことに しよう。てじゅんの カードを じゅんばんに ならべよう！ この カードには「つくえの したに はいる」って かいて あるよ。なんばんめの てじゅん？", [
       ["It's the first step!", "1ばんめの てじゅん だよ！", "Right! Hiding comes first.", "そのとおり！ かくれるのが さいしょ。"],
       ["That's the first step. Then, we wait.", "それが 1ばんめ。つぎは まつんだよ。", "Good! Waiting comes next.", "いいね！ つぎは まつ。"],
     ]),

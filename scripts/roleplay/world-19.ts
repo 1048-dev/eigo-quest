@@ -286,7 +286,7 @@ export const WORLD_19: LessonRolePlay[] = [
       ["You must wait.", "まって いなくちゃ いけないよ。", "OK! Let's wait together!", "わかった！ いっしょに まとう！"],
       ["You must wait until they cool down.", "さめるまで またなければ いけないよ。", "OK! He'll wait.", "わかった！ まつって。"],
     ]),
-    T("Look at this sign. It says, Danger! Hot! What must we do?", "この かんばんを みて。きけん！ あつい！って かいて あるよ。どう しなきゃ いけない？", [
+    T("Look at this sign. It says, “Danger! Hot!” What must we do?", "この かんばんを みて。きけん！ あつい！って かいて あるよ。どう しなきゃ いけない？", [
       ["We must not touch it.", "さわっては いけないね。", "Right! Hands away!", "そうだね！ てを はなして！"],
       ["We must be careful.", "きを つけなきゃ いけないね。", "Right! Very careful!", "そうだね！ よく きを つけよう！"],
     ]),

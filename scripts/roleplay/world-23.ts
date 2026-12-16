@@ -21,7 +21,7 @@ export const WORLD_23: LessonRolePlay[] = [
       ["They study plants. And they grow them, too!", "しょくぶつを けんきゅうするの。そだても するんだって！", "Wow! That's why it's so green!", "わあ！ だから こんなに みどりなんだね！"],
     ]),
     T("Look at that glass box! There's a big seed inside. What does the sign say?", "あの ガラスの はこを みて！ なかに おおきな たねが あるよ。かんばんには なんて かいて ある？", [
-      ["It says, Please do not touch the Sleeping Seed.", "「ねむる たねに さわらないで ください」って かいて ある。", "A sleeping seed? How strange!", "ねむる たね？ ふしぎだね！"],
+      ["It says, “Please do not touch the Sleeping Seed.”", "「ねむる たねに さわらないで ください」って かいて ある。", "A sleeping seed? How strange!", "ねむる たね？ ふしぎだね！"],
       ["Don't touch! It's the Sleeping Seed.", "さわっちゃ だめ！ ねむる たね だって。", "The Sleeping Seed? How strange!", "ねむる たね？ ふしぎだね！"],
     ]),
     T("So mysterious! Now you ask me something!", "なぞだらけ だね！ こんどは きみが なにか きいて！", [

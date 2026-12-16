@@ -11,7 +11,7 @@ export const WORLD_27: LessonRolePlay[] = [
   L(781, "haru", [
     T("Let's pretend I'm Granny Capy. Hello, travelers! Can you read the sign by the gate?", "ぼくが カピーおばあちゃんって ことに しよう。こんにちは、たびの みなさん！ もんの よこの かんばん、よめる？", [
       ["Sure! Welcome to the Village of Springs!", "いいよ！ いずみの さとへ ようこそ！", "That's right! Welcome, welcome!", "そのとおり！ ようこそ、ようこそ！"],
-      ["Yes! It says, Welcome to the Village of Springs!", "うん！「いずみの さとへ ようこそ！」って かいて あるよ！", "Yes! I painted that sign myself.", "そう！ その かんばんは わたしが かいたのよ。"],
+      ["Yes! It says, “Welcome to the Village of Springs!”", "うん！「いずみの さとへ ようこそ！」って かいて あるよ！", "Yes! I painted that sign myself.", "そう！ その かんばんは わたしが かいたのよ。"],
     ]),
     T("This is our famous spring. Look at all the steam! Do you have a question for me?", "これが さとの ゆうめいな いずみ。ゆげが いっぱいでしょう！ なにか ききたい ことは ある？", [
       ["Yes! Can we put our hands in the water?", "うん！ みずに てを いれても いい？", "Of course! The water is very clean.", "もちろん！ とても きれいな みずなのよ。"],

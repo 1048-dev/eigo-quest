@@ -57,7 +57,7 @@ export const WORLD_40: LessonRolePlay[] = [
       ["That's Birimo! How did Birimo feel?", "あれは ビリモだ！ ビリモは どんな きもち だったの？", "Good question! Let's watch it closely.", "いい しつもん！ よく みて みよう。"],
       ["Why is Birimo yawning?", "どうして ビリモは あくびを してるの？", "Maybe it was a long day! Let's watch it closely.", "ながい いちにち だったのかもね！ よく みて みよう。"],
     ]),
-    T("Listen! It says, I'm sleepy. Then it says, Yes! I'm happy now! So, how did the fluffy one feel?", "きいて！「I'm sleepy.」って いってる。それから「Yes! I'm happy now!」って いったよ。じゃあ、あの ふわふわは どんな きもち だった？", [
+    T("Listen! It says, “I'm sleepy.” Then it says, “Yes! I'm happy now!” So, how did the fluffy one feel?", "きいて！「I'm sleepy.」って いってる。それから「Yes! I'm happy now!」って いったよ。じゃあ、あの ふわふわは どんな きもち だった？", [
       ["He was sleepy, but then he was happy!", "ねむかったけど、それから うれしく なったんだよ！", "Right! From sleepy to happy in one second!", "そのとおり！ いっしゅんで ねむいから うれしいに なったね！"],
       ["He felt sleepy first, and then he jumped up with joy!", "さいしょは ねむくて、それから よろこんで とびあがったの！", "Ha ha! What a funny little fluffy friend!", "あはは！ おもしろい ちいさな ふわふわの ともだちだね！"],
     ]),
@@ -208,7 +208,7 @@ export const WORLD_40: LessonRolePlay[] = [
     ]),
     T("What helped you?", "なにが たすけに なったの？", [
       ["My friends helped me. They always cheered for me.", "ともだちが たすけて くれたの。いつも おうえん して くれたよ。", "What wonderful friends!", "すてきな ともだちね！"],
-      ["My teacher helped me. She always said, You can do it!", "せんせいが たすけて くれたの。いつも「あなたなら できる！」って いって くれたよ。", "Those are powerful words.", "ちからの ある ことばね。"],
+      ["My teacher helped me. She always said, “You can do it!”", "せんせいが たすけて くれたの。いつも「あなたなら できる！」って いって くれたよ。", "Those are powerful words.", "ちからの ある ことばね。"],
     ]),
     T("And how did you keep going?", "それで、どうやって つづけたの？", [
       ["I practiced a little every day.", "まいにち すこしずつ れんしゅう したの。", "A little every day really adds up.", "まいにち すこしずつが、おおきな ちからに なるのね。"],

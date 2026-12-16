@@ -699,7 +699,7 @@ export const WORLD_38: LessonRolePlay[] = [
       ["Who are you writing to?", "だれに かいて いるの？", "My grandpa. He taught me to fish.", "おじいちゃん。つりを おしえて くれたんだ。"],
       ["What do you want to say?", "なんて いいたいの？", "Thank you for everything!", "いろいろ ありがとう！"],
     ]),
-    T("Let's switch back! I'm Puff again. Imagine a letter comes back. It says, Please write back soon! What will you say?", "また こうたい！ ぼくは また パフ。へんじが きたと そうぞう してね。「すぐに おへんじ ちょうだいね！」って かいて あるよ。なんて こたえる？", [
+    T("Let's switch back! I'm Puff again. Imagine a letter comes back. It says, “Please write back soon!” What will you say?", "また こうたい！ ぼくは また パフ。へんじが きたと そうぞう してね。「すぐに おへんじ ちょうだいね！」って かいて あるよ。なんて こたえる？", [
       ["I promise I will.", "かならず かくよ。やくそく する。", "A promise! That's so sweet.", "やくそく！ すてきだね。"],
       ["I'll write back right away!", "すぐに へんじを かくよ！", "Right away! They'll be so happy.", "すぐに！ きっと よろこぶよ。"],
     ]),

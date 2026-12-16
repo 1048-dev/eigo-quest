@@ -292,7 +292,7 @@ export const WORLD_39: LessonRolePlay[] = [
   ], ["Let's switch back! I'm Orbit again. Now you know the rules. Every voice counts!", "また こうたい！ わたしは また オービット。これで ルールが わかったわね。みんなの こえが たいせつ！"]),
 
   L(1152, "birimo", [
-    T("Let's pretend I'm Orbit. Today's debate topic is, Schools should have gardens. Which side are you on?", "ぼくは オービットって ことに しよう。きょうの ディベートの テーマは「がっこうに はたけを つくる べき」。きみは どっちの がわ？", [
+    T("Let's pretend I'm Orbit. Today's debate topic is, “Schools should have gardens.” Which side are you on?", "ぼくは オービットって ことに しよう。きょうの ディベートの テーマは「がっこうに はたけを つくる べき」。きみは どっちの がわ？", [
       ["We're the yes team.", "わたしたちは さんせいチーム だよ。", "The yes team! Then you'll speak first.", "さんせいチーム！ じゃあ さきに はなしてね。"],
       ["We're the no team.", "わたしたちは はんたいチーム だよ。", "The no team! But let's practice the yes side first.", "はんたいチーム！ でも まずは さんせいの がわを れんしゅう しよう。"],
     ]),
@@ -366,7 +366,7 @@ export const WORLD_39: LessonRolePlay[] = [
       ["We believe that schools should have gardens, because gardens teach us about food.", "はたけで たべものの ことを まなべるので、わたしたちは がっこうに はたけを つくる べきだと かんがえます。", "Beep! Time's up. Great start!", "ピッ！ じかんです。すばらしい スタート！"],
       ["Gardens help us learn about food and nature.", "はたけで たべものや しぜんの ことを まなべます。", "Beep! Clear and short!", "ピッ！ はっきりして みじかいわ！"],
     ]),
-    T("The no team says, We disagree because gardens take a lot of time, especially in summer. What do you say?", "はんたいチームは「はたけは じかんが かかる、とくに なつは」と いって いるわ。きみは なんて いう？", [
+    T("The no team says, “We disagree because gardens take a lot of time, especially in summer.” What do you say?", "はんたいチームは「はたけは じかんが かかる、とくに なつは」と いって いるわ。きみは なんて いう？", [
       ["Good point, but we can plant vegetables that grow before summer.", "いい ポイント だけど、なつの まえに そだつ やさいを うえれば いいよ。", "Smart! Radishes and lettuce grow really fast.", "かしこい！ ラディッシュや レタスは とても はやく そだつのよ。"],
       ["Good point, but families could help in summer.", "いい ポイント だけど、なつは かぞくが てつだえるよ。", "That's a fair answer.", "フェアな こたえね。"],
     ]),
@@ -382,7 +382,7 @@ export const WORLD_39: LessonRolePlay[] = [
       ["Thank you for a great debate.", "すばらしい ディベートを ありがとう。", "What fair play! The other team is smiling.", "なんて フェアプレー！ あいての チームも にこにこ して いるわ。"],
       ["Great debate, everyone! You had strong reasons.", "みんな、すばらしい ディベート だったね！ つよい りゆう だったよ。", "How kind! Everyone is shaking hands.", "やさしいわね！ みんな あくしゅ して いるわ。"],
     ]),
-    T("Now let's switch one more time! I'm on the other team. I just said, Thank you for a great debate. What do you say back?", "もう いちど こうたい！ わたしは あいての チーム。いま「すばらしい ディベートを ありがとう」って いったの。きみは なんて かえす？", [
+    T("Now let's switch one more time! I'm on the other team. I just said, “Thank you for a great debate.” What do you say back?", "もう いちど こうたい！ わたしは あいての チーム。いま「すばらしい ディベートを ありがとう」って いったの。きみは なんて かえす？", [
       ["Thank you, too!", "こちらこそ ありがとう！", "Your reasons were really strong.", "きみの りゆうは ほんとうに つよかったわ。"],
       ["It was fun! You made me think.", "たのしかった！ たくさん かんがえさせられたよ。", "Me too! Let's do it again someday.", "わたしも！ いつか また やろうね。"],
     ]),
@@ -550,7 +550,7 @@ export const WORLD_39: LessonRolePlay[] = [
       ["Are you ready to begin?", "はじめる じゅんびは できた？", "Yes! My hands are shaking a bit, though.", "うん！ ちょっと てが ふるえて いるけどね。"],
       ["How are you feeling?", "いまの きもちは どう？", "A little nervous, but I'm OK.", "ちょっと きんちょう して いるけど、だいじょうぶ。"],
     ]),
-    T("Now you're a delegate, and I'm the host. I'll say, Thank you for coming from every corner of the world. How will you answer?", "こんどは きみが だいひょうで、わたしが しゅさいしゃ。わたしが「せかいの すみずみから きて くれて ありがとう」って いうわね。きみは なんて こたえる？", [
+    T("Now you're a delegate, and I'm the host. I'll say, “Thank you for coming from every corner of the world.” How will you answer?", "こんどは きみが だいひょうで、わたしが しゅさいしゃ。わたしが「せかいの すみずみから きて くれて ありがとう」って いうわね。きみは なんて こたえる？", [
       ["It's our pleasure.", "こちらこそ、こられて うれしいです。", "Wonderful! Have a seat, everyone.", "すてき！ みなさん、すわって ください。"],
       ["Thank you for having us!", "まねいて くれて ありがとう！", "You're very welcome!", "どう いたしまして！"],
     ]),

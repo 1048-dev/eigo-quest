@@ -37,7 +37,7 @@ export const WORLD_20: LessonRolePlay[] = [
       ["Yes, I'd love to!", "うん、ぜひ いきたい！", "Yay! Let's go together!", "やった！ いっしょに いこう！"],
       ["Sure! It sounds fun!", "いいよ！ たのしそう！", "Great! Let's go together!", "よし！ いっしょに いこう！"],
     ]),
-    T("The flyer says, Dance contest! Would you like to dance with me?", "チラシに ダンスたいかいって かいて あるよ！ ぼくと おどらない？", [
+    T("The flyer says, “Dance contest!” Would you like to dance with me?", "チラシに ダンスたいかいって かいて あるよ！ ぼくと おどらない？", [
       ["Sure!", "いいよ！", "Yay! We can practice together!", "やった！ いっしょに れんしゅう できるね！"],
       ["Yes, I'd love to! Let's dance!", "うん、ぜひ！ おどろう！", "Hooray! I love dancing!", "わーい！ ぼく、おどるの だいすき！"],
     ]),

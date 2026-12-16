@@ -211,7 +211,7 @@ export const WORLD_36: LessonRolePlay[] = [
     ]),
     T("Here, you look. Does it show its sources?", "はい、きみも みて。じょうほうげんは のって いる？", [
       ["No, it doesn't. Let's check a book, too.", "ううん、のって いない。ほんでも たしかめよう。", "A book? But websites are faster!", "ほん？ でも ウェブサイトの ほうが はやいよ！"],
-      ["No, it doesn't. It just says, Click here for more crazy facts! Let's check a book, too.", "ううん、のって いない。「もっと びっくりな はなしは ここを クリック！」って かいて あるだけ。ほんでも たしかめよう。", "Crazy facts? But they're so fun!", "びっくりな はなし？ でも たのしいよ！"],
+      ["No, it doesn't. It just says, “Click here for more crazy facts!” Let's check a book, too.", "ううん、のって いない。「もっと びっくりな はなしは ここを クリック！」って かいて あるだけ。ほんでも たしかめよう。", "Crazy facts? But they're so fun!", "びっくりな はなし？ でも たのしいよ！"],
     ]),
     T("But it says so on the website!", "でも ウェブサイトに そう かいて あるもん！", [
       ["But anyone can make a website. Books are checked carefully.", "でも ウェブサイトは だれでも つくれるよ。ほんは ちゃんと たしかめて あるんだ。", "Anyone? Oh, I didn't know that.", "だれでも？ えっ、しらなかった。"],
@@ -268,7 +268,7 @@ export const WORLD_36: LessonRolePlay[] = [
       ["In short, anglerfish use light to catch food. That's all!", "つまり、チョウチンアンコウは ひかりを つかって えさを つかまえる。それだけ！", "Wow, just one sentence! Perfect!", "わあ、たった 1つの ぶん！ ばっちり！"],
     ]),
     T("My page had no name on it. Did you read about anglerfish, too? Where did you find that?", "ぼくの ページには なまえが なかったの。きみも チョウチンアンコウの ことを よんだ？ それ、どこで しったの？", [
-      ["In Mr. Oswin's book from the Coral Library.", "サンゴとしょかんの オズウィンさんの ほんで。", "Mr. Oswin's book! He always says, Check your sources!", "オズウィンさんの ほん！ オズウィンさんって いつも「じょうほうげんを たしかめよう！」って いうよね！"],
+      ["In Mr. Oswin's book from the Coral Library.", "サンゴとしょかんの オズウィンさんの ほんで。", "Mr. Oswin's book! He always says, “Check your sources!”", "オズウィンさんの ほん！ オズウィンさんって いつも「じょうほうげんを たしかめよう！」って いうよね！"],
       ["I found it in a book at the Coral Library.", "サンゴとしょかんの ほんで みつけたよ。", "Great! A good source makes a good summary.", "いいね！ いい じょうほうげんから いい まとめが できるね。"],
     ]),
     T("One more time! Here's another long page. Vampire squid have a scary name, they live very deep, they eat marine snow, and they're really gentle!", "もう 1かい！ べつの ながい ページだよ。コウモリダコは こわそうな なまえで、とても ふかい ところに すんでて、マリンスノーを たべて、ほんとうは とても おとなしいの！", [
@@ -333,8 +333,8 @@ export const WORLD_36: LessonRolePlay[] = [
       ["Just the keywords. Take notes: glow, food, dark.", "キーワード だけ。メモ、ひかる、えさ、くらい。", "Perfect! Short and easy to read.", "ばっちり！ みじかくて よみやすいね。"],
     ]),
     T("And some animals flash to scare enemies away. Flash! What does that mean?", "それに、てきを おいはらう ために ピカッと ひかる いきものも いるよ。ピカッ！ それは どういう いみ？", [
-      ["A light can mean, Go away!", "ひかりが「あっちへ いけ！」って いみに なるんだ！", "Exactly! A light can be a warning.", "そのとおり！ ひかりは けいこくにも なるんだ。"],
-      ["It means, Go away! I'll write scare.", "「あっちへ いけ！」って いみ。「おどかす」って メモ するね。", "Good! Scare is a great keyword.", "いいね！「おどかす」は いい キーワード だよ。"],
+      ["A light can mean, “Go away!”", "ひかりが「あっちへ いけ！」って いみに なるんだ！", "Exactly! A light can be a warning.", "そのとおり！ ひかりは けいこくにも なるんだ。"],
+      ["It means, “Go away!” I'll write scare.", "「あっちへ いけ！」って いみ。「おどかす」って メモ するね。", "Good! Scare is a great keyword.", "いいね！「おどかす」は いい キーワード だよ。"],
     ]),
     T("Which keyword is the most important? Why?", "どの キーワードが いちばん だいじ？ どうして？", [
       ["Let's highlight the most important word. I think it's glow.", "いちばん だいじな ことばに けいこうペンで いろを ぬろう。ひかる だと おもう。", "Great choice! Glow is in every part of my talk.", "いい えらび！ ひかるは ぼくの はなしの ぜんぶに でて くるね。"],

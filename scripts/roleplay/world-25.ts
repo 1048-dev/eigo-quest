@@ -15,7 +15,7 @@ export const WORLD_25: LessonRolePlay[] = [
     ]),
     T("Look, there's an old sign on the wall. Can you read it?", "みて、かべに ふるい かんばんが あるよ。よめる？", [
       ["Yes! We're in the Cave of Riddles.", "うん！ ここは なぞときの どうくつ だよ。", "The Cave of Riddles! I love riddles!", "なぞときの どうくつ！ なぞなぞ だいすき！"],
-      ["Sure! It says, Cave of Riddles.", "いいよ！「なぞときの どうくつ」って かいて ある。", "Riddles? This is exciting!", "なぞなぞ？ わくわく するね！"],
+      ["Sure! It says, “Cave of Riddles.”", "いいよ！「なぞときの どうくつ」って かいて ある。", "Riddles? This is exciting!", "なぞなぞ？ わくわく するね！"],
     ]),
     T("I want to look in that tunnel over there. Let's split up!", "あっちの トンネルを みて みたいな。わかれて さがそう！", [
       ["No! Stay close. Don't go alone.", "だめ！ そばに いて。ひとりで いかないで。", "You're right. I'll stay with you.", "そうだね。きみと いっしょに いるよ。"],

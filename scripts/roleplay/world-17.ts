@@ -482,7 +482,7 @@ export const WORLD_17: LessonRolePlay[] = [
       ["Thank you!", "ありがとう！", "It's true! You never gave up!", "ほんとうだよ！ いちども あきらめなかったね！"],
       ["Thanks! You too, Birimo!", "ありがとう！ ビリモもね！", "Thanks! We're a great team!", "ありがとう！ ぼくたち、いい チーム だね！"],
     ]),
-    T("Do you remember our first day? We said, Look! Stop! Come here!", "さいしょの ひを おぼえてる？ Look! Stop! Come here! って いったね！", [
+    T("Do you remember our first day? We said, “Look! Stop! Come here!”", "さいしょの ひを おぼえてる？ Look! Stop! Come here! って いったね！", [
       ["Yes, I do! It was fun!", "うん、おぼえてる！ たのしかった！", "Ha ha! Now we can say so much more!", "あはは！ いまは もっと たくさん いえるね！"],
       ["Yes! Look! Stop! Come here!", "うん！ Look! Stop! Come here!", "Ha ha! That's it!", "あはは！ それ それ！"],
     ]),
@@ -503,7 +503,7 @@ export const WORLD_17: LessonRolePlay[] = [
       ["Yes! It was about a sleepy bear!", "うん！ ねむい くまの おはなし！", "Right! A little bear in the north!", "そう！ きたに すむ ちいさな くま！"],
     ]),
     T("One night, the stars said something to the bear!", "ある よる、ほしが くまに なにかを いったんだ！", [
-      ["What happened next?", "それから どう なったの？", "They said, Come up and sleep with us!", "ほしは「のぼって きて、いっしょに ねよう！」って いったんだ！"],
+      ["What happened next?", "それから どう なったの？", "They said, “Come up and sleep with us!”", "ほしは「のぼって きて、いっしょに ねよう！」って いったんだ！"],
       ["What did they say?", "なんて いったの？", "Come up and sleep with us!", "「のぼって きて、いっしょに ねよう！」"],
     ]),
     T("So the bear climbed up to the sky. Then?", "それで くまは そらに のぼったよ。それから？", [
@@ -561,7 +561,7 @@ export const WORLD_17: LessonRolePlay[] = [
     ]),
     T("How should we end the message?", "メッセージは どう おわらせよう？", [
       ["Please write back to us!", "おへんじを ください！", "Yes! I hope they write back!", "うん！ おへんじ くると いいな！"],
-      ["Let's say, Be our friends!", "「ともだちに なってね！」って かこう！", "Ha ha! That's so nice!", "あはは！ すてき！"],
+      ["Let's say, “Be our friends!”", "「ともだちに なってね！」って かこう！", "Ha ha! That's so nice!", "あはは！ すてき！"],
     ]),
     T("Should we write our names and address?", "なまえと じゅうしょも かく？", [
       ["No. From the children of Earth!", "ううん。ちきゅうの こどもたち より！", "Perfect! That's a nice ending!", "ばっちり！ すてきな おわり！"],

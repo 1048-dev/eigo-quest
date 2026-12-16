@@ -303,7 +303,9 @@ export function lintEntry(e: TextEntry, words: WordChecker, isAllowedIn?: LintOp
   const t = e.text;
 
   // 句読点（ASCII）
-  if (/[’‘“”]/.test(t)) add("punctuation", "error", "curly quotes → straight ' \"");
+  // 改善ループ 35: かいわの 引用の “…”（そろって いる もの）だけ ゆるす。声では よまない しるし（voice.ts）。まっすぐな " は mp3 の 名前に 入る ので かえると 声が なくなる
+  const unpaired = /^(conversation|teacher)\./.test(e.path) ? t.replace(/“[^“”]+”/g, "") : t;
+  if (/[’‘“”]/.test(unpaired)) add("punctuation", "error", "curly quotes → straight ' \"");
   if (/[！？。、，．：；]/.test(t)) add("punctuation", "error", "full-width punctuation in English");
   if (/…/.test(t)) add("punctuation", "warn", `"…" → "..."`);
   if (/ {2,}/.test(t)) add("punctuation", "warn", "double space");
@@ -314,7 +316,7 @@ export function lintEntry(e: TextEntry, words: WordChecker, isAllowedIn?: LintOp
   if (/[～~]/.test(t) && e.kind !== "pattern" && e.kind !== "label") add("punctuation", "error", "placeholder ～ in a spoken line");
 
   if (e.strict) {
-    if (!/[.!?,:;"')]$|\.\.\.$/.test(t.trim())) add("punctuation", "warn", "missing end mark (. ! ?)");
+    if (!/[.!?,:;"'”)]$|\.\.\.$/.test(t.trim())) add("punctuation", "warn", "missing end mark (. ! ?)");
     const first = t.replace(/^\([^)]*\)\s*/, "").replace(/^["'(\s]+/, "");
     if (/^[a-z]/.test(first) && !/^(iPad|e\.g\.)/.test(first)) add("capitalization", "warn", "sentence starts lowercase");
   }

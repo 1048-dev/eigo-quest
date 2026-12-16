@@ -367,7 +367,7 @@ export const WORLD_21: LessonRolePlay[] = [
       ["Yes! Who's it from?", "うん！ だれから？", "It's from Ms. Emma!", "エマせんせい から だよ！"],
       ["Yes, please! Thank you!", "うん、おねがい！ ありがとう！", "You're welcome! Look, it's from Ms. Emma!", "どういたしまして！ みて、エマせんせい から だよ！"],
     ]),
-    T("She said, Great job today! How do you feel?", "「きょうは よく がんばったね！」だって。どんな きもち？", [
+    T("She said, “Great job today!” How do you feel?", "「きょうは よく がんばったね！」だって。どんな きもち？", [
       ["I'm so happy!", "すごく うれしい！", "Me too! What a busy day!", "わたしも！ いそがしい 1にち だったね！"],
       ["I feel great! Thank you!", "さいこうの きもち！ ありがとう！", "Yay! We worked so hard!", "やった！ すごく がんばったね！"],
     ]),

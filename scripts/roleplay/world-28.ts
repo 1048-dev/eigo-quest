@@ -316,11 +316,11 @@ export const WORLD_28: LessonRolePlay[] = [
       ["I think summer is fun. Do you agree?", "なつは たのしいと おもう。そう おもう？", "I see your point, but I love snow!", "いいたい ことは わかるけど、わたしは ゆきが だいすき！"],
       ["I think the sea is better than the snow. Do you agree?", "ゆきより うみの ほうが いいと おもう。そう おもう？", "I'm not sure. I like winter more!", "どうかな。わたしは ふゆの ほうが すき！"],
     ]),
-    T("Listen. Haru says, The sea is better! Swimming is so much fun! What do you say?", "きいて。ハルが「うみの ほうが いい！ およぐのは とても たのしい！」って。きみは なんて いう？", [
+    T("Listen. Haru says, “The sea is better! Swimming is so much fun!” What do you say?", "きいて。ハルが「うみの ほうが いい！ およぐのは とても たのしい！」って。きみは なんて いう？", [
       ["Yes, I agree. Swimming is fun!", "うん、さんせい。およぐのは たのしい！", "Haru will be happy!", "ハルが よろこぶね！"],
       ["I'm not sure. I see your point, but I like winter better.", "どうかな。いいたい ことは わかるけど、ふゆの ほうが すき。", "Winter friends! Hooray!", "ふゆ なかま！ やったー！"],
     ]),
-    T("Riko says, I love swimming in the sea! How about you?", "リコは「うみで およぐのが だいすき！」って。きみは どう？", [
+    T("Riko says, “I love swimming in the sea!” How about you?", "リコは「うみで およぐのが だいすき！」って。きみは どう？", [
       ["Me too!", "わたしも！", "You and Riko like the same thing!", "きみと リコは おなじ ものが すきなんだね！"],
       ["I like the mountains better.", "わたしは やまの ほうが すき。", "The mountains! That's a new idea!", "やま！ あたらしい かんがえ だね！"],
     ]),
@@ -653,7 +653,7 @@ export const WORLD_28: LessonRolePlay[] = [
       ["I write, Bye for now!", "「またね！」って かくよ。", "Short and friendly!", "みじかくて やさしいね！"],
     ]),
     T("Haru's letter came, too! The writing at the end is tiny. Can you help me?", "ハルの てがみも きたよ！ さいごの じが とても ちいさいんだ。てつだって くれる？", [
-      ["Sure! It says, Please write back soon. Your friend, Haru, with a smiley face!", "いいよ！「また すぐ おへんじ ください。あなたの ともだち、ハル」って かいて あって、にこにこマークも あるよ！", "A smiley face! That's so nice.", "にこにこマーク！ すてきだね。"],
+      ["Sure! It says, “Please write back soon. Your friend, Haru,” with a smiley face!", "いいよ！「また すぐ おへんじ ください。あなたの ともだち、ハル」って かいて あって、にこにこマークも あるよ！", "A smiley face! That's so nice.", "にこにこマーク！ すてきだね。"],
       ["OK! It ends with his name and a big smiley face.", "いいよ！ さいごは ハルの なまえと おおきな にこにこマークだよ。", "A smiley face! That's so nice.", "にこにこマーク！ すてきだね。"],
     ]),
     T("Will you write back to me, too?", "きみも ぼくに へんじを くれる？", [
