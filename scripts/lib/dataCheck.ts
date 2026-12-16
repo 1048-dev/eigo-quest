@@ -657,10 +657,13 @@ export async function runDataChecks(opts: DataCheckOptions = {}): Promise<Sectio
     if ((i + 1) % 200 === 0 || i + 1 === n) log(`    … ${label} ${i + 1}/${n}`);
   };
 
-  await section("lessons", (s) => {
+  /** 改善ループ 31: セクションの 中でも 10 こ ごとに もどす（重い PC で 1つの セクションが 60 秒を こえ、テストは ぜんぶ とおったのに vitest が 失敗に した） */
+  const breathe = (i: number) => (i % 10 === 9 ? new Promise<void>((r) => setImmediate(r)) : undefined);
+
+  await section("lessons", async (s) => {
     let questions = 0;
     let flows = 0;
-    LESSONS.forEach((l, i) => {
+    for (const [i, l] of LESSONS.entries()) {
       for (const seed of [l.lessonNo, ...seeds]) {
         const r = lessonFlowProblems(l, seed);
         s.problems.push(...r.problems);
@@ -668,29 +671,32 @@ export async function runDataChecks(opts: DataCheckOptions = {}): Promise<Sectio
         flows++;
       }
       every(i, LESSONS.length, "レッスン");
-    });
+      await breathe(i);
+    }
     if (LESSONS.length !== TOTAL_LESSONS) s.problems.push(`レッスンが ${LESSONS.length}（${TOTAL_LESSONS} の はず）`);
     s.counts = { レッスン: LESSONS.length, ながれ: flows, 問題: questions };
   });
 
   // run19 P1・P5: 学年に あわせた 出題（ゲートの シミュレーション・1・2年に タイプ／英語を よむ 問題／漢字なし）
-  await section("grades", (s) => {
+  await section("grades", async (s) => {
     const gates = gateSimulationProblems(seeds);
     s.problems.push(...gates.problems);
+    await breathe(9);
     const practice = practiceTestProblems(seeds);
     s.problems.push(...practice.problems);
-    LESSONS.forEach((l, i) => {
+    for (const [i, l] of LESSONS.entries()) {
       s.problems.push(...lessonGradeProblems(l), ...kidsKanjiProblems(l));
       every(i, LESSONS.length, "レッスン");
-    });
+      await breathe(i);
+    }
     const minScore = Math.min(...gates.results.map((r) => r.score));
     s.counts = { ゲート: gates.results.length, アリーナとお宝: practice.tests, レッスン: LESSONS.length, いちばん低い点: Math.round(minScore * 100) };
   });
 
-  await section("items", (s) => {
+  await section("items", async (s) => {
     let questions = 0;
     let items = 0;
-    LESSONS.forEach((l, i) => {
+    for (const [i, l] of LESSONS.entries()) {
       const own = itemsOfLesson(l);
       const near = itemsInRange(Math.max(1, l.lessonNo - 4), l.lessonNo);
       for (const it of own) {
@@ -712,7 +718,8 @@ export async function runDataChecks(opts: DataCheckOptions = {}): Promise<Sectio
         }
       }
       every(i, LESSONS.length, "レッスン");
-    });
+      await breathe(i);
+    }
     s.counts = { 項目: items, 問題: questions };
   });
 
@@ -730,13 +737,13 @@ export async function runDataChecks(opts: DataCheckOptions = {}): Promise<Sectio
   });
 
   const roundTrip: { a: AssessmentDef; seed: number; arenaMode?: ArenaMode; qs: Question[] }[] = [];
-  await section("tests", (s) => {
+  await section("tests", async (s) => {
     const byKind: Record<string, number> = {};
     let questions = 0;
     let variants = 0;
     const treasures = LESSONS.map((l) => treasureAssessment(l.lessonNo));
     const all = [...ASSESSMENTS, ...treasures];
-    all.forEach((a, i) => {
+    for (const [i, a] of all.entries()) {
       byKind[a.kind] = (byKind[a.kind] ?? 0) + 1;
       const vs: TestVariant[] = [];
       for (const seed of seeds) {
@@ -757,11 +764,12 @@ export async function runDataChecks(opts: DataCheckOptions = {}): Promise<Sectio
         if (v.seed === seeds[0] && !v.memories && !v.fixedItemIds) roundTrip.push({ a, seed: v.seed, arenaMode: v.arenaMode, qs: r.questions });
       }
       every(i, all.length, "テスト");
-    });
+      await breathe(i);
+    }
     s.counts = { テスト: all.length, ...Object.fromEntries(Object.entries(byKind).map(([k, v]) => [k, v])), "テスト×seed×モード": variants, 問題: questions };
   });
 
-  await section("grading", (s) => {
+  await section("grading", async (s) => {
     if (!roundTrip.length) {
       for (const a of [...ASSESSMENTS, ...LESSONS.map((l) => treasureAssessment(l.lessonNo))]) {
         const modes = a.kind === "ARENA" ? [undefined, "MIXED", "LISTENING", "SPEAKING", "WRITING"] as const : [undefined];
@@ -769,11 +777,12 @@ export async function runDataChecks(opts: DataCheckOptions = {}): Promise<Sectio
       }
     }
     let spell = 0;
-    roundTrip.forEach((r, i) => {
+    for (const [i, r] of roundTrip.entries()) {
       s.problems.push(...gradingRoundTripProblems(r.a, r.seed, r.qs, r.arenaMode));
       spell += r.qs.filter((q) => q.type === "spell").length;
       every(i, roundTrip.length, "採点");
-    });
+      await breathe(i);
+    }
     s.counts = { テスト: roundTrip.length, スペル問題: spell };
   });
 
@@ -792,14 +801,15 @@ export async function runDataChecks(opts: DataCheckOptions = {}): Promise<Sectio
   });
 
   // run19 P7: 強勢・間の しるし（黒板・字幕・読み上げ・まとめ動画）
-  await section("stress", (s) => {
+  await section("stress", async (s) => {
     let texts = 0;
-    LESSONS.forEach((l, i) => {
+    for (const [i, l] of LESSONS.entries()) {
       const r = stressProblems(l);
       s.problems.push(...r.problems);
       texts += r.texts;
       every(i, LESSONS.length, "レッスン");
-    });
+      await breathe(i);
+    }
     s.counts = { レッスン: LESSONS.length, 文: texts };
   });
 
