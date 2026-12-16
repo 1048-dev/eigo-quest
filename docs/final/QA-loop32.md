@@ -1,11 +1,11 @@
 # run19 QA: スマホで さいごまで あそぶ（scripts/qa-play.ts）
 
-- 日時: 2026-12-16T07:54:14.466Z（18 分・ブラウザ 2 つ）
+- 日時: 2026-12-16T07:54:14.466Z（31 分・ブラウザ 2 つ）
 - ビルド: ふつうの next build（E2E なし・正解の しかけ なし）／ next start ／ 確認用 DB（5544）／ ANTHROPIC_API_KEY なし（かいわは 台本の エンジン）
 - 画面: 390×844（スマホ・タッチ）／ おためしモード（レッスン・テスト ごとに あたらしい おためし学習者。それまでの きろくは DB に 入れる）
 - ロボット: scripts/lib/e2eRobot.ts の playLesson ＋ scripts/lib/prodRobot.ts の lessonOracle / playTestProd。下の メニューは ロボットの ときだけ pointer-events: none
 - テストの 子: 1・2年は 書けない（スペルは まちがえる・1・2年の ゲートに スペルが あれば 失敗）／ 3・4年も スペルは まちがえる（ゲートを スペルで きめない）／ 5・6年は ぜんぶ できる
-- けっか: **ぜんぶ PASS**（レッスン 40/40・テスト 0/0）
+- けっか: **ぜんぶ PASS**（レッスン 60/60・テスト 14/14）
 
 | しゅるい | もの | 学年 | けっか | 画面の けっか | くわしく | 秒 |
 |---|---|---|---|---|---|---|
@@ -49,3 +49,37 @@
 | レッスン | L773 | 4 | PASS | Lesson 773 クリア！ | ⭕20 / teacher_video:パート 27/27 / flashcards:えさがし 4 ＋ カード 4 / tpr:めいれい 8 / phonics:ことば 4 / school_expressions:書きとり 1 / pronunciation:ことば 4（⭐⭐⭐） / quiz:8 問 / speed_listening:12 問（3 ラウンド） / conversation:5 ターン | 56 |
 | レッスン | L784 | 4 | PASS | Lesson 784 クリア！ | ⭕20 / teacher_video:パート 29/29 / flashcards:カード 8 / tpr:エマせんせいが いったら 5 / phonics:ことば 4 / school_expressions:書きとり 1 / pronunciation:ことば 4（⭐⭐⭐） / quiz:8 問 / speed_listening:12 問（3 ラウンド） / conversation:6 ターン | 52 |
 | レッスン | L793 | 4 | PASS | Lesson 793 クリア！ | ⭕20 / teacher_video:パート 28/28 / flashcards:えさがし 4 ＋ カード 4 / tpr:めいれい 8 / phonics:ことば 4 / school_expressions:書きとり 1 / pronunciation:ことば 4（⭐⭐⭐） / quiz:8 問 / speed_listening:12 問（3 ラウンド） / conversation:5 ターン | 46 |
+| レッスン | L815 | 5 | PASS | Lesson 815 クリア！ | ⭕22 / teacher_video:パート 29/29 / flashcards:カード 8 / tpr:めいれい 4 / phonics:ことば 4 / school_expressions:書きとり 1 / passage:しつもん 3 / pronunciation:ことば 4（⭐⭐⭐） / quiz:10 問 / speed_listening:12 問（3 ラウンド） / conversation:6 ターン | 60 |
+| レッスン | L820 | 5 | PASS | Lesson 820 クリア！ | ⭕22 / teacher_video:パート 29/29 / flashcards:カード 8 / tpr:めいれい 4 / phonics:ことば 5 / school_expressions:書きとり 1 / passage:しつもん 3 / pronunciation:ことば 4（⭐⭐⭐） / quiz:10 問 / speed_listening:12 問（3 ラウンド） / conversation:6 ターン | 71 |
+| レッスン | L844 | 5 | PASS | Lesson 844 クリア！ | ⭕22 / teacher_video:パート 29/29 / flashcards:カード 8 / tpr:めいれい 4 / phonics:ことば 3 / school_expressions:書きとり 1 / passage:しつもん 3 / pronunciation:ことば 4（⭐⭐⭐） / quiz:10 問 / speed_listening:12 問（3 ラウンド） / conversation:5 ターン | 69 |
+| レッスン | L869 | 5 | PASS | Lesson 869 クリア！ | ⭕22 / teacher_video:パート 29/29 / flashcards:カード 8 / tpr:めいれい 4 / phonics:ことば 5 / school_expressions:書きとり 1 / passage:しつもん 3 / pronunciation:ことば 4（⭐⭐⭐） / quiz:10 問 / speed_listening:12 問（3 ラウンド） / conversation:6 ターン | 73 |
+| レッスン | L875 | 5 | PASS | Lesson 875 クリア！ | ⭕22 / teacher_video:パート 29/29 / flashcards:カード 8 / tpr:めいれい 4 / phonics:ことば 4 / school_expressions:書きとり 1 / passage:しつもん 3 / pronunciation:ことば 4（⭐⭐⭐） / quiz:10 問 / speed_listening:12 問（3 ラウンド） / conversation:6 ターン | 59 |
+| レッスン | L930 | 5 | PASS | Lesson 930 クリア！ | ⭕22 / teacher_video:パート 28/28 / flashcards:カード 8 / tpr:めいれい 4 / phonics:ことば 5 / school_expressions:書きとり 1 / passage:しつもん 3 / pronunciation:ことば 4（⭐⭐⭐） / quiz:10 問 / speed_listening:12 問（3 ラウンド） / conversation:6 ターン | 60 |
+| レッスン | L939 | 5 | PASS | Lesson 939 クリア！ | ⭕22 / teacher_video:パート 27/27 / flashcards:カード 8 / tpr:めいれい 4 / phonics:ことば 3 / school_expressions:書きとり 1 / passage:しつもん 3 / pronunciation:ことば 4（⭐⭐⭐） / quiz:10 問 / speed_listening:12 問（3 ラウンド） / conversation:5 ターン | 71 |
+| レッスン | L946 | 5 | PASS | Lesson 946 クリア！ | ⭕22 / teacher_video:パート 28/28 / flashcards:カード 8 / tpr:めいれい 4 / phonics:ことば 4 / school_expressions:書きとり 1 / passage:しつもん 3 / pronunciation:ことば 4（⭐⭐⭐） / quiz:10 問 / speed_listening:12 問（3 ラウンド） / conversation:5 ターン | 76 |
+| レッスン | L968 | 5 | PASS | Lesson 968 クリア！ | ⭕22 / teacher_video:パート 27/27 / flashcards:カード 8 / tpr:めいれい 4 / phonics:ことば 4 / school_expressions:書きとり 1 / passage:しつもん 3 / pronunciation:ことば 4（⭐⭐⭐） / quiz:10 問 / speed_listening:12 問（3 ラウンド） / conversation:5 ターン | 70 |
+| レッスン | L980 | 5 | PASS | Lesson 980 クリア！ | ⭕22 / teacher_video:パート 28/28 / flashcards:カード 8 / tpr:めいれい 4 / phonics:ことば 3 / school_expressions:書きとり 1 / passage:しつもん 3 / pronunciation:ことば 4（⭐⭐⭐） / quiz:10 問 / speed_listening:12 問（3 ラウンド） / conversation:6 ターン | 71 |
+| レッスン | L1012 | 6 | PASS | Lesson 1012 クリア！ | ⭕22 / teacher_video:パート 27/27 / flashcards:カード 8 / tpr:めいれい 4 / phonics:ことば 4 / school_expressions:書きとり 1 / passage:しつもん 3 / pronunciation:ことば 4（⭐⭐⭐） / quiz:10 問 / speed_listening:12 問（3 ラウンド） / conversation:5 ターン | 70 |
+| レッスン | L1018 | 6 | PASS | Lesson 1018 クリア！ | ⭕22 / teacher_video:パート 29/29 / flashcards:カード 8 / tpr:めいれい 4 / phonics:ことば 5 / school_expressions:書きとり 1 / passage:しつもん 3 / pronunciation:ことば 4（⭐⭐⭐） / quiz:10 問 / speed_listening:12 問（3 ラウンド） / conversation:5 ターン | 64 |
+| レッスン | L1053 | 6 | PASS | Lesson 1053 クリア！ | ⭕22 / teacher_video:パート 29/29 / flashcards:カード 8 / tpr:めいれい 4 / phonics:ことば 3 / school_expressions:書きとり 1 / passage:しつもん 3 / pronunciation:ことば 4（⭐⭐⭐） / quiz:10 問 / speed_listening:12 問（3 ラウンド） / conversation:5 ターン | 74 |
+| レッスン | L1058 | 6 | PASS | Lesson 1058 クリア！ | ⭕22 / teacher_video:パート 25/25 / flashcards:カード 8 / tpr:めいれい 4 / phonics:ことば 4 / school_expressions:書きとり 1 / passage:しつもん 3 / pronunciation:ことば 4（⭐⭐⭐） / quiz:10 問 / speed_listening:12 問（3 ラウンド） / conversation:5 ターン | 71 |
+| レッスン | L1065 | 6 | PASS | Lesson 1065 クリア！ | ⭕22 / teacher_video:パート 27/27 / flashcards:カード 8 / tpr:めいれい 4 / phonics:ことば 3 / school_expressions:書きとり 1 / passage:しつもん 3 / pronunciation:ことば 4（⭐⭐⭐） / quiz:10 問 / speed_listening:12 問（3 ラウンド） / conversation:6 ターン | 70 |
+| レッスン | L1069 | 6 | PASS | Lesson 1069 クリア！ | ⭕22 / teacher_video:パート 27/27 / flashcards:カード 8 / tpr:めいれい 4 / phonics:ことば 3 / school_expressions:書きとり 1 / passage:しつもん 3 / pronunciation:ことば 4（⭐⭐⭐） / quiz:10 問 / speed_listening:12 問（3 ラウンド） / conversation:6 ターン | 66 |
+| レッスン | L1077 | 6 | PASS | Lesson 1077 クリア！ | ⭕22 / teacher_video:パート 30/30 / flashcards:カード 8 / tpr:めいれい 4 / phonics:ことば 5 / school_expressions:書きとり 1 / passage:しつもん 3 / pronunciation:ことば 4（⭐⭐⭐） / quiz:10 問 / speed_listening:12 問（3 ラウンド） / conversation:6 ターン | 68 |
+| レッスン | L1096 | 6 | PASS | Lesson 1096 クリア！ | ⭕22 / teacher_video:パート 28/28 / flashcards:カード 8 / tpr:めいれい 4 / phonics:ことば 3 / school_expressions:書きとり 1 / passage:しつもん 3 / pronunciation:ことば 4（⭐⭐⭐） / quiz:10 問 / speed_listening:12 問（3 ラウンド） / conversation:5 ターン | 68 |
+| レッスン | L1114 | 6 | PASS | Lesson 1114 クリア！ | ⭕22 / teacher_video:パート 29/29 / flashcards:カード 8 / tpr:めいれい 4 / phonics:ことば 3 / school_expressions:書きとり 1 / passage:しつもん 3 / pronunciation:ことば 4（⭐⭐⭐） / quiz:10 問 / speed_listening:12 問（3 ラウンド） / conversation:5 ターン | 72 |
+| レッスン | L1138 | 6 | PASS | Lesson 1138 クリア！ | ⭕22 / teacher_video:パート 29/29 / flashcards:カード 8 / tpr:めいれい 4 / phonics:ことば 5 / school_expressions:書きとり 1 / passage:しつもん 3 / pronunciation:ことば 4（⭐⭐⭐） / quiz:10 問 / speed_listening:12 問（3 ラウンド） / conversation:6 ターン | 66 |
+| ふくしゅう | check-12 | 1 | PASS | ごうかく！ せいかいりつ 100%（ごうかくライン 80%） | 6 問（meaning_choose 1・listen_choose 3・tpr_reflex 1・expression_choose 1） | 9 |
+| ボス | boss-1-60 | 1 | PASS | ごうかく！ せいかいりつ 100%（ごうかくライン 75%） | 30 問（listen_choose 7・meaning_choose 10・expression_choose 13）・🔓 Lesson 61 がひらいた！ | 17 |
+| アリーナ | arena-1-120 | 1 | PASS | ごうかく！ せいかいりつ 100%（ごうかくライン 60%） | 12 問（speak 3・meaning_choose 4・tpr_reflex 1・phonics_sound 2・listen_choose 2） | 11 |
+| ふくしゅう | check-222 | 2 | PASS | ごうかく！ せいかいりつ 100%（ごうかくライン 80%） | 6 問（listen_choose 1・tpr_reflex 1・meaning_choose 1・phonics_sound 2・expression_choose 1） | 10 |
+| まとめ | mini-331-335 | 2 | PASS | ごうかく！ せいかいりつ 100%（ごうかくライン 80%） | 15 問（expression_choose 5・meaning_choose 3・phonics_sound 4・listen_choose 3）・🔓 Lesson 336 がひらいた！ | 13 |
+| ボス | boss-1-390 | 2 | PASS | ごうかく！ せいかいりつ 100%（ごうかくライン 75%） | 30 問（meaning_choose 7・expression_choose 20・listen_choose 3）・🔓 Lesson 391 がひらいた！ | 19 |
+| アリーナ | arena-1-450 | 3 | PASS | ごうかく！ せいかいりつ 100%（ごうかくライン 60%） | 12 問（speak 2・phonics_sound 6・tpr_reflex 2・expression_choose 1・meaning_choose 1） | 11 |
+| ふくしゅう | check-478 | 3 | PASS | ごうかく！ せいかいりつ 100%（ごうかくライン 80%） | 6 問（phonics_sound 1・expression_choose 1・listen_choose 1・tpr_reflex 2・meaning_choose 1） | 8 |
+| まとめ | mini-646-650 | 4 | PASS | ごうかく！ せいかいりつ 100%（ごうかくライン 80%） | 15 問（tpr_reflex 3・listen_choose 3・expression_choose 5・meaning_choose 3・phonics_sound 1）・🔓 Lesson 651 がひらいた！ | 11 |
+| ボス | boss-1-690 | 4 | PASS | ごうかく！ せいかいりつ 100%（ごうかくライン 75%） | 30 問（expression_choose 16・listen_choose 4・meaning_choose 10）・🔓 Lesson 691 がひらいた！ | 19 |
+| アリーナ | arena-1-780 | 4 | PASS | ごうかく！ せいかいりつ 100%（ごうかくライン 60%） | 12 問（tpr_reflex 2・speak 2・meaning_choose 3・phonics_sound 4・expression_choose 1） | 10 |
+| ふくしゅう | check-835 | 5 | PASS | ごうかく！ せいかいりつ 100%（ごうかくライン 80%） | 6 問（meaning_choose 3・tpr_reflex 1・spell 1・phonics_sound 1） | 10 |
+| ボス | boss-1-1020 | 6 | PASS | ごうかく！ せいかいりつ 100%（ごうかくライン 75%） | 30 問（meaning_choose 5・spell 15・expression_choose 7・listen_choose 3）・🔓 Lesson 1021 がひらいた！ | 21 |
+| アリーナ | arena-1-1170 | 6 | PASS | ごうかく！ せいかいりつ 100%（ごうかくライン 60%） | 12 問（phonics_sound 3・speak 4・meaning_choose 2・tpr_reflex 2・spell 1） | 12 |
