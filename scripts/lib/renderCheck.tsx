@@ -45,7 +45,7 @@ import { tidyNestedParens } from "../../src/lib/curriculum/tidyJa";
 import { EmmaSays, FindPictures, MysteryCards, QuizShowRun } from "../../src/components/lesson/LessonGames";
 import { emmaSaysRounds, QUIZ_SHOW_TITLE } from "../../src/lib/curriculum/variety";
 import { Flashcards, ListenPicks, PassageReading, Phonics, Pronunciation, QuizRun, SchoolExpressions, SpeedListening, TeacherVideo, TprDrill } from "../../src/components/lesson/LessonSteps";
-import { NAME_JA, ConversationStep, type Bubble, type ConversationInitial, type ConversationVariant } from "../../src/components/lesson/ConversationStep";
+import { NAME_JA, ConversationStep, sceneFits, type Bubble, type ConversationInitial, type ConversationVariant } from "../../src/components/lesson/ConversationStep";
 import { TeacherVideoPlayer, VirtualClassroom } from "../../src/components/teacher/VirtualClassroom";
 import { SpeakCheck } from "../../src/components/speech/SpeakCheck";
 import { RecapPlayer } from "../../src/components/recap/RecapPlayer";
@@ -68,6 +68,8 @@ export interface RenderCase {
   el: ReactElement;
   /** 画面に 出る はずの 文字（空白は くらべない） */
   expect?: readonly (string | undefined | null | false)[];
+  /** 画面に 出ては いけない 文字 */
+  absent?: readonly string[];
 }
 
 const ENTITIES: Record<string, string> = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " " };
@@ -139,6 +141,7 @@ export function renderCase(c: RenderCase): string[] {
       if (!want || !squash(want)) continue;
       if (!flat.includes(squash(want))) out.push(`${c.where}: 「${want.slice(0, 80)}」が 画面に ない`);
     }
+    for (const no of c.absent ?? []) if (flat.includes(squash(no))) out.push(`${c.where}: 出ては いけない「${no.slice(0, 80)}」が 画面に ある`);
   }
   return out;
 }
@@ -180,8 +183,10 @@ function conversationStates(conv: LessonConversation, character: ConversationCha
 function conversationCases(where: string, conv: LessonConversation, character: ConversationCharacter, maxTurns: number, items: LearningItemDef[], lessonNo: number, variant?: ConversationVariant): RenderCase[] {
   const base = { lessonNo, conversation: conv, character, maxTurns, items, onDone: noop, variant };
   const name = NAME_JA[character];
+  // 改善ループ 37: 「ばめん」に あいてと ちがう 子の 名まえが ある ときは 出さない（出て いたら 問題）
+  const fits = sceneFits(conv.sceneJa, character);
   const cases: RenderCase[] = [
-    { where: `${where} はじめる まえ`, el: <ConversationStep {...base} />, expect: [name, conv.sceneJa, conv.aiTask.goalJa, variant?.skipLabel ?? "きょうは とばす"] },
+    { where: `${where} はじめる まえ`, el: <ConversationStep {...base} />, expect: [name, fits && `ばめん：${conv.sceneJa}`, conv.aiTask.goalJa, variant?.skipLabel ?? "きょうは とばす"], absent: fits ? [] : ["ばめん："] },
     { where: `${where} はじめる まえ（マイク あり）`, el: <ConversationStep {...base} initial={{ micOk: true }} />, expect: ["🎤 で えいごを はなしてね"] },
   ];
   const states = conversationStates(conv, character, maxTurns);
