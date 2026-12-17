@@ -35,7 +35,7 @@ export const NAME_JA: Record<ConversationCharacter, string> = { haru: "ハル", 
  * 改善ループ 38: 「パンやさんは エマせんせい」「ピポを あんない」「エマ先生と ビデオ通話」も おなじ（はなすのは ハルたち）。
  * エマ先生の 話を する だけ（「エマせんせいの かぎを さがそう」など）は そのまま 出す
  */
-const OTHER_SPEAKER = /ピポ|エマ(?:せんせい|先生)(?:と|が(?! ?いいました)|の (?:めいっこ|ごっこ|たんじょうび)|）)/;
+const OTHER_SPEAKER = /ピポ|エマ(?:せんせい|\u5148\u751f)(?:と|が(?! ?いいました)|の (?:めいっこ|ごっこ|たんじょうび)|）)/;
 export const sceneFits = (sceneJa: string, character: ConversationCharacter) =>
   !OTHER_SPEAKER.test(sceneJa) && !Object.values(NAME_JA).some((n) => n !== NAME_JA[character] && sceneJa.includes(n));
 
