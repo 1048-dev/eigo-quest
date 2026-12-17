@@ -48,7 +48,7 @@ describe("アリーナの モード", () => {
     }
   });
 
-  it("ミックス・はつおん・まとめ・ボスの 問題は かわらない（えらぶ もとは 範囲の ぜんぶ）", () => {
+  it("ミックス・はつおんは いままで どおり 4つの 種類 ぜんぶから えらぶ", () => {
     const a = getAssessment("arena-1-30")!;
     const kinds = (arenaMode: "MIXED" | "SPEAKING") => new Set([1, 2, 3].flatMap((seed) => buildTestQuestions(a, { seed, memories: new Map(), now: NOW, arenaMode })).map((q) => getItem(q.itemId)?.kind));
     expect(kinds("MIXED").size).toBe(4);
