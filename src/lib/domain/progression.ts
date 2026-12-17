@@ -118,11 +118,13 @@ export function canStartLesson(map: StageNode[], lessonNo: number): { ok: boolea
   return { ok: false, reasonJa: "まえの レッスンや テストを クリアすると ひらくよ！" };
 }
 
-export function canTakeGateTest(map: StageNode[], assessmentId: string): { ok: boolean; reasonJa?: string } {
+/** dayDone: おうちの方の「1日の 回数」を つかいきった（改善ループ 53: すすめる レッスンが ない ときは「すすめるよ」と いわない。マップの 🌙 と おなじ） */
+export function canTakeGateTest(map: StageNode[], assessmentId: string, dayDone = false): { ok: boolean; reasonJa?: string } {
   const node = map.find((x) => x.assessmentId === assessmentId);
   if (!node) return { ok: false, reasonJa: "テストが みつからないよ" };
   if (node.status === "WAIT_TOMORROW") {
-    return { ok: false, reasonJa: "この ふくしゅうクエストは あしたに なったら ひらくよ。きょうは つぎの レッスンに すすめるよ！" };
+    const nextLesson = !dayDone && map.some((x) => x.type === "LESSON" && x.status === "AVAILABLE");
+    return { ok: false, reasonJa: `この ふくしゅうクエストは あしたに なったら ひらくよ。${nextLesson ? "きょうは つぎの レッスンに すすめるよ！" : ""}` };
   }
   if (node.status === "LOCKED") {
     return { ok: false, reasonJa: node.type === "CHECK" ? "レッスンを クリアすると ふくしゅうクエストが ひらくよ！" : "まだ ロック されているよ" };

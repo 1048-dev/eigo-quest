@@ -262,7 +262,8 @@ function SchoolWriting({ items, testPoints, onDone, initial, mode, writeItems }:
   const away = useRef(false);
   const check = async () => {
     // 改善ループ 51: もう ⭕ の こたえで Enter を なんども おすと、そのたびに「正解」の きろくが ふえて いた
-    if (checking || !text.trim() || res?.verdict === "PASS") return;
+    // 改善ループ 53: ❌・🟡 の ときも おなじ（書きなおすまで もういちど さいてん しない。まえは Enter を おすたびに「まちがい」の きろくが ふえて いた）
+    if (checking || !text.trim() || res) return;
     // 改善ループ 51: キーボードが 日本語の まま → かえかたを しらせる だけ（テストと おなじ。まえは 書く ちからの「まちがい」として きろくして いた）
     if (hasJapanese(text)) { setKanaHint(true); return; }
     setChecking(true);
@@ -299,8 +300,9 @@ function SchoolWriting({ items, testPoints, onDone, initial, mode, writeItems }:
           {kanaHint && <p className="mt-2 text-sm font-bold text-[var(--ng)]" role="alert">⌨️ {KEYBOARD_HINT_JA}</p>}
           {res && <p className={`mt-2 font-bold ${res.verdict === "PASS" ? "text-[var(--ok)]" : res.verdict === "RETRY" ? "text-[var(--coin)]" : "text-[var(--ng)]"}`}>{res.verdict === "PASS" ? "⭕ ごうかく" : res.verdict === "RETRY" ? "🟡 さいちょうせん" : "❌ ざんねん"}：{res.feedbackJa.replace(/^ざんねん！/, "")}</p>}
           <div className="mt-3 flex gap-2">
-            <button type="submit" className="btn btn-coin flex-1" disabled={checking || !text.trim() || res?.verdict === "PASS"}>{checking ? "さいてんちゅう…" : "さいてん"}</button>
-            {res && <button type="button" className="btn flex-1 bg-[var(--surface)]" disabled={checking} onClick={() => { setK(k + 1); setText(""); setRes(null); }}>つぎ</button>}
+            <button type="submit" className="btn btn-coin flex-1" disabled={checking || !text.trim() || !!res}>{checking ? "さいてんちゅう…" : "さいてん"}</button>
+            {/* 改善ループ 53: キーボードを かえられない 子も つぎの ことば・文へ すすめる（ループ 51 で、しらせ だけで「つぎ」が 出なく なって いた） */}
+            {(res || kanaHint) && <button type="button" className="btn flex-1 bg-[var(--surface)]" disabled={checking} onClick={() => { setK(k + 1); setText(""); setRes(null); setKanaHint(false); }}>つぎ</button>}
           </div>
           </form>
         </div>

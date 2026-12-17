@@ -205,7 +205,10 @@ export async function startTest(userId: string, assessmentId: string, opts: { ar
   } else {
     const { nodes } = await getStageMap(userId, now);
     const guard = canTakeGateTest(nodes, a.id);
-    if (!guard.ok) return { ok: false as const, reasonJa: guard.reasonJa };
+    if (!guard.ok) {
+      const day = await checkDailyLessonLimit(userId, 0, now).catch(() => ({ ok: true as const }));
+      return { ok: false as const, reasonJa: day.ok ? guard.reasonJa : canTakeGateTest(nodes, a.id, true).reasonJa };
+    }
   }
 
   const seed = hashSeed(`${userId}:${a.id}:${now.getTime()}`);

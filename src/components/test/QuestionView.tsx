@@ -181,6 +181,8 @@ export function QuestionView({ q, onAnswer, disabled, e2eAnswer, reveal }: { q: 
             className="rounded-xl border-y-4 border-double border-[var(--ink-2)]/40 bg-[var(--bg)] px-4 py-3 text-center text-3xl tracking-wider" aria-label="えいごで かいてね" />
           {kanaHint && <p className="text-center text-sm font-bold text-[var(--ng)]" role="alert">⌨️ {KEYBOARD_HINT_JA}</p>}
           <button className="btn btn-primary" disabled={disabled || !text.trim()}>こたえる</button>
+          {/* 改善ループ 53: キーボードを かえられない 子が、この もんだいで とまらない（まえは しらせが 出る だけで、テストを おわれなかった） */}
+          {kanaHint && !disabled && <button type="button" className="min-h-10 text-sm font-bold text-[var(--ink-2)] underline" onClick={() => onAnswer({ value: "", responseMs: elapsed() })} data-testid="spell-skip">かえられない ときは こたえないで つぎへ ▶</button>}
         </form>
       )}
 
