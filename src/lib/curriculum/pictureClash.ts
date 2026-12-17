@@ -263,6 +263,8 @@ rainwater=💧 🚿
 emergency kit=🔦 🔋
 gym,exercise,workout,training=💪 🏋 🤸
 costume=🧙 👻 🧚 👸 🤴
+yummy,delicious,tasty=🥐 🥔 🫓 🥨 🥯 🧀 🧇 🥟 🍤 🍢 🍘 🍠 🍵 ☕ 🧃 🥤
+homework=${BOOKS}
 `;
 
 let table: Map<string, ReadonlySet<string>> | null = null;
