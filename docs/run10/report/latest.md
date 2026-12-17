@@ -1,33 +1,25 @@
 # check:all レポート（さいごの 実行）
 
-- 日時: 2026-12-17T06:57:19.005Z
-- コミット: 
-- コマンド: `npm run check:all`
-- けっか: **FAIL**（2 PASS / 5 FAIL / 7 SKIP）・ぜんぶで 3m04s
+- 日時: 2026-12-17T08:51:26.708Z
+- コミット: f60cc84 改善ループ 38: フレーズブックを つくりなおす・「ばめん」の きまりの 漢字を 文字の 番号に・本番の 確認・BACKLOG（コミット前の 変更あり）
+- コマンド: `npm run check:all -- --only tsc,vitest,build,render,xbrowser,bundle`
+- けっか: **PASS**（6 PASS / 0 FAIL / 0 SKIP）・ぜんぶで 34m26s
 
 | # | name | result | count | time | note |
 |---|---|---|---|---|---|
-| 1 | english:lint（ぜんぶ） | ✅ PASS | 198381 strings / 1743 units・error 0 warn 523 info 713 | 33s |  |
-| 2 | tsc | ✅ PASS | 0 errors | 2m28s |  |
-| 3 | vitest | ❌ FAIL | - | 107ms | 終了コード 3221225794 |
-| 4 | next build | ❌ FAIL | - | 62ms | 終了コード 3221225794 |
-| 5 | データの 確認（Phase 2） | ❌ FAIL | 0 OK / 0 NG | 62ms | 終了コード 3221225794 |
-| 6 | 絵文字（Unicode 14+・おなじ 絵・文字・絵にできない ことば） | ❌ FAIL | 0 OK / 0 NG | 54ms | 終了コード 3221225794 |
-| 7 | 画面の 描画（Phase 3） | ❌ FAIL | 0 OK / 0 NG | 62ms | 終了コード 3221225794 |
-| 8 | DB 停止の スモーク | ⏭ SKIP | - | 0ms | next build が 失敗 / 未実行 |
-| 9 | E2E（本物の DB・Phase 4） | ⏭ SKIP | - | 0ms | next build が 失敗 / 未実行 |
-| 10 | アクセシビリティ（axe） | ⏭ SKIP | - | 0ms | next build が 失敗 / 未実行 |
-| 11 | 小1〜2 の 画面に 漢字が ない（run20 D） | ⏭ SKIP | - | 0ms | next build が 失敗 / 未実行 |
-| 12 | ちがう ブラウザ（WebKit・Firefox） | ⏭ SKIP | - | 0ms | next build が 失敗 / 未実行 |
-| 13 | 内部リンク | ⏭ SKIP | - | 0ms | next build が 失敗 / 未実行 |
-| 14 | JS の 大きさ（/map・/lesson ≤ 230 kB） | ⏭ SKIP | - | 0ms | next build が 失敗 / 未実行 |
+| 1 | tsc | ✅ PASS | 0 errors | 2m24s |  |
+| 2 | vitest | ✅ PASS | 3512 passed / 3512 tests（160 files） | 4m42s |  |
+| 3 | next build | ✅ PASS | 102 routes | 10m19s |  |
+| 4 | 画面の 描画（Phase 3） | ✅ PASS | レッスン 1,200・テスト 3,035・おはなし 100・力だめし 5・描画 381,171・問題 0 | 4m01s |  |
+| 5 | ちがう ブラウザ（WebKit・Firefox） | ✅ PASS | 14 scenarios・fail 0（webkit,firefox） | 12m52s |  |
+| 6 | JS の 大きさ（/map・/lesson ≤ 230 kB） | ✅ PASS | /map 202/230 kB・/lesson/[lessonNo] 229/230 kB | 5s |  |
 
 ## JS の 大きさ（First Load JS）
 
 | ページ | First Load JS | 予算 |
 |---|---|---|
-| /map | ? kB | 230 kB ❌ |
-| /lesson/[lessonNo] | ? kB | 230 kB ❌ |
+| /map | 202 kB | 230 kB ✅ |
+| /lesson/[lessonNo] | 229 kB | 230 kB ✅ |
 
 ## くわしい レポート
 
