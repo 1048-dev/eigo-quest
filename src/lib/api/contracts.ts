@@ -305,6 +305,8 @@ export const LessonCompleteResponseSchema = z.object({
   trial: z.boolean().optional().catch(undefined),
   /** 改善ループ 4: おうちの方が きめた 1日の 回数に とどいた（つぎの レッスンは あした） */
   dayDone: z.boolean().optional().catch(undefined),
+  /** 改善ループ 54: まえに クリアした レッスンの おさらい（レッスンの コインは ない） */
+  again: z.boolean().optional().catch(undefined),
 });
 export type LessonCompleteResponse = z.output<typeof LessonCompleteResponseSchema>;
 

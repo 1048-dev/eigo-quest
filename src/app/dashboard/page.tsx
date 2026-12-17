@@ -15,7 +15,7 @@ import { DashboardResponseSchema, DEFAULT_USER, type DashboardResponse } from "@
 import { SKILL_LABELS_JA, SKILL_LABELS_KANA } from "@/lib/domain/mastery";
 import { useK, useKanaMode } from "@/lib/kana/KanaMode";
 import { SKILLS, type Skill } from "@/lib/domain/types";
-import { companionLine, OFFLINE_LINE } from "@/lib/game/companion";
+import { arenaSurelyOpen, companionLine, OFFLINE_LINE } from "@/lib/game/companion";
 import type { CharacterId } from "@/lib/game/characters";
 
 const SHORT: Record<Skill, string> = { SCHOOL_TEST: "学校テスト", PHONICS: "フォニックス", LISTENING: "リスニング", SPEAKING: "発音", VOCABULARY: "語彙", WRITING: "筆記" };
@@ -120,7 +120,9 @@ export default function DashboardPage() {
               </li>
             ))}
           </ul>
-          <p className="mt-2 text-xs text-[var(--ink-2)]">{k("復習アリーナでは、これらが優先的に出てくるよ。たおしてコインをゲット！", "ふくしゅうアリーナでは、これらが さきに でてくるよ。たおして コインを ゲット！")}</p>
+          <p className="mt-2 text-xs text-[var(--ink-2)]">{arenaSurelyOpen(d.lessonsCompleted)
+            ? k("復習アリーナでは、これらが優先的に出てくるよ。たおしてコインをゲット！", "ふくしゅうアリーナでは、これらが さきに でてくるよ。たおして コインを ゲット！")
+            : k("まえのレッスンをもういちどやると、思い出せるよ。", "まえの レッスンを もういちど やると、おもいだせるよ。")}</p>
         </section>
       )}
     </div>

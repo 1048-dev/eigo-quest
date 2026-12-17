@@ -159,7 +159,10 @@ export async function completeLesson(userId: string, lessonNo: number, input: { 
   return prisma.$transaction(async (tx) => {
     const prev = await tx.lessonProgress.findUnique({ where: { userId_lessonNo: { userId, lessonNo } } });
     const alreadyCompleted = prev?.status === "COMPLETED";
-    const nextTest = (gateTestAfterLesson(lessonNo) ?? reviewQuestFor(lessonNo))?.id;
+    // 改善ループ 54: おさらい（クリアずみの レッスンを もういちど）で、もう ごうかくした まとめ・ボスへ また さそわない
+    const gate = gateTestAfterLesson(lessonNo);
+    const gateDone = !!gate && alreadyCompleted && (await tx.testAttempt.count({ where: { userId, assessmentId: gate.id, passed: true, source: "NORMAL" } })) > 0;
+    const nextTest = (gate && !gateDone ? gate : reviewQuestFor(lessonNo))?.id;
     if (alreadyCompleted && prev?.completedAt && now.getTime() - prev.completedAt.getTime() < (input.retry ? RETRY_WINDOW_MS : DOUBLE_SEND_MS)) {
       const rows = await tx.coinLedger.findMany({ where: { userId, refType: { in: ["lesson", "conversation"] }, refId: `${lessonNo}` }, orderBy: { amount: "desc" }, select: { amount: true, reason: true } });
       return { ok: true as const, reward: rewardFromLessonLedger(rows), streakReward: await sentStreakReward(tx, userId, prev.completedOn ?? today, prev.completedAt), nextTest };
@@ -182,7 +185,7 @@ export async function completeLesson(userId: string, lessonNo: number, input: { 
     const streakReward = await touchStreak(tx, userId, today);
     await grantReward(tx, userId, streakReward, "streak", today);
     // nextTest: 次に進むためのゲート（まとめ/ボス）があればそれ、無ければ復習クエスト（あした）
-    return { ok: true as const, reward: mergeRewards(reward, convReward), streakReward, nextTest };
+    return { ok: true as const, reward: mergeRewards(reward, convReward), streakReward, nextTest, again: alreadyCompleted };
   });
 }
 
@@ -271,6 +274,9 @@ export async function submitTest(
   const assessmentRowId = a.kind === "TREASURE" ? "treasure" : a.id;
 
   return prisma.$transaction(async (tx) => {
+    // 改善ループ 54: ごうかくずみの まとめ・ボスを もういちど → もう クリアした レッスンを「ひらいた！」と いわない・そこへ すすめない
+    const opens = async (ok: boolean) =>
+      ok && a.unlocksLesson != null && (await tx.lessonProgress.count({ where: { userId, lessonNo: a.unlocksLesson, status: "COMPLETED" } })) === 0 ? a.unlocksLesson : null;
     // 改善ループ 4: 返事が とどかず もういちど おくられた → まえの けっかを そのまま（まえは 2回め あつかいで ごほうびが +0・アリーナは コインが 2回）
     const sent = input.retry ? await findSameAttempt(tx, userId, assessmentRowId, logs, now) : null;
     if (sent) {
@@ -278,7 +284,7 @@ export async function submitTest(
         kind: a.kind, passed: sent.passed, score: sent.score, isFirstAttempt: sent.isFirstAttempt, alreadyPassed: false,
         arenaPlaysToday: sent.coinsAwarded >= COIN_RULES.arenaPlay ? 0 : COIN_RULES.arenaFullRewardPlaysPerDay, viaTreasureAlert: a.kind === "TREASURE",
       });
-      return { ok: true as const, score: sent.score, passed: sent.passed, passRate: a.passRate, feedback, reward, streakReward: await sentStreakReward(tx, userId, sent.takenOn, sent.createdAt), unlocksLesson: sent.passed ? a.unlocksLesson : null };
+      return { ok: true as const, score: sent.score, passed: sent.passed, passRate: a.passRate, feedback, reward, streakReward: await sentStreakReward(tx, userId, sent.takenOn, sent.createdAt), unlocksLesson: await opens(sent.passed) };
     }
     const prevAttempts = a.kind === "TREASURE" ? [] : await tx.testAttempt.findMany({ where: { userId, assessmentId: a.id } });
     const arenaPlaysToday = a.kind === "ARENA" ? await tx.testAttempt.count({ where: { userId, source: "ARENA", takenOn: today } }) : 0;
@@ -306,7 +312,7 @@ export async function submitTest(
     const studied = source === "NORMAL" || (source === "ARENA" ? score >= CURRICULUM_RULES.arenaCoinMinScore : passed);
     const streakReward = studied ? await touchStreak(tx, userId, today) : NO_REWARD;
     await grantReward(tx, userId, streakReward, "streak", today);
-    return { ok: true as const, score, passed, passRate: a.passRate, feedback, reward, streakReward, unlocksLesson: passed ? a.unlocksLesson : null };
+    return { ok: true as const, score, passed, passRate: a.passRate, feedback, reward, streakReward, unlocksLesson: await opens(passed) };
   });
 }
 

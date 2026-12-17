@@ -19,6 +19,7 @@ import { localDate } from "@/lib/domain/dates";
 import { SKILL_LABELS_JA, type MasteryResult } from "@/lib/domain/mastery";
 import { SKILLS, type Skill } from "@/lib/domain/types";
 import { learnedBetween, type LearnedWords } from "./learnedWords";
+import { countPassedTests } from "./weeklyDigest";
 import { WORLD_COUNT, worldName } from "@/lib/game/worlds";
 
 // ---------------------------------------------------------------------------
@@ -157,7 +158,6 @@ export function buildMonthlyReport(input: ReportInput): MonthlyReport {
   const lessonDays = [...completedLessons.values()].filter((d) => inMonth(d, month));
   const monthAttempts = attempts.filter((a) => inMonth(a.takenOn, month));
   const studyDays = new Set([...lessonDays, ...monthAttempts.map((a) => a.takenOn)]);
-  const passedIds = new Set(monthAttempts.filter((a) => a.passed).map((a) => a.assessmentId));
 
   const lessonsDone = completedLessons.size;
   const masteryList = SKILLS.map((skill) => ({ skill, labelJa: SKILL_LABELS_JA[skill], score: mastery.scores[skill] ?? 0 }));
@@ -199,7 +199,7 @@ export function buildMonthlyReport(input: ReportInput): MonthlyReport {
     monthLabelJa: monthLabelJa(month),
     lessonsThisMonth: lessonDays.length,
     studyDaysThisMonth: studyDays.size,
-    testsPassedThisMonth: passedIds.size,
+    testsPassedThisMonth: countPassedTests(monthAttempts),
     streakDays: currentStreak(child, localDate(now)),
     longestStreak: child.longestStreak,
     overall: mastery.overall,
@@ -237,6 +237,8 @@ export function commentFor(s: Pick<ReportSummary, "lessonsThisMonth" | "studyDay
   if (s.lessonsThisMonth === 0) {
     return s.lessonsDone === 0
       ? "まだレッスンを始めていません。1日1レッスン（25〜30分ほど）から、いっしょに始めてみましょう。"
+      // 改善ループ 54: テストや復習だけの月（ボスに なんども 挑戦・アリーナ）も「レッスンがありませんでした。再開してみましょう」だった（週の ほうは ループ 50 で なおした）
+      : s.studyDaysThisMonth > 0 ? `この月は、テストや復習に${s.studyDaysThisMonth}日取り組みました。習ったことを思い出す、大切な学習です。`
       : "この月はレッスンがありませんでした。前に習ったことを忘れないうちに、1日1レッスンから再開してみましょう。";
   }
   const praise = s.studyDaysThisMonth >= 20 ? "ほぼ毎日の学習、すばらしいです！"

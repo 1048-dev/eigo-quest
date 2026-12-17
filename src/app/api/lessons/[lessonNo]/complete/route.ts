@@ -43,7 +43,7 @@ export const POST = withOffline<{ params: Promise<{ lessonNo: string }> }>("less
   // trial: ログインした子どもでは ない（この端末の おためし学習者）。きろくは DB の おためし学習者に入る
   const trial = learner.kind !== "child";
   const body: LessonCompleteResponse = r.ok
-    ? { ok: true, reasonJa: "", reward: publicReward(mergeRewards(r.reward, r.streakReward)), nextTest: r.nextTest, trial, dayDone }
+    ? { ok: true, reasonJa: "", reward: publicReward(mergeRewards(r.reward, r.streakReward)), nextTest: r.nextTest, trial, dayDone, again: "again" in r ? r.again : undefined }
     : { ok: false, reasonJa: r.reasonJa ?? "", reward: { total: 0, rareGachaTickets: 0, coins: [] }, nextTest: undefined, code: "code" in r ? r.code : undefined };
   return jsonOk(body, r.ok ? 200 : 403);
 }, async (req, { params }) => {

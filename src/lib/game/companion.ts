@@ -2,6 +2,7 @@
  * 相棒ビリモのセリフ選び（純粋関数）。
  * 冒険の状況（今日のクエスト・連続日数・お宝アラート・苦手な力）から、子どもが次にやることが分かる一言を返す。
  */
+import { CURRICULUM_RULES } from "@/lib/domain/config";
 import type { Skill } from "@/lib/domain/types";
 
 /** Lesson 1 の タイトル（ここで カリキュラム ぜんぶを よまない ように 文字で。テストで 一致を たしかめる） */
@@ -42,6 +43,11 @@ const SKILL_TIPS: Record<Skill, readonly [string, string]> = {
   WRITING: ["書く力をみがこうビリ！4本線の3本目に文字をのせるのがコツビリ。", "えいごの もじに なれようビリ！アルファベットを よく みて おぼえるのが コツビリ。"],
 };
 
+/** さいしょの ボスを たおした（＝アリーナが ひらいて いる）と いえる クリアの 数 */
+export const arenaSurelyOpen = (lessonsCleared: number) => lessonsCleared > CURRICULUM_RULES.bossEvery;
+/** 改善ループ 54: アリーナが まだ ひらいて いない 子（はじめの 1か月）に「アリーナで」と いわない */
+const VOCABULARY_TIP_EARLY = ["ことばをもっと集めようビリ！まえのレッスンをもういちどやると、わすれかけの単語を思い出せるビリ。", "ことばを もっと あつめようビリ！まえの レッスンを もういちど やると、わすれかけの たんごを おもいだせるビリ。"] as const;
+
 export function companionLine(i: CompanionInput): CompanionLine {
   const name = i.playerName;
   const k = (kanji: string, kana: string) => (i.kana ? kana : kanji);
@@ -65,7 +71,7 @@ export function companionLine(i: CompanionInput): CompanionLine {
     return { mood: "cheer", text: k(`Lesson ${c.lessonNo} の復習クエストビリ！おぼえてるかな？一発クリアで30コイン、いちばんお得ビリ！`, `Lesson ${c.lessonNo} の ふくしゅうクエストビリ！おぼえてるかな？1かいで クリアすると 30コイン、いちばん おとくビリ！`) };
   }
   if (i.weakestSkill) {
-    const tip = SKILL_TIPS[i.weakestSkill];
+    const tip = i.weakestSkill === "VOCABULARY" && !arenaSurelyOpen(i.lessonsCleared) ? VOCABULARY_TIP_EARLY : SKILL_TIPS[i.weakestSkill];
     return { mood: "worried", text: k(tip[0], tip[1]) };
   }
   if (i.streakDays >= 7) {

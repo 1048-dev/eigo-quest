@@ -31,7 +31,7 @@ export const POST = withOffline("gacha", async (req) => {
       const u = await tx.user.findUnique({ where: { id: userId } });
       if (!u) return fail("もう いっかい おしてね。");
       const paid = await tx.user.updateMany({ where: { id: userId, coins: { gte: GACHA_RULES.normalCost } }, data: { coins: { decrement: GACHA_RULES.normalCost } } });
-      if (paid.count === 0) return fail("コインが たりないよ。アリーナで かせごう！");
+      if (paid.count === 0) return fail("コインが たりないよ。レッスンや ふくしゅうクエストで あつめよう！");
       await tx.coinLedger.create({ data: { userId, amount: -GACHA_RULES.normalCost, reason: "GACHA_SPEND", refType: "gacha", idempotencyKey: `gacha:${userId}:${Date.now()}:${Math.random().toString(36).slice(2, 8)}` } });
     }
     const m = rollMonster(MONSTERS, kind, Math.random);

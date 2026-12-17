@@ -79,6 +79,14 @@ export function stuckTest(completed: ReadonlyMap<number, string>, attempts: read
   return out;
 }
 
+/**
+ * 合格した テストの 数。おなじ テストは なんど 合格しても 1つ。
+ * 改善ループ 54: おたからクエストは ぜんぶ おなじ id（"treasure"）で DB に 入るので、まえは 週に 5つ クリアしても 1つと 数えた → 日ごとに 1つ（おたからは 1日 1つ）
+ */
+export function countPassedTests(attempts: readonly { passed: boolean; assessmentId: string; takenOn: string }[]): number {
+  return new Set(attempts.filter((a) => a.passed).map((a) => (a.assessmentId === "treasure" ? `treasure:${a.takenOn}` : a.assessmentId))).size;
+}
+
 /** "YYYY-MM-DD" を n 日 ずらす（UTC で 計算 = タイムゾーンに よらない） */
 export function shiftDay(day: string, n: number): string {
   const [y, m, d] = day.split("-").map(Number) as [number, number, number];
@@ -177,12 +185,8 @@ export function buildWeeklyDigest(input: {
     if (inWeek(day)) { thisWeek.push([no, day]); lessonCount.set(day, (lessonCount.get(day) ?? 0) + 1); }
     else if (inPrev(day)) lessonsLastWeek++;
   }
-  const passed = new Set<string>();
-  for (const a of attempts) {
-    if (!inWeek(a.takenOn)) continue;
-    testCount.set(a.takenOn, (testCount.get(a.takenOn) ?? 0) + 1);
-    if (a.passed) passed.add(a.assessmentId);
-  }
+  const weekAttempts = attempts.filter((a) => inWeek(a.takenOn));
+  for (const a of weekAttempts) testCount.set(a.takenOn, (testCount.get(a.takenOn) ?? 0) + 1);
 
   const days = Array.from({ length: WEEK_DAYS }, (_, i) => {
     const date = shiftDay(start, i);
@@ -204,7 +208,7 @@ export function buildWeeklyDigest(input: {
   return {
     days,
     ...base,
-    testsPassedThisWeek: passed.size,
+    testsPassedThisWeek: countPassedTests(weekAttempts),
     learned,
     learnedMore: Math.max(0, thisWeek.length - learned.length),
     upcoming: upcomingTopics(completedLessons),

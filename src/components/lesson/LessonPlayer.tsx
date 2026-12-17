@@ -214,7 +214,10 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
           </>) : <StandingFigure id="birimo" mood="worried" height={100} />}
         </div>
         <h2 className="font-title mt-2 text-2xl text-[var(--gold-dark)]">{result.ok ? `Lesson ${lesson.lessonNo} クリア！` : result.reasonJa}</h2>
-        {result.ok && <p className="mt-2 text-xl font-black text-[var(--coin)]">🪙 +{result.reward?.total ?? 0}</p>}
+        {/* 改善ループ 54: おさらいは コインが ない → 「🪙 +0」だけだと、がんばったのに もらえなかった ように 見えた */}
+        {result.ok && (result.again && !result.reward?.total
+          ? <p className="mt-2 font-bold text-[var(--ink-2)]" data-testid="lesson-again">✨ おさらい できたね！ もういちど やると、ことばを わすれにくく なるよ。（コインは はじめて クリアした ときだけ）</p>
+          : <p className="mt-2 text-xl font-black text-[var(--coin)]">🪙 +{result.reward?.total ?? 0}</p>)}
         {result.ok && (result.reward?.coins ?? []).length > 1 && (
           <ul className="mt-1 text-sm font-bold text-[var(--ink-2)]">{result.reward.coins.map((c, i) => <li key={i}>{k(c.labelJa, c.labelKana || c.labelJa)} +{c.amount}</li>)}</ul>
         )}
@@ -226,7 +229,7 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
           ? <Link href={`/test/${encodeURIComponent(gate)}`} className="btn btn-coin mt-4 w-full">{gate.startsWith("boss-") ? (isLast ? "さいごの ボスに いどむ！" : "ボスに いどむ！") : "まとめテストへ"}</Link>
           : !isLast && !result.dayDone && <Link href={`/lesson/${lesson.lessonNo + 1}`} className="btn btn-coin mt-4 w-full">つぎのレッスンへ</Link>)}
         {/* 改善ループ 12: 小さい スマホ（高さ 560px）で「まとめテストへ」「つぎのレッスンへ」が 下の メニューの うらに かくれて いた → あしたの ヒントと シールは ボタンの あと */}
-        {result.ok && !isLast && !result.dayDone && <p className="mt-3 text-sm text-[var(--ink-2)]">あしたは「ふくしゅうクエスト」から はじめよう。いちばん コインが もらえるよ 🪙</p>}
+        {result.ok && !result.again && !isLast && !result.dayDone && <p className="mt-3 text-sm text-[var(--ink-2)]">あしたは「ふくしゅうクエスト」から はじめよう。いちばん コインが もらえるよ 🪙</p>}
         {sticker && (
           <div className="ring-pop mx-auto mt-3 flex max-w-xs items-center gap-3 rounded-2xl border-2 border-dashed border-[var(--gold-dark)] bg-[var(--bg)] p-3 text-left" data-testid="lesson-sticker">
             <span className="grid h-16 w-16 shrink-0 place-items-center rounded-full bg-white text-4xl shadow" aria-hidden>{sticker.emoji}</span>
