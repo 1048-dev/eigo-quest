@@ -261,6 +261,7 @@ storm=🌨
 portrait=👨‍👩‍👧
 rainwater=💧 🚿
 emergency kit=🔦 🔋
+gym,exercise,workout,training=💪 🏋 🤸
 costume=🧙 👻 🧚 👸 🤴
 `;
 
