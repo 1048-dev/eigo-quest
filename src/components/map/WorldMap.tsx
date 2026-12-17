@@ -196,6 +196,18 @@ const GEM: Record<StageNode["status"], string> = {
   LOCKED: "url(#gem-obsidian)",
 };
 
+/** ふくしゅうクエストの しるし（✓ = クリアした・？ = まだ） */
+export const checkMark = (status: StageNode["status"]): string => (status === "CLEARED" ? "✓" : "?");
+
+/**
+ * 改善ループ 38: ビリモと「ここ！」の 場所 ＝ いつも ステージの よこ（パーティと はんたい がわ）。
+ * まえは 100 上（ワールドの さいしょだけ よこ）で、1つ まえの ステージ（96 上・もう クリアした レッスン）の よこに 見えた。
+ */
+export function herePosition(p: { x: number; y: number }): { birimo: { x: number; y: number }; tag: { x: number; y: number } } {
+  const x = p.x > W / 2 ? p.x + 30 : p.x - 76;
+  return { birimo: { x, y: p.y - 8 }, tag: { x: x + 23, y: p.y - 16 } };
+}
+
 function Node({ n }: { n: StageNode }) {
   const gem = n.type === "BOSS" && n.status === "AVAILABLE" ? "url(#gem-ruby)" : GEM[n.status];
   const lit = n.status !== "LOCKED";
@@ -219,7 +231,8 @@ function Node({ n }: { n: StageNode }) {
           <ellipse cy={16} rx={14} ry={4} fill="url(#ao-floor)" />
           <path d="M0 -16 L14 -4 L8 14 L-8 14 L-14 -4 Z" fill={gem} stroke="url(#metal-gold)" strokeWidth={2.5} strokeLinejoin="round" />
           <path d="M0 -16 L4 -4 L-4 -4 Z M-14 -4 L-4 -4 L-8 14 Z" fill="#fff" opacity={0.3} />
-          <text y={6} textAnchor="middle" fontSize={11} fontWeight={900} fill="#fff">✓</text>
+          {/* 改善ループ 38: ✓ は できた もの だけ。まえは まだの ふくしゅうクエストも ✓ で「もう できた」に 見えた */}
+          <text y={6} textAnchor="middle" fontSize={11} fontWeight={900} fill="#fff">{checkMark(n.status)}</text>
         </g>
       );
     case "MINI":
@@ -541,10 +554,7 @@ function MapSvg({ nodes: safeNodes, current, scrollKey, autoScroll }: { nodes: S
         const left = p.x > W / 2;
         const bx = left ? p.x - 150 : p.x + 38;
         const sleepy = safeNodes[curIdx]?.status === "WAIT_TOMORROW";
-        // ワールドの さいしょの ステージでは 上に ワールド名の プレートが あるので、ビリモと「ここ！」は ステージの よこ（パーティと はんたい がわ）に おく
-        const firstOfWorld = curIdx === 0 || safeNodes[curIdx - 1]?.world !== safeNodes[curIdx]?.world;
-        const birimo = firstOfWorld ? { x: left ? p.x + 30 : p.x - 76, y: p.y - 26 } : { x: left ? p.x - 54 : p.x + 8, y: p.y - 92 };
-        const tag = firstOfWorld ? { x: birimo.x + 23, y: p.y - 34 } : { x: left ? p.x - 28 : p.x + 30, y: p.y - 100 };
+        const { birimo, tag } = herePosition(p);
         return (
           <g pointerEvents="none">
             <path d={`M${bx + 30} ${p.y - 170} L${bx + 70} ${p.y - 170} L${bx + 112} ${p.y + 30} L${bx - 12} ${p.y + 30} Z`} fill="#fff1c2" opacity={0.12} filter="url(#f-dof-2)" />
