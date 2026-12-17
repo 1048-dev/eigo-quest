@@ -13,8 +13,7 @@ import { buildWeeklyDigest, shiftDay, WEEK_DAYS } from "@/lib/report/weeklyDiges
 import { workbookFor } from "@/lib/report/workbooks";
 import { currentStreak } from "@/lib/domain/coins";
 import { localDate } from "@/lib/domain/dates";
-import { SKILL_LABELS_JA } from "@/lib/domain/mastery";
-import { SKILLS } from "@/lib/domain/types";
+import { SKILL_LABELS_JA, weakSkillsOf } from "@/lib/domain/mastery";
 import { defaultAvatarForNewChild, isAvatarCharacter, type AvatarCharacter } from "@/lib/domain/avatars";
 import { AUTH_LIMITS, type Child, type ChildOverview, type ParentSettings } from "@/lib/api/contracts";
 import { dummyHash, hashSecret, verifySecret } from "@/lib/auth/password";
@@ -291,8 +290,7 @@ export async function getParentOverview(parentId: string, now = new Date()): Pro
     ]);
     const lessonsDone = completedLessons.size;
     const lessonsToday = [...completedLessons.values()].filter((d) => d === today).length;
-    const weakestSkills = lessonsDone === 0 ? [] : [...SKILLS]
-      .sort((a, b) => result.scores[a] - result.scores[b])
+    const weakestSkills = lessonsDone === 0 ? [] : weakSkillsOf(result)
       .slice(0, 3)
       .map((skill) => ({ skill, labelJa: SKILL_LABELS_JA[skill], score: result.scores[skill] }));
     return {

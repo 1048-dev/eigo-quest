@@ -10,6 +10,7 @@ import { MasteryRadar, TrendLine } from "@/components/dashboard/MasteryRadar";
 import { apiGet } from "@/lib/api/client";
 import { ParentOverviewResponseSchema, type ChildSkills } from "@/lib/api/contracts";
 import { SKILLS, type Skill } from "@/lib/domain/types";
+import { UNASKED_NOTE_JA } from "@/lib/report/recallNote";
 import type { Guard } from "./ChildCard";
 
 const LABEL: Record<Skill, string> = { SCHOOL_TEST: "学校テスト", PHONICS: "フォニックス", LISTENING: "リスニング", SPEAKING: "発音", VOCABULARY: "語彙", WRITING: "筆記" };
@@ -32,7 +33,7 @@ export function SkillsPanel({ childId, guard }: { childId: string; guard: Guard 
   if (!skills) return <p className="mt-2 text-center text-xs text-[var(--ink-2)]" role="status">読み込み中…</p>;
   return (
     <div className="mt-2 rounded-xl border border-[var(--sky)]/40 bg-black/25 p-3" data-testid="skills-panel">
-      <p className="text-center text-xs text-[var(--ink-2)]">習ったことを、いま思い出せる度合いです。新しいことばが増えると、一時的に下がります。復習すると、また上がります。</p>
+      <p className="text-center text-xs text-[var(--ink-2)]">習ったことを、いま思い出せる度合いです。新しいことばが増えると、一時的に下がります。復習すると、また上がります。{UNASKED_NOTE_JA}</p>
       <MasteryRadar axes={SKILLS.map((s) => ({ key: s, label: LABEL[s], value: skills.scores[s] }))} />
       <dl className="grid grid-cols-3 gap-x-2 gap-y-1 text-center text-xs">
         {SKILLS.map((s) => <div key={s}><dt className="text-[var(--ink-2)]">{LABEL[s]}</dt><dd className="font-black tabular-nums">{skills.scores[s]}%</dd></div>)}

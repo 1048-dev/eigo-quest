@@ -16,7 +16,7 @@ import { levelOfLesson, monthPackOfLesson, schoolGradeCompleted, stageDef, stage
 import { CURRICULUM_RULES } from "@/lib/domain/config";
 import { currentStreak } from "@/lib/domain/coins";
 import { localDate } from "@/lib/domain/dates";
-import { SKILL_LABELS_JA, type MasteryResult } from "@/lib/domain/mastery";
+import { SKILL_LABELS_JA, weakSkillsOf, type MasteryResult } from "@/lib/domain/mastery";
 import { SKILLS, type Skill } from "@/lib/domain/types";
 import { learnedBetween, type LearnedWords } from "./learnedWords";
 import { countPassedTests } from "./weeklyDigest";
@@ -161,7 +161,7 @@ export function buildMonthlyReport(input: ReportInput): MonthlyReport {
 
   const lessonsDone = completedLessons.size;
   const masteryList = SKILLS.map((skill) => ({ skill, labelJa: SKILL_LABELS_JA[skill], score: mastery.scores[skill] ?? 0 }));
-  const weakSkills = lessonsDone === 0 ? [] : [...masteryList].sort((a, b) => a.score - b.score).slice(0, 2);
+  const weakSkills = lessonsDone === 0 ? [] : weakSkillsOf(mastery).slice(0, 2).map((skill) => masteryList.find((m) => m.skill === skill)!);
 
   const weakItems = lessonsDone === 0 ? [] : mastery.weakestItemIds
     .map((id) => getItem(id))

@@ -60,7 +60,7 @@ export function StatusBoard({ playerName, avatar, coins, streakDays, lessonsClea
 
       <div className="mt-3 grid gap-2">
         <Gauge label="EXP（つぎのレベルまで）" value={lv.exp} max={lv.expToNext} color="linear-gradient(90deg,#4cc9f0,#9b6bff)" />
-        <Gauge label={k("ぼうけんの進みぐあい", "ぼうけんの すすみぐあい")} value={lessonsCleared} max={totalLessons} color="linear-gradient(90deg,#5fe39a,#e8b63a)" right={`${lessonsCleared} / ${totalLessons} ステージ`} />
+        <Gauge label={k("ぼうけんの進みぐあい", "ぼうけんの すすみぐあい")} value={lessonsCleared} max={totalLessons} color="linear-gradient(90deg,#5fe39a,#e8b63a)" right={`${lessonsCleared} / ${totalLessons} レッスン`} />
       </div>
 
       {extra && extra.length > 0 && (

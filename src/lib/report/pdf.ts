@@ -8,7 +8,7 @@
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { shortMonthJa, wordsHeadlineJa, type MonthlyReport } from "./monthlyReport";
-import { recallNoteJa } from "./recallNote";
+import { recallNoteJa, UNASKED_NOTE_JA } from "./recallNote";
 
 export type ReportEngine = "pdf-lib" | "basic";
 export type ReportRenderer = (report: MonthlyReport) => Promise<{ bytes: Uint8Array; engine: ReportEngine }>;
@@ -133,7 +133,7 @@ function layoutReport(c: Canvas, r: MonthlyReport): void {
     y -= 19;
   }
 
-  para(`全体では ${recallNoteJa(r.overall)}。復習すると、また上がります。`, 8.5, 10, GREY);
+  para(`全体では ${recallNoteJa(r.overall)}。復習すると、また上がります。${UNASKED_NOTE_JA}`, 8.5, 10, GREY);
 
   heading("にがて（伸びしろ）");
   if (r.weakSkills.length === 0 && r.weakItems.length === 0) para("まだ学習の記録が少ないため、にがての判定はこれからです。", 9.5, 10, GREY);

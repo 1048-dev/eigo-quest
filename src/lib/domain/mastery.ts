@@ -60,6 +60,22 @@ export interface MasteryResult {
   coverage: number; // 0..100
   /** 忘れかけ トップ 10（レポート・ダッシュボードの「わすれかけ」）。1回は こたえた もので、いま 思い出せる 度合いが 75% 未満の ものだけ */
   weakestItemIds: string[];
+  /** 改善ループ 57: 1回は きかれた 項目の 正答率（0..100。正解した 回数 ÷ こたえた 回数。「いえたよ！」の 0.6点や マイクの 点の ひくさは まちがいに かぞえない）。「にがて」を えらぶ ときだけ つかう。こたえが 1つも なければ なし */
+  accuracy?: MasteryScores;
+}
+
+/** 正答率が これ 以上の 力は「にがて」と いわない */
+export const WEAK_BELOW = 90;
+
+/**
+ * 改善ループ 57: おうちの方に 見せる「伸ばしたい力・にがて」（ひくい じゅん。なければ 空）。
+ * まえは scores の ひくい じゅんに いつも 3つ。scores は まだ きかれて いない 項目を 0 と かぞえ、日が たつと さがるので、
+ * 30日 ぜんぶ 正解した 子にも「フォニックスが にがて」と 出て いた → ほんとうに まちがえた 力だけ（正答率）
+ */
+export function weakSkillsOf(r: Pick<MasteryResult, "scores" | "accuracy">): Skill[] {
+  const acc = r.accuracy;
+  if (!acc) return [...SKILLS].sort((a, b) => r.scores[a] - r.scores[b]);
+  return SKILLS.filter((s) => acc[s] < WEAK_BELOW).sort((a, b) => acc[a] - acc[b]);
 }
 
 export function itemMastery(mem: MemoryState | undefined, now: Date): number {
@@ -95,17 +111,23 @@ export function pronunciationScore(logs: readonly ResponseLog[]): number | null 
 export function computeMastery(input: MasteryInput): MasteryResult {
   const { introducedItems, memories, now } = input;
   const raw = {} as MasteryScores;
+  const right = {} as MasteryScores;
 
   for (const skill of SKILLS) {
     let wsum = 0;
+    let askedSum = 0;
+    let rightSum = 0;
     let total = 0;
     for (const item of introducedItems) {
       if (!item.skills.includes(skill)) continue;
       const w = skill === "SCHOOL_TEST" && item.schoolCore ? 2 : 1;
       wsum += w;
-      total += w * itemMastery(memories.get(item.id), now);
+      const mem = memories.get(item.id);
+      if (mem) { askedSum += w; rightSum += w * (1 - mem.lapses / Math.max(1, mem.reviewCount)); }
+      total += w * itemMastery(mem, now);
     }
     raw[skill] = wsum === 0 ? 0 : total / wsum;
+    right[skill] = askedSum === 0 ? 1 : rightSum / askedSum; // 1回も きかれて いない 力は「にがて」に しない
   }
 
   const reflex = reflexScore(input.recentResponses);
@@ -113,7 +135,8 @@ export function computeMastery(input: MasteryInput): MasteryResult {
   const pron = pronunciationScore(input.recentResponses);
   if (pron != null) raw.SPEAKING = 0.5 * raw.SPEAKING + 0.5 * pron;
 
-  const scores = Object.fromEntries(SKILLS.map((s) => [s, round(raw[s] * 100)])) as MasteryScores;
+  const percent = (r: MasteryScores) => Object.fromEntries(SKILLS.map((s) => [s, round(r[s] * 100)])) as MasteryScores;
+  const scores = percent(raw);
   const overall = round(SKILLS.reduce((a, s) => a + raw[s] * OVERALL_WEIGHTS[s], 0) * 100);
   const coverage = input.totalItemCount === 0 ? 0 : round((introducedItems.length / input.totalItemCount) * 100);
 
@@ -126,7 +149,7 @@ export function computeMastery(input: MasteryInput): MasteryResult {
     .slice(0, 10)
     .map((x) => x.id);
 
-  return { scores, overall, coverage, weakestItemIds };
+  return { scores, overall, coverage, weakestItemIds, ...(memories.size > 0 ? { accuracy: percent(right) } : {}) };
 }
 
 const clamp = (v: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, v));
