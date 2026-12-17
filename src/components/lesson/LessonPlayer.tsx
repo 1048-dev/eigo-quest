@@ -5,10 +5,11 @@
  * run10 P3: ページから 分けた（npm run check:render が 1,200 レッスン ぜんぶの 画面を サーバーで 描いて たしかめる）。
  */
 import { useEffect, useRef, useState } from "react";
+import dynamic from "next/dynamic";
 import Link from "next/link";
 import type { LessonStep, Question } from "@/lib/curriculum/questions";
 import { CURRICULUM_RULES } from "@/lib/domain/config";
-import { clearLessonResume, loadLessonResume, saveLessonResume, type LessonResume } from "@/lib/offline/lessonResume";
+import { clearLessonResume, loadLessonResume, saveLessonResume, TEACHER_RESUME_FROM, type LessonResume } from "@/lib/offline/lessonResume";
 import { lastLearner, rememberLearner } from "@/lib/offline/lastLearner";
 import type { AnswerLog } from "@/lib/services/progressService";
 import { Flashcards, PassageReading, Phonics, Pronunciation, QuizRun, SchoolExpressions, SpeedListening, TeacherVideo, TprDrill } from "@/components/lesson/LessonSteps";
@@ -26,16 +27,19 @@ import { TOTAL_LESSONS } from "@/lib/curriculum";
 import { worldName } from "@/lib/game/worlds";
 import { OfflineNote } from "@/components/common/OfflineNote";
 import { ReportEnglishButton } from "@/components/common/ReportEnglishButton";
-import { FeedbackButton } from "@/components/common/FeedbackButton";
 import { LessonCompleteResponseSchema, type LessonCompleteResponse, type LessonResponse } from "@/lib/api/contracts";
 import { useKanaMode } from "@/lib/kana/KanaMode";
 import { KANA_MAX_LESSON, teacherNameKana } from "@/lib/kana";
+import type { TeacherPlace } from "@/components/teacher/VirtualClassroom";
 import { EmmaSays, FindPictures, hintKeyFor, MysteryCards, QuizShowRun, StepHint } from "@/components/lesson/LessonGames";
 import { useKeepAwake } from "@/lib/device/away";
 import { VARIETY_LAST_LESSON } from "@/lib/curriculum/variety";
 import { prefetchSpeech } from "@/lib/speech/tts";
 import { stepFirstWords } from "@/lib/speech/stepFirstWords";
 import { loadStickers, toSticker, type Sticker } from "@/lib/game/stickers";
+
+/** 改善ループ 39: おうちの方の ご意見は クリアの 画面に だけ 出る → そのとき 読む（レッスンの はじめの 読みこみを かるく）。読めない ときは 出さない だけ */
+const FeedbackButton = dynamic(() => import("@/components/common/FeedbackButton").then((m) => m.FeedbackButton, () => () => null), { ssr: false });
 
 /** 改善ループ 22: つぎの ステップの ことばを とりはじめるまで */
 const AHEAD_WORDS_DELAY_MS = 5000;
@@ -90,6 +94,11 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
   const resumeId = { ref: learnerRef ?? "local", lessonNo: lesson.lessonNo, kinds: steps.map((x) => x.kind) };
   const [resume, setResume] = useState<LessonResume | null>(() => (initial ? null : loadLessonResume(resumeId)));
   const finishedOk = !!result?.ok;
+  // 改善ループ 39: 先生の じゅぎょうの とちゅうから（「つづきから ▶」を おした とき）
+  const [teacherFrom, setTeacherFrom] = useState<TeacherPlace | undefined>();
+  const teacherAt = (p: TeacherPlace) => {
+    if (p.seg >= TEACHER_RESUME_FROM) saveLessonResume({ ...resumeId, kinds: resumeId.kinds.join(), step: 0, seg: p.seg, logs: p.logs, quizScore: 0, speedBest: 0 });
+  };
   useKeepAwake(!result && !resume);
   useEffect(() => {
     if (finishedOk) clearLessonResume(resumeId.ref);
@@ -238,7 +247,7 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
         <h1 className="font-title mt-2 text-2xl text-[var(--gold-dark)]">おかえり！</h1>
         <p className="mt-2 font-bold">Lesson {lesson.lessonNo} は「{STEP_LABEL[steps[resume.step].kind]}」まで すすんでいるよ。</p>
         <button className="btn btn-coin mt-4 w-full" data-testid="lesson-resume-go"
-          onClick={() => { setLogs(resume.logs); setQuizScore(resume.quizScore); setSpeedBest(resume.speedBest); setStep(resume.step); setResume(null); }}>つづきから ▶</button>
+          onClick={() => { if (resume.step === 0) setTeacherFrom({ seg: resume.seg ?? 0, logs: resume.logs }); else setLogs(resume.logs); setQuizScore(resume.quizScore); setSpeedBest(resume.speedBest); setStep(resume.step); setResume(null); }}>つづきから ▶</button>
         <button className="btn btn-primary mt-3 w-full" data-testid="lesson-resume-restart" onClick={() => { clearLessonResume(resumeId.ref); setResume(null); }}>はじめから</button>
         <Link href="/map" className="mt-4 inline-block text-sm font-bold text-[var(--ink-2)] underline underline-offset-4">マップへ もどる</Link>
       </div>
@@ -272,7 +281,7 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
 
       {/* FINAL 5: はじめて その ステップ（あそびかた）に きた ときだけ エマせんせいの ひとこと */}
       <StepHint hintKey={hintKeyFor(s.kind, s.kind === "flashcards" || s.kind === "tpr" ? s.game : s.kind === "quiz" ? s.show : undefined)} />
-      {s.kind === "teacher_video" && <TeacherVideo lesson={lesson} partner={steps.find((x) => x.kind === "conversation")?.character} videoUrl={s.videoUrl} teacherName={kana ? teacherNameKana(teacher.nameJa) : teacher.nameJa} items={items} onDone={next} />}
+      {s.kind === "teacher_video" && <TeacherVideo lesson={lesson} partner={steps.find((x) => x.kind === "conversation")?.character} videoUrl={s.videoUrl} teacherName={kana ? teacherNameKana(teacher.nameJa) : teacher.nameJa} items={items} onDone={next} resume={teacherFrom} onProgress={step === 0 ? teacherAt : undefined} />}
       {s.kind === "flashcards" && (s.game === "find" && (s.findIds ?? []).length > 0
         ? <FindPictures items={byIds(s.itemIds)} findIds={s.findIds ?? []} onDone={next} />
         : s.game === "mystery" ? <MysteryCards items={byIds(s.itemIds)} onDone={next} />

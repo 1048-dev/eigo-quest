@@ -88,8 +88,8 @@ function Board({ seg, state, onStart, total, mic, onSay, speak }: { seg?: Timeli
   if (state.phase === "ready" || !seg) {
     return (
       <div className="flex h-full flex-col items-center justify-center gap-3 p-4 text-center">
-        <p className="text-sm font-bold text-[#cfe8d8]">エマせんせいの じゅぎょう <span className="whitespace-nowrap">（やく {Math.max(1, Math.round(total / 60000))} ぷん）</span></p>
-        <button type="button" className="btn btn-coin px-6 py-3 text-lg" onClick={onStart} data-testid="teacher-start">▶ じゅぎょうを はじめる</button>
+        <p className="text-sm font-bold text-[#cfe8d8]">エマせんせいの じゅぎょう <span className="whitespace-nowrap">（{state.index > 0 ? "のこり " : ""}やく {Math.max(1, Math.round(total / 60000))} ぷん）</span></p>
+        <button type="button" className="btn btn-coin px-6 py-3 text-lg" onClick={onStart} data-testid="teacher-start">{state.index > 0 ? "▶ つづきを はじめる" : "▶ じゅぎょうを はじめる"}</button>
         <p className="text-xs text-[#a9cdb8]">おとが でなくても じまくで すすむよ</p>
       </div>
     );
@@ -282,21 +282,34 @@ function Timeline({ tl, state, rate, onJump }: { tl: TeacherTimeline; state: Pla
   );
 }
 
+export interface TeacherPlace { seg: number; logs: AnswerLog[] }
+
 /** initial: はじめの 状態（npm run check:render が とちゅうの 画面を サーバーで 描くため。ふだんは わたさない） */
-export function VirtualClassroom({ lesson, partner, teacherName, onDone, items, initial }: {
+export function VirtualClassroom({ lesson, partner, teacherName, onDone, items, initial, resume, onProgress }: {
   lesson: TimelineLesson; partner?: string; teacherName: string;
   /** logs = run15 B: 「いってみよう」の 結果（ためした 回数・いえたか。習熟度に つかう） */
   onDone: (logs?: AnswerLog[]) => void;
   /** レッスンの 項目（「いってみよう」の 結果を 項目の ID で きろくする。なければ きろく しない） */
   items?: LearningItemDef[];
   initial?: Partial<PlayerState> & { sub?: SubMode };
+  /** 改善ループ 39: とちゅうから（パートの 番号と、そこまでの「いってみよう」の 結果） */
+  resume?: TeacherPlace;
+  /** 改善ループ 39: パートが かわる たびに（「つづきから」に おぼえる） */
+  onProgress?: (p: TeacherPlace) => void;
 }) {
   const timeline = useMemo(() => buildTeacherTimeline(lesson, { partner }), [lesson, partner]);
   const photoTeacher = hasEmmaArt();
   const classroomBg = backgroundSrc("classroom", true);
-  const { state, controls, getViseme } = useTeacherPlayer(timeline, initial);
+  const { state, controls, getViseme } = useTeacherPlayer(timeline, initial ?? (resume && { index: Math.min(Math.max(0, resume.seg), timeline.segments.length - 1) }));
   // run15 B: 「いってみよう」の 結果（1 項目 1 つ。さいしょの 結果を のこす）
-  const speakLogs = useRef(new Map<string, AnswerLog>());
+  const speakLogs = useRef(new Map<string, AnswerLog>((resume?.logs ?? []).map((l) => [l.itemId, l])));
+  const progress = useRef(onProgress);
+  progress.current = onProgress;
+  useEffect(() => {
+    if (state.phase !== "ready") progress.current?.({ seg: state.index, logs: [...speakLogs.current.values()] });
+    // パートが かわった とき だけ（phase は おなじ パートの 中でも かわる）
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [state.index, state.phase === "ready"]);
   const [hear, setHear] = useState<SpeakApi["hear"]>(undefined);
   const speak: SpeakApi = {
     hear,
@@ -345,7 +358,7 @@ export function VirtualClassroom({ lesson, partner, teacherName, onDone, items, 
         {/* 黒板 */}
         <div className="p-2 sm:p-3">
           <div className="h-full min-h-[180px] rounded-2xl border-[6px] border-[#8a5a2b] bg-[radial-gradient(130%_100%_at_50%_0%,#2f5a48_0%,#1d3d31_60%,#15302a_100%)] shadow-[inset_0_0_24px_rgba(0,0,0,.45)]">
-            <Board seg={seg} state={state} onStart={controls.start} total={timeline.totalMs} mic={mic} onSay={sayItem} speak={speak} />
+            <Board seg={seg} state={state} onStart={controls.start} total={timeline.segments.slice(state.index).reduce((a, s) => a + segmentDurationMs(s, 1), 0)} mic={mic} onSay={sayItem} speak={speak} />
           </div>
         </div>
       </div>

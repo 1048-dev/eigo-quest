@@ -9,6 +9,7 @@
  *  speed  反射クイズ: 声が おわってから こたえる 時間が どれだけ あるか
  *  fail   クイズを ぜんぶ まちがえた 子: いつ・どこで やりなおすか
  *  resume レッスンの とちゅうで 読みなおした 子: どの ステップに いるか
+ *  teacher 先生の じゅぎょうの とちゅうで 読みなおした 子: おなじ パートから つづくか（改善ループ 39）
  *  retry  テストに おちて「もういちど！」: まえの 問題が 見えて いないか（API が 1.5秒 かかる とき）
  *  tap    テストで 選択肢を 2回 つづけて おした 子: つぎの 問題まで こたえて しまわないか
  *  mic    アリーナ「はつおん」で マイクを ことわった・だまって いた 子: さきへ すすめるか
@@ -26,7 +27,7 @@ import { CHOICE_BUTTONS, QUESTION_CARD, lessonOracle } from "./lib/prodRobot";
 import { argOf, ensureServer } from "./lib/checkServer";
 
 const OUT = path.resolve(argOf("out", ".tmp/loop3")!);
-const ONLY = argOf("only", "quiz,mash,speed,fail,resume,retry,sound,tap,mic")!.split(",");
+const ONLY = argOf("only", "quiz,mash,speed,fail,resume,teacher,retry,sound,tap,mic")!.split(",");
 /** 声の ファイルが ない（ブラウザの 読み上げに なる）1年の レッスン */
 const LESSON = Number(argOf("lesson", "131"));
 const results: { name: string; ok: boolean; detail: string }[] = [];
@@ -231,6 +232,55 @@ async function main() {
       if (await ask.isVisible().catch(() => false)) await ask.click();
       const after = await at();
       check("resume", before === after, `読みなおす 前「${before}」→ あと「${after}」`);
+      await c.ctx.close();
+    });
+
+    await run("teacher", async () => {
+      const c = await child(LESSON - 1);
+      await pass(c, LESSON - 1);
+      const open = async () => {
+        await c.page.waitForLoadState("domcontentloaded");
+        await c.page.addStyleTag({ content: "nav.fixed.bottom-0, nav.fixed.bottom-0 * { pointer-events: none !important; }" });
+      };
+      const part = async () => Number(/(\d+) \/ \d+/.exec((await c.page.getByTestId("virtual-classroom").getByText(/^\d+ \/ \d+/).first().textContent({ timeout: 15_000 })) ?? "")?.[1] ?? 0);
+      const skipTo = async (n: number) => { for (let i = 0; i < 60 && (await part()) < n; i++) { await c.page.getByTestId("teacher-skip").click(); await c.page.waitForTimeout(120); } };
+      await c.page.goto(`${server.base}/lesson/${LESSON}`, { waitUntil: "domcontentloaded" });
+      await open();
+      await c.page.getByTestId("teacher-start").click({ timeout: 60_000 });
+      // 1 パートめで もどった だけなら きかれない
+      await c.page.reload();
+      await open();
+      await c.page.getByTestId("teacher-start").waitFor({ timeout: 60_000 });
+      check("teacher（はじめの パート）", !(await c.page.getByTestId("lesson-resume").isVisible()), "すぐ 読みなおしても「おかえり」は 出ない");
+      await c.page.getByTestId("teacher-start").click();
+      await skipTo(20);
+      await c.page.waitForTimeout(300);
+      const before = await part();
+      await c.page.reload();
+      await open();
+      await c.page.getByTestId("lesson-resume-go").click({ timeout: 60_000 });
+      await c.page.getByTestId("teacher-start").waitFor({ timeout: 60_000 });
+      await c.page.screenshot({ path: path.join(OUT, "teacher-resume.png") });
+      await c.page.getByTestId("teacher-start").click();
+      await c.page.waitForTimeout(150);
+      const after = await part();
+      check("teacher", before >= 20 && after >= before && after <= before + 2, `読みなおす 前 ${before} パートめ → あと ${after} パートめ`);
+      // のこりを おわらせて カードへ。読みなおしても カードから
+      await c.page.getByTestId("teacher-next").click();
+      const at = () => c.page.locator('ol[aria-label="レッスンの すすみぐあい"] li[aria-current="step"]').textContent().catch(() => "");
+      const step = await at();
+      await c.page.reload();
+      await open();
+      await c.page.getByTestId("lesson-resume-go").click({ timeout: 60_000 });
+      const step2 = await at();
+      check("teacher（つぎの ステップ）", !!step && step !== "せんせい" && step === step2, `「${step}」→「${step2}」`);
+      // はじめから → 1 パートめ
+      await c.page.reload();
+      await open();
+      await c.page.getByTestId("lesson-resume-restart").click({ timeout: 60_000 });
+      await c.page.getByTestId("teacher-start").click({ timeout: 60_000 });
+      const first = await part();
+      check("teacher（はじめから）", first <= 2, `${first} パートめ`);
       await c.ctx.close();
     });
 

@@ -7,6 +7,8 @@
  *  - ref: その子の しるし（サーバーが つくる ハッシュ。User.id では ない）。きょうだいの つづきは 出さない
  *  - ステップの ならび（kinds）が かわって いたら（教材の 更新）つかわない
  *  - localStorage が つかえない・こわれた 値 → なにも ない と して あつかう（例外を 投げない）
+ *  - 改善ループ 39: さいしょの ステップ（先生の じゅぎょう・やく 30 パート・5〜10分）の とちゅうも パートの 番号（seg）で おぼえる。
+ *    まえは ステップが おわるまで なにも のこらず、28 パートめで 画面が 読みなおされると 1 パートめから だった
  */
 import type { AnswerLog } from "@/lib/services/progressService";
 import { dropResume, readResume, writeResume } from "./resumeStore";
@@ -19,11 +21,16 @@ export interface LessonResume {
   lessonNo: number;
   kinds: string;
   step: number;
+  /** step 0（先生の じゅぎょう）の とちゅう: パートの 番号。このとき logs は そこまでの「いってみよう」の 結果 */
+  seg?: number;
   logs: AnswerLog[];
   quizScore: number;
   speedBest: number;
   at: number;
 }
+
+/** 先生の じゅぎょうは この パートまで きたら おぼえる（ひらいて すぐ もどった だけで、べつの レッスンの つづきを けさない） */
+export const TEACHER_RESUME_FROM = 3;
 
 const rate = (x: unknown): x is number => typeof x === "number" && x >= 0 && x <= 1;
 
@@ -33,7 +40,8 @@ export function parseLessonResume(raw: string | null, want: { ref: string; lesso
   try {
     const v = JSON.parse(raw) as LessonResume;
     if (!v || v.ref !== want.ref || v.lessonNo !== want.lessonNo || v.kinds !== want.kinds.join()) return null;
-    if (!Number.isInteger(v.step) || v.step < 1 || v.step >= want.kinds.length) return null;
+    if (!Number.isInteger(v.step) || v.step < 0 || v.step >= want.kinds.length) return null;
+    if (v.step === 0 && (want.kinds[0] !== "teacher_video" || !Number.isInteger(v.seg) || v.seg! < TEACHER_RESUME_FROM)) return null;
     if (typeof v.at !== "number" || now - v.at > LESSON_RESUME_MS || v.at > now + 60_000) return null;
     if (!Array.isArray(v.logs) || !rate(v.quizScore) || !rate(v.speedBest)) return null;
     return v;

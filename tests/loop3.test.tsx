@@ -26,6 +26,13 @@ describe("つづきから（lessonResume）", () => {
     expect(parse({ ...saved, kinds: "teacher_video,quiz" })).toBeNull();
     expect(parse({ ...saved, at: NOW - LESSON_RESUME_MS - 1 })).toBeNull();
   });
+  it("改善ループ 39: 先生の じゅぎょうの とちゅう（step 0）は パートの 番号が ある ときだけ", () => {
+    const mid = { ...saved, step: 0, seg: 27 };
+    expect(parse(mid)).toEqual(mid);
+    for (const seg of [undefined, 0, 2, 4.5, "9", null]) expect(parse({ ...mid, seg })).toBeNull();
+    // はじめの ステップが 先生で ない レッスンでは つかわない
+    expect(parseLessonResume(JSON.stringify({ ...mid, kinds: "flashcards,quiz" }), { ...want, kinds: ["flashcards", "quiz"] }, NOW)).toBeNull();
+  });
   it("こわれた 値でも 例外に ならない", () => {
     for (const step of [0, -1, 3, 1.5, "2", null]) expect(parse({ ...saved, step })).toBeNull();
     expect(parse({ ...saved, logs: "x" })).toBeNull();

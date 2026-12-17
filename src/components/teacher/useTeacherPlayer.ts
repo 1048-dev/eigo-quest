@@ -72,7 +72,10 @@ export function pickVoice(voices: SpeechSynthesisVoice[], lang: "en" | "ja"): Sp
   return pickNaturalVoice(voices, lang);
 }
 
-/** initial: はじめの 状態（npm run check:render が とちゅうの 画面を サーバーで 描くため。ふだんは わたさない） */
+/**
+ * initial: はじめの 状態（npm run check:render が とちゅうの 画面を サーバーで 描くため）。
+ * 改善ループ 39: ふだんの 画面は index だけ わたす（「つづきから」。phase は ready の まま → 「はじめる」で その パートから）
+ */
 export function useTeacherPlayer(timeline: TeacherTimeline, initial?: Partial<PlayerState>) {
   const [state, setState] = useState<PlayerState>({
     index: 0, unit: 0, phase: "ready", paused: false, rate: 1, muted: false, silentMode: false, pauseLeft: 0, pauseTotal: 0, segElapsed: 0,
@@ -114,7 +117,7 @@ export function useTeacherPlayer(timeline: TeacherTimeline, initial?: Partial<Pl
   // run15 D: エマ先生の 声（前もって つくった 音声）の 一覧を さきに よむ
   // 改善ループ 19: 目じるしが とどいたら、さいしょの セグメントの mp3 も さきに とって おく（「はじめる」の あと すぐ ながれる。
   // まえは おしてから よみはじめ、3G で 1.5秒 だまって いた）
-  const firstSeg = timeline.segments[0];
+  const firstSeg = timeline.segments[initial?.index ?? 0];
   // 4秒 たっても 目じるしが まだ なら（3G で よみかけ）その mp3 を ためしに とる（L1〜L1098 の 授業は ぜんぶ ある。
   // すぐ ためすと ふつうの 電波でも 声の まだ ない レッスンで 404 が でる）
   useEffect(() => {
@@ -323,7 +326,7 @@ export function useTeacherPlayer(timeline: TeacherTimeline, initial?: Partial<Pl
   useEffect(() => () => { if (runRef.current) runRef.current.cancelled = true; synthOf()?.cancel(); stopTtsAudio(); }, []);
 
   const controls = {
-    start: () => { unlockTtsAudio(); pausedRef.current = false; patch({ paused: false }); void runFrom(0); },
+    start: () => { unlockTtsAudio(); pausedRef.current = false; patch({ paused: false }); void runFrom(st.current.phase === "ready" ? st.current.index : 0); },
     togglePause: () => {
       const p = !pausedRef.current;
       pausedRef.current = p;

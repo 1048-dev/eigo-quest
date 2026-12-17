@@ -18,6 +18,7 @@ import { apiPost, isUnreachable } from "@/lib/api/client";
 import { gradeLocally } from "@/lib/grading/localGrader";
 import dynamic from "next/dynamic";
 import type { TimelineLesson } from "@/lib/teacher/timeline";
+import type { TeacherPlace } from "@/components/teacher/VirtualClassroom";
 import { GradeResponseSchema } from "@/lib/api/contracts";
 import { tidyNestedParens } from "@/lib/curriculum/tidyJa";
 import { isAway, playUncut, whenBack } from "@/lib/device/away";
@@ -44,9 +45,9 @@ const ClassroomLoading = () => <div className="card p-6 text-center text-sm font
 const VirtualClassroom = dynamic(() => loadClassroom().then((m) => m.VirtualClassroom), { ssr: false, loading: ClassroomLoading });
 const TeacherVideoPlayer = dynamic(() => loadClassroom().then((m) => m.TeacherVideoPlayer), { ssr: false, loading: ClassroomLoading });
 
-export function TeacherVideo({ lesson, partner, videoUrl, teacherName, items, onDone }: { lesson: TimelineLesson; partner?: string; videoUrl?: string; teacherName: string; items?: LearningItemDef[]; onDone: Done }) {
+export function TeacherVideo({ lesson, partner, videoUrl, teacherName, items, onDone, resume, onProgress }: { lesson: TimelineLesson; partner?: string; videoUrl?: string; teacherName: string; items?: LearningItemDef[]; onDone: Done; resume?: TeacherPlace; onProgress?: (p: TeacherPlace) => void }) {
   if (videoUrl) return <TeacherVideoPlayer videoUrl={videoUrl} teacherName={teacherName} onDone={() => onDone()} />;
-  return <VirtualClassroom lesson={lesson} partner={partner} teacherName={teacherName} items={items} onDone={(logs) => onDone(logs)} />;
+  return <VirtualClassroom lesson={lesson} partner={partner} teacherName={teacherName} items={items} onDone={(logs) => onDone(logs)} resume={resume} onProgress={onProgress} />;
 }
 
 // ---------------------------------------------------------------------------
