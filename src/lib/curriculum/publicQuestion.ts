@@ -11,6 +11,16 @@ export function hashSeed(s: string): number {
   return h >>> 0;
 }
 
+/**
+ * 改善ループ 50: こたえた あとに「もういちど」きかせる 英語。correct = 正解の 文字（選択肢の 文・書く ことば）。
+ * 「〜は えいごで どれ？」の 問題は 声が こたえに なる ので さきに ならさない（audioText が ない）→ こたえた あとは 正解の 文を きかせる。
+ * まえは 解説が「もういちど きいて、まねして いってみよう！」と いうのに 🔊 が なく、声も なかった（3〜6年の まとめ・ボス）
+ */
+export function speechAfterAnswer(q: Pick<PublicQuestion, "type" | "audioText">, correct: string | undefined): string | undefined {
+  if (q.type === "spell") return correct;
+  return q.audioText ?? (q.type === "expression_choose" ? correct : undefined);
+}
+
 export const audioKeyOf = (itemId: string) => `a${hashSeed(itemId).toString(36)}`;
 
 export const toPublic = ({ answer: _a, explanationJa: _e, itemId, ...q }: Question): PublicQuestion => ({

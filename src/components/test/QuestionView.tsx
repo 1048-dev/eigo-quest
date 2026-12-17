@@ -5,7 +5,7 @@
 import { useEffect, useRef, useState } from "react";
 import type { PublicQuestion } from "@/lib/curriculum/questions";
 import { playItemAudio, speakItem, stopSpeech } from "@/lib/speech/tts";
-import { scorePronunciation, spokenResult, type PronunciationResult } from "@/lib/speech/pronunciation";
+import { scorePronunciation, SELF_SPOKEN_SCORE, spokenResult, spokenValue, type PronunciationResult } from "@/lib/speech/pronunciation";
 import { isSpeechRecognitionSupported, listenForTarget } from "@/lib/speech/recognition";
 import { matchSpeech } from "@/lib/speech/speechMatch";
 import { isAway, onAway } from "@/lib/device/away";
@@ -184,10 +184,16 @@ export function QuestionView({ q, onAnswer, disabled, e2eAnswer, reveal }: { q: 
         </form>
       )}
 
-      {q.type === "speak" && <SpeakButton target={q.display ?? q.audioText ?? ""} itemId={q.audioKey} disabled={disabled} onDone={(r) => onAnswer({ value: String(r.score), responseMs: elapsed(), pronunciation: r })} />}
+      {q.type === "speak" && <SpeakButton target={q.display ?? q.audioText ?? ""} itemId={q.audioKey} disabled={disabled} onDone={(r) => onAnswer({ value: spokenValue(r), responseMs: elapsed(), pronunciation: r })} />}
     </div>
   );
 }
+
+/**
+ * 改善ループ 50: この ページで マイクが つかえないと わかったら、つぎの 問題からは はじめから「いえたよ！」を 出す
+ * （まえは アリーナの 12問 ぜんぶで、まず「いってみる」を おして だめに なる まで 出なかった）。「いってみる」は のこるので、ゆるした あとは つかえる
+ */
+let micOff = false;
 
 /** initial: はじめの 状態（npm run check:render が 結果の 画面を サーバーで 描くため。ふだんは わたさない） */
 export function SpeakButton({ target, itemId, onDone, disabled, initial }: {
@@ -202,6 +208,7 @@ export function SpeakButton({ target, itemId, onDone, disabled, initial }: {
   const listenRef = useRef<{ stop: () => void } | null>(null);
   const alive = useRef(true);
   useEffect(() => { alive.current = true; return () => { alive.current = false; listenRef.current?.stop(); }; }, []);
+  useEffect(() => { if (micOff || !isSpeechRecognitionSupported()) setState("unsupported"); }, []);
 
   // 改善ループ 3: レッスンの「いってみよう」と おなじ きき方・やさしい くらべ方（listenForTarget ＋ matchSpeech）。
   // まえは マイクを ことわると なにも おきず さきへ すすめなかった・だまって いると 1回で まちがいに なった
@@ -214,7 +221,12 @@ export function SpeakButton({ target, itemId, onDone, disabled, initial }: {
     const o = await l.result;
     listenRef.current = null;
     if (!alive.current) return;
-    if (o.kind === "denied" || o.kind === "unavailable") return setState("unsupported");
+    if (o.kind === "denied" || o.kind === "unavailable") {
+      // 電波の せいなら つぎの 問題で また ためす
+      if (o.kind === "denied" || o.reason !== "network") micOff = true;
+      return setState("unsupported");
+    }
+    if (o.kind === "heard") micOff = false;
     setState("idle");
     if (o.kind === "away") return; // 電話などで 画面が かくれた（だまって いた ことに しない）
     if (o.kind === "silence") return setSilent((n) => n + 1);
@@ -240,7 +252,7 @@ export function SpeakButton({ target, itemId, onDone, disabled, initial }: {
         <div className="text-center">
           <p className="text-sm text-[var(--ng)]">いまは マイクが つかえないよ。おてほんを きいて、こえに だして いってみよう。</p>
           {/* run19: マイクが なくても すすめる（SpeakCheck の「いえたよ！」と おなじ） */}
-          <button className="btn btn-primary mt-2" disabled={disabled} onClick={() => onDone({ transcript: "", confidence: 0, score: 0.7, stars: 1, wordResults: [] })}>いえたよ！</button>
+          <button className="btn btn-primary mt-2" disabled={disabled} onClick={() => onDone({ transcript: "", confidence: 0, score: SELF_SPOKEN_SCORE, stars: 1, wordResults: [], self: true })}>いえたよ！</button>
         </div>
       )}
       {last && (

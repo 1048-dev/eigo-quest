@@ -8,7 +8,22 @@ export interface PronunciationResult {
   score: number; // 0..1
   stars: 1 | 2 | 3;
   wordResults: { word: string; ok: boolean }[];
+  /** マイクが つかえず「いえたよ！」を おした（じこしんこく） */
+  self?: boolean;
 }
+
+/**
+ * 改善ループ 50: アリーナの「いえたよ！」の こたえ。まえは 点 0.7 として おくり、サーバーは マイクで いえた のと 見わけられず、
+ * 「おぼえた たんご」に かぞえて いた（レッスンの「いえたよ！」は まえから かぞえない）
+ */
+export const SELF_SPOKEN = "self";
+export const SELF_SPOKEN_SCORE = 0.6; // レッスンの speakScore と おなじ
+export const SPOKEN_PASS = 0.7;
+export const spokenValue = (r: Pick<PronunciationResult, "score" | "self">): string => (r.self ? SELF_SPOKEN : String(r.score));
+export const spokenOk = (value: string): boolean => {
+  const s = Number(value);
+  return value === SELF_SPOKEN || (Number.isFinite(s) && s >= SPOKEN_PASS);
+};
 
 const words = (s: string) => s.toLowerCase().replace(/[^a-z' ]/g, " ").split(/\s+/).filter(Boolean);
 const starsOf = (score: number): 1 | 2 | 3 => (score >= 0.85 ? 3 : score >= 0.6 ? 2 : 1);

@@ -6,6 +6,7 @@
 import { useCallback, useEffect, useState } from "react";
 import Link from "next/link";
 import type { PublicQuestion } from "@/lib/curriculum/questions";
+import { speechAfterAnswer } from "@/lib/curriculum/publicQuestion";
 import { QuestionView, type AnswerEvent } from "./QuestionView";
 import { practiceItems, WrongPractice } from "./WrongPractice";
 import { Portrait } from "@/components/characters/CharacterArt";
@@ -183,7 +184,7 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
   if (result) {
     const wrong = result.feedback.filter((f) => !f.correct);
     const drill = practiceItems(session.questions, result.feedback);
-    if (practicing) return <WrongPractice items={drill} passed={result.passed} onRetry={() => start()} onBack={() => { setPracticing(false); window.scrollTo({ top: 0 }); }} />;
+    if (practicing) return <WrongPractice items={drill} passed={result.passed} strictness={kind === "MINI" || kind === "BOSS" ? "school" : "lenient"} onRetry={() => start()} onBack={() => { setPracticing(false); window.scrollTo({ top: 0 }); }} />;
     return (
       <div className="space-y-4">
         <div className="card rpg-rivets p-6 text-center">
@@ -277,7 +278,7 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
 
 /** 改善ループ 3: 解説が「もういちど きいてみよう！」と いうのに きく ボタンが なかった（よめない 子には 解説の 中身が とどかない） */
 function ListenAgain({ q, answer }: { q?: PublicQuestion; answer?: string }) {
-  const en = q?.type === "spell" ? answer : q?.audioText;
+  const en = q && speechAfterAnswer(q, answer);
   if (!q || !en) return null;
   // .btn は position: relative（レイヤーの 外）で absolute が きかない → つつむ
   return <span className="absolute right-2 top-2"><button type="button" className="btn !px-3 !py-1.5 text-base" onClick={() => void playItemAudio(q.audioKey, en)} aria-label={`${en} を きく`}>🔊</button></span>;

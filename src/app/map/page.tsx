@@ -79,7 +79,8 @@ export default function MapPage() {
     });
     // ログイン（マップ表示）時にお宝復習アラートを判定
     apiGet("/api/treasure-alert", TreasureAlertResponseSchema).then((r) => {
-      if (alive && r.ok && r.data.show && r.data.alert) setAlert(r.data);
+      // 改善ループ 50: 出した まま 日が かわった おしらせは けす（まえは のこって、おすと「もう きえちゃった」だった）。とどかない ときは そのまま
+      if (alive && r.ok && !r.data.offline) setAlert(r.data.show && r.data.alert ? r.data : null);
     });
     return () => { alive = false; };
   }, [visit]);

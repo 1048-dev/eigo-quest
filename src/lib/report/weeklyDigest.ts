@@ -147,6 +147,8 @@ export function weeklyCommentJa(d: Pick<WeeklyDigest, "lessonsThisWeek" | "lesso
   if (d.lessonsThisWeek === 0) {
     return lessonsDone === 0
       ? "まだレッスンを始めていません。まずは Lesson 1（25〜30分ほど）を、いっしょに始めてみましょう。"
+      // 改善ループ 50: テストだけの 週（ボスに なんども 挑戦・アリーナ）に「レッスンがありませんでした。再開してみましょう」と 出て いた
+      : d.studyDaysThisWeek > 0 ? `この1週間は、テストや復習に${d.studyDaysThisWeek}日取り組みました。習ったことを思い出す、大切な学習です。`
       : "この1週間はレッスンがありませんでした。短い時間でもよいので、1日1レッスンから再開してみましょう。";
   }
   const praise = d.studyDaysThisWeek >= 5 ? "ほぼ毎日の学習、すばらしいです！"

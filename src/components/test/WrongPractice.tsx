@@ -9,7 +9,8 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { PublicQuestion } from "@/lib/curriculum/questions";
 import type { TestSubmitResponse } from "@/lib/api/contracts";
-import { gradeLocally } from "@/lib/grading/localGrader";
+import { gradeLocally, type Strictness } from "@/lib/grading/localGrader";
+import { speechAfterAnswer } from "@/lib/curriculum/publicQuestion";
 import { playItemAudio, stopSpeech } from "@/lib/speech/tts";
 import { tidyNestedParens } from "@/lib/curriculum/tidyJa";
 import { StandingFigure } from "@/components/characters/StandingArt";
@@ -37,12 +38,22 @@ export function practiceView(q: PublicQuestion, turn: number): PublicQuestion {
   return { ...q, timeLimitMs: undefined, choices: q.choices && [...q.choices.slice(by), ...q.choices.slice(0, by)] };
 }
 
+/**
+ * 改善ループ 50: テストと おなじ きびしさで 見る（まとめ・ボスは school）。まえは いつも やさしい 見かたで、「.」わすれで ボスに おちた 子が
+ * おなじ ものを 書いても「⭕ せいかい！」→ つぎの ボスで また ×。note = なにが おしいか（書く もんだい だけ）
+ */
+export function checkPractice(item: PracticeItem, value: string, strictness: Strictness): { ok: boolean; note: string } {
+  if (item.q.type !== "spell") return { ok: value === item.answer, note: "" };
+  const g = gradeLocally(item.answer, value, strictness);
+  return { ok: g.verdict === "PASS", note: g.verdict === "RETRY" ? g.feedbackJa : "" };
+}
+
 const RIGHT_MS = 900;
 
-export function WrongPractice({ items, passed, onRetry, onBack }: { items: PracticeItem[]; passed: boolean; onRetry: () => void; onBack: () => void }) {
+export function WrongPractice({ items, passed, strictness = "lenient", onRetry, onBack }: { items: PracticeItem[]; passed: boolean; strictness?: Strictness; onRetry: () => void; onBack: () => void }) {
   const [queue, setQueue] = useState<number[]>(() => items.map((_, i) => i));
   const [turn, setTurn] = useState(0);
-  const [flash, setFlash] = useState<{ ok: boolean } | null>(null);
+  const [flash, setFlash] = useState<{ ok: boolean; note: string } | null>(null);
   const answered = useRef(-1);
   const timer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
   const item = items[queue[0]];
@@ -80,9 +91,9 @@ export function WrongPractice({ items, passed, onRetry, onBack }: { items: Pract
   const answer = (a: AnswerEvent) => {
     if (flash || answered.current === turn) return;
     answered.current = turn;
-    const ok = item.q.type === "spell" ? gradeLocally(item.answer, a.value).verdict === "PASS" : a.value === item.answer;
-    setFlash({ ok });
-    const say = item.q.audioText ?? (item.q.type === "spell" ? item.answer : undefined);
+    const { ok, note } = checkPractice(item, a.value, strictness);
+    setFlash({ ok, note });
+    const say = speechAfterAnswer(item.q, item.q.type === "spell" ? item.answer : item.q.choices?.find((c) => c.id === item.answer)?.label);
     if (say && (!ok || item.q.hintAudio)) { stopSpeech(); void playItemAudio(item.q.audioKey, say); }
     if (ok) timer.current = setTimeout(() => next(true), item.q.hintAudio ? 1800 : RIGHT_MS);
   };
@@ -97,7 +108,7 @@ export function WrongPractice({ items, passed, onRetry, onBack }: { items: Pract
       <QuestionView key={turn} q={shown} onAnswer={answer} disabled={!!flash} reveal={flash && !flash.ok ? item.answer : undefined} e2eAnswer={process.env.E2E === "1" ? item.answer : undefined} />
       {flash && (
         <p className={`card p-3 text-center font-bold ${flash.ok ? "sticky bottom-3 z-10 text-[var(--ok)]" : "text-[var(--ng)]"}`} role="status">
-          {flash.ok ? "⭕ せいかい！" : `❌ ${tidyNestedParens(item.explainJa) || "こたえを よく みてね。"}`}
+          {flash.ok ? "⭕ せいかい！" : `❌ ${flash.note}${flash.note ? " " : ""}${tidyNestedParens(item.explainJa) || "こたえを よく みてね。"}`}
         </p>
       )}
       {flash && !flash.ok && <button ref={goOn} type="button" className="btn btn-primary w-full scroll-mb-4" onClick={() => next(false)} data-testid="practice-go-on">わかった ▶</button>}

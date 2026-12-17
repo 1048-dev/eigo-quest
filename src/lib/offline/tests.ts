@@ -10,6 +10,7 @@ import { rewardForTest } from "@/lib/domain/coins";
 import type { AssessmentDef } from "@/lib/domain/types";
 import type { ArenaMode } from "@/lib/domain/arena";
 import { gradeLocally } from "@/lib/grading/localGrader";
+import { spokenOk } from "@/lib/speech/pronunciation";
 import type { TestStartResponse, TestSubmitResponse } from "@/lib/api/contracts";
 
 /**
@@ -77,8 +78,7 @@ function grade(q: Question, value: string, strictness: "lenient" | "school") {
     return { questionId: q.id, correct, verdict: g.verdict, feedbackJa: g.feedbackJa, explanationJa: correct ? undefined : q.explanationJa, correctAnswer: correct ? undefined : q.answer };
   }
   if (q.type === "speak") {
-    const s = Number(value);
-    const correct = Number.isFinite(s) && s >= 0.7;
+    const correct = spokenOk(value);
     return { questionId: q.id, correct, verdict: undefined, feedbackJa: correct ? "いい はつおん！" : "もういちど まねして みよう！", explanationJa: correct ? undefined : q.explanationJa, correctAnswer: undefined };
   }
   const correct = value === q.answer;

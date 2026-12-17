@@ -18,6 +18,7 @@ import { listArenas, type ArenaMode } from "@/lib/domain/arena";
 import type { AttemptSource, MemoryState, ResponseLog, Skill } from "@/lib/domain/types";
 import { gradeWritten } from "@/lib/grading/aiGrader";
 import type { Strictness, Verdict } from "@/lib/grading/localGrader";
+import { SELF_SPOKEN, SELF_SPOKEN_SCORE, spokenOk } from "@/lib/speech/pronunciation";
 import { checkDailyLessonLimit } from "@/lib/services/dailyLimit";
 import { startedRecently } from "@/lib/services/stepReachService";
 
@@ -255,7 +256,9 @@ export async function submitTest(
     const ans = input.answers.find((x) => x.questionId === q.id);
     const fb = await gradeQuestion(q, ans?.value ?? "", strictness);
     feedback.push(fb);
-    logs.push({ itemId: q.itemId, skill: q.skill, questionType: q.type, correct: fb.correct, responseMs: ans?.responseMs, playbackRate: q.playbackRate, answer: ans?.value });
+    // 改善ループ 50: マイクなしの「いえたよ！」は レッスンと おなじ speak_self（「おぼえた たんご」に かぞえない）
+    const self = q.type === "speak" && ans?.value === SELF_SPOKEN;
+    logs.push({ itemId: q.itemId, skill: q.skill, questionType: self ? "speak_self" : q.type, correct: fb.correct, ...(self ? { score: SELF_SPOKEN_SCORE } : {}), responseMs: ans?.responseMs, playbackRate: q.playbackRate, answer: ans?.value });
   }
   const score = feedback.filter((f) => f.correct).length / Math.max(1, questions.length);
   const passed = score >= a.passRate;
@@ -332,8 +335,7 @@ async function gradeQuestion(q: Question, value: string, strictness: Strictness)
     return { questionId: q.id, correct: g.verdict === "PASS", verdict: g.verdict, feedbackJa: g.feedbackJa, explanationJa: g.verdict === "PASS" ? undefined : q.explanationJa, correctAnswer: g.verdict === "PASS" ? undefined : q.answer };
   }
   if (q.type === "speak") {
-    const s = Number(value);
-    const correct = Number.isFinite(s) && s >= 0.7;
+    const correct = spokenOk(value);
     return { questionId: q.id, correct, feedbackJa: correct ? "いい はつおん！" : "もういちど まねして みよう！", explanationJa: correct ? undefined : q.explanationJa };
   }
   const correct = value === q.answer;

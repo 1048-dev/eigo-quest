@@ -5,7 +5,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { LearningItemDef } from "@/lib/domain/types";
 import type { ListenPick, Question, SchoolStepMode } from "@/lib/curriculum/questions";
-import { audioKeyOf, toPublic } from "@/lib/curriculum/publicQuestion";
+import { audioKeyOf, speechAfterAnswer, toPublic } from "@/lib/curriculum/publicQuestion";
 import type { PassageLine, PassageMode, PassageQuestion } from "@/lib/curriculum/passage";
 import { canPicture } from "@/lib/curriculum/emoji";
 import { focusExampleWord, focusLabel, phonicsWordClass } from "@/lib/curriculum/phonicsButtons";
@@ -494,7 +494,9 @@ export function QuizRun({ questions, title, onDone, initial, onAnswer }: { quest
     // まちがえた ことばは もういちど きかせる（正しい 選択肢も みどりの わくで 見せる）
     // 改善ループ 30: さきに ならさなかった 声は、あって いても こたえた あとに きかせる
     const after = !!shown.hintAudio;
-    if ((!ok || after) && shown.audioText) { stopSpeech(); void playItemAudio(shown.audioKey, shown.audioText); }
+    // 改善ループ 50: 「えいごで どれ？」で まちがえた ときも 正解の 文を きかせる
+    const say = speechAfterAnswer(shown, shown.choices?.find((c) => c.id === q.answer)?.label);
+    if ((!ok || after) && say) { stopSpeech(); void playItemAudio(shown.audioKey, say); }
     goOn.current = () => {
       goOn.current = null;
       clearTimeout(timer.current);
