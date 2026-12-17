@@ -446,13 +446,13 @@ async function main(): Promise<number> {
   };
 
   if (has("dry-run")) {
-    const c = coverage(done);
+    const c = coverage(done), cn = coverage(done, true);
     if (!Number.isFinite(budget)) planBudget(100_000, "creator と 仮定");
     // 上限で どこまで できるか
     let acc = 0; const sim = new Set(done);
     for (const j of pending) { const c2 = ttsChars(j.text); if (acc + c2 > budget) break; acc += c2; sim.add(j.hash); }
     const c3 = coverage(sim);
-    console.log(`   いま: 音声が そろった レッスン ${c.full}（L1〜L${c.upto} まで つづけて）`);
+    console.log(`   いま: 音声が そろった レッスン ${c.full}（L1〜L${c.upto} まで つづけて）・かいわ・としょかん など いがい: ${cn.full}（L1〜L${cn.upto}）`);
     console.log(`   こんかい つくると: ${acc.toLocaleString()} 文字・そろう レッスン ${c3.full}（L1〜L${c3.upto} まで）`);
     console.log("   （dry-run: 音声は つくりません）");
     return 0;
