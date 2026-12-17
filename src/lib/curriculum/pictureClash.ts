@@ -265,6 +265,9 @@ gym,exercise,workout,training=💪 🏋 🤸
 costume=🧙 👻 🧚 👸 🤴
 yummy,delicious,tasty=🥐 🥔 🫓 🥨 🥯 🧀 🧇 🥟 🍤 🍢 🍘 🍠 🍵 ☕ 🧃 🥤
 homework=${BOOKS}
+hot=🍵 ☕ 🥵 🍜
+rain,rainy=🌨 ⛈ ☔ 💧
+wind,windy,breeze=🌫 🌬
 `;
 
 let table: Map<string, ReadonlySet<string>> | null = null;
