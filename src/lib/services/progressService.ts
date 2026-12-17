@@ -295,7 +295,11 @@ export async function submitTest(
       return { ok: true as const, score: sent.score, passed: sent.passed, passRate: a.passRate, feedback, reward, streakReward: await sentStreakReward(tx, userId, sent.takenOn, sent.createdAt), unlocksLesson: await opens(sent.passed) };
     }
     const prevAttempts = a.kind === "TREASURE" ? [] : await tx.testAttempt.findMany({ where: { userId, assessmentId: a.id } });
-    const arenaPlaysToday = a.kind === "ARENA" ? await tx.testAttempt.count({ where: { userId, source: "ARENA", takenOn: today } }) : 0;
+    // 改善ループ 62: 「1にち 5かい まで」は コインが もらえた 回だけ かぞえる（まえは 6わり に とどかず 0コインの 回も かぞえ、
+    // むずかしくて 5回 まちがえた 子は、そのあと できても 3コイン だった）
+    const arenaPlaysToday = a.kind === "ARENA"
+      ? await tx.testAttempt.count({ where: { userId, source: "ARENA", takenOn: today, score: { gte: CURRICULUM_RULES.arenaCoinMinScore } } })
+      : 0;
     // 改善ループ 52: おたからの ごほうびは 1回だけ（まえは べつの タブに のこった おなじ おたからを だすと、また 2ばいの コイン）
     const treasureDone = a.kind === "TREASURE" && (await tx.reviewAlert.findFirst({ where: { id: input.reviewAlertId ?? "", userId } }))?.status === "CLEARED";
     const reward = treasureDone ? NO_REWARD : rewardForTest({

@@ -2,7 +2,7 @@
  * コイン獲得ロジック（純粋関数）。
  * どのイベントで何コインを付与するかをここだけで決め、DB層は結果を CoinLedger に追記するだけ。
  */
-import { COIN_RULES as C } from "./config";
+import { COIN_RULES as C, CURRICULUM_RULES } from "./config";
 import { daysBetween } from "./dates";
 import type { AssessmentKind } from "./types";
 
@@ -109,7 +109,7 @@ export function rewardForTest(t: TestResultInput): Reward {
 
     case "ARENA": {
       // 周回モード: 合否ではなく「最低正答率」を満たせば毎回もらえる（ただし1日の満額回数に上限）
-      if (t.score < 0.6) return finalize([]);
+      if (t.score < CURRICULUM_RULES.arenaCoinMinScore) return finalize([]);
       const plays = t.arenaPlaysToday ?? 0;
       const base = plays < C.arenaFullRewardPlaysPerDay ? C.arenaPlay : C.arenaPlayAfterCap;
       const coins = [award(base, "ARENA_PLAY", plays < C.arenaFullRewardPlaysPerDay ? ["アリーナ周回ボーナス", "アリーナ ボーナス"] : ["アリーナ（本日の満額回数おわり）", "アリーナ（きょうの ボーナスは おわり）"])];
