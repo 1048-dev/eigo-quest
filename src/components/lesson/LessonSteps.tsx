@@ -256,14 +256,17 @@ function SchoolWriting({ items, testPoints, onDone, initial, mode, writeItems }:
   const target = core[k];
 
   const [checking, setChecking] = useState(false);
+  /** 改善ループ 40: いちど とどかなかったら、のこりは すぐ この 端末で 採点（まえは 1つごとに 8秒 なにも おきなかった） */
+  const away = useRef(false);
   const check = async () => {
     if (checking || !text.trim()) return;
     setChecking(true);
-    const res = await apiPost("/api/grade/written", GradeResponseSchema, { itemId: target.id, answer: text });
+    const res = away.current ? null : await apiPost("/api/grade/written", GradeResponseSchema, { itemId: target.id, answer: text });
     setChecking(false);
+    if (res && isUnreachable(res)) away.current = true;
     // run10 P4: サーバーに とどかない（電波が ない など）ときは この 端末で ルール採点する
     // （まえは いつも「うまく採点できなかったよ」＝ ざんねん に なっていた）
-    const r = isUnreachable(res) ? localGrade(target.text, text) : res.data;
+    const r = !res || isUnreachable(res) ? localGrade(target.text, text) : res.data;
     setRes(r);
     setLogs((l) => [...l, { itemId: target.id, skill: "WRITING", questionType: "spell", correct: r.verdict === "PASS", answer: text }]);
   };
@@ -289,7 +292,7 @@ function SchoolWriting({ items, testPoints, onDone, initial, mode, writeItems }:
             aria-label={`「${target.ja}」を えいごで かく`} {...(process.env.E2E === "1" ? { "data-e2e-answer": target.text } : {})} />
           {res && <p className={`mt-2 font-bold ${res.verdict === "PASS" ? "text-[var(--ok)]" : res.verdict === "RETRY" ? "text-[var(--coin)]" : "text-[var(--ng)]"}`}>{res.verdict === "PASS" ? "⭕ ごうかく" : res.verdict === "RETRY" ? "🟡 さいちょうせん" : "❌ ざんねん"}：{res.feedbackJa}</p>}
           <div className="mt-3 flex gap-2">
-            <button type="submit" className="btn btn-coin flex-1" disabled={checking || !text.trim()}>さいてん</button>
+            <button type="submit" className="btn btn-coin flex-1" disabled={checking || !text.trim()}>{checking ? "さいてんちゅう…" : "さいてん"}</button>
             {res && <button type="button" className="btn flex-1 bg-[var(--surface)]" onClick={() => { setK(k + 1); setText(""); setRes(null); }}>つぎ</button>}
           </div>
           </form>

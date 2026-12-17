@@ -28,6 +28,10 @@ import { checkServerEnv, freePort } from "./lib/checkServer";
 import { BUDGETS_KB } from "./bundle-budget";
 import { killStaleServers } from "./lib/staleServers";
 import { NEXT_BUILD } from "./lib/buildCmd";
+import { freeDiskMb } from "./disk-guard.mjs";
+
+/** ステップの はじめに これより 少なければ 止める（MB） */
+const MIN_DISK_MB = 700;
 
 const ROOT = path.resolve(__dirname, "..");
 const LOG_DIR = path.join(ROOT, ".data", "check-all");
@@ -240,6 +244,13 @@ async function main() {
     for (const [i, step] of chosen.entries()) {
       console.log(`\n━━━ [${i + 1}/${chosen.length}] ${step.title} ━━━`);
       const s0 = Date.now();
+      // 改善ループ 40: ディスクが いっぱいの PC で ビルドや ブラウザを はじめない（ほかの アプリの 書きこみも こわす）
+      const freeMb = freeDiskMb(ROOT);
+      if (freeMb < MIN_DISK_MB) {
+        console.log(`  ✖ ディスクの あき ${freeMb} MB（${MIN_DISK_MB} MB より 少ない）→ ここで とめる`);
+        results.push({ name: step.title, status: "FAIL", count: "", ms: 0, note: `ディスクの あき ${freeMb} MB で とめた（のこり ${chosen.length - i - 1} ステップも していない）` });
+        break;
+      }
       if (step.before) await step.before(ctx);
       const why = step.skip?.(ctx) ?? null;
       if (why) {

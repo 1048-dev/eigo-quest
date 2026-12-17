@@ -9,7 +9,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { LearningItemDef, LessonConversation } from "@/lib/domain/types";
 import type { AnswerLog } from "@/lib/services/progressService";
-import { apiPost } from "@/lib/api/client";
+import { apiPost, isUnreachable } from "@/lib/api/client";
 import { ConversationResponseSchema, type ConversationResponse } from "@/lib/api/contracts";
 import {
   GENERIC_CONVERSATION, buildSuggestions, conversationTtsLines, normalizeWords, scriptedReply, starterLine, targetStem, usedTargets,
@@ -139,6 +139,8 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
   const listenRef = useRef<{ stop: () => void } | null>(null);
   const endRef = useRef<HTMLDivElement | null>(null);
   const alive = useRef(true);
+  /** 改善ループ 40: いちど とどかなかったら、この かいわの のこりは まちうけずに この 端末の 台本で（まえは 1ターンごとに 8秒「かんがえちゅう…」） */
+  const away = useRef(false);
 
   useEffect(() => { setMicOk(isSpeechRecognitionSupported()); }, []);
   useEffect(() => { endRef.current?.scrollIntoView?.({ behavior: "smooth", block: "nearest" }); }, [bubbles.length]);
@@ -210,8 +212,9 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
     setNeedSlot(false);
     const history: ConversationTurn[] = bubbles.map(({ role, text: t }) => ({ role, text: t }));
     setBubbles((b) => [...b, { role: "child", text: said }]);
-    const r = await apiPost(endpoint.url, ConversationResponseSchema, { ...endpoint.body, history, childText: said });
-    const reply: ConversationResponse = r.ok
+    const r = away.current ? null : await apiPost(endpoint.url, ConversationResponseSchema, { ...endpoint.body, history, childText: said });
+    if (r && isUnreachable(r)) away.current = true;
+    const reply: ConversationResponse = r?.ok
       ? r.data
       : (() => {
           const s = scriptedReply({ conversation: conv, history, childText: said, maxTurns, character, lessonNo });

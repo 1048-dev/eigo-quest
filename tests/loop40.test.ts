@@ -5,7 +5,6 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import { itemsInRange } from "@/lib/curriculum";
 import { FakeDb } from "./helpers/fakePrisma";
-// @ts-expect-error 型の ない .mjs
 import { parseArgs } from "../scripts/disk-guard.mjs";
 
 const db = new FakeDb();
