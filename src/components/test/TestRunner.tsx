@@ -11,7 +11,7 @@ import { practiceItems, WrongPractice } from "./WrongPractice";
 import { Portrait } from "@/components/characters/CharacterArt";
 import { MonsterFigure } from "@/components/characters/MonsterArt";
 import { StandingFigure } from "@/components/characters/StandingArt";
-import { apiPost, isUnreachable, SAVE_TIMEOUT_MS } from "@/lib/api/client";
+import { apiPost, canResend, isUnreachable, SAVE_TIMEOUT_MS } from "@/lib/api/client";
 import { playItemAudio, stopSpeech } from "@/lib/speech/tts";
 import { OnlineRetry } from "@/components/common/OnlineRetry";
 import { AwayCard } from "@/components/common/AwayCard";
@@ -109,7 +109,7 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
       const res = await apiPost(`/api/tests/${encodeURIComponent(assessmentId)}/submit`, TestSubmitResponseSchema,
         { seed: s.seed, arenaMode, reviewAlertId, answers: next, askedKeys, learnerRef: s.offline ? lastLearner() : s.learnerRef, retry: opts.retry }, { timeoutMs: SAVE_TIMEOUT_MS });
       // 改善ループ 4: つながって はじめた テストで「offline」の 返事 ＝ サーバーの DB が いっしゅん とまった（きろくは 入って いない）→ もういちど
-      if (!isUnreachable(res) && (!keep || !res.data.offline)) return res;
+      if (!canResend(res) && (!keep || !res.data.offline)) return res;
       // FINAL 10: サーバーに つながって はじめた テストで、さいごに 電波が きれた → きろくを のこす ために「もういちど さいてん」
       // （まえは ブラウザで 採点して「きろくは のこらない」に なり、ログインした 子の ごうかく〈ボス など〉が きえて いた）
       if (keep) return null;
@@ -120,7 +120,8 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
         if (!r) { setSubmitFailed(true); return; }
         // はじめた 子と ちがう 子が えらばれて いる: きろくして いない。「つづきから」の ために こたえは のこす
         if (r.data.code === "OTHER_CHILD") { setOtherChild(true); return; }
-        clearTestResume(s.learnerRef);
+        // 改善ループ 46: さいてん できた ときだけ けす（まえは ことわられても〈合い言葉の 期限など〉ボスの 30問の こたえが きえた）
+        if (r.ok && r.data.ok) clearTestResume(s.learnerRef);
         // 改善ループ 26: はじめは 電波が なくても、いま サーバーに 入った → 「のこらないよ」と いわない
         if (!r.data.offline) setOffline(false);
         if (r.data.offline) {

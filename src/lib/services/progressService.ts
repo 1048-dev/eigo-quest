@@ -291,7 +291,7 @@ export async function submitTest(
     await recordResponses(tx, userId, logs, source, attempt.id, now);
     await grantReward(tx, userId, reward, "attempt", attempt.id);
     if (a.kind === "TREASURE" && passed && input.reviewAlertId) {
-      await tx.reviewAlert.update({ where: { id: input.reviewAlertId }, data: { status: "CLEARED", clearedAt: now } });
+      await tx.reviewAlert.updateMany({ where: { id: input.reviewAlertId, userId }, data: { status: "CLEARED", clearedAt: now } });
     }
     // 改善ループ 5: アリーナ（コインが もらえる 正答率）・おたから（ごうかく）だけの 日も べんきょうした 日。まえは れんぞくが きれ、
     // おうちの方の「最終学習」も かわらなかった（この1週間の しるしには 出て いた）。てきとうに おした だけの 日は かぞえない
@@ -372,8 +372,9 @@ export async function getOrCreateTreasureAlert(userId: string, now = new Date(),
 // run20 D: 子どもに 出す 文なので どの 学年も かなで（domain/treasureAlert.ts と おなじ 文）
 const alertMessage = (n: number) => `きみ、すこし まえに やった Lesson ${n} の たんごを わすれかけてるみたいだぞ！いま クリアすると コイン2ばい！`;
 
+/** 「あとで」。改善ループ 46: いちど ちょうせんして とどかなかった あと（ACCEPTED）も とじる（まえは その日 マップを ひらく たびに また 出た） */
 export async function dismissTreasureAlert(userId: string, alertId: string) {
-  await prisma.reviewAlert.updateMany({ where: { id: alertId, userId, status: "OFFERED" }, data: { status: "DISMISSED" } });
+  await prisma.reviewAlert.updateMany({ where: { id: alertId, userId, status: { in: ["OFFERED", "ACCEPTED"] } }, data: { status: "DISMISSED" } });
 }
 
 // ---------------------------------------------------------------------------

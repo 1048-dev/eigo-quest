@@ -163,14 +163,16 @@ export class FakeDb {
         const list = sort(rows().filter((x) => matches(x, where)), orderBy);
         return (take ? list.slice(0, take) : list).map((r) => this.project(model, r, select));
       },
-      /** by は 1つの 列・_min だけ（loadLearnedWords が つかう 形） */
-      groupBy: async ({ by, where, _min }: { by: string[]; where?: Where; _min?: Record<string, boolean> }) => {
+      /** by は 1つの 列・_min と _max だけ（loadLearnedWords・kana-mode が つかう 形） */
+      groupBy: async ({ by, where, _min, _max }: { by: string[]; where?: Where; _min?: Record<string, boolean>; _max?: Record<string, boolean> }) => {
         const out = new Map<unknown, Row>();
         for (const r of rows().filter((x) => matches(x, where))) {
           const key = r[by[0]!];
-          const g = out.get(key) ?? { [by[0]!]: key, _min: {} };
+          const g = out.get(key) ?? { [by[0]!]: key, _min: {}, _max: {} };
           const min = g._min as Row;
           for (const f of Object.keys(_min ?? {})) if (min[f] == null || cmp(r[f], min[f]) < 0) min[f] = r[f];
+          const max = g._max as Row;
+          for (const f of Object.keys(_max ?? {})) if (max[f] == null || cmp(r[f], max[f]) > 0) max[f] = r[f];
           out.set(key, g);
         }
         return [...out.values()];

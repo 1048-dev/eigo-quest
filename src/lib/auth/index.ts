@@ -84,8 +84,11 @@ export interface ResolvedLearner {
  *  2. この端末の おためし学習者（cookie。create = true なら 無ければ つくる）
  *  3. どちらも無い・DB が止まっている → none（NO_LEARNER_ID）
  * create は ルートハンドラ（cookie を書ける場所）だけ true にする。Server Component では false。
+ * 改善ループ 46: とちゅうで DB の エラー → create: false の ときだけ none。ほかは そのまま 投げる（withOffline が「とどかない」に する）。
+ * まえは none の まま つづけて いたので、DB が いっしゅん とまると ログインした 子に Lesson 1 からの マップ・コイン 0・
+ * 「まだ ひらいて いないよ」（きろくも 入らない）を「せいこう」として かえし、ログにも のこらなかった。orThrow: create: false でも 投げる
  */
-export async function resolveLearner(opts: { create?: boolean } = {}, now = new Date()): Promise<ResolvedLearner> {
+export async function resolveLearner(opts: { create?: boolean; orThrow?: boolean } = {}, now = new Date()): Promise<ResolvedLearner> {
   const none: ResolvedLearner = { userId: NO_LEARNER_ID, kind: "none" };
   try {
     if (!(await isDbUp())) return none;
@@ -107,7 +110,8 @@ export async function resolveLearner(opts: { create?: boolean } = {}, now = new 
     }
     const trial = opts.create === false ? await currentTrialLearner() : await getOrCreateTrialLearner(now);
     return trial ? { userId: trial.id, kind: "trial" } : none;
-  } catch {
+  } catch (e) {
+    if (opts.orThrow ?? opts.create !== false) throw e;
     return none;
   }
 }

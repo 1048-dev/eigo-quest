@@ -67,7 +67,8 @@ describe("DB が いっしゅん とまった とき", () => {
   it("えらんだ 子の かわりに おためし学習者を つくらない", async () => {
     const kid = await loginWithChild();
     blips = 1;
-    expect((await resolveLearner({ create: true })).kind).toBe("none");
+    // 改善ループ 46: 「だれでもない」で つづけずに 投げる（withOffline が「とどかない」に する）
+    await expect(resolveLearner({ create: true })).rejects.toThrow();
     expect(db.table("user").filter((u) => u.isTrial)).toHaveLength(0);
     expect(await resolveLearner({ create: true })).toEqual({ userId: kid, kind: "child" });
   });

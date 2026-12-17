@@ -86,6 +86,9 @@ export function isUnreachable(r: { ok: boolean; status: number }): boolean {
   return !r.ok && (r.status === 0 || r.status >= 500 || r.status === 200);
 }
 
+/** 改善ループ 46: きろくを おくった ときに「とどかなかった」と おなじく もういちど おくれる もの（こみあって いる・時間ぎれ も） */
+export const canResend = (r: { ok: boolean; status: number }): boolean => isUnreachable(r) || r.status === 408 || r.status === 429;
+
 export interface RequestOptions { timeoutMs?: number; retries?: number }
 
 export async function apiRequest<S extends z.ZodTypeAny>(url: string, schema: S, init?: RequestInit, opts: RequestOptions = {}): Promise<ApiResult<z.output<S>>> {

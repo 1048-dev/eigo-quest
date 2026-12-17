@@ -3,6 +3,7 @@ import { resolveLearner } from "@/lib/auth";
 import { learnerMismatch } from "@/lib/auth/learnerRef";
 import { checkDailyLessonLimit } from "@/lib/services/dailyLimit";
 import { mergeRewards, publicReward } from "@/lib/domain/coins";
+import { clipAnswer } from "@/lib/domain/clipAnswer";
 import { submitTest } from "@/lib/services/progressService";
 import { jsonError, jsonOk, readJsonBody, withOffline } from "@/lib/api/server";
 import { offlineTestSubmit } from "@/lib/offline/tests";
@@ -16,7 +17,7 @@ const Body = z.object({
   learnerRef: z.string().max(40).optional(),
   askedKeys: z.array(z.string().max(20)).max(60).optional(),
   retry: z.boolean().optional(),
-  answers: z.array(z.object({ questionId: z.string(), value: z.string().max(200), responseMs: z.number().int().optional() })).max(60),
+  answers: z.array(z.object({ questionId: z.string(), value: z.string().transform(clipAnswer), responseMs: z.number().int().optional() })).max(60),
 });
 
 /** POST /api/tests/:id/submit — 採点（選択式＋AI筆記採点）・解説（救済措置）・コイン付与 */

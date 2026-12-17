@@ -16,7 +16,7 @@ import { Flashcards, PassageReading, Phonics, Pronunciation, QuizRun, SchoolExpr
 import { gradeBand } from "@/lib/curriculum/stages";
 import { ConversationStep } from "@/components/lesson/ConversationStep";
 import { StandingFigure } from "@/components/characters/StandingArt";
-import { apiPost, isUnreachable, SAVE_TIMEOUT_MS } from "@/lib/api/client";
+import { apiPost, canResend, SAVE_TIMEOUT_MS } from "@/lib/api/client";
 import { OnlineRetry } from "@/components/common/OnlineRetry";
 import { hasAccountMark } from "@/lib/auth/accountMark";
 import { OtherChildCard } from "@/components/common/OtherChildCard";
@@ -167,7 +167,7 @@ export function LessonPlayer({ data, offline: offlineAtStart, initial }: { data:
     // 電波が きれた ときと おなじく「もういちど おくる」（まえは「クリア！」と 出て きろくが きえて いた）
     // 改善ループ 26: ログインした 子は、はじめから 電波が なかった レッスンでも おなじ（まえは「クリア！」と 出て きろくが 入らなかった）
     const keep = !offline || hasAccountMark();
-    if (!r || isUnreachable(r) || (keep && r.data.offline)) {
+    if (!r || canResend(r) || (keep && r.data.offline)) {
       // FINAL 10: サーバーに つながって はじめた レッスンで、さいごに 電波が きれた → すぐに「きろくは のこらない」に せず、
       // 「もういちど おくる」（電波が もどったら 自動でも）。2回 おくっても サーバーは「クリアずみ」として あつかう
       if (r && keep) { setSaveFailed({ logs: all, speedBest, conversationFinished }); return; }

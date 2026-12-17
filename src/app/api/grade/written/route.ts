@@ -5,8 +5,9 @@ import { jsonError, jsonOk, readJsonBody, withOffline } from "@/lib/api/server";
 import { aiAllowed } from "@/lib/conversation/aiBudget";
 import { gradeLocally } from "@/lib/grading/localGrader";
 import type { GradeResponse } from "@/lib/api/contracts";
+import { clipAnswer } from "@/lib/domain/clipAnswer";
 
-const Body = z.object({ itemId: z.string(), answer: z.string().max(200), strictness: z.enum(["lenient", "school"]).default("lenient") });
+const Body = z.object({ itemId: z.string(), answer: z.string().transform(clipAnswer), strictness: z.enum(["lenient", "school"]).default("lenient") });
 
 /** POST /api/grade/written — レッスン中のスペル練習の即時採点（合格・再挑戦・不正解＋やさしいアドバイス） */
 export const POST = withOffline("grade", async (req) => {

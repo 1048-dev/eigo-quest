@@ -3,6 +3,7 @@ import { resolveLearner } from "@/lib/auth";
 import { learnerMismatch } from "@/lib/auth/learnerRef";
 import { checkDailyLessonLimit } from "@/lib/services/dailyLimit";
 import { mergeRewards, publicReward } from "@/lib/domain/coins";
+import { clipAnswer } from "@/lib/domain/clipAnswer";
 import { completeLesson } from "@/lib/services/progressService";
 import { jsonError, jsonOk, readJsonBody, withOffline } from "@/lib/api/server";
 import { offlineLessonComplete } from "@/lib/offline";
@@ -24,7 +25,7 @@ const Body = z.object({
     score: z.number().min(0).max(1).optional(),
     responseMs: z.number().int().nonnegative().optional(),
     playbackRate: z.number().optional(),
-    answer: z.string().max(200).optional(),
+    answer: z.string().transform(clipAnswer).optional(),
   })).max(200).default([]),
 });
 

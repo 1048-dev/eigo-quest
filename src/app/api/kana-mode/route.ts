@@ -1,4 +1,4 @@
-import { currentParent, resolveLearner } from "@/lib/auth";
+import { loadParent, resolveLearner } from "@/lib/auth";
 import { prisma } from "@/lib/db";
 import { jsonOk, withOffline } from "@/lib/api/server";
 import { isKanaLesson } from "@/lib/kana";
@@ -21,12 +21,13 @@ async function currentLessonOf(userIds: string[]): Promise<Map<string, number>> 
  *  - DB に つながらない → L1（かな。ブラウザの きろくで 画面が きめなおす）
  */
 export const GET = withOffline("kana-mode", async () => {
-  const learner = await resolveLearner({ create: false });
+  // 改善ループ 46: DB が いっしゅん とまった →「わからない」（まえは L1 と こたえ、5・6年の 画面が ぜんぶ かなに なった）
+  const learner = await resolveLearner({ create: false, orThrow: true });
   let currentLesson = 1;
   if (learner.kind === "child") {
     currentLesson = (await currentLessonOf([learner.userId])).get(learner.userId) ?? 1;
   } else {
-    const ctx = await currentParent();
+    const ctx = await loadParent();
     if (ctx) {
       const kids = await prisma.user.findMany({ where: { parentId: ctx.parent.id }, select: { id: true } });
       if (kids.length) currentLesson = Math.min(...(await currentLessonOf(kids.map((k) => k.id))).values());
