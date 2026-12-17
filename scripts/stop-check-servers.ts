@@ -45,6 +45,10 @@ for (const { port, pid } of listeners()) {
 }
 if (!process.argv.includes("--keep-db")) {
   const r = spawnSync("docker", ["ps", "-q", "--filter", "name=^eq-check-db$"], { encoding: "utf8" });
-  if (r.status === 0 && r.stdout.trim()) { spawnSync("docker", ["rm", "-f", "eq-check-db"], { stdio: "ignore" }); console.log("✔ eq-check-db を けした"); }
+  if (r.status === 0 && r.stdout.trim()) {
+    const rm = spawnSync("docker", ["rm", "-f", "eq-check-db"], { encoding: "utf8" });
+    // 改善ループ 40: まえは けせなくても「けした」と 出て いた
+    console.log(rm.status === 0 ? "✔ eq-check-db を けした" : `✖ eq-check-db を けせなかった（のこって いる）: ${(rm.stderr ?? "").trim().split(/\r?\n/)[0].slice(0, 160)}`);
+  }
 }
 console.log("のこった 確認用 サーバー:", listeners().length);
