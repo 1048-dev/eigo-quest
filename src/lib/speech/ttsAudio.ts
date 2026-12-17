@@ -151,6 +151,17 @@ export function stopTtsAudio(): void {
   current = null;
 }
 
+/**
+ * 改善ループ 44: 電波は あるのに mp3 が とどかない とき、ブラウザの 声に かわるまで だまって いる 時間。
+ * まえは いつも 20秒（先生の 30 パートが ぜんぶ 20秒ずつ だまる）。いちど とどかなかったら、つぎに とどくまでは みじかく まつ。
+ * ブラウザの 声が ない（LINE の 中の ブラウザ など）ときは かわりが ないので、いままでどおり 20秒
+ */
+let stalled = false;
+export function noDataMs(hasBrowserVoice: boolean, stalledBefore: boolean): number {
+  if (!hasBrowserVoice) return 20_000;
+  return stalledBefore ? 6_000 : 10_000;
+}
+
 export interface TtsPlayback {
   /** さいごまで ならせたら true。とめられた → true（読み上げに もどさない）。ならせない → false */
   done: Promise<boolean>;
@@ -173,6 +184,9 @@ export function playTtsUrl(url: string, rate = 1): TtsPlayback {
   let finished = false;
   let stopped = false;
   let started = false;
+  /** いちじ停止した（音が はじまる まえに とめると play() が AbortError に なる。それは「ならせない」では ない） */
+  let held = false;
+  const pausedError = (e: unknown) => held && (e as { name?: string } | null)?.name === "AbortError";
   let safety: ReturnType<typeof setTimeout> | undefined;
   const finish = (ok: boolean) => {
     if (finished) return;
@@ -188,8 +202,14 @@ export function playTtsUrl(url: string, rate = 1): TtsPlayback {
   const arm = () => {
     clearTimeout(safety);
     const d = Number.isFinite(a.duration) && a.duration > 0 ? a.duration : 0;
-    const ms = d ? ((d - (a.currentTime || 0)) / Math.max(0.5, rate)) * 1000 * 1.6 + 4000 : 20_000;
-    safety = setTimeout(() => finish(started), ms);
+    const ms = d ? ((d - (a.currentTime || 0)) / Math.max(0.5, rate)) * 1000 * 1.6 + 4000 : noDataMs(typeof window !== "undefined" && !!window.speechSynthesis, stalled);
+    safety = setTimeout(() => {
+      if (finished) return;
+      if (!d) stalled = true;
+      // 改善ループ 44: <audio> も とめる。まえは あとから mp3 が とどくと、ブラウザの 声と 2つ いっしょに なり、マイクにも 入った
+      try { a.pause(); } catch { /* */ }
+      finish(started);
+    }, ms);
   };
   const me = {
     stop: () => { stopped = true; try { a.pause(); } catch { /* */ } finish(true); },
@@ -202,11 +222,11 @@ export function playTtsUrl(url: string, rate = 1): TtsPlayback {
   (a as HTMLAudioElement & { preservesPitch?: boolean }).preservesPitch = true;
   a.onended = () => finish(true);
   a.onerror = () => finish(started && a.currentTime > 0.3);
-  a.onloadedmetadata = () => { a.playbackRate = rate; arm(); };
+  a.onloadedmetadata = () => { stalled = false; a.playbackRate = rate; if (!held) arm(); };
   arm();
   try {
     const p = a.play();
-    if (p && typeof p.then === "function") p.then(() => { started = true; }, () => finish(false));
+    if (p && typeof p.then === "function") p.then(() => { started = true; }, (e: unknown) => { if (!pausedError(e)) finish(false); });
     else started = true;
   } catch {
     finish(false);
@@ -214,8 +234,13 @@ export function playTtsUrl(url: string, rate = 1): TtsPlayback {
   return {
     done,
     stop: me.stop,
-    pause: () => { clearTimeout(safety); if (current === me) try { a.pause(); } catch { /* */ } },
-    resume: () => { if (!finished && current === me) { arm(); a.play().catch(() => finish(true)); } },
+    pause: () => { held = true; clearTimeout(safety); if (current === me) try { a.pause(); } catch { /* */ } },
+    resume: () => {
+      if (finished || current !== me) return;
+      held = false;
+      arm();
+      a.play().then(() => { started = true; }, (e: unknown) => { if (!pausedError(e)) finish(started); });
+    },
     position: () => (current === me ? { t: a.currentTime || 0, d: Number.isFinite(a.duration) ? a.duration : 0 } : { t: 0, d: 0 }),
     wasStopped: () => stopped,
   };

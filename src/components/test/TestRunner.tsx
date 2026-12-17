@@ -12,7 +12,7 @@ import { Portrait } from "@/components/characters/CharacterArt";
 import { MonsterFigure } from "@/components/characters/MonsterArt";
 import { StandingFigure } from "@/components/characters/StandingArt";
 import { apiPost, isUnreachable, SAVE_TIMEOUT_MS } from "@/lib/api/client";
-import { playItemAudio } from "@/lib/speech/tts";
+import { playItemAudio, stopSpeech } from "@/lib/speech/tts";
 import { OnlineRetry } from "@/components/common/OnlineRetry";
 import { AwayCard } from "@/components/common/AwayCard";
 import { hasAccountMark } from "@/lib/auth/accountMark";
@@ -84,6 +84,7 @@ export function TestRunner({ assessmentId, arenaMode, reviewAlertId, initial }: 
     }).catch((e) => { if (!reloadOnce(e)) setStartFailed(true); }); // ブラウザで 問題を 作る データも とどかない（まえは「じゅんびちゅう…」の まま）
   }, [assessmentId, arenaMode, reviewAlertId, mode, resumeKey]);
 
+  useEffect(() => () => stopSpeech(), []); // 解説の 🔊 が マップに もどった あとも なりつづけない
   useKeepAwake(!!session && !result && !resume);
   const preset = !!initial;
   useEffect(() => { if (!preset) start(); }, [start, preset]);

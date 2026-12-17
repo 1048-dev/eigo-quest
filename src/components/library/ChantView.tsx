@@ -81,7 +81,7 @@ export function ChantView({ chant, state, initial }: { chant: Chant; state: Libr
       <div className="card p-3">
         <ReadAlongText lines={chant.lines} reader={reader} showJa={showJa} big />
         <div className="mt-2 text-right">
-          <ReportEnglishButton page="library" segmentId={`chant:${chant.id}:${reader.lineIdx >= 0 ? reader.lineIdx : "all"}`} text={chant.lines[reader.lineIdx]?.en} />
+          <ReportEnglishButton page="library" segmentId={`chant:${chant.id}:${reader.lineIdx >= 0 ? reader.lineIdx : "all"}`} text={chant.lines[reader.lineIdx]?.en} onOpenChange={(open) => { if (open) reader.stop(); }} />
         </div>
       </div>
 

@@ -94,7 +94,7 @@ export function StoryView({ story, state, initial }: { story: Story; state: Libr
             <ReadAlongText lines={story.lines} reader={reader} showJa={ja} />
             <div className="mt-2 text-right">
               {/* さいごに よんだ（タップした）文を いっしょに 送る */}
-              <ReportEnglishButton page="library" segmentId={`story:${story.id}:${reader.lineIdx >= 0 ? reader.lineIdx : "all"}`} text={story.lines[reader.lineIdx]?.en} />
+              <ReportEnglishButton page="library" segmentId={`story:${story.id}:${reader.lineIdx >= 0 ? reader.lineIdx : "all"}`} text={story.lines[reader.lineIdx]?.en} onOpenChange={(open) => { if (open) reader.stop(); }} />
             </div>
           </div>
 

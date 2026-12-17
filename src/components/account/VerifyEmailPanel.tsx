@@ -7,8 +7,9 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { AccountHeader, FormMessage } from "@/components/account/Form";
 import { AuthResultResponseSchema, MailTokenStatusResponseSchema } from "@/lib/api/contracts";
+import { isUnreachable } from "@/lib/api/client";
 import { codeOf, isAccountOffline, notifyAccountChanged, sendJson } from "@/lib/auth/client";
-import { INVALID_EMAIL_LINK_JA } from "@/lib/auth/recoveryMessages";
+import { EMAIL_MAYBE_DONE_JA, INVALID_EMAIL_LINK_JA } from "@/lib/auth/recoveryMessages";
 import { takeTokenFromUrl } from "./ResetPasswordForm";
 
 type Phase = "checking" | "invalid" | "confirm" | "done" | "offline";
@@ -37,13 +38,17 @@ export function VerifyEmailPanel() {
     });
   }, []);
 
+  /** 1回でも 返事が とどかなかった（改善ループ 44。ResetPasswordForm と おなじ） */
+  const lost = useRef(false);
   const confirm = async () => {
     setError(null);
     setBusy(true);
     const r = await sendJson("POST", "/api/auth/email/confirm", AuthResultResponseSchema, { token });
     setBusy(false);
     if (r.ok && r.data.ok) { setDone(r.data.messageJa); setPhase("done"); notifyAccountChanged(); return; }
+    if (lost.current && ["INVALID_TOKEN", "HAS_EMAIL"].includes(codeOf(r) ?? "")) { setDone(EMAIL_MAYBE_DONE_JA); setPhase("done"); notifyAccountChanged(); return; }
     if (codeOf(r) === "INVALID_TOKEN") { setPhase("invalid"); return; }
+    if (isUnreachable(r)) lost.current = true;
     setError(r.error ?? "確認できませんでした。時間をおいてもう一度お試しください。");
   };
 

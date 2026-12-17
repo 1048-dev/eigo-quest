@@ -4,17 +4,23 @@
  * おすと ひとこと（かかなくても OK）を 書く 小さな まどが ひらき、「おくる」で 報告する。
  * オフラインでも この 端末に のこして あとで 送る（src/lib/englishReport/client.ts）。
  */
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { reportEnglish, startEnglishReportRetry, type ReportInput } from "@/lib/englishReport/client";
 import { useK } from "@/lib/kana/KanaMode";
 
 type Phase = "idle" | "open" | "sending" | "done";
 
-export function ReportEnglishButton({ page, lessonNo, segmentId, text, tone = "light", className = "" }: ReportInput & { tone?: "light" | "dark"; className?: string }) {
+export function ReportEnglishButton({ page, lessonNo, segmentId, text, tone = "light", className = "", onOpenChange }: ReportInput & {
+  tone?: "light" | "dark"; className?: string;
+  /** 改善ループ 44: まどが ひらいた（true）・おくった / やめた（false）。声が すすむ 画面は ひらいて いる あいだ とめる（すすむと まどが とじて、書いた ことが きえた） */
+  onOpenChange?: (open: boolean) => void;
+}) {
   const [phase, setPhase] = useState<Phase>("idle");
   const [comment, setComment] = useState("");
   const [queued, setQueued] = useState(false);
   const k = useK();
+  const alive = useRef(true);
+  useEffect(() => { alive.current = true; return () => { alive.current = false; }; }, []);
 
   useEffect(() => {
     startEnglishReportRetry();
@@ -29,7 +35,7 @@ export function ReportEnglishButton({ page, lessonNo, segmentId, text, tone = "l
 
   if (phase === "idle") {
     return (
-      <button type="button" className={`inline-flex min-h-8 items-center px-1 text-xs font-bold underline decoration-dotted underline-offset-2 ${ink} ${className}`} onClick={() => setPhase("open")} data-testid="report-english">
+      <button type="button" className={`inline-flex min-h-8 items-center px-1 text-xs font-bold underline decoration-dotted underline-offset-2 ${ink} ${className}`} onClick={() => { setPhase("open"); onOpenChange?.(true); }} data-testid="report-english">
         🤔 {k("この英語、へん？", "この えいご、へん？")}
       </button>
     );
@@ -45,8 +51,10 @@ export function ReportEnglishButton({ page, lessonNo, segmentId, text, tone = "l
   const send = async () => {
     setPhase("sending");
     const out = await reportEnglish({ page, lessonNo, segmentId, text, comment });
+    if (!alive.current) return; // おくって いる あいだに べつの 画面へ いった
     setQueued(out !== "sent");
     setPhase("done");
+    onOpenChange?.(false);
   };
 
   return (
@@ -65,7 +73,7 @@ export function ReportEnglishButton({ page, lessonNo, segmentId, text, tone = "l
         />
       </label>
       <div className="mt-1 flex justify-end gap-2">
-        <button type="button" className="rounded-lg border border-[var(--ink-2)]/40 px-3 py-1 text-xs font-bold" onClick={() => setPhase("idle")} disabled={phase === "sending"}>やめる</button>
+        <button type="button" className="rounded-lg border border-[var(--ink-2)]/40 px-3 py-1 text-xs font-bold" onClick={() => { setPhase("idle"); onOpenChange?.(false); }} disabled={phase === "sending"}>やめる</button>
         <button type="button" className="rounded-lg bg-[#2f7de1] px-3 py-1 text-xs font-black text-white disabled:opacity-60" onClick={() => void send()} disabled={phase === "sending"} data-testid="report-english-send">
           {phase === "sending" ? "おくっています…" : "おくる"}
         </button>

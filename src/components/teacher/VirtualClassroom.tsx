@@ -182,14 +182,20 @@ function useMicMeter(): MicApi {
   const [level, setLevel] = useState(0);
   const [error, setError] = useState("");
   const stopRef = useRef<() => void>(() => {});
+  /** 改善ループ 44: マイクを まって いる あいだに 画面を はなれた → とどいた マイクは すぐ はなす（まえは つきっぱなし） */
+  const gone = useRef(false);
+  const asking = useRef(false);
   const stop = () => { stopRef.current(); stopRef.current = () => {}; setOn(false); setLevel(0); };
-  useEffect(() => () => stopRef.current(), []);
+  useEffect(() => { gone.current = false; return () => { gone.current = true; stopRef.current(); }; }, []);
   const toggle = async () => {
     if (on) { stop(); return; }
+    if (asking.current) return; // つづけて おしても マイクは 1つ
+    asking.current = true;
     setError("");
     try {
       if (!navigator.mediaDevices?.getUserMedia) throw new Error("no mic");
       const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+      if (gone.current) { stream.getTracks().forEach((tr) => tr.stop()); return; }
       const Ctx = window.AudioContext ?? (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
       if (!Ctx) throw new Error("no audio");
       const ctx = new Ctx();
@@ -215,6 +221,8 @@ function useMicMeter(): MicApi {
     } catch {
       setError("マイクは つかわなくても だいじょうぶ！");
       setOn(false);
+    } finally {
+      asking.current = false;
     }
   };
   return { on, level, error, toggle: () => void toggle() };
@@ -321,6 +329,19 @@ export function VirtualClassroom({ lesson, partner, teacherName, onDone, items, 
       controls.speakDone(s.index);
     },
   };
+  // 改善ループ 44:「この えいご、へん？」を 書いて いる あいだは 先生を とめる（まえは 数秒で つぎの パートに うつり、書いた ことが きえた）。おわったら つづき
+  const heldForReport = useRef(false);
+  const pausedNow = useRef(state.paused); // おくって いる あいだに ▶ を おす ことが あるので、いまの 値を 見る
+  pausedNow.current = state.paused;
+  const onReport = (open: boolean) => {
+    if (open) {
+      heldForReport.current = !pausedNow.current;
+      if (heldForReport.current) controls.togglePause();
+      return;
+    }
+    if (heldForReport.current && pausedNow.current) controls.togglePause();
+    heldForReport.current = false;
+  };
   const [sub, setSub] = useState<SubMode>(initial?.sub ?? "both");
   const mic = useMicMeter();
   const seg = timeline.segments[state.index];
@@ -369,7 +390,7 @@ export function VirtualClassroom({ lesson, partner, teacherName, onDone, items, 
           <>
             {showEn && <p className="text-base font-bold leading-snug text-white sm:text-lg" lang="en">{seg.subtitleEn}</p>}
             {showJa && <p className="mt-0.5 text-sm leading-snug text-[#ffe9b0]" lang="ja">{seg.subtitleJa}</p>}
-            <ReportEnglishButton page="teacher" lessonNo={lesson.lessonNo} segmentId={`teacher:${state.index}:${seg.kind}`} text={seg.subtitleEn || undefined} tone="dark" className="mt-1" />
+            <ReportEnglishButton page="teacher" lessonNo={lesson.lessonNo} segmentId={`teacher:${state.index}:${seg.kind}`} text={seg.subtitleEn || undefined} tone="dark" className="mt-1" onOpenChange={onReport} />
           </>
         ) : (
           <p className="pt-4 text-xs text-white/50">{sub === "off" && started ? "じまく なし" : "じまく"}</p>

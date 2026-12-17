@@ -10,8 +10,9 @@ import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { AccountHeader, FormMessage, PasswordField } from "@/components/account/Form";
 import { AuthResultResponseSchema, MailTokenStatusResponseSchema, PASSWORD_RULES_JA } from "@/lib/api/contracts";
+import { isUnreachable } from "@/lib/api/client";
 import { codeOf, isAccountOffline, notifyAccountChanged, passwordChecks, sendJson } from "@/lib/auth/client";
-import { INVALID_RESET_LINK_JA } from "@/lib/auth/recoveryMessages";
+import { INVALID_RESET_LINK_JA, RESET_MAYBE_DONE_JA } from "@/lib/auth/recoveryMessages";
 
 /** URL の ?token= を読んで 消す（ブラウザだけ） */
 export function takeTokenFromUrl(): string | null {
@@ -25,7 +26,7 @@ export function takeTokenFromUrl(): string | null {
   return token;
 }
 
-type Phase = "checking" | "invalid" | "form" | "offline";
+type Phase = "checking" | "invalid" | "maybe" | "form" | "offline";
 
 export function ResetPasswordForm() {
   const router = useRouter();
@@ -37,6 +38,8 @@ export function ResetPasswordForm() {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const checks = passwordChecks(pw);
+  /** この 画面で 1回でも 返事が とどかなかった（サーバーでは できて いるかも しれない） */
+  const lost = useRef(false);
 
   // 開発中の StrictMode では effect が2回動く。2回目は URL に もう token が無いので、1回だけにする
   const started = useRef(false);
@@ -67,7 +70,9 @@ export function ResetPasswordForm() {
       router.replace("/login?reset=1");
       return;
     }
-    if (codeOf(r) === "INVALID_TOKEN") { setPhase("invalid"); return; }
+    // 改善ループ 44: まえは できて いるのに「このリンクは使えません」と 出て、はじめから やりなおしに なった
+    if (codeOf(r) === "INVALID_TOKEN") { setPhase(lost.current ? "maybe" : "invalid"); return; }
+    if (isUnreachable(r)) lost.current = true;
     setError(r.error ?? "再設定できませんでした。時間をおいてもう一度お試しください。");
   };
 
@@ -84,6 +89,12 @@ export function ResetPasswordForm() {
         <section className="card rpg-rivets space-y-4 p-5">
           <FormMessage error={error ?? INVALID_RESET_LINK_JA} />
           <Link href="/forgot-password" className="btn btn-coin block text-center">もう一度メールを送る</Link>
+        </section>
+      )}
+      {phase === "maybe" && (
+        <section className="card rpg-rivets space-y-4 p-5">
+          <FormMessage ok={RESET_MAYBE_DONE_JA} />
+          <Link href="/login" className="btn btn-coin block text-center">ログイン画面へ</Link>
         </section>
       )}
       {phase === "form" && (
