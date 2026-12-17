@@ -9,6 +9,7 @@ import { ChantView } from "@/components/library/ChantView";
 import { loadChant } from "@/lib/library/catalog";
 import { loadLibraryState, type LibraryState } from "@/lib/library/client";
 import { AwayCard } from "@/components/common/AwayCard";
+import { hasAccountMark } from "@/lib/auth/accountMark";
 import { reloadOnce } from "@/lib/device/freshPage";
 import type { Chant } from "@/lib/library/types";
 
@@ -31,6 +32,8 @@ export default function ChantPage() {
 
   if (failed) return <AwayCard testId="load-failed" note="うたを よみこめなかったよ。" back={{ href: "/library", label: "としょかんへ もどる" }} />;
   if (chant === undefined || !state) return <p className="rpg-title p-8 text-center text-xl">うたを よみこみちゅう…</p>;
+  // 改善ループ 43: ログインした 子に「🔒 Lesson ○ を クリアすると ひらくよ」を 見せない（電波が ないと クリアした レッスンが わからない）
+  if (state.offline && hasAccountMark()) return <AwayCard testId="page-away" note="いままでの きろくは ちゃんと のこって いるよ。" back={{ href: "/library", label: "としょかんへ もどる" }} />;
   if (!chant) {
     return (
       <div className="card p-6 text-center">

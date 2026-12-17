@@ -41,3 +41,6 @@ export function choiceSpeech(item: Pick<ChoiceItem, "prompt" | "skill">, choice:
   if (item.skill !== "reading" || !item.prompt || !/\(\s*\)/.test(item.prompt)) return choice;
   return item.prompt.replace(/\(\s*\)/, choice).replace(/\b[AB]:\s*/g, "").replace(/\s+/g, " ").trim();
 }
+
+/** はなす 問題: きこえた ことばを いまの こたえに つなぐ（長さは サーバーと おなじ 400字まで） */
+export const joinSpoken = (before: string, text: string) => [before.trim(), text.trim()].filter(Boolean).join(" ").slice(0, 400);

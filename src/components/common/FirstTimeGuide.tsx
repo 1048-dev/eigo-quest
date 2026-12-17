@@ -7,7 +7,7 @@
  */
 import { useEffect, useState } from "react";
 import { EmmaFace } from "@/components/lesson/EmmaFace";
-import { speak } from "@/lib/speech/tts";
+import { speak, stopSpeech } from "@/lib/speech/tts";
 
 export const GUIDE_STORE = "eq-first-guide-v1";
 
@@ -31,6 +31,8 @@ export function FirstTimeGuide({ lessonsCleared, learnerRef }: { lessonsCleared:
       setOpen(lessonsCleared === 0 && !localStorage.getItem(store));
     } catch { /* ストレージが つかえない ときは 出さない */ }
   }, [lessonsCleared, store]);
+  // 改善ループ 43: つぎの カード・レッスンへ うつっても まえの カードを よみつづけ、🔊 を なんども おすと 順番まちに なって いた
+  useEffect(() => () => stopSpeech(), [i, open]);
   const close = () => {
     setOpen(false);
     try { localStorage.setItem(store, "1"); } catch { /* なにも しない */ }
@@ -55,7 +57,7 @@ export function FirstTimeGuide({ lessonsCleared, learnerRef }: { lessonsCleared:
       </div>
       {/* FINAL 10: 文字が 大きい スマホでは 2だんに（はみ出さない） */}
       <div className="mt-3 flex flex-wrap gap-2">
-        <button type="button" className="btn bg-[var(--surface)] px-3" onClick={() => void speak(s.text.replace(/[🔊🎤]/gu, ""), 1, "ja-JP")} aria-label="エマせんせいの ことばを きく">🔊</button>
+        <button type="button" className="btn bg-[var(--surface)] px-3" onClick={() => { stopSpeech(); void speak(s.text.replace(/[🔊🎤]/gu, ""), 1, "ja-JP"); }} aria-label="エマせんせいの ことばを きく">🔊</button>
         {i > 0 && <button type="button" className="btn bg-[var(--surface)] px-3" onClick={() => setI(i - 1)}>◀ もどる</button>}
         {last
           ? <button type="button" className="btn btn-primary flex-1" onClick={close}>はじめよう！</button>

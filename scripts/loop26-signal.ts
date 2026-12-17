@@ -158,8 +158,8 @@ async function main() {
 
     await run("pagesAway", async () => {
       const c = await child(120);
-      const s = await signal(c.ctx, /\/api\/(map|dashboard|library|monsters)(\?|$)/);
-      for (const p of ["/dashboard", "/arena", "/stickers", "/library", "/gacha"]) {
+      const s = await signal(c.ctx, /\/api\/(map|dashboard|library|monsters|yearly)(\?|$)/);
+      for (const p of ["/dashboard", "/arena", "/stickers", "/library", "/gacha", "/yearly", "/library/story/s1-01", "/library/chant/c-01", "/library/talk/t-animals"]) {
         await c.page.goto(server.base + p, { waitUntil: "load" });
         const away = await c.page.getByTestId("page-away").waitFor({ timeout: 8_000 }).then(() => true, () => false);
         const text = (await bodyText(c.page)).replace(/\s+/g, " ");

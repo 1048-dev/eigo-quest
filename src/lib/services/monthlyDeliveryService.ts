@@ -17,6 +17,7 @@ import path from "node:path";
 import type { Prisma } from "@prisma/client";
 import { prisma } from "@/lib/db";
 import { hashToken, isWellFormedToken, newToken } from "@/lib/auth/session";
+import { localDate } from "@/lib/domain/dates";
 import { acquireLock } from "@/lib/auth/rateLimit";
 import { buildMonthlyReport, monthDayRange, monthOf, previousMonth, type MonthlyReport, type ReportSummary } from "@/lib/report/monthlyReport";
 import { renderReportPdf, type ReportRenderer } from "@/lib/report/pdf";
@@ -74,7 +75,11 @@ export async function buildReportForChild(childId: string, month: string, now = 
     loadLearnedWords(childId),
     prisma.testAttempt.findMany({ where: { userId: childId, takenOn: monthDayRange(month) }, select: { assessmentId: true, passed: true, takenOn: true, source: true } }),
   ]);
-  return buildMonthlyReport({ child, month, completedLessons, attempts, mastery: result, words, now });
+  // 改善ループ 43: now より あとの きろくは 入れない。まえは リンクを 20日 あとに ひらくと、その日までの レッスンで 作られ、
+  // ページの 数・いっしょに とどいた ワークブックの 番号と PDF が ちがって いた
+  const today = localDate(now);
+  const until = <K,>(m: ReadonlyMap<K, string>) => new Map([...m].filter(([, day]) => day <= today));
+  return buildMonthlyReport({ child, month, completedLessons: until(completedLessons), attempts: attempts.filter((a) => a.takenOn <= today), mastery: result, words: until(words), now });
 }
 
 interface PreparedPackage {
@@ -448,6 +453,11 @@ export function deliveryFileFor(view: DeliveryView, fileId: string): ResolvedDel
   return null;
 }
 
+/** 送った ときの 要約（古い 記録に ない 項目は のぞく） */
+function savedNumbers(s: ReportSummary | null): Partial<ReportSummary> {
+  return Object.fromEntries(Object.entries(s ?? {}).filter(([, v]) => v !== undefined && v !== null));
+}
+
 /**
  * 学習レポートの PDF を その場で 作る（置き場所に 置かない）。
  * トークンの あとで もう一度 「その子が いまも その家の 子か」を 確かめる（ちがう・消えた → null = 404）。
@@ -458,7 +468,8 @@ export async function renderDeliveryReport(view: DeliveryView, deps: Pick<Delive
   if (!child || child.parentId !== view.parentId) return null;
   const report = await buildReportForChild(view.childId, view.month, view.createdAt);
   if (!report) return null;
-  return (await (deps.renderReport ?? renderReportPdf)(report)).bytes;
+  // 送った ときに のこした 数（連続日数・思い出せる 割合 など、あとから 計算しなおせない もの）は それを つかう
+  return (await (deps.renderReport ?? renderReportPdf)({ ...report, ...savedNumbers(view.summary) })).bytes;
 }
 
 /**

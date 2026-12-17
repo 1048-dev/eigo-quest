@@ -9,6 +9,7 @@ import { TalkView } from "@/components/library/TalkView";
 import { loadTalkTheme } from "@/lib/library/catalog";
 import { loadLibraryState, type LibraryState } from "@/lib/library/client";
 import { AwayCard } from "@/components/common/AwayCard";
+import { hasAccountMark } from "@/lib/auth/accountMark";
 import { reloadOnce } from "@/lib/device/freshPage";
 import type { TalkTheme } from "@/lib/library/types";
 
@@ -32,6 +33,8 @@ export default function TalkPage() {
 
   if (failed) return <AwayCard testId="load-failed" note="フリートークを よみこめなかったよ。" back={{ href: "/library", label: "としょかんへ もどる" }} />;
   if (theme === undefined || !state) return <p className="rpg-title p-8 text-center text-xl">フリートークを よみこみちゅう…</p>;
+  // 改善ループ 43: ログインした 子に「🔒 Lesson ○ を クリアすると ひらくよ」を 見せない（電波が ないと クリアした レッスンが わからない）
+  if (state.offline && hasAccountMark()) return <AwayCard testId="page-away" note="いままでの きろくは ちゃんと のこって いるよ。" back={{ href: "/library", label: "としょかんへ もどる" }} />;
   if (!theme) {
     return (
       <div className="card p-6 text-center">

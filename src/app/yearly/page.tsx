@@ -10,6 +10,7 @@ import { loadYearlyTest } from "@/lib/yearly/catalog";
 import { loadYearlyState, type YearlyState } from "@/lib/yearly/client";
 import type { YearlyTest } from "@/lib/yearly/types";
 import { AwayCard } from "@/components/common/AwayCard";
+import { hasAccountMark } from "@/lib/auth/accountMark";
 import { reloadOnce } from "@/lib/device/freshPage";
 
 export default function YearlyPage() {
@@ -30,6 +31,8 @@ export default function YearlyPage() {
 
   if (failed) return <AwayCard testId="load-failed" note="ちからだめしの もんだいを よみこめなかったよ。" back={{ href: "/map", label: "マップへ もどる" }} />;
   if (!state || test === undefined) return <p className="rpg-title p-8 text-center text-xl">ちからだめしを じゅんびちゅう…</p>;
+  // 改善ループ 43: ログインした 子に、だまって「おためし」の ステージ1 を 受けさせない（20〜40分 やっても 保護者の ページに のこらなかった）
+  if (state.offline && hasAccountMark()) return <AwayCard testId="page-away" note="いままでの きろくは ちゃんと のこって いるよ。" back={{ href: "/map", label: "マップへ" }} />;
   if (!test) {
     return (
       <div className="card p-6 text-center">

@@ -269,6 +269,18 @@ async function main() {
       const heard = (await c.page.getByTestId("yearly-heard").textContent()) ?? "";
       await c.page.screenshot({ path: path.join(OUT, "yearly.png") });
       check("yearly", /my name is ken i like soccer/i.test(heard), `「My name is Ken.（いきつぎ 2.5秒）I like soccer.」→ ${heard}`);
+      // 改善ループ 43: きいて いる とちゅうで「つぎへ」→ そこまでの ことばが こたえに のこる
+      await c.page.getByRole("button", { name: /^つぎへ/ }).click();
+      await willSay(c.page, "I have a big dog at home");
+      await c.page.getByRole("button", { name: /タップして/ }).click({ timeout: 20_000 });
+      await c.page.getByText(/“.*big/i).waitFor({ timeout: 20_000 });
+      await c.page.getByRole("button", { name: /^つぎ/ }).click();
+      await c.page.waitForTimeout(500);
+      const kept = await c.page.evaluate(() => {
+        const k = Object.keys(localStorage).find((x) => x.startsWith("eq-yearly-resume-v1"))!;
+        return Object.values((JSON.parse(localStorage.getItem(k)!) as { answers: { speaking: Record<string, string> } }).answers.speaking).join(" | ");
+      });
+      check("yearlyNext: とちゅうで「つぎへ」", /big/i.test(kept), kept);
       await c.ctx.close();
     });
   } finally {

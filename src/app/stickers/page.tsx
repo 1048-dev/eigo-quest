@@ -45,6 +45,8 @@ export default function StickersPage() {
     return () => { alive = false; };
   }, []);
 
+  useEffect(() => () => stopSpeech(), []); // はなれた あとに ことばが なりつづけない
+
   if (!cleared) return <p className="rpg-title p-8 text-center text-xl">シールちょうを ひらいているよ…</p>;
 
   // 改善ループ 26: ログインした 子に「0こ・🔒」の 画面を 見せない（きろくが きえた ように 見えた）

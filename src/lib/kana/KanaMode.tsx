@@ -12,6 +12,7 @@ import { usePathname } from "next/navigation";
 import { createContext, useCallback, useContext, useEffect, useLayoutEffect, useMemo, useState, type ReactNode } from "react";
 import { apiGet, isUnreachable } from "@/lib/api/client";
 import { KanaModeResponseSchema } from "@/lib/api/contracts";
+import { hasAccountMark } from "@/lib/auth/accountMark";
 import { ACCOUNT_EVENT } from "@/lib/auth/client";
 import { readLocalProgress } from "@/lib/offline/localProgress";
 import { currentLessonFrom, isKanaLesson } from "./index";
@@ -67,6 +68,8 @@ export function KanaModeProvider({ children, fixed }: { children: ReactNode; fix
   const load = useCallback(async () => {
     if (fixed) return;
     const r = await apiGet("/api/kana-mode", KanaModeResponseSchema);
+    // 改善ループ 43: ログインした 子は さいごに わかった 値の まま（まえは 電波が とぎれると Lesson 1 と おぼえなおし、5・6年の 画面が ぜんぶ かなに なった）
+    if (hasAccountMark() && (r.ok ? r.data.offline : isUnreachable(r))) return;
     let n: number;
     if (r.ok && !r.data.offline) n = r.data.currentLesson;
     else if (r.ok || isUnreachable(r)) n = currentLessonFrom(Object.keys(readLocalProgress().lessons).map(Number));

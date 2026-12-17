@@ -8,6 +8,7 @@ import { useEffect, useRef, useState } from "react";
 import { StandingFigure } from "@/components/characters/StandingArt";
 import { isSpeechRecognitionSupported, listenFree, type Listening } from "@/lib/speech/recognition";
 import { speak, stopSpeech } from "@/lib/speech/tts";
+import { joinSpoken } from "@/lib/yearly/audio";
 import type { SpeakingPrompt, YearlyTest } from "@/lib/yearly/types";
 
 export function SpeakingTask({ prompt, character, stage, value, onChange }: {
@@ -23,14 +24,29 @@ export function SpeakingTask({ prompt, character, stage, value, onChange }: {
   const [missed, setMissed] = useState(false);
   const [interim, setInterim] = useState("");
   const rec = useRef<Listening | null>(null);
-  /** いまの 問題（きいて いる あいだに つぎの 問題へ すすんだら、その こたえは つかわない） */
+  /** いまの 問題（つぎの 問題へ すすんだ あとに とどいた 結果は つかわない。そこまでに きこえた ぶんは すすむ ときに のこす） */
   const asking = useRef(prompt.id);
+
+  // 改善ループ 43: マイクが きいて いる とちゅうで「つぎへ」を おすと、いった ことが ぜんぶ すてられて 0点に なって いた
+  // → そこまでに きこえた ことばを こたえに する。きいて いる あいだに 書いた 字も けさない（いまの こたえに つなぐ）
+  const heard = useRef("");
+  const answer = useRef({ value, onChange });
+  answer.current = { value, onChange };
+  const addAnswer = (text: string) => answer.current.onChange(joinSpoken(answer.current.value, text));
 
   useEffect(() => {
     asking.current = prompt.id;
     setSupported(isSpeechRecognitionSupported());
     void speak(prompt.askEn, stage <= 2 ? 0.85 : 0.95);
-    return () => { asking.current = ""; rec.current?.stop(); stopSpeech(); setListening(false); setInterim(""); };
+    return () => {
+      asking.current = "";
+      const left = heard.current.trim();
+      heard.current = "";
+      if (left) addAnswer(left);
+      rec.current?.stop(); stopSpeech(); setListening(false); setInterim("");
+    };
+    // addAnswer は ref だけを つかう
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [prompt.id, prompt.askEn, stage]);
 
   const k = useK();
@@ -41,20 +57,22 @@ export function SpeakingTask({ prompt, character, stage, value, onChange }: {
     const long = prompt.kind === "readAloud" || prompt.minWords >= 15;
     setInterim("");
     const id = prompt.id;
-    rec.current = listenFree(long ? 60_000 : 25_000, (t) => { if (asking.current === id) setInterim(t); });
+    heard.current = "";
+    rec.current = listenFree(long ? 60_000 : 25_000, (t) => { if (asking.current === id) { heard.current = t; setInterim(t); } });
     const text = await rec.current.result;
     if (asking.current !== id) return;
+    heard.current = "";
     setListening(false);
     setInterim("");
     setMissed(!text);
-    if (text) onChange(value.trim() ? `${value.trim()} ${text}` : text);
+    if (text) addAnswer(text);
   };
 
   return (
     <div className="space-y-3">
       <div className="flex items-end gap-3">
         <StandingFigure id={character} pose={listening ? "idle" : "point"} height={110} />
-        <button className="relative flex-1 rounded-2xl bg-[var(--surface)] p-3 text-left" disabled={listening} onClick={() => void speak(prompt.askEn, 0.9)} aria-label={`${prompt.askEn}（もういちど きく）`}>
+        <button className="relative flex-1 rounded-2xl bg-[var(--surface)] p-3 text-left" disabled={listening} onClick={() => { stopSpeech(); void speak(prompt.askEn, 0.9); }} aria-label={`${prompt.askEn}（もういちど きく）`}>
           <span lang="en" className="block text-lg font-black leading-snug">{prompt.askEn} <span aria-hidden className="text-base">🔊</span></span>
           {showJa && <span className="mt-1 block text-sm text-[var(--ink-2)]">{prompt.askJa}</span>}
         </button>
