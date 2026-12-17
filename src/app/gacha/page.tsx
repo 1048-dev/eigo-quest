@@ -109,7 +109,8 @@ export default function GachaPage() {
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(60%_50%_at_50%_60%,rgba(242,193,78,.25),transparent_70%)]" />
         <div className="relative grid min-h-[300px] place-items-center">
           {got ? (
-            <div className="relative" key={result?.monster?.id + String(Date.now())}>
+            // 改善ループ 42: key に 時刻を 入れない（図鑑の しぼりこみを おすたびに 出た カードが もういちど とび出した。つぎの 召喚の まえに いちど きえるので key は いらない）
+            <div className="relative">
               <div className="summon-burst pointer-events-none absolute inset-0 m-auto h-40 w-40 rounded-full bg-[radial-gradient(circle,#fff8d0,rgba(242,193,78,.6)_40%,transparent_70%)]" />
               <div className="summon-in w-[240px]"><MonsterCard id={got.id} size="lg" isNew={!!result?.isNew} /></div>
             </div>

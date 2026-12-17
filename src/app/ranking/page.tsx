@@ -13,12 +13,15 @@ const AVATARS: CharacterId[] = ["haru", "riko", "kiko", "birimo"];
 export default function RankingPage() {
   const [scope, setScope] = useState<"national" | "friends">("national");
   const [metric, setMetric] = useState<"coins" | "streak">("coins");
-  const [rows, setRows] = useState<RankingResponse["rows"]>([]);
+  /** null = よみこみちゅう */
+  const [rows, setRows] = useState<RankingResponse["rows"] | null>(null);
   const [offline, setOffline] = useState(false);
   const k = useK();
 
   useEffect(() => {
     let alive = true;
+    // 改善ループ 42: かえた すぐは からに する（まえは コインの 数が「🔥 350にち」と 出た・はじめは「まだ データが ないよ」と 出た）
+    setRows(null);
     apiGet(`/api/ranking?scope=${scope}&metric=${metric}`, RankingResponseSchema).then((r) => {
       if (!alive) return;
       setRows(r.data.rows ?? []);
@@ -37,7 +40,7 @@ export default function RankingPage() {
       <div className="flex gap-2"><Tab on={scope === "national"} onClick={() => setScope("national")}>ぜんこく</Tab><Tab on={scope === "friends"} onClick={() => setScope("friends")}>かぞく</Tab></div>
       <div className="flex gap-2"><Tab on={metric === "coins"} onClick={() => setMetric("coins")}>こんしゅうの コイン</Tab><Tab on={metric === "streak"} onClick={() => setMetric("streak")}>{k("れんぞく日数", "れんぞく にっすう")}</Tab></div>
       <ol className="card rpg-rivets divide-y-2 divide-dashed divide-[var(--parchment-edge)]">
-        {rows.map((r, i) => (
+        {(rows ?? []).map((r, i) => (
           <li key={r.userId} className={`flex items-center gap-3 p-3 ${r.isMe ? "bg-[var(--surface)]" : ""}`}>
             <span className="w-8 text-center text-xl font-black">{r.rank <= 3 ? ["🥇", "🥈", "🥉"][r.rank - 1] : r.rank}</span>
             <Portrait id={r.avatar ?? AVATARS[i % AVATARS.length]} size={36} />
@@ -45,7 +48,8 @@ export default function RankingPage() {
             <span className="font-black tabular-nums">{metric === "coins" ? `🪙 ${r.value}` : `🔥 ${r.value}${k("日", "にち")}`}</span>
           </li>
         ))}
-        {rows.length === 0 && <li className="p-6 text-center text-[var(--ink-2)]">{k("まだデータがありません", "まだ データが ないよ")}</li>}
+        {rows === null && <li className="p-6 text-center text-[var(--ink-2)]" role="status">よみこみちゅう…</li>}
+        {rows?.length === 0 && <li className="p-6 text-center text-[var(--ink-2)]">{offline ? "いまは みられないよ" : k("まだデータがありません", "まだ データが ないよ")}</li>}
       </ol>
     </div>
   );

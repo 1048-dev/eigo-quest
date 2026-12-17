@@ -75,7 +75,9 @@ function ParentPage() {
     if (code === "NOT_LOGGED_IN") { router.replace("/login"); return false; }
     if (code === "PIN_REQUIRED") { setPhase("locked"); return false; }
     if (code === "PIN_SETUP_REQUIRED") { router.replace("/setup-pin"); return false; }
-    if (isAccountOffline(r)) { setPhase("offline"); return false; }
+    // 改善ループ 42: もう ひらいて いる ページで 1回 とどかなかった だけ → ページは そのまま、おした ところに わけを 出す
+    // （まえは ページごと「利用できません」に かわり、入力中の お子さまの 名前や パスワードが きえた）
+    if (isAccountOffline(r) && !loaded.current) { setPhase("offline"); return false; }
     return true;
   }, [router]);
 

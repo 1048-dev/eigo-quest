@@ -53,7 +53,9 @@ export function AccountBar() {
     if (hidden) return;
     load();
     window.addEventListener(ACCOUNT_EVENT, load);
-    return () => window.removeEventListener(ACCOUNT_EVENT, load);
+    // 改善ループ 42: 電波が もどったら 名前を 出しなおす（まえは べつの 画面へ いくまで「いまは つながりにくいよ」の まま）
+    window.addEventListener("online", load);
+    return () => { window.removeEventListener(ACCOUNT_EVENT, load); window.removeEventListener("online", load); };
   }, [hidden, load, path]);
 
   useEffect(() => {

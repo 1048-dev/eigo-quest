@@ -71,7 +71,7 @@ export function PinPad({ onUnlocked, onNotLoggedIn, showForgot = true }: { onUnl
             className={`h-4 w-4 rounded-full border-2 border-[var(--gold)] transition ${i < pin.length ? "bg-[var(--volt)] shadow-[0_0_10px_rgba(255,216,58,.8)]" : "bg-black/40"}`} />
         ))}
       </div>
-      <p className="mt-2 min-h-[1.5em] text-center text-sm font-bold text-[#ff9aa2]" role="alert">{error ?? ""}</p>
+      <p className="mt-2 min-h-[1.5em] text-center text-sm font-bold text-[#ff9aa2]" role="alert">{error ?? (busy ? <span className="text-[var(--on-dark-2)]">確認しています…</span> : "")}</p>
       <div className="mt-1 grid grid-cols-3 gap-2.5">
         {KEYS.map((k) => (
           <button key={k} type="button" className="btn btn-ghost !px-0 !py-3 text-xl" onClick={() => press(k)} disabled={busy} aria-label={`数字 ${k}`}>{k}</button>

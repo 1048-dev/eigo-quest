@@ -5,7 +5,7 @@
  *  - 子どものアバター: 子どもが えらんだ顔（DB の avatarCharacter）。古いデータで無ければ 登録順で決める
  */
 import type { z } from "zod";
-import { apiRequest, type ApiResult } from "@/lib/api/client";
+import { apiRequest, SAVE_TIMEOUT_MS, type ApiResult } from "@/lib/api/client";
 import { AuthMeResponseSchema, AuthResultResponseSchema, TrialCarryResponseSchema, TrialStatusResponseSchema, type AuthMeResponse, type TrialCarryResponse } from "@/lib/api/contracts";
 import type { ServerTrialStatus } from "@/lib/offline/trialLog";
 import { clearTrialRecords, readTrialCarryData } from "@/lib/offline/trialLog";
@@ -72,8 +72,12 @@ export async function carryTrialTo(childId: string): Promise<ApiResult<TrialCarr
   return r;
 }
 
-export function sendJson<S extends z.ZodTypeAny>(method: "POST" | "PATCH" | "DELETE", url: string, schema: S, body?: unknown) {
-  return apiRequest(url, schema, { method, body: JSON.stringify(body ?? {}) });
+/**
+ * 改善ループ 42: 登録・お子さまの 追加・削除・ひきつぎ などは 20秒 まつ（まえは 8秒。サーバーでは できて いるのに「うまく いかなかった」と 出た）。
+ * 電波が まったく ない ときは すぐ 失敗に なるので、またせない
+ */
+export function sendJson<S extends z.ZodTypeAny>(method: "POST" | "PATCH" | "DELETE", url: string, schema: S, body?: unknown, timeoutMs = SAVE_TIMEOUT_MS) {
+  return apiRequest(url, schema, { method, body: JSON.stringify(body ?? {}) }, { timeoutMs });
 }
 
 /** API の失敗理由（code）を取り出す */

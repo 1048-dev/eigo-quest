@@ -7,7 +7,8 @@ import { AccountHeader, FormMessage, PasswordField, PinField, TextField } from "
 import { LineLoginButton } from "@/components/account/LineLoginButton";
 import { LegalConsentNote } from "@/components/legal/LegalLinks";
 import { AuthResultResponseSchema, PASSWORD_RULES_JA } from "@/lib/api/contracts";
-import { fetchMe, notifyAccountChanged, passwordChecks, sendJson } from "@/lib/auth/client";
+import { isUnreachable } from "@/lib/api/client";
+import { codeOf, fetchMe, notifyAccountChanged, passwordChecks, sendJson } from "@/lib/auth/client";
 
 type Errors = Partial<Record<"email" | "password" | "password2" | "pin" | "pin2", string>>;
 
@@ -24,6 +25,8 @@ export default function RegisterPage() {
   const [busy, setBusy] = useState(false);
   const [lineAvailable, setLineAvailable] = useState(false);
   const formRef = useRef<HTMLFormElement>(null);
+  /** この 画面で 1回でも 登録の 返事が とどかなかった */
+  const lost = useRef(false);
   // FINAL 2: JS が うごく まえに 入った 文字を すてない（メール・パスワード・確認・暗証番号・確認 の じゅん）
   useAdoptTyped(formRef, [setEmail, setPassword, setPassword2, (v) => setPin(v.replace(/\D/g, "").slice(0, 4)), (v) => setPin2(v.replace(/\D/g, "").slice(0, 4))]);
 
@@ -50,7 +53,14 @@ export default function RegisterPage() {
     setErrors(e);
     if (Object.keys(e).length > 0) return;
     setBusy(true);
-    const r = await sendJson("POST", "/api/auth/register", AuthResultResponseSchema, { email: email.trim(), password, pin });
+    let r = await sendJson("POST", "/api/auth/register", AuthResultResponseSchema, { email: email.trim(), password, pin });
+    // 改善ループ 42: まえの 返事が とどかなかった だけで 登録は できて いた → おなじ メール・パスワードで そのまま ログイン
+    // （まえは「このメールアドレスでは登録できません」で 止まった）。だめなら もとの メッセージ
+    if (codeOf(r) === "EMAIL_TAKEN" && lost.current) {
+      const l = await sendJson("POST", "/api/auth/login", AuthResultResponseSchema, { email: email.trim(), password });
+      if (l.ok && l.data.ok) r = l;
+    }
+    if (isUnreachable(r)) lost.current = true;
     setBusy(false);
     if (r.ok && r.data.ok) {
       notifyAccountChanged();

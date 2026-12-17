@@ -176,8 +176,15 @@ export function newFriendCode(): string {
   return `${pick(4)}-${pick(4)}`;
 }
 
-export async function createChild(parentId: string, input: { nickname: string; schoolGrade: number; birthYear?: number | null; avatarCharacter?: AvatarCharacter }): Promise<{ ok: true; child: Child } | { ok: false; reason: "TOO_MANY" }> {
-  const siblings = await prisma.user.findMany({ where: { parentId }, select: { avatarCharacter: true }, orderBy: { createdAt: "asc" } });
+/** 改善ループ 42: この 時間の うちに おなじ 名前・学年・生まれ年が また とどいた ＝ 返事が とどかず もういちど おした */
+const SAME_CHILD_MS = 3 * 60_000;
+
+export async function createChild(parentId: string, input: { nickname: string; schoolGrade: number; birthYear?: number | null; avatarCharacter?: AvatarCharacter }, now = new Date()): Promise<{ ok: true; child: Child } | { ok: false; reason: "TOO_MANY" }> {
+  const siblings = await prisma.user.findMany({ where: { parentId }, select: CHILD_SELECT, orderBy: { createdAt: "asc" } });
+  // まえは おなじ お子さまが 2人 できた（どちらで あそぶかで 記録が わかれる）
+  const sent = siblings.find((x) => x.nickname === input.nickname && x.schoolGrade === input.schoolGrade && (x.birthYear ?? null) === (input.birthYear ?? null)
+    && !!x.createdAt && now.getTime() - x.createdAt.getTime() < SAME_CHILD_MS);
+  if (sent) return { ok: true, child: toChild(sent) };
   if (siblings.length >= AUTH_LIMITS.maxChildren) return { ok: false, reason: "TOO_MANY" };
   const avatarCharacter = input.avatarCharacter ?? defaultAvatarForNewChild(siblings.map((x) => x.avatarCharacter));
   for (let attempt = 0; ; attempt++) {

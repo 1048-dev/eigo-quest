@@ -337,7 +337,8 @@ export function LineMonthlyPanel({ guard, linked }: { guard: Guard; linked: bool
   const sendNow = async () => {
     setError(null); setOk(null); setLinks([]);
     setBusy("send");
-    const r = await sendJson("POST", "/api/parent/line-monthly", LineMonthlyResponseSchema);
+    // 改善ループ 42: サーバーは PDF づくりに 120秒まで つかう（maxDuration）。まえは 8秒で あきらめ、送れて いても 失敗に 見えた
+    const r = await sendJson("POST", "/api/parent/line-monthly", LineMonthlyResponseSchema, undefined, 125_000);
     setBusy(null);
     if (!guard(r)) return;
     if (r.ok && r.data.ok) {
