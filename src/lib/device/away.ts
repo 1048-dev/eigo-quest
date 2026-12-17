@@ -28,7 +28,8 @@ export function whenBack(): Promise<void> {
 /** 1つの 声を さいごまで。とちゅうで 画面が かくれたら とめて、もどってから もういちど はじめから */
 export async function playUncut(play: () => Promise<void>, stop: () => void, alive: () => boolean): Promise<void> {
   for (;;) {
-    await whenBack();
+    // 見えて いる ときは すぐ ならす（タップの なかで はじめる。iPhone の きまり）
+    if (isAway()) await whenBack();
     if (!alive()) return;
     let cut = false;
     const off = onAway((away) => { if (away) { cut = true; stop(); } });

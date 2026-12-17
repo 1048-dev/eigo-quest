@@ -3,6 +3,7 @@
  * 自由発話の音声認識（Web Speech API, en-US）。かいわステップで使う。
  * 使えないブラウザ・マイク拒否・聞きとれないときは "" を返す（例外を投げない）。
  */
+import { onAway } from "@/lib/device/away";
 import { isIosHomeScreenApp, micBlockedHere, rememberMicBlockedHere } from "@/lib/device/homeScreen";
 
 type Rec = {
@@ -26,6 +27,8 @@ export interface Listening {
 export type HearOutcome =
   | { kind: "heard"; matched: boolean; transcript: string; score: number }
   | { kind: "silence" }
+  /** 改善ループ 45: きいて いる とちゅうで 画面が かくれた（電話・ロック）。「きこえなかった」では ない（回数に かぞえない） */
+  | { kind: "away" }
   /** マイクが ゆるされて いない */
   | { kind: "denied" }
   /** マイクが ない・ネットが ない（認識の サービスに つながらない）・言語が ない */
@@ -107,6 +110,12 @@ export function listenForTarget(
       let timer: ReturnType<typeof setTimeout> | undefined;
       const limit = opts.timeoutMs ?? 7000;
       const t0 = Date.now();
+      const offAway = onAway((away) => {
+        if (!away || done) return;
+        // もう いえて いれば その 結果。とちゅうなら すてる（はじめの はんぶんを こたえに しない）
+        finish(best?.ok ? { kind: "heard", matched: true, transcript: best.heard, score: best.score } : { kind: "away" });
+        try { rec?.abort(); } catch { /* noop */ }
+      });
       /** ms あとに きくのを やめる（あたらしい 結果が 来たら かけなおす） */
       const stopIn = (ms: number) => {
         if (timer) clearTimeout(timer);
@@ -120,6 +129,7 @@ export function listenForTarget(
         if (done) return;
         done = true;
         if (timer) clearTimeout(timer);
+        offAway();
         resolve(o);
       };
       finishRef = finish;

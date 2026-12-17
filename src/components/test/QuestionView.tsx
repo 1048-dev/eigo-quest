@@ -215,6 +215,7 @@ export function SpeakButton({ target, itemId, onDone, disabled, initial }: {
     if (!alive.current) return;
     if (o.kind === "denied" || o.kind === "unavailable") return setState("unsupported");
     setState("idle");
+    if (o.kind === "away") return; // 電話などで 画面が かくれた（だまって いた ことに しない）
     if (o.kind === "silence") return setSilent((n) => n + 1);
     const r = spokenResult(target, o);
     setLast(r);

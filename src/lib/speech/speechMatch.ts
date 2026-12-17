@@ -29,7 +29,7 @@ const SAME: string[][] = [
   ["i", "eye"], ["bye", "by", "buy"], ["hi", "high"], ["no", "know"], ["right", "write"], ["blue", "blew"], ["here", "hear"],
   ["there", "their"], ["meet", "meat"], ["week", "weak"], ["sun", "son"], ["night", "knight"], ["oh", "o"], ["yes", "yeah", "yep", "yup"],
   ["okay", "ok"], ["mom", "mum", "mommy", "mummy"], ["color", "colour"], ["hello", "hallo", "hullo"], ["mister", "mr"], ["miss", "ms", "mrs"],
-  ["grey", "gray"], ["dad", "daddy"],
+  ["grey", "gray"], ["dad", "daddy"], ["doctor", "dr"],
 ];
 const CANON = new Map<string, string>();
 for (const g of SAME) for (const w of g) if (!CANON.has(w)) CANON.set(w, g[0]);
@@ -62,12 +62,36 @@ function ordinalWords(n: number): string {
 /** 小さな ことば（a・the・is …）か */
 export const isLightWord = (w: string): boolean => LIGHT.has(w);
 
+const dollars = (n: string) => `${n} dollar${n === "1" ? "" : "s"}`;
+/**
+ * 改善ループ 45: 認識は きこえた ことばを 記号で 書く（seven o'clock → 7:00・five dollars → $5・ten degrees → 10°・five kilometers → 5 km）。
+ * まえは 記号を すてて いたので、ただしく いっても ことばが たりない ことに なった（かいわの「It's ten o'clock.」は 41 この どれも あわなかった）
+ */
+function symbolsToWords(s: string): string {
+  return s
+    .replace(/\$\s?0?\.(\d\d)\b/g, " $1 cents ")
+    .replace(/\$\s?(\d+)\.(\d\d)\b/g, (_m, d: string, c: string) => ` ${dollars(d)} ${c} cents `)
+    .replace(/\$\s?(\d+)/g, (_m, d: string) => ` ${dollars(d)} `)
+    .replace(/(\d)\s?¢/g, "$1 cents ")
+    .replace(/[¥￥]\s?(\d+)/g, " $1 yen ")
+    .replace(/(\d)\s?°(?:\s?[cf]\b)?/g, "$1 degrees ")
+    .replace(/(\d)\s?(km|kg|cm)\b/g, (_m, d: string, u: string) => `${d} ${u === "km" ? "kilometers" : u === "kg" ? "kilograms" : "centimeters"} `)
+    .replace(/(\d)\s*\+\s*(?=\d)/g, "$1 plus ")
+    .replace(/#\s?(?=\d)/g, " number ")
+    .replace(/&/g, " and ")
+    .replace(/(\d{1,2}):00\b/g, "$1 ")
+    .replace(/(\d{1,2}):0(\d)\b/g, "$1 oh $2");
+}
+/** お手本に o'clock が ある ときだけ、認識の「7:00」を「7 o'clock」と よむ（「I get up at six.」の「6:00」は「6」） */
+export const heardFor = (target: string, transcript: string): string =>
+  /o['’‘`]clock/i.test(target) ? transcript.replace(/(\d{1,2}):00\b/g, "$1 o'clock") : transcript;
+
 /** くらべる ための ことばの ならび */
 export function speechWords(s: string): string[] {
-  const base = s
+  const base = symbolsToWords(s
     .toLowerCase()
     .replace(/[’‘`]/g, "'")
-    .replace(/(\d),(?=\d{3})/g, "$1")
+    .replace(/(\d),(?=\d{3})/g, "$1"))
     .replace(/(\d+)(?:st|nd|rd|th)\b/g, (_m, d: string) => ` ${ordinalWords(Number(d))} `)
     .replace(/(\d)\s*[%％]/g, "$1 percent ")
     .replace(/\d+/g, (d) => ` ${numberWords(Number(d))} `)
@@ -182,7 +206,7 @@ export function coverageNeeded(targetWords: number): number {
 /** 1 つの 認識の 文と くらべる */
 export function matchOne(target: string, transcript: string): SpeechMatch {
   const t = speechWords(target);
-  const h = speechWords(transcript);
+  const h = speechWords(heardFor(target, transcript));
   if (t.length === 0) return { ok: true, score: 1, heard: transcript, words: [], complete: true, said: [] };
   if (h.length === 0) return { ok: false, score: 0, heard: transcript, words: t.map((word) => ({ word, ok: false })), complete: false, said: t.map(() => false) };
   const { covered, ok } = align(t, h);

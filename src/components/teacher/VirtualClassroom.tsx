@@ -359,7 +359,8 @@ export function VirtualClassroom({ lesson, partner, teacherName, onDone, items, 
       return;
     }
     // 改善ループ 7: いう ばんの ときは マイクを とめてから（まえは マイクが アプリの 声を きいて「いえた」に なった）
-    if (state.phase === "listening" && !state.paused) { setHear((h) => ({ n: (h?.n ?? 0) + 1, play: () => speakItem(text, rate) })); return; }
+    // 改善ループ 45: 「ていし」の あいだも おなじ（「いってみよう」の マイクは ていしでは とまらない）
+    if (state.phase === "listening") { setHear((h) => ({ n: (h?.n ?? 0) + 1, play: () => speakItem(text, rate) })); return; }
     void speakItem(text, rate);
   };
 

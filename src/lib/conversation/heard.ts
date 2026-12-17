@@ -7,7 +7,7 @@
  *  - "Hello! I'm" で おわり、なまえを いえない
  * いまは なかみの ことば（Australia）を ぜんぶ いった ときだけ その 候補。ちがえば 子どもが いった とおりに おくる。
  */
-import { isLightWord, matchOne, speechWords } from "@/lib/speech/speechMatch";
+import { heardFor, isLightWord, matchOne, speechWords } from "@/lib/speech/speechMatch";
 import { NAME_SLOT } from "./roleplay";
 
 export interface HeardPick {
@@ -35,9 +35,9 @@ export function pickHeard(options: readonly string[], transcripts: readonly stri
   let bestExact = 0;
   let incomplete = false;
   for (const tr of transcripts) {
-    const heard = speechWords(tr);
-    if (heard.length === 0) continue;
     options.forEach((o, i) => {
+      const heard = speechWords(heardFor(o, tr));
+      if (heard.length === 0) return;
       const m = matchOne(withoutSlot(o), tr);
       if (!m.ok) return;
       const slot = o.includes(NAME_SLOT);

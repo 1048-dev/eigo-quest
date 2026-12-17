@@ -364,7 +364,7 @@ export function PassageReading({ mode, lines, questions, onDone, initial }: {
   const turn = useRef(0);
   const timer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
   const goOn = useRef<(() => void) | null>(null);
-  useEffect(() => () => { turn.current++; clearTimeout(timer.current); stopSpeech(); }, []);
+  useEffect(() => () => { turn.current++; goOn.current = null; clearTimeout(timer.current); stopSpeech(); }, []);
   const quiet = () => { turn.current++; stopSpeech(); setPlaying(false); };
   const sayLine = (en: string) => { quiet(); void speak(en, 0.9); };
   const playAll = async () => {
@@ -380,7 +380,11 @@ export function PassageReading({ mode, lines, questions, onDone, initial }: {
     setShown(true);
   };
   useEffect(() => {
-    if (phase === "questions" && q?.audioText) { const t = setTimeout(() => { stopSpeech(); void speak(q.audioText!, 0.9); }, 300); return () => { clearTimeout(t); stopSpeech(); }; }
+    if (phase !== "questions" || !q?.audioText) return;
+    // 改善ループ 45: 画面が かくれて いる あいだは ならさない（もどったら はじめから）
+    let on = true;
+    const t = setTimeout(() => { stopSpeech(); void playUncut(() => speak(q.audioText!, 0.9), stopSpeech, () => on); }, 300);
+    return () => { on = false; clearTimeout(t); stopSpeech(); };
   }, [phase, q]);
 
   if (phase === "text") {
@@ -424,7 +428,15 @@ export function PassageReading({ mode, lines, questions, onDone, initial }: {
     if (ok) setCorrect(correct + 1);
     setFlash({ ok, explain: q.explanationJa });
     goOn.current = () => { goOn.current = null; clearTimeout(timer.current); setFlash(null); setQi(qi + 1); };
-    timer.current = setTimeout(() => goOn.current?.(), ok ? 900 : wrongReadMs(q.explanationJa));
+    // 改善ループ 45: せつめいの とちゅうで 画面が かくれたら、もどってから 読む 時間を もういちど（クイズと おなじ。まえは かってに つぎへ）
+    const mine = goOn.current;
+    const arm = () => {
+      timer.current = setTimeout(() => {
+        if (!isAway()) mine();
+        else void whenBack().then(() => { if (goOn.current === mine) arm(); });
+      }, ok ? 900 : wrongReadMs(q.explanationJa));
+    };
+    arm();
   };
   return (
     <div className="card p-5">

@@ -12,7 +12,7 @@ import { initialSpeakState, PRAISE_EN, speakReducer, type SpeakState } from "@/l
 import { matchSpeech, speechWords } from "@/lib/speech/speechMatch";
 import { isSpeechRecognitionSupported, listenForTarget } from "@/lib/speech/recognition";
 import { speak, stopSpeech } from "@/lib/speech/tts";
-import { whenBack } from "@/lib/device/away";
+import { isAway, whenBack } from "@/lib/device/away";
 
 /** この ページで マイクが つかえないと わかったら、つぎからは すぐ「いえたよ！」に する（なんども きかない） */
 let micBlocked: "denied" | "unavailable" | null = null;
@@ -32,6 +32,9 @@ function takeHelpOnce(key = HELP_KEY): boolean {
     return false;
   }
 }
+
+/** つづけて なんど 画面が かくれても、自分から きき なおすのは ここまで */
+const MAX_CUTS = 5;
 
 /** きく 時間（ことばが ながいほど ながく） */
 export function listenWindowMs(target: string): number {
@@ -86,7 +89,14 @@ export function SpeakCheck({ target, model, onFinish, autoStart = false, muted =
     else if (!isSpeechRecognitionSupported()) { micBlocked = "unavailable"; dispatch({ type: "unavailable" }); if (takeHelpOnce(BLOCKED_KEY)) setHelp(true); }
   }, []);
 
+  /** 画面が かくれて きれた 回数（つづけて MAX_CUTS まで。へんな 端末で くりかえさない） */
+  const cuts = useRef(0);
+  const listenAgain = useRef<() => Promise<void>>(async () => undefined);
+  /** マイクか お手本を とめて 黒板の ことばを ながして いる（おわったら また きく） */
+  const waiting = useRef(false);
+
   const listen = useCallback(async () => {
+    if (isAway()) { await whenBack(); if (!alive.current) return; }
     if (micBlocked) { dispatch({ type: micBlocked }); return; }
     dispatch({ type: "listen" });
     setInterim("");
@@ -98,6 +108,15 @@ export function SpeakCheck({ target, model, onFinish, autoStart = false, muted =
     if (listenRef.current !== l) return; // 黒板の ことばを きく ために とめた
     listenRef.current = null;
     if (!alive.current) return;
+    // 改善ループ 45: 電話・ロックで マイクが きれた → 1回 だめだった ことに しない。もどったら もういちど きく
+    // （まえは 3回に かぞえ、マイクが 端末が「ことわられた」と いえば その あと ずっと「いえたよ！」ボタンに なる 形だった）
+    if (o.kind === "away") {
+      if (++cuts.current > MAX_CUTS) { dispatch({ type: "silence" }); return; }
+      await whenBack();
+      if (alive.current && !listenRef.current && !waiting.current) void listenAgain.current();
+      return;
+    }
+    cuts.current = 0;
     if (o.kind === "heard") netFails = 0;
     if (o.kind === "heard") dispatch({ type: "heard", matched: o.matched, transcript: o.transcript, score: o.score });
     else if (o.kind === "silence") dispatch({ type: "silence" });
@@ -107,6 +126,7 @@ export function SpeakCheck({ target, model, onFinish, autoStart = false, muted =
       dispatch({ type: o.kind });
     }
   }, [target]);
+  listenAgain.current = listen;
 
   // はじめの 1 回: 先生の 授業では すぐ きく。はじめて マイクを つかう ときは 説明を 1 回
   useEffect(() => {
@@ -124,7 +144,8 @@ export function SpeakCheck({ target, model, onFinish, autoStart = false, muted =
       await whenBack();
       if (cancelled || !alive.current) return;
       if (!muted) await modelRef.current().catch(() => undefined);
-      if (!cancelled && alive.current && s.phase === "retry") void listen();
+      // 改善ループ 45: お手本の とちゅうで 黒板の ことばを タップした → きくのは その ことばが おわってから（まえは すぐ マイクに なり、ことばが きれた）
+      if (!cancelled && alive.current && s.phase === "retry" && !waiting.current) void listen();
     })();
     return () => { cancelled = true; };
     // tries が かわる たびに 1 回
@@ -150,14 +171,15 @@ export function SpeakCheck({ target, model, onFinish, autoStart = false, muted =
   hearRef.current = hear;
   const hearN = hear?.n ?? 0;
   const lastHear = useRef(hearN);
-  /** マイクを とめて 声を ながして いる（おわったら また きく） */
-  const waiting = useRef(false);
+  const phaseRef = useRef(s.phase);
+  phaseRef.current = s.phase;
   useEffect(() => {
     if (lastHear.current === hearN) return;
     lastHear.current = hearN;
     const l = listenRef.current;
     listenRef.current = null;
-    if (l) { waiting.current = true; l.stop(); }
+    if (l || phaseRef.current === "retry") waiting.current = true;
+    l?.stop();
     setInterim("");
     void (async () => {
       await hearRef.current?.play().catch(() => undefined);

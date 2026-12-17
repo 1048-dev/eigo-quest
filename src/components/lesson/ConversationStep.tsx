@@ -24,7 +24,7 @@ import { MAX_SPEAK_TRIES } from "@/lib/speech/speakCheck";
 import { StandingFigure } from "@/components/characters/StandingArt";
 import { COIN_RULES } from "@/lib/domain/config";
 import { KANA_MAX_LESSON } from "@/lib/kana";
-import { useKeepAwake } from "@/lib/device/away";
+import { playUncut, useKeepAwake } from "@/lib/device/away";
 
 /** 日本語の 文の 中の あいての 名まえ（改善ループ 25: まえは「Haruと おはなし」。1・2年は ローマ字を 読めない・めあての 文は「ハル」） */
 export const NAME_JA: Record<ConversationCharacter, string> = { haru: "ハル", riko: "リコ", kiko: "キコ", birimo: "ビリモ" };
@@ -153,8 +153,12 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
    * まえは きいて いる とちゅうで タップすると、タップと マイクの りょうほうを おくり、ふるい 候補で また ききはじめて あいての 声も とめた
    */
   const micTurn = useRef(0);
+  /** いまの 声の ばん（あたらしい 声・マイク・画面を はなれると かわる） */
+  const voiceTurn = useRef(0);
   const stopMic = () => {
     micTurn.current++;
+    voiceTurn.current++;
+    setTalking(false);
     stopSpeech();
     listenRef.current?.stop();
     listenRef.current = null;
@@ -165,16 +169,27 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
   /** 改善ループ 32: この かいわの 文の 8わり いじょうに エマ先生の 声が ない とき（としょかんの フリートーク・L1188〜）は ぜんぶ ブラウザの 声（1つの かいわで 声が なんども かわらない） */
   const voices = useMemo<VoiceGroup>(() => ({ texts: conversationTtsLines(conv, character, lessonNo).flatMap((l) => speechSentences(l, "en")), share: 0.8 }), [conv, character, lessonNo]);
 
-  const say = async (en: string) => {
+  /**
+   * 改善ループ 45: 声の とちゅうで 画面が かくれた（電話・ロック）→ とめて、もどってから はじめから。かくれて いる あいだに 返事が とどいても ならさない
+   * （まえは かくれて いる あいだも あいての 声と マイクを 3回まで くりかえす 形だった）
+   */
+  const voice = async (en: string): Promise<boolean> => {
+    const id = ++voiceTurn.current;
+    const mine = () => alive.current && voiceTurn.current === id;
     stopSpeech();
+    await playUncut(() => speakSentences(en, undefined, voices), stopSpeech, mine);
+    return mine();
+  };
+  const say = async (en: string): Promise<boolean> => {
     setTalking(true);
     // 改善ループ 22: 「反応 ＋ つぎの セリフ」は 文ごとの エマ先生の 声で（つないだ ままの 文には mp3 が ない）
-    await speakSentences(en, undefined, voices);
-    setTalking(false);
+    const mine = await voice(en);
+    if (mine) setTalking(false);
+    return mine;
   };
 
   /** こたえの 候補を きくだけ（おくらない）。〇〇（きみの こたえ）は 読まない */
-  const hear = (en: string) => speakSentences(spokenModel(en), undefined, voices);
+  const hear = (en: string) => voice(spokenModel(en));
 
   const start = () => {
     const first = starterLine(conv, character, lessonNo);
@@ -241,6 +256,8 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
     if (busy || done) return;
     if (tryNo === 1 && listening) return;
     const turn = ++micTurn.current;
+    voiceTurn.current++;
+    setTalking(false);
     stopSpeech();
     setListening(true);
     setMicIssue(null);
@@ -261,6 +278,8 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
     setListening(false);
     setInterim("");
     if (o.kind === "heard" && o.transcript && !incomplete) { setMicTries(0); setNeedSlot(false); void send(o.transcript); return; }
+    // 改善ループ 45: 電話・ロックで きれた → なにも なかった ことに（もどったら 🎤 を もういちど おせる）
+    if (o.kind === "away") return;
     // 改善ループ 9:「I'm 〇〇.」の 〇〇（なまえ・こたえ）を いわなかった → 「きこえなかった」では なく 〇〇 を いれてと いう（お手本は よまない）
     if (o.kind === "heard" && incomplete) { setNeedSlot(true); return; }
     setNeedSlot(false);
@@ -274,11 +293,8 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
     setMicTries(tryNo);
     setHeardNothing(true);
     if (tryNo < MAX_SPEAK_TRIES && opts[0]) {
-      setTalking(true);
       // run20: 「I like 〇〇.」の 〇〇 は 読まない
-      await speakSentences(spokenModel(opts[0]), undefined, voices);
-      if (!alive.current || micTurn.current !== turn) return;
-      setTalking(false);
+      if (!(await say(spokenModel(opts[0]))) || micTurn.current !== turn) return;
       void mic(tryNo + 1);
     }
   };
