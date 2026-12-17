@@ -54,7 +54,7 @@ export function SpeakingTask({ prompt, character, stage, value, onChange }: {
     <div className="space-y-3">
       <div className="flex items-end gap-3">
         <StandingFigure id={character} pose={listening ? "idle" : "point"} height={110} />
-        <button className="relative flex-1 rounded-2xl bg-[var(--surface)] p-3 text-left" onClick={() => void speak(prompt.askEn, 0.9)} aria-label={`${prompt.askEn}（もういちど きく）`}>
+        <button className="relative flex-1 rounded-2xl bg-[var(--surface)] p-3 text-left" disabled={listening} onClick={() => void speak(prompt.askEn, 0.9)} aria-label={`${prompt.askEn}（もういちど きく）`}>
           <span lang="en" className="block text-lg font-black leading-snug">{prompt.askEn} <span aria-hidden className="text-base">🔊</span></span>
           {showJa && <span className="mt-1 block text-sm text-[var(--ink-2)]">{prompt.askJa}</span>}
         </button>

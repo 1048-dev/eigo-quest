@@ -213,6 +213,8 @@ export function ConversationStep({ lessonNo, conversation, character = "haru", m
     const history: ConversationTurn[] = bubbles.map(({ role, text: t }) => ({ role, text: t }));
     setBubbles((b) => [...b, { role: "child", text: said }]);
     const r = away.current ? null : await apiPost(endpoint.url, ConversationResponseSchema, { ...endpoint.body, history, childText: said });
+    // 改善ループ 41: 返事を まって いる あいだに「◀ マップ」「ここで おわりにする」→ まえは つぎの 画面で あいての 声が ながれた
+    if (!alive.current) return;
     if (r && isUnreachable(r)) away.current = true;
     const reply: ConversationResponse = r?.ok
       ? r.data

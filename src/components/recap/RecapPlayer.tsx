@@ -12,7 +12,7 @@ import { StandingFigure } from "@/components/characters/StandingArt";
 import { Portrait } from "@/components/characters/CharacterArt";
 import type { Pose } from "@/components/characters/StandingArt";
 import type { CharacterId } from "@/lib/game/characters";
-import { apiPost } from "@/lib/api/client";
+import { apiPost, isUnreachable, SAVE_TIMEOUT_MS } from "@/lib/api/client";
 import { RecapWatchedResponseSchema, type RecapWatchedResponse } from "@/lib/api/contracts";
 import { focusLabel } from "@/lib/curriculum/phonicsButtons";
 import { recapProgress, speakerLabelJa, type RecapScript, type RecapSegment } from "@/lib/recap/script";
@@ -37,6 +37,8 @@ export interface RecapInitial {
 const sleep = (ms: number) => new Promise<void>((r) => setTimeout(r, Math.max(0, ms)));
 /** onend が来ないブラウザがあるので、読み上げには上限時間をつける */
 const withTimeout = (p: Promise<void>, ms: number) => Promise.race([p.then(() => true), sleep(ms).then(() => false)]);
+
+const RECAP_AWAY_JA = "さいごまで みたね！ でんぱが とどかなくて コインは まだだよ。つながってから もういちど みてね。";
 
 const SPEAKER_ID: Record<string, CharacterId> = { haru: "haru", riko: "riko", kiko: "kiko", birimo: "birimo" };
 const speakerId = (name?: string): CharacterId | undefined => (name ? SPEAKER_ID[name.toLowerCase()] : undefined);
@@ -80,10 +82,12 @@ export function RecapPlayer({ script, offline = false, initial }: { script: Reca
   const reportWatched = useCallback(async () => {
     if (reportedRef.current) return;
     reportedRef.current = true;
-    const r = await apiPost(`/api/recap/${script.lessonNo}/watched`, RecapWatchedResponseSchema, {});
+    const r = await apiPost(`/api/recap/${script.lessonNo}/watched`, RecapWatchedResponseSchema, {}, { timeoutMs: SAVE_TIMEOUT_MS });
     // 通信に失敗しても「見たね！」は出す（まとめはおまけ・ゲートではない）
+    // 改善ループ 41: とどかなかった ときは、もういちど みれば また おくる（まえは この 画面では 二度と おくらず、コインが 入らないことも 出なかった。サーバーは 1日1回なので 2回 おくっても だいじょうぶ）
+    if (isUnreachable(r) && !offline) { reportedRef.current = false; setReward({ ...r.data, messageJa: RECAP_AWAY_JA }); return; }
     setReward(r.data);
-  }, [script.lessonNo]);
+  }, [script.lessonNo, offline]);
 
   const run = useCallback(async (from: number) => {
     const token = ++runRef.current;

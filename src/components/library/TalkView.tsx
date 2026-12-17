@@ -26,6 +26,10 @@ export interface TalkViewInitial {
 export function TalkView({ theme, state, initial, onLeave }: { theme: TalkTheme; state: LibraryState; initial?: TalkViewInitial; onLeave?: () => void }) {
   const [result, setResult] = useState<(FinishResult & { turns: number }) | null>(initial?.result ?? null);
   const [round, setRound] = useState(0);
+  // 改善ループ 40: 「おわる ▶」を 2回 おすと、あとの「もう もらったよ」で「スタンプ ゲット！🪙+」が きえて いた → おくって いる あいだは 1回だけ
+  // （フックは 下の「まだ ロック」の return より 前に。tests/hookRules.test.ts が 見はる）
+  const sending = useRef(false);
+  const [saving, setSaving] = useState(false);
 
   if (!isTalkUnlocked(theme, state.reachedLesson)) {
     const lesson = Math.max(theme.unlockLesson ?? 0, LIBRARY_RULES.freeTalkUnlockLesson);
@@ -38,9 +42,6 @@ export function TalkView({ theme, state, initial, onLeave }: { theme: TalkTheme;
     );
   }
 
-  // 改善ループ 40: 「おわる ▶」を 2回 おすと、あとの「もう もらったよ」で「スタンプ ゲット！🪙+」が きえて いた → おくって いる あいだは 1回だけ
-  const sending = useRef(false);
-  const [saving, setSaving] = useState(false);
   const onDone = async (turns: number) => {
     if (turns === 0) { onLeave?.(); return; }
     if (sending.current) return;

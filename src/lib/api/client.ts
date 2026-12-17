@@ -53,16 +53,19 @@ async function requestOnce<S extends z.ZodTypeAny>(url: string, schema: S, init:
       headers: { "content-type": "application/json", ...(init?.headers ?? {}) },
     });
   } catch {
-    return { data: coerce(schema, undefined), ok: false, status: 0, error: NETWORK_ERROR };
-  } finally {
     if (timer) clearTimeout(timer);
+    return { data: coerce(schema, undefined), ok: false, status: 0, error: NETWORK_ERROR };
   }
 
+  // 改善ループ 41: 時間ぎれは 中身を 読みおわるまで。まえは はじめの 返事（ヘッダー）が 来た ところで タイマーを とめて いたので、
+  // 中身の とちゅうで 電波が とまると ずっと まちつづけ、「きろくを おくっているよ…」「かんがえちゅう…」の まま うごかなかった
   let text = "";
   try {
     text = await res.text();
   } catch {
     text = "";
+  } finally {
+    if (timer) clearTimeout(timer);
   }
   const raw = parseJsonSafely(text);
   const data = coerce(schema, raw);

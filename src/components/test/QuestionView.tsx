@@ -224,7 +224,8 @@ export function SpeakButton({ target, itemId, onDone, disabled, initial }: {
   return (
     <div className="mt-4 flex flex-col items-center gap-3" {...(process.env.E2E === "1" ? { "data-e2e-say": target } : {})}>
       <div className="flex gap-2">
-        <button className="btn bg-[var(--surface)]" onClick={() => playItemAudio(itemId, target)}>🔊 おてほん</button>
+        {/* 改善ループ 41: きいて いる あいだは おせない（アプリの 声を 子どもの 声と して 採点して いた） */}
+        <button className="btn bg-[var(--surface)]" onClick={() => playItemAudio(itemId, target)} disabled={state === "listening"}>🔊 おてほん</button>
         <button className="btn btn-primary" onClick={start} disabled={disabled || state === "listening"}>{state === "listening" ? "🎙️ きいてるよ…" : "🎤 いってみる"}</button>
       </div>
       {silent > 0 && state === "idle" && !last && (

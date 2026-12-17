@@ -75,6 +75,9 @@ export function FindPictures({ items, findIds, onDone, initial }: { items: Learn
   const [misses, setMisses] = useState(0);
   const [found, setFound] = useState<string | null>(null);
   const target = order[round];
+  // 改善ループ 41: まちがえた あとの「もういちど」の 声は、つぎの タップ・画面を はなれた ときは やめる（まえは マップに もどっても なった）
+  const again = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
+  useEffect(() => () => clearTimeout(again.current), []);
   useEffect(() => {
     if (!target || cardsPhase) return;
     const t = setTimeout(() => say(target), 350);
@@ -96,13 +99,14 @@ export function FindPictures({ items, findIds, onDone, initial }: { items: Learn
   }
   const tap = (it: LearningItemDef) => {
     if (found) return;
+    clearTimeout(again.current);
     if (it.id === target.id) {
       setFound(it.id); setMiss(null);
       say(it);
       setTimeout(() => { setFound(null); setMisses(0); setRound((r) => r + 1); }, 1300);
     } else {
       setMiss(it.id); setMisses((m) => m + 1);
-      setTimeout(() => say(target), 500);
+      again.current = setTimeout(() => say(target), 500);
     }
   };
   return (

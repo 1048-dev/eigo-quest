@@ -5,7 +5,7 @@
  *  - つながらない（おためしモード）→ この ブラウザで クリアした レッスン（lib/offline/localProgress）で 解放、スタンプだけ
  * どちらでも スタンプ（1日1回）は この ブラウザに のこす。
  */
-import { apiGet, apiPost } from "@/lib/api/client";
+import { apiGet, apiPost, isUnreachable, SAVE_TIMEOUT_MS } from "@/lib/api/client";
 import { LibraryRewardResponseSchema, LibraryStatusResponseSchema } from "@/lib/api/contracts";
 import { COIN_RULES } from "@/lib/domain/config";
 import { readLocalProgress } from "@/lib/offline/localProgress";
@@ -56,7 +56,12 @@ export async function finishActivity(activity: LibraryActivity, story: Pick<Stor
   const body = activity.kind === "story" ? { kind: "story", id: activity.id, answers: activity.answers }
     : activity.kind === "chant" ? { kind: "chant", id: activity.id, finished: activity.finished }
       : { kind: "talk", id: activity.id, turns: activity.turns };
-  const r = await apiPost("/api/library/reward", LibraryRewardResponseSchema, body);
+  const r = await apiPost("/api/library/reward", LibraryRewardResponseSchema, body, { timeoutMs: SAVE_TIMEOUT_MS });
+  // 改善ループ 41: とどかなかった・サーバーで きろく できなかった → コインが まだの ことを いう（まえは「スタンプ ゲット！」だけで、コインは だまって なくなった）。
+  // サーバーは 1日1回なので、もう 入って いた ときに もういちど やっても 2回は もらえない
+  if (local.stampedNow && (isUnreachable(r) || (r.ok && !r.data.saved))) {
+    return { completed: true, stampedNow: true, coinsAwarded: 0, messageJa: `${stampMsg} でんぱが とどかなくて コインは まだだよ。あとで もういちど やってみてね。` };
+  }
   if (!r.ok) return { completed: true, stampedNow: local.stampedNow, coinsAwarded: 0, messageJa: stampMsg };
   const coins = r.data.coinsAwarded;
   return { completed: true, stampedNow: local.stampedNow, coinsAwarded: coins, messageJa: coins > 0 ? `${stampMsg} 🪙+${coins}` : stampMsg };
